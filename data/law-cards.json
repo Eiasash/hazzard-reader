@@ -2499,7 +2499,7 @@
       "editionNotice": "Harrison 21e; printed page numbers. Additional cited reading; this edition/chapter is not listed in P005-2026.",
       "provenance": "Original summaries from visually read rendered pages of the supplied local edition; coverage is limited to the cited questions.",
       "bullets": [
-        "FUO requires fever >=38.3 C on at least two occasions, illness >=3 weeks, no known immunocompromised state, and no diagnosis after history/examination and obligatory investigations. IUO shares the diagnostic framework without the fever requirement. [Harrison 21e, p145]",
+        "FUO requires fever ≥38.3 C on at least two occasions, illness ≥3 weeks, no known immunocompromised state, and no diagnosis after history/examination and obligatory investigations. IUO shares the diagnostic framework without the fever requirement. [Harrison 21e, p145]",
         "The obligatory workup includes inflammatory markers, blood counts/chemistry, ANA, rheumatoid factor, protein electrophoresis, urinalysis, three blood cultures, urine culture, chest radiography, abdominal ultrasound and TST/IGRA. Echocardiography is not on this universal list. [Harrison 21e, pp145,148, Figure 20-1]",
         "Further testing is driven by potentially diagnostic clues. Without such clues, routine echocardiography and invasive investigations have low yield and should not be used indiscriminately as screening tests. [Harrison 21e, pp147-148]"
       ],
@@ -2759,8 +2759,8 @@
       "editionNotice": "Harrison 21e; printed page numbers. Additional cited reading; this edition/chapter is not listed in P005-2026.",
       "provenance": "Original summaries from visually read rendered pages of the supplied local edition; coverage is limited to the cited questions.",
       "bullets": [
-        "SAAG is the simultaneously measured serum albumin minus ascitic albumin. A gradient >=1.1 g/dL indicates portal-hypertensive physiology; it does not distinguish cirrhosis from every other portal-pressure cause. [Harrison 21e, p323]",
-        "In high-SAAG ascites, total protein >=2.5 g/dL supports cardiac ascites or selected venous outflow disorders; lower protein is more typical of cirrhosis. [Harrison 21e, p323, Figure 50-3]",
+        "SAAG is the simultaneously measured serum albumin minus ascitic albumin. A gradient ≥1.1 g/dL indicates portal-hypertensive physiology; it does not distinguish cirrhosis from every other portal-pressure cause. [Harrison 21e, p323]",
+        "In high-SAAG ascites, total protein ≥2.5 g/dL supports cardiac ascites or selected venous outflow disorders; lower protein is more typical of cirrhosis. [Harrison 21e, p323, Figure 50-3]",
         "For refractory cirrhotic ascites, the chapter describes midodrine or clonidine as adjuncts to diuretics and repeated large-volume paracentesis or TIPS when medical measures are insufficient. These are distinct from accepting every pharmacologically unrelated option in an appealed exam key. [Harrison 21e, p324]",
         "Current practice (not the book): A serum–ascites albumin gradient ≥1.1 g/dL supports portal hypertension. The 2021 AASLD guidance uses >250 ascitic neutrophils/mm³ in its SBP diagnostic and treatment statements. Many clinical pathways use ≥250/mm³ for presumptive SBP. Interpret the count with the clinical picture and evaluate for secondary peritonitis."
       ],
@@ -4501,7 +4501,7 @@
       "editionNotice": "Harrison 22e; printed page numbers. P005-2026: Basic candidates.",
       "provenance": "Original summaries from visually read rendered pages of the supplied local edition; coverage is limited to the cited questions.",
       "bullets": [
-        "FUO requires fever >=38.3 C on at least two occasions, duration >=3 weeks, no known immunocompromised state, and no diagnosis after history/examination plus the obligatory workup. Inflammation of unknown origin follows the same workup but has persistent raised inflammatory markers without the fever criterion. [Harrison 22e, p149]",
+        "FUO requires fever ≥38.3 C on at least two occasions, duration ≥3 weeks, no known immunocompromised state, and no diagnosis after history/examination plus the obligatory workup. Inflammation of unknown origin follows the same workup but has persistent raised inflammatory markers without the fever criterion. [Harrison 22e, p149]",
         "The obligatory investigations include ESR/CRP, blood counts, renal/liver and other chemistry tests, ferritin, ANA, rheumatoid factor, protein electrophoresis, urinalysis, three blood cultures, urine culture, chest radiography, abdominal ultrasonography and TST or IGRA. Echocardiography is not a universal item in this list. [Harrison 22e, p149; p152, Figure 22-1]",
         "Subsequent investigations should follow potentially diagnostic clues; repeated history and examination matter when initial clues are absent or misleading. Echocardiography and several invasive tests have low yield without a relevant clue. [Harrison 22e, pp152-153]",
         "Solid cancers commonly associated with FUO include hepatocellular, renal, pancreatic, colon and breast cancer; other cancers can also cause fever, so absence from the common-cause list is not exclusion. [Harrison 22e, p151, Table 22-2]",
@@ -4981,9 +4981,9 @@
       "provenance": "Original summaries from visually read rendered pages of the supplied local edition; coverage is limited to the cited questions.",
       "bullets": [
         "Paracentesis establishes the cause of confirmed ascites. Obtain ascitic albumin, total protein and cell/differential count; when infection is suspected, inoculate culture bottles at the bedside and measure serum albumin at the same time. [Harrison 22e, p328]",
-        "SAAG is serum albumin minus ascitic albumin. A value >=1.1 g/dL supports portal-hypertensive physiology; a lower gradient points toward nonportal causes. The gradient alone does not identify cirrhosis. [Harrison 22e, pp328-329]",
-        "With a high SAAG, ascitic protein >=2.5 g/dL supports cardiac ascites or selected venous outflow disorders; lower protein more commonly accompanies cirrhosis. Interpret the combination with the clinical findings. [Harrison 22e, pp328-329, Figure 53-3]",
-        "SBP can lack fever or tenderness; its diagnostic ascitic PMN threshold is >=250/microliter. Prompt sampling in hospitalized ascites permits early detection. A third-generation cephalosporin is the traditional treatment once SBP is identified or clinically suspected; paracentesis alone is not a universal antibiotic indication. [Harrison 22e, p329]",
+        "SAAG is serum albumin minus ascitic albumin. A value ≥1.1 g/dL supports portal-hypertensive physiology; a lower gradient points toward nonportal causes. The gradient alone does not identify cirrhosis. [Harrison 22e, pp328-329]",
+        "With a high SAAG, ascitic protein ≥2.5 g/dL supports cardiac ascites or selected venous outflow disorders; lower protein more commonly accompanies cirrhosis. Interpret the combination with the clinical findings. [Harrison 22e, pp328-329, Figure 53-3]",
+        "SBP can lack fever or tenderness; its diagnostic ascitic PMN threshold is ≥250/microliter. Prompt sampling in hospitalized ascites permits early detection. A third-generation cephalosporin is the traditional treatment once SBP is identified or clinically suspected; paracentesis alone is not a universal antibiotic indication. [Harrison 22e, p329]",
         "Refractory cirrhotic ascites persists despite sodium restriction/maximal tolerated diuretics or prevents diuretic use through adverse effects. Midodrine or clonidine are described as adjuncts; large-volume paracentesis or TIPS may be needed when medical therapy fails. [Harrison 22e, p329]",
         "Current practice (not the book): A serum–ascites albumin gradient ≥1.1 g/dL supports portal hypertension. The 2021 AASLD guidance uses >250 ascitic neutrophils/mm³ in its SBP diagnostic and treatment statements. Many clinical pathways use ≥250/mm³ for presumptive SBP. Interpret the count with the clinical picture and evaluate for secondary peritonitis."
       ],
@@ -5201,7 +5201,7 @@
       "provenance": "Original summaries from visually read rendered pages of the supplied local edition; coverage is limited to the cited questions.",
       "bullets": [
         "Calculate AG = Na - (Cl + HCO3), then assess albumin and the expected respiratory response. The book uses an approximate normal gap of 10 mmol/L and corrects for hypoalbuminemia by adding 2.5 mmol/L per 1 g/dL below albumin 4.5 g/dL. [Harrison 22e, pp367-368]",
-        "For metabolic acidosis, expected PaCO2 is 1.5 x HCO3 + 8, with a +/-2 mmHg range. A value outside the expected range indicates an additional respiratory process rather than simple compensation. [Harrison 22e, p367, Table 58-1]",
+        "For metabolic acidosis, expected PaCO2 is 1.5 x HCO3 + 8, with a ±2 mmHg range. A value outside the expected range indicates an additional respiratory process rather than simple compensation. [Harrison 22e, p367, Table 58-1]",
         "Metabolic alkalosis with PaCO2 that fails to rise as expected can coexist with respiratory alkalosis. The book's example is end-stage liver disease with ascites in a patient receiving diuretics; matching an example does not make every similar laboratory pattern etiologically identical. [Harrison 22e, p368, Table 58-2]",
         "Diarrhea and other gastrointestinal bicarbonate losses can cause hyperchloremic normal-gap acidosis; the reciprocal chloride/bicarbonate change distinguishes this pattern from high-gap causes. [Harrison 22e, pp369,372, Table 58-5]",
         "Hyperkalemia with normal-gap metabolic acidosis suggests type 4 RTA/hypoaldosteronism or related distal dysfunction. Classic distal and proximal RTA generally have a different potassium pattern. [Harrison 22e, pp372-373]",
@@ -7098,7 +7098,7 @@
       "provenance": "Original summaries from visually read rendered pages of the supplied local edition; coverage is limited to the cited questions.",
       "bullets": [
         "Chronic severe MR commonly has a soft or absent S1, a holosystolic apical murmur radiating toward the axilla and widened physiologic splitting of S2; an S3 may accompany rapid LV filling. [Harrison 22e, p2053]",
-        "Quantitative severe chronic MR criteria include regurgitant volume >=60 mL/beat, regurgitant fraction >=50% and effective regurgitant orifice >=0.40 cm2. Interpret severity with valve mechanism and ventricular response. [Harrison 22e, p2053]",
+        "Quantitative severe chronic MR criteria include regurgitant volume ≥60 mL/beat, regurgitant fraction ≥50% and effective regurgitant orifice ≥0.40 cm2. Interpret severity with valve mechanism and ventricular response. [Harrison 22e, p2053]",
         "EF can appear preserved or raised in MR despite contractile impairment; a modest EF reduction may already represent dysfunction. TTE evaluates mechanism, chamber size/function and hemodynamic severity. [Harrison 22e, p2053]"
       ],
       "sources": [
@@ -8644,7 +8644,7 @@
       "editionNotice": "Harrison 22e; printed page numbers. Additional cited reading; this edition/chapter is not listed in P005-2026.",
       "provenance": "Original summaries from visually read rendered pages of the supplied local edition; coverage is limited to the cited questions.",
       "bullets": [
-        "Diabetes may be diagnosed from typical symptoms with a random plasma glucose >=200 mg/dL. Other diagnostic thresholds are A1c >=6.5%, fasting plasma glucose >=126 mg/dL, or a 2-hour value >=200 mg/dL during a 75-g oral glucose tolerance test. [Harrison 22e, p3196, Figure 415-1]",
+        "Diabetes may be diagnosed from typical symptoms with a random plasma glucose ≥200 mg/dL. Other diagnostic thresholds are A1c ≥6.5%, fasting plasma glucose ≥126 mg/dL, or a 2-hour value ≥200 mg/dL during a 75-g oral glucose tolerance test. [Harrison 22e, p3196, Figure 415-1]",
         "Unless hyperglycemia is unequivocal or there is acute metabolic decompensation, confirm the diagnosis with repeat testing on a different day; an isolated abnormal value without that context is not automatically sufficient. [Harrison 22e, p3196]",
         "In the Diabetes Prevention Program, diet and exercise reduced progression to diabetes by 58%, compared with 31% for metformin. These are overall trial effects; do not relabel them as estimates limited to older participants. Lifestyle targets included 5-7% weight loss and moderate activity for 30 minutes on five days each week. [Harrison 22e, p3202]"
       ],
@@ -10371,13 +10371,13 @@
         "direction": "ltr",
         "provenance": "jamaneurology_sachdev_2025_oi_250068_1762755358.15855.pdf – official publisher PDF; journal pages 1103–1112. Gait wording checked in Observations p.1106 and Box 2 A.2 p.1107.",
         "bullets": [
-          "Terms (84% consensus): umbrella VCID; mild level = vaMCI; major level = VaD. Delphi, >=75% agreement, 3 rounds, 49-54 experts; endorsed by World Stroke Organisation. [pp.1103–1105]",
+          "Terms (84% consensus): umbrella VCID; mild level = vaMCI; major level = VaD. Delphi, ≥75% agreement, 3 rounds, 49-54 experts; endorsed by World Stroke Organisation. [pp.1103–1105]",
           "VaD = 2nd commonest dementia, 15-20% of cases; cerebrovascular disease contributes in up to 75% of dementia. [p.1103]",
-          "MCI (Box 1): concern + modest objective deficit in >=1 domain, typically 1-2 SD below norms (3rd-16th percentile); IADLs preserved (may need effort/compensation). [p.1106, Box 1]",
-          "Dementia (Box 1): concern + clear and significant deficit in >=1 domain on objective assessment, typically >=2 SD below appropriate norms (<3rd percentile) and/or below estimated premorbid functioning on formal neuropsychological testing, or an equivalent level judged by clinical evaluation including cognitive screening tests; deficits, apart from physical deficits, interfere with independence (at least needing help with IADLs e.g. finances, medications). [p.1106, Box 1]",
+          "MCI (Box 1): concern + modest objective deficit in ≥1 domain, typically 1-2 SD below norms (3rd-16th percentile); IADLs preserved (may need effort/compensation). [p.1106, Box 1]",
+          "Dementia (Box 1): concern + clear and significant deficit in ≥1 domain on objective assessment, typically ≥2 SD below appropriate norms (<3rd percentile) and/or below estimated premorbid functioning on formal neuropsychological testing, or an equivalent level judged by clinical evaluation including cognitive screening tests; deficits, apart from physical deficits, interfere with independence (at least needing help with IADLs e.g. finances, medications). [p.1106, Box 1]",
           "Six domains (Table, DSM-5 based): attention and processing speed; executive function; learning and memory; language; perceptual-motor; social cognition. [pp.1105–1106, Table]",
-          "Vascular aetiology (Box 2) needs A AND B. A1: onset temporally related to >=1 clinical stroke; abrupt; deficits persist beyond 3 months; stepwise/fluctuating if multiple strokes. A2 (no stroke/TIA): gradual, slowly progressive, mainly attention/processing speed and/or executive; memory = inefficient encoding/retrieval (vs consolidation/storage in AD). Supportive: apathy, depressive symptoms, emotional lability, gait-balance disorders. [p.1107, Box 2 A]",
-          "B imaging (MRI preferred, >=1): multiple infarcts or a single extensive/strategic infarct (e.g. thalamus); >=2 lacunes outside brainstem (1 if strategic or with extensive WMH); extensive confluent WMH (may correspond to Fazekas 2-3, or periventricular 3 and/or deep 2-3); ICH - one if large/lobar/strategic, or >=2. Microbleeds, cortical superficial siderosis and CAA (Boston 2.0) are supportive only, not sufficient. STRIVE-2 definitions. [p.1107, Box 2 B]",
+          "Vascular aetiology (Box 2) needs A AND B. A1: onset temporally related to ≥1 clinical stroke; abrupt; deficits persist beyond 3 months; stepwise/fluctuating if multiple strokes. A2 (no stroke/TIA): gradual, slowly progressive, mainly attention/processing speed and/or executive; memory = inefficient encoding/retrieval (vs consolidation/storage in AD). Supportive: apathy, depressive symptoms, emotional lability, gait-balance disorders. [p.1107, Box 2 A]",
+          "B imaging (MRI preferred, ≥1): multiple infarcts or a single extensive/strategic infarct (e.g. thalamus); ≥2 lacunes outside brainstem (1 if strategic or with extensive WMH); extensive confluent WMH (may correspond to Fazekas 2-3, or periventricular 3 and/or deep 2-3); ICH - one if large/lobar/strategic, or ≥2. Microbleeds, cortical superficial siderosis and CAA (Boston 2.0) are supportive only, not sufficient. STRIVE-2 definitions. [p.1107, Box 2 B]",
           "Changes vs VASCOG-1: gait disturbance and urinary frequency dropped as too non-specific; major depression removed from exclusions; AD and DLB biomarkers added for alternative/additional aetiology; no consensus on a timeframe after stroke (\"beyond 3 months\" retained from VASCOG-1; 3 mo 39%, 6 mo 30%); PSD / SIVaD / MID subtypes not supported - only ischaemic, haemorrhagic or mixed. [pp.1105–1106,1108]",
           "Box 2 C alternative/co-aetiology: insidious AD-like onset without matching vascular lesions; early prominent movement disorder (Lewy body); absent/minimal CVD on imaging; AD biomarkers (CSF/plasma Abeta42:40, pTau181, pTau217; amyloid PET; AD mutation or APOE4 homozygosity - authors' addition, not Delphi consensus); DLB biomarkers (DaT imaging, CSF alpha-synuclein seed amplification - authors' addition, not Delphi consensus). [p.1107, Box 2 C]",
           "Certainty (Box 3): probable = clinical criteria + neuroimaging, or clinical + genetic (CADASIL, CARASIL, HERNS, PADMAL, RVCL, COL4A1); possible = clinical criteria met but neuroimaging and/or genetic evidence is not available. Mixed causation: state which aetiology is clinically more salient. [p.1108, Box 3]",
@@ -10747,9 +10747,9 @@
               "Strong · moderate (p. 2068, Table 4)"
             ],
             [
-              ">=3 CNS-active drugs (antiepileptics/gabapentinoids, TCAs/SSRIs/SNRIs, antipsychotics, benzodiazepines, Z-drugs, opioids, skeletal muscle relaxants)",
-              "Avoid >=3 concurrently; minimize total CNS-active drugs",
-              "Increased risk of falls and fractures with >=3 concurrent CNS drugs",
+              "≥3 CNS-active drugs (antiepileptics/gabapentinoids, TCAs/SSRIs/SNRIs, antipsychotics, benzodiazepines, Z-drugs, opioids, skeletal muscle relaxants)",
+              "Avoid ≥3 concurrently; minimize total CNS-active drugs",
+              "Increased risk of falls and fractures with ≥3 concurrent CNS drugs",
               "Strong · high (p. 2070, Table 5)"
             ],
             [
@@ -10796,7 +10796,7 @@
             ],
             [
               "Anticholinergic antidepressants (amitriptyline, amoxapine, clomipramine, desipramine, imipramine, nortriptyline, paroxetine, doxepin >6 mg/day)",
-              "Avoid (low-dose doxepin <=6 mg/day has placebo-like safety)",
+              "Avoid (low-dose doxepin ≤6 mg/day has placebo-like safety)",
               "Highly anticholinergic, sedating, and causes orthostatic hypotension",
               "Strong · high (pp. 2057, 2059, Table 2)"
             ],
@@ -10820,7 +10820,7 @@
             ],
             [
               "Metoclopramide",
-              "Avoid unless gastroparesis <=12 wk (rare exceptions)",
+              "Avoid unless gastroparesis ≤12 wk (rare exceptions)",
               "Causes extrapyramidal effects and tardive dyskinesia, especially in frail older adults",
               "Strong · moderate (pp. 2057, 2061–2062, Table 2)"
             ],
@@ -10934,8 +10934,8 @@
             ],
             [
               "Prasugrel, ticagrelor",
-              "Use with caution, especially >=75 yr (consider prasugrel 5 mg from age 75)",
-              "More major bleeding than clopidogrel, especially at age >=75 years",
+              "Use with caution, especially ≥75 yr (consider prasugrel 5 mg from age 75)",
+              "More major bleeding than clopidogrel, especially at age ≥75 years",
               "Strong · moderate (p. 2068, Table 4)"
             ],
             [
@@ -10969,7 +10969,7 @@
               "Strong · moderate (pp. 2070–2071, Table 5)"
             ],
             [
-              ">=2 RAS inhibitors or RASi + K-sparing diuretic",
+              "≥2 RAS inhibitors or RASi + K-sparing diuretic",
               "Avoid routine concurrent use in CKD stage 3a or higher",
               "Increased risk of hyperkalemia",
               "Strong · moderate (pp. 2070–2071, Table 5)"
@@ -11048,7 +11048,7 @@
             ],
             [
               "Levetiracetam (kidney)",
-              "Reduce dose if CrCl <=80 mL/min",
+              "Reduce dose if CrCl ≤80 mL/min",
               "Accumulation causes CNS adverse effects",
               "Strong · moderate (pp. 2071–2073, Table 6)"
             ],
@@ -11489,19 +11489,19 @@
         "provenance": "Own-word summaries from the supplied PDF, checked against rendered recommendation tables and pages. Recommendation class/evidence level are given where the source grades the statement; definitions and narrative follow-up are marked ungraded.",
         "bullets": [
           "Scope: additional current-practice reading, not the Hazzard book and not a P005-2026 required article. Definitions and follow-up prose below have no separate recommendation class or evidence level.",
-          "AS severity: high-gradient severe AS has mean gradient >=40 mmHg, Vmax >=4.0 m/s and AVA <=1.0 cm2 (or <=0.6 cm2/m2); low flow is SVi <=35 mL/m2. With discordant measurements, confirm severity using integrated imaging rather than AVA alone. [Definition; section 8.2.1, p4663 / PDF p29]",
+          "AS severity: high-gradient severe AS has mean gradient ≥40 mmHg, Vmax ≥4.0 m/s and AVA ≤1.0 cm2 (or ≤0.6 cm2/m2); low flow is SVi ≤35 mL/m2. With discordant measurements, confirm severity using integrated imaging rather than AVA alone. [Definition; section 8.2.1, p4663 / PDF p29]",
           "Severe AS: intervene for symptoms with high-gradient disease, or confirmed low-flow/low-gradient disease and LVEF <50% [I/B]; with preserved LVEF, confirmed symptomatic low-flow/low-gradient AS merits consideration [IIa/B]. [Recommendation Table 4, p4670 / PDF p36]",
-          "Asymptomatic severe AS: intervene when LVEF <50% without another cause [I/B]. In severe high-gradient AS with LVEF >=50%, normal exercise testing if feasible and low procedural risk, early intervention is an alternative to close surveillance [IIa/A]. This broad early-intervention option differs from ACC/AHA 2020. [Recommendation Table 4, p4670 / PDF p36]",
-          "Additional asymptomatic AS triggers at low procedural risk include mean gradient >=60 mmHg or Vmax >5.0 m/s; severe calcification with Vmax progression >=0.3 m/s/year; repeatedly >3 times age/sex-adjusted normal BNP/NT-proBNP without another explanation; or LVEF <55% without another cause [IIa/B]. Sustained exercise BP fall >20 mmHg is IIa/C. [Recommendation Table 4, p4670 / PDF p36]",
+          "Asymptomatic severe AS: intervene when LVEF <50% without another cause [I/B]. In severe high-gradient AS with LVEF ≥50%, normal exercise testing if feasible and low procedural risk, early intervention is an alternative to close surveillance [IIa/A]. This broad early-intervention option differs from ACC/AHA 2020. [Recommendation Table 4, p4670 / PDF p36]",
+          "Additional asymptomatic AS triggers at low procedural risk include mean gradient ≥60 mmHg or Vmax >5.0 m/s; severe calcification with Vmax progression ≥0.3 m/s/year; repeatedly >3 times age/sex-adjusted normal BNP/NT-proBNP without another explanation; or LVEF <55% without another cause [IIa/B]. Sustained exercise BP fall >20 mmHg is IIa/C. [Recommendation Table 4, p4670 / PDF p36]",
           "TAVI versus SAVR: TAVI is recommended from age 70 with a tricuspid aortic valve and suitable anatomy [I/A]; SAVR is recommended below 70 when surgical risk is low [I/B]. Other patients need an individual Heart Team choice incorporating anatomy, lifetime valve strategy, life expectancy and preference [I/C]. These age boundaries differ from ACC/AHA's <65, 65-80 and >80 framework. [Recommendation Table 4, p4670 / PDF p36]",
-          "AR severity uses integrated findings: vena contracta >6 mm, EROA >=30 mm2, regurgitant volume >=60 mL/beat and echo regurgitant fraction >50%; holodiastolic descending-aortic reversal and LV consequences support the assessment. [Definition; Figure 4, p4659 / PDF p25]",
-          "Severe AR: surgery is recommended for symptoms regardless of LV function, or without symptoms if resting LVEF <=50%, LVESD >50 mm or LVESDi >25 mm/m2 [I/B]. The indexed threshold is especially relevant in small adults. ACC/AHA 2020 uses LVEF <=55% for its class 1 indication. [Recommendation Table 3, p4662 / PDF p28]",
-          "Earlier surgery in asymptomatic severe AR may be considered at low surgical risk if LVEF <=55%, LVESDi >22 mm/m2 or LVESVi >45 mL/m2 [IIb/B]. TAVI may be considered for symptomatic severe AR when surgery is unsuitable and anatomy is suitable [IIb/B]. [Recommendation Table 3, p4662 / PDF p28]",
-          "MR severity: vena contracta >=7 mm (>=8 mm biplane), EROA >=40 mm2 and regurgitant volume >=60 mL support severe MR; in secondary MR, an elliptical orifice or low-flow state can justify lower thresholds, with EROA >=30 mm2 or regurgitant volume >=45 mL associated with important outcomes. Regurgitant fraction >=50% is another criterion. Integrate findings and distinguish primary from ventricular or atrial secondary MR. [Definition; Figure 10, p4672 / PDF p38]",
-          "Severe primary MR: repair is preferred when durable [I/B]; surgery is recommended for operable symptomatic patients or asymptomatic LV dysfunction, defined by LVEF <=60%, LVESD >=40 mm or LVESDi >=20 mm/m2 [I/B]. [Recommendation Table 6, p4674 / PDF p40]",
-          "With preserved LV function, low-risk asymptomatic severe primary MR warrants durable repair if at least three are present: AF, resting SPAP >50 mmHg, LA volume index >=60 mL/m2 or diameter >=55 mm, and at least moderate secondary TR [I/B]. AF secondary to MR or pulmonary hypertension supports consideration of surgery; major LA enlargement supports repair in a low-risk patient at a Heart Valve Centre when a durable result is likely [IIa/B]. [Recommendation Table 6, p4675 / PDF p41]",
+          "AR severity uses integrated findings: vena contracta >6 mm, EROA ≥30 mm2, regurgitant volume ≥60 mL/beat and echo regurgitant fraction >50%; holodiastolic descending-aortic reversal and LV consequences support the assessment. [Definition; Figure 4, p4659 / PDF p25]",
+          "Severe AR: surgery is recommended for symptoms regardless of LV function, or without symptoms if resting LVEF ≤50%, LVESD >50 mm or LVESDi >25 mm/m2 [I/B]. The indexed threshold is especially relevant in small adults. ACC/AHA 2020 uses LVEF ≤55% for its class 1 indication. [Recommendation Table 3, p4662 / PDF p28]",
+          "Earlier surgery in asymptomatic severe AR may be considered at low surgical risk if LVEF ≤55%, LVESDi >22 mm/m2 or LVESVi >45 mL/m2 [IIb/B]. TAVI may be considered for symptomatic severe AR when surgery is unsuitable and anatomy is suitable [IIb/B]. [Recommendation Table 3, p4662 / PDF p28]",
+          "MR severity: vena contracta ≥7 mm (≥8 mm biplane), EROA ≥40 mm2 and regurgitant volume ≥60 mL support severe MR; in secondary MR, an elliptical orifice or low-flow state can justify lower thresholds, with EROA ≥30 mm2 or regurgitant volume ≥45 mL associated with important outcomes. Regurgitant fraction ≥50% is another criterion. Integrate findings and distinguish primary from ventricular or atrial secondary MR. [Definition; Figure 10, p4672 / PDF p38]",
+          "Severe primary MR: repair is preferred when durable [I/B]; surgery is recommended for operable symptomatic patients or asymptomatic LV dysfunction, defined by LVEF ≤60%, LVESD ≥40 mm or LVESDi ≥20 mm/m2 [I/B]. [Recommendation Table 6, p4674 / PDF p40]",
+          "With preserved LV function, low-risk asymptomatic severe primary MR warrants durable repair if at least three are present: AF, resting SPAP >50 mmHg, LA volume index ≥60 mL/m2 or diameter ≥55 mm, and at least moderate secondary TR [I/B]. AF secondary to MR or pulmonary hypertension supports consideration of surgery; major LA enlargement supports repair in a low-risk patient at a Heart Valve Centre when a durable result is likely [IIa/B]. [Recommendation Table 6, p4675 / PDF p41]",
           "For symptomatic severe primary MR with suitable anatomy and high surgical risk, TEER should be considered [IIa/B]. This is a Heart Team decision, not an age-only rule. [Recommendation Table 6, p4675 / PDF p41]",
-          "Ventricular secondary MR: after optimized GDMT and CRT when indicated, TEER is recommended in stable symptomatic patients with impaired LVEF (<50% in the recommendation) and without relevant CAD who meet the clinical/echo selection criteria [I/A]. Key Table 7 criteria include NYHA >=II, LVEF 20%-50%, LVESD <=70 mm and SPAP <=70 mmHg; exclude severe RV dysfunction, advanced HF and other major valve disease, and require suitable anatomy plus an HF admission in the previous year or BNP >=300 pg/mL / NT-proBNP >=1000 pg/mL. ACC/AHA 2020 grades selected secondary-MR TEER 2a. [Recommendation Table 7 and Table 7, pp4678-4679 / PDF pp44-45]",
+          "Ventricular secondary MR: after optimized GDMT and CRT when indicated, TEER is recommended in stable symptomatic patients with impaired LVEF (<50% in the recommendation) and without relevant CAD who meet the clinical/echo selection criteria [I/A]. Key Table 7 criteria include NYHA ≥II, LVEF 20%-50%, LVESD ≤70 mm and SPAP ≤70 mmHg; exclude severe RV dysfunction, advanced HF and other major valve disease, and require suitable anatomy plus an HF admission in the previous year or BNP ≥300 pg/mL / NT-proBNP ≥1000 pg/mL. ACC/AHA 2020 grades selected secondary-MR TEER 2a. [Recommendation Table 7 and Table 7, pp4678-4679 / PDF pp44-45]",
           "Mechanical valves require lifelong VKA [I/A]; DOACs and/or DAPT must not replace it to prevent valve thrombosis [III/A]. [Recommendation Table 14, p4693 / PDF p59]",
           "Standard mechanical-valve INR targets: current-generation bileaflet or single-tilting aortic valve without extra prothrombotic factors, 2.5 (range 2-3); with such factors, 3.0 (2.5-3.5). Older ball-cage/tilting-disc valves and any mitral/tricuspid mechanical valve: 3.0 (2.5-3.5) without extra factors, 3.5 (3-4) with them. Targets depend on valve type/position and patient risk [I/A]; the table footnote allows INR 2.0 (1.5-2.5) for the current-generation aortic group at high bleeding risk. [Table 10 and Recommendation Table 14, p4693 / PDF p59]",
           "Adding aspirin 75-100 mg/day to VKA is considered for selected mechanical-valve patients with concomitant symptomatic atherosclerotic disease after individual bleeding-risk assessment [IIa/B]; it is not routine. Separately, major thromboembolism despite adequate INR may justify increasing the INR target or adding low-dose aspirin [IIa/C]. ACC/AHA's separate-antiplatelet-indication recommendation is class 2b. [Recommendation Table 14, p4693 / PDF p59]",
@@ -11803,18 +11803,18 @@
         "provenance": "Own-word summaries from the supplied PDF, checked against rendered recommendation tables and pages. Recommendation class/evidence level are given where the source grades the statement; definitions and narrative follow-up are marked ungraded.",
         "bullets": [
           "Scope: additional current-practice reading, not the Hazzard book and not a P005-2026 required article. This card applies the supplied 2021, 2023 and 2024 corrections; classes below are those of ACC/AHA 2020, not upgrades from newer ESC guidance.",
-          "Severe AS: Vmax >=4 m/s or mean gradient >=40 mmHg; AVA is typically <=1.0 cm2 but is not required for the high-gradient definition. Low-flow/low-gradient phenotypes require additional confirmation; preserved-EF low-flow AS uses SVi <35 mL/m2 at systolic BP <140 mmHg. [Definition; Table 13, e91 / PDF p20]",
+          "Severe AS: Vmax ≥4 m/s or mean gradient ≥40 mmHg; AVA is typically ≤1.0 cm2 but is not required for the high-gradient definition. Low-flow/low-gradient phenotypes require additional confirmation; preserved-EF low-flow AS uses SVi <35 mL/m2 at systolic BP <140 mmHg. [Definition; Table 13, e91 / PDF p20]",
           "AS intervention: symptomatic high-gradient severe AS warrants AVR [1/A]; asymptomatic severe AS with LVEF <50%, severe AS at other cardiac surgery, or symptomatic low-flow/low-gradient AS with reduced EF warrants AVR [1/B-NR]. With preserved EF and low-flow/low-gradient AS, AS must be the most likely cause of symptoms [1/B-NR]. [Section 3.2.3, e94 / PDF p23]",
-          "Asymptomatic severe AS at low surgical risk: reduced exercise tolerance normalized for age and sex or exercise systolic BP fall >=10 mmHg [2a/B-NR]; Vmax >=5 m/s [2a/B-R]; BNP >3 times normal or Vmax increase >=0.3 m/s/year [2a/B-NR] support AVR. ESC 2025 also offers early intervention more broadly in low-risk high-gradient severe AS with preserved EF. [Section 3.2.3, e94 / PDF p23]",
+          "Asymptomatic severe AS at low surgical risk: reduced exercise tolerance normalized for age and sex or exercise systolic BP fall ≥10 mmHg [2a/B-NR]; Vmax ≥5 m/s [2a/B-R]; BNP >3 times normal or Vmax increase ≥0.3 m/s/year [2a/B-NR] support AVR. ESC 2025 also offers early intervention more broadly in low-risk high-gradient severe AS with preserved EF. [Section 3.2.3, e94 / PDF p23]",
           "TAVI versus SAVR when a bioprosthetic AVR is appropriate: below 65 years or expected survival >20 years, SAVR [1/A]; symptomatic patients aged 65-80 with feasible transfemoral access, either SAVR or TAVI after shared decision-making [1/A]; symptomatic patients above 80 or with expected survival <10 years, transfemoral TAVI if feasible [1/A]. ESC 2025 instead uses a 70-year boundary for suitable tricuspid-valve AS. [Section 3.2.4.2, e99 / PDF p28]",
           "High/prohibitive surgical-risk severe symptomatic AS: TAVI is recommended only when expected survival after TAVI exceeds 12 months with acceptable quality of life [1/A]. Predicted survival <12 months or minimal expected quality-of-life gain supports palliative care after shared decision-making [1/C-EO]. [Section 3.2.4.2, e99 / PDF p28]",
-          "Severe AR: vena contracta >0.6 cm, regurgitant volume >=60 mL/beat, regurgitant fraction >=50% or ERO >=0.3 cm2 are major criteria; chronic severe AR also requires evidence of LV dilation. Integrate the measurements rather than use a single cutoff. [Definition; Table 15, e105 / PDF p34]",
-          "Severe AR: operate for symptoms regardless of LV function, or without symptoms when LVEF <=55% and no other explanation for LV dysfunction [1/B-NR]. With LVEF >55%, LVESD >50 mm or indexed LVESD >25 mm/m2 makes surgery reasonable [2a/B-NR]. ESC 2025's class I LVEF threshold is <=50%. [Section 4.3.3, e107 / PDF p36]",
+          "Severe AR: vena contracta >0.6 cm, regurgitant volume ≥60 mL/beat, regurgitant fraction ≥50% or ERO ≥0.3 cm2 are major criteria; chronic severe AR also requires evidence of LV dilation. Integrate the measurements rather than use a single cutoff. [Definition; Table 15, e105 / PDF p34]",
+          "Severe AR: operate for symptoms regardless of LV function, or without symptoms when LVEF ≤55% and no other explanation for LV dysfunction [1/B-NR]. With LVEF >55%, LVESD >50 mm or indexed LVESD >25 mm/m2 makes surgery reasonable [2a/B-NR]. ESC 2025's class I LVEF threshold is ≤50%. [Section 4.3.3, e107 / PDF p36]",
           "Asymptomatic severe AR at low surgical risk: a progressive LVEF decline to 55%-60% across at least 3 studies, or increasing LVEDD into the >65 mm range, may justify surgery [2b/B-NR]. TAVI should not replace indicated SAVR in an operable patient with isolated severe AR [3: Harm/B-NR]. [Section 4.3.3, e107 / PDF p36]",
-          "Severe primary MR: vena contracta >=0.7 cm, regurgitant volume >=60 mL, regurgitant fraction >=50% and ERO >=0.40 cm2 are integrated severity criteria; not every criterion is present in every patient. [Definition; Table 17, e121 / PDF p50]",
-          "Primary MR: symptomatic severe disease warrants mitral-valve intervention [1/B-NR]; asymptomatic severe disease with LVEF <=60% and/or LVESD >=40 mm warrants surgery [1/B-NR]. Prefer repair over replacement for degenerative disease when a durable repair is achievable [1/B-NR]. [Section 7.2.4 and Table 17, e121,e124 / PDF pp50,53]",
-          "Asymptomatic severe primary MR with LVEF >60% and LVESD <40 mm: repair is reasonable at an expert valve centre if durable success is >95% and expected mortality <1% [2a/B-NR]. In severely symptomatic primary MR at high/prohibitive surgical risk, TEER is reasonable with favourable anatomy and life expectancy >=1 year [2a/B-NR]. [Section 7.2.4, e124 / PDF p53]",
-          "Secondary MR despite optimal HF therapy: TEER is reasonable with persistent NYHA II-IV symptoms, suitable TEE anatomy, LVEF 20%-50%, LVESD <=70 mm and PASP <=70 mmHg [2a/B-R]. The 2021 correction specifies LVESD, not LVEDD. ESC 2025 grades its selected ventricular-SMR TEER indication I/A. [Section 7.3.4, e129 / PDF p58; 2021 correction e229]",
+          "Severe primary MR: vena contracta ≥0.7 cm, regurgitant volume ≥60 mL, regurgitant fraction ≥50% and ERO ≥0.40 cm2 are integrated severity criteria; not every criterion is present in every patient. [Definition; Table 17, e121 / PDF p50]",
+          "Primary MR: symptomatic severe disease warrants mitral-valve intervention [1/B-NR]; asymptomatic severe disease with LVEF ≤60% and/or LVESD ≥40 mm warrants surgery [1/B-NR]. Prefer repair over replacement for degenerative disease when a durable repair is achievable [1/B-NR]. [Section 7.2.4 and Table 17, e121,e124 / PDF pp50,53]",
+          "Asymptomatic severe primary MR with LVEF >60% and LVESD <40 mm: repair is reasonable at an expert valve centre if durable success is >95% and expected mortality <1% [2a/B-NR]. In severely symptomatic primary MR at high/prohibitive surgical risk, TEER is reasonable with favourable anatomy and life expectancy ≥1 year [2a/B-NR]. [Section 7.2.4, e124 / PDF p53]",
+          "Secondary MR despite optimal HF therapy: TEER is reasonable with persistent NYHA II-IV symptoms, suitable TEE anatomy, LVEF 20%-50%, LVESD ≤70 mm and PASP ≤70 mmHg [2a/B-R]. The 2021 correction specifies LVESD, not LVEDD. ESC 2025 grades its selected ventricular-SMR TEER indication I/A. [Section 7.3.4, e129 / PDF p58; 2021 correction e229]",
           "Mechanical valves: use VKA [1/A]. Target INR 2.5 for a current bileaflet/single-tilting aortic valve without thromboembolic risk factors; 3.0 for mechanical mitral valves or aortic valves with additional risk factors/older-generation prostheses [1/B-NR]. [Section 11.2, e142 / PDF p71]",
           "Mechanical valve plus a separate antiplatelet indication: aspirin 75-100 mg/day may be added to VKA only when bleeding risk is low [2b/B-R]; routine aspirin is not implied. ESC 2025 specifies symptomatic atherosclerotic disease and grades that selected use IIa/B. [Section 11.2 recommendation 8, e142 / PDF p71]",
           "Mechanical On-X aortic valve without thromboembolic risk factors: INR 1.5-2.0 with continued aspirin 75-100 mg/day may be reasonable starting at least 3 months after surgery [2b/B-R]; do not generalize this to all mechanical valves. [Section 11.2 recommendation 9, e142 / PDF p71]",
@@ -11824,7 +11824,7 @@
           "IE prophylaxis is reasonable before dental procedures manipulating gingiva/periapical tissue or perforating oral mucosa for prosthetic valves, prosthetic repair material, previous IE, specified cyanotic/residual congenital lesions, or transplant valvulopathy [2a/C-LD]. Routine prophylaxis for nondental procedures without active infection is not recommended [3: No Benefit/B-NR]. [Section 2.4.2, e82 / PDF p11]",
           "Imaging/follow-up: TTE is the standard initial test; investigate discordant findings with additional imaging. With normal LV function and no symptoms, mild AS/AR/MR generally needs echo every 3-5 years, moderate disease every 1-2 years and severe disease every 6-12 months; use earlier reassessment for LV dilation, mixed lesions or new symptoms. [Ungraded general guidance; Tables 3,5, e80-e81 / PDF pp9-10]",
           "Prosthetic valves: obtain a postprocedural TTE baseline [1/B-NR]; new symptoms/signs require repeat TTE [1/C-EO] and, when dysfunction is suspected, TEE/CT/fluoroscopy even if TTE is unrevealing [1/C-LD]. Surgical bioprosthetic TTE at 5 and 10 years then annually is reasonable [2a/C-LD]. [Section 11.1.1, e137 / PDF p66]",
-          "Risk and frailty: estimate procedure-specific risk and discuss it with the patient [1/C-EO]. Frailty, irreversible organ dysfunction and procedural impediments supplement STS estimates. Corrected Table 8 uses >50% death/major morbidity at 30 days for prohibitive risk; its corrected high-risk frailty cell reads <=1 index with moderate-to-severe frailty. [Section 2.5, e85 / PDF p14; 2023 e8 and 2024 e267 corrections]",
+          "Risk and frailty: estimate procedure-specific risk and discuss it with the patient [1/C-EO]. Frailty, irreversible organ dysfunction and procedural impediments supplement STS estimates. Corrected Table 8 uses >50% death/major morbidity at 30 days for prohibitive risk; its corrected high-risk frailty cell reads ≤1 index with moderate-to-severe frailty. [Section 2.5, e85 / PDF p14; 2023 e8 and 2024 e267 corrections]",
           "Correction detail: secondary rheumatic-fever prophylaxis is distinct from dental IE prophylaxis; Table 6's penicillin V dose is 250 mg orally twice daily after the 2023 correction. This is a table regimen, not a new IE-prophylaxis dose. [Section 2.4.1: 1/C-EO; Table 6, e82 / PDF p11; 2023 e185 correction]"
         ],
         "sources": [

@@ -58,12 +58,12 @@ Pair confirmatory neuroimaging with standard laboratory exclusions. Check these 
 **Non-AD dementia bedside evaluation flow**
 
 ```flow
-Identify earliest symptom -> early falls fit PSP or PD; late falls lose localizing value (p. 981)
-Assess 6 domains -> memory, language, visuospatial, executive, motor, and autonomic (p. 982)
-Probe sleep and behavior -> check RBD, sleep apnea, and early disinhibition without amnesia (p. 982)
-Test 4-way saccades and pursuit -> vertical palsy fits PSP; horizontal abnormalities fit CBD (p. 982)
-Order imaging and baseline labs -> chemistries, CBC, vitamin B12, homocysteine, methylmalonic acid (p. 982)
-Complete infectious and endocrine screen -> check thyroid function, syphilis serology, and HIV (p. 982)
+Identify earliest symptom: early falls fit PSP or PD, whereas late falls lose localizing value (p. 981)
+Assess 6 domains: memory, language, visuospatial, executive, motor, and autonomic (p. 982)
+Probe sleep and behavior: check RBD, sleep apnea, and early disinhibition without amnesia (p. 982)
+Test 4-way saccades and pursuit: vertical palsy fits PSP; horizontal abnormalities fit CBD (p. 982)
+Order imaging and baseline labs: chemistries, CBC, vitamin B12, homocysteine, and methylmalonic acid (p. 982)
+Complete infectious and endocrine screen: check thyroid function, syphilis serology, and HIV (p. 982)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=63#p981">Hazzard p. 981–982</a></p>
@@ -271,8 +271,8 @@ No disease-modifying drugs exist for FTLD yet. Treatment targets symptoms and FT
 **FTLD subtype classification and therapy flow**
 
 ```flow
-Early personality shift or isolated language loss without early amnesia -> suspect FTLD over AD; even when MMSE stays high, test abstract reasoning and order bilateral frontotemporal imaging or FDG-PET (pp. 982, 987–989)
-Is behavioral-variant FTD (>=3 of 6 signs: disinhibition, apathy, empathy loss, repetitive acts, hyperorality, executive deficit) the dominant syndrome rather than isolated primary progressive aphasia (2+ years) (pp. 982, 987)?
+Early personality shift or isolated language loss without early amnesia: suspect FTLD over AD; even when MMSE stays high, test abstract reasoning and order bilateral frontotemporal imaging or FDG-PET (pp. 982, 987–989)
+Is behavioral-variant FTD (≥3 of 6 signs: disinhibition, apathy, empathy loss, repetitive acts, hyperorality, executive deficit) the dominant syndrome rather than isolated primary progressive aphasia (2+ years) (pp. 982, 987)?
 yes: Manage bvFTD behaviorally and consider SSRIs for compulsions or carbohydrate craving; avoid cholinesterase inhibitors (no theoretical basis and can aggravate agitation) (p. 991)
 no: Separate PPA variants: nfvPPA (mostly tau) and svPPA (TDP-43 type C) avoid cholinesterase inhibitors, whereas AD-confirmed lvPPA may use cholinesterase inhibitors (pp. 987–988, 991)
 ```

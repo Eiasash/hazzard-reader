@@ -101,14 +101,14 @@ Replace low 25-hydroxyvitamin D with cholecalciferol or ergocalciferol. Use acti
 > Current practice (not the book): Avoid routine calcitriol in non-dialysis CKD G3a to G5. Reserve analogs for severe progressive hyperparathyroidism in G4 to G5, and limit calcium-based binders.
 
 ```chart
-type: line
+type: bar
 title: CKD eGFR clinical action thresholds (mL/min/1.73 m²)
-Young-adult normal GFR (about) | 125 | p. 1278
-CKD definition cutoff (>3 mo, below) | 60 | p. 1278
-Diabetic CKD faster decline (below) | 45 | p. 1286
-Nephrology referral cutoff (below) | 30 | p. 1290
-Discuss dialysis goals (below about) | 20 | p. 1280
-Kidney failure / ESKD cutoff (below) | 15 | p. 1278
+Young normal (~) | 125 | p. 1278
+CKD cutoff (<) | 60 | p. 1278
+Diabetic drop (<) | 45 | p. 1286
+Nephrology (<) | 30 | p. 1290
+Dialysis talks (<~) | 20 | p. 1280
+ESKD cutoff (<) | 15 | p. 1278
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=83#p1277">Hazzard p. 1277–1280</a>, <a href="?chapter=83#p1286">p. 1286</a>, <a href="?chapter=83#p1290">p. 1290</a>; <a href="https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf">KDIGO CKD Guideline (2024)</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6340919/">KDIGO CKD–MBD Guideline (2017)</a>.</p>
@@ -206,7 +206,7 @@ Discuss dialysis goals early in severe AKI. Older adults starting dialysis in an
 **Acute kidney injury evaluation and management**
 
 ```flow
-Rapid creatinine rise -> compare prior values, volume status, and urine output (p. 1283)
+Rapid creatinine rise: compare prior values, volume status, and urine output (p. 1283)
 Bladder distention or outlet obstruction suspected?
 yes: place bladder catheter or relieve ureteral block with stent or nephrostomy (p. 1283)
 no: check renal ultrasound, Doppler, and urinalysis for ATN casts or cells (p. 1283)

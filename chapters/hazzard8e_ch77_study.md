@@ -223,7 +223,7 @@ HAS-BLED scores 0 to 2 as low risk and **3 to 9** as high risk. Hypertension cou
 ![Table 77-7: CHA₂DS₂-VASc and HAS-BLED scores with annual stroke rates (p. 1202)](hazzard8e_ch77_table77-7_p1202.webp)
 
 ```chart
-type: line
+type: bar
 title: Adjusted annual stroke risk by CHA2DS2-VASc score (% per year)
 Score 1 | 1.3% | p. 1202
 Score 2 | 2.2% | p. 1202
@@ -255,7 +255,7 @@ Severe native aortic stenosis and bioprosthetic valves are nonvalvular AF and ta
 
 ```flow
 Calculate CHA2DS2-VASc and HAS-BLED scores, use shared decision-making, assess frailty, cognition, liver and renal function, and drug interactions, and correct modifiable bleeding risks (pp. 1202–1203)
-Valvular AF (moderate-to-severe mitral stenosis or mechanical valve) OR nonvalvular AF meeting stroke-risk threshold (CHA2DS2-VASc >= 2 in men or >= 3 in women, Table 77-8) (p. 1203)?
+Valvular AF (moderate-to-severe mitral stenosis or mechanical valve) OR nonvalvular AF meeting stroke-risk threshold (CHA2DS2-VASc ≥ 2 in men or ≥ 3 in women, Table 77-8) (p. 1203)?
 yes: For valvular AF, prescribe warfarin regardless of CHA2DS2-VASc score (p. 1203); for eligible nonvalvular AF, prescribe a DOAC over warfarin (dosing by renal function and avoiding Child-Pugh C, or B and C for rivaroxaban), or consider LAA occlusion if chronic anticoagulation is contraindicated (pp. 1202–1203)
 no: Low stroke-risk nonvalvular AF below anticoagulation threshold: do not start routine oral anticoagulation; control modifiable cardiovascular risks and reassess CHA2DS2-VASc periodically (pp. 1202–1203)
 ```

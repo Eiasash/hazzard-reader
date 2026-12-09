@@ -213,8 +213,8 @@ HFrEF is generally defined as an EF below 40% to 50%. The textbook uses a workin
 **Heart failure evaluation and classification flow**
 
 ```flow
-Classic dyspnea or edema or age >80 atypical clues -> check BNP or NT-proBNP (nonobese BNP <100 pg/mL makes HF much less likely, whereas BNP >500 pg/mL supports HF; obesity lowers BNP) (pp. 1173–1174)
-When HF is suspected or confirmed -> obtain CXR, labs, TSH, ECG, and Doppler echo to classify LVEF <45% vs >=45% and identify precipitants (pp. 1174–1175)
+Classic dyspnea, edema, or age >80 atypical clues: check BNP or NT-proBNP (nonobese BNP <100 pg/mL makes HF much less likely; >500 pg/mL supports HF; obesity lowers BNP) (pp. 1173–1174)
+When HF is suspected or confirmed: obtain CXR, labs, TSH, ECG, and Doppler echo to classify LVEF <45% vs ≥45% and identify precipitants (pp. 1174–1175)
 Angina, significant ischemia, or surgical valve lesion in a revascularization or surgery candidate (p. 1175)?
 yes: Weigh contrast kidney risk and patient goals before coronary angiography (p. 1175)
 no: Avoid routine angiography and guide medical therapy by LVEF and care goals (p. 1175)
@@ -469,11 +469,11 @@ In a frail 73-year-old with narrow QRS, mild MR, and transplant contraindication
 **Refractory heart failure escalation flow**
 
 ```flow
-Suspected refractory HF -> verify adherence, optimal drugs, and triggers first (p. 1189)
-Persistent congestion -> try high-dose oral loops (+/- metolazone) or IV infusion (p. 1189)
-Persistent NYHA III-IV with LBBB or marked conduction delay -> consider CRT (p. 1189)
-Transplant candidate (usually <=70 to 75 y without exclusions) (p. 1190)?
-yes: Refer for heart transplant evaluation (favorable outcomes at >=65 y) (p. 1190)
+Suspected refractory HF: verify adherence, optimal drugs, and reversible triggers first (p. 1189)
+Persistent congestion: try high-dose oral loop diuretic alone or plus metolazone, or switch to continuous IV loop infusion, monitoring electrolytes closely (p. 1189)
+Persistent NYHA III–IV with LBBB or marked conduction delay: consider CRT (p. 1189)
+Transplant candidate (usually ≤70 to 75 y without exclusions) (p. 1190)?
+yes: Refer for heart transplant evaluation (favorable outcomes at ≥65 y) (p. 1190)
 no: Consider destination LVAD (even 70s to early 80s) with palliative consult, or continuous dobutamine or milrinone to palliate symptoms if LVAD is unsuitable (p. 1189)
 ```
 
@@ -738,7 +738,7 @@ Past-exam questions linked to this chapter (23): [2020 Q68](?chapter=bank&q=mcq-
 </tbody>
 </table>
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Ivabradine screening and contraindications (From Ham's 8e, p. 517)</strong></p>
-<pre data-reader-metadata="hams-visual"><code class="language-flow">Sinus &gt;70 bpm -&gt; check ivabradine safety (Ham's 8e, p. 517)
+<pre data-reader-metadata="hams-visual"><code class="language-flow">Sinus rhythm &gt;70 bpm: check ivabradine safety (Ham's 8e, p. 517)
 BP &lt;90/50, HR &lt;60, advanced liver disease, acute HF, or paced? (Ham's 8e, p. 517)
 yes: Avoid ivabradine (Ham's 8e, p. 517)
 no: Eligible; benefit seen &gt;69 y (Ham's 8e, p. 517)</code></pre>

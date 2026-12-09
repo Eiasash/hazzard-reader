@@ -91,7 +91,7 @@ Table 30-9 estimates energy using Harris-Benedict or Schofield RMR multiplied by
 | --- | --- | --- |
 | Energy (Table 30-9) | 25–30 kcal/kg/day (tends to overestimate in older/obese adults) | Stress 30–40 kcal/kg/day; sepsis 40–50 kcal/kg/day |
 | Protein (Table 30-9) | RDA 0.8 g/kg/day; minimal stress 1.0 g/kg/day | Injury/illness 1.2–1.4 g/kg/day; severe stress/sepsis 1.4–1.8 g/kg/day |
-| Macronutrients | Protein ~15%, fat < 30% (minimum >= 10%), carbohydrate 55%–70% | >= 50–100 g/day carbohydrate prevents ketosis; high-fat diets help frail patients losing weight |
+| Macronutrients | Protein ~15%, fat < 30% (minimum ≥ 10%), carbohydrate 55%–70% | ≥ 50–100 g/day carbohydrate prevents ketosis; high-fat diets help frail patients losing weight |
 | Fiber & water | Fiber 20–35 g/day (10–13 g/1000 kcal); water 1–3 L/day (~30 mL/kg/day) | Increase fiber slowly with fluid; soluble fiber lowers low-density lipoprotein (LDL) cholesterol 3%–10% |
 
 ```chart
@@ -321,9 +321,9 @@ Peripheral PN solutions are limited to less than 10% dextrose by venous toleranc
 
 | PN parameter | Limit or target | Clinical rationale |
 | --- | --- | --- |
-| Dextrose infusion rate | <= 5 mg/kg/min | Higher rates risk hyperglycemia, excess carbon dioxide, and fatty liver |
-| Lipid dose | <= 2.5 g/kg/day (or 50%–60% of nonprotein calories) | Prevents lipid overload and hepatic dysfunction |
-| Blood glucose target | <= 200 mg/dL (11.1 mmol/L) | Lower values may reduce catheter-related infection |
+| Dextrose infusion rate | ≤ 5 mg/kg/min | Higher rates risk hyperglycemia, excess carbon dioxide, and fatty liver |
+| Lipid dose | ≤ 2.5 g/kg/day (or 50%–60% of nonprotein calories) | Prevents lipid overload and hepatic dysfunction |
+| Blood glucose target | ≤ 200 mg/dL (11.1 mmol/L) | Lower values may reduce catheter-related infection |
 
 ### Special geriatric settings
 
@@ -362,26 +362,26 @@ The 2012 AGS Beers Criteria list both megestrol acetate and cyproheptadine to av
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| **>= 5% (3 mo); >= 10% (6 mo–3 yr)** | Unintentional weight loss requiring full nutritional workup | 2024 |
+| **≥ 5% (3 mo); ≥ 10% (6 mo–3 yr)** | Unintentional weight loss requiring full nutritional workup | 2024 |
 | First few days | Refeeding onset; monitor phosphate, potassium, magnesium, glucose, thiamine | 2023, 2020 |
-| BMI >= 30 kg/m² | Obesity threshold; overweight is 25–<30 kg/m² | 2021 |
+| BMI ≥ 30 kg/m² | Obesity threshold; overweight is 25–<30 kg/m² | 2021 |
 | BMI < 19 kg/m² | Underweight cutoff linked to higher mortality in old age | 2021 |
 | Albumin ~20 d; prealbumin 2–3 d | Half-lives; both drop with inflammation alone | — |
 | > 20% weight loss; albumin < 21 g/L | Severe malnutrition (transferrin < 1 g/L, lymphocytes < 800/µL) | — |
 | 5–7 days poor intake | Start nutritional support (or if > 10% weight loss) | — |
 | 25–30 kcal/kg/day | Daily maintenance energy target | — |
-| 0.8–1.5 g/kg/day protein | Baseline 0.8; older adults >= 1.0; acute illness >= 1.5 | — |
+| 0.8–1.5 g/kg/day protein | Baseline 0.8; older adults ≥ 1.0; acute illness ≥ 1.5 | — |
 | 1.5–2.0 kcal/mL | Oral nutritional supplements given between meals | — |
-| >= 75 yr | Hospitalized malnourished age group with supplement mortality benefit | — |
-| 600–800 IU/day vitamin D | 600 IU (<= 70 yr); 800 IU (> 70 yr) | — |
+| ≥ 75 yr | Hospitalized malnourished age group with supplement mortality benefit | — |
+| 600–800 IU/day vitamin D | 600 IU (≤ 70 yr); 800 IU (> 70 yr) | — |
 | 1000–1200 mg/day calcium | Daily target; upper limit 2000 mg/day (> 50 yr) | — |
 | Vitamin B12 < 200 pg/mL | Exclude B12 deficiency before giving folate alone | — |
 | Nasal tube < 30 d; gastrostomy > 4 wk | Enteral access duration threshold | — |
 | 10–30 mL/h | Starting enteral infusion rate | — |
 | Gastric residual > 500 mL | Hold enteral feeds for high gastric residual volume | — |
 | 30°–45° | Head-of-bed elevation during enteral feeding | — |
-| Dextrose < 10%; fat <= 2.5 g/kg/day | Peripheral parenteral dextrose cap; daily lipid limit | — |
-| Glucose <= 200 mg/dL (≈ 11.1 mmol/L, calculated) | Target glycemic ceiling on parenteral nutrition | — |
+| Dextrose < 10%; fat ≤ 2.5 g/kg/day | Peripheral parenteral dextrose cap; daily lipid limit | — |
+| Glucose ≤ 200 mg/dL (≈ 11.1 mmol/L, calculated) | Target glycemic ceiling on parenteral nutrition | — |
 | > 60% oral/enteral intake | Stop parenteral nutrition once oral/enteral exceeds 60% | — |
 
 <p class="section-sources">Sources: <a href="?chapter=30#p405">Hazzard pp. 405–435</a></p>

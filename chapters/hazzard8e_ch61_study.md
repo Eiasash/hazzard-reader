@@ -146,8 +146,8 @@ Higher cortical amyloid on positron emission tomography (PET) may guide prognosi
 ```chart
 type: bar
 title: Parkinsonism diagnostic and progression timelines (years)
-DLB dementia from motor onset (<=1 yr) | 1 | p. 941
-PD exclusion if gait freezing occurs (<=3 yr) | 3 | p. 941
+DLB dementia from motor onset (≤1 yr) | 1 | p. 941
+PD exclusion if gait freezing occurs (≤3 yr) | 3 | p. 941
 Supportive PD motor symptom duration (>5 yr) | 5 | p. 941
 MSA mean time to severe disability (~5 yr) | 5 | p. 942
 PD dementia (~50% develop within 10 yr) | 10 | p. 942
@@ -221,7 +221,7 @@ Candidates with severe speech, gait, cognitive impairment, or suicidal depressio
 ```flow
 Initiate PD motor therapy by age: past age 70 prefer levodopa (dopamine agonists raise confusion and hallucination risk); at age 70 or younger use levodopa or a non-ergot agonist, avoiding ergots due to fibrosis (p. 944)
 On chronic levodopa, is the dominant motor complication end-of-dose wearing-off (rather than peak-dose dyskinesia) (pp. 945–946)?
-yes: Shorten levodopa dosing intervals or add a COMT, MAO-B, or A2A agent -> if >=6 daily doses still leave dose failures, consider duodenal levodopa gel or STN/GPi DBS (p. 945)
+yes: Shorten levodopa dosing intervals or add a COMT, MAO-B, or A2A agent -> if ≥6 daily doses still leave dose failures, consider duodenal levodopa gel or STN/GPi DBS (p. 945)
 no: For peak-dose dyskinesia, lower individual levodopa doses or add amantadine 100–200 mg BID -> for refractory tremor or fluctuations without severe cognitive, gait, or suicidal exclusions, evaluate for STN/GPi DBS (pp. 946, 949)
 ```
 

@@ -317,12 +317,12 @@ One human study followed adults up to age 80. Vegetarians eating 30 g/day of pro
 **Structural kidney aging timeline across lifespan**
 
 ```flow
-Birth through adolescence -> kidneys grow vigorously with roughly 1 million nephrons and no postnatal nephrogenesis (p. 1271)
-Third decade -> kidneys reach maximum weight and volume (p. 1271)
-After fourth decade -> kidney mass declines chiefly in the cortex while relatively sparing the medulla (p. 1271)
-Fourth decade onward -> postmitotic podocyte loss exposes bare GBM, triggering segmental then global glomerulosclerosis (p. 1272)
-By age 50 -> GBM thickening and some glomerulosclerosis appear in all examined autopsies (p. 1272)
-With nephron loss -> remaining proximal tubules hypertrophy, distal tubules form diverticula, and arteriovenous shunts preserve medullary flow (p. 1272)
+Birth through adolescence: kidneys grow vigorously with roughly 1 million nephrons and no postnatal nephrogenesis (p. 1271)
+Third decade: kidneys reach maximum weight and volume (p. 1271)
+After fourth decade: kidney mass declines chiefly in the cortex while relatively sparing the medulla (p. 1271)
+Fourth decade onward: postmitotic podocyte loss exposes bare GBM, triggering segmental then global glomerulosclerosis (p. 1272)
+By age 50: GBM thickening and some glomerulosclerosis appear in all examined autopsies (p. 1272)
+With nephron loss: remaining proximal tubules hypertrophy, distal tubules form diverticula, and arteriovenous shunts preserve medullary flow (p. 1272)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=82#p1271">Hazzard pp. 1271–1275</a>; <a href="?chapter=82#book-figure-82-2">Figure 82-2</a>; KDIGO 2024 CKD guideline.</p>
@@ -533,8 +533,8 @@ Past-exam questions linked to this chapter (9):
 </tbody>
 </table>
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Age-related nephron and GFR loss timeline (From Ham's 8e, p. 555–556)</strong></p>
-<pre data-reader-metadata="hams-visual"><code class="language-flow">Age 30 -&gt; volume and nephrons fall (Ham's 8e, p. 555–556)
-Age 45–50 -&gt; loss accelerates (Ham's 8e, p. 555–556)
-Age 65–70 -&gt; GFR loss may quicken (Ham's 8e, p. 555–556)
-Age 70 -&gt; &gt;40 mL/min/1.73 m² lost; single-nephron GFR steady (Ham's 8e, p. 555–556)</code></pre>
+<pre data-reader-metadata="hams-visual"><code class="language-flow">Age 30: renal volume and nephrons begin to fall (Ham's 8e, p. 555–556)
+Age 45–50: nephron loss accelerates (Ham's 8e, p. 555–556)
+Age 65–70: GFR loss may quicken (Ham's 8e, p. 555–556)
+Age 70: &gt;40 mL/min/1.73 m² lost; single-nephron GFR stays steady (Ham's 8e, p. 555–556)</code></pre>
 </div>

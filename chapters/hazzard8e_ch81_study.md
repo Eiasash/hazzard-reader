@@ -417,13 +417,13 @@ Coronavirus disease 2019 (COVID-19) does not clearly raise SARS-CoV-2 acquisitio
 **Acute COPD exacerbation triage and therapy flow**
 
 ```flow
-Acute dyspnea, sputum volume, or purulence -> exclude pneumonia, PE, and heart failure (p. 1260)
+Acute worsening of dyspnea, sputum volume, or purulence: exclude pneumonia, PE, and heart failure (p. 1260)
 Escalate SABA (with or without ipratropium); consider nebulizer for severe dyspnea or cognitive impairment (p. 1260)
 Moderate-to-severe flare (≥2 cardinal symptoms)? (p. 1260)
 yes: Add prednisone 40 mg/day for 5 days (avoid >60 mg/day) and antibiotics for 3–7 days (p. 1261)
 no: Continue maintenance inhalers and short-acting bronchodilators without antibiotics (p. 1260)
 Titrate O2 to SaO2 >88%; use NPPV for impending respiratory failure unless contraindicated (p. 1261)
-Before discharge -> refer to PR, reconcile medications, assess O2/NIV, and review care goals (p. 1261)
+Before discharge: refer to pulmonary rehabilitation, reconcile medications, assess O2/NIV, and review care goals (p. 1261)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=81#p1236">Hazzard p. 1236</a>, <a href="?chapter=81#p1259">pp. 1259–1262</a>, <a href="?chapter=81#book-table-81-12">Table 81-12</a>, <a href="?chapter=81#book-table-81-13">Table 81-13</a>; IDSA seasonal influenza guideline 2019; GOLD 2027 report (PDF pp. 114–116, 125–129); Harrison 22e (p. 2259).</p>

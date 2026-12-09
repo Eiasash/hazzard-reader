@@ -263,11 +263,11 @@ Primary insomnia is a diagnosis of exclusion. Always evaluate secondary causes b
 - Falls
 
 ```chart
-type: line
+type: bar
 title: Sleep-disordered breathing (SDB) prevalence across older age groups (%)
-Ages 60–69 years | 32% | p. 1034
-Ages 70–79 years | 33% | p. 1034
-Ages 80–99 years | 36% | p. 1034
+60–69 | 32% | p. 1034
+70–79 | 33% | p. 1034
+80–99 | 36% | p. 1034
 ```
 
 **Primary sleep disorders: diagnosis and initial management**

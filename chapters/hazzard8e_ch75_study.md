@@ -101,21 +101,21 @@ Deferring elective referral leaves 41% of symptomatic severe AS patients >70 yea
 **Aortic stenosis evaluation and management flow**
 
 ```flow
-Grade >=3 mid-systolic or other suspicious murmur -> obtain transthoracic echocardiography (p. 1151)
+Grade ≥3 mid-systolic or other suspicious murmur: obtain transthoracic echocardiography (p. 1151)
 Severe AS with angina, syncope, or heart failure (p. 1150)?
-yes: Complete pre-replacement workup (cardiac catheterization for CAD; CT angiography for TAVR) -> if life expectancy >=1 yr, perform SAVR or TAVR (reserve BAV for bridge or palliation) (pp. 1151–1152)
+yes: Complete pre-replacement workup (cardiac catheterization for CAD; CT angiography for TAVR) -> if life expectancy ≥1 yr, perform SAVR or TAVR (reserve BAV for bridge or palliation) (pp. 1151–1152)
 no: Confirm truly asymptomatic status via supervised exercise test (contraindicated if symptomatic) -> follow serial TTE (severe: every 6–12 mo; moderate: every 1–2 yr; mild: every 3–5 yr) (p. 1151)
 ```
 
 **Aortic stenosis progression and prognosis timeline**
 
 ```flow
-Valve sclerosis (>65 yr: 25%; >75 yr: 48%) -> ~10% progress to AS within 5 yr (p. 1150)
-Mean AS progression -> jet velocity +0.3 m/s/yr; valve area -0.1 cm²/yr (p. 1150)
-Asymptomatic AS -> peer-matched survival; 50% symptom-free at 5 yr in severe AS (p. 1151)
-Symptom onset -> angina: 50% 5-yr survival; syncope: 50% 3-yr mortality (p. 1151)
-Heart failure onset -> worst prognosis with 50% mortality at 2 yr without replacement (p. 1151)
-Post-BAV dilation -> rarely >1.0 cm² and carries 10% complication risk (p. 1152)
+Valve sclerosis (>65 yr: 25%; >75 yr: 48%): ~10% progress to AS within 5 yr (p. 1150)
+Mean AS progression: jet velocity +0.3 m/s/yr; valve area −0.1 cm²/yr (p. 1150)
+Asymptomatic AS: peer-matched survival; 50% symptom-free at 5 yr in severe AS (p. 1151)
+Symptom onset: angina carries 50% 5-yr survival; syncope carries 50% 3-yr mortality (p. 1151)
+Heart failure onset: worst prognosis, with 50% mortality at 2 yr without valve replacement (p. 1151)
+Post-BAV dilation: valve area rarely >1.0 cm², with 10% complication risk (p. 1152)
 ```
 
 ```chart

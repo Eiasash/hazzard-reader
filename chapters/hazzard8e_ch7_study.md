@@ -117,7 +117,7 @@ Consider an 80-year-old with a **transient ischemic attack (TIA)** and >70% ipsi
 **Algorithm — pre-test decision before ordering carotid imaging (p. 112)**
 
 ```flow
-Older adult with TIA and >70% carotid stenosis on Doppler ultrasound (p. 112) -> Assess comorbidities, functional status, and surgical availability (p. 112)
+Older adult with TIA and >70% carotid stenosis on Doppler ultrasound: assess comorbidities, functional status, and surgical availability (p. 112)
 Would the patient consider carotid endarterectomy and benefit despite comorbidities (p. 112)?
 yes: Verify local imaging accuracy and counsel that noninvasive testing alone may require intra-arterial angiography (p. 112)
 no: Further confirmatory carotid imaging is not warranted, manage medically aligned with patient goals (p. 112)
@@ -199,7 +199,7 @@ Open by normalizing the conversation. Say: *"We're taking a step back to talk ab
 **Workflow — multistep advance care planning across visits (p. 114)**
 
 ```flow
-Normalize big-picture conversation at longitudinal visit or clinical trigger, spending <=5 minutes per concept (p. 114) -> Explore readiness, ask permission, and review existing directives (p. 114)
+Normalize big-picture conversation at longitudinal visit or clinical trigger, spending ≤5 minutes per concept (p. 114) -> Explore readiness, ask permission, and review existing directives (p. 114)
 Identify a trusted surrogate decision maker and invite them to visits (p. 114) -> Explore personal values, prior illness experiences, and acceptable quality of life (p. 114)
 Document preferences in an advance directive and retrievable medical record across care sites (p. 114)
 ```
@@ -236,7 +236,7 @@ Never assume group identity predicts individual wishes. Provide literacy- and la
 ## Book quirks
 
 - p. 110: Hazzard describes the 72% and 78% prospect-theory respondents as medical professionals, whereas Tversky and Kahneman (1981) obtained those figures from university students (while also observing the reversal in physicians and faculty).
-- p. 111: Hazzard states that up to 70% of older adults lose decision-making capacity before death, whereas Silveira et al. (2010) found that 42.5% of decedents aged >=60 years required end-of-life decisions and 70.3% of that subgroup lacked capacity.
+- p. 111: Hazzard states that up to 70% of older adults lose decision-making capacity before death, whereas Silveira et al. (2010) found that 42.5% of decedents aged ≥60 years required end-of-life decisions and 70.3% of that subgroup lacked capacity.
 - p. 112: Table 7-1 misprints a cross-reference to Table 7-2 for defining normal values, whereas Table 7-2 actually presents carotid imaging accuracy.
 - p. 113: Running text prints a self-referential cross-reference "(see Chapter 7)" inside Chapter 7.
 - p. 114: Running text refers readers to Table 7-4 for VitalTalk communication training videos, which are omitted from Table 7-4.
@@ -256,15 +256,15 @@ Never assume group identity predicts individual wishes. Provide literacy- and la
 
 | Number | What it means | Asked? |
 | :--- | :--- | :--- |
-| >=17 years | Competence presumption and Dying Patient Act minimum signing age | 2026, 2025, 2023, 2021, 2020 |
-| **<=6 months** | Dying patient cutoff: incurable life expectancy despite treatment | 2026, 2024, 2022 |
-| <=2 weeks | Final-stage dying patient cutoff with multi-organ failure | 2026 |
+| ≥17 years | Competence presumption and Dying Patient Act minimum signing age | 2026, 2025, 2023, 2021, 2020 |
+| **≤6 months** | Dying patient cutoff: incurable life expectancy despite treatment | 2026, 2024, 2022 |
+| ≤2 weeks | Final-stage dying patient cutoff with multi-organ failure | 2026 |
 | 2 witnesses | Disinterested, non-proxy witnesses for Dying Patient Act forms | 2025, 2021 |
 | 2 criteria | Cumulative "close person" test: devotion plus continuous contact | 2025 |
-| <=3 business days | Routine Administrator General approval for medical EPOA activation | 2024 |
+| ≤3 business days | Routine Administrator General approval for medical EPOA activation | 2024 |
 | 5 years | Maximum Dying Patient Act document validity before renewal | 2021 |
-| >=18 years | Minimum age for Medical-only EPOA (Form D) | — |
-| <=5 min | Typical time per ACP step across 4 steps | — |
+| ≥18 years | Minimum age for Medical-only EPOA (Form D) | — |
+| ≤5 min | Typical time per ACP step across 4 steps | — |
 | 70%–99% | Symptomatic carotid stenosis cutoff needing confirmatory angiography | — |
 | 89% / 84% | Carotid DUS sensitivity / specificity (+LR 5.6, −LR 0.13) | — |
 | 95% / 93% | Contrast-enhanced MRA sensitivity / specificity (+LR 13, −LR 0.06) | — |

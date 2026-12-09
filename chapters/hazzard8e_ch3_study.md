@@ -140,7 +140,7 @@ High-dose and adjuvanted influenza vaccines improve immune responses in older ad
 
 | Vaccine or target | Immune mechanism and key trial finding |
 | --- | --- |
-| Varicella-zoster virus | Declining cell-mediated control allows reactivation; live-vaccine protection fell sharply with age. Adjuvanted recombinant vaccine cut shingles by 97% (age >= 50) and 90% (age >= 70), also reducing postherpetic neuralgia. |
+| Varicella-zoster virus | Declining cell-mediated control allows reactivation; live-vaccine protection fell sharply with age. Adjuvanted recombinant vaccine cut shingles by 97% (age ≥ 50) and 90% (age ≥ 70), also reducing postherpetic neuralgia. |
 | Pneumococcus | Polysaccharide triggers direct B-cell responses; protein conjugation recruits T-cell help and memory. The Dutch Community-Acquired Pneumonia Immunization Trial in Adults (CAPiTA) showed fewer vaccine-type pneumonia and invasive cases with the 13-valent conjugate vaccine before routine childhood vaccination. |
 | Coronavirus disease 2019 (COVID-19) | Severe illness features stronger inflammatory responses, though clinical studies vary widely. Original messenger RNA (mRNA) vaccine trials demonstrated protection, neutralizing antibodies, and T-cell responses in older adults for the studied strains and follow-up periods. |
 

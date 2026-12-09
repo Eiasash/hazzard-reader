@@ -425,7 +425,7 @@ Routine follow-up every 1 to 3 months checks logs, lows, cognition, function, we
 **Basal insulin initiation and titration flow**
 
 ```flow
-Noninsulin agents inadequate for goal -> initiate once-daily basal insulin (p. 1581)
+When noninsulin agents are inadequate for goal: initiate once-daily basal insulin (p. 1581)
 Use long-acting basal analog for low nocturnal hypoglycemia risk (p. 1581)
 Start low at 0.1–0.2 units/kg/day (10–20 units) with education (p. 1581)
 Titrate 2–5 units every 3–5 days (7 days for long-acting analogs) (p. 1582)

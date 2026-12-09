@@ -126,7 +126,7 @@ In the last 3 months of life, **proxy prognostic understanding lowered burdensom
 **Algorithm — surrogate decision-making hierarchy for an incapacitated patient (p. 1092–1093)**
 
 ```flow
-Patient lacks decision-making capacity from advanced dementia or delirium (p. 1092) -> Review written advance directive and prior patient-surrogate conversations (p. 1093)
+When patient lacks decision-making capacity from advanced dementia or delirium: review written advance directive and prior patient-surrogate conversations (pp. 1092–1093)
 Applicable advance directive resolves the clinical choice (p. 1093)?
 yes: Honor the documented advance directive preferences and educate family proactively on future illness stages (p. 1093)
 no: Apply substituted judgment ("What would they choose?"), or best-interest standard only if wishes cannot be inferred; consult medical center administration if ethical conflict persists (p. 1093)
@@ -142,11 +142,11 @@ In Israel, three statutes govern informed consent, surrogate authority, and end-
 | --- | --- | --- |
 | Patient's Rights Law (1996) | Temporary medical decision-maker valid **6 months** for urgent care (§14) | Informed consent requires disclosing diagnosis, prognosis, risks, benefits, and alternatives (§13); withholding info for serious harm needs ethics committee approval. |
 | Legal Capacity Law (1962, Ch. 2-1) | Enduring or medical power of attorney (POA; §32); unfiled medical POA valid **1 year** | Follows four-step ladder (prior directives, current wishes, prior worldview, best interest); does not authorize Dying Patient Law actions. |
-| Dying Patient Law (2005) | Dying patient **<=6 months** (§8(a)); final stage **<=2 weeks** (§8(b)); capacity age **17** (§6); AD/POA binding **5 years** (renewable, §§34, 39) | Bans active euthanasia, assisted suicide, and stopping continuous treatment; allows withholding or non-renewal of cyclic treatment (§§19–21). |
+| Dying Patient Law (2005) | Dying patient **≤6 months** (§8(a)); final stage **≤2 weeks** (§8(b)); capacity age **17** (§6); AD/POA binding **5 years** (renewable, §§34, 39) | Bans active euthanasia, assisted suicide, and stopping continuous treatment; allows withholding or non-renewal of cyclic treatment (§§19–21). |
 
 ### Discussing prognosis in multimorbidity
 
-Multimorbidity makes survival harder to predict than metastatic cancer. One study surveyed frail older adults (mean age 73, >=1 instrumental activity of daily living [IADL] need). None had a prior talk, yet **over 50% wanted to discuss prognosis** (60% agreed, 40% declined).
+Multimorbidity makes survival harder to predict than metastatic cancer. One study surveyed frail older adults (mean age 73, ≥1 instrumental activity of daily living [IADL] need). None had a prior talk, yet **over 50% wanted to discuss prognosis** (60% agreed, 40% declined).
 
 Always ask permission before sharing prognostic estimates. Prognosis guides clinical decisions on chronic disease targets, cancer screening, dialysis, and ACP. It also supports personal planning for finances, housing or long-term care, and family time.
 
@@ -209,7 +209,7 @@ Frame careful hand feeding as active comfort-focused care. Clarify that it never
 
 International guidance lets surrogates decline artificial nutrition via ADs. In contrast, **Israel's Dying Patient Law (§§16–17) mandates food and fluids** as accompanying treatment. This rule applies to non-final-stage dying patients, even against a prior AD. The Ministry of Health (MoH) National Panel (11.08.2016) prefers slow multidisciplinary oral feeding without automatic PEG obligation.
 
-Artificial feeding may be avoided when there is clear medical contraindication or harm. PEG placement is prohibited during acute illness or the <=2-week final stage. Meanwhile, MoH Circular 30/2009 covers 24/7 home palliative and hospice care in the health-fund basket. Eligible diagnoses include cancer and end-stage heart, lung, liver, kidney, stroke, and advanced neurodegenerative disease.
+Artificial feeding may be avoided when there is clear medical contraindication or harm. PEG placement is prohibited during acute illness or the ≤2-week final stage. Meanwhile, MoH Circular 30/2009 covers 24/7 home palliative and hospice care in the health-fund basket. Eligible diagnoses include cancer and end-stage heart, lung, liver, kidney, stroke, and advanced neurodegenerative disease.
 
 ### End-of-life preferences beyond resuscitation
 
@@ -248,8 +248,8 @@ Revisit preferences as health evolves, and include surrogates so they grasp **nu
 | 3rd | Hearing loss rank among chronic conditions; speak slower, never shout | — |
 | 6 months | Temporary decision-maker validity (Patient's Rights Law §14) | — |
 | 1 year | Unfiled medical POA validity (Legal Capacity Law §32; 4-step ladder) | — |
-| <=6 months | Dying patient prognosis cutoff (Dying Patient Law, 2005) | — |
-| <=2 weeks | Final-stage cutoff; food/fluids mandatory unless <=2 weeks or contraindicated | — |
+| ≤6 months | Dying patient prognosis cutoff (Dying Patient Law, 2005) | — |
+| ≤2 weeks | Final-stage cutoff; food/fluids mandatory unless ≤2 weeks or contraindicated | — |
 | 17 years | Minimum age for medical capacity (Dying Patient Law, 2005) | — |
 | 5 years | Advance directive and POA validity (Dying Patient Law, 2005) | — |
 | 24/7 | Home hospice care basket (MoH Circular 30/2009) | — |

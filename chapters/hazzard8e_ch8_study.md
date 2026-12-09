@@ -30,9 +30,9 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 
 | Office screen (minutes [min]) | Procedure and failure rule | Positive / negative likelihood ratio (LR) |
 | --- | --- | --- |
-| Single question (< 1 min) | "Do you have difficulty hearing?" (or "Do you think you have a hearing loss?"); yes fails | Loss >= 25 or > 30 decibels (dB): 2.5 / 0.40; > 40 dB: 3.0 / 0.26 |
-| AudioScope 3 (1–2 min) | 60-dB pretone, then 500, 1,000, 2,000, and 4,000 hertz (Hz) at 40 dB; fail if missing 1,000 or 2,000 Hz in both ears or both in one ear | Loss >= 25 or > 30 dB: 3.1–5.8 / 0.20–0.40; > 40 dB: 3.4 / 0.05 |
-| Whispered voice (1 min) | Stand behind patient, occlude opposite ear, whisper 3–6 random items at 15–61 centimeters (cmches); fail if < half repeated | Loss >= 25 or > 30 dB: 5.1 / 0.03 |
+| Single question (< 1 min) | "Do you have difficulty hearing?" (or "Do you think you have a hearing loss?"); yes fails | Loss ≥ 25 or > 30 decibels (dB): 2.5 / 0.40; > 40 dB: 3.0 / 0.26 |
+| AudioScope 3 (1–2 min) | 60-dB pretone, then 500, 1,000, 2,000, and 4,000 hertz (Hz) at 40 dB; fail if missing 1,000 or 2,000 Hz in both ears or both in one ear | Loss ≥ 25 or > 30 dB: 3.1–5.8 / 0.20–0.40; > 40 dB: 3.4 / 0.05 |
+| Whispered voice (1 min) | Stand behind patient, occlude opposite ear, whisper 3–6 random items at 15–61 centimeters (cmches); fail if < half repeated | Loss ≥ 25 or > 30 dB: 5.1 / 0.03 |
 | Questionnaires (2 min) | Hearing Handicap Inventory for the Elderly–Screening Version (HHIE-S), Hearing Self-Assessment Questionnaire (HSAQ), Revised Five Minute test (10–15 items) | HHIE-S: 3.5 and 3.1 / 0.52 and 0.43; less accurate for mild loss |
 
 **Simple office hearing screens perform well.** A 2011 review compared asking about hearing and a 60-cm whisper test against questionnaires and tone-emitting otoscopes. Both simple checks detected hearing loss at similar rates.
@@ -57,7 +57,7 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 
 **In hospital, monitor food intake rather than serum proteins.** Hospital malnutrition increases mortality, delayed recovery, and nursing-home placement. The most practical assessment is nurses' daily meal intake percentage or formal calorie counts.
 
-**Serum proteins fall with inflammation, and nursing homes track rapid weight shifts.** Hazzard notes albumin (half-life about 18 days) may reflect baseline status. Prealbumin (half-life about 2 days) may reflect treatment response, though inflammation lowers both acutely. In nursing homes, >= 5% weight loss or gain in 30 days, or >= 10% in 180 days, triggers evaluation.
+**Serum proteins fall with inflammation, and nursing homes track rapid weight shifts.** Hazzard notes albumin (half-life about 18 days) may reflect baseline status. Prealbumin (half-life about 2 days) may reflect treatment response, though inflammation lowers both acutely. In nursing homes, ≥ 5% weight loss or gain in 30 days, or ≥ 10% in 180 days, triggers evaluation.
 
 > Current practice (not the book): Albumin and prealbumin are negative acute-phase reactants with poor sensitivity and specificity and are not recommended as malnutrition indicators.
 
@@ -88,7 +88,7 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 **Algorithm — annual fall screening and multifactorial evaluation (p. 120)**
 
 ```flow
-Ask three fall-screening questions annually: injurious fall, >=2 falls in past year, or fear of falling (p. 120)
+Ask three fall-screening questions annually: injurious fall, ≥2 falls in past year, or fear of falling (p. 120)
 Any screening question positive (p. 120)?
 yes: Perform multifactorial evaluation (gait, balance, chair stand, TUG, vision, orthostatic BP, medications, footwear, home safety, FRAX) (p. 121)
 no: Continue routine care and repeat fall screening annually (p. 120)
@@ -102,16 +102,16 @@ no: Continue routine care and repeat fall screening annually (p. 120)
 
 | Test (time) | Protocol | Cutoff and clinical meaning |
 | --- | --- | --- |
-| Timed Up and Go (TUG) | Rise from armchair, walk 3 meters, turn, walk back, sit | >= 12 seconds flags fall risk; Table 8-3 gives 88% sensitivity and 94% specificity at > 15 seconds |
+| Timed Up and Go (TUG) | Rise from armchair, walk 3 meters, turn, walk back, sit | ≥ 12 seconds flags fall risk; Table 8-3 gives 88% sensitivity and 94% specificity at > 15 seconds |
 | Gait speed | Time a 10-meter walk | > 13 seconds (< 0.8 meters/second) doubles recurrent fall odds (LR 2.0, 95% confidence interval [CI] 1.5–2.7) |
 | Short Physical Performance Battery (SPPB; 5–7 min) | Combines chair stands, standing balance, and gait speed | Scored 0 (worst) to 12 (best) |
-| Functional reach (2 min) | Measure forward reach distance | Adjusted odds of > 2 falls in 6 months: 8.1 if unable, 4.0 if <= 15 cm, 2.0 if 15 to < 25 cm |
+| Functional reach (2 min) | Measure forward reach distance | Adjusted odds of > 2 falls in 6 months: 8.1 if unable, 4.0 if ≤ 15 cm, 2.0 if 15 to < 25 cm |
 
 ```chart
 type: bar
 title: Functional reach adjusted odds ratio for >2 falls in 6 months
 Reach 15 to <25 cm | 2.0 | p. 121
-Reach <=15 cm | 4.0 | p. 121
+Reach ≤15 cm | 4.0 | p. 121
 Unable to reach | 8.1 | p. 121
 ```
 
@@ -153,7 +153,7 @@ Unable to reach | 8.1 | p. 121
 | General Practitioner Assessment of Cognition (GPCOG; 2–5 min patient, 1–3 min informant) | 96% / 62% | Low education bias; indeterminate score needs informant input; informant section alone has low specificity |
 | Brief Alzheimer Screen (BAS; < 5 min) | 92% / 97% | No visual tasks; hard for clinicians to recall items; insensitive to mild cognitive impairment (MCI) |
 | Mini-Mental State Examination (MMSE; 7–10 min) | Not listed | Requires purchase; affected by education and age |
-| Montreal Cognitive Assessment (MoCA; 10–15 min) | Not listed | Designed for MCI; requires paid certification; bias with <= 12 years schooling |
+| Montreal Cognitive Assessment (MoCA; 10–15 min) | Not listed | Designed for MCI; requires paid certification; bias with ≤ 12 years schooling |
 | Rowland Universal Dementia Assessment Scale (RUDAS; 10 min) | 89% / 98% | Easily translated for diverse groups; needs in-person testing and education adjustment for cube drawing |
 
 **In hospital, evaluate mental status against baseline.** Older adults are highly vulnerable to delirium. Screen on admission and periodically during hospitalization. The Confusion Assessment Method (CAM), including an intensive care unit (ICU) version, assesses four core features:
@@ -230,16 +230,16 @@ Unable to reach | 8.1 | p. 121
 | Criterion | Cutoff / definition |
 | --- | --- |
 | Shrinking | Unintentional loss > 4.5 kilograms (kg) or 5% in past year, or BMI < 19 kg/m² |
-| Weakness (lowest 20% grip strength) | Men: <= 29 kg (BMI <= 24), <= 30 kg (BMI 24–28), <= 32 kg (BMI > 28); Women: <= 17 kg (BMI <= 26), <= 18 kg (BMI 26–29), <= 21 kg (BMI > 29) |
+| Weakness (lowest 20% grip strength) | Men: ≤ 29 kg (BMI ≤ 24), ≤ 30 kg (BMI 24–28), ≤ 32 kg (BMI > 28); Women: ≤ 17 kg (BMI ≤ 26), ≤ 18 kg (BMI 26–29), ≤ 21 kg (BMI > 29) |
 | Exhaustion | Answer of 2 or 3 (3–4 days or most of week) to "everything was an effort" or "could not get going" |
-| Slowness (4.6-meter [15-foot] walk) | >= 7 seconds (men <= 173 cm, women <= 159 cm); >= 6 seconds (taller men and women) |
+| Slowness (4.6-meter [15-foot] walk) | ≥ 7 seconds (men ≤ 173 cm, women ≤ 159 cm); ≥ 6 seconds (taller men and women) |
 | Low activity | Minnesota Leisure Time Activity < 383 kilocalories/week (men) or < 270 kilocalories/week (women) |
 
 **A Vulnerable Elders Survey-13 (VES-13) score of 3 or more signals vulnerability.** Scored up to 10 points, 3 or more carried 4.2 times the 2-year risk of death or decline.
 
 **VES-13 points come from age, health, physical tasks, and daily activities.** Points accumulate across three groups:
 
-- Age 75–84 scores 1, age >= 85 scores 3, and fair or poor health scores 1.
+- Age 75–84 scores 1, age ≥ 85 scores 3, and fair or poor health scores 1.
 - Six physical tasks give up to 2 points: stooping, lifting 4.5 kg, reaching, small objects, 400-meter walk, heavy housework.
 - Health-related difficulty with shopping, money, walking across a room, light housework, or bathing scores 4 points.
 
@@ -337,8 +337,8 @@ Monitor progress via CGA team or primary care (p. 130) -> Reevaluate and revise 
 - p121 prints "Beer's Criteria" instead of "Beers Criteria".
 - Table 8-4 (p122) prints "GPCOC" instead of "GPCOG".
 - p123 prints "days backward" instead of "months backward from December" for the Ultra-Brief 2-Item Screen (UB-2).
-- p123 prints PHQ-9 > 10 (rather than >= 10) and states caregivers can complete the clinician-rated Cornell Scale.
-- Table 8-5 (p125) prints slowness cutoffs as "<= 0.7 s" and "<= 6 s" / "<= 7 s" (instead of >= 7 s and >= 6 s), omits grip-strength units (kg), and leaves superscript "a" unreferenced.
+- p123 prints PHQ-9 > 10 (rather than ≥ 10) and states caregivers can complete the clinician-rated Cornell Scale.
+- Table 8-5 (p125) prints slowness cutoffs as "≤ 0.7 s" and "≤ 6 s" / "≤ 7 s" (instead of ≥ 7 s and ≥ 6 s), omits grip-strength units (kg), and leaves superscript "a" unreferenced.
 - p130 omits the word "no" in summarizing the 29-trial inpatient CGA meta-analysis, printing that there were benefits on mortality, dependence, cognition, or length of stay.
 
 ## Key numbers
@@ -360,18 +360,18 @@ Monitor progress via CGA team or primary care (p. 130) -> Reevaluate and revise 
 | 40 dB (1, 2 kHz) | AudioScope 3 hearing screen fail; refer for audiometry | — |
 | > 4% in 1 yr | Weight loss threshold requiring evaluation | — |
 | 5% / 30 d; 10% / 180 d | Nursing-home weight change requiring evaluation | — |
-| >= 6 d/yr | Urinary leakage frequency screening positive for continence | — |
-| >= 2 falls/yr | Annual fall count best predicting future injury | — |
-| >= 12 sec | Timed Up and Go fall-risk cutoff (World Falls: > 15 sec) | — |
+| ≥ 6 d/yr | Urinary leakage frequency screening positive for continence | — |
+| ≥ 2 falls/yr | Annual fall count best predicting future injury | — |
+| ≥ 12 sec | Timed Up and Go fall-risk cutoff (World Falls: > 15 sec) | — |
 | < 0.8 m/s | Gait speed (> 13 s per 10 m) raising fall risk | — |
 | < 10 M; < 9 F | 30-sec chair stand low norm (ages 80–84) | — |
 | 0–12 pts | Short Physical Performance Battery score range | — |
-| <= 10 min | Brief cognitive screen duration (Mini-Cog, MIS, GPCOG, RUDAS) | — |
-| >= 10 | PHQ-9 depression screen cutoff (88% sensitivity/specificity) | — |
-| >= 6 | Cornell Scale depression cutoff in dementia | — |
-| >= 3 of 5 | Physical Frailty Phenotype frailty cutoff (1–2 prefrail) | — |
-| >= 6–7 sec / 4.6 m | Slow walking speed criterion in Frailty Phenotype | — |
-| >= 3 of 10 | Vulnerable Elders Survey-13 (VES-13) vulnerability cutoff | — |
+| ≤ 10 min | Brief cognitive screen duration (Mini-Cog, MIS, GPCOG, RUDAS) | — |
+| ≥ 10 | PHQ-9 depression screen cutoff (88% sensitivity/specificity) | — |
+| ≥ 6 | Cornell Scale depression cutoff in dementia | — |
+| ≥ 3 of 5 | Physical Frailty Phenotype frailty cutoff (1–2 prefrail) | — |
+| ≥ 6–7 sec / 4.6 m | Slow walking speed criterion in Frailty Phenotype | — |
+| ≥ 3 of 10 | Vulnerable Elders Survey-13 (VES-13) vulnerability cutoff | — |
 | CFS 9: < 6 mo | Terminally ill life expectancy without severe frailty | — |
 | RR 1.06; RR 0.80 | Inpatient CGA raises home living (1.06), cuts nursing home (0.80) | — |
 

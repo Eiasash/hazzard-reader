@@ -211,11 +211,11 @@ Stress testing for **coronary heart disease (CHD)** requires age-aware interpret
 | Resting to peak A-V O₂ extraction | 5.5 to 13.5 vol% | 6.7 to 13.4 vol% |
 
 ```chart
-type: line
+type: bar
 title: Peak upright exercise cardiac index across healthy age groups (L/m²/min)
-Age <40 years (mean) | 9.3 | p. 1126
-Age 40–60 years (mean) | 8.2 | p. 1126
-Age >60 years (mean) | 5.8 | p. 1126
+<40 (mean) | 9.3 | p. 1126
+40–60 (mean) | 8.2 | p. 1126
+>60 (mean) | 5.8 | p. 1126
 ```
 
 ![Figure 73-9: Exercise LV end-diastolic volume and stroke volume index fall steeply past age 60 (p. 1128)](hazzard8e_ch73_figure-73-9_p1128.webp)
@@ -269,9 +269,9 @@ In stiff aged arteries, larger reflected waves arrive early in **late systole** 
 **Pathway — large-artery stiffening to systolic hypertension and end-organ vulnerability (p. 1129–1131)**
 
 ```flow
-Elastin fragmentation, cross-linked collagen, and medial calcification stiffen conduit arteries -> pulse-wave velocity doubles and augmentation index quadruples from age 20 to 80 (p. 1129–1131)
-Reflected waves arrive early in late systole before aortic valve closure -> systolic BP, pulse pressure, and LV afterload rise while diastolic BP and coronary perfusion fall (p. 1130–1131)
-Loss of proximal aortic buffering sends pulsatile stress to cerebral and renal microvessels -> predisposes to systolic hypertension, LV hypertrophy, HFpEF, stroke, renal disease, and frailty (p. 1131)
+Elastin fragmentation, cross-linked collagen, and medial calcification stiffen conduit arteries, doubling pulse-wave velocity and quadrupling augmentation index from age 20 to 80 (pp. 1129–1131)
+Reflected waves arrive early in late systole before aortic valve closure, raising systolic BP, pulse pressure, and LV afterload while lowering diastolic BP and coronary perfusion (pp. 1130–1131)
+Loss of proximal aortic buffering sends pulsatile stress to cerebral and renal microvessels, predisposing to systolic hypertension, LV hypertrophy, HFpEF, stroke, renal disease, and frailty (p. 1131)
 ```
 
 ### Systemic stiffness and clinical interventions

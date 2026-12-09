@@ -106,7 +106,7 @@ Older adults with PM or DM have worse outcomes. In a 79-patient cohort (29% aged
 
 **Polymyositis and dermatomyositis outcomes by age group**
 
-| Outcome in 79-patient PM/DM cohort | Age >=65 years (29%) | Age <65 years |
+| Outcome in 79-patient PM/DM cohort | Age ≥65 years (29%) | Age <65 years |
 | :--- | :--- | :--- |
 | Esophageal dysfunction | 35% | 16% |
 | Bacterial pneumonia | 21% | 5% |
@@ -202,7 +202,7 @@ Three late-onset proximal dystrophies show normal or mild CK elevation, nonspeci
 | :--- | :--- | :--- |
 | **Facioscapulohumeral dystrophy (FSHD)** | Autosomal dominant; confirmed by blood genetic testing | Facial weakness (sparing extraocular and pharyngeal muscles) descending to scapular winging and pelvic girdle; early tibialis anterior weakness, sensorineural hearing loss, retinal vasculopathy |
 | **Oculopharyngeal muscular dystrophy (OPMD)** | Autosomal dominant (complete penetrance); polyalanine mutation in poly(A)-binding protein nuclear 1 (*PABPN1*) | Bilateral (possibly asymmetric) ptosis and dysphagia preceding late proximal limb weakness; filamentous intranuclear inclusions; treated with ptosis repair and cricopharyngeal myotomy |
-| **Limb-girdle muscular dystrophy (LGMD)** | Autosomal dominant (incomplete penetrance) or recessive across >=19 genes (calpain 3, caveolin, dysferlin, lamin, sarcoglycans, telethonin) | Scapular and pelvic girdle weakness (legs earlier and worse than arms); dysrhythmia or contractures suggest laminopathy |
+| **Limb-girdle muscular dystrophy (LGMD)** | Autosomal dominant (incomplete penetrance) or recessive across ≥19 genes (calpain 3, caveolin, dysferlin, lamin, sarcoglycans, telethonin) | Scapular and pelvic girdle weakness (legs earlier and worse than arms); dysrhythmia or contractures suggest laminopathy |
 
 **Late-onset mitochondrial myopathy** causes insidious proximal lower-limb weakness and fatigability with mildly elevated CK and a myopathic EMG. Muscle biopsy demonstrates excessive ragged red fibers from exaggerated age-related accumulation of mitochondrial deoxyribonucleic acid (mtDNA) mutations.
 
@@ -240,7 +240,7 @@ The **2012 EULAR/ACR provisional criteria** require age 50 years or older, bilat
 | Absence of RF or anti-CCP | +2 |
 | Hip pain or limited range of motion | +1 |
 | Absence of other joint involvement | +1 |
-| Ultrasound abnormalities in >=1 shoulder plus >=1 hip, or both shoulders | +1 each (max +2) |
+| Ultrasound abnormalities in ≥1 shoulder plus ≥1 hip, or both shoulders | +1 each (max +2) |
 
 ### Treatment and tapering
 
@@ -308,7 +308,7 @@ The **1990 ACR criteria** (94% sensitivity, 91% specificity) classify GCA when a
 - Westergren ESR 50 mm/h or higher
 - Abnormal artery biopsy
 
-> Current practice (not the book): 2022 ACR/EULAR criteria require age >=50 and >=6 points. Biopsy or ultrasound halo scores +5; ESR >=50 mm/h, CRP >=10 mg/L, or sudden vision loss scores +3. Clinical or imaging items add +2.
+> Current practice (not the book): 2022 ACR/EULAR criteria require age ≥50 and ≥6 points. Biopsy or ultrasound halo scores +5; ESR ≥50 mm/h, CRP ≥10 mg/L, or sudden vision loss scores +3. Clinical or imaging items add +2.
 
 ### Treatment and steroid-sparing therapy
 

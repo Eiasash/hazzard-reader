@@ -285,7 +285,7 @@ Moderate to heavy exudate or wound cavity? (p. 694)
 yes: Use foam, hydrofiber, or cavity alginate (avoid alginate in low exudate) (p. 694)
 no: Use transparent film (minimal) or hydrocolloid (low to moderate) (p. 693)
 Moist care re-epithelializes up to 40% faster; change hydrocolloids or foams every 3–5 days (p. 693)
-Full-thickness bioburden -> add cadexomer iodine, silver, honey, or PHMB (p. 697)
+If full-thickness bioburden is present: add cadexomer iodine, silver, honey, or PHMB (p. 697)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=46#p692">Hazzard p. 692–694</a>, <a href="?chapter=46#p697">p. 697</a>; WHS Guidelines, 2023 (3.5, 4.5); <a href="https://www.flenhealth.com/faq/flaminal-faq">Flaminal FAQ</a>; <a href="https://polymem.com/wp-content/uploads/2025/06/IFU-5930-PolyMem-Pad-or-Roll-Dressing-NLDEGKPLSLPTHEITARTHKOZHSKFRESEN.pdf">PolyMem Instructions for Use</a>.</p>
@@ -370,7 +370,7 @@ Recurrence ranges from 30% to 70% and is higher in younger paraplegic patients t
 **Pressure injury debridement decision flow**
 
 ```flow
-Lower-extremity injury -> verify arterial supply before debridement (p. 696)
+For lower-extremity injury: verify arterial supply before debridement (p. 696)
 Stable dry eschar on heel or ischemic limb without infection (p. 688)?
 yes: Leave stable dry eschar intact as a biological cover; do not remove or debride, and monitor closely for infection (p. 688)
 no: Debridement indicated: use urgent surgical or sharp debridement for sepsis, advancing cellulitis, extensive necrosis, infected bone, or unclear tunneling; otherwise use enzymatic collagenase (avoid iodine or silver) or autolytic care, then consider NPWT on clean beds with poor granulation (pp. 696–697)
