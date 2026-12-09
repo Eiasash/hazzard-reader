@@ -124,14 +124,16 @@ body #panel #notebookChapterList .nb-chapter-preview,body #panel #notebookChapte
 body #panel #notebookChapterList .nb-chapter-summary {display:flex;gap:10px;align-items:center}
 .nb-chapter-summary>strong {flex:1}
 #notebookChapterList .nb-chapter-summary>.ic {color:var(--accent)}
-#panel [data-pane=notebook] .nb-highlight .nb-quote {white-space:normal}
-body #panel :is(#notebookChapterList,#notebookSearchResults) .nb-highlight .nb-quote-text {
-  display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;
-  overflow-wrap:break-word;line-height:1.4;
+body #panel :is(#notebookChapterList,#notebookSearchResults) :is(.nb-highlight,.nb-place-row) > .nb-quote {
+  position:relative;box-sizing:border-box;min-inline-size:0;padding-inline-start:1.3em;text-align:start;
 }
-#panel [data-pane=notebook] .nb-highlight .nb-quote-text::before {
-  content:'';display:inline-block;width:.65em;height:.65em;border-radius:50%;
-  background:var(--quote-colour,var(--accent));border:1px solid var(--control);margin-inline-end:7px;
+body #panel :is(#notebookChapterList,#notebookSearchResults) :is(.nb-quote-text,.nb-history-quote) {
+  display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;
+  white-space:normal;overflow-wrap:normal;word-break:normal;hyphens:none;text-overflow:ellipsis;line-height:1.4;
+}
+body #panel [data-pane=notebook] :is(.nb-highlight,.nb-place-row) > .nb-quote::before {
+  content:'';position:absolute;inset-inline-start:1px;inset-block-start:.8em;width:.65em;height:.65em;border-radius:50%;
+  background:var(--quote-colour,var(--accent));border:1px solid var(--control);
 }
 body #markBar #highlightEditor .mark-row>button {
   display:inline-flex;gap:5px;align-items:center;justify-content:center;
@@ -149,12 +151,14 @@ body #reader #copy table :is(td,th),body #tableViewer table :is(td,th) {
   font-size:.9em; line-height:1.4; padding:4px 6px; height:auto;min-height:0;vertical-align:top;
 }
 @media(max-width:640px){
+  body #reader #copy .table-wrap>table:not(.phone-records) :is(td,th) {overflow-wrap:anywhere}
   body #reader #copy .table-wrap:has(>table.phone-records) {overflow:visible;border:0}
   body #reader #copy table.phone-records,body #reader #copy table.phone-records :is(tbody,tfoot,tr,td,th) {
     display:block;width:100%!important;min-width:0!important;box-sizing:border-box;
   }
-  body #reader #copy table.phone-records :is(thead,.phone-record-head,colgroup) {display:none}
-  body #reader #copy table.phone-records tr:not(.phone-record-head) {
+  body #reader #copy table.phone-records :is(thead,.phone-record-head,.phone-record-empty,colgroup),
+  body #reader #copy table.phone-records tr:not(:has(> :is(td,th):not(.phone-record-empty))) {display:none}
+  body #reader #copy table.phone-records tr:not(.phone-record-head,.phone-record-group) {
     margin:0 0 8px;padding:8px 10px;border:1px solid var(--rule);border-radius:8px;background:var(--surface);
   }
   body #reader #copy table.phone-records :is(td,th) {
@@ -163,6 +167,9 @@ body #reader #copy table :is(td,th),body #tableViewer table :is(td,th) {
   }
   body #reader #copy table.phone-records tr>:not(:first-child)[data-field]::before {content:attr(data-field) ": ";color:var(--muted);font-weight:600}
   body #reader #copy table.phone-records tr>:first-child {font-weight:650;margin-block-end:3px}
+  body #reader #copy table.phone-records .phone-record-group> :first-child {
+    padding:6px 0 3px;color:var(--muted);font:650 var(--type-small)/1.4 var(--ui);
+  }
 }
 body #mcqViewport .mcq-page .mcq-option-row {
   display:grid;grid-template-columns:minmax(0,1fr) 38px;gap:0;align-items:stretch;
@@ -170,19 +177,27 @@ body #mcqViewport .mcq-page .mcq-option-row {
 }
 body #mcqViewport .mcq-page .mcq-option-row:has(>.mcq-cross[hidden]) {grid-template-columns:minmax(0,1fr)}
 body #mcqViewport.question-run .mcq-options .mcq-option-row>.mcq-option {
-  display:flex;align-items:center;flex-wrap:wrap;gap:6px;min-width:0;min-height:48px;
+  display:grid;grid-template-columns:44px minmax(0,1fr);align-items:start;align-content:center;
+  gap:6px;min-width:0;min-height:48px;
   border:0!important;border-radius:0!important;background:none!important;box-shadow:none!important;text-align:start;
 }
-body #mcqViewport .mcq-option-row .mcq-option>:is(.mcq-mixed,.mcq-option-body) {flex:1;min-width:0}
+body #mcqViewport.question-run .mcq-options .mcq-option-row>.mcq-option:has(>.mcq-letter) {
+  grid-template-columns:24px minmax(0,1fr);
+}
+body #mcqViewport.question-run .mcq-option-row .mcq-option>:is(.mcq-choice-id,.mcq-letter) {grid-column:1}
+body #mcqViewport.question-run .mcq-option-row .mcq-option>:is(.mcq-mixed,.mcq-option-body) {grid-column:2;min-width:0}
 body #mcqViewport .mcq-option-row:has(>.mcq-cross[hidden])>.mcq-option {padding-inline-end:var(--row-pad-inline)}
-.mcq-option-body {display:grid;gap:2px}
-.mcq-option-body:has(>.mcq-mixed:dir(ltr)) {direction:ltr}
-.mcq-option-body:has(>.mcq-mixed:dir(rtl)) {direction:rtl}
+.mcq-option-body {display:grid;grid-template-columns:minmax(0,1fr);gap:2px;text-align:start}
+.mcq-option-body:has(>.mcq-mixed[lang=en]) {direction:ltr}
+.mcq-option-body:has(>.mcq-mixed[lang=he]) {direction:rtl}
 .mcq-option-body>.mcq-mixed {display:block;min-inline-size:0}
+.mcq-option .mcq-mixed[lang=en] {text-align:left}
+.mcq-option .mcq-mixed[lang=he] {text-align:right}
 body #mcqViewport .mcq-option-row.is-crossed .mcq-mixed {text-decoration:line-through;opacity:.5}
 body #mcqViewport .mcq-option-row:has(.correct) {background:color-mix(in srgb,#22995f 16%,var(--surface))!important}
 body #mcqViewport .mcq-option-row:has(.wrong) {background:color-mix(in srgb,#d95454 16%,var(--surface))!important}
-.option-feedback {justify-self:start;font:600 max(13px,.78em)/1.25 var(--ui);color:var(--ink)}
+.option-feedback {text-align:left;font:600 max(13px,.78em)/1.25 var(--ui);color:var(--ink)}
+.mcq-option-body:has(>.mcq-mixed[lang=he])>.option-feedback {text-align:right}
 body #mcqViewport .question-counter,body #mcqViewport .mcq-question-tools button,
 body #mcqViewport .sim-tools button {border:0!important;background:transparent!important;box-shadow:none!important;color:var(--accent);padding:4px}
 body #mcqViewport :is(.question-topline,.review-session:has(.review-progress)) {

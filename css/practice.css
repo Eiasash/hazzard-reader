@@ -15,22 +15,8 @@
 .practice-due strong {font:600 var(--type-body)/1.3 var(--ui)}
 .practice-due [data-practice-due] {grid-column:1;font:400 var(--type-label)/1.25 var(--ui)}
 .practice-due > [aria-hidden] {grid-column:2;grid-row:1 / span 2;font-size:var(--type-title)}
-#panel [data-pane="practice"] .practice-routes {
-  list-style:none;margin:0;padding:0;border:1px solid var(--rule);border-radius:12px;background:var(--surface);overflow:hidden;
-}
-#panel [data-pane="practice"] .practice-routes li {margin:0;padding:0;border:0}
-#panel [data-pane="practice"] .practice-routes li+li {border-top:1px solid var(--rule)}
-#panel [data-pane="practice"] .practice-routes>li>:is(button,a) {
-  display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;justify-content:stretch;
-  width:100%;min-block-size:var(--row-min);gap:var(--row-gap) .5em;padding:var(--row-pad-block) var(--row-pad-inline);color:var(--ink);text-align:start;
-  border:0;background:transparent;text-decoration:none;
-}
-#panel [data-pane="practice"] .practice-routes>li>:is(button,a)::after {content:"›";grid-column:2;grid-row:1 / span 2;color:var(--accent);font-size:var(--type-heading)}
-.practice-routes strong {font:600 var(--type-body)/1.3 var(--ui)}
-.practice-routes small {grid-column:1;color:var(--muted);font:400 var(--type-label)/1.35 var(--ui)}
 #panel [data-pane="practice"] .practice-stats {margin-top:1em}
 #panel [data-pane="practice"] .practice-due+.practice-due {margin-top:.5em}
-#panel [data-pane="practice"] .practice-due+.practice-routes {margin-top:.55em}
 .practice-preferences {margin-top:1em;border-top:1px solid var(--rule)}
 .mock-extra>summary,.review-intervals>summary,.stats-disclosure>summary {padding:.5em .1em;min-height:44px;align-content:center;color:var(--accent);cursor:pointer;font:600 var(--type-control)/1.4 var(--ui)}
 :where(.practice-directory,.mcq-page,.stats-page) h1,#flashcardView .flash-screen-title,.mcq-heading h1 {font:600 var(--type-title)/1.13 var(--ui);letter-spacing:-.025em;color:var(--ink);margin:0 0 .6em}
@@ -98,11 +84,6 @@
 #flashcardView .flashcard-actions {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.45em}
 #flashcardView [data-flash-grade=know]:enabled,.sim-page button[type=submit]:not(.sitting-row),.mcq-page [data-mcq=start] {color:var(--on-accent);background:var(--action-fill,var(--accent));border-color:var(--accent)}
 @media(min-width:720px){.practice-directory,.stats-page,.sim-page {max-width:46rem;margin-inline:auto}}
-/* Match the link and button rows despite their different legacy defaults. */
-#panel[data-current-pane="practice"] [data-pane="practice"] .practice-routes >li > :is(a.sim-entry,button) {
-  display:grid;box-sizing:border-box;inline-size:100%;margin:0;padding:var(--row-pad-block) var(--row-pad-inline);
-  grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:var(--row-gap) .5em;
-}
 #mcqViewport .mcq-page.practice-directory h1,#mcqViewport .mcq-page h1,#statsViewport .stats-page h1,#flashcardView .flash-screen-title {
   font-family:var(--ui);letter-spacing:-.025em;
 }
@@ -120,7 +101,6 @@
 #flashcardView #flashcardAnswer[hidden]~.flashcard-actions {display:none}
 
 /* Phone row rhythm shared with Chapters, Notebook and Settings. */
-#panel [data-pane="practice"] .practice-routes>li {min-height:0}
 #changedQuestions>.changed-questions {margin:0;padding:0}
 #panel #changedQuestions>.changed-questions>summary {display:flex;flex-wrap:wrap;align-items:center;gap:.35em;min-height:var(--row-min);padding:var(--row-pad-block) var(--row-pad-inline);cursor:pointer;color:inherit;list-style:none}
 #changedQuestions>.changed-questions>summary small {margin-inline-start:auto;color:var(--muted)}
@@ -213,7 +193,7 @@ body.statistics-open #mcqViewport,body.flashcards-open :is(#desk,#library,#reade
   html body :is(button,select,summary,textarea,a[href]:not(.study-abbr),input:not([type=hidden],[type=checkbox],[type=radio]),[role=button]:not([data-mark-key])):not([hidden]) {min-inline-size:36px!important;min-block-size:36px!important;box-sizing:border-box}
   html body :is(label:has(input[type=checkbox]),label:has(input[type=radio])) {min-block-size:44px;min-inline-size:44px;align-content:center;box-sizing:border-box}
   #copy:not(.drug-index) a[href]:not(.study-abbr),#panel a[href]:not([hidden]):not(.practice-due):not(.sim-entry):not(.sections-recent-link):not(.sections-view-pill):not(.study-abbr),#flashcardView a[href]:not(.study-abbr),.mcq-page a[href]:not(.study-abbr) {display:inline-block;align-content:center;vertical-align:middle;max-inline-size:100%;overflow-wrap:anywhere}
-  #panel [data-pane="practice"] a.practice-due,#panel [data-pane="practice"] .practice-routes>li>a {display:grid}
+  #panel [data-pane="practice"] a.practice-due {display:grid}
   #copy a[href]:has(img){padding:0}
   #desk a[href]:not([hidden]),#library .chapter-actions a[href] {align-content:center}
   #chapterRows .chapter-name {align-content:center}

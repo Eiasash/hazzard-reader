@@ -123,7 +123,7 @@ body.keyboard-open #findBar .find-actions {flex:0 0 auto;display:inline-flex;ali
 body.keyboard-open #findBar #findCount {flex:none;padding:0 2px;font-size:var(--type-small);white-space:nowrap}
 body.keyboard-open #findBar #findAll {flex:none;padding:2px 4px;font-size:var(--type-small);white-space:nowrap}
 body.finding.keyboard-open #reader {padding-top:104px}
-#readerSectionOutline .reader-section-link,.section-picker-list .reader-section-link {padding:9px 5px;font:600 var(--type-control)/1.4 var(--ui)}
+#readerSectionOutline .reader-section-link {padding:9px 5px;font:600 var(--type-control)/1.4 var(--ui)}
 #readerSectionOutline .reader-section-link bdi,.section-picker-list .reader-section-link bdi {min-width:0;overflow-wrap:break-word}
 /* Chapters keep the user's sort and expose one searchable list. */
 #library.page {max-width:760px;padding-inline:clamp(16px,4vw,28px)}
@@ -208,7 +208,7 @@ body.finding.keyboard-open #reader {padding-top:104px}
 #panel .nb-reading-section ul {list-style:none;margin:0;padding:0}
 #panel .nb-unplaced .nb-answer-text {background:transparent;color:var(--ink);text-decoration:none;font-weight:400}
 #panel .nb-unplaced button:first-child small {display:block;color:var(--muted);font:400 var(--type-small)/1.35 var(--ui);margin-top:3px}
-#panel .nb-current-place {display:grid;grid-template-columns:minmax(0,1fr);justify-items:start;gap:2px;border-block-end:1px solid var(--rule);padding:8px 0 5px}
+#panel .nb-current-place {display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px}
 #panel .nb-current-place[hidden] {display:none}
 #panel #notebookCurrentPlaceLabel,#panel .nb-chapter-label {display:block;max-width:100%;min-width:0}
 #panel [data-pane=notebook] .nb-chapter-label strong {display:block;font:600 var(--type-control)/1.32 var(--ui);color:var(--ink)}
@@ -326,7 +326,7 @@ html:not([data-keyboard-navigation]) :is(#bookmark,.practice-due):focus {outline
 #panel #notebookChapterList .nb-topic-row {display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px}
 #panel #notebookChapterList .nb-answer-rows {margin-inline-start:10px;padding-inline-start:7px;border-inline-start:2px solid var(--rule)}
 #panel #notebookChapterList .nb-answer-rows>li:last-child {border-block-end:0}
-#panel #notebookCurrentPlace {margin-block:3px 9px;padding-inline:2px}
+#panel #notebookCurrentPlace {margin-block:3px 9px;padding:2px 8px}
 #panel #notebookCurrentPlace>small {display:block;margin-block-end:4px;color:var(--muted);font-size:var(--type-small)}
 #panel #notebookCurrentPlaceLabel {display:inline-flex;align-items:center;min-height:44px;min-block-size:44px;box-sizing:border-box;padding:3px 0;font-weight:600;line-height:1.4;color:var(--accent);text-decoration:none}
 #panel #notebookEmpty[hidden],#panel #notebookLoadNotice[hidden] {display:none}

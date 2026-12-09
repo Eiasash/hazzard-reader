@@ -276,15 +276,11 @@ html body #copy#copy .revision-switch>[aria-current],html body.revision-focus #c
 #panel [data-pane="practice"] .practice-due:not([data-review-link]){background:var(--surface);color:var(--ink);border:1px solid var(--rule)}
 #panel [data-pane="practice"] .practice-due:not([data-review-link]) :is(span,[data-flash-due]){color:var(--accent)}
 #panel [data-pane="practice"] .practice-due+.practice-due{margin-block-start:4px}
-#panel [data-pane="practice"] :is(.practice-due,.practice-routes) strong{font:600 var(--type-body)/1.3 var(--ui)}
-#panel [data-pane="practice"] :is(.practice-due [data-practice-due],.practice-due [data-flash-due],.practice-routes small){font:400 var(--chrome)/1.3 var(--ui)}
-#panel [data-pane="practice"] .practice-routes>li>:is(a,button){min-block-size:36px!important;padding-block:5px}
-#panel [data-pane="practice"] :is(.practice-due,.practice-routes) strong>.ic{margin-inline-end:8px;color:var(--muted)}
+#panel [data-pane="practice"] .practice-due strong{font:600 var(--type-body)/1.3 var(--ui)}
+#panel [data-pane="practice"] .practice-due :is([data-practice-due],[data-flash-due]){font:400 var(--chrome)/1.3 var(--ui)}
+#panel [data-pane="practice"] .practice-due strong>.ic{margin-inline-end:8px;color:var(--muted)}
 #panel [data-pane="practice"] .practice-due[data-review-link]:not(.nothing-due) strong>.ic{color:inherit}
-#panel [data-pane="practice"] .practice-routes small:empty{display:none}
 .practice-hidden-line{display:flex;align-items:center;gap:4px;margin:0}
-#panel .practice-group>summary{min-block-size:var(--tap-min)!important;padding:4px 6px;color:var(--muted);font:600 var(--chrome-strong)/1.3 var(--ui)}
-#panel .practice-group{padding:0}
 /* Secondary actions as plain coloured text. */
 :is(.notebook-backup,#backupRecovery,[data-pane="tools"],[data-pane="diagnostics"],[data-pane="revision"],[data-pane="mock"]) button:not(.primary):not([aria-pressed]):not([role="switch"]),
 .review-mistakes-btn,#copy .open-table,.mcq-saved-row :is(a,button),.mcq-flag-row button,.practice-result-actions button:not(.primary),.mock-builder-actions button:not(.primary),.mock-paper-tools button{min-block-size:var(--tap-min)!important;min-height:0;padding:0 2px;border:0;border-radius:6px;background:transparent;color:var(--accent);font:600 var(--chrome-strong)/1.3 var(--ui);text-align:start}
