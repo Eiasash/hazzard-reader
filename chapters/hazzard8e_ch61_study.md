@@ -219,13 +219,10 @@ Candidates with severe speech, gait, cognitive impairment, or suicidal depressio
 **PD motor treatment and complication flow**
 
 ```flow
-Older than 70 years starting PD therapy? (p. 944)
-yes: Prefer levodopa; agonists raise confusion and hallucination risk (p. 944)
-no: Use levodopa or non-ergot agonist; avoid ergots due to fibrosis (p. 944)
-End-of-dose wearing-off -> shorten intervals or add COMT, MAO-B, or A2A drug (p. 945)
->=6 daily doses with dose failures -> consider duodenal levodopa or DBS (p. 945)
-Peak-dose dyskinesia -> lower individual levodopa dose or add amantadine 100–200 mg BID (p. 946)
-Refractory tremor or fluctuations -> STN/GPi DBS if free of severe cognitive, gait, or suicidal deficits (p. 949)
+Initiate PD motor therapy by age: past age 70 prefer levodopa (dopamine agonists raise confusion and hallucination risk); at age 70 or younger use levodopa or a non-ergot agonist, avoiding ergots due to fibrosis (p. 944)
+On chronic levodopa, is the dominant motor complication end-of-dose wearing-off (rather than peak-dose dyskinesia) (pp. 945–946)?
+yes: Shorten levodopa dosing intervals or add a COMT, MAO-B, or A2A agent -> if >=6 daily doses still leave dose failures, consider duodenal levodopa gel or STN/GPi DBS (p. 945)
+no: For peak-dose dyskinesia, lower individual levodopa doses or add amantadine 100–200 mg BID -> for refractory tremor or fluctuations without severe cognitive, gait, or suicidal exclusions, evaluate for STN/GPi DBS (pp. 946, 949)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=61#p943">Hazzard pp. 943–947</a>, <a href="?chapter=61#p949">p. 949</a> (<a href="?chapter=61#book-table-61-5">Tables 61-5</a>, <a href="?chapter=61#book-table-61-6">61-6</a>, and <a href="?chapter=61#book-table-61-7">61-7</a>); American Academy of Neurology early PD guideline 2021; European Academy of Neurology and Movement Disorder Society–European Section DBS guideline 2022; <a href="https://www.nice.org.uk/guidance/ta934/chapter/1-Recommendations">NICE TA934, 2023</a>; <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_14_76181124.pdf">Israeli Ministry of Health APO-go label</a>; <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a0e47a9d-78e7-4523-983a-aa259f221736">Tasmar</a>, <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=28e806e4-951c-40a9-9f0c-d0929caf054c">Vyalev</a>, <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f3552b6e-5ae7-4993-aa1a-e399c4a7080a">Onapgo</a>, and <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=63d9d4aa-5f92-45b0-98d0-d6ec38b727cb">amantadine</a> labels.</p>
@@ -282,12 +279,11 @@ Orthostatic hypotension responds partially to fludrocortisone, midodrine, or dro
 **PD psychosis and delirium step-down flow**
 
 ```flow
-PD hallucinations -> stop benzodiazepines, anticholinergics, opioids; reduce dopaminergic load as tolerated (p. 946)
-Severe psychosis or acute delirium? (p. 946)
-yes: Hospitalize, start antipsychotic, and taper anti-PD drugs stepwise over 3 days (p. 946)
-no: Persistent hallucinations -> start bedtime quetiapine 25 mg or pimavanserin (p. 946)
-Ineffective or frightening -> clozapine with weekly blood counts; ~1%–2% agranulocytosis risk (p. 946)
-Antipsychotic rule -> avoid typical and other atypical antipsychotics, which worsen parkinsonism (p. 947)
+PD hallucinations: stop benzodiazepines, anticholinergics, and opioids, and reduce dopaminergic load as tolerated (p. 946)
+Severe psychosis or acute delirium present (p. 946)?
+yes: Hospitalize, start an approved antipsychotic, and taper anti-PD drugs stepwise over 3 days (p. 946)
+no: For persistent outpatient hallucinations, start bedtime quetiapine 25 mg or pimavanserin -> if ineffective or frightening, switch to clozapine with weekly blood counts (~1%–2% agranulocytosis risk) (p. 946)
+Across all settings: avoid typical and D2-blocking atypical antipsychotics, which worsen parkinsonism (p. 947)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=61#p942">Hazzard p. 942</a>, <a href="?chapter=61#p945">pp. 945–948</a> (<a href="?chapter=61#book-table-61-7">Table 61-7</a>), <a href="?chapter=59#p912">Chapter 59 p. 912</a>; <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e6bea44-57d6-4bac-9328-46e1ee59f83b">Nuplazid label, 2026</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/36515157/">Howell et al. American Academy of Sleep Medicine RBD guideline, 2023</a>.</p>

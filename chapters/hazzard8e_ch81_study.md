@@ -316,12 +316,10 @@ Consider chronic nocturnal noninvasive ventilation (NIV) after prior assisted ve
 **Long-term oxygen and NIV initiation flow**
 
 ```flow
-Resting PaO2 ≤55 mm Hg or SpO2 ≤88% (or ≤59 / ≤89% with cor pulmonale, pulmonary HTN, or Hct >55%)? (p. 1256)
-yes: Prescribe daily LTOT at least 16 h/day to improve survival (p. 1256)
-no: Check exertional desaturation (≤55 mm Hg / ≤88% with O2 improvement) or sleep desaturation >5 min (p. 1256)
-Acute hypercarbia (PaCO2 >45–50 mm Hg) with acidosis and no contraindications -> start BPAP (p. 1257)
-Persistent PaCO2 >53 mm Hg ≤4 weeks post-flare -> add home NIV to cut readmission and death (p. 1257)
-Daytime PaCO2 ≥50 mm Hg or sleep hypoventilation >5 min on ≥2 L/min O2 -> consider nocturnal NPPV (p. 1257)
+Evaluate hypoxemia first: prescribe LTOT ≥16 h/day if resting PaO2 ≤55 mm Hg or SpO2 ≤88% (or ≤59 / ≤89% with cor pulmonale, pulmonary HTN, or Hct >55%), and assess exertional desaturation (≤55 / ≤88% improving on O2) or sleep desaturation >5 min (p. 1256)
+Hypercapnia present without NIV contraindications: is this acute acidotic exacerbation (PaCO2 >45–50 mm Hg) rather than post-flare or chronic hypercapnia (p. 1257)?
+yes: Start acute noninvasive BPAP ventilation promptly to avoid intubation (p. 1257)
+no: Evaluate chronic home NIV indications: add home NIV if PaCO2 persists >53 mm Hg within 4 weeks post-flare (cuts readmission and death), or consider nocturnal NPPV for stable daytime PaCO2 ≥50 mm Hg or sleep hypoventilation >5 min on ≥2 L/min O2 (p. 1257)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=81#p1255">Hazzard pp. 1255–1257</a>, <a href="?chapter=81#book-table-81-11">Table 81-11</a>; GOLD 2027 report (PDF pp. 73–75, 98–101); Harrison 22e (p. 2259); <a href="https://www.gov.il/BlobFolder/policy/influenza/he/files_publications_units_epidemiology_vaccine_guidelines_360_Influenza.pdf">Israel MoH Influenza</a>; <a href="https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/pneumonia-vaccine/">Israel MoH PCV20</a>; <a href="https://www.gov.il/BlobFolder/policy/mr09-2026/he/files_circulars_mr_mr09-2026.pdf#page=10">Israel MoH Adult Vaccines</a>; <a href="https://www.gov.il/BlobFolder/policy/rsv-vaccine/he/files_publications_units_epidemiology_vaccine_guidelines_380_RSV_vaccine.pdf#page=8">Israel MoH RSV</a>.</p>
@@ -672,7 +670,7 @@ Past-exam questions linked to this chapter (14):
 </tbody>
 </table>
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Home oxygen reassessment and nocturnal O2 timeline (From Ham's 8e, p. 611)</strong></p>
-<pre data-reader-metadata="hams-visual"><code class="language-flow">Oxygen started during admission -&gt; reassess requirement within 90 days (Ham's 8e, p. 611)
-Chronic home oxygen or ventilation -&gt; review every 6–12 months (Ham's 8e, p. 611)
-Isolated nocturnal oxygen -&gt; no 3-year survival or admission change (Ham's 8e, p. 611)</code></pre>
+<pre data-reader-metadata="hams-visual"><code class="language-flow">Home oxygen started during acute admission (rather than established chronic O2 or NIV) (Ham's 8e, p. 611)?
+yes: Reassess continuing oxygen need within 90 days (Ham's 8e, p. 611)
+no: Review chronic home oxygen or ventilation every 6–12 months; isolated nocturnal oxygen shows no 3-year survival or admission benefit (Ham's 8e, p. 611)</code></pre>
 </div>

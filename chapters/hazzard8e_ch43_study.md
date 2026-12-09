@@ -156,12 +156,10 @@ Six-month fall risk climbs from 0% with zero factors to 100% with six or more. F
 **Fall-risk screening and assessment by setting**
 
 ```flow
-Hospital inpatient age 65+, 50-64 at risk, or care-home resident? (p. 637)
-yes: Assume high risk -> automatic inpatient multifactorial or regular care-home assessment / CaHFRiS (p. 637)
-no: Ask community adult about falls in past 12 months and check balance and mobility (p. 637)
-TUG has limited prediction and no cut-point -> use Alternate Step >=10 s, Sit to Stand >=12 s, or SPPB (p. 637)
->=1 prior-year fall plus poor balance or gait -> comprehensive mobility or multifactorial assessment (p. 637)
-Assess vision, strength, coordination, balance, and gait -> build individualized prevention plan (p. 637)
+Hospital inpatient age 65+, age 50–64 at risk, or care-home resident (p. 637)?
+yes: Assume high risk -> perform automatic inpatient multifactorial or regular care-home assessment (such as CaHFRiS) (p. 637)
+no: Ask community adult about falls in past 12 months and test balance/mobility with Alternate Step >=10 s, Sit-to-Stand >=12 s, or SPPB (TUG has limited prediction and no cut-point) -> if >=1 prior-year fall plus poor balance or gait, perform comprehensive multifactorial assessment (p. 637)
+Build individualized fall-prevention plan addressing vision, strength, coordination, balance, gait, medications, and environment (p. 637)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=43#p637">Hazzard p. 637–638</a> (<a href="?chapter=43#book-table-43-2">Table 43-2</a>), <a href="?chapter=9#p147">Ch. 9 p. 147</a>, <a href="?chapter=45#p673">Ch. 45 p. 673</a>, <a href="?chapter=55#p820">Ch. 55 p. 820</a> (<a href="?chapter=55#book-table-55-1">Table 55-1</a>); Tiedemann et al. Age Ageing 2008; World Falls Guidelines, 2022; <a href="https://www.nice.org.uk/guidance/ng249/chapter/Recommendations">NICE NG249, 2025</a>.</p>
@@ -246,14 +244,9 @@ Direct multifactorial delivery outperforms routine primary-care referral. Two la
 **Targeted fall-prevention intervention pathway**
 
 ```flow
-Frail post-discharge, subacute hospital, or care-home resident? (p. 639)
-yes: Avoid unsupervised post-discharge home exercise (+43% falls) -> use supervised or multifaceted care (p. 639)
-no: Community adult -> start high-challenge balance exercise >=3 h/wk or rapid stepping (p. 638)
-Unexplained recurrent falls with intact gait and balance? (p. 641)
-yes: Specialist workup -> cardiac pacing for cardioinhibitory carotid sinus hypersensitivity (p. 641)
-no: Address vision -> 1st-eye cataract surgery, outdoor single-lens glasses, or severe low-vision safety (p. 639)
-Community risk factors -> add high-risk OT home safety and multifaceted podiatry (p. 640)
-Multifactorial care -> direct delivery appears more effective than routine service referral (p. 641)
+Frail post-discharge, subacute hospital, or care-home setting (rather than community-dwelling adult) (pp. 638–639)?
+yes: Avoid unsupervised post-discharge home exercise (+43% falls) -> deliver supervised exercise or multifaceted institutional fall care (p. 639)
+no: Community-dwelling adult: start high-challenge balance exercise >=3 h/wk or rapid stepping, address vision (1st-eye cataract surgery, outdoor single-lens glasses, severe low-vision safety), add high-risk OT home safety and multifaceted podiatry, deliver multifactorial care directly, and evaluate unexplained recurrent falls with intact gait/balance for cardioinhibitory carotid sinus pacing (pp. 638–641)
 ```
 
 ```chart
@@ -464,8 +457,8 @@ Community exercise (64 RCTs) | 23% | p. 638
 </tbody>
 </table>
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Fall-timing clues and bedside screens (From Ham's 8e, p. 270)</strong></p>
-<pre data-reader-metadata="hams-visual"><code class="language-flow">All fallers, even asymptomatic -&gt; postural BP, cognition screen (Ham's 8e, p. 270)
-Standing/syncope -&gt; orthostasis, arrhythmia, autonomic failure (Ham's 8e, p. 270)
-Nocturnal -&gt; urgency or B12 neuropathy (Ham's 8e, p. 270)
-New gait/cognition decline -&gt; subdural, normal-pressure hydrocephalus (Ham's 8e, p. 270)</code></pre>
+<pre data-reader-metadata="hams-visual"><code class="language-flow">All fallers: screen postural BP and cognition (Ham's 8e, p. 270)
+Falls on standing or syncope (Ham's 8e, p. 270)?
+yes: Evaluate orthostasis, arrhythmia, and autonomic failure (Ham's 8e, p. 270)
+no: Nocturnal: urgency or B12 neuropathy; new gait/cognition decline: subdural or NPH (Ham's 8e, p. 270)</code></pre>
 </div>

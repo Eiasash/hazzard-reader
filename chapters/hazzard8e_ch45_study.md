@@ -236,12 +236,10 @@ Watch for **drug-induced QT prolongation** causing torsades de pointes when QT-p
 **Syncope workup and hospital admission flow**
 
 ```flow
-Review 1–2 h pre-event history and obtain baseline ECG (p. 671)
-Check 5 min supine, then 1 and 3 min standing BP before IV fluids (p. 672)
-High-risk ECG, Hct <30%, ACS, exertional syncope, or unsafe home? (p. 673)
-yes: Admit ≥24 h for telemetry, device check, and urgent workup (p. 673)
-no: Discharge reflex or OH syncope if safe hydration and supervision exist (p. 673)
-Unexplained recurrent syncope -> implant early loop recorder over 24 h Holter (p. 672)
+Review 1–2 h pre-event history, obtain baseline ECG, and check 5-min supine then 1- and 3-min standing BP before IV fluids (pp. 671–672)
+High-risk ECG, Hct <30%, ACS, exertional syncope, or unsafe home (p. 673)?
+yes: Admit ≥24 h for telemetry, device interrogation, and urgent workup (p. 673)
+no: Outpatient pathway: discharge reflex or orthostatic syncope if safe hydration and supervision exist; for unexplained recurrent syncope, favor early implantable loop recorder over 24-h Holter (pp. 672–673)
 ```
 
 ```chart
@@ -297,13 +295,10 @@ Avoid routine cervical spine radiographs because incidental spondylosis causes f
 **Dizziness evaluation by timing and signs**
 
 ```flow
-Check timing, triggers, meds, postural BP, vision, hearing, and neck ROM (p. 673)
-Presyncopal dizziness -> evaluate for syncope and ambulatory arrhythmias (p. 674)
-Focal brainstem signs or vertical non-suppressible nystagmus? (p. 673)
-yes: Order brain MRI or MRA, preferred over CT for brainstem lesions (p. 674)
-no: Position-triggered vertigo -> test 45° Dix-Hallpike for 1–5 s latency (p. 673)
-Paroxysmal 10–20 s rotatory nystagmus with fatigability -> confirms BPPV (p. 674)
-Fluctuating or gradual hearing loss -> order audiometry for Ménière or acoustic neuroma (p. 674)
+Check dizziness timing, triggers, medications, postural BP, vision, hearing, and neck ROM; if presyncopal lightheadedness, evaluate for syncope and ambulatory arrhythmias (pp. 673–674)
+Vertigo present: are focal brainstem signs or vertical non-suppressible nystagmus present (pp. 673–674)?
+yes: Suspect central brainstem or cerebellar lesion -> order brain MRI or MRA (preferred over CT for brainstem lesions) (p. 674)
+no: Peripheral vertigo workup by trigger: for position-triggered vertigo, perform 45° Dix-Hallpike (1–5 s latency and 10–20 s fatigable rotatory nystagmus confirms BPPV); for fluctuating or gradual hearing loss, order audiometry for Ménière disease or acoustic neuroma (pp. 673–674)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=45#p666">Hazzard p. 666</a> · <a href="?chapter=45#p673">pp. 673–675</a> · <a href="?chapter=45#p674">Figure 45-1 (p. 674)</a>; <a href="https://www.saem.org/publications/grace/grace-3">SAEM GRACE-3 2023</a>; AAO-HNSF 2017; Harrison 22e, Table 24-1, p. 163.</p>

@@ -347,13 +347,10 @@ Limbic-predominant age-related TDP-43 encephalopathy (LATE) mimics amnestic AD. 
 **FTLD, PPA, and movement syndrome flow**
 
 ```flow
-Insidious behavior or language decline around age 60 -> suspect FTLD (p. 873)
-Disinhibition, apathy, lost empathy, compulsions, hyperorality -> possible bvFTD (p. 873)
-Frontal or temporal imaging atrophy or mutation -> probable bvFTD (p. 873)
-Isolated early language loss -> classify primary progressive aphasia (PPA) (p. 873)
-Labored agrammatic speech -> PNFA (tau); lost word meaning -> semantic (TDP-43) (p. 873)
-Word pauses + poor sentence repetition + intact single words -> logopenic PPA (p. 874)
-Early falls + vertical gaze palsy -> PSP; asymmetric apraxia + alien limb -> CBS (p. 874)
+Insidious behavioral, language, or atypical motor decline beginning around age 60 -> evaluate for frontotemporal lobar degeneration (FTLD) spectrum syndromes (p. 873)
+Is progressive behavioral/personality change the dominant early syndrome (rather than isolated primary progressive aphasia or an FTLD movement disorder) (pp. 873–874)?
+yes: Behavioral-variant FTD: disinhibition, apathy, lost empathy, compulsions, and hyperorality define possible bvFTD -> frontotemporal imaging atrophy or pathogenic mutation defines probable bvFTD (p. 873)
+no: Classify language or movement FTLD syndrome: isolated early language loss is PPA — labored agrammatic PNFA (tau), lost word meaning semantic dementia (TDP-43), or word-finding pauses + poor sentence repetition + intact single words logopenic PPA; early falls + vertical gaze palsy suggests PSP; asymmetric apraxia + alien limb suggests CBS (pp. 873–874)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=57#p864">Hazzard p. 864–865</a>, <a href="?chapter=57#p873">p. 873–875</a>; <a href="?chapter=63#p982">Ch. 63 p. 982</a>, <a href="?chapter=63#p987">p. 987</a>, <a href="?chapter=63#p990">p. 990</a>; Harrison 22e p. 194, 3486–3488; Rascovsky et al. (2011); Gorno-Tempini et al. (2011); Nelson et al. (2019).</p>

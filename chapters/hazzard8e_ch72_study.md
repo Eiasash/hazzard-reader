@@ -353,9 +353,9 @@ An arm's-length **hospital triage team**—ideally an intensivist, geriatrician,
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-48a5d49ae2033ae5ac32e7a1"><span>May 2024 Q67</span> SPIKES steps for breaking bad news</a> <a class="study-source-link" href="?chapter=72#p1102" aria-label="8e teaching passage, p1102">p1102</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-3cb7ddba4d5a84d56620fbae"><span>September 2024 Q77</span> Four elements of decision-making capacity</a> <a class="study-source-link" href="?chapter=10#p151" aria-label="Related teaching, Chapter 10, p151">Ch 10 p151</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-3cb7ddba4d5a84d56620fbae"><span>September 2024 Q77</span> Four elements of decision-making capacity</a> <a class="study-source-link" href="?chapter=10#p151" aria-label="Related teaching, Ch 10 p151">Ch 10 p151</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-7bd5c333fb742a1192c41f33"><span>June 2023 Q39</span> Request to stop maintenance dialysis</a> <a class="study-source-link" href="?chapter=83#p1296" aria-label="Related teaching, Chapter 83, p1296">Ch 83 p1296</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-7bd5c333fb742a1192c41f33"><span>June 2023 Q39</span> Request to stop maintenance dialysis</a> <a class="study-source-link" href="?chapter=83#p1296" aria-label="Related teaching, Ch 83 p1296">Ch 83 p1296</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-77439aa8a979ace4bbc4db8e"><span>June 2023 Q84</span> Responsible physician under Dying Patient Law</a> <a class="study-source-link" href="?chapter=72#ch72-il-authority" aria-label="Israeli law context">Israeli law</a></p>
 
