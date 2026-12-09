@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v571",
+      "date": "2026-12-09",
+      "changes": [
+        "Large text now enlarges Book paragraphs, Quick revision, Full summary and Home cards."
+      ]
+    },
+    {
       "version": "v570",
       "date": "2026-12-09",
       "changes": [
