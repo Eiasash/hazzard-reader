@@ -26,6 +26,8 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 
 **Hearing loss affects one-third of adults aged 65 or older.** It impairs cognition, mood, and social participation, while increasing hospitalizations and delirium. Amplification improves function and quality of life. Ask whether hearing feels difficult, or run an office screen before formal audiometry.
 
+**Office hearing screening tests, failure rules, and accuracy**
+
 | Office screen (minutes [min]) | Procedure and failure rule | Positive / negative likelihood ratio (LR) |
 | --- | --- | --- |
 | Single question (< 1 min) | "Do you have difficulty hearing?" (or "Do you think you have a hearing loss?"); yes fails | Loss >= 25 or > 30 decibels (dB): 2.5 / 0.40; > 40 dB: 3.0 / 0.26 |
@@ -71,7 +73,7 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 
 **Triggers distinguish stress from urge incontinence.** Coughing, sneezing, lifting, or exercise points to stress-only or stress-predominant leakage. Inability to wait for the toilet indicates urge-only or urge-predominant leakage; other patterns are mixed or other. Accuracy is acceptable: 86% sensitivity and 60% specificity for stress, and 75% and 77% for urge.
 
-<p class="section-sources">Sources: <a href="?chapter=8#p120">Hazzard p. 120</a>; <a href="?chapter=8#book-table-8-2">Table 8-2</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/16702587/">Brown et al., 2006</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=8#p120">Hazzard p. 120</a>; <a href="?chapter=8#book-table-8-2">Table 8-2</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/16702587/">Brown et al. 2006</a>.</p>
 
 ## Falls, balance and gait
 
@@ -87,6 +89,8 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 
 **Test quadriceps strength with an armless chair.** Watch the patient rise from a hard armless chair without using hands. Keep arms crossed across the chest with the chair directly behind to prevent pushing off. Slowness flags a limiting step that requires diagnostic evaluation.
 
+**Gait and balance tests, protocols, and fall-risk cutoffs**
+
 | Test (time) | Protocol | Cutoff and clinical meaning |
 | --- | --- | --- |
 | Timed Up and Go (TUG) | Rise from armchair, walk 3 meters, turn, walk back, sit | >= 12 seconds flags fall risk; Table 8-3 gives 88% sensitivity and 94% specificity at > 15 seconds |
@@ -96,7 +100,7 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 
 > Current practice (not the book): The World Falls Guidelines recommend gait speed below 0.8 meters/second to stratify fall risk; Timed Up and Go above 15 seconds is an alternative, with mixed evidence.
 
-### Mobility Assessment in Older Adults (James et al., 2021): not from Hazzard
+### Mobility Assessment in Older Adults (James et al. 2021): not from Hazzard
 
 **Structured bedside testing detects early mobility decline.** The 30-second chair stand test counts full stands with arms crossed over the chest, without armrests. Fewer than 10 stands for men or 9 for women aged 80 to 84 indicates fall risk.
 
@@ -104,7 +108,7 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 
 **Abnormal mobility tests require diagnostic follow-up and treatment.** Detecting gait and balance disorders enables targeted interventions against falls, frailty, and disability. A 0.1-meter-per-second gait speed gain links to 12% lower mortality (hazard ratio 0.88, 95% CI 0.87–0.90). Acting on validated mobility screens is central to age-friendly care.
 
-<p class="section-sources">Sources: <a href="?chapter=8#p120">Hazzard p. 120–121</a>; <a href="?chapter=8#book-table-8-3">Table 8-3</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9523684/">World Falls Guidelines, Age Ageing 2022</a>; James et al., <em>New England Journal of Medicine</em> 2021;385:e22 (https://doi.org/10.1056/NEJMvcm2009406; Reply 385:e76, PMC9671394); Studenski et al., <em>JAMA</em> 2011.</p>
+<p class="section-sources">Sources: <a href="?chapter=8#p120">Hazzard p. 120–121</a>; <a href="?chapter=8#book-table-8-3">Table 8-3</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9523684/">World Falls Guidelines, Age Ageing 2022</a>; James et al. <em>New England Journal of Medicine</em> 2021;385:e22 (https://doi.org/10.1056/NEJMvcm2009406; Reply 385:e76, PMC9671394); Studenski et al. <em>JAMA</em> 2011.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-04264ad2870fe33fb2ff62e0">Asked 1x · 2023</a></p>
 
 ## Medicines and polypharmacy
@@ -122,6 +126,8 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 **Assess cognition whenever impairment is suspected.** Dementia prevalence rises sharply with age. Evaluate promptly when a patient or informant reports memory or functional change. Brief screens shift dementia probability without establishing a diagnosis.
 
 **Follow abnormal screens with comprehensive testing.** Normal brief screens reduce dementia probability substantially, while abnormal results raise it. Abnormal screens require detailed testing of memory, language, visuospatial, and executive function.
+
+**Brief cognitive screening tools: accuracy, features, and limitations**
 
 | Screen (time) | Sensitivity / specificity | Features and limitations |
 | --- | --- | --- |
@@ -152,11 +158,13 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 
 **Use the Cornell Scale for Depression in Dementia.** Clinicians score this 19-item scale after interviewing both the patient and a caregiver or nurse. A Cornell score of 6 or more gives 93% sensitivity and 97% specificity for depression in dementia.
 
-<p class="section-sources">Sources: <a href="?chapter=8#p123">Hazzard p. 123</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1495268/">Kroenke et al., 2001</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/3337862/">Alexopoulos et al., 1988</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=8#p123">Hazzard p. 123</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1495268/">Kroenke et al. 2001</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/3337862/">Alexopoulos et al. 1988</a>.</p>
 
 ## Function
 
 **Distinguish what a person can do from what others do for them.** Function reflects the net impact of health conditions within a person's environment and support system. Any functional change should trigger diagnostic evaluation, because perceived task difficulty often precedes dependence. Ask who helps, with which task step, and why.
+
+**Daily living activity levels and clinical roles**
 
 | Level | Examples | Clinical role |
 | --- | --- | --- |
@@ -180,6 +188,8 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 
 **Probe outside activities, housekeeping, bathing, and dressing separately.** Living alone does not exclude dependence on others for bathing or shopping. Walking slowly with a walker can still be independent.
 
+**Clinical frailty scale scores and key features**
+
 | Score | Category | Key features |
 | --- | --- | --- |
 | 1–3 | Very fit to managing well | 1: robust, exercises regularly; 2: fit, occasionally active; 3: controlled illness, limited to ordinary walking |
@@ -198,6 +208,8 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 
 **The physical frailty phenotype scores five criteria.** Three or more criteria indicate frailty, 1 to 2 prefrailty, and 0 robustness. Early weakness or slow gait prompts evaluation for underlying disease. Intervene with strength, activity, and nutrition while the patient can participate.
 
+**Fried frailty phenotype criteria and diagnostic cutoffs**
+
 | Criterion | Cutoff / definition |
 | --- | --- |
 | Shrinking | Unintentional loss > 4.5 kilograms (kg) or 5% in past year, or BMI < 19 kg/m² |
@@ -214,7 +226,7 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 - Six physical tasks give up to 2 points: stooping, lifting 4.5 kg, reaching, small objects, 400-meter walk, heavy housework.
 - Health-related difficulty with shopping, money, walking across a room, light housework, or bathing scores 4 points.
 
-<p class="section-sources">Sources: <a href="?chapter=8#p123">Hazzard p. 123–126</a>; <a href="?chapter=8#book-figure-8-2">Figure 8-2</a>; <a href="?chapter=8#book-table-8-5">Table 8-5</a>; <a href="?chapter=8#book-table-8-6">Table 8-6</a>; Dalhousie CFS guidance, 2020; Saliba et al., 2001.</p>
+<p class="section-sources">Sources: <a href="?chapter=8#p123">Hazzard p. 123–126</a>; <a href="?chapter=8#book-figure-8-2">Figure 8-2</a>; <a href="?chapter=8#book-table-8-5">Table 8-5</a>; <a href="?chapter=8#book-table-8-6">Table 8-6</a>; Dalhousie CFS guidance, 2020; Saliba et al. 2001.</p>
 
 ## Social support, finances, environment and spirituality
 
@@ -274,6 +286,8 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 
 **Strongest evidence favors inpatient units and young-old home visits.** Earlier inpatient trials showed stronger benefits than newer ones, suggesting baseline hospital care has improved. Overall, the best evidence supports inpatient geriatric units and preventive home visits for adults aged 73–78 years.
 
+**Outcomes of comprehensive geriatric assessment care models**
+
 | Setting / model | Key outcomes | Notes |
 | --- | --- | --- |
 | Inpatient ACE / GEM units (29 trials) | More living at home at 3–12 months (relative risk [RR] 1.06); fewer in nursing homes (RR 0.80) | Little or no change in mortality or dependence |
@@ -288,7 +302,7 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 
 > Current practice (not the book): American Society of Clinical Oncology recommends geriatric assessment for all patients over 65 with cancer to guide systemic therapy, reducing grade 3–5 toxicity (51% versus 71%; relative risk 0.74) and falls.
 
-<p class="section-sources">Sources: <a href="?chapter=8#p118">Hazzard p. 118, 130–131</a>; <a href="?chapter=88#p1388">p. 1388, 1393</a>; <a href="https://doi.org/10.1002/14651858.CD006211.pub3">Ellis et al., Cochrane 2017</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/29385235/">Cochrane 2018</a>; <a href="https://doi.org/10.1200/JCO.23.00933">ASCO 2023</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/34741815/">GAP70+, Lancet 2021</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=8#p118">Hazzard p. 118, 130–131</a>; <a href="?chapter=88#p1388">p. 1388, 1393</a>; <a href="https://doi.org/10.1002/14651858.CD006211.pub3">Ellis et al. Cochrane 2017</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/29385235/">Cochrane 2018</a>; <a href="https://doi.org/10.1200/JCO.23.00933">ASCO 2023</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/34741815/">GAP70+, Lancet 2021</a>.</p>
 
 ## Book quirks
 
@@ -456,30 +470,17 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch07">Ham's chapter 7: Geriatric Assessment</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>When and how to assess</strong></p>
-<ul>
-<li>Assess when the patient is <strong>clinically stable</strong>; acute illness or delirium misreads baseline function, and full assessment often spans several visits. <span class="hams-cite">(Ham's p. 54)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>The 5Ms framework</strong></p>
-<ul>
-<li><strong>5Ms framework:</strong> Mind, Mobility, Medications, Multicomplexity, and What Matters Most. <span class="hams-cite">(Ham's p. 55)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Medications</strong></p>
-<ul>
-<li><strong>Polypharmacy:</strong> regular use of <strong>five or more</strong> medications; ask specifically about over-the-counter products labeled <strong>"PM"</strong>. <span class="hams-cite">(Ham's p. 56)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Multicomplexity: caregiver, social, alcohol</strong></p>
-<ul>
-<li><strong>Caregiver burnout:</strong> screen with the <strong>Zarit Burden Interview</strong>; rising burden signals the need for additional care support. <span class="hams-cite">(Ham's p. 57)</span></li>
-<li><strong>Alcohol:</strong> volume of distribution declines with age, so reduce recommended intake and quantify use to anticipate <strong>withdrawal delirium</strong>. <span class="hams-cite">(Ham's p. 57)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Geriatric review of systems</strong></p>
-<ul>
-<li><strong>Nutritional assessment trigger:</strong> Ham's uses unintended weight loss of <strong>more than 5% in 6 months</strong> (or low body mass index), whereas Hazzard uses <strong>more than 4% in 1 year</strong>. <span class="hams-cite">(Ham's p. 58)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Physical examination</strong></p>
-<ul>
-<li><strong>Orthostatic vitals:</strong> measure at <strong>1 and 3 minutes</strong> after standing; orthostatic hypotension is a systolic drop <strong>&gt;20 millimeters of mercury</strong> or diastolic drop <strong>&gt;10 millimeters of mercury</strong>. <span class="hams-cite">(Ham's p. 59)</span></li>
-<li><strong>Exam norms:</strong> dry basal crackles, ectopy, a fourth heart sound, and aortic sclerosis murmurs are often benign; a <strong>third heart sound</strong> usually signals heart failure. <span class="hams-cite">(Ham's p. 59)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Assessment timing</td><td>Not specified</td><td>Assess when <strong>clinically stable</strong>; acute illness or delirium misreads baseline function; full assessment often spans several visits (Ham's p. 54)</td></tr>
+<tr><td>5Ms framework</td><td>Not specified</td><td><strong>5Ms:</strong> Mind, Mobility, Medications, Multicomplexity, and What Matters Most (Ham's p. 55)</td></tr>
+<tr><td>Polypharmacy definition</td><td>Not specified</td><td>Regular use of <strong>five or more</strong> medications; ask specifically about over-the-counter products labeled <strong>"PM"</strong> (Ham's p. 56)</td></tr>
+<tr><td>Caregiver burnout</td><td>Not specified</td><td>Screen with the <strong>Zarit Burden Interview</strong>; rising burden signals need for additional care support (Ham's p. 57)</td></tr>
+<tr><td>Alcohol use</td><td>Not specified</td><td>Volume of distribution declines with age; reduce recommended intake and quantify use to anticipate <strong>withdrawal delirium</strong> (Ham's p. 57)</td></tr>
+<tr><td>Nutritional assessment trigger</td><td><strong>&gt;4%</strong> loss in <strong>1 year</strong></td><td>Unintended weight loss <strong>more than 5% in 6 months</strong> (or low body mass index) (Ham's p. 58)</td></tr>
+<tr><td>Orthostatic vitals</td><td>Not specified</td><td>Measure at <strong>1 and 3 minutes</strong> after standing; orthostatic hypotension is systolic drop <strong>&gt;20 mmHg</strong> or diastolic drop <strong>&gt;10 mmHg</strong> (Ham's p. 59)</td></tr>
+<tr><td>Cardiopulmonary exam norms</td><td>Not specified</td><td>Dry basal crackles, ectopy, fourth heart sound, and aortic sclerosis murmurs are often benign; <strong>third heart sound</strong> usually signals heart failure (Ham's p. 59)</td></tr>
+</tbody>
+</table>
 </div>

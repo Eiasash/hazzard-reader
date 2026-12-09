@@ -22,6 +22,8 @@ Vision loss ranks **third** among chronic causes of needing help with activities
 - Reduced cardiopulmonary stamina
 - Cognitive decline from stroke or dementia
 
+**Functional difficulty in vision impairment versus sighted peers**
+
 | Activity compared with sighted peers | Relative difficulty |
 |---|---|
 | Walking | 2× as likely |
@@ -54,6 +56,8 @@ Standard high-contrast visual acuity declines only modestly with healthy aging. 
 
 In 900 observers at age 82, median acuity fell sharply under low contrast or glare. Young observers lost only about one line under the same conditions. Older adults need higher contrast and **2 to 3 times more light** than younger adults.
 
+**Visual acuity at age 82 across lighting and contrast**
+
 | Lighting and contrast condition (age 82) | Median visual acuity |
 |---|---|
 | High contrast | `6/9` (`20/30`) |
@@ -64,6 +68,8 @@ In 900 observers at age 82, median acuity fell sharply under low contrast or gla
 ### Seven normal age-related changes
 
 Healthy aging alters focus, contrast sensitivity, glare recovery, adaptation, color vision, attention, and reading speed. The table below summarizes these seven changes and their practical management.
+
+**Normal age-related vision changes, mechanisms, and practical management**
 
 | Normal age-related change | Mechanism and clinical impact | Practical management |
 |---|---|---|
@@ -83,7 +89,7 @@ Multifocal wearers are **twice as likely** to fall as single-focus wearers (adju
 
 > **Current practice (not the book):** In VISIBLE (*n*=606), single-vision distance glasses cut falls by 40% in outdoor walkers. The incidence rate ratio was 0.60, but outdoor falls rose in frail indoor wearers.
 
-<p class="section-sources">Sources: <a href="?chapter=33#p470">Hazzard p. 470–472</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/12410892/">Lord et al., 2002</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/20501583/">Haran et al., BMJ 2010</a></p>
+<p class="section-sources">Sources: <a href="?chapter=33#p470">Hazzard p. 470–472</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/12410892/">Lord et al. 2002</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/20501583/">Haran et al. BMJ 2010</a></p>
 
 ## Prevalent age-related causes of visual impairment
 
@@ -141,6 +147,8 @@ Undetected visual deficits often make patients fail visual cognitive or motor te
 ### Geriatrician role and referral criteria
 
 Once medical or surgical eye care begins, the geriatrician coordinates timely low-vision referral. Ongoing follow-through keeps functional goals on track.
+
+**Geriatrician vision screening, referral, and assessment tools**
 
 | Geriatrician responsibility | Specific tools and actions |
 |---|---|
@@ -207,6 +215,8 @@ In cognitive decline, include **reducing caregiver burden** as a rehabilitation 
 
 The six main categories of low-vision aids match optical properties to daily tasks. Choose the simplest device that meets the patient's goal.
 
+**Low-vision magnification aids, examples, and clinical uses**
+
 | Aid category | Examples | Primary use and clinical rules |
 |---|---|---|
 | Relative distance magnification | Spectacle-mounted high-plus lenses; stand and handheld magnifiers | Spectacle mounts free both hands for sustained reading; stand/handheld suit brief tasks (wear **bifocals** with stand magnifiers) |
@@ -238,6 +248,8 @@ Environmental adjustments should match the underlying visual deficit. For **cent
 Most older adults need 2 to 3 times more light for daily tasks. However, cloudy media (cataract, keratoconus, floaters) worsen glare from glossy floors, tables, and sunny windows.
 
 Manage shadows deliberately around stairs and walkways. A triangular shadow at a step edge cues depth, whereas a wall shadow crossing a curb creates a trip hazard. By the inverse-square law, light intensity follows `1 / distance²`, so ceiling fixtures poorly light near tasks. Controllable flex-arm task lamps provide ideal illumination.
+
+**Light bulb types, optical traits, and low-vision adjustments**
 
 | Bulb type | Key optical traits | Practical adjustments and cautions |
 |---|---|---|
@@ -441,26 +453,16 @@ For the **Human Guide** technique, ask the patient's preferred side first. Touch
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch38">Ham's chapter 38: Visual Impairment and Eye Problems</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>The aging eye</strong></p>
-<ul>
-<li>Differs from Hazzard: Ham's places presbyopia in the <strong>fourth decade</strong>, whereas Hazzard places onset around age <strong>45</strong>. <span class="hams-cite">(Ham's p. 402)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>The red eye</strong></p>
-<ul>
-<li><strong>Red-eye red flags</strong> for same-day ophthalmology: persistent acuity drop, pain, photophobia, colored halos, ciliary flush, corneal opacity, fluorescein uptake, fixed pupil, intraocular pressure &gt;40 mm Hg, or proptosis. <span class="hams-cite">(Ham's p. 406)</span></li>
-<li><strong>Immediate-referral emergencies:</strong> retinal detachment, acute angle closure, ischemic optic neuropathy, retinal artery or vein occlusion (artery occlusion needs a <strong>stroke work-up</strong>), scleritis, uveitis, corneal ulcer, and herpes zoster ophthalmicus. <span class="hams-cite">(Ham's p. 407)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Vision loss: definitions, screening, acute loss</strong></p>
-<ul>
-<li><strong>Sudden painless vision loss</strong> needs immediate stroke neuroimaging within the thrombolysis window plus urgent ophthalmology. <span class="hams-cite">(Ham's p. 405–406)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Age-related macular degeneration</strong></p>
-<ul>
-<li>Dry age-related macular degeneration (AMD) is 80% of cases, while wet AMD causes ~90% of severe loss; <strong>drusen</strong> are pathognomonic, and <strong>Amsler grid</strong> self-monitoring detects rapid worsening. <span class="hams-cite">(Ham's p. 406)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Glaucoma</strong></p>
-<ul>
-<li>Differs from Hazzard: Ham's defines glaucoma as an <strong>optic neuropathy</strong> (damage can occur &lt;21 mm Hg; pressure &gt;21 mm Hg may spare the nerve), whereas Hazzard defines it by raised pressure. <span class="hams-cite">(Ham's p. 409)</span></li>
-<li><strong>Glaucoma drops:</strong> latanoprost is first line; topical <strong>timolol</strong> can cause bradycardia, heart block, bronchospasm, or masked hypoglycemia; dorzolamide risks acidosis in renal failure. <span class="hams-cite">(Ham's p. 410–411)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Presbyopia onset</td><td>Onset around age <strong>45</strong></td><td>Onset in the <strong>fourth decade</strong> (Ham's p. 402)</td></tr>
+<tr><td>Red-eye red flags</td><td>Not specified</td><td>Same-day ophthalmology for persistent acuity drop, pain, photophobia, colored halos, ciliary flush, corneal opacity, fluorescein uptake, fixed pupil, intraocular pressure &gt;40 mm Hg, or proptosis (Ham's p. 406)</td></tr>
+<tr><td>Immediate-referral eye emergencies</td><td>Not specified</td><td>Retinal detachment, acute angle closure, ischemic optic neuropathy, retinal artery or vein occlusion (artery occlusion needs <strong>stroke work-up</strong>), scleritis, uveitis, corneal ulcer, herpes zoster ophthalmicus (Ham's p. 407)</td></tr>
+<tr><td>Sudden painless vision loss</td><td>Not specified</td><td>Immediate stroke neuroimaging within thrombolysis window plus urgent ophthalmology (Ham's p. 405–406)</td></tr>
+<tr><td>Age-related macular degeneration</td><td>Not specified</td><td>Dry AMD is 80% of cases; wet AMD causes ~90% of severe loss; <strong>drusen</strong> pathognomonic; <strong>Amsler grid</strong> self-monitoring detects rapid worsening (Ham's p. 406)</td></tr>
+<tr><td>Glaucoma definition</td><td>Defined by raised pressure</td><td><strong>Optic neuropathy</strong>: damage can occur &lt;21 mm Hg; pressure &gt;21 mm Hg may spare nerve (Ham's p. 409)</td></tr>
+<tr><td>Glaucoma topical therapy</td><td>Not specified</td><td>Latanoprost first line; topical <strong>timolol</strong> can cause bradycardia, heart block, bronchospasm, masked hypoglycemia; dorzolamide risks acidosis in renal failure (Ham's p. 410–411)</td></tr>
+</tbody>
+</table>
 </div>

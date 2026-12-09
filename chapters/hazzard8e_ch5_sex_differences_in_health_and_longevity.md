@@ -44,7 +44,6 @@ Prior to the middle of the twentieth century, most deaths worldwide occurred in 
 
 *FIGURE 5-1. Demographic data from Sweden from 1751 to the present. A. Male and female life expectancies at birth show a steady increase after 1800 with occasional brief decreases due to war, famine, or infectious disease. B. Sex difference (female minus male) in life expectancy at birth and at age 50 is always positive, indicating greater female survival in all years for both ages. (Reproduced with permission from Human Demographic Database.)*
 
-
 infant and early-life mortality in developed countries has plummeted in recent decades (only 5% or fewer of deaths now occur before age 50 in most industrialized countries), life expectancy—even life expectancy at birth—has become an increasingly useful measure of health in old age because virtually all deaths occur in older adult age groups.
 
 Note that these “period” life expectancies combine deaths from people who were born at different times. That is, a 50-year-old who died in 2010 would have lived through a considerably different health environment than a 90-year-old who died in the same year. For instance, antibiotics and vaccinations against a number of common infectious diseases did not become widely available until the latter half of the twentieth century, so people born earlier in the century survived threats to health not faced by later generations. Sometimes it is useful to compare survival of people who were born during the same period—thus lived in similar health environments from birth—rather than who died during the same period. Life expectancy of people born during the same period is called cohort life expectancy. Cohort life expectancy can be dramatically different from period life expectancy because it records deaths that occur after—often many decades after—rather than during the eponymous year. Compared to the 18-year period life expectancy in Sweden in 1773, cohort life expectancy was 39 years for women, 36 years for men, and at age 50 it was 21 years for women, 19 years for men. A disadvantage of cohort life expectancy is that it can only be calculated precisely when all the people born at a certain time have died. Therefore, it can only tell us about the relatively distant past. Cohort life expectancies can also fluctuate wildly with events like wars or epidemics where people of a certain age are particularly prone to die. French men from the 1895 birth cohort, for instance, had a 16-year life expectancy disadvantage compared to women, due to the massive war casualties among 19- to 24-year-old men during World War I. Regardless of how it is calculated, life expectancy of women always exceeds that of men wherever records are reliable. The gender gap in life expectancy may be one of the most robust features of human biology known.
@@ -62,7 +61,6 @@ Life expectancy differences are the product of survival differences over the lif
 ![Figure 5-2](hazzard8e_ch5_figure-5-2_p85.webp)
 
 *FIGURE 5-2. A. Age-specific mortality in men and women in the United States in the years 1900 and 2000. Note the logarithmic scale for mortality. In 1900, life expectancy at birth in the United States was 46 years for men and 49 years for women; in 2000, the analogous numbers were 74 years for men and 79 years for women. B. Ratio of male-to-female age-specific mortality. The reference line at 1 marks where male and female mortality is equivalent. (Reproduced with permission from US Social Security Administration, 2005.)* *[sic — in Figure 5-2B, the legend labels for 1900 and 2000 are reversed relative to Figure 5-2A and the text on p. 85: the higher curve peaking above 3 in the 20s is 2000, and the flatter curve near 1 is 1900]*
-
 
 8 years—in the year 2000 as it was in 1900. It is just that mortality declined by a nearly equivalent amount at all ages. Finally, although survival was markedly improved at all ages, the largest gains over this 100-year time span were those prior to age 50. Women clearly gained significantly more than men.
 
@@ -121,7 +119,6 @@ Comparing causes of death between the sexes and even within a sex over time requ
 ![Table 5-1](hazzard8e_ch5_table-5-1_p88.webp)
 
 *TABLE 5-1 ■ SEX DIFFERENCES IN TOP CAUSES OF DEATHS IN THE UNITED STATES OVER THE 50-YEAR PERIOD BETWEEN 1960 AND 2017*
-
 
 than it did 57 years ago (16%). Does this mean that we are getting progressively worse at preventing and treating cancer?
 
@@ -213,7 +210,6 @@ The ubiquity of these health differences between the sexes begs for a biological
 
 *FIGURE 5-6. Self-reported health across several countries. Proportion of respondents reporting fair-to-poor ability to perform these tasks. (Reproduced with permission from Rahman O, Strauss J, Gertler P, et al: Gender differences in adult health: an international comparison. Gerontologist. 1994;34(4):463–469.)*
 
-
 effect of the responsiveness of women’s cartilage, tendons, ligaments, and muscle to female reproductive hormones is an increased susceptibility of women to joint instability and resultant inflammation and pain? Provocatively, female athletes in sports such as soccer and basketball are 5 to 10 times more likely to suffer anterior cruciate ligament knee injuries than male athletes, and most are from noncontact events. Also, the prevalence of idiopathic knee osteoarthritis is similar in men and women prior to menopause, but much greater in women after menopause, again suggesting a hormonal influence on joint health. Women also tend to have more robust inflammatory and immune responses than men, perhaps helping to account for their greater resistance to infectious diseases, and also greater susceptibility to autoimmune and inflammatory joint diseases such as osteo- and rheumatoid arthritis. Taken together, these sex differences may contribute to the health-survival paradox.
 
 ## CONCLUSION
@@ -227,7 +223,6 @@ past several decades for women to gain life expectancy at a slower rate than men
 Since the US National Institutes of Health (NIH) Revitalization Act of 1993, women have been required to be adequately represented in NIH-funded clinical studies. Today, roughly half of clinical research participants are women. However, similar attention has not been paid to sex balance in studies with laboratory animals or cells, which are heavily male-biased. Mechanistic understanding of health and disease relies to a large extent on studies of laboratory animals or cells. In May 2014, the NIH issued a policy statement promising to redress this imbalance through program oversight and review, as well as through collaboration with publishers. One desired outcome of this new direction would be a better understanding of biological sex differences in health. Ultimately, would it not be desirable that men live as long as women and women achieve the lifetime health of men?
 
 ## FURTHER READING
-
 
 - Austad SN. Sex differences in longevity and aging. In: Masoro EJ, Austad SN, eds. Handbook of the Biology of Aging. 7th ed. San Diego, CA: Academic Press; 2011: 479–496.
 

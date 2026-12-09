@@ -105,7 +105,7 @@ Families often ask whether remote head trauma explains dementia and whether a sc
 
 No CTE-specific drug or biomarker exists today. Clinical care targets observable symptoms and coexisting AD or vascular disease. Management also prioritizes patient safety and caregiver support.
 
-<p class="section-sources">Sources: <a href="?chapter=64#p997">Hazzard p. 997–1000, 1004–1005</a>; Katz et al., Neurology (2021); Harrison 22e pp. 3477, 3576–3577.</p>
+<p class="section-sources">Sources: <a href="?chapter=64#p997">Hazzard p. 997–1000, 1004–1005</a>; Katz et al. Neurology (2021); Harrison 22e pp. 3477, 3576–3577.</p>
 
 ## CTE neuropathology: the diagnostic lesion
 
@@ -118,6 +118,8 @@ The 2016 consensus explicitly clarified this neuronal requirement. It accepted a
 Early-stage CTE shows perivascular neuronal p-tau around thickened small arterioles **without amyloid-beta pathology**. Widened perivascular spaces and occasional hemosiderin-laden macrophages often accompany these vessels. Diffuse amyloid plaques may still develop alongside CTE with aging.
 
 <a href="?chapter=64#book-figure-64-1">Figure 64-1</a> illustrates stage II perivascular lesions alongside dot-like and thread-like neurites. It also shows supportive subpial astrocytic tangles and white-matter gliosis.
+
+**Supportive p-tau features in CTE by brain region**
 
 | Anatomical site | Supportive p-tau feature |
 | --- | --- |
@@ -139,6 +141,8 @@ Misclassifying ARTAG as mild CTE causes false claims that CTE is common in norma
 
 Expert neuropathologist consensus exercises show strong reliability for identifying the CTE lesion across tauopathies. Brain-bank series also show marked enrichment in contact-sport athletes over unexposed controls.
 
+**Key CTE neuropathology diagnostic and validation studies**
+
 | Cohort or panel | Sample | Key finding |
 | --- | --- | --- |
 | 2015 NINDS–National Institute of Biomedical Imaging and Bioengineering (NIBIB) exercise | 25 tauopathy cases (10 CTE) | Cohen's kappa 0.67 overall, 0.78 CTE; 64/70 (91.4%) accuracy; error log fell 0.43 per case (p = 0.024) |
@@ -152,6 +156,8 @@ Expert neuropathologist consensus exercises show strong reliability for identify
 ### Stage and severity answer different questions
 
 Preliminary criteria came from **68** men with CTE aged 17 to 98 years (mean 59.5) and 18 controls. Modeled on Braak staging, McKee and colleagues defined four pathological stages (I to IV). They based staging mainly on large hemispheric p-tau sections (<a href="?chapter=64#book-table-64-1">Table 64-1</a>; <a href="?chapter=64#book-figure-64-3">Figure 64-3</a>).
+
+**CTE pathological stages by severity and distribution**
 
 | Stage | Severity | Key pathological distribution |
 | --- | --- | --- |
@@ -194,10 +200,12 @@ After minor head injury with full alertness, observe the patient for several hou
 
 > Current practice (not the book): NICE advises head CT within 1 hour for high-risk signs. After amnesia or unconsciousness at age 65 or older, scan within 8 hours (1 hour if delayed).
 
+**NICE head CT timing criteria in head injury**
+
 | NICE head CT timing | Clinical indications |
 | --- | --- |
 | Within 1 hour | GCS ≤ 12 on arrival, GCS < 15 at 2 hours, suspected open/depressed/basal skull fracture, post-traumatic seizure, focal neurological deficit, or > 1 vomiting episode |
-| Within 8 hours (or 1 hour if presenting > 8 hours late) | Any LOC or amnesia plus age ≥ 65 years, bleeding/clotting disorder, dangerous mechanism (e.g., fall > 1 m or 5 stairs), or > 30 minutes retrograde amnesia |
+| Within 8 hours (or 1 hour if presenting > 8 hours late) | Any LOC or amnesia plus age ≥ 65 years, bleeding/clotting disorder, dangerous mechanism (e.g. fall > 1 m or 5 stairs), or > 30 minutes retrograde amnesia |
 
 ### Anticoagulants and their reversal
 

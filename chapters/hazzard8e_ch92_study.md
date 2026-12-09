@@ -26,6 +26,8 @@ An older-adult untreated metastatic colon cancer trial tested oxaliplatin with 5
 
 Digestive-system cancer incidence and mortality climb sharply across late life (Figures 92-1 and 92-2). Once cancer is diagnosed, prognosis depends on **site, stage, and treatment** rather than whole-population rates.
 
+**Digestive cancer incidence rates by age group**
+
 | Metric | Age Group | Rate per 100,000 |
 | :--- | :--- | :--- |
 | New digestive cancers (Figure 92-1) | 50–54 | **109.2** |
@@ -69,6 +71,8 @@ Postmenopausal estrogen reduced CRC risk by 30% in cohorts but carries cardiovas
 About one in two people have an adenomatous polyp by age 70, though fewer than 5% progress to cancer. Removing adenomas over the 5 to 10 years before malignant transformation lowers sporadic CRC risk by **50%–90%**. Prevalence of advanced neoplasia and CRC roughly doubles after age 75 compared with ages 50–75.
 
 Distinguish asymptomatic screening from diagnostic workup. Screening imposes an immediate procedural burden for a delayed benefit, making **remaining life expectancy** central to stopping decisions. By contrast, obstruction, perforation, or unexplained weight loss requires diagnostic evaluation regardless of age.
+
+**Colorectal cancer screening tests, efficacy, and risks**
 
 | Screening Test | Efficacy or Sensitivity | Key Risks and Limitations |
 | :--- | :--- | :--- |
@@ -116,7 +120,7 @@ Rectal cancer carries higher pelvic recurrence risk, which perioperative chemora
 
 After curative resection, lifetime risk is 3%–5% for another bowel cancer and over 15% for adenomas. Surveillance includes colonoscopy at **1 year** and usually every 3 years, plus carcinoembryonic antigen (CEA) testing. Add CT every 6 to 12 months for 3 years, though older adults less often receive timely endoscopy.
 
-<p class="section-sources">Sources: <a href="?chapter=92#p1440">Hazzard pp. 1440–1443</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/33271092/">André et al., Lancet Oncol 2020</a>; Harrison 22e, pp. 656–658.</p>
+<p class="section-sources">Sources: <a href="?chapter=92#p1440">Hazzard pp. 1440–1443</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/33271092/">André et al. Lancet Oncol 2020</a>; Harrison 22e, pp. 656–658.</p>
 
 ## Metastatic colorectal cancer: resectability, fitness and molecular selection
 
@@ -127,6 +131,8 @@ Resecting an asymptomatic primary tumor with unresectable metastases does not im
 - impending bowel obstruction
 - uncontrollable bleeding
 - potentially curable oligometastatic disease
+
+**Colorectal cancer chemotherapy efficacy in older adults**
 
 | Agent or Regimen | Older-Adult Efficacy | Key Toxicity and Notes |
 | :--- | :--- | :--- |
@@ -142,7 +148,7 @@ Avoid anti-epidermal growth factor receptor (EGFR) antibodies (cetuximab or pani
 
 > Current practice (not the book): test metastatic CRC for RAS, BRAF V600E, and mismatch-repair status. Anti-EGFR therapy fits only left-sided RAS/RAF-wild-type tumors, and encorafenib–cetuximab treats BRAF V600E disease. Later options include trifluridine–tipiracil, regorafenib, and fruquintinib.
 
-<p class="section-sources">Sources: <a href="?chapter=92#p1441">Hazzard pp. 1441–1445</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/33264544/">André et al., 2020</a>; <a href="https://ascopubs.org/doi/10.1200/JCO.22.01690">ASCO metastatic colorectal cancer guideline, 2022</a>; Harrison 22e, p. 658.</p>
+<p class="section-sources">Sources: <a href="?chapter=92#p1441">Hazzard pp. 1441–1445</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/33264544/">André et al. 2020</a>; <a href="https://ascopubs.org/doi/10.1200/JCO.22.01690">ASCO metastatic colorectal cancer guideline, 2022</a>; Harrison 22e, p. 658.</p>
 
 ## Pancreatic cancer: diagnosis, curative therapy and palliation
 
@@ -170,7 +176,7 @@ Match supportive interventions directly to symptoms without delaying for systemi
 - pancreatic enzymes for malabsorption
 - celiac plexus neurolysis for refractory pain
 
-<p class="section-sources">Sources: <a href="?chapter=92#p1445">Hazzard pp. 1445–1446</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/35834777/">Kindler et al., 2022</a>; Harrison 22e, pp. 671, 674, 676.</p>
+<p class="section-sources">Sources: <a href="?chapter=92#p1445">Hazzard pp. 1445–1446</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/35834777/">Kindler et al. 2022</a>; Harrison 22e, pp. 671, 674, 676.</p>
 
 ## Gastric cancer: surgery, perioperative therapy and advanced disease
 
@@ -210,7 +216,7 @@ In inoperable HCC with Child–Pugh A cirrhosis, sorafenib prolonged median over
 
 > Current practice (not the book): use atezolizumab–bevacizumab (after endoscopic variceal screening and band ligation) or durvalumab–tremelimumab first-line. Updated IMbrave050 data do not support adjuvant atezolizumab–bevacizumab.
 
-<p class="section-sources">Sources: <a href="?chapter=92#p1448">Hazzard pp. 1448–1449</a>; Harrison 22e, pp. 663–664; <a href="https://pubmed.ncbi.nlm.nih.gov/40554738/">SURF-RCT final analysis, 2025</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10663390/">American Association for the Study of Liver Diseases (AASLD) HCC guidance, 2023</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/41580093/">Yopp et al., 2026</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=92#p1448">Hazzard pp. 1448–1449</a>; Harrison 22e, pp. 663–664; <a href="https://pubmed.ncbi.nlm.nih.gov/40554738/">SURF-RCT final analysis, 2025</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10663390/">American Association for the Study of Liver Diseases (AASLD) HCC guidance, 2023</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/41580093/">Yopp et al. 2026</a>.</p>
 
 ## Esophageal, biliary tract and anal cancers
 
@@ -244,7 +250,7 @@ Sphincter-sparing fluorouracil, mitomycin, and radiation yields 60%–73% recurr
 
 > Current practice (not the book): metastatic anal cancer may respond well to carboplatin and paclitaxel. PD-1 checkpoint inhibitors have limited activity.
 
-<p class="section-sources">Sources: <a href="?chapter=92#p1449">Hazzard pp. 1449–1451</a>; Harrison 22e, pp. 644, 659, 668; <a href="https://pubmed.ncbi.nlm.nih.gov/37075781/">Kelley et al., Lancet 2023</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=92#p1449">Hazzard pp. 1449–1451</a>; Harrison 22e, pp. 644, 659, 668; <a href="https://pubmed.ncbi.nlm.nih.gov/37075781/">Kelley et al. Lancet 2023</a>.</p>
 
 ## What sequencing can change
 

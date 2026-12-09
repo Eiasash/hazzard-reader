@@ -10,9 +10,23 @@ Alzheimer disease (AD) is the most common geriatric neurodegenerative dementia. 
 
 Late basal ganglia and frontal degeneration blurs clinical syndromes. Always determine what changed first, because diagnosis depends on the **earliest presenting symptom**. Late falls or late disinhibition lose localizing value across dementias.
 
+### Differential diagnosis of common dementias
+
+Early clinical course, cognitive domain, clinical clues, and imaging help separate the five major dementia syndromes.
+
+**Differential features of AD, VaD, DLB, FTD, and NPH**
+
+| Disorder | Onset and course | Early cognitive profile | Key distinguishing clues | Key imaging |
+| :--- | :--- | :--- | :--- | :--- |
+| Alzheimer disease (AD) | Insidious, steady gradual decline | Episodic short-term memory and recognition loss | Mild or absent motor signs early; later agitation or depression | Hippocampal and precuneus atrophy |
+| Vascular dementia (VaD) | May be acute or insidious; stepwise or gradual | Executive and verbal fluency loss; memory varies | May have focal signs, early repeated falls, or depression | Cerebrovascular lesions (infarcts or small-vessel disease) |
+| Dementia with Lewy bodies (DLB) | Insidious; fluctuating attention and alertness | Executive, visuospatial, and attention deficits; memory often milder early | Visual hallucinations, rapid eye movement (REM) sleep behavior disorder (RBD), spontaneous parkinsonism, neuroleptic sensitivity | Relative medial temporal sparing; reduced parieto-occipital metabolism, low dopamine transporter (DAT) uptake |
+| Frontotemporal dementia (FTD) | Insidious, gradual (behavioral variant often <60–65 years) | Executive (behavioral variant FTD) or isolated language (primary progressive aphasia); memory spared early | Early disinhibition, apathy, lost empathy, repetitive behaviors, hyperorality | Frontal and/or anterior temporal atrophy (posterior cortex spared) |
+| Normal pressure hydrocephalus (NPH) | Insidious, varied, potentially reversible | Attention and executive deficits; language and recognition spared | Classic triad: wide-based gait disturbance, urinary incontinence, late cognitive decline | Ventricular dilatation on computed tomography (CT) or magnetic resonance imaging (MRI) |
+
 ### Structured history and ocular examination
 
-Ask about sleep patterns, focusing on rapid eye movement (REM) sleep behavior disorder (RBD) and sleep apneas. Take a structured history covering six core domains:
+Ask about sleep patterns, focusing on REM sleep behavior disorder (RBD) and sleep apneas. Take a structured history covering six core domains:
 
 - Memory and language skills.
 - Visuospatial and executive function.
@@ -20,12 +34,15 @@ Ask about sleep patterns, focusing on rapid eye movement (REM) sleep behavior di
 
 On examination, screen for pyramidal and extrapyramidal signs. Test ocular pursuit plus **saccades** in all four directions. Increased saccadic latency or jerky trajectories occur across dementias. Vertical versus horizontal deficits help separate different tauopathies.
 
+**Earliest symptoms and examination clues across neurodegenerative dementias**
+
 | Earliest symptom | Key examination clue | Suspect disorder |
 | :--- | :--- | :--- |
-| Early repeated falls | Vertical gaze palsy, preserved oculocephalic reflex | Progressive supranuclear palsy (PSP), vascular dementia, Parkinson disease (PD) |
+| Early repeated falls and dysphagia | Vertical gaze palsy, preserved oculocephalic reflex | Progressive supranuclear palsy (PSP) |
+| Early repeated falls (other causes) | Pyramidal or extrapyramidal motor signs | Vascular dementia (VaD), Parkinson disease (PD) |
 | Early disinhibition or personality shift | Spared memory and perception initially | Frontotemporal dementia (FTD) |
 | Fluctuating cognition and hallucinations | Spontaneous parkinsonism, RBD | Dementia with Lewy bodies (DLB) |
-| Asymmetric limb dystonia or apraxia | Horizontal gaze saccadic latency | Corticobasal degeneration (CBD) |
+| Asymmetric limb dystonia or apraxia | Horizontal gaze abnormalities or saccadic latency | Corticobasal degeneration (CBD) |
 
 ### Confirmatory testing and exam trap
 
@@ -37,6 +54,17 @@ Pair confirmatory neuroimaging with standard laboratory exclusions. Check these 
 - Thyroid function, syphilis serology, and human immunodeficiency virus (HIV) testing.
 
 **Exam trap:** Do not localize from late behavioral shifts or late falls. Anchor your differential on the initial symptom and ocular motility.
+
+**Non-AD dementia bedside evaluation flow**
+
+```flow
+Identify earliest symptom -> early falls fit PSP or PD; late falls lose localizing value (p. 981)
+Assess 6 domains -> memory, language, visuospatial, executive, motor, and autonomic (p. 982)
+Probe sleep and behavior -> check RBD, sleep apnea, and early disinhibition without amnesia (p. 982)
+Test 4-way saccades and pursuit -> vertical palsy fits PSP; horizontal abnormalities fit CBD (p. 982)
+Order imaging and baseline labs -> chemistries, CBC, vitamin B12, homocysteine, methylmalonic acid (p. 982)
+Complete infectious and endocrine screen -> check thyroid function, syphilis serology, and HIV (p. 982)
+```
 
 <p class="section-sources">Sources: <a href="?chapter=63#p981">Hazzard p. 981–982</a></p>
 
@@ -56,7 +84,7 @@ Alzheimer co-pathology is frequent in DLB. Over 50% of *apolipoprotein E (APOE)*
 
 Early recurrent visual hallucinations affect roughly two-thirds of patients. These well-formed images typically depict people or animals. Patients may also develop misperceptions or delusional misidentification, such as mistaking a spouse for an impostor.
 
-**RBD** causes patients to act out vivid, frightening dreams verbally or physically. It occurs in 85% of DLB cases versus 15% of PD and 60% of multiple system atrophy (MSA). Up to 40% experience depression years beforehand. Autonomic dysfunction can cause syncope or unexplained loss of consciousness (LOC).
+**RBD** causes patients to act out vivid, frightening dreams verbally or physically. It occurs in 85% of DLB cases versus 15% of PD and up to 60% of multiple system atrophy (MSA). Up to 40% experience depression years beforehand. Autonomic dysfunction can cause syncope or unexplained loss of consciousness (LOC).
 
 ### Motor and cognitive profile in DLB
 
@@ -72,12 +100,14 @@ Early cognitive testing shows attention, executive, and visuospatial deficits. E
 
 Hazzard reproduces the 2005 McKeith diagnostic criteria for DLB. **Probable DLB** requires dementia plus two core features. Alternatively, one core feature plus one suggestive feature also establishes probable DLB.
 
+**2005 McKeith diagnostic criteria for dementia with Lewy bodies**
+
 | Feature tier (2005) | Diagnostic criteria in Hazzard |
 | :--- | :--- |
 | Core features | Fluctuating cognition, visual hallucinations, spontaneous parkinsonism |
 | Suggestive features | RBD, neuroleptic sensitivity, low dopamine transporter (DAT) uptake |
-| Supportive clinical features | Falls, syncope, severe autonomic failure, systematized delusions, depression, nonvisual hallucinations |
-| Supportive imaging and EEG | Medial temporal sparing on computed tomography (CT) or magnetic resonance imaging (MRI), occipital positron emission tomography (PET) hypometabolism, abnormal metaiodobenzylguanidine (MIBG) scan, electroencephalography (EEG) slow waves, single-photon emission computed tomography (SPECT) cingulate island sign |
+| Supportive clinical features | Repeated falls, unexplained syncope or LOC, severe autonomic dysfunction, systematized delusions, depression, nonvisual hallucinations |
+| Supportive imaging and EEG | Medial temporal preservation on computed tomography (CT) or magnetic resonance imaging (MRI), reduced occipital positron emission tomography (PET) or single-photon emission computed tomography (SPECT) activity (cingulate island sign), abnormal metaiodobenzylguanidine (MIBG) scan, electroencephalography (EEG) slow waves |
 
 > Current practice (not the book): In 2017 McKeith criteria, parkinsonism exceeds 85%, RBD is core, and antipsychotic sensitivity is supportive. Probable DLB requires ≥2 core features or one core plus an indicative biomarker.
 
@@ -109,6 +139,15 @@ Several clinical features help predict **PDD** at the bedside. Watch for these r
 - Declining levodopa response.
 - Depression and visual hallucinations.
 
+**Comparison of DLB and Parkinson disease dementia**
+
+| Feature | Dementia with Lewy bodies (DLB) | Parkinson disease dementia (PDD) |
+| :--- | :--- | :--- |
+| Timing vs parkinsonism | Precedes or coincides with parkinsonism (1-year research rule) | Years to decades after established PD |
+| Cognitive and motor profile | Fluctuating attention, early executive and visuospatial deficits | Motor and psychomotor slowing, slower responses, altered attention |
+| RBD and risk markers | RBD in 85%; visual hallucinations in roughly two-thirds | RBD in 15% of PD; hallucinations and bradykinesia may raise PDD risk |
+| Clinical course | Faster decline (MMSE drops 4 to 5 points/year) | Typically slower clinical decline than DLB |
+
 ### Multiple system atrophy
 
 MSA is a sporadic α-synucleinopathy uniting striatonigral degeneration, Shy-Drager syndrome, and olivopontocerebellar degeneration. Pathology shows a shrunken green-gray putamen and glial cytoplasmic inclusions. Mean onset is 54 years, linked epidemiologically to pesticides and possibly lower frequency in smokers. Onset under age 30 or a family history warrants another diagnosis.
@@ -130,13 +169,15 @@ Hazzard's diagnostic criteria require a 30 mm Hg systolic blood pressure (SBP) d
 
 > Current practice (not the book): 2022 Movement Disorder Society criteria require a ≥20 mm Hg SBP drop within 3–10 minutes. Blunted heart rate (HR) rise defines neurogenic OH, while dementia or non-drug hallucinations within 3 years exclude MSA.
 
+**Comparison of DLB and multiple system atrophy**
+
 | Feature | DLB | MSA |
 | :--- | :--- | :--- |
 | Pathology | Neuronal Lewy bodies (α-synuclein) | Glial cytoplasmic inclusions (α-synuclein) |
-| Earliest clue | Fluctuations, visual hallucinations, RBD | Orthostatic hypotension, urinary urgency, RBD |
-| Motor profile | Bilateral rigidity, bradykinesia, falls | MSA-P parkinsonism or MSA-C ataxia |
-| Cognition and MRI | Early visuospatial deficit, medial temporal spared | Preserved early cognition, hot cross bun sign |
-| Key therapy | Cholinesterase inhibitor first, avoid antipsychotics | Midodrine or fludrocortisone, airway pressure |
+| Earliest clue | Fluctuations, visual hallucinations, RBD | Autonomic failure (orthostasis, urinary incontinence, erectile dysfunction, constipation), RBD in up to 60% |
+| Motor profile | Bilateral rigidity, bradykinesia, postural instability | MSA-P parkinsonism (~80%) or MSA-C ataxia (~20%) |
+| Cognition and MRI | Early executive/visuospatial deficit; medial temporal often spared | Dementia nonsupporting early; MRI may show hot cross bun sign |
+| Key therapy | Cholinesterase inhibitor first; caution with neuroleptics | Midodrine or fludrocortisone, positive airway pressure |
 
 About one-third of MSA patients respond transiently to levodopa. OH improves with behavioral measures and pressor medications:
 
@@ -148,7 +189,18 @@ Manage nocturnal stridor and sleep apnea with lateral positioning or positive ai
 
 **Exam trap:** Cerebellar ataxia with severe early orthostasis, brisk reflexes, preserved cognition, and stridor signals MSA-C. Remember that systematized delusions are only supportive in DLB.
 
-<p class="section-sources">Sources: <a href="?chapter=63#p983">Hazzard p. 983–986</a>; McKeith et al., DLB Consortium fourth consensus report, 2017; Wenning et al., MDS MSA criteria, 2022</p>
+```chart
+type: bar
+title: RBD and sleep symptoms in α-synucleinopathies (%)
+RBD in dementia with Lewy bodies | 85% | p. 983
+RBD in multiple system atrophy | 60% | p. 983
+Sleep fragmentation in MSA | 53% | p. 986
+Early waking in MSA | 33% | p. 986
+Insomnia in MSA | 20% | p. 986
+RBD in Parkinson disease | 15% | p. 983
+```
+
+<p class="section-sources">Sources: <a href="?chapter=63#p983">Hazzard p. 983–986</a>; McKeith et al. DLB Consortium fourth consensus report, 2017; Wenning et al. MDS MSA criteria, 2022</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e5b559956f7d5143d12a8b45,mcq-220af0ce42a5a8e6b5aa8ccc,mcq-b6e0367710cf1836980a73db,mcq-127a926990dd25ce35544cb7,mcq-300e85c3df241e45f364fa87,mcq-8ebd24e88685391b550381e3,mcq-703cfc1d9afec925dcee40fd,mcq-4de2f99d12c0f96618a8056a,mcq-09dd973c12abe37ee635c2e7,mcq-9643bbe4c185d5b5e3955d8b,mcq-98b49863a810b2eb913c19a8,mcq-5bf331fde8ae2c6f9f86f24b,mcq-75f20a243f65f847ffef005f,mcq-4856c7ff9699788b6989204c,mcq-11cd4c7df5f06368806ea398">Asked 15x · 2025, 2024, 2023, 2022, 2020</a></p>
 
 ## Neurodegenerative disorders associated with tau, TDP-43, or FUS pathology
@@ -182,6 +234,8 @@ PPA presents with **isolated language impairment** and left-dominant perisylvian
 
 > Current practice (not the book): International PPA criteria require aphasia to be the most prominent deficit from symptom onset. They set no minimum waiting duration.
 
+**Primary progressive aphasia variants, features, and atrophy**
+
 | Variant | Speech and behavioral features | Atrophy and pathology |
 | :--- | :--- | :--- |
 | nfvPPA | Apraxic labored speech, dropped articles, intact word comprehension, insight, depression | Left inferior frontal and insula, mostly tau (CBD, PSP, Pick), ~20% TDP-43 type A |
@@ -200,6 +254,8 @@ Right-predominant svPPA impairs famous-face recognition and empathy. Only lvPPA 
 
 Tau-negative TDP-43 pathology divides into types A through D. Several autosomal-dominant genes also cause familial and sporadic FTD.
 
+**FTLD genetic and protein subtypes, profiles, and frequencies**
+
 | Protein or gene | Clinical and pathology profile | Frequency and onset |
 | :--- | :--- | :--- |
 | TDP-43 types A–D | Type A (GRN or sporadic), B (MND and *C9orf72*), C (svPPA), D (*VCP*) | ~50% of FTLD overall |
@@ -212,7 +268,19 @@ No disease-modifying drugs exist for FTLD yet. Treatment targets symptoms and FT
 
 **Exam trap:** Cholinesterase inhibitors have no theoretical basis in FTD and can aggravate agitation. Reserve them for biomarker-confirmed AD in lvPPA.
 
-<p class="section-sources">Sources: <a href="?chapter=63#p982">Hazzard p. 982</a>, <a href="?chapter=63#p986">986–991</a>; Rascovsky et al., International bvFTD Criteria, 2011; Gorno-Tempini et al., International PPA Criteria, 2011</p>
+**FTLD subtype classification and therapy flow**
+
+```flow
+Early personality shift without amnesia -> suspect FTD over AD (p. 982)
+Need 3/6 bvFTD signs -> disinhibition, apathy, empathy loss, repetitive acts, hyperorality, executive (p. 982)
+High MMSE despite disability -> test abstract reasoning and bilateral frontal FDG-PET (p. 989)
+Isolated early language decline (2+ years in Hazzard) -> separate nfvPPA, svPPA, and lvPPA (p. 987)
+nfvPPA (mostly tau) vs svPPA (TDP-43 C) -> AD-confirmed lvPPA may use cholinesterase inhibitors (p. 988)
+Treat bvFTD behavioral symptoms -> SSRIs may ease carbohydrate craving and compulsions (p. 991)
+Avoid cholinesterase inhibitors in FTD -> no theoretical basis and can aggravate agitation (p. 991)
+```
+
+<p class="section-sources">Sources: <a href="?chapter=63#p982">Hazzard p. 982</a>, <a href="?chapter=63#p986">986–991</a>; Rascovsky et al. International bvFTD Criteria, 2011; Gorno-Tempini et al. International PPA Criteria, 2011</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-bdc90ebe3c1c31ceaf06284d,mcq-4de2f99d12c0f96618a8056a,mcq-39daaaaa01ff78a8a4d73bcf,mcq-7892555b8057c689d6d7f8d4,mcq-1c14df9a7f211b844a328592">Asked 5x · 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Amyotrophic lateral sclerosis
@@ -227,6 +295,8 @@ Up to 45% of patients develop pseudobulbar affect. Always screen ALS patients fo
 
 > Current practice (not the book): Gold Coast criteria require progressive motor decline and mimic exclusion. Diagnosis needs UMN plus LMN signs in one region or LMN in two; EMG is supportive, not obligatory.
 
+**ALS motor neuron signs and clinical management**
+
 | ALS domain | Key clinical signs or therapy |
 | :--- | :--- |
 | Lower motor neuron (LMN) | Muscle atrophy and fasciculations |
@@ -239,7 +309,17 @@ Up to 45% of patients develop pseudobulbar affect. Always screen ALS patients fo
 
 **Exam trap:** Routinely screen clinically pure ALS patients for FTD behavioral changes. Remember that *C9orf72*, not *SOD1*, is the most common mutation.
 
-<p class="section-sources">Sources: <a href="?chapter=63#p991">Hazzard p. 991</a>; Shefner et al., Gold Coast ALS Criteria, 2020; Qalsody prescribing information</p>
+```chart
+type: bar
+title: ALS clinical overlap, bulbar onset, and survival (%)
+ALS with FTLD symptoms (about) | 50% | p. 991
+3-year survival in ALS | 50% | p. 991
+Pseudobulbar affect in ALS (up to) | 45% | p. 991
+Bulbar-onset ALS (about) | 25% | p. 991
+FTLD patients developing ALS (about) | 15% | p. 991
+```
+
+<p class="section-sources">Sources: <a href="?chapter=63#p991">Hazzard p. 991</a>; Shefner et al. Gold Coast ALS Criteria, 2020; Qalsody prescribing information</p>
 
 ## Corticobasal degeneration
 
@@ -256,6 +336,8 @@ Syndromes span bvFTD or nfvPPA to asymmetric parkinsonism. Patients often develo
 ### Symptomatic treatment and pathology contrast
 
 Treatment is strictly symptomatic, and cholinesterase inhibitors have no role. **Levodopa** helps a minority of patients. Match each targeted therapy to its main symptom:
+
+**Symptomatic treatments for corticobasal degeneration**
 
 | Symptom target | Symptomatic option |
 | :--- | :--- |
@@ -280,18 +362,20 @@ Patients often develop apathy and utilization behavior. Unlike FTD, PSP causes f
 
 The diagnostic hallmark is **vertical supranuclear gaze palsy**, with downward gaze loss more specific than upward. Early vertical oculocephalic reflexes remain preserved. Eye examination also shows square wave jerks and saccadic hypometria greater on command than pursuit.
 
+**Clinical, ocular, imaging, and treatment features of PSP**
+
 | PSP domain | Characteristic finding |
 | :--- | :--- |
-| Gait and motor | Early backward falls (60%), axial > limb rigidity, ~25% bradykinesia |
+| Gait and motor | Early backward falls (60%), axial > limb rigidity, 46% dysphagia within 5 years, ~25% bradykinesia |
 | Ocular motility | Downward > upward gaze palsy, preserved oculocephalic reflex, square wave jerks |
 | Brain MRI | Dorsal midbrain atrophy with dilated third ventricle ("hummingbird sign") |
-| Management | Occupational therapy, fall prevention, brief levodopa trial |
+| Management | Occupational therapy, fall prevention, levodopa trial (helps some briefly) |
 
 Brain MRI classically shows dorsal midbrain atrophy with a dilated third ventricle, called the **"hummingbird sign"**. Offer occupational therapy, fall prevention, and a levodopa trial. Levodopa helps some patients briefly before losing efficacy.
 
 ![Table 63-5: Neurodegenerative disorders comparison table (p. 993)](hazzard8e_ch63_table63-5_p993.webp)
 
-Table 63-5 summarizes overlapping neurodegenerative dementias. Note a book misprint in the bvFTD pathology cell, which omits FUS (<10% of FTLD).
+Table 63-5 summarizes overlapping neurodegenerative dementias.
 
 **Exam trap:** Early backward falls and slowed vertical saccades localize directly to dorsal midbrain atrophy. These clues cleanly separate PSP from PD and CBD.
 
@@ -303,6 +387,8 @@ Table 63-5 summarizes overlapping neurodegenerative dementias. Note a book mispr
 Spinocerebellar ataxias (SCAs) are progressive cerebellar degenerations with a prevalence of 1 to 4 per 100,000. Founder effects appear in Cuba (**SCA 2**), the Azores (SCA 3), and Mexico (SCA 10). Onset peaks in the 3rd decade. Autosomal-dominant trinucleotide-repeat expansions show polyglutamine repeat length inversely determining onset age.
 
 Genetic testing identifies **40% to 60%** of familial cases and under 25% of sporadic cases. Diagnostic yield drops above age 40. Specific SCA subtypes cause characteristic noncerebellar features.
+
+**Spinocerebellar ataxia subtypes by feature and founder region**
 
 | SCA feature or founder cluster | Associated subtypes |
 | :--- | :--- |
@@ -344,6 +430,8 @@ Older adults face heightened antiepileptic drug toxicity across organ systems. S
 - Hepatic, renal, and cardiac conduction risks.
 - Polypharmacy interactions.
 
+**Epilepsy causes and therapies in older adults**
+
 | Clinical situation | Key cause or preferred therapy |
 | :--- | :--- |
 | Post-stroke seizure | Acute: usually hemorrhagic; chronic: ischemic or hemorrhagic |
@@ -364,6 +452,8 @@ Suitable AED choices in older adults include **lamotrigine, levetiracetam, lacos
 Traumatic brain injury (TBI) outcomes depend on mechanism, severity, and recurrence. Repeated mild blows increase risk for chronic traumatic encephalopathy (CTE). **Penetrating (open) TBI** disrupts the dura mater and carries the highest morbidity and mortality. It requires intensive care unit (ICU) monitoring and brings a >50% post-traumatic epilepsy risk.
 
 Nonpenetrating (closed) TBI predominates in older adults after falls. Subdural hematoma can cause subacute cognitive decline even after minimal impact. Grade initial TBI severity using the **Glasgow Coma Scale (GCS)** and duration of unconsciousness or amnesia.
+
+**Traumatic brain injury categories, criteria, and features**
 
 | TBI category | Criteria and clinical features |
 | :--- | :--- |
@@ -396,48 +486,45 @@ Exam trap: Hazzard explicitly states that developing PCS **does NOT directly cor
 - Brain MRI description of the multiple system atrophy "hot cross bun" sign misprints "middle cerebral peduncles" in one sentence before naming middle cerebellar peduncles in the next, and Table 63-5 prints "pontomedullary" instead of pontine (pp. 986, 993).
 - Table 63-5 omits FUS (fused in sarcoma) pathology from the behavioral variant frontotemporal dementia row despite listing FUS in the text (p. 993).
 - Genetics text for MAPT (microtubule-associated protein tau) misprints "third of fourth" decade instead of third or fourth decade (p. 990).
+- Table 63-3 lists REM sleep behavior disorder as a suggestive feature, while the chapter text counts it among the core features.
 
 ## Key numbers
 
 ### What the exam asked
 
-- **2026:** Vertical supranuclear gaze palsy and abnormal saccades indicate **progressive supranuclear palsy (PSP)**.
-- **2025:** REM sleep behavior disorder (RBD) signals α-synuclein dementia (~85% DLB, 60% MSA, 15% PD).
-- **2025, 2022:** Probable **dementia with Lewy bodies (DLB)** needs dementia plus ≥2 core features, or 1 core plus indicative biomarker. Core features are fluctuating cognition, visual hallucinations, RBD, and spontaneous parkinsonism.
-- **2025, 2023:** **Cholinesterase inhibitors**, such as donepezil, are first-line in DLB even at MMSE 10/30. They also reduce visual hallucinations.
-- **2025:** PSP with backward falls, axial rigidity, and gaze palsy localizes to **dorsal midbrain** atrophy ("hummingbird sign").
-- **2024, 2022:** **Bradykinesia**, older onset, nontremor/bilateral signs, and declining levodopa response predict Parkinson disease dementia (PDD).
-- **2024, 2023, 2020:** **Multiple system atrophy (MSA)** pairs RBD and brisk reflexes with orthostasis, urinary urgency, and constipation. **MSA-C** presents with ataxia, dysarthria, and dysphagia.
-- **2024:** Postconcussive syndrome (PCS) includes headache, vertigo, insomnia, and mood or cognitive decline. Hazzard states PCS does not correlate with injury severity, though 2024 keyed initial severity.
-- **2024:** Behavioral variant frontotemporal dementia (bvFTD) corresponds to **tau** (or TDP-43, <10% FUS) frontotemporal lobar degeneration (FTLD).
-- **2024, 2023:** **Fluctuating cognition** swinging MMSE by up to 50% (such as 18 to 23–25) is a core DLB feature.
-- **2022:** In bvFTD, MMSE stays high while **MoCA abstract reasoning** and executive testing show deficits.
-- **2022:** Systematized delusions are a **supportive**, not core, feature in DLB criteria.
-- **2021:** FDG-PET in bvFTD shows **bilateral frontal hypometabolism**, separating FTD from Alzheimer disease (AD).
-- **2020:** **SSRIs** are first-line for behavioral symptoms (disinhibition, sweet cravings, compulsions) in bvFTD.
-- **2020:** **Orthostatic hypotension (OH)** supports DLB alongside rapid decline, getting lost, and RBD.
+- **2026, 2025:** Vertical supranuclear gaze palsy, abnormal saccades, early falls, and axial rigidity indicate **progressive supranuclear palsy (PSP)** and localize to **dorsal midbrain** atrophy ("hummingbird sign").
+- **2025, 2024, 2023, 2022, 2020:** **Dementia with Lewy bodies (DLB)** core features are fluctuating cognition, visual hallucinations, rapid eye movement (REM) sleep behavior disorder (RBD), and spontaneous parkinsonism; **cholinesterase inhibitors** (donepezil) are first-line and reduce hallucinations, whereas systematized delusions and **orthostatic hypotension** are supportive.
+- **2024, 2023, 2020:** **Multiple system atrophy (MSA)** pairs early severe autonomic failure (orthostasis, urinary incontinence, constipation) and RBD with parkinsonism or ataxia (**MSA-C**: ataxia, dysarthria, dysphagia), brisk reflexes, nocturnal stridor, and preserved early cognition.
+- **2024, 2023, 2022, 2021, 2020:** **Behavioral variant frontotemporal dementia (bvFTD)** pairs high Mini-Mental State Examination (MMSE) scores with impaired **abstract reasoning** (Montreal Cognitive Assessment, MoCA), **bilateral frontal hypometabolism** on FDG-PET, and **tau** or TDP-43 frontotemporal lobar degeneration (FTLD); **SSRIs** treat disinhibition, sweet cravings, and compulsions (avoid cholinesterase inhibitors).
+- **2024, 2022:** **Bradykinesia**, older onset, nontremor/bilateral signs, and declining levodopa response predict **Parkinson disease dementia (PDD)**.
+- **2024:** **Postconcussive syndrome (PCS)** causes headache, vertigo, insomnia, depression, anxiety, and subtle personality or cognitive decline.
 
-### Must-know thresholds and rules
-
-Diagnose **DLB** when dementia precedes or coincides with parkinsonism, keeping the 1-year rule for research. PDD follows years after PD and affects ~30% of older PD patients. Gold Coast ALS criteria drop obligatory electromyography (EMG). Avoid cholinesterase inhibitors in bvFTD and CBD, reserving them for AD-confirmed logopenic PPA.
-
-| Disorder | Onset and prevalence | Secondary ranges and cutoffs |
+| Measure | Value | Page / Asked |
 | :--- | :--- | :--- |
-| DLB | Mean 75 y (50–80), >50% APOE ε4 AD | Hallucinations ~2/3, depression ≤40%, parkinsonism ≤70% book (>85% 2017), MMSE −4 to −5/y (AD −3/y), 10-y survival (~10%/y disability, rapid 1–2 y) |
-| MSA | Mean 54 y (~3:1 M:F), 0.6/100,000/y (6 >50 y) | MSA-P ~80%, MSA-C ~20%, sleep fragmentation 53%, early waking 33%, insomnia 20%, RBD ≤60%, ~1/3 levodopa, PD mimic ≤5 y, 6–10 y survival (40% 10 y) |
-| FTLD & genes | bvFTD >50% (mid-50s), brain ≥750 g, Pick ~20% | ~50% tau, ~50% TDP-43, <10% FUS, nfvPPA ~20% TDP-43A, MAPT ~52 y, GRN 35–80 y (≤11% sporadic, 25% familial, >10% autoimmunity, ~10% >70 y asymptomatic), C9orf72 6th decade |
-| ALS | Incidence 1–2/100,000/y (~2:1 M:F), ~25% bulbar | Pseudobulbar affect ≤45%, ~15% FTLD→ALS, ~50% ALS→FTLD, 50% 3-y survival |
-| PSP & CBD | PSP 1/100,000 (7 >55 y), CBD mid-60s | PSP: 60% backward falls, 46% dysphagia ≤5 y, ~25% bradykinesia, 6–10 y survival |
-| SCA, epilepsy, TBI | SCA 1–4/100,000, AD epilepsy 10%–22%, PCS 30%–80%, penetrating TBI >50% seizures | SCA yield 40%–60% familial (<25% sporadic, drops >40 y), GCS 13–15 mild (9–12 moderate, <9 severe), LOC <30 m, PTA <24 h |
+| Probable DLB criteria | Dementia + ≥2 core features, or 1 core + ≥1 suggestive (Table 63-3); text includes RBD as core | [p. 984](?chapter=63#p984) · 2025, 2022 |
+| DLB vs PDD 1-year rule | PDD arises years–decades after Parkinson disease (PD); DLB precedes or coincides (arbitrary 1-y research rule) | [p. 984](?chapter=63#p984) · 2025 |
+| RBD prevalence | 85% in DLB; up to 60% in MSA; 15% in PD | [p. 983](?chapter=63#p983) · 2025 |
+| DLB vs Alzheimer disease (AD) MMSE drop | DLB: 4–5 points/y common (vs AD: 3 points/y typical) | [p. 984](?chapter=63#p984) · 2025 |
+| MSA orthostatic hypotension | Criteria: 30 mm Hg systolic BP (SBP) drop; practice: 20 mm Hg SBP or 10 mm Hg diastolic BP (DBP) drop without appropriate heart rate rise | [p. 986](?chapter=63#p986) · 2024, 2023, 2020 |
+| MSA subtype split | Parkinsonian (MSA-P): 80%; cerebellar (MSA-C): ~20% | [p. 985](?chapter=63#p985) · 2024, 2023 |
+| FTLD pathology & bvFTD share | bvFTD >50% of frontotemporal dementia (FTD); nearly half tau, similar share TDP-43, <10% FUS | [p. 987](?chapter=63#p987) · 2024 |
+| PCS rate & severity rule | Affects 30%–80%; injury severity does not directly correlate per Hazzard (2024 exam key also accepted correlation) | [p. 995](?chapter=63#p995) · 2024 |
+| DLB MMSE fluctuation | Day-to-day MMSE scores vary up to 50% | [p. 983](?chapter=63#p983) · 2023 |
+| MSA levodopa response | About one-third respond early | [p. 986](?chapter=63#p986) · 2020 |
+| DLB onset & co-pathology | Reported mean 75 y (50–80 y); slight male predominance; >50% of *APOE* ε4 AD brains have Lewy bodies | [p. 983](?chapter=63#p983) |
+| DLB symptom rates & survival | Hallucinations ~2/3; depression up to 40%; parkinsonism up to 70%; mean survival 10 y (rapid 1–2 y), disability ~10%/y | [p. 983](?chapter=63#p983) |
+| PDD prevalence | About 30% of PD patients develop dementia (about one-third of older PD) | [p. 981](?chapter=63#p981), [p. 985](?chapter=63#p985) |
+| MSA epidemiology & survival | Mean 54 y (~3:1 M:F); estimated 0.6/100,000 person-y (6/100,000 >50 y); survival 6–10 y (estimated 40% at 10 y) | [p. 985](?chapter=63#p985) |
+| MSA course, sleep, & caveats | Evolves beyond PD mimic within 5 y; sleep fragmentation 53%, early waking 33%, insomnia 20%; rethink if <30 y or familial | [p. 986](?chapter=63#p986) |
+| bvFTD <60 y & criteria | Most common dementia <60 y; possible bvFTD requires 3 of 6 early features | [p. 982](?chapter=63#p982) |
+| FTLD autopsy brain weight | As little as 750 g at autopsy | [p. 986](?chapter=63#p986) |
+| bvFTD onset, PET, & Pick | Mean onset mid-50s; amyloid PET useful <70 y; Pick disease ~20% of clinical bvFTD | [p. 989](?chapter=63#p989) |
+| Primary progressive aphasia (PPA) duration | At least 2 y of isolated language symptoms initially | [p. 987](?chapter=63#p987) |
+| Nonfluent PPA (nfvPPA) pathology | Most tau (corticobasal degeneration, CBD; PSP; Pick); ~20% TDP-43 (usually type A) | [p. 988](?chapter=63#p988) |
+| FTLD tau isoforms | Pick disease usually 3Rtau; PSP and CBD 4Rtau | [p. 990](?chapter=63#p990) |
 
-| Condition | Threshold or exclusion | First-line and avoid |
-| :--- | :--- | :--- |
-| DLB (2017) | ≥2 core (with RBD) or 1 core + DAT (78% sensitivity / 90% specificity), ¹²³I-MIBG, PSG | Cholinesterase inhibitor first, avoid over-the-counter anticholinergics |
-| MSA OH | Book ≥30 SBP, 2022 ≥20/10 mm Hg (ΔHR/ΔSBP <0.5) in 3–10 min | Dementia or non-drug hallucinations ≤3 y exclude MSA, midodrine/fludrocortisone |
-| bvFTD / PPA | Possible bvFTD 3/6 features, 2011 PPA drops 2-y wait | SSRIs for behavior, no cholinesterase inhibitors unless AD-lvPPA |
-| ALS / seizures | Gold Coast (UMN+LMN ≥1 region or LMN ≥2), lobar bleed = CAA | Riluzole, IV/oral edaravone, tofersen (SOD1), check sodium on oxcarbazepine (SIADH) |
 
-<p class="section-sources">Sources: <a href="?chapter=63#p981">Hazzard p. 981–995</a>; McKeith et al. (2017); Wenning et al. (2022); Rascovsky et al. (2011); Gorno-Tempini et al. (2011); Shefner et al. (2020); AGS Beers Criteria (2023)</p>
+<p class="section-sources">Sources: <a href="?chapter=63#p981">Hazzard p. 981–995</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-547eebb19117759411a47609,mcq-e5b559956f7d5143d12a8b45,mcq-220af0ce42a5a8e6b5aa8ccc,mcq-b6e0367710cf1836980a73db,mcq-67b7012b2c6b8397c06e1497,mcq-127a926990dd25ce35544cb7,mcq-300e85c3df241e45f364fa87,mcq-14a74b272deb47e84ad4ed44,mcq-bdc90ebe3c1c31ceaf06284d,mcq-8ebd24e88685391b550381e3,mcq-703cfc1d9afec925dcee40fd,mcq-4de2f99d12c0f96618a8056a,mcq-09dd973c12abe37ee635c2e7,mcq-9643bbe4c185d5b5e3955d8b,mcq-98b49863a810b2eb913c19a8,mcq-39daaaaa01ff78a8a4d73bcf,mcq-5bf331fde8ae2c6f9f86f24b,mcq-75f20a243f65f847ffef005f,mcq-7892555b8057c689d6d7f8d4,mcq-4856c7ff9699788b6989204c,mcq-1c14df9a7f211b844a328592,mcq-11cd4c7df5f06368806ea398">Asked 22x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Test yourself

@@ -25,6 +25,8 @@ PD typically begins in the early sixties and affects over 1% of adults older tha
 
 Environmental and genetic susceptibilities interact to cause PD. Longer exposure to repetitive head impacts in contact sports raises risk. It links to neocortical Lewy body disease, parkinsonism, and dementia. Inverse environmental links also exist, though none establish preventive therapy.
 
+**Environmental and lifestyle factors linked to Parkinson disease**
+
 | Association | Exposures and clinical note |
 |---|---|
 | Higher PD risk | Pesticides, industrial solvents, **manganese** (heavy metals), rural farming, well water, repetitive head trauma |
@@ -51,6 +53,8 @@ Four aging-amplified processes converge on nigral death. They include mitochondr
 
 In the six-stage Braak model, Lewy pathology begins in the medulla and olfactory tubercle. These stages 1–2 cause premotor symptoms, though peripheral gut and myocardial deposits may start decades earlier. Pathology reaches the substantia nigra at **stage 3** (motor onset) and the cortex in stages 5–6 (dementia).
 
+**Braak stages of Lewy pathology progression**
+
 | Braak stage | Primary sites | Clinical phase |
 |---|---|---|
 | Stages 1–2 | Medulla and olfactory tubercle | Premotor symptoms |
@@ -59,12 +63,15 @@ In the six-stage Braak model, Lewy pathology begins in the medulla and olfactory
 
 Unlike PD, PSP and CBS are **tauopathies** driven by misfolded tau. MSA features glial alpha-synuclein inclusions rather than neuronal Lewy bodies. DLB overlaps with Parkinson disease dementia (PDD) through cortical Lewy bodies. DLB also shows prominent amyloid plaques and fewer tangles than Alzheimer disease.
 
+**Neuropathologic features across parkinsonian disorders**
+
 | Disorder | Dominant pathology | Key distinction |
 |---|---|---|
 | PD | Neuronal alpha-synuclein Lewy bodies | SNpc dopaminergic loss |
 | MSA | Glial alpha-synuclein inclusions | Not neuronal Lewy bodies |
 | PSP, CBS | Misfolded tau (tauopathies) | Non-synuclein pathology |
-| DLB, PDD | Cortical Lewy bodies | Prominent amyloid plaques, fewer tangles than Alzheimer disease |
+| DLB | Cortical Lewy bodies | Prominent cerebral amyloidopathy, fewer tangles than Alzheimer disease |
+| PDD | Cortical Lewy bodies | Motor symptoms precede dementia by >1 year |
 
 <p class="section-sources">Sources: <a href="?chapter=61#p938">Hazzard pp. 938–939</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-66ccc4806be30db38956eb5f">Asked 1x · 2024</a></p>
@@ -88,7 +95,7 @@ United Kingdom (UK) Brain Bank, Gelb, and 2015 Movement Disorders Society (MDS) 
 
 Essential tremor is the classic misdiagnosis because it is bilateral and postural. It increases during kinetic tasks such as handwriting or finger-to-nose testing. By contrast, PD causes a predominant **rest tremor** that diminishes with voluntary action, though mixed syndromes can coexist. For disabling limb tremor in essential tremor, a beta blocker such as propranolol has established efficacy.
 
-<div hidden data-study-aid="Movement Disorders Society criteria for Parkinson disease" data-reader-metadata="study-aid"></div>
+<div hidden data-study-aid="MDS Parkinson criteria" data-reader-metadata="study-aid"></div>
 
 ### Adjunctive testing and neuroimaging
 
@@ -109,12 +116,15 @@ Always exclude **secondary parkinsonism** from medications, toxins, or other int
 - Toxins: manganese, carbon monoxide, cyanide
 - Brain lesions and inflammation: strokes, tumors, trauma, encephalitis, normal pressure hydrocephalus
 
-| Syndrome | Key features & red flags | Imaging, pathology & course |
-|---|---|---|
-| **PSP** | Falls in year 1, vertical downgaze palsy, axial rigidity, early dysphagia, frontal apathy | Tauopathy, midbrain atrophy, sagittal MRI **hummingbird sign** |
-| **MSA** | Severe early dysautonomia (orthostasis, urinary/erectile failure), cerebellar ataxia (MSA-C), nocturnal stridor, spared cognition | Glial alpha-synuclein, **hot cross bun sign**, ~5 years to severe disability |
-| **CBS** | Asymmetric rigidity or dystonia, limb myoclonus, **alien-limb phenomenon**, apraxia, cortical sensory loss | Tauopathy, asymmetric parietofrontal atrophy on MRI |
-| **DLB** | Dementia before or within 1 year of motor onset, fluctuations, visual hallucinations, dream enactment | Cortical Lewy bodies plus amyloid plaques, neuroleptic sensitivity |
+**Parkinson-plus syndromes and Lewy body disorders**
+
+| Syndrome | Onset | Hallmark sign | MRI sign | Key clue |
+|---|---|---|---|---|
+| **PSP** | Falls in year 1 (6th–7th decade) | Vertical downgaze palsy | Midbrain atrophy (**hummingbird sign**) | Symmetric axial rigidity, early dysphagia, frontal apathy |
+| **MSA** | Median 6th decade (~5 yr to severe disability) | Early autonomic failure (orthostasis, urinary); variable cerebellar ataxia | Brainstem/cerebellar atrophy (**hot cross bun sign**) | Nocturnal stridor, rapid eye movement (REM) sleep behavior disorder (RBD); cognition usually spared |
+| **CBS** | Asymmetric onset (6th–7th decade) | Asymmetric rigidity or dystonia, apraxia | Asymmetric focal parietofrontal cortical atrophy | **Alien-limb phenomenon**, myoclonus, cortical sensory loss |
+| **DLB** | Dementia before or within 1 yr of motor onset (1-year rule) | Cognitive fluctuations, recurrent visual hallucinations | No specific MRI sign (abnormal DaT SPECT) | RBD, neuroleptic sensitivity, higher cortical amyloid |
+| **PDD** | Dementia >1 yr after motor onset (1-year rule) | Visuospatial/executive decline, visual hallucinations, fluctuations | No specific MRI sign (abnormal DaT SPECT) | ~50% within 10 yr of PD; RBD; high delirium risk |
 
 MSA includes parkinsonian (MSA-P) and cerebellar (MSA-C) subtypes. Nocturnal laryngeal stridor from vocal-fold hypokinesia can be life-threatening. Otolaryngology monitoring and nasal continuous positive airway pressure (CPAP) may help. Emergency tracheostomy may conflict with care goals.
 
@@ -131,7 +141,19 @@ One core feature plus an indicative biomarker also qualifies for probable DLB. I
 
 Higher cortical amyloid on positron emission tomography (PET) may guide prognosis. Body-first subtyping, where RBD precedes PD by at least 1 year, also informs prognosis.
 
-<p class="section-sources">Sources: <a href="?chapter=61#p936">Hazzard p. 936</a> (<a href="?chapter=61#book-table-61-1">Table 61-1</a>), <a href="?chapter=61#p939">pp. 939–943</a> (<a href="?chapter=61#book-table-61-3">Tables 61-3</a> and <a href="?chapter=61#book-table-61-4">61-4</a>, <a href="?chapter=61#book-figure-61-1">Figure 61-1</a>); <a href="https://pubmed.ncbi.nlm.nih.gov/26474316/">Postuma et al., MDS 2015</a>; American Academy of Neurology essential tremor summary 2011; Dementia with Lewy Bodies Consortium 2017; Siderowf et al., <em>Lancet Neurology</em> 2023.</p>
+![Table 61-4: Comparison of diagnostic features for Parkinson disease and atypical parkinsonian syndromes (p. 941)](hazzard8e_ch61_table61-4.webp)
+
+```chart
+type: bar
+title: Parkinsonism diagnostic and progression timelines (years)
+DLB dementia from motor onset (<=1 yr) | 1 yr | p. 941
+PD exclusion if gait freezing occurs (<=3 yr) | 3 yr | p. 941
+Supportive PD motor symptom duration (>5 yr) | 5 yr | p. 941
+MSA mean time to severe disability (~5 yr) | 5 yr | p. 942
+PD dementia (~50% develop within 10 yr) | 10 yr | p. 942
+```
+
+<p class="section-sources">Sources: <a href="?chapter=61#p936">Hazzard p. 936</a> (<a href="?chapter=61#book-table-61-1">Table 61-1</a>), <a href="?chapter=61#p939">pp. 939–943</a> (<a href="?chapter=61#book-table-61-3">Tables 61-3</a> and <a href="?chapter=61#book-table-61-4">61-4</a>, <a href="?chapter=61#book-figure-61-1">Figure 61-1</a>); <a href="https://pubmed.ncbi.nlm.nih.gov/26474316/">Postuma et al. MDS 2015</a>; American Academy of Neurology essential tremor summary 2011; Dementia with Lewy Bodies Consortium 2017; Siderowf et al. <em>Lancet Neurology</em> 2023.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5aff8ef3237b31ebc14818a4,mcq-fe0fe26539d3780822b8f018,mcq-584a3091801f4b8f87c4f086,mcq-592ed9671a2804086a3079b9,mcq-639704ca0a2e07b231f57fca,mcq-a107f1d68006598cfe6fe356,mcq-13fabc9f0d6f8fd34d20852e,mcq-c1a3dda929d99ddfdddc6b5c">Asked 8x · 2026, 2025, 2024, 2023, 2021</a></p>
 
 ## Motor pharmacotherapy and surgical treatment
@@ -192,6 +214,18 @@ Candidates with severe speech, gait, cognitive impairment, or suicidal depressio
 
 > **Current practice (not the book):** European guidelines recommend offering STN DBS once fluctuations escape oral therapy. They allow it at early fluctuations, but advise against surgery in early PD without fluctuations.
 
+**PD motor treatment and complication flow**
+
+```flow
+Older than 70 years starting PD therapy? (p. 944)
+yes: Prefer levodopa; agonists raise confusion and hallucination risk (p. 944)
+no: Use levodopa or non-ergot agonist; avoid ergots due to fibrosis (p. 944)
+End-of-dose wearing-off -> shorten intervals or add COMT, MAO-B, or A2A drug (p. 945)
+>=6 daily doses with dose failures -> consider duodenal levodopa or DBS (p. 945)
+Peak-dose dyskinesia -> lower individual levodopa dose or add amantadine 100–200 mg BID (p. 946)
+Refractory tremor or fluctuations -> STN/GPi DBS if free of severe cognitive, gait, or suicidal deficits (p. 949)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=61#p943">Hazzard pp. 943–947</a>, <a href="?chapter=61#p949">p. 949</a> (<a href="?chapter=61#book-table-61-5">Tables 61-5</a>, <a href="?chapter=61#book-table-61-6">61-6</a>, and <a href="?chapter=61#book-table-61-7">61-7</a>); American Academy of Neurology early PD guideline 2021; European Academy of Neurology and Movement Disorder Society–European Section DBS guideline 2022; <a href="https://www.nice.org.uk/guidance/ta934/chapter/1-Recommendations">NICE TA934, 2023</a>; <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_14_76181124.pdf">Israeli Ministry of Health APO-go label</a>; <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a0e47a9d-78e7-4523-983a-aa259f221736">Tasmar</a>, <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=28e806e4-951c-40a9-9f0c-d0929caf054c">Vyalev</a>, <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f3552b6e-5ae7-4993-aa1a-e399c4a7080a">Onapgo</a>, and <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=63d9d4aa-5f92-45b0-98d0-d6ec38b727cb">amantadine</a> labels.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-704a1bc1d1352115cfd1c494,mcq-7c399ddd1ed048f9ccb52dbf,mcq-7a90308e12b3ad9cc1b6f81a,mcq-8967c8cfe2bde76fda19ff30,mcq-16cdb9d2de9f736383dda397,mcq-991b3e62e78d2629cd03bad6,mcq-3ed537d091c4ac13b638e895,mcq-229f23d07885f884509c55bc,mcq-5fc8a91de7d78511b9bbba72">Asked 9x · 2026, 2025, 2024, 2022, 2021</a></p>
 
@@ -243,7 +277,18 @@ Orthostatic hypotension responds partially to fludrocortisone, midodrine, or dro
 | Fatigue & orthostasis | Treat sleep/depression, modafinil, fludrocortisone, midodrine, droxidopa | Separate fatigue from excessive dopaminergic sleepiness |
 | PDD & constipation | Donepezil, rivastigmine, fiber, polyethylene glycol, lubiprostone | Donepezil bradycardia mimics motor presyncope |
 
-<p class="section-sources">Sources: <a href="?chapter=61#p942">Hazzard p. 942</a>, <a href="?chapter=61#p945">pp. 945–948</a> (<a href="?chapter=61#book-table-61-7">Table 61-7</a>), <a href="?chapter=59#p912">Chapter 59 p. 912</a>; <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e6bea44-57d6-4bac-9328-46e1ee59f83b">Nuplazid label, 2026</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/36515157/">Howell et al., American Academy of Sleep Medicine RBD guideline, 2023</a>.</p>
+**PD psychosis and delirium step-down flow**
+
+```flow
+PD hallucinations -> stop benzodiazepines, anticholinergics, opioids; reduce dopaminergic load as tolerated (p. 946)
+Severe psychosis or acute delirium? (p. 946)
+yes: Hospitalize, start antipsychotic, and taper anti-PD drugs stepwise over 3 days (p. 946)
+no: Persistent hallucinations -> start bedtime quetiapine 25 mg or pimavanserin (p. 946)
+Ineffective or frightening -> clozapine with weekly blood counts; ~1%–2% agranulocytosis risk (p. 946)
+Antipsychotic rule -> avoid typical and other atypical antipsychotics, which worsen parkinsonism (p. 947)
+```
+
+<p class="section-sources">Sources: <a href="?chapter=61#p942">Hazzard p. 942</a>, <a href="?chapter=61#p945">pp. 945–948</a> (<a href="?chapter=61#book-table-61-7">Table 61-7</a>), <a href="?chapter=59#p912">Chapter 59 p. 912</a>; <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e6bea44-57d6-4bac-9328-46e1ee59f83b">Nuplazid label, 2026</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/36515157/">Howell et al. American Academy of Sleep Medicine RBD guideline, 2023</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c422e711b9b76e815a130a7a,mcq-dac49a0a832949e5496bfde8,mcq-d1250479506c48ee2bf3b920,mcq-fb38ffdddc5df94e127de7f1,mcq-b722617aa8858adb7209c45d">Asked 5x · 2026, 2024, 2022, 2021</a></p>
 
 ## Rehabilitation, gait, and continuing care
@@ -269,6 +314,8 @@ Fit mobility aids at the greater trochanter or wrist crease for 20° to 30° elb
 - Low activity
 
 Use canes opposite the weaker side. Match walkers to gait: no-wheel step-to, two-wheeled indoor, and four-wheeled outdoor models. Crutches demand strong dynamic balance, while power wheelchairs and scooters require intact cognition and driving-safety testing.
+
+**Abnormal gait patterns, clinical features, and causes**
 
 | Gait pattern | Key clinical features | Likely cause |
 |---|---|---|
@@ -366,58 +413,43 @@ Because medical comorbidity severity drives disability and death, coordinate pri
 
 ### What the exam asked
 
-- **2026:** Bradykinesia and limb rigidity respond best to levodopa, whereas axial features resist therapy.
-- **2026:** Severe early autonomic failure and cerebellar ataxia with intact cognition favor multiple system atrophy (MSA).
-- **2026:** Treat end-of-dose wearing-off by shortening levodopa intervals or adding a catechol-*O*-methyltransferase (COMT) inhibitor.
-- **2026:** Drug-induced hallucinations are treated first by lowering total dopaminergic load after ruling out delirium.
-- **2026, 2024:** Asymmetric rest tremor (lessened by action) favors Parkinson disease (PD) over mimics and essential tremor.
-- **2025, 2021:** Deep brain stimulation (DBS) treats refractory tremor, dyskinesias, or fluctuations when cognition is intact.
-- **2025:** Dopamine transporter single-photon emission computed tomography (DaT SPECT) separates essential tremor from PD, not atypical mimics.
-- **2025:** Motor fluctuations and dyskinesias occur more often with levodopa than with dopamine agonists.
-- **2024, 2022:** Dopamine agonists cause impulse control disorders (binge eating, gambling, shopping) and sudden sleep attacks.
-- **2024:** Peak-dose choreiform dyskinesias improve by lowering each individual levodopa dose.
-- **2024:** Melatonin helps rapid eye movement (REM) sleep behavior disorder (RBD) alongside bedtime clonazepam.
-- **2024:** Heavy metals such as manganese associate with higher PD risk.
-- **2024:** Prolonged contact-sport head trauma associates with neocortical Lewy body disease, parkinsonism, and dementia.
-- **2024:** Rest tremor is a supportive Movement Disorders Society (MDS) diagnostic criterion.
-- **2024:** Lowering dopaminergic drugs does not treat depression in PD.
-- **2024:** Loss of substantia nigra pars compacta dopaminergic neurons drives PD.
-- **2024:** Patients older than 70 years start levodopa rather than a dopamine agonist.
-- **2023:** All PD criteria require bradykinesia, and United Kingdom (UK) Brain Bank criteria include postural instability.
-- **2022:** Constipation is an early nonmotor feature of PD.
-- **2022:** Continuous intestinal levodopa infusion treats severe disabling peak-dose dyskinesias.
-- **2021:** Essential tremor responds to beta blockers.
-- **2021:** Wide-based gait watching the feet signals peripheral sensory neuropathy.
-- **2021:** Persistent or frightening PD visual hallucinations respond to quetiapine.
+- **2026, 2024, 2023:** Asymmetric rest tremor (lessened by action) favors Parkinson disease (PD); bradykinesia is mandatory across criteria (United Kingdom Brain Bank includes postural instability), and bradykinesia plus limb rigidity respond best to levodopa while axial features resist.
+- **2026:** Severe early dysautonomia and cerebellar ataxia with spared cognition favor multiple system atrophy (MSA); treat wearing-off via shorter levodopa intervals or catechol-*O*-methyltransferase (COMT) inhibitors.
+- **2026, 2024, 2021:** For dopaminergic hallucinations, rule out delirium, lower dopaminergic load first, then use low-dose quetiapine (avoid other antipsychotics); lowering dopaminergic drugs does not treat PD depression.
+- **2025, 2021:** Dopamine transporter single-photon emission computed tomography (DaT SPECT) distinguishes essential tremor (beta-blocker responsive) from PD, not atypical mimics; deep brain stimulation (DBS) treats refractory tremor or fluctuations when cognition is intact.
+- **2025, 2024, 2022:** Dopamine agonists cause impulse control disorders and sudden sleep attacks, whereas levodopa causes more fluctuations; lower each levodopa dose (or use intestinal infusion) for peak-dose dyskinesias.
+- **2024, 2022, 2021:** Manganese and contact-sport head trauma associate with higher risk; constipation is an early nonmotor feature, melatonin helps rapid eye movement (REM) sleep behavior disorder (RBD), and wide-based foot-watching gait signals sensory neuropathy.
 
-### Must-know thresholds and rules
+### Numbers and clinical thresholds
 
-By the **1-year rule**, dementia before or within 1 year of motor onset defines dementia with Lewy bodies (DLB). Dementia starting later defines Parkinson disease dementia (PDD).
-
-Never stop antiparkinsonian therapy abruptly; taper over **3 days** to prevent neuroleptic-malignant-like syndrome. Avoid agonists and antimuscarinics after age 70.
-
-| Diagnosis | Mandatory core | Additional criteria |
+| Measure | Value | Page / Asked |
 |---|---|---|
-| Clinically established PD (MDS 2015) | Bradykinesia, no exclusions | Two of four supportive features |
-| Probable DLB | Dementia | Two of four core features, or one plus biomarker |
-| PDD vs DLB (1-year rule) | Motor onset timing | Dementia >1 yr after motor onset = PDD |
+| Initial levodopa age | Levodopa safer than dopamine agonists at >70 years | [p. 944](?chapter=61#p944) · 2024 |
+| Levodopa wearing-off | Adequate dose lasts <6 hours | [p. 944](?chapter=61#p944) · 2026 |
+| Levodopa fluctuations | >50% develop wearing-off or dyskinesias after 5 years | [p. 943](?chapter=61#p943) · 2025 |
+| Antiparkinsonian taper | Stepwise 3-day taper (avoids neuroleptic-malignant-like syndrome) | [p. 946](?chapter=61#p946) · 2026 |
+| PDD vs DLB (1-year rule) | Dementia before or ≤1 year of motor onset = DLB; >1 year after = PDD | [p. 939](?chapter=61#p939) · 2026 |
+| Early freezing / falls | Freezing within 3 years excludes PD; year-1 falls favor PSP | [p. 941](?chapter=61#p941) · 2026 |
+| MDS established PD | Bradykinesia, no exclusions, ≥2 of 4 supportive criteria | [p. 940](?chapter=61#p940) · 2024, 2023 |
+| Atypical parkinsonism rate | Roughly 5%–10% of PD (PSP, MSA, CBS); DLB more common | [p. 938](?chapter=61#p938) · 2024 |
+| Duodenal infusion / DBS | ≥6 levodopa doses/day with erratic gastric emptying | [p. 945](?chapter=61#p945) · 2022 |
+| Quetiapine (PD psychosis) | Start 25 mg at bedtime (if dose reduction fails) | [p. 946](?chapter=61#p946) · 2021 |
+| PD prevalence & sex | >1% (about 1%–2%) at >60 years; 100–200/100,000 overall; ~1.5× men | [p. 935](?chapter=61#p935), [p. 936](?chapter=61#p936) |
+| PD incidence | 4.5–19/100,000 person-years overall; 27.2–107.2 at >60 years | [p. 936](?chapter=61#p936) |
+| Autopsy & incidental Lewy bodies | 10%–20% misdiagnosed in life; ~20% asymptomatic elders have midbrain Lewy bodies | [p. 936](?chapter=61#p936) |
+| Sporadic vs genetic PD | >90% sporadic; 20 *PARK* loci | [p. 937](?chapter=61#p937) |
+| Nigral terminal loss | >60%–80% putamen loss at motor onset (aging: 0.5%–1%/year after decade 3) | [p. 938](?chapter=61#p938) |
+| Braak staging (6 stages) | 1–2: medulla/olfactory (premotor); 3: nigra (motor); 5–6: cortex (dementia) | [p. 939](?chapter=61#p939) |
+| Probable DLB (2017) | Dementia + ≥2 of 4 core features, or 1 core + 1 biomarker | [p. 942](?chapter=61#p942) |
+| Early nonmotor & PDD | ≥3 unexplained nonmotor symptoms prompt workup; ~50% PDD by 10 years | [p. 942](?chapter=61#p942) |
+| MSA disability course | Median onset 6th decade; mean ~5 years to severe disability | [p. 942](?chapter=61#p942) |
+| Wearing-off adjuncts | Entacapone 200 mg/dose; opicapone daily; Rytary every 2–4 hours; inhaled levodopa may act in 10–30 min | [p. 944](?chapter=61#p944), [p. 945](?chapter=61#p945) |
+| Dyskinesia drugs | Amantadine 100 mg up to 200 mg twice daily (antidyskinetic 300–400 mg/day); buspirone ≤20 mg/day may help | [p. 944](?chapter=61#p944), [p. 946](?chapter=61#p946) |
+| Clozapine agranulocytosis | ~1%–2% risk; weekly blood counts required | [p. 946](?chapter=61#p946) |
+| Antimuscarinic age limit | Avoid trihexyphenidyl and benztropine at >70 years | [p. 947](?chapter=61#p947) |
+| RBD & restless legs | Clonazepam 0.5–2 mg at bedtime (melatonin may precede/combine); RLS and periodic leg movements ~2× in PD | [p. 947](?chapter=61#p947), [p. 948](?chapter=61#p948) |
 
-| Metric | Threshold / Range | Clinical note |
-|---|---|---|
-| PD rates & genetics | 4.5–19 (27.2–107.2 >60 yr) / 100–200 per 100,000 | >1% (1%–2%) >60 yr, 1.5x men, >90% sporadic (20 *PARK* loci) |
-| Nigral terminal loss | >60%–80% at motor onset | Normal aging loses 0.5%–1% yearly after decade 3 |
-| Gait & fall screens | Timed Up and Go >12 s, Short Physical Performance Battery (SPPB) <7 | 35% abnormal >70 yr, 1/3 >65 yr fall, 70% PD fall |
-| Fried physical frailty | >=3 of 5 criteria (2 = prefrail) | Weight loss >4.5 kg (>=5%), walk >6 s (4.5 m), <383 kcal/wk men (<270 women) |
-| Rehabilitation & aid fit | >=30 min >=5x/wk, 8–15 reps | Fit handle at wrist crease for 20°–30° elbow flexion |
-
-| Drug / Intervention | Threshold / Dose | Key rule |
-|---|---|---|
-| Levodopa wearing-off | Dose <6 h (>50% by 5 yr) | Rytary every 2–4 h, inhaled 10–30 min, >=6 doses/d pump or DBS |
-| COMT inhibitors | Entacapone 200 mg/dose, opicapone daily | Tolcapone (100/200 mg): liver enzymes every 2–4 wk x 6 mo, stop if >2x upper limit |
-| Amantadine / Buspirone | 100–200 mg twice daily / <=20 mg/d | Reduce amantadine if creatinine clearance <50 mL/min/1.73 m² or age >=65 (100 mg/d) |
-| Psychosis & RBD | Quetiapine 25 mg, clonazepam 0.5–2 mg bedtime | Pimavanserin 34 mg/d (10 mg w/ strong cytochrome P450 3A4 inhibitor), clozapine 1%–2% agranulocytosis |
-
-<p class="section-sources">Sources: <a href="?chapter=61#p935">Hazzard pp. 935–950</a>, <a href="?chapter=64#p999">Chapter 64 p. 999</a>; Postuma et al., MDS 2015; American Academy of Neurology 2021; American Academy of Sleep Medicine 2023; Swanson &amp; Robinson 2020; Nuplazid, Tasmar, and amantadine labels.</p>
+<p class="section-sources">Sources: <a href="?chapter=61#p935">Hazzard pp. 935–950</a>, <a href="?chapter=64#p999">Chapter 64 p. 999</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-704a1bc1d1352115cfd1c494,mcq-c422e711b9b76e815a130a7a,mcq-5aff8ef3237b31ebc14818a4,mcq-fe0fe26539d3780822b8f018,mcq-584a3091801f4b8f87c4f086,mcq-7c399ddd1ed048f9ccb52dbf,mcq-592ed9671a2804086a3079b9,mcq-7a90308e12b3ad9cc1b6f81a,mcq-8967c8cfe2bde76fda19ff30,mcq-dac49a0a832949e5496bfde8,mcq-16cdb9d2de9f736383dda397,mcq-5461c18463aace56c08459fe,mcq-c52415f4d7c73e695361110a,mcq-639704ca0a2e07b231f57fca,mcq-d1250479506c48ee2bf3b920,mcq-991b3e62e78d2629cd03bad6,mcq-a107f1d68006598cfe6fe356,mcq-66ccc4806be30db38956eb5f,mcq-13fabc9f0d6f8fd34d20852e,mcq-3ed537d091c4ac13b638e895,mcq-229f23d07885f884509c55bc,mcq-fb38ffdddc5df94e127de7f1,mcq-c1a3dda929d99ddfdddc6b5c,mcq-7a1406b4b7eebfa0139f33f4,mcq-b722617aa8858adb7209c45d,mcq-5fc8a91de7d78511b9bbba72">Asked 26x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>
 
 ## Israeli context
@@ -534,28 +566,21 @@ After age 60, <strong>prevalence reaches 1%–2%</strong> (incidence 27.2–107.
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch53">Ham's chapter 53: Parkinson's Disease</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Genetics</strong></p>
-<ul>
-<li>Differs from Hazzard p. 938: Ham's states <strong>monogenic disease causes up to 15%</strong>; Hazzard states <strong>over 90%</strong> are sporadic. <span class="hams-cite">(Ham's p. 585)</span></li>
-<li><strong>LRRK2</strong> causes <strong>40%</strong> North African and <strong>10%–15%</strong> Ashkenazi cases; <strong>GBA1</strong> affects at least <strong>5%</strong> overall (up to <strong>20%</strong> Ashkenazi), predicting dementia and dysautonomia. <span class="hams-cite">(Ham's p. 585)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Motor features</strong></p>
-<ul>
-<li>Parkinson tremor is <strong>4 to 6 Hz</strong> and <strong>re-emerges</strong> with posture; essential tremor is <strong>6–10 Hz</strong> (about <strong>50%</strong> familial). <span class="hams-cite">(Ham's p. 585–590)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Atypical parkinsonism</strong></p>
-<ul>
-<li>Multiple system atrophy (<strong>2022</strong>) requires core dysautonomia; most need a <strong>wheelchair within 5 years</strong>, dying within <strong>10 years</strong>. <span class="hams-cite">(Ham's p. 586)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Starting levodopa</strong></p>
-<ul>
-<li>Give <strong>at least 25 mg carbidopa per 100 mg levodopa</strong> (prevents nausea), avoiding <strong>protein, calcium, or iron</strong>. <span class="hams-cite">(Ham's p. 587)</span></li>
-<li>Monoamine oxidase B inhibitors carry serotonin syndrome risk; <strong>rasagiline cannot combine with dextromethorphan</strong>. <span class="hams-cite">(Ham's p. 587)</span></li>
-<li>Differs from Hazzard p. 944: Ham's favors <strong>levodopa-first</strong> (discontinuation <strong>2%</strong> levodopa, <strong>23%</strong> monoamine oxidase B, <strong>28%</strong> agonist); Hazzard only over <strong>70</strong>. <span class="hams-cite">(Ham's p. 587)</span></li>
-<li>Differs from Hazzard p. 943: fluctuations reflect <strong>disease duration and weight, not levodopa duration</strong> (start by <strong>2 years</strong> vs <strong>5 years</strong>). <span class="hams-cite">(Ham's p. 587)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Withdrawal emergencies</strong></p>
-<ul>
-<li><strong>Parkinsonism-hyperpyrexia</strong> follows stopping levodopa, agonists, or <strong>amantadine</strong> (rigidity, hyperthermia, delirium, dysautonomia); resume prior drugs. <span class="hams-cite">(Ham's p. 588)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Monogenic vs sporadic PD</td><td><strong>Over 90%</strong> are sporadic (p. 938)</td><td>Monogenic disease causes <strong>up to 15%</strong> (Ham's p. 585)</td></tr>
+<tr><td>LRRK2 and GBA1 mutations</td><td>Not specified</td><td><strong>LRRK2</strong>: <strong>40%</strong> North African, <strong>10%–15%</strong> Ashkenazi; <strong>GBA1</strong>: at least <strong>5%</strong> overall (up to <strong>20%</strong> Ashkenazi), predicting dementia and dysautonomia (Ham's p. 585)</td></tr>
+<tr><td>PD vs essential tremor</td><td>Not specified</td><td>Parkinson tremor: <strong>4 to 6 Hz</strong>, <strong>re-emerges</strong> with posture; essential tremor: <strong>6–10 Hz</strong> (about <strong>50%</strong> familial) (Ham's p. 585–590)</td></tr>
+<tr><td>Multiple system atrophy</td><td>Not specified</td><td><strong>2022</strong> criteria require core dysautonomia; most need <strong>wheelchair within 5 years</strong>, dying within <strong>10 years</strong> (Ham's p. 586)</td></tr>
+<tr><td>Carbidopa-levodopa dosing and diet</td><td>Not specified</td><td>Give <strong>at least 25 mg carbidopa per 100 mg levodopa</strong> (prevents nausea); avoid <strong>protein, calcium, or iron</strong> (Ham's p. 587)</td></tr>
+<tr><td>MAO-B inhibitor interactions</td><td>Not specified</td><td>Monoamine oxidase B inhibitors carry serotonin syndrome risk; <strong>rasagiline cannot combine with dextromethorphan</strong> (Ham's p. 587)</td></tr>
+</tbody>
+</table>
+<p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>PD initial therapy stop rates (%) (From Ham's 8e, p. 587)</strong></p>
+<pre data-reader-metadata="hams-visual"><code class="language-chart">type: bar
+title: PD initial therapy stop rates (%) (From Ham's 8e, p. 587)
+Levodopa | 2% | Ham's 8e, p. 587
+MAO-B inhibitor | 23% | Ham's 8e, p. 587
+Dopamine agonist | 28% | Ham's 8e, p. 587</code></pre>
 </div>

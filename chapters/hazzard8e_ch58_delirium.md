@@ -313,7 +313,6 @@ Saczynski JS, Marcantonio ER, Quach L, et al. Cognitive trajectories after post-
 
 Wilson JE, Mart MF, Cunningham C, et al. Delirium. Nat Rev Dis Primer. 2020;6:1–26.
 
-
 ## 2026 exam: the six questions sourced to this chapter
 
 > Question wording is an English rendering of the IMA paper as read from its page image (the Hebrew original is the authority). Keys are from key 899478 (after appeals). The support line is the book's own text, with its printed page.

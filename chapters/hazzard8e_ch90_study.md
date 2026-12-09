@@ -107,6 +107,8 @@ An abnormal PSA or DRE leads to a transrectal or transperineal ultrasound-guided
 
 > Current practice (not the book): Pathologists no longer assign Gleason total scores of 2 to 5. The lowest total score reported today is 6.
 
+**Prostate cancer grade groups and Gleason scores**
+
 | Grade group | Gleason pattern / score |
 | --- | --- |
 | Grade group 1 | Gleason 6 or less |
@@ -122,6 +124,8 @@ An abnormal PSA or DRE leads to a transrectal or transperineal ultrasound-guided
 <a href="?chapter=90#book-table-90-2">Table 90-2</a>
 
 Risk stratification combines clinical T stage, grade group, PSA, and biopsy core extent to guide staging and therapy. Conventional staging for suspected metastases uses serum chemistries, PSA, bone scan, and abdomen-pelvis computed tomography (CT). Positron emission tomography (PET)/CT using choline or prostate-specific membrane antigen (PSMA) detects metastases more sensitively. Whole-body magnetic resonance imaging (MRI) also improves nodal and bone metastasis detection.
+
+**Prostate cancer risk groups and staging imaging**
 
 | Risk group | Clinical and biopsy criteria | Hazzard staging imaging |
 | --- | --- | --- |
@@ -193,6 +197,8 @@ Brachytherapy implants radioactive iodine-125 or palladium-103 seeds in a single
 
 No definitive randomized trials prove one local modality superior. A 2991-patient review showed similar 5-year biochemical relapse-free survival across all three treatments. Choice therefore hinges on surgical fitness, treatment logistics, and expected toxicity. Primary care physicians often refer patients to both urology and radiation oncology to compare options.
 
+**Local prostate cancer treatments and adverse effects**
+
 | Modality | Logistics and candidacy | Key adverse effects |
 | --- | --- | --- |
 | Radical prostatectomy | Single surgery; requires pelvic surgical fitness | Primary risk is urinary incontinence (varies by surgeon); impotence up to 50% |
@@ -220,6 +226,8 @@ After complete RP, PSA should become undetectable within about 6 weeks. A persis
 ## After local therapy: surveillance, biochemical recurrence and salvage
 
 Surveillance intensity depends on recurrence risk and whether the patient would accept salvage therapy. After radical prostatectomy, 45% of recurrences appear within 2 years, 77% within 5 years, and 96% within 9 years. Any man with new symptoms, particularly bone pain, needs prompt blood work and imaging regardless of schedule.
+
+**Prostate cancer follow-up schedules and recurrence thresholds**
 
 | Clinical situation | Schedule or threshold | Clinical meaning |
 | --- | --- | --- |
@@ -258,6 +266,8 @@ A positive bone scan with pain in a weight-bearing bone requires plain radiograp
 **Advanced disease at presentation, such as painful bone metastases, is treated first with ADT to suppress testosterone.** For biochemical relapse alone, early ADT cut prostate cancer mortality by 17% relative risk without changing overall survival. Initiation in biochemical relapse therefore depends on PSA doubling time, Gleason score, and patient preference. Monotherapy with a luteinizing hormone-releasing hormone (LHRH) agent and combined blockade with an antiandrogen show similar survival.
 
 <a href="?chapter=90#book-table-90-3">Table 90-3</a>
+
+**Androgen deprivation approaches, mechanisms, and agents**
 
 | Approach | Mechanism | Examples and route |
 | --- | --- | --- |
@@ -331,6 +341,8 @@ In the Cancer and Leukemia Group B (CALGB) 90202 trial, early zoledronic acid fa
 - Skeletal-related event (SRE) reduction in mCRPC
 - Systemic tumor control
 - Palliation of focal bone pain
+
+**Comparison of zoledronic acid and denosumab**
 
 | Feature | Zoledronic acid | Denosumab |
 | --- | --- | --- |

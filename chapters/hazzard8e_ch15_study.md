@@ -26,6 +26,8 @@ ACEP and the American Geriatrics Society (AGS) endorse GEDA. The Emergency Nurse
 
 National Israeli utilization data highlight the growing geriatric workload in acute care. Hospital admission rates rise sharply with age rather than plateauing after age 65. **Internal medicine** accounts for the largest share rather than acute geriatrics.
 
+**Israeli older adult emergency department visit and admission rates**
+
 | Israeli metric | Benchmark |
 | --- | --- |
 | ED visits per 1,000 people (≥85 vs 65–74 years, 2022) | **1,046.8 vs 419** (~2.5 times higher) |
@@ -134,6 +136,8 @@ Discharging untreated delirium invites return ED visits. Guidelines fail without
 
 After excluding delirium, **31%** of ED patients older than 65 years show possible cognitive dysfunction (range 12%–43%). Cognitive impairment links to longer ED stays, falls, admissions, and return visits. Three brief ED dementia screens are favored (<a href="?chapter=15#book-figure-15-3">Figure 15-3</a>):
 
+**Brief emergency department cognitive screens and cutoff thresholds**
+
 | Screen | Items & positive cutoff | Key clinical advantage or note |
 | --- | --- | --- |
 | **Caregiver-administered Alzheimer's Disease-8 (cAD8)** | 8 informant yes/no questions on multi-year cognitive change; **≥2** = high risk | Needs no cooperative patient; avoids education-related false negatives |
@@ -148,7 +152,7 @@ Reflexive hospital admission is probably inappropriate for medically stable pati
 
 <div hidden data-study-aid="AMT4 orientation items" data-reader-metadata="study-aid"></div>
 
-<p class="section-sources">Sources: <a href="?chapter=15#p209">Hazzard p. 209–213</a>; <a href="?chapter=58#p880">Hazzard Ch 58 p. 880–884</a> (UB-CAM/3D-CAM); Han et al., <em>Ann Emerg Med</em> 2013 (DTS/bCAM); Han et al., 2015 (RASS); Sessler et al., 2002 (RASS); official 4AT v1.2.</p>
+<p class="section-sources">Sources: <a href="?chapter=15#p209">Hazzard p. 209–213</a>; <a href="?chapter=58#p880">Hazzard Ch 58 p. 880–884</a> (UB-CAM/3D-CAM); Han et al. <em>Ann Emerg Med</em> 2013 (DTS/bCAM); Han et al. 2015 (RASS); Sessler et al. 2002 (RASS); official 4AT v1.2.</p>
 
 ## Safeguarding and falls
 
@@ -159,6 +163,8 @@ Elder abuse includes physical or psychological harm, financial exploitation, and
 <a id="p214"></a>
 
 The **ED Senior Abuse Identification (Senior Aid) Tool** (<a href="?chapter=15#book-figure-15-4">Figure 15-4</a>) combines AMT4 with six past-6-month questions. Questions cover daily help, belittling, causing trouble, threats, financial coercion, and attempted physical harm. If the patient reports reliably, integrate answers, complaint, and observations, and examine if uncertain. If reporting ability is lacking, perform the physical exam directly.
+
+**Physical examination findings indicating suspected elder abuse or neglect**
 
 | Suspicion tier | Physical assessment findings |
 | --- | --- |
@@ -179,6 +185,8 @@ Adults older than 65 years account for **one-fourth (25%)** of trauma admissions
 <a id="p215"></a>
 
 Falls are **multifactorial** and cannot be reduced to a single abnormal cognitive test. Separate predisposing risks, impaired protective responses, and injury-severity amplifiers (<a href="?chapter=15#book-figure-15-5">Figure 15-5</a>).
+
+**Mechanisms and risk factors driving fall injuries in elders**
 
 | Mechanism | Key factors |
 | --- | --- |
@@ -202,7 +210,7 @@ Effective secondary fall prevention connects multiple teams with shared decision
 - Physical therapy and pharmacy
 - Primary care and home modification
 
-<p class="section-sources">Sources: <a href="?chapter=15#p213">Hazzard p. 213–216</a>; Platts-Mills et al., <em>Ann Emerg Med</em> 2020 (Senior Aid validation); Israeli Penal Law s. 368ד(ב) and Ministry of Health Safeguarding Circular (s. 1.2, 8–10); Bhasin et al., 2020 (STRIDE).</p>
+<p class="section-sources">Sources: <a href="?chapter=15#p213">Hazzard p. 213–216</a>; Platts-Mills et al. <em>Ann Emerg Med</em> 2020 (Senior Aid validation); Israeli Penal Law s. 368ד(ב) and Ministry of Health Safeguarding Circular (s. 1.2, 8–10); Bhasin et al. 2020 (STRIDE).</p>
 
 ## Functional vulnerability, frailty, and medication safety
 
@@ -217,6 +225,8 @@ Establish premorbid function across ADLs, mobility, and caregiving support, then
 - Silver Code, Triage Risk Screening Tool (TRST), and Variables Indicative of Placement (VIP)
 
 Generic tools fail to separate high- or low-risk subsets for return visits, decline, institutionalization, or death. A meta-analysis across ISAR, TRST, and VIP found poor discrimination (positive likelihood ratios 0.98–1.40; negative 0.53–1.11). The **Clinical Frailty Scale (CFS)**, derived in 2005 and ED-validated in 2020, reliably predicts 30-day mortality. Its effect on return visits or functional decline remains undetermined.
+
+**Emergency department frailty and vulnerability screening tools compared**
 
 | Instrument | Structure / cutoff | Accuracy |
 | --- | --- | --- |
@@ -236,13 +246,15 @@ Beers Criteria were built primarily for outpatient and long-term care prescribin
 
 **Enhancing Quality of Provider Practices for Older Adults in the Emergency Department (EQUiPPED)** combines education, provider feedback, and electronic decision support. Across multicenter EDs, it achieved sustained 1-year reductions in potentially inappropriate medication (PIM) prescribing. Screen for drug effects, interactions, and hypoglycemic or antihypertensive overtreatment. Share any ED deprescribing decisions with the usual physician.
 
-<p class="section-sources">Sources: <a href="?chapter=15#p214">Hazzard p. 214</a>, <a href="?chapter=15#p217">p. 217–218</a>; Carpenter et al., 2015 (ISAR/TRST/VIP meta-analysis); McCusker et al., 1999 (ISAR); Meldon et al., 2003 (TRST); Rockwood et al., 2005 and <a href="https://pubmed.ncbi.nlm.nih.gov/32336486/">Kaeppeli et al., 2020 (CFS)</a>; AGS Beers Criteria (2023) and AGS Alternatives (2025).</p>
+<p class="section-sources">Sources: <a href="?chapter=15#p214">Hazzard p. 214</a>, <a href="?chapter=15#p217">p. 217–218</a>; Carpenter et al. 2015 (ISAR/TRST/VIP meta-analysis); McCusker et al. 1999 (ISAR); Meldon et al. 2003 (TRST); Rockwood et al. 2005 and <a href="https://pubmed.ncbi.nlm.nih.gov/32336486/">Kaeppeli et al. 2020 (CFS)</a>; AGS Beers Criteria (2023) and AGS Alternatives (2025).</p>
 
 ## Geriatric emergency care alternatives
 
 Improving emergency care for older adults does not require building a dedicated physical geriatric ED. Practical alternatives focus on **ED observation units**, specialized staffing roles, site leadership, and emerging technologies. Sustainable programs must be collaborative, locally adapted, cost-neutral, and patient-centered.
 
 <a id="p219"></a>
+
+**Emergency department geriatric care models, roles, and caveats**
 
 | Model | Core role | Key data & operational caveats |
 | --- | --- | --- |
@@ -252,7 +264,7 @@ Improving emergency care for older adults does not require building a dedicated 
 | **Volunteer "geriatric technicians"** | Support basic comfort, mobility, and orientation tasks | Require continuous onboarding, quality control, and clinician leadership (two large academic centers) |
 | **Site opinion leader & emerging tech** | Lead local CME/quality improvement; explore prehospital telemedicine, tablet delirium screens, and machine learning | Prehospital telemedicine can evaluate stable long-term care, rehabilitation, homebound, or rural patients before ED transfer; largely untested |
 
-<p class="section-sources">Sources: <a href="?chapter=15#p218">Hazzard p. 218–220</a>; Southerland et al., 2019 (ED observation unit).</p>
+<p class="section-sources">Sources: <a href="?chapter=15#p218">Hazzard p. 218–220</a>; Southerland et al. 2019 (ED observation unit).</p>
 
 ## Book quirks
 
@@ -447,17 +459,16 @@ Improving emergency care for older adults does not require building a dedicated 
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch29">Ham's chapter 29: Emergency Care</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Older adults in the emergency department</strong></p>
-<ul>
-<li><strong>75%</strong> of older adults visit an emergency department in their last 6 months of life (&gt;50% in the last month); settle goals of care beforehand. <span class="hams-cite">(Ham's p. 295)</span></li>
-<li>Overnight emergency department boarding raises in-hospital mortality among older adults. <span class="hams-cite">(Ham's p. 295)</span></li>
-<li>Avoidable referrals include stable anemia transfusion, controlled-drug refills, non-urgent imaging, asymptomatic hypertension, and localized dental pain. <span class="hams-cite">(Ham's p. 296)</span></li>
-<li>Key clinical details are missing in up to <strong>90%</strong> of nursing-home transfers; cross-setting medication changes cause adverse drug events in <strong>20%</strong>. <span class="hams-cite">(Ham's p. 297)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>When to send a patient in</strong></p>
-<ul>
-<li>HEART scores stratify chest pain (<strong>0–3</strong> outpatient, <strong>4–6</strong> observation, <strong>7–10</strong> admission); in aortic dissection, nearly <strong>40%</strong> lack a wide mediastinum and &gt;12% have a normal chest radiograph. <span class="hams-cite">(Ham's p. 298)</span></li>
-<li>In older abdominal pain, fever is blunted in <strong>20%–30%</strong>, while classic triads occur in only <strong>20%</strong> of appendicitis, &lt;50% of aneurysms, and <strong>30%</strong> of cholangitis. <span class="hams-cite">(Ham's p. 299)</span></li>
-<li>Do not reflexively withhold intravenous contrast; exclude extra-abdominal mimics such as myocardial ischemia, pneumonia, pulmonary embolism, ketoacidosis, adrenal insufficiency, hypercalcemia, zoster, urinary retention, and opioid withdrawal. <span class="hams-cite">(Ham's p. 300)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>End-of-life ED visits</td><td>Not specified</td><td><strong>75%</strong> of older adults visit ED in last 6 months of life (&gt;50% in last month); settle goals of care beforehand (Ham's p. 295)</td></tr>
+<tr><td>Overnight ED boarding</td><td>Not specified</td><td>Overnight ED boarding raises in-hospital mortality among older adults (Ham's p. 295)</td></tr>
+<tr><td>Avoidable ED referrals</td><td>Not specified</td><td>Include stable anemia transfusion, controlled-drug refills, non-urgent imaging, asymptomatic hypertension, and localized dental pain (Ham's p. 296)</td></tr>
+<tr><td>Nursing-home transfer gaps</td><td>Not specified</td><td>Key clinical details missing in up to <strong>90%</strong> of nursing-home transfers; cross-setting medication changes cause adverse drug events in <strong>20%</strong> (Ham's p. 297)</td></tr>
+<tr><td>Chest pain & dissection</td><td>Not specified</td><td>HEART scores stratify chest pain (<strong>0–3</strong> outpatient, <strong>4–6</strong> observation, <strong>7–10</strong> admission); in aortic dissection, nearly <strong>40%</strong> lack wide mediastinum and &gt;12% have normal chest radiograph (Ham's p. 298)</td></tr>
+<tr><td>Atypical abdominal pain</td><td>Not specified</td><td>Fever blunted in <strong>20%–30%</strong>; classic triads occur in only <strong>20%</strong> of appendicitis, &lt;50% of aneurysms, and <strong>30%</strong> of cholangitis (Ham's p. 299)</td></tr>
+<tr><td>Abdominal contrast & mimics</td><td>Not specified</td><td>Do not reflexively withhold intravenous contrast; exclude extra-abdominal mimics (myocardial ischemia, pneumonia, pulmonary embolism, ketoacidosis, adrenal insufficiency, hypercalcemia, zoster, urinary retention, opioid withdrawal) (Ham's p. 300)</td></tr>
+</tbody>
+</table>
 </div>

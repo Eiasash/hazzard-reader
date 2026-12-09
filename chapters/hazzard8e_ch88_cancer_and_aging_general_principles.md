@@ -136,7 +136,7 @@ be an important assessment of biological aging in cancer. Individuals with epige
 
 ![Table 88-1](hazzard8e_ch88_table88-1_p1387.webp)
 
-> *Table 88-1 reproduced as a page image (printed p. 1387) — the grid did not extract reliably as text for this fast build.*
+> *Table 88-1 (p. 1387).*
 
 ### Clinical Markers of Aging
 
@@ -170,7 +170,7 @@ Surgery and other invasive procedures are frequently involved in initial diagnos
 
 ![Table 88-2](hazzard8e_ch88_table88-2_p1389.webp)
 
-> *Table 88-2 reproduced as a page image (printed p. 1389) — the grid did not extract reliably as text for this fast build.*
+> *Table 88-2 (p. 1389).*
 
 of older patients for surgery as well as to guide postoperative management. Geriatric comanagement can lead to improved 90-day postoperative mortality. The American Geriatrics Society Task Force and the American College of Surgeons provide general guidelines for older adults undergoing surgery and these may be applied to older patients with cancer undergoing surgery.
 

@@ -10,6 +10,8 @@ Reflux disease, peptic ulcer and upper gastrointestinal bleeding are common in o
 
 GERD occurs at an incidence of about 5 per 1000 person-years in Western populations. In one large nationwide cohort, prevalence stayed higher above age 70. Rates held steady near 15% of patients from 2006 to 2016 while rising at ages 30 to 39.
 
+**Estimated GERD prevalence across global geographic regions**
+
 | Region | Estimated GERD prevalence |
 |---|---|
 | Australia | 12% |
@@ -50,7 +52,7 @@ Delayed pill transit is especially dangerous alongside acid reflux, as reported 
 
 *Table 85-2. Drugs that may increase the risk of severe GERD.*
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard p. 1315–1318</a> (Tables 85-1 and 85-2); Harrison's Principles of Internal Medicine, 22nd ed., pp. 300, 2510–2513, 2874.</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard p. 1315–1318</a> (Tables 85-1 and 85-2); Harrison's Principles of Internal Medicine, 22nd ed. pp. 300, 2510–2513, 2874.</p>
 
 ## How reflux presents in older people
 
@@ -59,6 +61,8 @@ Older patients with reflux esophagitis report fewer typical symptoms. One cohort
 - **Pulmonary:** asthma, bronchiectasis, chronic bronchitis, and chronic cough.
 - **Otorhinolaryngeal:** hoarseness, chronic laryngitis, and odynophagia.
 - **Chest:** noncardiac chest pain.
+
+**Declining frequency of reflux symptoms with advancing age**
 
 | Symptom | Mean age 37 -> 59 -> 77 -> 88 | p value |
 |---|---|---|
@@ -106,7 +110,7 @@ The Los Angeles classification grades mucosal erosions by length and circumferen
 
 A patient eating normally despite mild heartburn can still harbor severe erosive disease. Baseline endoscopic grade determines treatment dose, course duration, and need for maintenance therapy.
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard p. 1315, 1317–1318, 1321–1324</a> (Key Clinical Point 1, Figure 85-3); <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8754510/">American College of Gastroenterology (ACG) GERD guideline, 2022</a>; Harrison's Principles of Internal Medicine, 22nd ed., pp. 2510–2512.</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard p. 1315, 1317–1318, 1321–1324</a> (Key Clinical Point 1, Figure 85-3); <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8754510/">American College of Gastroenterology (ACG) GERD guideline, 2022</a>; Harrison's Principles of Internal Medicine, 22nd ed. pp. 2510–2512.</p>
 
 ## Treating reflux
 
@@ -138,6 +142,8 @@ Across 134 trials (35,978 patients), standard-dose PPIs healed esophagitis bette
 
 Six PPIs are available: omeprazole, lansoprazole, dexlansoprazole (the R-enantiomer of lansoprazole), rabeprazole, pantoprazole, and esomeprazole. Acute-therapy trials show similar efficacy across omeprazole 20 mg, lansoprazole 30 mg, pantoprazole 40 mg, and rabeprazole 20 mg daily. In a network meta-analysis, **esomeprazole 40 mg** healed more esophagitis than those four at 4 weeks. Only dexlansoprazole 60 mg showed higher all-cause discontinuation.
 
+**Proton pump inhibitor half, standard, and double daily doses**
+
 | PPI | Half dose | Standard dose | Double dose |
 |---|---|---|---|
 | Omeprazole | 10 mg | 20 mg | 40 mg |
@@ -147,6 +153,8 @@ Six PPIs are available: omeprazole, lansoprazole, dexlansoprazole (the R-enantio
 | Esomeprazole | 20 mg | 40 mg | 80 mg |
 
 Treatment duration and dose depend on endoscopic severity:
+
+**Proton pump inhibitor dosing and duration by GERD severity**
 
 | GERD presentation | PPI dose | Duration |
 |---|---|---|
@@ -182,7 +190,7 @@ Laparoscopic fundoplication has lowered surgical morbidity and mortality in olde
 
 > Current practice (not the book): For Barrett esophagus with high-grade dysplasia, guidelines endorse endoscopic mucosal ablation rather than esophagectomy, which carries 3%–10% mortality; Barrett metaplasia progresses to cancer at 0.1%–0.3% per year.
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard p. 1315–1316, 1318–1324</a> (Key Clinical Points 1 and 4, Figures 85-4 to 85-9, Table 85-4); <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8754510/">ACG GERD guideline, 2022</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/35183361/">American Gastroenterological Association (AGA) PPI deprescribing update, 2022</a>; <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_10_517322323.pdf#page=2">Israeli MoH Pramin label</a>; Harrison's Principles of Internal Medicine, 22nd ed., pp. 301, 2510–2511.</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard p. 1315–1316, 1318–1324</a> (Key Clinical Points 1 and 4, Figures 85-4 to 85-9, Table 85-4); <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8754510/">ACG GERD guideline, 2022</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/35183361/">American Gastroenterological Association (AGA) PPI deprescribing update, 2022</a>; <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_10_517322323.pdf#page=2">Israeli MoH Pramin label</a>; Harrison's Principles of Internal Medicine, 22nd ed. pp. 301, 2510–2511.</p>
 
 ## Long-term PPI safety
 
@@ -211,7 +219,7 @@ Pantoprazole, rabeprazole, and lansoprazole lack formal contraindication with cl
 
 In one study of 946 PPI users, 35% had a documented upper GI disorder. Another 10% received empirical symptom therapy and 18% gastroprotection, while **up to 36%** lacked an appropriate indication. PPIs are frequently started in hospital, and up to 50% continue after discharge without a clear indication. Review every older long-term user periodically.
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1316">Hazzard p. 1316, 1322–1324, 1329–1331</a> (Key Clinical Point 4, Figure 85-10); Harrison's Principles of Internal Medicine, 22nd ed., p. 2511; <a href="https://pubmed.ncbi.nlm.nih.gov/35183361/">AGA PPI deprescribing update, 2022</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1316">Hazzard p. 1316, 1322–1324, 1329–1331</a> (Key Clinical Point 4, Figure 85-10); Harrison's Principles of Internal Medicine, 22nd ed. p. 2511; <a href="https://pubmed.ncbi.nlm.nih.gov/35183361/">AGA PPI deprescribing update, 2022</a>.</p>
 
 ## Peptic ulcer disease
 
@@ -253,6 +261,8 @@ Barium or gastrografin radiography is second-line for motility disorders, strict
 
 With antisecretory therapy or atrophic gastritis, *H. pylori* may persist only in the gastric body or fundus. This lowers rapid urease test sensitivity at **age 60 and older**. Therefore, biopsy both the antrum and gastric body. Add a second test if urease or histology is negative during bleeding, PPI therapy, or recent antibiotics.
 
+**Diagnostic tests for H. pylori: benefits and limitations**
+
 | Test | What it offers | Limits |
 |---|---|---|
 | Histology | Presence and severity of gastritis at different sites; sensitivity and specificity 95%–98% | Invasive; reduced by acute bleeding and PPIs; observer variability; patchy distribution |
@@ -268,7 +278,7 @@ With antisecretory therapy or atrophic gastritis, *H. pylori* may persist only i
 
 Serum pepsinogen I and II rise in nonatrophic *H. pylori* gastritis. Pepsinogen II then falls significantly after cure in older adults. A low pepsinogen I level or I/II ratio suggests corpus atrophy, whereas gastrin-17 reflects antral mucosa.
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard p. 1315, 1327–1328</a> (Key Clinical Point 2, Table 85-5); <a href="https://doi.org/10.14309/ajg.0000000000002968">ACG <em>H. pylori</em> guideline, 2024</a>; Harrison's Principles of Internal Medicine, 22nd ed., p. 2524.</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard p. 1315, 1327–1328</a> (Key Clinical Point 2, Table 85-5); <a href="https://doi.org/10.14309/ajg.0000000000002968">ACG <em>H. pylori</em> guideline, 2024</a>; Harrison's Principles of Internal Medicine, 22nd ed. p. 2524.</p>
 
 ## H. pylori eradication
 
@@ -279,6 +289,8 @@ In older adults, 7-day regimens achieved under 13% adverse events and under 6% d
 > Current practice (not the book): Give 14-day bismuth quadruple therapy first-line when clarithromycin resistance exceeds 15% or is unknown; 14-day rifabutin triple or vonoprazan dual therapy are alternatives without penicillin allergy, and 7–10-day courses are inferior.
 
 Pooled trials in older patients report intention-to-treat (ITT) and per-protocol (PP) eradication rates alongside historical drug regimens. Keep in mind that side effects, nausea, or complex schedules can limit real-world adherence in older adults.
+
+**H. pylori eradication regimens: cure rates and side effects**
 
 | Regimen | Patients | ITT | PP | Dropouts | Side effects |
 |---|---|---|---|---|---|
@@ -295,7 +307,7 @@ Other regimens used tinidazole 500 mg twice daily or tetracycline 500 mg. Bismut
 
 Poor adherence and antibiotic resistance drive treatment failure. Primary amoxicillin resistance is rare, whereas metronidazole resistance runs 20%–30% and clarithromycin resistance exceeds 50%–70% in several countries. Use clarithromycin only where local resistance is **below 15%**, and metronidazole below 40%. After first-line failure, refer to a specialist for susceptibility-guided retreatment.
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1328">Hazzard p. 1328–1329</a> (Table 85-6); <a href="https://doi.org/10.14309/ajg.0000000000002968">ACG <em>H. pylori</em> guideline, 2024</a>; Harrison's Principles of Internal Medicine, 22nd ed., pp. 2527–2528.</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1328">Hazzard p. 1328–1329</a> (Table 85-6); <a href="https://doi.org/10.14309/ajg.0000000000002968">ACG <em>H. pylori</em> guideline, 2024</a>; Harrison's Principles of Internal Medicine, 22nd ed. pp. 2527–2528.</p>
 
 ## Preventing NSAID ulcers and treating idiopathic ulcers
 
@@ -320,6 +332,8 @@ For ulcers unrelated to *H. pylori* or NSAIDs, give a standard-dose PPI. Treat f
 
 Specific PPI regimens apply across gastric indications. **Steroids alone need no gastroprotection unless combined with NSAIDs, and anticoagulants alone need none unless paired with antiplatelets.**
 
+**Proton pump inhibitor regimens and durations by ulcer indication**
+
 | Indication | PPI regimen | Duration |
 |---|---|---|
 | *H. pylori* eradication | PPI with antimicrobials | 7–14 days |
@@ -331,7 +345,7 @@ Specific PPI regimens apply across gastric indications. **Steroids alone need no
 
 > Current practice (not the book): Give stress-ulcer PPI prophylaxis to critically ill patients with at least 4% bleeding risk, including mechanical ventilation without enteral feeding, cirrhosis, platelets below 50 × 10⁹/L, or international normalized ratio above 1.5.
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1329">Hazzard p. 1329–1331, 1334</a> (Figures 85-17 to 85-19); Harrison's Principles of Internal Medicine, 22nd ed., pp. 317–318, 2527.</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1329">Hazzard p. 1329–1331, 1334</a> (Figures 85-17 to 85-19); Harrison's Principles of Internal Medicine, 22nd ed. pp. 317–318, 2527.</p>
 
 ## Upper GI bleeding: causes, presentation and first assessment
 
@@ -371,7 +385,7 @@ Document prior UGIB, abdominal surgery, and signs of chronic liver disease. Reco
 
 Life-threatening peptic ulcer bleeding on NOACs carries all-cause mortality up to **12%**, particularly with cardiovascular disease or heart failure. Higher UGIB risk than warfarin occurs with dabigatran 150 mg twice daily, rivaroxaban, and edoxaban 60 mg daily. Risk increases further with ulcerogenic co-medications, older age, renal impairment, *H. pylori*, and prior UGIB.
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard p. 1315, 1331–1332</a> (Key Clinical Point 3, Table 85-7); Harrison's Principles of Internal Medicine, 22nd ed., p. 318.</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard p. 1315, 1331–1332</a> (Key Clinical Point 3, Table 85-7); Harrison's Principles of Internal Medicine, 22nd ed. p. 318.</p>
 
 ## Managing a bleeding ulcer
 
@@ -387,6 +401,8 @@ Endoscopy within 24 to 48 hours identifies a bleeding site in most patients, wit
 
 > Current practice (not the book): Perform endoscopy within 24 hours of presentation (within 6–12 hours adds no benefit); erythromycin 250 mg IV given 30–90 minutes beforehand improves visualization.
 
+**Forrest ulcer classification findings, rebleeding rates, and mortality**
+
 | Forrest | Finding | Rebleeding | Mortality |
 |---|---|---|---|
 | 1a | Spurting arterial vessel | 55% | 11% |
@@ -401,6 +417,8 @@ Forrest type 1 denotes active bleeding, type 2 recent bleeding, and type 3 a les
 ### Endoscopic therapy and PPIs
 
 **Optimal acute ulcer bleeding care combines endoscopic therapy with an IV PPI bolus and continuous infusion.** In pooled trials, combined therapy reduced rebleeding and surgery without changing short- or long-term mortality. This approach appeared well tolerated in older adults.
+
+**Bleeding ulcer treatments compared for rebleeding and surgery risk**
 
 | Treatment comparison | Rebleeding | Surgery |
 |---|---|---|
@@ -431,7 +449,7 @@ For NOAC-related UGIB, the book withholds the anticoagulant and delays endoscopy
 
 > Current practice (not the book): Against routine PCC, idarucizumab, or andexanet alfa in GI bleeding on direct oral anticoagulants; reserve selective reversal for life-threatening bleeding within 24 hours of drug intake.
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1333">Hazzard p. 1333–1334</a> (Figure 85-20, Table 85-8); <a href="https://pubmed.ncbi.nlm.nih.gov/33929377/">ACG upper GI bleeding guideline, 2021</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8966740/">ACG/Canadian Association of Gastroenterology (CAG) antithrombotic guideline, 2022</a>; Harrison's Principles of Internal Medicine, 22nd ed., pp. 317–319.</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1333">Hazzard p. 1333–1334</a> (Figure 85-20, Table 85-8); <a href="https://pubmed.ncbi.nlm.nih.gov/33929377/">ACG upper GI bleeding guideline, 2021</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8966740/">ACG/Canadian Association of Gastroenterology (CAG) antithrombotic guideline, 2022</a>; Harrison's Principles of Internal Medicine, 22nd ed. pp. 317–319.</p>
 
 ## Variceal bleeding
 
@@ -451,11 +469,13 @@ Selected high-risk patients may qualify for early (within 72 hours) transjugular
 
 > Current practice (not the book): Combine a nonselective beta-blocker with endoscopic band ligation to prevent variceal rebleeding, reserving TIPS for failure; reduce or stop beta-blockers in ascites if systolic pressure falls below 90 mm Hg or hepatorenal injury occurs.
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1333">Hazzard p. 1333–1335</a>; <a href="https://doi.org/10.1016/j.jhep.2021.12.022">Baveno VII consensus, 2022</a>; Harrison's Principles of Internal Medicine, 22nd ed., pp. 317, 319, 2714.</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1333">Hazzard p. 1333–1335</a>; <a href="https://doi.org/10.1016/j.jhep.2021.12.022">Baveno VII consensus, 2022</a>; Harrison's Principles of Internal Medicine, 22nd ed. pp. 317, 319, 2714.</p>
 
 ## Prognostic scores and preventing the next bleed
 
 Early risk stratification guides medical, endoscopic, and surgical care. Function, cognition, nutrition, multimorbidity, and polypharmacy drive geriatric prognosis beyond the bleed itself. Prognostic models for older adults should therefore be multidimensional.
+
+**Upper GI bleeding prognostic scores, components, and risk cutoffs**
 
 | Score | Components and range | Risk cutoffs |
 |---|---|---|
@@ -475,7 +495,7 @@ For bleeding ulcers on low-dose aspirin, clarify the indication. The book resume
 
 > Current practice (not the book): Continue secondary-prevention aspirin during GI bleeding (or resume immediately once endoscopic hemostasis is confirmed, lowering 8-week mortality from 13% to 1%); stop aspirin used solely for primary prevention.
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1334">Hazzard p. 1334–1335</a> (Table 85-9); <a href="https://pubmed.ncbi.nlm.nih.gov/33929377/">ACG upper GI bleeding guideline, 2021</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8966740/">ACG/CAG antithrombotic guideline, 2022</a>; Harrison's Principles of Internal Medicine, 22nd ed., pp. 317, 319.</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1334">Hazzard p. 1334–1335</a> (Table 85-9); <a href="https://pubmed.ncbi.nlm.nih.gov/33929377/">ACG upper GI bleeding guideline, 2021</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8966740/">ACG/CAG antithrombotic guideline, 2022</a>; Harrison's Principles of Internal Medicine, 22nd ed. pp. 317, 319.</p>
 
 ## Autoimmune atrophic gastritis
 
@@ -505,7 +525,7 @@ For bleeding ulcers on low-dose aspirin, clarify the indication. The book resume
 - **2024:** Calcium channel blockers (amlodipine) lower LES pressure, sustaining GERD despite PPI therapy.
 - **2021:** Older GERD shifts from heartburn to nonspecific symptoms (vomiting, anemia, anorexia, dysphagia, weight loss).
 - **2021:** Long-term PPIs raise hip, wrist, and spine fracture risk without worsening Barrett neoplasia.
-- **2021:** Long-term PPIs (e.g., esomeprazole) increase *Clostridioides difficile* infection risk alongside antibiotics and hospitalization.
+- **2021:** Long-term PPIs (e.g. esomeprazole) increase *Clostridioides difficile* infection risk alongside antibiotics and hospitalization.
 
 | Number | What it means | Asked? |
 |---|---|---|
@@ -551,7 +571,7 @@ Past-exam questions linked to this chapter (4):
 
 <details class="study-self-check" data-check-key="85s:1"><summary>Which antihypertensive drug class promotes GERD by reducing LES pressure?</summary>
 
-<strong>Calcium channel blockers</strong> (e.g., amlodipine) reduce LES pressure; PPIs suppress acid without restoring sphincter tone. (p1316)
+<strong>Calcium channel blockers</strong> (e.g. amlodipine) reduce LES pressure; PPIs suppress acid without restoring sphincter tone. (p1316)
 
 </details>
 
@@ -681,17 +701,16 @@ It may <strong>reduce the need for endoscopic hemostasis</strong>, although it d
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch45">Ham's chapter 45: Geriatric Gastroenterology: A Case-Based Approach</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Gastroparesis</strong></p>
-<ul>
-<li><strong>Gastroparesis</strong> (delayed gastric emptying without obstruction) affects <strong>0.16%–0.24%</strong> of people, more often older adults, women, and patients with diabetes, causing early satiety, bloating, nausea, and vomiting. <span class="hams-cite">(Ham's p. 474)</span></li>
-<li>Work-up: review calcium-channel blockers, anticholinergics, and opioids; check calcium, thyroid-stimulating hormone, and hemoglobin A1c; exclude obstruction by upper endoscopy; confirm with a <strong>gastric emptying study</strong>. <span class="hams-cite">(Ham's p. 474)</span></li>
-<li>Treat with small, frequent <strong>low-fat, low-fiber</strong> meals first, then <strong>prucalopride</strong> or short courses of erythromycin; avoid metoclopramide first-line in older adults due to tardive dyskinesia. <span class="hams-cite">(Ham's p. 474)</span></li>
-<li>Severe refractory gastroparesis needing enteral nutrition requires <strong>jejunal feeding</strong> rather than gastrostomy, which does not bypass the stomach. <span class="hams-cite">(Ham's p. 474)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Celiac disease</strong></p>
-<ul>
-<li><strong>Celiac disease</strong> has a global prevalence near <strong>1.4%</strong> and is often newly diagnosed in older adults, especially with autoimmune thyroiditis or type 1 diabetes. <span class="hams-cite">(Ham's p. 475)</span></li>
-<li>Suspect celiac disease in unexplained iron-deficiency anemia (rarely constipation-predominant), and check folate, vitamin B12, and vitamin D. <span class="hams-cite">(Ham's p. 476)</span></li>
-<li>Test <strong>tissue transglutaminase immunoglobulin A</strong> with total serum immunoglobulin A (use immunoglobulin G deamidated gliadin peptide if deficient); confirm by small-bowel biopsy. Negative human leukocyte antigen DQ2/DQ8 excludes celiac disease. <span class="hams-cite">(Ham's p. 476)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Gastroparesis prevalence & features</td><td>Not specified</td><td>Delayed gastric emptying without obstruction affects <strong>0.16%–0.24%</strong>, more often older adults, women, and patients with diabetes, causing early satiety, bloating, nausea, and vomiting (Ham's p. 474)</td></tr>
+<tr><td>Gastroparesis diagnostic work-up</td><td>Not specified</td><td>Review calcium-channel blockers, anticholinergics, and opioids; check calcium, TSH, and HbA1c; exclude obstruction by upper endoscopy; confirm with <strong>gastric emptying study</strong> (Ham's p. 474)</td></tr>
+<tr><td>Gastroparesis diet & pharmacotherapy</td><td>Not specified</td><td>Small, frequent <strong>low-fat, low-fiber</strong> meals first, then <strong>prucalopride</strong> or short courses of erythromycin; avoid metoclopramide first-line in older adults due to tardive dyskinesia (Ham's p. 474)</td></tr>
+<tr><td>Refractory gastroparesis nutrition</td><td>Not specified</td><td>Severe refractory cases needing enteral nutrition require <strong>jejunal feeding</strong> rather than gastrostomy, which does not bypass the stomach (Ham's p. 474)</td></tr>
+<tr><td>Celiac disease prevalence & risk</td><td>Not specified</td><td>Global prevalence near <strong>1.4%</strong>; often newly diagnosed in older adults, especially with autoimmune thyroiditis or type 1 diabetes (Ham's p. 475)</td></tr>
+<tr><td>Celiac presentation & deficiencies</td><td>Not specified</td><td>Suspect in unexplained iron-deficiency anemia (rarely constipation-predominant); check folate, vitamin B<sub>12</sub>, and vitamin D (Ham's p. 476)</td></tr>
+<tr><td>Celiac serology & biopsy</td><td>Not specified</td><td>Test <strong>tissue transglutaminase IgA</strong> with total serum IgA (use IgG deamidated gliadin peptide if deficient); confirm by small-bowel biopsy; negative HLA-DQ2/DQ8 excludes celiac disease (Ham's p. 476)</td></tr>
+</tbody>
+</table>
 </div>

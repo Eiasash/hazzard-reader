@@ -245,8 +245,6 @@ The remaining four stages of PI are full-thickness wounds; that is, exposure of 
 
 > *FIGURE 46-1. Stages of pressure injury.*
 
-> The stage definitions printed inside Figure 46-1 are transcribed after the figure (below the continuation on p. 688).
-
 <a id="p688"></a>**[p. 688]**
 
 ## Management Of Pressure Injury
@@ -265,7 +263,6 @@ The remaining four stages of PI are full-thickness wounds; that is, exposure of 
 - **Stage 4** *(p. 688; photograph: Sacrum)*: Full-thickness skin and tissue loss with exposed or directly palpable fascia, muscle, tendon, ligament, cartilage, or bone in the ulcer. Slough and/or eschar may be visible. Epibole (rolled edges), undermining, and/or tunneling often occur. Depth varies by anatomical location. If slough or eschar obscures the extent of tissue loss, this is an unstageable pressure injury.
 - **Unstageable** *(p. 688; photograph: Right greater trochanter)*: Full-thickness skin and tissue loss in which the extent of tissue damage within the ulcer cannot be confirmed because it is obscured by slough or eschar. If slough or eschar is removed, a stage 3 or stage 4 pressure injury will be revealed. <span id="topic46-instability" data-reader-metadata="exam"></span>Stable eschar (ie, dry, adherent, intact without erythema or fluctuance) on an ischemic limb or the heel(s) should not be removed.
 - **Deep tissue pressure injury** *(p. 688; photograph: Right lateral buttock)*: Intact or nonintact skin with localized area of persistent nonblanchable deep red, maroon, purple discoloration or epidermal separation revealing a dark wound bed or blood-filled blister. Pain and temperature change often precede skin color changes. Discoloration may appear differently in darkly pigmented skin. This injury results from intense and/or prolonged pressure and shear forces at the bone-muscle interface. The wound may evolve rapidly to reveal the actual extent of tissue injury or may resolve without tissue loss. If necrotic tissue, subcutaneous tissue, granulation tissue, fascia, muscle, or other underlying structures are visible, this indicates a full-thickness pressure injury (unstageable, stage 3 or stage 4). Do not use DTPI to describe vascular, traumatic, neuropathic, or dermatologic conditions.
-> Line-break joins inside the figure, settled by the figure itself: Stage 1 breaks "non-" / "blanchable"; the Deep tissue pressure injury box prints "nonblanchable" mid-line, so it is joined. The DTPI box breaks "full-" / "thickness"; Stages 3 and 4 print "Full-thickness" mid-line, so the hyphen is kept.
 
 The healing of a PI is routinely assessed, usually weekly, by measuring the size of the wound, the type of tissue in the wound, the condition of the periwound, and the type of drainage and signs of infection. Nurses usually complete this activity, and the direction of the wound indicates if the current treatment needs changing. A good practice method is to reconsider the treatments in place <a id="p689"></a>**[p. 689]** if the wound does not show signs of healing in 2 weeks. <span id="topic46-reassess" data-reader-metadata="exam"></span>Of course, if the wound is deteriorating, there is no benefit to waiting 2 weeks to change treatments. Signs of healing include the wound size decreasing, the exudate (drainage) from the wound decreasing, no signs of infection, and the reduction in the amount of necrotic or nonviable tissue with the development of granulation tissue. Final wound closure is measured by the presence of epithelium covering the wound. Improvement rates for stage 3 and 4 injuries are slower than stage 2 injuries with 75% of stage 2 wounds healing in 60 days, while only 17% of stage 3 or 4 injuries heal in the same time period. Tissue types seen in wounds are shown in Figure 46-2.
 
@@ -291,8 +288,6 @@ PI on the heel should be managed with a heel off-loading device (HOLD); pillows 
 
 > *FIGURE 46-3. National Pressure Injury Advisory Panel Pressure Ulcer Scale for Healing Tool. (© National Pressure Injury Advisory Panel.)*
 
-> Figure 46-3 (PUSH Tool 3.0) is a scoring form; shown as an image, not transcribed.
-
 Trochanteric PI occurs in patients with contractures, who lie on their sides. Pressure redistribution in these patients is difficult because the PI are often bilateral, and
 
 <a id="p691"></a>**[p. 691]**
@@ -301,11 +296,7 @@ Trochanteric PI occurs in patients with contractures, who lie on their sides. Pr
 
 > *FIGURE 46-4. Bates-Jensen Wound Assessment Tool.*
 
-> Figure 46-4 (Bates-Jensen Wound Assessment Tool) is a scoring form; shown as an image, not transcribed.
-
 <a id="p692"></a>**[p. 692]**
-
-*(The paragraph above, from p. 690, runs on here; p. 691 carries only Figure 46-4.)*
 
 the patient cannot be positioned supine as the weight of the flexed legs pulls them back onto their sides. These patients require upscaled beds, side lying positioning at less than 90 degrees with wedges, and protection of the ankles and knees from the contracted legs.
 
@@ -354,8 +345,6 @@ Topical therapy for PI should be provided using moist wound healing dressings. R
 | **Alginates**<br>Ropes, pads, wafers | <span id="exam-mcq-86d32add6a699a7f5fa6ff43" data-exam-ids="mcq-86d32add6a699a7f5fa6ff43" data-exam-read-page="694" data-reader-metadata="exam"></span>Calcium–sodium salts of alginic acid (naturally occurring polymer in seaweed) | Absorptive (moderate to large)<br>Useful to fill cavities, pockets, undermining<br>Moisture retentive<br>Can use with topical medications or on infected wounds<br>Reduces pain<br>Thermal insulation | • Nonadherent, requires secondary dressing to hold in place<br>• Hemostatic properties<br>• May require wound irrigation for removal<br>• No reinjury on removal<br>• May dry out, should not be used on wounds with low exudate |
 | **Foams**<br>Wafers (thick or thin), pillows, composite dressings with thin film covers, available with surfactant impregnated or charcoal layer | <span id="topic46-foam" data-practice-ids="mcq-c2f3239eca775e444df39c25" data-reader-metadata="exam"></span>Inert material that is hydrophilic and nonadherent, modified polyurethane foam | Absorptive (moderate to large)<br>Autolysis<br>Can be used with topical medications and on infected wounds<br>Conformable<br>Thermal insulation | • Nonadhesive unless used with composite dressing<br>• Requires tape or secondary dressing to hold in place<br>• Nontraumatic removal<br>• Opaque<br>• Waterproof, inert |
 | **Hydrofibers**<br>Pads, wafers, ropes | <span id="exam-mcq-c42934955cd7ee9c0f7b5a69" data-exam-ids="mcq-c42934955cd7ee9c0f7b5a69" data-exam-read-page="694" data-reader-metadata="exam"></span>Soft nonwoven pad or ribbon dressings made from sodium carboxymethyl-cellulose fibers, similar absorbent material used in hydrocolloid dressings | Absorptive (moderate to large)<br>Autolysis<br>Thermal insulation<br>Reduces pain | • Nonadherent, requires secondary dressing to hold in place<br>• Hemostatic properties<br>• May require wound irrigation for removal<br>• No reinjury on removal |
-
-> **Unarbitrated join.** The hydrocolloid cell (p693) and the hydrofiber cell (p694) both break the word at "car-" / "boxymethyl…". Joined here as "carboxymethyl…"; no copy in this chapter, nor the reflow witness (which has no tables), prints the joined form mid-line, so the join is not arbitrated. The hydrofiber cell keeps its printed hyphen: "carboxymethyl-cellulose".
 
 ### Biofilm Formation
 

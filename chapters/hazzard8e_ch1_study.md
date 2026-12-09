@@ -26,6 +26,8 @@ By contrast, wolves keep clear lenses for a decade. In ancestral humans, surviva
 
 **Two lines of mammalian evidence** show that aging is a coordinated, modifiable process. They prove aging is not merely unrelated diseases.
 
+**Longevity models, survival effects, and delayed pathologies**
+
 | Model | Survival Effect | Pathologies Delayed |
 |---|---|---|
 | Caloric restriction (CR; 60% of voluntary intake) | ~40% longer lifespan across >12 species | Neoplasia, immune senescence, cartilage loss, and cognitive/endocrine decline across gut, lymphocytes, neurons, lens, and collagen |
@@ -65,7 +67,7 @@ DR delays structural and functional decline across nearly all organs. It even pr
 - Stress resistance and lower inflammation
 - Stem-cell renewal and reduced visceral fat
 
-<p class="section-sources">Sources: <a href="?chapter=1#p5">Hazzard pp. 5–7</a>; Harrison 22e, p. 3874; <a href="https://pubmed.ncbi.nlm.nih.gov/31303390/">Kraus et al., 2019</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=1#p5">Hazzard pp. 5–7</a>; Harrison 22e, p. 3874; <a href="https://pubmed.ncbi.nlm.nih.gov/31303390/">Kraus et al. 2019</a>.</p>
 
 ## Macronutrient balance and methionine restriction
 
@@ -79,7 +81,7 @@ Brief food or protein restriction before ischemia, surgery, or chemotherapy also
 - Glutathione shifts, hydrogen sulfide production, and stress hormesis
 - Lower insulin, glucose, and insulin-like growth factor 1 (IGF-1)
 
-<p class="section-sources">Sources: <a href="?chapter=1#p5">Hazzard pp. 5–7</a>; Sun et al., 2009.</p>
+<p class="section-sources">Sources: <a href="?chapter=1#p5">Hazzard pp. 5–7</a>; Sun et al. 2009.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-b50ef7b89d34aea2228e11f4">Asked 1x · 2022</a></p>
 
 ## Insulin/IGF signaling and growth hormone mutants
@@ -105,7 +107,7 @@ Whether GH loss itself or lower hepatic IGF-1 drives longevity remains uncertain
 
 By contrast, GH started at 4 weeks leaves longevity intact. Conversely, normal mice in crowded litters deprived of milk for 3 weeks have lower weaning IGF-1. They live 10% to 20% longer, yet neither finding supports restricting human child growth or adult stature.
 
-<p class="section-sources">Sources: <a href="?chapter=1#p7">Hazzard pp. 7–11</a>, <a href="?chapter=1#p16">16</a>; Panici et al., 2010; Sadagurski et al., 2015.</p>
+<p class="section-sources">Sources: <a href="?chapter=1#p7">Hazzard pp. 7–11</a>, <a href="?chapter=1#p16">16</a>; Panici et al. 2010; Sadagurski et al. 2015.</p>
 
 ## TOR, proteostasis and autophagy
 
@@ -122,6 +124,8 @@ Mammalian TOR (mTOR) forms two complexes. Normally, mTOR complex 1 (mTORC1) bloc
 **Sirtuins** are protein deacylases that consume nicotinamide adenine dinucleotide (NAD+) to modify proteins governing gene expression, DNA repair, and metabolism. Because cellular NAD+ rises during fasting or DR in a tissue-specific manner, sirtuins are candidate mediators of DR. Sirtuin overexpression extends lifespan in yeast, worms, and flies, though more modestly in worms and flies than first reported.
 
 Mammals have seven sirtuins with distinct locations, including three inside the mitochondrial matrix.
+
+**Sirtuin mouse interventions and metabolic or longevity effects**
 
 | Sirtuin / Agent | Mouse Intervention | Longevity & Metabolic Effect |
 |---|---|---|
@@ -159,6 +163,8 @@ Human diploid fibroblasts divide about 50 times (the Hayflick limit) before ente
 
 Critically shortened, uncapped telomeres trigger two distinct pathways (<a href="?chapter=1#book-figure-1-7">Figure 1-7</a>). Checkpoint status determines whether cells arrest or become malignant:
 
+**Senescence versus neoplasia pathways and pathologic consequences**
+
 | Pathway | Mechanism | Clinical / Pathologic Consequence |
 |---|---|---|
 | Senescence (intact checkpoints) | DNA damage response induces permanent arrest and impairs mitochondrial function | Promotes bone marrow failure, pulmonary fibrosis, atherosclerosis, and hepatic cirrhosis |
@@ -174,7 +180,7 @@ Deleting senescent cells genetically or with senolytic drugs delays pathology in
 
 > **Current practice (not the book):** Aging biology now recognizes 12 hallmarks, adding disabled macroautophagy, chronic inflammation, and dysbiosis to the 2013 framework. Experimental senolytics include dasatinib, quercetin, and fisetin. Fibroblast growth factor 21 mediates protein-restriction benefits.
 
-<p class="section-sources">Sources: <a href="?chapter=1#p4">Hazzard pp. 4–5</a>, <a href="?chapter=1#p13">13–14</a>; Harrison 22e, pp. 3871–3873 (Figure 488-5); <a href="https://pubmed.ncbi.nlm.nih.gov/36599349/">López-Otín et al., 2023</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=1#p4">Hazzard pp. 4–5</a>, <a href="?chapter=1#p13">13–14</a>; Harrison 22e, pp. 3871–3873 (Figure 488-5); <a href="https://pubmed.ncbi.nlm.nih.gov/36599349/">López-Otín et al. 2023</a>.</p>
 
 ## Genetic background, body size and tissue signaling
 
@@ -205,6 +211,8 @@ No pathway is yet proven a master clock, and vertebrate replication takes 5 to 1
 
 The **Interventions Testing Program (ITP)** evaluates three to six agents yearly across three laboratories in genetically heterogeneous mice. All chow concentrations below are experimental laboratory-diet findings, not human doses or prescriptions (<a href="?chapter=1#book-figure-1-10">Figure 1-10</a>).
 
+**Mouse lifespan-extending drugs, mechanisms, and health effects**
+
 | Agent | Mechanism / Chow Dose | Mouse Lifespan & Health Effect |
 |---|---|---|
 | Rapamycin | mTOR inhibitor; 4.7, 14, or 42 mg/kg food from 9 months (<a href="?chapter=1#book-figure-1-9">Figure 1-9</a>) | Up to 26% longer lifespan in both sexes (23% male, 26% female median); works in young or older adults; delays tendon aging and 4 late-life pathologies |
@@ -218,7 +226,7 @@ Rapamycin, acarbose, 17-α-estradiol, and low-methionine diets all extend mouse 
 
 > **Current practice (not the book):** Rapamycin causes immunosuppression and dyslipidemia in humans, metformin (Targeting Aging with Metformin trial) and spermidine remain under study, and no drug is proven to slow human aging.
 
-<p class="section-sources">Sources: <a href="?chapter=1#p17">Hazzard pp. 17–19</a>, <a href="?chapter=1#p21">21</a>; Harrison et al., 2014; Mannick et al., 2014; Miller et al., 2014; Harrison 22e, p. 3875.</p>
+<p class="section-sources">Sources: <a href="?chapter=1#p17">Hazzard pp. 17–19</a>, <a href="?chapter=1#p21">21</a>; Harrison et al. 2014; Mannick et al. 2014; Miller et al. 2014; Harrison 22e, p. 3875.</p>
 
 ## Human longevity genetics
 
@@ -236,7 +244,7 @@ Centenarians carry fewer risk alleles for heart disease, Alzheimer disease, stro
 - Cognition and strength
 - Vaccine responses
 
-<p class="section-sources">Sources: <a href="?chapter=1#p17">Hazzard p. 17</a>, <a href="?chapter=1#p19">19–20</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/25199915/">Broer et al., 2015</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=1#p17">Hazzard p. 17</a>, <a href="?chapter=1#p19">19–20</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/25199915/">Broer et al. 2015</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-f365a90a91b0e154885b1034">Asked 1x · 2022</a></p>
 
 ## Progeroid syndromes
@@ -276,10 +284,12 @@ Several past-exam questions filed under Chapter 1 come from organ-system chapter
 - Nearly universal in the very old
 - Not caused by a specific disease
 
+**Normal organ aging changes across body systems**
+
 | System | Normal Aging Changes & Key Distinctions |
 |---|---|
 | Water and salt | Baseline and hyperosmolar antidiuretic hormone (ADH, arginine vasopressin) rise, but renal ADH responsiveness and concentrating ability drop; renin, aldosterone, and thirst fall, promoting salt wasting, dehydration, and hypernatremia. |
-| Drug handling | Absorption is unchanged; higher body fat raises lipid-soluble drug (e.g., benzodiazepine) volume of distribution; hepatic phase I metabolism (not phase II) and renal clearance decline. |
+| Drug handling | Absorption is unchanged; higher body fat raises lipid-soluble drug (e.g. benzodiazepine) volume of distribution; hepatic phase I metabolism (not phase II) and renal clearance decline. |
 | Heart and vessels | Left ventricular mass is unchanged, cavity shrinks with sigmoid septum, left atrium dilates, valves calcify, coronary arteries dilate/calcify, and ~75% of sinoatrial pacemaker cells are lost; 90% of healthy 80-year-olds have mild central valvular regurgitation; electrocardiogram (ECG) PR, QRS, and QT lengthen with left axis deviation; arterial stiffness widens pulse pressure; atherosclerosis is disease, whereas Mönckeberg medial calcification probably reflects aging. |
 | Cognition and social life | Vocabulary, comprehension, and syntax stay preserved while spontaneous word finding and verbal fluency decline; social networks shrink but keep close partners; older adults tend to revise initial social judgments less readily (though one study found no age difference). |
 | Brain protection | Physical exercise (preserving brain volume and neurogenesis), intellectual activity, a modestly lower-calorie diet rich in fruit and vegetables, and treating hypertension, diabetes, and hypercholesterolemia protect the aging brain. |
@@ -289,7 +299,7 @@ Several past-exam questions filed under Chapter 1 come from organ-system chapter
 | Pancreas | Fat, fibrosis, and lower weight appear after age 70; bicarbonate output falls after age 40; maximal secretin–cholecystokinin (CCK) output rises until age 50 then falls; duct widens slightly; overt exocrine insufficiency is rare without disease. |
 | Skin | Postmenopausal estrogen loss removes nearly one-third of skin collagen in 5 years and ~2.1%/year over the next 15 years; dry, cracked, itchy leg skin (asteatotic eczema) responds to moisturizers and avoiding irritants. |
 
-<p class="section-sources">Sources: Hazzard 8e, pp. 50–51, 56, 68, 302, 513, 586, 666, 848 (Table 56-4), 855, 1116, 1120–1121, 1131, 1237–1238 (Table 81-1), 1267–1269, 1270, 1296, 1300, 1338, 1348 (Table 86-7), 1530, 1533; Harrison 22e, pp. 352, 385; Kamp et al., 2022.</p>
+<p class="section-sources">Sources: Hazzard 8e, pp. 50–51, 56, 68, 302, 513, 586, 666, 848 (Table 56-4), 855, 1116, 1120–1121, 1131, 1237–1238 (Table 81-1), 1267–1269, 1270, 1296, 1300, 1338, 1348 (Table 86-7), 1530, 1533; Harrison 22e, pp. 352, 385; Kamp et al. 2022.</p>
 
 ## Book quirks
 
@@ -376,7 +386,7 @@ Several past-exam questions filed under Chapter 1 come from organ-system chapter
 
 <details class="study-self-check" data-check-key="1s:8"><summary>How do mTORC1 and autophagy act in longevity regulation?</summary>
 
-<strong>mTORC1 drives translation and blocks autophagy</strong>; inhibiting mTORC1 (e.g., rapamycin) or boosting autophagy (ATG5) extends lifespan, and autophagy is required in invertebrates. (<a href="?chapter=1#p8">p8</a>)
+<strong>mTORC1 drives translation and blocks autophagy</strong>; inhibiting mTORC1 (e.g. rapamycin) or boosting autophagy (ATG5) extends lifespan, and autophagy is required in invertebrates. (<a href="?chapter=1#p8">p8</a>)
 
 </details>
 
@@ -418,7 +428,7 @@ Several past-exam questions filed under Chapter 1 come from organ-system chapter
 
 <details class="study-self-check" data-check-key="1s:15"><summary>Why do progeroid syndromes provide incomplete models of normal aging?</summary>
 
-<strong>Progerias mimic selected aging traits early while omitting others</strong> (e.g., Werner lacks Alzheimer/hypertension, adds ~100-fold mesenchymal tumors, and causes malleolar ulcers). (<a href="?chapter=1#p20">p20</a>)
+<strong>Progerias mimic selected aging traits early while omitting others</strong> (e.g. Werner lacks Alzheimer/hypertension, adds ~100-fold mesenchymal tumors, and causes malleolar ulcers). (<a href="?chapter=1#p20">p20</a>)
 
 </details>
 

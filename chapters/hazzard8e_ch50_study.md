@@ -17,6 +17,8 @@ Mobility relies on force production and feedback control across a biomechanical 
 
 The **International Classification of Functioning, Disability and Health (ICF)** from the World Health Organization (WHO) frames disability beyond biology alone. Mobility disability reflects an interaction between health conditions and personal or environmental context. For example, inability to climb 12 stairs disables someone in a multi-story home. That same limit causes no disability in a single-level home.
 
+**ICF disablement domains with clinical mobility examples**
+
 | ICF domain | Mobility examples |
 | --- | --- |
 | Body structures | Strength, endurance, coordination, balance, range of motion (ROM) |
@@ -40,6 +42,8 @@ In nonambulatory patients, bed mobility, self-transfer skills, and wheelchair us
 
 Mobility assessment uses three complementary approaches that trade population ease against quantitative precision. Performance-based tests measure **clinic capability** rather than actual daily home mobility.
 
+**Strengths and limitations of mobility assessment methods**
+
 | Assessment type | Strengths | Limitations |
 | --- | --- | --- |
 | Self-report measures | Easy for large populations; captures weeks-to-months fluctuations | Limited accuracy; nonresponse; ordinal scales miss small changes |
@@ -49,6 +53,8 @@ Mobility assessment uses three complementary approaches that trade population ea
 ### Self-report and clinician-rated functional measures
 
 Clinician-rated and self-report instruments span from nonambulatory care to vigorous community function. Each tool differs in scoring range, target tier, and sensitivity to change.
+
+**Self-report mobility instruments, scoring, and clinical notes**
 
 | Instrument | Scope and scoring | Key clinical note |
 | --- | --- | --- |
@@ -69,6 +75,8 @@ Under **Israeli Ministry of Health (MoH) Circular 4/2009**, section 7.6, low sco
 ### Core performance-based mobility tests
 
 Standardized timing, distance, instructions, and start protocols are essential when tracking change over time. The Short Physical Performance Battery (SPPB) also helps define and grade **sarcopenia**. These cutoffs follow European Working Group on Sarcopenia in Older People 2 (EWGSOP2) criteria.
+
+**Performance-based mobility tests, meaningful change, and cutoffs**
 
 | Test | Protocol and meaningful change | Clinical cutoffs |
 | --- | --- | --- |
@@ -102,6 +110,8 @@ Detecting mobility impairment is only the first step in an age-friendly health s
 
 Fear of falling, poor attention, low confidence, and activity avoidance independently worsen mobility disability. Simple yes/no questions or a 0–4 numerical rating can screen fear and avoidance at the bedside.
 
+**Psychological balance and gait confidence scales and scoring**
+
 | Scale | Scoring and threshold | Score direction |
 | --- | --- | --- |
 | Falls Efficacy Scale (FES) | 10 items rated 1–10; total `>80` signals fall risk | **Higher = worse** |
@@ -111,7 +121,7 @@ Fear of falling, poor attention, low confidence, and activity avoidance independ
 
 > **Current practice (not the book):** World Falls Guidelines (2022) recommend the 16-item Falls Efficacy Scale–International (FES-I) or 7-item Short FES-I. FES-I totals 16–64 (low 16–19, moderate 20–27, high 28–64); Short FES-I totals 7–28 (high 14–28).
 
-<p class="section-sources">Sources: <a href="?chapter=50#p742">Hazzard p. 742–745</a>, <a href="?chapter=50#p750">750</a>; <a href="?chapter=49#p735">Ch 49 p. 735–736</a>; Perera et al., <em>JAGS</em> 2006; Newman et al., <em>JAMA</em> 2006; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9523684/">World Falls Guidelines, 2022</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6322506/">EWGSOP2, 2019</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9671394/">James et al., <em>NEJM</em> 2021</a>; Israeli MoH Circular 4/2009 sec. 7.6.</p>
+<p class="section-sources">Sources: <a href="?chapter=50#p742">Hazzard p. 742–745</a>, <a href="?chapter=50#p750">750</a>; <a href="?chapter=49#p735">Ch 49 p. 735–736</a>; Perera et al. <em>JAGS</em> 2006; Newman et al. <em>JAMA</em> 2006; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9523684/">World Falls Guidelines, 2022</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6322506/">EWGSOP2, 2019</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9671394/">James et al. <em>NEJM</em> 2021</a>; Israeli MoH Circular 4/2009 sec. 7.6.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-04264ad2870fe33fb2ff62e0">Asked 1x · 2023</a></p>
 
 ## Epidemiology, prognosis, and consequences of immobility
@@ -153,7 +163,7 @@ Enforced bed rest accelerates multisystem decline, and **muscle strength drops 1
 
 Pressure ulcers begin within hours of unrelieved pressure. Combined with acute illness, even brief bed rest markedly raises death, disability, and institutionalization.
 
-<p class="section-sources">Sources: <a href="?chapter=50#p745">Hazzard p. 745–746</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/21205966/">Studenski et al., <em>JAMA</em> 2011</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=50#p745">Hazzard p. 745–746</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/21205966/">Studenski et al. <em>JAMA</em> 2011</a>.</p>
 
 ## Pathophysiology: biomechanical, biomedical, and biopsychosocial perspectives
 
@@ -214,6 +224,8 @@ Personal and environmental obstacles also limit daily walking. Common activity b
 
 Normal usual gait speed is **`≥1.0 m/s`**, matching a 4-m walk under 4 s. This equals a 6-min walk `>360 m`, cadence `>2 steps/s` (`>120 steps/min`), and step length `~0.5 m`. One metabolic equivalent (MET) equals lying in bed, and 2 METs approximates self-care.
 
+**Gait speed, 6-minute walk distance, and functional METs**
+
 | Gait speed | 6-minute distance | Energy cost and functional level |
 | --- | --- | --- |
 | `0.67 m/s` | 240 m | `<2 METs`: self-care |
@@ -239,6 +251,8 @@ Start every encounter by sorting the patient into **nonambulatory, ambulatory, o
 
 A **primary-care quick screen** targets three organ systems. Refer to a multidisciplinary mobility team when causes are unclear or multifactorial.
 
+**Organ-system screening targets for mobility impairment symptoms**
+
 | Organ system | Trigger symptoms | Quick screening targets |
 | --- | --- | --- |
 | Cardiopulmonary | Dyspnea or fatigue | Forced expiratory volume in 1 second (FEV1), exertional oxygen saturation, hemoglobin, ejection fraction |
@@ -246,6 +260,8 @@ A **primary-care quick screen** targets three organ systems. Refer to a multidis
 | Musculoskeletal | Pain or stiffness | Hip, knee, and low-back ROM and pain, manual muscle tests, chair rise |
 
 Level-matched clinical scales identify rehabilitation targets and track progress. Use them to guide therapy rather than diagnose specific organ disease.
+
+**Mobility and balance rating scales by functional tier**
 
 | Mobility tier | Scale | Clinical focus |
 | --- | --- | --- |
@@ -257,6 +273,8 @@ Level-matched clinical scales identify rehabilitation targets and track progress
 ### Biomechanical gait clues and organ-system differential
 
 Match specific gait abnormalities to plausible causes before prescribing an orthosis or exercise program. Careful observation often localizes the weak muscle group or sensory deficit.
+
+**Gait abnormality observations and their likely biomechanical causes**
 
 | Region or pattern | Gait observation | Likely cause |
 | --- | --- | --- |
@@ -317,7 +335,7 @@ Determine care level and setting, and implement a mobilization plan. Train famil
 - Hazzard p. 743 omits the "Professional Observation Measures" subheading in the instrument table and places the long-term care survey, Barthel mobility items, and Functional Independence Measure (FIM) under "Performance-Based Measures."
 - Hazzard p. 743 prints FIM item scoring as "0 (unable to perform) to 7," whereas standard FIM scores each item from 1 to 7 (total 18–126) and uses 0 only when an activity did not occur.
 - Hazzard p. 745 describes the Modified Gait Efficacy Scale (mGES) as a seven-item scale, whereas the validated instrument has 10 items (total 10–100).
-- Hazzard p. 746 cites 13% lower mortality per 0.1 m/s faster gait speed, whereas the primary pooled cohort analysis (Studenski et al., JAMA 2011) reported 12% (hazard ratio 0.88).
+- Hazzard p. 746 cites 13% lower mortality per 0.1 m/s faster gait speed, whereas the primary pooled cohort analysis (Studenski et al. JAMA 2011) reported 12% (hazard ratio 0.88).
 - Hazzard p. 746 lists incontinence, falls, and functional decline as other shared risk factors for geriatric syndromes, whereas Inouye et al. (JAGS 2007) identified older age and baseline cognitive, functional, and mobility impairment as the four shared risk factors across five geriatric syndromes.
 - Hazzard p. 748 labels the space between consecutive footprints as "1 step length" in the figure caption instead of "1 foot length."
 - Hazzard p. 754 misspells the Epley maneuver as "Eppley" and prints classic benign paroxysmal positional vertigo (BPPV) duration as 1–2 minutes rather than under 1 minute (seconds).
@@ -437,7 +455,7 @@ Determine care level and setting, and implement a mobilization plan. Train famil
 
 <details class="study-self-check" data-check-key="50s:12"><summary>What should be assessed first when a patient arrives in a wheelchair?</summary>
 
-<strong>Screen bed mobility, chair transfers, and assisted standing or walking</strong> (e.g., HABAM), then identify barriers to guide restoration versus compensation. (<a href="?chapter=50#p751">p751</a>)
+<strong>Screen bed mobility, chair transfers, and assisted standing or walking</strong> (e.g. HABAM), then identify barriers to guide restoration versus compensation. (<a href="?chapter=50#p751">p751</a>)
 
 </details>
 
@@ -449,7 +467,7 @@ Determine care level and setting, and implement a mobilization plan. Train famil
 
 <details class="study-self-check" data-check-key="50s:14"><summary>Why can excessive assistance or environmental oversimplification worsen mobility?</summary>
 
-<strong>Replacing performable tasks reduces muscle use and practice</strong>, causing disuse muscle loss and progressive dependence (e.g., unnecessary power lift chairs or over-helping). (<a href="?chapter=50#p750">p750</a>)
+<strong>Replacing performable tasks reduces muscle use and practice</strong>, causing disuse muscle loss and progressive dependence (e.g. unnecessary power lift chairs or over-helping). (<a href="?chapter=50#p750">p750</a>)
 
 </details>
 

@@ -156,13 +156,13 @@ Another major school of thought that has been a mainstream in frailty research i
 
 ![Table 42-3](hazzard8e_ch42_table42-3_p621.webp)
 
-> *Table 42-3 reproduced as a page image (printed p. 621) — the grid did not extract reliably as text for this fast build.*
+> *Table 42-3 (p. 621).*
 
 <a id="p622"></a>**[p. 622]**
 
 ![Table 42-3](hazzard8e_ch42_table42-3_p622.webp)
 
-> *Table 42-3 reproduced as a page image (printed p. 622) — the grid did not extract reliably as text for this fast build.*
+> *Table 42-3 (p. 622).*
 
 <a id="p623"></a>**[p. 623]**
 

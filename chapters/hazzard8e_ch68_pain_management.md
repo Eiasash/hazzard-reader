@@ -108,7 +108,7 @@ Age-related organ dysfunction poses significant challenges for nonopioid and opi
 
 ![Table 68-3](hazzard8e_ch68_table68-3_p1059.webp)
 
-> *Table 68-3 reproduced as a page image (printed p. 1059) — the grid did not extract reliably as text for this fast build.*
+> *Table 68-3 (p. 1059).*
 
 and intestinal motility lead to altered absorption of certain medications. Aging is also associated with increased body fat and decreased lean body mass, total body water, and serum albumin—all of which affect the distribution of drugs throughout the body. Circulating albumin and other proteins bind analgesic medications, such as nonsteroidal anti-inflammatory drugs (NSAIDs) and tricyclic antidepressants (TCAs). More unbound drug can lead to increased toxicity and drug–drug interactions.
 
@@ -152,7 +152,7 @@ Despite the number of different opioid medications, they generally possess simil
 
 > *[sic — Table 68-6 prints “May act as an antidepressant at the kappa receptor”; the buprenorphine label describes an antagonist at the kappa-opioid receptors.]* [Butrans prescribing information, section 12.1](https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=butrans).
 
-> *Table 68-6 reproduced as a page image (printed p. 1061) — the grid did not extract reliably as text for this fast build.*
+> *Table 68-6 (p. 1061).*
 
 A consideration in the use of opioids in managing chronic pain is the risk for development of opioid-induced hyperalgesia. Opioid-induced hyperalgesia refers to a state of nociceptive sensitization in which patients taking opioids for the treatment of pain develop hyperalgesia, or increased sensitivity to painful stimuli. The mechanism of opioid-induced hyperalgesia is not entirely clear, but is thought to be due to neuroplastic changes in the peripheral and central nervous system that lead to sensitization of pronociceptive pathways. While all patients receiving opioids are at risk for opioid-induced hyperalgesia, groups with increased risk include patients with a history of opioid use disorder, chronic pain patients receiving opioids, and patients on high doses of potent opioids. Clinical signs of opioid-induced hyperalgesia include lack of effectiveness of opioids in the absence of disease progression, which may be difficult to distinguish from opioid tolerance. However, in contrast to patients with opioid tolerance, patients with opioid-induced hyperalgesia will often show increased levels of pain with increased doses of opioids. Patients may also report symptoms such as diffuse allodynia beyond the region of the original pain. Management of patients with opioid-induced hyperalgesia includes attempting to gradually reduce or eliminate the opioid and evaluate symptoms. Combination therapy with nonopioid analgesics, opioids with unique properties such as buprenorphine, or NMDA receptor antagonists may prove to be more effective in patients with opioid-induced hyperalgesia.
 
@@ -192,7 +192,7 @@ In addition to opioids analgesics, a number of other medications may be helpful 
 
 > *[sic — Table 68-7's ketorolac doses are the under-65 injection maximum (120 mg/day) and an oral 60 mg/day; the US labels limit oral ketorolac to 40 mg/day, injection to 60 mg/day at age 65 or older, and combined use to 5 days.]* [Ketorolac tromethamine prescribing information](https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=ketorolac+tromethamine).
 
-> *Table 68-7 reproduced as a page image (printed p. 1063) — the grid did not extract reliably as text for this fast build.*
+> *Table 68-7 (p. 1063).*
 
 <span id="ch68-renal-neuropathy" data-reader-metadata="exam"></span>
 
@@ -202,13 +202,13 @@ In addition to opioids analgesics, a number of other medications may be helpful 
 
 > Current practice (not the book): the 2023 AGS Beers Criteria advise avoiding baclofen when eGFR is below 60 mL/min because of encephalopathy requiring hospitalization (Table 6). [AGS Beers Criteria, 2023](https://doi.org/10.1111/jgs.18372).
 
-> *Table 68-8 reproduced as a page image (printed p. 1063) — the grid did not extract reliably as text for this fast build.*
+> *Table 68-8 (p. 1063).*
 
 <a id="p1064"></a>**[p. 1064]**
 
 ![Table 68-8](hazzard8e_ch68_table68-8_p1064.webp)
 
-> *Table 68-8 reproduced as a page image (printed p. 1064) — the grid did not extract reliably as text for this fast build.*
+> *Table 68-8 (p. 1064).*
 
 management of chronic pain. These medications are often categorized as being “adjuvant” or “co-analgesics,” as their initial indication was for conditions other than pain, such as depression or seizures; however, many of these medications can be used as a first-line treatment option for specific chronic pain conditions.
 

@@ -14,6 +14,8 @@ Cumulative **ultraviolet (UV)** radiation from sunlight, tanning beds, and sunbu
 
 Exposure rises near the equator, at higher altitudes, and during outdoor work like farming or sailing. Indoor tanning beds deliver up to 10 times solar UV output. UV wavelengths differ in skin penetration and biologic injury:
 
+**Ultraviolet radiation spectra and skin effects**
+
 | Spectrum | Wavelength | Primary cutaneous effect |
 | --- | --- | --- |
 | Ultraviolet C (UVC) | 200 to 280 nm | Mostly blocked by the ozone layer |
@@ -56,6 +58,8 @@ Most AKs stay stable or remit over time. Only a small fraction progress to cutan
 
 Over 90% of sporadic and hereditary BCCs harbor uncontrolled Hedgehog (Hh) pathway signaling. This stems from inactivating patched (*PTCH*) or activating smoothened (*SMO*) mutations. Three major clinical subtypes occur:
 
+**Basal cell carcinoma subtypes and clinical features**
+
 | Subtype | Typical appearance and site | Key clinical behavior |
 | --- | --- | --- |
 | Nodular (most common) | Translucent, waxy flesh-colored or pink pearly papule with arborizing telangiectatic vessels and rolled border, often on head and neck | Can ulcerate centrally; most commonly shows pigment |
@@ -95,6 +99,8 @@ Several tumor and host features increase metastatic risk. Key predictors of spre
 
 Biopsy is mandatory before treating suspected keratinocyte carcinoma. Low-risk BCC and SCC achieve >90% local control across several modalities. Cure rates drop sharply when **high-risk factors for subclinical invasion and recurrence** exist. High-risk size thresholds depend on anatomic zone:
 
+**Skin cancer risk zones by anatomic site**
+
 | Risk zone | Anatomic sites | High-risk size |
 | --- | --- | --- |
 | High risk ("mask areas" & special sites) | Eyelid, eyebrow, periorbital, nose, lip, chin, mandible, temple, ear, pre-/postauricular, genitalia, hands, feet | >5 mm |
@@ -105,6 +111,8 @@ Several features signal high risk for recurrence or invasion in both BCC and SCC
 - Shared BCC and SCC risks: recurrent tumors, ill-defined borders, perineural or vascular invasion, immunosuppression, scars, radiation, or chronic inflammation.
 - Aggressive BCC histology: morpheaform, fibrosing, sclerosing, infiltrating, and micronodular patterns.
 - **SCC-specific high-risk features:** poor differentiation, depth ≥2 mm or Clark level IV–V, rapid growth, and neurologic symptoms. Aggressive SCC subtypes include adenoid, adenosquamous, and desmoplastic.
+
+**Actinic keratosis and superficial carcinoma treatment options**
 
 | Modality | Regimen or technique | Cure rate and geriatric notes |
 | --- | --- | --- |
@@ -172,6 +180,8 @@ Warning signs follow the **ABCDE rule**. Expanded criteria improve detection sen
 
 Four major melanoma subtypes occur. They differ in sun-damage pattern, growth phase, and prognosis:
 
+**Melanoma subtypes, presentation, and clinical features**
+
 | Subtype (% of cases) | Typical presentation | Key clinical feature |
 | --- | --- | --- |
 | Superficial spreading (60%–70%) | Irregular pigmented plaque with color/contour variation and possible white/pink regression | Low cumulative sun damage; dermal invasion can occur even at ≤6 mm |
@@ -188,6 +198,8 @@ Biopsy suspicious lesions via full-thickness 2-mm excision parallel to lymphatic
 Definitive wide excision reaches deep fat or fascia using depth-based radial margins. Because **lentigo maligna** spreads subclinically, 5-mm margins often leave residual tumor. Staged excision cuts recurrence to <2% versus 5.9% for wide excision.
 
 Noninvasive lentigo maligna has nonsurgical options when surgery is unsuitable. Options include imiquimod 5 times/week for ≥12 weeks to inflammation, RT, or documented observation for limited life expectancy.
+
+**Recommended melanoma excision margins by tumor thickness**
 
 | Melanoma Breslow thickness | Recommended radial excision margin |
 | --- | --- |
@@ -390,22 +402,15 @@ Near the end of life, **active nonintervention** is appropriate for asymptomatic
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch46">Ham's chapter 46: Geriatric Dermatology</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Actinic keratosis</strong></p>
-<ul>
-<li><strong>Actinic cheilitis</strong> (rough lower-lip patches) progresses to cSCC in <strong>10%–30%</strong>, far above typical actinic keratosis; erosion, bleeding, or nodularity requires biopsy. <span class="hams-cite">(Ham's p. 489)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Squamous cell carcinoma</strong></p>
-<ul>
-<li>Drugs linked to cSCC include long-term <strong>voriconazole</strong> (in transplant recipients), <strong>vemurafenib</strong>, tumor necrosis factor antagonists, and <strong>hydrochlorothiazide</strong>. <span class="hams-cite">(Ham's p. 490)</span></li>
-<li><strong>Differs from Hazzard:</strong> Ham's classifies cutaneous squamous cell carcinoma (cSCC) of <em>any</em> size on head, neck, hands, feet, pretibial, or anogenital skin as high risk, alongside immunosuppression, prior radiation, chronic inflammation, size &gt;2 cm, or perineural invasion; Hazzard uses site-specific size cutoffs. <span class="hams-cite">(Ham's p. 491)</span></li>
-<li>cSCC excision margins: ≥<strong>4 mm</strong> (low risk) and ≥<strong>6 mm</strong> (high risk; 4, 6, and 9 mm for &lt;1, 1–1.9, and ≥2 cm). Nonsurgical SCC in situ cure is ≤70%. <span class="hams-cite">(Ham's p. 491)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Follow-up and prevention of keratinocyte cancer</strong></p>
-<ul>
-<li>Post-SCC surveillance: every 3–12 months for 2 years, every 6–12 months for 3 years, then yearly; <strong>70%–80%</strong> of SCC recurrences happen within 2 years. <span class="hams-cite">(Ham's p. 490)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Basal cell carcinoma</strong></p>
-<ul>
-<li>Radiotherapy is contraindicated in <strong>basal cell nevus syndrome</strong> and scleroderma; curettage is restricted to low-risk BCC without terminal hair or subcutis invasion. <span class="hams-cite">(Ham's p. 493)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Actinic cheilitis</td><td>Not specified</td><td>Rough lower-lip patches progress to cSCC in <strong>10%–30%</strong>, far above typical actinic keratosis; biopsy erosion, bleeding, or nodularity (Ham's p. 489)</td></tr>
+<tr><td>Medications linked to cSCC</td><td>Not specified</td><td>Long-term <strong>voriconazole</strong> (in transplant recipients), <strong>vemurafenib</strong>, tumor necrosis factor antagonists, and <strong>hydrochlorothiazide</strong> (Ham's p. 490)</td></tr>
+<tr><td>High-risk cSCC criteria</td><td>Site-specific size cutoffs: &gt;5 mm (mask face, genitalia, hands, feet), &gt;9 mm (cheeks, forehead, scalp, neck), &gt;19 mm (trunk/limbs except pretibial, ankles) (p. 1460)</td><td><em>Any</em> size on head, neck, hands, feet, pretibial, or anogenital skin is high risk, plus immunosuppression, prior radiation, chronic inflammation, size &gt;2 cm, or perineural invasion (Ham's p. 491)</td></tr>
+<tr><td>cSCC margins and cure</td><td>Not specified</td><td>Excision margins: ≥<strong>4 mm</strong> (low risk) and ≥<strong>6 mm</strong> (high risk; 4, 6, and 9 mm for &lt;1, 1–1.9, and ≥2 cm); nonsurgical SCC in situ cure ≤70% (Ham's p. 491)</td></tr>
+<tr><td>Post-SCC surveillance</td><td>Not specified</td><td>Every 3–12 months for 2 years, every 6–12 months for 3 years, then yearly; <strong>70%–80%</strong> of SCC recurrences happen within 2 years (Ham's p. 490)</td></tr>
+<tr><td>BCC RT and curettage</td><td>Not specified</td><td>Radiotherapy is contraindicated in <strong>basal cell nevus syndrome</strong> and scleroderma; curettage is restricted to low-risk BCC without terminal hair or subcutis invasion (Ham's p. 493)</td></tr>
+</tbody>
+</table>
 </div>

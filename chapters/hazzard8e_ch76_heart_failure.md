@@ -39,7 +39,7 @@ Heart failure affects approximately 6.5 million Americans, and it is projected t
 
 **Table 76-1 — Factors contributing to the rising incidence and prevalence of heart failure**
 
-> *Table 76-1 reproduced as a page image (printed p. 1166) — the grid did not extract reliably as text for this fast build.*
+> *Table 76-1 (p. 1166).*
 
 Heart failure is also a major source of chronic disability and impaired quality of life in older adults, and it is the leading cause for hospitalization in individuals older than 65 years. In 2014, there were 1 million hospital admissions in the United States with a primary diagnosis of heart failure ( **Table 76-2** ). Of these, 71% were in patients older than 65 years, 53% were in patients 75 years or older, and 25% occurred in the 2% of the population aged at least 85 years ( **Figure 76-3** ). While the majority of heart failure patients younger than 65 years are males, women comprise more than half of heart failure hospitalizations after the age of 65, and the proportion of females continues to rise with advancing age. The prevalence of heart failure in older Caucasians and African-Americans is similar, and hospital admission rates are lower in Hispanics and Asians. Whether this represents a true difference in population prevalence or a difference in the likelihood that affected individuals will seek or receive medical attention is unknown. Heart failure is also a common reason for ambulatory care visits, with almost 2 million physician office visits with a primary diagnosis of heart failure occurring in 2016. In this regard, heart failure ranks second only to hypertension among cardiovascular reasons for outpatient physician visits.
 
@@ -71,7 +71,7 @@ contribute directly to the heart’s attenuated capacity to augment cardiac outp
 
 **Table 76-2 — Epidemiology of heart failure in the United States**
 
-> *Table 76-2 reproduced as a page image (printed p. 1168) — the grid did not extract reliably as text for this fast build.*
+> *Table 76-2 (p. 1168).*
 
 A second major effect of aging is increased stiffness of the large- and medium-sized arteries, primarily because of increased collagen deposition and cross-linking and degeneration of elastin fibers in the media and adventitia. Increased stiffness of the central conduit arteries results in increased impedance to left ventricular ejection (ie, increased afterload), and it also contributes to the increased propensity of older individuals to develop systolic hypertension ( **Figure 76-4** ).
 
@@ -128,7 +128,7 @@ frequently preceded by a modifier that indicates a potential cause of heart fail
 
 **Table 76-3 — Common etiologies of heart failure in older adults**
 
-> *Table 76-3 reproduced as a page image (printed p. 1171) — the grid did not extract reliably as text for this fast build.*
+> *Table 76-3 (p. 1171).*
 
 Valvular cardiomyopathy is an increasingly common cause of heart failure at older age. Calcific aortic stenosis is now the most common form of valvular heart disease requiring invasive treatment, and aortic valve replacement is the second most common major cardiac procedure performed in patients older than 70 years (after coronary bypass grafting). Mitral regurgitation in older individuals may be caused by myxomatous degeneration of the mitral valve leaflets and chordae tendineae (mitral valve prolapse), mitral annular calcification, valvular vegetations, ischemic papillary muscle dysfunction, or altered ventricular geometry owing to ischemic or nonischemic dilated cardiomyopathy. Importantly, mitral regurgitation may be acute (eg, following acute myocardial infarction), subacute (eg, endocarditis), or chronic (eg, myxomatous degeneration), and the clinical manifestations may vary widely in each of these settings. In the United States, rheumatic mitral stenosis is a less common cause of heart failure in older adults. Functional mitral stenosis owing to severe mitral valve annulus calcification with narrowing of the mitral valve orifice is an uncommon cause of heart failure, but it is associated with a poor prognosis. Aortic insufficiency may be either acute (eg, because of endocarditis or type A aortic dissection) or chronic (eg, annuloaortic ectasia or syphilitic aortitis), but it is a relatively infrequent cause of heart failure in older adults. Finally, prosthetic valve dysfunction should be considered as a potential cause of heart failure in any patient who has undergone previous valve repair or replacement.
 
@@ -153,7 +153,7 @@ Among cardiac factors, myocardial ischemia or infarction and new-onset or recurr
 
 **Table 76-4 — Common precipitants of heart failure in older adults**
 
-> *Table 76-4 reproduced as a page image (printed p. 1172) — the grid did not extract reliably as text for this fast build.*
+> *Table 76-4 (p. 1172).*
 
 As previously discussed, older patients have limited cardiovascular reserve and they are less able to compensate in response to increased demands. As a result, heart failure in older adults can be precipitated by acute or worsening noncardiac conditions. Patients with acute respiratory disorders, such as pneumonia, pulmonary embolism, or an exacerbation of chronic obstructive lung disease, are particularly prone to exhibit deterioration in cardiac function. Other serious infections, such as sepsis or pyelonephritis, may also lead to heart failure exacerbations. In patients with hypertension, inadequate blood pressure control is a common cause of worsening heart failure. Thyroid disease, anemia, and declining renal function may also contribute directly or indirectly to the development of heart failure. Substance abuse can also worsen heart failure. Alcohol is a
 
@@ -214,7 +214,7 @@ Once heart failure has been diagnosed, the physician must address two crucial qu
 
 **Table 76-6 — Diagnostic evaluation of patients with heart failure**
 
-> *Table 76-6 reproduced as a page image (printed p. 1174) — the grid did not extract reliably as text for this fast build.*
+> *Table 76-6 (p. 1174).*
 
 In 2017, the American College of Cardiology and American Heart Association Task Force on Practice Guidelines published revised guidelines for the diagnosis and management of heart failure. **Table 76-6** outlines an appropriate initial diagnostic assessment for patients with
 
@@ -231,7 +231,7 @@ Current nomenclature distinguishes two forms of heart failure—HFREF, usually d
 
 **Table 76-7 — Clinical features of heart failure with reduced versus preserved ejection fraction**
 
-> *Table 76-7 reproduced as a page image (printed p. 1175) — the grid did not extract reliably as text for this fast build.*
+> *Table 76-7 (p. 1175).*
 
 An important goal of the diagnostic evaluation is differentiating HFREF from HFPEF since the management of these two syndromes differs. As noted, it is difficult to make this distinction on clinical grounds alone, and it is therefore essential to evaluate left ventricular function directly by echocardiography, radionuclide angiography (commonly called a MUGA [multiple-gated acquisition] scan), magnetic resonance imaging, or contrast ventriculography. In general, transthoracic echocardiography is the most useful technique because it is noninvasive, widely available, and, in addition to providing information about systolic and diastolic function, it is helpful in evaluating chamber size, wall thickness and motion, valve function, pulmonary artery pressure, and pericardial disease. Thus, transthoracic echocardiography is appropriate in virtually all older patients with newly diagnosed heart failure and in those with an unexplained change in symptom severity. The principal limitation of echocardiography is that adequate visualization of the heart may be unobtainable in a small percentage of patients, although the availability of echo-contrast agents has reduced this problem. Alternatively, radionuclide angiography can provide an accurate assessment of left ventricular function, as well as information about cavity size and regurgitant valvular lesions. Magnetic resonance imaging provides more detail about myocardial characteristics (scar, inflammation, edema) than echocardiography but cannot assess diastolic function easily, is more expensive and less widely available, and some types of contrast administration are contraindicated in patients with impaired renal function.
 
@@ -277,7 +277,7 @@ heart failure, particularly in older and/or frail individuals. Dietary sodium re
 
 **Table 76-8 — Nonpharmacologic aspects of heart failure management**
 
-> *Table 76-8 reproduced as a page image (printed p. 1177) — the grid did not extract reliably as text for this fast build.*
+> *Table 76-8 (p. 1177).*
 
 Despite these issues, few dietary intervention clinical trials have been completed in patients with heart failure. The SODIUM-HF pilot study (38 patients, mean age 65) demonstrated that individualized counseling with a dietitian could achieve dietary sodium restriction without compromising overall nutrient intake. The ongoing multinational SODIUM-HF trial (recruiting 1000 patients with stable heart failure) will clarify whether dietitian-guided aggressive sodium restriction (< 1500 mg/d) improves survival free of death or heart failure hospitalization versus usual care. The Spanish PICNIC trial (Nutritional Intervention Program in Hospitalized Patients with Heart Failure) studied intensive, highly individualized monthly dietary counseling in malnourished patients (mean age 79) who survived heart failure hospitalization. In 120 participants, the 6-month nutritional intervention markedly reduced death or heart failure hospitalization at 1-year postdischarge (27% vs 61%, _p_ < 0.001).
 
@@ -299,13 +299,13 @@ While data on exercise training in older adults are limited, a randomized trial 
 
 **Table 76-9 — Contraindications to exercise in older patients**
 
-> *Table 76-9 reproduced as a page image (printed p. 1178) — the grid did not extract reliably as text for this fast build.*
+> *Table 76-9 (p. 1178).*
 
 ![Table 76-10](hazzard8e_ch76_table76-10_p1178.webp)
 
 **Table 76-10 — Exercise prescription for older patients with heart failure**
 
-> *Table 76-10 reproduced as a page image (printed p. 1178) — the grid did not extract reliably as text for this fast build.*
+> *Table 76-10 (p. 1178).*
 
 The two most common techniques for monitoring exercise intensity are the target heart rate method and the patient’s subjective assessment of perceived exertion. For patients not taking medications that lower heart rate (eg, β-blockers), the maximum attainable heart rate in beats/min can be estimated from the formula 208 – 0.7 × age). The patient’s resting heart rate is then subtracted from this figure to determine the heart rate reserve. A suitable target heart rate for low-intensity exercise can be calculated as the resting heart rate plus 30% to 50% of the heart rate reserve. For moderate-intensity exercise, the target range is the resting heart rate plus 50% to 70% of the heart rate reserve.
 
@@ -425,13 +425,13 @@ Even though more than 50% of older patients with heart failure have preserved le
 
 **Table 76-11 — Trials for heart failure with preserved ejection fraction**
 
-> *Table 76-11 reproduced as a page image (printed p. 1185) — the grid did not extract reliably as text for this fast build.*
+> *Table 76-11 (p. 1185).*
 
 <a id="p1186"></a>**[p. 1186]**
 
 ![Table 76-11](hazzard8e_ch76_table76-11_p1186.webp)
 
-> *Table 76-11 reproduced as a page image (printed p. 1186) — the grid did not extract reliably as text for this fast build.*
+> *Table 76-11 (p. 1186).*
 
 At least 70% to 80% of older persons with HFPEF have hypertension, and coronary and valvular heart diseases are also highly prevalent in this population. Treatment for HFPEF begins with aggressive management of hypertension to target levels. Although there is limited data on the ideal blood pressure targets for patients with HFPEF, it may be reasonable to apply the recent observations from SPRINT and recommend systolic blood pressure less than 130 mm Hg and diastolic blood pressure less than 90 mm Hg for most ambulatory, community dwelling, older adults. This target should be personalized on an individual-level, however, accounting for the potential for increased risk of falls in older adults with HFPEF, a subpopulation with a high prevalence of frailty and who frequently take diuretics which can increase risk for orthostatic hypotension. Myocardial ischemia should be treated with antianginal medications and/or coronary revascularization as indicated. Resting and exercise heart rate should be adequately controlled in patients with atrial fibrillation. Patients with severe valvular heart disease should be considered for valve repair or replacement, and less severe regurgitant valvular lesions should be treated with vasodilators, such as ACE inhibitors. As with HFREF, nonpharmacologic aspects of therapy, including regular physical activity and exercise as described earlier, should be appropriately addressed. This, perhaps, is paramount in HFPEF given the paucity of data to date demonstrating beneficial effects from most of the pharmacologic approaches outlined below.
 
