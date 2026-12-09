@@ -85,7 +85,7 @@ def steps(page, url):
     guide = box(page, guide_link)
     top = max(0, int(guide[1]) - 12)
     yield ('Keep the reader handy',
-           'In Chrome, open the browser menu and choose Add to Home screen. You can reopen this guide from How to use this site on Home.',
+           'In Chrome, open the browser menu and choose Add to Home screen. You can reopen this guide from Home.',
            (top, min(int(guide[3] + 70), HEIGHT - top)), [guide], [])
 
     go('?home=1')
