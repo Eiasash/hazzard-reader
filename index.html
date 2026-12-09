@@ -2689,7 +2689,7 @@ async function fillNotebookHighlights(list,ch,items,onCountChange,ticket){
     for(const item of section.marks){const li=notebookHighlightRow(ch,item,index++,onCountChange);if(item.number)li.dataset.pointNumber=item.number;rows.append(li);}
     group.append(heading,rows);result.append(group);
   }
-  list.style.minBlockSize='';list.replaceChildren(result);restoreNotebookRow();
+  list.style.minBlockSize='';list.replaceChildren(result);onCountChange();restoreNotebookRow();
 }
 function rememberNotebookRow(row,chapter,key,kind='highlight'){
   const pane=$('[data-pane="notebook"]'),top=Math.max(pane.getBoundingClientRect().top,chapterHeader.getBoundingClientRect().bottom);
@@ -3147,8 +3147,12 @@ async function renderNotebook(snap=null){
     const qWrap=notebookElement('div','nb-questions-slot');qWrap.hidden=true;box.append(qWrap);
     let placeCount=g.views.reduce((n,v)=>n+v.places.length,0),hydratingQuestions=false;
     function count(){
-      const marks=g.views.flatMap(v=>v.marks.filter(m=>!notebookRemovedHighlights.has(notebookHighlightId(v.ch,m.kind,m.id))).map(m=>({at:m.at||0,href:'?chapter='+encodeURIComponent(v.ch)+'#hl-'+encodeURIComponent(m.id)})));
-      for(const q of g.questions.values())for(const m of q.marks)if(!notebookRemovedAnswerHighlights.has(m.id))marks.push({at:m.at||0,href:HazzardEvidence.questionURL(q.id)+'&answerHighlight='+encodeURIComponent(m.id)});
+      const marks=g.views.flatMap(v=>v.marks.filter(m=>{
+        if(notebookRemovedHighlights.has(notebookHighlightId(v.ch,m.kind,m.id)))return false;
+        const row=box.querySelector('[data-notebook-view="'+CSS.escape(v.ch)+'"] [data-notebook-mark="'+CSS.escape(m.id)+'"]');
+        return !row||!!row.querySelector('button.nb-quote:not(:disabled)');
+      }).map(m=>({at:m.at||0,href:'?chapter='+encodeURIComponent(v.ch)+'#hl-'+encodeURIComponent(m.id)})));
+      for(const q of g.questions.values())for(const m of q.marks)if(!m.unplaced&&!notebookRemovedAnswerHighlights.has(m.id))marks.push({at:m.at||0,href:HazzardEvidence.questionURL(q.id)+'&answerHighlight='+encodeURIComponent(m.id)});
       title.textContent=g.title;
       if(marks.length){
         const latest=marks.reduce((a,b)=>a.at>=b.at?a:b),link=notebookElement('a','nb-chapter-open',g.title);
@@ -4605,6 +4609,19 @@ zoom.querySelector('.zoom-actual').onclick=()=>{
   zs.scale=1;zs.x=(stage.clientWidth-zEl._w)/2;zs.y=(space-zEl._h)/2;zApply();
 };
 zoom.querySelector('.zoom-close').onclick=()=>closeZoom(false);
+// After a pinch Chrome may omit the compatibility click for the next touch.
+const zoomBar=zoom.querySelector('.zoom-bar');let zoomBarTap=null;
+zoomBar.addEventListener('touchstart',e=>{
+  const t=e.touches[0],button=e.target.closest('button');zoomBarTap=e.touches.length===1&&button?{id:t.identifier,x:t.clientX,y:t.clientY,button}:null;
+},{passive:true});
+zoomBar.addEventListener('touchcancel',()=>{zoomBarTap=null;});
+zoomBar.addEventListener('touchend',e=>{
+  const tap=zoomBarTap;zoomBarTap=null;
+  if(!tap||e.touches.length)return;
+  const t=[...e.changedTouches].find(t=>t.identifier===tap.id);
+  if(!t||Math.hypot(t.clientX-tap.x,t.clientY-tap.y)>8||document.elementFromPoint(t.clientX,t.clientY)?.closest('button')!==tap.button)return;
+  e.preventDefault();tap.button.click();
+},{passive:false});
 zoom.addEventListener('cancel',e=>{e.preventDefault();closeZoom(false)});
 addEventListener('popstate',()=>{if(zoom.open)closeZoom(true)});
 addEventListener('resize',()=>{if(zoom.open)zFit()});
