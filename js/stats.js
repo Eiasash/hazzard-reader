@@ -93,15 +93,17 @@ window.HazzardStats=(()=>{
     const percent=Math.round(100*r.clean/answered);
     return {enough:true,percent,label:percent+'% right first time'};
   }
-  const count=(r,total=r.total)=>{const f=firstTry(r);return 'answered '+r.answered+' of '+total+(f.enough?', first-try accuracy '+f.percent+'%':r.answered?', too few answers':'');};
+  const number=value=>value.toLocaleString('en-GB');
+  const ratio=(value,total)=>number(value)+' / '+number(total);
+  const count=(r,total=r.total)=>{const f=firstTry(r);return 'answered '+ratio(r.answered,total)+(f.enough?', first-try accuracy '+f.percent+'%':r.answered?', too few answers':'');};
   const section=(id,title,html)=>'<section class="stats-section" id="stats-'+id+'"><h2>'+title+'</h2>'+html+'</section>';
   const date=at=>new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Jerusalem',dateStyle:'short',timeStyle:'short',hour12:false}).format(at).replaceAll('/','.');
   const disclosure=(id,title,html)=>'<details class="stats-section stats-disclosure" id="stats-'+id+'"><summary>'+title+'</summary>'+html+'</details>';
   const BANDS={amber:60,green:80};
-  const pill=(r,answers=false)=>{const f=firstTry(r),n=f.percent;if(!f.enough)return '<span class="stats-pill stats-too-few">'+f.label+'</span>';return '<span class="stats-pill '+(n<BANDS.amber?'stats-red':n<BANDS.green?'stats-amber':'stats-green')+'">'+f.label+(answers?' \u00b7 '+r.answered+' answers':'')+'</span>';};
+  const pill=(r,answers=false)=>{const f=firstTry(r),n=f.percent;if(!f.enough)return '<span class="stats-pill stats-too-few">'+f.label+'</span>';return '<span class="stats-pill '+(n<BANDS.amber?'stats-red':n<BANDS.green?'stats-amber':'stats-green')+'">'+f.label+(answers?' \u00b7 '+number(r.answered)+' answers':'')+'</span>';};
   function donut(value,total,label,legend,small=false,legendHTML=null){
     const percent=total?Math.round(100*value/total):0;
-    return '<figure class="stats-donut'+(small?' stats-donut-small':'')+'"><svg viewBox="0 0 100 100" role="img" aria-label="'+esc(label+': '+value+' of '+total+'; '+(legend||(total-value)+' not yet answered'))+'"><circle class="stats-ring" cx="50" cy="50" r="40"/><circle class="stats-arc" cx="50" cy="50" r="40" pathLength="100" stroke-dasharray="'+percent+' 100" transform="rotate(-90 50 50)"/><text x="50" y="51" text-anchor="middle" dominant-baseline="middle">'+(total?(value>0&&percent===0?'&lt;1%':percent+'%'):'\u2014')+'</text></svg>'+(small?'':'<figcaption><strong>'+esc(label)+'</strong><span>'+(legendHTML||esc(legend))+'</span></figcaption>')+'</figure>';
+    return '<figure class="stats-donut'+(small?' stats-donut-small':'')+'"><svg viewBox="0 0 100 100" role="img" aria-label="'+esc(label+': '+number(value)+' of '+number(total)+'; '+(legend||number(total-value)+' not yet answered'))+'"><circle class="stats-ring" cx="50" cy="50" r="40"/><circle class="stats-arc" cx="50" cy="50" r="40" pathLength="100" stroke-dasharray="'+percent+' 100" transform="rotate(-90 50 50)"/><text x="50" y="51" text-anchor="middle" dominant-baseline="middle">'+(total?(value>0&&percent===0?'&lt;1%':percent+'%'):'\u2014')+'</text></svg>'+(small?'':'<figcaption><strong>'+esc(label)+'</strong><span>'+(legendHTML||esc(legend))+'</span></figcaption>')+'</figure>';
   }
   function officialCoverage(m){
     const official=q=>q.kind==='past'&&!M().excluded(q.id);
@@ -137,10 +139,10 @@ window.HazzardStats=(()=>{
   function overview(m){
     if(!m.ready)return '<p>Saved progress is unavailable.</p>';
     const coverage=officialCoverage(m),score=m.measure(coverage.current),rate=firstTry(score);
-    return (rate.enough?donut(score.clean,score.answered,'Right first time','First answers to past-exam questions'):'')+'<p class="exam-coverage"><strong>'+coverage.answered+' of '+coverage.total+'</strong> past-exam questions answered'+(rate.enough?' · '+rate.percent+'% right first time':'')+'</p>'+
+    return (rate.enough?donut(score.clean,score.answered,'Right first time','First answers to past-exam questions'):'')+'<p class="exam-coverage"><strong>'+ratio(coverage.answered,coverage.total)+'</strong> past-exam questions answered'+(rate.enough?' · '+rate.percent+'% right first time':'')+'</p>'+
       '<progress aria-label="Past-exam questions answered" max="'+(coverage.total||1)+'" value="'+coverage.answered+'"></progress>'+
-      '<details class="stats-more"><summary>By exam track</summary><p>Subspecialty exam · '+coverage.subspecialty.answered+' of '+coverage.subspecialty.total+
-      ' answered</p><p>Basic track exam · '+coverage.basic.answered+' of '+coverage.basic.total+' answered</p></details>';
+      '<details class="stats-more"><summary>By exam track</summary><p>Subspecialty exam · '+ratio(coverage.subspecialty.answered,coverage.subspecialty.total)+
+      ' answered</p><p>Basic track exam · '+ratio(coverage.basic.answered,coverage.basic.total)+' answered</p></details>';
   }
   // Expected exam questions lost: exam weight times the chance of missing, starting
   // from a 65% prior so untried high-yield topics rank beside missed ones.
@@ -196,7 +198,7 @@ window.HazzardStats=(()=>{
     const rows=topicRows(data,m),weak=rows.filter(r=>r.answered>=MIN_WEAK&&r.rate<.8);
     const row=r=>{
       const rate=firstTry(r);
-      return '<a class="topic-performance-row" href="?chapter=bank&amp;statsFilter='+encodeURIComponent(r.id)+'"><span dir="auto">'+esc(r.name)+'</span><small>'+r.answered+' of '+r.total+' answered'+(rate.enough?' · '+rate.label:'')+'</small>'+
+      return '<a class="topic-performance-row" href="?chapter=bank&amp;statsFilter='+encodeURIComponent(r.id)+'"><span dir="auto">'+esc(r.name)+'</span><small>'+ratio(r.answered,r.total)+' answered'+(rate.enough?' · '+rate.label:'')+'</small>'+
         (rate.enough?'<progress value="'+r.clean+'" max="'+r.answered+'" aria-label="Right first time"></progress>':'')+'</a>';
     };
     const performance=rows.sort((a,b)=>{

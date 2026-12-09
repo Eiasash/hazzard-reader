@@ -1,0 +1,203 @@
+/* Navigation shared by the app, the guide and private question packs. */
+#bottomSlot #appTabs {
+  box-sizing:border-box;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;
+  height:var(--nav-bar-height,calc(52px + env(safe-area-inset-bottom,0px)));
+  padding:1px max(4px,calc((var(--vv-width,100vw) - 760px)/2)) max(1px,env(safe-area-inset-bottom,0px));
+  background:var(--surface);border-block-start:1px solid var(--rule);
+}
+@media(min-width:900px) {
+  #bottomSlot #appTabs {padding-inline:max(12px,calc((var(--vv-width,100vw) - 960px)/2))}
+}
+body #bottomSlot #appTabs > :is(a,button) {
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+  min-inline-size:0;padding:1px 2px 2px;text-decoration:none;font:400 var(--type-small)/1.2 var(--ui);
+}
+body #bottomSlot #appTabs svg {
+  width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;
+}
+:root[data-text-size=small] body #bottomSlot #appTabs svg {width:18px;height:18px}
+body #chapterHeader {
+  --header-row:46px;--title-gutter:clamp(92px,23vw,118px);
+}
+body #chapterHeader :is(.chapter-heading,.library-header,.nav-page-title,.flash-header) {
+  position:absolute;inset:0 var(--title-gutter) auto;height:var(--header-row);
+  min-inline-size:0;max-inline-size:none;width:auto;margin:0;padding:0;
+  align-content:center;justify-content:center;text-align:center;
+}
+body #chapterHeader #headerNotebook {right:4px}
+body #chapterHeader #findToggle {right:48px}
+.reader-standalone #chapterHeader {
+  --title-gutter:46px;
+  position:sticky;top:0;z-index:2;box-sizing:border-box;min-height:var(--header-row);
+  background:var(--surface);border-block-end:1px solid var(--rule);
+}
+.reader-standalone #chapterHeader h1 {margin:0;font:600 var(--type-heading)/1.3 var(--ui)}
+.reader-standalone #navBack {
+  display:grid;place-items:center;width:44px;height:var(--header-row);color:var(--accent);text-decoration:none;
+}
+#chapterHeader #navBack svg {
+  width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;
+}
+.reader-standalone #bottomSlot {position:fixed;inset:auto 0 0;z-index:3}
+.reader-standalone #bottomSlot #appTabs > a {color:var(--muted)}
+.reader-standalone #bottomSlot #appTabs > [aria-current=page] {
+  color:var(--accent);font-weight:600;box-shadow:inset 0 3px var(--accent);
+}
+@media(max-width:899px) {
+  .reader-standalone #appTabs {--nav-bar-height:calc(48px + env(safe-area-inset-bottom,0px))}
+}
+
+/* Simple lists: a shared touch target, spacing and only one rule between adjacent rows. */
+:where(#desk,#panel,#reader,#mcqViewport,#statsViewport) {
+  --list-row-height:44px;--list-row-pad:6px;--list-row-gap:8px;
+}
+body :is(#desk #homeRecent,#mcqViewport .test-pool-list) {
+  border:0;border-radius:0;background:transparent;padding:0;
+}
+body :is(#desk #homeRecent a,#mcqViewport .test-pool-row,#mcqViewport .sim-page .sitting-row,
+  #panel .weak-card-list a,#statsViewport .weak-card-list a,#reader #drugResults summary,
+  #panel .settings-group>summary,#panel #notebookChapterList .nb-chapter-summary,.section-picker-list .reader-section-link) {
+  box-sizing:border-box;gap:var(--list-row-gap,8px);
+  min-block-size:var(--list-row-height,44px);padding-block:var(--list-row-pad,6px);
+}
+body #desk #homeRecent a {align-content:center}
+body #desk #homeRecent ul>li+li {border-block-start:1px solid var(--rule)}
+body #mcqViewport .sim-page .sitting-row {
+  border:0;border-radius:0;margin:0;padding-inline:0;background:transparent;
+}
+body #mcqViewport .sim-page .sitting-row ~ .sitting-row {border-block-start:1px solid var(--rule)}
+body #mcqViewport .sim-page .sitting-row:hover {background:var(--accent-soft)}
+body #mcqViewport .mock-builder .test-pool-row {min-height:var(--list-row-height);padding-inline:0;background:transparent}
+body #mcqViewport .mock-builder .test-pool-list {border:0;background:transparent}
+body #mcqViewport .directory-list {border:0}
+body #mcqViewport .directory-list li {border:0}
+body #mcqViewport .directory-list li+li {border-block-start:1px solid var(--rule)}
+body #mcqViewport .directory-list .directory-question[href] {
+  grid-template-columns:minmax(0,1fr) auto;gap:2px var(--list-row-gap);align-items:center;
+  min-block-size:var(--list-row-height);padding-block:var(--list-row-pad);
+}
+body #mcqViewport .directory-question::after {content:none}
+body #mcqViewport .directory-stem {
+  -webkit-line-clamp:2;unicode-bidi:isolate;overflow-wrap:anywhere;
+}
+body #mcqViewport .directory-meta {grid-column:2;grid-row:1;max-inline-size:14ch;justify-content:end;color:var(--muted)}
+body #mcqViewport .directory-source {white-space:nowrap;text-align:end}
+body #mcqViewport .directory-tools {justify-content:start;gap:8px;margin-block:4px}
+body #mcqViewport .directory-tools :is(a,button) {
+  display:inline-flex;align-items:center;min-height:44px;padding:3px 12px;border:1px solid var(--control);border-radius:6px;
+  background:var(--surface);color:var(--accent);font:600 var(--type-label)/1.25 var(--ui);
+}
+body #mcqViewport .directory-tools [aria-disabled=true] {color:var(--muted)}
+body #mcqViewport .sim-duration input[type=number] {display:inline-block;width:6ch;margin-inline-start:.4em}
+:is(#mcqViewport,#statsViewport) progress {accent-color:var(--accent)}
+#mcqViewport .question-position {flex:1;min-width:0;max-height:6px}
+#mcqViewport .question-topline:has(.question-position) {justify-content:start}
+
+/* Every disclosure has the same marker, with the closed direction set on its own summary. */
+body :is(#reader #copy,#panel,#library,#mcqViewport,#statsViewport,#flashcardView,.reader-standalone)
+  details:not(.changed-questions,.book-note-entry)>summary:not([hidden]),
+#desk details:not(.changed-questions)>summary:not([hidden]) {
+  --fold-angle:-45deg;
+  position:relative;list-style:none;padding-inline-start:max(20px,1.35em);
+  &::-webkit-details-marker {display:none}
+  &::marker {content:""}
+  &::before {
+    content:"";display:block;position:absolute;inset-inline-start:5px;top:50%;box-sizing:border-box;
+    width:7px;height:7px;margin:0;border:solid var(--accent);border-width:0 2px 2px 0;
+    transform:translateY(-50%) rotate(var(--fold-angle));pointer-events:none;
+  }
+}
+body :is(#reader #copy,#panel,#library,#mcqViewport,#statsViewport,#flashcardView,.reader-standalone)
+  details>summary:dir(rtl):not([hidden]) {--fold-angle:135deg}
+body :is(#reader #copy,#panel,#library,#mcqViewport,#statsViewport,#flashcardView,.reader-standalone)
+  details[open]>summary:not([hidden]),#desk details[open]>summary:not([hidden]) {--fold-angle:45deg}
+body #reader #copy .reading-sources>summary {display:block}
+body #reader #copy .chapter-sources>summary {padding-inline-start:20px}
+body #reader #copy details.chapter-sources>summary:not([hidden])::before {
+  position:absolute;display:block;margin:0;transform:translateY(-50%) rotate(var(--fold-angle));
+}
+body #reader #copy details.memory-hook>summary:not([hidden])::before {
+  display:inline-block;position:static;margin-inline-end:7px;vertical-align:2px;transform:rotate(var(--fold-angle));
+}
+html body #reader #copy.reading-copy [class].reading-source-former:not(.reading-revealed-target),
+html body #tableViewer .reading-source-former:not(.reading-revealed-target) {display:none!important}
+body #reader #copy .reading-page-anchor::before {content:none}
+body #reader #copy .read-opening-page-label {display:none}
+.bidi-number {white-space:nowrap}
+body #reader #copy .chapter-sources[hidden],body #reader #copy details[hidden] {display:none!important}
+body #reader #copy :is(.chapter-sources,.answer-sources)>summary {min-height:var(--tap-min);align-content:center}
+body #reader #copy .chapter-sources {margin-block:.8em 0}
+body #reader #copy .chapter-sources>div {margin-block:.45em}
+body #reader #copy :is(.reading-row-year,.book-sic) {display:inline;color:var(--muted);font:400 var(--type-small)/1.4 var(--ui)}
+body #reader #copy .reading-row-year {display:block;margin-block-start:3px}
+body #reader #copy[data-chapter-id^=law] :is(h2,h3,h4),
+body #reader #copy[data-chapter-id^=law] .law-lesson>h2 {
+  font:600 var(--type-heading)/1.35 var(--ui);margin-block:.7em .3em;
+}
+body #reader #copy[data-chapter-id^=law] blockquote {
+  margin:.6em 0;padding:.5em .7em;border:0;border-radius:6px;
+  background:var(--soft);font-size:var(--type-control);
+}
+body #reader #copy[data-chapter-id^=law] blockquote>p {font:inherit;margin:0}
+body #reader #copy[data-chapter-id^=law] blockquote>p+p {margin-block-start:.5em}
+body #reader #copy[data-chapter-id^=law] :is(ul,ol) {padding-inline-start:1.4em}
+body #reader #copy[data-chapter-id^=law] li {margin-block:.25em;text-align:start}
+body #reader #copy[data-chapter-id^=law] .law-source-directory li {margin:0;padding-block:3px}
+body #reader #copy #study-key-numbers>summary {margin:0}
+body #reader #copy #study-key-numbers>summary h2 {margin:0}
+body #reader #copy #study-key-numbers>div:first-of-type {margin-block:0;padding-block:0}
+body #reader #copy #study-key-numbers .reading-past-list {display:none!important}
+
+body #reader .chapter-nav.reading-finished {
+  display:flex;align-items:center;flex-wrap:nowrap;gap:5px;
+  margin-block:14px 8px;padding-block:8px 2px;
+}
+body #reader .chapter-nav.reading-finished > :is(.reading-test-action,.reading-end-link,.reading-toggle) {
+  display:inline-flex;align-items:center;justify-content:center;gap:5px;width:auto;min-height:44px;
+  min-width:0;flex:0 1 auto;margin:0;padding:4px 6px;border-radius:6px;font:600 var(--type-small)/1.25 var(--ui);white-space:nowrap;
+}
+@media(max-width:380px) {
+  body #reader .chapter-nav.reading-finished > :is(.reading-test-action,.reading-end-link,.reading-toggle) {
+    font-size:13px;padding-inline:5px;
+  }
+}
+body #reader .chapter-nav.reading-finished .reading-end-link {border:1px solid var(--control)}
+body #reader .chapter-nav.reading-finished .reading-toggle {color:var(--muted);cursor:pointer;padding-inline:2px}
+body #reader .reading-finished .reading-toggle input {flex:none;margin:0;width:16px;height:16px;accent-color:var(--accent)}
+body #flashcardView [data-flash-grade] {white-space:nowrap;font-size:var(--type-label)}
+
+body #panel :is(#notebookChapterList,#notebookSearchResults) :is(.nb-highlight,.nb-place-row) {
+  display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:4px;
+  padding-block:var(--list-row-pad);border-block-start:0;
+}
+body #panel [data-pane=notebook] :is(.nb-highlight,.nb-place-row) > .nb-quote {
+  grid-column:1;min-height:32px;padding-block:0;
+}
+body #panel [data-pane=notebook] :is(.nb-highlight,.nb-place-row) > .nb-quote::before {
+  inset-block-start:.45em;width:9px;height:9px;
+}
+body #panel [data-pane=notebook] .nb-quote[aria-expanded=true] .nb-quote-text {
+  display:block;overflow:visible;overflow-wrap:anywhere;
+}
+@media(max-width:380px) {
+  body #panel [data-pane=notebook] .nb-place-row .nb-quote[aria-expanded=false] .nb-quote-text {
+    font-size:var(--type-label);
+  }
+}
+body #panel [data-pane=notebook] .nb-open {
+  grid-column:2;display:inline-flex;align-items:center;min-height:36px;
+  color:var(--accent);font:600 var(--type-small)/1.25 var(--ui);padding-inline:4px;
+}
+body #panel [data-pane=notebook] .nb-removed .nb-open {display:none}
+body #panel [data-pane=notebook] :is(.nb-highlight,.nb-place-row) > :is(.nb-highlight-remove,.nb-remove) {
+  grid-column:3;grid-row:1;align-self:center;margin:0;
+}
+body #panel #notebookChapterList :is(.nb-group,.nb-item,.nb-section) {border-block-end:0}
+body #panel #notebookChapterList :is(.nb-group+.nb-group,.nb-item+.nb-item) {border-block-start:1px solid var(--rule)}
+body #reader #copy #drugResults .drug-entry {border-block-end:0}
+body #reader #copy #drugResults .drug-entry:first-of-type>summary {border-block-start:0}
+body #reader #copy #drugResults .drug-entry>summary {
+  padding-inline-start:20px;
+  justify-content:space-between;
+}
+body #reader #copy #drugResults .drug-row-caption {justify-content:end;text-align:end}
