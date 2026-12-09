@@ -139,7 +139,7 @@ window.HazzardStats=(()=>{
   function overview(m){
     if(!m.ready)return '<p>Saved progress is unavailable.</p>';
     const coverage=officialCoverage(m),score=m.measure(coverage.current),rate=firstTry(score);
-    return (rate.enough?donut(score.clean,score.answered,'Right first time','First answers to past-exam questions'):'')+'<p class="exam-coverage"><strong>'+ratio(coverage.answered,coverage.total)+'</strong> past-exam questions answered'+(rate.enough?' · '+rate.percent+'% right first time':'')+'</p>'+
+    return (rate.enough?donut(score.clean,score.answered,'Right first time','Past-exam questions'):'')+'<p class="exam-coverage"><strong>'+ratio(coverage.answered,coverage.total)+'</strong> past-exam questions answered</p>'+
       '<progress aria-label="Past-exam questions answered" max="'+(coverage.total||1)+'" value="'+coverage.answered+'"></progress>'+
       '<details class="stats-more"><summary>By exam track</summary><p>Subspecialty exam · '+ratio(coverage.subspecialty.answered,coverage.subspecialty.total)+
       ' answered</p><p>Basic track exam · '+ratio(coverage.basic.answered,coverage.basic.total)+' answered</p></details>';
@@ -195,7 +195,7 @@ window.HazzardStats=(()=>{
   }
   function weakTopics(data,m){
     if(!m.ready)return '<p>Topic results unavailable.</p>';
-    const rows=topicRows(data,m),weak=rows.filter(r=>r.answered>=MIN_WEAK&&r.rate<.8);
+    const rows=topicRows(data,m);
     const row=r=>{
       const rate=firstTry(r);
       return '<a class="topic-performance-row" href="?chapter=bank&amp;statsFilter='+encodeURIComponent(r.id)+'"><span dir="auto">'+esc(r.name)+'</span><small>'+ratio(r.answered,r.total)+' answered'+(rate.enough?' · '+rate.label:'')+'</small>'+
@@ -205,8 +205,9 @@ window.HazzardStats=(()=>{
       const qualifiesA=a.answered>=MIN_WEAK,qualifiesB=b.answered>=MIN_WEAK;
       return Number(qualifiesB)-Number(qualifiesA)||(qualifiesA&&qualifiesB?a.rate-b.rate:0)||a.name.localeCompare(b.name);
     });
-    return (weak.length?'<a class="quiet" href="#" data-weak-drill>Practise weakest topics</a>':'<p class="meta">A topic is ranked after 20 answers.</p>')+
-      '<details class="stats-more"><summary>Performance by topic</summary>'+performance.map(row).join('')+'</details>';
+    const hasWeakTopics=performance.some(r=>r.answered>=MIN_WEAK&&r.rate<.8);
+    return '<details class="stats-more" id="stats-weak"><summary>By topic</summary>'+
+      (hasWeakTopics?'<a class="quiet" href="#" data-weak-drill>Practise a mix of weak topics</a>':'')+performance.map(row).join('')+'</details>';
   }
   // Home and Progress use the same past-exam pool.
   async function headline(){
@@ -273,9 +274,11 @@ window.HazzardStats=(()=>{
   }
   async function open(viewport,snap=null){const ticket=++openTicket;active=true;let host=document.getElementById('statsViewport');if(!host){host=document.createElement('section');host.id='statsViewport';host.setAttribute('aria-label','Progress');viewport.append(host);}host.hidden=false;const recovery=()=>window.HazzardStorage?HazzardStorage.recoveryHTML(null):'';host.innerHTML='<div class="mcq-page"><h1 class="stats-screen-title">Progress</h1>'+recovery()+'<p>Loading\u2026</p></div>';
     try{const data=await files();if(ticket!==openTicket||!host.isConnected)return;const m=model(data),weak=weakTopics(data,m);
-      host.innerHTML='<div class="mcq-page stats-page"><h1 class="stats-screen-title">Progress</h1>'+recovery()+section('overview','Progress'+HazzardTip('tipStatsCount','About these counts','Chapters count once marked read. Changed questions count again after you redo them.'),overview(m))+(weak?section('weak','Weakest topics'+HazzardTip('tipStatsWeak','About weakest topics','Ranked by exam frequency and how often you miss it. A topic is ranked once it has 20 answers.'),weak):'')+'<section class="stats-weak-spots"></section><a href="?chapter=mock&amp;simulation=1">Past exams and scores</a>'+'</div>';
+       host.innerHTML='<div class="mcq-page stats-page"><h1 class="stats-screen-title">Progress</h1>'+recovery()+section('overview','Exam progress'+HazzardTip('tipStatsCount','About these counts','Chapters count once marked read. Changed questions count again after you redo them.'),overview(m))+weak+'<section class="stats-weak-spots" id="weak-spots" tabindex="-1"></section></div>';
       const spots=host.querySelector('.stats-weak-spots');
-      HazzardLoadScript('js/mistake-cards.js').then(()=>HazzardMistakeCards.renderList(spots)).catch(()=>{spots.hidden=true;});
+       HazzardLoadScript('js/mistake-cards.js').then(()=>HazzardMistakeCards.renderList(spots)).then(()=>{
+         if(location.hash==='#weak-spots'&&spots.isConnected&&!snap){spots.focus({preventScroll:true});spots.scrollIntoView({block:'start'});}
+       }).catch(()=>{spots.hidden=true;});
       groupFigures(host);host.onclick=null;if(snap)restoreState(snap);dispatchEvent(new Event('hazzard-saved-change'));}catch{if(ticket===openTicket&&host.isConnected)host.innerHTML='<div class="mcq-page"><h1 class="stats-screen-title">Progress</h1>'+recovery()+'<p>Progress could not be loaded.</p></div>';}
   }
   async function chapter(chapter,evidence){try{const lib=window.HazzardHomeSummary?await HazzardStudyHome.libraryStats():await files().then(stats=>({stats,law:stats.collections?.israeliLawEthics?.ids||null,articles:stats.collections?.suppliedArticles?.ids||null})),m=model(lib.stats);if(!m.ready)return 'record unavailable';const r=chapterMeasure(chapter,evidence,m,lib.law,lib.articles);return count(r,r.total);}catch{return 'record unavailable';}}

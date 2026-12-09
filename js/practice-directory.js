@@ -1,6 +1,6 @@
 /* Bank and chapter browsing share the canonical question directory. */
 window.HazzardPracticeDirectory = (() => {
-  const PAGE = 16;
+  const PAGE = 20;
   const kinds = [['past','Past exams'],['practice','Book questions'],['all','All']];
   const clean = value => String((window.HazzardPrivateBank ? HazzardPrivateBank.plain(value) : value) || '').replace(/<[^>]*>/g, ' ').replace(/\(\.([א-ת])/gu, '($1').replace(/(^|[^א-ת])([בהוכלמש]{1,2})(\d+%|[A-Za-z]{3,})/gu, '$1$2 $3').replace(/\s+/g, ' ').trim();
   const yieldSlice = () => new Promise(resolve => setTimeout(resolve, 0));
@@ -81,7 +81,78 @@ window.HazzardPracticeDirectory = (() => {
     if(text)node.textContent=text;
     return node;
   }
-  function mount(host, rows, {chapter, chapterTitle, answers, saved, signal, resumeId}) {
+  function row(q,{href,open,answer,saved,changed,note,remove}={}){
+    const li=element('li','question-list-entry'),control=element(href?'a':'button','directory-question');
+    const stem=clean(q.q),script=HazzardMCQ.questionScript({q:stem});
+    control.dir=script.dir;control.lang=script.lang;control.dataset.questionId=q.id;
+    if(href)control.href=href;else control.type='button';
+    if(open)control.onclick=open;
+    const text=element('strong','directory-stem',stem||'Open question');
+    text.dir=script.dir;text.lang=script.lang;
+    HazzardChapterContent.isolateMixedText(text);
+    const meta=element('span','directory-meta');
+    meta.dir='ltr';meta.lang='en';
+    const label=q.kind==='past'?HazzardEvidence.sittingLabel(q.t)+(q.examNumber?' · Q'+q.examNumber:''):HazzardMCQ.sourceLabel(q);
+    const source=element('span','directory-source',label);source.title=label;meta.append(source);
+    const status=changed?['page','Changed']:answer?.checked?q.accepted.includes(answer.selected)?['done','Answered']:['missed','Missed']:saved?['bookmark','Saved']:['question','Unanswered'];
+    const mark=element('span','directory-mark directory-'+(status[0]==='question'?'unanswered':status[0]));
+    mark.title=status[1];mark.innerHTML=HazzardIcon(status[0]);
+    mark.append(element('span','sr-only',status[1]));meta.append(mark);
+    if(note)meta.append(element('span','directory-source',note));
+    control.append(text,meta);
+    li.append(control);if(remove)li.append(remove);
+    return li;
+  }
+  function renderGroups(host,questions,{renderRow,prepare,state={},remember=()=>{}}){
+    const map=new Map();
+    for(const q of questions){
+      const key=q.kind==='past'?q.t:'practice';
+      if(!map.has(key))map.set(key,[]);
+      map.get(key).push(q);
+    }
+    const date=key=>key==='practice'?0:HazzardEvidence.sittingDate(key);
+    const groups=[...map].sort(([a],[b])=>date(b)-date(a)||b.localeCompare(a));
+    host.classList.add('question-sittings');
+    host.replaceChildren(...groups.map(([key,items],index)=>{
+      const details=element('details','question-sitting'),label=key==='practice'?'Practice':HazzardEvidence.sittingLabel(key);
+      const count=items.length+' '+(items.length===1?'question':'questions');
+      const list=element('ul','directory-list'),more=element('button','directory-more');
+      more.type='button';more.hidden=true;
+      const saved=state[key]||{open:index===0,limit:PAGE};
+      let rendered=0,busy=false;
+      details.open=saved.open;
+      details.append(element('summary','',label+' · '+count),list,more);
+      async function show(limit){
+        if(busy||rendered>=Math.min(limit,items.length))return;
+        busy=true;more.disabled=true;
+        try{
+          const batch=items.slice(rendered,limit);
+          if(prepare)await prepare(batch);
+          if(!details.isConnected)return;
+          const rows=batch.map(renderRow);
+          list.append(...rows);rendered+=rows.length;
+          more.hidden=rendered>=items.length;
+          more.textContent='Show 20 more';
+          return rows[0];
+        }catch{
+          more.hidden=false;more.textContent='Try again';
+        }finally{busy=false;more.disabled=false;}
+      }
+      details.addEventListener('toggle',()=>{
+        if(!details.isConnected)return;
+        saved.open=details.open;state[key]=saved;remember();
+        if(details.open)show(saved.limit);
+      });
+      more.onclick=async()=>{
+        const first=await show(rendered+PAGE);
+        if(!first)return;
+        saved.limit=rendered;state[key]=saved;remember();
+        first.querySelector('.directory-question')?.focus({preventScroll:true});
+      };
+      return details;
+    }));
+  }
+  function mount(host, rows, {chapter, answers, saved, signal, resumeId}) {
     const prior=history.state?.hazzardDirectory || history.state?.hazzardSnapshot?.mcq?.directory || {};
     const params=new URL(location.href).searchParams;
     const chosen=prior.kind || params.get('kind') || (params.get('source')==='practice'?'practice':'');
@@ -89,12 +160,11 @@ window.HazzardPracticeDirectory = (() => {
     if(!kinds.some(([key])=>key===kind))kind='past';
     // A chapter with no official questions opens on the questions it does have.
     if(!chosen&&chapter!=='bank'&&rows.length&&!rows.some(q=>q.kind==='past'))kind='all';
-    let term=prior.term??params.get('term')??'',limit=Number(prior.limit)||PAGE;
-    const page=element('div','mcq-page practice-directory'),list=element('ol','directory-list');
+    let term=prior.term??params.get('term')??'',groups=structuredClone(prior.groups||{});
+    const page=element('div','mcq-page practice-directory'),list=element('div');
     const title=element('h1','practice-sr-title',chapter==='bank'?'Browse questions':'Chapter questions');
     const search=element('input','directory-search');search.type='search';search.autocomplete='off';search.placeholder='Search questions';search.setAttribute('aria-label','Search questions, drugs or chapters');search.value=term;
-    const types=element('div','directory-types'),count=element('p','directory-count'),more=element('button','directory-more','Show more questions');
-    more.hidden=true;
+    const types=element('div','directory-types'),count=element('p','directory-count');
     types.setAttribute('role','group');types.setAttribute('aria-label','Question source');count.setAttribute('role','status');
     const controls=element('div','directory-controls');controls.id='directory-filters';controls.append(search,types);
     const links=element('div','directory-tools');
@@ -114,6 +184,7 @@ window.HazzardPracticeDirectory = (() => {
     if(chapter==='bank'){
       if(resumeId)startLink.textContent='Resume';
       filtersLink=element('a','','Filters');links.append(filtersLink);
+      const myLists=element('a','','My question lists');myLists.href='?chapter=bank&lists=1#saved';links.append(myLists);
       syncLinks();
     }else{
       const filters=element('button','','Filters');filters.type='button';
@@ -121,29 +192,23 @@ window.HazzardPracticeDirectory = (() => {
       filters.onclick=()=>{controls.hidden=!controls.hidden;filters.setAttribute('aria-expanded',String(!controls.hidden));};
       links.append(filters);
     }
-    page.append(title,links,controls,count,list,more);host.replaceChildren(page);
+    page.append(title,links,controls,count,list);host.replaceChildren(page);
     const remember=()=>{
       if(signal.aborted)return;
-      const previous=history.state?.hazzardDirectory,scroll=host.scrollTop;
-      if(previous?.kind===kind&&previous.term===term&&previous.limit===limit&&previous.scroll===scroll)return;
-      history.replaceState({...history.state,hazzardDirectory:{kind,term,limit,scroll}},'');
+      const scroll=host.scrollTop;
+      history.replaceState({...history.state,hazzardDirectory:{kind,term,groups,scroll}},'');
     };
     let drawTurn=0;
     const draw=async()=>{
       const ticket=++drawTurn;
+      list.replaceChildren();
       for(const b of types.children)b.setAttribute('aria-pressed',String(b.dataset.kind===kind));
       syncLinks();
       try{
         if(term.trim()){count.textContent='Searching…';await prepareSearch(rows,term);}
         if(ticket!==drawTurn||signal.aborted)return;
-        const showing=matches(rows,kind,term).slice(0,limit);
-        if(showing.some(q=>q.q==null)){
-          count.textContent='Loading questions…';addStems(rows,await startStems());
-          if(showing.some(q=>q.q==null))await fullStems(rows);
-        }
-      }catch{if(ticket===drawTurn&&!signal.aborted){count.textContent='Question text could not load.';more.hidden=false;more.textContent='Try again';}return;}
+       }catch{if(ticket===drawTurn&&!signal.aborted)count.textContent='Question text could not load. Try your search again.';return;}
       if(ticket!==drawTurn||signal.aborted)return;
-      more.textContent='Show more questions';
       const filtered=matches(rows,kind,term);
       if(chapter!=='bank'){
         const previous=filtered.find(q=>q.id===resumeId),start=previous||filtered[0];
@@ -153,36 +218,23 @@ window.HazzardPracticeDirectory = (() => {
       }
       for(const b of types.children)b.setAttribute('aria-pressed',String(b.dataset.kind===kind));
       count.textContent=filtered.length.toLocaleString('en-GB')+' '+(filtered.length===1?'question':'questions');
-      const frag=document.createDocumentFragment();
-      for(const q of filtered.slice(0,limit)){
-        const li=element('li'),a=element('a','directory-question'),text=element('strong','directory-stem',clean(q.q)),meta=element('span','directory-meta');
-        const script=HazzardMCQ.questionScript(q);text.dir=script.dir;text.lang=script.lang;
-        HazzardChapterContent.isolateMixedText(text);
-        a.href=questionURL(q);a.dataset.questionId=q.id;
-        const labels=q.kind==='past'?[heading(q)]:[];if(chapter==='bank'&&chapterTitle(q))labels.push(chapterTitle(q));
-        // Saved, answered and missed show as icons after the sitting and chapter; their words stay for screen readers.
-        const marks=[];if(saved.questions[q.id]?.saved)marks.push(['bookmark','Saved']);
-        const answer=HazzardChanged.priorAnswer(q,answers.get(q.id));if(answer?.checked)marks.push(q.accepted.includes(answer.selected)?['done','Answered']:['missed','Missed']);
-        const label=element('span','directory-source',labels.join(' · '));label.title=label.textContent;meta.append(label);
-        for(const [icon,word] of marks)meta.insertAdjacentHTML('beforeend','<span class="directory-mark directory-'+icon+'" title="'+word+'">'+HazzardIcon(icon)+'<span class="sr-only"> '+word+'</span></span>');
-        a.append(text);if(labels.length||marks.length)a.append(meta);li.append(a);frag.append(li);
-      }
-      list.replaceChildren(frag);more.hidden=filtered.length<=limit;
+      renderGroups(list,filtered,{state:groups,remember,prepare:async batch=>{
+        if(batch.some(q=>q.q==null)){addStems(rows,await startStems());await fullStems(batch);}
+      },renderRow:q=>row(q,{href:questionURL(q),answer:HazzardChanged.priorAnswer(q,answers.get(q.id)),saved:saved.questions[q.id]?.saved})});
       if(!filtered.length)count.textContent=term?'No questions match this search.':chapter!=='bank'&&!rows.length?'No questions for this chapter yet.':'No questions in this source.';
     };
     let searchTimer=null;
     signal.addEventListener('abort',()=>clearTimeout(searchTimer));
-    for(const [key,label] of kinds){const b=element('button','',label);b.type='button';b.dataset.kind=key;b.onclick=()=>{clearTimeout(searchTimer);kind=key;limit=PAGE;draw();remember();};types.append(b);}
+    for(const [key,label] of kinds){const b=element('button','',label);b.type='button';b.dataset.kind=key;b.onclick=()=>{clearTimeout(searchTimer);kind=key;groups={};draw();remember();};types.append(b);}
     search.oninput=()=>{
-      term=search.value;limit=PAGE;clearTimeout(searchTimer);
+      term=search.value;groups={};clearTimeout(searchTimer);
       if(!term.trim()){draw();remember();return;}
       count.textContent='Searching…';
       searchTimer=setTimeout(()=>{draw();remember();},120);
     };
-    more.type='button';more.onclick=()=>{limit+=PAGE;draw();remember();};
     list.onclick=event=>{const a=event.target.closest('a');if(!a||event.defaultPrevented||event.button!==0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;event.preventDefault();remember();HazzardRouter.go(a.href,{state:{hazzardDirectoryBack:true}});};
     draw().then(()=>{if(Number.isFinite(prior.scroll))requestAnimationFrame(()=>{if(!signal.aborted)host.scrollTop=prior.scroll;});});
     return remember;
   }
-  return {ordered,matches,mount,addStems,fullStems,prepareSearch,chapterIds};
+  return {ordered,matches,mount,row,renderGroups,addStems,fullStems,prepareSearch,chapterIds};
 })();

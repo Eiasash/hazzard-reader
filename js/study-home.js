@@ -97,7 +97,6 @@ window.HazzardStudyHome = (() => {
     const ticket = ++generation;
     const reading = readingCounts();
 
-    HazzardFlashcards.refreshDue();
     const [catalog, changes, aliases] = await Promise.allSettled([
       window.HazzardStudyHome.catalog(), window.HazzardHomeSummary?summary().then(x=>x.changes):HazzardChanged.load(),
       HazzardMCQ.loadAliases()
