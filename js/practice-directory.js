@@ -114,7 +114,7 @@ window.HazzardPracticeDirectory = (() => {
     li.append(control);if(remove)li.append(remove);
     return li;
   }
-  function renderGroups(host,questions,{renderRow,prepare,state={},remember=()=>{}}){
+  function renderGroups(host,questions,{renderRow,prepare,state={},remember=()=>{},practiceCount=true}){
     const map=new Map();
     for(const q of questions){
       const key=q.kind==='past'?q.t:'practice';
@@ -132,7 +132,7 @@ window.HazzardPracticeDirectory = (() => {
       const saved=state[key]||{open:index===0,limit:PAGE};
       let rendered=0,busy=false;
       details.open=saved.open;
-      details.append(element('summary','',label+' · '+count),list,more);
+       details.append(element('summary','',key==='practice'&&!practiceCount?label:label+' · '+count),list,more);
       async function show(limit){
         if(busy||rendered>=Math.min(limit,items.length))return;
         busy=true;more.disabled=true;
@@ -163,7 +163,19 @@ window.HazzardPracticeDirectory = (() => {
       return details;
     }));
   }
-  function mount(host, rows, {chapter, answers, saved, topics, signal, resumeId}) {
+  function selected(rows,{kind,term,track,year,topic,status},answers,saved,review){
+    return matches(rows,kind,term).filter(q=>{
+      if(kind!=='practice'&&(track&&!q.t.endsWith('-'+track)||year&&!q.t.startsWith(year+'-')))return false;
+      if(topic&&!HazzardMCQ.membership(q).map(String).includes(topic))return false;
+      const answer=HazzardChanged.priorAnswer(q,answers.get(q.id));
+      if(status==='unanswered')return !answer?.checked;
+      if(status==='missed')return answer?.checked&&!q.accepted.includes(answer.selected);
+      if(status==='unsure')return review[q.id]?.unsure;
+      if(status==='saved')return saved.questions[q.id]?.saved;
+      return true;
+    });
+  }
+  function mount(host, rows, {chapter, answers, saved, topics, signal, resumeId, resumeTest}) {
     const prior=history.state?.hazzardDirectory || history.state?.hazzardSnapshot?.mcq?.directory || {};
     const params=new URL(location.href).searchParams;
     const chosen=prior.kind || params.get('kind') || (params.get('source')==='practice'?'practice':'');
@@ -182,7 +194,7 @@ window.HazzardPracticeDirectory = (() => {
     types.setAttribute('role','group');types.setAttribute('aria-label','Question source');count.setAttribute('role','status');
     const controls=element('div','directory-controls');controls.id='directory-filters';controls.append(types);
     const links=element('div','directory-tools');
-    const startLink=element('a','','Start');links.append(startLink);
+    const startLink=element('a','primary directory-start','Start');links.append(startLink);
     function questionURL(q){
       const url=new URL(location.href);
       url.searchParams.delete('browse');url.searchParams.set('q',q.id);url.searchParams.set('from','questions');url.searchParams.set('kind',kind);
@@ -196,19 +208,23 @@ window.HazzardPracticeDirectory = (() => {
     filters.onclick=()=>{controls.hidden=!controls.hidden;filters.setAttribute('aria-expanded',String(!controls.hidden));remember();};
     links.append(filters);
     if(chapter==='bank'){
-      if(resumeId){const resume=element('a','','Resume');resume.href=HazzardMCQ.practiceURL();links.append(resume);}
       const myLists=element('a','','My lists');myLists.href='?chapter=bank&lists=1#saved';links.append(myLists);
+      if(resumeTest){
+        const resume=element('a','','Resume previous test');resume.href='?chapter=mock&run=1';links.append(resume);
+      }else if(resumeId){
+        const resume=element('a','','Resume question');resume.href='?chapter=bank&q='+encodeURIComponent(resumeId);links.append(resume);
+      }
       const fields=element('div','directory-filter-fields');
       function selectFilter(label,choices,value,update){
         const field=element('label','',label),select=element('select');
         for(const [key,text] of choices){const option=element('option','',text);option.value=key;select.append(option);}
         select.value=value;
         select.onchange=()=>{update(select.value);groups={};draw();remember();};
-        field.append(select);fields.append(field);
+        field.append(select);fields.append(field);return field;
       }
-      selectFilter('Exam track',[['','All tracks'],['Subspec','Subspecialty'],['Basic','Basic track']],track,value=>{track=value;});
+      selectFilter('Exam track',[['','All tracks'],['Subspec','Subspecialty'],['Basic','Basic track']],track,value=>{track=value;}).className='directory-exam-filter';
       const years=[...new Set(rows.filter(q=>q.kind==='past').map(q=>q.t.slice(0,4)))].sort().reverse();
-      selectFilter('Exam year',[['','All years'],...years.map(y=>[y,y])],year,value=>{year=value;});
+      selectFilter('Exam year',[['','All years'],...years.map(y=>[y,y])],year,value=>{year=value;}).className='directory-exam-filter';
       const available=new Set(rows.flatMap(q=>HazzardMCQ.membership(q).map(String)));
       const topicOptions=Object.entries(topics||{}).filter(([id,name])=>available.has(id)&&name)
         .map(([id,name])=>[id,HazzardMCQ.topicName(name)]).sort((a,b)=>a[1].localeCompare(b[1]));
@@ -233,22 +249,16 @@ window.HazzardPracticeDirectory = (() => {
         if(ticket!==drawTurn||signal.aborted)return;
        }catch{if(ticket===drawTurn&&!signal.aborted)count.textContent='Question text could not load. Try your search again.';return;}
       if(ticket!==drawTurn||signal.aborted)return;
-      const filtered=matches(rows,kind,term).filter(q=>{
-        if(track&&!q.t.endsWith('-'+track)||year&&!q.t.startsWith(year+'-')||topic&&!HazzardMCQ.membership(q).map(String).includes(topic))return false;
-        const answer=HazzardChanged.priorAnswer(q,answers.get(q.id));
-        if(status==='unanswered')return !answer?.checked;
-        if(status==='missed')return answer?.checked&&!q.accepted.includes(answer.selected);
-        if(status==='unsure')return review[q.id]?.unsure;
-        if(status==='saved')return saved.questions[q.id]?.saved;
-        return true;
-      });
-      sourceStatus.textContent=[kinds.find(([id])=>id===kind)?.[1],track==='Subspec'?'Subspecialty':track?'Basic track':'',year,
+      const examFilters=kind!=='practice',activeTrack=examFilters?track:'',activeYear=examFilters?year:'';
+      for(const field of controls.querySelectorAll('.directory-exam-filter'))field.hidden=!examFilters;
+      const selection={kind,term:term.trim(),track:activeTrack,year:activeYear,topic,status};
+      const filtered=selected(rows,selection,answers,saved,review);
+      sourceStatus.textContent=[kinds.find(([id])=>id===kind)?.[1],activeTrack==='Subspec'?'Subspecialty':activeTrack?'Basic track':'',activeYear,
         topic&&HazzardMCQ.topicName(topics[topic]),status==='saved'?'Saved questions':status&&status[0].toUpperCase()+status.slice(1)].filter(Boolean).join(' · ');
       if(chapter==='bank'){
         startLink.textContent='Start practice';
         if(!filtered.length)startLink.removeAttribute('href');
-        else if(track||year||topic||status||term.trim())startLink.href=HazzardMCQ.sessionURL(filtered.map(q=>q.id));
-        else startLink.href='?chapter=bank&view=questions&startPractice=1&source='+encodeURIComponent(kind);
+        else startLink.href='?'+new URLSearchParams({chapter:'bank',startPractice:'1',...selection});
         startLink.setAttribute('aria-disabled',String(!filtered.length));
       }
       if(chapter!=='bank'){
@@ -262,7 +272,7 @@ window.HazzardPracticeDirectory = (() => {
       renderGroups(list,filtered,{state:groups,remember,prepare:async batch=>{
         if(batch.some(q=>q.q==null)){addStems(rows,await startStems());await fullStems(batch);}
       },renderRow:q=>row(q,{href:questionURL(q),answer:HazzardChanged.priorAnswer(q,answers.get(q.id)),saved:saved.questions[q.id]?.saved})});
-      if(!filtered.length)count.textContent=term?'No questions match this search.':chapter!=='bank'&&!rows.length?'No questions for this chapter yet.':'No questions in this source.';
+      if(!filtered.length)count.textContent=term.trim()?'No matches. Try clearing the search or changing Filters.':chapter!=='bank'&&!rows.length?'No questions for this chapter yet.':activeTrack||activeYear||topic||status?'No matches. Clear a filter or change the source.':'No questions in this source. Choose another source.';
     };
     let searchTimer=null;
     signal.addEventListener('abort',()=>clearTimeout(searchTimer));
@@ -277,5 +287,5 @@ window.HazzardPracticeDirectory = (() => {
     draw().then(()=>{if(Number.isFinite(prior.scroll))requestAnimationFrame(()=>{if(!signal.aborted)host.scrollTop=prior.scroll;});});
     return remember;
   }
-  return {ordered,matches,mount,row,renderGroups,addStems,fullStems,prepareSearch,chapterIds};
+  return {ordered,matches,selected,mount,row,renderGroups,addStems,fullStems,prepareSearch,chapterIds};
 })();
