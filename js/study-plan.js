@@ -96,6 +96,15 @@ window.HazzardPlan = (() => {
     v.timer = clear ? null : {...v.timer, done: true, at: Math.max(Date.now(), v.timer.at + 1)};
     return write(v);
   }
+  const displayDate=iso=>iso?iso.split('-').reverse().join('/'):'';
+  function inputDate(text){
+    const value=text.trim();
+    if(!value)return null;
+    const m=value.match(/^(\d{2})(\d{2})(\d{4})$/)||value.match(/^(\d{1,2})[./-](\d{1,2})[./-](\d{4})$/);
+    if(!m)return undefined;
+    const iso=m[3]+'-'+m[2].padStart(2,'0')+'-'+m[1].padStart(2,'0');
+    return dateOK(iso)?iso:undefined;
+  }
   function syncSettings() {
     const input = document.getElementById('examDateInput'), clear = document.getElementById('examDateClear'), note = document.getElementById('examDateNote');
     if (!input) return;
@@ -108,18 +117,25 @@ window.HazzardPlan = (() => {
     }
     note.removeAttribute('role');
     const value = examDate() || '', left = daysLeft();
-    if (document.activeElement !== input) input.value = value;
+    if (document.activeElement !== input) input.value = displayDate(value);
     clear.hidden = !value;
     // The explanation of what the date does is behind the (i) beside the field.
     note.textContent = value ? left === null ? 'Exam date has passed' : left === 0 ? 'Exam is today' : left + (left === 1 ? ' day left' : ' days left') : '';
   }
   addEventListener('DOMContentLoaded', () => {
     const input = document.getElementById('examDateInput'); if (!input) return;
-    input.min = HazzardReview.day();
+    input.dir='ltr';
     input.addEventListener('change', () => {
-      try { setExamDate(input.value || null); } catch (err) {
+      const value=inputDate(input.value);
+      if(value===undefined){
+        input.setAttribute('aria-invalid','true');
+        const note=document.getElementById('examDateNote');note.setAttribute('role','alert');note.textContent='Enter a valid date as DD/MM/YYYY.';
+        return;
+      }
+      input.removeAttribute('aria-invalid');
+      try { setExamDate(value); input.value=displayDate(value); } catch (err) {
         const note = document.getElementById('examDateNote');
-        input.value = examDate() || '';
+        input.value = displayDate(examDate());
         if (!HazzardHealth.isQuota(err)) HazzardHealth.error('exam date save', err);
         note.textContent = HazzardHealth.isQuota(err) ? 'Not saved — storage full.' : 'Not saved — ' + HazzardHealth.plain(err, 'something went wrong while saving.');
         note.setAttribute('role', 'alert');
@@ -135,7 +151,7 @@ window.HazzardPlan = (() => {
         note.setAttribute('role', 'alert');
         return;
       }
-      input.value = ''; syncSettings();
+      input.value = '';input.removeAttribute('aria-invalid');syncSettings();
     });
     syncSettings();
   });

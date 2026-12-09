@@ -82,7 +82,7 @@
   min-block-size: 44px;
   min-inline-size: 44px;
   padding: .3em .85em;
-  font: 650 var(--type-label)/1.2 var(--ui);
+  font: 600 var(--type-label)/1.2 var(--ui);
   color: var(--accent);
   background: var(--accent-soft);
   border: 1px solid var(--accent);

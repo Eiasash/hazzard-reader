@@ -131,11 +131,11 @@ window.HazzardChanged = (() => {
   async function load() {
     if (data) return data;
     return loading ||= Promise.all([fetch('data/redo-history.json'),fetch('data/mcq/content-changes.json')]).then(async ([response,content]) => {
-      if (!content.ok) throw Error('Updated questions unavailable');
-      if (!response.ok) throw Error('Updated questions unavailable');
+      if (!content.ok) throw Error('Changed questions unavailable');
+      if (!response.ok) throw Error('Changed questions unavailable');
       const value = await response.json();
       data = [...(await content.json()), ...value.questions, ...legacy()];
-      if (!data.length) throw Error('Updated questions unavailable');
+      if (!data.length) throw Error('Changed questions unavailable');
       return data;
     }).catch(error => { data = null; loading = null; throw error; });
   }
@@ -160,13 +160,13 @@ window.HazzardChanged = (() => {
       const counts=[];
       if(questions.length)counts.push(questions.length+' to redo');
       if(optional.length)counts.push(optional.length+' wording updates');
-      const label='Updated questions · '+(counts.join(' · ')||'None to redo');
+      const label='Changed questions · '+(counts.join(' · ')||'None to redo');
       const status=document.getElementById('changedQuestionsStatus');if(status)status.textContent=label;
       const details = document.createElement('details'), summary = document.createElement('summary');
       details.className='changed-questions';
       details.open=host.querySelector('details')?.open||false;
       const title=document.createElement('strong'),count=document.createElement('small');
-      title.innerHTML=HazzardIcon('redo')+'Updated questions';
+      title.innerHTML=HazzardIcon('redo')+'Changed questions';
       count.textContent=counts.join(' · ');
       summary.append(title,count);
       details.append(summary);
@@ -214,8 +214,8 @@ window.HazzardChanged = (() => {
         const empty=document.createElement('p');empty.className='meta';empty.textContent=label;host.replaceChildren(empty);
       }
     } catch {
-      const status=document.getElementById('changedQuestionsStatus');if(status)status.textContent='Updated questions could not be read.';
-      host.textContent = 'Updated questions could not be read. ';
+      const status=document.getElementById('changedQuestionsStatus');if(status)status.textContent='Changed questions could not be read.';
+      host.textContent = 'Changed questions could not be read. ';
       const retry = document.createElement('button'); retry.textContent = 'Try again'; retry.onclick = refresh; host.append(retry);
     }
   }

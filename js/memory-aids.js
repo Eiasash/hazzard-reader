@@ -77,6 +77,32 @@ window.HazzardMemoryAids = (() => {
       }
     }
   }
+  // The short hook is the control. Three supporting points are one tap away; longer source notes remain available.
+  function compactHook(section,chapter,aid){
+    const he=chapter==='laws'||chapter==='law',points=[...section.querySelectorAll(':scope>ul>li')];
+    const box=document.createElement('details');box.className='memory-hook';
+    const summary=document.createElement('summary'),label=document.createElement('span'),cue=document.createElement('strong');
+    label.className='memory-aid-label';label.textContent=(he?'עזר זיכרון':'Memory hook')+(aid.mnemonic?' · '+aid.title:'');
+    cue.textContent=aid.mnemonic||aid.title;cue.dir='auto';label.dir='auto';summary.dir=he?'rtl':'auto';
+    summary.append(label,cue);box.append(summary);
+    const content=document.createElement('div');content.className='memory-hook-body';content.dir=he?'rtl':'auto';
+    const first=document.createElement('ul');first.append(...points.slice(0,3));if(first.childElementCount)content.append(first);
+    const more=HazzardReading.disclosure(he?'פרטים נוספים':'More detail','memory-hook-more');
+    for(const p of section.querySelectorAll(':scope>ul,:scope>.memory-aid-group,:scope>.memory-aid-note')){
+      if(p.matches('ul')&&!p.children.length)continue;
+      if(p.matches('.memory-aid-group')&&!p.nextElementSibling?.querySelector('li'))continue;
+      more.append(p);
+    }
+    if(more.children.length>1)content.append(more);
+    const exam=new Map();
+    for(const line of section.querySelectorAll(':scope>.memory-aid-source')){
+      const qs=HazzardReading.questionIds(line);
+      if(qs.size)for(const entry of qs)exam.set(...entry);
+      else{line.classList.add('reading-sources');line.prepend(he?'מקורות: ':'Sources: ');content.append(line);}
+    }
+    if(exam.size)content.append(HazzardReading.asked(exam,he));
+    box.append(content);section.replaceChildren(box);section.dir=he?'rtl':'auto';
+  }
   // One renderer for the Study page and Last-week cram.
   function render(chapter, aids, onStudyPage) {
     const fragment = document.createDocumentFragment();
@@ -134,7 +160,11 @@ window.HazzardMemoryAids = (() => {
       } else if (aid.source) {
         section.dataset.nonHazzard = '1';
         const citation = document.createElement('p'); citation.className = 'memory-aid-source';
-        citation.textContent = aid.source;
+        const prefix=String(aid.source).match(/^not in Hazzard\s+(?:chapter|ch\.?)\s*\d+\s*:\s*/i);
+        if(prefix){
+          const scope=document.createElement('span');scope.hidden=true;scope.textContent=prefix[0];
+          citation.append(scope,String(aid.source).slice(prefix[0].length));
+        }else citation.textContent=aid.source;
         formatHebrewAidNode(citation);
         section.append(citation);
       }
@@ -170,6 +200,7 @@ window.HazzardMemoryAids = (() => {
         appendRichText(note, aid.note); formatHebrewAidNode(note); section.append(note);
       }
       window.HazzardChapterContent?.wrapInlineCitations?.(section,{studySources:true});
+      compactHook(section,chapter,aid);
       fragment.append(section);
     }
     return fragment;
@@ -202,7 +233,7 @@ window.HazzardMemoryAids = (() => {
     const panel = await HazzardCram.studyPanel(copy, chapter);
     if (!panel) return;
     const aidsBox = panel.querySelector('#memory-aids');
-    if (history.state?.hazzardAidReturn || location.hash === '#chapter-cram' || document.body.classList.contains('revision-focus')) {
+    if (history.state?.hazzardAidReturn || location.hash === '#chapter-cram') {
       panel.open = true;
       if (aidsBox) aidsBox.open = true;
     }

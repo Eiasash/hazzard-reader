@@ -24,7 +24,7 @@ def group_for(path, chapters):
         return f'chapters-{start:03d}-{start+3:03d}', chapter
     if chapter in {'law', 'articles'} or p.stem in {'law-cards', 'law-card-layout'}:
         return 'law-articles', 'law'
-    if path.startswith(('js/', 'css/', 'icons/')) or '/' not in path or p.stem in SHELL_DATA:
+    if path.startswith(('js/', 'css/', 'icons/', 'fonts/')) or '/' not in path or p.stem in SHELL_DATA:
         return 'shell', None
     if path.startswith('data/mcq/chunks/'):
         return f'questions-chunks-{int(p.stem, 16)//64}', None

@@ -133,6 +133,7 @@ window.HazzardSections = (() => {
   function jump(id) {
     const heading = targets?.get(id) || (id === 'chapter-cram' || id === 'study-key-numbers' ? document.getElementById(id) : null);
     if (!heading) return false;
+    window.HazzardStudyPage?.reveal(heading);
     if (heading.tagName === 'DETAILS') heading.open = true;
     if (heading.tagName === 'SUMMARY' && heading.parentElement?.tagName === 'DETAILS') heading.parentElement.open = true;
     const cram = heading.closest('.study-cram'); if (cram) cram.open = true;
@@ -149,7 +150,7 @@ window.HazzardSections = (() => {
   function sectionNodes(copy) {
     // Source cards and study Memory aids belong in the chapter outline.
     return [...copy.querySelectorAll(headings + ',' + cardTitles)].filter(node => {
-      if (node.closest('.sr-only,[hidden]')) return false;
+      if (node.closest('.sr-only,[hidden],.reading-past-list,.reading-end-test,.reading-section-footer')||node.matches('h1'))return false;
       if (node.matches('#chapter-cram > summary') && node.parentElement?.querySelector('#memory-aids')) return false;
       return !node.closest('[data-reader-metadata]') || node.closest('.law-cards,#memory-aids,#chapter-cram,.chapter-exam-membership[data-exam-list-standalone]');
     });
@@ -249,7 +250,8 @@ window.HazzardSections = (() => {
       item.className = row.level > 2 ? 'section-nested' : '';
       item.replaceChildren(button);
       items.push({row, item, button});
-      row.counts.push(count);
+      if(/\\(\\d+\\)|\\d+ questions?/i.test(row.title))count.remove();
+      else row.counts.push(count);
     }
     for (let i = 0; i < items.length; i++) {
       const {row, item, button} = items[i];
@@ -261,7 +263,7 @@ window.HazzardSections = (() => {
       head.className = 'section-group-head';
       toggle.type = 'button';
       toggle.className = 'section-group-toggle';
-      toggle.setAttribute('aria-label', (cram ? 'Quick revision cards' : 'Sub-sections') + ' of ' + row.title);
+      toggle.setAttribute('aria-label', (cram ? 'Memory hooks' : 'Sub-sections') + ' of ' + row.title);
       if (cram) {
         // The Cram group is one row that opens to its card titles.
         delete button.dataset.jump;
@@ -375,57 +377,6 @@ window.HazzardSections = (() => {
   }
 
   const baseId = id => id === 'laws' ? 'law' : id === 'articles' ? 'articles' : String(id || '').replace(/s$/, '');
-
-  function buildChapterBar(copy, chapter) {
-    const base = baseId(chapter);
-    const study = base === 'law' ? 'laws' : base === 'articles' ? 'articles' : base + 's';
-    const rowEl = document.querySelector('#chapterRows [data-chapter-row="' + CSS.escape(base) + '"]');
-    const hasRead = base !== 'articles' && (chapter === base || rowEl?.dataset.hasBook === 'true');
-    const hasStudy = base === 'articles' || chapter === study || rowEl?.dataset.hasSummary === 'true';
-    const hasQuestions = hasStudy;
-    const hasCram = (/^\d+$/.test(base) && hasStudy) || !!copy.querySelector('#chapter-cram,#study-key-numbers');
-
-    const bar = document.createElement('nav');
-    bar.className = 'sections-chapter-bar';
-    bar.setAttribute('aria-label', 'This chapter');
-
-    function syncActive() {
-      const params = new URLSearchParams(location.search);
-      const inQuestions = params.get('view') === 'questions';
-      const inCram = !inQuestions && chapter === study && (params.get('focus') === 'revision' || location.hash === '#chapter-cram' || location.hash === '#study-key-numbers');
-      const activeKey = inQuestions ? 'questions' : inCram ? 'cram' : (chapter === study ? 'study' : 'read');
-      for (const el of bar.children) {
-        if (el.dataset.sectionView === activeKey) el.setAttribute('aria-current', 'page');
-        else el.removeAttribute('aria-current');
-      }
-    }
-
-    function addLink(key, label, href) {
-      const link = document.createElement('a');
-      link.className = 'sections-view-pill';
-      link.dataset.sectionView = key;
-      link.href = href;
-      link.textContent = label;
-      link.addEventListener('click', event => {
-        if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-        const target = new URL(link.href, location.href);
-        const current = new URL(location.href);
-        current.searchParams.delete('panel');
-        if (target.search === current.search && target.hash === current.hash) {
-          event.preventDefault();
-          closeSheet();
-        }
-      });
-      bar.append(link);
-    }
-
-    if (hasStudy) addLink('study', 'Summary', '?chapter=' + encodeURIComponent(study));
-    if (hasRead) addLink('read', 'Book text', '?chapter=' + encodeURIComponent(base));
-    if (hasQuestions) addLink('questions', 'Questions', '?chapter=' + encodeURIComponent(study) + '&view=questions');
-    if (hasCram) addLink('cram', 'Quick revision', '?chapter=' + encodeURIComponent(study) + '&focus=revision');
-    syncActive();
-    return {bar, syncActive};
-  }
 
   const RECENT_SESSION_KEY = 'hazzard-recent-chapters-v1';
   function rememberOpenedChapter(chapter) {
@@ -547,13 +498,11 @@ window.HazzardSections = (() => {
     for (const button of list.querySelectorAll('button[data-jump]')) {
       if (targets.has(button.dataset.jump)) existing.set(button.dataset.jump, button.closest('li'));
     }
-    const {bar: chapterBar, syncActive: syncChapterBar} = buildChapterBar(copy, chapter);
     loadGroupState(chapter, title);
     const picker = document.createElement('ul');
     picker.className = 'section-picker-list';
     picker.append(makeList(rows, existing, copy.lang));
     picker.addEventListener('click', toggleGroup);
-    pane.prepend(chapterBar);
     list.before(picker);
 
     const currentBase = baseId(chapter);
@@ -665,7 +614,6 @@ window.HazzardSections = (() => {
       const syncOnSheetOpen = () => {
         const openNow = !!panelEl?.open && panelEl.dataset.currentPane === 'contents';
         if (openNow && !wasContentsOpen) {
-          syncChapterBar();
           const freshRecent = buildRecentChapters(currentBase);
           if (recentSection) {
             if (freshRecent) { recentSection.replaceWith(freshRecent); recentSection = freshRecent; }

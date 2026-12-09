@@ -365,7 +365,7 @@ function presentChapter(copy,chapter,title,options={}){
     const line=document.createElement('div'),link=document.createElement('a');
     line.className='hams-notes-link';line.dataset.readerMetadata='hams-link';
     link.href='?chapter='+chapter+'s#hams-8e';link.textContent='Ham’s 8e notes';
-    line.append(link);h1.after(line);
+    line.append(link, ' · Notes from another geriatrics textbook.');h1.after(line);
   }
   copy.dataset.chapterPresentation='true';copy.dataset.canonicalTitle=title;presentHeadingCase(copy,chapter);
   const base=/^(?:\d+|law)s$/.test(chapter)?chapter.slice(0,-1):chapter,nativeLaw=base==='law'||base==='articles';
