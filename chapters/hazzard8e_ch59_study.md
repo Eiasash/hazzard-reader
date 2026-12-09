@@ -128,7 +128,32 @@ Advanced dementia (GDS 7) brings minimal speech, inability to walk or recognize 
 | Lecanemab & familial AD | Lecanemab slowed 18-mo CDR-SB 0.45 pts (ARIA-E 12.6%, ARIA-H 17.3%); familial AD (<65 yr) 1%–5% (*PSEN1* 78%, *APP* chr 21 ~18%, *PSEN2* ~4%); >95% late-onset | [p. 897](?chapter=59#p897), [p. 898](?chapter=59#p898); Clarity AD 2023 · 2025–2022 |
 | 6-mo hospice & advanced | FAST ≥7c + ≥1 past-year event (aspiration pneumonia, pyelonephritis, sepsis, ≥2 stage 3–4 ulcers, recurrent fever, or tube-fed >10% loss / albumin <2.5 g/dL); eating problems 86%, pneumonia 41%, median survival 1.3 yr | Mitchell NEJM 2015 · 2024, 2022, 2020 |
 
-<p class="section-sources">Sources: <a href="?chapter=59#p893">Hazzard pp. 893–916</a> (<a href="?chapter=59#p895">pp. 895–898</a>, <a href="?chapter=59#p903">p. 903</a>, <a href="?chapter=59#p907">p. 907</a>, <a href="?chapter=59#p911">pp. 911–916</a>); Lancet 2020 & 2024; Lee et al. 2020; VasCog-2-WSO 2025; AA 2024 & 2025; IWG 2024; Clarity AD 2023; TRAILBLAZER-ALZ 2 2023; Mitchell NEJM 2015.</p>
+**FAST stages (Reisberg) — not in Hazzard**
+
+| Stage | Functional descriptor |
+|---|---|
+| **1** | No difficulty, either subjectively or objectively (normal adult) |
+| **2** | Subjective complaints of forgetting object locations or word-finding difficulty (normal aged adult) |
+| **3** | Decreased job functioning evident to co-workers; difficulty traveling to new locations; decreased organizational capacity (incipient AD) |
+| **4** | Decreased ability to perform complex tasks: planning dinner for guests, personal finances/paying bills, shopping (mild AD) |
+| **5** | Requires assistance choosing proper clothing for the day, season, or occasion (moderate AD) |
+| **6a** | Improperly putting on clothes without assistance or prompting (moderately severe AD) |
+| **6b** | Unable to bathe properly without assistance (e.g., adjusting bathwater temperature) |
+| **6c** | Inability to handle mechanics of toileting (forgetting to flush, improper wiping or tissue disposal) |
+| **6d** | Urinary incontinence (occasional or more frequent) |
+| **6e** | Fecal incontinence (occasional or more frequent) |
+| **7a** | Speech limited to about a half-dozen intelligible words or fewer in an average day or intensive interview (severe AD) |
+| **7b** | Speech limited to a single intelligible word in an average day or intensive interview (may repeat it) |
+| **7c** | **Hospice threshold — ambulatory ability lost** (cannot walk without personal assistance) |
+| **7d** | Ability to sit up without assistance lost (falls over without lateral chair armrests) |
+| **7e** | Loss of ability to smile |
+| **7f** | Loss of ability to hold head up independently |
+
+**Hospice 6-month prognosis (LCD L34538, *Hospice Determining Terminal Status*, 2015; rev. 2026):** FAST stage 7 with **7c** reached (all earlier 6a–7c losses present in order: unable to dress, bathe, or ambulate without assistance, intermittent or constant urinary and fecal incontinence, ≤6 intelligible words/day) **plus ≥1 complication in the past 12 months** (aspiration pneumonia, pyelonephritis/upper UTI, septicemia, multiple stage 3–4 decubitus ulcers, recurrent fever after antibiotics, or inability to maintain sufficient fluid/calorie intake with 10% weight loss over 6 months or serum albumin <2.5 g/dL).
+
+Not the book: [Reisberg 1988](https://pubmed.ncbi.nlm.nih.gov/3249767/) (*Psychopharmacol Bull*; PMID 3249767); [LCD L34538](https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=34538) (*Hospice Determining Terminal Status*, rev. 2026).
+
+<p class="section-sources">Sources: <a href="?chapter=59#p893">Hazzard pp. 893–916</a> (<a href="?chapter=59#p895">pp. 895–898</a>, <a href="?chapter=59#p903">p. 903</a>, <a href="?chapter=59#p907">p. 907</a>, <a href="?chapter=59#p911">pp. 911–916</a>); Lancet 2020 & 2024; Lee et al. 2020; VasCog-2-WSO 2025; AA 2024 & 2025; IWG 2024; Clarity AD 2023; TRAILBLAZER-ALZ 2 2023; Mitchell NEJM 2015; <a href="https://pubmed.ncbi.nlm.nih.gov/3249767/">Reisberg 1988</a>; <a href="https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=34538">LCD L34538</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-987cf6b109f3fe9f8d976b83,mcq-969d468917902ea022b54f50,mcq-a1dae018a6c6f55cc5b317e8,mcq-a27bfbe9359d6d1da40dbdc6,mcq-5df16a1d0d61c7ad67f08df6,mcq-892f3ac99385c931f627310d,mcq-6512e0a92fe1fe2be71f47ee,mcq-50913261c9d08f2875dc46ce,mcq-26ba0a6e4969ec4edfbd0987,mcq-333c6cc4d497b022ec3bf4c1,mcq-4bec111cf773419535c13cb7,mcq-be30faa89f4f223edef3ac59,mcq-f7dd1def9d494cc738077131,mcq-7f8661f001992e760b345025,mcq-e571d83442c0d0404eb7e495,mcq-68133d1fcd7810143b5b5659,mcq-dfce84d3a202c484afe8b6bc,mcq-6983d574baa602f3d7b1fc45,mcq-99b3495842400fac1e566ca7,mcq-d867a75a5001c634eaea9903,mcq-4de2f99d12c0f96618a8056a,mcq-2a6291bad9a3b4e07c81b32e,mcq-d174954cc165e4a4bf4cb9e3,mcq-432e69e7294ba1333bbb87f6,mcq-4dff765078655193f686e847,mcq-187eadc07d0f6464af5a1c18,mcq-cae00a287bb5d67f443b04bb,mcq-22ad374d60860dc3b36fced5,mcq-dcd1c4f9584716e2e478c212,mcq-910c7b9e34f0328d4580d477,mcq-f1b068fb860ad775dde65af8,mcq-08e57c41fba38974834cfcc7,mcq-1c4533a4cd0e8662d06d60b3,mcq-a68f3e9d6b27e3350372761f,mcq-141fb224311d4c71ea10eacd,mcq-afc59f4904977cff5ceae519,mcq-2ef61450ff3feeb769b59483,mcq-7c85e40d5ccc8aaa1481c211,mcq-a0fa9b557074f9332ce13a1b,mcq-b779bb4d9377055ce33a959e,mcq-98ec853f03c4ddcd93ba163a,mcq-aa26bdef996a98dd1c649114,mcq-41b2b9e9aed4c3e21ea1a031,mcq-825df84a1ac736a4d39649d1,mcq-6d95836c1f971f2123c4f768,mcq-14495b2b993ed80a455dcf47,mcq-0971fea2ad0a50b32c98cc69">Asked 47x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
