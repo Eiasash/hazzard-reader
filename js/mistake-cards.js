@@ -100,7 +100,7 @@ window.HazzardMistakeCards = (() => {
         return {card,count:questions.length,rate:tried?questions.length/tried:0};
       }).filter(row=>row.count).sort((a,b)=>b.rate-a.rate||b.count-a.count||a.card.title.localeCompare(b.card.title));
       const content=list=>list.map(({card,count})=>'<li><a class="weak-card-open" href="?chapter=bank&amp;concept='+encodeURIComponent(card.id)+'"><span dir="auto">'+escape(card.title)+'</span><small>'+count+' missed</small></a></li>').join('');
-      host.innerHTML='<div class="weak-concepts-page"><h1 class="practice-sr-title">Weak concepts</h1>'+(rows.length?'<ul class="weak-card-list">'+content(rows.slice(0,10))+'</ul>'+(rows.length>10?'<details><summary>Show all ('+rows.length+')</summary><ul class="weak-card-list">'+content(rows.slice(10))+'</ul></details>':''):'<p>No weak concepts yet: answer a few questions first.</p>')+'</div>';
+      host.innerHTML='<div class="weak-concepts-page"><h1 class="practice-sr-title">Weak concepts</h1>'+(rows.length?'<ul class="weak-card-list">'+content(rows.slice(0,10))+'</ul>'+(rows.length>10?'<details><summary>Show all ('+rows.length+')</summary><ul class="weak-card-list">'+content(rows.slice(10))+'</ul></details>':''):'<div class="practice-empty"><h2>No weak concepts yet</h2><p class="meta">Answer a few questions to see what to practise here.</p><div class="practice-result-actions"><a href="?chapter=bank&amp;review=1&amp;today=1">Start today’s questions</a></div></div>')+'</div>';
     }catch{if(host.isConnected)host.innerHTML='<p role="alert">Weak concepts unavailable.</p>';}
   }
 

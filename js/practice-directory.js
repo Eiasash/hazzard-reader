@@ -81,7 +81,7 @@ window.HazzardPracticeDirectory = (() => {
     if(text)node.textContent=text;
     return node;
   }
-  function mount(host, rows, {chapter, answers, saved, signal, resume}) {
+  function mount(host, rows, {chapter, chapterTitle, answers, saved, signal, resume}) {
     const prior=history.state?.hazzardDirectory || history.state?.hazzardSnapshot?.mcq?.directory || {};
     const params=new URL(location.href).searchParams;
     const chosen=prior.kind || params.get('kind') || (params.get('source')==='practice'?'practice':'');
@@ -142,11 +142,11 @@ window.HazzardPracticeDirectory = (() => {
         url.searchParams.delete('browse');url.searchParams.set('q',q.id);url.searchParams.set('from','questions');url.searchParams.set('kind',kind);
         if(term)url.searchParams.set('term',term);else url.searchParams.delete('term');url.hash='';
         a.href=url.href;a.dataset.questionId=q.id;
-        const labels=q.kind==='past'?[heading(q)]:[];if(chapter==='bank'&&/^\d+$/.test(q.chapter||''))labels.push('Ch '+q.chapter);
+        const labels=q.kind==='past'?[heading(q)]:[];if(chapter==='bank'&&chapterTitle(q))labels.push(chapterTitle(q));
         // Saved, answered and missed show as icons after the sitting and chapter; their words stay for screen readers.
         const marks=[];if(saved.questions[q.id]?.saved)marks.push(['bookmark','Saved']);
         const answer=HazzardChanged.priorAnswer(q,answers.get(q.id));if(answer?.checked)marks.push(q.accepted.includes(answer.selected)?['done','Answered']:['missed','Missed']);
-        meta.textContent=labels.join(' · ');
+        const label=element('span','directory-source',labels.join(' · '));label.title=label.textContent;meta.append(label);
         for(const [icon,word] of marks)meta.insertAdjacentHTML('beforeend','<span class="directory-mark directory-'+icon+'" title="'+word+'">'+HazzardIcon(icon)+'<span class="sr-only"> '+word+'</span></span>');
         a.append(text);if(labels.length||marks.length)a.append(meta);li.append(a);frag.append(li);
       }

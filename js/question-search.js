@@ -23,7 +23,7 @@ window.HazzardQuestionSearch = (() => {
       const frag=document.createDocumentFragment(),start=shown;
       for(const q of matches.slice(start,limit)){
         const button=document.createElement('button'),label=document.createElement('strong'),preview=document.createElement('span');button.type='button';
-        label.textContent=q.label;preview.textContent=formatSnippet(q.stem);preview.dir='auto';if(q.label)button.append(label);button.append(preview);if(q.note){const note=document.createElement('span');note.textContent=q.note;button.append(note);}
+        label.textContent=q.label;preview.className='question-search-stem';preview.textContent=formatSnippet(q.stem);preview.dir='auto';if(q.label)button.append(label);button.append(preview);if(q.note){const note=document.createElement('span');note.textContent=q.note;button.append(note);}
         button.onclick=()=>{remember();input.blur();openQuestion(q.id,()=>{const next={...history.state,hazzardQuestionSearch:null};if(window.HazzardRouter?.commitUI)HazzardRouter.commitUI(location.href,next,false);else history.pushState(next,'');hide();},input.value.trim());};frag.append(button);
       }
       const first=frag.firstElementChild;shown=start+frag.childElementCount;
