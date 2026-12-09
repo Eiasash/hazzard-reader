@@ -83,6 +83,8 @@ Functional limitations rise steadily as chronic conditions accumulate. Older adu
 
 Not all chronic conditions impair quality of life and disability equally. A 2014 Spanish study of adults over age 50 evaluated 10 common conditions. It used the **World Health Organization Quality of Life (WHOQoL)** and Disability Assessment Schedule (WHODAS) tools. Overlapping COPD and asthma have not been shown to worsen quality of life beyond having one.
 
+**Multimorbidity impact on quality of life and disability**
+
 | Measure in adults >50 years | Key finding |
 | --- | --- |
 | Greatest impact on quality of life and disability | Depression, anxiety, and stroke |
@@ -106,6 +108,8 @@ A landmark illustration (<a href="?chapter=41#book-table-41-1">Table 41-1</a>) a
 - Diabetes
 - Osteoarthritis
 - Osteoporosis
+
+**Example daily medication and self-care schedule in multimorbidity**
 
 | Schedule or interval | Medications | Diet, monitoring, and other tasks |
 | --- | --- | --- |
@@ -133,6 +137,8 @@ Many patients with polypharmacy take **potentially inappropriate medications (PI
 > Current practice (not the book): STOPP/START version 3 (2023) expanded to 190 criteria (133 STOPP, 57 START). Trials confirm automated alerts still require clinician judgment for individual relevance.
 
 **Deprescribing** means stopping or reducing medications. Guidance on stopping drugs lags behind starting them, yet physician recommendations make patients more open to deprescribing. First review every product actually taken, including over-the-counter items, intermittent drugs, and outside prescriptions. Then screen each medication for eight reasons to deprescribe:
+
+**Clinical reasons to consider deprescribing medications**
 
 | Reason to consider deprescribing | Clinical note |
 | --- | --- |
@@ -177,7 +183,7 @@ Follow three practical steps to partner effectively with caregivers:
 2. **Assess caregiver needs** and capacity.
 3. **Support identified needs** through health system and community referrals while safeguarding patient autonomy and privacy.
 
-<p class="section-sources">Sources: <a href="?chapter=41#p609">Hazzard p. 609–612</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/37139824/">AGS Beers Criteria, 2023</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40697073/">AGS Beers Alternatives, 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/37256475/">O'Mahony et al., 2023</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/25798731/">Scott et al., 2015</a></p>
+<p class="section-sources">Sources: <a href="?chapter=41#p609">Hazzard p. 609–612</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/37139824/">AGS Beers Criteria, 2023</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40697073/">AGS Beers Alternatives, 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/37256475/">O'Mahony et al. 2023</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/25798731/">Scott et al. 2015</a></p>
 
 ## Stepwise clinical approach to the patient
 
@@ -292,7 +298,7 @@ No past-exam questions are currently linked to this chapter.
 
 <details class="study-self-check" data-check-key="41s:5"><summary>What are time to benefit and time to harm, and how do they guide prescribing?</summary>
 
-<strong>Intervals until meaningful benefit or adverse effect appear</strong>; avoid starting treatments when time to benefit (e.g., 5 years) exceeds likely life expectancy. (p611–613)
+<strong>Intervals until meaningful benefit or adverse effect appear</strong>; avoid starting treatments when time to benefit (e.g. 5 years) exceeds likely life expectancy. (p611–613)
 
 </details>
 
@@ -322,7 +328,7 @@ No past-exam questions are currently linked to this chapter.
 
 <details class="study-self-check" data-check-key="41s:10"><summary>What should accompany eliciting a patient's health goals and priorities, and when should they be revisited?</summary>
 
-<strong>Pair priorities with feasible tasks, document and share teamwide</strong>, and revisit after major changes (e.g., functional decline) to maintain care alignment. (p612–613)
+<strong>Pair priorities with feasible tasks, document and share teamwide</strong>, and revisit after major changes (e.g. functional decline) to maintain care alignment. (p612–613)
 
 </details>
 

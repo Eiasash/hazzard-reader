@@ -45,6 +45,8 @@ Clinical presentation differs sharply by age. Younger adults typically develop a
 
 During community peaks, fever and cough raise diagnostic probability. Still, nursing-home testing remains essential because signs overlap with RSV. Confirmed outbreaks also trigger chemoprophylaxis and vaccination.
 
+**Influenza diagnostic test accuracy and clinical limitations**
+
 | Diagnostic test | Hazzard grade & accuracy | Clinical limitation |
 | :--- | :--- | :--- |
 | **Reverse transcription–polymerase chain reaction (RT-PCR)** | Optimal (`+++`); **>95%** sensitive and specific | Preferred test, though daily laboratory capacity varies |
@@ -58,6 +60,8 @@ During community peaks, fever and cough raise diagnostic probability. Still, nur
 > Current practice (not the book): Promptly give antivirals to hospitalized patients and those with severe or progressive illness regardless of duration. Treat high-risk outpatients, including adults aged 65 or older.
 
 Six antivirals are approved for influenza across three mechanisms. **Adamantanes (amantadine and rimantadine) are no longer recommended** because circulating influenza A strains are predominantly resistant. Neuraminidase inhibitors include oral oseltamivir, inhaled zanamivir, and intravenous (IV) peramivir. These agents and the polymerase acidic (PA) cap-dependent endonuclease inhibitor baloxavir marboxil act against influenza A and B.
+
+**Influenza antiviral dosing, cautions, and renal adjustments**
 
 | Agent | Treatment & prophylaxis dosing | Key cautions & renal adjustment |
 | :--- | :--- | :--- |
@@ -75,6 +79,8 @@ Influenza incubation averages **2 days**, with a range of 1 to 4 days. Infected 
 Annual vaccination is recommended from age 6 months. **Enhanced vaccines are more effective than standard-dose vaccine in seniors**, who mount weaker responses. Seasonal formulations recently reverted from quadrivalent to trivalent after the B/Yamagata lineage ceased circulating.
 
 A 2014 review of 35 studies across 15 countries quantified **vaccine effectiveness** in older adults. Protection reached 38% to 70% in matched seasons. In mismatched seasons, effectiveness fell to 15% to 59%.
+
+**Influenza vaccine formulations and evidence in older adults**
 
 | Vaccine formulation | Antigen composition | Evidence in older adults |
 | :--- | :--- | :--- |
@@ -101,7 +107,7 @@ Observational studies show school-aged children drive household and community sp
 
 Vaccinating **86%** of children in Tecumseh, a town of 7,500 residents, cut adult influenza by one-third. Japan's school program from 1962 to 1994 lowered excess mortality until rates rebounded after cessation. However, randomized trial proof that childhood vaccination prevents older-adult influenza remains limited.
 
-<p class="section-sources">Sources: <a href="?chapter=108#p1733">Hazzard 8e pp. 1733–1736</a>; <a href="?chapter=105#p1681">Ch. 105 p. 1681</a>, <a href="?chapter=105#p1683">p. 1683</a>, <a href="?chapter=105#p1689">p. 1689</a>; Harrison 22e pp. 1488, 1533, 1546–1550; Infectious Diseases Society of America (IDSA) 2019; World Health Organization (WHO) 2023; Dunkle et al., <em>N Engl J Med</em> 2017; oseltamivir and baloxavir prescribing information 2025; <a href="https://www.gov.il/BlobFolder/policy/influenza/he/files_publications_units_epidemiology_vaccine_guidelines_360_Influenza.pdf">Israel Ministry of Health influenza vaccine guidance</a>; <a href="https://www.gov.il/BlobFolder/policy/tamiflu-30102022-2/he/files_circulars_tamiflu-30102022-2.pdf#page=2">Israel Ministry of Health outbreak guidance</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=108#p1733">Hazzard 8e pp. 1733–1736</a>; <a href="?chapter=105#p1681">Ch. 105 p. 1681</a>, <a href="?chapter=105#p1683">p. 1683</a>, <a href="?chapter=105#p1689">p. 1689</a>; Harrison 22e pp. 1488, 1533, 1546–1550; Infectious Diseases Society of America (IDSA) 2019; World Health Organization (WHO) 2023; Dunkle et al. <em>N Engl J Med</em> 2017; oseltamivir and baloxavir prescribing information 2025; <a href="https://www.gov.il/BlobFolder/policy/influenza/he/files_publications_units_epidemiology_vaccine_guidelines_360_Influenza.pdf">Israel Ministry of Health influenza vaccine guidance</a>; <a href="https://www.gov.il/BlobFolder/policy/tamiflu-30102022-2/he/files_circulars_tamiflu-30102022-2.pdf#page=2">Israel Ministry of Health outbreak guidance</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-64640bac662198d1ca08d8b2,mcq-fd87e9c1bd94354816599257">Asked 2x · 2024, 2023</a></p>
 
 ## Respiratory syncytial virus
@@ -109,6 +115,8 @@ Vaccinating **86%** of children in Tecumseh, a town of 7,500 residents, cut adul
 ### Virology, seasonality, and disease burden
 
 Long recognized for pediatric bronchiolitis, RSV causes severe lower respiratory illness in older adults and LTC residents. It is an enveloped RNA virus with two antigenic groups, **A and B**. Natural infection confers weak immunity, causing lifelong reinfection. Viral lability lowers culture and antigen test sensitivity outside hospital transport conditions.
+
+**Comparison of RSV and influenza features**
 
 | Feature | RSV | Influenza |
 | :--- | :--- | :--- |
@@ -140,7 +148,7 @@ Hazzard states there are **no licensed RSV vaccines**, so prevention in the text
 
 > Current practice (not the book): Israel’s Ministry of Health advises shared decision-making on a single respiratory syncytial virus vaccine dose from age 60. Chronic heart or lung disease strengthens the advice, plus high-risk adults aged 18–59.
 
-<p class="section-sources">Sources: <a href="?chapter=108#p1733">Hazzard 8e pp. 1733–1737</a>; Harrison 22e pp. 1488–1489, 1533, 1537; Falsey et al., <em>N Engl J Med</em> 2005; Ellis et al., <em>J Am Geriatr Soc</em> 2003; Walsh et al., <em>J Infect Dis</em> 2007; <a href="https://www.gov.il/BlobFolder/policy/rsv-vaccine/he/files_publications_units_epidemiology_vaccine_guidelines_380_RSV_vaccine.pdf#page=8">Israel Ministry of Health RSV vaccine guidance</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=108#p1733">Hazzard 8e pp. 1733–1737</a>; Harrison 22e pp. 1488–1489, 1533, 1537; Falsey et al. <em>N Engl J Med</em> 2005; Ellis et al. <em>J Am Geriatr Soc</em> 2003; Walsh et al. <em>J Infect Dis</em> 2007; <a href="https://www.gov.il/BlobFolder/policy/rsv-vaccine/he/files_publications_units_epidemiology_vaccine_guidelines_380_RSV_vaccine.pdf#page=8">Israel Ministry of Health RSV vaccine guidance</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-79f5aabcf9100a6621351cea,mcq-b0f7ab1d00cb03ea73d29af6">Asked 2x · 2026, 2024</a></p>
 
 ## Other respiratory viruses
@@ -150,6 +158,8 @@ Viruses contribute to **12% to 18%** of pneumonias in older adults. Influenza, R
 - Parainfluenza and human metapneumovirus
 - Adenovirus and rhinovirus
 - Seasonal coronaviruses
+
+**Other respiratory viruses: syndromes, diagnosis, and management**
 
 | Virus | Virology & clinical syndrome | Diagnosis & management |
 | :--- | :--- | :--- |
@@ -211,6 +221,8 @@ Testing is advised during respiratory symptoms or from 5 days after exposure. Ho
 Hazzard notes **dexamethasone** reduces mortality in hospitalized patients requiring oxygen or mechanical ventilation. It shows no benefit in patients not needing respiratory support. At Hazzard's writing, antivirals and monoclonal antibodies remained investigational.
 
 > Current practice (not the book): Treat high-risk symptomatic outpatients (often all adults ≥65) with nirmatrelvir–ritonavir within 5 days or 3-day intravenous remdesivir within 7 days. Hospitalized hypoxic patients receive remdesivir plus dexamethasone, adding baricitinib or tocilizumab if escalating.
+
+**COVID-19 outpatient antiviral regimens, dosing, and precautions**
 
 | Patient group | Regimen & window | Dosing & key precautions |
 | :--- | :--- | :--- |
@@ -388,10 +400,12 @@ It predicted <strong>disease outcome (7-day mortality)</strong>; postacute and l
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch49">Ham's chapter 49: Infectious Diseases</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>COVID-19 and RSV</strong></p>
-<ul>
-<li>Differs from Hazzard: three respiratory syncytial virus (RSV) vaccines are approved as a single dose for all adults aged <strong>75</strong> or older and for adults aged <strong>60–74</strong> with severe RSV risk factors (including nursing-home residents), whereas Hazzard lists no licensed vaccines. <span class="hams-cite">(Ham's p. 546)</span></li>
-<li>COVID-19 in older adults: two antigen or molecular tests <strong>48 hours</strong> apart confirm most symptomatic cases. Nirmatrelvir–ritonavir prevents hospitalization and death, whereas molnupiravir may only shorten recovery; start either within <strong>5 days</strong>, watching ritonavir interactions. A <strong>3-day</strong> remdesivir course within <strong>7 days</strong> suits nursing homes. Stop empiric antibacterials once COVID-19 is confirmed. <span class="hams-cite">(Ham's p. 545)</span></li>
-<li>For moderate to severe immunocompromise, consider pre-exposure prophylaxis with the monoclonal antibody pemivibart as a single intravenous dose every <strong>3 months</strong>. <span class="hams-cite">(Ham's p. 545)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>RSV vaccination</td><td>No licensed RSV vaccines listed; supportive care only (p. 1733).</td><td>Three respiratory syncytial virus (RSV) vaccines are approved as a single dose for all adults aged <strong>75</strong> or older and for adults aged <strong>60–74</strong> with severe RSV risk factors (including nursing-home residents) (Ham's p. 546).</td></tr>
+<tr><td>COVID-19 testing & therapy</td><td>Not specified</td><td>Two antigen or molecular tests <strong>48 hours</strong> apart confirm most symptomatic cases. Nirmatrelvir–ritonavir prevents hospitalization and death, whereas molnupiravir may only shorten recovery; start either within <strong>5 days</strong>, watching ritonavir interactions. A <strong>3-day</strong> remdesivir course within <strong>7 days</strong> suits nursing homes. Stop empiric antibacterials once COVID-19 is confirmed (Ham's p. 545).</td></tr>
+<tr><td>COVID-19 pre-exposure prophylaxis</td><td>Not specified</td><td>For moderate to severe immunocompromise, consider pre-exposure prophylaxis with the monoclonal antibody pemivibart as a single intravenous dose every <strong>3 months</strong> (Ham's p. 545).</td></tr>
+</tbody>
+</table>
 </div>

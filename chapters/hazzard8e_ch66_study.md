@@ -18,6 +18,8 @@ In normal grief, self-worth stays intact and thoughts of death usually center on
 - Anhedonia
 - Active suicidal ideation
 
+**Normal, complicated, and prolonged grief syndromes compared**
+
 | Grief syndrome | Key clinical distinction | Burden / Diagnostic threshold |
 | :--- | :--- | :--- |
 | Normal grief | Preserved self-worth; longing to reunite | Adaptive bereavement response |
@@ -47,6 +49,8 @@ Select cognitive tests by clinical setting and purpose. A specialist **neuropsyc
 - Hearing and mood
 - Acute illness
 
+**Cognitive screening instruments by assessment tier and role**
+
 | Assessment tier | Instruments | Clinical role |
 | :--- | :--- | :--- |
 | Very brief screens | Mental Test Score (MTS), 6-Item Cognitive Impairment Test (6-CIT) | High-prevalence settings; limited detail |
@@ -69,6 +73,8 @@ Sustained-attention tasks such as the MoCA or SLUMS aid detection. Undetected me
 ## Psychosis in older patients and antipsychotic prescribing
 
 Psychosis impairs reality testing through positive and negative symptoms. Positive symptoms are delusions, hallucinations, and disorganized speech or behavior. Negative symptoms are reduced social interaction, affect, speech, or activity. Patient and informant history establishes baseline function, time course, mood episodes, and medical or drug triggers.
+
+**Late-life psychotic syndromes and geriatric diagnostic patterns**
 
 | Syndrome | Diagnostic features & onset | Key geriatric pattern |
 | :--- | :--- | :--- |
@@ -134,6 +140,8 @@ Screen all patients with mood, substance use, or psychotic disorders. **Asking d
 
 Open empathetically with a normalizing preface and assess present ideation first. Then probe intent, plans, lethality, and access to lethal means. Also check for preparatory steps such as buying ammunition or rope, or stockpiling drugs. Ask about updating wills, giving away belongings, or reassigning dependent care.
 
+**Structured suicide assessment tools for older adults**
+
 | Structured tool | Scope / Components | Key detail |
 | :--- | :--- | :--- |
 | Scale for Suicide Ideation (SSI) | **19** clinician-rated items | Assesses past **7 days** and worst lifetime point |
@@ -173,6 +181,8 @@ Also rule out aggravating substances, medications, and withdrawal states. Common
 
 Psychiatric comorbidity is strongly bidirectional in late life. About **25%** of anxious older adults have major depressive disorder (MDD), and nearly 50% with MDD have anxiety. New late-life anxiety can also represent a dementia prodrome.
 
+**Anxiety disorders and their features in older adults**
+
 | Anxiety disorder | Key geriatric features |
 | :--- | :--- |
 | Generalized anxiety disorder (GAD) | Uncontrollable worry **≥6 months** with **≥3 of 6** symptoms (restlessness, fatigue, poor concentration, irritability, muscle tension, sleep disturbance); centers on health, memory, falls, death, finances, and independence; screen new-onset cases for MDD |
@@ -210,7 +220,7 @@ Hazzard notes that benzodiazepine use infrequently exceeds 6 weeks. Beers Criter
 - Alcohol or benzodiazepine withdrawal
 - Severe GAD
 
-<p class="section-sources">Sources: <a href="?chapter=66#p1031">Hazzard p. 1031–1034</a>; <a href="?chapter=59#p912">Ch 59 p. 912</a> (Table 59-7); <a href="?chapter=60#p929">Ch 60 pp. 929–931</a>; Harrison 22e (p. 3661); Lenze et al., JAMA (2009); AGS Beers Criteria (2023, Tables 2, 4, 5); <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum02_5_504913526.pdf#page=4">Israeli MoH citalopram label</a>; <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum_19_392764221.pdf#page=4">Israeli Cipramil label</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=66#p1031">Hazzard p. 1031–1034</a>; <a href="?chapter=59#p912">Ch 59 p. 912</a> (Table 59-7); <a href="?chapter=60#p929">Ch 60 pp. 929–931</a>; Harrison 22e (p. 3661); Lenze et al. JAMA (2009); AGS Beers Criteria (2023, Tables 2, 4, 5); <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum02_5_504913526.pdf#page=4">Israeli MoH citalopram label</a>; <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum_19_392764221.pdf#page=4">Israeli Cipramil label</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a99db0fa2bd1efb781390683">Asked 1x · 2020</a></p>
 
 ## Sleep disorders
@@ -234,6 +244,8 @@ Primary insomnia is a diagnosis of exclusion. Always evaluate secondary causes b
 - Nocturia and enuresis
 - Nocturnal confusion and cognitive deficits
 - Falls
+
+**Primary sleep disorders: diagnosis and initial management**
 
 | Primary sleep disorder | Diagnostic criteria & evaluation | First-line & key management |
 | :--- | :--- | :--- |
@@ -263,6 +275,8 @@ Routine laboratory clues support screening when alcohol misuse is suspected. Typ
 - Chronically elevated carbohydrate-deficient transferrin (CDT)
 - Decreased albumin
 
+**Alcohol withdrawal and relapse treatment in older adults**
+
 | Alcohol management domain | Preferred / Studied options | Key clinical precautions |
 | :--- | :--- | :--- |
 | Relapse prevention | **Naltrexone** (opioid antagonist; best studied in older adults); acamprosate (limited elder data) | Disulfiram is seldom used due to blood pressure/rhythm risks and inhibition of warfarin, phenytoin, isoniazid, and diazepam metabolism |
@@ -278,13 +292,15 @@ Long-term opioids are frequently prescribed despite no evidence of superior long
 
 > Current practice (not the book): EAGLES studied varenicline and bupropion versus nicotine patch or placebo. Neither significantly raised moderate-to-severe neuropsychiatric adverse events. Varenicline achieved the highest abstinence rate (odds ratio 3.61 versus placebo).
 
-<p class="section-sources">Sources: <a href="?chapter=66#p1036">Hazzard p. 1036–1038</a>; <a href="?chapter=23#p317">Ch 23 p. 317</a>; Harrison 22e (pp. 3678–3679); AGS Beers Criteria (2023, Table 5); <a href="https://me.health.gov.il/older-adult/specialist-advice/fall-prevention/how-to-prevent-falls/tips/">Israeli MoH Fall Prevention Tips</a>; Anthenelli et al., Lancet 2016 (<a href="https://pubmed.ncbi.nlm.nih.gov/27116918/">EAGLES</a>).</p>
+<p class="section-sources">Sources: <a href="?chapter=66#p1036">Hazzard p. 1036–1038</a>; <a href="?chapter=23#p317">Ch 23 p. 317</a>; Harrison 22e (pp. 3678–3679); AGS Beers Criteria (2023, Table 5); <a href="https://me.health.gov.il/older-adult/specialist-advice/fall-prevention/how-to-prevent-falls/tips/">Israeli MoH Fall Prevention Tips</a>; Anthenelli et al. Lancet 2016 (<a href="https://pubmed.ncbi.nlm.nih.gov/27116918/">EAGLES</a>).</p>
 
 ## Personality disorders
 
 Global personality structure remains largely stable with age. Neuroticism, extraversion, and openness tend to decrease while **altruism and conscientiousness** increase. Neurologic or neurodegenerative disease and brain injury can also alter personality.
 
 At least one personality disorder affects **11% to 15%** of older adults, compared with ~12% of general adults. Prevalence rises to up to one-third in geriatric MDD and dysthymia, mostly Cluster C. Rates reach 5% to 33% in outpatients and 7% to 80% in geriatric psychiatric inpatients. Clusters A and C are more common than Cluster B in older adults.
+
+**DSM-5 personality disorder clusters, traits, and disorders**
 
 | DSM-5 Cluster | Core traits | Disorders included |
 | :--- | :--- | :--- |
@@ -418,7 +434,7 @@ Avoid unmonitored calorie restriction in frail or undernourished older adults. *
 
 <details class="study-self-check" data-check-key="66s:8"><summary>Which medication class is the cornerstone pharmacotherapy for persistent generalized anxiety in an older adult after limited psychotherapy benefit?</summary>
 
-<strong>An SSRI or SNRI</strong> (e.g., citalopram ≤20 mg/day over age 65) alongside ongoing psychotherapy, offering better safety and tolerability after excluding aggravating drugs. (<a href="?chapter=66#p1033">p1033</a>)
+<strong>An SSRI or SNRI</strong> (e.g. citalopram ≤20 mg/day over age 65) alongside ongoing psychotherapy, offering better safety and tolerability after excluding aggravating drugs. (<a href="?chapter=66#p1033">p1033</a>)
 
 </details>
 
@@ -470,29 +486,16 @@ Avoid unmonitored calorie restriction in frail or undernourished older adults. *
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch19">Ham's chapter 19: Anxiety and Stress-Related Disorders</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Prevalence, comorbidity and biology</strong></p>
-<ul>
-<li>Coexisting generalized anxiety symptoms in depressed older adults predict <strong>higher suicide risk</strong>, cognitive impairment, slower antidepressant response, and more discontinuation. <span class="hams-cite">(Ham's p. 189)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Panic disorder and agoraphobia</strong></p>
-<ul>
-<li><strong>Nocturnal panic attacks</strong> occur during sleep and must be distinguished from obstructive sleep apnea or heart-failure dyspnea. <span class="hams-cite">(Ham's p. 190)</span></li>
-<li>Actively screen <strong>homebound</strong> older adults for agoraphobia; late-onset cases (&gt;65 years) involve panic less often and show no sex difference. <span class="hams-cite">(Ham's p. 191)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Specific phobia and fear of falling</strong></p>
-<ul>
-<li><strong>Differs from Hazzard:</strong> Ham's ranks <strong>specific phobia (4.7%)</strong> and <strong>social anxiety disorder (2.3%)</strong> as the most prevalent anxiety disorders over age 65, whereas Hazzard estimates generalized anxiety disorder (~50%) ahead of specific phobia (~40%). <span class="hams-cite">(Ham's p. 192)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Obsessive-compulsive and hoarding disorders</strong></p>
-<ul>
-<li><strong>Hoarding disorder</strong> is a distinct diagnosis whose prevalence rises 20% every 5 years from 2.12% overall to <strong>&gt;6% after age 70</strong>. <span class="hams-cite">(Ham's p. 193–194)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Trauma- and stressor-related disorders</strong></p>
-<ul>
-<li><strong>Differs from Hazzard:</strong> Ham's defines <strong>delayed-expression posttraumatic stress disorder</strong> as full criteria met &gt;6 months after trauma, whereas Hazzard uses "delayed posttraumatic stress disorder (PTSD)" for late-life reemergence of quiescent symptoms. <span class="hams-cite">(Ham's p. 194)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>SSRIs and SNRIs</strong></p>
-<ul>
-<li>In older adults, <strong>duloxetine increases falls</strong>, and venlafaxine extended-release causes hypertension or orthostatic hypotension, particularly above <strong>225 mg/day</strong>. <span class="hams-cite">(Ham's p. 197)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Comorbid GAD and depression</td><td>Not specified</td><td>Coexisting generalized anxiety symptoms in depressed older adults predict <strong>higher suicide risk</strong>, cognitive impairment, slower antidepressant response, and more discontinuation (Ham's p. 189)</td></tr>
+<tr><td>Nocturnal panic attacks</td><td>Not specified</td><td><strong>Nocturnal panic attacks</strong> occur during sleep and must be distinguished from obstructive sleep apnea or heart-failure dyspnea (Ham's p. 190)</td></tr>
+<tr><td>Homebound and late-onset agoraphobia</td><td>Not specified</td><td>Actively screen <strong>homebound</strong> older adults for agoraphobia; late-onset cases (&gt;65 years) involve panic less often and show no sex difference (Ham's p. 191)</td></tr>
+<tr><td>Most prevalent anxiety disorders</td><td>Estimates generalized anxiety disorder (~50%) ahead of specific phobia (~40%) (p. 1031)</td><td>Ranks <strong>specific phobia (4.7%)</strong> and <strong>social anxiety disorder (2.3%)</strong> as most prevalent anxiety disorders over age 65 (Ham's p. 192)</td></tr>
+<tr><td>Hoarding disorder prevalence</td><td>Not specified</td><td><strong>Hoarding disorder</strong> is a distinct diagnosis; prevalence rises 20% every 5 years from 2.12% overall to <strong>&gt;6% after age 70</strong> (Ham's pp. 193–194)</td></tr>
+<tr><td>Delayed-expression PTSD definition</td><td>Uses "delayed posttraumatic stress disorder (PTSD)" for late-life reemergence of quiescent symptoms (p. 1033)</td><td>Defines <strong>delayed-expression posttraumatic stress disorder</strong> as full criteria met &gt;6 months after trauma (Ham's p. 194)</td></tr>
+<tr><td>Duloxetine and venlafaxine risks</td><td>Not specified</td><td>In older adults, <strong>duloxetine increases falls</strong>, and venlafaxine extended-release causes hypertension or orthostatic hypotension, particularly above <strong>225 mg/day</strong> (Ham's p. 197)</td></tr>
+</tbody>
+</table>
 </div>

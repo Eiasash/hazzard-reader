@@ -28,6 +28,8 @@ Neither incompetence nor incapacity follows from a diagnosis, age, education, or
 
 A narrow scope guides care without implying a broader loss of rights. Give patients who agree with recommendations the same disclosure as those who refuse. Making a capable decision requires **four necessary elements**, summarized below.
 
+**Four elements of decision-making capacity and bedside testing**
+
 | Element | What it tests | Bedside technique & adjustments |
 | :--- | :--- | :--- |
 | Understanding | Grasping disclosed facts, retaining them during discussion, and linking interventions to outcomes | Use plain language; remove hearing, vision, literacy, and language barriers; ask the patient to explain in their own words |
@@ -63,6 +65,8 @@ Under Israeli law, adults aged 18 years or older are presumed capable unless res
 - No less-restrictive alternative suffices
 
 Any guardianship order must minimize scope and duration. Courts must respect advance guardianship directives. Urgent guardianship must never be sought solely to refuse life-prolongation under the Dying Patient Act.
+
+**Israeli legal mechanisms for surrogate decision-making**
 
 | Israeli mechanism | Eligibility & execution | Scope, activation & limits |
 | :--- | :--- | :--- |
@@ -102,6 +106,8 @@ Clinicians evaluate decision making by testing cognitive dysfunction and directl
 
 Brief cognitive screens trigger deeper evaluation, and item-level deficits help predict how impairment affects a choice. However, **no single cutoff score determines capacity**. Hazzard recommends screens like the St Louis University Mental Status (SLUMS) examination or Montreal Cognitive Assessment (MoCA). These tests cover cortical and frontal domains, reserving formal neuropsychological testing for complex or research cases.
 
+**Capacity assessment instruments, accuracy, and bedside interpretation**
+
 | Instrument | Performance or role | Bedside interpretation |
 | :--- | :--- | :--- |
 | Mini-Mental State Examination (MMSE) | `<20` likelihood ratio (LR) **6.3** (95% CI 3.7–11); `20–24` LR 0.87; `>24` LR 0.14 | Informative only at extremes; `>24` never excludes frontal executive deficits |
@@ -129,7 +135,7 @@ Clinicians themselves can exert subtle or blatant coercion. Narrative ethics hel
 - Provider competence
 - Communication quality
 
-<p class="section-sources">Sources: <a href="?chapter=10#p151">Hazzard p. 151</a>, <a href="?chapter=10#p153">p. 153–154</a>; Harrison 22e pp. 3380, 3877, 3880; <a href="https://pubmed.ncbi.nlm.nih.gov/21791691/">Sessums et al., <em>JAMA</em> 2011</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/9355168/">Grisso et al., <em>Psychiatr Serv</em> 1997</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/6748193/">Drane, <em>JAMA</em> 1984</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=10#p151">Hazzard p. 151</a>, <a href="?chapter=10#p153">p. 153–154</a>; Harrison 22e pp. 3380, 3877, 3880; <a href="https://pubmed.ncbi.nlm.nih.gov/21791691/">Sessums et al. <em>JAMA</em> 2011</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/9355168/">Grisso et al. <em>Psychiatr Serv</em> 1997</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/6748193/">Drane, <em>JAMA</em> 1984</a>.</p>
 
 ## Task-specific capacities: medical decisions, self-care, and finances
 
@@ -164,6 +170,8 @@ Combining frontal findings with collateral evidence, such as spoiled food or mis
 
 Clinicians can evaluate problem-solving systematically at the bedside. A **structured self-care assessment** tests four sequential steps:
 
+**Stepwise functional abilities tested in capacity evaluation**
+
 | Step | Functional ability tested |
 | :--- | :--- |
 | 1 | Understand and appreciate the known functional problem |
@@ -184,6 +192,8 @@ With adequate insight and a reliable helper, a financial POA suffices. If the pa
 Capacity thresholds vary across legal instruments. Clinicians should document the specific instrument evaluated rather than giving a blanket judgment. **Testamentary capacity**, or making or revising a will, is often retained after ongoing financial management is lost.
 
 For a will, recalling what one is doing with the estate and expressing some distribution logic suffices. Clinicians must also check voluntarism privately. Appointing a durable POA for health care carries a similarly lower threshold. The patient only needs to identify who is best suited and why.
+
+**Capacity thresholds and Israeli rules for legal documents**
 
 | Context or document | Capacity threshold | Key clinical or Israeli legal rule |
 | :--- | :--- | :--- |

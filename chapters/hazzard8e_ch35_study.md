@@ -12,6 +12,8 @@ Conversely, intimacy promotes health, and aging itself confers sexual advantages
 
 Because women outlive men, older women more often face illness and aging without a partner. Healthier married women frequently become caregivers in ways that disrupt romantic intimacy. Among sexually inactive heterosexual couples, inactivity is most commonly attributed to the **male partner's health problems**.
 
+**Israeli older adult demographics comparing women and men**
+
 | Israeli demographic indicator | Women aged ≥65 | Men aged ≥65 |
 |---|---|---|
 | Life expectancy (2025) | 85.9 years | 81.4 years |
@@ -64,6 +66,8 @@ Few older adults use condoms because pregnancy risk is absent. Counsel women wit
 - Dental dams for oral sex
 - Avoid spermicide-coated condoms: unnecessary postmenopause, shorter shelf-life, and urinary tract infection (UTI) risk in younger women
 
+**Common sexually transmitted infections, screening, and first-line regimens**
+
 | Infection | Clinical screening and risk note | First-line adult regimen |
 |---|---|---|
 | *Chlamydia trachomatis* | Test women with new, multiple, or concurrent partners | Doxycycline 100 mg orally twice daily for 7 days |
@@ -110,6 +114,8 @@ The hypothalamic-pituitary-ovarian (HPO) axis governs cyclic gonadotropin-releas
 
 Adopted in 2014, **genitourinary syndrome of menopause (GSM)** groups estrogen-deficiency anatomic, physiologic, and symptomatic changes. Ongoing sexual activity helps preserve vulvovaginal elasticity and pelvic floor tone. Always examine persistent symptoms or postcoital bleeding. Rule out contact irritant dermatitis, vulvar dermatoses such as lichen sclerosus, infections, and urogenital dysplasia or cancer.
 
+**Genitourinary syndrome of menopause anatomy, physiology, and symptoms**
+
 | GSM domain | Key features |
 |---|---|
 | Anatomic changes | Narrowed or shortened vaginal barrel, reduced elasticity, mucosal atrophy, loss of vaginal folds, erythema, petechiae, fissures, thinning of labia minora, reduced mons pubis fat, pelvic organ prolapse, urethral eversion or atrophy |
@@ -141,6 +147,8 @@ The Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5)
 
 Across all three disorders, symptoms must last **≥~6 months** and cause clinically significant personal distress, not partner dissatisfaction alone. Exclude nonsexual mental disorders, severe relationship distress, partner violence, substance or medication effects, and other medical conditions. Low sexual frequency alone is not a diagnostic criterion.
 
+**DSM-5 female sexual disorders, criteria, and specifiers**
+
 | DSM-5 disorder | Diagnostic threshold | Required specifiers |
 |---|---|---|
 | Female sexual interest/arousal disorder | ≥3 of 6 symptoms (reduced interest, erotic thoughts, initiation/receptivity, excitement/pleasure in ~75%–100% of encounters, response to cues, or genital/nongenital sensations in ~75%–100% of encounters) | Lifelong/acquired, generalized/situational, severity |
@@ -150,6 +158,8 @@ Across all three disorders, symptoms must last **≥~6 months** and cause clinic
 ### Underlying causes and implicated medications
 
 Separate primary (lifelong) causes from secondary psychological, biological, and social or partner drivers. **Treating underlying illnesses** such as incontinence, vaginal atrophy, sleep dysfunction, and depression is an essential first step. Doing so can offset drug side effects, and implicated medication classes (with limited older-woman evidence) are listed below.
+
+**Medications affecting sexual function by drug class**
 
 | Drug class | Examples and clinical notes |
 |---|---|
@@ -173,6 +183,8 @@ Perform a consensual gynecologic exam. A vulvar cotton-swab test maps localized 
 American College of Obstetricians and Gynecologists (ACOG) Practice Bulletin 213 and the International Menopause Society (IMS) White Paper guide care. Combine medical care with **pelvic physical therapy** for vaginismus or dyspareunia with pelvic, abdominal, or low-back components. Psychotherapy includes cognitive-behavioral therapy (CBT), mindfulness, sensate focus, couples therapy, and sex therapy. Note that few trials enroll women aged ≥65.
 
 A clitoral vacuum pump may improve sensation, lubrication, and orgasm in women with microvascular disease. Vaginal lasers for vulvovaginal atrophy (VVA) lack adequate placebo-controlled evidence and can cause burns, scarring, and pain.
+
+**Vaginal lubricant types, properties, and condom compatibility**
 
 | Product type | Properties | Compatibility and cautions |
 |---|---|---|
@@ -354,14 +366,13 @@ Phosphodiesterase (PDE) inhibitors lack proven benefit or geriatric safety in wo
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch28">Ham's chapter 28: Genitourinary Disorders in Older Men and Sexual Health in Older Adults</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Contributors</strong></p>
-<ul>
-<li>Women with insulin-treated diabetes are twice as likely to report lubrication and orgasm difficulty. Sexual dysfunction is highest in Sjögren syndrome (<strong>74%</strong>) and systemic sclerosis (<strong>69%</strong>); breast cancer survivors on chemotherapy or aromatase inhibitors face particular risk. <span class="hams-cite">(Ham's p. 290–291)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>GSM and dyspareunia treatment</strong></p>
-<ul>
-<li>Stepwise genitourinary syndrome of menopause (GSM) care uses vaginal moisturizers first-line for mild symptoms and lubricants first-line in hormone-sensitive cancers. For moderate-to-severe symptoms, topical estrogen cream <strong>1–2 g</strong> is applied to the lower third of the vagina daily for <strong>2 weeks</strong>, then two to three times weekly. <span class="hams-cite">(Ham's p. 292)</span></li>
-<li>Ham's describes vaginal dehydroepiandrosterone (DHEA; prasterone) and ospemifene as safe in breast cancer survivors. Prescribing information disagrees: ospemifene is contraindicated in estrogen-dependent neoplasia or breast cancer and carries a boxed warning (endometrial cancer, stroke, deep vein thrombosis), while prasterone is unstudied after breast cancer and metabolizes to contraindicated estrogen. <span class="hams-cite">(Ham's p. 292)</span></li>
-<li>Vulvar dermatoses should generally be biopsied to exclude malignancy; lichen sclerosus and lichen planus are treated with superpotent topical steroids. <span class="hams-cite">(Ham's p. 291–292)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Comorbidities and sexual dysfunction</td><td>Not specified</td><td>Insulin-treated diabetes doubles lubrication and orgasm difficulty; sexual dysfunction is highest in Sjögren syndrome (<strong>74%</strong>) and systemic sclerosis (<strong>69%</strong>), and breast cancer survivors on chemotherapy or aromatase inhibitors face particular risk (Ham's pp. 290–291).</td></tr>
+<tr><td>Stepwise GSM therapy</td><td>Not specified</td><td>Vaginal moisturizers first-line for mild genitourinary syndrome of menopause (GSM) and lubricants first-line in hormone-sensitive cancers; for moderate-to-severe symptoms, topical estrogen cream <strong>1–2 g</strong> applied to the lower third of the vagina daily for <strong>2 weeks</strong>, then two to three times weekly (Ham's p. 292).</td></tr>
+<tr><td>DHEA and ospemifene safety</td><td>Not specified</td><td>Describes vaginal dehydroepiandrosterone (DHEA; prasterone) and ospemifene as safe in breast cancer survivors (Ham's p. 292); prescribing information disagrees: ospemifene is contraindicated in estrogen-dependent neoplasia or breast cancer with a boxed warning (endometrial cancer, stroke, deep vein thrombosis), while prasterone is unstudied after breast cancer and metabolizes to contraindicated estrogen.</td></tr>
+<tr><td>Vulvar dermatoses management</td><td>Not specified</td><td>Vulvar dermatoses should generally be biopsied to exclude malignancy; lichen sclerosus and lichen planus are treated with superpotent topical steroids (Ham's pp. 291–292).</td></tr>
+</tbody>
+</table>
 </div>

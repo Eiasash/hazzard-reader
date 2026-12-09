@@ -44,6 +44,8 @@ Screen anyone diagnosed with a **sexually transmitted infection**. Ask patients 
 
 Investigating an unexplained illness differs from routine asymptomatic screening. **Herpes zoster** occurs in 10–20% of people with HIV and signals modest immune decline. Test for HIV during the evaluation of any condition below.
 
+**Laboratory and clinical findings that warrant HIV testing**
+
 | Presentation category | Examples warranting HIV testing |
 | :--- | :--- |
 | Laboratory abnormalities | Unexplained anemia, leukopenia, pancytopenia, transaminitis, or hyperproteinemia |
@@ -140,7 +142,7 @@ Addressing **modifiable drivers** often resolves the biggest barriers to daily i
 - Food insecurity (up to six times more common) and loneliness (nearly 60%)
 - Consistent ART adherence and physical activity
 
-<p class="section-sources">Sources: <a href="?chapter=107#p1722">Hazzard p. 1722–1723</a>; Harrison 22e, pp. 1585, 1602; Grinspoon et al., <em>N Engl J Med</em> 2023 (REPRIEVE); Palefsky et al., <em>N Engl J Med</em> 2022 (ANCHOR); <a href="https://www.hiv-druginteractions.org/">HIV-druginteractions.org</a></p>
+<p class="section-sources">Sources: <a href="?chapter=107#p1722">Hazzard p. 1722–1723</a>; Harrison 22e, pp. 1585, 1602; Grinspoon et al. <em>N Engl J Med</em> 2023 (REPRIEVE); Palefsky et al. <em>N Engl J Med</em> 2022 (ANCHOR); <a href="https://www.hiv-druginteractions.org/">HIV-druginteractions.org</a></p>
 
 ## Herpes zoster: what it is and who gets it
 
@@ -254,6 +256,8 @@ Infuse **IV acyclovir 10 mg/kg over 1 hour every 8 hours** with adequate hydrati
 
 Acyclovir and valacyclovir undergo renal clearance, so excessive doses cause **nephrotoxicity and neurotoxicity** in older adults. Neurotoxicity presents as agitation, confusion, or hallucinations. Adjust the dosing interval to kidney function and verify the patient can manage five-times-daily dosing.
 
+**Herpes zoster antiviral dosing adjusted by kidney function**
+
 | Drug | Creatinine clearance (mL/min or mL/min/1.73 m²) | Zoster regimen |
 | :--- | :--- | :--- |
 | IV acyclovir | >50 / 25–50 / 10–25 / <10 | 10 mg/kg every 8 h / every 12 h / every 24 h / 5 mg/kg every 24 h |
@@ -292,6 +296,8 @@ At age 70 or older, the **95% confidence interval** for VE was 86.8% to 94.5%. V
 
 RZV prevents **even more cases at older ages** because baseline zoster incidence is higher. Antibody responses remained robust across frailty strata, with fewer reactions as frailty increased.
 
+**Recombinant zoster vaccine efficacy by age and frailty**
+
 | Subgroup or frailty status | Vaccine efficacy (%) |
 | :--- | :--- |
 | Ages 50–59 / 60–69 | 96.6% / 97.4% |
@@ -307,6 +313,8 @@ The only **contraindication to RZV** is anaphylaxis or severe allergy to a vacci
 > Current practice (not the book): Prescribing information warns of Guillain-Barré syndrome within 42 days of vaccination. This is a warning, not a contraindication.
 
 About **16% (one in six)** of vaccinated adults aged 50 or older develop a grade 3 reaction. Grade 3 reactions temporarily prevent normal activity. Both overall and grade 3 reactions decline with age, as shown below.
+
+**Recombinant zoster vaccine reactions by age group**
 
 | Solicited reaction | Overall ≥50 (%) | Ages 50–59 vs ≥70 (%) |
 | :--- | :--- | :--- |
@@ -352,7 +360,7 @@ Trials of 100 to 1000 patients showed **immunogenicity without safety concerns**
 
 - **2026:** Zoster risk rises with age, impaired T-cell immunity, and systemic lupus erythematosus (SLE).
 - **2023:** Ophthalmic zoster still warrants oral antiviral therapy even late without ongoing new vesicles.
-- **2022:** Severe immune compromise (e.g., untreated CLL) or disseminated zoster requires IV acyclovir.
+- **2022:** Severe immune compromise (e.g. untreated CLL) or disseminated zoster requires IV acyclovir.
 - **2022:** Adult meningococcal vaccination is risk-based, unlike age-based influenza, pneumococcal, and zoster vaccines.
 - **2021:** PHN risk rises with prodromal/severe pain, severe rash, ophthalmic zoster—not intercostal location.
 - **2020:** Recommend RZV to older spouses of zoster patients to prevent zoster and PHN.
@@ -524,20 +532,16 @@ Trials of 100 to 1000 patients showed **immunogenicity without safety concerns**
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch46">Ham's chapter 46: Geriatric Dermatology</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Definitions and infection control</strong></p>
-<ul>
-<li><strong>Differs from Hazzard:</strong> Postherpetic neuralgia is defined as pain persisting at least <strong>3 months after rash resolution</strong>, whereas Hazzard counts 90 days from rash onset. <span class="hams-cite">(Ham's p. 504)</span></li>
-<li><strong>Disseminated zoster</strong> means more than <strong>20</strong> lesions outside the primary and adjacent dermatomes. <span class="hams-cite">(Ham's p. 503)</span></li>
-<li>Use standard precautions with covered lesions for localized zoster; use <strong>airborne and contact</strong> precautions for disseminated zoster or immunocompromised patients until crusted or dissemination is excluded. <span class="hams-cite">(Ham's p. 504)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Acute treatment and complications</strong></p>
-<ul>
-<li><strong>Differs from Hazzard:</strong> Consider <strong>intravenous antivirals</strong> whenever the eye is involved (plus immunosuppression, meningitis, or sepsis), whereas Hazzard treats uncomplicated ophthalmic zoster orally. <span class="hams-cite">(Ham's p. 504)</span></li>
-<li>People with HIV have <strong>three times</strong> the zoster risk, rising with CD4 below <strong>200 cells/mm<sup>3</sup></strong>, viremia, and the first <strong>6 months</strong> of antiretroviral therapy. <span class="hams-cite">(Ham's p. 504)</span></li>
-<li>Give <strong>VARIZIG</strong> within <strong>96 hours</strong> (up to 10 days) to high-risk seronegative contacts; it prevents primary varicella, not zoster. <span class="hams-cite">(Ham's p. 504)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Postherpetic neuralgia</strong></p>
-<ul>
-<li>Chronic postherpetic neuralgia: first line gabapentin, pregabalin, serotonin-norepinephrine reuptake inhibitors, or <strong>5% lidocaine</strong> patches (up to 3/day); second line <strong>8% capsaicin</strong> every 3 months; third line opioids. <span class="hams-cite">(Ham's p. 505)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Postherpetic neuralgia definition</td><td>Pain <strong>≥90 days</strong> after rash onset (p. 1725)</td><td>Pain persisting at least <strong>3 months</strong> after rash resolution (Ham's p. 504)</td></tr>
+<tr><td>Disseminated zoster threshold</td><td>Not specified</td><td>More than <strong>20</strong> lesions outside primary and adjacent dermatomes (Ham's p. 503)</td></tr>
+<tr><td>Zoster isolation precautions</td><td>Not specified</td><td>Localized: standard precautions with covered lesions; disseminated or immunocompromised: <strong>airborne and contact</strong> precautions until crusted or dissemination excluded (Ham's p. 504)</td></tr>
+<tr><td>Ophthalmic zoster antiviral route</td><td>Oral antivirals for uncomplicated ophthalmic zoster (pp. 1727–1728)</td><td>Consider <strong>intravenous antivirals</strong> whenever the eye is involved, plus immunosuppression, meningitis, or sepsis (Ham's p. 504)</td></tr>
+<tr><td>Zoster risk in HIV</td><td>Not specified</td><td><strong>Three times</strong> the risk, rising with CD4 below <strong>200 cells/mm<sup>3</sup></strong>, viremia, and first <strong>6 months</strong> of antiretroviral therapy (Ham's p. 504)</td></tr>
+<tr><td>Postexposure VARIZIG prophylaxis</td><td>Not specified</td><td>Give <strong>VARIZIG</strong> within <strong>96 hours</strong> (up to 10 days) to high-risk seronegative contacts; prevents primary varicella, not zoster (Ham's p. 504)</td></tr>
+<tr><td>Chronic postherpetic neuralgia therapy</td><td>Not specified</td><td>First line: gabapentin, pregabalin, serotonin-norepinephrine reuptake inhibitors, or <strong>5% lidocaine</strong> patches (up to 3/day); second line: <strong>8% capsaicin</strong> every 3 months; third line: opioids (Ham's p. 505)</td></tr>
+</tbody>
+</table>
 </div>

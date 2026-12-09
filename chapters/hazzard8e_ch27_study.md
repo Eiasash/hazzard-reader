@@ -38,6 +38,8 @@ Adding frailty sharpens conventional surgical indices, including American Societ
 
 Slow **gait speed** alone predicts in-hospital death, major complications, and facility discharge before cardiac surgery. Use slow walking speed to trigger a comprehensive presurgical evaluation.
 
+**Preoperative frailty tools and surgical risk associations**
+
 | Frailty tool | Structure and domains | Primary surgical association |
 | --- | --- | --- |
 | Frailty phenotype | 5 physical domains | Research use, postoperative delirium |
@@ -55,7 +57,7 @@ Match the frailty instrument to the clinical workflow and outcome of interest. T
 - Physical or occupational therapist
 - Social worker or psychologist
 
-<p class="section-sources">Sources: <a href="?chapter=27#p371">Hazzard pp. 371–373</a>, <a href="?chapter=27#p375">375</a>, <a href="?chapter=27#p379">379</a> · <a href="?chapter=27#book-table-27-2">Table 27-2</a> · <a href="?chapter=42#p619">Hazzard ch. 42, pp. 619–620</a> · <a href="https://doi.org/10.1093/ageing/afl041">Rolfson et al., 2006</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/20510798/">Makary et al., 2010</a></p>
+<p class="section-sources">Sources: <a href="?chapter=27#p371">Hazzard pp. 371–373</a>, <a href="?chapter=27#p375">375</a>, <a href="?chapter=27#p379">379</a> · <a href="?chapter=27#book-table-27-2">Table 27-2</a> · <a href="?chapter=42#p619">Hazzard ch. 42, pp. 619–620</a> · <a href="https://doi.org/10.1093/ageing/afl041">Rolfson et al. 2006</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/20510798/">Makary et al. 2010</a></p>
 
 ## Nutrition, function, falls, cognition, and mood
 
@@ -110,6 +112,8 @@ Provide clear anticipatory guidance on pain and anesthesia. Pair this guidance w
 - Music and massage
 - Cognitive behavioral strategies
 
+**Geriatric preoperative screening triggers and surgical risks**
+
 | Domain | Screening trigger or tool | Key surgical risk |
 | --- | --- | --- |
 | Nutrition | Weight loss >10% (6 mo) or >5% (1 mo); MNA | Muscle loss, poor healing, delirium, infection, readmission |
@@ -153,6 +157,8 @@ Physiologic aging narrows functional reserve across every organ system. In the s
 
 Lower lung recoil, chest-wall stiffness, and greater **ventilation–perfusion (V/Q) mismatch** raise respiratory failure risk, especially with sedatives. Fewer nephrons and reduced hepatic blood flow lengthen drug half-lives. Insulin resistance and impaired insulin secretion promote hyperglycemia.
 
+**Age-related organ changes and perioperative clinical implications**
+
 | Organ system | Age-related change | Perioperative implication |
 | --- | --- | --- |
 | General | Less muscle mass and thermoregulation | Altered drug distribution, toxicity, frailty |
@@ -164,7 +170,7 @@ Lower lung recoil, chest-wall stiffness, and greater **ventilation–perfusion (
 | Hepatic | Lower blood flow and oxidation | Longer hepatic-drug half-life |
 | Endocrine | Insulin resistance, lower secretion | Perioperative hyperglycemia |
 
-<p class="section-sources">Sources: <a href="?chapter=27#p374">Hazzard pp. 374–377</a>, <a href="?chapter=27#p380">380</a> · <a href="?chapter=27#book-table-27-3">Table 27-3</a> · <a href="?chapter=27#book-table-27-4">Table 27-4</a> · <a href="?chapter=27#ch27-rcri">RCRI teaching</a> · <a href="?chapter=27#ch27-stress-imaging">Stress imaging teaching</a> · Harrison 22e, pp. 488, 3905–3908 · <a href="https://pubmed.ncbi.nlm.nih.gov/10477528/">Lee et al., 1999</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13411747/">2024 AHA/ACC guideline (Mangano et al., 2026)</a></p>
+<p class="section-sources">Sources: <a href="?chapter=27#p374">Hazzard pp. 374–377</a>, <a href="?chapter=27#p380">380</a> · <a href="?chapter=27#book-table-27-3">Table 27-3</a> · <a href="?chapter=27#book-table-27-4">Table 27-4</a> · <a href="?chapter=27#ch27-rcri">RCRI teaching</a> · <a href="?chapter=27#ch27-stress-imaging">Stress imaging teaching</a> · Harrison 22e, pp. 488, 3905–3908 · <a href="https://pubmed.ncbi.nlm.nih.gov/10477528/">Lee et al. 1999</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13411747/">2024 AHA/ACC guideline (Mangano et al. 2026)</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-18b0ad7f9e472a626caf7cbe,mcq-db66212cedd8f17c624ba1ed,mcq-368d1c6ff706583ac2c3f156,mcq-7b6cc300fca7b2feb736490d,mcq-77f06f1660813e299868c240,mcq-c69b8e39936a3e480b518b24">Asked 6x · 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Pulmonary, renal, infectious, aspiration, glucose, pressure-injury, and emergency-surgery risks
@@ -209,6 +215,8 @@ Older adults face the highest surgical mortality during emergency operations bec
 
 In acute cholecystitis, give intravenous fluids, antibiotics, and analgesia before early laparoscopic cholecystectomy when anesthesia is safe. For very ill or severely comorbid patients unfit for general anesthesia, perform **gallbladder drainage**. Percutaneous cholecystostomy or endoscopic drainage offers effective source control.
 
+**Organ-specific perioperative risks, triggers, and preventive actions**
+
 | Risk area | Key figure or trigger | Core action or driver |
 | --- | --- | --- |
 | Pulmonary | 14% complications; 15%–20% pneumonia mortality | Screen dysphagia; use incentive spirometry and early ambulation |
@@ -238,6 +246,8 @@ Anesthesia itself is generally safe for older adults. Preoperative patient risk 
 
 Start medical-surgical co-management as soon as surgery is scheduled because older patients often struggle to recount histories. Collaborative pathways improve surgical and functional outcomes across the perioperative episode. **Comprehensive geriatric assessment (CGA)** serves as the gold standard for integrated perioperative planning. It unites medical, psychological, functional, and environmental evaluation from optimization through recovery.
 
+**Geriatric 5 Ms applied to preoperative evaluation**
+
 | Geriatric 5 Ms | Preoperative evaluation focus |
 | --- | --- |
 | What Matters Most | Align goals and expectations with realistic surgical outcomes |
@@ -248,7 +258,7 @@ Start medical-surgical co-management as soon as surgery is scheduled because old
 
 ![Table 27-4: Preoperative geriatric assessment framework using the Geriatric 5 Ms (p. 377)](hazzard8e_ch27_table-27-4_p377.webp)
 
-<p class="section-sources">Sources: <a href="?chapter=27#p376">Hazzard pp. 376–379</a> · <a href="?chapter=27#book-table-27-4">Table 27-4</a> · Harrison 22e, p. 3908 · <a href="https://pubmed.ncbi.nlm.nih.gov/34928310/">RAGA trial (Li et al., 2022)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/30721296/">ENGAGES trial (Wildes et al., 2019)</a></p>
+<p class="section-sources">Sources: <a href="?chapter=27#p376">Hazzard pp. 376–379</a> · <a href="?chapter=27#book-table-27-4">Table 27-4</a> · Harrison 22e, p. 3908 · <a href="https://pubmed.ncbi.nlm.nih.gov/34928310/">RAGA trial (Li et al. 2022)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/30721296/">ENGAGES trial (Wildes et al. 2019)</a></p>
 
 ## Postoperative care, delirium, and complications
 
@@ -322,6 +332,8 @@ Contemporary taxonomy groups delirium, 30-day delayed recovery, and 12-month dec
 
 > Current practice (not the book): In hemodynamically stable adults, transfuse red blood cells below 7 g/dL (70 g/L). Consider 7.5 g/dL in cardiac surgery and 8 g/dL in orthopedic surgery or preexisting cardiovascular disease.
 
+**Common postoperative complications, rates, and management actions**
+
 | Postoperative complication | Rate or threshold | Key clinical action |
 | --- | --- | --- |
 | Delirium (general / cardiac / hip) | 10%–15% / 30% / up to 50% | Nonpharmacologic bundle first; avoid anticholinergic drugs |
@@ -330,7 +342,7 @@ Contemporary taxonomy groups delirium, 30-day delayed recovery, and 12-month dec
 | Red-cell transfusion threshold | <7 g/dL (7.5 cardiac; 8 orthopedic or CVD) | Reserve for symptoms; consider preoperative IV iron |
 | Cognitive decline (>60 yr at 1 wk) | 26% | Favor early extubation and opioid-sparing pathways |
 
-<p class="section-sources">Sources: <a href="?chapter=27#p378">Hazzard pp. 378–380</a> · <a href="?chapter=27#book-table-27-4">Table 27-4</a> · <a href="?chapter=27#ch27-harrison-shoulder">Shoulder teaching</a> · Harrison 22e, pp. 2974–2975 · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5901697/">AGS Delirium Guideline, 2015</a> · <a href="https://jamanetwork.com/journals/jamapsychiatry/fullarticle/481618">Kapur et al., 2000</a> · American Psychiatric Association (APA) Delirium Guideline, 2nd ed., 2025 · <a href="https://pubmed.ncbi.nlm.nih.gov/22926992/">Hanson et al., 2013</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13411747/">2024 AHA/ACC (Mangano et al., 2026)</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7069032/">Evered et al., 2018</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/37824153/">Association for the Advancement of Blood and Biotherapies (AABB), 2023</a></p>
+<p class="section-sources">Sources: <a href="?chapter=27#p378">Hazzard pp. 378–380</a> · <a href="?chapter=27#book-table-27-4">Table 27-4</a> · <a href="?chapter=27#ch27-harrison-shoulder">Shoulder teaching</a> · Harrison 22e, pp. 2974–2975 · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5901697/">AGS Delirium Guideline, 2015</a> · <a href="https://jamanetwork.com/journals/jamapsychiatry/fullarticle/481618">Kapur et al. 2000</a> · American Psychiatric Association (APA) Delirium Guideline, 2nd ed. 2025 · <a href="https://pubmed.ncbi.nlm.nih.gov/22926992/">Hanson et al. 2013</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13411747/">2024 AHA/ACC (Mangano et al. 2026)</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7069032/">Evered et al. 2018</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/37824153/">Association for the Advancement of Blood and Biotherapies (AABB), 2023</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-10f0de0773043fed8129feaf">Asked 1x · 2026</a></p>
 
 ## Perioperative anticoagulants, antiplatelets, diabetes drugs, and thromboprophylaxis
@@ -359,6 +371,8 @@ Withhold **sodium-glucose cotransporter-2 (SGLT2) inhibitors** 3 to 4 days befor
 
 For glucagon-like peptide-1 (GLP-1) receptor agonists, American Society of Anesthesiologists guidance targets aspiration risk. It advises holding weekly doses over 1 week and daily doses 1 day. Newer evidence instead favors individualized aspiration risk assessment.
 
+**Preoperative medication holds and perioperative management rules**
+
 | Medication / Context | Preoperative hold or surgical delay | Perioperative rule |
 | --- | --- | --- |
 | Warfarin (INR 2.0–3.0) | 4 doses (5 days) for moderate or high risk | Continue for low-risk, reverse bleed with intravenous vitamin K + 4-factor PCC |
@@ -372,6 +386,8 @@ Pharmacologic thromboprophylaxis generally outperforms mechanical devices. After
 
 In medical inpatients, a **Padua Prediction Score** of 4 or more marks high venous thromboembolism (VTE) risk. This scoring has been compulsory in Israel since 2014.
 
+**Padua score risk factors for venous thromboembolism**
+
 | Points | Padua VTE risk factor |
 | --- | --- |
 | 3 | Active cancer, prior VTE, 3-day immobility, thrombophilia |
@@ -381,7 +397,7 @@ In medical inpatients, a **Padua Prediction Score** of 4 or more marks high veno
 
 Chronologic age never defines operative risk alone. Disease burden, baseline function, cognition, and patient goals guide every surgical and recovery decision. Minimally invasive techniques may lessen pain and speed recovery, though operative risk effects require further study.
 
-<p class="section-sources">Sources: <a href="?chapter=27#p380">Hazzard pp. 380–381</a> · <a href="?chapter=96#p1522">Hazzard ch. 96, p. 1522</a> · <a href="?chapter=27#ch27-clopidogrel">Clopidogrel teaching</a> · Harrison 22e, pp. 944, 952–953, 3908 · <a href="https://pubmed.ncbi.nlm.nih.gov/26095867/">BRIDGE, 2015</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/35964704/">American College of Chest Physicians (CHEST), 2022</a> · <a href="https://doi.org/10.1161/STR.0000000000000407">American Heart Association/American Stroke Association (AHA/ASA) intracerebral hemorrhage guideline, 2022</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/31380891/">PAUSE, 2019</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/28463896/">Columbo et al., 2018</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13411747/">2024 AHA/ACC (Mangano et al., 2026)</a> · Empagliflozin label §2.3 · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9005505/">Lavon and Tamir, 2022</a></p>
+<p class="section-sources">Sources: <a href="?chapter=27#p380">Hazzard pp. 380–381</a> · <a href="?chapter=96#p1522">Hazzard ch. 96, p. 1522</a> · <a href="?chapter=27#ch27-clopidogrel">Clopidogrel teaching</a> · Harrison 22e, pp. 944, 952–953, 3908 · <a href="https://pubmed.ncbi.nlm.nih.gov/26095867/">BRIDGE, 2015</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/35964704/">American College of Chest Physicians (CHEST), 2022</a> · <a href="https://doi.org/10.1161/STR.0000000000000407">American Heart Association/American Stroke Association (AHA/ASA) intracerebral hemorrhage guideline, 2022</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/31380891/">PAUSE, 2019</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/28463896/">Columbo et al. 2018</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13411747/">2024 AHA/ACC (Mangano et al. 2026)</a> · Empagliflozin label §2.3 · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9005505/">Lavon and Tamir, 2022</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-14024c36301bd94117cfdcb6,mcq-0bc3f87851eec6c1dbe14f6a,mcq-15cb6cf6f024d61f71bb1c94">Asked 3x · 2024, 2022, 2021</a></p>
 
 ## Book quirks
@@ -397,42 +413,42 @@ Chronologic age never defines operative risk alone. Disease burden, baseline fun
 
 ### What the exam asked
 
-- **2026:** Aspiration rises with weak cough or gag reflexes (stroke) and reflux-prone aging like **hiatal hernia**.
-- **2026:** Months of gradual postoperative night shoulder pain restrict active and passive motion. Normal imaging indicates **adhesive capsulitis**.
-- **2025:** Pulmonary aging raises **ventilation–perfusion (V/Q) mismatch** and chest stiffness while lowering recoil. Sedatives heighten respiratory failure risk.
-- **2024:** Skin aging reduces **dermal blood vessels** and re-epithelialization, slowing postoperative wound healing.
-- **2024:** Direct oral anticoagulants (DOACs) like **rivaroxaban** are paused preoperatively without enoxaparin bridging and resumed after hemostasis.
-- **2023:** Prior **stroke**, alongside coronary disease and heart failure, predicts postoperative major adverse cardiovascular events (MACE).
-- **2022:** Stop **clopidogrel 5–7 days** before elective noncardiac surgery, such as knee arthroplasty 2 years post-stenting.
-- **2022:** With elevated cardiac risk and **below 4 metabolic equivalents (METs)** or unmeasurable capacity, consider stress testing. Order pharmacologic imaging only if results alter care.
-- **2021:** In very ill, comorbid acute cholecystitis unfit for general anesthesia, perform **gallbladder drainage** (percutaneous or endoscopic).
-- **2021:** On the **Revised Cardiac Risk Index (RCRI)**, creatinine above 2.0 mg/dL (177 µmol/L) scores 1 point. Prediabetes and isolated right bundle-branch block do not.
-- **2021:** A **Padua Prediction Score** ≥4 marks high venous thromboembolism (VTE) risk. Active cancer (3), prior VTE (3), immobility (3), recent surgery (2), and age ≥70 (1) score points.
-- **2020:** About **25% to 30%** of perioperative deaths in older adults are cardiac. Half of adverse events occur within 3 weeks.
+- **2026:** Aspiration rises with weak cough/gag reflexes (stroke) and reflux-prone aging like **hiatal hernia**.
+- **2026:** Gradual night shoulder pain limiting active/passive motion with normal imaging indicates **adhesive capsulitis**.
+- **2025:** Pulmonary aging raises **ventilation–perfusion (V/Q) mismatch** and chest stiffness while lowering recoil, risking sedative respiratory failure.
+- **2024:** Skin aging reduces **dermal blood vessels** and re-epithelialization, slowing wound healing.
+- **2023:** Prior **stroke**, coronary disease, and heart failure predict major adverse cardiovascular events (MACE).
+- **2021:** Unfit, comorbid acute cholecystitis requires **gallbladder drainage** (percutaneous or endoscopic).
 
-### Must-know thresholds and rules
-
-Age never excludes surgery, yet **30-day mortality** past age 80 rises from 4% to 26% after any complication. Half of adverse events occur within 3 weeks. Dependency in 1 basic activity of daily living (ADL) raises postoperative death odds 75%.
-
-Even 1 fall in 6 months predicts readmission, while **Mini-Cog dementia** predicts mortality up to 4.5 years. Remove urinary catheters the next morning, and avoid use beyond 48 hours.
-
-Target glucose **100–180 mg/dL** (5.6–10 mmol/L) and hold morning oral hypoglycemics. Prevent delirium nonpharmacologically or consider dexmedetomidine in major surgery or ICU ventilation. Reserve brief low-dose antipsychotics only for dangerous agitation.
-
-| Domain | Thresholds and secondary ranges | Clinical rule |
+| Measure | Value | Page / Asked |
 | --- | --- | --- |
-| Frailty & nutrition | Fried ≥3/5 (>4.5 kg/yr), weight loss >10% (6 mo) or >5% (1 mo) | MNA, Edmonton max 17, CFS 9-pt, Risk Analysis 14-item (1 yr), Frailty Index ≥30 |
-| Cardiac & pulmonary | LVEF <40%, RCRI 0/1/2/≥3 = 0.4%/0.9%/7%/11% MACE, pulmonary 14% (pneumonia death 15%–20%) | Proceed if MACE <1% or ≥4 METs; beta-blocker >7 d early, hold RAAS 24 h; albumin <3.5 g/dL, 3–4 h surgery |
-| Delirium & ischemia | Delirium 10%–15% general, 30% cardiac, ≤50% hip, AF ~25%, ventricular ectopy >1/3, troponin rise ~10% 30-d mortality | Troponin 24 & 48 h if high risk (type 1 59%, type 2 41%); transfuse <7 g/dL (<7.5 cardiac, <8 orthopedic/CVD) |
-| Neurocognitive | Decline 26% (>60 yr, 1 wk), off- vs on-pump CABG 21% vs 29% early, 31% vs 38% (6 mo) | PND spans ≤30 d delayed recovery, ≤12 mo disorder; social support aids 6-mo orthopedic recovery |
+| Direct oral anticoagulant (DOAC) | Stop **1–4 days** preoperatively by bleeding, thrombosis, and renal risk (no heparin bridging) | [p. 380](?chapter=27#p380) · 2024 |
+| DVT or PE surgery timing | Wait **≥3 months** after deep vein thrombosis (DVT) or pulmonary embolism (PE), or bridge urgent warfarin with low-molecular-weight heparin (LMWH) at international normalized ratio (INR) <2.0 (stop 24 h, consider restart 24–48 h) | [p. 380](?chapter=27#p380) · 2024 |
+| Left ventricular ejection fraction (LVEF) | **<40%** raises death risk, while preserved-LVEF heart failure (2/3 of cases) also raises MACE | [p. 375](?chapter=27#p375) · 2023 |
+| Clopidogrel hold | Stop **5–7 days** (or continue monotherapy), never substitute enoxaparin, keep aspirin unless catastrophic bleeding | [p. 382](?chapter=27#p382) · 2022 |
+| Stress-testing cutoff | **<4 metabolic equivalents (METs)** or unknown + elevated risk: pharmacologic imaging only if altering care (<1% MACE or ≥4 METs proceeds) | [p. 382](?chapter=27#p382) · 2022 |
+| Revised Cardiac Risk Index (RCRI) | Creatinine **>2.0 mg/dL** (177 µmol/L) = 1 of 6 points, prediabetes and isolated right bundle-branch block = 0 | [p. 382](?chapter=27#p382) · 2021 |
+| Padua venous thromboembolism (VTE) score | **≥4** = high risk (32-fold VTE): cancer, prior VTE, immobility ≥3 d, thrombophilia (**3**), trauma or surgery ≤1 mo (**2**), age ≥70, cardiorespiratory failure, myocardial infarction or stroke, infection or rheumatologic, body mass index ≥30 (printed >30), hormones (**1**) | [p. 1522](?chapter=96#p1522) · 2021 |
+| Cardiac deaths | Estimated **25%–30%** of perioperative deaths | [p. 375](?chapter=27#p375) · 2020 |
+| Adverse-event timing | Half occur within **3 weeks** of surgery | [p. 376](?chapter=27#p376) · 2020 |
+| Age >80 y mortality | **26%** 30-day noncardiac mortality with complication vs 4% without | [p. 372](?chapter=27#p372) |
+| Fried frailty | **≥3 of 5** criteria (1–2 prefrail), weight loss >4.5 kg/yr | [p. 372](?chapter=27#p372), [p. 619](?chapter=42#p619)–[620](?chapter=42#p620) |
+| Frailty scales | Edmonton max **17**, Clinical Frailty Scale 9-pt, Risk Analysis 14-item (1 yr), Frailty Index ≥30 items | [p. 373](?chapter=27#p373) |
+| Malnutrition & weight loss | **>10%** (6 mo) or >5% (1 mo) prompts Mini Nutritional Assessment (~1/3 community, 86% inpatient) | [p. 373](?chapter=27#p373) |
+| Functional dependency | **1 basic activity of daily living (ADL)** raises death odds 75%, 4-item Short Simple Screening Test | [p. 373](?chapter=27#p373)–[374](?chapter=27#p374) |
+| Preoperative fall | **≥1 fall** in 6 mo (colorectal or cardiac) raises complications, 30-day readmission, facility discharge | [p. 374](?chapter=27#p374) |
+| Mini-Cog dementia | Predicts complications, longer stay, facility discharge, mortality **up to 4.5 yr** | [p. 374](?chapter=27#p374) |
+| Stroke age risk | Age **>65 years** independently predicts perioperative stroke | [p. 375](?chapter=27#p375) |
+| Pulmonary risk | Estimated **14%** major complications, 15%–20% pneumonia mortality | [p. 375](?chapter=27#p375) |
+| 7-day mortality | Preoperative risk outweighs anesthesia duration, experience, or type | [p. 376](?chapter=27#p376) |
+| Urinary catheter | Remove next morning, avoid **>48 h** unless unmanageable retention (no chronic antibiotic prophylaxis) | [p. 379](?chapter=27#p379) |
+| Postoperative delirium | 10%–15% general, 30% cardiac, **up to 50%** (one study) hip fracture | [p. 379](?chapter=27#p379) |
+| Arrhythmias | Atrial fibrillation ~**25%**, ventricular ectopy or nonsustained ventricular tachycardia may occur in >1/3 high-risk | [p. 380](?chapter=27#p380) |
+| Transfusion cutoff | Reserve for symptoms or possibly hemoglobin **<7 g/dL** (70 g/L) | [p. 380](?chapter=27#p380) |
+| Cognitive decline | **26%** (>60 y) at 1 wk (abdominal/orthopedic), off-pump bypass seems lower early (21% vs 29%) but similar at 6 mo (31% vs 38%) | [p. 380](?chapter=27#p380) |
+| Warfarin hold & reversal | Goal INR 2.0–3.0: hold **4 doses** to INR <1.5, vitamin K **1 mg** intravenous or 2.5 mg oral (24 h), urgent fresh frozen plasma or four-factor prothrombin complex concentrate | [p. 380](?chapter=27#p380), [p. 1522](?chapter=96#p1522) |
 
-| Medication | Hold or surgical delay | Restart, reversal, and trial outcomes |
-| --- | --- | --- |
-| Warfarin (goal 2.0–3.0) | 4 doses (5 d) to INR <1.5, keep for low-risk | Vitamin K 1 mg IV or 2.5 mg PO (24 h); severe bleed: IV vitamin K + 4-factor PCC; skip AF bridge (0.4% vs 0.3% embolism, 1.3% vs 3.2% bleed) |
-| DOACs | 1 d low-risk, 2 d high-risk (longer if kidney disease; book 1–4 d) | Resume 1–3 d, no bridge (30-d bleed 0.90%–1.85%, embolism 0.16%–0.60%) |
-| P2Y12 & stents | Clopidogrel 5–7 d, prasugrel 7 d, ticagrelor 3–5 d, 14 d balloon, 30 d BMS, 6 mo stable DES, 12 mo ACS DES (≥3 mo urgent) | Never substitute enoxaparin, continue aspirin unless bleeding catastrophic |
-| Diabetes & VTE | SGLT2 ≥3–4 d (ertugliflozin ≥4 d, empagliflozin ≥3 d), GLP-1 >1 wk weekly or 1 d daily | Restart when eating; pharmacologic VTE prophylaxis beats mechanical (30 d hip, 10–14 d knee) |
-
-<p class="section-sources">Sources: <a href="?chapter=27#p372">Hazzard p. 372</a>–<a href="?chapter=27#p376">376</a>, <a href="?chapter=27#p379">379</a>–<a href="?chapter=27#p380">380</a> · <a href="?chapter=42#p619">pp. 619–620</a> · <a href="?chapter=96#p1522">p. 1522</a> · Harrison 22e, pp. 952–953, 3905–3909</p>
+<p class="section-sources">Sources: <a href="?chapter=27#p372">Hazzard p. 372</a>–<a href="?chapter=27#p376">376</a>, <a href="?chapter=27#p379">379</a>–<a href="?chapter=27#p380">380</a>, <a href="?chapter=27#p382">382</a> · <a href="?chapter=42#p619">pp. 619–620</a> · <a href="?chapter=86#p1346">p. 1346</a> · <a href="?chapter=96#p1522">p. 1522</a> · Harrison 22e, pp. 2974–2975, 3905–3908</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f065ded45c3214b7bc02b061,mcq-10f0de0773043fed8129feaf,mcq-18b0ad7f9e472a626caf7cbe,mcq-db66212cedd8f17c624ba1ed,mcq-14024c36301bd94117cfdcb6,mcq-368d1c6ff706583ac2c3f156,mcq-0bc3f87851eec6c1dbe14f6a,mcq-7b6cc300fca7b2feb736490d,mcq-79233eb27b6824ea7b609f8d,mcq-77f06f1660813e299868c240,mcq-15cb6cf6f024d61f71bb1c94,mcq-c69b8e39936a3e480b518b24">Asked 12x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context

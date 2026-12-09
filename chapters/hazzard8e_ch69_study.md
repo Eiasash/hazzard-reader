@@ -24,6 +24,8 @@ Consider a patient with heart failure, chronic kidney disease (CKD), and arthrit
 
 **Symptom prevalence and severity both guide care.** In a national survey, 28% of older adults had three or more symptoms. That burden was linked to falls and functional decline. A 10-item survey found a mean of 3.7 symptoms, with one-third reporting five or more.
 
+**Prevalence of common nonpain symptoms in older adults**
+
 | Nonpain symptom | Prevalence |
 | --- | --- |
 | Fatigue | 48% |
@@ -47,6 +49,8 @@ In a housecalls program, **43% of 318** adults reported severe burden from at le
 
 **Each chronic illness carries a distinct symptom profile.** <a href="?chapter=69#book-figure-69-1">Figure 69-1</a> ranks the three most frequent symptoms across six chronic conditions. In chronic obstructive pulmonary disease (COPD), dry mouth (85%) ranks third behind breathlessness and fatigue. Clinicians easily overlook it.
 
+**Top three symptoms by serious chronic condition**
+
 | Condition | Top three symptoms (prevalence) |
 | --- | --- |
 | Cancer | Pain (84%), fatigue (69%), anorexia (66%) |
@@ -65,6 +69,8 @@ Breathlessness leads the dementia column, ahead of constipation and pain. Ask sp
 **Few symptom tools were built for older adults with multimorbidity.** Older versions of CGA omitted pain and nonpain symptoms, though newer versions screen systematically. Many inventories were designed for cancer over short recall windows or focus on one index disease. Nondisease-specific tools validated for multimorbid older adults remain uncommon.
 
 Match the instrument to the clinical task. A brief inventory uncovers neglected symptoms at intake, while a longer multidimensional tool separates severity from distress. Ask which recall window the patient used, and keep the tool, window, and activity context consistent on follow-up.
+
+**Symptom assessment instruments, scope, and validation details**
 
 | Instrument | Scope | Key details |
 | --- | --- | --- |
@@ -135,6 +141,8 @@ Dyspnea is expected in cancer, heart failure, advanced lung disease, and end-of-
 
 **Work through three physiologic mechanisms.** Dyspnea stems from increased respiratory effort, neuromuscular weakness, or ventilation/perfusion mismatch. Neurologic disorders cause breathlessness through respiratory muscle weakness. In the National Hospice Survey, 24% of patients had dyspnea despite no known cardiopulmonary disease.
 
+**Physiologic mechanisms and clinical causes of breathlessness**
+
 | Physiologic mechanism | Clinical examples |
 | --- | --- |
 | Increased respiratory effort | Obstruction (COPD, asthma, masses) or restriction (obesity, pleural effusion) |
@@ -146,6 +154,8 @@ Dyspnea is expected in cancer, heart failure, advanced lung disease, and end-of-
 ### Grading breathlessness by activity
 
 **The Medical Research Council (MRC) scale ties breathlessness to daily activity.** Published in the 1950s, this five-grade scale correlates with other dyspnea scales and walking speed (<a href="?chapter=69#book-table-69-1">Table 69-1</a>). Ask which tasks the patient avoids before grading, because sedentary patients limit exertion.
+
+**MRC dyspnea grades by provoking physical activity**
 
 | MRC grade | Activity provoking breathlessness |
 | --- | --- |
@@ -206,7 +216,7 @@ Opioids impair alertness and frequently cause constipation, somnolence, and deli
 
 > Current practice (not the book): Avoid benzodiazepines as first-line dyspnea therapy or without anxiety. The AGS Beers Criteria advise avoiding benzodiazepines in older adults and never combining them with opioids.
 
-<p class="section-sources">Sources: <a href="?chapter=69#p1073">Hazzard p. 1073–1075</a>; <a href="?chapter=81#p1261">Hazzard p. 1261–1264</a>; <a href="?chapter=28#p386">Hazzard p. 386</a>; Harrison 22e, pp. 83, 271, 510, 2255–2256, 2306; GOLD 2027 Report, pp. 92–93; Abernethy et al., Lancet, 2010; Nava et al., Lancet Oncol, 2013; <a href="https://pubmed.ncbi.nlm.nih.gov/36413230/">BEAMS randomized trial, 2022</a>; AGS Beers Criteria, 2023.</p>
+<p class="section-sources">Sources: <a href="?chapter=69#p1073">Hazzard p. 1073–1075</a>; <a href="?chapter=81#p1261">Hazzard p. 1261–1264</a>; <a href="?chapter=28#p386">Hazzard p. 386</a>; Harrison 22e, pp. 83, 271, 510, 2255–2256, 2306; GOLD 2027 Report, pp. 92–93; Abernethy et al. Lancet, 2010; Nava et al. Lancet Oncol, 2013; <a href="https://pubmed.ncbi.nlm.nih.gov/36413230/">BEAMS randomized trial, 2022</a>; AGS Beers Criteria, 2023.</p>
 
 ## Multimorbidity and the prescribing cascade
 
@@ -374,21 +384,14 @@ Clear goals guide both starting and stopping burdensome care. At follow-up, ask 
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch14">Ham's chapter 14: Palliative Care</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>First- and second-line drugs by symptom</strong></p>
-<ul>
-<li>First- to second-line palliative drugs: <strong>nausea</strong>, promethazine, prochlorperazine, or ondansetron then benzodiazepines or typical antipsychotics; <strong>dyspnea/cough</strong>, moderate then high-potency opioids; <strong>delirium</strong>, trazodone then antipsychotics; <strong>anxiety</strong>, lorazepam or selective serotonin reuptake inhibitors then atypical antipsychotics. <span class="hams-cite">(Ham's p. 129)</span></li>
-<li>Also first- to second-line: <strong>itching</strong>, antihistamines then steroids; <strong>anorexia</strong>, mirtazapine then steroids; <strong>fatigue</strong>, methylphenidate then steroids; <strong>hiccups</strong>, chlorpromazine or metoclopramide then typical antipsychotics. Always treat the cause and add nonpharmacologic care. <span class="hams-cite">(Ham's p. 129)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Nausea</strong></p>
-<ul>
-<li>Target nausea by pathway: <strong>chemoreceptor trigger zone</strong>, <strong>vomiting center</strong>, and <strong>gastrointestinal tract</strong>. Use <strong>scopolamine</strong> cautiously in older adults; serotonin antagonists (ondansetron, granisetron) suit chemotherapy nausea and are <strong>not typically sedating</strong>. <span class="hams-cite">(Ham's p. 130)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Depression in serious illness</strong></p>
-<ul>
-<li>Somatic symptoms (insomnia, anorexia, fatigue, weight loss) poorly indicate depression in serious illness; ask directly about mood. Selective serotonin reuptake inhibitors need <strong>4 to 6 weeks</strong>, while <strong>methylphenidate</strong> can act <strong>within days</strong>. <span class="hams-cite">(Ham's p. 130)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Dyspnea</strong></p>
-<ul>
-<li>In opioid-naive dyspnea, low-dose oral <strong>morphine 2–4 mg</strong> often helps; benzodiazepines ease anxiety, though both risk oversedation and apnea. Cooler rooms, repositioning, humidified air, and a bedside fan also help. <span class="hams-cite">(Ham's p. 131)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Nausea, dyspnea, delirium, anxiety</td><td>Not specified</td><td>First- to second-line: <strong>nausea</strong>, promethazine, prochlorperazine, or ondansetron then benzodiazepines or typical antipsychotics; <strong>dyspnea/cough</strong>, moderate then high-potency opioids; <strong>delirium</strong>, trazodone then antipsychotics; <strong>anxiety</strong>, lorazepam or selective serotonin reuptake inhibitors then atypical antipsychotics (Ham's p. 129).</td></tr>
+<tr><td>Itching, anorexia, fatigue, hiccups</td><td>Not specified</td><td>First- to second-line: <strong>itching</strong>, antihistamines then steroids; <strong>anorexia</strong>, mirtazapine then steroids; <strong>fatigue</strong>, methylphenidate then steroids; <strong>hiccups</strong>, chlorpromazine or metoclopramide then typical antipsychotics. Always treat the cause and add nonpharmacologic care (Ham's p. 129).</td></tr>
+<tr><td>Nausea pathways and antiemetics</td><td>Not specified</td><td>Target by pathway: <strong>chemoreceptor trigger zone</strong>, <strong>vomiting center</strong>, and <strong>gastrointestinal tract</strong>. Use <strong>scopolamine</strong> cautiously in older adults; serotonin antagonists (ondansetron, granisetron) suit chemotherapy nausea and are <strong>not typically sedating</strong> (Ham's p. 130).</td></tr>
+<tr><td>Depression in serious illness</td><td>Not specified</td><td>Somatic symptoms (insomnia, anorexia, fatigue, weight loss) poorly indicate depression in serious illness; ask directly about mood. Selective serotonin reuptake inhibitors need <strong>4 to 6 weeks</strong>, while <strong>methylphenidate</strong> can act <strong>within days</strong> (Ham's p. 130).</td></tr>
+<tr><td>Opioid-naive dyspnea management</td><td>Not specified</td><td>In opioid-naive dyspnea, low-dose oral <strong>morphine 2–4 mg</strong> often helps; benzodiazepines ease anxiety, though both risk oversedation and apnea. Cooler rooms, repositioning, humidified air, and a bedside fan also help (Ham's p. 131).</td></tr>
+</tbody>
+</table>
 </div>

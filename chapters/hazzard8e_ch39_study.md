@@ -17,6 +17,8 @@ Homeostasis keeps internal physiology constant despite external challenges. Rest
 - Loss of negative feedback
 - Allostatic load
 
+**Core aging concepts: homeostenosis, resilience, and physiological reserve**
+
 | Concept | Definition and aging pattern |
 |---|---|
 | Homeostenosis | Narrowing of the tolerance range for challenges while maintaining or restoring internal balance. |
@@ -83,6 +85,8 @@ Table 39-1 summarizes human findings from usual aging, where disease amplifies v
 
 Negative feedback and target sensitivity also weaken across systems. Baroreceptors and clonidine damp SNS tone less effectively with age. Corticosteroids suppress the hypothalamic-pituitary-adrenal (HPA) axis less, and adrenergic receptor responses decline.
 
+**Aging physiological changes at rest versus during stress**
+
 | System or challenge | Resting state | Response to stress |
 |---|---|---|
 | Cold exposure | Normal basal temperature | Reduced cold perception, shivering intensity, thermogenesis, and peripheral vasoconstriction |
@@ -115,6 +119,8 @@ Always assess access to heat, time on the floor, alcohol or drug exposure, infec
 - Systemic illness
 
 Mandatory **thyroid-stimulating hormone (TSH)** testing excludes myxedema coma. A history of thyroid disease or a thyroid surgical scar may be the only clue.
+
+**Hypothermia stages by core temperature, findings, and management**
 
 | Core temperature | Key clinical and ECG findings | Management notes |
 |---|---|---|
@@ -172,6 +178,8 @@ Next assess renal diluting capacity using urine osmolality or specific gravity p
 
 Suppressed ADH reflects water excess or low solute intake (<50–100 mmol/L), as in tea-and-toast diets or beer potomania. A patient on a selective serotonin reuptake inhibitor (SSRI) with very dilute urine has water excess, not SIADH.
 
+**Hyponatremia causes, clues, and management by volume status**
+
 | Volume status | Causes and diagnostic clues | Book management |
 |---|---|---|
 | Hypovolemic | Gastrointestinal losses, sweating, thiazides, salt-losing nephropathy; orthostasis, weight loss, urine sodium **<20–40 mmol/L** | **0.9% saline** (avoid over-rapid rise once dilute urine resumes) |
@@ -193,6 +201,8 @@ Hypernatremia affects 0.3% to 8.9% of nursing home residents and up to 30% of ho
 Urine concentration separates extrarenal from renal water loss. Intact kidneys produce low-volume, concentrated urine (<20 mL/hour and >600 mOsm/kg), indicating extrarenal loss or poor access. Polyuria (>50–100 mL/hour) or urine osmolality ≤300 mOsm/kg points to osmotic diuresis or diabetes insipidus. Diabetes insipidus is now termed arginine vasopressin deficiency or resistance.
 
 Hazzard estimates water deficit (L) as **0.45 × weight (kg) × (measured sodium / 140 − 1)**. Harrison 22e uses total body water fractions of 50% in women and 60% in men. Limit the sodium fall to 8 to 10 mmol/L per 24 hours over 48–72 hours. Adjust fluid rates using serial sodium checks and ongoing losses.
+
+**Initial fluid selection for hypernatremia by clinical presentation**
 
 | Clinical presentation | Initial fluid choice | Rationale |
 |---|---|---|

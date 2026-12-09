@@ -46,6 +46,8 @@ Total gray-matter volume declines linearly from roughly 0.85 L toward 0.5 L. Whi
 
 Microscopically, all major brain cell populations remodel with age (<a href="?chapter=56#book-figure-56-3">Figure 56-3</a>). Cytoskeletal shifts, intracellular tau or α-synuclein, extracellular amyloid, and altered signaling drive **ten structural hallmarks** (<a href="?chapter=56#book-table-56-1">Table 56-1</a>).
 
+**Structural hallmarks of the aging brain**
+
 | Structural category | Hallmarks of the aging brain (Table 56-1) |
 | --- | --- |
 | Neurons & synapses | Neuronal loss; reduced dendritic branches and spines with unchanged cell bodies; fewer synapses and altered morphology |
@@ -77,6 +79,8 @@ The neuronal and glial cytoskeleton comprises three polymer classes that reorgan
 - Calcium-mediated proteolysis increases for microtubule-associated protein 2 (MAP-2) and spectrin.
 - Glycation and 4-hydroxynonenal oxidize cytoskeletal proteins.
 - Glial fibrillary acidic protein (GFAP) consistently increases.
+
+**Neuronal cytoskeletal components, sizes, and aging changes**
 
 | Cytoskeletal component | Diameter & localization | Aging or disease feature |
 | --- | --- | --- |
@@ -130,6 +134,8 @@ By contrast, AD brains show **severe reductions in pyruvate dehydrogenase comple
 Aging reduces synaptic mitochondrial number while increasing mitochondrial size. Overall mitochondrial protein synthesis remains stable, though specific electron-transport subunits decline in aged rodents. **Mitochondrial DNA damage accumulates progressively with age**, especially in postmitotic neurons.
 
 Neurodegenerative diseases display distinct mitochondrial enzyme defects that extend into peripheral cells in AD. Mitochondrial alterations also appear in middle cerebral artery occlusion stroke models. Genetic mouse models show similar defects in AD (`APP` and presenilin mutants) and Parkinson disease (α-synuclein mutants). Huntington disease huntingtin-mutant mice show mitochondrial alterations as well.
+
+**Mitochondrial deficits in Alzheimer and Parkinson disease**
 
 | Condition | Characteristic mitochondrial deficits | Experimental & nonneuronal findings |
 | --- | --- | --- |
@@ -221,6 +227,8 @@ Overexpressing AT-1 (`AT-1 sTg` mice, paralleling human `AT-1` duplication) caus
 
 Across rodents, nonhuman primates, and humans, normal brain aging alters **only 3% to 5%** of brain-expressed genes. Aging does not cause global transcriptional collapse. A similar expression profile in AD supports a continuum between normal aging and AD (<a href="?chapter=56#book-table-56-2">Table 56-2</a>).
 
+**Gene expression pathways altered in brain aging**
+
 | Expression direction | Pathways altered in brain aging (Table 56-2) |
 | --- | --- |
 | Overall up | Stress response (antioxidant, DNA repair, metal ion homeostasis; may reflect accumulating injury), inflammatory molecules, microglial activation, myelination |
@@ -244,6 +252,8 @@ Progeroid syndromes are classified as unimodal (single organ) or segmental (mult
 - **Cardiovascular and pulmonary:** atherosclerosis, cardiomyopathy, heart failure, and chronic obstructive pulmonary disease (COPD)
 - **Renal and neurologic:** renal insufficiency and subtle neurologic signs with diffuse white-matter changes
 
+**Segmental progeroid syndromes, genes, inheritance, and lifespan**
+
 | Segmental progeroid syndrome | Gene & inheritance | Mean lifespan (Hazzard) & clinical note |
 | --- | --- | --- |
 | Werner syndrome | `WRN`, autosomal recessive | ~45 to 50 years |
@@ -266,7 +276,7 @@ Animal models show that the nervous system actively regulates organismal lifespa
 
 Isolated GH deficiency (Little mice) or growth hormone receptor knockout (GHR-KO) adds 25% to 55% lifespan. Brain-specific insulin receptor substrate 2 (`IRS2`) disruption also extends lifespan. Neither finding supports GH manipulation in older humans.
 
-<p class="section-sources">Sources: <a href="?chapter=56#p845">Hazzard p. 845–847</a>; Harrison 22e p. 3478–3479, 3870; <a href="https://pubmed.ncbi.nlm.nih.gov/16790721/">Crawford et al., 2006</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5123280/">2016 clinical review</a></p>
+<p class="section-sources">Sources: <a href="?chapter=56#p845">Hazzard p. 845–847</a>; Harrison 22e p. 3478–3479, 3870; <a href="https://pubmed.ncbi.nlm.nih.gov/16790721/">Crawford et al. 2006</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5123280/">2016 clinical review</a></p>
 
 ## Emerging areas: epigenetics and the glymphatic system
 
@@ -320,7 +330,7 @@ Regular fruit and vegetable consumption correlates with lower neurodegenerative 
 
 Dietary antioxidants link to lower stroke and possibly AD risk. In contrast, vitamin E, creatine, and ginkgo biloba yield only subtle benefits in animals compared with dietary restriction.
 
-<p class="section-sources">Sources: <a href="?chapter=56#p848">Hazzard p. 848–849</a> (also p. 836); Harrison 22e p. 3874, 3880; <a href="https://pubmed.ncbi.nlm.nih.gov/21282661/">Erickson et al., PNAS 2011</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/39096926/">Livingston et al., Lancet 2024</a></p>
+<p class="section-sources">Sources: <a href="?chapter=56#p848">Hazzard p. 848–849</a> (also p. 836); Harrison 22e p. 3874, 3880; <a href="https://pubmed.ncbi.nlm.nih.gov/21282661/">Erickson et al. PNAS 2011</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/39096926/">Livingston et al. Lancet 2024</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-ba2c6c8f21675ae60319c03f">Asked 1x · 2020</a></p>
 
 ## Physical versus cognitive training
@@ -348,6 +358,8 @@ Candidate biological-aging biomarkers span **more than 40 variables** (<a href="
 ### Alzheimer disease biomarkers
 
 Clinical diagnostic criteria for AD have limited accuracy and weak autopsy correlation. Biomarkers therefore help separate AD from normal aging and other dementias. In <a href="?chapter=56#book-table-56-5">Table 56-5</a>, **CSF and amyloid PET biomarkers outperform blood tests**.
+
+**Alzheimer biomarkers, predictive power, and diagnostic specificity**
 
 | Biomarker | Book predicting power | Clinical performance & specificity |
 | --- | --- | --- |

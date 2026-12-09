@@ -116,7 +116,7 @@ Infection of implanted prosthetic devices (joints, cardiac pacemakers/heart valv
 
 ![Table 104-1](hazzard8e_ch104_table104-1_p1672.webp)
 
-> *Table 104-1 reproduced as a page image (printed p. 1672) — the grid did not extract reliably as text for this fast build.*
+> *Table 104-1 (p. 1672).*
 
 > Current practice (not the book): For Table 104-1 (p. 1672): (1) Outpatient CAP prints '2nd gen cephalexin' *[sic — cephalexin is 1st-generation and unsuitable for CAP; the intended oral beta-lactam is a 2nd-generation cephalosporin such as cefuroxime, or 3rd-generation cefpodoxime]* (Harrison 22e, Table 131-4); (2) ATS 2025 CAP guidance suggests <5 days (minimum 3 days) for clinically stable nonsevere CAP, ≥5 days for severe CAP, and conditional systemic corticosteroids for severe non-influenza CAP; (3) for cystitis, avoid nitrofurantoin if CrCl <30 mL/min or long-term, reduce TMP-SMX if CrCl 15–29 mL/min and avoid <15 mL/min (AGS Beers Criteria, 2023), and note fosfomycin and pivmecillinam as additional first-line options (Harrison 22e, p. 1093); (4) for initial nonfulminant CDI, fidaxomicin 200 mg PO BID × 10 d is preferred over oral vancomycin 125 mg PO QID × 10 d when feasible — IDSA/SHEA CDI Update, 2021; AGA CDI Update, 2026.
 
@@ -128,7 +128,7 @@ Infection of implanted prosthetic devices (joints, cardiac pacemakers/heart valv
 
 > **Which pneumonia regimen fits?** The hospital-acquired pneumonia row applies to pneumonia that develops in hospital. Symptoms beginning in the community after a recent discharge call for assessment as community-onset pneumonia. Severe community-acquired pneumonia requires atypical coverage as part of the initial regimen. Add MRSA or antipseudomonal coverage when the patient’s risk factors and local data justify it, and reassess when microbiology results return. [IDSA clinical pathway, Table 4](https://www.idsociety.org/globalassets/idsa/practice-guidelines/community-acquired-pneumonia-in-adults/cap-clinical-pathway-final-online.pdf)
 
-> *Table 104-1 reproduced as a page image (printed p. 1673) — the grid did not extract reliably as text for this fast build.*
+> *Table 104-1 (p. 1673).*
 
 > Current practice (not the book): For Table 104-1 (p. 1673): (1) printed typos include 'parental' *[sic — parenteral]*, 'carbepenem' *[sic — carbapenem]*, subscripted '₁₈F-FDG' *[sic — ¹⁸F-FDG]*, and unused discontinued 'ticar/clav'; (2) fulminant CDI includes hypotension or shock as well as ileus or toxic megacolon, treated with enteral vancomycin 500 mg PO/NG q6h plus IV metronidazole 500 mg q8h (plus rectal vancomycin 500 mg q6h if ileus) — Harrison 22e, Table 139-2; AGA CDI Update, 2026, Advice 10; (3) empirical early prosthetic-valve endocarditis (≤1 year) adds cefepime to vancomycin + gentamicin — Harrison 22e, p. 1045.
 

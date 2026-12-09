@@ -116,7 +116,7 @@ Lumbar spinal stenosis can be acquired or congenital. Congenital stenosis result
 
 ![Table 102-3](hazzard8e_ch102_table102-3_p1632.webp)
 
-> *Table 102-3 reproduced as a page image (printed p. 1632) — the grid did not extract reliably as text for this fast build.*
+> *Table 102-3 (p. 1632).*
 
 These changes in dynamics explain the clinical picture of lumbar spinal stenosis. Positions that extend the spine (standing, walking down hill, prone lying, and extending the back) worsen symptoms, while positions that flex the spine (sitting, bending forward, placing weight on a walker or cart, and lying in a flex *[sic — flexed]* position) relieve the symptoms.
 
@@ -219,7 +219,7 @@ populations is not recommended, plain films of the spine may be appropriate in o
 
 ![Table 102-7](hazzard8e_ch102_table102-7_p1636.webp)
 
-> *Table 102-7 reproduced as a page image (printed p. 1636) — the grid did not extract reliably as text for this fast build.*
+> *Table 102-7 (p. 1636).*
 
 According to the American College of Radiology, the criteria listed in **Table 102-7** should be used to determine who is at higher risk for systemic disease-related back pain and when imaging is appropriate.
 

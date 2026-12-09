@@ -15,6 +15,8 @@ High blood pressure (BP) is the leading global contributor to preventable death.
 
 Lowering BP at age 65 by **10 mm Hg systolic and 5 mm Hg diastolic** yields large gains. Control rates still remain low, especially among older women.
 
+**Cardiovascular risk reductions from hypertension treatment at age 65**
+
 | Outcome at age 65 | Risk reduction |
 | --- | --- |
 | Myocardial infarction (MI) | Up to 25% |
@@ -31,6 +33,8 @@ Prevalence exceeds **77%** above age 70 globally. In Israel, prevalence above ag
 ## Blood pressure categories and systolic primacy
 
 The 2017 American College of Cardiology (ACC) and American Heart Association (AHA) guideline uses no age adjustment. It lowered the hypertension threshold from **140 to 130 mm Hg**. Cardiovascular risk rises continuously from 115/75 mm Hg. Table 79-1 classifies averaged repeated readings into four categories, using the higher category when systolic and diastolic differ.
+
+**Blood pressure diagnostic categories by systolic and diastolic thresholds**
 
 | Category | Systolic (mm Hg) | Diastolic (mm Hg) |
 | --- | --- | --- |
@@ -49,6 +53,8 @@ Systolic pressure predicts cardiovascular risk more strongly than diastolic bloo
 ## Age-related pathophysiology
 
 No single mechanism explains essential hypertension, but Table 79-2 outlines **nine age-related changes** that elevate BP. Obesity (especially central adiposity), physical inactivity, and a high-sodium diet compound these shifts.
+
+**Age-related vascular changes and hemodynamic effects on blood pressure**
 
 | Physiologic change | Hemodynamic and clinical effect |
 | --- | --- |
@@ -85,7 +91,7 @@ Measure **supine and standing BP** at baseline and every follow-up visit. Nearly
 
 Chapter 79 defines postural hypotension as an SBP fall of **20 mm Hg or more** within several minutes. Consensus criteria add a DBP fall of 10 mm Hg or more within 3 minutes. In the Systolic Blood Pressure Intervention Trial (SPRINT), nearly 10% of candidates were excluded. Their standing SBP fell below 110 mm Hg after 1 minute.
 
-<p class="section-sources">Sources: <a href="?chapter=79#p1219">Hazzard p. 1219</a>, <a href="?chapter=79#p1222">p. 1222</a>; Harrison 22e, pp. 159, 2134–2135, 3880; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11067441/">AHA scientific statement, 2024</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13550040/">Giacona and Vongpatanasin, 2026</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4988796/">Williamson et al., JAMA 2016</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=79#p1219">Hazzard p. 1219</a>, <a href="?chapter=79#p1222">p. 1222</a>; Harrison 22e, pp. 159, 2134–2135, 3880; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11067441/">AHA scientific statement, 2024</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13550040/">Giacona and Vongpatanasin, 2026</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4988796/">Williamson et al. JAMA 2016</a>.</p>
 
 ## Evaluation and secondary causes
 
@@ -108,7 +114,7 @@ Assess target-organ damage, recognizing that normal aging changes can confound t
 
 Document lifestyle habits, including smoking, alcohol, diet, and physical activity. Also record key comorbidities such as dementia, CKD, chronic obstructive pulmonary disease (COPD), and frailty.
 
-<p class="section-sources">Sources: <a href="?chapter=79#p1222">Hazzard pp. 1222–1223</a>; Harrison 22e, pp. 2136–2138, 3011, 3074; <a href="https://pubmed.ncbi.nlm.nih.gov/40658480/">Adler et al., 2025</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13550040/">Giacona and Vongpatanasin, 2026</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=79#p1222">Hazzard pp. 1222–1223</a>; Harrison 22e, pp. 2136–2138, 3011, 3074; <a href="https://pubmed.ncbi.nlm.nih.gov/40658480/">Adler et al. 2025</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13550040/">Giacona and Vongpatanasin, 2026</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-5c4353506d173329433ddcfd">Asked 1x · 2023</a></p>
 
 ## Treatment effectiveness, trials and time to benefit
@@ -116,6 +122,8 @@ Document lifestyle habits, including smoking, alcohol, diet, and physical activi
 Meta-analyses confirm that treating hypertension in older adults is safe. Treatment lowers death by **12% to 25%**, stroke by 35%, and MI by 25%. It also reduces CHF, CKD, and mild cognitive impairment (MCI) events.
 
 Earlier Joint National Committee (JNC) guidelines targeted <140 mm Hg (JNC 7) or <150 mm Hg (JNC 8). Landmark trials later shifted targets toward **below 130 mm Hg**.
+
+**Landmark hypertension trials and targets in older adults**
 
 | Trial | Population & target (mm Hg) | Principal outcome |
 | --- | --- | --- |
@@ -148,6 +156,8 @@ The analysis pooled SPRINT, Cardio-Sis, JATOS, and VALISH. It also included Acti
 
 Intensive SBP lowering reduced **major adverse cardiovascular events (MACE)** by 21%. The hazard ratio (HR) was 0.79 (95% confidence interval [CI] 0.71–0.88).
 
+**Time to benefit for intensive blood pressure lowering**
+
 | MACE avoided (ARR) | Overall TTB (95% CI) | <130 vs <140/150 (STEP, Cardio-Sis) |
 | --- | --- | --- |
 | 1 per 500 (0.002) | 9.1 months (4.0–20.6) | 2.2 months |
@@ -158,7 +168,7 @@ Targeting below 140 versus below 150/160 mm Hg showed no significant reduction (
 
 Intensive lowering suits adults aged 60 or older with **life expectancy exceeding 3 years**. Harms likely outweigh benefits when life expectancy falls below 1 year. Study limitations include underrepresentation above age 80 and missing patient-level covariates in reconstructed curves. Time to harm was unmodeled, and SPRINT serious adverse events emerged 9 months before MACE reduction.
 
-<p class="section-sources">Sources: <a href="?chapter=79#p1223">Hazzard pp. 1223–1224</a> (Figure 79-2), <a href="?chapter=79#p1227">p. 1227</a>; Harrison 22e, pp. 2143, 3880; <a href="https://pubmed.ncbi.nlm.nih.gov/18378519/">Beckett et al., NEJM 2008</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/27195814/">Williamson et al., JAMA 2016</a>; Jaeger et al., 2022; <a href="https://pubmed.ncbi.nlm.nih.gov/39555827/">BPROAD, 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/39819096/">Reboussin et al., 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40258956/">He et al., 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/34491661/">Zhang et al., 2021</a>; <a href="https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2791680">Chen et al., JAMA Intern Med 2022</a> (erratum July 5, 2022).</p>
+<p class="section-sources">Sources: <a href="?chapter=79#p1223">Hazzard pp. 1223–1224</a> (Figure 79-2), <a href="?chapter=79#p1227">p. 1227</a>; Harrison 22e, pp. 2143, 3880; <a href="https://pubmed.ncbi.nlm.nih.gov/18378519/">Beckett et al. NEJM 2008</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/27195814/">Williamson et al. JAMA 2016</a>; Jaeger et al. 2022; <a href="https://pubmed.ncbi.nlm.nih.gov/39555827/">BPROAD, 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/39819096/">Reboussin et al. 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40258956/">He et al. 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/34491661/">Zhang et al. 2021</a>; <a href="https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2791680">Chen et al. JAMA Intern Med 2022</a> (erratum July 5, 2022).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-7faf3ea2990c59570295210c,mcq-dac12cb3fa30972172b47803">Asked 2x · 2023, 2020</a></p>
 
 ## Treatment goals and follow-up
@@ -172,6 +182,8 @@ A goal of 120 mm Hg may be considered for some patients, though age 75 alone doe
 ### Israeli position paper targets (2026, not from Hazzard)
 
 The Israeli Society of Hypertension and Israeli Geriatrics Society avoids targets based on chronological age alone. Instead, it stratifies goals by age, comorbidity, and **activities of daily living (ADL)** function.
+
+**Hypertension treatment thresholds and targets by frailty and age**
 
 | Patient profile | Start threshold (mm Hg) | Target and key rules |
 | --- | --- | --- |
@@ -197,7 +209,7 @@ For **hypertensive encephalopathy**, titrate IV labetalol or nicardipine careful
 
 Reassess stable patients periodically for **step-down** therapy, especially after lifestyle success. The OPTIMISE trial (Optimising Treatment for Mild Systolic Hypertension in the Elderly) studied 569 adults aged 80 or older. Withdrawing one drug from ≥2 agents (SBP <150 mm Hg) was noninferior at 12 weeks (86.4% versus 87.7%). Control remained sustained in 66.3% of patients, with mean SBP 3.4 mm Hg higher.
 
-<p class="section-sources">Sources: <a href="?chapter=79#p1220">Hazzard p. 1220</a>, <a href="?chapter=79#p1223">pp. 1223–1224</a>; Harrison 22e, pp. 2146, 2148; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13550040/">Giacona and Vongpatanasin, 2026</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12356496/">Azizi and Juraschek, 2025</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10539169/">British and Irish Hypertension Society, 2023</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/32453368/">Sheppard et al., JAMA 2020</a>; Israeli Society of Hypertension and Israeli Geriatrics Society position paper, 2026, pp. 3–5, 8.</p>
+<p class="section-sources">Sources: <a href="?chapter=79#p1220">Hazzard p. 1220</a>, <a href="?chapter=79#p1223">pp. 1223–1224</a>; Harrison 22e, pp. 2146, 2148; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13550040/">Giacona and Vongpatanasin, 2026</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12356496/">Azizi and Juraschek, 2025</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10539169/">British and Irish Hypertension Society, 2023</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/32453368/">Sheppard et al. JAMA 2020</a>; Israeli Society of Hypertension and Israeli Geriatrics Society position paper, 2026, pp. 3–5, 8.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-ba95508abaa2e8c6c5b63ba6">Asked 1x · 2025</a></p>
 
 ## Lifestyle modification
@@ -218,7 +230,7 @@ In a meta-analysis of 105 trials, four lifestyle steps each lowered SBP by an av
 
 The Trial of Nonpharmacologic Intervention in the Elderly (TONE) tested sodium and weight reduction. Cutting sodium by 40 mmol/day and weight by 4 kg lowered drug restarts by **30%**. The hazard ratio was 0.69 for sodium reduction and 0.70 for weight loss.
 
-<p class="section-sources">Sources: <a href="?chapter=79#p1224">Hazzard pp. 1224–1225</a> (Table 79-3); Harrison 22e, p. 2142; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13550040/">Giacona and Vongpatanasin, 2026</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/9515998/">Whelton et al., JAMA 1998</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=79#p1224">Hazzard pp. 1224–1225</a> (Table 79-3); Harrison 22e, p. 2142; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13550040/">Giacona and Vongpatanasin, 2026</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/9515998/">Whelton et al. JAMA 1998</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7559bbef5d36d19293f61fdb">Asked 1x · 2023</a></p>
 
 ## Starting drug treatment and antihypertensive classes
@@ -290,7 +302,7 @@ Dihydropyridines cause **peripheral edema** (roughly 10%) and are not recommende
 
 **α1-Blockers** (such as doxazosin) cause postural hypotension. In ALLHAT, doxazosin monotherapy doubled heart-failure hospitalization (relative risk 2.04, 95% CI 1.79–2.32) and stopped early. Restrict monotherapy to men needing relief of benign prostatic hypertrophy (BPH) symptoms, or combine with another agent. Use α1-blockers with caution in patients with LV dysfunction.
 
-<p class="section-sources">Sources: <a href="?chapter=79#p1143">Hazzard p. 1143</a>, <a href="?chapter=79#p1224">pp. 1224–1226</a> (Tables 79-3, 79-4); Harrison 22e, pp. 2122, 2143–2146, 3299 (Table 288-4); <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13550040/">Giacona and Vongpatanasin, 2026</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12356496/">Azizi and Juraschek, 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/36516076/">Ishani et al., NEJM 2022</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12782132/">Gornik et al., 2024</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11103637/">Khorsandi et al., 2024</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/38587241/">Yndigegn et al., NEJM 2024</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40897190/">Rossello et al., Lancet 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/10789664/">ALLHAT, JAMA 2000</a>; Israeli Society of Hypertension and Israeli Geriatrics Society position paper, 2026.</p>
+<p class="section-sources">Sources: <a href="?chapter=79#p1143">Hazzard p. 1143</a>, <a href="?chapter=79#p1224">pp. 1224–1226</a> (Tables 79-3, 79-4); Harrison 22e, pp. 2122, 2143–2146, 3299 (Table 288-4); <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13550040/">Giacona and Vongpatanasin, 2026</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12356496/">Azizi and Juraschek, 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/36516076/">Ishani et al. NEJM 2022</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12782132/">Gornik et al. 2024</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11103637/">Khorsandi et al. 2024</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/38587241/">Yndigegn et al. NEJM 2024</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40897190/">Rossello et al. Lancet 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/10789664/">ALLHAT, JAMA 2000</a>; Israeli Society of Hypertension and Israeli Geriatrics Society position paper, 2026.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-ba95508abaa2e8c6c5b63ba6,mcq-58097bd742d304c155cd4494,mcq-dac12cb3fa30972172b47803">Asked 3x · 2025, 2022, 2020</a></p>
 
 ## Barriers to blood pressure control
@@ -345,7 +357,7 @@ Future priorities include drugs targeting vascular stiffness directly and clarif
 | <120 / <80 mm Hg | Normal blood pressure; cardiovascular risk rises above 115/75 mm Hg | — |
 | 120–129 / <80 mm Hg | Elevated blood pressure; treat with lifestyle modification | — |
 | ~5 mm Hg | SBP drop per lifestyle change (weight, exercise, salt, alcohol) | — |
-| Half usual dose | Starting thiazide dose (e.g., chlorthalidone) in non-diabetic stage 1 | — |
+| Half usual dose | Starting thiazide dose (e.g. chlorthalidone) in non-diabetic stage 1 | — |
 | Age ≥60 years | Avoid first-line β-blockers without a compelling indication | — |
 | SBP <130 mm Hg | General older adult goal; individualize if frail or high comorbidity | — |
 | 150/80 mm Hg | HYVET goal (age ≥80); cut stroke 39%, HF 64%, death 21% | — |
@@ -469,14 +481,13 @@ Past-exam questions linked to this chapter (6):
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch48">Ham's chapter 48: Hypertension</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Measurement and special situations</strong></p>
-<ul>
-<li>Use a cuff bladder covering <strong>75%–100%</strong> of arm circumference (width <strong>50%</strong>), avoid caffeine, smoking, or exercise for <strong>30 minutes</strong>, and deflate at <strong>2 mm Hg/s</strong>. Palpate the radial pulse or inflate <strong>30 mm Hg</strong> above occlusion to avoid an <strong>auscultatory gap</strong>. <span class="hams-cite">(Ham's p. 526)</span></li>
-<li>Suspect renal artery stenosis if creatinine rises <strong>0.5–1 mg/dL</strong> after starting an angiotensin-converting enzyme inhibitor or angiotensin receptor blocker, though medical therapy equals revascularization. Resistant hypertension (uncontrolled on three drugs including a diuretic) is most often non-adherence; the <strong>Osler sign</strong> is unreliable. <span class="hams-cite">(Ham's p. 526)</span></li>
-<li>In hypertensive emergencies, lower mean arterial pressure by at most <strong>25% in hour 1</strong>, reach <strong>≤160/110 mm Hg</strong> by <strong>6 hours</strong>, and normalize over <strong>48–72 hours</strong>. For <strong>aortic dissection</strong>, target systolic pressure <strong>100–120 mm Hg</strong> and heart rate below <strong>60 beats/min</strong> with an intravenous β-blocker first; avoid nitroprusside, hydralazine, and nifedipine. <span class="hams-cite">(Ham's p. 533)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Targets and lifestyle</strong></p>
-<ul>
-<li>The Dietary Approaches to Stop Hypertension (DASH) diet lowers systolic pressure by about <strong>11 mm Hg</strong>, but its high potassium, phosphorus, and protein make it unsuitable in <strong>stage 3–4 chronic kidney disease</strong>. <span class="hams-cite">(Ham's p. 528)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Blood pressure measurement</td><td>Not specified</td><td>Cuff bladder covering <strong>75%–100%</strong> of arm circumference (width <strong>50%</strong>); avoid caffeine, smoking, or exercise for <strong>30 minutes</strong>; deflate at <strong>2 mm Hg/s</strong>. Palpate radial pulse or inflate <strong>30 mm Hg</strong> above occlusion to avoid an <strong>auscultatory gap</strong> (Ham's p. 526)</td></tr>
+<tr><td>Secondary and resistant hypertension</td><td>Not specified</td><td>Suspect renal artery stenosis if creatinine rises <strong>0.5–1 mg/dL</strong> after starting an angiotensin-converting enzyme inhibitor or angiotensin receptor blocker, though medical therapy equals revascularization. Resistant hypertension (uncontrolled on three drugs including a diuretic) is most often non-adherence; the <strong>Osler sign</strong> is unreliable (Ham's p. 526)</td></tr>
+<tr><td>Hypertensive emergencies and dissection</td><td>Not specified</td><td>Lower mean arterial pressure by at most <strong>25% in hour 1</strong>, reach <strong>≤160/110 mm Hg</strong> by <strong>6 hours</strong>, and normalize over <strong>48–72 hours</strong>. For <strong>aortic dissection</strong>, target systolic pressure <strong>100–120 mm Hg</strong> and heart rate below <strong>60 beats/min</strong> with an intravenous β-blocker first; avoid nitroprusside, hydralazine, and nifedipine (Ham's p. 533)</td></tr>
+<tr><td>DASH diet limitations</td><td>Not specified</td><td>Dietary Approaches to Stop Hypertension (DASH) diet lowers systolic pressure by about <strong>11 mm Hg</strong>, but high potassium, phosphorus, and protein make it unsuitable in <strong>stage 3–4 chronic kidney disease</strong> (Ham's p. 528)</td></tr>
+</tbody>
+</table>
 </div>

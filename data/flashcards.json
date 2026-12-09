@@ -2790,7 +2790,7 @@
     "id": "ch65-sertraline-titration",
     "chapter": "65",
     "front": "Sertraline 50 mg has been well tolerated but ineffective in an adherent older patient. What is a reasonable next step?",
-    "back": "Reassess diagnosis and gradually optimize the dose (e.g., 100 mg). No universal effective dose exists; review symptoms and adverse effects after several weeks.",
+    "back": "Reassess diagnosis and gradually optimize the dose (e.g. 100 mg). No universal effective dose exists; review symptoms and adverse effects after several weeks.",
     "page": 1015,
     "anchor": "ch65-titration",
     "questionIds": [
@@ -3349,7 +3349,7 @@
     "id": "ch83-phosphate-control",
     "chapter": "83",
     "front": "A patient with CKD remains hyperphosphatemic on a low-phosphate diet. What targets absorption of dietary phosphate?",
-    "back": "Oral phosphate binders (e.g., calcium acetate, sevelamer) reduce absorption. Restrict calcium-based binders, correct vitamin D deficiency, and follow serial calcium, phosphate, and PTH.",
+    "back": "Oral phosphate binders (e.g. calcium acetate, sevelamer) reduce absorption. Restrict calcium-based binders, correct vitamin D deficiency, and follow serial calcium, phosphate, and PTH.",
     "page": 1280,
     "anchor": "ch83-phosphate-binders",
     "questionIds": [
@@ -6650,7 +6650,7 @@
     "page": 1225,
     "anchor": "exam-p1225-mcq-ba95508abaa2e8c6c5b63ba6",
     "front": "A 75-year-old remains at 165/90 after six months of lifestyle therapy. What is the likely drug requirement?",
-    "back": "Usually two complementary agents at low doses, titrated against seated and standing pressures to avoid orthostasis (e.g., thiazide plus ACE inhibitor).",
+    "back": "Usually two complementary agents at low doses, titrated against seated and standing pressures to avoid orthostasis (e.g. thiazide plus ACE inhibitor).",
     "questionIds": [
       "mcq-ba95508abaa2e8c6c5b63ba6",
       "mcq-d7947f0b3a41155a5df4df97"
@@ -8246,7 +8246,7 @@
     "chapter": "45",
     "page": 675,
     "anchor": "ch45-prolonged-suppression",
-    "front": "Why should scheduled vestibular suppressants (e.g., meclizine, benzodiazepines) be stopped in older adults with chronic dizziness?",
+    "front": "Why should scheduled vestibular suppressants (e.g. meclizine, benzodiazepines) be stopped in older adults with chronic dizziness?",
     "back": "Prolonged use impairs vestibular adaptation and causes anticholinergic/sedative falls and delirium; stopping them for supervised vestibular rehabilitation improves symptoms in 6–8 weeks.",
     "questionIds": [
       "mcq-0711696008f91800aabf06e8",
@@ -11007,7 +11007,7 @@
     "id": "ch46-study-recall-3",
     "chapter": "46",
     "front": "How much tensile strength does healed full-thickness scar tissue retain compared with native tissue?",
-    "back": "Only 40% of native tensile strength, leaving previously healed sites (e.g., prior stage 4 injuries) at persistently increased risk for recurrence. (p682)",
+    "back": "Only 40% of native tensile strength, leaving previously healed sites (e.g. prior stage 4 injuries) at persistently increased risk for recurrence. (p682)",
     "questionIds": [],
     "recallKeys": [
       "46s:recall-3"
@@ -14167,7 +14167,7 @@
     "id": "ch97-study-recall-16",
     "chapter": "97",
     "front": "Which medications most commonly cause hyperprolactinemia in older adults, and which calcium-channel blocker is specifically implicated?",
-    "back": "Antipsychotics, metoclopramide, domperidone, TCAs, opioids, estrogens, and verapamil (other CCBs spared; e.g., phenothiazines, haloperidol, risperidone, clomipramine) block tonic dopaminergic prolactin inhibition. (p1528)",
+    "back": "Antipsychotics, metoclopramide, domperidone, TCAs, opioids, estrogens, and verapamil (other CCBs spared; e.g. phenothiazines, haloperidol, risperidone, clomipramine) block tonic dopaminergic prolactin inhibition. (p1528)",
     "questionIds": [],
     "recallKeys": [
       "97s:recall-16"
@@ -18645,7 +18645,7 @@
     "id": "ch50-study-12",
     "chapter": "50",
     "front": "What should be assessed first when a patient arrives in a wheelchair?",
-    "back": "Screen bed mobility, chair transfers, and assisted standing or walking (e.g., HABAM), then identify barriers to guide restoration versus compensation. (p751)",
+    "back": "Screen bed mobility, chair transfers, and assisted standing or walking (e.g. HABAM), then identify barriers to guide restoration versus compensation. (p751)",
     "questionIds": [],
     "recallKeys": [
       "50s:12"
@@ -18671,7 +18671,7 @@
     "id": "ch50-study-14",
     "chapter": "50",
     "front": "Why can excessive assistance or environmental oversimplification worsen mobility?",
-    "back": "Replacing performable tasks reduces muscle use and practice, causing disuse muscle loss and progressive dependence (e.g., unnecessary power lift chairs or over-helping). (p750)",
+    "back": "Replacing performable tasks reduces muscle use and practice, causing disuse muscle loss and progressive dependence (e.g. unnecessary power lift chairs or over-helping). (p750)",
     "questionIds": [],
     "recallKeys": [
       "50s:14"
@@ -20233,7 +20233,7 @@
     "id": "ch31-study-6",
     "chapter": "31",
     "front": "By which four mechanisms do medications contribute to dysphagia?",
-    "back": "Xerostomia, reduced peristalsis, delayed neuromuscular responses, and esophageal injury (e.g., from anticholinergics, calcium channel blockers, nitrates, antipsychotics, or large pills). (p446)",
+    "back": "Xerostomia, reduced peristalsis, delayed neuromuscular responses, and esophageal injury (e.g. from anticholinergics, calcium channel blockers, nitrates, antipsychotics, or large pills). (p446)",
     "questionIds": [],
     "recallKeys": [
       "31s:6"
@@ -20363,7 +20363,7 @@
     "id": "ch85-study-1",
     "chapter": "85",
     "front": "Which antihypertensive drug class promotes GERD by reducing LES pressure?",
-    "back": "Calcium channel blockers (e.g., amlodipine) reduce LES pressure; PPIs suppress acid without restoring sphincter tone. (p1316)",
+    "back": "Calcium channel blockers (e.g. amlodipine) reduce LES pressure; PPIs suppress acid without restoring sphincter tone. (p1316)",
     "questionIds": [],
     "recallKeys": [
       "85s:1"
@@ -21716,7 +21716,7 @@
     "id": "ch84-study-11",
     "chapter": "84",
     "front": "Which setting should raise suspicion for Ogilvie syndrome?",
-    "back": "Severe illness or pelvic/hip/knee/abdominal surgery causing acute distention without flatus or stool (e.g., stroke, MI, sepsis) in frail, constipated patients. (Ch 87 p1362)",
+    "back": "Severe illness or pelvic/hip/knee/abdominal surgery causing acute distention without flatus or stool (e.g. stroke, MI, sepsis) in frail, constipated patients. (Ch 87 p1362)",
     "questionIds": [],
     "recallKeys": [
       "84s:11"
@@ -24945,7 +24945,7 @@
     "id": "ch66-study-8",
     "chapter": "66",
     "front": "Which medication class is the cornerstone pharmacotherapy for persistent generalized anxiety in an older adult after limited psychotherapy benefit?",
-    "back": "An SSRI or SNRI (e.g., citalopram ≤20 mg/day over age 65) alongside ongoing psychotherapy, offering better safety and tolerability after excluding aggravating drugs. (p1033)",
+    "back": "An SSRI or SNRI (e.g. citalopram ≤20 mg/day over age 65) alongside ongoing psychotherapy, offering better safety and tolerability after excluding aggravating drugs. (p1033)",
     "questionIds": [],
     "recallKeys": [
       "66s:8"
@@ -26206,7 +26206,7 @@
     "id": "ch26-study-recall-2",
     "chapter": "26",
     "front": "To what degree of certainty must causation be shown in a malpractice claim, and what can break the chain of causation?",
-    "back": "Reasonable (not absolute) medical certainty; an unforeseeable, superseding force (e.g., suicide) breaks \"but for\" causation because it independently causes the injury. (p363)",
+    "back": "Reasonable (not absolute) medical certainty; an unforeseeable, superseding force (e.g. suicide) breaks \"but for\" causation because it independently causes the injury. (p363)",
     "questionIds": [],
     "recallKeys": [
       "26s:recall-2"
@@ -26258,7 +26258,7 @@
     "id": "ch26-study-recall-6",
     "chapter": "26",
     "front": "Is spoken express consent legally adequate, and when should a separate signed form be considered?",
-    "back": "Yes, if voluntary, competent, and informed, unless law or accreditation requires writing (e.g., First Schedule); use signed forms for intrusive, risky interventions. (p365)",
+    "back": "Yes, if voluntary, competent, and informed, unless law or accreditation requires writing (e.g. First Schedule); use signed forms for intrusive, risky interventions. (p365)",
     "questionIds": [],
     "recallKeys": [
       "26s:recall-6"
@@ -27806,7 +27806,7 @@
     "id": "ch41-study-5",
     "chapter": "41",
     "front": "What are time to benefit and time to harm, and how do they guide prescribing?",
-    "back": "Intervals until meaningful benefit or adverse effect appear; avoid starting treatments when time to benefit (e.g., 5 years) exceeds likely life expectancy. (p611–613)",
+    "back": "Intervals until meaningful benefit or adverse effect appear; avoid starting treatments when time to benefit (e.g. 5 years) exceeds likely life expectancy. (p611–613)",
     "questionIds": [],
     "recallKeys": [
       "41s:5"
@@ -27871,7 +27871,7 @@
     "id": "ch41-study-10",
     "chapter": "41",
     "front": "What should accompany eliciting a patient's health goals and priorities, and when should they be revisited?",
-    "back": "Pair priorities with feasible tasks, document and share teamwide, and revisit after major changes (e.g., functional decline) to maintain care alignment. (p612–613)",
+    "back": "Pair priorities with feasible tasks, document and share teamwide, and revisit after major changes (e.g. functional decline) to maintain care alignment. (p612–613)",
     "questionIds": [],
     "recallKeys": [
       "41s:10"
@@ -28430,7 +28430,7 @@
     "id": "ch1-study-8",
     "chapter": "1",
     "front": "How do mTORC1 and autophagy act in longevity regulation?",
-    "back": "mTORC1 drives translation and blocks autophagy; inhibiting mTORC1 (e.g., rapamycin) or boosting autophagy (ATG5) extends lifespan, and autophagy is required in invertebrates. (p8)",
+    "back": "mTORC1 drives translation and blocks autophagy; inhibiting mTORC1 (e.g. rapamycin) or boosting autophagy (ATG5) extends lifespan, and autophagy is required in invertebrates. (p8)",
     "questionIds": [],
     "recallKeys": [
       "1s:8"
@@ -28521,7 +28521,7 @@
     "id": "ch1-study-15",
     "chapter": "1",
     "front": "Why do progeroid syndromes provide incomplete models of normal aging?",
-    "back": "Progerias mimic selected aging traits early while omitting others (e.g., Werner lacks Alzheimer/hypertension, adds ~100-fold mesenchymal tumors, and causes malleolar ulcers). (p20)",
+    "back": "Progerias mimic selected aging traits early while omitting others (e.g. Werner lacks Alzheimer/hypertension, adds ~100-fold mesenchymal tumors, and causes malleolar ulcers). (p20)",
     "questionIds": [],
     "recallKeys": [
       "1s:15"
@@ -29067,7 +29067,7 @@
     "id": "ch25-study-12",
     "chapter": "25",
     "front": "What makes a health outcome goal actionable in Patient Priorities Care?",
-    "back": "Values-aligned, specific, realistic, and timely (e.g., mobility to attend church rather than abstract independence), providing concrete clinical targets to guide care. (p356–358)",
+    "back": "Values-aligned, specific, realistic, and timely (e.g. mobility to attend church rather than abstract independence), providing concrete clinical targets to guide care. (p356–358)",
     "questionIds": [],
     "recallKeys": [
       "25s:12"

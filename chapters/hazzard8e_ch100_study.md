@@ -34,6 +34,8 @@ Normal aging and cool limbs slightly prolong MUAP duration and increase polyphas
 
 Biopsy should target a mildly to moderately weak muscle, such as MRC grade 4 of 5. This avoids end-stage tissue. Biopsy diagnostic accuracy for inflammatory myopathy at age 65 years and older approximates that in younger adults.
 
+**Myopathy workup findings versus normal aging pitfalls**
+
 | Modality | Myopathic or inflammatory finding | Normal aging pitfall |
 | :--- | :--- | :--- |
 | Serum enzymes | Elevated CK and aldolase (AST, ALT, LDH secondary) | Enzyme per unit DNA falls, yet elevated CK retains accuracy >65 years |
@@ -55,6 +57,8 @@ Classic **dermatomyositis (DM)** causes subacute symmetric proximal weakness, el
 - **Other skin and nail signs:** facial erythema, poikiloderma (shawl, holster, and V-signs), cuticular hypertrophy, periungual erythema, and dilated or dropped-out capillaries.
 
 **Interstitial lung disease (ILD)** occurs in 20% to 80% of patients with DM. Evaluate cardiopulmonary symptoms with pulmonary function tests (including maximal inspiratory and expiratory pressures) and high-resolution chest computed tomography (CT). Order cardiac MRI when early myocardial involvement is suspected despite a normal echocardiogram. Myocardial disease includes arrhythmia, heart failure, myocarditis, pericarditis, or fibrosis.
+
+**Myositis autoantibody frequencies and key clinical phenotypes**
 
 | Autoantibody | Frequency | Key clinical phenotype |
 | :--- | :--- | :--- |
@@ -91,6 +95,8 @@ Supervised physical therapy and rehabilitation are safe and recommended across a
 
 Older adults with PM or DM have worse outcomes. In a 79-patient cohort (29% aged 65 years or older), malignancy (54%) and bacterial pneumonia (36%) drove deaths.
 
+**Polymyositis and dermatomyositis outcomes by age group**
+
 | Outcome in 79-patient PM/DM cohort | Age >=65 years (29%) | Age <65 years |
 | :--- | :--- | :--- |
 | Esophageal dysfunction | 35% | 16% |
@@ -114,11 +120,13 @@ Serum CK is normal in about 20% and at or below 12 times the upper limit of norm
 
 Standard immunosuppression does not halt progression, accelerates type II fiber atrophy, and may worsen walking decline. Consider immunosuppression only in narrow subgroups with rapid progression and CK above 15 times upper normal or autoimmune overlap. **Rehabilitation is the mainstay**, using prescribed strength training (which does not raise CK) and knee or foot-drop bracing. Dysphagia therapy includes IVIG, esophageal dilation, botulinum toxin, or cricopharyngeal myotomy.
 
-<p class="section-sources">Sources: <a href="?chapter=100#p1589">Hazzard p. 1589</a>, <a href="?chapter=100#p1592">p. 1592–1596</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/36198179/">ProDERM Trial, NEJM 2022</a>; Harrison's Principles of Internal Medicine, 22nd ed., pp. 2910–2916</p>
+<p class="section-sources">Sources: <a href="?chapter=100#p1589">Hazzard p. 1589</a>, <a href="?chapter=100#p1592">p. 1592–1596</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/36198179/">ProDERM Trial, NEJM 2022</a>; Harrison's Principles of Internal Medicine, 22nd ed. pp. 2910–2916</p>
 
 ## Endocrine, metabolic, and infiltrative myopathies
 
 Endocrine, metabolic, and infiltrative disorders are reversible or systemic mimics of primary inflammatory myopathy in older adults. Muscle enzyme profiles, biopsy findings, and treatment response separate these four entities.
+
+**Endocrine and metabolic myopathy profiles and treatments**
 
 | Condition | Clinical and laboratory profile | Course and treatment |
 | :--- | :--- | :--- |
@@ -144,6 +152,8 @@ Older adults face heightened toxic myopathy risk from polypharmacy and age-relat
 ### Lipid-lowering agents and statins
 
 All lipid-lowering agents except bile acid sequestrants (resins) and plant sterols can cause myalgia or myopathy. Fibrates carry higher risk in renal impairment or with statins. Median onset is 6 months (up to 4 years), and self-limited myopathy resolves 2 to 3 months after stopping. **Discontinue the statin** if CK exceeds 10 times the upper limit of normal.
+
+**Statin muscle syndromes by CK level and frequency**
 
 | Statin muscle syndrome (Hazzard) | CK finding | Reported frequency |
 | :--- | :--- | :--- |
@@ -176,6 +186,8 @@ Long-term **hydroxychloroquine (HCQ)** use (6 months to 21 years; median age 66 
 ## Late-onset muscular dystrophies, mitochondrial, and paraspinal myopathies
 
 Three late-onset proximal dystrophies show normal or mild CK elevation, nonspecific myopathic EMG, and nondiagnostic biopsy. Of this trio, only **oculopharyngeal muscular dystrophy (OPMD)** typically presents in older adults, usually in the fifth to sixth decade.
+
+**Late-onset muscular dystrophy genetics and clinical features**
 
 | Dystrophy | Inheritance and genetics | Key clinical features |
 | :--- | :--- | :--- |
@@ -210,6 +222,8 @@ Musculoskeletal ultrasound shows subdeltoid bursitis, biceps tenosynovitis, and 
 Elevated **erythrocyte sedimentation rate (ESR)** or C-reactive protein (CRP) occurs in at least 80% to 90% of patients. ESR exceeds 40 mm/h and often reaches 100 mm/h. Normochromic normocytic anemia appears in two-thirds, and abnormal liver tests appear in up to one-third. Rheumatoid factor (RF), anticyclic citrullinated peptide (anti-CCP), and antinuclear antibody (ANA) are negative, with normal serum CK.
 
 The **2012 EULAR/ACR provisional criteria** require age 50 years or older, bilateral shoulder aching, and abnormal CRP or ESR. Without ultrasound, classification requires at least 4 of 6 points (68% sensitivity, 78% specificity). With ultrasound, classification requires at least 5 of 8 points (66% sensitivity, 81% specificity).
+
+**2012 EULAR/ACR polymyalgia rheumatica scoring criteria**
 
 | 2012 EULAR/ACR additional criterion | Points |
 | :--- | :--- |
@@ -246,6 +260,8 @@ GCA causes ischemic, constitutional, and large-vessel symptoms. Large-vessel vas
 **Anterior ischemic optic neuropathy (AION)** is the commonest ocular lesion. It produces a chalky white edematous optic disc acutely and disc cupping later. Warning signs are amaurosis fugax, postural visual changes, and diplopia; vision lost beyond a few hours rarely recovers.
 
 Physical examination is abnormal in up to two-thirds of patients. Decreased temporal pulse (46%) exceeded scalp tenderness (27%), while swollen or nodular arteries (20%) equaled large-artery bruits (20%).
+
+**Giant cell arteritis findings and positive likelihood ratios**
 
 | Clinical finding or combination | Positive likelihood ratio (LR+) |
 | :--- | :--- |
@@ -466,10 +482,12 @@ Provide osteoporosis prophylaxis to all patients. Consider *Pneumocystis jirovec
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch40">Ham's chapter 40: Arthritis and Related Disorders</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Polymyalgia rheumatica and giant-cell arteritis</strong></p>
-<ul>
-<li>In polymyalgia rheumatica, bilateral subacromial-subdeltoid bursitis and bilateral biceps tenosynovitis on ultrasound or magnetic resonance imaging are the most characteristic findings. In giant cell arteritis, temporal and axillary artery ultrasound and large-vessel imaging increasingly replace temporal artery biopsy. <span class="hams-cite">(Ham's p. 423)</span></li>
-<li>In polymyalgia rheumatica, Ham's uses prednisone <strong>15–20 mg</strong> daily and notes relapse is likelier in women, with erythrocyte sedimentation rate above <strong>40 mm/h</strong>, or with peripheral arthritis; sarilumab is approved for refractory disease. <span class="hams-cite">(Ham's p. 427)</span></li>
-<li>In giant cell arteritis, give intravenous glucocorticoids first for transient or permanent visual loss, diplopia, transient ischemic attack, or stroke. Consider <em>Pneumocystis</em> and osteoporosis prophylaxis; optimal tocilizumab duration remains unknown given long-term aortic aneurysm risk. <span class="hams-cite">(Ham's p. 427)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>PMR and GCA imaging</td><td>Not specified</td><td>PMR: bilateral subacromial-subdeltoid bursitis and bilateral biceps tenosynovitis on ultrasound or magnetic resonance imaging are most characteristic. GCA: temporal and axillary artery ultrasound and large-vessel imaging increasingly replace temporal artery biopsy (Ham's p. 423)</td></tr>
+<tr><td>PMR therapy and relapse</td><td>Not specified</td><td>Prednisone <strong>15–20 mg</strong> daily; relapse likelier in women, with erythrocyte sedimentation rate above <strong>40 mm/h</strong>, or with peripheral arthritis; sarilumab approved for refractory disease (Ham's p. 427)</td></tr>
+<tr><td>GCA glucocorticoids and prophylaxis</td><td>Not specified</td><td>Intravenous glucocorticoids first for transient or permanent visual loss, diplopia, transient ischemic attack, or stroke. Consider <em>Pneumocystis</em> and osteoporosis prophylaxis; optimal tocilizumab duration remains unknown given long-term aortic aneurysm risk (Ham's p. 427)</td></tr>
+</tbody>
+</table>
 </div>

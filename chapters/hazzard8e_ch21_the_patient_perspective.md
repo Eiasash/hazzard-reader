@@ -50,7 +50,6 @@ Despite widespread concerns about developing dementia and engagement in strategi
 
 *TABLE 21-1 ■ NATIONAL POLL ON HEALTHY AGING, RESPONDENT DEMOGRAPHICS (n = 2023)<sup>a</sup>*
 
-
 it, just 5% of all adults aged 50 to 64, and 10% among those with a family history of dementia, reported having ever discussed dementia prevention with their physician. Such conversations could be vital opportunities for older adults to have their concerns addressed by using more evidence-based approaches to preventing or delaying cognitive decline. For example, there is such evidence for regular physical activity, controlling diabetes, quitting smoking, managing hypertension, and addressing hearing loss. In contrast, no major research studies support the effectiveness of supplements to enhance memory. The poll findings suggest that many adults aged 50 to 64 could benefit from discussing these strategies with their doctors to address their concerns about future memory loss.
 
 ### Medication Review
@@ -89,13 +88,11 @@ A quarter of older adults did not try to take less pain medication and half did 
 
 *FIGURE 21-1. Opioids. (Courtesy from National Poll on Healthy Aging. University of Michigan [https://www.healthyagingpoll.org/reports-more/report/older-adults-experiences-opioid-prescriptions](<https://www.healthyagingpoll.org/reports-more/report/older-adults-experiences-opioid-prescriptions>).)*
 
-
 <a id="p290"></a>**[p. 290]**
 
 ![Figure 21-2](hazzard8e_ch21_figure-21-2_p290.webp)
 
 *FIGURE 21-2. Marijuana. (Courtesy from National Poll on Healthy Aging. University of Michigan [https://www.healthyagingpoll.org/reports-more/report/older-adults-perspective-medical-marijuana](<https://www.healthyagingpoll.org/reports-more/report/older-adults-perspective-medical-marijuana>).)*
-
 
 while minimizing the risks of opioid medications. Since there are effective nonopioid medication and nonmedication strategies to treat pain for a variety of conditions, the opioids should not be the first-line treatment for most pain conditions.
 
@@ -129,7 +126,6 @@ Although urinary incontinence is common among older women, embarrassment about u
 
 *FIGURE 21-3. Sexual health. (Courtesy from National Poll on Healthy Aging. University of Michigan [https://deepblue.lib.umich.edu/bitstream/handle/2027.42/143212/NPHA-Sexual-Health-Report_050118_final.pdf?sequence=1&isAllowed=y](<https://deepblue.lib.umich.edu/bitstream/handle/2027.42/143212/NPHA-Sexual-Health-Report_050118_final.pdf?sequence=1&isAllowed=y>).)*
 
-
 that incontinence is a normal part of aging may prevent women from seeking treatment. In March 2018, the NPHA asked women aged 50 to 80 about their experiences with urinary incontinence and related discussions with their doctors.
 
 Nearly half of older women (46%) reported urinary incontinence in the past year. Of women reporting urinary incontinence, 41% described leakage as a problem, and 31% had leakage episodes almost daily. The most common strategies used to manage urinary incontinence are summarized in Figure 21-4. Overall, 34% of older women who experienced incontinence said they spoke to their doctor about urinary leakage (28% for those aged 50–64 and 44% among those aged 65–80). Women who viewed incontinence as a
@@ -137,7 +133,6 @@ Nearly half of older women (46%) reported urinary incontinence in the past year.
 ![Figure 21-4](hazzard8e_ch21_figure-21-4_p291.webp)
 
 *FIGURE 21-4. Urinary incontinence. (Courtesy from National Poll on Healthy Aging. University of Michigan [https://www.healthyagingpoll.org/reports-more/report/urinary-incontinence-inevitable-part-aging](<https://www.healthyagingpoll.org/reports-more/report/urinary-incontinence-inevitable-part-aging>).)*
-
 
 <a id="p292"></a>**[p. 292]**
 
@@ -193,7 +188,6 @@ Patient portals have become the preferred form of communication with patients fo
 
 *FIGURE 21-5. Telehealth. (Courtesy from National Poll on Healthy Aging. University of Michigan [https://www.healthyagingpoll.org/reports-more/report/telehealth-use-among-older-adults-and-during-covid-19](<https://www.healthyagingpoll.org/reports-more/report/telehealth-use-among-older-adults-and-during-covid-19>).)*
 
-
 <a id="p294"></a>**[p. 294]**
 
 Interestingly, there were similar rates of portal use for those aged 50 to 64 (52%) and 65 to 80 (49%). Older adults aged 65 to 80 identified technology barriers and lack of comfort as key reasons for not setting up a portal. In contrast, adults aged 50 to 64 report few specific barriers, but simply reported not taking the time to set one up. Eliminating barriers to setup and use of patient portals, while maintaining the option to continue telephone communication, may be the appropriate strategy to meet the varied needs of older adults.
@@ -242,7 +236,6 @@ Ageism is prevalent, and older adults may experience ageism in their day-to-day 
 
 *FIGURE 21-6. Advance care planning. (Courtesy from National Poll on Healthy Aging. University of Michigan [https://www.healthyagingpoll.org/reports-more/report/older-adults-experiences-advance-care-planning](<https://www.healthyagingpoll.org/reports-more/report/older-adults-experiences-advance-care-planning>).)*
 
-
 different forms of everyday ageism, positive views on aging, and health. The nine forms of ageism explored through this poll were organized into three categories: (1) exposure to ageist messages, (2) ageism in interpersonal interactions, and (3) internalized ageism (personally held beliefs about aging and older people), as summarized in Table 21-2.
 
 Two in five older adults (40%) reported often or sometimes experiencing three or more (out of the nine) forms of everyday ageism. Experiencing three or more forms was more common among those aged 65 to 80 as compared to those aged 50 to 64 (49% vs 35%), women compared to men (43% vs 38%), and those with annual household incomes below $60,000 compared to those with higher incomes (50% vs 33%). Being retired and living in a rural area were also associated with experiencing more forms of ageism.
@@ -254,7 +247,6 @@ Notably, older adults with positive views on aging reported experiencing fewer f
 ![Table 21-2](hazzard8e_ch21_table-21-2_p295.webp)
 
 *TABLE 21-2 ■ NINE FORMS OF EVERYDAY AGEISM AND THEIR PREVALENCE AMONG ADULTS AGED 50–80<sup>a</sup>*
-
 
 <a id="p296"></a>**[p. 296]**
 
@@ -284,13 +276,11 @@ More than one in five of older adults (22%) had experienced an emergency or disa
 
 *FIGURE 21-7. Food insecurity. (Courtesy from National Poll on Healthy Aging. University of Michigan [https://www.healthyagingpoll.org/reports-more/report/how-food-insecurity-affects-older-adults](<https://www.healthyagingpoll.org/reports-more/report/how-food-insecurity-affects-older-adults>).)*
 
-
 <a id="p297"></a>**[p. 297]**
 
 ![Figure 21-8](hazzard8e_ch21_figure-21-8_p297.webp)
 
 *FIGURE 21-8. Emergency planning. (Courtesy from National Poll on Healthy Aging. University of Michigan [https://www.healthyagingpoll.org/reports-more/report/emergency-planning-among-older-adults](<https://www.healthyagingpoll.org/reports-more/report/emergency-planning-among-older-adults>).)*
-
 
 reported experiencing at least one such event during their lifetime. As shown in Figure 21-8, among older adults who required essential medications or health supplies, 82% had a 7-day supply of medication and 72% had a 7-day supply of health supplies, but only half reported having a 7-day supply of food and water. Among the 9% of respondents who used essential medical equipment that requires electricity, 25% had an alternative power source. Less than half had signed up for emergency alerts or had spoken to family or friends about an evacuation plan (see Figure 21-8).
 
@@ -318,7 +308,6 @@ Family caregivers play a vital role in providing support to older adults living 
 
 *FIGURE 21-9. Pets. (Courtesy from National Poll on Healthy Aging. University of Michigan [https://www.healthyagingpoll.org/reports-more/report/how-pets-contribute-healthy-aging](<https://www.healthyagingpoll.org/reports-more/report/how-pets-contribute-healthy-aging>).)*
 
-
 Overall, 7% of poll respondents (n = 148) identified as a caregiver of a person age 65 or older with dementia, Alzheimer disease, or another cognitive impairment. The majority of caregivers (62%) were women; 60% provided care to a parent, 19% to a spouse, and 21% to another relative, friend, or neighbor. Most caregivers (60%) have been providing care for 1 to 5 years and 29% have been doing so for 5 years or more. Nearly half of caregivers (45%) were employed in addition to having caregiving responsibilities.
 
 Most caregivers (85%) reported they find caregiving rewarding (45% very rewarding and 40% somewhat rewarding). A slightly lower percentage (78%) said they find caregiving to be stressful (19% very stressful and 59% somewhat stressful) and 62% reported they find caregiving both stressful and rewarding. Overall, 27% of caregivers had used caregiving resources in the past year such as self-help resources, family therapy, classes or trainings, support groups, and/or respite care; 41% of those who had not used any caregiving resources indicated an interest in using them.
@@ -340,7 +329,6 @@ As shown in Figure 21-10, in June 2020, more than half of older adults reported 
 ![Figure 21-10](hazzard8e_ch21_figure-21-10_p299.webp)
 
 *FIGURE 21-10. Loneliness. (Courtesy from National Poll on Healthy Aging. University of Michigan [https://www.healthyagingpoll.org/reports-more/report/loneliness-among-older-adults-and-during-covid-19-pandemic](<https://www.healthyagingpoll.org/reports-more/report/loneliness-among-older-adults-and-during-covid-19-pandemic>).)*
-
 
 (once a week or less) with family, friends, or neighbors from outside the home, compared to one-quarter in 2018. When comparing their feelings in June 2020 to before the pandemic, about half of adults age 50 to 80 (48%) felt more isolated, 8% felt less isolated, and 44% reported feeling the same level of isolation.
 
@@ -373,7 +361,6 @@ Since 2017, the University of Michigan NPHA has provided a unique vehicle to amp
 We acknowledge the support of Dianne Singer, MPH (production manager), and Matthias Kirch, MA (lead data analyst), of the University of Michigan National Poll on Healthy Aging. We also acknowledge Emily Smith, MA (multimedia designer).
 
 ## FURTHER READING
-
 
 - Agochukwu-Mmonu N, Malani PN, Wittmann D, et al. Interest in sex and conversations about sexual health with health care providers among older U.S. adults. Clin Gerontol. 2021;44(3):299–306.
 
