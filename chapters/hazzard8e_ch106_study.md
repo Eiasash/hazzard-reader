@@ -741,7 +741,7 @@ Simple cystitis is <strong>confined to the bladder</strong>, whereas complicated
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
 <h3 id="hams-ch49">Ham's chapter 49: Infectious Diseases</h3>
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
@@ -757,4 +757,29 @@ Isolated mental change bacteremia | 0.7% | Ham's 8e, p. 540
 Mental change + leukocytosis/instability (≤) | 2% | Ham's 8e, p. 540
 Nursing-home fevers with urinary source | 10% | Ham's 8e, p. 540
 Febrile catheterized patients with bacteremia | 50% | Ham's 8e, p. 540</code></pre>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch49_table-49-2_f4b9b992.webp" alt="Table 49.2"><figcaption>Table 49.2 (Ham's p. 541)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Bacteriuria, pyuria and fever · pp. 539–540</strong></p>
+<ul>
+<li>A negative urinalysis for pyuria is 99% predictive that bacteriuria, and hence UTI, is not present.</li>
+<li>While isolated fever in nursing home residents is a concern, only 10% of febrile episodes are associated with a urinary source, so alternative causes of infection should also be sought.</li>
+<li>A large multicenter cohort study recently compared rates of bacteremia in almost 12,000 hospitalized patients with bacteriuria who received antibiotics versus those that did not.</li>
+<li>Of those that had altered mental status but no physical signs of infection, bacteremia occurred in 0.7% of patients.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Treating urinary infection · pp. 540–541</strong></p>
+<ul>
+<li>In men with acute bacterial prostatitis, 2–4 weeks of oral Pyelonephritis/Uncomplicated UTI (Women) Febrile Cystitis (Men) Complicated UTI Obtain a urine culture Check renal function • Hospitalize if unable to take oral medications Ciprofloxacin 500 mg BID × 7 days Levofloxacin 750 mg QD × 7 days TMP/SMZ DS BID × 14 days β-lactam 10–14 days (less efficacious) + ceftriaxone IV or IM as first dose bAvoidifearlypyelonephritissuspected.</li>
+<li>For patients with short-term catheters in whom the catheter is removed and there are no upper tract symptoms, 3 days of antibiotic treatment may be sufficient.</li>
+<li>Some recommend 5–7 days if the patient is not severely ill and the clinical response is prompt.</li>
+<li>Longer duration of therapy from 10 to 14 days is recommended for a delayed response (Box 49.1).</li>
+<li>Use of antimicrobial agents that penetrate prostatic tissue (quinolones, trimethoprimsulfamethoxazole, and fosfomycin) is recommended.</li>
+<li>For a patient with frequent and transient episodes of mental status changes that do not meet criteria for delirium, a trial of IV fluids to treat dehydration and promote urinary tract flushing could be considered.</li>
+<li>Alternatively, a trial of empiric antibiotics could be started, but stopped at 72 hours if the urine culture is negative, the patient does not improve on empiric therapy, or another diagnosis becomes evident.</li>
+<li>Empiric treatment of bacteriuria related to chronic indwelling urinary catheters should be started if fever or hemodynamic instability are present without another focus evident.</li>
+<li>A randomized trial found that nursing homes that used this algorithm had similar outcomes and reduced antibiotic use compared with nursing homes that were randomized to usual care.</li>
+<li>Second-line treatment oral options (women only) Quinolones IVIntravenous;TMP/SMZDStrimethoprim-sulfamethoxazoledouble-strength. aDosingisbasedoncreatinineclearancegreaterthanorequaltocc/min. and if institutional antibiogram data or recent urine culture results are available within the past 6–14 months.</li>
+<li>In two-thirds of instances where urine cultures were obtained, most patients had relapse with the same organism and resistance pattern.</li>
+<li>In addition, ultrasound or computerized tomography (CT) should be considered if fever or bacteriuria fails to improve on appropriate therapy or if the patient has recurrent UTI to rule out the presence of obstruction or abscess.</li>
+<li>Routine catheter changes or irrigation with antimicrobial agents are not effective in preventing infection.</li>
+</ul>
 </div>

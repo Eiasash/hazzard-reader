@@ -546,3 +546,47 @@ Related organ-specific oncology past-exam questions:
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+<h3 id="hams-ch41">Ham's chapter 41: Geriatric Oncology</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch41_figure-41-1_943d9664.webp" alt="Figure 41.1"><figcaption>Figure 41.1 (Ham's p. 431)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Frailty and outcomes · p. 430</strong></p>
+<ul>
+<li>A systematic review and metaanalysis analyzed more than 70 studies, which demonstrated that frail patients are considered three times more likely on average to die within 30 days following surgery, and twice as likely to be discharged to facilities other than their homes, have prolonged hospital stays, and have complications postoperatively.The GA, as described previously, has shown to have a direct correlation with surgical outcomes in the literature.</li>
+<li>A systematic review of seven studies concluded that impairments in basic and instrumental activities of daily living, as well as cognitive impairment, are associated with complications postoperatively.An additional study showed that the GA is associated with favorable 6 month postoperative mortality.</li>
+<li>A previously conducted systematic review showed that frail patients are almost five times more likely to experience intolerance to treatment in comparison to fit patients undergoing cancer treatment.A study of women aged 65 and older with breast cancer showed that women evaluated as fit were more likely to be offered and receive hormonal treatment and three times less likely to experience mortality due to breast cancer.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Performance status and triage · p. 430</strong></p>
+<ul>
+<li>The performance scale is on a scale of 0–5, with a score less than 2 equaling good performance.The score is based on activity level and the ability to carry out work or self-care.</li>
+<li>In comparison, the KPS scale is between 0 and100, with equal to or greater than 80 regarded as good performance. Zero in this scale is defined as death, and 100 is normal activity.</li>
+<li>These scales also do not fully encompass the complete GA, taking into account other • Fig. 41.1A decision tree for staging the aging.</li>
+<li>VES-13 Gait cognition syndromes Negative: Positive: refer for CGA no CGA Negative: treatment limited Healthy: usual care by comorbidities comorbidities in older adults or cognitive impairments (see Fig. 41.1).</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Cancer screening · p. 431</strong></p>
+<ul>
+<li>It has been estimated that 40%–60% of screening detected prostate cancers were cases of overdiagnosis.</li>
+<li>ACS recommends women over 55 to have biennial screening if their life expectancy is more than 10 years without an age cutoff to discontinue screening.USPSTF recommends biennial for women aged 55–74, and suggests that there is not sufficient evidence to support screening women &gt;75 years old and that current evidence is insufficient regarding screening.</li>
+<li>Screening with mammography has shown potential benefit in older women in some observational studies, particularly in the detection of earlier-stage breast cancer and reduced breast cancer mortality.However, this can be subject to lead time or length time bias rather than being a benefit of cancer screening.</li>
+<li>The ACS for colorectal cancer (CRC) screening recommends routine screening starting at age 45, with screening continuing until age 75 for individuals with &gt;10-year life expectancy.For adults aged 76–85, clinicians discourage screening for individuals older than 85 years.</li>
+<li>Studies have shown that CRC screening has the greatest potential for benefit in older adults who have never undergone screening, considered fit to undergo treatment of CRC, and/or have at least a 10-year life expectancy.</li>
+<li>In these patients, prior to performing a fecal occult blood test (FOBT) or fecal immunohistochemical test (FIT), it is important to discuss risks of false positives and if they are willing to undergo colonoscopy if the result is positive.Undergoing a colonoscopy can pose challenges for older adults including the burden of bowel prep, undergoing sedation with anesthesia in the presence of more comorbid conditions, and the need for transportation.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Comorbidity and polypharmacy · pp. 432–433</strong></p>
+<ul>
+<li>For example, patients with diabetes have been observed to have higher rates of overall mortality and cancer recurrence.Similarly, cardiovascular comorbidities can increase the risk of mortality in patients undergoing certain cancer treatments, such as neoadjuvant hormonal therapy for prostate cancer.</li>
+<li>A pilot study demonstrated that using a combination of the Beers Criteria, Screening Tool to Alert doctors to Right Treatment/Screening Tool of Older Persons’ Prescriptions (STOPP/START), and the Medication Appropriateness Index can identify and de-prescribe potentially inappropriate medications, leading to symptom reduction and cost savings.</li>
+<li>This approach has been shown to reduce clinically significant drug-related problems and is cost-effective.</li>
+<li>This approach includes evaluating vulnerabilities such as polypharmacy and providing tailored management recommendations, which have been shown to reduce serious chemotherapy-related toxic effects and falls.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Supportive care and decisions · pp. 432–434</strong></p>
+<ul>
+<li>If a patients’ predicted life span is shorter than the timing of cancer recurrence, utilizing adjuvant treatment will have limited benefit.This is one example of careful decisionmaking, which is necessary in every aspect of cancer treatment in older adults.</li>
+<li>Integrative approaches, such as relaxation techniques, yoga, and psychoeducation, can also be beneficial in managing anxiety and depression associated with cancer.It is important to routinely screen for psychosocial risk factors and provide appropriate mental health services, especially during critical treatment and diagnostic junctures.</li>
+<li>It is crucial to address the unique risks faced by elderly cancer patients, such as untreated pain, depression, and a higher likelihood of suicide compared to younger patients.CGA is essential to evaluate baseline cognition, nutritional status, and physical function, which can guide discussions about goals of care and end-of-life planning.</li>
+<li>The ASCO recommends discussing prognosis, documenting a surrogate decision maker, and encouraging the completion of advance directives early, as many patients with advanced cancer may experience altered mental status that limits their decision-making capacity.It is also important to explore patient goals and values, recognizing that these may change over time due to disease progression and treatment-related factors.</li>
+</ul>
+</div>

@@ -448,7 +448,34 @@ Minimally invasive office ablation (sclerotherapy, chemical sealing, or thermal 
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+<h3 id="hams-ch33">Ham's chapter 33: Pressure Injury and Other Skin Ulcers</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch33_figure-33-5_b212f9cb.webp" alt="Figure 33.5"><figcaption>Figure 33.5 (Ham's p. 345)</figcaption></figure>
+<figure><img src="hams8e_ch33_figure-33-6_1baafe03.webp" alt="Figure 33.6"><figcaption>Figure 33.6 (Ham's p. 346)</figcaption></figure>
+<figure><img src="hams8e_ch33_figure-33-7_4aa8e33a.webp" alt="Figure 33.7"><figcaption>Figure 33.7 (Ham's p. 346)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Venous leg ulcers · pp. 344–345</strong></p>
+<ul>
+<li>These wounds are open skin lesions, most commonly found on the distal 1/3 of the lower leg, from the mid-calf to just below the ankles.</li>
+<li>Other symptoms that may be present are telangiectasis, corona phlebectatica (abnormally dilated veins around the ankle and foot), atrophic blanche (atrophic and white scarring), Wagner grade 2 Deep ulcer extending to ligament, tendon, joint capsule, bone, or deep fascia without abscess or osteomyelitis • Fig.33.5Bottlelegdeformitywithvenousdisease. lipodermatosclerosis, and inverted champagne-bottle deformity of the leg (Fig. 33.5).</li>
+<li>Other diseases that lead to ulcers on the lower leg are malignancy, pyoderma gangrenosum, vasculitis, sickle cell disease, and calciphylaxis.</li>
+<li>The cut-off point for contraindication of compression in arterial disease is often quoted at ABIs of 0.8; however, many randomized controlled trials (RCTs) use a cut-off point of 0.9.</li>
+<li>As venous insufficiency is a chronic disease, compression is a lifelong management technique.</li>
+<li>Like pressure injuries, venous ulcers must be cleansed with a nontoxic substance to minimize damage to the viable tissue; hypochlorous acid is preferred due to its antimicrobial properties.</li>
+<li>A Cochrane review for dressings and topical treatments for VLUs found sucralfate and silver dressings increased the probability of healing.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Arterial ulcers · pp. 345–346</strong></p>
+<ul>
+<li>The 5-year mortality after an arterial ulcer diagnosis is noted as high as 55%.</li>
+<li>In the octogenarian, a diagnosis of chronic limbthreatening ischemia (CLTI) frequently represents a terminal event because the pathophysiology of the disease, coupled with comorbidities and predisposing risk factors, negatively affects outcomes regardless of intervention.</li>
+<li>A common method of measurement uses a 10–12 cm sphygmomanometer cuff placed just above the ankle and a Doppler instrument used to measure the systolic pressure of the posterior tibial and dorsalis pedis arteries of each leg (see Fig. 33.7).</li>
+<li>A normal ABI value is between 1.0 and 1.4, indicating healthy blood flow in the legs; an ABI value below 0.9 suggests the presence of peripheral arterial disease (PAD), meaning narrowed arteries in the legs.</li>
+<li>ABIs above 1.4 could indicate stiff arteries due to conditions like diabetes or advanced age.</li>
+<li>From a systemic perspective, a reduced ABI is a potent predictor of the risk of future cardiovascular events.</li>
+<li>Therefore, the presence of an arterial ulcer is an indication for surgical revascularization inter-vention; thus, prompt referral to vascular surgery or interventional radiology should be considered.</li>
+<li>Any debridement is contraindicated due to the lack of ability to heal the original wound or the debrided wound.</li>
+<li>Debridement of arterial ulcers may further increase ischemia and lead to the formation of a larger ulcer.</li>
+</ul>
 <h3 id="hams-ch54">Ham's chapter 54: Peripheral Vascular Disease</h3>
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
@@ -458,4 +485,60 @@ Minimally invasive office ablation (sclerotherapy, chemical sealing, or thermal 
 <tr><td>Asymptomatic carotid repair threshold</td><td>Asymptomatic CEA above <strong>70%–80%</strong> stenosis; risk <strong>&lt;3%</strong>, life expectancy <strong>&gt;5 years</strong> (p. 1214)</td><td>Accepts asymptomatic repair above <strong>60%</strong> stenosis if procedural risk <strong>≤3%</strong> and life expectancy <strong>&gt;5 years</strong> (Ham's p. 595)</td></tr>
 </tbody>
 </table>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Carotid stenosis · pp. 592–595</strong></p>
+<ul>
+<li>Symptoms not usually associated with carotid disease are vertigo, ataxia, diplopia, nausea, vomiting, decreased consciousness, and generalized weakness.</li>
+<li>Carotid auscultation for bruit is a classic finding, but its absence does not rule out potentially significant carotid disease.</li>
+<li>For patients evaluated in an office setting, it should be the initial study to identify patients with disease.</li>
+<li>Used in specific circumstances for carotid artery evaluation, magnetic resonance angiography tends to overestimate the degree of stenosis, is limited by cost and availability, and often cannot be used with any implanted ferrous devices although centers now have protocols for MRI in patients with implantable defibrillators and pacemakers.</li>
+<li>The United States Preventive Services Task Force (USPSTF) specifically recommends against screening for asymptomatic carotid disease.</li>
+<li>However, patients who may benefit from imaging include patients age &gt;60 years with one or more risk factors, such as hypertension and coronary artery disease (CAD), current smoker, a first-degree relative with history of stroke, or if they may be undergoing a planned coronary artery bypass grafting procedure.</li>
+<li>Screening is not recommended for patients based solely on presence of an abdominal aortic aneurysm (AAA), presence of a carotid bruit, or prior head and neck radiotherapy.</li>
+<li>3 months are at greatest risk for future stroke, and this warrants further workup for extracranial carotid disease.</li>
+<li>Surgical correction of stenosis is performed for patients with symptomatic stenosis &gt;50% or in asymptomatic patients with stenosis of 70% to 99%.</li>
+<li>In general, medical management is reserved for low-grade stenosis (&lt;50%) in asymptomatic patients.</li>
+<li>In symptomatic patients with lesions &gt;70%, CEA has been shown to reduce stroke risk to 13% over 5 years from 28% when compared with medical management alone.</li>
+<li>Patients are monitored overnight in the hospital often in the intensive care unit and can be discharged the following day barring any complications or concerns.Somewhat counterintuitively, multiple trials have confirmed CEA is preferred compared to stenting for patients older than 75 years due to the decreased stroke risk, which requires careful preoperative assessment and management of potential concomitant coronary disease.</li>
+<li>Additionally, myocardial infarction was lowest in the TCAR cohort.</li>
+<li>The much anticipated CREST-2 Trial results demonstrated benefits of carotid stenting over medical management alone for asymptomatic disease.Historically, CAS was reserved for patients with specific anatomical and clinical features.</li>
+<li>All patients with documented carotid disease should be on a high-potency statin regardless of their cholesterol levels.</li>
+<li>For asymptomatic patients, combination of aspirin and clopidogrel offered no benefit in large trials.</li>
+<li>Dual antiplatelet agents are recommended for patients with noncardioembolic ischemic stroke or TIA associated with carotid atherosclerosis.</li>
+<li>Accepted 30-day stroke and death risk is about 3% or lower for patients with &gt;60% stenosis and who are expected preoperatively to live &gt;5 years.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Abdominal aortic aneurysm · pp. 595–596</strong></p>
+<ul>
+<li>AAAs between 3.0 and 3.9 cm are detected only 29% of the time, whereas an AAA &gt;5.0 cm can be detected 76% of the time.</li>
+<li>Screening The USPSTF recommends an ultrasound for screening of men aged 65–75 years who have ever smoked.</li>
+<li>Unfortunately, this document does not give any guidance for women who have smoked, but most professional societies recommend screening during the same age range.</li>
+<li>The SVS recommends surveillance imaging at 3-year intervals for patients with AAA sized 3.0–3.9 cm, 12-month intervals for patients with an AAA 4.0–4.9 cm in diameter, and 6-month intervals for patients with an AAA diameter 5.0–5.4 cm. Treatment for AAA is specifically aimed at reducing a patient’s risk of rupture and resulting death.</li>
+<li>Aneurysms can be expected to grow between 0.1 and 0.4 cm per year; they rarely stay the same size.</li>
+<li>It is generally accepted that AAAs &gt;5.5 cm for men and &gt;5.0 cm for women have a high enough yearly risk for rupture that surgical intervention is indicated on an elective basis.</li>
+<li>Any AAA that enlarges 0.5 cm in 6 months or 1 cm in 12 months, regardless of size, is also an indication for surgical repair.</li>
+<li>Unfortunately, there are no specific medications indicated for management of small AAAs as the most recent randomized trial for the use of doxycycline, which was effective in the lab, did not show any benefit in slowing AAA growth in humans.Several trials are underway to explore additional therapeutic options to slow or potentially halt aneurysm growth.</li>
+<li>In spite of these perioperative benefits, numerous studies have not shown any improvement in quality of life or long-term morbidity and mortality.</li>
+<li>The reintervention rate at 6 years for EVAR patients was 29.6% versus 18.1% for those who had had open repair.</li>
+<li>In a recent prospective trial, 6-year survival for EVAR was 68.9% versus 69.9% for open repair.</li>
+<li>A complete cardiac history is important because CAD is the leading cause of mortality after AAA repair.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Lower limb arterial disease · pp. 596–598</strong></p>
+<ul>
+<li>It is clearly a disease of the older adult population, with studies documenting a 15% incidence in patients age &gt;70 years.</li>
+<li>The cramping or aching occurs primarily in the calves, less often in the thighs and buttocks, and is relieved within 10–15 minutes of cessation of activity and is highly reproducible compared to neurogenic claudication where variability is the norm.</li>
+<li>Although claudication secondary to arterial disease may seem significant and can cause the patient significant distress, the rate of progression of disease to rest pain (severe ischemic pain caused by insufficient arterial inflow), gangrene, and subsequent amputation is low (10%) even in the absence of any intervention.</li>
+<li>Interventions should not be performed on vascular claudicants solely for the purpose of preventing limb loss.</li>
+<li>In contrast to vasculogenic disease, neurogenic claudication has a variable distance to onset, often takes 15 minutes to several hours to relieve the pain, and claudication distance can be significantly increased with the use of an assistive device, such as a shopping cart on which the patient can lean and relieve the pressure on the nerves within the spinal canal.</li>
+<li>ABIs should be the first test ordered in a patient to confirm the diagnosis of PAD suspected after the physical examination.</li>
+<li>It is operator dependent and can assess only the femoral vessels and below, not the iliac system.</li>
+<li>Palpation of pulses in the femoral, popliteal, and tibial (dorsalis pedis and posterior tibial) arteries allows a relatively quick determination of location of disease (loss of femoral pulses = aortoiliac disease; loss of popliteal pulses with preservation of femoral pulse = superficial femoral artery disease; loss of tibial pulses with preservation of popliteal pulse = tibial arterial disease of the lower leg).</li>
+<li>This includes patients age &gt;70 years, current or former tobacco use, diabetics, those with an abnormal pulse examination, or presence of other established cardiovascular disease.</li>
+<li>Once a diagnosis of PAD is made, initial treatment should consist of medical management of the patient’s atherosclerotic disease and a thorough assessment of the patient’s cardiac status should be conducted; 90% of patients with PAD will have documented CAD based on angiographic evaluation with absence of overt symptoms secondary to lack of activity.</li>
+<li>Secondly, a walking program in which the patient is encouraged to walk 30 minutes at a time, preferably three times a week, should be initiated.</li>
+<li>With a walking regimen that is followed, patients can double or triple their maximal walking distance.</li>
+<li>Exercise consisting of a 30-minute walk three times a week can double or triple maximal walking distance in patients with lower extremity arterial disease and can have outcomes that are comparable to iliac angioplasty and stenting.</li>
+<li>Interventions to restore blood flow are indicated: (1) in patients with significant disease that limits ambulation resulting in subsequent lifestyle changes that are unacceptable (what is termed ‘lifestyle-limiting’ claudication), (2) in patients with pain at rest, or (3) in patients with gangrene and tissue loss.</li>
+<li>Outcomes for percutaneous intervention are improving, with patency rates of intervened segments approaching 80% at 2 years for iliac stents and 70% at 2 years for superficial femoral artery stents.</li>
+<li>More important, limb salvage is &gt;90% in the majority of patients at 2 years, and this is confirmed by large-scale data documenting a reduction in amputation rates in population-based studies.A large trial sponsored by the National Institutes of Health, the Best Endovascular vs. Best Surgical Therapy in Patients With Critical Limb Ischemia (BEST-CLI) trial was recently completed.</li>
+<li>This study found that in patients with wounds and adequate single-segment great saphenous vein, surgical bypass reduced major adverse limb events or death compared with an endovascular-first strategy; outcomes were similar between strategies when adequate vein conduit was lacking, thus emphasizing the need to consider both open and endovascular options at the time of intervention. treatment plan based on knowledge of current treatment paradigms with attention to provider- and patient-specific factors should be taken into consideration to achieve optimal treatment outcome. 11.</li>
+</ul>
 </div>

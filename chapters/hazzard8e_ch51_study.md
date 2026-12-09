@@ -577,7 +577,7 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
 <h3 id="hams-ch52">Ham's chapter 52: Osteoporosis</h3>
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
@@ -589,4 +589,114 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 <pre data-reader-metadata="hams-visual"><code class="language-flow">Check height loss &gt;3 cm or rib-pelvis gap &lt;2 fingers (+LR 3.2) (Ham's 8e, p. 572)
 Check occiput-to-wall gap for thoracic kyphosis (+LR 4.6) (Ham's 8e, p. 572)
 If positive clue: order spine X-ray or DXA vertebral fracture assessment (Ham's 8e, p. 574–575)</code></pre>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch52_figure-52-1_6301abfd.webp" alt="Figure 52.1"><figcaption>Figure 52.1 (Ham's p. 572)</figcaption></figure>
+<figure><img src="hams8e_ch52_table-52-1_89de8424.webp" alt="Table 52.1"><figcaption>Table 52.1 (Ham's p. 573)</figcaption></figure>
+<figure><img src="hams8e_ch52_table-52-2_0f9a7e5f.webp" alt="Table 52.2"><figcaption>Table 52.2 (Ham's p. 574)</figcaption></figure>
+<figure><img src="hams8e_ch52_figure-52-2_93a92a41.webp" alt="Figure 52.2"><figcaption>Figure 52.2 (Ham's p. 575)</figcaption></figure>
+<figure><img src="hams8e_ch52_table-52-3_f89b5d1d.webp" alt="Table 52.3"><figcaption>Table 52.3 (Ham's p. 577)</figcaption></figure>
+<figure><img src="hams8e_ch52_figure-52-3_ab683c99.webp" alt="Figure 52.3"><figcaption>Figure 52.3 (Ham's p. 578)</figcaption></figure>
+<figure><img src="hams8e_ch52_figure-52-4_1862ae1e.webp" alt="Figure 52.4"><figcaption>Figure 52.4 (Ham's p. 579)</figcaption></figure>
+<figure><img src="hams8e_ch52_figure-52-5_6286ccee.webp" alt="Figure 52.5"><figcaption>Figure 52.5 (Ham's p. 580)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Definition and burden · pp. 571–572</strong></p>
+<ul>
+<li>Additionally, professional organizations such as the American Association of Clinical Endocrinologists and the National Bone Health Alliance have expanded the diagnostic criteria to include those with low BMD, defined as a T-score between − 1.0 and − 2.5, who have a high fracture risk or sustained a low-trauma fracture.</li>
+<li>For the femoral neck and total hip regions, the International Society for Clinical Densitometry (ISCD) recommends using the young, female Caucasian reference group derived from the National Health and Nutrition Examination Study III cohort data, which are included on most commercial bone density machines.</li>
+<li>More than 95% are caused by falls.</li>
+<li>Within 5 years of an initial fracture, 24% of women and 20% of men will sustain another fracture.</li>
+<li>Furthermore, the 5-year mortality among older adults after an incident fracture is 39% among women and 51% among men. After a hip fracture, older adults have a five-to eightfold increased risk for all-cause mortality during the first 3 months.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>History and examination · p. 572</strong></p>
+<ul>
+<li>A ribpelvis distance of &lt;2 finger-breadths between the inferior margin of the ribs and the superior surface of the pelvis in the midaxillary line has been associated with a positive likelihood ratio of 3.2 and negative likelihood ratio of 0.6.</li>
+<li>Similarly, the inability to touch the occiput to the wall when standing with back and heels to the wall has been associated with a positive likelihood ratio of 4.6 and negative likelihood ratio of 0.5.</li>
+<li>Nearly two-thirds of radiographic vertebral fractures do not present clinically.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Screening, imaging and risk tools · pp. 573–574</strong></p>
+<ul>
+<li>The Bone Health and Osteoporosis Foundation (BHOF) and other organizations recommend BMD screening by dual X-ray absorptiometry (DXA) for women age &gt;65 years and for 52.2 Laboratories for Evaluation of Low Bone Density and Osteoporosis.</li>
+<li>The ISCD also recommends BMD screening by DXA in men aged &gt;70 years and men aged &lt;70 years with clinical risk factors.</li>
+<li>However, the USPSTF found insufficient evidence to recommend screening in men.</li>
+<li>TBS is a texture index and provides information about the underlying bone quality, independent of the BMD.</li>
+<li>A low TBS value indicates few gray-level variations of large amplitude and is interpreted as low-quality bone texture.</li>
+<li>The ISCD position statement acknowledges that TBS is associated with vertebral, hip, and major osteoporotic fracture risk in post-menopausal women and with hip and major osteoporotic fracture risk in men over age 50 years.</li>
+<li>Low TBS score has been associated with fracture risk among older adults with comorbidities, including osteoarthritis and type 2 diabetes mellitus.</li>
+<li>The TBS score, on the other hand, can be incorporated into the fracture risk calculation in FRAX.</li>
+<li>The OST is an index calculated from a person’s age and weight designed to identify those individuals at increased risk of fracture who would benefit from osteoporosis screening.</li>
+<li>FRAX also provides a selection for including BMD from the femoral neck using DXA. Though DXA assessment includes measurement at the lumbar spine and total hip, these are not included in the FRAX algorithm.</li>
+<li>The duration and dose of tobacco use and corticosteroid use are important determinants of fracture risk. However, the FRAX algorithm omits quantification of these factors.</li>
+<li>Finally, there are a number of medical conditions that impact fracture risk independent of BMD that are not included in FRAX (e.g., type 2 diabetes mellitus and frequent falls).</li>
+<li>The fee-based FRAXplus incorporates additional risk factors, such as the number of falls, type 2 diabetes mellitus, and lumbar spine BMD.</li>
+<li>Because up to two-thirds of morphometric vertebral fractures do not present clinically, the ISCD recommends that X-rays of the spine or vertebral fracture assessment (VFA) be considered to exclude occult fractures.</li>
+<li>VFA uses the same DXA technology for BMD assessment to image the thoracic and lumbar vertebrae.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Who to treat · pp. 575–582</strong></p>
+<ul>
+<li>Most fractures occur in those with osteopenia or BMD T-scores between − 1.0 and − 2.5.</li>
+<li>Denosumab is another alternative to consider for initial treatment since it is FDA-approved for treatment in men at high risk for fracture who are receiving androgen deprivation therapy.</li>
+<li>An intravenous bisphosphonate, such as zoledronic acid, is an attractive alternative to avoid the gastrointestinal tract.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Calcium, vitamin D and exercise · pp. 575–576</strong></p>
+<ul>
+<li>The IOM recommends adult males consume 1000 mg of calcium per day until 70 years of age, with an increase to 1200 mg after 70 years of age.</li>
+<li>The IOM recommends a daily intake of vitamin D of 600 IU for males and females 19 to 70 years of age and 800 IU for males and females aged &gt;70 years.</li>
+<li>Consuming higher than recommended daily intakes of calcium and vitamin D can be associated with adverse effects, such as hypercalcemia, hypercalciuria, nephrolithiasis, and constipation.</li>
+<li>The USPSTF does not recommend daily vitamin D supplementation for postmenopausal women, as supported by a recent USPSTF meta-analysis of 11 RCTs that did not find a reduction in fractures associated with vitamin D supplementation or a combination of vitamin D and calcium supplementation in community-dwelling adults aged ≥50 years.</li>
+<li>These do not apply to individuals in a nursing home or other care settings.</li>
+<li>In addition, the conclusions and recommendations are not applicable to individuals with a known diagnosis of osteoporosis or osteoporotic fractures, vitamin D deficiency, or an increased risk of falls.</li>
+<li>The US Surgeon General recommends regular physical activity equivalent to 150 minutes of moderate-intensity aerobic activity (brisk walking) or 75 minutes of vigorous-intensity activity or a combination of both per week for adults.</li>
+<li>For older adults at risk for falls, balance training at least 3 times per week is also recommended.</li>
+<li>In addition, exercise training programs have demonstrated modest improvements in bone density in both men and postmenopausal women.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Bisphosphonates · pp. 576–578</strong></p>
+<ul>
+<li>In the Fracture Intervention Trial, 2027 postmenopausal women with prevalent vertebral fracture and/or low BMD (approximately Tscore &lt;‒2.0 at the femoral neck) were randomized to alendronate equivalent to 70 mg weekly or placebo.</li>
+<li>In those treated with alendronate, there was a 55% relative risk reduction in clinical vertebral fractures with an absolute risk reduction of 2.7%. There was also a 51% reduction in hip fractures and 48% reduction in wrist fractures.</li>
+<li>Similarly, in the Vertebral Efficacy with Risedronate Trial of 2458 postmenopausal women with prevalent vertebral fracture, women treated with the equivalent of 35 mg weekly of risedronate had a 59% reduction in new vertebral fracture and 39% reduction in nonvertebral fractures, compared with placebo.</li>
+<li>Compared with placebo, those treated with a 5 mg infusion once yearly had a 77% reduction in clinical vertebral fractures and 25% reduction in nonvertebral fractures.</li>
+<li>The HORIZON Recurrent Fracture Trial studied older adults, both men and women, who had sustained a recent low-trauma hip fracture.</li>
+<li>Those treated with a once-yearly infusion had a 55% reduction in vertebral fracture and 29% reduction in nonvertebral fracture. There was also a 28% reduction in mortality.</li>
+<li>Additional common side effects of the oral bisphosphonates include other gastrointestinal (GI) complaints, such as gastritis and abdominal pain; myalgia and/or arthralgias, and hypocalcemia.</li>
+<li>Rarer adverse effects of bisphosphonates include osteonecrosis of the jaw (ONJ) and atypical femoral fractures (AFF), especially after prolonged use (&gt;3–5 years).</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Denosumab · pp. 578–581</strong></p>
+<ul>
+<li>Common adverse effects include myalgias and/or arthralgias, eczema, cellulitis, and urinary tract infections. Unlike the bisphosphonates, there is no contraindication of denosumab based on creatinine clearance; however, denosumab should be used cautiously in patients with severely reduced renal function who are at risk for renal osteodystrophy.</li>
+<li>Data from the FREEDOM extension trial support continued use of denosumab up to 10 years.</li>
+<li>Discontinuation of long-term denosumab leads to rapid decreases in BMD and an increase in BTMs within the first year.</li>
+<li>Furthermore, in an open-label trial among post-menopausal women, Sølling et al. showed that treatment with zoledronic acid subsequent to long-term denosumab did not fully prevent increased bone turnover and bone loss.</li>
+<li>Therefore, denosumab therapy should not be discontinued for a drug holiday, but either continued indefinitely or with follow-on osteoporosis therapy to maintain the BMD gains achieved with denosumab.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Anabolic agents · pp. 578–582</strong></p>
+<ul>
+<li>Preclinical testing of teriparatide suggested an increased osteosarcoma risk; however, an increased incidence of osteosarcoma has not been detected in post-marketing surveillance of teriparatide.</li>
+<li>Teriparatide should not be used in patients with Paget’s disease, history of osteosarcoma, or history of external beam radiation. Common adverse effects of teriparatide include transient hypercalcemia, orthostatic hypotension, dizziness, nausea, leg cramps, and arthralgias.</li>
+<li>In contrast, abaloparatide is an analog of the PTH-related protein (PTHrP), having approximately 60% homology to the native PTHrP and PTH proteins.</li>
+<li>Those randomized to teriparatide had an 80% reduction in vertebral fractures and 28% reduction in nonvertebral fractures. There were fewer hypercalcemia adverse events in the abaloparatide-treated group, compared with the teriparatide-treated group.</li>
+<li>Similarly, among older men, treatment with abaloparatide resulted in 8.5% and 2.1% increases in BMD at the lumbar spine and total hip, respectively, comparable to results among postmenopausal women.</li>
+<li>The FDA approved abaloparatide for a total of 2 years, inclusive of teriparatide use. • Fig.52.4Mechanismofactionofdenosumab.Denosumabreducesosteoclastdifferentiationand activitybybindingtothereceptoractivatorofnuclearfactorκBligand(RANKL).CFU-MCFUMacrophage;OPGosteoprotegerin.</li>
+<li>Romosozumab is a monoclonal antibody that binds and inhibits sclerostin. Sclerostin is a negative regulator of bone formation that is secreted by osteocytes, which works by inhibiting Wnt signaling, a stimulus for osteoblast development and function.</li>
+<li>Those treated with romosozumab had a 75% reduction in vertebral fracture; there was also a 25% reduction in nonvertebral fractures, although this was not statistically significant.</li>
+<li>The FDA approved romosozumab with a black box warning noting the potential increased risk for myocardial infarction, stroke, and cardiovascular death.</li>
+<li>Continued increases in BMD were observed at all sites at 24 months using denosumab as follow-on therapy to 24 months of teriparatide in post-menopausal women.</li>
+<li>Similarly, there remains significant fracture risk reduction using denosumab as follow-on therapy after 12 months of treatment with romosozumab.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Monitoring and bisphosphonate holidays · p. 581</strong></p>
+<ul>
+<li>The Endocrine Society recommends reassessing BMD by DXA in postmenopausal women at high fracture risk with low BMD every 1 to 3 years after initiating therapy, whereas the American College of Physicians does not recommend serial DXA monitoring in women during the treatment period, and the ISCD recommends repeating BMD measurement 1 year after initiating or changing therapy.</li>
+<li>Yearly height measurements should be performed throughout osteoporosis treatment.</li>
+<li>Vertebral imaging to assess for new vertebral fractures should be performed when a loss of 2 cm (0.8 inches) or more in height is observed.</li>
+<li>BTMs should be measured in the morning while in the fasting state to account for diurnal variations and food effects.</li>
+<li>Baseline BTMs should be compared with repeat markers 3 to 6 months after initiating therapy; however, the extent of changes in BTMs that constitute a response is unclear.</li>
+<li>Nevertheless, bone resorption markers should decrease with antiresorptive therapies, whereas bone formation markers increase with anabolic bone therapies.</li>
+<li>The bone formation marker P1NP can be measured to determine the effect of anabolic bone agents.</li>
+<li>Oral bisphosphonates should be continued up to 5 years. Intravenous bisphosphonates should be continued up to 3 years.</li>
+<li>Women who remained on alendronate for 10 years had a significant reduction in clinical vertebral fractures (relative risk, 0.45; 95% CI, 0.24–0.85) and less bone loss observed at all bone sites compared with those who discontinued alendronate after 5 years.</li>
+<li>BMD decreased slightly at all sites in the placebo arm compared with women on zoledronic acid for 6 years, but did not decrease below pretreatment levels. There were no other significant differences in fracture reduction noted.</li>
+<li>A drug holiday may last up to 5 years.</li>
+<li>Monitoring during a bisphosphonate drug holiday may include one or a combination of the following every 2 to 4 years: serial DXA measurements, fracture risk evaluation, or BTMs.</li>
+<li>Bisphosphonate therapy may be empirically restarted within 5 years of initiating a drug holiday.</li>
+<li>The development of a new fragility fracture while on a drug holiday should also prompt consideration for restarting bisphosphonate therapy.</li>
+<li>Prolongation of a bisphosphonate drug holiday beyond 5 years may be reasonable for individuals in whom there has been no significant increase in fracture risk factors and BMD stability has been observed on serial DXA measurements.</li>
+</ul>
 </div>

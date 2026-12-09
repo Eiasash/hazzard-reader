@@ -447,7 +447,7 @@ Community exercise (64 RCTs) | 23% | p. 638
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
 <h3 id="hams-ch27">Ham's chapter 27: Gait, Balance, and Falls</h3>
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
@@ -461,4 +461,56 @@ Community exercise (64 RCTs) | 23% | p. 638
 Falls on standing or syncope (Ham's 8e, p. 270)?
 yes: Evaluate orthostasis, arrhythmia, and autonomic failure (Ham's 8e, p. 270)
 no: Nocturnal: urgency or B12 neuropathy; new gait/cognition decline: subdural or NPH (Ham's 8e, p. 270)</code></pre>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch27_table-27-1_9e6c6999.webp" alt="Table 27.1"><figcaption>Table 27.1 (Ham's p. 270)</figcaption></figure>
+<figure><img src="hams8e_ch27_table-27-2_52a57d39.webp" alt="Table 27.2"><figcaption>Table 27.2 (Ham's p. 271)</figcaption></figure>
+<figure><img src="hams8e_ch27_figure-27-1_4b1dabd2.webp" alt="Figure 27.1"><figcaption>Figure 27.1 (Ham's p. 275)</figcaption></figure>
+<figure><img src="hams8e_ch27_box-27-1_3c30b882.webp" alt="Box 27.1"><figcaption>Box 27.1 (Ham's p. 276)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Burden and screening · p. 269</strong></p>
+<ul>
+<li>Older adults commonly experience difficulty ambulating, with about 25% reporting a fall in the past year and one-third admitting to mobility problems.</li>
+<li>Pain, especially arthritic pain, is the most common cause of reduced mobility and abnormal gait in older adults.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>History and examination · pp. 270–272</strong></p>
+<ul>
+<li>Regardless of symptoms, orthostatic blood pressure should be obtained in a patient with falls because this can contribute to falls even in the absence of clear patient-reported symptoms.</li>
+<li>The TUG involves having the patient stand up, walk 10 feet at a comfortable pace, turn around, and return to the chair. If this takes longer than 12 s, the person is considered at high fall risk.</li>
+<li>A gait speed of less than 0.6 m/s while walking at normal gait speed over 4 m is also considered a sign of higher risk.</li>
+<li>Excessive sway or stumbling that only occurs with eyes closed indicates a deficit in either the proprioceptive or vestibular mechanisms of postural/balance maintenance.</li>
+<li>Although tandem gait is classically used as an assessment for cerebellar dysfunction, it is also often abnormal in Parkinsonism, vestibular disorders, and peripheral neuropathy.</li>
+<li>Significant unsteadiness (multiple steps backward, falling) is a sign of postural instability seen in patients with Parkinsonism.</li>
+<li>Lower extremity spasticity, especially if combined with bowel or bladder difficulties, sensory abnormalities, or motor or sensory problems in the upper extremities, may suggest cervical myelopathy.</li>
+<li>Footwear with open heels (such as flip-flops or open-heeled slippers) requires more coordination and is associated with falls.</li>
+<li>Patients at risk of falls should have well-fitting and supportive (i. e., laced or Velcroed) shoes with good traction.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Interventions · pp. 273–274</strong></p>
+<ul>
+<li>Fludrocortisone can cause hypokalemia, lower extremity edema, and potentially worsened heart failure.</li>
+<li>Droxidopa is a norepinephrine prodrug that appears to have few side effects other than increasing supine blood pressure, which is a side effect shared with midodrine and fludrocortisone.</li>
+<li>Importantly, although compression stockings and medications may improve symptoms and quality of life, none of these interventions has been shown to decrease falls, although midodrine has been shown to reduce episodes of vasovagal syncope.</li>
+<li>Canes and walkers typically should have their handles set to the height of the break of the patient’s wrist.</li>
+<li>A front-wheeled walker is the most commonly used type in the geriatric population.</li>
+<li>Four-wheeled walkers are more helpful for those with generalized weakness or easy fatigability who may need a seat upon which to rest, or who need to carry an oxygen tank with them.</li>
+<li>However, because this type of four-wheeled walker easily rolls, and its brakes add complexity to use, they are less appropriate for those who are very unstable, and patients with dementia can have difficulty mastering the use of the brakes.</li>
+<li>Deprescribing is a powerful tool for fall risk reduction.</li>
+<li>In particular, benzodiazepines have shown a strong link to falls in observational studies.</li>
+<li>Opiates and tramadol appear to have little to no benefit in comparison to nonopioid therapy and placebo, respectively, in terms of pain or pain-related function.</li>
+<li>Visual acuity worse than 20/40 with correction should prompt an ophthalmology consultation.</li>
+<li>On the other hand, the use of bifocals for vision correction may increase fall risk because the short focal distance of the lower half of the lens obscures the patient’s view of the floor.</li>
+<li>For patients living in facilities, requesting staff to prompt the patient to the toilet at 2- to 3-hour intervals during the day is recommended.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Guidelines and settings · pp. 275–276</strong></p>
+<ul>
+<li>The US Preventive Services Task Force currently recommends exercise interventions in community-dwelling adults at elevated fall risk and multifactorial interventions that seek to identify and address several patient-specific contributing factors to falls—essentially what is described earlier—in selected patients.</li>
+<li>Despite earlier observational data, vitamin D supplementation should not be given for fall prevention in community-dwelling older adults, based on negative results in later randomized trials, although it seems to have a role in the long-term care population and, of course, in vitamin Ddeficient patients.</li>
+<li>Vitamin D supplementation does appear to reduce fall rates in nursing home (NH) residents, who have high baseline rates of deficiency.</li>
+<li>A recent study of multifactorial fall risk reduction measures in the outpatient setting did not show a significant reduction in fall injuries.</li>
+<li>The Cochrane review did not find evidence of effects of almost all interventions in NH settings or hospitals, including bed alarms, medication review, and physiotherapy, mostly because the quality of the available evidence was low.</li>
+<li>The most promising intervention was multifactorial, targeted interventions.</li>
+<li>Of note, a multifaceted, multidisciplinary program with the main goal of decreasing inpatient delirium may also significantly decrease fall rates, as may specialized inpatient geriatric units, which also have a strong emphasis on delirium pre-vention.</li>
+<li>More importantly, limiting mobility in the hospital leads to serious, long-term consequences, including decreased mobility after discharge.</li>
+<li>Neurologic checks (hourly × 4, then q4h × 24h) History 1.</li>
+<li>Is the patient on anticoagulant, NSAID, aspirin, antiplatelet therapy, or known coagulopathy? a 7.</li>
+<li>Any acute change in behaviors, increasing confusion, lethargy, vomiting, or headache? a Notification/Verification 1.</li>
+</ul>
 </div>

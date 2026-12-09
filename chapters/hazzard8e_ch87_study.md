@@ -694,7 +694,7 @@ no: Hard impaction: clear firm rectal impaction manually plus tap-water enemas (
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
 <h3 id="hams-ch20">Ham's chapter 20: Constipation and Fecal Incontinence</h3>
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
@@ -707,4 +707,55 @@ no: Hard impaction: clear firm rectal impaction manually plus tap-water enemas (
 <pre data-reader-metadata="hams-visual"><code class="language-flow">Screen for dysphagia, obstruction, colectomy, immobility, low fluids, or high-dose opioids? (Ham's 8e, p. 204–205)
 yes: Avoid bulk fiber; choose PEG 17 g/day (Ham's 8e, p. 205)
 no: Space fiber 1 h before, 2 h after meds (Ham's 8e, p. 204)</code></pre>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch20_box-20-1_3651d646.webp" alt="Box 20.1"><figcaption>Box 20.1 (Ham's p. 201)</figcaption></figure>
+<figure><img src="hams8e_ch20_table-20-1_c603e7f9.webp" alt="Table 20.1"><figcaption>Table 20.1 (Ham's p. 201)</figcaption></figure>
+<figure><img src="hams8e_ch20_table-20-2_a40a69c9.webp" alt="Table 20.2"><figcaption>Table 20.2 (Ham's p. 201)</figcaption></figure>
+<figure><img src="hams8e_ch20_box-20-2_f43ed1f0.webp" alt="Box 20.2"><figcaption>Box 20.2 (Ham's p. 202)</figcaption></figure>
+<figure><img src="hams8e_ch20_table-20-3_c528abc0.webp" alt="Table 20.3"><figcaption>Table 20.3 (Ham's p. 204)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Definitions · p. 200</strong></p>
+<ul>
+<li>Primary types of constipation are categorized into three broad subtypes: slow transit constipation, dyssynergic defecation, and IBS-C.</li>
+<li>Differentiating symptoms of chronic idiopathic constipation (CIC) from irritable bowel syndrome with constipation (IBS-C) and diarrhea (IBS-D) may not be as important in older adults because those aged ≥50 years are associated with lower rates of IBS.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Evaluation · pp. 202–203</strong></p>
+<ul>
+<li>In most cases, patients with constipation and FI do not warrant extensive diagnostic evaluation.Older patients with a change in bowel symptoms who meet criteria for the warning or alarm symptoms (hematochezia, positive fecal occult blood test, obstructive bowel symptoms, acute onset of constipation, severe persistent constipation that is unresponsive to treatment, weight loss ≥10 lbs., a change in stool caliber, family history of colon cancer or inflammatory bowel disease) should consider the benefits and risks of evaluation with colonoscopy or other invasive testing.</li>
+<li>The American College of Gastroenterology guidelines state that inadequate evidence exists to perform routine laboratory tests in patients with CC without alarm symptoms or signs (such as sudden change in bowel habits, blood mixed in the stool, unexpected weight loss, or a strong family history of colon cancer).</li>
+<li>Most major gastrointestinal societies recommend a complete blood cell count as a screening test because the finding of iron deficiency with anemia would prompt further testing.New-onset iron-deficiency anemia in the setting of bowel symptoms may indicate the need for further evaluation with colonoscopy.</li>
+<li>Patients with slow transit and dyssynergic defecation should receive treatment for the dyssynergia first before other measures.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Fiber and fluids · pp. 202–204</strong></p>
+<ul>
+<li>‘Constipation recipes’ mixing high-fiber cereal (bran) and prune or pear juice (1 to 2 tablespoons of the mixture daily) with a warm beverage or oatmeal can be beneficial.</li>
+<li>Although recommendations for plain water intake vary in the literature, consensus recommendations support taking in 91 ounces of total fluid from all beverages and food.</li>
+<li>Patients taking fiber need to increase fluid intake to 30 mL/kg of body weight daily to avoid worsening of constipation or creating impaction.</li>
+<li>Fiber may also inhibit the absorption of some drugs and should be taken 1 hour before or 2 hours after other medications.</li>
+<li>Bulk-forming agents are considered first-line agents for constipation.</li>
+<li>Instances when bulk-forming agents may not be the first-line agent for older adults include patients taking high doses of narcotic medications, those with difficulty swallowing or dysphagia (because of the consistency of certain types of fiber when mixed with water), anyone with surgical resection of the majority of the colon, patients who have a suspected rectal mass or possible bowel obstruction, and older adults with limited mobility, as well as those who do not consume adequate amounts of fluid.</li>
+<li>Like bulking agents, stool softeners alone are not good treatments for older adults on narcotic medications who have constipation.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Laxatives · p. 205</strong></p>
+<ul>
+<li>Low-dose PEG (17 g/day) increases stool frequency and is well tolerated in older adults. Higher-dose PEG (34 g/day) may cause abdominal bloating, cramping, and flatulence.</li>
+<li>Lactulose increases stool frequency and reduces the need for other laxatives in older adults compared with placebo, but is less effective than low-dose PEG for constipation symptoms.</li>
+<li>Common use of PEG- or magnesium hydroxide-containing preparations (Milk of Magnesia) in patients with congestive heart failure or chronic renal disease should be done with extreme caution, as they can cause electrolyte imbalances, such as hypokalemia and diarrhea, further worsening fluid/electrolyte balances.</li>
+<li>Two large phase 3 trials of linaclotide in patients with constipation showed the treated groups had significantly higher rates of three or more complete spontaneous bowel movements per week and an increase in one or more complete spontaneous bowel movements from baseline during 9 of 12 weeks compared with placebo.</li>
+<li>The most common adverse event was diarrhea, which led to discontinuation in 4% of patients. The long-term risks and benefits of linaclotide in constipation are unknown. 5-HT(serotonin) agonists. 5-HTreceptors are found in the colon and mediate the release of other neurotransmitters that enhance motility by increasing intestinal contractions.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Enemas and fecal impaction · p. 205</strong></p>
+<ul>
+<li>Enemas (tap water and soapsuds) should be used sparingly in older adults.</li>
+<li>Sodium phosphate enemas should not be used in older adults, given evidence on complications with use, including hypotension and volume depletion, electrolyte abnormalities, renal failure, and prolonged QT interval.</li>
+<li>Impacted stool may not have a hard consistency, and the key finding is a large amount of stool in the rectum. Fecal impaction can also occur in the proximal rectum or sigmoid colon, which would not be detected on digital rectal examination.</li>
+<li>Following digital disimpaction, a warm-water enema with mineral oil may be used to soften the impaction and assist with evacuating the impacted area.</li>
+<li>However, if digital disimpaction and enemas fail, local anesthesia to relax the anal Type Description 1 Separate hard lumps like nuts (difficult to pass) 2 Sausage shaped but lumpy 3 Like a sausage but with cracks on surface 4 Like a sausage or snake, smooth and soft 5 Soft blobs with clear-cut edges (passes easily) 6 Fluffy pieces with ragged edges, a mushy stool 7 Watery, no solid pieces, entirely liquid canal, along with abdominal massage, may be useful.</li>
+<li>In rare cases, colonoscopy with a snare to fragment fecal material in the distal colon may be needed.</li>
+<li>Abdominal tenderness or bleeding may indicate bowel perforation or ischemia, and surgery may be necessary.</li>
+</ul>
+<h3 id="hams-ch45">Ham's chapter 45: Geriatric Gastroenterology: A Case-Based Approach</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Constipation · p. 477</strong></p>
+<ul>
+<li>Medications like fiber supplementation or osmotic laxatives such as polyethylene glycol are commonly used. Stimulant laxatives such as senna or bisacodyl should be avoided if possible.</li>
+</ul>
 </div>

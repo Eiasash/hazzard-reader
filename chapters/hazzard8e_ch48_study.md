@@ -426,7 +426,7 @@ Over 50% of nursing aides report being hit by a resident in the past year. Assau
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
 <h3 id="hams-ch25">Ham's chapter 25: Elder Mistreatment</h3>
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
@@ -434,4 +434,45 @@ Over 50% of nursing aides report being hit by a resident in the past year. Assau
 <tr><td>Community mistreatment prevalence</td><td>Up to <strong>10%</strong> yearly in community-dwelling older adults (p. 720)</td><td><strong>5%–15%</strong> yearly in community (higher in facilities) (Ham's p. 253)</td></tr>
 </tbody>
 </table>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch25_table-25-1_2d4301cf.webp" alt="Table 25.1"><figcaption>Table 25.1 (Ham's p. 253)</figcaption></figure>
+<figure><img src="hams8e_ch25_table-25-3_c608ea63.webp" alt="Table 25.3"><figcaption>Table 25.3 (Ham's p. 254)</figcaption></figure>
+<figure><img src="hams8e_ch25_table-25-2_cb6d2da2.webp" alt="Table 25.2"><figcaption>Table 25.2 (Ham's p. 254)</figcaption></figure>
+<figure><img src="hams8e_ch25_table-25-5_ef732ad7.webp" alt="Table 25.5"><figcaption>Table 25.5 (Ham's p. 255)</figcaption></figure>
+<figure><img src="hams8e_ch25_table-25-4_9a563ef7.webp" alt="Table 25.4"><figcaption>Table 25.4 (Ham's p. 255)</figcaption></figure>
+<figure><img src="hams8e_ch25_table-25-6_8b1977bd.webp" alt="Table 25.6"><figcaption>Table 25.6 (Ham's p. 256)</figcaption></figure>
+<figure><img src="hams8e_ch25_table-25-7_e97af63c.webp" alt="Table 25.7"><figcaption>Table 25.7 (Ham's p. 257)</figcaption></figure>
+<figure><img src="hams8e_ch25_table-25-8_1589fd95.webp" alt="Table 25.8"><figcaption>Table 25.8 (Ham's p. 258)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Frequency and risk · p. 253</strong></p>
+<ul>
+<li>Only as few as 1 in 24 cases are identified and reported to authorities, and most EM goes unnoticed and unaddressed.</li>
+<li>Among older adults living in facilities, the risk of EM perpetrated by staff or by other residents is increased by dementia-related behavioral disturbances.</li>
+<li>Likewise, older adults often do not report EM to providers for reasons that include, among others, fear of retaliation by the perpetrator or hurting the relationship, especially when the patient depends on the perpetrator for their needs; guilt or self-blame for the perpetrator’s actions; hopelessness; or lack of confidence in healthcare providers.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Finding it in primary care · pp. 254–257</strong></p>
+<ul>
+<li>Financial exploitation may be a cause of not filling medications, and medication diversion may present as frequent requests for early refills of medications with resale value (e.g., opioids, benzodiazepines).</li>
+<li>Older adults should be interviewed alone when possible.</li>
+<li>If conducting a virtual visit, extra caution should be taken to ensure there is no one in earshot of the conversation who is off camera, and the patient feels safe to speak openly.</li>
+<li>Such universal education approaches have been trialed in younger populations and found to be more effective and acceptable to patients than traditional screening.</li>
+<li>Contrary to what many may believe, caregivers are often willing to acknowledge and disclose stressors and problematic behavior.</li>
+<li>Given the time pressure present in most primary care clinics, clinicians should focus on a full skin examination, including back/buttocks and feet/toenails, as well as an intraoral examination.</li>
+<li>New genitourinary symptoms, particularly in a patient with dementia and/or living in a facility or institutional setting, should always prompt consideration of potential sexual abuse.</li>
+<li>When there is concern for sexual abuse, particularly if evidence of trauma or vaginal bleeding is found on genitourinary examination, clinicians should consider sending the patient to the ED for a comprehensive sexual assault evaluation, which may include evidence collection by a forensic examiner trained in sexual assault.</li>
+<li>Unlike child abuse pediatrics, there are no known fractures or injury patterns that can be diagnostic of EM or neglect.</li>
+<li>Extreme hypernatremia, often reaching levels above 165, is highly suggestive of caregiver neglect.</li>
+<li>New sexually transmitted diseases (STIs) in older adults who are otherwise vulnerable or cognitively impaired and not known to be sexually active should raise substantial concern, but are not diagnostic of sexual abuse.</li>
+<li>Unprescribed sedating substances found on toxicology screens should raise concerns.</li>
+<li>Drug diversion in EM is common, and this may present as an older adult in acute pain without any evidence of prescribed opioids in their system.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Acting on it · pp. 257–258</strong></p>
+<ul>
+<li>The PCP should first assess the patient’s perspective about the EM, its impact on their well-being, and their readiness to address it.</li>
+<li>Add a lock to your bedroom door by next month.</li>
+<li>Schedule a follow-up visit in the next 3 months, inviting another trusted family member to attend.</li>
+<li>Do not respond the next time the abuser yells. *Besttoscheduletheactivitywiththepatientwithinaspecifictimeline.</li>
+<li>If a patient’s immediate safety is threatened, even in the absence of an acute medical concern, a PCP should consider whether an ED evaluation and hospital admission may be helpful to ameliorate the situation.</li>
+<li>The physical findings that should be documented whenever possible include each injury’s size, location, stage of healing, and whether it is consistent with the reported mechanism.</li>
+<li>The provider should attempt to include the older adult’s words in quotations and avoid using terms such as ‘alleges.’</li>
+</ul>
 </div>

@@ -604,13 +604,28 @@ Continue **hydroxychloroquine** uninterrupted around vaccination. Hold acetamino
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
 <h3 id="hams-ch40">Ham's chapter 40: Arthritis and Related Disorders</h3>
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
 <tbody>
-<tr><td>DMARD dosing, hydroxychloroquine & monitoring</td><td>Caps hydroxychloroquine at <strong>5 mg/kg</strong> (current ophthalmology guidance) (p. 1614); daily folic acid (p. 1614); titration, lab interval, and TPMT not specified</td><td>Caps hydroxychloroquine at <strong>6.5 mg/kg</strong> actual body weight. Methotrexate <strong>7.5–25 mg</strong> once weekly, raised by <strong>5 mg</strong> every <strong>1–2 months</strong> with daily folic acid; check labs every <strong>8–12 weeks</strong> for methotrexate, sulfasalazine, and leflunomide; check thiopurine methyltransferase (TPMT) before azathioprine (Ham's p. 426).</td></tr>
-<tr><td>Biologic screening & JAK risk</td><td>TB and hepatitis B screening</td><td>Before biologics, also screen for <strong>hepatitis C</strong> alongside tuberculosis and hepatitis B, and confirm varicella vaccination; Janus kinase (JAK) inhibitor cardiovascular, thrombosis, infection, and mortality risk rises from age <strong>65</strong>, in smokers, or with family heart disease (Ham's p. 427).</td></tr>
+<tr><td>DMARD dosing, hydroxychloroquine &amp; monitoring</td><td>Caps hydroxychloroquine at <strong>5 mg/kg</strong> (current ophthalmology guidance) (p. 1614); daily folic acid (p. 1614); titration, lab interval, and TPMT not specified</td><td>Caps hydroxychloroquine at <strong>6.5 mg/kg</strong> actual body weight. Methotrexate <strong>7.5–25 mg</strong> once weekly, raised by <strong>5 mg</strong> every <strong>1–2 months</strong> with daily folic acid; check labs every <strong>8–12 weeks</strong> for methotrexate, sulfasalazine, and leflunomide; check thiopurine methyltransferase (TPMT) before azathioprine (Ham's p. 426).</td></tr>
+<tr><td>Biologic screening &amp; JAK risk</td><td>TB and hepatitis B screening</td><td>Before biologics, also screen for <strong>hepatitis C</strong> alongside tuberculosis and hepatitis B, and confirm varicella vaccination; Janus kinase (JAK) inhibitor cardiovascular, thrombosis, infection, and mortality risk rises from age <strong>65</strong>, in smokers, or with family heart disease (Ham's p. 427).</td></tr>
 </tbody>
 </table>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch40_table-40-4_a828b5df.webp" alt="Table 40.4"><figcaption>Table 40.4 (Ham's p. 426)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Treating rheumatoid arthritis in older adults · pp. 425–427</strong></p>
+<ul>
+<li>If a patient is on steroids (e. g., prednisone ≥7.5 mg orally daily) for ≥3 months, the patient should be considered for osteoporosis prophylaxis.</li>
+<li>First-line therapy is a DMARD, usually methotrexate under care of a rheumatologist.</li>
+<li>If adequate response is not achieved within 3 months of use, additional agents can be added.</li>
+<li>For example, hydroxychloroquine should be avoided in older adults with macular degeneration.</li>
+<li>Before initiating biologic DMARDs, it is essential to evaluate for tuberculosis, hepatitis B, and hepatitis C because biologics can reactivate these infections.</li>
+<li>Also, before DMARDs, other vaccinations (pneumococcal, influenza, and varicella vaccinations) should be up to date.</li>
+<li>Of note, there is recent evidence that influenza vaccine has improved immunogenicity (and may be more effective) if methotrexate is held 2 weeks following administration of the vaccination.</li>
+<li>Although efficacious, safety concerns exist for their use in patients with risk factors for CVD such as those &gt;65 years of age, smokers, or those with a family history of CVD.</li>
+<li>Older adults with RA should be evaluated for extra-articular manifestations that suggest more aggressive disease and worse prognosis; these include presence of rheumatoid nodules, inter-stitial lung disease, rheumatoid vasculitis, deformities, or erosions on imaging.</li>
+<li>Importantly, lower disease activity in RA is also associated with a decrease in cardiovascular events.</li>
+</ul>
 </div>

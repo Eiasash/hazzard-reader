@@ -720,7 +720,7 @@ Past-exam questions linked to this chapter (23): [2020 Q68](?chapter=bank&q=mcq-
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
 <h3 id="hams-ch47">Ham's chapter 47: Heart Failure in Older Adults</h3>
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
@@ -735,4 +735,79 @@ Past-exam questions linked to this chapter (23): [2020 Q68](?chapter=bank&q=mcq-
 BP &lt;90/50, HR &lt;60, advanced liver disease, acute HF, or paced? (Ham's 8e, p. 517)
 yes: Avoid ivabradine (Ham's 8e, p. 517)
 no: Eligible; benefit seen &gt;69 y (Ham's 8e, p. 517)</code></pre>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch47_figure-47-1_9af0f94f.webp" alt="Figure 47.1"><figcaption>Figure 47.1 (Ham's p. 510)</figcaption></figure>
+<figure><img src="hams8e_ch47_figure-47-2_4d441b90.webp" alt="Figure 47.2"><figcaption>Figure 47.2 (Ham's p. 511)</figcaption></figure>
+<figure><img src="hams8e_ch47_table-47-1_3efdfbf5.webp" alt="Table 47.1"><figcaption>Table 47.1 (Ham's p. 511)</figcaption></figure>
+<figure><img src="hams8e_ch47_figure-47-3_ae696fb0.webp" alt="Figure 47.3"><figcaption>Figure 47.3 (Ham's p. 512)</figcaption></figure>
+<figure><img src="hams8e_ch47_figure-47-4_264fc150.webp" alt="Figure 47.4"><figcaption>Figure 47.4 (Ham's p. 513)</figcaption></figure>
+<figure><img src="hams8e_ch47_table-47-2_e3740a75.webp" alt="Table 47.2"><figcaption>Table 47.2 (Ham's p. 514)</figcaption></figure>
+<figure><img src="hams8e_ch47_box-47-1_52015260.webp" alt="Box 47.1"><figcaption>Box 47.1 (Ham's p. 515)</figcaption></figure>
+<figure><img src="hams8e_ch47_figure-47-5_ffc505f6.webp" alt="Figure 47.5"><figcaption>Figure 47.5 (Ham's p. 515)</figcaption></figure>
+<figure><img src="hams8e_ch47_figure-47-6_d27ffb76.webp" alt="Figure 47.6"><figcaption>Figure 47.6 (Ham's p. 517)</figcaption></figure>
+<figure><img src="hams8e_ch47_box-47-2_26c84873.webp" alt="Box 47.2"><figcaption>Box 47.2 (Ham's p. 519)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Burden and stages · p. 510</strong></p>
+<ul>
+<li>Among older patients aged 67–91 years from the Atherosclerosis Risk In Communities (ARIC) study, 52% of participants had stage A HF, 30% had stage B HF, 13% had stage C HF, and only 5% were without HF risk factors or structural heart disease.</li>
+<li>Survival steeply decreases from stage A to D, with estimates of a ninefold increase in mortality once stage C HF develops.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Examination and natriuretic peptides · pp. 512–513</strong></p>
+<ul>
+<li>The most helpful way to assess volume status is by estimating JVP.</li>
+<li>An S3 gallop reflects LV volume overload and almost always indicates HF because of systolic dysfunction in older patients.</li>
+<li>An S4 gallop is caused by increased stiffness of the LV and is often present in older adults with or without HF.</li>
+<li>HFSA and ESC guidelines recommend measuring NP to support or exclude the diagnosis of HF.BNP accurately diagnoses HF in patients presenting to the ED with dyspnea, with a sensitivity of 90% and a specificity of 76% at a cutoff value of 100 pg/mL.A single NT-proBNP cutoff of 900 pg/mL provided similar diagnostic performance as a BNP of 100 pg/mL, but age-stratified cutoff points for NT-proBNP (≥450 for &lt;50 years, ≥900 for 50–75 years, and ≥1800 pg/mL for &gt;75 years) performed the best.</li>
+<li>NPs help evaluate HF in older adults when levels are either low or very high in individuals aged ≥75 years; intermediate ‘gray zone’ levels have reduced positive predictive value and require supporting evidence to confirm the diagnosis of HF.</li>
+<li>In addition, the kidneys clear BNP and NT-proBNP, and their levels are influenced by renal function.</li>
+<li>Reduced LVEF alone should not be used to make a diagnosis of HF since more than half of older adults with HF have a normal LVEF.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Comorbidities and precipitants · pp. 514–515</strong></p>
+<ul>
+<li>Optimal ventricular rate control may be about 80 bpm at rest.</li>
+<li>Blood pressure goal &lt;130/80 mm Hg.</li>
+<li>Although actively lowering the BP below 120/70 mm Hg should be avoided, patients may achieve lower values due to HF guideline-directed medications that should be continued if tolerated.</li>
+<li>Consider intravenous iron replacement for symptom improvement.</li>
+<li>Frailty is highly prevalent in HF, affecting up to 80% of patients, and is associated with mortality, hospitalization, disability, nonadherence to pharmacotherapy, and lower QOL.Frail individuals with HF may present with significant disability that could be physical or mental, interfering with independent living, self-care, and overall health.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Diuretics and GDMT in HFrEF · pp. 516–517</strong></p>
+<ul>
+<li>Diuretics are preferable as a single morning dose in older adults.</li>
+<li>Typically, a patient will be initiated on 40 mg of furosemide or 1 mg of bumetanide per day.</li>
+<li>Older age and chronic kidney disease (CKD) should not be a reason to withhold or lower the diuretic dose when volume overload is present.</li>
+<li>These agents should be given 30 min before administration of loop diuretics to potentiate their effects.</li>
+<li>However, this combination should be avoided in older patients with HF to avoid polypharmacy and a higher risk of hypokalemia.</li>
+<li>For more frail older adults, titration of ACEis at 2-week intervals with a blood test at each step is recommended.</li>
+<li>Cough may occur in up to 20% of patients using ACEis because of the effects of increased bradykinin.</li>
+<li>Both ACC/AHA/ HFSA and ESC guidelines recommend an ARNi as first-line therapy in hospitalized patients with acute HF or following a trial of an ACEi or angiotensin receptor blocker (ARB) in outpatients to ensure that the patient tolerates RAAS inhibition.</li>
+<li>BBs should be started at a low dose (e.g., carvedilol 3.125 mg bd) and titrated upward at 2- to 4-week intervals to target doses (carvedilol 25–50 mg bd).</li>
+<li>Age is not a contraindication to BB use.</li>
+<li>Contraindications to the use of BBs include bradycardia, hypotension, severe lung disease and bronchospasm, and acute decompensated HF.</li>
+<li>Guidelines recommend ivabradine in patients with symptomatic HFrEF if they have a resting sinus rate of &gt;70 bpm, despite optimal medical treatment with BB, ACEi or ARB, and MRA in order to reduce the risk of hospitalization for HF and CV death even in older adults.</li>
+<li>The safety and efficacy of ivabradine are comparable across all age groups, and the benefits of ivabradine are seen in patients aged &gt;69 years.It does not appear to reduce arrhythmias or prevent sudden death.</li>
+<li>A meta-analysis of the major MRA trials in older adults (≥75 years) demonstrates that MRA was equally beneficial in reducing morbidity and mortality in older adults.Since their beneficial effect is preserved in older adults, efforts should be made to commence MRA where possible, closely monitoring serum potassium and creatinine.</li>
+<li>Patients with a history of frequent genitourinary infections should not be commenced on SGLT2i, and all patients should be counseled on optimizing personal hygiene.</li>
+<li>LV, left ventricle. worsening symptoms.Vericiguat was given a class 2b recommendation in the updated 2022 AHA/ACC/HFSA HF guideline. sGC is a key enzyme of the nitric oxide signaling pathway that catalyzes the formation of cyclic guanosine monophosphate (cGMP)—an increase in cGMP concentration results in several downstream beneficial physiological effects.</li>
+<li>Digoxin may be considered in patients with HFrEF associated with NYHA class III/IV symptoms despite maximally tolerated therapies in sinus rhythm to decrease HFH.</li>
+<li>Hydralazine and nitrates are indicated in African American patients with NYHA functional class III–IV HFrEF.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Lifestyle, devices and advanced HF · p. 518</strong></p>
+<ul>
+<li>HF patients should adhere to a moderately low-sodium diet (&lt;3 g/day) and avoid excessive fluid intake (i.e., no need for 8–10 glasses of water a day).</li>
+<li>An ICD therapy is recommended for patients with LVEF ≤35% and NYHA class II or III symptoms to prevent sudden cardiac death due to ventricular arrhythmias.Cardiac resynchronization therapy (CRT) is recommended for patients with an LVEF of ≤35% and a left bundle-branch block with a QRS duration of &gt;150 ms, in addition to NYHA class II–IV symptoms to reduce mortality and HFHs and improve symptoms and QOL.</li>
+<li>It is important to note that recommendations for device therapy are for patients with an expected meaningful survival of over 1 year.</li>
+<li>Nevertheless, the guidelines currently do not provide an age cutoff for those who should receive ICD and CRT implantations.</li>
+<li>ICD therapy does not have any effect on symptoms or QOL; on the contrary, older adults have been shown to benefit from CRT, similar to their younger counterparts.It should be noted that the benefit of ICDs declines with age, and ICDs may introduce adverse effects (i.e., postprocedural complications and inappropriate shocks) that can impair QOL.</li>
+<li>Advanced HF indicates high symptom burden, both physical and psychological, despite optimal treatment, intractable volume overload despite high-dose loop and thiazide diuretics, more than three admissions to the hospital with decompensated HF in the last 6 months, progressive deterioration in renal function, cardiac cachexia, resistant hyponatremia, and low serum albumin.</li>
+<li>LVAD is increasingly being used as ‘destination therapy’ (i.e., final treatment with no plan to pursue heart transplantation) in older patients with highly symptomatic advanced HF and has been shown to improve QOL and survival in selected patients at least up to an age of 80 years.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>HFpEF · pp. 519–520</strong></p>
+<ul>
+<li>HFpEF is the most common form of HF in patients aged ≥65 years; among older women, &gt;80% of new cases of HF are HFpEF.Among nonagenarians, nearly all patients with HF have preserved EF.</li>
+<li>Over-diuresis should be avoided because patients may rely on high filling pressures to maintain CO and may be preload dependent.</li>
+<li>An essential component of treating a patient with HFpEF is addressing the contributing factors and comorbidities frequently present and significantly impacting the clinical course (Table 47.2).SGLT2i should be initiated in all individuals with HFpEF lacking contraindications.In patients intolerant to SGLT2i, initiating therapy with an MRA is reasonable to reduce HFH.</li>
+<li>However, clinical trials have not included large numbers of older adults, so the data are unavailable for older adults.</li>
+<li>BB can be used in patients with HFpEF who have specific indications, including MI (for up to 3 years), angina, or AF.</li>
+<li>LVEF 41%–49%, patients with LVEF on the lower end of this spectrum appear to respond to medical therapies similarly to patients with HFrEF.We suggest SGLT2i for all patients with HFmrEF to reduce the HFHs and CV mortality.Patients with HFmrEF should have a repeat evaluation of LVEF.</li>
+<li>In all patients with HFimpEF, GDMT should be continued to prevent relapse of LV dysfunction, even in patients who may become asymptomatic. to exercise.</li>
+</ul>
 </div>

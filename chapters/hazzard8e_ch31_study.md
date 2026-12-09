@@ -496,7 +496,7 @@ Past-exam questions linked to this chapter (2):
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
 <h3 id="hams-ch31">Ham's chapter 31: Malnutrition and Feeding Problems</h3>
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
@@ -504,4 +504,17 @@ Past-exam questions linked to this chapter (2):
 <tr><td>Dysphagia prevalence</td><td>Near <strong>15%</strong> in independent community-dwelling older adults; above <strong>40%</strong> in institutions</td><td>Affects <strong>7%–13%</strong> of people over <strong>65</strong> (Ham's p. 312)</td></tr>
 </tbody>
 </table>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Texture-modified diets · p. 316</strong></p>
+<ul>
+<li>The type of diet depends on the extent of impairment of chewing and swallowing(LOE = C) 2.</li>
+<li>Texture-modified diets include foods that are soft and bite-sized, minced and moist, pureed, or liquidized(LOE = D) 3.</li>
+<li>Serve pureed or chopped foods in a visually appealing way(LOE = C) 4.</li>
+<li>Dysphagia diets may also include drinks that are thickened with commercial thickeners(LOE = D) 5.</li>
+</ul>
+<h3 id="hams-ch45">Ham's chapter 45: Geriatric Gastroenterology: A Case-Based Approach</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Dysphagia · pp. 473–474</strong></p>
+<ul>
+<li>It affects almost 90% of the patients with Parkinson’s disease. This increases the risk of aspiration.Frailty and sarcopenia are also closely associated with the onset of dysphagia.</li>
+<li>Edentulous older • Fig. 45.2Algorithm for workup of weight loss. adults often experience dysphagia as well due to the interaction of the tongue and teeth to initiate the swallow response. This can present as reduced tongue propulsive forces, prolonged response time of submental muscles, delayed closure of the laryngeal vestibule, and delayed opening of the upper esophageal sphincter.</li>
+</ul>
 </div>

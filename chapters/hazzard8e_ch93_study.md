@@ -433,7 +433,7 @@ Near the end of life, **active nonintervention** is appropriate for asymptomatic
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
 <h3 id="hams-ch46">Ham's chapter 46: Geriatric Dermatology</h3>
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
@@ -441,4 +441,176 @@ Near the end of life, **active nonintervention** is appropriate for asymptomatic
 <tr><td>High-risk cSCC criteria</td><td>Site-specific size cutoffs: &gt;5 mm (mask face, genitalia, hands, feet), &gt;9 mm (cheeks, forehead, scalp, neck), &gt;19 mm (trunk/limbs except pretibial, ankles) (p. 1460)</td><td><em>Any</em> size on head, neck, hands, feet, pretibial, or anogenital skin is high risk, plus immunosuppression, prior radiation, chronic inflammation, size &gt;2 cm, or perineural invasion (Ham's p. 491)</td></tr>
 </tbody>
 </table>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch46_figure-46-1_7f43f22a.webp" alt="Figure 46.1"><figcaption>Figure 46.1 (Ham's p. 484)</figcaption></figure>
+<figure><img src="hams8e_ch46_table-46-1_c5890b29.webp" alt="Table 46.1"><figcaption>Table 46.1 (Ham's p. 484)</figcaption></figure>
+<figure><img src="hams8e_ch46_figure-46-2_3a054a5e.webp" alt="Figure 46.2"><figcaption>Figure 46.2 (Ham's p. 485)</figcaption></figure>
+<figure><img src="hams8e_ch46_figure-46-3_a59a0cb3.webp" alt="Figure 46.3"><figcaption>Figure 46.3 (Ham's p. 485)</figcaption></figure>
+<figure><img src="hams8e_ch46_table-46-2_a43adf62.webp" alt="Table 46.2"><figcaption>Table 46.2 (Ham's p. 486)</figcaption></figure>
+<figure><img src="hams8e_ch46_table-46-3_e74f20e7.webp" alt="Table 46.3"><figcaption>Table 46.3 (Ham's p. 487)</figcaption></figure>
+<figure><img src="hams8e_ch46_table-46-4_4e57c8e9.webp" alt="Table 46.4"><figcaption>Table 46.4 (Ham's p. 487)</figcaption></figure>
+<figure><img src="hams8e_ch46_figure-46-4_f74b92dd.webp" alt="Figure 46.4"><figcaption>Figure 46.4 (Ham's p. 488)</figcaption></figure>
+<figure><img src="hams8e_ch46_box-46-1_e143888f.webp" alt="Box 46.1"><figcaption>Box 46.1 (Ham's p. 488)</figcaption></figure>
+<figure><img src="hams8e_ch46_figure-46-5_913fb538.webp" alt="Figure 46.5"><figcaption>Figure 46.5 (Ham's p. 488)</figcaption></figure>
+<figure><img src="hams8e_ch46_figure-46-6_51ddf867.webp" alt="Figure 46.6"><figcaption>Figure 46.6 (Ham's p. 489)</figcaption></figure>
+<figure><img src="hams8e_ch46_figure-46-7_bed31e24.webp" alt="Figure 46.7"><figcaption>Figure 46.7 (Ham's p. 490)</figcaption></figure>
+<figure><img src="hams8e_ch46_box-46-2_ccd5513f.webp" alt="Box 46.2"><figcaption>Box 46.2 (Ham's p. 490)</figcaption></figure>
+<figure><img src="hams8e_ch46_table-46-5_164bf701.webp" alt="Table 46.5"><figcaption>Table 46.5 (Ham's p. 491)</figcaption></figure>
+<figure><img src="hams8e_ch46_figure-46-8_d7c0f7f2.webp" alt="Figure 46.8"><figcaption>Figure 46.8 (Ham's p. 492)</figcaption></figure>
+<figure><img src="hams8e_ch46_box-46-3_3079b536.webp" alt="Box 46.3"><figcaption>Box 46.3 (Ham's p. 492)</figcaption></figure>
+<figure><img src="hams8e_ch46_figure-46-10_8e1f4573.webp" alt="Figure 46.10"><figcaption>Figure 46.10 (Ham's p. 492)</figcaption></figure>
+<figure><img src="hams8e_ch46_figure-46-9_3c0f9e07.webp" alt="Figure 46.9"><figcaption>Figure 46.9 (Ham's p. 492)</figcaption></figure>
+<figure><img src="hams8e_ch46_figure-46-11_feb478e9.webp" alt="Figure 46.11"><figcaption>Figure 46.11 (Ham's p. 493)</figcaption></figure>
+<figure><img src="hams8e_ch46_figure-46-12_5c64128e.webp" alt="Figure 46.12"><figcaption>Figure 46.12 (Ham's p. 493)</figcaption></figure>
+<figure><img src="hams8e_ch46_table-46-6_22ccdf5c.webp" alt="Table 46.6"><figcaption>Table 46.6 (Ham's p. 494)</figcaption></figure>
+<figure><img src="hams8e_ch46_table-46-6_32e6e5c4.webp" alt="Table 46.6"><figcaption>Table 46.6 (Ham's p. 495)</figcaption></figure>
+<figure><img src="hams8e_ch46_figure-46-13_2aebba0d.webp" alt="Figure 46.13"><figcaption>Figure 46.13 (Ham's p. 496)</figcaption></figure>
+<figure><img src="hams8e_ch46_figure-46-14_4ea8c701.webp" alt="Figure 46.14"><figcaption>Figure 46.14 (Ham's p. 496)</figcaption></figure>
+<figure><img src="hams8e_ch46_figure-46-17_7e5137e0.webp" alt="Figure 46.17"><figcaption>Figure 46.17 (Ham's p. 497)</figcaption></figure>
+<figure><img src="hams8e_ch46_figure-46-15_a8c41f9d.webp" alt="Figure 46.15"><figcaption>Figure 46.15 (Ham's p. 497)</figcaption></figure>
+<figure><img src="hams8e_ch46_figure-46-16_a3a91b75.webp" alt="Figure 46.16"><figcaption>Figure 46.16 (Ham's p. 497)</figcaption></figure>
+<figure><img src="hams8e_ch46_figure-46-18_0122b399.webp" alt="Figure 46.18"><figcaption>Figure 46.18 (Ham's p. 498)</figcaption></figure>
+<figure><img src="hams8e_ch46_box-46-4_b2b80f01.webp" alt="Box 46.4"><figcaption>Box 46.4 (Ham's p. 498)</figcaption></figure>
+<figure><img src="hams8e_ch46_table-46-7_4a09e72f.webp" alt="Table 46.7"><figcaption>Table 46.7 (Ham's p. 499)</figcaption></figure>
+<figure><img src="hams8e_ch46_table-46-8_cf995874.webp" alt="Table 46.8"><figcaption>Table 46.8 (Ham's p. 499)</figcaption></figure>
+<figure><img src="hams8e_ch46_figure-46-19_6a555800.webp" alt="Figure 46.19"><figcaption>Figure 46.19 (Ham's p. 499)</figcaption></figure>
+<figure><img src="hams8e_ch46_figure-46-20_88422662.webp" alt="Figure 46.20"><figcaption>Figure 46.20 (Ham's p. 500)</figcaption></figure>
+<figure><img src="hams8e_ch46_table-46-9_a7410dcd.webp" alt="Table 46.9"><figcaption>Table 46.9 (Ham's p. 500)</figcaption></figure>
+<figure><img src="hams8e_ch46_figure-46-21_6d6f84f5.webp" alt="Figure 46.21"><figcaption>Figure 46.21 (Ham's p. 501)</figcaption></figure>
+<figure><img src="hams8e_ch46_table-46-11_3c5ef8b7.webp" alt="Table 46.11"><figcaption>Table 46.11 (Ham's p. 501)</figcaption></figure>
+<figure><img src="hams8e_ch46_table-46-10_c758d8e0.webp" alt="Table 46.10"><figcaption>Table 46.10 (Ham's p. 501)</figcaption></figure>
+<figure><img src="hams8e_ch46_table-46-12_15e0b013.webp" alt="Table 46.12"><figcaption>Table 46.12 (Ham's p. 502)</figcaption></figure>
+<figure><img src="hams8e_ch46_figure-46-23_bf24d6dc.webp" alt="Figure 46.23"><figcaption>Figure 46.23 (Ham's p. 506)</figcaption></figure>
+<figure><img src="hams8e_ch46_figure-46-24_8b027bc6.webp" alt="Figure 46.24"><figcaption>Figure 46.24 (Ham's p. 506)</figcaption></figure>
+<figure><img src="hams8e_ch46_figure-46-28_23e9995a.webp" alt="Figure 46.28"><figcaption>Figure 46.28 (Ham's p. 507)</figcaption></figure>
+<figure><img src="hams8e_ch46_figure-46-25_24665f02.webp" alt="Figure 46.25"><figcaption>Figure 46.25 (Ham's p. 507)</figcaption></figure>
+<figure><img src="hams8e_ch46_figure-46-29_fa859daa.webp" alt="Figure 46.29"><figcaption>Figure 46.29 (Ham's p. 507)</figcaption></figure>
+<figure><img src="hams8e_ch46_figure-46-26_f9702b47.webp" alt="Figure 46.26"><figcaption>Figure 46.26 (Ham's p. 507)</figcaption></figure>
+<figure><img src="hams8e_ch46_figure-46-27_e6491ad4.webp" alt="Figure 46.27"><figcaption>Figure 46.27 (Ham's p. 507)</figcaption></figure>
+<figure><img src="hams8e_ch46_figure-46-30_4857c3e0.webp" alt="Figure 46.30"><figcaption>Figure 46.30 (Ham's p. 507)</figcaption></figure>
+<figure><img src="hams8e_ch46_figure-46-32_34e30863.webp" alt="Figure 46.32"><figcaption>Figure 46.32 (Ham's p. 508)</figcaption></figure>
+<figure><img src="hams8e_ch46_figure-46-31_38440391.webp" alt="Figure 46.31"><figcaption>Figure 46.31 (Ham's p. 508)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Skin cancer screening · pp. 484–485</strong></p>
+<ul>
+<li>In 2023, the U.S. Preventive Services Task Force (USPSTF) determined that there is insufficient evidence to assess whether the benefits of clinician-performed visual skin examinations for screening skin cancer in asymptomatic adolescents and adults outweigh the potential risks.</li>
+<li>However, data-driven screening guidelines suggest that adults aged 35–75 years with one or more of the following risk factors, as listed in Table 46.1, should undergo annual TBSE.</li>
+<li>Different medical organizations and experts 46.1 Melanoma Risk Factors Requiring Total Body Skin Examination (TBSE) History of melanoma, actinic keratosis, or Personal keratinocytic carcinoma history CDKN2A (or other high-penetrance gene a) mutation carrier Immunocompromised Family history Melanoma in one or more family members Family history suggestive of a hereditary predisposition to melanoma Light skin (Fitzpatrick skin types I–III) Physical features Blond or red hair &gt;40 total nevi Two or more atypical nevi Many freckles Severely sun-damaged skin Ultraviolet (UV) History or blistering or peeling sunburns exposure History of indoor tanning aHighpenetrancegenes:CDKN2A,CDK4,MITF,BAP1,p14ARF,TERT,POT1,ACD, TERF2IP,BRCA2,PTEN.</li>
+<li>A study comparing the ABCDE rule and UD sign for detecting malignant melanoma in the general population found similar sensitivity. However, the UD sign demonstrated significantly higher specificity and accuracy in melanoma recognition.</li>
+<li>Therefore, it is recommended to include the UD sign in patient education alongside the traditional ABCDE rule—some refer to this combined approach as the ABCDEF rule, where ‘F’ stands for ‘funny looking’ to denote the UD sign.</li>
+<li>However, by itself, there are limitations in missing the rare amelanotic variant of melanoma or misdiagnosing seborrheic keratosis (SK; see Fig. 46.3) as melanoma.</li>
+<li>Furthermore, this heuristic does not apply to nonpigmented skin cancers (see the following sections).</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Benign lesions · pp. 486–488</strong></p>
+<ul>
+<li>The Leser–Trelat sign is associated with adenocarcinomas of the colon, breast, or stomach, and has also been linked to malignancies in the kidneys, liver, and pancreas.</li>
+<li>Treating the underlying malignancy may resolve approximately 50% of associated SKs.</li>
+<li>However, three casecontrolled studies suggest most eruptive SKs are not associated with underlying malignancy and probably do not justify aggressive testing in the absence of other concerning review of systems.</li>
+<li>A general rule of thumb is to freeze until there is a 1- to 2-mm white rim around the lesion; the time to achieve this will vary depending on lesion thickness, size, and anatomic location.</li>
+<li>After the white discoloration fades, a second application is generally performed to increase the likelihood of removal.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Actinic keratosis · p. 489</strong></p>
+<ul>
+<li>The overall worldwide prevalence of AK is 14%, with an estimated incidence rate of 1.9 per 1000 person per year.</li>
+<li>However, in fair-skinned adults, the prevalence is at least 25% and it tends to be somewhat higher among men.</li>
+<li>The dogma had been that the risk of progression of AK to SCC was 0.03%–15% per lesion year.</li>
+<li>Actinic cheilitis (solar cheilosis) is clinically characterized as grayish-white rough patches on sun-exposed portions of the vermilion lip (most commonly on the lower lip).</li>
+<li>The rate of transformation from actinic cheilitis to SCC is estimated to be 10%–30%, significantly higher than that observed for AK in other locations.</li>
+<li>The presence of erosions, ulcerations, nodules, or bleeding should raise suspicion for progression to SCC, prompting consideration for biopsy or excision.</li>
+<li>Certain high-risk features that favor SCC over AK have been proposed, including ‘IDRBEU (Inflammation or Induration, Diameter over 1 cm, Rapidly Enlarging, Bleeding, Erythema, Ulceration).’</li>
+<li>Sometimes AK can be partially treated and recur, but consider biopsy when the same lesion has been treated more than once or twice (LOE = D).</li>
+<li>This approach is increasingly recommended because lesion-specific therapy alone often fails to address subclinical photodamaged skin adequately, leading to the high recurrence rate of AK and progression to cutaneous SCC (LOE = B).</li>
+<li>A randomized controlled trial found 5-FU 5% to be superior at reducing the number of AKs compared with imiquimod, methyl-5-aminolevulinate photodynamic therapy, and ingenol mebutate.</li>
+<li>Topical tretinoin monotherapy is generally not recommended (LOE = X), because a randomized controlled trial failed to show chemopreventive effect and treatment was associated with increased risk of all-cause mortality.</li>
+<li>Nicotinamide and acitretin are chemoprevention options for AK despite uncertainty about which treatments are best suited for immunocompetent versus immunodeficient/ immunosuppressed patients.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Squamous cell carcinoma · pp. 490–492</strong></p>
+<ul>
+<li>There are also associations with long-term voriconazole in transplant patients, vemurafenib, tumor necrosis factor antagonists, and hydrochlorothiazide.</li>
+<li>Cutaneous SCC can also develop in long-term, severely inflamed, or injured skin, such as at a burn site, scar, chronic wound, or ulcer. SCC originating from these areas often carries an elevated risk of metastasis.</li>
+<li>According to the 2024 National Comprehensive Cancer Network guidelines, SCC lesions of any size located on the head, neck, hands, feet, pretibial areas, and anogenital regions are considered high risk for recurrence or poor prognosis.</li>
+<li>Additionally, tumors developed among immunosuppressed patients, located on prior radiotherapy or chronic inflammatory sites, tumors larger than 2 cm in size, and the presence of perineural invasion (PNI) are also classified as high risk.</li>
+<li>Excision with histologic confirmation should be at least 4-mm margins for low-risk and 6-mm margins for high-risk cases (LOE = C).</li>
+<li>Brodland et al. proposed margins of at least 4, 6, and 9 mm for SCC tumors sized &lt;1, 1–1.9, and ≥2 cm, respectively, when located in high-risk areas (e.g., scalp, ears, eyelids, nose, and lips) or displaying other high-risk features (e. g., histological grade ≥2, invasion of subcutaneous tissue).</li>
+<li>The European Guidelines recommend margins of 6–10 mm during standard excisions for SCCs categorized as high risk to very high risk.</li>
+<li>Epidermally limited cutaneous SCC (or SCCIS), may be treated with nonsurgical options, including aggressive cryotherapy (LOE = C), topical imiquimod (SCCIS; LOE = C), or topical 5-FU (LOE = C) —although these have offlabel uses with cure rates not exceeding 70%.</li>
+<li>Cases of multiple or eruptive KAs have been documented in patients treated with PD- 1/PD-L1 inhibitors such as pembrolizumab and nivolumab. Most of these cases could be successfully managed (e.g., topical and intralesional steroids, excision, or cryotherapy) without discontinuation of the cancer immunotherapies.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Follow-up and prevention of keratinocyte cancer · p. 490</strong></p>
+<ul>
+<li>For instance, patients diagnosed with localized squamous cell carcinoma (SCC) should be monitored every 3–12 months during the first 2 years, with more frequent intervals (3–6 months) for those deemed high risk. Subsequently, follow-up visits are recommended every 6–12 months for an additional 3 years, followed by annual monitoring for life.</li>
+<li>This approach is warranted due to the high recurrence risk of SCC within the first 2–5 years (70%–80% of SCC recurrences occur in the first 2 years and ~95% in the first 5 years).</li>
+<li>In contrast, basal cell carcinoma (BCC) has a higher recurrence rate beyond 5 years compared to SCC (15.4% for BCC vs. 5.9% for SCC); hence, prolonged monitoring may be needed.</li>
+<li>For patients with a history of two or more BCCs, niacinamide (nicotinamide) 500 mg orally twice daily has been shown to reduce the risk of additional nonmelanoma skin cancers (LOE = B).</li>
+<li>Note that it is not the same as niacin.</li>
+<li>This section will review some more common skin cancers in geriatric patients to empower the primary care provider to recognize and triage appropriately; see Box 46.2 for information about nonmelanoma skin cancer chemoprevention. • BOX 46.2 Prevention of Nonmelanoma Skin Cancers For all patients as primary and secondary prevention of skin cancers, sun protection is advised using either clothing and hats or broad-spectrum (protection against both UVA and UVB rays) sunscreen with sun protection factor (SPF) of at least 30 (LOE = D).</li>
+<li>It is also suggested to reapply the sunscreen every 2 hours (especially after swimming or sweating) to maintain protection (LOE = D) Split-face studies have demonstrated that sunscreens with SPF 100 provide superior protection against sunburn compared to those with SPF 50 in real-world conditions, including both beach and high-altitude skiing environments.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Basal cell carcinoma · p. 493</strong></p>
+<ul>
+<li>These nonsurgical modalities include topical imiquimod (preferred, LOE = A), topical 5-FU, photodynamic therapy (LOE = B), and cryotherapy (LOE = B).</li>
+<li>Curettage and desiccation (C&amp;E) can also be considered to treat low-risk BCC (LOE = D) only under specific conditions: areas lacking terminal hair growth (since tumors may extend along follicular structures, especially in the scalp, pubic, axillary, or beard regions), absence of involvement of the subcutaneous layer during the C&amp;E procedure (in which case surgical removal is preferred), and absence of high-risk histologic features necessitating additional therapy.</li>
+<li>However, it is contraindicated for individuals with genetic conditions predisposing • Fig.46.11Serumsickness.Multiple,annular,edematouscoalescing urticarialplaques. them to BCC (e.g., basal cell nevus syndrome) and those with connective tissue diseases (e.g., scleroderma).</li>
+<li>On the other hand, sonidegib, another HHI, is approved for adults with recurrent laBCC following surgery or RT, but it is not approved for treating mBCC in adults.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Pruritus: approach · p. 493</strong></p>
+<ul>
+<li>Itch with rash (not just scabs or dry skin) can be caused by inflammatory skin conditions, such as hives, dermatitis, folliculitis, immune bullous dermatoses (e.g., bullous pemphigoud), and infectious diseases (e. g., scabies).</li>
+<li>Itch without rash is often caused by xerosis (asteatosis or dry skin).</li>
+<li>It can also be idiopathic, but underlying systemic causes, such as neuropathy or a systemic cause (e.g., uremia, eosinophilia, jaundice, or thyroid disorders), should be considered; see Table 46.6 and Fig. 46.13 for the etiologies, differential diagnosis, and suggested history and workup.</li>
+<li>Sub-acute to chronic generalized and severe pruritus without rash that • Fig.46.12Honey-crustedimpetiginizedeczema.FromUniversityof UtahDepartmentofDermatology.(FromUniversityofUtahDepartmentof Dermatology.)</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Pruritus: treatment · pp. 495–506</strong></p>
+<ul>
+<li>Loratidine is the least sedating of all the listed antihistamines.</li>
+<li>Doxepin is a TCA used off label for itching, though its on-label indication is insomnia, and is also on the Beers List.</li>
+<li>In a randomized clinical trial, patients who received 20 mg of paroxetine, an SSRI, daily for 7 days experienced a 50% reduction in the severity of paraneoplastic itch.</li>
+<li>However, it frequently causes contact dermatitis, and can lead to systemic side effects if applied to large body surfaces.</li>
+<li>Topical steroids are generally not recommended if there is not visible inflammatory rash (LOE = D).</li>
+<li>Narrowband UV phototherapy is recommended for treating generalized itching in elderly patients, particularly when systemic therapy is not suitable due to contraindications (LOE = D).</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Eczema and dry skin · pp. 496–498</strong></p>
+<ul>
+<li>Apply cream or ointment emollients before the skin dries (within 3 min). Lotions are less effective.</li>
+<li>Note that unscented products often contain neutralizing fragrances, which can cause contact dermatitis. Unfragranced products are therefore preferable.</li>
+<li>Avoid hot water or long baths.</li>
+<li>Consider a humidifier (adjust to about 50% humidity) in dry climates.</li>
+<li>The acute phase of lipodermatosclerosis may manifest with symptoms such as pain, redness, warmth, and tenderness, mimicking cellulitis.</li>
+<li>The patient is often misdiagnosed as having bilateral leg cellulitis and has partial or no response to anti-biotic therapy, which leads to unnecessary cost, hospitalization, and interventions.</li>
+<li>In addition to conservative management strategies like leg elevation, compression stockings, and lifestyle changes (such as weight loss and smoking cessation), acute phase of lipodermatosclerosis can be managed by nonsteroidal anti-inflammatory drugs (NSAIDs), steroid derivatives (e.g., danazol and oxandrolone), intralesional triamcinolone, and capsaicin transdermal patches for neuropathic pain relief (LOE = D).</li>
+<li>It is often mistaken for ‘refractory’ tinea • Fig.46.17Actinickeratosesarepink,gritty,scalypapulesonsunexposedskin.(FromDr.RobertNorman.) corporis, although a skin scraping mounted in potassium hydroxide (KOH) can differentiate the two.</li>
+<li>Patients with nummular dermatitis have been reported to exhibit sensitivity to nickel, cobalt, or chromates.</li>
+<li>Ask about all personal products and topical medicaments because geriatric patients and those with stasis dermatitis who are self-medicating have a high prevalence of allergic contact dermatitis, particularly to neomycin and fragrance mixes.</li>
+<li>If allergic contact dermatitis is suspected, the allergen should be avoided completely because even one exposure can cause a skin reaction to last for over 1 month.</li>
+<li>Referral to dermatology for skin patch testing (rather than scratch or prick allergy testing) should be considered.</li>
+<li>The differential diagnosis of eczema includes cutaneous T-cell lymphoma (particularly if confined to sun-protected areas), scabies, early SCC or BCC (if irregularly shaped), mammary or extra mammary Paget’s disease (EMPD), and dermatophytosis (tinea).</li>
+<li>EMPD lesions may show erosions and white scales, resembling a ‘strawberries and cream’ appearance.</li>
+<li>The condition is • Fig.46.18Squamouscellcarcinoma.(FromUniversityofUtah DepartmentofDermatology.) often misdiagnosed initially as eczema, psoriasis, or candidiasis, leading to delays in proper diagnosis averaging around 2 years.</li>
+<li>Elderly patients with persistent eczema-like lesions in areas typical for EMPD (such as the genital or perianal region) after a 4–6-week trial of topical treatments should prompt suspicion of EMPD and necessitate a skin biopsy for confirmation.</li>
+<li>When dermatitis is acute, severe, and widespread, systemic steroids (0.5–1 mg/kg per day for 3–4 weeks) can be considered if the benefits outweigh potential risks and side effects (LOE = D).</li>
+<li>However, systemic steroids are not considered sustainable long-term treatments for chronic eczema.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Topical steroids: potency and quantity · p. 499</strong></p>
+<ul>
+<li>Its 46.8 Pearls on Quantity of Topical Medication Body Site to be Covered Fingertip Units a Grams Required for Twice Daily Application Over 2 Weeks One entire hand 1 14 One entire foot 2 28 Neck and face 2.5 35 One entire arm 3 42 One entire leg 6 84 Torso (only anterior or 7 98 posterior) aBasedonassumptionthatapproximately0.1-mmlayerofmedicationshouldbeapplied, onefingertipunitisastripofmedicationdispensedtocoverthevolarindexfingerbetweenthedistalinterphalangealjointtothefingertip.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Grover disease and seborrheic dermatitis · p. 498</strong></p>
+<ul>
+<li>Grover’s disease has been classically described as a recrudescent, pruritic, pink-to-brown, papulovesicular eruption on the torso of middle-aged or older men, which worsens with warmth (see Fig. 46.19).</li>
+<li>It is an idiopathic condition, but those afflicted with cancer or taking certain chemotherapeutics (e.g., docetaxel), febrile illness, or prolonged bed rest seem to be particularly • BOX 46.4 Pearls: Dry Skin Care Recommendations (LOE [ D) Avoid soaps that are not sensitive-skin products, bubble baths.</li>
+<li>Grover’s disease associated with the use of BRAF inhibitors (e.g., vemurafenib and dabrafenib) as well as with immune checkpoint inhibitors (e.g., ipilimumab and nivolumab) has been increasingly reported.</li>
+<li>There are weak data supporting multiple treatment options, but it is the author’s opinion that topical nonprescription mentholcontaining lotions are the safest first-line therapy. Consider a topical medium-potency steroid for more severe symptoms.</li>
+<li>It affects about 10% of the population. Patients with neurologic conditions seem to be at risk for unclear reasons.</li>
+<li>Seborrheic dermatitis is found in 85%–95% of individuals with advanced HIV infection.</li>
+<li>In general, topical antifungals are first-line therapy, followed by either calcineurin inhibitors or short courses of low-potency topical steroids. In 2021, based on successful phase 2 and pivotal phase 3 data, the FDA-approved topical roflumilast foam for seborrheic dermatitis (also indicated for plaque psoriasis), a nonsteroidal phosphodiesterase type 4 inhibitor applied daily to the affected areas on the face, scalp, and trunk.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Rosacea · pp. 499–502</strong></p>
+<ul>
+<li>Rosacea, also referred to as adult acne, is a common condition affecting approximately 2% of the general population.</li>
+<li>FromBologniaJ,SchafferJ,CerroniL.Dermatology5thed.ElsevierSaunders,2024; LongCC,FinlayAY.Thefinger-tipunitanewpracticalmeasure.ClinExpDermatol. 1991;16(6):444447. • Fig.46.19Nummulareczemaconsistsofscaly,red,coin-shaped patchesandplaquesthatoftenfavorsthelowerextremities.Unlikepsoriasis,itlacksthedistinctsilveryscaleandwell-demarcatedbordersand doesnotfavorextensorsurfaces.(FromUniversityofUtahDepartmentof Dermatology.) prevalence rises notably with age, with detection rates increasing sharply after the age of 50.</li>
+<li>In men, the prevalence peaks in the 75–80 age group, while in women, it peaks in the 60–65 age group.</li>
+<li>It is noteworthy that up to 60% of rosacea cases involve ocular disease (ocular rosacea), with approximately 40% of these cases showing corneal involvement.</li>
+<li>Individual blanching telangiectasias, presence of pustules or inflammatory papules, and absence of systemic symptoms militate against systemic lupus rash.</li>
+<li>Both rosacea and systemic lupus rash can be exacerbated by sunlight, but the lupus malar rash generally spares the nasolabial folds.</li>
+<li>However, approximately 10% of patients may experience transient flaring during the first week of treatment, likely due to a host response triggered by the sudden increase in killed mites.</li>
+</ul>
 </div>
