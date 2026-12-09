@@ -517,7 +517,7 @@ KDIGO defines AKI by creatinine rising ≥0.3 mg/dL (26.5 µmol/L) within 48 hou
 
 <details class="study-self-check" data-check-key="83s:recall-4"><summary>How does dietary protein restriction differ by CKD stage in Hazzard vs KDIGO 2024, and how is pre-dialysis hyperphosphatemia managed?</summary>
 
-<strong>Hazzard: 0.5–0.6 (0.3–0.4) g/kg/d only in stages 4–5</strong> (KDIGO 2024: 0.8 in G3–G5) to avoid malnutrition; treat phosphate via diet, mealtime binders, careful calcitriol. (<a href="?chapter=83#p1280">p1280</a>)
+<strong>Hazzard: 0.5–0.6 (0.3–0.4) g/kg/d in stages 4–5</strong> slows ESKD progression, requiring monitoring against malnutrition (KDIGO 2024: 0.8 in G3–G5); treat phosphate with diet, binders, calcitriol. (<a href="?chapter=83#p1280">p1280</a>)
 
 </details>
 
