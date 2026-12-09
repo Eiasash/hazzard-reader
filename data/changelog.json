@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v583",
+      "date": "2026-12-09",
+      "changes": [
+        "Lists are more compact, Notebook excerpts open in place, and reading sources are collected at the end of each page."
+      ]
+    },
+    {
       "version": "v582",
       "date": "2026-12-09",
       "changes": [

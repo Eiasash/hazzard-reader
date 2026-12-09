@@ -159,8 +159,8 @@ body.mark-bar-open .mcq-docked-actions {visibility:hidden;pointer-events:none}
 .choice-chips button[aria-pressed=true]{color:var(--accent);border-color:var(--accent);background:var(--accent-soft)}
 #chapterHeader:is([data-library="home"],[data-library="chapters"],[data-library="drugs"]){display:flex!important;height:46px!important;padding:1px 4px!important;gap:2px}
 #chapterHeader[data-library="drugs"]{height:52px!important;padding:4px 4px!important}
-#chapterHeader:is([data-library="home"],[data-library="drugs"])>:not(#navBack,#navForward,.library-header,#headerNotebook){display:none!important}
-#chapterHeader[data-library="chapters"]>:not(#navBack,#navForward,.library-header,#findToggle,#headerNotebook){display:none!important}
+#chapterHeader:is([data-library="home"],[data-library="drugs"])>:not(#navBack,.library-header,#headerNotebook){display:none!important}
+#chapterHeader[data-library="chapters"]>:not(#navBack,.library-header,#findToggle,#headerNotebook){display:none!important}
 .library-header:not([hidden]){display:flex;gap:6px;flex:1;min-inline-size:0;width:auto;align-items:center}
 .library-header strong{font:600 var(--type-body)/1.2 var(--ui);color:var(--ink)}
 .library-header input:focus-visible{outline-offset:-2px}
@@ -190,7 +190,7 @@ body:has(dialog:modal,.question-search:not([hidden])) #chapterHeader .chapter-sw
 #readerViewport.has-study-views #mcqViewport{inset-block-start:50px}
 body.top-bar-hidden #readerViewport.has-study-views #mcqViewport{inset-block-start:0}
 #chapterHeader .flash-header{display:none}
-body.flashcards-open #chapterHeader>:not(#navBack,#navForward,.flash-header,#headerNotebook){display:none!important}
+body.flashcards-open #chapterHeader>:not(#navBack,.flash-header,#headerNotebook){display:none!important}
 body.flashcards-open #chapterHeader{display:flex!important;height:46px!important;padding-inline:4px!important;gap:2px}
 body.flashcards-open #chapterHeader .flash-header{display:flex!important;align-items:center;gap:8px;flex:1;min-inline-size:0;width:auto}
 .flash-header strong{font:600 var(--type-body)/1.2 var(--ui);color:var(--ink)}
@@ -224,7 +224,7 @@ body.flashcards-open #chapterHeader .flash-header{display:flex!important;align-i
 .settings-group>summary{min-height:44px;align-content:center;color:var(--accent);font:600 var(--type-control)/1.4 var(--ui);cursor:pointer}
 #chapterHeader>.nav-page-title{display:none}
 body.nav-page-open #chapterHeader{display:flex!important;height:46px!important;padding-inline:4px!important;gap:2px}
-body.nav-page-open #chapterHeader>:not(#navBack,#navForward,.nav-page-title,#headerNotebook){display:none!important}
+body.nav-page-open #chapterHeader>:not(#navBack,.nav-page-title,#headerNotebook){display:none!important}
 body.nav-page-open #chapterHeader>.nav-page-title{display:block!important;font:600 var(--type-body)/1.2 var(--ui);color:var(--ink)}
 body.nav-page-open #bottomSlot{z-index:10}
 body.nav-page-open.keyboard-open #panel[data-primary=true]{inset-block-end:var(--vv-bottom-gap,0px)}
@@ -491,8 +491,6 @@ body:has(#mcqViewport .mcq-docked-actions:not([hidden])) #fastScroll { bottom: c
 .printed-mark-legend::before {content:"";display:inline-block;width:1.8em;margin-inline-end:.45em;border-bottom:2px dotted var(--printed-mark,#996c16)}
 .hide-printed-marks .reading-copy mark {text-decoration:none}
 .hide-printed-marks .printed-mark-legend {display:none}
-:root.hide-page-marks .reading-copy a.pg::before {content:none}
-.hide-page-marks .reading-copy .read-opening-page-label {display:none}
 body>.reader-selection-hint:not([hidden]) {position:fixed;z-index:8;inset-inline:0;bottom:calc(var(--vv-bottom-gap,0px) + env(safe-area-inset-bottom,0px) + var(--tabs-height,52px) + var(--update-gap,0px));justify-content:center;background:var(--surface);color:var(--ink);border-block:1px solid var(--rule);border-bottom:1px solid var(--rule);box-shadow:0 2px 8px rgba(0,0,0,.08)}
 body:has(#panel[open])>.reader-selection-hint,body>.reader-selection-hint[hidden]{display:none}
 .chapter-nav .reading-toggle {grid-column:1/-1;justify-self:start;display:inline-flex;align-items:center;text-align:start}

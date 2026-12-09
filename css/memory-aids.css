@@ -19,7 +19,7 @@
 #panel #cramBody a[data-standalone-link]{display:inline-flex;align-items:center;min-block-size:40px;padding-block:4px}
 .study-cram button{min-height:44px}
 /* Keep inline citation links flowing naturally inside running text at 65% size while preserving a 40px tap height. */
-:is(#reader #copy, #panel #cramBody) :is(a.pg-cite, a.cram-cite, .study-memory a[href], .study-numbers a[href*="#p"], .cram-numbers a[href*="#p"]):not(.memory-aid-source a, .study-question-row a) {
+:is(#reader #copy, #panel #cramBody) :is(a.pg-cite, a.cram-cite, .study-memory a[href], .study-numbers a[href*="#p"], .cram-numbers a[href*="#p"]):not(.memory-aid-source a, .study-question-row a, .reading-source-former) {
   display: inline !important;
   min-inline-size: 0 !important;
   min-block-size: 0 !important;

@@ -521,7 +521,7 @@ function openZoom(img) {
 }
 document.addEventListener('DOMContentLoaded', async () => {
   main = $('ppMain');
-  $('ppBack').addEventListener('click', event => { if (view !== 'home') { event.preventDefault(); history.back(); } });
+  $('navBack').addEventListener('click', event => { if (view !== 'home') { event.preventDefault(); history.back(); } });
   main.addEventListener('click', event => { const img = event.target.closest?.('img[data-pack-img][src]'); if (img) openZoom(img); });
   main.addEventListener('keydown', event => { const img = event.target.closest?.('img[data-pack-img][src]'); if (img && (event.key === 'Enter' || event.key === ' ')) { event.preventDefault(); openZoom(img); } });
   const zoom = $('ppZoom');
