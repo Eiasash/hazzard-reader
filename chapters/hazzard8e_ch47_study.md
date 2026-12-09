@@ -201,11 +201,11 @@ A PVR under 100 mL without straining reflects adequate bladder emptying. Values 
 ```chart
 type: bar
 title: Bladder volume and PVR clinical thresholds (mL)
-Adequate PVR without straining (below cutoff) | 100 mL | p. 707
-Standing cough test fill (approximately) | 200 mL | p. 705
-Abnormal PVR (above cutoff) | 200 mL | p. 707
-Palpable midline bladder distention (minimum) | 500 mL | p. 705
-Normal adult bladder capacity (upper limit) | 600 mL | p. 701
+Adequate PVR without straining (below cutoff) | 100 | p. 707
+Standing cough test fill (approximately) | 200 | p. 705
+Abnormal PVR (above cutoff) | 200 | p. 707
+Palpable midline bladder distention (minimum) | 500 | p. 705
+Normal adult bladder capacity (upper limit) | 600 | p. 701
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=47#p704">Hazzard p. 704–708</a> · Harrison 22e p. 3891 · <a href="https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/OAB%202024%20Unabridgedv2.pdf">AUA/SUFU overactive bladder guideline (2024)</a></p>

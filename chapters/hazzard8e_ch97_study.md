@@ -412,11 +412,11 @@ Pair vitamin D with total calcium intake of 1,000 to 1,200 mg daily (about 250 m
 ```chart
 type: bar
 title: Serum 25-hydroxyvitamin D thresholds and toxicity cutoffs (ng/mL)
-IOM deficiency (<12) | 12 ng/mL | p. 1539
-IOM sufficiency (>20) | 20 ng/mL | p. 1539
-AGS frail fall/fracture target (>30) | 30 ng/mL | p. 1539
-Early biochemical toxicity (>90) | 90 ng/mL | p. 1540
-Severe vitamin D toxicity (>150) | 150 ng/mL | p. 1540
+IOM deficiency (<12) | 12 | p. 1539
+IOM sufficiency (>20) | 20 | p. 1539
+AGS frail fall/fracture target (>30) | 30 | p. 1539
+Early biochemical toxicity (>90) | 90 | p. 1540
+Severe vitamin D toxicity (>150) | 150 | p. 1540
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=97#p1539">Hazzard p. 1539–1540</a>; <a href="?chapter=97#book-table-97-11">Table 97-11</a>; <a href="https://doi.org/10.1111/jgs.12631">AGS, 2014</a>; <a href="https://doi.org/10.1210/clinem/dgae322">Endocrine Society, 2024</a>.</p>

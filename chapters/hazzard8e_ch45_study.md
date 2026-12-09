@@ -42,7 +42,7 @@ Unexplained syncope after inpatient workup (up to) | 40% | p. 666
 1-year ED recurrence requiring admission | 16% | p. 665
 1-year post-ED mortality | 7% | p. 665
 1-year post-ED device insertion | 6.0% | p. 665
-Annual syncope incidence (older adults) | 2%–6% | p. 665
+Annual syncope incidence (older adults) (2%–6%) | 6% | p. 665
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=45#p665">Hazzard pp. 665–666</a> · <a href="?chapter=45#p670">p. 670</a>.</p>
@@ -251,8 +251,8 @@ Known heart disease sensitivity (cardiac syncope) | 95% | p. 671
 Arrhythmias with LVEF <40% (up to) | 50% | p. 671
 Known heart disease specificity (cardiac syncope) | 45% | p. 671
 Inpatient episodes with postural BP checked | 38% | p. 672
-Postural BP impact on syncope management | 25%–30% | p. 672
-24-hour Holter yield (unselected) | 1%–2% | p. 672
+Postural BP impact on syncope management (25%–30%) | 30% | p. 672
+24-hour Holter yield (unselected) (1%–2%) | 2% | p. 672
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=45#p666">Hazzard p. 666</a> · <a href="?chapter=45#p671">pp. 671–673</a>; ESC Syncope Guideline 2018.</p>
@@ -573,6 +573,6 @@ title: Older-adult syncope causes (%) (From Ham's 8e, p. 379)
 Orthostatic hypotension | 30% | Ham's 8e, p. 379
 Carotid sinus hypersensitivity | 20% | Ham's 8e, p. 379
 Reflex syncope | 20% | Ham's 8e, p. 379
-Cardiac causes | 16%–20% | Ham's 8e, p. 379
+Cardiac causes (16%–20%) | 20% | Ham's 8e, p. 379
 Unexplained or multifactorial | 10% | Ham's 8e, p. 379</code></pre>
 </div>

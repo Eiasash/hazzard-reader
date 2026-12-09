@@ -146,11 +146,11 @@ Higher cortical amyloid on positron emission tomography (PET) may guide prognosi
 ```chart
 type: bar
 title: Parkinsonism diagnostic and progression timelines (years)
-DLB dementia from motor onset (<=1 yr) | 1 yr | p. 941
-PD exclusion if gait freezing occurs (<=3 yr) | 3 yr | p. 941
-Supportive PD motor symptom duration (>5 yr) | 5 yr | p. 941
-MSA mean time to severe disability (~5 yr) | 5 yr | p. 942
-PD dementia (~50% develop within 10 yr) | 10 yr | p. 942
+DLB dementia from motor onset (<=1 yr) | 1 | p. 941
+PD exclusion if gait freezing occurs (<=3 yr) | 3 | p. 941
+Supportive PD motor symptom duration (>5 yr) | 5 | p. 941
+MSA mean time to severe disability (~5 yr) | 5 | p. 942
+PD dementia (~50% develop within 10 yr) | 10 | p. 942
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=61#p936">Hazzard p. 936</a> (<a href="?chapter=61#book-table-61-1">Table 61-1</a>), <a href="?chapter=61#p939">pp. 939–943</a> (<a href="?chapter=61#book-table-61-3">Tables 61-3</a> and <a href="?chapter=61#book-table-61-4">61-4</a>, <a href="?chapter=61#book-figure-61-1">Figure 61-1</a>); <a href="https://pubmed.ncbi.nlm.nih.gov/26474316/">Postuma et al. MDS 2015</a>; American Academy of Neurology essential tremor summary 2011; Dementia with Lewy Bodies Consortium 2017; Siderowf et al. <em>Lancet Neurology</em> 2023.</p>

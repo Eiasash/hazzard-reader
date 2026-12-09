@@ -269,8 +269,8 @@ Remove excess body K -> use loop-diuretic diuresis (if kidney function allows), 
 ```chart
 type: bar
 title: Potassium disorder frequency in clinical cohorts (%)
-Hypokalemia in older adults on diuretics or low-K diet | up to 5% | p. 1270
-Hyperkalemia in hospitalized patients | up to 10% | p. 1271
+Hypokalemia in older adults on diuretics or low-K diet (up to) | 5% | p. 1270
+Hyperkalemia in hospitalized patients (up to) | 10% | p. 1271
 Hypokalemia in hospitalized patients | 21% | p. 1270
 ```
 

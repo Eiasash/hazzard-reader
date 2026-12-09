@@ -348,12 +348,12 @@ Assess carefully for upper-tract infection or prostatitis, which requires 2 to 4
 ```chart
 type: bar
 title: Standard oral cystitis courses by agent (days)
-Fosfomycin 3 g (reserve single dose) | 1 day | p. 1708
-TMP-SMX 160/800 mg twice daily | 3 days | p. 1708
-Ciprofloxacin 250 mg (second-line only) | 3 days | p. 1709
-Nitrofurantoin 100 mg twice daily | 5 days | p. 1708
-Amoxicillin-clavulanate (up to, second-line) | 7 days | p. 1709
-High-risk cystitis (≤72 h response) | 7 days | p. 1710
+Fosfomycin 3 g (reserve single dose) | 1 | p. 1708
+TMP-SMX 160/800 mg twice daily | 3 | p. 1708
+Ciprofloxacin 250 mg (second-line only) | 3 | p. 1709
+Nitrofurantoin 100 mg twice daily | 5 | p. 1708
+Amoxicillin-clavulanate (up to, second-line) | 7 | p. 1709
+High-risk cystitis (≤72 h response) | 7 | p. 1710
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=106#p1708">Hazzard pp. 1708–1711</a> · <a href="?chapter=106#book-table-106-6">Table 106-6</a> · <a href="?chapter=106#book-table-106-7">Table 106-7</a> · Harrison 22e pp. 1089, 1093–1094 · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/">AGS Beers Criteria 2023</a> · <a href="https://www.idsociety.org/practice-guideline/amr-guidance/">IDSA Resistant Gram-Negative Guidance 2026</a> · <a href="https://www.idsociety.org/practice-guideline/complicated-urinary-tract-infections/">IDSA Complicated UTI 2025</a></p>

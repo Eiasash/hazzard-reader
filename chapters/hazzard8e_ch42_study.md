@@ -533,7 +533,7 @@ no: Dementia excludes label; frailty still heightens dementia risk (p. 627)
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Cognitive frailty outcome risks (fold) (From Ham's 8e, p. 263)</strong></p>
 <pre data-reader-metadata="hams-visual"><code class="language-chart">type: bar
 title: Cognitive frailty outcome risks (fold) (From Ham's 8e, p. 263)
-Disability risk | 13x | Ham's 8e, p. 263
-Poor quality of life | 27x | Ham's 8e, p. 263
-Mortality risk | 5x | Ham's 8e, p. 263</code></pre>
+Disability risk (13x) | 13 | Ham's 8e, p. 263
+Poor quality of life (27x) | 27 | Ham's 8e, p. 263
+Mortality risk (5x) | 5 | Ham's 8e, p. 263</code></pre>
 </div>
