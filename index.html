@@ -6487,7 +6487,7 @@ confirmSent.onclick=()=>{
   if(!pendingSend||exportBusy||!recordSentBackup(pendingSend,'Backup marked as sent.'))return;
   pendingSend=null;try{sessionStorage.removeItem(BACKUP_SENT_KEY)}catch{}showPendingSend();
 };
-function confirmFailedNotes(send,ids){
+ function confirmFailedNotes(send,ids,forSharing=false){
   const dialog=$('#backupNoteWarning'),warning=$('#backupNoteQuestion'),proceed=$('#backupNoteProceed');
   warning.replaceChildren(ids.length===1?"A question note didn't save (":"Question notes didn't save (");
   const links=new Map();
@@ -6498,7 +6498,7 @@ function confirmFailedNotes(send,ids){
   }
   const action=send?'Send anyway':'Export anyway';
   warning.append('). '+action+'?');proceed.textContent=action;
-  proceed.onclick=()=>{dialog.close();exportBackup(send,true)};
+   proceed.onclick=()=>{dialog.close();exportBackup(send,true,forSharing)};
   dialog.showModal();
   // Links and confirmation work immediately, including when the catalogue is unavailable.
   HazzardQuestionData.catalog().then(rows=>{
@@ -6526,7 +6526,7 @@ function confirmFailedNotes(send,ids){
   try{
     mcq?.flushErrorRule?.();
     const failed=HazzardMCQ.failedErrorNoteIds;
-    if(failed.length&&!confirmed){confirmFailedNotes(send,failed);return}
+     if(failed.length&&!confirmed){confirmFailedNotes(send,failed,forSharing);return}
     if(mcq?.hasUnsaved)try{mcq.save?.()}catch{}
     flushPendingNote();
     const notebook=downloadableNotebook(),at=Date.parse(notebook.exportedAt);
@@ -6541,7 +6541,8 @@ function confirmFailedNotes(send,ids){
       try{if(navigator.canShare?.(payload)){await navigator.share(payload);shareOpened=true}}
       catch(error){if(error.name==='AbortError'){notebookStatus('Sharing canceled.');return}}
     }
-    const name=stem+(shareOpened?'.txt':'.json');
+     const name=stem+(shareOpened?'.txt':'.json');
+     if(send&&!shareOpened){send=false;forSharing=true;}
      if(!shareOpened){downloadBackup(new File([json],name,{type:'application/json'}));if(!send)exportedBackupFile=at;}
     if(!send){
       let dateNote='';try{HazzardStorage.setItem(LAST_BACKUP_KEY,String(at))}catch(error){HazzardHealth.error('last backup save',error);dateNote=' The backup date could not be saved on this phone, so the reminder may still show.';}
