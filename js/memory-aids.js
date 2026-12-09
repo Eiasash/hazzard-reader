@@ -234,6 +234,7 @@ window.HazzardMemoryAids = (() => {
         window.HazzardStudyPage?.decorateAbbreviations?.(line,chapter,{allowMetadata:true});
       }
     }
+    await HazzardLoadScript('js/cram.js');
     const panel = await HazzardCram.studyPanel(copy, chapter);
     if (!panel) return;
     const aidsBox = panel.querySelector('#memory-aids');

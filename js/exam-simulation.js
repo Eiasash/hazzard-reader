@@ -143,6 +143,7 @@ window.HazzardSimulation = (() => {
   }
   function startClock(){check();syncClock();addEventListener('hazzard-simulation-change',syncClock);addEventListener('pageshow',()=>{check();syncClock();});document.addEventListener('visibilitychange',()=>{if(!document.hidden){check();syncClock();}});addEventListener('storage',e=>{if(e.key===KEY||e.key===null){check();syncClock();}});}
   function mount({viewport,readerScroll,onShow,onHeader,openImage}){
+    let displayedCrossouts={};
     const lifetime=new AbortController();
     const listen=(el,type,handler,options={})=>el.addEventListener(type,handler,{...options,signal:lifetime.signal});
 
@@ -368,9 +369,9 @@ window.HazzardSimulation = (() => {
         const wasTimed=host.hasAttribute('data-timed-exam');
         if(s?.status==='running'&&s.pausedAt&&!setup){
           const elapsed=Math.max(0,Date.now()-s.pausedAt);
-          HazzardMCQ.crossed.restore(s.ids,s.crossed);
           s.startedAt+=elapsed;s.deadline+=elapsed;delete s.pausedAt;s.at=v.at=Math.max(Date.now(),v.at+1);write(v);
         }
+        displayedCrossouts=s?.crossed||{};
         if(s?.status==='running'&&!setup)host.dataset.timedExam=location.href;
         else delete host.dataset.timedExam;
         const isTimed=host.hasAttribute('data-timed-exam');
@@ -408,7 +409,7 @@ window.HazzardSimulation = (() => {
             (gridOpen?'<section id="sim-question-list" class="sim-navigator" aria-labelledby="sim-nav-heading"><div class="sim-nav-header"><h2 id="sim-nav-heading" class="sim-nav-heading">Question list</h2><button type="button" data-sim="grid-close">Close</button></div><div class="sim-nav-filters choice-chips" role="group" aria-label="Filter question list">'+filters.map(([key,name,n])=>'<button type="button" data-sim-grid-filter="'+key+'" aria-pressed="'+(gridFilter===key)+'">'+name+' ('+n+')</button>').join('')+'</div><p class="sim-nav-legend">'+legend+'</p>'+(visibleSlots.length?'<div class="sim-grid">'+visibleSlots.map(slotHTML).join('')+'</div>':'<p class="meta">No questions match this filter.</p>')+'</section>':'')+
             '<div class="mcq-question" data-bank-id="'+q.id+'">'+(feedback?'<p class="meta">'+(isScored?'Scored question':'Not scored')+(q.label?' · '+esc(HazzardMCQ.sourceTitle(q.label)):'')+'</p>':'')+
             '<div class="mcq-stem mcq-mixed" dir="'+HazzardMCQ.questionScript(q).dir+'" lang="'+HazzardMCQ.questionScript(q).lang+'">'+HazzardMCQ.stemHTML(q)+'</div>'+(q.images||[]).map((url,i)=>HazzardMCQ.questionImageHTML(url,i)).join('')+
-            '<div class="mcq-options" dir="'+HazzardMCQ.questionScript(q).dir+'" lang="'+HazzardMCQ.questionScript(q).lang+'" role="group" aria-label="Answer options">'+q.o.map((option,i)=>{const crossed=HazzardMCQ.crossed.has(q.id,i),letter=HazzardMCQ.questionScript(q).letters[i];return '<div class="mcq-option-row'+(crossed?' is-crossed':'')+'">'+'<button type="button" data-choice="'+i+'" class="mcq-option '+(choice===i?'selected ':'')+(feedback&&accepted.includes(i)?'correct ':feedback&&choice===i?'wrong':'')+'" aria-pressed="'+(choice===i)+'" aria-describedby="sim-option-note-'+q.id+'-'+i+'" '+(done?'disabled':'')+'><span class="mcq-letter" aria-hidden="true">'+HazzardMCQ.questionScript(q).letters[i]+'</span><span class="mcq-option-note" id="sim-option-note-'+q.id+'-'+i+'" hidden>Option '+letter+(crossed?', crossed out':'')+(feedback&&accepted.includes(i)?(choice===i?', your choice, the answer':', the answer'):feedback&&choice===i?', your choice, wrong':'')+'</span><span class="mcq-mixed" dir="auto" lang="'+HazzardMCQ.questionScript({q:option}).lang+'">'+HazzardMCQ.rich(option)+'</span></button>'+'<button type="button" class="mcq-cross" title="Cross out or restore this option" data-cross="'+i+'" aria-pressed="'+crossed+'" aria-label="'+(crossed?'Restore option ':'Cross out option ')+letter+'" '+(done?'hidden':'')+'><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M6.4 17.6 17.6 6.4"/></svg></button></div>';}).join('')+'</div>'+
+            '<div class="mcq-options" dir="'+HazzardMCQ.questionScript(q).dir+'" lang="'+HazzardMCQ.questionScript(q).lang+'" role="group" aria-label="Answer options">'+q.o.map((option,i)=>{const crossed=!!displayedCrossouts[q.id]?.[i],letter=HazzardMCQ.questionScript(q).letters[i];return '<div class="mcq-option-row'+(crossed?' is-crossed':'')+'">'+'<button type="button" data-choice="'+i+'" class="mcq-option '+(choice===i?'selected ':'')+(feedback&&accepted.includes(i)?'correct ':feedback&&choice===i?'wrong':'')+'" aria-pressed="'+(choice===i)+'" aria-describedby="sim-option-note-'+q.id+'-'+i+'" '+(done?'disabled':'')+'><span class="mcq-letter" aria-hidden="true">'+HazzardMCQ.questionScript(q).letters[i]+'</span><span class="mcq-option-note" id="sim-option-note-'+q.id+'-'+i+'" hidden>Option '+letter+(crossed?', crossed out':'')+(feedback&&accepted.includes(i)?(choice===i?', your choice, the answer':', the answer'):feedback&&choice===i?', your choice, wrong':'')+'</span><span class="mcq-mixed" dir="auto" lang="'+HazzardMCQ.questionScript({q:option}).lang+'">'+HazzardMCQ.rich(option)+'</span></button>'+'<button type="button" class="mcq-cross" title="Cross out or restore this option" data-cross="'+i+'" aria-pressed="'+crossed+'" aria-label="'+(crossed?'Restore option ':'Cross out option ')+letter+'" '+(done?'hidden':'')+'><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M6.4 17.6 17.6 6.4"/></svg></button></div>';}).join('')+'</div>'+
             (done?'<div class="mcq-confidence">'+HazzardMCQ.revisionButtons(q)+'</div>'+HazzardMCQ.revisionStatus():'')+(feedback?'<p class="mcq-result">'+(!isScored?'Not scored':choice===undefined?'Unanswered':'You chose '+HazzardMCQ.questionScript(q).letters[choice])+' · Correct answer: '+accepted.map(i=>HazzardMCQ.questionScript(q).letters[i]).join(', ')+'</p>'+(note?'<p class="mcq-source-note" role="note">'+esc(note)+'</p>':'')+'<section class="mcq-explanation" dir="auto" lang="'+HazzardMCQ.questionScript({q:q.explanation}).lang+'"><div class="mcq-mixed" dir="auto">'+HazzardMCQ.explanationHTML(q,q.o.map((_,i)=>i))+'</div>'+HazzardMCQ.explanationReviewHTML(q)+'</section><p class="mcq-source" dir="auto">'+esc(HazzardMCQ.sourceTitle(q.ref||''))+'</p>':'')+(done?notes.html(q):'')+
              '<div class="sim-actions"><button type="button" data-sim="prev" '+(s.position===0?'disabled':'')+'>Prev</button><button type="button" data-sim="next" '+(s.position===s.ids.length-1?'disabled':'')+'>Next</button></div>'+
             (exitAttempt===s.id&&!done?'<section class="sim-confirm sim-leave-confirm" aria-label="Exit simulation"><h2>Leave this exam?</h2><p>Save your answers, flags and remaining time.</p><div class="sim-leave-actions"><button type="button" class="primary" data-sim="cancel">Continue exam</button><button type="button" data-sim="keep-exit">Pause and leave</button><button type="button" data-sim="discard-exit">Discard this attempt</button></div></section>':'')+
@@ -447,7 +448,7 @@ window.HazzardSimulation = (() => {
          if(v.session)v.history[v.session.id].answered??=Object.keys(v.session.answers).length;
           const now=Date.now();v.session={id:crypto.randomUUID(),sitting,status:'running',startedAt:now,deadline:now+minutes*60000,ids:list.map(q=>q.id),answers:{},flags:[],position:0,at:now,commit:null};v.at=now;write(v);
           history.replaceState({...history.state,hazzardSittingSetup:null},'');selectedSitting='';
-          HazzardMCQ.crossed.clear();setup=reviewing=gridOpen=false;gridFilter='all';resultPlace=null;error='';host.scrollTop=0;}catch(e){error=HazzardHealth.plain(e,'The exam could not start. Try again.');}finally{busy=false;render();}
+          setup=reviewing=gridOpen=false;gridFilter='all';resultPlace=null;error='';host.scrollTop=0;}catch(e){error=HazzardHealth.plain(e,'The exam could not start. Try again.');}finally{busy=false;render();}
     });
     listen(host,'click',async e=>{
       const b=e.target.closest('button');if(!b||b.disabled||busy)return;const action=b.dataset.sim,y=host.scrollTop;
@@ -461,7 +462,19 @@ window.HazzardSimulation = (() => {
       if(b.dataset.cross!==undefined){
         const row=b.closest('.mcq-option-row'),question=b.closest('.mcq-question');if(!row||!question||b.hidden||row.querySelector('[data-choice]')?.disabled)return;
         HazzardMCQ.crossHint(host);
-        const crossed=HazzardMCQ.crossed.toggle(question.dataset.bankId,Number(b.dataset.cross));row.classList.toggle('is-crossed',crossed);b.setAttribute('aria-pressed',String(crossed));{const note=row.querySelector('.mcq-option-note');if(note)note.textContent='Option '+row.querySelector('.mcq-letter').textContent+(crossed?', crossed out':'');}b.setAttribute('aria-label',(crossed?'Restore option ':'Cross out option ')+row.querySelector('.mcq-letter').textContent);return;
+        try{
+          const value=read(),attempt=value.session,id=question.dataset.bankId,index=Number(b.dataset.cross);
+          if(attempt?.status!=='running'||attempt.ids[attempt.position]!==id)return;
+          attempt.crossed||={};
+          const options=attempt.crossed[id]||={};
+          const crossed=options[index]=!options[index];
+          attempt.at=value.at=Math.max(Date.now(),value.at+1);write(value);
+          row.classList.toggle('is-crossed',crossed);b.setAttribute('aria-pressed',String(crossed));
+          const letter=row.querySelector('.mcq-letter').textContent;
+          row.querySelector('.mcq-option-note').textContent='Option '+letter+(crossed?', crossed out':'');
+          b.setAttribute('aria-label',(crossed?'Restore option ':'Cross out option ')+letter);
+        }catch(e){error=HazzardHealth.plain(e,'Crossed-out option could not be saved.');render();}
+        return;
       }
        if(b.dataset.simGridFilter){gridFilter=b.dataset.simGridFilter;render();host.scrollTop=y;host.querySelector('[data-sim-grid-filter="'+gridFilter+'"]')?.focus({preventScroll:true});scrollGridToCurrent();return;}
       if(b.hasAttribute('data-result-slot')){
@@ -509,7 +522,6 @@ window.HazzardSimulation = (() => {
           }
           if(action==='keep-exit'){
             if(Date.now()>=attempt.deadline){await check();busy=false;render();return;}
-            attempt.crossed=HazzardMCQ.crossed.snapshot(attempt.ids);
             attempt.pausedAt=Date.now();attempt.at=value.at=Math.max(attempt.pausedAt,value.at+1);write(value);
           }
           remember();

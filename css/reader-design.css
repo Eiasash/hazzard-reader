@@ -339,7 +339,6 @@ body #chapterRows,body #panel [data-pane=whatsNew] .release-list {height:auto;ma
 body #reader #copy details:is(.reading-extra,.study-numbers,.study-cram)>summary {box-sizing:border-box;margin:0;min-height:52px!important;align-content:center}
 body #reader #copy details:is(.reading-extra,.study-numbers,.study-cram)>summary h2 {margin:0!important;padding:0!important;font:inherit!important}
 body #reader #copy[data-chapter-id=laws] details[data-reading-extra]>summary{direction:rtl;text-align:right}
-body #reader #copy [data-marked] .reading-abbr-first,body #reader #copy [data-marked]+.reading-abbr-first{display:none}
 
 body #reader .reading-copy .reading-finished [aria-pressed=true],body #reader .reading-finished .reading-toggle {font-size:var(--type-small)}
 #copy[data-chapter-id=laws] details[data-reading-extra] summary {text-align:start}
