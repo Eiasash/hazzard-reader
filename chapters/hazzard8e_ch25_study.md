@@ -44,6 +44,8 @@ Modern self-management replaces passive, top-down "compliance" with collaborativ
 
 Chronic disease self-management fits within a three-tier prevention spectrum. Each level targets a different stage of risk or illness.
 
+**Primary, secondary, and tertiary prevention levels**
+
 | Prevention level | Core focus and examples |
 | :--- | :--- |
 | **Primary prevention** | Acts before risks, signs, or symptoms emerge; includes wellness (exercise, nutrition) and self-care (vacations, meditation, social engagement) |
@@ -62,6 +64,8 @@ Self-management is a health behavior that succeeds more often when linked to per
 
 **Information and education are necessary but not sufficient**, and ongoing feedback helps sustain change. <a href="?chapter=25#book-table-25-1">Table 25-1</a> summarizes four behavioral theories behind most patient-facing and community self-management programs.
 
+**Behavioral change theories and core clinical constructs**
+
 | Theory | Core constructs | Clinical focus and scope |
 | :--- | :--- | :--- |
 | **Health Belief Model** (**1950s**) | Perceived susceptibility and severity; perceived benefits and barriers; cues to action; self-efficacy | Several components are validated, though it does not capture every aspect of behavior |
@@ -72,6 +76,8 @@ Self-management is a health behavior that succeeds more often when linked to per
 ### Three chronic disease management frameworks
 
 Individual behavioral coaching works best inside an organized ambulatory practice capable of responding between visits. <a href="?chapter=25#book-table-25-2">Table 25-2</a> compares three chronic care delivery frameworks. Clinics use them across primary care, pulmonary, diabetes, and cardiology.
+
+**Chronic care delivery frameworks and core components**
 
 | Framework | Core components | Practice focus |
 | :--- | :--- | :--- |
@@ -186,6 +192,8 @@ A second primary care review compared chronic care strategies. Self-management s
 
 Component-level systematic reviews show how each delivery mode performs. They also show where its benefits stop.
 
+**Chronic disease self-management delivery modes and evidence**
+
 | Delivery mode | Evidence scope | Key findings and limitations |
 | :--- | :--- | :--- |
 | **Nurse-led interventions** | Meta-analysis of **29 international studies** (phone, home, clinic by advanced practice and registered nurses; mainly hypertension and diabetes) | Consistently improved blood pressure and hemoglobin A1c (HbA1c); inconclusive on quality of life and mortality; better with trained nurses; **not effective in multimorbidity** |
@@ -209,6 +217,8 @@ Multimorbidity interventions have most commonly enrolled adults with combination
 3. **Improved mental health** when depression was included (high confidence vs. low or moderate for others), plus better clinician behaviors
 
 Qualitative, consensus, and disease-specific multimorbidity syntheses explain why standard templates disappoint and how to redesign support.
+
+**Multimorbidity and complex care evidence syntheses**
 
 | Synthesis or framework | Evidence base | Key findings or clinical steps |
 | :--- | :--- | :--- |
@@ -247,6 +257,8 @@ Older adults with MCC carry both **illness burden** and treatment burden. Illnes
 
 <a href="?chapter=25#book-table-25-4">Table 25-4</a> organizes patient self-management activities into **four domains**.
 
+**Treatment burden domains and daily workload components**
+
 | Burden domain | Activities and workload components |
 | :--- | :--- |
 | **Self-management tasks** | Diet, exercise, and monitoring blood pressure, HbA1c, weight, and edema |
@@ -283,6 +295,8 @@ The chapter's case shows how guideline-driven care can leave a multimorbid older
 He is independent in basic activities of daily living (ADLs), uses a cane, and struggles with stairs. He manages his own medications. His wife handles instrumental activities of daily living (IADLs): housekeeping, driving, shopping, and cooking.
 
 His HbA1c has ranged from **7.5% to 7.8%** (a case baseline, not a universal target). He saw podiatry within 6 months but missed 2 ophthalmology visits over the past year.
+
+**Sample complex multimorbidity regimen and care schedule**
 
 | Regimen component | Baseline schedule and details |
 | :--- | :--- |
@@ -443,7 +457,7 @@ No past-exam questions are currently linked to this chapter.
 
 <details class="study-self-check" data-check-key="25s:12"><summary>What makes a health outcome goal actionable in Patient Priorities Care?</summary>
 
-<strong>Values-aligned, specific, realistic, and timely</strong> (e.g., mobility to attend church rather than abstract independence), providing concrete clinical targets to guide care. (p356–358)
+<strong>Values-aligned, specific, realistic, and timely</strong> (e.g. mobility to attend church rather than abstract independence), providing concrete clinical targets to guide care. (p356–358)
 
 </details>
 

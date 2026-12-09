@@ -54,7 +54,6 @@ Geriatrics models of care are standard approaches to the care of older adults. T
 
 *TABLE 14-1 ■ KEY COMPONENTS TO SUCCESSFUL GERIATRIC BEST PRACTICE MODELS*
 
-
 address the needs of populations of vulnerable older adults. Many were developed in response to common challenges of older patients (eg, functional decline or new onset of delirium during an acute illness). Most models are set within a single context of care (eg, the hospital or the clinic setting). Some models continue care beyond a single setting. Most models provide key screens and assessments for patients, as well as appropriate interventions in response to the unique needs of each individual. Models of care require interdisciplinary team members who work together as opposed to health professionals who work independently. Models are commonly targeted to address a vulnerable patient population during a specific context of care.
 
 We will highlight a few important aspects to choosing a geriatrics model. First is to clearly define the local problem or challenge which you are trying to solve. This will require you to tell the story of the challenge in care and the implications for individuals. You likewise will need to describe the scope of the problem and implications for older adults and the costs. Second is to get support from key leaders and stakeholders because they are critical in efforts to improve care. Third in choosing a model is finding one that has good evidence that it will work. We will describe the outcomes of various models later in this chapter. Next is knowing if the model is feasible in your setting. This means that you have the team and the resources to implement and sustain the program. Fourth is getting input from older adults and their family caregivers to guide choosing the model. Lastly is the ability to measure if the model will make a difference.
@@ -74,7 +73,6 @@ Quality improvement projects and geriatrics practice models each identify a clin
 ![Table 14-2](hazzard8e_ch14_table-14-2_p192.webp)
 
 *TABLE 14-2 ■ KEY FEATURES OF STRATEGIES TO IMPROVE CARE FOR OLDER PATIENTS*
-
 
 <a id="p193"></a>**[p. 193]**
 
@@ -99,7 +97,6 @@ Trying to deploy a model that could save money in a fee for service payment syst
 ![Table 14-3](hazzard8e_ch14_table-14-3_p193.webp)
 
 *TABLE 14-3 ■ EXAMPLES OF GERIATRIC MODELS OF CARE IN THE SETTING OF DIFFERENT PAYMENT SYSTEMS*
-
 
 <a id="p194"></a>**[p. 194]**
 
@@ -133,7 +130,6 @@ The Mobile Acute Care of the Elderly (MACE) model consists of a mobile interdisc
 
 > *[sic — In Table 14-4 (p. 195), the Acute Care for Elders (ACE) row lists "Reduced mortality"; however, neither the chapter text (p. 194) nor the 13-trial ACE meta-analysis (Fox et al., J Am Geriatr Soc 2012;60:2237–2245; N = 6,839) demonstrated a statistically significant mortality reduction. In addition, the Findings column for ACS Geriatric Surgery Verification and Duke POSH lists program standards/components rather than clinical outcome data (reported in the text on p. 200).]*
 
-
 <a id="p196"></a>**[p. 196]**
 
 ![Table 14-4](hazzard8e_ch14_table-14-4_p196.webp)
@@ -142,13 +138,11 @@ The Mobile Acute Care of the Elderly (MACE) model consists of a mobile interdisc
 
 *[Editorial note: In Table 14-4 (p. 196), the outpatient STRIDE row lists "Significantly lower rate of a first adjudicated serious fall injury"; however, the chapter text on p. 202 states that the cluster-randomized trial "did not show a significant lower rate of a first adjudicated serious fall injury."]*
 
-
 <a id="p197"></a>**[p. 197]**
 
 ![Figure 14-1](hazzard8e_ch14_figure-14-1_p197.webp)
 
 *FIGURE 14-1. Acute Care for Elders (ACE).*
-
 
 improvement approach is the e-geriatrician consultation and an automated electronic medical record spreadsheet of relevant items, called the ACE Tracker (Figure 14-2). Consultation can be offered off campus and the ACE Tracker provides a spreadsheet of quality measures, geriatric conditions, and risk factors for adverse outcomes, such as falls and pressure ulcers. The ACE Tracker is a tool that can guide the development of the care plan and has been helpful in disseminating the principles of geriatrics to remote and rural hospitals.
 
@@ -160,13 +154,11 @@ In the ACE consult service, the consultation model applies the same core princip
 
 *FIGURE 14-2. The ACE Tracker.*
 
-
 <a id="p198"></a>**[p. 198]**
 
 ![Figure 14-3](hazzard8e_ch14_figure-14-3_p198.webp)
 
 *FIGURE 14-3. Acute Care for Elders (ACE) principles.*
-
 
 geriatric consultations provide recommendations to the primary team. Geriatric consultation can be performed in multiple clinical settings in the hospital (Figure 14-3). Geriatricians and nurse practitioners who see patients in this model bill Medicare Part B for their services. In some sites, the consultation is performed by nurse practitioners under the supervision of a geriatrician.
 
@@ -181,7 +173,6 @@ The effectiveness of HELP was demonstrated in a prospective, individual-matching
 ![Figure 14-4](hazzard8e_ch14_figure-14-4_p198.webp)
 
 *FIGURE 14-4. Hospital Elder Life Program (HELP).*
-
 
 <a id="p199"></a>**[p. 199]**
 

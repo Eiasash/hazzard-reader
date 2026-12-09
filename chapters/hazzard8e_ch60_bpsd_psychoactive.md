@@ -29,8 +29,6 @@ It is estimated that 5.3 million Americans live with Alzheimer disease (AD), the
 4. Onset of new NPS in patients with dementia, especially systematized delusions, can be mistaken for another psychiatric disorder, such as a major depressive disorder with psychotic features or schizophrenia.
 5. Nonpharmacologic interventions should be the first-line treatment and antipsychotics should be avoided as much as possible, given their lack of efficacy in randomized trials and higher incidence of adverse treatment effects.
 
-*(Items 6–7 are printed on p. 920.)*
-
 6. Appropriate indications for medications include failure of nonpharmacologic therapies and presence of NPS severe enough to interfere with the patient’s overall quality of life and function.
 7. If medications are started, use slow titration, use the lowest effective dose, and reassess its risk/benefit ratio on a regular basis.
 
@@ -86,8 +84,6 @@ The Neuropsychiatric Inventory (NPI) and its variations can be a useful tool in 
 > **Printed wording.** "Excessive fidgetting" (sic): the book spells the word "fidgeting" on p946, in chapter 61. Use the standard spelling when identifying the term.
 
 <a id="p922"></a>**[p. 922]**
-
-*(The paragraph above, from p. 920, runs on here; p. 921 carries only Table 60-1.)*
 
 in clinical research. It includes questions pertaining to changes in the patient’s behavior with screening for the presence of NPS, in addition to ratings of their frequency and severity. The Neuropsychiatric Inventory-Questionnaire (NPI-Q) is a brief version suitable for use in clinical settings. It is a self-administered informant-based instrument that measures the presence and severity of 12 NPS, as well as informant distress. The Neuropsychiatric Inventory-Clinician Rating (NPI-C) is a clinician version that includes expanded domains and items.
 
@@ -192,6 +188,8 @@ Of note, many medications used to treat Parkinson disease, such as anticholinerg
 
 The Alzheimer’s Association estimates that 60% to 70% of older adults with AD and other dementias live in the community and are cared for by family and friends. Nearly all have unmet needs regarding care, services, and support. The Maximizing Independence at Home (MIND at Home) Study found that 99% of patients had unmet needs. The most common domains with unmet needs included: safety (personal and home), general health and medical care, meaningful activities, legal issues, and advanced care planning. Higher unmet needs were reported in individuals who were minorities, had lower income, had fewer impairments in activities of daily living (ADLs), and more symptoms of depression. Caregivers, too, reported unmet needs. Ninety-seven percent reported having one or more unmet needs, with the most common domains being resource referrals, caregiver dementia education, mental health care, and general medical health care.
 
+![Table 60-4: Describe, Investigate, Create, and Evaluate (DICE) approach (p. 924)](hazzard8e_ch60_table60-4.webp)
+
 **Table 60-4 — Describe, investigate, create, and evaluate (DICE) approach**  *(printed 924)*
 
 |  |  |
@@ -239,6 +237,8 @@ Due to the inherent risks of using medications to treat NPS in dementia, nonphar
 <a id="p926"></a>**[p. 926]**
 
 Clinicians should obtain informed consent for medication use from the patient or their legal representatives after discussing potential risks (including so-called “black box warnings” of mortality in the case of antipsychotics) and benefits. Medications should be slowly titrated using starting doses appropriate for older individuals. Although a slow titration schedule is recommended for older adults, medications should still be increased as tolerated to produce an improvement in target symptoms. Behavior logs kept by the caregiver, documenting the timing and pattern of behaviors, may help identify optimal times for medication administration (eg, timing doses of medication to target difficult behaviors such as prior to bathing or dressing).
+
+![Table 60-6: General behavioral strategies for common neuropsychiatric symptoms (p. 926)](hazzard8e_ch60_table60-6.webp)
 
 **Table 60-6 — General behavioral strategies for common neuropsychiatric symptoms**  *(printed 926)*
 
@@ -353,8 +353,6 @@ Aside from depression, antidepressants are also used to treat other NPS, includi
 
 <strong>Trial update. Among 173 randomized participants, escitalopram did not significantly improve agitation at 12 weeks and was associated with QT prolongation. This trial concerned agitation, not major depression.</strong> <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12951298/">S-CitAD, primary outcome and safety</a>
 
-
-
 Though SSRIs are generally well tolerated, common side effects include nausea, diarrhea, anorexia, drowsiness, lethargy, sleep disturbance, tremor, and anxiety. These side effects usually improve after 1 to 2 weeks. Hyponatremia may occur with SSRI treatment and should be assessed particularly in older adults. Some SSRIs, such as paroxetine, have anticholinergic properties and should be avoided in older adults.
 
 **Serotonin norepinephrine reuptake inhibitors** Serotonin norepinephrine reuptake inhibitors (SNRIs) include duloxetine, venlafaxine, and desvenlafaxine. While they are used in late-life depression, evidence for their efficacy in NPS in dementia is limited. A small 6-week randomized placebo-controlled trial of venlafaxine (14 in venlafaxine group, 17 placebo) did not find a significant difference in depressive symptoms between groups. A longer 12-week randomized double blind trial of 20 patients with moderate AD did not find any benefit in venlafaxine for symptoms of depression compared to baseline, though statistically significant change in cognitive and functioning scales were observed. Common side effects of SNRIs include gastrointestinal (GI) distress, headaches, sexual dysfunction, and hyponatremia.
@@ -390,8 +388,6 @@ Case reports, retrospective chart reviews, and one open-label trial (which allow
 **Lithium** <span id="ch60-lithium"></span>The use of lithium, an established treatment for bipolar and other mood disorders with symptoms of agitation, has been limited in dementia by its narrow therapeutic window, leading to adverse effects including toxicity, increased falls, and confusion in prior case reports and trials. There are currently no randomized controlled trials evaluating the use of lithium. However, the Lithium Treatment for Agitation in Alzheimer’s disease (Lit-AD) clinical trial, which uses low-dose lithium, has recently completed recruitment. Though study results are not yet published, this study will serve as the first randomized, double-blind, placebo-controlled trial to assess the efficacy of lithium for symptoms of agitation and aggression, with or without psychosis, in older adults with AD.
 
 <strong>Trial update. In Lit-AD, low-dose lithium did not significantly outperform placebo on the primary agitation and aggression outcome.</strong> <a href="https://pubmed.ncbi.nlm.nih.gov/34059401/">Lit-AD, primary outcome</a>
-
-
 
 **Cholinesterase inhibitors and memantine** Cholinesterase inhibitors (AChI), such as donepezil, galantamine, and rivastigmine, and memantine, a noncompetitive N-methyl-aspartate (NMDA) antagonist, are symptomatic therapies for cognitive symptoms in Alzheimer dementia. They are approved for treatment of mild to moderate AD, while memantine is approved for treatment of moderate to severe AD. Evidence for their efficacy in treating NPS is limited. Meta-analyses of randomized controlled trials have found that donepezil, galantamine, and memantine are superior to placebo in reducing emergence of NPS, though the effects are modest compared to that of neuroleptics. Combination therapy of AChI and memantine, which is sometimes used in moderate to severe AD, has been shown in meta-analysis to have superior outcomes in reducing NPS compared to monotherapy and placebo. In general, AChI and memantine should not be considered first-line pharmacologic agents in the management of acute NPS of moderate or greater severity. Given their potential benefit in delaying cognitive symptom progression and modest improvement of NPS, however, they remain reasonable options for treating chronic NPS in dementia.
 

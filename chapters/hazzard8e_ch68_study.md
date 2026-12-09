@@ -10,6 +10,8 @@ Pain is an unpleasant sensory and emotional experience tied to actual or potenti
 
 Chronic pain affects 25% to 75% of older adults, with higher rates in residential care. Most patients report multisite pain and multiple pain types. Untreated pain and medical complexity worsen outcomes across several domains:
 
+**Pain outcomes, common sources, and care barriers**
+
 | Clinical domain | Key features in older adults |
 |---|---|
 | Adverse outcomes | Falls, disability, immobility, cognitive decline, poorer quality of life |
@@ -31,6 +33,8 @@ Poorly controlled acute postoperative pain harms older adults. Effective periope
 
 The International Classification of Diseases, 11th Revision (ICD-11) separates **chronic primary pain** from six secondary groups. Primary pain acts as a disease itself, such as fibromyalgia or nonspecific low back pain. Secondary pain stems from an underlying medical condition.
 
+**ICD-11 chronic primary versus secondary pain categories**
+
 | ICD-11 category | Defining feature | Examples |
 |---|---|---|
 | Chronic primary pain | Pain acts as a disease itself | Fibromyalgia, nonspecific low back pain, complex regional pain |
@@ -42,6 +46,8 @@ The International Classification of Diseases, 11th Revision (ICD-11) separates *
 
 Acute injury activates local immune cells to release inflammatory chemicals. These signals trigger nerve-ending mediators that protect healing tissue:
 
+**Acute pain pathway steps, mediators, and functions**
+
 | Acute pathway step | Key mediators | Function |
 |---|---|---|
 | Immune activation | Macrophages, leukocytes, mast cells | Respond to acute tissue injury |
@@ -49,6 +55,8 @@ Acute injury activates local immune cells to release inflammatory chemicals. The
 | Nerve-ending release | Substance P, calcitonin gene-related peptide (CGRP) | Activate spinal pain pathways to protect healing tissue |
 
 Central **neuroplasticity** rewires pain circuits so signals persist after initial healing. Why only some patients transition to chronic pain remains under study.
+
+**Pain mechanisms, underlying biology, and clinical features**
 
 | Pain mechanism or state | Underlying biology | Clinical presentation and examples |
 |---|---|---|
@@ -70,6 +78,8 @@ Experimental studies show aging may subtly reduce sensitivity to low-intensity h
 
 Tissue injury alone never explains chronic pain in adults aged 65 years or older. Care therefore follows the **biopsychosocial (BPS) model**, linking three driver domains to physical and cognitive outcomes.
 
+**Biopsychosocial drivers of pain in older adults**
+
 | Biopsychosocial domain | Key drivers in older adults |
 |---|---|
 | Biological | Age, sex, comorbidities, genetics, sleep disturbance, fatigue, tobacco, alcohol, body mass index (BMI) |
@@ -86,6 +96,8 @@ Tissue injury alone never explains chronic pain in adults aged 65 years or older
 Patient **self-report** is the gold standard for assessing pain. Ask for the pain range over the past week rather than only today. Repeat assessments regularly because untreated pain spreads and grows harder to diagnose.
 
 Screen for trauma, poor sleep, and personal stressors such as bereavement that can trigger neuropathic pain. Review joint symptoms, neurologic symptoms, past treatments, and psychiatric or addiction history to gauge opioid risk.
+
+**Essential clinical domains for pain history assessment**
 
 | Assessment domain | Key items to review |
 |---|---|
@@ -121,6 +133,8 @@ Favor **assisted oral feeding** over tube feeding, which fails to prolong life o
 
 Unidimensional scales rate pain intensity using one measure. Multidimensional scales capture life interference and fall risk.
 
+**Pain intensity scales and suitability in cognitive decline**
+
 | Pain scale | Population and visual need | Clinical recommendation |
 |---|---|---|
 | Numeric Rating Scale (NRS) | Intact cognition (vertical preferred) | Hard to convert pain to numbers in cognitive decline |
@@ -138,6 +152,8 @@ Unidimensional scales rate pain intensity using one measure. Multidimensional sc
 
 Multidimensional tools track pain intensity alongside daily function and treatment response. Shorter tools suit routine visits, whereas longer indices take more effort to score.
 
+**Multidimensional pain scales, formats, and clinical roles**
+
 | Pain scale | Items and format | Clinical role |
 |---|---|---|
 | Pain Intensity, Enjoyment in Life, and General Activity (PEG) | 3 questions | Monitor treatment benefit regularly |
@@ -153,6 +169,18 @@ Multidimensional tools track pain intensity alongside daily function and treatme
 Inspect painful regions for erythema or edema, and palpate tender trigger points. Test gait, posture, and range of motion. Perform a targeted neurologic exam for focal weakness, atrophy, or sensory deficits to exclude neuropathic disease.
 
 <span id="ch68-bursa-study" data-reader-metadata="navigation"></span>Sort joint pain into periarticular versus intra-articular disease on exam. **Periarticular disorders** such as elbow bursitis cause focal tenderness and pain mainly on active motion. Passive movement remains preserved. Intra-articular arthritis causes deep or diffuse pain, effusion, and limitation on both active and passive motion.
+
+**Pain assessment and scale selection flow**
+
+```flow
+Start with self-report of past-week pain range -> screen trauma and sleep (p. 1058)
+Intact cognition for numeric rating? (p. 1059)
+yes: Use vertical Numeric Rating Scale or FPS-R; avoid VAS (p. 1059)
+no: Try simple direct questions and ask caregivers (p. 1058)
+Adequate vision for color or thermometer scales? (p. 1059)
+yes: Use Iowa Pain Thermometer or Colored Analog Scale (p. 1059)
+no: Use a nonverbal observational pain scale and focused exam (p. 1058)
+```
 
 <p class="section-sources">Sources: <a href="?chapter=68#p1058">Hazzard pp. 1058–1059</a> · <a href="?chapter=68#book-table-68-3">Table 68-3</a> · <a href="?chapter=68#book-table-68-4">Table 68-4</a> · <a href="?chapter=67#p1048">Ch. 67 p. 1048</a> · Harrison 22e ch. 382, p. 2938</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-dd8d86a52ab0a199b770a4f2,mcq-8b2cfa55422f88f802142d29,mcq-caa086c8705cdeb3606c5536,mcq-34619531f641d311ae985624,mcq-795f2687afa4d5918ddb65de">Asked 5x · 2026, 2025, 2024, 2023</a></p>
@@ -185,6 +213,8 @@ Continued opioid use induces physical dependence. Taper gradually rather than st
 ### Choosing an opioid
 
 Match the drug to pain severity, prior opioid exposure, and organ function. Start low and titrate cautiously to comfort.
+
+**Opioid starting doses, rules, and safety traps**
 
 | Opioid and class | Adult starting dose | Clinical rule and trap |
 |---|---|---|
@@ -227,6 +257,18 @@ Supplemental oxygen can mask hypoventilation on pulse oximetry. Consider continu
 - Opioid-naive or opioid-tolerant status
 - Chronic obstructive pulmonary disease (COPD)
 
+**Safe opioid initiation and hyperalgesia check**
+
+```flow
+Nonopioids and nondrug care fail -> consider opioid trial (p. 1060)
+Start immediate-release opioid at 25% to 50% of younger dose (p. 1060)
+Add bowel regimen -> monitor falls, cognition, and MME/day (p. 1060)
+Reassess within 1 to 4 weeks, then at least every 3 months (p. 1060)
+Pain worsens with diffuse allodynia as opioid doses rise? (p. 1061)
+yes: Suspect opioid-induced hyperalgesia -> taper opioid, add nonopioids (p. 1061)
+no: Reevaluate benefits above 50 MME/day; avoid >90 MME/day (p. 1060)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=68#p1058">Hazzard pp. 1058–1062</a> · <a href="?chapter=68#book-table-68-5">Table 68-5</a> · <a href="?chapter=68#book-table-68-6">Table 68-6</a> · <a href="https://www.gov.il/BlobFolder/policy/mr009-2022/he/files_circulars_mr_mr09_2022.pdf">Israel MoH 9/2022</a> · <a href="https://doi.org/10.1111/jgs.18372">AGS Beers Criteria 2023</a> · Harrison 22e ch. 13, p. 81 · NICE CG140</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-899b765d3570c519f87c4cd6,mcq-d4597da4db93e15793da0f6a,mcq-77c63ac1cd72982a0e62f19f,mcq-e37ba64de1c10f62779e63e7">Asked 4x · 2025, 2023, 2022, 2020</a></p>
 
@@ -246,6 +288,8 @@ All systemic NSAIDs carry serious organ and central nervous system risks. Celeco
 - Kidney injury
 - Cardiovascular events
 - Confusion and agitation
+
+**NSAID dosing and avoidance rules in older adults**
 
 | NSAID | Dosing | Key clinical rule |
 |---|---|---|
@@ -301,6 +345,8 @@ Muscle relaxants treat acute spasm or nocturnal jaw clenching, yet avoid cyclobe
 
 ![Table 68-8 (part 2): Nonopioid coanalgesic benzodiazepines, muscle relaxants, and topical agents (p. 1064)](hazzard8e_ch68_table68-8_p1064.webp)
 
+**Adjuvant analgesic starting doses, toxicities, and monitoring**
+
 | Adjuvant drug | Starting dose | Signature toxicity and monitoring |
 |---|---|---|
 | Duloxetine | 20–60 mg once daily (30 mg/day start) | Raises blood pressure, avoid if CrCl <30 mL/min |
@@ -313,6 +359,16 @@ Muscle relaxants treat acute spasm or nocturnal jaw clenching, yet avoid cyclobe
 | Clonazepam or diazepam | 0.5 mg bedtime or 2–2.5 mg twice daily | Falls and dependence, never mix with opioids |
 | Baclofen or tizanidine | 5–10 mg 3 times daily or 2–4 mg 4 times daily | Avoid baclofen if eGFR <60 mL/min, taper slowly |
 | Lidocaine or capsaicin | 2%–5% topical or 0.075% cream 4 times daily | Initial burning with capsaicin, minimal systemic toxicity |
+
+```chart
+type: bar
+title: Nonopioid and adjuvant daily dose maximums (mg/day)
+Acetaminophen (standard max) | 4,000 mg/day | p. 1062
+Ibuprofen (avoid long-term) | 2,400 mg/day | p. 1063
+Oxcarbazepine (max daily) | 2,400 mg/day | p. 1063
+Carbamazepine (max daily) | 1,200 mg/day | p. 1063
+Naproxen (avoid long-term) | 1,000 mg/day | p. 1063
+```
 
 <p class="section-sources">Sources: <a href="?chapter=68#p1062">Hazzard pp. 1062–1065</a> · <a href="?chapter=68#book-table-68-7">Table 68-7</a> · <a href="?chapter=68#book-table-68-8">Table 68-8</a> · <a href="https://doi.org/10.1111/jgs.18372">AGS Beers Criteria 2023</a> · <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dd7adad2-e2f5-4b43-90a4-522bce0be5b3">Gabapentin prescribing information</a> · <a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021446s046%2C022488s022lbl.pdf">Pregabalin prescribing information 2025</a> · STOPP/START v3 · ACR 2026 · NICE CG173 · WHO 2023 · Harrison 22e ch. 14, p. 97</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1a35ec921b0a54fb337bf6ae,mcq-17e66840ae11bd49e4b668cf,mcq-372ee0c239b0866b869ae17a,mcq-c6d5d418c0657e5ffa7923f3,mcq-7e4990226f4077abd0308485,mcq-3e123a9bd8bb77dc77805cf5,mcq-d705e101701ec10430730317">Asked 7x · 2026, 2025, 2024, 2020</a></p>
@@ -333,6 +389,8 @@ Multimodal chronic pain care pairs procedures, rehabilitation, and behavioral th
 | Orofacial nerve blocks | Trigeminal or facial postherpetic neuralgia flares | Brain magnetic resonance imaging (MRI) first to exclude mass or compression |
 
 Review radiographs, computed tomography (CT), or MRI before an ESI, noting imaging often poorly predicts symptoms. Pair sacroiliac blocks with physiotherapy or transcutaneous electrical nerve stimulation (TENS).
+
+**Epidural steroid injection safety and sacroiliac exam tests**
 
 | Procedure safety or exam | Key clinical items |
 |---|---|
@@ -356,6 +414,8 @@ Intra-articular options include corticosteroids, hyaluronic acid (HA) in one to 
 
 Orofacial blocks relieve refractory trigeminal or postherpetic neuralgia when anticonvulsants are poorly tolerated. They help when pain impairs speech, chewing, or swallowing. Refer refractory patients to neurosurgery for microvascular decompression, rhizotomy, or gamma knife radiosurgery.
 
+**Targeted nerve blocks and their clinical indications**
+
 | Nerve block target | Clinical indication |
 |---|---|
 | Inferior alveolar (V3) | Trigeminal neuralgia (mandibular division) |
@@ -375,6 +435,18 @@ Psychological therapies reduce distress and disability in chronic pain. Support 
 
 > Current practice (not the book): World Health Organization (WHO) targets chronic primary low back pain. Guidelines favor structured exercise, CBT, acupuncture, and massage, while discouraging routine TENS.
 
+**Spine and fracture intervention decision flow**
+
+```flow
+Conservative care fails -> review imaging and localize spine pain (p. 1065)
+Radicular pain or stenosis without infection or coagulopathy? (p. 1065)
+yes: Consider lumbar ESI for weeks to months of relief (p. 1065)
+no: Do facet MB or SIJ block -> denervate if 80% relief (p. 1066)
+Acute painful osteoporotic VCF without coagulopathy, burst, or >66% height loss? (p. 1066)
+yes: Vertebroplasty or kyphoplasty may be considered (p. 1066)
+no: Avoid vertebral augmentation and continue conservative rehab (p. 1066)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=68#p1065">Hazzard pp. 1065–1068</a> · ASBMR Task Force 2019 · ACR 2026 · WHO 2023</p>
 
 ## Book quirks
@@ -391,45 +463,45 @@ Psychological therapies reduce distress and disability in chronic pain. Support 
 
 ### What the exam asked
 
-- **2026:** Choose the **Colored Analog Scale (CAS)** in older adults with cognitive decline if vision allows. Avoid the **Visual Analog Scale (VAS)**.
-- **2026:** Check **blood pressure** before and during duloxetine therapy because it can raise blood pressure.
-- **2026:** Classify **angina** (ischemia) as nociceptive pain. Diabetic neuropathy, postherpetic neuralgia, and phantom limb pain are **neuropathic**.
-- **2025:** Suspect **amitriptyline** when low-dose pain therapy causes confusion, dry mouth, blurred vision, and constipation.
-- **2025:** Add no **acetaminophen** above 4,000 mg/day total across routes. Chronic obstructive pulmonary disease warrants cautious opioids, not withholding.
-- **2025:** Suspect **opioid-induced hyperalgesia** when escalating high-dose potent opioids worsens pain. Taper the opioid slowly.
-- **2025:** In advanced dementia, **tube feeding** increases pressure ulcers without prolonging life or preventing aspiration. Favor oral feeding.
-- **2025:** In advanced dementia aspiration pneumonia, **antibiotics** improve survival without comfort. Align care with comfort goals.
-- **2024:** Check **serum sodium** on carbamazepine for hyponatremia risk. Also monitor drug levels, blood count, and liver/renal tests.
-- **2024:** For non-neuropathic low back pain failing nonopioids and physiotherapy, start **duloxetine** 30 mg/day. Avoid SSRIs and fentanyl.
-- **2024:** **Bursitis** hurts mainly on active motion with preserved passive range. **Arthritis** limits both active and passive motion.
-- **2023:** For severe cancer pain in an opioid-naive adult taking acetaminophen, start **immediate-release oxycodone** low and titrate.
-- **2023:** Use **PAINAD** (Pain Assessment in Advanced Dementia) when severe dementia prevents self-report.
-- **2022:** Counsel that opioid nausea and drowsiness usually fade in days. **Constipation** requires standing laxatives.
-- **2020:** At creatinine clearance (CrCl) 25 mL/min, avoid **duloxetine** (<30 mL/min). Reduce gabapentinoids (<60 mL/min) or use topical capsaicin.
-- **2020:** Abrupt opioid cessation triggers withdrawal in **physical dependence**. Taper opioids gradually.
+- **2026, 2023:** Choose **Colored Analog Scale** in cognitive decline if vision allows (avoid **Visual Analog Scale**); use **PAINAD** in severe dementia.
+- **2026:** **Angina**, osteoarthritis, and cellulitis are **nociceptive**; diabetic neuropathy, postherpetic neuralgia, and phantom limb pain are **neuropathic**.
+- **2026, 2024:** Check **blood pressure** on duloxetine (low back pain failing nonopioids/physiotherapy; avoid SSRIs); check **sodium**, levels, CBC, and liver/renal tests on carbamazepine.
+- **2025:** Suspect **opioid-induced hyperalgesia** if escalating potent opioids worsens pain (taper slowly). COPD warrants cautious opioids, not withholding.
+- **2025:** In advanced dementia, **tube feeding** increases pressure ulcers without survival or aspiration benefit (favor oral feeding); pneumonia **antibiotics** improve survival without comfort.
+- **2024, 2022, 2020:** **Bursitis** hurts on active motion, sparing passive range (**arthritis** limits both). Opioid nausea/drowsiness fade; **constipation** needs standing laxatives; taper **physical dependence**.
 
-### Must-know thresholds and rules
-
-Classify pain duration and mechanism first, then match scales to cognition and vision. Adjust every analgesic dose for organ function and fall risk.
-
-| Domain | Hazzard thresholds and ranges | Current practice |
+| Measure | Value | Page / Asked |
 |---|---|---|
-| Pain duration | Acute ≤3 months, chronic >3 months, high-impact ≥6 months | Chronic pain **25% to 75%** (60%–70% multisite, >60% multiple types) |
-| Prevalence | Neuropathic 7% to 10%; arthritis 60% aged ≥65 years | Vertebral fractures 40% to 50% over 80 years (5-fold repeat, T12–L3) |
-| Pain scales | NRS (0–5/10/20/100), 3-item PEG, 12-item GPM-SF, 15-item BPI-SF, 78-word McGill | Standard BPI-SF 0–10; WOMAC 3.1 has 24 items |
-| Opioids | Start 25%–50% adult dose; review 1–4 weeks; weigh 50, avoid 90 MME/day; tramadol max 300 mg/day; codeine max 360 mg/day | Israel MoH 9/2022 monitors noncancer opioids; tramadol max 200 mg/day if CrCl <30 mL/min |
-| Procedures | 80% block relief for denervation; height loss >66% contraindicates augmentation; knee steroid 40–80 mg (<3 months); HA 1–5 shots | Routine augmentation, hyaluronic acid (HA), and platelet-rich plasma (PRP) unsupported |
+| Acetaminophen | 500–1,000 mg every 6 h; max **4,000 mg/day** all routes (**2,000–3,000 mg/day** liver/alcohol) | [p. 1062](?chapter=68#p1062) · 2025 |
+| Opioid initiation | Start IR at ~**25%–50%** adult dose; single agent avoids acetaminophen cap | [p. 1060](?chapter=68#p1060) · 2023 |
+| Oxycodone IR | 5–10 mg every 4–6 h (adult start) | [p. 1061](?chapter=68#p1061) · 2023 |
+| Transdermal fentanyl | 25 mcg/h patch every 72 h; **avoid** if opioid-naive | [p. 1061](?chapter=68#p1061) · 2024, 2023 |
+| Visual Analog Scale | 100 mm line; **avoid** (high failure, low reliability) | [p. 1059](?chapter=68#p1059) · 2026 |
+| Duloxetine | 20–60 mg/day; 4-wk taper; avoid after falls/fractures | [p. 1063](?chapter=68#p1063) · 2026, 2024 |
+| Amitriptyline, nortriptyline | 10–50 mg bedtime; **avoid** (anticholinergic toxicity, falls) | [p. 1063](?chapter=68#p1063) · 2025 |
+| Carbamazepine, oxcarbazepine | 200–400 mg 2×/day (max 1,200); 150–300 mg 2×/day (max 2,400 mg/day) | [p. 1063](?chapter=68#p1063) · 2024 |
+| Gabapentin, pregabalin | Gabapentin 100 mg bedtime, up to 900 mg 3×/day; pregabalin 25 mg bedtime, up to 75 mg 3×/day; renal contraindication printed; avoid concurrent opioids | [p. 1063](?chapter=68#p1063) · 2020 |
+| Capsaicin 0.075% cream | Thin film up to 4×/day | [p. 1064](?chapter=68#p1064) · 2020 |
+| Pain duration | Acute approx. ≤3 mo; chronic >3 mo; high-impact: 6 mo daily limitation | [p. 1055](?chapter=68#p1055) |
+| Chronic pain burden | Estimated 25%–75% (higher in care homes); 60%–70% multisite; >60% multiple types | [p. 1055](?chapter=68#p1055) |
+| Neuropathic & OA burden | Neuropathic 7%–10% overall; arthritis/chronic joint pain 60% (≥65 yr) | [p. 1056](?chapter=68#p1056), [p. 1066](?chapter=68#p1066) |
+| Vertebral fractures | Estimated 40%–50% (>80 yr); 5× repeat risk; 25% from falls; T12–L3 | [p. 1066](?chapter=68#p1066) |
+| Other pain scales | NRS 0–5/10/20/100 (vertical preferred); FPS-R 6 faces; PEG 3, GPM-SF 12, BPI-SF 15 items; McGill 78 words | [p. 1059](?chapter=68#p1059) |
+| Opioid follow-up, MME | Reassess 1–4 wk, then every 3 mo; weigh >50, avoid >90 MME/day | [p. 1060](?chapter=68#p1060) |
+| Codeine, tramadol | Codeine 15–60 mg every 4 h (max 360 mg/day); tramadol 25–50 mg every 4–6 h (max 300 mg/day) | [p. 1061](?chapter=68#p1061) |
+| Strong IR/ER opioids | Morphine IR 10 mg, tapentadol 50 mg (every 4–6 h); hydromorphone IR 1–2 mg (every 3–4 h); methadone 2.5–10 mg/day; avoid ER if naive | [p. 1061](?chapter=68#p1061) |
+| Buprenorphine | 75–150 mcg buccal 2×/day (max 900 mcg); 5 mcg/h patch every 7 d (max 20 mcg/h); 0.3 mg IV/IM every 6 h | [p. 1061](?chapter=68#p1061) |
+| Post-op CO₂ monitoring | First 24 h in high-risk opioid patients (O₂ may mask hypoventilation) | [p. 1062](?chapter=68#p1062) |
+| Oral NSAIDs | Ibuprofen ≤2,400, naproxen ≤1,000, diclofenac ≤150–200 mg/day; meloxicam 7.5–15 mg/day; nabumetone 1,000 mg 1–2×/day; celecoxib 100–200 mg 2×/day | [p. 1063](?chapter=68#p1063) |
+| Topical & avoided NSAIDs | Topical diclofenac 1% gel 2–4 g ≤4×/day; **avoid** indomethacin and ketorolac | [p. 1063](?chapter=68#p1063) |
+| Venlafaxine | 37.5–75 mg/day; 4-wk taper; avoid after falls/fractures | [p. 1063](?chapter=68#p1063) |
+| Benzodiazepines | Clonazepam 0.5 mg bedtime; diazepam 2–2.5 mg ≤2×/day; >30 d may cause dependence; avoid concurrent opioids | [p. 1064](?chapter=68#p1064), [p. 1065](?chapter=68#p1065) |
+| Muscle relaxants | Baclofen 5–10 mg ≤3×/day; tizanidine 2–4 mg ≤4×/day; **avoid** cyclobenzaprine, methocarbamol, metaxalone | [p. 1064](?chapter=68#p1064) |
+| Topical lidocaine | 3%–5% cream, 2% mucosal, 1.8%–5% patch | [p. 1064](?chapter=68#p1064) |
+| Spine procedures | 80% facet or sacroiliac block relief supports denervation; height loss >66% contraindicates vertebroplasty/kyphoplasty | [p. 1066](?chapter=68#p1066) |
 
-| Drug class | Book dose | Safety and monitoring rule |
-|---|---|---|
-| Acetaminophen | 500–1,000 mg every 6 hours, max **4,000 mg/day** (2,000–3,000 liver/alcohol) | Count all oral, intravenous, and combination sources |
-| NSAIDs | Ibuprofen ≤2,400, naproxen ≤1,000, meloxicam 7.5–15, diclofenac ≤150–200, nabumetone 1,000–2,000 mg/day, celecoxib 100–200 mg twice daily | Avoid indomethacin and ketorolac; avoid systemic drugs if CrCl <30 mL/min |
-| Antidepressants | Duloxetine 20–60 mg/day (start 30 mg/day), venlafaxine 37.5–75 mg/day, tricyclics 10–50 mg bedtime | Check blood pressure on duloxetine; avoid <30 mL/min; avoid tricyclics |
-| Gabapentinoids | Gabapentin 100 bedtime to 900 mg 3×/day, pregabalin 25 bedtime to 75 mg 3×/day | Reduce below CrCl 60 mL/min; avoid concurrent opioids |
-| Sodium blockers | Carbamazepine 200–400 mg twice daily (max 1,200), oxcarbazepine 150–300 mg twice daily (max 2,400) | Monitor sodium, drug levels, blood count, liver/renal tests |
-| Relaxants / Benzodiazepines | Baclofen 5–10 mg 3×/day, tizanidine 2–4 mg 4×/day, clonazepam 0.5 mg bedtime | Avoid cyclobenzaprine, methocarbamol, metaxalone; avoid baclofen if eGFR <60 mL/min |
 
-<p class="section-sources">Sources: <a href="?chapter=68#p1055">Hazzard pp. 1055–1068</a> · <a href="?chapter=67#p1048">Ch. 67 p. 1048</a> · <a href="https://www.gov.il/BlobFolder/policy/mr009-2022/he/files_circulars_mr_mr09_2022.pdf">Israel MoH 9/2022</a> · <a href="https://doi.org/10.1111/jgs.18372">AGS Beers Criteria 2023</a></p>
+<p class="section-sources">Sources: <a href="?chapter=68#p1055">Hazzard pp. 1055–1068</a> · <a href="?chapter=67#p1048">Ch. 67 p. 1048</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-dd8d86a52ab0a199b770a4f2,mcq-1a35ec921b0a54fb337bf6ae,mcq-dd85189b9b4331793e4d5fdc,mcq-17e66840ae11bd49e4b668cf,mcq-8b2cfa55422f88f802142d29,mcq-372ee0c239b0866b869ae17a,mcq-caa086c8705cdeb3606c5536,mcq-899b765d3570c519f87c4cd6,mcq-c6d5d418c0657e5ffa7923f3,mcq-7e4990226f4077abd0308485,mcq-3e123a9bd8bb77dc77805cf5,mcq-34619531f641d311ae985624,mcq-d4597da4db93e15793da0f6a,mcq-795f2687afa4d5918ddb65de,mcq-77c63ac1cd72982a0e62f19f,mcq-d705e101701ec10430730317,mcq-e37ba64de1c10f62779e63e7">Asked 17x · 2026, 2025, 2024, 2023, 2022, 2020</a></p>
 
 ## Israeli context
@@ -574,25 +646,21 @@ Classify pain duration and mechanism first, then match scales to cognition and v
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch32">Ham's chapter 32: Persistent Pain</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Burden and pain types</strong></p>
-<ul>
-<li><strong>Nociplastic pain</strong>: altered nociception without tissue or nerve lesion (<strong>fibromyalgia</strong>, complex regional pain syndrome). <span class="hams-cite">(Ham's p. 319)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>NSAIDs, corticosteroids and acetaminophen</strong></p>
-<ul>
-<li>Differs from Hazzard p. 1063: Ham's doses ibuprofen <strong>400–800 mg</strong> every 6–8 hours up to <strong>3200 mg/day</strong> (higher than Hazzard) and naproxen <strong>220–500 mg</strong> twice daily. <span class="hams-cite">(Ham's p. 322)</span></li>
-<li><strong>Dexamethasone</strong> is preferred for pain; never combine corticosteroids with NSAIDs. <span class="hams-cite">(Ham's p. 321–323)</span></li>
-<li>Differs from Hazzard p. 1062: Ham's caps acetaminophen at <strong>3000 mg/day</strong> in older adults (Hazzard allows <strong>4000 mg/day</strong>, <strong>2000 to 3000 mg</strong> in liver or alcohol risk). <span class="hams-cite">(Ham's p. 323)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Choosing an opioid</strong></p>
-<ul>
-<li>Avoid <strong>morphine</strong> in renal failure (caution at <strong>GFR &lt;50</strong>); <strong>hydromorphone</strong> (<strong>4×</strong> morphine potency) is preferred. <span class="hams-cite">(Ham's p. 323–324)</span></li>
-<li>Avoid <strong>meperidine</strong> (delirium, seizures). Up to <strong>10%</strong> cannot convert <strong>codeine</strong> to morphine. <span class="hams-cite">(Ham's p. 323–325)</span></li>
-<li>Differs from Hazzard p. 1061: Ham's starts methadone at <strong>2.5 mg</strong> every 6–12 hours (Hazzard once daily); half-life <strong>12 to 190 hours</strong>, titrate every <strong>5 days</strong> minimum, check <strong>ECG</strong>. <span class="hams-cite">(Ham's p. 323–325)</span></li>
-<li><strong>Buprenorphine</strong> has a <strong>ceiling on respiratory depression</strong> with no age adjustment; taper full agonists before switching. <span class="hams-cite">(Ham's p. 325)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Opioid adverse effects</strong></p>
-<ul>
-<li>Use stimulant or osmotic laxatives with opioids; <strong>docusate is ineffective</strong>. <span class="hams-cite">(Ham's p. 325)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Nociplastic pain</td><td>Not specified</td><td>Altered nociception without tissue or nerve lesion (<strong>fibromyalgia</strong>, complex regional pain syndrome) (Ham's p. 319)</td></tr>
+<tr><td>Ibuprofen and naproxen dosing</td><td>Lower ibuprofen maximum (p. 1063)</td><td>Ibuprofen <strong>400–800 mg</strong> every 6–8 hours up to <strong>3200 mg/day</strong>; naproxen <strong>220–500 mg</strong> twice daily (Ham's p. 322)</td></tr>
+<tr><td>Corticosteroids for pain</td><td>Not specified</td><td><strong>Dexamethasone</strong> preferred; never combine corticosteroids with NSAIDs (Ham's p. 321–323)</td></tr>
+<tr><td>Acetaminophen daily maximum</td><td>Allows <strong>4000 mg/day</strong>; <strong>2000 to 3000 mg</strong> in liver or alcohol risk (p. 1062)</td><td>Caps at <strong>3000 mg/day</strong> in older adults (Ham's p. 323)</td></tr>
+<tr><td>Morphine and hydromorphone</td><td>Not specified</td><td>Avoid <strong>morphine</strong> in renal failure (caution at <strong>GFR &lt;50</strong>); <strong>hydromorphone</strong> (<strong>4×</strong> morphine potency) preferred (Ham's p. 323–324)</td></tr>
+<tr><td>Meperidine and codeine</td><td>Not specified</td><td>Avoid <strong>meperidine</strong> (delirium, seizures); up to <strong>10%</strong> cannot convert <strong>codeine</strong> to morphine (Ham's p. 323–325)</td></tr>
+<tr><td>Buprenorphine switching</td><td>Not specified</td><td>Has a <strong>ceiling on respiratory depression</strong> with no age adjustment; taper full agonists before switching (Ham's p. 325)</td></tr>
+</tbody>
+</table>
+<p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Opioid safety and switching rules (From Ham's 8e, p. 323–325)</strong></p>
+<pre data-reader-metadata="hams-visual"><code class="language-flow">GFR &lt;50? (Ham's 8e, p. 323–324)
+yes: Avoid morphine; prefer hydromorphone (Ham's 8e, p. 323–324)
+no: Avoid meperidine; taper agonists before buprenorphine (Ham's 8e, p. 323–325)
+All opioids -&gt; stimulant or osmotic laxative, skip docusate (Ham's 8e, p. 325)</code></pre>
 </div>

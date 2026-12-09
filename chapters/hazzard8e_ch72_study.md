@@ -10,6 +10,8 @@ Older adults hold diverse views on illness, independence, and end-of-life care. 
 
 Teams can analyze conflicts with the **Jonsen four-box method** or the CASES framework. The four boxes cover medical indications, patient preferences, quality of life, and contextual features. CASES stands for Clarify, Assemble, Synthesize, Explain, and Support. Ethics consultants advise on justifiable options rather than issuing binding orders.
 
+**Comparison of CASES step, Bedside or ethics consultation action**
+
 | CASES step | Bedside or ethics consultation action |
 | --- | --- |
 | **1. Clarify** | Confirm whether the issue is a true ethical conflict rather than a legal or communication problem |
@@ -45,6 +47,8 @@ A medical-only power of attorney not deposited with the Administrator General st
 
 Jameton coined the term **moral distress** in 1984. It occurs when external or internal barriers force clinicians to act against core values. Although studied most often in nursing, it affects all professions and leaders. Different team members may feel distress from different aspects of the same case.
 
+**Root-cause domains and examples of clinician moral distress**
+
 | Root-cause domain | Key examples |
 | --- | --- |
 | **Clinical situations** | Non-beneficial treatment, prolonging dying, inadequate consent or analgesia, false hope, poor truth-telling, conflicting duties, or inappropriate resource use |
@@ -52,6 +56,8 @@ Jameton coined the term **moral distress** in 1984. It occurs when external or i
 | **External constraints** | Poor team communication, interprofessional (registered nurse to physician) or intraprofessional hierarchies, understaffing, conflicting policies, litigation pressure, and tolerated disruptive behavior |
 
 Distress may not fully return to baseline after a difficult episode. Instead, repeated events accumulate **moral residue** in a crescendo effect. Over time, this buildup drives burnout, job resignation, or leaving practice.
+
+**Consequences of moral distress across patients, clinicians, and organizations**
 
 | Affected level | Consequences of moral distress and residue |
 | --- | --- |
@@ -66,7 +72,7 @@ Clinicians and organizations can respond to moral distress with practical steps.
 - Building individual moral resilience.
 - Escalating institutional root causes to leadership.
 
-<div hidden data-study-aid="Moral distress, moral residue & root causes" data-reader-metadata="study-aid"></div>
+<div hidden data-study-aid="Moral distress and residue" data-reader-metadata="study-aid"></div>
 
 <p class="section-sources">Sources: <a href="?chapter=72#p1097">Hazzard p. 1097–1098, 1100–1101</a></p>
 
@@ -86,6 +92,8 @@ Disclosure is appropriate in mild dementia when the patient retains capacity. By
 
 Structured communication improves difficult conversations. The six-step **SPIKES** protocol guides clinicians through breaking bad news. SPIKES stands for Setting, Perception, Invitation, Knowledge, Emotions, and Strategy and Summary.
 
+**SPIKES protocol steps for breaking bad news**
+
 | SPIKES step | Key clinical action |
 | --- | --- |
 | **1. Setting** | Private, quiet room with seating for all, family invited, phones silenced, rapport via eye contact and touch |
@@ -95,7 +103,7 @@ Structured communication improves difficult conversations. The six-step **SPIKES
 | **5. Emotions** | Acknowledge and validate emotional responses empathetically (termed *Empathy* in some texts) before giving more detail |
 | **6. Strategy and Summary** | Summarize the discussion, answer questions, and agree on a clear next-step plan |
 
-<div hidden data-study-aid="SPIKES protocol for breaking bad news" data-reader-metadata="study-aid"></div>
+<div hidden data-study-aid="SPIKES bad news protocol" data-reader-metadata="study-aid"></div>
 
 <p class="section-sources">Sources: <a href="?chapter=72#p1101">Hazzard p. 1101–1102</a>; <a href="?chapter=10#p152">Ch. 10 p. 152</a>; <a href="?chapter=81#p1264">Ch. 81 p. 1264</a>; Harrison 22e, p. 77</p>
 
@@ -106,6 +114,8 @@ When a patient lacks decision-specific capacity, an authorized surrogate guides 
 Shared decision-making pairs patient values with goal-concordant recommendations rather than isolated survival statistics. Avoid calling care "futile" in family talks. Survival estimates are imprecise, and qualitative judgments risk imposing clinician values.
 
 Instead, ask **what Matters** to the patient, using the Age-Friendly Health Systems 4Ms framework. Clarify what "doing everything" actually means for them. Clinicians need not offer interventions that cannot serve those goals.
+
+**Evidence and ethical guidance for advanced-illness interventions**
 
 | Chronic-illness decision | Evidence and ethical guidance |
 | --- | --- |
@@ -130,13 +140,15 @@ Under section 21, clinicians cannot stop **continuous** life-sustaining treatmen
 
 Even when competent patients decline life prolongation, clinicians reasonably urge accepting oxygen, nutrition, and fluids. In the final stage, fluids continue unless they cause harm or suffering. For dying patients, emergency life-saving care applies unless refusal is documented. In the final stage, emergency life-saving treatment may be withheld unless wishes specify otherwise.
 
-<div hidden data-study-aid="CASES ethics framework, surrogates & goals of care" data-reader-metadata="study-aid"></div>
+<div hidden data-study-aid="CASES framework and surrogacy" data-reader-metadata="study-aid"></div>
 
 <p class="section-sources">Sources: <a href="?chapter=72#p1098">Hazzard p. 1098, 1102–1103</a>; <a href="?chapter=59#p916">Ch. 59 p. 916</a>; <a href="?chapter=83#p1294">Ch. 83 p. 1294, 1296–1297</a>; Harrison 22e, p. 88–89; Israeli Dying Patient Act (2005) &amp; Israel Medical Association guidance on ICD deactivation (2020)</p>
 
 ## Managing refractory suffering near the end of life
 
 Severe, intolerable symptoms sometimes persist near the end of life despite skilled palliative care. Clinicians and families must distinguish four ethically and legally distinct approaches.
+
+**End-of-life options for refractory suffering and legal rules**
 
 | End-of-life option | Key definition and ethical or legal rule |
 | --- | --- |
@@ -168,7 +180,7 @@ A patient asking about PAD invites exploring unbearable suffering and fears of d
 
 > Current practice (not the book): Israel’s Dying Patient Law prohibits active euthanasia (section 19) and assisted suicide (section 20), even by request. Voluntary euthanasia is legal in Canada, Spain, Colombia, Western Australia, and New Zealand.
 
-<div hidden data-study-aid="Intractable end-of-life suffering: sedation, VSED, PAD & euthanasia" data-reader-metadata="study-aid"></div>
+<div hidden data-study-aid="Palliative sedation and VSED" data-reader-metadata="study-aid"></div>
 
 <p class="section-sources">Sources: <a href="?chapter=72#p1098">Hazzard p. 1098, 1104–1106</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10865771/">EAPC Palliative Sedation Framework, Palliat Med 2024</a>; <a href="https://me.health.gov.il/older-adult/services-rights/before-saying-goodbye/euthanasia/">Israeli Ministry of Health</a>; Harrison 22e, Table 13-8, p. 89–90</p>
 
@@ -179,6 +191,8 @@ Common medical triggers for **driving cessation** include epilepsy, stroke, deme
 Follow local reporting laws carefully. In Israel, physicians must report medically unsafe drivers age 16 years or older. Traffic Ordinance section 12B and Ministry of Health Circular 6/2023 override confidentiality here. Where reporting is not mandatory, seek a release or weigh confidentiality against crash harm.
 
 Household firearms increase completed suicide risk. Ask routinely about firearms in patients with dementia or depression. Include the patient in counseling during mild dementia. As dementia progresses, plan safe storage, disabling, or removal ("firearm sunset") with family.
+
+**5 Ls firearm safety screening questions and counseling focus**
 
 | 5 Ls firearm screen | Counseling focus |
 | --- | --- |
@@ -204,7 +218,7 @@ Clinicians should assess sexual consent capacity systematically. Evaluate the re
 
 Facilities must also evaluate the proposed partner's cognition, awareness of wishes, and freedom from coercion. Address family and staff concerns, and plan for cardiovascular safety and privacy. When confusion distresses a spouse, suggest mutually welcome **nonsexual intimacy** such as holding hands, touching, or massage.
 
-<div hidden data-study-aid="Driving, firearms (5 Ls), sexual consent & scarce-resource triage" data-reader-metadata="study-aid"></div>
+<div hidden data-study-aid="Safety consent and triage" data-reader-metadata="study-aid"></div>
 
 <p class="section-sources">Sources: <a href="?chapter=72#p1106">Hazzard p. 1106–1109</a>; <a href="?chapter=37#p549">Ch. 37 p. 549</a>; Traffic Ordinance section 12B &amp; Israeli Ministry of Health Circular 6/2023</p>
 
@@ -224,6 +238,8 @@ Crisis scores also differ in how they weight age. The Modified Sequential Organ 
 
 During COVID-19, the **Israel Ad Hoc COVID-19 Committee** issued crisis triage guidelines. They apply only when ICU and ventilator demand overwhelms supply. An arm's-length triage team uses a "soft utilitarian" framework. Ideally, this team includes an intensivist, geriatrician, palliative care physician, and senior nurse.
 
+**Israeli crisis triage criteria and priority allocation rules**
+
 | Israeli crisis triage element | Guideline rule |
 | --- | --- |
 | **Primary criteria** | Premorbid basic activities of daily living (ADLs) (flagging chair-bound, bedridden, or long-term nursing care) and severe comorbidities (heart failure, chronic renal or lung failure, diabetes, advanced cancer, or advanced dementia) |
@@ -231,7 +247,7 @@ During COVID-19, the **Israel Ad Hoc COVID-19 Committee** issued crisis triage g
 | **Priority order** | Prioritize severely ill patients likely to survive only if ventilated, followed by those whose survival rises substantially with treatment; withhold ICU/ventilation when prognosis is poor even if treated (providing active palliative care) |
 | **Upstream preparation** | Encourage advance directives or enduring power of attorney in advance; if home pulse oximetry is unavailable for dyspnea, a respiratory rate over 20 breaths/min suggests worsening |
 
-<p class="section-sources">Sources: <a href="?chapter=72#p1098">Hazzard p. 1098, 1109–1110</a>; Harrison 22e, p. 72; Clarfield et al., J Am Geriatr Soc 2020;68:1370–1375</p>
+<p class="section-sources">Sources: <a href="?chapter=72#p1098">Hazzard p. 1098, 1109–1110</a>; Harrison 22e, p. 72; Clarfield et al. J Am Geriatr Soc 2020;68:1370–1375</p>
 
 ## Book quirks
 
@@ -247,7 +263,7 @@ During COVID-19, the **Israel Ad Hoc COVID-19 Committee** issued crisis triage g
 - **2023:** For incapacitated dying patients, follow directives, proxy, committee, or close person's affidavit.
 - **2023:** In hospital, the Dying Patient Act "responsible physician" is the department or unit director.
 - **2023:** Before stopping dialysis in a capacitated patient, verify the refusal is not depression.
-- **2022:** In final-stage dying patients, withholding emergency care (e.g., hyperkalemia) is allowed unless requested.
+- **2022:** In final-stage dying patients, withholding emergency care (e.g. hyperkalemia) is allowed unless requested.
 - **2020:** Scarce-ventilator triage prioritizes premorbid function, comorbidities, and biological age over chronological age.
 
 | Number | What it means | Asked? |
@@ -284,11 +300,11 @@ Under severe scarcity, the committee proposed a **"soft utilitarian"** priority 
 
 An arm's-length **hospital triage team**—ideally an intensivist, geriatrician, palliative care physician, and senior nurse—supervises triage (p. 1373). Posttriage, **beneficence** demands active, humane palliative care (dyspnea relief, hypodermoclysis, terminal sedation when appropriate) so nursing-home residents are never left unattended, while **nonmaleficence** (*Primum Non Nocere*) protects severely frail or end-stage dementia patients from futile death on ventilation (pp. 1373–1375).
 
-<div hidden data-study-aid="Israel Ad Hoc COVID-19 Committee Guidelines for Older Persons (2020) — not from Hazzard" data-reader-metadata="study-aid"></div>
+<div hidden data-study-aid="Israeli COVID triage guidelines" data-reader-metadata="study-aid"></div>
 
 ### Key Israeli statutory and triage thresholds
 
-- Clarfield 2020 Israeli COVID-19 committee criteria: **premorbid function** and **comorbidity** first, **biological age** only as an advisory tiebreaker (borderline cases and **85 years or older**); chronological age alone rejected (Clarfield et al., JAGS 2020, pp. 1372–1374). *Asked 2020.*
+- Clarfield 2020 Israeli COVID-19 committee criteria: **premorbid function** and **comorbidity** first, **biological age** only as an advisory tiebreaker (borderline cases and **85 years or older**); chronological age alone rejected (Clarfield et al. JAGS 2020, pp. 1372–1374). *Asked 2020.*
 - Dying Patient Law (2005): dying patient **6 months or less** (section 8(א)); final stage = failure of several vital systems + **2 weeks or less** (section 8(ב)); capable age **17 years and older** (section 3); directives and POA valid **5 years** (sections 34, 39); continuous treatment withdrawal prohibited, cyclic non-renewal and ICD shock deactivation permitted (section 21; IMA 2020). *Asked June 2022, June 2023, June 2025.*
 - Temporary decision-maker (Amendment 16, 2024): valid **6 months** for urgent non-emergency care with capacity re-checked before every treatment; **excluded** from Dying Patient Law matters (section 57).
 
@@ -298,13 +314,13 @@ An arm's-length **hospital triage team**—ideally an intensivist, geriatrician,
 
 <p dir="rtl"><strong>הימנעות מטיפול, מצבי חירום, טיפול רציף מול מחזורי וטיפול מקל (סעיפים 15–23; הר״י 2020).</strong> <strong>בעל כשרות</strong> שאינו רוצה בהארכת חיים (סעיף 15): מכבדים רצונו להימנע מטיפול, אך עושים מאמץ סביר לשכנעו לקבל חמצן, מזון ונוזלים (אף מלאכותית), טיפולים שגרתיים וטיפול מקל. <strong>חסר כשרות נוטה למות</strong> עם סבל משמעותי (סעיף 16): נמנעים מטיפול הקשור לבעיה חשוכת המרפא (כולל החייאה, הנשמה, דיאליזה, כימותרפיה והקרנות), אך <strong>אין להימנע מ״טיפול נלווה״</strong> (טיפולים שגרתיים למחלות רקע, טיפול מקל, מזון ונוזלים אף מלאכותית). <strong>חסר כשרות בשלב סופי</strong> עם סבל משמעותי (סעיף 17): נמנעים מכל טיפול לרבות טיפול נלווה ומזון, אך ממשיכים ב<strong>מתן נוזלים</strong> (אף מלאכותית) אלא אם הרופא האחראי קבע שהם גורמים סבל או נזק. <strong>מצב חירום רפואי (סעיף 18):</strong> בחולה הנוטה למות חל סעיף 15(3) לחוק זכויות החולה (מותר לטפל ללא הסכמה; פעולה בתוספת הראשונה בחתימת שלושה רופאים כשאפשר) אלא אם ידוע שנקבע כדין רצונו להימנע; <strong>בשלב הסופי הכלל מתהפך</strong> — מותר להימנע מטיפול מציל חיים בחירום (כגון תיקון היפרקלמיה מסכנת חיים), אלא אם ידוע שנקבע כדין רצונו לקבלו. <strong>פעולות אסורות ומותרות (סעיפים 19–21, 23):</strong> אסורה המתה במעשה (19), אסור סיוע להתאבדות (20), ואסורה <strong>הפסקת טיפול רציף</strong> העלולה להביא למוות (כגון ניתוק מהנשמה רציפה או הפסקת קיצוב במטופל תלוי־קוצב, סעיף 21). לעומת זאת מותר להימנע מחידוש <strong>טיפול מחזורי</strong> (כגון דיאליזה, או טיפול שתוכנן מראש להינתן במחזורים) או מטיפול רציף שנפסק שלא במכוון, ומותר <strong>לנטרל שוקים עתידיים של דפיברילטור מושתל (ICD)</strong> לפי רצון החולה תוך השארת הקיצוב פעיל (הר״י, יולי 2020: הליך לא כואב והפיך; במעבדה אלקטרופיזיולוגית או זמנית במגנט ייעודי). סעיף 23(א) מחייב לתת <strong>טיפול מקל</strong> לכאב ולסבל אף בסיכון סביר לחיים, אך מינון חורג שנועד להמית אסור (סעיף 19). <a href="https://main.knesset.gov.il/apps/legislation/main/laws/2000296">חוק החולה הנוטה למות, סעיפים 15–23</a> · <a href="https://www.ima.org.il/userfiles/image/Ne158_Defibrillator.pdf">נייר עמדה של הר״י, כיבוי דפיברילטור מושתל, יולי 2020</a>.</p>
 
-<div hidden data-study-aid="Israeli Dying Patient Act, 2005 (חוק החולה הנוטה למות, התשס״ו-2005) — not from Hazzard" data-reader-metadata="study-aid"></div>
+<div hidden data-study-aid="Israeli Dying Patient Act" data-reader-metadata="study-aid"></div>
 
 <p dir="rtl"><strong>הסכמה מדעת, כשרות משפטית, תומך החלטות וייפוי כוח מתמשך.</strong> סעיף <strong>13</strong> לחוק זכויות החולה מתנה כל טיפול בהסכמה מדעת לאחר מסירת מידע רפואי מלא — ולכן מטופל כשיר רשאי לסרב לטיפול (כולל הפסקת דיאליזה) גם אם אינו מוגדר חולה הנוטה למות. לפי סעיף <strong>2</strong> לחוק הכשרות המשפטית והאפוטרופסות (התשכ״ב–1962), כל אדם כשר לפעולות משפטיות אלא אם הוגבל בחוק או בפסק דין (בגיר מגיל <strong>18</strong>, סעיף 3). תיקון 18 עיגן מדרג חלופות המגבילות פחות את העצמאות: <strong>תומך בקבלת החלטות (סעיף 67ב)</strong> מסייע לבגיר המסוגל להחליט בעצמו בקבלת מידע, בהבנת חלופות ובמימוש החלטות אך <strong>אינו מחליט בשמו</strong>; <strong>אפוטרופוס (סעיף 33א)</strong> הוא מוצא אחרון המצומצם לעניין ולתקופה הנדרשים, ולא ימונה אם הופקד ייפוי כוח מתמשך או שניתן להסתפק בחלופה מגבילה פחות. <strong>ייפוי כוח מתמשך (סעיפים 32א–32כא)</strong> נחתם בפני עורך דין שעבר הכשרה ומופקד אצל האפוטרופוס הכללי כתנאי לכניסתו לתוקף (שאינה שוללת כשלעצמה כשרות משפטית, סעיף 32כ). <strong>ייפוי כוח רפואי בלבד</strong> (טופס ד׳; סעיפים 32טו, 32יז(ב)) נחתם בפני עורך דין, רופא מורשה, עובד סוציאלי, פסיכולוג או אח/ות מוסמכים; ללא הפקדה תוקפו <strong>שנה אחת</strong> (ונמשך אם נכנס לתוקף במהלכה). לפי <strong>ההנחיה המשותפת של משרד הבריאות והאפוטרופוס הכללי (7.8.2023)</strong>, במקרים דחופים וחריגים כשהצוות מתרשם שהממנה אינו יכול להסכים והטיפול נחוץ בהקדם, ניתן להסתמך זמנית על הצגת ייפוי הכוח והתחייבות מיופה הכוח (או כולם יחד אם מונו יחדיו) לפעול להפעלתו; אישור מתקבל לרוב בתוך <strong>3 ימי עסקים</strong>, ולאחר <strong>5 ימים</strong> יש לצרף אישור או לתעד הסבר לעיכוב. <a href="https://www.gov.il/he/pages/zchuyot01">חוק זכויות החולה, סעיף 13</a> · <a href="https://main.knesset.gov.il/apps/legislation/main/laws/2000326">חוק הכשרות המשפטית והאפוטרופסות, סעיפים 2–3, 32א–32כא, 33א, 67ב</a>.</p>
 
 <p dir="rtl"><strong>מקבל החלטות זמני (תיקון 16, 2024) ומינוי אפוטרופוס באשפוז ממושך (חוזר 10/2006).</strong> תיקון 16 לחוק זכויות החולה (סעיפים <strong>14א–14ג</strong>; אושר 15.1.2024; חוזר חטיבת הרפואה 15.2.2024) יצר חלופה מוסדית למינוי אפוטרופוס ל<strong>פעולה רפואית דחופה</strong> (להבדיל מחירום ב־3 רופאים, ושאינה אשפוז פסיכיאטרי) בבגיר שאינו מסוגל לתת הסכמה מדעת גם לאחר התאמות הנגשה וכאשר לא ידוע על אפוטרופוס רפואי, ייפוי כוח רפואי תקף או ייפוי כוח מתמשך מופקד: (1) <strong>רופא מומחה</strong> קובע דחיפות וחוסר יכולת הסכמה (ובספק מתייעץ עם גריאטר או פסיכיאטר); (2) <strong>עובד סוציאלי של המוסד</strong> מוודא היעדר ייפוי כוח או הנחיות לפי סעיף 35א ומברר הסכמה משפחתית לפי מדרג החוק (<strong>בן/בת זוג ← ילד ← הורה ← אח/ות</strong>, או הסכמה אחרת ביניהם) ומחתים על הצהרה (נספח א׳); (3) <strong>מנהל המוסד</strong> (או הרופא המחוזי בקופה / מוסמך מטעמם) חותם על אישור (נספח ב׳). האישור תקף ל־<strong>6 חודשים</strong> לרבות בקהילה, בתנאי ש<strong>לפני כל טיפול בודקים מחדש את כשירות המטופל</strong> (וכן לפני שחרור), ואינו חל על חוק החולה הנוטה למות (סעיף 57). במקרים <strong>שאינם דחופים</strong> באשפוז ממושך (חוזר מינהל רפואה 10/2006, סעיף 9.3), העובד הסוציאלי מרכז תעודת רופא מומחה (גריאטריה, פסיכיאטריה, נוירולוגיה, משפחה או פנימית, כולל אבחנה בעברית ובאנגלית), דו״ח סוציאלי והסכמות בכתב לפנייה לבית המשפט לענייני משפחה (בעדיפות לקרוב משפחה מסור לפני תאגיד).</p>
 
-<div hidden data-study-aid="Legal Capacity and Guardianship Law, 1962 (חוק הכשרות המשפטית והאפוטרופסות) & Medical Guardianship — not from Hazzard" data-reader-metadata="study-aid"></div>
+<div hidden data-study-aid="Legal capacity and guardianship" data-reader-metadata="study-aid"></div>
 
 <p dir="rtl"><strong>בטיחות בנהיגה וחובת הדיווח למרב״ד בישראל.</strong> לפי סעיף <strong>12ב</strong> לפקודת התעבורה וחוזר מנכ״ל משרד הבריאות <strong>6/2023</strong> (הגוברים על סודיות רפואית לפי סעיף 20(א)(2) לחוק זכויות החולה; חוזר 6/2023 מציין בטעות סעיף 20(6)), רופא המאבחן באדם שמלאו לו <strong>16 שנים</strong> מחלה העלולה לסכן בנהיגה (פגיעה מתמשכת בתפקוד הנדרש לנהיגה או סיכון ממשי לאירוע פתאומי של אובדן שליטה) חייב לדווח למכון הרפואי לבטיחות בדרכים (מרב״ד). מזהירים את הנהג, ממליצים להפסיק לנהוג עד הבדיקה ומתעדים ברשומה; הדיווח עצמו אינו פוסל מיד את הרישיון, ובמגבלה זמנית מספיקה לרוב הנחיה מתועדת להימנע מנהיגה עד התייצבות. טופס הדיווח עודכן באוגוסט 2023. <a href="?chapter=laws&amp;lawCard=ima-2026-13#law-card-ima-2026-13">חוזר מנכ״ל 6/2023 ודיווח למרב״ד</a>.</p>
 
@@ -428,22 +444,15 @@ In <strong>secular bioethics</strong>, withholding and withdrawing are <strong>e
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch05">Ham's chapter 5: Ethics</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Frameworks for an ethical problem</strong></p>
-<ul>
-<li>Beyond the four core principles, Ham's highlights narrative ethics, virtue ethics (for moral distress), care ethics, casuistry, and communal values of community and authenticity. <span class="hams-cite">(Ham's p. 33)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Consent and decisional capacity</strong></p>
-<ul>
-<li>Informed consent compares what a reasonable clinician would say with what a reasonable patient needs. Routinely see older patients alone so family exclusion feels normal, and reassure them they will not be abandoned if they decline advice. <span class="hams-cite">(Ham's p. 35)</span></li>
-<li>Capacity follows a risk-based sliding scale: a patient unable to consent to vascular surgery may still appoint a healthcare agent. Declining to choose is not incapacity. <span class="hams-cite">(Ham's p. 36)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Potentially inappropriate treatment and DNAR</strong></p>
-<ul>
-<li>Distinguish physiological futility (cannot work; do not offer), quantitative futility (defined without consensus as failure in the last <strong>100</strong> cases), and qualitative futility (disagreement over worth). <span class="hams-cite">(Ham's p. 38)</span></li>
-<li>Resuscitation proceeds by default without a do-not-attempt-resuscitation (DNAR) order. A DNAR order changes no other treatment, and do-not-intubate is a separate order. <span class="hams-cite">(Ham's p. 39)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Errors, aid in dying, nutrition and driving</strong></p>
-<ul>
-<li>After a medical error, disclose and explain it compassionately, outline prevention steps, and ensure care continuity (even transfer if trust is lost); open disclosure may reduce liability payments. <span class="hams-cite">(Ham's p. 40)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Supplemental ethical frameworks</td><td>Not specified</td><td>Beyond the four core principles, highlights narrative ethics, virtue ethics (for moral distress), care ethics, casuistry, and communal values of community and authenticity (Ham's p. 33).</td></tr>
+<tr><td>Informed consent and privacy</td><td>Not specified</td><td>Compares what a reasonable clinician would say with what a reasonable patient needs; routinely see older patients alone so family exclusion feels normal, and reassure they will not be abandoned if declining advice (Ham's p. 35).</td></tr>
+<tr><td>Risk-based decisional capacity</td><td>Not specified</td><td>Follows a risk-based sliding scale: a patient unable to consent to vascular surgery may still appoint a healthcare agent; declining to choose is not incapacity (Ham's p. 36).</td></tr>
+<tr><td>Medical futility categories</td><td>Not specified</td><td>Distinguishes physiological (cannot work; do not offer), quantitative (defined without consensus as failure in the last <strong>100</strong> cases), and qualitative futility (disagreement over worth) (Ham's p. 38).</td></tr>
+<tr><td>DNAR and intubation orders</td><td>Not specified</td><td>Resuscitation proceeds by default without a do-not-attempt-resuscitation (DNAR) order; DNAR changes no other treatment, and do-not-intubate is a separate order (Ham's p. 39).</td></tr>
+<tr><td>Medical error disclosure</td><td>Not specified</td><td>Disclose and explain compassionately, outline prevention steps, and ensure care continuity (even transfer if trust is lost); open disclosure may reduce liability payments (Ham's p. 40).</td></tr>
+</tbody>
+</table>
 </div>

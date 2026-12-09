@@ -14,6 +14,8 @@ Normal aging causes **longer sleep latency** and fragmented sleep with higher wa
 
 ![Figure 44-1: Age increases wake after sleep onset (WASO) and reduces slow-wave sleep (p. 644)](hazzard8e_ch44_figure44-1.webp)
 
+**Normal age-related changes in sleep architecture**
+
 | Sleep feature | Definition or physiology | Change with normal aging |
 | --- | --- | --- |
 | Deep N3 (slow-wave) sleep | Deepest NREM stage, parallels growth hormone | Declines early, especially in men, may disappear |
@@ -41,6 +43,8 @@ In humans, acute sleep deprivation raises Aβ, and daytime sleepiness tracks amy
 ### Mechanisms, epidemiology, and risks
 
 **Sleep-disordered breathing (SDB)** consists of complete (apnea) or partial (hypopnea) airflow stops lasting at least 10 seconds. Obstructive sleep apnea (OSA) occurs when breathing effort continues against a collapsed upper airway. Central sleep apnea (CSA) reflects paused respiratory drive, while mixed events combine both mechanisms.
+
+**Sleep-disordered breathing types, mechanisms, and causes**
 
 | SDB type | Mechanism and effort | Common causes or associations |
 | --- | --- | --- |
@@ -98,6 +102,8 @@ Cheyne-Stokes CSA often responds to CPAP or oxygen; others need bilevel pressure
 
 For CPAP-intolerant patients, alternatives include dental appliances, airway stimulation, surgery, and behavioral changes. Combining modest modalities may achieve control. Weight loss is the top preventive measure for OSA, while preventing heart failure decompensation reduces CSA. No drug treats SDB itself in Hazzard, though **modafinil and armodafinil** treat residual sleepiness on CPAP.
 
+**Non-CPAP treatments for obstructive sleep apnea**
+
 | Modality | Candidate or role | Key limitation or note |
 | --- | --- | --- |
 | Mandibular advancement device | Mild-to-moderate OSA, PAP-intolerant | Needs native teeth, jaw pain and bite shifts |
@@ -113,7 +119,9 @@ For CPAP-intolerant patients, alternatives include dental appliances, airway sti
 
 Large randomized trials have not shown fewer cardiovascular events with CPAP. Low adherence and excluding sleepy patients likely explain this. Coexisting insomnia and psychiatric illnesses like anxiety, depression, and posttraumatic stress disorder (PTSD) require concurrent treatment. Declining therapy is reasonable in minimally symptomatic older adults, whereas **treatment is imperative in a sleepy driver**.
 
-<p class="section-sources">Sources: <a href="?chapter=44#p644">Hazzard pp. 644–651</a>; <a href="?chapter=44#book-table-44-1">Table 44-1</a>; Harrison 22e, pp. 2277–2282; <a href="https://pubmed.ncbi.nlm.nih.gov/26323938/">SERVE-HF, 2015</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40820608/">AASM CSA guideline, 2025</a>; <a href="https://professionals.inspiresleep.com/en-us/indications-and-contraindications/">Inspire device indications</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/38912654/">Malhotra et al., NEJM 2024</a>.</p>
+![Mild (AHI 5–14) and moderate-to-severe (AHI ≥15) OSA prevalence rise with age and plateau near age 70 (p. 646)](hazzard8e_ch44_figure44-4.webp)
+
+<p class="section-sources">Sources: <a href="?chapter=44#p644">Hazzard pp. 644–651</a>; <a href="?chapter=44#book-table-44-1">Table 44-1</a>; Harrison 22e, pp. 2277–2282; <a href="https://pubmed.ncbi.nlm.nih.gov/26323938/">SERVE-HF, 2015</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40820608/">AASM CSA guideline, 2025</a>; <a href="https://professionals.inspiresleep.com/en-us/indications-and-contraindications/">Inspire device indications</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/38912654/">Malhotra et al. NEJM 2024</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-9263ca029323c02206b33370">Asked 1x · 2021</a></p>
 
 ## Restless legs syndrome and periodic limb movement disorder
@@ -150,6 +158,8 @@ Augmentation means earlier symptom onset, greater severity, or upper-body spread
 
 Off-label gabapentin and pregabalin are widely used and also treat comorbid neuropathy. In one trial, pregabalin matched pramipexole with less augmentation. All α2δ ligands require renal dose adjustment and monitoring for dizziness, sedation, and suicidal ideation.
 
+**Restless legs syndrome medications, doses, and cautions**
+
 | Drug class | Agents and Hazzard daily doses | Clinical role and key cautions |
 | --- | --- | --- |
 | Alpha-2-delta ligands | Gabapentin enacarbil 600–1,200 mg, gabapentin 100–1,800 mg, pregabalin 300 mg | Preferred first-line, helps neuropathy, renal adjustment, drowsiness and suicidality |
@@ -169,7 +179,19 @@ Address reversible triggers before escalating drugs. Follow these nonpharmacolog
 - Avoid sleep deprivation, caffeine, and alcohol
 - Encourage moderate exercise, yoga, massage, and pneumatic compression
 
-<p class="section-sources">Sources: <a href="?chapter=44#p651">Hazzard pp. 651–653</a>; <a href="?chapter=44#book-table-44-2">Table 44-2</a>; Harrison 22e, pp. 217, 449, 764; <a href="https://pubmed.ncbi.nlm.nih.gov/28643901/">Trenkwalder et al., 2017</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11701286/">AASM RLS/PLMD guideline, 2025</a>.</p>
+**RLS evaluation and management algorithm**
+
+```flow
+Evening leg urge relieved by movement -> diagnose RLS clinically and check ferritin (p. 652)
+Serum ferritin <75 µg/L (or <300 µg/L with malabsorption)? (p. 652)
+yes: Start iron replacement (reserve IV iron for malabsorption) (p. 652)
+no: Consider α2δ ligand first-line or cautious dopamine agonist (p. 652)
+Augmentation on dopamine agonist (earlier onset or upper-body spread)? (p. 652)
+yes: Switch medication class (preferred) and switch SSRI/SNRI to bupropion (p. 653)
+no: Continue lowest effective dose plus exercise and trigger avoidance (p. 653)
+```
+
+<p class="section-sources">Sources: <a href="?chapter=44#p651">Hazzard pp. 651–653</a>; <a href="?chapter=44#book-table-44-2">Table 44-2</a>; Harrison 22e, pp. 217, 449, 764; <a href="https://pubmed.ncbi.nlm.nih.gov/28643901/">Trenkwalder et al. 2017</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11701286/">AASM RLS/PLMD guideline, 2025</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-b279e83e228404a30ed965fe">Asked 1x · 2024</a></p>
 
 ## REM sleep behavior disorder and other parasomnias
@@ -214,13 +236,15 @@ NREM parasomnias include sleepwalking, confusional arousals, and sleep terrors. 
 
 In older adults, the main concern is **drug-induced complex sleep behaviors** such as sleep cooking, eating, or driving. These are triggered by zolpidem, zaleplon, or eszopiclone. Obtain polysomnography whenever RBD or nocturnal seizures remain plausible.
 
+**Comparing REM sleep behavior disorder and NREM parasomnias**
+
 | Feature | REM sleep behavior disorder | NREM parasomnias |
 | --- | --- | --- |
 | Typical timing | At least 90 minutes after sleep onset | First third of the night |
 | Arousal and dream recall | Easy to wake, vivid matching dream | Hard to wake, no dream memory |
 | Usual older-adult cause | Alpha-synucleinopathy or SSRI/SNRI trigger | Z-drug complex sleep behavior |
 
-<p class="section-sources">Sources: <a href="?chapter=44#p653">Hazzard pp. 653–655</a>; <a href="?chapter=44#book-figure-44-8">Figure 44-8</a>; Harrison 22e, p. 218; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10071384/">AASM RBD guideline, 2023</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/31674060/">Gilat et al., 2020</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=44#p653">Hazzard pp. 653–655</a>; <a href="?chapter=44#book-figure-44-8">Figure 44-8</a>; Harrison 22e, p. 218; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10071384/">AASM RBD guideline, 2023</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/31674060/">Gilat et al. 2020</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-0e047bf953f0e6f426a35fb0,mcq-4c92bbd3cca86626e195a256,mcq-eebcff8ec2efad1443c4bb06">Asked 3x · 2025, 2024</a></p>
 
 ## Circadian rhythm disorders
@@ -234,6 +258,8 @@ Normal aging weakens circadian alignment across four major patterns. Several age
 - SCN degeneration
 - Blunted nocturnal melatonin
 - Weaker cue sensitivity and reduced bright-light exposure
+
+**Circadian rhythm sleep disorders and key associations**
 
 | Disorder | Typical sleep timing | Key associations |
 | --- | --- | --- |
@@ -276,6 +302,8 @@ Chronic insomnia brings serious medical and functional risks. It associates with
 ### Medication review and evaluation
 
 Always review medications because drugs disrupt sleep through two distinct mechanisms. Sedating drugs induce daytime napping that fragments nighttime sleep. Alerting drugs taken late disrupt sleep directly. When new insomnia starts on bisoprolol, enalapril, valsartan, and doxazosin, review the **beta-blocker** first.
+
+**Medications that disrupt sleep and their mechanisms**
 
 | Drug pattern | Offending agents | Sleep mechanism |
 | --- | --- | --- |
@@ -321,6 +349,8 @@ Dual orexin receptor antagonists (DORAs) include suvorexant, lemborexant, and da
 
 > Current practice (not the book): The trial randomized 285 patients (277 completed), adding 28 sleep minutes at week 4. Suvorexant is approved for adult insomnia generally, not dementia specifically.
 
+**Insomnia drugs: doses, half-lives, and Beers cautions**
+
 | Agent or class | Hazzard dose and half-life | Clinical role and key cautions |
 | --- | --- | --- |
 | Temazepam (benzodiazepine) | 7.5–30 mg (start 7.5 mg), 8.8 hours | Beers avoid, falls and delirium |
@@ -342,7 +372,30 @@ Nearly half of older adults take **over-the-counter (OTC) first-generation antih
 - Kava (hepatotoxicity), valerian, and unstandardized melatonin
 - Three or more concurrent central nervous system (CNS)-active drugs, including skeletal muscle relaxants per Beers 2023
 
-<p class="section-sources">Sources: <a href="?chapter=44#p657">Hazzard pp. 657–662</a>; <a href="?chapter=44#book-table-44-3">Table 44-3</a>; <a href="?chapter=44#book-table-44-5">Table 44-5</a>; <a href="?chapter=44#book-table-44-6">Table 44-6</a>; <a href="?chapter=44#book-table-44-7">Table 44-7</a>; <a href="?chapter=44#book-table-44-8">Table 44-8</a>; Harrison 22e, p. 216; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5263087/">AASM pharmacologic guideline, 2017</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/">AGS Beers Criteria, 2023</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12448428/">AGS Alternatives, 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40526204/">Joint benzodiazepine tapering guideline, 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/41975142/">AASM combination guideline, 2026</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/31944580/">Herring et al., 2020</a>; <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e5b72731-1acb-45b7-9c13-290ad12d3951">Belsomra prescribing information, 2025</a>; Ambien CR prescribing information, 2025.</p>
+**Insomnia evaluation and treatment flow**
+
+```flow
+Insomnia complaint -> review alerting/sedating drugs and 1-2 week sleep diary (p. 658)
+Comorbid sleep disorder such as OSA suspected? (p. 658)
+yes: Obtain polysomnography alongside insomnia management (p. 658)
+no: Start CBT-I (sleep hygiene, stimulus control, sleep restriction, cognitive therapy) (p. 661)
+Acute event or chronic insomnia persisting despite CBT-I? (p. 659)
+yes: Consider brief lowest-dose agent (e.g. ramelteon); avoid Beers benzodiazepines and Z-drugs (p. 659)
+no: Continue behavioral therapy and avoid OTC diphenhydramine or alcohol (p. 661)
+```
+
+```chart
+type: bar
+title: Insomnia medication half-lives in older adults (h)
+Zaleplon | 1 h | p. 660
+Ramelteon (older adults) | 2.6 h | p. 660
+Zolpidem (older adults) | 3 h | p. 660
+Eszopiclone | 6 h | p. 660
+Temazepam | 8.8 h | p. 660
+Suvorexant | 12 h | p. 660
+```
+
+<p class="section-sources">Sources: <a href="?chapter=44#p657">Hazzard pp. 657–662</a>; <a href="?chapter=44#book-table-44-3">Table 44-3</a>; <a href="?chapter=44#book-table-44-5">Table 44-5</a>; <a href="?chapter=44#book-table-44-6">Table 44-6</a>; <a href="?chapter=44#book-table-44-7">Table 44-7</a>; <a href="?chapter=44#book-table-44-8">Table 44-8</a>; Harrison 22e, p. 216; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5263087/">AASM pharmacologic guideline, 2017</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/">AGS Beers Criteria, 2023</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12448428/">AGS Alternatives, 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40526204/">Joint benzodiazepine tapering guideline, 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/41975142/">AASM combination guideline, 2026</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/31944580/">Herring et al. 2020</a>; <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e5b72731-1acb-45b7-9c13-290ad12d3951">Belsomra prescribing information, 2025</a>; Ambien CR prescribing information, 2025.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-bec9f7bc700b6732cb9a08cd,mcq-b7bab775e701c6dacdbdbbcc,mcq-940e1a2218bb564522f838ea">Asked 3x · 2022, 2020</a></p>
 
 ## Sleep in residential care
@@ -362,6 +415,8 @@ First review the resident's actual 24-hour schedule with staff and audit alertin
 Dementia shapes every sleep treatment decision. CPAP can succeed in **mild-to-moderate dementia** and improve cognition when SDB is confirmed. Severe dementia may prevent CPAP tolerance. Caregiver-delivered behavioral programs substitute when cognitive decline limits CBT-I.
 
 Most insomnia drugs are relatively contraindicated in significant dementia because they worsen confusion and falls. Always start with nonpharmacologic light and behavioral routines.
+
+**Nursing home sleep care strategies and dementia caveats**
 
 | Care domain | Nursing home recommendation | Key dementia caveat |
 | --- | --- | --- |
@@ -389,45 +444,47 @@ Most insomnia drugs are relatively contraindicated in significant dementia becau
 
 ### What the exam asked
 
-- **2026:** Disturbed nighttime sleep in nursing home dementia: increase daytime bright light and alerting routines.
-- **2026, 2023:** Normal aging increases sleep latency, fragmentation, and wake after sleep onset (WASO). Sleep efficiency and deep N3 sleep fall.
-- **2025, 2024:** Parkinson REM sleep behavior disorder (RBD): melatonin is first-line (continue bupropion). Suspect with falls, dreams ≥90 minutes post-onset, hyposmia, and constipation.
-- **2024:** Nocturnal shouting and hitting with morning amnesia indicates RBD. It can precede Parkinson disease or another alpha-synucleinopathy.
-- **2024:** Magnesium is unsuitable for initiating restless legs syndrome (RLS) therapy. Check ferritin; use alpha-2-delta (α2δ) ligands or iron.
-- **2022:** Beta-blockers (such as bisoprolol) are alerting drugs that impair sleep. Review them first in new insomnia.
-- **2021:** Unexplained nocturia every 2 hours with poorly controlled hypertension, obesity, and prediabetes warrants sleep testing. Suspect OSA without snoring.
-- **2020:** Nonbenzodiazepine Z-drugs minimally shorten sleep onset while sharing benzodiazepine delirium and fall risks. AGS Beers Criteria advise avoiding them.
-- **2020:** Gradually taper chronic benzodiazepines (such as brotizolam) with dose escalation and falls using CBT-I. Never stop abruptly.
+- **2026:** Nursing home dementia with poor night sleep: start with daytime bright light and alerting routines (avoid hypnotics).
+- **2026, 2023:** Normal aging lengthens sleep latency, increases fragmentation and wake after sleep onset (WASO), and reduces efficiency and slow-wave (N3) sleep.
+- **2025, 2024:** Dream enactment with amnesia signals rapid eye movement (REM) sleep behavior disorder (RBD), which can precede alpha-synucleinopathies; give melatonin first-line and keep bupropion.
+- **2024:** Magnesium is unsuitable for initiating restless legs syndrome (RLS); check ferritin and use alpha-2-delta (α2δ) ligands or iron.
+- **2022, 2020:** Review alerting beta-blockers first in new insomnia; avoid Z-drugs (minimal latency gain, benzodiazepine fall and delirium risk), and taper chronic benzodiazepines gradually with cognitive behavioral therapy for insomnia (CBT-I).
+- **2021:** Unexplained nocturia with morning headaches, resistant hypertension, and obesity warrants sleep testing for obstructive sleep apnea (OSA) without snoring.
 
-### Must-know thresholds and rules
-
-Sleep cycles every 90 minutes, and >2/3 of multimorbid older adults report poor sleep. Sleep-disordered breathing (SDB) events last ≥10 seconds. Obstructive sleep apnea (OSA) plateaus around age 70. Central sleep apnea (CSA) rises two- to threefold at ages 65–90 and affects >50% of stable heart failure.
-
-RLS affects up to 8% of older adults. Rates rise 1.5–2 times in women and 2–5 times in renal failure. Long-acting dopamine agonists cause 2%–15% annual augmentation.
-
-RBD affects ~1% over age 40 and ~2% over age 60. Isolated RBD shows up to 90% synucleinopathy conversion over 10–15 years. Chronic insomnia affects 30%–48% over age 65 and >80% of women >85.
-
-| Condition | Hazzard rule | Current practice |
+| Measure | Value | Page / Asked |
 | --- | --- | --- |
-| OSA / SDB | AHI >15, or >5 + symptoms (>30 severe) | AHI ≥15, or ≥5 + symptoms (mild 5–14, moderate 15–29, severe ≥30) |
-| OSA exam / PAP | Neck >43 cm (men), >41 cm (women), CPAP 5–20 cm H2O | 50%–70% 1-year adherence, ASV caution if ejection fraction ≤45% |
-| Hypoglossal stimulation | BMI <32 kg/m² (CPAP-intolerant) | AHI ≤100 (Harrison 22e: AHI 15–65, BMI <35 kg/m²) |
-| PLMD | ≥15 PLMS/hour (0.5–10 seconds, 5–90 seconds apart, ≥4 consecutive) | >15 PLMS/hour excluding RLS, OSA, RBD, narcolepsy |
-| RLS iron | Ferritin <75 µg/L (IV evidence <300 µg/L) | Oral/IV at ferritin ≤75 µg/L or transferrin saturation <20%, IV only 75–100 (end-stage renal disease <200) |
-| RBD | ≥90 minutes post-onset, REM without atonia + enactment | Immediate-release melatonin 3–15 mg (avoid 4 mg prolonged-release) |
-| Circadian / Insomnia | Irregular bouts <4 hours, chronic >3 months | ≥3 nights/week for ≥3 months |
+| RBD episode onset | Usually ≥90 min after sleep onset | [p. 654](?chapter=44#p654) · 2024 |
+| Normal sleep cycle | Every 90 min (nonrapid eye movement [NREM] N1–N3, REM) | [p. 643](?chapter=44#p643) |
+| Poor sleep (multimorbidity) | >2/3 of multimorbid older adults | [p. 643](?chapter=44#p643) |
+| Sleep-disordered breathing (SDB) event | Airflow cessation ≥10 s | [p. 644](?chapter=44#p644) |
+| SDB / OSA apnea-hypopnea index (AHI) | >15/h, or >5/h with symptoms or comorbidities (>30/h generally severe) | [p. 645](?chapter=44#p645) |
+| OSA age plateau | Risk rises until ~age 70, then plateaus (most studies) | [p. 646](?chapter=44#p646) |
+| Central sleep apnea (CSA) | 2–3× commoner at ages 65–90; upwards of 50% in stable heart failure (any SDB) | [p. 646](?chapter=44#p646) |
+| OSA exam predictors | Neck >43 cm (men), >41 cm (women); Friedman palate III–IV (weaker with age) | [p. 647](?chapter=44#p647) |
+| Continuous positive airway pressure (CPAP) | Usually 5–20 cm H2O; estimated 50%–70% 1-year adherence | [p. 649](?chapter=44#p649) |
+| CPAP age and dementia | Cost-effective >65 y; tolerated >80 y and in mild-to-moderate dementia | [p. 649](?chapter=44#p649) |
+| Adaptive servo-ventilation (ASV) in heart failure CSA | Generally not recommended if ejection fraction <45% | [p. 649](?chapter=44#p649) |
+| Hypoglossal nerve stimulation | Body mass index (BMI) <32 kg/m² in selected CPAP-intolerant patients | [p. 650](?chapter=44#p650) |
+| RLS prevalence | Estimated up to 8% (older adults); 1.5–2× women; 2–5× chronic renal failure | [p. 651](?chapter=44#p651) |
+| Periodic limb movement disorder (PLMD) | ≥15 periodic leg movements in sleep (PLMS)/h on polysomnography (PSG); exclude RLS, RBD, narcolepsy | [p. 651](?chapter=44#p651) |
+| PLMS on PSG (older adults) | Up to 45% (often asymptomatic) | [p. 652](?chapter=44#p652) |
+| RLS iron thresholds | Ferritin <75 µg/L; newer intravenous (IV) evidence <300 µg/L in moderate-to-severe RLS (usually malabsorption) | [p. 652](?chapter=44#p652) |
+| RLS dopamine augmentation | Take ~2 h pre-bed; estimated 2%–15%/year on long-acting agents | [p. 652](?chapter=44#p652) |
+| RLS α2δ ligands (daily) | Gabapentin enacarbil 600–1,200 mg; gabapentin 100–1,800 mg; pregabalin 300 mg | [p. 653](?chapter=44#p653) |
+| RLS dopaminergics (daily) | Ropinirole 0.25–4 mg; pramipexole 0.125–2 mg; carbidopa/levodopa 25/100–25/200 mg (intermittent) | [p. 653](?chapter=44#p653) |
+| RLS opioids (refractory, daily) | Codeine 30–60 mg; tramadol 50–100 mg; oxycodone/hydrocodone 5–15 mg; methadone 5–10 mg | [p. 653](?chapter=44#p653) |
+| RBD epidemiology | Usually >50 y (presents mid-60s); ~1% >40 y, ~2% >60 y | [p. 654](?chapter=44#p654) |
+| RBD synucleinopathy conversion | Up to 90% over 10–15 years | [p. 654](?chapter=44#p654) |
+| Irregular circadian sleep | Bouts generally <4 h across 24 h | [p. 657](?chapter=44#p657) |
+| Chronic insomnia duration | >3 months (<3 months short-term) | [p. 657](?chapter=44#p657) |
+| Insomnia prevalence | ~30%–48% >65 y (up to 10% young adults); >80% women >85 y; 1/3 severe at 4 y (one study) | [p. 658](?chapter=44#p658) |
+| Sleep diary | 1–2 weeks (insomnia or circadian evaluation) | [p. 658](?chapter=44#p658) |
+| Benzodiazepine sleep gain | Shortens onset ~10 min; adds 30–60 min total sleep | [p. 659](?chapter=44#p659) |
+| Temazepam (insomnia) | Start 7.5 mg, usual 7.5–30 mg (half-life 8.8 h) | [p. 660](?chapter=44#p660) |
+| Z-drugs (insomnia) | Zolpidem 5 mg (3 h older, 10 h cirrhosis); zaleplon 5–10 mg (1 h); eszopiclone 1–2 mg (6 h) | [p. 660](?chapter=44#p660) |
 
-| Drug / Class | Hazzard daily dose | Clinical rule and caveat |
-| --- | --- | --- |
-| α2δ ligands (RLS) | Gabapentin enacarbil 600–1,200 mg, gabapentin 100–1,800 mg, pregabalin 300 mg | AASM 2025 first-line, renal adjustment |
-| Dopaminergics (RLS) | Ropinirole 0.25–4 mg, pramipexole 0.125–2 mg, rotigotine, levodopa 25/100–25/200 mg | AASM advises against standard use (augmentation) |
-| Opioids (RLS) | Codeine 30–60 mg, tramadol 50–100 mg, oxycodone/hydrocodone 5–15 mg, methadone 5–10 mg | Refractory RLS only, avoid CNS depressants |
-| Temazepam / Z-drugs | Temazepam 7.5–30 mg (8.8 hours), zolpidem 5 mg (3 hours), zaleplon 5–10 mg (1 hour), eszopiclone 1–2 mg (6 hours) | Beers avoid, zolpidem extended-release 6.25 mg older adults |
-| Ramelteon / Doxepin | Ramelteon 8 mg, doxepin 3–6 mg (>6 mg Beers avoid) | 2025 AGS options, doxepin away from meals |
-| DORAs | Suvorexant 5–20 mg (12 hours), lemborexant 5–10 mg (17–19 hours), daridorexant 25–50 mg | 2025 AGS option, avoid in narcolepsy |
-| Trazodone / Tirzepatide | Trazodone 25–150 mg, tirzepatide 10–15 mg weekly (OSA) | Trazodone fades at 2 weeks, tirzepatide cuts AHI 25.3–29.3 |
 
-<p class="section-sources">Sources: <a href="?chapter=44#p643">Hazzard pp. 643–663</a>; <a href="?chapter=44#book-table-44-2">Table 44-2</a>; <a href="?chapter=44#book-table-44-5">Table 44-5</a>; <a href="?chapter=44#book-figure-44-8">Figure 44-8</a>; Harrison 22e; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11701286/">AASM RLS/PLMD, 2025</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10071384/">AASM RBD, 2023</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/">AGS Beers, 2023</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12448428/">AGS Alternatives, 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/26323938/">SERVE-HF, 2015</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/38912654/">Malhotra et al., 2024</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=44#p643">Hazzard pp. 643–663</a>; <a href="?chapter=44#book-table-44-2">Table 44-2</a>; <a href="?chapter=44#book-table-44-5">Table 44-5</a>; <a href="?chapter=44#book-table-44-6">Tables 44-6</a>–<a href="?chapter=44#book-table-44-9">44-9</a>; <a href="?chapter=44#book-figure-44-1">Figure 44-1</a>; <a href="?chapter=44#book-figure-44-8">Figure 44-8</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-7049069651d5b4f5ebce9c85,mcq-722507b469ee330def4732a6,mcq-0e047bf953f0e6f426a35fb0,mcq-4c92bbd3cca86626e195a256,mcq-eebcff8ec2efad1443c4bb06,mcq-b279e83e228404a30ed965fe,mcq-c6818d990da1a7ac4b1db4da,mcq-bec9f7bc700b6732cb9a08cd,mcq-9263ca029323c02206b33370,mcq-b7bab775e701c6dacdbdbbcc,mcq-940e1a2218bb564522f838ea">Asked 11x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
@@ -558,29 +615,20 @@ Avoid routine ASV at <strong>LVEF &lt;45% (≤45%)</strong> for central sleep ap
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch34">Ham's chapter 34: Sleep Disorders in Older Individuals</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Insomnia: drugs</strong></p>
-<ul>
-<li>Differs from Hazzard: <strong>22%</strong> used over-the-counter sleep aids (<strong>12.5%</strong> herbal) vs almost half. <span class="hams-cite">(Ham's p. 356)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>OSA: epidemiology and diagnosis</strong></p>
-<ul>
-<li>Differs from Hazzard: obstructive sleep apnea (OSA) peaks before age <strong>65</strong> vs <strong>70</strong>. <span class="hams-cite">(Ham's p. 358)</span></li>
-<li>Differs from Hazzard: OSA begins at apnea-hypopnea index <strong>5</strong>/hour (mild <strong>5–14</strong>, moderate <strong>15–29</strong>, severe <strong>&gt;30</strong>) vs &gt;15 or &gt;5 with symptoms. <span class="hams-cite">(Ham's p. 361)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>OSA: CPAP adherence and outcomes</strong></p>
-<ul>
-<li>Differs from Hazzard: positive airway pressure adherence is <strong>30%–60%</strong> vs <strong>50%–70%</strong> at 1 year. <span class="hams-cite">(Ham's p. 361)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>OSA: alternatives to PAP</strong></p>
-<ul>
-<li>Differs from Hazzard: hypoglossal stimulation uses body mass index <strong>&lt;35</strong> vs <strong>&lt;32</strong>. <span class="hams-cite">(Ham's p. 361)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Restless legs syndrome</strong></p>
-<ul>
-<li>Differs from Hazzard: restless legs syndrome (RLS) affects <strong>9.76%</strong> (age <strong>65+</strong>) vs up to <strong>8%</strong>. <span class="hams-cite">(Ham's p. 363)</span></li>
-<li>Oral iron: ferrous sulfate <strong>325 mg once daily</strong>, vitamin C <strong>100–200 mg</strong> fasting; target ferritin <strong>100 ng/mL</strong> at <strong>3–4 months</strong>. <span class="hams-cite">(Ham's p. 364)</span></li>
-<li>Differs from Hazzard: intravenous iron at ferritin <strong>75–100 ng/mL</strong> (poor oral absorption) vs malabsorption (&lt;300). <span class="hams-cite">(Ham's p. 364)</span></li>
-<li>Differs from Hazzard: alpha-2-delta ligands (<strong>gabapentin</strong> first) are first-line for RLS; dopamine agonists discouraged. <span class="hams-cite">(Ham's p. 363–365)</span></li>
-<li>Differs from Hazzard: augmentation <strong>30%–70%</strong> overall (vs <strong>2%–15%/year</strong>); impulse control disorders <strong>10%–15%</strong> (mean <strong>9 months</strong>). <span class="hams-cite">(Ham's p. 364)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>OTC sleep aid use</td><td>Almost half of older adults report OTC sleep aids (p. 661)</td><td><strong>22%</strong> used OTC sleep aids (<strong>12.5%</strong> herbal) (Ham's p. 356)</td></tr>
+<tr><td>OSA age peak</td><td>Risk rises until plateauing at age <strong>70</strong> (p. 646)</td><td>Peaks before age <strong>65</strong> (Ham's p. 358)</td></tr>
+<tr><td>OSA AHI thresholds</td><td>AHI &gt;<strong>15</strong>/hour, or &gt;<strong>5</strong>/hour with symptoms or comorbidities; severe &gt;<strong>30</strong> (p. 645)</td><td>Begins at AHI <strong>5</strong>/hour: mild <strong>5–14</strong>, moderate <strong>15–29</strong>, severe &gt;<strong>30</strong> (Ham's p. 361)</td></tr>
+<tr><td>PAP 1-year adherence</td><td><strong>50%–70%</strong> CPAP adherence at 1 year (p. 649)</td><td><strong>30%–60%</strong> PAP adherence at 1 year (Ham's p. 361)</td></tr>
+<tr><td>Hypoglossal stimulation BMI</td><td>BMI &lt;<strong>32</strong> kg/m<sup>2</sup> in CPAP-intolerant patients (p. 650)</td><td>BMI &lt;<strong>35</strong> kg/m<sup>2</sup> (Ham's p. 361)</td></tr>
+<tr><td>RLS prevalence</td><td>Up to <strong>8%</strong> of older adults (p. 651)</td><td><strong>9.76%</strong> (age <strong>65+</strong>) (Ham's p. 363)</td></tr>
+</tbody>
+</table>
+<p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>RLS iron replacement protocol (From Ham's 8e, p. 364)</strong></p>
+<pre data-reader-metadata="hams-visual"><code class="language-flow">Oral iron absorbed? (Ham's 8e, p. 364)
+yes: Ferrous sulfate 325 mg daily with fasting vitamin C 100-200 mg (Ham's 8e, p. 364)
+no: IV iron at ferritin 75-100 ng/mL (Ham's 8e, p. 364)
+Aim for ferritin 100 ng/mL at 3-4 months (Ham's 8e, p. 364)</code></pre>
 </div>

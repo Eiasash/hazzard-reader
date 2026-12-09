@@ -191,7 +191,7 @@ Certain intrinsic mechanisms for altered colonic function in older persons with 
 
 **Table 87-4 — Pathophysiological mechanisms for constipation in older people**
 
-> *Table 87-4 reproduced as a page image (printed p. 1356) — the grid did not extract reliably as text for this fast build.*
+> *Table 87-4 (p. 1356).*
 
 Another possible intrinsic factor is age-related deficit in the density of inhibitory nerves, or in the binding sites on smooth muscle for inhibitory gut neuropeptides. In vitro studies of colons across age groups showed an
 <a id="p1357"></a>**[p. 1357]**
@@ -756,7 +756,7 @@ _Senna_ is a cheap and safe agent for use in older patients. A trial of cascara 
 
 ![Table 87-9](hazzard8e_ch87_table87-9_p1373.webp)
 
-> *Table 87-9 reproduced as a page image (printed p. 1373) — the grid did not extract reliably as text for this fast build.*
+> *Table 87-9 (p. 1373).*
 
 *[sic — Table 87-9 prints "hyperkalemia" among bisacodyl's side effects; chronic laxative abuse causes hypokalemia (Harrison 22e, p. 354). It files glycerin under "Stimulant", whereas the text (p1377) calls glycerin a hyperosmolar laxative, and it calls sorbitol a disaccharide (sorbitol is a sugar alcohol; lactulose is broken down mainly to lactic acid, lactulose labeling). Its onset of 0.25–1 h for bisacodyl fits the suppository (oral tablets act in 6–12 h, Dulcolax labeling), and its 0.5–1 h for PEG fits a lavage solution (the OTC laxative dose acts in 1–3 days, MiraLAX labeling).]*
 
@@ -764,7 +764,7 @@ _Senna_ is a cheap and safe agent for use in older patients. A trial of cascara 
 
 ![Table 87-9](hazzard8e_ch87_table87-9_p1374.webp)
 
-> *Table 87-9 reproduced as a page image (printed p. 1374) — the grid did not extract reliably as text for this fast build.*
+> *Table 87-9 (p. 1374).*
 
 > Current practice (not the book): avoid oral mineral oil in older adults (potential for aspiration; safer alternatives available). — AGS Beers Criteria, 2023.
 

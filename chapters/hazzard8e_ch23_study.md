@@ -19,6 +19,8 @@ Complete abstinence remains advised whenever alcohol poses heightened risk. Coun
 - Recovering from alcohol use disorder (AUD)
 - Inability to control intake
 
+**Alcohol drink equivalents and older-adult intake limits**
+
 | Alcohol benchmark | Threshold |
 |---|---|
 | Standard drink (14 g ethanol) | 355 mL beer, 148 mL table wine, or 44 mL distilled spirits |
@@ -82,13 +84,15 @@ Co-prescribing multiplies adverse events, compounded by multiple prescribers, bo
 - Central nervous system (CNS) depressants
 - Serotonin reuptake inhibitors
 
+**Substance–medication interactions and acute clinical effects**
+
 | Substance–drug combination | Clinical effect |
 |---|---|
 | Alcohol + niacin | Flushing and itching |
 | Alcohol + nitrates | Hypotension |
 | Opioids + sedatives | Excessive sedation and respiratory depression |
 | Alcohol + benzodiazepines | Magnified injury and cognitive impairment |
-| Smoking + cytochrome P450 (CYP450) substrates (e.g., warfarin) | Altered drug clearance during hospitalization or cessation |
+| Smoking + cytochrome P450 (CYP450) substrates (e.g. warfarin) | Altered drug clearance during hospitalization or cessation |
 
 ### Benzodiazepines and physical dependence
 Under the 2023 American Geriatrics Society (AGS) Beers Criteria, avoid all benzodiazepines **even when cognition is intact**. This rule includes clonazepam because benzodiazepines increase delirium, cognitive impairment, falls, fractures, and crashes. Acceptable exceptions include:
@@ -104,7 +108,7 @@ Physical dependence develops within weeks of regular benzodiazepine use and is d
 
 > Current practice (not the book): With physical dependence, the 2025 American Society of Addiction Medicine (ASAM) guideline advises against abrupt benzodiazepine cessation. Taper by 5%–10% every 2–4 weeks (≤25% every 2 weeks) with psychosocial support.
 
-<p class="section-sources">Sources: <a href="?chapter=23#p319">Hazzard p. 319–321</a>; <a href="?chapter=11#p169">Hazzard Ch. 11 p. 169</a>; Harrison 22e; AGS Beers Criteria (2023); <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12463801/">Brunner et al., J Gen Intern Med 2025</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=23#p319">Hazzard p. 319–321</a>; <a href="?chapter=11#p169">Hazzard Ch. 11 p. 169</a>; Harrison 22e; AGS Beers Criteria (2023); <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12463801/">Brunner et al. J Gen Intern Med 2025</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a542a3a627e208dabd1e6265">Asked 1x · 2026</a></p>
 
 ## Nonstigmatizing communication, screening, and diagnosis
@@ -119,6 +123,8 @@ Clinicians often miss unhealthy substance use during routine visits. Common barr
 - Visit time limits and competing comorbidities
 - Stigma surrounding substance use
 - Misattribution of weight loss, depression, insomnia, or cognitive decline to normal aging
+
+**Alcohol screening tools and thresholds in older adults**
 
 | Screening tool | Older-adult threshold | Key performance and caveats |
 |---|---|---|
@@ -182,6 +188,8 @@ Evidence-based medications are severely underutilized in older adults. Approved 
 | Disulfiram | 250 mg orally daily (range 125–500 mg) | Inhibits aldehyde dehydrogenase, causing flushing, tachycardia, nausea, and blood pressure shifts with alcohol. Requires ≥12 hours abstinence (reactions occur up to 14 days post-stop) and full consent; avoid in liver or cardiovascular disease; generally avoid in older adults. |
 
 **Medications for opioid use disorder (MOUD)** decrease opioid use and reduce all-cause mortality. They are first-line therapy over counseling alone. Combining MOUD with psychosocial support further improves outcomes.
+
+**Opioid use disorder medications and geriatric considerations**
 
 | MOUD option | Regimen and route | Geriatric advantages and risks |
 |---|---|---|
@@ -360,15 +368,14 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch35">Ham's chapter 35: Substance Use in Older Adults</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Screening and diagnosis</strong></p>
-<ul>
-<li>Single-question screen: any past-year day with <strong>4</strong> or more drinks (women) or <strong>5</strong> or more (men) is positive. Heavy weekly drinking is <strong>8</strong> or more drinks (women) or <strong>15</strong> or more (men). <span class="hams-cite">(Ham's p. 372)</span></li>
-<li>Differs from Hazzard: AUDIT-C is scored positive at <strong>4</strong> or more in men and <strong>3</strong> or more in women (scale <strong>0–12</strong>), whereas Hazzard uses a single cutoff of <strong>3</strong> or more. <span class="hams-cite">(Ham's p. 374)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Treatment</strong></p>
-<ul>
-<li>For smoking over <strong>10</strong> cigarettes/day, start a <strong>21 mg/day</strong> nicotine patch, rising to <strong>35</strong> or <strong>42 mg/day</strong> if smoking continues. A flexible quit plan halves smoking by week <strong>4</strong>, halves again by week <strong>8</strong>, and stops by week <strong>12</strong>. <span class="hams-cite">(Ham's p. 374)</span></li>
-<li>Both tetrahydrocannabinol and cannabidiol alter cytochrome P450 metabolism, interacting with warfarin. In one survey, <strong>15%</strong> of older adults used cannabis over <strong>3</strong> years, mostly medically and often starting after age <strong>60</strong>. <span class="hams-cite">(Ham's p. 375)</span></li>
-<li>About <strong>9%</strong> of adults aged <strong>65–80</strong> use benzodiazepines, raising hip fracture risk by at least <strong>50%</strong>. Supratherapeutic doses are cut by <strong>25%–30%</strong> initially, then tapered in <strong>5%–10%</strong> steps. Cocaine use disorder responds to contingency management (no approved drug). <span class="hams-cite">(Ham's p. 377)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Alcohol screen and weekly limits</td><td>Not specified</td><td>Single-question screen positive if any past-year day has <strong>4</strong> or more drinks (women) or <strong>5</strong> or more (men); heavy weekly drinking is <strong>8</strong> or more (women) or <strong>15</strong> or more (men) (Ham's p. 372).</td></tr>
+<tr><td>AUDIT-C positive cutoff</td><td>Single cutoff of <strong>3</strong> or more (p. 322).</td><td>Positive at <strong>4</strong> or more in men and <strong>3</strong> or more in women on a <strong>0–12</strong> scale (Ham's p. 374).</td></tr>
+<tr><td>Nicotine patch and quit plan</td><td>Not specified</td><td>If smoking over <strong>10</strong> cigarettes/day, start a <strong>21 mg/day</strong> nicotine patch, rising to <strong>35</strong> or <strong>42 mg/day</strong> if smoking continues; flexible quit plan halves smoking by week <strong>4</strong>, halves again by week <strong>8</strong>, and stops by week <strong>12</strong> (Ham's p. 374).</td></tr>
+<tr><td>Cannabis interactions and use</td><td>Not specified</td><td>Tetrahydrocannabinol and cannabidiol alter cytochrome P450 metabolism, interacting with warfarin; in one survey, <strong>15%</strong> of older adults used cannabis over <strong>3</strong> years, mostly medically and often starting after age <strong>60</strong> (Ham's p. 375).</td></tr>
+<tr><td>Benzodiazepine taper and cocaine</td><td>Not specified</td><td>About <strong>9%</strong> of adults aged <strong>65–80</strong> use benzodiazepines, raising hip fracture risk by at least <strong>50%</strong>; cut supratherapeutic doses by <strong>25%–30%</strong> initially, then taper in <strong>5%–10%</strong> steps. Cocaine use disorder responds to contingency management (no approved drug) (Ham's p. 377).</td></tr>
+</tbody>
+</table>
 </div>

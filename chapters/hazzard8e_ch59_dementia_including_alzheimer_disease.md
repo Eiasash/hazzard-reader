@@ -337,7 +337,7 @@ _(Continued)_
 
 **Table 59-4 — Differential diagnosis for Alzheimer disease**
 
-> *Table 59-4 reproduced as a page image (printed p. 903).*
+> *Table 59-4 (p. 903).*
 
 <a id="p904"></a>**[p. 904]**
 
@@ -498,13 +498,13 @@ In addition to targeting β-amyloid pathways, novel research is focusing on the 
 
 ![Table 59-7](hazzard8e_ch59_table59-7_p913.webp)
 
-> *Table 59-7 (continued), reproduced as a page image (printed p. 913).*<span id="exam-mcq-f7dd1def9d494cc738077131" data-exam-ids="mcq-f7dd1def9d494cc738077131" data-exam-read-page="913" data-reader-metadata="exam"></span>
+> *Table 59-7 (continued) (p. 913).*<span id="exam-mcq-f7dd1def9d494cc738077131" data-exam-ids="mcq-f7dd1def9d494cc738077131" data-exam-read-page="913" data-reader-metadata="exam"></span>
 
 <a id="p914"></a>**[p. 914]**
 
 ![Table 59-7 (continued)](hazzard8e_ch59_table59-x_p914.webp)
 
-> *Table 59-7 (continued) — FDA-approved medications for the treatment of Alzheimer disease, reproduced as a page image (printed p. 914).*
+> *Table 59-7 (continued) — FDA-approved medications for the treatment of Alzheimer disease (p. 914).*
 
 <a id="p915"></a>**[p. 915]**
 

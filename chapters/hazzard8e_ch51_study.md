@@ -14,6 +14,8 @@ Exclude fractures of the fingers, toes, face, and skull when diagnosing osteopor
 
 Classify older adults by T-score rather than Z-score. A Z-score compares BMD with age- and sex-matched peers. Adding a fragility fracture to a T-score of −2.5 or lower defines severe osteoporosis.
 
+**WHO DXA bone density categories and T-score cutoffs**
+
 | WHO DXA category | T-score cutoff | Sites and clinical note |
 | --- | --- | --- |
 | Normal | −1.0 or higher | Measure lumbar spine (L2–L4), femoral neck, or total hip |
@@ -50,6 +52,8 @@ Osteoblasts and osteocytes also release receptor activator of nuclear factor kap
 
 ![Figure 51-4: Osteoblast-osteoclast coupling and the regulation of RANK ligand expression (p. 763)](hazzard8e_ch51_figure51-4.webp)
 
+**Bone remodeling cells, functions, signals, and lifespan**
+
 | Bone cell | Primary role | Signals and lifespan |
 | --- | --- | --- |
 | Osteoclasts | Acidify lacunae and digest collagen via cathepsin K | Driven by RANKL, ~2-week lifespan, 30–43 day resorption |
@@ -79,6 +83,8 @@ Serum 25-hydroxyvitamin D below 35 nmol/L (14 ng/mL) increases falls by 30%. Lev
 
 In men, total testosterone declines about 1.2% per year. Lower dehydroepiandrosterone (DHEA) and insulin-like growth factor-1 (IGF-1) also impair osteoblast survival. However, **serum estrogen predicts BMD better than testosterone** in men. Aromatase-derived estrogen primarily regulates male bone resorption.
 
+![CT reconstruction of osteoporotic vertebra and femur showing marrow fat (yellow) replacing red marrow (p. 761)](hazzard8e_ch51_figure51-1.webp)
+
 <p class="section-sources">Sources: <a href="?chapter=51#p759">Hazzard pp. 759–768</a> (<a href="?chapter=51#book-table-51-1">Table 51-1</a>, <a href="?chapter=51#book-table-51-2">Table 51-2</a>); Harrison 22e pp. 3269, 3291–3297; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9546973/">BHOF Clinician's Guide (2022)</a>; Marshall, BMJ 1996.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-d445375f0e6d51ddd11cf38f">Asked 1x · 2020</a></p>
 
@@ -101,6 +107,8 @@ Examine patients regularly for progressive kyphosis and occiput-to-wall gap. Che
 Evaluate for reversible secondary causes when patients present with acute compression fractures or DXA osteoporosis. A **Z-score of −2.0 or lower** also requires a secondary work-up. Men carry secondary causes more often than women, chiefly hypogonadism and malabsorption.
 
 Luteinizing hormone-releasing hormone (LHRH) agonists accelerate male bone loss three- to fourfold. Female sex reflects primary risk rather than secondary disease. A brief 5-day steroid burst does not count as chronic exposure.
+
+**Targeted diagnostic tests for secondary causes of osteoporosis**
 
 | Secondary cause | Targeted diagnostic test |
 | --- | --- |
@@ -142,6 +150,8 @@ Clinical history identifies patients needing earlier bone assessment and treatme
 
 Additional risk factors separate into modifiable and nonmodifiable groups. Address the modifiable risks at every follow-up visit.
 
+**Modifiable vs. nonmodifiable osteoporosis risk factors**
+
 | Modifiable risk factors | Nonmodifiable risk factors |
 | --- | --- |
 | Early menopause, >2 drinks daily | Ancestry |
@@ -157,6 +167,8 @@ Screen mobility and sarcopenia alongside BMD because most fractures follow falls
 
 - Strength (lifting 4.5 kg) and Assistance walking
 - Rising from a chair, Climbing stairs, and Falls
+
+**Sarcopenia and mobility screening tests with abnormal cutoffs**
 
 | Screening test | Abnormal cutoff | Clinical implication |
 | --- | --- | --- |
@@ -193,7 +205,18 @@ Biochemical bone turnover markers are **not** for screening or diagnosis because
 
 Serum markers vary less than urine markers. Recheck resorption markers from 6 weeks, or compare baseline with 3 to 4 months. Formation markers lag behind by several months.
 
-<div hidden data-study-aid="Secondary osteoporosis evaluation groups" data-reader-metadata="study-aid"></div>
+<div hidden data-study-aid="Secondary osteoporosis screen" data-reader-metadata="study-aid"></div>
+
+**Fragility fracture and secondary work-up flow**
+
+```flow
+Prior wrist, vertebral, or hip fragility fracture? (p. 768)
+yes: start drug therapy without waiting for DXA; baseline DXA aids monitoring (p. 768)
+no: screen women >65 yr, at-risk postmenopausal <65 yr, and at-risk men (p. 771)
+Acute compression fracture, Z-score <= -2.0, or male osteoporosis -> run secondary labs (p. 768)
+Prednisone >=7.5 mg/day for >3 months -> start Ca, vitamin D, and prevention (p. 769)
+Assess 5- or 10-yr risk (FRAX or Garvan with falls) and fall risk (p. 770)
+```
 
 <p class="section-sources">Sources: <a href="?chapter=51#p768">Hazzard pp. 768–772</a> (<a href="?chapter=51#book-table-51-3">Table 51-3</a>, <a href="?chapter=51#book-table-51-4">Table 51-4</a>, <a href="?chapter=51#book-figure-51-7">Figure 51-7</a>); <a href="?chapter=97#p1532">Hazzard Ch. 97 p. 1532</a>; Harrison 22e pp. 3293–3298, 3310–3311; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9546973/">BHOF Clinician's Guide (2022)</a>; <a href="https://doi.org/10.1002/acr.25240">ACR GIOP Guideline (2022)</a>; <a href="https://doi.org/10.1210/clinem/dgae250">ESE/Endocrine Society (2024)</a>; <a href="https://www.fraxplus.org/frax-plus">FRAXplus (2026)</a>; <a href="https://call.gov.il/product-page/100353">Israeli MoH Health Basket</a>; Malmstrom, 2016.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-0dd3353be9d7e981544cb1cf,mcq-4b4661426332a286351b76b3,mcq-3bde7ff46a9992e97fc59c24,mcq-f61f4503b91e103bbd6d96d0">Asked 4x · 2026, 2025, 2023, 2022</a></p>
@@ -215,6 +238,8 @@ Hazzard recommends 1,200 to 1,500 mg/day of elemental calcium for postmenopausal
 > Current practice (not the book): Target **1,200 mg/day** calcium (women ≥51, men ≥71) or 1,000 mg/day (men 50–70), diet first. Give daily vitamin D 800–1,000 IU without routine 25(OH)D screening in healthy adults ≥75.
 
 Calcium alone adds minimal BMD. However, higher total calcium intake correlated with lower cardiovascular mortality in postmenopausal meta-analyses. Daily calcium supplement doses below 700 mg are considered safe.
+
+**Calcium and vitamin D dosing targets in osteoporosis**
 
 | Nutrient or regimen | Target or dose | Clinical rule |
 | --- | --- | --- |
@@ -295,6 +320,8 @@ Romosozumab (210 mg SC monthly for 12 doses) blocks sclerostin to increase forma
 
 > Current practice (not the book): The 12-dose limit reflects waning bone-forming effect. A boxed warning covers **myocardial infarction, stroke, and cardiovascular death**. Do not start within 1 year of MI or stroke.
 
+**Osteoporosis medications, fracture efficacy, and key cautions**
+
 | Agent and dose | Key fracture efficacy | Main caution or limit |
 | --- | --- | --- |
 | Raloxifene 60 mg oral daily | 30–55% vertebral | Deep vein thrombosis, leg cramps, no nonvertebral gain |
@@ -319,6 +346,8 @@ Prodromal thigh or groin pain warrants immediate bilateral femur radiographs. Ob
 
 Extension trials after ≥6 years of bisphosphonates showed similar fracture rates to placebo. Fractures occurred in 9.3% to 11% on continued therapy versus 8.0% to 8.8% on placebo. Consider a monitored **drug holiday** after 3 to 5 years at low or moderate risk. Continue therapy beyond 5 years when fracture risk remains high.
 
+**Osteoporosis therapy complications and bisphosphonate drug holidays**
+
 | Complication or decision | Key threshold or rate | Clinical action |
 | --- | --- | --- |
 | Osteonecrosis of the jaw (ONJ) | Exposed bone >8 weeks; 0.001–0.06% | Do not delay urgent therapy for dental care |
@@ -326,6 +355,28 @@ Extension trials after ≥6 years of bisphosphonates showed similar fracture rat
 | Bisphosphonate drug holiday | 3–5 years (low/moderate risk) | Reassess at 5 yr oral or 3 yr IV; never holiday denosumab |
 
 > Current practice (not the book): Reassess after **5 years of oral** or 3 years of intravenous bisphosphonate. Continue up to 10 or 6 years if high risk persists. Holidays never apply to denosumab or anabolics.
+
+```chart
+type: bar
+title: Vertebral fracture risk reduction by agent (%)
+Risedronate (3 yr) | 41% | p. 775
+Alendronate (12 mo, age <=75 yr) | 51% | p. 775
+Teriparatide (18 mo) | 65% | p. 776
+Denosumab (3 yr) | 68% | p. 776
+Zoledronic acid (3 yr) | 70% | p. 775
+Romosozumab then denosumab (24 mo) | 75% | p. 777
+```
+
+**Drug sequencing, rebound, and holiday flow**
+
+```flow
+T-score < -3.5, fracture < -2.5, or 2-yr bisphosphonate failure? (p. 776)
+yes: give teriparatide <=2 yr (or anabolic), then follow with antiresorptive (p. 776)
+no: start oral/IV bisphosphonate or subcutaneous denosumab every 6 months (p. 776)
+On denosumab -> avoid stopping without follow-on therapy (12-mo rebound risk) (p. 776)
+On bisphosphonate 3-5 yr -> low/moderate risk may holiday; high risk continues (p. 777)
+Thigh or groin pain -> femur X-ray (then bone scan or MRI) for AFF (p. 776)
+```
 
 <p class="section-sources">Sources: <a href="?chapter=51#p773">Hazzard pp. 773–777</a> (<a href="?chapter=51#book-table-51-5">Table 51-5</a>); Harrison 22e pp. 3299–3309; <a href="https://pubmed.ncbi.nlm.nih.gov/17878149/">HORIZON Recurrent Fracture Trial</a>; <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=14e931fd-2c5f-4d90-b7db-5980706f4a56">Fosamax</a>, Reclast, <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=81589178-10c9-4806-91eb-54e638d35b8d">Alendronate</a>, <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=49e5afe9-a0c7-40c4-af9f-f287a80c5c88">Prolia</a>, <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=712143d9-e21e-4013-bb3b-3426a21060a8">Tymlos</a>, and <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=471baba2-7154-4488-9891-0db2f46791e7">Evenity</a> prescribing information (2026); <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_21_34206325.pdf#page=2">Israeli MoH Terrosa label</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9546973/">BHOF Clinician's Guide (2022)</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-50371b2acb85b22aca082547,mcq-b9e9379a1932f5609365e505,mcq-8d483913bdc5a9afe5b428bb,mcq-3bde7ff46a9992e97fc59c24,mcq-54dfe84830860d7279d79548,mcq-4f755479112a3e00ce0716a7,mcq-d445375f0e6d51ddd11cf38f">Asked 7x · 2026, 2024, 2023, 2022, 2021, 2020</a></p>
@@ -337,6 +388,8 @@ Institutionalized older adults carry high fracture risk whether mobile or immobi
 Risk factors or prior fractures strongly justify drug therapy in long-term care. Fracture reduction appears within 6 months of starting treatment. Weigh function, life expectancy, swallowing, renal function, and staff dosing capacity.
 
 **Bisphosphonates** are first-line, and intravenous dosing enhances adherence. Subcutaneous denosumab offers comparable protection if dosed strictly on time with CKD monitoring. Reserve anabolic agents for severe osteoporosis with recurrent fractures despite antiresorptive therapy.
+
+**Nursing-home calcium and vitamin D supplementation rules**
 
 | Nursing-home measure | Target or regimen | Key clinical rule |
 | --- | --- | --- |
@@ -364,48 +417,42 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 
 ### What the exam asked
 
-- **2026:** Long-term bisphosphonate therapy (>5–7 years) carries a small risk of atypical femoral fracture.
-- **2026:** Denosumab is not incorporated into bone. Missing two 6-monthly doses triggers rebound turnover and vertebral fractures.
-- **2026:** Chronic corticosteroids suppress the adrenal axis, requiring higher sick-day prednisone doses during febrile illness.
-- **2025:** Hyperthyroidism is a classic reversible cause of secondary osteoporosis (screen with thyroxine and thyroid-stimulating hormone).
-- **2024:** Teriparatide is limited to 2 years in the book due to rat osteosarcoma risk.
-- **2023:** A fragility fracture mandates drug therapy (such as a bisphosphonate) despite an osteopenic T-score. Calcium and vitamin D alone are insufficient.
-- **2022:** Osteonecrosis of the jaw is a recognized rare adverse effect of denosumab.
-- **2022:** A prior vertebral fracture strongly predicts subsequent vertebral fractures.
-- **2021:** Consider a drug holiday after 7 years of alendronate. Stop if femoral neck T-score exceeds −2.5 without fractures or high risk.
-- **2020:** A dual-energy x-ray absorptiometry (DXA) T-score of −2.5 or lower defines osteoporosis. Treat with weekly alendronate (70 mg), calcium, and vitamin D.
+- **2026:** Denosumab does not bind bone; missed doses cause rebound vertebral fractures.
+- **2025:** Hyperthyroidism is a reversible secondary cause (check thyroxine, TSH); female sex is primary risk.
+- **2023:** Wrist, vertebral, or hip fragility fractures mandate drug therapy regardless of T-score; supplements alone fail.
+- **2022:** Prior vertebral fractures predict refracture; fragility fractures exclude skull, face, fingers, and toes.
 
-### Must-know thresholds and rules
+### Key thresholds and drugs
 
-Diagnose osteoporosis by a **DXA T-score of −2.5 or lower**. A wrist, vertebral, or hip fragility fracture also diagnoses it. Age outweighs bone mineral density (BMD). Over half of hip fractures occur with T-scores better than −2.5.
-
-Screen men, acute compression fractures, and Z-scores of −2.0 or lower for secondary causes. Pair fall prevention with antiresorptives or anabolics followed by antiresorptives. Bisphosphonates allow monitored **drug holidays**, whereas denosumab never does.
-
-| Domain | Cutoff or target | Clinical rule |
+| Measure | Value | Page / Asked |
 | --- | --- | --- |
-| T-score criteria | ≤−2.5 osteoporosis, −1.0 to −2.5 osteopenia | Use T-score, not Z-score; + fragility fracture = severe |
-| Z-score & secondary labs | Z ≤−2.0 prompts work-up | Check calcium, parathyroid hormone, thyroid tests, 25-hydroxyvitamin D, testosterone |
-| Risk tools | Fracture Risk Assessment Tool (FRAX) ≥20% major or ≥3% hip | FRAX omits falls; Garvan and FRAXplus include falls |
-| Falls & sarcopenia | SARC-F ≥4, gait <0.8 m/s, Timed Up and Go >14 s | Semi-tandem <10 s, one-leg <5 s, mobility score (POMA) <19 |
-| Monitoring | Repeat DXA 2 yr; resorption ≥6 wk | Bone markers track response, never screening |
-| Steroids & sick days | ≥7.5 mg/d (guidelines ≥2.5) >3 mo | Fever ≥38.6 °C: triple (book) or 10 mg/d 2–5 d |
-| Calcium & vitamin D | Calcium 1,200–1,500 mg/d (1,200/1,000); vitamin D ≥800 IU/d | Target 25-hydroxyvitamin D ≥75–80 nmol/L; avoid annual boluses |
-| Nursing-home vitamin D | ≤50: 2,000 IU/d; ≤30: 50,000 IU load | Follow load with 3,000–4,000 IU/d + calcium 1,200 mg/d |
-| Bone turnover & burden | Hip fracture by 90: 1/3 women, 1/6 men | Cycle 6–9 mo; 1-yr hip mortality 20–25%; 1-yr refracture 20% |
+| Glucocorticoid sick-day rule | Chronic (>1 mo): fever ≥38.6 °C triples dose 3 d (>10 mg/d prednisone exempt); 100 mg IM if oral fails | [Ch. 97 p. 1532](?chapter=97#p1532) · 2026 |
+| Atypical femoral fracture (AFF) | 3.2–50/100,000 person-yr (long-term may exceed 100); >5 yr use, falls post-stop; image thigh pain | [p. 774](?chapter=51#p774), [p. 777](?chapter=51#p777) · 2026 |
+| Denosumab (60 mg SC q6mo) | 68% vertebral, 40% hip, 20% nonvertebral (3 yr); effect lost by 12 mo; rare ONJ | [p. 774](?chapter=51#p774), [p. 776](?chapter=51#p776) · 2026, 2022 |
+| Glucocorticoid osteoporosis (GIOP) | ~30% prevalence; loss first 6 mo, usually ≥7.5 mg/d >3 mo | [p. 769](?chapter=51#p769) · 2026, 2025 |
+| Teriparatide (20 mcg SC/d) | 65% vertebral, 53% nonvertebral (18 mo); max 2 yr (rat osteosarcoma); T-score <−3.5 or fracture <−2.5; antiresorptive next | [p. 776](?chapter=51#p776) · 2024 |
+| Calcium & vitamin D | Calcium 1,200–1,500 mg/d (men >65, postmenopausal); vitamin D ≥800 IU/d (up to 2,000+ IU/d for ≥75 nmol/L) | [p. 772](?chapter=51#p772) · 2023, 2020 |
+| Osteonecrosis of jaw (ONJ) | Unhealed at 8 wk; 0.001%–0.01% (IV), 0.02%–0.06% (oral); do not delay therapy | [p. 776](?chapter=51#p776), [p. 777](?chapter=51#p777) · 2022 |
+| Repeat fracture risk | 20% at 1 yr; 50% in 10 yr (half in 2 yr); equals 10 yr aging | [p. 768](?chapter=51#p768), [p. 770](?chapter=51#p770) · 2022 |
+| Bisphosphonate holiday | May consider at 3–5 yr (low/moderate risk; ≥6 yr equals placebo); high risk >5 yr | [p. 777](?chapter=51#p777) · 2021 |
+| WHO DXA T-scores | Normal >−1.0; osteopenia −1.0 to −2.5; osteoporosis ≤−2.5; severe + fracture | [p. 760](?chapter=51#p760) · 2020 |
+| Alendronate (70 mg oral/wk) | ~50% hip & vertebral (3 yr); 8-mo onset (≥70 yr); avoid eGFR <35 mL/min | [p. 774](?chapter=51#p774), [p. 775](?chapter=51#p775) · 2021, 2020 |
+| Fractures >−2.5 & age | >50% hip fractures; age 80 >2× risk vs 50; −1 SD ~1.5–2× | [p. 759](?chapter=51#p759), [p. 771](?chapter=51#p771) |
+| Lifetime burden | Age 90: 1/3 women, 1/6 men hip; 12% vertebral; 20%–25% 1-yr mortality; ~50% incomplete recovery | [p. 760](?chapter=51#p760) |
+| Secondary & X-ray clue | Men, compression fracture, Z-score ≤−2.0; ≥1/3 X-ray osteopenia <−2.5; LHRH up to 3–4× | [p. 768](?chapter=51#p768) |
+| Risks & calculators | <57.6 kg, >2 drinks/d, menopause <45 yr, amenorrhea >1 yr; FRAX 10-yr (no falls); Garvan 5-/10-yr (+ falls) | [p. 769](?chapter=51#p769), [p. 770](?chapter=51#p770) |
+| Falls & sarcopenia | SARC-F ≥4 (~95% specificity; 4.5 kg); gait <0.8 m/s; TUG >14 s; semi-tandem <10 s; one-leg <5 s; POMA <19 | [p. 771](?chapter=51#p771) |
+| DXA & bone markers | Screen women >65 yr (−36% hip); repeat 2 yr; resorption markers ≥6 wk | [p. 771](?chapter=51#p771), [p. 772](?chapter=51#p772) |
+| Vitamin D & boluses | <35 nmol/L: +30% falls (goal >80); ≤30: 50,000 IU load, 1,000–4,000 IU/d; avoid 500,000/yr, 60,000/mo | [p. 767](?chapter=51#p767), [p. 773](?chapter=51#p773) |
+| Nursing-home care | Calcium 1,200 mg/d + vitamin D ≥800 IU/d; ≤50 nmol/L: 2,000 IU/d; ≤30: 50,000 load, 3,000–4,000 IU/d; 6-mo benefit | [p. 778](?chapter=51#p778) |
+| Risedronate (35 mg/wk; 150 mg/mo) | 41%–49% vertebral, 36% nonvertebral (3 yr); 44% >80 yr; GIOP-approved | [p. 774](?chapter=51#p774), [p. 775](?chapter=51#p775) |
+| Ibandronate (150 mg/mo; 3 mg IV q3mo) | ~50% vertebral (3 yr); no hip gain | [p. 774](?chapter=51#p774) |
+| Zoledronic acid (5 mg IV/yr) | 70% vertebral, 41% hip, 25% nonvertebral (3 yr); post-hip mortality 9.6% vs 13% | [p. 774](?chapter=51#p774), [p. 776](?chapter=51#p776) |
+| Raloxifene (60 mg/d) | 30%–55% vertebral (3 yr); no nonvertebral gain; uncommon DVT | [p. 775](?chapter=51#p775) |
+| Abaloparatide (80 mcg SC/d) | 86% vertebral (table ~57%), 43% nonvertebral (18 mo); max 2 yr; antiresorptive next | [p. 774](?chapter=51#p774), [p. 777](?chapter=51#p777) |
+| Romosozumab (210 mg SC/mo) | Max 12 mo (cardiovascular/cancer); then denosumab 75% vertebral; vs alendronate 48% vertebral, 38% hip, 19% nonvertebral | [p. 777](?chapter=51#p777) |
 
-| Drug and dose | Fracture reduction | Key rule or caution |
-| --- | --- | --- |
-| Alendronate 70 mg oral weekly | ~50% hip and vertebral | Avoid if glomerular filtration <35 mL/min; holiday review 5 yr |
-| Risedronate 35 mg weekly / 150 mg monthly | 41–49% vertebral, 36% nonvertebral | Treats glucocorticoid osteoporosis; 44% vertebral >80 yr |
-| Zoledronic acid 5 mg intravenous yearly | 70% vertebral, 41% hip | Cuts post-hip mortality; holiday review 3 yr |
-| Raloxifene 60 mg oral daily | 30–55% vertebral | Deep vein thrombosis risk; no nonvertebral gain |
-| Denosumab 60 mg subcutaneous q6mo | 68% vertebral, 40% hip | No holiday (12-mo rebound); hypocalcemia if filtration <30 |
-| Teriparatide 20 mcg subcutaneous daily | 65% vertebral, 53% nonvertebral | 2-yr limit (Israel Terrosa up to 3 yr); follow with antiresorptive |
-| Abaloparatide 80 mcg subcutaneous daily | 86% vertebral, 43% nonvertebral | 2-yr lifetime limit; follow with antiresorptive |
-| Romosozumab 210 mg subcutaneous monthly | 75% vertebral (after denosumab) | 12-dose limit; avoid within 1 yr of heart attack or stroke |
-| Rare antiresorptive harms | Jaw necrosis 0.001–0.06% | Atypical femur fracture 3.2–100 per 100,000 person-yr |
-
-<p class="section-sources">Sources: <a href="?chapter=51#p759">Hazzard pp. 759–778</a> (<a href="?chapter=51#book-table-51-1">Tables 51-1</a>–<a href="?chapter=51#book-table-51-5">51-5</a>); <a href="?chapter=97#p1532">Ch. 97 p. 1532</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9546973/">BHOF (2022)</a>; <a href="https://doi.org/10.1002/acr.25240">ACR (2022)</a>; <a href="https://doi.org/10.1210/clinem/dgae250">ESE (2024)</a>; <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_21_34206325.pdf#page=2">MoH Terrosa label</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=51#p759">Hazzard pp. 759–778</a> (<a href="?chapter=51#book-table-51-1">Tables 51-1</a>–<a href="?chapter=51#book-table-51-5">51-5</a>); <a href="?chapter=97#p1532">Ch. 97 p. 1532</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-50371b2acb85b22aca082547,mcq-b9e9379a1932f5609365e505,mcq-0dd3353be9d7e981544cb1cf,mcq-4b4661426332a286351b76b3,mcq-8d483913bdc5a9afe5b428bb,mcq-3bde7ff46a9992e97fc59c24,mcq-54dfe84830860d7279d79548,mcq-f61f4503b91e103bbd6d96d0,mcq-4f755479112a3e00ce0716a7,mcq-d445375f0e6d51ddd11cf38f">Asked 10x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
@@ -534,26 +581,18 @@ Screen men, acute compression fractures, and Z-scores of −2.0 or lower for sec
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch52">Ham's chapter 52: Osteoporosis</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>History and examination</strong></p>
-<ul>
-<li>Bedside vertebral fracture clues: height loss <strong>&gt;3 cm</strong> or rib–pelvis gap <strong>&lt;2 finger-breadths</strong> (positive likelihood ratio <strong>3.2</strong>), or occiput-to-wall gap (<strong>4.6</strong>). <span class="hams-cite">(Ham's p. 572)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Secondary causes and laboratory work-up</strong></p>
-<ul>
-<li>Additional bone-loss drugs: <strong>selective serotonin reuptake inhibitors</strong>, <strong>thiazolidinediones</strong>, aromatase inhibitors, <strong>depot medroxyprogesterone</strong>, and <strong>lithium</strong>. <span class="hams-cite">(Ham's p. 573)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Screening, imaging and risk tools</strong></p>
-<ul>
-<li><strong>Trabecular Bone Score</strong> measures lumbar bone texture from DXA independently of density and enters FRAX. <span class="hams-cite">(Ham's p. 574)</span></li>
-<li>Up to <strong>two-thirds</strong> of vertebral fractures are silent; spine X-rays or DXA <strong>vertebral fracture assessment</strong> detect them. <span class="hams-cite">(Ham's p. 574–575)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Calcium, vitamin D and exercise</strong></p>
-<ul>
-<li>Differs from Hazzard: Institute of Medicine calcium targets are <strong>1200 mg/day</strong> for women <strong>51</strong> or older and men over <strong>70</strong> (<strong>1000 mg/day</strong> up to 70), versus Hazzard’s <strong>1200 to 1500 mg/day</strong> over <strong>65</strong>. <span class="hams-cite">(Ham's p. 575)</span></li>
-<li>Differs from Hazzard: Institute of Medicine vitamin D intake is <strong>600 IU/day</strong> for ages 19–70 and <strong>800 IU/day</strong> over 70 (vs. Hazzard’s minimum <strong>800 IU/day</strong>); excess causes hypercalcemia, hypercalciuria, and nephrolithiasis. <span class="hams-cite">(Ham's p. 576)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Bisphosphonates</strong></p>
-<ul>
-<li>Differs from Hazzard: risedronate cut new vertebral fractures by <strong>59%</strong> and nonvertebral fractures by <strong>39%</strong> in women with prior vertebral fractures (vs. Hazzard’s <strong>41%</strong>). <span class="hams-cite">(Ham's p. 576)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Vertebral fracture bedside clues</td><td>Not specified</td><td>Height loss <strong>&gt;3 cm</strong> or rib–pelvis gap <strong>&lt;2 finger-breadths</strong> (positive likelihood ratio <strong>3.2</strong>), or occiput-to-wall gap (<strong>4.6</strong>) (Ham's p. 572)</td></tr>
+<tr><td>Additional bone-loss drugs</td><td>Not specified</td><td>Adds <strong>selective serotonin reuptake inhibitors</strong>, <strong>thiazolidinediones</strong>, aromatase inhibitors, <strong>depot medroxyprogesterone</strong>, and <strong>lithium</strong> (Ham's p. 573)</td></tr>
+<tr><td>Trabecular Bone Score</td><td>Not specified</td><td><strong>Trabecular Bone Score</strong> measures lumbar bone texture from DXA independently of density and enters FRAX (Ham's p. 574)</td></tr>
+<tr><td>Silent vertebral fracture detection</td><td>Not specified</td><td>Up to <strong>two-thirds</strong> are silent; spine X-rays or DXA <strong>vertebral fracture assessment</strong> detect them (Ham's pp. 574–575)</td></tr>
+<tr><td>Calcium daily intake targets</td><td>Elemental calcium <strong>1200–1500 mg/day</strong> for postmenopausal women and men over <strong>65</strong> (p. 772)</td><td>Institute of Medicine: <strong>1200 mg/day</strong> for women <strong>51</strong> or older and men over <strong>70</strong> (<strong>1000 mg/day</strong> up to 70) (Ham's p. 575)</td></tr>
+</tbody>
+</table>
+<p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Silent vertebral fracture bedside clues (From Ham's 8e, p. 572)</strong></p>
+<pre data-reader-metadata="hams-visual"><code class="language-flow">Check height loss &gt;3 cm or rib-pelvis gap &lt;2 fingers (+LR 3.2) (Ham's 8e, p. 572)
+Check occiput-to-wall gap for thoracic kyphosis (+LR 4.6) (Ham's 8e, p. 572)
+Positive clue -&gt; order spine X-ray or DXA vertebral fracture assessment (Ham's 8e, p. 574–575)</code></pre>
 </div>

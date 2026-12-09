@@ -26,6 +26,8 @@ Emergency department (ED) and outpatient clinic cases often herald serious under
 - Nursing homes and postacute rehabilitation.
 - End-of-life care.
 
+**Delirium prevalence, missed diagnosis rates, and mortality**
+
 | Clinical setting or metric | Delirium burden or outcome |
 |---|---|
 | Hospitalized adults ≥65 years | Up to 50% affected; up to 50% preventable |
@@ -93,16 +95,18 @@ Medications contribute to **30% or more** of delirium cases and are the most com
 
 Psychoactive agents can trigger delirium even at customary doses and therapeutic serum levels. Check for hidden anticholinergics in over-the-counter sleep aids and combination analgesics like orphenadrine.
 
+**Beers Criteria drugs that induce or worsen delirium**
+
 | Drug or class | Avoid when | Strength · quality |
 |---|---|---|
-| Anticholinergics (diphenhydramine, antiparkinsonian drugs, orphenadrine, bladder antimuscarinics, antispasmodics, prochlorperazine, promethazine) | Delirium or high risk (5- to 12-fold risk); stop or avoid | Strong · Moderate |
-| Sedative-hypnotics and Z-drugs (zolpidem, eszopiclone, zaleplon) | Delirium or high risk (3- to 12-fold risk) | Strong · Moderate |
-| Benzodiazepines | Delirium or high risk (oversedation); avoid outside withdrawal | Strong · Moderate |
-| Narcotics or opioids (meperidine) | Delirium or high risk (3-fold risk); avoid meperidine | Strong · Moderate |
-| Antipsychotics (chronic or as-needed) | Unless nonpharmacologic care fails and harm threatens | Strong · Moderate |
-| Tricyclic antidepressants and paroxetine | Delirium or high risk from high anticholinergic load | Strong · Moderate |
-| Corticosteroids (oral or parenteral) | Delirium risk; use lowest dose for shortest time | Strong · Moderate |
-| Histamine-2 (H2)-receptor antagonists (cimetidine, famotidine, nizatidine, ranitidine) | Delirium or high risk; review need | Strong · Low |
+| Anticholinergics (antihistamines, antiparkinsonian agents, skeletal muscle relaxants, antimuscarinics, antispasmodics, prochlorperazine, promethazine) | Delirium or high risk (5- to 12-fold risk); avoid | Strong · Moderate |
+| Nonbenzodiazepine hypnotics (Z-drugs: zolpidem, eszopiclone, zaleplon) | Delirium or high risk (sedative-hypnotics: 3- to 12-fold risk); avoid | Strong · Moderate |
+| Benzodiazepines | Delirium or high risk (oversedation); reserve for seizures or withdrawal | Strong · Moderate |
+| Meperidine (Beers 2023: all opioids) | Delirium or high risk (narcotics carry 3-fold risk); avoid meperidine | Strong · Moderate |
+| Antipsychotics (chronic and as-needed use) | Avoid unless nonpharmacologic care fails or is impossible and harm threatens | Strong · Moderate |
+| Tricyclic antidepressants and paroxetine | Delirium or high risk (anticholinergic load); avoid | Strong · Moderate |
+| Corticosteroids (oral and parenteral) | Delirium or high risk; if needed, lowest dose for shortest duration | Strong · Moderate |
+| Histamine-2 (H2)-receptor antagonists (cimetidine, famotidine, nizatidine, ranitidine) | Delirium or high risk; avoid (ranitidine withdrawn in 2023) | Strong · Low |
 
 > Current practice (not the book): American Geriatrics Society (AGS) Beers Criteria 2023 expands meperidine to opioids generally. Avoid opioids unless balancing multimodal pain care, and omit withdrawn ranitidine.
 
@@ -111,6 +115,8 @@ Psychoactive agents can trigger delirium even at customary doses and therapeutic
 Delirium and dementia influence each other in both directions. They share reduced cerebral metabolism, cholinergic loss, inflammation, and abnormal glucose handling. Dementia leads into delirium, while delirium worsens underlying dementia and accelerates postoperative cognitive decline.
 
 Even without prior dementia, delirium increases the **risk of future dementia**. Some patients never regain baseline function, though permanent causal injury remains under research.
+
+![Table 58-1: Predisposing and precipitating factors for delirium (p. 882)](hazzard8e_ch58_table58-1.webp)
 
 <p class="section-sources">Sources: <a href="?chapter=58#p881">Hazzard p. 881–885</a> · <a href="?chapter=58#book-figure-58-1">Figure 58-1</a> · <a href="?chapter=58#book-table-58-1">Table 58-1</a> · <a href="?chapter=58#book-table-58-2">Table 58-2</a> · <a href="?chapter=articles#law-card-ima-article-beers-2023">AGS Beers Criteria, 2023, Tables 3 and 8</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-b14f606286b7110d9c822ade,mcq-af7e2902ab0c68c1979a7e51,mcq-2300745d4729a76c5c6eaf36,mcq-ac5dbf93b93126b7b23d4967,mcq-392a084da2a4b39dd0a1eaed,mcq-816b58388ce467ec350c72c3,mcq-04351e8011b5f96dae499b8d,mcq-1ad50c81f4e5e743efca813b">Asked 8x · 2026, 2023, 2022, 2021, 2020</a></p>
@@ -134,16 +140,42 @@ Delirium occurs in hypoactive, hyperactive, mixed, and partial (subsyndromal) fo
 
 The CAM Short Form takes about 5 minutes after brief cognitive testing. It achieves 94% to 100% sensitivity and 90% to 95% specificity. Diagnosis requires **acute onset with fluctuation and inattention**, plus disorganized thinking or altered consciousness. Normal alertness or place orientation does not exclude CAM, while missing onset history prevents finalizing it.
 
+**Confusion Assessment Method (CAM) diagnostic criteria**
+
+| Feature | Requirement | Clinical assessment |
+|---|---|---|
+| 1. Acute onset and fluctuating course | Required (essential) | Change from baseline over hours to days; waxes and wanes over 24 hours |
+| 2. Inattention | Required (essential) | Distractible, loses conversation thread, or fails digit span or months backward |
+| 3. Disorganized thinking | Either feature 3 or 4 required | Disjointed, incoherent speech or unclear, illogical flow of ideas |
+| 4. Altered level of consciousness | Either feature 3 or 4 required | Altered (from lethargic to hyperalert); normal alertness alone does not exclude CAM |
+
 Setting-specific CAM adaptations include Confusion Assessment Method for the ICU (CAM-ICU) using nonverbal tasks. Brief Confusion Assessment Method (bCAM) fits the ED and palliative care. Nursing Home CAM (NH-CAM) and CAM Severity (CAM-S) serve other settings. Brief screens requiring minimal training precede full assessment when positive:
 
 - **Ultra-Brief CAM (UB-CAM):** A 1-minute protocol starting with the Ultra-Brief 2-Item Screener (UB-2). It asks the weekday and months backward from December. One or two errors trigger the 3-Minute Diagnostic CAM (3D-CAM) interview.
-- **4 A's Test (4AT):** A 2-minute, 0-to-12 tool where 4 or higher flags possible delirium. Alertness scores 0 or 4, and the 4-Item Abbreviated Mental Test (AMT4: age, birth date, place, year) scores 0 to 2. Months backward from December scores 0 to 2. Acute change or fluctuation over 2 weeks still evident within 24 hours scores 4.
-- **CAM versus 4AT trap:** In a lucid morning with intact attention, Short CAM turns negative while weekday errors trigger UB-2. Overnight change alone keeps the 4AT at 4. In pneumonia with acute change plus inattention, 4AT reaches 4. CAM still requires disorganized thinking or altered consciousness.
 - **Other validated tools:** The Delirium Triage Screen (DTS) pairs altered consciousness with spelling "LUNCH" backward before bCAM in the ED. The Nursing Delirium Screening Scale (Nu-DESC) aids ward screening. Recognizing Acute Delirium as part of Routine (RADAR) and family-informed tools support nursing homes.
+
+The **4 A's Test (4AT)** takes 1 to 2 minutes (scores 0 to 12). A score of **4 or higher** suggests possible delirium (with or without cognitive impairment), 1 to 3 suggests possible cognitive impairment, and 0 makes delirium or severe cognitive impairment unlikely if item 4 is complete.
+
+**4 A's Test (4AT) item-by-item scoring criteria**
+
+| 4AT item | Finding at bedside | Points |
+|---|---|---|
+| 1. Alertness (ask name and address to assist) | Normal, or mild sleepiness <10 seconds after waking then normal | 0 |
+| 1. Alertness | Clearly abnormal (markedly drowsy, difficult to rouse, or agitated/hyperactive) | 4 |
+| 2. 4-Item Abbreviated Mental Test (AMT4: age, birth date, hospital/building, current year) | No mistakes | 0 |
+| 2. AMT4 | 1 mistake | 1 |
+| 2. AMT4 | 2 or more mistakes, or untestable | 2 |
+| 3. Attention (months backward from December; 1 prompt permitted) | 7 or more months correct | 0 |
+| 3. Attention | Starts but <7 months correct, or refuses to start | 1 |
+| 3. Attention | Untestable (cannot start because unwell, drowsy, or inattentive) | 2 |
+| 4. Acute change or fluctuating course (arising over past 2 weeks, still in past 24 hours) | No | 0 |
+| 4. Acute change or fluctuating course | Yes | 4 |
+
+**CAM versus 4AT trap:** In a lucid morning with intact attention, Short CAM turns negative while weekday errors trigger UB-2. Overnight change alone keeps the 4AT at 4. In pneumonia with acute change plus inattention, 4AT reaches 4. CAM still requires disorganized thinking or altered consciousness.
 
 > Current practice (not the book): National Institute for Health and Care Excellence (NICE) recommends 4AT when indicators appear. Use CAM-ICU or the Intensive Care Delirium Screening Checklist (ICDSC) in critical care, with expert diagnostic confirmation.
 
-<div hidden data-study-aid="Confusion Assessment Method (CAM)" data-reader-metadata="study-aid"></div>
+<div hidden data-study-aid="CAM criteria" data-reader-metadata="study-aid"></div>
 
 ### Simultaneous medical workup
 
@@ -165,14 +197,24 @@ Focused tests identify most contributors. Advanced workup with LP, brain imaging
 
 ### Differential diagnosis
 
-| Condition | Onset, course, attention | Consciousness, memory, hallucinations |
-|---|---|---|
-| Delirium | Acute (hours–days), fluctuating, impaired attention | Altered consciousness, impaired memory, usually visual |
-| Acute psychosis | Acute, episodic, variable attention | Normal consciousness, usually normal memory, usually auditory |
-| Dementia | Insidious (weeks–months), unrelenting, intact early | Normal consciousness early, prominent memory loss, sometimes |
-| Depression | Acute or insidious, variable, poor concentration | Normal consciousness, mild forgetfulness, rare |
+**Differential diagnosis of delirium, dementia, depression, and acute psychosis**
+
+| Characteristic | Delirium | Dementia | Depression | Acute psychosis |
+|---|---|---|---|---|
+| Onset | Acute (hours to days) | Progressive, insidious (weeks to months) | Either acute or insidious | Acute |
+| Course over time | Waxing and waning | Unrelenting | Variable | Episodic |
+| Attention | Impaired, a hallmark of delirium | Usually intact, until end-stage disease | Decreased concentration and attention to detail | Variable |
+| Level of consciousness | Altered, from lethargic to hyperalert | Normal, until end-stage disease | Normal | Normal |
+| Memory | Impaired commonly | Prominent short- and/or long-term memory impairment | Normal, some short-term forgetfulness | Usually normal |
+| Orientation | Disoriented | Normal, until end-stage disease | Usually normal | Usually normal |
+| Speech | Disorganized, incoherent, illogical | Notable for parsimony, aphasia, anomia | Normal, but often slowing of speech (psychomotor retardation) | Variable, often disorganized |
+| Delusions | Common | Common | Uncommon | Common, often complex |
+| Hallucinations | Usually visual | Sometimes | Rare | Usually auditory and more complex |
+| Organic etiology | Yes | Yes | No | No |
 
 **Level of consciousness** cleanly separates delirium (altered from lethargic to hyperalert) from acute psychosis and depression (normal). Hallucinations also diverge, tending to be visual in delirium versus auditory and complex in psychosis. When diagnostic uncertainty remains, manage as delirium first. Anticholinergic antidepressants can worsen unrecognized delirium.
+
+![Table 58-3: Selected delirium screening tests (p. 884)](hazzard8e_ch58_table58-3.webp)
 
 <p class="section-sources">Sources: <a href="?chapter=58#p880">Hazzard p. 880</a> · <a href="?chapter=58#p883">Hazzard p. 883–887</a> · <a href="?chapter=58#book-table-58-3">Table 58-3</a> · <a href="?chapter=58#book-table-58-4">Table 58-4</a> · <a href="?chapter=58#book-figure-58-2">Figure 58-2</a> · <a href="?chapter=15#p211">Ch. 15 p. 211</a> · <a href="?chapter=articles#law-card-ima-article-beers-2023">AGS Beers Criteria, 2023, Table 3</a> · <a href="https://www.nice.org.uk/guidance/cg103/chapter/Recommendations#assessment-and-diagnosis">NICE CG103, 2023</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-36c1dda6663cb9192906f6ae,mcq-dfc6865b46f8f70ea32d00cb,mcq-dbb934b7ace8c448489dcf01,mcq-e0b0fade0816cdb5edd41071,mcq-dc0464bd4d984c0b0a739fe8,mcq-db4fae1b49abb4c1cb9d0127,mcq-8c8695c6e0e9292f086c2501,mcq-179fc62f1a0fa33f6358d88b,mcq-598f048abb98dabbd6c59fd5,mcq-13dba157a8b968526f8555b0,mcq-ce0328117dbe2b4d9dd6b779,mcq-64427e17545bbfb4d2df9118">Asked 12x · 2026, 2025, 2024, 2021, 2020</a></p>
@@ -185,6 +227,8 @@ Focused tests identify most contributors. Advanced workup with LP, brain imaging
 
 - Volunteers, family members, and nurses.
 - Physical or occupational therapists, dietitians, pharmacists, chaplains, and social workers.
+
+**Prevention and nonpharmacologic care: Modifiable risk factor vs Preventive protocol**
 
 | Modifiable risk factor | Preventive protocol |
 |---|---|
@@ -235,6 +279,8 @@ Haloperidol has the longest clinical record, given oral (PO), intramuscular (IM)
 
 Common adverse effects include extrapyramidal symptoms (EPS) and acute dystonias. Sedation, orthostatic hypotension, and seizures also occur.
 
+**Antipsychotic dosing, daily caps, and cautions in delirium**
+
 | Antipsychotic | Starting dose and titration | 24-hour cap and key cautions |
 |---|---|---|
 | Haloperidol | 0.25 mg PO, IM, or IV every 30 min after vitals | Most naive ≤2.5 mg load, half/24 h then taper 48 h, IV monitored |
@@ -251,6 +297,15 @@ Benzodiazepines like lorazepam are not first-line because they oversedate and wo
 In ventilated ICU patients, **dexmedetomidine** shortened delirium duration and ICU length of stay. It also improved outcomes in haloperidol-resistant delirium. Clonidine is safe without detected benefit on delirium. Randomized trials of melatonin and ramelteon remain mixed.
 
 > Current practice (not the book): Society of Critical Care Medicine (SCCM) suggests dexmedetomidine over propofol for light ICU sedation. Guidelines conflict on melatonin: SCCM suggests it in the ICU, whereas APA advises against melatonin and ramelteon.
+
+```chart
+type: bar
+title: Antipsychotic 24-hour dose ceilings (mg)
+Quetiapine 24-h maximum | 25 mg | p. 889
+Olanzapine 24-h maximum | 10 mg | p. 889
+Haloperidol naive load (most) | 2.5 mg | p. 889
+Risperidone 24-h maximum | 1.5 mg | p. 889
+```
 
 <p class="section-sources">Sources: <a href="?chapter=58#p887">Hazzard p. 887–889</a> · <a href="?chapter=58#book-figure-58-2">Figure 58-2</a> · <a href="?chapter=60#p928">Ch. 60 p. 928</a> · <a href="?chapter=60#book-table-60-8">Table 60-8</a> · APA Delirium Guideline, 2025 · SCCM Pain, Agitation/Sedation, Delirium, Immobility, and Sleep (PADIS) Focused Update, 2025</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-535b7272267f485ef68e8cac,mcq-6b8ad9219ef01f065f26f949,mcq-f50f078f4e52cacdf4dd1730,mcq-274382e2c38144a8f8c22a15">Asked 4x · 2026, 2024</a></p>
@@ -272,6 +327,8 @@ Persistent delirium blocks recovery in postacute rehabilitation. Prior studies f
 
 Only patients clearing within **2 weeks** regained prehospital function. Record baseline function and reliable informants at discharge. In long-term care, incident delirium often heralds acute illness leading to hospitalization or death. A recent nursing-home prevention trial failed to prevent delirium.
 
+**Delirium burden and clinical priorities across care settings**
+
 | Care setting | Delirium burden and key priority |
 |---|---|
 | Emergency department (COVID-19) | Ranked 6th presenting symptom; may lack respiratory signs |
@@ -287,7 +344,18 @@ Nonpharmacologic measures apply to every dying patient. Haloperidol is used firs
 
 > Current practice (not the book): A palliative trial favored placebo over haloperidol (mortality hazard ratio 1.73) and risperidone. The European Association for Palliative Care (EAPC) prefers midazolam first-line, halving starting doses over age 60.
 
-<p class="section-sources">Sources: <a href="?chapter=58#p880">Hazzard p. 880</a> · <a href="?chapter=58#p889">Hazzard p. 889–890</a> · <a href="https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2588810">Agar et al., 2017</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/">AGS Beers Criteria, 2023</a> · EAPC Palliative Sedation Framework, 2024</p>
+**Delirium recovery and persistence timeline**
+
+```flow
+Hours to days -> acute onset, 24-h fluctuation, and lucid intervals (p. 883)
+Postacute admission (prior studies) -> 16% full CAM, 50% subsyndromal (p. 890)
+Within 2 weeks -> clearing needed in rehab to regain baseline function (p. 890)
+At 1 month -> over 50% of delirious postacute admissions remain delirious (p. 890)
+At 6 months -> as few as 20% attain complete symptom resolution (p. 884)
+Up to 1 year -> cognitive function impacted; risk of dementia rises (p. 884)
+```
+
+<p class="section-sources">Sources: <a href="?chapter=58#p880">Hazzard p. 880</a> · <a href="?chapter=58#p889">Hazzard p. 889–890</a> · <a href="https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2588810">Agar et al. 2017</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/">AGS Beers Criteria, 2023</a> · EAPC Palliative Sedation Framework, 2024</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-eccca84830066af8dba63fda,mcq-72a9aa156cbc5b8eae1840a9,mcq-48b3e914fdc09c76a0914ec8">Asked 3x · 2026, 2025, 2022</a></p>
 
 ## Book quirks
@@ -300,53 +368,36 @@ Nonpharmacologic measures apply to every dying patient. Haloperidol is used firs
 
 ### What the exam asked
 
-- **2026, 2025, 2024, 2020:** Altered consciousness separates delirium from acute psychosis and depression (normal). Hallucinations are usually visual in delirium versus auditory in psychosis.
-- **2026, 2025:** End-of-life agitated delirium needs short-acting titrated benzodiazepines per goals of care. Midazolam is currently first-line; Hazzard names lorazepam.
-- **2026, 2024:** Confusion Assessment Method (CAM) requires acute fluctuating onset, inattention, and disorganized thinking or altered consciousness. A 4 A's Test (4AT) score ≥ 4 flags delirium (acute change alone scores 4).
-- **2026, 2024:** Reserve antipsychotics for severe agitation threatening safety or care. Options are titrated haloperidol (IV monitored only) or dexmedetomidine in ventilated intensive care unit (ICU) patients.
+- **2026, 2025, 2024, 2020:** Altered consciousness separates delirium from acute psychosis and depression (normal); hallucinations are usually visual versus auditory in psychosis. Diagnose clinically even without a clear cause.
+- **2026, 2024, 2021, 2020:** Confusion Assessment Method (CAM) requires acute fluctuating onset (collateral history needed), inattention (hallmark deficit), and disorganized thinking or altered consciousness.
 - **2026:** Delirium raises later cognitive decline and dementia risk even without prior dementia.
-- **2026:** Diagnose delirium clinically at bedside even without a clear etiology.
-- **2025:** Neurochemistry features elevated dopaminergic and reduced cholinergic activity.
-- **2024:** Electroencephalography (EEG) shows generalized slowing of cortical background (alpha) activity.
-- **2024:** Benzodiazepines (IV lorazepam) are first-line for alcohol- or drug-withdrawal and seizure delirium.
-- **2024:** Clozapine causes neutropenia/agranulocytosis among antipsychotic adverse effects.
-- **2023, 2021, 2020:** Stop or taper culprit drugs: zolpidem, benzodiazepines, anticholinergics (trospium, antihistamines), and hidden orphenadrine (Muscol).
-- **2023, 2022:** Check metabolic precipitants: abnormal serum albumin and hypercalcemia (cancer with bone metastases).
-- **2023, 2020:** Guide family reorientation and remove tethers (bladder catheters, unneeded monitors, restraints).
-- **2023:** Early mobilization (physiotherapy) after hip fracture prevents delirium.
-- **2022:** Inpatient delirium independently increases 1-year mortality.
-- **2022:** Reassess decision-making capacity during a lucid interval if safe to wait.
-- **2021, 2020:** Inattention is the hallmark bedside cognitive deficit.
-- **2021:** Physical restraints are a validated precipitant that worsens delirium.
-- **2021:** Treat continuous pain with scheduled around-the-clock analgesia plus rescue doses.
-- **2020:** Perform lumbar puncture (LP) only when meningitis or encephalitis is suspected.
+- **2026, 2025, 2024:** Reserve antipsychotics for safety or care threats: monitored intravenous (IV) haloperidol or ventilated intensive care unit (ICU) dexmedetomidine; clozapine risks neutropenia. Benzodiazepines (IV lorazepam) are first-line only for withdrawal or seizures, or titrated short-acting adjunct in refractory terminal agitation (2025 named midazolam).
+- **2025, 2024:** Elevated dopaminergic and reduced cholinergic activity; electroencephalography (EEG) shows generalized alpha slowing.
+- **2023, 2022, 2021, 2020:** Stop culprits (zolpidem, benzodiazepines, antihistamines, trospium, hidden orphenadrine), check albumin and calcium, give scheduled analgesia plus rescue, guide family reorientation, mobilize early post-fracture, remove tethers, and reassess consent in lucid intervals.
 
 ### Must-know thresholds and rules
 
-Delirium affects up to half of hospitalized adults ≥65 years (up to 50% preventable, up to 70%–85% missed). Dementia confers 2- to 5-fold risk and underlies two-thirds of cases. Symptoms persist ≥1 month, and as few as 20% resolve by 6 months. Cognitive sequelae last up to 1 year.
-
-CAM has 94%–100% sensitivity and 90%–95% specificity. The 4AT scores 0–12 (alertness 0 or 4, 4-Item Abbreviated Mental Test 0–2). Months backward scores 0–2, and acute change scores 0 or 4.
-
-Inattention is <5 digits forward or <3 backward. LP, brain imaging, and EEG apply in <5%–10% (EEG 17% false-negative, 22% false-positive). American Geriatrics Society (AGS) Beers 2023 expands meperidine to opioids generally and drops ranitidine. Ministry of Health Circular 15/2009 caps restraints at 8 hours (department-head >24 hours) with 2-hourly checks.
-
-| Setting or precipitant | Rate, prevalence, or risk |
-|---|---|
-| Admission / hospital / ICU / surgical | 7%–80% / 8%–82% / 16%–82% / 8%–58% |
-| Emergency department / nursing home / coronavirus disease 2019 | 8%–27% / ≤48% / 25%–84% |
-| End of life / postacute rehab | >80%–83% / 16% CAM, 50% subsyndromal (>50% at 1 mo, recovery ≤2 wk) |
-| Mortality multipliers | ICU 4x in-hospital and 6x 6-mo, emergency department 7x 6-mo |
-| Prevention trials | Hospital Elder Life Program and hip-fracture consult ~40% lower, sleep protocol 54% to 31% |
-| 5 hospital precipitants (2–4x each) | Restraints, malnutrition, >3 added drugs, catheter, iatrogenic (40% of elders, 2x risk) |
-| Drug risk (≥30% of cases) | Psychoactive 4x (≥2: 5x), hypnotics 3–12x, anticholinergics 5–12x, narcotics 3x |
-
-| Medication | Starting dose | 24-hour cap and clinical note |
+| Measure | Value | Page / Asked |
 |---|---|---|
-| Haloperidol (Hazzard) | 0.25 mg oral, intramuscular, or IV every 30 min | Most naive ≤2.5 mg load, half/24 h then taper 48 h, IV monitored |
-| Quetiapine / olanzapine / risperidone | 12.5 mg / 2.5 mg / 0.25–0.5 mg | 25 mg / 10 mg / 1.5 mg per 24 h max |
-| Lorazepam (Hazzard end of life) | 0.5–1.0 mg oral, IV, or subcutaneous | Severe terminal agitation, first-line in withdrawal or seizures |
-| Midazolam (European Association for Palliative Care 2024) | 2.5 mg subcutaneous or 1.25 mg IV (~1 mg/h) | First-line palliative sedation, halve if >60 y (lorazepam 1–3 mg alternative) |
+| 4 A's Test (4AT) score (0–12) | ≥4 possible delirium (1–3 cognitive impairment, 0 unlikely; 2 min); alertness 0 or 4, 4-Item Abbreviated Mental Test (AMT4) 0–2, months backward 0–2, acute change 0 or 4 | [p. 884](?chapter=58#p884), [Ch. 15 p. 211](?chapter=15#p211) · 2026, 2024 |
+| Ultra-Brief CAM (UB-CAM) | 1-min, 2-step screen: Ultra-Brief 2-Item (UB-2: weekday, months backward from December); ≥1 error triggers 3-Minute Diagnostic CAM (3D-CAM) | [p. 884](?chapter=58#p884) · 2024 |
+| Haloperidol load and taper | Start 0.25 mg oral (PO), intramuscular (IM), or IV every 30 min after vitals (IV monitored); most naive ≤2.5 mg load, half/24 h, taper 48 h | [p. 889](?chapter=58#p889) · 2026 |
+| End-of-life rate and lorazepam | Affects >80% (up to 83%) at end of life; lorazepam 0.5–1.0 mg PO, IV, or subcutaneous (SQ) start for severe refractory agitation | [p. 890](?chapter=58#p890), [p. 880](?chapter=58#p880) · 2026, 2025 |
+| Hallucinations / perceptual signs | Occur in about 15% of cases (usually visual versus auditory in psychosis) | [p. 886](?chapter=58#p886) · 2025 |
+| Mortality and 1-year sequelae | Increased mortality: inpatient 1-y risk tested, ICU 4× in-hospital and 6× 6-mo, emergency department (ED) 7× 6-mo; sequelae up to 1 y | [p. 880](?chapter=58#p880), [p. 884](?chapter=58#p884) · 2022 |
+| 5 hospital precipitants | 2–4× risk each: restraints, malnutrition, >3 prior-day added drugs (>70% psychoactive), bladder catheter, iatrogenic event (up to 40% of older inpatients, 2× risk) | [p. 882](?chapter=58#p882) · 2021 |
+| Low-yield LP, CT/MRI, EEG | Probably <5%–10%: lumbar puncture (LP) only if febrile with suspected meningitis/encephalitis; computed tomography (CT) or magnetic resonance imaging (MRI) for focal signs, trauma, or unexplained cause; EEG 17% false-negative, 22% false-positive | [p. 885](?chapter=58#p885) · 2020 |
+| CAM Short Form accuracy | 94%–100% sensitivity, 90%–95% specificity (5-min, 4-item algorithm) | [p. 880](?chapter=58#p880), [p. 884](?chapter=58#p884) |
+| Digit-span inattention cut-off | Unable to repeat 5 digits forward or 3 digits backward | [p. 885](?chapter=58#p885) |
+| Burden, preventability, missed | Up to half of hospitalized adults ≥65 y; up to 50% may be preventable; up to 70%–85% missed across settings | [p. 879](?chapter=58#p879), [p. 880](?chapter=58#p880), [p. 887](?chapter=58#p887) |
+| Rates by clinical setting | Admission 7%–80%; hospital 8%–82%; ICU 16%–82%; surgical 8%–58%; ED 8%–27%; nursing home/postacute up to 48%; coronavirus disease 2019 (COVID-19) 25%–84% | [p. 880](?chapter=58#p880), [p. 889](?chapter=58#p889) |
+| Persistence and postacute rehab | Generally ≥1 mo; as few as 20% resolve at 6 mo; postacute rehab 16% CAM + 50% subsyndromal (>50% at 1 mo; recovery only if ≤2 wk) | [p. 884](?chapter=58#p884), [p. 890](?chapter=58#p890) |
+| Dementia overlap and baseline | Dementia: 2–5× risk, underlies up to two-thirds of cases; age >70 y; ICU stay >10 d | [p. 881](?chapter=58#p881), [p. 882](?chapter=58#p882) |
+| Drug risk (≥30% of cases) | Predictive models up to 5×; prior studies: any psychoactive 4×, ≥2 psychoactives 5×, hypnotics 3–12×, anticholinergics 5–12×, narcotics 3× | [p. 882](?chapter=58#p882) |
+| Prevention and sleep trials | Hospital Elder Life Program (HELP) and hip-fracture consult trial each cut risk 40% (≥14 studies); sleep protocol cut sleeping meds 54% to 31% | [p. 886](?chapter=58#p886), [p. 887](?chapter=58#p887), [p. 889](?chapter=58#p889) |
 
-<p class="section-sources">Sources: <a href="?chapter=58#p879">Hazzard p. 879–881</a> · <a href="?chapter=58#p882">p. 882–886</a> · <a href="?chapter=58#p887">p. 887–890</a> · <a href="?chapter=15#p211">Ch. 15 p. 211</a> · <a href="?chapter=60#p928">Ch. 60 p. 928</a> · <a href="?chapter=articles#law-card-ima-article-beers-2023">AGS Beers Criteria 2023</a> · <a href="?chapter=laws#law-card-moh-physical-restraint-15-2009">Israel Ministry of Health Circular 15/2009</a></p>
+
+<p class="section-sources">Sources: <a href="?chapter=58#p879">Hazzard p. 879–881</a> · <a href="?chapter=58#p882">p. 882–886</a> · <a href="?chapter=58#p887">p. 887–890</a> · <a href="?chapter=15#p211">Ch. 15 p. 211</a> · <a href="?chapter=60#p928">Ch. 60 p. 928</a> · <a href="?chapter=laws#law-card-moh-physical-restraint-15-2009">Israel Ministry of Health Circular 15/2009</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-36c1dda6663cb9192906f6ae,mcq-eccca84830066af8dba63fda,mcq-b14f606286b7110d9c822ade,mcq-951c823a478f4026c20d4bad,mcq-535b7272267f485ef68e8cac,mcq-dfc6865b46f8f70ea32d00cb,mcq-72a9aa156cbc5b8eae1840a9,mcq-6b6488b782c2b2fe03cb2ac8,mcq-dbb934b7ace8c448489dcf01,mcq-e0b0fade0816cdb5edd41071,mcq-6b8ad9219ef01f065f26f949,mcq-dc0464bd4d984c0b0a739fe8,mcq-db4fae1b49abb4c1cb9d0127,mcq-729fbafd5c19ea7d160566e7,mcq-5f192d8d33ffd433758e1fc3,mcq-8c8695c6e0e9292f086c2501,mcq-f50f078f4e52cacdf4dd1730,mcq-274382e2c38144a8f8c22a15,mcq-af7e2902ab0c68c1979a7e51,mcq-44875ac01536e75940855557,mcq-2300745d4729a76c5c6eaf36,mcq-194c7693fedb20234ecb92da,mcq-ac5dbf93b93126b7b23d4967,mcq-d764e07a9fdb51c47a768144,mcq-48b3e914fdc09c76a0914ec8,mcq-392a084da2a4b39dd0a1eaed,mcq-816b58388ce467ec350c72c3,mcq-04351e8011b5f96dae499b8d,mcq-179fc62f1a0fa33f6358d88b,mcq-598f048abb98dabbd6c59fd5,mcq-13dba157a8b968526f8555b0,mcq-ce0328117dbe2b4d9dd6b779,mcq-1ad50c81f4e5e743efca813b,mcq-64427e17545bbfb4d2df9118,mcq-ac16b91fc581bb67ba82ac50">Asked 35x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
@@ -529,31 +580,28 @@ Inattention is <5 digits forward or <3 backward. LP, brain imaging, and EEG appl
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch09">Ham's chapter 9: Hospital Care</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Delirium frequency and prevention</strong></p>
-<ul>
-<li>Differs from Hazzard p. 879: Ham's gives <strong>8% to 30%</strong> delirium over <strong>65</strong>, <strong>30% to 40%</strong> preventable (Hazzard: up to half, up to <strong>50%</strong>). <span class="hams-cite">(Ham's p. 75)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Hospital delirium & prevention</td><td>Up to half (age ≥65); up to <strong>50%</strong> preventable (p. 879)</td><td><strong>8% to 30%</strong> over age <strong>65</strong>; <strong>30% to 40%</strong> preventable (Ham's p. 75)</td></tr>
+</tbody>
+</table>
 <h3 id="hams-ch21">Ham's chapter 21: Delirium</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Prevalence by setting</strong></p>
-<ul>
-<li>Differs from Hazzard p. 880: Ham's gives nursing homes <strong>4.3%–38%</strong> (DSM-5 up to <strong>60%</strong>), ED <strong>10%–30%</strong> (Hazzard: up to <strong>48%</strong>, <strong>8%–27%</strong>). <span class="hams-cite">(Ham's p. 210)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Anticholinergic burden</strong></p>
-<ul>
-<li>Anticholinergic score <strong>3</strong>: <strong>paroxetine</strong>, tricyclics, <strong>olanzapine, quetiapine, clozapine</strong>, bladder antimuscarinics (<strong>trospium, solifenacin, darifenacin</strong>), orphenadrine; <strong>2</strong>: meperidine; <strong>1</strong>: <strong>haloperidol, risperidone, aripiprazole</strong>. <span class="hams-cite">(Ham's p. 211)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Detection and missed diagnosis</strong></p>
-<ul>
-<li>Differs from Hazzard p. 880: Ham's gives CAM sensitivity <strong>94%</strong>, specificity <strong>89%</strong> (Hazzard: <strong>94%–100%</strong>, <strong>90%–95%</strong>). <span class="hams-cite">(Ham's p. 212)</span></li>
-<li><strong>4AT</strong> pooled sensitivity <strong>86%</strong>, specificity <strong>89%</strong>; <strong>CAM-ICU</strong> sensitivity <strong>80%</strong>, specificity <strong>95.9%</strong>. <span class="hams-cite">(Ham's p. 212)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Prevention</strong></p>
-<ul>
-<li>ICU <strong>ABCDEF bundle</strong>: <strong>A</strong>ssess pain, <strong>B</strong>oth awakening/breathing trials, <strong>C</strong>hoice of sedation, <strong>D</strong>elirium care, <strong>E</strong>arly mobility, <strong>F</strong>amily. <span class="hams-cite">(Ham's p. 213–214)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Drug treatment of hyperactive delirium</strong></p>
-<ul>
-<li>Differs from Hazzard p. 889: Ham's puts atypicals (<strong>olanzapine, quetiapine, risperidone, ziprasidone</strong>) <strong>first-line</strong> for hyperactive delirium, <strong>haloperidol second-line</strong>. <span class="hams-cite">(Ham's p. 215)</span></li>
-<li>Differs from Hazzard p. 889: Ham's doses <strong>quetiapine 12.5–25.0 mg q12h</strong> PRN (Hazzard max <strong>25 mg/24 h</strong>). <span class="hams-cite">(Ham's p. 215)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Nursing home & ED rates</td><td>Nursing homes up to <strong>48%</strong>; ED <strong>8%–27%</strong> (p. 880)</td><td>Nursing homes <strong>4.3%–38%</strong> (DSM-5 up to <strong>60%</strong>); ED <strong>10%–30%</strong> (Ham's p. 210)</td></tr>
+<tr><td>Anticholinergic burden scores</td><td>Not specified</td><td>Score <strong>3</strong>: <strong>paroxetine</strong>, tricyclics, <strong>olanzapine, quetiapine, clozapine</strong>, bladder antimuscarinics (<strong>trospium, solifenacin, darifenacin</strong>), orphenadrine; <strong>2</strong>: meperidine; <strong>1</strong>: <strong>haloperidol, risperidone, aripiprazole</strong> (Ham's p. 211)</td></tr>
+<tr><td>CAM diagnostic accuracy</td><td>Sensitivity <strong>94%–100%</strong>, specificity <strong>90%–95%</strong> (p. 880)</td><td>Sensitivity <strong>94%</strong>, specificity <strong>89%</strong> (Ham's p. 212)</td></tr>
+<tr><td>4AT and CAM-ICU accuracy</td><td>Not specified</td><td><strong>4AT</strong> pooled sensitivity <strong>86%</strong>, specificity <strong>89%</strong>; <strong>CAM-ICU</strong> sensitivity <strong>80%</strong>, specificity <strong>95.9%</strong> (Ham's p. 212)</td></tr>
+<tr><td>Quetiapine dosing</td><td>Max <strong>25 mg/24 h</strong> (p. 889)</td><td><strong>Quetiapine 12.5–25.0 mg q12h</strong> PRN (Ham's p. 215)</td></tr>
+</tbody>
+</table>
+<p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>4AT and CAM-ICU accuracy (%) (From Ham's 8e, p. 212)</strong></p>
+<pre data-reader-metadata="hams-visual"><code class="language-chart">type: bar
+title: 4AT and CAM-ICU accuracy (%) (From Ham's 8e, p. 212)
+4AT sensitivity (pooled) | 86% | Ham's 8e, p. 212
+4AT specificity (pooled) | 89% | Ham's 8e, p. 212
+CAM-ICU sensitivity | 80% | Ham's 8e, p. 212
+CAM-ICU specificity | 95.9% | Ham's 8e, p. 212</code></pre>
 </div>

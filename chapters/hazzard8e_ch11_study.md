@@ -100,6 +100,8 @@ Prostate-specific antigen (PSA) screening carries immediate harms. Elevated resu
 
 > Current practice (not the book): Israel’s Ministry of Health advises against routine population prostate-specific antigen screening. Clinicians should favor individualized decisions based on personal and family history.
 
+**Cancer screening time to benefit and Israeli guidelines**
+
 | Cancer | Time to benefit (Hazzard) | Hazzard stop criteria | Israeli Ministry of Health |
 | :--- | :--- | :--- | :--- |
 | Breast | ~11 years (9.5 years cost-effective) | Life expectancy <10 years | Biennial mammography ages 50–74 |
@@ -129,6 +131,8 @@ Randomized primary-prevention statin evidence after age 75 is sparse. The Americ
 Stopping statins may be reasonable with frailty, multimorbidity, functional decline, or limited life expectancy. The **Pooled Cohort Equations** risk calculator was derived only up to age 79. It performs suboptimally in older adults.
 
 > Current practice (not the book): Israeli guidelines allow low- or moderate-intensity statins for primary prevention after age 75. Consider them when cardiovascular risk is high and functional status permits.
+
+**Time to benefit and harms of chronic treatments**
 
 | Condition / Intervention | Time to benefit | Immediate harms & notes |
 | :--- | :--- | :--- |
@@ -190,6 +194,8 @@ With RZV, any injection-site pain occurred in 78% and myalgia or fatigue in 45%,
 
 > Current practice (not the book): Israel advises shared decision-making for one respiratory syncytial virus (RSV) dose from age 60. Prioritize chronic heart or lung disease, and include high-risk adults aged 18–59.
 
+**Adult immunization schedules: Hazzard vs Israeli guidelines**
+
 | Vaccine | Hazzard recommendation | Israeli Ministry of Health |
 | :--- | :--- | :--- |
 | Pneumococcal | PCV13 then PPSV23 after 6–12 months (minimum 8 weeks) | Single PCV20 at >=65 (>=18 with risk) |
@@ -231,6 +237,8 @@ Resolve barriers to social engagement such as hearing or mobility impairment. So
 
 Major depression affects 2% of adults older than 55, and 14% report depressive symptoms. Screen with the **Patient Health Questionnaire-2 (PHQ-2)** or Patient Health Questionnaire-9 (PHQ-9). Only screen when systems guarantee diagnostic confirmation, treatment, and follow-up.
 
+**Nutrition, activity, and social health screening targets**
+
 | Domain | Screening / Tool (<a href="?chapter=11#book-table-11-3">Table 11-3</a>) | Action threshold / Target |
 | :--- | :--- | :--- |
 | Nutrition | Weight, MNA, MST, food-insecurity screen | Weight loss **>=5%** in 6–12 months; Mediterranean diet |
@@ -259,6 +267,8 @@ Prescription-drug misuse exceeds illicit drug use in older adults. Regular use a
 When evaluating an alert older adult on scheduled benzodiazepines, review indication, dose, duration, and daytime function. Taper gradually if no continuing indication exists. Review the rest of the regimen just as carefully. Antipsychotics such as quetiapine require a **documented indication** even when cognition appears normal.
 
 Antidepressants such as venlafaxine and mirtazapine require ongoing review of benefit versus adverse effects. If a scheduled opioid such as tramadol is stopped perioperatively, watch for anxiety, tremor, and agitation. Recognize these as **opioid withdrawal** rather than attributing them solely to alcohol or benzodiazepines.
+
+**Substance use and obesity thresholds and clinical actions**
 
 | Substance / Risk | Threshold / Rule | Clinical action |
 | :--- | :--- | :--- |
@@ -444,18 +454,14 @@ Prevention in this setting shifts toward **immediate comfort** and function, inc
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch16">Ham's chapter 16: Wellness and Prevention</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Substance use</strong></p>
-<ul>
-<li><em>Differs from Hazzard:</em> Ham's sets a general limit of up to <strong>2</strong> drinks daily for men and <strong>1</strong> for women, defining binge drinking as <strong>4</strong> or more (women) or <strong>5</strong> or more (men) within <strong>2 hours</strong>; Hazzard considers over <strong>7</strong> drinks weekly or binge drinking excessive. <span class="hams-cite">(Ham's p. 153)</span></li>
-<li><em>Differs from Hazzard:</em> Ham's requires <strong>2</strong> or more positive answers on the CAGE alcohol questionnaire, whereas Hazzard uses a cutoff of <strong>1</strong> for older adults and women. Fat-soluble cannabis causes dizziness, sleepiness, and falls; use rose to <strong>7%</strong> after age 65, yet only <strong>40%</strong> disclose it. <span class="hams-cite">(Ham's p. 153)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Aspirin, nutrition and activity</strong></p>
-<ul>
-<li>After ASCEND, ARRIVE, and ASPREE, avoid starting aspirin for primary prevention at age <strong>60</strong> or older and consider stopping from <strong>75</strong>; for secondary prevention, add a proton pump inhibitor if another bleeding risk factor (steroids, dyspepsia, reflux) is present. <span class="hams-cite">(Ham's p. 155)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Bone, cognition and cancer screening</strong></p>
-<ul>
-<li>Screen bone density in women from <strong>65</strong> and men from <strong>70</strong> (earlier with risk factors), repeating every <strong>2–3 years</strong> on the same machine; a fragility fracture diagnoses osteoporosis without a scan. <span class="hams-cite">(Ham's p. 157)</span></li>
-<li>Target <strong>1200–1500 mg</strong> daily total calcium (calcium citrate absorbs without food and suits proton pump inhibitor users) and <strong>800–1000 IU</strong> vitamin D. <span class="hams-cite">(Ham's p. 157)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Alcohol consumption limits</td><td>Excessive if over <strong>7</strong> drinks weekly or binge drinking (p. 168)</td><td>General limit up to <strong>2</strong> drinks daily (men) and <strong>1</strong> (women); binge: <strong>4</strong> or more (women) or <strong>5</strong> or more (men) within <strong>2 hours</strong> (Ham's p. 153)</td></tr>
+<tr><td>CAGE cutoff and cannabis</td><td>CAGE cutoff <strong>1</strong> for older adults and women (p. 323); cannabis specifics not stated</td><td>CAGE <strong>2</strong> or more positive answers; fat-soluble cannabis causes dizziness, sleepiness, and falls (use rose to <strong>7%</strong> after age 65; only <strong>40%</strong> disclose) (Ham's p. 153)</td></tr>
+<tr><td>Aspirin primary and secondary prevention</td><td>Not specified</td><td>After ASCEND, ARRIVE, and ASPREE, avoid starting for primary prevention at age <strong>60</strong> or older and consider stopping from <strong>75</strong>; add proton pump inhibitor in secondary prevention if another bleeding risk factor (steroids, dyspepsia, reflux) is present (Ham's p. 155)</td></tr>
+<tr><td>Bone density screening</td><td>Not specified</td><td>Screen women from <strong>65</strong> and men from <strong>70</strong> (earlier with risk factors), repeating every <strong>2–3 years</strong> on same machine; fragility fracture diagnoses osteoporosis without a scan (Ham's p. 157)</td></tr>
+<tr><td>Calcium and vitamin D</td><td>Not specified</td><td>Target <strong>1200–1500 mg</strong> daily total calcium (calcium citrate absorbs without food and suits proton pump inhibitor users) and <strong>800–1000 IU</strong> vitamin D (Ham's p. 157)</td></tr>
+</tbody>
+</table>
 </div>

@@ -27,6 +27,8 @@ Two core features distinguish geriatric depression from transient mood shifts: *
 
 Developmental context also shapes late-life distress without causing clinical depression. Erik Erikson's mid-life stage (ages 40 to 65) centers on generativity versus stagnation, yielding the virtue of care. After age 65, life shifts to ego integrity versus despair, yielding the virtue of wisdom. Clinicians must separate normal upper-tier dissatisfaction from true depression and urgent survival needs.
 
+**Maslow hierarchy tiers and late-life depression guidance**
+
 | Maslow tier | Manifestation when unmet | Clinical guidance |
 | --- | --- | --- |
 | Self-actualization or esteem | Dissatisfaction or inadequacy | Not depression; avoid overdiagnosing |
@@ -83,10 +85,12 @@ Beyond diagnosis, the PHQ-9 serves several clinical roles. Clinicians use it to:
 
 Interpreting the PHQ-9 requires separating its severity total from its provisional diagnostic count. A total of **10 or higher** warrants evaluation for major depression, with 88% sensitivity and specificity. Scores guide evaluation rather than diagnosing alone.
 
+**PHQ-9 total score bands and clinical meaning**
+
 | PHQ-9 total score | Severity level | Clinical meaning |
 | --- | --- | --- |
-| 0 to 4 | Minimal | Insignificant symptoms |
-| 5 to 9 | Mild | Subsyndromal depression |
+| 0 to 4 | No or insignificant | Clinically insignificant depressive symptoms |
+| 5 to 9 | Mild | Generally subsyndromal depression |
 | 10 to 14 | Moderate | Evaluate for major depression |
 | 15 to 19 | Moderately severe | Evaluate for major depression |
 | 20 to 27 | Severe | Evaluate for major depression |
@@ -105,13 +109,15 @@ Sometimes patients report item 10 difficulty despite a 0 to 4 total and zero sha
 
 ![Figure 65-2, part 2: PHQ-9 scoring thresholds and management guide (p. 1011)](hazzard8e_ch65_figure65-2.webp)
 
+**PHQ-9 provisional diagnoses and recommended management**
+
 | Provisional diagnosis | Shaded symptoms (plus impairment) | Recommended management |
 | --- | --- | --- |
 | Other distress | 1 to 4 symptoms | Reassurance, support, return precautions |
-| Minor depression | 2 to 4 symptoms including item 1 or 2 | Watchful waiting and counseling |
+| Minor depression | 2 to 4 symptoms including item 1 or 2 | Watchful waiting and supportive counseling |
 | Probable dysthymia | 3 to 4 symptoms with item 2 for 2 years | Antidepressant, psychotherapy, or both |
-| Major depression (moderate) | 5 or more symptoms including item 1 or 2 | Antidepressant, psychotherapy, or preference |
-| Major depression (severe) | 5 or more symptoms including item 1 or 2 | Antidepressant with or without therapy |
+| Major depression (moderate) | 5 or more symptoms including item 1 or 2 | Antidepressant, psychotherapy, or both per preference |
+| Major depression (severe) | 5 or more symptoms including item 1 or 2 | Antidepressant alone or with psychotherapy |
 
 Some complex presentations exceed primary care management alone. Refer or comanage with specialty mental health for any of these indications:
 
@@ -123,7 +129,7 @@ Some complex presentations exceed primary care management alone. Refer or comana
 
 ### Differentials and exam traps
 
-Three distinctions prevent common diagnostic and prescribing traps in older adults. First, **subsyndromal or minor depression** impairs quality of life nearly as much as major depression. Antidepressants provide no proven benefit, yet you should never dismiss minor symptoms. Validate distress, such as after losing a social role, and offer supportive counseling and watchful waiting.
+Four distinctions prevent common diagnostic and prescribing traps in older adults. First, **subsyndromal or minor depression** impairs quality of life nearly as much as major depression. Antidepressants provide no proven benefit, yet you should never dismiss minor symptoms. Validate distress, such as after losing a social role, and offer supportive counseling and watchful waiting.
 
 Second, acute cognitive complaints after a major loss may reflect reversible **depressive pseudodementia**. This syndrome responds well to antidepressant therapy, unlike primary dementia. Still, arrange longitudinal cognitive follow-up because late-life depression associates with future cognitive decline and Alzheimer disease. Typical clues include:
 
@@ -132,9 +138,22 @@ Second, acute cognitive complaints after a major loss may reflect reversible **d
 - Insomnia and low energy
 - Appetite loss
 
+Third, **delirium** must be ruled out first when cognitive or mood changes appear acutely over hours to days. Its course fluctuates, and hypoactive delirium causes apathy and lethargy that mimic depression. Inattention and altered consciousness separate delirium, so treat medical or drug triggers and reassess cognition weeks later.
+
+**Late-life depression versus dementia, grief, and delirium**
+
+| Condition | Onset and attention | Key mood or cognitive clues | Management priority |
+| --- | --- | --- | --- |
+| Major depression | Acute after loss or gradual; normal consciousness, poor concentration | Pervasive anhedonia, hopelessness, worthlessness; pseudodementia may impair cognition | Psychotherapy, antidepressant, or electroconvulsive therapy; cognitive follow-up |
+| Dementia | Progressive, insidious over weeks to months; normal consciousness until end-stage | Primary memory and cognitive loss; limited insight; use Cornell Scale | Antidepressants have questionable efficacy; prioritize behavioral and caregiver support |
+| Bereavement or grief | Follows loss; acute grief normal at 2 weeks; prolonged grief at least 12 months | Self-worth preserved; moments of positive connection; longing to reunite | Validate acute grief; psychotherapy for prolonged grief or major depression if met |
+| Delirium | Acute over hours to days; fluctuating course; impaired attention, altered consciousness | Hypoactive apathy and lethargy mimic depression; screen with Confusion Assessment Method | Rule out delirium first; treat medical or drug triggers; avoid anticholinergics |
+
 ### Acute versus prolonged grief
 
-Third, **acute grief** at 2 weeks after bereavement is neither major depression nor prolonged grief disorder. Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR) defines prolonged grief disorder. In adults, DSM-5-TR criteria require at least 12 months after death.
+Fourth, **acute grief** at 2 weeks after bereavement is neither major depression nor prolonged grief disorder. Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR) defines prolonged grief disorder. In adults, DSM-5-TR criteria require at least 12 months after death.
+
+**Normal acute grief versus major depression features**
 
 | Clinical feature | Normal acute grief | Major depression |
 | --- | --- | --- |
@@ -149,6 +168,17 @@ Several clinical and social factors increase the risk of prolonged grief disorde
 - Sudden loss
 - Prior depression
 - Lower socioeconomic status
+
+**PHQ-9 screening and severity triage**
+
+```flow
+Score 2-week PHQ-9 items 1-9 and item 10 functional difficulty (p. 1010)
+PHQ-9 item 9 >= 1 -> trigger formal suicide/safety checklist (p. 1013)
+Complex risk (suicide, bipolar, poor response) -> refer or comanage (p. 1011)
+PHQ-9 total score >= 10 (p. 1012)?
+yes: Evaluate for major depression -> offer patient-preferred clinical intervention (p. 1012)
+no: Subsyndromal scores (5-9) merit watch-and-wait or counseling, not antidepressants (p. 1012)
+```
 
 <p class="section-sources">Sources: <a href="?chapter=65#p1008">Hazzard p. 1008</a>, <a href="?chapter=65#p1009">pp. 1009–1012</a>, <a href="?chapter=65#p1014">pp. 1014–1015</a>; <a href="?chapter=8#p123">Hazzard Ch 8 p. 123</a>; <a href="?chapter=60#p923">Ch 60 p. 923</a>; <a href="?chapter=66#p1024">Ch 66 p. 1024</a>; Harrison 22e pp. 3664–3665; American Psychiatric Association (APA) DSM-5-TR, 2022/2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2375b0f8bb50a6874cdcb40d,mcq-8d11851067332e73d676c0a9,mcq-92a6c079601ca0714a4342c5,mcq-5b7cd8474f47b3387f03b012,mcq-4b2eecbd346cf984c3b9e3ed,mcq-d999fc66e84432d68688a775">Asked 6x · 2026, 2025, 2024, 2022, 2020</a></p>
@@ -177,13 +207,15 @@ Because no modality is clearly superior for everyone, availability and patient p
 - Syndrome of inappropriate antidiuretic hormone secretion (SIADH)
 - Mortality
 
+**Depression treatment modalities, geriatric roles, and caveats**
+
 | Modality | Key geriatric role | Practical timeline or caveat |
 | --- | --- | --- |
 | Watch and wait | Mild symptoms if patient declines action | Never first choice if safety risk exists |
-| Psychotherapy | Preferred by 51% vs 38% for drugs | Up to 3 months, reassess at 1–2 months |
+| Psychotherapy | Preferred by 51% vs 38% for drugs in trial | Up to roughly 3 months; reassess at 1 to 2 months |
 | Caregiver support | Relieves stress in dementia caregiving | Refer for respite and permit self-care |
-| Physical activity | Lowers depression onset and recurrence | Not proven as standalone therapy in book |
-| Electroconvulsive therapy (ECT) | Early choice for severe or psychotic cases | Maintenance drugs or therapy often needed |
+| Physical activity | Lowers depression onset and recurrence | Not shown to treat active depression alone |
+| Electroconvulsive therapy (ECT) | Early choice for severe or psychotic cases | Benefits may decay; maintenance ECT sometimes needed |
 
 **Electroconvulsive therapy (ECT)** achieves response rates over 80% and remission rates over 60% in most studies. No trial shows medications to be more effective, and older adults appear even more responsive than younger patients. Modern ECT is safe and causes few adverse effects. Its main effect is transient short-term memory loss that almost always resolves within weeks.
 
@@ -201,14 +233,16 @@ Structured psychotherapies offer durable gains in mood and coping. Therapist sho
 
 No single antidepressant is superior across classes. Confirm major depression and patient willingness first, then **start low and titrate up**. The table below summarizes six core prescribing principles.
 
+**Six antidepressant prescribing principles in older adults**
+
 | Principle | Clinical rationale | Practical action |
 | --- | --- | --- |
-| 1. Expect a 6-to-8-week lag | Large placebo effects; little edge in mild cases | Reassure patients to prevent dropout before 6–8 weeks |
+| 1. Expect a 6-to-8-week lag | Large placebo effect; edge mainly in severe cases | Reassure patients to prevent dropout before 6 to 8 weeks |
 | 2. Treat major, not minor | No proven benefit in minor or subsyndromal depression | Avoid unnecessary chronic drug exposure |
-| 3. Avoid routine drugs in dementia | Trials show drugs fail in dementia depression | Use behavioral and caregiver care; stop futile drugs |
+| 3. Avoid routine drugs in dementia | Usefulness questionable across negative trials | Prioritize behavioral and caregiver care; stop unless beneficial |
 | 4. Titrate slowly over visits | Slow titration improves adherence over higher starts | Start low and increase gradually across visits |
 | 5. Individualize dose | No fixed minimum dose; tolerability sets ceiling | Verify adherence, interactions, and duration before raising |
-| 6. Ask about side effects | Patients rarely report sexual dysfunction and quit | Ask proactively to switch classes safely |
+| 6. Ask about side effects | Patients may withhold sexual dysfunction and quit | Ask proactively to switch classes safely |
 
 Do not abandon a tolerated low starting dose too early. Before switching from sertraline 50 mg or escitalopram 5 mg, verify adherence, drug interactions, and trial duration. Then titrate the dose upward safely.
 
@@ -216,21 +250,50 @@ Do not abandon a tolerated low starting dose too early. Before switching from se
 
 > Current practice (not the book): In adults 60 or older with treatment-resistant depression, adding aripiprazole beat switching to bupropion. Remission was 28.9% versus 19.3%, with highest falls on added bupropion. Adding lithium matched switching to nortriptyline.
 
-<p class="section-sources">Sources: <a href="?chapter=65#p1007">Hazzard pp. 1007–1008</a>, <a href="?chapter=65#p1012">p. 1012</a>, <a href="?chapter=65#p1014">pp. 1014–1015</a>; <a href="?chapter=60#p929">Hazzard Ch 60 p. 929</a>; American Psychiatric Association (APA), 2026; Royal College of Psychiatrists (RCPsych), 2026; <a href="https://www.nice.org.uk/guidance/ng222/chapter/Recommendations">NICE NG222, Tables 1 and 2, 2022</a>; Lenze et al., N Engl J Med 2023 (OPTIMUM trial)</p>
+```chart
+type: bar
+title: Care gap, patient preference, and ECT outcomes (%)
+Primary care adequate care (approx.) | 10% | p. 1012
+Trial preference: antidepressants | 38% | p. 1014
+Trial preference: psychotherapy | 51% | p. 1014
+ECT remission, most studies (>60%) | 60% | p. 1014
+ECT response, most studies (>80%) | 80% | p. 1014
+```
+
+**Depression treatment and reassessment timeline**
+
+```flow
+Elicit preferences -> weigh falls, SIADH, and mortality risks (p. 1012)
+Choose therapy, collaborative care, drug, or early ECT if severe or psychotic (p. 1014)
+If starting medication -> titrate slowly across visits; ask about sexual side effects (p. 1015)
+Psychotherapy check at 1-2 months -> structured courses last ~3 months max (p. 1014)
+Antidepressant trial -> allow 6-8 weeks for measurable drug effect (p. 1014)
+Collaborative care at 6 months -> monitor response and switch if full trial fails (p. 1012)
+```
+
+<p class="section-sources">Sources: <a href="?chapter=65#p1007">Hazzard pp. 1007–1008</a>, <a href="?chapter=65#p1012">p. 1012</a>, <a href="?chapter=65#p1014">pp. 1014–1015</a>; <a href="?chapter=60#p929">Hazzard Ch 60 p. 929</a>; American Psychiatric Association (APA), 2026; Royal College of Psychiatrists (RCPsych), 2026; <a href="https://www.nice.org.uk/guidance/ng222/chapter/Recommendations">NICE NG222, Tables 1 and 2, 2022</a>; Lenze et al. N Engl J Med 2023 (OPTIMUM trial)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d06be14df3b5c357b755243d,mcq-80f153dd89506d38a83cdd6b,mcq-e7a9b86ecadd6d67e6f524b1,mcq-853f055b351088b453cad3a1,mcq-c58814aafe2a948f65c12bd7,mcq-efa1a6064be7ba2a539f8ad4,mcq-a699e7fd3c5f532783da5870">Asked 7x · 2026, 2025, 2024, 2022, 2020</a></p>
 
 ## Adverse effects, treatment duration, overuse, and discontinuation
 
 ### Geriatric drug cautions
 
-Matching each antidepressant to comorbidities and concurrent drugs prevents major geriatric harm. Selective serotonin reuptake inhibitors (SSRIs), serotonin-norepinephrine reuptake inhibitors (SNRIs), and tricyclic antidepressants (TCAs) carry distinct adverse risks. Beyond class-wide risks of falls, SIADH, and mortality, four specific cautions stand out.
+Matching each antidepressant to comorbidities and concurrent drugs prevents major geriatric harm. Selective serotonin reuptake inhibitors (SSRIs), serotonin-norepinephrine reuptake inhibitors (SNRIs), and tricyclic antidepressants (TCAs) carry distinct adverse risks. Beyond falls and mortality, monitor serum sodium at start and titration for syndrome of inappropriate antidiuretic hormone secretion (SIADH).
 
-| Drug or class | Key adverse risk | Clinical action |
+**Antidepressant selection, dosing ceilings, and geriatric cautions**
+
+| Drug or class | Geriatric role and dose (>60 years) | Key adverse risks and clinical action |
 | --- | --- | --- |
-| Paroxetine | Strong anticholinergic delirium and retention | Avoid and prefer citalopram |
-| Citalopram | Dose-dependent QT prolongation and torsades | Cap at 20 mg daily over age 65 |
-| SSRIs, SNRIs, mirtazapine, TCAs | SIADH and hyponatremia | Monitor serum sodium at start and titration |
-| Tramadol plus venlafaxine or SSRI | Life-threatening serotonin syndrome | Avoid combining serotonergic analgesics and antidepressants |
+| Sertraline (SSRI) | First-line option; 25 to 200 mg daily | Reasonable with ischemic heart disease; gastrointestinal distress, sexual dysfunction, SIADH |
+| Escitalopram (SSRI) | First-line option; 5 to 10 mg daily | Low anticholinergic burden; gastrointestinal distress, insomnia, fatigue, sexual dysfunction, SIADH |
+| Citalopram (SSRI) | Preferred over paroxetine; 5–10 to 20 mg daily | Dose-dependent corrected QT (QTc) prolongation and torsades above 20 mg (cap 20 mg over age 65); SIADH |
+| Fluoxetine (SSRI) | Long half-life option; 10 to 80 mg daily | Self-tapering; 20 mg rescue eases withdrawal; abnormal dreams, insomnia, SIADH |
+| Paroxetine (SSRI) | Avoid in older adults (10 to 40 mg listed) | Strong anticholinergic delirium and urinary retention; short half-life withdrawal; SIADH |
+| Venlafaxine extended-release (XR) or duloxetine (SNRIs) | SNRI class; venlafaxine XR 37.5–225 mg, duloxetine 30–120 mg | SIADH; venlafaxine adds hypertension and withdrawal; duloxetine adds urinary hesitancy and hepatitis |
+| Mirtazapine | Atypical option; 7.5 to 30–45 mg daily | Sedation, weight gain, increased appetite, elevated lipids, QTc prolongation, SIADH |
+| Bupropion extended-release (XL) | Non-serotonergic option; 150 to 450 mg daily | Lacks anticholinergic or orthostatic effects (Harrison 22e); avoid in seizure or psychosis history |
+| Nortriptyline or desipramine (TCAs) | Avoid in older adults; nortriptyline 10–25 to 75–150 mg, desipramine 10–25 to 50–150 mg | Anticholinergic delirium, orthostatic hypotension, sedation; taper over months; monitor levels if used |
+| Tramadol plus SSRI or SNRI | Avoid combining serotonergic analgesics and antidepressants | Life-threatening serotonin syndrome (myoclonus, agitation, hyperpyrexia, hypertension) |
 
 **Serotonin syndrome** can be fatal, so check concurrent analgesics and other serotonergic drugs before adding an antidepressant. Classic presenting features include:
 
@@ -260,15 +323,29 @@ Abruptly stopping SSRIs or SNRIs frequently triggers withdrawal symptoms, especi
 
 Plan the stopping strategy at initiation and reassess benefit at every visit. This prevents misdiagnosis and unnecessary workups. Hazzard advises tapering most SSRIs, SNRIs, and mirtazapine over **2 to 4 weeks**, and tricyclics over several months. Slow tapering reduces distress and preserves willingness to use medications later.
 
+**Book antidepressant tapering schedules and withdrawal rules**
+
 | Medication class or drug | Book tapering schedule | Special clinical rule |
 | --- | --- | --- |
-| Most SSRIs, SNRIs, mirtazapine | 2 to 4 weeks | Highest risk with paroxetine and venlafaxine |
-| Tricyclic antidepressants (TCAs) | Several months | Slow taper preserves future drug acceptance |
+| Most SSRIs, SNRIs, mirtazapine | 2 to 4 weeks | Highest withdrawal risk with paroxetine and venlafaxine |
+| Tricyclic antidepressants (TCAs) | Several months | Slow taper reduces distress and preserves future drug acceptance |
 | Fluoxetine | No taper needed | Single 20 mg rescue dose eases stubborn withdrawal |
 
 > Current practice (not the book): NICE advises proportional tapering, such as 50% steps, over weeks or months. Pace steps by half-life, duration, and symptoms. Step fluoxetine 20 mg/day to alternate days, and taper 40–60 mg/day gradually.
 
 <div hidden data-study-aid="Antidepressant discontinuation symptoms" data-reader-metadata="study-aid"></div>
+
+**Antidepressant tapering and withdrawal flow**
+
+```flow
+Plan stopping at initiation -> reassess antidepressant benefit at every visit (p. 1016)
+Continue indefinitely only for multiple prior episodes or post-stop relapse (p. 1016)
+Otherwise taper SSRI, SNRI, mirtazapine 2-4 weeks; TCAs months; fluoxetine none (p. 1016)
+Monitor sweating, dizziness, flu-like symptoms, GI upset, insomnia, and vivid dreams (p. 1015)
+Are new symptoms (including shock-like sensations) withdrawal rather than relapse (p. 1016)?
+yes: Avoid unnecessary workups; consider single fluoxetine 20 mg if withdrawal persists (p. 1016)
+no: Reassess true depressive relapse, lack of efficacy, or natural fluctuation (p. 1016)
+```
 
 <p class="section-sources">Sources: <a href="?chapter=65#p1008">Hazzard p. 1008</a>, <a href="?chapter=65#p1012">p. 1012</a>, <a href="?chapter=65#p1015">pp. 1015–1016</a>; <a href="?chapter=60#p929">Hazzard Ch 60 p. 929</a>; <a href="?chapter=68#p1061">Ch 68 p. 1061</a>; American Geriatrics Society (AGS) Beers Criteria, 2023; <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum_19_392764221.pdf#page=4">Israeli Cipramil label</a>; Medicines and Healthcare products Regulatory Agency (MHRA), 2011; Harrison 22e pp. 3666–3667; <a href="https://www.nice.org.uk/guidance/ng222/chapter/Recommendations#stopping-antidepressant-medication">NICE NG222, 2022</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4641bad3c4f4169ea022ed51,mcq-50ec9e1a09b76ec99af22266,mcq-241d17b10ca8797e300714dc,mcq-77b00818873a0ab6f67a6a08,mcq-05456f388b60d0b72b35923e">Asked 5x · 2024, 2022, 2020</a></p>
@@ -313,6 +390,8 @@ Document suicide risk completely at every positive assessment. Alongside risk, r
 - Alcohol Use Disorders Identification Test-Consumption (AUDIT-C) screening
 - Driving-safety counseling when starting sedating drugs
 
+**Geriatric suicide risk screening and immediate actions**
+
 | Assessment domain | Key clinical items | Immediate action |
 | --- | --- | --- |
 | Screening triggers | PHQ-9 item 9 >= 1, MADRS item 10 >= 3, QIDS-SR item 12 >= 1 | Complete formal suicide safety checklist |
@@ -348,6 +427,8 @@ Antidepressants are frequently overprescribed in **long-term care (LTC)**. Prior
 
 Promptly refer refractory or high-risk patients to specialty psychiatric care. Reserve scarce **geriatric psychiatry subspecialty** care for the highest-complexity presentations.
 
+**Psychiatry referral indications for late-life depression**
+
 | Referral level | Clinical indications |
 | --- | --- |
 | General psychiatry | Worsening or non-improving major depression, ECT, or complex augmentation |
@@ -361,48 +442,42 @@ Promptly refer refractory or high-risk patients to specialty psychiatric care. R
 - Hazzard's printed PHQ-9 table mislabels scores 15–19 as Moderate instead of moderately severe, prints 20 instead of 20–27 for Severe, and writes 5 symptoms instead of five or more for major depression (p. 1011).
 - The printed PHQ-9 table adds an antidepressant or brief therapy after 1 or more months for minor depression, whereas chapter prose states antidepressants show no benefit in minor or subsyndromal depression (pp. 1011–1012, 1015).
 - Hazzard prints an average initial electroconvulsive therapy course of 3 to 6 treatments per week for 2 to 4 weeks, whereas standard practice gives 2 to 3 treatments weekly for 6 to 12 total sessions (p. 1014).
+- The PHQ-9 screening form shades the column for >half the days alongside nearly every day for core items.
 
 ## Key numbers
 
 ### What the exam asked
 
-- **2026, 2025:** Antidepressants show a large placebo effect and take 6–8 weeks to work. Benefit beyond placebo rises with severity and may disappear in mild cases.
-- **2026, 2025, 2024:** Patient Health Questionnaire-9 (PHQ-9) scores of 5–9 represent minor or subsyndromal depression. So do 2–4 shaded symptoms with mood or anhedonia plus impairment. Avoid antidepressants and use watchful waiting.
-- **2026, 2024:** Antidepressants lack proven efficacy in dementia-associated depression. Prioritize caregiver support and behavioral interventions.
-- **2025, 2024:** Electroconvulsive therapy (ECT) is safe with few side effects, mainly transient short-term memory loss. It yields over 80% response and over 60% remission.
-- **2024, 2022:** Avoid paroxetine in older adults because strong anticholinergic toxicity causes delirium and urinary retention. Prefer citalopram or less anticholinergic selective serotonin reuptake inhibitors (SSRIs).
-- **2024:** Abruptly stopping SSRIs or serotonin-norepinephrine reuptake inhibitors (SNRIs) causes vivid dreams, insomnia, flu-like symptoms, and dizziness. Taper these drugs gradually.
-- **2023:** Insomnia, uncontrolled pain, male sex, caregiving strain, and isolation raise suicide risk in depressed older adults.
-- **2022, 2020:** Before switching a tolerated low starting dose (escitalopram 5 mg or sertraline 50 mg), verify adherence. Then titrate upward (to 10 mg or 100 mg) for 6–8 weeks.
-- **2022:** Female sex raises prolonged grief vulnerability. Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR) defines strict timing. In adults, those criteria require at least 12 months after death.
-- **2022:** Citalopram causes dose-dependent QT prolongation and torsades de pointes. Cap the dose at 20 mg/day over age 65.
-- **2022:** Acute cognitive decline after loss with vegetative symptoms (pseudodementia) responds to antidepressants.
-- **2021:** Depression affects 17%–25% of older patients with cancer and correlates strongly with pain severity.
-- **2020:** Combining tramadol with venlafaxine (or an SSRI) precipitates serotonin syndrome.
-- **2020:** A PHQ-9 total of 10 or higher warrants evaluation for major depression. This cutoff gives 88% sensitivity and 88% specificity.
+- **2026, 2025, 2024:** Antidepressants show large placebo effects (drug edge rises with severity and may vanish in mild cases) and lack proven efficacy in minor depression or dementia; use watchful waiting, caregiver support, and behavioral care.
+- **2025:** Modern electroconvulsive therapy (ECT) is safe; short-term memory loss almost always resolves within weeks.
+- **2024, 2022:** Avoid paroxetine (anticholinergic delirium and urinary retention); prefer citalopram or less anticholinergic selective serotonin reuptake inhibitors (SSRIs).
+- **2024:** Abruptly stopping SSRIs or serotonin-norepinephrine reuptake inhibitors (SNRIs) causes vivid dreams, insomnia, flu-like symptoms, and dizziness; taper gradually.
+- **2023:** Insomnia, uncontrolled pain (especially older men), male sex, caregiving strain, and isolation raise suicide risk.
+- **2022, 2020:** Acute post-loss pseudodementia responds to antidepressants; female sex raises prolonged grief risk; tramadol with venlafaxine or an SSRI risks serotonin syndrome.
 
-### Must-know thresholds and rules
-
-Major depression affects about 5% of older adults. Only **10% in primary care** receive adequate treatment, and almost half of nursing home residents take antidepressants. In collaborative care, clinic response ranges from under 10% to over 80%. At 6 months, under 50% respond and under one-third remit.
-
-Structured psychotherapy is preferred by 51% versus 38% for drugs. It runs up to 3 months, with reassessment at 1–2 months. Screen **all depressed older adults** directly for suicide risk.
-
-Formal suicide checklists trigger at PHQ-9 item 9 >= 1. They also trigger at Montgomery-Asberg Depression Rating Scale (MADRS) item 10 >= 3. Another trigger is Quick Inventory of Depressive Symptomatology-Self Scale (QIDS-SR) item 12 >= 1.
-
-### Maintenance and resistant depression
-
-Hazzard limits **indefinite continuation** to relapse after stopping or multiple episodes. Current practice continues 6–9 months after remission, or indefinitely after two or more episodes. In adults 60 or older with treatment-resistant depression, adding aripiprazole beat switching to bupropion. Remission was 28.9% versus 19.3%, with highest falls on added bupropion.
-
-| Diagnostic or safety metric | Cutoff or rule | Management rule |
+| Measure | Value | Page / Asked |
 | --- | --- | --- |
-| PHQ-9 severity totals | 0–4 none, 5–9 mild, >=10 major | Bands: 10–14 moderate, 15–19 moderately severe, 20–27 severe |
-| PHQ-9 symptom counting | Items 1–8 shaded (>=2), item 9 >=1 | Always assess item 10 functional impairment |
-| Minor vs dysthymia vs major | 2–4 vs 3–4 (2 years mood) vs >=5 | Avoid antidepressants in minor depression |
-| ECT response and schedule | >80% response, >60% remission | 2–3 times weekly for 6–12 sessions (or twice for 3–7 weeks) |
-| Drug cautions | Paroxetine, citalopram >20 mg, tramadol | Beers avoid paroxetine; monitor sodium on SSRIs and SNRIs |
-| Tapering intervals | 2–4 weeks (SSRI, SNRI, mirtazapine), months (tricyclics) | Fluoxetine 20 mg rescue; proportional 50% steps; 40–60 mg gradual |
+| Patient Health Questionnaire-9 (PHQ-9) total score | 0–4 minimal; 5–9 mild (subsyndromal); 10–14 moderate; 15–19 moderately severe; 20–27 severe; ≥10 major (88% sensitivity, 88% specificity) | [p. 1011](?chapter=65#p1011), [p. 1012](?chapter=65#p1012), [Ch. 8 p. 123](?chapter=8#p123) · 2026, 2020 |
+| PHQ-9 diagnostic count | Items 1–8 ≥2, item 9 ≥1, item 10 impaired: 2–4 (+ item 1 or 2) minor; 3–4 (+ mood ≥2 years) dysthymia; ≥5 (+ item 1 or 2) major | [p. 1010](?chapter=65#p1010), [p. 1011](?chapter=65#p1011) · 2025, 2024 |
+| Antidepressant onset lag | Most take 6–8 weeks for measurable effect | [p. 1014](?chapter=65#p1014) · 2026, 2025, 2022, 2020 |
+| ECT response and remission | >80% response, >60% remission in most studies | [p. 1014](?chapter=65#p1014) · 2025, 2024 |
+| Escitalopram / sertraline titration | Verify adherence before switching: escitalopram 5 to 10 mg/day max (>60 years); sertraline 25–50 to 100 mg/day (max 200 mg/day) | [Ch. 60 p. 929](?chapter=60#p929), [p. 1015](?chapter=65#p1015) · 2022, 2020 |
+| Citalopram daily ceiling | ≤20 mg/day (>60 years Hazzard; >65 years Israeli label); corrected QT (QTc) prolongation >20 mg/day | [Ch. 60 p. 929](?chapter=60#p929) · 2022 |
+| Prolonged grief duration | ≥12 months after death in adults (complex grief up to 7% overall, 9%–25% bereaved) | [Ch. 4 p. 80](?chapter=4#p80), [Ch. 66 p. 1024](?chapter=66#p1024) · 2022 |
+| Cancer depression | 17%–25% prevalence; correlates strongly with pain severity | [Ch. 88 p. 1392](?chapter=88#p1392) · 2021 |
+| Major depression prevalence | Around 5% of older adults (lower than younger; ~5% primary care) | [p. 1007](?chapter=65#p1007), [p. 1012](?chapter=65#p1012) |
+| Primary care gap | ~50% diagnosed; ~1 in 5 guideline-concordant (~10% adequate) | [p. 1012](?chapter=65#p1012) |
+| Nursing-home antidepressants | Almost half of residents in some nursing homes | [p. 1015](?chapter=65#p1015) |
+| Collaborative care (6 months) | <50% respond (≥50% drop), <1/3 remit; clinics <10% to >80%; trials 5–10 percentage points vs placebo | [p. 1012](?chapter=65#p1012) |
+| Psychotherapy trial | 51% preferred vs 38% drugs; roughly ≤3 months, reassess ~1–2 months | [p. 1014](?chapter=65#p1014) |
+| Suicide risk screening | Assess all depressed older adults directly (thoughts, intent, plans, lethal means/firearms) | [p. 1007](?chapter=65#p1007), [p. 1018](?chapter=65#p1018) |
+| Suicide checklist triggers | PHQ-9 item 9 ≥1; Montgomery-Asberg Depression Rating Scale (MADRS) item 10 ≥3; Quick Inventory of Depressive Symptomatology-Self Scale (QIDS-SR) item 12 ≥1 | [p. 1013](?chapter=65#p1013) |
+| Cornell Scale (dementia) | ≥6 when insight impaired (93% sensitivity, 97% specificity) | [Ch. 8 p. 123](?chapter=8#p123) |
+| Indefinite continuation | Limit to relapse after stopping (not withdrawal) or multiple prior episodes | [p. 1016](?chapter=65#p1016) |
+| Antidepressant tapering | Most SSRIs, SNRIs, mirtazapine: 2–4 weeks; tricyclic antidepressants (TCAs): several months; fluoxetine: no taper (20 mg rescue) | [p. 1016](?chapter=65#p1016) |
+| Geriatric drug risks | Falls, syndrome of inappropriate antidiuretic hormone secretion (SIADH; hyponatremia), mortality; monitor sodium | [p. 1012](?chapter=65#p1012), [Ch. 60 p. 930](?chapter=60#p930) |
 
-<p class="section-sources">Sources: <a href="?chapter=65#p1007">Hazzard pp. 1007–1019</a>; <a href="?chapter=60#p929">Ch 60 p. 929</a>; <a href="?chapter=66#p1024">Ch 66 p. 1024</a>; <a href="?chapter=68#p1061">Ch 68 p. 1061</a>; <a href="?chapter=88#p1392">Ch 88 p. 1392</a>; American Geriatrics Society (AGS) Beers Criteria, 2023; <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum_19_392764221.pdf#page=4">Israeli Cipramil label</a>; <a href="https://www.nice.org.uk/guidance/ng222/chapter/Recommendations">National Institute for Health and Care Excellence (NICE) NG222, 2022</a>; Harrison 22e pp. 3665–3667; American Psychiatric Association (APA) DSM-5-TR, 2022/2026</p>
+<p class="section-sources">Sources: <a href="?chapter=65#p1007">Hazzard pp. 1007–1019</a>; <a href="?chapter=4#p80">Ch. 4 p. 80</a>; <a href="?chapter=8#p123">Ch. 8 p. 123</a>; <a href="?chapter=60#p929">Ch. 60 pp. 929–930</a>; <a href="?chapter=66#p1024">Ch. 66 p. 1024</a>; <a href="?chapter=68#p1061">Ch. 68 p. 1061</a>; <a href="?chapter=88#p1392">Ch. 88 p. 1392</a>; <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum_19_392764221.pdf#page=4">Israeli Cipramil label</a>; Harrison 22e pp. 3665–3667; American Psychiatric Association (APA) Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR), 2022/2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d06be14df3b5c357b755243d,mcq-2375b0f8bb50a6874cdcb40d,mcq-80f153dd89506d38a83cdd6b,mcq-8d11851067332e73d676c0a9,mcq-e7a9b86ecadd6d67e6f524b1,mcq-4641bad3c4f4169ea022ed51,mcq-50ec9e1a09b76ec99af22266,mcq-853f055b351088b453cad3a1,mcq-c58814aafe2a948f65c12bd7,mcq-92a6c079601ca0714a4342c5,mcq-8ba7d7954ed6189c4c1f69cc,mcq-241d17b10ca8797e300714dc,mcq-efa1a6064be7ba2a539f8ad4,mcq-5b7cd8474f47b3387f03b012,mcq-77b00818873a0ab6f67a6a08,mcq-4b2eecbd346cf984c3b9e3ed,mcq-6592a4a2447a4a4222a125e5,mcq-a699e7fd3c5f532783da5870,mcq-05456f388b60d0b72b35923e,mcq-d999fc66e84432d68688a775">Asked 20x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
@@ -555,26 +630,19 @@ Hazzard limits **indefinite continuation** to relapse after stopping or multiple
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch22">Ham's chapter 22: Late-Life Depression: Clinical Presentation, Diagnosis, and Treatment</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>How late-life depression presents</strong></p>
-<ul>
-<li>Before antidepressants, screen for past <strong>mania</strong> (at least <strong>7 days</strong> plus three criteria); bipolar depression needs <strong>lithium or lamotrigine</strong>, avoiding antidepressants. <span class="hams-cite">(Ham's p. 224)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Depression, cognition and medical illness</strong></p>
-<ul>
-<li><strong>Hypoactive delirium</strong> mimics depression up to <strong>40%</strong> of the time; acute, fluctuating onset over hours to days excludes antidepressant therapy. <span class="hams-cite">(Ham's p. 223)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Screening and work-up</strong></p>
-<ul>
-<li>A <strong>15-item Geriatric Depression Scale</strong> score of <strong>5 or more</strong> warrants evaluation; PHQ-2 gives <strong>83%</strong> sensitivity and <strong>92%</strong> specificity. <span class="hams-cite">(Ham's p. 224)</span></li>
-<li>Rule out mimics first: check thyroid function, vitamin B12 with methylmalonic acid, <strong>25-OH vitamin D</strong>, folate, blood count, and urinalysis. <span class="hams-cite">(Ham's p. 226)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Choosing, dosing and continuing an antidepressant</strong></p>
-<ul>
-<li>With polypharmacy, prefer <strong>sertraline, citalopram, or escitalopram</strong> (minimal cytochrome P450 effect); <strong>paroxetine and fluoxetine</strong> strongly inhibit cytochrome P450 2D6. <span class="hams-cite">(Ham's p. 228)</span></li>
-<li>Differs from Hazzard p. 1016: advises continuing antidepressants <strong>1 year</strong> after a first episode and longer after recurrences (placebo recurrence <strong>2.4 times</strong> higher than maintenance paroxetine), whereas Hazzard views stopping as low risk. <span class="hams-cite">(Ham's p. 230)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Drug-specific cautions</strong></p>
-<ul>
-<li>SSRI or SNRI hyponatremia from SIADH occurs in <strong>10% to 40%</strong>, usually within <strong>2 weeks</strong>; recheck sodium with thiazides or nonsteroidal anti-inflammatory drugs. <span class="hams-cite">(Ham's p. 228)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Mania screen in depression</td><td>Not specified</td><td>Screen for past <strong>mania</strong> (at least <strong>7 days</strong> plus three criteria) before antidepressants; bipolar depression needs <strong>lithium or lamotrigine</strong>, avoiding antidepressants (Ham's p. 224).</td></tr>
+<tr><td>Hypoactive delirium mimic</td><td>Not specified</td><td><strong>Hypoactive delirium</strong> mimics depression up to <strong>40%</strong> of the time; acute, fluctuating onset (hours to days) excludes antidepressant therapy (Ham's p. 223).</td></tr>
+<tr><td>Depression screening cutoffs</td><td>Not specified</td><td><strong>15-item Geriatric Depression Scale</strong> score of <strong>5 or more</strong> warrants evaluation; PHQ-2 gives <strong>83%</strong> sensitivity and <strong>92%</strong> specificity (Ham's p. 224).</td></tr>
+<tr><td>Baseline mimic workup</td><td>Not specified</td><td>Rule out mimics first: check thyroid function, vitamin B12 with methylmalonic acid, <strong>25-OH vitamin D</strong>, folate, blood count, and urinalysis (Ham's p. 226).</td></tr>
+<tr><td>Polypharmacy & CYP2D6 choice</td><td>Not specified</td><td>With polypharmacy, prefer <strong>sertraline, citalopram, or escitalopram</strong> (minimal cytochrome P450 effect); <strong>paroxetine and fluoxetine</strong> strongly inhibit cytochrome P450 2D6 (Ham's p. 228).</td></tr>
+</tbody>
+</table>
+<p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Pre-drug mania check (From Ham's 8e, p. 224)</strong></p>
+<pre data-reader-metadata="hams-visual"><code class="language-flow">GDS-15 &gt;= 5 -&gt; check mood history (Ham's 8e, p. 224)
+Past mania &gt;= 7 days, 3+ features (Ham's 8e, p. 224)?
+yes: Lithium or lamotrigine; omit antidepressants (Ham's 8e, p. 224)
+no: Unipolar therapy allowed (Ham's 8e, p. 224)</code></pre>
 </div>

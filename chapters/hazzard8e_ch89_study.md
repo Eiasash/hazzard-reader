@@ -78,7 +78,7 @@ Detecting a cancer is immediate, yet preventing one breast cancer death per 1,00
 
 In women over 70, a yearly clinical breast exam finds about 15% of cancers missed by mammography. It helps most when mammography is declined or unlikely to benefit. Monthly breast self-examination has uncertain value and no proven survival benefit. Still, many breast cancers are first noticed by patients themselves.
 
-<p class="section-sources">Sources: <a href="?chapter=89#p1396">Hazzard p. 1396–1398</a> (Table 89-1); <a href="?chapter=11#p161">Hazzard ch. 11, p. 161</a>; Harrison's Principles of Internal Medicine (22e), p. 634; Lee et al., BMJ 2013; Walter and Schonberg, JAMA 2014; <a href="https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/">Israel Ministry of Health</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=89#p1396">Hazzard p. 1396–1398</a> (Table 89-1); <a href="?chapter=11#p161">Hazzard ch. 11, p. 161</a>; Harrison's Principles of Internal Medicine (22e), p. 634; Lee et al. BMJ 2013; Walter and Schonberg, JAMA 2014; <a href="https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/">Israel Ministry of Health</a>.</p>
 
 ## Presentation and diagnosis
 
@@ -158,13 +158,15 @@ Selected older women taking adjuvant endocrine therapy may omit radiation after 
 
 In clinical trials, 10-year local control was 98% versus 90% in women aged 70 and older. In women aged 65 and older, local recurrence was 0.9% versus 9.5%. Partial-breast techniques such as brachytherapy take days to weeks and may match whole-breast radiation.
 
-<p class="section-sources">Sources: <a href="?chapter=89#p1400">Hazzard p. 1400</a>; Hughes et al., CALGB 9343 (J Clin Oncol 2013); Kunkler et al., PRIME II (N Engl J Med 2023).</p>
+<p class="section-sources">Sources: <a href="?chapter=89#p1400">Hazzard p. 1400</a>; Hughes et al. CALGB 9343 (J Clin Oncol 2013); Kunkler et al. PRIME II (N Engl J Med 2023).</p>
 
 ## Deciding on adjuvant systemic therapy
 
 ### Competing mortality and decision tools
 
 **Most older women with early breast cancer die of non-breast-cancer causes.** Noncancer illnesses drive most deaths in in situ and localized disease. Breast cancer dominates stage IV mortality. At age 67 and older, 10-year overall survival falls across stages versus ~49% in cancer-free controls:
+
+**Ten-year breast cancer survival by stage in older adults**
 
 | Stage (age ≥67) | 10-year overall survival |
 | --- | --- |
@@ -186,6 +188,8 @@ A geriatric assessment (GA) evaluates function, falls, cognition, mood, nutritio
 
 The Cancer and Aging Research Group–Breast Cancer (CARG-BC) score predicts grade 3–5 chemotherapy toxicity. It applies to adults aged 65 or older receiving neoadjuvant or adjuvant chemotherapy for stage I–III disease:
 
+**CARG-BC breast chemotherapy toxicity predictors and point scores**
+
 | CARG-BC predictor | Points |
 | --- | --- |
 | Planned treatment longer than 3 months (12 weeks) | 4 |
@@ -199,7 +203,7 @@ The Cancer and Aging Research Group–Breast Cancer (CARG-BC) score predicts gra
 
 Total scores classify toxicity risk as low (0–5), intermediate (6–11), or high (12 or more). This score outperforms general toxicity models and physician-rated performance status.
 
-<p class="section-sources">Sources: <a href="?chapter=89#p1395">Hazzard p. 1395</a>, <a href="?chapter=89#p1401">1401–1403</a> (Figure 89-5, Tables 89-2 and 89-3); ASCO geriatric oncology guideline update (Dale et al.), 2023; Magnuson et al., J Clin Oncol 2021.</p>
+<p class="section-sources">Sources: <a href="?chapter=89#p1395">Hazzard p. 1395</a>, <a href="?chapter=89#p1401">1401–1403</a> (Figure 89-5, Tables 89-2 and 89-3); ASCO geriatric oncology guideline update (Dale et al.), 2023; Magnuson et al. J Clin Oncol 2021.</p>
 
 ## Adjuvant and primary endocrine therapy
 
@@ -259,6 +263,8 @@ Carboplatin and cisplatin both cause myelosuppression. Cisplatin also causes sub
 
 Other cytotoxic and HER2-targeted agents in Table 89-4 carry distinct toxicity profiles:
 
+**Characteristic toxicities of breast cancer chemotherapy agents**
+
 | Drug | Characteristic toxicities |
 | --- | --- |
 | Docetaxel | Myelosuppression, neuropathy, fluid retention, rash, alopecia, rare hypersensitivity |
@@ -286,7 +292,7 @@ Fulvestrant causes injection-site pain, hot flashes, malaise, and nausea. Megest
 
 [June 2026 Basic Q145](?chapter=bank&q=mcq-550fdfd2885a7718c788d9b9)
 
-<p class="section-sources">Sources: <a href="?chapter=89#p1404">Hazzard p. 1404</a> (Table 89-4); Harrison's Principles of Internal Medicine (22e), pp. 84, 508, 558, 562–563, 593, 638, 757; Trastuzumab (Herceptin) prescribing information, 2026; Hadji et al., aromatase-inhibitor bone loss position statement, 2017.</p>
+<p class="section-sources">Sources: <a href="?chapter=89#p1404">Hazzard p. 1404</a> (Table 89-4); Harrison's Principles of Internal Medicine (22e), pp. 84, 508, 558, 562–563, 593, 638, 757; Trastuzumab (Herceptin) prescribing information, 2026; Hadji et al. aromatase-inhibitor bone loss position statement, 2017.</p>
 
 ## Prevention
 
@@ -299,6 +305,8 @@ Hazzard reserves preventive medication for select high-risk older women with at 
 ## Follow-up after early breast cancer
 
 **Intensive follow-up does not improve survival.** Close follow-up does not lower mortality, though finding an early skin or nodal recurrence aids palliation. A focused history and exam of skin, chest, breast, and abdomen detects over 75% of metastases.
+
+**Recommended surveillance schedule after early breast cancer**
 
 | Follow-up component | Recommended schedule |
 | --- | --- |

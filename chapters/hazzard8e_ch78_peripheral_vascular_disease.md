@@ -46,8 +46,6 @@ Peripheral vascular disease (PVD) is primarily a disease of aging and is strongl
 
 10. Recent data support ablation of the saphenous vein as initial treatment in appropriate patients with venous stasis ulceration.
 
-*(Key Clinical Points 4 [cont.]–10 appear on p. 1210; the PERIPHERAL ARTERIAL DISEASE text below begins on p. 1209.)*
-
 ## PERIPHERAL ARTERIAL DISEASE
 
 Definition Lower extremity arterial disease is commonly referred to as peripheral arterial disease (PAD). As a whole this disease encompasses atherosclerotic narrowing of arteries from the infrarenal aorta to the level of the tibial arteries at the foot.

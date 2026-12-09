@@ -114,6 +114,8 @@ Benign vulvar disorders fall into three groups: infections, neoplasms, and derma
 
 <a href="?chapter=36#book-table-36-2">Table 36-2</a> classifies vulvar dermatoses by histologic pattern. This comes from the 2006 International Society for the Study of Vulvovaginal Disease (ISSVD) system. Histologic diagnosis prevents indefinite empiric therapy for nonspecific burning.
 
+**Vulvar skin disorders grouped by histologic pattern**
+
 | Histologic pattern | Representative conditions |
 |---|---|
 | Spongiotic | Atopic, allergic contact, and irritant contact dermatitis (ask about topical products) |
@@ -193,6 +195,8 @@ Symptoms of vaginitis, vaginosis, and vulvar disorders overlap, and findings oft
 
 Bacterial vaginosis (BV) rises with age, but treat it only for bothersome symptoms or before planned vaginal surgery. Rising postmenopausal vaginal pH discourages both lactobacilli and yeast, though antibiotics, diabetes, immunosuppression, and estrogen restore candidiasis risk. Desquamative inflammatory vaginitis is an uncommon cause of discharge and dyspareunia tied to erosive lichen planus.
 
+**Vaginal infections by discharge features, diagnosis, and treatment**
+
 | Condition | Discharge and clinical features | Diagnosis and key management |
 |---|---|---|
 | Candidiasis | Thick, odorless white discharge; pruritus, erythema, satellite lesions | Microscopy shows **pseudohyphae** (culture if unavailable) |
@@ -212,6 +216,8 @@ A cytologic maturation index shows **60% to 100%** parabasal cells, though it is
 **Low-dose vaginal estrogen is the preferred and best-proven therapy for symptomatic GSM in most women.** The vaginal estradiol tablet uses 10 micrograms nightly for 2 weeks to remodel mucosa before continuing twice weekly indefinitely. Serum estradiol rises briefly in the first 24 hours, then stays within the postmenopausal range.
 
 <a href="?chapter=36#book-table-36-3">Table 36-3</a> categorizes local preparations by systemic estradiol exposure. Avoid confusing the low-dose 7.5-microgram/day ring with Femring, a systemic vaginal ring. Creams are inexpensive and soothing, though dosing is less exact. Roughly 1/4 to 1/2 g twice weekly, about a pea-size amount, suffices for atrophy.
+
+**Vaginal estrogen preparations by systemic estradiol exposure tier**
 
 | Estradiol exposure tier | Preparation | Standard regimen |
 |---|---|---|
@@ -320,6 +326,8 @@ Leiomyosarcoma and other myometrial sarcomas bleed less often early. They typica
 Postmenopausal bleeding affects up to 20% of women. Endometrial hyperplasia or neoplasia causes **10% to 20%** of cases. Although bleeding becomes less frequent with age, malignancy risk and tumor grade rise. Review anticoagulants and estrogen use, but never skip endometrial evaluation because of medication exposure.
 
 <a href="?chapter=36#book-table-36-5">Table 36-5</a> organizes bleeding by anatomic site rather than assuming a uterine origin. Inspect every compartment systematically before attributing blood to the uterus.
+
+**Differential diagnosis of postmenopausal bleeding by anatomic source**
 
 | Source | Differential causes |
 |---|---|
@@ -446,6 +454,8 @@ Several mechanical and tissue factors weaken pelvic support. Major risk factors 
 - Prior hysterectomy or high parity
 - Obesity or smoking
 - Poor tissue quality or connective tissue disorders
+
+**Pelvic organ prolapse types, structures, and clinical features**
 
 | Prolapse type | Protruding structure | Key clinical features |
 |---|---|---|

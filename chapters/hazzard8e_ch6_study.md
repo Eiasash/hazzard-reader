@@ -59,6 +59,8 @@ Figure 6-1 groups social determinants into five distinct domains. Any domain can
 
 Figure 6-2 outlines a life-course framework linking external exposures to clinical disease. Group labels at the top mark where experiences differ, not personal biology. Repeated relocation can disrupt care continuity, social ties, medications, and exercise, altering blood pressure or mood.
 
+**Social determinants framework domains and exposure pathways**
+
 | Framework domain (Figure 6-2) | Representative exposures and pathways |
 | --- | --- |
 | Environmental | Residential segregation, geographic access, toxins, income, education, health services |
@@ -108,6 +110,8 @@ Table 6-1 pairs open life-story questions with social domains. Asking about a us
 
 A brief chart note like "lives with family" hides real caregiving roles. The patient may receive care, provide all household care, or both. Record the treatment implication, confirm the preferred next step, and follow three core prohibitions.
 
+**Clinical prohibitions against bias in patient care**
+
 | Prohibition | Clinical rationale and required action |
 | --- | --- |
 | Do not assume social identities | Identities are self-constructed and shift over time; ask rather than infer from appearance or old records |
@@ -131,6 +135,8 @@ Identifying unmet social needs without a clinic workflow limits real-world impac
 More than **20%** of older adults regularly use CBSS, totaling over 3 million regular and 9 million intermittent users. These programs address nutrition, wellness, counseling, financial, safety, and housing needs.
 
 Effective CBSS use reduces skipped meals, improves nutrition and social contact, lowers caregiver burden, and delays institutionalization. However, service availability, quality, waiting lists, and rural travel distances vary widely by region.
+
+**Community aging services, focus, and practical bottlenecks**
 
 | Service example (Table 6-2) | Primary focus and practical bottleneck |
 | --- | --- |

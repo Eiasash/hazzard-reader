@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v562",
+      "date": "2026-12-09",
+      "changes": [
+        "Exam-weighted Key numbers tables across all 36 top-yield chapters, cell-verified comparison tables (Braden vs Norton, Parkinson-plus, CAM/4AT, diabetes targets, falls evidence), and 714 Full-summary table captions.",
+        "Added 67 diagnostic/treatment flowcharts and timelines, 42 numeric comparison charts, 6 upright Hazzard book table crops (Tables 58-1, 58-3, 61-4, 46-1, 60-4 DICE, 60-6), and 22 own-wording Ham's 8e summary visuals alongside 3-column Ham's comparison tables.",
+        "Converted AGS Beers 2023 to a 4-column table, shortened all 1,001 memory-hook titles to 2–4 words, fixed drug capitalisation (Amphotericin B), polished all 3,194 active MCQ explanations with short content option labels and page-cited clinical-why keyed lines, and cleaned leaking builder notes across Book text."
+      ]
+    },
+    {
       "version": "v560",
       "date": "2026-12-09",
       "changes": [

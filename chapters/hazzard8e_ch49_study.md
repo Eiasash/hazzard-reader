@@ -18,6 +18,8 @@ The basic functional unit of skeletal muscle is the **motor unit**. It includes 
 
 Human muscle harbors three fiber types. They differ in contraction speed, myosin **adenosine triphosphate (ATP)** activity, energy pathways, and fatigue resistance.
 
+**Skeletal muscle fiber types, force, and fatigue**
+
 | Fiber type | Contraction & force | Energy & fatigue |
 | --- | --- | --- |
 | Type I (slow-twitch) | Slow contraction, small diameter, low force and ATP activity | Aerobic, high fatigue resistance |
@@ -43,6 +45,8 @@ Older adults must therefore recruit more fibers near maximal effort to climb sta
 Sarcopenia is a progressive, generalized skeletal-muscle disease linked to falls, frailty, disability, and mortality. It acts as **skeletal muscle insufficiency**, analogous to cardiac or renal insufficiency. Its Greek root means "poverty of flesh," and early work focused on mass. The concept shifted once strength and gait speed predicted disability better than muscle mass.
 
 Six consensus definitions from 2010 to 2014 added function to muscle mass. They showed that low mass plus low function predicts outcomes and responds to therapy. Disease recognition led to an International Classification of Diseases, 10th Revision, Clinical Modification (ICD-10-CM) code in **2016**. The assigned code is M62.84.
+
+**Sarcopenia consensus groups and required diagnostic domains**
 
 | Consensus group (year) | Required diagnostic domains |
 | --- | --- |
@@ -77,6 +81,8 @@ Muscle-mass estimates lacked uniform cutoffs and correlated weakly with clinical
 Prevalence depends heavily on diagnostic criteria and care setting. With functional criteria, community prevalence is around **10% to 15%**, versus up to 40% by mass alone. New-case incidence may exceed 3% per year, though less studied, with no clear sex difference.
 
 Rates rise sharply in hospitals, nursing homes, and rehabilitation units. The table below compares reported prevalence across settings.
+
+**Sarcopenia prevalence by care setting and diagnostic criteria**
 
 | Care setting or definition | Reported prevalence |
 | --- | --- |
@@ -122,6 +128,8 @@ Age-related changes in neurologic signaling and **central nervous system (CNS)**
 
 Osteoporosis and sarcopenia frequently coexist as **osteosarcopenia**. Together they exponentially increase the risk of adverse outcomes. Muscle-bone cross-talk via myostatin, irisin, and osteocalcin occurs, though its causal role remains unestablished.
 
+**Pathophysiologic domains and age-related changes in sarcopenia**
+
 | Pathophysiologic domain | Core age-related changes |
 | --- | --- |
 | Protein & myofibers | Blunted protein uptake, probable higher catabolism, type II fiber and satellite-cell loss |
@@ -145,6 +153,8 @@ Screening for sarcopenia is not proved cost-effective overall or in defined sett
 
 SARC-F scores five tasks from 0 to 2, yielding a 0 to 10 total. A validated positive screen is **4 or more out of 10**. This cutoff gives roughly 95% specificity but low-to-moderate sensitivity. Four or more past-year falls score 2 points.
 
+**SARC-F screening tasks and key testing details**
+
 | SARC-F task (0–2 each) | Testing detail or exam trap |
 | --- | --- |
 | Lifting 4.5 kg | Tests perceived upper-body strength |
@@ -162,6 +172,8 @@ Clinical triggers prompt direct strength testing without prior screening. Watch 
 ### Muscle strength
 
 Under EWGSOP2, **muscle strength** is tested first. Leg strength testing requires costly equipment and lacks population cutoffs. Handgrip strength via a hydraulic Jamar dynamometer serves as the validated proxy.
+
+**Grip strength and gait speed cutoffs by framework**
 
 | Framework | Low grip (men / women) | Reduced gait speed |
 | --- | --- | --- |
@@ -194,6 +206,8 @@ Physical performance reflects whole-body capability across muscle, nervous, card
 
 The SPPB adds three standing balance stances and five chair rises to a 4-m walk. Scored 0 to 12, **less than 10** signals disability risk. It assesses sarcopenia or severity as composite performance, not muscle mass or one organ. Keep functional tools distinct, while blood and tissue biomarkers remain inconclusive.
 
+**Geriatric functional assessment tools and key thresholds**
+
 | Geriatric functional tool | What it assesses | Key threshold or distinction |
 | --- | --- | --- |
 | Gait speed (4 to 6 m) | Usual walking pace | Even 0.1 m/s decline worsens outcomes |
@@ -222,6 +236,8 @@ Confirmed sarcopenia warrants a **comprehensive geriatric assessment (CGA)** acr
 ## Differential diagnosis: malnutrition, cachexia, and frailty
 
 Always evaluate **muscle function** before naming a wasting syndrome. Comparing strength, gait speed, and nutritional intake separates overlapping geriatric diagnoses.
+
+**Distinguishing malnutrition, cachexia, and frailty from sarcopenia**
 
 | Syndrome | Key diagnostic pattern | Distinction from sarcopenia |
 | --- | --- | --- |
@@ -261,6 +277,8 @@ Nutritional evidence carries only conditional or weak support, and supplements s
 
 That equals 70 to 84 g/day for a 70-kg adult. Disease targets reach up to 1.5 g/kg/day. Uncomplicated sarcopenia does not justify the 1.4 to 1.8 g/kg/day severe-stress or sepsis band.
 
+**Daily protein intake targets by clinical state**
+
 | Clinical state | Daily protein target |
 | --- | --- |
 | Healthy older adult | 1.0 to 1.2 g/kg/day (formerly 0.8 g/kg/day) |
@@ -286,6 +304,8 @@ A timed protein boost immediately after exercise appears preferable to spreading
 
 - **Negative hormone trials:** Combined estrogen-progesterone, dehydroepiandrosterone (DHEA), growth hormone (GH), growth hormone-releasing hormone (GHRH), testosterone-GH, and IGF-1.
 - **Other negative agents:** Pioglitazone, angiotensin-converting enzyme (ACE) inhibitors, and selective androgen receptor modulators (SARMs) lacked clear efficacy.
+
+**Pharmacologic agents investigated for sarcopenia and trial findings**
 
 | Agent or class | Status or target | Key clinical finding |
 | --- | --- | --- |
@@ -324,51 +344,36 @@ Substantial clinical improvement is a **gait-speed gain of 0.1 m/s or more**. A 
 
 ### What the exam asked
 
-- **2026:** Low mass with normal grip and gait favors malnutrition under GLIM criteria. GLIM is the Global Leadership Initiative on Malnutrition.
-- **2024, 2020:** Resistance exercise is the proven primary treatment for sarcopenia. Supervised physical therapy builds mass and strength even after acute hospital deconditioning.
-- **2024:** The SARC-F screen includes falls among its five domains. It covers Strength, Assistance in walking, Rising from a chair, Climbing stairs, and Falls.
-- **2024:** Target **1.0 to 1.2 g/kg/day** of protein to build muscle mass and function in healthy sarcopenic older adults.
-- **2024:** The Short Physical Performance Battery (SPPB) evaluates sarcopenia as a composite performance test. Barthel covers basic ADLs, and FIM covers inpatient rehabilitation.
-- **2023:** Bioelectrical impedance analysis (BIA) is a valid method for measuring muscle mass. Hazzard and the exam print it as "bioimpedance absorptiometry."
-- **2021:** Under European Working Group on Sarcopenia in Older People (EWGSOP2), low grip strength plus low lean mass defines sarcopenia.
+- **2026:** Low muscle mass with preserved grip strength and gait speed (plus poor intake) favors malnutrition over sarcopenia under Global Leadership Initiative on Malnutrition (GLIM).
+- **2024, 2020:** Progressive resistance exercise is the primary proven treatment; supervised physiotherapy builds mass even after acute bedrest deconditioning.
+- **2024:** SARC-F screens Strength, Assistance walking, Rising from a chair or bed, Climbing stairs (up), and Falls.
+- **2024:** Short Physical Performance Battery (SPPB) evaluates sarcopenia performance; Barthel covers basic activities of daily living (ADLs), Functional Independence Measure (FIM) inpatient rehabilitation, and Timed Up and Go (TUG) mobility.
+- **2023:** Bioelectrical impedance analysis (BIA; printed "bioimpedance absorptiometry") and dual-energy X-ray absorptiometry (DXA) estimate mass; handgrip measures strength, SPPB performance.
+- **2021:** Under European Working Group on Sarcopenia in Older People (EWGSOP2), low handgrip strength (assessed first) plus low lean mass defines sarcopenia; physical performance grades severity.
 
-### Aging, epidemiology, and treatment
-
-Skeletal muscle (>600 muscles, ~40% of mass) is ~80% dry-weight protein and ~50% of total protein. Mass drops ~8% per decade after age 40, reaching 24% by 70 before nearly doubling. Strength falls **3% to 4% per year after age 50**.
-
-Over one-third of motor neurons are lost, leaving ~40% fewer motor units at age 70. Nonagenarians retain only about one-third. Sarcopenia gained an International Classification of Diseases, 10th Revision, Clinical Modification (ICD-10-CM) code in 2016. The assigned code is M62.84.
-
-Community prevalence is **10% to 15%** with functional criteria, versus up to 40% by mass alone. Incidence may exceed 3% yearly with no sex difference. Prevalence exceeds 20% in hospitals, 40% in nursing homes, and potentially 50% in rehab. Mortality is 3 to 4 times higher, and risk may rise further after age 80.
-
-### Treatment rules and cutoffs
-
-Resistance training with weights or elastic bands (upper and lower limbs, ≥2×/week, ~3 months) anchors care. Aerobic exercise alone fails. Target **1.0 to 1.2 g/kg/day** protein in healthy older adults (70 to 84 g/day for 70 kg). Targets reach 1.5 g/kg/day in disease, avoiding the 1.4 to 1.8 g/kg/day severe-stress band.
-
-In chronic kidney disease (CKD) stages G3–G5, KDIGO 2024 suggests 0.8 g/kg/day. Avoid >1.3 g/kg/day, but use higher targets in frailty or sarcopenia. No drug is approved, and vitamin D helps only levels below 20 ng/mL (50 nmol/L).
-
-Testosterone (<200 to 300 ng/dL, or 6.9 to 10.4 nmol/L) lacks clear sarcopenia functional gain. In TRAVERSE, cardiac events were noninferior to placebo (7.0% vs 7.3%; hazard ratio 0.96). Atrial fibrillation, acute kidney injury, and pulmonary embolism occurred more often.
-
-### Diagnostic and response cutoffs
-
-The tables below compare diagnostic cutoffs across EWGSOP2 and Asian Working Group for Sarcopenia (AWGS). They also include Sarcopenia Definition and Outcomes Consortium (SDOC, formerly FNIH). Measures include dual-energy X-ray absorptiometry (DXA), BIA, and Timed Up and Go (TUG). Mass cutoffs use appendicular skeletal muscle mass (ASM) and height-adjusted indices.
-
-| Criteria | Men / women cutoff | Diagnostic role |
+| Measure | Value | Page / Asked |
 | --- | --- | --- |
-| EWGSOP2 grip / chair | <27 / <16 kg, >15 s (5 rises) | Step 1 probable sarcopenia |
-| EWGSOP2 ASM (DXA/BIA) | <20 / <15 kg (<7.0 / <5.5 kg/m²) | Confirms low muscle mass |
-| EWGSOP2 severe performance | Gait ≤0.8 m/s, SPPB ≤8, TUG ≥20 s | Severe disease (400-m ≥6 min) |
-| AWGS 2019 grip / mass | <28 / <18 kg, <7.0 / <5.4 (DXA) | BIA <7.0 / <5.7 kg/m² |
-| AWGS 2019 perf. / 2025 | 6-m <1.0 m/s, SPPB ≤9, chair ≥12 s | 2025 makes performance outcome (ages 50–64) |
-| SDOC (2020) grip / gait | <35.5 / <20 kg, gait ≤0.8 m/s* | Excludes DXA mass (*FNIH 2014 proxy) |
+| GLIM malnutrition criteria | 5 criteria (3 phenotypic, 2 etiologic); low mass with normal strength/gait favors malnutrition | [p. 736](?chapter=49#p736) · 2026 |
+| Protein target, healthy older adults | 1–1.2 g/kg/day (up from 0.8 g/kg/day; 70–84 g/day for 70 kg) | [p. 737](?chapter=49#p737) · 2024 |
+| Resistance exercise prescription | Upper and lower limbs ≥2×/week (weights or elastic bands); ~3 mo minimum for objective gain (aerobic alone fails) | [p. 737](?chapter=49#p737) · 2024, 2020 |
+| SARC-F screen (5 items, 0–10) | ≥4 positive (~95% specificity; Ch. 49 prints >4, >1 high sensitivity); 4.5 kg lift, 10 steps up, 1–3 falls = 1 | [p. 734](?chapter=49#p734), [Ch. 51 p. 771](?chapter=51#p771) · 2024 |
+| SPPB score & disability cutoff | 0–12 (4-m walk, 5 chair rises, 3 balance stands); <10 indicates disability risk | [p. 735](?chapter=49#p735), [Ch. 50 p. 743](?chapter=50#p743) · 2024, 2023 |
+| EWGSOP2 low grip / gait cutoffs | Grip <27 kg (men), <16 kg (women); gait speed ≤0.8 m/s (gait grades severity) | [p. 732](?chapter=49#p732), [p. 735](?chapter=49#p735) · 2023, 2021 |
+| Asian Working Group for Sarcopenia (AWGS) cutoffs | Grip <28 kg (men), <18 kg (women); gait speed <1.0 m/s | [p. 735](?chapter=49#p735) |
+| Sarcopenia Definition and Outcomes Consortium (SDOC) cutoffs | Grip <35.5 kg (men), <20 kg (women); gait ≤0.8 m/s* (*2014 FNIH proxy; excludes DXA mass) | [p. 732](?chapter=49#p732), [p. 735](?chapter=49#p735) |
+| Gait speed (4–6 m track) | Desired >1.2 m/s; <1.0 m/s disability risk; <0.6 m/s slow; <0.4 m/s very slow; even 0.1 m/s loss predicts worse outcomes | [p. 735](?chapter=49#p735), [Ch. 50 p. 744](?chapter=50#p744) |
+| Timed Up and Go (TUG) | <10 s normal; <20 s community mobile; >30 s needs mobility assistance (>14 s falls screen) | [Ch. 50 p. 744](?chapter=50#p744), [Ch. 51 p. 771](?chapter=51#p771) |
+| Fried physical frailty phenotype | 5 criteria; ≥3 frail, 1–2 prefrail, 0 robust (shares weight loss, grip, gait) | [p. 736](?chapter=49#p736), [Ch. 42 p. 621](?chapter=42#p621) |
+| Protein target, disease / stress | Up to 1.5 g/kg/day in disease (Ch. 30: ≥1.5 acute illness unless renal/hepatic limit; 1.2–1.4 injury; 1.4–1.8 severe stress/sepsis) | [p. 737](?chapter=49#p737), [Ch. 30 p. 415](?chapter=30#p415), [Ch. 30 p. 425](?chapter=30#p425) |
+| Meaningful treatment response | Gait speed +0.10 m/s (+0.05 m/s small) or SPPB +1.0 point (Ch. 49 prints >0.1 m/s, >1 point) | [p. 738](?chapter=49#p738), [Ch. 50 p. 743](?chapter=50#p743), [Ch. 50 p. 744](?chapter=50#p744) |
+| Drugs, testosterone, vitamin D | No drug approved; testosterone <200–300 ng/dL (6.9–10.4 nmol/L) may raise mass without clear functional gain; vitamin D may help only severe deficiency | [p. 737](?chapter=49#p737), [p. 738](?chapter=49#p738) |
+| Community prevalence & incidence | Around 10%–15% with function (p. 729: ~10%) vs up to 40% mass-only; incidence may exceed 3%/year (no clear sex difference) | [p. 729](?chapter=49#p729), [p. 732](?chapter=49#p732) |
+| Inpatient & care prevalence | >20% hospitalized (acutely ill); >40% nursing homes; may exceed 50% post-acute/rehabilitation | [p. 733](?chapter=49#p733) |
+| Mortality risk | 3–4× higher than peers of similar health (impact may be higher >80 years) | [p. 733](?chapter=49#p733) |
+| Muscle mass & strength aging | Mass ~8%/decade after 40 (mean 24% lost by 70 vs 30; rate almost doubles >70); strength ~3%–4%/year after 50 | [p. 729](?chapter=49#p729) |
 
-| Parameter | Threshold or target | Key rule |
-| --- | --- | --- |
-| SARC-F screen | ≥4 of 10 (specificity ~95%) | Lift 4.5 kg, 10 stairs up, ≥4 falls = 2 |
-| SPPB / TUG distinction | SPPB <10 disability risk | Barthel = basic ADLs, FIM = rehab, TUG = mobility |
-| GLIM / Fried frailty | ≥1 phenotypic + ≥1 etiologic / ≥3 frail | Low mass + normal function = malnutrition |
-| Meaningful response | Gait +0.1 m/s or SPPB +1 point | Small gait-speed gain +0.05 m/s |
 
-<p class="section-sources">Sources: <a href="?chapter=49#p729">Hazzard p. 729–738</a>; <a href="?chapter=30#p415">Ch. 30 p. 415</a>, <a href="?chapter=30#p425">p. 425</a>; <a href="?chapter=42#p621">Ch. 42 p. 621</a>; <a href="?chapter=50#p743">Ch. 50 p. 743–744</a>; <a href="?chapter=51#p771">Ch. 51 p. 771</a>; <a href="https://doi.org/10.1093/ageing/afy169">EWGSOP2 2019</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/32033882/">AWGS 2019</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/41188603/">AWGS 2025</a>; <a href="https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf">KDIGO 2024</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/37326322/">TRAVERSE 2023</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=49#p729">Hazzard p. 729–738</a>; <a href="?chapter=30#p415">Ch. 30 p. 415</a>, <a href="?chapter=30#p425">p. 425</a>; <a href="?chapter=42#p621">Ch. 42 p. 621</a>; <a href="?chapter=50#p743">Ch. 50 p. 743–744</a>; <a href="?chapter=51#p771">Ch. 51 p. 771</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-26395cd7bc1ac5981b1b7da5,mcq-e8a56f26a86525647deb9581,mcq-59f85952926fe582c920abfa,mcq-54abfb3201d262c46e1c4f83,mcq-e04066f84a3a95a8b9aab699,mcq-a476927383fb7c173d729ef2,mcq-f6ef6ea91e391566fe18e81f,mcq-31782ec7576d24363ccf2c35">Asked 8x · 2026, 2024, 2023, 2021, 2020</a></p>
 
 ## Israeli context
