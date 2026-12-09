@@ -21,6 +21,8 @@ Both integrative medicine and geriatrics target resilience, recovery, and health
 
 <a href="?chapter=24#book-figure-24-2">Figure 24-2</a> organizes modalities into four categories. Clinicians must not generalize trial results across distinct interventions. A positive movement-class trial does not validate an ingested herb. Likewise, a botanical adverse effect does not define the risk of gentle movement.
 
+**Complementary and integrative medicine categories and modalities**
+
 | Category | Representative modalities |
 | --- | --- |
 | Dietary supplements | Herbal medicine, vitamins, non-herbal non-vitamin supplements |
@@ -40,6 +42,8 @@ Older adults commonly seek complementary approaches for **five main symptom grou
 Mind-body practices, such as meditation, and dietary supplements are especially common in older age. Still, complementary therapy use often goes undisclosed. Clinicians frequently fail to ask. Patients may also fear negative clinician attitudes.
 
 Adding an integrative health history to the CGA (<a href="?chapter=24#book-table-24-1">Table 24-1</a>) closes this gap across **eight core domains**. Clinicians can use the International Questionnaire to Measure Use of Complementary and Alternative Medicine (I-CAM-Q). Explicit questioning on natural products is also essential.
+
+**Whole-person assessment domains and clinical focus**
 
 | Domain | Clinical focus |
 | --- | --- |
@@ -140,6 +144,8 @@ Eicosapentaenoic acid (EPA) and docosahexaenoic acid (DHA) are marine omega-3 fa
 - Placebo type (olive versus mineral oil)
 
 Cited meta-analyses show slight reductions in cardiovascular mortality, cardiovascular events, and triglycerides. Higher doses may offer greater benefit. Fish oil is inexpensive with few interactions. The chapter considers 1,000 to 2,000 mg/day of active EPA plus DHA, not total capsule weight.
+
+**Omega-3 trials, regimens, and key clinical findings**
 
 | Trial or indication | Regimen and duration | Key finding |
 | --- | --- | --- |
@@ -354,6 +360,8 @@ Returning to Ms. S (<a href="?chapter=24#book-figure-24-3">Figure 24-3</a>), her
 - IADL dependence and frailty
 - MCI
 - Depression and limited social support
+
+**Integrative interventions matched to geriatric syndromes**
 
 | Target syndrome or domain | Selected intervention |
 | --- | --- |

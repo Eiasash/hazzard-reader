@@ -296,7 +296,7 @@ Once the diagnosis of hypogonadism is confirmed whether organic or functional an
 
 ![Table 97-5](hazzard8e_ch97_table97-5_p1534.webp)
 
-> *Table 97-5 reproduced as a page image (printed p. 1534) — the grid did not extract reliably as text for this fast build.*
+> *Table 97-5 (p. 1534).*
 
 In many instances however, the cause of functional hypogonadism might not be treatable (eg, older patients taking opioids for chronic pain or morbidly obese older men who have failed attempts to lose weight and are not candidates for bariatric surgery). Older men with severe clinical and biochemical testosterone deficiency due to organic hypogonadism should be referred to an endocrinologist for further evaluation and management.
 
@@ -400,7 +400,7 @@ The classical clinical manifestations of primary hyperparathyroidism are less co
 
 > **[sic]** Excess paraprotein can raise total calcium while ionized calcium remains normal. Confirm with ionized calcium when the clinical findings and total calcium disagree; monoclonal gammopathy can also coexist with true hypercalcemia. [Paraproteinemia case and cohort study, 2025](https://pubmed.ncbi.nlm.nih.gov/41227076/).
 
-> *Table 97-9 — PTH-dependent and PTH-independent causes of hypercalcemia in older patients, reproduced as a page image (printed p. 1538) — the grid did not extract reliably as text for this fast build.*
+> *Table 97-9 — PTH-dependent and PTH-independent causes of hypercalcemia in older patients (p. 1538).*
 
 1,25 (OH)2-vitamin D, 1,25-dihydroxyvitamin D; PTH, parathyroid hormone; PTHrp, parathyroid hormone-related peptide.
 

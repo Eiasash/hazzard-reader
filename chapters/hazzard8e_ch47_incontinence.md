@@ -231,11 +231,7 @@ A determination of PVR should be performed in patients at risk for retention, in
 
 > *FIGURE 47-2. Summary of assessment and initial management of geriatric urinary incontinence. (See referenced tables and text for details.)*
 
-> Figure 47-2 is a flowchart; shown as an image, not transcribed.
-
 <a id="p707"></a>**[p. 707]**
-
-*(The paragraph above, from p. 705, runs on here; p. 706 carries only Figure 47-2.)*
 
 voiding difficulty, or a history of urinary retention, and those taking medications with significant anticholinergic effects. Neither the history nor the physical examination is sensitive or specific enough for this purpose in geriatric patients. In these patients the PVR determination can be done by portable ultrasonography if equipment is available. To be accurate, the PVR determination should be done within a few minutes of a spontaneous continent or incontinent void. PVR values of less than 100 mL in the absence of straining to void generally reflect adequate bladder emptying in geriatric patients, whereas PVR values greater than 200 mL are abnormal. Values between 100 mL and 200 mL must be interpreted in the context of other patient symptoms. Noninvasive measurement of urinary flow rate in men may be helpful in identifying obstruction and/or bladder contractility problems.
 
@@ -248,8 +244,6 @@ Several therapeutic modalities are used in managing incontinent patients (Table 
 ![Figure 47-3](hazzard8e_ch47_figure47-3.webp)
 
 > *FIGURE 47-3. Example of a bladder record for ambulatory care settings. (Adapted with permission from Diagnosis of Bladder Control Problems (Urinary Incontinence). How do doctors find the cause of a bladder control problem? National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). National Institutes of Health.)*
-
-> Figure 47-3 (bladder diary) is a form; shown as an image, not transcribed.
 
 Management should be guided by the type of incontinence, and more importantly by patient and/or family <a id="p708"></a>**[p. 708]** preferences. Patients should be carefully questioned about the degree of bother the incontinence is causing and how much risk and cost they are willing to undertake to address it. Supportive measures are critical in managing all forms of incontinence and should be used in conjunction with other, more specific treatment modalities. Education, environmental manipulations, appropriate use of toilet substitutes, avoidance of iatrogenic contributions to incontinence, modifications of diuretic and fluid intake patterns (especially caffeine), treatment of constipation, and good skin care are all important. Additionally, in women there is evidence that modest weight loss (approximately 5%–10% of body weight) leads to reduction in urinary incontinence episodes.
 
@@ -366,8 +360,6 @@ Once these muscles are strengthened, and better muscle control is achieved, the 
 
 <sub>Reproduced with permission from Kane RL, Ouslander JG, Resnick B, et al. Essentials of Clinical Geriatrics. 8th ed. New York, NY: McGraw Hill; 2018.</sub>
 
-> **Unarbitrated join.** The Bladder retraining row breaks the word at "post-" / "catheterization" at a line end (p710). Joined here as "postcatheterization"; no unbroken printing of the word has been found, so the join is not arbitrated.
-
 Other forms of patient-dependent interventions include bladder training and bladder retraining. Bladder training involves the educational components taught during biofeedback, without the use of biofeedback equipment. Patients are taught pelvic muscle exercises and urge suppression strategies to manage urgency and are taught to use bladder diary records regularly. There is some evidence that these techniques are as effective as drug therapy in cognitively intact, motivated older adults. Bladder retraining as described here is used primarily after a period of temporary bladder catheterization. Table 47-11 is an example of a bladder-retraining protocol. This protocol is applicable to patients who have had an indwelling catheter for monitoring of urinary output during a period of acute illness or for the treatment of urinary retention with overflow incontinence. Such catheters always should be removed as soon as possible, and this type of bladder-retraining <a id="p711"></a>**[p. 711]** protocol should enable most indwelling catheters to be removed from patients in acute care hospitals as well as some residents in long-term care settings. A patient who continues to have difficulty voiding after 1 to 2 weeks of such a bladder-retraining protocol should be examined for other potentially reversible causes of voiding difficulties. When difficulties persist, a urologic referral should be considered.
 
 The goal of caregiver-dependent interventions such as scheduled toileting, habit training, and prompted voiding is to prevent incontinence episodes rather than to restore a normal pattern of voiding and complete continence. Highly motivated caregivers and cooperative patients are essential for these interventions to be successful. <span id="ch47-scheduled-toileting"></span>Scheduled toileting involves assisting the patient to the toilet at regular intervals, usually every 2 to 3 hours during the day regardless of the presence or absence of the patient’s expressed desire to void. Habit training involves a schedule of toileting that is individually modified according to the patient’s pattern of continent voids and incontinence episodes. *Prompted voiding* is a behavioral protocol that involves focusing the patient’s attention on his or her bladder by asking if the patient is wet or dry, asking (prompting) the patient to attempt to void (up to three times) every 2 hours during the day, toileting the patient if he or she responds positively, giving praise as a social reward for attempting to toilet and maintaining continence, and offering fluids routinely. Between 25% and 40% of nursing home residents respond very well to daytime prompted voiding, and these responders can be identified by carrying out a 3-day trial of the intervention. Care for incontinence at night should be individualized. Routine incontinence care can be very disruptive to sleep. Because older people tend to awaken frequently at night, one way to individualize toileting in a long-term care setting is to check on the patient every hour or two, and only prompt to toilet when the patient is found awake.
@@ -457,7 +449,6 @@ Table 47-12 lists the drugs used to treat incontinence. In general, carefully se
 | **5-Alpha Reductase Inhibitor** |  | Inhibits type II 5-alpha reductase, interfering with conversion of testosterone to 5-alpha-dihydrotestosterone |  |
 | Finasteride | 5 mg daily |  | Sexual dysfunction, gynecomastia, decreased overall risk of prostate cancer with increased risk of high-grade prostate cancer |
 | Dutasteride | 0.5 mg daily | Inhibits type I and II 5-alpha reductase, inhibiting conversion of testosterone to dihydrotestosterone | Sexual dysfunction, decreased overall risk of prostate cancer with increased risk of high-grade prostate cancer |
-
 
 <sub>ᵃFor urgency UI associated with atrophic vaginitis. ᵇThe primary initial treatment for stress UI is behavioral, with consideration of surgery for severe stress UI; there are no FDA-approved medications for stress UI. ᶜContraindicated in patients with hypertension and cardiovascular disease. ᵈCan be used in combination with bladder relaxants. Adapted with permission from Kane RL, Ouslander JG, Resnick B, et al. Essentials of Clinical Geriatrics. 8th ed. New York, NY: McGraw Hill; 2018.</sub>
 

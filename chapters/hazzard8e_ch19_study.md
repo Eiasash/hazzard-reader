@@ -39,6 +39,8 @@ Choosing Wisely unites **over 90** medical societies to identify low-value pract
 
 <a href="?chapter=19#book-table-19-1">Table 19-1</a> outlines 10 geriatric practices to avoid. In advanced dementia, the 2014 AGS position statement favors careful oral assisted feeding over percutaneous tubes. Oral feeding matches tube feeding for survival, aspiration pneumonia, function, and comfort. It also avoids tube-related agitation, physical restraints, and pressure ulcers.
 
+**Low-value geriatric practices to avoid and alternatives**
+
 | Clinical area | Low-value practice to avoid | Preferred approach |
 | --- | --- | --- |
 | Advanced dementia feeding | Percutaneous feeding tubes | Offer oral assisted feeding. |
@@ -69,6 +71,8 @@ Value-based care designs vary across settings. Most models share **four core fea
 
 Older adults have widely varying clinical needs. Assuming greater financial risk makes organizations more accountable for cost variation. <a href="?chapter=19#book-figure-19-2">Figure 19-2</a> arranges payment models from minimal to full provider risk.
 
+**Healthcare payment models, provider risk, and trade-offs**
+
 | Payment model | Provider risk | Mechanism and trade-offs |
 | --- | --- | --- |
 | Fee-for-service | Minimal or none | Paid per service; no financial loss for extra care or poor outcomes. |
@@ -89,6 +93,8 @@ Quality measurement serves **two primary purposes** in value-based care. First, 
 
 Care coordination means **deliberately organizing patient-care activities and sharing information** among participants for safer, more effective care. Broader definitions incorporate social and community-based services alongside clinical care. <a href="?chapter=19#book-table-19-2">Table 19-2</a> divides coordination into broad approaches and specific operational activities.
 
+**Core organizational components of value-based care delivery**
+
 | Domain | Components |
 | --- | --- |
 | Broad approaches | Teamwork, care management, medication management, health information technology, and the patient-centered medical home. |
@@ -101,6 +107,8 @@ On the outcome side, regular medication reconciliation counters inappropriate pr
 ### Population health management and risk stratification
 
 **Population health** examines health outcomes across a group, including how outcomes are distributed and shaped by community conditions. Organizations accountable for population outcomes have reason to fund upstream preventive and community services that avert costly hospitalizations.
+
+**Targeted population health interventions for geriatric risk factors**
 
 | Target risk or need | Population health intervention |
 | --- | --- |
@@ -176,6 +184,8 @@ Lower-extremity joint replacement bundles achieve significant spending reduction
 
 Hospital programs lower readmissions and modestly improve patient experience. However, they risk disproportionately penalizing safety-net hospitals and complex patient panels. Hospital programs also show mixed evidence of higher mortality. Evidence remains limited that outpatient or nursing-facility readmission programs improve outcomes or reduce spending.
 
+**Geriatric payment model archetypes and key evidence**
+
 | Model archetype | Risk & payment design | Key evidence summary |
 | --- | --- | --- |
 | Full capitation (general) | Risk-adjusted per-capita budget | Fewer admissions and postacute visits; worse end-of-life ratings, higher complex-patient disenrollment, ambiguous savings. |
@@ -196,6 +206,8 @@ Donabedian defines high-quality medical care as care expected to achieve **the b
 
 Structural and process measures are valid only when evidence links them to better outcomes. For example, beta-blockers after acute myocardial infarction (AMI) reduce recurrent infarction, sudden-death arrhythmias, and overall mortality. Even strong structure and process cannot guarantee a good outcome.
 
+**Donabedian quality domains, examples, and tracking cadence**
+
 | Donabedian domain | What it evaluates | Examples and tracking cadence |
 | --- | --- | --- |
 | Structure | Stable traits of providers, tools, facilities, and organization | Board certification, accreditation, electronic health records, computerized provider order entry (CPOE), and level 1 trauma center standards (24-hour in-house general surgery, minimum trauma volume, quality program); suited to periodic review. |
@@ -208,6 +220,8 @@ Outcomes fall into **two distinct categories** that require careful interpretati
 - Who belongs in the denominator, including exclusions
 - The measurement time frame
 - The data source, such as patient reports, medical records, or administrative claims
+
+**Patient-centered versus proxy clinical outcome measure categories**
 
 | Outcome category | Subtypes | Examples and limitations |
 | --- | --- | --- |
@@ -229,6 +243,8 @@ Aligning care with the geriatric **5Ms** often delivers higher value than rigid 
 ### Improving quality and safety: implementation science
 
 Quality improvement has no universal cookbook because interventions are context-sensitive. Success relies on leadership support plus local internal and external factors. The **Consolidated Framework for Implementation Research (CFIR)** organizes these determinants into five domains. See <a href="?chapter=19#book-table-19-4">Table 19-4</a> for details.
+
+**CFIR implementation domains and key elements**
 
 | CFIR domain | Key elements |
 | --- | --- |
@@ -255,6 +271,8 @@ Shifting from error-prone administrative claims to validated **electronic clinic
 **Risk adjustment** statistically accounts for baseline health status and expected spending when setting benchmarks. Quality thresholds and risk adjustment solve distinct problems. Quality thresholds guard against stinting on beneficial care. Risk adjustment counters the incentive to "cherry-pick" healthier patients and avoid sicker ones.
 
 Risk-adjustment algorithms typically incorporate age, sex, and documented chronic conditions and complications. These models weight complex illness more heavily. Organizations serving sicker populations therefore receive higher expected-spending benchmarks. Documented clinical specificity directly affects both payment and performance scores.
+
+**Quality risk-adjustment limits and equity consequences**
 
 | Risk-adjustment limitation | Equity and integrity consequence |
 | --- | --- |

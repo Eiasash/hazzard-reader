@@ -17,6 +17,8 @@ Exposed subendothelial collagen, laminin, and microfibrils trigger platelet acti
 
 Alongside classic laboratory pathways, physiologic clotting occurs on cell surfaces in four overlapping phases. **Tissue factor (TF)** sits on monocytes, endothelial cells, and platelets. Activated factor VII (FVIIa) binds TF to form an extrinsic tenase complex.
 
+**Cell-based coagulation phases, key complexes, and primary actions**
+
 | Phase | Key factors / complexes | Primary action |
 | :--- | :--- | :--- |
 | Initiation | TF–FVIIa (extrinsic tenase) | Activates factor IX (FIX) and factor X (FX); activated FX (FXa) generates trace thrombin (factor IIa [FIIa]) from prothrombin (factor II [FII]) |
@@ -51,6 +53,8 @@ A targeted bleeding history distinguishes acquired from inherited causes. Always
 
 Initial screening measures platelet count, hemoglobin, hematocrit, **prothrombin time (PT)**, and activated partial thromboplastin time (aPTT). PT tests the extrinsic and common pathways (factors VII, X, V, II, and fibrinogen). It is most sensitive to factor VII deficiency. The aPTT tests the intrinsic and common pathways (factors II, V, VIII, IX, X, XI, XII, and fibrinogen).
 
+**Differential diagnosis of prolonged PT and aPTT patterns**
+
 | Test pattern | Common causes | Key clinical notes |
 | :--- | :--- | :--- |
 | Prolonged PT, normal aPTT | Vitamin K antagonist (VKA) use, dietary vitamin K deficiency, factor VII deficiency, early liver disease, early DIC | Dietary vitamin K deficiency is common in hospitalized older adults with poor intake |
@@ -77,6 +81,8 @@ Delayed diagnosis carries **mortality exceeding 20%**. Mixing studies fail to co
 
 Circulating platelets have a normal **lifespan of 7 to 10 days**. Thrombocytopenia in older adults falls into three mechanistic groups.
 
+**Mechanisms and common causes of thrombocytopenia**
+
 | Mechanism | Key causes |
 | :--- | :--- |
 | Decreased production | Vitamin B12 deficiency (up to 24%) and folate deficiency (up to 10%) in older adults; myelodysplastic syndromes (MDS; median age >65 years, rare <50); marrow failure (aplastic anemia, paroxysmal nocturnal hemoglobinuria [PNH]) or infiltration; drugs, alcohol, infection |
@@ -102,6 +108,8 @@ Secondary ITP arises from infections, autoimmune conditions, or immunodeficiency
 - Autoimmune or immunodeficiency conditions: SLE, APS, immunoglobulin A (IgA) deficiency, and common variable immunodeficiency (CVID)
 
 **DITP** is the most common cause of thrombocytopenia in older adults. It usually emerges within the first week after starting a culprit drug.
+
+**Drug-induced thrombocytopenia onset timing, mechanisms, and culprits**
 
 | Time from drug start | Mechanism | Classic culprits |
 | :--- | :--- | :--- |
@@ -148,6 +156,8 @@ In patients with a **first VTE episode**, recent hospitalization is the most com
 - Less common risks: APS, nephrotic syndrome, MPNs, HIT, and inherited thrombophilias
 
 **Virchow's triad** drives venous clotting through endothelial injury, venous stasis, and hypercoagulability. Venous stasis stems from immobility, varicosities, valve-cusp sinuses, or tumor compression. Incomplete DVT resolution and blood hyperviscosity (polycythemia or hypergammaglobulinemia) also slow flow.
+
+**Inherited thrombophilias, prevalence, VTE risk, and features**
 
 | Thrombophilia | Prevalence / VTE risk | Key clinical feature |
 | :--- | :--- | :--- |
@@ -197,6 +207,8 @@ When DVT is **likely (`≥2`)**, perform CUS first. If CUS is negative, measure 
 
 The **two-level Wells PE model** stratifies pretest probability before D-dimer or imaging. A score `≤4` (including exact 4) means PE unlikely, while `>4` means PE likely. Oxygen saturation is not part of the score.
 
+**Wells score clinical variables and points for pulmonary embolism**
+
 | Wells PE points | Clinical variables |
 | :--- | :--- |
 | 3.0 points each | Clinical signs or symptoms of DVT; alternative diagnosis less likely than PE |
@@ -223,6 +235,8 @@ Fixed-dose SC UFH (333 U/kg load, then 250 U/kg every 12 hours) is a less common
 
 Across VTE trials, **DOACs** outperform warfarin in adults aged ≥75 years. They reduced VTE recurrence (relative risk [RR] 0.55, 95% confidence interval [CI] 0.38–0.82). Major bleeding also fell (RR 0.39, 95% CI 0.17–0.90).
 
+**DOAC dosing regimens and renal considerations in acute VTE**
+
 | DOAC (class) | Acute VTE regimen | Renal / clinical notes |
 | :--- | :--- | :--- |
 | Apixaban (FXa inhibitor) | 10 mg twice daily × 7 d, then 5 mg twice daily | No parenteral lead-in; no renal dose adjustment in VTE table |
@@ -244,6 +258,8 @@ Anticoagulated older adults experience a **3% to 5%** annual major bleeding rate
 
 The **HAS-BLED** score estimates bleeding risk during anticoagulation. It assigns 1 point each for clinical risks and 1–2 points for organ dysfunction or exposures:
 
+**HAS-BLED bleeding risk factors and point values**
+
 | HAS-BLED points | Risk factors |
 | :--- | :--- |
 | 1 point each | Hypertension (`SBP >160 mm Hg`); stroke; bleeding history (hospitalization, hemoglobin drop `>2 g/dL` [`>20 g/L`], or transfusion); labile INR (time in therapeutic range [TTR] `<60%`); elder (`age >65`) |
@@ -255,6 +271,8 @@ Use bleeding scores to **correct modifiable risks rather than withhold anticoagu
 - Control blood pressure and evaluate fall risk
 - Consider a proton pump inhibitor (PPI) or histamine-2 receptor antagonist (H2RA) for prior GI bleeding
 - Refer to an anticoagulation clinic or switch labile VKA therapy to a DOAC
+
+**Anticoagulant reversal agents and key clinical notes**
 
 | Anticoagulant | Reversal agent | Key clinical note |
 | :--- | :--- | :--- |
@@ -268,6 +286,8 @@ Use bleeding scores to **correct modifiable risks rather than withhold anticoagu
 ### Primary VTE prophylaxis
 
 Evaluate every hospitalized older adult individually for VTE prophylaxis. In hospitalized medical patients, a **Padua Prediction Score `≥4`** indicates high VTE risk (32-fold higher incidence than `<4`).
+
+**Padua prediction score risk factors and point values**
 
 | Padua points | Risk factors |
 | :--- | :--- |
@@ -449,24 +469,17 @@ Mechanical prophylaxis uses intermittent pneumatic compression (IPC) or graduate
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch18">Ham's chapter 18: Anticoagulation</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Warfarin</strong></p>
-<ul>
-<li>Older adults usually need lower warfarin maintenance doses, typically <strong>2 to 5 mg</strong> daily. <span class="hams-cite">(Ham's p. 186)</span></li>
-<li>Differs from Hazzard: Ham's recommends a warfarin target international normalized ratio of <strong>2.0 to 2.5</strong> for patients over <strong>65</strong> (atrial fibrillation context), versus Hazzard's <strong>2.0–3.0</strong>. <span class="hams-cite">(Ham's p. 186)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>VTE epidemiology and diagnosis</strong></p>
-<ul>
-<li>Differs from Hazzard: Ham's cites general VTE incidence as <strong>1–2 per 1,000</strong>, versus Hazzard's <strong>2–3 per 1,000</strong>. <span class="hams-cite">(Ham's p. 184)</span></li>
-<li>Differs from Hazzard: Ham's favors computed tomographic angiography when noninvasive testing is negative with high suspicion, citing frequent indeterminate V/Q scans in older adults, versus Hazzard reserving V/Q for renal failure or contrast allergy. <span class="hams-cite">(Ham's p. 185)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>VTE treatment</strong></p>
-<ul>
-<li>For mild <strong>isolated distal DVT</strong> without extension risk factors, repeat imaging over <strong>2 weeks</strong> rather than anticoagulating. <span class="hams-cite">(Ham's p. 185)</span></li>
-<li>Differs from Hazzard: Beyond <strong>3 months</strong>, Ham's considers extended anticoagulation for VTE provoked by a <em>persistent</em> risk factor, whereas Hazzard limits extended therapy to unprovoked VTE. <span class="hams-cite">(Ham's p. 185)</span></li>
-<li>When bleeding risk precludes anticoagulation in VTE, an <strong>inferior vena cava filter</strong> can lower pulmonary embolism risk. <span class="hams-cite">(Ham's p. 185)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Perioperative anticoagulation</strong></p>
-<ul>
-<li>Most procedures can proceed on low-dose aspirin except <strong>central nervous system and spinal</strong> procedures. <span class="hams-cite">(Ham's p. 187)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Warfarin maintenance dose</td><td>Not specified</td><td>Older adults usually need lower doses, typically <strong>2 to 5 mg</strong> daily (Ham's p. 186)</td></tr>
+<tr><td>Warfarin target INR</td><td>Target INR <strong>2.0–3.0</strong></td><td>Target INR <strong>2.0 to 2.5</strong> for patients over <strong>65</strong> (atrial fibrillation context) (Ham's p. 186)</td></tr>
+<tr><td>General VTE incidence</td><td><strong>2–3 per 1,000</strong></td><td><strong>1–2 per 1,000</strong> (Ham's p. 184)</td></tr>
+<tr><td>Diagnostic imaging for VTE</td><td>Reserves V/Q scan for renal failure or contrast allergy</td><td>Favors computed tomographic angiography when noninvasive testing is negative with high suspicion; cites frequent indeterminate V/Q scans in older adults (Ham's p. 185)</td></tr>
+<tr><td>Isolated distal DVT</td><td>Not specified</td><td>For mild <strong>isolated distal DVT</strong> without extension risk factors, repeat imaging over <strong>2 weeks</strong> rather than anticoagulating (Ham's p. 185)</td></tr>
+<tr><td>Extended VTE anticoagulation</td><td>Limits extended therapy to unprovoked VTE</td><td>Beyond <strong>3 months</strong>, considers extended anticoagulation for VTE provoked by a <em>persistent</em> risk factor (Ham's p. 185)</td></tr>
+<tr><td>IVC filter in VTE</td><td>Not specified</td><td>When bleeding risk precludes anticoagulation, an <strong>inferior vena cava filter</strong> can lower pulmonary embolism risk (Ham's p. 185)</td></tr>
+<tr><td>Periprocedural low-dose aspirin</td><td>Not specified</td><td>Most procedures can proceed on low-dose aspirin except <strong>central nervous system and spinal</strong> procedures (Ham's p. 187)</td></tr>
+</tbody>
+</table>
 </div>

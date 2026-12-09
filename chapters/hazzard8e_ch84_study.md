@@ -21,6 +21,8 @@ Physiologic aging alters several GI functions (<a href="?chapter=84#book-figure-
 
 **Small intestine.** Small-bowel function stays largely preserved without severe mucosal damage or resection (<a href="?chapter=84#book-table-84-1">Table 84-1</a>). Iron deficiency or malnutrition therefore requires a disease cause, such as blood loss, rather than aging alone.
 
+**Age-related changes in small-bowel enzymes and epithelium**
+
 | Small-bowel feature | Age-related change |
 |---|---|
 | Epithelial regeneration and crypt proliferation | Increased (clinical implication uncertain) |
@@ -53,6 +55,8 @@ Key mucosal defenses fall with aging, while antigen presentation and Peyer patch
 ## Investigating lower GI symptoms in older adults
 
 **Age shifts the likely diagnosis.** Comorbidities, cognitive impairment, depression, and polypharmacy complicate history-taking, so subtle clues are easily missed. Disease probabilities shift with age (<a href="?chapter=84#book-table-84-4">Table 84-4</a>), guiding likelihood without excluding diagnoses. Physical exam findings and routine liver tests stay normal with aging, so abnormal results always warrant workup.
+
+**Lower GI symptom causes in younger versus older adults**
 
 | Symptom or finding | Typical younger cause | Typical older cause |
 |---|---|---|
@@ -202,6 +206,8 @@ Second-line options include mesalamine, sulfasalazine, immunomodulators, and ant
 
 Ulcerative colitis (UC) and Crohn disease peak bimodally in young adulthood and again between ages 60 and 70. Late-onset disease accounts for about 12% of UC and 16% of Crohn cases. New diarrhea, bleeding, anemia, or weight loss mimics ischemia and malignancy in older adults. Endoscopy and bowel imaging are therefore essential before diagnosing IBD (<a href="?chapter=84#book-table-84-9">Table 84-9</a>).
 
+**Crohn disease versus ulcerative colitis clinical and endoscopic features**
+
 | Feature | Crohn disease | Ulcerative colitis (UC) |
 |---|---|---|
 | Distribution | Any gastrointestinal segment; skip lesions; often spares rectum | Continuous from rectum; confined to colon |
@@ -225,6 +231,8 @@ Flexible sigmoidoscopy with biopsy usually suffices for diagnosis (<a href="?cha
 ### Drugs and their limits in older adults
 
 Medical therapy follows the same principles across ages, tailored for toxicity (<a href="?chapter=84#book-table-84-10">Table 84-10</a>). Topical aminosalicylates treat distal UC, though older patients struggling with enemas or suppositories may require oral therapy.
+
+**Inflammatory bowel disease medications, dosing, and older-adult cautions**
 
 | Drug / class | Dose | Key cautions in older adults |
 |---|---|---|
@@ -287,6 +295,8 @@ Defer colonoscopy acutely to avoid perforation. Perform gentle examination with 
 ### Severity and management
 
 Guidelines stratify CI into mild, moderate, or severe disease (<a href="?chapter=84#book-table-84-13">Table 84-13</a>). This staging guides fluid resuscitation, antibiotics, and surgical timing.
+
+**Colon ischemia severity staging criteria and management**
 
 | Stage | Criteria | Management |
 |---|---|---|
@@ -462,7 +472,7 @@ Past-exam questions linked to this chapter (2):
 
 <details class="study-self-check" data-check-key="84s:11"><summary>Which setting should raise suspicion for Ogilvie syndrome?</summary>
 
-<strong>Severe illness or pelvic/hip/knee/abdominal surgery</strong> causing acute distention without flatus or stool (e.g., stroke, MI, sepsis) in frail, constipated patients. (<a href="?chapter=87#p1362">Ch 87 p1362</a>)
+<strong>Severe illness or pelvic/hip/knee/abdominal surgery</strong> causing acute distention without flatus or stool (e.g. stroke, MI, sepsis) in frail, constipated patients. (<a href="?chapter=87#p1362">Ch 87 p1362</a>)
 
 </details>
 
@@ -526,19 +536,15 @@ Past-exam questions linked to this chapter (2):
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch45">Ham's chapter 45: Geriatric Gastroenterology: A Case-Based Approach</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Colorectal cancer screening and colonoscopy</strong></p>
-<ul>
-<li>Bowel-preparation harms in older adults include dehydration and electrolyte shifts that trigger arrhythmias, plus <strong>falls from bowel urgency</strong> and weakness. <span class="hams-cite">(Ham's p. 475)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Chronic diarrhea and microscopic colitis</strong></p>
-<ul>
-<li>Diarrhea affects <strong>5%–15%</strong> of community-dwelling and <strong>30%–50%</strong> of institutionalized older adults; ask about fecal incontinence, avoid sugary rehydration drinks, withhold empiric antibiotics first-line, and check stool calprotectin or lactoferrin. <span class="hams-cite">(Ham's p. 477–478)</span></li>
-<li>Sudden explosive watery diarrhea suggests <strong>microscopic colitis</strong>: refer for endoscopic biopsy rather than only stopping a proton pump inhibitor, treat with enteral budesonide, and deprescribe offending drugs. <span class="hams-cite">(Ham's p. 478)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Inflammatory bowel disease</strong></p>
-<ul>
-<li><strong>Differs from Hazzard:</strong> Ham's reports <strong>25%–30%</strong> of new inflammatory bowel disease (IBD) diagnoses occur after age 60, whereas Hazzard reports late-onset disease in <strong>12%</strong> of ulcerative colitis and <strong>16%</strong> of Crohn disease. <span class="hams-cite">(Ham's p. 478)</span></li>
-<li><strong>Differs from Hazzard:</strong> Ham's recommends <strong>biologics</strong> first-line for Crohn disease and advises against mesalamine, chronic corticosteroids, and routine antibiotics, whereas Hazzard lists aminosalicylates, corticosteroids, metronidazole, and ciprofloxacin as core Crohn therapies. <span class="hams-cite">(Ham's p. 478)</span></li>
-<li><strong>Differs from Hazzard:</strong> Ham's limits thiopurines and methotrexate to adjuncts and moves ulcerative colitis refractory to mesalamine and steroids to advanced therapies, whereas Hazzard recommends azathioprine or 6-mercaptopurine next. <span class="hams-cite">(Ham's p. 478)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Bowel-preparation harms</td><td>Not specified</td><td>Dehydration and electrolyte shifts trigger arrhythmias, plus <strong>falls from bowel urgency</strong> and weakness (Ham's p. 475)</td></tr>
+<tr><td>Diarrhea prevalence and workup</td><td>Not specified</td><td>Affects <strong>5%–15%</strong> of community-dwelling and <strong>30%–50%</strong> of institutionalized older adults; ask about fecal incontinence, avoid sugary rehydration drinks, withhold empiric antibiotics first-line, and check stool calprotectin or lactoferrin (Ham's p. 477–478)</td></tr>
+<tr><td>Microscopic colitis management</td><td>Not specified</td><td>Sudden explosive watery diarrhea suggests <strong>microscopic colitis</strong>: refer for endoscopic biopsy rather than only stopping a proton pump inhibitor, treat with enteral budesonide, and deprescribe offending drugs (Ham's p. 478)</td></tr>
+<tr><td>Late-onset IBD proportion</td><td>Late-onset disease accounts for ~<strong>12%</strong> of ulcerative colitis and <strong>16%</strong> of Crohn disease (p. 1306)</td><td><strong>25%–30%</strong> of new inflammatory bowel disease (IBD) diagnoses occur after age 60 (Ham's p. 478)</td></tr>
+<tr><td>Crohn disease first-line therapy</td><td>Lists aminosalicylates (sulfasalazine, mesalamine), corticosteroids, metronidazole, and ciprofloxacin as core therapies (p. 1307)</td><td>Recommends <strong>biologics</strong> first-line; advises against mesalamine, chronic corticosteroids, and routine antibiotics (Ham's p. 478)</td></tr>
+<tr><td>Refractory ulcerative colitis escalation</td><td>Recommends azathioprine or 6-mercaptopurine next when unresponsive to aminosalicylates (p. 1308)</td><td>Limits thiopurines and methotrexate to adjuncts; moves disease refractory to mesalamine and steroids to advanced therapies (Ham's p. 478)</td></tr>
+</tbody>
+</table>
 </div>

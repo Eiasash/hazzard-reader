@@ -10,6 +10,8 @@ Elder mistreatment — physical, sexual or psychological abuse, neglect, abandon
 
 The Roadmap covers physical, sexual, or psychological abuse, neglect, abandonment, and financial exploitation. It applies in any setting involving a trust relationship or targeting age or disability. Multiple forms frequently coexist in the same household (<a href="?chapter=48#book-table-48-1">Table 48-1</a>).
 
+**Elder mistreatment categories, definitions, and typical examples**
+
 | Category | Definition and typical examples |
 |---|---|
 | Physical abuse | Violence that may cause pain, injury, impairment, or disease: pushing, striking, slapping, force-feeding, improper positioning, misuse of restraints or medications, or sexual coercion |
@@ -56,11 +58,13 @@ Victim disability relates inconsistently to mistreatment. Instead, **perpetrator
 - Shared living arrangements and social isolation
 - External stress and prior family violence
 
-<p class="section-sources">Sources: <a href="?chapter=48#p720">Hazzard p. 720–722</a> (<a href="?chapter=48#book-table-48-2">Table 48-2</a>); <a href="https://pubmed.ncbi.nlm.nih.gov/28104184/">Yon et al., Lancet Glob Health, 2017</a></p>
+<p class="section-sources">Sources: <a href="?chapter=48#p720">Hazzard p. 720–722</a> (<a href="?chapter=48#book-table-48-2">Table 48-2</a>); <a href="https://pubmed.ncbi.nlm.nih.gov/28104184/">Yon et al. Lancet Glob Health, 2017</a></p>
 
 ## Why it happens: three theories
 
 **The underlying mechanism guides the clinical intervention.** Three theories may explain why mistreatment occurs, and identifying the primary driver shapes the support plan.
+
+**Core explanatory theories and mechanisms of elder mistreatment**
 
 | Theory | Core mechanism |
 |---|---|
@@ -93,6 +97,8 @@ Legally adjudicated abuse victims differ sharply from older fallers. Laboratory 
 - Rhabdomyolysis and temperature extremes
 - Toxicology screen findings
 
+**Injury patterns distinguishing elder abuse from accidental falls**
+
 | Injury pattern | Abuse victims | Older fallers |
 |---|---|---|
 | Left cheek or zygoma | 22% | 3% |
@@ -103,6 +109,8 @@ Legally adjudicated abuse victims differ sharply from older fallers. Laboratory 
 ### Screening with the EASI
 
 **The Elder Abuse Suspicion Index (EASI) raises suspicion but cannot exclude mistreatment.** It was validated in 953 cognitively intact primary-care patients aged 65 or older. Participants had Mini-Mental State Examination (MMSE) scores of 24 or higher, yielding sensitivity 0.47 and specificity 0.75. Question 1 establishes dependence, and any "yes" on questions 2–6 prompts concern (<a href="?chapter=48#ch48-easi">Figure 48-1</a>).
+
+**Elder Abuse Suspicion Index (EASI) screening questions**
 
 | EASI question (past 12 months) | Focus |
 |---|---|
@@ -123,6 +131,8 @@ Interviewing the suspected abuser is delicate and potentially dangerous. An empa
 
 A structured assessment covers history, behavior, physical findings, and labs (<a href="?chapter=48#ch48-assessment">Table 48-3</a>). Always ask permission before touching the patient, and avoid forcing repeated retellings.
 
+**Clinical history and exam findings in elder mistreatment**
+
 | Domain | Key findings and evaluation |
 |---|---|
 | History | Ask patient separately about violence, restraints, neglect, ADL dependence, and designated caregiver; ask caregiver about stress, illness understanding, and injury explanations |
@@ -138,7 +148,7 @@ A structured assessment covers history, behavior, physical findings, and labs (<
 
 Suppose a dehydrated patient with dementia arrives with hypernatremia, renal impairment, and hyperglycemia. Improved alertness after fluids does not resolve safety concerns. Reassess the patient directly and record who supplied each piece of history. Separate medical disposition from protection and mandatory reporting.
 
-<p class="section-sources">Sources: <a href="?chapter=48#p722">Hazzard p. 722–725</a> (<a href="?chapter=48#ch48-missed-care">missed care</a>, <a href="?chapter=48#ch48-easi">Figure 48-1</a>, <a href="?chapter=48#ch48-interview">interview</a>, <a href="?chapter=48#ch48-assessment">Table 48-3</a>); <a href="?chapter=15#p213">Hazzard ch. 15, p. 213</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/19558476/">Wiglesworth et al., 2009</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/32534832/">Rosen et al., 2020</a>; <a href="https://www.gov.il/BlobFolder/reports/preventing-elder-abuse-in-hospitals-and-hmo-training-manual/he/files_tutorials_preventing-elder-abuse-in-hospitals-and-hmo-training-manual_preventing-elder-abuse-in-hospitals-and-hmo-training-manual-d5.pdf#page=2">MoH training manual</a></p>
+<p class="section-sources">Sources: <a href="?chapter=48#p722">Hazzard p. 722–725</a> (<a href="?chapter=48#ch48-missed-care">missed care</a>, <a href="?chapter=48#ch48-easi">Figure 48-1</a>, <a href="?chapter=48#ch48-interview">interview</a>, <a href="?chapter=48#ch48-assessment">Table 48-3</a>); <a href="?chapter=15#p213">Hazzard ch. 15, p. 213</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/19558476/">Wiglesworth et al. 2009</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/32534832/">Rosen et al. 2020</a>; <a href="https://www.gov.il/BlobFolder/reports/preventing-elder-abuse-in-hospitals-and-hmo-training-manual/he/files_tutorials_preventing-elder-abuse-in-hospitals-and-hmo-training-manual_preventing-elder-abuse-in-hospitals-and-hmo-training-manual-d5.pdf#page=2">MoH training manual</a></p>
 
 ## Management: safety, capacity and support
 
@@ -154,6 +164,8 @@ Mistreatment increases ED visits, hospitalizations, dementia, depression, and nu
 ### Safety first
 
 **Victim safety is the immediate priority in every confirmed case.** Assess acute danger first, and build a safety plan even without immediate threat. If the perpetrator becomes violent, call police or use shelters, ED evaluation, hospital admission, or respite care. For a capable patient staying home, <a href="?chapter=48#ch48-safety-plan">Table 48-4</a> outlines a three-phase safety plan.
+
+**Safety planning actions before, during, and after abuse**
 
 | Phase | Key safety actions |
 |---|---|
@@ -177,6 +189,8 @@ Trauma-informed care maximizes patient control and limits re-traumatization. Emp
 
 **Israeli law mandates reporting suspected mistreatment of helpless older adults.** MoH Circular 22/03 estimates 3%–8% of older Israelis (20,000–50,000) face mistreatment, mostly in family trust or care settings. Under Penal Law 368A and 368D, clinicians must report suspected neglect, assault, or abuse promptly. This applies when a responsible person (*achrai*) mistreats a helpless person (*hasar yesha*).
 
+**Israeli Penal Law duties and definitions for elder mistreatment**
+
 | Israeli legal provision | Core definition and clinical duty |
 |---|---|
 | Helpless person (*hasar yesha*, Penal Law 368A) | Person unable to meet living, health, or safety needs due to age, illness, or physical, mental, or cognitive disability |
@@ -187,7 +201,7 @@ Trauma-informed care maximizes patient control and limits re-traumatization. Emp
 
 The social worker forwards the report with a recommendation to the police. Police consult the social worker first unless immediate action is urgent. Hospitals must not discharge suspected victims until a safe plan is secured.
 
-<p class="section-sources">Sources: <a href="?chapter=48#p723">Hazzard p. 723–725</a> (<a href="?chapter=48#ch48-safety-plan">Table 48-4</a>, <a href="?chapter=48#ch48-capacity">capacity</a>); <a href="https://pubmed.ncbi.nlm.nih.gov/9701077/">Lachs et al., JAMA, 1998</a>; Israeli Penal Law 1977 (Sections 337, 362, 368A–368D, Amendment 152); MoH Circular 22/03 (2003); Public Health Regulations (1975); Protected Persons Law (1966); Prevention of Family Violence Law (1991); Legal Capacity and Guardianship Law (1962)</p>
+<p class="section-sources">Sources: <a href="?chapter=48#p723">Hazzard p. 723–725</a> (<a href="?chapter=48#ch48-safety-plan">Table 48-4</a>, <a href="?chapter=48#ch48-capacity">capacity</a>); <a href="https://pubmed.ncbi.nlm.nih.gov/9701077/">Lachs et al. JAMA, 1998</a>; Israeli Penal Law 1977 (Sections 337, 362, 368A–368D, Amendment 152); MoH Circular 22/03 (2003); Public Health Regulations (1975); Protected Persons Law (1966); Prevention of Family Violence Law (1991); Legal Capacity and Guardianship Law (1962)</p>
 
 ## Mistreatment in long-term care
 
@@ -197,11 +211,11 @@ Over 50% of nursing aides report being hit by a resident in the past year. Assau
 
 > **Current data: resident-to-resident mistreatment.** A 1-month study followed 2,011 residents across 10 nursing homes. Overall, 20.2% experienced at least one mistreatment event (verbal 9.1%, physical 5.2%, sexual 0.6%).
 
-<p class="section-sources">Sources: <a href="?chapter=48#p725">Hazzard p. 725–726</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/27295575/">Lachs et al., Ann Intern Med, 2016</a></p>
+<p class="section-sources">Sources: <a href="?chapter=48#p725">Hazzard p. 725–726</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/27295575/">Lachs et al. Ann Intern Med, 2016</a></p>
 
 ## Book quirks
 
-- On p. 722, the book's sentence comparing maxillofacial, dental, or neck injuries without extremity trauma in abuse victims versus fallers is garbled; the original study (Rosen et al., 2020) reports 50% versus 8%.
+- On p. 722, the book's sentence comparing maxillofacial, dental, or neck injuries without extremity trauma in abuse victims versus fallers is garbled; the original study (Rosen et al. 2020) reports 50% versus 8%.
 - On p. 722, the text states that a 'yes' to any of the six Elder Abuse Suspicion Index (EASI) questions raises suspicion, whereas Figure 48-1 (p. 723) and the tool's authors score only questions 2 through 6.
 
 ## Key numbers
@@ -383,20 +397,15 @@ Over 50% of nursing aides report being hit by a resident in the past year. Assau
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch25">Ham's chapter 25: Elder Mistreatment</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Frequency and risk</strong></p>
-<ul>
-<li>Differs from Hazzard: Ham's puts yearly community mistreatment at <strong>5%–15%</strong> (higher in facilities), versus Hazzard's up to <strong>10%</strong>. <span class="hams-cite">(Ham's p. 253)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Finding it in primary care</strong></p>
-<ul>
-<li>Red flags include unfilled prescriptions (financial exploitation), early opioid or benzodiazepine refill requests (diversion), doctor shopping, and delayed care. <span class="hams-cite">(Ham's p. 254)</span></li>
-<li>On video visits, verify privacy off camera; universal education (an <em>Aging with Respect</em> card) outperforms screening. Quickly inspect back, buttocks, feet, and mouth. <span class="hams-cite">(Ham's p. 255)</span></li>
-<li>New genitourinary symptoms in dementia or facilities suggest sexual abuse; send trauma or bleeding for forensic examination. Upper rib, skull, or sternal fractures warrant calling the radiologist. <span class="hams-cite">(Ham's p. 256)</span></li>
-<li>Sodium above <strong>165</strong> strongly suggests neglect (exclude diabetes insipidus); low albumin, anemia, and raised urea-to-creatinine ratio support it. A new sexually transmitted infection warrants concern; toxicology detects unprescribed sedatives or missing opioids. <span class="hams-cite">(Ham's p. 257)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Acting on it</strong></p>
-<ul>
-<li>Agree on dated safety goals (new proxy, bedroom lock, follow-up within <strong>3 months</strong> with a trusted relative); admit via the emergency department for safety even without acute illness. <span class="hams-cite">(Ham's p. 257)</span></li>
-<li>Document injury size, site, healing stage, mechanism fit, consent photos, and exact patient quotes (avoid <em>alleges</em>); verify caregiver skills by teach-back. <span class="hams-cite">(Ham's p. 258)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Community mistreatment prevalence</td><td>Up to <strong>10%</strong> yearly in community-dwelling older adults (p. 720)</td><td><strong>5%–15%</strong> yearly in community (higher in facilities) (Ham's p. 253)</td></tr>
+<tr><td>Prescription & care red flags</td><td>Not specified</td><td>Unfilled prescriptions (financial exploitation), early opioid or benzodiazepine refill requests (diversion), doctor shopping, delayed care (Ham's p. 254)</td></tr>
+<tr><td>Screening, privacy & exam</td><td>Not specified</td><td>On video visits, verify off-camera privacy; universal education (<em>Aging with Respect</em> card) outperforms screening; quickly inspect back, buttocks, feet, mouth (Ham's p. 255)</td></tr>
+<tr><td>Sexual abuse & fracture clues</td><td>Not specified</td><td>New genitourinary symptoms in dementia or facilities suggest sexual abuse; send trauma or bleeding for forensic examination; call radiologist for upper rib, skull, or sternal fractures (Ham's p. 256)</td></tr>
+<tr><td>Laboratory & toxicology clues</td><td>Not specified</td><td>Sodium above <strong>165</strong> strongly suggests neglect (exclude diabetes insipidus); low albumin, anemia, raised urea-to-creatinine ratio support it; new sexually transmitted infection warrants concern; toxicology detects unprescribed sedatives or missing opioids (Ham's p. 257)</td></tr>
+<tr><td>Safety planning & admission</td><td>Not specified</td><td>Agree on dated safety goals (new proxy, bedroom lock, follow-up within <strong>3 months</strong> with a trusted relative); admit via emergency department for safety even without acute illness (Ham's p. 257)</td></tr>
+</tbody>
+</table>
 </div>

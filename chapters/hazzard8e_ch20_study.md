@@ -16,6 +16,8 @@ Social workers serve older adults across medical, residential, and community set
 - Group work
 - Inter-agency coordination
 
+**Preferred person-centered terms across care settings**
+
 | Setting | Preferred term | Ethos |
 | --- | --- | --- |
 | Formal medical settings (hospitals) | **Patient** | Clinical care focus |
@@ -38,6 +40,8 @@ Assess informal helpers such as relatives, neighbors, and friends. Clarify whom 
 Geriatric social work spans two main domains: **direct service provision** and linkage roles (<a href="?chapter=20#book-table-20-1">Table 20-1</a>). In direct service, social workers meet face to face as caseworkers, therapists, group workers, or educators. Individual casework and counseling address mental health concerns alongside practical difficulties in housing, finances, or relationships. Emotional distress after loss often coexists with these concrete barriers.
 
 Therapy engages individuals, partners, and families facing relational or caregiving strain. Examples include grandparents raising grandchildren and families adjusting to a parent with dementia. Older couples also manage marital and financial strain from debilitating illness.
+
+**Geriatric social work group formats and targets**
 
 | Group format | Target population | Primary focus |
 | --- | --- | --- |
@@ -152,6 +156,8 @@ During **discharge planning**, social workers assess key factors before sending 
 
 Hospice and palliative social workers practice across hospitals, nursing homes, assisted living, outpatient clinics, residential hospices, and private homes. Core services include psychosocial support, advocating for patient wishes, activating social supports, and locating resources (<a href="?chapter=20#book-table-20-3">Table 20-3</a>). They also facilitate transitions between levels of care. Four hospice settings match differing patient needs:
 
+**Hospice care settings, staffing, and patient fit**
+
 | Hospice setting | Staffing and access | Typical patient fit |
 | --- | --- | --- |
 | **Home** | Relies on independent function or caregiver support; assess fears like overnight symptom control | Preferred by most patients (**80%** endorse wishing to die at home) |
@@ -230,6 +236,8 @@ Elder mistreatment frequently comes to light in healthcare settings. A global me
 - Physical abuse: 2.6%
 - Sexual abuse: 0.9%
 
+**Elder abuse and neglect categories with warning signs**
+
 | Category | Clinical warning signs and notes |
 | --- | --- |
 | **Neglect (and self-neglect)** | Pressure wounds, poor medical care access, inadequate nutrition, poor hygiene, and unsanitary housing; includes self-neglect, caregiver neglect, or institutional negligence |
@@ -264,6 +272,8 @@ Support adapts to disease stage. In **early-stage dementia**, social workers sup
 
 Anxiety and depression are the most common mental health conditions in older adults. Individuals with **severe and persistent mental health conditions** need specialized interdisciplinary planning (<a href="?chapter=20#book-table-20-5">Table 20-5</a>). That team should include a social worker, especially when independent living is threatened.
 
+**Late-life mental health conditions, prevalence, and risks**
+
 | Condition | Prevalence and risk factors | Key clinical and social work notes |
 | --- | --- | --- |
 | **Depression** | **5%** overall (up to **44%** if homebound or isolated); risks: poverty, poor health, prior depression, low cognition, spousal loss | Older adults endorse more cognitive and affective concerns; previously treated patients tend to respond better |
@@ -293,7 +303,7 @@ Medication interactions pose major risks in older adults. Three pharmacologic ha
 
 Social workers identify concrete exposures and harms. They explore the pain, isolation, or grief driving use so the underlying symptom is not dismissed. They also coordinate treatment with the medical team. For older adults unaware that drinking or medication use is hazardous, they deliver **educational interventions**.
 
-<p class="section-sources">Sources: <a href="?chapter=20#p283">Hazzard p. 283–285</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/28104184/">Yon et al., Lancet Global Health, 2017</a>; Harrison 22e, p. 3895</p>
+<p class="section-sources">Sources: <a href="?chapter=20#p283">Hazzard p. 283–285</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/28104184/">Yon et al. Lancet Global Health, 2017</a>; Harrison 22e, p. 3895</p>
 
 ## Evolving team-based care models
 

@@ -49,6 +49,8 @@ Older adults lose teeth from dental caries and periodontal disease, **not aging 
 
 The periodontal ligament and alveolar bone anchor each tooth around central nonmineralized dental pulp. This pulp contains vessels, nerves, lymphatics, and stem cells. Three mineralized layers surround the pulp and decline in hardness from the crown inward.
 
+**Tooth layer mineralization and caries vulnerability comparison**
+
 | Tooth layer | Mineralization and vulnerability |
 | :--- | :--- |
 | Enamel | About 95% hydroxyapatite; hardest outer crown layer |
@@ -99,6 +101,8 @@ In nursing-home trials, professional oral care reduced 24-month pneumonia mortal
 
 Hazzard groups five antimicrobial or anticollagenase drugs as periodontal treatments. Chlorhexidine rinse commonly stains teeth, increases calculus, and alters taste. Subantimicrobial doxycycline can be given for up to 9 months.
 
+**Periodontal antimicrobial drugs, dosing regimens, and clinical notes**
+
 | Periodontal drug (Hazzard) | Regimen and key note |
 | :--- | :--- |
 | Chlorhexidine 0.12% rinse | 15 mL twice daily for 30 seconds, expectorated |
@@ -111,7 +115,7 @@ Postsurgical healing is slower in older adults, but long-term outcomes match you
 
 > Current practice (not the book): Subgingival minocycline microspheres and subantimicrobial doxycycline (20 mg twice daily) are periodontitis adjuncts. Chlorhexidine 0.12% rinse treats gingivitis only. Systemic clindamycin and metronidazole are not routine; clindamycin carries substantial *Clostridioides difficile* risk.
 
-<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p456">pp. 456–457</a>; Harrison 22e, pp. 260–261, 267, 1082, 1086; <a href="https://pubmed.ncbi.nlm.nih.gov/29926952/">Tonetti et al., 2018</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/36383760/">Cao et al., Cochrane 2022</a>; Peridex, Arestin, and doxycycline prescribing information.</p>
+<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p456">pp. 456–457</a>; Harrison 22e, pp. 260–261, 267, 1082, 1086; <a href="https://pubmed.ncbi.nlm.nih.gov/29926952/">Tonetti et al. 2018</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/36383760/">Cao et al. Cochrane 2022</a>; Peridex, Arestin, and doxycycline prescribing information.</p>
 
 ## Salivary glands, hypofunction, and xerostomia
 
@@ -125,6 +129,8 @@ Evaluate for Sjögren disease when dry eyes or mouth persist **longer than 3 mon
 - Accelerated caries, tooth loss, and candidiasis
 - Mucosal cracking, dysphagia, and speaking fatigue
 - Altered taste and denture instability
+
+**Causes and diagnostic thresholds for salivary gland hypofunction**
 
 | Category | Key examples or diagnostic thresholds |
 | :--- | :--- |
@@ -199,6 +205,8 @@ In a northern Israeli cohort of 328 bullous pemphigoid patients, 17.1% had mucos
 
 Reserve immunomodulators for confirmed immunologic disease rather than unexplained solitary ulcers or denture trauma. Always monitor treated patients for secondary oral candidiasis.
 
+**Topical, rinse, and systemic therapies for oral mucosal lesions**
+
 | Formulation | Agents and dosing | Administration notes |
 | :--- | :--- | :--- |
 | Topical corticosteroid gels | Fluocinonide 0.05%, triamcinolone acetonide 0.1%, or clobetasol propionate 0.05% | Apply 3 times daily and at bedtime; custom tray for gingiva; can mix 1:1 with orabase |
@@ -241,6 +249,8 @@ Four main barriers block professional dental care: finances, perceived need, phy
 
 Under Israel's National Health Insurance Law, residents aged **72 years and older** receive broad dental coverage through health maintenance organizations. Benefits include preventive, restorative, and prosthetic care, plus dental preparation before oncology or oncologic antiresorptive therapy.
 
+**Dental coverage tiers and included services for age 72+**
+
 | Coverage tier | Included services and limits |
 | :--- | :--- |
 | No copayment (age 72+) | Annual periodic exam with counseling and treatment plan; pair of bitewing radiographs; scaling once every 6 months; first 4 denture adjustment visits |
@@ -267,6 +277,8 @@ Do not routinely interrupt therapeutic warfarin, low-dose aspirin (81 to 325 mg)
 Hazzard notes that antibiotic premedication is often considered for endocarditis risk, autoimmune disease, chemotherapy, joint replacements, or heart murmurs. However, current guidelines substantially restrict routine antibiotic prophylaxis.
 
 > Current practice (not the book): Endocarditis prophylaxis applies only to highest-risk cardiac conditions undergoing gingival, periapical, or mucosal perforation procedures, not routine murmurs. Use amoxicillin 2 g and never clindamycin. Routine prophylaxis is not recommended for prosthetic joints.
+
+**Endocarditis antibiotic prophylaxis criteria and dental regimens**
 
 | Prophylaxis element | Specific criteria or regimen |
 | :--- | :--- |

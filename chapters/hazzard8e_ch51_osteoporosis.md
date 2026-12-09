@@ -35,7 +35,7 @@ Primary or idiopathic osteoporosis has been historically classified as postmenop
 
 ![Table 51-1](hazzard8e_ch51_table51-1_p760.webp)
 
-> *Table 51-1 reproduced as a page image (printed p. 760) — the grid did not extract reliably as text for this fast build.*
+> *Table 51-1 (p. 760).*
 
 > *[sic — The osteopenia cell prints “≤1 but >−2.5”, with a missing minus sign in the upper boundary. Low bone mass has a T-score below −1.0 and above −2.5.]* [DXA practice guideline, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11732917/).
 
@@ -105,7 +105,7 @@ RANKL is mainly a cytoplasmic membrane-bound molecule; to a lesser extent, it is
 
 ![Table 51-2](hazzard8e_ch51_table51-2_p764.webp)
 
-> *Table 51-2 — Local factors regulating bone cell interaction and activity. Reproduced as a page image (printed p. 764) — the grid did not extract reliably as text for this fast build.*
+> *Table 51-2 — Local factors regulating bone cell interaction and activity (p. 764).*
 
 ## Genetics
 
@@ -207,7 +207,7 @@ In most cases, secondary osteoporosis can be either prevented or treated if susp
 
 ![Table 51-3](hazzard8e_ch51_table51-3_p769.webp)
 
-> *Table 51-3 — Recommendations for evaluation of secondary causes of osteoporosis. Reproduced as a page image (printed p. 769) — the grid did not extract reliably as text for this fast build.*
+> *Table 51-3 — Recommendations for evaluation of secondary causes of osteoporosis (p. 769).*
 
 ![Table 51-4](hazzard8e_ch51_table51-4_p769.webp)
 
@@ -308,13 +308,13 @@ Bisphosphonates decrease bone resorption by inhibiting osteoclast action and sur
 
 ![Table 51-5](hazzard8e_ch51_table51-5_p774.webp)
 
-> *Table 51-5 reproduced as a page image (printed p. 774) — the grid did not extract reliably as text for this fast build.*
+> *Table 51-5 (p. 774).*
 
 <a id="p775"></a>**[p. 775]**
 
 ![Table 51-5 continued](hazzard8e_ch51_table51-5b_p775.webp)
 
-> *Table 51-5 (continued) — Pharmacologic agents for the treatment of osteoporosis: hormone replacement therapy and SERMs (raloxifene, bazedoxifene). Reproduced as a page image (printed p. 775) — the grid did not extract reliably as text for this fast build. (Reproduced with permission from Zanker J, Duque G. Osteoporosis in Older Persons: old and New Players. J Am Geriatr Soc. 2019;67(4):831–840.)*
+> *Table 51-5 (continued) — Pharmacologic agents for the treatment of osteoporosis: hormone replacement therapy and SERMs (raloxifene, bazedoxifene) (p. 775). (Reproduced with permission from Zanker J, Duque G. Osteoporosis in Older Persons: old and New Players. J Am Geriatr Soc. 2019;67(4):831–840.)*
 
 Additionally, a subanalysis showed a decrease in the risk of nonvertebral fractures in those with femoral neck BMD ≤ −2.5. Alendronate treatment was equally effective in those ≤ 75 and those > 75 and reduced the risk of vertebral fracture by 51% and 38%, respectively after 12 months. There was not enough power to conduct subgroup analyses to determine if alendronate prevented hip fracture in older people (aged ≥ 75). The time to therapeutic benefit for alendronate in individuals ≥ 70 was calculated to be 8 months. Therefore, limited life expectancy in older and frail people should not delay the clinical decision to commence treatment. Furthermore, in a study of older women with osteoporosis living in residential aged care, alendronate treatment for 2 years was well tolerated and increased BMD at all sites.
 

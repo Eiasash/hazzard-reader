@@ -20,6 +20,8 @@ Clinicians hold deep expertise in their own fields. However, professions differ 
 
 High-functioning teams excel across two pillars: operational function and team relationships. Neglecting either pillar undermines coordinated patient care.
 
+**Core attributes of effective interprofessional healthcare teams**
+
 | Team pillar | Core attributes |
 | :--- | :--- |
 | Function (effectiveness) | Shared purpose and methods, clear roles, routine meetings, clear communication, and timely action on clinical information |
@@ -34,6 +36,8 @@ High-functioning teams excel across two pillars: operational function and team r
 ### Shifting from disease to function across handoffs
 
 An AFHS delivers the **4Ms as an integrated set** across every setting (<a href="?chapter=12#book-figure-12-2">Figure 12-2</a>). Implementing them together shifts focus from isolated diseases to function, wellness, and capabilities. It also reduces team cognitive load and prevents contradictory care plans.
+
+**Core clinical practices of the 4Ms framework**
 
 | Element | Core clinical practice across settings |
 | :--- | :--- |
@@ -79,6 +83,8 @@ In a large university hospital randomized controlled trial (RCT), trained facili
 ### Culturally appropriate conversations
 
 Language barriers, low literacy, distrust, past trauma, and cultural norms can derail goal discussions. <a href="?chapter=12#book-table-12-1">Table 12-1</a> outlines a **10-point checklist** for culturally appropriate What Matters conversations.
+
+**Culturally sensitive communication checklist for older adults**
 
 | Checklist domain | Recommended clinical approach |
 | :--- | :--- |
@@ -130,6 +136,8 @@ In the D-PRESCRIBE trial, educating patients and prescribers stopped target drug
 
 Mentation addresses mood and memory by targeting **dementia, delirium, and depression** across every care setting. Their time course guides immediate action, and more than one condition can coexist in the same patient.
 
+**Delirium, dementia, and depression features and priorities**
+
 | Condition | Time course and core features | Immediate clinical priority |
 | :--- | :--- | :--- |
 | Delirium | Acute hours to days; fluctuating inattention and altered awareness | Urgent search for reversible medical or drug precipitants |
@@ -137,6 +145,8 @@ Mentation addresses mood and memory by targeting **dementia, delirium, and depre
 | Depression | Persistent low mood or loss of interest; may follow grief | Structured screening, fuller assessment, and follow-up care |
 
 Dementia becomes more common with age but is not normal aging. **Person-centered care (PCC)** significantly improves overall quality of life and neuropsychiatric symptoms. A meta-analysis of randomized trials favored PCC for reducing agitation and its severity. <a href="?chapter=12#book-table-12-2">Table 12-2</a> outlines the six Alzheimer's Association fundamentals for dementia care.
+
+**Three fundamental practices for person-centered dementia care**
 
 | Fundamental | Care practice |
 | :--- | :--- |
@@ -198,6 +208,8 @@ Hartford Hospital launched **Actions to enhance Delirium Assessment Prevention a
 The pathway paired initial delirium screening with three-times-daily rescreening and a quality registry. Targeted activities addressed mobilization, nutrition, sleep, and cognitive connection. Screening alone did not help; positive screens triggered active multidisciplinary responses.
 
 Institutional data from July 2015 to June 2016 highlight the severe clinical toll of delirium (<a href="?chapter=12#book-table-12-3">Table 12-3</a>). Compared with unaffected stays, delirium tripled length of stay and sharply lowered home discharge.
+
+**Hospital outcomes comparing patients with and without delirium**
 
 | Outcome (July 2015–June 2016) | With delirium | Without delirium |
 | :--- | :--- | :--- |

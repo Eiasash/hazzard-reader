@@ -158,7 +158,7 @@ A variety of interventions are available to treat physical impairments and disab
 
 ![Table 55-4](hazzard8e_ch55_table55-4_p823.webp)
 
-> *Table 55-4 — Rehabilitation team members, typical roles, and methods used for evaluation and treatment. Reproduced as a page image (printed p. 823).*
+> *Table 55-4 — Rehabilitation team members, typical roles, and methods used for evaluation and treatment (p. 823).*
 
 | Team member | Primary methods of evaluation and treatment |
 | --- | --- |
@@ -259,7 +259,7 @@ Prescribing a wheelchair for use is an important decision, and the advantages an
 
 ![Table 55-5](hazzard8e_ch55_table55-5_p828.webp)
 
-> *Table 55-5 — Key features and clinical situations where ambulatory devices might be beneficial. Reproduced as a page image (printed p. 828).*
+> *Table 55-5 — Key features and clinical situations where ambulatory devices might be beneficial (p. 828).*
 
 | Ambulatory device | Support provided | Device benefits | Device drawbacks | Clinical situations where device might be beneficial |
 | --- | --- | --- | --- | --- |

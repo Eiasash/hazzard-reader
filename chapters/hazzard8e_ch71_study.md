@@ -16,6 +16,8 @@ In a systematic review, **61%–91%** of older adults wanted physicians to start
 
 Four recurring clinician barriers explain much of this gap. Each has a practical remedy:
 
+**Comparison of Barrier, Practical solution**
+
 | Barrier | Practical solution |
 | --- | --- |
 | Time constraints | Reserve dedicated visits for goals-of-care (GOC) and ACP talks. Work iteratively in small chunks and use reflection tools such as prepareforyourcare.org. |
@@ -35,11 +37,13 @@ In advanced cancer (332 dyads), EOL talks reshaped care near death. These conver
 
 Therefore, American Society of Clinical Oncology (ASCO) guidelines recommend early interdisciplinary specialist palliative care. Clinicians should provide it alongside active disease-directed therapy and caregiver support.
 
-<p class="section-sources">Sources: <a href="?chapter=71#p1089">Hazzard p. 1089–1090</a>; Sudore et al., 2017 Delphi; Bernacki &amp; Block, <em>JAMA Intern Med</em> 2014; Tulsky et al., <em>Ann Intern Med</em> 1998 (56 visits, 5.6 min); Wright et al., <em>JAMA</em> 2008; ASCO 2024; prepareforyourcare.org; www.vitaltalk.org; eprognosis.ucsf.edu.</p>
+<p class="section-sources">Sources: <a href="?chapter=71#p1089">Hazzard p. 1089–1090</a>; Sudore et al. 2017 Delphi; Bernacki &amp; Block, <em>JAMA Intern Med</em> 2014; Tulsky et al. <em>Ann Intern Med</em> 1998 (56 visits, 5.6 min); Wright et al. <em>JAMA</em> 2008; ASCO 2024; prepareforyourcare.org; www.vitaltalk.org; eprognosis.ucsf.edu.</p>
 
 ## Six-step approach to serious-illness communication
 
 Priorities shift as serious illness evolves. Clinicians can adapt one flexible six-step structure across visits. It fits GOC talks, prognostication, ACP, and transitions to comfort care or hospice.
+
+**Six-step clinical approach to serious-illness communication**
 
 | Step | Key clinical actions |
 | --- | --- |
@@ -55,6 +59,8 @@ Start Step 2 by checking what the patient understands. *"Just so we're on the sa
 In Step 3, **ASK–TELL–ASK** pairs that baseline check (first ASK) with brief, jargon-free facts (TELL). The second ASK verifies comprehension and repeats as needed. *"To make sure I was explaining things clearly, can you summarize what I just said?"*
 
 Emotional reactions require empathy before clinical problem-solving. Use **NURSE** statements alongside attentive nonverbal cues to validate feelings and sustain trust.
+
+**NURSE empathic communication elements with clinical examples**
 
 | Element | Clinical example |
 | --- | --- |
@@ -89,6 +95,8 @@ When advanced dementia or acute delirium precludes independent choice, structure
 
 In the last 3 months of life, **proxy prognostic understanding lowered burdensome interventions**. The adjusted OR was 0.12 (95% confidence interval [CI] 0.04–0.37). Avoided interventions included hospitalization, emergency department (ED) visits, parenteral therapy, and tube feeding.
 
+**Stepwise surrogate decision-making standards and guiding principles**
+
 | Surrogate step | Guiding principle |
 | --- | --- |
 | 1. Background and advance directive | Review written ADs and prior patient–surrogate talks; honor applicable AD preferences in most situations. |
@@ -98,6 +106,8 @@ In the last 3 months of life, **proxy prognostic understanding lowered burdensom
 ### Israeli legal framework for surrogate decisions
 
 In Israel, three statutes govern informed consent, surrogate authority, and end-of-life decision-making. Their rules and time limits shape how clinicians apply surrogate hierarchies in practice:
+
+**Comparison of Israeli statute, Key thresholds, Clinical decision rules**
 
 | Israeli statute | Key thresholds | Clinical decision rules |
 | --- | --- | --- |
@@ -119,7 +129,7 @@ Combine clinical judgment with prognostic indexes such as ePrognosis. Six practi
 - Ask open-ended questions about QoL, quantity-versus-quality trade-offs, and hopes.
 - After addressing emotion, gently refocus on what can be done now.
 
-<p class="section-sources">Sources: <a href="?chapter=71#p1092">Hazzard p. 1092–1094</a>; Givens et al., <em>JAGS</em> 2009; Mitchell et al., <em>NEJM</em> 2009; Fried et al., <em>JAGS</em> 2003; Israel Patient's Rights Law (1996); Legal Capacity Law (1962, Ch. 2-1); Dying Patient Law (2005); eprognosis.ucsf.edu.</p>
+<p class="section-sources">Sources: <a href="?chapter=71#p1092">Hazzard p. 1092–1094</a>; Givens et al. <em>JAGS</em> 2009; Mitchell et al. <em>NEJM</em> 2009; Fried et al. <em>JAGS</em> 2003; Israel Patient's Rights Law (1996); Legal Capacity Law (1962, Ch. 2-1); Dying Patient Law (2005); eprognosis.ucsf.edu.</p>
 
 ## Special situations: difficult news, tube feeding in advanced dementia, and end-of-life preferences
 
@@ -132,6 +142,8 @@ Across studies, **75%–90%** of patients want to know difficult news. However, 
 Skillful delivery increases satisfaction and lowers patient anxiety and depression. Poor delivery worsens patient outcomes and harms clinicians. It causes short-term anxiety alongside long-term regret, sense of failure, and burnout.
 
 Follow the six-step SPIKES roadmap, expanded as P-SPIKES by adding mental preparation. Each step structures delivery from setup through follow-up:
+
+**Comparison of Step, Clinical action**
 
 | Step | Clinical action |
 | --- | --- |
@@ -176,7 +188,7 @@ Near the end of life, confirm preferences for CPR and ICU care. Also ask about h
 
 Revisit preferences as health evolves, and include surrogates so they grasp **nuances uncaptured on forms**. In the last days of life, designate a named lead clinician. Document an individualized care plan covering goals, preferred setting, and symptom control. Reassess patient and family understanding regularly.
 
-<p class="section-sources">Sources: <a href="?chapter=71#p1093">Hazzard p. 1093–1095</a>; Baile et al., <em>Oncologist</em> 2000; Harrison 22e Ch. 13; Cochrane 2021 (CD013503); AGS Choosing Wisely; ESPEN 2022 Geriatrics Guideline (R31, R38); National Institute for Health and Care Excellence (NICE) guideline NG31; Israel Dying Patient Law (2005, §§16–17) &amp; MoH National Panel (11.08.2016); MoH Circular 30/2009.</p>
+<p class="section-sources">Sources: <a href="?chapter=71#p1093">Hazzard p. 1093–1095</a>; Baile et al. <em>Oncologist</em> 2000; Harrison 22e Ch. 13; Cochrane 2021 (CD013503); AGS Choosing Wisely; ESPEN 2022 Geriatrics Guideline (R31, R38); National Institute for Health and Care Excellence (NICE) guideline NG31; Israel Dying Patient Law (2005, §§16–17) &amp; MoH National Panel (11.08.2016); MoH Circular 30/2009.</p>
 
 ## Book quirks
 

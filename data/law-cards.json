@@ -10545,84 +10545,82 @@
         "direction": "ltr",
         "provenance": "1_AGS-Beers-2023.pdf; Alternative-Treatments-to-Selected-Medications-in-the-2023-American-Geriatrics-Society-Beers.pdf. Read from the supplied local files; page-cited paraphrases, not a replacement for the source.",
         "bullets": [
-          "Scope (>=65) — Ambulatory, acute, institutional care; exclude hospice/end-of-life; shared decisions (Scope) [p.2052]",
-          "Antipsychotics (dementia/delirium) — Try non-drug first unless substantial danger; taper periodically (Avoid) [pp.2059–2060, Table 2]",
-          "Z-drugs — Avoid: minimal sleep latency/duration gain vs delirium, falls, fractures (Avoid) [p.2060]",
-          "Benzodiazepines (incl. clonazepam) — Avoid except selected uses: delirium, falls, crashes (Avoid) [p.2060]",
-          "Paroxetine — Avoid: strongly anticholinergic, sedation, orthostasis; Q94 basis (Avoid) [p.2059]",
-          "PPIs (scheduled) — Avoid >8 wk unless high bleed risk, erosive/Barrett's, hypersecretory, maintenance (Avoid) [p.2062]",
-          "Warfarin (NVAF/VTE) — Avoid starting if DOAC suits; continue if INR well-controlled (Avoid) [p.2057]",
-          "Rivaroxaban (long-term AF/VTE) — Avoid vs apixaban (major/GI bleed); dose DOACs by kidney/weight (Avoid) [pp.2058,2064, Box 1]",
-          "Clonidine — Avoid as 1st-line hypertension therapy: CNS effects, bradycardia, orthostasis (Avoid) [p.2058]",
-          "Insomnia alternatives — CBT-I 1st; safer: low-dose doxepin, ramelteon, orexin antagonist; weak melatonin (Alternatives) [companion PDF pp.18–19]",
-          "Sulfonylureas — Avoid 1st/2nd line unless major barriers; prefer glipizide over glyburide/glimepiride (Strong · high/mod/low) [p.2061, Table 2]",
-          "Dextromethorphan/quinidine — Avoid in heart failure (Strong · low) [p.2065, Table 3]",
-          "Dextromethorphan/quinidine — Caution: weak dementia efficacy (not pseudobulbar affect), falls, interactions, HF (Strong · moderate) [p.2068, Table 4]",
-          "Opioids — Avoid in delirium/high risk; minimize via multimodal pain care (Strong · moderate) [p.2066, Table 3]",
-          "Anticholinergics — Avoid after falls/fractures unless no alternative; cut CNS drugs (Strong · high) [p.2066, Table 3]",
-          "Estrogen (systemic oral/transdermal) — Do not start; consider deprescribing (Strong · high) [p.2061, Table 2]",
-          "Estrogen (low-dose vaginal) — Acceptable for dyspareunia/UTIs; discuss after breast cancer (Weak · moderate) [p.2061, Table 2]",
-          "Muscle relaxants — Avoid musculoskeletal agents (incl. dialysis); baclofen/tizanidine spasticity excluded (Strong · moderate) [p.2063, Table 2]",
-          "Baclofen — Avoid eGFR <60 mL/min/1.73 m², incl. dialysis; encephalopathy risk; lowest dose (Strong · moderate) [p.2073, Table 6]",
-          "Mirtazapine, SNRIs/SSRIs/TCAs, carbamazepine, oxcarbazepine, antipsychotics, diuretics, tramadol — Caution: SIADH/hyponatremia; monitor sodium (Strong · moderate) [p.2068, Table 4]",
-          ">=3 CNS drugs (AEDs/gabapentinoids, TCAs/SSRIs/SNRIs, antipsychotics, BZDs, Z-drugs, opioids, muscle relaxants) — Avoid: falls/fractures (Strong · high) [p.2070, Table 5]",
-          "Aspirin (primary CV) — Avoid starting, consider deprescribing; OK for secondary prevention (Strong · high) [p.2057, Table 2]",
-          "Alpha-1 blockers (doxazosin, prazosin, terazosin) — Avoid as antihypertensives (Avoid) [pp.2058–2059, Table 2]",
-          "Immediate-release nifedipine — Avoid: hypotension, myocardial ischemia risk (Avoid) [pp.2058–2059, Table 2]",
-          "Amiodarone — Avoid 1st-line for AF unless HF or substantial LVH (Avoid) [pp.2058–2059, Table 2]",
-          "Dronedarone — Avoid in permanent AF or severe/decompensated HF (Avoid) [pp.2058–2059, Table 2]",
-          "Digoxin — Avoid 1st-line for AF/HF; if used, avoid >0.125 mg/day (Avoid) [pp.2058–2059, Table 2]",
-          "1st-gen antihistamines (diphenhydramine, hydroxyzine, chlorpheniramine, promethazine, meclizine) — Avoid; diphenhydramine OK acute severe allergy (Avoid) [pp.2057,2059, Table 2]",
-          "Amitriptyline, amoxapine, clomipramine, desipramine, imipramine, nortriptyline, paroxetine, doxepin >6 mg/day — Avoid; <=6 mg/day placebo-like (Avoid) [pp.2057,2059, Table 2]",
-          "Benztropine, trihexyphenidyl — Avoid for preventing or treating antipsychotic EPS (Avoid) [pp.2057,2059, Table 2]",
-          "Antipsychotics (1st/2nd gen) — Avoid except schizophrenia, bipolar, Parkinson psychosis, adjunctive MDD, short-term antiemetic (Avoid) [p.2059, Table 2]",
-          "Sliding-scale insulin — Avoid solo short/rapid without basal in any setting: hypoglycemia (Avoid) [pp.2057,2061–2062, Table 2]",
-          "Megestrol — Avoid: minimal weight gain; thrombosis and possible death (Avoid) [pp.2057,2061–2062, Table 2]",
-          "Metoclopramide — Avoid unless gastroparesis <=12 wk (rare exceptions): EPS, tardive dyskinesia (Avoid) [pp.2057,2061–2062, Table 2]",
-          "Oral mineral oil — Avoid: aspiration risk (Avoid) [pp.2057,2061–2062, Table 2]",
-          "Desmopressin — Avoid for nocturia or nocturnal polyuria: hyponatremia (Avoid) [pp.2057,2061–2062, Table 2]",
-          "Androgens — Avoid unless confirmed symptomatic hypogonadism (Avoid) [pp.2057,2061–2062, Table 2]",
-          "Nitrofurantoin — Avoid if CrCl <30 mL/min or long-term suppression (Avoid) [pp.2057,2061–2062, Table 2]",
-          "Oral non-COX-2 NSAIDs — Avoid chronic unless no alternative + PPI/misoprostol; >75/steroids/anticoagulants/antiplatelets raise bleed (Avoid) [pp.2062–2063, Table 2]",
-          "Indomethacin, ketorolac — Avoid; indomethacin has worst NSAID/CNS adverse effects (Avoid) [pp.2062–2063, Table 2]",
-          "Meperidine — Avoid in older adults (Avoid) [pp.2062–2063, Table 2]",
-          "HF (avoid) — Avoid cilostazol, dextromethorphan-quinidine; avoid diltiazem, verapamil in HFrEF (Avoid) [pp.2065–2067, Table 3]",
-          "HF: NSAIDs, COX-2i, pioglitazone, dronedarone — Caution if asymptomatic; avoid if symptomatic (Caution / Avoid) [pp.2065–2067, Table 3]",
-          "Syncope — Avoid AChEIs (bradycardia); alpha-1 blockers, tertiary TCAs, chlorpromazine, olanzapine for orthostasis (Avoid) [pp.2065–2067, Table 3]",
-          "Parkinson disease — Avoid metoclopramide, prochlorperazine, promethazine, antipsychotics except clozapine, pimavanserin, quetiapine (Avoid) [pp.2065–2067, Table 3]",
-          "Ulcer history — Avoid aspirin, non-COX-2 NSAIDs unless alternatives fail + gastroprotection (Avoid) [pp.2065–2067, Table 3]",
-          "Urinary incontinence (women) — Avoid non-selective alpha-1 blockers, oral/transdermal estrogen (Avoid) [pp.2065–2067, Table 3]",
-          "LUTS/BPH (men) — Avoid strongly anticholinergic drugs except urinary-incontinence antimuscarinics (Avoid) [pp.2065–2067, Table 3]",
-          "Delirium/high risk — Avoid anticholinergics, BZDs, Z-drugs, H2RAs, steroids (lowest/shortest); antipsychotics last-resort harm (Avoid) [pp.2066–2067, Table 3]",
-          "Dementia/cognitive impairment — Avoid anticholinergics, BZDs, Z-drugs, chronic/persistent PRN antipsychotics (Avoid) [pp.2066–2067, Table 3]",
-          "Falls/fractures — Avoid SNRIs/SSRIs/TCAs, AEDs (not seizures/mood), opioids except severe acute pain (Avoid) [pp.2066–2067, Table 3]",
-          "Falls/fractures — Avoid antipsychotics, BZDs (short-acting not safer), Z-drugs unless no safer option (Avoid) [pp.2066–2067, Table 3]",
-          "Dabigatran — Caution vs apixaban/other DOACs for long-term NVAF/VTE (Caution) [p.2068, Table 4]",
-          "Prasugrel, ticagrelor — Caution: more bleeding vs clopidogrel >=75 yr; consider prasugrel 5 mg (Caution) [p.2068, Table 4]",
-          "SGLT2 inhibitors — Caution: urogenital infections (women 1st month), euglycemic DKA (Caution) [p.2068, Table 4]",
-          "TMP-SMX + ACEi/ARB/ARNI — Caution if CrCl decreased: hyperkalemia (Caution) [p.2068, Table 4]",
-          "Opioids + benzodiazepines — Avoid concurrent use (Avoid) [pp.2070–2071, Table 5]",
-          "Opioids + gabapentin/pregabalin — Avoid unless transitioning or reducing opioid dose (Avoid) [pp.2070–2071, Table 5]",
-          ">1 anticholinergic drug — Avoid concurrent use (Avoid) [pp.2070–2071, Table 5]",
-          ">=2 RASi or RASi + K-sparing diuretic — Avoid routinely in CKD >=3a: hyperkalemia (Avoid) [pp.2070–2071, Table 5]",
-          "Lithium + ACEi/ARB/ARNI or loop diuretic — Avoid: lithium toxicity, monitor levels (Avoid) [pp.2070–2071, Table 5]",
-          "Alpha-1 blockers + loop diuretics — Avoid in older women: urinary incontinence (Avoid) [pp.2070–2071, Table 5]",
-          "Phenytoin + TMP-SMX — Avoid concurrent use (Avoid) [pp.2070–2071, Table 5]",
-          "Theophylline + cimetidine/ciprofloxacin — Avoid concurrent use (Avoid) [pp.2070–2071, Table 5]",
-          "Warfarin + amiodarone, ciprofloxacin, macrolides except azithromycin, TMP-SMX, SSRIs — Avoid: bleeding, monitor INR (Avoid) [pp.2070–2071, Table 5]",
-          "Nitrofurantoin, dabigatran, fondaparinux, amiloride, spironolactone, triamterene, duloxetine, NSAIDs, probenecid — Avoid CrCl <30 mL/min (Avoid) [pp.2071–2073, Table 6]",
-          "TMP-SMX — Reduce at CrCl 15–29; avoid <15 mL/min (Reduce / Avoid) [pp.2071–2073, Table 6]",
-          "Rivaroxaban — Reduce at CrCl 15–50 per label; avoid <15 mL/min (Reduce / Avoid) [pp.2071–2073, Table 6]",
-          "Edoxaban — Reduce at CrCl 15–50; avoid <15 or >95 mL/min (Reduce / Avoid) [pp.2071–2073, Table 6]",
-          "Enoxaparin — Reduce at CrCl <30 mL/min (Reduce) [pp.2071–2073, Table 6]",
-          "Ciprofloxacin — Reduce common-infection doses at CrCl <30 mL/min (Reduce) [pp.2071–2073, Table 6]",
-          "Gabapentin, pregabalin — Reduce at CrCl <60 mL/min (Reduce) [pp.2071–2073, Table 6]",
-          "Levetiracetam — Reduce at CrCl <=80 mL/min (Reduce) [pp.2071–2073, Table 6]",
-          "Tramadol — CrCl <30 mL/min: reduce IR, avoid ER (Reduce / Avoid) [pp.2071–2073, Table 6]",
-          "Cimetidine, famotidine, nizatidine — Reduce at CrCl <50 mL/min (Reduce) [pp.2071–2073, Table 6]",
-          "Colchicine — CrCl <30 mL/min: reduce and monitor (Reduce) [pp.2071–2073, Table 6]",
-          "Dofetilide — Reduce at CrCl 20–59; avoid <20 mL/min (Reduce / Avoid) [pp.2071–2073, Table 6]",
-          "Apixaban — Removed from Beers kidney table (Removed) [pp.2071–2073, Table 6]"
+          "Scope (adults >=65) — Apply in ambulatory, acute, and institutional care; exclude hospice and end-of-life care: Supports shared decision-making by clinical indication and individual patient circumstances (Scope [p.2052])",
+          "Antipsychotics (dementia/delirium) — Avoid routinely (bipolar excepted); try non-drug care first unless substantial danger; taper periodically: Increases stroke, cognitive decline, and mortality risk in older adults (Strong · moderate [pp.2059–2060, Table 2])",
+          "Z-drugs — Avoid: Minimal sleep gain with benzodiazepine-like delirium, falls, fractures, and crashes (Strong · moderate [p.2060])",
+          "Benzodiazepines (incl. clonazepam) — Avoid except selected uses (seizures, REM sleep disorder, withdrawal, severe anxiety, periprocedural): Increased sensitivity, dependence, cognitive impairment, delirium, falls, fractures, and crashes (Strong · moderate [p.2060])",
+          "Paroxetine — Avoid: Strongly anticholinergic, sedating, and causes orthostatic hypotension (Strong · high [p.2059])",
+          "Proton-pump inhibitors (scheduled) — Avoid >8 wk unless high bleeding risk, erosive/Barrett's esophagitis, hypersecretory disorder, or demonstrated maintenance need: Increases C. difficile infection, pneumonia, GI malignancy, bone loss, and fractures (Strong · high (C. difficile/fractures), moderate (pneumonia/GI malignancy) [p.2062])",
+          "Warfarin (nonvalvular AF or VTE) — Avoid starting if suitable DOAC exists; continue if INR well-controlled without adverse effects: Higher major and intracranial bleeding risk than DOACs with similar or lower efficacy (Strong · high [p.2057])",
+          "Rivaroxaban (long-term AF/VTE) — Avoid for long-term AF/VTE vs safer DOACs; dose DOACs by kidney function, indication, weight: Higher major and GI bleeding risk than apixaban and other DOACs (Strong · moderate [pp.2058,2064, Box 1])",
+          "Clonidine — Avoid as first-line or routine hypertension therapy: High CNS adverse effects, bradycardia, and orthostatic hypotension risk (Strong · low [p.2058])",
+          "Insomnia alternatives — Assess causes and use CBT-I first; consider low-dose doxepin, ramelteon, or orexin antagonist: Safer short-term options after CBT-I; melatonin lacks strong benefit and FDA oversight (Alternatives [companion PDF pp.18–19])",
+          "Sulfonylureas — Avoid 1st/2nd-line unless major barriers prevent safer agents; prefer glipizide over glyburide/glimepiride: Higher risk of hypoglycemia (especially long-acting), cardiovascular events, and mortality (Strong · high (hypoglycemia), moderate (CV/mortality), low (CV death/stroke) [p.2061, Table 2])",
+          "Dextromethorphan/quinidine — Avoid in heart failure; use with caution otherwise: Heart failure concern; limited behavioural dementia benefit outside pseudobulbar affect, falls, and drug interactions (Strong · low–moderate [p.2065, 2068; Tables 3–4])",
+          "Opioids (delirium) — Avoid in delirium or high risk; minimize using validated pain assessment and multimodal care: Induces or worsens delirium in high-risk older adults (Strong · moderate [p.2066, Table 3])",
+          "Anticholinergics (falls/fractures) — Avoid after falls/fractures unless no safer option; cut CNS drugs and reduce fall risk: Causes ataxia, impaired psychomotor function, syncope, and recurrent falls (Strong · high [p.2066, Table 3])",
+          "Estrogen (systemic oral/transdermal) — Do not start; consider deprescribing existing systemic therapy: Breast and endometrial cancer risk plus stroke, thrombosis, heart disease, and dementia (Strong · high [p.2061, Table 2])",
+          "Estrogen (low-dose vaginal) — Acceptable for dyspareunia, recurrent lower UTIs, or vaginal symptoms; after breast cancer, discuss if nonhormonal fails: Safe and effective locally with minimal systemic exposure (Weak · moderate [p.2061, Table 2])",
+          "Skeletal muscle relaxants — Avoid for musculoskeletal complaints (incl. dialysis); excludes spasticity agents baclofen and tizanidine (also substantial harms): Anticholinergic effects, sedation, fracture risk, and questionable efficacy at tolerated doses (Strong · moderate [p.2063, Table 2])",
+          "Baclofen — Avoid if eGFR <60 mL/min/1.73 m² (incl. dialysis); if unavoidable, lowest dose and monitor CNS toxicity: Increased risk of encephalopathy requiring hospitalization and CNS toxicity (Strong · moderate [p.2073, Table 6])",
+          "Mirtazapine, SNRIs, SSRIs, TCAs, carbamazepine, oxcarbazepine, antipsychotics, diuretics, tramadol — Use with caution; monitor sodium closely at initiation and dose changes: May cause or exacerbate SIADH and hyponatremia (Strong · moderate [p.2068, Table 4])",
+          ">=3 CNS-active drugs (antiepileptics/gabapentinoids, TCAs/SSRIs/SNRIs, antipsychotics, benzodiazepines, Z-drugs, opioids, skeletal muscle relaxants) — Avoid >=3 concurrently; minimize total CNS-active drugs: Increased risk of falls and fractures with >=3 concurrent CNS drugs (Strong · high [p.2070, Table 5])",
+          "Aspirin (primary CV prevention) — Avoid initiating; consider deprescribing (indicated for secondary CV prevention): Markedly higher major bleeding risk without net primary prevention benefit (Strong · high [p.2057, Table 2])",
+          "Non-selective peripheral alpha-1 blockers (doxazosin, prazosin, terazosin) — Avoid as antihypertensives: High risk of orthostatic hypotension; safer, superior alternatives exist (Strong · moderate [pp.2058–2059, Table 2])",
+          "Immediate-release nifedipine — Avoid: Causes hypotension and may precipitate myocardial ischemia (Strong · high [pp.2058–2059, Table 2])",
+          "Amiodarone — Avoid as first-line therapy for AF unless heart failure or substantial LVH: Greater systemic toxicities than other atrial fibrillation antiarrhythmics (Strong · high [pp.2058–2059, Table 2])",
+          "Dronedarone — Avoid in permanent AF or severe/recently decompensated HF; caution in mild HFrEF: Worse outcomes and increased mortality in permanent AF or heart failure (Strong · high [pp.2058–2059, Table 2])",
+          "Digoxin — Avoid as first-line for AF or HF; if used, avoid >0.125 mg/day (caution stopping in HFrEF): Safer alternatives exist; higher doses add toxicity without benefit, especially in CKD (Strong · low (AF/HF), moderate (>0.125 mg/day) [pp.2058–2059, Table 2])",
+          "1st-gen antihistamines (diphenhydramine, hydroxyzine, chlorpheniramine, promethazine, meclizine) — Avoid (diphenhydramine acceptable for acute severe allergic reactions): Anticholinergic effects, reduced clearance with age, hypnotic tolerance, falls, delirium, and dementia (Strong · moderate [pp.2057,2059, Table 2])",
+          "Anticholinergic antidepressants (amitriptyline, amoxapine, clomipramine, desipramine, imipramine, nortriptyline, paroxetine, doxepin >6 mg/day) — Avoid (low-dose doxepin <=6 mg/day has placebo-like safety): Highly anticholinergic, sedating, and causes orthostatic hypotension (Strong · high [pp.2057,2059, Table 2])",
+          "Benztropine, trihexyphenidyl — Avoid for preventing or treating antipsychotic extrapyramidal symptoms: High anticholinergic load; ineffective for antipsychotic extrapyramidal symptoms and inferior in Parkinson disease (Strong · moderate [pp.2057,2059, Table 2])",
+          "Antipsychotics (1st & 2nd generation) — Avoid except schizophrenia, bipolar disorder, Parkinson psychosis, adjunctive MDD, or short-term antiemetic: Increased risk of stroke, cognitive decline, and mortality (Strong · moderate [p.2059, Table 2])",
+          "Sliding-scale insulin — Avoid short/rapid-acting insulin alone without basal/long-acting insulin in any setting: Increases hypoglycemia risk without improving glycemic control (Strong · moderate [pp.2057,2061–2062, Table 2])",
+          "Megestrol — Avoid: Minimal weight gain with increased thrombosis and possible mortality risk (Strong · moderate [pp.2057,2061–2062, Table 2])",
+          "Metoclopramide — Avoid unless gastroparesis <=12 wk (rare exceptions): Causes extrapyramidal effects and tardive dyskinesia, especially in frail older adults (Strong · moderate [pp.2057,2061–2062, Table 2])",
+          "Oral mineral oil — Avoid: Risk of aspiration and adverse effects; safer alternatives available (Strong · moderate [pp.2057,2061–2062, Table 2])",
+          "Desmopressin — Avoid for nocturia or nocturnal polyuria: High risk of hyponatremia; safer alternatives available (Strong · moderate [pp.2057,2061–2062, Table 2])",
+          "Androgens — Avoid unless confirmed symptomatic hypogonadism: Potential cardiac problems and risks in men with prostate cancer (Weak · moderate [pp.2057,2061–2062, Table 2])",
+          "Nitrofurantoin — Avoid if CrCl <30 mL/min or for long-term suppression: Pulmonary toxicity, hepatotoxicity, and peripheral neuropathy, especially with long-term use (Strong · low [pp.2057,2061–2062, Table 2])",
+          "Oral non-COX-2-selective NSAIDs — Avoid chronic use (or short-term with steroids/antithrombotics) unless alternatives fail + PPI/misoprostol (reduces not eliminates risk): GI ulcers, bleeding (worse >75 yr, steroids, antithrombotics), high blood pressure, kidney injury (Strong · moderate [pp.2062–2063, Table 2])",
+          "Indomethacin, ketorolac — Avoid (oral and parenteral ketorolac): GI bleeding, peptic ulcers, acute kidney injury; indomethacin adds high CNS toxicity (Strong · moderate [pp.2062–2063, Table 2])",
+          "Meperidine — Avoid: Ineffective at usual oral doses; higher neurotoxicity and delirium risk than other opioids (Strong · moderate [pp.2062–2063, Table 2])",
+          "Heart failure: NSAIDs, COX-2 inhibitors, pioglitazone, dronedarone — Use with caution if asymptomatic; avoid if symptomatic: Fluid retention and HF exacerbation (NSAIDs, COX-2 inhibitors, pioglitazone); increased mortality (dronedarone) (Strong · low (COX-2 inhibitors), moderate (NSAIDs), high (dronedarone, pioglitazone) [pp.2065–2067, Table 3])",
+          "Syncope: AChEIs, non-selective alpha-1 blockers, tertiary TCAs, chlorpromazine, olanzapine — Avoid AChEIs in bradycardic syncope; avoid others in orthostatic syncope: AChEIs cause bradycardia; alpha-1 blockers, tertiary TCAs, chlorpromazine, and olanzapine cause orthostasis (Strong (AChEIs, tertiary TCAs) / Weak (alpha-1 blockers, antipsychotics) · high [pp.2065–2067, Table 3])",
+          "Parkinson disease: metoclopramide, prochlorperazine, promethazine, antipsychotics — Avoid all listed except clozapine, pimavanserin, and quetiapine: Dopamine-receptor antagonism worsens parkinsonian symptoms (Strong · moderate [pp.2065–2067, Table 3])",
+          "Gastric or duodenal ulcer history: aspirin, non-COX-2-selective NSAIDs — Avoid unless alternatives fail and patient takes a gastroprotective agent (PPI or misoprostol): May exacerbate existing ulcers or cause new peptic ulceration (Strong · moderate [pp.2065–2067, Table 3])",
+          "Urinary incontinence (women): non-selective alpha-1 blockers, oral/transdermal estrogen — Avoid in women (intravaginal estrogen excluded): Alpha-1 blockers worsen incontinence; systemic estrogen lacks efficacy (Strong · moderate (alpha-1 blockers), high (estrogen) [pp.2065–2067, Table 3])",
+          "LUTS or BPH (men): strongly anticholinergic drugs — Avoid in men except urinary-incontinence antimuscarinics: Decreases urinary flow and may cause urinary retention (Strong · moderate [pp.2065–2067, Table 3])",
+          "Delirium or high delirium risk: anticholinergics, benzodiazepines, Z-drugs, H2RAs, corticosteroids, antipsychotics — Avoid (steroids lowest/shortest if needed; antipsychotics last resort for substantial harm): Potential to induce or worsen delirium (Strong · low (H2RAs), moderate (others) [pp.2066–2067, Table 3])",
+          "Dementia or cognitive impairment: anticholinergics, benzodiazepines, Z-drugs, antipsychotics — Avoid (antipsychotics chronic or persistent as-needed unless non-drug fails and substantial harm): Adverse CNS effects; antipsychotics increase stroke, cognitive decline, and mortality (Strong · moderate [pp.2066–2067, Table 3])",
+          "Falls/fractures: SNRIs, SSRIs, TCAs, antiepileptics, opioids — Avoid unless no safer option (except antiepileptics for seizures/mood; opioids for severe acute pain): Causes ataxia, impaired psychomotor function, syncope, and recurrent falls (Strong · moderate (antidepressants, opioids), high (antiepileptics) [pp.2066–2067, Table 3])",
+          "Falls/fractures: antipsychotics, benzodiazepines, Z-drugs — Avoid unless no safer option (short-acting benzodiazepines are not safer): Causes ataxia, impaired psychomotor function, syncope, and recurrent falls (Strong · high [pp.2066–2067, Table 3])",
+          "Dabigatran — Use with caution vs apixaban/other DOACs for long-term nonvalvular AF or VTE: Higher GI bleeding than warfarin and higher major/GI bleeding than apixaban (Strong · moderate [p.2068, Table 4])",
+          "Prasugrel, ticagrelor — Use with caution, especially >=75 yr (consider prasugrel 5 mg from age 75): More major bleeding than clopidogrel, especially at age >=75 years (Strong · moderate [p.2068, Table 4])",
+          "SGLT2 inhibitors — Use with caution and monitor early during treatment: Increases urogenital infections (women 1st month) and euglycemic diabetic ketoacidosis (Weak · moderate [p.2068, Table 4])",
+          "TMP-SMX + ACEi/ARB/ARNI — Use with caution when CrCl is decreased: Increased hyperkalemia risk with decreased creatinine clearance (Strong · low [p.2068, Table 4])",
+          "Opioids + benzodiazepines — Avoid concurrent use: Increased risk of overdose, respiratory depression, and fatal adverse events (Strong · moderate [pp.2070–2071, Table 5])",
+          "Opioids + gabapentin or pregabalin — Avoid unless transitioning to gabapentinoid or reducing opioid dose (use caution): Severe sedation, respiratory depression, and death risk (Strong · moderate [pp.2070–2071, Table 5])",
+          ">1 anticholinergic drug — Avoid concurrent use; minimize total anticholinergic drugs: Cumulative anticholinergic load increases cognitive decline, delirium, falls, and fractures (Strong · moderate [pp.2070–2071, Table 5])",
+          ">=2 RAS inhibitors or RASi + K-sparing diuretic — Avoid routine concurrent use in CKD stage 3a or higher: Increased risk of hyperkalemia (Strong · moderate [pp.2070–2071, Table 5])",
+          "Lithium + ACEi/ARB/ARNI or loop diuretic — Avoid concurrent use; if used together, monitor lithium levels: Increased risk of lithium toxicity (Strong · moderate [pp.2070–2071, Table 5])",
+          "Non-selective alpha-1 blockers + loop diuretics — Avoid in older women unless conditions warrant both drugs: Increased risk of urinary incontinence in older women (Strong · moderate [pp.2070–2071, Table 5])",
+          "Phenytoin + TMP-SMX — Avoid concurrent use: Increased risk of phenytoin toxicity (Strong · moderate [pp.2070–2071, Table 5])",
+          "Theophylline + cimetidine or ciprofloxacin — Avoid concurrent use: Increased risk of theophylline toxicity (Strong · moderate [pp.2070–2071, Table 5])",
+          "Warfarin + amiodarone, ciprofloxacin, macrolides (not azithromycin), TMP-SMX, SSRIs — Avoid concurrent use when possible; if used together, monitor INR closely: Increased risk of bleeding (Strong · moderate [pp.2070–2071, Table 5])",
+          "Nitrofurantoin, dabigatran, fondaparinux, amiloride, spironolactone, triamterene, duloxetine, NSAIDs, probenecid — Avoid if CrCl <30 mL/min: Toxicity, bleeding, hyperkalemia, kidney injury (NSAIDs), GI intolerance (duloxetine), or lost efficacy (probenecid) (Strong (Weak for duloxetine) · moderate (low for nitrofurantoin) [pp.2071–2073, Table 6])",
+          "Trimethoprim-sulfamethoxazole (kidney) — Reduce dose if CrCl 15–29 mL/min; avoid if CrCl <15 mL/min: Worsening kidney function and hyperkalemia, especially with ACEi, ARB, or ARNI (Strong · moderate [pp.2071–2073, Table 6])",
+          "Rivaroxaban (kidney) — Reduce dose per label if CrCl 15–50 mL/min; avoid if CrCl <15 mL/min: Lack of efficacy or safety data at CrCl <15 mL/min (limited at 15–30) (Strong · moderate [pp.2071–2073, Table 6])",
+          "Edoxaban (kidney) — Reduce dose if CrCl 15–50 mL/min; avoid if CrCl <15 or >95 mL/min: Lack of efficacy or safety evidence below CrCl 30 mL/min (avoid >95 mL/min) (Strong · moderate [pp.2071–2073, Table 6])",
+          "Enoxaparin (kidney) — Reduce dose if CrCl <30 mL/min: Increased risk of bleeding from reduced renal clearance (Strong · moderate [pp.2071–2073, Table 6])",
+          "Ciprofloxacin (kidney) — Reduce common-infection doses if CrCl <30 mL/min: Increased risk of CNS effects (seizures, confusion) and tendon rupture (Strong · moderate [pp.2071–2073, Table 6])",
+          "Gabapentin, pregabalin (kidney) — Reduce dose if CrCl <60 mL/min: Accumulation causes CNS adverse effects (Strong · moderate [pp.2071–2073, Table 6])",
+          "Levetiracetam (kidney) — Reduce dose if CrCl <=80 mL/min: Accumulation causes CNS adverse effects (Strong · moderate [pp.2071–2073, Table 6])",
+          "Tramadol (kidney) — At CrCl <30 mL/min, reduce immediate-release dose and avoid extended-release: Accumulation causes CNS adverse effects (Weak · low [pp.2071–2073, Table 6])",
+          "Cimetidine, famotidine, nizatidine (kidney) — Reduce dose if CrCl <50 mL/min: Increased risk of mental status changes (Strong · moderate [pp.2071–2073, Table 6])",
+          "Colchicine (kidney) — Reduce dose and monitor if CrCl <30 mL/min: Increased gastrointestinal, neuromuscular, and bone marrow toxicity (Strong · moderate [pp.2071–2073, Table 6])",
+          "Dofetilide (kidney) — Reduce dose if CrCl 20–59 mL/min; avoid if CrCl <20 mL/min: QTc prolongation and torsades de pointes (Strong · moderate [pp.2071–2073, Table 6])",
+          "Apixaban (kidney) — Removed from Beers kidney-function table (2023): Emerging evidence and clinical experience support safe use at lower renal function (Removed [pp.2071–2073, Table 6])"
         ],
         "sources": [
           {
@@ -10708,399 +10706,466 @@
         "table": {
           "headers": [
             "Drug or class",
-            "Avoid when",
-            "Strength · quality"
+            "Recommendation",
+            "Why",
+            "Strength/quality"
           ],
           "rows": [
             [
               "Scope (adults >=65)",
-              "Ambulatory, acute & institutional care (hospice/end-of-life excluded); inform shared decisions by indication & individual circumstances",
-              "Scope"
+              "Apply in ambulatory, acute, and institutional care; exclude hospice and end-of-life care",
+              "Supports shared decision-making by clinical indication and individual patient circumstances",
+              "Scope [p.2052]"
             ],
             [
               "Antipsychotics (dementia/delirium)",
-              "Avoid routinely; try non-drug care first unless substantial danger to self/others; taper periodically (bipolar is an exception)",
-              "Avoid"
+              "Avoid routinely (bipolar excepted); try non-drug care first unless substantial danger; taper periodically",
+              "Increases stroke, cognitive decline, and mortality risk in older adults",
+              "Strong · moderate [pp.2059–2060, Table 2]"
             ],
             [
               "Z-drugs",
-              "Avoid; minimal sleep latency/duration improvement vs benzodiazepine-like delirium, falls, fractures",
-              "Avoid"
+              "Avoid",
+              "Minimal sleep gain with benzodiazepine-like delirium, falls, fractures, and crashes",
+              "Strong · moderate [p.2060]"
             ],
             [
               "Benzodiazepines (incl. clonazepam)",
-              "Avoid except selected indications (older adults more sensitive; cognitive impairment, delirium, falls, fractures, crashes; no CNS taper ranking)",
-              "Avoid"
+              "Avoid except selected uses (seizures, REM sleep disorder, withdrawal, severe anxiety, periprocedural)",
+              "Increased sensitivity, dependence, cognitive impairment, delirium, falls, fractures, and crashes",
+              "Strong · moderate [p.2060]"
             ],
             [
               "Paroxetine",
-              "Avoid (strongly anticholinergic, sedation, orthostatic hypotension; 2024 Q94 basis, serotonin-syndrome alternative not set by row)",
-              "Avoid"
+              "Avoid",
+              "Strongly anticholinergic, sedating, and causes orthostatic hypotension",
+              "Strong · high [p.2059]"
             ],
             [
               "Proton-pump inhibitors (scheduled)",
               "Avoid >8 wk unless high bleeding risk, erosive/Barrett's esophagitis, hypersecretory disorder, or demonstrated maintenance need",
-              "Avoid"
+              "Increases C. difficile infection, pneumonia, GI malignancy, bone loss, and fractures",
+              "Strong · high (C. difficile/fractures), moderate (pneumonia/GI malignancy) [p.2062]"
             ],
             [
               "Warfarin (nonvalvular AF or VTE)",
-              "Avoid initiating if suitable DOAC available; continuing established warfarin reasonable if INR controlled & no adverse effects",
-              "Avoid"
+              "Avoid starting if suitable DOAC exists; continue if INR well-controlled without adverse effects",
+              "Higher major and intracranial bleeding risk than DOACs with similar or lower efficacy",
+              "Strong · high [p.2057]"
             ],
             [
               "Rivaroxaban (long-term AF/VTE)",
-              "Avoid (greater major/GI bleeding vs apixaban); caution with dabigatran; dose DOACs by kidney function, indication, body weight",
-              "Avoid"
+              "Avoid for long-term AF/VTE vs safer DOACs; dose DOACs by kidney function, indication, weight",
+              "Higher major and GI bleeding risk than apixaban and other DOACs",
+              "Strong · moderate [pp.2058,2064, Box 1]"
             ],
             [
               "Clonidine",
-              "Avoid as first-line/routine hypertension therapy (CNS adverse effects, bradycardia, orthostatic hypotension)",
-              "Avoid"
+              "Avoid as first-line or routine hypertension therapy",
+              "High CNS adverse effects, bradycardia, and orthostatic hypotension risk",
+              "Strong · low [p.2058]"
             ],
             [
               "Insomnia alternatives",
-              "Assess cause & use CBT-I first; safer drugs: low-dose doxepin, ramelteon, orexin antagonist (limited melatonin evidence)",
-              "Alternatives"
+              "Assess causes and use CBT-I first; consider low-dose doxepin, ramelteon, or orexin antagonist",
+              "Safer short-term options after CBT-I; melatonin lacks strong benefit and FDA oversight",
+              "Alternatives [companion PDF pp.18–19]"
             ],
             [
               "Sulfonylureas",
-              "Avoid 1st/2nd-line monotherapy or add-on unless substantial barriers prevent safer agents; prefer short-acting (glipizide) over glyburide/glimepiride",
-              "Strong · high (hypoglycemia), moderate (CV/mortality), low (CV death/stroke)"
+              "Avoid 1st/2nd-line unless major barriers prevent safer agents; prefer glipizide over glyburide/glimepiride",
+              "Higher risk of hypoglycemia (especially long-acting), cardiovascular events, and mortality",
+              "Strong · high (hypoglycemia), moderate (CV/mortality), low (CV death/stroke) [p.2061, Table 2]"
             ],
             [
-              "Dextromethorphan/quinidine (heart failure)",
-              "Avoid in heart failure",
-              "Strong · low"
-            ],
-            [
-              "Dextromethorphan/quinidine (caution)",
-              "Use with caution: limited dementia-behavior efficacy (does not apply to pseudobulbar affect), falls, interactions, HF concerns",
-              "Strong · moderate"
+              "Dextromethorphan/quinidine",
+              "Avoid in heart failure; use with caution otherwise",
+              "Heart failure concern; limited behavioural dementia benefit outside pseudobulbar affect, falls, and drug interactions",
+              "Strong · low–moderate [p.2065, 2068; Tables 3–4]"
             ],
             [
               "Opioids (delirium)",
-              "Avoid in delirium or high delirium risk; use validated pain assessment & multimodal/nondrug approaches to minimize",
-              "Strong · moderate"
+              "Avoid in delirium or high risk; minimize using validated pain assessment and multimodal care",
+              "Induces or worsens delirium in high-risk older adults",
+              "Strong · moderate [p.2066, Table 3]"
             ],
             [
               "Anticholinergics (falls/fractures)",
-              "Avoid with prior falls/fractures unless safer alternatives unavailable; reduce other CNS-active drugs & implement fall-risk reduction",
-              "Strong · high"
+              "Avoid after falls/fractures unless no safer option; cut CNS drugs and reduce fall risk",
+              "Causes ataxia, impaired psychomotor function, syncope, and recurrent falls",
+              "Strong · high [p.2066, Table 3]"
             ],
             [
               "Estrogen (systemic oral/transdermal)",
-              "Do not start; consider deprescribing existing systemic treatment",
-              "Strong · high"
+              "Do not start; consider deprescribing existing systemic therapy",
+              "Breast and endometrial cancer risk plus stroke, thrombosis, heart disease, and dementia",
+              "Strong · high [p.2061, Table 2]"
             ],
             [
               "Estrogen (low-dose vaginal)",
-              "Acceptable for dyspareunia, recurrent lower UTIs, vaginal symptoms; after breast cancer, discuss risks/benefits if nonhormonal fails",
-              "Weak · moderate"
+              "Acceptable for dyspareunia, recurrent lower UTIs, or vaginal symptoms; after breast cancer, discuss if nonhormonal fails",
+              "Safe and effective locally with minimal systemic exposure",
+              "Weak · moderate [p.2061, Table 2]"
             ],
             [
               "Skeletal muscle relaxants",
-              "Avoid for musculoskeletal complaints (incl. chronic dialysis); excludes spasticity agents baclofen & tizanidine (still substantial harms)",
-              "Strong · moderate"
+              "Avoid for musculoskeletal complaints (incl. dialysis); excludes spasticity agents baclofen and tizanidine (also substantial harms)",
+              "Anticholinergic effects, sedation, fracture risk, and questionable efficacy at tolerated doses",
+              "Strong · moderate [p.2063, Table 2]"
             ],
             [
               "Baclofen",
-              "Avoid if eGFR <60 mL/min/1.73 m² (incl. chronic dialysis) for encephalopathy; if unavoidable, lowest dose + monitor CNS toxicity",
-              "Strong · moderate"
+              "Avoid if eGFR <60 mL/min/1.73 m² (incl. dialysis); if unavoidable, lowest dose and monitor CNS toxicity",
+              "Increased risk of encephalopathy requiring hospitalization and CNS toxicity",
+              "Strong · moderate [p.2073, Table 6]"
             ],
             [
               "Mirtazapine, SNRIs, SSRIs, TCAs, carbamazepine, oxcarbazepine, antipsychotics, diuretics, tramadol",
-              "Use with caution: SIADH/hyponatremia risk; monitor sodium closely at start and dose changes",
-              "Strong · moderate"
+              "Use with caution; monitor sodium closely at initiation and dose changes",
+              "May cause or exacerbate SIADH and hyponatremia",
+              "Strong · moderate [p.2068, Table 4]"
             ],
             [
-              ">=3 CNS-active drugs",
-              "Avoid >=3 & minimize total (antiepileptics/gabapentinoids, TCAs/SSRIs/SNRIs, antipsychotics, benzodiazepines, Z-drugs, opioids, skeletal muscle relaxants): falls/fractures",
-              "Strong · high"
+              ">=3 CNS-active drugs (antiepileptics/gabapentinoids, TCAs/SSRIs/SNRIs, antipsychotics, benzodiazepines, Z-drugs, opioids, skeletal muscle relaxants)",
+              "Avoid >=3 concurrently; minimize total CNS-active drugs",
+              "Increased risk of falls and fractures with >=3 concurrent CNS drugs",
+              "Strong · high [p.2070, Table 5]"
             ],
             [
               "Aspirin (primary CV prevention)",
-              "Avoid initiating (major bleeding, lack of net benefit); consider deprescribing; indicated for secondary CV prevention",
-              "Strong · high"
+              "Avoid initiating; consider deprescribing (indicated for secondary CV prevention)",
+              "Markedly higher major bleeding risk without net primary prevention benefit",
+              "Strong · high [p.2057, Table 2]"
             ],
             [
               "Non-selective peripheral alpha-1 blockers (doxazosin, prazosin, terazosin)",
               "Avoid as antihypertensives",
-              "Avoid"
+              "High risk of orthostatic hypotension; safer, superior alternatives exist",
+              "Strong · moderate [pp.2058–2059, Table 2]"
             ],
             [
               "Immediate-release nifedipine",
-              "Avoid (hypotension, risk of precipitating myocardial ischemia)",
-              "Avoid"
+              "Avoid",
+              "Causes hypotension and may precipitate myocardial ischemia",
+              "Strong · high [pp.2058–2059, Table 2]"
             ],
             [
               "Amiodarone",
               "Avoid as first-line therapy for AF unless heart failure or substantial LVH",
-              "Avoid"
+              "Greater systemic toxicities than other atrial fibrillation antiarrhythmics",
+              "Strong · high [pp.2058–2059, Table 2]"
             ],
             [
               "Dronedarone",
-              "Avoid in permanent AF or severe or recently decompensated heart failure",
-              "Avoid"
+              "Avoid in permanent AF or severe/recently decompensated HF; caution in mild HFrEF",
+              "Worse outcomes and increased mortality in permanent AF or heart failure",
+              "Strong · high [pp.2058–2059, Table 2]"
             ],
             [
               "Digoxin",
-              "Avoid as first-line therapy for AF or heart failure; if used, avoid >0.125 mg/day",
-              "Avoid"
+              "Avoid as first-line for AF or HF; if used, avoid >0.125 mg/day (caution stopping in HFrEF)",
+              "Safer alternatives exist; higher doses add toxicity without benefit, especially in CKD",
+              "Strong · low (AF/HF), moderate (>0.125 mg/day) [pp.2058–2059, Table 2]"
             ],
             [
               "1st-gen antihistamines (diphenhydramine, hydroxyzine, chlorpheniramine, promethazine, meclizine)",
-              "Avoid (anticholinergic, clearance falls with age, hypnotic tolerance; cumulative risk: falls/delirium/dementia); diphenhydramine OK for acute severe allergy",
-              "Avoid"
+              "Avoid (diphenhydramine acceptable for acute severe allergic reactions)",
+              "Anticholinergic effects, reduced clearance with age, hypnotic tolerance, falls, delirium, and dementia",
+              "Strong · moderate [pp.2057,2059, Table 2]"
             ],
             [
-              "Anticholinergic antidepressants",
-              "Avoid amitriptyline, amoxapine, clomipramine, desipramine, imipramine, nortriptyline, paroxetine, doxepin >6 mg/day (<=6 mg/day placebo-like)",
-              "Avoid"
+              "Anticholinergic antidepressants (amitriptyline, amoxapine, clomipramine, desipramine, imipramine, nortriptyline, paroxetine, doxepin >6 mg/day)",
+              "Avoid (low-dose doxepin <=6 mg/day has placebo-like safety)",
+              "Highly anticholinergic, sedating, and causes orthostatic hypotension",
+              "Strong · high [pp.2057,2059, Table 2]"
             ],
             [
               "Benztropine, trihexyphenidyl",
-              "Avoid; not recommended for preventing or treating extrapyramidal symptoms due to antipsychotics",
-              "Avoid"
+              "Avoid for preventing or treating antipsychotic extrapyramidal symptoms",
+              "High anticholinergic load; ineffective for antipsychotic extrapyramidal symptoms and inferior in Parkinson disease",
+              "Strong · moderate [pp.2057,2059, Table 2]"
             ],
             [
               "Antipsychotics (1st & 2nd generation)",
-              "Avoid except approved uses (schizophrenia, bipolar disorder, Parkinson disease psychosis, adjunctive MDD, short-term antiemetic): stroke/cognitive decline/dementia mortality",
-              "Avoid"
+              "Avoid except schizophrenia, bipolar disorder, Parkinson psychosis, adjunctive MDD, or short-term antiemetic",
+              "Increased risk of stroke, cognitive decline, and mortality",
+              "Strong · moderate [p.2059, Table 2]"
             ],
             [
               "Sliding-scale insulin",
-              "Avoid short/rapid-acting insulin dosed by glucose alone without basal/long-acting in any care setting (hypoglycemia, no better control)",
-              "Avoid"
+              "Avoid short/rapid-acting insulin alone without basal/long-acting insulin in any setting",
+              "Increases hypoglycemia risk without improving glycemic control",
+              "Strong · moderate [pp.2057,2061–2062, Table 2]"
             ],
             [
               "Megestrol",
-              "Avoid (minimal effect on weight; thrombotic events and possible death)",
-              "Avoid"
+              "Avoid",
+              "Minimal weight gain with increased thrombosis and possible mortality risk",
+              "Strong · moderate [pp.2057,2061–2062, Table 2]"
             ],
             [
               "Metoclopramide",
-              "Avoid unless gastroparesis <=12 wk except rare cases (extrapyramidal effects, tardive dyskinesia)",
-              "Avoid"
+              "Avoid unless gastroparesis <=12 wk (rare exceptions)",
+              "Causes extrapyramidal effects and tardive dyskinesia, especially in frail older adults",
+              "Strong · moderate [pp.2057,2061–2062, Table 2]"
             ],
             [
               "Oral mineral oil",
-              "Avoid (aspiration risk)",
-              "Avoid"
+              "Avoid",
+              "Risk of aspiration and adverse effects; safer alternatives available",
+              "Strong · moderate [pp.2057,2061–2062, Table 2]"
             ],
             [
               "Desmopressin",
-              "Avoid for nocturia or nocturnal polyuria (hyponatremia)",
-              "Avoid"
+              "Avoid for nocturia or nocturnal polyuria",
+              "High risk of hyponatremia; safer alternatives available",
+              "Strong · moderate [pp.2057,2061–2062, Table 2]"
             ],
             [
               "Androgens",
-              "Avoid unless indicated for confirmed hypogonadism with clinical symptoms",
-              "Avoid"
+              "Avoid unless confirmed symptomatic hypogonadism",
+              "Potential cardiac problems and risks in men with prostate cancer",
+              "Weak · moderate [pp.2057,2061–2062, Table 2]"
             ],
             [
               "Nitrofurantoin",
-              "Avoid when CrCl <30 mL/min or for long-term suppression",
-              "Avoid"
+              "Avoid if CrCl <30 mL/min or for long-term suppression",
+              "Pulmonary toxicity, hepatotoxicity, and peripheral neuropathy, especially with long-term use",
+              "Strong · low [pp.2057,2061–2062, Table 2]"
             ],
             [
               "Oral non-COX-2-selective NSAIDs",
-              "Avoid chronic use unless alternatives fail + PPI/misoprostol (reduces not eliminates risk); higher GI bleed if >75, corticosteroids, anticoagulants, antiplatelets",
-              "Avoid"
+              "Avoid chronic use (or short-term with steroids/antithrombotics) unless alternatives fail + PPI/misoprostol (reduces not eliminates risk)",
+              "GI ulcers, bleeding (worse >75 yr, steroids, antithrombotics), high blood pressure, kidney injury",
+              "Strong · moderate [pp.2062–2063, Table 2]"
             ],
             [
               "Indomethacin, ketorolac",
-              "Avoid (indomethacin has the most NSAID adverse effects, including CNS effects)",
-              "Avoid"
+              "Avoid (oral and parenteral ketorolac)",
+              "GI bleeding, peptic ulcers, acute kidney injury; indomethacin adds high CNS toxicity",
+              "Strong · moderate [pp.2062–2063, Table 2]"
             ],
             [
               "Meperidine",
-              "Avoid in older adults",
-              "Avoid"
+              "Avoid",
+              "Ineffective at usual oral doses; higher neurotoxicity and delirium risk than other opioids",
+              "Strong · moderate [pp.2062–2063, Table 2]"
             ],
             [
-              "HF: cilostazol, dextromethorphan-quinidine, diltiazem/verapamil",
-              "Avoid cilostazol and dextromethorphan-quinidine in HF; avoid diltiazem and verapamil in HFrEF",
-              "Avoid"
-            ],
-            [
-              "HF: NSAIDs, COX-2 inhibitors, pioglitazone, dronedarone",
+              "Heart failure: NSAIDs, COX-2 inhibitors, pioglitazone, dronedarone",
               "Use with caution if asymptomatic; avoid if symptomatic",
-              "Caution / Avoid"
+              "Fluid retention and HF exacerbation (NSAIDs, COX-2 inhibitors, pioglitazone); increased mortality (dronedarone)",
+              "Strong · low (COX-2 inhibitors), moderate (NSAIDs), high (dronedarone, pioglitazone) [pp.2065–2067, Table 3]"
             ],
             [
-              "Syncope: AChEIs, alpha-1 blockers, tertiary TCAs, chlorpromazine, olanzapine",
-              "Avoid cholinesterase inhibitors (bradycardia); non-selective alpha-1 blockers, tertiary TCAs, chlorpromazine, olanzapine (orthostatic hypotension)",
-              "Avoid"
+              "Syncope: AChEIs, non-selective alpha-1 blockers, tertiary TCAs, chlorpromazine, olanzapine",
+              "Avoid AChEIs in bradycardic syncope; avoid others in orthostatic syncope",
+              "AChEIs cause bradycardia; alpha-1 blockers, tertiary TCAs, chlorpromazine, and olanzapine cause orthostasis",
+              "Strong (AChEIs, tertiary TCAs) / Weak (alpha-1 blockers, antipsychotics) · high [pp.2065–2067, Table 3]"
             ],
             [
               "Parkinson disease: metoclopramide, prochlorperazine, promethazine, antipsychotics",
-              "Avoid metoclopramide, prochlorperazine, promethazine & all antipsychotics except clozapine, pimavanserin, quetiapine",
-              "Avoid"
+              "Avoid all listed except clozapine, pimavanserin, and quetiapine",
+              "Dopamine-receptor antagonism worsens parkinsonian symptoms",
+              "Strong · moderate [pp.2065–2067, Table 3]"
             ],
             [
-              "Gastric or duodenal ulcer history",
-              "Avoid aspirin & non-COX-2-selective NSAIDs unless alternatives fail and gastroprotective agent taken",
-              "Avoid"
+              "Gastric or duodenal ulcer history: aspirin, non-COX-2-selective NSAIDs",
+              "Avoid unless alternatives fail and patient takes a gastroprotective agent (PPI or misoprostol)",
+              "May exacerbate existing ulcers or cause new peptic ulceration",
+              "Strong · moderate [pp.2065–2067, Table 3]"
             ],
             [
-              "Urinary incontinence (women)",
-              "Avoid non-selective peripheral alpha-1 blockers and oral or transdermal estrogen",
-              "Avoid"
+              "Urinary incontinence (women): non-selective alpha-1 blockers, oral/transdermal estrogen",
+              "Avoid in women (intravaginal estrogen excluded)",
+              "Alpha-1 blockers worsen incontinence; systemic estrogen lacks efficacy",
+              "Strong · moderate (alpha-1 blockers), high (estrogen) [pp.2065–2067, Table 3]"
             ],
             [
-              "LUTS or BPH (men)",
-              "Avoid strongly anticholinergic drugs except antimuscarinics for urinary incontinence",
-              "Avoid"
+              "LUTS or BPH (men): strongly anticholinergic drugs",
+              "Avoid in men except urinary-incontinence antimuscarinics",
+              "Decreases urinary flow and may cause urinary retention",
+              "Strong · moderate [pp.2065–2067, Table 3]"
             ],
             [
-              "Delirium or high delirium risk",
-              "Avoid anticholinergics, benzodiazepines, Z-drugs, H2RAs, corticosteroids (lowest/shortest if needed); antipsychotics only if non-drug fails + substantial harm",
-              "Avoid"
+              "Delirium or high delirium risk: anticholinergics, benzodiazepines, Z-drugs, H2RAs, corticosteroids, antipsychotics",
+              "Avoid (steroids lowest/shortest if needed; antipsychotics last resort for substantial harm)",
+              "Potential to induce or worsen delirium",
+              "Strong · low (H2RAs), moderate (others) [pp.2066–2067, Table 3]"
             ],
             [
-              "Dementia or cognitive impairment",
-              "Avoid anticholinergics, benzodiazepines, Z-drugs, and chronic or persistent as-needed antipsychotics",
-              "Avoid"
+              "Dementia or cognitive impairment: anticholinergics, benzodiazepines, Z-drugs, antipsychotics",
+              "Avoid (antipsychotics chronic or persistent as-needed unless non-drug fails and substantial harm)",
+              "Adverse CNS effects; antipsychotics increase stroke, cognitive decline, and mortality",
+              "Strong · moderate [pp.2066–2067, Table 3]"
             ],
             [
-              "Falls/fractures: antidepressants, antiepileptics, opioids",
-              "Avoid SNRIs/SSRIs/TCAs, antiepileptics (except seizures/mood), opioids (except severe acute pain) unless no safer option",
-              "Avoid"
+              "Falls/fractures: SNRIs, SSRIs, TCAs, antiepileptics, opioids",
+              "Avoid unless no safer option (except antiepileptics for seizures/mood; opioids for severe acute pain)",
+              "Causes ataxia, impaired psychomotor function, syncope, and recurrent falls",
+              "Strong · moderate (antidepressants, opioids), high (antiepileptics) [pp.2066–2067, Table 3]"
             ],
             [
               "Falls/fractures: antipsychotics, benzodiazepines, Z-drugs",
-              "Avoid unless safer options unavailable; shorter-acting benzodiazepines are not safer than long-acting ones",
-              "Avoid"
+              "Avoid unless no safer option (short-acting benzodiazepines are not safer)",
+              "Causes ataxia, impaired psychomotor function, syncope, and recurrent falls",
+              "Strong · high [pp.2066–2067, Table 3]"
             ],
             [
-              "Dabigatran (caution)",
-              "Use with caution vs other DOACs (e.g. apixaban) for long-term nonvalvular AF or VTE",
-              "Caution"
+              "Dabigatran",
+              "Use with caution vs apixaban/other DOACs for long-term nonvalvular AF or VTE",
+              "Higher GI bleeding than warfarin and higher major/GI bleeding than apixaban",
+              "Strong · moderate [p.2068, Table 4]"
             ],
             [
               "Prasugrel, ticagrelor",
-              "Use with caution: more major bleeding than clopidogrel, esp. from age 75 (consider prasugrel 5 mg from 75)",
-              "Caution"
+              "Use with caution, especially >=75 yr (consider prasugrel 5 mg from age 75)",
+              "More major bleeding than clopidogrel, especially at age >=75 years",
+              "Strong · moderate [p.2068, Table 4]"
             ],
             [
               "SGLT2 inhibitors",
-              "Use with caution: urogenital infections (esp. women in 1st month) and euglycemic diabetic ketoacidosis",
-              "Caution"
+              "Use with caution and monitor early during treatment",
+              "Increases urogenital infections (women 1st month) and euglycemic diabetic ketoacidosis",
+              "Weak · moderate [p.2068, Table 4]"
             ],
             [
               "TMP-SMX + ACEi/ARB/ARNI",
-              "Use with caution when CrCl is decreased (hyperkalemia)",
-              "Caution"
+              "Use with caution when CrCl is decreased",
+              "Increased hyperkalemia risk with decreased creatinine clearance",
+              "Strong · low [p.2068, Table 4]"
             ],
             [
               "Opioids + benzodiazepines",
               "Avoid concurrent use",
-              "Avoid"
+              "Increased risk of overdose, respiratory depression, and fatal adverse events",
+              "Strong · moderate [pp.2070–2071, Table 5]"
             ],
             [
               "Opioids + gabapentin or pregabalin",
-              "Avoid except transitioning from opioid to gabapentinoid or using gabapentinoid to reduce opioid dose",
-              "Avoid"
+              "Avoid unless transitioning to gabapentinoid or reducing opioid dose (use caution)",
+              "Severe sedation, respiratory depression, and death risk",
+              "Strong · moderate [pp.2070–2071, Table 5]"
             ],
             [
               ">1 anticholinergic drug",
-              "Avoid concurrent use",
-              "Avoid"
+              "Avoid concurrent use; minimize total anticholinergic drugs",
+              "Cumulative anticholinergic load increases cognitive decline, delirium, falls, and fractures",
+              "Strong · moderate [pp.2070–2071, Table 5]"
             ],
             [
               ">=2 RAS inhibitors or RASi + K-sparing diuretic",
-              "Avoid routine use in CKD stage 3a or higher (hyperkalemia)",
-              "Avoid"
+              "Avoid routine concurrent use in CKD stage 3a or higher",
+              "Increased risk of hyperkalemia",
+              "Strong · moderate [pp.2070–2071, Table 5]"
             ],
             [
               "Lithium + ACEi/ARB/ARNI or loop diuretic",
-              "Avoid (lithium toxicity; monitor concentrations)",
-              "Avoid"
+              "Avoid concurrent use; if used together, monitor lithium levels",
+              "Increased risk of lithium toxicity",
+              "Strong · moderate [pp.2070–2071, Table 5]"
             ],
             [
               "Non-selective alpha-1 blockers + loop diuretics",
-              "Avoid in older women (urinary incontinence)",
-              "Avoid"
+              "Avoid in older women unless conditions warrant both drugs",
+              "Increased risk of urinary incontinence in older women",
+              "Strong · moderate [pp.2070–2071, Table 5]"
             ],
             [
               "Phenytoin + TMP-SMX",
               "Avoid concurrent use",
-              "Avoid"
+              "Increased risk of phenytoin toxicity",
+              "Strong · moderate [pp.2070–2071, Table 5]"
             ],
             [
               "Theophylline + cimetidine or ciprofloxacin",
               "Avoid concurrent use",
-              "Avoid"
+              "Increased risk of theophylline toxicity",
+              "Strong · moderate [pp.2070–2071, Table 5]"
             ],
             [
               "Warfarin + amiodarone, ciprofloxacin, macrolides (not azithromycin), TMP-SMX, SSRIs",
-              "Avoid concurrent use (bleeding); if used together, monitor INR closely",
-              "Avoid"
+              "Avoid concurrent use when possible; if used together, monitor INR closely",
+              "Increased risk of bleeding",
+              "Strong · moderate [pp.2070–2071, Table 5]"
             ],
             [
               "Nitrofurantoin, dabigatran, fondaparinux, amiloride, spironolactone, triamterene, duloxetine, NSAIDs, probenecid",
-              "Avoid when CrCl <30 mL/min",
-              "Avoid"
+              "Avoid if CrCl <30 mL/min",
+              "Toxicity, bleeding, hyperkalemia, kidney injury (NSAIDs), GI intolerance (duloxetine), or lost efficacy (probenecid)",
+              "Strong (Weak for duloxetine) · moderate (low for nitrofurantoin) [pp.2071–2073, Table 6]"
             ],
             [
               "Trimethoprim-sulfamethoxazole (kidney)",
-              "Reduce at CrCl 15–29 mL/min; avoid below 15 mL/min",
-              "Reduce / Avoid"
+              "Reduce dose if CrCl 15–29 mL/min; avoid if CrCl <15 mL/min",
+              "Worsening kidney function and hyperkalemia, especially with ACEi, ARB, or ARNI",
+              "Strong · moderate [pp.2071–2073, Table 6]"
             ],
             [
               "Rivaroxaban (kidney)",
-              "Reduce at CrCl 15–50 mL/min per label; avoid below 15 mL/min",
-              "Reduce / Avoid"
+              "Reduce dose per label if CrCl 15–50 mL/min; avoid if CrCl <15 mL/min",
+              "Lack of efficacy or safety data at CrCl <15 mL/min (limited at 15–30)",
+              "Strong · moderate [pp.2071–2073, Table 6]"
             ],
             [
               "Edoxaban (kidney)",
-              "Reduce at CrCl 15–50 mL/min; avoid <15 or >95 mL/min",
-              "Reduce / Avoid"
+              "Reduce dose if CrCl 15–50 mL/min; avoid if CrCl <15 or >95 mL/min",
+              "Lack of efficacy or safety evidence below CrCl 30 mL/min (avoid >95 mL/min)",
+              "Strong · moderate [pp.2071–2073, Table 6]"
             ],
             [
               "Enoxaparin (kidney)",
-              "Reduce below CrCl 30 mL/min",
-              "Reduce"
+              "Reduce dose if CrCl <30 mL/min",
+              "Increased risk of bleeding from reduced renal clearance",
+              "Strong · moderate [pp.2071–2073, Table 6]"
             ],
             [
               "Ciprofloxacin (kidney)",
-              "Reduce common-infection doses below CrCl 30 mL/min",
-              "Reduce"
+              "Reduce common-infection doses if CrCl <30 mL/min",
+              "Increased risk of CNS effects (seizures, confusion) and tendon rupture",
+              "Strong · moderate [pp.2071–2073, Table 6]"
             ],
             [
               "Gabapentin, pregabalin (kidney)",
-              "Reduce below CrCl 60 mL/min",
-              "Reduce"
+              "Reduce dose if CrCl <60 mL/min",
+              "Accumulation causes CNS adverse effects",
+              "Strong · moderate [pp.2071–2073, Table 6]"
             ],
             [
               "Levetiracetam (kidney)",
-              "Reduce at CrCl <=80 mL/min",
-              "Reduce"
+              "Reduce dose if CrCl <=80 mL/min",
+              "Accumulation causes CNS adverse effects",
+              "Strong · moderate [pp.2071–2073, Table 6]"
             ],
             [
               "Tramadol (kidney)",
-              "Below CrCl 30 mL/min: reduce immediate-release, avoid extended-release",
-              "Reduce / Avoid"
+              "At CrCl <30 mL/min, reduce immediate-release dose and avoid extended-release",
+              "Accumulation causes CNS adverse effects",
+              "Weak · low [pp.2071–2073, Table 6]"
             ],
             [
               "Cimetidine, famotidine, nizatidine (kidney)",
-              "Reduce below CrCl 50 mL/min",
-              "Reduce"
+              "Reduce dose if CrCl <50 mL/min",
+              "Increased risk of mental status changes",
+              "Strong · moderate [pp.2071–2073, Table 6]"
             ],
             [
               "Colchicine (kidney)",
-              "Below CrCl 30 mL/min: reduce and monitor",
-              "Reduce"
+              "Reduce dose and monitor if CrCl <30 mL/min",
+              "Increased gastrointestinal, neuromuscular, and bone marrow toxicity",
+              "Strong · moderate [pp.2071–2073, Table 6]"
             ],
             [
               "Dofetilide (kidney)",
-              "Reduce at CrCl 20–59 mL/min; avoid below 20 mL/min",
-              "Reduce / Avoid"
+              "Reduce dose if CrCl 20–59 mL/min; avoid if CrCl <20 mL/min",
+              "QTc prolongation and torsades de pointes",
+              "Strong · moderate [pp.2071–2073, Table 6]"
             ],
             [
               "Apixaban (kidney)",
               "Removed from Beers kidney-function table (2023)",
-              "Removed"
+              "Emerging evidence and clinical experience support safe use at lower renal function",
+              "Removed [pp.2071–2073, Table 6]"
             ]
           ]
         }

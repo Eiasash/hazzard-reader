@@ -30,6 +30,8 @@ Instrumental assessment uses videofluoroscopy or fiberoptic endoscopic evaluatio
 
 Swallowing coordinates ingestion, speaking, and breathing across four regions: the oral cavity, pharynx, larynx, and esophagus. The first three form the **upper aerodigestive tract**, where precise timing alternates breathing and swallowing safely. Roughly 30 oral and pharyngeal muscle pairs and multiple nerves transform this tract. It converts from an airway (<a href="?chapter=31#book-figure-31-1">Figure 31-1</a>) into a food-propelling conduit (<a href="?chapter=31#book-figure-31-2">Figure 31-2</a>).
 
+**Normal swallowing phases across oral and pharyngeal subsystems**
+
 | Subsystem | Key phases and mechanisms (<a href="?chapter=31#book-figure-31-3">Figure 31-3</a>, <a href="?chapter=31#book-figure-31-4">Figure 31-4</a>) |
 | :--- | :--- |
 | **Horizontal (oral cavity)** | Largely volitional preparatory phase (lip/buccal containment, enzymatic saliva lubrication, chewing into a cohesive bolus) and oral transport phase (tongue grooves and seals propel the bolus posteriorly without gravity) |
@@ -81,6 +83,8 @@ Major **aspiration risk factors** include delirium during feeding, impaired orop
 
 Neurologic and neuromuscular conditions are the leading causes of dysphagia (<a href="?chapter=31#book-table-31-3">Table 31-3</a>). They disrupt central control, cranial nerves, neuromuscular junctions, or muscles.
 
+**Causes of dysphagia grouped by etiology category**
+
 | Category | Representative causes |
 | :--- | :--- |
 | **Central & neurodegenerative** | Stroke, head trauma, parkinsonism, progressive supranuclear palsy, olivopontocerebellar atrophy, Huntington disease, Wilson disease, torticollis, tardive dyskinesia, Alzheimer disease and other dementias, multiple sclerosis |
@@ -103,6 +107,8 @@ Symptoms worsen late in the day and improve with rest. Deep tendon reflexes and 
 
 Order serum **anti-acetylcholine receptor (AChR)** antibodies by radioimmunoassay first. If negative, test for anti-muscle-specific tyrosine kinase (MuSK) and lipoprotein receptor-related protein 4 (LRP4) antibodies.
 
+**Myasthenia gravis autoantibodies, sensitivity, and diagnostic notes**
+
 | Antibody | Positivity in MG | Clinical note |
 | :--- | :--- | :--- |
 | **Anti-AChR** | ~85% generalized; 50% ocular | First-line radioimmunoassay |
@@ -124,6 +130,8 @@ Several autoimmune disorders mimic MG bulbar or ocular weakness. Targeted serolo
 
 More than **2000 drugs** can reduce salivary flow and worsen swallowing (<a href="?chapter=31#book-table-31-5">Table 31-5</a>). Amitriptyline causes anticholinergic xerostomia that impairs bolus formation. Antipsychotics given before meals blunt alertness and bulbar control.
 
+**Drug classes causing dysphagia by mechanism**
+
 | Mechanism | Implicated medication classes |
 | :--- | :--- |
 | **Xerostomia (anticholinergic)** | Tricyclic antidepressants, antipsychotics, antihistamines, antispasmodics, antiparkinsonian drugs, antiemetics |
@@ -141,6 +149,8 @@ A detailed **medical history** is the essential first diagnostic step (<a href="
 
 Cognitive or communication deficits often mask dysphagia. Clinicians must screen actively for **warning signs** (<a href="?chapter=31#book-table-31-4">Table 31-4</a>).
 
+**Clinical warning signs of swallowing dysfunction by domain**
+
 | Warning domain | Key clinical signs |
 | :--- | :--- |
 | **Alertness & cognition** | Stupor, sedation, delirium, sundowning, dementia, agitation, playing with food, inappropriate bite size, talking while swallowing |
@@ -149,6 +159,8 @@ Cognitive or communication deficits often mask dysphagia. Clinicians must screen
 | **Patient complaints** | Trouble initiating swallows, throat or chest sticking, food or acid regurgitation, secretion intolerance, unexplained weight loss, postmeal dyspnea, odynophagia, tracheostomy leakage |
 
 Symptom timing, location, and bolus consistency localize the **swallowing failure** (<a href="?chapter=31#book-table-31-6">Table 31-6</a>). Patterns distinguish oral, pharyngeal, and esophageal causes.
+
+**Localizing dysphagia by swallowing phase, symptoms, and etiology**
 
 | Phase / Pattern | Timing & hallmark symptoms | Likely etiology |
 | :--- | :--- | :--- |
@@ -171,6 +183,8 @@ Bedside screening risks false negatives and cannot define swallowing pathophysio
 
 Structured instruments (<a href="?chapter=31#book-table-31-1">Table 31-1</a>) assess five clinical domains. They span dietary intake, patient-reported symptoms, screening, instrumental scoring, and global severity.
 
+**Swallowing screening and assessment tools by domain**
+
 | Domain | Assessment tool | Scope / scale |
 | :--- | :--- | :--- |
 | **Dietary intake** | Functional Oral Intake Scale (FOIS); International Dysphagia Diet Standardisation Initiative Functional Diet Scale (IDDSI-FDS) | FOIS scores **1** (tube dependent) to **7** (unrestricted oral); IDDSI-FDS maps texture restrictions |
@@ -185,12 +199,16 @@ Structured instruments (<a href="?chapter=31#book-table-31-1">Table 31-1</a>) as
 
 The SLP typically performs a **two-part evaluation** (<a href="?chapter=31#book-table-31-7">Table 31-7</a>). A clinical bedside examination comes first, followed by an instrumental study when needed. Bedside findings such as increased secretions or a wet voice only raise suspicion of aspiration. Absence of cough does not exclude silent aspiration, so instrumental assessment is essential to confirm safety and define biomechanics.
 
+**Components of the bedside clinical swallowing evaluation**
+
 | Bedside component | Key clinical assessments |
 | :--- | :--- |
 | **History** | Patient and caregiver report, pneumonia, neurologic insult, nutrition, gastrointestinal history, prior surgery, medications |
 | **Speech & voice** | Breathiness, harshness, wet or gurgly quality, strained voice, dysphonia or aphonia, resonance |
 | **Oropharyngeal exam** | Tongue strength and range, lip seal, jaw movement, palatal symmetry, dysarthria, oral apraxia, volitional cough, secretion control |
 | **Trial swallows & meal** | Thin liquid, thick liquid, puree, and solid trials (transit, laryngeal elevation, postswallow voice, spontaneous cough) plus meal observation |
+
+**Videofluoroscopy versus FEES for instrumental swallowing evaluation**
 
 | Instrumental study | Strengths & clinical utility | Limitations & risks |
 | :--- | :--- | :--- |
@@ -199,7 +217,7 @@ The SLP typically performs a **two-part evaluation** (<a href="?chapter=31#book-
 
 > Current practice (not the book): Perform validated screening within 24 hours after stroke before oral intake or medications (Class 1). Use videofluoroscopy or FEES over bedside testing alone for suspected dysphagia (Class 1).
 
-<p class="section-sources">Sources: <a href="?chapter=31#p448">Hazzard pp. 448–449</a>; Harrison 22e (p. 296); American Heart Association/American Stroke Association (AHA/ASA) Stroke Rehabilitation Guideline (Richards et al., <em>Stroke</em> 2026;57:e580–e582); Canadian Stroke Best Practice Recommendations (2019).</p>
+<p class="section-sources">Sources: <a href="?chapter=31#p448">Hazzard pp. 448–449</a>; Harrison 22e (p. 296); American Heart Association/American Stroke Association (AHA/ASA) Stroke Rehabilitation Guideline (Richards et al. <em>Stroke</em> 2026;57:e580–e582); Canadian Stroke Best Practice Recommendations (2019).</p>
 
 ## Treatment: compensation, diet modification, and rehabilitation
 
@@ -222,6 +240,8 @@ Speech-language pathologists recommend adaptive equipment, while occupational th
 **Diet modification** is the most common compensatory intervention. Older adults aspirate thin liquids (water, tea, coffee) most easily. Routine liquid thickening is widespread in nursing homes despite hurting quality of life and lacking strong efficacy data. Pureed or cohesive soft diets and added sauces reduce dry particles while the dietitian protects nutrition and hydration.
 
 The **European Society for Clinical Nutrition and Metabolism (ESPEN)** recommends texture-modified, enriched foods for dysphagic older adults at malnutrition risk. Clinicians should monitor intake and hydration closely whenever thickened liquids are prescribed. Two landmark randomized trials enrolled patients aged 50 or older with Parkinson disease or dementia. These trials distinguish immediate imaging results from 3-month clinical outcomes.
+
+**Chin-down posture versus thickened liquids trial outcomes**
 
 | Trial (population) | Key comparison & results | Clinical takeaway |
 | :--- | :--- | :--- |
@@ -269,6 +289,8 @@ An angiotensin-converting enzyme (ACE) inhibitor may reduce risk in hypertension
 ## Oral versus nonoral intake and feeding tubes in advanced dementia
 
 Deciding between oral feeding and enteral nutrition cannot rely solely on swallowing mechanics or instrumental findings. Clinicians must weigh **autonomy**, dignity, self-respect, and QOL, placing the competent patient's wishes before the family's. Because nonoral feeding carries major harms in frail older adults, behavioral, dietary, and environmental strategies are often preferred.
+
+**Complications of nasogastric versus gastrostomy feeding tubes**
 
 | Feeding route | Key complications |
 | :--- | :--- |
@@ -391,7 +413,7 @@ Past-exam questions linked to this chapter (2):
 
 <details class="study-self-check" data-check-key="31s:6"><summary>By which four mechanisms do medications contribute to dysphagia?</summary>
 
-<strong>Xerostomia, reduced peristalsis, delayed neuromuscular responses, and esophageal injury</strong> (e.g., from anticholinergics, calcium channel blockers, nitrates, antipsychotics, or large pills). (<a href="?chapter=31#p446">p446</a>)
+<strong>Xerostomia, reduced peristalsis, delayed neuromuscular responses, and esophageal injury</strong> (e.g. from anticholinergics, calcium channel blockers, nitrates, antipsychotics, or large pills). (<a href="?chapter=31#p446">p446</a>)
 
 </details>
 
@@ -455,14 +477,18 @@ Past-exam questions linked to this chapter (2):
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch31">Ham's chapter 31: Malnutrition and Feeding Problems</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Prevalence</strong></p>
-<ul>
-<li>Differs from Hazzard: Ham's reports dysphagia affects <strong>7%–13%</strong> of people over <strong>65</strong>, whereas Hazzard gives rates near <strong>15%</strong> in independent community-dwelling older adults and above <strong>40%</strong> in institutions. <span class="hams-cite">(Ham's p. 312)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Dysphagia prevalence</td><td>Near <strong>15%</strong> in independent community-dwelling older adults; above <strong>40%</strong> in institutions</td><td>Affects <strong>7%–13%</strong> of people over <strong>65</strong> (Ham's p. 312)</td></tr>
+</tbody>
+</table>
 <h3 id="hams-ch45">Ham's chapter 45: Geriatric Gastroenterology: A Case-Based Approach</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Dysphagia</strong></p>
-<ul>
-<li>Impaired swallowing affects almost <strong>90%</strong> of patients with Parkinson disease, raising aspiration risk. <span class="hams-cite">(Ham's p. 474)</span></li>
-<li>Edentulous older adults develop dysphagia via reduced tongue propulsive force, prolonged submental muscle response, and delayed laryngeal vestibule closure and upper esophageal sphincter opening. <span class="hams-cite">(Ham's p. 473–474)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Parkinson disease dysphagia</td><td>Not specified</td><td>Impaired swallowing affects almost <strong>90%</strong> of patients with Parkinson disease, raising aspiration risk (Ham's p. 474)</td></tr>
+<tr><td>Dysphagia in edentulous adults</td><td>Not specified</td><td>Edentulous older adults develop dysphagia via reduced tongue propulsive force, prolonged submental muscle response, and delayed laryngeal vestibule closure and upper esophageal sphincter opening (Ham's pp. 473–474)</td></tr>
+</tbody>
+</table>
 </div>

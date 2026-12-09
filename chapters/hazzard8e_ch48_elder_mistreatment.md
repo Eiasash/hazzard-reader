@@ -38,7 +38,6 @@ Virtually all experts, clinicians, and reasonable laypersons will agree that egr
 
 *TABLE 48-1 ■ REPRESENTATIVE DEFINITIONS OF ELDER MISTREATMENT*
 
-
 Data from Aravanis SC, Adelman RD, Breckman R, et al. Diagnostic and treatment guidelines on elder abuse and neglect. Arch Fam Med. 1993;2(4):371–388.
 
 Who exactly is the responsible caretaker, especially when multiple adult children are available to assume that role, but only one has “stepped up” because of birth order or some other arbitrary circumstance? And is it fair to label that adult child an “elder neglector” when caregiving becomes physically or psychologically impossible?
@@ -60,7 +59,6 @@ Much research has focused on identifying risk factors for elder mistreatment per
 ![Table 48-2](hazzard8e_ch48_table-48-2_p721.webp)
 
 *TABLE 48-2 ■ POSSIBLE RISK FACTORS FOR ELDER MISTREATMENT*
-
 
 Reproduced with permission from Lachs MS, Pillemer K. Abuse and neglect of elderly persons. N Engl J Med. 1995;332(7):437–443.
 
@@ -108,7 +106,6 @@ All screening instruments may assist the clinician by serving as “checklists�
 
 *FIGURE 48-1. Elder Abuse Suspicion Index (EASI). (Reproduced with permission from Yaffe MJ, Wolfson C, Lithwick M, et al. Development and validation of a tool to improve physician identification of elder abuse: the Elder Abuse Suspicion Index (EASI). J Elder Abuse Negl. 2008;20[3]:276–300.)*
 
-
 emerging consensus that patients of all ages should be routinely screened for family violence, an optimal strategy or instrument has not emerged. Patients should be asked candidly and calmly about the etiology of any unexplained injuries or other findings. Often patients are at first unwilling to speak candidly about being an elder abuse victim for reasons of embarrassment, shame, or fear of retribution from the perpetrator who is frequently a caregiver.
 > Current practice (not the book): Israel’s Ministry of Health advises clinicians to look for physical, behavioural and social signs of abuse or neglect, discuss concerns with the clinical team, document findings and assess whether a report is required. <span class="inline-cite-group">(<a href="https://www.gov.il/BlobFolder/reports/preventing-elder-abuse-in-hospitals-and-hmo-training-manual/he/files_tutorials_preventing-elder-abuse-in-hospitals-and-hmo-training-manual_preventing-elder-abuse-in-hospitals-and-hmo-training-manual-d5.pdf#page=2">MoH</a>)</span>
 
@@ -132,7 +129,6 @@ The first step in confronting any confirmed case of family violence is ensuring 
 
 *TABLE 48-3 ■ CLINICAL MANIFESTATIONS OF POTENTIAL MISTREATMENT WITH RECOMMENDED ASSESSMENT*
 
-
 Reproduced with permission from Lachs MS, Pillemer K. Abuse and neglect of elderly persons. N Engl J Med. 1995;332(7):437–443.
 
 <span id="ch48-aps" data-reader-metadata="exam"></span>violence (Table 48-4). What are the specific steps the victim should take if the perpetrator of mistreatment becomes acutely violent? Options include calling the local police department, accessing shelters, emergency department use/hospital admission, or respite care in some evolved systems of long-term care. Additionally, in most states, cases of elder abuse must be reported to adult protective services agencies. This typically results in a home visit to adjudicate the veracity of such a report. State protective service agencies vary widely with respect to their caseloads and available resources; ideally a coordinated approach that brings to bear their expertise and resources in collaboration with the physician and multidisciplinary team produces the best response.
@@ -146,7 +142,6 @@ Reproduced with permission from Lachs MS, Pillemer K. Abuse and neglect of elder
 ![Table 48-4](hazzard8e_ch48_table-48-4_p725.webp)
 
 *TABLE 48-4 ■ SAFETY PLAN FOR VICTIMS OF ELDER MISTREATMENT OR OTHER VICTIMS OF FAMILY VIOLENCE WITH CAPACITY WHO INSIST ON REMAINING IN AN ABUSIVE ENVIRONMENT*
-
 
 likely intervention will involve the appointment of a guardian in collaboration with adult protective service agencies or other elder social service programs in the community that serve such functions. In such a proceeding, the clinician’s role is to provide objective evidence that documents the lack of decision-making capacity. The clinician may also have a role in ensuring the alleged perpetrator of mistreatment does not become the guardian.
 

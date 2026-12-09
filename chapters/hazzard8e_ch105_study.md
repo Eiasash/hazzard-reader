@@ -34,6 +34,8 @@ Microaspiration of oropharyngeal and sinus flora causes most pneumonia cases. Si
 
 Normal respiratory and immune aging blunt dyspnea, weaken vaccine responses, and hasten respiratory failure. Key physiologic shifts include:
 
+**Age-related respiratory and immune changes predisposing to pneumonia**
+
 | System | Decreased with aging | Increased with aging |
 | --- | --- | --- |
 | Respiratory mechanics and drive | Rib-cage mobility, muscle strength, hypoxemia and hypercapnia responses | Dead space, residual volume |
@@ -43,6 +45,8 @@ Normal respiratory and immune aging blunt dyspnea, weaken vaccine responses, and
 ### Host risk and protective factors
 
 Both host comorbidities and common medications alter pneumonia risk. Key clinical drivers and protective factors are summarized below:
+
+**Comorbidities and aspiration risk factors for pneumonia**
 
 | Factor type | Pneumonia and aspiration drivers | Mechanism or clinical note |
 | --- | --- | --- |
@@ -71,6 +75,8 @@ Viruses contribute to 12% to 18% of pneumonia cases overall. Seasonal influenza,
 
 Other respiratory viruses usually cause milder disease in immunocompetent adults. Examples are parainfluenza, HMPV, adenovirus, and rhinovirus. Coronaviruses besides severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) behave similarly. Host immune defects also predict specific opportunistic infections:
 
+**Opportunistic pneumonia pathogens by host immune defect**
+
 | Host immune defect | Predominant opportunistic pathogens |
 | --- | --- |
 | Neutropenia | *Staphylococcus aureus*, *Pseudomonas aeruginosa*, *Aspergillus*, *Mucor*, *Candida* |
@@ -79,6 +85,8 @@ Other respiratory viruses usually cause milder disease in immunocompetent adults
 ### Hospital-acquired and health care–associated pneumonia
 
 Hazzard defines **hospital-acquired pneumonia (HAP)** by timing relative to admission. It begins more than 48 hours after admission or within 10 to 14 days after discharge. Early HAP occurs within 5 days, whereas late HAP occurs after 5 days:
+
+**Comparison of HAP timing, Common causative pathogens**
 
 | HAP timing | Common causative pathogens |
 | --- | --- |
@@ -116,6 +124,8 @@ Six clinical and baseline risk factors define the Ewig and Brito–Niederman cri
 ![Table 105-2: Risk factors for infection by less common pathogens (p. 1682)](hazzard8e_ch105_table105-2_p1682.webp)
 
 ![Table 105-3: Clinical and epidemiologic conditions related to specific pathogens (p. 1683)](hazzard8e_ch105_table105-3_p1683.webp)
+
+**Risk factors for resistant and aspiration pneumonia pathogens**
 
 | Pathogen or exposure | Key clinical risk factors | Practical clue or exam point |
 | --- | --- | --- |
@@ -179,6 +189,8 @@ CURB-65 scores confusion, urea, respiratory rate, blood pressure, and age 65 or 
 
 ![Figure 105-2: Pneumonia severity assessment by clinical situation, biomarkers, and prognostic scales (p. 1686)](hazzard8e_ch105_figure105-2.webp)
 
+**Pneumonia severity scores, thresholds, and care settings**
+
 | Severity scale | Core criteria and key thresholds | Risk strata and site of care |
 | --- | --- | --- |
 | Pneumonia Severity Index (PSI) | Age-weighted score plus comorbidities, exam, labs, and oxygenation | 30-day mortality: I (≤50 y, no risks) 0.1%, II (≤70 pts) 0.6%, III (71–90) 2.8%, IV (91–130) 8.2%, V (>130) 29.2% |
@@ -201,6 +213,28 @@ Useful frailty screens include Identification of Seniors at Risk (ISAR) and the 
 
 Exam traps cluster around CURB-65 and SCAP scoring. **Diastolic blood pressure 60 mm Hg or lower** scores 1 point even when systolic pressure exceeds 90 mm Hg. Age alone (score 1) does not require admission. In SCAP, arterial pH below 7.30 (13 points) carries the highest single weight.
 
+**Pneumonia imaging and site-of-care flow**
+
+```flow
+Suspect pneumonia (tachypnea or delirium, even afebrile) -> obtain chest radiograph (p. 1684)
+Initial radiograph negative (up to 30% if dehydrated/neutropenic) (p. 1684)?
+yes: Repeat chest radiograph in 24-48 hours; reserve CT if unclear (p. 1684)
+no: Score PSI or CURB-65 plus frailty (ISAR/TRST) and oxygenation (p. 1686)
+PSI class >= III or CURB-65 >= 2 (p. 1687)?
+yes: Admit (short-stay unit safe if PSI III or CURB-65 2); check ICU scales (p. 1687)
+no: Outpatient care (or treat nursing-home resident on-site if stable) (p. 1687)
+```
+
+```chart
+type: bar
+title: Pneumonia Severity Index 30-day mortality (%)
+Class I (<=50 y, no risks) | 0.1% | p. 1686
+Class II (<=70 pts) | 0.6% | p. 1686
+Class III (71-90 pts) | 2.8% | p. 1686
+Class IV (91-130 pts) | 8.2% | p. 1686
+Class V (>130 pts) | 29.2% | p. 1686
+```
+
 <p class="section-sources">Sources: <a href="?chapter=105#p1683">Hazzard pp. 1683–1687</a> · <a href="?chapter=105#book-table-105-4">Table 105-4</a> · <a href="?chapter=105#book-table-105-5">Table 105-5</a> · <a href="?chapter=105#book-table-105-6">Table 105-6</a> · <a href="?chapter=105#book-table-105-7">Table 105-7</a> · <a href="?chapter=105#book-figure-105-2">Figure 105-2</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/40679934/">ATS 2025</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-227a6daa38612e9f01223419,mcq-d9bbf859bdecffecf6be2702,mcq-a755639ae8845f1d1ee36a9e,mcq-2248e492e6c2e7ba57331629,mcq-ffcc81375b777601f194e52e,mcq-c982624ebb3a0cc1c5b9af74">Asked 6x · 2026, 2024, 2023, 2022, 2021, 2020</a></p>
 
@@ -213,6 +247,8 @@ Two questions guide initial antibiotics. Does the patient have severe pneumonia 
 Non-frail patients without resistance risks receive standard adult regimens. Mildly frail patients are independent or nearly independent in basic ADLs. They receive standard regimens plus functional monitoring and rehabilitation. Moderately to severely frail patients need broader coverage aligned with goals of care.
 
 ![Table 105-8: Treatment of community-acquired pneumonia in older adults (p. 1688)](hazzard8e_ch105_table105-8_p1688.webp)
+
+**Empiric pneumonia antibiotic regimens by clinical setting**
 
 | Clinical setting or pathogen | Hazzard regimen | Key clinical rule |
 | --- | --- | --- |
@@ -264,6 +300,8 @@ Most patients stabilize in 3 to 4 days, or up to 7 days if frail. **Treatment fa
 
 Patients must meet clinical stability thresholds before hospital discharge. Required criteria and supportive inpatient measures include:
 
+**Pneumonia supportive care targets and discharge criteria**
+
 | Care domain | Required targets and measures |
 | --- | --- |
 | Vital signs for discharge | Heart rate <100 beats/min, respiratory rate <24 breaths/min, axillary temperature <37.2 °C, SBP >90 mm Hg, SpO₂ >90% |
@@ -274,6 +312,17 @@ Patients must meet clinical stability thresholds before hospital discharge. Requ
 In advanced dementia with limited prognosis, IV antibiotics have unproven benefit. Palliative care may be appropriate individually.
 
 Two classic exam traps stand out here. Persistent fever and tachycardia at day 3 fail discharge criteria and require continuing inpatient antibiotics. Both **cefepime and ceftazidime** cover *Pseudomonas aeruginosa* in late HAP. Ertapenem covers ESBL pathogens but lacks antipseudomonal activity.
+
+**Pneumonia therapy, stability, and failure timeline**
+
+```flow
+Day 0: give first antibiotic dose promptly; avoid fluoroquinolones if TB suspected (p. 1689)
+Day 1 onward: supportive care + mobilize out of bed >=20 min/day if able (p. 1690)
+Days 3-4 (up to 7 if frail): check HR <100, RR <24, T <37.2 C, SBP >90, SpO2 >90% (p. 1687)
+Stable by days 3-4 without deterioration, respiratory failure, or shock <=72 h (p. 1690)?
+yes: Switch IV to oral and treat 5-7 days (extend if Legionella, MRSA, resistant GNB) (p. 1690)
+no: Treatment failure (5x mortality) -> broaden therapy, re-image, check comorbidities/PE/TB (p. 1690)
+```
 
 <p class="section-sources">Sources: <a href="?chapter=105#p1687">Hazzard pp. 1687–1690</a> · <a href="?chapter=105#book-table-105-8">Table 105-8</a> · <a href="?chapter=105#book-table-105-9">Table 105-9</a> · <a href="?chapter=105#book-table-105-10">Table 105-10</a> · <a href="?chapter=105#book-table-105-11">Table 105-11</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/40679934/">ATS 2025</a> · <a href="https://www.idsociety.org/practice-guideline/amr-guidance/">IDSA AMR 2026</a> · <a href="https://www.idsociety.org/practice-guideline/hap_vap/">IDSA/ATS HAP/VAP 2016</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-dd3ca4e7f3e974c9a3ac3e3f,mcq-f3014e4124339403b1e47209,mcq-f547478edb34790220a0c2ec">Asked 3x · 2026, 2022</a></p>
@@ -295,6 +344,8 @@ In older adults at aspiration risk, **oral hygiene** may reduce pneumonia. Howev
 Medication review and comorbidity optimization further lower pneumonia risk. Avoid sedatives and antipsychotics. Stop **proton pump inhibitors** lacking clear indication because achlorhydria promotes gastric bacterial colonization.
 
 Optimize diabetes, heart failure, and overall nutrition. Consider ACE inhibitors for hypertension or heart failure to support the cough reflex.
+
+**Oral care and positioning measures to prevent aspiration pneumonia**
 
 | Prevention domain | Hazzard protocol and targets | Evidence or clinical caveat |
 | --- | --- | --- |
@@ -333,6 +384,8 @@ In about 95% of cases, immunity halts replication around 3 weeks. This establish
 
 Healthy infected adults carry a **5% to 10% lifetime risk** of active TB. Between 50% and 80% of reactivations occur within 2 years. Untreated HIV coinfection raises that risk to 10% annually. Reactivation drives most cases in low-prevalence countries, whereas exogenous reinfection predominates in high-burden areas.
 
+**Tuberculosis lesion stages and reactivation risk factors**
+
 | TB stage or risk driver | Key features or reactivation triggers | Clinical note |
 | --- | --- | --- |
 | Primary and healed lesions | Subpleural Ghon focus, Ghon complex with hilar nodes, calcified Ranke complex, apical Simon foci | Replication halts near 3 weeks in ~95% |
@@ -354,6 +407,8 @@ Both miliary TB and meningitis occur more often in older adults than younger adu
 - Acute respiratory distress syndrome (ARDS)
 
 Obtain chest radiography and sputum for acid-fast bacilli (AFB) smear and culture in every suspected case. If sputum is unobtainable, consider induction or bronchoscopy while weighing frailty. You can also biopsy affected tissue for caseous granulomas.
+
+**Tuberculosis diagnostic tests, thresholds, and key limitations**
 
 | Diagnostic test | Key threshold or timing | Clinical limitation or pearl |
 | --- | --- | --- |
@@ -393,6 +448,8 @@ In untreated HIV coinfection, time antiretroviral therapy (ART) by CD4 count and
 
 ![Table 105-12: Treatment of pulmonary tuberculosis (p. 1695)](hazzard8e_ch105_table105-12_p1695.webp)
 
+**Active tuberculosis treatment regimens, durations, and intolerances**
+
 | Clinical scenario or drug intolerance | Hazzard regimen | Duration or key monitoring rule |
 | --- | --- | --- |
 | Standard drug-susceptible active TB | Isoniazid, rifampin, pyrazinamide, ethambutol, then isoniazid and rifampin | 2 months intensive plus 4 months continuation (6 months total) |
@@ -412,6 +469,19 @@ Isoniazid, rifampin, and pyrazinamide cause hepatotoxicity, whereas ethambutol d
 **Stop all hepatotoxic drugs** if bilirubin reaches 3 mg/dL or higher. Also stop if transaminases exceed 5 times upper limit of normal (ULN), or 3 times ULN with symptoms. Restart agents one by one once liver tests normalize or fall below 2 times normal.
 
 The main exam trap in geriatric TB involves skin testing. Never rely on a negative single-step TST to exclude active TB. Also remember that prior BCG vaccination can produce a **false-positive TST** reaction.
+
+**Active tuberculosis therapy and hepatotoxicity flow**
+
+```flow
+Check baseline bilirubin, alkaline phosphatase, and transaminases before starting therapy (p. 1696)
+2 mo intensive: isoniazid + rifampin + pyrazinamide + ethambutol (+ pyridoxine if risk) (p. 1695)
+Bilirubin >=3 mg/dL, transaminases >5x ULN, or >3x ULN with symptoms (p. 1696)?
+yes: Stop all hepatotoxic drugs -> restart one by one when LFTs <2x normal (p. 1696)
+no: Drop ethambutol once susceptible -> start isoniazid + rifampin continuation (p. 1694)
+Cavitary disease + positive month-2 culture, or pyrazinamide omitted (p. 1694)?
+yes: Extend continuation to 7 months for 9 months total therapy (p. 1694)
+no: Finish 6-month total course (positive culture at 4-5 months = failure) (p. 1695)
+```
 
 <p class="section-sources">Sources: <a href="?chapter=105#p1692">Hazzard pp. 1692–1696</a> · <a href="?chapter=105#book-table-105-12">Table 105-12</a> · <a href="https://www.gov.il/BlobFolder/policy/epid-495640526/he/files_regulation_epidemiology_epid-495640526.pdf#page=4">Israel MoH TB Policy</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11755361/">ATS/ERS/IDSA TB 2025</a> · <a href="https://www.idsociety.org/practice-guideline/treatment-of-drug-susceptible-tb/treatment-of-drug-resistant-and-drug-susceptible-tb-2025-update/">ATS/ERS/IDSA DR-TB 2025</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-cb2418301a941a2746f83dca">Asked 1x · 2025</a></p>
@@ -439,39 +509,34 @@ The main exam trap in geriatric TB involves skin testing. Never rely on a negati
 
 ### What the exam asked
 
-- **2026, 2024, 2023, 2022, 2020:** **CURB-65** guides care. Confusion, urea >44 mg/dL (BUN >20), RR ≥30, SBP <90 or DBP ≤60, age ≥65 score 1 each. Scores 0–1 (<2%) suit home; 3 (15%) admit; 4–5 (>40%) admit/ICU.
-- **2026:** Late HAP (≥5 days) or risk cases need an antipseudomonal β-lactam. **Cefepime** and **ceftazidime** cover *Pseudomonas aeruginosa*.
-- **2025, 2020:** **Oral hygiene** lowers aspiration pneumonia risk; **omeprazole** (proton pump inhibitors) increases risk.
-- **2025:** The **tuberculin skin test (TST)** can yield false-positive results after BCG vaccination.
-- **2024:** Chronic **hemodialysis** within 30 days meets Hazzard’s health care–associated pneumonia (HCAP) criteria (now retired).
-- **2024:** Severe COPD, bronchiectasis, and recent hospitalizations raise ESBL risk. **Ertapenem** covers ESBL pathogens without *Pseudomonas* activity.
-- **2022:** Persistent fever and tachycardia fail **discharge readiness** (HR <100/min, axillary temp <37.2 °C); continue inpatient antibiotics.
-- **2022:** Non-frail CAP outpatient (CURB-65 1, age) receives **cefuroxime** or amoxicillin-clavulanate plus **azithromycin** or fluoroquinolone.
-- **2021:** Major SCAP criteria are **arterial pH <7.30** (13 pts) and SBP <90 mm Hg (11 pts).
-- **2021:** **Diabetes mellitus** is a pneumonia host risk factor.
-- **2021:** Severe COPD with **forced expiratory volume in 1 second <35%** raises *Pseudomonas aeruginosa* risk.
+- **2026:** In hospital-acquired pneumonia (HAP) with risk factors, **cefepime** and **ceftazidime** cover *Pseudomonas aeruginosa*.
+- **2025, 2020:** **Oral hygiene** may reduce aspiration pneumonia (unproven in nursing-home trials); **omeprazole** raises risk; ACE inhibitors may protect.
+- **2025:** Prior **BCG** can cause false-positive **tuberculin skin test (TST)** results.
+- **2024:** Severe COPD, bronchiectasis, and repeated admissions raise *Pseudomonas* and ESBL risk; **ertapenem** covers ESBL without *Pseudomonas*.
+- **2022:** Non-frail outpatient CAP receives **cefuroxime** or amoxicillin-clavulanate plus **azithromycin** or fluoroquinolone.
+- **2021:** **Diabetes mellitus** is a pneumonia risk factor.
 
-### Must-know thresholds and rules
-
-Pneumonia incidence is 2–10/1,000/year, rising to 25–40/1,000/year over age 65. Hospitalized 30-day mortality is 23%, triple after age 85 versus 65–74. Registry mortality is 7%–35%, ICU admission 10%–20%, mean stay 5 days, and 30-day readmission ~20%. Silent microaspiration affects up to 50%, and initial radiographs miss up to 30% (repeat 24–48 h).
-
-Over 1.7 billion people (~25% globally) carry *Mycobacterium tuberculosis*, with ~95% primary latency. Healthy adults have 5%–10% lifetime reactivation (50%–80% within 2 years), versus 10%/year in untreated HIV. Treat latent TB with 9 months isoniazid, 4 months rifampin, or 12 weeks isoniazid plus rifapentine. Active TB uses 2 months 4-drug therapy, then ≥4 months isoniazid–rifampin plus pyridoxine 10–50 mg/day.
-
-| Pneumonia domain | Cutoffs and thresholds | Clinical notes |
+| Measure | Value | Page / Asked |
 | --- | --- | --- |
-| Pathogen shares | *S. pneumoniae* 20%–65%, viruses 12%–18%, *P. aeruginosa* 1%–2% | Influenza, RSV, or HMPV 8%–14%; ESBL *Klebsiella* ≤35% |
-| Windows and resistance | HAP >48 h (late ≥5 d), HCAP ≥2 d/90 d or dialysis ≤30 d | HCAP ≤50% ED cases (10%–30% resistant); Shorr MDR 4/3/2/1 (0 = 84% NPV); Shorr MRSA ≤1 low risk; Barthel <50 + severe = 27% vs 2%; >4 courses/yr |
-| Diagnostics | Sputum ~1/3; pneumococcal antigen >60% sens / >90% spec; lactate ≥2 mmol/L | Pneumococcal antigen positive ≤3 mo; *Legionella* serogroup I >90% sens |
-| PSI and CURB-65 | PSI I–V: 0.1%/0.6%/2.8%/8.2%/29.2%; CURB-65: 0–1 (0.7%–2.1%), 2 (9.2%), 3 (15%), 4–5 (>40%) | Admit PSI ≥III or CURB-65 ≥2; short-stay PSI III or CURB-65 2 |
-| SCAP, SMART-COP, ICU | SCAP >20 high; SMART-COP ≥7 very high; ICU 1 major or 3 minor | SMART-COP <50 y: RR ≥25, PaO₂ <70, SpO₂ ≤93%, PaO₂/FiO₂ <333; minor ICU extras: acidosis, lactate >3 mmol/L, low Na, high glucose, alcohol |
-| Stability and prevention | Stabilize 3–4 d (≤7 d frail); failure ≤72 h or 3–4 d = 5× mortality | Course 5–7 d (current <5 d nonsevere); mobilize ≥20 min/d; denture soak 10 min; PCV13 → PPSV23 ≥8 wk (MoH PCV20 ≥65 y) |
-
-| Tuberculosis domain | Cutoffs and intervals | Clinical rules |
-| --- | --- | --- |
-| Burden and peaks | High ≥100/100,000 vs low <25/100,000; peaks 15–35 y and >65 y | Reactivation leads in low-burden countries |
-| Smear, culture, skin test | Smear 10⁴–10⁵/mL; standard culture ≤6 wk; radiometric ≥8 d | Two-step TST: repeat <10 mm at 2 wk (+ if ≥10 mm and ≥6 mm rise); prophylaxis ≥15 mm rise; MoH Mantoux first |
-| Extensions and new regimens | Primary isoniazid resistance ≥4% needs 4 drugs; month-2 + culture 10% | 9 mo total if cavitary + month-2 + culture or no pyrazinamide; current 4-mo rifapentine–moxifloxacin (≥12 y) and 6-mo bedaquiline–pretomanid–linezolid (≥14 y) |
-| Hepatotoxicity | Isoniazid toxicity 4%–5% (>65 y) vs <1% (<65 y); asymptomatic AST ~20% | Stop hepatotoxic drugs if bilirubin ≥3 mg/dL or AST/ALT >5× ULN (>3× with symptoms); restart <2× normal |
+| CURB-65 | 1 pt each: confusion, urea >44 mg/dL (BUN >20), RR ≥30/min, SBP <90 or DBP ≤60 mm Hg, age ≥65 y; mortality: 0–1 (0.7%–2.1%, home), 2 (9.2%, consider hospital), 3 (15%, admit), 4–5 (>40%, admit/ICU) | [p. 1686](?chapter=105#p1686) · 2026, 2024, 2023, 2022, 2020 |
+| HAP windows | >48 h inpatient (10–14 d post-discharge); early <5 d vs late ≥5 d | [p. 1681](?chapter=105#p1681), [p. 1688](?chapter=105#p1688) · 2026 |
+| HCAP (Hazzard; ≥1) | Chronic dialysis ≤30 d, ≥2 d stay/90 d, nursing home, home infusion/wound, MDR contact (up to 50% ED may meet; 10%–30% resistant) | [p. 1682](?chapter=105#p1682) · 2024 |
+| Discharge criteria | HR <100/min, RR <24/min, axillary temp <37.2 °C, SBP >90 mm Hg, SpO₂ >90%, baseline awareness, oral intake | [p. 1687](?chapter=105#p1687) · 2022 |
+| SCAP score | Major: pH <7.30 (13), SBP <90 (11); minor (5–9): RR >30, PaO₂ <54, PaO₂/FiO₂ <250, confusion, BUN >30, multilobar, ≥80 y; high >20 | [p. 1686](?chapter=105#p1686) · 2021 |
+| *P. aeruginosa* risk | COPD FEV₁ <35%, >4 antibiotic courses/yr, bronchiectasis, nasogastric feeding, ICU | [p. 1682](?chapter=105#p1682) · 2021 |
+| Burden & outcomes | 2–10/1,000/yr (25–40 >65 y); 30-d mortality 23% (3× >85 vs 65–74 y); registry 7%–35%; ICU 10%–20%; readmission ~20%; microaspiration up to 50% | [p. 1680](?chapter=105#p1680) |
+| Pathogens | *S. pneumoniae* 20%–65%; viruses 12%–18% (influenza/RSV/HMPV may cause 8%–14%) | [p. 1681](?chapter=105#p1681) |
+| MDRO, MRSA, ESBL | Shorr MDRO 4/3/2/1 (0 = 84% NPV); severe + ≥2 risks (Barthel <50): 27% vs 2%; MRSA ≤1 low risk; *P. aeruginosa* 1%–2%; ESBL *Klebsiella* 35% (Europe) | [p. 1682](?chapter=105#p1682), [p. 1683](?chapter=105#p1683) |
+| CXR, sputum, antigens | CXR may miss up to 30% (repeat 24–48 h); sputum ~1/3; pneumococcal antigen >60% sens / >90% spec (up to 3 mo); *Legionella* I >90% sens; lactate ≥2 mmol/L | [p. 1684](?chapter=105#p1684), [p. 1685](?chapter=105#p1685) |
+| PSI 30-d mortality | I (≤50 y, no risks) 0.1%, II (≤70) 0.6%, III (71–90) 2.8%, IV (91–130) 8.2%, V (>130) 29.2% | [p. 1686](?chapter=105#p1686) |
+| Site, SMART-COP, ICU | Admit PSI ≥III or CURB-65 ≥2 (short stay III/2); SMART-COP ≥7 very high (<50 y: RR ≥25, PaO₂ <70, SpO₂ ≤93%, PaO₂/FiO₂ <333); ICU 1 major or 3 minor; stabilize 3–4 d (up to 7 d frail) | [p. 1687](?chapter=105#p1687) |
+| Failure, course, vaccine | Failure ≤72 h or 3–4 d = 5× mortality; course 5–7 d (extend if fever >72 h); mobilize ≥20 min/d; PCV13 → PPSV23 ≥8 wk | [p. 1690](?chapter=105#p1690) |
+| TB burden & peaks | >1.7 billion (~25% globally); high ≥100 vs low <25/100,000; peaks 15–35 and >65 y | [p. 1691](?chapter=105#p1691) |
+| TB latency & reactivation | ~95% halt at ~3 wk; healthy lifetime 5%–10% (50%–80% ≤2 y); untreated HIV 10%/yr | [p. 1692](?chapter=105#p1692) |
+| Culture & two-step TST | Culture up to 6 wk (radiometric ≥8 d); repeat TST <10 mm at 2 wk (+ ≥10 mm and ≥6 mm rise) | [p. 1693](?chapter=105#p1693) |
+| Latent TB & toxicity | Prophylaxis generally if TST ≥15 mm rise; isoniazid 9 mo, rifampin 4 mo, isoniazid–rifapentine 12 wk; isoniazid hepatotoxicity up to 4%–5% (>65 y) vs <1% | [p. 1694](?chapter=105#p1694) |
+| Active TB & failure | 2 mo 4-drug (≥4% isoniazid resistance) + ≥4 mo isoniazid–rifampin (6 mo; 9 mo if no pyrazinamide or cavitary + month-2 + culture 10%); pyridoxine 10–50 mg/d; MDR 18–24 mo; failure: + culture 4–5 mo | [p. 1694](?chapter=105#p1694), [p. 1695](?chapter=105#p1695) |
+| TB hepatotoxicity | Asymptomatic AST ~20%; stop if bilirubin ≥3 mg/dL or transaminases >5× ULN (>3× symptomatic); restart <2× normal | [p. 1696](?chapter=105#p1696) |
 
 <p class="section-sources">Sources: <a href="?chapter=105#p1679">Hazzard pp. 1679–1696</a> · <a href="?chapter=105#p1681">Pathogens p. 1681</a> · <a href="?chapter=105#p1685">Severity p. 1685</a> · <a href="?chapter=105#p1688">Regimens p. 1688</a> · <a href="?chapter=105#p1691">Tuberculosis p. 1691</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-dd3ca4e7f3e974c9a3ac3e3f,mcq-227a6daa38612e9f01223419,mcq-4c3fda6b97055d09bfccf60c,mcq-cb2418301a941a2746f83dca,mcq-d9bbf859bdecffecf6be2702,mcq-58ac2b29058e672521531e55,mcq-3877d8bf6c827ba155cc74d5,mcq-a755639ae8845f1d1ee36a9e,mcq-2248e492e6c2e7ba57331629,mcq-f3014e4124339403b1e47209,mcq-f547478edb34790220a0c2ec,mcq-ffcc81375b777601f194e52e,mcq-0bb518af51e4c54d65f5c097,mcq-5d2910508d3a03b9779ece99,mcq-1fc7887b9f88109afaaaf18b,mcq-c982624ebb3a0cc1c5b9af74">Asked 16x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
@@ -616,17 +681,20 @@ If initial TST is <strong>&lt;10 mm, repeat at 2 weeks (positive: ≥10 mm and �
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch49">Ham's chapter 49: Infectious Diseases</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Pneumonia: presentation and severity</strong></p>
-<ul>
-<li>Differs from Hazzard: Ham’s says a chest film confirms nursing-home pneumonia in over <strong>90%</strong>, whereas Hazzard warns signs may not be obvious in up to <strong>30%</strong>. Only <strong>56%</strong> have cough, dyspnea, and fever; <strong>60%</strong> have cough, <strong>40%</strong> dyspnea, <strong>45%</strong> lack crackles, and <strong>66%</strong> have tachypnea with tachycardia. Respiratory rate <strong>25</strong> or more with oxygen saturation below <strong>90%</strong> predicts respiratory failure. <span class="hams-cite">(Ham's p. 543)</span></li>
-<li>Differs from Hazzard: Ham’s refers for possible admission every older adult with CURB-65 <strong>1</strong> or more (age alone) or oxygen saturation <strong>90%</strong> or less; Hazzard uses PSI class III or CURB-65 <strong>2</strong> or more. <span class="hams-cite">(Ham's p. 544)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Pneumonia: treatment and prevention</strong></p>
-<ul>
-<li>Outpatient pneumonia: Ham’s sets the local macrolide-resistance cutoff for monotherapy below <strong>20%</strong>. With comorbidities, pair a β-lactam with doxycycline or a macrolide (or fluoroquinolone alone). Add MRSA or <em>Pseudomonas</em> cover only after a prior respiratory isolate; after hospitalization with intravenous antibiotics within <strong>90 days</strong>, culture first. <span class="hams-cite">(Ham's p. 545)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tuberculosis</strong></p>
-<ul>
-<li>In older adults with active tuberculosis, <strong>25%</strong> of skin tests are negative, so negative results never exclude disease; lower-lobe infiltrates, nodes, and effusions occur alongside apical disease. <span class="hams-cite">(Ham's p. 546)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Pneumonia signs and imaging</td><td>Chest film signs may not be obvious in up to <strong>30%</strong> (p. 1684).</td><td>Chest film confirms nursing-home pneumonia in over <strong>90%</strong>. Only <strong>56%</strong> have cough, dyspnea, and fever; <strong>60%</strong> have cough, <strong>40%</strong> dyspnea, <strong>45%</strong> lack crackles, and <strong>66%</strong> have tachypnea with tachycardia. Respiratory rate <strong>25</strong> or more with oxygen saturation below <strong>90%</strong> predicts respiratory failure (Ham's p. 543).</td></tr>
+<tr><td>Hospital admission criteria</td><td>Admit for PSI class <strong>III</strong> or higher, or CURB-65 <strong>2</strong> or more (p. 1687).</td><td>Refers for possible admission every older adult with CURB-65 <strong>1</strong> or more (age alone) or oxygen saturation <strong>90%</strong> or less (Ham's p. 544).</td></tr>
+<tr><td>Active tuberculosis diagnosis</td><td>Not specified</td><td>In older adults with active tuberculosis, <strong>25%</strong> of skin tests are negative, so negative results never exclude disease; lower-lobe infiltrates, nodes, and effusions occur alongside apical disease (Ham's p. 546).</td></tr>
+</tbody>
+</table>
+<p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Pneumonia feature rates (%) (From Ham's 8e, p. 543)</strong></p>
+<pre data-reader-metadata="hams-visual"><code class="language-chart">type: bar
+title: Pneumonia feature rates (%) (From Ham's 8e, p. 543)
+Tachypnea + tachycardia | 66% | Ham's 8e, p. 543
+Cough | 60% | Ham's 8e, p. 543
+Fever-cough-dyspnea triad | 56% | Ham's 8e, p. 543
+Absent crackles | 45% | Ham's 8e, p. 543
+Dyspnea | 40% | Ham's 8e, p. 543</code></pre>
 </div>
