@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v573",
+      "date": "2026-12-09",
+      "changes": [
+        "Rewrote 159 review-pool explanations (119 past-exam and 40 practice items; 141 English, 18 Hebrew) to the teaching standard against primary sources, with verified citations, clinical distractor rationales, key notes for book discrepancies, and guideline current-practice updates.",
+        "Expanded all 27 thin Cram panels to the long Chapter 59 format with term-anchored memory hooks, spelled-out abbreviations, verified Hazzard 8e page ties, and matching Study-page coverage."
+      ]
+    },
+    {
       "version": "v572",
       "date": "2026-12-09",
       "changes": [
