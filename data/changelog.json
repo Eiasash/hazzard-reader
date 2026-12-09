@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v564",
+      "date": "2026-12-09",
+      "changes": [
+        "Start with three high-yield chapters on Home, see when the reader is saved offline, and read English terms with their punctuation in Hebrew questions."
+      ]
+    },
+    {
       "version": "v563",
       "date": "2026-12-09",
       "changes": [
