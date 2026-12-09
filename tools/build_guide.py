@@ -1,7 +1,7 @@
 """Build the first-user picture guide: guide.html and guide/NN.webp.
 
-Each step is a real screenshot of this checkout at 412 px, with the control it explains marked by
-an inline SVG. A full refresh uses a restored profile; the captures exclude personal free text.
+Each step is a real screenshot of this checkout at 412 px in both themes, with the control
+outlined in the screenshot. A refresh uses a restored profile and excludes personal free text.
 The release number is kept out of every picture (NO_VERSION), so a release does not make them stale.
 Run after a release changes a screen the guide shows, then run tools/generate_asset_list.py:
 
@@ -17,13 +17,13 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from threading import Thread
 
-from PIL import Image
+from PIL import Image, ImageDraw, ImageOps
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
 CHROME = 'C:/Program Files/Google/Chrome/Application/chrome.exe'
-WIDTH, HEIGHT, SCALE = 412, 760, 2
-LIMIT = 30_000          # bytes per picture
+WIDTH, HEIGHT, SCALE = 412, 820, 2
+LIMIT = 38_000          # bytes per picture
 MARK = '#d9480f'
 
 
@@ -44,10 +44,19 @@ def settle(page, ms=900):
 
 
 def box(page, selector):
-    """The control's box in CSS px; fails loudly when a screen no longer has the control the guide points at."""
-    rect = page.evaluate("s => { const e = document.querySelector(s); if (!e) return null; const r = e.getBoundingClientRect(); return [r.x, r.y, r.width, r.height]; }", selector)
-    assert rect and rect[2] > 0 and rect[3] > 0, 'guide target missing: ' + selector
-    return rect
+    return page.locator(selector).first
+
+
+def metrics(page, targets):
+    for target in targets:
+        target.scroll_into_view_if_needed()
+    page.evaluate("async () => { await document.fonts.ready; await new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))); }")
+    boxes = []
+    for target in targets:
+        bounds = target.bounding_box()
+        assert bounds and bounds['width'] > 0 and bounds['height'] > 0, f'guide target missing: {target}'
+        boxes.append(tuple(bounds[key] for key in ('x', 'y', 'width', 'height')))
+    return boxes
 
 
 # The release number never shows in a guide picture, so a later release does not make the pictures stale:
@@ -90,17 +99,16 @@ def steps(page, url):
     guide_link = '#desk a[href="guide.html"]'
     page.locator(guide_link).scroll_into_view_if_needed()
     guide = box(page, guide_link)
-    top = max(0, int(guide[1]) - 12)
     yield ('Reopen this guide',
            'Tap How to use this site on Home. To keep the reader on your Android home screen, open Chrome’s menu and choose Add to Home screen.',
-           (top, min(int(guide[3] + 70), HEIGHT - top)), [guide], [])
+           120, [guide], [])
 
     go('?practice=1')
     page.locator('[data-review-link]').scroll_into_view_if_needed()
     today = box(page, '[data-review-link]')
     yield ('Today',
            'Tap Today in Practice for your daily review and new questions. When the questions are complete, continue with the day’s flashcards and memory hook. Bonus practice is optional.',
-           min(HEIGHT, max(360, int(today[1] + today[3] + 24))), [today], [])
+           400, [today], [])
     go('?chapter=bank&review=1&today=1')
     for _ in range(50):
         page.locator('.today-complete h2,.mcq-stem').first.wait_for()
@@ -128,12 +136,14 @@ def steps(page, url):
     if not page.get_by_text('Today complete', exact=True).is_visible():
         finish.click()
     page.get_by_text('Today complete', exact=True).wait_for()
-    yield (None, 'Today complete', 420, [box(page,'#flashcardDone')], [])
+    yield (None, 'Today complete', 420, [box(page,'#flashcardDone:visible')], [])
 
     go('?chapter=50s', 1500)
     yield ('Read a chapter',
            'Open a chapter for Revision. Tap Summary for more detail, Book for the original text or Questions to practise.',
            440, [box(page, '#chapterHeader .chapter-switch')], [])
+    go('?chapter=59s&focus=revision')
+    yield (None, 'Key numbers in Revision', 560, [box(page, '#study-key-numbers > summary')], [])
 
     go('?chapter=50', 1500)
     target = page.evaluate(r"""async () => {
@@ -153,13 +163,11 @@ def steps(page, url):
     page.mouse.move(*target['from']); page.mouse.down(); page.wait_for_timeout(250)
     page.mouse.move(*target['to'], steps=10); page.mouse.up(); page.wait_for_timeout(900)
     page.locator('#copy [data-marked], #copy [data-range]').first.click(); page.wait_for_timeout(900)
-    marked = page.evaluate("() => { const m = [...document.querySelectorAll('#copy [data-marked], #copy [data-range]')].map(e => e.getBoundingClientRect()); const x = Math.min(...m.map(r => r.left)), y = Math.min(...m.map(r => r.top)); return [x, y, Math.max(...m.map(r => r.right)) - x, Math.max(...m.map(r => r.bottom)) - y]; }")
+    marked = box(page,'#copy :is([data-marked],[data-range]):visible')
     editor = box(page, '#highlightEditor')
-    top = max(0, int(min(marked[1], editor[1])) - 28)
-    bottom = min(HEIGHT, int(max(marked[1]+marked[3], editor[1]+editor[3])) + 30)
     yield ('Highlight a passage',
            'Press a word, drag across the passage and lift your finger. Tap the highlight for Colours, Note or Remove; Colours also holds numbering.',
-           (top, bottom - top), [marked, editor], [])
+           420, [marked, editor], [])
 
     go('?tab=notebook', 1200)
     page.locator('#notebookSearch').wait_for(state='visible')
@@ -168,7 +176,7 @@ def steps(page, url):
     mark=box(page,'#notebookChapterList .nb-chapter-summary')
     yield ('Find a saved passage',
            'Open Notebook from the header. Find a chapter and source group or use Search notebook. Open beside a book highlight returns to the chapter; Open beside a saved answer returns to its explanation.',
-           min(HEIGHT, round(mark[1] + mark[3] + 120)), [box(page, '#notebookSearch'), mark], [])
+           420, [box(page, '#notebookSearch'), mark], [])
 
     go('?chapter=bank&q=mcq-834756aabc08598d8f45a7f5', 1500)
     if not page.locator('.mcq-result').is_visible():
@@ -178,17 +186,15 @@ def steps(page, url):
     result = page.locator('.mcq-result').first
     result.evaluate("element => element.scrollIntoView({block: 'center'})")
     result_box = box(page, '.mcq-result')
-    top = max(0, int(result_box[1]) - 64)
-    bottom = min(HEIGHT, int(result_box[1] + result_box[3]) + 180)
     yield ('Check an answer',
-           'Choose an answer in Questions. The result identifies the correct choice. Scroll down for the key point and the option explanations.',
-           (top, bottom - top), [result_box], [])
+           'Tap the crossed-circle icon to cross out or restore an option. Choose an answer, then scroll down for the result and explanation.',
+           420, [result_box], [])
 
     go('?chapter=bank&lists=1#saved')
     page.get_by_role('link',name='Unsure',exact=True).wait_for()
     yield ('Find saved or unsure questions',
            'Tap Save on a question. From Questions, open My lists to find Saved questions, Missed, Unsure and Changed questions.',
-           500, [box(page,'.collection-head nav')], [])
+           500, [page.get_by_role('link', name='Saved questions', exact=True)], [])
     go('?chapter=mock&n=builder', 1500)
     pools = page.locator('.test-pool-row')
     pools.first.wait_for()
@@ -209,11 +215,9 @@ def steps(page, url):
     go('?practice=1', 1200)
     create_test = box(page, '[data-pane="practice"] a[href*="chapter=mock"][href*="&n="]')
     past_exam = box(page, '[data-pane="practice"] a[href*="simulation=1"]')
-    top = max(0, int(min(create_test[1], past_exam[1])) - 200)
-    bottom = min(HEIGHT, int(max(create_test[1]+create_test[3], past_exam[1]+past_exam[3])) + 30)
     yield ('Create a test or sit a past exam',
            'In Practice, choose Create a test to select topics, length and mode. In Past exams, choose a sitting and check its details before tapping Start exam.',
-           (top, bottom - top), [create_test, past_exam], [])
+           400, [create_test, past_exam], [])
     go('?chapter=mock&simulation=1')
     page.locator('[data-exam-sitting]').first.click()
     yield (None,'Confirm the sitting, track and duration',HEIGHT,[box(page,'.exam-start-card [type="submit"]')],[])
@@ -222,17 +226,17 @@ def steps(page, url):
     page.locator('#drugSearch').fill('Donepezil'); page.wait_for_timeout(1300)
     page.locator('summary', has_text='Donepezil').first.click(); page.wait_for_timeout(1000)
     yield ('Look up a medicine',
-           'Open Medicines in Practice. Search for a medicine or choose Jump to letter. Expand a medicine for Israeli brands, book passages and linked questions.',
+           'Open Medicines in Practice. Search by name or tap or drag along the letters on the right. Expand a medicine for Israeli brands, book passages and linked questions.',
            500, [box(page, '#drugSearch')], [])
     go('?chapter=drugs&via=practice')
-    page.locator('.drug-letter-picker>summary').click()
-    yield (None,'Jump to letter while browsing',480,[box(page,'.drug-letter-picker>summary')],[])
+    page.locator('#drugLetters [data-letter="D"]').click()
+    yield (None,'The A–Z rail',740,[box(page,'#drugLetters [data-letter="D"]')],[])
 
     go('?tab=settings', 1200)
     theme = box(page, '#themeChoices')
     yield ('Adjust the display',
            'In Settings, choose your text size, font and colour theme. Tap Update when a new version is ready.',
-           round(theme[1] + theme[3] + 12),
+           510,
            [box(page, '#sizeChoices'), box(page, '#fontChoices'), theme], [])
 
     go('?tab=settings&panel=backup', 1200)
@@ -240,18 +244,16 @@ def steps(page, url):
     page.wait_for_timeout(300)
     save_button = box(page, '#backupNotebook')
     restore_button = box(page, '#restoreNotebook')
-    top = max(0, int(min(save_button[1], restore_button[1])) - 65)
-    bottom = min(HEIGHT, int(max(save_button[1]+save_button[3], restore_button[1]+restore_button[3])) + 8)
     yield ('Back up your progress',
            'Tap Save file to keep a copy of your progress. On a new phone, open Backup in Settings, tap Restore and choose that file.',
-           (top, bottom-top), [save_button, restore_button], [])
+           420, [save_button, restore_button], [])
 
     go('?stats=1#weak-spots')
     topic=page.locator('[data-weak-topic]').first
     topic.click()
     yield ('Review Weak spots',
-           'Open Weak spots from Practice. Tap a topic to see its concepts, or use Practise N missed to start its missed questions. Open a concept for its rule, practice and sources.',
-           580, [box(page,'.weak-topic-row')], [])
+           'Open Weak spots from Practice. Tap a topic for its concepts, or practise its missed questions. Back steps through the questions to Weak spots. Resume practice returns you to the next question.',
+           580, [box(page,'.weak-topic-practice')], [])
     page.locator('.weak-topic-concepts:visible a').first.click()
     page.locator('.mistake-card h1').wait_for()
     yield (None,'A Weak spots concept card',HEIGHT,[box(page,'.mistake-card h1')],[])
@@ -260,7 +262,7 @@ def steps(page, url):
     page.locator('#copy .open-table:visible').first.click()
     page.locator('#tableViewer[open]').wait_for()
     yield ('Compare values in a table',
-           'Tap Open table. Cards is the phone view; choose Grid to compare columns. Use + or − to change the size, bookmark the table for Notebook, or tap Close to return.',
+           'Tap Open table. Cards is the phone view; choose Grid to compare columns. Fit and the zoom buttons appear in Grid. Bookmark the table for Notebook or tap Close to return.',
            640,[box(page,'#tableViewer .table-views'),box(page,'#tableViewer .table-close')],[])
 
     go('?chapter=59&chapterTop=1')
@@ -270,33 +272,38 @@ def steps(page, url):
            'Open a printed table to see the original page crop. Pan to read it, tap Fit for an overview or Actual size for the original scale. The bookmark and Close controls are at the top.',
            440,[box(page,'#imageZoom .table-zoom-controls'),box(page,'#imageZoom .zoom-close')],[])
 
+    go('?tab=chapters')
+    page.locator('#chapterSearch').fill('FAST')
+    page.locator('#chapterResults .search-source').first.wait_for()
+    yield ('Search the reader',
+           'On Chapters, search by chapter or term. Choose where to search and how to sort the results. Search matches whole words by default; turn on Include partial words to match parts of words too.',
+           650,[box(page,'.library-search')],[])
 
-def webp(png, crop_height, top=0):
+
+def webp(png, crop_height, top, boxes):
     full = Image.open(io.BytesIO(png)).convert('RGB').crop((0, top * SCALE, WIDTH * SCALE, (top + crop_height) * SCALE))
+    pad = 4
+    # A full-width control still needs padding on both sides of its outline.
+    margin = pad+2 if any(x<pad or x+w>WIDTH-pad for x,_,w,_ in boxes) else 0
+    if margin:
+        full=ImageOps.expand(full,border=(margin*SCALE,0,margin*SCALE,0),fill=full.getpixel((0,0)))
+    draw = ImageDraw.Draw(full)
+    for x, y, w, h in boxes:
+        x += margin
+        y -= top
+        outline = (x - pad, y - pad, x + w + pad, y + h + pad)
+        assert 0 <= outline[0] < x < x+w < outline[2] <= WIDTH+2*margin, (x, w, outline)
+        assert 0 <= outline[1] < y < y+h < outline[3] <= crop_height, (y, h, outline)
+        draw.rounded_rectangle(tuple(round(n * SCALE) for n in outline),radius=5*SCALE,outline=MARK,width=3*SCALE)
     # Sharpest first: twice the display width, then 1.5 times, then the display width itself for a text-heavy screen.
-    for width in (WIDTH * 2, WIDTH * 3 // 2, WIDTH):
+    for width in (full.width, full.width * 3 // 4, full.width // 2):
         image = full if width == full.width else full.resize((width, round(full.height * width / full.width)), Image.LANCZOS)
-        for quality in (70, 58, 46, 36):
+        for quality in (70, 58, 46, 36, 28):
             data = io.BytesIO()
             image.save(data, 'WEBP', quality=quality, method=6)
             if data.tell() <= LIMIT:
                 return data.getvalue(), image.size
     raise SystemExit('a guide picture stays over %d bytes even at low quality' % LIMIT)
-
-
-def overlay(height, boxes, arrows):
-    """Marks in a 0-100 by 0-(100*height/width) box, so they sit on the same spot at any display size."""
-    unit = 100 / WIDTH
-    parts = ['<svg viewBox="0 0 100 %.2f" aria-hidden="true">' % (height * unit)]
-    for x, y, w, h in boxes:
-        assert y + h / 2 < height, 'a guide mark lies below its picture; make the picture taller or scroll the control up'
-        pad = 4
-        x, y, w, h = max(1.5, x - pad), max(1.5, y - pad), min(w + 2 * pad, WIDTH - 3), h + 2 * pad
-        y, h = min(y, height - 3), min(h, height - max(1.5, y) - 1.5)
-        parts.append('<rect x="%.2f" y="%.2f" width="%.2f" height="%.2f" rx="%.2f"/>' % (x * unit, y * unit, w * unit, h * unit, min(h / 2, 14) * unit))
-    for x1, y1, x2, y2 in arrows:
-        parts.append('<path d="M%.2f %.2f L%.2f %.2f" marker-end="url(#tip)"/>' % (x1 * unit, y1 * unit, x2 * unit, y2 * unit))
-    return ''.join(parts) + '</svg>'
 
 
 PAGE = '''<!doctype html>
@@ -317,33 +324,28 @@ section{margin:0 0 28px}
 h2{margin:0 0 8px;font:600 var(--type-heading)/1.3 var(--ui)}
 figure{position:relative;margin:0 0 8px;border:1px solid var(--rule);border-radius:10px;overflow:hidden;background:var(--surface)}
 img{display:block;width:100%;height:auto}
-:root[data-theme=dark] figure img{filter:brightness(.81)}
-figure svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;fill:none;stroke:%(mark)s;stroke-width:3px;stroke-linecap:round}
-figure svg *{vector-effect:non-scaling-stroke}
- section p{margin:0}
- .guide-contents {margin-block-end:24px}
-  .guide-contents ol {padding:0;list-style:none;counter-reset:guide-step;margin:4px 0}
-  .guide-contents li {counter-increment:guide-step;border-block-end:1px solid var(--rule)}
-  .guide-contents li a {display:flex;align-items:center;gap:.6em;padding:6px 8px;background:var(--surface)}
-  .guide-contents li a::before {content:counter(guide-step) ".";color:var(--muted);min-inline-size:1.4em}
-  .guide-contents li a::after {content:"›";margin-inline-start:auto}
-  .guide-contents a,.guide-back {min-height:44px;color:var(--accent);font-weight:600;text-decoration:none}
-  .guide-back {display:inline-flex;align-items:center;font-size:var(--type-label)}
-  .guide-contents a:focus-visible,.guide-back:focus-visible {outline:2px solid var(--accent);outline-offset:-2px}
-  #guideContents,section[id] {scroll-margin-block-start:76px}
+ :root[data-theme=dark] .guide-light,:root:not([data-theme=dark]) .guide-dark{display:none}
+ section p{margin:0 0 8px}
+ section[id] {scroll-margin-block-start:76px}
+ #guideSections {position:fixed;inset:auto 0 0;margin:0 auto;width:min(100%,500px);max-width:none;
+   max-height:min(70dvh,560px);padding:0 12px 12px;background:var(--surface);color:var(--ink);border:1px solid var(--rule);
+   border-radius:12px 12px 0 0}
+ #guideSections::backdrop {background:rgb(0 0 0 / .45)}
+ #guideSections header {position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;background:var(--surface)}
+ #guideSections button,#guideSectionsButton {min-height:44px;color:var(--accent);background:transparent;border:0;font:600 var(--type-label)/1.2 var(--ui)}
+ #guideSections a {text-decoration:none}
   #chapterHeader {display:flex;align-items:center;justify-content:space-between;gap:6px;padding-inline-end:10px}
   .reader-standalone #chapterHeader .nav-page-title {position:static;flex:1;height:auto}
   .reader-standalone #chapterHeader h1 {font-size:var(--type-control)}
 </style>
 <link rel="stylesheet" href="css/reader-theme.css">
 <link rel="stylesheet" href="css/reader-chrome.css">
+<link rel="stylesheet" href="css/reader-sections.css">
 <script src="js/standalone-display.js"></script>
 </head><body class="reader-standalone">
-<svg width="0" height="0" style="position:absolute"><defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="%(mark)s" stroke="none"/></marker></defs></svg>
-<header id="chapterHeader"><a id="navBack" href="./?home=1" aria-label="Back to Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 4-8 8 8 8"/></svg></a><div class="nav-page-title"><h1>Reader guide</h1></div><a class="guide-back" href="#guideContents">Back to contents</a></header>
-<main>
-<p>The orange outlines show where to tap.</p>
-%(contents)s%(steps)s</main>
+<header id="chapterHeader"><a id="navBack" href="./?home=1" aria-label="Back to Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 4-8 8 8 8"/></svg></a><div class="nav-page-title"><h1>Reader guide</h1></div><button type="button" id="guideSectionsButton" aria-haspopup="dialog" aria-controls="guideSections">Sections</button></header>
+<main>%(steps)s</main>
+<dialog id="guideSections" aria-labelledby="guideSectionsTitle"><header><h2 id="guideSectionsTitle">Sections</h2><form method="dialog"><button>Close</button></form></header><ol class="section-picker-list">%(contents)s</ol></dialog>
 <div id="bottomSlot"><nav id="appTabs" aria-label="Main navigation">
 <a href="./?home=1" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v12h14V9M10 21v-7h4v7"/></svg><span>Home</span></a>
 <a href="./?tab=chapters"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h7l2 2 2-2h7v15h-7l-2 2-2-2H3zM12 6v15"/></svg><span>Chapters</span></a>
@@ -367,60 +369,64 @@ def main():
     server.daemon_threads = True
     Thread(target=server.serve_forever, daemon=True).start()
     url = 'http://127.0.0.1:%d/' % server.server_port
-    sections, contents, pictures = {}, [], {}
+    sections, contents, pictures, figures = {}, [], {}, {}
     with sync_playwright() as pw:
         browser = pw.chromium.launch(executable_path=CHROME, headless=True)
-        ctx = browser.new_context(viewport={'width': WIDTH, 'height': HEIGHT}, device_scale_factor=SCALE, color_scheme='light', service_workers='block')
-        page = ctx.new_page()
-        restore(page,url,args.backup)
-        page.goto(url+'?tab=settings')
-        page.locator('[data-theme-choice=light]').click()
-        page.locator('[data-size=medium]').click()
-        number=0
-        for title, text, height, boxes, arrows in steps(page, url):
-            if title is not None:
-                number+=1
-                suffix=''
-                anchor = 'step-%d' % number
-                contents.append('<li><a href="#%s">%s</a></li>' % (anchor, html.escape(title)))
-                if only and number not in only:
-                    kept_section=re.search(r'<section id="%s">.*?</section>\n' % anchor,kept,re.S)
-                    sections[number]=kept_section.group(0).removesuffix('</section>\n')
+        for theme in ('light','dark'):
+            ctx = browser.new_context(viewport={'width':WIDTH,'height':HEIGHT},device_scale_factor=SCALE,color_scheme=theme,service_workers='block')
+            page = ctx.new_page()
+            restore(page,url,args.backup)
+            page.goto(url+'?tab=settings')
+            page.locator('[data-theme-choice='+theme+']').click()
+            page.locator('[data-size=medium]').click()
+            number=0
+            for title, text, height, targets, _ in steps(page, url):
+                if title is not None:
+                    number+=1
+                    suffix=''
+                    if theme=='light':
+                        anchor='step-%d' % number
+                        contents.append('<li><a class="reader-section-link" href="#%s">%d. %s</a></li>' % (anchor,number,html.escape(title)))
+                        if only and number not in only:
+                            sections[number]=re.search(r'<section id="%s"[^>]*>.*?</section>\n' % anchor,kept,re.S).group(0).removesuffix('</section>\n')
+                        else:
+                            sections[number]='<section id="%s" tabindex="-1"><h2>%d. %s</h2><p>%s</p>' % (anchor,number,html.escape(title),html.escape(text))
                 else:
-                    sections[number]='<section id="%s"><h2>%d. %s</h2><p>%s</p>' % (anchor,number,html.escape(title),html.escape(text))
-            else:
-                suffix='b' if not suffix else chr(ord(suffix)+1)
-            if only and number not in only:
-                continue
-            name = 'guide/%02d%s.webp' % (number,suffix)
-            top = 0
-            if isinstance(height, tuple):
-                top, height = height
-                boxes = [(x, y-top, w, h) for x, y, w, h in boxes]
-            # A restored profile may have free-text notes. Fail before publishing any image if
-            # a note intersects the capture; select a different screen or crop when that happens.
-            first_note=page.evaluate("""([top,bottom]) => {
-                const notes=[...document.querySelectorAll(
-                    '.nb-error-note,.nb-quote>small:not(.nb-short-context),[data-note-text],[data-error-rule],#markNote'
-                )].filter(el=>el.checkVisibility()&&(el.value||el.textContent.trim())).map(el=>el.getBoundingClientRect());
-                return Math.min(bottom,...notes.filter(r=>r.width&&r.height&&r.bottom>top).map(r=>r.top-4));
-            }""",[top,top+height])
-            height=int(first_note-top)
-            assert height>0 and all(y+h/2<height for _,y,_,h in boxes),name+' needs a crop that excludes personal notes'
-            data, (w, h) = webp(page.screenshot(), height, top)
-            pictures[name]=data
-            alt = title or text
-            sections[number]+='<figure><img src="%s" alt="%s" width="%d" height="%d" loading="lazy" decoding="async">%s%s</figure>' % (
-                name,html.escape(alt),w,h,overlay(height,boxes,arrows),'<figcaption>'+html.escape(text)+'</figcaption>' if suffix else '')
-            print('%s %6d bytes  %s' % (name, len(data), alt),flush=True)
+                    suffix='b' if not suffix else chr(ord(suffix)+1)
+                if only and number not in only:
+                    continue
+                name='guide/%02d%s%s.webp' % (number,suffix,'-dark' if theme=='dark' else '')
+                boxes=metrics(page,targets)
+                first=min(y for _,y,_,_ in boxes)
+                last=max(y+h for _,y,_,h in boxes)
+                bottom=min(HEIGHT,max(height,int(last+15)))
+                top=max(0,min(int(first-18),bottom-height))
+                # No visible personal notes may intersect the crop.
+                bottom=int(page.evaluate("""([top,bottom]) => {
+                    const notes=[...document.querySelectorAll(
+                        '.nb-error-note,.nb-quote>small:not(.nb-short-context),[data-note-text],[data-error-rule],#markNote'
+                    )].filter(el=>el.checkVisibility()&&(el.value||el.textContent.trim())).map(el=>el.getBoundingClientRect());
+                    return Math.min(bottom,...notes.filter(r=>r.width&&r.height&&r.bottom>top).map(r=>r.top-4));
+                }""",[top,bottom]))
+                assert bottom>top+8 and last+4<=bottom, f'{name}: crop would cut a target or expose a personal note'
+                try:
+                    data,(w,h)=webp(page.screenshot(),bottom-top,top,boxes)
+                except AssertionError as exc:
+                    raise AssertionError(f'{name}: outline outside capture: {exc}') from exc
+                pictures[name]=data
+                alt=title or text
+                figures.setdefault((number,suffix),[]).append('<img class="guide-%s" src="%s" alt="%s" width="%d" height="%d" loading="lazy" decoding="async">' % (theme,name,html.escape(alt),w,h))
+                if theme=='dark':
+                    caption='<figcaption>'+html.escape(text)+'</figcaption>' if suffix else ''
+                    sections[number]+='<figure>'+''.join(figures.pop((number,suffix)))+caption+'</figure>'
+                print('%s %6d bytes  %s' % (name,len(data),alt),flush=True)
+            ctx.close()
         browser.close()
     server.shutdown()
-    navigation = '<nav id="guideContents" class="guide-contents" aria-label="Guide contents"><h2>Contents</h2><ol>' + ''.join(contents) + '</ol></nav>\n'
-    back='<a class="guide-back" href="#guideContents">Back to contents</a>'
-    body=''.join(section.removesuffix(back)+back+'</section>\n' for section in sections.values())
-    page_html = PAGE.replace('%(mark)s', MARK).replace('%(contents)s', navigation).replace('%(steps)s', body)
+    body=''.join(section+'</section>\n' for section in sections.values())
+    page_html = PAGE.replace('%(contents)s',''.join(contents)).replace('%(steps)s',body)
     total=sum(len(data) for data in pictures.values())+len(page_html.encode('utf-8'))
-    assert total<600_000,'the guide is over 600 KB'
+    assert total<1_350_000,'the two guide themes are over 1.35 MB'
     for name,data in pictures.items():
         (ROOT/name).write_bytes(data)
     (ROOT / 'guide.html').write_text(page_html, encoding='utf-8', newline='\n')

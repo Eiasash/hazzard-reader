@@ -168,7 +168,15 @@ window.HazzardStats=(()=>{
   async function missedTopics(){
     const data=await files(),m=model(data);
     if(!m.ready)throw Error('Topic results unavailable.');
-    return topicRows(data,m,m.questions.filter(q=>!M().excluded(q.id))).map(row=>({...row,missed:row.list.filter(m.missedFirst).map(q=>q.id)}))
+    const cleared=new Map();
+    for(const session of Object.values(window.HazzardMistakeCards?.savedPractice()||{})){
+      for(const [id,at] of Object.entries(session.cleared||{})){
+        const key=M().currentId(id);
+        cleared.set(key,Math.max(cleared.get(key)||0,at));
+      }
+    }
+    const stillMissed=q=>m.missedFirst(q)&&!(cleared.get(q.id)>=Math.max(m.changes.get(q.id)||0,m.s.answers.value[q.id]?.at||0));
+    return topicRows(data,m,m.questions.filter(q=>!M().excluded(q.id))).map(row=>({...row,missed:row.list.filter(stillMissed).map(q=>q.id)}))
       .sort((a,b)=>b.missed.length-a.missed.length||a.name.localeCompare(b.name));
   }
   const rankedWeak=(data,m)=>topicRows(data,m).filter(r=>r.answered>=MIN_WEAK&&r.rate<.8);

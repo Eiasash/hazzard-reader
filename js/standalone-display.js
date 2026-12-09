@@ -16,4 +16,16 @@
   apply();
   system.addEventListener('change', apply);
   addEventListener('storage', e => { if (!e.key || e.key === 'stage-a-display-v4') apply(); });
+  addEventListener('DOMContentLoaded', () => {
+    const sheet=document.getElementById('guideSections');
+    const button=document.getElementById('guideSectionsButton');
+    if(!sheet||!button)return;
+    button.onclick=()=>sheet.showModal();
+    sheet.addEventListener('click',event=>{
+      const link=event.target.closest('a[href^="#"]');
+      if(!link)return;
+      sheet.close();
+      document.getElementById(link.hash.slice(1))?.focus({preventScroll:true});
+    });
+  });
 })();

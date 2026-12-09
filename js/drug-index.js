@@ -70,8 +70,8 @@ window.HazzardDrugs = (() => {
     const panel = el('section', '', 'drug-directory-layout'); panel.dataset.readerMetadata = 'drugs';
     panel.innerHTML = '<div class="drug-directory-content"><input id="drugSearch" type="search" aria-label="Search medicines and classes" autocomplete="off" placeholder="Search medicines or classes">' +
       '<div id="drugKind" class="choice-chips" role="group" aria-label="Show entries"><button type="button" data-kind="all">All</button><button type="button" data-kind="drug">Medicines</button><button type="button" data-kind="class">Classes</button></div>' +
-      '<details class="drug-letter-picker" hidden><summary>Jump to letter</summary><nav id="drugLetters" aria-label="Jump to a letter"></nav></details>' +
-      '<p id="drugStatus" role="status" aria-live="polite">Loading medicines…</p><div id="drugResults"></div></div>';
+      '<p id="drugStatus" role="status" aria-live="polite">Loading medicines…</p><div id="drugResults"></div></div>'+
+      '<div class="drug-letter-rail" hidden><nav id="drugLetters" aria-label="Medicines A–Z"></nav><output class="drug-letter-bubble" aria-hidden="true" hidden></output></div>';
     copy.prepend(panel);
     const input = panel.querySelector('#drugSearch'), kind = panel.querySelector('#drugKind');
     const status = panel.querySelector('#drugStatus'), results = panel.querySelector('#drugResults');
@@ -86,6 +86,22 @@ window.HazzardDrugs = (() => {
       }
       copy.dataset.drugRoute=routeKey(url.searchParams);
       history.replaceState(history.state, '', url);
+    }
+    const scroller=document.getElementById('readerScroll');
+    function rememberDetails(row){
+      if(!row?.open||!row.isConnected||!scroller||copy.hidden||suppressRemember)return;
+      const url=new URL(location.href);
+      if(url.searchParams.get('chapter')!=='drugs'||url.searchParams.get('drug')!==row.dataset.drugId)return;
+      const body=row.querySelector('.drug-body');
+      if(!populatedRows.has(row)||body.querySelector('.drug-loading'))return;
+      const scrollTop=scroller.scrollTop;
+      const openSummaries=[...body.querySelectorAll('details[open] > summary')].map(summaryKey);
+      const expandedPassages=!!body.querySelector('.drug-more-passages[aria-expanded="true"]');
+      history.replaceState({...history.state,hazzardReaderY:scrollTop,hazzardDrugState:{drugId:row.dataset.drugId,openSummaries,expandedPassages,scrollTop}},'');
+    }
+    function rememberOpenDrug(){
+      const id=new URL(location.href).searchParams.get('drug');
+      if(id)rememberDetails(entriesById.has(id)?results.querySelector('#drug-'+CSS.escape(id)):null);
     }
     const UMBRELLA_SUBCLASSES={
       'Direct oral anticoagulants':['Factor Xa inhibitors','Direct thrombin inhibitor'],
@@ -138,15 +154,12 @@ window.HazzardDrugs = (() => {
       const link=event.target.closest('a[href]');
       if(!link||link.dataset.drugPageArt||link.origin!==location.origin)return;
       const row=link.closest('.drug-entry');if(!row)return;
-      const scroller=document.getElementById('readerScroll');
-      const scrollTop=scroller?.scrollTop||0;
-      const openSummaries=[...row.querySelectorAll('.drug-body details[open] > summary')].map(summaryKey);
-      const expandedPassages=!!row.querySelector('.drug-more-passages[aria-expanded="true"]');
-      try{history.replaceState({...history.state,hazzardReaderY:scrollTop,hazzardDrugState:{drugId:row.dataset.drugId,drugSearch:input.value.trim(),drugKind:selectedKind,openSummaries,expandedPassages,scrollTop}},'');}catch{}
+      rememberDetails(row);
     });
     results.addEventListener('toggle',event=>{
       const row=event.target;
-      if(!row.isConnected||!row.matches?.('details.drug-entry'))return;
+      if(!row.isConnected||!row.matches?.('details'))return;
+      if(!row.matches('details.drug-entry')){rememberDetails(row.closest('.drug-entry'));return;}
       const id=row.dataset.drugId;
       if(row.open){if(!suppressRemember)remember(id);populateRow(row);}
       else if(!suppressRemember&&new URL(location.href).searchParams.get('drug')===id)remember('');
@@ -338,20 +351,57 @@ window.HazzardDrugs = (() => {
     }
 
     const letters=panel.querySelector('#drugLetters');
-    const letterPicker=letters.closest('details');
+    const rail=letters.parentElement,bubble=rail.querySelector('output');
     let data,searchIndex,renderTicket=0,pendingFlush=null,pumpTimer=0,searchTimer=0;
     const initial=name=>(normalize(name).replace(/^α/,'alpha').replace(/^β/,'beta').replace(/^μ/,'mu').match(/^[a-z]/)?.[0]||'#').toUpperCase();
     function flushSearch(){
       if(!searchTimer)return;
       clearTimeout(searchTimer);searchTimer=0;remember('');render();
     }
-    letters.addEventListener('click',event=>{
-      const button=event.target.closest('[data-letter]');if(!button)return;
-      letterPicker.open=false;
+    function jumpLetter(letter,focus=false){
       flushSearch();
       pendingFlush?.();
-      const heading=document.getElementById('drug-letter-'+button.dataset.letter);
-      if(heading){heading.scrollIntoView({block:'start'});heading.focus({preventScroll:true});}
+      const heading=results.querySelector('#drug-letter-'+CSS.escape(letter));
+      if(heading){heading.scrollIntoView({block:'start',behavior:'instant'});if(focus)heading.focus({preventScroll:true});}
+    }
+    let drag=null,letterFrame=0;
+    function followLetter(){
+      letterFrame=0;
+      if(!drag||!letters.isConnected||rail.hidden)return;
+      const rect=letters.getBoundingClientRect(),lastScroll=letters.scrollTop;
+      if(drag.y<rect.top)letters.scrollTop-=12;
+      if(drag.y>=rect.bottom)letters.scrollTop+=12;
+      const y=Math.max(rect.top+1,Math.min(rect.bottom-1,drag.y));
+      const button=[...letters.children].find(node=>{
+        const bounds=node.getBoundingClientRect();
+        return y>=bounds.top&&y<bounds.bottom;
+      });
+      if(button&&letters.contains(button)&&button.dataset.letter!==drag.letter){
+        drag.letter=button.dataset.letter;
+        bubble.textContent=drag.letter;bubble.hidden=false;
+        bubble.style.top=(y-rail.getBoundingClientRect().top)+'px';
+        jumpLetter(drag.letter);
+      }
+      if(lastScroll!==letters.scrollTop)letterFrame=requestAnimationFrame(followLetter);
+    }
+    letters.addEventListener('pointerdown',event=>{
+      if(!event.isPrimary||event.button!==0)return;
+      event.preventDefault();
+      letters.setPointerCapture(event.pointerId);
+      drag={id:event.pointerId,y:event.clientY,letter:null};
+      followLetter();
+    });
+    letters.addEventListener('pointermove',event=>{
+      if(drag?.id!==event.pointerId)return;
+      drag.y=event.clientY;
+      if(!letterFrame)followLetter();
+    });
+    letters.addEventListener('lostpointercapture',()=>{
+      drag=null;bubble.hidden=true;cancelAnimationFrame(letterFrame);letterFrame=0;
+    });
+    letters.addEventListener('click',event=>{
+      const button=event.target.closest('[data-letter]');
+      if(button&&event.detail===0)jumpLetter(button.dataset.letter,true);
     });
 
     function terms(){
@@ -386,7 +436,7 @@ window.HazzardDrugs = (() => {
       for(const letter of sortedLetters){
         const jump=el('button',letter);jump.type='button';jump.dataset.letter=letter;jump.setAttribute('aria-label','Jump to '+letter);jumps.append(jump);
       }
-      letters.replaceChildren(jumps);letterPicker.hidden=groups.size<2;
+      letters.replaceChildren(jumps);rail.hidden=groups.size<2;
       status.textContent=matches.length+(matches.length===1?' entry':' entries');
       if(!matches.length){results.replaceChildren(el('p','No matching drug or class.'));return;}
       const ops=[];
@@ -450,6 +500,7 @@ window.HazzardDrugs = (() => {
     input.oninput=()=>{clearTimeout(searchTimer);searchTimer=setTimeout(()=>{searchTimer=0;remember('');render();},120);};
     input.addEventListener('keydown',event=>{if(event.key==='Enter')flushSearch();});
     paintFilter();
+    copy._drugsRemember=rememberOpenDrug;
     copy._drugsFlush=()=>{pendingFlush?.();};
     copy._drugsRestore=async(openKeys)=>{
       pendingFlush?.();
@@ -480,7 +531,6 @@ window.HazzardDrugs = (() => {
     };
     await open();
   }
-  async function lookup(){return (await load()).entries;}
   function getState() {
     const url = new URL(location.href);
     const scroller = document.getElementById('readerScroll');
@@ -493,5 +543,5 @@ window.HazzardDrugs = (() => {
   }
   function flush(host){host?._drugsFlush?.();}
   async function restorePlace(host,openKeys){if(host?._drugsRestore)await host._drugsRestore(openKeys);}
-  return {mount,lookup,counts,detail:loadEntry,detailCounts,routeKey,getState,flush,restorePlace};
+  return {mount,routeKey,getState,flush,restorePlace};
 })();
