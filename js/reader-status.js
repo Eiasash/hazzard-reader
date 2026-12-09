@@ -1,6 +1,6 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v595', RELEASED = '09.12.2026';
+  const VERSION = 'v596', RELEASED = '10.12.2026';
   window.HazzardRelease = Object.freeze({version:VERSION});
   function isSlowNet() {
     const conn = navigator.connection;
@@ -74,7 +74,7 @@
     const sw = navigator.serviceWorker;
     let registration, complete = false, progress = null, progressVersion = VERSION, newerController = false, applying = false, applyPhase = '', saveError = '', updateError = '';
     let starting = null, preparing = false, prepareError = '', offlineUnsupported = false;
-    let metrics=null, rebuilding=false, retryRebuild=false;
+    let metrics=null, rebuilding=false, retryRebuild=false, downloadSize=null, packSizeRequest;
     // Set when an update had to activate online before its offline copy was complete (kept across the reload in history.state).
     let fallbackNotice=updateFellBack;
     // Snapshot on navigation so the manual download itself never reads notebook storage.
@@ -134,6 +134,21 @@
           action='Download';
         }
         if(status.textContent!==message)status.textContent=message;
+        if(action==='Download again'&&!packSizeRequest){
+          packSizeRequest=fetch('asset-list.json').then(response=>{
+            if(!response.ok)throw Error('Offline list unavailable');
+            return response.json();
+          }).then(list=>{
+            if(list.version!==VERSION)throw Error('Offline list changed');
+            const bytes=list.packs.reduce((total,pack)=>total+pack.bytes,0);
+            downloadSize=' (about '+Math.ceil(bytes/1000000)+' MB)';
+          }).catch(()=>{downloadSize='';}).finally(render);
+        }
+        const label=downloadSize===null?'Checking download size…':'Download again'+downloadSize;
+        const name=again.querySelector('span');
+        if(name.textContent!==label)name.textContent=label;
+        again.disabled=downloadSize===null;
+        again.setAttribute('aria-label',downloadSize===null?label:'Download the offline copy again'+downloadSize);
         again.hidden=action!=='Download again';
         download.hidden=action!=='Download'&&action!=='Retry';
         if(!download.hidden&&download.dataset.label!==action){

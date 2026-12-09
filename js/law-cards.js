@@ -268,7 +268,18 @@ window.HazzardLawCards = (() => {
     }
     section.append(list);
     const he=primaryDir(card.studyTitle||card.title)==='rtl';
-    if(card.questions?.length){
+    const isValveGuideline=['valve-esc-eacts-2025','valve-acc-aha-2020'].includes(card.id);
+    if(isValveGuideline&&card.id==='valve-acc-aha-2020'){
+      HazzardStudyHome.libraryStats().then(({evidence})=>{
+        const valveChapter=new Set(evidence.currentChapters['75']);
+        const ids=card.questions.filter(q=>q.sitting!=='Practice'&&valveChapter.has(q.id)).map(q=>q.id);
+        if(!ids.length)return;
+        const link=document.createElement('a');
+        link.className='reading-related-exams';link.href=HazzardMCQ.sessionURL(ids);
+        link.textContent='Past exams on valve disease (Chapter 75)';
+        const row=document.createElement('div');row.dataset.readerMetadata='reading-layout';row.append(link);list.after(row);
+      }).catch(()=>{});
+    }else if(!isValveGuideline&&card.questions?.length){
       const asked=HazzardEvidence.askedBadge(card.questions.map(q=>[q.id,q]),card.title,undefined,he?'נשאל בבחינה:':'Asked');
       if(he){
         const toggle=asked.querySelector('.exam-count-toggle');

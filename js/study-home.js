@@ -30,14 +30,12 @@ window.HazzardStudyHome = (() => {
     return finished;
   }
 
-  // Book chapters and summaries marked read, over the same 109: the 108 chapters and Israeli law.
-  // Required articles is a reading page with no summary, so it is in neither count.
   let readingSource = null;
   function readingCounts() {
     if (!readingSource) return null;
     const [chapters, keys] = readingSource(), finished = completedChapters(keys);
-    return [['Book chapters read', 'chapter', /^(?:\d+|law)$/], ['Summaries read', 'study', /^(?:\d+s|laws)$/]].map(([label, kind, pattern]) => {
-      const entries = chapters.filter(c => c.kind === kind && pattern.test(c.number));
+    return [['Book chapters read', /^(?:\d+|law)$/], ['Summaries and articles read', /^(?:\d+s|laws|articles)$/]].map(([label, pattern]) => {
+      const entries = chapters.filter(c => pattern.test(c.number));
       return {label, read: finished ? entries.filter(c => finished.has(String(c.number))).length : null, total: entries.length};
     });
   }
