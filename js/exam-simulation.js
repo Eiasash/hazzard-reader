@@ -245,23 +245,20 @@ window.HazzardSimulation = (() => {
     function chapterResults(s){
       const groups=new Map(),titles=Object.fromEntries(tocChapters.map(c=>[c.chapter,c.title]));
       for(const [i,q] of questions(s,all).entries()){
-        if(!scored(q,s.sitting))continue;
+        const counts=scored(q,s.sitting);
         const target=reviewTargetFor(q),key=String(q.chapter||target.chapter||'other');
-        if(!groups.has(key))groups.set(key,{key,title:HazzardMCQ.chapterLabel(q,titles)||'Other questions',correct:0,skipped:0,total:0,misses:[]});
-        const group=groups.get(key),answer=s.answers[s.ids[i]];group.total++;
-        if(scoreAccepted(q,s.sitting).includes(answer))group.correct++;
-        else{
-          const skipped=answer===undefined;
-          if(skipped)group.skipped++;
-          group.misses.push({q,i,skipped,href:summaryURL(q,target)});
-        }
+        if(!groups.has(key))groups.set(key,{key,title:HazzardMCQ.chapterLabel(q,titles)||'Other questions',correct:0,skipped:0,total:0,rows:[]});
+        const group=groups.get(key),answer=s.answers[s.ids[i]],right=counts&&scoreAccepted(q,s.sitting).includes(answer),skipped=answer===undefined;
+        if(counts){group.total++;if(right)group.correct++;else if(skipped)group.skipped++;}
+        group.rows.push({q,i,outcome:!counts?'Unscored':skipped?'Unanswered':right?'Correct':'Missed',href:summaryURL(q,target)});
       }
       const wrong=g=>g.total-g.correct-g.skipped;
       const missedRate=g=>wrong(g)/Math.max(1,g.total-g.skipped);
       const rows=[...groups.values()].sort((a,b)=>missedRate(b)-missedRate(a)||wrong(b)-wrong(a)||b.skipped-a.skipped||a.title.localeCompare(b.title));
       const render=g=>{
-        const mistakes=g.misses.map(({q,i,skipped,href})=>'<li data-result-id="'+q.id+'"><button type="button" data-result-slot="'+i+'">Q'+(i+1)+(skipped?' · Unanswered':' · Missed')+'</button>'+(href?'<a href="'+esc(href)+'">Read summary</a>':'')+'</li>').join('');
-        return '<details class="sim-result-chapter" data-chapter="'+esc(g.key)+'" data-correct="'+g.correct+'" data-total="'+g.total+'" data-missed="'+(g.misses.length-g.skipped)+'" data-skipped="'+g.skipped+'"><summary><span>'+esc(g.title)+'</span><span>'+g.correct+' / '+g.total+'</span><progress max="'+g.total+'" value="'+g.correct+'" aria-label="Correct answers"></progress></summary>'+(mistakes?'<ul>'+mistakes+'</ul>':'<p>All correct.</p>')+'</details>';
+        const entries=g.rows.map(({q,i,outcome,href})=>'<li data-result-id="'+q.id+'"><button type="button" data-result-slot="'+i+'">'+(outcome==='Correct'?'✓':outcome==='Missed'?'✕':'○')+' Q'+(i+1)+' · '+outcome+'</button>'+(href&&(outcome==='Missed'||outcome==='Unanswered')?'<a href="'+esc(href)+'">Read summary</a>':'')+'</li>').join('');
+        const quick=/^\d+$/.test(g.key)||g.key==='law'?'?chapter='+g.key+'s&amp;focus=revision':g.key==='articles'?'?chapter=articles':'';
+        return '<details class="sim-result-chapter" data-chapter="'+esc(g.key)+'" data-correct="'+g.correct+'" data-total="'+g.total+'" data-missed="'+wrong(g)+'" data-skipped="'+g.skipped+'"><summary><span>'+esc(g.title)+'</span><span>'+g.correct+' / '+g.total+'</span><progress max="'+(g.total||1)+'" value="'+g.correct+'" aria-label="Correct answers"></progress></summary>'+(quick?'<a href="'+quick+'">Quick revision</a>':'')+'<ul>'+entries+'</ul></details>';
       };
       const weakest=rows.filter(group=>wrong(group)>0).slice(0,3);
       return '<section class="sim-result-breakdown"><h2>Score by chapter</h2>'+(weakest.length?'<p class="meta">Revise first · '+weakest.map(g=>esc(g.title)).join(' · ')+'</p>':'')+rows.map(render).join('')+'</section>';
@@ -298,7 +295,7 @@ window.HazzardSimulation = (() => {
           const list=questions(s,all),q=list[s.position],id=s.ids[s.position],choice=s.answers[id],done=s.status==='submitted',feedback=done,isScored=scored(q,s.sitting),accepted=scoreAccepted(q,s.sitting),note=appealNote(q,s.sitting),count=Object.keys(s.answers).length;
           const flaggedSet=new Set(s.flags),flaggedCount=s.ids.filter(qid=>flaggedSet.has(qid)).length,unansweredCount=s.ids.filter(qid=>s.answers[qid]===undefined).length;
           const visibleSlots=s.ids.map((qid,i)=>({qid,i})).filter(({qid})=>gridFilter==='flagged'?flaggedSet.has(qid):gridFilter==='unanswered'?s.answers[qid]===undefined:true);
-          html='<h1 class="practice-sr-title">'+(done?'Exam answers':'Past exams')+'</h1><div class="sim-bar"><strong>'+esc(label(s.sitting))+'</strong>'+(done?'<button type="button" data-sim="result">Back to results</button>':'<span class="exam-countdown">Time left <strong data-sim-clock role="timer" aria-label="Time remaining"></strong></span>')+'</div><p data-sim-warning role="alert" hidden></p><div class="sim-tools"><span>Question '+(s.position+1)+' of '+s.ids.length+' · '+count+' answered'+(flaggedCount?' · '+flaggedCount+' flagged for review':'')+'</span>'+(flaggedCount?'<button type="button" data-sim="next-flagged">Next flagged</button>':'')+'<button type="button" data-sim="grid" aria-expanded="'+gridOpen+'">Question list</button></div>'+
+          html='<h1 class="practice-sr-title">'+(done?'Exam answers':'Past exams')+'</h1><div class="sim-bar"><strong>'+esc(label(s.sitting))+'</strong>'+(done?'<button type="button" data-sim="result">Back to results</button>':'<span class="exam-countdown">Time left <strong data-sim-clock role="timer" aria-label="Time remaining"></strong></span>')+'</div><p data-sim-warning role="alert" hidden></p><div class="sim-tools"><span>Question '+(s.position+1)+' of '+s.ids.length+' · '+count+' answered'+(flaggedCount?' · '+flaggedCount+' flagged for review':'')+'</span>'+(!gridOpen&&flaggedCount?'<button type="button" data-sim="next-flagged">Next flagged</button>':'')+'<button type="button" data-sim="grid" aria-expanded="'+gridOpen+'">Question list</button></div>'+
             (gridOpen?'<section class="sim-navigator" aria-label="Question navigator"><div class="sim-nav-header"><div class="sim-nav-filters choice-chips" role="group" aria-label="Filter question list"><button type="button" data-sim-grid-filter="all" aria-pressed="'+(gridFilter==='all')+'">All ('+s.ids.length+')</button><button type="button" data-sim-grid-filter="flagged" aria-pressed="'+(gridFilter==='flagged')+'">Flagged ('+flaggedCount+')</button><button type="button" data-sim-grid-filter="unanswered" aria-pressed="'+(gridFilter==='unanswered')+'">Unanswered ('+unansweredCount+')</button></div>'+(flaggedCount?'<button type="button" class="sim-next-flagged" data-sim="next-flagged">Next flagged</button>':'')+'</div>'+(gridFilter==='flagged'?'<p class="sim-nav-heading">Marked ('+flaggedCount+')</p>':gridFilter==='unanswered'?'<p class="sim-nav-heading">Unanswered ('+unansweredCount+')</p>':'<p>● Answered · ○ Unanswered · ⚑ Marked</p>')+(visibleSlots.length?'<div class="sim-grid">'+visibleSlots.map(({qid,i})=>'<button type="button" data-slot="'+i+'" aria-current="'+(i===s.position?'step':'false')+'" aria-label="Question '+(i+1)+', '+(s.answers[qid]!==undefined?'answered':'unanswered')+(flaggedSet.has(qid)?', flagged for review':'')+'" class="'+(s.answers[qid]!==undefined?'sim-answered':'')+(flaggedSet.has(qid)?' sim-flagged':'')+'">'+(i+1)+'<small>'+(s.answers[qid]!==undefined?'●':'○')+(flaggedSet.has(qid)?' ⚑':'')+'</small></button>').join('')+'</div>':'<p class="meta">No '+(gridFilter==='flagged'?'questions flagged for review.':'unanswered questions.')+'</p>')+'</section>':'')+
             '<div class="mcq-question" data-bank-id="'+q.id+'">'+(feedback?'<p class="meta">'+(isScored?'Scored question':'Not scored')+(q.label?' · '+esc(HazzardMCQ.sourceTitle(q.label)):'')+'</p>':'')+
             (!done?'<button type="button" data-sim="flag" aria-pressed="'+flaggedSet.has(id)+'">'+(flaggedSet.has(id)?'⚑ Marked':'⚑ Mark')+'</button>':'')+

@@ -192,8 +192,8 @@ window.HazzardStudyPage = (() => {
     for(const img of copy.querySelectorAll('img')){
       const fig=img.closest('figure')||img,caption=fig.querySelector('figcaption');
       const filename=(img?.dataset.src||img?.getAttribute('src')||'').split('/').pop();
-      const match=[img?.alt,caption?.textContent,filename?.replace(/^.*?(table|figure|fig)[_-]?/i,'$1 ').replace(/_/g,'-')].filter(Boolean).map(t=>t.trim().match(label)).find(Boolean);
-      anchor(fig,match);
+      const match=[img?.alt,caption?.textContent,filename?.replace(/^.*?(table|figure|fig)[_-]?/i,'$1 ').replace(/_/g,'-')].filter(Boolean).map(t=>t.trim().match(label)).filter(Boolean);
+      for(const anchorLabel of match)anchor(fig,anchorLabel);
     }
     for(const caption of copy.querySelectorAll('p>strong,p>b')){
       const text=caption.textContent.trim(),match=text.match(label);
@@ -530,28 +530,19 @@ window.HazzardStudyPage = (() => {
     }
     const ABBR_SEL = ':is(abbr,a).study-abbr';
     const isMarkedAbbr = el => !el || !!el.closest('[data-marked],a:not(.study-abbr),button,summary') || !!el.querySelector('[data-marked]');
-    function showAbbrHover(target) {
-      const expansion = target?.dataset?.abbr;
-      if (!expansion || activeAbbr === target && tipEl && !tipEl.hidden) return;
-      if (activeAbbr) activeAbbr.removeAttribute('aria-describedby');
-      activeAbbr = null;
-      showAbbrTip(target, false);
-    }
     function ensureAbbrListeners() {
       if (tipListenersInstalled) return;
       tipListenersInstalled = true;
-      document.addEventListener('pointerover', event => {
-        if (event.pointerType !== 'mouse') return;
-        const abbr = event.target?.closest?.(ABBR_SEL);
-        if (abbr && !isMarkedAbbr(abbr)) showAbbrHover(abbr);
-      });
-      document.addEventListener('pointerout', event => {
-        if (event.pointerType !== 'mouse' || tipPinned) return;
-        const abbr = event.target?.closest?.(ABBR_SEL);
-        const to = event.relatedTarget;
-        if (abbr && abbr === activeAbbr && (!to || (!abbr.contains(to) && !tipEl?.contains(to)))) hideAbbrTip();
-        else if (tipEl && !tipEl.hidden && tipEl.contains(event.target) && (!to || (!tipEl.contains(to) && !activeAbbr?.contains(to)))) hideAbbrTip();
-      });
+      let origin=null,dragged=false;
+      document.addEventListener('pointerdown',event=>{
+        origin=event.target.closest?.(ABBR_SEL)?[event.clientX,event.clientY]:null;
+        dragged=false;if(!event.target.closest?.('#abbrTip'))hideAbbrTip();
+      },true);
+      document.addEventListener('pointermove',event=>{
+        if(origin&&Math.hypot(event.clientX-origin[0],event.clientY-origin[1])>5)dragged=true;
+      },true);
+      document.addEventListener('pointercancel',()=>{if(origin)dragged=true;origin=null;},true);
+      document.addEventListener('pointerup',()=>{origin=null;},true);
       document.addEventListener('click', event => {
         const abbr = event.target?.closest?.(ABBR_SEL);
         if (!abbr) {
@@ -559,7 +550,7 @@ window.HazzardStudyPage = (() => {
           return;
         }
         if (abbr.tagName === 'A') event.preventDefault();
-        if (document.body.classList.contains('marking') || isMarkedAbbr(abbr)) {
+        if ((event.detail && dragged) || !getSelection().isCollapsed || document.body.classList.contains('marking') || isMarkedAbbr(abbr)) {
           if (!event.target?.closest?.('#abbrTip')) hideAbbrTip();
           return;
         }
@@ -838,6 +829,11 @@ window.HazzardStudyPage = (() => {
         const idx=CHAPTER_RANGES.findIndex(([lo,hi])=>a>=lo&&b<=hi);
         return idx>=0?String(idx+1):null;
       };
+      // Keep an authored printed page number when its link names the wrong chapter.
+      for(const link of root.querySelectorAll('a[href^="?chapter="]')){
+        const ref=/^\?chapter=(\d+)#p(\d+)\\?$/.exec(link.getAttribute('href'));if(!ref)continue;
+        const ch=chapterForPage(+ref[2],+ref[2]);if(ch)link.setAttribute('href','?chapter='+ch+'#p'+ref[2]);
+      }
       const citeBlockCache=new Map();
       const getCiteBlockInfo=block=>{
         if(!block)return null;
