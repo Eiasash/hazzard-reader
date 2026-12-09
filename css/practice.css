@@ -273,21 +273,6 @@ body #copy .tested-repeat {display:none}
   body:not(.nav-page-open):not(.flashcards-open):not(.statistics-open):has(#readerViewport:not([hidden]) #mcqViewport:not([hidden])) #readerViewport #mcqViewport:has(.mcq-page>.mcq-docked-actions) {inset-block-end:0}
 }
 
-/* Audit 16: Anchor running exam actions to real bottom when tabs are hidden. */
-body:not(.nav-page-open):not(.flashcards-open):not(.statistics-open):has(#readerViewport:not([hidden]) #mcqViewport[data-timed-exam]:not([hidden])) {
-  --tabs-height: 0px;
-  padding-block-end: 0;
-}
-body:not(.nav-page-open):not(.flashcards-open):not(.statistics-open):not(.mark-bar-open):has(#readerViewport:not([hidden]) #mcqViewport[data-timed-exam]:not([hidden])) #readerViewport {
-  inset-block-end: var(--vv-bottom-gap, 0px);
-}
-body:has(#mcqViewport[data-timed-exam]:not([hidden])) #appTabs {
-  display: none;
-}
-body:has(#mcqViewport[data-timed-exam]:not([hidden])) #mcqViewport .mcq-page > .mcq-docked-actions {
-  padding-bottom: max(calc(6px * var(--fs, 1)), env(safe-area-inset-bottom));
-}
-
 /* Audit 7: Simulation Question list filter pills, Next flagged, bounded scrollable grid, review links. */
 .sim-navigator {
   margin: calc(8px * var(--fs, 1)) 0 calc(12px * var(--fs, 1));

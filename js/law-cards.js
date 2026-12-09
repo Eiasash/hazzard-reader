@@ -96,7 +96,7 @@ window.HazzardLawCards = (() => {
       return response.json();
     }))).then(([data,layout])=>({...data,layout})).catch(error => { promise = null; throw error; });
   }
-  const isHarrisonCard = card => card.id.startsWith('ima-harrison-') && card.id !== 'ima-harrison-22e';
+  const isHarrisonCard = card => card.id !== 'ima-harrison-22e' && (card.id.startsWith('ima-harrison-') || /^Harrison .*\bch\./i.test(card.studyTitle||card.title));
   async function questionLinks(host, id, question, studyOnly = false) {
     try {
       const data = await read();
@@ -171,7 +171,7 @@ window.HazzardLawCards = (() => {
     return out.replace(/^[a-z]/,c=>c.toUpperCase());
   }
   function sourceParts(item){
-    const doc=titled(item.document),locator=item.locator?withoutFiles(item.locator):'';
+    const doc=titled(item.document),locator=item.locator?withoutFiles(item.locator).replace(/;?\s*journal page = PDF page \+ \d+\.?/gi,''):'';
     if(!FILE_END.test(doc))return locator.startsWith(doc)?[locator,'']:[doc,locator];
     const cited=locator.replace(/PDF\s*(?:עמ׳|עמ'|pp?\.|pages?)\s*[\d–\-,\s]*/giu,'').replace(/[;,.\s—–-]+/g,'');
     return cited?[locator,'']:[fileWords(doc),locator];
@@ -180,7 +180,7 @@ window.HazzardLawCards = (() => {
   const primaryDir=text=>{const t=String(text||''),he=(t.match(/[\u05d0-\u05ea]/g)||[]).length,en=(t.match(/[A-Za-z]/g)||[]).length;return he&&(he>=en||/^[^A-Za-z\u05d0-\u05ea]*[\u05d0-\u05ea]/.test(t))?'rtl':'auto';};
   function sourcesFor(card,layout,he){
     const details=document.createElement('details');details.className='law-sources';details.dataset.readerMetadata='source';
-    const label=document.createElement('summary');label.textContent=he?'מקורות':'Sources';label.lang=he?'he':'en';details.append(label);
+    const label=document.createElement('summary');label.textContent='Sources';label.lang='en';details.append(label);
     for(const item of card.sources||[]){
       const [docTitle,locText]=sourceParts(item);
       const line=document.createElement('p');line.dir=primaryDir(docTitle);
@@ -199,31 +199,26 @@ window.HazzardLawCards = (() => {
       line.append(wrap);details.append(line);
     }
     const files=(card.sources||[]).map(s=>titled(s.document)).filter(d=>FILE_END.test(d)).sort((a,b)=>b.length-a.length);
-    for(const text of [card.provenance,card.editionNotice,card.gap].filter(Boolean)){
-      const cleaned=withoutFiles(text,files);if(!cleaned)continue;
-      const p=document.createElement('p');p.dir=primaryDir(cleaned);if(p.dir==='rtl')p.style.unicodeBidi='isolate';cardText(p,cleaned,layout);isolateLocators(p);details.append(p);
+    for(const text of [card.editionNotice,card.gap].filter(Boolean)){
+      const cleaned=withoutFiles(text,files).replace(/(?:Read from the supplied local files; page-cited paraphrases, not a replacement for the source|This card reads Beers 2023 and the separately supplied alternatives companion; it does not reconstruct the 2019 text|this guideline is not being substituted for the official source or answer key)\.?/gi,'').trim();
+      if(!cleaned)continue;
+      const p=document.createElement('p');p.dir=primaryDir(cleaned);cardText(p,cleaned,layout);isolateLocators(p);details.append(p);
     }
     // A basis shared by several linked questions is shown once, with one compact
     // list of those questions grouped by sitting ("2020: Q47 · Practice: Q1166, Q1719").
     const groups=new Map();
     for(const q of card.questions||[]){
       if(!q.showBasis&&!q.editionComparison)continue;
-      const body=withoutFiles([q.showBasis&&q.basis,q.editionComparison].filter(Boolean).join(' '));
+      const body=withoutFiles([q.showBasis&&q.basis,q.editionComparison].filter(Boolean).join(' ')).replace(/; this guideline is not being substituted for the official source or answer key\./gi,'.');
       if(!groups.has(body))groups.set(body,[]);groups.get(body).push(q);
     }
     for(const [body,qs] of groups){
       const p=document.createElement('p');p.dir=primaryDir(body);if(p.dir==='rtl')p.style.unicodeBidi='isolate';
       const qBdi=document.createElement('bdi');qBdi.dir='ltr';
       if(qs.length===1)qBdi.textContent=HazzardEvidence.label(qs[0]);
-      else{
-        const bySitting=new Map();
-        for(const q of qs){const s=HazzardEvidence.sittingLabel(String(q.sitting)).replace(' · Basic track',' Basic');if(!bySitting.has(s))bySitting.set(s,[]);bySitting.get(s).push('Q'+q.number);}
-        qBdi.className='law-source-questions';
-        qBdi.textContent=[...bySitting].map(([s,ns])=>s+': '+ns.join(', ')).join(' · ');
-      }
       const bBdi=document.createElement('bdi');bBdi.dir=primaryDir(body);cardText(bBdi,body,layout);isolateLocators(bBdi);
       if(qs.length===1)p.append(qBdi,' — ',bBdi);
-      else{const list=document.createElement('p');list.className='law-source-questions-line';list.dir='ltr';list.append(qBdi);p.append(bBdi);details.append(p);p.after(list);continue;}
+      else p.append(bBdi);
       details.append(p);
     }
     return details.childElementCount>1?details:null;
@@ -354,8 +349,8 @@ window.HazzardLawCards = (() => {
         wrap.append(section);
       }
     }else{
-      const orderedArticles=[...data.articles.cards].sort((a,b)=>(a.articleItem??999)-(b.articleItem??999));
-      const harrison=data.cards.filter(c=>teaches(c)&&isHarrisonCard(c));
+      const orderedArticles=data.articles.cards.filter(c=>!isHarrisonCard(c)).sort((a,b)=>(a.articleItem??999)-(b.articleItem??999));
+      const harrison=[...byId.values()].filter(c=>teaches(c)&&isHarrisonCard(c));
       const focus=requested&&teaches(requested)&&isHarrisonCard(requested)?requested:null;
       const quotes=[...Object.values(saved?.ranges||{}),...Object.values(saved?.marks||{})].map(m=>m.text?.trim()).filter(Boolean);
       for(const card of [...orderedArticles,...harrison]){

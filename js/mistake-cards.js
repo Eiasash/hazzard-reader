@@ -110,12 +110,8 @@ window.HazzardMistakeCards = (() => {
         }
       }
       const rows=[...concepts.values()].filter(g=>g.count).sort((a,b)=>b.count/b.tried-a.count/a.tried||b.count-a.count||a.title.localeCompare(b.title));
-      const content=list=>list.map(group=>{
-        const questions=[...group.questions].map(([id,item])=>'<li><a href="?chapter=bank&amp;q='+encodeURIComponent(id)+'" dir="auto">'+escape(item.label)+'</a>'+(item.missed?' <small>· Missed</small>':'')+'</li>').join('');
-        const cards=[...group.cards.values()].map((card,i)=>'<a class="weak-concept-detail" href="?chapter=bank&amp;concept='+encodeURIComponent(card.id)+'">Review concept'+(group.cards.size>1?' ('+(i+1)+')':'')+'</a>').join(' ');
-        return '<li><details class="weak-concept-group"><summary><span dir="auto">'+escape(group.title)+'</span> <small>'+group.count+' missed</small></summary><ul>'+questions+'</ul>'+cards+'</details></li>';
-      }).join('');
-      host.innerHTML='<div class="weak-concepts-page"><h1 class="practice-sr-title">Weak concepts</h1>'+(rows.length?'<ul class="weak-card-list">'+content(rows.slice(0,10))+'</ul>'+(rows.length>10?'<details><summary>Show all ('+rows.length+')</summary><ul class="weak-card-list">'+content(rows.slice(10))+'</ul></details>':''):'<div class="practice-empty"><h2>No weak concepts yet</h2><p class="meta">Answer a few questions to see what to practise here.</p><div class="practice-result-actions"><a href="?chapter=bank&amp;review=1&amp;today=1">Start today’s questions</a></div></div>')+'</div>';
+      if(!rows.length||Object.values(answers).filter(a=>a.checked).length<20){host.hidden=true;return;}
+      host.innerHTML='<h2>Weak spots</h2><ul class="weak-card-list">'+rows.slice(0,5).map(g=>'<li><a href="?chapter=bank&amp;concept='+encodeURIComponent(g.cards.keys().next().value)+'"><bdi>'+escape(g.title)+'</bdi> <small>'+g.count+' missed</small></a></li>').join('')+'</ul>';
     }catch{if(host.isConnected)host.innerHTML='<p role="alert">Weak concepts unavailable.</p>';}
   }
 
@@ -123,7 +119,7 @@ window.HazzardMistakeCards = (() => {
     const card = data.byId.get(cardId);
     if (!card) {
       host.innerHTML = '<div class="weak-concepts-page">' +
-        '<nav class="mistake-card-nav" dir="ltr"><a href="?chapter=bank&amp;concepts=1">← Weak concepts</a></nav>' +
+        '<nav class="mistake-card-nav" dir="ltr"><a href="?stats=1">← Progress</a></nav>' +
         '<p class="meta">This weak-concept card could not be found.</p>' +
       '</div>';
       return;
@@ -162,11 +158,11 @@ window.HazzardMistakeCards = (() => {
       : '';
 
     const redoRow = redoHref
-      ? '<p class="mistake-redo-row" dir="ltr"><a class="mistake-redo-link" href="' + escape(redoHref) + '">Redo these questions</a></p>'
+      ? '<p class="mistake-redo-row" dir="ltr"><a class="mistake-redo-link" href="' + escape(redoHref) + '">Practise these</a></p>'
       : '';
 
     host.innerHTML = '<div class="weak-concepts-page">' +
-      '<nav class="mistake-card-nav" dir="ltr"><a href="?chapter=bank&amp;concepts=1">← Weak concepts</a></nav>' +
+      '<nav class="mistake-card-nav" dir="ltr"><a href="?stats=1">← Progress</a></nav>' +
       '<article class="mistake-card" dir="' + dir + '" lang="' + lang + '">' +
         '<h1 class="mistake-title">' + escape(card.title) + '</h1>' +
         '<p class="mistake-concept">' + escape(card.concept) + '</p>' +
