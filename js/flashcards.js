@@ -54,7 +54,10 @@ window.HazzardFlashcards = (() => {
     return selection.filter(id=>ids.has(id));
   }
   function extrasLabel(count){
-    return count+' '+(count===1?'flashcard':'flashcards')+' · '+(dailyState().done?'0 hooks':'1 memory hook');
+    const items=[];
+    if(count)items.push(count+(count===1?' flashcard':' flashcards'));
+    if(!dailyState().done)items.push('1 memory hook');
+    return items.join(' · ');
   }
   async function dailyHook(){
     const plan=dailyState();
