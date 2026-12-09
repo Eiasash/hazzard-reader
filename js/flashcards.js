@@ -216,10 +216,38 @@ window.HazzardFlashcards = (() => {
 
   const isShowing = () => pane && !pane.hidden && document.body.classList.contains('flashcards-open');
   const element = id => pane.querySelector('#' + id);
+  const deckKey = ({scope, order}) => [location.pathname, scope, order].join('|');
+  let deckDatabase;
+  function deckStore(){
+    return deckDatabase ||= new Promise((resolve,reject)=>{
+      const request=indexedDB.open('hazzard-flashcard-decks-v1',1);
+      request.onupgradeneeded=()=>request.result.createObjectStore('decks');
+      request.onsuccess=()=>resolve(request.result);
+      request.onerror=()=>reject(request.error);
+      request.onblocked=()=>reject(Error('The flashcard deck is open in another window.'));
+    });
+  }
+  async function savedDeck(view){
+    try{
+      const db=await deckStore();
+      return await new Promise((resolve,reject)=>{
+        const request=db.transaction('decks').objectStore('decks').get(deckKey(view));
+        request.onsuccess=()=>resolve(request.result);
+        request.onerror=()=>reject(request.error);
+      });
+    }catch{return null;}
+  }
+  async function rememberDeck(snapshot){
+    try{
+      const db=await deckStore();
+      db.transaction('decks','readwrite').objectStore('decks').put(snapshot,deckKey(snapshot));
+    }catch{/* History still retains the deck for this tab. */}
+  }
   function saveSession() {
     if (!session) return;
     const cardId = session.ids[session.position] || null;
     const snapshot = {...session, cardId, scrollTop: pane?.scrollTop || 0};
+    if(!dailyRoute())rememberDeck(snapshot);
     const url = new URL(location.href);
     if (url.searchParams.get('tab') === 'flashcards') {
       if (session.scope && session.scope !== 'all') url.searchParams.set('scope', session.scope);
@@ -426,7 +454,7 @@ window.HazzardFlashcards = (() => {
        order: ['all','due','missed','mistakes','new'].includes(order)?order:legacyCardLink?'all':'due',
       cardId
     };
-    const next = requested || history.state?.hazzardFlashcards || urlDefault;
+    const target = requested || history.state?.hazzardFlashcards || urlDefault;
     requested = null;
     if (isRequested) lastUndo = null;
     session = null;
@@ -436,6 +464,9 @@ window.HazzardFlashcards = (() => {
     if (undoBar) undoBar.hidden = true;
     element('flashcardError').hidden = true;
     try {
+      const stored = !dailyRoute()&&!target.ids ? await savedDeck(target) : null;
+      if(request!==currentRequest||!isShowing())return;
+      const next = stored&&(!target.cardId||stored.cardId===target.cardId)?stored:target;
       const [bundled, questions, yieldOrder] = await Promise.all([
         loadCards(),
          ['missed','mistakes'].includes(next.order) ? loadBank() : null,

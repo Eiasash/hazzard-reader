@@ -2,6 +2,11 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v594",
+      "date": "2026-12-09",
+      "changes": ["Weak spots resumes your practice, Medicines has an A–Z rail, and the guide matches your theme."]
+    },
+    {
       "version": "v593",
       "date": "2026-12-09",
       "changes": [

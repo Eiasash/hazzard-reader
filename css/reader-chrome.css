@@ -169,7 +169,7 @@ body #panel [data-pane=notebook] :is(.nb-highlight,.nb-place-row) > .nb-quote {
 body #panel [data-pane=notebook] :is(.nb-highlight,.nb-place-row) > .nb-quote::before {
   inset-block-start:.45em;width:9px;height:9px;
 }
-body #panel [data-pane=notebook] .nb-quote[aria-expanded=true] .nb-quote-text {
+ body #panel [data-pane=notebook] .nb-quote[aria-expanded=true] .nb-quote-text {
   display:block;overflow:visible;overflow-wrap:anywhere;
 }
 @media(max-width:380px) {
@@ -295,7 +295,10 @@ body #panel [data-pane=notebook] .nb-quote[aria-expanded=true] .nb-quote-text {w
 }
  body #panel .nb-undo-toast button::before {content:'·';margin-inline-end:8px;color:var(--muted)}
  body #panel [data-pane=notebook] :is(.nb-remove,.nb-highlight-remove) {min-inline-size:44px!important;min-block-size:44px;margin-inline-start:6px}
- body #panel [data-pane=notebook] :is(.nb-section-name,.nb-reading-section>h3) {font:500 max(13px,var(--type-small))/1.4 var(--ui);color:var(--muted)}
+  body #panel [data-pane=notebook] :is(.nb-section-name,.nb-reading-section>h3) {font:500 max(13px,var(--type-small))/1.4 var(--ui);color:var(--muted)}
+  body #panel #notebookChapterList .nb-section-title {font:700 var(--type-control)/1.35 var(--ui);border-block-end:1px solid var(--rule);padding-block-end:4px}
+  body #panel [data-pane=notebook] .nb-highlight .nb-quote .nb-quote-text {font:500 var(--type-body)/1.4 var(--ui)}
+  body #panel #notebookChapterList .nb-text-changed {margin-block-start:10px;margin-inline-start:12px;border-inline-start:2px solid var(--rule);padding-inline-start:8px}
 #notebookSearchResults .nb-search-entry {margin-block:12px 20px}
 #notebookSearchResults :is(select,summary) {min-height:44px;align-content:center}
 #notebookSearchResults .nb-search-entry {scroll-margin-block-start:calc(var(--active-header-height,46px) + 8px)}
@@ -313,7 +316,10 @@ body #panel [data-pane=notebook] .nb-quote[aria-expanded=true] .nb-quote-text {w
  }
   #weak-spots .weak-topic-row button {border:0;background:transparent;text-align:start;color:var(--ink)}
   #weak-spots .weak-topic-row button[aria-expanded=true]>span {rotate:90deg}
+  #weak-spots .weak-topic-row button>small {grid-column:1/-1}
   #weak-spots .weak-topic-practice,.stats-weak-spots>a {display:inline-flex;align-items:center;min-block-size:44px;font-size:var(--type-label)}
+  #weak-spots .weak-topic-actions {display:grid;justify-items:end}
+  #weak-spots .weak-restart {display:grid;align-content:center;min-block-size:44px;color:var(--muted);font-size:var(--type-label)}
  #weak-spots .weak-card-list bdi {white-space:normal;overflow-wrap:anywhere}
  #weak-spots .weak-card-list small {color:var(--muted);white-space:nowrap}
  #weak-spots .weak-topic-concepts {padding-inline-start:16px}

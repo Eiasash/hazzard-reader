@@ -69,8 +69,11 @@ body :is(.table-actions,#tableViewer header) :is(.open-table,.table-bookmark) {
 }
 #tableViewer { position:fixed; inset:0; margin:0; padding:0; width:100%; max-width:none; height:100dvh; max-height:none; border:0; background:var(--page); color:var(--ink); }
 #tableViewer[open] { display:flex; flex-direction:column; }
-#tableViewer header { display:flex; align-items:center; gap:6px; padding:4px 8px; background:var(--surface); }
-#tableViewer header strong { flex:1; min-inline-size:0; overflow-wrap:anywhere; font:600 var(--type-label)/1.35 var(--ui); }
+#tableViewer header { display:grid; gap:3px; padding:6px 8px; background:var(--surface); }
+#tableViewer header strong {
+  min-inline-size:0;overflow-wrap:anywhere;font:600 var(--type-control)/1.3 var(--ui);
+  display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden
+}
 #tableViewer button { min-width:44px; min-height:44px; }
 #tableViewer .table-scroll { flex:1; overflow:auto; overscroll-behavior:contain; }
 #tableViewer table :is(td,th) { min-inline-size:10em; }
