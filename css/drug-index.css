@@ -27,42 +27,11 @@
 .library-drugs{display:inline-flex;align-items:center;min-height:44px;font:600 var(--type-label)/1.4 var(--ui);margin:0 0 8px}
 
 #drugKind button {min-width:44px;min-inline-size:44px;min-height:44px;min-block-size:44px;box-sizing:border-box}
-.drug-directory-layout {
-  --letter-size:24px;
-  --rail-width:28px;
-  --rail-outset:12px;
-  display:grid;grid-template-columns:minmax(0,1fr);
-}
-.drug-directory-content,#copy.drug-index #drugLetters {grid-area:1/1;min-width:0}
-#copy.drug-index #drugLetters:not([hidden]) {
-  --control-hit-height:var(--letter-size);
-  position:sticky;top:calc(var(--reading-top-clearance,var(--active-header-height,48px)) + 8px);
-  justify-self:end;align-self:start;z-index:1;display:grid;grid-auto-rows:var(--letter-size);
-  width:var(--rail-width);max-height:calc(100dvh - var(--active-header-height,48px) - var(--tabs-height,52px) - 24px);
-  margin:0 calc(-1 * var(--rail-outset)) 0 0;padding:0;overflow:auto;overscroll-behavior:contain;
-  scrollbar-width:none;border-radius:8px;background:var(--surface);
-}
-#copy.drug-index #drugLetters button {
-  min-inline-size:0!important;
-  width:100%;height:var(--letter-size);padding:0;border:0;border-radius:0;
-  background:transparent;color:var(--accent);font:600 12px/1 var(--ui);
-}
-#copy.drug-index #drugLetters button:focus-visible {outline:2px solid var(--accent);outline-offset:-2px}
-body:has(#copy.drug-index #drugLetters:not([hidden])) #fastScroll {display:none}
-.drug-directory-layout:has(#drugLetters:not([hidden])) .drug-directory-content {
-  --rail-clearance:max(0px,calc(var(--rail-width) - var(--rail-outset) + 4px));
-}
-.drug-directory-content :is(#drugSearch,#drugKind,#drugStatus) {
-  max-width:calc(100% - var(--rail-clearance,0px));
-}
-#copy.drug-index .drug-directory-content .drug-entry>summary {
-  padding-right:calc(4px + var(--rail-clearance,0px));
-}
-.drug-directory-content .drug-body {padding-right:var(--rail-clearance,0px)}
-@media(max-height:780px) {
-  .drug-directory-layout {--rail-width:48px}
-  #copy.drug-index #drugLetters:not([hidden]) {grid-template-columns:repeat(2,minmax(0,1fr))}
-}
+ .drug-directory-content {min-inline-size:0}
+ #copy.drug-index .drug-letter-picker>summary {min-block-size:44px;align-content:center}
+ #copy.drug-index #drugLetters {display:grid;grid-template-columns:repeat(auto-fit,minmax(44px,1fr));gap:4px;padding:4px 0}
+ #copy.drug-index #drugLetters button {min-inline-size:44px;min-block-size:44px;padding:0;font:600 14px/1 var(--ui)}
+ .drug-brand-match {color:var(--muted);font-size:var(--type-label)}
 .drug-index .drug-letter-heading {font:600 var(--type-control)/1.35 var(--ui);color:var(--muted);margin:1em 0 .15em;scroll-margin-block-start:calc(var(--reading-top-clearance,var(--active-header-height,48px)) + 8px)}
 #copy.drug-index details.drug-entry {padding:0;scroll-margin-block-start:calc(var(--reading-top-clearance,var(--active-header-height,48px)) + 8px)}
 #copy.drug-index details.drug-entry>summary {display:grid;grid-template-columns:minmax(0,1fr);gap:1px;align-content:center;padding:.3em 1.35em .3em 0;min-height:44px}

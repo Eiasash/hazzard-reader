@@ -318,7 +318,7 @@ async function renderHome(message = '') {
   const status = el('p', {class: 'pp-meta pp-status', role: 'status', text: message});
   const input = el('input', {type: 'file', accept: '.json,application/json', hidden: true});
   const importButton = el('button', {type: 'button', class: packs.length ? '' : 'pp-primary'},
-    el('span', {text: packs.length ? 'Import another pack' : 'Import a .json pack'}));
+    el('span', {text: packs.length ? 'Import another question pack' : 'Import a question pack (.json)'}));
   importButton.addEventListener('click', () => input.click());
   input.addEventListener('change', async () => {
     const file = input.files?.[0]; input.value = '';
@@ -340,7 +340,8 @@ async function renderHome(message = '') {
   const cards = [];
   for (const pack of packs) cards.push(await packCard(pack));
   show([
-    el('p', {class: 'pp-intro', text: 'Import a pack to add its questions to Questions and its notes to chapter summaries. The pack stays on this device and works offline.'}),
+    ...(!packs.length?[el('p',{class:'pp-empty',text:'No private packs installed'})]:[]),
+    el('p', {class: 'pp-intro', text: 'A question pack adds questions and chapter notes on this device. Use Backup in Settings to restore your notebook.'}),
     ...cards,
     el('section', {class: 'pp-import', 'aria-label': 'Import'}, importButton, input, status,
       el('p', {class: 'pp-meta', text: 'Keep the .json file to restore the pack on another device.'})),

@@ -71,6 +71,7 @@ window.HazzardFlashcards = (() => {
       }
       key=[...rates.values()].filter(r=>r.wrong).sort((a,b)=>b.wrong/b.total-a.wrong/a.total||b.wrong-a.wrong||a.ch.localeCompare(b.ch))[0]?.ch;
       if(!key){
+        await HazzardLoadScript('js/stats.js');
         const ranked=await HazzardStats.cramOrder(chapters.map(ch=>ch.replace(/s$/,'')));
         key=ranked.map(row=>String(row.id).replace(/s$/,'')+'s').find(ch=>aids[ch]?.length)||chapters[0];
       }
@@ -86,7 +87,7 @@ window.HazzardFlashcards = (() => {
     if(!host.isConnected||host.hidden||!dailyRoute())return;
     if(hook)host.append(HazzardMemoryAids.render(hook.chapter,[hook.aid],false));
     const finish=document.createElement('button');finish.type='button';finish.className='primary';finish.textContent='Finish today';
-    finish.onclick=()=>{plan.done=true;saveDaily();element('flashcardDone').textContent='Today complete';host.replaceChildren();host.hidden=true;};
+    finish.onclick=()=>{plan.done=true;saveDaily();element('flashcardDone').textContent='Today complete';element('todayBackPractice').hidden=false;host.replaceChildren();host.hidden=true;};
     host.append(finish);
   }
   function merge(local, incoming) {
@@ -296,13 +297,16 @@ window.HazzardFlashcards = (() => {
     const card = lookup.get(session.ids[session.position]), records = gradesFor(catalog);
     const question = element('flashcardFront');
     const article = element('flashcardArticle'), completion = element('flashcardCompletion');
-    const daily=dailyRoute(),hookHost=element('dailyMemoryHook');
+     const daily=dailyRoute(),hookHost=element('dailyMemoryHook');
+     pane.querySelector('.flash-screen-title').textContent=daily?'Today':'Flashcards';
+     pane.setAttribute('aria-label',daily?'Today':'Flashcards');
+     element('todayBackPractice').hidden=!daily||!!card||!dailyState().done;
     element('flashcardOrder').parentElement.hidden=daily;hookHost.hidden=!daily||!!card;
     if(daily&&!card)showDailyHook(hookHost).catch(error=>showError(error.message||'Memory hook unavailable.'));
     article.hidden = !card;
     completion.hidden = !!card;
     for(const button of element('flashcardOrder').children)button.setAttribute('aria-pressed',String(button.dataset.order===session.order));
-    pane.querySelector('.flash-mode>summary').textContent='Mode · '+({all:'Browse',due:'Due cards',missed:'Missed first',new:'Learning new'}[session.order]);
+    pane.querySelector('.flash-mode>summary').textContent='Mode · '+({all:'All cards',due:'Due cards',missed:'Missed first',new:'Learning new'}[session.order]);
     element('flashcardError').hidden = true;
     const modeLabel = session.order === 'new' ? 'Learning new · ' : '';
     if (card) {
@@ -377,7 +381,7 @@ window.HazzardFlashcards = (() => {
       const browse=element('flashcardBrowseAll');
       const chapterCount=catalog.filter(item=>item.chapter===session.scope).length;
       browse.hidden=!emptyDue||(session.scope!=='all'&&!chapterCount);
-      browse.textContent=session.scope==='all'?'Browse all':'Study this chapter’s cards anyway ('+chapterCount+')';
+      browse.textContent=session.scope==='all'?'All cards':'Study this chapter’s cards anyway ('+chapterCount+')';
       const again = session.ids.filter(id => records[id]?.grade === 'again').length;
       const know = session.ids.filter(id => records[id]?.grade === 'know').length;
       element('flashcardCount').textContent = modeLabel + chapterName(session.scope);
@@ -639,15 +643,15 @@ window.HazzardFlashcards = (() => {
     pane.dataset.title = 'Flashcards';
     pane.dataset.readerMetadata = 'flashcards';
     pane.id='flashcardView';pane.setAttribute('aria-label','Flashcards');
-    pane.innerHTML = '<h1 class="flash-screen-title">Flashcards</h1><details class="flash-mode"><summary>Mode</summary><div id="flashcardOrder" class="choice-chips" role="group" aria-label="Card order"><button type="button" data-order="all">Browse</button><button type="button" data-order="due">Due</button><button type="button" data-order="missed">Missed first</button></div></details>' +
+    pane.innerHTML = '<h1 class="flash-screen-title">Flashcards</h1><details class="flash-mode"><summary>Mode</summary><div id="flashcardOrder" class="choice-chips" role="group" aria-label="Card order"><button type="button" data-order="all">All cards</button><button type="button" data-order="due">Due</button><button type="button" data-order="missed">Missed first</button></div></details>' +
       '<p id="flashcardCount" class="meta" role="status"></p>' +
       '<div id="flashcardUndo" class="flashcard-undo" role="status" aria-live="polite" hidden><span id="flashcardUndoText"></span><button type="button" id="flashcardUndoBtn">Undo</button></div>' +
       '<article id="flashcardArticle" hidden><h2 id="flashcardFront" dir="auto" tabindex="-1"></h2><button type="button" id="flashcardReveal" aria-controls="flashcardAnswer" aria-expanded="false">Show answer</button><div id="flashcardAnswer" hidden>' +
        '<div id="flashcardBack" dir="auto"></div><details class="flashcard-sources"><summary>Sources</summary><div><a id="flashcardSource" href="?home=1"></a><a id="flashcardContext" href="?home=1" hidden></a><span class="flashcard-inline-sources"></span></div></details></div><div class="flashcard-actions"><button type="button" data-flash-grade="again" disabled>Again</button>' +
-      '<button type="button" class="primary" data-flash-grade="know" disabled>Know</button></div></article>' +
+       '<button type="button" class="primary" data-flash-grade="know" disabled>Know</button></div><p class="meta flash-schedule-cue">Grading sets the next review date.</p></article>' +
       '<div id="flashcardCompletion" hidden><h2 id="flashcardDone" tabindex="-1">Deck complete</h2><p id="flashcardTotals"></p>' +
       '<div class="flashcard-actions"><button type="button" class="primary" id="flashcardLearnNew" hidden></button><button type="button" id="flashcardBrowseAll" hidden>Browse all</button><button type="button" id="flashcardReviewAgain">Repeat cards marked Again</button><button type="button" id="flashcardRestart">Repeat this deck</button></div></div>' +
-      '<section id="dailyMemoryHook" hidden></section><p role="alert" id="flashcardError" hidden></p>';
+       '<section id="dailyMemoryHook" hidden></section><a id="todayBackPractice" href="?practice=1" hidden>Back to Practice</a><p role="alert" id="flashcardError" hidden></p>';
     document.querySelector('main').append(pane);
     document.addEventListener('keydown',e=>{
       if(!isShowing()||document.querySelector('dialog[open]')||e.repeat||e.altKey||e.target.closest?.('input,select,textarea,[contenteditable]:not([contenteditable="false"])'))return;
@@ -681,5 +685,5 @@ window.HazzardFlashcards = (() => {
     addEventListener('hazzard-plan-change', () => {if (isShowing()) render();});
   }
 
-  return {KEY,dailyCards,buttonFor,highlightId, hasHighlight, addHighlight, askKeep, progress, recallBlocks, foldRecall, empty, valid, merge, install, show, getState, restoreState, card: id => isPersonal(id)?Promise.resolve(progress().cards[id]?.passage):loadCards().then(cards => cards.find(c => c.id === id)), flush: () => pendingGrade};
+  return {KEY,dailyCards,hookDue:()=>!dailyState().done,buttonFor,highlightId, hasHighlight, addHighlight, askKeep, progress, recallBlocks, foldRecall, empty, valid, merge, install, show, getState, restoreState, card: id => isPersonal(id)?Promise.resolve(progress().cards[id]?.passage):loadCards().then(cards => cards.find(c => c.id === id)), flush: () => pendingGrade};
 })();
