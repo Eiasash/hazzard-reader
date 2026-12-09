@@ -8259,25 +8259,45 @@
     ],
     "42s": [
       {
-        "title": "Fried traps & scale selection",
-        "mnemonic": "Weight, Weakness, Weariness, Walk, Work — Age/Falls/Cane/Memory = ZERO; FI ceiling 0.7; CFS 5=IADL, 6=ADL, 7=Total.",
-        "page": "615–623",
+        "title": "Frailty concept, consensus, and care",
+        "mnemonic": "Frailty = Fragile Reserve, not Disease — Screen 70 (book) or 65 (now), Resistance rebuilds.",
+        "page": "615–617, 619–620",
         "groups": [
           {
             "title": "",
             "items": [
-              "Never substitute history for grip dynamometry and timed 4.6-m walk; Fried omits cognition and misses sarcopenic obesity.",
-              "Match scale to setting: FRAIL (phone/interview), EFS (hospital), FI (CGA/chart), CFS (bedside 2-wk baseline), Fried (in-person). Care = progressive resistance exercise + protein/calories if undernourished."
+              "Functional status predicts utilization, disability, and mortality independent of disease status. Primary frailty rises with age even without chronic illness, whereas secondary frailty coexists with cardiovascular, kidney, or rheumatologic disease.",
+              "A 2011–2012 Delphi panel found no biomarker consensus, and a 2012 six-society consensus defined frailty as lost strength, endurance, and physiologic reserve distinct from disability, sarcopenia, and multimorbidity, backing screening at age ≥70 years (current guidelines support opportunistic screening from age 65).",
+              "Observational studies link Mediterranean diet and activity to lower risk, yet no randomized controlled trial (RCT) proves reversal of established frailty. Current care favors multicomponent progressive resistance exercise and protein-calorie supplements when undernourished, avoiding unproven drugs or routine vitamin D unless deficient."
             ]
           }
         ],
-        "source": "Hazzard 8e, p615–623",
+        "source": "Hazzard 8e, p615–617, 619–620; ICFSR 2019",
         "tested": [
           {
             "sitting": "2026-Jun",
             "number": 72,
             "questionId": "mcq-bbf366bf4045abbb79de704d"
-          },
+          }
+        ],
+        "revisionGroup": "Defining frailty"
+      },
+      {
+        "title": "Fried physical phenotype criteria",
+        "mnemonic": "Fried's Five W's: Weight (>4.5 kg), Weakness (grip), Weariness (exhaustion), Walk (4.6 m), Work (kcal) — Three Means Frail.",
+        "page": "619–621",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Three history items: unintentional prior-year weight loss >4.5 kilograms, self-reported exhaustion, and lowest-20% weekly activity (<383 kilocalories/week in men, <270 kilocalories/week in women).",
+              "Two direct physical tests: weakness (lowest-20% handgrip dynamometry by sex and body mass index [body mass index (BMI)]) and slowness (slowest-20% timed 4.6-meter walk by sex and height).",
+              "Any ≥3 of 5 criteria define frailty (weight loss optional; no 'very frail' tier), 1–2 define prefrail/intermediate (narrative p. 619 calls 2 prefrail and 1 a risk factor; p. 621 calls 1–2 prefrail), and 0 defines robust; frailty predicts disability even without an acute trigger."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, p619–621",
+        "tested": [
           {
             "sitting": "2026-Jun",
             "number": 45,
@@ -8312,7 +8332,26 @@
             "sitting": "2021-Dec",
             "number": 52,
             "questionId": "mcq-6df632c6cbeac8fa6876ac5f"
-          },
+          }
+        ],
+        "revisionGroup": "Measuring the physical phenotype"
+      },
+      {
+        "title": "Fried bedside traps and limits",
+        "mnemonic": "Measure Grip and Walk — Age, Falls, Cane, and Memory never score a Fried point.",
+        "page": "619–621",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Never substitute history for direct performance tests: housework or grocery difficulty only flags domains requiring dynamometry and a timed 4.6-meter walk, and weight loss must be unintentional and >4.5 kilograms.",
+              "Zero-point distractors include age >90 years, body mass index (BMI) alone, recurrent falls, fear of falling, cane use, unsteady gait, Mini-Mental State Examination or Montreal Cognitive Assessment scores, depression, hospitalizations, ejection fraction, and instrumental activities of daily living dependence.",
+              "Three limitations: omits cognition (dual mobility–cognition decline carries high disability risk), misses sarcopenic obesity via the weight-loss rule, and relies on Cardiovascular Health Study cohort cutoffs."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, p619–621",
+        "tested": [
           {
             "sitting": "2023-Jun",
             "number": 100,
@@ -8322,7 +8361,26 @@
             "sitting": "2020",
             "number": 96,
             "questionId": "mcq-29b5d2cb0031081c25ada235"
-          },
+          }
+        ],
+        "revisionGroup": "Measuring the physical phenotype"
+      },
+      {
+        "title": "Frailty Index and Clinical Frailty Scale",
+        "mnemonic": "Frailty Index Divides (ceiling 0.7); Clinical Scale 5 = IADLs, 6 = activities of daily living, 7 = Total care.",
+        "page": "620–623",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Rockwood's Frailty Index (FI) divides deficits present by deficits considered (70 original items; ≥30–40 recommended, or chart versions). It rises nonlinearly with age, is higher in women, tracks mortality linearly, approaches a ceiling near 0.7 (~0.65 ± 0.05), and predicts dementia and coronavirus disease 2019 (COVID-19) mortality in nursing homes and intensive care units.",
+              "The 7-tier Clinical Frailty Scale (CFS) blends comorbidity, cognition, and disability: 1–3 fit/well, 4 vulnerable, 5 mildly frail (instrumental activities of daily living [IADL] help), 6 moderately frail (IADL plus basic activities of daily living [ADL] help—outside tasks, housework, bathing, dressing—regardless of age 100 or rollator), and 7 severely frail (complete basic ADL dependence or terminal).",
+              "Nine-level CFS version 2.0 scores baseline 2 weeks prior (excluding single-system disability): 4 is very mild frailty, 7 complete personal-care dependence (stable), 8 very severe frailty, and 9 terminal (<6 months)."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, p620–623; Ch. 8 p124; Rockwood & Theou 2020",
+        "tested": [
           {
             "sitting": "2026-Jun",
             "number": 38,
@@ -8332,35 +8390,91 @@
             "sitting": "2024-Sep",
             "number": 21,
             "questionId": "mcq-2f9b0a4a271f750ea9bfb769"
-          },
+          }
+        ],
+        "revisionGroup": "Deficit accumulation and clinical scales"
+      },
+      {
+        "title": "Other frailty scales and tool choice",
+        "mnemonic": "FRAIL interviews Five; Edmonton spans Nine hospital domains; Gill Walks 3 m and Stands.",
+        "page": "621–623",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Self-reported FRAIL scores 0–5 (0 none, 1–2 intermediate, ≥3 frail): Fatigue, Resistance (1 stair flight), Ambulation (1 block), Illnesses (>5), Loss (>5% weight). Vulnerable Elders Survey (VES-13) scores 0–10 (≥3 frail).",
+              "Edmonton Frail Scale scores 9 comprehensive geriatric assessment (CGA) domains (0–17) for non-geriatricians in hospitals; Gill Frailty Measure tests rapid 3-meter walk (>10 seconds) and chair stand (1 moderate, 2 severe); Brief Frailty Instrument grades 0–3 across mobility, continence, and cognition.",
+              "Before procedures like transcatheter aortic valve implantation (TAVI), match the scale to data: Fried needs in-person dynamometry and timed walk, FRAIL suits interview/phone, Clinical Frailty Scale uses bedside judgment, Edmonton suits hospital wards, and Frailty Index uses existing CGA or chart data."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, p621–623; Morley et al. 2012/2013",
+        "tested": [
           {
             "sitting": "2025-Jun",
             "number": 23,
             "questionId": "mcq-427dd5d1617e80e5e1500067"
           }
         ],
-        "revisionGroup": "Measuring the physical phenotype"
+        "revisionGroup": "Deficit accumulation and clinical scales"
       },
       {
-        "title": "Biology, cognitive frailty & organs",
-        "mnemonic": "Inflammaging Up, Anabolics Down, Muscle Quality drops before Mass — Kidney 2×, Heart 3×, Cognitive = Frail + CDR 0.5.",
-        "page": "617–630",
+        "title": "Inflammaging, hormones, and muscle quality",
+        "mnemonic": "Frailty's Onion: Inflammaging Up, Anabolics Down, Fat invades Muscle as Quality drops faster than Mass.",
+        "page": "617–620, 623–625",
         "groups": [
           {
             "title": "",
             "items": [
-              "Inflammaging raises IL-6/TNF-α without disease; anabolic hormones fall while thyroid/cortisol stay preserved; intramuscular fat degrades muscle quality.",
-              "Exhaustion appears first; slow gait and low activity best predict ADL disability; modified FI beats single-organ surgical scores; MELD predicts posttransplant outcomes only >35."
+              "The 3-layer onion model links an outer clinical layer (strongest prognosis), middle biomarker layer, and inner aging hallmarks (mitochondrial dysfunction, senescence, defective mitophagy, telomere loss, deoxyribonucleic acid damage). Four universal aging phenotypes shift in all older adults: homeostatic signaling, body composition, energy balance, and neurodegeneration.",
+              "Inflammaging raises serum interleukin-6 and tumor necrosis factor-alpha even without disease, driven by senescent-cell senescence-associated secretory phenotype proteins and damaged mitochondria activating interleukin-1/18 (NLRP3 inflammasome) and interferons (stimulator of interferon genes pathway). Multiple anabolic hormones (dehydroepiandrosterone sulfate, testosterone, estrogens, growth hormone, insulin-like growth factor 1, vitamin D) decline mildly while thyroid hormones and cortisol stay preserved.",
+              "After age 60–70, muscle strength falls faster than mass as muscle quality degrades from intermuscular and intramyocellular fat, senescent adipocytes, motor-neuron/neuromuscular junction loss, weak satellite-cell repair, and mitochondrial decline (contraction raises demand up to 100-fold)."
             ]
           }
         ],
-        "source": "Hazzard 8e, p617–630",
+        "source": "Hazzard 8e, p617–620, 623–625",
+        "revisionGroup": "Biology, energetics and epidemiology"
+      },
+      {
+        "title": "Energetics, neurology, and epidemiology",
+        "mnemonic": "Metabolic Rate Rises to Cope then Drops to Fail — Exhaustion arrives First, Slow Gait disables.",
+        "page": "618–619, 625–627, 629–630",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Resting metabolic rate (RMR; 60%–70% of daily energy use by indirect calorimetry) may initially rise above expected levels to fund repair (predicting mortality and multimorbidity) before falling in established frailty as resilience collapses.",
+              "Nervous-system aging adds white-matter leukoaraiosis, slower reaction/dual-tasking, and post-60 preferential fast-fiber denervation with slow-fiber sprouting, alongside autonomic dysfunction, accelerated renal loss, anemia, malnutrition, and bone fragility.",
+              "Community frailty averages 11% at age ≥65 (range 4.0%–59%; 14% broad vs 10% Fried), reaching 16% at 80–84 and 26% at ≥85 (higher in women; U-shaped body mass index curve; 27%–80% hospitalized, 30%–70% institutionalized). Exhaustion usually appears first, slow gait and low activity best predict activities of daily living disability, nearly 60% >70 transition over 4.5 years (frail-to-nonfrail reversal very unlikely), and geroscience views multimorbidity and frailty as parallel accelerated aging."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, p618–619, 625–627, 629–630",
         "tested": [
           {
             "sitting": "2025-Jun",
             "number": 76,
             "questionId": "mcq-c248e85aeb9a0ac89190125f"
-          },
+          }
+        ],
+        "revisionGroup": "Biology, energetics and epidemiology"
+      },
+      {
+        "title": "Cognitive frailty, surgery, and oncology",
+        "mnemonic": "Cognitive Frailty = Frail Body + Half-Point Mind (0.5) + Zero Dementia; Surgical Frailty invites Pneumonia and Delirium.",
+        "page": "627",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Cognitive frailty requires physical frailty plus mild cognitive impairment (Clinical Dementia Rating 0.5) while excluding Alzheimer disease, other dementias, and underlying neurologic disease; physical frailty is suggested to precede cognitive onset, whereas depression and activities of daily living dependence are not criteria.",
+              "Dementia removes the label, yet frailty markedly raises dementia risk for a comparable brain-pathology burden, and dual mobility–cognition decline identifies a high-risk subgroup.",
+              "Surgical frailty increases postoperative pneumonia, delirium, urinary tract infection, length of stay, institutionalization, and death (modified Frailty Index beats single-organ scores); in cancer, comprehensive geriatric assessment and physical phenotype gauge chemotherapy tolerance, and circulating senescent-cell percentage estimates toxicity risk."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, p627",
+        "tested": [
           {
             "sitting": "2024-May",
             "number": 54,
@@ -8370,7 +8484,26 @@
             "sitting": "2020",
             "number": 20,
             "questionId": "mcq-672a2233d40478f8ffec6636"
-          },
+          }
+        ],
+        "revisionGroup": "Cognition and specific medical conditions"
+      },
+      {
+        "title": "Kidney, cardiac, metabolic, HIV, and transplant frailty",
+        "mnemonic": "Kidney 2×, Heart 3×, Dialysis starts Higher without Gain; MELD needs >35 past Transplant.",
+        "page": "627–629",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Chronic kidney disease confers roughly twofold frailty risk and worse dialysis hospitalization and survival; frail patients start dialysis earlier at a higher estimated glomerular filtration rate with no proven survival or functional benefit.",
+              "Cardiovascular disease roughly triples frailty prevalence (worsening heart failure emergency visits, readmissions, and activities of daily living loss, plus valve-replacement and cardiac-surgery mortality), while diabetes links bidirectionally with higher baseline and oral glucose tolerance test glucose and insulin.",
+              "Younger adults with human immunodeficiency virus show 5%–20% frailty (linked to duration, CD4+ counts <350 and <100 cells/mm³, acquired immunodeficiency syndrome, and low albumin; lowered by antiretroviral therapy). Older donor organs carry higher graft loss, Model for End-Stage Liver Disease (MELD) predicts posttransplant outcomes only >35, and Fried frailty predicts quality of life better than MELD."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, p627–629",
+        "tested": [
           {
             "sitting": "2022-Jun",
             "number": 12,
@@ -9006,25 +9139,43 @@
     ],
     "46s": [
       {
-        "title": "Staging & offloading traps",
-        "mnemonic": "1 Red, 2 Dermis, 3 Fat, 4 Muscle-bone — 30° bed, 90° chair, Float heels, Skip rub & tube.",
-        "page": "679–692",
+        "title": "Pressure injury staging",
+        "mnemonic": "1 Red, 2 Dermis-serum, 3 Fat, 4 Muscle-bone — Covered hides Unstageable, Maroon bruises Deep.",
+        "page": "679–691",
         "groups": [
           {
             "title": "",
             "items": [
-              "Stage by deepest exposed layer (slough/eschar = Unstageable); never reverse-stage; mucous membrane injuries cannot be staged.",
-              "Never massage reddened skin; heel protectors cut friction only (established heel wounds need a heel off-loading device, not pillows)."
+              "Sustained strain over 50% for 2 hours irreversibly damages muscle, deep tissue pressure injury almost always follows intense pressure by 48 to 72 hours, and prior full-thickness scars keep only 40% native tensile strength.",
+              "Stage 1 may take 1 to 3 weeks to resolve, Stage 2 should heal in 2 to 4 weeks (60 days maximum, with 75% healing by 60 days versus 17% in Stages 3 to 4), and mucous membrane injuries cannot be staged.",
+              "Stage by the deepest exposed layer (3 shows fat, 4 exposes fascia, muscle, tendon, or bone, and slough or eschar obscures Unstageable), never reverse-stage, review care if no healing appears in 2 weeks, and leave dry stable eschar intact on an ischemic limb or heel."
             ]
           }
         ],
-        "source": "Hazzard 8e, pp. 679–692",
-        "tested": [
+        "source": "Hazzard 8e, pp. 679–682, 685–691",
+        "tested": {
+          "sitting": "2020",
+          "number": 14,
+          "questionId": "mcq-fd5c824187f1c0a2dd0dfcf3"
+        },
+        "revisionGroup": "Staging and debridement"
+      },
+      {
+        "title": "Prevention and offloading",
+        "mnemonic": "Thirty to lie, Ninety to sit — Float the heel, Feed the mouth, Skip the rub and tube.",
+        "page": "682–685, 690, 692",
+        "groups": [
           {
-            "sitting": "2020",
-            "number": 14,
-            "questionId": "mcq-fd5c824187f1c0a2dd0dfcf3"
-          },
+            "title": "",
+            "items": [
+              "Use Braden or Norton scales, turn in bed every 2 to 3 hours at a 30-degree side tilt, reposition chairs hourly (shift weight every 15 minutes) at 90-degree hip flexion, and never massage reddened skin.",
+              "Float heels clear (protectors cut friction only, and established heel wounds need a heel off-loading device rather than pillows), and use active alternating-air beds for higher-risk patients when frequent turning is impossible.",
+              "For wound healing, feed orally 30 to 35 kcal/kg and 1.3 to 1.5 g/kg protein daily plus combined high-protein arginine, zinc, and antioxidant formulas for over 4 weeks, avoiding routine tube feeding (aspiration, diarrhea, death) and isolated vitamins or minerals without deficiency."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, pp. 682–685, 690, 692; Harrison 22e, p. 385",
+        "tested": [
           {
             "sitting": "2020",
             "number": 80,
@@ -9071,22 +9222,23 @@
             "questionId": "mcq-57e9758f76f4b86d937420c0"
           }
         ],
-        "revisionGroup": "Staging and debridement"
+        "revisionGroup": "Risk and prevention"
       },
       {
-        "title": "Debridement, dressings & MoH",
-        "mnemonic": "Check perfusion first, spare dry heel eschar — Gel cools dry, Alginate drinks flood, Metronidazole mutes odor.",
-        "page": "692–698",
+        "title": "Five debridement methods",
+        "mnemonic": "Sharp Machines Auto-Enlist Biology — Check blood flow first, spare dry heel eschar.",
+        "page": "695–697",
         "groups": [
           {
             "title": "",
             "items": [
-              "Sharp debridement precedes NPWT; wet-to-dry strips viable tissue; rinse silver with saline before collagenase; never use alginates on dry wounds or hydrogen peroxide.",
-              "Diagnose infection by tissue biopsy or Levine swab (never surface swabs); MRI + bone biopsy confirm osteomyelitis."
+              "Confirm arterial perfusion before debriding any leg wound and leave dry stable eschar intact on an ischemic limb or heel. Surgical or sharp debridement is fastest for extensive necrosis, undetermined undermining, advancing cellulitis, infected bone, or sepsis (caution with anticoagulants) and must precede negative pressure wound therapy.",
+              "Mechanical wet-to-dry gauze nonselectively strips viable tissue (not guideline-recommended), iodine and silver inhibit enzymatic collagenase (rinse silver with saline first), and autolytic debridement is slowest and contraindicated in untreated infection, extensive necrosis, undermining, or severe malnutrition.",
+              "Bio-surgical disinfected maggots at 5 to 8 per square centimeter achieved 80% complete debridement versus 48% with standard therapy in comparative controlled studies."
             ]
           }
         ],
-        "source": "Hazzard 8e, pp. 692–698",
+        "source": "Hazzard 8e, pp. 680, 688–689, 695–697",
         "tested": [
           {
             "sitting": "2026-Jun",
@@ -9112,7 +9264,26 @@
             "sitting": "2023-Jun",
             "number": 63,
             "questionId": "mcq-db33e5272b5446975d8f55e1"
-          },
+          }
+        ],
+        "revisionGroup": "Staging and debridement"
+      },
+      {
+        "title": "Dressings and wound infection",
+        "mnemonic": "Gel cools the dry, Alginate drinks the flood, Metronidazole mutes the odor.",
+        "page": "692–698",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Moist dressings re-epithelialize up to 40% faster than open air (change hydrocolloids or foams every 3 to 5 days): films fit minimal exudate, hydrocolloids or cooling hydrogels fit low-to-moderate, and alginates (never on low exudate), hydrofibers, or foams absorb moderate-to-heavy drainage.",
+              "Clean healthy wounds with normal saline (never hydrogen peroxide), diagnose infection by tissue biopsy or Levine quantitative swab (never surface swabs), and confirm Stage 4 osteomyelitis (32%, palpable bone) using magnetic resonance imaging and bone biopsy.",
+              "Give systemic opioids or nonsteroidal anti-inflammatory drugs 30 minutes before procedures (30 to 40 minutes before palliative turns), and apply topical metronidazole for odor when debridement is unfeasible."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, pp. 680, 692–698; Harrison 22e, p. 2181",
+        "tested": [
           {
             "sitting": "2020",
             "number": 4,
@@ -9172,32 +9343,48 @@
             "sitting": "2026-Jun",
             "number": 67,
             "questionId": "mcq-f2767b550997768d287f7738"
-          },
-          {
-            "sitting": "2022-Jun",
-            "number": 98,
-            "questionId": "mcq-fb612354b8ab97a21a687655"
           }
         ],
         "revisionGroup": "Cleansing and dressings"
-      }
-    ],
-    "47s": [
+      },
       {
-        "title": "Micturition, DIAPERS & culprit drugs",
-        "mnemonic": "Sympathetic Stores, Parasympathetic Pours — Cholinergics Squeeze, Anticholinergics Seize, ACEi Coughs.",
-        "page": "699–708, 714",
+        "title": "Israeli Complex Nursing criteria",
+        "mnemonic": "Complex needs Chronic frailty plus 1 of 7 — Stable tubes stay Regular, Rehab and Ventilators stay Out.",
         "groups": [
           {
             "title": "",
             "items": [
-              "Reversible DIAPERS: Delirium, symptomatic Infection, Atrophic vaginitis/urethritis, Pharmaceuticals, Excess urine (hyperglycemia, hypercalcemia, HF, venous edema), Restricted mobility, Stool impaction.",
-              "Switch culprits rather than adding antimuscarinics: donepezil triggers urgency, ACE inhibitors trigger cough stress UI, anticholinergics/opioids cause retention, and oral estrogen (unlike topical) worsens UI.",
-              "Calcium channel blockers, gabapentin, pregabalin, and glitazones cause dependent edema and nocturia; avoid nonselective alpha blockers in women with UI."
+              "Screen hospital pressure-injury risk within 12 hours of admission, inspect at-risk geriatric hospital skin daily (document weekly), and report any injury above Stage 2 to the District Health Bureau.",
+              "Complex nursing requires permanent nursing-dependent or cognitively frail status plus high skilled-care burden and at least 1 of 7 triggers: Stage 3 to 4 injury, medical instability, prolonged intravenous therapy, permanent dialysis, actively treated cancer, or transfusions over once monthly.",
+              "The seventh trigger is complex respiratory care (tracheostomy, bilevel positive airway pressure, inhalations or suction over once daily, or oxygen checks every shift). Stable gastrostomy or urinary tubes stay regular nursing, while rehabilitation potential, weaning, and prolonged ventilation are excluded."
             ]
           }
         ],
-        "source": "Hazzard 8e, p699–708, 714; AGS Beers Criteria 2023",
+        "source": "Israel Ministry of Health Circular 4/2010 (§4–6, 10.02.2010), Procedures 0.2.1 (Ed. 5, 01.11.2019) & 2.3.13 (Ed. 2, 01.11.2019), Nursing Circular 153/2019; CBS 344/2026 & 304/2025; State Comptroller (June 2026)",
+        "tested": {
+          "sitting": "2022-Jun",
+          "number": 98,
+          "questionId": "mcq-fb612354b8ab97a21a687655"
+        },
+        "revisionGroup": "Guideline and product points"
+      }
+    ],
+    "47s": [
+      {
+        "title": "Micturition and DIAPERS",
+        "mnemonic": "Sympathetic Stores, Parasympathetic Pours — and acute leaks mean DIAPERS.",
+        "page": "699–708",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Sympathetic nerves (T11 to L2) relax the dome and close the bladder neck. Somatic and parasympathetic nerves (S2 to S4) guard the pelvic floor and contract the bladder to empty.",
+              "Reversible DIAPERS causes: Delirium, symptomatic Infection (not asymptomatic bacteriuria), Atrophic vaginitis or urethritis, Pharmaceuticals, Excess urine (hyperglycemia, hypercalcemia, heart failure, venous edema), Restricted mobility, and Stool impaction.",
+              "Postvoid residual (PVR) under 100 mL without straining is generally adequate (100 to 200 mL depends on symptoms), and over 200 mL is abnormal. Detrusor hyperactivity with impaired contractility (DHIC) empties under one-third of volume."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, p699–703, 705, 707–708; Ch 38 p562; Harrison 22e, p1092, 3890–3891; AUA/GURS/SUFU, 2024",
         "tested": [
           {
             "sitting": "2022-Jun",
@@ -9248,11 +9435,35 @@
             "sitting": "2026-Jun",
             "number": 64,
             "questionId": "mcq-ec5cbb9f7b28b3e7733522d9"
-          },
+          }
+        ],
+        "revisionGroup": "Epidemiology and bladder control"
+      },
+      {
+        "title": "Drugs worsening continence",
+        "mnemonic": "Cholinergics Squeeze, Anticholinergics Seize; Alpha Blockers Relax, Loop Diuretics Flood.",
+        "page": "701–704, 714",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Cholinesterase inhibitors (donepezil) trigger urgency, loop diuretics cause polyuria, and angiotensin-converting enzyme (ACE) inhibitors provoke cough-induced stress urinary incontinence (UI)—switch rather than adding antimuscarinics.",
+              "Anticholinergics and opioids cause urinary retention and stool impaction, while alpha agonists cause retention. Calcium channel blockers (which may also contribute to retention), gabapentin, pregabalin, and glitazones cause dependent edema and nocturia.",
+              "Alpha blockers relax the urethra (avoid nonselective agents in women with UI), psychotropics and sedative-hypnotics sedate and impair mobility, and oral estrogen (unlike topical) worsens UI."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, p701–704, 714; AGS Beers Criteria, 2023",
+        "tested": [
           {
             "sitting": "2021-Dec",
             "number": 44,
             "questionId": "mcq-77e6ef73149271bca24a7601"
+          },
+          {
+            "sitting": "2024-May",
+            "number": 92,
+            "questionId": "mcq-c2ee36b048f810572296abfe"
           },
           {
             "sitting": "2025-Jun",
@@ -9273,20 +9484,20 @@
         "revisionGroup": "Reversible causes and drugs"
       },
       {
-        "title": "Persistent UI care & drug traps",
-        "mnemonic": "Patients do Kegels, Caregivers prompt — Mirabegron raises BP, Trospium empty stomach, Finasteride type II.",
-        "page": "703–717",
+        "title": "Persistent UI behavioral therapy",
+        "mnemonic": "Patients Restore, Caregivers Keep Dry — Kegels Reclaim, Prompting Prevents.",
+        "page": "703–711",
         "groups": [
           {
             "title": "",
             "items": [
-              "Mixed UI is commonest in older women; urge + functional predominates in nursing homes. Avoid postprostatectomy surgery during year 1 (often resolves).",
-              "Mirabegron can raise BP; vibegron raises digoxin; antimuscarinics raise dementia odds (~50%); remove external penile clamps q2h.",
-              "For fecal incontinence in dependent patients, toilet after meals to use the gastrocolic reflex."
+              "Five persistent urinary incontinence (UI) types are stress, urgency, mixed (commonest in older women), functional (urge plus functional predominates in nursing homes), and high postvoid residual (PVR) overflow.",
+              "Behavioral therapy improves approximately three-fourths of patients, led by Kegel exercises (3 sets daily of 15 contractions, building holds from 3 to 10 seconds). Postcatheter retraining needs no clamping, reinserting a Foley catheter if PVR exceeds 300 to 400 mL.",
+              "For impaired patients, use caregiver-dependent daytime care: schedule toileting every 2 to 3 hours, tailor habit training, or prompt every 2 hours (25% to 40% of nursing home residents respond on a 3-day trial)."
             ]
           }
         ],
-        "source": "Hazzard 8e, p703–717",
+        "source": "Hazzard 8e, p703–704, 707–711, 714; Harrison 22e, p3891, 3893",
         "tested": [
           {
             "sitting": "2020",
@@ -9317,7 +9528,26 @@
             "sitting": "2025-Jun",
             "number": 30,
             "questionId": "mcq-08d1f5a8c0d9c28af969b1a0"
-          },
+          }
+        ],
+        "revisionGroup": "Behavioral treatment"
+      },
+      {
+        "title": "UI drugs and procedures",
+        "mnemonic": "Mirabegron Mounts Pressure, Trospium Takes an Empty Tummy, Finasteride Fights Type Two.",
+        "page": "711–717",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Bladder relaxants cut urgency episodes 60% to 70% in most studies (allow a 2- to 4-week trial, and take trospium on an empty stomach). Antimuscarinics link to an approximately 50% relative rise in dementia odds, while mirabegron can raise blood pressure and vibegron increases digoxin.",
+              "Finasteride (5 mg daily, type II, also gynecomastia) and dutasteride (0.5 mg daily, types I and II) block dihydrotestosterone. Avoid tadalafil (5 mg daily) with nitrates, riociguat, or alpha blockers for benign prostatic hyperplasia (BPH).",
+              "Perform intermittent straight catheterization 2 to 4 or more times daily to keep residuals generally below 300 to 400 mL. Remove external penile clamps every 2 hours, and toilet dependent patients after meals for fecal incontinence (gastrocolic reflex)."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, p711–717; Ch 16 p232; Ch 37 p552; Ch 38 p564; Harrison 22e, p2583–2584, 3175, 3891; AUA/SUFU 2024; AGS Beers 2023; EMA 2025; SHEA/IDSA/APIC 2022",
+        "tested": [
           {
             "sitting": "2021-Dec",
             "number": 45,
@@ -11873,19 +12103,20 @@
     ],
     "58s": [
       {
-        "title": "CAM & delirium vs psychosis",
-        "mnemonic": "Two musts + one more: Acute-fluctuating & Inattentive + Disorganized or Clouded; visual visions beat psychosis.",
-        "page": "880, 883–887",
+        "title": "CAM criteria",
+        "mnemonic": "Two musts, then one more: Acute-fluctuating and Inattentive, plus Disorganized or Altered alertness.",
+        "page": "880, 883–884, 886",
         "groups": [
           {
             "title": "",
             "items": [
-              "Digit span inattention = unable to repeat 5 forward or 3 backward; hypoactive delirium is commoner in older adults with worse prognosis.",
-              "When unsure between delirium and depression/psychosis, treat as delirium first so anticholinergic drugs are avoided."
+              "A positive Confusion Assessment Method (CAM) diagnosis requires both (1) acute onset and fluctuating course and (2) inattention, plus either (3) disorganized thinking or (4) altered level of consciousness.",
+              "The CAM Short Form takes 5 minutes to score 4 items from 9 Diagnostic and Statistical Manual of Mental Disorders, Third Edition, Revised (DSM-III-R) criteria and achieves 94% to 100% sensitivity and 90% to 95% specificity across more than 10,000 studies and more than 19 languages.",
+              "The 1-minute, 2-step Ultra-Brief CAM (UB-CAM) starts with the Ultra-Brief 2-Item Screener (UB-2: day of the week and months backward from December; 1 or both wrong is positive), followed by the 3-Minute Diagnostic Confusion Assessment Method (3D-CAM); intensive care (CAM-ICU), nursing home (NH-CAM), emergency department (CAM-ED), and 7-item Brief CAM (bCAM) versions adapt the diagnostic rule while Confusion Assessment Method–Severity (CAM-S) rates severity, and collateral timing from a close observer is essential because lucid intervals can hide fluctuation."
             ]
           }
         ],
-        "source": "Hazzard 8e, p880, 883–887",
+        "source": "Hazzard 8e, p880, 883–884, 886; Chapter 15, p211",
         "tested": [
           {
             "sitting": "2024-May",
@@ -11911,7 +12142,26 @@
             "sitting": "2026-Jun",
             "number": 74,
             "questionId": "mcq-36c1dda6663cb9192906f6ae"
-          },
+          }
+        ],
+        "revisionGroup": "Recognition and screening"
+      },
+      {
+        "title": "Delirium pathophysiology",
+        "mnemonic": "High dopamine, low acetylcholine, slow alpha waves: two-way link with dementia.",
+        "page": "879–884, 889–890",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Delirium reflects functional acute brain failure with generalized slowing of cortical background alpha activity on electroencephalography (EEG), elevated brain dopaminergic function, reduced cholinergic function (acetylcholine), and variable serotonin (increased or decreased); hypoactive delirium is more common in older adults and carries a worse prognosis.",
+              "Dementia confers a 2- to 5-fold higher delirium risk and underlies about two-thirds of cases; intensive care unit (ICU) delirium is associated with 4-fold higher in-hospital mortality and 6-fold higher 6-month mortality, while emergency department (ED) delirium is associated with 7-fold higher 6-month mortality.",
+              "Up to half of hospitalized adults aged 65 or older develop delirium (up to 70% to 85% missed across settings; up to 50% preventable), as few as 20% attain complete resolution at 6 months, cognitive effects can persist up to 1 year with higher risk of incident dementia, and in postacute care (16% full delirium and 50% subsyndromal on admission; over 50% still delirious at 1 month) only patients clearing within 2 weeks regain prehospital function."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, p879–884, 889–890",
+        "tested": [
           {
             "sitting": "2022-Jun",
             "number": 57,
@@ -11936,7 +12186,80 @@
             "sitting": "2026-Jun",
             "number": 40,
             "questionId": "mcq-b14f606286b7110d9c822ade"
+          }
+        ],
+        "revisionGroup": "Epidemiology and outcome"
+      },
+      {
+        "title": "Precipitants and culprit drugs",
+        "mnemonic": "Mad as a hatter: anticholinergic drugs lead delirium risk, alongside five hospital insults.",
+        "page": "881–883, 885, 887",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Medications contribute to 30% or more of delirium cases (even at customary doses and therapeutic serum levels), led in prior studies by anticholinergics (5- to 12-fold risk; elevated serum anticholinergic activity, causing the 'mad as a hatter' confusional toxidrome), sedative-hypnotics (3- to 12-fold), 2 or more psychoactive drugs (5-fold), any psychoactive drug (4-fold), and narcotics (3-fold); 2019 American Geriatrics Society (AGS) Beers culprits are anticholinergics, antipsychotics, benzodiazepines, corticosteroids, histamine-2 (H2)-receptor antagonists, meperidine (expanded to all opioids in Beers 2023, while removing ranitidine), nonbenzodiazepine hypnotics, and tricyclic antidepressants.",
+              "Five validated hospital precipitants each independently confer a 2- to 4-fold cumulative risk: physical restraints, malnutrition, more than 3 medications added the previous day (over 70% psychoactive), an indwelling bladder catheter, and any iatrogenic event (major iatrogenic events occur in up to 40% of older hospitalized adults, 3 to 5 times younger adults' risk, and double delirium risk).",
+              "Baseline predisposing factors include dementia, age older than 70 years, severe illness or comorbidity, depression, vision or hearing impairment, functional impairment, prior delirium, stroke or transient ischemic attack (TIA), hypertension, carotid disease, and alcohol abuse, while acute triggers include infection (often without fever or leukocytosis), metabolic derangements (abnormal albumin, electrolytes, glucose, urea, acidosis, or hypercalcemia), and intensive care unit (ICU) stays over 10 days."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, p881–883, 885, 887; AGS Beers Criteria 2023",
+        "tested": [
+          {
+            "sitting": "2020",
+            "number": 51,
+            "questionId": "mcq-1ad50c81f4e5e743efca813b"
           },
+          {
+            "sitting": "2021-Dec",
+            "number": 80,
+            "questionId": "mcq-04351e8011b5f96dae499b8d"
+          },
+          {
+            "sitting": "2021-Dec",
+            "number": 85,
+            "questionId": "mcq-816b58388ce467ec350c72c3"
+          },
+          {
+            "sitting": "2021-Dec",
+            "number": 98,
+            "questionId": "mcq-392a084da2a4b39dd0a1eaed"
+          },
+          {
+            "sitting": "2022-Jun",
+            "number": 90,
+            "questionId": "mcq-ac5dbf93b93126b7b23d4967"
+          },
+          {
+            "sitting": "2023-Jun",
+            "number": 71,
+            "questionId": "mcq-2300745d4729a76c5c6eaf36"
+          },
+          {
+            "sitting": "2023-Jun",
+            "number": 77,
+            "questionId": "mcq-af7e2902ab0c68c1979a7e51"
+          }
+        ],
+        "revisionGroup": "Mechanisms and risk factors"
+      },
+      {
+        "title": "Delirium vs psychosis",
+        "mnemonic": "Clouded alertness and visual hallucinations mark delirium over psychosis; scans rarely help.",
+        "page": "883–887",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Altered level of consciousness (lethargic to hyperalert versus normal) and usually visual hallucinations (perceptual disturbances occur in about 15% of delirium cases, versus usually auditory hallucinations in acute psychosis and rare in depression) separate delirium from acute psychosis and depression, while acute onset (hours to days, or hours to weeks in the evaluation algorithm), waxing-and-waning course, and impaired attention separate delirium from dementia; when uncertain, manage as delirium first so anticholinergic antidepressants are avoided.",
+              "Alternative screens include the 2-minute, 4-item 4 A's Test (4AT, scored 0 to 12 with 4 or higher suggesting possible delirium), Nursing Delirium Screening Scale (Nu-DESC, 5 items in 1 minute, scored 0 to 10), Delirium Triage Screen (DTS, altered consciousness plus spelling LUNCH backward, followed by the 7-item Brief Confusion Assessment Method [bCAM]), Recognizing Acute Delirium as part of Routine (RADAR, 3 observational items), and bedside digit span (inattention if unable to repeat 5 digits forward or 3 digits backward).",
+              "Three simultaneous tasks—diagnose clinically, rule out life-threatening causes (such as occult sepsis, pneumonia, or myocardial infarction), and ensure safety—rely on focused labs, while lumbar puncture (LP, for febrile suspected meningitis or encephalitis), brain computed tomography (CT) or magnetic resonance imaging (MRI, for new focal deficits, head trauma, or no other identifiable cause), and electroencephalography (EEG, 17% false-negative and 22% false-positive) are probably indicated in fewer than 5% to 10% of cases."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, p883–887; Chapter 15, p211; NICE CG103 (2023)",
+        "tested": [
           {
             "sitting": "2020",
             "number": 38,
@@ -11978,58 +12301,24 @@
             "questionId": "mcq-dfc6865b46f8f70ea32d00cb"
           }
         ],
-        "revisionGroup": "Recognition and screening"
+        "revisionGroup": "Differential and work-up"
       },
       {
-        "title": "PREVENT care & drug safety",
-        "mnemonic": "PREVENT: Protocol-sleep, Replenish, Ears, Vision, Exercise, Name, Trim-drugs — Drugs last, ECG on IV haloperidol.",
-        "page": "881–890",
+        "title": "Nonpharmacologic prevention",
+        "mnemonic": "PREVENT delirium: Protocol-sleep, Replenish, Ears, Vision, Exercise, Name, Trim-drugs.",
+        "page": "886–890",
         "groups": [
           {
             "title": "",
             "items": [
-              "Infection often lacks fever/leukocytosis; check albumin, calcium, occult pneumonia/MI; avoid physical restraints.",
-              "Avoid antipsychotics in PD/DLB (all carry dementia mortality warnings); dexmedetomidine shortens ventilated ICU delirium."
+              "Up to 50% of delirium may be preventable by addressing the 7 modifiable Hospital Elder Life Program (HELP) risk factors in PREVENT: Protocol for sleep (noise reduction and clustered nighttime care), Replenish fluids (dehydration), Ear aids (hearing impairment), Visual aids (vision impairment), Exercise and early mobilization (minimizing restraints and bladder catheters), Name time and place (orienting communication, orientation board, clocks, calendars, family presence), and Trim unnecessary as-needed sleep and psychoactive drugs.",
+              "In controlled trials, both the targeted multicomponent protocol and proactive geriatric consultation after hip fracture reduced delirium risk by 40%, at least 14 controlled studies showed reductions in delirium, falls, costs, or duration, and home rehabilitation after acute hospitalization was associated with lower delirium risk than institutional care (though one nursing-home prevention trial showed no benefit).",
+              "Nonpharmacologic care is first-line for every delirious patient—avoid physical restraints (which reduce mobility and worsen agitation, delirium, and injury), reassess every catheter, line, and monitor, encourage family presence, and use the 3-part nonpharmacologic sleep protocol (warm milk or herbal tea, relaxation music or tapes, and back massage), which reduced hospital sleeping-medication use from 54% to 31%."
             ]
           }
         ],
-        "source": "Hazzard 8e, p881–890",
+        "source": "Hazzard 8e, p886–890",
         "tested": [
-          {
-            "sitting": "2020",
-            "number": 51,
-            "questionId": "mcq-1ad50c81f4e5e743efca813b"
-          },
-          {
-            "sitting": "2021-Dec",
-            "number": 80,
-            "questionId": "mcq-04351e8011b5f96dae499b8d"
-          },
-          {
-            "sitting": "2021-Dec",
-            "number": 85,
-            "questionId": "mcq-816b58388ce467ec350c72c3"
-          },
-          {
-            "sitting": "2021-Dec",
-            "number": 98,
-            "questionId": "mcq-392a084da2a4b39dd0a1eaed"
-          },
-          {
-            "sitting": "2022-Jun",
-            "number": 90,
-            "questionId": "mcq-ac5dbf93b93126b7b23d4967"
-          },
-          {
-            "sitting": "2023-Jun",
-            "number": 71,
-            "questionId": "mcq-2300745d4729a76c5c6eaf36"
-          },
-          {
-            "sitting": "2023-Jun",
-            "number": 77,
-            "questionId": "mcq-af7e2902ab0c68c1979a7e51"
-          },
           {
             "sitting": "2020",
             "number": 6,
@@ -12044,7 +12333,26 @@
             "sitting": "2023-Jun",
             "number": 73,
             "questionId": "mcq-44875ac01536e75940855557"
-          },
+          }
+        ],
+        "revisionGroup": "Prevention and non-drug care"
+      },
+      {
+        "title": "Delirium pharmacotherapy",
+        "mnemonic": "Drugs last, start low, go slow; benzodiazepines only for seizures, withdrawal, or terminal agitation.",
+        "page": "887–890",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Use antipsychotics only as a last resort when severe agitation threatens essential medical therapy or safety, starting haloperidol at 0.25 milligrams (mg) orally, intramuscularly, or intravenously (monitored settings only due to torsades de pointes and sudden death) every 30 minutes after rechecking vital signs toward an awake, manageable endpoint—most antipsychotic-naive older adults should require no more than 2.5 mg total load, followed by one-half of the load divided over 24 hours and tapered over 48 hours.",
+              "Atypical alternatives and 24-hour maximums are quetiapine 12.5 mg (maximum 25 mg), olanzapine 2.5 mg (maximum 10 mg), and risperidone 0.25 to 0.5 mg (maximum 1.5 mg); all carry an official mortality warning in dementia and should be avoided in Parkinson disease and Lewy body dementia, while in ventilated intensive care unit (ICU) trials dexmedetomidine shortened delirium duration and ICU stay.",
+              "Benzodiazepines are not first-line except for delirium from seizures or alcohol- or medication-withdrawal syndromes; return during a lucid interval for decision-making capacity and informed consent, and at the end of life (affecting more than 80% of patients; haloperidol is named first-line by Hazzard despite a negative randomized trial) add lorazepam starting at 0.5 to 1.0 mg orally, intravenously, or subcutaneously only for severe refractory agitated delirium per goals of care."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, p887–890; Chapter 60, p928; APA 2025; SCCM PADIS 2025; EAPC 2024; Agar 2017",
+        "tested": [
           {
             "sitting": "2022-Jun",
             "number": 53,
@@ -12081,24 +12389,25 @@
             "questionId": "mcq-eccca84830066af8dba63fda"
           }
         ],
-        "revisionGroup": "Prevention and non-drug care"
+        "revisionGroup": "Drug treatment"
       }
     ],
     "59s": [
       {
-        "title": "Genetics, workup & subtypes",
-        "mnemonic": "PSEN1-14, APP-21, PSEN2-1 — Vascular steps, Lewy fluctuates, FTD loses manners; screen reversible DEMENTIA.",
-        "page": "895–910",
+        "title": "Familial AD genes",
+        "mnemonic": "Presenilin 1 rules on 14, Amyloid protein pairs with Down's 21, Presenilin 2 trails on 1.",
+        "page": "895, 897–898, 900, 906",
         "groups": [
           {
             "title": "",
             "items": [
-              "APOE ε4 (chr 19) is neither necessary nor sufficient (skip routine testing); CAA co-occurs in 80%–90% of AD.",
-              "Reversible DEMENTIA: Drugs, Eyes/ears, Metabolic (TSH, BMP, vit D), Emotion, NPH, Tumor (imaging), Infection (atypical syphilis/HIV), Anemia (CBC, B12, folate), alcohol, OSA."
+              "Autosomal dominant familial Alzheimer disease (AD), starting before age 65 (typically late 40s or 50s), accounts for 1% to 5% of AD cases. Reserve genetic testing for specialists.",
+              "Presenilin 1 (PSEN1, chromosome 14) accounts for 78% of familial mutations, amyloid precursor protein (APP, chromosome 21, linked to Down syndrome) about 18%, and presenilin 2 (PSEN2, chromosome 1) about 4%.",
+              "Together these 250-plus mutations explain about 40% of familial AD (0.5% of all AD) and give probable AD increased diagnostic certainty, unlike susceptibility allele apolipoprotein E epsilon-4."
             ]
           }
         ],
-        "source": "Hazzard 8e, p895–910",
+        "source": "Hazzard 8e, p895, 897–898, 900, 906; Harrison 22e, p. 3478–3479",
         "tested": [
           {
             "sitting": "2023-Jun",
@@ -12109,7 +12418,26 @@
             "sitting": "2024-Sep",
             "number": 10,
             "questionId": "mcq-68133d1fcd7810143b5b5659"
-          },
+          }
+        ],
+        "revisionGroup": "Epidemiology, genes and pathology"
+      },
+      {
+        "title": "APOE4 and AD neuropathology",
+        "mnemonic": "Apolipoprotein E4 raises Risk, never Rules fate; Autopsy scores A-B-C — Amyloid, Braak, neuritic plaques.",
+        "page": "893–901, 906–908",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Late-onset sporadic Alzheimer disease (AD, after age 65) exceeds 95% of cases, with approximately 5% to 9% global dementia prevalence over age 60 and 7 to 10 years median survival.",
+              "Apolipoprotein E (APOE, chromosome 19) is the only established late-onset susceptibility gene: one epsilon-4 copy raises risk fourfold and two 12-fold. It is neither necessary nor sufficient, and routine testing is not recommended.",
+              "Autopsy grades Amyloid plaques, Braak tangles, and Consortium to Establish a Registry for Alzheimer Disease (CERAD) neuritic plaques. Sporadic cerebral amyloid angiopathy co-occurs in 80% to 90% of patients, while 10% to 30% of clinical AD lacks hallmark pathology."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, p893–901, 906–908; Harrison 22e, p. 3475–3479",
+        "tested": [
           {
             "sitting": "2024-May",
             "number": 71,
@@ -12124,7 +12452,26 @@
             "sitting": "2021-Dec",
             "number": 28,
             "questionId": "mcq-2ef61450ff3feeb769b59483"
-          },
+          }
+        ],
+        "revisionGroup": "Epidemiology, genes and pathology"
+      },
+      {
+        "title": "Modifiable risk factors",
+        "mnemonic": "Fourteen fixable factors fight forty-five percent—ears and cholesterol lead, systolic 120 cuts mild impairment.",
+        "page": "896, 915–916",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Hazzard links about one-third of Alzheimer disease (AD) worldwide to modifiable risks. The 2024 Lancet Commission adds midlife high low-density lipoprotein (LDL, 7%) and late-life untreated vision loss (2%), reaching 14 factors (about 45%).",
+              "Hearing impairment and high LDL tie at 7% atop the 2024 model, and risk stays modifiable regardless of apolipoprotein E epsilon-4 status, though no drug prevents AD.",
+              "In the Systolic Blood Pressure Intervention Trial (SPRINT-MIND), targeting systolic blood pressure below 120 versus below 140 mm Hg cut incident mild cognitive impairment by 19%, though probable dementia reduction was not statistically significant."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, p896, 915–916; Lancet Commission 2024/2020 & 2023 erratum; Lee et al., JAGS 2020; Reuben et al., JAMA Intern Med 2024; US POINTER, JAMA 2025",
+        "tested": [
           {
             "sitting": "2026-Jun",
             "number": 16,
@@ -12159,7 +12506,26 @@
             "sitting": "2020",
             "number": 83,
             "questionId": "mcq-41b2b9e9aed4c3e21ea1a031"
-          },
+          }
+        ],
+        "revisionGroup": "Modifiable risk and prevention"
+      },
+      {
+        "title": "Dementia diagnosis and workup",
+        "mnemonic": "Function draws the Dementia line: wait out Delirium, screen reversible DEMENTIA.",
+        "page": "895–896, 900–907",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Subjective cognitive decline (SCD) has normal standardized tests. Mild cognitive impairment (MCI, in up to 15% to 20%, progressing approximately 12% to 15% yearly) impairs 1 or more domains while keeping functional independence.",
+              "All-cause dementia impairs 2 or more of 5 domains and interferes with daily function, confirmed by patient and informant history plus objective testing after delirium resolves.",
+              "Screen reversible DEMENTIA: Drugs, Eyes or ears, Metabolic (thyroid-stimulating hormone, metabolic panel, vitamin D), Emotion (depression), and Normal pressure hydrocephalus. Finish with Tumor (brain imaging), Infection (atypical syphilis or human immunodeficiency virus), Anemia (complete blood count, vitamin B12, folate), alcohol, and sleep apnea."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, p895–896, 900–907",
+        "tested": [
           {
             "sitting": "2026-Jun",
             "number": 82,
@@ -12194,7 +12560,26 @@
             "sitting": "2020",
             "number": 34,
             "questionId": "mcq-6d95836c1f971f2123c4f768"
-          },
+          }
+        ],
+        "revisionGroup": "MCI and clinical presentation"
+      },
+      {
+        "title": "Dementia subtypes and biomarkers",
+        "mnemonic": "Vascular steps, Lewy fluctuates, Frontotemporal loses manners or words—Amyloid drops while Tau climbs.",
+        "page": "906–910",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Frontotemporal dementia relatively spares memory with early disinhibition, apathy, lost empathy, hyperorality, or aphasia. Lewy body dementia brings fluctuating alertness, visual hallucinations, parkinsonism, rapid eye movement (REM) sleep behavior disorder, and neuroleptic sensitivity.",
+              "Probable vascular cognitive impairment requires clinical stroke or subcortical decline plus neuroimaging, such as 2 or more non-brainstem lacunes or Fazekas 2 to 3 white matter hyperintensities.",
+              "Alzheimer cerebrospinal fluid (CSF) shows lower amyloid-beta 42 and higher phosphorylated tau. Under 2024 Alzheimer's Association criteria, Core 1 biomarkers diagnose Alzheimer disease alone (Core 2 stages), whereas the International Working Group also requires a clinical phenotype."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, p906–910; Harrison 22e, p. 3476–3477; VasCog-2-WSO 2025; AA Revised Criteria 2024 & Blood Biomarker Guideline 2025; IWG 2024",
+        "tested": [
           {
             "sitting": "2026-Jun",
             "number": 73,
@@ -12239,19 +12624,20 @@
         "revisionGroup": "Assessment and differential diagnosis"
       },
       {
-        "title": "AD drugs & advanced dementia",
-        "mnemonic": "Food calms AChEI guts, slow pulse pulls plug — FAST 7c + 1 crisis: hand-feed, skip tubes, skip hospital.",
-        "page": "901, 910–917",
+        "title": "AD drugs and antibodies",
+        "mnemonic": "Food calms cholinesterase guts, slow pulse pulls the plug; antibodies slow slightly yet swell.",
+        "page": "910–916",
         "groups": [
           {
             "title": "",
             "items": [
-              "Cap galantamine at 16 mg/d for CrCl 9–59 mL/min (avoid <9); lecanemab ARIA-E hits 32.6% in APOE ε4 homozygotes.",
-              "Feeding tubes give no survival, comfort, ulcer, or aspiration benefit; do-not-hospitalize orders prevent unwanted transfers; stop AD drugs once meaningful interaction ends."
+              "Acetylcholinesterase inhibitors start at dementia (not mild cognitive impairment) to delay decline (18% to 48% may improve). Food eases gut upset, whereas bradycardia, atrioventricular nodal block, syncope, or unintentional weight loss trigger stopping.",
+              "With creatinine clearance in mL/min, cap galantamine at 16 mg daily for 9 to 59 (avoid below 9). For moderate-to-severe disease, halve memantine to 5 mg twice daily (or 14 mg extended-release) for 5 to 29.",
+              "Lecanemab slows early Alzheimer decline 27% yet causes brain-edema imaging abnormalities in 12.6% (32.6% in apolipoprotein E epsilon-4 homozygotes). Manage agitation nonpharmacologically first unless unsafe, and begin 24-hour supervision when emergency judgment fails."
             ]
           }
         ],
-        "source": "Hazzard 8e, p901, 910–917; Mitchell SL, NEJM 2015",
+        "source": "Hazzard 8e, p910–916; Harrison 22e, p. 3480–3482; Clarity AD 2023/2025; TRAILBLAZER-ALZ 2 2023/2026; Reuben 2024; Lancet 2024; FDA & EMA 2025–2026",
         "tested": [
           {
             "sitting": "2026-Jun-Basic",
@@ -12327,7 +12713,26 @@
             "sitting": "2020",
             "number": 5,
             "questionId": "mcq-0971fea2ad0a50b32c98cc69"
-          },
+          }
+        ],
+        "revisionGroup": "Treatment"
+      },
+      {
+        "title": "Advanced dementia care",
+        "mnemonic": "Cannot walk at stage 7c plus one crisis: hand-feed for comfort, skip tubes, skip hospital.",
+        "page": "901, 916–917",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "In advanced dementia (CASCADE cohort), median survival is 1.3 years with 86% eating problems, 53% fevers, and 41% pneumonia. Feeding tubes do not prolong survival, improve comfort, or reduce ulcers, infection, or aspiration.",
+              "Six-month prognosis criteria pair Functional Assessment Staging (FAST) 7c or worse (unable to walk independently, plus all 6a to 7b losses) with 1 of 6 prior-year complications. Nutritional markers in tube-fed patients are >10% 6-month weight loss or albumin <2.5 g/dL, though these criteria predict survival poorly.",
+              "Consider stopping acetylcholinesterase inhibitors and memantine once meaningful social interaction or self-care ends. In observational data, antibiotics for pneumonia were linked to longer survival yet greater discomfort, while do-not-hospitalize orders best prevent unwanted transfers."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, p901, 916–917; Mitchell SL, NEJM 2015;372:2533–2540; Lancet Commission 2024",
+        "tested": [
           {
             "sitting": "2024-Sep",
             "number": 57,
@@ -12354,24 +12759,24 @@
             "questionId": "mcq-14495b2b993ed80a455dcf47"
           }
         ],
-        "revisionGroup": "Treatment"
+        "revisionGroup": "Prognosis and advanced dementia"
       }
     ],
     "60s": [
       {
-        "title": "DICE, caregiver tactics & DLB",
-        "mnemonic": "Roll DICE before drugs — Try antipsychotics 4 wk then taper; PD/DLB allows only clozapine, pimavanserin, or quetiapine.",
-        "page": "919–928",
+        "title": "DICE steps",
+        "mnemonic": "Roll DICE before drugs: Describe, Investigate, Create, Evaluate.",
+        "page": "924",
         "groups": [
           {
             "title": "",
             "items": [
-              "Hidden anticholinergics: digoxin, furosemide, metoclopramide, ranitidine, dipyridamole, theophylline; skip antibiotics for asymptomatic bacteriuria.",
-              "Go along with non-distressing delusions, give ≤2 choices and 1–2 step commands, use exit locks/ID bracelets for wandering; risperidone/olanzapine carry stroke risk."
+              "First, have the caregiver Describe the behavior, its context, and distress, then Investigate modifiable triggers such as delirium, pain, dehydration, infection, constipation, sensory impairment, and medication side effects.",
+              "Next, Create a collaborative medical and non-drug plan before adding medications, and Evaluate whether the plan was implemented, worked, or caused drug side effects."
             ]
           }
         ],
-        "source": "Hazzard 8e, p919–928",
+        "source": "Hazzard 8e, p924",
         "tested": [
           {
             "sitting": "2022-Jun",
@@ -12382,7 +12787,25 @@
             "sitting": "2024-May",
             "number": 66,
             "questionId": "mcq-18490c5933b53a866c445587"
-          },
+          }
+        ],
+        "revisionGroup": "Non-drug care and DICE"
+      },
+      {
+        "title": "Early psychotropic exceptions",
+        "mnemonic": "Drugs skip the line only for three: Major Depression, Harmful Psychosis, Harmful Aggression.",
+        "page": "925",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Non-drug approaches are first-line for neuropsychiatric symptoms in dementia, except in emergencies where severe agitation compromises safety or in three specific situations.",
+              "Those three exceptions allowing early psychotropic therapy are clear-cut major depression, psychosis causing or with significant potential for harm to self or others, and aggression causing or risking harm to self or others."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, p925",
+        "tested": [
           {
             "sitting": "2023-Jun",
             "number": 10,
@@ -12392,7 +12815,26 @@
             "sitting": "2026-Jun",
             "number": 9,
             "questionId": "mcq-2da4c054f7061a52e843c385"
-          },
+          }
+        ],
+        "revisionGroup": "Non-drug care and DICE"
+      },
+      {
+        "title": "BPSD assessment and differentials",
+        "mnemonic": "Sudden shift means delirium first; formed visions point to Lewy body dementia.",
+        "page": "919–924",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Neuropsychiatric symptoms affect up to 98% of dementia patients (late-life symptoms lasting over 6 months without dementia define mild behavioral impairment, while the brief Neuropsychiatric Inventory-Questionnaire screens 12 symptom domains), with depression in up to 50% (often presenting as agitation, irritability, or anxiety) and psychosis in 20% to 30% of Alzheimer disease versus over 50% of dementia with Lewy bodies or Parkinson disease dementia (distinguished by well-formed visual hallucinations).",
+              "Always rule out delirium first when cognition or behavior shifts acutely over hours to days, checking complete blood count, metabolic panel, liver function tests, and urinalysis while looking for other causes rather than giving antibiotics for asymptomatic bacteriuria without urinary symptoms, fever, or hemodynamic instability.",
+              "Review medications for delirium triggers including opioids, benzodiazepines, and anticholinergics—remembering six non-obvious anticholinergic-risk drugs (digoxin, furosemide, metoclopramide, ranitidine, dipyridamole, and theophylline)—and note that Parkinson drugs exacerbate hallucinations and delusions while cholinesterase inhibitors can help Lewy body hallucinations."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, p919–924; IDSA 2019; AGS Beers 2023/2025",
+        "tested": [
           {
             "sitting": "2024-May",
             "number": 78,
@@ -12412,12 +12854,50 @@
             "sitting": "2025-Jun",
             "number": 56,
             "questionId": "mcq-b6e0367710cf1836980a73db"
-          },
+          }
+        ],
+        "revisionGroup": "Burden and care setting"
+      },
+      {
+        "title": "Behavioral strategies and agitation",
+        "mnemonic": "Agree, give two choices and simple steps; agitation steps from night and mood to threat.",
+        "page": "924–927",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "In the Maximizing Independence at Home study, 99% of community patients and 97% of caregivers had unmet needs, yet in one study of newly admitted nursing home residents only 12% received non-drug care within 3 months while 71% received psychotropics (more than 15% took 4 or more).",
+              "Key caregiver strategies include going along with non-distressing delusions rather than arguing, giving no more than 2 choices and 1- to 2-step commands when overwhelmed, assigning process-focused jobs like folding laundry for apathy, and ensuring 24-hour supervision, exit locks, and medical alert identification bracelets for wandering.",
+              "Under the International Psychogeriatric Association agitation algorithm (current practice), keep psychosocial care continuous and step pharmacologic panels from nocturnal agents (trazodone, suvorexant or lemborexant, or melatonin) to citalopram for mild-to-moderate agitation, atypical antipsychotics for moderate-to-severe agitation, and short-term intramuscular olanzapine, aripiprazole, or lorazepam for imminent harm."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, p924–927; IPA Agitation Consensus Algorithm (Cummings et al., 2023/2024)",
+        "tested": [
           {
             "sitting": "2025-Jun",
             "number": 40,
             "questionId": "mcq-9fd9a6436651576bca84dab2"
-          },
+          }
+        ],
+        "revisionGroup": "Non-drug care and DICE"
+      },
+      {
+        "title": "Antipsychotics in dementia",
+        "mnemonic": "Try four weeks, then taper; Parkinson allows only clozapine, pimavanserin, or quetiapine.",
+        "page": "923, 927–928, 932",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Both typical and atypical antipsychotics carry a dementia mortality boxed warning (highest soon after starting, dose-dependent, and higher with haloperidol, which also lowers the seizure threshold) and gave no functional gain over 36 weeks in Clinical Antipsychotic Trials of Intervention Effectiveness—Alzheimer's Disease (CATIE-AD) while worsening cognition like 1 year on placebo; change one drug at a time (timing short-acting doses 30 minutes before predictable triggers), taper if no significant response at 4 weeks (or attempt taper within 4 months if responsive), and reassess at least monthly during tapering and for at least 4 months after stopping.",
+              "Daily dementia doses are risperidone 0.25 to 1 milligrams (mg), olanzapine 2.5 to 10 mg, aripiprazole 5 to 10 mg, quetiapine 12.5 to 150 mg, haloperidol 0.5 to 5 mg (not first-line nonemergently), clozapine 6.25 to 75 mg (weekly blood draws first 6 months for agranulocytosis), pimavanserin 34 mg, and scheduled brexpiprazole (start 0.5 mg, maximum 3 mg/day) for Alzheimer agitation; avoid antipsychotics in Parkinson disease or dementia with Lewy bodies except clozapine, pimavanserin, or quetiapine (less likely to worsen parkinsonism; others risk extreme extrapyramidal and neuroleptic malignant syndrome reactions).",
+              "For severe delirium agitation when non-drug care (such as Hospital Elder Life Program) is insufficient, short-term every-6-hour as-needed doses are haloperidol 0.25 to 0.5 mg orally or intravenously (monitor electrocardiogram for corrected QT interval prolongation), quetiapine 12.5 to 25 mg orally, olanzapine 2.5 mg orally or 1.25 to 2.5 mg intramuscularly, and risperidone 0.25 to 0.5 mg orally only (never intravenously)."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, p923, 927–928, 932; APA 2016; NICE NG97; AGS Beers 2023/2025; FDA labels",
+        "tested": [
           {
             "sitting": "2021-Dec",
             "number": 49,
@@ -12439,27 +12919,33 @@
             "questionId": "mcq-eb1d5bba9a6717079d54d5d1"
           },
           {
+            "sitting": "2026-Jun",
+            "number": 9,
+            "questionId": "mcq-2da4c054f7061a52e843c385"
+          },
+          {
             "sitting": "2020",
             "number": 19,
             "questionId": "mcq-96e73d093ad671f5ad7ae40e"
           }
         ],
-        "revisionGroup": "Non-drug care and DICE"
+        "revisionGroup": "Antipsychotics"
       },
       {
-        "title": "Antidepressants, lithium & Beers",
-        "mnemonic": "Cap citalopram, drop paroxetine, check sodium; never stack 3 CNS-active drugs.",
+        "title": "Antidepressants and Beers rules",
+        "mnemonic": "Cap citalopram, drop paroxetine, check sodium; never stack three brain-active drugs.",
         "page": "928–932",
         "groups": [
           {
             "title": "",
             "items": [
-              "Watch SIADH on SSRIs/SNRIs/mirtazapine/TCAs; avoid duloxetine if CrCl <30 and TCAs; valproate and lithium (Lit-AD) fail for dementia agitation; methylphenidate helps AD apathy.",
-              "Beers: avoid ≥3 CNS-active drugs, ≥2 anticholinergics, warfarin + SSRIs, baclofen if eGFR <60, and benzodiazepines (if emergency: glucuronidated LOT—lorazepam/oxazepam/temazepam)."
+              "Above age 60, cap citalopram at 20 milligrams (mg) per day for dose-dependent corrected QT interval prolongation, favor sertraline (25 to 200 mg/day) or escitalopram (5 to 10 mg/day) for late-life depression (trials show little or no antidepressant gain in dementia), avoid paroxetine (strong anticholinergic causing delirium and urinary retention), avoid duloxetine below creatinine clearance 30 milliliters per minute (mL/min) and tricyclic antidepressants (nortriptyline 50 to 150 nanograms per milliliter [ng/mL], desipramine 150 to 300 ng/mL), and monitor sodium for syndrome of inappropriate antidiuretic hormone secretion (SIADH) on selective serotonin reuptake inhibitors (SSRIs), serotonin-norepinephrine reuptake inhibitors (SNRIs), mirtazapine, or tricyclics while avoiding serotonin syndrome (rapid agitation, clonus, hyperreflexia).",
+              "Valproate is ineffective for dementia agitation and lithium (which becomes toxic with thiazides, angiotensin-converting enzyme inhibitors, angiotensin receptor blockers, angiotensin receptor–neprilysin inhibitors, loop diuretics, or nonsteroidal anti-inflammatory drugs) failed to beat placebo in the Lithium Treatment for Agitation in Alzheimer's Disease (Lit-AD) trial; cholinesterase inhibitors plus memantine modestly help chronic symptoms, and methylphenidate reduced Alzheimer apathy in 6- and 12-week trials.",
+              "Avoid benzodiazepines (used in 8.5% to 20% of Alzheimer patients despite limited evidence; if forced in emergencies, short-acting glucuronidated LOT agents—lorazepam, oxazepam, or temazepam—lack active metabolites though fall risk remains), note melatonin up to 10 mg shows little or no sleep gain, and follow Beers Criteria avoiding 3 or more central nervous system-active drugs across 7 classes, 2 or more anticholinergics, warfarin with SSRIs, and baclofen below estimated glomerular filtration rate 60 mL/min."
             ]
           }
         ],
-        "source": "Hazzard 8e, p928–932; AGS Beers 2023/2025",
+        "source": "Hazzard 8e, p928–932; Harrison 22e, p3659, 3666; AGS Beers 2023/2025; FDA labels; CitAD/S-CitAD/SYMBAD/Lit-AD",
         "tested": [
           {
             "sitting": "2021-Dec",
@@ -12517,20 +13003,20 @@
     ],
     "61s": [
       {
-        "title": "MDS criteria & atypical red flags",
-        "mnemonic": "Hummingbird falls looking down, Hot Cross Bun drops on standing, Alien limb jerks, Lewy sees visions inside year 1.",
-        "page": "935–943",
+        "title": "Parkinson pathophysiology",
+        "mnemonic": "TRAP six motor signs — Braak climbs from Nose to Nigra to Neocortex.",
+        "page": "935–939",
         "groups": [
           {
             "title": "",
             "items": [
-              "MDS established PD: bradykinesia + no exclusions/red flags + ≥2 of 4 supportive (levodopa response, dyskinesias, rest tremor, olfactory loss or cardiac sympathetic denervation).",
-              "Symmetric onset, absent rest tremor, and poor levodopa response point to atypical mimics; DaT SPECT separates essential tremor and drug parkinsonism, not atypical syndromes.",
-              "MSA brings severe early dysautonomia, ataxia, life-threatening nocturnal stridor, and typically spared cognition; CBS brings asymmetric alien limb and myoclonus."
+              "Parkinsonism combines six motor features led by central bradykinesia: tremor at rest, rigidity, akinesia or bradykinesia, and postural reflex loss (TRAP), plus flexed posture and freezing of gait.",
+              "Parkinson disease affects approximately 1% to 2% of people older than 60, is about 1.5 times more common in men, stays over 90% sporadic, and carries 10% to 20% misdiagnosis at autopsy.",
+              "Motor onset follows over 60% to 80% posterior putamen terminal loss (normal aging loses 0.5% to 1% yearly after the third decade), matching Braak stage 3 after premotor stages 1 to 2 and before dementia stages 5 to 6."
             ]
           }
         ],
-        "source": "Hazzard 8e, p935–943; Postuma et al., MDS 2015",
+        "source": "Hazzard 8e, p935–939; Chapter 64, p999",
         "tested": [
           {
             "sitting": "2024-Sep",
@@ -12546,7 +13032,26 @@
             "sitting": "2024-May",
             "number": 37,
             "questionId": "mcq-66ccc4806be30db38956eb5f"
-          },
+          }
+        ],
+        "revisionGroup": "Definition, risk, and mechanism"
+      },
+      {
+        "title": "MDS Parkinson criteria",
+        "mnemonic": "Slowness is the base, rest shakes while action fakes — two of four seal the case.",
+        "page": "939–941, 945",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Movement Disorders Society (MDS) 2015 criteria for clinically established Parkinson disease require bradykinesia, no exclusions (and no red flags), and at least two of four supportive signs: levodopa response, levodopa-induced dyskinesia, rest tremor, and olfactory loss or cardiac sympathetic denervation.",
+              "Olfactory loss and cardiac sympathetic denervation share one criterion, while clinically probable Parkinson disease (PD) permits up to two red flags each balanced by a supportive criterion.",
+              "Predominant rest tremor favors asymmetric PD over usually bilateral posture-and-action essential tremor. United Kingdom Brain Bank criteria include postural instability as an inclusion criterion, whereas Gelb criteria deemphasize it and emphasize asymmetric onset."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, p939–941, 945; Postuma et al., MDS 2015; AAN 2011",
+        "tested": [
           {
             "sitting": "2026-Jun",
             "number": 31,
@@ -12571,7 +13076,26 @@
             "sitting": "2021-Dec",
             "number": 92,
             "questionId": "mcq-c1a3dda929d99ddfdddc6b5c"
-          },
+          }
+        ],
+        "revisionGroup": "Diagnosis and look-alikes"
+      },
+      {
+        "title": "Atypical parkinsonism red flags",
+        "mnemonic": "Hummingbird falls looking down, Hot Cross Bun drops on standing, Alien limb jerks, Lewy sees visions inside year one.",
+        "page": "936, 939–943",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Symmetric onset, poor levodopa response, and absent rest tremor point away from Parkinson disease. Dopamine transporter single-photon emission computed tomography separates essential tremor and drug parkinsonism, not atypical neurodegenerative syndromes.",
+              "Progressive supranuclear palsy brings year-one falls, downgaze palsy, and the hummingbird sign. Multiple system atrophy brings severe early dysautonomia, cerebellar ataxia, life-threatening nocturnal stridor, the hot cross bun sign, and typically spared cognition.",
+              "Corticobasal syndrome presents asymmetrically with alien limb and myoclonus. Dementia with Lewy bodies brings dementia before or within 1 year of motor onset plus at least two of parkinsonism, fluctuations, dream enactment, or visual hallucinations (or one plus a biomarker)."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, p936, 939–943",
+        "tested": [
           {
             "sitting": "2026-Jun",
             "number": 15,
@@ -12591,20 +13115,20 @@
         "revisionGroup": "Diagnosis and look-alikes"
       },
       {
-        "title": "Levodopa fluctuations, nonmotor & gait",
-        "mnemonic": "Past 70, Levodopa leads — Off = closer doses, Peak dance = smaller doses; Psychosis = quetiapine; Eyes on feet = neuropathy.",
-        "page": "942–950",
+        "title": "Levodopa and motor fluctuations",
+        "mnemonic": "Past 70, Levodopa leads — Off gets closer bites, Peak dance gets smaller bites, only Tremor breaks the surgery rule.",
+        "page": "943–947, 949",
         "groups": [
           {
             "title": "",
             "items": [
-              "For peak-dose dyskinesia, shrink each levodopa dose or add amantadine (adjust renally and >65 yr); avoid DBS in cognitive, speech, or gait deficits, suicidal depression, or atypical mimics.",
-              "For PD psychosis, cut dopaminergic load stepwise (3-day taper if stopped), then quetiapine 25 mg QHS or pimavanserin before clozapine; treat depression directly without dropping dopamine.",
-              "Use visual cues for stride length, auditory cues for cadence, 4-wheeled walkers for freezing, LSVT LOUD/BIG, and canes opposite the weak leg (20°–30° elbow flexion)."
+              "Over age 70, prefer levodopa and avoid antimuscarinics (cognitive impairment, hallucinations, freezing). Dopamine agonists carry higher risks of sudden sleep attacks and impulse control disorders, while over half of levodopa-treated patients develop wearing-off or dyskinesias after 5 years.",
+              "For wearing-off (adequate dose lasting under 6 hours), shorten dosing intervals or add a catechol-O-methyltransferase inhibitor such as entacapone 200 mg with each dose or once-daily opicapone. Consider duodenal levodopa infusion or surgery when six or more daily doses fail.",
+              "Peak-dose dyskinesia improves by reducing individual levodopa doses (often more frequently) or adding amantadine (adjust renally and over age 65). Deep brain stimulation treats fluctuations or medication-refractory tremor, avoiding significant cognitive, speech, or gait deficits, suicidal depression, and atypical mimics."
             ]
           }
         ],
-        "source": "Hazzard 8e, p942–950",
+        "source": "Hazzard 8e, p943–947, 949; AAN 2021; EAN/MDS-ES 2022; FDA labels 2025–2026",
         "tested": [
           {
             "sitting": "2026-Jun",
@@ -12650,7 +13174,26 @@
             "sitting": "2021-Dec",
             "number": 4,
             "questionId": "mcq-5fc8a91de7d78511b9bbba72"
-          },
+          }
+        ],
+        "revisionGroup": "Motor treatment and surgery"
+      },
+      {
+        "title": "Nonmotor PD management",
+        "mnemonic": "Visions: taper 3 days, quiet with quetiapine before clozapine — Depression: don't drop dopamine.",
+        "page": "942, 945–948",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Three or more unexplained early nonmotor features warrant parkinsonism evaluation. About 50% develop dementia within 10 years, carrying high delirium risk and limited cognitive benefit from donepezil or rivastigmine.",
+              "For psychosis, review encephalopathy-worsening drugs and reduce dopaminergic load as tolerated (if temporary withdrawal is needed, taper stepwise over 3 days). Avoid other typical or atypical antipsychotics, starting bedtime quetiapine 25 mg or pimavanserin before clozapine (1% to 2% agranulocytosis, weekly blood counts in Hazzard).",
+              "Treat depression directly with antidepressants or cognitive behavioral therapy without lowering dopaminergic therapy. Rapid eye movement (REM) sleep behavior disorder needs bedroom safety plus bedtime clonazepam 0.5 to 2 mg (caution: falls, cognition) or melatonin."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, p942, 945–948; AASM 2023; FDA labels 2025–2026",
+        "tested": [
           {
             "sitting": "2026-Jun",
             "number": 75,
@@ -12675,14 +13218,33 @@
             "sitting": "2021-Dec",
             "number": 31,
             "questionId": "mcq-b722617aa8858adb7209c45d"
-          },
+          }
+        ],
+        "revisionGroup": "Nonmotor complications"
+      },
+      {
+        "title": "Parkinson gait rehabilitation",
+        "mnemonic": "Eyes glue to feet in neuropathy — Sight stretches Stride, Sound sets Step, speak LOUD, move BIG.",
+        "page": "948–950",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Up to 70% of Parkinson disease patients fall yearly. Timed Up and Go over 12 seconds and Short Physical Performance Battery below 7 predict falls, and three or more of five Fried criteria define physical frailty.",
+              "A wide-base watch-the-feet gait indicates peripheral neuropathy, and canes fit opposite the weak leg at 20 to 30 degrees of elbow flexion. Use visual cues to lengthen stride, auditory cues to improve cadence, and four-wheeled walkers for freezing.",
+              "Exercise in the on-medication state at least 30 minutes five times weekly, using Lee Silverman Voice Treatment LOUD (voice and swallowing) and BIG (limbs). Control vascular comorbidities, ensure specialist neurology follow-up, and engage palliative care in advanced disease."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, p948–950; Swanson R, Robinson KM. Med Clin North Am 2020;104(2):327–343",
+        "tested": [
           {
             "sitting": "2021-Dec",
             "number": 61,
             "questionId": "mcq-7a1406b4b7eebfa0139f33f4"
           }
         ],
-        "revisionGroup": "Motor treatment and surgery"
+        "revisionGroup": "Gait, falls, and rehabilitation"
       }
     ],
     "62s": [
@@ -12970,19 +13532,38 @@
     ],
     "63s": [
       {
-        "title": "DLB, MSA, PSP & CBD",
-        "mnemonic": "Lewy = Visions + Choline first; MSA = Autonomic + Stridor; PSP = Down-gaze Hummingbird; CBD = Alien limb.",
-        "page": "981–986, 990–993",
+        "title": "Neurodegenerative clinical approach",
+        "mnemonic": "First sign maps the site — Vertical palsy = Supranuclear, Horizontal = Corticobasal.",
+        "page": "981–982",
         "groups": [
           {
             "title": "",
             "items": [
-              "DLB biomarkers: low DaT, low cardiac MIBG, PSG REM without atonia; add levodopa only after fluctuations/hallucinations stabilize; treat RBD with melatonin/clonazepam.",
-              "MSA: sporadic, mean age 54, hot-cross-bun sign, stridor risks sudden death; PSP: intact oculocephalic reflex; CBD: asymmetric apraxia/myoclonus, horizontal saccadic latency."
+              "Older brains often hold mixed pathologies and late syndromes merge, so ask what changed first across memory, language, visuospatial, executive, motor, and autonomic domains, plus behavior, attention, rapid eye movement (REM) sleep behavior disorder, and sleep apneas.",
+              "Test saccades in all four directions and horizontal plus vertical pursuit: vertical gaze impairment with a preserved oculocephalic reflex characterizes progressive supranuclear palsy, while horizontal gaze abnormalities are more typical of corticobasal degeneration.",
+              "Pair neuroimaging with standard laboratory tests for treatable cognitive causes: liver and renal chemistries, complete blood count, vitamin B12, homocysteine, methylmalonic acid, syphilis serology, human immunodeficiency virus (HIV), and thyroid function."
             ]
           }
         ],
-        "source": "Hazzard 8e, pp981–986, 990–993",
+        "source": "Hazzard 8e, Tables 63-1 and 63-2, pp981–982",
+        "tested": [],
+        "revisionGroup": "Lewy body dementia: diagnosis"
+      },
+      {
+        "title": "DLB features and criteria",
+        "mnemonic": "Lewy bodies = Lucid-to-Lost swings, Live visions, Limb stiffness, Lash-out sleep.",
+        "page": "983–984",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Mean onset is 75 years (range 50 to 80) with 10-year mean survival. Mini-Mental State Examination (MMSE) scores swing up to 50% day-to-day and fall 4 to 5 points per year (versus 3 in Alzheimer disease).",
+              "About two-thirds have early visual hallucinations (or misperceptions), up to 70% develop bilateral non-tremulous parkinsonism in Hazzard (over 85% in 2017), and dream enactment hits 85% (versus 15% Parkinson disease and 60% multiple system atrophy).",
+              "With progressive dementia, 2017 probable diagnosis needs two of the four core features or one core plus an indicative biomarker (reduced dopamine transporter uptake, low cardiac metaiodobenzylguanidine [MIBG] uptake, or polysomnographic rapid eye movement [REM] sleep without atonia), while falls, syncope, delusions, and neuroleptic sensitivity are supportive."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, Table 63-3 and Figure 63-1, pp983–985; McKeith et al., Neurology 2017; Harrison 22e, pp. 3491–3493",
         "tested": [
           {
             "sitting": "2020",
@@ -13018,7 +13599,26 @@
             "sitting": "2025-Jun",
             "number": 96,
             "questionId": "mcq-e5b559956f7d5143d12a8b45"
-          },
+          }
+        ],
+        "revisionGroup": "Lewy body dementia: diagnosis"
+      },
+      {
+        "title": "DLB treatment and PDD",
+        "mnemonic": "Lewy: Choline first, Neuroleptics cursed — Parkinson dementia: Post-year-1, Bradykinetic, Bilateral.",
+        "page": "981, 983–985",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Start a cholinesterase inhibitor first in dementia with Lewy bodies to reduce visual hallucinations, avoid anticholinergics, use atypical neuroleptics only cautiously for intolerable behavior, and add levodopa only after fluctuations and hallucinations stabilize.",
+              "Treat severe rapid eye movement (REM) sleep behavior disorder with melatonin or clonazepam. Chapter 63 notes about one-third of older Parkinson patients develop functionally impairing cognitive symptoms (rising to about 50% at 10 years and over 80% after 20 years in other chapters).",
+              "Parkinson disease dementia begins more than 1 year after motor onset (years to decades), with possible predictors of older age at motor onset, bradykinesia, nontremor disease, bilateral motor onset, waning levodopa response, depression, and visual hallucinations."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, Table 63-5, pp981, 983–985, 993; McKeith et al., Neurology 2017; Harrison 22e, pp. 3491, 3493, 3506",
+        "tested": [
           {
             "sitting": "2022-Jun",
             "number": 97,
@@ -13038,7 +13638,26 @@
             "sitting": "2025-Jun",
             "number": 56,
             "questionId": "mcq-b6e0367710cf1836980a73db"
-          },
+          }
+        ],
+        "revisionGroup": "DLB treatment and Parkinson disease dementia"
+      },
+      {
+        "title": "Multiple system atrophy",
+        "mnemonic": "Multiple System Atrophy — Mid-50s, Sporadic Stridor & Synuclein, Autonomic first.",
+        "page": "983, 985–986",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Sporadic with mean onset at 54 years (suspect another cause under 30 or if familial), typical survival is 6 to 10 years (40% at 10 years), with 80% parkinsonian (postural tremor) and about 20% cerebellar disease.",
+              "Autonomic failure precedes motor signs in most cases, requiring a 30 mm Hg systolic drop in Hazzard (20 mm Hg systolic or 10 mm Hg diastolic with blunted heart-rate rise in practice), while nocturnal stridor lowers survival and risks sudden death.",
+              "Rapid eye movement (REM) sleep behavior disorder affects up to 60%, about one-third respond early to levodopa, and magnetic resonance imaging (MRI) may show the nonspecific pontine hot-cross-bun sign alongside glial alpha-synuclein inclusions."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, Table 63-5, pp983, 985–986, 993; Wenning et al., Mov Disord 2022; Harrison 22e, p. 3548",
+        "tested": [
           {
             "sitting": "2020",
             "number": 54,
@@ -13053,34 +13672,25 @@
             "sitting": "2024-Sep",
             "number": 23,
             "questionId": "mcq-300e85c3df241e45f364fa87"
-          },
-          {
-            "sitting": "2025-Jun",
-            "number": 10,
-            "questionId": "mcq-67b7012b2c6b8397c06e1497"
-          },
-          {
-            "sitting": "2026-Jun",
-            "number": 90,
-            "questionId": "mcq-547eebb19117759411a47609"
           }
         ],
-        "revisionGroup": "Lewy body dementia: diagnosis"
+        "revisionGroup": "Multiple system atrophy"
       },
       {
-        "title": "FTD, PPA, ALS & seizures",
-        "mnemonic": "bvFTD = Bold, Blunted, Bingeing sweets (SSRIs soothe, AChEIs stir); Nonfluent = Tau, Semantic = TDP-43, Logopenic = AD.",
-        "page": "982, 986–995",
+        "title": "Behavioral variant FTD",
+        "mnemonic": "Behavioral frontotemporal = Bold, Blunted, Bingeing sweets, while Memory tests stay sharp.",
+        "page": "982, 986–987, 989",
         "groups": [
           {
             "title": "",
             "items": [
-              "PPA: nonfluent (agrammatic, tau), semantic (lost word meaning, TDP-43), logopenic (lost repetition, AD—may respond to AChEIs); C9orf72 links FTD and ALS.",
-              "Acute post-stroke seizures are usually hemorrhagic (lobar CAA vs deep HTN); prefer lamotrigine/levetiracetam/lacosamide; minimal falls still risk subdural hematoma."
+              "With mean onset in the mid-50s, behavioral variant frontotemporal dementia accounts for over 50% of frontotemporal cases, showing often asymmetric knife-edge frontotemporal atrophy (worse behavior when right exceeds left) and autopsy brain weight as little as 750 grams.",
+              "Possible criteria require three of six early features: disinhibition, apathy, empathy loss, repetitive motor behaviors, hyperorality (sweet cravings), and frontal executive deficits with relative visuospatial sparing (memory loss does not exclude it).",
+              "Unlike Alzheimer disease, depression is uncommon and Mini-Mental State Examination (MMSE) scores can remain high despite impaired abstract reasoning, while fluorodeoxyglucose positron emission tomography (FDG-PET) shows bilateral frontal hypometabolism."
             ]
           }
         ],
-        "source": "Hazzard 8e, pp982, 986–995",
+        "source": "Hazzard 8e, Table 63-4 and Figure 63-3, pp982, 986–987, 989; Rascovsky et al., Brain 2011",
         "tested": [
           {
             "sitting": "2021-Dec",
@@ -13091,7 +13701,44 @@
             "sitting": "2022-Jun",
             "number": 94,
             "questionId": "mcq-39daaaaa01ff78a8a4d73bcf"
-          },
+          }
+        ],
+        "revisionGroup": "Frontotemporal dementia and ALS"
+      },
+      {
+        "title": "Primary progressive aphasias",
+        "mnemonic": "Nonfluent = No grammar (Tau), Semantic = Sense lost (Temporal), Logopenic = Lost repetition (Alzheimer).",
+        "page": "987–989",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Primary progressive aphasia requires isolated early language decline (Hazzard cites 2 years, while 2011 criteria drop the wait). Nonfluent variant causes apraxic, agrammatic speech with preserved single-word comprehension and insight, left inferior frontal atrophy, mostly tau pathology, and approximately 20% TAR DNA-binding protein 43 (TDP-43, usually type A).",
+              "Semantic variant causes fluent grammatical speech with lost word meaning, surface dyslexia, strong behavioral propensity, and anterior temporal TDP-43 type C pathology (often tau-negative).",
+              "Logopenic variant causes slow word-finding and impaired phrase repetition from left posterior temporal-parietal atrophy, usually from Alzheimer pathology, so biomarker-confirmed cases may respond to cholinesterase inhibitors."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, Table 63-5, pp987–989, 993; Gorno-Tempini et al., Neurology 2011",
+        "tested": [],
+        "revisionGroup": "Frontotemporal dementia and ALS"
+      },
+      {
+        "title": "FTLD pathology and therapy",
+        "mnemonic": "Pick 3-repeat, Palsy 4-repeat — Serotonin soothes Frontotemporal behavior, Cholinesterase stirs it.",
+        "page": "987, 989–991",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Frontotemporal lobar degeneration is nearly half tau (Pick disease makes up about 20% of clinical behavioral cases, usually 3-repeat tau, versus 4-repeat tau in progressive supranuclear palsy and corticobasal degeneration), a similar share TAR DNA-binding protein 43 (TDP-43, types A to D), and under 10% fused in sarcoma (FUS).",
+              "Autosomal-dominant genes include tau (mean onset about 52 years), progranulin (up to 11% of sporadic and 25% of familial cases, about 10% asymptomatic past 70, over 10% autoimmunity, type A), and chromosome 9 open reading frame 72 (C9orf72, major familial frontotemporal and motor neuron cause, type B).",
+              "Selective serotonin reuptake inhibitors may ease behavioral symptoms including carbohydrate craving and compulsions, whereas cholinesterase inhibitors have no theoretical basis and can aggravate agitation."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, Figure 63-2 and Table 63-5, pp987, 989–991, 993",
+        "tested": [
           {
             "sitting": "2020",
             "number": 45,
@@ -13106,14 +13753,80 @@
             "sitting": "2024-May",
             "number": 31,
             "questionId": "mcq-bdc90ebe3c1c31ceaf06284d"
+          }
+        ],
+        "revisionGroup": "Frontotemporal dementia and ALS"
+      },
+      {
+        "title": "Amyotrophic lateral sclerosis",
+        "mnemonic": "Amyotrophic = Atrophy below, Lateral sclerosis = Stiffness above — Half survive 3 years.",
+        "page": "991",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Incidence is about 1 to 2 per 100,000 yearly (nearly 2 to 1 male). Examination mixes lower motor neuron atrophy, fasciculations, and weakness with upper motor neuron spasticity and hyperreflexia, while electromyography confirms denervation (diagnostic in Hazzard, supportive in 2020 criteria).",
+              "Bulbar onset occurs in about 25% (commoner in older adults), pseudobulbar affect hits up to 45%, and shared TAR DNA-binding protein 43 (TDP-43) and chromosome 9 open reading frame 72 (C9orf72) pathology links about 50% of cases to frontotemporal cognitive-behavioral symptoms (and about 15% of frontotemporal cases to motor neuron disease).",
+              "Only 50% survive at 3 years (aspiration or respiratory failure leads deaths), and riluzole extends survival alongside multidisciplinary care (current practice adds edaravone, or intrathecal tofersen specifically for superoxide dismutase 1 mutations)."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, p991; Shefner et al., Clin Neurophysiol 2020; Harrison 22e, pp. 3521–3524; Qalsody prescribing information 2026",
+        "tested": [],
+        "revisionGroup": "Frontotemporal dementia and ALS"
+      },
+      {
+        "title": "CBD PSP and SCA",
+        "mnemonic": "Corticobasal clutches an alien limb — Palsy pivots backward, downward Hummingbird gaze — Longer ataxia repeats strike earlier.",
+        "page": "982, 990–993",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Corticobasal degeneration (4-repeat tau, mean onset mid-60s) causes asymmetric rigidity, alien limb, dystonia, myoclonus, cortical sensory loss, apraxia, horizontal saccadic latency, and ballooned sensory-motor cortical neurons without Pick bodies (no basis for cholinesterase inhibitors).",
+              "Progressive supranuclear palsy (4-repeat tau, 6 to 10 years survival) presented in early series with 60% backward falls, axial-greater-than-appendicular rigidity, 46% dysphagia within 5 years, downward gaze palsy (intact oculocephalic reflex), and dorsal midbrain hummingbird atrophy.",
+              "Spinocerebellar ataxias (prevalence 1 to 4 per 100,000, often third-decade onset) have repeat lengths inversely determining onset age, with genetic testing estimated positive in 40% to 60% of familial and under 25% of sporadic cases (yield drops over age 40, and rule out paraneoplastic disease if subacute)."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, Table 63-5, pp982, 990–993",
+        "tested": [
+          {
+            "sitting": "2025-Jun",
+            "number": 10,
+            "questionId": "mcq-67b7012b2c6b8397c06e1497"
           },
+          {
+            "sitting": "2026-Jun",
+            "number": 90,
+            "questionId": "mcq-547eebb19117759411a47609"
+          }
+        ],
+        "revisionGroup": "Corticobasal degeneration, progressive supranuclear palsy, and spinocerebellar ataxia"
+      },
+      {
+        "title": "Geriatric epilepsy and TBI",
+        "mnemonic": "Lobar bleed = Amyloid seizure — Minimal fall = Subdural — Concussion = Severity-blind aftermath.",
+        "page": "993–995",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Acute new post-stroke seizures are generally hemorrhagic (cortical cerebral amyloid angiopathy versus deep hypertension), while chronic seizures follow both. Across studies, epilepsy affects 10% to 22% of Alzheimer patients (usually complex partial), and suitable older-adult drugs include lamotrigine, levetiracetam, lacosamide, and sodium-monitored oxcarbazepine.",
+              "Penetrating traumatic brain injury disrupts the dura mater with over 50% post-traumatic epilepsy risk in Hazzard (30% to 50% in Harrison). Closed head injury from falls predominates in older adults, risking subdural hematoma and subacute cognitive change even after minimal head impact.",
+              "Concussion (mild injury) means initial Glasgow Coma Scale 13 to 15 (moderate 9 to 12, severe under 9), under 30 minutes unconscious, and under 24 hours posttraumatic amnesia. Postconcussive syndrome affects 30% to 80%, and injury severity does not directly correlate with it."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, pp993–995; AGS Beers Criteria, Table 4, 2023; Harrison 22e, pp. 3414, 3575",
+        "tested": [
           {
             "sitting": "2024-May",
             "number": 57,
             "questionId": "mcq-14a74b272deb47e84ad4ed44"
           }
         ],
-        "revisionGroup": "Frontotemporal dementia and ALS"
+        "revisionGroup": "Seizures and head injury"
       }
     ],
     "64s": [
@@ -13245,19 +13958,20 @@
     ],
     "65s": [
       {
-        "title": "Prescribing, withdrawal & serotonin vs NMS",
-        "mnemonic": "Major not minor, skip in dementia; Flu/shocks/vivid dreams = withdrawal; Serotonin = Speedy/Shaky, NMS = Stiff/Slow.",
-        "page": "1007–1016",
+        "title": "PHQ-9 depression diagnosis",
+        "mnemonic": "Mood plus SIG E CAPS — 5 shaded or total 10 flags major.",
+        "page": "1007–1012",
         "groups": [
           {
             "title": "",
             "items": [
-              "Let safety and interactions cap doses (ask about sexual dysfunction); almost half of some NH residents take antidepressants—avoid routine indefinite use.",
-              "Serotonin syndrome (hours, lower-limb clonus/myoclonus) vs NMS (days, lead-pipe rigidity); monitor sodium for SIADH and falls."
+              "Patient Health Questionnaire-9 (PHQ-9) tracks depressed mood (item 2) alongside SIG E CAPS: Sleep, Interest (item 1), Guilt, Energy, Concentration, Appetite, Psychomotor change, and Suicide thoughts (item 9).",
+              "Severity totals of 0 to 4 indicate none or clinically insignificant symptoms, 5 to 9 mild (generally subsyndromal), and 10 or higher typically major depression; for provisional diagnosis, count items 1 to 8 only when present more than half the days (score 2 or 3) but item 9 at any frequency (1 or higher) plus functional impairment—requiring 5 or more symptoms (including item 1 or 2) for major depression, 2 to 4 (including item 1 or 2) for minor depression, and 3 to 4 specifically including item 2 (depressed mood) for 2 years for probable dysthymia.",
+              "Major depression affects around 5% of older adults (not normal aging), with anhedonia and hopelessness flagging depression behind unmet basic needs—though urgent safety, housing, or food deficits come first, and antidepressants show no benefit in minor or subsyndromal depression."
             ]
           }
         ],
-        "source": "Hazzard 8e, p1007–1016",
+        "source": "Hazzard 8e, Chapter 65, p1007–1012",
         "tested": [
           {
             "sitting": "2020",
@@ -13278,7 +13992,26 @@
             "sitting": "2025-Jun",
             "number": 57,
             "questionId": "mcq-8d11851067332e73d676c0a9"
-          },
+          }
+        ],
+        "revisionGroup": "PHQ-9 screening and diagnosis"
+      },
+      {
+        "title": "Antidepressant prescribing principles",
+        "mnemonic": "Major not minor, skip in dementia; start low, go slow, watch falls and sodium.",
+        "page": "1008, 1012, 1014–1016",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Antidepressants show no clear superiority across agents and no evidence of benefit in minor depression or generally in dementia, most take 6 to 8 weeks for a measurable effect (with large placebo responses), and all carry key geriatric risks of falls, syndrome of inappropriate secretion of antidiuretic hormone (SIADH), and mortality.",
+              "Start at a low dose and titrate slowly over multiple visits to improve adherence, let safety, side effects, and drug interactions set the maximum dose rather than chasing a fixed minimum effective dose, and ask routinely about hidden side effects such as sexual dysfunction.",
+              "Avoid routine indefinite prescribing—almost half of residents in some nursing homes receive an antidepressant despite surprisingly low relapse risk after stopping—and continue indefinitely without reexamination only after multiple prior depressive episodes or true depressive relapse upon stopping."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, Chapter 65, p1008, 1012, 1014–1016",
+        "tested": [
           {
             "sitting": "2024-May",
             "number": 39,
@@ -13298,29 +14031,47 @@
             "sitting": "2026-Jun",
             "number": 87,
             "questionId": "mcq-d06be14df3b5c357b755243d"
-          },
-          {
-            "sitting": "2024-May",
-            "number": 74,
-            "questionId": "mcq-50ec9e1a09b76ec99af22266"
           }
         ],
-        "revisionGroup": "Drug cautions and stopping"
+        "revisionGroup": "Choosing treatment"
       },
       {
-        "title": "Suicide safety & referral",
-        "mnemonic": "ECT works best; always ask Thoughts, Intent, Plan, and Firearms.",
-        "page": "1008, 1012–1019",
+        "title": "Antidepressant discontinuation symptoms",
+        "mnemonic": "Flu, shocks, and vivid dreams mean withdrawal, not relapse; fluoxetine tapers itself.",
+        "page": "1015–1016",
         "groups": [
           {
             "title": "",
             "items": [
-              "Protective supports never cancel stated suicidal intent; command auditory hallucinations, insomnia, and uncontrolled pain (older men) signal high risk.",
-              "Use human presence, palliative care, and LTC reminiscence therapy; refer to psychiatry for ECT/non-response and geriatric psychiatry for complex, bipolar, or psychotic cases."
+              "Stopping selective serotonin reuptake inhibitors (SSRIs) or serotonin-norepinephrine reuptake inhibitors (SNRIs) can cause sweating, chills, flu-like symptoms, gastrointestinal upset, dizziness, vertigo, numbness, shock-like sensations, insomnia, vivid and excessive dreaming, and depressed mood—distinguish these from relapse.",
+              "In rough timeframes, taper most SSRIs, SNRIs, and mirtazapine over 2 to 4 weeks and tricyclic antidepressants (TCAs) over several months; fluoxetine does not require tapering because of its long half-life, and a single 20 milligrams (mg) dose can smooth stubborn withdrawal.",
+              "Avoid strongly anticholinergic paroxetine (delirium and urinary retention: mad as a hatter, full as a flask), cap citalopram at 20 mg daily over age 60 for corrected QT interval prolongation, monitor sodium for syndrome of inappropriate secretion of antidiuretic hormone (SIADH), and never pair tramadol with venlafaxine or SSRIs—serotonin is speedy and shaky (hours; myoclonus/clonus, lower limbs first), whereas neuroleptic malignant syndrome (NMS) makes you stiff and slow (days; lead-pipe rigidity)."
             ]
           }
         ],
-        "source": "Hazzard 8e, p1008, 1012–1019",
+        "source": "Hazzard 8e, Chapter 65, p1015–1016",
+        "tested": {
+          "sitting": "2024-May",
+          "number": 74,
+          "questionId": "mcq-50ec9e1a09b76ec99af22266"
+        },
+        "revisionGroup": "Drug cautions and stopping"
+      },
+      {
+        "title": "ECT and suicide safety",
+        "mnemonic": "Electroconvulsive therapy works best; always ask suicidal thoughts, intent, plan, and guns.",
+        "page": "1008, 1012–1014, 1016–1019",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Electroconvulsive therapy (ECT) is by far the most effective depression treatment—over 80% response and over 60% remission in most studies, given on average 3 to 6 times weekly for 2 to 4 weeks with short-term memory loss almost always resolving within a few weeks—while in the largest geriatric trial 51% preferred structured psychotherapy (roughly 3 months at most; reconsider at 1 to 2 months) over antidepressants (38%), and primary care reaches adequate care in only about 10% (real-world collaborative care reached under half responding and under one-third remitting at 6 months).",
+              "Trigger the suicide safety checklist at Patient Health Questionnaire (PHQ) question 9 of 1 or higher, Montgomery-Asberg Depression Rating Scale (MADRS) question 10 of 3 or higher, or Quick Inventory of Depressive Symptomatology–Self Scale (QIDS-SR) question 12 of 1 or higher, and directly assess thoughts, intent to act, plans, behavior, and lethal means (always ask about firearm ownership), noting high risk from uncontrolled pain (especially in older men), insomnia, and command auditory hallucinations while remembering that protective supports never cancel stated intent.",
+              "Use simple human presence, palliative care (not limited to hospice), and long-term care reminiscence therapy before escalating drugs, referring to general psychiatry for non-improvement, worsening, or ECT and reserving geriatric psychiatry subspecialty care for medically complex, cognitively impaired, bipolar, or psychotic depression."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, Chapter 65, p1008, 1012–1014, 1016–1019",
         "tested": [
           {
             "sitting": "2023-Jun",
@@ -21271,19 +22022,20 @@
     ],
     "99s": [
       {
-        "title": "Targets, drugs & simplification",
-        "mnemonic": "Function Sets Ceiling, Lows Lift Floor — Organs Over Sugar; Morning Basal Drops Small Meals.",
-        "page": "1559–1583",
+        "title": "Diabetes diagnosis and screening",
+        "mnemonic": "Age Doesn't Move the Gauge — Repeat the High Test",
+        "page": "1559–1563",
         "groups": [
           {
             "title": "",
             "items": [
-              "Never restrict calories in frailty (≥0.8 g/kg/d protein); U-shaped A1C mortality (6%–9%); anti-VEGF for macular edema; neuropathic pain: pregabalin, gabapentin, duloxetine (avoid opioids/tramadol).",
-              "No renal adjustment for linagliptin, liraglutide, semaglutide, dulaglutide; avoid glyburide, TZDs in HF, repaglinide + gemfibrozil. Simplify: morning basal, premixed → 70% morning basal, stop prandial ≤10 U."
+              "Apply identical cutoffs at any age: hemoglobin A1C (A1C) 6.5% or higher, 8-hour fasting plasma glucose 126 mg/dL or higher, or 2-hour oral glucose tolerance test 200 mg/dL or higher.",
+              "Without classic symptoms, repeat the elevated test if discordant. Prediabetes is A1C 5.7% to 6.4%, fasting glucose 100 to 125 mg/dL, or 2-hour glucose 140 to 199 mg/dL.",
+              "Screen all adults over age 65 every 2 to 3 years (consider yearly if high risk). Diabetes roughly doubles mortality, raises amputation risk about 10-fold, and retinopathy can precede type 2 diagnosis by up to 7 years."
             ]
           }
         ],
-        "source": "Hazzard 8e, p1559–1583; ADA 2026",
+        "source": "Hazzard 8e, p1559–1563; ADA 2026 Section 2; Harrison 22e",
         "tested": [
           {
             "sitting": "2024-Sep",
@@ -21294,7 +22046,26 @@
             "sitting": "2021-Dec",
             "number": 32,
             "questionId": "mcq-90bbae3292be580263244c30"
-          },
+          }
+        ],
+        "revisionGroup": "Diagnosis and epidemiology"
+      },
+      {
+        "title": "Diabetes aging and prevention",
+        "mnemonic": "Fasting Creeps, Post-Load Crawls — Lifestyle Laps Metformin Over Sixty",
+        "page": "1563–1566",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Normal aging raises fasting plasma glucose only slightly, but dramatically slows glucose clearance after an oral load as central adiposity and inactivity drive insulin resistance.",
+              "Impaired pancreatic beta-cell adaptation compounds this resistance, and dysglycemia can be detected 8 to 10 years before clinical type 2 diabetes diagnosis.",
+              "In prediabetes over age 60, a Diabetes Prevention Program lifestyle plan (5% to 7% weight loss) cut 3-year progression by over 70%, outperforming metformin. Guidelines advise this lifestyle approach at age 65 and older."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, p1563–1566; Knowler et al. DPPOS 2025",
+        "tested": [
           {
             "sitting": "2026-Jun",
             "number": 49,
@@ -21314,7 +22085,26 @@
             "sitting": "2025-Jun",
             "number": 44,
             "questionId": "mcq-4521ba287fc28c4115f1d742"
-          },
+          }
+        ],
+        "revisionGroup": "Pathophysiology and prevention"
+      },
+      {
+        "title": "Diabetes evaluation and cognition",
+        "mnemonic": "Silent Sugar, Frontal Fog — Hunt Organ Damage at Diagnosis",
+        "page": "1566–1568",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Screen at diagnosis and yearly with an ophthalmologist dilated eye exam, 128-Hz tuning fork, 10-g monofilament, and supine-upright blood pressure. Confirm persistent albuminuria (which predicts risk and treatment response) on 2 of 3 samples over 3 to 6 months.",
+              "Diabetes roughly doubles dementia and depression risk and often impairs frontal executive function. Screen cognition at diagnosis, yearly if borderline, or every 2 to 3 years if normal (updated guidelines screen yearly at 65 and older).",
+              "Organize care around the 4Ms (Mentation, Medications, Mobility, What Matters Most), assessing 5 basic and 5 instrumental daily activities alongside annual screening in adults 65 and older."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, p1566–1568; ADA 2026 Section 13 (Recs 13.1–13.4)",
+        "tested": [
           {
             "sitting": "2024-Sep",
             "number": 71,
@@ -21334,6 +22124,30 @@
             "sitting": "2021-Dec",
             "number": 93,
             "questionId": "mcq-5e41e7a32048963dcee0a671"
+          }
+        ],
+        "revisionGroup": "Presentation and evaluation"
+      },
+      {
+        "title": "Individualized glycemic goals",
+        "mnemonic": "Function Sets the Ceiling — Lows Lift the Floor",
+        "page": "1568–1571",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Hazzard sets hemoglobin A1C (A1C) ceilings under 7.5% (Good), 8.0% (Intermediate), and 8.5% (Poor: any one of nursing home, end-stage illness, moderate-severe dementia, or 2+ basic daily activity impairments).",
+              "When taking insulin, a sulfonylurea, or a glinide, add a 0.5% floor (7.0% to under 7.5%, 7.5% to under 8.0%, 8.0% to under 8.5%). An A1C of 8.5% averages about 200 mg/dL.",
+              "Updated 2026 targets set A1C under 7.0% to 7.5% (Healthy, 70%+ time in range, blood pressure under 130/80 mm Hg) and under 8.0% (Complex, 50%+ in range, under 130/80), while Poor health skips A1C reliance (under 140/90)."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, p1568–1571; ADA 2026 Section 13 (Recs 13.7–13.10) updating 2020 & 2022; Battelino 2019",
+        "tested": [
+          {
+            "sitting": "2026-Jun",
+            "number": 25,
+            "questionId": "mcq-05fcd2cc3d52e4ec75c5cf4b"
           },
           {
             "sitting": "2026-Jun",
@@ -21351,10 +22165,34 @@
             "questionId": "mcq-1b9947447ef263b529e44bd0"
           },
           {
+            "sitting": "2021-Dec",
+            "number": 93,
+            "questionId": "mcq-5e41e7a32048963dcee0a671"
+          },
+          {
             "sitting": "2022-Jun",
             "number": 28,
             "questionId": "mcq-56a18f5157de81e337b3769d"
-          },
+          }
+        ],
+        "revisionGroup": "Goals and vascular prevention"
+      },
+      {
+        "title": "Cardiovascular and microvascular care",
+        "mnemonic": "Fast Statins, Spared Pupil, Macula Shots for Sight",
+        "page": "1570–1574",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Statins benefit within 1 to 2 years, and aspirin 75 to 162 mg daily suits secondary prevention if bleeding risk allows. Target blood pressure below 140/90 mm Hg for most (below 130/80 if safely tolerated in 2026).",
+              "Use intravitreal anti-vascular endothelial growth factor for center-involved macular edema. Autonomic neuropathy causes resting tachycardia, silent ischemia, and incontinence, while third cranial nerve palsy spares the pupil.",
+              "Protect kidneys with angiotensin-converting enzyme inhibitors or receptor blockers. For neuropathic pain, Hazzard starts with pregabalin, gabapentin, or duloxetine, while 2026 groups gabapentinoids, serotonin-norepinephrine reuptake inhibitors, tricyclics, and sodium channel blockers and advises against opioids including tramadol."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, p1570–1574; ADA 2026 S10, S12 & S13; BPROAD 2025; Harrison 22e",
+        "tested": [
           {
             "sitting": "2024-May",
             "number": 6,
@@ -21369,12 +22207,50 @@
             "sitting": "2025-Jun-Basic",
             "number": 107,
             "questionId": "mcq-d3d6c26e0d495cd5b61653e7"
-          },
+          }
+        ],
+        "revisionGroup": "Goals and vascular prevention"
+      },
+      {
+        "title": "Monitoring exercise and nutrition",
+        "mnemonic": "Move Three Days, Never Skip Three — Feed the Frail, Trim the Fit",
+        "page": "1574–1576",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Prescribe at least 150 minutes weekly of moderate aerobic exercise over at least 3 days (never more than 2 consecutive rest days), plus resistance training at least twice weekly alongside flexibility and balance exercises.",
+              "Target 5% to 7% weight loss with exercise in healthier overweight or obese adults, but never restrict calories in frailty—give energy- and protein-rich diets (at least 0.8 g/kg body weight daily).",
+              "Mortality follows a U-shaped curve with hemoglobin A1C (lowest risk 6% to 9%). Check it at least twice yearly when at goal (more often if unmet), and 2026 guidelines recommend continuous glucose monitoring in type 1 and insulin-treated type 2 diabetes."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, p1574–1576; ADA 2026 S5 & S13",
+        "tested": [
           {
             "sitting": "2026-Jun",
             "number": 6,
             "questionId": "mcq-00447e6d3dddf948ba023322"
-          },
+          }
+        ],
+        "revisionGroup": "Lifestyle and monitoring"
+      },
+      {
+        "title": "Diabetes drugs and simplification",
+        "mnemonic": "Organs Over Sugar — Morning Basal Drops Small Meals",
+        "page": "1576–1583",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Stop metformin below an estimated glomerular filtration rate (eGFR) of 30 mL/min/1.73 m². In atherosclerotic cardiovascular disease, heart failure, or chronic kidney disease, 2026 guidelines add a glucagon-like peptide-1 agonist or sodium-glucose cotransporter-2 (SGLT-2) inhibitor (eGFR 20+, though Hazzard avoids below 25 to 30) regardless of hemoglobin A1C.",
+              "SGLT-2 inhibitors block 90% of renal glucose reabsorption and risk volume depletion, genital infections, and rare ketoacidosis, not low magnesium or high potassium. Avoid glyburide (and all sulfonylureas first-line per 2023 guidelines) and never pair repaglinide with gemfibrozil.",
+              "Start basal insulin at 0.1 to 0.2 units/kg daily. Updated simplification moves basal insulin to morning, shifts premixed insulin to 70% morning basal, stops mealtime doses of 10 units or less (halves larger ones) with a noninsulin drug, and never uses rapid or short insulin at bedtime."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, p1576–1583; ADA 2026 S11 & S13; KDIGO 2024; AGS Beers 2023",
+        "tested": [
           {
             "sitting": "2026-Jun",
             "number": 59,
@@ -21414,19 +22290,20 @@
         "revisionGroup": "Glucose-lowering drugs"
       },
       {
-        "title": "Hypoglycemia, HHS & hospice",
-        "mnemonic": "High and Dry Without Ketones — Salt First, Simplify at Hospice.",
+        "title": "Hyperglycemic crises and hospice",
+        "mnemonic": "High and Dry Without Ketones — Salt First, Simplify at Hospice",
         "page": "1583–1586",
         "groups": [
           {
             "title": "",
             "items": [
-              "Hypoglycemia ED visits nearly 3× at ≥75 yr (Level 2 <54 mg/dL); severe lows raise 5-yr mortality.",
-              "HHS (glucose ≥600 mg/dL, no ketoacidosis): fluids, sodium, precipitant, insulin. Stage B hospice (months): simplify drugs, relax diet."
+              "Hypoglycemia emergency visits are almost three times higher at age 75 and older than at ages 45 to 64 (clinically significant Level 2 is below 54 mg/dL). Renal insufficiency slows insulin clearance, while aging blunts autonomic, glucagon, growth-hormone, vision, and cognitive defenses.",
+              "Hyperosmolar hyperglycemic state affects primarily older adults with severe volume depletion, renal insufficiency, glucose 600 mg/dL or higher, and no ketoacidosis. Alongside insulin, prioritize fluid and sodium replacement and treat the precipitant.",
+              "Observational nursing-home survival is better at hemoglobin A1C 8% to 9%. End-of-life care targets 108 to 270 mg/dL, and Stage B (months prognosis) simplifies regimens and relaxes dietary restrictions."
             ]
           }
         ],
-        "source": "Hazzard 8e, p1583–1586",
+        "source": "Hazzard 8e, p1583–1586; ADA 2026 S6 & S13; Umpierrez et al. 2024",
         "tested": [
           {
             "sitting": "2025-Jun",
@@ -21460,6 +22337,24 @@
           }
         ],
         "revisionGroup": "Hypoglycemia and special populations"
+      },
+      {
+        "title": "Israeli community hypoglycemia care",
+        "mnemonic": "Fifteen Grams, Fifteen Minutes — Zero by Mouth If Swallowing Fails",
+        "page": null,
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Israeli Ministry of Health criteria diagnose diabetes at hemoglobin A1C 6.5% or higher, 8-hour fasting glucose 126 mg/dL or higher, 2-hour 75-gram glucose load 200 mg/dL or higher, or random glucose 200 mg/dL or higher with typical symptoms or crisis.",
+              "In community follow-up, the nurse checks foot skin and sensation and teaches foot care, the ophthalmologist examines the fundus, and the dietitian aligns meals and activity, distributes protein all day, and checks for weight and muscle loss.",
+              "Below 70 mg/dL while awake and swallowing safely, usually give 15 grams fast-acting carbohydrate, recheck in 15 minutes, and repeat if still low. If consciousness or swallowing is impaired, give nothing by mouth and call emergency care."
+            ]
+          }
+        ],
+        "source": "Israeli Ministry of Health: Type 2 Diabetes (09.10.2024) & Nutrition and Diabetes in Older Adults (24.11.2026)",
+        "tested": [],
+        "revisionGroup": "Israeli context"
       }
     ],
     "100s": [
