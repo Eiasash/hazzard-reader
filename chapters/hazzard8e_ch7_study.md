@@ -114,6 +114,15 @@ Before ordering any test, apply the pre-test checklist (Table 7-1). Confirm both
 
 Consider an 80-year-old with a **transient ischemic attack (TIA)** and >70% ipsilateral carotid stenosis on Doppler ultrasonography (DUS). Suppose magnetic resonance angiography (MRA) is proposed next. Confirm first whether the patient would consider carotid endarterectomy, because declining surgery makes further imaging unwarranted. Also weigh comorbidities and reserve, since advanced dementia or poor function limits benefit and impairs rehabilitation.
 
+**Algorithm — pre-test decision before ordering carotid imaging (p. 112)**
+
+```flow
+Older adult with TIA and >70% carotid stenosis on Doppler ultrasound (p. 112) -> Assess comorbidities, functional status, and surgical availability (p. 112)
+Would the patient consider carotid endarterectomy and benefit despite comorbidities (p. 112)?
+yes: Verify local imaging accuracy and counsel that noninvasive testing alone may require intra-arterial angiography (p. 112)
+no: Further confirmatory carotid imaging is not warranted, manage medically aligned with patient goals (p. 112)
+```
+
 Hazzard reviewed 41 studies (2,541 symptomatic patients) comparing noninvasive carotid imaging against intra-arterial angiography. Table 7-2 summarizes accuracy for 70%–99% stenosis:
 
 **Diagnostic accuracy of carotid artery imaging modalities**
@@ -126,6 +135,15 @@ Hazzard reviewed 41 studies (2,541 symptomatic patients) comparing noninvasive c
 | **Computed tomographic angiography (CTA)** | 77% (68%–84%) / 95% (91%–97%) | 15 / 0.24 |
 
 Noncontrast MRA and DUS both have **84%** specificity. Relying on MRA alone risks inappropriate surgery in up to 1 in 7 patients. Hazzard notes that noninvasive tests alone cannot justify endarterectomy, so patients often need intra-arterial angiography.
+
+```chart
+type: bar
+title: Positive likelihood ratio (+LR) for 70%-99% symptomatic carotid stenosis
+Computed tomographic angiography (CTA) | 15 | p. 112
+Contrast-enhanced MRA (CEMRA) | 13 | p. 112
+Doppler ultrasonography (DUS) | 5.6 | p. 112
+Noncontrast MRA | 5.5 | p. 112
+```
 
 > Current practice (not the book): Evaluate carotid stenosis with duplex ultrasound, CTA, or MRA. Before endarterectomy, confirm duplex results with CTA, MRA, or second-operator duplex; reserve digital subtraction angiography (DSA) for major discrepancies.
 
@@ -177,6 +195,14 @@ Open by normalizing the conversation. Say: *"We're taking a step back to talk ab
 - **Step 2, trusted decision maker:** Name who will apply overarching goals if capacity is lost and invite them to visits.
 - **Step 3, values and acceptable quality of life:** Discuss prior serious-illness experiences and health states the patient finds unacceptable.
 - **Step 4, documentation and retrievability:** Record preferences in an official advance directive or the electronic medical record (EMR) across care sites.
+
+**Workflow — multistep advance care planning across visits (p. 114)**
+
+```flow
+Normalize big-picture conversation at longitudinal visit or clinical trigger, spending <=5 minutes per concept (p. 114) -> Explore readiness, ask permission, and review existing directives (p. 114)
+Identify a trusted surrogate decision maker and invite them to visits (p. 114) -> Explore personal values, prior illness experiences, and acceptable quality of life (p. 114)
+Document preferences in an advance directive and retrievable medical record across care sites (p. 114)
+```
 
 Strong emotions are common during goals-of-care conversations. Clinicians can use the **Serious Illness Conversation Guide** (Ariadne Labs) and VitalTalk videos to navigate them.
 

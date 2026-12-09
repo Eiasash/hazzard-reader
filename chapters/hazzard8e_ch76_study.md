@@ -136,6 +136,8 @@ Roughly **30% to 50%** of older patients with HF take a drug that worsens cardia
 
 ## Clinical features and diagnostic evaluation
 
+![Table 76-5: Atypical manifestations of heart failure in older persons (p. 1173)](hazzard8e_ch76_table76-5_p1173.webp)
+
 ### Symptoms and physical signs
 
 Exertional dyspnea, orthopnea, edema, bloating, and fatigue are classic HF symptoms. However, **atypical presentations** dominate after age 80. Older adults frequently present with these clues:
@@ -211,14 +213,11 @@ HFrEF is generally defined as an EF below 40% to 50%. The textbook uses a workin
 **Heart failure evaluation and classification flow**
 
 ```flow
-Classic dyspnea/edema or >80 y atypical clues -> check BNP or NT-proBNP (p. 1173)
-Nonobese BNP <100 pg/mL? (p. 1174)
-yes: HF much less likely (obesity lowers BNP) -> seek alternative causes (p. 1174)
-no: BNP >500 pg/mL supports HF -> get CXR, etiology, and precipitants (p. 1174)
-Order labs, TSH, ECG, and Doppler echo -> classify LVEF <45% vs >=45% (p. 1175)
-Angina, significant ischemia, or surgical valve lesion in candidate? (p. 1175)
-yes: Weigh contrast kidney risk and goals before angiography (p. 1175)
-no: Avoid routine angiography and guide therapy by LVEF and goals (p. 1175)
+Classic dyspnea or edema or age >80 atypical clues -> check BNP or NT-proBNP (nonobese BNP <100 pg/mL makes HF much less likely, whereas BNP >500 pg/mL supports HF; obesity lowers BNP) (pp. 1173–1174)
+When HF is suspected or confirmed -> obtain CXR, labs, TSH, ECG, and Doppler echo to classify LVEF <45% vs >=45% and identify precipitants (pp. 1174–1175)
+Angina, significant ischemia, or surgical valve lesion in a revascularization or surgery candidate (p. 1175)?
+yes: Weigh contrast kidney risk and patient goals before coronary angiography (p. 1175)
+no: Avoid routine angiography and guide medical therapy by LVEF and care goals (p. 1175)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=76#p1173">Hazzard pp. 1173–1176</a> (<a href="?chapter=76#book-table-76-5">Tables 76-5</a>, <a href="?chapter=76#book-table-76-6">76-6</a>, <a href="?chapter=76#book-table-76-7">76-7</a>) · <a href="https://pubmed.ncbi.nlm.nih.gov/35363499/">AHA/ACC/HFSA 2022</a> · <a href="https://doi.org/10.1093/eurheartj/ehag100">ESC 2026</a></p>
@@ -473,10 +472,9 @@ In a frail 73-year-old with narrow QRS, mild MR, and transplant contraindication
 Suspected refractory HF -> verify adherence, optimal drugs, and triggers first (p. 1189)
 Persistent congestion -> try high-dose oral loops (+/- metolazone) or IV infusion (p. 1189)
 Persistent NYHA III-IV with LBBB or marked conduction delay -> consider CRT (p. 1189)
-Transplant candidate (usually <=70 to 75 y without exclusions)? (p. 1190)
+Transplant candidate (usually <=70 to 75 y without exclusions) (p. 1190)?
 yes: Refer for heart transplant evaluation (favorable outcomes at >=65 y) (p. 1190)
-no: Consider destination LVAD (even 70s-early 80s) with palliative consult (p. 1189)
-If LVAD unsuitable -> continuous dobutamine or milrinone may palliate symptoms (p. 1189)
+no: Consider destination LVAD (even 70s to early 80s) with palliative consult, or continuous dobutamine or milrinone to palliate symptoms if LVAD is unsuitable (p. 1189)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=76#p1189">Hazzard pp. 1189–1190</a></p>

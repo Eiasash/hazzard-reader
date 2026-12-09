@@ -195,6 +195,15 @@ Normal cerebral blood flow is about **50 mL/100 g/min**. At 20 to 30 mL/100 g/mi
 
 In unexplained recurrent arterial stroke, persistent thrombocytopenia should prompt testing for **antiphospholipid syndrome**. Palpitations prompt rhythm monitoring, whereas fever and systemic signs prompt endocarditis evaluation. Less common stroke causes (<a href="?chapter=96#book-table-96-3">Table 96-3</a>) are guided by accompanying symptoms and vessel imaging.
 
+**Algorithm — hyperacute stroke imaging and reperfusion triage (p. 964)**
+
+```flow
+Acute focal neurologic deficit (p. 954) -> Establish last-known-well time and obtain urgent noncontrast head CT plus head and neck CTA (p. 964)
+Intracranial hemorrhage excluded on noncontrast head CT (p. 964)?
+yes: Assess disabling deficit for IV alteplase (within 4.5 h, or selected DWI-FLAIR or perfusion mismatch) and CTA large-vessel occlusion for thrombectomy (0 to 8 h, or up to 16 to 24 h with salvageable penumbra) (p. 967–969)
+no: Admit to ICU for acute ICH; stop antithrombotics, reverse anticoagulation, lower SBP toward 140 to 160 mm Hg, and evaluate neurosurgical indications (p. 976–977)
+```
+
 **Uncommon ischemic stroke causes and clinical features**
 
 | Uncommon cause | Key clinical features |
@@ -235,6 +244,17 @@ A 5-trial meta-analysis (1,287 patients) evaluated mechanical thrombectomy withi
 
 In extended windows, DAWN (6 to 24 hours, 207 patients) achieved 49% versus 13% independence. DEFUSE 3 (6 to 16 hours, 182 patients) achieved 41% versus 15% independence. Favorable collaterals never justify delay, and older age alone does not negate benefit.
 
+```chart
+type: bar
+title: Mechanical thrombectomy vs control 90-day functional independence (%)
+Early 0 to 8 h meta-analysis (thrombectomy) | 46% | p. 968
+Early 0 to 8 h meta-analysis (control) | 26.5% | p. 968
+DAWN 6 to 24 h mismatch (thrombectomy) | 49% | p. 969
+DAWN 6 to 24 h mismatch (medical control) | 13% | p. 969
+DEFUSE 3 6 to 16 h mismatch (thrombectomy) | 41% | p. 969
+DEFUSE 3 6 to 16 h mismatch (medical control) | 15% | p. 969
+```
+
 > Current practice (not the book): Thrombectomy now includes selected large-core and basilar artery occlusions. Late-window selection works with noncontrast CT (with or without CTA) or perfusion imaging, though evidence over age 80 remains limited.
 
 In large hemispheric or cerebellar infarcts, cerebral edema can threaten life. For nondominant malignant MCA infarction, hemicraniectomy prevents severe dependency or death under age **60 years**. At age 61 or older, surgery increases survival without severe disability, though most survivors need bodily assistance. Decompressive posterior fossa craniectomy treats cerebellar infarcts >2 to 3 cm causing deterioration, brainstem compression, or hydrocephalus.
@@ -258,6 +278,15 @@ Atrial fibrillation requires anticoagulation once safe. Warfarin targeting an in
 Warfarin versus Aspirin in Reduced Cardiac Ejection Fraction (WARCEF) showed no net warfarin benefit for ejection fraction below 35%. WARSS likewise showed no overall warfarin benefit in noncardioembolic stroke. For embolic stroke of undetermined source (ESUS), anticoagulation lacks benefit. Both NAVIGATE ESUS (7,213 patients; rivaroxaban 15 mg) and the dabigatran ESUS trial raised bleeding without reducing stroke.
 
 Treat cerebral venous sinus thrombosis with early unfractionated or low-molecular-weight heparin, often even when baseline hemorrhage is present. Follow initial heparin with **3 to 6 months** of oral anticoagulation.
+
+**Algorithm — secondary antithrombotic selection by ischemic stroke mechanism (p. 971)**
+
+```flow
+Establish stroke or TIA etiology via brain and vessel imaging, ECG, prolonged rhythm monitoring, and selected echocardiography (p. 965)
+Cardioembolic source such as atrial fibrillation confirmed (p. 973)?
+yes: Start oral anticoagulation (DOAC or warfarin INR 2 to 3); avoid anticoagulation in infective endocarditis or left atrial myxoma (p. 973)
+no: Noncardioembolic stroke or TIA, give aspirin 50 to 325 mg daily or clopidogrel, or 21-day aspirin plus clopidogrel within 24 h for minor stroke or high-risk TIA; avoid long-term DAPT in lacunar stroke and routine anticoagulation in ESUS (p. 971, 973–974)
+```
 
 ### Vascular risk and stenosis
 

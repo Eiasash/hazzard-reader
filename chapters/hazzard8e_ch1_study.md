@@ -117,6 +117,15 @@ Mammalian TOR (mTOR) forms two complexes. Normally, mTOR complex 1 (mTORC1) bloc
 
 **Proteostasis** maintains protein translation, folding, repair, and turnover, while autophagy degrades damaged proteins and organelles in lysosomes. Intact autophagy is required for nearly all lifespan-extending interventions in invertebrates. In mice, overexpressing ATG5 extends lifespan and improves old-age neuromuscular and glucose function. Rapamycin and dwarf mutants also boost autophagy.
 
+**Pathway — insulin/IGF and mTOR regulation of stress resistance and autophagy (p. 11)**
+
+```flow
+Insulin/IGF and nutrient signals activate receptor -> AKT phosphorylates FoxO and mTORC1 promotes translation while inhibiting autophagy (p. 11)
+Is insulin/IGF or mTORC1 signaling downregulated by mutation, dietary restriction, or rapamycin (p. 11)?
+yes: Nuclear FoxO activates >100 stress-resistance and DNA-repair genes, autophagy rises, and multi-organ aging slows across species (p. 10)
+no: FoxO is exported from the nucleus and autophagy remains suppressed, favoring growth and rapid reproduction over longevity (p. 11)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=1#p8">Hazzard pp. 8–9</a>, <a href="?chapter=1#p11">11</a>.</p>
 
 ## Sirtuins
@@ -170,6 +179,15 @@ Critically shortened, uncapped telomeres trigger two distinct pathways (<a href=
 | Senescence (intact checkpoints) | DNA damage response induces permanent arrest and impairs mitochondrial function | Promotes bone marrow failure, pulmonary fibrosis, atherosclerosis, and hepatic cirrhosis |
 | Neoplasia (absent checkpoints such as p53) | Loss of checkpoint control leads to end-to-end chromosomal fusions | Drives genomic instability and malignant transformation |
 
+**Pathway — fate of critically shortened telomeres by checkpoint status (p. 14)**
+
+```flow
+Serial mitosis without telomerase or ROS damage (p. 14) -> TTAGGG telomere repeats erode to critical uncapping threshold (p. 14)
+Are checkpoint proteins such as p53 intact (p. 14)?
+yes: DNA damage response triggers permanent cell-cycle arrest (senescence) and mitochondrial dysfunction, promoting marrow failure, pulmonary fibrosis, atherosclerosis, and cirrhosis (p. 14)
+no: Uncapped telomeres undergo end-to-end chromosomal fusions, driving genomic instability and malignant transformation (p. 14)
+```
+
 Rodent telomere biology diverges from humans. Mice carry much longer telomeres that shorten faster across shorter lives. Telomerase-deficient mice develop skin ulcers, infertility, and lethal gut lesions rather than normal aging. Telomere attrition is unlikely to drive normal aging in rodents.
 
 ### Senescent cells and senolytics
@@ -221,6 +239,15 @@ The **Interventions Testing Program (ITP)** evaluates three to six agents yearly
 | 17-α-Estradiol | Nonfeminizing estrogen isoform | Increases male lifespan by 19% even when started in midlife; no benefit in females |
 | Nordihydroguaiaretic acid (NDGA) | Antioxidant and anti-inflammatory agent | Extends lifespan in males only |
 | High-glycine diet | Amino acid supplementation | Extends lifespan in both sexes |
+
+```chart
+type: bar
+title: Mouse lifespan extension in Interventions Testing Program drugs (%)
+Rapamycin, both sexes (up to) | 26% | p. 17
+Acarbose, males (smaller female gain) | 22% | p. 17
+17-alpha-estradiol, males only | 19% | p. 17
+Canagliflozin, males median only | 14% | p. 17
+```
 
 Rapamycin, acarbose, 17-α-estradiol, and low-methionine diets all extend mouse lifespan even when started well into the second third of life. Because ITP mice rarely develop diabetes and die mostly of cancer, acarbose and canagliflozin highlight transient glucose surges in aging. In older humans, the mTOR inhibitor everolimus improved influenza vaccine responses by about 20%.
 

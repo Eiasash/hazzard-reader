@@ -88,6 +88,8 @@ Constipation and resultant fecal impaction are common in both acutely and chroni
 
 Inflammation of the lower urinary tract may precipitate or exacerbate incontinence. Atrophic vaginitis and urethritis are common among older women (part of genitourinary syndrome of menopause), which can result in dysuria, urgency, frequency, and even incontinence (see Chapter 36, Gynecologic Disorders). Physical signs include patchy erythema and increased vascularity of the labia minora and vaginal epithelium, petechiae and friability, and urethral erythema often with an inflamed caruncle (dark or bright red epithelium usually at the inferior aspect of the urethra). Topical estrogen therapy may be helpful in older women with these findings (discussed further later in chapter). Acute urinary tract infection can precipitate or exacerbate incontinence. However, urine loss among older patients with *chronic* incontinence, especially frail nursing home residents, with otherwise asymptomatic bacteriuria (with or without pyuria) does not appear to improve with bacteriuria treatment. These patients, therefore, should not be treated with antibiotics because of the costs and risks unless the incontinence is new or acutely worsened.
 
+![Table 47-3: Reversible conditions that cause or contribute to urinary incontinence in older persons (p. 702)](hazzard8e_ch47_table47-3_p702.webp)
+
 **Table 47-3 — Reversible conditions that cause or contribute to urinary incontinence in older persons**  *(printed 702)*
 
 | Condition | Management |
@@ -124,6 +126,8 @@ Table 47-5 lists the clinical definitions and common causes of persistent urinar
 *Stress incontinence* is common in older women, especially in ambulatory clinic settings. The symptoms of stress incontinence are very specific: leakage coincident with increases in intra-abdominal pressure caused by coughing, sneezing, laughing, or exercising. Stress incontinence may be infrequent and involve very small amounts of urine. It may need no specific treatment in women who are not bothered by it; on the other hand, it may be so severe and/or bothersome that it renders the person housebound. Among women, it is most often associated with weakened supporting tissues, resulting in hypermobility of the bladder outlet and urethra and caused by lack of estrogen, obesity, previous vaginal deliveries, and/or surgery. Some women, generally those who have had previous lower urinary tract surgery, have intrinsic urethral weakness with failure of the urethra to fully close and prevent urine loss. These patients tend to have severe incontinence and occasionally have constant wetting. Stress incontinence is unusual in men, and it mainly occurs following transurethral interventions for benign prostatic conditions or after surgical or radiation therapy for lower urinary tract malignancy when the anatomic sphincters are damaged.
 
 *Urgency incontinence* can be caused by a variety of lower genitourinary and neurologic disorders (see Table 47-5). This type of incontinence is characterized by a sudden strong desire to void, accompanied by a fear of leakage, and followed by urine loss. The amount of urine lost can be large but varies depending on sphincter function and the ability of the patient to abort a bladder contraction. Urgency incontinence, when it occurs along with urinary urgency, daytime urinary frequency, and nocturia, has been called “*wet* overactive bladder.” Urgency incontinence is most often, but not always, associated with involuntary bladder contractions. Some patients have a poorly compliant bladder without involuntary contractions (eg, interstitial cystitis or following irradiation). A subgroup of older incontinent patients with detrusor hyperactivity also have impaired bladder contractility, emptying less than one-third of their bladder volume with involuntary contractions on urodynamic testing. These patients may be predisposed to significant urinary retention and may require training to learn to completely empty their bladder with voiding.
+
+![Table 47-4: Medications that can potentially affect continence (p. 703)](hazzard8e_ch47_table47-4_p703.webp)
 
 **Table 47-4 — Medications that can potentially affect continence**  *(printed 703)*
 
@@ -168,6 +172,8 @@ The objectives of the basic evaluation are threefold:
 
 3. To develop a management plan, which may include referral for further evaluation or a therapeutic trial of behavioral and/or pharmacologic therapy.
 
+![Table 47-5: Basic types and causes of persistent urinary incontinence (p. 704)](hazzard8e_ch47_table47-5_p704.webp)
+
 **Table 47-5 — Basic types and causes of persistent urinary incontinence**  *(printed 704)*
 
 | Type | Definition | Common causes |
@@ -189,6 +195,8 @@ The pelvic examination in women includes inspection for significant prolapse, si
 Special attention should be given to assessing mobility and mental status, because impairments may be either causing the incontinence or interacting with urologic and neurologic disorders to worsen the condition. Patients with nocturia or nocturnal incontinence should be examined for signs of congestive heart failure or venous insufficiency with edema.
 
 Urinalysis should be performed to look for evidence of infection, hematuria, and glucosuria. Clean urine specimens are often difficult to obtain from frail incontinent patients, but can be performed reliably without first resorting to in-and-out catheterization. For men who cannot void spontaneously, a condom-type catheter can be used after cleaning the penis to collect a specimen that accurately reflects bladder urine. While there is a clear relationship between acute symptomatic urinary tract infection and incontinence, the relationship between asymptomatic bacteriuria and incontinence is controversial. In nursing home populations, there is no benefit to treating bacteriuria in patients with chronic, stable incontinence. For patients in other settings, it is difficult to make clear recommendations. For the initial evaluation of incontinence among noninstitutionalized incontinent patients, it is reasonable to initially eradicate the bacteriuria to observe the effect on the incontinence.
+
+![Table 47-6: Components of the diagnostic evaluation of persistent urinary incontinencea (p. 705)](hazzard8e_ch47_table47-6_p705.webp)
 
 **Table 47-6 — Components of the diagnostic evaluation of persistent urinary incontinenceᵃ**  *(printed 705)*
 
@@ -285,6 +293,8 @@ To a large extent, the optimal treatment of persistent incontinence depends on i
 
 Many types of behavioral interventions are available for the management of urinary incontinence. These may be categorized as patient dependent (ie, require adequate <a id="p709"></a>**[p. 709]** function and motivation of the patient), in which the goal is to restore a normal pattern of voiding and continence, or caregiver dependent, which can be used for functionally disabled patients, in which the goal is to keep the patient and the environment dry. Table 47-10 summarizes these interventions. The patient-dependent interventions generally involve the patient’s continuous, self-monitoring use of a bladder diary record such as the one depicted in Figure 47-3. In several studies, behavioral therapies are equivalent to drug therapy, with approximately three-fourths of patients reporting improvement. Frequently, these behavioral interventions are the preferred treatment modality by patients.
 
+![Table 47-8: Treatment options for urinary incontinence in older adults (p. 709)](hazzard8e_ch47_table47-8_p709.webp)
+
 **Table 47-8 — Treatment options for urinary incontinence in older adults**  *(printed 709)*
 
 - *Behavioral Interventions* (see **Table 47-10**)
@@ -329,6 +339,8 @@ Many types of behavioral interventions are available for the management of urina
 - Indwelling
 
 <sub>Adapted with permission from Kane RL, Ouslander JG, Resnick B, et al. Essentials of Clinical Geriatrics. 8th ed. New York, NY: McGraw Hill; 2018.</sub>
+
+![Table 47-9: Primary treatments for different types of geriatric urinary incontinence (p. 709)](hazzard8e_ch47_table47-9_p709.webp)
 
 **Table 47-9 — Primary treatments for different types of geriatric urinary incontinence**  *(printed 709)*
 
@@ -401,6 +413,8 @@ Table 47-12 lists the drugs used to treat incontinence. In general, carefully se
 
 <a id="p712"></a>**[p. 712]**
 
+![Table 47-12: Drugs commonly used in the united states to treat urinary incontinence (p. 712)](hazzard8e_ch47_table47-12_p712.webp)
+
 **Table 47-12 — Drugs commonly used in the United States to treat urinary incontinence**  *(printed 712–713)*
 
 > *[sic — The p712 row labels Estring as estradiol acetate. Estring contains estradiol and releases approximately 7.5 micrograms daily for 90 days.]* [Estring prescribing information, Description](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=110b9865-5a07-4d45-b560-e89947f12600).
@@ -430,6 +444,8 @@ Table 47-12 lists the drugs used to treat incontinence. In general, carefully se
 | **Drugs for Stress Incontinenceᵇ** |  | Increase urethral smooth-muscle contraction |  |
 
 <a id="p713"></a>**[p. 713]**
+
+![Table 47-12 (continued): Drugs commonly used in the united states to treat urinary incontinence (p. 713)](hazzard8e_ch47_table47-12-continued_p713.webp)
 
 | Drugs | Dosages | Mechanisms of action | Potential adverse effects |
 |---|---|---|---|
@@ -494,6 +510,8 @@ Three basic types of catheters and catheterization procedures are used for the m
 
 Intermittent catheterization can help in the management of patients with urinary retention and overflow incontinence. The procedure can be carried out by either the patient or a caregiver and involves straight catheterization two to four or more times daily, depending on residual urine volumes. The goal is to keep residual urine volume generally less than approximately 300 to 400 mL. In the home setting, the catheter should be kept clean (but not necessarily sterile). Studies conducted largely among younger paraplegic patients show that this technique is practical and reduces the risk of symptomatic infection compared with the risk associated with chronic catheterization. The technique may be especially useful following removal of an indwelling catheter in a bladder-retraining protocol (see Table 47-11). However, older nursing home residents, especially men, may be difficult to catheterize. Anatomic abnormalities commonly found in the lower urinary tracts of older adults may increase the risk of infection because of repeated straight catheterizations. In addition, using this technique in an institutional setting, which may have an abundance of organisms relatively resistant to many commonly used antimicrobial agents, may yield an unacceptable risk of nosocomial infections. Using sterile catheter trays for these procedures would be very expensive. Thus, it may be extremely difficult to implement such a program in a typical nursing home setting.
 
+![Table 47-13: Indications for chronic indwelling catheter use (p. 715)](hazzard8e_ch47_table47-13_p715.webp)
+
 **Table 47-13 — Indications for chronic indwelling catheter use**  *(printed 715)*
 
 - Urinary retention that
@@ -544,6 +562,8 @@ Defecation, like urination, is a physiologic process that involves smooth and st
 <sub>Data from Gould CV, Umscheid CA, Agarwal RK, et al. Guideline for prevention of catheter-associated urinary tract infections 2009. Infect Control Hosp Epidemiol. 2010;31(4):319–326.</sub>
 
 > Current practice (not the book): in acute-care hospitals, insert indwelling catheters with aseptic technique and sterile equipment (clean technique belongs to intermittent catheterization at home, p715); consider intermittent catheterization or external male or female collection devices first; do not routinely use antimicrobial-coated catheters, screen catheterized patients for asymptomatic bacteriuria, irrigate, give systemic prophylaxis or change catheters routinely. [SHEA/IDSA/APIC CAUTI prevention update, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC11287483/).
+
+![Table 47-15: Causes of fecal incontinence (p. 716)](hazzard8e_ch47_table47-15_p716.webp)
 
 **Table 47-15 — Causes of fecal incontinence**  *(printed 716)*
 

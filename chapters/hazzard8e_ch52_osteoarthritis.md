@@ -60,6 +60,8 @@ The number of OA genetic risk loci has recently increased significantly through 
 
 OA has traditionally been classified as either primary (idiopathic) or secondary to known causes (**Table 52-1**). Primary OA most commonly affects the joints of the hands, knees, hips, spine, and feet. Nodal generalized OA is characterized by polyarticular finger involvement (distal interphalangeal [DIP], proximal interphalangeal [PIP], first carpometacarpal [CMC] joints) and a predisposition to OA of the knee, hip, and spine. It commonly affects middle-aged women with a strong family history of OA. Inflammation is being increasingly recognized as having a role in the pathophysiology of OA. Only a minority of OA patients have inflammatory symptoms, such as swelling and redness of the joints, however, and often these symptoms are mild and intermittent. Erosive OA is a variant that occurs when there is an additional erosive/inflammatory component, often involving the DIP and PIP joints of the hands. Other individuals may have a phenotype that indicates a larger role for mechanical factors in the pathophysiology. Secondary OA occurs when another disease or condition causes OA. Conditions that can lead to secondary OA include trauma; inflammatory arthritis (eg, septic arthritis, rheumatoid arthritis, seronegative spondyloarthropathy, gout); metabolic/endocrine disorders (eg, hemochromatosis, hyperparathyroidism); neuropathic disorders; and anatomical abnormalities.
 
+![Table 52-1: Secondary causes of osteoarthritis (p. 780)](hazzard8e_ch52_table52-1_p780.webp)
+
 **Table 52-1 — Secondary causes of osteoarthritis**
 
 - *Anatomical abnormalities*: Bone dysplasia, congenital hip dislocation

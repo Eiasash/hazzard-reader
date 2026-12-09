@@ -136,6 +136,14 @@ Unrelated readmissions affected 36% of patients (203 patients, 345 readmissions)
 
 One patient may meet multiple LOI criteria simultaneously. Composite LOI therefore cannot be summed from individual components and does not equal permanent nursing-home placement. The practical impact depends on baseline function, dependents relying on the patient, and temporary caregiver support.
 
+```chart
+type: line
+title: Loss of independence at hospital discharge by age group (%)
+Ages 65 to 74 years | 50% | p. 402
+Ages 75 to 84 years | 67% | p. 402
+Age 85 years and older | 84% | p. 402
+```
+
 ### Postoperative delirium
 
 **Delirium is the most common surgical complication in older adults, affecting up to 50% postoperatively.** Despite its frequency, delirium remains underrecognized and undertreated. Delirium carries a two- to fivefold higher risk of major complications and a threefold higher risk of institutional discharge.
@@ -165,6 +173,14 @@ Postoperative delirium and postoperative cognitive dysfunction (POCD) share risk
 The Postoperative Cognitive Dysfunction in Elderly Cancer patients (PICNIC) study tested 219 adults aged 65 years or older. Cognitive testing occurred 2 weeks preoperatively and 3 months postoperatively. At 3 months, 12% (26) had cognitive decline, 53% (117) improved, and 10% experienced delirium.
 
 **Decline occurred in 18% of patients older than 75 years or having major surgery (anesthesia over 210 minutes).** That rate rose to 37% among patients with lower preoperative Mini-Mental State Examination (MMSE) scores.
+
+```chart
+type: bar
+title: 3-month postoperative cognitive decline in PICNIC cancer cohort (%)
+All older surgical patients (age >= 65 yr) | 12% | p. 402
+Age > 75 yr or anesthesia > 210 min | 18% | p. 402
+Plus lower preoperative MMSE score | 37% | p. 402
+```
 
 ### Quality of life after cancer surgery
 
@@ -213,6 +229,15 @@ These factors forecast four postoperative outcomes to guide shared decision-maki
 | Initial evaluation (5Ms) | Matters most, Mobility, Medication, Multicomplexity, and Mind; assesses frailty, risk, caregivers, QOL, and goals |
 | Personalized plan | Interdisciplinary consults and preoperative optimization prior to anesthesia and surgery |
 | Postoperative continuity | Inpatient and outpatient geriatric co-management plus longitudinal follow-up targeting functional recovery |
+
+**Algorithm — personalized geriatric surgical care pathway (p. 403–404)**
+
+```flow
+Profile patient vulnerabilities including frailty, cognition, multimorbidity, polypharmacy, sensory loss, and isolation (p. 403) -> Perform initial 5Ms evaluation with frailty, geriatric risk calculation, caregivers, quality of life, and goals (p. 403)
+Proceed with surgery based on what matters most to the patient (p. 403–404)?
+yes: Preoperative interdisciplinary optimization, surgery, inpatient and outpatient geriatric co-management, and longitudinal functional recovery follow-up (p. 401, 403)
+no: Pursue nonoperative care, symptom relief, or palliative care aligned with patient priorities (p. 404)
+```
 
 ### Aligning surgery with what matters most
 

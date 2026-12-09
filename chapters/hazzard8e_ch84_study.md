@@ -175,6 +175,18 @@ Fecal microbiota transplantation works well after a failed **6- to 8-week** vanc
 - Moderate disease unresponsive after 1 week.
 - Severe disease unresponsive within 48 hours.
 
+**Algorithm — treatment and recurrence management of C. difficile colitis (p. 1304–1305)**
+
+```flow
+Stop offending antibiotics whenever possible and confirm C. difficile colitis (p. 1305)
+Severe or fulminant disease (very ill, hypotension, shock, ileus, or toxic megacolon) (p. 1304, p. 1305)?
+yes: Give oral vancomycin 500 mg QID plus IV metronidazole 500 mg q8h (use vancomycin retention enema if oral route unavailable; never IV vancomycin) (p. 1305)
+no: Give oral vancomycin 125 mg QID or oral fidaxomicin 200 mg BID for 10 days (higher older-adult failure with metronidazole) (p. 1305)
+Recurrent colitis (relapse usually within 28 days) or refractory infection (p. 1305)?
+yes: Retreat first recurrence with initial antibiotic, use prolonged vancomycin taper for second relapse, and consider fecal microbiota transplantation if taper fails or severe disease is refractory (p. 1305)
+no: Complete 10-day course and avoid reflexive antibiotics or unproven probiotics (p. 1304, p. 1305)
+```
+
 Hazzard presents bezlotoxumab, a monoclonal antibody against toxin B, for refractory infection. Clinical experience in older adults remains limited.
 
 > Current practice (not the book): Offer fecal microbiota-based therapy after a second recurrence, avoiding it in severely immunocompromised adults. Use only conventional transplantation for refractory fulminant disease.
@@ -257,6 +269,13 @@ For refractory, fulminant, steroid-dependent, or dysplastic UC, **total proctoco
 
 Long-standing colonic IBD triples early and missed colorectal cancer (CRC) compared with non-IBD peers. Crohn colitis carries risk equal to extensive UC. In UC, cumulative CRC risk rises from **2% after 10 years to 18% after 30 years**. Current estimates place colitis cancer risk at 1.5 to 2 times the general population.
 
+```chart
+type: line
+title: Cumulative colorectal cancer risk in ulcerative colitis (%)
+After 10 years of disease | 2% | p. 1309
+After 30 years of disease | 18% | p. 1309
+```
+
 Perform surveillance colonoscopy with random pancolonic biopsies **every 1 to 3 years**, starting 8 to 10 years after onset. Dysplasia or carcinoma prompts consideration of proctocolectomy. A normal exam does not reset the clock; repeat surveillance within 1 to 3 years. No fixed upper age stops IBD surveillance, which continues until life expectancy falls below 10 years.
 
 > Current practice (not the book): Perform annual or biennial surveillance starting 8 to 10 years after extensive colitis, or 12 to 15 years after proctosigmoiditis. Prefer chromoendoscopy in high-risk patients such as primary sclerosing cholangitis.
@@ -335,6 +354,15 @@ For refractory cases, Hazzard recommends the cholinesterase inhibitor **neostigm
 > Current practice (not the book): Wait up to 72 hours of conservative failure and exclude mechanical obstruction. Then give neostigmine 2 mg intravenously over 3 to 5 minutes with cardiac monitoring and atropine ready.
 
 Patients failing medical therapy may undergo careful colonoscopic decompression without excess air insufflation, or surgical cecostomy. Prognosis remains guarded, with in-hospital mortality approaching **30%**, largely from underlying illness. Colonic perforation occurred in 3% of cases in one series.
+
+**Algorithm — acute colonic pseudo-obstruction (Ogilvie syndrome) management (p. 1310–1311)**
+
+```flow
+Postoperative or severely ill older adult with marked abdominal distention and colonic dilation on radiograph (p. 1310) -> Exclude mechanical obstruction (volvulus, tumor, stricture, impaction; note rectal gas) and measure cecal diameter (≥12 cm defines megacolon) (p. 1310) -> Start conservative therapy: bowel rest, IV hydration, stop offending drugs, correct hypoxemia, hypovolemia, and electrolyte deficits (p. 1311)
+Colonic dilation persists despite conservative therapy (p. 1311)?
+yes: Give neostigmine 1-2 mg IV or SC if no absolute contraindications (repeat once if needed), then careful colonoscopic decompression or surgical cecostomy if still refractory (p. 1311)
+no: Continue conservative support and treat underlying illness (most recover, though overall in-hospital mortality approaches 30%) (p. 1311)
+```
 
 <p class="section-sources">Sources: <a href="?chapter=84#p1310">Hazzard p. 1310–1311</a>; Harrison 22e p. 2487, 2593; American Society for Gastrointestinal Endoscopy (ASGE) Guideline (2020).</p>
 

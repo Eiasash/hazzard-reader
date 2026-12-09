@@ -33,6 +33,13 @@ Somatic mutations accumulate in long-lived HSCs. Rare leukemia-driver mutations 
 
 CHIP prevalence rises sharply with age, reaching 15% in the 70s and 20% in the 90s. This parallels older median diagnosis ages for AML (65 years) and MDS (70 years). The top mutated genes are *DNMT3A*, *TET2*, and *ASXL1*. They regulate chromatin epigenetics, yet most CHIP never progresses to MDS or AML.
 
+```chart
+type: line
+title: Clonal hematopoiesis (CHIP) prevalence across older decades (%)
+Adults in their 70s | 15% | p. 1475
+Adults in their 90s | 20% | p. 1475
+```
+
 > **Current practice (not the book):** WHO 2022 defines CHIP by myeloid driver mutations without cytopenia. Variant allele fraction (VAF) must be ≥2%, or ≥4% for X-linked genes in males. Clonal cytopenia of undetermined significance (CCUS) applies when unexplained cytopenia coexists.
 
 ### Myeloid skewing and immunosenescence
@@ -203,6 +210,15 @@ Reticulocytes measure marrow output, whereas MCV reflects average cell size. MCV
 
 **Never omit nutritional testing simply because CKD is present.** Check MMA and homocysteine when vitamin B12 levels (normal 160–1000 pg/mL) are borderline. Note that MMA is also elevated in renal failure.
 
+**Algorithm — tiered diagnostic workup of anemia in older adults (p. 1480)**
+
+```flow
+Confirm anemia (Hb <13 g/dL men, <12 g/dL women); do not attribute to normal aging alone (p. 1479) -> Tier 1 labs: CBC with differential, reticulocytes, ferritin, iron studies, creatinine, B12, RBC folate, thyroid and liver tests (p. 1480)
+Underlying cause identified on Tier 1 testing (p. 1480)?
+yes: Treat iron, nutritional, renal, inflammatory, thyroid, or liver cause (p. 1480)
+no: Tier 2 labs: EPO, copper, zinc, CRP, LDH, haptoglobin, serum electrophoresis; mandatory bone marrow biopsy if MDS or leukemia suspected (p. 1480)
+```
+
 > **Current practice (not the book):** Diagnose iron deficiency at ferritin <45 ng/mL, or <100 ng/mL (TSAT <20%) in inflammation. Perform bidirectional gastrointestinal endoscopy for new IDA in older adults. Use oral vitamin B12 (1000–2000 µg/day) even in pernicious anemia.
 
 ### Management
@@ -228,6 +244,15 @@ Conversely, monitor an asymptomatic older man with stable CKD. With creatinine 2
 ### Red-cell transfusion
 
 Blood transfusion is the most effective therapy for acute symptomatic anemia. Association for the Advancement of Blood & Biotherapies (AABB) thresholds are **7 g/dL generally** and 8 g/dL for end-organ ischemia. Always individualize transfusion targets. In asymptomatic chronic hemolytic anemia at hemoglobin 6 g/dL, targeting 7 g/dL adds transfusions without improving quality of life.
+
+```chart
+type: bar
+title: Key hemoglobin diagnostic and transfusion thresholds (g/dL)
+WHO anemia cutoff in men (below) | 13 | p. 1479
+WHO anemia cutoff in women (below) | 12 | p. 1479
+AABB transfusion cutoff with end-organ ischemia | 8 | p. 1480
+AABB transfusion cutoff in general population | 7 | p. 1480
+```
 
 > **Current practice (not the book):** AABB 2023 recommends <7 g/dL generally. Cutoffs are <7.5 g/dL for cardiac surgery and <8 g/dL for orthopedic surgery or CVD. AABB 2025 conditionally suggests <10 g/dL in acute myocardial infarction (AMI).
 

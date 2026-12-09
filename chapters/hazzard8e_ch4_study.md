@@ -73,6 +73,15 @@ Loneliness carries broad medical and psychiatric morbidity. Population studies l
 
 Ask who listens, who helps in a crisis, and whom the patient supports. Also check whether current contact feels sufficient.
 
+**Algorithm — evaluating a shrinking social network and loneliness (p. 68)**
+
+```flow
+Assess social network size, contact frequency, and reciprocity of support (p. 68) -> Ask whether current relationships feel emotionally satisfying and dependable (p. 68)
+Perceived social isolation or unmet support needs (p. 68)?
+yes: Address sensory or mobility barriers, expand social support, and consider CBT for maladaptive social cognition (p. 68)
+no: Recognize adaptive socioemotional selectivity prioritizing close familiar ties (p. 68)
+```
+
 ### Network size and family support
 
 Perceived time remaining also shapes network size. When time feels limited, people prioritize close companions over new contacts. Ask whether a smaller network reflects deliberate choice or barriers like lost transport or illness. A patient blocked by inaccessible transport needs very different help from someone choosing quiet time with a spouse.
@@ -137,6 +146,14 @@ Tables 4-2 and 4-3 examine the Women's Health and Aging Study I. It followed ove
 | ADL difficulty, no help | 16% | Purpose 75%; helplessness 6.8% |
 | ADL difficulty, personal assistance | 29% | Purpose 72%; 75% satisfied with help received; 56% with help given; 51% with variety; helplessness 20% |
 
+```chart
+type: bar
+title: High depressive symptoms (GDS > 13) by disability level in WHAS-I (%)
+Moderate disability (IADL only, no ADL) | 13% | p. 73
+ADL difficulty without personal help | 16% | p. 73
+ADL difficulty with personal assistance | 29% | p. 73
+```
+
 These findings guide clinical conversations without assuming a patient's inner state from a disability score. A patient with fewer chances to help others may still feel satisfied with support received. Under selection, optimization, and compensation, someone unable to walk to a site can mentor using adapted transport. The valued goal persists even when the method changes.
 
 ### Aging in place and environments that make participation possible
@@ -170,6 +187,15 @@ Communication barriers, not apathy, often limit participation in medical decisio
 Health-related quality of life measures illness limitations, whereas **valuation of life** reflects ongoing attachment to living. Someone with worsening mobility or dependence can still deeply value relationships, beliefs, or future family milestones. Never infer how much life is valued from an impairment count alone. Separate how a treatment changes function from whether that trade-off fits what makes life worthwhile.
 
 Advance planning clarifies values, surrogate decision-makers, preferred care settings, and acceptable treatment burdens before a crisis. Dignity therapy complements this through guided reflection on meaningful achievements that can be shared with family. It addresses legacy and existential distress rather than documenting medical orders. A patient may benefit from advance planning, dignity therapy, both, or neither depending on their wishes.
+
+**Algorithm — supporting medical decision-making and goals of care (p. 78–80)**
+
+```flow
+Check sensory, physical, and cognitive barriers to understanding health information (p. 78) -> Confirm the patient feels informed and clarify desired level of participation (p. 78)
+Severe distress or wish to hasten dying present (p. 79)?
+yes: Separate treatable depression from impaired valuation of life and existential distress, and consider dignity therapy in life-limiting illness (p. 80)
+no: Align care with health-related quality of life, valuation of life, and advance care planning preferences (p. 80)
+```
 
 During comprehensive geriatric assessment, link psychosocial history directly to the presenting problem. Document reliable helpers, caregiver limits, and patient priorities so findings guide usable interventions. Use the presenting problem to focus targeted questions:
 - **Unintentional weight loss:** screen grief, poverty, isolation, shopping and cooking ability, substance use, and depressive symptoms plus physical disease
