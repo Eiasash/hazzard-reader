@@ -330,12 +330,6 @@ body #mcqViewport .mistake-foot>a.mistake-redo-link {
 #mcqViewport .mistake-sources li {margin:0}
 #mcqViewport .mistake-sources>summary {min-height:44px;align-content:center}
 body #mcqViewport .mistake-sources a[data-card-passage] {font:inherit}
-@media(max-width:640px) {
-  body:has(#mcqViewport:not([hidden]) .mistake-card) #fastScroll {display:none}
-  #mcqViewport .mistake-rule .table-content-scroll {overflow:visible}
-  #mcqViewport .mistake-card table,
-  #mcqViewport .mistake-card :is(thead,tbody,tr,th,td) {display:block;min-inline-size:0}
-  #mcqViewport .mistake-card tr {border-block-end:1px solid var(--rule);padding:5px 0}
-  #mcqViewport .mistake-card :is(th,td) {padding:1px 4px;border:0}
-  #mcqViewport .mistake-card td:first-child {font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-}
+ @media(width < 700px) {
+   body:has(#mcqViewport:not([hidden]) .mistake-card) #fastScroll {display:none}
+ }
