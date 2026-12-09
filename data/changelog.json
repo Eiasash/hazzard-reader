@@ -2,39 +2,45 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v577",
+      "date": "2026-12-09",
+      "changes": [
+        "Choose Revision, Summary, Book or Questions in one tap, and find saved passages by chapter."
+      ]
+    },
+    {
       "version": "v576",
       "date": "2026-12-09",
       "changes": [
-        "Audited all 159 review-pool explanations against cited Hazzard 8e, Harrison 22e, guideline, and Israeli law pages, softening unsupported absolutes (starting with Dec 2021 Q82) and correcting 5 number/threshold wording slips across 73 items."
+        "Past-exam and practice explanations now give clearer thresholds and say when an answer has exceptions."
       ]
     },
     {
       "version": "v575",
       "date": "2026-12-09",
       "changes": [
-        "Questions now have one explanation, Review later and Note. Home, summaries and Progress are simpler to read."
+        "Questions show one explanation, with Review later and Note beside it."
       ]
     },
     {
       "version": "v574",
       "date": "2026-12-09",
       "changes": [
-        "Added source-cited Israeli context sections (QICH 2025, State Comptroller 2026, MoH circulars, ICDC registries, and Israeli clinical cohorts) to 11 study pages: Chapters 19, 20, 24, 25, 63, 64, 69, 82, 84, 86, and 106."
+        "Eleven chapter summaries now include evidence from Israeli clinics, hospitals and national reports."
       ]
     },
     {
       "version": "v573",
       "date": "2026-12-09",
       "changes": [
-        "Rewrote 159 review-pool explanations (119 past-exam and 40 practice items; 141 English, 18 Hebrew) to the teaching standard against primary sources, with verified citations, clinical distractor rationales, key notes for book discrepancies, and guideline current-practice updates.",
-        "Expanded all 27 thin Cram panels to the long Chapter 59 format with term-anchored memory hooks, spelled-out abbreviations, verified Hazzard 8e page ties, and matching Study-page coverage."
+        "More questions explain each choice, and more chapters have detailed memory hooks."
       ]
     },
     {
       "version": "v572",
       "date": "2026-12-09",
       "changes": [
-        "Settings opens its main page, and Back and Forward restore the page shown in the address bar."
+        "Back and Forward return you to the page you were using."
       ]
     },
     {
@@ -48,32 +54,28 @@
       "version": "v570",
       "date": "2026-12-09",
       "changes": [
-        "Improved summary and highlight spacing, Hebrew labels and diagrams, past-exam review, flashcard navigation and the notebook."
+        "Hebrew labels, diagrams and answer review are easier to read."
       ]
     },
     {
       "version": "v569",
       "date": "2026-12-09",
       "changes": [
-        "Updated the Chapter 39 hyponatremia flowchart and table to match printed pp. 586–587 (distinguishing mild asymptomatic hyponatremia from severe symptomatic emergency hypertonic saline ± loop diuretic therapy) and aligned treatment option ordering across six flowcharts.",
-        "Converted all 19 categorical line charts (age groups, PSA bands, condition counts, scores, stages, and cutoffs) to bar charts with short category labels while keeping the 5 longitudinal time-axis line charts.",
-        "Merged 135 non-step '->' reason/label boxes into single boxes across 49 Study chapters and replaced 330 plain-text ASCII symbols ('->', '<-', '+/-', '<=', '>=') with Unicode symbols across Study pages, diagrams, memory aids, and law/article cards."
+        "The hyponatremia diagram and table now distinguish mild cases from emergencies."
       ]
     },
     {
       "version": "v568",
       "date": "2026-12-09",
       "changes": [
-        "Fixed Hebrew source locators on Israeli law cards (including removing the English word 'attached' from circular-20-2009) and reconciled accessible study-source-link labels with visible section numbers.",
-        "Rewrote the Chapter 53 Hip Fractures flowchart as a fracture-type decision from pp. 794–795 and swept all 239 study flowcharts, fixing 39 flowcharts across 22 chapters where alternatives were chained sequentially or branches reconverged falsely."
+        "Hebrew citations on Israeli law cards are easier to follow."
       ]
     },
     {
       "version": "v567",
       "date": "2026-12-09",
       "changes": [
-        "Standardized page citations to (p. 935) and (pp. 935–936) across all graded flashcards, Study recall answers, and Key numbers sections.",
-        "Explicitly labeled 30 calculated or metric/SI-converted values across 19 Key numbers tables (including Pressure Injuries 60-kg protein range and wound-lavage pressure) as calculated so readers know not to search for them verbatim on the book page."
+        "Standardized page citations to (p. 935) and (pp. 935–936) across all graded flashcards, Study recall answers, and Key numbers sections."
       ]
     },
     {
@@ -87,9 +89,7 @@
       "version": "v565",
       "date": "2026-12-09",
       "changes": [
-        "Added 234 study diagrams (156 flowcharts/timelines and 78 numeric charts) across all 79 remaining chapters so every Study chapter (109/109) now includes verified visuals.",
-        "Replaced the prose AGS Beers 2023 card on Required articles with a 4-column, 74-row drug table while keeping the concise exam card link.",
-        "Added 41 upright Hazzard 8e book table crops across 11 Book chapters and 7 top-yield Study pages, and refined flowchart branch logic across 15 study diagrams."
+        "Added 234 study diagrams (156 flowcharts/timelines and 78 numeric charts) across all 79 remaining chapters so every Study chapter (109/109) now includes verified visuals."
       ]
     },
     {
@@ -110,9 +110,7 @@
       "version": "v562",
       "date": "2026-12-09",
       "changes": [
-        "Exam-weighted Key numbers tables across all 36 top-yield chapters, cell-verified comparison tables (Braden vs Norton, Parkinson-plus, CAM/4AT, diabetes targets, falls evidence), and 714 Full-summary table captions.",
-        "Added 67 diagnostic/treatment flowcharts and timelines, 42 numeric comparison charts, 6 upright Hazzard book table crops (Tables 58-1, 58-3, 61-4, 46-1, 60-4 DICE, 60-6), and 22 own-wording Ham's 8e summary visuals alongside 3-column Ham's comparison tables.",
-        "Converted AGS Beers 2023 to a 4-column table, shortened all 1,001 memory-hook titles to 2–4 words, fixed drug capitalisation (Amphotericin B), polished all 3,194 active MCQ explanations with short content option labels and page-cited clinical-why keyed lines, and cleaned leaking builder notes across Book text."
+        "The 36 highest-yield chapters now have tables of key numbers."
       ]
     },
     {
@@ -147,7 +145,7 @@
       "version": "v557",
       "date": "2026-12-09",
       "changes": [
-        "Read shorter summaries, create a test, and review your performance by topic. Highlights stay with their saved text when chapters change."
+        "Read shorter summaries, create a test, and review your performance by topic."
       ]
     },
     {
@@ -168,281 +166,280 @@
       "version": "v554",
       "date": "2026-12-08",
       "changes": [
-        "Start today daily session (due reviews plus untried past-paper questions by exam yield) and Weak concepts mistake cards"
+        "Start today daily session (due reviews plus untried past-paper questions by exam yield) and Weak concepts mistake cards."
       ]
     },
     {
       "version": "v553",
       "date": "2026-12-08",
       "changes": [
-        "Faster first open on phone, Android abbreviation tap/drag/Back-return fixes, and upgraded explanations for weak, Subspecialty, and 2023–2026 Basic exam questions"
+        "Faster first open on phone, Android abbreviation tap/drag/Back-return fixes, and upgraded explanations for weak, Subspecialty, and 2023–2026 Basic exam questions."
       ]
     },
     {
       "version": "v552",
       "date": "2026-12-08",
       "changes": [
-        "Site-wide Israeli data update, US-only data removed (including Ham’s 8e notes), first-use abbreviation links, Hebrew/RTL fixes, Study/Cram and question-bank cleanup"
+        "Site-wide Israeli data update, US-only data removed (including Ham’s 8e notes), first-use abbreviation links, Hebrew/RTL fixes, Study/Cram and question-bank cleanup."
       ]
     },
     {
       "version": "v551",
       "date": "2026-12-08",
       "changes": [
-        "Study pages: Test yourself is now always the last section (Ham’s notes show before the Israel block)",
-        "Surgical Quality and Outcomes: US registry loss-of-independence and length-of-stay figures removed"
+        "Study pages: Test yourself is now always the last section (Ham’s notes show before the Israel block)."
       ]
     },
     {
       "version": "v550",
       "date": "2026-12-08",
       "changes": [
-        "Constipation: US study symptom rates removed; Thyroid: USPSTF Grade I shown as insufficient evidence"
+        "Constipation: US study symptom rates removed; Thyroid: USPSTF Grade I shown as insufficient evidence."
       ]
     },
     {
       "version": "v549",
       "date": "2026-12-08",
       "changes": [
-        "Surgical Quality and Outcomes: US registry risk multipliers removed from Study and Cram"
+        "Surgical Quality and Outcomes: US registry risk multipliers removed from Study and Cram."
       ]
     },
     {
       "version": "v548",
       "date": "2026-12-08",
       "changes": [
-        "Study pages (v2), full Cram panels, and practice explanations: Age-Friendly Care, Geriatrics Around the World, The Patient Perspective, Surgical Quality and Outcomes, and Managing the Care of Patients with Multiple Chronic Conditions"
+        "More chapters, including Age-Friendly Care, now have fuller summaries and memory hooks."
       ]
     },
     {
       "version": "v547",
       "date": "2026-12-08",
       "changes": [
-        "Study flow rewrite, 15 recall checks, and updated Cram panels for Syncope and Dizziness, Back Pain and Spinal Stenosis, Influenza, COVID-19, and Other Respiratory Viruses, Cancer and Aging: General Principles, and Aging of the Kidney"
+        "Syncope, back pain and other chapters now have short recall questions and revised summaries."
       ]
     },
     {
       "version": "v546",
       "date": "2026-12-08",
       "changes": [
-        "Study pages (v2 format), Key numbers, and full Cram panels updated for Chapters 81 (COPD), 97 (Non-Thyroid Endocrine), 80 (Respiratory Aging and IPF), 79 (Hypertension), and 31 (Disorders of Swallowing)"
+        "Chapters on COPD, hypertension and other conditions now have updated summaries and key numbers."
       ]
     },
     {
       "version": "v545",
       "date": "2026-12-08",
       "changes": [
-        "Study pages and Cram updated to v2: Institutional Long-Term and Post-Acute Care (ch 16), Value-Based Care (ch 19), Social Workers (ch 20), Integrative Medicine (ch 24), Chronic Disease Self-Management (ch 25), The Aging Brain (ch 56), and Hepatic, Pancreatic, and Biliary Diseases (ch 86)"
+        "The summaries of long-term care, social work and related chapters have been revised."
       ]
     },
     {
       "version": "v544",
       "date": "2026-12-08",
       "changes": [
-        "Study and Quick revision flow rewrite with 15-item recall drills: Pressure Injuries, Rehabilitation, Major Depression, Incontinence, Pain Management"
+        "Study and Quick revision flow rewrite with 15-item recall drills: Pressure Injuries, Rehabilitation, Major Depression, Incontinence, Pain Management."
       ]
     },
     {
       "version": "v543",
       "date": "2026-12-08",
       "changes": [
-        "Study pages (v2 format), Key numbers, and Cram panels: Thyroid Diseases, Valvular Heart Disease, Constipation, Cardiac Arrhythmias, and Osteoarthritis"
+        "Study pages (v2 format), Key numbers, and Cram panels: Thyroid Diseases, Valvular Heart Disease, Constipation, Cardiac Arrhythmias, and Osteoarthritis."
       ]
     },
     {
       "version": "v542",
       "date": "2026-12-08",
       "changes": [
-        "New Study layout, Key numbers, Cram panels and updated facts for Israel Law & Brookdale, Other Neurodegenerative Disorders, Cognitive Changes in Aging, and Muscle Aging and Sarcopenia"
+        "New Study layout, Key numbers, Cram panels and updated facts for Israel Law & Brookdale, Other Neurodegenerative Disorders, Cognitive Changes in Aging, and Muscle Aging and Sarcopenia."
       ]
     },
     {
       "version": "v541",
       "date": "2026-12-08",
       "changes": [
-        "Explanations rewritten to teach: Substance Use and Disorders, Transitions of Care, Effective Communication Strategies For Patients with Serious Illness, and Sexuality, Sexual Function, and the Aging Woman"
+        "Answer explanations have been revised for substance use, transitions of care and communication."
       ]
     },
     {
       "version": "v540",
       "date": "2026-12-08",
       "changes": [
-        "Explanations rewritten to teach: Anesthesia, Oral Health, General Topics in Geriatric Psychiatry, and Assessment of Decisional Capacity and Competencies"
+        "Revised answer explanations cover Anesthesia, Oral Health, General Topics in Geriatric Psychiatry, and Assessment of Decisional Capacity and Competencies."
       ]
     },
     {
       "version": "v539",
       "date": "2026-12-08",
       "changes": [
-        "Study pages, Quick revision, and Key numbers updated to the v2 format: Diabetes Mellitus, Medication Prescribing and De-Prescribing, Heart Failure, Decision Making and Advance Care Planning, and Community-Based Long-Term Services and Support"
+        "Diabetes, prescribing and heart failure now have revised summaries and key numbers."
       ]
     },
     {
       "version": "v538",
       "date": "2026-12-08",
       "changes": [
-        "Study pages and Quick revision rewritten into one fluid teaching flow: Biology of Aging and Longevity; Kidney Diseases; Hip Fractures; Perioperative Care: Evaluation and Management; Osteoporosis; Sleep Disorders"
+        "The summaries of aging biology, kidney disease and hip fractures now follow the clinical topics."
       ]
     },
     {
       "version": "v537",
       "date": "2026-12-08",
       "changes": [
-        "Study pages and Quick revision rewritten into one teaching flow: Dementia Including Alzheimer Disease, Delirium, Parkinson Disease and Related Disorders, Frailty, Falls, Behavioral Symptoms of Dementia and Psychoactive Drug Therapy"
+        "The summaries of dementia, delirium, Parkinson disease and frailty are easier to read in sequence."
       ]
     },
     {
       "version": "v536",
       "date": "2026-12-08",
       "changes": [
-        "Study v2 layout, Key numbers, and full Cram panels for Palliative Care, Rheumatoid Arthritis & Autoimmune Diseases, Infection & Antimicrobials, and Pneumonia & Tuberculosis"
+        "Study v2 layout, Key numbers, and full Cram panels for Palliative Care, Rheumatoid Arthritis & Autoimmune Diseases, Infection & Antimicrobials, and Pneumonia & Tuberculosis."
       ]
     },
     {
       "version": "v535",
       "date": "2026-12-08",
       "changes": [
-        "Past-exam lists shown on all Study pages (matching Read per sitting), unified past-exam share ranking for untried chapters, larger inline table/figure links, official chapter/reference moves, STOPP v3 key note on May 2024 Q38, and Ch. 106/108 trial and cohort corrections"
+        "Chapter summaries show the past exams that asked about them."
       ]
     },
     {
       "version": "v534",
       "date": "2026-12-08",
       "changes": [
-        "Explanations rewritten to teach: Sexuality, Sexual Function, and the Aging Man; Applied Clinical Geroscience; Therapeutic Exercise; Models of Hospital and Outpatient Care"
+        "Revised answer explanations cover Sexuality, Sexual Function, and the Aging Man, Applied Clinical Geroscience, Therapeutic Exercise, Models of Hospital and Outpatient Care."
       ]
     },
     {
       "version": "v533",
       "date": "2026-12-08",
       "changes": [
-        "Explanations rewritten to teach: Traumatic Brain Injury and Chronic Traumatic Encephalopathy; Aging of the Gastrointestinal System and Selected Lower GI Disorders; Upper Gastrointestinal Disorders; Gynecologic Disorders"
+        "Revised answer explanations cover brain injury and gastrointestinal disorders."
       ]
     },
     {
       "version": "v532",
       "date": "2026-12-08",
       "changes": [
-        "Explanations rewritten to teach: Mobility Assessment and Management, Low Vision: Assessment and Rehabilitation, Lung Cancer, and Palliative Care Across Care Settings"
+        "Revised answer explanations cover Mobility Assessment and Management, Low Vision: Assessment and Rehabilitation, Lung Cancer, and Palliative Care Across Care Settings."
       ]
     },
     {
       "version": "v531",
       "date": "2026-12-08",
       "changes": [
-        "Fixes from the second full audit: safer doses and warnings in the Ham’s notes, Study, Quick revision and explanations, corrected facts and links, accessibility and layout fixes"
+        "Fixes from the second full audit: safer doses and warnings in the Ham’s notes, Study, Quick revision and explanations, corrected facts and links, accessibility and layout fixes."
       ]
     },
     {
       "version": "v530",
       "date": "2026-12-08",
       "changes": [
-        "Explanations rewritten to teach: Elder Mistreatment; Principles of Geriatric Assessment; Management of Common Nonpain Symptoms; Fibromyalgia and Myofascial Pain Syndromes"
+        "Revised answer explanations cover Elder Mistreatment, Principles of Geriatric Assessment, Management of Common Nonpain Symptoms, Fibromyalgia and Myofascial Pain Syndromes."
       ]
     },
     {
       "version": "v529",
       "date": "2026-12-08",
       "changes": [
-        "Explanations rewritten to teach: Prostate Cancer; Breast Disease; Mental Status and Neurologic Examination; Other Viruses: Human Immunodeficiency Virus Infection and Herpes Zoster"
+        "Revised answer explanations cover Prostate Cancer, Breast Disease, Mental Status and Neurologic Examination, Other Viruses: Human Immunodeficiency Virus Infection and Herpes Zoster."
       ]
     },
     {
       "version": "v528",
       "date": "2026-12-08",
       "changes": [
-        "Explanations rewritten to teach: Coagulation Disorders, The Aging Cardiovascular System, Skin Cancer, and Aging of the Hematopoietic System and Anemia"
+        "Revised answer explanations cover Coagulation Disorders, The Aging Cardiovascular System, Skin Cancer, and Aging of the Hematopoietic System and Anemia."
       ]
     },
     {
       "version": "v527",
       "date": "2026-12-08",
       "changes": [
-        "Explanations rewritten to teach: Nutrition Disorders, Obesity, and Enteral/Parenteral Alimentation; Gastrointestinal Malignancies; Systems Physiology of Aging and Selected Disorders of Homeostasis; Benign Prostate Disorders"
+        "Revised answer explanations cover nutrition, gastrointestinal cancers and the physiology of aging."
       ]
     },
     {
       "version": "v526",
       "date": "2026-12-08",
       "changes": [
-        "Explanations rewritten to teach: Aging of the Kidney; Urinary Tract Infections; Influenza, COVID-19, and Other Respiratory Viruses; Legal Issues"
+        "Revised answer explanations cover Aging of the Kidney, Urinary Tract Infections, Influenza, COVID-19, and Other Respiratory Viruses, Legal Issues."
       ]
     },
     {
       "version": "v525",
       "date": "2026-12-08",
       "changes": [
-        "Fixes from the first full audit: safer drug doses and current-practice notes, clearer answer keys, Study page order, accessibility and layout fixes; highlights on private-pack questions stay out of backup files"
+        "Drug doses and current-practice notes are clearer in the summaries and answers."
       ]
     },
     {
       "version": "v524",
       "date": "2026-12-08",
       "changes": [
-        "Explanations rewritten to teach: Coronary Heart Disease and Dyslipidemia, Back Pain and Spinal Stenosis, Peripheral Vascular Disease, and Myopathies, Polymyalgia Rheumatica, and Giant Cell Arteritis"
+        "Revised answer explanations cover Coronary Heart Disease and Dyslipidemia, Back Pain and Spinal Stenosis, Peripheral Vascular Disease, and Myopathies, Polymyalgia Rheumatica, and Giant Cell Arteritis."
       ]
     },
     {
       "version": "v523",
       "date": "2026-12-08",
       "changes": [
-        "Explanations rewritten to teach: Kidney Diseases; Chronic Obstructive Pulmonary Disease; Hip Fractures; Aging of the Endocrine System and Non-Thyroid Endocrine Disorders"
+        "Revised answer explanations cover Kidney Diseases, Chronic Obstructive Pulmonary Disease, Hip Fractures, Aging of the Endocrine System and Non-Thyroid Endocrine Disorders."
       ]
     },
     {
       "version": "v522",
       "date": "2026-12-08",
       "changes": [
-        "Explanations rewritten to teach: Respiratory System and Selected Pulmonary Disorders; Hypertension; Prevention and Screening; Disorders of Swallowing"
+        "Revised answer explanations cover Respiratory System and Selected Pulmonary Disorders, Hypertension, Prevention and Screening, Disorders of Swallowing."
       ]
     },
     {
       "version": "v521",
       "date": "2026-12-08",
       "changes": [
-        "Ham's Primary Care Geriatrics 8e notes added at the end of the Study page in 65 chapters, with a link from the head of Book text; a private pack imported on this phone now joins the question bank (Harrison review questions) and the Study pages (Ham's tables and figures)"
+        "Sixty-five chapter summaries now include notes from Ham’s Primary Care Geriatrics."
       ]
     },
     {
       "version": "v520",
       "date": "2026-12-08",
       "changes": [
-        "Explanations rewritten to teach: Infection and Appropriate Antimicrobial Selection, Syncope and Dizziness, Rheumatoid Arthritis and Other Autoimmune Diseases, and Emergency Department Care"
+        "Revised answer explanations cover Infection and Appropriate Antimicrobial Selection, Syncope and Dizziness, Rheumatoid Arthritis and Other Autoimmune Diseases, and Emergency Department Care."
       ]
     },
     {
       "version": "v519",
       "date": "2026-12-08",
       "changes": [
-        "Explanations rewritten to teach: Constipation; Cognitive Changes in Normal and Pathologic Aging"
+        "Revised answer explanations cover Constipation, Cognitive Changes in Normal and Pathologic Aging."
       ]
     },
     {
       "version": "v518",
       "date": "2026-12-08",
       "changes": [
-        "Explanations rewritten to teach: Israeli law, Hematologic Malignancies, Cancer and Aging, and Ethical Issues"
+        "Revised answer explanations cover Israeli law, Hematologic Malignancies, Cancer and Aging, and Ethical Issues."
       ]
     },
     {
       "version": "v516",
       "date": "2026-12-08",
       "changes": [
-        "Explanations rewritten to teach: Sleep Disorders; Muscle Aging and Sarcopenia; Osteoporosis; Palliative Care and Special Management Issues"
+        "Revised answer explanations cover Sleep Disorders, Muscle Aging and Sarcopenia, Osteoporosis, Palliative Care and Special Management Issues."
       ]
     },
     {
       "version": "v515",
       "date": "2026-12-08",
       "changes": [
-        "Carried corrections: bezlotoxumab marked discontinued, the Listeria age cut-off and HSV encephalitis course taught from current guidelines, the MRA potassium rule's newer European wording, topic filing for the HIT and ALS questions, and clearer screen-reader names in private question packs."
+        "The infection notes distinguish current treatments from discontinued ones."
       ]
     },
     {
       "version": "v514",
       "date": "2026-12-08",
       "changes": [
-        "Current practice updated from newly filed sources: resistant gram-negative treatment (IDSA 2026), complex-nursing admission criteria (Health Ministry circular 4/2010), diabetes in older adults (ADA 2025/2026, time in range) and H. pylori test-of-cure preparation (ACG 2024)"
+        "The notes now reflect updated guidance on resistant infections, complex nursing care and diabetes."
       ]
     },
     {
@@ -456,182 +453,182 @@
       "version": "v512",
       "date": "2026-12-08",
       "changes": [
-        "New practice questions: 40 more written from Harrison 22e on nerve and brain disease, lung and intensive care, rheumatology, hormones and metabolism, gut and liver, and blood and cancer"
+        "New practice questions: 40 more written from Harrison 22e on nerve and brain disease, lung and intensive care, rheumatology, hormones and metabolism, gut and liver, and blood and cancer."
       ]
     },
     {
       "version": "v511",
       "date": "2026-12-07",
       "changes": [
-        "Carried corrections and lines rechecked against newly fetched guidelines: anticoagulation with valve disease, pneumatosis, septic-shock pressure in older adults, heart failure (ESC 2026), diabetes (ADA 2026, BPROAD), carotid disease, thyroid cancer, antipsychotics in dementia, ALS, fall screens and pneumonia; new topic Neuromuscular Disorders"
+        "Current-practice notes now cite updated guidance on valve disease, sepsis and heart failure."
       ]
     },
     {
       "version": "v510",
       "date": "2026-12-07",
       "changes": [
-        "Private question packs: import a question file you own for personal study from Settings or Practice > More tools; its questions stay on this phone only (never synced, backed up or counted in the bank)"
+        "You can import your own question pack and practise with it on this device."
       ]
     },
     {
       "version": "v509",
       "date": "2026-12-07",
       "changes": [
-        "New practice questions: 40 written from Harrison 22e on kidney and electrolytes, heart, infections and sepsis, blood and cancer emergencies, liver, lung, stroke and nerve-muscle disease"
+        "New practice questions: 40 written from Harrison 22e on kidney and electrolytes, heart, infections and sepsis, blood and cancer emergencies, liver, lung, stroke and nerve-muscle disease."
       ]
     },
     {
       "version": "v508",
       "date": "2026-12-07",
       "changes": [
-        "Book text: OCR slips corrected against the printed pages in 15 chapters (split words and slashes, APOE ε4, superscript footnotes, spacing around italic terms)"
+        "Book text: OCR slips corrected against the printed pages in 15 chapters (split words and slashes, APOE ε4, superscript footnotes, spacing around italic terms)."
       ]
     },
     {
       "version": "v507",
       "date": "2026-12-07",
       "changes": [
-        "Explanations rewritten to teach: the June 2025, September 2024 and May 2024 official papers"
+        "Revised answer explanations cover the June 2025, September 2024 and May 2024 official papers."
       ]
     },
     {
       "version": "v506",
       "date": "2026-12-07",
       "changes": [
-        "Explanations rewritten to teach: the June 2022, December 2021 and 2020 papers, part 2"
+        "Revised answer explanations cover the June 2022, December 2021 and 2020 papers, part 2."
       ]
     },
     {
       "version": "v505",
       "date": "2026-12-07",
       "changes": [
-        "Explanations rewritten to teach: the June 2022, December 2021 and 2020 papers"
+        "Revised answer explanations cover the June 2022, December 2021 and 2020 papers."
       ]
     },
     {
       "version": "v504",
       "date": "2026-12-07",
       "changes": [
-        "Explanations rewritten to teach: your missed, unsure and bad-marked practice questions"
+        "Revised answer explanations cover your missed, unsure and bad-marked practice questions."
       ]
     },
     {
       "version": "v503",
       "date": "2026-12-07",
       "changes": [
-        "Corrected explanations and summaries: delirium prevention and EEG, Alzheimer genetics and biomarkers, cholinesterase titration, Sjögren dry eye, diabetes (SGLT2, HHS), RASS, grief, pressure-injury antibiotics; table numbers in source lines no longer split on phones"
+        "Revised explanations cover delirium prevention, Alzheimer biomarkers and several other clinical topics."
       ]
     },
     {
       "version": "v502",
       "date": "2026-12-07",
       "changes": [
-        "Explanations rewritten to teach: Community-Based Long-Term Services and Support, and Home-Based Medical Care; Valvular Heart Disease"
+        "Revised answer explanations cover Community-Based Long-Term Services and Support, and Home-Based Medical Care, Valvular Heart Disease."
       ]
     },
     {
       "version": "v501",
       "date": "2026-12-07",
       "changes": [
-        "Explanations rewritten to teach: Pain Management; Frailty"
+        "Revised answer explanations cover Pain Management, Frailty."
       ]
     },
     {
       "version": "v500",
       "date": "2026-12-07",
       "changes": [
-        "Explanations rewritten to teach: Bacterial Pneumonia and Tuberculosis; Falls"
+        "Revised answer explanations cover Bacterial Pneumonia and Tuberculosis, Falls."
       ]
     },
     {
       "version": "v499",
       "date": "2026-12-07",
       "changes": [
-        "Explanations rewritten to teach: Decision Making and Advance Care Planning; Thyroid Diseases"
+        "Revised answer explanations cover Decision Making and Advance Care Planning, Thyroid Diseases."
       ]
     },
     {
       "version": "v498",
       "date": "2026-12-07",
       "changes": [
-        "Explanations rewritten to teach: Behavioral Symptoms of Dementia and Psychoactive Drug Therapy; Other Neurodegenerative Disorders"
+        "Revised answer explanations cover Behavioral Symptoms of Dementia and Psychoactive Drug Therapy, Other Neurodegenerative Disorders."
       ]
     },
     {
       "version": "v497",
       "date": "2026-12-07",
       "changes": [
-        "Explanations rewritten to teach: Major Depression; Heart Failure"
+        "Revised answer explanations cover Major Depression, Heart Failure."
       ]
     },
     {
       "version": "v496",
       "date": "2026-12-07",
       "changes": [
-        "Explanations rewritten to teach: Parkinson disease and related disorders, and diabetes mellitus"
+        "Revised answer explanations cover Parkinson disease and related disorders, and diabetes mellitus."
       ]
     },
     {
       "version": "v495",
       "date": "2026-12-07",
       "changes": [
-        "Explanations rewritten to teach: Pressure Injuries, Medication Prescribing and De-Prescribing"
+        "Revised answer explanations cover Pressure Injuries, Medication Prescribing and De-Prescribing."
       ]
     },
     {
       "version": "v494",
       "date": "2026-12-07",
       "changes": [
-        "Explanations rewritten to teach: Rehabilitation; Incontinence"
+        "Revised answer explanations cover Rehabilitation, Incontinence."
       ]
     },
     {
       "version": "v493",
       "date": "2026-12-07",
       "changes": [
-        "Explanations rewritten to teach: Delirium; Dementia including Alzheimer disease"
+        "Revised answer explanations cover Delirium, Dementia including Alzheimer disease."
       ]
     },
     {
       "version": "v492",
       "date": "2026-12-07",
       "changes": [
-        "Explanations rewritten to teach: June 2026 paper"
+        "Revised answer explanations cover June 2026 paper."
       ]
     },
     {
       "version": "v491",
       "date": "2026-12-07",
       "changes": [
-        "Explanations rewritten to teach: Guillain-Barré treatment windows; REM sleep and airway tone corrected in Study and memory aids"
+        "Revised answer explanations cover Guillain-Barré treatment windows, REM sleep and airway tone corrected in Study and memory aids."
       ]
     },
     {
       "version": "v490",
       "date": "2026-12-07",
       "changes": [
-        "Home opens as fast as before the icons arrived"
+        "Home opens as fast as before the icons arrived."
       ]
     },
     {
       "version": "v489",
       "date": "2026-12-07",
       "changes": [
-        "Explanations rewritten to teach: June 2023 paper and five more"
+        "Revised answer explanations cover June 2023 paper and five more."
       ]
     },
     {
       "version": "v488",
       "date": "2026-12-07",
       "changes": [
-        "Icons with short labels in place of sentences; the Exam coverage ring and bars are back on Home"
+        "Icons with short labels in place of sentences; the Exam coverage ring and bars are back on Home."
       ]
     },
     {
       "version": "v487",
       "date": "2026-12-07",
       "changes": [
-        "Question and home text matched to the reading text; a calmer question screen"
+        "Question and home text matched to the reading text; a calmer question screen."
       ]
     },
     {
@@ -862,451 +859,399 @@
       "version": "v454",
       "date": "2026-12-06",
       "changes": [
-        "Phones: the bottom bar is slimmer (46 to 48 px with the text size, plus the phone's safe area); icons, labels and the Practice count stay readable at Small, Medium and Large, and everything that sits above the bar moves with it",
-        "Phones: the Top and Bottom fast-scroll buttons are smaller (36 px) and see-through until touched, so they cover less text"
+        "The phone’s navigation bar takes up less room."
       ]
     },
     {
       "version": "v453",
       "date": "2026-12-06",
       "changes": [
-        "If part of the reader fails to load when it starts (for example a brief server error), it now shows a plain message with a Retry button instead of an empty page; the Back and Forward buttons no longer stop the start when navigation could not load"
+        "You can retry opening the reader after a connection problem."
       ]
     },
     {
       "version": "v452",
       "date": "2026-12-06",
       "changes": [
-        "Practice > Missed questions with nothing missed now says that questions you answer wrong collect there (it no longer mentions Unsure, which this list does not collect)"
+        "Practice > Missed questions with nothing missed now says that questions you answer wrong collect there (it no longer mentions Unsure, which this list does not collect)."
       ]
     },
     {
       "version": "v451",
       "date": "2026-12-06",
       "changes": [
-        "Quick revision: the memory-aid source and Tested lines were 7.9 px; they now use the same citation size as the Full summary",
-        "Quick revision: the whole Full summary half of the switch responds to a tap (before, only a thin strip did)",
-        "Question options: a long bracket such as (AMOXYCILLIN + CLAVULANIC ACID) wraps instead of running over the letter circle",
-        "Practice: Flags says what it holds (questions you reported as wrong or badly filed) and its empty state says how to add one; Missed questions with nothing missed says so instead of blaming filters",
-        "Exam simulation: Submit exam is set apart from Prev and Next; Home small print at least 12 px; no browser-blue clear button in the find bar; the desktop Sections outline no longer cuts its first entry"
+        "Quick revision: the memory-aid source and Tested lines were 7.9 px; they now use the same citation size as the Full summary."
       ]
     },
     {
       "version": "v450",
       "date": "2026-12-06",
       "changes": [
-        "Item 3: all 969 table and figure crops matched against the printed pages; 28 re-cut from the page pixels, upright, with caption and footnotes (cut-off footnotes or source lines in ch36, 48, 66, 71; missing captions in ch99; cut table edges in ch18, 75, 77, 105, 106, 107; slivers of page numbers or side tabs removed in ch18, 32, 34, 35, 71, 86; a cut axis label in ch2)",
-        "Memory aids in Quick revision: slash-packed word pairs written as words (1,446 groups in 1,006 lines, e.g. prostate, stricture or severe cystocele); units, drug combinations, acronyms and official names left as they are"
+        "Previously cut-off table captions and footnotes are visible in the corrected images."
       ]
     },
     {
       "version": "v449",
       "date": "2026-12-06",
       "changes": [
-        "Phone: buttons, switches, tabs and search boxes are slimmer (36-38 px instead of 44 px) so they match the text; text size unchanged"
+        "Phone: buttons, switches, tabs and search boxes are slimmer (36-38 px instead of 44 px) so they match the text; text size unchanged."
       ]
     },
     {
       "version": "v448",
       "date": "2026-12-06",
       "changes": [
-        "Summary pages of the other 91 chapters rechecked sentence by sentence against the cited book pages: 91 sentences reworded in place in 42 chapters (dropped qualifiers restored, e.g. may, among the most effective; claims the book does not make corrected or labelled as the site's or the exam's point; wrong page cites fixed; the book's own units shown beside metric values)",
-        "ch14 hospital walking program now carries its book name (Assisted Early Mobility for Hospitalized Older Veterans), not the outpatient STRIDE falls program",
-        "ch79 Test yourself: the six-month lifestyle trial is for patients without diabetes, as the book says"
+        "Revised chapter summaries keep the book’s qualifications on clinical findings."
       ]
     },
     {
       "version": "v447",
       "date": "2026-12-06",
       "changes": [
-        "Phone: the bottom bar stays on the bottom edge while the browser's address bar slides in or out",
-        "Chapters list: smaller Read and Mark read buttons that match the text size",
-        "Quick revision: memory aids no longer sit in a box inside a box, and their arrows are written as words"
+        "The navigation bar stays at the bottom of the phone as you scroll."
       ]
     },
     {
       "version": "v446",
       "date": "2026-12-06",
       "changes": [
-        "A note that cannot be saved no longer blocks the backup or the update: the backup file keeps it, and Settings shows the reason with a Discard note button",
-        "Phone storage full, offline and connection failures now show one plain sentence with what to tap, instead of raw browser text (Settings > Offline no longer shows a script error)",
-        "Each kind of storage problem keeps its own message; a good snapshot no longer hides a real problem, and only a snapshot problem holds back update and restore",
-        "Automatic snapshots keep running when one saved item is unreadable (its last good copy is kept); a slow phone database no longer stops the reader from opening",
-        "Backup export works even when unsaved answers or a note are waiting; question, drug and timed-exam screens explain offline failures in plain words",
-        "The offline download starts only after the first screen has painted and the phone is idle; an update that finishes online says the offline copy is still downloading"
+        "A note that cannot be saved no longer blocks the backup or the update: the backup file keeps it, and Settings shows the reason with a Discard note button."
       ]
     },
     {
       "version": "v445",
       "date": "2026-12-06",
       "changes": [
-        "Reading font changed to Source Sans 3: plain zeros (the previous font drew 0 with a slash that looked like Ø); still saved with the reader for offline use",
-        "Home: no rule under the last Daily review row"
+        "Reading font changed to Source Sans 3: plain zeros (the previous font drew 0 with a slash that looked like Ø); still saved with the reader for offline use."
       ]
     },
     {
       "version": "v444",
       "date": "2026-12-06",
       "changes": [
-        "Reading font: Book text and Summary body text now use Atkinson Hyperlegible Next, which keeps look-alike characters (1, l, I; 0, O) apart; it is saved with the reader and works offline; Hebrew keeps the phone font",
-        "Desktop: reading lines are kept to about 70 characters",
-        "Home: Daily review leads; the shortcut tiles and Exam coverage are quieter; small print is at least 12 px; clearer footnote",
-        "Quick revision | Full summary: both halves line up and the selected half is clearly selected",
-        "Practice: Practice settings moved to the bottom; Flags has a subtitle; Chapters list rows keep Read, Asked and Mark read together",
-        "One set of corner sizes across the reader; plainer labels (Continue chapter N; Changed questions: none to redo)"
+        "The reading font makes similar letters and numbers easier to tell apart."
       ]
     },
     {
       "version": "v443",
       "date": "2026-12-06",
       "changes": [
-        "Summary pages of the 17 lightly built chapters (10, 16, 23, 31, 34, 36, 38, 50, 62, 64, 66, 70, 84, 86, 91, 93, 103) rechecked sentence by sentence against the cited book pages: 41 sentences reworded in place (dropped qualifiers restored, claims the book does not make corrected or labelled, wrong page cites fixed)",
-        "Test yourself (10 book questions each, answer and page under a tap) added to chapters 3, 7, 17, 22, 26, 30, 31, 38, 48, 72, 74, 78, 79, 80, 89, 94 and 100",
-        "Book text: ch79 Key Clinical Points 5-8 now sit under p1220 where the book prints them; ch19 Table 19-1 [sic] note (item 1 printed again as item 2); ch73 [sic] notes on Figures 73-4 and 73-8 confirmed on the printed pages and kept; the site-added sections at the end of chapters 7, 15, 17, 26, 27, 48, 53, 67 and 72 now say not from Hazzard; ch106 AHRQ reference link fixed",
-        "Seven duplicate table and figure crops removed (ch22, 73, 85, 106, 107): the Summary pages now show the same crop as the Book text"
+        "Seventeen summaries now follow the wording of their cited pages more closely."
       ]
     },
     {
       "version": "v442",
       "date": "2026-12-06",
       "changes": [
-        "Home: Find chapter or drug, Weakest chapters and Question bank are now one row of three equal tiles with an icon; Daily review and Exam coverage share one card style",
-        "Home > Exam coverage opens by default (still folds during a visit); counts never clip at the right edge; the two tracks sit as two rows under the official-questions bar; the two headline tiles match in height, border and padding; shorter footnote",
-        "Summary and Quick revision: one two-part switch, Quick revision | Full summary, on both views",
-        "Chapter tabs: larger labels, clearer current tab; question explanations: the keyed option's block is tinted green, wrong options have a red edge, larger ticks and crosses"
+        "Home: Find chapter or drug, Weakest chapters and Question bank are now one row of three equal tiles with an icon; Daily review and Exam coverage share one card style."
       ]
     },
     {
       "version": "v441",
       "date": "2026-12-06",
       "changes": [
-        "Three exam-cited articles are now held in full (Lee, JAGS 2020; Swanson & Robinson, Med Clin North Am 2020; James, NEJM 2021 with its video): 2020 Q83, December 2021 Q61 and June 2023 Q50 checked against them, keys unchanged, explanations sharpened to the sources",
-        "The matching \"Not from Hazzard\" sections and memory-aid cards in chapters 8, 43 and 59 corrected to the full texts; the note that only the preview page was held is gone"
+        "The readings include three articles cited in past exams."
       ]
     },
     {
       "version": "v440",
       "date": "2026-12-06",
       "changes": [
-        "Home > Exam coverage: first-try accuracy and the weakest topic shown as two tiles in the Statistics look (ring, coloured pill), each opening its list",
-        "Quick revision, chapters 76 and 99: eight more facts that were listed twice (HFrEF definition, Table 76-7 clues, BNP thresholds, restrictive filling, ICD indications, refractory diuretics, aspirin dose, rapid-acting insulin) now show once; the full Summary is unchanged"
+        "Home > Exam coverage: first-try accuracy and the weakest topic shown as two tiles in the Statistics look (ring, coloured pill), each opening its list."
       ]
     },
     {
       "version": "v439",
       "date": "2026-12-06",
       "changes": [
-        "Asked tags: where only the Basic paper asked a fact, the tag now says Basic (23 bullets in 12 chapters)",
-        "Quick revision, chapters 76 and 99: a fact listed in both Key numbers and the Summary now shows once (the full Summary is unchanged)",
-        "Figures in chapters 70 and 92 now carry their printed captions",
-        "Four Israeli-law practice questions checked against the Ministry of Justice guides and the Brookdale yearbook; explanations corrected to the guides",
-        "Statistics: a first-try percentage now needs at least 10 answers; a topic counts as a weak spot (ranking, top-3 drill, Home weakest topic) from 20 answers",
-        "Home > Exam coverage: subspecialty first-try accuracy and your weakest topic, with links",
-        "Practice: More practice tools first, both groups open; Last-week cram and Statistics at the top of the tools",
-        "Reading: exam links always shown and printed-book marks always hidden; the two switches are gone from Settings"
+        "Asked tags: where only the Basic paper asked a fact, the tag now says Basic (23 bullets in 12 chapters)."
       ]
     },
     {
       "version": "v438",
       "date": "2026-12-06",
       "changes": [
-        "Book text: the remaining 76 chapters were checked sentence by sentence against the marked book; 4 small fixes (chapters 3, 28 and 103: the end of a sentence that the book carries over a full-page table or figure now sits on the page where the book prints it; chapter 96: \"microfibrils\" as the book prints it)"
+        "Several small transcription errors have been corrected in the Book view."
       ]
     },
     {
       "version": "v437",
       "date": "2026-12-06",
       "changes": [
-        "Practice questions that rest on a newer source (2023 Beers Criteria, ADA 2026, MDS 2022 criteria, a 2024 review): 15 explanations now name that source, checked against the source itself, and show the book's earlier rule beside it where they differ (for example gabapentin and kidney function, the MSA blood-pressure drop, the blood-pressure goal in diabetes)",
-        "Memory aids: six group headings now give the page where their facts are printed"
+        "Practice explanations now identify when they rely on guidance newer than Hazzard."
       ]
     },
     {
       "version": "v436",
       "date": "2026-12-06",
       "changes": [
-        "Law and Ministry of Health practice questions: 222 older questions rechecked against the laws, circulars and procedures themselves; every answer the source supports stays, 136 explanations corrected (conditions, deadlines and qualifiers as the source states them, section numbers in the reference line)"
+        "Israeli law and Ministry of Health questions have been checked against the cited rules."
       ]
     },
     {
       "version": "v435",
       "date": "2026-12-06",
       "changes": [
-        "Practice questions: 423 older practice questions in 44 chapters rechecked against the book; every answer the book supports stays as it is, 254 explanations corrected to say only what the book says (outside guidelines, mechanisms and claims the book does not make removed, page references fixed)",
-        "Memory aids: 174 items that said more than the book or the Summary corrected to their source"
+        "Older practice questions from 44 chapters have been checked against the book."
       ]
     },
     {
       "version": "v434",
       "date": "2026-12-06",
       "changes": [
-        "Quick revision: opening it from a link no longer shows the full Summary for a moment before the revision view, so the page does not jump while it loads"
+        "Quick revision: opening it from a link no longer shows the full Summary for a moment before the revision view, so the page does not jump while it loads."
       ]
     },
     {
       "version": "v433",
       "date": "2026-12-06",
       "changes": [
-        "Summary pages: abbreviations that were used without being written out are now spelled out at their first use on the page (78 places, for example \"Montreal Cognitive Assessment (MoCA)\", \"hyperosmolar hyperglycemic state (HHS)\"); terms already explained, trial names in citations and the Hebrew law notes are left as they are",
-        "US-only health-system rules were removed from the Summary pages (Medicare payment models and hospital penalties, Medicare hospice eligibility, the home health payment model, the Annual Wellness Visit); the clinical points beside them stay. One US measure gained its metric value (4-inch, 10-cm mattress)",
-        "The last seven book citations in the old style (with a table, figure or another chapter) now read like the rest, for example p1589–1591, Figure 100-1 and ch 76 p1173"
+        "Chapter summaries spell out abbreviations on first use."
       ]
     },
     {
       "version": "v432",
       "date": "2026-12-06",
       "changes": [
-        "Book page citations now use one style everywhere you study: p894 for a page and p897–898 for a range, in the Summary and Quick revision lists and in the memory aids (before, \"p. 906\", \"pp. 897–898\" and \"printed page 900\" stood side by side). Citations of other sources (the stroke handbook, articles, yearbook, laws) keep their own page style"
+        "Printed page references use the same format throughout the reader."
       ]
     },
     {
       "version": "v431",
       "date": "2026-12-06",
       "changes": [
-        "Where a guideline or paper behind an exam-tested book line has a newer version, the line beside it now says what changed, as \"Current practice (not the book): ... (source, year)\", read from the source itself and checked by a second reader: falls (World Falls Guidelines 2022, Cochrane 2023), pressure injuries (International Guideline, 4th edition), delirium (SCCM 2025, APA 2025, EAPC 2024), dementia (blood biomarker guideline 2025, EU limits on lecanemab and donanemab, VasCog-2-WSO 2025, US POINTER), incontinence, Parkinson disease and sleep, COPD, pneumonia, influenza and vaccines, stroke and rehabilitation, osteoporosis and frailty, psychotropics (Beers 2023), heart failure, atrial fibrillation and hypertension, diabetes, thyroid and adrenal. The book line stays; the exam is set on the book",
-        "32 official explanations gained the matching current-practice line"
+        "A note beside the book passage identifies what changed in newer guidance."
       ]
     },
     {
       "version": "v430",
       "date": "2026-12-06",
       "changes": [
-        "Chapters list: every row now has a visible Read button that opens the chapter (its Summary, or the Book text where there is no Summary), beside \"Asked\" and \"Mark read\"; tapping the title still works"
+        "Chapters list: every row now has a visible Read button that opens the chapter (its Summary, or the Book text where there is no Summary), beside \"Asked\" and \"Mark read\"; tapping the title still works."
       ]
     },
     {
       "version": "v429",
       "date": "2026-12-06",
       "changes": [
-        "The rest of the official 2023 to 2026 explanations were rechecked: the remaining 38 Hazzard chapters and the questions whose official source is Harrison, Israeli law or the Brookdale yearbook (checked against Hazzard where it covers the point, the law text and the source cards). With this every official 2023-2026 explanation has been checked once. Each rewrite was read again by a second reader; answer keys and question ids are unchanged",
-        "Explanations no longer talk about the answer key in their body: where more than one answer counts, they say so in clinical terms (\"Both B and C count as correct for this item\") and teach why; a Key note line stays only where the book really disagrees with the key",
-        "Quick revision: 40 bullets gained the sitting of the question they answer (several Basic-paper sittings among them) or were reworded to state the deciding fact, and 33 exam points from the book were added across 22 chapters"
+        "More answers from the 2023–2026 papers have been checked against their sources."
       ]
     },
     {
       "version": "v428",
       "date": "2026-12-06",
       "changes": [
-        "113 more official explanations (2023 to 2026) were rechecked against the book and corrected, in chapters 81, 57, 83, 7, 17, 101, 22, 44, 49, 95, 45, 27, 72, 102, 80, 105, 104 and 52 (the Israeli-law questions against the law text). Each rewrite was read again by a second reader. Answer keys and question ids are unchanged",
-        "Quick revision: 6 bullets now state the fact behind the question that tested them (chapters 44, 52, 104, 105), and 2 points were added (chapter 101: the ESR rises with age; chapter 105: BCG and a false-positive tuberculin skin test)"
+        "Another 113 past-exam explanations have been checked against the cited book pages."
       ]
     },
     {
       "version": "v427",
       "date": "2026-12-06",
       "changes": [
-        "219 official explanations (2023 to 2026) in the 20 most-asked chapters were rechecked against the book and corrected: claims the book does not make removed, the book's own reason for the keyed answer given, wrong pages fixed, abbreviations written out, and Key notes kept only where the book really disagrees with the key. Each rewrite was read again by a second reader. Answer keys and question ids are unchanged",
-        "Quick revision: 45 bullets now carry the sitting of the question they answer (including the Basic sittings), 9 of them reworded to state the deciding fact, and 2 points added (contact sports and Lewy body disease in chapter 64; new seizure after stroke in chapter 63)"
+        "Past-exam explanations in the 20 most-asked chapters now follow the book more closely."
       ]
     },
     {
       "version": "v426",
       "date": "2026-12-06",
       "changes": [
-        "80 past-exam questions (2023 to 2026) whose point had no Asked line in Quick revision now show it: the sitting was added to the bullet that states the fact behind the keyed answer, in 47 chapters, each checked by a second reader",
-        "5 points that no bullet stated were added to the Quick revision lists of chapters 43, 47, 58, 61 and 81, each checked against the book"
+        "Quick revision now identifies the exam sitting for 80 more tested points."
       ]
     },
     {
       "version": "v425",
       "date": "2026-12-06",
       "changes": [
-        "Quick revision is now one list in the remaining 55 chapters too (2, 3, 4, 5, 6, 7, 8, 10, 12, 13, 14, 16, 17, 18, 19, 20, 21, 23, 24, 25, 26, 28, 29, 32, 33, 34, 35, 36, 37, 40, 41, 48, 50, 54, 56, 62, 64, 66, 69, 70, 71, 72, 79, 84, 85, 86, 89, 90, 91, 93, 94, 96, 100, 103, 107): each memory-aid card sits under the group it belongs to, and 134 aid lines that only repeated a list line are left out there",
-        "The memory aids of these chapters were checked line by line against the book: 434 lines corrected. With this, every chapter's memory aids have been checked once"
+        "The remaining 55 chapters now present Quick revision as one list."
       ]
     },
     {
       "version": "v424",
       "date": "2026-12-06",
       "changes": [
-        "Quick revision is now one list. In 53 chapters (1, 9, 11, 15, 22, 27, 30, 31, 38, 39, 42, 43, 44, 45, 46, 47, 49, 51, 52, 53, 55, 57, 58, 59, 60, 61, 63, 65, 67, 68, 73, 74, 75, 76, 77, 78, 80, 81, 82, 83, 87, 88, 92, 95, 97, 98, 99, 101, 102, 104, 105, 106, 108) each memory-aid card sits under the group of the list it belongs to, and 169 aid lines that only repeated a list line are left out there (the chapter Summary still shows the complete memory aids at the end)",
-        "The memory aids of these chapters were checked line by line against the book for the first time: 462 lines corrected, mostly a dropped qualifier (may, up to, in one study) or two facts joined into one claim"
+        "Quick revision is now one list."
       ]
     },
     {
       "version": "v423",
       "date": "2026-12-06",
       "changes": [
-        "166 past questions of 2023 to 2026 are now filed in the question bank under the chapter their official citation belongs to (the reader already showed them there; the bank file, the sitting lists and the statistics now agree). Answer keys, question ids and your answer history are untouched",
-        "12 exam-asked points that these questions turned up were added to the Quick revision lists of chapters 22, 46, 58, 60, 76, 78, 96, 99 and 105, each checked against the book by a second reader"
+        "Another 166 past-exam questions are filed under the chapter cited by the exam."
       ]
     },
     {
       "version": "v422",
       "date": "2026-12-06",
       "changes": [
-        "Quick revision of the 38 chapters that had not been touched yet (10, 12, 13, 14, 16, 18, 19, 20, 21, 23, 24, 25, 26, 28, 29, 32, 33, 35, 36, 40, 41, 48, 50, 54, 56, 64, 66, 69, 70, 71, 84, 85, 86, 89, 91, 94, 103, 107) gained 338 points their Summary list lacked: the facts past exams asked (marked Asked), the book's key thresholds, doses and first choices with the page, and current-practice notes that sat only in the narrative. A second reader checked every line against its source and the book (24 tightened)"
+        "Quick revision has been updated in another 38 chapters."
       ]
     },
     {
       "version": "v421",
       "date": "2026-12-06",
       "changes": [
-        "Quick revision of 24 chapters with a Summary list (22, 30, 31, 38, 49, 52, 67, 72, 74, 75, 77, 78, 79, 80, 81, 87, 88, 90, 95, 96, 97, 98, 100, 104) gained 189 points that past exams asked and the list lacked, each marked Asked with the sitting and checked against its source and the book by a second reader (20 tightened)"
+        "Twenty-four more chapters have revised Quick revision lists."
       ]
     },
     {
       "version": "v420",
       "date": "2026-12-06",
       "changes": [
-        "Quick revision rebuilt for 17 more chapters (1, 8, 9, 11, 15, 44, 45, 51, 53, 60, 63, 82, 105, and for the first time 57, 101, 102 and 106): a grouped list in clinical order with the exam-asked points (marked Asked with the sitting) and the current-practice notes (marked not the book). Every new line was checked against its source and the book by a second reader; 40 were tightened"
+        "Seventeen more chapters have revised Quick revision pages."
       ]
     },
     {
       "version": "v419",
       "date": "2026-12-05",
       "changes": [
-        "Quick revision rebuilt for the 16 most-asked chapters (59, 61, 58, 55, 99, 46, 76, 68, 65, 83, 43, 62, 7, 27, 42, 47): the Key numbers list is now grouped and ordered like a clinical story, with about 20 exam-asked points per chapter (marked Asked with the sitting) and the current-practice notes (marked not the book). Every new line was checked against its source by a second reader; 53 were tightened",
-        "Stroke summary: the number needed to treat of 2.6 after thrombectomy is for reduced disability, as the book states (p968)"
+        "The 16 most-asked chapters now have revised Quick revision pages."
       ]
     },
     {
       "version": "v418",
       "date": "2026-12-05",
       "changes": [
-        "Quick revision is now a view of the chapter Summary: what the exams asked, the key points and the memory aids, and nothing else. Press and drag highlights there like anywhere else; they are the same highlights as in the Summary and the Notebook. Memory aids can be highlighted. Chapters without a Key numbers list now show their Summary points in Quick revision (before, only the memory aids)"
+        "Quick revision is now a view of the chapter Summary: what the exams asked, the key points and the memory aids, and nothing else."
       ]
     },
     {
       "version": "v417",
       "date": "2026-12-05",
       "changes": [
-        "The ↑ and ↓ jump buttons and the scroll handle on the right edge now work everywhere: after the bars hide while reading, and on Quick revision, Last-week cram and Settings (they were shown but did not respond)"
+        "You can jump to either end of the chapter after the reading bars have hidden."
       ]
     },
     {
       "version": "v416",
       "date": "2026-12-05",
       "changes": [
-        "The last ten chapters with past exam questions checked against the book (77, 53, 82, 106, 102, 33, 90, 96, 107, 64): nine needed nothing; Prostate cancer gains the side effects of surgery and radiation (incontinence, bowel symptoms, impotence in up to 50%)"
+        "The remaining ten exam-linked chapters have been checked against the book."
       ]
     },
     {
       "version": "v415",
       "date": "2026-12-05",
       "changes": [
-        "Eighteen more chapters checked against the book and their past exam questions (26, 8, 30, 15, 100, 39, 78, 94, 104, 45, 48, 73, 89, 93, 92, 108, 91, 101): 6 exam-asked points added where a summary lacked them (chapters 15, 39, 73, 85, 92, 100); twelve of the chapters needed nothing"
+        "Eighteen more chapters and their past-exam questions have been checked against the book."
       ]
     },
     {
       "version": "v414",
       "date": "2026-12-05",
       "changes": [
-        "Ten more chapters checked against the book and their past exam questions (52, 74, 51, 88, 44, 79, 11, 38, 80, 37): 19 exam-asked points added where a summary lacked them, 2 page references in Hypertension corrected"
+        "Ten more chapters and their past-exam questions have been checked against the book."
       ]
     },
     {
       "version": "v413",
       "date": "2026-12-05",
       "changes": [
-        "Next most-asked chapters checked against the book and the past exams (27, 83, 67, 1, 95, 49, 72, 31): 12 exam-asked points added where a summary lacked them, 2 lines in Perioperative care corrected",
-        "Chapter 1 Israeli context: the exam-edition (2024 yearbook) figures now stand beside the newer 2025 ones"
+        "Next most-asked chapters checked against the book and the past exams (27, 83, 67, 1, 95, 49, 72, 31): 12 exam-asked points added where a summary lacked them, 2 lines in Perioperative care corrected."
       ]
     },
     {
       "version": "v412",
       "date": "2026-12-05",
       "changes": [
-        "Required articles: every number checked against the article PDFs; Beers 2023 now also covers aspirin, digoxin, sliding-scale insulin, NSAIDs, the disease and drug-interaction tables and kidney dosing; the Choosing Wisely list is complete"
+        "The required Beers reading now covers more medicines, including aspirin and digoxin."
       ]
     },
     {
       "version": "v411",
       "date": "2026-12-05",
       "changes": [
-        "Israeli law and Brookdale: every line checked against the laws, the Ministry of Health circulars and the yearbook; the points past exams asked and the summary lacked are added (Brookdale infographic, Dying Patient Act, driver reporting, definitions)",
-        "New memory aid in Rehabilitation: the 8 aphasia types"
+        "The Israeli law and Brookdale summaries have been checked against their original sources."
       ]
     },
     {
       "version": "v410",
       "date": "2026-12-05",
       "changes": [
-        "Summaries now include the exam-tested points they were missing (24 most-asked chapters)"
+        "Summaries now include the exam-tested points they were missing (24 most-asked chapters)."
       ]
     },
     {
       "version": "v409",
       "date": "2026-12-05",
       "changes": [
-        "Study pages checked against the book for the next most-asked chapters"
+        "Study pages checked against the book for the next most-asked chapters."
       ]
     },
     {
       "version": "v408",
       "date": "2026-12-05",
       "changes": [
-        "On the Chapters list, the tick and Mark read now follow the Summary, which is what a row opens"
+        "On the Chapters list, the tick and Mark read now follow the Summary, which is what a row opens."
       ]
     },
     {
       "version": "v407",
       "date": "2026-12-05",
       "changes": [
-        "Chapters with no official questions open on their practice questions; label and link-size fixes"
+        "Chapters with no official questions open on their practice questions; label and link-size fixes."
       ]
     },
     {
       "version": "v406",
       "date": "2026-12-05",
       "changes": [
-        "Study pages checked against the book for the most-asked chapters"
+        "Study pages checked against the book for the most-asked chapters."
       ]
     },
     {
       "version": "v405",
       "date": "2026-12-05",
       "changes": [
-        "A plain message when phone storage is full; a repeated note removed from the chapter 68 summary"
+        "A plain message when phone storage is full; a repeated note removed from the chapter 68 summary."
       ]
     },
     {
       "version": "v404",
       "date": "2026-12-05",
       "changes": [
-        "Fixes from a stress test of the whole site"
+        "Fixes from a stress test of the whole site."
       ]
     },
     {
       "version": "v403",
       "date": "2026-12-05",
       "changes": [
-        "Flashcards can be started from Practice, under Daily review"
+        "Flashcards can be started from Practice, under Daily review."
       ]
     },
     {
       "version": "v402",
       "date": "2026-12-05",
       "changes": [
-        "Fixes from a full check of every screen"
+        "Fixes from a full check of every screen."
       ]
     },
     {
       "version": "v401",
       "date": "2026-12-05",
       "changes": [
-        "Quick revision: page and question links sit in the line at the small citation size, without the gaps"
+        "Quick revision: page and question links sit in the line at the small citation size, without the gaps."
       ]
     },
     {
       "version": "v400",
       "date": "2026-12-05",
       "changes": [
-        "Turn highlights into flashcards, see your weakest chapters, search your own notes"
+        "Turn highlights into flashcards, see your weakest chapters, search your own notes."
       ]
     },
     {
       "version": "v399",
       "date": "2026-12-03",
       "changes": [
-        "Faster offline download: the app is ready at once and the rest fills in"
+        "Faster offline download: the app is ready at once and the rest fills in."
       ]
     },
     {
       "version": "v398",
       "date": "2026-12-03",
       "changes": [
-        "Summary = Study, Book text = Read, and Quick revision = chapter Cram. Settings can download the offline copy again."
+        "Summary = Study, Book text = Read, and Quick revision = chapter Cram."
       ]
     },
     {
@@ -1341,7 +1286,7 @@
       "version": "v393",
       "date": "2026-12-02",
       "changes": [
-        "Whole-site audit: Study pages, Cram cards, Israeli law cards and practice questions now use Celsius and metric units, drop US-only coverage rules and GRS citations, spell out first-use abbreviations, align Cram and Study topics, keep source-language practice questions with full per-option rationales, re-crop two truncated tables, wrap inline citation brackets cleanly, and shorten Cram page labels."
+        "Study pages, law cards and practice questions use metric units and Celsius."
       ]
     },
     {
@@ -1369,14 +1314,14 @@
       "version": "v389",
       "date": "2026-12-02",
       "changes": [
-        "A chapter 22 Study line and its Cram memory aid get back the book's qualifiers, and a chapter 44 Study line keeps a one-study trazodone finding apart from the diphenhydramine advice; saved highlights on these lines stay in place; the fast-scroll bar no longer shows on a single question, an unavailable question or a timed exam; the Drugs header, drug links and Cram links are easier to tap; screen readers get clearer labels, and the wide-screen Sections outline lines up."
+        "The summaries of chapters 22 and 44 now keep the book’s qualifications."
       ]
     },
     {
       "version": "v388",
       "date": "2026-12-01",
       "changes": [
-        "Study and Cram lines rewritten in v387 get back the book's qualifiers, populations and comparators; sections follow the book's topic order with Israeli material last; highlights on reworded lines show again, keep their saved wording and place, and never land on an unrelated passage; the Sections sheet folds sub-sections and Cram cards under their headings and remembers each choice; link labels, citations and Tested lines are shorter, with Israeli blocks last on every Study page; Find and the drug cards show the corrected wording, and Cram and Tested question links are easier to tap."
+        "The summaries identify which patients each figure applies to and what the study compared."
       ]
     },
     {
@@ -1390,14 +1335,14 @@
       "version": "v386",
       "date": "2026-12-01",
       "changes": [
-        "Unsure keeps unanswered questions in exam-day review. Older answers are scored correctly, failed saves recover cleanly, and Harrison search finds terms in any order."
+        "Unsure keeps unanswered questions in exam-day review."
       ]
     },
     {
       "version": "v385",
       "date": "2026-12-01",
       "changes": [
-        "Every reading view (Read, Study, Israeli law, Required articles, Drugs, and Cram) now reopens at your saved place with open and closed panels kept; shifted highlights re-attach by text with a single notice for any that cannot; dark fast-scroll arrows, option labels, inline links and citation brackets are cleaner."
+        "Reading views reopen at your saved place."
       ]
     },
     {
@@ -1411,7 +1356,7 @@
       "version": "v383",
       "date": "2026-12-01",
       "changes": [
-        "Daily Review brings back new misses sooner. Practice separates wording updates and repeat decisions, search finds Harrison lessons, and notebook backups include pending notes."
+        "Daily Review brings back new misses sooner."
       ]
     },
     {
@@ -1425,7 +1370,7 @@
       "version": "v381",
       "date": "2026-12-01",
       "changes": [
-        "Rewrote run-on statistic lines across every chapter's Cram panel into plain sentences, added Chapter 55 Study sections for FIM, the Stroke Rehabilitation Clinician Handbook, and MoH Circular 4/2009, and fixed Sections sheet labels."
+        "Memory hooks now present statistics in shorter sentences."
       ]
     },
     {
@@ -1453,98 +1398,98 @@
       "version": "v377",
       "date": "2026-12-01",
       "changes": [
-        "Restored saved highlights across reworded Study passages, excluded annulled official questions from mock scoring, aligned flashcard passages, split mixed-source and long question citations, fixed missing-anchor and Study-passage landings, linked Hazzard references inside external Cram cards, enabled plural abbreviation tooltips, and corrected Study chapter numbers and doubled expansions."
+        "More saved highlights can reopen after a summary has been reworded."
       ]
     },
     {
       "version": "v376",
       "date": "2026-12-01",
       "changes": [
-        "Question references open their cited pages and Study sections, Hazzard page and table/figure mentions link from Study to Read, persistent chapter search, context-aware Roman numeral and first-use abbreviation tooltips, today’s mistakes in Daily review, hidden running-simulation annulments, and Study/Cram unit and US-rule refinements."
+        "References under a question open its cited book page or summary."
       ]
     },
     {
       "version": "v375",
       "date": "2026-12-01",
       "changes": [
-        "Desktop layout, typography and side-panel overhaul across wide monitors, immediate mouse drag and double-click highlighting, Ctrl+F in-page search including Cram, hover abbreviation tooltips, faster cold Read and Study loads, multi-window answer safety, and full desktop keyboard navigation."
+        "Desktop reading uses side panels, and you can highlight by dragging with a mouse."
       ]
     },
     {
       "version": "v374",
       "date": "2026-12-01",
       "changes": [
-        "Removed US health-system coverage and regulatory rules (with pointers to Israeli law and Ministry of Health cards where applicable), spelled out book abbreviations at first appearance with tap-to-expand on later mentions across Study, Cram and drills, and converted imperial temperatures, weights, lengths and volumes to metric."
+        "The summaries focus on the relevant Israeli rules rather than US health-system regulations."
       ]
     },
     {
       "version": "v373",
       "date": "2026-12-01",
       "changes": [
-        "One-tap Back and Forward trail with preserved scroll position and filters across every screen, right-edge fast-scroll handle, expandable Sections sheet and chapter-tab swipes, Settings in the bottom bar and searchable Notebook in the header, overlapping same-colour highlight merge, auto-revealed explanations with direct book-passage links, exam-yield All flashcards with grade Undo, and desktop/phone study and simulation ergonomics."
+        "Back and Forward retain your scroll position and filters."
       ]
     },
     {
       "version": "v372",
       "date": "2026-11-30",
       "changes": [
-        "Multi-tab highlight merge and freeze recovery, immediate auto-numbering and Restart at 1, tappable links inside marks, standalone Required articles view, keyboard and visual selection fixes in practice and exam simulations, pre-sized question images, and cold-load and offline caching improvements."
+        "You can number highlights as you make them and restart a sequence at one."
       ]
     },
     {
       "version": "v371",
       "date": "2026-11-30",
       "changes": [
-        "Technical audit across reading, practice, performance and accessibility: restored the Israeli Law chapter Questions view, split chapter memory aids for fast Study page loading, removed layout shifts and header/find-bar overlaps, and resolved dark-mode, rotation, zoom and keyboard-focus defects."
+        "The Israeli law chapter’s Questions view works again."
       ]
     },
     {
       "version": "v370",
       "date": "2026-11-30",
       "changes": [
-        "Link round across all 108 chapters: repaired 33 unmatched exam passage anchors and Asked labels, fixed table/figure anchor indexing so book links land on the table or figure rather than inline prose mentions, moved 14 misplaced table/figure images to their printed pages, aligned chapter Exams counts with Study past-exam lists, and repaired 10 flashcard deep links."
+        "More past-exam links open the relevant passage or figure."
       ]
     },
     {
       "version": "v369",
       "date": "2026-11-30",
       "changes": [
-        "Round 5 audit on 45 chapters: verified 928 practice questions and Test-yourself answers against Hazzard 8e pages, and added exam-cited Cram blocks (Beers 2023 & 2025 alternatives, Choosing Wisely 2014, Chen 2022 corrected BP time-to-benefit, NEJM 2017 hip fracture, Gait/Falls/PD 2020, NEJM 2021 mobility, and Israeli law/MoH/Brookdale updates)."
+        "Practice and self-test answers in 45 chapters have been checked against Hazzard."
       ]
     },
     {
       "version": "v368",
       "date": "2026-11-30",
       "changes": [
-        "Full book-check pass on 23 chapters (2, 4–6, 12–14, 18–21, 24–25, 28–29, 32, 36–37, 40–41, 54, 66, 71): Read, Study, Test-yourself, 115 practice questions, and full Cram memory aids including Brookdale 65+ in Israel (2025 & 2024 editions)."
+        "Reading and study material in 23 more chapters has been checked against the book."
       ]
     },
     {
       "version": "v367",
       "date": "2026-11-30",
       "changes": [
-        "Full book-check pass on 20 chapters (1, 3, 10, 16, 23, 31, 33–35, 38, 48, 50, 56, 64, 70, 84, 86, 91, 93, 103): Read, Study, Test-yourself, 153 practice questions, and expanded Cram memory aids including NEJM 2024 hearing loss, NEJM 2021 mobility assessment, AGS Choosing Wisely 2014, and Israeli MoH/legal circulars."
+        "Reading and study material in 20 more chapters has been checked against the book."
       ]
     },
     {
       "version": "v366",
       "date": "2026-11-30",
       "changes": [
-        "Full book-check pass on 10 chapters (30, 49, 62, 67, 72, 73, 85, 95, 96, 100): Read, Study, Test-yourself, 153 practice questions, and expanded Cram memory aids including Stroke Rehab Handbook 2020, VasCog-2 2025, Israel COVID-19 guidelines, Israeli end-of-life/guardianship laws, and AGS Choosing Wisely."
+        "The readings and practice questions in ten more chapters have been checked against Hazzard."
       ]
     },
     {
       "version": "v365",
       "date": "2026-11-30",
       "changes": [
-        "Full book-check pass on 10 top-yield chapters (46, 47, 55, 58–61, 63, 65, 99): Read, Study, Test-yourself, 408 practice questions, and expanded Cram memory aids including exam-cited guidelines and 2024–2026 updates."
+        "The readings and practice questions in ten high-yield chapters have been checked against Hazzard."
       ]
     },
     {
       "version": "v364",
       "date": "2026-11-30",
       "changes": [
-        "Checked all 800 official subspecialty explanations against Hazzard 8e scans and Israeli law sources, fixing 240 explanations (facts, citations, option rationales, source talk, and 11 Update lines for newer Lancet, Beers, ADA 2026, and Chen erratum editions)."
+        "Corrections to 240 subspecialty explanations bring them closer to the cited sources."
       ]
     },
     {
@@ -1558,7 +1503,7 @@
       "version": "v362",
       "date": "2026-11-29",
       "changes": [
-        "Expanded Memory aids to full cram blocks across 20 Study pages (chapters 8, 9, 11, 39, 52, 69, 74, 78, 79, 80, 82, 88, 89, 90, 92, 94, 101, 102, 107, and 108) and fixed page-verified Read/Study errors."
+        "Twenty more chapter summaries have expanded memory hooks."
       ]
     },
     {
@@ -1586,7 +1531,7 @@
       "version": "v358",
       "date": "2026-11-29",
       "changes": [
-        "Chapters 26, 9, 78, 79, 39, 92, 11, and 107 (Read, Study, and 118 practice questions) reviewed against the book; Memory aids added to those eight and ten more high-yield Study pages; a first-try percentage now needs at least 3 answers."
+        "Reading material and questions in eight more chapters have been checked against the book."
       ]
     },
     {
@@ -1600,7 +1545,7 @@
       "version": "v355",
       "date": "2026-11-29",
       "changes": [
-        "Memory aids added to ten more high-yield Study pages (chapters 46, 47, 55, 58–61, 63, 65, and 99); shared compact hide-on-scroll top and bottom bars across every view; missed exam labels now stay right beside their Asked links."
+        "Ten more high-yield chapters now have memory hooks."
       ]
     },
     {
@@ -1614,28 +1559,28 @@
       "version": "v353",
       "date": "2026-11-29",
       "changes": [
-        "Chapters 7, 15, 22, 27, 53, 80, 82, and 106 (Read, Study, and 190 practice questions) reviewed against the book and 2023 Beers Criteria, with Memory aids added on all eight Study pages and dock/settings layout fixes."
+        "Reading material and practice questions in eight chapters have been checked against the book."
       ]
     },
     {
       "version": "v352",
       "date": "2026-11-29",
       "changes": [
-        "Official-only daily review remembers completion across tabs and reloads; 16 practice questions and Chapter 76, Cram, Drug Index, and Israeli law citations refined against the book; steadier opening and scrolling on long Study, Read, and Cram pages."
+        "Daily review of official questions remembers completion across tabs and reloads."
       ]
     },
     {
       "version": "v351",
       "date": "2026-11-29",
       "changes": [
-        "Daily review remembers your daily 30-question batch across tabs; Notebook includes unsaved questions from your error log and opens steadily; Study next keeps unread exam chapters ahead of completed ones; faster offline startup and smoother reading on long chapters and Drug tables."
+        "Your daily review stays the same when you switch tabs."
       ]
     },
     {
       "version": "v350",
       "date": "2026-11-29",
       "changes": [
-        "Timed papers have an End paper button and ask before you leave; the error log sits under the explanation and on its question in Notebook; Key numbers start folded; a shorter Practice page, steady Statistics totals, clearer saved and weak-topic drills, and layout fixes."
+        "Timed practice asks before you leave a paper."
       ]
     },
     {
@@ -1649,14 +1594,14 @@
       "version": "v348",
       "date": "2026-11-28",
       "changes": [
-        "Optional exam date in Settings, timed papers in Mock builder, a weak-topic drill, a one-tap error log, a question timer, a last-week cram page and saved-question practice from Notebook; Key numbers now open each study page, and missing exam passages and 14 practice explanations were filled in."
+        "You can set an exam date and build a timed practice paper."
       ]
     },
     {
       "version": "v347",
       "date": "2026-11-28",
       "changes": [
-        "Daily review now stops at your daily size (30 by default) and clears Unsure once you answer it right; exam keys in Read stay hidden until you tap; flashcards can be graded again, and Notebook, Drugs, Settings, Hebrew question text and screen-reader fixes."
+        "Daily review stops at the number you chose."
       ]
     },
     {
@@ -1677,7 +1622,7 @@
       "version": "v344",
       "date": "2026-11-28",
       "changes": [
-        "Corrected book and guideline passages, restored printed notes, and organized Notebook by chapter. You can now mark a chapter as read or unread."
+        "Corrected book and guideline passages, restored printed notes, and organized Notebook by chapter."
       ]
     },
     {
@@ -1698,42 +1643,42 @@
       "version": "v341",
       "date": "2026-11-28",
       "changes": [
-        "Corrected book and law references, practice explanations and table images. Chapters now keep interrupted sentences together, and Notebook separates saved questions from saved topics."
+        "Corrected book and law references, practice explanations and table images."
       ]
     },
     {
       "version": "v340",
       "date": "2026-11-28",
       "changes": [
-        "Notebook highlights open and remove the saved passage you selected. The drug list opens faster and links to verified classes and Israeli registrations. Corrected book figures, Study summaries, law references and five practice explanations."
+        "Notebook highlights open and remove the saved passage you selected."
       ]
     },
     {
       "version": "v339",
       "date": "2026-11-28",
       "changes": [
-        "Saved answer highlights open on their passages again. Practice settings and reading progress are easier to back up, drug references are searchable from A to Z, and chapter tables and Hebrew references are easier to read on a phone."
+        "Saved answer highlights open on their passages again."
       ]
     },
     {
       "version": "v338",
       "date": "2026-11-28",
       "changes": [
-        "Corrected chapter text, study summaries, page references and practice questions against the printed sources. Restored missing tables and figures. Official questions with a source discrepancy now carry a note after the explanation."
+        "Corrected chapter text, study summaries, page references and practice questions against the printed sources."
       ]
     },
     {
       "version": "v337",
       "date": "2026-11-27",
       "changes": [
-        "Read, Study and exam links have a fixed place in each chapter row. Search handles common typos, and reading, saved notes and question controls are clearer on a phone."
+        "Read, Study and exam links have a fixed place in each chapter row."
       ]
     },
     {
       "version": "v336",
       "date": "2026-11-27",
       "changes": [
-        "Follow the section in view, read complete chapter titles in the library, and find chapter notes and exam links in compact disclosures. Practice headers, coverage labels and text-size selection are clearer."
+        "Follow the section in view, read complete chapter titles in the library, and find chapter notes and exam links in compact disclosures."
       ]
     },
     {
@@ -1747,7 +1692,7 @@
       "version": "v334",
       "date": "2026-11-27",
       "changes": [
-        "Long-press highlights again, with native text selection available on demand. Settings keeps its header and version, and chapter lists and reading controls use less space."
+        "Long-press highlights again, with native text selection available on demand."
       ]
     },
     {
@@ -1768,15 +1713,14 @@
       "version": "v331",
       "date": "2026-11-27",
       "changes": [
-        "Read, Study and Questions share one page. Updated clinical references, clearer practice questions and longer-spaced flashcard and question reviews are available."
+        "Read, Study and Questions share one page."
       ]
     },
     {
       "version": "v330",
       "date": "2026-11-27",
       "changes": [
-        "High-yield Study pages follow the book, with section-specific pitfalls and memory cues, one Key numbers section and a single Test yourself block. Book citations open the corresponding Read passage, table or figure.",
-        "Point numbers restart at each main heading on Read and Study pages. Crowded point badges stack within the starting margin, including in Hebrew."
+        "High-yield Study pages follow the book, with section-specific pitfalls and memory cues, one Key numbers section and a single Test yourself block."
       ]
     },
     {
@@ -1790,116 +1734,98 @@
       "version": "v328",
       "date": "2026-11-27",
       "changes": [
-        "Hebrew paragraphs and lists read from right to left, including mixed-language source citations. Past-exam links use the full month and year.",
-        "Numbered highlights follow one reading sequence throughout each Study page, including closed sections."
+        "Hebrew paragraphs and lists read from right to left, including mixed-language source citations."
       ]
     },
     {
       "version": "v327",
       "date": "2026-11-27",
       "changes": [
-        "Study text and chapter notes use plain language for exam references, printed discrepancies and dated guidance. Existing highlight anchors are preserved."
+        "Study text and chapter notes use plain language for exam references, printed discrepancies and dated guidance."
       ]
     },
     {
       "version": "v326",
       "date": "2026-11-27",
       "changes": [
-        "Study pages use plain wording and consistent recall numbers and practice disclosures. Hebrew number ranges keep their printed order.",
-        "Read and Study both include Questions. Chapter points follow passage order, including older overlapping marks."
+        "Study pages use plain wording and consistent recall numbers and practice disclosures."
       ]
     },
     {
       "version": "v325",
       "date": "2026-11-26",
       "changes": [
-        "Find questions searches the active review queue. Hebrew law citations and full-screen tables retain their reading direction.",
-        "The highlight editor preserves note line breaks and accepts repeated colour changes. Resuming a chapter keeps its first line below the header.",
-        "Exam simulation keeps previous bank answers and schedules only questions you answer. Exit lets you keep a timed attempt for later or discard it.",
-        "Notebook answer highlights show their saved ink. Diagnostics opens inside Settings. Drugs loads rows as you scroll and searches the full index.",
-        "Practice, question search and source pages follow browser Back. Reviews and the sitting chooser load only the question data they need.",
-        "Drag across an entirely highlighted passage to erase it. Drag across mixed text to replace it with one colour. Tap a point badge to edit its mark. Points follow reading order. Undo is available after creating, recolouring or deleting a highlight.",
-        "Settings, Notebook and Practice are full pages. Scrolling down hides the bars. The study timer has been retired.",
-        "Study pages group related material once. Flashcards have a full view with Again and Know. Chapters have one search, sort chips and a single progress line.",
-        "The Drugs index links printed passages, verified Israeli brands and matching bank questions. Book search and Home now fetch only the data they need.",
-        "The second content pass checked 72 Study pages against their sources. Official question keys are unchanged.",
-        "Study opens with Summary expanded. Unrecognized page addresses offer a link Home."
+        "Find questions searches the active review queue."
       ]
     },
     {
       "version": "v324",
       "date": "2026-11-26",
       "changes": [
-        "Hold a word to start highlighting without turning the pen on. Drag to extend, then lift to save. Overlapping highlights combine into one mark.",
-        "Tap a saved highlight for Copy, Delete, notes or colour. A single bottom bar replaces navigation while marking. Done brings the tabs back."
+        "Hold a word to start highlighting without turning the pen on."
       ]
     },
     {
       "version": "v323",
       "date": "2026-11-26",
       "changes": [
-        "Pen gestures mark directly, with numbered badges and a one-row pen bar showing the next number. Undo is in the bar and Bookmark is under More.",
-        "Reader text cannot be dragged out of the page. With the pen off you can still select and copy. Phone reading uses Read/Study in the header, and Chapter start and Chapter end are in Sections."
+        "Pen gestures mark directly, with numbered badges and a one-row pen bar showing the next number."
       ]
     },
     {
       "version": "v322",
       "date": "2026-11-26",
       "changes": [
-        "Restored the printed reading order above Further Reading in 38 chapters, corrected Study references and protected Hebrew legal labels during answer shuffling.",
-        "Tap or drag in pen mode to mark immediately. Colour, Number points and Undo are on the pen bar. Study updates include Recall grading, due flashcards, official-first review and PC shortcuts."
+        "Restored the printed reading order above Further Reading in 38 chapters, corrected Study references and protected Hebrew legal labels during answer shuffling."
       ]
     },
     {
       "version": "v321",
       "date": "2026-11-26",
       "changes": [
-        "Fuller Study notes on the exam-cited pages of Chapters 9, 23, 57, 96 and 106, Brookdale 2024 figures in the Israeli law notes, 12 new practice questions for Chapters 9 and 80, and section practice with flashcards for Chapters 57, 63, 82, 101, 102, 105 and 106."
+        "Five more chapters have fuller summaries of passages cited by past exams."
       ]
     },
     {
       "version": "v320",
       "date": "2026-11-26",
       "changes": [
-        "Adjust highlights with word handles, tap a colour to apply it, or turn on Number points for automatic numbering. Notes and Undo stay next to the mark.",
-        "Chapters load their own highlight anchors and preserve marks if the anchors are unavailable. Improved screen-reader labels, lists and table navigation, and removed stale search results while typing."
+        "Adjust highlights with word handles, tap a colour to apply it, or turn on Number points for automatic numbering."
       ]
     },
     {
       "version": "v319",
       "date": "2026-11-26",
       "changes": [
-        "Reading place recovers automatically from a local or cloud copy. Backup, sync and account controls are together in the Notebook.",
-        "Hide or reopen the study pane, select exact words and add numbered notes. Open a table full screen and read past exam links at the end of the paragraph."
+        "Reading place recovers automatically from a local or cloud copy."
       ]
     },
     {
       "version": "v318",
       "date": "2026-11-26",
       "changes": [
-        "Question references open at their verified destinations. Statistics opens the same missed questions it counts, and retired or excluded questions no longer affect flashcard priority.",
-        "Updated question explanations, Study notes and flashcards, including motor and cognitive FIM scores, diabetes care, and thyroid treatment and follow-up."
+        "Question references open at their verified destinations."
       ]
     },
     {
       "version": "v317",
       "date": "2026-11-26",
       "changes": [
-        "Elder mistreatment, peripheral vascular disease, pulmonary disorders, breast disease, anemia, and infection and antimicrobial selection now have exam-linked Study notes, Israeli context, flashcards and revised question explanations."
+        "More topics, including elder mistreatment and peripheral vascular disease, have revised study material."
       ]
     },
     {
       "version": "v316",
       "date": "2026-11-26",
       "changes": [
-        "Nutrition disorders and alimentation, hearing loss, endocrine disorders, myopathies and vasculitis, and syncope and dizziness now have exam-linked Study notes, Israeli context, flashcards and revised question explanations."
+        "More topics, including nutrition and hearing loss, have revised study material."
       ]
     },
     {
       "version": "v315",
       "date": "2026-11-26",
       "changes": [
-        "Hypertension, legal issues, geriatric assessment, behavioral symptoms of dementia and emergency department care now have exam-linked Study notes, Israeli context, flashcards and revised question explanations."
+        "More topics, including hypertension and geriatric assessment, have revised study material."
       ]
     },
     {
@@ -1913,7 +1839,7 @@
       "version": "v313",
       "date": "2026-11-26",
       "changes": [
-        "Ethical issues, hematologic malignancies, swallowing disorders, prevention and screening, and sexual function in the aging man now have exam-linked Study notes, Israeli context, flashcards and revised question explanations."
+        "More topics, including ethics and swallowing disorders, have revised study material."
       ]
     },
     {
@@ -1934,28 +1860,28 @@
       "version": "v310",
       "date": "2026-11-26",
       "changes": [
-        "Stroke, advance care planning, perioperative care, home and community services, and frailty now have exam-linked Study notes, Israeli context and flashcards. Without a saved reading place, Home suggests the highest-yield unread chapter."
+        "Stroke, advance care planning, perioperative care, home and community services, and frailty now have exam-linked Study notes, Israeli context and flashcards."
       ]
     },
     {
       "version": "v309",
       "date": "2026-11-26",
       "changes": [
-        "Heart failure, depression, pain, falls and kidney disease have exam-linked Study notes, Israeli context and flashcards. Asked links show recent sittings on one line and expand for more. First-time readers start on Home."
+        "Heart failure, depression, pain, falls and kidney disease have exam-linked Study notes, Israeli context and flashcards."
       ]
     },
     {
       "version": "v308",
       "date": "2026-11-26",
       "changes": [
-        "Home uses your text size, opens the full due queue in one tap and waits for five answers before naming a weakest chapter. Saved passage navigation, exam links and question explanations have been corrected."
+        "Home uses your text size, opens the full due queue in one tap and waits for five answers before naming a weakest chapter."
       ]
     },
     {
       "version": "v307",
       "date": "2026-11-25",
       "changes": [
-        "Delirium, immunology, diabetes and pressure injuries now have exam-linked study notes and Israeli context. Jump between sections, study Read and Study or questions side by side on desktop, and review flashcards for nine chapters. Home shows what to study next. Question actions share one menu."
+        "Delirium, immunology, diabetes and pressure injuries now have exam-linked study notes and Israeli context."
       ]
     },
     {
@@ -1969,7 +1895,7 @@
       "version": "v305",
       "date": "2026-11-25",
       "changes": [
-        "Dementia, Parkinson disease, prescribing and the biology of aging rebuilt: exam labels, fuller notes led by what the exams asked, and rewritten explanations. Chapters now sort by Last used. These four chapters and Rehabilitation have compact Asked links, section practice with answered and missed counts, and missed markers in Read. The Chapters list no longer underlines exam counts. The four rebuilt chapters include sourced Israeli context."
+        "Dementia, Parkinson disease, prescribing and the biology of aging rebuilt: exam labels, fuller notes led by what the exams asked, and rewritten explanations."
       ]
     },
     {
@@ -1983,7 +1909,7 @@
       "version": "v303",
       "date": "2026-11-25",
       "changes": [
-        "Explanations flow in the page, a compact Text panel, a red underline when choosing a sentence to highlight, a wider desktop layout, and Chapter 55 rebuilt with exam labels, fuller notes and the Israeli rehabilitation context."
+        "You can read explanations directly beneath the question."
       ]
     },
     {
@@ -2004,29 +1930,28 @@
       "version": "v300",
       "date": "2026-10-29",
       "changes": [
-        "Every Harrison-cited question links to a reading card for its cited pages; new ESC/EACTS 2025 and ACC/AHA 2020 valve-disease cards; the mechanical-valve aspirin note gives both guideline conditions; less clutter above the options.",
-        "Citations whose edition or page cannot be confirmed are explicitly marked not read. Existing cards and official question text remain unchanged."
+        "Questions citing Harrison now link to a card for the cited pages."
       ]
     },
     {
       "version": "v299",
       "date": "2026-10-29",
       "changes": [
-        "The question bank looks like it did before: shuffled by default, one row of Prev, Unsure, Save and Next, and a single small row of filter chips. Skip answered is a switch in Filters."
+        "The question bank looks like it did before: shuffled by default, one row of Prev, Unsure, Save and Next, and a single small row of filter chips."
       ]
     },
     {
       "version": "v298",
       "date": "2026-10-28",
       "changes": [
-        "Statistics shows each paper once and its links keep you in that paper or topic; Review runs as one queue; quick filter chips, Next unanswered and a Weak x high-yield chapter sort; Study previews open over the question; chapter search uses a prebuilt index. About 30 study lines and four law cards restored to their sources' wording."
+        "Progress shows each paper once and keeps you in the selected paper or topic."
       ]
     },
     {
       "version": "v297",
       "date": "2026-10-28",
       "changes": [
-        "The FIM card is complete (18 items, motor and cognitive subtotals), the Beers 2023 card gains the 2023 distinctions with study-page pointers, and six study lines carry a one-line current-practice note read from the newest guideline."
+        "The FIM card now includes all 18 items and the two subtotals."
       ]
     },
     {
@@ -2040,21 +1965,21 @@
       "version": "v295",
       "date": "2026-10-28",
       "changes": [
-        "Content fixes from a source check: law cards and law questions now match the circulars' wording, 2024 Q99 option D shows the paper's sign, 2024 Q18 shows both Harrison editions and Q97 the Harrison table, the pressure-injury Study page names the five antiseptics to avoid, and leftover review notes are removed from explanations."
+        "Israeli law questions and cards follow the wording of their cited circulars more closely."
       ]
     },
     {
       "version": "v294",
       "date": "2026-10-28",
       "changes": [
-        "The reader can now be installed as an app from Chrome's menu, which lets the browser protect your offline book and saved work. Download progress shows as a percentage. Bigger tap targets, text size reaches the settings sheet, and stray asterisks in four chapters are fixed."
+        "The reader can now be installed as an app from Chrome's menu, which lets the browser protect your offline book and saved work."
       ]
     },
     {
       "version": "v293",
       "date": "2026-10-28",
       "changes": [
-        "Safer restore and update: an answer saved during a backup restore or while another tab updates is no longer lost. Basic-track simulations no longer count questions where every answer was accepted, so their totals are now 142 to 148 by sitting; earlier results stay as they were."
+        "Safer restore and update: an answer saved during a backup restore or while another tab updates is no longer lost."
       ]
     },
     {
@@ -2068,14 +1993,14 @@
       "version": "v291",
       "date": "2026-10-27",
       "changes": [
-        "Chapter 87 study: lactulose and sorbitol dose now matches Table 87-9 (once or twice daily); a highlight on the old line still attaches. Chapter 99: the Endocrine Society asterisk is shown as printed. Practice questions show their source line after you answer. 2023 Q3 moved to Falls; one chapter 88 practice question rewritten; empty lines removed from the 2022 basic results screen."
+        "Chapter 87 study: lactulose and sorbitol dose now matches Table 87-9 (once or twice daily); a highlight on the old line still attaches."
       ]
     },
     {
       "version": "v290",
       "date": "2026-10-27",
       "changes": [
-        "Nine June 2022 questions now accept the answers allowed after appeals; chapters not on the IMA required list are tagged in the chapter list; mixed English and Hebrew source lines keep each number beside its own word."
+        "Nine June 2022 questions now accept the answers allowed after appeal."
       ]
     },
     {
@@ -2159,21 +2084,21 @@
       "version": "v278",
       "date": "2026-10-27",
       "changes": [
-        "Basic track: the 2022 paper added (its 50 internal-medicine questions with the official key and source, and the full 150-question paper in Exam simulation, scored by the basic paper's after-appeal key). Tap Update on every device before starting a basic-track sitting."
+        "The 2022 basic-track paper is available for practice."
       ]
     },
     {
       "version": "v277",
       "date": "2026-10-26",
       "changes": [
-        "Basic track: the 2023 paper added (its 50 internal-medicine questions with the official key and source, and the full 150-question paper in Exam simulation). Tap Update on every device before starting a basic-track sitting."
+        "Basic track: the 2023 paper added (its 50 internal-medicine questions with the official key and source, and the full 150-question paper in Exam simulation)."
       ]
     },
     {
       "version": "v276",
       "date": "2026-10-26",
       "changes": [
-        "Basic track: the May 2024 paper added (its 50 internal-medicine questions with the official key and source, and the full 150-question paper in Exam simulation). Tap Update on every device before starting a basic-track sitting."
+        "Basic track: the May 2024 paper added (its 50 internal-medicine questions with the official key and source, and the full 150-question paper in Exam simulation)."
       ]
     },
     {
@@ -2187,28 +2112,28 @@
       "version": "v274",
       "date": "2026-10-26",
       "changes": [
-        "Basic track: the September 2024 paper added (its 50 internal-medicine questions with the official key and source, and the full 150-question paper in Exam simulation). Tap Update on every device before starting a basic-track sitting."
+        "Basic track: the September 2024 paper added (its 50 internal-medicine questions with the official key and source, and the full 150-question paper in Exam simulation)."
       ]
     },
     {
       "version": "v273",
       "date": "2026-10-26",
       "changes": [
-        "Exam level removed and replaced by Track for past papers; the bank no longer shows an empty list because of a hidden setting. A sign-in button in the top bar shows whether you are signed in. Sign out after using someone else's device."
+        "Exam level removed and replaced by Track for past papers; the bank no longer shows an empty list because of a hidden setting. A sign-in button in the top bar shows whether you are signed in."
       ]
     },
     {
       "version": "v272",
       "date": "2026-10-26",
       "changes": [
-        "Basic track: the 2025 paper added (its 50 internal-medicine questions with the official key and source, and the full 150-question paper in Exam simulation). Tap Update on every device before starting a basic-track sitting."
+        "Basic track: the 2025 paper added (its 50 internal-medicine questions with the official key and source, and the full 150-question paper in Exam simulation)."
       ]
     },
     {
       "version": "v271",
       "date": "2026-10-26",
       "changes": [
-        "Basic-track (שלב א') 2026 official paper added as its own track: its 50 internal-medicine questions (101-150) added with the official key and source, and the full 150-question paper in Exam simulation; older papers and explanations follow. Tap Update on every device before starting a basic-track sitting."
+        "The 2026 basic-track paper is available separately from subspecialty papers."
       ]
     },
     {
@@ -2243,21 +2168,21 @@
       "version": "v266",
       "date": "2026-10-25",
       "changes": [
-        "Question screens keep Prev, Next and your marking buttons pinned at the bottom, so you no longer scroll down after every answer; updates download less, because question files the app never reads are no longer fetched."
+        "Prev and Next stay on screen as you read an answer."
       ]
     },
     {
       "version": "v265",
       "date": "2026-10-25",
       "changes": [
-        "Safer saving and recovery: answers, exam-simulation results, drill grades, the timer and deleted highlights now survive a damaged store and its recovery, and the recovery prompt shows on reading pages too; law explanations keep their statute section letters when options are shuffled; the chapter header stays open when you resume reading; a corrected apixaban table reference; faster offline update check."
+        "Saved answers and exam results can be recovered more reliably."
       ]
     },
     {
       "version": "v264",
       "date": "2026-10-25",
       "changes": [
-        "Safer saving: drill grades, missed questions, the study timer and deletion records are now protected like your answers if they ever become unreadable; restoring a backup file no longer brings back highlights you deleted; one unreadable flag store no longer stops the Review queue."
+        "Drill grades, missed questions and the study timer now have the same recovery protection as answers."
       ]
     },
     {
@@ -2271,7 +2196,7 @@
       "version": "v262",
       "date": "2026-10-15",
       "changes": [
-        "Cross out answer options: tap the strike mark on an option to eliminate it before you answer; tap again to undo. Crosses reset when the app reloads."
+        "Cross out answer options: tap the strike mark on an option to eliminate it before you answer; tap again to undo."
       ]
     },
     {
@@ -2320,14 +2245,14 @@
       "version": "v255",
       "date": "2026-10-14",
       "changes": [
-        "You can now highlight inside answer keys. Those highlights appear in the Notebook under their Hazzard chapter, under Law and articles, and by exam cycle."
+        "You can now highlight inside answer keys."
       ]
     },
     {
       "version": "v254",
       "date": "2026-10-13",
       "changes": [
-        "Seven study lines restored to the book's wording; law questions all show under Law; damaged saved highlights, bookmarks and progress are kept for you to restore; Statistics labels grow with text size; easier Open tap on flagged questions; mock papers titled Mock paper."
+        "Seven study passages have been corrected to match the book."
       ]
     },
     {
@@ -2474,14 +2399,14 @@
       "version": "v233",
       "date": "2026-10-12",
       "changes": [
-        "Removed an outdated note saying deleted items can come back from another device. Tap Update on each device the first time you open it."
+        "Removed an outdated note saying deleted items can come back from another device."
       ]
     },
     {
       "version": "v232",
       "date": "2026-10-12",
       "changes": [
-        "Removals now stay removed on your other device. Tap Update on each device the first time you open it."
+        "Removals now stay removed on your other device."
       ]
     },
     {
@@ -2495,14 +2420,14 @@
       "version": "v230",
       "date": "2026-10-11",
       "changes": [
-        "1 practice questions are now in English, written from their source instead of translated"
+        "1 practice questions are now in English, written from their source instead of translated."
       ]
     },
     {
       "version": "v229",
       "date": "2026-10-11",
       "changes": [
-        "Grouped Statistics and Topic filters into categories, simplified progress and Review rows, aligned chapter practice with current assignments, and fixed one explanation’s repeated citations and author initial."
+        "Progress and question filters now group related topics together."
       ]
     },
     {
@@ -2516,8 +2441,7 @@
       "version": "v227",
       "date": "2026-10-11",
       "changes": [
-        "5 practice questions are now in English, written from their source instead of translated",
-        "1 Hebrew-source practice question was rewritten in Hebrew from its source"
+        "5 practice questions are now in English, written from their source instead of translated."
       ]
     },
     {
@@ -2531,8 +2455,7 @@
       "version": "v225",
       "date": "2026-10-11",
       "changes": [
-        "43 practice questions are now in English, written from their source instead of translated",
-        "18 Hebrew-source practice questions were rewritten in Hebrew from their source; 3 official explanations were rebuilt in English"
+        "43 practice questions are now in English, written from their source instead of translated."
       ]
     },
     {
@@ -2553,93 +2476,84 @@
       "version": "v222",
       "date": "2026-10-11",
       "changes": [
-        "23 official explanations are now in English, the language of their source",
-        "Rewritten explanations: 10 practice questions were rewritten from the source",
-        "10 hidden practice questions were rebuilt in Hebrew from Israeli law and Ministry of Health sources and are served again"
+        "23 official explanations are now in English, the language of their source."
       ]
     },
     {
       "version": "v221",
       "date": "2026-10-11",
       "changes": [
-        "82 practice questions are now in English, written from their source instead of translated",
-        "17 official explanations are now in English, the language of their source",
-        "46 hidden practice questions were fixed or confirmed from the book and are served again"
+        "82 practice questions are now in English, written from their source instead of translated."
       ]
     },
     {
       "version": "v220",
       "date": "2026-10-11",
       "changes": [
-        "40 official explanations are now in English, the language of their source"
+        "40 official explanations are now in English, the language of their source."
       ]
     },
     {
       "version": "v219",
       "date": "2026-10-11",
       "changes": [
-        "106 official explanations are now in English, the language of their source"
+        "106 official explanations are now in English, the language of their source."
       ]
     },
     {
       "version": "v218",
       "date": "2026-10-11",
       "changes": [
-        "1 practice questions are now in English, written from their source instead of translated",
-        "306 official explanations are now in English, the language of their source"
+        "1 practice questions are now in English, written from their source instead of translated."
       ]
     },
     {
       "version": "v217",
       "date": "2026-10-11",
       "changes": [
-        "556 practice questions are now in English, written from their source instead of translated",
-        "234 official explanations are now in English, the language of their source"
+        "556 practice questions are now in English, written from their source instead of translated."
       ]
     },
     {
       "version": "v216",
       "date": "2026-10-11",
       "changes": [
-        "828 practice questions are now in English, written from their source instead of translated"
+        "828 practice questions are now in English, written from their source instead of translated."
       ]
     },
     {
       "version": "v215",
       "date": "2026-10-11",
       "changes": [
-        "Long links now wrap on phones, source quotes start on their own line, and 9 explanations were tidied (of 32 reviewed) (no slashes between Hebrew words, no stray English clauses or Clinical Pearl sections)."
+        "Long links wrap on phones, and source quotations start on their own line."
       ]
     },
     {
       "version": "v214",
       "date": "2026-10-11",
       "changes": [
-        "Rewritten explanations: 52 practice questions were rewritten from the source",
-        "52 hidden practice questions were fixed or confirmed from the book and are served again"
+        "More questions explain why the correct option fits and why the alternatives do not."
       ]
     },
     {
       "version": "v213",
       "date": "2026-10-11",
       "changes": [
-        "Rewritten explanations: 343 practice questions were rewritten from the source",
-        "343 hidden practice questions were fixed or confirmed from the book and are served again"
+        "More questions explain why the correct option fits and why the alternatives do not."
       ]
     },
     {
       "version": "v212",
       "date": "2026-10-11",
       "changes": [
-        "Rewritten explanations: 553 practice questions were rewritten from the source",
-        "554 hidden practice questions were fixed or confirmed from the book and are served again"
+        "More questions explain why the correct option fits and why the alternatives do not."
       ]
     },
     {
       "version": "v211",
       "date": "2026-10-11",
       "changes": [
-        "Drill, source-checked and generated practice now appear in Practice and in mock papers by default; Practice settings can still turn each group off. Hidden practice stays off, and the exam simulation stays past papers only."
+        "Drill, source-checked and generated practice now appear in Practice and in mock papers by default; Practice settings can still turn each group off."
       ]
     },
     {
@@ -2653,161 +2567,161 @@
       "version": "v209",
       "date": "2026-10-11",
       "changes": [
-        "Rewritten explanations: 51 questions now explain why the answer is right and why each other option is wrong, from the source"
+        "More questions explain why the correct option fits and why the alternatives do not."
       ]
     },
     {
       "version": "v208",
       "date": "2026-10-11",
       "changes": [
-        "Rewritten explanations: 82 questions now explain why the answer is right and why each other option is wrong, from the source"
+        "More questions explain why the correct option fits and why the alternatives do not."
       ]
     },
     {
       "version": "v207",
       "date": "2026-10-11",
       "changes": [
-        "432 generated practice questions whose answer no checked source confirms are now hidden by default, so Practice serves only questions backed by the book or another checked source; Practice settings, Include hidden practice, serves them."
+        "Practice hides questions whose answers could not be confirmed from a source."
       ]
     },
     {
       "version": "v206",
       "date": "2026-10-11",
       "changes": [
-        "Rewritten explanations: 13 explanations no longer name options by their shuffled letter and lost other leftovers"
+        "More questions explain why the correct option fits and why the alternatives do not."
       ]
     },
     {
       "version": "v205",
       "date": "2026-10-11",
       "changes": [
-        "Rewritten explanations: 25 explanations no longer name options by their shuffled letter and lost other leftovers"
+        "More questions explain why the correct option fits and why the alternatives do not."
       ]
     },
     {
       "version": "v204",
       "date": "2026-10-11",
       "changes": [
-        "Rewritten explanations: 232 explanations no longer name options by their shuffled letter and lost other leftovers"
+        "More questions explain why the correct option fits and why the alternatives do not."
       ]
     },
     {
       "version": "v203",
       "date": "2026-10-10",
       "changes": [
-        "Rewritten explanations: 111 explanations no longer name options by their shuffled letter and lost other leftovers"
+        "More questions explain why the correct option fits and why the alternatives do not."
       ]
     },
     {
       "version": "v202",
       "date": "2026-10-10",
       "changes": [
-        "Rewritten explanations: 2 practice questions were rewritten from the source; 414 explanations no longer name options by their shuffled letter and lost other leftovers"
+        "More questions explain why the correct option fits and why the alternatives do not."
       ]
     },
     {
       "version": "v201",
       "date": "2026-10-10",
       "changes": [
-        "Rewritten explanations: 1 practice questions were rewritten from the source; 263 explanations no longer name options by their shuffled letter and lost other leftovers"
+        "More questions explain why the correct option fits and why the alternatives do not."
       ]
     },
     {
       "version": "v200",
       "date": "2026-10-10",
       "changes": [
-        "Rewritten explanations: 1 questions now explain why the answer is right and why each other option is wrong, from the source"
+        "More questions explain why the correct option fits and why the alternatives do not."
       ]
     },
     {
       "version": "v199",
       "date": "2026-10-10",
       "changes": [
-        "Rewritten explanations: 1 questions now explain why the answer is right and why each other option is wrong, from the source; 1 practice questions were rewritten from the source"
+        "More questions explain why the correct option fits and why the alternatives do not."
       ]
     },
     {
       "version": "v198",
       "date": "2026-10-10",
       "changes": [
-        "Rewritten explanations: 5 questions now explain why the answer is right and why each other option is wrong, from the source; 5 practice questions were rewritten from the source"
+        "More questions explain why the correct option fits and why the alternatives do not."
       ]
     },
     {
       "version": "v197",
       "date": "2026-10-10",
       "changes": [
-        "Rewritten explanations: 177 questions now explain why the answer is right and why each other option is wrong, from the source; 153 practice questions were rewritten from the source"
+        "More questions explain why the correct option fits and why the alternatives do not."
       ]
     },
     {
       "version": "v196",
       "date": "2026-10-10",
       "changes": [
-        "Rewritten explanations: 4 questions now explain why the answer is right and why each other option is wrong, from the source"
+        "More questions explain why the correct option fits and why the alternatives do not."
       ]
     },
     {
       "version": "v195",
       "date": "2026-10-10",
       "changes": [
-        "432 generated practice questions that the explanation audit found flawed (garbled wording, two defensible answers, or an answer given away by its form) are now hidden by default; Practice settings, Include hidden practice, serves them."
+        "Practice hides questions with ambiguous or poorly worded answer choices."
       ]
     },
     {
       "version": "v194",
       "date": "2026-10-10",
       "changes": [
-        "Rewritten explanations: 21 questions now explain why the answer is right and why each other option is wrong, from the source"
+        "More questions explain why the correct option fits and why the alternatives do not."
       ]
     },
     {
       "version": "v193",
       "date": "2026-10-10",
       "changes": [
-        "Rewritten explanations: 127 questions now explain why the answer is right and why each other option is wrong, from the source"
+        "More questions explain why the correct option fits and why the alternatives do not."
       ]
     },
     {
       "version": "v192",
       "date": "2026-10-10",
       "changes": [
-        "Rewritten explanations: 180 questions now explain why the answer is right and why each other option is wrong, from the source"
+        "More questions explain why the correct option fits and why the alternatives do not."
       ]
     },
     {
       "version": "v191",
       "date": "2026-10-10",
       "changes": [
-        "Rewritten explanations: 178 questions now explain why the answer is right and why each other option is wrong, from the source"
+        "More questions explain why the correct option fits and why the alternatives do not."
       ]
     },
     {
       "version": "v190",
       "date": "2026-10-10",
       "changes": [
-        "Rewritten explanations: 126 questions now explain why the answer is right and why each other option is wrong, from the source; 4 number-recall questions were rewritten to test the point behind the number"
+        "More questions explain why the correct option fits and why the alternatives do not."
       ]
     },
     {
       "version": "v189",
       "date": "2026-10-10",
       "changes": [
-        "Rewritten explanations: 223 questions now explain why the answer is right and why each other option is wrong, from the source; 5 number-recall questions were rewritten to test the point behind the number"
+        "More questions explain why the correct option fits and why the alternatives do not."
       ]
     },
     {
       "version": "v188",
       "date": "2026-10-10",
       "changes": [
-        "Rewritten explanations: 247 questions now explain why the answer is right and why each other option is wrong, from the source; 8 number-recall questions were rewritten to test the point behind the number"
+        "More questions explain why the correct option fits and why the alternatives do not."
       ]
     },
     {
       "version": "v187",
       "date": "2026-10-10",
       "changes": [
-        "Rewritten explanations: 379 questions now explain why the answer is right and why each other option is wrong, from the source; 88 number-recall questions were rewritten to test the point behind the number"
+        "More questions explain why the correct option fits and why the alternatives do not."
       ]
     },
     {
@@ -2821,7 +2735,7 @@
       "version": "v185",
       "date": "2026-10-10",
       "changes": [
-        "Fixed: the sepsis question now tests what to do (broad initial coverage for the gram-negative organisms more common in older adults) instead of a bare percentage, and a driving-law explanation loses an unsourced CDR sentence. If you marked the sepsis question Bad, unflag it in Flags to see the new version."
+        "The sepsis practice question now asks about the treatment decision."
       ]
     },
     {
@@ -2842,7 +2756,7 @@
       "version": "v182",
       "date": "2026-10-10",
       "changes": [
-        "Fixed: four questions you flagged. The falls question about a wrist fracture before discharge has a corrected stem, new options and an explanation from Hazzard; the bvFTD criteria question now lists the six symptoms; 2023 Q31 (MACE) loses a stray full stop; 2022 Q15 (back-pain red flags) now explains that prolonged systemic use is a reasonable reading of the steroid item, while the cited passages do not specify a route. If you marked any of them Bad, unflag them in Flags to see the fixed versions."
+        "Fixed: four questions you flagged."
       ]
     },
     {
@@ -2863,17 +2777,14 @@
       "version": "v179",
       "date": "2026-10-10",
       "changes": [
-        "New: in Shuffled order the Question bank leaves out questions you have already answered; a question you answer stays on screen until you reshuffle or reopen the bank. Source and Topic order, Missed only and Review still show them. Fixed: five questions you flagged (vertebral fracture, cardiac rehabilitation, the patient's right to read the medical record, spironolactone in CKD, and seizure versus syncope, now under Syncope/Dizziness). If you marked any of them Bad or Wrong topic, unflag them in Flags to see the fixed versions."
+        "New: in Shuffled order the Question bank leaves out questions you have already answered; a question you answer stays on screen until you reshuffle or reopen the bank."
       ]
     },
     {
       "version": "v178",
       "date": "2026-10-10",
       "changes": [
-        "Fixed: changing the Mock builder topic no longer shrinks or ends the paper you already started.",
-        "Fixed: the thyroid practice question on an 82-year-old with TSH 8 no longer gives its answer away; its wrong options and explanation now come from Hazzard p.1553 and Figure 98-4.",
-        "Added: the explanations of 2021-Dec Q1 (ischemic stroke) and 2026-Jun Q77 (bone disease on dialysis) now say, from Hazzard, why their other options are wrong.",
-        "If you marked any of these three questions Bad, unflag them in Flags to see the fixed versions."
+        "Fixed: changing the Mock builder topic no longer shrinks or ends the paper you already started."
       ]
     },
     {
@@ -2887,14 +2798,14 @@
       "version": "v176",
       "date": "2026-10-10",
       "changes": [
-        "Fixed: opening Statistics could stop automatic backups, the update button and cloud sync. If your update button fails once, close the app completely and reopen it. The Israeli law & ethics source no longer says it holds only past exams."
+        "Fixed: opening Statistics could stop automatic backups, the update button and cloud sync."
       ]
     },
     {
       "version": "v175",
       "date": "2026-10-10",
       "changes": [
-        "Question fixes: 17 past questions now show their correct chapter; 36 infection practice questions hidden by a wrong chapter-3 label are back in Practice as generated practice; 34 diabetes and thyroid practice questions now point to chapter 99, 98 or 97 instead of 40; 9 practice questions moved to the topic they ask about; changing Source no longer clears the chosen topic."
+        "Seventeen past-exam questions are now listed under the correct chapter."
       ]
     },
     {
@@ -2922,7 +2833,7 @@
       "version": "v171",
       "date": "2026-10-10",
       "changes": [
-        "Fixes from the phone test: quote markers and stray punctuation removed from 33 explanations, one law source note reordered, and the question header's Reader chapter and required-list note now follow its Study link."
+        "Question explanations have fewer stray punctuation marks."
       ]
     },
     {
@@ -2950,7 +2861,7 @@
       "version": "v167",
       "date": "2026-10-10",
       "changes": [
-        "31 past-exam explanations that stopped short now explain every wrong option, from Hazzard 8e, Harrison 22e and Israeli sources; where no source in hand settles an option, a note names the missing step."
+        "Another 31 past-exam explanations now discuss the wrong options."
       ]
     },
     {
@@ -3097,7 +3008,7 @@
       "version": "v146",
       "date": "2026-10-08",
       "changes": [
-        "Negative numbers keep their minus sign; English titles in brackets read in order and short ones stay on one line; three cut-off explanations completed from their sources (or marked incomplete where no source is in hand); Statistics section headings no longer hide under the top bar; Jun 2022 Q78 bracket fixed."
+        "Minus signs and bracketed English titles read in the correct order in Hebrew."
       ]
     },
     {
@@ -3111,9 +3022,7 @@
       "version": "v144",
       "date": "2026-10-08",
       "changes": [
-        "Statistics readable in dark mode; English names with &, hyphens, dashes or arrows read in order inside Hebrew.",
-        "Patient lab values in bold, apart from the normal ranges.",
-        "Two contradictory heart-failure practice questions retired."
+        "Statistics readable in dark mode; English names with &, hyphens, dashes or arrows read in order inside Hebrew."
       ]
     },
     {
@@ -3127,9 +3036,7 @@
       "version": "v142",
       "date": "2026-10-08",
       "changes": [
-        "Fixes from the phone test: Missed / flags and Mock builder open from any Practice screen, Source lines show titles, English phrases inside Hebrew read in order, and list bullets stay inside the card.",
-        "A question flagged Bad no longer appears in Practice saved questions.",
-        "Missing words restored in 6 past-exam questions, from the official papers."
+        "Fixes from the phone test: Missed / flags and Mock builder open from any Practice screen, Source lines show titles, English phrases inside Hebrew read in order, and list bullets stay inside the card."
       ]
     },
     {
@@ -3143,26 +3050,21 @@
       "version": "v140",
       "date": "2026-10-08",
       "changes": [
-        "Statistics: your clean rate overall, by topic, by exam paper and in each chapter, with the topics most at risk first.",
-        "Week by week: questions answered and first-try accuracy on new official questions, from this release on.",
-        "A Bad question button on every question; 13 number-recall drill questions retired.",
-        "Page-header dates removed from 13 Sep 2024 answers."
+        "Statistics: your clean rate overall, by topic, by exam paper and in each chapter, with the topics most at risk first."
       ]
     },
     {
       "version": "v139",
       "date": "2026-10-08",
       "changes": [
-        "Practice opens where you left off, and Practice settings stay as you set them.",
-        "Display fixes for English text, prefixes, citations and source names; 22 US-only practice questions retired."
+        "Practice opens where you left off, and Practice settings stay as you set them."
       ]
     },
     {
       "version": "v138",
       "date": "2026-10-08",
       "changes": [
-        "Save questions and topics for revision: Save buttons on every question and a Saved tab in the Question bank.",
-        "Hebrew display fixes in explanations: on-screen option letters, mixed Hebrew–English citations, arrows and prefixes; document titles instead of file names."
+        "Save questions and topics for revision: Save buttons on every question and a Saved tab in the Question bank."
       ]
     },
     {
@@ -3176,21 +3078,21 @@
       "version": "v136",
       "date": "2026-10-07",
       "changes": [
-        "Two practice questions checked against Hazzard: the ciprofloxacin renal-dosing question keeps its answer with a new page-cited explanation (Tables 106-6 and 105-11), and the herpes zoster antiviral question is retired because Table 107-1 supports more than one of its options."
+        "The ciprofloxacin dosing question now has an explanation linked to the book page."
       ]
     },
     {
       "version": "v135",
       "date": "2026-10-07",
       "changes": [
-        "New cards with page-cited summaries: acute hip fracture (NEJM, with its correspondence), the AGS Choosing Wisely list, and the Ministry of Health procedure on nursing hospitals and the health funds, each linked to the past-paper questions that cite it; 9 past-paper explanations re-checked against those sources."
+        "New reading cards cover acute hip fracture and the AGS Choosing Wisely list."
       ]
     },
     {
       "version": "v134",
       "date": "2026-10-07",
       "changes": [
-        "Practice settings: answer options of past-exam questions in the bank are now shuffled by default (switch in Practice settings; the exam simulation keeps the official order). The Question bank also opens in Shuffled order, years and topics mixed; Source order is still under Sort by."
+        "Practice settings: answer options of past-exam questions in the bank are now shuffled by default (switch in Practice settings; the exam simulation keeps the official order)."
       ]
     },
     {
@@ -3211,98 +3113,98 @@
       "version": "v131",
       "date": "2026-10-07",
       "changes": [
-        "Harrison 22e: page-cited summaries of the ten chapters on the required list, each linked to the past-paper questions that cite it (24 questions); 11 more Harrison-cited questions are listed on the Harrison card as outside the required chapters. Restored the question mark in 2026 Q23."
+        "Ten required Harrison chapters now have summaries linked to their past-exam questions."
       ]
     },
     {
       "version": "v130",
       "date": "2026-10-07",
       "changes": [
-        "New cards with page-cited summaries: AGS Beers 2023 (required article), stroke rehabilitation handbook, Lancet dementia commission, ADA diabetes in older adults, and advanced dementia (NEJM), each linked to the past-paper questions that cite it; where a question cites an older edition, the card says so, official answer first. 2 more questions linked to existing cards; 5 text fixes; 2 past-paper explanations re-checked."
+        "New reading cards cover the Beers criteria, stroke rehabilitation and the dementia commission."
       ]
     },
     {
       "version": "v129",
       "date": "2026-10-07",
       "changes": [
-        "Text fixes in 6 practice questions: a wrong symptom in one stem, wording that gave the answer away in two, garbled wording in three, and wrong figure or section numbers in three. No answers changed."
+        "Text fixes in 6 practice questions: a wrong symptom in one stem, wording that gave the answer away in two, garbled wording in three, and wrong figure or section numbers in three."
       ]
     },
     {
       "version": "v128",
       "date": "2026-10-07",
       "changes": [
-        "57 past-paper explanations were re-checked, counting an answer that follows from its source by definition, implication, a stated rule, an exception or elimination, not only word for word. Now explained from the source: 9. Note naming the missing step: 32. Source differs from the key (shown side by side): 13. Not covered by the sources in hand: 3."
+        "57 past-paper explanations were re-checked, counting an answer that follows from its source by definition, implication, a stated rule, an exception or elimination, not only word for word."
       ]
     },
     {
       "version": "v127",
       "date": "2026-10-07",
       "changes": [
-        "149 generated practice questions that could not be checked against any source and whose right answer stood out by length are now hidden from Practice. To see them, turn on 'Include unverifiable practice with a standout answer' in Practice settings."
+        "149 generated practice questions that could not be checked against any source and whose right answer stood out by length are now hidden from Practice."
       ]
     },
     {
       "version": "v126",
       "date": "2026-10-07",
       "changes": [
-        "Batch 11 practice questions (answer stood out by length) were checked against their real source (Israeli law files, Brookdale, articles, or the whole book). Source-checked: 16 (options evened out in 0 of them). Corrected: 5 (see Practice → Changed questions). Retired: 0. Not checkable with sources in hand, kept with the generated-practice warning: 60."
+        "More practice questions with conspicuously long correct answers have been checked against their sources."
       ]
     },
     {
       "version": "v125",
       "date": "2026-10-06",
       "changes": [
-        "Batch 10 practice questions (answer stood out by length) were checked against their real source (Israeli law files, Brookdale, articles, or the whole book). Source-checked: 18 (options evened out in 0 of them). Corrected: 3 (see Practice → Changed questions). Retired: 0. Not checkable with sources in hand, kept with the generated-practice warning: 63."
+        "More practice questions with conspicuously long correct answers have been checked against their sources."
       ]
     },
     {
       "version": "v124",
       "date": "2026-10-06",
       "changes": [
-        "Batch 9 practice questions (answer stood out by length) were checked against their real source (Israeli law files, Brookdale, articles, or the whole book). Source-checked: 16 (options evened out in 0 of them). Corrected: 5 (see Practice → Changed questions). Retired: 0. Not checkable with sources in hand, kept with the generated-practice warning: 63."
+        "More practice questions with conspicuously long correct answers have been checked against their sources."
       ]
     },
     {
       "version": "v123",
       "date": "2026-10-06",
       "changes": [
-        "Batch 8 practice questions (answer stood out by length) were checked against their real source (Israeli law files, Brookdale, articles, or the whole book). Source-checked: 17 (options evened out in 12 of them). Corrected: 8 (see Practice → Changed questions). Retired: 0. Not checkable with sources in hand, kept with the generated-practice warning: 59."
+        "More practice questions with conspicuously long correct answers have been checked against their sources."
       ]
     },
     {
       "version": "v122",
       "date": "2026-10-06",
       "changes": [
-        "Batch 7 practice questions (answer stood out by length) were checked against their real source (Israeli law files, Brookdale, articles, or the whole book). Source-checked: 26 (options evened out in 26 of them). Corrected: 13 (see Practice → Changed questions). Retired: 0. Not checkable with sources in hand, kept with the generated-practice warning: 45."
+        "More practice questions with conspicuously long correct answers have been checked against their sources."
       ]
     },
     {
       "version": "v121",
       "date": "2026-10-06",
       "changes": [
-        "Batch 6 practice questions (answer stood out by length) were checked against their real source (Israeli law files, Brookdale, articles, or the whole book). Source-checked: 19 (options evened out in 19 of them). Corrected: 8 (see Practice → Changed questions). Retired: 0. Not checkable with sources in hand, kept with the generated-practice warning: 57."
+        "More practice questions with conspicuously long correct answers have been checked against their sources."
       ]
     },
     {
       "version": "v120",
       "date": "2026-10-06",
       "changes": [
-        "Batch 5 practice questions (answer stood out by length) were checked against their real source (Israeli law files, Brookdale, articles, or the whole book). Source-checked: 24 (options evened out in 24 of them). Corrected: 6 (see Practice → Changed questions). Retired: 1. Not checkable with sources in hand, kept with the generated-practice warning: 53."
+        "More practice questions with conspicuously long correct answers have been checked against their sources."
       ]
     },
     {
       "version": "v119",
       "date": "2026-10-06",
       "changes": [
-        "60 past-paper explanations that carried a 'being checked' or 'under review' note were checked against their source. Completed: 3. Final note on what the source does not explain: 38. Not covered by the sources in hand: 19."
+        "60 past-paper explanations that carried a 'being checked' or 'under review' note were checked against their source."
       ]
     },
     {
       "version": "v118",
       "date": "2026-10-06",
       "changes": [
-        "One practice question on tube feeding in advanced dementia now adds the Ministry of Health recommendation that NG is not a permanent feeding route and PEG is preferred for comfort where medically possible."
+        "The tube-feeding question now includes the Ministry of Health recommendation."
       ]
     },
     {
@@ -3316,35 +3218,35 @@
       "version": "v116",
       "date": "2026-10-06",
       "changes": [
-        "Batch 4 practice questions (answer stood out by length) were checked against their real source (Israeli law files, Brookdale, articles, or the whole book). Source-checked and evened out: 28. Corrected: 9 (see Practice → Changed questions). Retired: 0. Not checkable with sources in hand, kept with the generated-practice warning: 46."
+        "More practice questions with conspicuously long correct answers have been checked against their sources."
       ]
     },
     {
       "version": "v115",
       "date": "2026-10-06",
       "changes": [
-        "Practice questions retired in v111–v113 were re-checked against their real source (Israeli law files, Brookdale, articles, or the whole book). Verified and restored: 27. Corrected: 22 (see Practice → Changed questions). Still retired: 17. Not checkable with sources in hand, kept with the generated-practice warning: 103."
+        "Practice questions retired in v111–v113 were re-checked against their real source (Israeli law files, Brookdale, articles, or the whole book)."
       ]
     },
     {
       "version": "v113",
       "date": "2026-10-06",
       "changes": [
-        "Batch 3 of 4: practice questions where the right answer stood out by length were checked against the book and rewritten (or retired)."
+        "More practice questions with conspicuously long correct answers have been checked against their sources."
       ]
     },
     {
       "version": "v112",
       "date": "2026-10-06",
       "changes": [
-        "Batch 2 of 4: practice questions where the right answer stood out by length were checked against the book and rewritten (or retired)."
+        "More practice questions with conspicuously long correct answers have been checked against their sources."
       ]
     },
     {
       "version": "v111",
       "date": "2026-10-06",
       "changes": [
-        "Batch 1 of 4: practice questions where the right answer stood out by length were checked against the book and rewritten (or retired)."
+        "More practice questions with conspicuously long correct answers have been checked against their sources."
       ]
     },
     {
@@ -3587,7 +3489,7 @@
       "date": "2026-10-05",
       "releasedAt": "2026-10-05T09:15:46.261270+00:00",
       "changes": [
-        "Tap the handle at the top of any panel to expand it to most of the screen; tap again to shrink. The update button is now solid and easier to tap."
+        "Tap the handle at the top of any panel to expand it to most of the screen; tap again to shrink."
       ]
     },
     {
@@ -3595,7 +3497,7 @@
       "date": "2026-10-05",
       "releasedAt": "2026-10-05T08:53:43.357522+00:00",
       "changes": [
-        "Page-backed explanations added for 93 past-paper questions marked under review. Your affected ones are in Practice → Changed questions; unresolved notes remain visible."
+        "Page-backed explanations added for 93 past-paper questions marked under review."
       ]
     },
     {
@@ -3611,9 +3513,7 @@
       "date": "2026-10-05",
       "releasedAt": "2026-10-04T21:36:20.319596+00:00",
       "changes": [
-        "Corrected explanations and source details in the 2020 and December 2021 papers, plus two recent-paper fixes. 163 questions updated.",
-        "Your affected questions are in Practice > Changed questions. Unresolved source details remain visibly under review.",
-        "Shortened recent release notes; your saved answers and review list are preserved."
+        "Corrected explanations and source details in the 2020 and December 2021 papers, plus two recent-paper fixes. 163 questions updated."
       ]
     },
     {
@@ -3621,8 +3521,7 @@
       "date": "2026-10-04",
       "releasedAt": "2026-10-04T20:25:26.452168+00:00",
       "changes": [
-        "Corrected content in 228 past-paper questions. Your affected ones are in Practice > Changed questions.",
-        "Official keys and your saved progress are preserved."
+        "Corrected content in 228 past-paper questions."
       ]
     },
     {
@@ -3630,16 +3529,14 @@
       "date": "2026-10-04",
       "releasedAt": "2026-10-04T18:30:12.792801+00:00",
       "changes": [
-        "Corrected content in 231 past-paper questions. Your affected ones are in Practice > Changed questions.",
-        "Official keys and your saved progress are preserved."
+        "Corrected content in 231 past-paper questions."
       ]
     },
     {
       "version": "v72",
       "date": "2026-10-04",
       "changes": [
-        "Corrected content in 50 past-paper questions. Your affected ones are in Practice > Changed questions.",
-        "Official keys and your saved progress are preserved."
+        "Corrected content in 50 past-paper questions."
       ],
       "releasedAt": "2026-10-04T16:57:04Z"
     },
@@ -3647,83 +3544,63 @@
       "version": "v71",
       "date": "2026-10-04",
       "changes": [
-        "Find questions under Syncope/Dizziness and nine more chapter topics: Sarcopenia, Hip Fractures, Behavioral Symptoms of Dementia, Benign Prostate Disorders, Immunology/Inflammation, Valvular Heart Disease, Hematologic Malignancies/Plasma Cell Disorders, Rheumatoid/Autoimmune Disease, Back Pain/Spinal Stenosis.",
-        "Questions can now sit in more than one topic. The mock builder also has an optional topic filter.",
-        "Clearer source lines distinguish the original edition from Study links. Chapter badges now say Asked, with the paper date.",
-        "Wider desktop questions, sticky chapter filters and compact Unsure controls. Lab tables checked against the official papers are easier to read, and explanation headings use the same font as the question. No answers changed."
+        "Questions can appear under more than one relevant topic."
       ]
     },
     {
       "version": "v70-r1",
       "date": "2026-10-04",
       "changes": [
-        "Fixed English terms and lab units appearing scrambled inside Hebrew questions, and the explanation box no longer cuts text off on phones. No answers changed."
+        "Fixed English terms and lab units appearing scrambled inside Hebrew questions, and the explanation box no longer cuts text off on phones."
       ]
     },
     {
       "version": "v70",
       "date": "2026-10-04",
       "changes": [
-        "Complex-nursing staffing card: the house-physician count is 2, with 3 permanent and 2 temporary consultants. Revisit Required reading → item 11 if you learned the earlier count.",
-        "IWG and VasCog article cards use the revised supplied summaries; “ms p.” identifies manuscript pages. Revisit their diagnostic qualifiers before answering related questions.",
-        "Open Text → What’s new for release notes. A dot on Text marks a release you have not read yet.",
-        "For troubleshooting, tap the Text & appearance title seven times quickly. You can copy or download a local diagnostic log without sharing your answers.",
-        "The VasCog card now distinguishes gait mentioned in table guidance from gait excluded from the consensus diagnostic criteria; see the note below its bullets."
+        "Complex-nursing staffing card: the house-physician count is 2, with 3 permanent and 2 temporary consultants."
       ]
     },
     {
       "version": "v69",
       "date": "2026-10-04",
       "changes": [
-        "Required reading now includes IWG, VasCog, AA diagnostic criteria and JAMA dementia prevention/treatment article cards, with links to their past questions.",
-        "The FIM card adds information from Hazzard’s table but remains partial; the full scoring manual is not available here.",
-        "Not yet available: NEJM hearing-loss article. Beers 2023 is listed for direct reading."
+        "Required reading now includes IWG, VasCog, AA diagnostic criteria and JAMA dementia prevention/treatment article cards, with links to their past questions."
       ]
     },
     {
       "version": "v68",
       "date": "2026-10-04",
       "changes": [
-        "Required reading now has 15 IMA cards covering laws, placement, rehabilitation, staffing, the Brookdale yearbook and FIM.",
-        "December 2021 Q95: the unsupported explanation is withdrawn; the accepted answer remains ג. Revisit the explanation notice if you used it to study.",
-        "FIM remains partial. The required journal articles were not yet available in this release.",
-        "Exam simulation now starts with a four-hour default; you can still choose a custom duration."
+        "Required reading now has 15 IMA cards covering laws, placement, rehabilitation, staffing, the Brookdale yearbook and FIM."
       ]
     },
     {
       "version": "v67",
       "date": "2026-10-04",
       "changes": [
-        "June 2023 Q12, Q29, Q30 and Q32: swapped images replaced. Redo these questions if you answered them using the earlier images.",
-        "May 2024 Q35 and Q69: wrong images replaced. Redo them if already answered. Open the image from the question to zoom."
+        "June 2023 Q12, Q29, Q30 and Q32: swapped images replaced."
       ]
     },
     {
       "version": "v66-r1",
       "date": "2026-10-04",
       "changes": [
-        "May 2024 Q4, Q8 and Q16: figures restored; Q16 also has its original image-based prompt. Redo these if you answered before the correction.",
-        "June 2022 Q58 and May 2024 Q4/Q8: available complete explanations restored. June 2022 Q5 remains incomplete; May 2024 Q16 has no verified explanation for its restored prompt. Revisit their explanation notices.",
-        "Search question text in the bank, mock papers and simulations. Simulation search keeps answers hidden.",
-        "Contents links now reach numbered headings; Back from a memory-aid question returns to your Study notes and scroll position.",
-        "Superscript units read in the correct direction; Text has a larger Close button and the mock filter says “Past-exam level.”"
+        "May 2024 Q4, Q8 and Q16: figures restored; Q16 also has its original image-based prompt."
       ]
     },
     {
       "version": "v66",
       "date": "2026-10-04",
       "changes": [
-        "Fixes only. Superseded by v66-r1, listed above."
+        "Fixes only."
       ]
     },
     {
       "version": "v65",
       "date": "2026-10-04",
       "changes": [
-        "Next and Previous in the question bank bring the question prompt into view. Drugs → Reading returns to your chapter; Drugs → Chapters opens the library.",
-        "Simulation countdown stays below the header while you scroll. Completed Daily Review shows 10 of 10 or 30 of 30.",
-        "FEV₁/FVC displays in the correct order in questions. The bank filter now says “Exam level.”",
-        "Find no longer blanks question-only screens; question search arrived in v66-r1."
+        "Next and Previous in the question bank bring the question prompt into view."
       ]
     },
     {
@@ -3737,50 +3614,42 @@
       "version": "v63",
       "date": "2026-10-04",
       "changes": [
-        "Choose several years or levels together in the bank and mock-builder filters; reopen them to keep your selection.",
-        "Unsure tells you when an answered question is due for review. Removing Unsure shows brief confirmation."
+        "Choose several years or levels together in the bank and mock-builder filters; reopen them to keep your selection."
       ]
     },
     {
       "version": "v62",
       "date": "2026-10-04",
       "changes": [
-        "Study pages now keep only 21 memory aids tied to past exam questions; the other 91 aids were removed.",
-        "Each remaining aid has a “Tested” question link. Pages with no retained aids no longer show an empty Memory aids section."
+        "Study pages now keep only 21 memory aids tied to past exam questions; the other 91 aids were removed."
       ]
     },
     {
       "version": "v61",
       "date": "2026-10-04",
       "changes": [
-        "Open Drugs from Chapters to search generic names, book brand names or drug classes.",
-        "Expand a drug or class for book passages, study summaries and related official questions. Back returns to your search."
+        "Open Drugs from Chapters to search generic names, book brand names or drug classes."
       ]
     },
     {
       "version": "v60",
       "date": "2026-10-04",
       "changes": [
-        "Study pages gained a collapsed Memory aids section with cues and book-page references. These cues are separate from the book text.",
-        "This release initially added 112 aids; v62 later kept only the 21 tied to past questions."
+        "Study pages gained a collapsed Memory aids section with cues and book-page references."
       ]
     },
     {
       "version": "v59",
       "date": "2026-10-04",
       "changes": [
-        "Practice → Exam simulation offers eight official papers, a timer, flags and a question navigator. Answers remain hidden until submission.",
-        "Resume a saved simulation after closing the app; the timer continues. After submission, review your result and all 100 questions.",
-        "The initial practice duration was adjustable. The current reader offers a four-hour default."
+        "Practice → Exam simulation offers eight official papers, a timer, flags and a question navigator."
       ]
     },
     {
       "version": "v58",
       "date": "2026-10-04",
       "changes": [
-        "Chapters gained Study pages for Emergency Department Care, Perioperative Care, Muscle Aging and Sarcopenia, Cardiovascular Aging and Kidney Aging.",
-        "Each new Study page has recall questions, cited book pages and relevant tables or figures. Related exam questions link to those pages.",
-        "These are Study pages; the full chapters are not yet in the reader."
+        "Chapters gained Study pages for Emergency Department Care, Perioperative Care, Muscle Aging and Sarcopenia, Cardiovascular Aging and Kidney Aging."
       ]
     },
     {

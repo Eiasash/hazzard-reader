@@ -91,6 +91,14 @@ window.HazzardPlan = (() => {
     v.timer = {paperId: id, limit: Math.max(60, Math.round(questions * pace)), start: now, done: false, at: Math.max(now, (v.timer?.at || 0) + 1)};
     return write(v);
   }
+  function pauseTimer(id,pause){
+    const v=read(),t=v.timer;
+    if(!t||t.paperId!==id||t.done||Boolean(t.pausedAt)===pause)return;
+    const now=Date.now();
+    if(pause)t.pausedAt=now;
+    else{t.start+=Math.max(0,now-t.pausedAt);delete t.pausedAt;}
+    t.at=Math.max(now,t.at+1);write(v);
+  }
   function stopTimer(id, clear = false) {
     const v = read(); if (!v.timer || v.timer.paperId !== id) return v;
     v.timer = clear ? null : {...v.timer, done: true, at: Math.max(Date.now(), v.timer.at + 1)};
@@ -167,5 +175,5 @@ window.HazzardPlan = (() => {
   addEventListener('hazzard-storage-status', syncSettings);
   addEventListener('storage', event => { if (event.key === KEY || event.key === null) dispatchEvent(new Event('hazzard-plan-change')); });
   const clock = seconds => { const s = Math.max(0, Math.round(seconds)); const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), r = s % 60; return (h ? h + ':' + String(m).padStart(2, '0') : m) + ':' + String(r).padStart(2, '0'); };
-  return {KEY, TAGS, SUBSPEC_PACE, BASIC_PACE, empty, valid, canonical, merge, read, write, examDate, daysLeft, setExamDate, capDue, errorFor, errors, setError, timer, paperId, startTimer, stopTimer, clock, daysBetween, bindSettings, syncSettings};
+  return {KEY, TAGS, SUBSPEC_PACE, BASIC_PACE, empty, valid, canonical, merge, read, write, examDate, daysLeft, setExamDate, capDue, errorFor, errors, setError, timer, paperId, startTimer, pauseTimer, stopTimer, clock, daysBetween, bindSettings, syncSettings};
 })();

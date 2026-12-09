@@ -424,6 +424,9 @@ async function renderQuestion() {
     history.replaceState({pp: 'quiz', pack: session.pack}, '');
     await renderQuestion();
   }}, session.index + 1 >= session.order.length ? 'Finish' : 'Next');
+  const prev=el('button',{type:'button',class:'pp-quiet',disabled:session.index===0,onclick:async()=>{
+    prev.disabled=true;next.disabled=true;session.index--;await saveSession(session);await renderQuestion();
+  }},'Prev');
   const end = el('button', {type: 'button', class: 'pp-quiet', onclick: () => { end.disabled = true; next.disabled = true; finish(); }}, 'End session');
   const choose = async index => {
     if (session.picks.has(q.id)) return;
@@ -448,25 +451,27 @@ async function renderQuestion() {
       el('span', {class: 'pp-letter', 'aria-hidden': 'true', text: LETTERS[index]}),
       richBlock('pp-option-text', html), el('span', {class: 'pp-mark', 'aria-hidden': 'true'}),
       el('span', {id, class: 'pp-option-note', hidden: true, text: describe(index)}));
-    list.append(el('li', {}, button));
+    const cross=el('button',{type:'button',class:'pp-cross','aria-label':'Cross out option '+LETTERS[index],'aria-pressed':'false',text:'⊘'});
+    cross.onclick=()=>{const on=button.classList.toggle('pp-crossed');cross.setAttribute('aria-pressed',String(on));};
+    list.append(el('li',{},button,cross));
   });
   function reveal(index) {
     [...list.querySelectorAll('.pp-option')].forEach((button, i) => {
-      button.disabled = true;
+      button.disabled = true;button.nextElementSibling.hidden=true;
       const right = i === q.answer, chosen = i === index;
       button.classList.toggle('correct', right); button.classList.toggle('wrong', chosen && !right); button.classList.toggle('chosen', chosen);
-      button.querySelector('.pp-mark').textContent = right ? '✓' : chosen ? '✗' : '';
+      button.querySelector('.pp-mark').textContent = right ? (chosen?'Your answer · Correct':'Correct answer') : chosen ? 'Your answer' : '';
       button.querySelector('.pp-option-note').textContent = describe(i, right ? (chosen ? 'your choice, the answer' : 'the answer') : chosen ? 'your choice, wrong' : '');
     });
     const ok = index === q.answer;
     after.replaceChildren(
-      el('p', {class: 'pp-result ' + (ok ? 'correct' : 'wrong'), text: ok ? '✓ Right' : '✗ Wrong. The answer is ' + LETTERS[q.answer] + '.'}),
+      el('p', {class: 'pp-result ' + (ok ? 'correct' : 'wrong'), text: 'You chose '+LETTERS[index]+' · Correct answer: '+LETTERS[q.answer]}),
       q.explanation ? richBlock('pp-explanation', q.explanation) : el('p', {class: 'pp-meta', text: 'This question has no explanation.'}));
     addImages(after, session.pack);
   }
   show([
     el('article', {class: 'pp-question'}, el('p', {class: 'pp-tag', text: tag}), progress, stem, list, after),
-    el('div', {class: 'pp-dock'}, end, next),
+    el('div', {class: 'pp-dock'}, prev, end, next),
   ], packTitle);
   if (picked != null) reveal(picked);
   addImages(main, session.pack);

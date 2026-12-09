@@ -430,38 +430,35 @@ window.HazzardSections = (() => {
     } catch {}
     return [...byBase.values()].sort((a, b) => b.at - a.at).slice(0, 5);
   }
-  function buildRecentChapters(currentBase) {
-    const recent=recentChapters(currentBase);
-    if (!recent.length) return null;
-
-    const section = document.createElement('section');
-    section.className = 'sections-recent';
-    section.setAttribute('aria-label', 'Recent chapters');
-    const heading = document.createElement('h3');
-    heading.textContent = 'Recent chapters';
-    const list = document.createElement('ul');
-    list.className = 'sections-recent-list';
-    for (const item of recent) {
-      const li = document.createElement('li');
-      const link = document.createElement('a');
-      link.className = 'sections-recent-link';
-      link.href = '?chapter=' + encodeURIComponent(item.chapter);
-      const name = document.createElement('bdi');
-      name.textContent = (item.base === 'law' || item.base === 'articles') ? item.title : (item.base + ' · ' + item.title);
-      link.append(name);
-      if (item.chapter !== item.base && item.base !== 'articles') {
-        const badge = document.createElement('span');
-        badge.className = 'sections-recent-badge';
-        badge.textContent = 'Summary';
-        link.append(' ', badge);
-      }
-      li.append(link);
-      list.append(li);
-    }
-    section.append(heading, list);
-    return section;
+  // Device layout is a preference outside the notebook and its backup keyspace.
+  function panelPreference(key){
+    try{return JSON.parse(localStorage.getItem('reader-panel-layout')||'{}')[key];}catch{return null;}
   }
-
+  function setPanelPreference(key,value){
+    try{const prefs=JSON.parse(localStorage.getItem('reader-panel-layout')||'{}');prefs[key]=value;localStorage.setItem('reader-panel-layout',JSON.stringify(prefs));}catch{}
+  }
+  function addPanelHandle(panel,side){
+    const handle=document.createElement('div');
+    handle.className='panel-resizer';handle.tabIndex=0;handle.setAttribute('role','separator');
+    handle.setAttribute('aria-orientation','vertical');handle.setAttribute('aria-label','Resize '+side+' panel');
+    const initial=Number(panelPreference(side));
+    const set=width=>{
+      width=Math.round(Math.max(180,Math.min(innerWidth*.35,width)));
+      document.body.style.setProperty('--preferred-'+side,width+'px');
+      handle.setAttribute('aria-valuenow',width);return width;
+    };
+    if(initial)set(initial);
+    const sign=side==='sections'?1:-1;
+    let start=null;
+    handle.onpointerdown=e=>{start={x:e.clientX,width:panel.offsetWidth};handle.setPointerCapture(e.pointerId);};
+    handle.onpointermove=e=>{if(start)set(start.width+sign*(e.clientX-start.x));};
+    handle.onlostpointercapture=()=>{if(start)setPanelPreference(side,panel.offsetWidth);start=null;};
+    handle.onkeydown=e=>{
+      if(!['ArrowLeft','ArrowRight'].includes(e.key))return;
+      e.preventDefault();setPanelPreference(side,set(panel.offsetWidth+sign*(e.key==='ArrowRight'?24:-24)));
+    };
+    panel.append(handle);
+  }
   let loadCounts=()=>{};
   let release=()=>{};
   function mount({copy, scroll, landOnHeading, title, questions}) {
@@ -506,29 +503,14 @@ window.HazzardSections = (() => {
     picker.addEventListener('click', toggleGroup);
     list.before(picker);
 
-    const currentBase = baseId(chapter);
-    let recentSection = buildRecentChapters(currentBase);
-    const allChaptersWrap = document.createElement('div');
-    allChaptersWrap.className = 'sections-all-chapters';
-    const allChaptersBtn = document.createElement('button');
-    allChaptersBtn.type = 'button';
-    allChaptersBtn.className = 'sections-all-chapters-btn';
-    allChaptersBtn.dataset.view = 'library';
-    allChaptersBtn.textContent = 'All chapters';
-    allChaptersWrap.append(allChaptersBtn);
-    if (recentSection) pane.append(recentSection);
-    pane.append(allChaptersWrap);
-
-    const trigger = document.getElementById('chapterHeaderTitle');
-    trigger.dataset.sections = 'Sections';
-    trigger.setAttribute('aria-label', 'Sections, ' + trigger.textContent);
-    trigger.setAttribute('aria-haspopup', 'dialog');
-    trigger.setAttribute('aria-controls', 'panel');
     const reader = document.getElementById('reader');
-    const disposers=[];
+    const edge=document.createElement('button');
+    edge.id='edgeSections';edge.type='button';edge.innerHTML=HazzardIcon('list')+'<span>Sections</span>';
+    edge.dataset.panel='contents';edge.setAttribute('aria-controls','panel');
+    document.getElementById('fastScroll').after(edge);
+    const disposers=[()=>edge.remove()];
     // A separate strip occupies its own space only after the main chapter header scrolls away.
-    const strip=document.createElement('button');strip.type='button';strip.id='readerSectionStrip';strip.dataset.panel='contents';
-    strip.setAttribute('aria-controls','panel');strip.setAttribute('aria-haspopup','dialog');scroll.before(strip);
+
     const sections=rows.filter(row=>row.level>1);
     let frame=0,cachedOffsets=null,cachedViewHeight=0,activeHeadingId=null;
     function markActiveButtons(headingId) {
@@ -574,7 +556,7 @@ window.HazzardSections = (() => {
     }
     function invalidate(){cachedOffsets=null;queue();}
     function update(){
-      frame=0;if(!copy.isConnected||scroll.inert||!document.body.classList.contains('reader-section-mode'))return;
+      frame=0;if(!copy.isConnected||scroll.inert)return;
       if(!cachedOffsets){
         const view=scroll.getBoundingClientRect(),y=scroll.scrollTop;
         cachedViewHeight=view.height;
@@ -596,18 +578,13 @@ window.HazzardSections = (() => {
       }
       const selected=leading||previous,active=selected?selected.title:'In this chapter';
       markActiveButtons(selected?.heading?.id || null);
-      const canonical=copy.dataset.canonicalTitle||copy.querySelector('h1')?.innerText||'Sections';
-      const base=/^(?:\d+|law)s$/.test(chapter)?chapter.slice(0,-1):chapter,chapterLabel=base==='law'?'Israeli law':(base==='articles'?'':base+' · ')+canonical;
-      if(trigger.textContent!==chapterLabel)trigger.textContent=chapterLabel;
-      trigger.title=canonical;trigger.setAttribute('aria-label','Sections · '+chapterLabel+(selected?' · Current section: '+active:''));
-      if(strip.textContent!==active)strip.textContent=active;
-      strip.title=active;strip.setAttribute('aria-label','Sections · '+active);
+      edge.title='Sections · '+active;
     }
     function queue(){if(!frame)frame=requestAnimationFrame(update);}
     refreshHeading=invalidate;
     scroll.addEventListener('scroll',queue,{passive:true});copy.addEventListener('toggle',invalidate,true);copy.addEventListener('load',invalidate,true);
     const sizing=new ResizeObserver(invalidate);sizing.observe(copy);sizing.observe(scroll);
-    disposers.push(()=>{sizing.disconnect();cancelAnimationFrame(frame);scroll.removeEventListener('scroll',queue);copy.removeEventListener('toggle',invalidate,true);copy.removeEventListener('load',invalidate,true);strip.remove();});
+    disposers.push(()=>{sizing.disconnect();cancelAnimationFrame(frame);scroll.removeEventListener('scroll',queue);copy.removeEventListener('toggle',invalidate,true);copy.removeEventListener('load',invalidate,true);});
     queue();
     {
       const panelEl = document.getElementById('panel');
@@ -615,14 +592,6 @@ window.HazzardSections = (() => {
       const syncOnSheetOpen = () => {
         const openNow = !!panelEl?.open && panelEl.dataset.currentPane === 'contents';
         if (openNow && !wasContentsOpen) {
-          const freshRecent = buildRecentChapters(currentBase);
-          if (recentSection) {
-            if (freshRecent) { recentSection.replaceWith(freshRecent); recentSection = freshRecent; }
-            else { recentSection.remove(); recentSection = null; }
-          } else if (freshRecent) {
-            recentSection = freshRecent;
-            allChaptersWrap.before(recentSection);
-          }
           markActiveButtons(activeHeadingId);
           applyGroups(picker);
           requestAnimationFrame(() => {
@@ -649,29 +618,31 @@ window.HazzardSections = (() => {
       links.append(makeList(rows, new Map(), copy.lang));
       applyGroups(links); // saved open groups show from the first outline paint
       links.addEventListener('click', toggleGroup);
-      const infoSrc = document.getElementById('chapterInfoButton');
-      const outlineInfo = document.createElement('button');
-      outlineInfo.type = 'button';
-      outlineInfo.className = 'outline-info-btn';
-      outlineInfo.dataset.chapterInfo = '';
-      outlineInfo.textContent = 'Printed table notes';
-      outlineInfo.hidden = !infoSrc || infoSrc.hidden;
-      outlineInfo.onclick = () => document.getElementById('chapterInfoButton')?.click();
-      outline.append(label, links, outlineInfo);
+      const hide=document.createElement('button');hide.type='button';hide.textContent='Hide';hide.className='outline-hide';
+      const head=document.createElement('header');head.append(label,hide);
+      outline.append(head,links);
+      addPanelHandle(outline,'sections');
+      hide.onclick=()=>{setPanelPreference('sectionsHidden',true);layout();};
+      edge.onclick=event=>{
+        if(!desktop.matches)return;
+        event.stopPropagation();setPanelPreference('sectionsHidden',false);layout();
+      };
+      let startY=0;
+      edge.addEventListener('touchstart',e=>{startY=e.touches[0].clientY;},{passive:true});
+      edge.addEventListener('touchend',e=>{if(startY-e.changedTouches[0].clientY>32)edge.click();},{passive:true});
       const rv = document.getElementById('readerViewport');
       if (rv) rv.before(outline); else document.querySelector('main').prepend(outline);
       const desktop = matchMedia('(min-width: 1200px)');
       function layout() {
-        const visible = desktop.matches && !chapter.endsWith('s') && !reader.hidden && !scroll.inert && !questions?.();
+        const reading=!reader.hidden&&!scroll.inert&&!questions?.();
+        const visible=reading&&desktop.matches&&!panelPreference('sectionsHidden');
+        edge.hidden=!reading||visible;
         outline.hidden = !visible;
-        const srcBtn = document.getElementById('chapterInfoButton');
-        outlineInfo.hidden = !srcBtn || srcBtn.hidden;
         document.body.classList.toggle('with-section-outline', visible);
       }
       const observer = new MutationObserver(layout);
       observer.observe(reader, {attributes: true, attributeFilter: ['hidden']});
       observer.observe(scroll, {attributes: true, attributeFilter: ['inert']});
-      if (infoSrc) observer.observe(infoSrc, {attributes: true, attributeFilter: ['hidden']});
       desktop.addEventListener('change', layout);
       disposers.push(()=>{observer.disconnect();desktop.removeEventListener('change',layout);});
       layout();
@@ -696,5 +667,5 @@ window.HazzardSections = (() => {
       }
     }
   }
-  return {recentChapterIds:()=>recentChapters('').map(item=>item.base),loadCounts:()=>loadCounts(),refresh:()=>refreshHeading(),mount,jump};
+  return {addPanelHandle,panelPreference,setPanelPreference,recentChapterIds:()=>recentChapters('').map(item=>item.base),loadCounts:()=>loadCounts(),refresh:()=>refreshHeading(),mount,jump};
 })();
