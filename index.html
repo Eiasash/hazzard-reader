@@ -831,7 +831,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <button class="quiet panel-back" data-panel="tools" id="panelBack" hidden aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">Back to settings</button>
 <p id="highlightStorageStatus" class="meta" role="status" hidden></p>
 <section data-pane="tools" data-title="Settings">
-  <small id="settingsVersion">Version v580</small>
+  <small id="settingsVersion">Version v581</small>
   <div class="settings-controls">
     <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-label="Small" title="Small" aria-pressed="true">A</button><button data-size="medium" aria-label="Medium" title="Medium" aria-pressed="false">A</button><button data-size="large" aria-label="Large" title="Large" aria-pressed="false">A</button></div>
     <span class="settings-label" id="fontLabel">Font</span><div id="fontChoices" role="group" aria-labelledby="fontLabel"><button type="button" data-font="noto" aria-pressed="true">Noto Sans</button><button type="button" data-font="inter" aria-pressed="false">Inter</button></div>
@@ -1649,15 +1649,18 @@ settingsBackup.className='settings-group';settingsBackup.id='settingsBackup';bac
 settingsBackup.append(backupSummary,backupPart);settingsPage.append(settingsBackup);
 settingsBackup.addEventListener('toggle',()=>{backupPart.hidden=!settingsBackup.open;});
 settingsParts.set('backup',settingsBackup);
-// Fixed reading options (Eias, 06.12): exam links always shown, printed-book marks always hidden. Not in Settings;
-// any value stored earlier in stage-a-display-v4 is kept as it was and no longer read.
+// Exam links stay on and printed-book highlighting stays off. Page numbers have their own display control.
 const examLinkLabel=document.createElement('label'),examLinksToggle=document.createElement('input');
 examLinkLabel.className='exam-link-preference';examLinksToggle.type='checkbox';
 function showExamLinks(){document.body.classList.toggle('reading-exam-links',examLinksToggle.checked);HazzardEvidence.syncCaseLabels(document);}
 examLinksToggle.checked=true;
-const bookMarkChoice=document.createElement('label'),bookMarkInput=document.createElement('input');
-bookMarkInput.type='checkbox';bookMarkInput.id='showPrintedMarks';bookMarkChoice.className='printed-mark-setting';
-bookMarkInput.checked=false;
+const pageMarkChoice=document.createElement('label'),pageMarkInput=document.createElement('input');
+pageMarkInput.type='checkbox';pageMarkInput.id='showPrintedMarks';
+pageMarkChoice.className='printed-mark-setting';pageMarkChoice.append(pageMarkInput,'Printed page marks');
+function showPageMarks(){document.documentElement.classList.toggle('hide-page-marks',!pageMarkInput.checked);}
+document.documentElement.classList.add('hide-printed-marks');
+showPageMarks();
+pageMarkInput.addEventListener('change',()=>{showPageMarks();saveDisplay();});
 
 const offlineGroup=document.createElement('section');offlineGroup.className='settings-appearance';offlineGroup.setAttribute('aria-labelledby','offlineHeading');
 offlineGroup.innerHTML='<h2 id="offlineHeading">'+HazzardIcon('download')+'<span>Offline</span><button type="button" class="tip" popovertarget="offlineNotebookNote" aria-label="About the offline copy">'+HazzardIcon('info')+'</button></h2><p id="settingsOfflineStatus" class="meta" role="status">Preparing offline storage</p><div class="card-actions"><button type="button" id="downloadOffline" hidden></button><button type="button" id="redownloadOffline" disabled aria-describedby="offlineNotebookNote" aria-label="Download again: the offline copy">'+HazzardIcon('redo')+'<span>Download again</span></button></div><p id="offlineNotebookNote" popover class="tip-text">The offline copy lets the reader open without a connection. Downloading it again replaces the reader\u2019s files only. Your notes and highlights are not affected.</p>';
@@ -1683,7 +1686,7 @@ const appearanceGroup=document.createElement('section');appearanceGroup.classNam
 for(const [selector,icon] of [['#themeLabel','sun'],['#fontLabel','page'],['.settings-controls .settings-label:first-child','text'],['.settings-exam-date label','calendar'],['#settingsBackup>summary','box']]){
   document.querySelector(selector)?.insertAdjacentHTML('afterbegin',HazzardIcon(icon)+' ');
 }
-const displayHeading=document.createElement('h2');displayHeading.textContent='Text and theme';appearanceGroup.append(displayHeading,settingsPage.querySelector('.settings-controls'));settingsPage.prepend(appearanceGroup);
+const displayHeading=document.createElement('h2');displayHeading.textContent='Text and theme';appearanceGroup.append(displayHeading,settingsPage.querySelector('.settings-controls'),pageMarkChoice);settingsPage.prepend(appearanceGroup);
 const sectionHeading=document.createElement('div');sectionHeading.className='nav-page-title';
 const sectionTitle=document.createElement('h1'),settingsVersion=$('#settingsVersion');
 sectionHeading.append(sectionTitle);libraryHeader.after(sectionHeading);
@@ -2078,8 +2081,8 @@ function updateDisplay(){
   viewport();
 }
 let fontChoice='noto',guideOpened=false,highlightHintSeen=false;
-function saveDisplay(){try{const raw=localStorage.getItem('stage-a-display-v4');if(raw!==null){try{HazzardStorage.validate('stage-a-display-v4',JSON.parse(raw))}catch{HazzardStorage.preserveUnreadable('stage-a-display-v4',raw)}}let old=null;try{old=JSON.parse(raw||'null');}catch{old=null;}const keep=k=>old&&typeof old==='object'&&Object.hasOwn(old,k)?{[k]:old[k]}:{};HazzardStorage.setItem('stage-a-display-v4',JSON.stringify({size,colour,theme:HazzardTheme.choice,...(fontChoice==='inter'||old?.font?{font:fontChoice}:{}),...keep('showPrintedMarks'),...keep('showExamLinks'),...(guideOpened?{guideOpened:true}:keep('guideOpened')),...(highlightHintSeen?{highlightHintSeen:true}:keep('highlightHintSeen'))}));displaySaveFailed=false}catch{displaySaveFailed=true}updateStorageNotice()}
-function readDisplay(){try{const p=JSON.parse(localStorage.getItem('stage-a-display-v4')||'null');bookMarkInput.checked=false;document.documentElement.classList.add('hide-printed-marks');examLinksToggle.checked=true;showExamLinks();if(p){if(Object.hasOwn(sizes,p.size))size=p.size;if(markColours.includes(p.colour))colour=p.colour;}fontChoice=p?.font==='inter'?'inter':'noto';HazzardTheme.select(p?.theme)}catch{}}
+function saveDisplay(){try{const raw=localStorage.getItem('stage-a-display-v4');if(raw!==null){try{HazzardStorage.validate('stage-a-display-v4',JSON.parse(raw))}catch{HazzardStorage.preserveUnreadable('stage-a-display-v4',raw)}}let old=null;try{old=JSON.parse(raw||'null');}catch{old=null;}const keep=k=>old&&typeof old==='object'&&Object.hasOwn(old,k)?{[k]:old[k]}:{};HazzardStorage.setItem('stage-a-display-v4',JSON.stringify({size,colour,theme:HazzardTheme.choice,...(fontChoice==='inter'||old?.font?{font:fontChoice}:{}),...(pageMarkInput.checked||typeof old?.showPrintedMarks==='boolean'?{showPrintedMarks:pageMarkInput.checked}:{}),...keep('showExamLinks'),...(guideOpened?{guideOpened:true}:keep('guideOpened')),...(highlightHintSeen?{highlightHintSeen:true}:keep('highlightHintSeen'))}));displaySaveFailed=false}catch{displaySaveFailed=true}updateStorageNotice()}
+function readDisplay(){try{const p=JSON.parse(localStorage.getItem('stage-a-display-v4')||'null');pageMarkInput.checked=p?.showPrintedMarks===true;showPageMarks();examLinksToggle.checked=true;showExamLinks();if(p){if(Object.hasOwn(sizes,p.size))size=p.size;if(markColours.includes(p.colour))colour=p.colour;}fontChoice=p?.font==='inter'?'inter':'noto';HazzardTheme.select(p?.theme)}catch{}}
 readDisplay();
 addEventListener('storage',event=>{if(event.key===null||event.key==='stage-a-display-v4'){readDisplay();applyDisplay();}});
 document.addEventListener('focusin',viewport);document.addEventListener('focusout',()=>setTimeout(viewport,0));
@@ -3638,11 +3641,9 @@ async function searchChapters(){
   $('#noChapters').hidden=true;
   if(!q||chapterNumber){status.hidden=true;if(chapterNumber)$('#noChapters').hidden=titles>0;return;}
   status.textContent='Searching…';
-  await HazzardLoadScript('js/question-search.js');
-  if(ticket!==searchTicket)return;
-  const words=HazzardQuestionSearch.normalize(rawQuery).split(' ');
   const loadBank=()=>bankSearchIndex().then(rows=>{
     if(ticket!==searchTicket)return {count:0};
+    const words=HazzardQuestionSearch.normalize(rawQuery).split(' ');
     const hits=rows.filter(row=>words.every(word=>row.text.includes(word)));
     questionGroup.hidden=!hits.length;questionGroup.querySelector('summary').textContent='In questions ('+hits.length+')';
     let count=0,more;
@@ -3664,8 +3665,8 @@ async function searchChapters(){
   const ranks=new Map($$('#chapterRows [data-chapter-row]').map((row,i)=>[row.dataset.chapterRow,i]));
   const isStudyId=id=>/^(?:\d+|law)s$/.test(String(id));
   const rank=entry=>ranks.get(baseChapterId(entry.number))??Infinity;
-  const testSections=await readingJSON('data/search-sections.json');
-  let found=0,matched=0;
+  const testSections=await readingJSON('data/search-sections.json').catch(()=>({}));
+  let matched=0;
   function addChapter({entry,blocks,firstBlock=0}){
     if(ticket!==searchTicket)return;
     const order=rank(entry)*2+(isStudyId(entry.number)?1:0);
@@ -3682,7 +3683,7 @@ async function searchChapters(){
       const li=document.createElement('li'),b=document.createElement('button'),label=document.createElement('strong'),snippet=document.createElement('small');
       label.textContent=labelType+' · '+searchLabel(entry);snippet.dir=snippetDirection(excerpt);
       snippet.append((start?'…':'')+preview.slice(start,pos));const mark=document.createElement('mark');mark.textContent=preview.slice(pos,pos+q.length);snippet.append(mark,preview.slice(pos+q.length,end)+(end<preview.length?'…':''));
-      b.append(label,snippet);b.onclick=()=>openChapter(entry.number,{hash:'search-'+encodeURIComponent(JSON.stringify({q,excerpt,offset:at-lo}))});li.dataset.order=order;li.append(b);results.insertBefore(li,next);found++;
+      b.append(label,snippet);b.onclick=()=>openChapter(entry.number,{hash:'search-'+encodeURIComponent(JSON.stringify({q,excerpt,offset:at-lo}))});li.dataset.order=order;li.append(b);results.insertBefore(li,next);
       chapterHits++;
     }
   }
@@ -3699,7 +3700,7 @@ async function searchChapters(){
       if(data.next!==null&&results.lastElementChild){
         morePassages=new IntersectionObserver(([entry],observer)=>{
           if(!entry.isIntersecting||ticket!==searchTicket)return;
-          observer.disconnect();renderPage(data.next).catch(()=>{if(ticket===searchTicket)status.textContent='Incomplete · More passages could not be loaded.'});
+          observer.disconnect();renderPage(data.next).catch(()=>{if(ticket===searchTicket){status.textContent='More passages could not be loaded.';status.hidden=false;}});
         });
         morePassages.observe(results.lastElementChild);
       }
@@ -3738,7 +3739,7 @@ async function searchChapters(){
   lessons.hidden=!harrison?.length;
   lessons.firstElementChild.textContent='Harrison lessons ('+(harrison?.length || 0)+')';
   status.textContent=[failed?'Some book passages could not be searched.':'',bankResult.failed?'Question search unavailable.':'',harrison===null?'Harrison search unavailable.':''].filter(Boolean).join(' ');status.hidden=!status.textContent;
-  $('#noChapters').hidden=found>0||titles>0||bankResult.count>0||!drugMatches.hidden||!lessons.hidden;
+  $('#noChapters').hidden=(total??matched)>0||titles>0||bankResult.count>0||!drugMatches.hidden||!lessons.hidden;
 }
 $('#chapterSearch').addEventListener('focus',()=>{
   // Download the indexes while the resident types the first query.
@@ -3747,7 +3748,7 @@ $('#chapterSearch').addEventListener('focus',()=>{
 $('#chapterSearch').oninput=()=>{
   ++searchTicket;stopPassageSearch();chapterArrived=null;clearTimeout(searchTimer);
   $('#chapterResults').replaceChildren();$('#chapterPassageGroup').hidden=$('#bankSearchGroup').hidden=true;
-  $('#chapterSearchStatus').textContent='Searching…';
+  $('#chapterSearchStatus').hidden=$('#noChapters').hidden=true;
   searchTimer=setTimeout(searchChapters,65);
 };
 function cleanSearchSnippet(text){
@@ -4825,7 +4826,8 @@ function installTableViewer(){
     }
     const rows=[...table.rows];
     const columns=Math.max(0,...rows.map(row=>[...row.cells].reduce((total,cell)=>total+cell.colSpan,0)));
-    if(columns>=3){
+    const nursingHomeDomains=cid==='16s'&&table.tHead?.rows[0]?.cells[1]?.textContent.trim()==='Representative NH problems';
+    if(columns>=3||nursingHomeDomains){
       const headingRow=table.tHead?.rows[table.tHead.rows.length-1]||
         rows.find(row=>row.cells.length>1&&[...row.cells].every(cell=>cell.tagName==='TH'&&cell.scope!=='row'));
       const fields=headingRow?[...headingRow.cells].flatMap(cell=>Array(cell.colSpan).fill(cell.textContent.trim())):[];

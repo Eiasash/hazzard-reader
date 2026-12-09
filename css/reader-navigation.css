@@ -25,6 +25,7 @@ body #chapterHeader #findToggle {left:auto;right:90px}
 body #chapterHeader:has(#navForward[hidden]) #findToggle {right:48px}
 body #chapterHeader.study-header .chapter-heading {inset-inline:max(92px,var(--title-gutter))}
 body #chapterHeader:not([data-question-search=hidden]):has(#navForward:not([hidden])) .chapter-heading {inset-inline:136px}
+body:has(#mcqViewport[data-timed-exam]:not([hidden])) #chapterHeader .chapter-heading {inset-inline:48px}
 body #chapterHeader :is(#navBack,#navForward):disabled {opacity:.35}
 body:not(.nav-page-open):not(.flashcards-open):not(.statistics-open) #chapterHeader.study-header:not([data-library=home]):not([data-library=chapters]):not([data-library=drugs]):has(.chapter-switch:not([hidden])) {
   display:block!important; height:88px!important; padding:0!important;
@@ -181,10 +182,10 @@ body #mcqViewport .mcq-option-row:has(>.mcq-cross[hidden])>.mcq-option {padding-
 body #mcqViewport .mcq-option-row.is-crossed .mcq-mixed {text-decoration:line-through;opacity:.5}
 body #mcqViewport .mcq-option-row:has(.correct) {background:color-mix(in srgb,#22995f 16%,var(--surface))!important}
 body #mcqViewport .mcq-option-row:has(.wrong) {background:color-mix(in srgb,#d95454 16%,var(--surface))!important}
-.option-feedback {justify-self:start;font:600 .78em/1.25 var(--ui);color:var(--ink)}
+.option-feedback {justify-self:start;font:600 max(13px,.78em)/1.25 var(--ui);color:var(--ink)}
 body #mcqViewport .question-counter,body #mcqViewport .mcq-question-tools button,
 body #mcqViewport .sim-tools button {border:0!important;background:transparent!important;box-shadow:none!important;color:var(--accent);padding:4px}
-body #mcqViewport :is(.question-topline,.review-session:has(.review-progress),.sim-tools) {
+body #mcqViewport :is(.question-topline,.review-session:has(.review-progress)) {
   position:sticky;top:0;z-index:4;margin:0;padding:3px 0;background:var(--page);border-bottom:1px solid var(--rule);
 }
 body #mcqViewport .review-progress {margin:0;align-items:center}
@@ -244,7 +245,10 @@ body :is(#practiceWeakSpots,.stats-weak-spots) .weak-card-list li a {
   gap:8px;min-height:44px;color:var(--ink);text-decoration:none;
 }
 :is(#practiceWeakSpots,.stats-weak-spots) .weak-card-list bdi {overflow-wrap:break-word}
-:is(#practiceWeakSpots,.stats-weak-spots) .weak-card-list small {color:var(--muted);white-space:nowrap}
+:is(#practiceWeakSpots,.stats-weak-spots) .weak-card-list small {
+  color:var(--muted);white-space:nowrap;font:400 max(13px,var(--type-small))/1.4 var(--ui);
+}
+#practiceWeakSpots .weak-card-list small {color:var(--practice-meta)}
 #panel [data-pane=practice] #practiceLastExam:not([hidden]){
   height:auto;block-size:auto;padding:5px 12px;background:var(--accent-soft);
 }
@@ -257,24 +261,18 @@ body #reader #copy .reading-sources>summary {font-weight:600!important}
 body #reader:has(#unplacedInlineNotice:not([hidden])) #unplacedInlineNotice {margin:0;color:var(--muted)}
 body #reader #copy .study-current-practice:not([open]) {margin-block:.3em}
 @media(min-width:900px){
-  body #panel[open] [data-pane=practice] a.practice-due {
-    min-height:clamp(48px,8dvh,76px)!important;min-block-size:clamp(48px,8dvh,76px)!important;
-    margin-block:0 clamp(7px,1.7dvh,18px)
-  }
   #readerViewport #readerScroll>#reader.page,#readerViewport #mcqViewport>.mcq-page,
-  #readerViewport #statsViewport>.mcq-page,body.flashcards-open [data-pane=flashcards] {
+  #readerViewport #statsViewport>.mcq-page {
     width:min(100%,max(62.5vw,800px))!important;max-width:none!important;max-inline-size:none!important;margin-inline:auto;
   }
   #readerViewport #reader #copy,#reader #copy .reading-digest {width:100%;max-width:none!important;max-inline-size:none!important}
   #reader #copy :is(p,ul,ol,section,table,.table-wrap) {max-inline-size:100%}
-  body #panel[open][data-primary=true]>[data-pane]:not([hidden]){width:min(90vw,80rem)!important;max-width:none!important;max-inline-size:none}
-  body #panel [data-pane=practice]:not([hidden]),body #panel [data-pane=tools]:not([hidden]){
-    display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;align-content:start;align-items:start;gap:14px 24px;
+  body #panel[open][data-primary=true]>[data-pane]:not([hidden],[data-pane=practice],[data-pane=tools]){
+    width:min(90vw,80rem)!important;max-width:none!important;max-inline-size:none;
   }
-  body #panel [data-pane=tools] .settings-exam-date {grid-template-columns:auto minmax(8rem,12rem) auto;justify-content:start}
-  #panel [data-pane=practice] #practiceMoreGroup,#panel [data-pane=tools] .settings-appearance{grid-column:1/-1}
-  body #panel [data-pane=tools]:not([hidden]) .settings-appearance {grid-column:1;grid-row:1/4;align-self:stretch}
-  body #panel [data-pane=tools]:not([hidden])>:is(.settings-exam-date,#settingsBackup,#settingsMore){grid-column:2}
+  body #panel[open][data-current-pane=tools] [data-pane=tools]>.settings-exam-date {
+    grid-template-columns:auto minmax(8rem,12rem) auto;justify-content:start;
+  }
   body #panel #notebookChapterList {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;align-items:start}
   #panel #notebookChapterList>details[open]{grid-column:1/-1}
   #copy.drug-index .drug-directory-layout #drugLetters{max-height:none;display:grid!important;grid-template-columns:repeat(2,1fr);width:64px}

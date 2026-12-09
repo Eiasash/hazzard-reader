@@ -86,11 +86,6 @@
 #readerSectionOutline .reader-section-link.is-active {
   background: var(--accent-soft);
   color: var(--accent);
-  box-shadow: inset 3px 0 0 var(--accent);
-}
-#readerSectionOutline [dir="rtl"] .reader-section-link.is-active,
-#readerSectionOutline .reader-section-link[dir="rtl"].is-active {
-  box-shadow: inset -3px 0 0 var(--accent);
 }
 .sections-recent {
   margin-top: 10px;

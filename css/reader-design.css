@@ -197,11 +197,11 @@ body :is(#desk,#panel) .daily-task-title .task-separator{color:inherit;font:inhe
 /* Preserve the v556 Practice and Settings surfaces and spacing. The shared font and accessibility roles still apply. */
 body:has(#panel[open]:is([data-current-pane=practice],[data-current-pane=tools])) {
   --page:#f7f6f1;--surface:#fffefa;--soft:#eff1e9;--rule:#7c8892;
-  --action-fill:#08699c;--on-accent:#fff;--ink:#101419;--muted:var(--ink);--accent:#08699c;
+  --action-fill:#08699c;--on-accent:#fff;--ink:#101419;--muted:var(--ink);--accent:#08699c;--practice-meta:#404c55;
 }
 :root[data-theme=dark] body:has(#panel[open]:is([data-current-pane=practice],[data-current-pane=tools])){
   --page:#121212;--surface:#1d1d1d;--soft:#292929;--rule:#78848d;
-  --action-fill:#83b6ec;--on-accent:#0b121a;--ink:#fafafa;--muted:#d8dee4;--accent:#83b6ec;
+  --action-fill:#83b6ec;--on-accent:#0b121a;--ink:#fafafa;--muted:#d8dee4;--accent:#83b6ec;--practice-meta:var(--muted);
 }
 body #panel[open][data-primary=true]>[data-pane=practice]:not([hidden]){
   box-sizing:border-box;width:100%!important;max-width:760px!important;padding:calc(var(--active-header-height,48px) + 4px) 16px calc(var(--tabs-height) + 14px);
@@ -244,6 +244,10 @@ body #panel[open][data-primary=true]>[data-pane=practice]:not([hidden]){
 #panel [data-pane=tools] :is(#sizeChoices,#themeChoices){justify-self:end}
 #panel [data-pane=tools] [data-theme-choice]{min-width:44px!important;height:auto!important;min-height:40px!important;gap:2px;padding:3px}
 #panel [data-pane=tools] [data-theme-choice] span{font:400 var(--type-small)/1.15 var(--ui)}
+#panel .printed-mark-setting {
+  display:flex;align-items:center;gap:8px;min-block-size:44px;
+  font:400 var(--type-control)/1.4 var(--ui);
+}
 #panel [data-pane=tools] :is(.settings-appearance>h2,#settingsBackup>summary,#settingsMore>summary){margin:0;font:600 var(--type-body)/1.45 var(--ui)}
 #panel [data-pane=tools] .settings-exam-date{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:4px 8px}
 #panel [data-pane=tools] .settings-exam-date>label{margin:0}
@@ -315,7 +319,7 @@ body #panel [data-pane=practice] .practice-due[data-review-link] {
 #mcqViewport .mcq-option.correct:disabled .mcq-answer-mark {color:var(--mcq-right)}
 #mcqViewport .mcq-option.wrong:disabled .mcq-answer-mark {color:var(--mcq-wrong)}
 #mcqViewport .question-topline {align-items:center}
-#mcqViewport.question-run :is(.question-topline,.review-session,.sim-tools) {
+#mcqViewport.question-run :is(.question-topline,.review-session) {
   position:sticky;inset-block-start:0;z-index:2;background:var(--page)
 }
 #mcqViewport [data-question-note-toggle] {display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
@@ -342,7 +346,6 @@ body #reader .reading-finished .reading-end-actions {display:flex;gap:12px;justi
 body #reader .reading-finished [data-read-toggle] {justify-self:start;color:var(--muted);min-height:36px}
 body #copy details:is(.reading-extra,.study-cram,.study-numbers,.study-test){padding:0;margin:0;border:0;border-top:1px solid var(--rule);border-radius:0}
 body #copy details:is(.reading-extra,.study-cram,.study-numbers,.study-test)>summary {display:flex;align-items:center;gap:8px;min-height:52px;padding:6px 0;list-style:none}
-body #copy details[dir=rtl]:not([open])>summary::before{content:'◂'}
 body #copy details:is(.reading-extra,.study-cram,.study-numbers,.study-test)>summary::after {content:none}
 body :is(#cramBody,#revisionCards,#dailyMemoryHook) .memory-hook>summary {display:grid!important;gap:2px;list-style:none}
 #copy .hams-notes-link a {display:inline-block;background:var(--soft);border-radius:12px;padding:5px 10px;font:500 var(--type-small)/1.4 var(--ui)}
@@ -378,8 +381,6 @@ body #chapterRows,body #panel [data-pane=whatsNew] .release-list {height:auto;ma
 .mcq-terminal-phrase{display:inline-block;max-inline-size:100%;vertical-align:baseline;unicode-bidi:isolate;overflow-wrap:anywhere}
 #reader #copy .drug-entry>summary,#reader #copy .drug-links>summary{display:flex;width:100%;max-width:none;align-items:center;min-height:44px;list-style:none;border-block-start:1px solid var(--rule)}
 #reader #copy .drug-entry>summary::after,#reader #copy .drug-links>summary::after{content:none}
-#reader #copy .drug-links>summary::before{content:'▸';display:inline-block;margin-inline-end:6px;color:var(--accent)}
-#reader #copy .drug-links[open]>summary::before{content:'▾'}
 
 body #reader #copy details:is(.reading-extra,.study-numbers,.study-cram)>summary {box-sizing:border-box;margin:0;min-height:52px!important;align-content:center}
 body #reader #copy details:is(.reading-extra,.study-numbers,.study-cram)>summary h2 {margin:0!important;padding:0!important;font:inherit!important}
@@ -409,11 +410,15 @@ body #chapterHeader>#readerConnection:not([hidden]) {position:absolute;display:f
 
 /* A single disclosure marker for content and settings. The reserved leading space
    keeps it out of the score, count and title columns, including in RTL. */
-:is(#reader #copy,#panel #notebookChapterList,#panel,#library,#mcqViewport,#statsViewport)
+:is(#reader #copy,#panel #notebookChapterList,#panel,#library,#mcqViewport,#statsViewport,#flashcardView)
   details:where(.reading-extra,.study-numbers,.study-cram,.study-test,.study-current-practice,.memory-hook,
     .book-section-notes,.read-references,.read-editorial-notes,.library-options,.practice-group,.settings-group,
     .nb-chapter,.nb-group,.cram-card,.stats-more,.stats-disclosure,.answer-sources,.mock-extra,
-    .sim-result-chapter,.sim-all-chapters,.weak-concept-group,.mcq-error-rule-row)>summary {
+     .sim-result-chapter,.sim-all-chapters,.weak-concept-group,.mcq-error-rule-row,.flash-mode,.sim-duration,
+     .library-result-group,.reading-sources,.law-sources,.drug-links,.drug-entry,.study-group,
+     .chapter-exam-membership,.stats-category,.sim-history)>summary,
+#library #offSyllabusGroup>details>summary,
+#whatsNewList details>summary {
   position:relative;list-style:none;padding-inline-start:1.35em;
   &::-webkit-details-marker {display:none}
   &::marker {content:""}
@@ -423,6 +428,8 @@ body #chapterHeader>#readerConnection:not([hidden]) {position:absolute;display:f
     transform:translateY(-50%) rotate(var(--fold-angle,-45deg));pointer-events:none
   }
 }
+#copy.drug-index details.drug-entry>summary {padding-inline-start:1.35em;padding-inline-end:0}
+#statsViewport .stats-category>summary {grid-template-columns:minmax(0,1fr) auto auto}
 body #reader #copy details.memory-hook>summary {display:block;padding-inline:8px;list-style:none}
 body #reader #copy .memory-hook .memory-aid-label:not([hidden]) {display:inline}
 body #reader #copy .memory-hook .memory-aid-label:not([hidden])+strong {display:block}
@@ -459,14 +466,15 @@ body #panel [data-pane=tools] .settings-exam-date.settings-active-section>#examD
 #panel .settings-exam-date.settings-active-section>#examDateNote:empty {display:none}
 #panel #examDateSave:not([hidden]) {min-height:44px;background:var(--primary-blue);color:var(--primary-text);border-color:var(--primary-blue);font-weight:600}
 
-/* All four top-level tabs use the same centred desktop content area. */
+/* Home, Chapters, Practice, Settings and Flashcards share a desktop column. */
 @media(min-width:1024px) {
   :root {--tab-content-width:64rem}
   body :is(#desk,#library).page,
-  body #panel[open]:is([data-current-pane=practice],[data-current-pane=tools])>[data-pane]:not([hidden]) {
-    width:min(100%,var(--tab-content-width))!important;max-width:var(--tab-content-width)!important;max-inline-size:var(--tab-content-width);
-    box-sizing:border-box;margin-inline:auto;padding-inline:24px!important
+  body #panel[open][data-primary=true]:is([data-current-pane=practice],[data-current-pane=tools])>[data-pane]:not([hidden]) {
+    width:100%!important;max-width:var(--tab-content-width)!important;
+    box-sizing:border-box;margin-inline:auto;padding-inline:24px!important;
   }
+  body #flashcardView:not([hidden]) {padding-inline:max(24px,calc((100% - var(--tab-content-width)) / 2 + 24px))}
   body #chapterHeader[data-tab-root] {
     padding-inline:max(24px,calc((100% - var(--tab-content-width)) / 2 + 24px))!important
   }

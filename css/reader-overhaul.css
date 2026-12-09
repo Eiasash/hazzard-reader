@@ -220,8 +220,6 @@ body #panel[open][data-primary=true] > [data-pane=notebook]:not([hidden]) {paddi
 #copy :is(.study-group,.study-test,.study-numbers,.chapter-exam-membership)>summary {display:flex;align-items:center;gap:.45em;list-style:none;min-block-size:44px;margin:0;padding:5px 0;line-height:1.22}
 #copy :is(.study-group,.study-test,.study-numbers,.chapter-exam-membership)>summary::-webkit-details-marker {display:none}
 #copy :is(.study-group,.study-test,.study-numbers,.chapter-exam-membership)>summary::marker {content:''}
-#copy :is(.study-group,.study-test,.study-numbers,.chapter-exam-membership)>summary::before {content:'▸';flex:none;width:.75em;color:var(--accent);font:600 var(--type-label)/1 var(--ui)}
-#copy :is(.study-group,.study-test,.study-numbers,.chapter-exam-membership)[open]>summary::before {content:'▾'}
 #copy :is(.study-group,.study-test,.study-numbers)>summary>:is(h2,h3,h4) {display:inline;min-width:0;margin:0;padding:0;border:0;font:600 var(--type-subhead)/1.24 var(--ui)}
 #copy [data-study-continuation]>summary {display:none}
 /* Where a note or search result lands: a light tint and an underline for a moment; the text keeps its own colour. */
@@ -280,7 +278,6 @@ html:not([data-keyboard-navigation]) :is(#bookmark,.practice-due):focus {outline
 
 .sr-only,.reading-copy .caption-in-image:not(:has([data-marked])) {position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;border:0!important}
 .sim-tools {display:flex;gap:6px;flex-wrap:wrap;align-items:center}
-.sim-tools>span {flex:1 0 100%}
 .sim-tools>button {white-space:nowrap}
 .chapter-actions :is(a,button),.library-row .library-exams button {display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-block-size:44px;padding:3px 6px}
 .chapter-actions {align-items:center;flex-wrap:wrap}

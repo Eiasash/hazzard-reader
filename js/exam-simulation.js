@@ -195,8 +195,17 @@ window.HazzardSimulation = (() => {
     function scrollGridToCurrent(){
       requestAnimationFrame(()=>{
         const current=host.querySelector('.sim-grid [aria-current="step"], .sim-grid [aria-current="true"]');
-        if(current)current.scrollIntoView({block:'center'});
+        if(!current)return;
+        const grid=current.parentElement,tile=current.getBoundingClientRect(),bounds=grid.getBoundingClientRect();
+        if(tile.top<bounds.top||tile.bottom>bounds.bottom)grid.scrollTop+=tile.top-bounds.top;
       });
+    }
+    function closeGrid(){
+      const y=host.scrollTop;
+      gridOpen=false;
+      render();
+      host.scrollTop=y;
+      host.querySelector('[data-sim="grid"]')?.focus();
     }
     function reviewTargetFor(q){
       const refEntry=examRefs?.questions?.[HazzardMCQ.currentId(q.id)]||examRefs?.questions?.[q.id];
@@ -373,11 +382,14 @@ window.HazzardSimulation = (() => {
           const filters=[['all','All',s.ids.length],['flagged','Flagged',flaggedCount],['unanswered','Unanswered',unansweredCount]];
           if(done)filters.push(['wrong','Wrong',wrongCount]);
           const visibleSlots=slots.filter(slot=>gridFilter==='flagged'?slot.marked:gridFilter==='unanswered'?!slot.answered:gridFilter==='wrong'?slot.status==='wrong':true);
-          const symbols={correct:'✓',wrong:'✕',answered:'●',unanswered:'○',unscored:'–'};
-          const slotHTML=({i,status,marked})=>'<button type="button" data-slot="'+i+'" aria-current="'+(i===s.position?'step':'false')+'" aria-label="Question '+(i+1)+', '+status+(marked?', flagged for review':'')+'" class="sim-'+status+(marked?' sim-flagged':'')+'">'+(i+1)+' · <bdi>'+esc(String(list[i].q||'').split(/\s+/).slice(0,8).join(' '))+'</bdi><small>'+status+' '+symbols[status]+(marked?' ⚑':'')+'</small></button>';
+          const slotHTML=({i,status,marked})=>'<button type="button" data-slot="'+i+'" aria-current="'+(i===s.position?'step':'false')+'" aria-label="Question '+(i+1)+', '+(status==='unscored'?'not scored':status)+(marked?', flagged for review':'')+'" class="sim-'+status+'">'+(i+1)+(marked?HazzardIcon('flag'):'')+'</button>';
+          const legend=(done?[['correct','Correct'],['wrong','Wrong'],['unanswered','Unanswered'],['unscored','Not scored']]:[['answered','Answered'],['unanswered','Unanswered']])
+            .map(([state,text])=>'<span><i class="sim-'+state+'" aria-hidden="true"></i>'+text+'</span>').join('')+'<span>'+HazzardIcon('flag')+'Flagged</span>';
           const nextWrong=wrongCount?'<button type="button" data-sim="next-wrong">Next wrong</button>':'';
-          html='<h1 class="practice-sr-title">'+(done?'Exam answers':'Past exams')+'</h1><div class="sim-bar"><strong>'+esc(label(s.sitting))+'</strong>'+(done?'<button type="button" data-sim="result">Back to results</button>':'<span class="exam-countdown">Time left <strong data-sim-clock role="timer" aria-label="Time remaining"></strong></span>')+'</div><p data-sim-warning role="alert" hidden></p><div class="sim-tools"><span>Question '+(s.position+1)+' of '+s.ids.length+' · '+count+' answered'+(flaggedCount?' · '+flaggedCount+' flagged for review':'')+'</span>'+(!gridOpen&&flaggedCount?'<button type="button" data-sim="next-flagged">Next flagged</button>':'')+nextWrong+'<button type="button" data-sim="grid" aria-expanded="'+gridOpen+'">Question list</button></div>'+
-            (gridOpen?'<section class="sim-navigator" aria-label="Question navigator"><div class="sim-nav-header"><div class="sim-nav-filters choice-chips" role="group" aria-label="Filter question list">'+filters.map(([key,name,n])=>'<button type="button" data-sim-grid-filter="'+key+'" aria-pressed="'+(gridFilter===key)+'">'+name+' ('+n+')</button>').join('')+'</div>'+(flaggedCount?'<button type="button" class="sim-next-flagged" data-sim="next-flagged">Next flagged</button>':'')+'</div><p>'+(done?'✓ Correct · ✕ Wrong · ○ Unanswered · – Not scored':'● Answered · ○ Unanswered')+' · ⚑ Marked</p>'+(visibleSlots.length?'<div class="sim-grid">'+visibleSlots.map(slotHTML).join('')+'</div>':'<p class="meta">No questions match this filter.</p>')+'</section>':'')+
+          html='<h1 class="practice-sr-title">'+(done?'Exam answers':'Past exams')+'</h1><div class="sim-exam-header"><div class="sim-bar"><span>Question '+(s.position+1)+' of '+s.ids.length+' · '+count+' answered</span>'+
+            (done?'':'<span class="exam-countdown">Time left <strong data-sim-clock role="timer" aria-label="Time remaining"></strong></span>')+'</div><div class="sim-tools">'+
+            (done?'<button type="button" data-sim="result">Back to results</button>':'')+(flaggedCount?'<button type="button" data-sim="next-flagged">Next flagged</button>':'')+nextWrong+'<button type="button" data-sim="grid" aria-expanded="'+gridOpen+'"'+(gridOpen?' aria-controls="sim-question-list"':'')+'>Question list</button></div></div><p data-sim-warning role="alert" hidden></p>'+
+            (gridOpen?'<section id="sim-question-list" class="sim-navigator" aria-labelledby="sim-nav-heading"><div class="sim-nav-header"><h2 id="sim-nav-heading" class="sim-nav-heading">Question list</h2><button type="button" data-sim="grid-close">Close</button></div><div class="sim-nav-filters choice-chips" role="group" aria-label="Filter question list">'+filters.map(([key,name,n])=>'<button type="button" data-sim-grid-filter="'+key+'" aria-pressed="'+(gridFilter===key)+'">'+name+' ('+n+')</button>').join('')+'</div><p class="sim-nav-legend">'+legend+'</p>'+(visibleSlots.length?'<div class="sim-grid">'+visibleSlots.map(slotHTML).join('')+'</div>':'<p class="meta">No questions match this filter.</p>')+'</section>':'')+
             '<div class="mcq-question" data-bank-id="'+q.id+'">'+(feedback?'<p class="meta">'+(isScored?'Scored question':'Not scored')+(q.label?' · '+esc(HazzardMCQ.sourceTitle(q.label)):'')+'</p>':'')+
             (!done?'<button type="button" data-sim="flag" aria-pressed="'+flaggedSet.has(id)+'">'+(flaggedSet.has(id)?'⚑ Marked':'⚑ Mark')+'</button>':'')+
             '<div class="mcq-stem mcq-mixed" dir="'+HazzardMCQ.questionScript(q).dir+'" lang="'+HazzardMCQ.questionScript(q).lang+'">'+HazzardMCQ.stemHTML(q)+'</div>'+(q.images||[]).map((url,i)=>HazzardMCQ.questionImageHTML(url,i)).join('')+
@@ -420,7 +432,7 @@ window.HazzardSimulation = (() => {
         HazzardMCQ.crossHint(host);
         const crossed=HazzardMCQ.crossed.toggle(question.dataset.bankId,Number(b.dataset.cross));row.classList.toggle('is-crossed',crossed);b.setAttribute('aria-pressed',String(crossed));{const note=row.querySelector('.mcq-option-note');if(note)note.textContent='Option '+row.querySelector('.mcq-letter').textContent+(crossed?', crossed out':'');}b.setAttribute('aria-label',(crossed?'Restore option ':'Cross out option ')+row.querySelector('.mcq-letter').textContent);b.querySelector('span').textContent=crossed?'Restore':'Cross out';return;
       }
-      if(b.dataset.simGridFilter){gridFilter=b.dataset.simGridFilter;render();host.scrollTop=y;if(gridOpen)scrollGridToCurrent();return;}
+       if(b.dataset.simGridFilter){gridFilter=b.dataset.simGridFilter;render();host.scrollTop=y;host.querySelector('[data-sim-grid-filter="'+gridFilter+'"]')?.focus({preventScroll:true});scrollGridToCurrent();return;}
       if(b.hasAttribute('data-result-slot')){
         enterReview(Number(b.dataset.resultSlot));render();host.scrollTop=0;return;
       }
@@ -450,7 +462,8 @@ window.HazzardSimulation = (() => {
             }
           }
         }
-        else if(action==='grid')gridOpen=!gridOpen;
+         else if(action==='grid-close'||(action==='grid'&&gridOpen)){closeGrid();return;}
+         else if(action==='grid')gridOpen=true;
         else if(action==='next-flagged'){const idx=nextFlaggedIndex(read().session);if(idx>=0){edit(s=>{s.position=idx;},true);gridOpen=false;}}
         else if(action==='submit'){confirmSubmit=true;exitAttempt=null;}
         else if(action==='exit'){const id=read().session?.id;exitAttempt=exitAttempt===id?null:id;confirmSubmit=false;}
@@ -477,9 +490,13 @@ window.HazzardSimulation = (() => {
         else if(b.dataset.choice!==undefined)edit(s=>{s.answers[s.ids[s.position]]=Number(b.dataset.choice);});
         else if(b.dataset.slot!==undefined){edit(s=>{s.position=Number(b.dataset.slot);},true);gridOpen=false;}
         else if(action==='next'||action==='prev'){edit(s=>{s.position=Math.max(0,Math.min(s.ids.length-1,s.position+(action==='next'?1:-1)));},true);gridOpen=false;}
-        render();host.scrollTop=b.dataset.choice!==undefined||['flag','grid','submit','cancel'].includes(action)?y:0;
-        if(action==='result')restoreResults();
-        if(action==='grid'&&gridOpen)scrollGridToCurrent();
+         render();host.scrollTop=b.dataset.choice!==undefined||['flag','grid','submit','cancel'].includes(action)?y:0;
+         if(action==='result')restoreResults();
+         if(action==='grid'&&gridOpen){host.querySelector('[data-sim="grid-close"]')?.focus();scrollGridToCurrent();}
+         if(b.dataset.slot!==undefined){
+           const stem=host.querySelector('.mcq-stem');
+           if(stem){stem.tabIndex=-1;stem.focus({preventScroll:true});}
+         }
         if(action==='submit'||action==='exit'){
           host.querySelector('.sim-confirm')?.scrollIntoView({block:'center'});
           host.querySelector('.sim-confirm button')?.focus({preventScroll:true});
@@ -488,9 +505,11 @@ window.HazzardSimulation = (() => {
       }catch(e){error=HazzardHealth.plain(e,'That did not work. Try again.');render();}finally{busy=false;}
     });
     listen(document,'keydown',e=>{
-      if(host.hidden||!host.getClientRects().length||busy||e.repeat||e.altKey||e.ctrlKey||e.metaKey||e.target.closest?.('input,textarea,select,[contenteditable]:not([contenteditable="false"])')||document.querySelector('dialog[open]'))return;
-      if(e.key==='Escape'&&(confirmSubmit||exitAttempt||gridOpen)){
-        e.preventDefault();confirmSubmit=false;exitAttempt=null;gridOpen=false;render();return;
+       if(!controller.active||e.defaultPrevented||host.hidden||!host.getClientRects().length||busy||e.repeat||e.altKey||e.ctrlKey||e.metaKey||e.target.closest?.('input,textarea,select,[contenteditable]:not([contenteditable="false"])')||document.querySelector('dialog[open]'))return;
+       if(e.key==='Escape'&&(confirmSubmit||exitAttempt||gridOpen)){
+         e.preventDefault();
+         if(gridOpen){closeGrid();return;}
+         confirmSubmit=false;exitAttempt=null;render();return;
       }
       if(confirmSubmit||exitAttempt||gridOpen||!host.querySelector('.mcq-options'))return;
       const index='12345'.indexOf(e.key),letter='\u05d0\u05d1\u05d2\u05d3\u05d4'.indexOf(e.key),choiceIdx=Math.max(index,letter);

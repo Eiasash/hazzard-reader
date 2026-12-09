@@ -88,7 +88,13 @@ def steps(page, url):
            'In Chrome, open the browser menu and choose Add to Home screen. You can reopen this guide from Home.',
            (top, min(int(guide[3] + 70), HEIGHT - top)), [guide], [])
 
+    # Show the returning-reader Home with an answer from the public bank.
+    go('?chapter=bank&q=mcq-3bde7ff46a9992e97fc59c24')
+    page.locator('.mcq-options [data-option="0"]').click()
+    page.locator('.mcq-result').wait_for()
     go('?home=1')
+    page.locator('#desk[data-answered]:not([data-answered="0"])').wait_for()
+    page.locator('#homeStartToday').scroll_into_view_if_needed()
     today = box(page, '#homeStartToday')
     yield ('Today',
            'Tap Today on Home to see your daily review and new questions, then continue with the flashcards and memory hook for the day.',
@@ -177,9 +183,11 @@ def steps(page, url):
            500, [box(page, '#drugSearch')], [])
 
     go('?tab=settings', 1200)
+    page_marks = box(page, '.printed-mark-setting')
     yield ('Adjust the display',
-           'In Settings, choose your text size, font and colour theme. Tap Update when a new version is ready.',
-           300, [box(page, '#sizeChoices'), box(page, '#themeChoices')], [])
+           'In Settings, choose your text size, font, colour theme and whether Book shows printed page numbers. Tap Update when a new version is ready.',
+           round(page_marks[1] + page_marks[3] + 12),
+           [box(page, '#sizeChoices'), box(page, '#fontChoices'), box(page, '#themeChoices'), page_marks], [])
 
     go('?tab=settings&panel=backup', 1200)
     with page.expect_download():
