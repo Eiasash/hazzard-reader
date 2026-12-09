@@ -4653,7 +4653,13 @@ function installTableViewer(){
   const tables=copy.querySelectorAll('table');
   tables.forEach((table,index)=>{
     let wrap=table.parentElement;
-    if(!wrap.matches('.table-wrap')){wrap=document.createElement('div');wrap.className='table-wrap';table.before(wrap);wrap.append(table);}
+    if(!wrap.matches('.table-wrap')){
+      wrap=document.createElement('div');wrap.className='table-wrap';
+      for(const key of ['readingFullOnly','readingQuickOnly']){
+        if(table.dataset[key]!==undefined)wrap.dataset[key]=table.dataset[key];
+      }
+      table.before(wrap);wrap.append(table);
+    }
     const note=wrap.previousElementSibling;
     let figure=note?.previousElementSibling;
     if(figure?.classList.contains('exam-count'))figure=figure.previousElementSibling;
@@ -4674,14 +4680,14 @@ function installTableViewer(){
     if(wrap.getAttribute('aria-label')==='Table')wrap.setAttribute('aria-label',title||'Table '+(index+1));
     for(const th of table.querySelectorAll('th'))if(!th.textContent.trim()&&!th.children.length)th.setAttribute('role','presentation');
     const button=document.createElement('button');button.type='button';button.className='open-table';button.textContent='Open table';button.setAttribute('aria-label','Open '+(title||'table '+(index+1))+' in full screen');button.dataset.readerMetadata='table';
-    wrap.before(button);
+    table.before(button);
   });
 }
 readerScroll.addEventListener('click',event=>{
   if(event.defaultPrevented)return;
   const button=event.target.closest('.open-table');
   if(!button&&matchMedia('(hover:hover) and (pointer:fine)').matches)return;
-  const table=button?.nextElementSibling?.querySelector('table')||event.target.closest('table');
+  const table=button?button.nextElementSibling:event.target.closest('table');
   if(!table||!copy.contains(table)||!button&&(!markBar.hidden||!getSelection().isCollapsed||event.target.closest('a,button,summary,input,img,svg,abbr.study-abbr,[data-marked]')))return;
   showTable(table);
 });
