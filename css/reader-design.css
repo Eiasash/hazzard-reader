@@ -161,8 +161,6 @@ body #library .library-options:not([open])>:not(summary),body #panel details:not
 body #reader #copy h1,body #reader #copy h1 [data-unit] {font-size:var(--type-title)!important;font-weight:600}
 body #panel .settings-exam-date small.exam-date-purpose {font-size:var(--type-small)!important;font-weight:400}
 body #mcqViewport :is(.mcq-result.correct,.mcq-result.wrong,.answer-preview .result-banner){color:var(--ink)!important}
-body :is(#copy,#panel) :is(.reading-asked,.exam-missed,.exam-page-badge){color:var(--ink)!important;background:var(--exam-chip)}
-body #reader #copy a.reading-asked{color:var(--ink)!important;background:var(--exam-chip);text-decoration:none!important}
 body #panel #settingsAdvanced:not([open])>:not(summary){display:none!important}
 
 /* Settings follows the same four type roles as the text being adjusted. */

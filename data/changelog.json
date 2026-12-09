@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v579",
+      "date": "2026-12-09",
+      "changes": [
+        "Find citations under Sources and see Practice in one compact list on your phone."
+      ]
+    },
+    {
       "version": "v578",
       "date": "2026-12-09",
       "changes": [
