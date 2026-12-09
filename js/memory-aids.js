@@ -116,13 +116,8 @@ window.HazzardMemoryAids = (() => {
       if(p.matches('.memory-aid-group')&&!p.nextElementSibling?.querySelector('li'))continue;
       content.append(p);
     }
-    const exam=new Map();
-    for(const line of section.querySelectorAll(':scope>.memory-aid-source')){
-      const qs=HazzardReading.questionIds(line);
-      if(qs.size)for(const entry of qs)exam.set(...entry);
-      else{line.classList.add('reading-sources');line.prepend(he?'מקורות: ':'Sources: ');content.append(line);}
-    }
-    if(exam.size)content.append(HazzardReading.asked(exam,he));
+    content.append(...section.querySelectorAll(':scope>.memory-aid-source'));
+    HazzardReading.sourceSections(content);
     box.append(content);section.replaceChildren(box);section.dir=he?'rtl':'auto';
   }
   // One renderer for the Study page and Last-week cram.
@@ -210,6 +205,7 @@ window.HazzardMemoryAids = (() => {
         const note = document.createElement('p'); note.className = 'memory-aid-note';
         appendRichText(note, aid.note); formatHebrewAidNode(note); section.append(note);
       }
+      window.HazzardStudyPage?.linkifyCitations?.(section,chapter,{allowCram:true});
       window.HazzardChapterContent?.wrapInlineCitations?.(section,{studySources:true});
       compactHook(section,chapter,aid);
       fragment.append(section);
