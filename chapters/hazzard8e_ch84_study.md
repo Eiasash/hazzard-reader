@@ -590,15 +590,15 @@ Past-exam questions linked to this chapter (2):
 </table>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Colorectal cancer screening and colonoscopy · p. 475</strong></p>
 <ul>
-<li>Both USPSTF and ACS recommend against CRC screening in patients over 85 years of age.The UCSF ePrognosis Colorectal Cancer Screening Tool provides a personalized risk assessment of all-cause 10-year mortality in communitydwelling adults aged 50 and older to help facilitate conversations around continued colon cancer screening and surveillance schedules.</li>
-<li>The tool uses factors such as age, body mass index, chronic diseases, and functional status to project mortality risk and guide decisions about colorectal cancer screening.However, what is not included in this tool is screening history, which should be a factor in continuing screening and surveillance versus stopping.</li>
+<li>Both USPSTF and ACS recommend against CRC screening in patients over 85 years of age. The UCSF ePrognosis Colorectal Cancer Screening Tool provides a personalized risk assessment of all-cause 10-year mortality in communitydwelling adults aged 50 and older to help facilitate conversations around continued colon cancer screening and surveillance schedules.</li>
+<li>The tool uses factors such as age, body mass index, chronic diseases, and functional status to project mortality risk and guide decisions about colorectal cancer screening. However, what is not included in this tool is screening history, which should be a factor in continuing screening and surveillance versus stopping.</li>
 <li>In unique circumstances, CT colonography can be used to screen for large polyps and colon cancer, but with this modality, polypectomy cannot be performed.</li>
 <li>Complications from bowel preparation include dehydration, including electrolyte derangements, which could also precipitate arrhythmias, falls due to bowel urgency, and weakness.</li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Chronic diarrhea and microscopic colitis · pp. 477–478</strong></p>
 <ul>
 <li>The true incidence of fecal incontinence is not well established, but it should be asked about specifically as patients are unlikely to divulge this, even to their gastroenterologists, without being prompted.</li>
-<li>Diarrhea in older adults can result in severe dehydration, electrolyte imbalances, and exacerbation of other health conditions, making it a critical issue to address thoroughly in geriatric care.The need for rehydration should be assessed in primary care practice, being careful to avoid sugary drinks for rehydration.</li>
+<li>Diarrhea in older adults can result in severe dehydration, electrolyte imbalances, and exacerbation of other health conditions, making it a critical issue to address thoroughly in geriatric care. The need for rehydration should be assessed in primary care practice, being careful to avoid sugary drinks for rehydration.</li>
 <li>Stool markers of inflammation, such as calprotectin and lactoferrin, as well as stool electrolytes, can be considered depending on the differential diagnosis.</li>
 <li>Treatment for microscopic colitis is an enteral corticosteroid and, if possible, deprescribing the implicated medications, in this case NSAIDs and PPI.</li>
 </ul>

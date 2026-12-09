@@ -299,7 +299,7 @@ Affects **30%–50%** of institutionalized older adults with frequent UI (consti
 <figure><img src="hams8e_ch20_table-20-4_4523e61b.webp" alt="Table 20.4"><figcaption>Table 20.4 (Ham's p. 206)</figcaption></figure>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Definition, prevalence and types · pp. 200–203</strong></p>
 <ul>
-<li>The International Continence Society provides a definition of FI that is the ‘involuntary loss of liquid or solid stool that is a social or hygienic problem.’Other bowel symptoms that may present with FI include rectal urgency, loss of stool with straining or Valsalva, seepage of stool after bowel movements, incomplete evacuation, and loss of stool without any sensory awareness.</li>
+<li>The International Continence Society provides a definition of FI that is the ‘involuntary loss of liquid or solid stool that is a social or hygienic problem.’ Other bowel symptoms that may present with FI include rectal urgency, loss of stool with straining or Valsalva, seepage of stool after bowel movements, incomplete evacuation, and loss of stool without any sensory awareness.</li>
 <li>FI occurs in up to 15% of older women and men.</li>
 <li>Medications with associated time-limited diarrhea include metformin, high doses of protonpump inhibitors, acetylcholinesterase inhibitors, selective serotonin reuptake inhibitors, colchicine, and chemotherapeutic agents.</li>
 <li>Toxic levels of drugs, such as digoxin, can cause loose stool.</li>
@@ -319,10 +319,10 @@ Affects **30%–50%** of institutionalized older adults with frequent UI (consti
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Procedures and skin care · p. 207</strong></p>
 <ul>
-<li>An office-based procedure involves the perianal injection of dextranomer microspheres and hyaluronic acid. Initial data showed a reduction in FI episodes, and long-term data are needed.Studies involving other injectable agents into the perianal area have not shown improvement in FI episodes.</li>
+<li>An office-based procedure involves the perianal injection of dextranomer microspheres and hyaluronic acid. Initial data showed a reduction in FI episodes, and long-term data are needed. Studies involving other injectable agents into the perianal area have not shown improvement in FI episodes.</li>
 <li>Often, 12 weeks of treatment are needed to see improvement in symptoms.</li>
 <li>Data from adequately powered randomized controlled trials for PTNS treatment for FI did find improvements in FI symptoms, except among participants with more urge-predominant FI symptoms.</li>
-<li>After using PTNS or if PTNS is not an option, patients may consider a surgically implanted neuromodulation device.These devices stimulate the sacral nerves (at S3) and improve symptoms compared with conservative measures.</li>
+<li>After using PTNS or if PTNS is not an option, patients may consider a surgically implanted neuromodulation device. These devices stimulate the sacral nerves (at S3) and improve symptoms compared with conservative measures.</li>
 <li>Overlapping sphincteroplasty can be used to repair a torn anal sphincter, which most commonly results from an obstetric injury and can be an occult finding in older women.</li>
 <li>Use of an artificial bowel sphincter has significant associated morbidity, and colostomy is essentially used as a salvage procedure.</li>
 <li>Skin barrier cream is recommended to help prevent and occasionally treat erythema and maceration that can occur from FI.Several moisture barrier/skin protectant creams/pastes are available for OTC use and often include zinc oxide and dimethicone. not warranted unless alarm symptoms are present.</li>

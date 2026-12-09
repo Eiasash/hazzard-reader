@@ -744,12 +744,12 @@ It may <strong>reduce the need for endoscopic hemostasis</strong>, although it d
 <li>Small, frequent meals with a low-fat low-fiber diet are the first-line recommendation.</li>
 <li>A liquid diet should be considered a last-resort nutritional intervention for those with refractory symptoms.</li>
 <li>Prucalopride, a third generation 5-HT4 agonist, has been shown in prospective studies to improve symptoms and quality of life in patients with gastroparesis as well as enhance gastric emptying. Erythromycin can be considered in short courses.</li>
-<li>Metoclopramide can be prescribed to be used between meals, but the risk of tardive dyskinesia is higher in older adults, and this should not be considered a first-line treatment option, especially in older adults.It is important to remember that a percutaneous gastrostomy tube will not bypass the stomach and, therefore, if direct enteral nutrition is required for severe gastroparesis, feeding through a jejunostomy will be required.</li>
+<li>Metoclopramide can be prescribed to be used between meals, but the risk of tardive dyskinesia is higher in older adults, and this should not be considered a first-line treatment option, especially in older adults. It is important to remember that a percutaneous gastrostomy tube will not bypass the stomach and, therefore, if direct enteral nutrition is required for severe gastroparesis, feeding through a jejunostomy will be required.</li>
 <li>In some centers, a gastric peroral endoscopic myotomy (G- POEM) of the pyloric sphincter may be offered for patients with severe refractory gastroparesis.</li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Celiac disease · pp. 475–476</strong></p>
 <ul>
-<li>A. Ulcerative colitis B. Microscopic colitis C. Celiac disease D. Ischemic colitis Celiac disease is an autoimmune reaction triggered by gluten exposure.The global prevalence of celiac disease is estimated to be 1.4%.</li>
+<li>A. Ulcerative colitis B. Microscopic colitis C. Celiac disease D. Ischemic colitis Celiac disease is an autoimmune reaction triggered by gluten exposure. The global prevalence of celiac disease is estimated to be 1.4%.</li>
 <li>People with other autoimmune disorders (e.g., thyroiditis or type 1 diabetes) are at increased risk for developing celiac disease.</li>
 <li>Rarely, people with celiac disease can experience a predominance of constipation. Celiac disease should also be considered in the differential diagnosis in patients with iron deficiency anemia.</li>
 <li>Testing for antitissue transglutaminase (tTG) IgA antibodies is the first-line screening tool for celiac disease.</li>

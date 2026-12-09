@@ -554,14 +554,14 @@ Monitor progress via CGA team or primary care (p. 130) -> Reevaluate and revise 
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Medications · p. 56</strong></p>
 <ul>
-<li>In performing a medication review, you will learn if the patient is experiencing polypharmacy, or regular use of five or more medications. Polypharmacy is associated with physical impairment, cognitive impairment, falls, and hospitalization, among other adverse events.During a review, you can also identify if the patient has experienced a prescribing cascade, whereby an adverse drug reaction from one medication has led to the prescription of a separate medication to treat that adverse reaction.</li>
+<li>In performing a medication review, you will learn if the patient is experiencing polypharmacy, or regular use of five or more medications. Polypharmacy is associated with physical impairment, cognitive impairment, falls, and hospitalization, among other adverse events. During a review, you can also identify if the patient has experienced a prescribing cascade, whereby an adverse drug reaction from one medication has led to the prescription of a separate medication to treat that adverse reaction.</li>
 <li>If the provider normalizes that many people forget or skip their medications a few times a week, then asks the patient how often they skip their medications, they might be able to uncover issues related to financial barriers or self-management.</li>
 <li>There is not a widely accepted method of performing this screening; based on their pilot project, Fiscella et al. recommend using one question, ‘Is the cost of any of your medications a burden for you?’</li>
 <li>You ask AG about any other vitamins, supplements, or over-the-counter medications that are not on the list, and she notes occasionally taking acetaminophen, vitamin D, and vitamin C. When you ask specifically about any products that contain ‘PM’ in their name, she reports she does occasionally take an acetaminophen product with ‘PM’ in the name.</li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Multicomplexity: caregiver, social, alcohol · p. 57</strong></p>
 <ul>
-<li>While being a care partner may be rewarding and positive, it has also been shown to have a high prevalence of mental health disorders, such as depression and anxiety.Increasing signs of burnout, which can be evaluated formally by assessments such as the Zarit Burden Interview,may indicate the need for stepping up care, whether it’s through additional care partners (family members, friends, etc.), paid in-home aides, or a care facility.</li>
+<li>While being a care partner may be rewarding and positive, it has also been shown to have a high prevalence of mental health disorders, such as depression and anxiety. Increasing signs of burnout, which can be evaluated formally by assessments such as the Zarit Burden Interview,may indicate the need for stepping up care, whether it’s through additional care partners (family members, friends, etc.), paid in-home aides, or a care facility.</li>
 <li>The volume of distribution for alcohol declines with age, and the regular consumption of alcohol should be modified accordingly. The typical amount of substances used regularly should be quantified, particularly as patients may be at risk of withdrawal and associated delirium.</li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Geriatric review of systems · p. 58</strong></p>
@@ -576,8 +576,8 @@ Monitor progress via CGA team or primary care (p. 130) -> Reevaluate and revise 
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Physical examination · p. 59</strong></p>
 <ul>
-<li>Blood pressure should be obtained in the sitting or supine position, then at 1 and 3 minutes after standing. The prevalence of orthostatic hypotension (a drop in systolic blood pressure &gt;20 mmHg, or a drop in diastolic blood pressure &gt;10 mmHg with standing) significantly increases with age.This reflects altered baroreceptor sensitivity and could inform why a patient may feel unsteady or dizzy.</li>
-<li>Using a Snellen chart or Rosenbaum card, and scoring worse than 20/40 is the cutoff for visual impairment.There are several methods by which to quickly screen for hearing deficits.</li>
+<li>Blood pressure should be obtained in the sitting or supine position, then at 1 and 3 minutes after standing. The prevalence of orthostatic hypotension (a drop in systolic blood pressure &gt;20 mmHg, or a drop in diastolic blood pressure &gt;10 mmHg with standing) significantly increases with age. This reflects altered baroreceptor sensitivity and could inform why a patient may feel unsteady or dizzy.</li>
+<li>Using a Snellen chart or Rosenbaum card, and scoring worse than 20/40 is the cutoff for visual impairment. There are several methods by which to quickly screen for hearing deficits.</li>
 <li>Ensure cerumen is not occluding the ear canal. The whisper test is an accurate screen for hearing loss, as it detects the inability to hear speech.</li>
 <li>A rectal exam is helpful if there is concern for bowel incontinence (assessment of sphincter tone, for stool impaction, and perirectal hygiene).</li>
 <li>Abdominal palpation may detect fullness in the colon as a sign of impaction that points to the etiology of fecal soiling.</li>

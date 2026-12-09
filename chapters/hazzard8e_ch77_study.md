@@ -528,7 +528,7 @@ Age alone should not bar an ICD, though octogenarian survival data remain limite
 <h3 id="hams-ch18">Ham's chapter 18: Anticoagulation</h3>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>AF burden and the evidence for anticoagulation · p. 185</strong></p>
 <ul>
-<li>Nearly 10% of people 65 years and older have AF,with an exponential rise in the oldest adults.Having nonvalvular AF is associated with a fivefold increase in stroke,with approximately 15%–20% of strokes occurring in patients with underlying atrial fibrillation.AF is associated with functional loss and increased mortality.</li>
+<li>Nearly 10% of people 65 years and older have AF,with an exponential rise in the oldest adults. Having nonvalvular AF is associated with a fivefold increase in stroke,with approximately 15%–20% of strokes occurring in patients with underlying atrial fibrillation.AF is associated with functional loss and increased mortality.</li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Risk stratification · p. 185</strong></p>
 <ul>
@@ -538,7 +538,7 @@ Age alone should not bar an ICD, though octogenarian survival data remain limite
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Falls, frailty and deprescribing · p. 187</strong></p>
 <ul>
 <li>One study of older adults with frequent falls found that patients taking an anticoagulant had a similar rate of bleeding as patients who did not. Still, the patients who did bleed had a higher rate of death if they were taking anticoagulants (number needed to harm [NNH] = 7) (https://www.sciencedirect.com/ topics/pharmacology-toxicology-and-pharmaceutical-science/ number-needed-to-harm).</li>
-<li>Therefore, knowing a patient’s tolerance of the medication regimen, fall risk, and what matters most to the patient is important in the development of the care plan.Deprescribing should be considered for severe frailty, limited life expectancy, and increased bleeding risk. and DOACs—with differing indications, mechanisms, advantages, and limitations.</li>
+<li>Therefore, knowing a patient’s tolerance of the medication regimen, fall risk, and what matters most to the patient is important in the development of the care plan. Deprescribing should be considered for severe frailty, limited life expectancy, and increased bleeding risk. and DOACs—with differing indications, mechanisms, advantages, and limitations.</li>
 </ul>
 <h3 id="hams-ch42">Ham's chapter 42: Coronary Artery Disease and Atrial Fibrillation</h3>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>

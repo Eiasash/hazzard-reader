@@ -288,18 +288,18 @@ MAO-B inhibitor | 23% | Ham's 8e, p. 587
 Dopamine agonist | 28% | Ham's 8e, p. 587</code></pre>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Genetics · p. 585</strong></p>
 <ul>
-<li>Previously thought to be uncommon, monogenic PD now accounts for up to 15% of all PD.LRRK2-associated parkinsonism, clinically indistinguishable from typical PD, with a single point mutation is responsible for approximately 40% of PD in North Africa and 10%–15% of PD among those with Ashkenazi Jewish ancestryGBA1-associated parkinsonism, affecting at least 5% of all people with PD and up to 20% in the Ashkenazi Jewish population, is strongly associated with dementia and dysautonomia.Clinical trials targeting these and other common genetic mutations are underway.</li>
+<li>Previously thought to be uncommon, monogenic PD now accounts for up to 15% of all PD.LRRK2-associated parkinsonism, clinically indistinguishable from typical PD, with a single point mutation is responsible for approximately 40% of PD in North Africa and 10%–15% of PD among those with Ashkenazi Jewish ancestryGBA1-associated parkinsonism, affecting at least 5% of all people with PD and up to 20% in the Ashkenazi Jewish population, is strongly associated with dementia and dysautonomia. Clinical trials targeting these and other common genetic mutations are underway.</li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Modifiable and environmental risk · p. 585</strong></p>
 <ul>
-<li>For decades, physical activity has been known to decrease both PD risk and PD progression.The underlying mechanism is thought to involve not only reduced oxidative stress to dopaminergic neurons but also increased transmission of brain-derived and glialderived neurotrophic factors.</li>
+<li>For decades, physical activity has been known to decrease both PD risk and PD progression. The underlying mechanism is thought to involve not only reduced oxidative stress to dopaminergic neurons but also increased transmission of brain-derived and glialderived neurotrophic factors.</li>
 <li>Likewise, a whole-grain, plant-based diet with limited dairy consumption is thought to reduce the risk of PD.In practice, a recommendation of 150 minutes per week of moderate-to-vigorous aerobic activity, at least 2 days a week of strength and flexibility training, and a Mediterranean diet are commonly recommended to people with PD.</li>
 <li>Contrary to most other conditions, the risk of PD is reduced by up to 75% with tobacco use (both smoking and chewing tobacco).A number of mechanisms have been proposed, including a decreased responsiveness to nicotine in the prodromal phase of the disease, variation in pleasure-seeking behavior among people with and without PD, and a true therapeutic effect of nicotine, borne out by some animal models.</li>
 <li>More recently, chemical solvents such as trichlorethylene and perchloroethylene (used in a variety of industries, from dry cleaning to decaffeinating coffee) have been implicated in the pathophysiology of PD.Importantly, these chemicals may leach into groundwater and pollute indoor air through vapor intrusion, meaning that even individuals who did not directly work with these chemicals may be at risk of exposure through contaminated air, water, or both.</li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Motor features · p. 585</strong></p>
 <ul>
-<li>PD may be classified by the predominant motor features into the subtypes of tremor-dominant, akinetic-rigid, or postural instability with gait disturbance.The tremor-dominant subtype is the slowest to progress, with the least neuropsychiatric impairment.</li>
+<li>PD may be classified by the predominant motor features into the subtypes of tremor-dominant, akinetic-rigid, or postural instability with gait disturbance. The tremor-dominant subtype is the slowest to progress, with the least neuropsychiatric impairment.</li>
 <li>Rest tremor is a rhythmic oscillation with moderate frequency, 4 to 6 Hz, most commonly in the hands but can occur in the lips, jaw, or legs.</li>
 <li>While rest tremor improves with action, there can be reemergence of tremor with sustained posture, distraction, or when walking.</li>
 <li>Lead-pipe rigidity refers to tonic resistance, while cogwheel rigidity involves ratchetlike resistance at the same frequency as the tremor.</li>
@@ -310,8 +310,8 @@ Dopamine agonist | 28% | Ham's 8e, p. 587</code></pre>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Nonmotor features · p. 586</strong></p>
 <ul>
-<li>Hyposmia is nearly universal, with at least 95% reporting decreased or complete loss of smell over time.Constipation is another early prodromal symptom, present in 80% of patients, and autonomic dysfunction can lead to urinary symptoms, orthostatic hypotension, sexual dysfunction, and increased sweating.</li>
-<li>Mood disorder affects an estimated 60% of Parkinson’s patients, who should be screened for depression, anxiety, and apathy.The incidence of neurocognitive impairment increases with disease duration.</li>
+<li>Hyposmia is nearly universal, with at least 95% reporting decreased or complete loss of smell over time. Constipation is another early prodromal symptom, present in 80% of patients, and autonomic dysfunction can lead to urinary symptoms, orthostatic hypotension, sexual dysfunction, and increased sweating.</li>
+<li>Mood disorder affects an estimated 60% of Parkinson’s patients, who should be screened for depression, anxiety, and apathy. The incidence of neurocognitive impairment increases with disease duration.</li>
 <li>REM sleep behavior disorder (RBD) has a well-defined association with synucleinopathies, including a reported 43% of people with RBD converting to PD.</li>
 <li>It is important to recognize that nonmotor features are often more distressing and disabling to patients than motor difficulties.</li>
 <li>Nonmotor features are also subject to fluctuations throughout the day, related to dosing intervals, and may be exacerbated by medications used to treat motor symptoms.</li>
@@ -323,20 +323,20 @@ Dopamine agonist | 28% | Ham's 8e, p. 587</code></pre>
 <li>Multiple system atrophy (MSA) involves predominant dysautonomia, defined by the 2022 guidelines as at least one of the following core autonomic features: neurogenic orthostatic hypotension, urinary urge incontinence, and idiopathic voiding dysfunction.MSA-P entails Parkinsonism and poor response to levodopa, where as MSA-C is a cerebellar syndrome with limb ataxia, impaired gait, dysarthria, and oculomotor dysfunction.</li>
 <li>Additional distinguishing nonmotor features include pseudobulbar affect, like inappropriate laughter, and respiratory compromise with sighing or stridor.</li>
 <li>Symptoms generally advance more quickly than PD, most needing a wheelchair within 5 years, and death occurring within 10 years.</li>
-<li>Progressive supranuclear palsy (PSP) manifests with dysfunction in four domains: oculomotor dysfunction, postural instability, akinesia/Parkinsonism, and cognitive dysfunction.In contrast to the asymmetry of motor symptoms in PD, PSP is largely symmetric and has more prominent rigidity, especially axially.</li>
+<li>Progressive supranuclear palsy (PSP) manifests with dysfunction in four domains: oculomotor dysfunction, postural instability, akinesia/Parkinsonism, and cognitive dysfunction. In contrast to the asymmetry of motor symptoms in PD, PSP is largely symmetric and has more prominent rigidity, especially axially.</li>
 <li>Patients have vertical gaze palsy, most notable in downgaze, and early imbalance with a tendency to fall backward.</li>
 <li>Response to dopaminergic therapy is limited, and there is typically a loss of independence within 4 years and a median survival of about 8 years.</li>
-<li>Cognitively, there is behavioral disinhibition, agrammatic speech, and impaired visuospatial but intact episodic memory.Motor symptoms are starkly asymmetric and may affect one limb only.</li>
+<li>Cognitively, there is behavioral disinhibition, agrammatic speech, and impaired visuospatial but intact episodic memory. Motor symptoms are starkly asymmetric and may affect one limb only.</li>
 <li>In addition to Parkinsonism, features can include focal dystonia, myoclonus, limb apraxia, speech apraxia, alien limb phenomenon, and sensory loss.MRI shows asymmetric cortical atrophy with predilection for the superior parietal lobule.</li>
 <li>Vascular Parkinsonism describes a syndrome of lower-body predominant bradykinesia with consequent gait disorder, no rest tremor, and imaging evidence of a midbrain infarct.</li>
-<li>Since this clinical presentation may occur with less specific imaging patterns, such as microvascular disease in deep white matter generally, the more inclusive terms ‘multi-infarct parkinsonism’ and ‘PD with leukoaraiosis’ have been proposed.There is a frequent association with vascular dementia, pseudobulbar affect, and urinary frequency. While olfactory loss is a feature of PD, it is not a hallmark of vascular Parkinsonism, PSP, or CBS.</li>
-<li>The latter, also known as drug-induced Parkinsonism, is specifically linked to dopamine D2 receptor blockade from agents including antipsychotics, valproic acid, tetrabenazine, lithium, and antiemetics such as metoclopramide.Definitive management is to stop the offending drug, and Parkinsonism will resolve within 6 months.</li>
+<li>Since this clinical presentation may occur with less specific imaging patterns, such as microvascular disease in deep white matter generally, the more inclusive terms ‘multi-infarct parkinsonism’ and ‘PD with leukoaraiosis’ have been proposed. There is a frequent association with vascular dementia, pseudobulbar affect, and urinary frequency. While olfactory loss is a feature of PD, it is not a hallmark of vascular Parkinsonism, PSP, or CBS.</li>
+<li>The latter, also known as drug-induced Parkinsonism, is specifically linked to dopamine D2 receptor blockade from agents including antipsychotics, valproic acid, tetrabenazine, lithium, and antiemetics such as metoclopramide. Definitive management is to stop the offending drug, and Parkinsonism will resolve within 6 months.</li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Diagnostic testing · p. 587</strong></p>
 <ul>
 <li>The dopamine transporter (DaT) scan is a nuclear study approved by the FDA in 2011 for distinguishing PD from essential tremor, and it can also be helpful for distinguishing PD from drug-induced Parkinsonism.</li>
 <li>However, a DaT scan is not necessary if a clinical diagnosis of PD is already in hand, and it does not differentiate between typical and atypical Parkinsonism since both show decreased binding of the radiotracer to dopamine transporters in the basal ganglia.</li>
-<li>Presence of midbrain atrophy is characteristic of PSP, pontine T2 hyperintensities (‘hot cross bun’ radiographic sign) may point to MSA, asymmetric cortical atrophy is seen in CBS, and extensive vascular lesions can support a vascular Parkinsonism.Skin biopsy is a newly available option with high sensitivity to detect cutaneous deposition of phosphorylated alpha-synuclein.It does not differentiate among the synucleinopathies (PD, MSA, DLB, pure autonomic failure).</li>
+<li>Presence of midbrain atrophy is characteristic of PSP, pontine T2 hyperintensities (‘hot cross bun’ radiographic sign) may point to MSA, asymmetric cortical atrophy is seen in CBS, and extensive vascular lesions can support a vascular Parkinsonism. Skin biopsy is a newly available option with high sensitivity to detect cutaneous deposition of phosphorylated alpha-synuclein. It does not differentiate among the synucleinopathies (PD, MSA, DLB, pure autonomic failure).</li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Starting levodopa · p. 587</strong></p>
 <ul>
@@ -345,8 +345,8 @@ Dopamine agonist | 28% | Ham's 8e, p. 587</code></pre>
 <li>Taking this medication with meals can help to further minimize the risk of nausea, but patients should be reminded not to take this medication with protein, calcium, or iron, as these can interfere with levodopa absorption.</li>
 <li>In the early stages of disease, each dose lasts about 6–8 hours; this interval becomes shorter as the disease progresses.</li>
 <li>Of note, MAO inhibitors carry a theoretical risk of serotonin syndrome if used in conjunction with SSRIs/SNRIs; rasagiline also cannot be used in conjunction with compounds containing dextromethorphan.</li>
-<li>Regardless of which therapy is initiated first, nearly all people with PD are taking levodopa within the first 2 years after diagnosis.Over time, the brain’s responsiveness to levodopa becomes increasingly brittle, leading to early wearing off and dyskinesias (excessive ‘restless’ looking movements).</li>
-<li>This brittleness is a function of duration of disease and body weight, not duration of levodopa therapy.Fear of motor fluctuation is not an appropriate reason to delay levodopa therapy if clinically indicated.</li>
+<li>Regardless of which therapy is initiated first, nearly all people with PD are taking levodopa within the first 2 years after diagnosis. Over time, the brain’s responsiveness to levodopa becomes increasingly brittle, leading to early wearing off and dyskinesias (excessive ‘restless’ looking movements).</li>
+<li>This brittleness is a function of duration of disease and body weight, not duration of levodopa therapy. Fear of motor fluctuation is not an appropriate reason to delay levodopa therapy if clinically indicated.</li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Fluctuations and on-demand therapy · pp. 587–588</strong></p>
 <ul>
@@ -366,20 +366,20 @@ Dopamine agonist | 28% | Ham's 8e, p. 587</code></pre>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Advanced therapies · p. 588</strong></p>
 <ul>
 <li>Responsiveness to levodopa is highly predictive of favorable response to DBS, and so patients also must perform an off/on evaluation: the gold standard is an improvement &gt;50% in UPDRS-Part III after taking medication.</li>
-<li>Comparable clinical outcomes have been demonstrated for DBS surgery performed with patients awake or asleep.Thin electrodes are placed into one of three basal ganglia structures (subthalamic nucleus, globus pallidus interna, or ventral intermediate nucleus of the thalamus), typically bilaterally, and electrical stimulation at the tip of the leads overrides the aberrant motor circuit.</li>
+<li>Comparable clinical outcomes have been demonstrated for DBS surgery performed with patients awake or asleep. Thin electrodes are placed into one of three basal ganglia structures (subthalamic nucleus, globus pallidus interna, or ventral intermediate nucleus of the thalamus), typically bilaterally, and electrical stimulation at the tip of the leads overrides the aberrant motor circuit.</li>
 <li>Medications can often be reduced, especially after subthalamic nucleus stimulation.</li>
 <li>High-intensity focused ultrasound (HIFU) gained FDA approval in 2018 for treatment of tremor-dominant PD.High-energy ultrasound beams are generated to cause thermoablation of brain tissue in the thalamus.</li>
 <li>Side effects of HIFU are usually transient and include gait and limb ataxia, dysarthria, and paresthesias.</li>
 <li>However, a major benefit of DBS is the ability to adjust stimulation settings over time, particularly as one’s symptoms progress.</li>
-<li>In turn, there is reduced total daily off time, and less dyskinesia.Medicine is administered via a jejunostomy tube connected to an infusion pump that can be worn on the waist.</li>
+<li>In turn, there is reduced total daily off time, and less dyskinesia. Medicine is administered via a jejunostomy tube connected to an infusion pump that can be worn on the waist.</li>
 <li>Other than complications related to pump management, patients should be counseled on the risk for peripheral neuropathy.</li>
 <li>Continuous infusion is achievable via a thin needle in fatty tissue, making it a considerably less invasive option than LCIG.Skin nodules at the injection site and hypotension are the main adverse events.</li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Nutrition, care partners and team care · pp. 587–589</strong></p>
 <ul>
-<li>Patients may be consuming fewer calories (due to dysphagia, decreased appetite, apathy, hyposmia), while dyskinesias and other motor symptoms can lead to burning more calories. In turn, undernutrition and dehydration are prevalent.Changes to speech, including hypophonia and decreased facial expression, can steer the patient into social withdrawal, and communication challenges further complicate caregiver burden.</li>
-<li>Care partners identified uncertainty as the hardest aspect of PD caregiving.Many care partners and patients living with PD describe a desire for information about what to expect and how to plan for the future.</li>
-<li>Studies show that the quality of life of the caregiver can greatly improve patient care and even delay the need for nursing home placement.This can begin with simply acknowledging the care partner’s role, asking about what they need to provide care to their loved one, and incorporating the needs and preferences of both the patient and care partner in care planning.</li>
+<li>Patients may be consuming fewer calories (due to dysphagia, decreased appetite, apathy, hyposmia), while dyskinesias and other motor symptoms can lead to burning more calories. In turn, undernutrition and dehydration are prevalent. Changes to speech, including hypophonia and decreased facial expression, can steer the patient into social withdrawal, and communication challenges further complicate caregiver burden.</li>
+<li>Care partners identified uncertainty as the hardest aspect of PD caregiving. Many care partners and patients living with PD describe a desire for information about what to expect and how to plan for the future.</li>
+<li>Studies show that the quality of life of the caregiver can greatly improve patient care and even delay the need for nursing home placement. This can begin with simply acknowledging the care partner’s role, asking about what they need to provide care to their loved one, and incorporating the needs and preferences of both the patient and care partner in care planning.</li>
 <li>Palliative care is now considered an essential specialty in PD. Palliative care with respect to PD is not terminal end-of-life care, but palliative management of symptoms in advanced PD.If available, it is beneficial to include a clinical social worker to help both the person with PD and the care partner with adjustment to illness, planning for future needs, and providing resources throughout the disease process.</li>
 </ul>
 </div>

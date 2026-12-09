@@ -498,9 +498,9 @@ Minimally invasive office ablation (sclerotherapy, chemical sealing, or thermal 
 <li>Surgical correction of stenosis is performed for patients with symptomatic stenosis &gt;50% or in asymptomatic patients with stenosis of 70% to 99%.</li>
 <li>In general, medical management is reserved for low-grade stenosis (&lt;50%) in asymptomatic patients.</li>
 <li>In symptomatic patients with lesions &gt;70%, CEA has been shown to reduce stroke risk to 13% over 5 years from 28% when compared with medical management alone.</li>
-<li>Patients are monitored overnight in the hospital often in the intensive care unit and can be discharged the following day barring any complications or concerns.Somewhat counterintuitively, multiple trials have confirmed CEA is preferred compared to stenting for patients older than 75 years due to the decreased stroke risk, which requires careful preoperative assessment and management of potential concomitant coronary disease.</li>
+<li>Patients are monitored overnight in the hospital often in the intensive care unit and can be discharged the following day barring any complications or concerns. Somewhat counterintuitively, multiple trials have confirmed CEA is preferred compared to stenting for patients older than 75 years due to the decreased stroke risk, which requires careful preoperative assessment and management of potential concomitant coronary disease.</li>
 <li>Additionally, myocardial infarction was lowest in the TCAR cohort.</li>
-<li>The much anticipated CREST-2 Trial results demonstrated benefits of carotid stenting over medical management alone for asymptomatic disease.Historically, CAS was reserved for patients with specific anatomical and clinical features.</li>
+<li>The much anticipated CREST-2 Trial results demonstrated benefits of carotid stenting over medical management alone for asymptomatic disease. Historically, CAS was reserved for patients with specific anatomical and clinical features.</li>
 <li>All patients with documented carotid disease should be on a high-potency statin regardless of their cholesterol levels.</li>
 <li>For asymptomatic patients, combination of aspirin and clopidogrel offered no benefit in large trials.</li>
 <li>Dual antiplatelet agents are recommended for patients with noncardioembolic ischemic stroke or TIA associated with carotid atherosclerosis.</li>
@@ -515,7 +515,7 @@ Minimally invasive office ablation (sclerotherapy, chemical sealing, or thermal 
 <li>Aneurysms can be expected to grow between 0.1 and 0.4 cm per year; they rarely stay the same size.</li>
 <li>It is generally accepted that AAAs &gt;5.5 cm for men and &gt;5.0 cm for women have a high enough yearly risk for rupture that surgical intervention is indicated on an elective basis.</li>
 <li>Any AAA that enlarges 0.5 cm in 6 months or 1 cm in 12 months, regardless of size, is also an indication for surgical repair.</li>
-<li>Unfortunately, there are no specific medications indicated for management of small AAAs as the most recent randomized trial for the use of doxycycline, which was effective in the lab, did not show any benefit in slowing AAA growth in humans.Several trials are underway to explore additional therapeutic options to slow or potentially halt aneurysm growth.</li>
+<li>Unfortunately, there are no specific medications indicated for management of small AAAs as the most recent randomized trial for the use of doxycycline, which was effective in the lab, did not show any benefit in slowing AAA growth in humans. Several trials are underway to explore additional therapeutic options to slow or potentially halt aneurysm growth.</li>
 <li>In spite of these perioperative benefits, numerous studies have not shown any improvement in quality of life or long-term morbidity and mortality.</li>
 <li>The reintervention rate at 6 years for EVAR patients was 29.6% versus 18.1% for those who had had open repair.</li>
 <li>In a recent prospective trial, 6-year survival for EVAR was 68.9% versus 69.9% for open repair.</li>
