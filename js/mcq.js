@@ -1876,11 +1876,13 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     }
     function syncCompanionMetadata(q){
       const targets=(q&&!timedRun())?resolveReadingTargets(q):null;
-      if(targets&&(targets.isBookPage||targets.hasRelatedTeaching)&&targets.readChapter){
+      const ref=q&&evidence.questions[q.id];
+      const passage=targets&&[...(ref?.pages||[]),...(ref?.supportPages||[])].find(p=>p.page===targets.readPage&&(p.rangeText||p.passage||p.imageFile));
+      // A scanned table or figure is reached through Sources. Nearby prose may describe a different object.
+      const objectOnly=(!passage?.rangeText&&passage?.imageFile)||/^book-(?:table|figure)-/i.test(targets?.readAnchor||'');
+      if(targets&&(targets.isBookPage||targets.hasRelatedTeaching)&&targets.readChapter&&!objectOnly){
         host.dataset.currentReadHref='?chapter='+encodeURIComponent(targets.readChapter)+'#'+encodeURIComponent(targets.readPage?'p'+targets.readPage:targets.readAnchor);
         host.dataset.currentChapter=targets.readChapter;
-        const ref=evidence.questions[q.id];
-        const passage=[...(ref?.pages||[]),...(ref?.supportPages||[])].find(p=>p.page===targets.readPage&&(p.rangeText||p.passage));
         host.dataset.passageQuery=passage?.rangeText||passage?.passage||[q.q,q.o?.[q.c],(q.explanation||'').split('\n\n')[0]].filter(Boolean).join(' ');
         if(targets.readPage)host.dataset.currentPage=String(targets.readPage);else delete host.dataset.currentPage;
         if(targets.readAnchor)host.dataset.currentAnchor=targets.readAnchor;else delete host.dataset.currentAnchor;

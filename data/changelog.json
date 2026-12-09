@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v575",
+      "date": "2026-12-09",
+      "changes": [
+        "Questions now have one explanation, Review later and Note. Home, summaries and Progress are simpler to read."
+      ]
+    },
+    {
       "version": "v574",
       "date": "2026-12-09",
       "changes": [
