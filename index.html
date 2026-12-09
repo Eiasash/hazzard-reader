@@ -3734,9 +3734,8 @@ function renderLibraryHits(rows,host,groups){
           const snippet=notebookElement('span','search-snippet');snippet.dir=snippetDirection(row.text);
           const {at,length}=row.hit,text=row.text;
           const start=Math.max(0,at-14),end=Math.min(text.length,at+length+110);
-          snippet.append(notebookElement('span','search-lead',(start?'…':'')+text.slice(start,at)),
-            notebookElement('mark','',text.slice(at,at+length)),
-            notebookElement('span','',text.slice(at+length,end)+(end<text.length?'…':'')));
+          snippet.append((start?'…':'')+text.slice(start,at),notebookElement('mark','',text.slice(at,at+length)),
+            text.slice(at+length,end)+(end<text.length?'…':''));
           link.append(tag,snippet);item.append(link);batch.append(item);
         }
         list.append(batch);
