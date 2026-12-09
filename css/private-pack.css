@@ -59,6 +59,13 @@ main{max-width:680px;margin:0 auto;padding:10px 12px calc(7rem + env(safe-area-i
 .pp-option-text{flex:1;min-width:0;color:var(--ink)}
 .pp-mark{flex:none;align-self:center;font:600 var(--body)/1 var(--ui)}
 .pp-option.correct{background:var(--right-bg);border-color:var(--right)}
+.pp-options>li{display:grid;grid-template-columns:minmax(0,1fr) 40px;border-bottom:1px solid var(--rule)}
+.pp-options .pp-option,.pp-cross{border:0;border-radius:0}
+.pp-cross{background:none;color:var(--muted)}
+.pp-crossed .pp-option-text{opacity:.5;text-decoration:line-through}
+.pp-mark{font-size:.8em}
+.pp-head h1{flex:1;text-align:center;padding-inline-end:44px}
+@media(min-width:900px){main{max-width:62.5vw}.pp-dock{padding-inline:18.75vw}}
 .pp-option.correct :is(.pp-mark,.pp-letter){color:var(--right);border-color:var(--right)}
 .pp-option.wrong{background:var(--wrong-bg);border-color:var(--wrong)}
 .pp-option.wrong :is(.pp-mark,.pp-letter){color:var(--wrong);border-color:var(--wrong)}

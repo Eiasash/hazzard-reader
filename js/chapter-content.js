@@ -401,10 +401,13 @@ function presentChapter(copy,chapter,title,options={}){
     line.className='hams-notes-link';line.dataset.readerMetadata='hams-link';
     link.href='?chapter='+chapter+'s#hams-8e';link.textContent='Ham’s 8e notes';
     line.append(link);
-    const opening=findFirstBookProse(copy);
-    let boundary=opening?.nextElementSibling;
-    while(boundary&&!boundary.matches('h2'))boundary=boundary.nextElementSibling;
-    if(boundary)boundary.before(line);else copy.append(line);
+    let sources=copy.querySelector('details[data-reader-metadata="chapter-sources"]');
+    if(!sources){
+      sources=document.createElement('details');sources.className='reading-sources';sources.dataset.readerMetadata='chapter-sources';
+      const summary=document.createElement('summary');summary.textContent='Chapter sources';sources.append(summary);
+      (findFirstBookProse(copy)||h1).after(sources);
+    }
+    sources.append(line);
   }
   copy.dataset.chapterPresentation='true';copy.dataset.canonicalTitle=title;presentHeadingCase(copy,chapter);
   const base=/^(?:\d+|law)s$/.test(chapter)?chapter.slice(0,-1):chapter,nativeLaw=base==='law'||base==='articles';

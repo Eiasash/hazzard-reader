@@ -102,23 +102,20 @@ window.HazzardMemoryAids = (() => {
       }
     }
   }
-  // The short hook is the control. Three supporting points are one tap away; longer source notes remain available.
+  // Opening the hook shows all of its supporting points and notes together.
   function compactHook(section,chapter,aid){
-    const he=chapter==='laws'||chapter==='law',points=[...section.querySelectorAll(':scope>ul>li')];
+    const he=chapter==='laws'||chapter==='law';
     const box=document.createElement('details');box.className='memory-hook';box.lang=he?'he':'en';
     const summary=document.createElement('summary'),label=document.createElement('span'),cue=document.createElement('strong');
-    label.className='memory-aid-label';label.textContent=(he?'עזר זיכרון':'Memory hook')+(aid.mnemonic?' · '+aid.title:'');
+    label.className='memory-aid-label';label.textContent=aid.mnemonic?aid.title:'';label.hidden=!aid.mnemonic;
     cue.textContent=aid.mnemonic||aid.title;cue.dir='auto';label.dir='auto';summary.dir=he?'rtl':'auto';
     summary.append(label,cue);box.append(summary);
     const content=document.createElement('div');content.className='memory-hook-body';content.dir=he?'rtl':'auto';
-    const first=document.createElement('ul');first.append(...points.slice(0,3));if(first.childElementCount)content.append(first);
-    const more=HazzardReading.disclosure(he?'פרטים נוספים':'More detail','memory-hook-more');
     for(const p of section.querySelectorAll(':scope>ul,:scope>.memory-aid-group,:scope>.memory-aid-note')){
       if(p.matches('ul')&&!p.children.length)continue;
       if(p.matches('.memory-aid-group')&&!p.nextElementSibling?.querySelector('li'))continue;
-      more.append(p);
+      content.append(p);
     }
-    if(more.children.length>1)content.append(more);
     const exam=new Map();
     for(const line of section.querySelectorAll(':scope>.memory-aid-source')){
       const qs=HazzardReading.questionIds(line);

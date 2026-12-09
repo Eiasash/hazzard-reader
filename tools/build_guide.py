@@ -96,7 +96,7 @@ def steps(page, url):
 
     go('?chapter=50s', 1500)
     yield ('Read a chapter',
-           'Tap a chapter row to open its short summary. Choose Full summary for more detail, Book for the text or Questions to practise.',
+           'Open a chapter for Revision. Tap Summary for more detail, Book for the original text or Questions to practise.',
            440, [box(page, '#chapterHeader .chapter-switch')], [])
 
     go('?chapter=50', 1500)
@@ -122,7 +122,7 @@ def steps(page, url):
     top = max(0, int(min(marked[1], editor[1])) - 28)
     bottom = min(HEIGHT, int(max(marked[1]+marked[3], editor[1]+editor[3])) + 30)
     yield ('Highlight a passage',
-           'Press a word, drag across the passage and lift your finger. Tap the saved highlight to change its colour, delete it or open More.',
+           'Press a word, drag across the passage and lift your finger. Tap the highlight for Colours, Note or Remove; Colours also holds numbering.',
            (top, bottom - top), [marked, editor], [])
 
     go('?tab=notebook', 1200)
@@ -144,21 +144,21 @@ def steps(page, url):
            'Choose an answer in Questions. The result identifies the correct choice. Scroll down for the key point and the option explanations.',
            (top, bottom - top), [result_box], [])
 
-    go('?chapter=bank&concepts=1', 1500)
-    page.locator('#mcqViewport').wait_for()
-    concept = page.locator('.weak-card-open:visible, .weak-concept-row:visible').first
-    concept_boxes = [list(concept.bounding_box().values())] if concept.count() else []
-    yield ('Review a weak concept',
-           'In Practice, open More and choose Weak concepts after answering questions. Choose a concept to see the distinction and practise its questions.',
-           480, concept_boxes, [])
+    go('?chapter=mock&n=builder', 1500)
+    pools = page.locator('.test-pool-row')
+    pools.first.wait_for()
+    yield ('Choose questions',
+           'In Create a test, choose Review later for saved or unsure questions, Missed to try errors again, or a chapter or topic.',
+           550, [box(page, '[data-mock-status="review"]')], [])
 
-    go('?panel=cram', 1500)
-    page.locator('#cramBody').wait_for()
-    first_numbers = '#cramNumbers details[data-cram-chapter] > summary'
+    go('?chapter=58s&focus=full', 1500)
+    first_numbers = '#study-key-numbers > summary'
     page.locator(first_numbers).first.wait_for()
+    page.locator(first_numbers).first.evaluate("e=>e.scrollIntoView({block:'center'})")
+    settle(page, 300)
     yield ('Review key numbers',
-           'In Practice, open More and choose Key numbers to revisit the figures for a chapter. Choose a chapter to open its numbers.',
-           500, [box(page, first_numbers)], [])
+           'Open Key numbers within the chapter for its figures and thresholds.',
+           HEIGHT, [box(page, first_numbers)], [])
 
     go('?practice=1', 1200)
     create_test = box(page, '[data-pane="practice"] a[href*="chapter=mock"][href*="n="]')

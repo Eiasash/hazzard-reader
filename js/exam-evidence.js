@@ -228,7 +228,8 @@ window.HazzardEvidence = (() => {
     unique.sort((a,b)=>order(a[0])-order(b[0])||sittingDate(b[1].sitting)-sittingDate(a[1].sitting)||a[1].sitting.localeCompare(b[1].sitting)||a[1].number-b[1].number);
     const toggle=document.createElement('button');toggle.type='button';toggle.className='exam-count-toggle';
     const pageLabel=pageInfo?.pages.map(n=>'p'+n).join(', ');
-    toggle.textContent=(pageLabel?pageLabel+' · ':'')+prefix+' '+unique.length;toggle.setAttribute('aria-label',toggle.textContent+' · '+description);
+    const years=[...new Set(unique.map(([,entry])=>String(entry.sitting).match(/20\d{2}/)?.[0]).filter(Boolean))].sort().reverse();
+    toggle.textContent='Asked · '+(years.length?years.join(', '):unique.length+' questions');toggle.setAttribute('aria-label',toggle.textContent+' · '+description);
     if(pageLabel)badge.dataset.printedPages=pageInfo.pages.join(' ');
     toggle.setAttribute('aria-expanded','false');
     const list=document.createElement('span');list.className='exam-count-list';list.hidden=true;
