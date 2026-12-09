@@ -45,9 +45,7 @@ body:has(#readerUpdateButton:not([hidden])) #readerViewport{inset-block-end:calc
 
 #panel[open][data-current-pane="tools"] { max-block-size:calc(var(--vv-height) * .45); }
 
-#panel #notebookBackupTab { display: none; }
 #panel[data-current-pane="notebook"] .dialog-head { grid-template-columns: minmax(0,1fr) auto 44px 44px; }
-#panel[data-current-pane="notebook"] #notebookBackupTab { display:block; grid-column:2; grid-row:1; color:var(--accent); min-height:44px; }
 #panel[data-current-pane="notebook"] #panelExpand { grid-column:3; }
 #panel[data-current-pane="notebook"] #closePanel { grid-column:4; }
 #panel[data-current-pane="tools"] #panelExpand { visibility:hidden; }
@@ -267,7 +265,7 @@ body>#markUndoToast[data-place="top"]:not([hidden]){bottom:auto;top:calc(var(--v
 .mcq-explanation [data-prior-excerpt]{border-inline-start:2px solid var(--control);padding-inline-start:.7em;margin-block:.7em}
 .mcq-explanation [data-prior-excerpt]>small{display:block;color:var(--muted);font:600 var(--type-small)/1.5 var(--ui);margin-bottom:.25em}
 .mcq-explanation [data-prior-excerpt] [data-marked]{background:var(--mark-colour);color:var(--hl-ink);box-decoration-break:clone;-webkit-box-decoration-break:clone}
-.mcq-explanation [data-prior-excerpt] [data-marked="green"]{background:transparent;text-decoration:underline var(--underline-red)}
+.mcq-explanation [data-prior-excerpt] [data-marked="green"]{background:transparent;color:var(--ink);text-decoration:underline var(--underline-red)}
 
 .study-recall-number{font-weight:600;margin-inline-end:.2em}
 body.nav-page-open #readerViewport,body.nav-page-open #library,body.nav-page-open #desk{display:none}

@@ -116,7 +116,7 @@ window.HazzardReading = (() => {
     };
     const selected=new Set(node.matches(sourcesSelect)?[node,...node.querySelectorAll(sourcesSelect)]:node.querySelectorAll(sourcesSelect));
     for(const cite of selected){
-      if(cite.closest('.reading-section-footer,.reading-source-former,.study-abbr,nav,.law-source-index,.study-question-row,[data-reader-metadata="abbr-expansion"]'))continue;
+      if(cite.closest('.section-sources,.reading-section-footer,.reading-source-former,.study-abbr,nav,.law-source-index,.study-question-row,[data-reader-metadata="abbr-expansion"]'))continue;
       if(cite.closest('details')!==node.closest('details')&&node.tagName!=='DETAILS')continue;
       if(cite.querySelector('img')||cite.matches('a')&&cite.closest('summary'))continue;
       const links=cite.matches('a[href]')?[cite]:[...cite.querySelectorAll('a[href]:not(.study-abbr)')];
@@ -291,7 +291,19 @@ window.HazzardReading = (() => {
       if(node.querySelector('.reading-source-former'))cleanSourceGaps(node);
     }
     if(last&&(sources.size||exams.size)){
+      const authored=nodes.find(n=>n.matches('.section-sources'));
+      if(authored)for(const a of authored.querySelectorAll('a[href]'))sources.delete(a.getAttribute('href'));
+      if(!sources.size&&!exams.size)return;
       const f=sourceFooter(sources,exams,rtl(last));last.after(f);
+      const line=f.querySelector('.reading-sources');
+      if(authored&&line){
+        const label=line.querySelector('.reading-sources-label');
+        if(label)label.remove();
+        authored.classList.add('reading-sources','reading-source-authored');
+        const extra=meta('span','reading-source-additions');extra.append(...line.childNodes);
+        authored.append(document.createTextNode(' · '),extra);line.remove();
+        if(!f.childElementCount)f.remove();
+      }
       if(nodes.every(n=>n.hasAttribute('data-reading-full-only')))f.dataset.readingFullOnly='1';
     }
   }
@@ -473,6 +485,17 @@ window.HazzardReading = (() => {
     const hooks=copy.querySelector(':scope > #chapter-cram');
     if(numbers){numbers.open=false;numbers.dataset.readingExtra='numbers';}
     if(hooks){hooks.open=false;hooks.dataset.readingExtra='hooks';}
+    if(he){
+      for(const d of [numbers,hooks,...late].filter(Boolean)){
+        d.dir='rtl';d.lang='he';
+        const heading=d.querySelector(':scope>summary h2')||d.querySelector(':scope>summary');
+        const translated={numbers:'מספרים חשובים',quirks:'הערות לספר'}[d.dataset.readingExtra];
+        if(heading&&translated){
+          const original=document.createElement('span');original.hidden=true;original.append(...heading.childNodes);
+          heading.append(original,meta('span','reading-fold-label',translated));
+        }
+      }
+    }
     // When the source has its own short layer, it wins. Otherwise expose complete original teaching passages.
     let needPoint=true,heading=null,mainHeading=null;
     for(const el of [...copy.children]){
@@ -570,6 +593,21 @@ window.HazzardReading = (() => {
     if(!root?.isConnected)return;
     for(const span of root.querySelectorAll('.reading-abbr-first'))span.remove();
     const used=new Set();let section=new Set();
+    const offsets=new Map(),pieces=[];let length=0;
+    const walk=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);
+    for(let n; n=walk.nextNode();){
+      const parent=n.parentElement;
+      if(!parent||parent.closest('[hidden],.reading-source-former,.reading-tested-former,.sr-only'))continue;
+      const fold=parent.closest('details:not([open])');
+      if(fold&&!fold.querySelector(':scope>summary')?.contains(parent))continue;
+      if(root.dataset.summaryMode==='quick'&&parent.closest('[data-reading-full-only]')||root.dataset.summaryMode==='full'&&parent.closest('[data-reading-quick-only]'))continue;
+      const abbr=parent.closest('.study-abbr,.abbr-def');
+      if(abbr&&!offsets.has(abbr))offsets.set(abbr,length);
+      const words=n.data.toLowerCase().replace(/\s+/g,' ');pieces.push(words);length+=words.length;
+    }
+    const pageText=pieces.join('');
+    const marked='[data-marked],[data-mark-key],.hl-range';
+
     for(const el of root.querySelectorAll('h2,h3,h4,.study-abbr,.abbr-def')){
       if(el.matches('h2,h3,h4')){
         if(!(root.dataset.summaryMode==='quick'&&el.closest('[data-reading-full-only]'))&&!(root.dataset.summaryMode==='full'&&el.closest('[data-reading-quick-only]')))section=new Set();
@@ -582,8 +620,16 @@ window.HazzardReading = (() => {
       if(!section.has(key)){section.add(key);if(el.matches('.study-abbr'))el.dataset.abbrSectionFirst='1';}
       if(used.has(key))continue;used.add(key);
       if(el.matches('.study-abbr')&&el.dataset.abbr){
+        const container=el.closest('p,li,td,th,h1,h2,h3,h4')||el.parentElement;
+        const range=document.createRange();range.selectNodeContents(container);range.setEndBefore(el);
+        const prefix=range.toString(),definition=clean(el.dataset.abbr).toLowerCase();
+        const inBrackets=prefix.lastIndexOf('(')>prefix.lastIndexOf(')')||prefix.lastIndexOf('[')>prefix.lastIndexOf(']');
+        const firstDefinition=pageText.indexOf(definition);
+        if(inBrackets||/[()]/.test(definition)||(firstDefinition>=0&&firstDefinition<(offsets.get(el)??0))||el.closest(marked)||el.querySelector(marked)||
+          container.querySelector(marked)||el.matches('a[href^="#abbr-"]'))continue;
         const englishRun=el.closest('[data-bidi-edge],bdi[dir=ltr]');
         if(englishRun&&clean(englishRun.textContent).toLowerCase().includes(el.dataset.abbr.toLowerCase()))continue;
+        delete el.dataset.abbrSectionFirst;
         el.after(meta('span','reading-abbr-first',' ('+el.dataset.abbr+')'));
       }
     }
@@ -610,19 +656,19 @@ window.HazzardReading = (() => {
       else if(/^\d+$/.test(base))HazzardEvidence.forChapter(base).then(data=>{const size=new Set(HazzardEvidence.studyIds(data,base)).size;if(size&&q.isConnected)q.textContent+=' ('+size+')';}).catch(()=>{});
       nav.append(q);
     }
+    const actions=document.createElement('div');actions.className='reading-end-actions';
     const original=copy.querySelector('button.study-flashcards');
     if(original||/^\d+$/.test(base)||he){
       const card=meta('button','reading-end-link',he?'כרטיסיות':'Flashcards');card.type='button';
       card.onclick=original?()=>original.click():flashcards;
       if(original){card.hidden=original.hidden;original.classList.add('reading-flash-proxy');}
-      nav.append(card);
+      actions.append(card);
     }
-    const actions=document.createElement('div');actions.className='reading-end-actions';
     if(next){
       const b=makeLink(he?'הפרק הבא':'Next chapter','?chapter='+encodeURIComponent(nextId),'reading-end-link');
       b.setAttribute('aria-label',(he?'הפרק הבא: ':'Next chapter: ')+next.title);b.title=next.title;actions.append(b);
     }
-    actions.append(readButton);nav.append(actions);copy.after(nav);
+    nav.append(actions,readButton);copy.after(nav);
   }
   function prepareBook(copy,ch){
     if(copy.dataset.readingBook)return;copy.dataset.readingBook='1';
@@ -657,6 +703,27 @@ window.HazzardReading = (() => {
       if(!/^\s*current (?:practice|guidance|clinical distinction)/i.test(clean(block.textContent)))continue;
       const d=disclosure('Current practice','study-current-practice');block.before(d);d.append(block);
     }
+    let notes=[],noteNumber=0;
+    function finishNotes(){
+      if(!notes.length)return;
+      const group=notes;notes=[];
+      const labels=[...new Set(group.map(d=>clean(d.querySelector(':scope>summary').textContent)))];
+      const fold=disclosure(labels.join(' · '),'book-section-notes'),summary=fold.firstElementChild;
+      group[0].before(fold);
+      for(const note of group){
+        note.classList.add('book-note-entry');note.id||='book-'+ch+'-note-'+(++noteNumber);
+        note.querySelector(':scope>summary').hidden=true;
+        // Arrivals at a saved highlight can reveal one native disclosure directly.
+        note.addEventListener('toggle',()=>{if(note.open&&!fold.open)fold.open=true;});
+      }
+      summary.setAttribute('aria-controls',group.map(n=>n.id).join(' '));
+      fold.addEventListener('toggle',()=>{for(const note of group)note.open=fold.open;});
+    }
+    for(const el of [...copy.children]){
+      if(el.matches('h1,h2,h3'))finishNotes();
+      else if(el.matches('details.edition-note,details.study-current-practice'))notes.push(el);
+    }
+    finishNotes();
     const quirks=[...copy.children].find(e=>e.matches('h2')&&/^book quirks\b/i.test(clean(e.textContent)));
     if(quirks){const fold=foldRun(quirks,'reading-extra');fold.dataset.readingExtra='quirks';copy.append(fold);}
   }

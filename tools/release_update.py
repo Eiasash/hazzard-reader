@@ -309,7 +309,14 @@ def run_update(args):
         created, = set(marks(chapter)) - prior
         mark = painted(chapter, created).first
         mark.click()
-        pg.locator("#inkStyle").select_option(ink)
+        palette = pg.locator("#inkStyle")
+        if palette.evaluate("el => el.tagName === 'SELECT'"):
+            palette.select_option(ink)
+        else:
+            swatch = pg.locator(f'#highlightEditor [data-ink="{ink}"]')
+            if not swatch.is_visible():
+                pg.locator("#markMore").click()
+            swatch.click()
         assert marks(chapter)[created]["colour"] == ink
         assert_style(painted(chapter, created), ink)
         pg.keyboard.press("Escape")
@@ -375,7 +382,11 @@ def run_update(args):
         for uid, ink in zip(units, ("yellow", "green")):
             element = pg.locator('#copy p span[data-unit="' + uid + '"]').first
             create_mark(CH, element, ink)
-        pg.locator("#headerNotebook").click()
+        notebook = pg.locator("#headerNotebook")
+        if notebook.is_visible():
+            notebook.click()
+        else:
+            pg.goto(url + "?tab=notebook")
         bookmark = pg.locator("#bookmark")
         assert bookmark.get_attribute("aria-pressed") == "false"
         bookmark.click()
@@ -384,6 +395,9 @@ def run_update(args):
             arg=CH,
         )
         go(Q)
+        explanation = pg.locator(".mcq-explanation .answer-full")
+        if explanation.count() and not explanation.evaluate("el => el.open"):
+            explanation.locator(":scope > summary").click()
         paragraph = pg.locator(".mcq-explanation .mcq-mixed p").first
         create_mark(Q, paragraph, "yellow")
         pg.locator("[data-revision=questions]:visible").first.click()

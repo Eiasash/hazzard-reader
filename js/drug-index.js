@@ -13,6 +13,10 @@ window.HazzardDrugs = (() => {
   function counts(passages,questions){
     return 'Found on '+passages+(passages===1?' book page':' book pages')+' · '+questions+(questions===1?' question':' questions');
   }
+  function detailCounts(entry){
+    const books=entry.passages.filter(p=>p.kind==='chapter').length,study=entry.passages.filter(p=>p.kind==='study').length;
+    return books+' book passages · '+study+' summary passages · '+entry.questions.length+' questions';
+  }
   function load() {
     if(pending)return pending;
     const path='data/drug-lookup.json';
@@ -146,7 +150,7 @@ window.HazzardDrugs = (() => {
       else if(!suppressRemember&&new URL(location.href).searchParams.get('drug')===id)remember('');
     },true);
     function detailsFor(entry, body, saved = null) {
-      body.append(el('p',counts(new Set(entry.passages.filter(p=>p.kind==='chapter'&&p.page).map(p=>p.chapter+':'+p.page)).size,entry.questions.length),'drug-totals'));
+      body.append(el('p',detailCounts(entry),'drug-totals'));
       body.append(el('p','This index links selected book and summary passages and questions that mention the drug, an alias or its class, including in explanations.','meta'));
       const chapterPassages = entry.passages.filter(p => p.kind === 'chapter');
       const studyPassages = entry.passages.filter(p => p.kind === 'study');
@@ -179,7 +183,7 @@ window.HazzardDrugs = (() => {
         }else row.append(el('p', (p.image ? 'Table entry · ' : '') + p.excerpt, 'drug-excerpt'));
         return row;
       }
-      for (const [type, heading, passages] of [['chapter', 'Book passages', chapterPassages], ['study', 'Chapter summaries', studyPassages]]) {
+      for (const [type, heading, passages] of [['chapter', 'Book passages', chapterPassages], ['study', 'Summary passages', studyPassages]]) {
         if (!passages.length) continue;
         const group = el('details', '', 'drug-links'), summary = el('summary', heading + ' · ' + passages.length);
         group.dataset.drugSection = type;
@@ -480,5 +484,5 @@ window.HazzardDrugs = (() => {
   }
   function flush(host){host?._drugsFlush?.();}
   async function restorePlace(host,openKeys){if(host?._drugsRestore)await host._drugsRestore(openKeys);}
-  return {mount,search,counts,routeKey,getState,flush,restorePlace};
+  return {mount,search,counts,detail:loadEntry,detailCounts,routeKey,getState,flush,restorePlace};
 })();

@@ -596,7 +596,7 @@ window.HazzardSections = (() => {
       const selected=leading||previous,active=selected?selected.title:'In this chapter';
       markActiveButtons(selected?.heading?.id || null);
       const canonical=copy.dataset.canonicalTitle||copy.querySelector('h1')?.innerText||'Sections';
-      const base=/^(?:\d+|law)s$/.test(chapter)?chapter.slice(0,-1):chapter,chapterLabel=(base==='law'||base==='articles'?'':base+' · ')+canonical;
+      const base=/^(?:\d+|law)s$/.test(chapter)?chapter.slice(0,-1):chapter,chapterLabel=base==='law'?'Israeli law':(base==='articles'?'':base+' · ')+canonical;
       if(trigger.textContent!==chapterLabel)trigger.textContent=chapterLabel;
       trigger.title=canonical;trigger.setAttribute('aria-label','Sections · '+chapterLabel+(selected?' · Current section: '+active:''));
       if(strip.textContent!==active)strip.textContent=active;
