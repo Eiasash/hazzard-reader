@@ -426,6 +426,11 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
   padding:0;margin:.9em 0;border:0;border-radius:0;background:transparent;box-shadow:none;
   color:var(--ink);font:400 var(--type-body)/1.5 var(--reading)
 }
+#mcqViewport .mcq-explanation .answer-extra[hidden]{display:none!important}
+#mcqViewport .mcq-explanation .answer-detail-toggle{
+  display:block;width:fit-content;min-height:36px;margin:0 0 .5em;padding:0;border:0;background:transparent;
+  color:var(--accent);font:500 var(--type-label)/1.4 var(--ui);text-align:start
+}
 #mcqViewport .mcq-explanation .mcq-mixed>p{margin:0 0 .75em;line-height:1.5}
 #mcqViewport .mcq-explanation :is(b,strong){font-weight:500}
 #mcqViewport .mcq-explanation .mcq-option-explanation{
