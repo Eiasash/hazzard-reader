@@ -176,7 +176,10 @@ window.HazzardPracticeDirectory = (() => {
     });
   }
   function mount(host, rows, {chapter, answers, saved, topics, signal, resumeId, resumeTest}) {
-    const prior=history.state?.hazzardDirectory || history.state?.hazzardSnapshot?.mcq?.directory || {};
+    const visitKey='hazzard-question-directory:'+location.pathname;
+    let previous={};
+    if(chapter==='bank')try{previous=JSON.parse(sessionStorage.getItem(visitKey)||'{}')||{};}catch{}
+    const prior=history.state?.hazzardDirectory || history.state?.hazzardSnapshot?.mcq?.directory || previous;
     const params=new URL(location.href).searchParams;
     const chosen=prior.kind || params.get('kind') || (params.get('source')==='practice'?'practice':'');
     let kind=chosen || 'past';
@@ -237,7 +240,9 @@ window.HazzardPracticeDirectory = (() => {
     const remember=()=>{
       if(signal.aborted)return;
       const scroll=host.scrollTop;
-      history.replaceState({...history.state,hazzardDirectory:{kind,term,groups,scroll,track,year,topic,status,filtersOpen:!controls.hidden}},'');
+      const state={kind,term,groups,scroll,track,year,topic,status,filtersOpen:!controls.hidden};
+      history.replaceState({...history.state,hazzardDirectory:state},'');
+      if(chapter==='bank')try{sessionStorage.setItem(visitKey,JSON.stringify(state));}catch{}
     };
     let drawTurn=0;
     const draw=async()=>{

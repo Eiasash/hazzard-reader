@@ -49,6 +49,7 @@ body :is(#desk,#panel) a.daily-task .action-arrow{color:inherit;width:24px;heigh
 #library :is(#librarySearchScope,#librarySearchSort) button{flex:none;min-height:36px;padding:3px 8px;font-size:var(--type-small);white-space:nowrap}
 #library #librarySearchSort [aria-pressed=true]{background:var(--action-fill);color:var(--on-accent)}
 #library .library-match-controls{display:flex;align-items:center;flex-wrap:wrap;gap:0 14px;min-inline-size:0}
+#library:not([data-searching]) :is(#librarySearchScope,.library-match-controls) {display:none}
 #library .library-partial{display:inline-flex;align-items:center;gap:5px;min-height:36px;color:var(--muted);font:500 var(--type-small)/1.25 var(--ui);cursor:pointer}
 #library .library-partial input{flex:none;width:16px;height:16px;min-inline-size:0;min-block-size:0;margin:0;accent-color:var(--accent)}
 #library[data-searching] #chapterSearchStatus{margin:4px 0 6px}
@@ -80,8 +81,7 @@ body :is(#desk,#panel) a.daily-task .action-arrow{color:inherit;width:24px;heigh
 #panel #settingsAdvanced > :is(details,section) {margin-block:4px}
 #panel [data-theme-choice]{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;width:auto!important;min-width:64px!important;min-height:48px!important;font:600 var(--type-small)/1.3 var(--ui)}
 #panel [data-pane=notebook] #notebookChapterList .nb-group{border:0;border-bottom:1px solid var(--rule);border-radius:0;background:transparent}
-#panel [data-pane=notebook] .nb-current-place{border:1px solid var(--panel-edge);border-radius:var(--radius);padding:12px}
-#panel :is(.notebook-empty,.nb-current-place)>a{text-decoration:none}
+#panel .notebook-empty>a{text-decoration:none}
 
 body #markBar:not([hidden]){position:fixed!important;inset:auto 0 calc(var(--vv-bottom-gap,0px) + var(--tabs-height,48px) + var(--update-gap,0px)) 0!important;
   width:auto!important;max-width:none!important;margin:0;padding:8px var(--gutter);border:0;border-top:1px solid var(--rule);

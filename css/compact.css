@@ -165,7 +165,6 @@ button.tip:active{background:var(--tint)}
 #library #chapterSortSelect{min-block-size:var(--tap-min)!important;block-size:var(--tap-min)!important;padding:0 6px!important;border-color:var(--rule);font:400 var(--chrome-strong)/1.2 var(--ui)}
 #library #chapterSearch{min-block-size:var(--tap-min)!important;block-size:34px!important;border-color:var(--rule);font:400 var(--type-body)/1.3 var(--ui)}
 #library #chapterSortStatus{margin:2px 0;color:var(--muted);font:var(--secondary-weight,400) var(--chrome)/1.4 var(--ui)}
-#library a.library-drugs{min-block-size:var(--tap-min)!important;margin:0;padding:0;border:0;background:none;font:600 var(--chrome-strong)/1.3 var(--ui);text-decoration:none}
 /* One compact row: number and title on a line, then one small grey line (Asked, Mark read, the first-try record). */
 #chapterRows .library-row{display:flex;flex-wrap:wrap;align-items:center;gap:0 12px;min-block-size:0;min-height:0;padding:3px 0 4px}
 #chapterRows .library-row>.chapter-name{flex:1 0 100%;min-block-size:var(--tap-min)!important}
@@ -227,8 +226,7 @@ html body #copy#copy .revision-switch>[aria-current],html body.revision-focus #c
 #panel #notebookSavedDrill{display:inline-flex;align-items:center;min-block-size:var(--tap-min)!important;padding:0;border:0;background:none;color:var(--accent);font:600 var(--chrome-strong)/1.2 var(--ui);text-decoration:none}
 #panel .nb-drill{margin:0}
 #panel .nb-by-chapter-heading{margin:8px 0 2px;color:var(--muted);font:600 var(--chrome)/1.3 var(--ui)}
-#panel .nb-drill a>.ic,#panel .nb-current-place button>.ic,.notebook-empty :is(h2,a)>.ic{margin-inline-end:6px}
-#panel .nb-current-place button[aria-pressed="true"]>.ic{fill:currentColor}
+#panel .nb-drill a>.ic,.notebook-empty :is(h2,a)>.ic{margin-inline-end:6px}
 #panel .nb-chapter-summary .nb-counts{display:flex;gap:12px}
 #panel .nb-chapter-summary .nb-counts .ic{inline-size:13px;block-size:13px;margin-inline-end:3px;vertical-align:-2px}
 .notebook-empty{padding:10px 14px}
