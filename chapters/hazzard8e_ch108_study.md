@@ -72,6 +72,16 @@ Six antivirals are approved for influenza across three mechanisms. **Adamantanes
 
 Unvaccinated or not recently vaccinated high-risk adults exposed to confirmed influenza can receive **post-exposure chemoprophylaxis** alongside vaccination. Start within 48 hours of exposure. Continue for 7 days after the last exposure, switching to full treatment dosing if symptoms develop. In patients with asthma or COPD, choose oral oseltamivir rather than inhaled zanamivir.
 
+**Algorithm — diagnostic testing and antiviral selection for influenza (p. 1734–1736)**
+
+```flow
+Suspect influenza from fever, cough, or chronic disease exacerbation in an older adult or nursing home (p. 1734) -> Confirm with RT-PCR since rapid ELISA sensitivity can be as low as 20% (p. 1734–1735)
+Underlying obstructive lung disease such as asthma or COPD (p. 1736)?
+yes: Give oral oseltamivir adjusted for renal function, avoiding inhaled zanamivir and resistant adamantanes (p. 1736)
+no: Choose oral oseltamivir, inhaled zanamivir, IV peramivir, or single-dose baloxavir within 48 hours, avoiding adamantanes (p. 1736)
+Use distinct treatment versus prophylaxis dosing, and pair LTC outbreak prophylaxis with hand hygiene and resident plus staff vaccination (p. 1735–1736)
+```
+
 ### Transmission and immunization
 
 Influenza incubation averages **2 days**, with a range of 1 to 4 days. Infected people become contagious 1 day before symptoms, while adults shed transmissible virus for 5 or 6 days. Spread occurs predominantly via large droplets from coughing and sneezing, so healthcare workers should wear masks. Respiratory etiquette, such as coughing into tissues, may protect older adults despite limited epidemiologic evidence.
@@ -128,6 +138,15 @@ Long recognized for pediatric bronchiolitis, RSV causes severe lower respiratory
 A four-winter Rochester cohort followed 608 healthy adults ≥65 years and 540 high-risk cardiopulmonary adults. RSV infected **8% of healthy elderly** (46 of 608, or 3%–7% yearly). It also infected 10% of high-risk adults (56 of 540, or 4%–10% yearly), hospitalizing 16% of high-risk cases.
 
 In that cohort, RSV prompted office visits in 17% of healthy cases and 23% of high-risk cases. Influenza prompted visits in 42% and 60% of cases, respectively. However, later studies show similar or higher **RSV hospitalization rates** in older adults.
+
+```chart
+type: bar
+title: Physician office visits during RSV vs influenza infection (%)
+RSV in healthy older adults | 17% | p. 1737
+RSV in high-risk adults | 23% | p. 1737
+Influenza in healthy older adults | 42% | p. 1737
+Influenza in high-risk adults | 60% | p. 1737
+```
 
 Nursing-home RSV outbreak attack rates vary from **2% to 90%**. A prospective Rochester study found a 7% attack rate, accounting for 27% of illness. In a Tennessee nursing-home cohort spanning 81,885 person-years, 63% of residents had comorbidities. Among those comorbid residents, RSV annually caused 15 hospitalizations and 17 deaths per 1,000 persons.
 
@@ -209,6 +228,14 @@ Congregate outbreaks struck cruise ships, meat-packing plants, dormitories, and 
 - **Social isolation:** raised mortality likelihood by 29%
 - **Loneliness:** raised mortality likelihood by 26%
 - **Living alone:** raised mortality likelihood by 32%
+
+```chart
+type: bar
+title: Average increased mortality likelihood from social disconnection (%)
+Living alone | 32% | p. 1739
+Social isolation | 29% | p. 1739
+Loneliness | 26% | p. 1739
+```
 
 ### Diagnosis, treatment, infection control, and vaccines
 

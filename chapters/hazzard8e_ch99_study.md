@@ -74,6 +74,8 @@ no: Repeat whichever test exceeded the diagnostic threshold (p. 1561)
 
 ## Epidemiology and complication burden
 
+![Table 99-15: Risk factors for hypoglycemia in older diabetic patients (p. 1584)](hazzard8e_ch99_table99-15_p1584.webp)
+
 ### Mortality and vascular amplification
 
 Diabetes roughly **doubles all-cause mortality** compared with age-matched adults without diabetes. Global prevalence continues rising as populations age and cardiovascular survival improves. Baseline vascular and organ disease peaks in late life, so modest relative rises create large absolute burdens.

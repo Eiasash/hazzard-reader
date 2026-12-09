@@ -23,6 +23,15 @@ Dysphagia affects 55% to 86% of older adults hospitalized for pneumonia. At age 
 
 Instrumental assessment uses videofluoroscopy or fiberoptic endoscopic evaluation of swallowing (FEES). It characterizes bolus flow, structural movement timing, and pressure generation. Clinicians monitor pulmonary injury alongside eating outcomes, though primary comorbidities often drive mortality. An interdisciplinary team enables early detection and combines compensatory with rehabilitative care.
 
+```chart
+type: bar
+title: Reported dysphagia prevalence across older adult populations (%)
+Community-dwelling older adults (near) | 15% | p. 437
+Assisted living and nursing homes (upward of) | 40% | p. 437
+Recent acute stroke (up to, range 50% to 75%) | 75% | p. 445
+Older adults hospitalized for pneumonia (up to, range 55% to 86%) | 86% | p. 438
+```
+
 <p class="section-sources">Sources: <a href="?chapter=31#p437">Hazzard pp. 437–438</a>; Ch. 55 (p. 831); Harrison 22e (p. 293).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-bcae0dab35a2e9279066d221">Asked 1x · 2020</a></p>
 
@@ -44,6 +53,14 @@ The **upper esophageal sphincter (UES)** acts as a mechanical valve. In normal s
 - Tissue compliance
 - Hyolaryngeal traction force
 - Bolus pulsion force
+
+**Timeline — normal oropharyngeal swallowing phases (pp. 438, 440–441)**
+
+```flow
+Swallow preparatory phase: lip and buccal containment, saliva lubrication, and bolus formation (p. 438) -> Oral transport phase: tongue grooves and propels bolus posteriorly to pharynx (p. 440)
+Pharyngeal transport: velopharyngeal seal, descending constrictors, and hyolaryngeal lift (p. 440) -> Three-level airway closure: aryepiglottic, false vocal, and true vocal folds close (p. 440)
+UES relaxes and opens before bolus arrival, completing transit into esophagus within 2 seconds (p. 441)
+```
 
 ### Neural and muscular coordination
 
@@ -214,6 +231,16 @@ The SLP typically performs a **two-part evaluation** (<a href="?chapter=31#book-
 | :--- | :--- | :--- |
 | **Videofluoroscopy / modified barium swallow (MBS)** | Procedure of choice for suspected oropharyngeal dysphagia; records dynamic biomechanics, trials thickened liquids and postures (such as chin tuck), and can extend into an esophagram for rings, strictures, or stasis | Restricted to a few minutes to limit radiation (a small dose); radiology setting can distract confused patients; barium lacks real-food taste and smell |
 | **Fiberoptic endoscopic evaluation of swallowing (FEES)** | Portable for long-term care, bariatric, or unstable patients; repeatable; uses real food and liquid; supports biofeedback and residue grading | Pharyngeal swallow is briefly "whited out" during constriction; uncommon risks include epistaxis, mucosal injury, gagging, anesthetic allergy, laryngospasm, and vasovagal syncope |
+
+**Algorithm — bedside and instrumental dysphagia evaluation (pp. 448–449)**
+
+```flow
+Perform 4-part bedside exam: history, voice, oropharyngeal sensorimotor exam, and trial swallows (p. 448) -> Absence of cough does not exclude silent aspiration: select instrumental study (p. 448)
+Patient medically stable and able to transfer to radiology for dynamic imaging (p. 449)?
+yes: Videofluoroscopy (MBS): full dynamic swallow, posture and texture trials, optional esophagram (p. 449)
+no: Portable FEES: suitable for long-term care, bariatric, or unstable patients using real food (p. 449)
+Target underlying biomechanics with compensatory postures, diet modification, and rehab exercises (p. 449)
+```
 
 > Current practice (not the book): Perform validated screening within 24 hours after stroke before oral intake or medications (Class 1). Use videofluoroscopy or FEES over bedside testing alone for suspected dysphagia (Class 1).
 

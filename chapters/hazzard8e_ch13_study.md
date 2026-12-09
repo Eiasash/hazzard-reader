@@ -92,6 +92,16 @@ Adoption ranges from individual nursing homes to national programs. New Zealand 
 
 Shared instruments deliver clinical continuity by tracking changes in function, cognition, and support. They also allow valid policy caseload comparisons across regions. However, bedside care plans and ministry comparisons still require different outputs.
 
+**Workflow — moving from single-disease care to geriatric continuum assessment (p. 180)**
+
+```flow
+Complex older adult with multimorbidity and geriatric syndromes (p. 180)
+Does single-disease acute treatment alone restore daily function (p. 179)?
+yes: Continue organ-based care while monitoring social and physical context (p. 180)
+no: Perform geriatric diagnostic review and targeted rehabilitation across settings (p. 180)
+Adopt compatible standardized instruments such as interRAI across home, hospital, and long-term care (p. 181)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=13#p180">Hazzard p. 180–181</a>, <a href="?chapter=13#p189">p. 189</a>.</p>
 
 ## International survey: training, certification and workforce
@@ -157,6 +167,16 @@ Hazzard cites a Royal College of Physicians (RCP) target of 2 geriatricians per 
 
 Even where national ratios appear high, **geographic maldistribution** persists. Geriatricians concentrate in larger hospitals, academic centers, and cities. This leaves rural communities and smaller care facilities underserved.
 
+**Workflow — interpreting national geriatrician workforce and training data (p. 181)**
+
+```flow
+Verify postgraduate training pathway (1-4 years post-IM/FM or 4-5 years combined) and exam status (p. 181)
+Check denominator age (65+ vs 75+) and clinical role (consultative vs direct long-term care) (p. 181)
+Is geriatrician density high nationally with urban academic concentration (p. 186)?
+yes: Address rural and smaller-facility access gaps and coordinate across care settings (p. 186)
+no: Expand certified training programs and non-physician geriatrics specialization (p. 181)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=13#p180">Hazzard p. 180–186</a>, <a href="?chapter=13#book-figure-13-2">Figure 13-2</a>, <a href="?chapter=13#book-table-13-1">Table 13-1</a>; <a href="https://web.archive.org/web/20230614210302id_/http://www.rcplondon.ac.uk/file/1578/download#page=131">RCP 2013</a>; <a href="https://www.bgs.org.uk/sites/default/files/content/attachment/2026-08-05/BGS%20Optimising%20the%20impact%20of%20geriatricians.pdf#page=5">BGS 2026</a>; <a href="https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-102.pdf">State Comptroller 2026</a>.</p>
 
 ## Geriatrics practice settings and clinical collaboration
@@ -178,6 +198,17 @@ Across the 63 surveyed countries, geriatricians practice in multiple overlapping
 | Post-acute and rehabilitation | ~62% | More often in acute hospitals than long-term care |
 | Hospice and palliative care | ~59% | End-of-life and symptom support |
 | Other settings | ~21% | Public health, regional variation, emergency room, mobile teams, life care communities |
+
+```chart
+type: bar
+title: Geriatric practice sites across 63 surveyed countries (% reporting)
+Hospital (approximately) | 97% | p. 187
+Outpatient clinics (approximately) | 87% | p. 187
+Long-term care (approximately) | 81% | p. 187
+Home services (approximately) | 68% | p. 187
+Post-acute and rehabilitation (approximately) | 62% | p. 187
+Hospice and palliative care (approximately) | 59% | p. 187
+```
 
 ### Hospital wards, collaborative specialty teams and outpatient clinics
 

@@ -102,6 +102,14 @@ Initial ITP evaluation excludes secondary causes and alternative marrow disorder
 
 Treat newly diagnosed ITP (`<3 months`) when platelets are `<30 × 10⁹/L` with no or minor bleeding. First-line therapy is **prednisone 0.5–2.0 mg/kg/day** or dexamethasone 40 mg/day for 4 days. Monitor older adults closely for steroid toxicities.
 
+**Algorithm — isolated thrombocytopenia and primary ITP workup (p. 1514)**
+
+```flow
+Isolated thrombocytopenia (<100 x 10^9/L) (p. 1514) -> Review smear for EDTA clumping, redraw in citrate if present (p. 1515) -> Order CBC, reticulocytes, CMP, smear, HIV, HCV, and review drugs (p. 1514) -> Newly diagnosed primary ITP (<3 months) with platelets <30 x 10^9/L (p. 1514)?
+yes: Start prednisone 0.5 to 2.0 mg/kg/day or dexamethasone 40 mg/day for 4 days, monitor steroid toxicities (p. 1514)
+no: Manage secondary cause or monitor, reserve bone marrow exam for other unexplained cytopenias (p. 1514)
+```
+
 Secondary ITP arises from infections, autoimmune conditions, or immunodeficiency disorders. Review medications carefully alongside the following non-drug causes:
 
 - Infections: HCV, HIV, influenza, and *Helicobacter pylori*
@@ -169,6 +177,15 @@ In patients with a **first VTE episode**, recent hospitalization is the most com
 | Myeloproliferative neoplasms | Arterial and venous thrombosis | Janus kinase-2 (JAK2) V617F mutation favors splanchnic veins (hepatic, portal, splenic, mesenteric) |
 | Malignancy | 4- to 7-fold risk (up to 20% of VTEs) | Prothrombotic drugs include lenalidomide, cisplatin, and L-asparaginase |
 
+```chart
+type: bar
+title: Relative VTE risk increase by thrombophilia or exposure (fold)
+Prothrombin G20210A mutation | 3 | p. 1516
+Postmenopausal HRT (nearly) | 3 | p. 1516
+Factor V Leiden (3- to 5-fold, up to) | 5 | p. 1516
+Malignancy (4- to 7-fold, up to) | 7 | p. 1516
+```
+
 > Current practice (not the book): Warfarin is preferred over DOACs for thrombotic APS (especially triple-positive or arterial thrombosis). Updated 2023 classification criteria score unexplained thrombocytopenia (20–130 × 10⁹/L) and persistent antibodies ≥12 weeks apart.
 
 ### Clinical presentation and chronic sequelae
@@ -200,6 +217,14 @@ A Wells DVT score `<2` indicates DVT unlikely. A score `≥2` (including exact 2
 When DVT is **unlikely (`<2`)**, measure D-dimer first. A negative D-dimer safely excludes DVT. A positive D-dimer requires compression ultrasonography (CUS).
 
 When DVT is **likely (`≥2`)**, perform CUS first. If CUS is negative, measure D-dimer and repeat CUS in 1 week if D-dimer is positive. Repeat scanning matters especially after two-point CUS, whereas whole-leg CUS detects many self-resolving distal DVTs. Reserve magnetic resonance (MR) venography for inconclusive or infeasible CUS.
+
+**Algorithm — outpatient DVT evaluation using Wells score (p. 1517)**
+
+```flow
+Suspected outpatient DVT (p. 1517) -> Calculate two-level Wells DVT score (p. 1517) -> Wells DVT likely (score >=2) (p. 1517)?
+yes: Perform compression US first, if negative check D-dimer and repeat US in 1 week if positive (p. 1518)
+no: Measure D-dimer first, negative excludes DVT, positive requires compression US (p. 1517)
+```
 
 > Current practice (not the book): ADJUST-DVT (2026) paired the Wells score with age-adjusted D-dimer (age × 10 µg/L at ≥50 years, 500 µg/L assay). It excluded DVT with 0% 3-month failures and tripled negative results at ≥75 years.
 

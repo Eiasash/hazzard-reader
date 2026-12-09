@@ -92,6 +92,16 @@ Rates rise sharply in hospitals, nursing homes, and rehabilitation units. The ta
 | Nursing-home residents | Over 40% |
 | Post-acute and rehabilitation units | Potentially over 50% |
 
+```chart
+type: bar
+title: Sarcopenia prevalence across care settings (%)
+Community, functional criteria (around) | 10% | p. 729
+Acutely ill hospitalized older patients (over) | 20% | p. 733
+Community, mass-only criteria (up to) | 40% | p. 732
+Nursing-home residents (over) | 40% | p. 733
+Post-acute and rehabilitation units (may exceed) | 50% | p. 733
+```
+
 ### Long-term risk factors and sarcopenic obesity
 
 Multiple long-term dietary and lifestyle factors shape sarcopenia risk. Adults in the lowest protein-intake quartile lose more muscle mass over time than the highest quartile. Even a slight chronic protein deficit may impair aging muscle. Diet patterns also matter, whereas several individual micronutrients show weak evidence.
@@ -230,6 +240,17 @@ Confirmed sarcopenia warrants a **comprehensive geriatric assessment (CGA)** acr
 - **Nutritional gaps:** Anorexia, low protein intake, and malabsorption.
 - **Iatrogenic triggers:** Corticosteroids, hospitalization, and bed-rest orders.
 
+**Algorithm — stepwise diagnosis and cause workup of sarcopenia (p. 734)**
+
+```flow
+Case finding via clinical symptoms or SARC-F questionnaire (p. 734) -> Test muscle strength first via handgrip dynamometry (p. 734)
+Optional muscle mass estimate by DXA or BIA (p. 735) -> Grade severity by gait speed or SPPB (p. 735)
+Perform comprehensive geriatric assessment for underlying causes (p. 736)
+Underlying disease, inactivity, nutritional gap, or iatrogenic cause found (p. 736)?
+yes: Secondary sarcopenia, target modifiable causes alongside resistance exercise (p. 736)
+no: Primary age-associated sarcopenia, review long-term habits and start resistance exercise (p. 736)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=49#p734">Hazzard p. 734–736</a>; <a href="?chapter=8#p121">Ch. 8 p. 121</a>; <a href="?chapter=50#p743">Ch. 50 p. 743–744</a>; <a href="?chapter=51#p771">Ch. 51 p. 771</a>; Harrison 22e p. 2619; <a href="https://doi.org/10.1093/ageing/afy169">EWGSOP2 2019</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/32033882/">AWGS 2019</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4799853/">Malmstrom et al. 2016</a>; ICFSR 2018.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-59f85952926fe582c920abfa,mcq-e04066f84a3a95a8b9aab699,mcq-a476927383fb7c173d729ef2">Asked 3x · 2024, 2023</a></p>
 
@@ -255,6 +276,15 @@ The **Global Leadership Initiative on Malnutrition (GLIM)** requires at least on
 Cachexia causes severe weight and muscle loss in cancer, **human immunodeficiency virus (HIV)** infection, or end-stage organ failure. It may coexist with or represent the end stage of disease-related sarcopenia. Excess catabolism, inflammation, and distinct endocrine and neural pathways prevent response to sarcopenia treatment.
 
 Fried physical frailty shares weight loss, low grip strength, and slow gait with sarcopenia. It also includes exhaustion and low physical activity. Five criteria define status (**3 or more = frail**, 1 to 2 prefrail, 0 robust). Sarcopenia drives much frailty, yet nonmuscular disease can cause frailty and mild sarcopenia need not.
+
+**Algorithm — separating malnutrition from sarcopenia when low muscle mass is found (p. 736)**
+
+```flow
+Low muscle mass identified (p. 736) -> Check remaining GLIM phenotypic and etiologic criteria (p. 736)
+Is muscle function (handgrip strength or gait speed) also reduced (p. 736)?
+yes: Likely secondary sarcopenia if malnourished, evaluate for cachexia in cancer, HIV, or end-stage organ failure (p. 736)
+no: Malnutrition is probably the main diagnosis rather than sarcopenia (p. 736)
+```
 
 <p class="section-sources">Sources: <a href="?chapter=49#p736">Hazzard p. 736</a>; <a href="?chapter=42#p621">Ch. 42 p. 621</a>; Harrison 22e p. 2616.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-26395cd7bc1ac5981b1b7da5">Asked 1x · 2026</a></p>

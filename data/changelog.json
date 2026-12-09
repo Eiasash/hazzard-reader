@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v565",
+      "date": "2026-12-09",
+      "changes": [
+        "Added 234 study diagrams (156 flowcharts/timelines and 78 numeric charts) across all 79 remaining chapters so every Study chapter (109/109) now includes verified visuals.",
+        "Replaced the prose AGS Beers 2023 card on Required articles with a 4-column, 74-row drug table while keeping the concise exam card link.",
+        "Added 41 upright Hazzard 8e book table crops across 11 Book chapters and 7 top-yield Study pages, and refined flowchart branch logic across 15 study diagrams."
+      ]
+    },
+    {
       "version": "v564",
       "date": "2026-12-09",
       "changes": [

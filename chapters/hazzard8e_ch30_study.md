@@ -94,6 +94,16 @@ Table 30-9 estimates energy using Harris-Benedict or Schofield RMR multiplied by
 | Macronutrients | Protein ~15%, fat < 30% (minimum >= 10%), carbohydrate 55%–70% | >= 50–100 g/day carbohydrate prevents ketosis; high-fat diets help frail patients losing weight |
 | Fiber & water | Fiber 20–35 g/day (10–13 g/1000 kcal); water 1–3 L/day (~30 mL/kg/day) | Increase fiber slowly with fluid; soluble fiber lowers low-density lipoprotein (LDL) cholesterol 3%–10% |
 
+```chart
+type: bar
+title: Daily protein targets by clinical status (g/kg/day)
+Healthy adult RDA | 0.8 | p. 415
+Minimally stressed older adult | 1.0 | p. 425
+Injury or illness (lower target, 1.2-1.4) | 1.2 | p. 425
+Acute illness, trauma, or major surgery (at least) | 1.5 | p. 415
+Severe stress or sepsis (up to) | 1.8 | p. 425
+```
+
 ### Dietary pattern, fiber, and hydration
 
 **Mediterranean eating and fiber support bowel and vascular health.** A Mediterranean pattern emphasizes plant oils, nuts, fish, whole grains, and legumes. Insoluble fiber adds stool bulk and shortens transit. Soluble fiber slows transit and lowers LDL cholesterol by 3% to 10%.
@@ -244,6 +254,16 @@ Oxandrolone is reserved for weight loss from burns or acquired immunodeficiency 
 
 Withhold parenteral nutrition (PN) during week 1 in well-nourished intensive care unit (ICU) patients when EN is contraindicated. Severely malnourished high-risk patients unable to receive EN warrant earlier PN. Consider supplemental PN after 7 to 10 days if EN covers at most 60% of needs.
 
+**Algorithm — choosing enteral versus parenteral nutritional support (pp. 428–432)**
+
+```flow
+Confirm that treating PEM aligns with care goals and that oral food plus between-meal supplements cannot meet needs (p. 428)
+Is the gastrointestinal tract functional without obstruction, ischemia, major upper GI bleed, or intractable vomiting or diarrhea (p. 429)?
+yes: Start enteral nutrition (small-bore nasal tube under 30 days or percutaneous tube over 4 weeks) after radiographic confirmation (p. 430)
+no: Start parenteral nutrition (early if severely malnourished, defer week 1 if adequately nourished in ICU) via central access (p. 432)
+Monitor daily weights, glucose, potassium, phosphorus, and GI tolerance until stable (p. 432)
+```
+
 ### Tube access, formulas, and aspiration care
 
 **Select tubes and formulas carefully.** Use small-bore soft nasogastric or nasointestinal tubes for short-term access (< 30 days). Place tubes beyond the ligament of Treitz for delayed gastric emptying or high aspiration risk. Always confirm tube placement radiologically before feeding.
@@ -277,6 +297,13 @@ Serum phosphate, potassium, and magnesium drop, and hyperglycemia or fluid overl
 **Monitor electrolytes and tolerance closely.** Check serum phosphate, magnesium, and potassium when restarting nutrition in depleted patients. Follow glucose, daily weight, fluid balance, and gastrointestinal tolerance until stable.
 
 Cardiac or renal impairment magnifies fluid-retention risk. Prior intake duration and weight loss predict refeeding risk better than feeding route. Refeeding lowers rather than raises calcium; hypercalcemia in bed-bound patients suggests immobilization or excess parenteral calcium.
+
+**Timeline — refeeding syndrome after restarting nutrition (p. 432)**
+
+```flow
+Prolonged poor intake or severe malnutrition precedes feeding initiation (p. 432) -> Starting enteral or parenteral nutrition drives rapid extracellular-to-intracellular shifts during nutrient utilization (p. 432)
+High potassium and phosphorus needs arise in the first few days alongside fluid-retention risk in cardiac or renal disease (p. 432) -> Check daily weights, glucose, electrolytes, and GI tolerance until stable (p. 432)
+```
 
 > Current practice (not the book): Advance feeds over 3 days in malnourished adults, checking phosphate, magnesium, potassium, and thiamine (even mild deficiency needs treatment). ASPEN defines refeeding by electrolyte drops within 5 days.
 

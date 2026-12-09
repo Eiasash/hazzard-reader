@@ -45,6 +45,14 @@ Higher baseline PSA also predicts 4-year AUR or surgery risk. At PSA up to 1.3 n
 - Baseline postvoiding residual (PVR) above 100 mL
 - Worsening symptoms or α-blocker failure
 
+```chart
+type: line
+title: Four-year acute urinary retention or surgery risk by baseline PSA (%)
+PSA up to 1.3 ng/mL | 7.8% | p. 556
+PSA 1.4 to 3.2 ng/mL | 13% | p. 556
+PSA 3.3 to 12 ng/mL | 20% | p. 556
+```
+
 <p class="section-sources">Sources: <a href="?chapter=38#p555">Hazzard pp. 555–558</a>, <a href="?chapter=38#book-table-38-1">Table 38-1</a>, <a href="?chapter=38#book-figure-38-2">Figures 38-2–38-3</a>.</p>
 
 ## Symptoms, bother and the initial workup
@@ -129,6 +137,15 @@ Consider urodynamics before prostate surgery in frail older men when excluding D
 
 Pressure-flow voiding studies separate high-pressure, low-flow obstruction from weak-contraction emptying. Postvoiding residual alone cannot identify the cause. Urodynamics is unnecessary initially for mild-to-moderate LUTS, but is recommended if medical therapy fails.
 
+**Algorithm — preoperative urodynamics in frail men or neurologic disease (p. 562)**
+
+```flow
+Frail older man (especially with Parkinson disease or spinal cord injury) desires surgery or fails medical therapy (p. 562) -> Perform filling cystometry and pressure-flow voiding study (p. 562)
+Does pressure-flow study show high bladder pressure with low flow (BOO) and preserved detrusor function (p. 562)?
+yes: Confirmed bladder outlet obstruction without detrusor underactivity predicts best symptomatic relief from surgery (p. 568)
+no: Impaired detrusor contractility (such as DHIC) contributes to urgency and retention, expect smaller surgical benefit and counsel accordingly (p. 562)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=38#exam-p562-mcq-e2d127b4b2b341b7154a9425">Hazzard p. 562</a>, <a href="?chapter=38#p568">p. 568</a>; <a href="?chapter=47#p701">Hazzard Ch. 47, p. 701</a>.</p>
 
 ## Watchful waiting and indications for referral
@@ -152,6 +169,15 @@ Incontinence with a distended bladder signals overflow leakage, which storage dr
 - Recurrent urinary tract infections (UTIs)
 - Bladder stones or hematuria
 - New renal impairment or hydronephrosis
+
+**Algorithm — initial evaluation, urology referral, and stepped care for male LUTS (p. 565)**
+
+```flow
+Score LUTS with IPSS/AUASI, review medications, examine patient, and obtain urinalysis (p. 559) -> Address non-prostate causes (nocturnal polyuria, sleep apnea, edema, anticholinergics, cold remedies) (p. 561)
+Urinary retention (PVR >250–300 mL), recurrent UTIs, bladder stones, hematuria, or new renal impairment present (p. 565)?
+yes: Refer promptly to urology for specialist evaluation and intervention (p. 565)
+no: Mild-moderate uncomplicated LUTS gets watchful waiting and self-management, bothersome LUTS gets tailored medical therapy (p. 566)
+```
 
 Frail men can still benefit from treatment when aligned with goals. Some need postoperative nursing for PVR checks and physical therapy.
 

@@ -75,6 +75,15 @@ Older patients with reflux esophagitis report fewer typical symptoms. One cohort
 | Dysphagia | 0% -> 0% -> 5% -> 12% | < 0.0001 |
 | Weight loss | 1% -> 3% -> 8% -> 10% | < 0.007 |
 
+```chart
+type: line
+title: Heartburn or acid reflux in reflux esophagitis by mean age (%)
+Young (mean age 37 yr) | 76% | p. 1317
+Adult (mean age 59 yr) | 65% | p. 1317
+Older (mean age 77 yr) | 46% | p. 1317
+Very old (mean age 88 yr) | 24% | p. 1317
+```
+
 Nonspecific symptoms, rather than atypical extraesophageal ones, rise in prevalence with age. Reflux esophagitis in older adults can therefore be missed, and subclinical relapses are common. Reduced visceral pain sensitivity and lower acid chemosensitivity on pH monitoring explain why mild symptoms accompany severe mucosal injury.
 
 These findings come from patients who already had esophagitis. New weight loss or dysphagia cannot safely be attributed to reflux alone. Ask whether solids, liquids, or both stick, and whether oral intake has fallen. Also ask whether anemia or bleeding is present.
@@ -412,6 +421,16 @@ Endoscopy within 24 to 48 hours identifies a bleeding site in most patients, wit
 | 2c | Flat pigmented spot | 10% | 3% |
 | 3 | Clean ulcer base | 5% | 2% |
 
+```chart
+type: bar
+title: Forrest ulcer rebleeding risk by endoscopic finding (%)
+1a or 1b active bleeding | 55% | p. 1333
+2a nonbleeding visible vessel | 43% | p. 1333
+2b adherent clot | 22% | p. 1333
+2c flat pigmented spot | 10% | p. 1333
+3 clean ulcer base | 5% | p. 1333
+```
+
 Forrest type 1 denotes active bleeding, type 2 recent bleeding, and type 3 a lesion without bleeding. Active bleeding and a nonbleeding visible vessel carry the highest risk and require endoscopic hemostasis. A clean ulcer base does not require hemostasis.
 
 ### Endoscopic therapy and PPIs
@@ -440,6 +459,18 @@ A meta-analysis showed similar rebleeding, surgery, and mortality rates with ora
 > Current practice (not the book): After endoscopic hemostasis, give high-dose PPI continuously or intermittently for 3 days, followed by twice-daily oral PPI for 2 weeks.
 
 Manage rebleeding after initial hemostasis with repeat endoscopic therapy. Persistent or recurrent bleeding requires surgery or interventional radiology.
+
+**Algorithm — acute peptic ulcer bleeding management (p. 1333)**
+
+```flow
+Assess hemodynamic status and resuscitate; transfuse if hemoglobin <= 8 g/dL or unstable/comorbid (p. 1333) -> Perform endoscopy within 24 to 48 hours once stabilized (p. 1333)
+Active bleeding, nonbleeding visible vessel, or adherent clot on endoscopy (p. 1333)?
+yes: Endoscopic hemostasis plus 72-hour continuous IV PPI infusion (p. 1333)
+no: Standard medical therapy and risk-stratified observation (p. 1333)
+Clinical evidence of recurrent bleeding (p. 1333)?
+yes: Repeat endoscopic therapy; surgery or interventional radiology if bleeding persists (p. 1333)
+no: Avoid routine 24-hour second-look endoscopy and plan ulcer prevention (p. 1333)
+```
 
 ### Bleeding on a newer oral anticoagulant
 

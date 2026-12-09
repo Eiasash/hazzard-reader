@@ -159,6 +159,15 @@ Once medical or surgical eye care begins, the geriatrician coordinates timely lo
 
 Patients benefit from rehabilitation when better-eye acuity is **`<6/15` (`<20/50`)**. Refer even with intact acuity if field loss, low contrast, glare, delayed dark adaptation, or TBI impairs function. Cataract candidates with macular disease also benefit from preoperative low-vision training. Preoperative rehabilitation improves postoperative performance and satisfaction.
 
+**Algorithm — geriatrician low-vision screening and dual referral (p. 475)**
+
+```flow
+Screen older adult with logarithmic acuity chart and Pelli-Robson contrast sensitivity chart (p. 474–475)
+Better-eye acuity <20/50, field loss, or disabling contrast, glare, adaptation, or TBI deficit (p. 475)?
+yes: Ensure medical or surgical eye care, then refer to BOTH low-vision eye specialist and certified vision rehabilitation professional (p. 475)
+no: Reassure on normal aging changes; advise 2 to 3 times brighter lighting, higher contrast, sun lenses, and separate single-vision glasses if fall-prone (p. 471–472)
+```
+
 > **Current practice (not the book):** American Academy of Ophthalmology (AAO) 2022 guidelines advise rehabilitation below 6/12 (20/40) acuity or disabling contrast/field loss. Israel's Ministry of Health advises biennial eye exams.
 
 ### Pre-exam history and clinic accommodations
@@ -233,7 +242,23 @@ Rehabilitation training follows a clear progression from basic control to daily 
 - **Device-assisted skills:** maintaining focal distance, coordinating eye-head movements, and eccentric viewing
 - **Daily task integration:** applying skills to individualized daily activities
 
+**Timeline — three-step low-vision rehabilitation sequence (p. 481)**
+
+```flow
+Clinical low-vision exam and daily-environment functional assessment with patient goals (p. 478) -> Stage 1: train unaided visual skills (fixation, scanning, tracking, and PRL use) (p. 481–482)
+Stage 2: loan device for home trial and train focal distance, eye-head coordination, and eccentric viewing (p. 479, 482) -> Stage 3: integrate vision, devices, lighting, and nonvisual cues into daily tasks with caregiver support (p. 479, 481)
+```
+
 Reading is the primary goal of older-adult vision rehabilitation. In a Swedish cohort, **71%** of older adults could read the newspaper after rehabilitation. At 3 years, 48% still read the newspaper. Meanwhile, fluent readers (≥70 words/minute) rose from 41% to 48%.
+
+```chart
+type: bar
+title: Reading outcomes after low-vision rehabilitation in Swedish older adults (%)
+Able to read newspaper right after rehabilitation | 71% | p. 482
+Able to read newspaper at 3-year follow-up | 48% | p. 482
+Fluent readers (≥70 words/min) after rehabilitation | 41% | p. 482
+Fluent readers (≥70 words/min) at 3-year follow-up | 48% | p. 482
+```
 
 In macular loss, a PRL below the scotoma supports faster reading. Macular atrophy size is the main limiting factor. Reading speed also depends on visual span and acuity or contrast reserves. Word accuracy and comprehension remain near normal.
 

@@ -117,6 +117,15 @@ Fewer than **15%** of cardiovascular guideline recommendations rest on the highe
 
 Single-disease guidelines favor clinician-oriented process measures, such as lipid screening and high-density lipoprotein (HDL) control. They rarely focus on outcomes older adults prioritize. In contrast, care centered on what matters is linked to **decreased care burden and improved satisfaction**.
 
+**Algorithm — matching chronic disease management to health trajectory (p. 349)**
+
+```flow
+Assess multimorbidity, functional status, treatment burden, and prognosis (p. 349)
+Is the patient in the last 1 to 2 years of life with serious advanced illness (p. 350)?
+yes: Prioritize short-term quality of life, urgent symptom control, advance care planning, and palliative care (p. 350)
+no: If multimorbidity, functional impairment, or high treatment burden is present, shift to goal-directed Patient Priorities Care to weigh trade-offs (p. 350); otherwise apply single-disease clinical practice guidelines with structured self-management support (p. 349)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=25#p349">Hazzard p. 349–350</a>; Harrison 22e, p29, p3876</p>
 
 ## Disease-specific self-management support
@@ -268,6 +277,16 @@ Older adults with MCC carry both **illness burden** and treatment burden. Illnes
 
 Higher treatment burden is associated with **poor medication adherence and morbidity**. Cognitive or functional impairment lowers capacity. Persistent imbalance between treatment complexity and capacity triggers stress, fatigue, missed tasks, and worse outcomes. Treatment burden thus becomes a harm in itself.
 
+**Workflow — assessing treatment burden versus capacity in multimorbidity (p. 355)**
+
+```flow
+Inventory all four treatment-burden domains: self-management tasks, medications, appointments, and procedures (p. 355)
+Screen for cognitive or functional impairment and caregiver strain that reduce everyday capacity (p. 355)
+Does daily treatment complexity exceed patient and caregiver capacity (p. 355)?
+yes: Simplify regimens, reconcile conflicting specialist advice, and remove low-priority tasks to prevent nonadherence and harm (p. 355)
+no: Maintain collaborative self-management support linked to the ambulatory care team (p. 349)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=25#p355">Hazzard p. 355</a></p>
 
 ## Goal-directed care around what matters most
@@ -332,6 +351,17 @@ PPC runs in **three structured clinical steps**:
 1. **Identify** priorities via `myhealthpriorities.org` or a trained professional, document them in the EHR, and transmit them to the clinician.
 2. **Align** care by judging whether interventions fit priorities and health trajectory. Clinicians run serial trials to start, stop, or continue treatments and reconcile differing views.
 3. **Monitor** progress and communicate priorities and the aligned plan to all clinicians, the patient, and care partners.
+
+**Workflow — Patient Priorities Care three-step clinical process (p. 356)**
+
+```flow
+Identify values, specific realistic health outcome goals, and care preferences -> Document in EHR (p. 356)
+Align care: judge whether current or proposed drugs, tests, and visits match priorities and trajectory (p. 356)
+Do current treatments or clinician perspectives conflict with patient priorities (p. 356)?
+yes: Run priority-guided serial trials to start, stop, or adjust care and reconcile differing views (p. 356)
+no: Continue aligned therapies and add self-management support or home and community services as needed (p. 358)
+Monitor progress toward outcome goals and share priorities and the aligned plan with all clinicians and care partners (p. 358)
+```
 
 ### Clinical trial and pilot evidence
 

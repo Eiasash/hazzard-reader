@@ -10,6 +10,14 @@ Skin cancer is the most common malignancy in fair-skinned older adults. Main typ
 
 BCC and SCC are called nonmelanoma skin cancer (NMSC) or keratinocyte carcinomas. Melanoma represents only 5% of diagnoses, yet causes nearly half of global skin cancer deaths. World Health Organization (WHO) 2018 estimates show 60,172 melanoma deaths versus 65,155 keratinocyte carcinoma deaths.
 
+```chart
+type: bar
+title: Share of skin cancer diagnoses by main type (%)
+Basal cell carcinoma (BCC) | 79% | p. 1455
+Squamous cell carcinoma (SCC) | 14% | p. 1455
+Melanoma (nearly half of global skin cancer deaths) | 5% | p. 1455
+```
+
 Cumulative **ultraviolet (UV)** radiation from sunlight, tanning beds, and sunburns drives all skin cancers. Five or more blistering sunburns at ages 15–20 raised keratinocyte carcinoma risk by 68% in fair-skinned women. That exposure also raised melanoma risk by 80%, and adult or lifetime sunburns elevate risk. UV light directly damages deoxyribonucleic acid (DNA), impairs DNA repair, and alters local cutaneous immunity.
 
 Exposure rises near the equator, at higher altitudes, and during outdoor work like farming or sailing. Indoor tanning beds deliver up to 10 times solar UV output. UV wavelengths differ in skin penetration and biologic injury:
@@ -112,6 +120,16 @@ Several features signal high risk for recurrence or invasion in both BCC and SCC
 - Aggressive BCC histology: morpheaform, fibrosing, sclerosing, infiltrating, and micronodular patterns.
 - **SCC-specific high-risk features:** poor differentiation, depth ≥2 mm or Clark level IV–V, rapid growth, and neurologic symptoms. Aggressive SCC subtypes include adenoid, adenosquamous, and desmoplastic.
 
+**Algorithm — keratinocyte carcinoma biopsy and local management (p. 1460)**
+
+```flow
+Suspicious skin lesion (p. 1460) -> Mandatory biopsy to confirm BCC or SCC (p. 1460)
+High-risk clinical or histologic features (p. 1460)?
+yes: Mohs micrographic surgery or surgical excision with comprehensive margin control (p. 1460)
+no: Low-risk therapy, standard excision, ED&C, cryosurgery, topical 5-FU or imiquimod, PDT, or RT (p. 1460)
+Regular skin exams, sun protection, and monthly self-checks; close node checks first 2 years for SCC (p. 1463)
+```
+
 **Actinic keratosis and superficial carcinoma treatment options**
 
 | Modality | Regimen or technique | Cure rate and geriatric notes |
@@ -211,6 +229,16 @@ Noninvasive lentigo maligna has nonsurgical options when surgery is unsuitable. 
 Radiolabeled colloid and blue dye locate the **sentinel lymph node (SLN)** during wide excision. Sentinel lymph node biopsy (SLNB) carries 5%–10% complications (infection, seroma, lymphedema) yet remains appropriate in fit adults aged ≥75. Hazzard cites older AJCC 7th-edition criteria (>1 mm, or 0.76–1.0 mm with high-risk features). It also cites routine completion lymph node dissection (CLND).
 
 > Current practice (not the book): AJCC 8th edition drops mitotic rate; T1b is 0.8–1.0 mm or <0.8 mm ulcerated. Consider SLNB for T1b and recommend it >1.0 mm. Nodal ultrasound surveillance replaces routine completion lymphadenectomy.
+
+**Algorithm — melanoma biopsy and sentinel lymph node staging (p. 1467)**
+
+```flow
+Changing or atypical pigmented lesion (p. 1464) -> Full-thickness 2-mm excisional biopsy or deep saucerization, never superficial shave (p. 1467)
+Confirm Breslow depth on permanent sections (p. 1467) -> Wide local excision to deep fat or fascia (p. 1467)
+High-risk stage IB (>1 mm or 0.76 to 1.0 mm with high-risk features) or stage II melanoma (p. 1468)?
+yes: Perform concurrent sentinel lymph node biopsy with wide excision (p. 1468)
+no: Omit sentinel node biopsy for stage 0 or very thin (≤0.75 mm) stage IA to IB lesions (p. 1468)
+```
 
 ### Systemic therapy and staging workup
 

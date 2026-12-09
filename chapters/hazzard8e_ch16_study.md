@@ -35,6 +35,15 @@ Social determinants often decide discharge. Limited family support, housing acce
 
 Living environment priorities shift across these trajectories. Short-stay recovery patients tolerate hospital-like routines when treatment benefits outweigh inconvenience. Terminally ill residents need maximum flexibility so comfort comes first. Long-stay residents need active primary care in a homelike setting guided by asking their daily preferences.
 
+**Algorithm — aligning nursing home environment and screening with trajectory (p. 222, 228)**
+
+```flow
+Clarify resident trajectory and goals of care with resident or surrogate on admission (p. 222, 224)
+Short-stay post-acute rehabilitation or medical recovery toward discharge home expected (p. 222)?
+yes: Prioritize active treatment and rehabilitation toward discharge home, deferring routine long-stay annual screening (p. 222, 228)
+no: Long-stay care: if life-limiting illness (time to benefit exceeds life expectancy), focus on flexible homelike comfort and palliative or hospice care without routine screening; otherwise deliver active homelike primary care with individualized preventive screening (p. 222, 228)
+```
+
 ### Israeli long-term care scale and functional classification
 
 In Israel, about **54,000** adults aged 65 years or older lived in institutions in 2025. This represents around 4% of older adults, with roughly two-thirds in nursing homes or sheltered housing. Nationally, 95% of older Israelis needing long-term care receive it at home.
@@ -104,6 +113,12 @@ On admission, the team helps the resident or surrogate define the overall care g
 | **Nutritional** | Within days, then periodically | Assess intake, preferences, swallowing, dentition, and weight loss; avoid overly restrictive diets |
 | **Pharmacy** | Within days, then periodically | Reconcile medications, review high-risk drugs, interactions, stop dates, and monitoring |
 | **Capacity & preferences** | Within days; reassess capacity with status changes | Identify decision-specific capacity, treat reversible barriers, encourage surrogate appointment |
+
+**Timeline — nursing home admission and ongoing assessment schedule (p. 225–226)**
+
+```flow
+Admission: nursing baseline, PT and OT functional assessment, and daily monitoring for relocation distress (p. 225–226) -> Within 72 hours (table: up to 1 week): initial medical exam, drug reconciliation, and goals of care (p. 225–226) -> Within 2 weeks: interdisciplinary care-plan meeting with resident and family (p. 225) -> Monthly for 90 days, then every 1 to 2 months: periodic medical visits with quarterly team updates (p. 225–226) -> Annually: major medical reassessment and individualized preventive review (p. 226)
+```
 
 ### Acute changes, daily care, and review schedule
 
@@ -245,6 +260,18 @@ The **Interventions to Reduce Acute Care Transfers (`INTERACT`)** program provid
 > Current practice (not the book): Fever is absent in over half of infected residents. Infectious Diseases Society of America (`IDSA`) defines fever as single oral >37.8 °C or >1.1 °C over baseline. Repeated oral >37.2 °C or rectal >37.5 °C also qualifies.
 
 When managing on site, monitor vital signs **every 4 to 8 hours**. Provide oral, IV, or subcutaneous hydration, give oxygen or nebulizers, consider antibiotics, and update advance directives. Set clear escalation triggers in advance. If transfer is necessary, send the face sheet and acute summary, then reconcile all changes upon return.
+
+**Algorithm — INTERACT lower respiratory infection care path (p. 233)**
+
+```flow
+Recognize new or worsened cough, sputum, dyspnea, pleuritic pain, or abnormal lung exam (p. 233) -> Check vital signs, SpO2, and finger-stick glucose in residents with diabetes (p. 233)
+Immediate notification trigger met: Temp > 38.1 C (100.5 F), HR > 100 or < 50/min, RR > 28 or < 10/min, SBP < 90 or > 200 mm Hg, SpO2 < 90%, glucose < 70 or > 300 mg/dL, unable to eat or drink, or acute exam or mental change (p. 233)?
+yes: Notify MD, NP, or PA immediately for urgent onsite evaluation or transfer decision (p. 233)
+no: Consider clinician orders for chest X-ray, CBC, or BMP and notify immediately if WBC > 14,000, neutrophils > 90%, critical lab, or pneumonia (p. 233)
+Safe and consistent with goals to manage onsite (p. 232–233)?
+yes: Monitor vitals every 4 to 8 hours, give fluids, oxygen, nebulizers, or antibiotics, and update directives (p. 233)
+no: Transfer with updated clinical face sheet and acute summary, then reconcile orders on return (p. 228, 233)
+```
 
 ### Israeli hospital-to-facility transfer criteria
 
