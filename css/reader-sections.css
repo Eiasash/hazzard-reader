@@ -236,10 +236,11 @@ html[data-reading-companion] body #chapterHeader > .companion-sections {
 .section-group-head > .reader-section-link { flex: 1 1 auto; }
 .section-group-toggle {
   flex: none;
-  inline-size: 36px;
+  inline-size: 44px;
   min-block-size: 44px;
   padding: 0;
   border: 0;
+  border-inline-end: 1px solid var(--rule);
   background: transparent;
   color: var(--muted);
   cursor: pointer;
@@ -266,7 +267,7 @@ html[data-reading-companion] body #chapterHeader > .companion-sections {
 .section-picker-list > li:not(.section-group,.section-nested) > .reader-section-link { padding-inline-start:42px; }
 @media (min-width: 1200px) {
   #readerSectionOutline .section-group-children { overflow: visible; padding: 0; min-height: auto; }
-  #readerSectionOutline .section-group-toggle { inline-size: 36px; padding: 0; }
+  #readerSectionOutline .section-group-toggle { inline-size: 44px; padding: 0; }
   #readerSectionOutline .section-nested button { padding-inline-start: 56px; }
   #readerSectionOutline > ul > li:not(.section-group,.section-nested) > .reader-section-link { padding-inline-start: 36px; }
 }
