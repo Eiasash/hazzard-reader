@@ -169,7 +169,7 @@ def steps(page, url):
     page.locator(first_numbers).first.evaluate("e=>e.scrollIntoView({block:'center'})")
     settle(page, 300)
     yield ('Review key numbers',
-           'In Revision, open Key numbers for the chapter’s figures and thresholds.',
+           'Revision opens with Key numbers and Memory hooks expanded when available. Tap a heading to collapse it.',
            HEIGHT, [box(page, first_numbers)], [])
 
     go('?practice=1', 1200)
