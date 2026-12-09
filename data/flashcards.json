@@ -11722,7 +11722,7 @@
     "id": "ch58-study-recall-13",
     "chapter": "58",
     "front": "What are Hazzard's haloperidol loading, maintenance, and taper rules and the 24-hour maximums for quetiapine, olanzapine, and risperidone?",
-    "back": "Haloperidol 0.25 mg PO/IM/IV q30m (IV monitored; usually ≤2.5 mg), ½ load/24h, 48h taper. Start/24h max (mg): quetiapine 12.5/25, olanzapine 2.5/10, risperidone 0.25–0.5/1.5. (p. 889)",
+    "back": "Haloperidol 0.25 mg PO/IM/IV; may repeat q30min after rechecking vitals until awake and manageable (IV monitored; most naive ≤2.5 mg total load), then ½ load divided over 24 h, taper over 48 h as agitation resolves. Start/24h max (mg): quetiapine 12.5/25, olanzapine 2.5/10, risperidone 0.25–0.5/1.5. (p. 889)",
     "questionIds": [],
     "recallKeys": [
       "58s:recall-13"
@@ -11917,7 +11917,7 @@
     "id": "ch59-study-recall-13",
     "chapter": "59",
     "front": "What are the renal dosing limits for galantamine and memantine, and how is oral rivastigmine converted to the transdermal patch?",
-    "back": "Galantamine ≤16 mg/d (CrCl 9–59 mL/min, avoid <9); memantine 5 mg BID or 14 mg/d ER (CrCl 5–29); rivastigmine <6→4.6, 6–12→9.5 mg/24h patch. (p. 912)",
+    "back": "Galantamine ≤16 mg/d (CrCl 9–59 mL/min, avoid <9); memantine IR 5 mg BID or ER 14 mg/d (CrCl 5–29 mL/min); rivastigmine <6→4.6, 6–12→9.5 mg/24h patch. (pp. 912–914)",
     "questionIds": [],
     "recallKeys": [
       "59s:recall-13"
@@ -12749,14 +12749,14 @@
     "id": "ch99-study-recall-3",
     "chapter": "99",
     "front": "Which guideline provides Hazzard's Good, Intermediate, and Poor health glycemic framework, and what are the A1C ceilings and floors?",
-    "back": "2019 Endocrine Society: A1C <7.5% (Good), <8.0% (Intermediate), <8.5% (Poor); add 0.5% floors (7.0%, 7.5%, 8.0%) on insulin, sulfonylureas, or glinides to prevent hypoglycemia. (p. 1570)",
+    "back": "2019 Endocrine Society: A1C <7.5% (Good), <8.0% (Intermediate), <8.5% (Poor); on insulin, sulfonylureas, or glinides use paired ranges 7.0%–<7.5% (Good), 7.5%–<8.0% (Intermediate), and 8.0%–<8.5% (Poor) to prevent hypoglycemia. (p. 1571)",
     "questionIds": [],
     "recallKeys": [
       "99s:recall-3"
     ],
     "fromRecall": true,
-    "anchor": "p1570",
-    "page": 1570
+    "anchor": "p1571",
+    "page": 1571
   },
   {
     "id": "ch99-study-recall-4",
@@ -12905,7 +12905,7 @@
     "id": "ch99-study-recall-15",
     "chapter": "99",
     "front": "What distinguishes HHS from DKA in older adults, and what is the management approach for end-of-life Stage B (months prognosis)?",
-    "back": "HHS: severe volume depletion, hyperosmolality, renal insufficiency without ketoacidosis (treat fluids/sodium, precipitant, insulin); Stage B simplifies regimens and relaxes diet (108–270 mg/dL) for comfort. (p. 1585)",
+    "back": "HHS: severe volume depletion, hyperosmolality, renal insufficiency without ketoacidosis (treat fluids/sodium, precipitant, insulin); Stage B (months) simplifies regimens and relaxes diet (panel end-of-life glucose target across stages is 108–270 mg/dL). (pp. 1585–1586)",
     "questionIds": [],
     "recallKeys": [
       "99s:recall-15"
@@ -15481,7 +15481,7 @@
     "id": "ch65-study-recall-10",
     "chapter": "65",
     "front": "Why does Hazzard advise against antidepressants for minor/subsyndromal depression or routinely in dementia?",
-    "back": "Evidence shows no benefit in minor depression or dementia; favor nonpharmacologic care, watchful waiting, and caregiver support, discontinuing antidepressants in dementia lacking measurable benefit. (p. 1012)",
+    "back": "Evidence shows no benefit in minor depression and questionable efficacy generally in dementia; favor nonpharmacologic care, watchful waiting, and caregiver support, reserving trials for comorbid major depression and discontinuing if no measurable benefit. (p. 1012)",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-10"
@@ -17839,7 +17839,7 @@
     "id": "ch67-study-recall-4",
     "chapter": "67",
     "front": "After what enrollment duration do the highest-quality hospice outcomes tend to occur, and what two benefits are reported in nursing-home residents with dementia?",
-    "back": "Enrollment longer than 30 days; fewer hospital deaths and more opioid pain treatment, allowing residents to die in their preferred residence. (p. 1047)",
+    "back": "Highest-quality outcomes tend to occur with enrollment longer than 30 days; fewer hospital deaths and more opioid pain treatment in nursing-home residents with dementia (hospice also helps patients die in their own residence when desired). (p. 1047)",
     "questionIds": [],
     "recallKeys": [
       "67s:recall-4"
@@ -29691,7 +29691,7 @@
     "id": "ch12-study-15",
     "chapter": "12",
     "front": "How can routine primary care and hospital pathways operationalize the 4Ms, and what must be kept separate when citing the Hartford ADAPT clinical data?",
-    "back": "Preventive visits and 3x/day delirium pathways; separate delirium-vs-none (12 vs 4 days, 30% vs 70% home, 10% vs <1% mortality) from ADAPT (16→10.6 days). (p. 177)",
+    "back": "Preventive visits and ADAPT's 3x/day delirium rescreening pathway (after initial screen); separate delirium-vs-none (12 vs 4 days, 30% vs 70% home, 10% vs <1% mortality) from ADAPT (16→10.6 days). (p. 177)",
     "questionIds": [],
     "recallKeys": [
       "12s:15"

@@ -15,7 +15,7 @@ DSM-5 requires three elements: disturbed **attention and awareness**, **acute on
 | ICU / ED mortality | ICU: **4-fold** in-hospital, **6-fold** 6-mo; ED: **7-fold** 6-mo |
 | Postsurgical recovery | Cognitive and functional sequelae up to **1 year** |
 
-Highest rates: ICU, surgical wards, nursing homes, postacute rehab, and end of life (Israel: 38.8% of 2023 general admissions were ≥65 yr). Delirium is functional acute brain failure: **EEG shows generalized alpha slowing** without a diagnostic structural lesion on CT/MRI; mechanism features **high dopamine and low acetylcholine** (variable serotonin) plus neuroinflammation and HPA hypercortisolism.
+Highest rates: ICU, surgical wards, nursing homes, postacute rehab, and end of life. Delirium is functional acute brain failure: **EEG shows generalized alpha slowing** without a diagnostic structural lesion on CT/MRI; mechanism features **high dopamine and low acetylcholine** (variable serotonin) plus neuroinflammation and HPA hypercortisolism.
 
 <p class="section-sources">Sources: <a href="?chapter=58#p879">Hazzard p. 879–881</a> · <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter2_2025.pdf">Brookdale Statistical Abstract, 2025, p. 134</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-951c823a478f4026c20d4bad,mcq-6b6488b782c2b2fe03cb2ac8,mcq-729fbafd5c19ea7d160566e7,mcq-5f192d8d33ffd433758e1fc3,mcq-d764e07a9fdb51c47a768144">Asked 5x · 2026, 2025, 2024, 2022</a></p>
@@ -102,7 +102,7 @@ Reserve drugs **strictly as last resort** for severe agitation threatening safet
 
 | Antipsychotic | Starting dose & titration | 24-hour max & key cautions |
 |---|---|---|
-| **Haloperidol** | 0.25 mg PO/IM/IV q30min (check vitals) | Most naive ≤**2.5 mg** load, ½ load/24 h, taper over 48 h; **IV monitored** (torsades/sudden death); EPS, dystonia |
+| **Haloperidol** | 0.25 mg PO/IM/IV; may repeat q30min after rechecking vitals until awake and manageable | Most naive ≤**2.5 mg** total load, then ½ load divided over 24 h, taper over 48 h as agitation resolves; **IV monitored** (torsades/sudden death); EPS, dystonia |
 | **Quetiapine** | 12.5 mg | **25 mg**/24 h max; sedation, orthostasis, less parkinsonism |
 | **Olanzapine** | 2.5 mg | **10 mg**/24 h max; weight gain, hyperglycemia |
 | **Risperidone** | 0.25–0.5 mg | **1.5 mg**/24 h max; EPS at higher doses |
@@ -136,7 +136,7 @@ Reserve drugs **strictly as last resort** for severe agitation threatening safet
 | Measure | Value | Page / Asked |
 |---|---|---|
 | 4AT & UB-CAM | 4AT ≥4 possible delirium (1–3 cognitive impairment); UB-2 (weekday, months backward; ≥1 error) → 3D-CAM | [p. 884](?chapter=58#p884) · 2026, 2024 |
-| Haloperidol & atypicals | Haloperidol 0.25 mg PO/IM/IV q30min (naive ≤2.5 mg load, half/24 h, taper 48 h); 24-h max: quetiapine 25, olanzapine 10, risperidone 1.5 mg | [p. 889](?chapter=58#p889) · 2026, 2024 |
+| Haloperidol & atypicals | Haloperidol 0.25 mg PO/IM/IV; may repeat q30min after rechecking vitals until awake and manageable (most naive ≤2.5 mg total load; maintenance ½ load divided over 24 h, taper over 48 h as agitation resolves); 24-h max: quetiapine 25, olanzapine 10, risperidone 1.5 mg | [p. 889](?chapter=58#p889) · 2026, 2024 |
 | End-of-life & lorazepam | >80% (up to 83%) at end of life; lorazepam 0.5–1.0 mg PO/IV/SQ for severe refractory agitation | [p. 880](?chapter=58#p880), [p. 890](?chapter=58#p890) · 2026, 2025 |
 | 5 hospital precipitants | 2–4× each: restraints, malnutrition, >3 prior-day drugs, bladder catheter, iatrogenic event (2×); drugs ≥30% (anticholinergics 5–12×) | [p. 882](?chapter=58#p882) · 2023, 2021 |
 | Outcomes & workup yield | Dementia 2–5× risk (~2/3 of cases); ICU 4× in-hospital/6× 6-mo, ED 7× 6-mo mortality; raises later dementia risk; LP/CT/EEG yield <5%–10% | [p. 880](?chapter=58#p880), [p. 881](?chapter=58#p881), [p. 885](?chapter=58#p885) · 2026, 2022, 2020 |
@@ -285,7 +285,7 @@ Reserve drugs **strictly as last resort** for severe agitation threatening safet
 
 <details class="study-self-check" data-check-key="58s:recall-13"><summary>What are Hazzard&#x27;s haloperidol loading, maintenance, and taper rules and the 24-hour maximums for quetiapine, olanzapine, and risperidone?</summary>
 
-<strong>Haloperidol 0.25 mg PO/IM/IV q30m</strong> (IV monitored; usually ≤2.5 mg), ½ load/24h, 48h taper. Start/24h max (mg): quetiapine 12.5/25, olanzapine 2.5/10, risperidone 0.25–0.5/1.5. (<a href="?chapter=58#p889">p. 889</a>)
+<strong>Haloperidol 0.25 mg PO/IM/IV; may repeat q30min after rechecking vitals until awake and manageable</strong> (IV monitored; most naive ≤2.5 mg total load), then ½ load divided over 24 h, taper over 48 h as agitation resolves. Start/24h max (mg): quetiapine 12.5/25, olanzapine 2.5/10, risperidone 0.25–0.5/1.5. (<a href="?chapter=58#p889">p. 889</a>)
 
 </details>
 

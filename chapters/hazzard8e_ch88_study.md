@@ -298,7 +298,7 @@ Allogeneic **hematopoietic stem cell transplantation (HSCT)** was historically r
 
 ### Early palliative care, symptom monitoring, and nausea
 
-**Palliative care** relieves cancer- and treatment-related symptoms alongside active therapy. It improves quality of life (QOL) for patients and caregivers. Older adults often underreport symptoms. Routine early symptom monitoring and intervention improved OS by upwards of 5 months without changing anticancer therapy.
+**Palliative care** relieves cancer- and treatment-related symptoms alongside active therapy. It improves quality of life (QOL) for patients and caregivers. Older adults often underreport symptoms. In the book's cited oncology data, routine early symptom assessment and intervention can improve overall survival by around 5 months (book: "upwards of 5 months") without changing anticancer therapy.
 
 > Current practice (not the book): The 2024 ASCO guideline advises early interdisciplinary palliative care alongside active therapy. This applies to advanced solid tumors and hematologic malignancies, plus caregiver support.
 
@@ -420,7 +420,7 @@ Caregivers are often older themselves. Nearly **40%** report comorbidities and f
 | T-score <−2.0 | Start aromatase-inhibitor bone therapy (<−1.5 + 1 risk, or ≥2) | — |
 | <50 y / >70 y | Historical allogeneic (<50 y) vs fit autologous (>70 y) HSCT limits | — |
 | Up to 50% | Delirium incidence in allogeneic HSCT recipients | — |
-| ≥5 months | Overall survival gain from routine early symptom monitoring | — |
+| ~5 months (book: "upwards of 5 months") | Reported overall survival improvement that routine early symptom assessment and intervention can achieve in cancer care without changing anticancer therapy | — |
 | 50%–90% / 60%–70% | Cancer pain prevalence: advanced disease vs active treatment | — |
 | 1 in 3 | Hospitalized older cancer patients dying in severe pain (HELP) | — |
 | 40%–90% / 19%–80% | Cancer fatigue prevalence: during treatment vs post-treatment | — |

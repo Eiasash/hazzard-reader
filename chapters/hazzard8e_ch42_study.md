@@ -20,7 +20,7 @@ The **Fried physical phenotype** scores **5 criteria (0–5)**: **≥3 = frail**
 | Criterion | Fried threshold |
 |---|---|
 | Unintentional weight loss | **>4.5 kg (>10 lb)** or ≥5% in prior year |
-| Exhaustion | Self-reported fatigue/effort (CES-D items; appears first) |
+| Exhaustion | Self-reported fatigue/effort (CES-D items; most likely to appear first, not required first) |
 | Low physical activity | **<383 kcal/wk (men)** or **<270 kcal/wk (women)** |
 | Slowness | Timed **4.6-m (15-ft) walk** in slowest 20% (sex/height) |
 | Weakness | **Handgrip dynamometry** in lowest 20% (sex/BMI) |
@@ -94,7 +94,7 @@ Three complementary models explain frailty: **deficit accumulation**, the **Frie
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Fried score & 3 history items | 0–5: ≥3 frail (weight loss optional; no "very frail"), 1–2 prefrail, 0 robust; >4.5 kg unintentional loss/yr, self-reported exhaustion (appears first), activity <383 men / <270 women kcal/wk | [p. 620](?chapter=42#p620), [p. 621](?chapter=42#p621), [p. 626](?chapter=42#p626) · 2026–2020 |
+| Fried score & 3 history items | 0–5: ≥3 frail (weight loss optional; no "very frail"; order not required), 1–2 prefrail, 0 robust; >4.5 kg unintentional loss/yr, self-reported exhaustion (often earliest), activity <383 men / <270 women kcal/wk | [p. 620](?chapter=42#p620), [p. 621](?chapter=42#p621), [p. 626](?chapter=42#p626) · 2026–2020 |
 | Fried 2 physical tests | Slowness: timed ≈ 4.6-m walk slowest 20% (sex/height); weakness: handgrip dynamometry lowest 20% (sex/BMI) | [p. 620](?chapter=42#p620) · 2026–2020 |
 | CFS tiers (1–9) | 1–3 fit/well; 4 vulnerable; 5 mild (IADL help); 6 moderate (outside, housework, bathing, minimal dressing); 7 severe (total personal care, stable); v2.0 adds 8 very severe, 9 terminal (<6 mo) | [p. 621](?chapter=42#p621), [Ch. 8, p. 124](?chapter=8#p124) · 2026, 2024 |
 | Cognitive frailty | Physical frailty + MCI (CDR 0.5), excluding dementia and neurologic disease | [p. 627](?chapter=42#p627) · 2024 |

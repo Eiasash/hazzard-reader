@@ -391,12 +391,12 @@ For eligible adults taking oral drugs, the book regimen gives **amoxicillin 2 g*
 
 **Endocarditis antibiotic prophylaxis regimens by route and allergy**
 
-| Route / allergy status | Timing before procedure | Book regimen |
-| :--- | :--- | :--- |
-| Oral, standard | 1 hour | Amoxicillin 2 g |
-| Oral, penicillin allergy | 1 hour | Clindamycin 600 mg or cephalexin 2 g |
-| IV or IM, unable to take oral | 30 minutes | Ampicillin 2 g |
-| IV or IM, penicillin allergy | 30 minutes | Clindamycin 600 mg IV or cefazolin 1 g |
+| Route / allergy status | Timing before procedure | Book regimen (Table 75-14) | Current practice (2026 AHA) |
+| :--- | :--- | :--- | :--- |
+| Oral, standard | 1 hour (current: 30–60 min) | Amoxicillin 2 g | Amoxicillin 2 g |
+| Oral, penicillin allergy | 1 hour (current: 30–60 min) | Clindamycin 600 mg or cephalexin 2 g | No clindamycin; cephalexin 2 g (unless anaphylaxis, angioedema, or urticaria), azithromycin/clarithromycin 500 mg, or doxycycline 100 mg |
+| IV or IM, unable to take oral | 30 minutes (current: 30–60 min) | Ampicillin 2 g | Ampicillin 2 g or cefazolin/ceftriaxone 1 g |
+| IV or IM, penicillin allergy | 30 minutes (current: 30–60 min) | Clindamycin 600 mg IV or cefazolin 1 g | No clindamycin; cefazolin or ceftriaxone 1 g (unless anaphylaxis, angioedema, or urticaria) |
 
 > Current practice (not the book): Clindamycin is no longer recommended. Give oral cephalexin 2 g, azithromycin/clarithromycin 500 mg, or doxycycline 100 mg 30–60 minutes prior. Use cefazolin/ceftriaxone 1 g IM/IV unless anaphylaxis, angioedema, or urticaria.
 
@@ -412,13 +412,13 @@ Thromboembolic risk factors include atrial fibrillation (AF), prior thromboembol
 
 **Target INR and aspirin therapy by prosthetic valve type**
 
-| Valve type | Book target INR | Book aspirin & duration |
-| :--- | :--- | :--- |
-| Mechanical aortic (low risk) | 2.0–3.0 | Aspirin 75–325 mg lifelong |
-| Mechanical aortic (risk factors) | 2.5–3.5 | Aspirin 75–325 mg lifelong |
-| On-X mechanical aortic | 1.5–2.0 (after 3 mo) | Plus daily aspirin |
-| Mechanical mitral | 2.5–3.5 | Aspirin 75–325 mg lifelong |
-| Bioprosthesis | 2.0–3.0 (for 3 mo) | Aspirin 75–100 mg daily |
+| Valve type | Book target INR | Book aspirin & duration | Current practice |
+| :--- | :--- | :--- | :--- |
+| Mechanical aortic (low risk) | 2.0–3.0 | Aspirin 75–325 mg lifelong | Target INR 2.5; no routine aspirin (add only for a separate indication) |
+| Mechanical aortic (risk factors) | 2.5–3.5 | Aspirin 75–325 mg lifelong | Target INR 3.0; no routine aspirin (add only for a separate indication) |
+| On-X mechanical aortic | 1.5–2.0 (after 3 mo) | Plus daily aspirin | INR 1.5–2.0 (after 3 mo) plus low-dose aspirin in selected low-risk patients |
+| Mechanical mitral | 2.5–3.5 | Aspirin 75–325 mg lifelong | Target INR 3.0; no routine aspirin (add only for a separate indication) |
+| Bioprosthesis | 2.0–3.0 (for 3 mo) | Aspirin 75–100 mg daily | Low-bleeding-risk surgical bioprosthesis: VKA INR 2.5 for 3–6 mo |
 
 > Current practice (not the book): Target INR 2.5 (low-risk aortic) or 3.0 (mitral) without routine aspirin. After low-bleeding-risk surgical bioprosthesis, target INR 2.5 with a vitamin K antagonist (VKA) for 3–6 months.
 
@@ -474,8 +474,8 @@ Specialized surgical and transcatheter valve options fit selected older patients
 
 | Measure | Value | Page / Asked |
 | :--- | :--- | :--- |
-| Infective endocarditis (IE) prophylaxis, oral | Amoxicillin 2 g 1 h prior; penicillin allergy: clindamycin 600 mg or cephalexin 2 g 1 h prior | [p. 1161](?chapter=75#p1161) · 2025 |
-| Mechanical mitral anticoagulation | Lifelong warfarin, INR 2.5–3.5, plus aspirin 75–325 mg/day; DOACs unapproved | [p. 1161](?chapter=75#p1161) · 2025 |
+| Infective endocarditis (IE) prophylaxis, oral | **Book (Table 75-14):** amoxicillin 2 g 1 h prior; penicillin allergy: clindamycin 600 mg or cephalexin 2 g 1 h prior · **Current practice (AHA):** no clindamycin — use cephalexin 2 g (unless anaphylaxis, angioedema, or urticaria), azithromycin/clarithromycin 500 mg, or doxycycline 100 mg 30–60 min prior | [p. 1161](?chapter=75#p1161) · 2025 |
+| Mechanical mitral anticoagulation | **Book (Table 75-15):** lifelong warfarin, INR 2.5–3.5, plus aspirin 75–325 mg/day; DOACs unapproved · **Current practice:** VKA target INR 3.0 without routine aspirin (add aspirin only for a separate indication); DOACs remain unapproved | [p. 1161](?chapter=75#p1161) · 2025 |
 | Symptomatic AS AVR vs palliation | Consider AVR if survival ≥1 yr; palliate if <1 yr or severe dementia/frailty | [p. 1151](?chapter=75#p1151), [p. 1152](?chapter=75#p1152) · 2025 |
 | Asymptomatic AS echo schedule | Severe every 6–12 mo; moderate every 1–2 yr; mild every 3–5 yr | [p. 1151](?chapter=75#p1151) · 2024 |
 | Severe AS bleeding (vWF loss) | Impaired platelets; may cause epistaxis or ecchymoses in 20%; Heyde colonic angiodysplasia | [p. 1151](?chapter=75#p1151) · 2024 |
