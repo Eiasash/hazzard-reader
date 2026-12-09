@@ -453,11 +453,6 @@ Pooled oropharyngeal secretions near death ("death rattle") do not cause choking
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
 <tbody>
 <tr><td>Surprise question timeframe</td><td>Applies over <strong>the next year</strong> for goals-of-care discussions (p. 1052)</td><td>Applies over <strong>2 years</strong> to prompt portable treatment orders (Ham's p. 128)</td></tr>
-<tr><td>Competency vs. capacity</td><td>Not specified</td><td><strong>Competency</strong> is a court-determined legal status (appointing a guardian); <strong>capacity</strong> is a clinician's decision- and time-specific judgment (Ham's p. 128)</td></tr>
-<tr><td>Capacity time and complexity</td><td>Not specified</td><td>Time- and complexity-specific: early dementia patients may consent to an x-ray but not major surgery; delirious patients can <strong>regain</strong> capacity (Ham's p. 128)</td></tr>
-<tr><td>Decision-specific capacity criteria</td><td>Not specified</td><td>Requires <strong>all four</strong>: understanding the condition and risks, risks and benefits of accepting, risks and benefits of declining, and a consistent choice over time (Ham's p. 128)</td></tr>
-<tr><td>Breaking bad news (NURSE)</td><td>Not specified</td><td>Pause after delivering news rather than jumping to a plan; respond to emotion using <strong>NURSE</strong> (<strong>N</strong>aming, <strong>U</strong>nderstanding, <strong>R</strong>especting, <strong>S</strong>upporting, <strong>E</strong>xploring) (Ham's p. 131–132)</td></tr>
-<tr><td>Hastened death vs. suicidality</td><td>Not specified</td><td>Suspect <strong>suicidality</strong> (requiring immediate psychiatric safety planning) when marked psychiatric illness, an impulsive or violent plan, cognitive impairment, value inconsistency, or likely clinical improvement is present (Ham's p. 133)</td></tr>
 </tbody>
 </table>
 </div>

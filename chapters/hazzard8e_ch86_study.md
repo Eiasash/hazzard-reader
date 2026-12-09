@@ -501,18 +501,3 @@ Past-exam questions linked to this chapter (2): [December 2021 Q39](?chapter=ban
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
-<h3 id="hams-ch45">Ham's chapter 45: Geriatric Gastroenterology: A Case-Based Approach</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Drug-induced liver injury</td><td>Not specified</td><td>Causes <strong>10%–20%</strong> of acute liver injury; can appear up to <strong>6 months</strong> after exposure, is not always dose-dependent, and can follow a single dose or short antibiotic course (Ham's p. 479).</td></tr>
-<tr><td>Steatotic liver disease staging</td><td>Not specified</td><td>Metabolic dysfunction-associated steatotic liver disease affects <strong>25%–30%</strong> globally (higher over age 65), with steatohepatitis in <strong>20%–30%</strong>. Ultrasound screens for steatosis; Fibrosis-4, aspartate aminotransferase-to-platelet ratio index, Enhanced Liver Fibrosis scores, and transient elastography stage fibrosis (Ham's p. 480).</td></tr>
-<tr><td>Steatotic liver disease therapy</td><td>Not specified</td><td>Even <strong>5%</strong> weight loss reduces liver stress. Consider a glucagon-like peptide-1 receptor agonist or pioglitazone in type 2 diabetes with inflammation, and resmetirom for advanced fibrosis. Monthly liver tests are unnecessary (Ham's p. 480).</td></tr>
-<tr><td>Obstructive jaundice evaluation</td><td>Not specified</td><td>Malignancy causes most obstructive jaundice in older adults; <strong>10%–15%</strong> of symptomatic gallstone patients develop it. Weight loss and a palpable gallbladder (Courvoisier sign) favor cancer (check carbohydrate antigen 19-9), whereas intermittent jaundice favors stones (Ham's p. 481).</td></tr>
-</tbody>
-</table>
-</div>

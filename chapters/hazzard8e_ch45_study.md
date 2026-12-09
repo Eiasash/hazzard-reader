@@ -559,7 +559,6 @@ Past-exam questions linked to this chapter (9):
 <tr><td>BPPV prevalence, latency, Epley</td><td>Nystagmus latency <strong>1 to 5 seconds</strong> (p. 673)</td><td>Causes up to <strong>40%</strong> of older-adult dizziness; <strong>5 to 10 seconds</strong> latency; <strong>90%</strong> Epley success (Ham's p. 237)</td></tr>
 <tr><td>Dix-Hallpike maneuver</td><td>Head rotated <strong>45 degrees</strong>, hanging below table edge (p. 673)</td><td>Head turned <strong>30 degrees</strong>, <strong>20 degrees</strong> neck extension, wait <strong>15 to 20 seconds</strong>; room-light nystagmus suggests central disease (Ham's p. 239)</td></tr>
 <tr><td>Acute Ménière attack therapy</td><td>Low-dose vestibular suppressants (meclizine, diazepam) for acute episodes only (p. 675)</td><td>Prefers single-dose diazepam (<strong>2 to 7.5 mg</strong>) over regular meclizine (<strong>12.5 to 25 mg</strong> every <strong>6 to 8 hours</strong>), plus salt restriction and diuretics (Ham's p. 238)</td></tr>
-<tr><td>Dizziness Handicap Inventory</td><td>Not specified</td><td><strong>25-item</strong> tool: above <strong>10</strong> prompts balance evaluation; <strong>16–34</strong> mild, <strong>36–52</strong> moderate, <strong>54</strong> or more severe (Ham's p. 240)</td></tr>
 </tbody>
 </table>
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Older-adult syncope causes (%) (From Ham's 8e, p. 379)</strong></p>

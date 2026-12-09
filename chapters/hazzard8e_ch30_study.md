@@ -510,13 +510,7 @@ Peripheral veins tolerate <strong><10% dextrose; central TPN requires radiograph
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
 <tbody>
-<tr><td>Anorexia of aging</td><td>Not specified</td><td>Affects 15%–30% of older adults via blunted smell/taste, gut hormone shifts, and altered <strong>ghrelin</strong> (Ham's p. 312)</td></tr>
-<tr><td>Malnutrition screening tools</td><td>Not specified</td><td>Recommends <strong>MNA-SF</strong> (sensitivity 89%, specificity 82%; <strong>calf circumference</strong> substitutes for BMI) and <strong>DETERMINE</strong> (Ham's p. 313)</td></tr>
-<tr><td>Height measurement alternatives</td><td>Not specified</td><td>Use <strong>knee-height</strong> or <strong>demi-span</strong> when standing height cannot be measured (Ham's pp. 313–314)</td></tr>
-<tr><td>Albumin and CRP</td><td>Not specified</td><td>Pair albumin with <strong>C-reactive protein (CRP)</strong>: low albumin with normal CRP points toward true protein depletion (Ham's p. 314)</td></tr>
 <tr><td>Daily energy and protein</td><td>Cites <strong>0.8 g/kg/day</strong> protein RDA (noting 1.0–1.25 g/kg/day is debated) (p. 415)</td><td>Sets daily targets at <strong>30 kcal/kg</strong> and <strong>1.0 g/kg</strong> protein for healthy older adults (Ham's p. 315)</td></tr>
-<tr><td>Refeeding glucose monitoring</td><td>Not specified</td><td>Monitor for both hyperglycemia and <strong>hypoglycemia</strong> during the first week of refeeding (Ham's p. 316)</td></tr>
-<tr><td>Dementia mealtime tactics</td><td>Not specified</td><td>Serve <strong>one food at a time</strong>, cue/model eating, reduce distractions, check for pocketing, and offer <strong>finger foods</strong> (Ham's p. 316)</td></tr>
 </tbody>
 </table>
 <h3 id="hams-ch45">Ham's chapter 45: Geriatric Gastroenterology: A Case-Based Approach</h3>

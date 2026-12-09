@@ -2,7 +2,7 @@
 
 # Frailty
 
-Frailty is a **multisystem loss of physiologic reserve** that leaves older adults vulnerable to minor stressors. It differs from both chronic disease and everyday disability. Clinicians measure it mainly through the physical phenotype or deficit accumulation. They connect frailty biology and epidemiology to risk across medical and surgical care.
+Frailty is a **multisystem loss of physiologic reserve** distinct from chronic disease and disability. Measure it via physical phenotype (Fried) or deficit accumulation (FI/CFS) to guide medical and procedural risk.
 
 ## Defining frailty
 
@@ -350,56 +350,37 @@ no: Dementia excludes label; frailty still heightens dementia risk (p. 627)
 
 ## Book quirks
 
-- Hazzard Table 42-3 classifies 1 or 2 Fried criteria as intermediate (prefrail), whereas the narrative on p. 619 describes 2 criteria as prefrail and 1 criterion alone as a risk factor, p. 621.
+- Table 42-3 classifies 1–2 Fried criteria as prefrail, whereas p. 619 narrative calls 2 prefrail and 1 alone a risk factor (p. 621).
 
 ## Key numbers
 
 ### What the exam asked
 
-- **2026:** Frailty evolves independently of chronic disease and predicts hospitalization, disability, and mortality; neither sarcopenia nor multimorbidity defines it.
-- **2026:** Clinical Frailty Scale (CFS) grades baseline dependence rather than chronological age, living alone, or walking with a rollator.
-- **2025:** Before transcatheter aortic valve implantation (TAVI), match the tool to data: Frailty Index (FI) uses a comprehensive geriatric assessment (CGA) or chart, FRAIL is self-report, CFS uses clinician judgment, and Fried requires in-person dynamometry and timed walking.
-- **2024, 2023, 2022, 2021, 2020:** Chronological age, dementia or cognitive scores, instrumental activities of daily living (IADL) loss, falls, fear of falling, cane use, unsteady gait, ejection fraction, and hospitalizations do not score Fried points.
-- **2022:** In chronic kidney disease (CKD) and dialysis, frailty worsens hospitalization and mortality; frail patients start dialysis at higher estimated glomerular filtration rate (eGFR) without proven survival or functional benefit.
-- **2020:** Surgical frailty raises postoperative pneumonia, delirium, urinary tract infection (UTI), stay length, institutionalization, and mortality; frailty also links to subclinical cardiovascular disease (CVD) and higher glucose and insulin.
+- **2026:** Frailty evolves independently of chronic disease and predicts hospitalization, disability, and mortality; neither sarcopenia nor multimorbidity defines it. CFS grades baseline dependence, not age, living alone, or rollator use.
+- **2025:** Before TAVI, match tool to data: FI uses CGA/chart, FRAIL is self-report, CFS uses clinician judgment, Fried requires in-person dynamometry and timed walk.
+- **2024, 2023, 2022, 2021, 2020:** Age, dementia/cognitive scores, IADL loss, falls, fear of falling, cane use, unsteady gait, EF, and hospitalizations do NOT score Fried points.
+- **2022, 2020:** In CKD/dialysis, frail patients start dialysis at higher eGFR without proven survival/functional benefit; surgical frailty raises postoperative pneumonia, delirium, UTI, length of stay, institutionalization, and mortality.
+
+### Must-know thresholds
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Fried phenotype scoring | 0–5 score: ≥3 frail (weight loss optional; no "very frail" tier), 1–2 prefrail, 0 robust | [p. 621](?chapter=42#p621) · 2026, 2025, 2024, 2023, 2022, 2020 |
-| Fried: unintentional weight loss | >4.5 kg (≈ 4.5 kg, calculated) lost unintentionally in prior year (may miss sarcopenic obesity) | [p. 620](?chapter=42#p620) · 2026, 2025, 2024, 2023, 2022, 2021, 2020 |
-| Fried: slowness | Timed ≈ 4.6-m walk (calculated) in slowest 20% by sex and height | [p. 620](?chapter=42#p620) · 2026, 2025, 2024, 2023, 2021 |
-| Fried: weakness | Handgrip dynamometry in lowest 20% by sex and body mass index (BMI) | [p. 620](?chapter=42#p620) · 2026, 2025, 2024, 2020 |
-| Fried: exhaustion | Self-reported exhaustion (seems to contribute most and appear first) | [p. 620](?chapter=42#p620), [p. 626](?chapter=42#p626) · 2026, 2025, 2024, 2023, 2020 |
-| Fried: low physical activity | Lowest 20%: <383 kcal/week (men), <270 kcal/week (women) | [p. 620](?chapter=42#p620) · 2026, 2024, 2022 |
-| CFS: moderate (grade 6) | Help outside, with housework, bathing, and minimal dressing (1–7; v2.0 1–9) | [p. 621](?chapter=42#p621), [Ch. 8, p. 124](?chapter=8#p124) · 2026 |
-| CFS: severe–terminal (7–9) | 7: complete personal-care dependence (wheelchair, stable, not likely to die within ~6 mo); v2.0 adds 8 very severe, 9 terminal (<6 mo) | [p. 621](?chapter=42#p621), [Ch. 8, p. 124](?chapter=8#p124) · 2024 |
-| Resting metabolic rate (RMR) | 60%–70% of daily expenditure; may rise initially, declines in established frailty | [p. 626](?chapter=42#p626), [p. 619](?chapter=42#p619) · 2025 |
-| Cognitive frailty | Physical frailty + mild cognitive impairment (MCI; Clinical Dementia Rating [CDR] 0.5), excluding dementia and neurologic disorders | [p. 627](?chapter=42#p627) · 2024 |
-| Screening consensus (2012) | Supported screening ≥70 years with validated criteria; no randomized controlled trial (RCT) proves reversal | [p. 617](?chapter=42#p617) |
-| CFS: fit to mild (grades 1–5) | 1–3 fit/well; 4 vulnerable or very mild (not dependent); 5 mild (IADL help) | [p. 621](?chapter=42#p621), [Ch. 8, p. 124](?chapter=8#p124) |
-| Frailty Index (FI) | Deficits present ÷ considered (70 original); universal limit ~0.7 | [p. 620](?chapter=42#p620), [p. 623](?chapter=42#p623) |
-| FRAIL Scale | 5 self-report items (fatigue, 1 flight stairs, 1 block, >5 illnesses, >5% weight loss): 0 none, 1–2 intermediate, ≥3 frail | [p. 622](?chapter=42#p622) |
-| Edmonton Frail Scale (EFS) | 9 CGA domains; 0–17 score (higher = more frail) | [p. 621](?chapter=42#p621) |
-| Vulnerable Elders Survey (VES-13) | 0–10 score; ≥3 = frail | [p. 622](?chapter=42#p622) |
-| Gill Frailty Measure | ≈ 3-m back-and-forth walk (calculated) >10 s or unable to stand from chair (1 moderate, 2 severe) | [p. 621](?chapter=42#p621) |
-| Brief Frailty Instrument | 4 levels (0–3): 0 independent; 1 bladder incontinence; 2 ≥1 deficit (≥2 if incontinent); 3 ≥2 deficits (≥3 if incontinent) | [p. 622](?chapter=42#p622) |
-| Community prevalence (≥65 yr) | 11% average (range 4.0%–59%); 14% broad vs 10% Fried | [p. 626](?chapter=42#p626) |
-| Prevalence by age and sex | 16% (80–84 yr), 26% (≥85 yr); higher in women (Fried 9.6% vs 5.2%; FI 39% vs 37%); U-shaped BMI curve | [p. 626](?chapter=42#p626) |
-| Hospital and institutional rates | 27%–80% hospitalized; 30%–70% institutionalized (do not apply to community) | [p. 626](?chapter=42#p626) |
-
+| Fried score & 3 history items | 0–5: ≥3 frail (weight loss optional; no "very frail"), 1–2 prefrail, 0 robust; >4.5 kg unintentional loss/yr, self-reported exhaustion (appears first), activity <383 men / <270 women kcal/wk | [p. 620](?chapter=42#p620), [p. 621](?chapter=42#p621), [p. 626](?chapter=42#p626) · 2026–2020 |
+| Fried 2 physical tests | Slowness: timed ≈ 4.6-m walk slowest 20% (sex/height); weakness: handgrip dynamometry lowest 20% (sex/BMI) | [p. 620](?chapter=42#p620) · 2026–2020 |
+| CFS tiers (1–9) | 1–3 fit/well; 4 vulnerable; 5 mild (IADL help); 6 moderate (outside, housework, bathing, minimal dressing); 7 severe (total personal care, stable); v2.0 adds 8 very severe, 9 terminal (<6 mo) | [p. 621](?chapter=42#p621), [Ch. 8, p. 124](?chapter=8#p124) · 2026, 2024 |
+| Cognitive frailty | Physical frailty + MCI (CDR 0.5), excluding dementia and neurologic disease | [p. 627](?chapter=42#p627) · 2024 |
+| RMR trajectory | 60%–70% of daily expenditure; may rise initially, declines in established frailty | [p. 619](?chapter=42#p619), [p. 626](?chapter=42#p626) · 2025 |
+| FI, FRAIL & other scales | FI: deficits ÷ considered (ceiling ~0.7); FRAIL ≥3/5 self-report; EFS 9 domains (0–17); VES-13 ≥3/10; Gill 3-m walk >10 s or chair stand | [p. 620](?chapter=42#p620), [p. 621](?chapter=42#p621), [p. 622](?chapter=42#p622), [p. 623](?chapter=42#p623) · 2025 |
+| Prevalence & screening | Community ≥65 yr: 11% avg (16% at 80–84, 26% at ≥85; higher in women); hospital 27%–80%, NH 30%–70%; 2012 consensus ≥70 yr (no RCT proves reversal) | [p. 617](?chapter=42#p617), [p. 626](?chapter=42#p626) |
 
 <p class="section-sources">Sources: <a href="?chapter=42#p616">Hazzard pp. 616–630</a>, <a href="?chapter=42#book-table-42-2">Table 42-2</a>, <a href="?chapter=42#book-table-42-3">Table 42-3</a>, <a href="?chapter=42#book-table-42-4">Table 42-4</a>; <a href="?chapter=8#p124">Ch. 8, p. 124</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-bbf366bf4045abbb79de704d,mcq-e1593b4c91f0875d66348128,mcq-9f480bcc831187d54db7aa64,mcq-0e6d84b15f6cc59dec2289b4,mcq-c248e85aeb9a0ac89190125f,mcq-5243aa556e0d2320e60b280e,mcq-427dd5d1617e80e5e1500067,mcq-2f9b0a4a271f750ea9bfb769,mcq-7444d692ff82667f2d542ca2,mcq-441ff6c6aea9f3c3b5d0348a,mcq-d50163430af0b0650aca37fe,mcq-7269ecbc837c5195db734120,mcq-04ea2ac93db30b1025979f93,mcq-709d9ab5d0c401eb1452d6ac,mcq-6df632c6cbeac8fa6876ac5f,mcq-29b5d2cb0031081c25ada235,mcq-672a2233d40478f8ffec6636">Asked 17x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
 
-במחקר של מאוחדת נבנה מדד שבריריות אלקטרוני לבני 65 ומעלה. המדד מרכז ליקויים רפואיים, תפקודיים ופסיכו־סוציאליים שתועדו בתיק. במשך שנה שיעור האשפוז עלה מ־8% בקבוצה האיתנה ל־19%, 34% ו־48% בשלוש הקבוצות הבאות. נתוני תיקוף אלה ממחישים מה אפשר ללמוד מתיק רפואי עוד לפני שמודדים מהירות הליכה או כוח אחיזה במרפאה.
+במחקר **מאוחדת** (מדד שבריריות אלקטרוני מתיק רפואי לבני 65+), שיעור האשפוז השנתי עלה מ־**8%** באיתנים ל־**19%**, **34%** ו־**48%** בדרגות השבריריות. במעקב 6 שנים של **מכון ברוקדייל** (שאלון VES), שבריריות ניבאה אשפוז וטיפול בית. משרד הבריאות ממליץ על פעילות גופנית הדרגתית ומותאמת לתפקוד להפחתת סיכון ולשיפור שבריריות.
 
-מכון ברוקדייל עקב אחר מבוטחים בני 65 ומעלה שגרו בקהילה. החוקרים השתמשו בשאלון הטלפוני Vulnerable Elders Survey (VES) ובחנו שינויים לאורך שש שנים. מי שנעשו שבריריים או נשארו שבריריים נטו יותר להתאשפז ולקבל טיפול בית ממי שנשארו ללא שבריריות. בסקר הראשון השתתפו 608 איש ובסקר החוזר אותרו 281, כך שיש לפרש את השינוי על רקע התמותה והנשירה מהמעקב.
-
-משרד הבריאות מסביר שחולשה, עייפות, ירידה בכוח או חוסר יציבות עם הגיל הם שבריריות, ושפעילות גופנית מתאימה יכולה להפחית את הסיכון להופעתה ואף לשפר את המצב. המשרד ממליץ להתאים את משך האימון ואת העצימות לכושר, לתפקוד וליכולת, להתחיל לאט ולהגביר את הקצב או את התדירות בהדרגה. מומלץ לבחור פעילות מהנה ונגישה, ואפשר להתאמן גם בבית.
-
-<p class="section-sources">מקורות: <a href="https://www.israelhpr.org.il/wp-content/uploads/2023/06/%D7%A1%D7%A4%D7%A8-%D7%9B%D7%A0%D7%A1-%D7%A9%D7%A0%D7%AA%D7%99-31.5.23.pdf#page=58">הרשקוביץ סיקורון ואחרים, הכנס השנתי ה־15 למדיניות הבריאות, 2023, עמ׳ 58, שיטות וממצאים</a>; <a href="https://brookdale.jdc.org.il/publication/frailty-among-older-adults/">בנטור, שטרנברג ושולדינר, ״שבריריות בקרב זקנים״, 2015, תקציר המחקר וסעיף ״מממצאי המחקר״</a>; <a href="https://me.health.gov.il/older-adult/keep-me-healthy/healthy-lifestyle/physical-exercise/personal-exercise/">משרד הבריאות, ״פעילות גופנית שמותאמת אליי״, סעיפים ״טיפים לשילוב פעילות גופנית בשגרה היומית״ ו״להיות בתנועה, גם בבית״</a>.</p>
+<p class="section-sources">מקורות: <a href="https://www.israelhpr.org.il/wp-content/uploads/2023/06/%D7%A1%D7%A4%D7%A8-%D7%9B%D7%A0%D7%A1-%D7%A9%D7%A0%D7%AA%D7%99-31.5.23.pdf#page=58">הרשקוביץ סיקורון ואח׳, 2023, עמ׳ 58</a>; <a href="https://brookdale.jdc.org.il/publication/frailty-among-older-adults/">ברוקדייל, 2015</a>; <a href="https://me.health.gov.il/older-adult/keep-me-healthy/healthy-lifestyle/physical-exercise/personal-exercise/">משרד הבריאות — פעילות גופנית מותאמת</a>.</p>
 
 ## Test yourself
 
@@ -521,11 +502,6 @@ no: Dementia excludes label; frailty still heightens dementia risk (p. 627)
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
 <tbody>
 <tr><td>Frailty prevalence by age</td><td><strong>16%</strong> at age 80–84; <strong>26%</strong> at ≥85</td><td>About <strong>10%</strong> over age 65; <strong>25%–50%</strong> over age 85 (Ham's p. 260)</td></tr>
-<tr><td>Phenotype vs. Frailty Index</td><td>Not specified</td><td>In 730 older adults, phenotype (<strong>7%</strong>) and Frailty Index (<strong>8.3%</strong>) agreed only <strong>12%</strong>; not interchangeable (Ham's p. 261–262)</td></tr>
-<tr><td>Grip strength vs. TSFI</td><td>Not specified</td><td><strong>Grip strength alone</strong> failed to predict 2-year mortality; <strong>Trauma-Specific Frailty Index (TSFI)</strong> independently predicts trauma complications, falls, readmission, and mortality (Ham's p. 262)</td></tr>
-<tr><td>Delirium and cognitive frailty</td><td>Not specified</td><td>Nearly <strong>triples</strong> hospital delirium; cognitive frailty brings <strong>13-fold</strong> disability, <strong>27-fold</strong> poor quality of life, and <strong>5-fold</strong> mortality (Ham's p. 263)</td></tr>
-<tr><td>Surgical risk scores</td><td>Not specified</td><td><strong>ASA</strong> class misses frailty; by <strong>Surgical Stress Score</strong>, even low- or moderate-stress surgery raises mortality (Ham's p. 263)</td></tr>
-<tr><td>Primary care frailty screening</td><td>Not specified</td><td>No current evidence routine <strong>primary care</strong> frailty screening benefits older adults; proven value is surgical risk (Ham's p. 263)</td></tr>
 </tbody>
 </table>
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Cognitive frailty outcome risks (fold) (From Ham's 8e, p. 263)</strong></p>

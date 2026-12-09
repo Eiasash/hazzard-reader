@@ -2,7 +2,7 @@
 
 # Diabetes Mellitus
 
-More than half of adults older than 75 with diabetes remain healthy enough for preventive care. Frail, cognitively impaired, or institutionalized patients face disproportionate harm from hypoglycemia and overtreatment. Geriatric care matches **health-status glycemic targets**, cardiorenal therapy, and regimen simplicity to function and prognosis.
+Over half of adults older than 75 with diabetes remain healthy enough for preventive care, while frail or cognitively impaired patients face high risk from hypoglycemia. Match **health-status glycemic targets**, cardiorenal drugs, and regimen simplicity to function and prognosis.
 
 ## Definition, diagnosis, and screening
 
@@ -509,64 +509,32 @@ If stopping insulin in Stage D, use daily urinalysis and give 6 units rapid-acti
 
 ## Book quirks
 
-- Hazzard defines diabetic kidney disease albuminuria as above 30 mg/g creatinine rather than 30 mg/g or higher (p. 1562).
-- Hazzard states that oral semaglutide was approved for weight loss in 2021, whereas the 2021 weight-management approval was for once-weekly subcutaneous semaglutide 2.4 mg (p. 1575).
-- Text states that only insulin and sulfonylureas pose significant hypoglycemia risk, whereas Tables 99-6 and 99-11 also include meglitinides (p. 1576).
-- Table 99-11 misprints dipeptidyl peptidase-4 inhibitors as increasing glucagon secretion, whereas they suppress glucagon secretion as noted in the text (p. 1577).
-- Table 99-11 lists hyperkalemia as a disadvantage of sodium-glucose cotransporter-2 inhibitors, although they do not induce hyperkalemia and lower serious hyperkalemia risk (p. 1578).
-- Table 99-11 advises avoiding sodium-glucose cotransporter-2 inhibitors below an estimated glomerular filtration rate of 25 to 30 mL/min/1.73 m², whereas the text sets a contraindication below 30 and cautions at 30 to 60 (p. 1580).
-- Hazzard states that exenatide is derived from frog skin, whereas it was originally identified in the Gila monster lizard, Heloderma suspectum (p. 1580).
-- Hazzard states that nateglinide can be used in renal insufficiency, whereas nateglinide has renally cleared active metabolites and repaglinide is preferred with caution (p. 1580).
-- Hazzard refers to severe insulin deficiency in hyperosmolar hyperglycemic state, whereas the underlying mechanism is relative insulin deficiency paired with inadequate fluid intake (p. 1585).
-- Table 99-16 cites the 2013 Diabetes UK guideline edition, whereas the accompanying text cites its November 2021 update (p. 1586).
+- Text states only insulin and sulfonylureas pose significant hypoglycemia risk, whereas Tables 99-6 and 99-11 also include meglitinides (p. 1576); Table 99-11 misprints DPP-4 as increasing glucagon (text: suppress, p. 1577) and SGLT-2 as causing hyperkalemia (they lower it, p. 1578), and avoids SGLT-2 <25–30 vs text <30 (p. 1580).
+- Text allows nateglinide in renal insufficiency, whereas nateglinide has renally cleared active metabolites and repaglinide is preferred with caution (p. 1580).
 
 ## Key numbers
 
-### What the exam asked
+### Exam essentials
 
-- **2026, 2025, 2024:** Screen at diagnosis (albuminuria predicts prognosis/response); diabetes impairs executive function, CN III palsy spares the pupil, autonomic neuropathy causes overflow incontinence and resting tachycardia.
-- **2026, 2024:** Normal aging slightly raises fasting glucose and slows postchallenge clearance; central adiposity and inactivity drive insulin resistance.
-- **2026, 2023, 2020:** SGLT-2 inhibitors and GLP-1 agonists improve cardiorenal prognosis (DPP-4 neutral); SGLT-2 causes volume loss, yeast/UTIs, postoperative ketoacidosis (not hypomagnesemia).
-- **2026, 2023:** HHS causes severe dehydration and renal injury without ketoacidosis; give fluids and sodium first.
-- **2025, 2023, 2021:** Blunted autonomic, glucagon, and GH responses, reduced renal insulin clearance, and poor vision raise hypoglycemia risk.
-- **2023:** Symptomatic hyperglycemia in dementia warrants once-daily basal insulin; swap low-dose mealtime insulin for sitagliptin at goal.
-
-### Thresholds and targets
+- **Aging, screening & complications (2026–2024):** Normal aging slightly raises fasting glucose and slows postload clearance. Screen complications at diagnosis (albuminuria predicts prognosis); diabetes impairs executive function, CN III palsy spares the pupil, autonomic neuropathy causes overflow incontinence and resting tachycardia.
+- **Drugs & crises (2026–2020):** SGLT-2i and GLP-1 agonists improve cardiorenal outcomes (DPP-4 neutral); SGLT-2 causes volume loss, genital/UTIs, postoperative ketoacidosis (not hypomagnesemia). Blunted autonomic/glucagon/GH responses and low renal clearance drive hypoglycemia. HHS = severe dehydration + AKI without ketoacidosis (fluids/sodium first); in dementia, symptomatic hyperglycemia warrants once-daily basal insulin (swap low-dose mealtime insulin for sitagliptin at goal).
 
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
-| ADA exercise | ≥150 min/wk moderate aerobic over ≥3 d (≤2 consecutive rest days); resistance ≥2x/wk | [p. 1574](?chapter=99#p1574) · 2026 |
-| Good health (0–2 illnesses, 0 ADL, ≤1 IADL) | A1C <7.5%, FPG 90–130, bedtime 90–150 mg/dL (insulin/SU/glinide: 7.0%–<7.5%, 90–150, 100–180) | [p. 1571](?chapter=99#p1571) · 2026, 2021, 2020 |
-| Poor health (any 1: end-stage, mod–severe dementia, ≥2 ADL, LTC) | A1C <8.5%, FPG 100–180, bedtime 110–200 mg/dL (insulin/SU/glinide: 8.0%–<8.5%, 100–180, 150–250) | [p. 1571](?chapter=99#p1571) · 2026, 2025, 2022 |
-| Cognitive screen | At diagnosis; yearly if borderline, q2–3 yr if normal | [p. 1568](?chapter=99#p1568) · 2026, 2021 |
-| Metformin | Contraindicated eGFR <30 mL/min/1.73 m²; 500–1,000 mg BID (ER 500–2,000, max 2,500 mg/d) | [p. 1577](?chapter=99#p1577) · 2026 |
-| DPP prediabetes (>60 yr) | Lifestyle (5%–7% loss) cut 3-yr T2D >70%, delayed ~4 yr at 15 yr (advised ≥65) | [p. 1565](?chapter=99#p1565), [p. 1566](?chapter=99#p1566) · 2025, 2024 |
-| End-of-life (Stage B = months) | 108–270 mg/dL (6–15 mmol/L); ≥350 may impair comfort; Stage B: simplify drugs, relax diet | [p. 1586](?chapter=99#p1586) · 2025 |
-| Retinopathy & pre-diagnosis T2D | May be commonest lesion, up to 7 yr pre-diagnosis; T2D detectable 8–10 yr early | [p. 1563](?chapter=99#p1563), [p. 1565](?chapter=99#p1565) · 2025 |
-| SGLT-2 inhibitors | Avoid eGFR <25–30 (<30 text); empagliflozin 10–25, dapagliflozin 5–10, canagliflozin 100–300 mg/d | [p. 1578](?chapter=99#p1578), [p. 1580](?chapter=99#p1580) · 2024, 2023 |
-| Screen age >65 | All >65 yr q2–3 yr (FPG/A1C); yearly if high risk or prediabetes | [p. 1561](?chapter=99#p1561) · 2024 |
-| BP, statins, TG & aspirin | BP <140/90 (<130/80 high risk; DBP <70 may raise mortality); statins benefit 1–2 yr (may suit nearly all except end-stage); TG >500: fibrate/fish oil; secondary aspirin 75–162 mg/d | [p. 1571](?chapter=99#p1571), [p. 1572](?chapter=99#p1572) · 2024, 2020 |
-| Dementia & depression | ~2x dementia; 2x depression (up to 60% higher T2D risk) | [p. 1568](?chapter=99#p1568) · 2024 |
-| Basal insulin start | 0.1–0.2 U/kg/d (10–20 U/d); titrate 2–5 U q3–5d (7d long-acting) | [p. 1581](?chapter=99#p1581), [p. 1582](?chapter=99#p1582) · 2023 |
-| Diagnostic cutoffs | Diabetes: A1C ≥6.5%, FPG ≥126, 2-h ≥200 mg/dL; Prediabetes: 5.7%–6.4%, 100–125, 140–199 | [p. 1560](?chapter=99#p1560) · 2021 |
-| Intermediate health (≥3 illnesses, MCI/early dementia, ≥2 IADL) | A1C <8.0%, FPG 90–150, bedtime 100–180 mg/dL (insulin/SU/glinide: 7.5%–<8.0%, 100–150, 150–180) | [p. 1571](?chapter=99#p1571) |
-| T2D & risk multipliers | ~90% T2D; ~2x death, MI, stroke, ESRD (<40% 5-yr survival); ~10x amputation | [p. 1560](?chapter=99#p1560), [p. 1562](?chapter=99#p1562), [p. 1563](?chapter=99#p1563) |
-| DKD & neuropathy screen | eGFR <60 or albuminuria >30 mg/g (2 of 3 samples, 3–6 mo); 50%–70% older neuropathy; 10-g monofilament, 128-Hz tuning fork | [p. 1562](?chapter=99#p1562), [p. 1567](?chapter=99#p1567), [p. 1573](?chapter=99#p1573) |
-| A1C & weight targets | Lowest mortality A1C 6%–9% (check ≥2x/yr); 5%–7% loss (≤5%–10%) if BMI ≥25; avoid restricting if frail | [p. 1574](?chapter=99#p1574), [p. 1575](?chapter=99#p1575), [p. 1576](?chapter=99#p1576) |
-| Other noninsulin drugs | Linagliptin 5, sitagliptin 100 mg/d; liraglutide/semaglutide/dulaglutide: no renal adjust; avoid exenatide/lixisenatide <30, glyburide, TZD in HF, repaglinide+gemfibrozil | [p. 1577](?chapter=99#p1577), [p. 1580](?chapter=99#p1580) |
-| Insulin kinetics & TDD | Glargine U-100 20–>24 h, U-300 28–36 h, degludec >40 h; NPH peak 4–12 h; rapid 5–15 min (≤20 min postmeal); TDD 0.5–1.0 (T1D) to 1.0–2.0 U/kg (T2D) | [p. 1579](?chapter=99#p1579), [p. 1581](?chapter=99#p1581) |
-| Hypoglycemia thresholds | Symptoms 80–100 mg/dL (50–60 nondiabetic); ED visits nearly 3x at ≥75 yr; severe lows raise 5-yr mortality | [p. 1583](?chapter=99#p1583), [p. 1584](?chapter=99#p1584) |
+| Diagnosis & screening | Diabetes: A1C ≥6.5%, FPG ≥126, 2-h ≥200 mg/dL (prediabetes 5.7%–6.4%, 100–125, 140–199); screen >65 yr q2–3 yr (yearly if high risk) | [p. 1560](?chapter=99#p1560), [p. 1561](?chapter=99#p1561) · 2024, 2021 |
+| Health-status A1C targets | Good <7.5% (FPG 90–130), Interm <8.0% (90–150), Poor (end-stage, mod–severe dementia, ≥2 ADL, LTC) <8.5% (100–180); add 0.5% floor on insulin/SU/glinide | [p. 1571](?chapter=99#p1571) · 2026–2020 |
+| DPP & ADA exercise | DPP (>60 yr): 5%–7% weight loss cut 3-yr T2D >70%; ADA exercise ≥150 min/wk moderate aerobic ≥3 d (≤2 d off) + resistance ≥2×/wk | [p. 1565](?chapter=99#p1565), [p. 1574](?chapter=99#p1574) · 2026, 2025, 2024 |
+| BP, statins & renal cutoffs | BP <140/90 (<130/80 high risk; DBP <70 may ↑ mortality); statins benefit 1–2 yr; metformin contraindicated eGFR <30; SGLT-2 avoid <25–30 (<30 text; practice ≥20) | [p. 1571](?chapter=99#p1571), [p. 1577](?chapter=99#p1577), [p. 1580](?chapter=99#p1580) · 2026, 2024, 2023, 2020 |
+| Basal insulin & hospice | Start 0.1–0.2 U/kg/d (10–20 U/d), titrate 2–5 U q3–5d; ~2× dementia/depression (screen at diagnosis); retinopathy up to 7 yr pre-diagnosis; Stage B hospice 108–270 mg/dL | [p. 1563](?chapter=99#p1563), [p. 1568](?chapter=99#p1568), [p. 1581](?chapter=99#p1581), [p. 1586](?chapter=99#p1586) · 2026–2021 |
 
 <p class="section-sources">Sources: <a href="?chapter=99#p1560">Hazzard pp. 1560–1563</a> · <a href="?chapter=99#p1565">pp. 1565–1568</a> · <a href="?chapter=99#p1571">pp. 1571–1584</a> · <a href="?chapter=99#p1586">p. 1586</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-538cb2dab0c6ea72540a81e9,mcq-2d103bb25f66fd57f375f554,mcq-ab8aa14b6cb35dc299bb7f20,mcq-37b56e13ad45cb6e9d57eec9,mcq-2c6e1f31c4d665fa00c72e98,mcq-25bc482e2e15dfa244621080,mcq-05fcd2cc3d52e4ec75c5cf4b,mcq-00447e6d3dddf948ba023322,mcq-d3d6c26e0d495cd5b61653e7,mcq-803bd75b3c3a8ecbbb228d97,mcq-dfd19ed053a8fd2e83f6dd49,mcq-4521ba287fc28c4115f1d742,mcq-120672035ba2e91f922d8ff3,mcq-e8ffe5e4732e7d63293662ad,mcq-c2279ef45642c96c7994044f,mcq-f705217fdbb945bd5ee28a3c,mcq-fb7008659f533ecc9b813801,mcq-2d266bac558345e208370988,mcq-2816a676311ac49e2dafcfb5,mcq-f603c1f000f2b50035e3edce,mcq-2e8b0536cb4bfe34d45e5e24,mcq-404df6b6e3e250f64badb08a,mcq-8180581eed958ca16d78940c,mcq-e3682940da67f696841ee7d2,mcq-7df358e819f02b4a8d3dd0d7,mcq-56a18f5157de81e337b3769d,mcq-5e41e7a32048963dcee0a671,mcq-eab9b27c6d0193e1d23c6a83,mcq-90bbae3292be580263244c30,mcq-1b9947447ef263b529e44bd0,mcq-04182e576b08982e7e75a1af">Asked 31x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
 
-**איך מתרגמים את המעקב לביקור בקהילה.** משרד הבריאות מתאר ארבע דרכים לאבחון סוכרת. הן כוללות המוגלובין מסוכרר (HbA1c) של 6.5% ומעלה, גלוקוז בצום של שמונה שעות מ־126 מ״ג/ד״ל, שעתיים אחרי העמסת 75 גרם מ־200, או גלוקוז אקראי מ־200 עם תסמינים אופייניים או משבר. בבדיקת הרגליים האחות בודקת את העור ואת התחושה ומדריכה לגבי טיפול בכפות הרגליים. רופא עיניים בודק את קרקעית העין, ודיאטנית מתאימה תפריט ופעילות.
+**אבחון והיפוגליקמיה (משרד הבריאות):** אבחון ב־HbA1c ≥6.5%, צום ≥126, העמסת 75 ג׳ שעתיים ≥200 או אקראי ≥200 עם תסמינים. מתחת ל־**70 מ״ג/ד״ל** כשהמטופל ער ובולע בבטחה — **15 ג׳ פחמימה מהירה ובדיקה אחרי 15 דקות**; בהפרעת הכרה/בליעה — אפס דרך הפה ועזרה דחופה.
 
-**כשהתיאבון יורד או שהמטופל מחמיץ ארוחות.** מתאימים את זמני הארוחות ואת כמות הפחמימות לטיפול, בודקים ירידה לא רצויה במשקל וסיכון לאובדן שריר ומשלבים חלבון לאורך היום. כאשר הגלוקוז מתחת ל־70 מ״ג/ד״ל והאדם ער ויכול לבלוע בבטחה, ההנחיה היא בדרך כלל 15 גרם פחמימה מהירת ספיגה, בדיקה לאחר 15 דקות וחזרה על הטיפול אם הערך עדיין נמוך. בהפרעה בהכרה או בבליעה נמנעים ממתן דרך הפה ומזעיקים עזרה דחופה. אירועים חוזרים מצדיקים התאמה מחדש של התרופות והתזונה.
-
-<p class="section-sources">מקורות: <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/diabetes-type-2/">משרד הבריאות, סוכרת סוג 2 (09.10.2024)</a> · <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/nutrition-and-diabetes/">משרד הבריאות, תזונה וסוכרת בגיל המבוגר (24.11.2026)</a></p>
+<p class="section-sources">מקורות: <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/diabetes-type-2/">משרד הבריאות, סוכרת סוג 2 (09.10.2024)</a> · <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/nutrition-and-diabetes/">תזונה וסוכרת בגיל המבוגר (24.11.2026)</a></p>
 
 ## Test yourself
 
@@ -733,11 +701,7 @@ Past-exam questions linked to this chapter (31): [June 2026 Q6](?chapter=bank&q=
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
 <tbody>
-<tr><td>Slow type 1 (LADA)</td><td>Not specified</td><td>Slow onset shows low C-peptide; <strong>LADA</strong> carries GAD, insulin, zinc-transporter, or islet antibodies and needs early insulin (Ham's p. 451–452).</td></tr>
 <tr><td>Screening interval and OGTT</td><td>Screens every <strong>2 to 3 years</strong> (annual if high-risk) (p. 1561).</td><td>Screens <strong>yearly</strong>; up to <strong>30%</strong> have fasting glucose <strong>&lt;126 mg/dL</strong> with 2-h OGTT <strong>&gt;200 mg/dL</strong>, most with HbA1C <strong>&lt;7.0%</strong> (Ham's p. 452).</td></tr>
-<tr><td>Carbohydrate and weight loss</td><td>Not specified</td><td>Keep carbohydrate <strong>≥130 g/day</strong> (<strong>45%–65%</strong> of calories); pursue weight loss cautiously given links to higher mortality (Ham's p. 455).</td></tr>
-<tr><td>Metformin and iodinated contrast</td><td>Not specified</td><td>Hold before iodinated contrast at eGFR <strong>under 45</strong> (label spans <strong>30</strong> to above <strong>45</strong> or intra-arterial), rechecking eGFR first (Ham's p. 455).</td></tr>
-<tr><td>DPP-4 inhibitor precautions</td><td>Not specified</td><td>Do not combine DPP-4 inhibitors with GLP-1 agonists; watch for <strong>angioedema</strong> with ACE inhibitors and avoid <strong>saxagliptin</strong> (Ham's p. 455–456).</td></tr>
 </tbody>
 </table>
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Metformin pause around contrast imaging (From Ham's 8e, p. 455)</strong></p>

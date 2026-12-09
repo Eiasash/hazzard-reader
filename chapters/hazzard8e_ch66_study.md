@@ -514,13 +514,8 @@ Avoid unmonitored calorie restriction in frail or undernourished older adults. *
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
 <tbody>
-<tr><td>Comorbid GAD and depression</td><td>Not specified</td><td>Coexisting generalized anxiety symptoms in depressed older adults predict <strong>higher suicide risk</strong>, cognitive impairment, slower antidepressant response, and more discontinuation (Ham's p. 189)</td></tr>
-<tr><td>Nocturnal panic attacks</td><td>Not specified</td><td><strong>Nocturnal panic attacks</strong> occur during sleep and must be distinguished from obstructive sleep apnea or heart-failure dyspnea (Ham's p. 190)</td></tr>
-<tr><td>Homebound and late-onset agoraphobia</td><td>Not specified</td><td>Actively screen <strong>homebound</strong> older adults for agoraphobia; late-onset cases (&gt;65 years) involve panic less often and show no sex difference (Ham's p. 191)</td></tr>
 <tr><td>Most prevalent anxiety disorders</td><td>Estimates generalized anxiety disorder (~50%) ahead of specific phobia (~40%) (p. 1031)</td><td>Ranks <strong>specific phobia (4.7%)</strong> and <strong>social anxiety disorder (2.3%)</strong> as most prevalent anxiety disorders over age 65 (Ham's p. 192)</td></tr>
-<tr><td>Hoarding disorder prevalence</td><td>Not specified</td><td><strong>Hoarding disorder</strong> is a distinct diagnosis; prevalence rises 20% every 5 years from 2.12% overall to <strong>&gt;6% after age 70</strong> (Ham's pp. 193–194)</td></tr>
 <tr><td>Delayed-expression PTSD definition</td><td>Uses "delayed posttraumatic stress disorder (PTSD)" for late-life reemergence of quiescent symptoms (p. 1033)</td><td>Defines <strong>delayed-expression posttraumatic stress disorder</strong> as full criteria met &gt;6 months after trauma (Ham's p. 194)</td></tr>
-<tr><td>Duloxetine and venlafaxine risks</td><td>Not specified</td><td>In older adults, <strong>duloxetine increases falls</strong>, and venlafaxine extended-release causes hypertension or orthostatic hypotension, particularly above <strong>225 mg/day</strong> (Ham's p. 197)</td></tr>
 </tbody>
 </table>
 </div>

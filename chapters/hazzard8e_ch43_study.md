@@ -450,10 +450,7 @@ Community exercise (64 RCTs) | 23% | p. 638
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
 <tbody>
 <tr><td>Fall incidence and mortality</td><td>Prospective community incidence <strong>32% to 40%</strong> at age <strong>65+</strong> (p. 633)</td><td>About <strong>25%</strong> yearly falls, one-third with mobility problems, and up to <strong>20%–25%</strong> mortality after injurious falls like hip fracture (Ham's p. 269)</td></tr>
-<tr><td>Fall timing and clues</td><td>Not specified</td><td>Standing: orthostasis; night: urgency or neuropathy; syncope: arrhythmia or autonomic failure; new unsteadiness or cognitive change: subdural hematoma or normal-pressure hydrocephalus; metformin causes vitamin B12 neuropathy (Ham's p. 270)</td></tr>
-<tr><td>Orthostatic BP and cognition</td><td>Not specified</td><td>Take orthostatic blood pressure and perform a brief cognitive screen in every faller, even without symptoms (Ham's p. 270)</td></tr>
 <tr><td>TUG and gait speed</td><td>TUG predictive value limited; no cut-point recommended (p. 637)</td><td>High risk at Timed Up and Go over <strong>12 s</strong> or gait speed below <strong>0.6 m/s</strong> over <strong>4 m</strong> (Ham's p. 272)</td></tr>
-<tr><td>Vision referral and toileting</td><td>Not specified</td><td>Refer corrected visual acuity worse than <strong>20/40</strong>; prompt daytime toileting every <strong>2–3 hours</strong> in care facilities (Ham's p. 274)</td></tr>
 </tbody>
 </table>
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Fall-timing clues and bedside screens (From Ham's 8e, p. 270)</strong></p>

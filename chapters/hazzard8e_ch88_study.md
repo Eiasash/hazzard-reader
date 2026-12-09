@@ -544,21 +544,3 @@ Related organ-specific oncology past-exam questions:
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
-<h3 id="hams-ch41">Ham's chapter 41: Geriatric Oncology</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Surgical frailty outcomes</td><td>Not specified</td><td>Meta-analysis (over <strong>70</strong> studies): frail surgical cancer patients had <strong>threefold</strong> higher 30-day mortality and twofold higher facility discharge, length of stay, and complications (Ham's p. 430).</td></tr>
-<tr><td>Frailty and treatment tolerance</td><td>Not specified</td><td>Frail patients are nearly <strong>five times</strong> more likely to tolerate treatment poorly; fit women aged <strong>65</strong> or older had threefold lower breast-cancer mortality (Ham's p. 430).</td></tr>
-<tr><td>Performance status cutoffs</td><td>Not specified</td><td>Good status: Eastern Cooperative Oncology Group score <strong>&lt;2</strong> (0–5) or Karnofsky score <strong>≥80</strong> (0–100); both are subjective and miss comorbidity and cognition (Ham's p. 430–431).</td></tr>
-<tr><td>Geriatric oncology triage</td><td>Not specified</td><td>Age <strong>&gt;70</strong>: Vulnerable Elders Survey 13 <strong>&lt;3</strong> triggers gait, cognition, and syndrome screening; <strong>≥3</strong> triggers comprehensive geriatric assessment for dose modification and supportive interventions (Ham's p. 431).</td></tr>
-<tr><td>Prostate-specific antigen screening</td><td>Not specified</td><td>Annual screening for <strong>6 years</strong> (ages 55–74) did not lower prostate-cancer mortality at <strong>15 years</strong>; <strong>30%–40%</strong> of positive tests are false and <strong>40%–60%</strong> overdiagnosed (Ham's p. 431).</td></tr>
-<tr><td>Comorbidity impact and grading</td><td>Not specified</td><td>Diabetes raises overall mortality and cancer recurrence; cardiovascular disease raises mortality during neoadjuvant prostate hormonal therapy; grade via <strong>Charlson</strong> or <strong>Cumulative Illness Rating Scale (CIRS)</strong> (Ham's p. 432).</td></tr>
-<tr><td>Adjuvant therapy life expectancy</td><td>Not specified</td><td>Offers limited benefit when predicted life expectancy is shorter than expected recurrence time (Ham's p. 432).</td></tr>
-</tbody>
-</table>
-</div>

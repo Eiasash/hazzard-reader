@@ -331,19 +331,3 @@ Past-exam questions linked to this chapter (8):
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
-<h3 id="hams-ch55">Ham's chapter 55: Pulmonary Disease</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Spirometry and chest radiograph</td><td>Not specified</td><td>Valid spirometry requires at least a <strong>6-second</strong> exhalation, repeated yearly in chronic lung disease; older lungs appear more lucent with flatter diaphragms on plain radiograph (Ham's p. 601).</td></tr>
-<tr><td>Rhinosinusitis timeline and polyps</td><td>Not specified</td><td>Acute under <strong>4 weeks</strong>, subacute at <strong>4–12 weeks</strong>, and chronic beyond <strong>12 weeks</strong>; <strong>60%</strong> of patients with polyps also have asthma (Ham's p. 603).</td></tr>
-<tr><td>Rhinitis and rhinosinusitis therapy</td><td>Not specified</td><td>Reserve rhinosinusitis antibiotics for symptoms beyond <strong>7 days</strong> or worsening; treat allergic rhinitis with intranasal steroids and second-generation antihistamines (Ham's p. 604).</td></tr>
-<tr><td>Interstitial lung disease</td><td>Not specified</td><td>Diagnosis peaks at <strong>80–84</strong>; after age <strong>70</strong>, causes include idiopathic pulmonary fibrosis (&gt;<strong>30%</strong>), connective-tissue disease (<strong>25%</strong>), and hypersensitivity pneumonitis (<strong>15%</strong>); clubbing occurs in <strong>45%–75%</strong>, and coexisting COPD can normalize lung volumes (Ham's p. 609).</td></tr>
-<tr><td>Wells score and D-dimer</td><td>Not specified</td><td>Use age-adjusted D-dimer in older outpatients. Wells pulmonary embolism points: clinical deep vein thrombosis or top diagnosis (<strong>3</strong>), heart rate &gt;<strong>100</strong> / <strong>3-day</strong> immobilization or surgery within <strong>4 weeks</strong> / prior thrombosis (<strong>1.5</strong> each), hemoptysis / cancer (<strong>1</strong> each); high &gt;<strong>6</strong>, low &lt;<strong>2</strong> (Ham's p. 610).</td></tr>
-</tbody>
-</table>
-</div>
