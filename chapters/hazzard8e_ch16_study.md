@@ -392,7 +392,7 @@ Ethical questions arise daily in NH care, not only at the end of life. Everyday 
 
 ### Outbreak preparedness priorities
 
-The **coronavirus disease 2019 (`COVID-19`)** pandemic exposed widespread NH vulnerability. Facilities faced high resident and staff mortality alongside shortages of personal protective equipment (`PPE`) and testing. Staffing crises worsened under minimum 14-day exposure quarantines. Eight priorities guide future outbreak preparedness:
+The **coronavirus disease 2019 (`COVID-19`)** pandemic exposed widespread NH vulnerability. Facilities faced high resident and staff mortality alongside shortages of personal protective equipment (`PPE`) and testing. During the early pandemic (2020–2021), staffing crises worsened when staff with positive viral tests or close exposure had to undergo minimum 14-day work quarantines. Eight priorities guide future outbreak preparedness:
 
 - **Infection prevention:** Strengthen infection-control education and require a dedicated infection preventionist in every facility.
 - **Telemedicine:** Expand remote care for routine visits, acute evaluations, team coordination, and family discussions.
@@ -431,13 +431,13 @@ The **coronavirus disease 2019 (`COVID-19`)** pandemic exposed widespread NH vul
 | Within 24–48 h | Start oseltamivir/zanamivir in suspected influenza outbreak | — |
 | q10 yr (q5 yr if prone); TIG 250–500 U | Tetanus booster; unimmunized: toxoid + TIG, repeat 4–6 wk, 6–12 mo | — |
 | Isoniazid 300 mg/day × 9–12 mo | Latent TB conversion prophylaxis in high-risk residents | — |
-| Temp >38.1 °C (≈ 38.1 °C, calculated); SpO2 <90% | INTERACT respiratory alert for immediate clinician notification | — |
+| Temp >38.1 °C (100.5 °F); SpO2 <90% | INTERACT respiratory alert for immediate clinician notification | — |
 | HR >100 or <50/min; RR >28 or <10/min | INTERACT respiratory alert for immediate clinician notification | — |
 | SBP <90 or >200 mm Hg | INTERACT respiratory alert for immediate clinician notification | — |
 | Glucose <70 or >300 mg/dL | INTERACT alert (≈ <3.9 or >16.7 mmol/L, calculated); unable to eat/drink | — |
 | WBC >14,000/µL; neutrophils >90% | INTERACT CBC threshold for immediate clinician notification | — |
 | Vitals q4–8 h | Onsite monitoring interval during INTERACT respiratory care | — |
-| ≥14 days | Minimum staff quarantine after COVID-19 test or exposure | — |
+| ≥14 days (early COVID-19 pandemic) | Book-era nursing-home staff work quarantine after a positive viral test or close exposure (historical context, not current policy) | — |
 
 <p class="section-sources">Sources: <a href="?chapter=16#p221">Hazzard pp. 221–235</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f236daa600ddb2c31e2d699f,mcq-911d970243b87dbe2fe1c675,mcq-1bbe7663ed422d20fc60e429,mcq-ff5dff1131122d86e4378271,mcq-a02930b506592f438ff8cb02,mcq-3743629a1b555477421d2cd9,mcq-4b44b39c5b0c8af6453401f9,mcq-971cda5e21170c33b0d0b53a,mcq-693f1143542d4d4e9cf87a06,mcq-fb612354b8ab97a21a687655,mcq-ddef9cf1f78256b78075c984,mcq-f5025ceee46f239e675bf3b4,mcq-e67fa2aa6374604736fbf3dd,mcq-914ae4da60a23fa3609f9656,mcq-9af80dd50d3021366172470f,mcq-f7cdd68518d6671b51791c12,mcq-64017e896e68192670a11fe2,mcq-08f6970a2d4d053f15197beb">Asked 18x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

@@ -111,7 +111,7 @@ Disclose the diagnosis honestly using the term "Alzheimer disease." **AChEIs** a
 | **Donepezil** | Mild–severe AD: 5→10 mg/d (23 mg severe after 3 mo) | Bradycardia, AV block, syncope, insomnia, nausea; never crush 23 mg |
 | **Galantamine** | Mild–mod AD: IR 4–12 mg BID or ER 8–24 mg/d | With meals; max **16 mg** if CrCl 9–59 mL/min; avoid <9 |
 | **Rivastigmine** | Oral 1.5–6 mg BID; patch 4.6→9.5→13.3 mg/24 h (mild–severe) | <6 mg oral → 4.6 patch; 6–12 mg → 9.5 patch |
-| **Memantine** | Mod–severe AD: 10 mg BID or 28 mg ER/d (NMDA antagonist) | Headache, dizziness, confusion; CrCl 5–29 cap **5 mg BID / 14 mg ER**; combo not superior to monotherapy; first-line if AChEI intolerant |
+| **Memantine** | Mod–severe AD: IR 10 mg BID or ER 28 mg/d (NMDA antagonist) | Headache, dizziness, confusion; CrCl **5–29 mL/min** cap **IR 5 mg BID / ER 14 mg/d**; combo not superior to monotherapy; first-line if AChEI intolerant |
 
 **Anti-amyloid antibodies** (confirm amyloid + *APOE* ε4 genotyping; serial MRIs; avoid on anticoagulants or high microbleeds): **lecanemab** slowed 18-mo CDR-SB by **0.45 pts** (ARIA-E 12.6% vs 1.7%, infusion reactions 26.4%); **donanemab** slowed 76-wk iADRS by **22.3%** / 2.92 pts (ARIA-E 24.0% vs 2.1%); aducanumab was discontinued in 2024.
 
@@ -148,7 +148,7 @@ Advanced dementia (GDS 7) brings minimal speech, inability to walk or recognize 
 | MCI vs dementia | MCI: approximately 12% to 15% progress each year to AD or other dementia; NIA-AA dementia ≥2 of 5 domains impairing function (DSM-5 ≥1) | [p. 907](?chapter=59#p907), [p. 895](?chapter=59#p895) · 2026, 2021 |
 | AA 2024 & VasCog-2 | AA Stage 2 (decline, expected scores) vs Stage 3 (impaired), both independent; VasCog-2: ≥2 non-brainstem lacunes or Fazekas 2–3 (MCI 1–2 SD, dementia ≥2 SD) | AA 2024; VasCog-2 2025 · 2026 |
 | Modifiable risk & BP | ~45% across 14 factors (2024; hearing loss 7% tied with LDL); SPRINT-MIND: systolic goal 120 mm Hg versus 140 mm Hg gave a 19% reduction in incident MCI | [p. 915](?chapter=59#p915); Lancet 2024 · 2026, 2025, 2023 |
-| Donepezil & memantine | Donepezil 5→10 mg/d (23 mg severe; never crush); memantine 10 mg BID / 28 mg ER (CrCl 5–29: 5 mg BID / 14 mg ER; headache; combo not superior) | [p. 911](?chapter=59#p911), [p. 913](?chapter=59#p913) · 2026–2020 |
+| Donepezil & memantine | Donepezil 5→10 mg/d (23 mg severe; never crush); memantine IR 10 mg BID / ER 28 mg/d (CrCl 5–29 mL/min: IR 5 mg BID / ER 14 mg/d; headache; combo not superior) | [p. 911](?chapter=59#p911), [p. 913](?chapter=59#p913) · 2026–2020 |
 | Lecanemab & familial AD | Lecanemab slowed 18-mo CDR-SB 0.45 pts (ARIA-E 12.6%, ARIA-H 17.3%); familial AD (<65 yr) 1%–5% (*PSEN1* 78%, *APP* chr 21 ~18%, *PSEN2* ~4%); >95% late-onset | [p. 897](?chapter=59#p897), [p. 898](?chapter=59#p898); Clarity AD 2023 · 2025–2022 |
 | 6-mo hospice & advanced | FAST ≥7c + ≥1 past-year event (aspiration pneumonia, pyelonephritis, sepsis, ≥2 stage 3–4 ulcers, recurrent fever, or tube-fed >10% loss / albumin <2.5 g/dL); eating problems 86%, pneumonia 41%, median survival 1.3 yr | Mitchell NEJM 2015 · 2024, 2022, 2020 |
 
@@ -364,7 +364,7 @@ Not the book: [Reisberg 1988](https://pubmed.ncbi.nlm.nih.gov/3249767/) (*Psycho
 
 <details class="study-self-check" data-check-key="59s:recall-13"><summary>What are the renal dosing limits for galantamine and memantine, and how is oral rivastigmine converted to the transdermal patch?</summary>
 
-<strong>Galantamine ≤16 mg/d (CrCl 9–59 mL/min, avoid &lt;9); memantine 5 mg BID or 14 mg/d ER (CrCl 5–29)</strong>; rivastigmine &lt;6→4.6, 6–12→9.5 mg/24h patch. (<a href="?chapter=59#p912">p. 912</a>)
+<strong>Galantamine ≤16 mg/d (CrCl 9–59 mL/min, avoid &lt;9); memantine IR 5 mg BID or ER 14 mg/d (CrCl 5–29 mL/min)</strong>; rivastigmine &lt;6→4.6, 6–12→9.5 mg/24h patch. (<a href="?chapter=59#p912">pp. 912–914</a>)
 
 </details>
 

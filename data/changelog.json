@@ -2,19 +2,30 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v596",
+      "version": "v597",
       "date": "2026-12-10",
       "changes": ["Crossed-out answers, searches and enlarged tables reopen where you left them; chapter and flashcard lists show fewer redundant choices."]
     },
     {
+      "version": "v596",
+      "date": "2026-12-09",
+      "changes": [
+        "Content fixes from the full audit: book qualifiers restored on 23 cards (valve prophylaxis with current practice, haloperidol repeat dosing, Parkinson freezing, diabetes A1C ranges, CKD stages, units and more)."
+      ]
+    },
+    {
       "version": "v595",
       "date": "2026-12-09",
-      "changes": ["Chapters is simpler, and Today and questions linked from a chapter reopen where you left off."]
+      "changes": [
+        "Chapters is simpler, and Today and questions linked from a chapter reopen where you left off."
+      ]
     },
     {
       "version": "v594",
       "date": "2026-12-09",
-      "changes": ["Weak spots resumes your practice, Medicines has an A–Z rail, and the guide matches your theme."]
+      "changes": [
+        "Weak spots resumes your practice, Medicines has an A–Z rail, and the guide matches your theme."
+      ]
     },
     {
       "version": "v593",

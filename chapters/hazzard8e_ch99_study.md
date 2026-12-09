@@ -216,7 +216,7 @@ Geriatric diabetes care coordinates primary care, nurses, dietitians, pharmacist
 
 ### Stratifying glycemic targets by overall health
 
-Chronological age poorly predicts benefit because over half of adults older than 75 remain relatively healthy. An otherwise healthy 75-year-old woman may have 15 or more years of remaining life expectancy. Hazzard uses a three-tier framework adding a **0.5% lower A1C floor** on drugs that may cause hypoglycemia (insulin, sulfonylureas, or glinides).
+Chronological age poorly predicts benefit because over half of adults older than 75 remain relatively healthy. An otherwise healthy 75-year-old woman may have 15 or more years of remaining life expectancy. Hazzard uses a three-tier framework that pairs ceilings with lower A1C boundaries (**7.0%–<7.5%**, **7.5%–<8.0%**, and **8.0%–<8.5%**) on drugs that may cause hypoglycemia (insulin, sulfonylureas, or glinides).
 
 ![Figure 99-7: More than half of adults older than 75 with diabetes remain relatively healthy (p. 1570)](hazzard8e_ch99_figure99-7.webp)
 
@@ -249,7 +249,7 @@ Comorbidities, cognition, and daily function determine the tier. **Poor health**
 **How to read Hazzard glycemic targets by tier and drug class (Table 99-6)**
 
 - **Upper A1C ceilings (step by 0.5%):** Good **<7.5%**, Intermediate **<8.0%**, Poor **<8.5%** (~200 mg/dL average; looser risks glycosuria, dehydration, and poor wound healing).
-- **Lower A1C floor rule:** when taking **insulin, sulfonylurea, or glinide**, add a **0.5% lower floor** (**≥7.0%**, **≥7.5%**, **≥8.0%**) and raise bedtime targets to prevent hypoglycemia; no lower floor is needed on non-hypoglycemic drugs (e.g., metformin, SGLT2i).
+- **Lower A1C boundary rule:** when taking **insulin, sulfonylurea, or glinide**, target paired ranges — Good **7.0%–<7.5%**, Intermediate **7.5%–<8.0%**, Poor **8.0%–<8.5%** — and raise bedtime targets to prevent hypoglycemia; no lower boundary is set on low-hypoglycemia-risk drugs (e.g., metformin, SGLT2i).
 
 All glucose values in the table above are in mg/dL, and shared decision-making may move individualized goals lower or higher. An **A1C of 8.5%** averages roughly 200 mg/dL, and looser targets may cause glycosuria, dehydration, hyperglycemic crisis, and poor wound healing. An independent 71-year-old on basal insulin at A1C 7.4% fits Good Health without added mealtime insulin. A nursing-home resident on empagliflozin at A1C 8.1% meets Poor Health without hypoglycemia-risk drugs.
 
@@ -525,7 +525,7 @@ Near end of life, strict A1C, blood pressure, and lipid targets lose benefit, an
 **How to read end-of-life diabetes prognosis stages (A–D; Table 99-16)**
 
 - **Stage A (years) & Stage B (months):** review time-to-benefit of preventive drugs (A), then simplify antiglycemic regimens and relax diets (B) — **never stop all treatment at a months prognosis**.
-- **Stage C (weeks) & Stage D (days):** relax targets (108–270 mg/dL comfort range, avoiding **≥350 mg/dL** symptoms) and stop long-acting sulfonylureas (C); in final days (D), stop pills/GLP-1s and monitoring on diet/metformin, while **always continuing basal insulin in T1D**.
+- **Across stages (comfort range):** Diabetes UK panel target **108–270 mg/dL** (6–15 mmol/L), avoiding hypoglycemia and **≥350 mg/dL** symptoms. **Stage C (weeks) & Stage D (days):** relax targets with caregivers and stop long-acting sulfonylureas (C); in final days (D), stop pills/GLP-1s and monitoring on diet/metformin, while **always continuing basal insulin in T1D**.
 
 If stopping insulin in Stage D, use daily urinalysis and give 6 units rapid-acting insulin above 360 mg/dL. Continuing insulin is mandatory in T1D. Cut prior dose 25% as morning glargine and adjust 10%–20% outside 144–360 mg/dL. Never stop all treatment at a **months prognosis** (Stage B); simplify drugs and relax diets.
 
@@ -543,11 +543,11 @@ If stopping insulin in Stage D, use daily urinalysis and give 6 units rapid-acti
 
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
-| Diagnosis & screening | Diabetes: A1C ≥6.5%, FPG ≥126, 2-h ≥200 mg/dL (prediabetes 5.7%–6.4%, 100–125, 140–199); screen >65 yr q2–3 yr (yearly if high risk) | [p. 1560](?chapter=99#p1560), [p. 1561](?chapter=99#p1561) · 2024, 2021 |
-| Health-status A1C targets | Good <7.5% (FPG 90–130), Interm <8.0% (90–150), Poor (end-stage, mod–severe dementia, ≥2 ADL, LTC) <8.5% (100–180); add 0.5% floor on insulin/SU/glinide | [p. 1571](?chapter=99#p1571) · 2026–2020 |
+| Diagnosis & screening | Diabetes: A1C ≥6.5%, FPG ≥126, 2-h ≥200 mg/dL (prediabetes 5.7%–6.4%, 100–125, 140–199); screen >65 yr q2–3 yr (yearly if high risk); ~2× dementia/depression (screen at diagnosis); retinopathy up to 7 yr pre-diagnosis | [p. 1560](?chapter=99#p1560), [p. 1561](?chapter=99#p1561), [p. 1563](?chapter=99#p1563), [p. 1568](?chapter=99#p1568) · 2026, 2024, 2021 |
+| Health-status A1C targets | Low-hypo drugs: Good <7.5% (FPG 90–130), Interm <8.0% (90–150), Poor (end-stage, mod–severe dementia, ≥2 ADL, LTC) <8.5% (100–180). On insulin/SU/glinide: Good 7.0%–<7.5%, Interm 7.5%–<8.0%, Poor 8.0%–<8.5% | [p. 1571](?chapter=99#p1571) · 2026–2020 |
 | DPP & ADA exercise | DPP (>60 yr): 5%–7% weight loss cut 3-yr T2D >70%; ADA exercise ≥150 min/wk moderate aerobic ≥3 d (≤2 d off) + resistance ≥2×/wk | [p. 1565](?chapter=99#p1565), [p. 1574](?chapter=99#p1574) · 2026, 2025, 2024 |
 | BP, statins & renal cutoffs | BP <140/90 (<130/80 high risk; DBP <70 may ↑ mortality); statins benefit 1–2 yr; metformin contraindicated eGFR <30; SGLT-2 avoid <25–30 (<30 text; practice ≥20) | [p. 1571](?chapter=99#p1571), [p. 1577](?chapter=99#p1577), [p. 1580](?chapter=99#p1580) · 2026, 2024, 2023, 2020 |
-| Basal insulin & hospice | Start 0.1–0.2 U/kg/d (10–20 U/d), titrate 2–5 U q3–5d; ~2× dementia/depression (screen at diagnosis); retinopathy up to 7 yr pre-diagnosis; Stage B hospice 108–270 mg/dL | [p. 1563](?chapter=99#p1563), [p. 1568](?chapter=99#p1568), [p. 1581](?chapter=99#p1581), [p. 1586](?chapter=99#p1586) · 2026–2021 |
+| Basal insulin & end-of-life care | Basal insulin: start 0.1–0.2 U/kg/d (10–20 U/d), titrate 2–5 U q3–5d. End-of-life glucose target: 108–270 mg/dL (6–15 mmol/L) across stages (avoid ≥350 mg/dL symptoms); Stage B (months): simplify regimens and relax diet | [p. 1581](?chapter=99#p1581), [p. 1586](?chapter=99#p1586) · 2026–2021 |
 | SGLT-2i ketoacidosis & prandial swap | SGLT-2i causes postoperative ketoacidosis (not hypomagnesemia); swap low-dose mealtime insulin for sitagliptin at goal | [p. 1578](?chapter=99#p1578), [p. 1581](?chapter=99#p1581) · 2026–2020 |
 
 <p class="section-sources">Sources: <a href="?chapter=99#p1560">Hazzard pp. 1560–1563</a> · <a href="?chapter=99#p1565">pp. 1565–1568</a> · <a href="?chapter=99#p1571">pp. 1571–1584</a> · <a href="?chapter=99#p1586">p. 1586</a></p>
@@ -637,7 +637,7 @@ If stopping insulin in Stage D, use daily urinalysis and give 6 units rapid-acti
 
 <details class="study-self-check" data-check-key="99s:recall-3"><summary>Which guideline provides Hazzard's Good, Intermediate, and Poor health glycemic framework, and what are the A1C ceilings and floors?</summary>
 
-<strong>2019 Endocrine Society</strong>: A1C &lt;7.5% (Good), &lt;8.0% (Intermediate), &lt;8.5% (Poor); add 0.5% floors (7.0%, 7.5%, 8.0%) on insulin, sulfonylureas, or glinides to prevent hypoglycemia. (<a href="?chapter=99#p1570">p. 1570</a>)
+<strong>2019 Endocrine Society</strong>: A1C &lt;7.5% (Good), &lt;8.0% (Intermediate), &lt;8.5% (Poor); on insulin, sulfonylureas, or glinides use paired ranges 7.0%–&lt;7.5% (Good), 7.5%–&lt;8.0% (Intermediate), and 8.0%–&lt;8.5% (Poor) to prevent hypoglycemia. (<a href="?chapter=99#p1571">p. 1571</a>)
 
 </details>
 
@@ -709,7 +709,7 @@ If stopping insulin in Stage D, use daily urinalysis and give 6 units rapid-acti
 
 <details class="study-self-check" data-check-key="99s:recall-15"><summary>What distinguishes HHS from DKA in older adults, and what is the management approach for end-of-life Stage B (months prognosis)?</summary>
 
-<strong>HHS: severe volume depletion, hyperosmolality, renal insufficiency without ketoacidosis</strong> (treat fluids/sodium, precipitant, insulin); Stage B simplifies regimens and relaxes diet (108–270 mg/dL) for comfort. (<a href="?chapter=99#p1585">p. 1585</a>)
+<strong>HHS: severe volume depletion, hyperosmolality, renal insufficiency without ketoacidosis</strong> (treat fluids/sodium, precipitant, insulin); Stage B (months) simplifies regimens and relaxes diet (panel end-of-life glucose target across stages is 108–270 mg/dL). (<a href="?chapter=99#p1585">pp. 1585–1586</a>)
 
 </details>
 

@@ -134,7 +134,7 @@ Hazzard reviewed 41 studies (2,541 symptomatic patients) comparing noninvasive c
 | **Noncontrast MRA** | 88% (82%–92%) / 84% (76%–97%) | 5.5 / 0.14 |
 | **Computed tomographic angiography (CTA)** | 77% (68%–84%) / 95% (91%–97%) | 15 / 0.24 |
 
-Noncontrast MRA and DUS both have **84%** specificity. Relying on MRA alone risks inappropriate surgery in up to 1 in 7 patients. Hazzard notes that noninvasive tests alone cannot justify endarterectomy, so patients often need intra-arterial angiography.
+Noncontrast MRA and DUS both have **84%** specificity. Relying on MRA alone risks inappropriate surgery in up to 1 in 7 patients. Hazzard notes that noninvasive tests alone cannot justify endarterectomy, so patients often need intra-arterial angiography when surgery is contemplated.
 
 ```chart
 type: bar
@@ -254,7 +254,7 @@ Never assume group identity predicts individual wishes. Provide literacy- and la
 | 5 years | Maximum Dying Patient Act document validity before renewal | 2021 |
 | ≥18 years | Minimum age for Medical-only EPOA (Form D) | — |
 | ≤5 min | Typical time per ACP step across 4 steps | — |
-| 70%–99% | Symptomatic carotid stenosis cutoff needing confirmatory angiography | — |
+| 70%–99% | Symptomatic carotid stenosis surgical range; confirm (book: intra-arterial angiography) only if endarterectomy would be considered and change management | — |
 | 89% / 84% | Carotid DUS sensitivity / specificity (+LR 5.6, −LR 0.13) | — |
 | 95% / 93% | Contrast-enhanced MRA sensitivity / specificity (+LR 13, −LR 0.06) | — |
 | 77% / 95% | Carotid CTA sensitivity / specificity (+LR 15, −LR 0.24) | — |
