@@ -329,6 +329,7 @@ window.HazzardMCQ = (() => {
     dispatchEvent(new Event('hazzard-bad-change'));
   });
   function logAction(q,kind='answer',eventId=crypto.randomUUID(),at=Date.now()){
+    if(kind==='answer'&&!eventId.includes(':'))eventId='outside:'+eventId;
     try{const before=currentAnswers(rawValue(KEY,validStore,()=>({version:1,answers:{}})).answers)[currentId(q.id)];return {id:currentId(q.id),entry:[Math.floor(at/60000),'u',kind==='answer'&&!(before?.checked===true&&Number.isInteger(before.selected))?1:0,eventId,kind,false]};}catch{return null;}
   }
   function appendLog(action){
@@ -1341,13 +1342,17 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
   }
   let initialReloadURL=performance.getEntriesByType('navigation')[0]?.type==='reload'?location.href:null;
   let mockStatus='all',mockTiming='untimed';
-  function todayQuestions(items,batch){
+  function todayQuestions(items,batch,session=history.state?.todaySession){
     const byId=new Map(items.map(q=>[currentId(q.id),q]));
     const answers=currentAnswers(rawValue(KEY,validStore,()=>({version:1,answers:{}})).answers);
     const flagged=readBad().items;
     const available=q=>q&&!q.retired&&!retired(q.id)&&!flagged[currentId(q.id)]?.bad&&!excluded(q.id)&&!standoutHidden(q.id);
     const fullDue=HazzardReview.catalogDue(items),alreadyDue=new Set(fullDue.map(currentId));
     const attempted=new Set(),ownedNew=new Set(),ownedDue=new Set(),outside=new Set();
+    // v559 used plain UUIDs. Match those attempts to answers saved in that day's Today session.
+    const oldSession=session?.day===batch.day?session:null;
+    const oldNew=new Set((oldSession?.newIds||[]).map(currentId));
+    const matchesMinute=(answer,minute)=>answer?.checked&&Math.floor(answer.at/60000)===minute;
     const log=rawValue(LOG_KEY,validLog,emptyLog);
     for(const [rawId,entries] of Object.entries(log.items)){
       const id=currentId(rawId);
@@ -1357,6 +1362,8 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
         if(HazzardReview.day(entry[0]*60000)!==batch.day)continue;
         if(entry[3].startsWith('today:new:'))ownedNew.add(id);
         else if(entry[3].startsWith('today:review:'))ownedDue.add(id);
+        else if(oldSession&&!entry[3].includes(':')&&oldNew.has(id)&&matchesMinute(oldSession.answers?.[rawId]||oldSession.answers?.[id],entry[0]))ownedNew.add(id);
+        else if(oldSession&&!entry[3].includes(':')&&matchesMinute(batch.answers[id],entry[0]))ownedDue.add(id);
         else outside.add(id);
       }
     }
@@ -1374,14 +1381,14 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     });
     return {byId,answers,available,candidates,quota:batch.extra?0:Math.max(0,10-ownedNew.size),ownedNew:batch.extra?new Set():ownedNew,ownedDue:completedDue,outside,answered,dueIds,pendingDue};
   }
-  function todaySummary(items){
-    const batch=HazzardReview.todayBatch(items),daily=todayQuestions(items,batch);
+  function todaySummary(items,session=history.state?.todaySession){
+    const batch=HazzardReview.todayBatch(items),daily=todayQuestions(items,batch,session);
     const left=daily.pendingDue.length+Math.min(daily.quota,daily.candidates.length);
     const mistakeIds=HazzardReview.todaysMistakes(items);
     const missedPast=mistakeIds.filter(id=>daily.byId.get(currentId(id))?.kind==='past').length;
     return {left,answered:daily.answered,outsideAnswered:daily.outside.size,mistakeIds,missedPast,missedBook:mistakeIds.length-missedPast};
   }
-  function todayLeft(items){return todaySummary(items).left;}
+  function todayLeft(items,session){return todaySummary(items,session).left;}
   function mount({chapter,viewport,readerScroll,onShow,onNotes,onHeader,openImage,readOnlyChapter=false}){
     // The outgoing reader already saved its position. Layout and focus during a reload
     // may move the scroller before the restored question is ready.

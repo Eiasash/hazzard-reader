@@ -5517,7 +5517,8 @@ async function refreshReview(){
   try{
     const [items]=await Promise.all([HazzardStudyHome.catalog(),HazzardMCQ.loadAliases()]);
     if(generation!==reviewRefresh)return;
-    daily=HazzardMCQ.todaySummary(items);left=daily.left;
+    const session=history.state?.todaySession||savedTodayVisit()?.state.todaySession;
+    daily=HazzardMCQ.todaySummary(items,session);left=daily.left;
   }catch{if(generation!==reviewRefresh)return;}
   const done=left===0;
   const label=left===null?'Questions could not load':done?'Done for today ✓':left+(left===1?' question left':' questions left');
