@@ -2,7 +2,7 @@
 window.HazzardChapterContent=(()=>{
 // Prose decorators create HTML controls. Vector graphics, formulas and their
 // source blocks own their own text and must never receive those controls.
-const nonProse='svg,math,pre,code,script,style,textarea,template';
+const nonProse='svg,math,pre,script,style,textarea,template';
 function isProseNode(node){
   const el=node?.nodeType===1?node:node?.parentElement;
   return el?.namespaceURI==='http://www.w3.org/1999/xhtml'&&!el.closest(nonProse);
