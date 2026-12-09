@@ -149,9 +149,12 @@ window.HazzardCram = (() => {
       if (host.dataset.cramDecorated === '1') return;
       host.dataset.cramDecorated = '1';
       for (const el of roots) {
-        window.HazzardStudyPage?.linkifyCitations?.(el, chapter, {allowCram: true});
-        window.HazzardChapterContent?.wrapInlineCitations?.(el,{studySources:true});
-        if(el.matches('.cram-numbers')){HazzardReading.limitBold(el);HazzardReading.sourceSections(el);for(const list of [...el.querySelectorAll('ul,ol')])HazzardReading.tableFor(list,chapter==='law');}
+        if(el.matches('.cram-numbers')){
+          window.HazzardStudyPage?.linkifyCitations?.(el, chapter, {allowCram: true});
+          window.HazzardChapterContent?.wrapInlineCitations?.(el,{studySources:true});
+          HazzardReading.limitBold(el);HazzardReading.sourceSections(el);
+          for(const list of [...el.querySelectorAll('ul,ol')])HazzardReading.tableFor(list,chapter==='law');
+        }
         window.HazzardStudyPage?.decorateAbbreviations?.(el, chapter, {allowMetadata: true});
       }
     };
@@ -273,6 +276,7 @@ window.HazzardCram = (() => {
         slot.append(numbers);
         window.HazzardStudyPage?.linkifyCitations?.(numbers, 'law', {allowCram: true});
         window.HazzardChapterContent?.wrapInlineCitations?.(numbers,{studySources:true});
+        HazzardReading.sourceSections(numbers);
         renderedAny = true;
       }
       if (lawRes.status === 'fulfilled') {

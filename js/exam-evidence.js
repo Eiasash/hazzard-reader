@@ -220,6 +220,8 @@ window.HazzardEvidence = (() => {
     }
   }
   const badgeSources=new WeakMap();
+  const askedLabel=count=>'Asked in '+count+' exam'+(count===1?'':'s');
+  const badgeEntries=badge=>badgeSources.get(badge)?.entries;
   function askedBadge(entries,description,anchor,prefix='Asked',relations,pageInfo){
     const badge=document.createElement('span');badge.className='exam-evidence exam-links exam-count';
     badge.dataset.readerMetadata='exam';badge.dir='ltr';badge.lang='en';if(anchor)badge.id=anchor;
@@ -228,8 +230,8 @@ window.HazzardEvidence = (() => {
     unique.sort((a,b)=>order(a[0])-order(b[0])||sittingDate(b[1].sitting)-sittingDate(a[1].sitting)||a[1].sitting.localeCompare(b[1].sitting)||a[1].number-b[1].number);
     const toggle=document.createElement('button');toggle.type='button';toggle.className='exam-count-toggle';
     const pageLabel=pageInfo?.pages.map(n=>'p'+n).join(', ');
-    const years=[...new Set(unique.map(([,entry])=>String(entry.sitting).match(/20\d{2}/)?.[0]).filter(Boolean))].sort().reverse();
-    toggle.textContent='Asked · '+(years.length?years.join(', '):unique.length+' questions');toggle.setAttribute('aria-label',toggle.textContent+' · '+description);
+    const exams=new Set(unique.map(([,entry])=>entry.sitting).filter(sitting=>/^20\d{2}/.test(sitting)));
+    toggle.textContent=exams.size?askedLabel(exams.size):'Questions';toggle.setAttribute('aria-label',toggle.textContent+' · '+description);
     if(pageLabel)badge.dataset.printedPages=pageInfo.pages.join(' ');
     toggle.setAttribute('aria-expanded','false');
     const list=document.createElement('span');list.className='exam-count-list';list.hidden=true;
@@ -290,9 +292,9 @@ window.HazzardEvidence = (() => {
     if(copy._examClickBound)return;
     copy._examClickBound=true;
     copy.addEventListener('click',event=>{
-      const link=event.target.closest('.exam-links a,.exam-count a,.section-practice a,.read-exam-attempt-link,.study-question-row a[href*="chapter=bank"],.chapter-exam-membership a');
+      const link=event.target.closest('.reading-asked,.exam-links a,.exam-count a,.section-practice a,.read-exam-attempt-link,.study-question-row a[href*="chapter=bank"],.chapter-exam-membership a');
       if(!link||event.defaultPrevented||event.button!==0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
-      const group=link.closest('.exam-links,.exam-count,.section-practice,.read-inline-question,.study-question-row,.chapter-exam-membership')||link,scroller=document.getElementById('readerScroll');
+      const group=link.closest('.reading-section-footer,.exam-links,.exam-count,.section-practice,.read-inline-question,.study-question-row,.chapter-exam-membership')||link,scroller=document.getElementById('readerScroll');
       const anchorId=group.id||group.closest('[id]')?.id||'';
       const url=new URL(location.href);if(anchorId)url.hash=anchorId;
       const offset=group.getBoundingClientRect().top-scroller.getBoundingClientRect().top;
@@ -929,5 +931,5 @@ window.HazzardEvidence = (() => {
     const refLinkHref=hasNonHazzardRefLine?'':readHref;
     return {readHref,refLinkHref,readChapter,readPage,readAnchor,readLabel,isBookPage,isChapterOnly,hasRelatedTeaching,parsed,extraReadLinks};
   }
-  return {askedBadge,cloneTableControls,syncCaseLabels,sittingLabel,load,forChapter,preload:references,references,parseHazzardReference,priorEditionAsides,splitReferenceLine,linkifyReferenceParagraph,resolveReferenceTarget,label,questionURL,pageURL,openPage,decorate,addPassages,backControl,studyIds,counts,citationLine,isRebuilt};
+  return {askedBadge,askedLabel,badgeEntries,cloneTableControls,syncCaseLabels,sittingLabel,load,forChapter,preload:references,references,parseHazzardReference,priorEditionAsides,splitReferenceLine,linkifyReferenceParagraph,resolveReferenceTarget,label,questionURL,pageURL,openPage,decorate,addPassages,backControl,studyIds,counts,citationLine,isRebuilt};
 })();
