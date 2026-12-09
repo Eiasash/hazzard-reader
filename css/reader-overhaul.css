@@ -71,7 +71,7 @@ body:not(.nav-page-open):not(.flashcards-open) {
   --header-fallback-height:92px;
 }
 body:not(.nav-page-open):not(.flashcards-open) #chapterHeader.study-header:not([data-library=home]):not([data-library=chapters]):not([data-library=drugs]) {
-  display:grid!important;grid-template-columns:44px 44px minmax(0,1fr) auto 44px!important;grid-template-rows:auto auto;
+  display:grid!important;grid-template-columns:var(--back-column,0px) var(--next-column,0px) minmax(0,1fr) auto 44px!important;grid-template-rows:auto auto;
   height:auto!important;min-block-size:44px;gap:0 2px;padding:0 max(4px,calc((var(--vv-width,100vw) - 760px)/2)) 0!important;
 }
 #chapterHeader.study-header #navBack {grid-row:1;grid-column:1;align-self:center}
@@ -98,7 +98,7 @@ body:has(#chapterHeader.study-header):not(.top-bar-hidden) #readerViewport #mcqV
     --header-fallback-height:48px;
   }
   body:not(.nav-page-open):not(.flashcards-open) #chapterHeader.study-header:not([data-library=home]):not([data-library=chapters]):not([data-library=drugs]) {
-    grid-template-columns:44px 44px minmax(0,1fr) auto auto 44px!important;grid-template-rows:auto;
+    grid-template-columns:var(--back-column,0px) var(--next-column,0px) minmax(0,1fr) auto auto 44px!important;grid-template-rows:auto;
     height:48px!important;min-block-size:48px;align-items:center;
   }
   #chapterHeader.study-header .chapter-switch:not([hidden]) {
