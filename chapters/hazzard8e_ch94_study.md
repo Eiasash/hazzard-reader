@@ -407,11 +407,7 @@ Avoid intravenous iron <strong>during active infection</strong>, as exogenous ir
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
 <tbody>
-<tr><td>Age-60 hemoglobin thresholds</td><td>Not specified</td><td>Fifth-percentile thresholds (g/dL): Black men <strong>12.7</strong>, White men <strong>13.2</strong>; Black women <strong>11.5</strong>, White women <strong>12.2</strong> (Ham's p. 413)</td></tr>
-<tr><td>Endoscopy-negative IDA and B12</td><td>Not specified</td><td>Normal upper and lower endoscopy in older iron deficiency often reflects small-bowel angiodysplasia; test vitamin B<sub>12</sub> even without anemia if neurological or cognitive signs exist (Ham's p. 414)</td></tr>
 <tr><td>Hemoglobin aging and folate</td><td>Mean hemoglobin remains unchanged with age (p. 1479); initial work-up includes RBC folate (p. 1480)</td><td>Average hemoglobin drops roughly <strong>1 g/dL</strong> per <strong>15 years</strong>; investigate a sustained drop of <strong>1 g/dL</strong> in <strong>5 years</strong> or <strong>2 g/dL</strong> in <strong>10 years</strong>; check folate only with specific risk (Ham's p. 415)</td></tr>
-<tr><td>Hematology referral and monitoring</td><td>Not specified</td><td>Refer to hematology for platelets below <strong>120</strong> × 10<sup>9</sup>/L, neutrophils below <strong>1000</strong>, abnormal smear, unexplained macrocytosis, or unexplained transfusion need; recheck stable unexplained anemia every <strong>6 months</strong> (Ham's p. 416)</td></tr>
-<tr><td>Ferrous sulfate and response</td><td>Not specified</td><td>Ferrous sulfate <strong>325 mg</strong> supplies <strong>65 mg</strong> elemental iron; reticulocyte hemoglobin rise is the best early response marker (Ham's p. 416)</td></tr>
 </tbody>
 </table>
 </div>

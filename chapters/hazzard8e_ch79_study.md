@@ -505,18 +505,3 @@ Past-exam questions linked to this chapter (6):
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
-<h3 id="hams-ch48">Ham's chapter 48: Hypertension</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Blood pressure measurement</td><td>Not specified</td><td>Cuff bladder covering <strong>75%–100%</strong> of arm circumference (width <strong>50%</strong>); avoid caffeine, smoking, or exercise for <strong>30 minutes</strong>; deflate at <strong>2 mm Hg/s</strong>. Palpate radial pulse or inflate <strong>30 mm Hg</strong> above occlusion to avoid an <strong>auscultatory gap</strong> (Ham's p. 526)</td></tr>
-<tr><td>Secondary and resistant hypertension</td><td>Not specified</td><td>Suspect renal artery stenosis if creatinine rises <strong>0.5–1 mg/dL</strong> after starting an angiotensin-converting enzyme inhibitor or angiotensin receptor blocker, though medical therapy equals revascularization. Resistant hypertension (uncontrolled on three drugs including a diuretic) is most often non-adherence; the <strong>Osler sign</strong> is unreliable (Ham's p. 526)</td></tr>
-<tr><td>Hypertensive emergencies and dissection</td><td>Not specified</td><td>Lower mean arterial pressure by at most <strong>25% in hour 1</strong>, reach <strong>≤160/110 mm Hg</strong> by <strong>6 hours</strong>, and normalize over <strong>48–72 hours</strong>. For <strong>aortic dissection</strong>, target systolic pressure <strong>100–120 mm Hg</strong> and heart rate below <strong>60 beats/min</strong> with an intravenous β-blocker first; avoid nitroprusside, hydralazine, and nifedipine (Ham's p. 533)</td></tr>
-<tr><td>DASH diet limitations</td><td>Not specified</td><td>Dietary Approaches to Stop Hypertension (DASH) diet lowers systolic pressure by about <strong>11 mm Hg</strong>, but high potassium, phosphorus, and protein make it unsuitable in <strong>stage 3–4 chronic kidney disease</strong> (Ham's p. 528)</td></tr>
-</tbody>
-</table>
-</div>

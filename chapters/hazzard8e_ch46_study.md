@@ -2,7 +2,7 @@
 
 # Pressure Injuries
 
-Identify pressure-induced tissue damage early and **relieve the mechanical load first**. Injury stage, arterial perfusion, nutrition, exudate, and infection status then direct every subsequent wound decision. When healing is unrealistic, shift priorities to comfort, odor control, and gentle skin protection.
+Identify pressure damage early and **relieve mechanical load first**. Stage, arterial perfusion, nutrition, exudate, and infection guide wound care; when healing is unrealistic, prioritize comfort and odor control.
 
 ## Definition, epidemiology, morbidity, and pathophysiology
 
@@ -412,89 +412,31 @@ When healing is unattainable in terminal illness or severe frailty, palliative c
 
 ## Book quirks
 
-- Hazzard cites a 25% relative reduction in pressure injury incidence with oral supplements and later on the same page states no studies show lower rates while still recommending them (p. 685).
-- Hazzard classifies low-air-loss therapy as a reactive support surface under prevention (p. 684) yet calls it an active surface under treatment (p. 692).
-- Hazzard's dressing table lists hydrogels as absorbing low-to-moderate drainage, whereas standard references define hydrogels as nonabsorbent high-water dressings (p. 694).
-- Hazzard reverses the enzymatic debridement interaction, stating nanocrystalline silver is inhibited by collagenase instead of heavy metals such as silver inhibiting collagenase (p. 696).
-- Hazzard misprints 'platelet-rich plasma' as 'platelet-risk' (p. 696–697).
-- Hazzard misprints 'fasciocutaneous' flaps as 'fasciectomies' (p. 697).
+- Oral supplements: p. 685 cites a 25% incidence reduction yet later on the same page states no studies show lower rates while still recommending them.
+- Low-air-loss beds are called reactive under prevention (p. 684) but active under treatment (p. 692); Table p. 694 lists hydrogels as absorbent (standard: nonabsorbent high-water); p. 696 reverses the silver–collagenase interaction (heavy metals/silver inhibit collagenase).
 
 ## Key numbers
 
-### What the exam asked
+### Exam essentials
 
-- **2026, 2024:** Verify lower-limb perfusion first; leave stable dry heel or ischemic eschar intact. Debride surgically for extensive necrosis, purulence, cellulitis, sepsis, or tunneling.
-- **2026, 2025, 2024, 2023, 2022:** Hydrogel cools pain; hydrocolloid fits clean low-moderate exudate; enzymatic gel or foam fits low-exudate slough; alginate or silver hydrofiber/alginate packs heavy/infected cavities; absorb maceration.
-- **2025:** Tube feeding fails to heal wounds and raises weight loss, aspiration, displacement, diarrhea, and death.
-- **2025, 2024, 2022:** Float immobile heels off beds; use an active alternating-air mattress when turning or offloading fails.
-- **2024, 2023, 2021, 2020:** Give broad systemic antibiotics for cellulitis or sepsis; biopsy bone for suspected osteomyelitis. Use topical metronidazole for odor; use autolysis only without infection.
-- **2022, 2021, 2020:** Cleanse with normal saline; treat asteatotic eczema with emollients and brief mild steroids. Deep tissue pressure injury (DTPI) is intact maroon/purple skin; Norton grades physical, mental, activity, mobility, continence.
+- **Perfusion, debridement & dressings (2026–2022):** Check lower-limb perfusion first; leave stable dry heel/ischemic eschar intact. Surgical debridement for extensive necrosis, purulence, cellulitis, sepsis, or tunneling (autolysis only without infection). Hydrogel cools pain; hydrocolloid fits clean low-mod exudate; enzymatic gel/foam fits low-exudate slough; alginate/silver hydrofiber packs heavy/infected cavities.
+- **Prevention & infection (2025–2020):** Float immobile heels; alternating-air mattress if turning fails; tube feeding does NOT heal wounds (raises aspiration, diarrhea, death). Systemic antibiotics for cellulitis/sepsis; bone biopsy for osteomyelitis; topical metronidazole for odor; cleanse with normal saline. DTPI = intact maroon/purple skin; Norton = physical, mental, activity, mobility, continence.
 
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
-| Oral supplement duration | >4 wk combined formula (arginine, zinc, antioxidants; no isolated vitamins without deficiency) | [p. 692](?chapter=46#p692) · 2025 |
-| Oral healing nutrition | 30–35 kcal/kg/d; 1.3–1.5 g/kg/d protein (≈ 78–90 g/d for 60 kg, calculated) | [p. 692](?chapter=46#p692) · 2024, 2022, 2020 |
-| Bed turning interval | Every 2–3 h (tailor to patient and surface) | [p. 683](?chapter=46#p683) · 2024, 2022 |
-| Bed tilt and head angle | 30° side-lying tilt; lowest safe head elevation | [p. 684](?chapter=46#p684) · 2024, 2022 |
-| Stage 4 osteomyelitis | 32% of stage 4 wounds; cortical infection may need <6 wk antibiotics | [p. 695](?chapter=46#p695) · 2024 |
-| Complex-nursing (Ministry of Health, MoH) | Stage 3–4 (or unstageable) injury + permanent nursing/cognitively frail (≥1 of 7 criteria) | [MoH](?chapter=laws#law-card-placement) · 2022 |
-| Age and setting prevalence | ~70% age >65 y; 9%–22% nursing homes; 5%–32% hospitals | [p. 679](?chapter=46#p679) |
-| Pain and analgesia gap | Able reporters: 87% dressing changes, 84% rest; only 6% medicated | [p. 680](?chapter=46#p680) |
-| Sepsis and bacteremia | 48% bacteremia mortality (40% of deaths); up to 50% transient bacteremia post-debridement | [p. 680](?chapter=46#p680) |
-| Hospital and nursing home mortality | Hospital-acquired: 11% inpatient, 15% 30-d; 6-mo nursing home: 11% healed vs 64% unhealed | [p. 680](?chapter=46#p680) |
-| Scar tensile strength | 40% of native tissue | [p. 682](?chapter=46#p682) |
-| High-risk admission and surgery | Age >75 y; transport >1 h; age >65 y surgery ≥3 h; operating room >3 h or American Society of Anesthesiologists (ASA) ≥3; intensive care unit (ICU) ≥8 h | [p. 682](?chapter=46#p682), [p. 683](?chapter=46#p683), [p. 684](?chapter=46#p684) |
-| Risk reassessment | Braden (6 areas): hospital every shift; home/nursing home weekly ×4 wk, then every 2 wk / quarterly | [p. 683](?chapter=46#p683) |
-| Chair and bed offloading | Chair: turn hourly, shift every 15 min, 90° hips; bed: 10-cm foam | [p. 684](?chapter=46#p684) |
-| Prophylactic ICU silicone foam | Number needed to treat (NNT) 10 (heel 3% vs 12%; sacrum 1% vs 5%) | [p. 685](?chapter=46#p685) |
-| Malnutrition and prevention | Malnutrition 4× risk; oral supplements may cut incidence 25% (modest evidence) | [p. 685](?chapter=46#p685) |
-| DTPI and early detection | DTPI almost always 48–72 h post-pressure; capacitance 3–8 s; ultrasound nearly 80% pre-erythema | [p. 685](?chapter=46#p685), [p. 686](?chapter=46#p686) |
-| Reassessment and 60-d healing | Reassess at 2 wk (sooner if worsening); 60-d healing 75% stage 2 vs 17% stage 3–4 | [p. 689](?chapter=46#p689) |
-| Stage 1–2 and full-thickness pace | Stage 1 may take 1–3 wk; stage 2: 2–4 wk (60 d max); full-thickness improves every 2–4 wk | [p. 679](?chapter=46#p679), [p. 686](?chapter=46#p686) |
-| Wound tracking scales | Pressure Ulcer Scale for Healing (PUSH) 0–17; Bates-Jensen (BWAT) 13–65 | [p. 689](?chapter=46#p689), [p. 690](?chapter=46#p690) |
-| Contractures and bed healing | Trochanter contractures <90°; air-fluidized 5.2 vs low-air-loss 1.8 vs pressure-reduction 1.5 cm²/wk (one study) | [p. 692](?chapter=46#p692) |
-| Lavage, antiseptics, moist care | Lavage ≈ 28–103 kPa (calculated); antiseptics 10–15 min (0.25% Dakin's, 10% povidone/1% free iodine); moist up to 40% faster, change every 3–5 d | [p. 692](?chapter=46#p692), [p. 693](?chapter=46#p693) |
-| Colonization, biofilm, maggots | Colonization ≥10⁵/mL; biofilm 60% of chronic wounds; maggots 5–8/cm² (80% vs 48% cleared in controlled studies) | [p. 693](?chapter=46#p693), [p. 695](?chapter=46#p695), [p. 696](?chapter=46#p696) |
-
+| Oral healing nutrition | 30–35 kcal/kg/d; 1.3–1.5 g/kg/d protein; >4 wk combined formula (arginine, zinc, antioxidants; no isolated vitamins without deficiency) | [p. 692](?chapter=46#p692) · 2025, 2024, 2022, 2020 |
+| Turning & offloading | Bed q2–3h, 30° side tilt, lowest safe head; chair hourly (shift q15min), 90° hips; ICU silicone foam NNT 10 | [p. 683](?chapter=46#p683), [p. 684](?chapter=46#p684), [p. 685](?chapter=46#p685) · 2024, 2022 |
+| Osteomyelitis & healing | 32% of stage 4 have osteomyelitis; DTPI appears 48–72 h post-pressure; reassess at 2 wk; 60-d healing 75% stage 2 vs 17% stage 3–4; scar 40% tensile strength | [p. 682](?chapter=46#p682), [p. 685](?chapter=46#p685), [p. 689](?chapter=46#p689), [p. 695](?chapter=46#p695) · 2024 |
+| Moist care, pain & sepsis | Moist heals up to 40% faster (change q3–5d); analgesia 30 min pre-procedure; bacteremia mortality 48%; NH 6-mo mortality 64% unhealed vs 11% healed | [p. 680](?chapter=46#p680), [p. 693](?chapter=46#p693), [p. 698](?chapter=46#p698) |
 
 <p class="section-sources">Sources: <a href="?chapter=46#p679">Hazzard pp. 679–698</a>; National Pressure Injury Advisory Panel (NPIAP) 2016; <a href="?chapter=laws#law-card-placement">Israel MoH Circular 4/2010 &amp; Procedure 0.2.1</a>; MoH Circular 153/2019.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f2767b550997768d287f7738,mcq-4bd44c1b63181235607f0841,mcq-57e9758f76f4b86d937420c0,mcq-62e56f371adcced9c24300a2,mcq-c42934955cd7ee9c0f7b5a69,mcq-bda874582d05d3ff86418724,mcq-ea02383bbc4243f1efda6af0,mcq-90d840a5077cb2840fbdba04,mcq-38a0f8377b35636e2cfe5319,mcq-dc7ff82449b55e43a32f82c6,mcq-92095288eae48f2eb7420b46,mcq-5e44f7b9b75a76f17420c999,mcq-06bc1c4a093014e7bcb4f943,mcq-beb6eeb9a6b97998b481179e,mcq-86d32add6a699a7f5fa6ff43,mcq-3e85381471c86c4427c12e34,mcq-db33e5272b5446975d8f55e1,mcq-d62027de720f4bc81315d771,mcq-fb612354b8ab97a21a687655,mcq-fd9d0f637d71d1ae1ad4cae6,mcq-45749d681803996f9d8c2392,mcq-c2f3239eca775e444df39c25,mcq-afc82d0e912ff00e3c80ab3e,mcq-eb47440c5f32121d9311f418,mcq-f0cf190da9e686f97d19c9b9,mcq-985fc997b31032490b29395b,mcq-4b4070c930367032e194dba4,mcq-fd5c824187f1c0a2dd0dfcf3,mcq-f43f24aa5483c1c8750901a0">Asked 29x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
 
-בישראל חיים כ־1,316,700 תושבים בני 65 ומעלה (13.3% מהאוכלוסייה). כ־54,000 מהם (כ־4%) מתגוררים במוסדות, כשני שלישים בבתי אבות ובדיור מוגן, בעוד **95%** מהקשישים הסיעודיים מטופלים בקהילה. בסקר החברתי 2024 דיווחו 37.4% מבני 65 ומעלה על מגבלה תפקודית חמורה, ולכן נהלי משרד הבריאות מכסים הן את הקהילה והן את מערך האשפוז הגריאטרי.
+**אומדן ודיווח (חוזר 153/2019, נוהל 2.3.13):** אומדן סיכון באשפוז תוך **12 שעות** (Braden/Waterlow/Norton), בדיקת עור יומית בסיכון, תיעוד שבועי ו**דיווח ללשכת הבריאות על כל פצע מעל דרגה 2**. **סיעודי־מורכב (חוזר 4/2010):** סיעודי/תשוש־נפש קבוע + **≥1 מ־7**: חוסר יציבות רפואית, **פצע דרגה 3–4/unstageable**, עירוי IV ממושך, בעיה נשימתית מורכבת (טרכאוסטומיה/BiPAP/סקשן >1/יום/ניטור חמצון מדי משמרת), דיאליזה קבועה, ממאירות בטיפול אקטיבי, או עירויי דם >1/חודש (PEG/קטטר יציב אינם מזכים; שיקום והנשמה ממושכת מוחרגים). ראו [סיווגי אשפוז](?chapter=laws#law-card-placement).
 
-### אומדן סיכון, מעקב והעברת מידע
-
-- **אומדן בקבלה ובקהילה:** באשפוז האחות המוסמכת מעריכה סיכון לפתח פצע לחץ סמוך לקבלה ולא יאוחר מ־12 שעות ממנה. בקהילה ההערכה נערכת במפגש הטיפולי הראשון אצל מי שמוגבל בניידות, מרותק למיטה או לכיסא גלגלים, או נעזר באביזר רפואי. האומדן כולל לפחות ניידות, הכרה, שליטה בסוגרים ועצמאות בפעולות היום־יום, ואצל מטופל בסיכון מבצעים גם בדיקת עור וסיקור תזונתי.
-- **רצף טיפולי ושחרור:** מתאימים תוכנית ניידות, שינויי תנוחה ואביזרי תמיכה, בודקים נקודות לחץ מזונדה או מצנתר, מדריכים את המשפחה ומתייחסים לירידה במשקל. במצב רפואי או תפקודי משתנה מעריכים מחדש את הסיכון. במכתב השחרור או ההעברה הסיעודי מתעדים את גורמי הסיכון, תוכנית ההתערבות וההדרכה, וכשמתפתח פצע לחץ חדש באשפוז יש ליידע את האחות בקהילה.
-- **בבית חולים גריאטרי:** כלים מובנים מוכרים לזיהוי סיכון הם סולם ברדן (Braden), סולם ווטרלו (Waterlow) וסולם נורטון (Norton). אצל מטופל בסיכון נבדק מצב העור מדי יום, ובפצע קיים מתעדים ב״דף הפצעים״ לפחות אחת לשבוע את קוטר הפצע, דרגת החומרה, התיאור והטיפול. על כל התפתחות פצע לחץ מעל דרגה 2 יש ליידע את לשכת הבריאות הנפתית, ויחד איתה מחליטים אם המטופל יוכל להישאר במוסד או שיש להעבירו למחלקה לסיעוד מורכב.
-
-### תנאי הסף ושבעת הקריטריונים למטופל סיעודי־מורכב
-
-**מטופל סיעודי־מורכב** מוגדר כחולה העונה לשני תנאים מצטברים. הראשון הוא הגדרה קבועה כחולה סיעודי או תשוש נפש. השני הוא עומס טיפולי סיעודי ומצב רפואי הדורש השגחה וטיפול בידי צוות מיומן, המתבטא בלפחות אחד משבעה מצבים.
-
-1. **חוסר יציבות רפואית במטופל סיעודי:** מצב בלתי יציב עם בעיות רפואיות שאינן מצריכות אשפוז בבית חולים כללי, אך דורשות טיפול וניטור רפואי רצוף (למעט המוחרגים בהמשך).
-2. **פצע לחץ בעור בדרגה 3–4:** דרגה 3 מוגדרת ככיב שטחי עם אובדן העור וחלק מהרקמה התת־עורית, ודרגה 4 ככיב עמוק המגיע לשריר או לעצם. הנוהל אינו מזכיר פצע שאינו ניתן לסיווג (unstageable), אך פצע בעובי מלא שעומקו מוסתר בנמק או בגלד משקף דרגה 3 או 4 ולכן עונה לקריטריון אצל מטופל סיעודי או תשוש נפש קבוע.
-3. **טיפול תוך־ורידי ממושך:** צורך במתן עירוי נוזלים או טיפול תרופתי תוך־ורידי לזמן ממושך.
-4. **בעיות נשימתיות מורכבות:** מצבים הדורשים טיפול סיעודי ורפואי קבוע כמו טרכאוסטומיה, הנשמה ללא טרכאוסטומיה באמצעות הנשמה דו־שלבית לא פולשנית (BiPAP), אינהלציות או סקשן יותר מפעם ביום, או ניטור חמצון מדי משמרת.
-5. **דיאליזה קבועה:** מטופל סיעודי הזקוק באופן קבוע לדיאליזה פריטונאלית או להמודיאליזה.
-6. **מחלה ממארת בטיפול אקטיבי:** לרבות עירויי דם, ניקוזים פלאורליים, איזון כאב עד לייצוב החולה (לאחריו יוכל לשהות במחלקה סיעודית), תרופות תוך־ורידיות, כימותרפיה או רדיותרפיה.
-7. **עירויי דם חוזרים:** לתקופה ממושכת בתדירות העולה על פעם בחודש, לאחר השלמת הבירור האבחנתי.
-
-**אינם מתאימים למחלקה לסיעוד מורכב** הם מטופל סיעודי לא מורכב או מטופל תת־אקוטי שאינו סיעודי או תשוש נפש קבוע. כמו כן מוחרגים מטופלים בגמילה מהנשמה ממושכת, מטופלים עם פוטנציאל שיקום, הזקוקים להנשמה ממושכת או מתאימים לטיפול ביתי. במחלוקת על ההשמה מכריע הגריאטר המחוזי בלשכת הבריאות, ואם לא נפתרה פונים לראש האגף לגריאטריה או להנהלת המשרד.
-
-### הבחנה בין סיווגי האשפוז הגריאטריים הנוספים
-
-- **מטופל תשוש:** זקוק לעזרה חלקית בפעולות היום־יום מפאת תפקודו הירוד.
-- **מטופל סיעודי:** מתקיימים בו שני תנאים מצטברים. מצב בריאותו ותפקודו ירודים עקב מחלה כרונית או ליקוי קבוע גופני או מנטלי, והוא זקוק למעקב רפואי מיומן ממושך. בנוסף, הוא מרותק למיטה או לכיסא גלגלים, חסר שליטה על הסוגרים, או מתהלך בקושי רק עקב פתולוגיה. הזנה יציבה בגסטרוסטום אנדוסקופי מלעורי (PEG) או צנתר שתן קבוע אינם מזכים לבדם בסיווג סיעודי־מורכב.
-- **מטופל תשוש־נפש:** מטופל מתהלך עם ירידה קוגניטיבית משמעותית בזיכרון, בהתמצאות ובאינטלקט, המיועד להשמה במחלקת תשושי נפש. הוא זקוק לעזרה מלאה בפעולות היום־יום (רחצה, הלבשה, אכילה ושירותים עקב אי־שליטה בסוגרים), הכוונה בניידות והשגחה על בטיחותו בכל שעות היממה.
-- **מטופל שיקומי:** זקוק לשיקום לחזרה לתפקוד לאחר אירוע מוחי ופגיעות נוירולוגיות, שברים ובעיות אורתופדיות (קטיעות, החלפת מפרקים ואיסור דריכה), דלקות פרקים, או ירידה תפקודית חמורה לאחר מחלה ממושכת.
-- **מטופל תת־אקוטי:** לאחר השלב החריף של מחלה פנימית שעדיין דורשת ניטור וטיפול רפואי, סיעודי ושל מקצועות הבריאות לזמן קצר.
-- **מטופל בהנשמה ממושכת:** זקוק להנשמה מלאכותית ממושכת דרך טרכאוסטומיה, והועבר מבית חולים כללי לאחר שהות של לפחות חודש ולאחר לפחות 3 ניסיונות גמילה שכשלו. הוא מיועד למחלקה להנשמה ממושכת ולא לסיעוד מורכב.
-- **שינוי סטטוס:** שינוי במצב התפקודי המצריך הפניה למסגרת אשפוזית אחרת, כגון מעבר בין מחלקה סיעודית, תשוש־נפש, סיעוד מורכב, שיקום או תת־חריפה.
-
-<p class="section-sources">מקורות: <a href="?chapter=46#p687">Hazzard p. 687–688</a>; הלשכה המרכזית לסטטיסטיקה (הודעה 304/2025 והודעה 344/2026); <a href="https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-102.pdf">מבקר המדינה, דוח הזדקנות האוכלוסייה (יוני 2026)</a>; <a href="https://www.gov.il/BlobFolder/policy/nd153-2019/he/files_circulars_nd_ND153_2019.pdf">חוזר מינהל הסיעוד 153/2019</a>; <a href="https://www.gov.il/BlobFolder/dynamiccollectorresultitem/ng-2-3-13/he/files_circulars_ng_2_3_13.pdf">נוהל האגף לגריאטריה 2.3.13</a> (מהדורה 2, 01.11.2019); <a href="https://www.gov.il/BlobFolder/policy/mr04-2010/he/files_circulars_mr_mr04_2010.pdf">חוזר מינהל רפואה 4/2010</a> (10.02.2010); <a href="https://www.gov.il/BlobFolder/dynamiccollectorresultitem/ng-0-2-1/he/files_circulars_ng_0_2_1.pdf">נוהל 0.2.1</a> (מהדורה 5, 01.11.2019).</p>
+<p class="section-sources">מקורות: <a href="https://www.gov.il/BlobFolder/policy/nd153-2019/he/files_circulars_nd_ND153_2019.pdf">חוזר 153/2019</a>; <a href="https://www.gov.il/BlobFolder/dynamiccollectorresultitem/ng-2-3-13/he/files_circulars_ng_2_3_13.pdf">נוהל 2.3.13</a>; <a href="https://www.gov.il/BlobFolder/policy/mr04-2010/he/files_circulars_mr_mr04_2010.pdf">חוזר 4/2010</a>; <a href="https://www.gov.il/BlobFolder/dynamiccollectorresultitem/ng-0-2-1/he/files_circulars_ng_0_2_1.pdf">נוהל 0.2.1</a>.</p>
 
 ## Test yourself
 
@@ -653,17 +595,10 @@ When healing is unattainable in terminal illness or severe frailty, palliative c
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
 <tbody>
-<tr><td>Advanced dementia survival</td><td>Not specified</td><td>Median <strong>96 days</strong> with pressure ulcers vs <strong>863 days</strong> without (Ham's p. 330)</td></tr>
 <tr><td>Annual mortality</td><td><strong>114,000</strong> annual deaths</td><td><strong>60,000</strong> annual deaths (Ham's p. 341)</td></tr>
 <tr><td>Scar tensile strength</td><td><strong>40%</strong> tensile strength</td><td><strong>80%</strong> tensile strength (Ham's p. 332)</td></tr>
-<tr><td>Healing-delaying medications</td><td>Not specified</td><td>Cytotoxic antineoplastics, immunosuppressants, <strong>corticosteroids, nonsteroidal anti-inflammatory drugs, and anticoagulants</strong> (Ham's p. 332)</td></tr>
-<tr><td>Medical device injuries</td><td>Not specified</td><td><strong>Oxygen delivery devices</strong> cause the most cases (Ham's p. 332)</td></tr>
 <tr><td>Stage 1 recovery</td><td><strong>1 to 3 weeks</strong></td><td>Recovers within hours (Ham's p. 339)</td></tr>
-<tr><td>Differential diagnosis</td><td>Not specified</td><td>Includes <strong>Marjolin ulcer (squamous cell carcinoma)</strong>, <strong>pyoderma gangrenosum</strong>, and necrotizing fasciitis (Ham's p. 336)</td></tr>
 <tr><td>Vitamin and zinc supplements</td><td>No benefit without deficiency</td><td>Recommends <strong>vitamins A, E, C, and zinc</strong> (Ham's p. 339–341)</td></tr>
-<tr><td>Stable ischemic heel eschar</td><td>Not specified</td><td><strong>Daily topical povidone-iodine</strong>; trim lifted edges (Ham's p. 338)</td></tr>
-<tr><td>Diabetic ulcer distribution</td><td>Not specified</td><td>Plantar calluses (Charcot medial navicular or cuboid), sparing <strong>posterior heel</strong> (Ham's p. 343)</td></tr>
-<tr><td>Incontinence dermatitis care</td><td>Not specified</td><td>Requires incontinence; cleanse daily and post-episode with <strong>pH 4.0–6.8</strong> no-rinse cleanser, avoiding soap (Ham's p. 347)</td></tr>
 </tbody>
 </table>
 </div>

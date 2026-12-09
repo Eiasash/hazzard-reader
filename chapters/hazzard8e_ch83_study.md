@@ -674,11 +674,7 @@ no: Deliver comprehensive conservative kidney care with symptom relief and palli
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
 <tbody>
-<tr><td>Diabetic albuminuria screening</td><td>Not specified</td><td>Yearly urine albumin-to-creatinine ratio <strong>5 years</strong> after type 1, at type 2 diagnosis; nonalbuminuric disease occurs (Ham's p. 556)</td></tr>
-<tr><td>Hemoglobin A1c target</td><td>Not specified</td><td>Target <strong>&lt; 7–7.5</strong> (<strong>&lt; 8</strong> if frail); unreliable below filtration rate <strong>30</strong> (slower insulin clearance raises hypoglycemia) (Ham's p. 558)</td></tr>
 <tr><td>Blood pressure target</td><td>Target <strong>120–130/&lt; 90 mm Hg</strong> (p. 1279)</td><td>Standardized systolic <strong>&lt; 120 mm Hg</strong> if tolerated (stricter than <strong>&lt; 130/80</strong>) (Ham's p. 559)</td></tr>
-<tr><td>SGLT2 inhibitors in CKD</td><td>Not specified</td><td>Initial <strong>3–6 mL/min</strong> filtration dip; reduce renin–angiotensin hyperkalemia; risk yeast infection, euglycemic ketoacidosis (Ham's p. 558–560)</td></tr>
-<tr><td>Finerenone vs. spironolactone</td><td>Not specified</td><td><strong>Finerenone</strong> trial-supported in diabetic CKD (spironolactone observational only); both raise hyperkalemia (Ham's p. 559)</td></tr>
 <tr><td>Erythropoietin hemoglobin target</td><td>Aims near <strong>11.5 g/dL</strong> (p. 1294)</td><td>Start below <strong>10 g/dL</strong>, keep <strong>10–12 g/dL</strong>, stop above <strong>12</strong> (thrombosis, stroke, infarction risk) (Ham's p. 560)</td></tr>
 </tbody>
 </table>

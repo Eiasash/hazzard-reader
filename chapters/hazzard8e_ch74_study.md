@@ -470,10 +470,7 @@ Inpatient palliative care use in acute MI rose from 0.2% (2002) to 3.0% (2016). 
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
 <tbody>
-<tr><td>Diabetes with coronary disease</td><td>Not specified</td><td>SGLT2 inhibitors and GLP-1 receptor agonists cut cardiac events (metformin first if eGFR ≥45 and no decompensated heart failure); hold SGLT2 inhibitors during poor oral intake or surgery to prevent euglycemic ketoacidosis (Ham's p. 438).</td></tr>
 <tr><td>Pretest probability and LBBB</td><td>Pretest probability: low ≤20%, intermediate 20%–70%, high &gt;70% (p. 1137); nuclear perfusion or stress echocardiography for LBBB (p. 1138).</td><td>Pretest probability: very low under <strong>5%</strong>, low up to <strong>10%</strong>, medium up to <strong>80%</strong>, high beyond; nuclear perfusion suits LBBB better than echocardiography; normal stress test predicts <strong>1%–2%</strong> annual events (Ham's p. 441).</td></tr>
-<tr><td>Antianginal drug sequence</td><td>Not specified</td><td>Beta-blocker, then calcium channel blocker (avoid short-acting dihydropyridines), then long-acting nitrates; ranolazine spares heart rate and blood pressure but interacts via CYP3A4 with calcium channel blockers and simvastatin (Ham's p. 440).</td></tr>
-<tr><td>Troponin timing, NSAIDs, oxygen</td><td>Not specified</td><td>Measure high-sensitivity troponin at presentation, <strong>2 hours</strong>, and <strong>6 hours</strong> if uncertain; stop nonsteroidal anti-inflammatory drugs and give oxygen only for hypoxia (Ham's p. 442).</td></tr>
 </tbody>
 </table>
 </div>

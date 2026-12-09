@@ -565,12 +565,7 @@ Hematopoietic stem cell transplant (prospective) | 68% | p. 1730
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
 <tbody>
 <tr><td>Postherpetic neuralgia definition</td><td>Pain <strong>≥90 days</strong> after rash onset (p. 1725)</td><td>Pain persisting at least <strong>3 months</strong> after rash resolution (Ham's p. 504)</td></tr>
-<tr><td>Disseminated zoster threshold</td><td>Not specified</td><td>More than <strong>20</strong> lesions outside primary and adjacent dermatomes (Ham's p. 503)</td></tr>
-<tr><td>Zoster isolation precautions</td><td>Not specified</td><td>Localized: standard precautions with covered lesions; disseminated or immunocompromised: <strong>airborne and contact</strong> precautions until crusted or dissemination excluded (Ham's p. 504)</td></tr>
 <tr><td>Ophthalmic zoster antiviral route</td><td>Oral antivirals for uncomplicated ophthalmic zoster (pp. 1727–1728)</td><td>Consider <strong>intravenous antivirals</strong> whenever the eye is involved, plus immunosuppression, meningitis, or sepsis (Ham's p. 504)</td></tr>
-<tr><td>Zoster risk in HIV</td><td>Not specified</td><td><strong>Three times</strong> the risk, rising with CD4 below <strong>200 cells/mm<sup>3</sup></strong>, viremia, and first <strong>6 months</strong> of antiretroviral therapy (Ham's p. 504)</td></tr>
-<tr><td>Postexposure VARIZIG prophylaxis</td><td>Not specified</td><td>Give <strong>VARIZIG</strong> within <strong>96 hours</strong> (up to 10 days) to high-risk seronegative contacts; prevents primary varicella, not zoster (Ham's p. 504)</td></tr>
-<tr><td>Chronic postherpetic neuralgia therapy</td><td>Not specified</td><td>First line: gabapentin, pregabalin, serotonin-norepinephrine reuptake inhibitors, or <strong>5% lidocaine</strong> patches (up to 3/day); second line: <strong>8% capsaicin</strong> every 3 months; third line: opioids (Ham's p. 505)</td></tr>
 </tbody>
 </table>
 </div>

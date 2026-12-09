@@ -697,10 +697,8 @@ Crossed signs localize to <strong>brainstem</strong> (CN VI lower pons; CN III m
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
 <tbody>
 <tr><td>Alteplase dose and outcome</td><td>0.9 mg/kg; <strong>12%</strong> good-outcome gain within 3 hours, 6% hemorrhage (p. 966)</td><td>Caps at <strong>90 mg</strong>; <strong>30%</strong> 90-day minimal-symptom recovery gain within 3 hours, 6.4% hemorrhage (Ham's p. 619)</td></tr>
-<tr><td>Pre-thrombolysis blood pressure</td><td>Not specified</td><td>Keep <strong>&lt;185/110 mm Hg</strong> with intravenous labetalol 10–20 mg, nicardipine 5–15 mg/h, or clevidipine 1–2 mg/h (Ham's p. 620)</td></tr>
 <tr><td>ABCD2 score cutoffs</td><td>Age &gt;60 years, blood pressure &gt;140/90 mm Hg; score ≥4 elevated risk (p. 957)</td><td>Age <strong>≥60 years</strong>, blood pressure <strong>≥140/90 mm Hg</strong>; 2-day stroke risk: 1.0% (0–3), 4.1% (4–5), 8.1% (6–7) (Ham's p. 621)</td></tr>
 <tr><td>Single antiplatelet options</td><td>Aspirin <strong>50–325 mg/day</strong> or clopidogrel; aspirin-dipyridamole limited by side effects (pp. 970–971)</td><td>Aspirin <strong>50–100 mg</strong>, clopidogrel 75 mg, or aspirin-dipyridamole 25/200 mg twice daily (Ham's p. 622)</td></tr>
-<tr><td>Bridging and smoking cessation</td><td>Not specified</td><td>Bridge with low-molecular-weight heparin only for CHADS2 <strong>5–6</strong>, rheumatic valves, or stroke within 3 months; smoking risk normalizes in 5 years (Ham's p. 622)</td></tr>
 <tr><td>Post-stroke pain treatment</td><td>Prefers <strong>nortriptyline</strong> over amitriptyline in older adults (p. 978)</td><td>Onset 1–3 months; gabapentin, pregabalin, carbamazepine, lamotrigine, amitriptyline, venlafaxine, or duloxetine (Ham's p. 623)</td></tr>
 </tbody>
 </table>

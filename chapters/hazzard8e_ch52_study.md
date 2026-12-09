@@ -426,10 +426,8 @@ Consider surgery when **significant pain and disability persist** despite maxima
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
 <tbody>
-<tr><td>Synovial fluid and arthrocentesis</td><td>Not specified</td><td><strong>≤1,000</strong> white cells/mm³ non-inflammatory, <strong>≥2,000</strong> inflammatory, and <strong>≥100,000</strong> septic until proven otherwise. Use an <strong>18- to 21-gauge</strong> needle for the knee or <strong>22- to 25-gauge</strong> if anticoagulated; anticoagulation need not be stopped (Ham's p. 424).</td></tr>
 <tr><td>Paracetamol, NSAIDs, and opioids</td><td>Paracetamol ceiling <strong>3 g</strong> daily (p. 787).</td><td>Paracetamol up to <strong>4 g</strong> daily (cumulatively under <strong>3–4 g</strong>) alongside topical NSAIDs first-line; add gastric protection if oral NSAIDs exceed <strong>2 weeks</strong>; opioids, including tramadol, do not improve symptoms or function (Ham's p. 425).</td></tr>
 <tr><td>Intra-articular corticosteroid injections</td><td>Pain relief typically lasts up to <strong>2 months</strong>; long-term cartilage effects controversial (p. 789).</td><td>Relieves knee pain for only <strong>1–2 weeks</strong>; injections every <strong>3 months</strong> for <strong>2 years</strong> caused slightly more cartilage loss than placebo, and they rarely help hand osteoarthritis (Ham's p. 425).</td></tr>
-<tr><td>Crystal arthritis and crowned dens</td><td>Not specified</td><td>Urate crystals: needle-shaped, negatively birefringent (yellow when parallel) with punched-out erosions. Calcium pyrophosphate crystals: rod- or rhomboid-shaped, positively birefringent (blue when parallel) with chondrocalcinosis. Crowned dens calcification causes acute neck pain, fever, and raised inflammatory markers (Ham's p. 423).</td></tr>
 </tbody>
 </table>
 </div>

@@ -515,26 +515,3 @@ Age alone should not bar an ICD, though octogenarian survival data remain limite
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
-<h3 id="hams-ch18">Ham's chapter 18: Anticoagulation</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>AF prevalence and stroke</td><td>Not specified</td><td>Nearly <strong>10%</strong> aged <strong>≥65</strong> have atrial fibrillation; <strong>15%–20%</strong> of strokes occur with it (Ham's p. 185)</td></tr>
-<tr><td>BAFTA warfarin vs aspirin</td><td>Not specified</td><td><strong>BAFTA</strong> (<strong>973</strong> primary-care patients <strong>≥75</strong>): warfarin reduced thromboembolism <strong>&gt;50%</strong> vs aspirin <strong>75 mg</strong> (Ham's p. 185)</td></tr>
-<tr><td>Anticoagulation at age ≥90</td><td>Not specified</td><td>2018 cohort (<strong>≥90</strong>): anticoagulation prevented <strong>15 strokes per 1000</strong> (NNT = <strong>67</strong>) with positive net clinical benefit and less intracranial hemorrhage (Ham's p. 185–186)</td></tr>
-<tr><td>Anticoagulation with frequent falls</td><td>Not specified</td><td>Frequent falls: bleeding rates similar on or off anticoagulants, though bleeds had higher mortality (NNH = <strong>7</strong>) (Ham's p. 187)</td></tr>
-</tbody>
-</table>
-<h3 id="hams-ch42">Ham's chapter 42: Coronary Artery Disease and Atrial Fibrillation</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>AF over age 75</td><td>Not specified</td><td>About <strong>12%</strong> over <strong>75</strong> have atrial fibrillation; doubles yearly hospitalization, links to cognitive decline and disability, may present as falls, delirium, or syncope (Ham's p. 446)</td></tr>
-<tr><td>Device-detected AF (6–24 hours)</td><td>Not specified</td><td>Device-detected AF (<strong>6–24 hours</strong>): anticoagulation cut strokes while raising bleeding; most benefit at score above <strong>4</strong> (Ham's p. 448)</td></tr>
-</tbody>
-</table>
-</div>

@@ -576,20 +576,3 @@ Classic: <strong>>38.3°C for ≥3 weeks</strong> (undiagnosed after 1 week); Ha
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
-<h3 id="hams-ch49">Ham's chapter 49: Infectious Diseases</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Nursing-home infection clues</td><td>Not specified</td><td>Sudden basic ADL loss in <strong>77%</strong> of nursing-home infections; neutrophilia (above <strong>14,000</strong>/mm³) and left shift (above <strong>6%</strong> or at least <strong>1500</strong> bands/mm³) support infection (Ham's p. 538)</td></tr>
-<tr><td>Scabies presentation and treatment</td><td>Not specified</td><td>Debilitated residents may show crusting without itch (clue: itchy rash in staff). Apply <strong>permethrin 5%</strong> neck to toes up to <strong>12 hours</strong>; give oral ivermectin for crusted disease (Ham's p. 548)</td></tr>
-<tr><td>Diabetic foot classification</td><td>Not specified</td><td>Mild (<strong>0.5 to 2 cm</strong> erythema; <strong>1–2 weeks</strong> oral, <strong>3–4 weeks</strong> if arterial disease), moderate (<strong>2 cm</strong> or more or deep), severe (instability or osteomyelitis); probe-to-bone indicates osteomyelitis (Ham's p. 549)</td></tr>
-<tr><td>Pressure-ulcer osteomyelitis imaging</td><td>Not specified</td><td>Bone biopsy histology is gold standard and MRI best; plain films and scintigraphy confuse heterotopic bone; CT is insensitive (Ham's p. 548)</td></tr>
-<tr><td>C. difficile testing</td><td>Not specified</td><td>Negative nucleic acid test excludes disease; positive requires toxin antigen testing (<strong>70%–80%</strong> sensitive); WBC above <strong>30,000</strong>/mm³ raises suspicion (Ham's p. 550)</td></tr>
-<tr><td>Salmonella and shigellosis treatment</td><td>Not specified</td><td>Treat non-typhoidal <em>Salmonella</em> in older adults (can seed vessels and bones); also treat shigellosis (Ham's p. 550)</td></tr>
-</tbody>
-</table>
-</div>
