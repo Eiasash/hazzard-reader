@@ -286,6 +286,23 @@ Post-traumatic seizure disorder develops in about **17%** of patients with brain
 <p class="section-sources">Sources: <a href="?chapter=64#p997">Hazzard pp. 997–1005</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-18490c5933b53a866c445587,mcq-f6a71ecfcb071e0bd0b70bca">Asked 2x · 2024</a></p>
 
+## Israeli context
+
+**סקר הנפילות הלאומי לבני 65+ בקהילה (מלב״ם ומשרד הבריאות, 2018–2019).** בסקר הארצי (3,181 מרואיינים בני 65+ החיים בקהילה) דיווחו **23.8%** על נפילה אחת לפחות בשנה האחרונה — **29.4%** מהנשים לעומת **16.4%** מהגברים (הבדל מובהק), ובעלייה מ־**17.8%** בגילי 65–69 ל־**29.8%** בגילי 80 ומעלה. כ־**44.5%** מהנופלים נפלו פעמיים או יותר (21.7% פעמיים, 22.8% שלוש פעמים ומעלה); כמחצית הנפילות אירעו בבית (**45.5%**) וכמחצית בחוץ (**45.3%**). פחד מנפילות דווח ב־**48.2%** מכלל המשתתפים (**69.8%** בקרב נופלים). **49.9%** מהנופלים נבדקו רפואית, **14.2%** אושפזו, **19.7%** סבלו משבר (**26.6%** בערבים לעומת **16.3%** ביהודים, הבדל מובהק) ו־**0.6%** סבלו מ**דימום תוך־גולגולתי**.
+
+| מדד נפילות וחבלות ראש בישראל (65+) | ממצא עיקרי | מקור |
+|---|---|---|
+| שיעור נפילות שנתי בקהילה | **23.8%** (נשים **29.4%**, גברים **16.4%**; גיל 80+: **29.8%**) | מלב״ם (2019), עמ׳ 60–61 |
+| אשפוז, שבר ודימום תוך־גולגולתי | אשפוז **14.2%**, שבר **19.7%**, דימום תוך־גולגולתי **0.6%** | מלב״ם (2019), עמ׳ 6, 61 |
+| הטיית GCS בפגיעת ראש מבודדת | ציון GCS עולה עם הגיל בכל רמת חומרה אנטומית (AIS), בזינוק מעל גיל **64** בנפילות מגובה העמידה | רשם הטראומה (n = 18,534; PMID:32050793) |
+
+**Israel National Trauma Registry (INTR) data on older-adult TBI.**
+- **Age-specific TBI incidence and mortality:** Across 19 Israeli trauma centers (2002–2011; overall hospitalized TBI incidence **31.8 per 100,000** in 2011), age-specific hospitalized TBI incidence was **highest in older adults**, and adjusted TBI-related in-hospital mortality was significantly higher in seniors than in children despite lower rates of ICU admission, surgery, and inpatient rehabilitation than in younger adults ([Brain Inj, 2016](https://pubmed.ncbi.nlm.nih.gov/26734841/)).
+- **GCS underestimates anatomic TBI severity in older fallers:** In an INTR cohort of **18,534** patients hospitalized with isolated TBI (1997–2017), admission GCS rose continuously with age across every Abbreviated Injury Scale (AIS) severity stratum, with a sharp upward inflection **after age 64** in ground-level falls — confirming that an apparently high ("mild") GCS in an older Israeli after a low-level fall does not rule out severe intracranial injury ([Brain Inj, 2020](https://pubmed.ncbi.nlm.nih.gov/32050793/)).
+- **Shelter-seeking falls during air-raid sirens:** In Magen David Adom EMS data comparing the 2021 and 2023 conflicts (1,155 responses for non-missile siren-related events), older adults aged **>75** accounted for higher odds of EMS response in 2023 (`OR 1.83`) alongside increased head injuries (`OR 3.31`), highlighting a unique Israeli geriatric fall and head-trauma trigger ([Injury, 2026](https://pubmed.ncbi.nlm.nih.gov/41447871/)).
+
+<p class="section-sources">מקורות: <a href="https://www.gov.il/BlobFolder/reports/israel-national-elderly-falls-survey-2019/he/files_publications_units_ICDC_israel-national-elderly-falls-survey-2019.pdf">משרד הבריאות (מלב״ם), סקר נפילות לאומי בקרב בני 65+ (2019), עמ׳ 5–6, 60–61</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/26734841/">Brain Inj 2016 (PMID:26734841)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/32050793/">Brain Inj 2020 (PMID:32050793)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/41447871/">Injury 2026 (PMID:41447871)</a></p>
+
 ## Test yourself
 
 Past-exam questions linked to this chapter (2):

@@ -333,6 +333,23 @@ Risk-adjustment algorithms typically incorporate age, sex, and documented chroni
 
 <p class="section-sources">Sources: <a href="?chapter=19#p263">Hazzard pp. 263–275</a></p>
 
+## Israeli context
+
+**התוכנית הלאומית למדדי איכות לרפואת הקהילה בישראל (QICH).** התוכנית אוספת נתונים מרשומות רפואיות ממוחשבות בכל ארבע קופות החולים (כללית, מכבי, מאוחדת ולאומית) ומפרסמת שיעורי ביצוע ארציים ופילוחים לפי גיל, מין, קבוצת אוכלוסייה ומצב חברתי־כלכלי. בדוח שפורסם בנובמבר 2026 (נתוני 2025) מדדי האיכות הייעודיים לבני 65+ ולמחלות כרוניות מדגימים התאמה חלקית לגיל המבוגר — למשל יעד איזון של **HbA1c עד 8%** בחולי סוכרת בני 75–84 (לעומת עד 7% בחולים צעירים שאינם ותיקים) — לצד מעקב אחר חיסון שפעת, חיסון פנאומוקוקלי מצומד, טיפול תרופתי באוסטאופורוזיס לאחר שבר צוואר הירך ושימוש בבנזודיאזפינים.
+
+| מדד איכות בקהילה (2025) | קבוצת יעד | שיעור ביצוע ארצי (QICH 2026) |
+|---|---|---|
+| איזון HbA1c (יעד עד 8% בגיל 75–84) | חולי סוכרת בני 18–84 | **79.0%** מאוזנים; ביצוע בדיקה **86.8%** (שקף 34) |
+| חיסון שפעת עונתי | בני 65 ומעלה | **57.0%** (שקף 110) |
+| חיסון פנאומוקוקלי מצומד | בני 65 ומעלה | **47.7%**, עלייה מ־**33.1%** ב־2024 (שקף 112) |
+| טיפול תרופתי באוסטאופורוזיס לאחר שבר ירך | בני 65–85 | נשים **41.2%**, גברים **29.8%** (שקף 114) |
+
+**הפער בין הנמדד ללא־נמדד והיעדר מדד שבריריות אחיד (מבקר המדינה, יוני 2026).** דוח מבקר המדינה על היערכות מערכת הבריאות להזדקנות האוכלוסייה מצא כי פעולות מניעה גריאטריות שאינן נכללות במדדי QICH כמעט אינן מבוצעות או מתועדות: בשנים 2022–2024 כ־**77%** בממוצע מפעולות המניעה בבני 65+ (הערכה קוגניטיבית, ירידה תפקודית, סיכון לנפילות, אי־נקיטת שתן ופעילות גופנית) לא תועדו ברשומה — ועד **89%** חוסר בהערכות קוגניטיביות. ב־2024 בוצעו בדיקות מובנות לריבוי תרופות רק לכ־**4%** מהמבוטחים בני 65+, אף שבאחת הקופות ל־**27%** מהזקנים נרשמו מעל 7 תרופות. בישראל טרם הוטמע מדד שבריריות לאומי אחיד: מאוחדת מפעילה מ־2024 מדד של **36 ליקויים** (במתכונת ה־eFI הבריטי) ומכבי מפעילה מ־2019 מדד שונה בסולם **0–32** הכולל גם עלות שנתית.
+
+**International comparison of QICH.** A 2025 comparative analysis of Israeli QICH alongside international primary-care measure sets found that QICH heavily emphasizes clinical process measures and family-physician activity, while under-representing outcomes, care coordination, efficiency, and patient-centeredness ([JGIM, 2025](https://pubmed.ncbi.nlm.nih.gov/39873824/)). Earlier Israeli policy analysis noted that binary glycemic targets without comorbidity exclusions or shared-decision-making indicators risk overtreatment and hypoglycemia in frail older adults ([IJHPR, 2018](https://pubmed.ncbi.nlm.nih.gov/29724239/)).
+
+<p class="section-sources">מקורות: <a href="https://israelhealthindicators.org/wp-content/uploads/2026/11/Quality-Indicators-in-Community-Healthcare-2025.pdf">התוכנית הלאומית למדדי איכות לרפואת הקהילה בישראל — דוח נתוני 2025 (נובמבר 2026), שקפים 5, 34, 110–114</a> · <a href="https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-103.pdf#page=13">מבקר המדינה, היערכות מערכת הבריאות בישראל להזדקנות האוכלוסייה (יוני 2026), עמ׳ 13–15, 33–34</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/39873824/">J Gen Intern Med 2025 (PMID:39873824)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/29724239/">Isr J Health Policy Res 2018 (PMID:29724239)</a></p>
+
 ## Test yourself
 
 No past-exam questions are currently linked to this chapter.
