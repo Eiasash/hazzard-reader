@@ -2,10 +2,10 @@ function browserSelectsReaderText(){return document.documentElement.classList.co
 /* Finger strokes use Android's touch stream. A swipe before the hold belongs
    to the browser. Once the hold wins, preview and save share the same Range. */
 function isReaderControl(target){
-  return !!target?.closest?.('input,textarea,select,option,button,a[href]:not(.study-abbr),label,summary,[contenteditable]:not([contenteditable="false"]),[role="button"]:not([data-mark-key]),[role="link"],dialog,[role="dialog"],#panel');
+  return !!target?.closest?.('input,textarea,select,option,button,a[href]:not(.study-abbr),label,summary,[contenteditable]:not([contenteditable="false"]),[role="button"]:not([data-mark-key],.study-abbr),[role="link"],dialog,[role="dialog"],#panel');
 }
 function isStandaloneControl(target){
-  return !!target?.closest?.('input,textarea,select,option,button,a.pg,a[data-standalone-link],label,summary,[contenteditable]:not([contenteditable="false"]),[role="button"]:not([data-mark-key]),dialog,[role="dialog"],#panel');
+  return !!target?.closest?.('input,textarea,select,option,button,a.pg,a[data-standalone-link],label,summary,[contenteditable]:not([contenteditable="false"]),[role="button"]:not([data-mark-key],.study-abbr),dialog,[role="dialog"],#panel');
 }
 function bindReaderInput({state, main, begin, wordAt, paint, commit, edit, close}) {
   const holdDelay=450;

@@ -1,6 +1,6 @@
 /* Home keeps the compact v556 dashboard and uses the reader’s scaled Noto type. */
 :root {--home-page:#f7f6f1;--home-surface:#fffefa;--home-ink:#101419;--home-muted:var(--home-ink);--home-blue:#08699c;--home-wash:#e3edf5;--home-line:#7c8892;--home-on-blue:#fff}
-:root[data-theme=dark] {--home-page:#121212;--home-surface:#1d1d1d;--home-ink:#fafafa;--home-muted:var(--home-ink);--home-blue:#5594d7;--home-wash:#1d252c;--home-line:#777d80;--home-on-blue:#101419}
+:root[data-theme=dark] {--home-page:#121212;--home-surface:#1d1d1d;--home-ink:#fafafa;--home-muted:var(--home-ink);--home-blue:#83b6ec;--home-wash:#1d252c;--home-line:#777d80;--home-on-blue:#101419}
 :root:has(#desk:not([hidden])),body:has(#desk:not([hidden])) {background-color:var(--home-page)}
 body:has(#desk:not([hidden])){--page:var(--home-page);--surface:var(--home-surface);--ink:var(--home-ink);--muted:var(--home-ink);--accent:var(--home-blue);--action-fill:var(--home-blue);--on-accent:var(--home-on-blue);--rule:var(--home-line)}
 body #desk.page {

@@ -1,6 +1,6 @@
 /* Study diagrams are drawn after mark units are registered. Unrecognized blocks retain their original text. */
 window.HazzardDiagrams=(()=>{
-  const ns='http://www.w3.org/2000/svg',width=352;
+  const ns='http://www.w3.org/2000/svg';
   const measure=document.createElement('canvas').getContext('2d');
   function node(tag,attrs={},value){
     const el=document.createElementNS(ns,tag);
@@ -9,9 +9,10 @@ window.HazzardDiagrams=(()=>{
     return el;
   }
   function lines(text,limit){
-    measure.font='16px "Noto Sans",Arial,sans-serif';
     const out=[];let row='';
-    for(const word of text.split(/\s+/)){
+    // Keep a printed page number with its prefix and a chart value with its separator.
+    const words=text.trim().replace(/(\bpp?\.|עמ[׳'])\s+(?=\d)/giu,'$1\u00a0').split(/[ \t\r\n]+/);
+    for(const word of words){
       const proposal=row?row+' '+word:word;
       if(row&&measure.measureText(proposal).width>limit){out.push(row);row=word;}else row=proposal;
       if(measure.measureText(row).width>limit){
@@ -30,7 +31,7 @@ window.HazzardDiagrams=(()=>{
     svg.append(node('path',{d:'M'+x+' '+y+' V'+mid+' H'+toX+' V'+(toY-4),class:'diagram-edge'}));
     svg.append(node('path',{d:'M'+(toX-4)+' '+(toY-8)+' l4 6 4 -6',class:'diagram-edge'}));
   }
-  function flow(svg,text){
+  function flow(svg,text,width,rtl){
     const steps=[];let decision=null;
     for(const raw of text.split(/\n/)){
       if(!raw.trim())continue;
@@ -38,7 +39,9 @@ window.HazzardDiagrams=(()=>{
       if(branch){
         const key=branch[1].toLowerCase();
         if(!decision||decision[key])return null;
-        decision[key]=branch[2].trim();continue;
+        const stages=branch[2].trim().split(/\s*(?:->|→)\s*/);
+        if(stages.some(value=>!value))return null;
+        decision[key]=stages;continue;
       }
       decision=null;
       for(const token of raw.split(/\s*(?:->|→)\s*/)){
@@ -48,33 +51,66 @@ window.HazzardDiagrams=(()=>{
       }
     }
     if(!steps.length||steps.some(s=>(s.yes||s.no)&&!(s.yes&&s.no)))return null;
+    const branchLabels=rtl?{yes:'כן',no:'לא'}:{yes:'Yes',no:'No'};
     let y=12;const center=width/2;
-    function box(value,x,top,w,kind='step'){
-      const words=lines(value,w-28),h=words.length*21+18;
+    function box(value,x,top,w,kind='step',branch=''){
+      const stages=(Array.isArray(value)?value:[value]).map(v=>lines(v,w-28));
+      const header=branch?22:0,h=stages.reduce((n,rows)=>n+rows.length*21,18+header)+(stages.length-1)*20;
       svg.append(node('rect',{x:x-w/2,y:top,width:w,height:h,rx:9,class:'diagram-box '+kind}));
-      label(svg,words,x,top+24);return h;
+      if(branch)svg.append(node('text',{x:x+(rtl?1:-1)*(w/2-14),y:top+20,'text-anchor':'start',class:'diagram-branch'},branch));
+      let baseline=top+24+header;
+      for(const [i,rows] of stages.entries()){
+        label(svg,rows,x,baseline);
+        baseline+=rows.length*21;
+        if(i+1<stages.length){connector(svg,x,baseline-15,x,baseline);baseline+=20;}
+      }
+      return h;
+    }
+    function wideBranches(step,top,continues){
+      // Each alternative is fed from the same fork. A separate rail rejoins them only if another step follows.
+      const rail=rtl?width-8:8,tip=rtl?width-26:26,sign=rtl?-1:1;
+      const destinations=[],fork=top+12;let next=fork+12;
+      svg.append(node('path',{d:'M'+center+' '+top+' V'+fork+' H'+rail,class:'diagram-edge'}));
+      for(const key of ['yes','no']){
+        const h=box(step[key],center,next,width-52,'step',branchLabels[key]),port=next+h/2;
+        svg.append(node('path',{d:'M'+rail+' '+(destinations.at(-1)??fork)+' V'+port+' H'+(tip-sign*2),class:'diagram-edge'}));
+        svg.append(node('path',{d:'M'+(tip-sign*8)+' '+(port-4)+' l'+(sign*6)+' 4 '+(-sign*6)+' 4',class:'diagram-edge'}));
+        destinations.push(port);next+=h+12;
+      }
+      if(!continues)return next-12;
+      for(const port of destinations)svg.append(node('path',{d:'M'+(width-tip)+' '+port+' H'+(width-rail),class:'diagram-edge'}));
+      svg.append(node('path',{d:'M'+(width-rail)+' '+destinations[0]+' V'+next+' H'+center,class:'diagram-edge'}));
+      return next;
     }
     for(const [i,step] of steps.entries()){
       const branching=Boolean(step.yes&&step.no);
       const h=box(step.value,center,y,width-32,branching?'decision':'step');y+=h;
       if(branching){
-        const top=y+42,centers=[width/4,3*width/4],ends=[];
-        for(const [k,key] of ['yes','no'].entries()){
-          const x=centers[k];connector(svg,center,y,x,top);
-          svg.append(node('text',{x:x+10,y:top-7,'text-anchor':'start',class:'diagram-branch'},key==='yes'?'Yes':'No'));
-          ends.push(top+box(step[key],x,top,width/2-12));
-        }
-        y=Math.max(...ends);
-        if(i+1<steps.length){
-          ends.forEach((end,k)=>svg.append(node('path',{d:'M'+centers[k]+' '+end+' V'+(y+10)+' H'+center,class:'diagram-edge'})));
-          y+=10;
+        const column=width/2-12,space=column-28;
+        const longBranch=[step.yes,step.no].some(stages=>stages.length>1||lines(stages[0],space).length>8||
+          stages[0].split(/\s+/).some(word=>measure.measureText(word).width>space));
+        if(longBranch)y=wideBranches(step,y,i+1<steps.length);
+        else{
+          const top=y+42,centers=rtl?[3*width/4,width/4]:[width/4,3*width/4],ends=[];
+          for(const [k,key] of ['yes','no'].entries()){
+            const x=centers[k];connector(svg,center,y,x,top);
+            svg.append(node('text',{x:x+(rtl?-10:10),y:top-7,'text-anchor':'start',class:'diagram-branch'},branchLabels[key]));
+            ends.push(top+box(step[key],x,top,column));
+          }
+          y=Math.max(...ends);
+          if(i+1<steps.length){
+            ends.forEach((end,k)=>svg.append(node('path',{d:'M'+centers[k]+' '+end+' V'+(y+10)+' H'+center,class:'diagram-edge'})));
+            y+=10;
+          }
         }
       }
       if(i+1<steps.length){connector(svg,center,y,center,y+24);y+=24;}
     }
-    return {height:y+12,title:'Flowchart',pages:[]};
+    const then=rtl?' ואז ':' then ';
+    const description=steps.map(s=>s.yes?s.value+' '+branchLabels.yes+': '+s.yes.join(then)+' '+branchLabels.no+': '+s.no.join(then):s.value).join('\n');
+    return {height:y+12,title:rtl?'תרשים זרימה':'Flowchart',firstStep:steps[0].value,description,pages:[]};
   }
-  function chart(svg,text){
+  function chart(svg,text,width,rtl){
     let type='',title='';const data=[];
     for(const raw of text.split(/[\n;]/).map(s=>s.trim()).filter(Boolean)){
       const field=/^(type|title):\s*(.+)$/i.exec(raw);
@@ -85,12 +121,16 @@ window.HazzardDiagrams=(()=>{
       data.push({label:cells[0],n,value:cells[1],page:cells[2]||''});
     }
     if(!['bar','line'].includes(type)||!title||!data.length||type==='line'&&data.length<2)return null;
-    const min=Math.min(0,...data.map(d=>d.n)),max=Math.max(0,...data.map(d=>d.n)),span=max-min||1;
+    const min=Math.min(0,...data.map(d=>d.n)),largest=Math.max(0,...data.map(d=>d.n));
+    // A complete percentage track represents 100%, even when the largest observed value is lower.
+    const percentBars=type==='bar'&&min===0&&largest<=100&&data.every(d=>d.value.endsWith('%'));
+    const max=percentBars?100:largest,span=max-min||1;
+    const labelX=rtl?width-12:12;
     let height=16;
     if(type==='bar'){
       const x=n=>12+(width-24)*(n-min)/span;
       for(const d of data){
-        const name=lines(d.label+' · '+d.value,width-26);label(svg,name,12,height+14,'start');height+=name.length*21+3;
+        const name=lines(d.label+' ·\u00a0'+d.value,width-26);label(svg,name,labelX,height+14,'start');height+=name.length*21+3;
         svg.append(node('rect',{x:12,y:height,width:width-24,height:9,rx:4,class:'diagram-track'}));
         svg.append(node('rect',{x:Math.min(x(0),x(d.n)),y:height,width:Math.abs(x(d.n)-x(0)),height:9,rx:4,class:'diagram-bar'}));height+=27;
       }
@@ -99,16 +139,26 @@ window.HazzardDiagrams=(()=>{
       svg.append(node('path',{d:'M24 '+y(0)+' H'+(width-24),class:'diagram-axis'}));
       svg.append(node('polyline',{points:data.map((d,i)=>x(i)+','+y(d.n)).join(' '),class:'diagram-series'}));
       data.forEach((d,i)=>svg.append(node('circle',{cx:x(i),cy:y(d.n),r:4,class:'diagram-bar'})));
-      height=156;for(const [i,d] of data.entries()){
-        const name=lines((i+1)+'. '+d.label+' · '+d.value,width-24);label(svg,name,12,height,'start');height+=name.length*21+3;
+      // Match each plotted point to the numbered label below it.
+      const tickStep=Math.ceil(data.length/Math.max(1,Math.floor((width-48)/26)));
+      for(let i=0;i<data.length;i+=tickStep)svg.append(node('text',{x:x(i),y:147,'text-anchor':'middle',class:'diagram-index'},String(i+1)));
+      height=174;for(const [i,d] of data.entries()){
+        const name=lines((i+1)+'. '+d.label+' ·\u00a0'+d.value,width-24);label(svg,name,labelX,height,'start');height+=name.length*21+3;
       }
     }
-    return {height:height+4,title,pages:[...new Set(data.map(d=>d.page).filter(Boolean))]};
+    const description=data.map(d=>d.label+' · '+d.value+(d.page?' · '+d.page:'')).join('\n');
+    return {height:height+4,title,description,pages:[...new Set(data.map(d=>d.page).filter(Boolean))]};
   }
-  const pendingFolds=new WeakSet();
+  const pendingFolds=new WeakSet(),layouts=new WeakMap();
   function mount(root){
+    const style=getComputedStyle(document.documentElement);
+    const scale=parseFloat(style.getPropertyValue('--fs'))||1,width=352/scale;
+    const family=style.getPropertyValue('--ui').trim()||'sans-serif';
+    const layout=width+' '+family;
+    measure.font='16px '+family;
     for(const code of root.querySelectorAll('pre>code.language-flow,pre>code.language-chart')){
-      const pre=code.parentNode;if(pre.closest('.study-diagram'))continue;
+      const pre=code.parentNode,existing=pre.closest('.study-diagram');
+      if(existing&&layouts.get(existing)===layout)continue;
       const fold=pre.closest('details:not([open])');
       if(fold){
         if(!pendingFolds.has(fold)){
@@ -121,19 +171,41 @@ window.HazzardDiagrams=(()=>{
         }
         continue;
       }
-      const svg=node('svg',{role:'button',tabindex:0,'aria-haspopup':'dialog'}),raw=code.textContent;
-      const result=code.classList.contains('language-flow')?flow(svg,raw):chart(svg,raw);
+      const svg=existing?.querySelector(':scope>svg')||node('svg',{role:'button',tabindex:0,'aria-haspopup':'dialog'});
+      const raw=code.textContent,isFlow=code.classList.contains('language-flow');
+      const languageSample=isFlow?raw:raw.match(/^\s*title:\s*(.+)$/im)?.[1]||raw;
+      const rtl=/\p{Script=Hebrew}/u.test(languageSample.match(/\p{L}/u)?.[0]||'');
+      svg.dataset.readerMetadata='diagram';
+      svg.setAttribute('direction',rtl?'rtl':'ltr');
+      svg.replaceChildren();
+      const result=isFlow?flow(svg,raw,width,rtl):chart(svg,raw,width,rtl);
       if(!result){pre.classList.add('diagram-fallback');continue;}
-      svg.setAttribute('viewBox','0 0 '+width+' '+result.height);svg.setAttribute('aria-label',result.title+' · open full screen');
-      svg.prepend(node('title',{},result.title),node('desc',{},raw));svg.addEventListener('keydown',e=>{
+      const previous=(existing||pre).previousElementSibling;
+      const heading=previous?.matches('p')?previous.querySelector(':scope>strong:only-child')?.textContent.trim():'';
+      const authoredTitle=heading&&heading===previous.textContent.trim()&&(isFlow||heading===result.title)?heading:'';
+      const title=authoredTitle||result.title;
+      const name=isFlow&&!authoredTitle?title+' · '+result.firstStep:title;
+      svg.setAttribute('viewBox','0 0 '+width+' '+result.height);
+      svg.setAttribute('aria-label',name+(rtl?' · פתיחה במסך מלא':' · open full screen'));
+      const drawing=node('g',{'aria-hidden':'true'});
+      drawing.append(...svg.childNodes);
+      svg.append(node('title',{},name),node('desc',{},result.description),drawing);
+      if(existing){layouts.set(existing,layout);continue;}
+      svg.addEventListener('keydown',e=>{
         if(e.key==='Enter'||e.key===' '){e.preventDefault();window.HazzardOpenZoom?.(svg);}
       });
-      const fig=document.createElement('figure');fig.className='study-diagram';const caption=document.createElement('figcaption');caption.textContent=result.title;
+      const fig=document.createElement('figure');fig.className='study-diagram';layouts.set(fig,layout);
+      const caption=document.createElement('figcaption');caption.textContent=title;caption.dir=rtl?'rtl':'ltr';
+      if(authoredTitle)caption.className='sr-only';
       for(const key of ['readingFullOnly','readingQuickOnly','readingPoint'])if(key in pre.dataset)fig.dataset[key]=pre.dataset[key];
       pre.before(fig);fig.append(caption,svg);
       if(result.pages.length){const cite=document.createElement('small');cite.textContent=result.pages.join(' · ');fig.append(cite);}
       pre.hidden=true;fig.append(pre);
     }
   }
+  // A cached chapter can return after the reader changed text size or font.
+  function refresh(){const copy=document.getElementById('copy');if(copy?.querySelector('.study-diagram'))mount(copy);}
+  new MutationObserver(refresh).observe(document.documentElement,{attributes:true,attributeFilter:['data-text-size','data-font']});
+  document.addEventListener('reader-route-ready',refresh);
   return {mount};
 })();

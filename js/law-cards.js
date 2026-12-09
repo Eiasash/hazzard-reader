@@ -176,9 +176,9 @@ window.HazzardLawCards = (() => {
   }
   // A Hebrew citation stays right-to-left even when it opens with "PDF".
   const primaryDir=text=>{const t=String(text||''),he=(t.match(/[\u05d0-\u05ea]/g)||[]).length,en=(t.match(/[A-Za-z]/g)||[]).length;return he&&(he>=en||/^[^A-Za-z\u05d0-\u05ea]*[\u05d0-\u05ea]/.test(t))?'rtl':'auto';};
-  function sourcesFor(card,layout){
+  function sourcesFor(card,layout,he){
     const details=document.createElement('details');details.className='law-sources';details.dataset.readerMetadata='source';
-    const label=document.createElement('summary');label.textContent='Sources';details.append(label);
+    const label=document.createElement('summary');label.textContent=he?'מקורות':'Sources';label.lang=he?'he':'en';details.append(label);
     for(const item of card.sources||[]){
       const [docTitle,locText]=sourceParts(item);
       const line=document.createElement('p');line.dir=primaryDir(docTitle);
@@ -262,8 +262,16 @@ window.HazzardLawCards = (() => {
       list.append(li);
     }
     section.append(list);
-    if(card.questions?.length){const asked=HazzardEvidence.askedBadge(card.questions.map(q=>[q.id,q]),card.title);asked.classList.remove('exam-links');section.append(asked);}
-    const source=sourcesFor(card,layout);if(source)section.append(source);
+    const he=primaryDir(card.studyTitle||card.title)==='rtl';
+    if(card.questions?.length){
+      const asked=HazzardEvidence.askedBadge(card.questions.map(q=>[q.id,q]),card.title,undefined,he?'נשאל בבחינה:':'Asked');
+      if(he){
+        const toggle=asked.querySelector('.exam-count-toggle');
+        toggle.lang='he';toggle.dir='rtl';
+      }
+      asked.classList.remove('exam-links');section.append(asked);
+    }
+    const source=sourcesFor(card,layout,he);if(source)section.append(source);
     return section;
   }
   // "Harrison 22e ch. 26 – Title" → edition heading + "Ch. 26 · Title" row label.
@@ -325,6 +333,13 @@ window.HazzardLawCards = (() => {
   async function decorate(copy,selected='',saved={}){
     const cid=copy.dataset.chapterId;
     if((cid!=='laws'&&cid!=='articles')||copy.querySelector('.law-lessons'))return;
+    if(cid==='laws'){
+      // Read the same legal locator the doctor sees; older authored labels can name a different subsection.
+      for(const link of copy.querySelectorAll('a.study-source-link[aria-label]')){
+        const visible=link.textContent.trim();
+        if(visible&&!link.getAttribute('aria-label').includes(visible))link.setAttribute('aria-label',visible);
+      }
+    }
     const data=await read(),articleSet=new Set(data.articles.cards),all=[...data.cards,...data.articles.cards],byId=new Map(all.map(c=>[c.id,c]));
     let requested=byId.get(selected);if(requested?.companionOf)requested=byId.get(requested.companionOf);
     const clinical=c=>isHarrisonCard(c)||!!c.articleItem||articleSet.has(c);

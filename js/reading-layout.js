@@ -116,7 +116,8 @@ window.HazzardReading = (() => {
     };
     const selected=new Set(node.matches(sourcesSelect)?[node,...node.querySelectorAll(sourcesSelect)]:node.querySelectorAll(sourcesSelect));
     for(const cite of selected){
-      if(cite.closest('.section-sources,.reading-section-footer,.reading-source-former,.study-abbr,nav,.law-source-index,.study-question-row,[data-reader-metadata="abbr-expansion"]'))continue;
+      // A table citation belongs to its row, including when that table is opened full-screen.
+      if(cite.closest('td,th,.section-sources,.reading-section-footer,.reading-source-former,.study-abbr,nav,.law-source-index,.study-question-row,[data-reader-metadata="abbr-expansion"]'))continue;
       if(cite.closest('details')!==node.closest('details')&&node.tagName!=='DETAILS')continue;
       if(cite.querySelector('img')||cite.matches('a')&&cite.closest('summary'))continue;
       const links=cite.matches('a[href]')?[cite]:[...cite.querySelectorAll('a[href]:not(.study-abbr)')];
@@ -482,14 +483,16 @@ window.HazzardReading = (() => {
       }
     }
     const numbers=copy.querySelector(':scope > #study-key-numbers');
+    const test=copy.querySelector(':scope > details.study-test,:scope > details[data-study-group="recall"]');
+    if(test)test.dataset.readingExtra='test';
     const hooks=copy.querySelector(':scope > #chapter-cram');
     if(numbers){numbers.open=false;numbers.dataset.readingExtra='numbers';}
     if(hooks){hooks.open=false;hooks.dataset.readingExtra='hooks';}
     if(he){
-      for(const d of [numbers,hooks,...late].filter(Boolean)){
+      for(const d of [numbers,hooks,test,...late].filter(Boolean)){
         d.dir='rtl';d.lang='he';
         const heading=d.querySelector(':scope>summary h2')||d.querySelector(':scope>summary');
-        const translated={numbers:'מספרים חשובים',quirks:'הערות לספר'}[d.dataset.readingExtra];
+        const translated={numbers:'מספרים חשובים',quirks:'הערות לספר',test:'בחינה עצמית'}[d.dataset.readingExtra];
         if(heading&&translated){
           const original=document.createElement('span');original.hidden=true;original.append(...heading.childNodes);
           heading.append(original,meta('span','reading-fold-label',translated));
@@ -515,15 +518,14 @@ window.HazzardReading = (() => {
       if(el!==title&&!el.dataset.readingQuickOnly&&!el.dataset.readingPoint&&!el.matches('[data-reading-extra],.revision-switch,details.study-test,.study-flashcards'))
         el.dataset.readingFullOnly='1';
     }
-    const switcher=meta('nav','reading-switch');switcher.setAttribute('aria-label',he?'תצוגת הסיכום':'Summary view');
+    const switcher=meta('nav','reading-switch');switcher.dir=he?'rtl':'ltr';switcher.setAttribute('aria-label',he?'תצוגת הסיכום':'Summary view');
     for(const [mode,label] of [['quick',he?'תקציר':'Quick revision'],['full',he?'סיכום מלא':'Full summary']]){
       const a=makeLink(label,'?chapter='+encodeURIComponent(ch)+'&focus='+(mode==='quick'?'revision':'full'),'reading-mode-link');
       a.dataset.summaryMode=mode;switcher.append(a);
     }
     if(title)title.after(switcher);else copy.prepend(switcher);
-    const test=copy.querySelector(':scope > details.study-test,:scope > details[data-study-group="recall"]');
     for(const e of [numbers,hooks,...late.sort((a,b)=>['hams','israel','quirks'].indexOf(a.dataset.readingExtra)-['hams','israel','quirks'].indexOf(b.dataset.readingExtra)),test].filter(Boolean))copy.append(e);
-    if(test){delete test.dataset.readingFullOnly;test.dataset.readingExtra='test';}
+    if(test)delete test.dataset.readingFullOnly;
     for(const box of copy.querySelectorAll('details.study-current-practice'))box.open=false;
     for(const group of copy.querySelectorAll('.chapter-exam-membership'))group.classList.add('reading-past-list');
     for(const group of copy.querySelectorAll('details.study-group[data-study-group="exams"]'))group.classList.add('reading-past-list');
