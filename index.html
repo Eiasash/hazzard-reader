@@ -5006,11 +5006,20 @@ function addTableControls(table,root,chapter,route,title,kind,counts){
      const headings=[...root.querySelectorAll('h2,h3,h4,h5,h6')];
      return headings.findLast(h=>h.compareDocumentPosition(table)&Node.DOCUMENT_POSITION_FOLLOWING);
    };
+   let nearbyCaption;
+   for(let node=above,steps=0;node&&steps<4&&!node.matches('h1,h2,h3,h4,h5,h6,table,.table-wrap');node=node.previousElementSibling,steps++){
+     if(node.matches('.book-caption,figcaption')||/^table\s+\d[\d.-]*/i.test(tableText(node))){
+       nearbyCaption=node;break;
+     }
+   }
    const captionSource=table.caption||wrap.closest('.study-numbers')?.querySelector(':scope > summary')||
-     (above?.matches('.book-caption,h2,h3,h4,h5,h6,caption,figcaption')||boldCaption?above:nearest());
-   const captionText=captionSource?.querySelector('.reading-fold-label')?.textContent||tableText(captionSource);
+     nearbyCaption||(above?.matches('h2,h3,h4,h5,h6,caption')||boldCaption?above:nearest());
+   const plainCaption=captionSource?.cloneNode(true);
+   plainCaption?.querySelectorAll('[data-reader-metadata],.exam-count,.reading-abbr-first').forEach(node=>node.remove());
+   const captionText=captionSource?.querySelector('.reading-fold-label')?.textContent||tableText(plainCaption);
    const context=/^(?:\d+|law|articles)$/.test(chapter)?notebookTitle(chapter):'';
-   tableHeadings.set(table,{chapter:context,caption:privateTable?fallback:scan?[captionText,caption||fallback].filter(Boolean).join(' · '):title||captionText||caption||fallback});
+   const suppliedTitle=title&&tableDisplayTitle(record);
+   tableHeadings.set(table,{chapter:context,caption:privateTable?fallback:scan?[...new Set([captionText,caption||fallback].filter(Boolean))].join(' · '):suppliedTitle||captionText||caption||fallback});
    if(!scan)phoneTableRows(table,Boolean(route.concept)||chapter==='16'&&table.tHead?.rows[0]?.cells[1]?.textContent.trim()==='Representative NH problems');
   if(wrap.matches('.table-wrap[aria-label="Table"]'))wrap.setAttribute('aria-label',record.title);
   const bar=document.createElement('div'),open=document.createElement('button');

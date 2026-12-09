@@ -219,7 +219,7 @@ body #mcqViewport .mcq-option-row:has(.wrong) {background:color-mix(in srgb,#d95
  body #mcqViewport .mcq-cross:not([hidden]) {display:grid;gap:1px;place-content:center;justify-items:center;min-block-size:44px;border-inline-start:1px solid var(--rule)}
  body #mcqViewport .mcq-cross>span {display:block;font:500 11px/1.1 var(--ui);white-space:nowrap}
  .note-sheet-open [data-note-editor], dialog.sim-submit-sheet {
-   position:fixed;inset:auto 0 calc(var(--app-tabs-height,48px) + 4px);z-index:12;
+   position:fixed;inset:auto 0 calc(var(--vv-bottom-gap,0px) + var(--tabs-height,48px) + 4px);z-index:12;
    inline-size:min(100% - 16px,560px);box-sizing:border-box;margin-inline:auto;padding:12px;
    border:1px solid var(--control);border-radius:10px;background:var(--surface);color:var(--ink);box-shadow:0 4px 24px #0004
  }
