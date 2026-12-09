@@ -2,225 +2,441 @@
 
 # Sleep Disorders
 
-Poor sleep in older adults reflects comorbidity burden far more than chronological age alone. Before choosing therapy, determine whether the core complaint is disordered breathing, an evening urge to move, dream enactment, a shifted circadian clock, or chronic insomnia—and always review medications and medical contributors first.
+Poor sleep in older adults reflects **comorbidity burden** far more than age alone. First distinguish disordered breathing, an evening urge to move, dream enactment, circadian shifts, and chronic insomnia. Always review medications and medical contributors before prescribing sleep drugs.
 
 ## Sleep and aging
 
-Sleep is a reversible behavioral state defined by decreased environmental responsiveness and stereotypical electroencephalogram (EEG) patterns that tend to cycle roughly every **90 minutes** between two major states: nonrapid eye movement (NREM) sleep and rapid eye movement (REM) sleep (<a href="?chapter=44#p643">p643</a>). NREM sleep progresses from N1 (light sleep) through N2 to N3 (slow-wave, deep sleep), from which arousal is hardest. REM sleep features wake-like brain activity, rapid eye movements, vivid dreaming on waking, and paralysis of all skeletal muscles except those of the eyes and the diaphragm (Hazzard pp643 and 654 print "a complete loss of skeletal muscle tone" *[sic]*; the book's own <a href="?chapter=61#p947">p947</a> and Harrison 22e, p. 210, spare the eye and respiratory muscles) (<a href="?chapter=44#p643">p643</a>).
+### Normal sleep architecture and aging
 
-Normal aging alters sleep architecture even in healthy individuals (<a href="?chapter=44#book-figure-44-1">Figure 44-1</a>). **Sleep latency** (the time from trying to sleep until sleep begins) lengthens, sleep becomes more fragmented with more **wake after sleep onset (WASO)** (total time awake after sleep first begins), and **sleep efficiency** (time actually asleep divided by time in bed) declines (<a href="?chapter=44#p643">p643</a>–<a href="?chapter=44#p644">644</a>). Older adults spend more time awake during the night mainly because they wake more often, not because they cannot fall back asleep (Harrison 22e, p. 210). **N3 (slow-wave) sleep** decreases from early adulthood, more prominently in men, and may be completely absent in older adults (Harrison 22e, p. 210), whereas whether REM sleep changes with aging is less clear (<a href="?chapter=44#p643">p643</a>). Objective testing shows that healthy older adults have a lower propensity to fall asleep when given nap opportunities (suggesting a lower sleep drive), yet daytime naps and unplanned naps are more common in older adults and are associated with comorbidities such as **depression, pain, and nocturia** (<a href="?chapter=44#p643">p643</a>–<a href="?chapter=44#p644">644</a>).
+Sleep is a reversible behavioral state with reduced environmental responsiveness and cyclic electroencephalogram (EEG) patterns. Every **90 minutes**, sleep cycles between nonrapid eye movement (NREM) and rapid eye movement (REM) stages. NREM deepens from light N1 through N2 to slow-wave N3. REM features wake-like brain activity, vivid dreams, and skeletal muscle paralysis sparing the eyes and diaphragm.
 
-More than **two-thirds** of older people with multiple comorbidities report sleep problems, and poor sleep tracks more closely with comorbidity burden than with chronological age (<a href="?chapter=44#p643">p643</a>–<a href="?chapter=44#p644">644</a>). Many experts believe aging reduces the ability to sleep rather than the need for it; therefore, new daytime sleepiness, repeated nocturia, or frequent painful awakenings warrant evaluation for contributory illness and medications rather than dismissal as normal aging (<a href="?chapter=44#p643">p643</a>–<a href="?chapter=44#p644">644</a>). Poor sleepers experience worse health-related quality of life, greater medication use, and higher health-care utilization, and longer WASO is associated with greater cognitive decline (<a href="?chapter=44#p644">p644</a>). Sleep also appears important for clearing **amyloid-β (Aβ)** via the glymphatic system in animal models: excessive daytime sleepiness and napping are linked to cerebrospinal fluid amyloid-β and longitudinal amyloid-β positivity, and experimentally induced acute sleep deprivation induces amyloid-β accumulation in healthy adults, suggesting a possible bidirectional relationship in which disturbed sleep may both contribute to and serve as an early marker of neurodegeneration (<a href="?chapter=44#p644">p644</a>). Epidemiologic studies also demonstrate a **U- or J-shaped** relationship between both short and long sleep durations and mortality, while age-related decline in N3 sleep (which is linked to growth hormone secretion) may partly explain lower growth hormone in older men; decreased sleep is further linked to obesity and diabetes mellitus (<a href="?chapter=44#p644">p644</a>).
+Normal aging causes **longer sleep latency** and fragmented sleep with higher wake after sleep onset (WASO). Sleep efficiency (time asleep divided by time in bed) declines. Nighttime wakefulness rises from frequent awakenings rather than trouble falling back asleep. Deep N3 sleep drops from early adulthood, especially in men, and may disappear.
 
-Tested: [June 2023 Q43](?chapter=bank&q=mcq-c6818d990da1a7ac4b1db4da) · [June 2026 Q50](?chapter=bank&q=mcq-722507b469ee330def4732a6)
+![Figure 44-1: Age increases wake after sleep onset (WASO) and reduces slow-wave sleep (p. 644)](hazzard8e_ch44_figure44-1.webp)
+
+| Sleep feature | Definition or physiology | Change with normal aging |
+| --- | --- | --- |
+| Deep N3 (slow-wave) sleep | Deepest NREM stage, parallels growth hormone | Declines early, especially in men, may disappear |
+| REM sleep | Wake-like EEG, dreaming, atonia sparing eyes and diaphragm | Age-related change remains unclear |
+| Sleep latency and fragmentation | Time to sleep onset and nighttime awakenings | Both increase as sleep efficiency falls |
+| Wake after sleep onset (WASO) | Total time awake after initial sleep onset | Increases mainly from frequent awakenings |
+
+### Comorbidity burden and aging
+
+Over two-thirds of older adults with multiple comorbidities report poor sleep. This reflects illness burden rather than age alone. Healthy older adults actually show lower daytime sleep propensity when offered naps. Unplanned daytime napping suggests **comorbidities like depression, pain, or nocturia**.
+
+Aging reduces the ability to sleep, not the need for sleep. Never dismiss new daytime sleepiness, repeated nocturia, or painful awakenings as normal aging. Always evaluate underlying medical illnesses and medications.
+
+### Health consequences of poor sleep
+
+Poor sleep lowers quality of life and increases medication and health-care use. Longer WASO links to cognitive decline. In animal models, sleep clears amyloid-beta (Aβ) through the glymphatic system.
+
+In humans, acute sleep deprivation raises Aβ, and daytime sleepiness tracks amyloid positivity. This suggests a bidirectional link with neurodegeneration. Sleep duration shows a **U- or J-shaped relationship** with mortality. Declining N3 parallels lower growth hormone in older men, while short sleep links to obesity and diabetes.
+
+<p class="section-sources">Sources: <a href="?chapter=44#p643">Hazzard pp. 643–644</a>; <a href="?chapter=44#book-figure-44-1">Figure 44-1</a>; Harrison 22e, p. 210.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-722507b469ee330def4732a6,mcq-c6818d990da1a7ac4b1db4da">Asked 2x · 2026, 2023</a></p>
 
 ## Sleep-disordered breathing
 
-**Sleep-disordered breathing (SDB)** consists of repetitive complete (**apnea**) or partial (**hypopnea**) cessation of airflow lasting **at least 10 seconds** (<a href="?chapter=44#p644">p644</a>). Events are classified as **obstructive sleep apnea (OSA)** when respiratory effort persists against an obstructed upper airway, **central sleep apnea (CSA)** when breathing effort ceases simultaneously owing to a momentary defect in central respiratory control, and **mixed** when both components occur (<a href="?chapter=44#p644">p644</a>–<a href="?chapter=44#p646">646</a>). OSA is by far the most common form, although OSA and CSA frequently overlap. Heart failure is the most commonly recognized cause of CSA—often manifesting as **Cheyne-Stokes respiration** (periodic cycling between hypoventilation and hyperventilation)—while stroke, opioid use, and hypoventilation syndromes are other major causes (<a href="?chapter=44#p645">p645</a>).
+### Mechanisms, epidemiology, and risks
 
-In a 2007–2010 cohort of middle-aged adults, moderate-to-severe SDB was estimated in **6%** of women and **13%** of men, and OSA remains underdiagnosed, particularly in women (<a href="?chapter=44#p646">p646</a>). In most studies, OSA risk increases with age until plateauing around **age 70**; premenopausal status appears protective, so the sex gap narrows in older adults (<a href="?chapter=44#p646">p646</a>). Age-dependent risk factors (<a href="?chapter=44#book-table-44-1">Table 44-1</a>) include higher body mass index (BMI) and central obesity, reduced pharyngeal muscle tension, altered airway anatomy, increased airway collapsibility, lower thyroid function, and reduced lung volume (<a href="?chapter=44#p646">p646</a>). CSA is **two to three times** more prevalent at ages **65 to 90** years than at ages **39 to 64** years—likely reflecting accrued heart failure, atrial fibrillation, chronic kidney disease, and chronic pain requiring opioids—and upwards of **50%** of patients with stable heart failure are estimated to have some SDB, many with combined CSA and OSA (<a href="?chapter=44#p646">p646</a>).
+**Sleep-disordered breathing (SDB)** consists of complete (apnea) or partial (hypopnea) airflow stops lasting at least 10 seconds. Obstructive sleep apnea (OSA) occurs when breathing effort continues against a collapsed upper airway. Central sleep apnea (CSA) reflects paused respiratory drive, while mixed events combine both mechanisms.
 
-Obstructive events stem mainly from an anatomically narrow upper airway (excess adiposity, craniofacial structure, tonsillar/peritonsillar tissue, lower lung volumes) alongside inadequate upper-airway neuromuscular activation, whereas central events reflect failure of the respiratory control center to send a signal to breathe, often from an unstable controller oscillating between hyper- and hypoventilation (<a href="?chapter=44#p646">p646</a>). The most significant immediate consequence of OSA is excessive daytime sleepiness with motor vehicle accident risk (<a href="?chapter=44#p646">p646</a>). Downstream mechanisms are multifactorial: sleep fragmentation increases sympathetic activation and nocturnal cortisol and impairs insulin sensitivity (promoting hypertension and diabetes); intrathoracic pressure swings raise **atrial natriuretic peptide** (potentially contributing to **nocturia**), esophageal reflux, and adverse heart failure hemodynamics; and cyclic deoxygenation/reoxygenation injures endothelium and promotes inflammation, predisposing to coronary and cerebrovascular disease (<a href="?chapter=44#p646">p646</a>).
+| SDB type | Mechanism and effort | Common causes or associations |
+| --- | --- | --- |
+| Obstructive (OSA) | Upper airway crowding, weak pharyngeal tone, effort continues | Obesity, older age, female postmenopause |
+| Central (CSA) | Unstable respiratory control, no breathing effort | Cheyne-Stokes heart failure, stroke, opioids, hypoventilation |
+| Mixed | Initial absent effort followed by airway obstruction | Combines central and obstructive mechanisms |
 
-The classic presentation—an obese man with loud snoring, witnessed apneas, frequent awakenings, and daytime sleepiness—is **less predictive in older adults** (<a href="?chapter=44#p646">p646</a>). Other key symptoms include **nocturia**, **insomnia**, **morning headaches**, **nocturnal confusion**, and daytime impairment of mood and cognition (<a href="?chapter=44#p646">p646</a>). An older patient may wake after an apneic event and report only the trip to the bathroom; difficult-to-control hypertension and obesity heighten suspicion, and neither a report of no snoring nor a mildly enlarged prostate explains away nocturia with morning headaches—arrange sleep testing, especially after bladder-directed therapy fails (<a href="?chapter=44#p646">p646</a>–<a href="?chapter=44#p649">649</a>). Use the **Epworth Sleepiness Scale** to quantify sleepiness, seek bed-partner corroboration, and do not let absent classic findings preclude evaluation; in heart failure, orthopnea and paroxysmal nocturnal dyspnea (PND) can overlap with SDB, and opioid use should prompt consideration of CSA (<a href="?chapter=44#p646">p646</a>–<a href="?chapter=44#p647">647</a>). On examination, a neck circumference **greater than 43 cm** in men or **greater than 41 cm** in women predicts SDB (though less strongly in older adults, in whom elevated BMI is also less predictive), and **Friedman palate positions III and IV** (modified Mallampati) indicate high OSA risk (<a href="?chapter=44#p647">p647</a>–<a href="?chapter=44#p648">648</a>).
+![Figure 44-2: Obstructive sleep apnea shows continued respiratory effort, whereas central sleep apnea lacks effort (p. 645)](hazzard8e_ch44_figure44-2.webp)
 
-**Attended in-laboratory polysomnography (PSG)**—which directly records sleep (EEG, electrooculogram [EOG], electromyogram [EMG]), airflow (nasal pressure transducer and oronasal thermistor), chest and abdominal effort belts, and oximetry—is the **gold standard** for defining the **apnea-hypopnea index (AHI)** and assessing alternative sleep diagnoses (<a href="?chapter=44#p647">p647</a>–<a href="?chapter=44#p648">648</a>; Harrison 22e, p. 2279). Hazzard diagnoses SDB when the **AHI is greater than 15** events per hour, or **greater than 5** events per hour with significant symptoms or related comorbidities, with an **AHI greater than 30** events per hour generally indicating severe SDB (<a href="?chapter=44#p645">p645</a>).
+Moderate-to-severe SDB affects 6% of middle-aged women and 13% of middle-aged men. OSA remains underdiagnosed in women, and risk rises until roughly **age 70** as sex gaps narrow. By contrast, CSA is two to three times commoner at ages 65 to 90. CSA affects over half of patients with stable heart failure.
 
-> **Current practice (not the book) — Apnea diagnostic thresholds:** Adult OSA is diagnosed at an AHI of **15 or more** events/hour, or **5 or more** events/hour with relevant symptoms or comorbidities; severity is mild at 5–14 (5 to <15), moderate at 15–29 (15 to <30), and severe at **30 or more** events/hour (Harrison 22e, pp. 2277, 2280).
+Daytime sleepiness causing motor vehicle crashes is the most immediate danger of OSA. Sleep fragmentation raises sympathetic tone, nocturnal cortisol, and insulin resistance, driving hypertension and diabetes. Intrathoracic pressure swings increase atrial natriuretic peptide, worsening **nocturia**, reflux, and heart failure. Cyclic hypoxemia and reoxygenation injure endothelium, promoting coronary and cerebrovascular disease.
 
-**Home sleep apnea testing (HSAT)** is reserved for patients with high pretest probability of OSA and no significant cardiopulmonary comorbidity; it generally does not measure sleep directly, sensor placement may challenge older adults, cardiopulmonary comorbidities increase the likelihood of CSA, and a **negative HSAT does not rule out OSA** (<a href="?chapter=44#p648">p648</a>–<a href="?chapter=44#p649">649</a>). Peripheral arterial tone–based home devices are not validated for central apneas and should not be used in patients taking **alpha-adrenergic blockers** or with **atrial fibrillation** (<a href="?chapter=44#p648">p648</a>).
+### Clinical presentation
 
-**Positive airway pressure (PAP)** is the first-line treatment for SDB (<a href="?chapter=44#p649">p649</a>). **Continuous positive airway pressure (CPAP)** splints the upper airway open, traditionally manually titrated in the sleep laboratory between **5 and 20 cm H2O**; **auto-titrating CPAP (APAP)** adjusts pressure automatically, offers a very small but statistically significant adherence advantage, and can set or deliver therapy without in-laboratory titration (<a href="?chapter=44#p649">p649</a>). CPAP improves sleepiness, quality of life, and mood and is cost-effective above **age 65**; observational studies show it is well tolerated above **age 80** and in **mild-to-moderate dementia**, which is **not** a contraindication (<a href="?chapter=44#p649">p649</a>). An estimated **50% to 70%** of adults remain adherent at **1 year**; adherence may improve with early follow-up, education and expectation setting, humidification, interface comfort, expiratory pressure relief, possible early use of hypnotics, and desensitization (<a href="?chapter=44#p649">p649</a>).
+The classic obese snoring man predicts poorly in older adults. Never let absent snoring or mild prostate enlargement explain away nocturia with morning headaches. Refer for sleep testing, especially when bladder therapy fails.
 
-In **CSA**, many patients with Cheyne-Stokes respiration respond to CPAP and/or supplemental oxygen (and most patients with obesity-hypoventilation syndrome respond to CPAP alone), whereas others need bilevel pressure with a backup respiratory rate (<a href="?chapter=44#p649">p649</a>). **Adaptive servo-ventilation (ASV)** is used for CSA not due to hypoventilation, but Hazzard reports increased mortality with ASV in heart failure with an **ejection fraction below 45%** and generally advises against ASV in this group (<a href="?chapter=44#p649">p649</a>).
+Quantify sleepiness using the Epworth Sleepiness Scale and interview bed partners. Screen for orthopnea, paroxysmal nocturnal dyspnea, and opioid use. Suspect OSA with difficult-to-control hypertension, obesity, or these symptoms:
 
-> **Current practice (not the book) — Adaptive servo-ventilation in heart failure:** SERVE-HF enrolled patients with symptomatic chronic heart failure, left ventricular ejection fraction (LVEF) **45% or less**, and predominantly CSA (AHI ≥15/hour) and found higher all-cause and cardiovascular mortality with ASV; the 2025 American Academy of Sleep Medicine (AASM) CSA guideline conditionally suggests CPAP, bilevel pressure with a backup rate, ASV, low-flow oxygen (in heart failure), oral acetazolamide, and transvenous phrenic nerve stimulation (and against bilevel pressure without a backup rate), limiting ASV in heart failure with reduced ejection fraction (HFrEF) to experienced centers with shared decision-making and close monitoring and follow-up — [SERVE-HF, 2015](https://pubmed.ncbi.nlm.nih.gov/26323938/); [AASM CSA guideline, 2025](https://pubmed.ncbi.nlm.nih.gov/40820608/).
+- **Nocturia** or morning headaches
+- Insomnia
+- Nocturnal confusion
 
-Alternatives for CPAP-intolerant patients include **mandibular advancement devices** (most effective in mild-to-moderate OSA; generally require native teeth, whereas tongue-retaining devices are less validated and less effective; they reduce AHI less than positive airway pressure but achieve comparable major outcomes through better adherence; side effects include temporomandibular joint pain and occlusion changes) and nasal **expiratory positive airway pressure (EPAP)** valves (less validated; mild or salvage use) (<a href="?chapter=44#p649">p649</a>–<a href="?chapter=44#p650">650</a>). **Hypoglossal nerve stimulation** trials in Hazzard were restricted to highly selected CPAP-intolerant patients with a BMI **below 32 kg/m²**, and a cohort of **62** patients aged **65 to 80** years showed significant reductions in AHI and sleepiness (<a href="?chapter=44#p650">p650</a>).
+Neck circumference above 43 cm in men or 41 cm in women suggests SDB. Friedman palate positions III and IV also raise suspicion. Both neck size and body mass index (BMI) predict less reliably with age.
 
-> **Current practice (not the book) — Hypoglossal nerve stimulation eligibility:** Food and Drug Administration (FDA) labeling expanded in 2023 to OSA with an AHI up to 100 and a BMI warning limit of 40 kg/m² (Harrison 22e, p. 2282, still cites AHI 15–65, BMI <35 kg/m², and absence of complete concentric palatal collapse); selection still depends on airway anatomy and PAP failure or intolerance — [Inspire device indications](https://professionals.inspiresleep.com/en-us/indications-and-contraindications/).
+![Figure 44-6: Friedman palate positions III and IV indicate increased OSA risk (p. 648)](hazzard8e_ch44_figure44-6.webp)
 
-Surgical options include **uvulopalatopharyngoplasty (UPPP)** (most common, with variable success and possible recurrence from scar tissue) and **maxillomandibular advancement** (most effective surgery, though extensive with the jaw wired shut for weeks) (<a href="?chapter=44#p650">p650</a>). Behavioral measures—**weight loss** (also the most important preventive strategy for OSA, while preventing heart failure decompensation may prevent heart failure–related CSA), **side sleeping** for supine-predominant OSA, and **avoiding alcohol and sedatives**—also help, and combining modest modalities may control SDB in CPAP-intolerant patients (<a href="?chapter=44#p650">p650</a>). Hazzard notes no drug is approved for SDB itself, while **modafinil** and **armodafinil** are approved for residual excessive daytime sleepiness in treated OSA (acetazolamide has an unclear role in CSA and progesterone failed in obesity-hypoventilation syndrome) (<a href="?chapter=44#p650">p650</a>).
+### Diagnostic testing
 
-> **Current practice (not the book) — Tirzepatide for OSA with obesity:** Once-weekly subcutaneous tirzepatide (maximum tolerated 10 or 15 mg in trials) is approved, alongside a reduced-calorie diet and increased physical activity, to treat moderate-to-severe OSA in adults with obesity; in the two 52-week SURMOUNT-OSA trials, AHI fell by 25.3 and 29.3 events/hour versus 5.3 and 5.5 with placebo — [Malhotra et al., NEJM 2024](https://pubmed.ncbi.nlm.nih.gov/38912654/); Zepbound prescribing information, 2026.
+Attended in-laboratory **polysomnography (PSG)** is the gold standard to measure the apnea-hypopnea index (AHI). Hazzard diagnoses SDB at AHI above 15 events/hour, or above 5 with symptoms or comorbidities. Above 30 events/hour defines severe disease. PSG records these signals:
 
-Treating OSA modestly lowers blood pressure in hypertension (CPAP lowers 24-hour ambulatory blood pressure by about 2 to 4 mm Hg on average; Harrison 22e, p. 2280) and increases maintenance of sinus rhythm after cardioversion for atrial fibrillation, but large randomized trials have not shown reduced cardiovascular events (limited by poor CPAP adherence and exclusion of sleepy patients) (<a href="?chapter=44#p650">p650</a>; Harrison 22e, p. 2281). Insomnia and psychiatric disorders (anxiety, depression, posttraumatic stress disorder [PTSD]) frequently coexist with SDB and both conditions must be addressed (<a href="?chapter=44#p651">p651</a>). Because the benefit of treating minimally symptomatic SDB in older adults is unclear, withholding therapy when such a patient declines is reasonable, whereas encouraging treatment is imperative in a sleepy driver (<a href="?chapter=44#p650">p650</a>).
+- Electroencephalogram, electrooculogram, and electromyogram
+- Airflow and respiratory effort belts
+- Oximetry
 
-Tested: [December 2021 Q54](?chapter=bank&q=mcq-9263ca029323c02206b33370)
+> Current practice (not the book): Adult OSA requires AHI ≥15 events/hour, or ≥5 with symptoms or comorbidities. Severity is mild (5–14), moderate (15–29), or severe (≥30).
+
+**Home sleep apnea testing (HSAT)** fits only high pretest OSA probability without significant cardiopulmonary disease. It rarely measures sleep directly, risks sensor placement error, and misses central apnea. A negative test never excludes OSA. Avoid peripheral arterial tone home devices in atrial fibrillation or alpha-adrenergic blocker users.
+
+### Positive airway pressure and alternatives
+
+**Positive airway pressure (PAP)** is first-line therapy for SDB. Continuous PAP (CPAP, 5–20 cm H2O) and auto-titrating CPAP (APAP) improve sleepiness, mood, and quality of life. CPAP lowers blood pressure modestly (2–4 mm Hg) and supports sinus rhythm after atrial fibrillation cardioversion.
+
+CPAP is cost-effective over age 65 and well tolerated past age 80. Mild-to-moderate dementia is no contraindication. Roughly 50% to 70% remain adherent at 1 year. Boost adherence with these measures:
+
+- Early follow-up and desensitization
+- Mask comfort and humidification
+- Expiratory pressure relief
+
+Cheyne-Stokes CSA often responds to CPAP or oxygen; others need bilevel pressure with a backup respiratory rate. Obesity-hypoventilation syndrome usually responds to CPAP alone. Hazzard advises against **adaptive servo-ventilation (ASV)** in heart failure with left ventricular ejection fraction (LVEF) below 45%. ASV increases mortality in these patients.
+
+> Current practice (not the book): SERVE-HF showed higher ASV mortality at LVEF ≤45%. For reduced LVEF heart failure, a 2025 American Academy of Sleep Medicine (AASM) guideline restricts ASV. Limit use to experienced centers with close follow-up.
+
+### Non-PAP options and overall care
+
+For CPAP-intolerant patients, alternatives include dental appliances, airway stimulation, surgery, and behavioral changes. Combining modest modalities may achieve control. Weight loss is the top preventive measure for OSA, while preventing heart failure decompensation reduces CSA. No drug treats SDB itself in Hazzard, though **modafinil and armodafinil** treat residual sleepiness on CPAP.
+
+| Modality | Candidate or role | Key limitation or note |
+| --- | --- | --- |
+| Mandibular advancement device | Mild-to-moderate OSA, PAP-intolerant | Needs native teeth, jaw pain and bite shifts |
+| Nasal expiratory positive airway pressure (EPAP) valves | Mild OSA or salvage therapy | Less validated than CPAP or oral appliances |
+| Hypoglossal nerve stimulation | Selected CPAP-intolerant, BMI <32 kg/m² | Reduced AHI and sleepiness at ages 65–80 |
+| Uvulopalatopharyngoplasty (UPPP) | Most common airway surgery | Variable success, scar recurrence |
+| Maxillomandibular advancement | Most effective airway surgery | Extensive, jaw wired shut for weeks |
+| Behavioral measures | Weight loss, side sleeping, no alcohol or sedatives | Adjuncts, acetazolamide unclear, progesterone failed |
+
+> Current practice (not the book): Adult hypoglossal stimulation covers AHI ≤100 with PAP intolerance and suitable airway anatomy. Harrison 22e lists AHI 15–65 and BMI <35 kg/m².
+
+> Current practice (not the book): Weekly tirzepatide (10–15 mg) treats moderate-to-severe OSA in obesity. Combine it with diet and exercise. Over 52 weeks, it cut AHI by 25.3–29.3 versus 5.3–5.5 events/hour on placebo.
+
+Large randomized trials have not shown fewer cardiovascular events with CPAP. Low adherence and excluding sleepy patients likely explain this. Coexisting insomnia and psychiatric illnesses like anxiety, depression, and posttraumatic stress disorder (PTSD) require concurrent treatment. Declining therapy is reasonable in minimally symptomatic older adults, whereas **treatment is imperative in a sleepy driver**.
+
+<p class="section-sources">Sources: <a href="?chapter=44#p644">Hazzard pp. 644–651</a>; <a href="?chapter=44#book-table-44-1">Table 44-1</a>; Harrison 22e, pp. 2277–2282; <a href="https://pubmed.ncbi.nlm.nih.gov/26323938/">SERVE-HF, 2015</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40820608/">AASM CSA guideline, 2025</a>; <a href="https://professionals.inspiresleep.com/en-us/indications-and-contraindications/">Inspire device indications</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/38912654/">Malhotra et al., NEJM 2024</a>.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-9263ca029323c02206b33370">Asked 1x · 2021</a></p>
 
 ## Restless legs syndrome and periodic limb movement disorder
 
-**Restless legs syndrome (RLS; Willis-Ekbom disease)** is an urge to move the legs (and sometimes the arms) **while awake**, usually driven by uncomfortable sensations—classically a creepy-crawly feeling in the lower calf—that **worsens with rest or relaxation**, **improves with movement**, and **occurs or worsens later in the day or evening** (<a href="?chapter=44#p651">p651</a>–<a href="?chapter=44#p652">652</a>). Because there is no objective diagnostic test, RLS is a **clinical diagnosis**. Some patients present simply with insomnia, and patients with dementia or aphasia who cannot report symptoms may rub or massage their legs, pace, cycle their legs, or tap their feet at night; nighttime onset and relief with movement help distinguish RLS from peripheral neuropathy (<a href="?chapter=44#p652">p652</a>).
+### Clinical features and diagnosis
 
-RLS is estimated to affect up to **8%** of older adults, is **1.5 to 2 times** more common in women, and is **two to five times** more prevalent in chronic renal failure; iron deficiency, family history, antihistamines, and most antidepressants increase risk (<a href="?chapter=44#p651">p651</a>–<a href="?chapter=44#p652">652</a>). Pathophysiology appears to involve a defect in homeostatic **iron regulation** causing **dopamine system dysfunction**, and frequent comorbidities include Parkinson disease, chronic kidney disease, iron deficiency anemia, and peripheral neuropathy, with epidemiologic links to cardiovascular disease (<a href="?chapter=44#p652">p652</a>–<a href="?chapter=44#p653">653</a>).
+**Restless legs syndrome (RLS)**, or Willis-Ekbom disease, is an awake urge to move the legs. Patients often describe a creepy-crawly calf sensation. Symptoms worsen at rest, improve with movement, and peak in the evening. Periodic leg movements in sleep (PLMS) are repetitive toe, ankle, and knee flexions lasting 0.5 to 10 seconds.
 
-In contrast, **periodic leg movements in sleep (PLMS)** occur during sleep: stereotyped flexions of the big toe with partial flexion of the ankle, knee, and sometimes hip lasting **0.5 to 10 seconds**, recurring **5 to 90 seconds** apart in runs of **at least four** consecutive movements (<a href="?chapter=44#p651">p651</a>). PLMS appear on polysomnography in up to **45%** of older adults, often without clinical impact, and commonly coexist with RLS (**80% to 90%**), REM sleep behavior disorder (**70%**), and narcolepsy (**45% to 65%**) (<a href="?chapter=44#p651">p651</a>–<a href="?chapter=44#p652">652</a>). **Periodic limb movement disorder (PLMD)** is therefore a **diagnosis of exclusion** requiring polysomnography with limb electrodes: Hazzard requires **at least 15 PLMS per hour** causing clinical sleep disturbance not better explained by another sleep or medical disorder, and kicking must be distinguished from benign **hypnic jerks** (sleep starts) at sleep onset (<a href="?chapter=44#p651">p651</a>–<a href="?chapter=44#p652">652</a>).
+These jerks occur 5 to 90 seconds apart in runs of at least four. Periodic limb movement disorder (PLMD) requires at least 15 PLMS per hour causing unexplained sleep disturbance. Up to 45% of older adults show PLMS on polysomnography, often without symptoms. PLMS often coexist with RLS (80%–90%), REM sleep behavior disorder (70%), and narcolepsy (45%–65%).
 
-> **Current practice (not the book) — Periodic limb movement disorder criteria:** The AASM adult PLMD definition requires **>15 PLMS/hour** with clinically significant sleep disturbance or daytime dysfunction unexplained by another disorder, in the absence of RLS, untreated OSA, REM sleep behavior disorder, or narcolepsy — [AASM RLS/PLMD guideline, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC11701286/).
+![Figure 44-7: Periodic leg movements in sleep (PLMS) shown on polysomnography (p. 651)](hazzard8e_ch44_figure44-7.webp)
 
-Measure **serum ferritin** in every patient with RLS or PLMD to detect contributing iron deficiency (<a href="?chapter=44#p652">p652</a>). Hazzard recommends iron supplementation when serum ferritin is **below 75 µg/L** (printed `mcg/L`; `µg/L = ng/mL`)—a far higher threshold than general iron deficiency (ferritin <15–30 µg/L; Harrison 22e, pp. 449, 764)—and notes newer evidence for intravenous (IV) iron in moderate-to-severe RLS with ferritin **below 300 µg/L**, though IV iron is usually reserved for iron malabsorption (<a href="?chapter=44#p652">p652</a>).
+> Current practice (not the book): AASM 2025 defines adult PLMD as >15 PLMS hourly with sleep or daytime dysfunction. Exclude RLS, untreated OSA, REM sleep behavior disorder, and narcolepsy first.
 
-> **Current practice (not the book) — Iron thresholds in RLS:** Check morning fasting ferritin and transferrin saturation in clinically significant RLS. The AASM 2025 good-practice statement suggests oral or IV iron at **ferritin ≤75 µg/L or transferrin saturation <20%**, and **IV iron only** when ferritin is above 75 and up to 100 µg/L (oral iron is poorly absorbed above 50–75 µg/L); the moderate-to-severe RLS ferric carboxymaltose trial permitting ferritin 75–300 µg/L required transferrin saturation <20%. In RLS with end-stage renal disease (ESRD), AASM suggests IV iron sucrose when ferritin is <200 µg/L and transferrin saturation is <20% — [Trenkwalder et al., 2017](https://pubmed.ncbi.nlm.nih.gov/28643901/); [AASM RLS/PLMD guideline, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC11701286/).
+RLS affects up to **8% of older adults**, occurring 1.5 to 2 times more often in women. Risk is two to five times higher in chronic renal failure. Impaired brain iron homeostasis causing dopamine dysfunction appears central. Common triggers and risk factors include:
 
-For drug therapy (<a href="?chapter=44#book-table-44-2">Table 44-2</a>), Hazzard notes that **dopamine agonists** have long been the treatment of choice, but recent guidelines suggest limiting their dose and considering **α2δ calcium channel ligands** as first-line agents (<a href="?chapter=44#p652">p652</a>–<a href="?chapter=44#p653">653</a>). **Magnesium is not listed** in Table 44-2 (nor addressed by AASM 2025) (<a href="?chapter=44#p653">p653</a>). Among α2δ ligands, **gabapentin enacarbil** (600–1,200 mg in Table 44-2; book misprints "encarbil" *[sic]*) is the only approved agent for RLS, while off-label **gabapentin** (100–1,800 mg) and **pregabalin** (300 mg) are also used; they may simultaneously relieve comorbid peripheral neuropathy, and in one randomized trial pregabalin matched pramipexole in efficacy with less augmentation (<a href="?chapter=44#p653">p653</a>). Adverse effects of α2δ ligands include drowsiness, dizziness, and suicidal ideation, and reduced renal function alters pharmacokinetics, requiring dose adjustment and careful monitoring (<a href="?chapter=44#p653">p653</a>).
+- Iron deficiency and family history
+- Antihistamines and most antidepressants
+- Parkinson disease and neuropathy
 
-Long-acting dopamine agonists (**ropinirole** 0.25–4 mg, **pramipexole** 0.125–2 mg *[sic — Harrison 22e, p. 217, gives pramipexole 0.25–0.5 mg for RLS, and Hazzard p652 warns against exceeding maximal RLS doses]*, and transdermal **rotigotine**) are taken about **2 hours** before bedtime, whereas off-label **carbidopa/levodopa** (25/100 to 25/200 mg) is reserved for occasional symptoms because **augmentation**—earlier daily onset, greater symptom intensity, or spread to the arms and trunk—is much more frequent with levodopa (<a href="?chapter=44#p652">p652</a>–<a href="?chapter=44#p653">653</a>). Augmentation occurs in an estimated **2% to 15%** of patients per year on long-acting dopamine agonists (increasing with higher doses and longer duration) and may be managed with an earlier extra dose, another agonist, or preferably switching drug classes; dopamine agonists also cause daytime sleepiness, headache, nausea, and **behavioral disinhibition** (<a href="?chapter=44#p652">p652</a>–<a href="?chapter=44#p653">653</a>). Off-label benzodiazepines (**clonazepam** 0.25–2 mg, **temazepam** 15–30 mg) have limited evidence and cognitive/fall risks, and off-label low-dose **opioids** (codeine 30–60 mg, tramadol 50–100 mg, oxycodone 5–15 mg [book misprints "Roxycodone" *sic*], hydrocodone 5–15 mg, methadone 5–10 mg) are reserved for refractory RLS, avoiding combination with other central nervous system (CNS) depressants (<a href="?chapter=44#p653">p653</a>).
+Because no objective test exists, RLS is a **clinical diagnosis**. Patients may report only insomnia. Those with dementia or aphasia may pace, massage their legs, or tap their feet at night. Evening worsening and movement relief separate RLS from neuropathy, while PLMS differ from benign sleep-onset hypnic jerks.
 
-> **Current practice (not the book) — First-line RLS medications:** The AASM 2025 guideline **strongly recommends** gabapentin enacarbil, gabapentin, pregabalin, and IV ferric carboxymaltose (when iron status allows), **conditionally suggests** extended-release oxycodone and other opioids, and **conditionally suggests against standard use** of levodopa, pramipexole, ropinirole, and transdermal rotigotine because of long-term augmentation (patients prioritizing short-term relief may still select them); evidence for tramadol was insufficient for a recommendation, and clonazepam is suggested against. Harrison 22e (p. 217) lists RLS doses of pramipexole 0.25–0.5 mg, gabapentin enacarbil 300–600 mg, and pregabalin 150–450 mg — [AASM RLS/PLMD guideline, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC11701286/).
+### Iron testing
 
-Nonpharmacologic measures include avoiding sleep deprivation, caffeine, and alcohol, alongside moderate exercise, pneumatic compression, massage, and yoga (<a href="?chapter=44#p653">p653</a>). Because most antidepressants provoke RLS whereas **bupropion** does so less often, consider switching a selective serotonin reuptake inhibitor (SSRI) or serotonin-norepinephrine reuptake inhibitor (SNRI) to bupropion (<a href="?chapter=44#p653">p653</a>).
+Check **serum ferritin** in every patient with RLS or PLMD. Hazzard advises iron replacement below 75 µg/L, a much higher threshold than general iron deficiency. Intravenous (IV) iron has evidence below 300 µg/L in moderate-to-severe RLS. Clinicians usually reserve IV iron for malabsorption.
 
-Tested: [May 2024 Q94](?chapter=bank&q=mcq-b279e83e228404a30ed965fe)
+> Current practice (not the book): Check fasting ferritin and transferrin saturation in clinically significant RLS. Give oral/IV iron if ferritin ≤75 µg/L or saturation <20% per AASM 2025. Use IV iron only at 75–100 µg/L (end-stage renal disease <200).
+
+### Pharmacologic therapy
+
+Dopamine agonists were long standard. Newer guidelines limit their dose and favor **alpha-2-delta (α2δ) calcium channel ligands** first-line. Long-acting dopamine agonists carry a 2% to 15% annual risk of augmentation.
+
+Augmentation means earlier symptom onset, greater severity, or upper-body spread. Dopamine agonists also cause nausea, sleepiness, and behavioral disinhibition. Only gabapentin enacarbil is approved specifically for RLS.
+
+Off-label gabapentin and pregabalin are widely used and also treat comorbid neuropathy. In one trial, pregabalin matched pramipexole with less augmentation. All α2δ ligands require renal dose adjustment and monitoring for dizziness, sedation, and suicidal ideation.
+
+| Drug class | Agents and Hazzard daily doses | Clinical role and key cautions |
+| --- | --- | --- |
+| Alpha-2-delta ligands | Gabapentin enacarbil 600–1,200 mg, gabapentin 100–1,800 mg, pregabalin 300 mg | Preferred first-line, helps neuropathy, renal adjustment, drowsiness and suicidality |
+| Dopamine agonists | Ropinirole 0.25–4 mg, pramipexole 0.125–2 mg, rotigotine patch | Take 2 hours before bed, augmentation and disinhibition |
+| Levodopa | Carbidopa/levodopa 25/100 to 25/200 mg | Occasional use only, high augmentation |
+| Benzodiazepines | Clonazepam 0.25–2 mg, temazepam 15–30 mg | Limited evidence, falls and cognitive risk |
+| Low-dose opioids | Codeine 30–60 mg, tramadol 50–100 mg, oxycodone/hydrocodone 5–15 mg, methadone 5–10 mg | Refractory RLS only, avoid CNS depressants |
+
+> Current practice (not the book): AASM 2025 strongly recommends gabapentin enacarbil, gabapentin, pregabalin, and IV ferric carboxymaltose. It conditionally suggests extended-release oxycodone. It suggests against standard levodopa, pramipexole, ropinirole, rotigotine, and clonazepam. Harrison 22e lists pramipexole 0.25–0.5 mg.
+
+### Medication review and lifestyle measures
+
+Most antidepressants worsen RLS, whereas bupropion rarely does. Switch offending selective serotonin reuptake inhibitors (SSRIs) or serotonin-norepinephrine reuptake inhibitors (SNRIs) to bupropion. Remember that **magnesium is not recommended** for initiating RLS treatment.
+
+Address reversible triggers before escalating drugs. Follow these nonpharmacologic measures:
+
+- Avoid sleep deprivation, caffeine, and alcohol
+- Encourage moderate exercise, yoga, massage, and pneumatic compression
+
+<p class="section-sources">Sources: <a href="?chapter=44#p651">Hazzard pp. 651–653</a>; <a href="?chapter=44#book-table-44-2">Table 44-2</a>; Harrison 22e, pp. 217, 449, 764; <a href="https://pubmed.ncbi.nlm.nih.gov/28643901/">Trenkwalder et al., 2017</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11701286/">AASM RLS/PLMD guideline, 2025</a>.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-b279e83e228404a30ed965fe">Asked 1x · 2024</a></p>
 
 ## REM sleep behavior disorder and other parasomnias
 
-### REM sleep behavior disorder
+### REM sleep behavior disorder and neurodegeneration
 
-**REM sleep behavior disorder (RBD)** is characterized by recurrent complex movements or vocalizations (shouting, punching, kicking) representing **dream enactment** due to failure of normal REM muscle atonia (<a href="?chapter=44#p653">p653</a>–<a href="?chapter=44#p654">654</a>). RBD is male-predominant, usually begins after **age 50**, and typically presents in the mid-60s, affecting roughly **1%** of people older than **40** years and **2%** of those older than **60** years (<a href="?chapter=44#p654">p654</a>).
+**REM sleep behavior disorder (RBD)** causes recurrent shouting, punching, or kicking during REM sleep. Normal REM muscle paralysis is lost. Dream enactment usually starts after age 50, predominates in men, and presents in the mid-60s. Prevalence is roughly 1% over age 40 and 2% over age 60.
 
-Pathophysiologically, insoluble **α-synuclein** aggregates affect brainstem regions that generate REM atonia, linking RBD strongly to the **α-synucleinopathies** (**Parkinson disease, dementia with Lewy bodies, and multiple system atrophy [MSA]**) (<a href="?chapter=44#p654">p654</a>). In longitudinal clinical cohorts (<a href="?chapter=44#book-figure-44-8">Figure 44-8</a>), up to **90%** of people presenting with isolated RBD developed a clinically evident synucleinopathy over **10- to 15-year** follow-up (Harrison 22e, p. 218, reports half within 12 years of onset and >90% by 25 years; an individual's time to conversion cannot be inferred from cohort curves) (<a href="?chapter=44#p654">p654</a>). RBD is often the **first manifestation** of Parkinson disease or dementia with Lewy bodies, alongside other early synucleinopathy signs such as **loss of smell (hyposmia)** and **constipation** (<a href="?chapter=44#p654">p654</a>). RBD is also strongly linked with **narcolepsy** (where SSRIs given for cataplexy can worsen it), and has been associated with cerebrovascular disease, multiple sclerosis, Guillain-Barré syndrome, normal pressure hydrocephalus, Tourette syndrome, and autism (<a href="?chapter=44#p654">p654</a>).
+Insoluble α-synuclein aggregates damage brainstem centers that generate REM atonia. This links RBD tightly to **α-synucleinopathies**: Parkinson disease, dementia with Lewy bodies, and multiple system atrophy (MSA). Up to 90% of people with isolated RBD develop one of these disorders over 10 to 15 years. RBD often precedes motor Parkinson disease alongside early hyposmia and constipation.
 
-Clinically, RBD often presents with **sleep-related injury** (such as falling out of bed and fracturing a hip, or striking a bed partner) during violent dreams; patients rarely walk calmly or leave the room (<a href="?chapter=44#p654">p654</a>). Because it arises in REM sleep, episodes typically appear **at least 90 minutes** after sleep onset and later in the night (<a href="?chapter=44#p654">p654</a>). Nightmares alone are insufficient for diagnosis: ask specifically about physical dream enactment, injuries, and near misses, and obtain a bed-partner history (<a href="?chapter=44#p654">p654</a>). Diagnosis requires **REM sleep without atonia** on polysomnography together with **dream-enactment behavior** (<a href="?chapter=44#p654">p654</a>). **Attended in-laboratory video polysomnography** is the gold standard; when no behavioral event is captured overnight, substantial REM sleep with increased muscle tone plus a history of dream enactment supports the diagnosis (<a href="?chapter=44#p655">p655</a>). Vivid dream enactment and late-night timing favor RBD over an NREM parasomnia, while nocturnal seizures, PTSD nightmares (PTSD may predispose to RBD and REM loss of atonia [book prints "atonia" *sic*] independent of RBD), and **SDB** (which can produce RBD-like symptoms that typically resolve with SDB therapy) must be distinguished (<a href="?chapter=44#p654">p654</a>–<a href="?chapter=44#p655">655</a>).
+![Figure 44-8: Progression from idiopathic REM sleep behavior disorder to neurodegenerative disease (p. 654)](hazzard8e_ch44_figure44-8.webp)
 
-No drug is approved for RBD; treatment aims to **prevent injury** and sleep disruption, and patient preferences should guide both therapy and prognostic counseling regarding future neurodegeneration (<a href="?chapter=44#p655">p655</a>). **Bedroom safety comes first**: protect the bed partner (sleeping separately if needed), remove sharp furniture, objects, and weapons, pad sharp edges, lower the bed or place the mattress on the floor after falls from bed, and consider bed-exit alarms (<a href="?chapter=44#p655">p655</a>). Address precipitants by aggressively treating comorbid SDB and tapering or switching precipitating antidepressants—**SSRIs, venlafaxine, mirtazapine, and other antidepressants except bupropion** precipitate RBD, making **bupropion** the exception to switch toward rather than away from (<a href="?chapter=44#p655">p655</a>).
+RBD also associates with several secondary neurologic and psychiatric conditions. Recognize these non-degenerative triggers and associations:
 
-The two major pharmacologic treatments are **melatonin** and low-dose **clonazepam** (<a href="?chapter=44#p655">p655</a>). Because avoiding benzodiazepines (which worsen sedation, falls, and balance) is generally preferable in older adults, **melatonin is the primary first choice** in most circumstances (<a href="?chapter=44#p655">p655</a>). Small trials show melatonin reduces REM sleep with excessive muscle tone and clinical RBD, and in a single-center retrospective study both drugs improved symptoms, but **only melatonin** was associated with fewer injuries and falls and had a better side-effect profile; its main drawback is variable product quality and strength (<a href="?chapter=44#p655">p655</a>).
+- Narcolepsy, especially when treated with SSRIs for cataplexy
+- Stroke, multiple sclerosis, and Guillain-Barré syndrome
+- Normal pressure hydrocephalus, Tourette syndrome, and autism
 
-> **Current practice (not the book) — Melatonin formulation in RBD:** The AASM 2023 RBD guideline conditionally suggests **immediate-release melatonin** (usually 3 mg at bedtime, titrated in 3-mg steps to 15 mg) and clonazepam for isolated and secondary RBD (and transdermal rivastigmine in selected patients with mild cognitive impairment or Parkinson disease). Evidence for **prolonged-release melatonin** is insufficient for a recommendation, and a 30-patient Parkinson disease trial found 4 mg prolonged-release melatonin did not reduce dream-enactment frequency versus placebo — [AASM RBD guideline, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10071384/); [Gilat et al., 2020](https://pubmed.ncbi.nlm.nih.gov/31674060/).
+### RBD diagnosis
+
+Episodes arise during REM sleep, typically **at least 90 minutes** after sleep onset and later in the night. They often cause hip fractures from bed falls or partner injury. Patients rarely walk calmly or leave the room. Nightmares alone are insufficient without physical dream enactment.
+
+Ask patients and partners directly about dream enactment. Confirm RBD using attended in-laboratory video polysomnography showing REM sleep without atonia. Exclude nocturnal seizures and posttraumatic stress disorder nightmares. Also exclude SDB, whose pseudo-RBD symptoms resolve with PAP therapy.
+
+### RBD management
+
+No drug is approved specifically for RBD, so treatment prioritizes injury prevention. Treat comorbid SDB and stop triggering antidepressants like SSRIs, venlafaxine, and mirtazapine. However, **bupropion is the safe exception** that need not be stopped. Secure the bedroom first with these steps:
+
+- Protect the partner by sleeping separately if needed
+- Remove weapons and sharp objects, and pad furniture edges
+- Lower the mattress to the floor and add bed-exit alarms
+
+**Melatonin is the first-line pharmacotherapy** in most older adults rather than clonazepam. Clonazepam worsens sedation, imbalance, and falls. Small trials show melatonin reduces abnormal REM muscle tone and clinical RBD. Commercial melatonin product potency varies widely.
+
+In a single-center study, both melatonin and clonazepam improved RBD symptoms. Only melatonin lowered injuries and falls with fewer side effects. Always respect patient preferences when counseling about future neurodegeneration.
+
+> Current practice (not the book): AASM 2023 conditionally suggests immediate-release melatonin (3–15 mg) or clonazepam for RBD. Prolonged-release melatonin lacks evidence, and 4 mg failed in Parkinson disease.
 
 ### Other parasomnias
 
-**NREM parasomnias** (sleepwalking, confusional arousals, and sleep terrors) arise from NREM sleep, predominantly affect children and young adults, and generally do not first present in old age (<a href="?chapter=44#p655">p655</a>). Unlike RBD, they occur in the **first part of the night**, the person is difficult to arouse, and there is **no recollection** of the event or associated dream imagery (<a href="?chapter=44#p655">p655</a>). In older adults, the main concern is drug-induced parasomnias: nonbenzodiazepine hypnotics (**zolpidem, zaleplon, and eszopiclone**; book misprints "zalepelon, eszpicolone" *[sic]*) can rarely trigger complex sleep behaviors such as sleep cooking, sleep eating, and sleep driving (<a href="?chapter=44#p655">p655</a>). Ask about event timing, responsiveness, dream recall, and medications, and obtain polysomnography if nocturnal seizures or RBD are plausible (<a href="?chapter=44#p655">p655</a>).
+NREM parasomnias include sleepwalking, confusional arousals, and sleep terrors. They mainly affect children and young adults and rarely begin in old age. Unlike RBD, they occur early in the night and leave patients hard to wake. Patients experience complete amnesia without dream recall.
 
-Tested: [September 2024 Q34](?chapter=bank&q=mcq-eebcff8ec2efad1443c4bb06) · [September 2024 Q56](?chapter=bank&q=mcq-4c92bbd3cca86626e195a256) · [June 2025 Q35](?chapter=bank&q=mcq-0e047bf953f0e6f426a35fb0)
+In older adults, the main concern is **drug-induced complex sleep behaviors** such as sleep cooking, eating, or driving. These are triggered by zolpidem, zaleplon, or eszopiclone. Obtain polysomnography whenever RBD or nocturnal seizures remain plausible.
+
+| Feature | REM sleep behavior disorder | NREM parasomnias |
+| --- | --- | --- |
+| Typical timing | At least 90 minutes after sleep onset | First third of the night |
+| Arousal and dream recall | Easy to wake, vivid matching dream | Hard to wake, no dream memory |
+| Usual older-adult cause | Alpha-synucleinopathy or SSRI/SNRI trigger | Z-drug complex sleep behavior |
+
+<p class="section-sources">Sources: <a href="?chapter=44#p653">Hazzard pp. 653–655</a>; <a href="?chapter=44#book-figure-44-8">Figure 44-8</a>; Harrison 22e, p. 218; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10071384/">AASM RBD guideline, 2023</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/31674060/">Gilat et al., 2020</a>.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-0e047bf953f0e6f426a35fb0,mcq-4c92bbd3cca86626e195a256,mcq-eebcff8ec2efad1443c4bb06">Asked 3x · 2025, 2024</a></p>
 
 ## Circadian rhythm disorders
 
-**Circadian rhythms** are 24-hour biological rhythms of hormone secretion, core body temperature, and the sleep-wake cycle generated by the **suprachiasmatic nucleus (SCN)** and entrained most potently by **light** (<a href="?chapter=44#p655">p655</a>). Misalignment between the endogenous clock and the desired or required schedule constitutes a disorder only when it causes bothersome insomnia or excessive sleepiness—for example, a retired adult comfortable sleeping from 8 PM to 4 AM does not have a disorder (<a href="?chapter=44#p656">p656</a>).
+### Biology and circadian patterns
 
-Four main patterns occur (<a href="?chapter=44#p656">p656</a>–<a href="?chapter=44#p657">657</a>): **delayed sleep-wake phase disorder** (late sleep onset and late waking; commoner in adolescents and young adults, with familial patterns and psychiatric illness as later-life risk factors); **advanced sleep-wake phase disorder** (evening sleepiness and early waking; affects approximately **1%** of middle-aged adults and becomes more common with aging, though older adults may tolerate it better, and clock-gene mutations underlie select familial cases); **irregular sleep-wake rhythm disorder** (no clear circadian rhythm, with fragmented sleep bouts **shorter than 4 hours** across day and night; common in **Alzheimer, Parkinson, and Huntington disease** and nursing homes, where **sundowning** may be a phenotype); and **non–24-hour sleep-wake rhythm disorder** (occurring mainly in **complete blindness**, where an endogenous period longer than 24 hours drifts bedtime and waking later each day) (<a href="?chapter=44#p656">p656</a>–<a href="?chapter=44#p657">657</a>). With aging, SCN degeneration, blunted nighttime melatonin secretion, reduced sensitivity to entraining cues, and less exposure to bright light all predispose to irregular rhythms (<a href="?chapter=44#p657">p657</a>).
+Twenty-four-hour rhythms of hormones, body temperature, and sleep originate in the **suprachiasmatic nucleus (SCN)**. Light entrains this internal clock most potently. Clock misalignment counts as a disorder only when it causes distressing insomnia or sleepiness. A retired adult sleeping comfortably from 8 PM to 4 AM needs no diagnosis.
 
-In a circadian phase disorder, sleep is consolidated when the person follows their preferred schedule, distinguishing clock timing from primary insomnia (<a href="?chapter=44#p657">p657</a>). Evaluate with a comprehensive sleep history, **1- to 2-week sleep logs**, and **wrist actigraphy** (newer devices also record light exposure); **polysomnography is indicated only when another sleep disorder is suspected** (<a href="?chapter=44#p657">p657</a>). **Appropriately timed bright light** (light boxes or sunlight) is the primary treatment: **morning bright light advances** the rhythm (delayed phase), whereas **evening light delays** it (advanced phase—wear sunglasses in the morning and spend late afternoons outdoors without them) (<a href="?chapter=44#p657">p657</a>). Timed melatonin is an alternative or adjunct with less evidence, and irregular rhythms benefit from a strong daytime routine with natural light and activity plus dark, quiet nights (<a href="?chapter=44#p657">p657</a>). **Tasimelteon**, a melatonin receptor type 1 and type 2 (MT1/MT2) agonist with greater MT2 affinity, is described in Hazzard as approved **only for non–24-hour sleep-wake rhythm disorder in adults** (<a href="?chapter=44#p657">p657</a>).
+Normal aging weakens circadian alignment across four major patterns. Several age-related changes promote this disruption:
 
-> **Current practice (not the book) — Tasimelteon indications:** Approved indications also include nighttime sleep disturbances in Smith-Magenis syndrome (capsules from age 16 years, oral suspension at ages 3 to 15 years) — [Hetlioz prescribing information, 2026](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/205677Orig1s013lbl.pdf).
+- SCN degeneration
+- Blunted nocturnal melatonin
+- Weaker cue sensitivity and reduced bright-light exposure
+
+| Disorder | Typical sleep timing | Key associations |
+| --- | --- | --- |
+| Delayed sleep-wake phase | Late sleep onset and late waking | Younger adults, familial or psychiatric illness |
+| Advanced sleep-wake phase | Evening sleepiness and early waking | Affects ~1% middle-aged, rises with age, clock genes |
+| Irregular sleep-wake rhythm | Fragmented bouts <4 hours across 24 hours | Alzheimer, Parkinson, Huntington, nursing home sundowning |
+| Non–24-hour sleep-wake rhythm | Bedtime and waking drift later daily | Mostly complete blindness (clock >24 hours) |
+
+![Figure 44-9: Actigraphy of irregular sleep-wake disorder showing fragmented activity across 24 hours (p. 656)](hazzard8e_ch44_figure44-9.webp)
+
+![Figure 44-10: Actigraphy of non–24-hour sleep-wake disorder showing daily bedtime drift (p. 656)](hazzard8e_ch44_figure44-10.webp)
+
+### Evaluation and timed light therapy
+
+In circadian phase disorders, sleep normalizes once patients follow their preferred schedule. This distinguishes circadian disorders from primary insomnia. Evaluate patients using a thorough sleep history, **1- to 2-week sleep logs**, and wrist actigraphy. Newer actigraphy models also measure light, while polysomnography is reserved for suspected comorbidities.
+
+**Timed bright light** via sunlight or light boxes is the primary treatment. Morning light advances a delayed clock, whereas evening light delays an advanced clock. For advanced phase, advise morning sunglasses and late-afternoon outdoor light without sunglasses. Timed melatonin is a weaker adjunct.
+
+Irregular rhythms improve with strong daytime light, alerting activities, and dark, quiet nights. Tasimelteon is a melatonin receptor type 1 and type 2 (MT1 and MT2) agonist. Hazzard describes it as approved only for non–24-hour disorder in adults.
+
+> Current practice (not the book): Tasimelteon also treats nighttime sleep disturbances in Smith-Magenis syndrome. Use capsules from age 16 years and oral suspension at ages 3–15 years.
+
+<p class="section-sources">Sources: <a href="?chapter=44#p655">Hazzard pp. 655–657</a>; <a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/205677Orig1s013lbl.pdf">Hetlioz prescribing information, 2026</a>.</p>
 
 ## Insomnia
 
-### Definition, epidemiology, causes, and evaluation
+### Definition and epidemiology
 
-**Insomnia** is difficulty falling asleep, staying asleep, or waking earlier than desired despite an adequate sleep opportunity and environment, accompanied by daytime impairment such as fatigue, impaired cognition, mood disturbance, daytime sleepiness, behavioral problems, reduced motivation, proneness to errors, or worry about sleep (<a href="?chapter=44#p657">p657</a>). Even when comorbid with another illness, treating the comorbid condition often does not cure the insomnia (<a href="?chapter=44#p657">p657</a>). Hazzard classifies insomnia lasting **more than 3 months** as chronic and **fewer than 3 months** as short term (<a href="?chapter=44#p657">p657</a>).
+**Insomnia** means difficulty falling asleep, staying asleep, or waking early despite adequate sleep opportunity. It also requires daytime fatigue, mood or cognitive impairment, errors, or sleep worry. Treating a comorbid illness alone often leaves insomnia unresolved. Hazzard classifies insomnia over 3 months as chronic and under 3 months as short term.
 
-> **Current practice (not the book) — Chronic insomnia criteria:** International Classification of Sleep Disorders (ICSD) criteria define chronic insomnia as sleep disturbance with daytime consequences on **at least 3 nights per week for at least 3 months** despite adequate opportunity — [AASM pharmacologic insomnia guideline, 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5263087/).
+> Current practice (not the book): International Classification of Sleep Disorders (ICSD) criteria require sleep disturbance plus daytime impairment. Symptoms occur ≥3 nights weekly for ≥3 months.
 
-Insomnia prevalence rises from up to **10%** of young adults to **30% to 48%** after **age 65**; it is more common in women (**more than 80%** of women over **85** report sleeping difficulties), and in one study **a third** of older patients had persistent severe insomnia at **4-year** follow-up (<a href="?chapter=44#p658">p658</a>). **Depression** is the most strongly associated psychiatric illness, anxiety and caregiving also raise risk (up to **40%** of family caregivers report using sleep aids), and chronic insomnia is linked to hypertension, cardiovascular disease, arthritis, lung disease, reflux, stroke, neurodegenerative disorders, poorer quality of life, nursing home placement, and mortality (<a href="?chapter=44#p658">p658</a>).
+Prevalence jumps from up to 10% in young adults to **30% to 48% after age 65**. Over 80% of women past age 85 are affected, and one-third stay severe at 4 years. Depression shows the strongest psychiatric link, while caregiving raises risk (up to 40% use sleep aids). Chronicity follows the predisposing, precipitating, and perpetuating (3P) model, such as anxiety, bereavement, and staying awake in bed.
 
-Pathophysiology follows the **3P model**: **predisposing** factors (anxiety, depression, hyperarousal), **precipitating** stressors (loss of a spouse, retirement, moving), and **perpetuating** habits or beliefs (spending long periods in bed, daytime naps) (<a href="?chapter=44#p658">p658</a>). Always review medications (<a href="?chapter=44#book-table-44-3">Table 44-3</a>): **sedating** agents (hypnotics, antihypertensives, antihistamines, antipsychotics [book misprints "Antpsychotics" *sic*], antidepressants) impair nighttime sleep indirectly by causing daytime napping, while **alerting** agents (alcohol and nicotine, CNS stimulants, thyroid hormones, bronchodilators, corticosteroids, **β-blockers**, and **calcium channel blockers**) disturb sleep when taken too close to bedtime (<a href="?chapter=44#p658">p658</a>). When new insomnia develops on long-term antihypertensives such as bisoprolol, enalapril, valsartan, and doxazosin, review the **β-blocker** (timing and need) as the alerting contributor (<a href="?chapter=44#p658">p658</a>).
+Chronic insomnia brings serious medical and functional risks. It associates with these long-term outcomes:
 
-**Polysomnography is not necessary** in the evaluation of insomnia; obtain a sleep study only when a comorbid sleep disorder such as OSA is suspected (<a href="?chapter=44#p658">p658</a>). A **1- to 2-week sleep diary** recording sleep times, awakenings, caffeine, alcohol, and medications is the basic evaluation tool, supplemented by **wrist actigraphy** when diary accuracy is doubtful or sleep-wake misperception is suspected (<a href="?chapter=44#p658">p658</a>).
+- Hypertension, cardiovascular disease, and stroke
+- Neurodegeneration, institutionalization, and mortality
+
+### Medication review and evaluation
+
+Always review medications because drugs disrupt sleep through two distinct mechanisms. Sedating drugs induce daytime napping that fragments nighttime sleep. Alerting drugs taken late disrupt sleep directly. When new insomnia starts on bisoprolol, enalapril, valsartan, and doxazosin, review the **beta-blocker** first.
+
+| Drug pattern | Offending agents | Sleep mechanism |
+| --- | --- | --- |
+| Sedating drugs | Hypnotics, antihypertensives, antihistamines, antipsychotics, antidepressants | Daytime napping fragments night sleep |
+| Alerting drugs | Alcohol, nicotine, stimulants, thyroid hormone, bronchodilators, corticosteroids, beta-blockers, calcium channel blockers | Direct sleep disruption when taken late |
+
+**Polysomnography is not necessary** to evaluate uncomplicated insomnia. Order a sleep study only when suspecting a comorbid disorder like OSA. Use a 1- to 2-week sleep diary tracking bedtimes, awakenings, caffeine, alcohol, and medications. Add wrist actigraphy if diary accuracy or sleep-wake misperception is doubtful.
 
 ### Behavioral treatment
 
-**Cognitive behavioral therapy for insomnia (CBT-I)** is the recommended **first-line treatment** for insomnia in all adults (<a href="?chapter=44#p659">p659</a>, <a href="?chapter=44#p661">p661</a>). Behavioral treatment is the safest and perhaps the most effective approach; in trials of older adults it produced better and more sustained improvement than hypnotics (<a href="?chapter=44#p661">p661</a>). CBT-I combines four core components—**sleep hygiene, stimulus control, sleep restriction, and cognitive therapy**—and **sleep hygiene used alone is not generally effective** for chronic insomnia (<a href="?chapter=44#p661">p661</a>). Limitations are therapist access and patient buy-in, though internet, telehealth, and digital delivery models are promising (<a href="?chapter=44#p661">p661</a>).
+**Cognitive behavioral therapy for insomnia (CBT-I)** is the safest, most effective first-line therapy across all ages. Older-adult trials show longer-lasting gains than hypnotics. CBT-I integrates sleep hygiene, stimulus control, sleep restriction, and cognitive therapy, while digital and telehealth options expand access. Sleep hygiene alone rarely resolves chronic insomnia.
 
-> **Current practice (not the book) — CBT-I delivery and combination therapy:** Both clinician-delivered and validated digital CBT-I are recommended first-line for older adults ([AGS Alternatives, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12448428/)). If an insomnia medication is used, the AASM 2026 guideline conditionally suggests combining it with CBT-I over medication alone, and conditionally suggests against adding medication when CBT-I alone can be used (low certainty) — [AASM combination guideline, 2026](https://pubmed.ncbi.nlm.nih.gov/41975142/).
+> Current practice (not the book): Clinician and validated digital CBT-I are both first-line. AASM 2026 favors combining medication with CBT-I over medication alone. Do not add medication when CBT-I suffices.
 
-- **Stimulus control** (<a href="?chapter=44#book-table-44-7">Table 44-7</a>): use the bed only for sleep and sex, go to bed only when sleepy, get out of bed if unable to fall asleep within about **20 minutes** and do something quiet until sleepy, maintain a fixed rise time every morning, and avoid naps; daytime sleepiness may transiently increase early in therapy (<a href="?chapter=44#p661">p661</a>–<a href="?chapter=44#p662">662</a>).
-- **Sleep restriction** (<a href="?chapter=44#book-table-44-8">Table 44-8</a>): set initial time in bed to diary-measured average sleep time **plus 15 minutes**, with a fixed rise time and no daytime naps; once sleep efficiency reaches **80% to 85%**, move bedtime **15 minutes** earlier until reaching roughly **8 hours** (or needed sleep) (<a href="?chapter=44#p662">p662</a>).
-- **Cognitive therapy and adjuncts:** address dysfunctional beliefs and worry about sleep (essential for adherence to behavioral components); relaxation, scheduled worry time, imagery rehearsal for PTSD nightmares, mindfulness, bathing before bed, moderate daytime exercise (not strenuous near bedtime), and tai chi can also help (<a href="?chapter=44#p662">p662</a>).
-- **Sleep hygiene** (<a href="?chapter=44#book-table-44-6">Table 44-6</a>): review medications; avoid caffeine, alcohol, and cigarettes after lunch; limit evening fluids; keep regular bed and wake times; avoid naps or limit to one nap of at most **30 minutes**; spend late afternoon outdoors without sunglasses; and exercise earlier in the day (<a href="?chapter=44#p661">p661</a>).
+- **Stimulus control**: Use the bed only for sleep and sex, and lie down only when sleepy. Leave bed after 20 minutes awake for quiet activity, keep a fixed wake time, and avoid naps.
+- **Sleep restriction**: Set initial time in bed to diary sleep duration plus 15 minutes with no naps. Keep a fixed wake time. Once sleep efficiency hits 80% to 85%, advance bedtime by 15 minutes toward roughly 8 hours.
+- **Cognitive therapy and adjuncts**: Challenge dysfunctional sleep worries to support adherence. Relaxation, mindfulness, scheduled worry time, and imagery rehearsal for PTSD nightmares help. Moderate daytime exercise, tai chi, and warm pre-bed bathing also help.
+- **Sleep hygiene**: Review medications, avoid post-lunch caffeine, alcohol, and nicotine, and limit evening fluids. Keep regular bedtimes, cap naps at 30 minutes, get late-afternoon outdoor light without sunglasses, and exercise earlier.
 
-### Pharmacotherapy and deprescribing
+### Benzodiazepines and Z-drugs
 
-Most hypnotics are designed and approved for transient insomnia (<a href="?chapter=44#p659">p659</a>). Consider medication for an acute trigger or when chronic insomnia persists despite behavioral treatment, using the **smallest dose of the least risky agent for the shortest duration**—short-acting drugs for sleep onset and intermediate-acting drugs for sleep maintenance (<a href="?chapter=44#p659">p659</a>, <a href="?chapter=44#book-table-44-5">Table 44-5</a>).
+Reserve hypnotics for acute insomnia or chronic cases failing behavioral therapy. Use the lowest dose of the safest agent briefly. Choose short-acting agents for sleep onset and intermediate-acting agents for maintenance. Benzodiazepines shorten sleep onset by ~10 minutes and add 30 to 60 minutes of sleep.
 
-**Benzodiazepines** shorten sleep latency by approximately **10 minutes** on average and add **30 to 60 minutes** of total sleep time, but carry confusion, falls, fractures, rebound insomnia, tolerance, withdrawal symptoms, and increased **pneumonia in Alzheimer disease** (<a href="?chapter=44#p659">p659</a>). Long-acting agents (**flurazepam, quazepam**) must be avoided for next-day sedation; **temazepam** starts at 7.5 mg (usual 7.5–30 mg, half-life 8.8 hours) with psychomotor impairment and fall risks (Hazzard p659 lists triazolam as both intermediate- and shorter-acting *[sic — triazolam is short-acting]*) (<a href="?chapter=44#p659">p659</a>–<a href="?chapter=44#p660">660</a>). All benzodiazepines are **avoid** on the American Geriatrics Society (AGS) Beers Criteria (2019, unchanged in 2023; strong recommendation, moderate evidence) because older adults have heightened sensitivity and risks of delirium, falls, fractures, crashes, dependence, and fatal respiratory depression with opioids (exceptions include seizures, RBD, benzodiazepine/ethanol withdrawal, severe generalized anxiety disorder, and periprocedural anesthesia) ([AGS Beers Criteria, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/)). In a patient taking a nightly benzodiazepine (such as brotizolam) for years with escalating doses and falls, do **not** stop abruptly (risk of withdrawal and rebound insomnia) and do not merely swap hypnotics: agree on an individualized **gradual taper** supported by **CBT-I** (<a href="?chapter=44#p659">p659</a>–<a href="?chapter=44#p662">662</a>; [Joint benzodiazepine tapering guideline, 2025](https://pubmed.ncbi.nlm.nih.gov/40526204/)).
+All benzodiazepines are **avoid** on American Geriatrics Society (AGS) Beers Criteria outside seizures, RBD, or withdrawal. Avoid long-acting flurazepam and quazepam. Chronic users falling on brotizolam need a gradual taper plus CBT-I, never abrupt cessation. Benzodiazepines carry these serious harms:
 
-**Nonbenzodiazepine benzodiazepine receptor agonists ("Z-drugs": zolpidem, zaleplon, eszopiclone)** selectively bind γ-aminobutyric acid type A (GABA-A) receptors with efficacy similar to benzodiazepines and a somewhat shorter duration (<a href="?chapter=44#p659">p659</a>). **Zolpidem** (5 mg; half-life 3 hours in older adults, 10 hours in cirrhosis) and **zaleplon** (5–10 mg, half-life 1 hour) act rapidly and must be taken immediately before bed; **eszopiclone** (1–2 mg, half-life 6 hours) aids sleep maintenance (avoid high-fat meals; unpleasant taste, headache) (<a href="?chapter=44#p659">p659</a>–<a href="?chapter=44#p660">660</a>). All Z-drugs are Beers-listed **avoid** (2019 and 2023; strong, moderate; also avoid in or at high risk of delirium) because they offer **minimal improvement in sleep latency and duration** alongside benzodiazepine-like harms (delirium, falls, fractures, emergency visits/hospitalizations, motor vehicle crashes) and rare **complex sleep behaviors** (sleep cooking, eating, driving) (<a href="?chapter=44#p655">p655</a>, <a href="?chapter=44#p659">p659</a>; [AGS Beers Criteria, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/)).
+- Delirium, falls, and fractures
+- Rebound insomnia and withdrawal
+- Pneumonia in Alzheimer disease
 
-> **Current practice (not the book) — Zolpidem boxed warning:** Zolpidem carries a boxed warning for complex sleep behaviors (some causing serious injury or death) and is **contraindicated** after any such episode; the extended-release dose is 6.25 mg for women and older adults — Ambien CR prescribing information, 2025.
+Nonbenzodiazepine benzodiazepine receptor agonists ("Z-drugs": zolpidem, zaleplon, eszopiclone) selectively target gamma-aminobutyric acid type A (GABA-A) receptors. Per Beers Criteria, they **slightly shorten sleep onset** with minimal duration gain. They share benzodiazepine harms including delirium, falls, fractures, crashes, and rare complex sleep behaviors. Therefore, Beers strongly advises avoiding them.
 
-When CBT-I alone is unsuccessful, the **2025 AGS Alternatives panel** recommends shared decision-making before short-term use of three **potentially safer** (though not completely safe, with formal older-adult guideline evidence lacking) options ([AGS Alternatives, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12448428/)):
-- **Ramelteon** (8 mg; selective MT1/MT2 agonist): shortens sleep latency and increases sleep time with fewer side effects (somnolence, dizziness, headache, fatigue) and no significant rebound or withdrawal, though lack of amnestic effects makes subjective sleep gain more modest (<a href="?chapter=44#p659">p659</a>–<a href="?chapter=44#p660">660</a>).
-- **Low-dose doxepin** (**3 to 6 mg**, versus **100 to 300 mg/day** for depression): selectively antagonizes central histamine-1 (H1) receptors, suits **sleep maintenance** better than onset, and should not be taken within 3 hours of a meal (<a href="?chapter=44#p660">p660</a>–<a href="?chapter=44#p661">661</a>). Per Beers 2023, doxepin **>6 mg/day** is strongly anticholinergic and must be avoided (strong, high), whereas **≤6 mg/day** has a safety profile comparable to placebo ([AGS Beers Criteria, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/)).
-- **Dual orexin receptor antagonists (DORAs)**: **suvorexant** (5 mg start, usual 10–20 mg, half-life 12 hours) and **lemborexant** (5 mg start, usual 5–10 mg, half-life 17–19 hours) (Hazzard p660 heading misprints "agonists" *[sic — antagonists]*), plus **daridorexant** (25–50 mg; Harrison 22e, p. 216) (<a href="?chapter=44#p660">p660</a>). DORAs give modest subjective sleep gains with risks of next-day somnolence, driving impairment, long half-lives (especially lemborexant), REM-instability phenomena (mild cataplexy, sleep paralysis, hallucinations), and cytochrome P450 3A4 (CYP3A4) interactions (contraindicated in narcolepsy) (<a href="?chapter=44#p660">p660</a>; Belsomra label, 2025). For suvorexant in mild-to-moderate Alzheimer dementia with insomnia, Hazzard describes a trial of **277** participants showing roughly **30 minutes** more sleep after **2 weeks** and calls it specifically approved in Alzheimer dementia (<a href="?chapter=44#p660">p660</a>).
+> Current practice (not the book): Zolpidem has a boxed warning for complex sleep behaviors. Stop permanently after any episode. Extended-release dosing is 6.25 mg in women and older adults.
 
-> **Current practice (not the book) — Suvorexant trial and indication:** The trial randomized **285** patients (**277** completed) and found a placebo-adjusted gain of **28 minutes** in total sleep time at **week 4** ([Herring et al., 2020](https://pubmed.ncbi.nlm.nih.gov/31944580/)). Suvorexant is indicated for adult insomnia generally, with Alzheimer trial data included in its labeling rather than a separate Alzheimer-specific indication — [Belsomra prescribing information, 2025](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e5b72731-1acb-45b7-9c13-290ad12d3951).
+### Melatonin agonists, doxepin, and orexin antagonists
 
-**Agents to avoid or lacking evidence for insomnia:**
-- **Sedating antidepressants (trazodone, mirtazapine):** widely used off-label with limited evidence—in one study of nondepressed patients, **trazodone's** short-term sleep benefit dissipated after **2 weeks** (<a href="?chapter=44#p661">p661</a>). Trazodone (25–150 mg; take after food to blunt sedation and postural drop) causes daytime sleepiness, headache, **orthostatic hypotension**, and **priapism** (<a href="?chapter=44#p660">p660</a>–<a href="?chapter=44#p661">661</a>). Reserve sedating antidepressants for insomnia with **comorbid depression**. The 2025 AGS Alternatives panel finds **insufficient evidence** to recommend trazodone, mirtazapine, or melatonin for insomnia disorder at any adult age ([AGS Alternatives, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12448428/)).
-- **Sedating antipsychotics:** scant efficacy evidence and major harms including **increased mortality in dementia**; avoid routinely unless a serious psychiatric disorder warrants them (<a href="?chapter=44#p661">p661</a>).
-- **Over-the-counter (OTC) agents, alcohol, barbiturates, and CNS polypharmacy:** almost **half** of older adults report using OTC sleep aids, most commonly **first-generation antihistamines** such as **diphenhydramine** (and doxylamine, hydroxyzine)—avoid as primary insomnia therapy (rapid tolerance, long half-life causing next-day sedation, and anticholinergic dry mouth, urinary retention, delirium, cognitive decline, constipation, and raised ocular pressure; Beers 2023 strong avoid, moderate evidence) (<a href="?chapter=44#p661">p661</a>). **Alcohol** fragments sleep later in the night (<a href="?chapter=44#p661">p661</a>). **Barbiturates** (butalbital, phenobarbital, primidone) are Beers strong avoid (dependence, tolerance, overdose risk), and Beers 2023 strongly advises avoiding **3 or more** concurrent CNS-active drugs (antiepileptics including gabapentinoids, antidepressants, antipsychotics, benzodiazepines, Z-drugs, opioids, and—added in 2023—**skeletal muscle relaxants**) because of falls and fractures ([AGS Beers Criteria, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/)). The AASM does not recommend **melatonin** or **valerian** for insomnia (lack of standardization and solid evidence; mixed older-adult results for melatonin), and **kava** is avoided for **hepatotoxicity** (<a href="?chapter=44#p661">p661</a>).
+When CBT-I fails, the **2025 AGS Alternatives panel** suggests shared decision-making for short-term trials of three options. Ramelteon shortens sleep onset without withdrawal, though subjective benefit is modest. Low-dose doxepin selectively blocks histamine-1 (H1) receptors for sleep maintenance. Doses ≤6 mg/day resemble placebo, whereas >6 mg/day is strongly anticholinergic and Beers-listed avoid.
 
-Tested: [2020 Q22](?chapter=bank&q=mcq-940e1a2218bb564522f838ea) · [2020 Q56](?chapter=bank&q=mcq-b7bab775e701c6dacdbdbbcc) · [June 2022 Q14](?chapter=bank&q=mcq-bec9f7bc700b6732cb9a08cd)
+Dual orexin receptor antagonists (DORAs) include suvorexant, lemborexant, and daridorexant (25–50 mg). In mild-to-moderate Alzheimer dementia, Hazzard reports a 277-patient suvorexant trial. Sleep increased by **~30 minutes** after 2 weeks. DORAs are contraindicated in narcolepsy and carry these risks:
+
+- Next-day sedation and driving impairment
+- REM-instability symptoms
+- Cytochrome P450 3A4 (CYP3A4) interactions
+
+> Current practice (not the book): The trial randomized 285 patients (277 completed), adding 28 sleep minutes at week 4. Suvorexant is approved for adult insomnia generally, not dementia specifically.
+
+| Agent or class | Hazzard dose and half-life | Clinical role and key cautions |
+| --- | --- | --- |
+| Temazepam (benzodiazepine) | 7.5–30 mg (start 7.5 mg), 8.8 hours | Beers avoid, falls and delirium |
+| Zolpidem / Zaleplon (Z-drugs) | Zolpidem 5 mg (3 hours, 10 in cirrhosis), Zaleplon 5–10 mg (1 hour) | Beers avoid, rapid onset, complex behaviors |
+| Eszopiclone (Z-drug) | 1–2 mg, 6 hours | Beers avoid, sleep maintenance, avoid fatty meals |
+| Ramelteon (MT1/MT2 agonist) | 8 mg | 2025 AGS option, sleep onset, dizziness |
+| Low-dose doxepin (H1 blocker) | 3–6 mg (100–300 mg for depression) | 2025 AGS option, avoid within 3 hours of meal |
+| Suvorexant / Lemborexant (DORAs) | Suvorexant 5–20 mg (12 hours), Lemborexant 5–10 mg (17–19 hours) | 2025 AGS option, long half-life, CYP3A4 |
+| Trazodone (antidepressant) | 25–150 mg after food | Insufficient evidence, fades at 2 weeks, orthostasis, priapism |
+
+### Antidepressants and agents to avoid
+
+Reserve sedating antidepressants (trazodone, mirtazapine) for comorbid depression. AGS 2025 finds insufficient evidence for insomnia alone. Avoid sedating antipsychotics due to higher dementia mortality.
+
+Nearly half of older adults take **over-the-counter (OTC) first-generation antihistamines** like diphenhydramine. Avoid them due to anticholinergic delirium and urinary retention. Also avoid these unsafe sleep aids and drug combinations:
+
+- Barbiturates
+- Alcohol (late-night fragmentation)
+- Kava (hepatotoxicity), valerian, and unstandardized melatonin
+- Three or more concurrent central nervous system (CNS)-active drugs, including skeletal muscle relaxants per Beers 2023
+
+<p class="section-sources">Sources: <a href="?chapter=44#p657">Hazzard pp. 657–662</a>; <a href="?chapter=44#book-table-44-3">Table 44-3</a>; <a href="?chapter=44#book-table-44-5">Table 44-5</a>; <a href="?chapter=44#book-table-44-6">Table 44-6</a>; <a href="?chapter=44#book-table-44-7">Table 44-7</a>; <a href="?chapter=44#book-table-44-8">Table 44-8</a>; Harrison 22e, p. 216; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5263087/">AASM pharmacologic guideline, 2017</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/">AGS Beers Criteria, 2023</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12448428/">AGS Alternatives, 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40526204/">Joint benzodiazepine tapering guideline, 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/41975142/">AASM combination guideline, 2026</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/31944580/">Herring et al., 2020</a>; <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e5b72731-1acb-45b7-9c13-290ad12d3951">Belsomra prescribing information, 2025</a>; Ambien CR prescribing information, 2025.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-bec9f7bc700b6732cb9a08cd,mcq-b7bab775e701c6dacdbdbbcc,mcq-940e1a2218bb564522f838ea">Asked 3x · 2022, 2020</a></p>
 
 ## Sleep in residential care
 
-Sleep in nursing home residents is frequently disturbed, particularly in neurodegenerative disorders, because damaged sleep and circadian brain structures combine with too little **daytime bright light** and alerting activity (<a href="?chapter=44#p662">p662</a>; <a href="?chapter=66#p1035">p1035</a>). At the extremes, residents may never spend a full hour continuously awake or asleep in 24 hours, and frequent **nocturnal wandering and confusion** are a leading cause of institutionalization (<a href="?chapter=44#p662">p662</a>–<a href="?chapter=44#p663">663</a>).
+### Fragmentation, light therapy, and routines
 
-Dementia modifies every treatment choice: severe dementia may impair CPAP use, whereas **CPAP can be used successfully in mild-to-moderate dementia** and treating confirmed SDB can improve cognitive function (<a href="?chapter=44#p663">p663</a>). Advanced cognitive impairment limits participation in formal CBT-I, though **caregiver-delivered behavioral programs** have been used, and **most insomnia medications are relatively contraindicated** in significant dementia because they add confusion and falls (<a href="?chapter=44#p663">p663</a>).
+Sleep is severely fragmented in nursing home residents, especially those with neurodegenerative disorders. Damaged circadian brain structures combine with low daytime bright light and alerting activity. Some residents are never continuously awake or asleep for a full hour across 24 hours. Nocturnal wandering and confusion are a **leading cause of institutionalization**.
 
-Check the resident's actual 24-hour routine with staff and apply nursing home sleep hygiene rules (<a href="?chapter=44#book-table-44-9">Table 44-9</a>): limit time in bed (especially during the day), limit naps to **1 hour** once a day in the early afternoon, maintain regular sleep-wake and meal schedules (avoiding meals in bed), avoid caffeine, limit nighttime noise, keep rooms as dark as possible at night and **brightly lit during the day**, encourage appropriate exercise, match roommates on sleep-wake behavior, assess for specific sleep disorders, and review medications for sedating or alerting effects (<a href="?chapter=44#p663">p663</a>). Recent data suggest that the most promising approaches in nursing home residents are **increased daytime light exposure**, **nighttime melatonin**, and **acupressure** (<a href="?chapter=44#p663">p663</a>).
+First review the resident's actual 24-hour schedule with staff and audit alerting or sedating medications. **Increasing daytime bright light exposure** and structured daytime activity are the most promising interventions. Nighttime melatonin and acupressure also show promise. Apply nursing home sleep hygiene with these measures:
 
-Tested: [June 2026 Q78](?chapter=bank&q=mcq-7049069651d5b4f5ebce9c85)
+- Limit daytime time in bed and cap naps at 1 hour in early afternoon
+- Keep regular meal and sleep schedules, never serving meals in bed
+- Avoid caffeine, encourage exercise, keep nights dark and quiet, and match compatible roommates
+
+### Dementia considerations
+
+Dementia shapes every sleep treatment decision. CPAP can succeed in **mild-to-moderate dementia** and improve cognition when SDB is confirmed. Severe dementia may prevent CPAP tolerance. Caregiver-delivered behavioral programs substitute when cognitive decline limits CBT-I.
+
+Most insomnia drugs are relatively contraindicated in significant dementia because they worsen confusion and falls. Always start with nonpharmacologic light and behavioral routines.
+
+| Care domain | Nursing home recommendation | Key dementia caveat |
+| --- | --- | --- |
+| Schedule and medications | Review 24-hour staff routine, audit alerting or sedating drugs | Avoid insomnia hypnotics (worsen confusion and falls) |
+| Light and daytime activity | Bright light, structured activity, limit bed time, naps ≤1 hour | Substitute caregiver-delivered behavioral therapy for CBT-I |
+| Environment and adjuncts | Regular schedules, no meals in bed, dark quiet nights, melatonin, acupressure | Match compatible roommates, avoid caffeine |
+| Sleep-disordered breathing | Trial CPAP when SDB is confirmed | Succeeds in mild-to-moderate dementia, severe limits tolerance |
+
+<p class="section-sources">Sources: <a href="?chapter=44#p662">Hazzard pp. 662–663</a>; <a href="?chapter=44#book-table-44-9">Table 44-9</a>; <a href="?chapter=66#p1035">Hazzard Ch. 66 p. 1035</a>.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7049069651d5b4f5ebce9c85">Asked 1x · 2026</a></p>
+
+## Book quirks
+
+- Hazzard describes rapid eye movement (REM) sleep as having a complete loss of skeletal muscle tone, whereas eye and respiratory muscles are spared (pp. 643, 654).
+- Table 44-2 misprints gabapentin enacarbil as "encarbil" (p. 653).
+- Table 44-2 lists pramipexole up to 2 mg for restless legs syndrome despite text advising against exceeding maximal doses (0.5 mg in standard dosing) (pp. 652–653).
+- Table 44-2 misprints oxycodone as "Roxycodone" (p. 653).
+- Text on posttraumatic stress disorder prints "atonia" where REM loss of atonia is meant (p. 655).
+- Text on drug-induced parasomnias misprints zaleplon and eszopiclone as "zalepelon" and "eszpicolone" (p. 655).
+- Table 44-3 misprints antipsychotics as "Antpsychotics" (p. 658).
+- Text and Table 44-5 classify triazolam as both intermediate- and shorter-acting, though triazolam is short-acting (pp. 659–660).
+- The heading for dual orexin receptor antagonists misprints "agonists" instead of "antagonists" (p. 660).
 
 ## Key numbers
 
-**Sleep changes with age**
+### What the exam asked
 
-- Sleep stages cycle about every **90 minutes**; REM sleep brings vivid dreaming and paralysis of all skeletal muscles except the eyes and diaphragm (<a href="?chapter=44#p643">p643</a>, <a href="?chapter=61#p947">p947</a>).
-- Normal aging: **longer sleep latency**, **more fragmented sleep (higher WASO)**, **lower sleep efficiency**, and declining **N3** (especially in men; may be absent, Harrison 22e, p. 210); REM change is less clear (<a href="?chapter=44#p643">p643</a>). *Asked June 2023, June 2026.*
-- More than **two-thirds** of older adults with multiple comorbidities report sleep problems (<a href="?chapter=44#p643">p643</a>).
+- **2026:** Disturbed nighttime sleep in nursing home dementia: increase daytime bright light and alerting routines.
+- **2026, 2023:** Normal aging increases sleep latency, fragmentation, and wake after sleep onset (WASO). Sleep efficiency and deep N3 sleep fall.
+- **2025, 2024:** Parkinson REM sleep behavior disorder (RBD): melatonin is first-line (continue bupropion). Suspect with falls, dreams ≥90 minutes post-onset, hyposmia, and constipation.
+- **2024:** Nocturnal shouting and hitting with morning amnesia indicates RBD. It can precede Parkinson disease or another alpha-synucleinopathy.
+- **2024:** Magnesium is unsuitable for initiating restless legs syndrome (RLS) therapy. Check ferritin; use alpha-2-delta (α2δ) ligands or iron.
+- **2022:** Beta-blockers (such as bisoprolol) are alerting drugs that impair sleep. Review them first in new insomnia.
+- **2021:** Unexplained nocturia every 2 hours with poorly controlled hypertension, obesity, and prediabetes warrants sleep testing. Suspect OSA without snoring.
+- **2020:** Nonbenzodiazepine Z-drugs minimally shorten sleep onset while sharing benzodiazepine delirium and fall risks. AGS Beers Criteria advise avoiding them.
+- **2020:** Gradually taper chronic benzodiazepines (such as brotizolam) with dose escalation and falls using CBT-I. Never stop abruptly.
 
-**Sleep-disordered breathing**
+### Must-know thresholds and rules
 
-- Apneas and hypopneas last **at least 10 seconds**; OSA risk rises with age until plateauing around **age 70** (<a href="?chapter=44#p644">p644</a>–<a href="?chapter=44#p646">646</a>).
-- SDB diagnosis (Hazzard): **AHI >15**/hour, or **>5**/hour with significant symptoms or comorbidities; severe SDB **>30**/hour (<a href="?chapter=44#p645">p645</a>).
-- Current practice (not the book): OSA is diagnosed at AHI **≥15**/hour, or **≥5**/hour with symptoms or comorbidities; mild 5–14, moderate 15–29, severe **≥30**/hour (Harrison 22e, pp. 2277, 2280).
-- CSA is **2 to 3 times** more prevalent at ages **65 to 90** than **39 to 64**; upwards of **50%** of patients with stable heart failure have some SDB (<a href="?chapter=44#p646">p646</a>).
-- Examination: neck circumference **>43 cm** (men) or **>41 cm** (women) predicts SDB (less strongly in older adults); Friedman palate positions **III and IV** indicate high OSA risk (<a href="?chapter=44#p647">p647</a>).
-- Nocturia with morning headache (plus hypertension/obesity) warrants **sleep testing** even without reported snoring, especially after bladder-directed therapy fails (<a href="?chapter=44#p646">p646</a>). *Asked December 2021.*
-- CPAP is first-line (usually **5 to 20 cm H2O**; **50% to 70%** adult adherence at **1 year**; tolerated above **age 80** and in mild-to-moderate dementia) (<a href="?chapter=44#p649">p649</a>).
-- ASV for CSA in heart failure with **ejection fraction <45%** increased mortality; Hazzard generally advises against it (<a href="?chapter=44#p649">p649</a>).
-- Current practice (not the book): SERVE-HF enrolled LVEF **≤45%** and found higher all-cause and cardiovascular mortality with ASV; AASM 2025 limits ASV in HFrEF to experienced centers with shared decision-making and close follow-up.
-- Hypoglossal nerve stimulation: Hazzard trials limited to BMI **<32 kg/m²** (<a href="?chapter=44#p650">p650</a>); current practice (not the book): 2023 FDA labeling expands to AHI up to **100** and BMI warning limit of **40 kg/m²**.
-- Current practice (not the book): once-weekly tirzepatide (10 or 15 mg with diet and physical activity) is approved for moderate-to-severe OSA in adults with obesity (SURMOUNT-OSA 52-week AHI −25.3 and −29.3 vs −5.3 and −5.5 events/hour with placebo).
+Sleep cycles every 90 minutes, and >2/3 of multimorbid older adults report poor sleep. Sleep-disordered breathing (SDB) events last ≥10 seconds. Obstructive sleep apnea (OSA) plateaus around age 70. Central sleep apnea (CSA) rises two- to threefold at ages 65–90 and affects >50% of stable heart failure.
 
-**Restless legs syndrome and periodic limb movements**
+RLS affects up to 8% of older adults. Rates rise 1.5–2 times in women and 2–5 times in renal failure. Long-acting dopamine agonists cause 2%–15% annual augmentation.
 
-- RLS affects up to **8%** of older adults (**1.5 to 2 times** more common in women; **2 to 5 times** more prevalent in chronic renal failure) (<a href="?chapter=44#p651">p651</a>).
-- PLMS appear on PSG in up to **45%** of older adults (often clinically insignificant) and coexist with RLS (**80% to 90%**), RBD (**70%**), and narcolepsy (**45% to 65%**) (<a href="?chapter=44#p651">p651</a>–<a href="?chapter=44#p652">652</a>).
-- PLMD: **at least 15** PLMS/hour (lasting **0.5 to 10 seconds**, **5 to 90 seconds** apart, **at least four** in a row) plus clinical sleep disturbance, excluding other causes (<a href="?chapter=44#p651">p651</a>–<a href="?chapter=44#p652">652</a>).
-- Current practice (not the book): AASM adult PLMD threshold is **>15** PLMS/hour (AASM RLS/PLMD guideline, 2025).
-- Iron in RLS: Hazzard recommends supplementation at serum ferritin **<75 µg/L** (IV iron evidence <300 µg/L, usually for malabsorption) (<a href="?chapter=44#p652">p652</a>).
-- Current practice (not the book): AASM 2025 suggests oral or IV iron at ferritin **≤75 µg/L** or transferrin saturation **<20%**, and IV iron only at ferritin **75–100 µg/L** (ESRD: IV iron sucrose at ferritin **<200 µg/L** and transferrin saturation **<20%**).
-- RLS pharmacotherapy: α2δ ligands favored first-line; **magnesium is not listed** (<a href="?chapter=44#p652">p652</a>–<a href="?chapter=44#p653">653</a>); augmentation occurs in **2% to 15%** per year on long-acting dopamine agonists (<a href="?chapter=44#p652">p652</a>). *Asked May 2024.*
-- Current practice (not the book): AASM 2025 strongly recommends gabapentin enacarbil, gabapentin, pregabalin, and IV ferric carboxymaltose, and conditionally suggests against standard use of levodopa, pramipexole, ropinirole, and rotigotine (augmentation).
+RBD affects ~1% over age 40 and ~2% over age 60. Isolated RBD shows up to 90% synucleinopathy conversion over 10–15 years. Chronic insomnia affects 30%–48% over age 65 and >80% of women >85.
 
-**REM sleep behavior disorder and circadian disorders**
+| Condition | Hazzard rule | Current practice |
+| --- | --- | --- |
+| OSA / SDB | AHI >15, or >5 + symptoms (>30 severe) | AHI ≥15, or ≥5 + symptoms (mild 5–14, moderate 15–29, severe ≥30) |
+| OSA exam / PAP | Neck >43 cm (men), >41 cm (women), CPAP 5–20 cm H2O | 50%–70% 1-year adherence, ASV caution if ejection fraction ≤45% |
+| Hypoglossal stimulation | BMI <32 kg/m² (CPAP-intolerant) | AHI ≤100 (Harrison 22e: AHI 15–65, BMI <35 kg/m²) |
+| PLMD | ≥15 PLMS/hour (0.5–10 seconds, 5–90 seconds apart, ≥4 consecutive) | >15 PLMS/hour excluding RLS, OSA, RBD, narcolepsy |
+| RLS iron | Ferritin <75 µg/L (IV evidence <300 µg/L) | Oral/IV at ferritin ≤75 µg/L or transferrin saturation <20%, IV only 75–100 (end-stage renal disease <200) |
+| RBD | ≥90 minutes post-onset, REM without atonia + enactment | Immediate-release melatonin 3–15 mg (avoid 4 mg prolonged-release) |
+| Circadian / Insomnia | Irregular bouts <4 hours, chronic >3 months | ≥3 nights/week for ≥3 months |
 
-- RBD: affects ~**1%** over **age 40** and ~**2%** over **age 60**; usually appears **at least 90 minutes** after sleep onset; requires REM sleep without atonia on PSG plus dream enactment (<a href="?chapter=44#p654">p654</a>).
-- Synucleinopathy conversion: up to **90%** over **10- to 15-year** follow-up in longitudinal cohorts (<a href="?chapter=44#p654">p654</a>) (Harrison 22e, p. 218: half within 12 years, >90% by 25 years). *Asked September 2024.*
-- RBD precipitants: SSRIs, venlafaxine, mirtazapine, and other antidepressants **except bupropion**; **melatonin** is the primary first choice in older adults (only melatonin linked to fewer injuries and falls in one retrospective study) (<a href="?chapter=44#p655">p655</a>). *Asked September 2024, June 2025.*
-- Current practice (not the book): AASM 2023 conditionally suggests immediate-release melatonin (usually 3 mg, up to 15 mg); prolonged-release melatonin lacks sufficient evidence (4 mg failed in a 30-patient Parkinson disease trial).
-- Advanced sleep-wake phase affects ~**1%** of middle-aged adults; irregular sleep-wake rhythm has sleep bouts **<4 hours**; evaluate with **1- to 2-week** logs and actigraphy; morning light advances, evening light delays (<a href="?chapter=44#p657">p657</a>).
-- Current practice (not the book): tasimelteon is approved for non–24-hour disorder in adults and for nighttime sleep disturbances in Smith-Magenis syndrome (Hetlioz label, 2026).
+| Drug / Class | Hazzard daily dose | Clinical rule and caveat |
+| --- | --- | --- |
+| α2δ ligands (RLS) | Gabapentin enacarbil 600–1,200 mg, gabapentin 100–1,800 mg, pregabalin 300 mg | AASM 2025 first-line, renal adjustment |
+| Dopaminergics (RLS) | Ropinirole 0.25–4 mg, pramipexole 0.125–2 mg, rotigotine, levodopa 25/100–25/200 mg | AASM advises against standard use (augmentation) |
+| Opioids (RLS) | Codeine 30–60 mg, tramadol 50–100 mg, oxycodone/hydrocodone 5–15 mg, methadone 5–10 mg | Refractory RLS only, avoid CNS depressants |
+| Temazepam / Z-drugs | Temazepam 7.5–30 mg (8.8 hours), zolpidem 5 mg (3 hours), zaleplon 5–10 mg (1 hour), eszopiclone 1–2 mg (6 hours) | Beers avoid, zolpidem extended-release 6.25 mg older adults |
+| Ramelteon / Doxepin | Ramelteon 8 mg, doxepin 3–6 mg (>6 mg Beers avoid) | 2025 AGS options, doxepin away from meals |
+| DORAs | Suvorexant 5–20 mg (12 hours), lemborexant 5–10 mg (17–19 hours), daridorexant 25–50 mg | 2025 AGS option, avoid in narcolepsy |
+| Trazodone / Tirzepatide | Trazodone 25–150 mg, tirzepatide 10–15 mg weekly (OSA) | Trazodone fades at 2 weeks, tirzepatide cuts AHI 25.3–29.3 |
 
-**Insomnia and residential care**
-
-- Insomnia: chronic **>3 months** in Hazzard (<a href="?chapter=44#p657">p657</a>) (current practice, not the book: **≥3 nights/week for ≥3 months**, AASM 2017); affects **30% to 48%** after **age 65** (vs up to **10%** of young adults) and **>80%** of women over **85** (<a href="?chapter=44#p658">p658</a>).
-- Alerting drugs include **β-blockers** and calcium channel blockers (<a href="?chapter=44#p658">p658</a>). *Asked June 2022.*
-- **CBT-I** is first-line (sleep hygiene alone is ineffective); stimulus control: leave bed after **~20 minutes** awake; sleep restriction: time in bed = average sleep **+ 15 minutes**, advance bedtime **15 minutes** at **80% to 85%** efficiency up to ~**8 hours** (<a href="?chapter=44#p661">p661</a>–<a href="?chapter=44#p662">662</a>).
-- Current practice (not the book): CBT-I alone (clinician or digital) remains preferred first-line; AASM 2026 suggests CBT-I + drug over drug alone and against adding a drug when CBT-I alone can be used.
-- Benzodiazepines shorten latency by **~10 minutes** and add **30 to 60 minutes** of sleep; long-term users with falls need a **gradual taper + CBT-I** (<a href="?chapter=44#p659">p659</a>). *Asked 2020.*
-- Current practice (not the book): AGS Beers 2023 strongly avoids benzodiazepines, Z-drugs (minimal latency/duration gain with benzodiazepine-like harms; zolpidem carries a boxed warning for complex sleep behaviors), first-generation antihistamines, doxepin **>6 mg/day**, barbiturates, and **≥3** CNS-active drugs (including skeletal muscle relaxants); AGS Alternatives 2025 lists short-term low-dose doxepin (**≤6 mg**), DORAs (daridorexant, lemborexant, suvorexant), or ramelteon if CBT-I fails, and finds insufficient evidence for trazodone, mirtazapine, or melatonin. *Asked 2020.*
-- Suvorexant in Alzheimer disease: Hazzard prints **277** participants and ~**30 minutes** more sleep after **2 weeks** (<a href="?chapter=44#p660">p660</a>); current practice (not the book): **285** randomized (277 completed), **+28 minutes** vs placebo at week 4 (Herring et al., 2020).
-- Nursing home residents with dementia: limit naps to **1 hour** once daily in early afternoon; most insomnia drugs relatively contraindicated; recent data suggest **increased daytime light exposure**, nighttime melatonin, and acupressure are most promising (<a href="?chapter=44#p663">p663</a>). *Asked June 2026.*
+<p class="section-sources">Sources: <a href="?chapter=44#p643">Hazzard pp. 643–663</a>; <a href="?chapter=44#book-table-44-2">Table 44-2</a>; <a href="?chapter=44#book-table-44-5">Table 44-5</a>; <a href="?chapter=44#book-figure-44-8">Figure 44-8</a>; Harrison 22e; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11701286/">AASM RLS/PLMD, 2025</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10071384/">AASM RBD, 2023</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/">AGS Beers, 2023</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12448428/">AGS Alternatives, 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/26323938/">SERVE-HF, 2015</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/38912654/">Malhotra et al., 2024</a>.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-7049069651d5b4f5ebce9c85,mcq-722507b469ee330def4732a6,mcq-0e047bf953f0e6f426a35fb0,mcq-4c92bbd3cca86626e195a256,mcq-eebcff8ec2efad1443c4bb06,mcq-b279e83e228404a30ed965fe,mcq-c6818d990da1a7ac4b1db4da,mcq-bec9f7bc700b6732cb9a08cd,mcq-9263ca029323c02206b33370,mcq-b7bab775e701c6dacdbdbbcc,mcq-940e1a2218bb564522f838ea">Asked 11x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
 
-**מתי להפנות לבירור נשימתי.** משרד הבריאות מציע לברר הפרעת נשימה בשינה כשיש יקיצות חוזרות, נחירות או הירדמות בשעת פעילות ביום. אפשר להתחיל ברפואת המשפחה, באף־אוזן־גרון או אצל מומחה לשינה. הבירור עשוי לכלול בדיקה במעבדת שינה. הטיפול מותאם לגורם ויכול לכלול CPAP או התקן דנטלי. משרד הבריאות, 27.12.2023, הסעיפים ״תסמינים של הפרעות נשימה חסימתיות בשינה״, ״אבחון הפרעות נשימה בשינה״ ו״טיפול בהפרעות נשימה בשינה״. [הפרעות נשימה בשינה](https://me.health.gov.il/older-adult/keep-me-healthy/common-concerns/sleep-breathing/)
+**מתי להפנות לבירור נשימתי.** משרד הבריאות מציע לברר הפרעת נשימה בשינה כשמופיעות יקיצות חוזרות, נחירות או הירדמות בשעות הפעילות ביום. ניתן להתחיל את הבירור ברפואת המשפחה, באף־אוזן־גרון או אצל מומחה לשינה, ולעיתים נדרשת בדיקה במעבדת שינה. הטיפול מותאם לגורם ויכול לכלול מכשיר לחץ אוויר חיובי מתמשך (CPAP) או התקן דנטלי.
 
-**הדרכה במרפאה.** משרד הבריאות ממליץ לשמור על שעות שינה קבועות גם בסוף השבוע, לקיים פעילות גופנית במשך היום ולשמור על חדר שינה חשוך, שקט וקריר. כדאי להפחית קפאין בשעות הערב. אם קשיי ההירדמות או היקיצות נמשכים למרות שינוי ההרגלים, מומלץ לפנות להערכה מקצועית. משרד הבריאות, 28.12.2025, הסעיפים ״עקרונות היגיינת שינה״ ו״התמודדות עם שינה לא איכותית״. [היגיינת שינה לשינה טובה ובריאה יותר](https://me.health.gov.il/mental-health/learn-more/wellness/sleep-hygiene/)
+**הדרכה במרפאה.** משרד הבריאות ממליץ לשמור על שעות שינה קבועות גם בסוף השבוע, לעסוק בפעילות גופנית במשך היום ולשמור על חדר שינה חשוך, שקט וקריר. כדאי להפחית קפאין בערב. אם קשיי ההירדמות או היקיצות נמשכים למרות שינוי ההרגלים, מומלץ לפנות להערכה מקצועית.
+
+<p class="section-sources">מקורות: משרד הבריאות, <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-concerns/sleep-breathing/">הפרעות נשימה בשינה</a> (27.12.2023); <a href="https://me.health.gov.il/mental-health/learn-more/wellness/sleep-hygiene/">היגיינת שינה לשינה טובה ובריאה יותר</a> (28.12.2025).</p>
 
 ## Test yourself
 
@@ -248,91 +464,91 @@ Tested: [June 2026 Q78](?chapter=bank&q=mcq-7049069651d5b4f5ebce9c85)
 
 <details class="study-self-check" data-check-key="44s:recall-1"><summary>What AHI value alone is diagnostic of SDB, and what value defines severe disease?</summary>
 
-In Hazzard, sleep-disordered breathing is diagnosed at an apnea-hypopnea index (AHI) <strong>greater than 15</strong> events/hour alone, or <strong>greater than 5</strong> events/hour with significant symptoms or related comorbidities; an AHI <strong>greater than 30</strong> events/hour generally indicates severe disease (<a href="?chapter=44#p645">p645</a>). Current practice (not the book): adult OSA is diagnosed at <strong>15 or more</strong> events/hour, or <strong>5 or more</strong> events/hour with symptoms or comorbidities; severe OSA is <strong>30 or more</strong> events/hour (Harrison 22e, pp. 2277, 2280).
+<strong>AHI &gt;15/hour (≥15) diagnoses SDB alone; &gt;30 (≥30) is severe</strong>, reflecting worse hypoxia, whereas &gt;5 (≥5) requires symptoms or comorbidities. (<a href="?chapter=44#p645">p645</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="44s:recall-2"><summary>Which sleep architecture changes occur with normal aging, and what happens to daytime nap propensity in healthy older adults?</summary>
 
-Normal aging brings <strong>longer sleep latency</strong>, <strong>more fragmented sleep</strong> with higher wake after sleep onset (WASO), <strong>lower sleep efficiency</strong>, and declining <strong>N3 (slow-wave) sleep</strong> from early adulthood—more prominently in men (and N3 may be absent; Harrison 22e, p. 210)—while whether REM sleep changes is less clear (<a href="?chapter=44#p643">p643</a>–<a href="?chapter=44#p644">644</a>). Healthy older adults actually have a <strong>lower propensity to fall asleep</strong> at nap opportunities, whereas daytime naps are associated with comorbidities such as depression, pain, and nocturia (<a href="?chapter=44#p643">p643</a>–<a href="?chapter=44#p644">644</a>).
+<strong>Longer latency, higher WASO, lower efficiency, less N3, and lower nap propensity</strong> mark healthy aging; daytime napping instead signals comorbidities (depression, pain, nocturia). (<a href="?chapter=44#p643">p643</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="44s:recall-3"><summary>How can OSA present atypically in older adults, what exam cut-offs predict SDB, and why does a negative home sleep apnea test not rule out OSA?</summary>
 
-Older adults may present with <strong>nocturia</strong>, <strong>morning headaches</strong>, insomnia, nocturnal confusion, or daytime cognitive and mood changes rather than classic snoring and obesity (<a href="?chapter=44#p646">p646</a>). Neck circumference <strong>greater than 43 cm</strong> in men or <strong>greater than 41 cm</strong> in women and Friedman palate positions <strong>III and IV</strong> predict OSA risk, though neck size and BMI are less predictive in older adults (<a href="?chapter=44#p647">p647</a>). A negative home sleep apnea test does not exclude OSA because it usually does not measure sleep directly (the patient may not have slept or data may be technically inadequate); attended in-laboratory polysomnography is the gold standard (<a href="?chapter=44#p647">p647</a>–<a href="?chapter=44#p649">649</a>).
+<strong>Nocturia, insomnia, confusion, headaches; neck &gt;43 cm (men)/&gt;41 cm (women), Friedman III–IV</strong>; negative HSAT doesn't measure sleep directly, so confirm via polysomnography. (<a href="?chapter=44#p646">p646</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="44s:recall-4"><summary>What is first-line OSA therapy in older adults (including mild-to-moderate dementia), what is 1-year adherence, and what pharmacotherapy is now approved for OSA with obesity?</summary>
 
-<strong>Positive airway pressure (CPAP, typically 5 to 20 cm H2O)</strong> is first-line therapy; mild-to-moderate dementia is <strong>not</strong> a contraindication, and observational studies show CPAP is well tolerated above age 80 (<a href="?chapter=44#p649">p649</a>). An estimated <strong>50% to 70%</strong> of adults remain adherent at 1 year, improved by early follow-up, education, humidification, interface comfort, expiratory pressure relief, and desensitization (<a href="?chapter=44#p649">p649</a>). Hazzard notes no drug is approved for SDB itself (only modafinil/armodafinil for residual sleepiness; <a href="?chapter=44#p650">p650</a>); current practice (not the book): once-weekly <strong>tirzepatide</strong> (with diet and physical activity) is approved for moderate-to-severe OSA in adults with obesity (SURMOUNT-OSA, 2024; Zepbound label, 2026).
+<strong>CPAP (5–20 cm H2O), 50%–70% 1-year adherence, and weekly tirzepatide</strong>; CPAP is well tolerated in mild-moderate dementia, and tirzepatide reduces obesity-driven moderate-severe OSA. (<a href="?chapter=44#p649">p649</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="44s:recall-5"><summary>Below which ejection fraction (EF) does Hazzard generally advise against ASV for central sleep apnea in heart failure?</summary>
 
-Hazzard reports greater mortality with adaptive servo-ventilation (ASV) for central sleep apnea in heart failure with an <strong>ejection fraction below 45%</strong> and generally advises against ASV in this group (<a href="?chapter=44#p649">p649</a>). Current practice (not the book): SERVE-HF enrolled patients with symptomatic chronic heart failure, LVEF <strong>45% or less</strong>, and predominantly central sleep apnea and found higher all-cause and cardiovascular mortality with ASV; the 2025 AASM central sleep apnea guideline limits consideration of ASV in HFrEF to experienced centers with shared decision-making and close monitoring and follow-up (<a href="https://pubmed.ncbi.nlm.nih.gov/26323938/">SERVE-HF, 2015</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40820608/">AASM 2025</a>).
+Avoid routine ASV at <strong>LVEF &lt;45% (≤45%)</strong> for central sleep apnea in heart failure because trials showed higher all-cause and cardiovascular mortality. (<a href="?chapter=44#p649">p649</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="44s:recall-6"><summary>How do restless legs syndrome (RLS) and periodic limb movement disorder (PLMD) differ in timing and diagnosis?</summary>
 
-<strong>RLS</strong> is an urge to move the legs <strong>while awake</strong>—worsened by rest, relieved by movement, and worst in the evening or night—and is a purely <strong>clinical diagnosis</strong> with no objective test (nighttime onset and movement relief distinguish it from peripheral neuropathy) (<a href="?chapter=44#p651">p651</a>–<a href="?chapter=44#p652">652</a>). <strong>PLMD</strong> involves stereotyped limb flexions <strong>during sleep</strong> and is a <strong>diagnosis of exclusion</strong> requiring polysomnography with limb leads showing <strong>at least 15 PLMS/hour</strong> in Hazzard (current practice: <strong>more than 15/hour</strong>, AASM 2025) plus clinically significant sleep disturbance after excluding RLS, untreated OSA, RBD, and narcolepsy (<a href="?chapter=44#p651">p651</a>–<a href="?chapter=44#p652">652</a>).
+<strong>RLS occurs awake evenings (clinical); PLMD occurs asleep (PSG ≥15 or &gt;15/h)</strong>, excluding OSA and RBD because secondary disorders mimic sleep limb movements. (<a href="?chapter=44#p651">p651</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="44s:recall-7"><summary>What iron threshold guides RLS supplementation, which drug class is now favored first-line, and is magnesium a recommended treatment?</summary>
 
-Hazzard advises checking serum ferritin and giving iron if ferritin is <strong>below 75 µg/L</strong> (<a href="?chapter=44#p652">p652</a>); current practice (AASM 2025) checks ferritin and transferrin saturation and suggests oral or IV iron at <strong>ferritin ≤75 µg/L or transferrin saturation &lt;20%</strong>, and IV iron only at ferritin 75–100 µg/L. Hazzard notes recent guidelines favor limiting dopamine agonists and considering <strong>α2δ calcium channel ligands</strong> (gabapentin enacarbil, gabapentin, pregabalin) first-line—which AASM 2025 strongly recommends while conditionally suggesting against standard use of dopamine agonists and levodopa (<a href="?chapter=44#p652">p652</a>–<a href="?chapter=44#p653">653</a>). <strong>Magnesium is not listed</strong> among RLS drugs (<a href="?chapter=44#p653">p653</a>).
+<strong>Ferritin ≤75 µg/L (IV 75–100; TSAT &lt;20%), α2δ ligands, no magnesium</strong>; iron corrects brain deficiency while α2δ ligands avoid dopaminergic augmentation. (<a href="?chapter=44#p652">p652</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="44s:recall-8"><summary>What is &quot;augmentation&quot; in RLS pharmacotherapy, and how often does it occur per year on long-acting dopamine agonists?</summary>
 
-<strong>Augmentation</strong> is worsening of restless legs syndrome with earlier daily symptom onset, increased intensity, or spread to the arms or trunk; it is much more frequent with carbidopa/levodopa and occurs in an estimated <strong>2% to 15%</strong> of patients per year on long-acting dopamine agonists, rising with higher doses and longer duration (<a href="?chapter=44#p652">p652</a>).
+<strong>Earlier onset, worse severity, or arm/trunk spread; 2%–15% per year</strong> on long-acting dopamine agonists, with risk rising at higher doses and longer duration. (<a href="?chapter=44#p652">p652</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="44s:recall-9"><summary>What confirms a diagnosis of REM sleep behavior disorder (RBD), when in the night does it appear, and what is its long-term neurodegenerative risk?</summary>
 
-Diagnosis requires <strong>REM sleep without atonia</strong> on attended in-laboratory polysomnography plus <strong>dream-enactment behavior</strong> (<a href="?chapter=44#p654">p654</a>–<a href="?chapter=44#p655">655</a>). Because it arises from REM sleep, RBD typically begins <strong>at least 90 minutes</strong> after sleep onset and later in the night (<a href="?chapter=44#p654">p654</a>). In longitudinal cohorts, up to <strong>90%</strong> of patients presenting with isolated RBD developed an α-synucleinopathy (Parkinson disease, dementia with Lewy bodies, or multiple system atrophy) over <strong>10 to 15 years</strong> (Harrison 22e, p. 218: half within 12 years, &gt;90% by 25 years); hyposmia and constipation are other early signs (<a href="?chapter=44#p654">p654</a>).
+<strong>PSG REM without atonia plus dream enactment; ≥90 min post-onset; up to 90% α-synucleinopathy</strong> (10–15 yr, &gt;90% by 25), reflecting REM-sleep brainstem pathology. (<a href="?chapter=44#p654">p654</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="44s:recall-10"><summary>What is the first-line pharmacologic and nonpharmacologic management of RBD in older adults, and which antidepressant is the exception among RBD precipitants?</summary>
 
-<strong>Bedroom safety comes first</strong> (separate sleeping if needed, removing sharp furniture/objects and weapons, mattress on the floor after falls, bed-exit alarms) (<a href="?chapter=44#p655">p655</a>). <strong>Melatonin</strong> is the primary first-choice drug in most older adults because avoiding benzodiazepines is preferable, and in a retrospective study only melatonin was associated with fewer injuries and falls (current practice: AASM 2023 conditionally supports <strong>immediate-release melatonin</strong> 3–15 mg, whereas prolonged-release melatonin lacks sufficient evidence) (<a href="?chapter=44#p655">p655</a>). SSRIs, venlafaxine, mirtazapine, and other antidepressants precipitate RBD <strong>except bupropion</strong>—consider tapering them or switching to bupropion (<a href="?chapter=44#p655">p655</a>).
+<strong>Bedroom safety, immediate-release melatonin (3–15 mg), and bupropion (safe antidepressant exception)</strong>; melatonin lowers injury risk while avoiding benzodiazepine falls in older adults. (<a href="?chapter=44#p655">p655</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="44s:recall-11"><summary>How do NREM parasomnias differ from RBD, and how is bright light timed in circadian phase disorders?</summary>
 
-<strong>NREM parasomnias</strong> (sleepwalking, confusional arousals, sleep terrors) occur in the <strong>first part of the night</strong> with difficulty arousing and <strong>no recall</strong> of the event or dream imagery, rarely starting de novo in old age unless triggered by Z-drugs (<a href="?chapter=44#p655">p655</a>). In circadian rhythm disorders, <strong>morning bright light advances</strong> the clock (for delayed sleep-wake phase disorder), whereas <strong>evening bright light delays</strong> it (for advanced sleep-wake phase disorder: sunglasses in the morning, late afternoons outdoors without sunglasses) (<a href="?chapter=44#p657">p657</a>).
+<strong>NREM occurs early-night without recall; morning light advances, evening light delays</strong> circadian phase; late-life NREM is rare unless Z-drug–triggered and hard to arouse. (<a href="?chapter=44#p655">p655</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="44s:recall-12"><summary>Is polysomnography needed to diagnose insomnia, and which antihypertensive drug classes are listed as alerting in Hazzard?</summary>
 
-<strong>Polysomnography is not necessary</strong> to evaluate insomnia; obtain a sleep study only if a comorbid sleep disorder such as OSA is suspected, and use a <strong>1- to 2-week sleep diary</strong> (with actigraphy if doubtful) (<a href="?chapter=44#p658">p658</a>). In Table 44-3, <strong>β-blockers</strong> and <strong>calcium channel blockers</strong> appear in the <strong>alerting</strong> column (alongside alcohol/nicotine, CNS stimulants, thyroid hormones, bronchodilators, and corticosteroids), whereas antihypertensives generally appear in the sedating column (<a href="?chapter=44#p658">p658</a>).
+<strong>No PSG needed; β-blockers and calcium channel blockers</strong> are alerting, whereas insomnia is evaluated with a 1–2-week diary unless comorbid OSA is suspected. (<a href="?chapter=44#p658">p658</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="44s:recall-13"><summary>What is first-line treatment for chronic insomnia in older adults, and what are the exact time rules for stimulus control and sleep restriction?</summary>
 
-<strong>Cognitive behavioral therapy for insomnia (CBT-I)</strong>—combining sleep hygiene, stimulus control, sleep restriction, and cognitive therapy—is first-line for all adults; <strong>sleep hygiene alone is not generally effective</strong> for chronic insomnia (<a href="?chapter=44#p659">p659</a>, <a href="?chapter=44#p661">p661</a>). In <strong>stimulus control</strong>, get out of bed if unable to fall asleep within about <strong>20 minutes</strong> (<a href="?chapter=44#p662">p662</a>). In <strong>sleep restriction</strong>, start with time in bed equal to diary-measured average sleep time <strong>plus 15 minutes</strong> (fixed rise time, no naps), and advance bedtime by <strong>15 minutes</strong> once sleep efficiency reaches <strong>80% to 85%</strong> until reaching roughly <strong>8 hours</strong> (<a href="?chapter=44#p662">p662</a>).
+<strong>CBT-I; exit bed at ~20 min; set bed time to sleep +15 min</strong>, advancing 15 min at 80%–85% efficiency since sleep hygiene fails. (<a href="?chapter=44#p659">p659</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="44s:recall-14"><summary>How should long-term hypnotic use with falls be managed, and which short-term medications are potentially safer if CBT-I fails?</summary>
 
-In a patient taking a nightly benzodiazepine for years with falls, do <strong>not</strong> stop abruptly (withdrawal/rebound insomnia) and do not simply switch hypnotics: agree on an individualized <strong>gradual taper</strong> supported by <strong>CBT-I</strong> (<a href="?chapter=44#p659">p659</a>–<a href="?chapter=44#p662">662</a>; Joint tapering guideline, 2025). Beers 2023 strongly avoids benzodiazepines, Z-drugs (minimal latency/duration gain with delirium, falls, and fractures), first-generation antihistamines, doxepin &gt;6 mg/day, barbiturates, and ≥3 CNS-active drugs; if CBT-I fails, AGS Alternatives 2025 identifies short-term <strong>low-dose doxepin (≤6 mg)</strong>, <strong>dual orexin receptor antagonists</strong> (daridorexant, lemborexant, suvorexant), or <strong>ramelteon</strong> as potentially safer options, with insufficient evidence for trazodone, mirtazapine, or melatonin (<a href="?chapter=44#p659">p659</a>–<a href="?chapter=44#p661">661</a>).
+<strong>Gradual taper with CBT-I; low-dose doxepin (≤6 mg), orexin antagonists, or ramelteon</strong> if CBT-I fails, avoiding abrupt withdrawal and Z-drug/benzodiazepine falls or delirium. (<a href="?chapter=44#p659">p659</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="44s:recall-15"><summary>What are the most promising approaches and key sleep-hygiene rules for disturbed sleep in nursing-home residents with dementia?</summary>
 
-Most insomnia drugs are relatively contraindicated in significant dementia and formal CBT-I is often impractical, though caregiver-delivered behavioral programs exist and CPAP can still succeed in mild-to-moderate dementia (<a href="?chapter=44#p663">p663</a>). Nursing-home rules include limiting daytime time in bed, limiting naps to <strong>1 hour</strong> once daily in the early afternoon, regular sleep-wake and meal schedules, avoiding caffeine, dark quiet nights, and <strong>brightly lit</strong> daytime environments; recent data suggest the most promising approaches are <strong>increased daytime light exposure</strong>, <strong>nighttime melatonin</strong>, and <strong>acupressure</strong> (<a href="?chapter=44#p663">p663</a>).
+<strong>Daytime light, nighttime melatonin, acupressure; ≤1-hour early-afternoon nap, limit bed time, no caffeine</strong>, regular schedules, dark nights, since hypnotics risk dementia harm. (<a href="?chapter=44#p663">p663</a>)
 
 </details>
 
@@ -342,75 +558,29 @@ Most insomnia drugs are relatively contraindicated in significant dementia and f
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch34">Ham's chapter 34: Sleep Disorders in Older Individuals</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Insomnia: CBT-I in older adults</strong></p>
-<ul>
-<li>CBT-I adaptations for older adults: gentler sleep restriction (cut time in bed by <strong>15–30 min</strong> or extend total sleep time by <strong>30 min</strong>, with attention to driving safety); <em>counter-control</em> (music, meditation in bed) when mobility limits leaving the bed; stop caffeine and alcohol earlier in the day; flashcards of helpful thoughts for cognitive impairment. <span class="hams-cite">(Ham's p. 356)</span></li>
-<li>Simplify sleep diaries for older patients (large print; only bedtime, rise time and estimated hours slept) or have a caregiver complete them; wrist actigraphy is the alternative when a diary cannot be obtained. <span class="hams-cite">(Ham's p. 355)</span></li>
-</ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Insomnia: drugs</strong></p>
 <ul>
-<li>Differs from Hazzard p. 661: Ham's cites a survey in which nearly <strong>22%</strong> of older Americans used OTC sleep aids (<strong>12.5%</strong> herbal supplements); Hazzard says <strong>almost half</strong> of older adults report OTC sleeping agents. <span class="hams-cite">(Ham's p. 356)</span></li>
-<li>About <strong>20%</strong> of older adults with insomnia are prescribed Beers-listed hypnotics (atypical antipsychotics, benzodiazepines, Z-drugs), rising to <strong>35%</strong> with dementia, where atypical antipsychotics are the most common. <span class="hams-cite">(Ham's p. 356)</span></li>
-<li>DORA doses: suvorexant <strong>10–20 mg</strong>, lemborexant <strong>5–10 mg</strong>, daridorexant <strong>25–50 mg</strong>. Suvorexant <strong>15 mg</strong> showed motor-vehicle accidents <strong>2.8%</strong> vs <strong>1%</strong> placebo (probably chance: <strong>0.9%</strong> at <strong>30 mg</strong>); no increase in falls; labelled precautions for narcolepsy-type symptoms (sleep paralysis, cataplexy, hypnagogic hallucinations). <span class="hams-cite">(Ham's p. 356–357)</span></li>
-<li>Middle-of-the-night awakening: only <strong>sublingual zolpidem</strong> and <strong>zaleplon</strong> are indicated, and only when <strong>4 h</strong> of sleep remain. <span class="hams-cite">(Ham's p. 358)</span></li>
-<li><strong>Triazolam</strong> (<strong>0.125–0.25 mg</strong>), a short-acting benzodiazepine, is licensed only for brief treatment (<strong>≤ 7 days</strong>) of difficulty falling asleep. <span class="hams-cite">(Ham's p. 357–358)</span></li>
-<li>Melatonin (off-label) <strong>0.5–2 mg</strong>; ramelteon <strong>8 mg</strong> showed no difference from placebo in balance and cognition; OTC melatonin quality and purity vary. <span class="hams-cite">(Ham's p. 357–358)</span></li>
-<li>Mirtazapine is mainly antihistaminic (sedating) at doses <strong>≤ 15 mg</strong>; useful only for insomnia with comorbid depression; renally and hepatically cleared, so avoid or adjust in kidney or liver impairment. <span class="hams-cite">(Ham's p. 358)</span></li>
+<li>Differs from Hazzard: <strong>22%</strong> used over-the-counter sleep aids (<strong>12.5%</strong> herbal) vs almost half. <span class="hams-cite">(Ham's p. 356)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>OSA: epidemiology and diagnosis</strong></p>
 <ul>
-<li>Differs from Hazzard p. 646: Ham's says OSA prevalence rises with age, <strong>peaking before age 65</strong> and then plateauing; Hazzard says risk increases until <strong>age 70</strong>, then plateaus. <span class="hams-cite">(Ham's p. 358)</span></li>
-<li>In older adults OSA prevalence ranges from <strong>17% to 72%</strong>, and postmenopausal women have rates similar to men. <span class="hams-cite">(Ham's p. 358)</span></li>
-<li>Differs from Hazzard p. 645: Ham's says OSA is diagnosed at <strong>AHI 5</strong>/h, graded mild <strong>5–14</strong>, moderate <strong>15–29</strong>, severe <strong>&gt;30</strong>; Hazzard requires AHI <strong>&gt;15</strong>, or <strong>&gt;5</strong> only with significant symptoms or related comorbidities. <span class="hams-cite">(Ham's p. 361)</span></li>
-<li>Screening questionnaires: <strong>Berlin</strong> (designed for primary care), <strong>STOP-BANG</strong> (presurgical; good sensitivity, poor specificity), <strong>Epworth</strong> (measures sleepiness, not OSA). Epworth <strong>&gt;10</strong> = excessive daytime sleepiness. Accuracy in older adults is mixed. <span class="hams-cite">(Ham's p. 360)</span></li>
-<li>STOP-BANG thresholds: BMI <strong>&gt;35</strong>, age <strong>&gt;50</strong>, neck <strong>&gt;40 cm</strong>, male sex (plus snoring, tiredness, observed apnea, hypertension); <strong>1</strong> point each; low risk <strong>0–2</strong>, intermediate <strong>3–4</strong>, high <strong>&gt;5</strong>. <span class="hams-cite">(Ham's p. 360)</span></li>
-<li>Home sleep apnea testing suits suspected moderate–severe OSA: excessive daytime sleepiness plus <strong>two of three</strong> (habitual loud snoring; witnessed apnea, gasping or choking; diagnosed hypertension). Prefer in-lab PSG with major cardiovascular disease, suspected central apnea or neuromuscular hypoventilation, stroke, opioid use, severe insomnia or parasomnias, or when cognitive or physical limits prevent applying home equipment. <span class="hams-cite">(Ham's p. 360–361)</span></li>
-<li>Drugs and sleep-disordered breathing: benzodiazepines worsen it (hypoventilation, impaired oxygenation); Z-drugs have <em>not</em> been shown to worsen apnea or oxygen saturation; opioids raise risk of both obstructive and central apnea; alcohol lowers the pharyngeal collapse threshold. <span class="hams-cite">(Ham's p. 360)</span></li>
+<li>Differs from Hazzard: obstructive sleep apnea (OSA) peaks before age <strong>65</strong> vs <strong>70</strong>. <span class="hams-cite">(Ham's p. 358)</span></li>
+<li>Differs from Hazzard: OSA begins at apnea-hypopnea index <strong>5</strong>/hour (mild <strong>5–14</strong>, moderate <strong>15–29</strong>, severe <strong>&gt;30</strong>) vs &gt;15 or &gt;5 with symptoms. <span class="hams-cite">(Ham's p. 361)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>OSA: CPAP adherence and outcomes</strong></p>
 <ul>
-<li>Differs from Hazzard p. 649: Ham's gives PAP adherence of about <strong>30%–60%</strong>; Hazzard says <strong>50% to 70%</strong> of adults are adherent at the end of a year. <span class="hams-cite">(Ham's p. 361)</span></li>
-<li>Standard adherence definition: use <strong>≥ 4 h</strong>/night on <strong>70%</strong> of nights over <strong>30</strong> consecutive days within the first <strong>90</strong> days. <span class="hams-cite">(Ham's p. 361)</span></li>
-<li>Patients aged <strong>≥ 80</strong> were less often prescribed CPAP (<strong>53%</strong> vs <strong>75%</strong> at <strong>65–79</strong>) despite similar AHI, BMI and Epworth scores; in that cohort almost <strong>70%</strong> still used it <strong>≥ 4 h</strong>/night at a median <strong>69 months</strong>. <span class="hams-cite">(Ham's p. 359)</span></li>
-<li><strong>PREDICT</strong> trial (older adults): CPAP improved only sleepiness and energy at <strong>3</strong> and <strong>12 months</strong>; no effect on blood pressure or new cardiovascular events, with median use only about one and a half hours a night. <span class="hams-cite">(Ham's p. 359)</span></li>
-<li>In people aged <strong>≥ 80</strong> with AHI <strong>≥ 20</strong>/h, CPAP use <strong>≥ 4 h</strong> was associated with lower all-cause mortality over <strong>53 months</strong>, but not fewer cardiovascular deaths. <span class="hams-cite">(Ham's p. 359)</span></li>
-<li>Severe OSA (AHI <strong>&gt;30</strong>/h) carries a two- to threefold increase in MI and cardiac death, and OSA is an independent risk factor for atrial fibrillation; symptomatic patients benefit more, and CPAP gave no overall BP benefit in minimally symptomatic patients. <span class="hams-cite">(Ham's p. 359)</span></li>
+<li>Differs from Hazzard: positive airway pressure adherence is <strong>30%–60%</strong> vs <strong>50%–70%</strong> at 1 year. <span class="hams-cite">(Ham's p. 361)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>OSA: alternatives to PAP</strong></p>
 <ul>
-<li>Differs from Hazzard p. 650: Ham's says hypoglossal nerve stimulation candidates need at least moderate OSA and <strong>BMI &lt;35</strong> in most cases; Hazzard reports trials in highly selected CPAP-intolerant patients with <strong>BMI &lt;32</strong>. <span class="hams-cite">(Ham's p. 361)</span></li>
-<li>Hypoglossal nerve stimulation: complete concentric collapse of the soft palate on drug-induced sleep endoscopy is a contraindication; median AHI fell <strong>68%</strong> (<strong>29.3</strong> to <strong>9</strong>/h). <span class="hams-cite">(Ham's p. 361)</span></li>
-<li><strong>Positional OSA</strong>: supine-to-nonsupine AHI ratio <strong>2:1</strong>; present in <strong>&gt;50%</strong> of mild–moderate OSA (<strong>20%</strong> exclusively supine), less with greater severity. Positional devices lower AHI, but benefit on sleepiness and sleep quality is mixed. <span class="hams-cite">(Ham's p. 362)</span></li>
+<li>Differs from Hazzard: hypoglossal stimulation uses body mass index <strong>&lt;35</strong> vs <strong>&lt;32</strong>. <span class="hams-cite">(Ham's p. 361)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Restless legs syndrome</strong></p>
 <ul>
-<li>Differs from Hazzard p. 651: Ham's cites RLS prevalence of <strong>9.76%</strong> in people aged <strong>65</strong> and older (MEMO study); Hazzard says up to <strong>8%</strong> of older adults. <span class="hams-cite">(Ham's p. 363)</span></li>
-<li>RLS prevalence rises up to age <strong>79</strong>, then declines; <strong>36%</strong> of cases are under <strong>50</strong>. Early onset is familial; onset after about <strong>45</strong> is linked to low ferritin and faster progression. <span class="hams-cite">(Ham's p. 363)</span></li>
-<li>Iron work-up: early-morning <strong>fasting</strong> iron panel (ferritin, iron, TIBC, transferrin saturation); stop oral iron <strong>24–48 h</strong> before testing. <span class="hams-cite">(Ham's p. 363)</span></li>
-<li>Oral iron: ferrous sulfate <strong>325 mg once daily</strong> with vitamin C <strong>100–200 mg</strong> on an empty stomach; twice daily lowers absorption (hepcidin). Recheck ferritin at <strong>3–4 months</strong>, target <strong>100 ng/mL</strong>; benefit may take <strong>1–3 months</strong>. <span class="hams-cite">(Ham's p. 364)</span></li>
-<li>Differs from Hazzard p. 652: Ham's says IV iron should be considered when ferritin is <strong>75–100 ng/mL</strong> because oral iron is poorly absorbed at that level; Hazzard notes evidence for IV iron with ferritin <strong>&lt;300</strong> but says IV iron is usually reserved for iron malabsorption. <span class="hams-cite">(Ham's p. 364)</span></li>
-<li>Preferred IV iron for RLS: slower-releasing ferric carboxymaltose, LMW iron dextran or ferumoxytol, over iron sucrose or gluconate. <span class="hams-cite">(Ham's p. 364)</span></li>
-<li>Differs from Hazzard p. 652: Ham's (AASM <strong>2025</strong>) makes alpha two delta ligands first-line, with gabapentin preferred in treatment-naive patients, and says the AASM recommends against dopaminergic agents (case-by-case only); Hazzard calls dopamine agonists the long-established treatment of choice. <span class="hams-cite">(Ham's p. 363–365)</span></li>
-<li>Differs from Hazzard p. 652: Ham's says augmentation occurs in <strong>30%–70%</strong> of patients on dopaminergic drugs, rising with exposure (no time frame given); Hazzard gives <strong>2%</strong> to <strong>15%</strong> per year on long-acting dopamine agonists. Ham's manages it by tapering off the agonist and starting alternative therapy; dopamine agonists also cause impulse control disorders in <strong>10%–15%</strong> (mean onset <strong>9 months</strong>). <span class="hams-cite">(Ham's p. 364)</span></li>
-<li>Differs from Hazzard p. 653: Ham's uses methadone for augmented RLS, especially with symptoms <strong>&gt;8 h</strong>/day, starting <strong>2.5–5 mg</strong> in the evening and titrating within <strong>5–20 mg</strong> (ECG for QT first, ask about substance misuse, consider evaluation for sleep apnea); Hazzard keeps low-dose opiates, methadone included, for refractory RLS, and its Table 44-2 gives a lower, off-label methadone range. <span class="hams-cite">(Ham's p. 364)</span></li>
-<li><strong>Tonic motor activation</strong> (TOMAC): <strong>two</strong> bands below the knee stimulate the peroneal nerve, for medication-unresponsive RLS. Contraindicated with seizure disorder, pacemaker or spinal cord stimulator, metal implant in the leg (knee replacement excepted), or open wounds at the site. <span class="hams-cite">(Ham's p. 364)</span></li>
-<li>Benzodiazepines for PLMS or RLS: current guidelines recommend against them. <span class="hams-cite">(Ham's p. 365)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Narcolepsy</strong></p>
-<ul>
-<li>Narcolepsy <strong>type 1</strong> (with cataplexy) has low CSF hypocretin; <strong>type 2</strong> (without) has normal levels. Diagnosis lags <strong>5–15 years</strong>, up to <strong>50%</strong> go undiagnosed, and cataplexy usually follows sleepiness within <strong>4–5 years</strong>. <span class="hams-cite">(Ham's p. 366)</span></li>
-<li>In older adults, consider secondary narcolepsy from neurodegenerative disease, brain tumors, head trauma or autoimmune disease. <span class="hams-cite">(Ham's p. 366)</span></li>
-<li><strong>MSLT</strong> after an overnight PSG, with REM-altering drugs (most antidepressants) and wake/sedating drugs stopped <strong>2 weeks</strong> before: mean sleep latency <strong>≤ 8 min</strong> plus <strong>≥ 2</strong> SOREMPs supports narcolepsy. With age, SOREMPs fall and latency lengthens. <span class="hams-cite">(Ham's p. 366)</span></li>
-<li>Modafinil <strong>100–400 mg</strong>/day (once or twice daily); armodafinil <strong>150–250 mg</strong> once daily. Over age <strong>45</strong> they may raise heart rate and blood pressure, and older adults have higher plasma levels, so monitor cardiovascular symptoms. <span class="hams-cite">(Ham's p. 366)</span></li>
-<li>Starting methylphenidate or amphetamines in older adults: <strong>40%</strong> higher risk of cardiovascular events (highest for ventricular arrhythmia and stroke/TIA) in the first <strong>30 days</strong>, with no association at <strong>180</strong> or <strong>365 days</strong>. <span class="hams-cite">(Ham's p. 366)</span></li>
-<li>Sodium oxybate may unmask obstructive or central apnea: keep patients with sleep-disordered breathing on PAP and re-evaluate those without it every couple of years. <span class="hams-cite">(Ham's p. 366)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Sleep in neurodegenerative disease</strong></p>
-<ul>
-<li>Sleep disturbance affects up to <strong>44%</strong> of people with Alzheimer disease and up to <strong>90%</strong> with Parkinson disease or DLB. <span class="hams-cite">(Ham's p. 367)</span></li>
-<li>Irregular sleep-wake rhythm disorder: at least <strong>three</strong> sleep episodes per <strong>24 h</strong>, each <strong>&lt; 4 h</strong>, with total 24-h sleep normal for age. <span class="hams-cite">(Ham's p. 367)</span></li>
-<li>RBD prevalence: <strong>30%–50%</strong> in Parkinson disease, <strong>50%–80%</strong> in DLB, <strong>80%–95%</strong> in MSA. Idiopathic RBD converts to a synucleinopathy in <strong>50%–74%</strong> within <strong>10 years</strong> and <strong>80%–90%</strong> within <strong>14 years</strong>. <span class="hams-cite">(Ham's p. 367)</span></li>
-<li>RBD: REM sleep without atonia supports the diagnosis even if no enactment is captured; exclude <strong>pseudo-RBD</strong> (REM-related apneas causing arousals). Melatonin up to <strong>15 mg</strong> or clonazepam up to <strong>1 mg</strong>; verbal redirection works because of a low arousal threshold. <span class="hams-cite">(Ham's p. 367)</span></li>
-<li>Meta-analyses: OSA carries a <strong>34%</strong> and insomnia a <strong>36%</strong> increased risk of dementia; PAP therapy may delay MCI onset and slow decline. <span class="hams-cite">(Ham's p. 367)</span></li>
+<li>Differs from Hazzard: restless legs syndrome (RLS) affects <strong>9.76%</strong> (age <strong>65+</strong>) vs up to <strong>8%</strong>. <span class="hams-cite">(Ham's p. 363)</span></li>
+<li>Oral iron: ferrous sulfate <strong>325 mg once daily</strong>, vitamin C <strong>100–200 mg</strong> fasting; target ferritin <strong>100 ng/mL</strong> at <strong>3–4 months</strong>. <span class="hams-cite">(Ham's p. 364)</span></li>
+<li>Differs from Hazzard: intravenous iron at ferritin <strong>75–100 ng/mL</strong> (poor oral absorption) vs malabsorption (&lt;300). <span class="hams-cite">(Ham's p. 364)</span></li>
+<li>Differs from Hazzard: alpha-2-delta ligands (<strong>gabapentin</strong> first) are first-line for RLS; dopamine agonists discouraged. <span class="hams-cite">(Ham's p. 363–365)</span></li>
+<li>Differs from Hazzard: augmentation <strong>30%–70%</strong> overall (vs <strong>2%–15%/year</strong>); impulse control disorders <strong>10%–15%</strong> (mean <strong>9 months</strong>). <span class="hams-cite">(Ham's p. 364)</span></li>
 </ul>
 </div>

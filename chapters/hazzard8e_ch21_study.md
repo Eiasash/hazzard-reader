@@ -6,145 +6,288 @@ Medical records capture diagnoses, prescriptions, and test results, yet they oft
 
 ## Reading patient-reported surveys and the clinical record
 
-Patient-reported surveys complement the clinical record by illuminating worries, beliefs, and daily behaviors that routine charts rarely document—such as unvoiced fear of dementia, leftover medications kept at home, cost-driven care avoidance, or barriers in the home and neighborhood. Primary care clinicians hold a uniquely trusted position, yet topics patients consider vital—including sexual health, emergency preparedness, and out-of-pocket medication costs—frequently go unaddressed during time-limited visits. Survey findings are meant to sharpen the questions clinicians ask at the bedside; they do not supply individual diagnoses, estimates of drug or supplement efficacy, or treatment prescriptions (p287–289, p300).
+Patient-reported surveys complement the clinical record. They reveal worries, beliefs, and daily habits that charts rarely capture:
 
-Before applying any patient-survey result to clinical reasoning, evaluate **four methodological details**: **the eligible population** (all older adults versus a narrower age stratum or specific subgroup such as women or caregivers), **the exact question wording** (for example, whether a service was offered versus actually used, or hypothetical willingness versus current behavior), **the time window** (past year, past 2 years, or an acute crisis period), and **the denominator** (all respondents versus a nested subgroup such as those who filled a prescription or already reported a symptom). Cross-sectional survey waves also carry nonresponse and recall limits, and differences between calendar periods may reflect shifts in access, policy, or public health conditions rather than a change in individual preferences alone (p287–288, p291–294, p298–299).
+- Unvoiced fear of dementia
+- Leftover medications at home
+- Cost-driven care avoidance
+- Neighborhood barriers
 
-Hazzard 8e: <a href="?chapter=21#p287">p287–289</a>, <a href="?chapter=21#p291">p291–294</a>, <a href="?chapter=21#p300">p300</a>.
+Primary care clinicians hold a trusted role. Yet brief visits often miss key topics like sexual health, emergency preparedness, and drug costs. Survey findings sharpen bedside questions. They do not supply individual diagnoses, efficacy estimates, or treatment prescriptions.
+
+Before applying survey results, evaluate **four methodological details**. Each detail determines how far the finding generalizes to your patient:
+
+| Methodological detail | What to check |
+| :--- | :--- |
+| Eligible population | All older adults versus a narrower age group, women, or caregivers |
+| Exact question wording | Offered versus used service, or willingness versus current behavior |
+| Time window | Past year, past 2 years, or an acute crisis period |
+| Denominator | All respondents versus a nested subgroup, such as prescription fillers or symptomatic adults |
+
+Cross-sectional survey waves also carry nonresponse and recall limitations. Differences across calendar periods may reflect shifts in access, policy, or public health conditions. They do not reflect changing individual preferences alone.
+
+<p class="section-sources">Sources: <a href="?chapter=21#p287">Hazzard p. 287–289</a> · <a href="?chapter=21#p291">p. 291–294</a> · <a href="?chapter=21#p300">p. 300</a></p>
 
 ## Health and health care
 
 ### Brain health and dementia concerns
 
-Worry about developing dementia is widespread in midlife and older age—especially among people with a family history of dementia or past experience as a dementia caregiver—and frequently drives use of brain games, vitamins, fish oil, or other over-the-counter memory supplements. Yet clinical conversations about dementia prevention remain strikingly uncommon, while the Israeli Ministry of Health estimates that **25% to 50%** of dementia cases in developed countries go undiagnosed (Brookdale Shnaton 2025, p136).
+Worry about developing dementia is widespread in midlife and older age. People with a family history or past caregiving experience feel this most. Concern often drives use of brain games, vitamins, fish oil, or over-the-counter memory supplements.
 
-Because **no major research studies support the effectiveness of supplements to enhance memory**, silence leaves worried adults relying on unproven products rather than effective risk reduction. Evidence for preventing or delaying cognitive decline supports **five modifiable approaches**: **regular physical activity, controlling diabetes, quitting smoking, managing hypertension, and addressing hearing loss**. Clinicians should ask what prompted the worry, distinguish anxiety about future risk from a current cognitive complaint requiring formal evaluation, and review which supplements the patient takes, what benefit they expect, and whether cost or interactions are a concern—recognizing that a normal brief cognitive test alone rarely resolves unspoken fear (p287–288).
+Yet clinical conversations about dementia prevention remain uncommon. The Israeli Ministry of Health estimates that 25% to 50% of dementia cases in developed countries go undiagnosed. Silence leaves worried adults relying on unproven products. In fact, **no major research studies support the effectiveness of supplements to enhance memory**.
+
+Evidence for preventing or delaying cognitive decline supports five modifiable approaches:
+
+- Regular physical activity
+- Controlling diabetes
+- Quitting smoking
+- Managing hypertension
+- Addressing hearing loss
+
+Ask what prompted the worry. Distinguish future-risk anxiety from a current cognitive complaint needing formal evaluation. Review which supplements the patient takes, expected benefits, and any cost or interaction concerns. Remember that a normal brief cognitive test alone rarely resolves unspoken fear.
 
 ### Comprehensive medication reviews and drug costs
 
-Older adults frequently manage complex regimens across multiple prescribers and more than one pharmacy, meaning no single clinician or dispensing list necessarily reflects everything the patient takes. Out-of-pocket medication expenses add further strain: in Israel, **5.7%** of adults aged 65 and older who needed medications forwent medications over the prior year because of financial difficulty—**6.8%** at ages 65 to 74 compared with **4.2%** at ages 75 and older (Central Bureau of Statistics [CBS] Social Survey 2022–2024 average, Brookdale Shnaton 2025, p233). Reconciling only intended prescriptions can therefore miss unfilled drugs, stretched doses, nonprescription products, and supplements.
+Older adults often manage complex regimens across multiple prescribers and more than one pharmacy. No single clinician or dispensing list captures everything a patient takes. Reconciling only intended prescriptions can miss unfilled drugs, stretched doses, nonprescription products, and supplements.
 
-A **comprehensive medication review (CMR)**—an in-person, telephone, or video appointment, often with a pharmacist alongside the patient or caregiver—evaluates every prescription and nonprescription agent, how each is actually taken, its indications, adverse effects, interactions, and affordability. Because routine refill encounters rarely evaluate the whole regimen and pharmacist-led CMRs remain widely underused, clinicians should proactively recommend them, check for cost-related nonadherence, and invite patients to identify the regimen question they most want answered (p288).
+In Israel, adults aged 65 and older often face drug costs. Over the prior year, **5.7%** who needed medications forwent them because of financial difficulty. That rate was 6.8% at ages 65 to 74 versus 4.2% at ages 75 and older.
+
+A comprehensive medication review (CMR) evaluates every prescription and nonprescription agent. Visits occur in person, by telephone, or by video, often with a pharmacist alongside the patient or caregiver. It checks actual use alongside indications, adverse effects, interactions, and affordability.
+
+Routine refill visits rarely assess the entire regimen, and pharmacist-led CMRs remain underused. Clinicians should proactively recommend CMRs and screen for cost-related nonadherence. Also invite patients to name the regimen question they most want answered.
 
 ### Leftover antibiotics
 
-Although patients should be counseled to complete prescribed antibiotic courses to treat infection appropriately and minimize antimicrobial resistance, many stop early, leaving unused tablets in household medicine cabinets. Patients commonly save leftover antibiotics for a future infection or a family member, or fail to discard them because they are unsure how to dispose of them or forget; some who anticipate trouble reaching medical care view saved tablets as a practical safeguard.
+Clinicians advise patients to finish prescribed antibiotic courses to treat infection and limit antimicrobial resistance. Yet many patients stop early, leaving unused tablets in home medicine cabinets. Patients may save pills for future infections or relatives, or anticipate trouble reaching care. Others simply forget to discard leftover pills or do not know how to dispose of them.
 
-Taking leftover antibiotics—or someone else's prescription—without medical supervision risks serious drug interactions, adverse effects, and rising antimicrobial resistance. Clinicians should give careful thought to the exact pill quantity prescribed so excess tablets do not invite misuse, counsel patients on the dangers of self-treatment without evaluation, address access barriers, and encourage returning unused antibiotics through community take-back programs or safe disposal guidelines (p288–289).
+Taking leftover antibiotics or someone else's prescription without medical supervision carries serious risks. These include drug interactions, adverse effects, and rising antimicrobial resistance. Prescribe the **exact pill quantity** needed so excess tablets do not invite misuse. Counsel patients against self-treatment without evaluation.
+
+Clinicians should also address barriers to timely medical access. Encourage returning unused antibiotics through community take-back programs or safe disposal guidelines.
 
 ### Opioid counseling, leftovers, and pain management
 
-Painful conditions and procedures become more frequent with age, yet safety counseling around opioid prescriptions often stops at dosing frequency. As illustrated in <a href="?chapter=21#book-figure-21-1">Figure 21-1</a>, patients are far more likely to recall instructions on **how often to take an opioid** than discussion of **side effects, when to reduce the dose, risk of addiction, risk of overdose, or what to do with leftover pills**. Unused tablets commonly remain after acute pain resolves and are often kept in case pain returns, while many older adults miss opportunities to taper early or transition promptly to nonopioid analgesics.
+Painful conditions and procedures become more common with age, yet opioid counseling often stops at dosing frequency. In <a href="?chapter=21#book-figure-21-1">Figure 21-1</a>, patients recall **how often to take an opioid** far more often than other topics. Clinicians less often discuss side effects, tapering, addiction risk, overdose risk, or leftover disposal.
 
-Patient recall does not prove misuse simply because unused pills remain at home, but it points to clear bedside priorities. **Prescribers and dispensers should discuss safe use, storage, and disposal in language patients understand and help patients identify specifically where and how they will dispose of extra medication.** Review actual use, concurrent drugs, and who to contact if pain persists, and remember that because effective nonopioid medications and nonmedication strategies treat many conditions, **opioids should not be first-line treatment for most pain conditions** (p289–290).
+Unused tablets frequently stay at home after acute pain resolves in case pain returns. Many older adults also miss early tapering or prompt transition to nonopioid analgesics. Keeping unused pills does not prove misuse, but it highlights clear bedside priorities.
+
+Prescribers and dispensers should explain safe use, storage, and disposal in plain language. Help patients identify specifically where and how to discard extra pills. Review actual use, concurrent medications, and who to contact if pain persists.
+
+Effective nonopioid medications and nonmedication strategies treat many painful conditions. Therefore, **opioids should not be first-line treatment for most pain conditions**.
 
 ### Medical cannabis
 
-Interest in medical cannabis among older adults has grown faster than either primary-care screening or rigorous geriatric safety trials. As framed in <a href="?chapter=21#book-figure-21-2">Figure 21-2</a>, an older adult's willingness to ask a clinician about medical cannabis for a serious condition—or a personal belief that cannabis relieves pain—is distinct from both current use and clinical proof of analgesic efficacy. Many older adults remain open to discussing medical cannabis yet are rarely asked about it during routine visits.
+Interest in medical cannabis among older adults has outpaced primary-care screening and rigorous geriatric safety trials. In <a href="?chapter=21#book-figure-21-2">Figure 21-2</a>, willingness to ask a clinician or belief in pain relief differs from current use. Both also differ from proven analgesic efficacy. Many older adults are open to discussing medical cannabis yet are rarely asked during routine visits.
 
-Clinicians should screen neutrally for cannabis use, ask what specific product is being used and for which symptom, and explore what prompted the interest—whether curiosity, family advice, dissatisfaction with existing analgesics, or concern about adverse effects—while being transparent about the limited rigorous safety and dosing evidence in older adults (p290).
+Clinicians should screen neutrally for cannabis use and ask which specific product treats which symptom. Explore what prompted the interest, including curiosity, family advice, inadequate current analgesia, or side-effect concerns. Be transparent about the **limited rigorous safety and dosing evidence** in older adults.
 
 ### Sexual health
 
-Romantic relationships and sexuality remain meaningful contributors to well-being and quality of life throughout aging (<a href="?chapter=21#book-figure-21-3">Figure 21-3</a>), even though sexual activity tends to decline across older age strata and denominator wording matters when interpreting relationship-specific versus population-wide surveys (note that p290 prose reverses the denominator wording printed on <a href="?chapter=21#book-figure-21-3">Figure 21-3</a>, p291). Despite its importance, sexual health is infrequently discussed in clinic, and when conversations do happen, older patients usually have to initiate them themselves.
+Romantic relationships and sexuality contribute to well-being and quality of life throughout aging (<a href="?chapter=21#book-figure-21-3">Figure 21-3</a>). Sexual activity tends to decline across older age strata. Denominator wording matters when comparing relationship-specific surveys with population-wide surveys. Despite its importance, sexual health is rarely discussed, and older patients usually must initiate the talk.
 
-Silence does not signify lack of interest. Clinicians should proactively offer private, neutral opportunities to discuss sexual health, function, and medication side effects regardless of age or health status, while respecting a patient's choice to decline (women's and men's sexuality are covered in detail in Chapters 35 and 37) (p290–291).
+Silence does not signify lack of interest. Proactively offer **private, neutral opportunities** to discuss sexual health, function, and medication side effects. Do so regardless of age or health status, while respecting a patient's choice to decline.
 
 ### Urinary incontinence in women
 
-Urinary leakage affects a large proportion of older women, yet most manage symptoms without medical input. In evaluating continence data, remember that prevalence among all older women uses a different denominator from episode frequency, perceived bother, or doctor consultation among women who already experience leakage. As outlined in <a href="?chapter=21#book-figure-21-4">Figure 21-4</a>, women commonly self-manage with **pads or protective garments**, **pelvic floor exercises**, **modifying clothing to hide accidents**, and **limiting fluid intake**—a reported coping behavior rather than a clinical recommendation.
+Urinary leakage affects many older women, yet most manage symptoms without medical input. Surveys distinguish overall prevalence among all older women from frequency, bother, or consultation among those who leak. Common self-management strategies in <a href="?chapter=21#book-figure-21-4">Figure 21-4</a> include:
 
-Women often refrain from raising urinary leakage because they feel it is not severe enough, have competing medical issues to discuss, view leakage as a normal part of aging rather than a health problem, are not asked by their clinician, feel embarrassed, or doubt treatment can help. Yet even mild leakage diminishes quality of life and can deter exercise or travel. Clinicians should normalize the *conversation* without normalizing the symptom as inevitable, and ask about bother, toilet barriers, avoided activities, and treatment preferences rather than judging severity by frequency alone (p290–292).
+- Pads or protective garments
+- Pelvic floor exercises
+- Modifying clothing
+- Limiting fluid intake (a reported coping behavior, not a clinical recommendation)
+
+Women often avoid raising leakage for several reasons:
+
+- Considering symptoms mild or prioritizing competing issues
+- Viewing leakage as normal aging or feeling embarrassed
+- Doubting treatment helps or never being asked
+
+Yet even mild leakage reduces quality of life and deters exercise or travel. Clinicians should **normalize the conversation without normalizing the symptom** as inevitable. Ask about bother, toilet barriers, avoided activities, and treatment preferences rather than judging severity by frequency alone.
 
 ### Dental care and oral health
 
-Oral health directly shapes nutrition, chewing comfort, speech, self-esteem, and social participation. Poorer oral health and lower preventive dental use track closely with fair or poor physical and mental health; chronic conditions, disabilities, and **medications that cause dry mouth** further threaten teeth and gums, while dental pain and unreplaced missing teeth hinder a healthy diet. Cost is a major barrier to dental care: in Israel, dental care accounts for **25.1%** of household health expenditure among households with adults aged 65 and older, rising to **27.9%** in older single or couple households and **29.3%** among older adults living alone (2022, Brookdale Shnaton 2025, p231).
+Oral health directly shapes nutrition, chewing comfort, speech, self-esteem, and social participation. Poorer oral health and lower preventive dental care track with fair or poor physical and mental health. Chronic conditions, disabilities, and **medications that cause dry mouth** further threaten teeth and gums. Dental pain and missing teeth also hinder a healthy diet.
 
-Other common barriers include fear of the dentist, lack of time, and difficulty finding an accessible provider, and denture ownership does not guarantee that all lost teeth were replaced or that the appliance fits comfortably. Clinicians should routinely ask about oral pain, chewing difficulty, dry-mouth medications, and ongoing dental access, and maintain familiarity with lower-cost community dental options (p292).
+In Israel, dental care accounts for 25.1% of health expenditure in households with adults aged 65 and older. That share rises to 27.9% in older single or couple households. It reaches 29.3% among older adults living alone.
+
+Other common barriers include dental fear, lack of time, and difficulty finding an accessible provider. Simply owning dentures does not mean all lost teeth were replaced or that they fit comfortably. Routinely ask about oral pain, chewing difficulty, dry-mouth medications, and dental access. Stay familiar with lower-cost community dental options.
 
 ### Overuse of low-value health care services
 
-"Low-value" services—medications, tests, and procedures unlikely to improve health outcomes—are wasteful and expose older adults to avoidable harm. Contrary to the conventional assumption that patient demand drives overuse, older adults largely reject the belief that "more is usually better" in medical care and often perceive clinicians as recommending unnecessary tests or treatments.
+Low-value medications, tests, and procedures rarely improve outcomes and expose older adults to avoidable harm. Patient demand does not drive most overuse. Older adults largely reject the belief that **"more is usually better"**. Many actually view clinicians as recommending unnecessary tests or treatments.
 
-When a patient requests an investigation, they may be expressing fear of a missed diagnosis; refusing without addressing that fear rarely reassures them. Conversely, declining a recommended test may reflect worries about cost, discomfort, uncertain benefit, or downstream consequences. Ask what the patient hopes the test will establish and explain clearly how the result would or would not change management (p292).
+When a patient requests a test, they may fear a missed diagnosis. Refusing without addressing that fear rarely reassures them. Conversely, declining a recommended test may reflect worries about cost, discomfort, uncertain benefit, or downstream harms. Ask what the patient hopes the test will show, and explain how results change management.
 
-Hazzard 8e: <a href="?chapter=21#p287">p287–292</a> · <a href="?chapter=21#book-figure-21-1">Figure 21-1</a> · <a href="?chapter=21#book-figure-21-2">Figure 21-2</a> · <a href="?chapter=21#book-figure-21-3">Figure 21-3</a> · <a href="?chapter=21#book-figure-21-4">Figure 21-4</a>.
+<p class="section-sources">Sources: <a href="?chapter=21#p287">Hazzard p. 287–292</a> · <a href="?chapter=21#book-figure-21-1">Figure 21-1</a> · <a href="?chapter=21#book-figure-21-2">Figure 21-2</a> · <a href="?chapter=21#book-figure-21-3">Figure 21-3</a> · <a href="?chapter=21#book-figure-21-4">Figure 21-4</a> · Israeli Ministry of Health (Brookdale Shnaton 2025, p. 136) · Central Bureau of Statistics (CBS) Social Survey 2022–2024 (Brookdale Shnaton 2025, p. 231, p. 233)</p>
 
 ## Health care access and decision making
 
 ### Telehealth and patient portals
 
-Rapid adoption of remote visits during the coronavirus disease 2019 (COVID-19) pandemic demonstrated that offering digital care is not the same as ensuring equitable, clinically appropriate access. While comfort and perceived convenience tend to improve with experience, <a href="?chapter=21#book-figure-21-5">Figure 21-5</a> highlights five core reservations older adults report about telehealth: **inability to conduct a physical examination**, **perceived lower quality of care compared with in-person visits**, **not feeling personally connected to providers**, **difficulty seeing or hearing providers**, and **privacy concerns**.
+Rapid adoption of remote visits during the coronavirus disease 2019 (COVID-19) pandemic revealed digital care gaps. Digital availability alone does not guarantee equitable or appropriate care. Comfort and convenience often improve with experience.
 
-Digital divides compound these clinical limits. In Israel, **73.7%** of adults aged 65 and older used the internet in the prior 3 months compared with **89.0%** of all adults aged 20 and older, dropping from **79.9%** at ages 65 to 74 to **64.7%** at ages 75 and older (**61.8%** among women aged 75 and older); among older internet users, **67.3%** used video or phone calls and **67.2%** searched for health information online (2022–2024 CBS Social Survey average, Brookdale Shnaton 2025, p255), whereas **95.9%** of households with adults aged 65 and older (**91.0%** living alone) had a mobile phone (2022, Brookdale Shnaton 2025, p187). Older adults also face steeper technology and comfort barriers when activating patient portals, whereas younger retirees more often cite simply not having taken the time. Because an unactivated portal is not necessarily a refusal of care—and digital-first workflows risk widening health inequities—clinicians should match visit modality to the clinical task, lower setup barriers, and **preserve reliable telephone communication** (p293–294, p300).
+Yet <a href="?chapter=21#book-figure-21-5">Figure 21-5</a> highlights five core reservations among older adults:
+
+- Inability to conduct a physical examination
+- Perceived lower care quality
+- Weak personal connection
+- Difficulty seeing or hearing providers
+- Privacy concerns
+
+Digital divides compound these clinical limits in Israel, especially at ages 75 and older. Survey data show lower internet adoption at older ages and among women aged 75 and older:
+
+| Israeli digital access indicator | Adults aged 65+ | Subgroup comparison |
+| :--- | :--- | :--- |
+| Internet use (prior 3 months) | 73.7% (versus 89.0% aged 20+) | 79.9% aged 65–74 versus 64.7% aged 75+ (61.8% women 75+) |
+| Video or phone calls (among internet users) | 67.3% | Not reported |
+| Online health information search (among internet users) | 67.2% | Not reported |
+| Household mobile phone ownership | 95.9% | 91.0% among older adults living alone |
+
+Older adults also face steeper technology and comfort barriers when activating patient portals. Younger retirees more often report simply not having taken the time. An unactivated portal is not a refusal of care, so digital-first workflows risk widening inequities. Match the visit modality to the task, lower setup barriers, and **preserve reliable telephone communication**.
 
 ### Emergency department use and out-of-pocket costs
 
-Adults aged 65 or older accounted for **23.3%** of emergency department visits in Israel in 2022. There were **419 visits per 1,000** people aged 65–74 versus **1,046.8 per 1,000** at age 85 or older. A person can account for more than one visit. [Brookdale, 2024, table 2.21](https://brookdale.jdc.org.il/wp-content/uploads/2025/02/shnaton-2024-internet.pdf#page=137)
+In Israel in 2022, adults aged 65 and older accounted for 23.3% of **emergency department (ED)** visits. One person could account for multiple visits during the year. Visits per 1,000 people were about 2.5 times higher at age 85+ than at ages 65 to 74. Specifically, rates reached 1,046.8 versus 419 per 1,000 people.
 
-When deciding whether to visit an ED, older adults weigh wait times, infection exposure, out-of-pocket costs, hospital admission, and transportation home. Many prefer contacting their primary care clinician or office staff first, and inability to obtain a timely outpatient appointment drives avoidable ED visits. Financial strain also causes silent care avoidance: in Israel, **19.9%** of adults aged 65 and older reported difficulty covering monthly household expenses, and **8.0%** of those needing non-dental medical care forwent care over the prior year due to cost (**9.8%** at ages 65 to 74 versus **5.8%** at ages 75 and older) (2022–2024 CBS Social Survey average, Brookdale Shnaton 2025, p233). Rather than simply advising patients to avoid the ED, clinicians should ask what triggered prior visits, confirm discharge understanding, provide an accessible plan for urgent changes, and discuss out-of-pocket costs openly so affordability informs care choices (p294).
+Older adults weigh several factors before visiting an ED:
+
+- Wait times and infection exposure
+- Out-of-pocket costs
+- Hospital admission
+- Transportation home
+
+Many patients prefer contacting their primary care clinician or clinic staff first. Inability to secure a timely outpatient appointment drives avoidable ED visits. Rather than simply advising against ED use, ask what triggered prior visits and confirm discharge understanding. Provide an accessible urgent-change plan and discuss out-of-pocket costs openly.
+
+Financial strain also causes silent care avoidance. In Israel, 19.9% of adults aged 65 and older report difficulty covering monthly household expenses. Among those needing non-dental care, 8.0% forwent it over the prior year due to cost. That rate was 9.8% at ages 65 to 74 versus 5.8% at ages 75 and older.
 
 ### Advance care planning
 
-Advance care planning aligns serious-illness care with an individual's values, goals, and preferences through three related but distinct steps: clarifying wishes, sharing them with people likely to participate in decisions, and completing legal documentation such as a **medical durable power of attorney** and an **advance directive** (<a href="?chapter=21#book-figure-21-6">Figure 21-6</a>). Informal conversations with family are more common than completed legal documents, and common barriers to documentation include not having gotten around to it, not knowing how, discomfort discussing the topic, believing it unnecessary, no one asking, and cost.
+Advance care planning aligns serious-illness care with a patient's values, goals, and preferences (<a href="?chapter=21#book-figure-21-6">Figure 21-6</a>). It involves three distinct steps:
 
-Clinicians should actively invite advance care planning conversations, facilitate formal documentation, confirm that trusted surrogates understand the patient's values and can locate the directive in a crisis, and remind patients to **regularly review previous plans** so they remain accurate (p294–295).
+- Clarifying wishes
+- Sharing them with likely decision-makers
+- Completing legal documents, such as a medical durable power of attorney and an advance directive
 
-Hazzard 8e: <a href="?chapter=21#p293">p293–295</a> · <a href="?chapter=21#book-figure-21-5">Figure 21-5</a> · <a href="?chapter=21#book-figure-21-6">Figure 21-6</a>.
+Informal conversations with family are more common than completed legal documents. Common barriers to documentation include:
+
+- Procrastination, discomfort, or not knowing how
+- Believing documents are unnecessary
+- Never being asked or cost
+
+Clinicians should actively invite advance care planning conversations and help facilitate formal documentation. Confirm that trusted surrogates understand the patient's values and can locate the directive in a crisis. Remind patients to **regularly review previous plans** so they remain accurate.
+
+<p class="section-sources">Sources: <a href="?chapter=21#p293">Hazzard p. 293–295</a> · <a href="?chapter=21#book-figure-21-5">Figure 21-5</a> · <a href="?chapter=21#book-figure-21-6">Figure 21-6</a> · <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/02/shnaton-2024-internet.pdf#page=137">Brookdale Shnaton 2024, Table 2.21 (p. 135)</a> · CBS Social Survey 2022–2024 &amp; 2022 Household Data (Brookdale Shnaton 2025, p. 187, p. 233, p. 255)</p>
 
 ## Social aspects of health and well-being
 
 ### Everyday ageism
 
-Ageism—negative stereotypes, prejudice, and discrimination toward older people—is prevalent in daily life and organizes into **three categories spanning nine forms** (<a href="?chapter=21#book-table-21-2">Table 21-2</a>):
+Ageism encompasses stereotypes, prejudice, and discrimination toward older adults. Everyday ageism organizes into **three categories spanning nine forms** (<a href="?chapter=21#book-table-21-2">Table 21-2</a>):
 
-- **Exposure to ageist messages**: hearing, seeing, or reading jokes about old age or older people, or messages suggesting older adults and aging are unattractive or undesirable.
-- **Ageism in interpersonal interactions**: others assuming difficulty with cell phones and computers, difficulty hearing or seeing, or difficulty remembering or understanding; assuming the older adult does nothing important or valuable; or insisting on helping with tasks they can do on their own.
-- **Internalized ageism** (personally held beliefs about aging): believing that feeling lonely—or feeling depressed, sad, or worried—is simply part of getting older (p295).
+| Category | Forms observed in daily life |
+| :--- | :--- |
+| Exposure to ageist messages (2 forms) | Jokes about old age or older people; messages portraying older adults or aging as unattractive or undesirable |
+| Interpersonal ageism (5 forms) | Assuming difficulty with phones or computers, hearing or seeing, or remembering or understanding; assuming the person does nothing valuable; insisting on helping with tasks they can do alone |
+| Internalized ageism (2 forms) | Believing that feeling lonely, depressed, sad, or worried is simply part of getting older |
 
-Older adults who experience multiple forms of everyday ageism consistently report worse physical and mental health, higher chronic disease burden, and more depressive symptoms, whereas those with positive views on aging report better health. Although cross-sectional survey associations do not prove the direction of causation in a given clinical encounter, clinical language can inadvertently reinforce ageism whenever a new, evaluable symptom is brushed off as "normal aging." Challenge stereotypes, highlight positive views of aging, and ask patients directly what they want to try and what support would help (p294–296).
+Adults facing multiple forms of everyday ageism report worse physical and mental health. They also report higher chronic disease burden and more depressive symptoms. In contrast, those with positive views on aging report better health.
+
+Cross-sectional survey associations do not prove causation in an individual visit. Still, dismissing a new, evaluable symptom as "normal aging" reinforces ageism. Challenge stereotypes and reinforce positive views of aging. Ask patients directly what they want to try and what support would help.
 
 ### Food insecurity
 
-**Food insecurity** is defined as **difficulty in acquiring or accessing food due to a lack of money**, and **severe food insecurity** means household members reduce the quality or quantity of food they consume because of limited resources. In Israel, **4.0%** of adults aged 65 and older reported forgoing a hot meal at least once every two days over the prior year due to financial difficulty (**4.8%** at ages 65 to 74 versus **2.9%** at ages 75 and older) (2022–2024 CBS Social Survey average, Brookdale Shnaton 2025, p233).
+**Food insecurity** is difficulty acquiring or accessing food due to a lack of money. Severe food insecurity means cutting food quality or quantity because resources are limited.
 
-As illustrated in <a href="?chapter=21#book-figure-21-7">Figure 21-7</a>, household food insecurity is strongly associated with fair or poor physical health, fair or poor mental health, and poorer diet quality. Community nutrition and meal-delivery programs are frequently underused because of lack of awareness or misinformation about eligibility, complex applications, waitlists, inadequate transportation, and stigma. Because an adequate body weight does not exclude unreliable food access—and a medically sound diet fails if unaffordable—clinicians should screen routinely for food insecurity and connect patients with local food-assistance, congregate meal, and home-delivered meal resources (p296).
+In Israel, 4.0% of adults aged 65 and older forwent a hot meal due to financial difficulty. Over the prior year, this occurred at least once every two days. That rate was 4.8% at ages 65 to 74 versus 2.9% at ages 75 and older.
+
+In <a href="?chapter=21#book-figure-21-7">Figure 21-7</a>, food insecurity tracks fair or poor physical health, mental health, and poorer diet quality. Community nutrition and meal programs often remain underused due to five common barriers:
+
+- Eligibility confusion
+- Complex applications
+- Waitlists
+- Poor transportation
+- Stigma
+
+An adequate body weight does not rule out unreliable food access. A medically sound diet fails if it is unaffordable. Screen routinely and connect patients with food-assistance, congregate meal, and home-delivered meal programs.
 
 ### Emergency planning
 
-Older adults with chronic health conditions or impaired mobility are especially vulnerable during power outages, severe weather, evacuations, or lockdowns, yet high confidence in handling emergencies often masks gaps in actual preparation. As summarized in <a href="?chapter=21#book-figure-21-8">Figure 21-8</a>, core preparedness elements include a **7-day supply of essential medications**, a **7-day supply of health supplies**, a **7-day supply of food and water**, enrollment in **local emergency alerts**, and a discussed **evacuation and contact plan** with family or friends.
+Older adults with chronic illness or impaired mobility face heightened risks during outages, severe weather, evacuations, or lockdowns. High personal confidence often masks practical gaps in readiness. Core preparedness in <a href="?chapter=21#book-figure-21-8">Figure 21-8</a> includes:
 
-For patients who rely on **essential medical equipment requiring electricity**, a prescription refill and backup power address entirely different risks: clinicians must explicitly ask whether the patient has an **alternative power source**, alongside transport plans, accessible written emergency information, and who would step in if routine household support were disrupted (p296–297).
+- A **7-day supply** of essential medications, health supplies, food, and water
+- Enrollment in local emergency alerts
+- A shared evacuation and contact plan
+
+For patients using essential electric medical equipment, a medication refill does not address power loss. Ask explicitly whether the patient has an **alternative power source**. Verify transport plans and accessible written emergency instructions. Confirm who can step in if routine household support is disrupted.
 
 ### Pets
 
-Pets play an important role in daily life for many older adults. As highlighted in <a href="?chapter=21#book-figure-21-9">Figure 21-9</a>, owners report meaningful emotional and physical benefits: enjoying life, feeling loved, reduced stress, a sense of purpose, connecting with others, staying physically active (especially dog owners), sticking to a routine, coping with physical and emotional symptoms (especially among people living alone or in fair or poor health), and taking their mind off pain.
+Pets support daily life for many older adults (<a href="?chapter=21#book-figure-21-9">Figure 21-9</a>). Reported benefits are strongest when living alone or in fair or poor health:
 
-At the same time, pets create practical clinical trade-offs: budget strain, putting a pet's health ahead of one's own health, and pet-related falls or injuries. Endorsed benefits do not mean acquiring a pet suits every lonely patient, and unaddressed worry about who will care for an animal can derail hospitalization, rehabilitation, or evacuation plans; ask about pets rather than mistaking hesitation for unwillingness to accept care (p297–298).
+- Enjoying life, feeling loved, lower stress, purpose, and stronger social connection
+- Staying active (especially dog owners) and keeping a routine
+- Distracting from pain and coping with physical or emotional symptoms
+
+Pets also bring practical trade-offs, including budget strain and pet-related falls or injuries. Some owners prioritize a pet's care over their own health. Reported benefits do not mean adopting a pet fits every lonely patient.
+
+Unaddressed worry about **who will care for a pet** can derail care plans. It can delay hospitalization, rehabilitation, or evacuation. Ask about pets rather than mistaking hesitation for care refusal.
 
 ### Dementia caregiving
 
-Family caregivers provide vital, often multi-year support to older adults with dementia or cognitive impairment, frequently while remaining employed. In Israel, home-based care is overwhelmingly the norm: **95%** of care-dependent older adults are cared for at home compared with **about 70%** across the Organisation for Economic Co-operation and Development (OECD), and about **392,000** people—roughly **30%** of pension-age adults—received the National Insurance long-term care benefit by end-2025 (State Comptroller, June 2026). Caregiving commonly produces **overlapping positive and negative experiences**—being simultaneously rewarding and stressful—while interfering with the caregiver's own medical appointments, self-care, relationships, everyday tasks, and work.
+Family caregivers provide multi-year support to older adults with dementia or cognitive impairment, often while remaining employed. In Israel, **95%** of care-dependent older adults receive care at home. By comparison, home-based care averages about 70% across the Organisation for Economic Co-operation and Development (OECD). By late 2025, about 392,000 people (30% of pension-age adults) received the National Insurance long-term care benefit.
 
-Despite heavy strain, formal caregiving supports (support groups, training classes, respite care, family therapy, and self-help resources) remain widely underused even among caregivers who want them. Clinicians should routinely ask patients about caregiving responsibilities, training, backup, and opportunities for rest, recognizing that finding caregiving rewarding does not rule out major support needs (p297–298).
+Caregiving commonly brings overlapping positive and negative experiences, feeling both rewarding and stressful. It can delay the caregiver's own medical appointments and strain self-care, relationships, daily tasks, and employment. Formal supports remain widely underused even by caregivers who want them:
+
+- Support groups and training classes
+- Respite care
+- Family therapy
+- Self-help resources
+
+Routinely ask caregivers about their duties, training, backup help, and respite. Finding caregiving rewarding does not rule out substantial support needs.
 
 ### Loneliness and built environment
 
-Chronic loneliness adversely affects memory, mental and physical health, and longevity. As structured in <a href="?chapter=21#book-figure-21-10">Figure 21-10</a>, assessment distinguishes three related indicators: **lack of companionship**, **feeling isolated from others**, and **infrequent social contact** (once a week or less outside the home). Loneliness is subjective and distinct from living alone or contact frequency alone, and tends to track closely with depressive symptoms, poorer physical or mental health, caregiving burden, and fewer healthy lifestyle behaviors such as regular exercise and adequate sleep. In Israel, about **24%** of adults aged 65 and older (about **292,000**) live alone (**about 32%** of women versus **about 14%** of men; 2025, CBS 344/2026), **26.6%** report feeling lonely occasionally or often (**32.2%** of women versus **19.9%** of men; rising from **23.1%** at ages 65 to 74 to **31.6%** at ages 75 and older; 2022–2024 CBS Social Survey average, Brookdale Shnaton 2025, p187), and **7.6%** feel they have no one to rely on during a crisis or distress (**9.1%** of men; 2022–2024 average, Shnaton 2025, p187), even though **86.8%** have friends they meet or call (2020–2022 average, Shnaton 2025, p187); among about **201,200** adults aged 65 and older registered with social services in 2025, **14.9%** of those with a defined need experienced loneliness or lacked support (CBS 344/2026).
+Chronic loneliness worsens memory, mental and physical health, and longevity. Assessment in <a href="?chapter=21#book-figure-21-10">Figure 21-10</a> distinguishes three indicators:
 
-Home and neighborhood conditions further determine whether clinical or public health guidance is realistic. Having a safe indoor space to isolate when living with others, an outdoor space to engage neighbors (such as a balcony, patio, porch, or yard), a view of nature, and walkable greenspace promotes outdoor activity and lowers loneliness—yet access varies widely by socioeconomic status, dwelling type, and health. In Israel, although **91.6%** of adults aged 65 and older are satisfied with their home and **88.6%** with their neighborhood, **22.3%** do not feel safe walking alone in their residential area after dark (2022–2024 CBS Social Survey average, Brookdale Shnaton 2025, p257). Before advising walking, home isolation, or digital connection, ask about stairs, safety, sensory or mobility barriers, assistance, and what "walking distance" practically means for that patient (p298–300).
+- Lack of companionship
+- Feeling isolated from others
+- **Infrequent social contact** (once a week or less outside the home)
 
-Hazzard 8e: <a href="?chapter=21#p294">p294–300</a> · <a href="?chapter=21#book-table-21-2">Table 21-2</a> · <a href="?chapter=21#book-figure-21-7">Figure 21-7</a> · <a href="?chapter=21#book-figure-21-8">Figure 21-8</a> · <a href="?chapter=21#book-figure-21-9">Figure 21-9</a> · <a href="?chapter=21#book-figure-21-10">Figure 21-10</a>.
+Loneliness is subjective and distinct from living alone or contact frequency alone. It tracks closely with depressive symptoms, poorer health, caregiving burden, less exercise, and inadequate sleep. Israeli survey and administrative data show how living arrangements and loneliness diverge:
+
+| Israeli social indicator (adults aged 65+) | Overall rate | Subgroup pattern |
+| :--- | :--- | :--- |
+| Living alone (2025) | About 24% (about 292,000) | About 32% women versus about 14% men |
+| Feeling lonely occasionally or often | 26.6% | 32.2% women versus 19.9% men; 23.1% (65–74) versus 31.6% (75+) |
+| No one to rely on in crisis or distress | 7.6% | 9.1% men |
+| Have friends to meet or call | 86.8% | Not reported |
+| Loneliness or lacking support (social-service registrants with defined need, 2025) | 14.9% | Among about 201,200 adults aged 65+ registered |
+
+Home and neighborhood features also shape whether public health advice is realistic. Safe indoor isolation space, a balcony or yard, and a nature view support well-being. Walkable greenspace also promotes activity and lowers loneliness. However, access varies widely by socioeconomic status, housing type, and health.
+
+In Israel, 91.6% of older adults are satisfied with their home and 88.6% with their neighborhood. Yet 22.3% do not feel safe walking alone after dark. Before recommending walking, isolation, or digital connection, ask about stairs, safety, sensory or mobility barriers, and available help. Also ask what "walking distance" practically means for that patient.
+
+<p class="section-sources">Sources: <a href="?chapter=21#p294">Hazzard p. 294–300</a> · <a href="?chapter=21#book-table-21-2">Table 21-2</a> · <a href="?chapter=21#book-figure-21-7">Figure 21-7</a> · <a href="?chapter=21#book-figure-21-8">Figure 21-8</a> · <a href="?chapter=21#book-figure-21-9">Figure 21-9</a> · <a href="?chapter=21#book-figure-21-10">Figure 21-10</a> · <a href="https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-102.pdf">State Comptroller (June 2026)</a> · <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter3_2025-1.pdf">Brookdale Shnaton 2025, Chapter 3</a> (CBS Social Survey 2020–2024, p. 187, p. 233, p. 257; CBS 344/2026)</p>
+
+## Book quirks
+
+- In Sexual health, the prose on p. 290 reverses the denominator wording printed on Figure 21-3 (p. 291).
 
 ## Key numbers
 
-**Clinical frameworks and benchmarks**
+| Number | What it means | Asked? |
+| :--- | :--- | :--- |
+| 7-day supply | Emergency medications, health supplies, food, water; verify electric backup power | — |
+| ≤1 time/week | Social contact outside home; distinguish subjective loneliness from living alone | — |
+| 5 strategies | Cognitive protection: exercise, diabetes control, smoking cessation, hypertension, hearing | — |
+| 4 checks | Appraise surveys: eligible population, exact wording, time window, denominator | — |
+| 3 categories, 9 forms | Everyday ageism scope; never dismiss new symptoms as normal aging | — |
+| 25%–50% | Estimated undiagnosed dementia rate in developed countries | — |
+| 95% | Care-dependent older adults receiving care at home (Israel) | — |
+| 2.5x | ED visits per 1,000 aged 85+ vs 65–74 (1,046.8 vs 419) | — |
+| 5.7% | Older adults forgoing medications due to cost (Israel) | — |
+| 26.6% | Feel lonely occasionally or often (32.2% women vs 19.9% men) | — |
 
-- **4** methodological checks for any patient survey: eligible population, exact question wording, time window, and overall versus nested-subgroup denominator (p287–288, p291–294).
-- **5** evidence-based strategies cited for preventing or delaying cognitive decline: regular physical activity, controlling diabetes, quitting smoking, managing hypertension, and addressing hearing loss (no major studies support memory supplements) (p288).
-- **3** categories spanning **9** forms of everyday ageism: exposure to ageist messages (**2** forms), ageism in interpersonal interactions (**5** forms), and internalized ageism (**2** forms) (p295).
-- **7-day** emergency preparedness supply benchmark for essential medications, health supplies, and food and water—plus explicit screening for an **alternative power source** for electrically powered medical equipment (p296–297).
-- **Once a week or less** outside the home defines infrequent social contact alongside subjective lack of companionship and perceived isolation (p298–299).
+<p class="section-sources">Sources: <a href="?chapter=21#p287">Hazzard p. 287–300</a></p>
 
 ## Israeli context
 
@@ -170,91 +313,91 @@ No past-exam questions are currently linked to this chapter.
 
 <details class="study-self-check" data-check-key="21s:1"><summary>What four methodological details must a clinician check before applying a patient-survey result?</summary>
 
-Check <strong>the eligible population</strong> (all older adults versus a narrower age stratum or specific subgroup), <strong>the exact question wording</strong>, <strong>the time window</strong>, and <strong>whether the denominator is all respondents or a nested subgroup</strong>. Patient surveys suggest clinical questions to ask rather than providing diagnoses or drug efficacy estimates (p287–288, p291–294).
+<strong>Check eligible population, exact wording, time window, and denominator</strong>, because surveys prompt clinical questions rather than proving diagnoses or drug efficacy. (p287–288, p291–294)
 
 </details>
 
 <details class="study-self-check" data-check-key="21s:2"><summary>What clinical mismatch occurs around dementia worry, and what evidence-based prevention advice should replace memory supplements?</summary>
 
-Many midlife and older adults worry about dementia and use unproven memory supplements without ever raising prevention with their physician. No major research studies support supplements to enhance memory; evidence-based strategies for preventing or delaying cognitive decline are <strong>regular physical activity, controlling diabetes, quitting smoking, managing hypertension, and addressing hearing loss</strong> (p287–288).
+<strong>Worried adults take unproven supplements without discussing prevention</strong>; advise exercise, smoking cessation, and diabetes, hypertension, and hearing care since supplements lack efficacy. (p287–288)
 
 </details>
 
 <details class="study-self-check" data-check-key="21s:3"><summary>How can care from several prescribers or pharmacies affect medication review?</summary>
 
-When older adults see multiple doctors or use more than one pharmacy, no single clinician or dispensing list captures the full regimen. Reconstruct what the patient actually takes—including nonprescription products, supplements, and cost-related dose stretching or nonadherence—and promote a pharmacist-led <strong>comprehensive medication review (CMR)</strong> covering indications, adverse effects, interactions, and affordability (p288).
+<strong>No single list captures the full regimen</strong>, so reconstruct actual intake, supplements, and cost barriers via a pharmacist-led comprehensive medication review. (p288)
 
 </details>
 
 <details class="study-self-check" data-check-key="21s:4"><summary>Why should clinicians ask about leftover antibiotics?</summary>
 
-Patients who stop antibiotics early often retain unused tablets for a future infection or a family member, and unsupervised use risks serious drug interactions, adverse effects, and antimicrobial resistance. Prescribe appropriate pill quantities, counsel patients to complete courses and seek clinical evaluation before self-treating, address care-access concerns, and encourage safe take-back disposal (p288–289).
+<strong>Patients often keep leftover pills to reuse or share</strong>, risking interactions, side effects, and antimicrobial resistance; prescribe appropriate quantities and safe disposal. (p288–289)
 
 </details>
 
 <details class="study-self-check" data-check-key="21s:5"><summary>Which opioid safety topics are often missed compared with dosing frequency?</summary>
 
-<strong>Side effects, when to reduce the amount, risk of addiction, risk of overdose, and safe storage and disposal of leftover pills.</strong> Prescribers and dispensers should discuss safe use and disposal in plain language, help patients identify specifically <strong>where and how</strong> they will dispose of extra tablets, and avoid using opioids as first-line treatment for most pain conditions (p289–290).
+<strong>Side effects, dose reduction, addiction, overdose, and storage and disposal</strong>; specify disposal plans clearly because opioids are not first-line for most pain. (p289–290)
 
 </details>
 
 <details class="study-self-check" data-check-key="21s:6"><summary>What should a clinician distinguish when older patients raise medical cannabis for pain?</summary>
 
-Separate a patient's willingness to ask and personal beliefs about pain relief from clinical proof of analgesic efficacy or safety. Screen neutrally for cannabis use, ask which product is used for which symptom, and recognize the need for rigorous safety studies in older adults (p290).
+<strong>Distinguish patient beliefs and interest from proven efficacy or safety</strong>, because geriatric safety data remain limited; screen neutrally for specific products and symptoms. (p290)
 
 </details>
 
 <details class="study-self-check" data-check-key="21s:7"><summary>Why do urinary-leakage survey figures require checking the denominator, and how should clinicians assess severity?</summary>
 
-Leakage prevalence among all older women uses a different denominator from episode frequency, perceived bother, or doctor consultation among women who already report leakage. Because frequency, bother, and disclosure measure distinct dimensions, ask about practical effects, avoided activities, and treatment goals rather than judging severity by frequency alone (p291–292).
+<strong>Total prevalence denominator differs from symptomatic frequency or bother</strong>; assess practical impact, avoided activities, and goals because frequency alone misses severity. (p291–292)
 
 </details>
 
 <details class="study-self-check" data-check-key="21s:8"><summary>What commonly keeps older women from raising urinary leakage with a clinician?</summary>
 
-Feeling the problem is not severe enough, prioritizing other visit topics, viewing incontinence as a normal part of aging rather than a health problem, the clinician not asking, discomfort or embarrassment, and doubting the clinician can help. Normalize the <strong>conversation</strong> without normalizing leakage as inevitable (p291–292).
+<strong>Mildness, priorities, aging myths, clinician silence, embarrassment, and pessimism</strong> block disclosure; normalize asking because leakage is not inevitable aging. (p291–292)
 
 </details>
 
 <details class="study-self-check" data-check-key="21s:9"><summary>What misconception about low-value testing and treatment should clinicians avoid?</summary>
 
-Do not assume patient demand drives overuse of low-value medications, tests, or procedures; most older adults do not believe "more is usually better." Explore what the patient fears or hopes an investigation will establish, and explain clearly how the result would or would not alter management (p292).
+<strong>Do not assume patient demand drives low-value overuse</strong>, as most older adults reject "more is better"; clarify fears and whether results change management. (p292)
 
 </details>
 
 <details class="study-self-check" data-check-key="21s:10"><summary>Why distinguish telehealth availability from clinical suitability and digital equity?</summary>
 
-Offering virtual care does not guarantee usable or appropriate visits: older adults face physical-examination limits, perceived lower quality, reduced personal connection, sensory barriers, and privacy worries—and in Israel <strong>73.7%</strong> of adults aged 65+ (and only <strong>64.7%</strong> aged 75+) used the internet in the prior 3 months (2022–2024 CBS Social Survey average, Brookdale Shnaton 2025). Match visit format to the clinical task and preserve reliable telephone access (p293–294, p300).
+<strong>Availability does not guarantee appropriate virtual care</strong> because of exam, sensory, and privacy limits (internet: 73.7% aged 65+, 64.7% aged 75+); preserve phone access. (p293–294, p300)
 
 </details>
 
 <details class="study-self-check" data-check-key="21s:12"><summary>What are the three categories of everyday ageism, and how many specific forms do they span?</summary>
 
-<strong>Exposure to ageist messages</strong> (2 forms), <strong>ageism in interpersonal interactions</strong> (5 forms), and <strong>internalized ageism</strong> (2 forms), spanning <strong>nine</strong> specific forms in total. Never dismiss evaluable symptoms as normal aging, and actively challenge stereotypes (p294–296).
+<strong>Ageist messages, interpersonal interactions, and internalized ageism span 9 forms (2, 5, 2)</strong>; challenge stereotypes so evaluable symptoms are not dismissed as aging. (p294–296)
 
 </details>
 
 <details class="study-self-check" data-check-key="21s:13"><summary>How is food insecurity defined, and what clinical misconception should clinicians avoid?</summary>
 
-Food insecurity is <strong>difficulty acquiring or accessing food due to a lack of money</strong>, with severe food insecurity involving reduced quality or quantity of food consumed. Do not assume an adequate body weight excludes unreliable food access; screen routinely and link patients to local food-assistance, congregate meal, and home-delivered meal resources (p296).
+<strong>Financial difficulty accessing food (severe cuts quality or quantity)</strong>; do not assume adequate body weight excludes insecurity, so screen and link meal resources. (p296)
 
 </details>
 
 <details class="study-self-check" data-check-key="21s:14"><summary>Which emergency-preparedness question is critical for electrically powered medical equipment, alongside standard supply planning?</summary>
 
-Ask specifically whether the patient has an <strong>alternative power source</strong>, separate from maintaining a <strong>7-day supply</strong> of essential medications, health supplies, and food and water, enrolling in local emergency alerts, and making an evacuation and contact plan (p296–297).
+<strong>Ask if the patient has an alternative power source</strong>, because outages disable vital devices, alongside 7-day supplies, emergency alerts, and an evacuation plan. (p296–297)
 
 </details>
 
 <details class="study-self-check" data-check-key="21s:15"><summary>Why must clinicians separate subjective loneliness from living alone or raw contact frequency?</summary>
 
-Loneliness reflects subjective lack of companionship and feeling isolated rather than household size or contact count alone; someone living with others or having regular contact can still feel lonely, and in Israel <strong>26.6%</strong> of adults aged 65+ report feeling lonely occasionally or often (2022–2024 CBS Social Survey average, Brookdale Shnaton 2025) while <strong>14.9%</strong> of welfare-registered adults aged 65+ with a defined need had loneliness or lacked support in 2025 (CBS 344/2026). Ask whether connections feel meaningful and address hearing, mobility, and environmental barriers (p298–300).
+<strong>Cohabitation or frequent contact does not prevent subjective loneliness</strong> (26.6% aged 65+); ask if relationships feel meaningful and address hearing or mobility barriers. (p298–300)
 
 </details>
 
 <details class="study-self-check" data-check-key="21s:16"><summary>How do informal advance care planning conversations differ from completed legal documents?</summary>
 
-Talking with family about serious-illness preferences is distinct from completing legal documentation (a <strong>medical durable power of attorney</strong> and/or <strong>advance directive</strong>). Common barriers include not getting around to it, not knowing how, discomfort with the topic, believing it unnecessary, no one asking, and cost; clinicians should facilitate both conversations and documentation, confirm surrogates understand values and can locate documents, and prompt regular review (p294–295).
+<strong>Informal talks share preferences; legal documents formalize directives and surrogates</strong>, so facilitate both because barriers stall completion and surrogates must locate documents. (p294–295)
 
 </details>
 

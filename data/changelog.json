@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v558",
+      "version": "v559",
       "date": "2026-12-09",
       "changes": [
         "Open a chapter or search passage in one tap, follow your daily questions in Today, and review past-exam results by chapter."
+      ]
+    },
+    {
+      "version": "v558",
+      "date": "2026-12-09",
+      "changes": [
+        "Shorter reading-comfort study summaries with tables and book figures, 1,001 5-second memory hooks, concise flashcards, and tighter exam explanations."
       ]
     },
     {

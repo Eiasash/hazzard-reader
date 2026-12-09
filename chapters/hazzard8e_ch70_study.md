@@ -6,92 +6,225 @@ Older adults with advancing frailty, dementia, and multimorbidity spend most of 
 
 ## Geriatrics and palliative care integration
 
-**Purpose and timing.** Palliative care aims to improve quality of life (QOL) for persons facing serious and advanced illness by relieving physical symptoms, addressing psychological and spiritual distress, and supporting patients and family caregivers (<a href="?chapter=70#p1077">p1077</a>–<a href="?chapter=70#p1078">1078</a>). It does **not** equate to "comfort care only" for the actively dying: palliative care is appropriately initiated from the time of diagnosis of serious or advanced illness, or when progressive frailty and cumulative multimorbidity create escalating needs, alongside disease-directed and rehabilitative therapy (<a href="?chapter=70#p1078">p1078</a>–<a href="?chapter=70#p1079">1079</a>, <a href="?chapter=70#p1086">p1086</a>).
+### Purpose and timing
 
-**Aging trajectories and clinical epidemiology.** Across older populations, **80%** of older adults live with at least one chronic condition and **50%** have at least two; among community-dwelling older adults, roughly **15%** are frail and **45%** are prefrail, with prevalence rising steeply with age (<a href="?chapter=70#p1078">p1078</a>). Both geriatrics and palliative care target the **sickest 5%** of the population at highest risk (<a href="?chapter=70#p1079">p1079</a>). Unlike younger patients with a sudden single-disease diagnosis, frail older adults experience prolonged, fluctuating trajectories of functional and cognitive decline punctuated by acute exacerbations and nonlinear transitions across home, hospital, rehabilitation, and nursing facilities (<a href="?chapter=70#p1078">p1078</a>–<a href="?chapter=70#p1079">1079</a>). Five longitudinal pillars support these trajectories: (1) early **advance care planning (ACP)** to align care with patient values; (2) attentive management of acute complications such as postoperative pain and delirium; (3) an interprofessional team bridging settings; (4) caregiver training and support; and (5) functional assessment with home modifications, adaptive devices, and therapy (<a href="?chapter=70#p1078">p1078</a>).
+Palliative care improves **quality of life (QOL)** in serious illness by relieving physical, psychological, and spiritual distress. It supports both patients and family caregivers. It is not "comfort care only" for the actively dying. Start it at diagnosis or escalating frailty alongside disease-directed and rehabilitative therapy.
 
-**Shared overlap and blended care.** Geriatrics and palliative care share core clinical territory while contributing complementary expertise (<a href="?chapter=70#p1078">p1078</a>–<a href="?chapter=70#p1079">1079</a>):
-- **Shared overlap:** **functional outcomes, advance care planning, medication management, and decisional capacity**, along with goal-oriented interprofessional teamwork, multidimensional assessment, psychosocial attention, and caregiver inclusion.
-- **Palliative care strengths:** intensive pain and nonpain symptom management, spiritual assessment, serious-illness communication, QOL optimization, hospice qualification, bereavement support, prognostication, goal–treatment alignment, and ethical decision-making.
-- **Geriatrics strengths:** **comprehensive geriatric assessment (CGA)**, frailty assessment, geriatric syndromes, transitions of care, elder abuse and neglect, driving safety, and evaluation of physiological reserve, resilience, and expected functional trajectory.
-- **Blended delivery:** Both fields serve patients best in an interconnected, concurrent model—intensifying or de-intensifying each specialty as clinical needs shift—rather than sequentially (geriatrics first, then palliative care) (<a href="?chapter=70#p1079">p1079</a>).
+### Aging trajectories and clinical epidemiology
 
-**The care-continuum gap, frailty, and deprescribing.** An ideal continuum guides and tracks patients across all care intensities, anchoring basic and specialist palliative principles in the home and ambulatory settings where older adults spend most of their time (<a href="?chapter=70#p1079">p1079</a>). In reality, specialty palliative access clusters heavily in **acute inpatient hospitals** and **hospice**, leaving a large community gap that produces reactionary, episode-driven care and missed opportunities for upstream palliation (<a href="?chapter=70#p1077">p1077</a>, <a href="?chapter=70#p1079">p1079</a>–<a href="?chapter=70#p1080">1080</a>). Because frailty causes gradual multidimensional vulnerability rather than a clear single-organ terminal decline, prognostic estimates are difficult and supportive care is often needed over a longer horizon (<a href="?chapter=70#p1079">p1079</a>–<a href="?chapter=70#p1080">1080</a>). A high-yield upstream intervention in advancing frailty is structured **polypharmacy review and deprescribing**: retain medications that directly relieve symptoms and support QOL, while tapering or discontinuing preventive and burdensome agents unlikely to yield meaningful benefit within the patient's remaining life expectancy—always documenting the rationale for downstream prescribers (<a href="?chapter=70#p1080">p1080</a>).
+Across older populations, **80%** have at least one chronic condition, and 50% have at least two. Among community-dwelling older adults, roughly 15% are frail and 45% are prefrail. Frailty prevalence rises steeply with age. Both geriatrics and palliative care target the sickest 5% at highest risk.
+
+Unlike younger patients with one sudden illness, frail older adults face prolonged, fluctuating functional and cognitive decline. Acute exacerbations punctuate this course and drive nonlinear transitions across home, hospital, rehabilitation, and nursing facilities. Five longitudinal pillars support these trajectories:
+
+- Early **advance care planning (ACP)** to align care with patient values.
+- Attentive management of acute complications such as postoperative pain and delirium.
+- An interprofessional team bridging care settings.
+- Caregiver training and ongoing support.
+- Functional assessment with home modifications, adaptive devices, and therapy.
+
+### Shared overlap and blended care
+
+Geriatrics and palliative care share core clinical territory while contributing complementary expertise. Both fields work best in an **interconnected, concurrent model** rather than sequentially. Clinicians adjust each specialty's intensity as patient needs shift.
+
+| Domain | Core clinical focus |
+| :--- | :--- |
+| **Shared overlap** | Functional outcomes, ACP, medication management, decisional capacity, interprofessional teamwork, and caregiver inclusion |
+| **Palliative care strengths** | Intensive pain and symptom control, spiritual care, serious-illness communication, QOL optimization, hospice eligibility, bereavement, and ethics |
+| **Geriatrics strengths** | **Comprehensive geriatric assessment (CGA)**, frailty, geriatric syndromes, care transitions, elder mistreatment, driving safety, and physiological reserve |
+
+### The care-continuum gap, frailty, and deprescribing
+
+An ideal continuum tracks patients across all care intensities, anchoring palliative principles in home and ambulatory settings. In reality, specialty palliative access clusters in **acute inpatient hospitals** and hospice. This community gap produces reactionary, episode-driven care and missed opportunities for upstream palliation.
+
+Frailty causes gradual multidimensional vulnerability rather than clear single-organ terminal decline. This makes prognosis uncertain over a longer horizon. A high-yield upstream step is structured **polypharmacy review and deprescribing**. Retain symptom-relieving QOL drugs, taper futile preventive or burdensome agents, and document the rationale for downstream prescribers.
+
+<p class="section-sources">Sources: <a href="?chapter=70#p1077">Hazzard p. 1077–1080</a>, <a href="?chapter=70#p1086">p. 1086</a>.</p>
 
 ## Palliative care in the acute care setting
 
-**Inpatient teams and outcomes.** Acute inpatient palliative care has achieved the broadest clinical implementation over the past two decades, a critical priority given that **up to 50%** of adult deaths occur in hospitals (<a href="?chapter=70#p1080">p1080</a>). Inpatient teams are interprofessional—**physicians, social workers, nurses, and chaplains**—providing symptom expertise, prognostic guidance, medical-team and family support, and linkage to community and hospice services. Compared with usual care, inpatient palliative care consultation improves clinical quality, increases patient and family satisfaction, smooths discharge transitions, reduces laboratory and radiology utilization, lowers overall care costs, reduces the likelihood of **intensive care unit (ICU)** admission, and shortens ICU length of stay (LOS) once admitted, particularly among patients who die during hospitalization (<a href="?chapter=70#p1080">p1080</a>).
+### Inpatient teams and outcomes
 
-**How older inpatients differ from younger patients.** Hospital consultation patterns vary sharply with age (<a href="?chapter=70#p1080">p1080</a>–<a href="?chapter=70#p1081">1081</a>):
-- **Older adults overall:** more frequently referred for **noncancer** diagnoses and for **goals-of-care discussions** rather than symptom management; consulted **earlier** in the hospital course; more likely to already have documented **do-not-resuscitate (DNR)** code status at consultation; receive **fewer pain and symptom-management interventions**; and more often have **limits placed on life-sustaining treatments** following consultation.
-- **Oldest subset (aged ≥80 years):** more frequently referred for **dementia**, **less likely to be included** in goals-of-care discussions due to impaired decisional capacity, and more likely to be **discharged to nursing homes** (<a href="?chapter=70#p1081">p1081</a>). Clinicians must still screen actively for pain, dyspnea, and agitation rather than assuming goals clarification is the only need.
+Inpatient palliative care expanded over the past 20 years because **up to 50%** of adult deaths occur in hospitals. Teams include physicians, nurses, social workers, and chaplains. They deliver symptom control, prognostic guidance, family support, and community linkage.
 
-**Barriers and upstream acute-care models.** Persistent inpatient obstacles include late consultation requests, frequent inpatient team turnover, reluctance to pivot from a curative focus, variable referring-clinician alignment, and high medical complexity (<a href="?chapter=70#p1081">p1081</a>). Upstream integration targets three key hospital interfaces (<a href="?chapter=70#p1081">p1081</a>–<a href="?chapter=70#p1082">1082</a>):
-- **Emergency department (ED):** Because ED visits and hospital admission rates climb with age, effective strategies include naming ED palliative "champions" (nurse managers, care facilitators), deploying routine screening tools, building collaborative ED–palliative pathways, expanding ED consult availability, and strengthening ED knowledge of community palliative and hospice options (<a href="?chapter=70#p1081">p1081</a>).
-- **Surgical and geriatric-ED comanagement:** Geriatric comanagement with orthopedic and general surgery—including structured geriatric surgery verification programs—and geriatric-ED initiatives introduce early frailty, cognitive, and functional assessment; partnering with palliative care adds facilitation of complex medical decisions, goal reevaluation when trajectories shift, and end-of-life transition care (<a href="?chapter=70#p1081">p1081</a>).
-- **ICU and palliative bundles:** Older ICU patients face high inpatient mortality, and older ICU survivors experience elevated ongoing physical and psychological distress, rehospitalization, and **6-month mortality** (<a href="?chapter=70#p1081">p1081</a>). Because patients, families, and clinicians often hold unrealistic expectations of ICU interventions, all ICU clinicians need core primary palliative skills. **Improving Palliative Care in the ICU (IPAL-ICU)** bundles standardize four core quality measures: (1) early identification and documentation of **surrogate decision makers and advance directives**, (2) **regular symptom assessment**, (3) **social work and spiritual care** involvement, and (4) **regular family meetings** to update clinical status and align care (<a href="?chapter=70#p1081">p1081</a>–<a href="?chapter=70#p1082">1082</a>).
+Compared with usual care, inpatient consultation improves quality, satisfaction, and discharge transitions. It also lowers laboratory testing, imaging use, and hospital costs. Consultation reduces intensive care unit (ICU) admissions and shortens ICU length of stay (LOS), especially among hospitalized decedents.
+
+### How older inpatients differ from younger patients
+
+Inpatient consultation patterns vary sharply with age. Goals clarification is never the sole need in the oldest patients. Clinicians must still screen actively for pain, dyspnea, and agitation.
+
+| Patient group | Inpatient referral and care patterns |
+| :--- | :--- |
+| **Older adults overall** | More noncancer diagnoses and goals-of-care referrals; consulted earlier; more often have **do-not-resuscitate (DNR)** status; receive fewer symptom interventions; more treatment limits |
+| **Aged ≥80 years** | More dementia referrals; less often included in goals discussions due to impaired capacity; higher nursing home discharge rates |
+
+### Barriers and upstream acute-care models
+
+Persistent inpatient obstacles delay referral and fragment hospital care. Upstream teams must address five common barriers:
+
+- Late consultation and frequent team turnover
+- Reluctance to pivot from curative focus
+- Variable clinician alignment and high medical complexity
+
+Upstream integration targets three hospital interfaces. Each setting pairs early screening with structured palliative pathways:
+
+- **Emergency department (ED):** Name nurse or facilitator champions and deploy routine screening. Build ED-palliative pathways, expand ED consults, and teach community options.
+- **Surgical and geriatric-ED comanagement:** Geriatric teams add early frailty, cognitive, and functional assessment. Palliative teams guide complex decisions, goal reevaluation, and end-of-life transitions.
+- **ICU and palliative bundles:** Older ICU patients face high hospital mortality. Survivors risk high distress, rehospitalization, and 6-month mortality. Improving Palliative Care in the ICU (IPAL-ICU) bundles standardize four core measures. These are surrogate and directive documentation, regular symptom checks, social and spiritual care, and family meetings.
 
 ### Inpatient palliative care consultation triggers
 
-For any hospitalized patient with a **life-threatening or life-limiting condition**, primary teams use a two-stage screening framework adapted from the Center to Advance Palliative Care (CAPC) consensus criteria to prompt specialist consultation (<a href="?chapter=70#p1081">p1081</a>–<a href="?chapter=70#p1082">1082</a>; Figure 70-3):
-- **Triggers applying on BOTH admission day 1 and subsequent hospital days:**
-  - **12-month surprise question:** answering *"No"* to *"Would you be surprised if the patient passed away in 12 months?"* (validated across primary care, oncology, and dialysis; Harrison 22e p. 88).
-  - **Difficult-to-control physical or psychological symptoms:** the threshold is symptom **refractoriness**, not merely a diagnosis or medication class—an opioid prescription alone or a delirium diagnosis does not establish uncontrolled distress without evaluating symptom severity and treatment response.
-- **Additional triggers on hospital admission day 1 (Figure 70-3, panel A):**
-  - **More than one admission for the same reason in the last several months** (an unconditional indicator of progressive or unstable illness).
-  - **Complex home environment or difficult transition across care settings.**
-  - **Failure to thrive:** defined clinically as **functional decline, anorexia, and weight loss**.
-- **Additional triggers on subsequent hospital days (Figure 70-3, panel B):**
-  - **ICU length of stay `≥7 days`** per the CAPC consensus daily-rounds criteria (Weissman & Meier 2011; note that Hazzard Figure 70-3, panel B prints **`>7 days`**).
-  - **Clarification of goals of care or resuscitation preference.**
-  - **Assistance with prognostication.**
+For inpatients with **life-threatening or life-limiting illness**, teams apply a two-stage Center to Advance Palliative Care (CAPC) screen. Difficult-to-control symptoms mean true refractoriness. An opioid prescription or delirium diagnosis alone does not prove uncontrolled distress.
 
-**Clinical application and exam distinction.** **Chronological age alone is never a consultation trigger** (<a href="?chapter=70#p1082">p1082</a>). No single trigger implies imminent death or mandates stopping active disease-directed therapy; rather, it flags unmet palliative needs while the treating team continues managing reversible illness and prepares clear handovers to longitudinal outpatient clinicians and care transition teams (<a href="?chapter=70#p1082">p1082</a>). *Asked May 2024.*
+| Screening stage | Consultation triggers |
+| :--- | :--- |
+| **Both day 1 and subsequent days** | Answering *"No"* to the **12-month surprise question** (*"Would you be surprised if the patient passed away in 12 months?"*); difficult-to-control physical or psychological symptoms |
+| **Admission day 1 only** | **>1 admission** for the same reason in recent months; complex home environment or care transition; failure to thrive (functional decline, anorexia, weight loss) |
+| **Subsequent hospital days only** | ICU LOS **>7 days**; clarification of goals of care or resuscitation preference; assistance with prognostication |
+
+> **Current practice (not the book):** Original Center to Advance Palliative Care consensus criteria set a stricter cutoff. The ICU length-of-stay trigger is **7 days or more (≥7 days)**.
+
+**Chronological age alone is never a consultation trigger.** A trigger does not imply imminent death or require stopping disease-directed therapy. It flags unmet palliative needs while the team treats reversible illness and prepares clear outpatient handovers.
+
+<p class="section-sources">Sources: <a href="?chapter=70#p1080">Hazzard p. 1080–1082</a>, Figure 70-3; Harrison 22e p. 88; Weissman &amp; Meier, <em>J Palliat Med</em> 2011;14:17–23.</p>
 
 ## Community and outpatient palliative care
 
-**Community vulnerability and delivery models.** Many older adults with complex illness now live—and die—in the community. Over **50%** of women aged **≥85 years** live alone, and roughly **21%** of community-dwelling older adults are partly or completely homebound (predominantly older, female, lower income, and carrying a high dementia burden and hospitalization rate despite poor ambulatory access) (<a href="?chapter=70#p1082">p1082</a>). Family caregivers deliver the majority of direct care. Notably, older adults living **at home with dementia** are **more likely** to suffer bothersome **pain, dyspnea, and mood symptoms** than peers in nursing or residential facilities (<a href="?chapter=70#p1082">p1082</a>). Community-based palliative care operates across three main delivery channels (<a href="?chapter=70#p1083">p1083</a>):
-- **Home:** hospital bridge programs, hospice bridge programs, and community nursing agencies.
-- **Skilled nursing or assisted living facilities:** hospital-affiliated consults, hospice-affiliated consults, independent consults, and palliative-trained facility staff.
-- **Outpatient clinics:** comanagement clinics, clinics embedded in subspecialty practices, and free-standing clinics.
+### Community vulnerability and delivery models
 
-**Outpatient palliative care clinics.** For older adults with preserved mobility or reliable transport, ambulatory clinics build early therapeutic relationships, strengthen communication between primary care and specialists, and provide post-hospital follow-up (<a href="?chapter=70#p1083">p1083</a>). Under **Improving Outpatient Palliative Care (IPAL)** frameworks, clinics vary by specialty affiliation, embedded versus stand-alone design, symptom- versus task-specific focus, consultative versus comanagement versus primary specialist roles, and whether clinicians follow patients who become homebound or enter facilities (<a href="?chapter=70#p1083">p1083</a>). Outpatient palliative care services have been associated with substantial symptom relief, high patient, family, and clinician satisfaction, better performance-status preservation, increased ACP and end-of-life discussions, better long-term caregiver outcomes, fewer hospital and post-acute facility days, and increased hospice utilization (<a href="?chapter=70#p1083">p1083</a>).
+Many older adults with complex illness live and die in the community. Family caregivers deliver most of their direct care. Over **50%** of women aged ≥85 years live alone. Roughly 21% of community-dwelling older adults are partly or completely homebound.
 
-**Nononcology clinic evidence and access limitations.** Although most outpatient clinics historically served oncology patients, a 2020 three-center randomized trial of integrated outpatient palliative care in **Parkinson disease and related disorders (PDRD)** (interprofessional teams using standardized checklists across varied local clinic designs) demonstrated better QOL at 6 months, improved nonmotor and motor symptom burden, and higher advance directive completion, with no significant difference in primary caregiver burden at 6 months (*P* = 0.06) and findings suggestive of a benefit on caregiver strain by 12 months (<a href="?chapter=70#p1083">p1083</a>; Kluger et al., *JAMA Neurol* 2020). Key clinic limitations are progressive functional or cognitive decline rendering patients unable to attend appointments (requiring **bridge programs** to home or facility teams to avoid abrupt care gaps), limited operating hours **without 24-hour crisis coverage**, staffing shortages, lack of standardization, and heavy reliance on referral buy-in (<a href="?chapter=70#p1083">p1083</a>–<a href="?chapter=70#p1084">1084</a>).
+Homebound older adults are mostly older, female, and lower income. They carry high dementia and hospitalization burdens despite poor ambulatory access. Home-dwelling adults with dementia suffer more bothersome pain, dyspnea, and mood symptoms than residential peers.
 
-> **Current practice (not the book): 2024 ASCO cancer guideline and noncancer meta-analysis.** The **2024 American Society of Clinical Oncology (ASCO) Palliative Care for Patients with Cancer Guideline Update** recommends early referral to specialized interdisciplinary outpatient and inpatient palliative care teams alongside active cancer therapy for patients with **advanced solid tumors AND hematologic malignancies** (as well as patients with solid tumors on phase I trials), and explicitly supports referring **caregivers** (family, chosen family, and friends) for support [Sanders et al., *J Clin Oncol* 2024](https://pubmed.ncbi.nlm.nih.gov/38748941/). In chronic **noncancer** serious illness, a meta-analysis of 28 randomized controlled trials (*n* = 13,664; heart failure, mixed disease, dementia, chronic obstructive pulmonary disease [COPD]) found palliative care significantly lowered **ED use** (20% vs 24%; OR 0.82) and **hospitalizations** (38% vs 42%; OR 0.80) and modestly reduced **symptom burden** (Edmonton Symptom Assessment Scale [ESAS] −1.6 points), without a statistically significant difference in generic or disease-specific QOL [Quinn et al., *JAMA* 2020](https://pubmed.ncbi.nlm.nih.gov/33048152/).
+| Setting | Community palliative delivery channels |
+| :--- | :--- |
+| **Home** | Hospital bridge programs, hospice bridge programs, and community nursing agencies |
+| **Skilled nursing or assisted living** | Hospital-affiliated consults, hospice-affiliated consults, independent consults, and palliative-trained facility staff |
+| **Outpatient clinics** | Comanagement clinics, clinics embedded in subspecialty practices, and free-standing clinics |
+
+### Outpatient palliative care clinics
+
+For mobile patients, clinics build early relationships, link primary with specialty care, and support post-hospital follow-up. Under **Improving Outpatient Palliative Care (IPAL)** frameworks, clinic structure varies across four dimensions:
+
+- Affiliation and embedded versus stand-alone design
+- Consultative role and homebound continuity
+
+Outpatient clinics cut hospital days and enhance care quality. Trials show gains across six clinical domains:
+
+- Symptom control and performance status
+- Patient satisfaction and caregiver outcomes
+- Advance care planning (ACP) and hospice use
+
+### Nononcology clinic evidence and access limitations
+
+Outpatient clinics historically served oncology patients. A three-center randomized trial tested integrated outpatient care in **Parkinson disease and related disorders (PDRD)**. At 6 months, it improved QOL, motor and nonmotor symptoms, and advance directive completion. Caregiver burden did not differ at 6 months (*P* = 0.06), though 12-month data suggested benefit.
+
+Access to outpatient clinics remains limited. Four operational barriers restrict clinic reach:
+
+- Missed visits from progressive decline, which require home bridge programs
+- No 24-hour crisis coverage
+- Palliative staffing shortages
+- Reliance on clinician referrals
+
+> **Current practice (not the book):** 2024 ASCO guidelines extend early referral to hematologic cancers, phase I trials, and caregivers. Noncancer trials show fewer emergency visits (20% vs 24%) and hospitalizations (38% vs 42%).
+
+<p class="section-sources">Sources: <a href="?chapter=70#p1082">Hazzard p. 1082–1084</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/38748941/">Sanders et al., <em>J Clin Oncol</em> 2024</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/33048152/">Quinn et al., <em>JAMA</em> 2020</a>; Kluger et al., <em>JAMA Neurol</em> 2020.</p>
 
 ## Home-based palliative care
 
-**Target population and ideal model.** Many homebound older adults with serious chronic illness have intensive symptom and ACP needs without meeting traditional hospice criteria. Completely homebound older adults carry an approximately **40% 2-year mortality** (in cohort data, 40.3% for completely/mostly homebound vs 21.3% semihomebound and 5.8% nonhomebound; Soones et al. 2017)—a population marker of severe vulnerability rather than an individual survival prediction (<a href="?chapter=70#p1084">p1084</a>). The ideal home-based palliative care model mirrors home hospice with a **six-discipline interdisciplinary team (IDT)**—**physicians, nurses, social workers, chaplains, home health aides, and pharmacists**—coordinating closely with primary care and specialists (<a href="?chapter=70#p1084">p1084</a>). Core services include pain and nonpain symptom control, medication simplification, goals-of-care decision-making, caregiver education and respite, spiritual care, home safety and timely medication access, **24/7 clinician access** for acute crises, and smooth hospice transition. Integrating home-based palliative care with longitudinal **home-based primary/geriatric care** is especially valuable in frailty, dementia, and multimorbidity where minor stressors trigger recurrent exacerbations (<a href="?chapter=70#p1084">p1084</a>).
+### Target population and ideal model
 
-**Outcomes and systemic barriers.** Across cancer and noncancer illnesses (dementia, cardiac, and pulmonary disease), home-based palliative care improves **depression, dyspnea, and anxiety** scores, increases **advance directive completion** and rates of **dying at home**, lowers overall care costs, and reduces **ED visits and hospitalizations without a difference in overall survival** (<a href="?chapter=70#p1084">p1084</a>). It also increases hospice referrals, and patients transitioning from home-based palliative care experience **longer hospice enrollment** than usual-care peers (<a href="?chapter=70#p1084">p1084</a>). Major barriers include fragmented providers, inadequate funding for non-physician/non-nurse team time, staffing shortages, and lack of standardized care practices and uniform quality metrics (<a href="?chapter=70#p1084">p1084</a>).
+Many homebound older adults with serious illness have intensive symptom and ACP needs without meeting hospice criteria. Completely homebound older adults carry an approximately **40% 2-year mortality** (40.3% vs 21.3% semihomebound and 5.8% nonhomebound). This rate marks severe population vulnerability rather than an individual survival prediction.
+
+The ideal model mirrors hospice using a **six-discipline interdisciplinary team (IDT)**: physician, nurse, social worker, chaplain, aide, and pharmacist. Pairing this care with longitudinal home-based geriatric care helps prevent recurrent exacerbations in frailty and dementia. Core home-based services span seven domains:
+
+- Symptom control and medication simplification
+- Goals-of-care support and hospice transition
+- Caregiver respite, spiritual care, and 24/7 crisis access
+
+### Outcomes and systemic barriers
+
+Across cancer, dementia, cardiac, and pulmonary disease, home palliative care improves **depression, dyspnea, and anxiety** scores. It increases advance directive completion and dying at home without changing overall survival. It also lowers costs, cuts ED visits and hospitalizations, and increases hospice referrals and enrollment duration.
+
+Widespread adoption still faces four systemic obstacles. Funding and workforce gaps limit sustainable home delivery:
+
+- Fragmented providers across care settings
+- Inadequate funding for non-physician and non-nurse time
+- Workforce and staffing shortages
+- Lack of standardized quality metrics
+
+<p class="section-sources">Sources: <a href="?chapter=70#p1084">Hazzard p. 1084</a>; Soones et al. 2017.</p>
 
 ## Long-term care facilities and hospice
 
-**Long-term care (LTC) facilities: epidemiology, outcomes, and barriers.** Among adults older than 65, roughly **25%** of all deaths occur in nursing homes, projected to climb to **up to 40%** by 2030 as the frail older population triples or quadruples over 30 years (<a href="?chapter=70#p1084">p1084</a>–<a href="?chapter=70#p1085">1085</a>). Residents frequently experience uncontrolled physical symptoms, depression, existential suffering, and difficulty adjusting to permanent placement, yet for many residents hospice is the only specialty palliative service available (<a href="?chapter=70#p1085">p1085</a>). Palliative consultation in LTC reduces end-of-life hospitalizations; **upstream consultation** lowers overall hospitalizations and produces an **almost 50% reduction in potentially burdensome transitions** near death, such as an **ED visit within 30 days of death** or **hospice admission within 3 days of death** (<a href="?chapter=70#p1085">p1085</a>; Miller et al. 2016). Major barriers include noncancer prognostic uncertainty delaying hospice referral, frequent acute-care transfers with unclarified treatment preferences, **high staff turnover** undermining training, and institutional incentives favoring aggressive restorative treatments (such as intravenous hydration or feeding tube placement) over comfort-focused care (<a href="?chapter=70#p1085">p1085</a>).
+### Long-term care (LTC) facilities: epidemiology, outcomes, and barriers
 
-**Nursing-home guidelines and delivery models.** **National Consensus Project (NCP) Guidelines for Quality Palliative Care** emphasize that palliative care in nursing homes does **not** require forgoing curative treatment, subacute rehabilitation, or hospitalization (<a href="?chapter=70#p1085">p1085</a>). Three proposed LTC delivery models are **(1) hospice partnerships**, **(2) external palliative care consultation services**, and **(3) facility-based palliative care teams**. Long-term sustainability requires continuous staff education, staff and clinician buy-in, sufficient nursing and aide staffing, and active partnerships with hospitals, community programs, and hospice (<a href="?chapter=70#p1085">p1085</a>).
+Roughly **25%** of deaths in adults older than 65 occur in nursing homes. That share is projected to reach 40% by 2030 as the frail population triples or quadruples over 30 years. Residents often suffer uncontrolled symptoms, depression, existential suffering, and adjustment distress. Even so, hospice is frequently the only specialty palliative service available.
 
-**Hospice philosophy and the late-referral problem.** Hospice is a holistic care philosophy addressing medical/symptom, emotional, spiritual, and future-planning needs for patients with life-limiting illness—traditionally tied to a life expectancy of **≤6 months**—and delivered most commonly **at home** (<a href="?chapter=70#p1085">p1085</a>). Staffing intensity and hands-on bedside presence vary across hospice providers, so clinicians should clarify what daily care family caregivers will shoulder (<a href="?chapter=70#p1085">p1085</a>–<a href="?chapter=70#p1086">1086</a>). Treating palliative care and hospice as synonymous is a pervasive misconception that blocks upstream palliative care and delays hospice referral until death is imminent: Hazzard reports a **median hospice length of service of 18 days**, with **over half** of patients enrolled for **≤30 days** (`30 days or less`), of whom **28%** die within the **first 7 days** (<a href="?chapter=70#p1085">p1085</a>). Expanding earlier access—by pairing supportive services with ongoing disease-modifying treatment and shifting eligibility from rigid survival cutoffs toward patient vulnerability and care needs—allows older adults and caregivers to benefit from holistic support far longer (<a href="?chapter=70#p1086">p1086</a>).
+Palliative consultation in LTC reduces end-of-life hospitalizations. Upstream consults cut overall hospitalizations and reduce burdensome late transitions by **almost 50%**. Examples include ED visits within 30 days of death or hospice admission within 3 days of death.
 
-> **Current practice (not the book): Survival evidence, updated hospice diagnoses, and clinician prognostic bias.**
-> - **Survival nuance:** While Hazzard p. 1085 cites observational data suggesting increased survival with hospice, a landmark meta-analysis of 43 randomized controlled trials (*n* = 12,731) across serious illnesses found significant 1- to 3-month improvements in QOL and symptom burden, advance care planning, satisfaction, and lower utilization, with **no significant association with overall survival** (HR 0.90, 95% CI 0.69–1.17) [Kavalieratos et al., *JAMA* 2016](https://pubmed.ncbi.nlm.nih.gov/27893131/). Individual early-oncology trials did show longer survival in advanced cancer—including metastatic non-small-cell lung cancer (median **11.6 vs 8.9 months**, *P* = 0.02; [Temel et al., *NEJM* 2010](https://pubmed.ncbi.nlm.nih.gov/20818875/)) and early versus 3-month-delayed palliative oncology care (1-year survival **63% vs 48%**, *P* = 0.038; [Bakitas et al., *J Clin Oncol* 2015](https://pubmed.ncbi.nlm.nih.gov/25800768/)).
-> - **Updated hospice diagnoses and stays (Harrison 22e, pp. 76, 88):** Noncancer diagnoses now predominate among hospice users—**cardiovascular disease (29%)** has surpassed **cancer (25%)** as the leading diagnosis (contrast Hazzard p. 1086), with **neurocognitive disorders** at **24%**. Late referral remains acute: **median hospice stay is 17 days** (average 92 days), **over one-third** die within **7 days**, and **1 in 10** die within **72 hours**. Referring physicians systematically overestimate hospice survival by a factor of **5.3** (worse the longer they have known the patient), reinforcing routine use of the 12-month surprise question.
+Several systemic barriers impede palliative delivery in nursing homes. Four factors commonly block timely comfort-focused care:
+
+- Noncancer prognostic uncertainty
+- Unclarified preferences for acute hospital transfers
+- High facility staff turnover
+- Incentives favoring intravenous hydration or feeding tubes over comfort care
+
+### Nursing-home guidelines and delivery models
+
+**National Consensus Project (NCP)** Guidelines state that nursing-home palliative care can run alongside active treatment. Residents do not need to forgo curative therapy, subacute rehabilitation, or hospitalization. Proposed LTC models include hospice partnerships, external palliative consult services, and facility-based teams. Sustainability depends on four core foundations:
+
+- Ongoing staff education and clinician buy-in
+- Adequate nursing and aide staffing
+- Active hospital and hospice partnerships
+
+### Hospice philosophy and the late-referral problem
+
+Hospice delivers holistic physical, emotional, spiritual, and planning care for life-limiting illness. Traditional eligibility requires a **≤6-month** prognosis and home delivery. Because bedside staffing varies across providers, clarify daily responsibilities expected from family caregivers.
+
+Treating palliative care and hospice as identical blocks upstream palliation and delays referral until death nears. Hazzard reports a **median hospice stay of 18 days**. Over half enroll for ≤30 days, and 28% die within the first 7 days. Shifting eligibility from rigid survival cutoffs toward patient vulnerability, alongside disease-modifying care, enables longer holistic support.
+
+> **Current practice (not the book):** Meta-analysis shows no overall survival gain (hazard ratio 0.90). Cardiovascular disease (29%) now exceeds cancer (25%) and neurocognitive disease (24%). Median stay is 17 days, with 5.3-fold clinician survival overestimation.
+
+### Israeli Dying Patient Law (2005)
+
+In Israel, end-of-life decisions follow the **Dying Patient Law (2005)**. The law balances the sanctity of life with patient autonomy and relief of suffering.
+
+| Category or provision | Rule under Dying Patient Law (2005) |
+| :--- | :--- |
+| **Dying patient** | Incurable illness with life expectancy **≤6 months** despite medical treatment |
+| **Final-stage patient** | Multiorgan failure with life expectancy **≤2 weeks** |
+| **Palliative symptom relief (section 23)** | Mandated to relieve pain and suffering even if it carries reasonable risk to the patient's life |
+| **Prohibited vs permitted actions** | Prohibits active euthanasia, assisted suicide, and stopping continuous treatment (such as mechanical ventilation); permits withholding new treatment and non-renewal of cyclic treatment |
+| **Advance directives and proxy** | Valid for **5 years** and renewable |
+
+<p class="section-sources">Sources: <a href="?chapter=70#p1084">Hazzard p. 1084–1086</a>; Miller et al. 2016; <a href="https://pubmed.ncbi.nlm.nih.gov/27893131/">Kavalieratos et al., <em>JAMA</em> 2016</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/20818875/">Temel et al., <em>NEJM</em> 2010</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/25800768/">Bakitas et al., <em>J Clin Oncol</em> 2015</a>; Harrison 22e pp. 76, 88; Israeli Dying Patient Law (2005).</p>
+
+## Book quirks
+
+- Hazzard Figure 70-3 (panel B, p. 1082) prints the intensive care unit length-of-stay consultation trigger as '> 7 d', whereas the source Center to Advance Palliative Care consensus criteria specify '≥ 7 days'.
 
 ## Key numbers
 
-**Epidemiology, integration, and acute care**
-- Older-adult morbidity & frailty: **80%** have `≥1` chronic condition, **50%** have `≥2`; **~15%** community-dwelling older adults are frail and **45%** prefrail; both specialties target the **sickest 5%** (<a href="?chapter=70#p1078">p1078</a>–<a href="?chapter=70#p1079">1079</a>).
-- Shared geriatrics–palliative overlap: **functional outcomes, ACP, medication management, decisional capacity** (<a href="?chapter=70#p1078">p1078</a>).
-- Hospital mortality: **up to 50%** of adult deaths occur in hospital; older inpatients (**≥80**) are more likely referred for **dementia**, less likely included in goals discussions (capacity), and more likely discharged to nursing homes (<a href="?chapter=70#p1080">p1080</a>–<a href="?chapter=70#p1081">1081</a>).
-- **Inpatient consultation triggers** (life-threatening/life-limiting illness; age alone is NOT a trigger): **Both stages** = **12-month** surprise question ("No") + difficult-to-control physical/psychological symptoms. **Day 1** = **`>1` same-reason admission** in last several months, complex home/transition, failure to thrive (functional decline, anorexia, weight loss). **Subsequent days** = **ICU LOS `≥7 days`** (CAPC/Weissman 2011; Hazzard prints **`>7 days`**), goals/resuscitation clarification, prognostication (<a href="?chapter=70#p1082">p1082</a>). *Asked May 2024.*
+### What the exam asked
+- **2024:** Admission palliative triggers: uncontrolled symptoms (pain needing opioids), complex transitions, or failure to thrive.
 
-**Community, home-based, long-term care, and hospice**
-- Community vulnerability: **>50%** of women **≥85** live alone; **~21%** of community-dwelling older adults are partly/completely homebound; **completely homebound 2-year mortality ~40%** (<a href="?chapter=70#p1082">p1082</a>, <a href="?chapter=70#p1084">p1084</a>).
-- Home-based palliative care: **6-discipline IDT** + **24/7 clinician access**; lowers ED visits, hospitalizations, and costs and lengthens hospice stays **without changing overall survival** (<a href="?chapter=70#p1084">p1084</a>).
-- Long-term care: **~25%** of deaths in adults `>65` occur in nursing homes (projected **up to 40%** by 2030); upstream palliative consult reduces potentially burdensome transitions (ED visit **`≤30 days`** or hospice **`≤3 days`** before death) by **almost 50%** (<a href="?chapter=70#p1084">p1084</a>–<a href="?chapter=70#p1085">1085</a>).
-- Hospice & late referrals: traditional eligibility **`≤6 months`**; Hazzard median stay **18 days**, **>50%** enrolled **`≤30 days`** (**28%** of whom die in first **7 days**). Harrison 22e (pp. 76, 88): median **17 days**, **>1/3** die **`≤7 days`**, **1 in 10** **`≤72 hours`**, clinician survival overestimation **5.3×**; leading diagnoses now **cardiovascular disease (29%)**, **cancer (25%)**, **neurocognitive disorders (24%)** (<a href="?chapter=70#p1085">p1085</a>–<a href="?chapter=70#p1086">1086</a>).
+| Number | What it means | Asked? |
+| :--- | :--- | :--- |
+| Day 1 | Inpatient admission day for initial palliative screening triggers | 2024 |
+| 12 months | Surprise question prognosis horizon ("No" triggers consult) | 2024 |
+| >1 | Same-reason admissions in recent months (Day-1 trigger) | 2024 |
+| >7 days (≥7 days) | ICU length of stay triggering subsequent-day consult | — |
+| ≤6 months | Hospice prognosis eligibility (and Dying Patient Law cutoff) | — |
+| ≤2 weeks | Final-stage prognosis cutoff (Israeli Dying Patient Law) | — |
+| 5 years | Advance directives validity period (Israeli Dying Patient Law) | — |
+| 6 disciplines, 24/7 | Home-based palliative team and round-the-clock access | — |
+| 18 days | Median hospice stay (>50% enrolled ≤30d; 28% die ≤7d) | — |
+| ~40% | Two-year mortality in completely homebound older adults | — |
+| ~5% | Sickest older adults targeted by palliative and geriatric care | — |
+| ≥80 years | Age group facing missed goals talks and dementia-only referrals | — |
+
+<p class="section-sources">Sources: <a href="?chapter=70#p1077">Hazzard p. 1077–1086</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a4591cf08e389264496b6571">Asked 1x · 2024</a></p>
 
 ## Israeli context
 
@@ -103,35 +236,95 @@ For any hospitalized patient with a **life-threatening or life-limiting conditio
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-a4591cf08e389264496b6571"><span>May 2024 Q84</span> Inpatient day-1 palliative care consultation triggers in life-threatening illness</a> <a class="study-source-link" href="?chapter=70#p1082" aria-label="exam reference, p1082">p1082</a></p>
 
-<details class="study-self-check" data-check-key="70s:1"><summary>When in a serious illness can palliative care begin?</summary>Palliative care can begin <strong>at diagnosis of serious or advanced illness</strong> or when advancing frailty and cumulative multimorbidity create escalating needs, alongside disease-directed and rehabilitative treatment (<a href="?chapter=70#p1079">p1079</a>, <a href="?chapter=70#p1086">p1086</a>).</details>
+<details class="study-self-check" data-check-key="70s:1"><summary>When in a serious illness can palliative care begin?</summary>
 
-<details class="study-self-check" data-check-key="70s:2"><summary>What domains belong in the initial assessment beyond bodily symptoms?</summary>Assess <strong>psychological and spiritual distress</strong>, <strong>functional and cognitive status</strong>, <strong>caregiver strain and support needs</strong>, home environment, and the <strong>patient's goals, values, and priorities</strong> (<a href="?chapter=70#p1077">p1077</a>–<a href="?chapter=70#p1079">p1079</a>).</details>
+<strong>At serious illness diagnosis or escalating frailty and multimorbidity</strong>, running alongside disease-directed and rehabilitative treatment to address evolving needs. (<a href="?chapter=70#p1079">p1079</a>)
 
-<details class="study-self-check" data-check-key="70s:3"><summary>Which admission-history finding is a day-one consultation trigger?</summary>In a patient with a life-threatening or life-limiting condition, <strong>more than one admission for the same reason in the last several months</strong> is an unconditional admission day-1 consultation trigger (<a href="?chapter=70#p1082">p1082</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="70s:4"><summary>When do physical or psychological symptoms (such as pain or delirium) trigger inpatient palliative care consultation?</summary>They trigger consultation when physical or psychological symptoms are <strong>difficult to control</strong>; an opioid prescription or delirium diagnosis alone does not prove uncontrolled distress, so assess symptom severity and response to primary management (<a href="?chapter=70#p1082">p1082</a>).</details>
+<details class="study-self-check" data-check-key="70s:2"><summary>What domains belong in the initial assessment beyond bodily symptoms?</summary>
 
-<details class="study-self-check" data-check-key="70s:5"><summary>Which changes illustrate failure to thrive on admission screening?</summary><strong>Functional decline, anorexia, and weight loss</strong> define the failure-to-thrive admission day-1 consultation trigger (<a href="?chapter=70#p1082">p1082</a>).</details>
+<strong>Psychological/spiritual distress, function, cognition, caregiver strain, home environment, and goals</strong>, ensuring treatment aligns with patient values and support needs. (<a href="?chapter=70#p1077">p1077</a>)
 
-<details class="study-self-check" data-check-key="70s:6"><summary>What social circumstances can justify consultation at admission?</summary>A <strong>complex home environment</strong> or a <strong>difficult transition across care settings</strong> that threatens safety or continuity of the care plan (<a href="?chapter=70#p1082">p1082</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="70s:7"><summary>What time horizon does the surprise question use?</summary>The clinician asks whether death within <strong>12 months</strong> would be surprising ("No" prompts palliative assessment); it applies on both admission day 1 and subsequent hospital days (<a href="?chapter=70#p1082">p1082</a>).</details>
+<details class="study-self-check" data-check-key="70s:3"><summary>Which admission-history finding is a day-one consultation trigger?</summary>
 
-<details class="study-self-check" data-check-key="70s:8"><summary>Which ICU duration appears in the later-days pathway?</summary>An intensive care unit length of stay of <strong>≥7 days</strong> per the Center to Advance Palliative Care consensus criteria (Weissman &amp; Meier 2011; Hazzard prints <strong>&gt;7 days</strong>) (<a href="?chapter=70#p1082">p1082</a>).</details>
+<strong>More than one same-reason admission over several months</strong> in life-limiting illness, because recurrent admissions signal unmet or poorly controlled needs. (<a href="?chapter=70#p1082">p1082</a>)
 
-<details class="study-self-check" data-check-key="70s:9"><summary>Which communication needs prompt later inpatient consultation?</summary><strong>Clarification of goals of care or resuscitation preferences</strong> and <strong>assistance with prognostication</strong> on subsequent hospital days (<a href="?chapter=70#p1082">p1082</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="70s:10"><summary>What advantage does an outpatient clinic offer after discharge?</summary>Outpatient palliative clinics preserve <strong>longitudinal continuity</strong> for symptom relief, advance care planning, performance-status maintenance, and caregiver support while disease-directed therapy continues, reducing hospital and post-acute facility days (<a href="?chapter=70#p1083">p1083</a>).</details>
+<details class="study-self-check" data-check-key="70s:4"><summary>When do physical or psychological symptoms (such as pain or delirium) trigger inpatient palliative care consultation?</summary>
 
-<details class="study-self-check" data-check-key="70s:11"><summary>What happens when mobility worsens after a clinic referral?</summary>Functionally declining patients often lose access to clinic visits despite rising needs; linking clinics to <strong>hospital or hospice bridge programs</strong> that extend care into homes and facilities prevents a continuity gap (<a href="?chapter=70#p1083">p1083</a>).</details>
+<strong>When symptoms are difficult to control</strong> despite primary management, since an opioid prescription or delirium diagnosis alone does not prove uncontrolled distress. (<a href="?chapter=70#p1082">p1082</a>)
 
-<details class="study-self-check" data-check-key="70s:12"><summary>Why might someone who is homebound need specialist support before hospice?</summary>Completely homebound older adults have an approximately <strong>40% 2-year mortality</strong> and carry high symptom, medication-management, caregiver-strain, and advance care planning burdens even when their prognosis is uncertain or they do not qualify for hospice (<a href="?chapter=70#p1084">p1084</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="70s:13"><summary>What should the ideal home model offer during crises?</summary>Integration with home-based primary/geriatric care, a <strong>six-discipline interdisciplinary team</strong>, <strong>24/7 clinician access</strong> for acute crises, timely medication access, symptom control, caregiver coaching, and respite care (<a href="?chapter=70#p1084">p1084</a>).</details>
+<details class="study-self-check" data-check-key="70s:5"><summary>Which changes illustrate failure to thrive on admission screening?</summary>
 
-<details class="study-self-check" data-check-key="70s:14"><summary>Which barriers complicate palliative care in long-term care facilities?</summary><strong>Unpredictable noncancer trajectories</strong> delaying hospice referral, frequent acute-care transfers with unclarified goals, <strong>high staff turnover</strong> undermining education, and institutional incentives favoring restorative interventions (intravenous hydration, feeding tubes) over comfort care (<a href="?chapter=70#p1085">p1085</a>).</details>
+<strong>Functional decline, anorexia, and weight loss</strong> on admission screening, as this triad signals advancing debility warranting day-one palliative assessment. (<a href="?chapter=70#p1082">p1082</a>)
 
-<details class="study-self-check" data-check-key="70s:15"><summary>What should be handed over when the place of care changes?</summary>Documented <strong>goals, values, and resuscitation preferences</strong>, the active symptom-control and deprescribing plan, available <strong>caregiver and community supports</strong>, who will respond to deterioration, and a plan for ongoing reassessment (<a href="?chapter=70#p1078">p1078</a>–<a href="?chapter=70#p1079">p1079</a>, <a href="?chapter=70#p1082">p1082</a>–<a href="?chapter=70#p1084">p1084</a>).</details>
+</details>
+
+<details class="study-self-check" data-check-key="70s:6"><summary>What social circumstances can justify consultation at admission?</summary>
+
+<strong>A complex home environment or difficult care transition</strong>, because instability across settings threatens patient safety and care-plan continuity. (<a href="?chapter=70#p1082">p1082</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="70s:7"><summary>What time horizon does the surprise question use?</summary>
+
+<strong>Death within 12 months</strong>; answering "No" triggers palliative assessment on admission day 1 and subsequent days to catch high-risk patients. (<a href="?chapter=70#p1082">p1082</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="70s:8"><summary>Which ICU duration appears in the later-days pathway?</summary>
+
+<strong>An ICU stay of ≥7 days</strong> triggers later-days consultation, because prolonged critical illness raises risk of poor outcomes and unclarified goals. (<a href="?chapter=70#p1082">p1082</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="70s:9"><summary>Which communication needs prompt later inpatient consultation?</summary>
+
+<strong>Clarifying goals of care, resuscitation preferences, and prognostication</strong>, because evolving hospital trajectories require aligning treatment with realistic outcomes. (<a href="?chapter=70#p1082">p1082</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="70s:10"><summary>What advantage does an outpatient clinic offer after discharge?</summary>
+
+<strong>Longitudinal continuity alongside disease-directed therapy</strong> for symptoms, advance planning, function, and caregivers, reducing hospital and post-acute facility days. (<a href="?chapter=70#p1083">p1083</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="70s:11"><summary>What happens when mobility worsens after a clinic referral?</summary>
+
+<strong>Patients lose clinic access despite rising needs</strong>; linking clinics to home or facility bridge programs prevents a continuity gap. (<a href="?chapter=70#p1083">p1083</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="70s:12"><summary>Why might someone who is homebound need specialist support before hospice?</summary>
+
+<strong>Completely homebound adults face ~40% 2-year mortality</strong> and heavy symptom, medication, caregiver, and planning burdens even before hospice eligibility. (<a href="?chapter=70#p1084">p1084</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="70s:13"><summary>What should the ideal home model offer during crises?</summary>
+
+<strong>24/7 clinician access and timely medications</strong> via a six-discipline team integrated with home primary care, ensuring crisis symptom control, coaching, and respite. (<a href="?chapter=70#p1084">p1084</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="70s:14"><summary>Which barriers complicate palliative care in long-term care facilities?</summary>
+
+<strong>Unpredictable noncancer trajectories, unclarified transfers, high turnover, and restorative incentives</strong> delay hospice referral, erode staff education, and displace comfort care. (<a href="?chapter=70#p1085">p1085</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="70s:15"><summary>What should be handed over when the place of care changes?</summary>
+
+<strong>Goals, resuscitation preferences, symptom/deprescribing plans, supports, crisis responder, and reassessment</strong>, preserving continuity and preventing unwanted interventions across care settings. (<a href="?chapter=70#p1078">p1078</a>)
+
+</details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
 
@@ -141,13 +334,12 @@ For any hospitalized patient with a **life-threatening or life-limiting conditio
 <h3 id="hams-ch14">Ham's chapter 14: Palliative Care</h3>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>When to refer to specialty palliative care</strong></p>
 <ul>
-<li>Reasons to refer beyond refractory symptoms: difficult decision-making, patient or family distress, <strong>team moral distress or burnout</strong>, maladaptive coping, family conflict, severe psychiatric illness in patient or family, limited supports, <strong>death anxiety</strong>, <strong>spiritual distress</strong> and lack of trust in clinicians. <span class="hams-cite">(Ham's p. 125)</span></li>
-<li>Refer early, linking the referral to needs the patient has named, and address head-on the common belief that palliative care means end-of-life care or hospice. <span class="hams-cite">(Ham's p. 125)</span></li>
+<li>Beyond refractory symptoms, refer for difficult decision-making, <strong>team moral distress or burnout</strong>, family conflict, maladaptive coping, severe psychiatric illness, limited supports, <strong>death anxiety</strong>, <strong>spiritual distress</strong>, or lack of trust. <span class="hams-cite">(Ham's p. 125)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Transition to hospice</strong></p>
 <ul>
-<li>If comfort cannot be assured where the patient lives, hospice provides a higher level of care, <strong>general inpatient (GIP)</strong> care, in a hospital, nursing facility or inpatient hospice, with <strong>intravenous medications and continuous nursing</strong>. The agency also supplies medications, oxygen and equipment such as hospital beds. <span class="hams-cite">(Ham's p. 134)</span></li>
-<li>To recommend hospice, sum up the needs and values the patient has voiced, introduce hospice as the service built to meet them, ask what they have heard about it, and correct the belief that it is only for the last days. <span class="hams-cite">(Ham's p. 134)</span></li>
-<li>Hospice referral checklist: consider stopping routine labs, vital signs and weights; simplify the regimen and consider stopping <strong>life-prolonging and preventive</strong> medications; cancel unnecessary appointments and non-comfort tests; start <strong>prn crisis medications</strong>, anticipating <strong>loss of the oral route</strong>; order a Foley and hospital bed as needed; consider spiritual care/social work; anticipate bereavement. <span class="hams-cite">(Ham's p. 134)</span></li>
+<li>When comfort fails at home, hospice offers <strong>general inpatient (GIP)</strong> care in a hospital, nursing facility, or inpatient hospice with <strong>intravenous medications and continuous nursing</strong>, plus medications, oxygen, and hospital beds. <span class="hams-cite">(Ham's p. 134)</span></li>
+<li>When recommending hospice, link it to needs and values the patient voiced, ask what they have heard about it, and clarify it is not only for final days. <span class="hams-cite">(Ham's p. 134)</span></li>
+<li>Hospice transition checklist: stop routine labs, vitals, weights, non-comfort tests, and <strong>life-prolonging or preventive</strong> drugs; start <strong>as-needed (prn) crisis medications</strong> anticipating <strong>loss of the oral route</strong>; arrange equipment, spiritual care, and bereavement support. <span class="hams-cite">(Ham's p. 134)</span></li>
 </ul>
 </div>

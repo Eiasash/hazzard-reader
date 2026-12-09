@@ -6,175 +6,302 @@ Gastrointestinal cancers are mostly diseases of older adults, yet older adults a
 
 ## How representative is the evidence?
 
-Gastrointestinal (GI) cancers are primarily diseases of the sixth, seventh, and eighth decades, yet older adults—especially those over 75—are markedly underrepresented in clinical trials relative to their share of real-world cancer diagnoses (p1435–1436). An efficacy estimate for the whole trial therefore often has much narrower uncertainty than the estimate specifically for frail older participants (p1435–1436).
+Gastrointestinal (GI) cancers occur mainly in the sixth through eighth decades. However, older adults, especially those over 75, remain markedly underrepresented in trials. In colorectal cancer (CRC), adults over 65 account for 70% to 75% of diagnoses. Yet they form only **40% to 48%** of cooperative-group trial enrollees, leaving frail-patient estimates uncertain.
 
-Look beyond formal eligibility criteria. A burdensome schedule may require repeated transport and an available caregiver. The oncologist may be reluctant to propose enrollment, the patient may not know a trial exists, or the protocol may exclude comorbid illness or concurrent medication. A Cancer and Aging Research Group (CARG) review of **11,094** studies (**13** analyzed) named restrictive eligibility criteria, provider bias, limited patient and caregiver knowledge, social determinants of health and caregiver burden; academic providers cited physician bias and time limits, community providers patient perception and caregiver burden. A prospective trial designed specifically for older adults with previously untreated metastatic colon cancer closed early because too few entered. That early closure cannot tell us whether adding oxaliplatin helped or harmed the intended population. At consultation, ask which patient resembling this one actually received the regimen, what outcome mattered to them, and what support was needed to complete it (p1436).
+Barriers extend beyond formal trial eligibility. A Cancer and Aging Research Group (CARG) review screened **11,094** studies and analyzed 13. Academic clinicians highlighted physician bias and time limits, whereas community clinicians cited patient perception and caregiver burden. Key enrollment barriers included:
 
-Where efficacy data specific to older adults are lacking, the chapter advises weighing the toxicities of treatment against concurrent medical conditions, functional status and social support, with early referral to an oncologist (p1435).
+- restrictive trial eligibility criteria
+- provider bias against enrolling older adults
+- limited patient and caregiver trial knowledge
+- social determinants of health
+- caregiver burden
 
-> Current practice (not the book): adults aged 65 or older receiving chemotherapy should have a geriatric assessment covering at least function (instrumental activities of daily living), comorbidity, falls (a single question), depression (Geriatric Depression Scale), cognition (Mini-Cog or Blessed Orientation-Memory-Concentration test) and nutrition (unintentional weight loss); the CARG or CRASH (Chemotherapy Risk Assessment Scale for High-Age Patients) tool estimates the risk of chemotherapy toxicity — [ASCO (American Society of Clinical Oncology) geriatric oncology guideline, 2018](https://pubmed.ncbi.nlm.nih.gov/29782209/).
+An older-adult untreated metastatic colon cancer trial tested oxaliplatin with 5-fluorouracil (5-FU) or capecitabine plus bevacizumab. It closed early from poor accrual. When age-specific data are lacking, weigh toxicity against comorbidity, function, and support, and **refer early to oncology**. Ask which trial patients resembled yours, what outcomes mattered, and what support enabled completion.
+
+> Current practice (not the book): perform geriatric assessment before chemotherapy at age 65 or older. Cover function, comorbidity, falls, depression, cognition, nutrition, and CARG or Chemotherapy Risk Assessment Scale for High-Age Patients (CRASH) scoring.
+
+<p class="section-sources">Sources: <a href="?chapter=92#p1435">Hazzard pp. 1435–1436</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/29782209/">American Society of Clinical Oncology (ASCO) geriatric oncology guideline, 2018</a>.</p>
 
 ## Reading the incidence and survival figures
 
-Figure 92-1 plots new digestive-system cancers against age at diagnosis. For people aged **50–54**, the rate is **109.2 per 100,000**, rising to **501.5** at **80–84** and **513.6 per 100,000** at **85 or older**. Figure 92-2 instead plots deaths against age at death: **307.7** per 100,000 at **80–84** and **398.3 deaths per 100,000** in the oldest group. These are population rates. The patient asking “What happens now that my cancer has been diagnosed?” needs information conditional on site, stage and treatment, rather than the mortality rate of everyone in that age band (p1436–1437).
+Digestive-system cancer incidence and mortality climb sharply across late life (Figures 92-1 and 92-2). Once cancer is diagnosed, prognosis depends on **site, stage, and treatment** rather than whole-population rates.
 
-Five-year relative survival in digestive-system cancers declines across older age bands, and stage strongly separates localized from distant colorectal cancer, with patients aged 75 and older showing the lowest survival curve at every stage. Unstaged disease is a separate category: the graph does not license assigning an unstaged tumor the prognosis of a proven localized cancer (p1437–1438).
+| Metric | Age Group | Rate per 100,000 |
+| :--- | :--- | :--- |
+| New digestive cancers (Figure 92-1) | 50–54 | **109.2** |
+| New digestive cancers (Figure 92-1) | 80–84 | **501.5** |
+| New digestive cancers (Figure 92-1) | 85 or older | **513.6** |
+| Digestive cancer deaths (Figure 92-2) | 80–84 | **307.7** |
+| Digestive cancer deaths (Figure 92-2) | 85 or older | **398.3** |
 
-When interpreting the survival gap, separate deaths due to cancer, competing illnesses and differences in care. Some investigators found shorter overall survival in older adults, but the difference was not significant once noncancer deaths were excluded. Competing illnesses such as heart failure, COPD, and diabetes account for a substantial share of deaths in older adults with localized colorectal cancer. Functional limitations and social isolation can affect both the opportunity to receive treatment and what the patient can tolerate once treatment begins (p1435, p1438).
+Five-year relative survival in digestive-system cancers declines across older age bands. Patients aged **75 and older** show the lowest survival curve at every stage. Unstaged disease is a separate category and must not receive the prognosis of proven localized cancer.
+
+Separate **cancer deaths** from competing illnesses and treatment differences when reading survival gaps. In some studies, shorter overall survival in older adults became nonsignificant after excluding noncancer deaths. Heart failure, chronic obstructive pulmonary disease (COPD), and diabetes cause many deaths in localized CRC. Functional limits and social isolation also shape treatment access and tolerance.
+
+<p class="section-sources">Sources: <a href="?chapter=92#p1435">Hazzard pp. 1435–1438</a>.</p>
 
 ## Colorectal cancer: presentation and risk factors
 
-- Colorectal cancer incidence increases steeply with age (a large share of cases and deaths occur in octogenarians), while screening has lowered older-adult incidence (p1437).
-- A right-sided obstructing or perforated tumor can bring an older patient to surgery acutely. In the studies cited, the distribution of localized, regional and advanced disease at diagnosis was nevertheless similar across ages. Trial participants also had similar performance status and frequency of tumor-related symptoms, although older adults tended to lose more weight. More acute presentations contributed to greater perioperative mortality (p1437). Right-colon cancers commonly ulcerate and bleed slowly, so they often present with symptoms of hypochromic, microcytic anemia, whereas obstruction and perforation are typical of transverse and descending tumors (Harrison 22e, p656).
-- Prior pelvic radiotherapy matters in its anatomical context. Most older patients with colorectal cancer had no obvious risk factor beyond age, and hereditary syndromes accounted for less disease in this group because most hereditary cases presented earlier (p1438). Men treated with curative radiation for localized prostate cancer have a **70%** increased risk of cancer in the previously irradiated bowel and could potentially benefit from more frequent screening (p1438); other recognized risk factors are an animal-fat diet and obesity, inflammatory bowel disease, Streptococcus bovis bacteremia and tobacco use (Harrison 22e, Table 86-1, p653).
-- Chemoprevention: besides aspirin, postmenopausal estrogen reduced colorectal cancer risk by about **30%** in at least two prospective cohort studies, but coronary heart disease, breast cancer, thromboembolism and early mortality in a large randomized study limit its use; statins used for at least **5 years** were reported to halve the relative risk (p1438). In **536** adults aged 70 or older, aspirin started after diagnosis was associated with longer overall survival (adjusted relative risk **0.59**) (p1438); because prospective prevention trials conflict, regular aspirin is an individualized decision (Harrison 22e, p655).
+CRC incidence rises steeply with age, and nearly one-third of cases occur at 80 or older. Median age at diagnosis is **68 years** in men and 72 years in women. Screening has lowered older-adult incidence by about 4% per year.
+
+Five-year relative CRC survival is **64%** overall, at 69% below 65 versus 61% at 65 or older. Lifetime CRC probability is 0.4% during the first four decades. In the seventh decade, it rises to 3.0% in women and 3.3% in men.
+
+Older adults more often present acutely with a **right-sided obstructing or perforated tumor**, increasing perioperative mortality. Right-colon cancers typically ulcerate and bleed slowly, causing hypochromic, microcytic anemia. Transverse and descending lesions more often cause obstruction or perforation. Overall stage distribution and tumor-symptom frequency match younger ages, though older adults lose more weight.
+
+### Risk factors and chemoprevention
+
+Most older patients have no risk factor beyond age, as hereditary syndromes usually present earlier. Curative radiation for localized prostate cancer increases irradiated-bowel cancer risk by **70%** and may warrant closer screening. Other recognized CRC risk factors include:
+
+- animal-fat diet
+- obesity
+- inflammatory bowel disease
+- *Streptococcus bovis* bacteremia
+- tobacco use
+
+Regular aspirin lowers CRC risk with a relative risk of **0.56–0.68**. Among 536 adults aged 70 or older, post-diagnosis aspirin improved overall survival (adjusted relative risk 0.59). Because prospective prevention trials conflict, aspirin remains an individualized decision.
+
+Postmenopausal estrogen reduced CRC risk by 30% in cohorts but carries cardiovascular and breast risks. Statins used for at least **5 years** halved relative CRC risk in observational studies.
+
+<p class="section-sources">Sources: <a href="?chapter=92#p1437">Hazzard pp. 1437–1438</a>; Harrison 22e, pp. 653, 655–656.</p>
 
 ## Colorectal cancer: screening and when to stop
 
-- Screening involves competing risks. Colonoscopy can see proximal lesions beyond the sigmoidoscope, but bleeding and perforation are more frequent with colonoscopy. Computed tomography (CT) colonography still requires preparation and insufflation. Consider whether a person could benefit from finding and treating an asymptomatic lesion within their remaining lifespan (p1439–1440).
+About one in two people have an adenomatous polyp by age 70, though fewer than 5% progress to cancer. Removing adenomas over the 5 to 10 years before malignant transformation lowers sporadic CRC risk by **50%–90%**. Prevalence of advanced neoplasia and CRC roughly doubles after age 75 compared with ages 50–75.
 
-About one in two people have an adenomatous polyp by age **70**, and removing adenomas before they become cancer over **5 to 10 years** lowers sporadic colorectal cancer risk by **50–90%**. Prevalence of advanced neoplasia and colorectal cancer increases sharply with age, roughly doubling after age 75 compared with ages 50–75 (p1439).
+Distinguish asymptomatic screening from diagnostic workup. Screening imposes an immediate procedural burden for a delayed benefit, making **remaining life expectancy** central to stopping decisions. By contrast, obstruction, perforation, or unexplained weight loss requires diagnostic evaluation regardless of age.
 
-The practical difference between a screening discussion and a diagnostic workup is important here. A person without symptoms can experience an immediate burden from preparation or investigation but benefit only much later if removing a polyp prevents cancer. The chapter's stopping argument depends on that lag and the individual's life expectancy. An older person already presenting with obstruction, perforation or weight loss has a different question: establish the diagnosis and its extent. The delay between a polyp and cancer is not a rationale for ignoring a symptomatic presentation (p1437, p1439–1440).
+| Screening Test | Efficacy or Sensitivity | Key Risks and Limitations |
+| :--- | :--- | :--- |
+| **Colonoscopy** | **50%** lower CRC incidence (number needed to screen at 75–79: 126 men, 98 women) | Visualizes proximal colon; more perforation (**3–5** vs **0.2**/10,000) and bleeding (**16** vs **0.5**/10,000) than sigmoidoscopy |
+| **Flexible sigmoidoscopy** | **20%** lower CRC incidence and **35%** lower CRC death at >=70 | Fewer complications; misses proximal tumors more common in older adults |
+| **Computed tomography (CT) colonography** | **82%–92%** sensitivity for adenomas >=**1 cm** | Requires bowel prep and insufflation; needs colonoscopy for polyps >**0.6 cm** |
+| **Fecal occult blood testing (FOBT)** | **15%–20%** lower colon-cancer death over 8–18 years (**11%–16%** CRC death drop) | **86%–98%** false-positive rate; smaller guaiac benefit at older ages (**10%–16%** vs **19%–23%**) |
+| **Fecal immunochemical test (FIT)** | **73.8%** cancer, **23.8%** advanced precancer sensitivity | Sensitivity does not vary by age; positive results require colonoscopy |
+| **Multitarget stool deoxyribonucleic acid (DNA)** | **92.3%** cancer, **42.4%** advanced precancer sensitivity | Not recommended at **85 or older** due to limited data |
+| **Blood methylated septin 9** | Lower specificity in older adults | Not recommended because false positives rise with age |
 
-Fecal occult blood testing and flexible sigmoidoscopy do not impose the same demands or detect the same lesions as colonoscopy. In randomized studies discussed in the chapter, routine fecal occult blood testing reduced colon cancer mortality by **15–20%** during **8–18 years** of follow-up. A sigmoidoscopy trial in older adults showed benefit yet could not directly visualize the proximal colon. Colonoscopy offers that access, with a higher risk of bleeding and perforation. CT colonography avoids some aspects of endoscopy but still requires bowel preparation and distention. The choice turns on whether an abnormal result would lead to a diagnostic or therapeutic intervention the patient would accept (p1439–1440).
+Colonoscopy completion averages **84%** in older adults (78%–86% at 70 or older, 52%–95% at 80 or older). Capsule endoscopy requires bowel preparation (carrying electrolyte risk) and follow-up colonoscopy if positive.
 
-The numbers behind those trade-offs: colonoscopy is associated with a **50%** reduction in colorectal cancer incidence in older adults, but has more perforation (**3–5** vs **0.2** per 10,000 procedures) and serious bleeding (**16** vs **0.5** per 10,000) than sigmoidoscopy; sigmoidoscopy in adults aged 70 or older gave a **20%** lower incidence and **35%** lower colorectal cancer death. CT colonography detects adenomas of **1 cm** or larger with **82–92%** sensitivity but still needs colonoscopy for polyps larger than **0.6 cm**. Fecal immunochemical test (FIT) sensitivity does not differ by age, and multitarget stool DNA is the more sensitive test (**92.3%** vs **73.8%** for cancer, **42.4%** vs **23.8%** for advanced precancerous lesions; the book prints the two groups swapped). Stool DNA is not recommended at **85 or older** (limited data), and blood methylated septin 9 is not recommended because false positives rise with age. The book's ranges for "incomplete" colonoscopy (**78–86%** at 70 or older, **52–95%** at 80 or older) are completion rates in the review it cites (p1439).
+Hazzard's textbook schedule starts average-risk screening at age **50**. Options are flexible sigmoidoscopy, barium enema, or CT colonography every 5 years, or colonoscopy every 10 years. People with prior adenomas, CRC, or family history follow surveillance protocols. Because life expectancy at 80–85 varies by comorbidity and function, individualize when to stop screening.
 
-The book's screening guideline starts average-risk screening at **50** (flexible sigmoidoscopy every 5 years, colonoscopy every 10 years, double-contrast barium enema every 5 years, or CT colonography every 5 years) and reports earlier Preventive Services Task Force advice to individualize screening at **76 to 85** and stop at **86 or older**; people with a personal history of adenomatous polyps or colorectal cancer, or a family history of colon neoplasia, are at increased risk and follow surveillance instead (p1439). Most older adults prefer to continue screening, so it should not stop arbitrarily at a set age: remaining life expectancy at 80–85 varies widely by chronic disease and function (tools such as ePrognosis) (p1440). Israel’s population screening program offers average-risk adults **annual fecal occult blood testing at ages 50–74**. Refer a positive test for colonoscopy. [Israel MoH](https://www.gov.il/BlobFolder/policy/mr12-2014/he/files_circulars_mr_mr12_2014.pdf#page=2)
+> Current practice (not the book): Israel’s national screening program offers average-risk adults annual fecal immunochemical testing (FIT) at ages 50–74. A positive test requires colonoscopy.
+
+<p class="section-sources">Sources: <a href="?chapter=92#p1437">Hazzard p. 1437</a>, <a href="?chapter=92#p1439">pp. 1439–1440</a>; Harrison 22e, p. 653; <a href="https://www.gov.il/BlobFolder/policy/mr12-2014/he/files_circulars_mr_mr12_2014.pdf#page=2">Israel Ministry of Health (MoH) screening circular</a>.</p>
 
 ## Colorectal cancer: resection and adjuvant therapy
 
-For resectable colon cancer, assess perioperative risk and the adequacy of the oncologic operation separately. Removing a visible tumor without an adequate lymph-node evaluation risks understaging the disease. The chapter describes substantially lower rates of adequate nodal evaluation in older adults, and notes that higher institutional surgical volume is associated with lower operative mortality in octogenarians, though referral must still be weighed against travel, recovery support, and urgency (<a href="?chapter=92#p1440">p1440</a>).
+For resectable colon cancer, assess perioperative risk and oncologic adequacy separately. Adequate staging requires examining at least **12 lymph nodes**, yet older adults less often receive adequate nodal evaluation.
 
-Laparoscopic-assisted colectomy gave outcomes similar to open surgery in randomized studies, with slightly less pain and a **1-day** shorter stay, and in adults aged 70 or older overall morbidity was **17.6%** against **37.3%** with open surgery; that lower morbidity, not lower mortality as Key Clinical Point 5 states, is what the study showed (p1436, p1440). For rectal cancer, radical resection with anastomosis or ostomy is the standard operation; in a French matched study of adults aged 80 or older, elective operative mortality (**3–4%**) and 5-year cancer-specific survival were comparable to younger patients (p1440).
+In a 20,862-operation cohort, perioperative mortality reached **6.9%** above age 80. High-volume hospitals lowered mortality (3.1% vs 4.5% above 65; 4.6% vs 7.3% above 80). Still, specialist referral must balance travel burden against home recovery support.
 
-A resected stage III colon cancer raises the question of treating occult residual disease. Evidence supports a fluoropyrimidine in appropriate older patients. Adding oxaliplatin is a separate decision: the 2013 ACCENT pooled update of MOSAIC, NSABP C-07, and NO16968 showed no overall disease-free or overall survival gain from adding oxaliplatin in older adults—in MOSAIC ages 70 to 75 retained fluoropyrimidine benefit without oxaliplatin gain, and in NSABP C-07 adults aged 70 or older saw no benefit with added toxicity—so consider oxaliplatin only in fit older adults with minimal comorbidity, because the person most vulnerable to neuropathy may pay a high functional price (<a href="?chapter=92#p1441">p1441</a>, <a href="?chapter=92#p1443">p1443</a>). Ask about gait, previous falls and dependence before treatment and again during treatment. Neuropathy sufficient to impair transfers can substantially alter the balance even when the patient remains able to attend chemotherapy (p1441).
+Laparoscopic-assisted colectomy matched open surgery oncologically with slightly less pain and a 1-day shorter stay. At age 70 or older, overall morbidity fell to **17.6%** versus 37.3%. For rectal cancer, radical resection with anastomosis or ostomy remains standard. Matched adults 80 or older had 3%–4% elective mortality and comparable 5-year cancer-specific survival.
 
-Who actually receives adjuvant treatment is part of the picture. Among **5489** adults aged 75 or older with resected stage III colon cancer, just over **40%** received adjuvant chemotherapy, falling steeply with age; oncologists cited patient refusal, comorbid illness or advanced age, and treatment was more often stopped early. Yet a pooled analysis of **3351** adults from seven trials found the same benefit from postoperative chemotherapy in older as in younger adults, so a slight increase in toxicity should not by itself prevent treatment (p1441–1442).
+### Adjuvant chemotherapy in colon cancer
 
-Duration also matters. In the pooled IDEA (International Duration Evaluation of Adjuvant therapy) comparison, the chapter reports five-year overall survival of **82.4% with 3 months** and **82.8% with 6 months** of oxaliplatin-based adjuvant treatment. Age-specific results were unavailable in the discussion. Many oncologists continued a longer infusional fluorouracil and oxaliplatin course for T4 or N2 disease. Thus overall similarity in the pooled population does not answer the narrower question of duration for every high-risk older adult. Distinguish treatment completion and toxicity, disease-free survival and overall survival when interpreting these results (p1441–1442).
+Adjuvant fluoropyrimidine is standard after complete resection of node-positive (stage III) colon cancer. High-risk stage II tumors with obstruction, perforation, or adjacent-organ invasion are often treated too. Across three pooled trials, adding **oxaliplatin** gave no disease-free or overall survival gain at age 70 or older.
 
-> Current practice (not the book): the final IDEA report did not formally confirm non-inferiority of 3 versus 6 months overall (5-year overall survival 82.4% vs 82.8%, hazard ratio 1.02, adjusted p = 0.058) but supported 3 months of capecitabine with oxaliplatin (CAPOX) for most patients with stage III colon cancer — [André et al., Lancet Oncol 2020](https://pubmed.ncbi.nlm.nih.gov/33271092/).
+Patients aged 70–75 kept fluoropyrimidine benefit without oxaliplatin gain, despite added toxicity. Reserve oxaliplatin for fit patients with minimal comorbidity. Assess **gait and falls** before and during therapy because neuropathy can impair transfers.
 
-Rectal cancer adds the problem of local pelvic recurrence. For deeply invasive or node-positive rectal disease, chemoradiation around surgery can improve local control and disease-free survival. The chapter describes increasing interest in delivering systemic treatment before surgery. PRODIGE23 reported improved disease-free and metastasis-free survival and more complete pathological responses with total neoadjuvant therapy in the population studied. Older adults were less often referred for perioperative treatment, and age-specific evidence was limited. Choose between these strategies with the location and local extent of the rectal tumor in mind; a recommendation about postoperative colon chemotherapy alone does not settle it (p1442).
+Among 5,489 adults aged 75 or older with resected stage III colon cancer, just over 40% received adjuvant chemotherapy. Early stopping was common in that group. However, seven pooled trials (3,351 patients) showed **equal chemotherapy benefit** across ages, so modest toxicity should not preclude care.
 
-> Current practice (not the book): treatment of localized rectal cancer is given before surgery. Preoperative fluoropyrimidine with oxaliplatin followed by resection gives local control similar to preoperative chemoradiation and can be considered for average-risk stage II–III disease; after total preoperative therapy with a complete clinical response, nonoperative management can be considered; microsatellite instability-high rectal cancer can be treated for cure with programmed death-1 (PD-1) checkpoint inhibitors without surgery, radiation or chemotherapy — Harrison 22e, pp. 657–658.
+The International Duration Evaluation of Adjuvant therapy (IDEA) compared 3 versus 6 months of oxaliplatin-based therapy. Five-year overall survival was **82.4%** versus 82.8%. Age-specific results were unavailable, and many clinicians still favor 6 months for T4 or N2 disease.
 
-After resection, all adults with colorectal cancer need regular surveillance with colonoscopy, carcinoembryonic antigen (CEA) testing and possibly a yearly CT scan; younger adults are more likely to receive surveillance endoscopy, and sooner (p1442). A usual schedule is colonoscopy 1 year after resection and then usually every 3 years, with CT every 6 to 12 months for the first 3 years (Harrison 22e, p658).
+> Current practice (not the book): the final IDEA report did not formally prove noninferiority overall (5-year survival 82.4% vs 82.8%). However, it supported 3 months of capecitabine with oxaliplatin (CAPOX) for most stage III colon cancers.
+
+### Rectal cancer and post-resection surveillance
+
+Rectal cancer carries higher pelvic recurrence risk, which perioperative chemoradiation reduces. In PRODIGE23, total neoadjuvant chemotherapy improved disease-free survival (hazard ratio 0.69) and metastasis-free survival (hazard ratio 0.64). It also raised pathologic complete response to **27.5%** versus 11.7%. In RAPIDO, short-course 5 × 5 gray (Gy) radiation before chemotherapy reduced distant metastases, though older adults remain underrepresented.
+
+> Current practice (not the book): treat localized rectal cancer preoperatively. Selected average-risk stage II–III tumors may receive chemotherapy alone; complete clinical responders may avoid surgery. Mismatch-repair-deficient tumors can be cured with programmed death-1 (PD-1) blockade.
+
+After curative resection, lifetime risk is 3%–5% for another bowel cancer and over 15% for adenomas. Surveillance includes colonoscopy at **1 year** and usually every 3 years, plus carcinoembryonic antigen (CEA) testing. Add CT every 6 to 12 months for 3 years, though older adults less often receive timely endoscopy.
+
+<p class="section-sources">Sources: <a href="?chapter=92#p1440">Hazzard pp. 1440–1443</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/33271092/">André et al., Lancet Oncol 2020</a>; Harrison 22e, pp. 656–658.</p>
 
 ## Metastatic colorectal cancer: resectability, fitness and molecular selection
 
-Metastatic disease has different treatment pathways. A selected patient with resectable liver metastases may be considered for surgery, whereas a patient with diffuse unresectable disease may be offered systemic therapy for response, survival or symptom relief. Older patients who underwent liver resection in a specialist series had outcomes comparable with younger operative patients. This describes people selected for resection. It cannot predict the operative risk or benefit for an unselected patient with severe comorbidity or disease outside the proposed operative field (p1442).
+Selected older patients undergoing liver-metastasis resection at specialist centers achieve outcomes matching younger patients. However, those surgical series reflect careful patient selection.
 
-Removing the primary tumor in stage IV disease is indicated for (impending) obstruction, uncontrollable bleeding, or oligometastatic disease that might be cured with aggressive therapy; yet **72%** of adults aged 65 or older with stage IV colorectal cancer had the primary removed, with **10%** 30-day mortality (p1442). Resecting the primary when metastases are unresectable does not improve survival (Harrison 22e, p658).
+Resecting an asymptomatic primary tumor with unresectable metastases does not improve survival. Yet **72%** of adults aged 65 or older with stage IV CRC underwent primary resection, with 10% 30-day mortality. Primary-tumor resection in stage IV disease is indicated only for:
 
-Fluorouracil with leucovorin and oral capecitabine are fluoropyrimidine options. In a pooled analysis of **22** trials, overall survival with fluorouracil was **11.3 months** in older and **10.8 months** in younger adults, but older adults had more severe neutropenia (**40.4%** vs **33.6%**) and stomatitis (**10%** vs **4.6%**) (p1443). Adding irinotecan or oxaliplatin changes the toxicity to anticipate. In a comparison of irinotecan schedules, patients over **70** experienced more severe neutropenia and diarrhea despite no age difference in time to progression or survival. Oxaliplatin adds peripheral neuropathy. With capecitabine, painful hand–foot toxicity can interfere with walking or handling medications. For a patient whose priorities include getting out of bed independently, these adverse effects differ in ways a single numerical toxicity grade does not convey (p1441, p1443).
+- impending bowel obstruction
+- uncontrollable bleeding
+- potentially curable oligometastatic disease
 
-FOCUS2 addressed a more directly relevant population: older and frail patients began fluorouracil, FOLFOX (5-fluorouracil, leucovorin, and oxaliplatin), capecitabine or CAPOX (capecitabine and oxaliplatin) at **80%** of standard doses, with subsequent adjustment at the clinician's discretion. The protocol tested an approach and combinations of agents under those conditions. It did not establish that every older adult should begin all chemotherapy at the same reduced percentage. Compare a fit trial participant able to maintain full dosing with a patient enrolled because usual initial treatment was judged unsuitable. Their results answer different questions about feasibility and toxicity (p1443).
+| Agent or Regimen | Older-Adult Efficacy | Key Toxicity and Notes |
+| :--- | :--- | :--- |
+| **5-FU + leucovorin** | Pooled survival **11.3 vs 10.8 months** (older vs younger); infusional beats bolus | Higher severe neutropenia (**40.4% vs 33.6%**) and stomatitis (**10% vs 4.6%**) |
+| **Capecitabine** | At >=70: **24%** response, **11 months** survival; **12%** adjuvant severe toxicity | Painful hand–foot toxicity can impair walking and pill handling |
+| **FOLFOX / CAPOX** | Preoperative FOLFOX for liver metastases: 2-year survival **84%** (vs **60%** 5-FU, **23%** none); CAPOX >=70: **41%** response, **8.5 months** progression-free, **14.4 months** survival | Adds peripheral neuropathy (**3%** with CAPOX); hand–foot toxicity **13%** |
+| **FOCUS2 (80% starting dose)** | In **459** frail or older adults: median survival **10–12 months**; oxaliplatin progression-free **5.8 vs 4.5 months** (nonsignificant) | Tests feasibility in frail patients, not a universal 80% starting-dose rule |
+| **Irinotecan** | Similar progression-free and overall survival across ages | Patients >**70** experience more severe neutropenia and diarrhea |
+| **Bevacizumab** | Improves progression-free and overall survival | Raises arterial thrombosis at >=65 (**7.1%** vs **2.3%**; **17.9%** if prior thrombosis) |
+| **Pembrolizumab (KEYNOTE-177)** | First-line high microsatellite instability (MSI-H) or mismatch-repair-deficient (dMMR) CRC: median progression-free **16.5 vs 8.2 months** (**48% vs 19%** at 2 years) | Fewer grade >=3 adverse events than chemotherapy (**22% vs 66%**) |
 
-Biologic and immune treatments also require selection. Cetuximab and panitumumab act against EGFR (epidermal growth factor receptor); the book notes that patients whose tumors carry a KRAS codon 12 or 13 mutation should not receive anti-EGFR antibody therapy. Bevacizumab targets vascular endothelial growth factor. In adults aged 65 or older, adding bevacizumab raised arterial thrombosis from **2.3%** to **7.1%** (**17.9%** after a prior arterial thrombosis), although progression-free and overall survival were still better (p1444). A comparison between different biologics given with combination chemotherapy cannot be read as a comparison of the underlying chemotherapy alone. For first-line microsatellite instability-high (MSI-H) or mismatch repair-deficient advanced colorectal cancer, KEYNOTE-177 showed that pembrolizumab was associated with a doubling in median time to progression (**16 months** versus **8 months** with chemotherapy) and **2-year** progression-free survival (**48%** versus **19%**). The trial report gives median progression-free survival of **16.5** versus **8.2 months** and grade 3 or higher treatment-related adverse events in **22%** with pembrolizumab against **66%** with chemotherapy (the book prints the two rates in the reverse order) ([André et al., NEJM 2020](https://pubmed.ncbi.nlm.nih.gov/33264544/)). For previously treated disease, agents such as regorafenib had modest survival effects in a defined trial population, and trastuzumab deruxtecan produced responses in **45.3%** of patients with HER2 (human epidermal growth factor receptor 2) 3+ tumors in the third line. Discuss the endpoint, prior treatment and the person's function before interpreting an active agent as a suitable next step (p1443–1445).
+Avoid anti-epidermal growth factor receptor (EGFR) antibodies (cetuximab or panitumumab) when *KRAS* codon 12 or 13 is mutated. In third-line human epidermal growth factor receptor 2 (HER2) 3+ tumors, trastuzumab deruxtecan reached a **45.3%** response rate. Regorafenib gave modest survival gains, so match each option to treatment goals and daily function.
 
-> Current practice (not the book): In metastatic colorectal cancer, RAS status, BRAF V600E, MSI/dMMR (microsatellite instability/mismatch repair enzyme deficiency) and primary-tumor side guide treatment. Pembrolizumab is a first-line option for MSI-H (high microsatellite instability)/dMMR disease. In RAS-wild-type disease the benefit of first-line anti-EGFR therapy with chemotherapy depends on primary sidedness. [ASCO (American Society of Clinical Oncology) metastatic colorectal cancer guideline, 2022](https://ascopubs.org/doi/10.1200/JCO.22.01690). Later-line options include trifluridine–tipiracil, regorafenib and fruquintinib; previously treated BRAF V600E tumors can receive encorafenib with cetuximab — Harrison 22e, p. 658.
+> Current practice (not the book): test metastatic CRC for RAS, BRAF V600E, and mismatch-repair status. Anti-EGFR therapy fits only left-sided RAS/RAF-wild-type tumors, and encorafenib–cetuximab treats BRAF V600E disease. Later options include trifluridine–tipiracil, regorafenib, and fruquintinib.
+
+<p class="section-sources">Sources: <a href="?chapter=92#p1441">Hazzard pp. 1441–1445</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/33264544/">André et al., 2020</a>; <a href="https://ascopubs.org/doi/10.1200/JCO.22.01690">ASCO metastatic colorectal cancer guideline, 2022</a>; Harrison 22e, p. 658.</p>
 
 ## Pancreatic cancer: diagnosis, curative therapy and palliation
 
-A pancreatic mass with jaundice and weight loss can invite an immediate assumption of incurability. The chapter warns that older adults less often receive pathological confirmation and that some are consequently assigned an incorrect diagnosis and prognosis. Determine whether the tumor is localized and resectable. Surgery can offer the prospect of cure in selected patients. Operative series differ in case selection and complication rates. Even if operation is technically possible, the ability to recover, regain nutrition and proceed to postoperative treatment is relevant to the decision (p1445).
+A pancreatic mass with jaundice and weight loss can invite an assumption of incurability. Older adults less often receive biopsy confirmation, risking misdiagnosis and inaccurate prognosis. Median presentation age is **70**, and older patients more often present with early-stage disease.
 
-The median age at presentation is **70**, and older patients are more likely than younger ones to present with early-stage disease. In one series of **138** patients older than 70, operative mortality was **6%** and major complications **45%**, virtually identical to younger patients, although 5-year survival was slightly lower (**21%** vs **29%**). Because almost **10%** of patients carry an inherited susceptibility variant, many oncologists offer genetic testing to all adults with pancreatic cancer regardless of age or family history (p1445). Tissue also supplies material for molecular testing, and a BRCA1/2 or PALB2 germline variant changes treatment (Harrison 22e, pp671, 674).
+Nearly **10%** carry an inherited susceptibility variant, justifying genetic testing regardless of age or family history. Tissue sequencing also identifies *BRCA1/2* (breast cancer susceptibility gene 1/2) or *PALB2* variants that alter treatment.
 
-After pancreatic resection, ESPAC-4 compared gemcitabine plus capecitabine with gemcitabine alone and found a median overall survival of **28.0 versus 25.5 months**. A different trial compared modified folinic acid, fluorouracil, irinotecan, oxaliplatin (FOLFIRINOX) with gemcitabine after resection and reported **54.4 versus 35.0 months**. Those comparisons were randomized within each study. The chapter does not provide a head-to-head comparison of the two combination regimens in the same older population. Do not rank them simply by placing survival medians from different trials side by side (p1445).
+### Curative and metastatic systemic therapy
 
-In metastatic pancreatic cancer the choice may be between a more intensive combination, a less intensive drug or symptom-focused care. For a patient considered for FOLFIRINOX, consider febrile neutropenia, diarrhea and sensory neuropathy. Nab-paclitaxel added to gemcitabine improved response and median survival compared with gemcitabine alone in its trial, while adding peripheral neuropathy and cytopenias. A BRCA-associated tumor controlled on platinum opens the separate maintenance question described above. Meanwhile obstruction, malabsorption, pain and depression each have treatments that need not await a change in systemic therapy (p1445–1446).
+Resection is the only potentially curative therapy for pancreatic cancer. In 138 patients over age 70, operative mortality was **6%** and major complications reached 45%, matching younger cohorts. Five-year survival after resection was 21% versus 29%.
 
-> Current practice (not the book): neoadjuvant therapy is now the standard approach for borderline resectable or locally advanced pancreatic cancer, and NALIRIFOX (liposomal irinotecan, fluorouracil, leucovorin, oxaliplatin) is a further first-line option for metastatic disease (median overall survival 11.1 vs 9.2 months against gemcitabine with nab-paclitaxel) — Harrison 22e, pp. 674, 676.
+After resection, gemcitabine plus capecitabine beat gemcitabine alone in ESPAC-4 (median survival 28.0 vs 25.5 months). Modified FOLFIRINOX (folinic acid, 5-fluorouracil, irinotecan, and oxaliplatin) improved survival over gemcitabine (**54.4 vs 35.0 months**) in another trial. Do not rank medians across different trials head to head.
 
-- Match the intervention to the symptom. A biliary stent or percutaneous drainage can relieve malignant obstruction. Pancreatic insufficiency may contribute to weight loss, for which pancreatic enzymes may help. Celiac plexus neurolysis is an option for pain. Cachexia, anorexia and weight loss occur in **up to 80%** of patients in the chapter's account (p1446).
-- Maintenance therapy is a separate decision from treating newly metastatic disease. pancreas Cancer Olaparib Ongoing (POLO) compared olaparib with placebo only after a platinum response or stable disease in the specified germline BRCA population. Median progression-free survival was **7.4 versus 3.8 months**. At the interim analysis, overall survival was **18.9 versus 18.1 months**, without a significant difference (p1446). Final overall survival likewise showed no statistically significant benefit (**19.0 versus 19.2 months**, hazard ratio [HR] 0.83, P = 0.35), though 3-year survival was 33.9% versus 17.8% and time to subsequent therapy was longer ([POLO final overall survival, JCO 2022](https://pubmed.ncbi.nlm.nih.gov/35834777/)).
+In metastatic disease, FOLFIRINOX carries risks of febrile neutropenia, diarrhea, and sensory neuropathy. Nab-paclitaxel plus **gemcitabine** beats gemcitabine alone for response and survival, causing peripheral neuropathy and cytopenias.
+
+POLO tested maintenance olaparib (**300 mg twice daily**) in germline *BRCA*-mutated disease controlled at least 16 weeks on platinum. Olaparib improved progression-free survival (7.4 vs 3.8 months) without significant interim overall survival gain (18.9 vs 18.1 months). Final overall survival was also neutral at 19.0 versus 19.2 months (hazard ratio 0.83, P = 0.35).
+
+> Current practice (not the book): neoadjuvant therapy is standard for borderline resectable or locally advanced pancreatic cancer. NALIRIFOX (liposomal irinotecan, fluorouracil, leucovorin, oxaliplatin) adds a first-line metastatic option (11.1 vs 9.2 months overall survival).
+
+### Supportive and palliative care
+
+Match supportive interventions directly to symptoms without delaying for systemic therapy changes. Cachexia, anorexia, and weight loss affect up to **80%** of patients, and depression merits active care. Targeted palliative measures include:
+
+- biliary stenting or percutaneous drainage for malignant obstruction
+- pancreatic enzymes for malabsorption
+- celiac plexus neurolysis for refractory pain
+
+<p class="section-sources">Sources: <a href="?chapter=92#p1445">Hazzard pp. 1445–1446</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/35834777/">Kindler et al., 2022</a>; Harrison 22e, pp. 671, 674, 676.</p>
 
 ## Gastric cancer: surgery, perioperative therapy and advanced disease
 
-Gastric cancer is the fifth most common cancer worldwide; median age at diagnosis is **68**, over **60%** are diagnosed after 65 and nearly **one-third** at 75 or older (p1446). Gastrectomy is the only curative treatment. In a Japanese comparison of adults aged **80 or older** with those aged 60–69, postoperative complications were the same (**23.2%**), but older patients had fewer D2 dissections (**37.9%** vs **50.3%**), were twice as likely to need rehabilitation after discharge and less often received adjuvant chemotherapy (**9.5%** vs **29%**) (p1446).
+Gastric cancer is the fifth most common cancer worldwide, with a median diagnosis age of **68**. Over 60% of patients are older than 65, and nearly one-third are 75 or older. Gastrectomy remains the only curative therapy.
 
-For localized gastric adenocarcinoma, the operative question is whether disease can be removed completely and at an acceptable risk. In the CRITICS age analysis, preoperative chemotherapy produced severe toxicity in **77%** of older participants compared with **62%** of younger participants, and older patients less often completed planned therapy. Nevertheless two-year overall survival in the comparison was **59% versus 61%**. This was an unplanned age subgroup. Similar survival does not mean equal treatment tolerability, and a lower completion rate does not prove the treatment offered no benefit (p1446–1447).
+A Japanese study compared surgical outcomes at age 80 or older versus 60–69. Postoperative complications were identical (**23.2%**), though older adults underwent fewer D2 dissections (37.9% vs 50.3%). They needed twice as much post-discharge rehabilitation and less often received adjuvant chemotherapy (9.5% vs 29%).
 
-In advanced gastric cancer, consider renal function when using a platinum drug. A fit patient who can tolerate combination therapy differs from one who cannot sustain adequate intake or manage adverse effects at home. In a United Kingdom pooled analysis of **257** adults aged 70 or older (**160** aged 70–74, **78** aged 75–79 and **19** aged 80 or older; the book misprints the middle band as "75–74"), age did not predict survival, response or severe toxicity (p1447). Tumor testing can identify a different therapeutic target: in HER2 (human epidermal growth factor receptor 2)-positive gastric cancer, ToGA compared chemotherapy with or without trastuzumab, with median overall survival of **13.8 versus 11.1 months**. Ramucirumab, alone or with paclitaxel, was studied in advanced disease in another setting. The chapter points out where detailed outcomes specifically for older participants were unavailable (p1447–1448).
+In the CRITICS age analysis, preoperative chemotherapy caused severe toxicity in **77%** of older versus 62% of younger patients. Completion was lower, yet 2-year overall survival was 59% versus 61%, proving neither equal tolerability nor absent benefit.
 
-> Current practice (not the book): for localized gastric cancer, preoperative platinum–fluoropyrimidine chemotherapy (FLOT [fluorouracil, leucovorin, oxaliplatin, docetaxel] for very fit patients) followed by resection is standard. For advanced HER2-negative disease, nivolumab with chemotherapy is a first-line option (CheckMate 649; most marked with programmed death-ligand 1 [PD-L1] combined positive score above 5); HER2-positive disease receives trastuzumab, with or without pembrolizumab, plus chemotherapy — Harrison 22e, p. 649.
+### Advanced disease
+
+In advanced gastric cancer, check renal function before platinum therapy and assess home support. A pooled analysis studied 257 adults aged 70 or older. Subgroups were 70–74 (160 patients), 75–79 (78 patients), and 80 or older (19 patients). Age did not predict survival, response, or **severe toxicity**.
+
+In HER2-positive disease, adding **trastuzumab** to chemotherapy improved median overall survival (13.8 vs 11.1 months in ToGA). Ramucirumab alone or with paclitaxel is also active, though age-specific data were limited.
+
+> Current practice (not the book): preoperative FLOT (fluorouracil, leucovorin, oxaliplatin, docetaxel) treats fit localized gastric cancer. Advanced HER2-negative disease adds nivolumab (especially if programmed death-ligand 1 [PD-L1] score >5). HER2-positive disease adds trastuzumab with or without pembrolizumab.
+
+<p class="section-sources">Sources: <a href="?chapter=92#p1446">Hazzard pp. 1446–1448</a>; Harrison 22e, p. 649.</p>
 
 ## Hepatocellular carcinoma: local and systemic therapy
 
-Primary liver cancer is the second most common cause of cancer death worldwide. Curative-intent therapy for hepatocellular carcinoma is often underused in older adults even for solitary or small (<3 cm) lesions (p1448). Staging by the Barcelona Clinic Liver Cancer (BCLC) system guides the choice: early tumors (stages 0–A) suit resection, transplantation or ablation, intermediate multinodular tumors (stage B) suit transarterial chemoembolization (TACE), and advanced disease (stage C) systemic therapy (Harrison 22e, p663).
+Primary liver cancer is the second leading cause of cancer death worldwide. Curative-intent therapy for hepatocellular carcinoma (HCC) is often underused in older adults, even for solitary <3 cm lesions. **Barcelona Clinic Liver Cancer (BCLC)** staging guides therapy:
 
-For hepatocellular carcinoma, choice of therapy depends on the liver as well as the tumor. A small liver-confined tumor in a person with usable hepatic reserve may allow curative-intent resection, transplantation or ablation. Embolization can be considered when surgery is less suitable. By contrast the SHARP study enrolled patients with inoperable HCC and Child–Pugh A cirrhosis. Sorafenib prolonged median overall survival to **10.7 months** compared with **7.9 months** on placebo. This result in advanced disease does not establish superiority over local therapy in a resectable patient, or equivalent safety in more severe hepatic decompensation (p1448–1449).
+- early tumors (stages 0–A): resection, transplantation, or ablation
+- intermediate multinodular tumors (stage B): transarterial chemoembolization (TACE)
+- advanced disease (stage C): systemic therapy
 
-- For hepatocellular carcinoma confined to the liver, assess tumor extent, hepatic reserve, procedural risk and life expectancy. A cited comparison found similar five-year survival and complication rates after chemoembolization in selected adults aged **75 or older** and younger patients. The surgery-versus-ablation SURF trial excluded adults aged **80** and older, limiting extrapolation to that group (p1448). In mature final results of the randomized SURF-RCT (distinct from the accompanying nonrandomized SURF-Cohort), surgery was not demonstrated superior to radiofrequency ablation for small hepatocellular carcinoma (tumors **3 cm or smaller** and **3 or fewer nodules**): **5-year** overall survival was **74.6%** with surgery versus **70.4%** with radiofrequency ablation (hazard ratio **0.96**, P = 0.84), **5-year** recurrence-free survival was **42.9%** with surgery versus **42.7%** with ablation (hazard ratio **0.90**, P = 0.84), and serious adverse events occurred in **3.3%** of surgical patients versus **0%** of ablation patients ([SURF-RCT final analysis, JCO 2025](https://pubmed.ncbi.nlm.nih.gov/40554738/)). *Asked May 2024.*
-- Resection is well tolerated in selected older adults. A European study of cirrhotic patients older than 70 found lower operative morbidity (**23.4%** vs **42.4%**) and liver failure (**1.6%** vs **12.9%**) than in younger patients, with similar operative mortality and 5-year survival. In a smaller series, frailer older patients had higher mortality (**8%** vs **2%**) but similar 5-year overall survival, and the G8 frailty screen predicted complications, so geriatric assessment helps select patients. Older adults rarely receive liver transplantation, yet those with preserved synthetic function achieve survival and graft-loss outcomes similar to younger recipients (<a href="?chapter=92#p1448">p1448</a>).
+Both hepatic reserve and tumor extent shape treatment. In selected cirrhotic adults over 70, hepatic resection lowered morbidity (23.4% vs 42.4%) and liver failure (1.6% vs 12.9%). Five-year survival matched younger patients, though frailer patients had higher mortality (8% vs 2%). **G8 frailty screening** predicted postoperative complications.
 
-Systemic therapy for HCC now includes first- and second-line tyrosine kinase inhibitors as well as immunotherapy. The REFLECT study of lenvatinib showed similar survival among the **43%** of participants aged **65 or older** compared with younger adults; hand-foot syndrome appears higher in older adults on sorafenib, hypertension higher on lenvatinib. Second-line therapy now includes regorafenib when sorafenib is no longer effective, based on the RESORCE study. Cabozantinib also appears to have a similar overall and progression-free survival benefit regardless of age (p1448–1449).
+Selected adults aged **75 or older** achieve similar 5-year survival and complication rates to younger patients after TACE. Older transplant recipients with preserved synthetic function also achieve comparable survival and graft outcomes.
 
-> Current practice (not the book): For eligible patients with advanced HCC, preserved hepatic function and good performance status, first-line systemic therapy is atezolizumab with bevacizumab or durvalumab with tremelimumab (both superior to sorafenib in phase 3 trials); sorafenib or lenvatinib are used when immunotherapy is contraindicated (Harrison 22e, p. 664). Before atezolizumab with bevacizumab, upper endoscopy looks for high-risk varices, which are treated first (at least one session of band ligation) because bevacizumab raises the risk of gastrointestinal bleeding — [AASLD (American Association for the Study of Liver Diseases) HCC guidance, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10663390/). After curative-intent resection or ablation, Harrison 22e (p. 664) still lists 12 months of adjuvant atezolizumab with bevacizumab for patients at high risk of recurrence; in the updated IMbrave050 analysis, however, the early recurrence-free survival benefit was not sustained (hazard ratio 0.90, 95% confidence interval 0.72–1.12; overall survival immature), and the investigators concluded that the benefit-risk profile does not support atezolizumab with bevacizumab as adjuvant therapy — [Yopp et al., J Hepatol 2026](https://pubmed.ncbi.nlm.nih.gov/41580093/).
+### Small lesions and systemic therapy
+
+For small HCC (<=3 cm and <=3 nodules), the randomized SURF trial compared surgery with radiofrequency ablation. Surgery was not superior: **5-year overall survival** was 74.6% versus 70.4% (hazard ratio 0.96, P = 0.84). Five-year recurrence-free survival was 42.9% versus 42.7%, with serious adverse events in 3.3% versus 0%.
+
+In inoperable HCC with Child–Pugh A cirrhosis, sorafenib prolonged median overall survival over placebo (**10.7 vs 7.9 months** in SHARP). Hand–foot syndrome is more common in older adults on sorafenib. Lenvatinib gave similar survival among the 43% of REFLECT participants aged 65 or older, with more hypertension. Second-line regorafenib (RESORCE) and cabozantinib showed age-consistent survival benefits.
+
+> Current practice (not the book): use atezolizumab–bevacizumab (after endoscopic variceal screening and band ligation) or durvalumab–tremelimumab first-line. Updated IMbrave050 data do not support adjuvant atezolizumab–bevacizumab.
+
+<p class="section-sources">Sources: <a href="?chapter=92#p1448">Hazzard pp. 1448–1449</a>; Harrison 22e, pp. 663–664; <a href="https://pubmed.ncbi.nlm.nih.gov/40554738/">SURF-RCT final analysis, 2025</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10663390/">American Association for the Study of Liver Diseases (AASLD) HCC guidance, 2023</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/41580093/">Yopp et al., 2026</a>.</p>
 
 ## Esophageal, biliary tract and anal cancers
 
-Esophageal cancer has a median age at diagnosis of **68**, with **41%** of patients aged 75 or older; presentation, histology, stage and the predominance of distal tumors are similar above and below 70, while evidence on whether Barrett-associated esophageal adenocarcinoma rises with advancing age is conflicting (<a href="?chapter=92#p1449">p1449</a>). For esophageal cancer, progressive difficulty swallowing can itself drive weight loss and diminish reserve. The chapter describes similar distributions of site, stage and histology at presentation across older and younger groups. In surgical series, some selected older cohorts had acceptable results and others experienced more complications. Look especially at respiratory and cardiovascular reserve: in one comparison older patients had more complications (**44%** vs **38%**) without higher in-hospital mortality, while in another series octogenarians had more than a **threefold** higher mortality rate than adults aged 50–79 despite similar complication rates (p1449). The CROSS study supported preoperative chemoradiation in its study population; older adults outside its age range were assessed separately in observational data. A better outcome after combined treatment in a registry may partly reflect selection of fitter patients for surgery (p1449–1450).
+### Esophageal cancer
 
-> Current practice (not the book): for locally advanced esophageal or gastroesophageal-junction adenocarcinoma, perioperative FLOT chemotherapy improved overall survival compared with CROSS chemoradiation (ESOPEC); chemoradiation remains standard for squamous cell carcinoma and for patients who cannot tolerate FLOT; adjuvant nivolumab improves disease-free survival when residual tumor remains after preoperative chemoradiation and complete resection (CheckMate 577) — Harrison 22e, p. 644.
+Esophageal cancer has a median diagnosis age of **68**, with 41% aged 75 or older. Site, stage, and histology mirror younger patients, while evidence on age-related rises in Barrett-associated adenocarcinoma conflicts. Progressive dysphagia depletes nutritional reserve, and cardiopulmonary fitness drives surgical risk.
 
-Older adults are also affected by disparities in specialist referral, so “no surgical treatment” in observational series can reflect either an explicit decision after surgical evaluation or lack of evaluation altogether (<a href="?chapter=92#p1449">pp1449–1450</a>). When substantial comorbidities limit treatment for metastatic esophageal cancer, single-agent fluoropyrimidine, taxane or irinotecan may provide palliation. The evidence for more intensive combinations specifically in older adults was limited (p1449–1450).
+One comparison showed higher complications (44% vs 38%) without higher mortality, whereas another showed over **threefold** higher octogenarian mortality. Preoperative chemoradiation (CROSS) benefited fit trial cohorts, and single-agent fluoropyrimidine, taxane, or irinotecan palliates frail metastatic patients. Registry "no surgery" entries often reflect lack of specialist referral.
 
-For gallbladder cancer and cholangiocarcinoma, increasing age brings higher incidence but the presentation is similar across ages. ERCP (endoscopic retrograde cholangiopancreatography) may contribute to diagnosis even at very advanced age: in **126** adults aged 90 or older, morbidity was **2.5%** and mortality **0.7%** (p1450). Resection is the potentially curative option described for localized disease. After resection the book lists adjuvant capecitabine for **6 months** among the options. In advanced disease, a gemcitabine-containing regimen may provide palliation; hematologic toxicity was greater in older patients in a small combination-therapy study. For previously treated advanced cholangiocarcinoma with actionable alterations, studies show promise for **pemigatinib** against fibroblast growth factor receptor 2 (**FGFR2**) rearrangements or fusions (FIGHT-202) and **ivosidenib** against isocitrate dehydrogenase 1 (**IDH1**) mutations (ClarIDHy), although neither was specifically tested in older adults. A favorable surgical series is not evidence to subject a frail patient with unresectable cancer to radical surgery (p1450–1451).
+> Current practice (not the book): perioperative FLOT improved overall survival over chemoradiation in locally advanced esophageal adenocarcinoma (ESOPEC). Chemoradiation remains standard for squamous carcinoma. Adjuvant nivolumab improves disease-free survival when residual tumor remains.
 
-> Current practice (not the book): For fit patients with advanced biliary tract cancer, adding a checkpoint inhibitor to gemcitabine–cisplatin is an established first-line approach: durvalumab (TOPAZ-1, median overall survival 12.8 vs 11.5 months) or pembrolizumab (KEYNOTE-966, 12.7 vs 10.9 months, hazard ratio 0.83) — Harrison 22e, p. 668; [Kelley et al., Lancet 2023](https://pubmed.ncbi.nlm.nih.gov/37075781/).
+### Biliary tract cancers
 
-Anal squamous cell carcinoma is among the least common but most treatable gastrointestinal cancers. Risk factors include female sex, human papillomavirus (HPV) infection, number of sexual partners, genital warts, smoking, receptive anal intercourse, HIV and other chronic immunosuppression; HPV-related risk rises with age, and the incidence rise is more pronounced at 65 or older, while 5-year survival does not differ by sex or age (p1451).
+Gallbladder cancer and cholangiocarcinoma rise in incidence with age while presenting similarly to younger patients. Endoscopic retrograde cholangiopancreatography (ERCP) is safe even at age **90 or older**. In 126 such patients, morbidity was 2.5% and mortality was 0.7%.
 
-For localized anal carcinoma the treatment described is usually sphincter conserving: fluorouracil and mitomycin with radiation. The chapter reports that **60–73%** were free of both recurrence and colostomy at **4 years**. This combined endpoint matters to someone weighing the consequences for daily function. In women aged **65 years or older**, radiation therapy for anal cancer can lead to a **threefold** increased risk of pelvic fracture—higher than radiation for cervical or rectal cancer—so the book advises regular bone densitometry screening and bisphosphonate therapy for older women treated with anal chemoradiotherapy. For metastatic disease the aim changes to systemic control. Carboplatin with paclitaxel is among the regimens discussed, and the book says PD-1 checkpoint inhibitors may represent viable options; the chapter cautions against assuming precise efficacy in the very old when the study population did not include them (p1451).
+Resection is curative for localized disease, followed by 6 months of adjuvant capecitabine. Gemcitabine-based regimens palliate advanced disease, causing greater hematologic toxicity in older combination cohorts. For previously treated cholangiocarcinoma, **pemigatinib** targets fibroblast growth factor receptor 2 (FGFR2) fusions. Ivosidenib targets isocitrate dehydrogenase 1 (IDH1) mutations, though neither was tested specifically in older adults.
 
-> Current practice (not the book): metastatic anal cancer may respond well to carboplatin and paclitaxel; PD-1 antibodies have limited activity in metastatic disease — Harrison 22e, p. 659.
+> Current practice (not the book): for fit advanced biliary tract cancer, add durvalumab or pembrolizumab to first-line gemcitabine–cisplatin. Median overall survival reached 12.8 versus 11.5 months with durvalumab and 12.7 versus 10.9 months with pembrolizumab.
+
+### Anal squamous cell carcinoma
+
+HPV-related anal squamous cell carcinoma incidence rises steeply at age **65 or older**. Five-year survival is independent of age or sex. Key risk factors include:
+
+- female sex and human papillomavirus (HPV)
+- multiple sexual partners or genital warts
+- receptive anal intercourse
+- smoking
+- human immunodeficiency virus (HIV) or immunosuppression
+
+Sphincter-sparing fluorouracil, mitomycin, and radiation yields 60%–73% recurrence-free, colostomy-free survival at 4 years. In women aged 65 or older, anal pelvic radiation increases pelvic fracture risk **threefold**. Perform regular bone densitometry and start bisphosphonate therapy.
+
+> Current practice (not the book): metastatic anal cancer may respond well to carboplatin and paclitaxel. PD-1 checkpoint inhibitors have limited activity.
+
+<p class="section-sources">Sources: <a href="?chapter=92#p1449">Hazzard pp. 1449–1451</a>; Harrison 22e, pp. 644, 659, 668; <a href="https://pubmed.ncbi.nlm.nih.gov/37075781/">Kelley et al., Lancet 2023</a>.</p>
 
 ## What sequencing can change
 
-A personal or family history of pancreatic cancer may justify a panel including BRCA genes even without a family history of breast or ovarian cancer. In colorectal cancer, germline testing can address inherited susceptibility; inherited-cancer panels may include APC, BMPR1A, EPCAM, MLH1, MSH2, MSH6, MUTYH, PMS2, PTEN, SMAD4, STK11, TP53, BLM, CHEK2, GALNT12, GREM1, POLD1 and POLE. Profiling the established tumor can answer a different question: whether a molecular feature predicts benefit from a treatment or carries prognostic information. Microsatellite instability-high status often correlates with better survival and BRAF mutation with worse survival, regardless of age. The same patient may need discussion of both, but a family-risk conclusion cannot be inferred simply from a tumor response (p1451–1452).
+A personal or family history of pancreatic cancer justifies germline panel testing including *BRCA* genes. Testing applies even without a family history of **breast or ovarian cancer**.
 
-Use the molecular result alongside the clinical decision it is intended to inform. An apparent target may open a trial or suggest an option for later treatment. It does not by itself determine that a patient with limited reserve will benefit more from that option than from symptom control. The chapter leaves important practical questions open, including the optimal time to profile disease and whether to sample primary tumor, metastatic tissue or circulating tumor material. Those uncertainties belong in a treatment discussion, particularly where evidence from older patients is sparse (p1451–1452).
+In CRC, inherited susceptibility panels test genes linked to polyposis, Lynch syndrome, and familial risk. Panels commonly include:
+
+- mismatch-repair and *EPCAM* genes: *MLH1*, *MSH2*, *MSH6*, *PMS2*, *EPCAM*
+- polyposis and hamartomatous genes: *APC*, *MUTYH*, *BMPR1A*, *PTEN*, *SMAD4*, *STK11*, *GREM1*
+- DNA-repair and other genes: *TP53*, *BLM*, *CHEK2*, *GALNT12*, *POLD1*, *POLE*
+
+Somatic tumor profiling answers a different question by predicting treatment response or prognosis. For example, **MSI-H status** predicts better survival and *BRAF* mutation predicts worse survival regardless of age. Never infer familial risk solely from tumor profiling.
+
+Pair every molecular result with physiological reserve and treatment goals. An actionable target does not guarantee net benefit over **symptom-focused care** in frail patients. Optimal profiling timing remains uncertain, especially where older-adult evidence is sparse. Choice among primary tumor, metastatic biopsy, or circulating tumor DNA is also unsettled.
+
+<p class="section-sources">Sources: <a href="?chapter=92#p1451">Hazzard pp. 1451–1452</a>.</p>
+
+## Book quirks
+
+- Key Clinical Point 5 (p. 1436) states that laparoscopic colectomy has lower mortality, whereas the chapter text on p. 1440 reports lower overall morbidity (17.6% vs 37.3%).
+- On p. 1439, the sensitivities of multitarget stool DNA and fecal immunochemical testing (FIT) are printed swapped; stool DNA is the more sensitive test (92.3% vs 73.8% for cancer).
+- On p. 1439, colonoscopy completion rates of 78%–86% (age 70 or older) and 52%–95% (age 80 or older) are misprinted as incomplete colonoscopy rates.
+- On p. 1442, the text states that neoadjuvant rectal regimens have potential to 'reduce toxicity and DFS' (meaning improve disease-free survival).
+- On pp. 1444–1445, grade 3 or higher treatment-related adverse event rates in KEYNOTE-177 are printed in reverse order; the trial reported 22% with pembrolizumab versus 66% with chemotherapy.
+- On p. 1447, the middle age subgroup in the pooled advanced gastric cancer analysis (78 patients aged 75–79) is misprinted as '75–74'.
 
 ## Key numbers
 
-**Epidemiology and diagnosis**
+### What the exam asked
 
-- Older adults are underrepresented in treatment trials; consider function, comorbidity, toxicity and social support, and refer early for oncology input. (p1435)
-<a id="p1437"></a>
-- Older adults appear to have more right-sided CRC (colorectal cancer), obstruction and perforation; stage distribution is similar to younger adults. Men treated with curative radiotherapy for localized prostate cancer have a reported **70% higher risk** of cancer in the previously irradiated bowel (pp1437–1438). *Asked June 2026, June 2025.*
-- Of the proposed chemopreventive agents for colorectal neoplasia, aspirin has been the most widely studied; its regular use appears to confer a significant risk reduction (**relative risk 0.56–0.68**) (p1438).
-- Individualize CRC screening; stopping may be reasonable when life expectancy is shorter than the **5-10 years** for polyp-to-cancer progression. (p1440)
-- Israel’s population screening program offers average-risk adults **annual fecal occult blood testing at ages 50–74**. Refer a positive test for colonoscopy. [Israel MoH](https://www.gov.il/BlobFolder/policy/mr12-2014/he/files_circulars_mr_mr12_2014.pdf#page=2)
+- **2026:** Curative pelvic radiation for localized prostate cancer increases colorectal cancer risk in irradiated bowel.
+- **2025:** Older adults more often present with right-sided colon cancer and perforation or obstruction.
+- **2024:** In selected older HCC patients, transarterial chemoembolization matches younger survival and complication rates.
+- **2023:** For refractory pain from pancreatic carcinoma, celiac plexus block provides effective palliation.
+- **2021:** Esophageal adenocarcinoma arises from chronic reflux esophagitis via Barrett esophagus, unlike squamous carcinoma.
 
-**Management**
+| Number | What it means | Asked? |
+| :--- | :--- | :--- |
+| +70% | CRC risk increase in irradiated bowel after prostate radiation | 2026 |
+| >=80 years | Nearly one-third of all CRC cases diagnosed at this age | 2025 |
+| 68 / 72 years | Median age at CRC diagnosis in men (68) and women (72) | 2025 |
+| 70 years | Median age at pancreatic cancer presentation | 2023 |
+| 6% / 45% | Pancreatic resection mortality (6%) and major morbidity (45%) over age 70 | 2023 |
+| 0.4–0.5%/year | Annual progression rate from Barrett esophagus to esophageal adenocarcinoma | 2021 |
+| 5–10 years | Adenoma-to-carcinoma lag; skip CRC screening if life expectancy shorter | — |
+| 50–74 years | Average-risk annual FIT CRC screening range; colonoscopy if positive | — |
+| >=12 lymph nodes | Minimum nodes examined in colon resection to avoid understaging | — |
+| 3 vs 6 months | Stage III colon adjuvant chemotherapy duration; weigh oxaliplatin neuropathy | — |
+| >=65 years | Women receiving anal chemoradiation face threefold pelvic fracture risk | — |
+| ~10% | Pancreatic cancer patients carrying germline variant; offer genetic testing | — |
+| <=3 cm | Small HCC; resection and ablation match 5-year survival (74.6% vs 70.4%) | — |
+| 7.1% vs 2.3% | Bevacizumab arterial thrombosis rate >=65 years (17.9% if prior thrombosis) | — |
+| 16.5 vs 8.2 mo | Pembrolizumab vs chemo PFS in MSI-H CRC (22% vs 66% toxicity) | — |
+| 300 mg twice daily | Olaparib maintenance after >=16 weeks platinum in BRCA-mutated pancreatic cancer | — |
 
-- Localized colon cancer: resection; adequate nodal evaluation examines at least **12 nodes**. Higher-volume hospitals had lower operative mortality in cited older cohorts. (p1440)
-- Resected stage III colon cancer: adjuvant fluoropyrimidines benefit older adults, whereas the added benefit of oxaliplatin is less certain in older subgroups and oxaliplatin-induced peripheral neuropathy may increase the risk of falls and limit functional status in some older adults. Base the decision on fitness and comorbidities (p1441).
-<a id="p1445"></a>
-- Pancreatic cancer: avoid assigning a poor prognosis without accurate pathological diagnosis; resection is potentially curative and can be safe in carefully selected older adults. (p1445)
-<a id="p1446"></a>
-- Gastric cancer: gastrectomy is the curative treatment described; most, but not all, studies suggest similar perioperative risk across age groups. (p1446)
-<a id="p1448"></a>
-- Liver-confined HCC (hepatocellular carcinoma): resection, transplantation, ablation or locoregional treatments may be options; geriatric assessment helps selection (p1448).
-- In a retrospective multicenter Italian Liver Cancer Group cohort, survival after surgical resection of HCC in adults aged 70 or older appeared like that of younger adults (52 vs 47 months); the book states that surgical resection of liver tumors is well tolerated in older adults, so age alone does not rule out surgery (p1448).
-<a id="p1449"></a>
-- Esophageal surgery evidence is mixed: most, but not all, studies suggest age alone is not limiting; assess fitness and cardiopulmonary risk. For Barrett-associated adenocarcinoma, evidence on whether incidence increases with advanced age is conflicting (p1449).
-- Barrett esophagus with high-grade dysplasia is a preneoplastic lesion (<a href="?chapter=85#p1324">Ch 85 p1324</a>). There is no evidence that long-term proton pump inhibitor (PPI) therapy increases the risk of neoplastic degeneration in Barrett esophagus; in a meta-analysis of observational studies, long-term PPI use was associated with a decreased risk of esophageal adenocarcinoma and/or high-grade dysplasia in Barrett esophagus (<a href="?chapter=85#p1322">Ch 85 p1322</a>).
-
-**Drugs and supportive care**
-
-- Olaparib **300 mg twice daily**: in the POLO (Pancreas Cancer Olaparib Ongoing) maintenance trial for germline breast cancer susceptibility gene (BRCA)-mutated metastatic pancreatic cancer without progression after at least **16 weeks** of continuous first-line platinum chemotherapy, olaparib improved progression-free survival, but neither interim overall survival (p1446) nor final overall survival (**19.0 months** with olaparib versus **19.2 months** with placebo, hazard ratio **0.83**, P = 0.35; [Kindler et al., JCO 2022](https://pubmed.ncbi.nlm.nih.gov/35834777/)) differed significantly.
-- Gemcitabine: liver-enzyme elevation, rarely hemolytic uremic syndrome; FOLFIRINOX (folinic acid, 5-fluorouracil, irinotecan, and oxaliplatin): febrile neutropenia and sensory neuropathy are among its toxicities. (p1445) Gemcitabine is also myelosuppressive, so cytopenias are not exclusive to FOLFIRINOX (Harrison 22e, Table 78-5, p562).
-- Pancreatic palliation may include biliary drainage or stenting for obstruction, microencapsulated lipase for pancreatic insufficiency, and celiac plexus neurolysis for pain (p1446). *Asked June 2023.*
-
-**Exam traps**
-
-- Poorer overall survival can reflect noncancer deaths; do not equate it automatically with worse cancer-specific survival. (p1438)
-- Sigmoidoscopy can miss proximal tumors, which are more common in older adults. (p1439)
+<p class="section-sources">Sources: <a href="?chapter=92#p1435">Hazzard pp. 1435–1452</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e43d0fa9a584161a9b6e8a68,mcq-f9ddad4ce7003ed68fcf7bd8,mcq-20e54ddaf7f4529fefdbae47,mcq-f9a24fcda06002dc5dd9baca,mcq-7edac86c45eaf0d742915980">Asked 5x · 2026, 2025, 2024, 2023, 2021</a></p>
 
 ## Test yourself
 
@@ -188,32 +315,92 @@ Use the molecular result alongside the clinical decision it is intended to infor
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-7edac86c45eaf0d742915980"><span>December 2021 Q67</span> Risk factors for esophageal adenocarcinoma</a> <a class="study-source-link" href="?chapter=92#p1449" aria-label="8e teaching passage, p1449">p1449</a></p>
 
-<details class="study-self-check" data-check-key="92s:recall-1"><summary>Why are age-specific cancer treatment estimates uncertain?</summary>Older adults are underrepresented in trials; function, comorbidities, treatment toxicity and social support must be considered when applying the evidence. (p1435)</details>
+<details class="study-self-check" data-check-key="92s:recall-1"><summary>Why are age-specific cancer treatment estimates uncertain?</summary>
 
-<details class="study-self-check" data-check-key="92s:recall-2"><summary>What CRC presentation differences are described in older adults?</summary>More right-sided tumors, obstruction and perforation, with a greater likelihood of acute presentation; stage distribution is similar to younger adults. (p1437)</details>
+<strong>Older adults are underrepresented in trials</strong>; function, comorbidities, treatment toxicity, and social support must guide applying evidence. (p1435)
 
-<details class="study-self-check" data-check-key="92s:recall-3"><summary>Why can overall and cancer-specific survival tell different stories?</summary>Comorbid diseases account for substantial mortality; some investigators found age-related overall-survival differences were no longer significant after excluding noncancer deaths. (p1438)</details>
+</details>
 
-<details class="study-self-check" data-check-key="92s:recall-4"><summary>What limitation of sigmoidoscopy matters particularly in older adults?</summary>It misses proximal tumors beyond its reach, and older adults are more likely to have proximal neoplasia. (p1439)</details>
+<details class="study-self-check" data-check-key="92s:recall-2"><summary>What CRC presentation differences are described in older adults?</summary>
 
-<details class="study-self-check" data-check-key="92s:recall-5"><summary>What time horizon helps frame stopping CRC screening?</summary>Stopping may be reasonable when life expectancy is shorter than the <strong>5-10 years</strong> for a polyp to progress to cancer. (p1440)</details>
+<strong>More right-sided tumors, obstruction, perforation, and acute presentations</strong>; stage distribution remains similar to younger adults. (p1437)
 
-<details class="study-self-check" data-check-key="92s:recall-6"><summary>What minimum lymph-node count defines adequate evaluation in the CRC surgical analysis?</summary>At least <strong>12 lymph nodes</strong>; inadequate evaluation correlated with inferior survival. (p1440)</details>
+</details>
 
-<details class="study-self-check" data-check-key="92s:recall-7"><summary>Is oxaliplatin's adjuvant survival benefit established equally in all older adults?</summary>No. Older-subgroup findings are mixed, with several showing no added survival advantage; it can be considered for fit adults with minimal comorbidity. (p1441)</details>
+<details class="study-self-check" data-check-key="92s:recall-3"><summary>Why can overall and cancer-specific survival tell different stories?</summary>
 
-<details class="study-self-check" data-check-key="92s:recall-8"><summary>Which oxaliplatin toxicity can undermine function and increase falls?</summary>Peripheral neuropathy. (p1441)</details>
+<strong>Comorbidities cause substantial noncancer mortality</strong>; excluding noncancer deaths abolished age-related overall-survival differences in some studies. (p1438)
 
-<details class="study-self-check" data-check-key="92s:recall-9"><summary>What pancreatic-cancer diagnostic shortcut can incorrectly assign a poor prognosis?</summary>Omitting accurate tissue confirmation to spare diagnostic discomfort; older patients receive pathological confirmation less frequently and may be misdiagnosed. (p1445)</details>
+</details>
 
-<details class="study-self-check" data-check-key="92s:recall-10"><summary>What is the potentially curative treatment for localized pancreatic cancer?</summary>Surgical resection; it can be safe in carefully selected older adults. (p1445)</details>
+<details class="study-self-check" data-check-key="92s:recall-4"><summary>What limitation of sigmoidoscopy matters particularly in older adults?</summary>
 
-<details class="study-self-check" data-check-key="92s:recall-11"><summary>Which rare serious toxicity is described for gemcitabine?</summary>Hemolytic uremic syndrome; liver-enzyme elevations are also described. (p1445)</details>
+<strong>It misses proximal tumors beyond its reach</strong>, because older adults are more likely to have proximal neoplasia. (p1439)
 
-<details class="study-self-check" data-check-key="92s:recall-12"><summary>Which patients received olaparib maintenance in POLO, and at what dose?</summary>Patients with germline BRCA-mutated metastatic pancreatic adenocarcinoma without progression after at least <strong>16 weeks</strong> of continuous first-line platinum-based chemotherapy; olaparib <strong>300 mg twice daily</strong>. (p1446)</details>
+</details>
 
-<details class="study-self-check" data-check-key="92s:recall-13"><summary>Did POLO's progression-free benefit establish an overall-survival benefit in its interim analysis?</summary>No. Progression-free survival improved, while interim overall survival did not differ. (p1446)</details>
+<details class="study-self-check" data-check-key="92s:recall-5"><summary>What time horizon helps frame stopping CRC screening?</summary>
 
-<details class="study-self-check" data-check-key="92s:recall-14"><summary>What symptom-directed interventions are described for pancreatic cancer?</summary>Biliary stents or percutaneous drainage for obstruction, microencapsulated lipase for pancreatic insufficiency, and possible celiac plexus neurolysis for pain. (p1446)</details>
+<strong>5-10 years</strong>; stopping screening may be reasonable when life expectancy is shorter than polyp-to-cancer progression. (p1440)
 
-<details class="study-self-check" data-check-key="92s:recall-15"><summary>Does the chapter describe age as an absolute exclusion from esophageal surgery?</summary>No. Most, but not all, studies suggest age is not limiting; the evidence includes contradictory morbidity and mortality findings, so assess individual fitness and comorbidities. (p1449)</details>
+</details>
+
+<details class="study-self-check" data-check-key="92s:recall-6"><summary>What minimum lymph-node count defines adequate evaluation in the CRC surgical analysis?</summary>
+
+<strong>At least 12 lymph nodes</strong>; inadequate nodal evaluation correlated with inferior survival. (p1440)
+
+</details>
+
+<details class="study-self-check" data-check-key="92s:recall-7"><summary>Is oxaliplatin's adjuvant survival benefit established equally in all older adults?</summary>
+
+<strong>No; subgroup findings are mixed</strong>, several showing no added survival advantage; consider it in fit adults with minimal comorbidity. (p1441)
+
+</details>
+
+<details class="study-self-check" data-check-key="92s:recall-8"><summary>Which oxaliplatin toxicity can undermine function and increase falls?</summary>
+
+<strong>Peripheral neuropathy</strong>, which impairs sensory function and stability in older adults, undermining function and increasing falls. (p1441)
+
+</details>
+
+<details class="study-self-check" data-check-key="92s:recall-9"><summary>What pancreatic-cancer diagnostic shortcut can incorrectly assign a poor prognosis?</summary>
+
+<strong>Omitting accurate tissue confirmation</strong> to spare discomfort; older patients undergo pathological confirmation less often and risk misdiagnosis. (p1445)
+
+</details>
+
+<details class="study-self-check" data-check-key="92s:recall-10"><summary>What is the potentially curative treatment for localized pancreatic cancer?</summary>
+
+<strong>Surgical resection</strong>, which can be performed safely in carefully selected older adults. (p1445)
+
+</details>
+
+<details class="study-self-check" data-check-key="92s:recall-11"><summary>Which rare serious toxicity is described for gemcitabine?</summary>
+
+<strong>Hemolytic uremic syndrome</strong>; liver-enzyme elevations can also occur during gemcitabine therapy. (p1445)
+
+</details>
+
+<details class="study-self-check" data-check-key="92s:recall-12"><summary>Which patients received olaparib maintenance in POLO, and at what dose?</summary>
+
+<strong>Olaparib 300 mg twice daily</strong> in germline BRCA-mutated metastatic pancreatic adenocarcinoma without progression after at least 16 weeks of continuous first-line platinum-based chemotherapy. (p1446)
+
+</details>
+
+<details class="study-self-check" data-check-key="92s:recall-13"><summary>Did POLO's progression-free benefit establish an overall-survival benefit in its interim analysis?</summary>
+
+<strong>No</strong>; progression-free survival improved in POLO, whereas interim overall survival did not differ. (p1446)
+
+</details>
+
+<details class="study-self-check" data-check-key="92s:recall-14"><summary>What symptom-directed interventions are described for pancreatic cancer?</summary>
+
+<strong>Biliary stents or percutaneous drainage, microencapsulated lipase, and possible celiac plexus neurolysis</strong> treat obstruction, pancreatic insufficiency, and pain. (p1446)
+
+</details>
+
+<details class="study-self-check" data-check-key="92s:recall-15"><summary>Does the chapter describe age as an absolute exclusion from esophageal surgery?</summary>
+
+<strong>No</strong>; most, though not all, studies find age nonlimiting despite conflicting morbidity and mortality data, so assess individual fitness and comorbidities. (p1449)
+
+</details>
