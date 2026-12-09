@@ -464,10 +464,16 @@ function presentChapter(copy,chapter,title,options={}){
     while(walk.nextNode()&&left>0){const n=walk.currentNode,len=Math.min(left,n.length);pieces.push([n,len]);left-=len;}
     for(const [n,len] of pieces){if(len<n.length)n.splitText(len);const span=document.createElement('span');span.className='book-heading-prefix';n.before(span);span.append(n);}
   }
-  if(!nativeLaw&&original.slice(prefix.length).toLowerCase()!==title.toLowerCase()){
+   if(!nativeLaw&&original.slice(prefix.length).toLowerCase()!==title.toLowerCase()){
     const prior=document.createElement('span'),full=document.createElement('span');prior.className='book-heading-prior';
     prior.append(...h1.childNodes);full.dataset.readerMetadata='canonical-title';full.textContent=title;h1.append(prior,full);
-  }
+   }
+   if(base==='law'){
+     const subtitle=document.createElement('span'),display=document.createElement('span');
+     subtitle.className='law-title-subtitle';subtitle.dir='auto';subtitle.append(...h1.childNodes);
+     display.textContent='Israeli law';display.dir='ltr';display.lang='en';display.dataset.readerMetadata='canonical-title';
+     h1.append(display,subtitle);
+   }
   h1.classList.add('chapter-canonical-title');
   let prevHeadingLevel=1;
   for(const heading of copy.querySelectorAll('h1,h2,h3,h4,h5,h6')){

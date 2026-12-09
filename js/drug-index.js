@@ -199,7 +199,10 @@ window.HazzardDrugs = (() => {
         paintList();
         group.append(list);
         if (canPreview) {
-          const moreLabel = () => { toggleBtn.textContent = expanded ? 'Fewer' : 'All ' + passages.length; toggleBtn.setAttribute('aria-label', expanded ? 'Show fewer book passages' : 'Show all ' + passages.length + ' book passages'); };
+          const moreLabel = () => {
+            const source=heading.toLowerCase();
+            toggleBtn.textContent=expanded?'Show fewer '+source:'Show all '+passages.length+' '+source;
+          };
           const toggleBtn = el('button', '', 'drug-more-passages');
           toggleBtn.type = 'button'; moreLabel();
           toggleBtn.setAttribute('aria-expanded', String(expanded));
@@ -220,8 +223,8 @@ window.HazzardDrugs = (() => {
       else {
         const list = el('ul');
         for (const q of entry.questions) {
-          const row = el('li'), link = el('a', q.sitting&&q.number?HazzardEvidence.label(q):(q.label||'Practice question'));
-          link.href = HazzardEvidence.questionURL(q.id); row.append(link);
+           const row = el('li'), link = el('a', q.sitting&&q.number?HazzardEvidence.label(q):(q.label||'Practice question'));
+           link.href = HazzardEvidence.questionURL(q.id);link.dataset.standaloneLink=''; row.append(link);
           list.append(row);
         }
         questions.append(list);
@@ -265,7 +268,7 @@ window.HazzardDrugs = (() => {
       function brandRows(brands){
         const list=el('ul');
         for(const brand of brands){
-          const row=el('li'),link=el('a',brand.name);link.href=brand.sourceUrl;if(/^https?:\/\//i.test(brand.sourceUrl||'')){link.target='_blank';link.rel='noopener noreferrer';}
+           const row=el('li'),link=el('a',brand.name);link.dataset.standaloneLink='';link.href=brand.sourceUrl;if(/^https?:\/\//i.test(brand.sourceUrl||'')){link.target='_blank';link.rel='noopener noreferrer';}
           if(brand.hebrewName)link.append(' ·\u00a0',el('bdi',brand.hebrewName)); // the dot never ends a line on its own
           row.append(link);
           if(brand.registrations?.length>1){
@@ -273,7 +276,7 @@ window.HazzardDrugs = (() => {
             details.append(el('summary','Registrations ('+brand.registrations.length+')'),registrations);
             for(const reg of brand.registrations){
               const li=el('li'),source=el('a',[reg.registrationNumber,reg.form,...reg.routes].filter(Boolean).join(' · '));
-              source.href=reg.sourceUrl;if(/^https?:\/\//i.test(reg.sourceUrl||'')){source.target='_blank';source.rel='noopener noreferrer';}li.append(source);registrations.append(li);
+               source.dataset.standaloneLink='';source.href=reg.sourceUrl;if(/^https?:\/\//i.test(reg.sourceUrl||'')){source.target='_blank';source.rel='noopener noreferrer';}li.append(source);registrations.append(li);
             }
             row.append(details);
           }

@@ -56,7 +56,7 @@ button.tip:active{background:var(--tint)}
 #mcqViewport .mcq-citations>:is(p,div){margin:2px 0}
 #mcqViewport .mcq-citations .mcq-source-row{display:block}
 /* Links in the line are plain coloured text; the padding gives each a 32 px tap box without moving the line. */
-#mcqViewport :is(.mcq-ref-bar,.mcq-citations) a[href]{display:inline!important;min-inline-size:0!important;min-block-size:0!important;padding:10px 1px;margin:0;border:0;background:none;color:var(--accent);font:inherit;text-decoration:none;vertical-align:baseline}
+#mcqViewport :is(.mcq-ref-bar,.mcq-citations) a[href]:not(.answer-sources a){display:inline!important;min-inline-size:0!important;min-block-size:0!important;padding:10px 1px;margin:0;border:0;background:none;color:var(--accent);font:inherit;text-decoration:none;vertical-align:baseline}
 #mcqViewport :is(.mcq-ref-bar,.mcq-citations) a.mcq-ref-study{font-weight:600}
 #mcqViewport .mcq-ref-links{white-space:normal}
 #mcqViewport .mcq-citations .law-question-links{display:flex;flex-wrap:wrap;gap:0 12px;margin:0;font:inherit}
@@ -355,11 +355,6 @@ html body #copy#copy .revision-switch>[aria-current],html body.revision-focus #c
 #drugKind button{min-block-size:var(--tap-min)!important;min-inline-size:var(--tap-min)!important;min-height:0;min-width:0}
 
 /* ---------- Inline unplaced saved-highlights notice ---------- */
-#reader .unplaced-inline-notice{display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;margin:0 0 8px;padding:4px 0;border-block-end:1px solid var(--rule);color:var(--muted);font:var(--secondary-weight,400) var(--chrome)/1.4 var(--ui)}
-#reader .unplaced-inline-notice .unplaced-inline-text{flex:1 1 12rem;min-inline-size:0}
-#reader .unplaced-inline-notice button{min-block-size:var(--tap-min)!important;min-inline-size:var(--tap-min)!important;min-height:0;min-width:0;margin:0;padding:0 2px;border:0;border-radius:0;background:transparent;font:600 var(--chrome)/1.3 var(--ui)}
-#reader .unplaced-inline-notice .unplaced-inline-action{color:var(--accent)}
-#reader .unplaced-inline-notice .unplaced-inline-dismiss{color:var(--muted);font-size:var(--type-body);line-height:1}
 
 /* ---------- Weak concepts, Mistake cards & Start today ---------- */
 #mcqViewport .weak-concepts-page{display:grid;gap:8px;min-inline-size:0}
@@ -389,7 +384,7 @@ html body #copy#copy .revision-switch>[aria-current],html body.revision-focus #c
 #mcqViewport .mistake-trap p{margin:0;font:400 var(--chrome-strong)/1.45 var(--reading);overflow-wrap:anywhere}
 #mcqViewport .mistake-foot{margin:8px 0 0;padding-block-start:7px;border-block-start:1px solid var(--rule);display:grid;gap:2px;font:var(--secondary-weight,400) var(--chrome)/1.35 var(--ui);color:var(--muted)}
 #mcqViewport .mistake-foot-passages,#mcqViewport .mistake-foot-questions,#mcqViewport .mistake-redo-row{margin:0}
-#mcqViewport .mistake-foot a{--control-hit-height:24px;display:inline-flex;align-items:center;min-inline-size:0!important;min-height:0;padding:2px 0;border:0;color:var(--accent);font:400 var(--chrome)/1.35 var(--ui);text-decoration:none;overflow-wrap:anywhere}
+#mcqViewport .mistake-foot a{--control-hit-height:44px;display:inline-flex;align-items:center;min-block-size:44px!important;min-height:44px;padding:2px 0;border:0;color:var(--accent);font:400 max(13px,var(--chrome))/1.35 var(--ui);text-decoration:none;overflow-wrap:anywhere}
 #mcqViewport .mistake-redo-row a.mistake-redo-link{font:600 var(--chrome-strong)/1.3 var(--ui)}
 #mcqViewport .today-mistake-line{margin:8px 0 0;color:var(--muted);font:var(--secondary-weight,400) var(--chrome-strong)/1.4 var(--ui)}
 #mcqViewport .today-mistake-line a{display:inline-flex;align-items:center;min-inline-size:0!important;min-block-size:var(--tap-min)!important;color:var(--accent);font-weight:600;text-decoration:none}
