@@ -345,7 +345,7 @@ The [2014 AGS position statement](https://pubmed.ncbi.nlm.nih.gov/25039796/) rea
 
 AGS Choosing Wisely Recommendation 8 advises against prescription appetite stimulants or high-calorie supplements for anorexia or cachexia. High-calorie supplements raise weight without improving QOL, mood, function, or survival. Care should instead focus on feeding assistance and patient goals.
 
-**Megestrol acetate** adds minimal weight while raising thrombosis, fluid retention, and mortality. Only 1 in 12 gains weight, while 1 in 23 dies; avoid it with cyproheptadine under Beers Criteria. Mirtazapine may improve appetite when treating depression, but it lacks evidence for weight gain without depression.
+**Megestrol acetate** adds minimal weight while raising thrombosis, fluid retention, and mortality. In the Choosing Wisely Cochrane meta-analysis versus placebo (mainly cancer/AIDS trials), it yielded one additional patient with weight gain per 12 treated (NNT 12) and one additional death per 23 treated (NNH 23); avoid it with cyproheptadine under Beers Criteria. Mirtazapine may improve appetite when treating depression, but it lacks evidence for weight gain without depression.
 
 <p class="section-sources">Sources: <a href="?chapter=31#p451">Hazzard p. 451</a>; p. 444; Ch. 30 (p. 431); Harrison 22e (p. 296); <a href="https://doi.org/10.1111/jgs.12226">AGS Choosing Wisely Recommendations 1 &amp; 8</a> (2013, 2014); <a href="https://pubmed.ncbi.nlm.nih.gov/25039796/">AGS Position Statement</a> (2014); Mitchell (<em>N Engl J Med</em> 2015); Davies et al. (Cochrane 2021); ESPEN Geriatrics Guidelines (2020, 2022).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-caa086c8705cdeb3606c5536,mcq-0763892c4fe5cc16609cece1">Asked 2x · 2025, 2020</a></p>
@@ -375,7 +375,7 @@ AGS Choosing Wisely Recommendation 8 advises against prescription appetite stimu
 | Levels 0–7 | IDDSI diet scale: drinks 0–4, foods 3–7 | — |
 | 5–8 weeks | Swallowing rehab (expiratory 5, head-lift 6, tongue 8) | — |
 | Up to 20% | Aspiration rate on home enteral tube feeding | — |
-| 1 in 12 vs 1 in 23 | Megestrol acetate weight gain vs death (NNT vs NNH) | — |
+| NNT 12 vs NNH 23 | Megestrol acetate vs placebo (Choosing Wisely / Cochrane): 1 additional patient gains weight per 12 treated vs 1 additional death per 23 treated | — |
 | 85% / 50% | Anti-AChR sensitivity in generalized vs ocular myasthenia gravis | — |
 | >10% at 3 Hz | MG repetitive stimulation decrement (hold AChEI 12–24 hours) | — |
 | 2 mm in 2 min | MG ice-pack test positive lid elevation threshold | — |
