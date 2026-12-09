@@ -197,7 +197,27 @@ body #mcqViewport .mcq-option-row.is-crossed .mcq-mixed {text-decoration:line-th
 body #mcqViewport .mcq-option-row:has(.correct) {background:color-mix(in srgb,#22995f 16%,var(--surface))!important}
 body #mcqViewport .mcq-option-row:has(.wrong) {background:color-mix(in srgb,#d95454 16%,var(--surface))!important}
 .option-feedback {text-align:left;font:600 max(13px,.78em)/1.25 var(--ui);color:var(--ink)}
-.mcq-option-body:has(>.mcq-mixed[lang=he])>.option-feedback {text-align:right}
+.mcq-option-body:has(>.mcq-mixed[lang=he])>.option-feedback,
+.mcq-options[dir=rtl] .mcq-option :is(.mcq-mixed,.option-feedback) {text-align:right}
+#mcqViewport .mcq-page>.mcq-docked-actions {
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;
+}
+#mcqViewport .mcq-page>.mcq-docked-actions:has(>[data-sim=flag]) {
+  grid-template-columns:repeat(2,minmax(0,1fr)) 44px;
+}
+#mcqViewport .mcq-docked-actions>button:is([data-mcq=prev],[data-mcq=next],[data-sim=prev],[data-sim=next],[data-sim=submit]) {
+  min-height:48px;padding-inline:8px;margin:0;border:1px solid var(--control);border-radius:8px;
+  background:var(--surface);color:var(--accent);font:600 var(--type-label)/1.25 var(--ui);
+}
+#mcqViewport .mcq-docked-actions>button:is([data-mcq=prev],[data-mcq=next])::before {content:none}
+#mcqViewport .mcq-docked-actions>button:disabled {color:var(--muted);opacity:1}
+#mcqViewport .mcq-docked-actions>button:is([data-mcq=next],[data-sim=next]):disabled {background:var(--soft)}
+#mcqViewport .mcq-docked-actions>[data-mcq=next-unanswered] {
+  grid-column:1/-1;justify-self:end;font-size:var(--type-small);
+}
+#mcqViewport .mcq-docked-actions>[data-mcq=next-unanswered]:enabled {color:var(--accent)}
+#mcqViewport .mcq-docked-actions>[data-mcq=next-unanswered]::before {content:none}
+#mcqViewport .mcq-docked-actions>[data-sim=flag] {min-width:0;padding-inline:0;font-size:1.25em}
 body #mcqViewport .question-counter,body #mcqViewport .mcq-question-tools button,
 body #mcqViewport .sim-tools button {border:0!important;background:transparent!important;box-shadow:none!important;color:var(--accent);padding:4px}
 body #mcqViewport :is(.question-topline,.review-session:has(.review-progress)) {
@@ -290,8 +310,6 @@ body #reader #copy .study-current-practice:not([open]) {margin-block:.3em}
   }
   body #panel #notebookChapterList {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;align-items:start}
   #panel #notebookChapterList>details[open]{grid-column:1/-1}
-  #copy.drug-index .drug-directory-layout #drugLetters{max-height:none;display:grid!important;grid-template-columns:repeat(2,1fr);width:64px}
-  #copy.drug-index .drug-directory-layout{grid-template-columns:minmax(0,1fr) 64px}
 }
 @media(min-width:1200px){
   html body.with-section-outline {--reader-outline-width:clamp(180px,var(--preferred-sections,18vw),35vw)}

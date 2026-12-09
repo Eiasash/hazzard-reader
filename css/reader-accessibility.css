@@ -158,7 +158,6 @@ html.browser-text-selection :is(#copy,.mcq-explanation) :is(button,summary) {
   #reader.page,.mcq-explanation { padding-inline:16px; }
   /* The 44px scroll handle sits on the physical right, including on Hebrew rows. */
   #copy .study-question-row:has(.study-source-link),
-  #copy #drugLetters,
   #library #chapterRows .chapter-actions:has(.reading-toggle) {
     margin-right:calc(max(4px, env(safe-area-inset-right, 0px)) + 46px - var(--gutter));
   }
