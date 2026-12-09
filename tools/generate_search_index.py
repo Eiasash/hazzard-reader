@@ -60,19 +60,34 @@ def generate():
         HazzardFlashcards.foldRecall(root,id,{});
         if (id === 'laws' || id === 'articles') await HazzardLawCards.decorate(root, '', {});
         smoothPageMarkers(root);
-        const blocks=searchBlocks(root), ranges=[], kinds={};
+         const blocks=searchBlocks(root), ranges=[], kinds={}, tables=new Map();
         let inTest=false, inNumbers=false;
         for(const [i,block] of blocks.entries()){
           if(block.matches('h1,h2')){
             inTest=/^(?:Test yourself|בדיקה עצמית|בחינה עצמית)$/i.test(searchText(block));
             inNumbers=/^(?:Key numbers|מספרי מפתח)$/i.test(searchText(block));
           }
-          const next=block.nextElementSibling;
+           const next=block.nextElementSibling;
           const caption=next?.matches('table,.table-wrap,figure:has(img[alt^="Table"])') &&
             (block.matches('h2,h3,h4,.book-caption') || block.matches('p:has(>strong:only-child)') &&
              searchText(block)===searchText(block.firstElementChild));
           if(block.matches('.study-question-row:has(a[href*="chapter=bank"])'))kinds[i]='link';
-          else if(block.closest('table')||caption||block.matches('figcaption')&&block.closest('figure')?.querySelector('img[alt^="Table"]'))kinds[i]=caption||block.matches('caption,figcaption')?'table-title':'table';
+           else if(block.closest('table')||caption||block.matches('figcaption')&&block.closest('figure')?.querySelector('img[alt^="Table"]')){
+             kinds[i]=caption||block.matches('caption,figcaption')?'table-title':'table';
+             const table=caption?next:block.closest('table,figure');
+             const image=table.querySelector('img[alt^="Table"]');
+             const title=table.querySelector('caption,figcaption');
+             const number=image?.alt.match(/^Table\s+\d+[-–‑]\w+/i)?.[0]||
+               searchText(title||block).match(/^Table\s+\d+[-–‑]\w+/i)?.[0];
+             const label=(title?searchText(title):'')||image?.alt||'';
+             const record=tables.get(number||table)||{caption:label,anchor:i,blocks:[]};
+             if(caption&&(!record.caption||number&&searchText(block).startsWith(number))){
+               record.caption=searchText(block);
+               record.anchor=i;
+             }
+             record.blocks.push(i);
+             tables.set(number||table,record);
+           }
           else if(block.matches('h1,h2,h3,h4,summary'))kinds[i]='heading';
           else if(inNumbers)kinds[i]='number';
           if(!inTest&&!block.closest('.read-inline-question,details.study-self-check,[data-recall-key]'))continue;
@@ -80,7 +95,7 @@ def generate():
           if(last&&last[1]===i-1)last[1]=i;
           else ranges.push([i,i]);
         }
-        out.push([id, blocks.map(searchText), prompts, pages, ranges, kinds]);
+         out.push([id, blocks.map(searchText), prompts, pages, ranges, kinds,[...tables.values()]]);
       }
       return out;
     }"""
@@ -97,12 +112,12 @@ def generate():
             rows = page.evaluate(javascript, [entries, law_cards, law_layout])
         finally:
             browser.close()
-    sections = {chapter: ranges for chapter, _, _, _, ranges, _ in rows if ranges}
+    sections = {chapter: ranges for chapter, _, _, _, ranges, _, _ in rows if ranges}
     (ROOT / "data/search-sections.json").write_text(
         json.dumps(sections, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
-    publish([row for _,_,prompts,_,_,_ in rows for row in prompts],
-            {chapter: set(pages) for chapter,_,_,pages,_,_ in rows if chapter.isdigit()})
-    rows = [[chapter, blocks, kinds] for chapter, blocks, _, _, _, kinds in rows]
+    publish([row for _,_,prompts,_,_,_,_ in rows for row in prompts],
+            {chapter: set(pages) for chapter,_,_,pages,_,_,_ in rows if chapter.isdigit()})
+    rows = [[chapter, blocks, kinds, tables] for chapter, blocks, _, _, _, kinds, tables in rows]
     output = ROOT / "data/search-index.json"
     text = json.dumps(rows, ensure_ascii=False, separators=(",", ":")) + "\n"
     output.write_text(text, encoding="utf-8", newline="\n")

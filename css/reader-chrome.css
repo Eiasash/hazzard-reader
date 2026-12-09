@@ -144,12 +144,12 @@ body #reader .chapter-nav.reading-finished {
    display:flex;align-items:center;flex-wrap:wrap;gap:5px;
   margin-block:14px 8px;padding-block:8px 2px;
 }
-body #reader .chapter-nav.reading-finished > :is(.reading-test-action,.reading-end-link,.reading-toggle) {
+body #reader .chapter-nav.reading-finished > :is(.reading-end-link,.reading-toggle) {
   display:inline-flex;align-items:center;justify-content:center;gap:5px;width:auto;min-height:44px;
    min-width:0;flex:0 0 auto;margin:0;padding:4px 6px;border-radius:6px;font:600 var(--type-small)/1.25 var(--ui);white-space:nowrap;
 }
 @media(max-width:380px) {
-  body #reader .chapter-nav.reading-finished > :is(.reading-test-action,.reading-end-link,.reading-toggle) {
+  body #reader .chapter-nav.reading-finished > :is(.reading-end-link,.reading-toggle) {
     font-size:13px;padding-inline:5px;
   }
 }
@@ -265,11 +265,10 @@ body #panel [data-pane=notebook] #notebookCurrentPlace:not([hidden]) {
 }
 #notebookCurrentPlaceLabel {overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 #notebookCurrentView {color:var(--muted);font:400 var(--type-small)/1.3 var(--ui)}
-body #panel [data-pane=contents] .reading-bookmark {
+body #panel [data-pane=notebook] .reading-bookmark:not([hidden]) {
   display:inline-flex;align-items:center;justify-content:flex-start;gap:7px;
   width:auto;min-height:44px;padding:4px 8px;color:var(--accent);
 }
-body #panel [data-pane=contents] .reading-bookmark[hidden] {display:none}
 body #panel #notebookChapterList .nb-chapter-summary>.ic {display:none}
 body #panel [data-pane=notebook] #notebookChapterList .nb-chapter {border-block-end:0}
 body #panel [data-pane=notebook] .nb-item[hidden] {display:none!important}
@@ -317,7 +316,7 @@ body #panel [data-pane=notebook] .nb-quote[aria-expanded=true] .nb-quote-text {w
   #weak-spots .weak-topic-row button {border:0;background:transparent;text-align:start;color:var(--ink)}
   #weak-spots .weak-topic-row button[aria-expanded=true]>span {rotate:90deg}
   #weak-spots .weak-topic-row button>small {grid-column:1/-1}
-  #weak-spots .weak-topic-practice,.stats-weak-spots>a {display:inline-flex;align-items:center;min-block-size:44px;font-size:var(--type-label)}
+  #weak-spots .weak-topic-practice {display:inline-flex;align-items:center;min-block-size:44px;font-size:var(--type-label)}
   #weak-spots .weak-topic-actions {display:grid;justify-items:end}
   #weak-spots .weak-restart {display:grid;align-content:center;min-block-size:44px;color:var(--muted);font-size:var(--type-label)}
  #weak-spots .weak-card-list bdi {white-space:normal;overflow-wrap:anywhere}

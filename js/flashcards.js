@@ -334,9 +334,9 @@ window.HazzardFlashcards = (() => {
     article.hidden = !card;
     completion.hidden = !!card;
     for(const button of element('flashcardOrder').children)button.setAttribute('aria-pressed',String(button.dataset.order===session.order));
-     pane.querySelector('.flash-mode>summary').textContent='Mode · '+({all:'All cards',due:'Due cards',missed:'Missed first',mistakes:'Missed only',new:'Learning new'}[session.order]);
+      pane.querySelector('.flash-mode>summary').textContent='Mode · '+({all:'All cards',due:'Due cards',mistakes:'Missed only',new:'Learning new'}[session.order]);
      const missedLine=element('missedFlashcards');
-     missedLine.hidden=daily||!['missed','mistakes'].includes(session.order);
+      missedLine.hidden=daily||session.order!=='mistakes';
      if(!missedLine.hidden){
        const count=session.ids.filter(id=>session.missed?.[id]<3).length;
        missedLine.textContent=count?(session.order==='mistakes'?count+' cards linked to misses':count+' cards linked to misses · rest of deck starts at '+(count+1)):'No cards linked to misses.';
@@ -355,7 +355,7 @@ window.HazzardFlashcards = (() => {
       pane.querySelector('[data-flash-grade="know"]').textContent='Got it · '+(knowDays===0?'done today':knowDays===1?'tomorrow':knowDays+' days');
       pane.querySelector('[data-flash-grade="again"]').textContent='Again · '+(knowDays===0?'done today':'tomorrow');
       const rank = session.missed?.[card.id];
-       const priority = (session.order==='missed'||session.order==='mistakes') && rank != null ? [' · Missed question', ' · Missed topic', ' · Missed chapter'][rank] || ' · Rest of deck' : '';
+        const priority = session.order==='mistakes' && rank != null ? [' · Missed question', ' · Missed topic', ' · Missed chapter'][rank] || '' : '';
       const elective = window.HazzardElectiveChapters?.has(String(card.chapter)) ? ' · Elective (outside P005)' : '';
        element('flashcardCount').textContent = modeLabel + chapterName(card.chapter) + elective + ' · ' + (session.position + 1) + '\u00a0of\u00a0' + session.ids.length + priority;
       question.textContent = card.front;
@@ -451,10 +451,11 @@ window.HazzardFlashcards = (() => {
     const legacyCardLink=cardId&&!order&&!dailyRoute();
     const urlDefault = {
       scope: params.get('scope') || 'all',
-       order: ['all','due','missed','mistakes','new'].includes(order)?order:legacyCardLink?'all':'due',
+       order: ['all','due','mistakes','new'].includes(order)?order:order==='missed'?'mistakes':legacyCardLink?'all':'due',
       cardId
     };
-    const target = requested || history.state?.hazzardFlashcards || urlDefault;
+     let target = requested || history.state?.hazzardFlashcards || urlDefault;
+     if(target.order==='missed')target={scope:target.scope,order:'mistakes',cardId:target.cardId};
     requested = null;
     if (isRequested) lastUndo = null;
     session = null;
@@ -469,7 +470,7 @@ window.HazzardFlashcards = (() => {
       const next = stored&&(!target.cardId||stored.cardId===target.cardId)?stored:target;
       const [bundled, questions, yieldOrder] = await Promise.all([
         loadCards(),
-         ['missed','mistakes'].includes(next.order) ? loadBank() : null,
+         next.order==='mistakes' ? loadBank() : null,
         loadYieldOrder(),
         HazzardStorage.ready
       ]);
@@ -682,7 +683,7 @@ window.HazzardFlashcards = (() => {
     pane.dataset.title = 'Flashcards';
     pane.dataset.readerMetadata = 'flashcards';
     pane.id='flashcardView';pane.setAttribute('aria-label','Flashcards');
-     pane.innerHTML = '<h1 class="flash-screen-title">Flashcards</h1><details class="flash-mode"><summary>Mode</summary><div id="flashcardOrder" class="choice-chips" role="group" aria-label="Card order"><button type="button" data-order="all">All cards</button><button type="button" data-order="due">Due</button><button type="button" data-order="missed">Missed first</button><button type="button" data-order="mistakes">Missed only</button></div></details><p id="missedFlashcards" class="meta" hidden></p>' +
+      pane.innerHTML = '<h1 class="flash-screen-title">Flashcards</h1><details class="flash-mode"><summary>Mode</summary><div id="flashcardOrder" class="choice-chips" role="group" aria-label="Card order"><button type="button" data-order="all">All cards</button><button type="button" data-order="due">Due</button><button type="button" data-order="mistakes">Missed only</button></div></details><p id="missedFlashcards" class="meta" hidden></p>' +
       '<p id="flashcardCount" class="meta" role="status"></p>' +
       '<div id="flashcardUndo" class="flashcard-undo" role="status" aria-live="polite" hidden><span id="flashcardUndoText"></span><button type="button" id="flashcardUndoBtn">Undo</button></div>' +
       '<article id="flashcardArticle" hidden><h2 id="flashcardFront" dir="auto" tabindex="-1"></h2><button type="button" id="flashcardReveal" aria-controls="flashcardAnswer" aria-expanded="false">Show answer</button><div id="flashcardAnswer" hidden>' +

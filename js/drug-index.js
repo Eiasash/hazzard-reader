@@ -13,13 +13,6 @@ window.HazzardDrugs = (() => {
   function counts(passages,questions){
     return 'Found on '+passages+(passages===1?' book page':' book pages')+' · '+questions+(questions===1?' linked question':' linked questions');
   }
-  function detailCounts(entry){
-    const books=entry.passages.filter(p=>p.kind==='chapter').length,study=entry.passages.filter(p=>p.kind==='study').length;
-    const questions=entry.questions.length;
-    return [[books,'book passage'],[study,'summary passage'],[questions,'linked question']]
-      .filter(([count])=>count>0)
-      .map(([count,label])=>count.toLocaleString('en-GB')+' '+label+(count===1?'':'s')).join(' · ');
-  }
   function load() {
     if(pending)return pending;
     const path='data/drug-lookup.json';
@@ -165,7 +158,6 @@ window.HazzardDrugs = (() => {
       else if(!suppressRemember&&new URL(location.href).searchParams.get('drug')===id)remember('');
     },true);
     function detailsFor(entry, body, saved = null) {
-      body.append(el('p',detailCounts(entry),'drug-totals'));
       const chapterPassages = entry.passages.filter(p => p.kind === 'chapter');
       const studyPassages = entry.passages.filter(p => p.kind === 'study');
       function renderPassageItem(p) {

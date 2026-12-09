@@ -27,7 +27,6 @@ body {font-family:var(--ui);letter-spacing:normal}
 #chapterHeader {background:var(--surface);border-color:var(--rule);box-shadow:none;min-block-size:46px;padding-inline:4px;gap:2px}
 body #chapterHeader button#navBack:not([hidden]) {display:inline-flex!important;align-items:center;justify-content:center;flex:0 0 44px;width:44px;min-width:44px;min-height:44px;height:44px;padding:0;border:0;border-radius:8px;background:transparent;color:var(--accent);font:600 var(--type-heading)/1 var(--ui)}
 body #chapterHeader #navBack:disabled {color:var(--muted);cursor:default}
-body #chapterHeader #headerNotebook[aria-current="page"] {background:var(--accent-soft);color:var(--accent)}
 body #chapterHeader .library-header strong,body #chapterHeader .nav-page-title>strong,body #chapterHeader .flash-header strong,
 body #chapterHeader .chapter-heading #chapterHeaderTitle {
   color:var(--ink);opacity:1;font:600 var(--type-body)/1.2 var(--ui);
@@ -164,8 +163,6 @@ html body.revision-focus #copy#copy>p.revision-focus-bar.revision-switch>a[href]
 /* Desktop Sections outline: the first entry is never cut under the "Sections" heading. */
 #readerSectionOutline ul{scroll-padding-block-start:8px;padding-block-start:4px}
 /* Exam simulation: Submit exam set apart from Prev / Next (it still asks for confirmation). */
-.sim-actions>button[data-sim="submit"]{margin-inline-start:auto;border-color:var(--mcq-wrong,#9b352e);color:var(--mcq-wrong,#9b352e);background:transparent}
-.sim-actions:has(>button[data-sim="submit"]){display:flex;flex-wrap:wrap;gap:6px}
 
 /* Compact icons and type keep their independent hit areas. */
 @media(max-width:899px){
