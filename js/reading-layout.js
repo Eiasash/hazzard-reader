@@ -648,7 +648,6 @@ window.HazzardReading = (() => {
           container.querySelector(marked)||el.matches('a[href^="#abbr-"]'))continue;
         const englishRun=el.closest('[data-bidi-edge],bdi[dir=ltr]');
         if(englishRun&&clean(englishRun.textContent).toLowerCase().includes(el.dataset.abbr.toLowerCase()))continue;
-        delete el.dataset.abbrSectionFirst;
         el.after(meta('span','reading-abbr-first',' ('+el.dataset.abbr+')'));
       }
     }

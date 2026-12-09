@@ -662,7 +662,7 @@ window.HazzardSections = (() => {
       if (rv) rv.before(outline); else document.querySelector('main').prepend(outline);
       const desktop = matchMedia('(min-width: 1200px)');
       function layout() {
-        const visible = desktop.matches && !reader.hidden && !scroll.inert && !questions?.();
+        const visible = desktop.matches && !chapter.endsWith('s') && !reader.hidden && !scroll.inert && !questions?.();
         outline.hidden = !visible;
         const srcBtn = document.getElementById('chapterInfoButton');
         outlineInfo.hidden = !srcBtn || srcBtn.hidden;

@@ -90,16 +90,31 @@ window.HazzardMistakeCards = (() => {
       const [data,catalog]=await Promise.all([load(),HazzardStudyHome.catalog()]);
       if(!host.isConnected)return;
       const byId=new Map(catalog.map(q=>[normId(q.id),q])),answers=HazzardMCQ.readStore().answers;
-      const rows=data.cards.map(card=>{
-        let tried=0;
-        const questions=card.questions.filter(item=>{
-          const id=normId(item.id),q=byId.get(id),answer=q&&HazzardChanged.priorAnswer(q,answers[id]);
-          if(!q||q.retired||HazzardMCQ.bad(id)||HazzardMCQ.excluded(id)||!answer?.checked)return false;
-          tried++;return !q.accepted.includes(answer.selected);
-        });
-        return {card,count:questions.length,rate:tried?questions.length/tried:0};
-      }).filter(row=>row.count).sort((a,b)=>b.rate-a.rate||b.count-a.count||a.card.title.localeCompare(b.card.title));
-      const content=list=>list.map(({card,count})=>'<li><a class="weak-card-open" href="?chapter=bank&amp;concept='+encodeURIComponent(card.id)+'"><span dir="auto">'+escape(card.title)+'</span><small>'+count+' missed</small></a></li>').join('');
+      const concepts=new Map();
+      for(const card of data.cards){
+        const key=card.lang+'|'+card.title.normalize('NFKC').trim().replace(/\s+/g,' ').toLocaleLowerCase();
+        let group=concepts.get(key);
+        if(!group){
+          group={title:card.title,cards:new Map(),questions:new Map(),tried:0,count:0};
+          concepts.set(key,group);
+        }
+        group.cards.set(card.id,card);
+        for(const item of card.questions){
+          const id=normId(item.id),q=byId.get(id);
+          if(group.questions.has(id)||!q||q.retired||HazzardMCQ.bad(id)||HazzardMCQ.excluded(id))continue;
+          const answer=HazzardChanged.priorAnswer(q,answers[id]);
+          const missed=answer?.checked&&!q.accepted.includes(answer.selected);
+          if(answer?.checked)group.tried++;
+          if(missed)group.count++;
+          group.questions.set(id,{label:item.label||HazzardMCQ.sourceLabel(q),missed});
+        }
+      }
+      const rows=[...concepts.values()].filter(g=>g.count).sort((a,b)=>b.count/b.tried-a.count/a.tried||b.count-a.count||a.title.localeCompare(b.title));
+      const content=list=>list.map(group=>{
+        const questions=[...group.questions].map(([id,item])=>'<li><a href="?chapter=bank&amp;q='+encodeURIComponent(id)+'" dir="auto">'+escape(item.label)+'</a>'+(item.missed?' <small>· Missed</small>':'')+'</li>').join('');
+        const cards=[...group.cards.values()].map((card,i)=>'<a class="weak-concept-detail" href="?chapter=bank&amp;concept='+encodeURIComponent(card.id)+'">Review concept'+(group.cards.size>1?' ('+(i+1)+')':'')+'</a>').join(' ');
+        return '<li><details class="weak-concept-group"><summary><span dir="auto">'+escape(group.title)+'</span> <small>'+group.count+' missed</small></summary><ul>'+questions+'</ul>'+cards+'</details></li>';
+      }).join('');
       host.innerHTML='<div class="weak-concepts-page"><h1 class="practice-sr-title">Weak concepts</h1>'+(rows.length?'<ul class="weak-card-list">'+content(rows.slice(0,10))+'</ul>'+(rows.length>10?'<details><summary>Show all ('+rows.length+')</summary><ul class="weak-card-list">'+content(rows.slice(10))+'</ul></details>':''):'<div class="practice-empty"><h2>No weak concepts yet</h2><p class="meta">Answer a few questions to see what to practise here.</p><div class="practice-result-actions"><a href="?chapter=bank&amp;review=1&amp;today=1">Start today’s questions</a></div></div>')+'</div>';
     }catch{if(host.isConnected)host.innerHTML='<p role="alert">Weak concepts unavailable.</p>';}
   }

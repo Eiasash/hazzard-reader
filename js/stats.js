@@ -151,7 +151,7 @@ window.HazzardStats=(()=>{
   const MIN_WEAK=20;
   function topicRows(data,m){const official=officialCoverage(m).available,live=new Set(m.questions.map(q=>q.id)),rows=[];
     const row=(fixed,r)=>rows.push(weakMeasure(m,live,fixed,r));
-    for(const[id,name]of Object.entries(data.topics))row(official.filter(q=>M().membership(q).map(String).includes(id)),{id,name});
+    for(const[id,name]of Object.entries(data.topics))row(official.filter(q=>M().membership(q).map(String).includes(id)),{id,name:M().topicName(name)});
     for(const[id,name,key]of [['law','Israeli law & ethics','israeliLawEthics'],['articles','Required articles','suppliedArticles']]){const ids=new Set((data.collections[key]?.ids||[]).map(M().currentId));row(official.filter(q=>ids.has(q.id)),{id,name,collection:true});}
     return rows.filter(r=>r.total>0).sort((a,b)=>b.risk-a.risk||a.name.localeCompare(b.name));
   }
@@ -194,10 +194,17 @@ window.HazzardStats=(()=>{
   function weakTopics(data,m){
     if(!m.ready)return '<p>Topic results unavailable.</p>';
     const rows=topicRows(data,m),weak=rows.filter(r=>r.answered>=MIN_WEAK&&r.rate<.8);
-    const row=r=>'<a class="topic-performance-row" href="?chapter=bank&amp;statsFilter='+encodeURIComponent(r.id)+'"><span dir="auto">'+esc(r.name)+'</span><small>'+r.answered+' of '+r.total+' answered'+(r.answered?' · '+Math.round(100*r.clean/r.answered)+'% right first time':'')+'</small><progress value="'+r.clean+'" max="'+(r.answered||1)+'" aria-label="Right first time"></progress></a>';
-    const rest=rows.filter(r=>!weak.slice(0,5).includes(r));
-    return (weak.length?weak.slice(0,5).map(row).join('')+'<a class="quiet" href="#" data-weak-drill>Practise weakest topics</a>':'<p class="meta">A topic is ranked after 20 answers.</p>')+
-      '<details class="stats-more"><summary>Performance by topic</summary>'+rest.map(row).join('')+'</details>';
+    const row=r=>{
+      const rate=firstTry(r);
+      return '<a class="topic-performance-row" href="?chapter=bank&amp;statsFilter='+encodeURIComponent(r.id)+'"><span dir="auto">'+esc(r.name)+'</span><small>'+r.answered+' of '+r.total+' answered'+(rate.enough?' · '+rate.label:'')+'</small>'+
+        (rate.enough?'<progress value="'+r.clean+'" max="'+r.answered+'" aria-label="Right first time"></progress>':'')+'</a>';
+    };
+    const performance=rows.sort((a,b)=>{
+      const qualifiesA=a.answered>=MIN_WEAK,qualifiesB=b.answered>=MIN_WEAK;
+      return Number(qualifiesB)-Number(qualifiesA)||(qualifiesA&&qualifiesB?a.rate-b.rate:0)||a.name.localeCompare(b.name);
+    });
+    return (weak.length?'<a class="quiet" href="#" data-weak-drill>Practise weakest topics</a>':'<p class="meta">A topic is ranked after 20 answers.</p>')+
+      '<details class="stats-more"><summary>Performance by topic</summary>'+performance.map(row).join('')+'</details>';
   }
   // Home and Progress use the same past-exam pool.
   async function headline(){
