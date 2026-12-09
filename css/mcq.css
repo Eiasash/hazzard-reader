@@ -375,7 +375,15 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 #mcqViewport.question-run .mcq-option-row:has(>.mcq-cross:not([hidden]))>.mcq-option{border:1px solid var(--control);border-radius:8px;background:var(--surface)}
 #mcqViewport.question-run .mcq-option-row>.mcq-cross:not([hidden]){display:grid;place-items:center;flex:0 0 44px;inline-size:44px;min-inline-size:44px!important;block-size:48px;min-block-size:48px!important;align-self:center;border:0;border-radius:8px;color:var(--muted);background:transparent}
 #mcqViewport.question-run .mcq-option-row>.mcq-cross svg{display:block;width:18px;height:18px}
-#mcqViewport.question-run .mcq-cross span{display:none}
+.mcq-explanation-title {font:700 var(--type-heading)/1.3 var(--ui);margin:0 0 10px}
+:root[data-theme=dark] body #mcqViewport.question-run :is(.mcq-stem,.mcq-options,.mcq-explanation) {
+  border:1px solid #626a72;border-radius:10px;padding:12px;margin-block:12px;color:#f5f7f9
+}
+:root[data-theme=dark] body #mcqViewport.question-run .mcq-stem {background:#191f25}
+:root[data-theme=dark] body #mcqViewport.question-run .mcq-options {background:#11171c;padding:6px}
+:root[data-theme=dark] body #mcqViewport.question-run .mcq-explanation {background:#222b33}
+:root[data-theme=dark] body #mcqViewport.question-run .mcq-option-row + .mcq-option-row {border-block-start:1px solid #626a72}
+:root[data-theme=dark] body #mcqViewport.question-run .mcq-result {color:#f5f7f9;padding:8px 10px}
 #mcqViewport.question-run .mcq-option-row.is-crossed>.mcq-option{background:var(--soft);color:var(--muted)}
 #mcqViewport .mcq-option-row.is-crossed .mcq-option :is(.mcq-mixed,.mcq-letter){text-decoration:none}
 #mcqViewport .mcq-image img{max-height:none}

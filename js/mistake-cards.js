@@ -74,8 +74,40 @@ window.HazzardMistakeCards = (() => {
     return data.byQuestionId.get(normId(qid)) || data.byQuestionId.get(qid) || null;
   }
 
+  const PRACTICE_KEY='hazzard-weak-practice-v1';
+  function readPractice(){
+    const value=JSON.parse(localStorage.getItem(PRACTICE_KEY)||'{}');
+    if(!value||typeof value!=='object'||Array.isArray(value))throw Error('Weak spots practice could not be read.');
+    return value;
+  }
+  function writePractice(topic,session){
+    const all=readPractice();
+    all[topic]=session;
+    localStorage.setItem(PRACTICE_KEY,JSON.stringify(all));
+  }
+  function savedPractice(){
+    try{return readPractice();}catch{return {};}
+  }
+  function weakSession(params,ids){
+    const topic=params.get('weakTopic');
+    const saved=readPractice()[topic];
+    const run=params.get('weakRun');
+    if(run||!params.has('weakRestart')&&saved?.ids.length&&!saved.finished)return saved;
+    const session={token:crypto.randomUUID(),ids,answers:{},cleared:saved?.cleared||{},resume:0,finished:false};
+    writePractice(topic,session);
+    return session;
+  }
+  function updatePractice(topic,token,update){
+    const saved=readPractice()[topic];
+    if(saved?.token!==token)throw Error('This set was restarted in another tab.');
+    update(saved);
+    writePractice(topic,saved);
+    return saved;
+  }
+  const available=(topic,sessions)=>topic.missed.length>=10||!!(sessions[topic.id]?.ids.length&&!sessions[topic.id].finished);
   async function weakSpots(){
-    return (await HazzardStats.missedTopics()).filter(topic=>topic.missed.length>=10);
+    const sessions=savedPractice();
+    return (await HazzardStats.missedTopics()).filter(topic=>available(topic,sessions));
   }
 
   async function renderList(host,{heading='<h2>Weak spots</h2>'}={}){
@@ -83,7 +115,7 @@ window.HazzardMistakeCards = (() => {
     try{
       const [data,topics]=await Promise.all([load(),HazzardStats.missedTopics()]);
       if(!host.isConnected)return;
-      const rows=topics.filter(topic=>topic.missed.length>=10);
+      const sessions=savedPractice(),rows=topics.filter(topic=>available(topic,sessions));
       const label=topic=>'<bdi>'+escape(topic.name)+'</bdi><small>'+topic.missed.length+' missed</small>';
       if(!rows.length){
         host.innerHTML=heading+'<p>No topic has 10 misses yet</p><ul class="weak-card-list weak-nearest">'+
@@ -100,10 +132,13 @@ window.HazzardMistakeCards = (() => {
           for(const id of ids)groups.get(key).ids.add(id);
         }
         const cards=[...groups.values()].sort((a,b)=>b.ids.size-a.ids.size||a.card.title.localeCompare(b.card.title));
+        const unfinished=sessions[topic.id]?.ids.length&&!sessions[topic.id].finished;
         const practice=HazzardMCQ.sessionURL(topic.missed)+'&retry=1&weakTopic='+encodeURIComponent(topic.id)+'&weakTopics='+encodeURIComponent(topic.name);
         return '<li><div class="weak-topic-row">'+
-          '<button type="button" data-weak-topic="'+escape(topic.id)+'" aria-expanded="false" aria-controls="weak-concepts-'+escape(topic.id)+'"><bdi>'+escape(topic.name)+'</bdi><span aria-hidden="true">›</span></button>'+
-          '<a class="weak-topic-practice" href="'+escape(practice)+'">Practise '+topic.missed.length+' missed</a></div>'+
+          '<button type="button" data-weak-topic="'+escape(topic.id)+'" aria-expanded="false" aria-controls="weak-concepts-'+escape(topic.id)+'"><bdi>'+escape(topic.name)+'</bdi><span aria-hidden="true">›</span>'+
+          (unfinished?'<small>'+topic.missed.length+' missed</small>':'')+'</button>'+
+          '<div class="weak-topic-actions"><a class="weak-topic-practice" href="'+escape(practice)+'">'+(unfinished?'Resume practice':'Practise '+topic.missed.length+' missed')+'</a>'+
+          (unfinished&&topic.missed.length?'<a class="weak-restart" href="'+escape(practice+'&weakRestart=1')+'">Start over</a>':'')+'</div></div>'+
           '<div id="weak-concepts-'+escape(topic.id)+'" class="weak-topic-concepts" hidden>'+
           (cards.length?cards.map(({card,ids})=>'<a href="?chapter=bank&amp;concept='+encodeURIComponent(card.id)+'"><bdi>'+escape(card.title)+'</bdi><small>'+ids.size+' missed</small></a>').join(''):'<p class="meta">No linked concepts for these misses.</p>')+'</div></li>';
       }).join('')+'</ul>';
@@ -214,5 +249,5 @@ window.HazzardMistakeCards = (() => {
     });
   }
 
-  return { load, forQuestion, cachedForQuestion, weakSpots, renderList, renderCard };
+  return { load, forQuestion, cachedForQuestion, savedPractice, weakSession, updatePractice, weakSpots, renderList, renderCard };
 })();
