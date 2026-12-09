@@ -276,7 +276,7 @@ An *adam karov* is a devoted relative or close friend with ongoing contact with 
 | 45 days / monthly | Supported decision-making pre-filing info and review interval | — |
 | 3 physicians (2 witnesses) | First-Schedule emergency care without consent if unable to sign | — |
 
-<p class="section-sources">Sources: <a href="?chapter=10#p151">Hazzard p. 151–155</a> (<a href="?chapter=10#book-table-10-1">Table 10-1</a>); Israeli Legal Capacity, Patient's Rights, and Dying Patient Laws</p>
+<p class="section-sources">Sources: <a href="?chapter=10#p151">Hazzard pp. 151–155</a> (<a href="?chapter=10#book-table-10-1">Table 10-1</a>); Israeli Legal Capacity, Patient's Rights, and Dying Patient Laws</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9976242ecf825d241593f4bd,mcq-ecd64ab60c729ac9474151bc,mcq-3cb7ddba4d5a84d56620fbae,mcq-e72e8a76b8db84bd613defc5,mcq-b548e0a478043a7ca7d21e89,mcq-34851c7f12c60ea021445215,mcq-30ca809d5327e7a3f40fa96f,mcq-46770db589a259ce0b35d4b0,mcq-25977eff884454c1df2ec0a8">Asked 9x · 2026, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
@@ -313,90 +313,90 @@ An *adam karov* is a devoted relative or close friend with ongoing contact with 
 
 <details class="study-self-check" data-check-key="10s:1"><summary>Which four abilities are required to make a capable decision?</summary>
 
-<strong>Understanding, appreciation, reasoning, and expressing a choice</strong> are required; each ability contributes separately to a capable clinical decision. (<a href="?chapter=10#p151">p151</a>)
+<strong>Understanding, appreciation, reasoning, and expressing a choice</strong> are required; each ability contributes separately to a capable clinical decision. (<a href="?chapter=10#p151">p. 151</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="10s:2"><summary>Which question tests understanding?</summary>
 
-<strong>Have the patient explain in their own words</strong> the condition, available options, and likely consequences to confirm factual comprehension. (<a href="?chapter=10#p152">p152</a>)
+<strong>Have the patient explain in their own words</strong> the condition, available options, and likely consequences to confirm factual comprehension. (<a href="?chapter=10#p152">p. 152</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="10s:3"><summary>How do you move from understanding to appreciation?</summary>
 
-<strong>Ask how risks, benefits, and outcomes apply personally</strong>; appreciation requires recognizing personal relevance rather than merely repeating abstract facts. (<a href="?chapter=10#p152">p152</a>)
+<strong>Ask how risks, benefits, and outcomes apply personally</strong>; appreciation requires recognizing personal relevance rather than merely repeating abstract facts. (<a href="?chapter=10#p152">p. 152</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="10s:4"><summary>How can a patient show reasoning while declining the clinician's recommendation?</summary>
 
-<strong>Compare options and link consequences to a consistent priority</strong>; valid reasoning reflects coherent personal or religious values, not clinician agreement. (<a href="?chapter=10#p152">p152</a>)
+<strong>Compare options and link consequences to a consistent priority</strong>; valid reasoning reflects coherent personal or religious values, not clinician agreement. (<a href="?chapter=10#p152">p. 152</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="10s:5"><summary>What must the assessment establish about the patient's choice?</summary>
 
-<strong>The patient can communicate a decision</strong> (the lowest bar); without expression no choice exists, though capable patients may voluntarily delegate. (<a href="?chapter=10#p152">p152</a>)
+<strong>The patient can communicate a decision</strong> (the lowest bar); without expression no choice exists, though capable patients may voluntarily delegate. (<a href="?chapter=10#p152">p. 152</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="10s:6"><summary>Why clarify hearing and language before reaching a conclusion?</summary>
 
-<strong>Communication barriers mimic poor understanding</strong>; present information in an accessible form and reassess before judging capacity. (<a href="?chapter=10#p152">p152</a>)
+<strong>Communication barriers mimic poor understanding</strong>; present information in an accessible form and reassess before judging capacity. (<a href="?chapter=10#p152">p. 152</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="10s:7"><summary>Where do memory, language, and frontal executive functions fit?</summary>
 
-<strong>They are underlying cortical abilities, not substitutes</strong> for the four criteria; they enable comprehension, retention, comparison, and communication. (<a href="?chapter=10#p151">p151</a>)
+<strong>They are underlying cortical abilities, not substitutes</strong> for the four criteria; they enable comprehension, retention, comparison, and communication. (<a href="?chapter=10#p151">p. 151</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="10s:8"><summary>Can a screening score establish capacity for a particular decision?</summary>
 
-<strong>No single cutoff establishes capacity</strong>; evaluate the four required abilities directly for the actual decision under consideration. (<a href="?chapter=10#p153">p153</a>)
+<strong>No single cutoff establishes capacity</strong>; evaluate the four required abilities directly for the actual decision under consideration. (<a href="?chapter=10#p153">p. 153</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="10s:9"><summary>Why ask a patient why they are making a choice in private when appropriate?</summary>
 
-<strong>To clarify values or detect coercion or undue influence</strong>; private questioning removes pressure, though interpretation depends on clinical circumstances. (<a href="?chapter=10#p153">p153</a>)
+<strong>To clarify values or detect coercion or undue influence</strong>; private questioning removes pressure, though interpretation depends on clinical circumstances. (<a href="?chapter=10#p153">p. 153</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="10s:10"><summary>Does inability to manage bills establish incapacity to consent to medical treatment?</summary>
 
-<strong>No; capacity is task-specific across different abilities</strong>. Verify observed financial errors and assess medical treatment capacity separately. (<a href="?chapter=10#p154">p154</a>)
+<strong>No; capacity is task-specific across different abilities</strong>. Verify observed financial errors and assess medical treatment capacity separately. (<a href="?chapter=10#p154">p. 154</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="10s:11"><summary>What belongs in documentation of a treatment decision?</summary>
 
-<strong>Options (including no treatment), patient's outcome account, personal impact, reasons, values, and choice</strong>; this documents each capacity criterion. (<a href="?chapter=10#p154">p154</a>)
+<strong>Options (including no treatment), patient's outcome account, personal impact, reasons, values, and choice</strong>; this documents each capacity criterion. (<a href="?chapter=10#p154">p. 154</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="10s:12"><summary>What arrangement can suffice when financial capacity is impaired?</summary>
 
-<strong>A previously authorized power of attorney (POA) or assistance</strong> may avoid formal guardianship, depending on insight and clinical circumstances. (<a href="?chapter=10#p153">p153</a>)
+<strong>A previously authorized power of attorney (POA) or assistance</strong> may avoid formal guardianship, depending on insight and clinical circumstances. (<a href="?chapter=10#p153">p. 153</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="10s:13"><summary>How should an uncertain period of incapacity be approached?</summary>
 
-<strong>Defer non-urgent choices or use an interim surrogate</strong> while treating reversible causes; follow prior wishes, or protect life and function if unknown. (<a href="?chapter=10#p155">p155</a>)
+<strong>Defer non-urgent choices or use an interim surrogate</strong> while treating reversible causes; follow prior wishes, or protect life and function if unknown. (<a href="?chapter=10#p155">p. 155</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="10s:14"><summary>How do substituted judgment and best interests differ?</summary>
 
-<strong>Substituted judgment honors prior wishes; best interests applies when unknown</strong>, guiding decisions when the person's own beliefs and preferences cannot be established. (<a href="?chapter=10#p153">p153</a>)
+<strong>Substituted judgment honors prior wishes; best interests applies when unknown</strong>, guiding decisions when the person's own beliefs and preferences cannot be established. (<a href="?chapter=10#p153">p. 153</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="10s:15"><summary>How can an individual participate even if unable to give full consent?</summary>
 
-<strong>Seek assent and attend to preferences or distress</strong> alongside surrogate consent; patient cooperation may be essential to carry out the intervention. (<a href="?chapter=10#p155">p155</a>)
+<strong>Seek assent and attend to preferences or distress</strong> alongside surrogate consent; patient cooperation may be essential to carry out the intervention. (<a href="?chapter=10#p155">p. 155</a>)
 
 </details>

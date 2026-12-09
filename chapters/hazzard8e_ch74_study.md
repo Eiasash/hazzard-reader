@@ -371,37 +371,37 @@ Inpatient palliative care use in acute MI rose from 0.2% (2002) to 3.0% (2016). 
 
 <details class="study-self-check" data-check-key="74s:recall-1"><summary>What troponin pattern separates chronic myocardial injury, acute myocardial injury, and acute myocardial infarction?</summary>
 
-<strong>Stable &gt;99th-percentile URL: chronic; rise/fall: acute injury or ischemic MI</strong>, distinguished by acute ischemia (Type 1 thrombosis vs Type 2 mismatch). (<a href="?chapter=74#p1136">p1136</a>)
+<strong>Stable &gt;99th-percentile URL: chronic; rise/fall: acute injury or ischemic MI</strong>, distinguished by acute ischemia (Type 1 thrombosis vs Type 2 mismatch). (<a href="?chapter=74#p1136">p. 1136</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="74s:recall-2"><summary>Which baseline ECG findings or history require stress imaging instead of exercise ECG alone, and when should repeat testing be avoided?</summary>
 
-<strong>Stress imaging for resting ST depression, LBBB, LVH-strain, paced rhythm, or prior PCI/CABG</strong>; avoid routine repeat &lt;2y post-PCI or &lt;5y post-CABG if stable. (<a href="?chapter=74#p1138">p1138</a>)
+<strong>Stress imaging for resting ST depression, LBBB, LVH-strain, paced rhythm, or prior PCI/CABG</strong>; avoid routine repeat &lt;2y post-PCI or &lt;5y post-CABG if stable. (<a href="?chapter=74#p1138">p. 1138</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="74s:recall-3"><summary>How does the boxed warning for prasugrel differ from ticagrelor, and what did POPular AGE show in older NSTE-ACS patients?</summary>
 
-<strong>Prasugrel contraindicated in stroke/TIA, discouraged ≥75y (5 mg/d DM/MI) or &lt;60 kg</strong>; ticagrelor unrestricted. POPular AGE (≥70y): clopidogrel cut bleeding (18% vs 24%), noninferior. (<a href="?chapter=74#p1140">p1140</a>)
+<strong>Prasugrel contraindicated in stroke/TIA, discouraged ≥75y (5 mg/d DM/MI) or &lt;60 kg</strong>; ticagrelor unrestricted. POPular AGE (≥70y): clopidogrel cut bleeding (18% vs 24%), noninferior. (<a href="?chapter=74#p1140">p. 1140</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="74s:recall-4"><summary>What are the 2026 ACC/AHA Dyslipidemia LDL-C goals and key older-adult updates from 2025–2026 guidelines and STAREE?</summary>
 
-<strong>LDL-C &lt;55/&lt;70/&lt;100 mg/dL (very high-risk, ASCVD/HeFH, severe)</strong>; PREVENT-ASCVD, Lp(a), statin &gt;75y (≥2.5y); SCORE2-OP, bempedoic acid; STAREE (atorvastatin 40mg): MACE HR 0.70, no disability-free survival. (<a href="?chapter=74#p1141">p1141</a>)
+<strong>LDL-C &lt;55/&lt;70/&lt;100 mg/dL (very high-risk, ASCVD/HeFH, severe)</strong>; PREVENT-ASCVD, Lp(a), statin &gt;75y (≥2.5y); SCORE2-OP, bempedoic acid; STAREE (atorvastatin 40mg): MACE HR 0.70, no disability-free survival. (<a href="?chapter=74#p1141">p. 1141</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="74s:recall-5"><summary>What are the major Class 1 and Class 2a updates in the 2025 ACC/AHA ACS Guideline relevant to older adults?</summary>
 
-<strong>Class 1: transradial access, complete multivessel revascularization, IVUS/OCT, non-statin if LDL-C ≥70mg/dL</strong>, ticagrelor monotherapy ≥1mo (cuts bleeding); Class 2a: Impella CP in STEMI shock. (<a href="?chapter=74#p1145">p1145</a>)
+<strong>Class 1: transradial access, complete multivessel revascularization, IVUS/OCT, non-statin if LDL-C ≥70mg/dL</strong>, ticagrelor monotherapy ≥1mo (cuts bleeding); Class 2a: Impella CP in STEMI shock. (<a href="?chapter=74#p1145">p. 1145</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="74s:recall-6"><summary>Why must creatinine clearance be calculated in every ACS patient aged ≥75 years, and what did GRACE show about renal decline?</summary>
 
-<strong>Low muscle mass makes creatinine misleading; CrCl guides renal dosing</strong> (enoxaparin daily if &lt;30 mL/min). GRACE: every 10-mL/min drop equaled +10y age for mortality. (<a href="?chapter=74#p1140">p1140</a>)
+<strong>Low muscle mass makes creatinine misleading; CrCl guides renal dosing</strong> (enoxaparin daily if &lt;30 mL/min). GRACE: every 10-mL/min drop equaled +10y age for mortality. (<a href="?chapter=74#p1140">p. 1140</a>)
 
 </details>
 
@@ -409,55 +409,55 @@ Inpatient palliative care use in acute MI rose from 0.2% (2002) to 3.0% (2016). 
 
 <details class="study-self-check" data-check-key="74s:recall-7"><summary>What proportion of coronary heart disease deaths occur over age 65, and how does in-hospital MI mortality rise by age decade?</summary>
 
-<strong>Over 80% of CHD deaths occur after age 65</strong>; in-hospital MI mortality rises from &lt;1% (&lt;50y) to ~2.5% (60–69), ~4% (70–79), and ~8% (≥80y). (<a href="?chapter=74#p1133">p1133</a>)
+<strong>Over 80% of CHD deaths occur after age 65</strong>; in-hospital MI mortality rises from &lt;1% (&lt;50y) to ~2.5% (60–69), ~4% (70–79), and ~8% (≥80y). (<a href="?chapter=74#p1133">p. 1133</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="74s:recall-8"><summary>Why do older adults delay seeking emergency care for myocardial infarction?</summary>
 
-<strong>Angina perception takes &gt;2× longer (&gt;70y) and dyspnea/atypical symptoms predominate</strong>, so over two-thirds aged &gt;65y miss the 6-hour emergency care window. (<a href="?chapter=74#p1136">p1136</a>)
+<strong>Angina perception takes &gt;2× longer (&gt;70y) and dyspnea/atypical symptoms predominate</strong>, so over two-thirds aged &gt;65y miss the 6-hour emergency care window. (<a href="?chapter=74#p1136">p. 1136</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="74s:recall-9"><summary>What pretest probability band gives the highest yield for noninvasive stress testing, and what is the Bayesian trap at 80% pretest probability?</summary>
 
-<strong>Intermediate pretest probability (&gt;20%–70%) has highest yield</strong>; at 80% pretest (68% sensitivity, 77% specificity), a negative treadmill still leaves 63% post-test CAD probability. (<a href="?chapter=74#p1137">pp1137–1138</a>)
+<strong>Intermediate pretest probability (&gt;20%–70%) has highest yield</strong>; at 80% pretest (68% sensitivity, 77% specificity), a negative treadmill still leaves 63% post-test CAD probability. (<a href="?chapter=74#p1137">pp. 1137–1138</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="74s:recall-10"><summary>What aspirin dose is used for secondary prevention in older adults, and what did ASPREE show for primary prevention?</summary>
 
-<strong>81 mg daily</strong> (no added benefit &gt;150 mg/d; −25% CV events); ASPREE (&gt;70y, 5y) showed higher hemorrhage and cancer death, no disability-free survival gain. (<a href="?chapter=74#p1139">pp1139–1140</a>)
+<strong>81 mg daily</strong> (no added benefit &gt;150 mg/d; −25% CV events); ASPREE (&gt;70y, 5y) showed higher hemorrhage and cancer death, no disability-free survival gain. (<a href="?chapter=74#p1139">pp. 1139–1140</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="74s:recall-11"><summary>What enoxaparin dose adjustment applies to STEMI patients aged ≥75 years?</summary>
 
-<strong>Omit IV bolus; give 0.75 mg/kg SC q12h</strong> (max 75 mg first 2 doses), or 1 mg/kg SC daily if CrCl &lt;30 mL/min. (<a href="?chapter=74#p1140">p1140</a>)
+<strong>Omit IV bolus; give 0.75 mg/kg SC q12h</strong> (max 75 mg first 2 doses), or 1 mg/kg SC daily if CrCl &lt;30 mL/min. (<a href="?chapter=74#p1140">p. 1140</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="74s:recall-12"><summary>What did HOPE show for ACE inhibitors in older CHD/high-risk patients, and what monitoring is required?</summary>
 
-<strong>Ramipril 10 mg daily cut 5-year CHD death by 26%</strong> (greater at ≥65y); monitor creatinine and potassium, using an ARB for cough intolerance. (<a href="?chapter=74#p1143">p1143</a>)
+<strong>Ramipril 10 mg daily cut 5-year CHD death by 26%</strong> (greater at ≥65y); monitor creatinine and potassium, using an ARB for cough intolerance. (<a href="?chapter=74#p1143">p. 1143</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="74s:recall-13"><summary>What did TACTICS-TIMI 18 versus SENIOR-RITA show for early invasive management in older NSTEMI patients?</summary>
 
-<strong>TACTICS-TIMI 18 (≤48h) cut 30-day death/MI by 44% (≥65y) and 56% (&gt;75y)</strong>; SENIOR-RITA (≥75y, 4.1y) was neutral (25.6% vs 26.3%) with fewer MIs/revascularizations. (<a href="?chapter=74#p1144">p1144</a>)
+<strong>TACTICS-TIMI 18 (≤48h) cut 30-day death/MI by 44% (≥65y) and 56% (&gt;75y)</strong>; SENIOR-RITA (≥75y, 4.1y) was neutral (25.6% vs 26.3%) with fewer MIs/revascularizations. (<a href="?chapter=74#p1144">p. 1144</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="74s:recall-14"><summary>Which stable ischemic heart disease indications favor CABG, and what did ISCHEMIA show?</summary>
 
-<strong>CABG: left main CAD, LVEF &lt;35% (viable), or diabetic multivessel disease</strong>; ISCHEMIA (LVEF ≥35%) showed no mortality/CV benefit over medical therapy, but relieved angina. (<a href="?chapter=74#p1144">p1144</a>)
+<strong>CABG: left main CAD, LVEF &lt;35% (viable), or diabetic multivessel disease</strong>; ISCHEMIA (LVEF ≥35%) showed no mortality/CV benefit over medical therapy, but relieved angina. (<a href="?chapter=74#p1144">p. 1144</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="74s:recall-15"><summary>Why is timely primary PCI preferred over fibrinolysis in older STEMI patients?</summary>
 
-<strong>Primary PCI within 3 h cuts death/MI/stroke by 40%</strong> and avoids fibrinolytic ICH risk (0.7%–2.1% &gt;70y; ~3% &gt;85y; 3× higher with dementia). (<a href="?chapter=74#p1146">p1146</a>)
+<strong>Primary PCI within 3 h cuts death/MI/stroke by 40%</strong> and avoids fibrinolytic ICH risk (0.7%–2.1% &gt;70y; ~3% &gt;85y; 3× higher with dementia). (<a href="?chapter=74#p1146">p. 1146</a>)
 
 </details>
 

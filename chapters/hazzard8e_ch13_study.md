@@ -311,7 +311,7 @@ Across reforms, passing laws, funding programs, assigning teams, and achieving p
 | Age ≥60 years | Nicaragua Todos con Vos rehabilitation eligibility cutoff | — |
 | Age ≥90 years | Israel home-service care eligibility cutoff | — |
 
-<p class="section-sources">Sources: <a href="?chapter=13#p179">Hazzard p. 179–189</a></p>
+<p class="section-sources">Sources: <a href="?chapter=13#p179">Hazzard pp. 179–189</a></p>
 
 ## Israeli context
 
@@ -329,91 +329,91 @@ No past-exam questions are currently linked to this chapter.
 
 <details class="study-self-check" data-check-key="13s:1"><summary>Why do some less-developed countries face a compressed timetable for adapting to population aging?</summary>
 
-<strong>Older populations grow faster in larger numbers</strong>, while systems simultaneously manage competing infectious and maternal-child health priorities. (p179–180)
+<strong>Older populations grow faster in larger numbers</strong>, while systems simultaneously manage competing infectious and maternal-child health priorities. (pp. 179–180)
 
 </details>
 
 <details class="study-self-check" data-check-key="13s:2"><summary>How does falling fertility interact with longer survival?</summary>
 
-<strong>Fewer working-age adults remain per older person</strong>; impact depends on wealth, employment, family capacity, and public services (clarify ratio numerator). (p179)
+<strong>Fewer working-age adults remain per older person</strong>; impact depends on wealth, employment, family capacity, and public services (clarify ratio numerator). (p. 179)
 
 </details>
 
 <details class="study-self-check" data-check-key="13s:3"><summary>Why can treating each named disease leave disability unaddressed in complex older adults?</summary>
 
-<strong>Single-disease treatment may not restore daily function</strong> because multimorbidity, cognitive decline, nutrition, geriatric syndromes, and social/financial limits interact. (p179–180)
+<strong>Single-disease treatment may not restore daily function</strong> because multimorbidity, cognitive decline, nutrition, geriatric syndromes, and social/financial limits interact. (pp. 179–180)
 
 </details>
 
 <details class="study-self-check" data-check-key="13s:4"><summary>Which historical observation helped establish geriatric medicine?</summary>
 
-<strong>Institutionalized older adults had unrecognized diagnoses and functional impairments</strong> that mid-twentieth-century diagnostic review and rehabilitation often resolved. (p180)
+<strong>Institutionalized older adults had unrecognized diagnoses and functional impairments</strong> that mid-twentieth-century diagnostic review and rehabilitation often resolved. (p. 180)
 
 </details>
 
 <details class="study-self-check" data-check-key="13s:5"><summary>How were the international survey data collected, and what are their main limitations?</summary>
 
-<strong>Online survey of national leaders across 63 countries</strong>; varying definitions make estimates inexact, and missing nations lacked an identified leader. (p181)
+<strong>Online survey of national leaders across 63 countries</strong>; varying definitions make estimates inexact, and missing nations lacked an identified leader. (p. 181)
 
 </details>
 
 <details class="study-self-check" data-check-key="13s:6"><summary>Which World Bank income group was missing from the international survey?</summary>
 
-<strong>None from low-income countries (0/28)</strong> vs 42/59 high, 17/55 upper-middle, 4/44 lower-middle; percentages reflect respondents, not global older adults. (p181)
+<strong>None from low-income countries (0/28)</strong> vs 42/59 high, 17/55 upper-middle, 4/44 lower-middle; percentages reflect respondents, not global older adults. (p. 181)
 
 </details>
 
 <details class="study-self-check" data-check-key="13s:7"><summary>What does the nearly 90% figure in the training survey describe, and how does it compare with standardized exams?</summary>
 
-<strong>About 87% (55/63 countries) require certified training</strong>, versus ~62% requiring standardized exams; neither measures older adults' access to a geriatrician. (p181–182)
+<strong>About 87% (55/63 countries) require certified training</strong>, versus ~62% requiring standardized exams; neither measures older adults' access to a geriatrician. (pp. 181–182)
 
 </details>
 
 <details class="study-self-check" data-check-key="13s:8"><summary>What training dimensions still vary even when two countries both certify geriatricians?</summary>
 
-<strong>Entry route, duration, exams, and structure vary</strong>: 1–4 years post-residency vs 4–5 years combined, plus national vs local programs. (p181–186)
+<strong>Entry route, duration, exams, and structure vary</strong>: 1–4 years post-residency vs 4–5 years combined, plus national vs local programs. (pp. 181–186)
 
 </details>
 
 <details class="study-self-check" data-check-key="13s:9"><summary>What denominator and service model underlie the Royal College workforce benchmark cited in the chapter?</summary>
 
-<strong>2 per 100,000 aged ≥75, consultative model</strong> (not ≥65/mixed); RCP cited 1/50,000 (~1/4,000 >75), BGS now advises 1 FTE/500 >85. (p181, p183–186)
+<strong>2 per 100,000 aged ≥75, consultative model</strong> (not ≥65/mixed); RCP cited 1/50,000 (~1/4,000 >75), BGS now advises 1 FTE/500 >85. (pp. 181, 183–186)
 
 </details>
 
 <details class="study-self-check" data-check-key="13s:10"><summary>Why can the same national ratio of geriatricians imply very different access to care?</summary>
 
-<strong>Roles vary (consultants vs direct-care smaller caseloads)</strong>, and specialists cluster in urban academic hospitals rather than rural areas or small facilities. (p180–181, p186)
+<strong>Roles vary (consultants vs direct-care smaller caseloads)</strong>, and specialists cluster in urban academic hospitals rather than rural areas or small facilities. (pp. 180–181, 186)
 
 </details>
 
 <details class="study-self-check" data-check-key="13s:11"><summary>What is the most common setting for specialist geriatric practice in the survey, and what caution applies to the practice-site bars?</summary>
 
-<strong>Hospital practice (~97% of countries)</strong>, mostly urban academic wards; multi-select responses show countries reporting each site, not patient or hour shares. (p186–187)
+<strong>Hospital practice (~97% of countries)</strong>, mostly urban academic wards; multi-select responses show countries reporting each site, not patient or hour shares. (pp. 186–187)
 
 </details>
 
 <details class="study-self-check" data-check-key="13s:12"><summary>Who commonly manages medical care in long-term care facilities worldwide?</summary>
 
-<strong>General practitioners in many countries</strong>, though some use geriatricians (primary or consulting) and France uses general physicians with specific geriatrics training. (p181, p186, p189)
+<strong>General practitioners in many countries</strong>, though some use geriatricians (primary or consulting) and France uses general physicians with specific geriatrics training. (pp. 181, 186, 189)
 
 </details>
 
 <details class="study-self-check" data-check-key="13s:13"><summary>What dual contribution does the interRAI assessment suite make across settings and countries?</summary>
 
-<strong>Clinical continuity across settings and cross-national policy comparisons</strong> of service use, outcomes, medications, quality, and caseloads using compatible standardized instruments. (p181)
+<strong>Clinical continuity across settings and cross-national policy comparisons</strong> of service use, outcomes, medications, quality, and caseloads using compatible standardized instruments. (p. 181)
 
 </details>
 
 <details class="study-self-check" data-check-key="13s:14"><summary>Which country examples illustrate compatible cross-setting interRAI adoption?</summary>
 
-<strong>New Zealand, Belgium, and Ontario (Canada)</strong>: New Zealand uses national Home and Long-Term Care; Belgium (bel-RAI) and Ontario use multiple compatible instruments. (p181, p189)
+<strong>New Zealand, Belgium, and Ontario (Canada)</strong>: New Zealand uses national Home and Long-Term Care; Belgium (bel-RAI) and Ontario use multiple compatible instruments. (pp. 181, 189)
 
 </details>
 
 <details class="study-self-check" data-check-key="13s:15"><summary>How can health systems expand geriatric capacity beyond simply training more physicians?</summary>
 
-<strong>Certify non-physician clinicians and train general physicians</strong> (nurses, physical/occupational therapists, social workers), standardize assessments, and reorganize referrals, hospital teams, and community services. (p181, p186–189)
+<strong>Certify non-physician clinicians and train general physicians</strong> (nurses, physical/occupational therapists, social workers), standardize assessments, and reorganize referrals, hospital teams, and community services. (pp. 181, 186–189)
 
 </details>
 

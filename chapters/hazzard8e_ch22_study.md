@@ -455,91 +455,91 @@ Individualized HbA1c targets reflect health status and life expectancy. The **20
 
 <details class="study-self-check" data-check-key="22s:1"><summary>Which pharmacokinetic step is largely unchanged with aging, and why do highly lipid-soluble benzodiazepines have a larger volume of distribution in older people?</summary>
 
-<strong>Drug absorption is largely unchanged</strong>; lower lean mass and greater fat stores expand benzodiazepines' volume of distribution. (<a href="?chapter=22#p302">p302</a>)
+<strong>Drug absorption is largely unchanged</strong>; lower lean mass and greater fat stores expand benzodiazepines' volume of distribution. (<a href="?chapter=22#p302">p. 302</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="22s:2"><summary>Which three drugs does the chapter give as examples of increased pharmacodynamic sensitivity in older people?</summary>
 
-<strong>Benzodiazepines, opioids, and warfarin</strong> show heightened sensitivity independent of pharmacokinetics; older women may be even more sensitive. (<a href="?chapter=22#p303">p303</a>)
+<strong>Benzodiazepines, opioids, and warfarin</strong> show heightened sensitivity independent of pharmacokinetics; older women may be even more sensitive. (<a href="?chapter=22#p303">p. 303</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="22s:3"><summary>How does the risk of fall-related injury with short half-life benzodiazepines and Z-drugs compare with long half-life benzodiazepines?</summary>
 
-<strong>Fall-injury risk may be similar</strong> for short half-life benzodiazepines and Z-drugs like zolpidem versus long half-life agents, defying pharmacokinetic predictions. (<a href="?chapter=22#p303">p303</a>)
+<strong>Fall-injury risk may be similar</strong> for short half-life benzodiazepines and Z-drugs like zolpidem versus long half-life agents, defying pharmacokinetic predictions. (<a href="?chapter=22#p303">p. 303</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="22s:4"><summary>What is a prescribing cascade, and what cascade follows a calcium channel blocker (CCB)?</summary>
 
-<strong>Misinterpreting a drug side effect as a new condition</strong> triggers new therapy; CCB-induced edema increases loop diuretic prescribing. (<a href="?chapter=22#p304">p304</a>)
+<strong>Misinterpreting a drug side effect as a new condition</strong> triggers new therapy; CCB-induced edema increases loop diuretic prescribing. (<a href="?chapter=22#p304">p. 304</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="22s:5"><summary>How much more likely were older adults who had received a typical antipsychotic or clozapine in the previous 90 days to start anti-Parkinson therapy, and what is the better approach?</summary>
 
-<strong>More than five times more likely</strong> (dose-dependent); instead stop or reduce the antipsychotic, or choose weaker antidopaminergic blockade at lowest dose. (<a href="?chapter=22#p305">p305</a>)
+<strong>More than five times more likely</strong> (dose-dependent); instead stop or reduce the antipsychotic, or choose weaker antidopaminergic blockade at lowest dose. (<a href="?chapter=22#p305">p. 305</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="22s:6"><summary>A patient with dementia on rivastigmine develops new urge incontinence; which prescribing cascade should you suspect?</summary>
 
-<strong>Bladder anticholinergic added for cholinesterase-inhibitor incontinence</strong> (misread as dementia progression), risking retention, postural hypotension, and lost cognitive benefit. (<a href="?chapter=22#p306">p306</a>)
+<strong>Bladder anticholinergic added for cholinesterase-inhibitor incontinence</strong> (misread as dementia progression), risking retention, postural hypotension, and lost cognitive benefit. (<a href="?chapter=22#p306">p. 306</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="22s:7"><summary>In some studies, in what proportion of older adults are overprescribing of inappropriate drugs and underprescribing of beneficial drugs present together?</summary>
 
-<strong>More than 40%</strong> in some studies experience both simultaneously because errors of commission and omission are correlated. (<a href="?chapter=22#p307">p307</a>)
+<strong>More than 40%</strong> in some studies experience both simultaneously because errors of commission and omission are correlated. (<a href="?chapter=22#p307">p. 307</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="22s:8"><summary>In which older patients should prescribers be cautious about harm from a systolic blood pressure target below 140 mm Hg?</summary>
 
-<strong>Age >80, moderate-to-severe frailty, cognitive or functional limitations</strong>, orthostatic hypotension, labile BP, or syncope/falls; inpatient intensification also risks harm. (<a href="?chapter=22#p307">p307</a>)
+<strong>Age >80, moderate-to-severe frailty, cognitive or functional limitations</strong>, orthostatic hypotension, labile BP, or syncope/falls; inpatient intensification also risks harm. (<a href="?chapter=22#p307">p. 307</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="22s:9"><summary>In the small study of 23 nursing home residents with normal sinus rhythm, normal ejection fraction, and no heart failure, what happened when digoxin was stopped?</summary>
 
-<strong>Of 14 stopped, 13 stayed stable at 2 months</strong>; 1 restarted (asymptomatic EF 60% to 50%), though stopping can harm systolic dysfunction. (<a href="?chapter=22#p313">p313</a>)
+<strong>Of 14 stopped, 13 stayed stable at 2 months</strong>; 1 restarted (asymptomatic EF 60% to 50%), though stopping can harm systolic dysfunction. (<a href="?chapter=22#p313">p. 313</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="22s:10"><summary>What is the difference between therapeutic inertia and therapeutic momentum?</summary>
 
-<strong>Inertia continues drugs without net-benefit review; momentum adds questionable drugs</strong>, including for side effects, risking cascades; review at health transitions. (<a href="?chapter=22#p313">p313</a>)
+<strong>Inertia continues drugs without net-benefit review; momentum adds questionable drugs</strong>, including for side effects, risking cascades; review at health transitions. (<a href="?chapter=22#p313">p. 313</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="22s:11"><summary>What are the five categories of the Beers Criteria, and how did STOPP/START criteria counts change from version 2 (book) to version 3 (2023)?</summary>
 
-<strong>Inappropriate drugs, drug–disease, caution, drug–drug, renal dosing</strong>; STOPP/START rose 66.7% from 114 (80 STOPP, 34 START) to 190 (133, 57). (<a href="?chapter=22#p303">p303</a>)
+<strong>Inappropriate drugs, drug–disease, caution, drug–drug, renal dosing</strong>; STOPP/START rose 66.7% from 114 (80 STOPP, 34 START) to 190 (133, 57). (<a href="?chapter=22#p303">p. 303</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="22s:12"><summary>Which major anticoagulant and diabetes updates appeared in the 2023 AGS Beers Criteria compared with the 2019 edition cited in Hazzard?</summary>
 
-<strong>Avoid starting warfarin for NVAF/VTE (keep if TTR >70%), long-term rivaroxaban, all 1st/2nd-line sulfonylureas</strong>; lift apixaban CrCl <25 mL/min limit; caution with SGLT2is. (<a href="?chapter=22#p303">p303</a>)
+<strong>Avoid starting warfarin for NVAF/VTE (keep if TTR >70%), long-term rivaroxaban, all 1st/2nd-line sulfonylureas</strong>; lift apixaban CrCl <25 mL/min limit; caution with SGLT2is. (<a href="?chapter=22#p303">p. 303</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="22s:13"><summary>Which three drug classes carry the highest risk of serious ADEs in older adults, and which classes and error stages dominate preventable ADEs in long-term care?</summary>
 
-<strong>Anticoagulants, opioids, and insulin</strong> (bleeding, delirium, hypoglycemia); LTC preventable ADEs involve cardiovascular (31%), anticoagulants (20%), and psychoactives, mostly during ordering and monitoring. (<a href="?chapter=22#p304">p304</a>)
+<strong>Anticoagulants, opioids, and insulin</strong> (bleeding, delirium, hypoglycemia); LTC preventable ADEs involve cardiovascular (31%), anticoagulants (20%), and psychoactives, mostly during ordering and monitoring. (<a href="?chapter=22#p304">p. 304</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="22s:14"><summary>What are the five steps of medication reconciliation, and what ADE rates occur after hospital transitions?</summary>
 
-<strong>List current and prescribed drugs, compare, decide, and communicate</strong>; ADEs occur in 20% of nursing-home transfers and 25% of home discharges (half preventable). (<a href="?chapter=22#p312">p312</a>)
+<strong>List current and prescribed drugs, compare, decide, and communicate</strong>; ADEs occur in 20% of nursing-home transfers and 25% of home discharges (half preventable). (<a href="?chapter=22#p312">p. 312</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="22s:15"><summary>What does the DRUGS acronym stand for, and what HbA1c targets does AGS Choosing Wisely cite for older adults?</summary>
 
-<strong>Discuss goals, Review medications, Use tools, Geriatric approach, Stop drugs</strong> (sex/gender); avoid drugs <7.5% in most, targeting 7%–7.5% (healthy), 7.5%–8% (<10 yr), 8%–9% (complex). (<a href="?chapter=22#p301">p301</a>)
+<strong>Discuss goals, Review medications, Use tools, Geriatric approach, Stop drugs</strong> (sex/gender); avoid drugs <7.5% in most, targeting 7%–7.5% (healthy), 7.5%–8% (<10 yr), 8%–9% (complex). (<a href="?chapter=22#p301">p. 301</a>)
 
 </details>
 

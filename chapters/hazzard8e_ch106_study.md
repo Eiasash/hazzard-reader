@@ -631,91 +631,91 @@ If preferences remain unclear, review infection severity and life expectancy wit
 
 <details class="study-self-check" data-check-key="106s:recall-1"><summary>Does pyuria convert asymptomatic bacteriuria into symptomatic UTI?</summary>
 
-<strong>No.</strong> Asymptomatic bacteriuria can occur with or without pyuria when localizing genitourinary symptoms are absent. (p1699)
+<strong>No.</strong> Asymptomatic bacteriuria can occur with or without pyuria when localizing genitourinary symptoms are absent. (p. 1699)
 
 </details>
 
 <details class="study-self-check" data-check-key="106s:recall-2"><summary>What distinguishes simple cystitis from complicated UTI in this chapter?</summary>
 
-Simple cystitis is <strong>confined to the bladder</strong>, whereas complicated UTI extends beyond it, including renal-parenchymal pyelonephritis. (p1700)
+Simple cystitis is <strong>confined to the bladder</strong>, whereas complicated UTI extends beyond it, including renal-parenchymal pyelonephritis. (p. 1700)
 
 </details>
 
 <details class="study-self-check" data-check-key="106s:recall-3"><summary>How is recurrent UTI defined?</summary>
 
-<strong>At least 3 symptomatic UTIs in 12 months or 2 in 6 months</strong> after treatment-induced clinical resolution of each episode. (p1700)
+<strong>At least 3 symptomatic UTIs in 12 months or 2 in 6 months</strong> after treatment-induced clinical resolution of each episode. (p. 1700)
 
 </details>
 
 <details class="study-self-check" data-check-key="106s:recall-4"><summary>Does a high postvoid residual consistently predict symptomatic UTI?</summary>
 
-<strong>No.</strong> Study findings conflict, showing no consistent association with symptomatic infection in ambulatory women or long-term-care residents. (p1702)
+<strong>No.</strong> Study findings conflict, showing no consistent association with symptomatic infection in ambulatory women or long-term-care residents. (p. 1702)
 
 </details>
 
 <details class="study-self-check" data-check-key="106s:recall-5"><summary>What ASB-treatment exception is specified for older adults?</summary>
 
-<strong>Endoscopic urologic procedures with mucosal trauma</strong> warrant ASB screening and treatment, as mucosal disruption enables invasive infection. (p1703)
+<strong>Endoscopic urologic procedures with mucosal trauma</strong> warrant ASB screening and treatment, as mucosal disruption enables invasive infection. (p. 1703)
 
 </details>
 
 <details class="study-self-check" data-check-key="106s:recall-6"><summary>Should a urine color or odor change alone establish UTI?</summary>
 
-<strong>No.</strong> Isolated changes in urine color or odor are insufficient and may reflect mild dehydration, diet, or medications. (p1705)
+<strong>No.</strong> Isolated changes in urine color or odor are insufficient and may reflect mild dehydration, diet, or medications. (p. 1705)
 
 </details>
 
 <details class="study-self-check" data-check-key="106s:recall-7"><summary>What are the different purposes of McGeer and Loeb criteria?</summary>
 
-<strong>McGeer tracks nursing-home surveillance; Loeb guides antibiotics:</strong> original and revised McGeer criteria standardize reporting, while Loeb minimum criteria direct clinical treatment. (p1705)
+<strong>McGeer tracks nursing-home surveillance; Loeb guides antibiotics:</strong> original and revised McGeer criteria standardize reporting, while Loeb minimum criteria direct clinical treatment. (p. 1705)
 
 </details>
 
 <details class="study-self-check" data-check-key="106s:recall-8"><summary>What belongs in active monitoring for nonspecific symptoms?</summary>
 
-<strong>Frequent vital-sign, hydration, and symptom checks</strong>, hydration support, alternative-diagnosis assessment, and physician-notification criteria for worsening or persistence prevent delayed care. (p1705)
+<strong>Frequent vital-sign, hydration, and symptom checks</strong>, hydration support, alternative-diagnosis assessment, and physician-notification criteria for worsening or persistence prevent delayed care. (p. 1705)
 
 </details>
 
 <details class="study-self-check" data-check-key="106s:recall-9"><summary>What nitrofurantoin regimen and renal limit does the chapter give for simple cystitis?</summary>
 
-<strong>Nitrofurantoin monohydrate/macrocrystals 100 mg twice daily for 5 days</strong>; avoid if creatinine clearance is below 30 mL/min and avoid long-term suppression. (p1708)
+<strong>Nitrofurantoin monohydrate/macrocrystals 100 mg twice daily for 5 days</strong>; avoid if creatinine clearance is below 30 mL/min and avoid long-term suppression. (p. 1708)
 
 </details>
 
 <details class="study-self-check" data-check-key="106s:recall-10"><summary>What TMP/SMX regimen and local-resistance cutoff are given?</summary>
 
-<strong>Trimethoprim-sulfamethoxazole 160/800 mg twice daily for 3 days</strong> for simple cystitis; avoid empirically if local uropathogen resistance exceeds 20%. (p1708)
+<strong>Trimethoprim-sulfamethoxazole 160/800 mg twice daily for 3 days</strong> for simple cystitis; avoid empirically if local uropathogen resistance exceeds 20%. (p. 1708)
 
 </details>
 
 <details class="study-self-check" data-check-key="106s:recall-11"><summary>Which important TMP/SMX interactions should be recognized?</summary>
 
-<strong>Warfarin, sulfonylureas, and ACEi/ARBs/ARNIs:</strong> raises INR (cut warfarin at least 50% and monitor), worsens hypoglycemia, and risks hyperkalemia in reduced CrCl. (close INR monitoring; in most cases the warfarin dose is cut by at least 50% for the whole course, p1711)
+<strong>Warfarin, sulfonylureas, and ACEi/ARBs/ARNIs:</strong> raises INR (cut warfarin at least 50% and monitor), worsens hypoglycemia, and risks hyperkalemia in reduced CrCl. (close INR monitoring; in most cases the warfarin dose is cut by at least 50% for the whole course, p. 1711)
 
 </details>
 
 <details class="study-self-check" data-check-key="106s:recall-12"><summary>What is the fosfomycin dose and its usual place in simple-cystitis treatment?</summary>
 
-<strong>3 g single oral dose</strong>, reserved for highly resistant pathogens or when first-line agents cannot be used; avoid in complicated UTI. (p1709)
+<strong>3 g single oral dose</strong>, reserved for highly resistant pathogens or when first-line agents cannot be used; avoid in complicated UTI. (p. 1709)
 
 </details>
 
 <details class="study-self-check" data-check-key="106s:recall-13"><summary>Can an older man have simple cystitis?</summary>
 
-<strong>Yes.</strong> Men are not automatically classified as complicated UTI, but require careful assessment for infection extending beyond the bladder. (p1710)
+<strong>Yes.</strong> Men are not automatically classified as complicated UTI, but require careful assessment for infection extending beyond the bladder. (p. 1710)
 
 </details>
 
 <details class="study-self-check" data-check-key="106s:recall-14"><summary>When may a week of antibiotics suffice for an older man with simple cystitis?</summary>
 
-<strong>When symptoms respond promptly within 72 hours</strong>, 7 days of therapy is adequate for most older men with simple cystitis. (p1711)
+<strong>When symptoms respond promptly within 72 hours</strong>, 7 days of therapy is adequate for most older men with simple cystitis. (p. 1711)
 
 </details>
 
 <details class="study-self-check" data-check-key="106s:recall-15"><summary>What warning signs prevent a nonspecific presentation from being treated as routine observation alone?</summary>
 
-<strong>Fever, rigors or chills, unstable vitals, or new clear-cut delirium</strong> require prompt infectious and noninfectious evaluation rather than routine observation alone. (p1712)
+<strong>Fever, rigors or chills, unstable vitals, or new clear-cut delirium</strong> require prompt infectious and noninfectious evaluation rather than routine observation alone. (p. 1712)
 
 </details>
 

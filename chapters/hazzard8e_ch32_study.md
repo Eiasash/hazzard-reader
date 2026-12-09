@@ -360,7 +360,7 @@ Schedule routine dental follow-up every 3 to 6 months, or annually for edentulou
 | 2 g, 30–60 min prior | Amoxicillin endocarditis prophylaxis for highest-risk lesions (never clindamycin) | — |
 | 500 mg / 100 mg / 2 g | Penicillin-allergic prophylaxis: azithromycin/clarithromycin, doxycycline, or cephalexin (no anaphylaxis) | — |
 
-<p class="section-sources">Sources: <a href="?chapter=32#p453">Hazzard p. 453–466</a></p>
+<p class="section-sources">Sources: <a href="?chapter=32#p453">Hazzard pp. 453–466</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2035d983cbbeddc401646b0e,mcq-b53c26359f2994f24955cccd">Asked 2x · 2024, 2022</a></p>
 
 ## Israeli context
@@ -380,90 +380,90 @@ No past exam questions are mapped to Chapter 32 in the 2020–2026 official refe
 
 <details class="study-self-check" data-check-key="32s:1"><summary>Which oral functions can influence health beyond the appearance of the teeth?</summary>
 
-<strong>Chewing, swallowing, speech, sensation, and host defense</strong>; they enable comfortable eating and social interaction. (<a href="?chapter=32#p453">p453</a>)
+<strong>Chewing, swallowing, speech, sensation, and host defense</strong>; they enable comfortable eating and social interaction. (<a href="?chapter=32#p453">p. 453</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="32s:2"><summary>Which structures should be inspected when screening a patient who wears dentures?</summary>
 
-<strong>Remove dentures first; inspect gums, palate, uvula, tongue, mouth floor, cheeks, lips, and teeth</strong> to detect hidden mucosal lesions. (<a href="?chapter=32#p459">p459</a>)
+<strong>Remove dentures first; inspect gums, palate, uvula, tongue, mouth floor, cheeks, lips, and teeth</strong> to detect hidden mucosal lesions. (<a href="?chapter=32#p459">p. 459</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="32s:3"><summary>How do gingivitis and periodontitis differ on examination?</summary>
 
-<strong>Gingivitis inflames gums alone; periodontitis destroys tooth-supporting attachment</strong> (cementum, periodontal ligament, alveolar bone), producing bone loss and tooth mobility. (<a href="?chapter=32#p456">p456</a>)
+<strong>Gingivitis inflames gums alone; periodontitis destroys tooth-supporting attachment</strong> (cementum, periodontal ligament, alveolar bone), producing bone loss and tooth mobility. (<a href="?chapter=32#p456">p. 456</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="32s:4"><summary>Which medicines can produce gingival enlargement?</summary>
 
-<strong>Calcium channel blockers (nifedipine), phenytoin, and cyclosporine</strong>; reviewing these drugs identifies medication-induced gingival overgrowth. (<a href="?chapter=32#p456">p456</a>)
+<strong>Calcium channel blockers (nifedipine), phenytoin, and cyclosporine</strong>; reviewing these drugs identifies medication-induced gingival overgrowth. (<a href="?chapter=32#p456">p. 456</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="32s:5"><summary>Which findings belong in a dental referral?</summary>
 
-<strong>Abnormal tissue, painful, mobile, decayed, fractured, or missing teeth</strong>; also report suspected abscesses immediately and note started antibiotics to avoid duplication. (<a href="?chapter=32#p465">p465</a>)
+<strong>Abnormal tissue, painful, mobile, decayed, fractured, or missing teeth</strong>; also report suspected abscesses immediately and note started antibiotics to avoid duplication. (<a href="?chapter=32#p465">p. 465</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="32s:6"><summary>What should a new complaint of dry mouth prompt you to review?</summary>
 
-<strong>Medications (especially anticholinergics), systemic disease, gland obstruction, and head-and-neck radiotherapy or chemotherapy</strong>; healthy aging alone does not appreciably diminish salivary output. (<a href="?chapter=32#p457">p457</a>)
+<strong>Medications (especially anticholinergics), systemic disease, gland obstruction, and head-and-neck radiotherapy or chemotherapy</strong>; healthy aging alone does not appreciably diminish salivary output. (<a href="?chapter=32#p457">p. 457</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="32s:7"><summary>When might sugar-free gum or a salivary stimulant help?</summary>
 
-<strong>Only when residual functional salivary gland tissue remains</strong> to respond; sugar-free chewing or gustatory stimulation supplements medication review. (<a href="?chapter=32#p458">p458</a>)
+<strong>Only when residual functional salivary gland tissue remains</strong> to respond; sugar-free chewing or gustatory stimulation supplements medication review. (<a href="?chapter=32#p458">p. 458</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="32s:8"><summary>What drug doses does the chapter describe for salivary stimulation?</summary>
 
-<strong>Pilocarpine 5 mg TID–QID or cevimeline 30 mg TID</strong> (Sjögren only) if residual function remains; contraindicated in uncontrolled asthma, narrow-angle glaucoma, acute iritis. (<a href="?chapter=32#p458">p458</a>)
+<strong>Pilocarpine 5 mg TID–QID or cevimeline 30 mg TID</strong> (Sjögren only) if residual function remains; contraindicated in uncontrolled asthma, narrow-angle glaucoma, acute iritis. (<a href="?chapter=32#p458">p. 458</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="32s:9"><summary>What can help when little or no salivary function remains?</summary>
 
-<strong>Saliva substitutes, rinses, and gels</strong> lubricate dry mucosa alongside noncarbonated sugar/caffeine-free fluids, topical fluoride, twice-daily hygiene, overnight denture removal, and lip lubrication. (<a href="?chapter=32#p458">p458</a>)
+<strong>Saliva substitutes, rinses, and gels</strong> lubricate dry mucosa alongside noncarbonated sugar/caffeine-free fluids, topical fluoride, twice-daily hygiene, overnight denture removal, and lip lubrication. (<a href="?chapter=32#p458">p. 458</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="32s:10"><summary>Why examine beneath a poorly fitting denture?</summary>
 
-<strong>To detect pressure ulcers, mucosal hyperplasia, and oral candidiasis</strong> (often with angular cheilitis), since ill-fitting dentures cause chronic trauma and fungal overgrowth. (<a href="?chapter=32#p459">p459</a>)
+<strong>To detect pressure ulcers, mucosal hyperplasia, and oral candidiasis</strong> (often with angular cheilitis), since ill-fitting dentures cause chronic trauma and fungal overgrowth. (<a href="?chapter=32#p459">p. 459</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="32s:11"><summary>When should a persistent oral lesion be biopsied?</summary>
 
-<strong>If not completely healed within 2–3 weeks</strong> after removing suspected triggers (denture, drug); add direct immunofluorescence when autoimmune blistering disease is suspected. (<a href="?chapter=32#p460">p460</a>)
+<strong>If not completely healed within 2–3 weeks</strong> after removing suspected triggers (denture, drug); add direct immunofluorescence when autoimmune blistering disease is suspected. (<a href="?chapter=32#p460">p. 460</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="32s:12"><summary>Which assessment should precede cancer therapy?</summary>
 
-<strong>Comprehensive oral/dental exam, treating focal infections (caries, periodontal), and counseling</strong> on surgery, chemotherapy, and radiotherapy complications (mucositis, salivary hypofunction, osteoradionecrosis). (<a href="?chapter=32#p461">p461</a>)
+<strong>Comprehensive oral/dental exam, treating focal infections (caries, periodontal), and counseling</strong> on surgery, chemotherapy, and radiotherapy complications (mucositis, salivary hypofunction, osteoradionecrosis). (<a href="?chapter=32#p461">p. 461</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="32s:13"><summary>What can make food seem tasteless despite modest age-related taste changes?</summary>
 
-<strong>Impaired olfaction (main flavor-loss driver), medications (threefold complaint rise), salivary hypofunction, oral candidiasis, and poorly fitting dentures</strong> reduce perceived taste. (<a href="?chapter=32#p458">p458</a>)
+<strong>Impaired olfaction (main flavor-loss driver), medications (threefold complaint rise), salivary hypofunction, oral candidiasis, and poorly fitting dentures</strong> reduce perceived taste. (<a href="?chapter=32#p458">p. 458</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="32s:14"><summary>What adaptations can preserve oral hygiene when grip is poor?</summary>
 
-<strong>Enlarge handles or use electric toothbrushes</strong> (sponge/tape, slit ball, bicycle grip) to ease grasp; add caregiver help at least twice daily. (<a href="?chapter=32#p466">p466</a>)
+<strong>Enlarge handles or use electric toothbrushes</strong> (sponge/tape, slit ball, bicycle grip) to ease grasp; add caregiver help at least twice daily. (<a href="?chapter=32#p466">p. 466</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="32s:15"><summary>How might the aims of dental care change near the end of life?</summary>
 
-<strong>Shift from restoration to comfort, pain relief, dignity, and function</strong>; still inspect for painful teeth, hazardous loose appliances, or treatable infection. (<a href="?chapter=32#p465">p465</a>)
+<strong>Shift from restoration to comfort, pain relief, dignity, and function</strong>; still inspect for painful teeth, hazardous loose appliances, or treatable infection. (<a href="?chapter=32#p465">p. 465</a>)
 
 </details>

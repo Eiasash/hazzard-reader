@@ -490,31 +490,31 @@ Sertraline (SSRI) | 200 | p. 929
 
 <details class="study-self-check" data-check-key="60s:recall-1"><summary>How common are neuropsychiatric symptoms (NPS) in dementia, which three are most common, and what defines mild behavioral impairment (MBI)?</summary>
 
-<strong>Up to 98%</strong> develop NPS (depression, apathy, anxiety); MBI is late-life NPS (>6 months, any severity) without dementia or another psychiatric disorder. (<a href="?chapter=60#p919">p919</a>)
+<strong>Up to 98%</strong> develop NPS (depression, apathy, anxiety); MBI is late-life NPS (>6 months, any severity) without dementia or another psychiatric disorder. (<a href="?chapter=60#p919">p. 919</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="60s:recall-2"><summary>Which brief informant tool quantifies NPS in clinic, how many domains does it cover, and what key history element separates dementia behaviors from delirium?</summary>
 
-<strong>NPI-Q (Neuropsychiatric Inventory-Questionnaire)</strong> covers 12 domains plus distress; time course separates years of gradual decline (dementia) from acute fluctuating hours–days (delirium). (<a href="?chapter=60#p922">p922</a>)
+<strong>NPI-Q (Neuropsychiatric Inventory-Questionnaire)</strong> covers 12 domains plus distress; time course separates years of gradual decline (dementia) from acute fluctuating hours–days (delirium). (<a href="?chapter=60#p922">p. 922</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="60s:recall-3"><summary>Which non-obvious medications appear on Hazzard's anticholinergic and delirium-risk list, and which Parkinson drugs worsen psychosis?</summary>
 
-Delirium-risk drugs include <strong>digoxin, furosemide, metoclopramide, ranitidine, dipyridamole, and theophylline</strong>; anticholinergics, amantadine, dopaminergic agents, and COMT inhibitors exacerbate Parkinson hallucinations and delusions. (<a href="?chapter=60#p922">p922</a>)
+Delirium-risk drugs include <strong>digoxin, furosemide, metoclopramide, ranitidine, dipyridamole, and theophylline</strong>; anticholinergics, amantadine, dopaminergic agents, and COMT inhibitors exacerbate Parkinson hallucinations and delusions. (<a href="?chapter=60#p922">p. 922</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="60s:recall-4"><summary>How common are psychotic symptoms in AD (Alzheimer disease) versus in dementia with Lewy bodies or Parkinson disease dementia?</summary>
 
-Psychotic symptoms occur in <strong>20%–30% of Alzheimer disease</strong> patients versus >50% in dementia with Lewy bodies or Parkinson disease dementia. (<a href="?chapter=60#p923">p923</a>)
+Psychotic symptoms occur in <strong>20%–30% of Alzheimer disease</strong> patients versus >50% in dementia with Lewy bodies or Parkinson disease dementia. (<a href="?chapter=60#p923">p. 923</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="60s:recall-5"><summary>How does depression often present atypically in dementia, and what hallucination feature best distinguishes dementia with Lewy bodies (DLB) from Alzheimer disease?</summary>
 
-Depression (up to 50%) causes <strong>agitation, irritability, and anxiety</strong>; well-formed visual hallucinations (people, animals, objects) distinguish DLB; use cholinesterase inhibitors, avoid dopamine-blocking antipsychotics. (<a href="?chapter=60#p923">p923</a>)
+Depression (up to 50%) causes <strong>agitation, irritability, and anxiety</strong>; well-formed visual hallucinations (people, animals, objects) distinguish DLB; use cholinesterase inhibitors, avoid dopamine-blocking antipsychotics. (<a href="?chapter=60#p923">p. 923</a>)
 
 </details>
 
@@ -528,7 +528,7 @@ Depression (up to 50%) causes <strong>agitation, irritability, and anxiety</stro
 
 <details class="study-self-check" data-check-key="60s:recall-6"><summary>What does DICE stand for, and what belongs in the Investigate step?</summary>
 
-<strong>Describe, Investigate, Create, Evaluate</strong>. Investigate assesses modifiable causes: delirium, pain, medical illness, medications, psychiatric comorbidity, sleep, sensory impairment, fear/boredom, environment, unmet needs. (<a href="?chapter=60#p924">p924</a>)
+<strong>Describe, Investigate, Create, Evaluate</strong>. Investigate assesses modifiable causes: delirium, pain, medical illness, medications, psychiatric comorbidity, sleep, sensory impairment, fear/boredom, environment, unmet needs. (<a href="?chapter=60#p924">p. 924</a>)
 
 </details>
 
@@ -540,13 +540,13 @@ Depression (up to 50%) causes <strong>agitation, irritability, and anxiety</stro
 
 <details class="study-self-check" data-check-key="60s:recall-7"><summary>What were the unmet-need rates in MIND at Home, and what caregiver strategies help with delusions/hallucinations and task overwhelm?</summary>
 
-<strong>99% of patients and 97% of caregivers</strong> had unmet needs. Go along without arguing, ignore non-distressing symptoms, and give ≤2 choices or 1–2-step commands. (<a href="?chapter=60#p924">p924</a>)
+<strong>99% of patients and 97% of caregivers</strong> had unmet needs. Go along without arguing, ignore non-distressing symptoms, and give ≤2 choices or 1–2-step commands. (<a href="?chapter=60#p924">p. 924</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="60s:recall-8"><summary>What are the three exceptions allowing psychotropic medication before exhausting nonpharmacologic strategies?</summary>
 
-<strong>Clear-cut major depression, harmful psychosis, or harmful aggression</strong> (causing or risking harm to self or others) warrants early psychotropics to prevent severe harm. (<a href="?chapter=60#p925">p925</a>)
+<strong>Clear-cut major depression, harmful psychosis, or harmful aggression</strong> (causing or risking harm to self or others) warrants early psychotropics to prevent severe harm. (<a href="?chapter=60#p925">p. 925</a>)
 
 </details>
 
@@ -558,13 +558,13 @@ Depression (up to 50%) causes <strong>agitation, irritability, and anxiety</stro
 
 <details class="study-self-check" data-check-key="60s:recall-9"><summary>What are the APA antipsychotic trial duration, tapering, follow-up, and long-acting injectable rules cited in Hazzard?</summary>
 
-<strong>Taper after a 4-week adequate-dose nonresponse</strong>; reassess ≥monthly during taper and ≥4 months after stopping, avoiding long-acting injectables unless chronic psychotic disorder coexists. (<a href="?chapter=60#p927">p927</a>)
+<strong>Taper after a 4-week adequate-dose nonresponse</strong>; reassess ≥monthly during taper and ≥4 months after stopping, avoiding long-acting injectables unless chronic psychotic disorder coexists. (<a href="?chapter=60#p927">p. 927</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="60s:recall-10"><summary>How does antipsychotic mortality behave over time and dose, and what did CATIE-AD show at 36 weeks?</summary>
 
-Mortality is <strong>highest soon after starting and dose-dependent</strong> (haloperidol > atypicals); 36-week CATIE-AD showed no functional gain and cognitive decline equaling 1 placebo year. (<a href="?chapter=60#p927">p927</a>)
+Mortality is <strong>highest soon after starting and dose-dependent</strong> (haloperidol > atypicals); 36-week CATIE-AD showed no functional gain and cognitive decline equaling 1 placebo year. (<a href="?chapter=60#p927">p. 927</a>)
 
 </details>
 
@@ -580,7 +580,7 @@ Mortality is <strong>highest soon after starting and dose-dependent</strong> (ha
 
 <details class="study-self-check" data-check-key="60s:recall-11"><summary>What are the recommended daily dementia NPS doses and hallmark harms of risperidone, olanzapine, quetiapine, haloperidol, and clozapine?</summary>
 
-Daily mg: risperidone 0.25–1 (EPS, cerebrovascular); olanzapine 2.5–10 (metabolic, anticholinergic); quetiapine 12.5–150 (sedation, orthostasis); haloperidol 0.5–5 (EPS, seizures); clozapine 6.25–75 (agranulocytosis, 6-mo weekly CBC). (<a href="?chapter=60#p928">p928</a>)
+Daily mg: risperidone 0.25–1 (EPS, cerebrovascular); olanzapine 2.5–10 (metabolic, anticholinergic); quetiapine 12.5–150 (sedation, orthostasis); haloperidol 0.5–5 (EPS, seizures); clozapine 6.25–75 (agranulocytosis, 6-mo weekly CBC). (<a href="?chapter=60#p928">p. 928</a>)
 
 </details>
 
@@ -590,7 +590,7 @@ Daily mg: risperidone 0.25–1 (EPS, cerebrovascular); olanzapine 2.5–10 (meta
 
 <details class="study-self-check" data-check-key="60s:recall-12"><summary>Why is citalopram capped at 20 mg/day in older patients, and why should paroxetine be avoided in older adults?</summary>
 
-Citalopram causes <strong>dose-dependent QTc prolongation >20 mg</strong> (start 5–10 mg; >60 y); paroxetine is strongly anticholinergic (delirium, urinary retention) with short-half-life withdrawal. (<a href="?chapter=60#p929">p929</a>)
+Citalopram causes <strong>dose-dependent QTc prolongation >20 mg</strong> (start 5–10 mg; >60 y); paroxetine is strongly anticholinergic (delirium, urinary retention) with short-half-life withdrawal. (<a href="?chapter=60#p929">p. 929</a>)
 
 </details>
 
@@ -600,7 +600,7 @@ Citalopram causes <strong>dose-dependent QTc prolongation >20 mg</strong> (start
 
 <details class="study-self-check" data-check-key="60s:recall-13"><summary>Which antidepressants list hyponatremia/SIADH in Hazzard, and what are the therapeutic serum windows of nortriptyline and desipramine?</summary>
 
-<strong>Every SSRI and SNRI</strong> lists hyponatremia/SIADH (neither mirtazapine nor bupropion); therapeutic windows are 50–150 ng/mL (nortriptyline) and 150–300 ng/mL (desipramine). (<a href="?chapter=60#p929">p929</a>)
+<strong>Every SSRI and SNRI</strong> lists hyponatremia/SIADH (neither mirtazapine nor bupropion); therapeutic windows are 50–150 ng/mL (nortriptyline) and 150–300 ng/mL (desipramine). (<a href="?chapter=60#p929">p. 929</a>)
 
 </details>
 
@@ -608,13 +608,13 @@ Citalopram causes <strong>dose-dependent QTc prolongation >20 mg</strong> (start
 
 <details class="study-self-check" data-check-key="60s:recall-14"><summary>What is the evidence for valproate, carbamazepine, cholinesterase inhibitors/memantine, and stimulants in dementia NPS?</summary>
 
-<strong>Valproate is ineffective</strong>; carbamazepine helped (n=51 RCT) but causes enzyme induction/marrow toxicity; ChEIs+memantine modestly curb chronic NPS; methylphenidate (6-/12-wk), not modafinil, helps apathy. (<a href="?chapter=60#p930">p930</a>)
+<strong>Valproate is ineffective</strong>; carbamazepine helped (n=51 RCT) but causes enzyme induction/marrow toxicity; ChEIs+memantine modestly curb chronic NPS; methylphenidate (6-/12-wk), not modafinil, helps apathy. (<a href="?chapter=60#p930">p. 930</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="60s:recall-15"><summary>Benzodiazepines are used in what proportion of AD (Alzheimer disease) patients despite limited efficacy evidence, and which ones are preferred if used?</summary>
 
-Used in <strong>8.5%–20% of AD patients</strong>; prefer short-acting agents (oxazepam, temazepam, or lorazepam) because glucuronidation avoids active metabolites in complex comorbidities. (<a href="?chapter=60#p931">p931</a>)
+Used in <strong>8.5%–20% of AD patients</strong>; prefer short-acting agents (oxazepam, temazepam, or lorazepam) because glucuronidation avoids active metabolites in complex comorbidities. (<a href="?chapter=60#p931">p. 931</a>)
 
 </details>
 

@@ -380,7 +380,7 @@ Determine care level and setting, and implement a mobilization plan. Train famil
 | Number | What it means | Asked? |
 | --- | --- | --- |
 | TUG 25 s (>20 s) | Predicts increased mobility-disability risk; 20–30 s needs evaluation | 2025 |
-| TUG <10 s / <20 s | Normal (<10 s) vs community mobility (<20 s); 3-m walk | 2025 |
+| TUG <10 s / <20 s | Normal (<10 s) vs community mobility (<20 s); ≈ 3-m walk (calculated) | 2025 |
 | SPPB 0–12 | Assesses sarcopenia via 4-m walk, 5 rises, 3 balance stances | 2024 |
 | <2 min (30-s chair stand) | Bedside mobility screen (chair stand, balance, gait speed) | 2023 |
 | Gait speed **<1.0 m/s** | Predicts disability and mortality; >1.2 m/s desired | — |
@@ -398,7 +398,7 @@ Determine care level and setting, and implement a mobilization plan. Train famil
 | 1%–5% / day | Muscle strength loss during enforced bed rest | — |
 | 2 / 5 business days | Post-discharge community assessment (2 d) and tailored plan (5 d) | — |
 
-<p class="section-sources">Sources: <a href="?chapter=50#p743">Hazzard p. 743–756</a></p>
+<p class="section-sources">Sources: <a href="?chapter=50#p743">Hazzard pp. 743–756</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-0e7c860e8f2e9076d408c9f1,mcq-e04066f84a3a95a8b9aab699,mcq-7025f4162f1dd6a89f317d36,mcq-04264ad2870fe33fb2ff62e0">Asked 4x · 2025, 2024, 2023</a></p>
 
 ## Israeli context
@@ -417,91 +417,91 @@ Determine care level and setting, and implement a mobilization plan. Train famil
 
 <details class="study-self-check" data-check-key="50s:1"><summary>What question can reveal preclinical mobility limitation in an independent patient?</summary>
 
-<strong>Ask if they altered 800 m walking or stair climbing</strong>; changing task performance reveals preclinical limitation while remaining independent. (<a href="?chapter=50#p743">p743</a>)
+<strong>Ask if they altered 800 m walking or stair climbing</strong>; changing task performance reveals preclinical limitation while remaining independent. (<a href="?chapter=50#p743">p. 743</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="50s:2"><summary>Which tasks make up the Short Physical Performance Battery (SPPB)?</summary>
 
-<strong>Timed 4-m walk, 5 chair rises, and 3 balance stances</strong> (0–4 each: side-by-side 0–1, semi-tandem 0–1, tandem 0–2) total 0–12, grading mobility. (<a href="?chapter=50#p743">p743</a>)
+<strong>Timed 4-m walk, 5 chair rises, and 3 balance stances</strong> (0–4 each: side-by-side 0–1, semi-tandem 0–1, tandem 0–2) total 0–12, grading mobility. (<a href="?chapter=50#p743">p. 743</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="50s:3"><summary>How do you interpret an SPPB score below 10, and what change is meaningful?</summary>
 
-<strong>&lt;10 flags disability risk; 0.5 (small)/1.0 (substantial) changes are meaningful</strong>; EWGSOP2 ≤8 defines low performance (severe sarcopenia with low strength and muscle quantity/quality). (<a href="?chapter=50#p743">p743</a>)
+<strong>&lt;10 flags disability risk; 0.5 (small)/1.0 (substantial) changes are meaningful</strong>; EWGSOP2 ≤8 defines low performance (severe sarcopenia with low strength and muscle quantity/quality). (<a href="?chapter=50#p743">p. 743</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="50s:4"><summary>What tasks does the Timed Up and Go (TUG) include besides straight walking?</summary>
 
-<strong>Chair rise, 3-m turn, walking back, and sitting down</strong>, timed from "Go", assess postural transitions and turning stability beyond straight walking. (<a href="?chapter=50#p744">p744</a>)
+<strong>Chair rise, 3-m turn, walking back, and sitting down</strong>, timed from "Go", assess postural transitions and turning stability beyond straight walking. (<a href="?chapter=50#p744">p. 744</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="50s:5"><summary>What does a TUG time between 20 and 30 seconds signify?</summary>
 
-<strong>Exceeds &lt;20 s community mobility without &gt;30 s dependence</strong>; meets fall-risk (≥12 s, &gt;15 s) and severe-sarcopenia (≥20 s) cutoffs, warranting sub-task assessment. (<a href="?chapter=50#p744">p744</a>)
+<strong>Exceeds &lt;20 s community mobility without &gt;30 s dependence</strong>; meets fall-risk (≥12 s, &gt;15 s) and severe-sarcopenia (≥20 s) cutoffs, warranting sub-task assessment. (<a href="?chapter=50#p744">p. 744</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="50s:6"><summary>Which distance changes are meaningful on the 6-minute walk test?</summary>
 
-<strong>20 m (small) and 50 m (substantial) mark meaningful change</strong>, separating true endurance change from noise; community ambulators should walk ≥300 m. (<a href="?chapter=50#p744">p744</a>)
+<strong>20 m (small) and 50 m (substantial) mark meaningful change</strong>, separating true endurance change from noise; community ambulators should walk ≥300 m. (<a href="?chapter=50#p744">p. 744</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="50s:7"><summary>How is the long-distance corridor walk (LDCW) scored and interpreted?</summary>
 
-<strong>Record 2-minute distance and 400-m time on a 20-m course</strong>; each extra minute carries a 52% higher mobility-disability rate (HR 1.52), reflecting endurance reserve. (<a href="?chapter=50#p744">p744</a>)
+<strong>Record 2-minute distance and 400-m time on a 20-m course</strong>; each extra minute carries a 52% higher mobility-disability rate (HR 1.52), reflecting endurance reserve. (<a href="?chapter=50#p744">p. 744</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="50s:8"><summary>Why must walking instructions and starting protocol be recorded for gait speed?</summary>
 
-<strong>Rolling versus standing starts, distance, and cueing alter speed</strong>; repeating the identical protocol separates real change (0.05 m/s small, 0.10 m/s substantial) from noise. (<a href="?chapter=50#p744">p744</a>)
+<strong>Rolling versus standing starts, distance, and cueing alter speed</strong>; repeating the identical protocol separates real change (0.05 m/s small, 0.10 m/s substantial) from noise. (<a href="?chapter=50#p744">p. 744</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="50s:9"><summary>How does a stride differ from a step?</summary>
 
-<strong>Steps span opposite feet (~0.5 m); strides span same-foot contacts</strong> (2× step length when symmetric), revealing gait asymmetry during walking. (<a href="?chapter=50#p747">p747</a>)
+<strong>Steps span opposite feet (~0.5 m); strides span same-foot contacts</strong> (2× step length when symmetric), revealing gait asymmetry during walking. (<a href="?chapter=50#p747">p. 747</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="50s:10"><summary>How do double support, foot rotation, and joint propulsion change with normal aging?</summary>
 
-<strong>Longer double support, greater external foot rotation, and hip-flexion compensation</strong> (for weaker ankle push-off, not knee motion; reduced hip extension) trade efficiency for stability. (<a href="?chapter=50#p747">p747</a>)
+<strong>Longer double support, greater external foot rotation, and hip-flexion compensation</strong> (for weaker ankle push-off, not knee motion; reduced hip extension) trade efficiency for stability. (<a href="?chapter=50#p747">p. 747</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="50s:11"><summary>Why can an adequate clinic gait test coexist with restricted mobility at home?</summary>
 
-<strong>Clinic tests gauge flat, well-lit capability, not home context</strong>, where barriers, fear of falling, social support, and daily fluctuations restrict mobility. (<a href="?chapter=50#p745">p745</a>)
+<strong>Clinic tests gauge flat, well-lit capability, not home context</strong>, where barriers, fear of falling, social support, and daily fluctuations restrict mobility. (<a href="?chapter=50#p745">p. 745</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="50s:12"><summary>What should be assessed first when a patient arrives in a wheelchair?</summary>
 
-<strong>Screen bed mobility, chair transfers, and assisted standing or walking</strong> (e.g. HABAM), then identify barriers to guide restoration versus compensation. (<a href="?chapter=50#p751">p751</a>)
+<strong>Screen bed mobility, chair transfers, and assisted standing or walking</strong> (e.g. HABAM), then identify barriers to guide restoration versus compensation. (<a href="?chapter=50#p751">p. 751</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="50s:13"><summary>Which tasks can uncover subclinical loss of mobility reserve when usual walking appears normal?</summary>
 
-<strong>30-s single-foot stand, tandem walk, 6-min &gt;450–500 m, dual-tasking</strong>, obstacles, curved paths, and gait variability challenge reserve to unmask subclinical deficits. (<a href="?chapter=50#p749">p749</a>)
+<strong>30-s single-foot stand, tandem walk, 6-min &gt;450–500 m, dual-tasking</strong>, obstacles, curved paths, and gait variability challenge reserve to unmask subclinical deficits. (<a href="?chapter=50#p749">p. 749</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="50s:14"><summary>Why can excessive assistance or environmental oversimplification worsen mobility?</summary>
 
-<strong>Replacing performable tasks reduces muscle use and practice</strong>, causing disuse muscle loss and progressive dependence (e.g. unnecessary power lift chairs or over-helping). (<a href="?chapter=50#p750">p750</a>)
+<strong>Replacing performable tasks reduces muscle use and practice</strong>, causing disuse muscle loss and progressive dependence (e.g. unnecessary power lift chairs or over-helping). (<a href="?chapter=50#p750">p. 750</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="50s:15"><summary>What must accompany medical treatment of an identified gait impairment, especially in Parkinson disease?</summary>
 
-<strong>Task-specific practice and targeted rehabilitation</strong> (strength, balance, endurance, flexibility, devices, home modifications); Parkinson medication quickens gait while balance stays impaired, raising fall-injury risk. (<a href="?chapter=50#p755">p755</a>)
+<strong>Task-specific practice and targeted rehabilitation</strong> (strength, balance, endurance, flexibility, devices, home modifications); Parkinson medication quickens gait while balance stays impaired, raising fall-injury risk. (<a href="?chapter=50#p755">p. 755</a>)
 
 </details>
 

@@ -428,7 +428,7 @@ Bleeding is painless and often chronic, though occasionally brisk. Endoscopic op
 | 4–6 g/d; ≤4.8 g/d | IBD sulfasalazine (check G6PD) and mesalamine; prednisone ≤60 mg/day | — |
 | 3 mg/kg; 5–10 mg/kg | IBD azathioprine and infliximab (avoid anti-TNF in NYHA III–IV HF) | — |
 
-<p class="section-sources">Sources: <a href="?chapter=84#p1299">Hazzard p. 1299–1313</a></p>
+<p class="section-sources">Sources: <a href="?chapter=84#p1299">Hazzard pp. 1299–1313</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-93ccedd90799481334f485da,mcq-e4acb3e9acd387f3ab55774a">Asked 2x · 2024, 2023</a></p>
 
 ## Test yourself
@@ -440,121 +440,121 @@ Past-exam questions linked to this chapter (2):
 
 <details class="study-self-check" data-check-key="84s:1"><summary>Why can a relatively benign abdominal examination be misleading?</summary>
 
-<strong>Aging blunts visceral sensation</strong>, so perforation, ischemia, or colitis may lack guarding or tenderness, and diverticulitis may have normal WBC counts. (p1299, p1303)
+<strong>Aging blunts visceral sensation</strong>, so perforation, ischemia, or colitis may lack guarding or tenderness, and diverticulitis may have normal WBC counts. (pp. 1299, 1303)
 
 </details>
 
 <details class="study-self-check" data-check-key="84s:2"><summary>Which bowel preparation risk is especially important in an older adult?</summary>
 
-<strong>Avoid sodium phosphate preparations</strong> because fluid shifts can cause electrolyte abnormalities, phosphate nephropathy, and renal failure; use polyethylene glycol (>95% adequate). (p1302)
+<strong>Avoid sodium phosphate preparations</strong> because fluid shifts can cause electrolyte abnormalities, phosphate nephropathy, and renal failure; use polyethylene glycol (>95% adequate). (p. 1302)
 
 </details>
 
 <details class="study-self-check" data-check-key="84s:3"><summary>What is distinctive about diverticular hemorrhage?</summary>
 
-<strong>Brisk, painless, usually right-sided bleeding</strong> despite predominantly left diverticula; it stops spontaneously in 70%–80% and rebleeds in 22%–38%. (p1303)
+<strong>Brisk, painless, usually right-sided bleeding</strong> despite predominantly left diverticula; it stops spontaneously in 70%–80% and rebleeds in 22%–38%. (p. 1303)
 
 </details>
 
 <details class="study-self-check" data-check-key="84s:4"><summary>How should a positive C. difficile PCR be interpreted?</summary>
 
-<strong>Requires compatible diarrhea</strong> (usually post-antibiotic), because PCR detects asymptomatic carriers; toxin immunoassay is highly specific but less sensitive. (p1304–1305)
+<strong>Requires compatible diarrhea</strong> (usually post-antibiotic), because PCR detects asymptomatic carriers; toxin immunoassay is highly specific but less sensitive. (pp. 1304–1305)
 
 </details>
 
 <details class="study-self-check" data-check-key="84s:5"><summary>Why is IV vancomycin inappropriate treatment for C. difficile colitis?</summary>
 
-<strong>It cannot penetrate the colonic lumen</strong>; treat mild-to-moderate colitis with oral vancomycin (125 mg four times daily, 10 days) or retention enema. (p1305)
+<strong>It cannot penetrate the colonic lumen</strong>; treat mild-to-moderate colitis with oral vancomycin (125 mg four times daily, 10 days) or retention enema. (p. 1305)
 
 </details>
 
 <details class="study-self-check" data-check-key="84s:6"><summary>What suggests microscopic colitis despite a normal colonoscopy?</summary>
 
-<strong>Chronic watery, nonbloody diarrhea</strong> in the 6th–8th decade, improving with fasting; exclude infection and biopsy for mucosal inflammation or a collagen band. (p1305–1306)
+<strong>Chronic watery, nonbloody diarrhea</strong> in the 6th–8th decade, improving with fasting; exclude infection and biopsy for mucosal inflammation or a collagen band. (pp. 1305–1306)
 
 </details>
 
 <details class="study-self-check" data-check-key="84s:7"><summary>Which steroid is used to induce remission in microscopic colitis?</summary>
 
-<strong>Oral budesonide 9 mg daily</strong> (also first-line maintenance), because low systemic absorption avoids the adverse effects of prednisone in older adults. (p1306)
+<strong>Oral budesonide 9 mg daily</strong> (also first-line maintenance), because low systemic absorption avoids the adverse effects of prednisone in older adults. (p. 1306)
 
 </details>
 
 <details class="study-self-check" data-check-key="84s:8"><summary>What influences colorectal cancer risk in long-standing IBD?</summary>
 
-<strong>Duration, extent, and inflammation severity</strong>: UC cumulative risk rises from 2% at 10 years to 18% at 30 years (similar in Crohn colitis). (p1309)
+<strong>Duration, extent, and inflammation severity</strong>: UC cumulative risk rises from 2% at 10 years to 18% at 30 years (similar in Crohn colitis). (p. 1309)
 
 </details>
 
 <details class="study-self-check" data-check-key="84s:9"><summary>When does the book begin surveillance in long-standing colonic IBD?</summary>
 
-<strong>8 to 10 years after onset</strong>, repeating colonoscopy with random pancolonic biopsies every 1–3 years (including any retained rectal stump after subtotal colectomy). (p1308–1309)
+<strong>8 to 10 years after onset</strong>, repeating colonoscopy with random pancolonic biopsies every 1–3 years (including any retained rectal stump after subtotal colectomy). (pp. 1308–1309)
 
 </details>
 
 <details class="study-self-check" data-check-key="84s:10"><summary>How can chronic small-bowel ischemia present?</summary>
 
-<strong>Postprandial cramping pain (intestinal angina)</strong>, diarrhea, and food-avoidance weight loss; CT angiography identifies the SMA lesion, where angioplasty is safer than surgery. (p1309)
+<strong>Postprandial cramping pain (intestinal angina)</strong>, diarrhea, and food-avoidance weight loss; CT angiography identifies the SMA lesion, where angioplasty is safer than surgery. (p. 1309)
 
 </details>
 
 <details class="study-self-check" data-check-key="84s:11"><summary>Which setting should raise suspicion for Ogilvie syndrome?</summary>
 
-<strong>Severe illness or pelvic/hip/knee/abdominal surgery</strong> causing acute distention without flatus or stool (e.g. stroke, MI, sepsis) in frail, constipated patients. (<a href="?chapter=87#p1362">Ch 87 p1362</a>)
+<strong>Severe illness or pelvic/hip/knee/abdominal surgery</strong> causing acute distention without flatus or stool (e.g. stroke, MI, sepsis) in frail, constipated patients. (<a href="?chapter=87#p1362">Ch. 87, p. 1362</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="84s:12"><summary>Why pay particular attention to the cecal diameter?</summary>
 
-<strong>Largest radius gives highest wall tension</strong>, making the cecum most prone to ischemia and perforation; ≥12 cm defines megacolon. (p1310)
+<strong>Largest radius gives highest wall tension</strong>, making the cecum most prone to ischemia and perforation; ≥12 cm defines megacolon. (p. 1310)
 
 </details>
 
 <details class="study-self-check" data-check-key="84s:13"><summary>What reversible causes should be addressed in acute pseudo-obstruction?</summary>
 
-<strong>Correct electrolyte deficits (potassium, magnesium), hypoxemia, hypovolemia, and ileus-inducing drugs</strong>, alongside bowel rest and IV hydration; most patients recover. (<a href="?chapter=87#p1362">Ch 87 p1362</a>)
+<strong>Correct electrolyte deficits (potassium, magnesium), hypoxemia, hypovolemia, and ileus-inducing drugs</strong>, alongside bowel rest and IV hydration; most patients recover. (<a href="?chapter=87#p1362">Ch. 87, p. 1362</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="84s:14"><summary>What must be excluded before neostigmine is considered?</summary>
 
-<strong>Mechanical bowel or urinary obstruction and neostigmine hypersensitivity</strong> (absolute contraindications); weigh recent MI, acidosis, asthma, bradycardia, peptic ulcer, and beta-blockers, and monitor closely. (p1311)
+<strong>Mechanical bowel or urinary obstruction and neostigmine hypersensitivity</strong> (absolute contraindications); weigh recent MI, acidosis, asthma, bradycardia, peptic ulcer, and beta-blockers, and monitor closely. (p. 1311)
 
 </details>
 
 <details class="study-self-check" data-check-key="84s:15"><summary>How does steroid use differ in colonic ischemia and microscopic colitis?</summary>
 
-<strong>Avoid systemic steroids in colon ischemia</strong> (higher perforation risk, no benefit), whereas oral budesonide 9 mg daily induces and maintains microscopic colitis remission. (p1306, p1310)
+<strong>Avoid systemic steroids in colon ischemia</strong> (higher perforation risk, no benefit), whereas oral budesonide 9 mg daily induces and maintains microscopic colitis remission. (pp. 1306, 1310)
 
 </details>
 
 <details class="study-self-check" data-check-key="84s:16"><summary>Which electrolyte disorder is named for a dilated colon after hip surgery, and why not hyponatremia?</summary>
 
-<strong>Hypokalemia</strong> blunts acetylcholine gut stimulation and slows transit (exclude in pseudo-obstruction/volvulus); hyponatremia is commoner postoperatively but only a secondary ileus cause. (<a href="?chapter=87#p1361">Ch 87 p1361</a>)
+<strong>Hypokalemia</strong> blunts acetylcholine gut stimulation and slows transit (exclude in pseudo-obstruction/volvulus); hyponatremia is commoner postoperatively but only a secondary ileus cause. (<a href="?chapter=87#p1361">Ch. 87, p. 1361</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="84s:17"><summary>What makes colon ischemia severe rather than moderate?</summary>
 
-<strong>>3 moderate risk factors</strong>, peritoneal signs, pneumatosis/portal venous gas, gangrene, or pancolonic/isolated right-colon ischemia; requires emergent surgical consultation and ICU. (p1311)
+<strong>>3 moderate risk factors</strong>, peritoneal signs, pneumatosis/portal venous gas, gangrene, or pancolonic/isolated right-colon ischemia; requires emergent surgical consultation and ICU. (p. 1311)
 
 </details>
 
 <details class="study-self-check" data-check-key="84s:18"><summary>Who gets antibiotics for diverticulitis?</summary>
 
-<strong>Use selectively in mild immunocompetent disease</strong>; give antibiotics for immunosuppression, frailty, comorbidities, vomiting/refractory symptoms, CRP >140 mg/L, or WBC >15 × 10⁹/L. (p1303; AGA clinical practice update, 2021)
+<strong>Use selectively in mild immunocompetent disease</strong>; give antibiotics for immunosuppression, frailty, comorbidities, vomiting/refractory symptoms, CRP >140 mg/L, or WBC >15 × 10⁹/L. (p. 1303; AGA clinical practice update, 2021)
 
 </details>
 
 <details class="study-self-check" data-check-key="84s:19"><summary>Does a bilious, bloodless nasogastric aspirate exclude an upper GI source of hematochezia?</summary>
 
-<strong>No</strong>; ~15% of upper GI bleeds with serious hematochezia have nonbloody NG aspirates, so unstable hematochezia requires upper endoscopy first. (p1312; Harrison 22e, pp. 319–320)
+<strong>No</strong>; ~15% of upper GI bleeds with serious hematochezia have nonbloody NG aspirates, so unstable hematochezia requires upper endoscopy first. (p. 1312; Harrison 22e, pp. 319–320)
 
 </details>
 
 <details class="study-self-check" data-check-key="84s:20"><summary>When is fecal microbiota therapy offered for C. difficile infection in current practice?</summary>
 
-<strong>After antibiotics for a second recurrence</strong> (3rd episode or failed 6–8-week vancomycin taper), earlier if high-risk; avoid in severely immunocompromised adults. (p1305)
+<strong>After antibiotics for a second recurrence</strong> (3rd episode or failed 6–8-week vancomycin taper), earlier if high-risk; avoid in severely immunocompromised adults. (p. 1305)
 
 </details>
 

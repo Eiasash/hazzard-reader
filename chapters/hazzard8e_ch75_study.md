@@ -482,7 +482,7 @@ Specialized surgical and transcatheter valve options fit selected older patients
 | MS area & severity | Normal 4.0–5.0 cm² (usually symptomatic ~2.5–1.5); severe <1.0 cm², grad >10, PA >50 mm Hg (mod 1.0–1.5, 5–10, 30–50) | [p. 1156](?chapter=75#p1156) |
 
 
-<p class="section-sources">Sources: <a href="?chapter=75#p1149">Hazzard p. 1149–1163</a> (<a href="?chapter=75#book-table-75-1">Tables 75-1</a>–<a href="?chapter=75#book-table-75-15">75-15</a>, <a href="?chapter=75#book-figure-75-1">Figure 75-1</a>).</p>
+<p class="section-sources">Sources: <a href="?chapter=75#p1149">Hazzard pp. 1149–1163</a> (<a href="?chapter=75#book-table-75-1">Tables 75-1</a>–<a href="?chapter=75#book-table-75-15">75-15</a>, <a href="?chapter=75#book-figure-75-1">Figure 75-1</a>).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-92f1bc01da4974c018371e81,mcq-4f72edde12c83ecaea816428,mcq-de92a386e0ddf092e78f5d24,mcq-ca4ef9243406c07cf8276806,mcq-65b34859cab672fc287d6c20,mcq-6773688c3c44df05d7ecb0b5,mcq-a48ff09dba8d7490a501c290,mcq-3e9b544b729728bac5b28c1c,mcq-8b25bc06ab666f9e2b1a5628,mcq-d2c5ea7ebee8dc1b114cfb92,mcq-76fb4ce0edbbab9f1ac529f2,mcq-451247c9890caf3f339aeb4d,mcq-1ca54bc9605d926030d7d932,mcq-c1702190897fa5c2a444d31c,mcq-e4cde6058ec0e9998ca3d55c">Asked 15x · 2026, 2025, 2024, 2023, 2021, 2020</a></p>
 
 ## Israeli context
@@ -533,91 +533,91 @@ Specialized surgical and transcatheter valve options fit selected older patients
 
 <details class="study-self-check" data-check-key="75s:recall-1"><summary>In patients older than 65, what fraction of aortic stenosis is caused by calcific degeneration of a trileaflet valve, and when does bicuspid stenosis typically present?</summary>
 
-<strong>90% calcific trileaflet; bicuspid presents fourth to sixth decade</strong> because abnormal bicuspid leaflet mechanics accelerate calcification earlier in life. (<a href="?chapter=75#p1149">p1149</a>)
+<strong>90% calcific trileaflet; bicuspid presents fourth to sixth decade</strong> because abnormal bicuspid leaflet mechanics accelerate calcification earlier in life. (<a href="?chapter=75#p1149">p. 1149</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="75s:recall-2"><summary>Name the classic symptom triad in aortic stenosis and rank the symptoms by untreated prognosis.</summary>
 
-<strong>Heart failure (worst), syncope, angina</strong>: untreated 50% 2-year mortality, 50% 3-year mortality, and 50% 5-year survival reflect progressive LV decompensation. (<a href="?chapter=75#p1151">p1151</a>)
+<strong>Heart failure (worst), syncope, angina</strong>: untreated 50% 2-year mortality, 50% 3-year mortality, and 50% 5-year survival reflect progressive LV decompensation. (<a href="?chapter=75#p1151">p. 1151</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="75s:recall-3"><summary>On exercise testing in apparently asymptomatic severe aortic stenosis, what defines a positive test and what are the 2-year symptom-free survival rates?</summary>
 
-<strong>Symptoms, &lt;20 mm Hg BP rise, or ST abnormalities</strong> give 19% versus 85% 2-year symptom-free survival by unmasking occult hemodynamic compromise. (<a href="?chapter=75#p1151">p1151</a>)
+<strong>Symptoms, &lt;20 mm Hg BP rise, or ST abnormalities</strong> give 19% versus 85% 2-year symptom-free survival by unmasking occult hemodynamic compromise. (<a href="?chapter=75#p1151">p. 1151</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="75s:recall-4"><summary>What STS risk cutoff defines prohibitive surgical risk for TAVR consideration, and what durability caveat does Hazzard note?</summary>
 
-<strong>STS morbidity/mortality &gt;50%; &gt;5-year durability unknown</strong> (2024 NOTION: equal 10-year death/stroke/MI in lower-risk), favoring TAVR when irreversible comorbidities prohibit SAVR. (<a href="?chapter=75#p1153">p1153</a>)
+<strong>STS morbidity/mortality &gt;50%; &gt;5-year durability unknown</strong> (2024 NOTION: equal 10-year death/stroke/MI in lower-risk), favoring TAVR when irreversible comorbidities prohibit SAVR. (<a href="?chapter=75#p1153">p. 1153</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="75s:recall-5"><summary>How do TAVR and SAVR complications differ, and which patient factors favor SAVR, TAVR, or palliative care?</summary>
 
-<strong>TAVR lowers stroke/bleeding/AF, raises pacemaker/PVL/vascular risk</strong>; longer survival/concomitant surgery favors SAVR, organ comorbidity/chest radiation favors TAVR, &lt;1-year survival or severe frailty/dementia favors palliation. (<a href="?chapter=75#p1151">p1151</a>)
+<strong>TAVR lowers stroke/bleeding/AF, raises pacemaker/PVL/vascular risk</strong>; longer survival/concomitant surgery favors SAVR, organ comorbidity/chest radiation favors TAVR, &lt;1-year survival or severe frailty/dementia favors palliation. (<a href="?chapter=75#p1151">p. 1151</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="75s:recall-6"><summary>In asymptomatic aortic insufficiency, what annual event rate occurs with LVESD &gt;50 mm versus 40–50 mm?</summary>
 
-<strong>19%/year (&gt;50 mm) versus 6%/year (40–50 mm)</strong> develop LV dysfunction, symptoms, or death because systolic dilatation signals failing ventricular compensation. (<a href="?chapter=75#p1153">p1153</a>)
+<strong>19%/year (&gt;50 mm) versus 6%/year (40–50 mm)</strong> develop LV dysfunction, symptoms, or death because systolic dilatation signals failing ventricular compensation. (<a href="?chapter=75#p1153">p. 1153</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="75s:recall-7"><summary>In asymptomatic severe aortic regurgitation with preserved LV function, how do ventricular dimensions guide surgical referral?</summary>
 
-<strong>LVESD &gt;50 mm or progressive LVEDD &gt;65 mm</strong> (&gt;25 mm/m²; confirmed twice, low risk; LVEF &le;55%) prompts surgery before irreversible LV dysfunction. (<a href="?chapter=75#p1155">p1155</a>)
+<strong>LVESD &gt;50 mm or progressive LVEDD &gt;65 mm</strong> (&gt;25 mm/m²; confirmed twice, low risk; LVEF &le;55%) prompts surgery before irreversible LV dysfunction. (<a href="?chapter=75#p1155">p. 1155</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="75s:recall-8"><summary>What is the normal mitral valve area, and at what area do symptoms usually begin in mitral stenosis?</summary>
 
-<strong>Normal 4.0–5.0 cm²; symptoms begin at 2.5–1.5 cm²</strong> because narrowing elevates the transmitral gradient and left atrial pressure, especially during tachycardia. (<a href="?chapter=75#p1156">p1156</a>)
+<strong>Normal 4.0–5.0 cm²; symptoms begin at 2.5–1.5 cm²</strong> because narrowing elevates the transmitral gradient and left atrial pressure, especially during tachycardia. (<a href="?chapter=75#p1156">p. 1156</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="75s:recall-9"><summary>In mitral stenosis, how does 10-year survival compare between sinus rhythm and atrial fibrillation?</summary>
 
-<strong>46% (sinus rhythm) versus 25% (atrial fibrillation)</strong> at 10 years because AF drops atrial kick, shortens diastolic filling, and risks thromboembolism. (<a href="?chapter=75#p1156">p1156</a>)
+<strong>46% (sinus rhythm) versus 25% (atrial fibrillation)</strong> at 10 years because AF drops atrial kick, shortens diastolic filling, and risks thromboembolism. (<a href="?chapter=75#p1156">p. 1156</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="75s:recall-10"><summary>Which echocardiographic score selects patients for percutaneous mitral balloon valvuloplasty, and what gives the most favorable score?</summary>
 
-<strong>Wilkins score</strong> (lowest best): greatest leaflet mobility, least subvalvular thickening, normal leaflet thickness, and least calcification reduce post-dilation regurgitation risk. (<a href="?chapter=75#p1157">p1157</a>)
+<strong>Wilkins score</strong> (lowest best): greatest leaflet mobility, least subvalvular thickening, normal leaflet thickness, and least calcification reduce post-dilation regurgitation risk. (<a href="?chapter=75#p1157">p. 1157</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="75s:recall-11"><summary>What is the most common cause of mitral regurgitation, and roughly what fraction of the population does it affect?</summary>
 
-<strong>Mitral valve prolapse (1%–2.5% of population)</strong>; significant MR affects ~2% because myxomatous leaflet redundancy prevents proper systolic coaptation. (<a href="?chapter=75#p1158">p1158</a>)
+<strong>Mitral valve prolapse (1%–2.5% of population)</strong>; significant MR affects ~2% because myxomatous leaflet redundancy prevents proper systolic coaptation. (<a href="?chapter=75#p1158">p. 1158</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="75s:recall-12"><summary>How does operative mortality compare between mitral valve repair and replacement, overall and in patients older than 70?</summary>
 
-<strong>Repair vs replacement: 2% vs 6% overall; 0.7% vs 14% (&gt;70 years)</strong> because preserving the subvalvular apparatus maintains postoperative LV geometry. (<a href="?chapter=75#p1163">p1163</a>)
+<strong>Repair vs replacement: 2% vs 6% overall; 0.7% vs 14% (&gt;70 years)</strong> because preserving the subvalvular apparatus maintains postoperative LV geometry. (<a href="?chapter=75#p1163">p. 1163</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="75s:recall-13"><summary>What INR range, duration, and aspirin regimen does the book give for bioprosthetic and mechanical aortic valves, and how does current practice differ?</summary>
 
-<strong>Bioprosthetic: INR 2–3 (3 mo), aspirin 75–100mg; mechanical: INR 2–3 (2.5–3.5 high-risk), aspirin 75–325mg</strong>; today INR 2.5 (3.0 high-risk), omitting routine aspirin (excess bleeding). (<a href="?chapter=75#p1161">p1161</a>)
+<strong>Bioprosthetic: INR 2–3 (3 mo), aspirin 75–100mg; mechanical: INR 2–3 (2.5–3.5 high-risk), aspirin 75–325mg</strong>; today INR 2.5 (3.0 high-risk), omitting routine aspirin (excess bleeding). (<a href="?chapter=75#p1161">p. 1161</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="75s:recall-14"><summary>Before elective surgery in a patient with a mechanical aortic valve and no risk factors, how does Hazzard manage warfarin interruption and bridging, and how does current practice differ?</summary>
 
-<strong>Hazzard: hold 48–72h, restart &le;24h, no bridge</strong>; today continue for minor procedures, stop ~5 days (major) because bridging raises bleeding without thrombosis benefit. (<a href="?chapter=75#p1162">p1162</a>)
+<strong>Hazzard: hold 48–72h, restart &le;24h, no bridge</strong>; today continue for minor procedures, stop ~5 days (major) because bridging raises bleeding without thrombosis benefit. (<a href="?chapter=75#p1162">p. 1162</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="75s:recall-15"><summary>Which oral dental endocarditis prophylaxis regimens does the book list for penicillin allergy, and how has AHA guidance changed?</summary>
 
-<strong>Clindamycin 600mg or cephalexin 2g (1h prior)</strong>; 2026 AHA drops clindamycin (toxicity) for azithromycin/clarithromycin 500mg, doxycycline 100mg, or non-anaphylactic/urticarial cephalexin 2g (30–60min). (<a href="?chapter=75#p1161">p1161</a>)
+<strong>Clindamycin 600mg or cephalexin 2g (1h prior)</strong>; 2026 AHA drops clindamycin (toxicity) for azithromycin/clarithromycin 500mg, doxycycline 100mg, or non-anaphylactic/urticarial cephalexin 2g (30–60min). (<a href="?chapter=75#p1161">p. 1161</a>)
 
 </details>
 

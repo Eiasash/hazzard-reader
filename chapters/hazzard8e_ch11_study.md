@@ -387,91 +387,91 @@ Prevention in this setting shifts toward **immediate comfort** and function, inc
 
 <details class="study-self-check" data-check-key="11s:1"><summary>What estimated life expectancy guides cancer screening decisions, and when do the authors advise against colorectal cancer screening?</summary>
 
-<strong>Screen primarily if life expectancy >10 years; avoid colorectal screening <10 years</strong> because limited survival precludes delayed mortality benefits. (<a href="?chapter=11#p157">p157</a>)
+<strong>Screen primarily if life expectancy >10 years; avoid colorectal screening <10 years</strong> because limited survival precludes delayed mortality benefits. (<a href="?chapter=11#p157">p. 157</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="11s:2"><summary>What is the time to benefit for mammography and for fecal occult blood testing (FOBT) to prevent 1 cancer death per 1,000 screened?</summary>
 
-<strong>About 11 years for mammography and 10 years for FOBT</strong>, so older adults with shorter life expectancy face harms without mortality benefit. (<a href="?chapter=11#p160">pp160–161</a>)
+<strong>About 11 years for mammography and 10 years for FOBT</strong>, so older adults with shorter life expectancy face harms without mortality benefit. (<a href="?chapter=11#p160">pp. 160–161</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="11s:3"><summary>Were women older than 75 included in randomized mammography trials, and what is the 10-year false-positive risk of biennial mammography at age ≥75?</summary>
 
-<strong>No women >75 studied; 14%–27% 10-year biennial false-positive risk</strong> (nearly double annually), limiting cost-effective net benefit unless life expectancy is ≥9.5 years. (<a href="?chapter=11#p161">p161</a>)
+<strong>No women >75 studied; 14%–27% 10-year biennial false-positive risk</strong> (nearly double annually), limiting cost-effective net benefit unless life expectancy is ≥9.5 years. (<a href="?chapter=11#p161">p. 161</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="11s:4"><summary>How is an average-risk adult screened for colorectal cancer in Israel, and what follows a positive test?</summary>
 
-<strong>Annual FOBT at ages 50–74; refer positive results for colonoscopy</strong> because noninvasive screening requires endoscopic evaluation to find and remove neoplasia. (<a href="?chapter=11#p162">pp162–163</a>)
+<strong>Annual FOBT at ages 50–74; refer positive results for colonoscopy</strong> because noninvasive screening requires endoscopic evaluation to find and remove neoplasia. (<a href="?chapter=11#p162">pp. 162–163</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="11s:5"><summary>When can cervical cancer (Pap) screening safely stop after age 65?</summary>
 
-<strong>After 3 consecutive negative cytology or 2 negative HPV co-tests within 10 years</strong> (latest ≤5 years), because subsequent cervical cancer risk is minimal. (<a href="?chapter=11#p163">p163</a>)
+<strong>After 3 consecutive negative cytology or 2 negative HPV co-tests within 10 years</strong> (latest ≤5 years), because subsequent cervical cancer risk is minimal. (<a href="?chapter=11#p163">p. 163</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="11s:6"><summary>When did low-dose CT show a mortality benefit in the chapter, and who qualifies for screening in Israel?</summary>
 
-<strong>Benefit emerged after 6 years; screen ages 60–74, ≥20 pack-years</strong> (smoking or quit ≤15 years; repeat Lung-RADS 1 biennially) to detect early lung cancers. (<a href="?chapter=11#p163">pp163–164</a>)
+<strong>Benefit emerged after 6 years; screen ages 60–74, ≥20 pack-years</strong> (smoking or quit ≤15 years; repeat Lung-RADS 1 biennially) to detect early lung cancers. (<a href="?chapter=11#p163">pp. 163–164</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="11s:7"><summary>Why discuss PSA screening before ordering a test?</summary>
 
-<strong>Small mortality benefit takes >10 years, while harms occur sooner</strong>, including biopsy complications and treatment-induced incontinence or sexual dysfunction; discuss risk and overtreatment first. (<a href="?chapter=11#p164">p164</a>)
+<strong>Small mortality benefit takes >10 years, while harms occur sooner</strong>, including biopsy complications and treatment-induced incontinence or sexual dysfunction; discuss risk and overtreatment first. (<a href="?chapter=11#p164">p. 164</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="11s:8"><summary>How do times to benefit compare for treating hypertension versus intensive glycemic control, and which harms arrive first?</summary>
 
-<strong>BP takes 1–5 years (1–3 intensive), intensive glycemia 8–15</strong>; immediate hypoglycemia and 45-day hip fractures after starting antihypertensives precede delayed treatment benefits. (<a href="?chapter=11#p164">p164</a>)
+<strong>BP takes 1–5 years (1–3 intensive), intensive glycemia 8–15</strong>; immediate hypoglycemia and 45-day hip fractures after starting antihypertensives precede delayed treatment benefits. (<a href="?chapter=11#p164">p. 164</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="11s:9"><summary>Which vaccines are indicated broadly by age in older adults, and which is reserved for specific conditions like asplenia or complement deficiency?</summary>
 
-<strong>Broadly age-indicated: influenza, pneumococcal, zoster; reserved: meningococcal</strong>, which targets specific conditions or exposures like asplenia and complement deficiency rather than aging alone. (<a href="?chapter=11#p165">p165</a>)
+<strong>Broadly age-indicated: influenza, pneumococcal, zoster; reserved: meningococcal</strong>, which targets specific conditions or exposures like asplenia and complement deficiency rather than aging alone. (<a href="?chapter=11#p165">p. 165</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="11s:10"><summary>What pneumococcal interval does Hazzard Chapter 11 print, and what is the Td/Tdap schedule for adults older than 65?</summary>
 
-<strong>PCV13 then PPSV23 in 6–12 months (≥8 weeks); one Tdap replacing Td if unboosted after 19, then Td/Tdap every 10 years</strong> for ongoing immunity. (<a href="?chapter=11#p165">p165</a>)
+<strong>PCV13 then PPSV23 in 6–12 months (≥8 weeks); one Tdap replacing Td if unboosted after 19, then Td/Tdap every 10 years</strong> for ongoing immunity. (<a href="?chapter=11#p165">p. 165</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="11s:11"><summary>How effective is two-dose recombinant zoster vaccine (RZV) compared with one-dose live zoster vaccine (ZVL) at age ≥70?</summary>
 
-<strong>RZV: ~91% zoster, 89% PHN prevention vs ZVL 38%, 67%</strong>, providing far stronger protection from age 50 even after prior ZVL. (<a href="?chapter=11#p165">p165</a>)
+<strong>RZV: ~91% zoster, 89% PHN prevention vs ZVL 38%, 67%</strong>, providing far stronger protection from age 50 even after prior ZVL. (<a href="?chapter=11#p165">p. 165</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="11s:12"><summary>What physical activity volume does Hazzard cite, and how can clinicians build exercise self-efficacy?</summary>
 
-<strong>≥30 min moderate ≥5d/wk (or ≥20 vigorous ≥3d/wk) in 10–15 min bouts</strong>; boost self-efficacy via readiness checks, motivational interviewing, action plans, and barrier problem-solving. (<a href="?chapter=11#p166">pp166–167</a>)
+<strong>≥30 min moderate ≥5d/wk (or ≥20 vigorous ≥3d/wk) in 10–15 min bouts</strong>; boost self-efficacy via readiness checks, motivational interviewing, action plans, and barrier problem-solving. (<a href="?chapter=11#p166">pp. 166–167</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="11s:13"><summary>Which two brief tools screen social connection and loneliness, and through what three pathways do social ties affect health?</summary>
 
-<strong>Abbreviated Berkman–Syme social network index and UCLA 3-item loneliness questionnaire</strong>; ties act via health-behavioral, psychological, and physiologic (HPA, catecholamine, immune) pathways. (<a href="?chapter=11#p166">pp166–167</a>)
+<strong>Abbreviated Berkman–Syme social network index and UCLA 3-item loneliness questionnaire</strong>; ties act via health-behavioral, psychological, and physiologic (HPA, catecholamine, immune) pathways. (<a href="?chapter=11#p166">pp. 166–167</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="11s:14"><summary>What threshold defines risky alcohol consumption in adults older than 65, and how does BMI relate to mortality after age 70?</summary>
 
-<strong>>7 drinks/week or binge drinking; after 70, BMI <19 kg/m² has higher mortality</strong> than >35 (BMI >35 vs 19–25 nonsignificant, RR 1.2). (<a href="?chapter=11#p168">pp168–169</a>)
+<strong>>7 drinks/week or binge drinking; after 70, BMI <19 kg/m² has higher mortality</strong> than >35 (BMI >35 vs 19–25 nonsignificant, RR 1.2). (<a href="?chapter=11#p168">pp. 168–169</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="11s:15"><summary>What core principle governs preventive care for nursing-home residents and seriously ill older adults?</summary>
 
-<strong>Weigh time to benefit against limited life expectancy, short-term harms, and competing priorities</strong>, avoiding burdensome care unlikely to yield benefit before death. (<a href="?chapter=11#p169">p169</a>)
+<strong>Weigh time to benefit against limited life expectancy, short-term harms, and competing priorities</strong>, avoiding burdensome care unlikely to yield benefit before death. (<a href="?chapter=11#p169">p. 169</a>)
 
 </details>
 

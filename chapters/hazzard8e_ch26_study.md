@@ -178,7 +178,7 @@ Traffic Ordinance §12B requires reporting patients aged 16 or older to the Medi
 | 5 exceptions | Confidentiality exceptions (third-party danger, mandatory reporting, court order) | — |
 | 8 proof sources | Sources establishing standard of care in malpractice claims | — |
 
-<p class="section-sources">Sources: <a href="?chapter=26#p361">Hazzard p. 361–368</a></p>
+<p class="section-sources">Sources: <a href="?chapter=26#p361">Hazzard pp. 361–368</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9976242ecf825d241593f4bd,mcq-b057a2ce63d661c48b469edf,mcq-ecd64ab60c729ac9474151bc,mcq-7425037b62dd263eb00a7790,mcq-892e75ca458f60b67b249129,mcq-2a733ae05cc2358d92d04f65">Asked 6x · 2026, 2025, 2023, 2021</a></p>
 
 ## Israeli context
@@ -336,73 +336,73 @@ All six past questions test Israeli statutes and Ministry of Health instructions
 
 <details class="study-self-check" data-check-key="26s:recall-1"><summary>Which four elements must a plaintiff prove in a professional negligence (malpractice) claim, and to what standard of proof?</summary>
 
-<strong>Duty, breach, injury, and causation—proved by preponderance of evidence</strong> (more likely than not)—demonstrate substandard care directly caused patient harm. (<a href="?chapter=26#p362">p362</a>)
+<strong>Duty, breach, injury, and causation—proved by preponderance of evidence</strong> (more likely than not)—demonstrate substandard care directly caused patient harm. (<a href="?chapter=26#p362">p. 362</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="26s:recall-2"><summary>To what degree of certainty must causation be shown in a malpractice claim, and what can break the chain of causation?</summary>
 
-<strong>Reasonable (not absolute) medical certainty</strong>; an unforeseeable, superseding force (e.g. suicide) breaks "but for" causation because it independently causes the injury. (<a href="?chapter=26#p363">p363</a>)
+<strong>Reasonable (not absolute) medical certainty</strong>; an unforeseeable, superseding force (e.g. suicide) breaks "but for" causation because it independently causes the injury. (<a href="?chapter=26#p363">p. 363</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="26s:recall-3"><summary>May a clinician deviate from a relevant clinical practice guideline (CPG) for a particular patient?</summary>
 
-<strong>Yes, with documented clinical justification</strong>; individualized care may warrant departing from guidelines, though validated CPGs are increasingly admitted as evidence for either side. (<a href="?chapter=26#p364">p364</a>)
+<strong>Yes, with documented clinical justification</strong>; individualized care may warrant departing from guidelines, though validated CPGs are increasingly admitted as evidence for either side. (<a href="?chapter=26#p364">p. 364</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="26s:recall-4"><summary>Which three elements must be present for a patient's medical decision to be legally valid?</summary>
 
-<strong>Voluntary, informed, and made by a competent, capable patient</strong>; lacking any of these three elements renders medical consent or refusal legally invalid. (<a href="?chapter=26#p364">p364</a>)
+<strong>Voluntary, informed, and made by a competent, capable patient</strong>; lacking any of these three elements renders medical consent or refusal legally invalid. (<a href="?chapter=26#p364">p. 364</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="26s:recall-5"><summary>What are the two competing standards for how much information must be disclosed for informed consent?</summary>
 
-<strong>Reasonable professional (medical custom) and materiality (patient orientation) standards</strong>: what a prudent professional discloses versus what influences a reasonable patient's decision. (<a href="?chapter=26#p364">p364–365</a>)
+<strong>Reasonable professional (medical custom) and materiality (patient orientation) standards</strong>: what a prudent professional discloses versus what influences a reasonable patient's decision. (<a href="?chapter=26#p364">pp. 364–365</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="26s:recall-6"><summary>Is spoken express consent legally adequate, and when should a separate signed form be considered?</summary>
 
-<strong>Yes, if voluntary, competent, and informed</strong>, unless law or accreditation requires writing (e.g. First Schedule); use signed forms for intrusive, risky interventions. (<a href="?chapter=26#p365">p365</a>)
+<strong>Yes, if voluntary, competent, and informed</strong>, unless law or accreditation requires writing (e.g. First Schedule); use signed forms for intrusive, risky interventions. (<a href="?chapter=26#p365">p. 365</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="26s:recall-7"><summary>What five questions make up the functional assessment of decisional capacity?</summary>
 
-<strong>Communicate a decision, give reasons, show logical/factual accuracy, appreciate personal risks/benefits, and comprehend practical implications</strong>; capacity is decision-specific and fluctuates. (<a href="?chapter=26#p365">p365</a>)
+<strong>Communicate a decision, give reasons, show logical/factual accuracy, appreciate personal risks/benefits, and comprehend practical implications</strong>; capacity is decision-specific and fluctuates. (<a href="?chapter=26#p365">p. 365</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="26s:recall-8"><summary>What is the modern standard for surrogate decision-making, and what did it replace?</summary>
 
-<strong>Substituted judgment, replacing the best interests standard</strong>; when feasible, surrogates choose as the patient would based on the patient's own values and preferences. (<a href="?chapter=26#p366">p366</a>)
+<strong>Substituted judgment, replacing the best interests standard</strong>; when feasible, surrogates choose as the patient would based on the patient's own values and preferences. (<a href="?chapter=26#p366">p. 366</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="26s:recall-9"><summary>When family members irreconcilably disagree about an incapacitated patient's care, what should be tried before starting court guardianship?</summary>
 
-<strong>Exhaust less formal approaches—mediation or ethics committee consultation</strong>—before starting guardianship, reserving court intervention only when institutional conflict resolution fails. (<a href="?chapter=26#p366">p366</a>)
+<strong>Exhaust less formal approaches—mediation or ethics committee consultation</strong>—before starting guardianship, reserving court intervention only when institutional conflict resolution fails. (<a href="?chapter=26#p366">p. 366</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="26s:recall-10"><summary>In which driving or firearm situation may the duty of confidentiality be outweighed by danger to others?</summary>
 
-<strong>Insisting on driving with serious sensory/cognitive impairment, or keeping loaded firearms at home</strong>; preventing foreseeable danger to others may outweigh confidentiality. (<a href="?chapter=26#p367">p367</a>)
+<strong>Insisting on driving with serious sensory/cognitive impairment, or keeping loaded firearms at home</strong>; preventing foreseeable danger to others may outweigh confidentiality. (<a href="?chapter=26#p367">p. 367</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="26s:recall-11"><summary>What is the modern ethical and legal standard a health-care surrogate should apply when making decisions for an incapacitated patient?</summary>
 
-<strong>Substituted judgment whenever realistically feasible</strong>, replacing the best-interests standard by choosing what the patient would decide from known preferences and values. (<a href="?chapter=26#p366">p366</a>)
+<strong>Substituted judgment whenever realistically feasible</strong>, replacing the best-interests standard by choosing what the patient would decide from known preferences and values. (<a href="?chapter=26#p366">p. 366</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="26s:recall-12"><summary>Is capacity the same as competence, and does a low cognitive screening score settle capacity?</summary>
 
-<strong>No to both</strong>: capacity is clinical and decision-specific (competence is judicial), and cognitive screening tests correlate poorly with consent capacity. (<a href="?chapter=10#p152">p152</a>)
+<strong>No to both</strong>: capacity is clinical and decision-specific (competence is judicial), and cognitive screening tests correlate poorly with consent capacity. (<a href="?chapter=10#p152">p. 152</a>)
 
 </details>
 
@@ -410,19 +410,19 @@ All six past questions test Israeli statutes and Ministry of Health instructions
 
 <details class="study-self-check" data-check-key="26s:recall-13"><summary>What distinguishes implied consent from express consent, and is implied consent an exception to informed consent?</summary>
 
-<strong>Implied consent is valid consent, not an exception</strong>, reflecting voluntary submission to routine, noninvasive care; express (spoken/written) consent covers intrusive, significantly risky care. (<a href="?chapter=26#p365">p365</a>)
+<strong>Implied consent is valid consent, not an exception</strong>, reflecting voluntary submission to routine, noninvasive care; express (spoken/written) consent covers intrusive, significantly risky care. (<a href="?chapter=26#p365">p. 365</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="26s:recall-14"><summary>What is the legal difference between a court order and a subpoena for releasing confidential medical records?</summary>
 
-<strong>A court order is judge-issued and compels release</strong>, whereas a subpoena is issued administratively by a court clerk without judicial discretion. (<a href="?chapter=26#p368">p368</a>)
+<strong>A court order is judge-issued and compels release</strong>, whereas a subpoena is issued administratively by a court clerk without judicial discretion. (<a href="?chapter=26#p368">p. 368</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="26s:recall-15"><summary>Why is inter-provider communication within the care team legally critical even alongside confidentiality duties?</summary>
 
-<strong>Team sharing is implicitly permitted, and communication failures risk negligence liability</strong>; sharing relevant data ensures care coordination and continuity while preventing patient harm. (<a href="?chapter=26#p367">p367</a>)
+<strong>Team sharing is implicitly permitted, and communication failures risk negligence liability</strong>; sharing relevant data ensures care coordination and continuity while preventing patient harm. (<a href="?chapter=26#p367">p. 367</a>)
 
 </details>
 

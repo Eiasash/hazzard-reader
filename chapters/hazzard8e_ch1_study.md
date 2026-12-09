@@ -371,91 +371,91 @@ Several past-exam questions filed under Chapter 1 come from organ-system chapter
 
 <details class="study-self-check" data-check-key="1s:1"><summary>How does biological aging differ from both disease and development?</summary>
 
-<strong>Aging is neither a disease nor selected development</strong>; natural selection fails to preserve late-life function rarely reached in the wild. (<a href="?chapter=1#p3">p3</a>)
+<strong>Aging is neither a disease nor selected development</strong>; natural selection fails to preserve late-life function rarely reached in the wild. (<a href="?chapter=1#p3">p. 3</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="1s:2"><summary>What two lines of mammalian evidence support viewing aging as a single coordinated, modifiable process?</summary>
 
-<strong>Caloric restriction (60% of intake) and pituitary dwarf mutations</strong> extend rodent lifespan ~40% or more by coordinately delaying multi-tissue aging. (<a href="?chapter=1#p4">p4</a>)
+<strong>Caloric restriction (60% of intake) and pituitary dwarf mutations</strong> extend rodent lifespan ~40% or more by coordinately delaying multi-tissue aging. (<a href="?chapter=1#p4">p. 4</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="1s:3"><summary>In animal studies, what dietary feature best predicts the longest lifespan, and why has "dietary restriction" replaced "caloric restriction"?</summary>
 
-<strong>Low-protein macronutrient balance</strong> best predicts longevity; across 25 fly diets, isocaloric regimens varied widely because lifespan tracked nutrient balance over calories. (<a href="?chapter=1#p5">p5</a>)
+<strong>Low-protein macronutrient balance</strong> best predicts longevity; across 25 fly diets, isocaloric regimens varied widely because lifespan tracked nutrient balance over calories. (<a href="?chapter=1#p5">p. 5</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="1s:4"><summary>How do methionine-restricted rats prove that nutrient-specific signals—not just lower calories—extend mammalian lifespan?</summary>
 
-<strong>Methionine-restricted rats live 40% longer</strong> despite higher calories per gram lean mass, whereas calorie-matched pair-fed controls gain far less lifespan. (<a href="?chapter=1#p6">p6</a>)
+<strong>Methionine-restricted rats live 40% longer</strong> despite higher calories per gram lean mass, whereas calorie-matched pair-fed controls gain far less lifespan. (<a href="?chapter=1#p6">p. 6</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="1s:5"><summary>What did primate studies show, and where did they disagree?</summary>
 
-<strong>Dietary restriction delayed monkey aging and disease; lifespan effects disagreed</strong> due to diet composition, control intake, and veterinary care. (<a href="?chapter=1#p6">p6</a>)
+<strong>Dietary restriction delayed monkey aging and disease; lifespan effects disagreed</strong> due to diet composition, control intake, and veterinary care. (<a href="?chapter=1#p6">p. 6</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="1s:6"><summary>What can clinicians tell an older patient who asks whether dietary restriction prolongs human life?</summary>
 
-<strong>Human lifespan extension is unproven</strong>, though BP and lipids improve; prolonged restriction risks poor wound healing, weaker infection defense, and osteoporosis. (<a href="?chapter=1#p6">p6</a>)
+<strong>Human lifespan extension is unproven</strong>, though BP and lipids improve; prolonged restriction risks poor wound healing, weaker infection defense, and osteoporosis. (<a href="?chapter=1#p6">p. 6</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="1s:7"><summary>How does insulin/IGF signaling regulate FoxO, and what did early-life GH injections and crowded-litter studies show in mice?</summary>
 
-<strong>AKT phosphorylates and exports FoxO</strong>; GH starting at 2 weeks (not 4) blocks dwarf longevity, while 3-week milk restriction extends life 10%–20%. (<a href="?chapter=1#p7">p7</a>)
+<strong>AKT phosphorylates and exports FoxO</strong>; GH starting at 2 weeks (not 4) blocks dwarf longevity, while 3-week milk restriction extends life 10%–20%. (<a href="?chapter=1#p7">p. 7</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="1s:8"><summary>How do mTORC1 and autophagy act in longevity regulation?</summary>
 
-<strong>mTORC1 drives translation and blocks autophagy</strong>; inhibiting mTORC1 (e.g. rapamycin) or boosting autophagy (ATG5) extends lifespan, and autophagy is required in invertebrates. (<a href="?chapter=1#p8">p8</a>)
+<strong>mTORC1 drives translation and blocks autophagy</strong>; inhibiting mTORC1 (e.g. rapamycin) or boosting autophagy (ATG5) extends lifespan, and autophagy is required in invertebrates. (<a href="?chapter=1#p8">p. 8</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="1s:9"><summary>How do mammalian sirtuins affect mouse lifespan when overexpressed?</summary>
 
-<strong>Brain SIRT1 (BRASTO) and male whole-body SIRT6 extend lifespan</strong>; whole-body SIRT1 improves metabolism and reduces some neoplasia without extending overall life. (<a href="?chapter=1#p9">p9</a>)
+<strong>Brain SIRT1 (BRASTO) and male whole-body SIRT6 extend lifespan</strong>; whole-body SIRT1 improves metabolism and reduces some neoplasia without extending overall life. (<a href="?chapter=1#p9">p. 9</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="1s:10"><summary>Why does antioxidant activity alone fail to establish an anti-aging treatment?</summary>
 
-<strong>Antioxidants fail to extend mouse or human lifespan</strong> (and can raise mortality) because aging involves multiple stress pathways; only mitochondrial catalase extended life. (<a href="?chapter=1#p12">p12</a>)
+<strong>Antioxidants fail to extend mouse or human lifespan</strong> (and can raise mortality) because aging involves multiple stress pathways; only mitochondrial catalase extended life. (<a href="?chapter=1#p12">p. 12</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="1s:11"><summary>What two pathways follow critical telomere shortening, and what trade-off does p16/INK4a create?</summary>
 
-<strong>Uncapped telomeres trigger senescence (intact checkpoints) or neoplasia (checkpoint failure)</strong>; rising p16/INK4a suppresses cancer while impairing stem-cell renewal in marrow, brain, and pancreas. (<a href="?chapter=1#p13">p13</a>)
+<strong>Uncapped telomeres trigger senescence (intact checkpoints) or neoplasia (checkpoint failure)</strong>; rising p16/INK4a suppresses cancer while impairing stem-cell renewal in marrow, brain, and pancreas. (<a href="?chapter=1#p13">p. 13</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="1s:12"><summary>How does stature relate to mortality in humans, and what does Ecuadorian Laron dwarfism show?</summary>
 
-<strong>Tallness tracks lower CV and shortness lower cancer mortality</strong> (SES-confounded); Laron dwarfs (low IGF-1/IGF-2) have markedly less cancer and diabetes. (<a href="?chapter=1#p15">p15</a>)
+<strong>Tallness tracks lower CV and shortness lower cancer mortality</strong> (SES-confounded); Laron dwarfs (low IGF-1/IGF-2) have markedly less cancer and diabetes. (<a href="?chapter=1#p15">p. 15</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="1s:13"><summary>Which four drugs extended lifespan in the Interventions Testing Program, and how did their effects vary by sex?</summary>
 
-<strong>Rapamycin, acarbose, canagliflozin, and 17-α-estradiol</strong> extend lifespan: rapamycin both sexes (≤26%); acarbose male 22% (smaller female); canagliflozin 14% median and 17-α-estradiol 19% male-only. (<a href="?chapter=1#p17">p17</a>)
+<strong>Rapamycin, acarbose, canagliflozin, and 17-α-estradiol</strong> extend lifespan: rapamycin both sexes (≤26%); acarbose male 22% (smaller female); canagliflozin 14% median and 17-α-estradiol 19% male-only. (<a href="?chapter=1#p17">p. 17</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="1s:14"><summary>Which genes are linked to human longevity, and why is age at death a flawed phenotype?</summary>
 
-<strong>APOE (GWAS-replicated), FOXO3, and SIRT3</strong> link to longevity; age at death reflects disease-allele depletion by age 90–100 rather than true aging rate. (<a href="?chapter=1#p19">p19</a>)
+<strong>APOE (GWAS-replicated), FOXO3, and SIRT3</strong> link to longevity; age at death reflects disease-allele depletion by age 90–100 rather than true aging rate. (<a href="?chapter=1#p19">p. 19</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="1s:15"><summary>Why do progeroid syndromes provide incomplete models of normal aging?</summary>
 
-<strong>Progerias mimic selected aging traits early while omitting others</strong> (e.g. Werner lacks Alzheimer/hypertension, adds ~100-fold mesenchymal tumors, and causes malleolar ulcers). (<a href="?chapter=1#p20">p20</a>)
+<strong>Progerias mimic selected aging traits early while omitting others</strong> (e.g. Werner lacks Alzheimer/hypertension, adds ~100-fold mesenchymal tumors, and causes malleolar ulcers). (<a href="?chapter=1#p20">p. 20</a>)
 
 </details>
 

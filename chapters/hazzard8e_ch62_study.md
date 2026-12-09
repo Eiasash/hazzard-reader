@@ -548,7 +548,7 @@ AD biomarkers include CSF or plasma amyloid-beta 42:40 (Aβ42:40) ratio, phospho
 | >3 cm | Cerebellar ICH size threshold for surgical evacuation | — |
 | 60 mg q4h | Oral nimodipine dose in aneurysmal subarachnoid hemorrhage | — |
 
-<p class="section-sources">Sources: <a href="?chapter=62#p953">Hazzard p. 953–979</a></p>
+<p class="section-sources">Sources: <a href="?chapter=62#p953">Hazzard pp. 953–979</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-08ad58cb588514eb5cb52bcb,mcq-a27bfbe9359d6d1da40dbdc6,mcq-5df16a1d0d61c7ad67f08df6,mcq-2bf17228f99344b4887b156b,mcq-f8e2b002ef51e8ed9620074a,mcq-de35ec8f8613614fad033467,mcq-ce5e6c2fec8b48bc7e0444b6,mcq-e093e5a4b6fbeef11a52e246,mcq-87d97d9a7a60602c31a10797,mcq-04094d640ab7256b38fe0c81,mcq-452a5972839367e2dbab3541,mcq-1c216c76c7ca78a420618afe,mcq-c659381a9b8442881efcb5a1,mcq-76c3fe4d0034388d48825975,mcq-b46cd8ffb128f21dac24b95e,mcq-0ed5d2ae800de06734a63b64,mcq-e6b1e9f6cadbead54a532673,mcq-fd265aa00a76f0d393b73d2a">Asked 18x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>
 
 ## Israeli context
@@ -561,7 +561,7 @@ AD biomarkers include CSF or plasma amyloid-beta 42:40 (Aβ42:40) ratio, phospho
 
 <details class="study-self-check" data-check-key="62s:clinical-dwi"><summary>Symptoms resolved and the early CT is normal. Which imaging finding still establishes infarction?</summary>
 
-An <strong>acute diffusion-weighted lesion</strong> establishes infarction under the tissue-based definition, because rapid noncontrast CT excludes hemorrhage yet can miss early ischemia. (<a href="?chapter=62#p953">pp953</a>)
+An <strong>acute diffusion-weighted lesion</strong> establishes infarction under the tissue-based definition, because rapid noncontrast CT excludes hemorrhage yet can miss early ischemia. (<a href="?chapter=62#p953">p. 953</a>)
 
 </details>
 
@@ -605,85 +605,85 @@ An <strong>acute diffusion-weighted lesion</strong> establishes infarction under
 
 <details class="study-self-check" data-check-key="62s:recall-2"><summary>How does Hazzard score ABCD² for TIA recurrence risk, and what score indicates elevated risk?</summary>
 
-<strong>Score ≥4 indicates elevated risk</strong>: age >60 (1), BP >140/90 (1), unilateral weakness (2), isolated speech (1), ≥60 (2)/10–59 min (1), diabetes (1). (<a href="?chapter=62#p957">p957</a>)
+<strong>Score ≥4 indicates elevated risk</strong>: age >60 (1), BP >140/90 (1), unilateral weakness (2), isolated speech (1), ≥60 (2)/10–59 min (1), diabetes (1). (<a href="?chapter=62#p957">p. 957</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="62s:recall-3"><summary>What are the five ischemic stroke etiologic subtypes and their approximate shares?</summary>
 
-<strong>Large-artery atherosclerosis (25%), small-vessel lacunar (25%), cardioembolic (20%), cryptogenic (25%–30%), other (5%)</strong>; cardioembolic reaches 40% in oldest old, guiding prevention. (<a href="?chapter=62#p954">p954</a>)
+<strong>Large-artery atherosclerosis (25%), small-vessel lacunar (25%), cardioembolic (20%), cryptogenic (25%–30%), other (5%)</strong>; cardioembolic reaches 40% in oldest old, guiding prevention. (<a href="?chapter=62#p954">p. 954</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="62s:recall-4"><summary>How do anterior cerebral artery (ACA) and middle cerebral artery (MCA) strokes differ clinically?</summary>
 
-<strong>ACA causes contralateral leg weakness</strong>, urinary incontinence, abulia; MCA causes contralateral hemiplegia/sensory loss (complete M1; face/arm cortical), gaze deviation, dominant aphasia, nondominant neglect/anosognosia. (<a href="?chapter=62#p958">p958</a>)
+<strong>ACA causes contralateral leg weakness</strong>, urinary incontinence, abulia; MCA causes contralateral hemiplegia/sensory loss (complete M1; face/arm cortical), gaze deviation, dominant aphasia, nondominant neglect/anosognosia. (<a href="?chapter=62#p958">p. 958</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="62s:recall-5"><summary>What do crossed cranial-nerve and limb deficits localize to, and what characterizes lateral medullary (Wallenberg) ischemia?</summary>
 
-Crossed signs localize to <strong>brainstem</strong> (CN VI lower pons; CN III midbrain); Wallenberg: vertigo, dysphagia, hoarseness, ipsilateral face/contralateral body pain-temp loss, Horner, ataxia. (<a href="?chapter=62#p959">pp959–960</a>)
+Crossed signs localize to <strong>brainstem</strong> (CN VI lower pons; CN III midbrain); Wallenberg: vertigo, dysphagia, hoarseness, ipsilateral face/contralateral body pain-temp loss, Horner, ataxia. (<a href="?chapter=62#p959">pp. 959–960</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="62s:recall-6"><summary>What are the IV alteplase dose, post-thrombolysis blood pressure ceiling, and permissive hypertension ceiling without reperfusion?</summary>
 
-<strong>Alteplase 0.9 mg/kg</strong> (max 90 mg; 10% bolus, 90% over 1h); keep BP <180/105 mmHg ≥24h post-lysis, or SBP ≤220 mmHg 24–48h without reperfusion. (<a href="?chapter=62#p966">p966</a>)
+<strong>Alteplase 0.9 mg/kg</strong> (max 90 mg; 10% bolus, 90% over 1h); keep BP <180/105 mmHg ≥24h post-lysis, or SBP ≤220 mmHg 24–48h without reperfusion. (<a href="?chapter=62#p966">p. 966</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="62s:recall-7"><summary>How is symptomatic intracranial hemorrhage (sICH) after IV thrombolysis managed urgently?</summary>
 
-<strong>Stop thrombolytic immediately</strong>, confirm on CT, give procoagulant reversal (cryoprecipitate, prothrombin complex concentrate, or tranexamic acid), plus neurosurgical/neurocritical-care support to halt bleeding. (<a href="?chapter=62#p966">pp966–970</a>)
+<strong>Stop thrombolytic immediately</strong>, confirm on CT, give procoagulant reversal (cryoprecipitate, prothrombin complex concentrate, or tranexamic acid), plus neurosurgical/neurocritical-care support to halt bleeding. (<a href="?chapter=62#p966">pp. 966–970</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="62s:recall-8"><summary>What is the number needed to treat for early-window mechanical thrombectomy, and does benefit persist in octogenarians?</summary>
 
-<strong>NNT is 2.6 for reduced disability</strong>, persisting in octogenarians: 0–8h anterior-LVO thrombectomy (decent baseline) raised 90-day independence to 46% vs 26.5%. (<a href="?chapter=62#p968">pp968–969</a>)
+<strong>NNT is 2.6 for reduced disability</strong>, persisting in octogenarians: 0–8h anterior-LVO thrombectomy (decent baseline) raised 90-day independence to 46% vs 26.5%. (<a href="?chapter=62#p968">pp. 968–969</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="62s:recall-9"><summary>How long should dual antiplatelet therapy (aspirin plus clopidogrel) continue after minor ischemic stroke or high-risk TIA?</summary>
 
-<strong>21 days</strong> (start ≤24h without IV thrombolysis), reducing recurrent stroke (8.2% vs 11.7%) without 90-day major hemorrhage excess (0.9% vs 0.4%). (<a href="?chapter=62#p971">p971</a>)
+<strong>21 days</strong> (start ≤24h without IV thrombolysis), reducing recurrent stroke (8.2% vs 11.7%) without 90-day major hemorrhage excess (0.9% vs 0.4%). (<a href="?chapter=62#p971">p. 971</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="62s:recall-10"><summary>What degree of symptomatic carotid stenosis warrants early carotid endarterectomy, and within what ideal timeframe?</summary>
 
-<strong>70%–99% or 50%–69% stenosis within 2 weeks</strong> of small stroke/TIA (high vs 1.5%/yr ARR); withhold if <5-year life expectancy, defer severe strokes (reperfusion injury). (<a href="?chapter=62#p972">p972</a>)
+<strong>70%–99% or 50%–69% stenosis within 2 weeks</strong> of small stroke/TIA (high vs 1.5%/yr ARR); withhold if <5-year life expectancy, defer severe strokes (reperfusion injury). (<a href="?chapter=62#p972">p. 972</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="62s:recall-11"><summary>What causes most primary lobar intracerebral hemorrhages after age 55, and what is the annual recurrence rate?</summary>
 
-<strong>Cerebral amyloid angiopathy (~70%; 10%–14%/year recurrence)</strong> causes most primary lobar ICH after age 55, driving high recurrent bleeding risk in sporadic lobar ICH. (<a href="?chapter=62#p976">p976</a>)
+<strong>Cerebral amyloid angiopathy (~70%; 10%–14%/year recurrence)</strong> causes most primary lobar ICH after age 55, driving high recurrent bleeding risk in sporadic lobar ICH. (<a href="?chapter=62#p976">p. 976</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="62s:recall-12"><summary>How do pontine and cerebellar hemorrhages present differently, and what BP target applies in acute ICH?</summary>
 
-<strong>Pontine: coma, quadriplegia, impaired horizontal gaze, pinpoint pupils</strong>; cerebellar: headache, vertigo, nausea/vomiting, ataxia (compression coma); SBP 150–220→140 mmHg (140–160 IV if >220; avoid <140). (<a href="?chapter=62#p975">p975</a>)
+<strong>Pontine: coma, quadriplegia, impaired horizontal gaze, pinpoint pupils</strong>; cerebellar: headache, vertigo, nausea/vomiting, ataxia (compression coma); SBP 150–220→140 mmHg (140–160 IV if >220; avoid <140). (<a href="?chapter=62#p975">p. 975</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="62s:recall-13"><summary>What are the peak time windows for re-rupture, vasospasm, and delayed hydrocephalus after aneurysmal subarachnoid hemorrhage?</summary>
 
-<strong>Re-rupture: first 72h; vasospasm: days 4–14; hydrocephalus: several days–weeks</strong>; oral nimodipine 60 mg q4h reduces delayed ischemia and mortality. (<a href="?chapter=62#p978">p978</a>)
+<strong>Re-rupture: first 72h; vasospasm: days 4–14; hydrocephalus: several days–weeks</strong>; oral nimodipine 60 mg q4h reduces delayed ischemia and mortality. (<a href="?chapter=62#p978">p. 978</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="62s:recall-14"><summary>Why does the chapter recommend against routine empiric platelet transfusion in spontaneous intracerebral hemorrhage and against routine fluoxetine for post-stroke motor recovery?</summary>
 
-<strong>Platelets raise 3-month death/dependence; fluoxetine adds fractures without functional gain</strong>—reserve platelets for planned neurosurgery and oral fluoxetine for mood disorders. (<a href="?chapter=62#p977">p977</a>)
+<strong>Platelets raise 3-month death/dependence; fluoxetine adds fractures without functional gain</strong>—reserve platelets for planned neurosurgery and oral fluoxetine for mood disorders. (<a href="?chapter=62#p977">p. 977</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="62s:recall-15"><summary>What warning symptom suggests ophthalmic-artery embolism from carotid stenosis or giant cell arteritis, and what is the fetal PCA variant?</summary>
 
-<strong>Amaurosis fugax</strong> (transient monocular shade-like loss) or central retinal artery occlusion warrants urgent workup; fetal PCA arises directly from internal carotid artery in 20%–30%. (<a href="?chapter=62#p958">p958</a>)
+<strong>Amaurosis fugax</strong> (transient monocular shade-like loss) or central retinal artery occlusion warrants urgent workup; fetal PCA arises directly from internal carotid artery in 20%–30%. (<a href="?chapter=62#p958">p. 958</a>)
 
 </details>
 

@@ -381,10 +381,10 @@ The 2012 AGS Beers Criteria list both megestrol acetate and cyproheptadine to av
 | Gastric residual > 500 mL | Hold enteral feeds for high gastric residual volume | — |
 | 30°–45° | Head-of-bed elevation during enteral feeding | — |
 | Dextrose < 10%; fat <= 2.5 g/kg/day | Peripheral parenteral dextrose cap; daily lipid limit | — |
-| Glucose <= 200 mg/dL (11.1 mmol/L) | Target glycemic ceiling on parenteral nutrition | — |
+| Glucose <= 200 mg/dL (≈ 11.1 mmol/L, calculated) | Target glycemic ceiling on parenteral nutrition | — |
 | > 60% oral/enteral intake | Stop parenteral nutrition once oral/enteral exceeds 60% | — |
 
-<p class="section-sources">Sources: <a href="?chapter=30#p405">Hazzard p. 405–435</a></p>
+<p class="section-sources">Sources: <a href="?chapter=30#p405">Hazzard pp. 405–435</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-7b26cdc007e22b5187d35b3b,mcq-9133456e88257f8d41edd4d4,mcq-5e8b2616064c7017b1a9e357,mcq-5a499e769081989f66f37ce2,mcq-5f5bd52885b3e44f366df72b,mcq-a7176a5f42d0f58dc5e4419b">Asked 6x · 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
@@ -415,91 +415,91 @@ The 2012 AGS Beers Criteria list both megestrol acetate and cyproheptadine to av
 
 <details class="study-self-check" data-check-key="30s:1"><summary>What degree of weight loss should prompt clinical investigation in an older adult?</summary>
 
-<strong>More than 5% weight loss over 6–12 months</strong> warrants investigation because it predicts higher morbidity and mortality. (<a href="?chapter=30#p405">p405</a>)
+<strong>More than 5% weight loss over 6–12 months</strong> warrants investigation because it predicts higher morbidity and mortality. (<a href="?chapter=30#p405">p. 405</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="30s:2"><summary>What do serum albumin and prealbumin mainly indicate?</summary>
 
-They reflect <strong>inflammatory status, disease severity, and morbidity risk</strong>, making them unreliable markers of nutritional status. (<a href="?chapter=30#p405">p405</a>)
+They reflect <strong>inflammatory status, disease severity, and morbidity risk</strong>, making them unreliable markers of nutritional status. (<a href="?chapter=30#p405">p. 405</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="30s:3"><summary>How many of the six clinical characteristics in the adult malnutrition criteria are recommended for the diagnosis, and what are they?</summary>
 
-<strong>Two or more</strong> of: insufficient energy intake, weight loss, muscle loss, subcutaneous fat loss, fluid accumulation, and reduced functional status (handgrip strength). (<a href="?chapter=30#p424">p424</a>)
+<strong>Two or more</strong> of: insufficient energy intake, weight loss, muscle loss, subcutaneous fat loss, fluid accumulation, and reduced functional status (handgrip strength). (<a href="?chapter=30#p424">p. 424</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="30s:4"><summary>What waist circumference and waist-to-hip ratio define abdominal or central obesity?</summary>
 
-<strong>Waist circumference >88 cm (women) or >102 cm (men)</strong> and waist-to-hip ratio >0.9 (women) or >1.0 (men) define central obesity. (<a href="?chapter=30#p411">p411</a>)
+<strong>Waist circumference >88 cm (women) or >102 cm (men)</strong> and waist-to-hip ratio >0.9 (women) or >1.0 (men) define central obesity. (<a href="?chapter=30#p411">p. 411</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="30s:5"><summary>What is the protein Recommended Dietary Allowance (RDA), and how much protein do acutely ill hospitalized older patients warrant?</summary>
 
-RDA is <strong>0.8 g/kg/day; acutely ill older patients warrant ≥1.5 g/kg/day</strong> (1.0–1.25 possibly needed generally) unless renal or hepatic insufficiency requires restriction. (<a href="?chapter=30#p415">p415</a>)
+RDA is <strong>0.8 g/kg/day; acutely ill older patients warrant ≥1.5 g/kg/day</strong> (1.0–1.25 possibly needed generally) unless renal or hepatic insufficiency requires restriction. (<a href="?chapter=30#p415">p. 415</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="30s:6"><summary>Why are megestrol acetate and cyproheptadine poor choices for weight loss in older adults?</summary>
 
-<strong>They lack efficacy and fail to improve function or survival</strong>; weight gain is mostly fat, and megestrol increases thrombosis, fluid retention, and mortality. (<a href="?chapter=30#p428">p428</a>)
+<strong>They lack efficacy and fail to improve function or survival</strong>; weight gain is mostly fat, and megestrol increases thrombosis, fluid retention, and mortality. (<a href="?chapter=30#p428">p. 428</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="30s:7"><summary>When is a nasal feeding tube appropriate, and when is a percutaneous tube indicated?</summary>
 
-<strong>Nasal tubes suit <30 days; percutaneous gastrostomy, gastrojejunostomy, or jejunostomy suits >4 weeks</strong> when prolonged enteral feeding is anticipated. (<a href="?chapter=30#p430">p430</a>)
+<strong>Nasal tubes suit <30 days; percutaneous gastrostomy, gastrojejunostomy, or jejunostomy suits >4 weeks</strong> when prolonged enteral feeding is anticipated. (<a href="?chapter=30#p430">p. 430</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="30s:8"><summary>At what gastric residual volume (GRV) should you look for remediable causes, and at what volume should tube feeds be held?</summary>
 
-<strong>Assess causes if GRV >250 mL; hold feeds if >500 mL</strong>; avoid routine checks without symptoms or status change. (<a href="?chapter=30#p431">p431</a>)
+<strong>Assess causes if GRV >250 mL; hold feeds if >500 mL</strong>; avoid routine checks without symptoms or status change. (<a href="?chapter=30#p431">p. 431</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="30s:9"><summary>Which electrolyte requirements rise in the first few days of tube feeding a very malnourished patient, and why?</summary>
 
-<strong>Potassium and phosphorus</strong> requirements rise because nutrient utilization drives intracellular electrolyte shifts (refeeding syndrome); monitor glucose and electrolytes daily until stable. (<a href="?chapter=30#p432">p432</a>)
+<strong>Potassium and phosphorus</strong> requirements rise because nutrient utilization drives intracellular electrolyte shifts (refeeding syndrome); monitor glucose and electrolytes daily until stable. (<a href="?chapter=30#p432">p. 432</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="30s:10"><summary>What is the maximum glucose infusion rate in parenteral nutrition, and what does overfeeding glucose cause?</summary>
 
-<strong>Do not exceed 5 mg/kg/min</strong> (~500 g/day for 70 kg); overfeeding causes hyperglycemia, increased CO₂ production, and fatty liver changes. (<a href="?chapter=30#p433">p433</a>)
+<strong>Do not exceed 5 mg/kg/min</strong> (~500 g/day for 70 kg); overfeeding causes hyperglycemia, increased CO₂ production, and fatty liver changes. (<a href="?chapter=30#p433">p. 433</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="30s:11"><summary>What causes most vitamin B12 deficiency in older adults, and why must B12 deficiency be excluded before giving folate alone?</summary>
 
-<strong>Food-cobalamin malabsorption</strong> (atrophic gastritis; crystalline B12 absorbs) causes most cases; folate alone corrects macrocytic anemia while neuropathy and dorsal-column injury progress. (<a href="?chapter=30#p419">p419</a>)
+<strong>Food-cobalamin malabsorption</strong> (atrophic gastritis; crystalline B12 absorbs) causes most cases; folate alone corrects macrocytic anemia while neuropathy and dorsal-column injury progress. (<a href="?chapter=30#p419">p. 419</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="30s:12"><summary>How do calcium carbonate and calcium citrate differ, and why should calcium-oxalate stone formers avoid drastic dietary calcium restriction?</summary>
 
-<strong>Calcium carbonate requires acid (take with food); citrate absorbs without acid</strong>; dietary calcium binds gut oxalate, lowering stone risk. (<a href="?chapter=30#p421">p421</a>)
+<strong>Calcium carbonate requires acid (take with food); citrate absorbs without acid</strong>; dietary calcium binds gut oxalate, lowering stone risk. (<a href="?chapter=30#p421">p. 421</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="30s:13"><summary>What is the maximum dextrose concentration for peripheral parenteral nutrition, and what safety step is mandatory before starting central TPN?</summary>
 
-Peripheral veins tolerate <strong><10% dextrose; central TPN requires radiographic confirmation of catheter tip placement</strong> before starting. (<a href="?chapter=30#p432">pp432–433</a>)
+Peripheral veins tolerate <strong><10% dextrose; central TPN requires radiographic confirmation of catheter tip placement</strong> before starting. (<a href="?chapter=30#p432">pp. 432–433</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="30s:14"><summary>When should parenteral nutrition be tapered and stopped, and what serum glucose ceiling may lower line-infection risk?</summary>
 
-<strong>Taper and stop when oral/enteral intake exceeds 60% of energy needs</strong>; avoiding glucose >200 mg/dL (11.1 mmol/L) may reduce infection risk. (<a href="?chapter=30#p434">pp434–435</a>)
+<strong>Taper and stop when oral/enteral intake exceeds 60% of energy needs</strong>; avoiding glucose >200 mg/dL (11.1 mmol/L) may reduce infection risk. (<a href="?chapter=30#p434">pp. 434–435</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="30s:15"><summary>How do tube feeds compare with assisted oral feeding in advanced dementia?</summary>
 
-<strong>Assisted oral feeding is preferred</strong> because tube feeds fail to improve survival, aspiration, or pressure injuries and may increase agitation and restraints. (<a href="?chapter=30#p435">p435</a>)
+<strong>Assisted oral feeding is preferred</strong> because tube feeds fail to improve survival, aspiration, or pressure injuries and may increase agitation and restraints. (<a href="?chapter=30#p435">p. 435</a>)
 
 </details>
 

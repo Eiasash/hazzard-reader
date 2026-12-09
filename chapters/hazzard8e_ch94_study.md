@@ -285,7 +285,7 @@ AABB transfusion cutoff in general population | 7 | p. 1480
 | VAF ≥2% | CHIP threshold (≥4% X-linked males); 10-fold myeloid malignancy risk | — |
 | 15% (70s); 20% (90s) | CHIP prevalence by decade; baseline lymphopenia affects 25% of elderly | — |
 
-<p class="section-sources">Sources: <a href="?chapter=94#p1473">Hazzard p. 1473–1480</a></p>
+<p class="section-sources">Sources: <a href="?chapter=94#p1473">Hazzard pp. 1473–1480</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5967f5970f29d909cde6fe19,mcq-e3641c7ad953ca3a3d403746,mcq-b64b2a93425c5569d9a155e6,mcq-e8b485ecde3675dc9786a734">Asked 4x · 2024, 2022, 2020</a></p>
 
 ## Israeli context
@@ -308,43 +308,43 @@ AABB transfusion cutoff in general population | 7 | p. 1480
 
 <details class="study-self-check" data-check-key="94s:recall-1"><summary>What are the three hallmarks of the aged hematopoietic system and their respective clinical manifestations?</summary>
 
-<strong>HSC decline, CHIP, and myeloid skewing</strong> impair stress hematopoiesis (4 divisions), raise myeloid malignancy 10-fold, and cause immunodeficiency (~25% lymphopenia, raising mortality). (<a href="?chapter=94#p1473">p1473</a>)
+<strong>HSC decline, CHIP, and myeloid skewing</strong> impair stress hematopoiesis (4 divisions), raise myeloid malignancy 10-fold, and cause immunodeficiency (~25% lymphopenia, raising mortality). (<a href="?chapter=94#p1473">p. 1473</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="94s:recall-2"><summary>How do CHIP and CCUS differ under WHO 2022 criteria, and what are CHIP's age prevalence and top driver genes?</summary>
 
-<strong>CCUS adds persistent non-MDS cytopenia to CHIP</strong> (VAF ≥2%, ≥4% male X-linked; 15% 70s, 20% 90s; DNMT3A, TET2, ASXL1); most never progress. (<a href="?chapter=94#p1475">p1475</a>)
+<strong>CCUS adds persistent non-MDS cytopenia to CHIP</strong> (VAF ≥2%, ≥4% male X-linked; 15% 70s, 20% 90s; DNMT3A, TET2, ASXL1); most never progress. (<a href="?chapter=94#p1475">p. 1475</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="94s:recall-3"><summary>Which intrinsic and bone marrow niche shifts drive HSC aging and myeloid skewing?</summary>
 
-<strong>CpG C→T drift, ROS, Wnt5a–Cdc42 loss, and sinusoidal shift</strong> age HSCs; marrow fat, β-adrenergic tone, and IL-1/IL-6 inflammaging skew toward myelopoiesis. (<a href="?chapter=94#p1476">p1476</a>)
+<strong>CpG C→T drift, ROS, Wnt5a–Cdc42 loss, and sinusoidal shift</strong> age HSCs; marrow fat, β-adrenergic tone, and IL-1/IL-6 inflammaging skew toward myelopoiesis. (<a href="?chapter=94#p1476">p. 1476</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="94s:recall-4"><summary>Does normal aging lower hemoglobin, and how is unexplained anemia of the elderly (UAE) defined?</summary>
 
-<strong>No; aging spares hemoglobin</strong> (<13 g/dL men, <12 g/dL nonpregnant women). UAE (34%–44%) is strictly a diagnosis of exclusion, often reflecting blunted EPO. (<a href="?chapter=94#p1479">p1479</a>)
+<strong>No; aging spares hemoglobin</strong> (<13 g/dL men, <12 g/dL nonpregnant women). UAE (34%–44%) is strictly a diagnosis of exclusion, often reflecting blunted EPO. (<a href="?chapter=94#p1479">p. 1479</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="94s:recall-5"><summary>Which tests belong in Tier 1 versus Tier 2 of the anemia evaluation, and when is bone marrow biopsy mandatory?</summary>
 
-<strong>Tier 1: CBC/diff, retics, ferritin/iron, creatinine, B12/RBC folate, TFTs/LFTs</strong>; Tier 2: EPO, copper, zinc, CRP, LDH, haptoglobin, SPEP; mandatory biopsy if malignancy suspected. (<a href="?chapter=94#p1480">p1480</a>)
+<strong>Tier 1: CBC/diff, retics, ferritin/iron, creatinine, B12/RBC folate, TFTs/LFTs</strong>; Tier 2: EPO, copper, zinc, CRP, LDH, haptoglobin, SPEP; mandatory biopsy if malignancy suspected. (<a href="?chapter=94#p1480">p. 1480</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="94s:recall-6"><summary>Why is alternate-day oral iron preferred, when is IV iron chosen, and what are the KDIGO 2026 CKD ESA thresholds?</summary>
 
-<strong>Oral iron raises hepcidin ≤24h</strong>, blocking next-day absorption; give IV if oral fails, and start CKD ESA (post-iron) at Hb 8.5–10.0 g/dL (target <11.5). (<a href="?chapter=94#p1480">p1480</a>)
+<strong>Oral iron raises hepcidin ≤24h</strong>, blocking next-day absorption; give IV if oral fails, and start CKD ESA (post-iron) at Hb 8.5–10.0 g/dL (target <11.5). (<a href="?chapter=94#p1480">p. 1480</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="94s:recall-7"><summary>How do Hazzard's transfusion thresholds compare with AABB 2023/2025 guidelines and adapted chronic hemolysis?</summary>
 
-<strong>Thresholds are <7 g/dL generally</strong> (<7.5 cardiac surgery, <8 ischemia/orthopedic/CVD, <10 acute MI); do not raise stable chronic hemolytic baselines (6–7 g/dL) needlessly. (<a href="?chapter=94#p1480">p1480</a>)
+<strong>Thresholds are <7 g/dL generally</strong> (<7.5 cardiac surgery, <8 ischemia/orthopedic/CVD, <10 acute MI); do not raise stable chronic hemolytic baselines (6–7 g/dL) needlessly. (<a href="?chapter=94#p1480">p. 1480</a>)
 
 </details>
 
@@ -352,49 +352,49 @@ AABB transfusion cutoff in general population | 7 | p. 1480
 
 <details class="study-self-check" data-check-key="94s:recall-8"><summary>How many self-renewal divisions does a hematopoietic stem cell undergo before losing regenerative potential, and what cells supply daily blood?</summary>
 
-<strong>HSCs undergo 4 self-renewal divisions</strong> before dormancy, losing regenerative potential on the 5th; downstream multipotent repopulating progenitors (MultiRPs) supply daily blood. (<a href="?chapter=94#p1474">p1474</a>)
+<strong>HSCs undergo 4 self-renewal divisions</strong> before dormancy, losing regenerative potential on the 5th; downstream multipotent repopulating progenitors (MultiRPs) supply daily blood. (<a href="?chapter=94#p1474">p. 1474</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="94s:recall-9"><summary>How common is baseline lymphopenia in older adults, and what is its prognostic significance?</summary>
 
-<strong>About 25% of older adults</strong> have baseline lymphopenia, which serves as an independent risk factor for mortality. (<a href="?chapter=94#p1476">p1476</a>)
+<strong>About 25% of older adults</strong> have baseline lymphopenia, which serves as an independent risk factor for mortality. (<a href="?chapter=94#p1476">p. 1476</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="94s:recall-10"><summary>What are the WHO hemoglobin cutoffs defining anemia, and how does community anemia prevalence change from age ≥65 to ≥85?</summary>
 
-<strong>Hb <13 g/dL (<130 g/L) men and <12 g/dL (<120 g/L) nonpregnant women</strong>; prevalence rises from >10% at ≥65 to >20% at ≥85. (<a href="?chapter=94#p1479">p1479</a>)
+<strong>Hb <13 g/dL (<130 g/L) men and <12 g/dL (<120 g/L) nonpregnant women</strong>; prevalence rises from >10% at ≥65 to >20% at ≥85. (<a href="?chapter=94#p1479">p. 1479</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="94s:recall-11"><summary>What are the approximate shares of major anemia etiologies in older adults?</summary>
 
-<strong>UAE leads (34%–44%)</strong>, followed by iron deficiency (12%–20%), chronic inflammation (6%–20%), MDS (9%–16%), CKD (4%–8%), B12/folate (0%–14%), and hematologic malignancy (0%–2%). (<a href="?chapter=94#p1480">p1480</a>)
+<strong>UAE leads (34%–44%)</strong>, followed by iron deficiency (12%–20%), chronic inflammation (6%–20%), MDS (9%–16%), CKD (4%–8%), B12/folate (0%–14%), and hematologic malignancy (0%–2%). (<a href="?chapter=94#p1480">p. 1480</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="94s:recall-12"><summary>How large was the perioperative hemoglobin drop after hip-fracture surgery in the Halm et al. (2004) cohort, and why does recovery lag in older adults?</summary>
 
-<strong>Mean hemoglobin dropped 2.8 ± 1.6 g/dL</strong> (n = 550; 93.0% anemic at nadir) because aged HSCs mount blunted stress-induced hematopoiesis. (<a href="?chapter=94#p1474">p1474</a>)
+<strong>Mean hemoglobin dropped 2.8 ± 1.6 g/dL</strong> (n = 550; 93.0% anemic at nadir) because aged HSCs mount blunted stress-induced hematopoiesis. (<a href="?chapter=94#p1474">p. 1474</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="94s:recall-13"><summary>Which single-nucleotide mutation predominates in aging HSCs, and how does marrow niche localization shift with age?</summary>
 
-<strong>C→T (CpG→TpG) transitions predominate</strong> from 5-methylcytosine deamination, while aged HSCs migrate away from bone-surface periendosteal arteriolar niches toward sinusoidal niches. (<a href="?chapter=94#p1477">p1477</a>)
+<strong>C→T (CpG→TpG) transitions predominate</strong> from 5-methylcytosine deamination, while aged HSCs migrate away from bone-surface periendosteal arteriolar niches toward sinusoidal niches. (<a href="?chapter=94#p1477">p. 1477</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="94s:recall-14"><summary>When should intravenous iron be avoided despite documented iron deficiency?</summary>
 
-Avoid intravenous iron <strong>during active infection</strong>, as exogenous iron promotes microbial growth and can worsen systemic infection. (<a href="?chapter=94#p1480">p1480</a>)
+Avoid intravenous iron <strong>during active infection</strong>, as exogenous iron promotes microbial growth and can worsen systemic infection. (<a href="?chapter=94#p1480">p. 1480</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="94s:recall-15"><summary>What serum ferritin thresholds diagnose iron deficiency in uncomplicated older adults versus inflammatory states, heart failure, or CKD?</summary>
 
-<strong>Ferritin <45 ng/mL (45–70 µg/L older adults)</strong> diagnoses uncomplicated deficiency; chronic inflammation, heart failure, or CKD requires <100 ng/mL or TSAT <20%. (<a href="?chapter=94#p1480">p1480</a>)
+<strong>Ferritin <45 ng/mL (45–70 µg/L older adults)</strong> diagnoses uncomplicated deficiency; chronic inflammation, heart failure, or CKD requires <100 ng/mL or TSAT <20%. (<a href="?chapter=94#p1480">p. 1480</a>)
 
 </details>
 

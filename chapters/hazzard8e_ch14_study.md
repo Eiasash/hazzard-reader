@@ -360,7 +360,7 @@ no: Disseminate to early adopters with explicit eligibility and outcomes using P
 | 6 practices | Long-term program sustainability steps (include patient on advisory committee) | — |
 | 4 pillars | Project ECHO dissemination: technology, best practices, case learning, outcome tracking | — |
 
-<p class="section-sources">Sources: <a href="?chapter=14#p191">Hazzard p. 191–205</a></p>
+<p class="section-sources">Sources: <a href="?chapter=14#p191">Hazzard pp. 191–205</a></p>
 
 ## Israeli context
 
@@ -373,91 +373,91 @@ Israel's universal National Health Insurance Law (1994) organizes geriatric hosp
 
 <details class="study-self-check" data-check-key="14s:1"><summary>What should a hospital measure before introducing a geriatrics model?</summary>
 
-<strong>The local clinical problem and baseline outcomes</strong>, enabling the team to track progress over time, benchmark sites, and verify implementation fidelity. (p191–194, p203–204)
+<strong>The local clinical problem and baseline outcomes</strong>, enabling the team to track progress over time, benchmark sites, and verify implementation fidelity. (pp. 191–194, 203–204)
 
 </details>
 
 <details class="study-self-check" data-check-key="14s:2"><summary>Which four elements identify the Acute Care for Elders (ACE) approach?</summary>
 
-<strong>Prepared environment, patient-centered nursing, medical review, and daily interdisciplinary rounds with admission discharge planning</strong> prevent hospital-associated disability and shorten stay. (p194–195)
+<strong>Prepared environment, patient-centered nursing, medical review, and daily interdisciplinary rounds with admission discharge planning</strong> prevent hospital-associated disability and shorten stay. (pp. 194–195)
 
 </details>
 
 <details class="study-self-check" data-check-key="14s:3"><summary>Why ask about dressing and walking at admission to an ACE unit?</summary>
 
-To <strong>preserve or restore baseline independence</strong>, as admission and pre-illness function guides daily mobility care and post-discharge support from day one. (p194)
+To <strong>preserve or restore baseline independence</strong>, as admission and pre-illness function guides daily mobility care and post-discharge support from day one. (p. 194)
 
 </details>
 
 <details class="study-self-check" data-check-key="14s:4"><summary>How can a hospital apply ACE principles when older patients are scattered across wards?</summary>
 
-Use <strong>MACE, ACE Consult Service, or ACE Tracker (with e-geriatrician)</strong> to deliver ACE assessment and transition planning across wards without a dedicated unit. (p194, p197–198)
+Use <strong>MACE, ACE Consult Service, or ACE Tracker (with e-geriatrician)</strong> to deliver ACE assessment and transition planning across wards without a dedicated unit. (pp. 194, 197–198)
 
 </details>
 
 <details class="study-self-check" data-check-key="14s:5"><summary>Which five delirium risk factors does HELP address besides cognitive impairment?</summary>
 
-<strong>Sleep deprivation, immobility, visual and hearing impairment, and dehydration</strong>; each receives a nonpharmacologic protocol in hospitalized adults aged ≥70 years with ≥1 risk factor. (p198)
+<strong>Sleep deprivation, immobility, visual and hearing impairment, and dehydration</strong>; each receives a nonpharmacologic protocol in hospitalized adults aged ≥70 years with ≥1 risk factor. (p. 198)
 
 </details>
 
 <details class="study-self-check" data-check-key="14s:6"><summary>Which delirium outcomes did the HELP Delirium Prevention Trial improve, and which did it not change?</summary>
 
-<strong>Incidence fell (15.0% to 9.9%, matched OR 0.60) with fewer days/episodes; severity and recurrence did not fall.</strong> Primary prevention beats reversing established delirium. (p198–199)
+<strong>Incidence fell (15.0% to 9.9%, matched OR 0.60) with fewer days/episodes; severity and recurrence did not fall.</strong> Primary prevention beats reversing established delirium. (pp. 198–199)
 
 </details>
 
 <details class="study-self-check" data-check-key="14s:7"><summary>Which model builds geriatric nursing expertise across hospital units through resource nurses?</summary>
 
-<strong>Nurses Improving Care for Health System Elders (NICHE)</strong> uses Geriatric Resource Nurses to deploy geriatric protocols across hospital, long-term, and home settings. (p199)
+<strong>Nurses Improving Care for Health System Elders (NICHE)</strong> uses Geriatric Resource Nurses to deploy geriatric protocols across hospital, long-term, and home settings. (p. 199)
 
 </details>
 
 <details class="study-self-check" data-check-key="14s:8"><summary>How do the two models named STRIDE differ?</summary>
 
-<strong>Inpatient STRIDE starts walking within 24 h; outpatient is nurse-led fall prevention.</strong> Inpatient curbs deconditioning; outpatient showed no significant serious fall injury reduction. (p196, p199–200, p202)
+<strong>Inpatient STRIDE starts walking within 24 h; outpatient is nurse-led fall prevention.</strong> Inpatient curbs deconditioning; outpatient showed no significant serious fall injury reduction. (pp. 196, 199–200, 202)
 
 </details>
 
 <details class="study-self-check" data-check-key="14s:9"><summary>Which perioperative model fits an older adult admitted urgently with a hip fracture versus one preparing for elective surgery?</summary>
 
-<strong>AGS CoCare: Ortho (hip fracture) versus Duke POSH (elective surgery)</strong>; Ortho co-manages urgent fracture care, while POSH optimizes high-risk preoperative patients. (p200)
+<strong>AGS CoCare: Ortho (hip fracture) versus Duke POSH (elective surgery)</strong>; Ortho co-manages urgent fracture care, while POSH optimizes high-risk preoperative patients. (p. 200)
 
 </details>
 
 <details class="study-self-check" data-check-key="14s:10"><summary>Who performs the core in-home assessment in GRACE, and how does GRACE handle the patient's primary care physician?</summary>
 
-<strong>Nurse practitioner and social worker; patient keeps own PCP</strong>, performing initial and annual home assessments supported by 12 protocols and a geriatrician-led team. (<a href="?chapter=14#p200">p200–202</a>)
+<strong>Nurse practitioner and social worker; patient keeps own PCP</strong>, performing initial and annual home assessments supported by 12 protocols and a geriatrician-led team. (<a href="?chapter=14#p200">pp. 200–202</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="14s:12"><summary>Which three steps distinguish STEADI from generic advice to be careful?</summary>
 
-<strong>Screen for fall risk, assess modifiable contributors, and intervene directly</strong>, because screening alone without targeted risk intervention does not prevent falls. (p202)
+<strong>Screen for fall risk, assess modifiable contributors, and intervene directly</strong>, because screening alone without targeted risk intervention does not prevent falls. (p. 202)
 
 </details>
 
 <details class="study-self-check" data-check-key="14s:13"><summary>Which program pairs targeted home repairs with occupational therapy and nursing?</summary>
 
-<strong>CAPABLE (Community Aging in Place—Advancing Better Living for Elders)</strong> aligns occupational therapy, nursing, and handyman repairs with self-identified daily activity goals. (p196, p203)
+<strong>CAPABLE (Community Aging in Place—Advancing Better Living for Elders)</strong> aligns occupational therapy, nursing, and handyman repairs with self-identified daily activity goals. (pp. 196, 203)
 
 </details>
 
 <details class="study-self-check" data-check-key="14s:14"><summary>What distinguishes Home-Based Primary Care (HBPC) from a single home safety assessment or transitional visit?</summary>
 
-<strong>Ongoing longitudinal primary care with on-call coverage</strong>, assuming continuing interdisciplinary care for frail homebound adults without intending return to office visits. (p202)
+<strong>Ongoing longitudinal primary care with on-call coverage</strong>, assuming continuing interdisciplinary care for frail homebound adults without intending return to office visits. (p. 202)
 
 </details>
 
 <details class="study-self-check" data-check-key="14s:15"><summary>A replicated geriatrics model shows little improvement after launch at a new hospital. What must leaders evaluate before abandoning it?</summary>
 
-<strong>Audit population fit, measure reliability, communication, training, and fidelity</strong>, benchmarking outcomes against baseline to separate incomplete implementation from true model failure. (p191–194, p204)
+<strong>Audit population fit, measure reliability, communication, training, and fidelity</strong>, benchmarking outcomes against baseline to separate incomplete implementation from true model failure. (pp. 191–194, 204)
 
 </details>
 
 <details class="study-self-check" data-check-key="14s:11"><summary>What are the core 4Ms of Age-Friendly Health Systems, and what fifth M does Harrison 22e add?</summary>
 
-<strong>What Matters, Medication, Mentation, Mobility, plus fifth M Multicomplexity</strong>; together they provide a structured framework for whole-person geriatric care across settings. (<a href="?chapter=14#p192">p192</a>)
+<strong>What Matters, Medication, Mentation, Mobility, plus fifth M Multicomplexity</strong>; together they provide a structured framework for whole-person geriatric care across settings. (<a href="?chapter=14#p192">p. 192</a>)
 
 </details>
 

@@ -197,66 +197,66 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 | Age ≥50 years | Incarcerated older-adult cutoff; 10–15 years accelerated aging | — |
 | Age ≥60 years | Aging coordinating center eligibility threshold | — |
 
-<p class="section-sources">Sources: <a href="?chapter=6#p95">Hazzard p. 95–105</a></p>
+<p class="section-sources">Sources: <a href="?chapter=6#p95">Hazzard pp. 95–105</a></p>
 
 ## Test yourself
 
 **1. Which domains belong to the chapter's social-determinants framework?**
 
-<details><summary>Answer</summary>Economic stability, education, health care, neighborhood and built environment, and the social or community context. (p95–96)</details>
+<details><summary>Answer</summary>Economic stability, education, health care, neighborhood and built environment, and the social or community context. (pp. 95–96)</details>
 
 **2. How does the chapter define a health disparity?**
 
-<details><summary>Answer</summary>A difference in health outcomes arising from unjust or inequitable conditions, particularly those affecting disadvantaged populations. (p97–98)</details>
+<details><summary>Answer</summary>A difference in health outcomes arising from unjust or inequitable conditions, particularly those affecting disadvantaged populations. (pp. 97–98)</details>
 
 **3. What does pursuing health equity require beyond describing a difference?**
 
-<details><summary>Answer</summary>Identifying and addressing barriers to optimal health, with attention to people historically excluded from opportunities and resources. (p98)</details>
+<details><summary>Answer</summary>Identifying and addressing barriers to optimal health, with attention to people historically excluded from opportunities and resources. (p. 98)</details>
 
 **4. How can a housing hazard involve more than one level of influence?**
 
-<details><summary>Answer</summary>An individual may see the risk while a lease limits modifications, local affordable options are scarce and public policy shapes housing access. (p96–97)</details>
+<details><summary>Answer</summary>An individual may see the risk while a lease limits modifications, local affordable options are scarce and public policy shapes housing access. (pp. 96–97)</details>
 
 **5. Why should race not be used as the biological mechanism for a disparity?**
 
-<details><summary>Answer</summary>It is a social construct. Racism and unequal exposure to resources, hazards or treatment can affect health through identifiable pathways. (p97–99)</details>
+<details><summary>Answer</summary>It is a social construct. Racism and unequal exposure to resources, hazards or treatment can affect health through identifiable pathways. (pp. 97–99)</details>
 
 **6. What does intersectionality add to an assessment?**
 
-<details><summary>Answer</summary>It asks how interacting identities and systems of disadvantage shape this individual's experience, beyond any one group label. (p98, p100)</details>
+<details><summary>Answer</summary>It asks how interacting identities and systems of disadvantage shape this individual's experience, beyond any one group label. (pp. 98, 100)</details>
 
 **7. How could historical mortgage discrimination affect health decades later?**
 
-<details><summary>Answer</summary>Restrictions on credit and homeownership shaped where people could live, accumulated household wealth and access to neighborhood opportunities. (p99)</details>
+<details><summary>Answer</summary>Restrictions on credit and homeownership shaped where people could live, accumulated household wealth and access to neighborhood opportunities. (p. 99)</details>
 
 **8. How does the weathering hypothesis complement a critical-period explanation?**
 
-<details><summary>Answer</summary>Weathering emphasizes chronic, accumulated exposure to structural disadvantage. The developmental view emphasizes timing during critical periods or developmental windows (such as fetal and infant stages). (p100)</details>
+<details><summary>Answer</summary>Weathering emphasizes chronic, accumulated exposure to structural disadvantage. The developmental view emphasizes timing during critical periods or developmental windows (such as fetal and infant stages). (p. 100)</details>
 
 **9. How can an open-ended life story reveal a current health barrier?**
 
-<details><summary>Answer</summary>Asking about past work, home, community and relationships can reveal financial constraints, unsafe conditions or sources of support that a checklist misses. (p101–103)</details>
+<details><summary>Answer</summary>Asking about past work, home, community and relationships can reveal financial constraints, unsafe conditions or sources of support that a checklist misses. (pp. 101–103)</details>
 
 **10. Why might assessment reasonably take several visits?**
 
-<details><summary>Answer</summary>Sensitive experiences may need trust and time. Spreading the discussion can reduce burden and allow the person to choose what to disclose. (p102)</details>
+<details><summary>Answer</summary>Sensitive experiences may need trust and time. Spreading the discussion can reduce burden and allow the person to choose what to disclose. (p. 102)</details>
 
 **11. What else should be elicited alongside discrimination and health risks?**
 
-<details><summary>Answer</summary>Coping strategies, health-promoting behavior, strengths and the people or communities that support the patient. (p102)</details>
+<details><summary>Answer</summary>Coping strategies, health-promoting behavior, strengths and the people or communities that support the patient. (p. 102)</details>
 
 **12. How should the clinician establish who belongs in a conversation about care?**
 
-<details><summary>Answer</summary>Ask whom the patient wants included and how they describe those relationships, using the patient's language and chosen form of address. (p102–103)</details>
+<details><summary>Answer</summary>Ask whom the patient wants included and how they describe those relationships, using the patient's language and chosen form of address. (pp. 102–103)</details>
 
 **13. Why is a positive social-needs screen only the beginning of a referral?**
 
-<details><summary>Answer</summary>The service must exist, be accessible and fit the need. Establish a contact, document the plan and follow up on what happened. (p103–104)</details>
+<details><summary>Answer</summary>The service must exist, be accessible and fit the need. Establish a contact, document the plan and follow up on what happened. (pp. 103–104)</details>
 
 **14. When advising someone to stop driving, what communication and practical steps matter most in the chapter's case?**
 
-<details><summary>Answer</summary>Ask whom the patient wants contacted rather than assuming a spouse or next-of-kin from chart labels, address immediate safe transport home, and arrange workable support and transportation alternatives. (p104–105)</details>
+<details><summary>Answer</summary>Ask whom the patient wants contacted rather than assuming a spouse or next-of-kin from chart labels, address immediate safe transport home, and arrange workable support and transportation alternatives. (pp. 104–105)</details>
 
 **15. Give an organizational intervention that a single bedside referral cannot accomplish.**
 
-<details><summary>Answer</summary>Build partnerships between clinical and community services, set up a system for follow-up, or change workforce and funding practices that affect access across a population. (p102–103)</details>
+<details><summary>Answer</summary>Build partnerships between clinical and community services, set up a system for follow-up, or change workforce and funding practices that affect access across a population. (pp. 102–103)</details>

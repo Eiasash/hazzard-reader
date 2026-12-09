@@ -384,26 +384,26 @@ Substantial clinical improvement is a **gait-speed gain of 0.1 m/s or more**. A 
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
 | GLIM malnutrition criteria | 5 criteria (3 phenotypic, 2 etiologic); low mass with normal strength/gait favors malnutrition | [p. 736](?chapter=49#p736) · 2026 |
-| Protein target, healthy older adults | 1–1.2 g/kg/day (up from 0.8 g/kg/day; 70–84 g/day for 70 kg) | [p. 737](?chapter=49#p737) · 2024 |
+| Protein target, healthy older adults | 1–1.2 g/kg/day (up from 0.8 g/kg/day; ≈ 70–84 g/day for 70 kg, calculated) | [p. 737](?chapter=49#p737) · 2024 |
 | Resistance exercise prescription | Upper and lower limbs ≥2×/week (weights or elastic bands); ~3 mo minimum for objective gain (aerobic alone fails) | [p. 737](?chapter=49#p737) · 2024, 2020 |
-| SARC-F screen (5 items, 0–10) | ≥4 positive (~95% specificity; Ch. 49 prints >4, >1 high sensitivity); 4.5 kg lift, 10 steps up, 1–3 falls = 1 | [p. 734](?chapter=49#p734), [Ch. 51 p. 771](?chapter=51#p771) · 2024 |
-| SPPB score & disability cutoff | 0–12 (4-m walk, 5 chair rises, 3 balance stands); <10 indicates disability risk | [p. 735](?chapter=49#p735), [Ch. 50 p. 743](?chapter=50#p743) · 2024, 2023 |
+| SARC-F screen (5 items, 0–10) | ≥4 positive (~95% specificity; Ch. 49 prints >4, >1 high sensitivity); ≈ 4.5 kg lift (calculated), 10 steps up, 1–3 falls = 1 | [p. 734](?chapter=49#p734), [Ch. 51, p. 771](?chapter=51#p771) · 2024 |
+| SPPB score & disability cutoff | 0–12 (4-m walk, 5 chair rises, 3 balance stands); <10 indicates disability risk | [p. 735](?chapter=49#p735), [Ch. 50, p. 743](?chapter=50#p743) · 2024, 2023 |
 | EWGSOP2 low grip / gait cutoffs | Grip <27 kg (men), <16 kg (women); gait speed ≤0.8 m/s (gait grades severity) | [p. 732](?chapter=49#p732), [p. 735](?chapter=49#p735) · 2023, 2021 |
 | Asian Working Group for Sarcopenia (AWGS) cutoffs | Grip <28 kg (men), <18 kg (women); gait speed <1.0 m/s | [p. 735](?chapter=49#p735) |
 | Sarcopenia Definition and Outcomes Consortium (SDOC) cutoffs | Grip <35.5 kg (men), <20 kg (women); gait ≤0.8 m/s* (*2014 FNIH proxy; excludes DXA mass) | [p. 732](?chapter=49#p732), [p. 735](?chapter=49#p735) |
-| Gait speed (4–6 m track) | Desired >1.2 m/s; <1.0 m/s disability risk; <0.6 m/s slow; <0.4 m/s very slow; even 0.1 m/s loss predicts worse outcomes | [p. 735](?chapter=49#p735), [Ch. 50 p. 744](?chapter=50#p744) |
-| Timed Up and Go (TUG) | <10 s normal; <20 s community mobile; >30 s needs mobility assistance (>14 s falls screen) | [Ch. 50 p. 744](?chapter=50#p744), [Ch. 51 p. 771](?chapter=51#p771) |
-| Fried physical frailty phenotype | 5 criteria; ≥3 frail, 1–2 prefrail, 0 robust (shares weight loss, grip, gait) | [p. 736](?chapter=49#p736), [Ch. 42 p. 621](?chapter=42#p621) |
-| Protein target, disease / stress | Up to 1.5 g/kg/day in disease (Ch. 30: ≥1.5 acute illness unless renal/hepatic limit; 1.2–1.4 injury; 1.4–1.8 severe stress/sepsis) | [p. 737](?chapter=49#p737), [Ch. 30 p. 415](?chapter=30#p415), [Ch. 30 p. 425](?chapter=30#p425) |
-| Meaningful treatment response | Gait speed +0.10 m/s (+0.05 m/s small) or SPPB +1.0 point (Ch. 49 prints >0.1 m/s, >1 point) | [p. 738](?chapter=49#p738), [Ch. 50 p. 743](?chapter=50#p743), [Ch. 50 p. 744](?chapter=50#p744) |
-| Drugs, testosterone, vitamin D | No drug approved; testosterone <200–300 ng/dL (6.9–10.4 nmol/L) may raise mass without clear functional gain; vitamin D may help only severe deficiency | [p. 737](?chapter=49#p737), [p. 738](?chapter=49#p738) |
+| Gait speed (4–6 m track) | Desired >1.2 m/s; <1.0 m/s disability risk; <0.6 m/s slow; <0.4 m/s very slow; even 0.1 m/s loss predicts worse outcomes | [p. 735](?chapter=49#p735), [Ch. 50, p. 744](?chapter=50#p744) |
+| Timed Up and Go (TUG) | <10 s normal; <20 s community mobile; >30 s needs mobility assistance (>14 s falls screen) | [Ch. 50, p. 744](?chapter=50#p744), [Ch. 51, p. 771](?chapter=51#p771) |
+| Fried physical frailty phenotype | 5 criteria; ≥3 frail, 1–2 prefrail, 0 robust (shares weight loss, grip, gait) | [p. 736](?chapter=49#p736), [Ch. 42, p. 621](?chapter=42#p621) |
+| Protein target, disease / stress | Up to 1.5 g/kg/day in disease (Ch. 30: ≥1.5 acute illness unless renal/hepatic limit; 1.2–1.4 injury; 1.4–1.8 severe stress/sepsis) | [p. 737](?chapter=49#p737), [Ch. 30, p. 415](?chapter=30#p415), [Ch. 30, p. 425](?chapter=30#p425) |
+| Meaningful treatment response | Gait speed +0.10 m/s (+0.05 m/s small) or SPPB +1.0 point (Ch. 49 prints >0.1 m/s, >1 point) | [p. 738](?chapter=49#p738), [Ch. 50, p. 743](?chapter=50#p743), [Ch. 50, p. 744](?chapter=50#p744) |
+| Drugs, testosterone, vitamin D | No drug approved; testosterone <200–300 ng/dL (≈ 6.9–10.4 nmol/L, calculated) may raise mass without clear functional gain; vitamin D may help only severe deficiency | [p. 737](?chapter=49#p737), [p. 738](?chapter=49#p738) |
 | Community prevalence & incidence | Around 10%–15% with function (p. 729: ~10%) vs up to 40% mass-only; incidence may exceed 3%/year (no clear sex difference) | [p. 729](?chapter=49#p729), [p. 732](?chapter=49#p732) |
 | Inpatient & care prevalence | >20% hospitalized (acutely ill); >40% nursing homes; may exceed 50% post-acute/rehabilitation | [p. 733](?chapter=49#p733) |
 | Mortality risk | 3–4× higher than peers of similar health (impact may be higher >80 years) | [p. 733](?chapter=49#p733) |
 | Muscle mass & strength aging | Mass ~8%/decade after 40 (mean 24% lost by 70 vs 30; rate almost doubles >70); strength ~3%–4%/year after 50 | [p. 729](?chapter=49#p729) |
 
 
-<p class="section-sources">Sources: <a href="?chapter=49#p729">Hazzard p. 729–738</a>; <a href="?chapter=30#p415">Ch. 30 p. 415</a>, <a href="?chapter=30#p425">p. 425</a>; <a href="?chapter=42#p621">Ch. 42 p. 621</a>; <a href="?chapter=50#p743">Ch. 50 p. 743–744</a>; <a href="?chapter=51#p771">Ch. 51 p. 771</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=49#p729">Hazzard pp. 729–738</a>; <a href="?chapter=30#p415">Ch. 30, p. 415</a>, <a href="?chapter=30#p425">p. 425</a>; <a href="?chapter=42#p621">Ch. 42, p. 621</a>; <a href="?chapter=50#p743">Ch. 50, pp. 743–744</a>; <a href="?chapter=51#p771">Ch. 51, p. 771</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-26395cd7bc1ac5981b1b7da5,mcq-e8a56f26a86525647deb9581,mcq-59f85952926fe582c920abfa,mcq-54abfb3201d262c46e1c4f83,mcq-e04066f84a3a95a8b9aab699,mcq-a476927383fb7c173d729ef2,mcq-f6ef6ea91e391566fe18e81f,mcq-31782ec7576d24363ccf2c35">Asked 8x · 2026, 2024, 2023, 2021, 2020</a></p>
 
 ## Israeli context
@@ -434,91 +434,91 @@ Substantial clinical improvement is a **gait-speed gain of 0.1 m/s or more**. A 
 
 <details class="study-self-check" data-check-key="49s:recall-1"><summary>How rapidly do muscle mass, muscle strength, and motor units decline with aging?</summary>
 
-<strong>Mass falls 8%/decade after 40 (doubling after 70), strength 3%–4%/year after 50</strong>; motor units drop 40% by 70 (one-third in nonagenarians), driving weakness. (<a href="?chapter=49#p729">p729</a>)
+<strong>Mass falls 8%/decade after 40 (doubling after 70), strength 3%–4%/year after 50</strong>; motor units drop 40% by 70 (one-third in nonagenarians), driving weakness. (<a href="?chapter=49#p729">p. 729</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="49s:recall-2"><summary>Under the chapter's EWGSOP2 approach, what comes first, what confirms muscle involvement, and what indicates severity?</summary>
 
-<strong>Low strength (probable) first, quantity/quality confirms, performance grades severity</strong>; assessing strength first triggers timely intervention. (<a href="?chapter=49#p732">p732</a>)
+<strong>Low strength (probable) first, quantity/quality confirms, performance grades severity</strong>; assessing strength first triggers timely intervention. (<a href="?chapter=49#p732">p. 732</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="49s:recall-3"><summary>Which domain is assessed by BIA and DXA, handgrip, and SPPB?</summary>
 
-<strong>Muscle mass (BIA/DXA), strength (handgrip), composite physical performance (SPPB)</strong>; combining domains separates tissue loss from functional decline. (<a href="?chapter=49#p734">p734</a>)
+<strong>Muscle mass (BIA/DXA), strength (handgrip), composite physical performance (SPPB)</strong>; combining domains separates tissue loss from functional decline. (<a href="?chapter=49#p734">p. 734</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="49s:recall-4"><summary>What are all five SARC-F components?</summary>
 
-<strong>Strength, Assistance walking, Rising, Climbing stairs, past-year Falls</strong> (4.5 kg/10 lb, room, chair/bed, 10 steps up); self-report rapidly screens sarcopenia risk. (<a href="?chapter=49#p734">p734</a>)
+<strong>Strength, Assistance walking, Rising, Climbing stairs, past-year Falls</strong> (4.5 kg/10 lb, room, chair/bed, 10 steps up); self-report rapidly screens sarcopenia risk. (<a href="?chapter=49#p734">p. 734</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="49s:recall-5"><summary>What cutoff tradeoff does the book describe for SARC-F, and has screening proved cost-effective?</summary>
 
-<strong>Cutoffs >1 favor sensitivity, ≥4/10 (>4, ~95% specificity) favor specificity; cost-effectiveness is unproven</strong> universally or in selected settings. (<a href="?chapter=49#p734">p734</a>)
+<strong>Cutoffs >1 favor sensitivity, ≥4/10 (>4, ~95% specificity) favor specificity; cost-effectiveness is unproven</strong> universally or in selected settings. (<a href="?chapter=49#p734">p. 734</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="49s:recall-6"><summary>Give the EWGSOP2 grip and gait thresholds, and explain the SDOC gait footnote.</summary>
 
-<strong>EWGSOP2: grip <27 kg (men), <16 kg (women), gait ≤0.8 m/s</strong>; SDOC sets no precise cutoff, citing 2014 FNIH consensus (≤0.8 m/s). (<a href="?chapter=49#p735">p735</a>)
+<strong>EWGSOP2: grip <27 kg (men), <16 kg (women), gait ≤0.8 m/s</strong>; SDOC sets no precise cutoff, citing 2014 FNIH consensus (≤0.8 m/s). (<a href="?chapter=49#p735">p. 735</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="49s:recall-7"><summary>What may cause low grip strength other than sarcopenia, and why still act on the finding?</summary>
 
-<strong>Hand osteoarthritis, low motivation, depression, stroke, neurologic/balance, or peripheral vascular disease</strong>; intervene because low grip predicts adverse outcomes regardless of cause. (<a href="?chapter=49#p735">p735</a>)
+<strong>Hand osteoarthritis, low motivation, depression, stroke, neurologic/balance, or peripheral vascular disease</strong>; intervene because low grip predicts adverse outcomes regardless of cause. (<a href="?chapter=49#p735">p. 735</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="49s:recall-8"><summary>How do you interpret low muscle mass when grip strength and gait speed are normal and food intake is poor?</summary>
 
-<strong>Malnutrition (GLIM: low mass phenotypic, poor intake etiologic)</strong>; normal strength and gait argue against sarcopenia, whereas both low suggests secondary sarcopenia. (<a href="?chapter=49#p736">p736</a>)
+<strong>Malnutrition (GLIM: low mass phenotypic, poor intake etiologic)</strong>; normal strength and gait argue against sarcopenia, whereas both low suggests secondary sarcopenia. (<a href="?chapter=49#p736">p. 736</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="49s:recall-9"><summary>What does SPPB add to gait speed, and what can replace a dynamometer when needed?</summary>
 
-<strong>SPPB adds three-stance balance and five chair rises (4-m walk); sit-to-stand (>15 s) proxies strength</strong>, capturing lower-limb power/endurance (TUG tests performance). (<a href="?chapter=49#p735">p735</a>)
+<strong>SPPB adds three-stance balance and five chair rises (4-m walk); sit-to-stand (>15 s) proxies strength</strong>, capturing lower-limb power/endurance (TUG tests performance). (<a href="?chapter=49#p735">p. 735</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="49s:recall-10"><summary>What is the status of pharmacotherapy for sarcopenia, and what did TRAVERSE find for testosterone?</summary>
 
-<strong>No drug is approved; TRAVERSE found testosterone MACE noninferiority (more AF, AKI, PE)</strong>, and <200–300 ng/dL (6.9–10.4 nmol/L) adds mass without functional benefit. (<a href="?chapter=49#p737">pp737–738</a>)
+<strong>No drug is approved; TRAVERSE found testosterone MACE noninferiority (more AF, AKI, PE)</strong>, and <200–300 ng/dL (6.9–10.4 nmol/L) adds mass without functional benefit. (<a href="?chapter=49#p737">pp. 737–738</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="49s:recall-11"><summary>How do cachexia and physical frailty overlap with, but differ from, sarcopenia?</summary>
 
-<strong>Cachexia causes catabolic wasting; frailty shares grip, gait, weight loss</strong>; cachexia resists sarcopenia therapy, and nonmuscular frailty differs from mild sarcopenia. (<a href="?chapter=49#p736">p736</a>)
+<strong>Cachexia causes catabolic wasting; frailty shares grip, gait, weight loss</strong>; cachexia resists sarcopenia therapy, and nonmuscular frailty differs from mild sarcopenia. (<a href="?chapter=49#p736">p. 736</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="49s:recall-12"><summary>What exercise prescription is supported, and when might measurable benefit appear?</summary>
 
-<strong>Upper/lower-limb resistance exercise (weights/bands) ≥2×/week, improving near 3 months</strong>; start supervised then transition unsupervised, as cardiovascular exercise alone will not help. (<a href="?chapter=49#p737">p737</a>)
+<strong>Upper/lower-limb resistance exercise (weights/bands) ≥2×/week, improving near 3 months</strong>; start supervised then transition unsupervised, as cardiovascular exercise alone will not help. (<a href="?chapter=49#p737">p. 737</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="49s:recall-13"><summary>What protein targets does the chapter give for healthy older adults and those with disease?</summary>
 
-<strong>1.0–1.2 g/kg/day if healthy, up to 1.5 g/kg/day in disease</strong> (up from 0.8 g/kg/day), adding complete high-protein oral supplements when meals fall short. (<a href="?chapter=49#p737">p737</a>)
+<strong>1.0–1.2 g/kg/day if healthy, up to 1.5 g/kg/day in disease</strong> (up from 0.8 g/kg/day), adding complete high-protein oral supplements when meals fall short. (<a href="?chapter=49#p737">p. 737</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="49s:recall-14"><summary>What limits the conclusions about HMB, leucine, and vitamin D?</summary>
 
-<strong>HMB/leucine came in complete supplements; vitamin D lacks functional benefit</strong>, leaving isolated effects and ideal candidates unknown, though severe deficiency may benefit. (<a href="?chapter=49#p737">p737</a>)
+<strong>HMB/leucine came in complete supplements; vitamin D lacks functional benefit</strong>, leaving isolated effects and ideal candidates unknown, though severe deficiency may benefit. (<a href="?chapter=49#p737">p. 737</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="49s:recall-15"><summary>Which functional changes are clinically relevant when assessing treatment?</summary>
 
-<strong>Gait speed ≥0.1 m/s (0.05 small) or SPPB ≥1 point</strong> marks substantial benefit; mass alone omits patient-prioritized mobility, domestic activities, falls, fatigue, QoL. (<a href="?chapter=49#p738">p738</a>)
+<strong>Gait speed ≥0.1 m/s (0.05 small) or SPPB ≥1 point</strong> marks substantial benefit; mass alone omits patient-prioritized mobility, domestic activities, falls, fatigue, QoL. (<a href="?chapter=49#p738">p. 738</a>)
 
 </details>
 

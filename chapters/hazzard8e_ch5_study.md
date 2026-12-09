@@ -213,17 +213,17 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 | Age >80 | Age when Alzheimer disease mortality diverges between sexes | — |
 | 0.8 to 1.6 | Diabetes male-to-female death ratio shift (diagnostic/attribution change) | — |
 
-<p class="section-sources">Sources: <a href="?chapter=5#p83">Hazzard p. 83–93</a></p>
+<p class="section-sources">Sources: <a href="?chapter=5#p83">Hazzard pp. 83–93</a></p>
 
 ## Test yourself
 
 **1. Why was Swedish life expectancy of 18 years in 1773 a misleading guide to the usual age of adult death?**
 
-<details><summary>Answer</summary>About half the deaths were before age five. Many people who reached adulthood lived into their forties and fifties. (p83)</details>
+<details><summary>Answer</summary>About half the deaths were before age five. Many people who reached adulthood lived into their forties and fifties. (p. 83)</details>
 
 **2. What does a period life expectancy combine?**
 
-<details><summary>Answer</summary>The mortality rates of different age groups in one period, drawn from people born in different years. It is not the observed lifetime of a single birth cohort. (p83–84)</details>
+<details><summary>Answer</summary>The mortality rates of different age groups in one period, drawn from people born in different years. It is not the observed lifetime of a single birth cohort. (pp. 83–84)</details>
 
 **3. What early-life observation supports a biological contribution to the survival difference?**
 
@@ -231,48 +231,48 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 **4. Why express a life-expectancy gap both in years and as a percentage?**
 
-<details><summary>Answer</summary>The same absolute difference represents a larger proportional gap when average lifespan is shorter. (p86)</details>
+<details><summary>Answer</summary>The same absolute difference represents a larger proportional gap when average lifespan is shorter. (p. 86)</details>
 
 **5. How can smoking affect a changing national sex gap?**
 
-<details><summary>Answer</summary>Men and women took up and stopped smoking at different times. Later differences in smoking-related mortality altered the gap across cohorts. (p86–87)</details>
+<details><summary>Answer</summary>Men and women took up and stopped smoking at different times. Later differences in smoking-related mortality altered the gap across cohorts. (pp. 86–87)</details>
 
 **6. Which feature of a log mortality plot measures demographic aging in this chapter?**
 
-<details><summary>Answer</summary>The rate at which age-specific mortality rises, represented by the slope. Vertical separation signals a difference in mortality level. (p84–85, p87)</details>
+<details><summary>Answer</summary>The rate at which age-specific mortality rises, represented by the slope. Vertical separation signals a difference in mortality level. (pp. 84–85, 87)</details>
 
 **7. Can men's and women's demographic aging rates be similar if men die younger?**
 
-<details><summary>Answer</summary>Yes. Mortality can be higher in men at each age even when it increases at a similar proportional rate with advancing age. (p87)</details>
+<details><summary>Answer</summary>Yes. Mortality can be higher in men at each age even when it increases at a similar proportional rate with advancing age. (p. 87)</details>
 
 **8. What does the example of first myocardial infarction illustrate?**
 
-<details><summary>Answer</summary>Women's first myocardial infarction occurs about <strong>8 years later</strong> on average than men's. Later onset does not guarantee better survival after an infarct. (p89)</details>
+<details><summary>Answer</summary>Women's first myocardial infarction occurs about <strong>8 years later</strong> on average than men's. Later onset does not guarantee better survival after an infarct. (p. 89)</details>
 
 **9. Why distinguish cause-specific rates from percentages of all deaths?**
 
-<details><summary>Answer</summary>The percentage depends on competing causes and the population's age distribution. Age-adjusted rates allow a different comparison. (p88–89)</details>
+<details><summary>Answer</summary>The percentage depends on competing causes and the population's age distribution. Age-adjusted rates allow a different comparison. (pp. 88–89)</details>
 
 **10. Why are death certificates problematic for comparing dementia across decades?**
 
-<details><summary>Answer</summary>Recognized diagnoses and how chronic illness is recorded as a cause of death can change, in addition to changes in actual risk. (p89–90)</details>
+<details><summary>Answer</summary>Recognized diagnoses and how chronic illness is recorded as a cause of death can change, in addition to changes in actual risk. (pp. 89–90)</details>
 
 **11. How does Alzheimer disease qualify the usual female advantage in mortality?**
 
-<details><summary>Answer</summary>Women live longer and the chapter also describes greater susceptibility. Longevity alone does not account for its mortality pattern. (p90)</details>
+<details><summary>Answer</summary>Women live longer and the chapter also describes greater susceptibility. Longevity alone does not account for its mortality pattern. (p. 90)</details>
 
 **12. How do reproductive hormone trajectories differ in later life?**
 
-<details><summary>Answer</summary>Menopause entails a relatively abrupt fall in ovarian hormones, whereas testosterone generally declines more gradually in men. (p90)</details>
+<details><summary>Answer</summary>Menopause entails a relatively abrupt fall in ovarian hormones, whereas testosterone generally declines more gradually in men. (p. 90)</details>
 
 **13. Does hormone replacement establish a general longevity benefit in the groups reviewed?**
 
-<details><summary>Answer</summary>The chapter describes mixed disease-specific effects in women and limited benefits for age-related problems in normal older men. It does not establish general life extension. (p90)</details>
+<details><summary>Answer</summary>The chapter describes mixed disease-specific effects in women and limited benefits for age-related problems in normal older men. It does not establish general life extension. (p. 90)</details>
 
 **14. What is the health-survival paradox?**
 
-<details><summary>Answer</summary>Women tend to survive longer while experiencing more physical illness, functional limitations, and health-service use than men. (p92–93)</details>
+<details><summary>Answer</summary>Women tend to survive longer while experiencing more physical illness, functional limitations, and health-service use than men. (pp. 92–93)</details>
 
 **15. Why examine variation between US counties when considering sex and longevity?**
 
-<details><summary>Answer</summary>Nonbiological factors (such as income, education, smoking, and demographics) vary geographically across US counties and can reveal stalled or worsening survival in subgroups hidden by national averages. (p90–92)</details>
+<details><summary>Answer</summary>Nonbiological factors (such as income, education, smoking, and demographics) vary geographically across US counties and can reveal stalled or worsening survival in subgroups hidden by national averages. (pp. 90–92)</details>

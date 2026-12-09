@@ -539,7 +539,7 @@ Nearly one-third of delirium cases are medication-related, most often from antic
 | ≤1 mm | Physiologic pupil size difference (normal anisocoria limit) | — |
 | 60–80 mg/day × 5 d | Prednisone for idiopathic Bell palsy, then 5-day taper | — |
 | 512 Hz / 128 Hz | Tuning forks for hearing (512 Hz) and vibration (128 Hz) | — |
-| 36 cm / ≥9 m | Near vision card distance (36 cm); minimum gait observation (≥9 m) | — |
+| ≈ 36 cm (calculated) / ≥9 m | Near vision card distance (≈ 36 cm, calculated); minimum gait observation (≥9 m) | — |
 | 1–2 steps | Normal retropulsion recovery steps on pull test | — |
 | Up to 60% | Older adults with ≥1 neurologic sign (examine every older patient) | — |
 | Up to 20% | Hospitalized patients who develop delirium | — |
@@ -561,7 +561,7 @@ Nearly one-third of delirium cases are medication-related, most often from antic
 
 <details class="study-self-check" data-check-key="9s:5"><summary>How can cueing help distinguish retrieval from storage failure?</summary>
 
-<strong>Improvement with cues or recognition favors retrieval failure</strong>; poor cued recall favors storage, because cues access intact traces. (<a href="?chapter=9#p139">p139</a>)
+<strong>Improvement with cues or recognition favors retrieval failure</strong>; poor cued recall favors storage, because cues access intact traces. (<a href="?chapter=9#p139">p. 139</a>)
 
 </details>
 
@@ -577,7 +577,7 @@ Nearly one-third of delirium cases are medication-related, most often from antic
 
 <details class="study-self-check" data-check-key="9s:13"><summary>What does a positive Hoover test show?</summary>
 
-<strong>Functional weakness</strong>: voluntary hip extension appears weak, yet contralateral resisted hip flexion triggers involuntary extension, confirming intact motor pathways. (<a href="?chapter=9#p146">p146</a>)
+<strong>Functional weakness</strong>: voluntary hip extension appears weak, yet contralateral resisted hip flexion triggers involuntary extension, confirming intact motor pathways. (<a href="?chapter=9#p146">p. 146</a>)
 
 </details>
 
@@ -589,43 +589,43 @@ Nearly one-third of delirium cases are medication-related, most often from antic
 
 <details class="study-self-check" data-check-key="9s:16"><summary>Which reflex change is normal with aging, and which reflex finding never is?</summary>
 
-<strong>Depressed or absent ankle reflex is normal; Babinski never is</strong>, while knee reflexes persist and extensor plantar responses indicate upper motor neuron pathology. (<a href="?chapter=9#p134">p134</a>)
+<strong>Depressed or absent ankle reflex is normal; Babinski never is</strong>, while knee reflexes persist and extensor plantar responses indicate upper motor neuron pathology. (<a href="?chapter=9#p134">p. 134</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="9s:17"><summary>What separates transcortical motor aphasia from Broca aphasia?</summary>
 
-<strong>Normal repetition in transcortical motor aphasia</strong> (versus impaired in Broca) reflects a lesion in the supplementary motor area or anterior watershed zone. (<a href="?chapter=9#p138">p138</a>)
+<strong>Normal repetition in transcortical motor aphasia</strong> (versus impaired in Broca) reflects a lesion in the supplementary motor area or anterior watershed zone. (<a href="?chapter=9#p138">p. 138</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="9s:18"><summary>Which findings point to Charles Bonnet syndrome rather than dementia with Lewy bodies?</summary>
 
-<strong>Visual loss, preserved insight, and clear sensorium</strong> point to Charles Bonnet syndrome, because progressive dementia, fluctuations, parkinsonism, and REM sleep behavior disorder are absent. (<a href="?chapter=9#p141">p141</a>)
+<strong>Visual loss, preserved insight, and clear sensorium</strong> point to Charles Bonnet syndrome, because progressive dementia, fluctuations, parkinsonism, and REM sleep behavior disorder are absent. (<a href="?chapter=9#p141">p. 141</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="9s:19"><summary>Where does the Weber test lateralize in conductive and in sensorineural hearing loss?</summary>
 
-<strong>Abnormal ear in conductive; normal ear in sensorineural loss</strong>, whereas bone conduction exceeds air conduction on the Rinne test only in conductive loss. (<a href="?chapter=9#p144">p144</a>)
+<strong>Abnormal ear in conductive; normal ear in sensorineural loss</strong>, whereas bone conduction exceeds air conduction on the Rinne test only in conductive loss. (<a href="?chapter=9#p144">p. 144</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="9s:20"><summary>Which facial findings place a facial palsy in the nerve rather than the brain?</summary>
 
-<strong>Ipsilateral inability to close the eye and wrinkle the forehead</strong>, which central lesions spare because the upper face receives bilateral hemispheric innervation. (<a href="?chapter=9#p143">p143</a>)
+<strong>Ipsilateral inability to close the eye and wrinkle the forehead</strong>, which central lesions spare because the upper face receives bilateral hemispheric innervation. (<a href="?chapter=9#p143">p. 143</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="9s:21"><summary>What are the usual frequencies of rest, essential and cerebellar intention tremor?</summary>
 
-<strong>Rest ~4–7 Hz, essential 6–10 Hz, cerebellar &lt;5 Hz</strong>, separating slower Parkinson disease and intention tremors from faster essential tremor. (<a href="?chapter=9#p137">p137</a>)
+<strong>Rest ~4–7 Hz, essential 6–10 Hz, cerebellar &lt;5 Hz</strong>, separating slower Parkinson disease and intention tremors from faster essential tremor. (<a href="?chapter=9#p137">p. 137</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="9s:22"><summary>How common is delirium in hospitalized older patients?</summary>
 
-<strong>Up to 20%–40% overall; 7%–80% prevalence and 8%–82% incidence by setting</strong>, because risk varies sharply across hospital units. (<a href="?chapter=9#p148">p148</a>)
+<strong>Up to 20%–40% overall; 7%–80% prevalence and 8%–82% incidence by setting</strong>, because risk varies sharply across hospital units. (<a href="?chapter=9#p148">p. 148</a>)
 
 </details>
 
@@ -633,37 +633,37 @@ Nearly one-third of delirium cases are medication-related, most often from antic
 
 <details class="study-self-check" data-check-key="9s:1"><summary>Which neurologic exam findings can be explained by normal aging alone?</summary>
 
-<strong>Distal vibration loss, reduced Achilles reflex, limited upward gaze, mild muscle wasting</strong>, provided weakness and focal signs are absent to exclude pathology. (<a href="?chapter=9#p133">pp133–134</a>)
+<strong>Distal vibration loss, reduced Achilles reflex, limited upward gaze, mild muscle wasting</strong>, provided weakness and focal signs are absent to exclude pathology. (<a href="?chapter=9#p133">pp. 133–134</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="9s:2"><summary>What are the normal and abnormal thresholds for forward/backward digit span, 10-word delayed recall, and 1-minute animal fluency?</summary>
 
-<strong>Forward 7 normal (&lt;5 abnormal), backward 5 (&lt;3), recall &lt;5 abnormal, fluency ~18/min (&lt;14)</strong>, screening attention, memory, and executive retrieval. (<a href="?chapter=9#p139">p139</a>)
+<strong>Forward 7 normal (&lt;5 abnormal), backward 5 (&lt;3), recall &lt;5 abnormal, fluency ~18/min (&lt;14)</strong>, screening attention, memory, and executive retrieval. (<a href="?chapter=9#p139">p. 139</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="9s:3"><summary>What score on the AD8 informant interview warrants formal cognitive evaluation?</summary>
 
-<strong>Two or more of 8 endorsed items</strong> prompts formal evaluation, because informant-noticed change suggests cognitive dysfunction. (<a href="?chapter=9#p141">p141</a>)
+<strong>Two or more of 8 endorsed items</strong> prompts formal evaluation, because informant-noticed change suggests cognitive dysfunction. (<a href="?chapter=9#p141">p. 141</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="9s:4"><summary>How does akinetic mutism present at the bedside?</summary>
 
-<strong>Absent speech with alert-appearing immobility</strong>, showing open eyes and regular sleep–wake cycles despite complete inertia, distinguishing wakeful unresponsiveness from coma. (<a href="?chapter=9#p137">p137</a>)
+<strong>Absent speech with alert-appearing immobility</strong>, showing open eyes and regular sleep–wake cycles despite complete inertia, distinguishing wakeful unresponsiveness from coma. (<a href="?chapter=9#p137">p. 137</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="9s:5b"><summary>What is the clinical significance of an isolated sixth cranial nerve (abducens) palsy and of tongue deviation on protrusion?</summary>
 
-<strong>CN VI palsy may signal raised intracranial pressure; tongue deviates toward an ipsilateral CN XII lesion</strong>, pushed by unopposed contralateral genioglossus. (<a href="?chapter=9#p143">p143</a>)
+<strong>CN VI palsy may signal raised intracranial pressure; tongue deviates toward an ipsilateral CN XII lesion</strong>, pushed by unopposed contralateral genioglossus. (<a href="?chapter=9#p143">p. 143</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="9s:6"><summary>What do grasp, sucking, palmomental, and glabellar (Myerson) reflexes signify in older adults?</summary>
 
-<strong>Primitive release reflexes</strong>: grasp/sucking mean frontal or diffuse disease; palmomental may be normal unless unilateral/nonfatiguing; glabellar means Parkinson or basal ganglia disease. (<a href="?chapter=9#p147">p147</a>)
+<strong>Primitive release reflexes</strong>: grasp/sucking mean frontal or diffuse disease; palmomental may be normal unless unilateral/nonfatiguing; glabellar means Parkinson or basal ganglia disease. (<a href="?chapter=9#p147">p. 147</a>)
 
 </details>
 

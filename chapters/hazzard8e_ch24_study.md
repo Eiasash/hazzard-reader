@@ -441,7 +441,7 @@ Equally important, integrative care meant **restraint and deprescribing** rather
 | 12–15 sessions / 6–8 wk | Acupuncture course for chronic musculoskeletal, headache, and OA pain | — |
 | ~25% lead; ~50% mercury | Tested Ayurvedic supplements with high heavy-metal contamination | — |
 
-<p class="section-sources">Sources: <a href="?chapter=24#p331">Hazzard p. 331–342</a></p>
+<p class="section-sources">Sources: <a href="?chapter=24#p331">Hazzard pp. 331–342</a></p>
 
 ## Test yourself
 
@@ -449,91 +449,91 @@ No past-exam questions are currently linked to this chapter.
 
 <details class="study-self-check" data-check-key="24s:1"><summary>What belongs in an integrative health and supplement history in addition to prescription drug names?</summary>
 
-<strong>Herbal supplements, complementary therapies, lifestyle behaviors, providers, and beliefs</strong> belong here, because undisclosed use creates polypharmacy and drug–supplement interaction risks. (p331–332)
+<strong>Herbal supplements, complementary therapies, lifestyle behaviors, providers, and beliefs</strong> belong here, because undisclosed use creates polypharmacy and drug–supplement interaction risks. (pp. 331–332)
 
 </details>
 
 <details class="study-self-check" data-check-key="24s:2"><summary>Which details can explain disagreement between two fish-oil trials?</summary>
 
-<strong>Population, statins, EPA vs EPA-DHA, dose, duration, olive vs mineral placebo, and endpoints</strong> vary, because each alters measured cardiovascular outcomes. (p332, p334)
+<strong>Population, statins, EPA vs EPA-DHA, dose, duration, olive vs mineral placebo, and endpoints</strong> vary, because each alters measured cardiovascular outcomes. (pp. 332, 334)
 
 </details>
 
 <details class="study-self-check" data-check-key="24s:3"><summary>What did the VITAL trial find for major cardiovascular events and cancer?</summary>
 
-<strong>No reduction in major cardiovascular events or cancer</strong> at 840 mg/day over 5 years; 4 g/day omega-3 ethyl esters raise atrial fibrillation risk. (p334)
+<strong>No reduction in major cardiovascular events or cancer</strong> at 840 mg/day over 5 years; 4 g/day omega-3 ethyl esters raise atrial fibrillation risk. (p. 334)
 
 </details>
 
 <details class="study-self-check" data-check-key="24s:4"><summary>In which patients was coenzyme Q10 studied as an adjunct in heart failure?</summary>
 
-<strong>Moderate-to-severe HFrEF</strong> receiving standard therapy (100 mg TID), cutting 2-year major cardiac events; avoid extrapolating to HFpEF or primary prevention. (p334)
+<strong>Moderate-to-severe HFrEF</strong> receiving standard therapy (100 mg TID), cutting 2-year major cardiac events; avoid extrapolating to HFpEF or primary prevention. (p. 334)
 
 </details>
 
 <details class="study-self-check" data-check-key="24s:5"><summary>Why review anticoagulants and antiplatelets when discussing ginkgo?</summary>
 
-Ginkgo carries <strong>potential bleeding risk</strong> from antiplatelet-activating-factor activity and case reports, warranting caution with anticoagulants, aspirin, NSAIDs, or bleeding disorders. (p335)
+Ginkgo carries <strong>potential bleeding risk</strong> from antiplatelet-activating-factor activity and case reports, warranting caution with anticoagulants, aspirin, NSAIDs, or bleeding disorders. (p. 335)
 
 </details>
 
 <details class="study-self-check" data-check-key="24s:6"><summary>Does the book describe vitamin E as preventing progression from mild cognitive impairment?</summary>
 
-<strong>No.</strong> Vitamin E neither prevents dementia progression nor improves cognition, and high doses may raise mortality (800 IU/day applies only to nondiabetic NASH). (p335)
+<strong>No.</strong> Vitamin E neither prevents dementia progression nor improves cognition, and high doses may raise mortality (800 IU/day applies only to nondiabetic NASH). (p. 335)
 
 </details>
 
 <details class="study-self-check" data-check-key="24s:7"><summary>Where does the book describe an exception to generally negative advice on glucosamine or chondroitin?</summary>
 
-<strong>Chondroitin 800 mg/day for hand osteoarthritis</strong> was conditionally supported in 2019 based on one trial, though 2026 osteoarthritis guidelines now strongly recommend against both. (p335)
+<strong>Chondroitin 800 mg/day for hand osteoarthritis</strong> was conditionally supported in 2019 based on one trial, though 2026 osteoarthritis guidelines now strongly recommend against both. (p. 335)
 
 </details>
 
 <details class="study-self-check" data-check-key="24s:8"><summary>Which psychiatric history matters when considering S-adenosylmethionine (SAM-e)?</summary>
 
-<strong>Mania or unrecognized bipolar disorder</strong>, because SAM-e can trigger mania; give 200–1,600 mg/day divided (30–60 min before or 2 h after meals). (p335–336)
+<strong>Mania or unrecognized bipolar disorder</strong>, because SAM-e can trigger mania; give 200–1,600 mg/day divided (30–60 min before or 2 h after meals). (pp. 335–336)
 
 </details>
 
 <details class="study-self-check" data-check-key="24s:9"><summary>Which melatonin formulation and timing does the book describe for older adults?</summary>
 
-<strong>Immediate-release 0.3–2 mg, 1 hour before bedtime</strong> (max 9–10 mg); guidelines favor CBT-I first-line and avoid fluvoxamine or hepatic impairment. (p336)
+<strong>Immediate-release 0.3–2 mg, 1 hour before bedtime</strong> (max 9–10 mg); guidelines favor CBT-I first-line and avoid fluvoxamine or hepatic impairment. (p. 336)
 
 </details>
 
 <details class="study-self-check" data-check-key="24s:10"><summary>What cautions accompany valerian in the chapter?</summary>
 
-<strong>Severe liver disease, delayed benefit (several weeks), and conflicting efficacy</strong> due to variable extract quality; chronic insomnia guidelines suggest against its use. (p336–337)
+<strong>Severe liver disease, delayed benefit (several weeks), and conflicting efficacy</strong> due to variable extract quality; chronic insomnia guidelines suggest against its use. (pp. 336–337)
 
 </details>
 
 <details class="study-self-check" data-check-key="24s:11"><summary>Why ask which black cohosh preparation a patient intends to buy?</summary>
 
-<strong>Formulations vary</strong> (Remifemin 20 mg, 1 mg 27-deoxyactein, daily or BID), safety past 6 months is unknown, and caution applies when estrogen is contraindicated. (p337)
+<strong>Formulations vary</strong> (Remifemin 20 mg, 1 mg 27-deoxyactein, daily or BID), safety past 6 months is unknown, and caution applies when estrogen is contraindicated. (p. 337)
 
 </details>
 
 <details class="study-self-check" data-check-key="24s:12"><summary>What makes a claim about saw palmetto difficult to generalize?</summary>
 
-<strong>Preparations differ and trials conflict</strong>: 320–960 mg/day matched placebo, whereas Permixon 320 mg/day helped flow (usual 160 mg BID, 8 weeks; PSA unchanged). (p337)
+<strong>Preparations differ and trials conflict</strong>: 320–960 mg/day matched placebo, whereas Permixon 320 mg/day helped flow (usual 160 mg BID, 8 weeks; PSA unchanged). (p. 337)
 
 </details>
 
 <details class="study-self-check" data-check-key="24s:13"><summary>What distinguishes tai chi from taking a supplement for fall prevention?</summary>
 
-<strong>Multimodal physical-cognitive training without pill burden</strong>, improving strength, balance, coordination, and executive function to cut falls 20%–45% (58% vs stretching at 24 weeks). (p339)
+<strong>Multimodal physical-cognitive training without pill burden</strong>, improving strength, balance, coordination, and executive function to cut falls 20%–45% (58% vs stretching at 24 weeks). (p. 339)
 
 </details>
 
 <details class="study-self-check" data-check-key="24s:14"><summary>Which indication has the strongest evidence for acupuncture in this chapter?</summary>
 
-<strong>Chronic pain</strong> (musculoskeletal, headache, osteoarthritis), because a 39-trial meta-analysis (20,827 patients) showed durable relief exceeding placebo; do not generalize to untested conditions. (p341)
+<strong>Chronic pain</strong> (musculoskeletal, headache, osteoarthritis), because a 39-trial meta-analysis (20,827 patients) showed durable relief exceeding placebo; do not generalize to untested conditions. (p. 341)
 
 </details>
 
 <details class="study-self-check" data-check-key="24s:15"><summary>What should be reviewed alongside mind-body therapies in the chapter's fall case?</summary>
 
-<strong>Physical therapy, home safety, vitamin D3, orthostasis, nutrition, psychosocial care, and deprescribing</strong> sedating (gabapentin) or nonessential (vitamin E) drugs, preventing added polypharmacy. (p342–343)
+<strong>Physical therapy, home safety, vitamin D3, orthostasis, nutrition, psychosocial care, and deprescribing</strong> sedating (gabapentin) or nonessential (vitamin E) drugs, preventing added polypharmacy. (pp. 342–343)
 
 </details>
 

@@ -330,7 +330,7 @@ During surgery, protect cardiac rhythm devices with strict precautions. Follow t
 | ACT 250 seconds | Target activated clotting time in left atrium | — |
 | 90% in LAA | Proportion of atrial fibrillation thrombi in left atrial appendage | — |
 
-<p class="section-sources">Sources: <a href="?chapter=28#p383">Hazzard p. 383–396</a></p>
+<p class="section-sources">Sources: <a href="?chapter=28#p383">Hazzard pp. 383–396</a></p>
 
 ## Israeli context
 
@@ -348,90 +348,90 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 <details class="study-self-check" data-check-key="28s:1"><summary>Which factors determine the choice between general, regional, and monitored anesthesia?</summary>
 
-<strong>Planned procedure, comorbidities, surgical-anesthetic risks, and patient or surrogate preferences</strong> determine choice to match anesthetic technique with patient risk and goals. (<a href="?chapter=28#p384">p384</a>)
+<strong>Planned procedure, comorbidities, surgical-anesthetic risks, and patient or surrogate preferences</strong> determine choice to match anesthetic technique with patient risk and goals. (<a href="?chapter=28#p384">p. 384</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="28s:2"><summary>Why should induction drugs be given slowly in smaller increments?</summary>
 
-<strong>Impaired initial distribution and reduced hepatic clearance heighten sensitivity</strong> in older adults, causing delayed and accentuated hemodynamic responses. (<a href="?chapter=28#p385">p385</a>)
+<strong>Impaired initial distribution and reduced hepatic clearance heighten sensitivity</strong> in older adults, causing delayed and accentuated hemodynamic responses. (<a href="?chapter=28#p385">p. 385</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="28s:3"><summary>What is a major concern with propofol induction in an older patient?</summary>
 
-<strong>Hypotension (alongside injection pain)</strong> is the major concern, requiring reduced dosing, slow titration to effect, and close circulatory monitoring. (<a href="?chapter=28#p386">p386</a>)
+<strong>Hypotension (alongside injection pain)</strong> is the major concern, requiring reduced dosing, slow titration to effect, and close circulatory monitoring. (<a href="?chapter=28#p386">p. 386</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="28s:4"><summary>Why does kidney function affect the choice or dosing of morphine?</summary>
 
-<strong>Impaired elimination of active morphine-6-glucuronide</strong> in renal failure increases the risk of delayed somnolence and prolonged respiratory depression. (<a href="?chapter=28#p386">p386</a>)
+<strong>Impaired elimination of active morphine-6-glucuronide</strong> in renal failure increases the risk of delayed somnolence and prolonged respiratory depression. (<a href="?chapter=28#p386">p. 386</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="28s:5"><summary>Why verify recovery from a neuromuscular block before extubation?</summary>
 
-<strong>Even minimal residual blockade impairs pharyngeal function</strong>, risking silent aspiration and pneumonia; confirm quantitative train-of-four ratio ≥0.9 at the adductor pollicis. (<a href="?chapter=28#p385">p385</a>)
+<strong>Even minimal residual blockade impairs pharyngeal function</strong>, risking silent aspiration and pneumonia; confirm quantitative train-of-four ratio ≥0.9 at the adductor pollicis. (<a href="?chapter=28#p385">p. 385</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="28s:6"><summary>What can processed EEG add to routine anesthetic monitoring?</summary>
 
-<strong>An additional anesthetic-depth estimate</strong> when clinical cues fail, preventing burst suppression, hypotension, and awareness without routinely reducing postoperative delirium. (<a href="?chapter=28#p385">p385</a>)
+<strong>An additional anesthetic-depth estimate</strong> when clinical cues fail, preventing burst suppression, hypotension, and awareness without routinely reducing postoperative delirium. (<a href="?chapter=28#p385">p. 385</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="28s:7"><summary>What general blood pressure targets does the book describe?</summary>
 
-<strong>Within 20% of baseline (MAP ≥65, SBP ≥100 mm Hg)</strong>; chronic hypertension often requires MAP targets well above 65 mm Hg. (<a href="?chapter=28#p388">p388</a>)
+<strong>Within 20% of baseline (MAP ≥65, SBP ≥100 mm Hg)</strong>; chronic hypertension often requires MAP targets well above 65 mm Hg. (<a href="?chapter=28#p388">p. 388</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="28s:8"><summary>How do spinal and epidural blocks differ anatomically?</summary>
 
-<strong>Spinal enters the subarachnoid space; epidural targets the epidural space</strong>, often via catheter for continuous analgesia. (<a href="?chapter=28#p388">p388</a>)
+<strong>Spinal enters the subarachnoid space; epidural targets the epidural space</strong>, often via catheter for continuous analgesia. (<a href="?chapter=28#p388">p. 388</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="28s:9"><summary>Which decisions require coordination for an anticoagulated patient receiving a neuraxial catheter?</summary>
 
-<strong>Drug cessation, bridging, placement, catheter maintenance/removal, and restart timing</strong> require coordination using indication- and dose-stratified intervals and kidney function. (<a href="?chapter=28#p388">p388</a>)
+<strong>Drug cessation, bridging, placement, catheter maintenance/removal, and restart timing</strong> require coordination using indication- and dose-stratified intervals and kidney function. (<a href="?chapter=28#p388">p. 388</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="28s:10"><summary>What must be followed in a spontaneously breathing patient receiving monitored anesthesia care?</summary>
 
-<strong>Respiratory rate, SpO2, end-tidal CO2 capnography, and standard monitors</strong> because sedation deepens rapidly and supplemental oxygen masks hypoventilation. (<a href="?chapter=28#p388">p388</a>)
+<strong>Respiratory rate, SpO2, end-tidal CO2 capnography, and standard monitors</strong> because sedation deepens rapidly and supplemental oxygen masks hypoventilation. (<a href="?chapter=28#p388">p. 388</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="28s:11"><summary>What advantage of a regional technique is well supported in the chapter?</summary>
 
-<strong>Improved postoperative analgesia with reduced opioid needs and side effects</strong>; evidence shows no superiority over general anesthesia for mortality, walking, or delirium. (<a href="?chapter=28#p388">p388</a>)
+<strong>Improved postoperative analgesia with reduced opioid needs and side effects</strong>; evidence shows no superiority over general anesthesia for mortality, walking, or delirium. (<a href="?chapter=28#p388">p. 388</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="28s:12"><summary>Which postoperative syndromes use the 30-day and 12-month windows?</summary>
 
-<strong>Delayed neurocognitive recovery and postoperative neurocognitive disorder</strong> classify cognitive decline ≤30 days versus persistent or new decline >30 days to 12 months. (<a href="?chapter=28#p389">p389</a>)
+<strong>Delayed neurocognitive recovery and postoperative neurocognitive disorder</strong> classify cognitive decline ≤30 days versus persistent or new decline >30 days to 12 months. (<a href="?chapter=28#p389">p. 389</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="28s:13"><summary>Which preventive measures matter for postoperative delirium?</summary>
 
-<strong>Multicomponent nonpharmacologic care</strong> (orientation, sensory aids, sleep protection, mobilization, pain control, hydration, catheter removal) plus avoiding benzodiazepines and anticholinergics prevents postoperative delirium. (<a href="?chapter=28#p384">p384</a>)
+<strong>Multicomponent nonpharmacologic care</strong> (orientation, sensory aids, sleep protection, mobilization, pain control, hydration, catheter removal) plus avoiding benzodiazepines and anticholinergics prevents postoperative delirium. (<a href="?chapter=28#p384">p. 384</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="28s:14"><summary>What may necessitate general anesthesia or conversion during TAVR?</summary>
 
-<strong>Intolerance of lying flat, TEE imaging, complications, or arterial cutdown</strong> require general anesthesia to maintain airway safety and immobility. (<a href="?chapter=28#p393">p393</a>)
+<strong>Intolerance of lying flat, TEE imaging, complications, or arterial cutdown</strong> require general anesthesia to maintain airway safety and immobility. (<a href="?chapter=28#p393">p. 393</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="28s:15"><summary>How should an existing Allow Natural Death order be addressed?</summary>
 
-<strong>Never automatically suspend it</strong>; align goals with patient/surrogate, surgeon, and anesthesiologist using the three ASA categories, documenting modifications and duration. (<a href="?chapter=28#p384">p384</a>)
+<strong>Never automatically suspend it</strong>; align goals with patient/surrogate, surgeon, and anesthesiologist using the three ASA categories, documenting modifications and duration. (<a href="?chapter=28#p384">p. 384</a>)
 
 </details>
