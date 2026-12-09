@@ -40,6 +40,8 @@ Aerobic fitness and activity inversely predict cardiovascular disease (CVD) deat
 
 Even low-to-moderate activity lowers CVD death without extra benefit from vigorous exertion. Strength training shows a **J-shaped** mortality curve with a nadir at 1–50 minutes/week.
 
+**Exercise approaches and outcomes in cardiovascular disease**
+
 | Condition | Recommended approach | Key clinical outcomes |
 | --- | --- | --- |
 | Stable coronary artery disease (CAD) | Combined aerobic and strength training | Improves aerobic capacity; outperformed percutaneous coronary intervention (PCI) in one trial for fitness and event-free survival |
@@ -78,7 +80,7 @@ In Hazzard, progressive resistance training cut SBP and DBP by ~3 mm Hg overall.
 
 > Current practice (not the book): Stage 1 hypertension is 130–139/80–89 mm Hg (stage 2 ≥140/≥90 mm Hg). Aerobic (~5 mm Hg systolic drop), dynamic resistance (+1.5–2 mm Hg), and isometric resistance are endorsed with pharmacotherapy.
 
-<p class="section-sources">Sources: <a href="?chapter=54#p807">Hazzard pp. 807–808</a>, <a href="?chapter=54#p809">809</a>; American Heart Association / American College of Cardiology / Heart Failure Society of America (AHA/ACC/HFSA) Heart Failure Guideline, 2022; AHA/ACC Acute Coronary Syndrome Guideline, 2025; AHA/ACC High Blood Pressure Guideline, 2025; ACC/AHA Valvular Heart Disease Guideline, 2020; Harrison's Principles of Internal Medicine, 22nd ed., pp. 1997, 2137, 2142.</p>
+<p class="section-sources">Sources: <a href="?chapter=54#p807">Hazzard pp. 807–808</a>, <a href="?chapter=54#p809">809</a>; American Heart Association / American College of Cardiology / Heart Failure Society of America (AHA/ACC/HFSA) Heart Failure Guideline, 2022; AHA/ACC Acute Coronary Syndrome Guideline, 2025; AHA/ACC High Blood Pressure Guideline, 2025; ACC/AHA Valvular Heart Disease Guideline, 2020; Harrison's Principles of Internal Medicine, 22nd ed. pp. 1997, 2137, 2142.</p>
 
 ## Obesity, Osteoporosis, and Cancer
 
@@ -168,11 +170,13 @@ Antihypertensives, insulin, sulfonylureas, and diuretics may require dose adjust
 
 > Current practice (not the book): Screening uses activity level, symptoms, and cardiovascular, metabolic, or renal disease, not risk-factor counts. Inactive patients with these conditions or symptoms need medical clearance first. CKD targets ≥150 minutes/week as tolerated.
 
-<p class="section-sources">Sources: <a href="?chapter=54#p813">Hazzard pp. 813–814</a>; American College of Sports Medicine (ACSM) Preparticipation Screening (Riebe et al., 2015); Kidney Disease: Improving Global Outcomes (KDIGO) CKD Guideline, 2024 (Rec 3.2.2.1); ICFSR Global Consensus, 2025; Harrison's Principles of Internal Medicine, 22nd ed., p. 3206.</p>
+<p class="section-sources">Sources: <a href="?chapter=54#p813">Hazzard pp. 813–814</a>; American College of Sports Medicine (ACSM) Preparticipation Screening (Riebe et al. 2015); Kidney Disease: Improving Global Outcomes (KDIGO) CKD Guideline, 2024 (Rec 3.2.2.1); ICFSR Global Consensus, 2025; Harrison's Principles of Internal Medicine, 22nd ed. p. 3206.</p>
 
 ## Exercise Prescription, Progression, and Adherence
 
 Core exercise prescriptions (<a href="?chapter=54#book-table-54-3">Table 54-3</a>) span four complementary domains. For fallers or mobility-limited patients, balance training progresses stepwise. Patients advance from a narrowed base to dynamic turns, heel-toe stands, and eyes-closed practice.
+
+**Older adult exercise prescription targets by domain**
 
 | Domain | Hazzard target (<a href="?chapter=54#book-table-54-3">Table 54-3</a>) | Practical details |
 | --- | --- | --- |

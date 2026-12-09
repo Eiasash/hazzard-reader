@@ -26,6 +26,8 @@ Home health care agencies (**HHAs**) employ nurses and physical, occupational, o
 
 Home-based medical care encompasses ongoing longitudinal models and time-limited episodic interventions. The tables below summarize key clinical teams, care settings, and primary goals.
 
+**Longitudinal home-based care models and patient needs**
+
 | Longitudinal model | Clinical focus and team | Typical patient need |
 | --- | --- | --- |
 | **Home-based primary care (HBPC)** | Routine and urgent longitudinal medical care by physicians, NPs, or PAs | Homebound older adults struggling to reach an office |
@@ -34,10 +36,12 @@ Home-based medical care encompasses ongoing longitudinal models and time-limited
 | **Home-based palliative care** | Clarifying goals and relieving physical and emotional symptoms alongside disease treatment | Serious illness (embedded in HBPC or prior to hospice) |
 | **Home hospice** | Comfort-focused interdisciplinary end-of-life care | Patients in the last **6 months** of life |
 
+**Episodic and targeted home-based care delivery models**
+
 | Episodic or targeted model | Care delivery and duration | Primary clinical goal |
 | --- | --- | --- |
 | **Preventive home visits & geriatric assessment** | Multidisciplinary medical, social, functional, and cognitive evaluation | Detect and modify hidden risks for decline |
-| **Home-based disease management** | Condition-specific education and coordination (e.g., diabetes or heart failure) | Delay progression and prevent hospitalization |
+| **Home-based disease management** | Condition-specific education and coordination (e.g. diabetes or heart failure) | Delay progression and prevent hospitalization |
 | **Community paramedicine & mobile integrated health (MIH)** | Emergency medical services (EMS) delivering unplanned prehospital triage or planned postdischarge visits | Avoid unnecessary emergency department (ED) visits and readmissions |
 | **Home-based urgent care** | One-time acute visits via apps or telemedicine | Immediate episodic care without ongoing follow-up |
 | **Hospital at Home (HaH)** | Daily nurse and physician in-person or virtual visits (substitution from ED or transfer from ward) | Acute hospital-level care at home |
@@ -48,6 +52,8 @@ Home-based medical care encompasses ongoing longitudinal models and time-limited
 ### Location-based services and the care continuum
 
 Some LTSS models operate outside the private home or involve relocating to supported housing. Before selecting daytime programs like adult day care, always verify evening and overnight caregiver coverage.
+
+**Location-based community care housing and clinical services**
 
 | Location-based model | Housing and supervision structure | Available clinical or social services |
 | --- | --- | --- |
@@ -75,13 +81,15 @@ Formal paid care rises steeply as dependence increases in activities of daily li
 
 Israeli long-term placement classifies older adults strictly by **permanent functional status**. Never classify patients during temporary decline such as unresolved acute delirium. No rule requires a prior rehabilitation trial before Nursing classification. Likewise, prior disability does not bar rehabilitation when meaningful recovery remains achievable.
 
+**Israeli functional care classifications, criteria, and funding pathways**
+
 | Classification | Core criteria | Pathway, authority, and funding |
 | --- | --- | --- |
 | **Frail** (*תשוש*) | Mild-to-moderate basic ADL (BADL) decline needing partial daily help; mobile, continent, and oriented | Classified and funded via Welfare Ministry (*משרד הרווחה*) |
 | **Standard Nursing** (*סיעודי*) | Chronic illness needing prolonged medical follow-up plus bed/wheelchair confinement, sphincter incontinence, or pathological gait difficulty | Geriatrician defines; Ministry of Health district geriatrician (*גריאטר מחוזי*) approves "Code" funding (income-tested on patient and children) |
 | **Mentally Frail** (*תשוש נפש*) | Ambulatory with severe cognitive decline (memory, orientation, intellect) needing full ADL help and 24-hour safety supervision | Geriatrician defines; district geriatrician approves "Code"; bedbound dementia patients belong in Standard Nursing |
 | **Complex Nursing** (*סיעודי מורכב*) | Permanent Nursing or Mentally Frail baseline plus one of seven high-burden conditions such as tracheostomy, noninvasive bilevel positive airway pressure (BiPAP) ventilation, or stage 3–4 pressure injury | Geriatrician defines; funded by health fund (*קופת חולים*) with statutory co-payment |
-| **Psychiatric Disability** (*נכה נפש*) | Daily disability from mental illness (e.g., schizophrenia), independent BADLs, needing IADL or housing support | Excluded from nursing wards; eligible residents aged ≥18 years with ≥40% National Insurance disability use Mental Health Rehabilitation Basket (*סל שיקום*) |
+| **Psychiatric Disability** (*נכה נפש*) | Daily disability from mental illness (e.g. schizophrenia), independent BADLs, needing IADL or housing support | Excluded from nursing wards; eligible residents aged ≥18 years with ≥40% National Insurance disability use Mental Health Rehabilitation Basket (*סל שיקום*) |
 
 Chronic hemodialysis or venous leg ulcers alone never qualify a mobile, oriented Frail patient for Complex Nursing. A Mini-Mental State Examination (MMSE) score alone never defines Mentally Frail placement, and independent ambulation is required. Assigning **chronic mechanical ventilation** (*מונשם כרוני*) requires a pulmonology or respiratory intensive care unit (ICU) specialist, not a geriatrician. Inside nursing wards, the health fund still covers medications, labs, imaging, specialist visits, catheter supplies, and hearing aids.
 
@@ -97,6 +105,8 @@ Two operational principles distinguish formal home care delivery:
 - **Consumer-directed ("cash and counseling") care:** Selected recipients receive public funds to hire, train, and pay their own helpers, who may be family members. Evaluations show higher patient satisfaction and empowerment with fewer unmet needs, though acting as an employer creates new burdens.
 
 Interdisciplinary leadership shifts substantially across home-based models:
+
+**Home-based care team leads and delivery responsibilities**
 
 | Care model | Team lead | Core delivery responsibilities |
 | --- | --- | --- |
@@ -116,6 +126,8 @@ Evaluating home-based care is challenging due to overlapping terms, varied inter
 ### Longitudinal and episodic model outcomes
 
 Controlled trials, systematic reviews, and meta-analyses demonstrate meaningful clinical benefits when models are well targeted. Outcomes vary by clinical acuity, interdisciplinary staffing, and follow-up duration.
+
+**Home-based care models, target populations, and outcomes**
 
 | Care model | Target population | Key outcomes |
 | --- | --- | --- |
@@ -147,13 +159,15 @@ No practical targeting tool is yet validated because institutional placement is 
 
 Economic findings from single-payer systems do not translate directly to fragmented fee-for-service (FFS) systems. Multi-payer systems also face distinct cost-shifting pressures across clinical settings.
 
-<p class="section-sources">Sources: <a href="?chapter=17#p243">Hazzard pp. 243–245</a>, <a href="?chapter=17#p247">p. 247</a> (Stall 2014; Valluru 2019; Gomes 2013; Caplan 2012; Shepperd 2016; Le Berre 2017; Gregg 2019; Augustine et al. 2020; Huss 2008; Szanton 2018; Samus 2014; Wysocki 2015); <a href="https://pubmed.ncbi.nlm.nih.gov/38438116/">Edgar et al., Cochrane Database Syst Rev, 2024</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=17#p243">Hazzard pp. 243–245</a>, <a href="?chapter=17#p247">p. 247</a> (Stall 2014; Valluru 2019; Gomes 2013; Caplan 2012; Shepperd 2016; Le Berre 2017; Gregg 2019; Augustine et al. 2020; Huss 2008; Szanton 2018; Samus 2014; Wysocki 2015); <a href="https://pubmed.ncbi.nlm.nih.gov/38438116/">Edgar et al. Cochrane Database Syst Rev, 2024</a>.</p>
 
 ## Telehealth, remote monitoring, and emerging delivery trends
 
 ### Telemedicine and virtual care
 
 Telemedicine historically served rural or integrated systems for dermatology, ophthalmology, and wound care. It pairs real-time video visits with **"store-and-forward"** workflows that capture images for later clinician review. A 2019 systematic review found generally better outcomes or no difference compared with standard care. However, outcome measures and study methods varied widely across trials.
+
+**Teleconsultation clinical impact across acute care settings**
 
 | Care setting | Teleconsultation impact |
 | --- | --- |

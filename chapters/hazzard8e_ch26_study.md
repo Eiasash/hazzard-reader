@@ -10,6 +10,8 @@ A patient with decision-making capacity decides on their own care; when capacity
 
 **A fall with injury does not prove malpractice.** Professionals do not guarantee outcomes, yet "doing one's best" does not excuse unintentional care below the legal standard. Conversely, an unexpected injury may occur despite reasonable care, and substandard care alone does not prove causation. A civil claimant must prove four elements by a preponderance of the evidence, meaning more likely than not:
 
+**Malpractice legal elements and compensable damage types**
+
 | Element or damage type | Legal requirement or scope |
 | --- | --- |
 | 1. Duty | Professional owed a duty of care to the patient |
@@ -26,6 +28,8 @@ Causation requires showing the negligence was a "substantial factor" or "but for
 ## The standard of care and clinical practice guidelines
 
 **Reasonable care may exceed common practice.** Clinicians are traditionally judged against the knowledge and skill of competent peers nationally rather than only locally. Courts increasingly apply an objective "reasonableness" standard, meaning customary practice can still fall below the legal standard.
+
+**Eight sources defining the clinical standard of care**
 
 | Proof of the standard of care (8 sources) | Examples |
 | --- | --- |
@@ -45,6 +49,8 @@ Departing from a guideline may be permissible for an individual patient if you d
 
 A valid decision requires three elements: it must be voluntary, informed, and made by a capable decision maker. Elicit questions, verify understanding, and document the discussion because consent is a process rather than a signature.
 
+**Informed consent disclosures and legal standards**
+
 | Consent disclosure or standard | Details |
 | --- | --- |
 | Required disclosures | Diagnosis or problem, expected benefits, foreseeable risks (likelihood and severity), reasonable alternatives, and risks of refusal |
@@ -62,6 +68,8 @@ A valid decision requires three elements: it must be voluntary, informed, and ma
 ## Decisional capacity
 
 **A choice others dislike can still be valid.** When a patient lacks capacity, obtain informed consent from an authorized surrogate while keeping the patient involved. Capacity is a clinical judgment, whereas competence is a legal finding made by a court. Standard cognitive screening tests correlate poorly with decision-specific capacity.
+
+**Five questions for assessing functional decisional capacity**
 
 | Functional capacity assessment (5 questions) | What to evaluate |
 | --- | --- |
@@ -87,6 +95,8 @@ An expert medical certificate follows [guardianship in long-term hospitalization
 
 Court guardianship is a last resort when no lawful surrogate exists or families irreconcilably disagree. Pursue guardianship only after exhausting mediation or institutional ethics consultation.
 
+**Israeli surrogate decision-making instruments and activation rules**
+
 | Israeli instrument | Scope and signing | Activation and limits |
 | --- | --- | --- |
 | Enduring power of attorney (*ייפוי כוח מתמשך*) | Personal, medical, and/or property; signed before a specially trained lawyer | Activated via Administrator General (~3 business days; urgent hospital exception); agent not paid caregiver (unless relative) |
@@ -101,6 +111,8 @@ Court guardianship is a last resort when no lawful surrogate exists or families 
 ## Confidentiality and its exceptions
 
 **Privacy and safety can create competing duties.** Clinicians owe a fiduciary duty of confidentiality, so verify the recipient, purpose, and legal basis first. Sharing relevant details within the care team is implicitly permitted to maintain continuity. In fact, communication failures among treating providers can themselves ground negligence claims.
+
+**Five legal exceptions to patient confidentiality**
 
 | Confidentiality exception (5 categories) | Clinical and legal application |
 | --- | --- |
@@ -121,7 +133,7 @@ Traffic Ordinance §12B requires reporting patients aged 16 or older to the Medi
 ### What the exam asked
 
 - **2026:** Supported decision-maker receives medical info and aids capable adults, not incapacitated ones.
-- **2026:** Report chronic driving-impairing conditions (e.g., continuous oxygen) or sudden-incapacitation risks to *מרב״ד*.
+- **2026:** Report chronic driving-impairing conditions (e.g. continuous oxygen) or sudden-incapacitation risks to *מרב״ד*.
 - **2026:** Enduring power of attorney requires filing an activation request and the attorney's signature.
 - **2025:** Medical power of attorney signs before clinician/social worker; enduring POA requires trained lawyer.
 - **2023:** Dementia with impaired judgment refusing driving cessation mandates *מרב״ד* reporting over confidentiality.
@@ -303,7 +315,7 @@ All six past questions test Israeli statutes and Ministry of Health instructions
 
 <details class="study-self-check" data-check-key="26s:recall-2"><summary>To what degree of certainty must causation be shown in a malpractice claim, and what can break the chain of causation?</summary>
 
-<strong>Reasonable (not absolute) medical certainty</strong>; an unforeseeable, superseding force (e.g., suicide) breaks "but for" causation because it independently causes the injury. (<a href="?chapter=26#p363">p363</a>)
+<strong>Reasonable (not absolute) medical certainty</strong>; an unforeseeable, superseding force (e.g. suicide) breaks "but for" causation because it independently causes the injury. (<a href="?chapter=26#p363">p363</a>)
 
 </details>
 
@@ -327,7 +339,7 @@ All six past questions test Israeli statutes and Ministry of Health instructions
 
 <details class="study-self-check" data-check-key="26s:recall-6"><summary>Is spoken express consent legally adequate, and when should a separate signed form be considered?</summary>
 
-<strong>Yes, if voluntary, competent, and informed</strong>, unless law or accreditation requires writing (e.g., First Schedule); use signed forms for intrusive, risky interventions. (<a href="?chapter=26#p365">p365</a>)
+<strong>Yes, if voluntary, competent, and informed</strong>, unless law or accreditation requires writing (e.g. First Schedule); use signed forms for intrusive, risky interventions. (<a href="?chapter=26#p365">p365</a>)
 
 </details>
 
@@ -393,15 +405,13 @@ All six past questions test Israeli statutes and Ministry of Health instructions
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch24">Ham's chapter 24: Driving</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Assessing the older driver</strong></p>
-<ul>
-<li>Older drivers' crashes stem mainly from slowed processing, inattention, or medical events (hypoglycemia, seizure, syncope) rather than speed or alcohol. <span class="hams-cite">(Ham's p. 244)</span></li>
-<li>Ask about driving at every visit; age alone is not a red flag. Visual field loss (<strong>18%–30%</strong> over age <strong>70</strong>) and reduced contrast sensitivity predict crashes better than acuity, and cataract removal reduces risk. Limited neck rotation and taking <strong>9 seconds</strong> or more to walk <strong>3 m (10 ft)</strong> and back predict poor driving. <span class="hams-cite">(Ham's p. 245)</span></li>
-<li>Crash odds ratios reach <strong>2–5</strong> or higher with dementia, epilepsy, alcohol misuse, schizophrenia, and obstructive sleep apnea (<strong>1.2–2.0</strong> with cardiovascular or cerebrovascular disease, diabetes, depression, visual, or musculoskeletal disorders). Pause driving after seizures or severe hypoglycemia needing outside help until medical clearance. <span class="hams-cite">(Ham's p. 246)</span></li>
-<li>Taking three or more driving-impairing drugs raises crash risk <strong>1.87</strong>-fold (<strong>7.99</strong>-fold for two or more central nervous system-active drugs). Counsel about driving before discharge after infarction, stroke, brain injury, syncope, hypoglycemia, delirium, or a new sedative or opioid. <span class="hams-cite">(Ham's p. 246)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Stopping driving and reporting</strong></p>
-<ul>
-<li>With reluctant drivers, explore barriers first (such as a caregiver driving a spouse) and follow reporting rules. If capacity is lacking, involve caregivers to remove keys or the car; use guardianship only as a last resort. <span class="hams-cite">(Ham's p. 250)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Older driver crash causes</td><td>Not specified</td><td>Crashes stem mainly from slowed processing, inattention, or medical events (hypoglycemia, seizure, syncope) rather than speed or alcohol (Ham's p. 244).</td></tr>
+<tr><td>Driving screening and predictors</td><td>Not specified</td><td>Ask about driving at every visit; age alone is not a red flag. Visual field loss (<strong>18%–30%</strong> over age <strong>70</strong>) and reduced contrast sensitivity predict crashes better than acuity; cataract removal reduces risk. Limited neck rotation and taking <strong>9 seconds</strong> or more to walk <strong>3 m</strong> and back predict poor driving (Ham's p. 245).</td></tr>
+<tr><td>Medical conditions and clearance</td><td>Not specified</td><td>Crash odds ratios reach <strong>2–5</strong> or higher with dementia, epilepsy, alcohol misuse, schizophrenia, and obstructive sleep apnea (<strong>1.2–2.0</strong> with cardiovascular or cerebrovascular disease, diabetes, depression, visual, or musculoskeletal disorders). Pause driving after seizures or severe hypoglycemia needing outside help until medical clearance (Ham's p. 246).</td></tr>
+<tr><td>Medications and discharge counseling</td><td>Not specified</td><td>Taking three or more driving-impairing drugs raises crash risk <strong>1.87</strong>-fold (<strong>7.99</strong>-fold for two or more central nervous system-active drugs). Counsel about driving before discharge after infarction, stroke, brain injury, syncope, hypoglycemia, delirium, or a new sedative or opioid (Ham's p. 246).</td></tr>
+</tbody>
+</table>
 </div>

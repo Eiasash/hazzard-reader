@@ -34,6 +34,8 @@ The American Heart Association (AHA) sets murmur triggers for echocardiography. 
 
 Computed tomography (CT) angiography plans transcatheter aortic valve replacement (TAVR) rather than grading severity. Cardiac magnetic resonance imaging (MRI) helps occasionally. Preoperative cardiac catheterization routinely checks for CAD and verifies discordant gradients.
 
+**Echocardiographic grading of aortic stenosis severity**
+
 | AS severity | Aortic valve area | Peak jet velocity | Mean gradient |
 | :--- | :--- | :--- | :--- |
 | Mild | >1.5 cm² | <3.0 m/s | <25 mm Hg |
@@ -54,6 +56,8 @@ No medication slows or reverses AS, and statins failed in randomized controlled 
 
 Once symptoms appear, surgical aortic valve replacement (SAVR) or TAVR is considered when life expectancy is **at least 1 year**. Perform replacement promptly because sudden death can occur.
 
+**Indications for aortic valve replacement in aortic stenosis**
+
 | Trigger level | AS patient profile |
 | :--- | :--- |
 | Indicated | Symptomatic severe AS; asymptomatic severe AS with LVEF <50% or during cardiac surgery (such as CABG); symptomatic low-flow/low-gradient severe AS |
@@ -67,6 +71,8 @@ Balloon aortic valvuloplasty (BAV) is not a replacement substitute and rarely en
 ### Choosing SAVR, TAVR, or palliative care
 
 Choosing among SAVR, TAVR, and palliative care requires shared decision-making weighing comorbidities, frailty, valve durability, and life expectancy. Age alone is never a contraindication to surgery. TAVR uses femoral, apical, subclavian, carotid, or aortic access with peripheral closure devices.
+
+**Comparing SAVR, TAVR, and palliative care in aortic stenosis**
 
 | Option | Benefits and trade-offs | Favored patient profile |
 | :--- | :--- | :--- |
@@ -92,6 +98,38 @@ Deferring elective referral leaves 41% of symptomatic severe AS patients >70 yea
 
 > Current practice (not the book): At 10 years in lower-risk patients, TAVI and SAVR matched for death, stroke, or MI (65.5% each). Severe valve deterioration was lower after TAVI (1.5% vs 10.0%).
 
+**Aortic stenosis evaluation and management flow**
+
+```flow
+Grade >=3 mid-systolic or other suspicious murmur -> transthoracic echocardiography (p. 1151)
+Severe AS with angina, syncope, or heart failure? (p. 1150)
+yes: Life expectancy >=1 year -> SAVR or TAVR; BAV only if bridge or palliation (p. 1152)
+no: Confirm asymptomatic via supervised exercise test (contraindicated if symptomatic) (p. 1151)
+Truly asymptomatic echo interval -> severe: annual/biannual; moderate: 1–2 yr; mild: 3–5 yr (p. 1151)
+Pre-replacement workup -> cardiac catheterization for CAD; CT angiography for TAVR (p. 1151)
+```
+
+**Aortic stenosis progression and prognosis timeline**
+
+```flow
+Valve sclerosis (>65 yr: 25%; >75 yr: 48%) -> ~10% progress to AS within 5 yr (p. 1150)
+Mean AS progression -> jet velocity +0.3 m/s/yr; valve area -0.1 cm²/yr (p. 1150)
+Asymptomatic AS -> peer-matched survival; 50% symptom-free at 5 yr in severe AS (p. 1151)
+Symptom onset -> angina: 50% 5-yr survival; syncope: 50% 3-yr mortality (p. 1151)
+Heart failure onset -> worst prognosis with 50% mortality at 2 yr without replacement (p. 1151)
+Post-BAV dilation -> rarely >1.0 cm² and carries 10% complication risk (p. 1152)
+```
+
+```chart
+type: bar
+title: Severe AS symptom-free survival by status (%)
+Normal exercise test (2-yr) | 85% | p. 1151
+Abnormal exercise test (2-yr) | 19% | p. 1151
+Severe AS average (5-yr) | 50% | p. 1151
+```
+
+![Echocardiographic classification of mild, moderate, and severe aortic stenosis (p. 1150)](hazzard8e_ch75_table75-1_p1150.webp)
+
 <p class="section-sources">Sources: <a href="?chapter=75#p1149">Hazzard p. 1149–1153</a> (<a href="?chapter=75#book-table-75-1">Table 75-1</a>, <a href="?chapter=75#book-table-75-2">Table 75-2</a>, <a href="?chapter=75#book-table-75-3">Table 75-3</a>, <a href="?chapter=75#book-figure-75-1">Figure 75-1</a>); 2020 ACC/AHA valvular heart disease guideline (Table 13); 2025 ESC/EACTS guideline (Section 8.5); NOTION 10-year trial (Eur Heart J 2024).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-92f1bc01da4974c018371e81,mcq-4f72edde12c83ecaea816428,mcq-65b34859cab672fc287d6c20,mcq-6773688c3c44df05d7ecb0b5,mcq-a48ff09dba8d7490a501c290,mcq-3e9b544b729728bac5b28c1c,mcq-d2c5ea7ebee8dc1b114cfb92,mcq-76fb4ce0edbbab9f1ac529f2,mcq-451247c9890caf3f339aeb4d,mcq-e4cde6058ec0e9998ca3d55c">Asked 10x · 2026, 2025, 2024, 2023, 2020</a></p>
 
@@ -107,6 +145,8 @@ Older-adult IE rarely stems from intravenous (IV) opiate abuse. Instead, it seed
 
 Chronic AI progresses insidiously over a long asymptomatic latency. It later causes palpitations, infrequent angina from coronary flow mismatch, and eventually heart failure. Exam reveals a diastolic murmur, widened pulse pressure, and a **Corrigan pulse**. This carotid pulse rises rapidly and falls abruptly, paired with the bounding Watson water-hammer peripheral pulse.
 
+**Classic physical exam signs in aortic insufficiency**
+
 | Eponymous sign | Classic physical finding |
 | :--- | :--- |
 | Austin Flint | Mid-diastolic apical rumble |
@@ -121,6 +161,8 @@ Chronic AI progresses insidiously over a long asymptomatic latency. It later cau
 TTE diagnoses and grades AR, measuring regurgitant jet width relative to the left ventricular outflow tract (LVOT). Transesophageal echocardiography (TEE) improves accuracy. CT angiography and magnetic resonance angiography (MRA) assess aortic dissection, aneurysms, and annuloaortic ectasia. MRA also quantifies AR when echocardiography is suboptimal.
 
 Exercise testing clarifies equivocal symptoms, though it inconsistently predicts outcomes when resting LV function is normal. Preoperative cardiac catheterization evaluates coronaries and pressures. However, catheterization is **contraindicated in acute aortic dissection or large mobile aortic vegetations**.
+
+**Echocardiographic severity grading for aortic regurgitation**
 
 | AR measure | Mild / Moderate | Severe |
 | :--- | :--- | :--- |
@@ -181,6 +223,8 @@ An enlarged LA can compress the left recurrent laryngeal nerve, causing **hoarse
 
 TTE confirms the diagnosis and grades severity, though transmitral gradients vary with heart rate and flow. TEE clarifies poor windows, excludes LA thrombus, and guides valvuloplasty. Cardiac catheterization assesses preoperative coronaries rather than gradients. Stress testing resolves discordant symptoms, and CT maps annular calcification in senile MS.
 
+**Echocardiographic severity grading for mitral stenosis**
+
 | MS severity | Mitral valve area | Mean gradient / PA pressure |
 | :--- | :--- | :--- |
 | Mild | >1.5 cm² | <5 mm Hg / <30 mm Hg |
@@ -202,6 +246,8 @@ Anticoagulate paroxysmal or persistent AF, prior emboli, or LA thrombus. If AF l
 - Other candidates: selected new-onset AF, suboptimal morphology at high surgical risk, or exercise-induced hemodynamic significance
 
 ![Table 75-8: Complications of percutaneous mitral valvuloplasty (p. 1157)](hazzard8e_ch75_table75-8_p1157.webp)
+
+**Complication risks of percutaneous mitral balloon valvuloplasty**
 
 | PMBV complication | Reported risk |
 | :--- | :--- |
@@ -248,6 +294,8 @@ Examination shows an **apical holosystolic murmur** radiating to the left axilla
 
 TTE confirms and quantifies MR, though TEE is often superior for mitral anatomy. Cardiac catheterization, cardiac MRI, and viability studies help evaluate ischemic functional MR. Severe MR produces a large or wall-impinging color Doppler jet alongside quantitative thresholds.
 
+**Echocardiographic severity grading for mitral regurgitation**
+
 | MR measure | Mild / Moderate | Severe |
 | :--- | :--- | :--- |
 | Vena contracta | <0.3 / 0.3–0.69 cm | ≥0.7 cm |
@@ -260,6 +308,8 @@ TTE confirms and quantifies MR, though TEE is often superior for mitral anatomy.
 Follow asymptomatic primary MR with TTE every 3 to 5 years (mild) or 1 to 2 years (moderate). Repeat TTE every 6 to 12 months for severe MR after exercise testing confirms absent symptoms. Patients with normal EF, normal LV size, and no pulmonary hypertension may exercise unrestricted. Vasodilators and diuretics control BP, whereas normotensive asymptomatic patients with normal LV function need no drugs.
 
 **Mitral valve repair is strongly preferred over replacement** because it preserves ventricular geometry and annular motion. Repair also improves survival and LV function while avoiding lifelong anticoagulation. Isolated posterior leaflet disease yields greatest durability, and replacement should preserve subvalvular apparatus whenever possible.
+
+**Surgical indications for mitral regurgitation by recommendation strength**
 
 | Strength | MR surgical indication |
 | :--- | :--- |
@@ -274,6 +324,8 @@ Replacement **must not be performed** for isolated primary MR involving under ha
 ### Outcome and exam traps
 
 Severe chronic MR, especially with a flail leaflet, carries 7% annual mortality. Untreated 10-year survival falls sharply with EF: 70% (>60%), 53% (50%–60%), and 32% (<50%). Although older adults have higher operative risk, surgery restores life expectancy to match younger peers.
+
+**Mitral valve repair versus replacement surgical outcomes**
 
 | Outcome | Mitral repair | Mitral replacement |
 | :--- | :--- | :--- |
@@ -293,6 +345,8 @@ The Society of Thoracic Surgeons Predicted Risk of Mortality (STS-PROM) derives 
 
 A 5-domain frailty index assesses nutrition, activity, mobility, strength, and energy. The 4-item Essential Frailty Toolset evaluates lower-extremity weakness, cognitive impairment, anemia, and hypoalbuminemia. This toolset strongly predicts 1-year mortality (adjusted odds ratio 3.72) and worsening disability (odds ratio 2.13).
 
+**Cardiac surgical risk tiers by STS-PROM and frailty**
+
 | Risk tier | STS-PROM & frailty | Organ dysfunction & impediments |
 | :--- | :--- | :--- |
 | Low | <4% AND no frailty | No uncorrectable organ system, no impediment |
@@ -309,6 +363,8 @@ Hazzard restricts prophylaxis to prosthetic valves, prior infective endocarditis
 > Current practice (not the book): Prophylaxis covers prosthetic valves (including TAVR and homografts), repair material, prior IE, specific CHD, and transplant valvulopathy. Bicuspid valves and MVP no longer qualify.
 
 For eligible adults taking oral drugs, the book regimen gives **amoxicillin 2 g** 1 hour beforehand. Alternative oral or parenteral regimens cover penicillin allergy or patients unable to swallow.
+
+**Endocarditis antibiotic prophylaxis regimens by route and allergy**
 
 | Route / allergy status | Timing before procedure | Book regimen |
 | :--- | :--- | :--- |
@@ -328,6 +384,8 @@ For eligible adults taking oral drugs, the book regimen gives **amoxicillin 2 g*
 Thromboembolic risk factors include atrial fibrillation (AF), prior thromboembolism, hypercoagulable states, and LV dysfunction (LVEF <30%). In the book, mechanical valves add daily aspirin 75 to 325 mg. Bioprostheses get 3 months of warfarin plus aspirin 75 to 100 mg daily, continuing warfarin for risk factors.
 
 > Current practice (not the book): The thromboembolic LV dysfunction threshold is LVEF <35%.
+
+**Target INR and aspirin therapy by prosthetic valve type**
 
 | Valve type | Book target INR | Book aspirin & duration |
 | :--- | :--- | :--- |
@@ -391,49 +449,40 @@ Specialized surgical and transcatheter valve options fit selected older patients
 
 ### What the exam asked
 
-- **2026:** Male sex improves SAVR survival. Emergency surgery, right failure, NYHA IV, renal failure, low LVEF, CABG, and mitral surgery worsen risk.
-- **2026:** Choose SAVR over TAVR for severe AS with three-vessel CAD needing CABG.
-- **2025:** Book dental IE allergy prophylaxis uses **clindamycin 600 mg**. Current guidelines use azithromycin/clarithromycin 500 mg, doxycycline 100 mg, or cephalexin 2 g.
-- **2025:** Mechanical mitral valves need lifelong **warfarin** (INR 3.0); DOACs are unapproved.
-- **2025:** Symptomatic severe AS with advanced dementia or <1 yr survival warrants palliation.
-- **2024:** TAVR (also called TAVI) raises **permanent pacemaker** risk vs SAVR; lowers stroke, bleeding, AF.
-- **2024:** Asymptomatic **severe AS** needs TTE **every 6–12 mo** (moderate 1–2 yr, mild 3–5 yr).
-- **2024:** Severe AS causes **impaired platelet function** via von Willebrand factor loss (20% mucosal bleeding; Heyde angiodysplasia).
-- **2024:** **Hoarseness (Ortner syndrome)** in MS reflects LA compression of left recurrent laryngeal nerve.
-- **2023:** Severe AS commonly shows LVH on ECG; absence never excludes it.
-- **2023:** Asymptomatic severe AS with normal LVEF (55%) is not a book AVR trigger.
-- **2023:** **CAD** is top angina cause in older AS (40% lack CAD).
-- **2021:** Severe AR/AI causes a **Corrigan (water-hammer) pulse** and wide pulse pressure.
-- **2021:** Native rheumatic MS undergoing bronchoscopy needs **no IE prophylaxis**.
-- **2020:** Symptomatic AS (AVA ≤1.0 cm², velocity ≥4.0 m/s) warrants AVR despite gradient <40 mm Hg.
+- **2026:** Male sex improves surgical aortic valve replacement (SAVR) survival; emergency surgery, right failure, NYHA IV, renal failure, low LVEF, CABG, and mitral surgery worsen risk.
+- **2026:** Choose SAVR over transcatheter replacement (TAVR) for severe aortic stenosis (AS) with three-vessel coronary disease (CAD) needing CABG.
+- **2024:** TAVR raises pacemaker, paravalvular leak, and vascular risk vs SAVR; lowers stroke, bleeding, and atrial fibrillation (AF).
+- **2024:** Hoarseness (Ortner syndrome) in mitral stenosis (MS) reflects left atrial compression of left recurrent laryngeal nerve.
+- **2023:** Severe AS commonly shows left ventricular hypertrophy (LVH) on ECG; absence never excludes it.
+- **2021:** Severe aortic insufficiency (AI; regurgitation, AR) causes a diastolic murmur, wide pulse pressure, and Corrigan (water-hammer) pulse.
 
-### Must-know thresholds and rules
-
-Aortic sclerosis affects 25% (>65 yr) and 48% (>75 yr), progressing 10% in 5 years. Established AS changes +0.3 m/s and −0.1 cm² yearly. Untreated symptomatic AS 50% survival/mortality is **5 yr (angina)**, 3 yr (syncope), 2 yr (heart failure).
-
-BAV brings 10% complications, 6–12 mo restenosis, and 35%–50% 1-yr mortality (SAVR mortality 3%–4% to 24%). In AI, LVESD >50 mm predicts **19%/yr events**; NYHA III–IV mortality is 25%/yr. Severe dilatation >70 mm progresses 20%/yr (echo 4–6 mo; 2–3 yr mild).
-
-In MS, 10-yr survival is 80% asymptomatic, 50%–60% symptomatic, and <30% unoperated surgical. Severe pulmonary hypertension limits survival to <3 years. PMBV gives 90% relief with 1%–2% death (surgery ≤20%). Severe MR carries **7%/yr mortality** (repair 1%–2% vs replacement 5.4%–6.4%).
-
-| Lesion | Mild / Moderate | Severe |
+| Measure | Value | Page / Asked |
 | :--- | :--- | :--- |
-| AS (AVA, vel, grad) | >1.5 / 1.0–1.5 cm², <3 / 3–4 m/s, <25 / 25–40 | <1.0 cm², >4 m/s, >40 (2020: ≥4.0, ≥40) |
-| AR (jet, VC) | <25% / 25%–64%, <0.3 / 0.3–0.59 cm | ≥65%, ≥0.6 cm |
-| AR (vol, frac, EROA) | <30 / 30–59 mL, <30% / 30%–49%, <10 / 10–29 mm² | ≥60 mL, ≥50%, ≥30 mm² |
-| MS (MVA, grad, PA) | >1.5 / 1.0–1.5 cm², <5 / 5–10, <30 / 30–50 mm Hg | <1.0 cm², >10, >50 (2020: ≤1.5 cm²) |
-| MR (VC, EROA) | <0.3 / 0.3–0.69 cm, <0.20 / 0.20–0.39 cm² | ≥0.7 cm, ≥0.40 cm² |
-| MR (vol, frac) | <30 / 30–59 mL, <30% / 30%–49% | ≥60 mL, ≥50% |
+| Infective endocarditis (IE) prophylaxis, oral | Amoxicillin 2 g 1 h prior; penicillin allergy: clindamycin 600 mg or cephalexin 2 g 1 h prior | [p. 1161](?chapter=75#p1161) · 2025 |
+| Mechanical mitral anticoagulation | Lifelong warfarin, INR 2.5–3.5, plus aspirin 75–325 mg/day; DOACs unapproved | [p. 1161](?chapter=75#p1161) · 2025 |
+| Symptomatic AS AVR vs palliation | Consider AVR if survival ≥1 yr; palliate if <1 yr or severe dementia/frailty | [p. 1151](?chapter=75#p1151), [p. 1152](?chapter=75#p1152) · 2025 |
+| Asymptomatic AS echo schedule | Severe every 6–12 mo; moderate every 1–2 yr; mild every 3–5 yr | [p. 1151](?chapter=75#p1151) · 2024 |
+| Severe AS bleeding (vWF loss) | Impaired platelets; may cause epistaxis or ecchymoses in 20%; Heyde colonic angiodysplasia | [p. 1151](?chapter=75#p1151) · 2024 |
+| AS severity (area / velocity / mean grad) | Mild >1.5 cm², <3 m/s, <25 mm Hg; mod 1.0–1.5, 3–4, 25–40; severe <1.0, >4, >40 | [p. 1150](?chapter=75#p1150) · 2023, 2020 |
+| AS valve replacement triggers | Symptomatic severe (or low-gradient if LVEF >50% fits obstruction); asymptomatic LVEF <50% or cardiac surgery | [p. 1152](?chapter=75#p1152) · 2023, 2020 |
+| AS angina and CAD | Angina in two-thirds; CAD top cause, though 40% lack significant CAD | [p. 1150](?chapter=75#p1150), [p. 1151](?chapter=75#p1151) · 2023 |
+| IE prophylaxis eligibility | Dental gingival/mucosal perforation in prosthetic valve, prior IE, transplant valvulopathy, complex congenital heart disease; none for native MS or bronchoscopy | [p. 1161](?chapter=75#p1161) · 2021 |
+| Valve & AS epidemiology | Mod/severe <1% (18–44 yr) vs 13% (≥75 yr); AS 2%–9% (>65 yr: 90% calcific tricuspid; bicuspid ~2%) | [p. 1149](?chapter=75#p1149) |
+| Aortic sclerosis & AS progression | Sclerosis 25% (>65 yr), 48% (>75 yr), ~10% in 5 yr; AS average +0.3 m/s/yr, −0.1 cm²/yr; sudden death <1% | [p. 1150](?chapter=75#p1150) |
+| Untreated symptomatic AS 50% | 50% 5-yr survival (angina); 50% 3-yr mortality (syncope); 50% 2-yr mortality (heart failure) | [p. 1151](?chapter=75#p1151) |
+| Asymptomatic AS exercise test | May unmask symptoms in up to 1/3; abnormal (BP rise <20 mm Hg, ST change, symptoms): 19% vs 85% 2-yr symptom-free survival | [p. 1151](?chapter=75#p1151) |
+| AS low-risk AVR considerations | Consider if exercise BP drop/intolerance, velocity ≥5 m/s, BNP >3× normal, or rapid progression | [p. 1152](?chapter=75#p1152) |
+| Balloon aortic valvuloplasty (BAV) | Area rarely >1.0 cm²; 10% complications, 6–12 mo restenosis, 35%–50% 1-yr mortality | [p. 1152](?chapter=75#p1152) |
+| SAVR mortality & TAVR durability | SAVR mortality 3%–4% up to 24% (deterioration ~10% at 15–20 yr); TAVR >5-yr durability unknown | [p. 1152](?chapter=75#p1152), [p. 1153](?chapter=75#p1153) |
+| AI prevalence & mortality | 20%–30% (>65 yr); symptomatic >10%/yr (NYHA II 6%/yr, III–IV 25%/yr) | [p. 1153](?chapter=75#p1153) |
+| AR severity (jet / vena contracta) | Mild <25%, <0.3 cm; mod 25%–64%, 0.3–0.59; severe ≥65%, ≥0.6 | [p. 1154](?chapter=75#p1154) |
+| AR severity (vol / frac / EROA) | Mild <30 mL/beat, <30%, <10 mm²; mod 30–59, 30%–49%, 10–29; severe ≥60, ≥50%, ≥30 | [p. 1154](?chapter=75#p1154) |
+| AI progression & echo schedule | LVESD >50 mm: 19%/yr events (vs 6% at 40–50 mm); echo 2–3 yr mild, 4–6 mo if >70 mm (up to 20%/yr) | [p. 1153](?chapter=75#p1153), [p. 1155](?chapter=75#p1155) |
+| AI surgery triggers | Symptomatic severe; asymptomatic LVEF <50%; consider LVESD >50 mm; possible dilatation >65 mm (×2 echoes); TAVR not advised | [p. 1155](?chapter=75#p1155) |
+| MS area & severity | Normal 4.0–5.0 cm² (usually symptomatic ~2.5–1.5); severe <1.0 cm², grad >10, PA >50 mm Hg (mod 1.0–1.5, 5–10, 30–50) | [p. 1156](?chapter=75#p1156) |
 
-| Scenario | Book | Current practice |
-| :--- | :--- | :--- |
-| Asymptomatic surgery | AS LVEF <50%, AR <50% (LVEDD >65 mm), MR <60% or LVESD ≥40 mm | AS early AVR, AR ≤55% or >25 mm/m², TEER for MR |
-| Mechanical INR | Aortic 2–3 (On-X 1.5–2.0), mitral 2.5–3.5 + aspirin 75–325 mg | Aortic 2.5, mitral 3.0, omit routine aspirin |
-| Bioprosthesis / TAVR | Warfarin INR 2–3 × 3 mo + aspirin 75–100 mg | Warfarin 3–6 mo low bleed risk, TAVR aspirin × 12 mo |
-| INR 5–10 / bleed | Hold + oral vit K 1–2.5 mg, FFP if bleed | Omit vit K at 4.5–10, 4-factor PCC + IV vit K 5–10 mg |
-| Warfarin hold / age | Stop 48–72 h (bridge mitral/high-risk); bioprosthesis >65 aortic, >70 mitral | Stop 4–5 d (keep simple dental); bioprosthesis >65 both |
-| IE prophylaxis | Oral amoxicillin 2 g (allergy clindamycin 600 mg, cephalexin 2 g) 1 h; IV/IM ampicillin 2 g (clindamycin 600 mg, cefazolin 1 g) 30 min | 30–60 min, no clindamycin; cephalexin 2 g, azithromycin/clarithromycin 500 mg, doxycycline 100 mg, cefazolin/ceftriaxone 1 g IV/IM |
 
-<p class="section-sources">Sources: <a href="?chapter=75#p1149">Hazzard p. 1149–1163</a> (<a href="?chapter=75#book-table-75-1">Tables 75-1</a>–<a href="?chapter=75#book-table-75-15">75-15</a>, <a href="?chapter=75#book-figure-75-1">Figure 75-1</a>); 2020 ACC/AHA, 2025 ESC/EACTS, 2026 AHA IE, 2022/2023 CHEST, NOTION 2024, Harrison 22e.</p>
+<p class="section-sources">Sources: <a href="?chapter=75#p1149">Hazzard p. 1149–1163</a> (<a href="?chapter=75#book-table-75-1">Tables 75-1</a>–<a href="?chapter=75#book-table-75-15">75-15</a>, <a href="?chapter=75#book-figure-75-1">Figure 75-1</a>).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-92f1bc01da4974c018371e81,mcq-4f72edde12c83ecaea816428,mcq-de92a386e0ddf092e78f5d24,mcq-ca4ef9243406c07cf8276806,mcq-65b34859cab672fc287d6c20,mcq-6773688c3c44df05d7ecb0b5,mcq-a48ff09dba8d7490a501c290,mcq-3e9b544b729728bac5b28c1c,mcq-8b25bc06ab666f9e2b1a5628,mcq-d2c5ea7ebee8dc1b114cfb92,mcq-76fb4ce0edbbab9f1ac529f2,mcq-451247c9890caf3f339aeb4d,mcq-1ca54bc9605d926030d7d932,mcq-c1702190897fa5c2a444d31c,mcq-e4cde6058ec0e9998ca3d55c">Asked 15x · 2026, 2025, 2024, 2023, 2021, 2020</a></p>
 
 ## Israeli context

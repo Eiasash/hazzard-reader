@@ -22,6 +22,8 @@ Nutrition alone cannot restore muscle or endurance in frail older adults with re
 
 **Multiple barriers impair oral intake.** Dropping restrictive diets, such as low-salt or low-cholesterol plans, often improves appetite when they add little benefit. Eating with family or friends boosts intake. Depression is a common, treatable cause of poor oral intake.
 
+**Socioeconomic, physiologic, and psychological contributors to poor nutritional intake**
+
 | Category | Key contributors to poor intake |
 | --- | --- |
 | Socioeconomic | Fixed income, limited food access, poor nutrition knowledge, dependency |
@@ -40,6 +42,8 @@ Nutrition alone cannot restore muscle or endurance in frail older adults with re
 Central adiposity means waist circumference of 89 cm or more in women and 102 cm or more in men. A waist-to-hip ratio (WHR) above 0.8 in women also marks central fat. Because BMI cannot separate fat from muscle, sarcopenic obesity leaves patients heavy yet too weak to stand.
 
 > Current practice (not the book): Standard BMI sets underweight below 18.5 and normal at 18.5–24.9 kg/m². Abdominal obesity means waist over 102 cm (men) or 88 cm (women), or WHR over 1.0 or 0.9.
+
+**Organ-system conditions caused or worsened by excess weight**
 
 | System | Conditions caused or worsened by excess weight |
 | --- | --- |
@@ -80,6 +84,8 @@ The adult protein Recommended Dietary Allowance (RDA) is 0.8 g/kg/day. Many expe
 Table 30-9 estimates energy using Harris-Benedict or Schofield RMR multiplied by 1.3 (mild), 1.5 (moderate), or 1.7–1.8 (severe illness). Pairing adequate protein with resistance training helps rebuild strength.
 
 > Current practice (not the book): The European Society for Clinical Nutrition and Metabolism (ESPEN) advises at least 1.0 g/kg/day protein, individually adjusted. About 30 kcal/kg/day serves as the guiding energy target.
+
+**Energy, protein, and macronutrient targets for maintenance and illness**
 
 | Category | Maintenance / general target | Illness or stress adjustment |
 | --- | --- | --- |
@@ -169,6 +175,8 @@ Prealbumin (transthyretin, half-life 2–3 days) falls after 3 to 5 days of low 
 - Muscle loss or subcutaneous fat loss
 - Fluid accumulation or reduced handgrip strength
 
+**Diagnostic thresholds for mild-to-moderate and severe protein-energy malnutrition**
+
 | Protein-energy malnutrition (PEM) marker | Mild-to-moderate PEM | Severe PEM |
 | --- | --- | --- |
 | Body weight | 85%–90% of premorbid weight | > 20% loss from premorbid weight |
@@ -246,6 +254,8 @@ Standard isotonic formulas (1.0–1.2 kcal/mL) suit most patients, including man
 
 Formulas provide at most 70%–80% free water, so add extra water (300–400 mL per degree Celsius of fever). Once stable, overnight feeding frees daytime mobility. Restraints are not justified solely to prevent self-extubation in delirium.
 
+**Enteral tube feeding initiation, monitoring, and troubleshooting protocols**
+
 | Delivery step | Protocol and cutoffs | Clinical action |
 | --- | --- | --- |
 | Initiation & advancement | Start 10–30 mL/h; advance by 25 mL/h every 6–12 h outside ICU | Keep trophic 25%–30% for 6 days, or reach goal in 24–48 h in high-risk patients (American Society for Parenteral and Enteral Nutrition [ASPEN]) |
@@ -279,6 +289,8 @@ Cardiac or renal impairment magnifies fluid-retention risk. Prior intake duratio
 **Parenteral nutrition.** Hypertonic total PN requires central venous access with mandatory radiographic tip confirmation before starting. Use a peripherally inserted central catheter (PICC) in the superior vena cava for short-term hospital therapy. Choose a tunneled catheter, such as Hickman or Groshong, for long-term or home use.
 
 Peripheral PN solutions are limited to less than 10% dextrose by venous tolerance and rarely meet full needs. Titrate dextrose, amino acids, lipids, electrolytes, vitamins, and trace elements to organ function and losses. Taper and stop PN once oral or enteral intake supplies over 60% of energy needs.
+
+**Parenteral nutrition infusion limits, glucose targets, and rationale**
 
 | PN parameter | Limit or target | Clinical rationale |
 | --- | --- | --- |
@@ -468,31 +480,23 @@ Peripheral veins tolerate <strong><10% dextrose; central TPN requires radiograph
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch31">Ham's chapter 31: Malnutrition and Feeding Problems</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Age-related and social risk factors</strong></p>
-<ul>
-<li><strong>Anorexia of aging</strong> affects 15%–30% of older adults via blunted smell and taste, gut hormone shifts, and altered <strong>ghrelin</strong>. <span class="hams-cite">(Ham's p. 312)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Screening tools</strong></p>
-<ul>
-<li><strong>MNA-SF</strong> (sensitivity 89%, specificity 82%) and <strong>DETERMINE</strong> are recommended screens; <strong>calf circumference</strong> substitutes for BMI on MNA-SF. <span class="hams-cite">(Ham's p. 313)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Assessment</strong></p>
-<ul>
-<li>Use <strong>knee-height</strong> or <strong>demi-span</strong> when standing height cannot be measured. <span class="hams-cite">(Ham's p. 313–314)</span></li>
-<li>Pair albumin with <strong>C-reactive protein (CRP)</strong>: low albumin with normal CRP points toward true protein depletion. <span class="hams-cite">(Ham's p. 314)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Nutrition interventions</strong></p>
-<ul>
-<li>Differs from Hazzard: Ham's sets daily targets at <strong>30 kcal/kg</strong> and <strong>1.0 g/kg protein</strong> for healthy older adults, whereas Hazzard cites the <strong>0.8 g/kg/day</strong> protein RDA (noting 1.0–1.25 g/kg/day is debated). <span class="hams-cite">(Ham's p. 315)</span></li>
-<li>Refeeding requires monitoring for both hyperglycemia and <strong>hypoglycemia</strong> during the first week. <span class="hams-cite">(Ham's p. 316)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Mealtimes in dementia</strong></p>
-<ul>
-<li>Dementia mealtime tactics: serve <strong>one food at a time</strong>, cue and model eating, reduce distractions, check for pocketing, and offer <strong>finger foods</strong>. <span class="hams-cite">(Ham's p. 316)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Anorexia of aging</td><td>Not specified</td><td>Affects 15%–30% of older adults via blunted smell/taste, gut hormone shifts, and altered <strong>ghrelin</strong> (Ham's p. 312)</td></tr>
+<tr><td>Malnutrition screening tools</td><td>Not specified</td><td>Recommends <strong>MNA-SF</strong> (sensitivity 89%, specificity 82%; <strong>calf circumference</strong> substitutes for BMI) and <strong>DETERMINE</strong> (Ham's p. 313)</td></tr>
+<tr><td>Height measurement alternatives</td><td>Not specified</td><td>Use <strong>knee-height</strong> or <strong>demi-span</strong> when standing height cannot be measured (Ham's pp. 313–314)</td></tr>
+<tr><td>Albumin and CRP</td><td>Not specified</td><td>Pair albumin with <strong>C-reactive protein (CRP)</strong>: low albumin with normal CRP points toward true protein depletion (Ham's p. 314)</td></tr>
+<tr><td>Daily energy and protein</td><td>Cites <strong>0.8 g/kg/day</strong> protein RDA (noting 1.0–1.25 g/kg/day is debated) (p. 415)</td><td>Sets daily targets at <strong>30 kcal/kg</strong> and <strong>1.0 g/kg</strong> protein for healthy older adults (Ham's p. 315)</td></tr>
+<tr><td>Refeeding glucose monitoring</td><td>Not specified</td><td>Monitor for both hyperglycemia and <strong>hypoglycemia</strong> during the first week of refeeding (Ham's p. 316)</td></tr>
+<tr><td>Dementia mealtime tactics</td><td>Not specified</td><td>Serve <strong>one food at a time</strong>, cue/model eating, reduce distractions, check for pocketing, and offer <strong>finger foods</strong> (Ham's p. 316)</td></tr>
+</tbody>
+</table>
 <h3 id="hams-ch45">Ham's chapter 45: Geriatric Gastroenterology: A Case-Based Approach</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Unintentional weight loss</strong></p>
-<ul>
-<li>Differs from Hazzard: Ham's defines significant unintentional weight loss as <strong>&gt; 5% over 6 months</strong>, whereas Hazzard uses <strong>5% or more over 6–12 months</strong>. <span class="hams-cite">(Ham's p. 471)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Significant weight loss</td><td>Uses <strong>5% or more over 6–12 months</strong> to prompt investigation (pp. 405, 424)</td><td>Defines significant unintentional weight loss as <strong>&gt; 5% over 6 months</strong> (Ham's p. 471)</td></tr>
+</tbody>
+</table>
 </div>

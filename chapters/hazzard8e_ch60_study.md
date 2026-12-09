@@ -25,6 +25,8 @@ Clinically, NPS fall into four broad domains spanning 12 clinical categories. Ne
 - Brainstem
 - Hypothalamus
 
+**Neuropsychiatric symptom domains, clinical examples, and neurobiology**
+
 | Domain | Clinical examples | Key neurobiology |
 |---|---|---|
 | Affective and motivational | Depression, apathy, anxiety, irritability, euphoria | Serotonin, noradrenaline, dopamine loss |
@@ -67,16 +69,20 @@ For clinic screening, use the brief informant-rated Neuropsychiatric Inventory-Q
 
 Review every medication carefully against the symptom timeline. High-risk delirium classes act mainly through anticholinergic blockade. **Watch for non-obvious anticholinergic culprits** alongside classic offenders on Hazzard's list. Parkinson disease (PD) drugs can also trigger impulsivity or worsen visual hallucinations and delusions.
 
+**High-risk delirium, anticholinergic, and Parkinson drug culprits**
+
 | Delirium or behavioral risk category | Key culprits on Hazzard's list |
 |---|---|
 | High-risk delirium classes | Opiates, anticholinergics, benzodiazepines, antihistamines, tricyclic antidepressants (TCAs), muscle relaxants, antiepileptics |
 | Classic anticholinergics | TCAs, diphenhydramine, hydroxyzine, doxylamine, cyproheptadine, meclizine, promethazine, prochlorperazine, oxybutynin, benztropine, scopolamine, low-potency antipsychotics, amantadine |
 | Non-obvious anticholinergic culprits | Digoxin, furosemide, metoclopramide, ranitidine, dipyridamole, theophylline |
-| Parkinson disease (PD) drugs | Dopaminergic agents, anticholinergics, amantadine, catechol-O-methyl transferase (COMT) inhibitors (trigger impulsivity or worsen hallucinations and delusions) |
+| Parkinson disease (PD) drugs | Dopaminergic agents may precipitate impulsivity; anticholinergics, amantadine, dopaminergic agents, and catechol-O-methyl transferase (COMT) inhibitors may exacerbate hallucinations and delusions |
 
 > Current practice (not the book): Screen for drug-induced akathisia, serotonin syndrome, and substance withdrawal. In Parkinson disease, avoid metoclopramide, prochlorperazine, promethazine, benztropine, and trihexyphenidyl. All opioids now count as delirium triggers.
 
 Acute new behavioral changes require prompt laboratory and imaging tests. Tailor targeted diagnostics to respiratory signs, focal deficits, or suspected seizures or meningitis.
+
+**Baseline and targeted acute behavioral work-up tiers**
 
 | Work-up tier | Tests and clinical indications |
 |---|---|
@@ -95,12 +101,14 @@ Evaluate promptly for infection, metabolic imbalance, intoxication, and medicati
 
 Reserve short-term antipsychotic therapy strictly for severe agitation risking harm while treating the cause. Hazzard lists low as-needed (PRN) doses every 6 hours. Use oral risperidone only, because no intravenous (IV) formulation exists.
 
+**Low-dose as-needed antipsychotics for severe delirium agitation**
+
 | Antipsychotic | Delirium PRN dose (every 6 hours) | Key caution |
 |---|---|---|
 | Haloperidol | 0.25–0.5 mg orally or intravenously (IV) | High extrapyramidal risk, off-label IV, monitor ECG |
-| Quetiapine | 12.5–25 mg orally | Sedation, orthostasis, low parkinsonism risk |
+| Quetiapine | 12.5–25 mg orally | Sedation, orthostasis, less likely to worsen parkinsonism |
 | Olanzapine | 2.5 mg orally or 1.25–2.5 mg intramuscularly (IM) | Sedation, gait slowing, orthostasis |
-| Risperidone | 0.25–0.5 mg orally | Never give IV, orthostasis, dose-dependent rigidity |
+| Risperidone | 0.25–0.5 mg orally | Never give IV, orthostasis, dose-dependent extrapyramidal symptoms (EPS) |
 
 > Current practice (not the book): Avoid routine delirium drugs and use multicomponent nonpharmacologic prevention first. Screen urgently in the emergency department (ED) using the Confusion Assessment Method (CAM). Monitor ECG during intravenous haloperidol.
 
@@ -123,6 +131,14 @@ AD depression risk factors include older age, female sex, prior depression, and 
 In AD, hallucinations are mainly visual in moderate-to-severe stages and need no medication unless distressing. Formed visual hallucinations of people, animals, or objects may be the sharpest clue separating DLB from AD. These visions are usually non-distressing unless paired with delusions.
 
 Watch for formed visions alongside fluctuating cognition, parkinsonism, or dream enactment. First, stop exacerbating Parkinson drugs such as amantadine. Try a cholinesterase inhibitor such as donepezil first. Avoid dopamine-blocking antipsychotics because DLB carries extreme extrapyramidal sensitivity.
+
+**Distinguishing delirium, Alzheimer psychosis, and Lewy body psychosis**
+
+| Condition | Distinguishing clinical features | Drug triggers and therapy cautions |
+|---|---|---|
+| Delirium | Exclude first; infection, dyspnea, pain, fluid overload, or focal deficits may indicate an acute medical cause | May be linked to opiates, anticholinergics, benzodiazepines, antihistamines, TCAs, muscle relaxants, or antiepileptics |
+| Alzheimer disease (AD) psychosis | Visual hallucinations less common than in DLB; new delusions may mimic major depression with psychotic features or schizophrenia | Nonpharmacologic care first-line; risperidone and olanzapine showed modest reduction in trials without functional gain |
+| DLB or PD psychosis | Well-formed visual hallucinations (people, animals, objects) may best distinguish DLB; typically non-distressing without delusions or severe dementia | PD drugs may worsen hallucinations; extreme EPS sensitivity; clozapine and quetiapine less likely to worsen parkinsonism; pimavanserin approved for PD psychosis |
 
 <p class="section-sources">Sources: <a href="?chapter=60#p920">Hazzard p. 920</a>, <a href="?chapter=60#p922">pp. 922–924</a>, <a href="?chapter=60#p928">p. 928</a>; <a href="?chapter=60#book-table-60-2">Table 60-2</a>; <a href="?chapter=60#book-table-60-3">Table 60-3</a>; <a href="?chapter=60#book-table-60-8">Table 60-8</a>; <a href="https://www.idsociety.org/practice-guideline/asymptomatic-bacteriuria/">IDSA Asymptomatic Bacteriuria Guideline (2019)</a>; IPA Agitation Consensus Algorithm (2023); AGS Beers Criteria (2023); AGS Safer Alternatives (2025); Haloperidol injection prescribing information.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-b6e0367710cf1836980a73db,mcq-9fd00abfaa6396324e34c1d1,mcq-57825e4b2e4819d0b41d9393">Asked 3x · 2025, 2024</a></p>
@@ -161,6 +177,8 @@ Caregiver training works best by building caregiving competence before tackling 
 
 Small non-drug studies show modest short-term gains in mild-to-moderate symptoms. Tested approaches include music, reminiscence, exercise, pet, bright-light, aromatherapy, and multisensory therapies. Psychotherapy also helps early depression or anxiety.
 
+**First-line caregiver behavioral strategies by symptom cluster**
+
 | Behavioral symptom | First-line caregiver strategy |
 |---|---|
 | Delusions or hallucinations | Agree without arguing, ignore non-distressing symptoms, distract calmly |
@@ -180,6 +198,18 @@ Nonpharmacologic care should come before medication whenever possible. Start psy
 Yet medication overuse remains widespread in residential care. A study of newly admitted nursing home residents revealed this gap. In the first 3 months, only 12% received non-drug care, whereas 71% received at least one psychotropic. Over 15% took four or more, and most lacked a prior psychiatric diagnosis or prescription.
 
 <div hidden data-study-aid="Early psychotropic exceptions" data-reader-metadata="study-aid"></div>
+
+**Nonpharmacologic care versus early psychotropic drug indications**
+
+| Approach or indication | Role in care | Book evidence and qualifiers |
+|---|---|---|
+| Non-drug therapies (music, exercise, bright light, pet, multisensory) | First-line to avoid medication risks and side effects | Small studies report modest quality-of-life and mild-to-moderate neuropsychiatric symptoms (NPS) gains; few controlled data for longer-term benefit outside sessions |
+| Tailored activities, psychotherapy, and caregiver or staff training | Core psychosocial care; build caregiver competency first | Tailored in-home activities and facility staff training reduce NPS and burden; caregiver strategies may improve quality of life; psychotherapy helps early dementia |
+| Safety emergencies or three early psychotropic exceptions | Targeted medication alongside ongoing non-drug care | Allowed early only for severe safety emergencies, clear-cut major depression, or psychosis or aggression causing or risking harm; few randomized trials show clear drug efficacy |
+
+![Table 60-4: Describe, Investigate, Create, and Evaluate (DICE) approach to BPSD (p. 924)](hazzard8e_ch60_table60-4.webp)
+
+![Table 60-6: General behavioral strategies for common neuropsychiatric symptoms (p. 926)](hazzard8e_ch60_table60-6.webp)
 
 <p class="section-sources">Sources: <a href="?chapter=60#p924">Hazzard pp. 924–927</a>; <a href="?chapter=60#book-table-60-4">Table 60-4</a>; <a href="?chapter=60#book-table-60-5">Table 60-5</a>; <a href="?chapter=60#book-table-60-6">Table 60-6</a>; <a href="https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-001-EN.pdf">Israel State Comptroller (2026)</a>; IPA Agitation Consensus Algorithm (2023).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9fd9a6436651576bca84dab2,mcq-18490c5933b53a866c445587,mcq-c6a327d1e984cf14664a4c22,mcq-c0cc138e1a6ccfd5eaa9fa9d">Asked 4x · 2025, 2024, 2023, 2022</a></p>
@@ -214,6 +244,25 @@ Comparative reviews favor risperidone for psychosis and agitation, olanzapine fo
 
 Long-term trial data prompted a **boxed mortality warning** in dementia-related psychosis. This warning covers both atypical and conventional antipsychotics. Mortality peaks soon after starting and appears dose-dependent. Cohort studies found higher all-cause mortality with haloperidol than with risperidone, olanzapine, aripiprazole, ziprasidone, or quetiapine.
 
+**Nonpharmacologic care versus antipsychotic therapy trade-offs**
+
+| Clinical dimension | Nonpharmacologic care | Antipsychotic therapy |
+|---|---|---|
+| Indication and timing | First-line treatment; continue alongside medication if started | Avoid when possible; reserve after non-drug failure for severe, dangerous, or distressing neuropsychiatric symptoms (NPS) |
+| Symptom efficacy | Small studies show modest improvement in mild-to-moderate NPS and quality of life | Modest reduction overall; olanzapine and risperidone reduced symptoms most in CATIE-AD |
+| Cognition and function | Tailored activities increase engagement without cognitive adverse effects | 36 weeks of atypical therapy gave no functional gain and worsened cognition equal to 1 year on placebo |
+| Stopping and safety | Avoids medication adverse effects; caregiver training reduces burden | Stopping showed no significant NPS severity difference vs continuing; carries boxed mortality, cerebrovascular, QTc, and extrapyramidal risks |
+
+**Antipsychotic selection by dementia target symptom cluster**
+
+| Target symptom or profile | Studied or preferred option | Evidence caveat and key caution |
+|---|---|---|
+| Psychosis and agitation | Risperidone | Most effective for psychosis and agitation in Agency for Healthcare Research and Quality (AHRQ) review; modest overall gain in CATIE-AD |
+| Agitation | Olanzapine | Most effective for agitation in AHRQ review; no functional gain at 36 weeks in CATIE-AD |
+| Overall NPS | Aripiprazole | Among most effective for overall NPS in AHRQ review |
+| Dementia with Lewy bodies (DLB) or Parkinson disease (PD) psychosis | Clozapine, quetiapine, or pimavanserin | Extreme sensitivity to extrapyramidal symptoms (EPS); clozapine and quetiapine less likely to worsen parkinsonism (clozapine needs close lab monitoring for neutropenia); pimavanserin approved for PD psychosis |
+| Nonemergent NPS | Avoid typical antipsychotics (haloperidol) | Should not be first-line due to elevated EPS risk and higher cohort mortality than atypicals |
+
 ### Stopping rules and tapering
 
 American Psychiatric Association (APA) guidance cited in Hazzard limits nonemergency antipsychotic use. Reserve these drugs for severe, dangerous, or significantly distressing symptoms after non-drug care fails. Assess response after a **4-week** trial at an adequate dose. Taper and withdraw the drug if no clinically significant response occurs.
@@ -228,13 +277,15 @@ Assess symptoms at least monthly during tapering. Continue monitoring for at lea
 
 Select an antipsychotic by target symptom and adverse-effect profile. Choose short-acting formulations such as liquid or orally disintegrating tablets. All carry the dementia mortality warning and QTc prolongation risk.
 
+**Individual antipsychotics: daily dementia doses and cautions**
+
 | Antipsychotic | Daily dementia dose | Key profile and cautions |
 |---|---|---|
-| Risperidone | 0.25–1 mg | Psychosis and agitation, dose-dependent extrapyramidal symptoms (EPS), stroke risk, orthostasis, hyperprolactinemia |
-| Olanzapine | 2.5–10 mg | Agitation, strong anticholinergic, high diabetes and weight risk, gait slowing, stroke risk |
-| Quetiapine | 12.5–150 mg | Sedation, orthostasis, moderate metabolic risk, less likely to worsen parkinsonism |
+| Risperidone | 0.25–1 mg | Psychosis and agitation, dose-dependent EPS, cerebrovascular risk, orthostasis, hyperprolactinemia |
+| Olanzapine | 2.5–10 mg | Agitation, anticholinergic effects at higher doses, high diabetes and weight risk, gait disturbance, cerebrovascular risk |
+| Quetiapine | 12.5–150 mg | Sedation, orthostasis, moderate metabolic risk, anticholinergic effects at higher doses, less likely to worsen parkinsonism |
 | Aripiprazole | 5–10 mg | Overall symptoms, lower EPS risk, nausea, sedation, weight gain |
-| Haloperidol | 0.5–5 mg | High EPS, lowers seizure threshold, orthostasis, never first-line nonemergent |
+| Haloperidol | 0.5–5 mg | High EPS, lowers seizure threshold, sedation, orthostasis, not first-line nonemergent |
 | Clozapine | 6.25–75 mg | Low EPS, agranulocytosis needs weekly counts for 6 months, sialorrhea, seizures, tachycardia |
 | Pimavanserin | 34 mg | Approved for Parkinson psychosis, low EPS, QTc and mortality warning, unproven long-term in AD |
 
@@ -245,6 +296,18 @@ Pimavanserin is approved for Parkinson disease psychosis. In one nursing home AD
 > Current practice (not the book): In Parkinson disease, avoid all antipsychotics except clozapine, pimavanserin, and quetiapine. Clozapine efficacy in DLB remains unestablished. For tardive dyskinesia, avoid benztropine or trihexyphenidyl and consider valbenazine or deutetrabenazine.
 
 > Current practice (not the book): Scheduled brexpiprazole or extended-release dextromethorphan-bupropion can treat Alzheimer agitation. Neither is an as-needed rescue drug, and brexpiprazole retains the dementia mortality warning.
+
+**Antipsychotic initiation, selection, and tapering flow**
+
+```flow
+Non-drug care first -> reserve antipsychotics if non-drug fails or psychosis or aggression risks harm (p. 925)
+Obtain consent on boxed mortality warning -> start low and titrate slowly (p. 926)
+Dementia with Lewy bodies or Parkinson disease present (p. 928)?
+yes: Extreme extrapyramidal risk -> avoid other antipsychotics; consider quetiapine or clozapine (p. 928)
+no: Prefer short-acting atypical (risperidone, olanzapine, aripiprazole) over haloperidol (p. 928)
+Reassess after 4 weeks -> taper and withdraw if no significant response (p. 927)
+Assess at least monthly during taper -> monitor at least 4 months after stopping (p. 927)
+```
 
 <p class="section-sources">Sources: <a href="?chapter=60#p919">Hazzard p. 919</a>, <a href="?chapter=60#p925">pp. 925–928</a>, <a href="?chapter=60#p932">p. 932</a>; <a href="?chapter=60#book-table-60-7">Table 60-7</a>; <a href="?chapter=60#book-table-60-8">Table 60-8</a>; APA (2016); NICE NG97; AGS Beers Criteria (2023); AGS Safer Alternatives (2025); IPA (2023); Fourth DLB Consortium (2017); Brexpiprazole prescribing information.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2da4c054f7061a52e843c385,mcq-eb1d5bba9a6717079d54d5d1,mcq-4ea0e38022bf9d5645f8e014,mcq-663fcbfa80f7875e874f04c2,mcq-87f221efa3f09f65bf3d1d7a,mcq-96e73d093ad671f5ad7ae40e">Asked 6x · 2026, 2024, 2022, 2021, 2020</a></p>
@@ -260,6 +323,8 @@ Early gastrointestinal (GI) distress, lethargy, tremor, or insomnia usually reso
 > Current practice (not the book): Favor psychotherapy over routine antidepressants for mild-to-moderate depression or anxiety in mild-to-moderate dementia. Monitor sodium with mirtazapine, TCAs, SSRIs, and SNRIs. Bupropion is excluded.
 
 Age-adjusted dose ceilings reduce toxicity when treating older adults. Hazzard's maximum antidepressant doses below apply specifically to patients **older than 60 years**.
+
+**Antidepressant dosing and cautions in older adults**
 
 | Antidepressant | Start – max (>60 y) | Key clinical profile and cautions |
 |---|---|---|
@@ -295,6 +360,8 @@ Small TCA trials showed no mood gain for imipramine or desipramine. Only clomipr
 ### Anticonvulsants and lithium
 
 Anticonvulsants perform poorly for dementia behavioral symptoms overall. Individual agents show limited efficacy and frequent adverse effects.
+
+**Anticonvulsants for agitation: clinical evidence and cautions**
 
 | Anticonvulsant | Evidence and cautions |
 |---|---|
@@ -337,6 +404,17 @@ Dextromethorphan-quinidine is approved for pseudobulbar affect. It reduced AD ag
 
 > Current practice (not the book): Avoid dextromethorphan-quinidine in heart failure and baclofen if estimated glomerular filtration rate (eGFR) <60 mL/min. Also avoid opioids with benzodiazepines or gabapentinoids, warfarin with SSRIs, ≥2 anticholinergics, and ≥3 central nervous system (CNS) drugs.
 
+```chart
+type: bar
+title: Maximum antidepressant daily doses over age 60 (mg)
+Escitalopram (SSRI) | 10 | p. 929
+Citalopram (QTc risk above max) | 20 | p. 929
+Paroxetine (anticholinergic delirium risk) | 40 | p. 929
+Fluoxetine (SSRI) | 80 | p. 929
+Duloxetine (SNRI) | 120 | p. 929
+Sertraline (SSRI) | 200 | p. 929
+```
+
 <p class="section-sources">Sources: <a href="?chapter=60#p928">Hazzard pp. 928–932</a>; <a href="?chapter=60#book-table-60-9">Table 60-9</a>; <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum_19_392764221.pdf#page=4">Israeli Cipramil Label</a>; NICE NG97; AGS Beers Criteria (2023); AGS Safer Alternatives (2025); IPA (2023); CitAD (2014); S-CitAD (2025); SYMBAD (Lancet, 2021); Lit-AD (2022); Donepezil, rivastigmine, galantamine, and memantine prescribing information.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-3c902dfe8cf32cf96518b8b1,mcq-a542a3a627e208dabd1e6265,mcq-aa5c10df9c19aad52cd3cfa8,mcq-6655a23a9c4d6fc4c36f3cf9,mcq-4641bad3c4f4169ea022ed51,mcq-63bf3798074f1dec36283b45,mcq-45b29368078d5d087a1a0b91,mcq-e912594a9fb26110b2414061,mcq-a783600c347387919b4a077a,mcq-b7bab775e701c6dacdbdbbcc">Asked 10x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
@@ -354,49 +432,40 @@ Dextromethorphan-quinidine is approved for pseudobulbar affect. It reduced AD ag
 
 ### What the exam asked
 
-- **2026, 2024:** Exclude medical and delirium triggers and try behavioral care first. Give a **time-limited** low-dose atypical antipsychotic (such as olanzapine) and stop once resolved.
-- **2026, 2023:** Choose a selective serotonin reuptake inhibitor (SSRI) first-line for major depression. Use **sertraline** with ischemic heart disease and **escitalopram** in dementia.
-- **2026:** Deprescribe **benzodiazepines** (such as clonazepam) first in older adults for cognitive, delirium, fall, and fracture harms.
-- **2025:** Fluctuating cognition, falls, sleep disturbance, and formed visual hallucinations suggest dementia with Lewy bodies (DLB). Start **donepezil** first and avoid dopamine blockers.
-- **2025, 2024, 2022:** Follow **DICE** (Describe, Investigate, Create, Evaluate) first for agitation. The **Investigate** step checks **constipation** and pain.
-- **2025, 2024:** Avoid **paroxetine**, which causes anticholinergic delirium and urinary retention. **Escitalopram** has minimal anticholinergic effect, and citalopram risks serotonin syndrome.
-- **2024, 2022:** **Citalopram** prolongs corrected QT interval (QTc) dose-dependently and risks arrhythmia. Cap doses at **20 mg/day** (>60 y in Hazzard, >65 in Israel).
-- **2024, 2023:** Start psychotropics early only for major depression or harm-risking psychosis or aggression. Antipsychotic benefit in dementia is **modest**.
-- **2024:** Chronic wandering, disinhibition, and nighttime shouting fit dementia. Acute hours-to-days change means **delirium** first; non-obvious triggers include **metoclopramide**.
-- **2024:** Hyponatremia risk is lowest with **bupropion**. Hazzard's table includes mirtazapine, though Beers 2023 adds mirtazapine.
-- **2024:** **Haloperidol** lowers the **seizure** threshold alongside high extrapyramidal symptoms (EPS) and orthostasis.
-- **2022:** **Olanzapine** (plus clozapine, chlorpromazine, perphenazine per Beers) carries strong **anticholinergic** effects among antipsychotics.
-- **2021:** Antipsychotics raise **cardiovascular mortality** and stroke in dementia. The boxed warning covers typicals and atypicals, peaking early and dose-dependently.
-- **2021:** Adding a thiazide, angiotensin-converting enzyme (ACE) inhibitor, or nonsteroidal anti-inflammatory drug (NSAID) precipitates **lithium toxicity**. Watch for tremor, falls, confusion, and clonus; check serum lithium urgently.
-- **2020:** Non-benzodiazepine hypnotics (Z-drugs) minimally shorten sleep latency with delirium and fall risks. Beers antipsychotic exceptions include **bipolar disorder** and schizophrenia.
+- **2026, 2024, 2023:** Exclude delirium/medical triggers and try behavioral care first; antipsychotics give **modest** benefit.
+- **2026, 2025, 2024, 2023:** Choose a selective serotonin reuptake inhibitor (SSRI) first-line for major depression (**sertraline** in ischemic heart disease; **escitalopram** in dementia); avoid **paroxetine** (anticholinergic delirium, urinary retention); **bupropion** has lowest hyponatremia risk.
+- **2026, 2020:** Deprescribe **benzodiazepines** (clonazepam) first; Z-drugs minimally shorten sleep latency with delirium, fall, and fracture harms; Beers antipsychotic exceptions include **bipolar disorder** and schizophrenia.
+- **2025, 2024, 2022:** Follow **DICE** (Describe, Investigate, Create, Evaluate) first for agitation—**Investigate** checks **constipation**, pain, and hidden anticholinergics (**metoclopramide**); gradual wandering/night shouting fit dementia versus acute hours-to-days **delirium**.
+- **2025:** Fluctuating cognition, falls, sleep disturbance, and formed visual hallucinations suggest dementia with Lewy bodies (DLB); start **donepezil** first and avoid dopamine blockers.
+- **2021:** Thiazides, ACE inhibitors, or NSAIDs trigger **lithium toxicity** (tremor, falls, confusion, clonus; check serum lithium urgently).
 
 ### Must-know thresholds and rules
 
-Taper antipsychotics if response fails after **4 weeks** at an adequate dose. Attempt tapering within 4 months even with adequate response. Monitor monthly during taper and ≥4 months post-stop. National Institute for Health and Care Excellence (NICE) requires reassessment every ≥6 weeks.
-
-| Domain | Key cutoffs and trial benchmarks |
-|---|---|
-| Prevalence | NPS up to 98%; depression up to 50%; psychosis 20%–30% in AD vs >50% in DLB or PDD |
-| Screen and criteria | Mild behavioral impairment >6 months without dementia; NPI-Q covers 12 domains |
-| Care gap | Unmet needs 99% patients, 97% caregivers; new nursing home care 12% non-drug vs 71% psychotropics (>15% on ≥4 drugs) |
-| CATIE-AD | 36 weeks atypicals gave no functional gain; cognition worsened like 1 year on placebo |
-
-| Antipsychotic | Daily dose | Delirium every-6-h PRN & cautions |
+| Measure | Value | Page / Asked |
 |---|---|---|
-| Risperidone | 0.25–1 mg | 0.25–0.5 mg oral only (never IV), dose-dependent EPS |
-| Olanzapine | 2.5–10 mg | 2.5 mg oral or 1.25–2.5 mg IM, strong anticholinergic |
-| Quetiapine | 12.5–150 mg | 12.5–25 mg oral, Parkinson-safe exception |
-| Aripiprazole | 5–10 mg | Lower EPS, overall symptoms |
-| Haloperidol | 0.5–5 mg | 0.25–0.5 mg oral or IV (monitor ECG), avoid first-line |
-| Clozapine | 6.25–75 mg | Weekly CBC first 6 months, Parkinson-safe exception |
-| Pimavanserin | 34 mg | 10 mg with strong CYP3A4 inhibitor, 6-week gain lost at 12 weeks |
-| Brexpiprazole | 0.5–3 mg | Target 2 mg/day (weekly steps), scheduled Alzheimer agitation, not PRN |
-
-| Class | Secondary doses & trials | Cutoffs & Beers 2023 rules |
-|---|---|---|
-| Secondary antidepressants | Paroxetine CR 12.5–50 mg, venlafaxine IR 25–50 to 375 mg, bupropion SR 100 to 150 mg twice daily, IR 75 to 150 mg three times daily | Max doses >60 y, duloxetine avoid CrCl <30 mL/min, doxepin avoid >6 mg/day, nortriptyline 50–150 ng/mL, desipramine 150–300 ng/mL |
-| Mood, cognitive & apathy | Carbamazepine (*n* = 51), moclobemide (*n* = 649), methylphenidate 6- and 12-week trials | Dextromethorphan-quinidine avoid in heart failure, dextromethorphan-bupropion scheduled Alzheimer agitation |
-| Sedatives & CNS burden | Benzodiazepines in Alzheimer disease 8.5%–20%, melatonin ≤10 mg negative (3 mg sundowning *n* = 20) | Shorter-acting benzodiazepines not safer for falls, avoid ≥3 CNS drugs (7 classes) and ≥2 anticholinergics, baclofen avoid eGFR <60 mL/min |
+| Citalopram (>60 y) | 5–10 to 20 mg/day; corrected QT (QTc) rise >20 mg (serotonin syndrome risk) | [p. 929](?chapter=60#p929) · 2024, 2022 |
+| Antipsychotic trial & taper | Taper/stop if nonresponse at 4 weeks; assess ≥monthly on taper, ≥4 months post-stop | [p. 927](?chapter=60#p927) · 2026, 2024 |
+| Early psychotropic exceptions | 3 exceptions: major depression, harmful or harm-risking psychosis/aggression | [p. 925](?chapter=60#p925) · 2026, 2023 |
+| Antipsychotic mortality risk | Boxed warning (atypical/conventional); peaks early, appears dose-dependent; haloperidol > atypicals | [p. 927](?chapter=60#p927) · 2021 |
+| Sertraline (>60 y) | 25–200 mg/day (hyponatremia risk) | [p. 929](?chapter=60#p929) · 2026 |
+| Escitalopram (>60 y) | 5–10 mg/day; minimal anticholinergic effect (hyponatremia risk) | [p. 929](?chapter=60#p929) · 2024, 2023 |
+| Paroxetine (>60 y) | 10–40 mg/day (CR 12.5–50 mg); may cause short-half-life withdrawal | [p. 929](?chapter=60#p929) · 2025, 2024 |
+| Bupropion & mirtazapine (>60 y) | Bupropion XL 150–450 mg/day, SR 100–150 mg twice daily, IR 75–150 mg three times daily (avoid seizures/psychosis); mirtazapine 7.5 to 30–45 mg/day (neither lists hyponatremia) | [p. 929](?chapter=60#p929) · 2024 |
+| Olanzapine (dementia) | 2.5–10 mg/day; anticholinergic at higher doses, weight/diabetes and stroke risk | [p. 928](?chapter=60#p928) · 2026, 2022 |
+| Haloperidol (dementia) | 0.5–5 mg/day; high extrapyramidal symptoms (EPS), lowers seizure threshold, orthostasis; avoid first-line nonemergent | [p. 928](?chapter=60#p928) · 2024 |
+| Delirium (every 6 h) | Haloperidol 0.25–0.5 mg oral/IV; quetiapine 12.5–25 mg oral; olanzapine 2.5 mg oral (1.25–2.5 mg IM); risperidone 0.25–0.5 mg oral only | [p. 923](?chapter=60#p923) |
+| NPS prevalence & MBI | Up to 98% in dementia (almost 98% Alzheimer disease [AD]); >50% pre-dementia; mild behavioral impairment (MBI) >6 months without dementia | [p. 919](?chapter=60#p919) |
+| Depression & psychosis | Depression up to 50%; psychosis 20%–30% in AD vs >50% DLB/Parkinson dementia | [p. 923](?chapter=60#p923) |
+| NPI-Q & community gap | NPI-Q 12 domains; 60%–70% community; unmet needs 99% patients, 97% caregivers | [p. 922](?chapter=60#p922), [p. 924](?chapter=60#p924) |
+| Nursing home (first 3 mo) | 12% non-drug vs 71% ≥1 psychotropic (>15% on ≥4 drugs) | [p. 927](?chapter=60#p927) |
+| CATIE-AD (36 weeks) | No functional gain; cognitive decline equal to 1 year on placebo | [p. 928](?chapter=60#p928) |
+| Risperidone & aripiprazole | Risperidone 0.25–1 mg/day (dose-dependent EPS, stroke risk); aripiprazole 5–10 mg/day (lower EPS) | [p. 928](?chapter=60#p928) |
+| Quetiapine & clozapine | Quetiapine 12.5–150 mg/day (low parkinsonism); clozapine 6.25–75 mg/day (weekly blood draws first 6 mo) | [p. 928](?chapter=60#p928) |
+| Pimavanserin | 34 mg/day (Parkinson psychosis); 6-week AD gain not sustained at 12 weeks | [p. 928](?chapter=60#p928), [p. 932](?chapter=60#p932) |
+| Other SSRIs/SNRIs (>60 y) | Fluoxetine 10–80, duloxetine 30–120, venlafaxine XR 37.5–225 (IR 25–50 to 375), desvenlafaxine 50–100 mg/day | [p. 929](?chapter=60#p929) |
+| Tricyclics (>60 y) & SSRI onset | Nortriptyline 10–25 to 75–150, desipramine 10–25 to 50–150 mg/day (windows 50–150, 150–300 ng/mL); SSRI effects usually ease 1–2 wk | [p. 929](?chapter=60#p929), [p. 930](?chapter=60#p930) |
+| Apathy & sleep | Methylphenidate 6-/12-wk apathy trials; benzodiazepines 8.5%–20% AD; melatonin ≤10 mg may lack sleep gain (3 mg 4 wk sundowning) | [p. 931](?chapter=60#p931), [p. 932](?chapter=60#p932) |
+| Prescribing rules | Dose 30 min pre-trigger; change 1 drug at a time | [p. 927](?chapter=60#p927) |
 
 <p class="section-sources">Sources: <a href="?chapter=60#p919">Hazzard p. 919</a>, <a href="?chapter=60#p922">pp. 922–925</a>, <a href="?chapter=60#p927">pp. 927–932</a>, <a href="?chapter=60#book-table-60-3">Table 60-3</a>, <a href="?chapter=60#book-table-60-4">Table 60-4</a>, <a href="?chapter=60#book-table-60-8">Table 60-8</a>, <a href="?chapter=60#book-table-60-9">Table 60-9</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-3c902dfe8cf32cf96518b8b1,mcq-a542a3a627e208dabd1e6265,mcq-2da4c054f7061a52e843c385,mcq-b6e0367710cf1836980a73db,mcq-9fd9a6436651576bca84dab2,mcq-aa5c10df9c19aad52cd3cfa8,mcq-6655a23a9c4d6fc4c36f3cf9,mcq-4641bad3c4f4169ea022ed51,mcq-eb1d5bba9a6717079d54d5d1,mcq-63bf3798074f1dec36283b45,mcq-9fd00abfaa6396324e34c1d1,mcq-482e5db0580ad7a0c6dcd21c,mcq-4ea0e38022bf9d5645f8e014,mcq-57825e4b2e4819d0b41d9393,mcq-18490c5933b53a866c445587,mcq-c6a327d1e984cf14664a4c22,mcq-45b29368078d5d087a1a0b91,mcq-e912594a9fb26110b2414061,mcq-663fcbfa80f7875e874f04c2,mcq-c0cc138e1a6ccfd5eaa9fa9d,mcq-87f221efa3f09f65bf3d1d7a,mcq-a783600c347387919b4a077a,mcq-b7bab775e701c6dacdbdbbcc,mcq-96e73d093ad671f5ad7ae40e">Asked 24x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
@@ -551,18 +620,18 @@ Used in <strong>8.5%–20% of AD patients</strong>; prefer short-acting agents (
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch17">Ham's chapter 17: Alzheimer's Disease and Other Dementias</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Depression in dementia</strong></p>
-<ul>
-<li>Major depression affects more than <strong>10%</strong> of patients with Alzheimer disease and up to <strong>half</strong> with vascular dementia; use Patient Health Questionnaire-9 (PHQ-9) or the Geriatric Depression Scale in mild dementia and the <strong>Cornell Scale for Depression in Dementia</strong> later. <span class="hams-cite">(Ham's p. 178)</span></li>
-<li>Treat depression in mild dementia with cognitive behavioral therapy, counseling, or exercise; for moderate-to-severe distressing symptoms, <strong>SSRIs are first-line except paroxetine</strong>. <span class="hams-cite">(Ham's p. 178)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Assessing agitation</strong></p>
-<ul>
-<li>In nursing-home residents with moderate-to-severe dementia, <strong>systematic pain treatment improved agitation</strong>; use Pain Assessment in Advanced Dementia (<strong>PAINAD</strong>) when conventional pain scales fail. <span class="hams-cite">(Ham's p. 178–181)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Antipsychotic dosing</strong></p>
-<ul>
-<li>For Alzheimer agitation, scheduled once-daily <strong>brexpiprazole</strong> starts at <strong>0.5 mg/day</strong> (target <strong>2 mg</strong> in weekly steps, max <strong>3 mg</strong>; taper if inadequate after <strong>4 weeks</strong>, not as-needed); olanzapine starts at <strong>2.5 mg</strong> (max <strong>10 mg/day</strong>) and risperidone at <strong>0.25–0.5 mg</strong> (max <strong>1 mg/day</strong>) after boxed mortality counseling. <span class="hams-cite">(Ham's p. 178–179)</span></li>
-<li>Differs from Hazzard p. 928: Ham's doses <strong>quetiapine 12.5–25 mg</strong> to a maximum of <strong>200 mg/day</strong> and starts <strong>aripiprazole at 2 mg</strong> (max <strong>10 mg/day</strong>); Hazzard's table gives quetiapine <strong>12.5–150 mg</strong> and aripiprazole <strong>5–10 mg</strong>. <span class="hams-cite">(Ham's p. 179)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Depression prevalence and screening</td><td>Not specified</td><td>Major depression affects more than <strong>10%</strong> in Alzheimer disease and up to <strong>half</strong> in vascular dementia; use Patient Health Questionnaire-9 (PHQ-9) or Geriatric Depression Scale in mild dementia, and <strong>Cornell Scale for Depression in Dementia</strong> later (Ham's p. 178).</td></tr>
+<tr><td>Depression treatment in dementia</td><td>Not specified</td><td>Mild dementia: cognitive behavioral therapy, counseling, or exercise; moderate-to-severe distressing symptoms: <strong>SSRIs are first-line except paroxetine</strong> (Ham's p. 178).</td></tr>
+<tr><td>Pain treatment and agitation</td><td>Not specified</td><td>In nursing-home residents with moderate-to-severe dementia, <strong>systematic pain treatment improved agitation</strong>; use Pain Assessment in Advanced Dementia (<strong>PAINAD</strong>) when conventional pain scales fail (Ham's p. 178–181).</td></tr>
+<tr><td>Quetiapine and aripiprazole dosing</td><td>Quetiapine <strong>12.5–150 mg</strong>; aripiprazole <strong>5–10 mg</strong> (p. 928).</td><td>Quetiapine <strong>12.5–25 mg</strong> (max <strong>200 mg/day</strong>); aripiprazole starts at <strong>2 mg</strong> (max <strong>10 mg/day</strong>) (Ham's p. 179).</td></tr>
+</tbody>
+</table>
+<p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Depression tools and care by severity (From Ham's 8e, p. 178)</strong></p>
+<pre data-reader-metadata="hams-visual"><code class="language-flow">Screen via PHQ-9 or GDS early -&gt; Cornell scale later (Ham's 8e, p. 178)
+Moderate-to-severe distressing depression (Ham's 8e, p. 178)?
+yes: Start SSRI, avoiding paroxetine (Ham's 8e, p. 178)
+no: Try CBT, talk therapy, or activity in mild dementia (Ham's 8e, p. 178)</code></pre>
 </div>

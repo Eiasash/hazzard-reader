@@ -20,6 +20,8 @@ Older adults receive **more than 30%** of all prescription drugs and suffer high
 
 In contrast, cytosolic phase II conjugation with polar ligands stays unaffected by aging. Extensive phase I substrates span several major drug classes (<a href="?chapter=86#book-table-86-2">Table 86-2</a>).
 
+**Common drug classes undergoing hepatic phase I metabolism**
+
 | Drug class | Phase I examples |
 |---|---|
 | Benzodiazepines | Alprazolam, diazepam, midazolam, triazolam |
@@ -73,6 +75,8 @@ Treatment is supportive, focusing on hydration and symptom control. Screen and v
 
 Hepatitis B virus (HBV) is a parenterally transmitted deoxyribonucleic acid (DNA) virus infecting over 350 million people worldwide. Acute HBV is uncommon in older adults. However, **chronicity risk increases with older age** at acquisition, possibly from declining cellular immunity. Chronic HBV progressively elevates HCC risk with advancing age, while serology guides diagnosis (<a href="?chapter=86#book-table-86-4">Table 86-4</a>).
 
+**Hepatitis B serologic markers and their clinical interpretation**
+
 | Serologic pattern | Clinical interpretation |
 |---|---|
 | Hepatitis B surface antigen (HBsAg) | Active acute or chronic infection |
@@ -103,6 +107,8 @@ Diagnosis uses anti-HCV antibody, with HCV RNA testing when suspicion stays high
 Older adults take the most prescription and over-the-counter drugs. Consequently, **age and polypharmacy** drive frequent, severe drug-induced liver injury (DILI). Altered hepatic, renal, cardiovascular, and pulmonary reserve alongside lower body mass magnifies toxicity. Isoniazid hepatotoxicity exemplifies this shift, occurring frequently after age 50 yet rarely before age 20.
 
 Presentation is typically nonspecific or subclinical, showing only abnormal liver function tests (LFTs). Diagnosis requires exact start and stop timelines for every prescription, over-the-counter, and herbal product. Exclude biliary obstruction, viral hepatitis, and intrinsic liver disease. Consult the LiverTox database when evaluating suspected culprits (<a href="?chapter=86#book-table-86-3">Table 86-3</a>, <a href="?chapter=86#book-figure-86-1">Figure 86-1</a>).
+
+**Hepatotoxic drugs, liver injury patterns, and clinical features**
 
 | Drug | Injury pattern | Key clinical features |
 |---|---|---|
@@ -211,6 +217,8 @@ Classic disease produces continuous RUQ or epigastric pain with fever, chills, n
 
 For acute cholecystitis, **transabdominal ultrasound** is first-line, detecting gallstones with 90% accuracy. Key findings include wall edema, pericholecystic fluid, and a sonographic Murphy sign. A hepatoiminodiacetic acid (HIDA) scan supports cystic-duct obstruction when bile ducts opacify without gallbladder filling (<a href="?chapter=86#book-table-86-6">Table 86-6</a>).
 
+**Imaging accuracy and limitations for common bile duct stones**
+
 | Modality | CBD stone sensitivity / specificity | Role and key limitation |
 |---|---|---|
 | Ultrasound | **20%–38%** / **80%–100%** | Inexpensive initial test; negative scan never excludes CBD stones |
@@ -247,7 +255,7 @@ Maximal secretin- and CCK-stimulated juice volume rises until the fifth decade a
 
 Alcoholic pancreatitis occurs mainly in middle age. In contrast, gallstone pancreatitis, pancreatic adenocarcinoma, and incidental pancreatic lesions rise sharply with age.
 
-<p class="section-sources">Sources: <a href="?chapter=86#p1347">Hazzard p. 1347–1348</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/17879305/">Saisho et al., 2007</a></p>
+<p class="section-sources">Sources: <a href="?chapter=86#p1347">Hazzard p. 1347–1348</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/17879305/">Saisho et al. 2007</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7d142f5429d687f80e6f9eef">Asked 1x · 2022</a></p>
 
 ## Acute and chronic pancreatitis
@@ -293,6 +301,8 @@ Only **~15% lack vascular invasion or distant metastases** at diagnosis and qual
 ### Pancreatic cysts
 
 **Incidental pancreatic cysts appear on 1% of abdominal CT scans** (<a href="?chapter=86#book-figure-86-4">Figure 86-4</a>). ASGE advises cross-sectional imaging and surgical-fitness review regardless of cyst size (<a href="?chapter=86#book-table-86-9">Table 86-9</a>). Perform EUS with FNA to measure cyst cytology, carcinoembryonic antigen (CEA), and amylase.
+
+**Pancreatic cyst fluid findings, malignancy risk, and management**
 
 | Cyst type | Cytology, amylase & CEA | Malignancy risk & management |
 |---|---|---|
@@ -448,17 +458,13 @@ Past-exam questions linked to this chapter (2): [December 2021 Q39](?chapter=ban
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch45">Ham's chapter 45: Geriatric Gastroenterology: A Case-Based Approach</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Drug-induced liver injury</strong></p>
-<ul>
-<li>Drug-induced liver injury causes <strong>10%–20%</strong> of acute liver injury. It can appear up to <strong>6 months</strong> after drug exposure, is not always dose-dependent, and can follow a single dose or short antibiotic course. <span class="hams-cite">(Ham's p. 479)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>MASLD</strong></p>
-<ul>
-<li>Metabolic dysfunction-associated steatotic liver disease affects <strong>25%–30%</strong> globally (higher over age 65), with steatohepatitis in <strong>20%–30%</strong>. Ultrasound screens for steatosis; Fibrosis-4, aspartate aminotransferase-to-platelet ratio index, Enhanced Liver Fibrosis scores, and transient elastography stage fibrosis. <span class="hams-cite">(Ham's p. 480)</span></li>
-<li>For metabolic dysfunction-associated steatotic liver disease, even <strong>5%</strong> weight loss reduces liver stress. Consider a glucagon-like peptide-1 receptor agonist or pioglitazone in type 2 diabetes with inflammation, and resmetirom for advanced fibrosis. Monthly liver tests are unnecessary. <span class="hams-cite">(Ham's p. 480)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Obstructive jaundice</strong></p>
-<ul>
-<li>Malignancy causes most obstructive jaundice in older adults; <strong>10%–15%</strong> of symptomatic gallstone patients develop it. Weight loss and a palpable gallbladder (Courvoisier sign) favor cancer (check carbohydrate antigen 19-9), whereas intermittent jaundice favors stones. <span class="hams-cite">(Ham's p. 481)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Drug-induced liver injury</td><td>Not specified</td><td>Causes <strong>10%–20%</strong> of acute liver injury; can appear up to <strong>6 months</strong> after exposure, is not always dose-dependent, and can follow a single dose or short antibiotic course (Ham's p. 479).</td></tr>
+<tr><td>Steatotic liver disease staging</td><td>Not specified</td><td>Metabolic dysfunction-associated steatotic liver disease affects <strong>25%–30%</strong> globally (higher over age 65), with steatohepatitis in <strong>20%–30%</strong>. Ultrasound screens for steatosis; Fibrosis-4, aspartate aminotransferase-to-platelet ratio index, Enhanced Liver Fibrosis scores, and transient elastography stage fibrosis (Ham's p. 480).</td></tr>
+<tr><td>Steatotic liver disease therapy</td><td>Not specified</td><td>Even <strong>5%</strong> weight loss reduces liver stress. Consider a glucagon-like peptide-1 receptor agonist or pioglitazone in type 2 diabetes with inflammation, and resmetirom for advanced fibrosis. Monthly liver tests are unnecessary (Ham's p. 480).</td></tr>
+<tr><td>Obstructive jaundice evaluation</td><td>Not specified</td><td>Malignancy causes most obstructive jaundice in older adults; <strong>10%–15%</strong> of symptomatic gallstone patients develop it. Weight loss and a palpable gallbladder (Courvoisier sign) favor cancer (check carbohydrate antigen 19-9), whereas intermittent jaundice favors stones (Ham's p. 481).</td></tr>
+</tbody>
+</table>
 </div>

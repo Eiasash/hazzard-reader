@@ -44,6 +44,8 @@ Carotid sinus hypersensitivity (CSH) means a ≥3-second pause or ≥50 mm Hg sy
 
 Include CSM in routine syncope evaluation unless a **carotid bruit** is present. Also avoid CSM within 3 months of a transient ischemic attack (TIA), stroke, or myocardial infarction (MI). Dual-chamber permanent pacing reduces CSS recurrences, whereas rate-drop algorithms show no clear superiority.
 
+**Syncope subtypes, diagnostic cutoffs, and first-line management**
+
 | Syncope subtype | Recognition and diagnostic cutoff | First-line management |
 | --- | --- | --- |
 | Initial / classic / delayed OH | Fall within 15 seconds (initial), ≤3 minutes (classic), or >3 minutes (delayed) | Stop offending drugs, salt/fluids, compression, midodrine or fludrocortisone |
@@ -88,6 +90,8 @@ Always exclude reversible triggers before pacing. Pace symptomatic irreversible 
 
 Atrioventricular block (AVB) usually reflects degenerative fibrosis of the AV node, His bundle, bundle branches, or Purkinje fibers. Always exclude transient causes before pacing. Pace acquired **Mobitz type II**, high-grade, or complete AVB, plus symptomatic AVB from required medications. Use VVI pacing only when expected ventricular pacing is infrequent.
 
+**Atrioventricular block ECG patterns and pacing indications**
+
 | AV block type | ECG pattern | Pacing indication |
 | --- | --- | --- |
 | First-degree AVB | PR interval >200 milliseconds (ms) with 1:1 conduction | No pacemaker unless other indication |
@@ -108,6 +112,8 @@ For AVB with left ventricular ejection fraction (LVEF) below 50% and expected pa
 > Current practice (not the book): The 2025 ESC/EHRA consensus avoids standard RV pacing if LVEF <40% and pacing >20%. Use conduction-system or biventricular pacing instead.
 
 ![Figure 77-5A: Chest X-ray showing CRT pacemaker leads in right atrium, right ventricle, and coronary sinus (p. 1200)](hazzard8e_ch77_figure77-5a.webp)
+
+**CRT eligibility criteria by dyssynchrony likelihood tier**
 
 | CRT dyssynchrony tier | LVEF and ECG criteria | New York Heart Association (NYHA) class and clinical setting |
 | --- | --- | --- |
@@ -165,6 +171,8 @@ For refractory severe symptoms, AV-node ablation plus a PPM controls ventricular
 Acutely, intravenous (IV) or oral AADs restore sinus rhythm in 30% to 75% of patients. Direct-current cardioversion (DCCV) succeeds in 75% to 90%. Long-term drug choice depends on underlying heart structure.
 
 In HFrEF or NYHA class IV HF, use only **amiodarone or dofetilide**. Monitor QT intervals inpatient when starting dofetilide or sotalol. Avoid dofetilide below creatinine clearance (CrCl) 20 mL/min for corrected QT (QTc) risk. Watch for thyroid, lung, liver, or skin toxicity on amiodarone.
+
+**Atrial fibrillation rhythm options by cardiac status**
 
 | Cardiac status | Long-term rhythm options | Contraindicated or avoid |
 | --- | --- | --- |
@@ -231,6 +239,8 @@ Under Beers guidance, avoid starting warfarin in NVAF when DOACs are feasible. C
 - Amiodarone, ciprofloxacin, non-azithromycin macrolides, and trimethoprim-sulfamethoxazole
 - Selective serotonin reuptake inhibitors (SSRIs) and NSAIDs
 
+**Atrial fibrillation anticoagulant dosing and renal precautions**
+
 | Anticoagulant | Standard and reduced AF dosing | Renal and clinical notes |
 | --- | --- | --- |
 | Warfarin | Target INR 2.0–3.0 (MS), 2.5–3.5 (mechanical mitral) | Required for valvular AF, switch to DOAC if INR unstable |
@@ -268,6 +278,8 @@ Supraventricular tachycardia (SVT) is less common in older adults because many p
 
 Electrophysiologic study (EPS) with ablation succeeds in 85% to >95% across all ages. Major complications remain below 2% to 3%. Individualize drug therapy and ablation decisions **above age 75**.
 
+**Supraventricular tachycardia treatments and medications to avoid**
+
 | SVT clinical setting | Recommended therapy | Avoid or key caution |
 | --- | --- | --- |
 | Acute stable SVT | Vagal maneuvers, adenosine, IV beta-blocker, or diltiazem | IV amiodarone for stable acute AVNRT |
@@ -278,6 +290,8 @@ Electrophysiologic study (EPS) with ablation succeeds in 85% to >95% across all 
 ### Ventricular arrhythmias and defibrillators
 
 Incidental asymptomatic nonsustained ventricular tachycardia (NSVT) warrants checking for occult CAD, structural disease, and LV dysfunction. Premature ventricular contractions (PVCs) and NSVT carry a benign prognosis in structurally normal hearts. However, SCD risk rises when LVEF falls.
+
+**ICD indications by prevention type, timing, and LVEF**
 
 | ICD prevention type | Clinical setting and timing | LVEF and symptom criteria |
 | --- | --- | --- |
@@ -312,42 +326,35 @@ Age alone should not bar an ICD, though octogenarian survival data remain limite
 
 ### What the exam asked
 
-- **2026, 2024:** In AF with reduced ejection fraction (HFrEF), use **dofetilide** or **amiodarone** for rhythm control. These also fit NYHA class IV heart failure. Class Ic agents are contraindicated in coronary disease. Avoid dronedarone in NYHA III–IV or recent decompensated heart failure.
-- **2026:** Under 2023 American Geriatrics Society (AGS) Beers Criteria, prefer **apixaban** over rivaroxaban in nonvalvular AF. Rivaroxaban causes more major and gastrointestinal bleeding.
-- **2025:** **Hypertension** scores 1 point in HAS-BLED and CHA₂DS₂-VASc. A score ≥3 prompts fixing modifiable bleeding risks rather than withholding anticoagulation.
-- **2025, 2020:** AF during acute pneumonia still needs anticoagulation by CHA₂DS₂-VASc after reverting. Stop aspirin in stable coronary disease. Start **apixaban 5 mg** twice daily unless ≥2 reduction criteria apply.
-- **2024:** A CHA₂DS₂-VASc score of **4** gives a **4.0% per year** adjusted stroke risk. Example: a 73-year-old woman with diabetes and hypertension.
-- **2024:** Beta-blockers and nondihydropyridine calcium channel blockers (CCBs) are first-line AF rate drugs. They slow atrioventricular (AV) conduction and can cause **conduction disturbances** such as AV block.
-- **2024, 2023:** Only **moderate-to-severe mitral stenosis** or a **mechanical heart valve** counts as valvular AF. These require **warfarin** even at low glomerular filtration rate. Severe native **aortic stenosis** is nonvalvular AF suited to apixaban.
-- **2023:** Symptomatic **sinus node dysfunction** (pauses, arrest, or tachy-brady syndrome) without reversible triggers warrants a **permanent pacemaker**.
-- **2023:** Primary **implantable cardioverter-defibrillator (ICD)** placement in ischemic cardiomyopathy requires **>40 days** after MI and **>90 days** after revascularization. Criteria require **left ventricular ejection fraction (LVEF) ≤35%** with NYHA II–III, or LVEF ≤30% with NYHA I.
+- **2026, 2024:** Atrial fibrillation (AF) rhythm control in reduced ejection fraction (EF) or heart failure (HF) uses **amiodarone** or **dofetilide** only; avoid dronedarone and Class Ic (also contraindicated in coronary disease).
+- **2026:** In nonvalvular AF, prefer **apixaban** over rivaroxaban for lower major and gastrointestinal (GI) bleeding (Beers Criteria).
+- **2025, 2020:** AF during acute illness like pneumonia reverting to sinus still needs anticoagulation by stroke risk; stop aspirin in stable coronary disease.
+- **2024:** Beta-blockers and nondihydropyridine calcium channel blockers (CCBs) slow atrioventricular (AV) conduction for AF rate control and may cause **conduction disturbances**; avoid CCBs in reduced EF.
+- **2024, 2023:** Only **moderate-to-severe mitral stenosis** or **mechanical valves** define valvular AF (**warfarin** despite low glomerular filtration rate); native aortic stenosis takes a direct oral anticoagulant (DOAC).
+- **2023:** Symptomatic **sinus node dysfunction (SND)** without reversible triggers warrants a **permanent pacemaker**.
 
-### Must-know thresholds and rules
+### Thresholds and clinical rules
 
-Always exclude reversible causes before pacing or starting long-term antiarrhythmic drugs (AADs). Anticoagulate at CHA₂DS₂-VASc ≥2 in men or ≥3 in women (HAS-BLED high risk **≥3**). Recheck kidney function at least yearly on direct oral anticoagulants (DOACs), or every 6 months in chronic kidney disease.
-
-| CHA₂DS₂-VASc | Annual risk | CHA₂DS₂-VASc | Annual risk |
-| --- | --- | --- | --- |
-| 0 / 1 | 0% / 1.3% | 5 / 6 | 6.7% / 9.8% |
-| 2 / 3 | 2.2% / 3.2% | 7 / 8 | 9.6% / 6.7% |
-| 4 | **4.0%** | 9 | 15.2% |
-
-| Condition or device | Key cutoff or dose | Secondary ranges and rules |
+| Measure | Value | Page / Asked |
 | --- | --- | --- |
-| Orthostatic / reflex syncope | Blood pressure drop ≥20/10 mm Hg | Initial <15 sec, classic ≤3 min, delayed >3 min, postprandial 30–90 min |
-| Vasovagal / carotid sinus | Pause ≥3 sec or systolic drop ≥50 mm Hg | Vasovagal heart rate <40 beats per minute (bpm) >10 sec (pace >40 yr), no carotid massage if bruit or stroke/MI <3 mo |
-| Bradycardia / AV block | Sinus <60 bpm, PR >200 milliseconds (ms) | High-grade ≥2 blocked P waves, >80% pacemakers at ≥65 yr, single-chamber ventricular pacing if survival <1 yr |
-| Resynchronization / valve pacing | AV block: LVEF <50% + >40% right ventricular pacing | Heart-failure cardiac resynchronization best: LVEF ≤35%, left bundle branch block, QRS ≥150 ms; post-TAVR new block 19%–55% (30% late block) |
-| AF rate and rhythm | Target 80–110 bpm (guidelines <110) | CCB harm LVEF ≤40%, digoxin ≤0.125 mg/day (<1.2 ng/mL), AAD conversion 30%–75% vs cardioversion 75%–90% |
-| Flutter / SVT / ICD | Flutter ablation >90%–95%, supraventricular tachycardia (SVT) 85%–>95% | Pre-excited SVT: intravenous ibutilide or procainamide; post-MI nonsustained ventricular tachycardia (VT) ICD if LVEF ≤40% + inducible VT |
-
-| Anticoagulant or device | Standard and reduced AF dose | Renal limit, trial effect, or protocol |
-| --- | --- | --- |
-| Warfarin | International normalized ratio (INR) 2.0–3.0 (mitral stenosis), 2.5–3.5 (mechanical mitral) | Required for valvular AF, Beers: avoid starting in nonvalvular AF |
-| Apixaban | 5 mg twice daily, 2.5 mg if ≥2: ≥80 yr, ≤60 kg, creatinine ≥1.5 mg/dL | Israeli label reduces at creatinine clearance (CrCl) 15–29 mL/min, -21% stroke / -31% bleeding |
-| Rivaroxaban | 20 mg daily, 15 mg at CrCl 15–49 (or ≤50) mL/min | Avoid Child-Pugh B/C, Beers: avoid long-term in nonvalvular AF |
-| Edoxaban | 60 mg daily, 30 mg (CrCl 15–50, ≤60 kg, P-glycoprotein inhibitor) | Avoid CrCl <15 or >95 mL/min, -20% major bleeding |
-| Dabigatran | 150 mg twice daily, 110 mg (≥80 yr, verapamil, gastrointestinal bleed risk) | Israeli label contraindicates CrCl <30 mL/min, 150 mg -34% stroke / 110 mg -20% bleeding |
+| CHA₂DS₂-VASc stroke risk (0–9) | 0: 0%, 1: 1.3%, 2: 2.2%, 3: 3.2%, **4: 4.0%/yr**, 5: 6.7%, 6: 9.8%, 7: 9.6%, 8: 6.7%, 9: 15.2% | [p. 1202](?chapter=77#p1202) · 2024 |
+| CHA₂DS₂-VASc cut-off | **≥2 men, ≥3 women** (max 9); 2 pts: age ≥75 or stroke/transient ischemic attack (TIA)/embolism; 1 pt: HF, hypertension, age ≥65, diabetes, female, vascular | [p. 1202](?chapter=77#p1202), [p. 1203](?chapter=77#p1203) · 2025, 2020 |
+| HAS-BLED score | 0–2 low, **3–9** high; 1 pt each: **hypertension**, liver/kidney disease, stroke, bleed, labile international normalized ratio (INR), >65 yr, antiplatelets/anti-inflammatories, alcohol | [p. 1202](?chapter=77#p1202) · 2025 |
+| Apixaban (nonvalvular AF) | **5 mg** twice daily; **2.5 mg** if ≥2: age ≥80 yr, weight <60 kg, creatinine ≥1.5 mg/dL; usable at creatinine clearance (CrCl) <15 mL/min; −21% stroke, −31% major bleed | [p. 1203](?chapter=77#p1203), [p. 1205](?chapter=77#p1205) · 2025, 2023, 2020 |
+| Warfarin INR (valvular AF) | Target **INR 2–3** regardless of CHA₂DS₂-VASc (moderate-to-severe mitral stenosis or mechanical valve) | [p. 1203](?chapter=77#p1203) · 2024, 2023 |
+| Primary ischemic defibrillator (ICD) | On guideline therapy: **>40 days** post-myocardial infarction (MI) or **>90 days** post-revascularization; left ventricular ejection fraction (LVEF) **≤35%** in New York Heart Association (NYHA) II–III or **<30%** in NYHA I | [p. 1206](?chapter=77#p1206) · 2023 |
+| Syncope & orthostasis | Syncope rises >70 yr; orthostatic hypotension (OH) affects 30% (>75 yr) and up to 50% in frail nursing homes | [p. 1193](?chapter=77#p1193) |
+| OH blood pressure cut-offs | Sustained drop ≥20 mm Hg systolic or ≥10 diastolic: initial ≤15 s, classic ≤3 min, delayed >3 min; postprandial 30–90 min | [p. 1193](?chapter=77#p1193), [p. 1194](?chapter=77#p1194) |
+| Vasovagal syncope | Cardioinhibitory: pause ≥3 s or heart rate (HR) <40 beats per minute (bpm) >10 s (pace >40 yr); vasodepressor: systolic fall ≥50 mm Hg (or 30–50 + symptoms), HR ≤10% | [p. 1194](?chapter=77#p1194) |
+| Carotid sinus syndrome | Up to 30% in unexplained falls; pause ≥3 s or systolic drop ≥50 mm Hg on massage; avoid if bruit or stroke/TIA/MI ≤3 mo | [p. 1195](?chapter=77#p1195) |
+| Pacemaker age & frailty | >80% placed at ≥65 yr (SND leading); single-chamber ventricular pacing may be considered if infrequent, frail, or survival <1 yr | [p. 1193](?chapter=77#p1193), [p. 1197](?chapter=77#p1197) |
+| Bradycardia & AV block | Sinus <60 bpm; 1st-degree PR >200 ms; high-grade ≥2 blocked P waves; pace acquired Mobitz II, high-grade, or 3rd-degree | [p. 1195](?chapter=77#p1195), [p. 1198](?chapter=77#p1198), [p. 1199](?chapter=77#p1199) |
+| Pacing burden & AV-block CRT | Right ventricular pacing ≥40% raises HF hospitalization 2.6-fold; cardiac resynchronization therapy (CRT) reasonable in AV block if LVEF <50% and pacing >40% | [p. 1199](?chapter=77#p1199) |
+| Heart-failure CRT | Best: LVEF ≤35%, sinus, left bundle branch block (LBBB), QRS ≥150 ms, NYHA II–IV; no benefit if non-LBBB <150 ms (NYHA I–II) or survival <1 yr | [p. 1199](?chapter=77#p1199) |
+| Transcatheter valve (TAVR) block | New LBBB 19%–55%, high-degree AV block 10% (half may resolve); up to 30% with new LBBB develop delayed block | [p. 1200](?chapter=77#p1200) |
+| AF rate & age caution | Resting HR goal 80–110 bpm; CCBs raise mortality if LVEF <40%; AFFIRM >70 yr had higher mortality on antiarrhythmics | [p. 1201](?chapter=77#p1201) |
+| AF cardioversion & ablation | Acute drug conversion 30%–75% vs cardioversion 75%–90%; CABANA 5-yr primary neutral (HF benefit <65 yr, not >75 yr) | [p. 1201](?chapter=77#p1201) |
+| AF stroke & renal checks | 5-fold stroke risk (<two-thirds octogenarians treated, almost 40% in DOAC trials ≥75 yr); check renal function ≥yearly (≥every 6 mo if impaired) | [p. 1202](?chapter=77#p1202) |
 
 
 <p class="section-sources">Sources: <a href="?chapter=77#p1193">Hazzard p. 1193–1207</a> · <a href="?chapter=77#book-table-77-1">Tables 77-1</a>–<a href="?chapter=77#book-table-77-10">77-10</a></p>
@@ -483,23 +490,21 @@ Always exclude reversible causes before pacing or starting long-term antiarrhyth
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch18">Ham's chapter 18: Anticoagulation</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>AF burden and the evidence for anticoagulation</strong></p>
-<ul>
-<li>Nearly <strong>10%</strong> of people aged <strong>65</strong> and older have atrial fibrillation; <strong>15%–20%</strong> of strokes occur in patients with it. <span class="hams-cite">(Ham's p. 185)</span></li>
-<li>In the <strong>BAFTA</strong> trial (<strong>973</strong> primary-care patients <strong>&ge;75</strong>), warfarin reduced thromboembolism by <strong>&gt;50%</strong> versus aspirin <strong>75 mg</strong>. <span class="hams-cite">(Ham's p. 185)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Risk stratification</strong></p>
-<ul>
-<li>In a 2018 cohort aged <strong>&ge;90</strong>, anticoagulation prevented <strong>fifteen strokes per 1000</strong> (number needed to treat = <strong>67</strong>) with positive net clinical benefit and less intracranial hemorrhage. <span class="hams-cite">(Ham's p. 185–186)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Falls, frailty and deprescribing</strong></p>
-<ul>
-<li>In older adults with frequent falls, bleeding rates were similar on or off anticoagulants, though bleeds carried higher mortality (number needed to harm = <strong>7</strong>). <span class="hams-cite">(Ham's p. 187)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>AF prevalence and stroke</td><td>Not specified</td><td>Nearly <strong>10%</strong> aged <strong>≥65</strong> have atrial fibrillation; <strong>15%–20%</strong> of strokes occur with it (Ham's p. 185)</td></tr>
+<tr><td>BAFTA warfarin vs aspirin</td><td>Not specified</td><td><strong>BAFTA</strong> (<strong>973</strong> primary-care patients <strong>≥75</strong>): warfarin reduced thromboembolism <strong>&gt;50%</strong> vs aspirin <strong>75 mg</strong> (Ham's p. 185)</td></tr>
+<tr><td>Anticoagulation at age ≥90</td><td>Not specified</td><td>2018 cohort (<strong>≥90</strong>): anticoagulation prevented <strong>15 strokes per 1000</strong> (NNT = <strong>67</strong>) with positive net clinical benefit and less intracranial hemorrhage (Ham's p. 185–186)</td></tr>
+<tr><td>Anticoagulation with frequent falls</td><td>Not specified</td><td>Frequent falls: bleeding rates similar on or off anticoagulants, though bleeds had higher mortality (NNH = <strong>7</strong>) (Ham's p. 187)</td></tr>
+</tbody>
+</table>
 <h3 id="hams-ch42">Ham's chapter 42: Coronary Artery Disease and Atrial Fibrillation</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Atrial fibrillation</strong></p>
-<ul>
-<li>About <strong>12%</strong> of adults over <strong>75</strong> have atrial fibrillation; it doubles yearly hospitalization, links to cognitive decline and disability, and may present as falls, delirium, or syncope. <span class="hams-cite">(Ham's p. 446)</span></li>
-<li>In device-detected atrial fibrillation lasting <strong>6 to 24 hours</strong>, anticoagulation cut strokes while raising bleeding, with most benefit at a score above <strong>4</strong>. <span class="hams-cite">(Ham's p. 448)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>AF over age 75</td><td>Not specified</td><td>About <strong>12%</strong> over <strong>75</strong> have atrial fibrillation; doubles yearly hospitalization, links to cognitive decline and disability, may present as falls, delirium, or syncope (Ham's p. 446)</td></tr>
+<tr><td>Device-detected AF (6–24 hours)</td><td>Not specified</td><td>Device-detected AF (<strong>6–24 hours</strong>): anticoagulation cut strokes while raising bleeding; most benefit at score above <strong>4</strong> (Ham's p. 448)</td></tr>
+</tbody>
+</table>
 </div>

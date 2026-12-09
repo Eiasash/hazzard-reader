@@ -16,6 +16,8 @@ Study summary of Chapter 3; the book and the full chapter are the reference.
 
 Human neutrophils live **about 5 days** in vivo, and aging impairs four functional domains. Older neutrophils follow chemical gradients poorly during chemotaxis, so fewer cells reach infections or healing wounds promptly. Once they arrive, engulfing bacteria by phagocytosis and killing them inside the cell both decline.
 
+**Age-related neutrophil impairments and functional consequences**
+
 | Impaired neutrophil domain | Functional consequence in older adults |
 | --- | --- |
 | Chemotaxis | Slower directed migration to infection or wound sites |
@@ -47,6 +49,8 @@ Earliest host defense relies on physical barriers and rapid immune effectors. Ke
 
 Natural killer (NK) cells destroy virus-infected and tumor cells, including via antibody-dependent cellular cytotoxicity (ADCC). Dendritic cells (DCs) and other antigen-presenting cells (APCs) link innate defense to T cells. They present major histocompatibility complex (MHC) peptides alongside costimulation.
 
+**Pattern recognition receptors, ligands, and signaling pathways**
+
 | Pattern recognition receptor | Key ligands | Downstream pathway and products |
 | --- | --- | --- |
 | Surface Toll-like receptors (TLRs): TLR4, TLR5, TLR1/2, TLR2/6 | Gram-negative lipopolysaccharide (LPS), flagellin, microbial lipopeptides | Intracellular adaptors activate nuclear factor kappa B (NF-κB) for IL-6, TNF-α, and costimulation |
@@ -71,6 +75,8 @@ Higher inflammatory markers associate with several adverse aging outcomes, thoug
 - Mortality and muscle weakness
 - Cardiovascular disease and diabetes
 - Alzheimer disease and osteoporosis
+
+**Innate immune cell changes with aging**
 
 | Innate cell type | Decreased with aging | Increased or preserved with aging |
 | --- | --- | --- |
@@ -98,6 +104,8 @@ Thymic involution narrows the naïve T-cell repertoire as adipose replaces FoxN1
 
 Repeated stimulation by latent cytomegalovirus (CMV) drives huge oligoclonal CD4+ and CD8+ memory expansions. In CMV-seronegative adults, Epstein-Barr virus (EBV), human herpesvirus 6 (HHV-6), or hepatitis C virus (HCV) may act similarly. Severe loss of TCR repertoire diversity is associated with shorter lifespan.
 
+**Adaptive immune cell changes and impacts with aging**
+
 | Adaptive compartment | Age-related change | Functional impact |
 | --- | --- | --- |
 | CD8+ T cells | Loss of costimulatory CD28; blunted TCR tyrosine kinase and mitogen-activated protein (MAP) kinase signaling | Impaired proliferation despite normal blood counts; worsened by phosphatases, ROS, and suppressor of cytokine signaling (SOCS) induced by TNF-α |
@@ -112,6 +120,8 @@ High-dose and adjuvanted influenza vaccines improve immune responses in older ad
 
 > Current practice (not the book): The underlying trial's primary outcome was laboratory-confirmed influenza with protocol-defined influenza-like illness. It was not influenza-like illness alone.
 
+**Vaccine responses and immune mechanisms in older adults**
+
 | Vaccine or target | Immune mechanism and key trial finding |
 | --- | --- |
 | Varicella-zoster virus | Declining cell-mediated control allows reactivation; live-vaccine protection fell sharply with age. Adjuvanted recombinant vaccine cut shingles by 97% (age >= 50) and 90% (age >= 70), also reducing postherpetic neuralgia. |
@@ -122,7 +132,7 @@ High-dose and adjuvanted influenza vaccines improve immune responses in older ad
 
 Metformin activates adenosine monophosphate (AMP) kinase to inhibit TORC1, while senolytics aim to reduce senescent cell burden. Genome-wide, single-cell, metabolic, and microbiome studies are investigating why immune aging differs across individuals of the same age.
 
-<p class="section-sources">Sources: <a href="?chapter=3#p60">Hazzard p. 60–62</a>; <a href="https://doi.org/10.1056/NEJMoa1315727">DíazGranados et al., NEJM 2014</a></p>
+<p class="section-sources">Sources: <a href="?chapter=3#p60">Hazzard p. 60–62</a>; <a href="https://doi.org/10.1056/NEJMoa1315727">DíazGranados et al. NEJM 2014</a></p>
 
 ## Summary
 
@@ -149,7 +159,7 @@ Metformin activates adenosine monophosphate (AMP) kinase to inhibit TORC1, while
 
 > Current practice (not the book): The human vaccine trial used **everolimus (RAD001)**, a rapamycin derivative inhibiting mechanistic target of rapamycin (mTOR), and evaluated vaccine responses rather than longevity.
 
-<p class="section-sources">Sources: <a href="?chapter=3#p47">Hazzard p. 47–62</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/25540326/">Mannick et al., 2014</a></p>
+<p class="section-sources">Sources: <a href="?chapter=3#p47">Hazzard p. 47–62</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/25540326/">Mannick et al. 2014</a></p>
 
 ## Exam questions
 

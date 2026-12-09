@@ -44,7 +44,6 @@ In the Porter model of value-based care, the outcomes that a patient experiences
 
 *FIGURE 19-1. High- and low-value care.*
 
-
 ### Low-Value Care
 
 In a simple model, we can consider care on two axes (Figure 19-1). On the x-axis we can consider a spectrum from the least expensive to the most expensive care. On the y-axis we can consider treatments that provide minimal benefits to patients to treatments that provide a large benefit for outcomes. If the upper left quadrant can be considered high-value care—delivering positive outcomes for low cost, then its inverse is in the lower right quadrant: low-value care. Low-value care is often defined as “services that provide little or no benefit to patients, have potential to cause harm, incur unnecessary cost to patients, or waste limited healthcare resources.” Prior work has found that as much as $300 billion is spent annually on services that can be considered low value. As health systems and providers try to embrace concepts of value-based care, finding ways to maximize the use of high-value care and minimize the use of low-value care are often both necessary.
@@ -59,7 +58,6 @@ While models of value-based care are variable and there are no one-size-fits-all
 
 *TABLE 19-1 ■ AMERICAN GERIATRICS SOCIETY CHOOSING WISELY GUIDELINES* *[sic — the book prints item 1 (no percutaneous feeding tubes in advanced dementia; offer oral assisted feeding) again as item 2.]*
 
-
 First, they tend to feature some type of financial risk sharing between the payer (eg, a health plan) and the provider (eg, a hospital). Second, there is almost always effort devoted to quality measurement. Third, there is often increased care coordination than might be traditionally included in a fee-for-service model. Fourth, many models also embrace concepts of population health management.
 
 ### Financial Risk Sharing
@@ -71,7 +69,6 @@ Financial risk sharing can take many forms and exists along a spectrum (Figure 1
 ![Figure 19-2](hazzard8e_ch19_figure-19-2_p265.webp)
 
 *FIGURE 19-2. Spectrum of risk sharing.*
-
 
 on more risk, which incentivizes the provision of higher quality services.
 
@@ -96,7 +93,6 @@ Care coordination is defined by the Agency for Healthcare Research and Quality a
 ![Table 19-2](hazzard8e_ch19_table-19-2_p266.webp)
 
 *TABLE 19-2 ■ EXAMPLES OF CARE COORDINATION ACTIVITIES*
-
 
 and improved patient outcomes, care coordination has the potential to address both.
 
@@ -149,13 +145,11 @@ The PACE model serves nursing home eligible seniors’ chronic care needs and th
 
 *TABLE 19-3 ■ MODELS OF CARE*
 
-
 <a id="p269"></a>**[p. 269]**
 
 ![Table 19-3 (continued)](hazzard8e_ch19_table-19-3-continued_p269.webp)
 
 *TABLE 19-3 ■ MODELS OF CARE (CONTINUED)*
-
 
 <a id="p270"></a>**[p. 270]**
 
@@ -279,7 +273,6 @@ One potential concern that has arisen in value-based payment models is the numbe
 
 *TABLE 19-4 ■ CONSOLIDATED FRAMEWORK FOR IMPLEMENTATION RESEARCH*
 
-
 #### Risk adjustment
 
 The issue of risk adjustment is central to the success of value-based care. Risk adjustment is a statistical process that considers the underlying health status and spending of enrollees when setting quality and spending benchmarks. In a value-based model that takes quality and spending into consideration, without risk adjustment there may be an incentive not to provide care for patients with more complex care needs. Under capitation for instance, a patient with advanced needs will almost definitely cost more money to take care of than a healthy patient, so a health plan or a hospital would have a strong incentive to
@@ -289,7 +282,6 @@ The issue of risk adjustment is central to the success of value-based care. Risk
 ![Table 19-5](hazzard8e_ch19_table-19-5_p275.webp)
 
 *TABLE 19-5 ■ COMMON HIERARCHICAL CONDITION CATEGORY CONDITIONS*
-
 
 “cherry-pick” healthier patients who will save them money. Risk adjustment takes account of a patient’s underlying risk of adverse outcomes and high spending, and will lead to higher payments for their care than a healthier patient. One example of risk adjustment that the Medicare program uses is Hierarchical Condition Categories, which assign risk scores to patients on the basis of specific chronic conditions and are used to adjust payments in MA. A list of common HCC codes and the adjustment factor attributed to each is in Table 19-5.
 

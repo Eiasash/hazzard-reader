@@ -26,6 +26,8 @@ Unlike younger patients with one sudden illness, frail older adults face prolong
 
 Geriatrics and palliative care share core clinical territory while contributing complementary expertise. Both fields work best in an **interconnected, concurrent model** rather than sequentially. Clinicians adjust each specialty's intensity as patient needs shift.
 
+**Shared overlap and strengths of geriatrics and palliative care**
+
 | Domain | Core clinical focus |
 | :--- | :--- |
 | **Shared overlap** | Functional outcomes, ACP, medication management, decisional capacity, interprofessional teamwork, and caregiver inclusion |
@@ -52,6 +54,8 @@ Compared with usual care, inpatient consultation improves quality, satisfaction,
 
 Inpatient consultation patterns vary sharply with age. Goals clarification is never the sole need in the oldest patients. Clinicians must still screen actively for pain, dyspnea, and agitation.
 
+**Inpatient palliative care referrals by patient age group**
+
 | Patient group | Inpatient referral and care patterns |
 | :--- | :--- |
 | **Older adults overall** | More noncancer diagnoses and goals-of-care referrals; consulted earlier; more often have **do-not-resuscitate (DNR)** status; receive fewer symptom interventions; more treatment limits |
@@ -75,6 +79,8 @@ Upstream integration targets three hospital interfaces. Each setting pairs early
 
 For inpatients with **life-threatening or life-limiting illness**, teams apply a two-stage Center to Advance Palliative Care (CAPC) screen. Difficult-to-control symptoms mean true refractoriness. An opioid prescription or delirium diagnosis alone does not prove uncontrolled distress.
 
+**Palliative care consultation triggers by hospital day**
+
 | Screening stage | Consultation triggers |
 | :--- | :--- |
 | **Both day 1 and subsequent days** | Answering *"No"* to the **12-month surprise question** (*"Would you be surprised if the patient passed away in 12 months?"*); difficult-to-control physical or psychological symptoms |
@@ -94,6 +100,8 @@ For inpatients with **life-threatening or life-limiting illness**, teams apply a
 Many older adults with complex illness live and die in the community. Family caregivers deliver most of their direct care. Over **50%** of women aged ≥85 years live alone. Roughly 21% of community-dwelling older adults are partly or completely homebound.
 
 Homebound older adults are mostly older, female, and lower income. They carry high dementia and hospitalization burdens despite poor ambulatory access. Home-dwelling adults with dementia suffer more bothersome pain, dyspnea, and mood symptoms than residential peers.
+
+**Community palliative care delivery models by care setting**
 
 | Setting | Community palliative delivery channels |
 | :--- | :--- |
@@ -127,7 +135,7 @@ Access to outpatient clinics remains limited. Four operational barriers restrict
 
 > **Current practice (not the book):** 2024 ASCO guidelines extend early referral to hematologic cancers, phase I trials, and caregivers. Noncancer trials show fewer emergency visits (20% vs 24%) and hospitalizations (38% vs 42%).
 
-<p class="section-sources">Sources: <a href="?chapter=70#p1082">Hazzard p. 1082–1084</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/38748941/">Sanders et al., <em>J Clin Oncol</em> 2024</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/33048152/">Quinn et al., <em>JAMA</em> 2020</a>; Kluger et al., <em>JAMA Neurol</em> 2020.</p>
+<p class="section-sources">Sources: <a href="?chapter=70#p1082">Hazzard p. 1082–1084</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/38748941/">Sanders et al. <em>J Clin Oncol</em> 2024</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/33048152/">Quinn et al. <em>JAMA</em> 2020</a>; Kluger et al. <em>JAMA Neurol</em> 2020.</p>
 
 ## Home-based palliative care
 
@@ -189,6 +197,8 @@ Treating palliative care and hospice as identical blocks upstream palliation and
 
 In Israel, end-of-life decisions follow the **Dying Patient Law (2005)**. The law balances the sanctity of life with patient autonomy and relief of suffering.
 
+**Long-term care facilities and hospice: Category or provision vs Rule under Dying Patient Law (2005)**
+
 | Category or provision | Rule under Dying Patient Law (2005) |
 | :--- | :--- |
 | **Dying patient** | Incurable illness with life expectancy **≤6 months** despite medical treatment |
@@ -197,7 +207,7 @@ In Israel, end-of-life decisions follow the **Dying Patient Law (2005)**. The la
 | **Prohibited vs permitted actions** | Prohibits active euthanasia, assisted suicide, and stopping continuous treatment (such as mechanical ventilation); permits withholding new treatment and non-renewal of cyclic treatment |
 | **Advance directives and proxy** | Valid for **5 years** and renewable |
 
-<p class="section-sources">Sources: <a href="?chapter=70#p1084">Hazzard p. 1084–1086</a>; Miller et al. 2016; <a href="https://pubmed.ncbi.nlm.nih.gov/27893131/">Kavalieratos et al., <em>JAMA</em> 2016</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/20818875/">Temel et al., <em>NEJM</em> 2010</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/25800768/">Bakitas et al., <em>J Clin Oncol</em> 2015</a>; Harrison 22e pp. 76, 88; Israeli Dying Patient Law (2005).</p>
+<p class="section-sources">Sources: <a href="?chapter=70#p1084">Hazzard p. 1084–1086</a>; Miller et al. 2016; <a href="https://pubmed.ncbi.nlm.nih.gov/27893131/">Kavalieratos et al. <em>JAMA</em> 2016</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/20818875/">Temel et al. <em>NEJM</em> 2010</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/25800768/">Bakitas et al. <em>J Clin Oncol</em> 2015</a>; Harrison 22e pp. 76, 88; Israeli Dying Patient Law (2005).</p>
 
 ## Book quirks
 
@@ -332,14 +342,13 @@ In Israel, end-of-life decisions follow the **Dying Patient Law (2005)**. The la
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch14">Ham's chapter 14: Palliative Care</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>When to refer to specialty palliative care</strong></p>
-<ul>
-<li>Beyond refractory symptoms, refer for difficult decision-making, <strong>team moral distress or burnout</strong>, family conflict, maladaptive coping, severe psychiatric illness, limited supports, <strong>death anxiety</strong>, <strong>spiritual distress</strong>, or lack of trust. <span class="hams-cite">(Ham's p. 125)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Transition to hospice</strong></p>
-<ul>
-<li>When comfort fails at home, hospice offers <strong>general inpatient (GIP)</strong> care in a hospital, nursing facility, or inpatient hospice with <strong>intravenous medications and continuous nursing</strong>, plus medications, oxygen, and hospital beds. <span class="hams-cite">(Ham's p. 134)</span></li>
-<li>When recommending hospice, link it to needs and values the patient voiced, ask what they have heard about it, and clarify it is not only for final days. <span class="hams-cite">(Ham's p. 134)</span></li>
-<li>Hospice transition checklist: stop routine labs, vitals, weights, non-comfort tests, and <strong>life-prolonging or preventive</strong> drugs; start <strong>as-needed (prn) crisis medications</strong> anticipating <strong>loss of the oral route</strong>; arrange equipment, spiritual care, and bereavement support. <span class="hams-cite">(Ham's p. 134)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Specialist referral triggers</td><td>Not specified</td><td>Beyond refractory symptoms, refer for difficult decision-making, <strong>team moral distress or burnout</strong>, family conflict, maladaptive coping, severe psychiatric illness, limited supports, <strong>death anxiety</strong>, <strong>spiritual distress</strong>, or lack of trust (Ham's p. 125)</td></tr>
+<tr><td>Inpatient hospice care</td><td>Not specified</td><td>When comfort fails at home, hospice offers <strong>general inpatient (GIP)</strong> care in a hospital, nursing facility, or inpatient hospice with <strong>intravenous medications and continuous nursing</strong>, plus medications, oxygen, and hospital beds (Ham's p. 134)</td></tr>
+<tr><td>Recommending hospice</td><td>Not specified</td><td>Link to needs and values the patient voiced, ask what they have heard about it, and clarify it is not only for final days (Ham's p. 134)</td></tr>
+<tr><td>Hospice transition checklist</td><td>Not specified</td><td>Stop routine labs, vitals, weights, non-comfort tests, and <strong>life-prolonging or preventive</strong> drugs; start <strong>as-needed (prn) crisis medications</strong> anticipating <strong>loss of the oral route</strong>; arrange equipment, spiritual care, and bereavement support (Ham's p. 134)</td></tr>
+</tbody>
+</table>
 </div>

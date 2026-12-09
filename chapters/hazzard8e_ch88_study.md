@@ -26,6 +26,8 @@ Aging and neoplasia share biological pathways. These include genetic instability
 
 Neoplasia unfolds through **initiation** (the first genetic hit) and promotion (increased cell proliferation). Multistage progression from premalignant to malignant disease follows, then local invasion and metastasis. Oncogene activation, tumor-suppressor gene loss, and microenvironment shifts drive these steps.
 
+**Biologic mechanisms linking aging and cancer development**
+
 | Mechanism | Role in aging and cancer |
 | --- | --- |
 | Longer carcinogenic exposure | Aging provides time for multistep mutations; latency from a mutated cell to a detectable tumor spans **10% to 30%** of maximum lifespan (from years to over 100 years). |
@@ -40,7 +42,7 @@ Neoplasia unfolds through **initiation** (the first genetic hit) and promotion (
 
 Senescence is **antagonistically pleiotropic**. It suppresses cancer through reproductive years yet promotes tumors later in life, making senolytic drugs an active study area. Overall cancer susceptibility reflects cumulative insults crossing a declining host-resistance threshold. These insults include free radicals, viruses, and apoptosis-gene loss.
 
-<p class="section-sources">Sources: <a href="?chapter=88#p1381">Hazzard pp1381–1384</a>; Israeli MoH (2026); Harrison 22e, p. 531; Frenck et al., PNAS 1998 (PMID 9576930).</p>
+<p class="section-sources">Sources: <a href="?chapter=88#p1381">Hazzard pp1381–1384</a>; Israeli MoH (2026); Harrison 22e, p. 531; Frenck et al. PNAS 1998 (PMID 9576930).</p>
 
 ## Cancer screening, presentation, and tumor biology
 
@@ -49,6 +51,8 @@ Senescence is **antagonistically pleiotropic**. It suppresses cancer through rep
 Older adults experience both **underscreening** and overscreening. Mammography and Papanicolaou (Pap) tests are underused in certain minority groups. They are also underused among people in poverty or without high school completion. Conversely, routine screening often continues despite under 5-year life expectancy or severe nursing-home disability.
 
 Overscreening causes net harm from diagnostic cascades and overtreatment. Offer screening only when life expectancy exceeds the test's **time to benefit**. That threshold is about 10 years for mammography and colorectal screening, and over 10 years for prostate-specific antigen (PSA) screening. In Israel at age 65, women have 23.0 remaining years and men have 20.2 years.
+
+**Israeli Ministry of Health cancer screening guidelines**
 
 | Cancer type | Israeli MoH screening guidance |
 | --- | --- |
@@ -66,6 +70,8 @@ Clinicians also cause delay by attributing anorexia, weight loss, functional dec
 ### Tumor-specific biological behavior and older-adult leukemia
 
 Stage at presentation shows no uniform direction across malignancies. Likewise, tumor biology in older hosts is not uniformly indolent.
+
+**Cancer presentation and tumor biology in older adults**
 
 | Malignancy | Clinical and biological pattern in older adults |
 | --- | --- |
@@ -96,6 +102,8 @@ Animal models reflect this heterogeneous biology. Aged hosts can sometimes slow 
 Chronological age alone cannot guide cancer therapy. Physiologic reserve varies widely, and vulnerable older adults remain underrepresented in clinical trials. That uncertainty drives both undertreatment and overtreatment.
 
 The **Comprehensive Geriatric Model** extends Engel's Bio-Psycho-Social Model to capture age-compressed reserve. It maps four-way interactions among biological, psychological, and social domains, cancer, and treatments.
+
+**Age-related organ changes and cancer treatment vulnerabilities**
 
 | Organ system | Age-related physiologic change | Treatment vulnerability |
 | --- | --- | --- |
@@ -134,6 +142,8 @@ A complete evaluation spans eight core CGA domains. These cover:
 - Cognition and mood.
 - Socioeconomic support and geriatric syndromes.
 
+**Brief geriatric oncology screening tools, cutoffs, and timing**
+
 | Brief CGA screen | Cutoffs and triggers | Format and time |
 | --- | --- | --- |
 | **Geriatric-8 (G8)** | 0–14 = risk profile; >14 = no risk (total 17) | Interview; 2–3 minutes (sensitivity 85%, specificity 65%) |
@@ -145,6 +155,8 @@ A complete evaluation spans eight core CGA domains. These cover:
 ### Toxicity calculators and intervention trials
 
 CGA screens identify vulnerability, while separate **toxicity calculators** estimate severe chemotherapy risk. Three validated models apply to older adults:
+
+**Chemotherapy toxicity prediction models in older adults**
 
 | Toxicity model | Target population | Risk strata and severe toxicity |
 | --- | --- | --- |
@@ -170,7 +182,7 @@ Despite proven benefit, CGA uptake faces practical obstacles. Key implementation
 - Lack of time and limited staffing.
 - Insufficient training or tool familiarity.
 
-<p class="section-sources">Sources: <a href="?chapter=88#p1386">Hazzard pp1386–1389</a>; <a href="?chapter=89#p1402">Ch. 89 pp1402–1403</a>; Hurria et al., J Clin Oncol 2011; Bellera et al., 2012; Extermann et al., Cancer 2012; Magnuson et al., J Clin Oncol 2021; <a href="https://pubmed.ncbi.nlm.nih.gov/34741815/">Mohile et al., Lancet 2021 (GAP70+)</a>; Li et al., JAMA Oncol 2021 (GAIN); Dale et al., J Clin Oncol 2023 (PMID 37459573); Israeli MoH Geriatric Consultation Guidance (18.12.2023); Ichilov Oncogeriatric Clinic (01.10.2024).</p>
+<p class="section-sources">Sources: <a href="?chapter=88#p1386">Hazzard pp1386–1389</a>; <a href="?chapter=89#p1402">Ch. 89 pp1402–1403</a>; Hurria et al. J Clin Oncol 2011; Bellera et al. 2012; Extermann et al. Cancer 2012; Magnuson et al. J Clin Oncol 2021; <a href="https://pubmed.ncbi.nlm.nih.gov/34741815/">Mohile et al. Lancet 2021 (GAP70+)</a>; Li et al. JAMA Oncol 2021 (GAIN); Dale et al. J Clin Oncol 2023 (PMID 37459573); Israeli MoH Geriatric Consultation Guidance (18.12.2023); Ichilov Oncogeriatric Clinic (01.10.2024).</p>
 
 ## Cancer treatment modalities
 
@@ -183,6 +195,8 @@ Emergency surgery sharply increases complications. Preventive elective surgery, 
 **Radiation therapy (RT)** serves curative, palliative, or adjunctive goals. SIOG guidelines recommend baseline comorbidity and geriatric assessment before treatment. Normal-tissue radiation effects may increase by 10% to 15% in older adults.
 
 Oral and pharyngeal RT causes taste loss, mucosal dryness, and salivary gland involution that threaten nutrition. Nausea or weakness also risks missed fractions. Severe **radiation pneumonitis** occurs more often in older lung-cancer patients. Whole-brain RT risks depression, fatigue, and cognitive decline.
+
+**Tailored radiotherapy approaches for older adults by site**
 
 | Cancer site or setting | Tailored radiotherapy approach |
 | --- | --- |
@@ -247,7 +261,7 @@ Allogeneic **hematopoietic stem cell transplantation (HSCT)** was historically r
 
 **Reduced-intensity conditioning (RIC)** lowers transplant-related mortality and removes rigid age barriers. CGA and comorbidity scores guide eligibility. Older human leukocyte antigen (HLA)-matched sibling donors yield slightly fewer stem cells. Delirium occurs in up to 50% of allogeneic HSCT recipients.
 
-<p class="section-sources">Sources: <a href="?chapter=88#p1388">Hazzard pp1388–1391</a>; <a href="?chapter=90#p1416">Ch. 90 pp1416–1417</a>; Harrison 22e, pp. 560, 578, 702; Shahrokni et al., JAMA Netw Open 2020; Hadji et al., J Bone Oncol 2017; Jayadevappa et al., JAMA Netw Open 2019; <a href="https://pubmed.ncbi.nlm.nih.gov/33627226/">Johns et al., J Geriatr Oncol 2021</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=88#p1388">Hazzard pp1388–1391</a>; <a href="?chapter=90#p1416">Ch. 90 pp1416–1417</a>; Harrison 22e, pp. 560, 578, 702; Shahrokni et al. JAMA Netw Open 2020; Hadji et al. J Bone Oncol 2017; Jayadevappa et al. JAMA Netw Open 2019; <a href="https://pubmed.ncbi.nlm.nih.gov/33627226/">Johns et al. J Geriatr Oncol 2021</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-6ae30a391bf09c01f274cc21">Asked 1x · 2022</a></p>
 
 ## Palliative care, survivorship, and caregivers
@@ -259,6 +273,8 @@ Allogeneic **hematopoietic stem cell transplantation (HSCT)** was historically r
 > Current practice (not the book): The 2024 ASCO guideline advises early interdisciplinary palliative care alongside active therapy. This applies to advanced solid tumors and hematologic malignancies, plus caregiver support.
 
 Uncontrolled **nausea and vomiting** disrupt chemotherapy and rapidly precipitate dehydration and acute kidney injury. Nonpharmacologic care includes hydration, avoiding food odors, and smaller frequent meals. Offer cooler clear beverages and saltier rather than sweet low-fat foods. Give preventive antiemetics for chemotherapy, emetogenic oral drugs, site-dependent RT, and surgery, using corticosteroids across four receptor classes.
+
+**Antiemetic drug classes, agents, and clinical notes**
 
 | Antiemetic class | Representative agents | Clinical note |
 | --- | --- | --- |
@@ -288,6 +304,8 @@ Increasing **physical activity and exercise** is among the most effective treatm
 ### Depression, anorexia, cachexia, and end-of-life nutrition
 
 **Depression** affects 17% to 25% of cancer patients and strongly links to pain. Risk rises with lung cancer, older age, poor function, unmarried men, severely ill women, or advanced disease. Before diagnosing depression, exclude medical mimics. Check thyroid-stimulating hormone (TSH), vitamin B₁₂, calcium, and LFTs.
+
+**Antidepressant therapy lines and considerations in older adults**
 
 | Line | Agents | Older-adult considerations |
 | --- | --- | --- |
@@ -322,7 +340,7 @@ Older patients depend heavily on informal family caregivers. Across the Organisa
 
 Caregivers are often older themselves. Nearly **40%** report comorbidities and fair or poor health, plus worse anxiety, depression, and health behaviors. Crucially, caregiver burden raises patient all-cause mortality, hospitalizations, and inappropriate end-of-life care.
 
-<p class="section-sources">Sources: <a href="?chapter=88#p1391">Hazzard pp1391–1393</a>; <a href="?chapter=60#p930">Ch. 60 p930</a>; <a href="?chapter=81#p1263">Ch. 81 p1263</a>; Harrison 22e, pp. 85, 91, 506, 508–509; Basch et al., JAMA 2017; Temel et al., NEJM 2010; Sanders et al., ASCO 2024; MASCC 2021; Bower et al., J Clin Oncol 2024 (PMID 38754041); <a href="https://doi.org/10.1111/jgs.18372">AGS Beers Criteria 2023, Table 2</a>; Hunter et al., J Pain Symptom Manage 2021 (PMID 34051293); Israel State Comptroller (June 2026).</p>
+<p class="section-sources">Sources: <a href="?chapter=88#p1391">Hazzard pp1391–1393</a>; <a href="?chapter=60#p930">Ch. 60 p930</a>; <a href="?chapter=81#p1263">Ch. 81 p1263</a>; Harrison 22e, pp. 85, 91, 506, 508–509; Basch et al. JAMA 2017; Temel et al. NEJM 2010; Sanders et al. ASCO 2024; MASCC 2021; Bower et al. J Clin Oncol 2024 (PMID 38754041); <a href="https://doi.org/10.1111/jgs.18372">AGS Beers Criteria 2023, Table 2</a>; Hunter et al. J Pain Symptom Manage 2021 (PMID 34051293); Israel State Comptroller (June 2026).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1d48795cfd7c82a0d2603459,mcq-3f018bbcbb31f1f29b15dfb4,mcq-765f7737231c2578f2a85a38">Asked 3x · 2025, 2024</a></p>
 
 ## Book quirks
@@ -504,26 +522,16 @@ Related organ-specific oncology past-exam questions:
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch41">Ham's chapter 41: Geriatric Oncology</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Frailty and outcomes</strong></p>
-<ul>
-<li>In a meta-analysis of over <strong>70</strong> studies, frail surgical cancer patients had <strong>threefold</strong> higher 30-day mortality and twofold higher facility discharge, length of stay, and complications. <span class="hams-cite">(Ham's p. 430)</span></li>
-<li>Frail patients are nearly <strong>five times</strong> more likely to tolerate treatment poorly; fit women aged <strong>65</strong> or older had threefold lower breast-cancer mortality. <span class="hams-cite">(Ham's p. 430)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Performance status and triage</strong></p>
-<ul>
-<li>Good performance status means Eastern Cooperative Oncology Group score <strong>&lt;2</strong> (0–5) or Karnofsky score <strong>&ge;80</strong> (0–100); both are subjective and miss comorbidity and cognition. <span class="hams-cite">(Ham's p. 430–431)</span></li>
-<li>Triage pathway for age <strong>&gt;70</strong>: Vulnerable Elders Survey 13 <strong>&lt;3</strong> triggers gait, cognition, and syndrome screening; <strong>&ge;3</strong> triggers comprehensive geriatric assessment for dose modification and supportive interventions. <span class="hams-cite">(Ham's p. 431)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Cancer screening</strong></p>
-<ul>
-<li>Annual prostate-specific antigen screening for <strong>6 years</strong> (ages 55–74) did not lower prostate-cancer mortality at <strong>15 years</strong>; <strong>30%–40%</strong> of positive tests are false and <strong>40%–60%</strong> overdiagnosed. <span class="hams-cite">(Ham's p. 431)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Comorbidity and polypharmacy</strong></p>
-<ul>
-<li>Diabetes increases overall mortality and cancer recurrence, and cardiovascular disease raises mortality during neoadjuvant prostate hormonal therapy; grade comorbidity using <strong>Charlson</strong> or <strong>Cumulative Illness Rating Scale (CIRS)</strong>. <span class="hams-cite">(Ham's p. 432)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Supportive care and decisions</strong></p>
-<ul>
-<li>Adjuvant therapy offers limited benefit when predicted life expectancy is shorter than expected recurrence time. <span class="hams-cite">(Ham's p. 432)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Surgical frailty outcomes</td><td>Not specified</td><td>Meta-analysis (over <strong>70</strong> studies): frail surgical cancer patients had <strong>threefold</strong> higher 30-day mortality and twofold higher facility discharge, length of stay, and complications (Ham's p. 430).</td></tr>
+<tr><td>Frailty and treatment tolerance</td><td>Not specified</td><td>Frail patients are nearly <strong>five times</strong> more likely to tolerate treatment poorly; fit women aged <strong>65</strong> or older had threefold lower breast-cancer mortality (Ham's p. 430).</td></tr>
+<tr><td>Performance status cutoffs</td><td>Not specified</td><td>Good status: Eastern Cooperative Oncology Group score <strong>&lt;2</strong> (0–5) or Karnofsky score <strong>≥80</strong> (0–100); both are subjective and miss comorbidity and cognition (Ham's p. 430–431).</td></tr>
+<tr><td>Geriatric oncology triage</td><td>Not specified</td><td>Age <strong>&gt;70</strong>: Vulnerable Elders Survey 13 <strong>&lt;3</strong> triggers gait, cognition, and syndrome screening; <strong>≥3</strong> triggers comprehensive geriatric assessment for dose modification and supportive interventions (Ham's p. 431).</td></tr>
+<tr><td>Prostate-specific antigen screening</td><td>Not specified</td><td>Annual screening for <strong>6 years</strong> (ages 55–74) did not lower prostate-cancer mortality at <strong>15 years</strong>; <strong>30%–40%</strong> of positive tests are false and <strong>40%–60%</strong> overdiagnosed (Ham's p. 431).</td></tr>
+<tr><td>Comorbidity impact and grading</td><td>Not specified</td><td>Diabetes raises overall mortality and cancer recurrence; cardiovascular disease raises mortality during neoadjuvant prostate hormonal therapy; grade via <strong>Charlson</strong> or <strong>Cumulative Illness Rating Scale (CIRS)</strong> (Ham's p. 432).</td></tr>
+<tr><td>Adjuvant therapy life expectancy</td><td>Not specified</td><td>Offers limited benefit when predicted life expectancy is shorter than expected recurrence time (Ham's p. 432).</td></tr>
+</tbody>
+</table>
 </div>

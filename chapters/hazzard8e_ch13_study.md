@@ -16,6 +16,8 @@ Older adults are the fastest-growing population group. Their numbers grow faster
 
 <a href="?chapter=13#book-figure-13-1">Figure 13-1</a> displays absolute counts of adults aged 65 or older in millions. It does not show population percentages or specialist demand.
 
+**Global older adult population growth and 2050 projections**
+
 | Region (ages 65–79 / 80+) | 2000 -> 2020 (millions) | 2050 projected (millions) |
 | --- | --- | --- |
 | Developed countries | 171 (134 / 37) -> 238 (173 / 65) | 327 (206 / 121) |
@@ -65,6 +67,8 @@ Specialty adoption varies widely across and within nations. Four factors explain
 - Clinical leadership
 - Perceived local need
 
+**Geriatrician roles across acute, post-acute, and community settings**
+
 | Care setting | Geriatrician role |
 | --- | --- |
 | Acute geriatric units | Supervise acutely ill older adults admitted directly from emergency departments or the community |
@@ -109,6 +113,8 @@ Because zero low-income countries participated, percentages reflect responding n
 
 Some emerging countries largely import trained specialists. The "other" category includes transitioning programs, tracks exceeding 2 years, or 18 months after IM.
 
+**Global geriatric training and certification requirements across 63 countries**
+
 | Qualification dimension (<a href="?chapter=13#book-figure-13-2">Figure 13-2</a>) | Share of 63 countries | Key details |
 | --- | --- | --- |
 | Certified training required (panel A) | ~87% yes (55/63); ~13% no (8/63) | Nearly 90% require defined certified training |
@@ -116,6 +122,8 @@ Some emerging countries largely import trained specialists. The "other" category
 | Standardized exam required (panel C) | ~62% yes; ~38% no | Supervised training does not guarantee an exam |
 
 <a href="?chapter=13#book-table-13-1">Table 13-1</a> summarizes national workforce and training entries. Readers should not equate columns directly across countries. Single multisite programs can hold hundreds of trainees. Some cells also report total trainees rather than annual graduates.
+
+**Geriatric training routes, exams, and workforce density by country**
 
 | Country | Route & standardized exam | Programs, output & density per 100,000 aged 65+ |
 | --- | --- | --- |
@@ -159,6 +167,8 @@ Across the 63 surveyed countries, geriatricians practice in multiple overlapping
 
 > Current practice (not the book): In Israel in 2023, adults aged 65 or older accounted for **38.8%** of general hospital admissions.
 
+**Common geriatric practice sites reported across surveyed countries**
+
 | Practice site (<a href="?chapter=13#book-figure-13-3">Figure 13-3</a>, panel A) | Countries reporting | Scope and notes |
 | --- | --- | --- |
 | Hospital | ~97% | Most common site |
@@ -172,6 +182,8 @@ Across the 63 surveyed countries, geriatricians practice in multiple overlapping
 ### Hospital wards, collaborative specialty teams and outpatient clinics
 
 Inside hospitals, geriatricians usually staff **dedicated geriatrics wards** (<a href="?chapter=13#book-figure-13-3">Figure 13-3</a>, panel B). On these wards, the team holds direct responsibility for an inpatient cohort. Collaborative teams also co-manage older patients admitted under other specialty services. Reporting dedicated beds does not prove collaborative teams exist, and patients can receive input without transfer.
+
+**Inpatient geriatric collaboration across hospital specialty services**
 
 | Setting and service (multi-select) | Countries reporting | Details |
 | --- | --- | --- |
@@ -203,6 +215,8 @@ About 45% of countries sometimes require geriatrician assessment for **paid serv
 
 No single policy template fits every nation. Countries deploy mandates, incentives, workforce rules, and aging laws to fix local bottlenecks. Age thresholds and payment incentives target specific system gaps, not interchangeable clinical referral cutoffs.
 
+**National policy levers and incentives for geriatric hospital care**
+
 | Country | Policy lever | Target or workforce model |
 | --- | --- | --- |
 | United Kingdom | National Health Service (NHS) framework | Specialist geriatrician required for all hip fracture patients |
@@ -214,6 +228,8 @@ No single policy template fits every nation. Countries deploy mandates, incentiv
 | Turkey, France & North Macedonia | Workforce rules | Turkey: unmet-need service; France: trained general practitioners in nursing homes; North Macedonia: organizing specialty |
 
 Nations also adopt standardized assessment tools and legislative reforms. These efforts aim to coordinate community and hospital care.
+
+**National initiatives and laws expanding geriatric care capacity**
 
 | Country or region | Initiative or law | Focus |
 | --- | --- | --- |

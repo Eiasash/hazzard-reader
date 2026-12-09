@@ -22,6 +22,8 @@ Seven core elements define successful models (<a href="?chapter=14#book-table-14
 
 Choosing a model begins with a **local care gap** rather than a program name. Teams first define the clinical problem and engage stakeholders. They then select an evidence-based model and verify local staffing and resources. Leaders also include patient and caregiver input and set measurable outcomes.
 
+**Comparison of WHO and IHI age-friendly care frameworks**
+
 | Framework | Sponsor | Core scope |
 | --- | --- | --- |
 | **Age-Friendly Systems and Communities** | World Health Organization (WHO) | Policy spanning housing, transport, outdoor spaces, social inclusion, communication, and health services |
@@ -32,6 +34,8 @@ The AFHS framework centers on four core clinical elements across settings. Harri
 ### Geriatrics models, quality improvement, and health-system incentives
 
 Geriatrics models, quality improvement (QI) projects, and clinical research serve distinct roles (<a href="?chapter=14#book-table-14-2">Table 14-2</a>). They differ in purpose, method, and oversight.
+
+**Differences between quality improvement, geriatric care models, and research**
 
 | Feature | Quality improvement (QI) | Geriatrics models of care | Research |
 | --- | --- | --- | --- |
@@ -48,6 +52,8 @@ Payment structure strongly determines whether effective programs survive (<a hre
 ### Acute Care for Elders, Mobile ACE, ACE Consult, and ACE Tracker
 
 The **Acute Care for Elders (ACE)** unit prevents hospital-associated disability and restores independence in acutely ill medical inpatients. It combines comprehensive geriatric assessment with continuous quality improvement. Defining exclusions, such as intensive care unit (ICU) need or unstable vital signs, beats narrow inclusion criteria.
+
+**Core operational pillars of Acute Care for Elders units**
 
 | Core ACE pillar | Operational focus |
 | --- | --- |
@@ -68,6 +74,8 @@ Randomized trials show ACE units reduce discharge disability and slightly lower 
 
 When older patients are scattered across general wards, hospitals adapt ACE processes through three delivery models:
 
+**Adaptations of Acute Care for Elders for general wards**
+
 | ACE adaptation | Structure | Key outcomes and features |
 | --- | --- | --- |
 | **Mobile Acute Care of the Elderly (MACE)** | Mobile IDT rounds across medical-surgical wards | In 173 matched pairs (≥75 years), cut adverse events (9.5% vs. 17.0%), stay (−0.8 days), and raised Care Transition Measure (+7.4 points); 30-day readmissions and function unchanged |
@@ -77,6 +85,8 @@ When older patients are scattered across general wards, hospitals adapt ACE proc
 ### Hospital Elder Life Program
 
 The **Hospital Elder Life Program (American Geriatrics Society [AGS] CoCare: HELP)** prevents delirium in older inpatients. Eligible patients are aged 70 years and older with at least one risk factor. A specialized nurse, Elder Life specialist, geriatrician, and trained volunteers or staff deliver six standardized protocols. Effectiveness across hospital, nursing home, and home settings correlates directly with protocol adherence.
+
+**Hospital Elder Life Program interventions by modifiable delirium risk**
 
 | Modifiable risk factor | Standardized HELP interventions |
 | --- | --- |
@@ -122,13 +132,15 @@ Because aides lead daily walks, **safety exclusions** define appropriate candida
 
 Three perioperative models target surgical older adults at complementary clinical and institutional levels (<a href="?chapter=14#book-table-14-4">Table 14-4</a>). They span bedside co-management, hospital-wide standards, and preoperative clinic optimization.
 
+**Perioperative geriatric care models, interventions, and clinical outcomes**
+
 | Perioperative model | Core intervention | Key outcomes |
 | --- | --- | --- |
 | **Orthogeriatric hip fracture co-management (AGS CoCare: Ortho)** | Daily co-management by geriatricians or trained clinicians with orthopedic surgeons | Faster surgery, shorter stay, fewer 30-day readmissions and complications, lower in-hospital mortality (RR 0.60) and long-term mortality (RR 0.83) |
 | **Geriatric Surgery Verification (American College of Surgeons [ACS] GSV)** | Hospital-wide surgical episode standards | Aligns care with patient goals, vulnerability screening, drug optimization, ICU goal review, and transitions |
 | **Duke Perioperative Optimization of Senior Health (POSH)** | Interdisciplinary preoperative clinic for high-risk elective surgery | Median stay 4 vs. 6 days; 7-day readmissions 2.8% vs. 9.9%; 30-day 7.8% vs. 18.3%; complications 0.9 vs. 1.4; home self-care 62.3% vs. 51.1% |
 
-<p class="section-sources">Sources: <a href="?chapter=14#p194">Hazzard p. 194–195</a>, <a href="?chapter=14#p197">p. 197–200</a>; Fox et al., 2012; Hung et al., 2013; Inouye et al., 1999; Hshieh et al., 2018; Hastings et al., 2023; Grigoryan et al., 2014; McDonald et al., 2018.</p>
+<p class="section-sources">Sources: <a href="?chapter=14#p194">Hazzard p. 194–195</a>, <a href="?chapter=14#p197">p. 197–200</a>; Fox et al. 2012; Hung et al. 2013; Inouye et al. 1999; Hshieh et al. 2018; Hastings et al. 2023; Grigoryan et al. 2014; McDonald et al. 2018.</p>
 
 ## Community-based models
 
@@ -168,6 +180,8 @@ Pooled capitated funding covers all medical and long-term care, allowing flexibl
 
 **Stopping Elderly Accidents, Death, and Injuries (STEADI)** is a three-step primary-care framework: screen, assess contributors, and intervene. A positive screen alone is not an intervention.
 
+**CDC STEADI fall prevention steps and clinical actions**
+
 | STEADI step | Core elements |
 | --- | --- |
 | **Screen** | Identify fall risk in primary care |
@@ -185,13 +199,15 @@ Pooled capitated funding covers all medical and long-term care, allowing flexibl
 
 In a cluster-RCT of 5,451 adults aged 70 years and older, the primary outcome was negative. First adjudicated serious fall injury did not fall (4.9 versus 5.3 per 100 person-years). The hazard ratio (HR) was 0.92 (95% confidence interval [CI] 0.80–1.06, P = 0.25). Self-reported fall injuries were modestly lower (HR 0.90).
 
-<p class="section-sources">Sources: <a href="?chapter=14#p196">Hazzard p. 196</a>, <a href="?chapter=14#p200">p. 200–202</a>; Harrison's 22e, Ch. 28, p. 181; Counsell et al., 2007; Bhasin et al., 2020.</p>
+<p class="section-sources">Sources: <a href="?chapter=14#p196">Hazzard p. 196</a>, <a href="?chapter=14#p200">p. 200–202</a>; Harrison's 22e, Ch. 28, p. 181; Counsell et al. 2007; Bhasin et al. 2020.</p>
 
 ## Home care and specialized outpatient models
 
 ### Distinguishing outpatient and home care models
 
 Community and home care models all target high-risk older adults. Separate them by who holds primary care, who visits, and clinical scope.
+
+**Home-based and outpatient geriatric care model structures**
 
 | Model | Primary care owner | Visit team and clinical scope |
 | --- | --- | --- |
@@ -233,6 +249,8 @@ Teams aim for a **first home visit within 24 to 72 hours** after discharge. They
 
 **CAPABLE** helps low-income community-dwelling older adults age in place. It resolves mismatches between personal capacity and home barriers. A three-member team aligns care around daily goals like showering or walking safely to the bathroom.
 
+**Interdisciplinary team roles in the CAPABLE home care program**
+
 | Team role | Focus in CAPABLE |
 | --- | --- |
 | **Occupational therapist (OT)** | Evaluates ADLs, instrumental ADLs (IADLs), and challenging tasks like bathing, dressing, and meal preparation |
@@ -256,13 +274,15 @@ Teams provide at least **one phone contact every 4 months**. One-year outcomes s
 - Unstable cardiac disease
 - Moderate-to-severe cognitive impairment
 
-<p class="section-sources">Sources: <a href="?chapter=14#p193">Hazzard p. 193</a>, <a href="?chapter=14#p196">p. 196</a>, <a href="?chapter=14#p200">p. 200–203</a>, <a href="?chapter=14#p205">p. 205</a>; Hazzard Ch. 17, pp. 238, 243; Boult et al., 2011; De Jonge et al., 2014; Levine et al., 2020; Edgar et al., 2024; Szanton et al., 2019; Reuben et al., 2019; Morey et al., 2018.</p>
+<p class="section-sources">Sources: <a href="?chapter=14#p193">Hazzard p. 193</a>, <a href="?chapter=14#p196">p. 196</a>, <a href="?chapter=14#p200">p. 200–203</a>, <a href="?chapter=14#p205">p. 205</a>; Hazzard Ch. 17, pp. 238, 243; Boult et al. 2011; De Jonge et al. 2014; Levine et al. 2020; Edgar et al. 2024; Szanton et al. 2019; Reuben et al. 2019; Morey et al. 2018.</p>
 
 ## Implementation, sustainability, and dissemination
 
 Launching a geriatric care model follows three structured steps. Leaders first match the model to a **local care problem** using a compelling patient story. That story should align with organizational culture and financing.
 
 Teams then measure baseline performance and benchmark externally using tools such as IHI benchmarks. Before launch, leaders secure executive support for a business plan and communication plan. Sustaining a launched program over years depends on six practices:
+
+**Key practices for sustaining geriatric care models long term**
 
 | Sustainability practice | Operational focus |
 | --- | --- |
@@ -417,27 +437,17 @@ Use <strong>MACE, ACE Consult Service, or ACE Tracker (with e-geriatrician)</str
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch09">Ham's chapter 9: Hospital Care</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Hazards of hospitalization</strong></p>
-<ul>
-<li>Hospitalization carries a <strong>≥30% risk of new activities of daily living disability</strong>; under half regain baseline function by 1 year. <span class="hams-cite">(Ham's p. 69)</span></li>
-<li>After age 60, <strong>10 days of bed rest</strong> causes muscle loss equal to a decade of aging. <span class="hams-cite">(Ham's p. 71)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Admission review and alcohol</strong></p>
-<ul>
-<li>Treat mild alcohol withdrawal (Clinical Institute Withdrawal Assessment for Alcohol, revised [CIWA-Ar] &lt;10) with carbamazepine or gabapentin, and moderate withdrawal (10–18) with <strong>symptom-triggered benzodiazepines</strong>. <span class="hams-cite">(Ham's p. 79)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Delirium and falls prevention programs</strong></p>
-<ul>
-<li>Only ~20% of hospital falls are preventable; <strong>alarms and restraints do not reduce falls</strong> and must not override mobility. <span class="hams-cite">(Ham's p. 75–77)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Skin, aspiration and infection</strong></p>
-<ul>
-<li>Reposition bed-bound patients every <strong>2 hours awake</strong> and 4 hours asleep; assess darker skin by palpation plus visualization. <span class="hams-cite">(Ham's p. 77–78)</span></li>
-<li>For <em>C. difficile</em>, wash with <strong>soap and water</strong> because alcohol hand rubs act poorly on spores. <span class="hams-cite">(Ham's p. 78)</span></li>
-<li>Because <strong>65% of patients</strong> with severe pneumococcal hospitalization missed vaccination during a stay 3–5 years prior, vaccinate before discharge. <span class="hams-cite">(Ham's p. 78)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Inpatient glycemic control</strong></p>
-<ul>
-<li>In noncritical older inpatients, target glucose <strong>140–180 mg/dL</strong> (American Diabetes Association) to avoid hypoglycemia. <span class="hams-cite">(Ham's p. 80–81)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Hospitalization ADL disability</td><td>Not specified</td><td><strong>≥30% risk of new activities of daily living disability</strong>; under half regain baseline function by 1 year (Ham's p. 69).</td></tr>
+<tr><td>Bed rest muscle loss</td><td>Not specified</td><td>After age 60, <strong>10 days of bed rest</strong> causes muscle loss equal to a decade of aging (Ham's p. 71).</td></tr>
+<tr><td>Alcohol withdrawal treatment</td><td>Not specified</td><td>Treat mild (Clinical Institute Withdrawal Assessment for Alcohol, revised [CIWA-Ar] &lt;10) with carbamazepine or gabapentin; moderate (10–18) with <strong>symptom-triggered benzodiazepines</strong> (Ham's p. 79).</td></tr>
+<tr><td>Hospital fall prevention</td><td>Not specified</td><td>Only ~20% of hospital falls are preventable; <strong>alarms and restraints do not reduce falls</strong> and must not override mobility (Ham's p. 75–77).</td></tr>
+<tr><td>Repositioning and skin assessment</td><td>Not specified</td><td>Reposition bed-bound patients every <strong>2 hours awake</strong> and 4 hours asleep; assess darker skin by palpation plus visualization (Ham's p. 77–78).</td></tr>
+<tr><td>C. difficile hand hygiene</td><td>Not specified</td><td>For <em>C. difficile</em>, wash with <strong>soap and water</strong> because alcohol hand rubs act poorly on spores (Ham's p. 78).</td></tr>
+<tr><td>Pre-discharge pneumococcal vaccination</td><td>Not specified</td><td><strong>65% of patients</strong> with severe pneumococcal hospitalization missed vaccination during a stay 3–5 years prior; vaccinate before discharge (Ham's p. 78).</td></tr>
+<tr><td>Noncritical inpatient glucose target</td><td>Not specified</td><td>In noncritical older inpatients, target glucose <strong>140–180 mg/dL</strong> to avoid hypoglycemia (Ham's p. 80–81).</td></tr>
+</tbody>
+</table>
 </div>

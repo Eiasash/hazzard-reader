@@ -21,6 +21,8 @@ True biological aging changes meet four strict criteria. Many clinical findings 
 
 Isolating pure aging requires screening out occult coronary atherosclerosis and systemic arterial hypertension. These are the two most common subclinical cardiovascular disorders. Investigators must also control for cohort and lifestyle confounders.
 
+**Confounders affecting cardiovascular aging research and interpretation**
+
 | Confounder | Effect or research requirement |
 | :--- | :--- |
 | Subclinical disorders | Screen out occult coronary atherosclerosis and hypertension |
@@ -66,6 +68,8 @@ Total body fat peaks between ages 60 and 75. Epicardial fat deposits along the r
 
 Diabetes and obesity worsen myocardial triglyceride accumulation. This accumulation promotes lipotoxicity, impaired relaxation, and lower exercise reserve. Rising catecholamines simultaneously uncouple β-adrenergic receptors from adenylyl cyclase. Meanwhile, renin-angiotensin-aldosterone system (RAAS) signaling promotes fibrosis and hypertrophy.
 
+**Cellular cardiac aging changes and their clinical consequences**
+
 | Tissue or pathway | Key aging change | Clinical consequence |
 | :--- | :--- | :--- |
 | Sinoatrial node | 75%–90% pacemaker loss, fat replacement | Sick sinus risk, drug sensitivity |
@@ -92,6 +96,8 @@ Mild thickening affects both the ventricular septum and LV free wall. Relative w
 Valve leaflets thicken along closure margins from collagen degeneration, lipid deposition, and dystrophic calcium. All four valve annuli dilate with age, especially the semilunar valves. By age 80, **90%** of healthy adults show multivalvular regurgitation, earliest and greatest at the aortic valve.
 
 Normal aging regurgitation is always trivial or mild, central, and paired with age-normal leaflets. By contrast, isolated severe aortic regurgitation is disease driven primarily by age and idiopathic annular dilation. Statins fail to slow calcific aortic stenosis, and gross mitral annular calcification (MAC) also indicates disease. Gross MAC predisposes to AV block, bundle-branch block, and modest mitral regurgitation rather than stenosis.
+
+**Valvular heart findings distinguishing normal aging from disease**
 
 | Valvular finding | Key feature or threshold | Aging versus disease |
 | :--- | :--- | :--- |
@@ -142,6 +148,8 @@ Resting global LVEF stays normal, though contraction and relaxation grow asynchr
 
 In the right ventricle, higher pulmonary vascular stiffness lowers mass and relaxation. Longitudinal function drops, measured by tricuspid annular plane systolic excursion (TAPSE). Meanwhile, right ventricular ejection fraction (EF) and size remain preserved.
 
+**Comparison of Parameter, Normal cardiovascular aging, Pathologic (never normal aging)**
+
 | Parameter | Normal cardiovascular aging | Pathologic (never normal aging) |
 | :--- | :--- | :--- |
 | Resting LV systolic function | Preserved global LVEF, asynchronous relaxation | Regional wall-motion abnormalities |
@@ -159,7 +167,7 @@ Depleted reserve (**homeostenosis**) magnifies mortality after acute MI or hyper
 
 Older adults require higher doses of atropine, dobutamine, and β-adrenergic agonists. Conversely, conduction degeneration heightens vulnerability to drug-induced bradycardia and AV block. Combined myocardial and arterial stiffness drives >10% heart failure prevalence in older adults. Heart failure with preserved ejection fraction (HFpEF) is the predominant phenotype.
 
-<p class="section-sources">Sources: <a href="?chapter=73#p1121">Hazzard pp. 1121–1125</a>; <a href="?chapter=27#p375">Hazzard Ch. 27 p. 375</a>; Harrison 22e pp. 1882, 1918–1919; <a href="https://pubmed.ncbi.nlm.nih.gov/40617625/">Nagueh et al., ASE 2025 Update</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=73#p1121">Hazzard pp. 1121–1125</a>; <a href="?chapter=27#p375">Hazzard Ch. 27 p. 375</a>; Harrison 22e pp. 1882, 1918–1919; <a href="https://pubmed.ncbi.nlm.nih.gov/40617625/">Nagueh et al. ASE 2025 Update</a>.</p>
 
 ## Cardiovascular response during exercise
 
@@ -181,6 +189,8 @@ Four central and peripheral shifts reinforce this drop. Once elevated afterload 
 ![Figure 73-6: Central and peripheral mechanisms driving the decline in peak oxygen uptake with healthy aging (p. 1126)](hazzard8e_ch73_figure-73-6_p1126.webp)
 
 Stress testing for **coronary heart disease (CHD)** requires age-aware interpretation. A flat exercise LVEF in older men can be normal. A mild LVEF drop in older women can also be normal. However, new regional wall-motion abnormalities are always abnormal.
+
+**Cardiovascular response during exercise: Fick determinant vs Younger adults (<40 years)**
 
 | Fick determinant | Younger adults (<40 years) | Older adults (>60 years) |
 | :--- | :--- | :--- |
@@ -257,13 +267,15 @@ Intensive aerobic training lowers PWV, which correlates inversely with `VO₂max
 
 Cardiovascular aging lowers the threshold for overt disorders even when some findings merely simulate pathology. Clinicians must separate benign age-related changes from true disease.
 
+**Classifying cardiovascular findings across aging and true disease**
+
 | Category | Representative cardiovascular findings |
 | :--- | :--- |
 | Normal aging or epiphenomena | Smaller LV cavity, trivial-to-mild regurgitation, delayed relaxation, SA node loss |
 | Simulates pathology | Aortic sclerosis, sigmoid septum, flat exercise LVEF in older men |
 | True disease process | Coronary atheroma, calcific aortic stenosis, severe aortic regurgitation, gross MAC, cardiac amyloid, regional wall-motion or restrictive abnormalities |
 
-<p class="section-sources">Sources: <a href="?chapter=73#p1129">Hazzard pp. 1129–1132</a>; Harrison 22e pp. 3873–3875; <a href="https://pubmed.ncbi.nlm.nih.gov/21669961/">Hartog et al., BENEFICIAL Trial (2011)</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=73#p1129">Hazzard pp. 1129–1132</a>; Harrison 22e pp. 3873–3875; <a href="https://pubmed.ncbi.nlm.nih.gov/21669961/">Hartog et al. BENEFICIAL Trial (2011)</a>.</p>
 
 ## Book quirks
 
@@ -276,42 +288,44 @@ Cardiovascular aging lowers the threshold for overt disorders even when some fin
 
 ### What the exam asked
 
-- **2026:** Diffuse interstitial myocardial fibrosis (~doubling on MRI) is normal aging. Focal post-infarction scars are pathology.
-- **2025:** Normal aging increases LV stiffness and slows diastolic relaxation. Resting HR and global resting LVEF stay preserved.
-- **2024:** Left atrial (LA) dilation and a smaller LV cavity reflect aging. Shorter long axis, sigmoid septum, and dilated rightward aorta do too.
-- **2023:** Myocardial amyloidosis causes exertional dyspnea and edema in older adults. Systemic senile amyloidosis is now wild-type transthyretin amyloid cardiomyopathy (ATTRwt-CM).
-- **2022, 2021:** Trivial-to-mild central valvular regurgitation (including mitral) reflects annular dilation. It affects 90% of healthy adults by age 80.
-- **2020:** Coronary atheroma is always pathology. Diffuse myocardial fibrosis, mild wall thickening, valvular calcification, and coronary dilation reflect aging.
+- **2026:** Diffuse interstitial myocardial fibrosis reflects normal aging; focal post-infarction scars are pathology. Largest hypertrophied cardiomyocytes are most stress-vulnerable.
+- **2025:** Left ventricular (LV) stiffness rises and diastolic relaxation slows. PR, QRS, and QT intervals prolong and aortic impedance rises; valvular stenosis is disease.
+- **2024:** Left atrial (LA) dilation, leftward electrocardiogram (ECG) axis shift, smaller LV cavity, shorter long axis, and rightward dilated aorta reflect aging; LV mass stays stable, atrial septum thickens.
+- **2023:** Senile cardiac amyloidosis and myocardial fibrosis impair diastolic filling, causing exertional dyspnea and leg edema.
+- **2022, 2021:** Trivial-to-mild central valvular regurgitation (including mitral) reflects annular dilation; pulse pressure widens.
+- **2020:** Coronary atheroma is always pathology; coronary dilation, Mönckeberg medial calcification, valve calcification/fat, and conduction fibrosis reflect aging.
 
-### Must-know thresholds and rules
+### Key thresholds and rules
 
-Resting global LVEF, resting heart rate (HR), and peak arteriovenous oxygen (`A-V O₂`) extraction stay preserved. By contrast, **regional wall-motion abnormalities** (unexpected in 0.4% women and 0.5% men) always indicate disease. Pseudonormal or restrictive filling and frank LA dilation before age 70 are also pathologic. Isolated severe aortic regurgitation and calcific aortic stenosis represent disease too.
-
-Systemic senile amyloidosis is now **ATTRwt-CM**. Technetium-99m bone scintigraphy diagnoses it after serum free light chains and immunofixation exclude light-chain amyloidosis. Disease-modifying therapies are tafamidis, acoramidis, and vutrisiran. Statins do not slow calcific aortic stenosis, and alagebrium failed in the 36-week BENEFICIAL trial.
-
-| Cellular or structural parameter | Normal aging benchmark | Clinical threshold or trap |
+| Measure | Value | Page / Asked |
 | :--- | :--- | :--- |
-| Cardiomyocyte turnover and count | Falls up to 50%, renewal 1% to 0.45%/year (ages 25–75) | Lipofuscin up to 10%, ~1,000 mitochondria/cell |
-| Sinoatrial (SA) pacemaker cells | Lose 75% to 90% by age 70 (replaced by fat) | Atrioventricular (AV) node shows modest loss and fibrosis |
-| Sarcoplasmic reticulum (SR) calcium | 10- to 20-fold release, 90% cycles via SR young | Rodent SR reuptake falls ~50%, lower human SERCA |
-| Senile cardiac amyloid | Over 90% of hearts past age 90 (rare under 60) | Pathologic infiltration drives heart failure (>10% older prevalence) |
-| Sigmoid basal septum | Mild age or hypertensive thickening | Mimics hypertrophic cardiomyopathy (≥15 mm men, ≥13 mm women) |
-| Aortic valve sclerosis | Jet <2.5 m/s, peak gradient <25 mm Hg | Associated with 1.5-fold cardiovascular mortality |
-| Mitral annular calcification (MAC) | Microscopic calcium is age-related | Gross MAC in 40% women >90 years (4:1 female), AV block |
-| Patent foramen ovale (PFO) and calcium triad | PFO drops ~35% (<30 years) to 20% (age 80) | Larger PFO keeps stroke risk, coronary calcium specificity falls >75 years |
+| Myocardial interstitial collagen | Approximately doubles on magnetic resonance imaging (MRI) (some studies mixed) | [p. 1117](?chapter=73#p1117) · 2026, 2023 |
+| Sinoatrial (SA) node pacemaker cells | 75% lost (Table 73-1) to 90% by age 70, fat-replaced; atrioventricular (AV) node shows modest loss and fibrosis | [p. 1116](?chapter=73#p1116), [p. 1117](?chapter=73#p1117) · 2026 |
+| Cardiomyocyte count | May fall 50% across lifespan; surviving cells enlarge heterogeneously | [p. 1116](?chapter=73#p1116) · 2026 |
+| Sarcoplasmic reticulum (SR) Ca²⁺ | 10- to 20-fold release; 90% cycles via SR young; reuptake falls almost 50% in old rodents (lower human Ca²⁺-ATPase) | [p. 1117](?chapter=73#p1117) · 2026 |
+| LA enlargement | Increases ages 30–70; frank dilation <70 years may reflect disease, >70 years may reflect aging | [p. 1118](?chapter=73#p1118) · 2024 |
+| Senile cardiac amyloid | >90% of hearts >90 years (uncommon <60 years); heavy infiltration causes heart failure (HF) | [p. 1117](?chapter=73#p1117) · 2023 |
+| Physiologic valvular regurgitation | 90% of apparently healthy adults by age 80 (aortic earliest, greatest); trivial or mild, central, age-normal leaflets | [p. 1120](?chapter=73#p1120) · 2022, 2021 |
+| Myocyte lipofuscin | Up to 10% of very old myocyte volume | [p. 1116](?chapter=73#p1116) |
+| Body and epicardial fat | Total fat peaks ages 60–75; right ventricular (RV)/AV-groove fat mimics pericardial effusion | [p. 1117](?chapter=73#p1117), [p. 1118](?chapter=73#p1118) |
+| Sigmoid basal septum | May reflect hypertension; confounds hypertrophic cardiomyopathy | [p. 1119](?chapter=73#p1119) |
+| Aortic valve sclerosis | 26% in Cardiovascular Health Study (CHS); 1.5-fold cardiovascular mortality (no significant obstruction) | [p. 1119](?chapter=73#p1119) |
+| Calcific aortic stenosis and severe aortic regurgitation (AR) | Statins do not slow stenosis; age is strongest risk for isolated severe AR (both disease) | [p. 1119](?chapter=73#p1119), [p. 1120](?chapter=73#p1120) |
+| Gross mitral annular calcification (MAC) | Up to 40% of women >90 years (4:1 female); disease linked to AV/bundle-branch block, modest mitral regurgitation | [p. 1119](?chapter=73#p1119) |
+| Patent foramen ovale (PFO) | ~35% (<30 years) to 20% (age 80); larger size keeps stroke risk >55 years | [p. 1120](?chapter=73#p1120) |
+| Coronary calcium-score specificity | May fall >75 years (senile calcification triad: aortic cusps, mitral annulus, coronaries) | [p. 1120](?chapter=73#p1120) |
+| Resting heart rate (HR) and LV ejection fraction (LVEF) | Unchanged in health; flat (men) or mildly lower (women) exercise LVEF can be normal | [p. 1121](?chapter=73#p1121), [p. 1123](?chapter=73#p1123), [p. 1127](?chapter=73#p1127) |
+| Max and intrinsic HR | Max HR 208 − (0.7 × age) beats/min; intrinsic falls 5–6 beats/min/decade (nears resting by age 80) | [p. 1121](?chapter=73#p1121) |
+| Sympathomimetic HR surge | +25 beats/min in young males vs ≤10 beats/min older | [p. 1122](?chapter=73#p1122) |
+| Benign ectopy (screened healthy) | Atrial premature beats up to 88% (24 hours, no 10-year risk); exercise ventricular ectopy >50% (>80 years) | [p. 1122](?chapter=73#p1122) |
+| Diastolic filling and fourth heart sound (S4) | Delayed relaxation and S4 (>75 years) can be normal; pseudonormal or restrictive is disease | [p. 1123](?chapter=73#p1123) |
+| Diastolic lifestyle modification | Caloric restriction (5 years) aids diastole; weight loss cuts filling pressure ~20%; ≤2 years training aids middle-aged stiffness | [p. 1123](?chapter=73#p1123) |
+| Wall-motion abnormalities | Always abnormal (unexpected in 0.4% women, 0.5% men without coronary heart disease in CHS) | [p. 1124](?chapter=73#p1124) |
+| HF prevalence | >10% in older adults; HF with preserved ejection fraction (HFpEF) predominates | [p. 1125](?chapter=73#p1125) |
+| Maximal oxygen consumption (VO₂max) | Falls ~3%–8%/decade (3%–6% to age 40, >20% >70 years; ~40% ages 20–76) | [p. 1125](?chapter=73#p1125) |
 
-| Physiology, exercise, or vascular metric | Younger or resting benchmark | Older or exercise benchmark |
-| :--- | :--- | :--- |
-| Maximum HR and intrinsic HR | Peak HR 178 beats/min (<40 years) | `208 − (0.7 × age)`, intrinsic falls 5–6 beats/min/decade |
-| Sympathomimetic HR surge | +25 beats/min in young men | ≤10 beats/min in older adults |
-| Electrocardiogram (ECG), ectopy, gallop | Normal PR, QRS, QT, no gallop | PR/QRS/QT lengthen, atrial premature beats 88%, exercise premature beats >50% (>80 years), fourth heart sound >75 years |
-| Maximal oxygen consumption (`VO₂max`) | Falls 3%–6%/decade up to age 40 (3%–8% overall) | >20%/decade past age 70 (~40% total ages 20–76) |
-| Peak Fick hemodynamics | Stroke volume 52, end-diastolic volume 67 mL/m², EF 78% | Stroke volume 39 mL/m² (≥60 years), end-diastolic volume 56 mL/m², EF 71% |
-| `A-V O₂` extraction and training | Rest 5.5 to peak 13.5 vol% | Rest 6.7 to peak 13.4 vol%, training raises `VO₂max` ≥15% |
-| Vascular stiffness and blood pressure | Young aorta stores 50% of stroke volume | Pulse-wave velocity 2× and augmentation index 4× (ages 20–80) |
-| Diastolic load and body fat | Mitral `e'` velocity relatively load-independent | Fat peaks ages 60–75, 5 years caloric restriction aids diastole, weight loss cuts filling pressure ~20% |
 
-<p class="section-sources">Sources: <a href="?chapter=73#p1116">Hazzard pp. 1116–1131</a>; Harrison 22e pp. 1882, 1918–1919, 2002, 2020–2026, 2038–2039; <a href="https://pubmed.ncbi.nlm.nih.gov/36697326/">ACC Cardiac Amyloidosis Consensus (2023)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/30145929/">ATTR-ACT (2018)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40617625/">Nagueh et al., ASE 2025 Update</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/21669961/">BENEFICIAL Trial (2011)</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=73#p1116">Hazzard pp. 1116–1131</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9cd512aa5d4da9861ca5104a,mcq-f6a934085589d01c76d9730c,mcq-16df878cdfb1631a3395a00d,mcq-d852902c476364b525be2fb0,mcq-f121837cfb50e262575eef98,mcq-658204486ccbe771d799fa34,mcq-5eb797ed9d3cec22b634c30d">Asked 7x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context

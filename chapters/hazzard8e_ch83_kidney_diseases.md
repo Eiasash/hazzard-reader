@@ -19,8 +19,6 @@ Mark Unruh, Nitin Budhwar
 
 #### Key Clinical Points
 
-*Printed location: points 1–3 on [p1277](?chapter=83#p1277), points 4–8 on [p1278](?chapter=83#p1278).*
-
 1. In patients with CKD, management of elevated blood pressure and avoidance of nephrotoxins can delay progression to ESKD.
 2. Complications of CKD include iron-deficient anemia and secondary hyperparathyroidism.
 3. Proteinuria in the absence of hematuria is a sign of kidney damage, is a risk factor for progression of CKD to ESKD, and requires evaluation.
@@ -146,13 +144,13 @@ Etiologies of AKI can be categorized into prerenal, postrenal (obstructive), and
 
 ![Table 83-1](hazzard8e_ch83_table83-1_p1281.webp)
 
-> *Table 83-1 reproduced as a page image (printed p. 1281) — the grid did not extract reliably as text for this fast build.*
+> *Table 83-1 (p. 1281).*
 
 <a id="p1282"></a>**[p. 1282]**
 
 ![Table 83-1 continued](hazzard8e_ch83_table83-1_p1282.webp)
 
-> *Table 83-1 (continued) reproduced as a page image (printed p. 1282) — the grid did not extract reliably as text for this fast build.*
+> *Table 83-1 (continued) (p. 1282).*
 
 intravascular volume depletion due to fluid loss with decreased total body volume (ie, diarrhea, vomiting, and active bleeding) or low intravascular oncotic pressure (hypoalbuminemia secondary to nephrotic syndrome [NS], liver dysfunction, or malnutrition). Decreased cardiac output can also lead to a prerenal state even if the patient has peripheral and pulmonary edema. Patients with preexisting renal vascular disease are also at increased risk for prerenal AKI with milder degree of hypovolemia or hypotension.
 
@@ -200,7 +198,7 @@ Some GN conditions have a second peak in the geriatric population such as small-
 
 ![Table 83-2](hazzard8e_ch83_table83-2_p1284.webp)
 
-> *Table 83-2 reproduced as a page image (printed p. 1284) — the grid did not extract reliably as text for this fast build.*
+> *Table 83-2 (p. 1284).*
 
 ANCA, antineutrophil cytoplasmic antibodies; GBM, glomerular basement membrane. _Modified with permission from Massry SG, Glassock RJ. Textbook of Nephrology, 4th ed. Baltimore, MD: Williams and Wilkins; 2000._
 
@@ -374,7 +372,7 @@ Atherosclerosis accounts for almost 90% of cases in the geriatric population, wi
 
 ![Table 83-3](hazzard8e_ch83_table83-3_p1288.webp)
 
-> *Table 83-3 reproduced as a page image (printed p. 1288) — the grid did not extract reliably as text for this fast build.*
+> *Table 83-3 (p. 1288).*
 
 _Modified with permission from Greco BA, Breyer JA. The natural history of renal artery stenosis: who should be evaluated for suspected ischemic nephropathy? Semin Nephrol. 1996;16(1):2–11._
 

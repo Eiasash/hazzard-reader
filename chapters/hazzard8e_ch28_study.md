@@ -8,6 +8,8 @@ Older adults are markedly more sensitive to anesthetics, opioids, and neuromuscu
 
 Population aging increases the number of older adults needing invasive and minimally invasive procedures. Safe care starts with individualized risk stratification and shared decisions among geriatricians, anesthesiologists, and surgeons. No single anesthetic modality lowers mortality or delirium. Base selection on medical history, surgical risks, and patient preferences.
 
+**Comparison of anesthetic techniques, agents, and clinical roles**
+
 | Technique | Agents and airway | Clinical role |
 | --- | --- | --- |
 | General anesthesia (GA) | Inhalational agents (isoflurane, sevoflurane, desflurane, nitrous oxide, xenon), total intravenous anesthesia (TIVA, such as propofol plus opioid), or balanced combinations; endotracheal tube or laryngeal mask airway | Reversible unconsciousness, amnesia, analgesia, and muscle relaxation; maintenance pairs weak-analgesic volatile agents with short-acting opioids (fentanyl, sufentanil, alfentanil) and neuromuscular blocking agents (NMBAs) |
@@ -52,6 +54,8 @@ Actively warm patients to maintain normothermia. When low BP occurs, evaluate fi
 
 Impaired initial distribution raises hypnotic sensitivity in older adults. Declining hepatic blood flow also slows clearance of hepatically extracted drugs. Give induction agents in **reduced, slow increments**. Wait to observe delayed hemodynamic drops before redosing, as summarized below.
 
+**Intravenous anesthetic agents, primary roles, and key precautions**
+
 | Agent | Class and primary role | Key adverse effects and precautions |
 | --- | --- | --- |
 | Propofol | Phenol derivative; fast induction, maintenance, antiemetic | Causes hypotension and injection pain |
@@ -64,6 +68,8 @@ Impaired initial distribution raises hypnotic sensitivity in older adults. Decli
 ### Intravenous opioids
 
 Older adults have heightened CNS sensitivity to all opioids. **Reduce opioid dosing by 50%** at age ≥80 years. Titrate carefully to effect or use an ultra-short-acting remifentanil infusion. Keep naloxone available to reverse respiratory depression, with key distinctions below.
+
+**Perioperative opioids, pharmacologic profiles, and adverse effect precautions**
 
 | Opioid | Pharmacologic profile | Key adverse effects and precautions |
 | --- | --- | --- |
@@ -85,7 +91,7 @@ Pancuronium is a long-acting nondepolarizer excreted **30% to 70%** unchanged in
 
 Rocuronium and vecuronium are intermediate-acting steroidal nondepolarizers reversed by neostigmine or sugammadex. Sugammadex reverses steroidal agents, not benzylisoquinoliniums. Succinylcholine is a short-acting depolarizer given IV or intramuscularly. Use it for rapid sequence induction, ECT, and breaking laryngospasm.
 
-<p class="section-sources">Sources: <a href="?chapter=28#p385">Hazzard 8e p385–387</a> (<a href="?chapter=28#book-table-28-1">Table 28-1</a>); <a href="https://pubmed.ncbi.nlm.nih.gov/36520073/">Thilen et al., Anesthesiology 2023</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=28#p385">Hazzard 8e p385–387</a> (<a href="?chapter=28#book-table-28-1">Table 28-1</a>); <a href="https://pubmed.ncbi.nlm.nih.gov/36520073/">Thilen et al. Anesthesiology 2023</a>.</p>
 
 ## Regional anesthesia, anticoagulation, and monitored sedation
 
@@ -111,11 +117,13 @@ Minor procedures include colonoscopy, transesophageal echocardiography (TEE), an
 
 Match airway management to procedure length and patient tolerance. Prefer GA when patients cannot cooperate, prefer not to stay awake, or require lengthy procedures.
 
-<p class="section-sources">Sources: <a href="?chapter=28#p384">Hazzard 8e p384</a>, <a href="?chapter=28#p388">p388–389</a>; Neuman et al., JAMA Surg 2014; Neuman et al., N Engl J Med 2021; Vail et al., Anesthesiology 2024; Li et al., JAMA 2022; ASA Geriatric Practice Advisory 2025; <a href="https://doi.org/10.1136/rapm-2024-105766">Kopp et al., Reg Anesth Pain Med 2026</a> (ASRA 5th ed.); Harrison 22e: p98, p1951.</p>
+<p class="section-sources">Sources: <a href="?chapter=28#p384">Hazzard 8e p384</a>, <a href="?chapter=28#p388">p388–389</a>; Neuman et al. JAMA Surg 2014; Neuman et al. N Engl J Med 2021; Vail et al. Anesthesiology 2024; Li et al. JAMA 2022; ASA Geriatric Practice Advisory 2025; <a href="https://doi.org/10.1136/rapm-2024-105766">Kopp et al. Reg Anesth Pain Med 2026</a> (ASRA 5th ed.); Harrison 22e: p98, p1951.</p>
 
 ## Perioperative neurocognitive disorders, delirium, and cognitive dysfunction
 
 Cognitive morbidity is the most common postoperative complication in older adults, with overlapping incidences shown below. **Perioperative neurocognitive disorders (PND)** were established in 2018 to align with DSM-5. This Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition framework defines four categories.
+
+**Approximate incidence of common postoperative complications**
 
 | Postoperative complication | Approximate incidence |
 | --- | --- |
@@ -128,6 +136,8 @@ Cognitive morbidity is the most common postoperative complication in older adult
 | Stroke | 0.3%–1% |
 | Acute renal failure | 0.4%–0.6% |
 | Pulmonary embolism (PE) | 0.2%–0.5% |
+
+**Perioperative neurocognitive disorder categories, timing, and clinical definitions**
 
 | PND category | Timing and clinical definition |
 | --- | --- |
@@ -171,12 +181,16 @@ Sevoflurane without surgery (59 volunteers, 40–80 years) never raised tau, neu
 
 No drug prevents POD across the **four major guidelines**. These panels are the American Geriatrics Society (AGS) 2015 and European Society of Anesthesiologists (ESA) 2017. They also include the ASA Brain Health Initiative 2018 and Sixth Perioperative Quality Initiative (POQI) 2020. Their consensus, divergences, and medication precautions appear below.
 
+**Guideline panel consensus on postoperative delirium prevention interventions**
+
 | Intervention | Panel consensus | Divergences or specifics |
 | --- | --- | --- |
 | Preoperative cognitive screening | Recommended by all four panels | Universal consensus |
 | Multicomponent nonpharmacologic care | Recommended by AGS, ESA, Sixth POQI (ASA: not applicable) | Orientation, early return of dentures and sensory aids, mobilization, sleep-wake preservation, pain control, early catheter removal, hydration, nutrition, staff education |
 | Medication avoidance | AGS and Sixth POQI avoid AGS Beers Criteria drugs | ESA recommends judicious benzodiazepine use |
 | Intraoperative strategies | Panels diverge | Processed EEG: recommended (AGS, ESA, ASA) vs unable to recommend (POQI); regional anesthesia: consider (AGS) vs unable to recommend (ASA, POQI); cerebral perfusion: recommended (ESA, ASA) |
+
+**Geriatric perioperative medication thresholds, precautions, and avoided drugs**
 
 | Category or drug | Recommended or threshold | Geriatric precautions and avoided drugs |
 | --- | --- | --- |
@@ -186,7 +200,7 @@ No drug prevents POD across the **four major guidelines**. These panels are the 
 
 > Current practice (not the book): Table 28-4 omits a route for haloperidol. Intravenous or high doses raise corrected QT (QTc) prolongation and torsades de pointes risk, so monitor ECG continuously.
 
-<p class="section-sources">Sources: <a href="?chapter=28#p389">Hazzard 8e p389–392</a> (<a href="?chapter=28#book-table-28-2">Table 28-2</a>, <a href="?chapter=28#book-table-28-3">Table 28-3</a>, <a href="?chapter=28#book-table-28-4">Table 28-4</a>); Evered et al., Br J Anaesth 2018; <a href="https://pubmed.ncbi.nlm.nih.gov/30721296/">Wildes et al., JAMA 2019</a>; Inouye et al., 2016; AGS Beers Criteria 2023; Harrison 22e: p98, p182, p488.</p>
+<p class="section-sources">Sources: <a href="?chapter=28#p389">Hazzard 8e p389–392</a> (<a href="?chapter=28#book-table-28-2">Table 28-2</a>, <a href="?chapter=28#book-table-28-3">Table 28-3</a>, <a href="?chapter=28#book-table-28-4">Table 28-4</a>); Evered et al. Br J Anaesth 2018; <a href="https://pubmed.ncbi.nlm.nih.gov/30721296/">Wildes et al. JAMA 2019</a>; Inouye et al. 2016; AGS Beers Criteria 2023; Harrison 22e: p98, p182, p488.</p>
 
 ## Cardiac procedures common to older adults
 

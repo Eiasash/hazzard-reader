@@ -72,7 +72,7 @@ Depending on the place of acquisition, pneumonia is classified as either CAP or 
 
 **Table 105-1 — Specific risk factors for hospital-acquired pneumonia**
 
-> *Table 105-1 reproduced as a page image (printed p. 1681) — the grid did not extract reliably as text for this fast build.*
+> *Table 105-1 (p. 1681).*
 
 <a id="p1682"></a>**[p. 1682]**
 
@@ -90,7 +90,7 @@ Colonization of the oropharynx may favor pneumonia due to unusual microorganisms
 
 **Table 105-2 — Risk factors for infection by less common pathogens**
 
-> *Table 105-2 reproduced as a page image (printed p. 1682) — the grid did not extract reliably as text for this fast build.*
+> *Table 105-2 (p. 1682).*
 
 <a id="p1683"></a>**[p. 1683]**
 
@@ -110,7 +110,7 @@ Viral etiologies are increasingly recognized with wider utilization of PCR-based
 
 **Table 105-3 — Clinical and epidemiologic conditions related to specific pathogens**
 
-> *Table 105-3 reproduced as a page image (printed p. 1683) — the grid did not extract reliably as text for this fast build.*
+> *Table 105-3 (p. 1683).*
 
 COPD, chronic obstructive pulmonary disease.
 
@@ -178,7 +178,7 @@ predicting hospital mortality and/or the need for mechanical ventilation or inot
 
 **Table 105-4 — Prognostic scales: CURB-65**
 
-> *Table 105-4 reproduced as a page image (printed p. 1686) — the grid did not extract reliably as text for this fast build.*
+> *Table 105-4 (p. 1686).*
 
 The detection of frailty and vulnerability by screening scales, such as Identification of Seniors at Risk (ISAR) or Triage Risk Screening Tool (TRST), or comprehensive geriatric assessment is particularly valuable to predict short-term adverse outcomes and decision making about diagnostic and therapeutic procedures and the most appropriate site of care.
 
@@ -186,7 +186,7 @@ The detection of frailty and vulnerability by screening scales, such as Identifi
 
 **Table 105-5 — Prognostic scales: severity of community-acquired pneumonia (SCAP)**
 
-> *Table 105-5 reproduced as a page image (printed p. 1686) — the grid did not extract reliably as text for this fast build.*
+> *Table 105-5 (p. 1686).*
 
 There are other independent and dynamic factors that influence prognosis regarding the infection itself and
 
@@ -198,7 +198,7 @@ the systemic inflammatory response. Therefore, the probability of bacteremia, th
 
 **Table 105-6 — Prognostic scales: SMART-COP**
 
-> *Table 105-6 reproduced as a page image (printed p. 1687) — the grid did not extract reliably as text for this fast build.*
+> *Table 105-6 (p. 1687).*
 
 ## Site Of Care
 
@@ -208,7 +208,7 @@ Clinical guidelines recommend the use of prognostic scales, mainly PSI and CURB-
 
 **Table 105-7 — Prognostic scales: ATS/IDSA**
 
-> *Table 105-7 reproduced as a page image (printed p. 1687) — the grid did not extract reliably as text for this fast build.*
+> *Table 105-7 (p. 1687).*
 
 ## Alternatives To Conventional Hospitalization
 
@@ -234,13 +234,13 @@ monitoring of clinical, functional, and cognitive areas and interventions to res
 
 **Table 105-8 — Treatment of community-acquired pneumonia in older adults**
 
-> *Table 105-8 reproduced as a page image (printed p. 1688) — the grid did not extract reliably as text for this fast build.*
+> *Table 105-8 (p. 1688).*
 
 ![Table 105-9](hazzard8e_ch105_table105-9_p1688.webp)
 
 **Table 105-9 — Directed antibiotic treatment in pneumonia for specific pathogens**
 
-> *Table 105-9 reproduced as a page image (printed p. 1688) — the grid did not extract reliably as text for this fast build.*
+> *Table 105-9 (p. 1688).*
 
 > Current practice (not the book): for ESBL-producing Enterobacterales outside the urinary tract a carbapenem is preferred (ertapenem, meropenem or imipenem; meropenem or imipenem in critical illness or hypoalbuminemia), and piperacillin-tazobactam and cefepime are not suggested even when the isolate tests susceptible; for P. aeruginosa that tests susceptible, a non-carbapenem β-lactam (aztreonam, cefepime, ceftazidime or piperacillin-tazobactam) or a fluoroquinolone is favoured over a carbapenem, and in bacteremia most recent observational studies find one active β-lactam as efficacious as a combination (Harrison 22e, p1309) — [IDSA guidance on antimicrobial-resistant gram-negative infections, 2026](https://www.idsociety.org/practice-guideline/amr-guidance/).
 
@@ -248,7 +248,7 @@ monitoring of clinical, functional, and cognitive areas and interventions to res
 
 **Table 105-10 — Empirical antibiotic treatment for hospital-acquired pneumonia (HAP)**
 
-> *Table 105-10 reproduced as a page image (printed p. 1688) — the grid did not extract reliably as text for this fast build.*
+> *Table 105-10 (p. 1688).*
 
 In moderate-severe frailty, the invasive diagnostic and therapeutic procedures depend on individual goals and the site of care. Furthermore, these patients usually have severe
 
@@ -260,7 +260,7 @@ comorbidity and polypharmacy, making them more vulnerable to the occurrence of a
 
 **Table 105-11 — Dosage of the main antibiotics used in pneumonia**
 
-> *Table 105-11 reproduced as a page image (printed p. 1689) — the grid did not extract reliably as text for this fast build.*
+> *Table 105-11 (p. 1689).*
 
 IM, intramuscular; IV, intravenous; PO, oral.
 
@@ -436,11 +436,11 @@ Treatment is usually based on the administration of isoniazid for 9 months, unle
 
 **Table 105-12 — Treatment of pulmonary tuberculosis**
 
-> *Table 105-12 reproduced as a page image (printed p. 1695) — the grid did not extract reliably as text for this fast build.*
+> *Table 105-12 (p. 1695).*
 
 > **[sic]** Printed table discrepancies: the continuation-phase header prints “(6 MONTHS)” whereas p1694 text gives at least 4 additional months (6 months total); pyrazinamide weight bands print “40–55 kg” and “46–75 kg” (overlapping 46–55 kg) and ethambutol starts at “50–55 kg” (footnote 1 uses 40–55 kg and 56–75 kg); and the rifampin comment prints “two non-nucleoside reverse transcriptase inhibitors with efavirenz or raltegravir” (efavirenz is itself an NNRTI; nucleoside reverse transcriptase inhibitors are meant).
 
-**Table 105-12 footnotes** (transcribed from the printed page — small print in the image):
+**Table 105-12 footnotes:**
 
 - (1) Patients with noncavitated pulmonary tuberculosis, caused by a susceptible strain, if they do not have HIV infection, can receive treatment in both phases for 3 days a week under direct observation. In this case, isoniazid is used at a dose of 15 mg/kg (usually 900 mg); rifampin 10 mg/kg (usually 600 mg); pyrazinamide 1500 mg for patients 40–55 kg, 2500 for patients 56–75 kg, and 3000 for patients with 76–90 kg; and ethambutol 1200 mg for patients 40–55 kg, 2000 mg for patients 56–75 kg, and 2400 mg for patients 76–90 kg.
 - (2) Patients with a positive sputum culture at month 2 (10% of cases) and cavitated lesions on the initial chest x-ray have a high risk of recurrence. In these cases, it is advisable to prolong the treatment with isoniazid and rifampin for up to 9 months. In the presence of only one criterion (cavitation or positive sputum at month 2), it is advisable to prolong treatment in patients with diabetes, HIV infection, immunosuppression, extensive lung disease, silicosis, or smokers.

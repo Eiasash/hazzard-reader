@@ -25,6 +25,8 @@ Acute LBP lasts under 4 weeks, while subacute LBP lasts 4 to 12 weeks. Chronic L
 
 Make this diagnosis only after excluding infection, malignancy, compression fractures, and spinal stenosis. Older adults often have overlapping trochanteric bursitis, hip osteoarthritis, multilevel lumbar spondylosis, and spinal stenosis. Pinpointing the dominant pain generator is difficult but vital before treatment.
 
+**Low back pain categories and clinical patterns**
+
 | Category | Specific conditions | Clinical pattern |
 | --- | --- | --- |
 | Mechanical or structural | Muscle strain, spondylosis, disc herniation, sciatica, piriformis syndrome | Movement- or posture-triggered |
@@ -34,6 +36,17 @@ Make this diagnosis only after excluding infection, malignancy, compression frac
 | Systemic or visceral | Malignancy, spinal infection, inflammatory arthritis, osteochondrosis, Paget disease, visceral disease | Progressive, nonpositional, or night pain |
 
 Systemic inflammatory causes include ankylosing spondylitis, psoriatic arthritis, reactive arthritis, and inflammatory bowel disease. Distinguish these systemic disorders from overlapping hip and degenerative spine disease.
+
+**Back pain duration and recovery timeline**
+
+```flow
+Acute back pain (< 4 weeks) -> subacute (4 to 12 weeks) -> chronic (> 3 months; some define > 6 months) (p. 1630)
+Older-adult low back pain is typically recurrent or episodic rather than constant (p. 1630)
+Vertebral and sacral compression fracture pain typically resolves in 4 to 6 weeks (p. 1631)
+50% of younger-adult sciatica resolves within 6 weeks; abrupt older-adult sciatica behaves similarly (p. 1632)
+Symptom duration > 6 weeks is an ACR red flag for systemic disease (p. 1636)
+After a vertebral fracture, over 20% of patients sustain another fracture within 5 years (p. 1631)
+```
 
 <p class="section-sources">Sources: <a href="?chapter=102#p1629">Hazzard pp. 1629–1630</a>; <a href="https://www.who.int/publications/i/item/9789240081789">WHO Chronic Primary LBP Guideline, 2023</a>.</p>
 
@@ -79,6 +92,8 @@ Sciatica causes unilateral leg pain below the gluteal fold, often to the ankle, 
 
 Lumbar spinal stenosis (LSS) narrows the central canal, lateral recesses, or neural foramina around the thecal sac. Congenital stenosis from shortened pedicles appears in the 30s to 50s. **Acquired stenosis** typically presents at age 50 years or older from spinal osteoarthritis (spondylosis).
 
+**Spinal canal borders and typical stenosis levels**
+
 | Canal aspect | Borders or typical stenosis level |
 | --- | --- |
 | Anterior border | Vertebral body, disc, posterior longitudinal ligament |
@@ -101,6 +116,8 @@ Imaging stenosis matters clinically only when the classic postural history is pr
 > Current practice (not the book): Anatomic stenosis means a central canal under 10 mm or lateral recess under 3 mm. Vascular claudication shows an ankle-brachial index (ABI) of 0.90 or lower.
 
 Exertional calf and buttock pain may also stem from peripheral arterial disease (PAD), and both disorders can coexist. Bedside history and exercise testing distinguish neurogenic from vascular claudication.
+
+**Neurogenic versus vascular claudication features**
 
 | Feature | Neurogenic claudication (LSS) | Vascular claudication (PAD) |
 | --- | --- | --- |
@@ -155,6 +172,8 @@ Begin with observation, then inspect the standing spine for kyphosis or scoliosi
 
 Limited **hip internal rotation**, groin pain, and a limp separate hip disease from spine pain. Measure supine passive hip range of motion against normal benchmarks.
 
+**Normal supine passive hip range of motion benchmarks**
+
 | Supine passive hip motion | Normal benchmark | Clinical landmark |
 | --- | --- | --- |
 | Abduction | 40° | Measured before pelvic tilt |
@@ -193,6 +212,8 @@ When history or exam suggests tumor or infection, obtain initial blood screening
 
 Never diagnose back pain from imaging alone because degenerative findings are ubiquitous in pain-free adults. Across asymptomatic MRI cohorts, only 36% of scans appear normal. Over age 60, **93% have disc degeneration**, 36% have herniated nucleus pulposus (HNP), and 21% have spinal stenosis. Conversely, negative MRI and technetium bone scans make an occult osteoporotic fracture unlikely when films miss it.
 
+**Lumbar spine imaging modalities, roles, and limitations**
+
 | Modality | Primary clinical role | Key finding or limitation |
 | --- | --- | --- |
 | Plain lumbar radiographs | Detects compression fractures, DISH, spondylolisthesis, and spondylosis with static and flexion-extension views | Shows vacuum disc air sign; misses small fractures |
@@ -200,6 +221,29 @@ Never diagnose back pain from imaging alone because degenerative findings are ub
 | Spine CT | Multiplanar bone detail for pars defects, spondylolysis, and facet hypertrophy | Shows trefoil canal; poor soft-tissue detail |
 | CT myelography | Alternative in scoliosis or MRI intolerance | Hourglass constriction or block; invasive with radiation |
 | Electromyography (EMG) and nerve conduction velocity (NCV) | Clarifies atypical presentations | Separates chronic damage from ongoing denervation |
+
+**Back pain diagnostic and red-flag flow**
+
+```flow
+Rely on history, observation, and spine-hip exam -> avoid routine imaging due to false positives (p. 1633)
+Any ACR red flag (age > 70, cancer, fever, steroid use, progressive deficit, or duration > 6 weeks) (p. 1636)?
+yes: Screen with CBC and ESR/CRP if tumor or infection suspected, plus targeted x-ray or urgent MRI/CT (p. 1635)
+no: Assess postural triggers and lower-limb L4-S1 motor and hip exam (p. 1634)
+Leg pain provoked by standing or walking and eased by sitting or flexion (p. 1632)?
+yes: Lumbar spinal stenosis -> separate from vascular claudication (bicycle vs treadmill) and confirm with MRI (p. 1636)
+no: Lying-to-sitting pain suggests mechanical pain; groin pain, limp, or limited internal rotation favors hip disease (p. 1634)
+```
+
+```chart
+type: bar
+title: Asymptomatic older-adult lumbar MRI findings (%)
+Disc degeneration and desiccation (age > 65) | 100% | p. 1636
+Degenerative disc disease (age > 60) | 93% | p. 1636
+Disc bulge (age > 65) | 83% | p. 1636
+Facet joint degeneration (age > 65) | 38% | p. 1636
+Herniated nucleus pulposus (age > 60) | 36% | p. 1636
+Spinal stenosis (age > 60) | 21% | p. 1636
+```
 
 <p class="section-sources">Sources: <a href="?chapter=102#p1631">Hazzard p. 1631</a>; <a href="?chapter=102#p1633">pp. 1633–1637</a>; Harrison 22e pp. 120–121, Table 18-4.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-084128e675755a60218e946b,mcq-5499a1a5873a040ffca8d896,mcq-a41da8d2368fbd84594bf843,mcq-1dbdcd14969d75c22327d1d7">Asked 4x · 2024, 2022, 2021</a></p>
@@ -256,6 +300,8 @@ NSAIDs offer little proof of superiority over simple analgesics despite high ger
 
 > Current practice (not the book): World Health Organization (WHO) 2023 guidelines prioritize biopsychosocial care and exercise. They advise against routine opioids, gabapentinoids, antidepressants, muscle relaxants, systemic glucocorticoids, or braces. Acetaminophen is no longer first-line.
 
+**Older-adult intervention roles and key safety cautions**
+
 | Intervention or medication | Current older-adult role | Key safety caution |
 | --- | --- | --- |
 | Education, exercise, CBT, operant therapy, acupuncture, massage | Recommended first-line care | Tailor to mobility and access |
@@ -278,7 +324,20 @@ Screen for coexisting knee, hip, hand, spine, or neuropathic pain. Treat depress
 - Mutual respect.
 - Reciprocal warmth.
 
-<p class="section-sources">Sources: <a href="?chapter=102#p1637">Hazzard pp. 1637–1641</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/30677181/">American Society for Bone and Mineral Research (ASBMR) Task Force, 2019</a>; <a href="https://www.who.int/publications/i/item/9789240081789">WHO Chronic Primary LBP Guideline, 2023</a>; American Geriatrics Society (AGS) Beers Criteria 2023; Harrison 22e pp. 126, 128, 3310; Friedly et al., N Engl J Med 2014; Weinstein et al. 2006/2008; Lurie et al. 2015.</p>
+**Back pain and stenosis management flow**
+
+```flow
+Begin multimodal nonpharmacologic care and PT/OT (strengthening, balance, mobility aids) (p. 1637)
+Avoid complete bed rest and long-term bracing to prevent muscle weakness and disuse osteoporosis (p. 1638)
+Acute osteoporotic vertebral compression fracture (p. 1638)?
+yes: Use cautious analgesics, optional 2- to 4-week calcitonin, and antiresorptive therapy; reserve augmentation for refractory pain (p. 1638)
+no: For lumbar spinal stenosis, continue PT and cautious analgesics; epidural steroid trials show inconsistent results (p. 1639)
+Moderate-to-severe neurogenic claudication failing maximal conservative care (p. 1639)?
+yes: Consider surgical decompression (best outcomes with good baseline health and low cardiovascular comorbidity) (p. 1639)
+no: Modify movement triggers, treat mood comorbidity, and maintain a 5-element therapeutic alliance (p. 1640)
+```
+
+<p class="section-sources">Sources: <a href="?chapter=102#p1637">Hazzard pp. 1637–1641</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/30677181/">American Society for Bone and Mineral Research (ASBMR) Task Force, 2019</a>; <a href="https://www.who.int/publications/i/item/9789240081789">WHO Chronic Primary LBP Guideline, 2023</a>; American Geriatrics Society (AGS) Beers Criteria 2023; Harrison 22e pp. 126, 128, 3310; Friedly et al. N Engl J Med 2014; Weinstein et al. 2006/2008; Lurie et al. 2015.</p>
 
 ## Book quirks
 
@@ -299,42 +358,42 @@ Screen for coexisting knee, hip, hand, spine, or neuropathic pain. Treat depress
 
 ### What the exam asked
 
-- **2026, 2025, 2020:** Stenosis (normal pulses) eases with walker, sitting, or forward bending. Standing, walking, and flat or prone lying worsen pain.
-- **2024:** Acute 2-week isolated back pain needs no systemic workup; red-flag duration exceeds 6 weeks.
-- **2024:** Insidious, slow, poorly localized pain fits spine osteoarthritis over acute fracture or disc herniation.
-- **2023:** Back pain worsening at night warns of serious disease, especially malignancy.
-- **2023:** Lumbar spinal stenosis causes leg tingling, numbness, cramping, or burning with normal labs and radiographs.
-- **2022:** Spine osteoarthritis (spondylosis) causes most acquired lumbar spinal stenosis, starting at age 50 or older.
-- **2022:** Steroid-dependent chronic obstructive pulmonary disease adds prolonged glucocorticoids and osteoporosis as systemic red flags.
-- **2021:** Negative MRI and bone scan make occult osteoporotic fracture unlikely. Asymptomatic disc degeneration affects 93% over age 60.
+- **2026, 2025, 2023, 2020:** Stenosis (normal labs, radiographs, pulses) causes leg tingling, numbness, cramping, or burning; flexion (walker, sitting, forward bending) eases pain, while extension (standing, walking, downhill, prone) worsens it.
+- **2024:** Insidious, gradual, poorly localized pain fits spine osteoarthritis (or silent compression fracture) over strain or disc herniation.
+- **2023:** Night-worsening back pain warns of malignancy or spinal infection.
+- **2022:** Spine osteoarthritis (spondylosis) causes most acquired lumbar spinal stenosis.
+- **2022:** Prolonged glucocorticoids and osteoporosis (steroid-dependent chronic obstructive pulmonary disease) are systemic red flags.
+- **2021:** Negative spine magnetic resonance imaging (MRI) and bone scan make occult osteoporotic fracture unlikely.
 
-### Must-know thresholds and rules
-
-Older-adult low back pain (LBP) affects 27% to 86% across studies. An Israeli study found pain in 44% at age 70 and 58% at age 77. Acute LBP lasts under 4 weeks, subacute 4 to 12 weeks, and chronic over 3 or 6 months. Disc herniation drops after age 55, whereas acquired stenosis begins at age 50 (congenital in 30s to 50s).
-
-Anatomic stenosis means a central canal under 10 mm or lateral recess under 3 mm. It affects L4–L5 in 92% (L5 root) and L3–L4 in 66%. Osteoporotic vertebral fractures are symptomatic in 30% to 40% and heal in 4 to 8 weeks. About 70% are silent with over 4 cm height loss, yet over 20% re-fracture within 5 years.
-
-Antiresorptive therapy cuts subsequent vertebral fractures by 40% to 70%, and optional calcitonin lasts 2 to 4 weeks. Decompressive spine surgery complication rates range from 1.8% to 18%.
-
-| Cutoff or cohort | High-yield benchmark | Secondary range or detail |
+| Measure | Value | Page / Asked |
 | --- | --- | --- |
-| ACR red flags | Age over 70, duration over 6 weeks, cancer, fever, weight loss | Minor trauma over age 50, diabetes, steroids, IV drug use, focal deficits |
-| Asymptomatic lumbar MRI (all adults) | Only 36% normal | 52% disc bulge, 27% protrusion, 56% annular tear |
-| Asymptomatic MRI over age 60 | 93% disc degeneration | 36% disc herniation, 21% spinal stenosis |
-| Asymptomatic MRI over age 65 | 100% disc degeneration and desiccation | 83% disc bulge, 38% facet degeneration |
-| Pain-free cohort and Leigh x-rays | 83% moderate-to-severe MRI degeneration (4+ months pain-free) | 64% bulge, 32% protrusion; Leigh x-ray (55–64 years): 89% men, 57% women |
-| Passive hip range of motion | 20° internal rotation, 40° abduction | Over 100° flexion, 50° to 60° external rotation |
-| Trials, manipulation, and hyperostosis | Nonpharmacologic trials under 6 months | Manipulation excludes grade 2+ spondylolisthesis and scoliosis over 20°; DISH involves 4+ vertebrae |
+| Neurogenic vs vascular claudication | Neurogenic: variable distance, eases 15 min to over hours (worse treadmill, eases bicycle); vascular: fixed distance, ≤10 min standing still (persists both) | [p. 1632](?chapter=102#p1632), [p. 1636](?chapter=102#p1636), Chapter 78 [p. 1209](?chapter=78#p1209), [p. 1210](?chapter=78#p1210) · 2026 |
+| American College of Radiology (ACR) red-flag duration | >6 wk (2 wk of isolated pain alone is not a red flag) | [p. 1636](?chapter=102#p1636) · 2024 |
+| Symptomatic vertebral compression fractures (VCFs) | Only ~30%–40% symptomatic (slow mid/upper thoracic often asymptomatic) | [p. 1631](?chapter=102#p1631) · 2024 |
+| Asymptomatic lumbar MRI (>60 yr) | One study: 93% degenerative disc disease, 36% herniated nucleus pulposus, 21% spinal stenosis | [p. 1636](?chapter=102#p1636) · 2021 |
+| Asymptomatic lumbar MRI (all adults) | One study: 36% normal (52% bulge ≥1 level, 27% protrusion); another: 56% annular tears | [p. 1636](?chapter=102#p1636) · 2021 |
+| Low back pain (LBP) prevalence | 27%–86% across studies; Israeli study: 44% (age 70), 58% (age 77) | [p. 1629](?chapter=102#p1629) |
+| LBP duration classes | Acute <4 wk; subacute 4–12 wk; chronic >3 mo (some >6 mo); episodic | [p. 1630](?chapter=102#p1630) |
+| Spinal tumor pain | >4 wk, progressive, nonpositional, usually nocturnal, constitutional signs | [p. 1631](?chapter=102#p1631) |
+| Spinal infection MRI | Contrast and noncontrast MRI of entire neural axis; rest-unrelieved pain | [p. 1631](?chapter=102#p1631) |
+| VCF recovery and refracture | Resolves in 4–6 wk; studies suggest >20% refracture within 5 yr | [p. 1631](?chapter=102#p1631) |
+| Sacral insufficiency fracture | Usually resolves in 4–6 wk; ~50% fall history; MRI or computed tomography (CT) if films negative | [p. 1631](?chapter=102#p1631) |
+| Sciatica natural history | 50% of younger adults resolve in 6 wk (stenosis-related may persist) | [p. 1632](?chapter=102#p1632) |
+| Lumbar spinal stenosis age and levels | Congenital 30s–50s; acquired ≥50 yr; most often L4–L5 (L5 root), then L3–L4, L5–S1 | [p. 1632](?chapter=102#p1632) |
+| Disc herniation age decline | Less common after age 55 yr (nucleus pulposus loses water) | [p. 1633](?chapter=102#p1633) |
+| Diffuse idiopathic skeletal hyperostosis (DISH) | Flowing ossification ≥4 contiguous vertebrae; preserved discs; no apophyseal ankylosis | [p. 1633](?chapter=102#p1633) |
+| Normal supine passive hip motion | Abduction 40°, flexion >100°, external rotation 50°–60°, internal rotation 20° | [p. 1634](?chapter=102#p1634) |
+| Retropulsed bone emergency | Abrupt pain + new focal deficits (sensory loss, weakness, clonus) warrants urgent MRI or CT | [p. 1635](?chapter=102#p1635) |
+| Other ACR systemic red flags | Age >70 yr; significant or mild (>50 yr) trauma; fever, weight loss, cancer, immunosuppression (diabetes), progressive deficits, intravenous drug use | [p. 1636](?chapter=102#p1636) |
+| Asymptomatic lumbar MRI (>65 yr) | 100% disc degeneration and desiccation, 83% bulge, 38% facet degeneration | [p. 1636](?chapter=102#p1636) |
+| Nonpharmacologic trial duration | Nearly all trials <6 mo (long-term efficacy inadequately defined) | [p. 1637](?chapter=102#p1637) |
+| Spinal manipulation exclusions | Stenosis, grade ≥2 spondylolisthesis, scoliosis >20°, osteoporosis, prior fracture, systemic or cognitive illness | [p. 1637](?chapter=102#p1637), [p. 1638](?chapter=102#p1638) |
+| Acute VCF calcitonin and vertebroplasty | Calcitonin 2–4 wk may add acute analgesia; nonrandomized vertebroplasty: no 6-wk or 6–12-mo gain | [p. 1638](?chapter=102#p1638) |
+| Epidural steroid injection (stenosis) | Used >50 yr; 400-adult trial: minimal or no short-term gain vs lidocaine alone | [p. 1639](?chapter=102#p1639) |
+| Stenosis surgery outcomes | Spine Patient Outcomes Research Trial (SPORT): better 3 mo–2 yr, 52% crossover by 8 yr; Maine study: no gain >10 yr | [p. 1639](?chapter=102#p1639) |
+| Decompression complications | 1.8%–18% rate; best outcomes with good baseline health, low cardiovascular comorbidity | [p. 1639](?chapter=102#p1639) |
 
-| Syndrome or drug rule | Key diagnostic or therapeutic rule | Practical caution or outcome |
-| --- | --- | --- |
-| Neurogenic versus vascular claudication | Treadmill worsens and bicycle eases stenosis; vascular persists on both | Neurogenic eases in 15 minutes to hours; vascular eases standing still (ABI 0.90 or below) |
-| Sciatica and sacral fractures | 50% younger sciatica resolves in 6 weeks; sacral fractures heal in 4 to 6 weeks | Sacral x-ray low sensitivity (50% fall history); confirm with MRI or CT |
-| Spinal infection and emergencies | Contrast MRI of entire neural axis; two blood culture sets | Hold antibiotics unless septic or neurologic deficit; urgent MRI or CT for retropulsed bone |
-| WHO 2023 and Beers care | Favor education, exercise, CBT, acupuncture, massage | Avoid routine opioids, gabapentinoids, antidepressants, muscle relaxants, braces, or first-line acetaminophen |
-| Surgical versus augmentation outcomes | SPORT: 52% crossover by 8 years; randomized arms converged years 6 to 8 | Maine gains faded after 10 years; routine vertebroplasty equals placebo |
-
-<p class="section-sources">Sources: <a href="?chapter=102#p1629">Hazzard pp. 1629–1640</a>; <a href="?chapter=78#p1210">Hazzard Ch. 78 p. 1210</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/30677181/">American Society for Bone and Mineral Research (ASBMR) 2019</a>; <a href="https://www.who.int/publications/i/item/9789240081789">WHO 2023</a>; American Geriatrics Society (AGS) Beers Criteria 2023; Harrison 22e.</p>
+<p class="section-sources">Sources: <a href="?chapter=102#p1629">Hazzard pp. 1629–1639</a> · <a href="?chapter=78#p1209">Hazzard Ch. 78 p. 1209</a> · <a href="?chapter=78#p1210">p. 1210</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1524e05c07475dd26f840cbe,mcq-60e7630654ad0fc27ec35f4e,mcq-084128e675755a60218e946b,mcq-5499a1a5873a040ffca8d896,mcq-79bfe3e8ec7ff4a5fc6fbe82,mcq-8a514bfc5ba51ab24031b86b,mcq-e2a9158c86980c885a07c5d2,mcq-a41da8d2368fbd84594bf843,mcq-1dbdcd14969d75c22327d1d7,mcq-9512d5398ddbd032e93d9aa1">Asked 10x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context

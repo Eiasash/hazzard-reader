@@ -26,6 +26,8 @@ Non-tobacco exposures also increase lung cancer risk. Prior chest radiation ther
 
 Two landmark randomized trials proved that **LDCT screening** lowers lung cancer mortality in high-risk adults. Both trials also demonstrated substantial false-positive rates:
 
+**Lung cancer screening trials and mortality outcomes**
+
 | Trial | Population and protocol | Mortality outcomes and false positives |
 | --- | --- | --- |
 | National Lung Screening Trial (NLST) | Ages 55–74, ≥30 pack-years (current smokers or quit ≤15 years); 3 annual LDCT scans vs chest radiography | 20% lung cancer mortality reduction (16% in updated analysis), 6.7% all-cause mortality reduction, 12.3-year number needed to screen (NNS) = 303; 23.3% average false-positive rate per round (96.4% benign on work-up, 1.8% of cancer-free participants had an invasive procedure, 0.06% of false positives caused a major complication) |
@@ -44,6 +46,8 @@ Only 25% of NLST participants were aged 65–74 years, and <1% were aged ≥75 y
 ### Histologic classification
 
 Lung cancer comprises **non–small-cell lung cancer (NSCLC; up to 85%)** and small-cell lung cancer (SCLC; <15%). This histologic distinction dictates therapy. The International Association for the Study of Lung Cancer (IASLC) partners with thoracic and respiratory societies for classification. Their schema integrates immunohistochemistry, genetics, and molecular profiling:
+
+**Lung cancer histologic subtypes and clinical behavior**
 
 | Subtype | Classic presentation and biology | Pathology and clinical behavior |
 | --- | --- | --- |
@@ -89,6 +93,8 @@ Pretest malignancy probability reflects nodule size, morphology, interval growth
 
 Surgeons perform either wedge resection or lobectomy. Otherwise, choose the least invasive biopsy with the highest yield first. Prefer core biopsy to preserve tissue for histology, programmed death-ligand 1 (PD-L1), and molecular testing:
 
+**Preferred biopsy approaches for suspected lung cancer**
+
 | Clinical scenario | Preferred biopsy approach |
 | --- | --- |
 | Central mass | Bronchoscopy |
@@ -108,6 +114,8 @@ Staging begins with chest and abdominal CT covering the liver and adrenal glands
 **Preoperative risk assessment** integrates anatomic stage and cardiopulmonary thresholds with patient-level factors. Always evaluate:
 - Antecedent weight loss, performance status (PS), and comorbidities
 - Life expectancy, decision-making capacity, and patient goals
+
+**Non-small-cell lung cancer stages and survival outcomes**
 
 | Staging or physiologic category | Criteria or threshold | Clinical outcome or implication |
 | --- | --- | --- |
@@ -172,6 +180,8 @@ Over half of NSCLC patients present with distant metastases treated with palliat
 
 Drivers are usually mutually exclusive and enrich in light or never-smokers (`<15` pack-years), though smokers still carry them. *MET* exon 14 skipping is more common in older women. Oral **tyrosine kinase inhibitors (TKIs)** achieve high objective response rates (ORRs) and durable disease control. Newer-generation TKIs offer strong central nervous system (CNS) penetration and better tolerability in older adults:
 
+**Targeted therapies for metastatic lung cancer mutations**
+
 | Driver alteration (frequency) | Matched regimen and trial outcomes | Key toxicities to monitor |
 | --- | --- | --- |
 | *EGFR* exon 19 deletion or L858R | Osimertinib (also targets T790M resistance; FLAURA, 46.4% aged `≥65` years: ORR 80%, median PFS 18.9 vs 10.2 months, HR 0.46; median OS 38.6 vs 31.8 months, HR 0.80) | Dry skin, diarrhea, lymphopenia, thrombocytopenia, pneumonitis, cardiomyopathy, QTc prolongation |
@@ -189,6 +199,8 @@ Drivers are usually mutually exclusive and enrich in light or never-smokers (`<1
 ### Driver-negative immunotherapy and chemo-immunotherapy
 
 Without an actionable driver, first-line treatment follows histology and **PD-L1 tumor proportion score (TPS)**. Therapy is stratified across three PD-L1 tiers (`<1%`, `1%–49%`, and `≥50%`):
+
+**First-line immunotherapy regimens in metastatic lung cancer**
 
 | Patient subgroup | Trial and regimen | Key efficacy and safety |
 | --- | --- | --- |
@@ -322,7 +334,7 @@ The phase III ESOGIA trial (Elderly Selection on Geriatric Index Assessment) stu
 
 ## Israeli context
 
-**תכנית תיג"ר (TIGAR) והכנסת בדיקת סקר LDCT לסל הבריאות בישראל.** בשנים **2021–2024** הוביל משרד הבריאות בישראל, בשיתוף כל ארבע קופות החולים, את פיילוט **תיג"ר (TIGAR)** הארצי לגילוי מוקדם של סרטן הריאה באמצעות CT חזה במינון קרינה נמוך (LDCT) בפענוח לפי **Lung-RADS**. בקרב **5,395** נבדקים בסיכון גבוה (שיעור היענות **50.5%** מבין הזכאים) אותרו **63 מקרי סרטן ריאה (1.2%)**, מהם **57.9% בשלבים מוקדמים (שלב I–II)** הניתנים לטיפול קורטיבי, עם שיעור תוצאות חיוביות־כוזבות של 8.4% (בקטגוריות 3 ומעלה) ו־0.7% (בקטגוריות חשד גבוה) וללא סיבוכים פולשניים חמורים מיידיים. בעקבות ממצאי הפיילוט אושרה הכנסת סקר LDCT ל**סל שירותי הבריאות בישראל** עבור אוכלוסייה בסיכון גבוה בגילאי **65–74** החל מ**ספטמבר 2025**, עם הרחבה לגילאי **60–74 בשנת 2026** ([Maya et al., *Lung Cancer* 2026](https://pubmed.ncbi.nlm.nih.gov/42456639/)).
+**תכנית תיג"ר (TIGAR) והכנסת בדיקת סקר LDCT לסל הבריאות בישראל.** בשנים **2021–2024** הוביל משרד הבריאות בישראל, בשיתוף כל ארבע קופות החולים, את פיילוט **תיג"ר (TIGAR)** הארצי לגילוי מוקדם של סרטן הריאה באמצעות CT חזה במינון קרינה נמוך (LDCT) בפענוח לפי **Lung-RADS**. בקרב **5,395** נבדקים בסיכון גבוה (שיעור היענות **50.5%** מבין הזכאים) אותרו **63 מקרי סרטן ריאה (1.2%)**, מהם **57.9% בשלבים מוקדמים (שלב I–II)** הניתנים לטיפול קורטיבי, עם שיעור תוצאות חיוביות־כוזבות של 8.4% (בקטגוריות 3 ומעלה) ו־0.7% (בקטגוריות חשד גבוה) וללא סיבוכים פולשניים חמורים מיידיים. בעקבות ממצאי הפיילוט אושרה הכנסת סקר LDCT ל**סל שירותי הבריאות בישראל** עבור אוכלוסייה בסיכון גבוה בגילאי **65–74** החל מ**ספטמבר 2025**, עם הרחבה לגילאי **60–74 בשנת 2026** ([Maya et al. *Lung Cancer* 2026](https://pubmed.ncbi.nlm.nih.gov/42456639/)).
 
 ## Test yourself
 

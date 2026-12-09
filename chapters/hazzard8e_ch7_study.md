@@ -22,6 +22,8 @@ Patient-centered rhetoric often assumes rational risk-benefit weighing under nor
 
 In **prospect theory**, framing identical outcomes reverses preferences for an unusual disease expected to kill 600 people. People are risk averse for gains and risk seeking for losses:
 
+**Cognitive framing effects on clinical risk choices**
+
 | Framing of 600 lives at risk | Options presented | Choice made |
 | :--- | :--- | :--- |
 | **Gain frame** (risk averse) | Save 200 for certain vs. one-third chance to save 600 | 72% chose certainty |
@@ -101,6 +103,8 @@ Aging and comorbidities alter sensitivity, specificity, and predictive value. Ag
 
 Before ordering any test, apply the pre-test checklist (Table 7-1). Confirm both how results will guide care and whether testing is accurate locally.
 
+**Pre-test checklist for ordering diagnostic tests**
+
 | Checklist domain | Key questions before ordering |
 | :--- | :--- |
 | **How results will be used** | For diagnosis: is safe, effective treatment available, tolerable alongside comorbidities, and acceptable to the patient? For prognosis: does the patient want it, or will it track progression or response? |
@@ -111,6 +115,8 @@ Before ordering any test, apply the pre-test checklist (Table 7-1). Confirm both
 Consider an 80-year-old with a **transient ischemic attack (TIA)** and >70% ipsilateral carotid stenosis on Doppler ultrasonography (DUS). Suppose magnetic resonance angiography (MRA) is proposed next. Confirm first whether the patient would consider carotid endarterectomy, because declining surgery makes further imaging unwarranted. Also weigh comorbidities and reserve, since advanced dementia or poor function limits benefit and impairs rehabilitation.
 
 Hazzard reviewed 41 studies (2,541 symptomatic patients) comparing noninvasive carotid imaging against intra-arterial angiography. Table 7-2 summarizes accuracy for 70%–99% stenosis:
+
+**Diagnostic accuracy of carotid artery imaging modalities**
 
 | Carotid imaging modality | Sensitivity / Specificity (95% confidence interval [CI]) | Positive / negative likelihood ratio (+LR / −LR) |
 | :--- | :--- | :--- |
@@ -177,6 +183,8 @@ Strong emotions are common during goals-of-care conversations. Clinicians can us
 ### Patient-centered preparation tools and cultural values
 
 ACP is time- and personnel-intensive for clinical teams. Pre-visit tools help patients and families prepare before appointments (Table 7-4).
+
+**Patient tools for advance care planning conversations**
 
 | Preparation or training tool | Purpose and format |
 | :--- | :--- |

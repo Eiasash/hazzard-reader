@@ -55,7 +55,7 @@ Two structural defenses also decline in parallel. Exam questions often reverse t
 
 Together, these cellular shifts reduce stress resilience and drive abnormal, proinflammatory tissue repair. The aging lung therefore becomes substantially more susceptible to infection.
 
-<p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard p. 1229–1230</a>; <a href="?chapter=3#p50">Chapter 3, p. 50, 56–57</a>; <a href="?chapter=81#p1237">Chapter 81, p. 1237–1238</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/36857968/">Nambiar et al., 2023</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard p. 1229–1230</a>; <a href="?chapter=3#p50">Chapter 3, p. 50, 56–57</a>; <a href="?chapter=81#p1237">Chapter 81, p. 1237–1238</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/36857968/">Nambiar et al. 2023</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-b51ad3fe1826ffb8741047b1">Asked 1x · 2026</a></p>
 
 ## Pulmonary function tests, airflow, lung volumes and gas transfer
@@ -77,6 +77,8 @@ Airway injury causes bronchial thickening, higher smooth-muscle tone, and diaphr
 ### Static lung volumes: trapped air and constant total lung capacity
 
 Normal aging shifts static volumes in opposite directions. Air trapped behind rises while exhaled volume falls:
+
+**Normal aging changes in lung volumes and mechanisms**
 
 | Volume or measure | Normal aging direction | Primary mechanism |
 | --- | --- | --- |
@@ -102,6 +104,8 @@ Unlike airway disorders such as COPD and asthma, interstitial lung disease (ILD)
 IPF presents with insidious, progressive exertional dyspnea, often causing substantial diagnostic delay. Patients also develop cough, fine bibasilar crackles, and hypoxemia with cyanosis or fingernail clubbing in advanced disease. Before diagnosing IPF, exclude drug toxicity, occupational exposures, and inhaled antigens. Basal reticular changes without heart failure, such as room-air saturation around 90% and normal echocardiography, suggest IPF.
 
 Pulmonary function tests show a restrictive pattern with reduced TLC and DLCO. Both FEV1 and FVC fall together without lowering the FEV1/FVC ratio. **Chest computed tomography (CT)** is the essential diagnostic test. Diagnosis also requires pulmonologist referral and multidisciplinary ILD team review.
+
+**Chest CT patterns in idiopathic pulmonary fibrosis evaluation**
 
 | Chest CT feature | Clinical interpretation |
 | --- | --- |
@@ -140,6 +144,8 @@ Older adults develop respiratory failure within a **highly proinflammatory state
 ## Protecting the aging lung
 
 Although healthy lung function declines with age, targeted measures slow accelerated loss and preserve reserve:
+
+**Preventive measures to protect the aging lung**
 
 | Preventive measure | Clinical rationale |
 | --- | --- |
@@ -310,22 +316,14 @@ Past-exam questions linked to this chapter (8):
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch55">Ham's chapter 55: Pulmonary Disease</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Symptoms and lung function testing</strong></p>
-<ul>
-<li>Valid spirometry requires at least a <strong>6-second</strong> exhalation, repeated yearly in chronic lung disease; older lungs appear more lucent with flatter diaphragms on plain radiograph. <span class="hams-cite">(Ham's p. 601)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Rhinosinusitis</strong></p>
-<ul>
-<li>Rhinosinusitis is acute under <strong>4 weeks</strong>, subacute at <strong>4–12 weeks</strong>, and chronic beyond <strong>12 weeks</strong>; <strong>60%</strong> of patients with polyps also have asthma. <span class="hams-cite">(Ham's p. 603)</span></li>
-<li>Reserve rhinosinusitis antibiotics for symptoms beyond <strong>7 days</strong> or worsening; treat allergic rhinitis with intranasal steroids and second-generation antihistamines. <span class="hams-cite">(Ham's p. 604)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Interstitial lung disease</strong></p>
-<ul>
-<li>Interstitial lung disease diagnosis peaks at <strong>80–84</strong>. After age <strong>70</strong>, causes include idiopathic pulmonary fibrosis (&gt;<strong>30%</strong>), connective-tissue disease (<strong>25%</strong>), and hypersensitivity pneumonitis (<strong>15%</strong>); clubbing occurs in <strong>45%–75%</strong>, and coexisting COPD can normalize lung volumes. <span class="hams-cite">(Ham's p. 609)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Pulmonary embolism</strong></p>
-<ul>
-<li>Use age-adjusted D-dimer in older outpatients. Wells pulmonary embolism points: clinical deep vein thrombosis or top diagnosis (<strong>3</strong>), heart rate &gt;<strong>100</strong> / <strong>3-day</strong> immobilization or surgery within <strong>4 weeks</strong> / prior thrombosis (<strong>1.5</strong> each), hemoptysis / cancer (<strong>1</strong> each); high &gt;<strong>6</strong>, low &lt;<strong>2</strong>. <span class="hams-cite">(Ham's p. 610)</span></li>
-<li>Low-risk pulmonary embolism (Pulmonary Embolism Severity Index class I–II or simplified score 0) allows home therapy, preferring direct oral anticoagulants over warfarin. <span class="hams-cite">(Ham's p. 610)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Spirometry and chest radiograph</td><td>Not specified</td><td>Valid spirometry requires at least a <strong>6-second</strong> exhalation, repeated yearly in chronic lung disease; older lungs appear more lucent with flatter diaphragms on plain radiograph (Ham's p. 601).</td></tr>
+<tr><td>Rhinosinusitis timeline and polyps</td><td>Not specified</td><td>Acute under <strong>4 weeks</strong>, subacute at <strong>4–12 weeks</strong>, and chronic beyond <strong>12 weeks</strong>; <strong>60%</strong> of patients with polyps also have asthma (Ham's p. 603).</td></tr>
+<tr><td>Rhinitis and rhinosinusitis therapy</td><td>Not specified</td><td>Reserve rhinosinusitis antibiotics for symptoms beyond <strong>7 days</strong> or worsening; treat allergic rhinitis with intranasal steroids and second-generation antihistamines (Ham's p. 604).</td></tr>
+<tr><td>Interstitial lung disease</td><td>Not specified</td><td>Diagnosis peaks at <strong>80–84</strong>; after age <strong>70</strong>, causes include idiopathic pulmonary fibrosis (&gt;<strong>30%</strong>), connective-tissue disease (<strong>25%</strong>), and hypersensitivity pneumonitis (<strong>15%</strong>); clubbing occurs in <strong>45%–75%</strong>, and coexisting COPD can normalize lung volumes (Ham's p. 609).</td></tr>
+<tr><td>Wells score and D-dimer</td><td>Not specified</td><td>Use age-adjusted D-dimer in older outpatients. Wells pulmonary embolism points: clinical deep vein thrombosis or top diagnosis (<strong>3</strong>), heart rate &gt;<strong>100</strong> / <strong>3-day</strong> immobilization or surgery within <strong>4 weeks</strong> / prior thrombosis (<strong>1.5</strong> each), hemoptysis / cancer (<strong>1</strong> each); high &gt;<strong>6</strong>, low &lt;<strong>2</strong> (Ham's p. 610).</td></tr>
+</tbody>
+</table>
 </div>

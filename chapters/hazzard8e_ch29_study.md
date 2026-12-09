@@ -38,6 +38,8 @@ Preoperative frailty assessment should be comprehensive, efficient, and standard
 
 Across cohorts and instruments, frail patients have higher in-hospital, 30-day, 90-day, and 1-year mortality. They also experience more complications, longer stays, and higher institutional discharge rates.
 
+**Surgical cohorts linking frailty to postoperative morbidity and mortality**
+
 | Cohort | Study size and design | Key frailty-associated risks |
 | :--- | :--- | :--- |
 | Gastric cancer surgery (2014) | 180 patients | Postoperative mortality 23% in frail vs 5% in fit patients |
@@ -82,6 +84,8 @@ Separately, the American College of Surgeons (ACS) Geriatric Surgery Verificatio
 ### Geriatric co-management and tailored recovery pathways
 
 **Geriatric co-management reduces length of stay, postoperative complications, and mortality in older surgical patients.** The most established model is orthogeriatric care for hip fractures, structured in three ways:
+
+**Orthogeriatric care models and inpatient team structure**
 
 | Orthogeriatric model | Care structure |
 | :--- | :--- |
@@ -142,6 +146,8 @@ Affected patients also experience longer hospital stays, more readmissions, and 
 
 Delirium worsens outcomes as severely as major surgical complications. One cohort studied patients aged 70 years or older undergoing major orthopedic, vascular, or abdominal surgery. Overall, 8.3% developed a major complication and 24% developed delirium:
 
+**Postoperative outcomes by major complication and delirium status**
+
 | Cohort subgroup | Length of stay | Institutional discharge and 30-day readmission |
 | :--- | :--- | :--- |
 | Major complication without delirium | Prolonged stay relative risk (RR) 2.8 (95% confidence interval [CI] 1.9–4.0) | Not reported |
@@ -199,6 +205,8 @@ These factors forecast four postoperative outcomes to guide shared decision-maki
 
 <a href="?chapter=29#book-figure-29-1">Figure 29-1</a> embeds risk calculation within a longitudinal personalized surgical care model. This model spans four sequential phases:
 
+**Perioperative geriatric evaluation and personalized care phases**
+
 | Care phase | Key focus |
 | :--- | :--- |
 | Patient complexity profile | Eight vulnerabilities: polypharmacy, multimorbidity, cognitive disorder, frailty, impaired independence, anxiety or depression, sensory loss, and social isolation |
@@ -210,7 +218,7 @@ These factors forecast four postoperative outcomes to guide shared decision-maki
 
 Older adults vary widely in health status and priorities, making surgical quality deeply individual. **Perhaps the most important preoperative question is: "What matters most to you?"** Clinicians should compare expected trajectories with and without surgery. Whether prioritizing tumor resection, independent living, or palliative symptom relief, this comparison aligns care with the patient's goals.
 
-<p class="section-sources">Sources: <a href="?chapter=29#p401">Hazzard pp. 401–404</a>; American Psychiatric Association delirium guideline (2025); <a href="https://pubmed.ncbi.nlm.nih.gov/30336844/">Evered et al., <i>Br J Anaesth</i> 2018</a></p>
+<p class="section-sources">Sources: <a href="?chapter=29#p401">Hazzard pp. 401–404</a>; American Psychiatric Association delirium guideline (2025); <a href="https://pubmed.ncbi.nlm.nih.gov/30336844/">Evered et al. <i>Br J Anaesth</i> 2018</a></p>
 
 ## Book quirks
 

@@ -79,6 +79,8 @@ Perceived time remaining also shapes network size. When time feels limited, peop
 
 Figure 4-3 shows that support for an older parent depends on multiple levels beyond clinical need alone. Family size, geographic distance, earlier relationship quality, income, paid services, and cultural norms all shape care. Formal services often complement families rather than replacing them. Organizations handle technical tasks while relatives provide nontechnical support.
 
+**Predictors of family caregiving patterns for older adults**
+
 | Predictor (Figure 4-3) | Typical Caregiving Pattern |
 | --- | --- |
 | Adult child gender | Sons more often give financial or instrumental help; daughters more often provide personal care, chores, and social support |
@@ -114,6 +116,8 @@ Positive and negative emotions do not always move together across adulthood. Acr
 
 Hot emotions also decline with age. Feeling overjoyed drops from 71% (ages 18 to 29) to 56% (40 to 49) and 47% (70 or older). Fearfulness drops from 47% to 45% and 30%. Table 4-1 details the regional age of lowest life satisfaction.
 
+**Age of lowest life satisfaction by region and sex**
+
 | Region (Table 4-1) | Lowest Life Satisfaction: Men | Lowest Life Satisfaction: Women |
 | --- | --- | --- |
 | Western Europe | 45 years | 47 years |
@@ -123,6 +127,8 @@ Hot emotions also decline with age. Feeling overjoyed drops from 71% (ages 18 to
 | Asia | 47 years | 39 years |
 
 Tables 4-2 and 4-3 examine the Women's Health and Aging Study I. It followed over 1,000 women aged 65 or older in the most disabled third of the community. A **Geriatric Depression Scale (GDS) score above 13** marked high symptom severity rather than a clinical diagnosis. Depressive symptoms varied little with age but rose sharply with disability, while purpose and meaning stayed near 76%.
+
+**Depression, resilience, and helplessness across older adult subgroups**
 
 | Cohort Subgroup (Tables 4-2, 4-3) | GDS > 13 | Resilience and Helplessness |
 | --- | --- | --- |
