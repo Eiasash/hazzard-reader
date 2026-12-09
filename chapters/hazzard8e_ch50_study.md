@@ -370,13 +370,6 @@ Determine care level and setting, and implement a mobilization plan. Train famil
 
 ## Key numbers
 
-### What the exam asked
-
-- **2025:** Longer timed tests predict disability; greater walk distance or higher SPPB score is better.
-- **2024:** SPPB assesses sarcopenia; Barthel checks BADLs, whereas FIM measures inpatient rehabilitation disability.
-- **2023:** Aging gait slows, shortens steps, and lengthens double support to trade efficiency for stability.
-- **2023:** Chair stand test (arms crossed, no armrests) screens mobility alongside balance and gait speed.
-
 | Number | What it means | Asked? |
 | --- | --- | --- |
 | TUG 25 s (>20 s) | Predicts increased mobility-disability risk; 20–30 s needs evaluation | 2025 |

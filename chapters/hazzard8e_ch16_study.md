@@ -401,17 +401,6 @@ The **coronavirus disease 2019 (`COVID-19`)** pandemic exposed widespread NH vul
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026, 2025:** Partial ADL help fits תשוש; dialysis or ulcers alone never create complex nursing.
-- **2025, 2020:** Cooperative deconditioned patients fit inpatient rehab; ulcers or home help never bar referral.
-- **2025:** Clean intermittent catheterization prevents CAUTI in paraplegic neurogenic bladder.
-- **2024:** Complex nursing requires permanent nursing status plus high burden, including tracheostomy without suction.
-- **2024:** Psychiatric illness with intact basic ADLs (*Neche Nefesh*) fits community mental-health rehab, not geriatrics.
-- **2023, 2022:** HMOs fund basket drugs (Duodart), specialist visits, urinary supplies, and hearing aids.
-- **2023, 2021, 2020:** Only an MoH District Geriatrician approves "Code"; regular nursing means-tests patient and children.
-- **2022, 2020:** Chronic ventilation requires pulmonology or ICU; תשוש נפש needs ambulatory dementia supervision.
-
 | Number | What it means | Asked? |
 |---|---|---|
 | Stage 3–4 or unstageable ulcer | Complex nursing if permanently dependent; never bars rehab | 2026, 2025, 2022 |

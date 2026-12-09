@@ -419,15 +419,6 @@ Older travelers face elevated risks from live vaccines, prophylaxis toxicity, an
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026:** Older-adult fever of unknown origin (FUO) shifts toward vasculitis; giant cell arteritis (GCA) and polyarteritis nodosa (PAN) replace systemic lupus erythematosus (SLE), which is essentially absent.
-- **2025:** Prior bacillus Calmette-Guérin (BCG) vaccination or nontuberculous mycobacteria may cause a false-positive tuberculin skin test (TST); neither TST nor interferon-γ release assay (IGRA) separates latent from active tuberculosis (TB).
-- **2024:** Deep venous thrombosis (DVT), with or without recurrent pulmonary embolism (PE), occasionally causes older-adult FUO.
-- **2023:** Severe post-hospital pneumonia with sepsis needs intravenous (IV) vancomycin plus piperacillin-tazobactam, cefepime, or meropenem; IV vancomycin lacks colonic activity and oral lacks lung activity.
-- **2022, 2020:** Treat initial nonfulminant *Clostridioides difficile* infection (CDI) promptly with oral vancomycin rather than stopping antibiotics alone; fulminant CDI needs enteral or rectal vancomycin plus IV metronidazole.
-- **2021, 2020:** Vitamin B12 deficiency impairs pneumococcal vaccine antibody response; vaccinate when prior pneumococcal immunization history cannot be confirmed.
-
 | Measure | Value | Page / Asked |
 |---|---|---|
 | CDI secondary prophylaxis (Hazzard) | Oral vancomycin during later antibiotics without diarrhea cuts risk from 26% to 4%; passive antibody protects up to 6 mo | [p. 1672](?chapter=104#p1672), [p. 1675](?chapter=104#p1675) · 2026, 2023 |
@@ -448,7 +439,6 @@ Older travelers face elevated risks from live vaccines, prophylaxis toxicity, an
 | Infective endocarditis (≥65 y vs younger) | Fever 55% vs 80%, leukocytosis 25% vs 60%; transesophageal echocardiography (TEE) raises yield 45% over transthoracic (TTE) | [p. 1671](?chapter=104#p1671) |
 | Prosthetic device timing & cultures | Early <60 d (skin flora) vs late >60 d (hematogenous, gut/urinary + staphylococci); withhold empiric antibiotics if stable | [p. 1671](?chapter=104#p1671) |
 | Prosthetic joint management | Retention <3 wk/<30 d (2 wk IV, 24 wk knee / ≥12 wk other oral); 1-step >3 wk/>30 d (2–6 wk IV + same oral); 2-step >3 wk & >30 d (4–6 wk IV, ≥2 wk off); suppression <5 y life expectancy | [p. 1674](?chapter=104#p1674) |
-
 
 <p class="section-sources">Sources: <a href="?chapter=104#p1667">Hazzard pp. 1667–1676</a> · <a href="?chapter=104#book-table-104-1">Table 104-1</a> · <a href="?chapter=104#book-table-104-2">Table 104-2</a> · <a href="?chapter=104#book-figure-104-3">Figure 104-3</a> · <a href="?chapter=105#p1693">Hazzard pp. 1693–1694</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1eb064d03b4a7940c7ca9ab5,mcq-c8b02247f79a908e51cd5f6b,mcq-cb2418301a941a2746f83dca,mcq-9314de1137fde9d2d0386670,mcq-69627e46d0dee853a8d53e0e,mcq-f487d5826d3f57bd7350d653,mcq-a7798f290b31f35764fbf6d8,mcq-80b1b47e42e14b119b805b9f,mcq-863336ec5faa197f470aa3e6,mcq-2f8468da786ef8f8b77c15fe,mcq-4022e7f03af5b3eaeb7ba769">Asked 11x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

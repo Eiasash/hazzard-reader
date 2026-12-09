@@ -271,14 +271,6 @@ Community exercise (64 RCTs) | 23% | p. 638
 
 ## Key numbers
 
-### What the exam asked
-
-- **2025, 2020:** Selective serotonin reuptake inhibitor (SSRI) antidepressants (escitalopram), benzodiazepines, diuretics, and antiarrhythmics raise fall risk; anticoagulants (apixaban; worsen post-fall bleeding), stable aspirin, angiotensin receptor blockers (ARBs), and mirabegron do not.
-- **2024:** Carotid bruit or stenosis is not a graded fall predictor (unlike peripheral neuropathy or depression) and does not identify cardioinhibitory carotid sinus hypersensitivity.
-- **2023, 2021, 2020:** Dementia, stroke, advanced age, and reduced peripheral sensation (including vitamin B12 deficiency) carry strong cohort evidence; orthostatic hypotension is weak (evaluate if symptomatic), while alcohol and nonsteroidal anti-inflammatory drugs (NSAIDs) lack cohort evidence.
-- **2023:** Reduced visual contrast sensitivity carries strong fall evidence, predicting falls better than visual acuity or field loss.
-- **2021:** Diabetic sensory ataxia causes a wide-based gait with continuous foot-watching and loss of balance when looking away.
-
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
 | Timed Up and Go (TUG) | Rise, walk 3 m (usual aid), turn, return, sit (time and gait quality); limited community prediction, no cut-point (25 studies) | [p. 637](?chapter=43#p637) · 2026, 2023 |
@@ -303,7 +295,6 @@ Community exercise (64 RCTs) | 23% | p. 638
 | Care Home Falls Risk Screen (CaHFRiS) | Mini-Mental State Examination (MMSE) <17 plus impulsivity, poor balance, walking frame, prior-year fall, or antidepressant/hypnotic/anxiolytic: 6-month risk 0% (0 items) to 100% (≥6 items) | [p. 637](?chapter=43#p637) |
 | Rapid stepping training | 52% fewer falls (meta-analysis of 7 RCTs) | [p. 638](?chapter=43#p638) |
 | Subacute & post-discharge exercise | Subacute hospital balance/mobility programs prevent falls (3 RCTs); unsupervised post-discharge home program increased falls by 43% in one trial; single exercise ineffective in long-term stroke | [p. 639](?chapter=43#p639) |
-
 
 <p class="section-sources">Sources: <a href="?chapter=43#p633">Hazzard pp. 633–641</a> (<a href="?chapter=43#book-table-43-1">Tables 43-1</a>–<a href="?chapter=43#book-table-43-3">43-3</a>); <a href="?chapter=45#p669">Ch. 45, pp. 669–670</a>, <a href="?chapter=45#p675">p. 675</a>; <a href="?chapter=74#p1147">Ch. 74, p. 1147</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2fdd846e83242323d98210d5,mcq-3929e741ee0d01c333a58865,mcq-ebb48fc2c1941aee8ce92d21,mcq-a95e9c5ca09aca36f108c948,mcq-ff953c4f5cde2966a8ac98cc,mcq-172d42c25d100b9c49976bb4,mcq-041747d2188be93271d452d3,mcq-e71329f82512960352dd33a0,mcq-1075f6c0fed2b86a8c672639,mcq-ea5d2390c7896a41cfa7e3a6,mcq-c24f583e2f83fe771a93990b,mcq-8bb3225a8c4eb0919527c5c1,mcq-57c4cc79fa07a7e570f0a73b,mcq-7a1406b4b7eebfa0139f33f4,mcq-4cd9324a98a56ce5a20d1d9d,mcq-5324b8a6225029bff2dabcee">Asked 16x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

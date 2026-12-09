@@ -343,13 +343,6 @@ Monitor progress via CGA team or primary care (p. 130) -> Reevaluate and revise 
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026:** Clinical Frailty Scale moderate frailty needs outside, housekeeping, bathing, and minimal dressing help.
-- **2024:** Cancer screening weighs life expectancy against test lag time, not chronological age alone.
-- **2023:** Chair stand test assesses lower-limb strength with arms crossed and chair behind patient.
-- **2022:** Perform comprehensive geriatric assessment after cancer staging to guide systemic therapy in older adults.
-
 | Number | What it means | Asked? |
 | --- | --- | --- |
 | CFS grade 6 | Moderate frailty: outside, housekeeping, bathing, minimal dressing help | 2026 |

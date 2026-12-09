@@ -383,13 +383,6 @@ Most tumors are infiltrating ductal carcinomas, and 70% to 80% express ER. Stage
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026:** Trastuzumab (anti-HER2) causes cardiomyopathy and infusion reactions; measure ejection fraction before and during therapy.
-- **2025:** Cyclophosphamide causes acrolein-induced cystitis and myelosuppression; maintain vigorous hydration and consider mesna.
-- **2024:** Alcohol intake increases breast cancer risk alongside prolonged estrogen exposure, family history, and radiation.
-- **2020:** Routine screening mammography beyond trial age lacks randomized evidence of breast cancer mortality reduction.
-
 | Number | What it means | Asked? |
 | --- | --- | --- |
 | >75 yr | No trial mortality benefit from routine screening mammography | 2020 |
@@ -409,6 +402,7 @@ Most tumors are infiltrating ductal carcinomas, and 70% to 80% express ER. Stage
 | CrCl <30 mL/min | Denosumab hypocalcemia risk; monitor serum calcium | — |
 | Every 1–2 yr | Follow-up mammography if life expectancy ≥5–10 yr | — |
 | 5–10 yr; yearly | Tamoxifen duration (including men); annual gynecologic exam | — |
+| Cyclophosphamide | Acrolein causes cystitis and myelosuppression; maintain vigorous hydration and consider mesna | 2025 |
 
 <p class="section-sources">Sources: <a href="?chapter=89#p1395">Hazzard pp. 1395–1406</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-550fdfd2885a7718c788d9b9,mcq-6b33c388396f05e09b68141c,mcq-e761fdbaf9a3e692c91a5d37,mcq-754300e4e14e133ec8506c3d">Asked 4x · 2026, 2025, 2024, 2020</a></p>

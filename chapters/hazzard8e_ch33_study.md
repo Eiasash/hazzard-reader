@@ -353,9 +353,6 @@ For the **Human Guide** technique, ask the patient's preferred side first. Touch
 
 ## Key numbers
 
-### What the exam asked
-- **2020:** Corrected acuity loss is pathologic; presbyopia, glare, and poor dark adaptation reflect normal aging.
-
 | Number | What it means | Asked? |
 |---|---|---|
 | Age 45 | Presbyopia onset in healthy aging; requires plus near lenses | 2020 |

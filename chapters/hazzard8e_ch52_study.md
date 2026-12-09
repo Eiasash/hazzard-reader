@@ -275,14 +275,6 @@ Consider surgery when **significant pain and disability persist** despite maxima
 
 ## Key numbers
 
-### What the exam asked
-- **2025:** Local heat or cold relieves hand osteoarthritis symptoms based on patient preference.
-- **2024:** Knee osteoarthritis shows medial tibiofemoral narrowing and osteophytes; tramadol increases mortality risk.
-- **2024:** Proton-pump inhibitors protect against nonsteroidal anti-inflammatory drug gastrointestinal bleeding.
-- **2024:** Intra-articular knee glucocorticoids are preferred when chronic kidney disease contraindicates oral NSAIDs.
-- **2022:** Knee bracing stabilizes the knee and prevents falls in knee osteoarthritis.
-- **2020:** Overweight increases hand osteoarthritis risk, whereas hyperthyroidism and smoking do not.
-
 | Number | What it means | Asked? |
 | --- | --- | --- |
 | ≤20 min | Maximum duration per local heat or cold application | 2025 |

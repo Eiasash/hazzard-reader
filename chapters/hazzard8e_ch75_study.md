@@ -445,15 +445,6 @@ Specialized surgical and transcatheter valve options fit selected older patients
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026:** Male sex improves surgical aortic valve replacement (SAVR) survival; emergency surgery, right failure, NYHA IV, renal failure, low LVEF, CABG, and mitral surgery worsen risk.
-- **2026:** Choose SAVR over transcatheter replacement (TAVR) for severe aortic stenosis (AS) with three-vessel coronary disease (CAD) needing CABG.
-- **2024:** TAVR raises pacemaker, paravalvular leak, and vascular risk vs SAVR; lowers stroke, bleeding, and atrial fibrillation (AF).
-- **2024:** Hoarseness (Ortner syndrome) in mitral stenosis (MS) reflects left atrial compression of left recurrent laryngeal nerve.
-- **2023:** Severe AS commonly shows left ventricular hypertrophy (LVH) on ECG; absence never excludes it.
-- **2021:** Severe aortic insufficiency (AI; regurgitation, AR) causes a diastolic murmur, wide pulse pressure, and Corrigan (water-hammer) pulse.
-
 | Measure | Value | Page / Asked |
 | :--- | :--- | :--- |
 | Infective endocarditis (IE) prophylaxis, oral | Amoxicillin 2 g 1 h prior; penicillin allergy: clindamycin 600 mg or cephalexin 2 g 1 h prior | [p. 1161](?chapter=75#p1161) · 2025 |
@@ -478,7 +469,6 @@ Specialized surgical and transcatheter valve options fit selected older patients
 | AI progression & echo schedule | LVESD >50 mm: 19%/yr events (vs 6% at 40–50 mm); echo 2–3 yr mild, 4–6 mo if >70 mm (up to 20%/yr) | [p. 1153](?chapter=75#p1153), [p. 1155](?chapter=75#p1155) |
 | AI surgery triggers | Symptomatic severe; asymptomatic LVEF <50%; consider LVESD >50 mm; possible dilatation >65 mm (×2 echoes); TAVR not advised | [p. 1155](?chapter=75#p1155) |
 | MS area & severity | Normal 4.0–5.0 cm² (usually symptomatic ~2.5–1.5); severe <1.0 cm², grad >10, PA >50 mm Hg (mod 1.0–1.5, 5–10, 30–50) | [p. 1156](?chapter=75#p1156) |
-
 
 <p class="section-sources">Sources: <a href="?chapter=75#p1149">Hazzard pp. 1149–1163</a> (<a href="?chapter=75#book-table-75-1">Tables 75-1</a>–<a href="?chapter=75#book-table-75-15">75-15</a>, <a href="?chapter=75#book-figure-75-1">Figure 75-1</a>).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-92f1bc01da4974c018371e81,mcq-4f72edde12c83ecaea816428,mcq-de92a386e0ddf092e78f5d24,mcq-ca4ef9243406c07cf8276806,mcq-65b34859cab672fc287d6c20,mcq-6773688c3c44df05d7ecb0b5,mcq-a48ff09dba8d7490a501c290,mcq-3e9b544b729728bac5b28c1c,mcq-8b25bc06ab666f9e2b1a5628,mcq-d2c5ea7ebee8dc1b114cfb92,mcq-76fb4ce0edbbab9f1ac529f2,mcq-451247c9890caf3f339aeb4d,mcq-1ca54bc9605d926030d7d932,mcq-c1702190897fa5c2a444d31c,mcq-e4cde6058ec0e9998ca3d55c">Asked 15x · 2026, 2025, 2024, 2023, 2021, 2020</a></p>

@@ -494,16 +494,6 @@ Sleep disturbances | 40% | p. 1263
 
 ## Key numbers
 
-### What the exam asked
-
-- **2025:** In winter exacerbations without prior-year admission or antibiotics, test for influenza; positive rhinovirus polymerase chain reaction (PCR) never excludes bacteria, procalcitonin is discouraged, and routine sputum culture waits for failure or *Pseudomonas* risk.
-- **2024:** Theophylline toxicity causes tachyarrhythmias and seizures without prior epilepsy; clearance falls with heart failure, cirrhosis, hypothyroidism, cimetidine, and ciprofloxacin.
-- **2024:** Haloperidol treats refractory nausea in advanced illness after ondansetron and metoclopramide fail; exclude constipation or obstruction first.
-- **2024, 2023:** Inhaled corticosteroids (ICS) link to dysphonia, candidiasis, cataracts, and indirect falls, not upper gastrointestinal bleeding.
-- **2021:** Aging compounds chronic obstructive pulmonary disease (COPD) by lowering cardiac output while raising peripheral resistance, pulmonary arterial pressure, and osteoporosis risk.
-
-### Must-know thresholds and rules
-
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Obstruction cutoff (GOLD vs GLI) | GOLD FEV₁/FVC <0.70 mislabels aging; GLI Z-score <−1.64 (5th percentile, to age 95) | [p. 1236](?chapter=81#p1236) · 2026 |
@@ -531,7 +521,6 @@ Sleep disturbances | 40% | p. 1263
 | Inhaler adherence & delivery | Nonadherence 50%–60%; lung delivery: SMI 40%–60%, DPI 10%–40%, pMDI 10%–20% | [p. 1255](?chapter=81#p1255) |
 | ICS add-on & LABA/LAMA watch | Add ICS ≥300/µL (nearly 40% eosinophilic; >2 flares/yr survival benefit); cardiac watch 30 d | [p. 1253](?chapter=81#p1253) |
 | ICS stop & roflumilast criteria | Consider stopping ICS <300 (<100/µL) or >1 yr flare-free; roflumilast if FEV₁ <50% + bronchitis | [p. 1254](?chapter=81#p1254) |
-
 
 <p class="section-sources">Sources: <a href="?chapter=81#p1235">Hazzard pp. 1235–1264</a>, <a href="?chapter=81#book-table-81-5">Tables 81-5</a>, <a href="?chapter=81#book-table-81-7">81-7</a>, <a href="?chapter=81#book-table-81-10">81-10</a>, <a href="?chapter=81#book-table-81-11">81-11</a>, <a href="?chapter=81#book-table-81-13">81-13</a>, <a href="?chapter=81#book-table-81-14">81-14</a>, <a href="?chapter=81#book-figure-81-2">Figure 81-2</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e53fe32921107e7f9d4490f5,mcq-1f85de60d97070cafa120390,mcq-5db8763148c6144657ed06fc,mcq-d70f2a703a025f91d3f9a0c2,mcq-f94957c688e051f74a5dd7d3,mcq-765f7737231c2578f2a85a38,mcq-8a61d27740b818d564cb66db,mcq-6a3a4989b7a53b19593f44a7,mcq-0a8fce186272773039f15df2,mcq-18741c7ea62219890efeda8a,mcq-26e8f15baa3a145e21c8d533,mcq-ad9a121e09ed2474df94ccb9,mcq-9e6331f91eab9337062372ca,mcq-1d7675d40164e88332093c6a">Asked 14x · 2026, 2025, 2024, 2023, 2021, 2020</a></p>

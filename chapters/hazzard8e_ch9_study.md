@@ -516,17 +516,6 @@ Nearly one-third of delirium cases are medication-related, most often from antic
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026:** Akinetic mutism mimics coma; transcortical motor aphasia impairs speech initiation while sparing repetition.
-- **2026:** MoCA abstraction tests shared categories, similarities, or proverbs between concepts.
-- **2025:** Charles Bonnet syndrome causes visual hallucinations with insight; grasp reflex localizes to frontal lobe.
-- **2024:** Broca aphasia impairs fluency and repetition; CN V loss abolishes corneal reflex.
-- **2024:** Peripheral CN VII palsy impairs eye closure and forehead wrinkling; central spares forehead.
-- **2023:** Nonfluent aphasia shows halting telegraphic speech, intact comprehension, and impaired repetition.
-- **2022:** Locked-in syndrome follows basilar artery occlusion causing bilateral pontine infarction.
-- **2021:** Essential tremor responds to beta-blockers; diabetic sensory ataxia causes wide-based, visually guided gait.
-
 | Number | What it means | Asked? |
 | --- | --- | --- |
 | **3/5** | Muscle movement against gravity only, not against resistance (key cutoff) | 2025 |
@@ -543,6 +532,7 @@ Nearly one-third of delirium cases are medication-related, most often from antic
 | 1–2 steps | Normal retropulsion recovery steps on pull test | — |
 | Up to 60% | Older adults with ≥1 neurologic sign (examine every older patient) | — |
 | Up to 20% | Hospitalized patients who develop delirium | — |
+| MoCA abstraction | Tests shared categories, similarities, or proverbs between concepts | 2026 |
 
 <p class="section-sources">Sources: <a href="?chapter=9#p133">Hazzard pp. 133–150</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2784f21c9ce37ffb19273f5d,mcq-969d468917902ea022b54f50,mcq-6885558109e8e77f5cee7a87,mcq-57c893ac288cd17663b1e3c3,mcq-b636980ea067e5dc8b2d57c5,mcq-c9d51b9f2f9b51f0a157938b,mcq-f8e2b002ef51e8ed9620074a,mcq-ff32d387904a513e1d0cd5a1,mcq-2424f3d42a504ae0a13087cd,mcq-1c216c76c7ca78a420618afe,mcq-798fb694dcfce37c2510c4c9,mcq-c1a3dda929d99ddfdddc6b5c,mcq-7a1406b4b7eebfa0139f33f4">Asked 13x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>

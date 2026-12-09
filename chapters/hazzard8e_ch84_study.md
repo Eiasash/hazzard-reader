@@ -404,11 +404,6 @@ Bleeding is painless and often chronic, though occasionally brisk. Endoscopic op
 
 ## Key numbers
 
-### What the exam asked
-
-- **2024:** Long-standing ulcerative colitis requires ongoing surveillance colonoscopy regardless of a prior normal exam.
-- **2023:** Post-hip-surgery acute colonic pseudo-obstruction (Ogilvie syndrome) is classically associated with hypokalemia.
-
 | Number | What it means | Asked? |
 |---|---|---|
 | >10 years | UC duration triggering surveillance colonoscopy (start at 8–10 years) | 2024 |

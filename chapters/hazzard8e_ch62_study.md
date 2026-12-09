@@ -516,17 +516,6 @@ AD biomarkers include CSF or plasma amyloid-beta 42:40 (Aβ42:40) ratio, phospho
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026:** Recurrent stroke with thrombocytopenia suggests APS; CSF tau with lacunes indicates mixed dementia.
-- **2026:** VasCog-2-WSO vascular dementia requires substantial decline impairing instrumental activities plus vascular imaging lesions.
-- **2025, 2022, 2021:** MCA stroke weakens face and arm; right causes neglect, left causes aphasia.
-- **2024, 2023:** Left stroke causes apraxia; Broca aphasia impairs fluency and repetition, sparing comprehension.
-- **2024:** Acute post-stroke seizures occur more frequently in hemorrhagic stroke than in ischemic stroke.
-- **2023, 2022:** ACA stroke causes leg-predominant weakness, abulia, gait apraxia, and urinary incontinence.
-- **2023:** Ipsilateral abducens palsy with contralateral hemiparesis localizes to pons; post-SAH hydrocephalus warrants lumbar puncture.
-- **2021:** Recurrent lobar hemorrhage suggests cerebral amyloid angiopathy; carotid stenosis drives artery-to-artery embolism.
-
 | Number | What it means | Asked? |
 | --- | --- | --- |
 | ~100 × 10⁶/mL | Chronic thrombocytopenia flagging APS in recurrent stroke | 2026 |
@@ -547,6 +536,7 @@ AD biomarkers include CSF or plasma amyloid-beta 42:40 (Aβ42:40) ratio, phospho
 | 140 mm Hg SBP | Target BP in acute ICH (if presenting 150–220 mm Hg) | — |
 | >3 cm | Cerebellar ICH size threshold for surgical evacuation | — |
 | 60 mg q4h | Oral nimodipine dose in aneurysmal subarachnoid hemorrhage | — |
+| Post-SAH hydrocephalus | Warrants lumbar puncture (or CSF drainage/shunt) | 2023 |
 
 <p class="section-sources">Sources: <a href="?chapter=62#p953">Hazzard pp. 953–979</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-08ad58cb588514eb5cb52bcb,mcq-a27bfbe9359d6d1da40dbdc6,mcq-5df16a1d0d61c7ad67f08df6,mcq-2bf17228f99344b4887b156b,mcq-f8e2b002ef51e8ed9620074a,mcq-de35ec8f8613614fad033467,mcq-ce5e6c2fec8b48bc7e0444b6,mcq-e093e5a4b6fbeef11a52e246,mcq-87d97d9a7a60602c31a10797,mcq-04094d640ab7256b38fe0c81,mcq-452a5972839367e2dbab3541,mcq-1c216c76c7ca78a420618afe,mcq-c659381a9b8442881efcb5a1,mcq-76c3fe4d0034388d48825975,mcq-b46cd8ffb128f21dac24b95e,mcq-0ed5d2ae800de06734a63b64,mcq-e6b1e9f6cadbead54a532673,mcq-fd265aa00a76f0d393b73d2a">Asked 18x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>

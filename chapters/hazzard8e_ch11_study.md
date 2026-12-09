@@ -326,14 +326,6 @@ Prevention in this setting shifts toward **immediate comfort** and function, inc
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026:** Beers Criteria advise avoiding benzodiazepines (clonazepam) due to delirium, cognitive decline, falls, and fractures.
-- **2024:** Weigh remaining life expectancy against time-to-benefit for cancer screening; continue diabetes and hearing screening.
-- **2023:** Pair annual influenza immunization with sequential pneumococcal vaccination in older adults with COPD.
-- **2022:** Adult meningococcal vaccination is risk-based (asplenia, complement deficiency/inhibitor, HIV), unlike routine age-based vaccines.
-- **2022:** Avoid asymptomatic preventive interventions when harms precede benefit or comorbidities prevent curative treatment.
-
 | Number | What it means | Asked? |
 | :--- | :--- | :--- |
 | 0.5 mg 3x/day | Clonazepam regimen in 2026 stem; avoid benzodiazepines per Beers Criteria | 2026 |

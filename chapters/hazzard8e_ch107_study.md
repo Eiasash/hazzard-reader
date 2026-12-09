@@ -385,15 +385,6 @@ Hematopoietic stem cell transplant (prospective) | 68% | p. 1730
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026:** Zoster risk rises with age, impaired T-cell immunity, and systemic lupus erythematosus (SLE).
-- **2023:** Ophthalmic zoster still warrants oral antiviral therapy even late without ongoing new vesicles.
-- **2022:** Severe immune compromise (e.g. untreated CLL) or disseminated zoster requires IV acyclovir.
-- **2022:** Adult meningococcal vaccination is risk-based, unlike age-based influenza, pneumococcal, and zoster vaccines.
-- **2021:** PHN risk rises with prodromal/severe pain, severe rash, ophthalmic zoster—not intercostal location.
-- **2020:** Recommend RZV to older spouses of zoster patients to prevent zoster and PHN.
-
 | Number | What it means | Asked? |
 | :--- | :--- | :--- |
 | 800 mg 5×/day × 7 d | Oral acyclovir for immunocompetent or ophthalmic zoster | 2023 |
@@ -416,6 +407,8 @@ Hematopoietic stem cell transplant (prospective) | 68% | p. 1730
 | 97% / 91% | RZV efficacy at 50–69 / ≥70 yr (4-wk pre-immunosuppression gap) | — |
 | 24 h / 7–10 d / 2–4 wk | Zoster rash course: vesicles appear / crust / heal | — |
 | 10–14 / 1000/yr | Zoster incidence above age 65 (30% lifetime; 50% by 85) | — |
+| Risk-based (adult) | Adult meningococcal vaccination is risk-based, unlike age-based influenza, pneumococcal, and zoster vaccines | 2022 |
+| PHN risk factors | Prodromal/severe pain, severe rash, ophthalmic zoster—not intercostal location | 2021 |
 
 <p class="section-sources">Sources: <a href="?chapter=107#p1719">Hazzard pp. 1719–1730</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-20ec42c28a8afefb8a0ba9b1,mcq-ac1abd6998b64fa59be16762,mcq-c6b00b5d138b700320dd560b,mcq-b12477251a8488577c30c601,mcq-e2f476b23df1d76c68961d12,mcq-d99b606239fb4820b0b484db">Asked 6x · 2026, 2023, 2022, 2021, 2020</a></p>
