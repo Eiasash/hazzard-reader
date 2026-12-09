@@ -77,6 +77,16 @@ Different linkage roles address distinct levels of complexity. Information-and-r
 6. **Reassessment** (reevaluation) over time as health, functional, or caregiver circumstances change.
 7. **Outcome evaluation** to confirm whether the patient's goals were actually achieved.
 
+**Workflow — geriatric social work case management process (p. 279)**
+
+```flow
+Screening (identify need for coordinated services) -> Assessment (problems, eligibility, finances, collateral input) (p. 279)
+Care planning (anchored in the older adult's perceived needs) -> Implementation (link to services) -> Monitoring delivery (p. 279)
+Does ongoing care reveal changing needs or service gaps (p. 279)?
+yes: Reevaluate needs, interventions, and community resources, then update the care plan (p. 279)
+no: Conduct outcome evaluation to confirm whether patient goals were achieved (p. 279)
+```
+
 ### Addressing refusal, mediation, and advocacy
 
 Before treating service refusal as poor insight, explore stigma, prior institutional discrimination, and fear of losing independence or privacy. Clarifying the social worker's concrete role or offering an acceptable alternative often enables engagement.
@@ -250,6 +260,17 @@ A single red flag prompts structured evaluation without prematurely assigning in
 
 Reporting laws vary by jurisdiction, yet adults with **decision-making capacity** accept or decline help voluntarily. Victims often fail to recognize mistreatment or fear losing a sole caregiver. Social workers address power imbalances, coordinate protective safety planning, and follow up rather than assuming reports guarantee safety. All forms of elder abuse can also occur in institutional settings (see Chapter 48).
 
+**Algorithm — evaluating suspected elder abuse or neglect (p. 283)**
+
+```flow
+Recognize red flags (injuries, pressure wounds, withdrawal, sudden asset transfers) in community or institutional settings (p. 283)
+Interview the older adult across multiple contacts if needed and take complaints from cognitively impaired adults seriously (p. 283)
+Report according to local reporting laws and evaluate risk of mistreatment (p. 284)
+Does the older adult have decision-making capacity (p. 284)?
+yes: Respect voluntary acceptance or refusal of help while addressing power imbalances and protection strategies (p. 284)
+no: Engage local authorities and protective personnel in safety planning for an adult lacking capacity (p. 284)
+```
+
 ### Cognitive impairment and dementia
 
 Dementia affects **approximately 7%** of adults older than 65 years (<a href="?chapter=20#book-table-20-5">Table 20-5</a>). Older adults with high cognitive reserve can remain intact in some activities while impaired in others. Formal cognitive screening therefore helps clarify suspected decline. Major risk factors include:
@@ -281,6 +302,16 @@ Anxiety and depression are the most common mental health conditions in older adu
 | **Bipolar disorder (I and II)** | **<1%**; risks: family history, high stress, substance misuse | Untreated illness worsens with age; often coexists with anxiety and substance use; **older men, especially untreated, face high suicide risk** |
 | **Schizophrenia** | **~1%**; risks: family history, birth complications, early substance misuse; onset usually ages 20s–30s (rare after **40**) | Late-onset disease is believed to be more common in women, with milder positive symptoms and less impairment; depression and substance misuse are common |
 | **Intellectual disabilities and autism spectrum disorder** | Childhood onset; risks: family history, birth complications, maternal health or age; prevalence hard to estimate | May remain undiagnosed in functionally independent adults (especially autism); focus on community linkage, advocate support, and medical monitoring |
+
+```chart
+type: bar
+title: General prevalence of cognitive and mental health conditions in older adults (%)
+Dementia (age > 65, approximately) | 7% | p. 284
+Depression (general, up to 44% if homebound or isolated) | 5% | p. 284
+Anxiety (approximately) | 5% | p. 284
+Substance use disorders (approximately) | 4% | p. 284
+Schizophrenia (approximately) | 1% | p. 284
+```
 
 Stigma keeps many older adults suffering in silence, compounded by language barriers and limited culturally appropriate services. Ask about onset, distress, and functional change rather than attributing symptoms to normal aging or dementia. Social workers collaborate with prescribers and deliver structured **cognitive-behavioral therapy (CBT)**, interpersonal therapy, and problem-solving treatments. Both pharmacologic and psychosocial therapies are effective in older adults.
 

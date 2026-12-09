@@ -95,6 +95,15 @@ Every patient needs neuropsychological testing of memory, attention, language, a
 
 Amyloid or tau PET may be considered to evaluate differential diagnoses. Cerebrospinal fluid (CSF) assays for amyloid and tau serve the same role. However, none of these tools can resolve perivascular neuronal tau at a cortical sulcal depth.
 
+**Workflow — evaluating a living patient with suspected CTE or remote TBI (p. 997, p. 1000)**
+
+```flow
+Document head-impact history (contact sports, concussions, subconcussive blows, military blasts, physical abuse) and behavioral, cognitive, mood, or motor symptoms (p. 997, p. 1000) -> Perform neurologic exam targeting LBD, parkinsonism, language deficits, muscle fasciculations, and motor neuron disease (p. 1000) -> Obtain neuropsychological testing (memory, attention, language, visuospatial), routine labs, and brain MRI (p. 1000)
+Additional biomarker testing needed to evaluate competing neurodegenerative diagnoses (p. 1000)?
+yes: Consider amyloid or tau PET, or CSF amyloid and tau assays, noting no test confirms CTE during life (p. 997, p. 1000)
+no: Manage observable symptoms and coexisting disorders while counseling family that CTE requires postmortem diagnosis (p. 997, p. 1000, p. 1005)
+```
+
 > Current practice (not the book): Alzheimer-type tau PET tracers have limited utility and specificity for CTE p-tau. Conventional blood biomarkers also perform poorly, unlike Hazzard's PET suggestion.
 
 > Current practice (not the book): Traumatic encephalopathy syndrome (TES) criteria require substantial repetitive head impacts, not single TBI. Patients need progressive cognitive or behavioral symptoms without another cause. These criteria are research-only, not a CTE diagnosis.
@@ -149,6 +158,15 @@ Expert neuropathologist consensus exercises show strong reliability for identify
 | 2016 validation panel | 27 cases (17 CTE) | Rater–CTE odds ratio 72.11 (95% confidence interval 19.5 to 267.0) blinded; 256.91 (95% confidence interval 63.6 to 1558.6) unblinded |
 | Mayo Clinic Brain Bank | 66 athletes vs 198 controls | CTE in 21/66 (32%) contact-sport athletes; 0/198 non-trauma controls |
 
+```chart
+type: bar
+title: CTE vs ARTAG frequency in autopsy validation cohorts (%)
+Older Europeans with ARTAG (n = 310) | 38% | p. 1004
+Contact-sport athletes with CTE, Mayo Bank (21/66) | 32% | p. 1004
+Older Europeans with CTE (0/310) | 0% | p. 1004
+Non-trauma controls with CTE, Mayo Bank (0/198) | 0% | p. 1004
+```
+
 <p class="section-sources">Sources: <a href="?chapter=64#p997">Hazzard p. 997–999, 1001, 1003–1004</a>.</p>
 
 ## Staging CTE
@@ -175,6 +193,15 @@ Restricted grading defines **low CTE** as fewer than 5 of 10 features (stages I�
 - Hippocampal CA4 (with dendritic swellings) and CA2
 - Entorhinal cortex and amygdala
 - Thalamus, mammillary body, and cerebellar dentate nucleus
+
+**Algorithm — CTE neuropathological diagnosis and McKee staging (p. 1000–1004)**
+
+```flow
+Confirm ≥1 pathognomonic cortical lesion on p-tau IHC: perivascular neuronal NFTs and disordered neurites at sulcal depth (purely astrocytic tau is ARTAG, not CTE) (p. 1004) -> Stage I (Mild): 1-2 isolated sulcal-depth perivascular foci without required Aβ pathology (p. 1000, p. 1004) -> Stage II (Mild): ≥3 larger multiregional lesions plus superficial sulcal-wall and gyral-crest NFTs, medial temporal lobe spared (p. 1000)
+Medial temporal lobe spread or ≥5 of 10 restricted-block NFT features present (p. 1000, p. 1001, p. 1004)?
+yes: High CTE (Stages III-IV): confluent patches with hippocampus (CA4, CA2, CA1), entorhinal cortex, amygdala (III), progressing to dense diencephalon, brainstem, cerebellar dentate, and spinal cord (IV) (p. 1000, p. 1004)
+no: Low CTE (Stages I-II): fewer than 5 of 10 consensus NFT features with focal cortical distribution (p. 1001, p. 1004)
+```
 
 <p class="section-sources">Sources: <a href="?chapter=64#p1000">Hazzard p. 1000–1005</a>; Harrison 22e p. 3577.</p>
 

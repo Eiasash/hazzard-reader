@@ -132,6 +132,16 @@ Facility-level indirect harms affect residents who never received antibiotics th
 
 Since 1998, ethics frameworks have classified antibiotics as life-sustaining therapy to clarify in advance directives. Antibiotics can provide **palliative symptom relief** for reversible infections like painful oral or esophageal candidiasis. Withholding diagnostic testing is prudent when results cannot improve comfort beyond symptomatic antipyretics.
 
+**Algorithm — geriatric antimicrobial prescribing and culture stewardship (pp. 1670–1671)**
+
+```flow
+Apply preset clinical criteria before culturing and avoid routine wound swabs or chronic-catheter urine cultures (p. 1671)
+Serious infection such as sepsis present requiring rapid therapeutic levels (p. 1670)?
+yes: Give full initial loading dose promptly (never start low, go slow), then adjust maintenance for renal or hepatic function (p. 1670)
+no: Target confirmed infection with simplest regimen (at most twice daily), checking interactions and tissue perfusion (p. 1670)
+Reassess with culture data, consider OPAT or oral step-down, and align with advance directives or palliative goals (p. 1671)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=104#p1667">Hazzard p. 1667</a>, <a href="?chapter=104#p1670">pp. 1670–1671</a> · <a href="?chapter=104#book-figure-104-2">Figure 104-2</a></p>
 
 ## Major infections and empiric antimicrobial regimens
@@ -151,6 +161,15 @@ Sepsis also leaves lasting disability in older survivors. Moderate-to-severe cog
 Classic infective endocarditis signs are blunted at age 65 years or older. Fever occurs in **55% and leukocytosis in 25%**, compared with 80% and 60% in younger adults. Calcified valves and prosthetic shadowing limit transthoracic echocardiography (TTE), whereas transesophageal echocardiography (TEE) increases diagnostic yield by 45%.
 
 ¹⁸F-fluorodeoxyglucose positron emission tomography/computed tomography (¹⁸F-FDG-PET/CT) aids diagnosis when echocardiography is nondiagnostic. It helps confirm prosthetic-valve infection in patients with positive blood cultures. Streptococci and staphylococci lead native-valve disease, though enterococci and gram-negative rods rise with age.
+
+```chart
+type: bar
+title: Classic infective endocarditis signs in older vs younger adults (%)
+Fever, age 65 years or older | 55% | p. 1671
+Fever, younger adults | 80% | p. 1671
+Leukocytosis, age 65 years or older | 25% | p. 1671
+Leukocytosis, younger adults | 60% | p. 1671
+```
 
 **Empiric endocarditis antimicrobial regimens and clinical notes**
 
@@ -337,6 +356,15 @@ Drug fever is common in older adults. **Deep venous thrombosis (DVT)**, with or 
 | Basic and cross-sectional imaging | Chest radiograph; then chest, abdominal, and pelvic computed tomography (CT) if unrevealing |
 
 When the **ESR is elevated**, consider temporal artery biopsy even without cranial symptoms or physical findings. ¹⁸F-FDG-PET/CT outperforms tagged white-cell or gallium scans. Small studies show cranial uptake in 64% to 82% of GCA cases. Corticosteroids given beyond a few days sharply lower ¹⁸F-FDG-PET/CT and biopsy sensitivity.
+
+**Algorithm — diagnostic evaluation of fever of unknown origin in older adults (pp. 1675–1676)**
+
+```flow
+Confirm classic FUO: fever over 38.3 C for at least 3 weeks, undiagnosed after 1 week evaluation (p. 1675) -> Complete baseline history, exam, labs (CBC, CMP, TSH, ESR, CRP, IGRA, HIV, CK, ANA, SPEP), CXR, and cultures (p. 1676)
+Initial evaluation unrevealing with elevated ESR in an older adult (p. 1676)?
+yes: Consider temporal artery biopsy (even without cranial signs) or early 18F-FDG-PET/CT before prolonged steroids (p. 1676)
+no: Obtain chest, abdominal, and pelvic CT, or consider 18F-FDG-PET/CT to detect occult infection, vasculitis, or neoplasm (p. 1676)
+```
 
 <p class="section-sources">Sources: <a href="?chapter=104#p1668">Hazzard p. 1668</a>, <a href="?chapter=104#p1675">pp. 1675–1676</a> · <a href="?chapter=104#book-table-104-2">Table 104-2</a> · Harrison 22e · European League Against Rheumatism (EULAR) 2023</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c8b02247f79a908e51cd5f6b,mcq-69627e46d0dee853a8d53e0e,mcq-863336ec5faa197f470aa3e6">Asked 3x · 2026, 2024, 2021</a></p>

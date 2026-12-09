@@ -43,6 +43,15 @@ Including mental health disorders alters prevalence estimates and care planning 
 - 3 physical conditions: 30%
 - 4 physical conditions: 37%
 
+```chart
+type: line
+title: Depression prevalence in adults aged 50 to 74 by physical condition count (%)
+1 physical chronic condition | 14% | p. 607
+2 physical chronic conditions | 21% | p. 607
+3 physical chronic conditions | 30% | p. 607
+4 physical chronic conditions | 37% | p. 607
+```
+
 In high-income countries, **socioeconomic status (SES)** strongly affects the age at which multimorbidity begins. In a 2012 Scottish study (<a href="?chapter=41#book-figure-41-3">Figure 41-3</a>), people in the poorest areas developed MCC earlier. Their onset occurred 10 to 15 years earlier on average than peers in the most affluent neighborhoods. Low SES in that study was particularly linked to mental health disorders co-occurring with MCC.
 
 This area-level disparity begins in the second decade of life and disappears in the eighth decade. Survival bias may explain why this gap narrows in very old age. All groups show a **steep rise at age 50**, reaching 80.6% to 82.9% by age 85 and older. At ages 50 to 54, prevalence is 18.3% in the most affluent decile versus 36.8% in the most deprived.
@@ -153,6 +162,15 @@ Many patients with polypharmacy take **potentially inappropriate medications (PI
 
 Incorporate **patient and family preferences and therapy goals** when choosing drugs to stop. Set a concrete plan to taper or stop the drug, and monitor for withdrawal or rebound symptoms. Communicate the plan across clinicians so another service does not restart it. Evidence-based algorithms are available through the Canadian Deprescribing Network (`www.deprescribing.org`).
 
+**Algorithm — systematic deprescribing in multiple chronic conditions (p. 610–611)**
+
+```flow
+Review every medication using explicit criteria (Beers, STOPP/START) and implicit judgment (10-question MAI) (p. 610–611)
+Any deprescribing trigger present: no valid indication, duplication, organ impairment, interaction, lack of time to benefit, low effect, adverse event, or high cost (p. 611)?
+yes: Incorporate patient and family goals, plan tapering or stopping, and monitor for clinical effects (p. 611)
+no: Continue evidence-based therapy and reassess when organ function or health trajectory changes (p. 610–611)
+```
+
 > Current practice (not the book): 5-step deprescribing screens for prescribing cascades, like a diuretic for amlodipine edema. Also reconcile medications at every care transition.
 
 ### Appraising limited clinical trial evidence
@@ -219,6 +237,15 @@ Guided by priorities, trajectory, and time to benefit, **periodically review all
   2. Ensure everyone shares the same information.
   3. Identify sources of differing recommendations.
   4. Brainstorm alternative options.
+
+**Algorithm — stepwise patient-centered care for multiple chronic conditions (p. 612–613)**
+
+```flow
+Elicit, document, and share patient health goals and priorities across the care team (p. 612–613) -> Ask permission to discuss health trajectory over 1–2, 2–5, 6–10, or 10+ year horizons (p. 613) -> Evaluate treatment burden (approximately 40% affected, average 2 hours/day on tasks) and compare time to benefit against trajectory (p. 613)
+Care harmful, overly burdensome, or misaligned with priorities and time to benefit (p. 613)?
+yes: Stop or simplify misaligned care, align clinicians around shared priorities, and respect informed patient choices (p. 613)
+no: Continue goal-concordant care and revisit priorities after major health or life transitions (p. 613)
+```
 
 <p class="section-sources">Sources: <a href="?chapter=41#p612">Hazzard p. 612–613</a></p>
 

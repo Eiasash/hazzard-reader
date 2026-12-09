@@ -216,6 +216,10 @@ Yet medication overuse remains widespread in residential care. A study of newly 
 
 ## Antipsychotics and prescribing rules
 
+![Table 60-8: Select antipsychotic dosages and side effects (p. 928)](hazzard8e_ch60_table60-8_p928.webp)
+
+![Table 60-9: Antidepressant oral dosages and side effects (p. 929)](hazzard8e_ch60_table60-9_p929.webp)
+
 ### General psychotropic starting principles
 
 Older adults face higher medication harm from physiologic changes and clinical complexity. Five key factors drive this vulnerability:

@@ -41,6 +41,13 @@ The [Temel trial](https://pubmed.ncbi.nlm.nih.gov/20818875/) studied newly diagn
 
 Early referral before a crisis matters because benefits take months to emerge. In advanced cancers with good performance status, quality-of-life gains often reached significance at **month 4**. In lung and gastrointestinal cancers, benefits appeared at week 24 rather than week 12. In ENABLE III, starting care at diagnosis instead of delaying 3 months raised 1-year survival (63% vs 48%).
 
+```chart
+type: bar
+title: ENABLE III 1-year survival by palliative care timing (%)
+Early concurrent care at cancer diagnosis | 63% | p. 1047
+Delayed initiation 3 months after diagnosis | 48% | p. 1047
+```
+
 ### Noncancer illness and hospice
 
 Evidence also supports palliative care in chronic noncancer illness. A meta-analysis of **28 trials** (13,664 adults, mean age 74 years) showed fewer emergency visits, hospitalizations, and symptoms. Cohorts included 10 heart failure, 11 multimorbidity, 4 dementia, and 3 chronic obstructive pulmonary disease (COPD) trials. Dementia trials were least promising, highlighting the need for dementia-tailored models.
@@ -73,6 +80,16 @@ Manage behavioral symptoms of dementia in five steps. The American Geriatrics So
 > Current practice (not the book): Avoid antipsychotics unless documented nonpharmacologic care fails or serious harm threatens. Attempt periodic deprescribing if used.
 
 Unrecognized pain often drives agitation, so assess pain directly using self-report whenever communication permits. When self-report fails, score the [Pain Assessment in Advanced Dementia (PAINAD)](https://aci.health.nsw.gov.au/__data/assets/pdf_file/0017/212921/Pain-assessment-advanced-dementia-scale.pdf) scale (**0–10**) during care or movement. This observer-rated tool scores five behaviors: breathing, negative vocalization, facial expression, body language, and consolability. In nursing-home dementia, an empiric stepwise protocol (acetaminophen first, then opioids) reduced agitation by 17%.
+
+**Algorithm — stepwise management of behavioral symptoms in dementia (pp. 1047–1048)**
+
+```flow
+Identify specific behavior and severity (p. 1047) -> Identify and remove physiologic or environmental triggers, assessing pain with PAINAD if needed (p. 1048)
+Trial nonpharmacologic measures and empiric stepwise pain treatment (acetaminophen, then opioids if nonresponsive) (p. 1048)
+Do behaviors remain refractory and threaten patient or caregiver safety (p. 1048)?
+yes: Consider targeted pharmacotherapy as a last resort rather than first-line antipsychotics (p. 1048)
+no: Continue nonpharmacologic strategies and reassess symptoms regularly (p. 1047)
+```
 
 ### Weight loss, dysphagia, and feeding tubes
 
@@ -164,6 +181,16 @@ Prognostication aligns care goals with realistic expectations. It prevents expos
 | **1. Estimating** | Integrate chronic diseases, labs, function, and cognition; clinicians overestimate survival by **3- to 5-fold** (5.3-fold at hospice referral), so use validated indices (www.ePrognosis.org) |
 | **2. Communicating** | Skilled disclosure does not worsen anxiety or depression; explore understanding, ask permission, share **time ranges** (days to weeks, weeks to months, months to years) or best/worst/most common scenarios, and use empathic naming and therapeutic silence |
 | **3. Interpreting** | Families' estimates are often more optimistic due to faith, perceived strength, and appearance; explain the clinical factors behind your estimate and ask how it shaped their thinking |
+
+**Workflow — three-step geriatric prognostication and care alignment (pp. 1050–1052)**
+
+```flow
+Estimate prognosis with validated indices (ePrognosis) integrating multimorbidity, labs, function, and cognition (p. 1051) -> Ask understanding and permission, then share time ranges or best-worst-most common scenarios (p. 1052)
+Explain clinical factors behind the estimate and explore patient or surrogate interpretation (p. 1052)
+Does a preventive intervention's time horizon to benefit exceed remaining life expectancy (p. 1050)?
+yes: Avoid preventive measures such as cancer screening or tight glycemic control that cause immediate harm without benefit (p. 1050)
+no: Align disease-directed and palliative care plans with realistic patient goals (p. 1050)
+```
 
 <p class="section-sources">Sources: <a href="?chapter=67#p1050">Hazzard pp1050–1052</a>; Harrison 22e, pp77, 88.</p>
 

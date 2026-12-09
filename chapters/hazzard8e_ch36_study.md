@@ -292,6 +292,15 @@ Do not screen after a total hysterectomy for benign disease. Vaginal cuff cytolo
 
 Many women do not know whether their cervix remains, so inspect directly and obtain pathology records before stopping. Continue annual internal pelvic exams indefinitely for DES daughters. Biopsy any visually suspicious cervix regardless of age. Hazzard's screening schedule uses cytology plus HPV cotesting every 5 years after age 30.
 
+**Algorithm — discontinuing cervical cancer screening in older women (p. 537)**
+
+```flow
+Confirm cervical status by exam or pathology records: total hysterectomy for benign disease needs no screening (p. 537)
+Cervix present: age 65 or older, low risk (no CIN 2/3 in 25 years, HIV, immunosuppression, genital cancer, or DES), and adequate negative screening in past 10 years (p. 537)?
+yes: Stop routine cervical screening; a new sexual partner after age 65 does not restart screening (p. 537)
+no: Continue screening until criteria met, for at least 25 years after CIN 2+, or annually indefinitely if HIV-positive (p. 537)
+```
+
 > Current practice (not the book): Israel's health basket covers cervical screening for women aged 25–65. Women 65 or older without screening in the past 10 years qualify for one test.
 
 <p class="section-sources">Sources: <a href="?chapter=36#p535">Hazzard pp. 535–537, 539</a>; Harrison 22e, p. 713; <a href="https://www.who.int/news-room/fact-sheets/detail/cervical-cancer">World Health Organization (WHO) fact sheet, 2026</a>; <a href="https://www.gov.il/BlobFolder/policy/mk01-2023/he/files_circulars_mk_mk01_2023.pdf#page=16">Israel Ministry of Health Circular 1/2023</a>.</p>
@@ -361,6 +370,15 @@ Half of simple cysts under 10 cm resolve spontaneously. Complex masses with locu
 
 In Hazzard, repeat ultrasound and serum cancer antigen 125 (CA-125) in 3 to 6 months for low-risk simple cysts. This applies when asymptomatic cysts stay under 10 cm with normal CA-125. **Refer urgently for cysts 10 cm or larger, complex features, or elevated CA-125.**
 
+**Algorithm — evaluating a postmenopausal adnexal mass (p. 539)**
+
+```flow
+Perform transvaginal ultrasound (preferred initial imaging) and serum CA-125; use MRI if indeterminate or CT for suspected extraovarian spread (p. 539)
+Asymptomatic simple ovarian cyst smaller than 10 cm with normal serum CA-125 (p. 539)?
+yes: Repeat transvaginal ultrasound and CA-125 in 3 to 6 months, as half resolve spontaneously (p. 539)
+no: Urgent gynecologic consultation for cyst 10 cm or larger, complex features, or elevated CA-125 (p. 539)
+```
+
 > Current practice (not the book): Postmenopausal asymptomatic unilateral, unilocular simple cysts 3 cm or less need no routine follow-up. This modifies the book's rule for cysts under 10 cm.
 
 ### Ovarian cancer
@@ -400,6 +418,15 @@ Common menopausal symptoms span vasomotor, genitourinary, and neurocognitive dom
 Estrogen remains the most effective therapy for vasomotor symptoms. Systemic hormone therapy (HT) declined after the Women's Health Initiative (WHI) enrolled postmenopausal women aged 50 to 79.
 
 **In the WHI, systemic estrogen alone raised stroke risk with a relative risk of 1.39.** Estrogen plus progestin raised coronary events (1.28), breast cancer (1.26), and pulmonary embolism (2.13). Absolute risks were much lower in younger, recently menopausal women.
+
+```chart
+type: bar
+title: WHI relative risk of adverse events with systemic hormone therapy (RR, baseline 1.0)
+Estrogen alone, stroke | 1.39 | p. 540
+Estrogen plus progestin, coronary events | 1.28 | p. 540
+Estrogen plus progestin, breast cancer | 1.26 | p. 540
+Estrogen plus progestin, pulmonary embolism | 2.13 | p. 540
+```
 
 Hazzard considers initiating systemic HT after age **65** contraindicated. Continuing prior therapy should be individualized at the lowest effective dose and never used solely for disease prevention. Add progestin whenever the uterus is intact. Given stroke and cardiovascular associations, most women older than 65 choose to discontinue systemic therapy.
 

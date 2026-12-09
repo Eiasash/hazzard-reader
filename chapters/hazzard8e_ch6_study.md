@@ -91,6 +91,12 @@ Figure 6-4 maps exposures across infancy, childhood, early and middle adulthood,
 
 The structural perspective asks why housing insecurity, dangerous work, and restricted education recur across life. The **weathering hypothesis** links cumulative structural disadvantage to earlier and heavier chronic disease burden. Asking only about deficits misses protective assets like spiritual practices, community meals, and lifelong coping skills. However, resilience never excuses leaving structural barriers unaddressed.
 
+**Timeline — life-course social determinants and health disparities pathway (p. 97, 100–101)**
+
+```flow
+Fetal and infant critical developmental windows: early adversity can leave lasting health effects (p. 100–101) -> Childhood and adulthood: cumulative structural exposures across environmental, sociocultural, behavioral, and biological domains (p. 97, 100–101) -> Weathering and chronic stress accumulation: disproportionate chronic disease burden across groups (p. 100) -> Late-life care: assess both cumulative barriers and protective coping strengths without treating race as biology (p. 98, 101–102)
+```
+
 ### Population-specific barriers require individual questions
 
 Indigenous older adults face displacement and uneven care alongside strong cultural resources. Immigrant subpopulations are highly diverse, so avoid broad Latinx or Asian generalizations. Clarify each patient's preferred language, disrupted support networks, and legal eligibility.
@@ -129,6 +135,15 @@ Clinicians can immediately adapt communication, arrange interpreters, and ask pe
 - Funded medical-social links
 
 Identifying unmet social needs without a clinic workflow limits real-world impact. Before screening, decide who asks privately, which CBOs can realistically respond, and how referrals are documented and verified. Counting unfulfilled meal or transport referrals masks bottlenecks needing collective service or policy reform.
+
+**Algorithm — clinic social determinants screening and verified referral workflow (p. 102–104)**
+
+```flow
+Use open-ended life-story prompts across visits in the patient's preferred language, pronouns, and chosen support network (p. 102–103) -> Avoid assuming social identity, withholding standard therapy, or committing attribution error (p. 103)
+Unmet social, economic, housing, transport, or trauma-related need identified (p. 102–103)?
+yes: Match patient priorities with vetted community-based services or integrated mental health care, check waitlists and access, document, and verify follow-up (p. 103–104)
+no: Document protective coping strengths and revisit social context as health or support needs change (p. 102)
+```
 
 ### Community-based services: match the service to the actual bottleneck
 

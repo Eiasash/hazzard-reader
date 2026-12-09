@@ -19,6 +19,15 @@ Symptomatic **osteoarthritis (OA)** affects roughly 240 million people worldwide
 | Hip | ~10% at age ≥45 years | More common in European ancestry |
 | Foot | 17% at age >50 years (one study) | Disabling in 9.5% of adults >50 years |
 
+```chart
+type: bar
+title: Pooled radiographic thumb-base osteoarthritis prevalence by age and sex (%)
+Men at age 50 | 5.8% | p. 779
+Women at age 50 | 7.3% | p. 779
+Men at age 80 | 33% | p. 779
+Women at age 80 | 39% | p. 779
+```
+
 **Obesity** is the strongest modifiable risk factor. Reaching normal weight cuts estimated knee OA incidence by 21% in men and 33% in women. Excess weight also raises hand and foot OA risk via systemic metabolic effects.
 
 Links between obesity and hip OA are less consistent. Single-leg stance places 3 to 6 times body weight across the knee. Adipokines such as leptin also drive pain across non-weight-bearing joints.
@@ -130,6 +139,15 @@ Aspirate any acute, warm, or atypical joint effusion, because known OA never exp
 
 Counts above 2,000 WBC/mm³ (such as 45,000/mm³) suggest inflammatory or infectious arthritis. These effusions require Gram stain, culture, and crystal search under polarized light. Crystals confirm gout or pseudogout without excluding coexisting infection. Serum hyaluronan and C-telopeptide of type II collagen (CTX-II) remain investigational.
 
+**Algorithm — clinical diagnosis and effusion workup in suspected osteoarthritis (pp. 781–783)**
+
+```flow
+Activity-related joint pain with morning stiffness 30 minutes or less (p. 781) -> Examine for joint-line tenderness, crepitus, or bony enlargement (p. 782)
+Are atypical features, stiffness over 1 hour, or an inflammatory effusion present (p. 781)?
+yes: Perform arthrocentesis (OA shows under 2,000 WBC/mm3 and no crystals) and targeted labs or radiographs to exclude mimics (p. 783)
+no: Diagnose OA clinically without routine MRI or inflammatory blood tests and start multimodal care (p. 783)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=52#p782">Hazzard p. 782–784</a>; Harrison's Principles of Internal Medicine, 22nd ed. p. 2946, 2958.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-21da5c61dfcebe5d355fab8f">Asked 1x · 2024</a></p>
 
@@ -209,6 +227,16 @@ No disease-modifying osteoarthritis drugs (DMOADs) are currently marketed. Bisph
 **Intra-articular hyaluronic acid** lacks clear benefit in bias-adjusted meta-analyses, especially in hip OA. Hazzard allows hyaluronic acid only as a last resort. Platelet-rich plasma (PRP) and mesenchymal stem cells (MSCs) are experimental, unapproved, and restricted to trials. Osteoarthritis Research Society International (OARSI) and ACR/AF advise against PRP, MSCs, botulinum toxin, and prolotherapy.
 
 > Current practice (not the book): NICE notes 2–10 weeks of steroid relief. European Alliance of Associations for Rheumatology (EULAR) caps injections at 3–4/joint/year. The 2026 ACR update strongly advises hip ultrasound guidance and opposes hyaluronic acid.
+
+**Algorithm — comorbidity-guided pharmacologic escalation in osteoarthritis (pp. 787–789)**
+
+```flow
+Combine core exercise, weight loss, and assistive devices with topical NSAIDs first-line for hand, knee, or foot OA (p. 787)
+Are symptoms persistent, polyarticular, or involving the hip without CKD stage IV-V (eGFR under 30) or major GI or CV contraindications (p. 788)?
+yes: Trial lowest-dose oral NSAID (add PPI or use COX-2 inhibitor for GI risk) with renal and cardiovascular monitoring (p. 788)
+no: Use intra-articular glucocorticoid injection (at most 3 per 6 months) for 1 to few painful knees or hips, short-term acetaminophen (max 3 g/day), or duloxetine (p. 789)
+Consider surgical referral if severe pain and disability persist despite maximal conservative therapy (p. 789)
+```
 
 <p class="section-sources">Sources: <a href="?chapter=52#p785">Hazzard p. 785–789</a> (<a href="?chapter=68#p1062">Ch 68 p. 1062</a>; <a href="?chapter=76#p1173">Ch 76 p. 1173</a>); Harrison's Principles of Internal Medicine, 22nd ed.; AGS Beers Criteria (2023); ACR OA Guideline Update Summary (September 2026); NICE NG226 (2022); EULAR Intra-articular Recommendations (2021); OARSI (2019); Voltaren Arthritis Pain OTC Label (2025).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-08422871dc127dcc0309a5da,mcq-df7cdf261f46a089b090d1a5,mcq-38f357fdf35289d175b07a3e">Asked 3x · 2024</a></p>

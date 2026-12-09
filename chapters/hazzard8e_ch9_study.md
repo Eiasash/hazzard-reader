@@ -148,6 +148,14 @@ Fluent aphasias show normal or excessive output, preserved melody, low informati
 | **Pure anomia** | Fluent / Normal / Normal (poor naming) | Angular or supramarginal gyrus (associated with Gerstmann syndrome) |
 | **Thalamic** | Nonfluent / Impaired / Normal (poor naming) | Dorsomedial or ventral anterior thalamus |
 
+**Algorithm — bedside localization of major aphasia syndromes (p. 138)**
+
+```flow
+Confirm adequate hearing and assess fluency, comprehension, and repetition (p. 140) -> Is sentence repetition impaired (p. 140)?
+yes: Nonfluent with good comprehension is Broca, fluent with poor comprehension is Wernicke, fluent with intact comprehension is conduction, all impaired is global (p. 138)
+no: Preserved repetition indicates transcortical motor (nonfluent), transcortical sensory (fluent), mixed transcortical, or pure anomic aphasia (p. 140)
+```
+
 ### Primary progressive aphasia, comprehension and writing
 
 **Primary progressive aphasia** reflects asymmetric dominant-hemisphere frontotemporal degeneration. Progressive nonfluent aphasia reflects left frontal or frontotemporal atrophy and causes agrammatism, paraphasias, and anomia. Semantic dementia reflects predominant left anterior temporal atrophy. It causes progressive loss of word, object, and person knowledge with visual agnosia.
@@ -197,6 +205,17 @@ Executive function relies on frontal–subcortical circuits linking dorsolateral
 - Multiple sclerosis, subcortical infarcts, or neurosyphilis
 
 In **animal fluency**, normal adults name about 18 animals in 1 minute, and fewer than 14 is abnormal. Reduced output is highly sensitive for cognitive dysfunction but nonspecific. Anomia, frontal–subcortical disease, and psychomotor slowing all lower the score.
+
+```chart
+type: bar
+title: Bedside cognitive test normal benchmarks and abnormal cutoffs (items)
+Animal fluency in 1 min normal (approximately) | 18 | p. 141
+Animal fluency in 1 min abnormal (<14) | 14 | p. 141
+Forward digit span normal | 7 | p. 139
+Forward digit span abnormal (<5) | 5 | p. 139
+Backward digit span normal | 5 | p. 141
+Backward digit span abnormal (<3) | 3 | p. 141
+```
 
 Brief informant questionnaires require no special training and capture functional change over time. Endorsing two or more of the eight **AD8** items indicates cognitive dysfunction and warrants formal evaluation. That cutoff gives 74% sensitivity and 86% specificity for very mild dementia. Useful informant tools include:
 
@@ -461,6 +480,14 @@ Cognitive decline in a **clear sensorium** indicates dementia from neurodegenera
 | **Infectious / Neoplastic / Other** | Human immunodeficiency virus (HIV), neurosyphilis, progressive multifocal leukoencephalopathy, Whipple disease, meningioma, glioma, metastases, paraneoplastic, trauma, epilepsy |
 
 **Delirium** alters the sensorium and consciousness, typically from medications, infection, trauma, or metabolic derangement. Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5) criteria require acute, fluctuating attention and awareness deficits. Patients must also have an additional cognitive deficit. Features include disrupted sleep–wake cycles, alternating drowsiness and agitation, emotional lability, and nocturnal hallucinations or delusions.
+
+**Algorithm — bedside distinction between delirium and dementia (p. 148)**
+
+```flow
+Document level of arousal and gather informant history of baseline and onset (p. 135) -> Altered sensorium, impaired attention, or disrupted sleep-wake cycle (p. 148)?
+yes: Evaluate for delirium by reviewing medications, infection, head injury, and metabolic derangements (p. 148)
+no: Clear sensorium favors dementia, characterize clinical profile (AD, FTD, DLB) and exclude B12 deficiency, hypothyroidism, or cerebrovascular disease (p. 148)
+```
 
 Delirium occurs in up to **20%** of hospitalized patients, and risk rises with age and stay length. Predisposing factors include advanced age, baseline dementia, poor physical or mental health, sensory deprivation (impaired vision or hearing), and intensive care admission.
 

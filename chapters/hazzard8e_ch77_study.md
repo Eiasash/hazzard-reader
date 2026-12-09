@@ -111,6 +111,16 @@ For AVB with left ventricular ejection fraction (LVEF) below 50% and expected pa
 
 > Current practice (not the book): The 2025 ESC/EHRA consensus avoids standard RV pacing if LVEF <40% and pacing >20%. Use conduction-system or biventricular pacing instead.
 
+**Algorithm — choosing pacing mode in irreversible bradycardia (pp. 1197–1199)**
+
+```flow
+Correct transient reversible causes of SND or AV block (p. 1197) -> Confirm persistent pacing indication (symptomatic SND or high-grade AVB) (p. 1198)
+Assess frailty, life expectancy, AV conduction, LVEF, and expected RV pacing burden (p. 1199)
+Is AV block present with LVEF below 50% and expected ventricular pacing over 40% (p. 1199)?
+yes: Choose physiologic pacing such as CRT to prevent RV pacing-induced cardiomyopathy (p. 1199)
+no: Use atrial-based pacing (AAI or DDD), reserving VVI or leadless pacing for infrequent symptoms, severe frailty, or survival under 1 year (p. 1197)
+```
+
 ![Figure 77-5A: Chest X-ray showing CRT pacemaker leads in right atrium, right ventricle, and coronary sinus (p. 1200)](hazzard8e_ch77_figure77-5a.webp)
 
 **CRT eligibility criteria by dyssynchrony likelihood tier**
@@ -212,6 +222,17 @@ HAS-BLED scores 0 to 2 as low risk and **3 to 9** as high risk. Hypertension cou
 
 ![Table 77-7: CHA₂DS₂-VASc and HAS-BLED scores with annual stroke rates (p. 1202)](hazzard8e_ch77_table77-7_p1202.webp)
 
+```chart
+type: line
+title: Adjusted annual stroke risk by CHA2DS2-VASc score (% per year)
+Score 1 | 1.3% | p. 1202
+Score 2 | 2.2% | p. 1202
+Score 3 | 3.2% | p. 1202
+Score 4 | 4.0% | p. 1202
+Score 5 | 6.7% | p. 1202
+Score 6 | 9.8% | p. 1202
+```
+
 > Current practice (not the book): The 2024 ESC guideline replaces sex with CHA₂DS₂-VA, anticoagulating at ≥2 and considering at 1. Bleeding scores must never determine starting or stopping anticoagulation.
 
 High HAS-BLED scores or falls prompt fixing modifiable risks rather than withholding OAC. In stable CAD over 1 year post-revascularization, give OAC without aspirin. AF during acute illness like pneumonia that reverts to sinus rhythm still needs **long-term OAC** per CHA₂DS₂-VASc.
@@ -229,6 +250,15 @@ Severe native aortic stenosis and bioprosthetic valves are nonvalvular AF and ta
 - Liver and renal function; DOACs are contraindicated in Child-Pugh class C cirrhosis
 - Avoid rivaroxaban in Child-Pugh class B cirrhosis
 - Monitor closely when platelets fall below 50,000/µL
+
+**Algorithm — atrial fibrillation anticoagulation selection (pp. 1202–1203)**
+
+```flow
+Calculate CHA2DS2-VASc and HAS-BLED scores, use shared decision-making, assess frailty, cognition, liver and renal function, and drug interactions, and correct modifiable bleeding risks (pp. 1202–1203)
+Valvular AF (moderate-to-severe mitral stenosis or mechanical valve) OR nonvalvular AF meeting stroke-risk threshold (CHA2DS2-VASc >= 2 in men or >= 3 in women, Table 77-8) (p. 1203)?
+yes: For valvular AF, prescribe warfarin regardless of CHA2DS2-VASc score (p. 1203); for eligible nonvalvular AF, prescribe a DOAC over warfarin (dosing by renal function and avoiding Child-Pugh C, or B and C for rivaroxaban), or consider LAA occlusion if chronic anticoagulation is contraindicated (pp. 1202–1203)
+no: Low stroke-risk nonvalvular AF below anticoagulation threshold: do not start routine oral anticoagulation; control modifiable cardiovascular risks and reassess CHA2DS2-VASc periodically (pp. 1202–1203)
+```
 
 ### Selecting and dosing oral anticoagulants
 

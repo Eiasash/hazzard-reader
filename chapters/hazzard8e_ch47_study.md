@@ -129,6 +129,8 @@ If hospital-acquired UI persists several weeks -> evaluate further (p. 701)
 
 ## Types of persistent urinary incontinence
 
+![Table 47-5: Basic types and causes of persistent urinary incontinence (p. 704)](hazzard8e_ch47_table47-5_p704.webp)
+
 ### Core mechanisms and patterns
 
 Persistent UI arises from failure to store urine, failure to empty, or both. These underlying mechanisms frequently overlap in older adults.
@@ -212,6 +214,12 @@ Normal adult bladder capacity (upper limit) | 600 | p. 701
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7b5f1873a64c120ce3892039">Asked 1x · 2023</a></p>
 
 ## Behavioral, lifestyle, and environmental management
+
+![Table 47-9: Primary treatments for different types of geriatric urinary incontinence (p. 709)](hazzard8e_ch47_table47-9_p709.webp)
+
+![Table 47-12: Drugs commonly used to treat urinary incontinence (p. 712)](hazzard8e_ch47_table47-12_p712.webp)
+
+![Table 47-12 (continued): Drugs commonly used to treat urinary incontinence (p. 713)](hazzard8e_ch47_table47-12-continued_p713.webp)
 
 ### General supportive and environmental care
 

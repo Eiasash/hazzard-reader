@@ -14,6 +14,16 @@ Advance care planning (ACP) is an ongoing process rather than a one-time legal f
 
 In a systematic review, **61%–91%** of older adults wanted physicians to start early, honest end-of-life (EOL) discussions. Yet across separate cohorts, only 2%–29% of frail older adults had discussed EOL plans with a clinician. Across 60 recorded advance directive (AD) visits, physicians spoke 70% of the time. They explored patient values in detail `<33%` of the time.
 
+```chart
+type: bar
+title: Serious-illness communication preferences vs clinical reality (%)
+Older adults wanting EOL talks (up to, range 61-91%) | 91% | p. 1089
+Patients wanting difficult news (up to, range 75-90%) | 90% | p. 1094
+Physician talk time in AD visits | 70% | p. 1089
+AD visits exploring values in detail (less than) | 33% | p. 1089
+Frail older adults with prior EOL talk (up to, range 2-29%) | 29% | p. 1089
+```
+
 Four recurring clinician barriers explain much of this gap. Each has a practical remedy:
 
 **Comparison of Barrier, Practical solution**
@@ -53,6 +63,16 @@ Priorities shift as serious illness evolves. Clinicians can adapt one flexible s
 | 4. Respond to emotions | Address emotional cues before returning to clinical facts. Pair nonverbal empathy (eye contact, open posture, leaning in, appropriate light touch) with verbal NURSE statements. |
 | 5. Guide decision-making | Present goal-concordant options; clinicians need not offer every technically possible option. Confirm goals, ask permission before recommending (such as home hospice or symptom control over CPR), and expect major transitions (hospice, nursing home) to span multiple visits. |
 | 6. Summarize and plan | Review decisions, invite questions, and set concrete follow-up. Reaffirm nonabandonment regardless of chosen goals, thank the patient, and frame planning as an ongoing partnership. |
+
+**Workflow — six-step serious-illness communication pathway (p. 1090–1092)**
+
+```flow
+1. Prepare: protect time, arrange private setting, invite chosen caregivers, hold clinician premeeting (p. 1090) -> 2. Clarify illness understanding plus information and decision-making preferences (p. 1090) -> 3. Educate in short jargon-free chunks with ASK-TELL-ASK and explore hopes and values (p. 1090, p. 1091) -> 4. Respond to emotional cues with nonverbal empathy and NURSE statements (p. 1091)
+Specific medical decision needed at this visit (p. 1091)?
+yes: 5. Present goal-concordant options, ask permission before recommending, expect multiple visits for major changes (p. 1091, p. 1092)
+no: 5. Document explored hopes and values to anchor future visits (p. 1091)
+6. Summarize plan, invite questions, reaffirm nonabandonment, schedule follow-up (p. 1092)
+```
 
 Start Step 2 by checking what the patient understands. *"Just so we're on the same page, could you tell me what you have heard about your medical condition?"*
 
@@ -102,6 +122,15 @@ In the last 3 months of life, **proxy prognostic understanding lowered burdensom
 | 1. Background and advance directive | Review written ADs and prior patient–surrogate talks; honor applicable AD preferences in most situations. |
 | 2. Substituted judgment | When directives do not resolve the choice, bring the patient's voice in (*"Tell us about your mother"*, *"What would she choose if she could tell us?"*), easing surrogate guilt. |
 | 3. Best-interest standard | Only if no reasonable basis exists to infer wishes, weigh pain, suffering, benefit, and impairments within the patient's relationships, culture, and spirituality (*"What do you think is best?"*). Values-informed clinician recommendations are encouraged; escalate persistent ethical conflict to institutional ethics or medical center administration. |
+
+**Algorithm — surrogate decision-making hierarchy for an incapacitated patient (p. 1092–1093)**
+
+```flow
+Patient lacks decision-making capacity from advanced dementia or delirium (p. 1092) -> Review written advance directive and prior patient-surrogate conversations (p. 1093)
+Applicable advance directive resolves the clinical choice (p. 1093)?
+yes: Honor the documented advance directive preferences and educate family proactively on future illness stages (p. 1093)
+no: Apply substituted judgment ("What would they choose?"), or best-interest standard only if wishes cannot be inferred; consult medical center administration if ethical conflict persists (p. 1093)
+```
 
 ### Israeli legal framework for surrogate decisions
 

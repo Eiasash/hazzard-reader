@@ -168,6 +168,8 @@ Finally, numerous drugs and medications may contribute to heart failure exacerba
 
 The most common symptoms of heart failure in older adults are exertional shortness of breath, orthopnea, edema, bloating, fatigue, and exercise intolerance. However, atypical symptoms are common in older patients, particularly those older than 80 years ( **Table 76-5** ). As a result, heart failure in older adults is paradoxically both over- and underdiagnosed. Thus, shortness of breath in an older individual may be attributed to heart failure when the underlying cause is chronic lung disease, pneumonia, or anemia. Similarly, fatigue and reduced exercise tolerance may be caused by anemia, hypothyroidism, depression, or deconditioning. On the other hand, sedentary individuals and those limited by arthritis or neuromuscular conditions may not report exertional dyspnea or fatigue, and atypical symptoms such as those listed in **Table 76-5** may be the first and only clinical manifestations of heart failure. In such cases, the clinician must maintain a high index of suspicion or the diagnosis of heart failure may be readily overlooked.
 
+![Table 76-5: Atypical manifestations of heart failure in older persons (p. 1173)](hazzard8e_ch76_table76-5_p1173.webp)
+
 **Table 76-5 — Atypical manifestations of heart failure in older persons**
 
 - **Nonspecific systemic complaints**

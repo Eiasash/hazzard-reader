@@ -84,6 +84,14 @@ Higher inflammatory markers associate with several adverse aging outcomes, thoug
 | Myeloid and plasmacytoid DCs | In vitro TLR-induced cytokines; plasmacytoid DC viral type I interferon | Resting basal cytokine release (blunting extra responses to new PAMPs or vaccines) |
 | NK cells | Per-cell cytotoxic killing efficiency | Fraction of cells with a cytotoxic phenotype |
 
+**Pathway — drivers and consequences of inflammaging (pp. 50–51)**
+
+```flow
+Chronic PAMPs (herpesviruses, HIV), endogenous DAMPs, defective autophagy, SASP, and lower sex hormones (p. 50) -> Activate innate PRRs (TLRs, NLRP3 inflammasome) and increase reactive oxygen species (p. 50)
+Persistent baseline elevation of IL-6, TNF-alpha, CRP, and clotting factors (inflammaging) (p. 50) -> Blunted acute neutrophil chemotaxis, phagocytosis, NETs, and macrophage efferocytosis (p. 51)
+Impaired acute pathogen clearance and prolonged inflammation, associating with sarcopenia, CVD, and mortality (p. 50)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=3#p47">Hazzard p. 47–52, Table 3-1, Table 3-2</a></p>
 
 ## How T cells and B cells acquire specificity and memory
@@ -112,6 +120,14 @@ Repeated stimulation by latent cytomegalovirus (CMV) drives huge oligoclonal CD4
 | Helper, Treg, and tissue T cells | Variable shifts in follicular help, immune restraint, and tissue-resident memory | Blood counts fail to reflect local tissue immunity |
 | B cells | Preserved human marrow output; fewer circulating B cells, class-switched memory cells, and plasmablasts | Weaker vaccine responses despite rising autoantibodies; somatic hypermutation and class switching depend on activation-induced cytidine deaminase (AID) |
 
+**Timeline — T-cell development, thymic involution, and repertoire contraction (pp. 55–57)**
+
+```flow
+Bone marrow progenitors enter thymic cortex and rearrange TCR beta then alpha chains (p. 55) -> Positive selection (host MHC) and negative selection (delete autoreactive clones) yield naive CD4+ and CD8+ T cells (p. 55)
+Thymic involution replaces epithelium with adipose tissue, cutting output to around 10% by young adulthood (p. 55) -> Scant TRECs in older adults: T-cell pool relies on peripheral division of preexisting cells (p. 55)
+Naive (CD45RA+) T cells drop while CMV drives oligoclonal memory expansion and CD8+ T cells lose CD28 (p. 57)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=3#p52">Hazzard p. 52–59, Table 3-3</a></p>
 
 ## Vaccine responses and investigational treatments
@@ -127,6 +143,16 @@ High-dose and adjuvanted influenza vaccines improve immune responses in older ad
 | Varicella-zoster virus | Declining cell-mediated control allows reactivation; live-vaccine protection fell sharply with age. Adjuvanted recombinant vaccine cut shingles by 97% (age >= 50) and 90% (age >= 70), also reducing postherpetic neuralgia. |
 | Pneumococcus | Polysaccharide triggers direct B-cell responses; protein conjugation recruits T-cell help and memory. The Dutch Community-Acquired Pneumonia Immunization Trial in Adults (CAPiTA) showed fewer vaccine-type pneumonia and invasive cases with the 13-valent conjugate vaccine before routine childhood vaccination. |
 | Coronavirus disease 2019 (COVID-19) | Severe illness features stronger inflammatory responses, though clinical studies vary widely. Original messenger RNA (mRNA) vaccine trials demonstrated protection, neutralizing antibodies, and T-cell responses in older adults for the studied strains and follow-up periods. |
+
+```chart
+type: bar
+title: Herpes zoster vaccine efficacy by vaccine type and age (%)
+Live attenuated vaccine, ages 60 to 69 (estimated) | 64% | p. 61
+Live attenuated vaccine, ages 70 to 79 (estimated) | 41% | p. 61
+Live attenuated vaccine, over age 80 (estimated) | 18% | p. 61
+Recombinant adjuvanted vaccine, age 50 or older | 97% | p. 61
+Recombinant adjuvanted vaccine, age 70 or older | 90% | p. 61
+```
 
 **Experimental interventions target metabolic and senescent pathways.** Target of rapamycin complex 1 (TORC1) integrates nutrient signals for protein synthesis. Low-dose TORC1 inhibition improved influenza vaccine antibody responses in older volunteers.
 

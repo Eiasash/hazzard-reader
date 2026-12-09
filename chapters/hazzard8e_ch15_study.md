@@ -150,6 +150,15 @@ Performance tests like AMT4 and O3DY often give false-negative results in highly
 
 Reflexive hospital admission is probably inappropriate for medically stable patients. Instead, verify discharge comprehension, adjust care transitions, and arrange outpatient evaluation.
 
+**Algorithm — ED delirium and cognitive screening pathway (pp. 209–213)**
+
+```flow
+Screen older ED patient with a structured tool (bCAM, RASS, or 4AT) rather than unaided judgment (p. 209)
+Delirium identified on structured screening (p. 211)?
+yes: Identify and treat acute physiological precipitants, communicate findings across handoffs, and avoid premature discharge (p. 211)
+no: Screen for underlying cognitive impairment (AMT4, O3DY, or informant cAD8) and adapt discharge transitions (p. 213)
+```
+
 <div hidden data-study-aid="AMT4 orientation items" data-reader-metadata="study-aid"></div>
 
 <p class="section-sources">Sources: <a href="?chapter=15#p209">Hazzard p. 209–213</a>; <a href="?chapter=58#p880">Hazzard Ch 58 p. 880–884</a> (UB-CAM/3D-CAM); Han et al. <em>Ann Emerg Med</em> 2013 (DTS/bCAM); Han et al. 2015 (RASS); Sessler et al. 2002 (RASS); official 4AT v1.2.</p>
@@ -181,6 +190,15 @@ When mistreatment causes harm requiring hospitalization, **admit the patient for
 ### Falls: epidemiology, biomechanics, and randomized trials
 
 Adults older than 65 years account for **one-fourth (25%)** of trauma admissions, increasingly from ground-level falls. Yearly falls affect one-third of community-dwelling adults over 65 and 50% of those over 80. Within 1 year of an ED fall visit, 36% to 50% suffer another fall, revisit, or death. No widely accepted post-ED fall screen exists.
+
+```chart
+type: bar
+title: Fall frequency and 1-year post-ED outcomes in older adults (%)
+Annual falls, community adults over age 65 (one-third) | 33% | p. 213
+Annual falls, community adults over age 80 | 50% | p. 213
+1-year recurrent fall, ED revisit, or death (lower bound, 36% to 50%) | 36% | p. 213
+1-year recurrent fall, ED revisit, or death (upper bound, 36% to 50%) | 50% | p. 213
+```
 
 <a id="p215"></a>
 
@@ -245,6 +263,16 @@ Option 1 (<a href="?chapter=15#book-figure-15-7">Figure 15-7</a>) pauses new too
 Beers Criteria were built primarily for outpatient and long-term care prescribing. Short-duration ED prescriptions carry a less tested risk–benefit profile.
 
 **Enhancing Quality of Provider Practices for Older Adults in the Emergency Department (EQUiPPED)** combines education, provider feedback, and electronic decision support. Across multicenter EDs, it achieved sustained 1-year reductions in potentially inappropriate medication (PIM) prescribing. Screen for drug effects, interactions, and hypoglycemic or antihypertensive overtreatment. Share any ED deprescribing decisions with the usual physician.
+
+**Algorithm — ED frailty, medication safety, and care transition pathway (pp. 217–219)**
+
+```flow
+Assess frailty (Clinical Frailty Scale predicts 30-day mortality) and review medications for interactions or overtreatment (p. 217)
+High-risk Beers medications or hypoglycemic/antihypertensive overtreatment identified (p. 218)?
+yes: Initiate ED deprescribing (supported by EQUiPPED) and communicate changes to the usual physician (p. 218)
+no: Apply targeted delirium and fall safety measures rather than relying on generic vulnerability scores (p. 217)
+Use an ED observation unit or transitional care nurse when extra testing, consults, or transition planning are needed (pp. 218–219)
+```
 
 <p class="section-sources">Sources: <a href="?chapter=15#p214">Hazzard p. 214</a>, <a href="?chapter=15#p217">p. 217–218</a>; Carpenter et al. 2015 (ISAR/TRST/VIP meta-analysis); McCusker et al. 1999 (ISAR); Meldon et al. 2003 (TRST); Rockwood et al. 2005 and <a href="https://pubmed.ncbi.nlm.nih.gov/32336486/">Kaeppeli et al. 2020 (CFS)</a>; AGS Beers Criteria (2023) and AGS Alternatives (2025).</p>
 

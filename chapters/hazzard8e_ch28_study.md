@@ -161,6 +161,16 @@ Document baseline cognition before surgery. Positive screening prompts patient d
 
 One elective cohort aged ≥70 years had 38%–54% prefrail and 35%–41% frail patients. In that cohort, the FRAIL scale and Animal Verbal Fluency predicted spine-surgery POD.
 
+**Algorithm — perioperative neurocognitive risk and prevention pathway (p. 385, 388–392)**
+
+```flow
+Screen preoperatively for cognitive impairment and frailty (p. 389)
+Preexisting impairment or frailty detected (p. 389)?
+yes: Inform patient and family of higher POD risk, consider less extensive surgery, consider pEEG monitoring (p. 389–391)
+no: Apply age-adjusted dosing and standard multicomponent delirium prevention bundle (p. 385, 390)
+Keep BP within 20% of baseline, maintain normothermia, and avoid Beers Criteria high-risk drugs (p. 388, 390–392) -> Monitor postoperatively for POD within 1 week, delayed recovery up to 30 days, and POCD up to 12 months (p. 389)
+```
+
 ### Prevention trials and delirium versus cognitive dysfunction
 
 Neither TIVA versus volatile agents (including xenon) nor regional versus GA lowers POD. Adjuvant gabapentin or ketamine also fails to prevent POD. Intraoperative **dexmedetomidine** lowered POD in three noncardiac meta-analyses, with potential bradycardia. Evidence for dexmedetomidine in cardiac surgery remains insufficient.
@@ -168,6 +178,14 @@ Neither TIVA versus volatile agents (including xenon) nor regional versus GA low
 Unlike smaller trials, ENGAGES (1,232 adults ≥60 years) showed no POD drop with electroencephalography guidance. POD rates were 26.0% versus 23.0% (P = .22). ADAPT-2 suggested limiting burst suppression helps vulnerable patients. Thus, pEEG is practical in preexisting PND or rapid emergence rather than routine prevention.
 
 Counsel patients that POD and long-term POCD appear to be **distinct entities**. One cohort showed earlier cognitive crossing after delirium (12 vs 36 months). Another cohort (n = 560; 24% POD) tracked POCD falling from 47% at 1 month to 23% at 2 months. By 6 months, POCD reached 16%, and POCD often occurs without prior delirium.
+
+```chart
+type: line
+title: POCD among patients with postoperative delirium over time (%)
+1 month after noncardiac surgery | 47% | p. 390
+2 months after noncardiac surgery | 23% | p. 390
+6 months after noncardiac surgery | 16% | p. 390
+```
 
 ### Long-term dementia risk and surgical extent
 
@@ -221,6 +239,15 @@ Aortic stenosis (AS) affects **2%–10%** of adults past age 75. Surgical aortic
 TAVR now spans all risk strata, with Class 1 transfemoral status at >80 years. Surgical arterial cutdown requires GA and intubation. Conversion from sedation to GA is common for motion, inability to lie flat, TEE guidance, or complications. Patients lie supine for hours and often avoid ICU (**1- to 2-day** discharge).
 
 Despite rapid discharge, TAVR complications reach 20%. Major events include 2% stroke, 3.6% paravalvular leak, and 6% major bleeding.
+
+```chart
+type: bar
+title: Transcatheter aortic valve replacement (TAVR) complication rates (%)
+Overall complications (up to) | 20% | p. 394
+Major bleeding | 6% | p. 394
+Significant paravalvular leak | 3.6% | p. 394
+Stroke | 2% | p. 394
+```
 
 ### Mitral regurgitation
 

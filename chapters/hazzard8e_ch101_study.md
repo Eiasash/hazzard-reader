@@ -125,6 +125,14 @@ Disease-modifying antirheumatic drugs (DMARDs) divide into conventional syntheti
 
 If maximally tolerated methotrexate fails, add a bDMARD or tsDMARD rather than oral triple therapy. Oral triple therapy combines methotrexate, hydroxychloroquine, and sulfasalazine. When one biologic fails, guidelines advise switching mechanism classes. After **at least 6 months** at target, continue full therapy rather than reducing or stopping drugs.
 
+**Algorithm — ACR stepped pharmacologic therapy for rheumatoid arthritis (p. 1615)**
+
+```flow
+DMARD-naive moderate-to-high activity RA: start oral methotrexate monotherapy without glucocorticoids (p. 1616) -> Switch to subcutaneous methotrexate if not at target for better bioavailability (p. 1615) -> At remission or low disease activity on maximally tolerated methotrexate (p. 1616)?
+yes: Continue full DMARD doses for >=6 months at target, taper only gradually if reduced (p. 1616)
+no: Add bDMARD or tsDMARD over triple therapy, switch class if biologic fails, avoid anti-TNF in NYHA III-IV HF (p. 1616)
+```
+
 ![Table 101-5: 2021 ACR pharmacologic management guidelines across RA activity and comorbidities (p. 1616)](hazzard8e_ch101_table101-5_p1616.webp)
 
 Comorbidities guide targeted drug choices in older adults. In **New York Heart Association (NYHA) class III or IV heart failure**, choose a non-TNF biologic or tsDMARD. Key comorbidity preferences include:
@@ -189,6 +197,14 @@ Apply the **CONSIDER** checklist before initiating biologic therapy. It structur
 
 Avoid high-dose chronic oral steroids. Keep low-dose therapy to **less than 3 months** at the lowest effective dose. Even 5 mg/day of prednisolone progressively raises serious-infection risk over 3 months to 3 years. Hospitalized-infection hazard climbs further above 5 and 10 mg/day.
 
+```chart
+type: line
+title: Serious infection risk increase on continuous prednisolone 5 mg/day vs nonusers (%)
+Continuous use for 3 months | 30% | p. 1618
+Continuous use for 6 months | 46% | p. 1618
+Continuous use for 3 years | 100% | p. 1618
+```
+
 Intra-articular injections help avoid systemic flares in diabetes, osteoporosis, or heart failure. Nighttime time-release prednisone relieves morning stiffness. Whether older DMARD-treated patients with chronic lung disease need *Pneumocystis jirovecii* prophylaxis remains unclear.
 
 Vaccinate ideally before DMARDs or biologics, especially rituximab. Active RA, biologics, prednisone, and hydroxychloroquine all raise herpes zoster risk. Hazzard recommends 13-valent pneumococcal conjugate vaccine (PCV13) over 23-valent pneumococcal polysaccharide vaccine (PPSV23) alone. Follow these key vaccine rules:
@@ -231,6 +247,17 @@ Low clinical suspicion causes an average **2- to 3-year diagnostic delay** in ol
 | Neuropsychiatric involvement | 25% |
 | Peripheral neuropathy | 25% |
 | Glomerulonephritis | 24% |
+
+```chart
+type: bar
+title: Key clinical manifestation frequencies in late-onset lupus (%)
+Arthritis or arthralgia | 60% | p. 1621
+Rash | 47% | p. 1621
+Cytopenias | 45% | p. 1621
+Interstitial pneumonitis | 41% | p. 1621
+Serositis | 32% | p. 1621
+Glomerulonephritis | 24% | p. 1621
+```
 
 The 2019 EULAR/ACR classification criteria are unvalidated in LOL. They require an **ANA titer ≥1:80** plus clinical, renal, immunologic, and complement domains. Low-titer ANA appears in up to one-third of older adults, giving poor specificity. Specific anti-double-stranded DNA (31% to 86%) and anti-Smith (0% to 24%) antibodies are often negative.
 
