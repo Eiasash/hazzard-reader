@@ -203,8 +203,10 @@ window.HazzardPrivateBank = (() => {
         for (const point of section.points) {
           const body = rebuild(point.html, note.pack);
           const cite = point.page ? Object.assign(document.createElement('span'), {className: 'hams-cite', textContent: ' (Ham’s p. ' + point.page + ')'}) : null;
-          let figure = body.children.length === 1 && body.firstElementChild.matches('figure') ? body.firstElementChild : null;
-          const standaloneTable=body.children.length===1&&body.firstElementChild.matches('.private-table-scroll')?body.firstElementChild:null;
+          const content=[...body.childNodes].filter(node=>node.nodeType!==Node.TEXT_NODE||node.textContent.trim());
+          const media=content.length===1&&content[0].nodeType===Node.ELEMENT_NODE?content[0]:null;
+          let figure=media?.matches('figure')?media:null;
+          const standaloneTable=media?.matches('.private-table-scroll')?media:null;
           if(standaloneTable){figure=document.createElement('figure');figure.append(standaloneTable);}
           for(const wrap of (figure||body).querySelectorAll('.private-table-scroll')){
             const table=wrap.querySelector('table');if(!table)continue;

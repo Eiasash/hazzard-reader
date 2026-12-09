@@ -265,7 +265,7 @@ body>#markUndoToast[data-place="top"]:not([hidden]){bottom:auto;top:calc(var(--v
 .mcq-explanation [data-prior-excerpt]{border-inline-start:2px solid var(--control);padding-inline-start:.7em;margin-block:.7em}
 .mcq-explanation [data-prior-excerpt]>small{display:block;color:var(--muted);font:600 var(--type-small)/1.5 var(--ui);margin-bottom:.25em}
 .mcq-explanation [data-prior-excerpt] [data-marked]{background:var(--mark-colour);color:var(--hl-ink);box-decoration-break:clone;-webkit-box-decoration-break:clone}
-.mcq-explanation [data-prior-excerpt] [data-marked="green"]{background:transparent;text-decoration:underline var(--underline-red)}
+.mcq-explanation [data-prior-excerpt] [data-marked="green"]{background:transparent;color:var(--ink);text-decoration:underline var(--underline-red)}
 
 .study-recall-number{font-weight:600;margin-inline-end:.2em}
 body.nav-page-open #readerViewport,body.nav-page-open #library,body.nav-page-open #desk{display:none}

@@ -392,4 +392,6 @@ body #reader .reading-finished button[data-read-toggle] {display:inline-flex!imp
 body #panel :is(#flashcardLearnNew,#flashcardReveal).primary,body #flashcardView #flashcardLearnNew{background:var(--primary-blue)!important;color:white!important;border-color:var(--primary-blue)}
 body #mcqViewport .mcq-explanation .mcq-option-rationale{margin-inline-start:.25em}
 
-#panel #notebookChapterList .nb-chapter-open{color:var(--ink);font-weight:600;text-decoration:none}
+#panel #notebookChapterList .nb-chapter-open:not([hidden]){display:inline-flex;align-items:center;min-height:40px;color:var(--accent);font:600 var(--type-small)/1.4 var(--ui)}
+#panel #notebookChapterList .nb-chapter-preview{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:3px;color:var(--muted);font:400 var(--type-small)/1.4 var(--ui)}
+#panel #notebookChapterList .nb-chapter[open]>summary .nb-chapter-preview,#panel #notebookChapterList .nb-chapter-preview:empty{display:none}

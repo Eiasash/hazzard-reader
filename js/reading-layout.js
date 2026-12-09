@@ -703,25 +703,27 @@ window.HazzardReading = (() => {
       if(!/^\s*current (?:practice|guidance|clinical distinction)/i.test(clean(block.textContent)))continue;
       const d=disclosure('Current practice','study-current-practice');block.before(d);d.append(block);
     }
-    let notes=[];
-    function finishNotes(nextHeading){
+    let notes=[],noteNumber=0;
+    function finishNotes(){
       if(!notes.length)return;
-      const labels=[...new Set(notes.map(d=>clean(d.querySelector(':scope>summary').textContent)))];
-      const fold=disclosure(labels.join(' · '),'book-section-notes');
-      if(nextHeading)nextHeading.before(fold);else copy.append(fold);
-      for(const note of notes){
-        const entry=document.createElement('div');entry.className='book-note-entry';
-        if(note.id)entry.id=note.id;
-        for(const child of [...note.childNodes])if(child.nodeName!=='SUMMARY')entry.append(child);
-        fold.append(entry);note.remove();
+      const group=notes;notes=[];
+      const labels=[...new Set(group.map(d=>clean(d.querySelector(':scope>summary').textContent)))];
+      const fold=disclosure(labels.join(' · '),'book-section-notes'),summary=fold.firstElementChild;
+      group[0].before(fold);
+      for(const note of group){
+        note.classList.add('book-note-entry');note.id||='book-'+ch+'-note-'+(++noteNumber);
+        note.querySelector(':scope>summary').hidden=true;
+        // Arrivals at a saved highlight can reveal one native disclosure directly.
+        note.addEventListener('toggle',()=>{if(note.open&&!fold.open)fold.open=true;});
       }
-      notes=[];
+      summary.setAttribute('aria-controls',group.map(n=>n.id).join(' '));
+      fold.addEventListener('toggle',()=>{for(const note of group)note.open=fold.open;});
     }
     for(const el of [...copy.children]){
-      if(el.matches('h1,h2,h3'))finishNotes(el);
+      if(el.matches('h1,h2,h3'))finishNotes();
       else if(el.matches('details.edition-note,details.study-current-practice'))notes.push(el);
     }
-    finishNotes(null);
+    finishNotes();
     const quirks=[...copy.children].find(e=>e.matches('h2')&&/^book quirks\b/i.test(clean(e.textContent)));
     if(quirks){const fold=foldRun(quirks,'reading-extra');fold.dataset.readingExtra='quirks';copy.append(fold);}
   }

@@ -41,19 +41,29 @@ window.HazzardMemoryAids = (() => {
     if (last < str.length) parent.append(str.slice(last));
   }
   function appendPages(node,chapter,value){
-    const str=String(value),explicit=/\bCh(?:apter)?\.?\s+(\d+)\s+pp?\.?\s*(\d+(?:\s*[–—-]\s*\d+)?)/gi;
-    if(!/^\d|^Ch(?:apter)?\.?\s+\d/i.test(str)){node.append(str);return;}
-    function link(label,ch,page){
-      const a=document.createElement('a');a.className='pg-cite cram-cite';a.textContent=label;
-      a.href='?chapter='+ch+'#p'+page;node.append(a);
+    const text=String(value),rangeList=/\d+(?:\s*[–—-]\s*\d+)?(?:\s*,\s*\d+(?:\s*[–—-]\s*\d+)?)*/.source;
+    const refs=new RegExp('(?:\\bCh(?:apter)?\\.?\\s+(\\d+)\\s+pp?\\.?\\s*|^)('+rangeList+')','gi');
+    if(!/^\d|^Ch(?:apter)?\.?\s+\d/i.test(text)){node.append(text);return;}
+    let cursor=0;
+    for(const ref of text.matchAll(refs)){
+      node.append(text.slice(cursor,ref.index));
+      const target=ref[1]||chapter.replace(/s$/,''),part=ref[2],prefix=ref[1]?ref[0].slice(0,-part.length):'p';
+      let offset=0;
+      for(const m of part.matchAll(/\d+(?:\s*[–—-]\s*\d+)?/g)){
+        node.append(part.slice(offset,m.index));
+        const token=document.createElement('span');token.className='cite-token';token.dir='ltr';
+        if(!offset)token.append(prefix);
+        for(const segment of m[0].split(/(\d+)/)){
+          if(!segment)continue;
+          if(!/^\d+$/.test(segment)){token.append(segment);continue;}
+          const a=document.createElement('a');a.className='pg-cite cram-cite';a.textContent=segment;
+          a.href='?chapter='+target+'#p'+segment;a.setAttribute('aria-label','Hazzard chapter '+target+', page '+segment);token.append(a);
+        }
+        node.append(token);offset=m.index+m[0].length;
+      }
+      cursor=ref.index+ref[0].length;
     }
-    const first=/^\d+(?:\s*[–—-]\s*\d+)?(?:\s*,\s*\d+(?:\s*[–—-]\s*\d+)?)*/.exec(str);
-    let pos=0;
-    if(first){link('p'+first[0],chapter.replace(/s$/,''),parseInt(first[0],10));pos=first[0].length;}
-    for(const m of str.matchAll(explicit)){
-      node.append(str.slice(pos,m.index));link(m[0],m[1],parseInt(m[2],10));pos=m.index+m[0].length;
-    }
-    node.append(str.slice(pos));
+    node.append(text.slice(cursor));
   }
   const HE_NUM_RE = /(?<![A-Za-z\u05d0-\u05ea\d])[+−]?\d+(?:,\d{3})*(?:[./]\d+(?:,\d{3})*)*[%‰]?(?:[ \t]*[–—−-][ \t]*\d+(?:,\d{3})*(?:[./]\d+(?:,\d{3})*)*[%‰]?)*\+?/gu;
   function formatHebrewAidNode(el) {
