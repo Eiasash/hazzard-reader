@@ -435,7 +435,7 @@ Clear goals guide both starting and stopping burdensome care. At follow-up, ask 
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Nausea · p. 130</strong></p>
 <ul>
-<li>The three main areas related to the sensation of nausea are the brain’s chemoreceptor trigger zone, the vomiting center, and the gastrointestinal (GI) tract.The main classes of medications used for nausea and vomiting are the dopaminergic antagonists, anticholinergics, antihistamines, and serotonin antagonists.</li>
+<li>The three main areas related to the sensation of nausea are the brain’s chemoreceptor trigger zone, the vomiting center, and the gastrointestinal (GI) tract. The main classes of medications used for nausea and vomiting are the dopaminergic antagonists, anticholinergics, antihistamines, and serotonin antagonists.</li>
 <li>Anticholinergic agents, such as scopolamine, work in the vestibular system and in the vomiting center, but these agents should be used with caution in older patients because of their numerous side effects.</li>
 <li>Serotonin agents, such as ondansetron and granisetron, are particularly good for patients with chemotherapy-induced nausea and, unlike many antinausea medications, are not typically sedating.</li>
 <li>Other agents used in the treatment of nausea are steroids (which act by reducing edema in the bowel wall and brain), octreotide (which reduces GI secretions by reducing blood flow), and benzodiazepines and antipsychotics (which reduce stimulation of the vomiting center).</li>

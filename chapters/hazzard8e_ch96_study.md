@@ -512,15 +512,15 @@ Mechanical prophylaxis uses intermittent pneumatic compression (IPC) or graduate
 <figure><img src="hams8e_ch18_figure-18-1_bb08e2b2.webp" alt="Figure 18.1"><figcaption>Figure 18.1 (Ham's p. 186)</figcaption></figure>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Warfarin · pp. 184–186</strong></p>
 <ul>
-<li>For emergencies and major hemorrhage, 4-factor prothrombin complex concentrate (4F-PCC) provides immediate remediation of coagulopathy by administering the vitamin K-dependent factors.When 4F-PCC is unavailable, plasma can be administered with the caveat of higher transfusion volume and potential transfusion reactions.</li>
+<li>For emergencies and major hemorrhage, 4-factor prothrombin complex concentrate (4F-PCC) provides immediate remediation of coagulopathy by administering the vitamin K-dependent factors. When 4F-PCC is unavailable, plasma can be administered with the caveat of higher transfusion volume and potential transfusion reactions.</li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Heparins and HIT options · p. 184</strong></p>
 <ul>
-<li>Low-molecular-weight heparin (LMWH) has lower binding to plasma proteins, which produces more predictable dose-response relationships and obviates the need for coagulation monitoring.For this reason, LMWH has a lower incidence of heparin-induced thrombocytopenia, a rare immune-complex-mediated prothrombotic complication.LMWH includes enoxaparin, dalteparin, and tinzaparin.</li>
+<li>Low-molecular-weight heparin (LMWH) has lower binding to plasma proteins, which produces more predictable dose-response relationships and obviates the need for coagulation monitoring. For this reason, LMWH has a lower incidence of heparin-induced thrombocytopenia, a rare immune-complex-mediated prothrombotic complication.LMWH includes enoxaparin, dalteparin, and tinzaparin.</li>
 <li>LMWH is not suitable for patients with significant kidney disease, as it undergoes renal clearance.</li>
 <li>This makes fondaparinux an effective anticoagulant for patients with suspected or proven HIT.</li>
-<li>All are approved for use during HIT, though hirudin commonly produces antibodies that may result in anaphylaxis on subsequent exposures.Neither bivalirudin nor argatroban poses this immunogenicity risk, and argatroban is safe in severe renal impairment.</li>
-<li>Andexanet alfa is an inactive form of factor Xa and acts as a reversal agent by binding factor Xa inhibitor molecules.When andexanet is not available, PCC and recombinant factor VIIa can be used.</li>
+<li>All are approved for use during HIT, though hirudin commonly produces antibodies that may result in anaphylaxis on subsequent exposures. Neither bivalirudin nor argatroban poses this immunogenicity risk, and argatroban is safe in severe renal impairment.</li>
+<li>Andexanet alfa is an inactive form of factor Xa and acts as a reversal agent by binding factor Xa inhibitor molecules. When andexanet is not available, PCC and recombinant factor VIIa can be used.</li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>VTE epidemiology and diagnosis · pp. 184–185</strong></p>
 <ul>
@@ -528,7 +528,7 @@ Mechanical prophylaxis uses intermittent pneumatic compression (IPC) or graduate
 <li>Similarly, D-dimer has a low specificity in older adults and may not be sufficient to rule out VTE.Noninvasive testing for DVT, such as upper and lower extremity venous Doppler ultrasound, can confirm the diagnosis when positive; a negative result does not exclude DVT or PE.</li>
 <li>Additionally, the sensitivity of ultrasound decreases in patients who are asymptomatic or who have DVT in the calf.</li>
 <li>The definitive imaging test to rule out the diagnosis is contrast venography.</li>
-<li>In older adults, indeterminate V/Q scans are common, so CT angiography is recommended in patients with negative noninvasive imaging in whom clinical suspicion is high.Older adults undergoing CT angiography have a low rate of contrastinduced nephropathy, and it is generally well tolerated.Additionally, the risks of CT angiography are lower than those of not anticoagulating patients with PE and empirically anticoagulating patients without PE.</li>
+<li>In older adults, indeterminate V/Q scans are common, so CT angiography is recommended in patients with negative noninvasive imaging in whom clinical suspicion is high. Older adults undergoing CT angiography have a low rate of contrastinduced nephropathy, and it is generally well tolerated. Additionally, the risks of CT angiography are lower than those of not anticoagulating patients with PE and empirically anticoagulating patients without PE.</li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>VTE treatment · p. 185</strong></p>
 <ul>
@@ -537,7 +537,7 @@ Mechanical prophylaxis uses intermittent pneumatic compression (IPC) or graduate
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Perioperative anticoagulation · pp. 186–187</strong></p>
 <ul>
-<li>This is secondary to the risk of perioperative bleeding and the balance against the risk of thrombotic events.Most procedures can be performed while continuing low-dose aspirin. (Central nervous system and spinal procedures are an exception.)</li>
+<li>This is secondary to the risk of perioperative bleeding and the balance against the risk of thrombotic events. Most procedures can be performed while continuing low-dose aspirin. (Central nervous system and spinal procedures are an exception.)</li>
 <li>Dose adjustments are indicated to a lower dose based on age, body weight, and/or renal function. • Fig. 18.1Anticoagulation management in the perioperative time period.</li>
 </ul>
 </div>

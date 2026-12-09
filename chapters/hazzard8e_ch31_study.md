@@ -514,7 +514,7 @@ Past-exam questions linked to this chapter (2):
 <h3 id="hams-ch45">Ham's chapter 45: Geriatric Gastroenterology: A Case-Based Approach</h3>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Dysphagia · pp. 473–474</strong></p>
 <ul>
-<li>It affects almost 90% of the patients with Parkinson’s disease. This increases the risk of aspiration.Frailty and sarcopenia are also closely associated with the onset of dysphagia.</li>
+<li>It affects almost 90% of the patients with Parkinson’s disease. This increases the risk of aspiration. Frailty and sarcopenia are also closely associated with the onset of dysphagia.</li>
 <li>Edentulous older • Fig. 45.2Algorithm for workup of weight loss. adults often experience dysphagia as well due to the interaction of the tongue and teeth to initiate the swallow response. This can present as reduced tongue propulsive forces, prolonged response time of submental muscles, delayed closure of the laryngeal vestibule, and delayed opening of the upper esophageal sphincter.</li>
 </ul>
 </div>

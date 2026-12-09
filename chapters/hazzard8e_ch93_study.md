@@ -549,7 +549,7 @@ Near the end of life, **active nonintervention** is appropriate for asymptomatic
 <ul>
 <li>These nonsurgical modalities include topical imiquimod (preferred, LOE = A), topical 5-FU, photodynamic therapy (LOE = B), and cryotherapy (LOE = B).</li>
 <li>Curettage and desiccation (C&amp;E) can also be considered to treat low-risk BCC (LOE = D) only under specific conditions: areas lacking terminal hair growth (since tumors may extend along follicular structures, especially in the scalp, pubic, axillary, or beard regions), absence of involvement of the subcutaneous layer during the C&amp;E procedure (in which case surgical removal is preferred), and absence of high-risk histologic features necessitating additional therapy.</li>
-<li>However, it is contraindicated for individuals with genetic conditions predisposing • Fig.46.11Serumsickness.Multiple,annular,edematouscoalescing urticarialplaques. them to BCC (e.g., basal cell nevus syndrome) and those with connective tissue diseases (e.g., scleroderma).</li>
+<li>However, it is contraindicated for individuals with genetic conditions predisposing • Fig.46.11Serumsickness. Multiple,annular,edematouscoalescing urticarialplaques. them to BCC (e.g., basal cell nevus syndrome) and those with connective tissue diseases (e.g., scleroderma).</li>
 <li>On the other hand, sonidegib, another HHI, is approved for adults with recurrent laBCC following surgery or RT, but it is not approved for treating mBCC in adults.</li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Pruritus: approach · p. 493</strong></p>
@@ -557,7 +557,7 @@ Near the end of life, **active nonintervention** is appropriate for asymptomatic
 <li>Itch with rash (not just scabs or dry skin) can be caused by inflammatory skin conditions, such as hives, dermatitis, folliculitis, immune bullous dermatoses (e.g., bullous pemphigoud), and infectious diseases (e. g., scabies).</li>
 <li>Itch without rash is often caused by xerosis (asteatosis or dry skin).</li>
 <li>It can also be idiopathic, but underlying systemic causes, such as neuropathy or a systemic cause (e.g., uremia, eosinophilia, jaundice, or thyroid disorders), should be considered; see Table 46.6 and Fig. 46.13 for the etiologies, differential diagnosis, and suggested history and workup.</li>
-<li>Sub-acute to chronic generalized and severe pruritus without rash that • Fig.46.12Honey-crustedimpetiginizedeczema.FromUniversityof UtahDepartmentofDermatology.(FromUniversityofUtahDepartmentof Dermatology.)</li>
+<li>Sub-acute to chronic generalized and severe pruritus without rash that • Fig.46.12Honey-crustedimpetiginizedeczema. FromUniversityof UtahDepartmentofDermatology.(FromUniversityofUtahDepartmentof Dermatology.)</li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Pruritus: treatment · pp. 495–506</strong></p>
 <ul>
@@ -577,7 +577,7 @@ Near the end of life, **active nonintervention** is appropriate for asymptomatic
 <li>The acute phase of lipodermatosclerosis may manifest with symptoms such as pain, redness, warmth, and tenderness, mimicking cellulitis.</li>
 <li>The patient is often misdiagnosed as having bilateral leg cellulitis and has partial or no response to anti-biotic therapy, which leads to unnecessary cost, hospitalization, and interventions.</li>
 <li>In addition to conservative management strategies like leg elevation, compression stockings, and lifestyle changes (such as weight loss and smoking cessation), acute phase of lipodermatosclerosis can be managed by nonsteroidal anti-inflammatory drugs (NSAIDs), steroid derivatives (e.g., danazol and oxandrolone), intralesional triamcinolone, and capsaicin transdermal patches for neuropathic pain relief (LOE = D).</li>
-<li>It is often mistaken for ‘refractory’ tinea • Fig.46.17Actinickeratosesarepink,gritty,scalypapulesonsunexposedskin.(FromDr.RobertNorman.) corporis, although a skin scraping mounted in potassium hydroxide (KOH) can differentiate the two.</li>
+<li>It is often mistaken for ‘refractory’ tinea • Fig.46.17Actinickeratosesarepink,gritty,scalypapulesonsunexposedskin.(FromDr. RobertNorman.) corporis, although a skin scraping mounted in potassium hydroxide (KOH) can differentiate the two.</li>
 <li>Patients with nummular dermatitis have been reported to exhibit sensitivity to nickel, cobalt, or chromates.</li>
 <li>Ask about all personal products and topical medicaments because geriatric patients and those with stasis dermatitis who are self-medicating have a high prevalence of allergic contact dermatitis, particularly to neomycin and fragrance mixes.</li>
 <li>If allergic contact dermatitis is suspected, the allergen should be avoided completely because even one exposure can cause a skin reaction to last for over 1 month.</li>
@@ -606,7 +606,7 @@ Near the end of life, **active nonintervention** is appropriate for asymptomatic
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Rosacea · pp. 499–502</strong></p>
 <ul>
 <li>Rosacea, also referred to as adult acne, is a common condition affecting approximately 2% of the general population.</li>
-<li>FromBologniaJ,SchafferJ,CerroniL.Dermatology5thed.ElsevierSaunders,2024; LongCC,FinlayAY.Thefinger-tipunitanewpracticalmeasure.ClinExpDermatol. 1991;16(6):444447. • Fig.46.19Nummulareczemaconsistsofscaly,red,coin-shaped patchesandplaquesthatoftenfavorsthelowerextremities.Unlikepsoriasis,itlacksthedistinctsilveryscaleandwell-demarcatedbordersand doesnotfavorextensorsurfaces.(FromUniversityofUtahDepartmentof Dermatology.) prevalence rises notably with age, with detection rates increasing sharply after the age of 50.</li>
+<li>FromBologniaJ,SchafferJ,CerroniL.Dermatology5thed. ElsevierSaunders,2024; LongCC,FinlayAY.Thefinger-tipunitanewpracticalmeasure. ClinExpDermatol. 1991;16(6):444447. • Fig.46.19Nummulareczemaconsistsofscaly,red,coin-shaped patchesandplaquesthatoftenfavorsthelowerextremities. Unlikepsoriasis,itlacksthedistinctsilveryscaleandwell-demarcatedbordersand doesnotfavorextensorsurfaces.(FromUniversityofUtahDepartmentof Dermatology.) prevalence rises notably with age, with detection rates increasing sharply after the age of 50.</li>
 <li>In men, the prevalence peaks in the 75–80 age group, while in women, it peaks in the 60–65 age group.</li>
 <li>It is noteworthy that up to 60% of rosacea cases involve ocular disease (ocular rosacea), with approximately 40% of these cases showing corneal involvement.</li>
 <li>Individual blanching telangiectasias, presence of pustules or inflammatory papules, and absence of systemic symptoms militate against systemic lupus rash.</li>

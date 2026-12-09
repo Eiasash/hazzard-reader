@@ -494,7 +494,7 @@ Pooled oropharyngeal secretions near death ("death rattle") do not cause choking
 <li>Often, clinicians seek to soften the impact of the information, which can lead to confusion and false hope: stating that ‘the biopsy shows cancer’ is preferable to ‘the biopsy suggests cancer’ or ‘the biopsy might be cancer.’</li>
 <li>It is also important to avoid phrases such as ‘there is nothing else we can do,’ which can suggest that the provider is uninterested, unwilling, or unable to treat the patient’s symptoms if the underlying disease is incurable.</li>
 <li>After providing bad news, clinicians are frequently and understandably tempted to immediately move the discussion toward developing an action plan. This is strongly discouraged.</li>
-<li>The NURSE mnemonic (Table 14.2) offers discrete skills for use in responding to and modulating patients’ or families’ emotions.Often, more than one statement or skill will be needed to help a patient or family member feel ready to move on with the conversation.</li>
+<li>The NURSE mnemonic (Table 14.2) offers discrete skills for use in responding to and modulating patients’ or families’ emotions. Often, more than one statement or skill will be needed to help a patient or family member feel ready to move on with the conversation.</li>
 <li>Recommending one or two key next steps (e.g., a referral to a specialist, a follow-up test, or a new medication) is generally the best course. Most important is to establish a follow-up visit in the not-too-distant future.</li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Requests for hastened death · pp. 132–133</strong></p>

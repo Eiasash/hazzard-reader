@@ -515,13 +515,13 @@ Past-exam questions linked to this chapter (2): [December 2021 Q39](?chapter=ban
 <li>Ultrasound is the first-line imaging modality for detecting hepatic steatosis. Transient elastography provides a high-quality noninvasive estimate of liver stiffness and fibrosis severity.</li>
 <li>Even 5% weight loss focused on a decrease in visceral adiposity can reverse liver stress significantly.</li>
 <li>Therefore, in the modern era, pharmacologic options, such as glucagon-like peptide-1 (GLP-1) receptor agonists or pioglitazone, should be considered for patients with type 2 diabetes and evidence of liver inflammation.</li>
-<li>Monitoring of MASH should also involve assessment for progression, especially in older adults, where fibrosis progression may be accelerated, but monthly checks of LFTs are not necessary.For patients with advanced fibrosis, metabolic therapies like resmetirom may be used with increased frequency, but referral to a hepatologist would be advised for consideration.</li>
+<li>Monitoring of MASH should also involve assessment for progression, especially in older adults, where fibrosis progression may be accelerated, but monthly checks of LFTs are not necessary. For patients with advanced fibrosis, metabolic therapies like resmetirom may be used with increased frequency, but referral to a hepatologist would be advised for consideration.</li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Obstructive jaundice · p. 481</strong></p>
 <ul>
 <li>In this age group, malignancies such as cholangiocarcinoma and pancreatic cancer account for the majority of cases of obstructive jaundice.</li>
 <li>Gallstones are also a frequent cause, with studies indicating that up to 10%–15% of older adults with symptomatic gallstone disease may develop obstructive jaundice.</li>
-<li>Weight loss and anorexia may point toward malignancy, while intermittent jaundice is more characteristic of gallstones.Primary biliary cirrhosis is an autoimmune etiology that should be considered in an older woman with cholestasis; however, it often presents with fatigue and pruritus, and not obstructive jaundice.</li>
+<li>Weight loss and anorexia may point toward malignancy, while intermittent jaundice is more characteristic of gallstones. Primary biliary cirrhosis is an autoimmune etiology that should be considered in an older woman with cholestasis; however, it often presents with fatigue and pruritus, and not obstructive jaundice.</li>
 <li>On physical examination, findings such as icterus, hepatomegaly, or a palpable gallbladder (Courvoisier’s sign) may suggest malignancy.</li>
 <li>In the case of suspected malignancy, tumor markers such as CA 19-9 (for pancreatic cancer) may be assessed.</li>
 </ul>

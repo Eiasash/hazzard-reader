@@ -526,22 +526,22 @@ Peripheral veins tolerate <strong><10% dextrose; central TPN requires radiograph
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Age-related and social risk factors · p. 312</strong></p>
 <ul>
-<li>Aging per se does not cause malnutrition, but age-related changes can impact the dietary quality and amount of food consumed, contributing to unintentional weight loss.Some 20% of older adults are edentulous.Alterations in oral health can impact the ability to lubricate, masticate, and/or swallow food, which can impact dietary intake.</li>
+<li>Aging per se does not cause malnutrition, but age-related changes can impact the dietary quality and amount of food consumed, contributing to unintentional weight loss. Some 20% of older adults are edentulous. Alterations in oral health can impact the ability to lubricate, masticate, and/or swallow food, which can impact dietary intake.</li>
 <li>Xerostomia (dry mouth) can be caused by decreased saliva production, usually because of medications.</li>
-<li>Older adults are more likely to experience chemosensory changes (impaired sense of smell and taste),which can result in poor appetite.Changes to gastric muscular tone and decreased motility can slow gastric emptying, resulting in constipation and early satiety.After age 50 years, about 1%–2% of muscle mass is lost per year,and there is a redistribution of fat around the internal organs.Because lean body mass contains metabolically active tissue, it burns more calories.</li>
-<li>As lean body mass decreases, so does the number of calories required.Anthropometric measures may become altered because of shortening of the spine and changes in skin thickness, turgor, and elasticity.</li>
-<li>Approximately 15%–30% of older adults have anorexia of aging,a physiologic reduction in appetite and food intake seen with advancing age.Decrease in smell and taste perception, hormonal changes in gut mediators, and altered secretion pattern of ghrelin play a role in the early satiation and decreased appetite associated with anorexia of aging.</li>
+<li>Older adults are more likely to experience chemosensory changes (impaired sense of smell and taste),which can result in poor appetite. Changes to gastric muscular tone and decreased motility can slow gastric emptying, resulting in constipation and early satiety. After age 50 years, about 1%–2% of muscle mass is lost per year,and there is a redistribution of fat around the internal organs. Because lean body mass contains metabolically active tissue, it burns more calories.</li>
+<li>As lean body mass decreases, so does the number of calories required. Anthropometric measures may become altered because of shortening of the spine and changes in skin thickness, turgor, and elasticity.</li>
+<li>Approximately 15%–30% of older adults have anorexia of aging,a physiologic reduction in appetite and food intake seen with advancing age. Decrease in smell and taste perception, hormonal changes in gut mediators, and altered secretion pattern of ghrelin play a role in the early satiation and decreased appetite associated with anorexia of aging.</li>
 <li>Poverty and food insecurity increase the risk of malnutrition; 1 in 11 older adults struggles with food insecurity.</li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Screening tools · p. 313</strong></p>
 <ul>
-<li>An interdisciplinary approach to address the nutritional needs of older adults includes screening for nutrition risk, conducting a nutrition assessment, initiating nutrition interventions, monitoring and evaluating responses to interventions, and diagnosing malnutrition when appropriate.Nutrition screening is the first step in identifying an older adult who is malnourished or at risk for malnutrition to determine if a detailed nutrition assessment is indicated.There are 21 different nutrition screening and assessment tools for use with older adults; however, the reliability, validity, specificity, and sensitivity of many of these tools are not well established.</li>
+<li>An interdisciplinary approach to address the nutritional needs of older adults includes screening for nutrition risk, conducting a nutrition assessment, initiating nutrition interventions, monitoring and evaluating responses to interventions, and diagnosing malnutrition when appropriate. Nutrition screening is the first step in identifying an older adult who is malnourished or at risk for malnutrition to determine if a detailed nutrition assessment is indicated. There are 21 different nutrition screening and assessment tools for use with older adults; however, the reliability, validity, specificity, and sensitivity of many of these tools are not well established.</li>
 <li>Recheck nutritional score in 6 months 3–5: You are at moderate nutrition risk. Recheck in 3 months 6 or more: You are at high nutritional risk.</li>
 <li>Recheck in 3 months 6 or more: You are at high nutritional risk. Review with healthcare provider. self-administered.</li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Assessment · p. 314</strong></p>
 <ul>
-<li>Malnutrition can be diagnosed when two of six criteria are present: insufficient energy intake, weight loss, loss of muscle mass, loss of subcutaneous fat, localized or generalized fluid accumulation, and diminished functional status by handgrip strength.Biochemical indicators are no longer used to identify malnutrition.</li>
+<li>Malnutrition can be diagnosed when two of six criteria are present: insufficient energy intake, weight loss, loss of muscle mass, loss of subcutaneous fat, localized or generalized fluid accumulation, and diminished functional status by handgrip strength. Biochemical indicators are no longer used to identify malnutrition.</li>
 <li>Experts recommend interpreting albumin levels based on CRP. If CRP is normal and albumin is low, then the low albumin may suggest low protein status.</li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Nutrition interventions · pp. 315–316</strong></p>
@@ -585,12 +585,12 @@ Peripheral veins tolerate <strong><10% dextrose; central TPN requires radiograph
 <figure><img src="hams8e_ch45_figure-45-2_5d8a3894.webp" alt="Figure 45.2"><figcaption>Figure 45.2 (Ham's p. 473)</figcaption></figure>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Unintentional weight loss · pp. 471–472</strong></p>
 <ul>
-<li>About 15%–20% of the population greater than 65 years has unintentional weight loss.Almost 60% of the nursing home residents and 27% of the community-dwelling older adults are estimated to have unintentional weight loss.</li>
+<li>About 15%–20% of the population greater than 65 years has unintentional weight loss. Almost 60% of the nursing home residents and 27% of the community-dwelling older adults are estimated to have unintentional weight loss.</li>
 <li>About 25%–33% of the unintentional weight loss is due to gastroenterological disorders.</li>
 <li>Psychiatric disorders, including depression and dementia, contribute to 20% of the unintentional weight loss.</li>
-<li>History taking should include three characteristics to consider, including degree of weight loss, how weight loss is assessed, and the time frame of weight loss.Oral examination to rule out dental and oral disorders is important in the physical examination. Screening for depression and cognitive impairment should be conducted.</li>
+<li>History taking should include three characteristics to consider, including degree of weight loss, how weight loss is assessed, and the time frame of weight loss. Oral examination to rule out dental and oral disorders is important in the physical examination. Screening for depression and cognitive impairment should be conducted.</li>
 <li>Unintentional weight loss with dyspepsia, dysphagia, melena, hematemesis, or blood per rectum warrants endoscopic evaluation (Fig. 45.2).</li>
-<li>In patients presenting with substantial weight loss, major organic diseases including malignancies are unlikely if the baseline evaluation is completely normal.Despite a normal evaluation and workup with undiagnosed etiology, regular follow-up consultations with a watchful waiting approach are recommended.</li>
+<li>In patients presenting with substantial weight loss, major organic diseases including malignancies are unlikely if the baseline evaluation is completely normal. Despite a normal evaluation and workup with undiagnosed etiology, regular follow-up consultations with a watchful waiting approach are recommended.</li>
 <li>Mirtazapine is an atypical antidepressant with antiemetic properties that can be used as an appetite stimulant if no treatable cause is identified.</li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>PEG complications · p. 473</strong></p>

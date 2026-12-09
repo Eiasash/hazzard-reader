@@ -525,7 +525,7 @@ For the **Human Guide** technique, ask the patient's preferred side first. Touch
 <li>A comprehensive eye evaluation for a person aged ≥65 years should occur every 1–2 years.</li>
 <li>Most with diabetes need annual eye examinations and those at risk for glaucoma should have a comprehensive eye evaluation every 1–2 years.</li>
 <li>A patient with unilateral or bilateral painless sudden vision loss needs immediate neuroimaging to detect stroke within the treatment window for thrombolytics.</li>
-<li>AdaptedFromAllenRC,HarperRA,eds.BasicOphthalmology:EssentialsforMedicalStudents.10th ed.SanFrancisco,CA:AmericanAcademyofOphthalmology;2016. painless sudden vision loss to include central retinal vein occlusion or retinal detachment. Painful vision loss needs urgent referral to rule out infectious or other causes.</li>
+<li>AdaptedFromAllenRC,HarperRA,eds. BasicOphthalmology:EssentialsforMedicalStudents.10th ed. SanFrancisco,CA:AmericanAcademyofOphthalmology;2016. painless sudden vision loss to include central retinal vein occlusion or retinal detachment. Painful vision loss needs urgent referral to rule out infectious or other causes.</li>
 <li>Vision loss or impairment, also termed ‘low vision,’ is defined as a BCVA of 20/40 or worse. Blindness is defined as a BCVA of 20/400 or worse.</li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Age-related macular degeneration · pp. 406–408</strong></p>
