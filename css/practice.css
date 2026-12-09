@@ -382,14 +382,12 @@ body:has(#mcqViewport[data-timed-exam]:not([hidden])) #mcqViewport .mcq-page > .
   margin: calc(6px * var(--fs, 1)) 0;
 }
 .mcq-page:has([data-mcq="start"]) [data-mcq="start"] {
-  position: sticky;
-  bottom: calc(4px * var(--fs, 1));
-  z-index: 3;
+  position: static;
   display: block;
   width: 100%;
   min-height: 44px;
   margin-top: calc(8px * var(--fs, 1));
-  box-shadow: 0 calc(-6px * var(--fs, 1)) 0 0 var(--page), 0 calc(-7px * var(--fs, 1)) 0 0 var(--rule), 0 calc(8px * var(--fs, 1)) 0 0 var(--page);
+
 }
 .mcq-page:has([data-mcq="start"]) [data-mcq="start"]:disabled {
   background: var(--surface);

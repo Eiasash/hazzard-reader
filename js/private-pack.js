@@ -21,6 +21,7 @@ function applyDisplay() {
   const dark = display.theme === 'dark' || (display.theme !== 'light' && darkQuery.matches);
   root.dataset.theme = dark ? 'dark' : 'light';
   root.dataset.textSize = display.size || 'small';
+  root.dataset.font = display.font === 'inter' ? 'inter' : 'noto';
   root.style.setProperty('--fs', String({small: 1, medium: 1.125, large: 1.25}[display.size] || 1));
   const meta = document.querySelector('meta[name="theme-color"]');
   if (meta) meta.content = getComputedStyle(document.documentElement).getPropertyValue('--page').trim();

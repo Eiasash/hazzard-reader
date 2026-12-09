@@ -24,7 +24,7 @@ window.HazzardQuestionSearch = (() => {
       for(const q of matches.slice(start,limit)){
         const button=document.createElement('button'),label=document.createElement('strong'),preview=document.createElement('span');button.type='button';
         label.textContent=q.label;preview.textContent=formatSnippet(q.stem);preview.dir='auto';if(q.label)button.append(label);button.append(preview);if(q.note){const note=document.createElement('span');note.textContent=q.note;button.append(note);}
-        button.onclick=()=>{remember();input.blur();openQuestion(q.id,()=>{const next={...history.state,hazzardQuestionSearch:null};if(window.HazzardRouter?.commitUI)HazzardRouter.commitUI(location.href,next,false);else history.pushState(next,'');hide();});};frag.append(button);
+        button.onclick=()=>{remember();input.blur();openQuestion(q.id,()=>{const next={...history.state,hazzardQuestionSearch:null};if(window.HazzardRouter?.commitUI)HazzardRouter.commitUI(location.href,next,false);else history.pushState(next,'');hide();},input.value.trim());};frag.append(button);
       }
       const first=frag.firstElementChild;shown=start+frag.childElementCount;
       more.remove();results.append(frag);if(shown<matches.length)results.append(more);
@@ -72,5 +72,29 @@ window.HazzardQuestionSearch = (() => {
     addEventListener('popstate',restore);addEventListener('pageshow',restore);
     return {restore,dispose(){clearTimeout(timer);serial++;removeEventListener('popstate',restore);removeEventListener('pageshow',restore);screen.remove();},open(){if(!screen.hidden){close();return;}const next={...history.state,hazzardQuestionSearch:{query:input.value,all:all.checked,kind:kind.value,scroll:0}};if(window.HazzardRouter?.commitUI)HazzardRouter.commitUI(location.href,next,false);else history.pushState(next,'');restore();input.focus({preventScroll:true});}};
   }
-  return {mount,normalize};
+  function land(host,query){
+    const terms=[query.toLowerCase(),...query.toLowerCase().split(/\s+/)].filter(Boolean);
+    for(const term of terms){
+      for(const el of host.querySelectorAll('.mcq-stem,.mcq-option .mcq-mixed,.mcq-explanation p,.mcq-explanation li,.mcq-explanation td,.mcq-option-rationale')){
+        if(el.closest('[hidden],.answer-source-original,.answer-option-original,.reading-source-former')||!el.textContent.toLowerCase().includes(term))continue;
+        const walker=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);
+        const nodes=[];let text='',node;
+        while(node=walker.nextNode()){nodes.push([text.length,node]);text+=node.data;}
+        const at=text.toLowerCase().indexOf(term),last=at+term.length-1;
+        if(at<0)continue;
+        const left=nodes.findLast(([offset])=>offset<=at),right=nodes.findLast(([offset])=>offset<=last);
+        for(let fold=el.closest('details');fold;fold=fold.parentElement.closest('details'))fold.open=true;
+        const range=document.createRange();range.setStart(left[1],at-left[0]);range.setEnd(right[1],last-right[0]+1);
+        requestAnimationFrame(()=>{
+          if(!el.isConnected)return;
+          el.scrollIntoView({block:'center'});
+          CSS.highlights?.set('page-find-current',new Highlight(range));
+          setTimeout(()=>{if(CSS.highlights?.get('page-find-current')?.has(range))CSS.highlights.delete('page-find-current');},3500);
+        });
+        return true;
+      }
+    }
+    return false;
+  }
+  return {mount,normalize,land};
 })();

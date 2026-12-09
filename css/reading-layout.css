@@ -54,7 +54,7 @@ body #chapterHeader.study-header .chapter-switch,#reader #copy .reading-switch {
 .memory-hook-more>summary {color:var(--accent);font:600 var(--type-control)/1.5 var(--ui)}
 body #reader .chapter-nav.reading-finished {display:flex;flex-wrap:wrap;align-items:center;gap:7px 14px;margin:1.5em 0 .7em;padding:1em 0 .3em;border-block-start:1px solid var(--rule);direction:inherit}
 .reading-finished .reading-end-heading {flex-basis:100%;font:600 var(--type-heading)/1.35 var(--ui);margin:0}
-body #reader .reading-finished .reading-test-action {display:inline-flex;justify-content:center;align-items:center;min-height:42px;padding:5px 15px;border:0;border-radius:7px;background:var(--action-fill,var(--accent));color:var(--on-accent);font:600 var(--type-control)/1.3 var(--ui);text-decoration:none;flex:0 0 auto}
+body #reader .reading-finished .reading-test-action {display:inline-flex;justify-content:center;align-items:center;min-height:42px;padding:5px 15px;border:0;border-radius:7px;background:var(--accent);color:var(--surface);font:600 var(--type-control)/1.3 var(--ui);text-decoration:none;flex:0 0 auto}
 body #reader .reading-finished :is(.reading-end-link,.reading-toggle) {display:inline-flex;align-items:center;min-height:36px;padding:3px 0;border:0;background:none;color:var(--accent);font:600 var(--type-control)/1.35 var(--ui);text-decoration:none;flex:0 0 auto}
 body #reader .reading-finished .reading-toggle {color:var(--muted);font-weight:400}
 #copy .reading-end-test:not([open]) {display:none}
@@ -63,7 +63,7 @@ body #reader .reading-finished .reading-toggle {color:var(--muted);font-weight:4
 #cramBody .cram-all {margin:1em 0}
 #cramBody .cram-all>summary {min-height:42px;cursor:pointer;font:600 var(--type-control)/1.4 var(--ui)}
 #cramBody .cram-card[open] {background:var(--surface)}
-#cramBody .cram-open-label {color:var(--accent);font:600 var(--type-small)/1.4 var(--ui)}
+#cramBody .cram-open-label {flex:none;white-space:nowrap;color:var(--accent);font:600 var(--type-small)/1.4 var(--ui)}
 
 /* Only the first expandable term in each section needs a visible dotted mark. */
 :is(#copy,#cramBody,#revisionCards) .study-abbr:not([data-abbr-section-first]) {text-decoration:none!important}
@@ -122,3 +122,16 @@ body #reader #copy .reading-sources .reading-page-trigger,#panel .reading-source
 .reading-page-choice[popover]::backdrop {background:rgb(0 0 0 / .32)}
 .reading-page-choice .reading-page-choice-title {margin:0 0 .4em;font-weight:600}
 .reading-page-choice :is(.source-page-choice,.reading-page-close) {display:inline-flex!important;min-height:44px!important;min-width:44px!important;align-items:center;justify-content:center;padding:3px 6px;color:var(--accent);background:none;border:0;text-decoration:none}
+
+/* Shared reading tables and book crops, including study summaries and feedback. */
+:is(.reading-copy,.mcq-explanation,#tableViewer) table {border-collapse:separate;border-spacing:0}
+:is(.reading-copy,.mcq-explanation,#tableViewer) :is(td,th) {border-block-end:1px solid var(--rule);vertical-align:top;text-align:start}
+:is(.reading-copy,.mcq-explanation,#tableViewer) tbody tr:nth-child(even)>* {background-color:var(--soft)}
+:is(.table-wide,#tableViewer .table-scroll) tr>:first-child {position:sticky;inset-inline-start:0;z-index:1;background:var(--surface);box-shadow:1px 0 var(--rule)}
+.reading-copy figure {margin-inline:0}
+.reading-copy figure>img,.reading-copy .reader-plate img {display:block;max-inline-size:100%;height:auto;margin-inline:auto;cursor:zoom-in}
+.reading-copy figure figcaption {margin-block-start:.4em;font:400 var(--small)/1.45 var(--ui);color:var(--muted)}
+
+body #reader .reading-end-actions {display:flex;align-items:center;justify-content:space-between;gap:12px;flex-basis:100%;min-width:0}
+body #reader .reading-end-actions .reading-toggle {margin:0;min-width:0;white-space:normal;text-align:end}
+:root[data-theme="dark"] body #reader .reading-finished .reading-test-action {color:var(--page)}

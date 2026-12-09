@@ -1,6 +1,5 @@
 #appTabs [data-tab="tools"], #headerNotebook { position:relative; }
 #appTabs [data-tab="tools"].has-new-release::after { content:""; position:absolute; inset-block-start:4px; inset-inline-start:calc(50% + 7px); width:8px; height:8px; border-radius:50%; background:var(--action-fill,var(--accent)); box-shadow:0 0 0 2px var(--surface); }
-#panel[data-current-pane="tools"] #whatsNewButton { min-height:44px; min-block-size:44px; height:auto; width:auto; text-align:start; margin:0; grid-column:2; grid-row:2; }
 #panel[open][data-current-pane="tools"] { height:auto; max-block-size:calc(var(--vv-height) * .25); }
 #panel[open][data-current-pane="tools"] [data-pane="tools"] { display:grid; grid-template-columns:minmax(0,1fr) auto; align-content:start; column-gap:8px; }
 #panel[data-current-pane="tools"] .settings-controls { grid-column:1 / -1; }
@@ -53,7 +52,6 @@ body:has(#readerUpdateButton:not([hidden])) #readerViewport{inset-block-end:calc
 #panel[data-current-pane="notebook"] #closePanel { grid-column:4; }
 #panel[data-current-pane="tools"] #panelExpand { visibility:hidden; }
 #panel[open][data-current-pane="tools"] { height:auto; }
-#panel[open][data-current-pane="tools"] #whatsNewButton { grid-column:1 / -1; grid-row:auto; }
 #panel [data-pane="backup"] .notebook-backup { margin:0; border:0; padding:0; }
 #dismissRecovery { float:right; min-height:44px; }
 

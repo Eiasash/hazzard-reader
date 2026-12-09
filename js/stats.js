@@ -117,11 +117,10 @@ window.HazzardStats=(()=>{
     }
     return {available,current,subspecialty,basic,answered:subspecialty.answered+basic.answered,total:available.length};
   }
-  const officialQuestions=m=>m.questions.filter(q=>q.kind==='past'&&q.t.endsWith('-Subspec')&&!M().excluded(q.id));
   async function officialMissedIds(){
     const m=model(await files());
     if(!m.ready)throw Error('The official accuracy record is unavailable.');
-    return officialQuestions(m).filter(q=>m.answered(q)&&!m.clean(q)).map(q=>q.id);
+    return officialCoverage(m).current.filter(q=>m.answered(q)&&!m.clean(q)).map(q=>q.id);
   }
   function groupFigures(host){
     const walker=document.createTreeWalker(host,NodeFilter.SHOW_TEXT),nodes=[];
@@ -138,8 +137,10 @@ window.HazzardStats=(()=>{
   function overview(m){
     if(!m.ready)return '<p>Saved progress is unavailable.</p>';
     const coverage=officialCoverage(m),score=m.measure(coverage.current),rate=firstTry(score);
-    return '<p class="exam-coverage"><strong>'+coverage.answered+' of '+coverage.total+'</strong> exam questions'+(rate.enough?' · '+rate.percent+'% right first time':'')+'</p>'+
-      '<progress aria-label="Exam questions answered" max="'+(coverage.total||1)+'" value="'+coverage.answered+'"></progress>';
+    return '<p class="exam-coverage"><strong>'+coverage.answered+' of '+coverage.total+'</strong> past-exam questions answered'+(rate.enough?' · '+rate.percent+'% right first time':'')+'</p>'+
+      '<progress aria-label="Past-exam questions answered" max="'+(coverage.total||1)+'" value="'+coverage.answered+'"></progress>'+
+      '<details class="stats-more"><summary>By exam track</summary><p>Subspecialty exam · '+coverage.subspecialty.answered+' of '+coverage.subspecialty.total+
+      ' answered</p><p>Basic track exam · '+coverage.basic.answered+' of '+coverage.basic.total+' answered</p></details>';
   }
   // Expected exam questions lost: exam weight times the chance of missing, starting
   // from a 65% prior so untried high-yield topics rank beside missed ones.
@@ -198,10 +199,10 @@ window.HazzardStats=(()=>{
     return (weak.length?weak.slice(0,5).map(row).join('')+'<a class="quiet" href="#" data-weak-drill>Practise weakest topics</a>':'<p class="meta">A topic is ranked after 20 answers.</p>')+
       '<details class="stats-more"><summary>Performance by topic</summary>'+rest.map(row).join('')+'</details>';
   }
-  // Home > Exam coverage: the same two figures as the Progress page (subspecialty right first time, top weak spot).
+  // Home and Progress use the same past-exam pool.
   async function headline(){
     const data=await files(),m=model(data);if(!m.ready)return null;
-    const r=m.measure(officialQuestions(m)),top=rankedWeak(data,m)[0]||null;
+    const r=m.measure(officialCoverage(m).current),top=rankedWeak(data,m)[0]||null;
     // tone: the colour band the Progress pills use (red below 60%, amber below 80%, else green).
     const tone=f=>f.enough?(f.percent<BANDS.amber?'red':f.percent<BANDS.green?'amber':'green'):'';
     const acc=firstTry(r),weak=top?firstTry(top):null;

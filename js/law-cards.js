@@ -94,7 +94,7 @@ window.HazzardLawCards = (() => {
     try {
       const data = await read();
       if (host.dataset.bankId !== id || !host.querySelector('.mcq-result')) return;
-      const citations = host.querySelector('.mcq-citations');
+      const citations = host.querySelector('.mcq-citations') || host.querySelector('details.answer-sources');
       const harrisonCards = data.cards.filter(card => teaches(card) && isHarrisonCard(card) && (card.id === question?.chapter || card.questions.some(q => q.id === id)));
       if (citations) for (const card of harrisonCards.filter(card => !harrisonCards.some(other => other.id === card.id + '-cited-pages'))) {
         if (citations.querySelector('[data-harrison-card="' + card.id + '"]')) continue;
@@ -111,17 +111,16 @@ window.HazzardLawCards = (() => {
         const link = document.createElement('a'); link.dir = 'auto';
         const isArticle = !!card.articleItem || articleSet.has(card);
         link.href = isArticle ? '?chapter=articles&examBack=1#law-card-' + encodeURIComponent(card.id) : '?chapter=laws&examBack=1#law-card-' + encodeURIComponent(card.id);
-        link.textContent = card.id.startsWith('valve-') ? 'Study: ' + card.title : (card.articleItem ? 'IMA article ' + card.articleItem : card.imaItem ? 'IMA ' + card.imaItem : 'Cited source') + ' · ' + card.title;
-        const question=card.questions.find(q=>q.id===id);
+        const label=document.createElement('bdi'),title=document.createElement('bdi');
+        label.dir='ltr';label.textContent=card.id.startsWith('valve-')?'Study':card.articleItem?'IMA article '+card.articleItem:card.imaItem?'IMA '+card.imaItem:'Cited source';
+        title.dir='auto';title.textContent=card.title;link.dir='ltr';link.append(label,' · ',title);
+
         const base=citations?.querySelector('.mcq-source-text');
         if(base&&!card.articleItem&&!card.imaItem&&!card.id.startsWith('valve-')&&!base.querySelector('a')){
           link.dataset.lawSource=card.id;link.replaceChildren(...base.childNodes);base.append(link);
-        }else{
-          if(question.note&&!citations?.textContent.toLowerCase().includes(question.note.toLowerCase()))link.textContent+=' · '+question.note;
-          links.append(link);
-        }
+        }else links.append(link);
       }
-      if (links.childElementCount) (host.querySelector('.mcq-citations') || host).append(links);
+      if (links.childElementCount) (citations || host).append(links);
     } catch { /* The question remains usable if optional card metadata is unavailable. */ }
   }
   function teaches(card){
