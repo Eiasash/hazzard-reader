@@ -257,6 +257,11 @@ The **Interventions to Reduce Acute Care Transfers (`INTERACT`)** program provid
 | **Symptoms & exam** | Abnormal cough check, abnormal lung sounds, edema, or mental-status change |
 | **Diagnostics (if ordered)** | White blood cell (`WBC`) count above 14,000/µL, neutrophils above 90%, critical CBC or basic metabolic panel (`BMP`) results, or pneumonia on chest radiograph |
 
+**How to read nursing home immediate notification triggers**
+
+- **Any-one rule:** crossing **any single** threshold (Temp >38.1°C, HR >100 or <50, RR >28 or <10, SBP <90 or >200, SpO₂ <90%, glucose <70 or >300, unable to eat/drink, acute mental/exam change, or critical labs) requires immediate clinician notification.
+- **Exam trap:** over half of infected nursing home residents lack fever — do not wait for Temp >38.1°C when mental status, SpO₂, or oral intake worsens.
+
 > Current practice (not the book): Fever is absent in over half of infected residents. Infectious Diseases Society of America (`IDSA`) defines fever as single oral >37.8 °C or >1.1 °C over baseline. Repeated oral >37.2 °C or rectal >37.5 °C also qualifies.
 
 When managing on site, monitor vital signs **every 4 to 8 hours**. Provide oral, IV, or subcutaneous hydration, give oxygen or nebulizers, consider antibiotics, and update advance directives. Set clear escalation triggers in advance. If transfer is necessary, send the face sheet and acute summary, then reconcile all changes upon return.
@@ -287,6 +292,12 @@ Circular 26/2010 governs functional status determination for adult general-hospi
 | **Rehabilitation (*Shikumi*)** | Geriatrics specialist or rehabilitation specialist |
 | **Subacute (*Tat-Akuti*)** | Any attending physician (geriatrics specialist recommended) |
 | **Chronic Ventilated (*Munsham Chroni*)** | Respiratory intensive care unit (`ICU`) and/or pulmonology specialist (**outside geriatrics specialist authority alone**) |
+
+**How to read Israeli inpatient LTC status tiers (Circular 26/2010)**
+
+- **Standard vs MoH Code:** a hospital geriatrics specialist can classify Nursing, Cognitively Frail, or Complex Nursing, but **only the MoH District Geriatrician** can approve a MoH Code.
+- **Rehabilitation vs Subacute:** Rehabilitation (*Shikumi*) requires a geriatrics or rehabilitation specialist; Subacute (*Tat-Akuti*) can be assigned by any attending physician.
+- **Exam trap:** Chronic Ventilated (*Munsham Chroni*) requires respiratory ICU and/or pulmonology — **outside a geriatrics specialist's sole authority**; non-rehab disputes go to the District Geriatrician (2 working days).
 
 Non-rehabilitation disputes escalate to the MoH District Geriatrician, who must decide within **2 working days**. Unresolved cases go to the Head of the Geriatrics Division. Rehabilitation disputes require an inpatient rehabilitation evaluation or an agreed second opinion from a geriatrics or rehabilitation specialist.
 

@@ -128,6 +128,12 @@ Mandatory **thyroid-stimulating hormone (TSH)** testing excludes myxedema coma. 
 | 28 to <32°C (advanced) | Falling mental status and reflexes, bradypnea, cold diuresis, J (Osborn) waves, prolonged intervals, atrial or ventricular arrhythmias | Intensive support and active core rewarming; interpret electrocardiogram (ECG) with core temperature in mind |
 | <28°C (severe) | Absent reflexes, fixed pupils, apnea mimicking death; mortality exceeds 50% | Avoid chest compressions or pacing if pulse and breathing persist; avoid central lines due to cardiac irritability |
 
+**How to read hypothermia stages**
+
+- **32–35°C (early):** confusion and slurred speech; treat with passive insulation — active external warming risks peripheral vasodilation and shock.
+- **28 to <32°C (advanced):** depressed mental status/reflexes, cold diuresis, **J (Osborn) waves**, and arrhythmias; requires active core rewarming.
+- **<28°C (severe):** absent reflexes, fixed pupils, and apnea mimicking death (>50% mortality); avoid chest compressions or pacing if pulse/breathing persist and avoid central lines due to cardiac irritability.
+
 ### Rewarming and post-rewarming complications
 
 Cold vasoconstriction masks volume depletion, and slow clearance lets drugs accumulate until rewarming. Support oxygenation, intravascular volume, and cardiac rhythm throughout stabilization. Monitor survivors closely for major post-rewarming complications:

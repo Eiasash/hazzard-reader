@@ -136,13 +136,18 @@ Begin ACP early while the patient can participate (<a href="?chapter=67#book-tab
 
 Severely frail older adults are vulnerable to adverse outcomes and may be harmed by intensive rehabilitation. When reversibility is uncertain, offer a **therapeutic trial** aimed at improving function. Revisit goals and prognosis if performance does not improve.
 
-**Frailty and multimorbidity: Stage vs Clinical features (<a href="?chapter=67#book-table-67-2">Table 67-2</a>)**
+**<a href="?chapter=67#book-table-67-2">Table 67-2</a>: Frailty and multimorbidity stages**
 
 | Stage | Clinical features (<a href="?chapter=67#book-table-67-2">Table 67-2</a>) | Management approach |
 | --- | --- | --- |
 | **Latent / pre-frail** | 1–2 criteria; unmasked only by stressors | Prevent decline: minimize immobility, promote resistance, aerobic, and balance exercise, ensure adequate nutrition and vitamin D, treat depression, reduce polypharmacy |
 | **Early / frail** | 3 criteria; early weakness, slow gait, or low activity | Intervene: continue prevention, add resistance training (strengthening, stretching, Tai chi, aerobics), pair nutritional supplements with resistance exercise, offer preoperative prehabilitation |
 | **End-stage / severe** | 4–5 criteria with low cholesterol and low albumin | Appears to be an irreversible pre-death phase with high 6- to 12-month mortality; palliate around personal goals with home modification and caregiver support |
+
+**How to read frailty stages in palliative care (Table 67-2)**
+
+- **Latent/pre-frail (1–2 criteria) vs Early/frail (3 criteria):** pre-frail is unmasked by stressors (focus on prevention, exercise, nutrition, deprescribing); early frail adds resistance training, nutritional supplementation, and surgical prehabilitation.
+- **End-stage/severe (4–5 criteria + low cholesterol & albumin):** signals an irreversible pre-death phase with high **6- to 12-month mortality** — pivot from aggressive rehabilitation to comfort-focused palliation and caregiver support.
 
 When severe frailty coexists with multimorbidity, prognosis reflects the combined severity and irreversibility of both. Multimorbidity raises utilization, institutionalization, disability, and mortality while lowering quality of life. The AGS stepwise framework therefore integrates care across **five domains**:
 

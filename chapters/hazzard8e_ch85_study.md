@@ -421,6 +421,12 @@ Endoscopy within 24 to 48 hours identifies a bleeding site in most patients, wit
 | 2c | Flat pigmented spot | 10% | 3% |
 | 3 | Clean ulcer base | 5% | 2% |
 
+**How to read the Forrest ulcer classification (Table 85-8)**
+
+- **High-risk stigmata (1a, 1b, 2a):** active spurting (1a) or oozing (1b) carries **55%** rebleeding and **11%** mortality; a nonbleeding visible vessel (2a) carries **43%** rebleeding and **11%** mortality — all require endoscopic hemostasis.
+- **Intermediate (2b):** adherent clot carries **22%** rebleeding and **7%** mortality.
+- **Low-risk stigmata (2c, 3):** flat pigmented spot (2c: 10% rebleed, 3% mortality) and clean base (3: 5% rebleed, 2% mortality) do not need endoscopic therapy.
+
 ```chart
 type: bar
 title: Forrest ulcer rebleeding risk by endoscopic finding (%)
@@ -513,6 +519,12 @@ Early risk stratification guides medical, endoscopic, and surgical care. Functio
 | **Glasgow-Blatchford score (GBS)** | 8 pre-endoscopic items (blood urea nitrogen, hemoglobin, systolic blood pressure, pulse, melena, syncope, liver disease, heart failure); 0–23 | 0 = low risk (outpatient); > 0 = high risk |
 | **Rockall score** | 5 items (age, shock, comorbidity, endoscopic diagnosis, bleeding stigmata); 0–11 | Complete 0–2 low, 3–7 intermediate, 8–11 high (clinical > 0 = intermediate or high) |
 | **Multidimensional Prognostic Index (MPI)** | 8 geriatric domains (activities of daily living, IADL, Short Portable Mental Status Questionnaire, Cumulative Illness Rating Scale, Mini Nutritional Assessment, Exton-Smith Scale, drug count, cohabitation); 0–1 | < 0.33 low, 0.34–0.66 moderate, > 0.66 high |
+
+**How to read upper GI bleeding prognostic scores (Table 85-9)**
+
+- **Pre-endoscopy triage (GBS, 0–23):** **0** (or **0–1** per ACG 2021) identifies very-low-risk patients safe for ED discharge; **>0** flags higher risk needing inpatient care.
+- **Post-endoscopy risk (Rockall, 0–11):** complete score **0–2** low, **3–7** intermediate, **8–11** high (pre-endoscopy clinical Rockall >0 is intermediate/high).
+- **Geriatric prognosis (MPI, 0–1):** averages 8 CGA domains — **<0.33** low, **0.34–0.66** moderate, **>0.66** high risk for mortality, prolonged stay, and institutionalization.
 
 The MPI averages eight domain scores (each 0, 0.5, or 1) to predict mortality, length of stay, and institutionalization. Meanwhile, the Forrest classification remains the primary endoscopic tool separating high- and low-risk ulcers. Post-discharge support needs still require assessment.
 

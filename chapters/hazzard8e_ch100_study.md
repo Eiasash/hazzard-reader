@@ -171,6 +171,11 @@ All lipid-lowering agents except bile acid sequestrants (resins) and plant stero
 | Rhabdomyolysis | Markedly elevated CK | About 0.1% |
 | Exercise-induced muscle symptoms | Variable | Up to 25% |
 
+**How to read statin muscle syndromes**
+
+- **CK-based severity ladder:** **statin myalgia** (5%–10%, **normal CK**) → **statin myositis** (~1%, **elevated CK**) → **rhabdomyolysis** (~0.1%, **markedly elevated CK**).
+- **Stop threshold:** **discontinue the statin if CK exceeds 10× ULN**; self-limited myopathy typically resolves within 2–3 months after stopping (also check hypothyroidism, fibrates, and CYP3A4 inhibitors).
+
 Multiple host, drug, and genetic factors raise statin myopathy risk:
 - **Host and metabolic risks:** older age, female sex, renal or hepatic disease, hypothyroidism, biliary obstruction, and underlying muscle disease.
 - **Drug and dietary risks:** higher dose, lipophilicity, grapefruit juice, fibrates, and cytochrome P450 3A4 (CYP3A4) inhibitors. Key CYP3A4 inhibitors include amiodarone, cyclosporine, human immunodeficiency virus (HIV) protease inhibitors, erythromycin, and clarithromycin.
@@ -241,6 +246,12 @@ The **2012 EULAR/ACR provisional criteria** require age 50 years or older, bilat
 | Hip pain or limited range of motion | +1 |
 | Absence of other joint involvement | +1 |
 | Ultrasound abnormalities in ≥1 shoulder plus ≥1 hip, or both shoulders | +1 each (max +2) |
+
+**How to read 2012 EULAR/ACR PMR scoring criteria**
+
+- **Mandatory entry gate (before scoring):** **age ≥50**, **bilateral shoulder aching**, AND **abnormal CRP or ESR**.
+- **Classification thresholds:** **≥4 of 6 points** without ultrasound (68% sens / 78% spec), or **≥5 of 8 points** with ultrasound (66% sens / 81% spec); morning stiffness >45 min (+2) and negative RF/anti-CCP (+2) alone hit 4 points.
+- **Clinical check:** normal CK distinguishes PMR from myopathy; always screen for giant cell arteritis and reconsider PMR if prednisone 12.5–25 mg/day fails to improve symptoms by 2–4 weeks.
 
 ### Treatment and tapering
 

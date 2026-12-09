@@ -132,6 +132,12 @@ Age-adjusted criteria use the lower limit of normal (LLN, 5th percentile) or GLI
 | ATS/ERS LLN | FEV₁/FVC <5th percentile | Legacy ≥70%, 50%–69%, <50% (stops at age 80, 19.2% labeled) |
 | GLI Z-score | FEV₁/FVC Z-score <−1.64 | Z ≥−1.64 mild, −1.64 to −2.55 moderate, <−2.55 severe (15.4% labeled) |
 
+**How to read COPD spirometry diagnostic standards (Table 81-5)**
+
+- **GOLD fixed (<0.70):** grades FEV₁ % predicted in **80–50–30 steps** (≥80%, 50%–79%, 30%–49%, <30%), but over-labels **37.7%** of older adults (mostly healthy never-smokers).
+- **Age-adjusted LLN & GLI Z-score:** **GLI Z-score <−1.64** works up to age 95 (15.4% labeled; severe **<−2.55**) and better predicts symptoms, frailty, hospitalization, and death; ATS/ERS LLN stops at age 80.
+- **Exam trap (pseudo-normalization):** kyphosis, scoliosis, obesity, or respiratory muscle weakness lowers FVC, artificially **raising FEV₁/FVC** and masking true COPD.
+
 > Current practice (not the book): The 2022 ERS/ATS standard grades severity by Z-scores. Mild is −1.65 to −2.5, moderate −2.51 to −4.0, severe <−4.1. GOLD retains four grades including Grade 4 (<30%).
 
 ### False negatives and at-risk groups
@@ -299,6 +305,12 @@ Pulse oxygen saturation (SpO₂) and arterial oxygen guide LTOT dosing. Noninvas
 | Acute hypercapnic flare | PaCO₂ >45 to 50 mm Hg with acidosis | BPAP cuts intubation, pneumonia, stay, and death |
 | Post-flare / chronic NIV | PaCO₂ >53 mm Hg ≤4 wk post-flare, or stable daytime ≥50 mm Hg | Post-flare NIV cuts 12-mo death; chronic eases dyspnea |
 
+**How to read COPD oxygen and NIV criteria (Table 81-11)**
+
+- **Survival-prolonging daily LTOT:** resting **PaO₂ ≤55 mm Hg** or **SpO₂ ≤88%** (or **≤59 mm Hg / ≤89%** with heart failure, pulmonary hypertension/cor pulmonale, or hematocrit >55%) for **≥16 hours/day** (GOLD 2027: ≥15 h/day, confirmed twice over 3 weeks).
+- **No survival gain:** isolated exertional desaturation (LOTT trial) and isolated nocturnal desaturation without HF/PH/OSA lack proven mortality benefit.
+- **NIV / BPAP triggers:** start acute BPAP for **PaCO₂ >45–50 mm Hg with acidosis (pH ≤7.35)**; consider post-flare/chronic NIV for persistent PaCO₂ **>53 mm Hg** (≤4 wk post-flare) or **≥50 mm Hg** daytime.
+
 > Current practice (not the book): GOLD 2027 confirms resting hypoxemia twice over 3 weeks. Reassess at 60 to 90 days and target ≥15 hours/day since 24 hours/day adds no benefit.
 
 > Current practice (not the book): Acute respiratory acidosis means PaCO₂ >45 mm Hg (6.0 kPa) with pH ≤7.35. Use this threshold to start noninvasive ventilation.
@@ -397,6 +409,12 @@ Use nebulizers in severe dyspnea or cognitive impairment. Hold long-acting bronc
 | Mild | One symptom change, no respiratory failure | None (bronchodilators alone) |
 | Moderate | ≥2 cardinal symptoms (dyspnea, sputum volume, purulence), no failure | Oral macrolide, doxycycline, amoxicillin–clavulanate, cephalosporin, trimethoprim–sulfamethoxazole, or fluoroquinolone (ciprofloxacin if *Pseudomonas* risk) |
 | Severe | ≥2 cardinal symptoms with respiratory failure | Fluoroquinolone, antipseudomonal penicillin, 3rd-generation cephalosporin, or vancomycin (piperacillin–tazobactam or ceftazidime if *Pseudomonas* risk) |
+
+**How to read acute COPD exacerbation severity (Tables 81-12, 81-13)**
+
+- **Mild (1 symptom change, no failure):** bronchodilators alone — **no antibiotics** needed.
+- **Moderate vs Severe (≥2 cardinal symptoms: dyspnea, sputum volume, purulence):** moderate (no respiratory failure) gets standard oral antibiotics + **prednisone 40 mg/day × 5 days**; severe (with respiratory failure) escalates to broader IV/fluoroquinolone coverage.
+- **Resistant-pathogen trigger:** cover *Pseudomonas* and MRSA in nursing-home residents, recent care (≤90 days), or **FEV₁ <30%** (Z-score <−2.55).
 
 Cover MRSA, *Pseudomonas*, and resistant gram-negatives in high-risk patients. Risk factors include nursing-home residence, care within 90 days, or FEV₁ <30% predicted (Z-score <−2.55). Obtain sputum culture and nasal MRSA swabs as indicated.
 

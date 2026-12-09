@@ -210,6 +210,12 @@ Structured instruments (<a href="?chapter=31#book-table-31-1">Table 31-1</a>) as
 | **Instrumental scales** | Penetration-Aspiration Scale (PAS); Modified Barium Swallow Impairment Profile (MBSImP); Dynamic Imaging Grade of Swallowing Toxicity (DIGEST); Yale Pharyngeal Residue Severity Rating Scale | MBSImP (**17** physiologic components); DIGEST grades safety and efficiency; Yale Residue used on FEES |
 | **Global function** | American Speech-Language-Hearing Association National Outcomes Measurement System Functional Communication Measure (ASHA NOMS FCM); Dysphagia Outcome and Severity Scale (DOSS) | Both use **7-point** global functional severity scales |
 
+**How to read swallowing assessment scales (Table 31-1)**
+
+- **Intake & global severity (1–7 scales):** **FOIS** scores oral diet from **1** (tube-dependent) to **7** (unrestricted oral); **ASHA NOMS FCM** and **DOSS** also use 7-point global severity scales.
+- **Screening vs symptoms:** **EAT-10** (10 items) captures patient-reported symptoms, while **90 mL WST** and **Yale Swallow Protocol** screen at bedside (TOR-BSST for stroke).
+- **Instrumental grading & caveat:** **PAS**, **MBSImP** (17 components), **DIGEST**, and **Yale Residue** (FEES) define pathophysiology; bedside screening alone risks false negatives and cannot replace instrumental studies.
+
 <p class="section-sources">Sources: <a href="?chapter=31#p439">Hazzard pp. 439, 447</a>.</p>
 
 ## Bedside and instrumental swallowing assessment

@@ -112,6 +112,12 @@ The validated **bCAM** (<a href="?chapter=15#book-figure-15-2">Figure 15-2</a>) 
 | **[3] Attention** | Untestable (cannot start because unwell, drowsy, or inattentive) | 2 |
 | **[4] Acute change or fluctuating course** *(arising over past **2 weeks** and still evident in past **24 hours**)* | No / Yes | 0 / 4 |
 
+**How to read the 4AT (0–12)**
+
+- **Score bands:** **0** makes delirium or severe cognitive impairment unlikely (if item 4 is complete); **1–3** suggests possible cognitive impairment; **≥4** indicates possible delirium (with or without baseline cognitive impairment).
+- **Instant-delirium triggers (4 points each):** clearly abnormal alertness (item 1) OR acute change/fluctuation over ≤2 weeks still present in the past 24 hours (item 4) immediately hits the ≥4 delirium cutoff alone.
+- **Exam traps:** mild sleepiness clearing in **<10 seconds** scores 0 (not 4); patient name is **not** an AMT4 item; ≥2 AMT4 errors (2 pts) + <7 months backward (1 pt) = **3 points** (cognitive impairment band, not ≥4 delirium).
+
 A 4AT score of **4 or higher** indicates possible delirium with or without cognitive impairment. Scores of 1 to 3 suggest possible cognitive impairment. A score of 0 makes delirium or severe cognitive impairment unlikely unless item [4] is incomplete.
 
 On the 4AT, two or more AMT4 errors (2 points) plus under 7 months backward (1 point) yields **3 points**. Mild drowsiness still requires checking whether it clears under 10 seconds (0 vs 4 points).
@@ -143,6 +149,12 @@ After excluding delirium, **31%** of ED patients older than 65 years show possib
 | **Caregiver-administered Alzheimer's Disease-8 (cAD8)** | 8 informant yes/no questions on multi-year cognitive change; **≥2** = high risk | Needs no cooperative patient; avoids education-related false negatives |
 | **AMT4** | Age, date of birth, place, current year; **any error** (<4) = high risk | Fast orientation screen; can miss highly educated patients |
 | **Ottawa 3DY (O3DY)** | 4 items: day, date, "world" spelled backward, year; **any error** = positive | Brief bedside screen; can miss highly educated patients |
+
+**How to read ED cognitive screens**
+
+- **Positive thresholds:** **cAD8 ≥2** (8 informant questions on multi-year change), **AMT4 <4** (any error on age, DOB, place, year), or **O3DY any error** flags high cognitive risk.
+- **When to pick informant vs bedside:** use cAD8 when the patient is uncooperative or highly educated (AMT4 and O3DY yield false negatives in high education).
+- **Clinical rule:** exclude delirium first; positive ED screens are **not diagnostic** of dementia and should trigger safe discharge planning and outpatient follow-up rather than reflexive admission.
 
 <a id="p213"></a>
 
@@ -180,6 +192,12 @@ The **ED Senior Abuse Identification (Senior Aid) Tool** (<a href="?chapter=15#b
 | **Highly suggestive** | Unusual, multiple, or large bruises; intentional burns or patterned injuries; intentional abrasions/lacerations; neglect |
 | **May suggest** | Dehydration, poor medical control, malnutrition, swollen or tender areas |
 | **Specific circumstances** | Genital trauma or infection (sexual abuse), concerning fractures, unusual delay in seeking care |
+
+**How to read elder abuse physical suspicion tiers**
+
+- **Highly suggestive vs may suggest:** patterned/intentional injuries, unusual/multiple bruises, or neglect strongly point to mistreatment; dehydration, malnutrition, or poor chronic disease control warrant closer probing.
+- **Specific circumstances:** genital trauma/infection, concerning fractures, or unexplained delay in seeking care escalate suspicion immediately.
+- **Action & legal trap:** absent physical trauma never excludes neglect, and a guardian's refusal never overrides mandatory reporting or ≥24-hour protective admission.
 
 Israeli Penal Law section 368ד(ב) and Ministry of Health circulars mandate reporting suspected offenses against helpless adults. This covers any responsible caregiver, including a guardian or cohabiting adult. Clinicians must **report promptly to a welfare officer or police**, as non-reporting carries a 6-month penalty. Examine privately in the patient's language, call social work immediately, document, and photograph injuries with consent.
 
@@ -251,6 +269,12 @@ Generic tools fail to separate high- or low-risk subsets for return visits, decl
 | **ISAR** | 6 self-report items: premorbid dependence, new help need, recent hospitalization, impaired memory, impaired vision, polymedication (>3 drugs) | 20 accuracy studies; poor risk discrimination (meta-analytic positive likelihood ratio 0.98–1.40 across ISAR/TRST/VIP) |
 | **TRST** | 5 nurse items (after dropping "lives alone"); cutoff **≥2** (includes polypharmacy ≥5 drugs) | 14 studies; poor discrimination for return visits or decline |
 | **CFS** | 9-point frailty scale; score **≥5** indicates frailty | 30-day mortality area under the curve (AUC) **0.81** (hospitalization 0.72; ICU 0.69; weighted κ 0.74) |
+
+**How to read ED frailty and vulnerability screens**
+
+- **ISAR and TRST (≥2):** fast checklist screens (ISAR >3 drugs; TRST ≥5 drugs), but meta-analysis shows poor discrimination (LR+ 0.98–1.40) for return visits, decline, or death.
+- **CFS (≥5 = frail):** 9-point clinical judgment scale with strong 30-day mortality discrimination (AUC 0.81), though impact on return visits remains unproven.
+- **Decision rule:** do not rely on generic ED risk scores alone to gate care — pair baseline frailty judgment with universal delirium/fall bundles.
 
 Option 1 (<a href="?chapter=15#book-figure-15-7">Figure 15-7</a>) pauses new tool derivation to test hybrid-effectiveness interventions. Option 2a refines screening with prehospital data, repeat exams, severity, and machine learning. Option 2b applies universal delirium and fall bundles. It reserves **Comprehensive Geriatric Assessment (CGA)** for high-resource settings or Plan-Do-Study-Act (PDSA) cycles.
 

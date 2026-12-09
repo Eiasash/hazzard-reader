@@ -185,6 +185,11 @@ In clinical trials, 10-year local control was 98% versus 90% in women aged 70 an
 | Stage III | ~18% |
 | Stage IV | ~4% (~10% at 5 years) |
 
+**How to read 10-year breast cancer survival by stage (age ≥67)**
+
+- **Early stages vs cancer-free peers (~49%):** DCIS (~67%) and Stage I (~60%) show high 10-year survival because non-breast-cancer illnesses drive most deaths in localized disease.
+- **Advanced stages:** survival drops sharply in Stage II (~42%), Stage III (~18%), and Stage IV (~4% at 10 years, ~10% at 5 years), where breast cancer dominates mortality.
+
 ```chart
 type: bar
 title: Ten-year overall survival by breast cancer stage at age 67 and older (%)
@@ -219,6 +224,12 @@ The Cancer and Aging Research Group–Breast Cancer (CARG-BC) score predicts gra
 | Health somewhat or very limiting walking >1.6 km | 3 |
 | Crisis advice available none, a little, or some of the time | 3 |
 | Planned anthracycline | 1 |
+
+**How to read CARG-BC point scores (stage I–III breast, age ≥65)**
+
+- **Risk bands:** **0–5** = low risk, **6–11** = intermediate risk, **≥12** = high risk for grade 3–5 chemotherapy toxicity.
+- **Heaviest drivers (4 pts each):** planned therapy **>3 months** and **≥1 fall in the past 6 months** each score 4 points; five clinical/functional/social items score **3 points** each (stage II–III, low Hb, abnormal LFTs, limited >1.6 km walk, low crisis support), and anthracycline adds **1 point**.
+- **Clinical takeaway:** CARG-BC outperforms general toxicity scores and physician-rated performance status alone.
 
 Total scores classify toxicity risk as low (0–5), intermediate (6–11), or high (12 or more). This score outperforms general toxicity models and physician-rated performance status.
 

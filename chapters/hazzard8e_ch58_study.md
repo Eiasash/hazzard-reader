@@ -30,6 +30,8 @@ Delirium is multifactorial and cumulative: baseline vulnerability collides with 
 
 **Medications** contribute to **≥30%** of cases (most remediable cause): any psychoactive drug 4×, ≥2 psychoactives 5×, sedative-hypnotics 3–12×, opioids 3×, anticholinergics 5–12×—even at normal doses/levels (check hidden anticholinergics such as OTC sleep aids and orphenadrine/Muscol).
 
+**Beers high-risk drug classes in delirium**
+
 | Culprit drug class (Beers) | Delirium guidance |
 |---|---|
 | Anticholinergics, TCAs, paroxetine, 1st-gen antihistamines | Avoid (5–12× risk; high anticholinergic load) |
@@ -37,6 +39,12 @@ Delirium is multifactorial and cumulative: baseline vulnerability collides with 
 | Opioids (meperidine; Beers 2023 expands to all opioids) | Avoid meperidine; minimize all opioids using multimodal analgesia |
 | Antipsychotics (chronic/PRN) | Avoid unless non-drug care fails and harm threatens |
 | Corticosteroids / H2RAs (ranitidine withdrawn) | Lowest dose, shortest course for steroids; avoid H2RAs |
+
+**How to read Beers delirium culprit classes**
+
+- **Highest-risk offenders:** anticholinergics/TCAs/paroxetine/1st-gen antihistamines (**5–12×** risk) and benzodiazepines/Z-drugs (**3–12×** risk) should be avoided (check hidden OTC sleep aids and orphenadrine).
+- **2023 Beers expansion:** avoid meperidine and minimize **all opioids** via multimodal pain control (untreated pain also drives delirium); keep steroids at lowest/shortest dose and avoid H2RAs.
+- **Antipsychotic rule:** avoid chronic or PRN antipsychotics unless non-drug care fails and severe agitation threatens safety.
 
 > Current practice (not the book): AGS Beers Criteria 2023 expands meperidine to opioids generally (use multimodal pain care) and omits withdrawn ranitidine.
 
@@ -60,11 +68,19 @@ Simultaneously confirm delirium, hunt life-threatening triggers, and ensure safe
 - **Brain CT/MRI:** New focal neurologic signs (tremor/asterixis can be delirium itself), head trauma, or unexplained delirium.
 - **EEG:** Subclinical seizures or psychiatric mimics (17% false-negative, 22% false-positive).
 
+**Delirium versus dementia, depression, and acute psychosis (Table 58-4)**
+
 | Feature | Delirium | Dementia | Depression | Acute psychosis |
 |---|---|---|---|---|
 | Onset / Course | Acute (h–d) / Waxing-waning | Insidious (wk–mo) / Unrelenting | Acute or insidious / Variable | Acute / Episodic |
 | Attention / Consciousness | Impaired / **Altered** | Usually intact / Normal | Decreased / Normal | Variable / **Normal** |
 | Hallucinations / Organic | Usually **visual** / Yes | Sometimes / Yes | Rare / No | Complex **auditory** / No |
+
+**How to read the delirium differential table (Table 58-4)**
+
+- **Delirium vs dementia:** delirium has **acute (hours–days) waxing-waning** course with impaired attention and **altered consciousness**; dementia is **insidious (weeks–months) and unrelenting** with normal alertness.
+- **Delirium vs acute psychosis:** both can start acutely, but **altered level of consciousness** and **visual** hallucinations point to delirium, whereas **normal consciousness** and complex **auditory** hallucinations point to acute psychosis.
+- **Exam trap:** when uncertain between delirium and depression/psychosis, manage as **delirium first** — giving anticholinergic antidepressants worsens delirium.
 
 **Exam trap:** **Level of consciousness** (altered vs normal) cleanly separates delirium from acute psychosis; when uncertain, manage as delirium first because anticholinergic antidepressants worsen delirium.
 

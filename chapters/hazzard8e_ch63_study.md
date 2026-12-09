@@ -8,6 +8,8 @@ Non-Alzheimer dementias and late-life neurologic syndromes localize by their **e
 
 Always establish the **first symptom** from a reliable informant, because late-stage dementias converge clinically.
 
+**Non-Alzheimer neurodegenerative syndromes (DLB, MSA, bvFTD, PSP, CBD)**
+
 | Syndrome | Earliest hallmark | Proteinopathy | Key exam differentiator |
 |---|---|---|---|
 | **DLB** | Visual hallucinations, fluctuations, RBD, parkinsonism | α-Synuclein | Severe neuroleptic sensitivity; **donepezil** first-line |
@@ -15,6 +17,12 @@ Always establish the **first symptom** from a reliable informant, because late-s
 | **bvFTD** | Disinhibition, apathy, loss of empathy, hyperorality | Tau or TDP-43 (<10% FUS) | High MMSE despite poor MoCA abstraction; **avoid AChEIs** |
 | **PSP** | Early backward falls, vertical downgaze palsy | 4R-tau | Axial > limb rigidity, midbrain **hummingbird sign** |
 | **CBD** | Asymmetric apraxia, dystonia, alien limb | 4R-tau | Myoclonus, cortical sensory loss, impaired horizontal saccades |
+
+**How to read non-Alzheimer neurodegenerative syndromes**
+
+- **α-Synucleinopathies (DLB vs MSA):** **DLB** presents with visual hallucinations, fluctuations, RBD, and neuroleptic sensitivity (treat with **donepezil** first-line); **MSA** shows early severe dysautonomia + parkinsonism/ataxia with **spared cognition**.
+- **4R-Tau atypical parkinsonism (PSP vs CBD):** **PSP** causes early backward falls, **vertical downgaze palsy**, axial rigidity, and midbrain hummingbird sign; **CBD** causes asymmetric apraxia, alien limb, and **impaired horizontal saccades**.
+- **bvFTD trap:** presents with disinhibition, apathy, loss of empathy, and hyperorality — can score **high on MMSE** despite poor MoCA abstraction, and **avoid AChEIs**.
 
 Examine **saccades in all four directions** (vertical slowing/palsy = PSP; horizontal latency/apraxia = CBD), axial vs limb tone, primitive reflexes, and gait. Structural MRI rules out mimics and shows regional atrophy; **FDG-PET** differentiates frontotemporal hypometabolism (bvFTD) from temporoparietal/posterior cingulate hypometabolism (AD) or occipital hypometabolism with a spared posterior cingulate (**cingulate island sign** in DLB).
 

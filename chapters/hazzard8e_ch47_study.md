@@ -48,6 +48,8 @@ Screen acute/reversible causes (**DIAPERS**) in every sudden-onset or worsening 
 
 ## Types of persistent urinary incontinence
 
+**Persistent urinary incontinence types**
+
 | Type | Features & mechanism | Primary care |
 |---|---|---|
 | **Stress UI** | Small leaks with cough/laugh/exercise; pelvic floor/sphincter weakness (in men, mainly post-prostate surgery/radiation) | **Simultaneous** leak on standing cough test; **Kegel (PFMT)** first-line, surgery if refractory |
@@ -55,6 +57,12 @@ Screen acute/reversible causes (**DIAPERS**) in every sudden-onset or worsening 
 | **High-PVR (overflow)** | Small leaks + hesitancy/straining; painful palpable bladder (acute) vs painless (chronic); BPH/stricture, acontractile bladder, dyssynergia, drugs | **PVR >200 mL** abnormal; relieve obstruction, intermittent/indwelling cath, stop culprits |
 | **Functional UI** | Inability to reach toilet (dementia, immobility, barriers); detrusor overactivity often coexists | Caregiver toileting (scheduled/habit/prompted), environmental fixes, pads |
 | **Mixed UI** | Stress + urgency (commonest in older women; urge + functional in nursing homes) | Target whichever symptoms bother the patient most first |
+
+**How to read persistent urinary incontinence types**
+
+- **Cough-test split (Stress vs Urgency):** **Stress UI** leaks **simultaneously** with cough/laugh (first-line Kegel/PFMT); **Urgency UI / OAB** leaks **>3 seconds later** with sudden strong urge (bladder training + bladder relaxants).
+- **High-PVR (overflow):** small leaks with hesitancy/straining and **PVR >200 mL** — relieve obstruction or catheterize and stop culprit drugs.
+- **Functional & Mixed:** **Functional UI** stems from toilet access barriers (dementia, immobility); **Mixed UI** (commonest in older women) is managed by treating whichever symptom bothers the patient most first.
 
 <p class="section-sources">Sources: <a href="?chapter=47#p703">Hazzard p. 703–704</a> · <a href="?chapter=47#p714">p. 714</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7c2dad0adf8d1917ff506524">Asked 1x · 2020</a></p>

@@ -68,6 +68,12 @@ Clinician-rated and self-report instruments span from nonambulatory care to vigo
 
 *Note: MCID = minimal clinically important difference.*
 
+**How to read self-report mobility and ADL scales**
+
+- **Range & ceiling/floor:** **Barthel** runs 0–100 (or 0–20; MCID 9.8, BADLs only); **FIM** runs 18–126 across 18 items scored 1–7 (inpatient rehab disability); **SF-36** (0–100) loses sensitivity at low mobility.
+- **Early preclinical detection:** asking about **mobility modifications** (changing how one walks 800 m or climbs stairs) and **Avlund Mob-T** catch fatigue/decline before overt dependence.
+- **Israeli rehab threshold:** MoH Circular 4/2009 mandates inpatient neuro/stroke rehab for **FIM <75** or **Barthel <16/20**.
+
 Always check metric units and score direction across tools. Longer time is worse on timed tasks, whereas greater distance is better on timed walks. Higher scores mean better function or confidence, except on fear-of-falling scales.
 
 Under **Israeli Ministry of Health (MoH) Circular 4/2009**, section 7.6, low scores mandate inpatient rehabilitation. This rule applies to post-stroke or neurologic patients with FIM `<75` or Barthel `<16` on a 0–20 scale.
@@ -85,6 +91,12 @@ Standardized timing, distance, instructions, and start protocols are essential w
 | Timed Up and Go (TUG) | Rise, walk 3 m, turn, return, sit (TUG-cog adds cognitive task) | `<10 s` normal; `<20 s` community; `20–30 s` evaluate; `>30 s` needs help |
 | Six-minute walk test (6MWT) | Uninterrupted 6-min distance; change 20 m (small) / 50 m (substantial) | `≥300 m` community ambulation |
 | Long-distance corridor walk (LDCW) | 2-min walk distance plus time to finish 400 m on 20-m course | +1 min adds 52% disability risk (hazard ratio [HR] 1.52, 95% confidence interval [CI] 1.37–1.70) |
+
+**How to read performance-based mobility cutoffs**
+
+- **Usual gait speed bands:** **≥1.0 m/s** normal (>1.2 desired), **<1.0 m/s** disability/death risk, **<0.8 m/s** fall risk (World Falls/EWGSOP2), **<0.6** slow, **<0.4** very slow (MCID 0.05 small / 0.10 m/s substantial).
+- **TUG bands:** **<10 s** normal, **<20 s** community mobility, **20–30 s** warrants evaluation (does not prove dependence), **>30 s** needs help (World Falls flags >15 s).
+- **SPPB & endurance:** **SPPB <10** signals disability risk (≤8 severe sarcopenia; MCID 0.5/1.0); **6MWT ≥300 m** marks community ambulation (MCID 20/50 m).
 
 TUG evaluates functional mobility rather than BADLs. Times between 20 and 30 s exceed the community benchmark and warrant targeted evaluation. However, a 20–30 s result does not assume patient dependence.
 
@@ -118,6 +130,11 @@ Fear of falling, poor attention, low confidence, and activity avoidance independ
 | Activities-Specific Balance and Confidence Scale (ABC) | 16 items rated 0–100 (100 = full confidence) | **Higher = better** |
 | Modified Gait Efficacy Scale (mGES) | 10 items rated 1–10 (total 10–100) | **Higher = better** |
 | Digit Symbol Substitution Test (DSST) | Attention and processing speed (0–100) | **Higher = better** |
+
+**How to read balance confidence and fear-of-falling scales**
+
+- **Direction trap:** **FES (>80 = fall risk)** and **FES-I** (16–64; high concern 28–64) score **higher = worse**, whereas **ABC** (0–100), **mGES** (10–100), and **DSST** (0–100) score **higher = better**.
+- **Clinical role:** fear of falling and reduced attention independently worsen mobility disability even when strength is preserved.
 
 > **Current practice (not the book):** World Falls Guidelines (2022) recommend the 16-item Falls Efficacy Scale–International (FES-I) or 7-item Short FES-I. FES-I totals 16–64 (low 16–19, moderate 20–27, high 28–64); Short FES-I totals 7–28 (high 14–28).
 
@@ -243,6 +260,11 @@ Normal usual gait speed is **`≥1.0 m/s`**, matching a 4-m walk under 4 s. This
 | `1.1 m/s` | 400 m | `3.0 METs`: carrying groceries and light yard work |
 | `1.3 m/s` | 480 m | `3.5 METs`: climbing several flights of stairs |
 
+**How to read gait speed and functional MET tiers**
+
+- **Self-care to household:** **0.67 m/s** (240 m in 6 min, <2 METs) covers self-care; **0.89 m/s** (320 m, 2.5 METs) covers household chores.
+- **Normal & community threshold:** **1.0 m/s** (360 m, 2.7 METs) is the normal benchmark; **1.1 m/s** (400 m, 3.0 METs) supports groceries/light yard work; **1.3 m/s** (480 m, 3.5 METs) supports multiple flights of stairs.
+
 ```chart
 type: bar
 title: Usual gait speed across functional activity levels (m/s)
@@ -297,6 +319,11 @@ Level-matched clinical scales identify rehabilitation targets and track progress
 | Biomechanical gait | Modified Gait Abnormality Rating Scale (mGARS); Tinetti Performance Oriented Mobility Assessment (POMA) | Observational gait quality and balance mechanics |
 | Spanning tiers | Berg Balance Scale; Activity Measure for Post-Acute Care (AM-PAC) | 14 progressive balance tasks; inpatient–outpatient mobility, daily activities, cognition |
 | Vigorous / challenged | Dynamic Gait Index (DGI) | 8 complex walking tasks (speed shifts, head turns, obstacles) |
+
+**How to read mobility scales by functional tier**
+
+- **Match scale to ability:** use **HABAM / Physical Disability Index** for nonambulatory bed/transfer tasks, **mGARS / Tinetti POMA** for gait mechanics, **Berg / AM-PAC** across inpatient–outpatient tiers, and **Dynamic Gait Index (DGI)** for vigorous walkers.
+- **Clinical rule:** these scales define rehabilitation targets and track progress rather than diagnose specific organ pathology.
 
 ### Biomechanical gait clues and organ-system differential
 

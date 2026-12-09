@@ -34,6 +34,8 @@ Muscle is more metabolically active than skin, so deep necrosis occurs under int
 
 Stage by the deepest visible layer (**NPIAP 2016**); **never reverse-stage** a healing wound. In dark skin, compare temperature, firmness, and tenderness against adjacent skin.
 
+**Pressure injury stages (NPIAP 2016)**
+
 | Category | Features & rule |
 |---|---|
 | **Stage 1** | Intact skin, nonblanchable erythema (resolves 1–3 wk; excludes maroon/purple DTPI) |
@@ -42,6 +44,13 @@ Stage by the deepest visible layer (**NPIAP 2016**); **never reverse-stage** a h
 | **Stage 4** | Exposed or palpable fascia, muscle, tendon, ligament, cartilage, or bone; suspect **osteomyelitis** if nonhealing |
 | **Unstageable** | Full-thickness obscured by slough/eschar (debriding reveals stage 3/4; **leave stable dry heel/ischemic eschar intact**) |
 | **DTPI** | Intact or nonintact deep red/maroon/purple skin or blood-filled blister; may evolve rapidly or resolve |
+
+**How to read pressure injury stages (NPIAP 2016)**
+
+- **Partial thickness (Stages 1–2):** **Stage 1** is intact skin with nonblanchable erythema (check warmth/firmness/tenderness in dark skin); **Stage 2** exposes dermis or a serum blister (no fat, slough, or eschar).
+- **Full thickness (Stages 3–4):** **Stage 3** shows visible fat (no fascia/muscle/bone); **Stage 4** exposes or allows palpation of fascia, muscle, tendon, cartilage, or bone (suspect osteomyelitis if nonhealing).
+- **Special categories:** **Unstageable** has full-thickness loss hidden by slough/eschar (leave dry stable heel/ischemic eschar intact); **DTPI** is deep red/maroon/purple skin or blood blister (often 48–72 h after pressure).
+- **Exam traps:** **never reverse-stage** a healing wound, and never stage mucous membrane pressure injuries, MASD, MARSI, or skin tears.
 
 **Mucous membrane pressure injuries** (ET/NG tubes, catheters) cannot be staged; terminal sacral skin failure occurs near death.
 

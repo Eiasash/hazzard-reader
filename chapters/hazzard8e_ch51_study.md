@@ -23,6 +23,11 @@ Classify older adults by T-score rather than Z-score. A Z-score compares BMD wit
 | Osteoporosis | −2.5 or lower | Diagnostic even without a prior fracture |
 | Severe osteoporosis | −2.5 or lower plus fragility fracture | Signals very high refracture risk |
 
+**How to read WHO DXA T-score categories (Table 51-1)**
+
+- **Cutoffs:** **≥−1.0** = normal; **between −1.0 and −2.5** = osteopenia; **≤−2.5** = osteoporosis (at lumbar spine L2–L4, femoral neck, or total hip); **≤−2.5 plus fragility fracture** = severe osteoporosis.
+- **Exam traps:** use **T-score** (not Z-score) in older adults, remember **>50% of hip fractures occur in osteopenia** (T-score better than −2.5), and exclude fingers, toes, face, and skull when defining fragility fractures.
+
 ### Fracture burden and primary types
 
 Each 1-SD drop below peak BMD raises overall fracture risk roughly 1.5-fold. It raises site-specific spine or hip risk more than twofold. Crucially, **more than 50%** of hip fractures occur with T-scores better than −2.5. Osteopenic patients still face high risk and need follow-up plus nonpharmacologic prevention.
@@ -175,6 +180,11 @@ Screen mobility and sarcopenia alongside BMD because most fractures follow falls
 | SARC-F questionnaire | Score ≥4 | Predicts sarcopenia with ~95% specificity |
 | Gait speed | Below 0.8 m/s | High fall and frailty risk |
 | Timed Up and Go | Over 14 seconds | Impaired mobility; assess poor balance stands |
+
+**How to read osteosarcopenia screening cutoffs**
+
+- **Abnormal flags:** **SARC-F ≥4** (~95% specificity for sarcopenia), **gait speed <0.8 m/s** (high fall/frailty risk), or **TUG >14 s** (impaired mobility).
+- **Next step:** abnormal screens prompt DXA bone density plus appendicular lean mass (ALM) assessment and combined bone–muscle exercise/nutrition care.
 
 ![Figure 51-7: Clinical algorithm for the combined assessment and management of osteoporosis and sarcopenia (p. 770)](hazzard8e_ch51_figure51-7.webp)
 
