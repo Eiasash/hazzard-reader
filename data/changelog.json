@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v570",
+      "date": "2026-12-09",
+      "changes": [
+        "Improved summary and highlight spacing, Hebrew labels and diagrams, past-exam review, flashcard navigation and the notebook."
+      ]
+    },
+    {
       "version": "v569",
       "date": "2026-12-09",
       "changes": [

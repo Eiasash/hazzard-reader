@@ -105,7 +105,7 @@ window.HazzardMemoryAids = (() => {
   // The short hook is the control. Three supporting points are one tap away; longer source notes remain available.
   function compactHook(section,chapter,aid){
     const he=chapter==='laws'||chapter==='law',points=[...section.querySelectorAll(':scope>ul>li')];
-    const box=document.createElement('details');box.className='memory-hook';
+    const box=document.createElement('details');box.className='memory-hook';box.lang=he?'he':'en';
     const summary=document.createElement('summary'),label=document.createElement('span'),cue=document.createElement('strong');
     label.className='memory-aid-label';label.textContent=(he?'עזר זיכרון':'Memory hook')+(aid.mnemonic?' · '+aid.title:'');
     cue.textContent=aid.mnemonic||aid.title;cue.dir='auto';label.dir='auto';summary.dir=he?'rtl':'auto';
