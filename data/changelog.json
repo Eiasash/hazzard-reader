@@ -2,6 +2,11 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v596",
+      "date": "2026-12-10",
+      "changes": ["Clean book images make marked tables and figures easier to read."]
+    },
+    {
       "version": "v595",
       "date": "2026-12-09",
       "changes": ["Chapters is simpler, and Today and questions linked from a chapter reopen where you left off."]
