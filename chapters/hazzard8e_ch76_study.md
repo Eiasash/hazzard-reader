@@ -731,10 +731,8 @@ Past-exam questions linked to this chapter (23): [2020 Q68](?chapter=bank&q=mcq-
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
 <tbody>
 <tr><td>HFrEF LVEF cutoff</td><td>LVEF below <strong>40% to 50%</strong> (p. 1175)</td><td>2020 universal cutoff: LVEF <strong>≤40%</strong> (Ham's p. 510)</td></tr>
-<tr><td>Natriuretic peptides and BMI</td><td>Not specified</td><td>Peptides fall as BMI rises; up to <strong>one-third</strong> of HFpEF outpatients have BNP below diagnostic cutoffs (Ham's p. 513–519)</td></tr>
 <tr><td>HFpEF BP, AF, and TZDs</td><td>BP <strong>&lt;130/90 mm Hg</strong> in HFpEF (p. 1186)</td><td>BP <strong>&lt;130/80 mm Hg</strong> in HFpEF (avoid below <strong>120/70</strong>); resting AF rate <strong>~80 bpm</strong> (DOAC over warfarin); TZDs contraindicated in NYHA <strong>III–IV</strong> (Ham's p. 514)</td></tr>
 <tr><td>Ivabradine criteria and contraindications</td><td><strong>Ivabradine</strong> for sinus rate <strong>≥70 bpm</strong>; benefit seen over age <strong>69</strong> (p. 1183)</td><td><strong>Ivabradine</strong> for sinus rate <strong>&gt;70 bpm</strong>; contraindicated if BP <strong>&lt;90/50</strong>, baseline rate <strong>&lt;60 bpm</strong>, severe liver disease, acute decompensation, or pacemaker dependence (Ham's p. 517)</td></tr>
-<tr><td>Vericiguat in worsening HFrEF</td><td>Not specified</td><td><strong>Vericiguat</strong> (class <strong>2b</strong>, 2022 guideline) add-on for worsening HFrEF on GDMT (Ham's p. 517–518)</td></tr>
 </tbody>
 </table>
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Ivabradine screening and contraindications (From Ham's 8e, p. 517)</strong></p>

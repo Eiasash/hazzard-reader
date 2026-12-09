@@ -510,12 +510,4 @@ Past-exam questions linked to this chapter (2):
 <tr><td>Dysphagia prevalence</td><td>Near <strong>15%</strong> in independent community-dwelling older adults; above <strong>40%</strong> in institutions</td><td>Affects <strong>7%–13%</strong> of people over <strong>65</strong> (Ham's p. 312)</td></tr>
 </tbody>
 </table>
-<h3 id="hams-ch45">Ham's chapter 45: Geriatric Gastroenterology: A Case-Based Approach</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Parkinson disease dysphagia</td><td>Not specified</td><td>Impaired swallowing affects almost <strong>90%</strong> of patients with Parkinson disease, raising aspiration risk (Ham's p. 474)</td></tr>
-<tr><td>Dysphagia in edentulous adults</td><td>Not specified</td><td>Edentulous older adults develop dysphagia via reduced tongue propulsive force, prolonged submental muscle response, and delayed laryngeal vestibule closure and upper esophageal sphincter opening (Ham's pp. 473–474)</td></tr>
-</tbody>
-</table>
 </div>

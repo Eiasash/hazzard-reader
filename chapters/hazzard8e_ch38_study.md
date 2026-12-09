@@ -424,12 +424,7 @@ Physical activity, a low-meat, vegetable-rich diet, and managing obesity and dia
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
 <tbody>
 <tr><td>Antimuscarinics with α-blockers</td><td>Combination trials mostly included PVR &lt; 200 mL; retention risk with monotherapy (p. 567)</td><td>With α-blockers, about <strong>3%</strong> retention risk when PVR <strong>&lt; 250 mL</strong>; monotherapy lacks benefit (Ham's p. 282)</td></tr>
-<tr><td>Floppy iris syndrome timing</td><td>Not specified</td><td>Intraoperative floppy iris syndrome (worst with tamsulosin) can occur <strong>more than 1 year</strong> after stopping the drug (Ham's p. 282)</td></tr>
-<tr><td>Finasteride for BPH hematuria</td><td>Not specified</td><td>Suppresses prostatic vascular endothelial growth factor and can reduce recurrent BPH-related hematuria (Ham's p. 282–283)</td></tr>
-<tr><td>5-ARI handling in pregnancy</td><td>Not specified</td><td>Pregnant women must not handle 5-alpha-reductase inhibitor tablets due to risk to a male fetus (Ham's p. 282)</td></tr>
 <tr><td>Simple prostatectomy gland size</td><td>Open surgery cited for &gt; 60 mL (p. 569)</td><td>Simple prostatectomy (open or robot-assisted) is reserved for glands <strong>&gt; 80–150 g</strong> (Ham's p. 284)</td></tr>
-<tr><td>Prostatitis classification</td><td>Not specified</td><td>Categories: <strong>I</strong> acute bacterial, <strong>II</strong> chronic bacterial, <strong>III</strong> chronic pelvic pain syndrome (~90% of symptomatic cases), <strong>IV</strong> asymptomatic inflammatory (no treatment) (Ham's p. 278–285)</td></tr>
-<tr><td>Chronic bacterial prostatitis</td><td>Not specified</td><td>Leading cause of recurrent urinary tract infection in men (same organism, usually <em>Escherichia coli</em>) (Ham's p. 285–286)</td></tr>
 </tbody>
 </table>
 </div>

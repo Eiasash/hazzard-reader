@@ -482,21 +482,3 @@ Improving emergency care for older adults does not require building a dedicated 
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
-<h3 id="hams-ch29">Ham's chapter 29: Emergency Care</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>End-of-life ED visits</td><td>Not specified</td><td><strong>75%</strong> of older adults visit ED in last 6 months of life (&gt;50% in last month); settle goals of care beforehand (Ham's p. 295)</td></tr>
-<tr><td>Overnight ED boarding</td><td>Not specified</td><td>Overnight ED boarding raises in-hospital mortality among older adults (Ham's p. 295)</td></tr>
-<tr><td>Avoidable ED referrals</td><td>Not specified</td><td>Include stable anemia transfusion, controlled-drug refills, non-urgent imaging, asymptomatic hypertension, and localized dental pain (Ham's p. 296)</td></tr>
-<tr><td>Nursing-home transfer gaps</td><td>Not specified</td><td>Key clinical details missing in up to <strong>90%</strong> of nursing-home transfers; cross-setting medication changes cause adverse drug events in <strong>20%</strong> (Ham's p. 297)</td></tr>
-<tr><td>Chest pain & dissection</td><td>Not specified</td><td>HEART scores stratify chest pain (<strong>0–3</strong> outpatient, <strong>4–6</strong> observation, <strong>7–10</strong> admission); in aortic dissection, nearly <strong>40%</strong> lack wide mediastinum and &gt;12% have normal chest radiograph (Ham's p. 298)</td></tr>
-<tr><td>Atypical abdominal pain</td><td>Not specified</td><td>Fever blunted in <strong>20%–30%</strong>; classic triads occur in only <strong>20%</strong> of appendicitis, &lt;50% of aneurysms, and <strong>30%</strong> of cholangitis (Ham's p. 299)</td></tr>
-<tr><td>Abdominal contrast & mimics</td><td>Not specified</td><td>Do not reflexively withhold intravenous contrast; exclude extra-abdominal mimics (myocardial ischemia, pneumonia, pulmonary embolism, ketoacidosis, adrenal insufficiency, hypercalcemia, zoster, urinary retention, opioid withdrawal) (Ham's p. 300)</td></tr>
-</tbody>
-</table>
-</div>

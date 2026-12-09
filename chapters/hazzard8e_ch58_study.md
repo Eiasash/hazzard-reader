@@ -2,7 +2,7 @@
 
 # Delirium
 
-Delirium is an acute, fluctuating disorder of **attention and awareness** that signals serious underlying illness. Establish the cognitive baseline from a knowledgeable informant while searching for every precipitant. Start nonpharmacologic care for everyone. Reserve medications strictly for threats to safety or essential treatment.
+Delirium is an acute, fluctuating disorder of **attention and awareness** signaling underlying illness. Confirm baseline from an informant, treat precipitants with nonpharmacologic care first, and reserve drugs strictly for safety threats.
 
 ## Definition, epidemiology, and mechanisms
 
@@ -360,57 +360,33 @@ Up to 1 year: cognitive function remains impacted and dementia risk rises (p. 88
 
 ## Book quirks
 
-- Cardinal Features (p. 883) and Table 58-4 list delirium onset as hours to days and dementia as weeks to months, whereas the evaluation algorithm text states hours to weeks and months to years, p. 886.
-- Figure 58-2 prints a blanket directive to avoid benzodiazepines, lists risperidone as 0.25 mg with intravenous olanzapine and intramuscular risperidone, and omits 24-hour maximums, whereas the text adds withdrawal and seizure exceptions, 24-hour ceilings, and risperidone 0.25 to 0.5 mg, pp. 887–889.
-- The antipsychotic section writes "parenteral administration" when contrasting rapid onset and short duration against oral or intramuscular dosing, meaning intravenous administration, p. 889.
+- Onset is listed as hours to days (p. 883, Table 58-4) vs hours to weeks in the evaluation algorithm (p. 886).
+- Figure 58-2 bans benzodiazepines broadly and omits 24-hour antipsychotic ceilings, whereas the text allows withdrawal/seizure exceptions and lists maximums (pp. 887–889).
 
 ## Key numbers
 
-### What the exam asked
+### Exam essentials
 
-- **2026, 2025, 2024, 2020:** Altered consciousness separates delirium from acute psychosis and depression (normal); hallucinations are usually visual versus auditory in psychosis. Diagnose clinically even without a clear cause.
-- **2026, 2024, 2021, 2020:** Confusion Assessment Method (CAM) requires acute fluctuating onset (collateral history needed), inattention (hallmark deficit), and disorganized thinking or altered consciousness.
-- **2026:** Delirium raises later cognitive decline and dementia risk even without prior dementia.
-- **2026, 2025, 2024:** Reserve antipsychotics for safety or care threats: monitored intravenous (IV) haloperidol or ventilated intensive care unit (ICU) dexmedetomidine; clozapine risks neutropenia. Benzodiazepines (IV lorazepam) are first-line only for withdrawal or seizures, or titrated short-acting adjunct in refractory terminal agitation (2025 named midazolam).
-- **2025, 2024:** Elevated dopaminergic and reduced cholinergic activity; electroencephalography (EEG) shows generalized alpha slowing.
-- **2023, 2022, 2021, 2020:** Stop culprits (zolpidem, benzodiazepines, antihistamines, trospium, hidden orphenadrine), check albumin and calcium, give scheduled analgesia plus rescue, guide family reorientation, mobilize early post-fracture, remove tethers, and reassess consent in lucid intervals.
-
-### Must-know thresholds and rules
+- **Diagnosis & differential (2026–2020):** CAM requires acute fluctuating onset (informant needed) + inattention, plus disorganized thinking or altered consciousness. Altered consciousness and visual hallucinations (~15%) separate delirium from psychosis (normal alertness, auditory); diagnose clinically even without a clear cause. High dopamine, low acetylcholine, EEG alpha slowing.
+- **Management (2026–2020):** Stop culprits (anticholinergics, hidden orphenadrine/Muscol, benzodiazepines, zolpidem), treat pain, mobilize early, remove tethers, reassess consent in lucid intervals. Reserve antipsychotics for safety/care threats (monitored IV haloperidol; ventilated ICU dexmedetomidine); benzodiazepines only for withdrawal, seizures, or refractory terminal agitation.
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| 4 A's Test (4AT) score (0–12) | ≥4 possible delirium (1–3 cognitive impairment, 0 unlikely; 2 min); alertness 0 or 4, 4-Item Abbreviated Mental Test (AMT4) 0–2, months backward 0–2, acute change 0 or 4 | [p. 884](?chapter=58#p884), [Ch. 15, p. 211](?chapter=15#p211) · 2026, 2024 |
-| Ultra-Brief CAM (UB-CAM) | 1-min, 2-step screen: Ultra-Brief 2-Item (UB-2: weekday, months backward from December); ≥1 error triggers 3-Minute Diagnostic CAM (3D-CAM) | [p. 884](?chapter=58#p884) · 2024 |
-| Haloperidol load and taper | Start 0.25 mg oral (PO), intramuscular (IM), or IV every 30 min after vitals (IV monitored); most naive ≤2.5 mg load, half/24 h, taper 48 h | [p. 889](?chapter=58#p889) · 2026 |
-| End-of-life rate and lorazepam | Affects >80% (up to 83%) at end of life; lorazepam 0.5–1.0 mg PO, IV, or subcutaneous (SQ) start for severe refractory agitation | [p. 890](?chapter=58#p890), [p. 880](?chapter=58#p880) · 2026, 2025 |
-| Hallucinations / perceptual signs | Occur in about 15% of cases (usually visual versus auditory in psychosis) | [p. 886](?chapter=58#p886) · 2025 |
-| Mortality and 1-year sequelae | Increased mortality: inpatient 1-y risk tested, ICU 4× in-hospital and 6× 6-mo, emergency department (ED) 7× 6-mo; sequelae up to 1 y | [p. 880](?chapter=58#p880), [p. 884](?chapter=58#p884) · 2022 |
-| 5 hospital precipitants | 2–4× risk each: restraints, malnutrition, >3 prior-day added drugs (>70% psychoactive), bladder catheter, iatrogenic event (up to 40% of older inpatients, 2× risk) | [p. 882](?chapter=58#p882) · 2021 |
-| Low-yield LP, CT/MRI, EEG | Probably <5%–10%: lumbar puncture (LP) only if febrile with suspected meningitis/encephalitis; computed tomography (CT) or magnetic resonance imaging (MRI) for focal signs, trauma, or unexplained cause; EEG 17% false-negative, 22% false-positive | [p. 885](?chapter=58#p885) · 2020 |
-| CAM Short Form accuracy | 94%–100% sensitivity, 90%–95% specificity (5-min, 4-item algorithm) | [p. 880](?chapter=58#p880), [p. 884](?chapter=58#p884) |
-| Digit-span inattention cut-off | Unable to repeat 5 digits forward or 3 digits backward | [p. 885](?chapter=58#p885) |
-| Burden, preventability, missed | Up to half of hospitalized adults ≥65 y; up to 50% may be preventable; up to 70%–85% missed across settings | [p. 879](?chapter=58#p879), [p. 880](?chapter=58#p880), [p. 887](?chapter=58#p887) |
-| Rates by clinical setting | Admission 7%–80%; hospital 8%–82%; ICU 16%–82%; surgical 8%–58%; ED 8%–27%; nursing home/postacute up to 48%; coronavirus disease 2019 (COVID-19) 25%–84% | [p. 880](?chapter=58#p880), [p. 889](?chapter=58#p889) |
-| Persistence and postacute rehab | Generally ≥1 mo; as few as 20% resolve at 6 mo; postacute rehab 16% CAM + 50% subsyndromal (>50% at 1 mo; recovery only if ≤2 wk) | [p. 884](?chapter=58#p884), [p. 890](?chapter=58#p890) |
-| Dementia overlap and baseline | Dementia: 2–5× risk, underlies up to two-thirds of cases; age >70 y; ICU stay >10 d | [p. 881](?chapter=58#p881), [p. 882](?chapter=58#p882) |
-| Drug risk (≥30% of cases) | Predictive models up to 5×; prior studies: any psychoactive 4×, ≥2 psychoactives 5×, hypnotics 3–12×, anticholinergics 5–12×, narcotics 3× | [p. 882](?chapter=58#p882) |
-| Prevention and sleep trials | Hospital Elder Life Program (HELP) and hip-fracture consult trial each cut risk 40% (≥14 studies); sleep protocol cut sleeping meds 54% to 31% | [p. 886](?chapter=58#p886), [p. 887](?chapter=58#p887), [p. 889](?chapter=58#p889) |
-
+| 4AT & UB-CAM | 4AT ≥4 possible delirium (1–3 cognitive impairment); UB-2 (weekday, months backward; ≥1 error) → 3D-CAM | [p. 884](?chapter=58#p884) · 2026, 2024 |
+| Haloperidol & atypicals | Haloperidol 0.25 mg PO/IM/IV q30min (naive ≤2.5 mg load, half/24 h, taper 48 h); 24-h max: quetiapine 25, olanzapine 10, risperidone 1.5 mg | [p. 889](?chapter=58#p889) · 2026, 2024 |
+| End-of-life & lorazepam | >80% (up to 83%) at end of life; lorazepam 0.5–1.0 mg PO/IV/SQ for severe refractory agitation | [p. 880](?chapter=58#p880), [p. 890](?chapter=58#p890) · 2026, 2025 |
+| 5 hospital precipitants | 2–4× each: restraints, malnutrition, >3 prior-day drugs, bladder catheter, iatrogenic event (2×); drugs ≥30% (anticholinergics 5–12×) | [p. 882](?chapter=58#p882) · 2023, 2021 |
+| Outcomes & workup yield | Dementia 2–5× risk (~2/3 of cases); ICU 4× in-hospital/6× 6-mo, ED 7× 6-mo mortality; raises later dementia risk; LP/CT/EEG yield probably <5%–10% | [p. 880](?chapter=58#p880), [p. 881](?chapter=58#p881), [p. 885](?chapter=58#p885) · 2026, 2022, 2020 |
+| Prevention & CAM | Up to 50% preventable; HELP & hip-fracture consult cut risk 40%; CAM 94%–100% sens, 90%–95% spec | [p. 880](?chapter=58#p880), [p. 887](?chapter=58#p887) · 2023 |
 
 <p class="section-sources">Sources: <a href="?chapter=58#p879">Hazzard pp. 879–881</a> · <a href="?chapter=58#p882">pp. 882–886</a> · <a href="?chapter=58#p887">pp. 887–890</a> · <a href="?chapter=15#p211">Ch. 15, p. 211</a> · <a href="?chapter=60#p928">Ch. 60, p. 928</a> · <a href="?chapter=laws#law-card-moh-physical-restraint-15-2009">Israel Ministry of Health Circular 15/2009</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-36c1dda6663cb9192906f6ae,mcq-eccca84830066af8dba63fda,mcq-b14f606286b7110d9c822ade,mcq-951c823a478f4026c20d4bad,mcq-535b7272267f485ef68e8cac,mcq-dfc6865b46f8f70ea32d00cb,mcq-72a9aa156cbc5b8eae1840a9,mcq-6b6488b782c2b2fe03cb2ac8,mcq-dbb934b7ace8c448489dcf01,mcq-e0b0fade0816cdb5edd41071,mcq-6b8ad9219ef01f065f26f949,mcq-dc0464bd4d984c0b0a739fe8,mcq-db4fae1b49abb4c1cb9d0127,mcq-729fbafd5c19ea7d160566e7,mcq-5f192d8d33ffd433758e1fc3,mcq-8c8695c6e0e9292f086c2501,mcq-f50f078f4e52cacdf4dd1730,mcq-274382e2c38144a8f8c22a15,mcq-af7e2902ab0c68c1979a7e51,mcq-44875ac01536e75940855557,mcq-2300745d4729a76c5c6eaf36,mcq-194c7693fedb20234ecb92da,mcq-ac5dbf93b93126b7b23d4967,mcq-d764e07a9fdb51c47a768144,mcq-48b3e914fdc09c76a0914ec8,mcq-392a084da2a4b39dd0a1eaed,mcq-816b58388ce467ec350c72c3,mcq-04351e8011b5f96dae499b8d,mcq-179fc62f1a0fa33f6358d88b,mcq-598f048abb98dabbd6c59fd5,mcq-13dba157a8b968526f8555b0,mcq-ce0328117dbe2b4d9dd6b779,mcq-1ad50c81f4e5e743efca813b,mcq-64427e17545bbfb4d2df9118,mcq-ac16b91fc581bb67ba82ac50">Asked 35x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
 
-<p dir="rtl"><strong>מה השתנה מאז אתמול?</strong> כדאי לבקש מהמשפחה דוגמאות לשינוי בקשב ובערנות, ולברר עם צוות הלילה אם הופיעו אי־שקט או ישנוניות. משרד הבריאות מתאר הערכה ליד המיטה בשיטת ה־Confusion Assessment Method (CAM), וכן בירור של חמצון, כאב, עצירות ואצירת שתן לצד מדדים חיוניים. אחרי ניתוח, גם בוקר צלול יכול לבוא לאחר לילה של בלבול. אם הבלבול נמשך אחרי השחרור, נדרש מעקב רפואי בקהילה.</p>
+<p dir="rtl"><strong>מוסקול (Muscol):</strong> תכשיר ללא מרשם המכיל פרצטמול ו<strong>אורפנדרין</strong> (אנטיכולינרגי ומטשטש) — גורם דליריום ושקיעה בהכרה. <strong>במחלקה:</strong> משרד הבריאות ממליץ על CAM ובירור חמצון, כאב, עצירות ואצירת שתן; בדמנציה מתקדמת כאב מתבטא בצעקות, מיעוט אכילה או אפתיה, ואנטיפסיכוטי נשקל רק בסכנה, הפרעה לטיפול או הזיות הגורמות סבל.</p>
 
-<p dir="rtl"><strong>מה המשפחה יכולה לעשות במחלקה?</strong> בעלון של המרכז הרפואי וולפסון מוצע לבחור בן משפחה שירכז את הקשר עם הצוות, ולהזכיר למטופל היכן הוא ומדוע אושפז. עוד מומלץ להביא משקפיים ומכשיר שמיעה, ולעזור בהליכה ובשתייה בהתאם למצבו ולהנחיות הרפואיות. אם קשה להשיג אחת מהמטרות, משתפים את הצוות. העלון מבקש להימנע ממתן תרופות מהבית בלי לעדכן את הרופאים.</p>
-
-<p dir="rtl"><strong>כשאדם עם דמנציה מתנגד לטיפול.</strong> לפי נייר העמדה של האיגודים הישראליים לגריאטריה ולרפואה פליאטיבית, כאב אצל אדם שמתקשה לדבר עשוי להתבטא בצעקות, במיעוט אכילה או באפתיה. מחפשים גורם גופני ומעריכים כאב, ובדליריום מוסיפים תמיכה סביבתית, ניידות ושמירה על שינה. טיפול אנטיפסיכוטי נשקל כשיש סכנה, הפרעה לטיפול נחוץ או הזיות שמסבות סבל רב, ומטרתו להקל על התסמין.</p>
-
-<p dir="rtl"><strong>משככי כאבים משולבים בישראל (מוסקול).</strong> בתשאול תרופתי מלא בישראל חשוב לברר גם על תכשירים ללא מרשם ותכשירים משולבים לכאבי שרירים ושלד. התכשיר מוסקול (Muscol) מכיל פרצטמול לצד אורפנדרין (orphenadrine) — מרפה שרירים בעל פעילות אנטיכולינרגית ומטשטשת חזקה שעלול לגרום דליריום ושקיעה במצב ההכרה במבוגרים.</p>
-
-<p class="section-sources" dir="rtl">מקורות: <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/delirium/">משרד הבריאות, דליריום ובלבול חריף בגיל השלישי (9.10.2024)</a> · <a href="https://www.gov.il/BlobFolder/generalpage/delirium-guide/he/Delirium.pdf">המרכז הרפואי וולפסון, עלון למטופל ולמטפל העיקרי (עמ׳ 1–2)</a> · <a href="https://www.ima.org.il/main/EditClinicalInstruction.aspx?ClinicalInstructionId=2706">ההסתדרות הרפואית בישראל, טיפול פליאטיבי בחולי דמנציה (ספטמבר 2026)</a></p>
+<p class="section-sources" dir="rtl">מקורות: <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/delirium/">משרד הבריאות, דליריום (9.10.2024)</a> · <a href="https://www.gov.il/BlobFolder/generalpage/delirium-guide/he/Delirium.pdf">עלון וולפסון</a> · <a href="https://www.ima.org.il/main/EditClinicalInstruction.aspx?ClinicalInstructionId=2706">הר״י, טיפול פליאטיבי בדמנציה (2026)</a></p>
 
 ## Test yourself
 
@@ -591,9 +567,7 @@ Up to 1 year: cognitive function remains impacted and dementia risk rises (p. 88
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
 <tbody>
 <tr><td>Nursing home & ED rates</td><td>Nursing homes up to <strong>48%</strong>; ED <strong>8%–27%</strong> (p. 880)</td><td>Nursing homes <strong>4.3%–38%</strong> (DSM-5 up to <strong>60%</strong>); ED <strong>10%–30%</strong> (Ham's p. 210)</td></tr>
-<tr><td>Anticholinergic burden scores</td><td>Not specified</td><td>Score <strong>3</strong>: <strong>paroxetine</strong>, tricyclics, <strong>olanzapine, quetiapine, clozapine</strong>, bladder antimuscarinics (<strong>trospium, solifenacin, darifenacin</strong>), orphenadrine; <strong>2</strong>: meperidine; <strong>1</strong>: <strong>haloperidol, risperidone, aripiprazole</strong> (Ham's p. 211)</td></tr>
 <tr><td>CAM diagnostic accuracy</td><td>Sensitivity <strong>94%–100%</strong>, specificity <strong>90%–95%</strong> (p. 880)</td><td>Sensitivity <strong>94%</strong>, specificity <strong>89%</strong> (Ham's p. 212)</td></tr>
-<tr><td>4AT and CAM-ICU accuracy</td><td>Not specified</td><td><strong>4AT</strong> pooled sensitivity <strong>86%</strong>, specificity <strong>89%</strong>; <strong>CAM-ICU</strong> sensitivity <strong>80%</strong>, specificity <strong>95.9%</strong> (Ham's p. 212)</td></tr>
 <tr><td>Quetiapine dosing</td><td>Max <strong>25 mg/24 h</strong> (p. 889)</td><td><strong>Quetiapine 12.5–25.0 mg q12h</strong> PRN (Ham's p. 215)</td></tr>
 </tbody>
 </table>

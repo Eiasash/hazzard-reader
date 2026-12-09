@@ -540,15 +540,6 @@ Past-exam questions linked to this chapter (9):
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch50">Ham's chapter 50: Chronic Kidney Disease in the Geriatric Population</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Nephron and GFR decline</td><td>Not specified</td><td>Kidney volume and nephron number fall from age <strong>30</strong>, accelerating after <strong>45–50</strong>; GFR loss may speed up after <strong>65–70</strong>, with more than <strong>40 mL/min/1.73 m²</strong> lost by age <strong>70</strong>. Total GFR falls; single-nephron GFR stays stable (Ham's p. 555–556).</td></tr>
-<tr><td>CKD confirmation and sarcopenia</td><td>Not specified</td><td>At eGFR <strong>45–59</strong>, urinary creatinine clearance or measured GFR may be needed to confirm CKD. Sarcopenia lowers urinary creatinine and can falsely raise spot ACR (Ham's p. 556).</td></tr>
-<tr><td>Age-related GFR decline prognosis</td><td>Not specified</td><td>Age-related GFR decline shows normal urinalysis without albuminuria and does not usually raise ESKD risk or shorten lifespan, though it increases AKI risk and dose-adjustment needs (Ham's p. 556).</td></tr>
-<tr><td>Prematurity and CKD risk</td><td>Not specified</td><td>Prematurity reduces nephron endowment and raises lifetime CKD risk (Ham's p. 556).</td></tr>
-</tbody>
-</table>
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Age-related nephron and GFR loss timeline (From Ham's 8e, p. 555–556)</strong></p>
 <pre data-reader-metadata="hams-visual"><code class="language-flow">Age 30: renal volume and nephrons begin to fall (Ham's 8e, p. 555–556)
 Age 45–50: nephron loss accelerates (Ham's 8e, p. 555–556)

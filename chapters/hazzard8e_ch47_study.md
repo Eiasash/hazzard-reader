@@ -2,7 +2,7 @@
 
 # Incontinence
 
-First separate a **storage problem** from impaired bladder emptying. Rule out reversible causes like culprit drugs, polyuria, stool impaction, infection, and delirium before starting therapy. Also address toileting barriers early. Use history, examination, urinalysis, and postvoid residual to match care to patient goals.
+First separate a **storage problem** from impaired emptying, and rule out reversible causes (drugs, polyuria, impaction, infection, delirium) and toileting barriers. Use history, exam, urinalysis, and postvoid residual to match care to goals.
 
 ## Epidemiology, micturition physiology, and aging
 
@@ -419,60 +419,30 @@ Preventing and treating constipation stops fecal impaction and overflow FI. Dilu
 
 ## Book quirks
 
-- Solifenacin is misprinted as "Solifenancin" in the urgency drug table on p. 712.
-- Mirabegron's renal dosing threshold is printed as creatinine clearance 15–20 mL/min instead of eGFR 15–29 mL/min/1.73 m² on p. 712.
-- The estradiol vaginal ring (Estring) is misprinted as "estradiol acetate" instead of estradiol releasing about 7.5 µg/day over 90 days on p. 712.
-- Burch colposuspension is misprinted as "Burch culposuspension" on p. 714.
+- Mirabegron's renal threshold is printed as CrCl 15–20 mL/min instead of eGFR 15–29 mL/min/1.73 m² (p. 712).
+- The estradiol vaginal ring (Estring) is misprinted as "estradiol acetate" rather than estradiol (~7.5 µg/day over 90 days, p. 712).
 
 ## Key numbers
 
-### What the exam asked
+### Exam essentials
 
-- **2026:** Fecal impaction causes overflow diarrhea and urinary retention; treat with disimpaction and laxatives, not antidiarrheals.
-- **2026, 2025, 2021:** Stop culprit drugs: angiotensin-converting enzyme (ACE) inhibitors (cough stress urinary incontinence [UI]), anticholinergics/opioids/antihistamines (retention), cholinesterase inhibitors (urgency).
-- **2025, 2024:** Acute reversible UI includes venous edema, hyperglycemia, and hypercalcemia (not arterial disease or hypocalcemia); observe asymptomatic bacteriuria.
-- **2025, 2023, 2020:** Functional UI improves with environmental adaptation, diaries, and toileting; intermittent catheterization prevents paraplegic catheter urinary tract infection (UTI).
-- **2024, 2022, 2020:** Benign prostatic hyperplasia (BPH) wetness with hesitancy signals overflow UI needing surgery; exclude detrusor hyperactivity with impaired contractility (DHIC) before neurologic prostatectomy; finasteride causes sexual dysfunction and gynecomastia.
-- **2023, 2021:** Basic workup needs history, exam, and urinalysis; Kegel exercises treat stress UI first-line, and beta-3 agonists (mirabegron) treat urgency UI.
-
-### Thresholds, rates, and dosing
+- **Reversible & drugs (2026–2021):** Disimpact fecal impaction (overflow diarrhea + retention); stop ACEi (cough stress UI), anticholinergics/opioids (retention), donepezil (urgency). DIAPERS includes venous edema, hyperglycemia, hypercalcemia (NOT arterial disease/hypocalcemia); observe asymptomatic bacteriuria.
+- **Persistent UI & BPH (2025–2020):** Basic workup = history, exam, urinalysis, PVR. Kegels first-line for stress UI; mirabegron for urgency UI; environmental/toileting care for functional UI; intermittent catheterization prevents paraplegic CAUTI. BPH wetness + hesitancy = overflow needing surgery; rule out DHIC before neurologic prostatectomy.
 
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
-| Postvoid residual (PVR) | <100 mL adequate (no straining); 100–200 mL context; >200 mL abnormal | [p. 707](?chapter=47#p707) · 2026, 2025, 2023, 2021 |
-| Normal bladder physiology | Filling ≤15 cm H₂O; urge 150–350 mL; capacity 300–600 mL; voids usually q3–4h; flow typically <2 min | [p. 701](?chapter=47#p701) · 2025, 2024 |
-| Neural control | Storage: sympathetic (T11–L2), somatic (S2–S4); voiding: parasympathetic (S2–S4) | [p. 700](?chapter=47#p700) · 2025, 2023 |
-| Intermittent catheterization | 2–4+/day; residual generally <300–400 mL (clean at home) | [p. 715](?chapter=47#p715) · 2025 |
-| DHIC emptying | Empties <1/3 bladder volume on involuntary contractions | [p. 703](?chapter=47#p703) · 2024 |
-| Oral BPH drug ceiling | Alpha blockers or 5-alpha-reductase inhibitors may fail if PVR >200–300 mL | [p. 714](?chapter=47#p714) · 2024, 2020 |
-| Finasteride / Dutasteride | 5 mg/day (type II) / 0.5 mg/day (types I–II); sexual dysfunction, gynecomastia (finasteride), ↑ high-grade prostate cancer | [p. 713](?chapter=47#p713) · 2024, 2022 |
-| Aging bladder & contractions | 40%–75% incontinent elders, 5%–10% continent women, up to 1/3 men; PVR rises, capacity falls; parity weakens >65 yr | [p. 701](?chapter=47#p701) · 2022 |
-| Mirabegron | 25–50 mg/day; max 25 mg if creatinine clearance (CrCl) 15–20 (sic) or hepatic impairment; avoid uncontrolled hypertension | [p. 712](?chapter=47#p712), [p. 714](?chapter=47#p714) · 2021 |
-| Pelvic floor (Kegel) | 3×15/day, building 3–10 s holds (no Valsalva) | [p. 709](?chapter=47#p709) · 2021 |
-| Scheduled toileting | Usually every 2–3 h by day regardless of urge | [p. 711](?chapter=47#p711) · 2020 |
-| UI prevalence | Community ~35% women, ~22% men (daily ~12%, ~5%); nursing homes approaching 60% | [p. 699](?chapter=47#p699) |
-| Postprostatectomy UI | Often resolves year 1; avoid surgery year 1 | [p. 702](?chapter=47#p702) |
-| Bedside exam & cough test | Palpable ≥500 mL; cough test ~200 mL (+3 if negative; >3 s delay = detrusor) | [p. 705](?chapter=47#p705) |
-| Specialist referral | PVR ≥200 mL, difficult 14-French catheter, ≥3 red blood cells/high-power field, ≥2 UTIs/12 mo, pelvic surgery/radiation ≤6–12 mo | [p. 708](?chapter=47#p708) |
-| Weight loss & behavioral | Modest ~5%–10% weight loss reduces female UI; behavioral therapy improves ~3/4 | [p. 708](?chapter=47#p708), [p. 709](?chapter=47#p709) |
-| Prompted voiding | ≤3× q2h day (25%–40% response, 3-day trial); check q1–2h night if awake | [p. 711](?chapter=47#p711) |
-| Post-catheter retraining | No clamping; toilet q2h day/q4h night; PVR q6–8h ≤200 mL if 8-h output ≤240 mL; Foley >300–400 mL; refer 1–2 wk, urodynamics 3–4 wk | [p. 711](?chapter=47#p711) |
-| Urgency drugs & dementia | Cut leaks 60%–70% (2–4 wk trial); antimuscarinics ~50% higher dementia odds | [p. 711](?chapter=47#p711), [p. 713](?chapter=47#p713) |
-| Oxybutynin | 2.5–5 mg 3×/day, 3.9 mg/day patch (2×/wk), 3%/10% gel (less dry mouth) | [p. 712](?chapter=47#p712) |
-| Other antimuscarinics | Tolterodine 1–2 mg 2×/day or 4 mg extended-release (ER), solifenacin 5–10 mg, darifenacin 7.5–15 mg, fesoterodine 4–8 mg/day (lower hepatic; tolterodine/solifenacin severe renal) | [p. 712](?chapter=47#p712) |
-| Trospium / Vibegron | Trospium 20 mg 2×/day or 60 mg ER every morning (>1 h pre-meal; 20 mg bedtime CrCl <30 or >75 yr; avoid ER severe renal/hepatic); vibegron 75 mg/day (avoid severe renal/hepatic) | [p. 712](?chapter=47#p712) |
-| Vaginal estrogen | Cream 0.5–1.0 g or ring q3 mo; avoid gynecologic cancer history (relative: breast) | [p. 712](?chapter=47#p712) |
-| Alpha blockers & tadalafil | Tamsulosin 0.4–0.8 mg, silodosin 4–8 mg (4 mg CrCl 30–50), tadalafil 5 mg/day (avoid nitrates, nonselective alpha blockers) | [p. 713](?chapter=47#p713), [p. 714](?chapter=47#p714) |
-
+| PVR & referral | <100 mL adequate; 100–200 context; >200 abnormal (refer ≥200 mL); DHIC empties <1/3 volume | [p. 703](?chapter=47#p703), [p. 707](?chapter=47#p707), [p. 708](?chapter=47#p708) · 2026–2021 |
+| Bladder physiology | Filling ≤15 cm H₂O; urge 150–350 mL; capacity 300–600 mL; storage sympathetic (T11–L2)/somatic (S2–S4), voiding parasympathetic (S2–S4) | [p. 700](?chapter=47#p700), [p. 701](?chapter=47#p701) · 2025–2023 |
+| Intermittent cath & retraining | Straight cath 2–4+/d (keep <300–400 mL); post-Foley no clamping, reinsert if PVR >300–400 mL | [p. 711](?chapter=47#p711), [p. 715](?chapter=47#p715) · 2025 |
+| BPH & urgency drugs | Oral BPH drugs may fail if PVR >200–300 mL; finasteride 5 mg (type II, gynecomastia, sexual dysfunction) / dutasteride 0.5 mg (I–II); mirabegron 25–50 mg/d (avoid uncontrolled HTN); antimuscarinics ~50% ↑ dementia odds | [p. 712](?chapter=47#p712), [p. 713](?chapter=47#p713), [p. 714](?chapter=47#p714) · 2024–2020 |
+| Behavioral & aging | Kegels 3×15/d (3–10 s holds); scheduled q2–3h; prompted q2h (25%–40% NH response); uninhibited contractions in 40%–75% incontinent elders | [p. 701](?chapter=47#p701), [p. 709](?chapter=47#p709), [p. 711](?chapter=47#p711) · 2022–2020 |
 
 <p class="section-sources">Sources: <a href="?chapter=47#p699">Hazzard pp. 699–717</a> · <a href="?chapter=47#p700">p. 700</a> · <a href="?chapter=47#p705">p. 705</a> · <a href="?chapter=47#p707">pp. 707–708</a> · <a href="?chapter=47#p711">pp. 711–716</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-ec5cbb9f7b28b3e7733522d9,mcq-c6b6b0376463f87b97f47931,mcq-9dcabfcf87a03b3d498fce3d,mcq-b0830837aa5b57c0f1e2f3e2,mcq-44ea7b7d5de2b617e3e9bfed,mcq-911d970243b87dbe2fe1c675,mcq-d3016371143763c986f9973c,mcq-30f0309dc8329f9569c19e59,mcq-2e7dd4430690d60bc89b80f4,mcq-08d1f5a8c0d9c28af969b1a0,mcq-3452f8f6cfd764cc9e8162f6,mcq-01cdc59c55369cf2a42ea5c5,mcq-f29bfd95e2f83369c82a4b34,mcq-c2ee36b048f810572296abfe,mcq-e2d127b4b2b341b7154a9425,mcq-93174381fd654b82b0cca672,mcq-7b5f1873a64c120ce3892039,mcq-a77459f28aa5bea68b87e0b9,mcq-7fdc07afc2be6fd590641b66,mcq-c5345b7ff1fe72dfb2afcbb8,mcq-f9e01c5c473afd5df4957617,mcq-77e6ef73149271bca24a7601,mcq-16901cf73d684c18a48a5302,mcq-7c2dad0adf8d1917ff506524,mcq-d332a08b6fe7baa4d221260c">Asked 25x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
 
-**מתי אומדים שליטה על הסוגרים?** חוזר מינהל האחיות 248/2025 עוסק באי־שליטה תפקודית. באשפוז אקוטי מבצעים אומדן בקבלה, בשינוי מצב ובשחרור. באשפוז תת־אקוטי או ממושך משלימים את אומדן הקבלה בתוך 72 שעות. חוזרים על האומדן לפחות אחת לשנה, בשינוי מצב, לפי שיקול דעת האחות או מדיניות המוסד ובשחרור. לבני 65 ומעלה בקהילה מומלץ אומדן שנתי בביקור תקופתי. אחרי שחרור עם צנתר שתן חדש מבצעים אומדן בקהילה בתוך עשרה ימים (החריגים מפורטים בחוזר).
-
-**כשהקושי הוא להגיע לשירותים.** האחות מתאימה עם המטופל תכנית התערבות מעשית. אפשר לקרב את אמצעי ההתרוקנות, לשפר תאורה וגישה, להציע ליווי יזום, לתזמן התרוקנות ולנהל יומן. כשיש חשד לאצירת שתן עוקבים אחר השארית, ולפי הצורך מפנים להערכת רצפת האגן או לצוות נוסף. האומדן, ההתערבות וההמלצות להמשך מתועדים ברשומה ובמכתב השחרור.
+**חוזר מינהל האחיות 248/2025 (אי־שליטה תפקודית):** אומדן בקבלה באשפוז אקוטי (ותוך 72 שעות באשפוז ממושך/תת־אקוטי), בשינוי מצב, אחת לשנה ובשחרור; לבני 65+ בקהילה אומדן שנתי; לאחר שחרור עם צנתר שתן חדש — אומדן בקהילה תוך **10 ימים**. ההתערבות כוללת הנגשת שירותים ותאורה, תזמון התרוקנות, יומן, מעקב שארית שתן בחשד לאצירה ותיעוד במכתב השחרור.
 
 <p class="section-sources">מקורות: <a href="https://www.gov.il/BlobFolder/policy/nd248-2025/he/files_circulars_nd_nd248-2025.pdf#page=2">חוזר מינהל האחיות 248/2025, משרד הבריאות (02.11.2025), עמ׳ 2–4</a> · <a href="https://www.gov.il/BlobFolder/policy/nd248-2025/he/files_circulars_nd_nd248-2025.pdf#page=3">טבלת אומדן אי־שליטה, עמ׳ 3</a></p>
 
@@ -623,22 +593,12 @@ Preventing and treating constipation stops fecal impaction and overflow FI. Dilu
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
-<h3 id="hams-ch20">Ham's chapter 20: Constipation and Fecal Incontinence</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Diarrheal fecal incontinence</td><td>Not specified</td><td>Avoid <strong>diphenoxylate-atropine</strong> (anticholinergic); use <strong>loperamide</strong>, or <strong>cholestyramine</strong> if refractory (Ham's p. 206).</td></tr>
-</tbody>
-</table>
 <h3 id="hams-ch37">Ham's chapter 37: Urinary Incontinence</h3>
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
 <tbody>
 <tr><td>Urinary incontinence prevalence</td><td>Community: approximately <strong>35%</strong> women, <strong>22%</strong> men; nursing homes approaching <strong>60%</strong> (p. 699).</td><td>Community adults over <strong>65</strong>: <strong>15% to 30%</strong>; nursing homes up to <strong>70%</strong> (Ham's p. 390).</td></tr>
-<tr><td>Detrusor contraction and overactivity</td><td>Not specified</td><td>Detrusor contraction weakens <strong>30%</strong> in older women, <strong>12%</strong> in men; overactivity links to <strong>frailty, not age</strong> (Ham's p. 392).</td></tr>
-<tr><td>Additional UI contributors</td><td>Not specified</td><td><strong>Vitamin B-12 deficiency</strong>, sleep apnea, chronic lung cough, <strong>sodium-glucose cotransporter 2 (SGLT2) inhibitors</strong> (Ham's p. 392–393).</td></tr>
 <tr><td>PVR measurement and imaging</td><td>Portable ultrasound within a few minutes of voiding (p. 707).</td><td>Measure PVR by ultrasound within <strong>10–15 minutes</strong>; confirm high values with repeat scan; skip upper-tract imaging for isolated urinary symptoms (Ham's p. 395).</td></tr>
-<tr><td>Bladder training schedule</td><td>Not specified</td><td>Void every <strong>2 hours</strong>; after <strong>2 dry days</strong>, extend by <strong>30–60 minutes</strong> up to <strong>4 hours</strong> (Ham's p. 396).</td></tr>
 </tbody>
 </table>
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Bladder training interval progression (From Ham's 8e, p. 396)</strong></p>

@@ -433,12 +433,7 @@ Near the end of life, **active nonintervention** is appropriate for asymptomatic
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
 <tbody>
-<tr><td>Actinic cheilitis</td><td>Not specified</td><td>Rough lower-lip patches progress to cSCC in <strong>10%–30%</strong>, far above typical actinic keratosis; biopsy erosion, bleeding, or nodularity (Ham's p. 489)</td></tr>
-<tr><td>Medications linked to cSCC</td><td>Not specified</td><td>Long-term <strong>voriconazole</strong> (in transplant recipients), <strong>vemurafenib</strong>, tumor necrosis factor antagonists, and <strong>hydrochlorothiazide</strong> (Ham's p. 490)</td></tr>
 <tr><td>High-risk cSCC criteria</td><td>Site-specific size cutoffs: &gt;5 mm (mask face, genitalia, hands, feet), &gt;9 mm (cheeks, forehead, scalp, neck), &gt;19 mm (trunk/limbs except pretibial, ankles) (p. 1460)</td><td><em>Any</em> size on head, neck, hands, feet, pretibial, or anogenital skin is high risk, plus immunosuppression, prior radiation, chronic inflammation, size &gt;2 cm, or perineural invasion (Ham's p. 491)</td></tr>
-<tr><td>cSCC margins and cure</td><td>Not specified</td><td>Excision margins: ≥<strong>4 mm</strong> (low risk) and ≥<strong>6 mm</strong> (high risk; 4, 6, and 9 mm for &lt;1, 1–1.9, and ≥2 cm); nonsurgical SCC in situ cure ≤70% (Ham's p. 491)</td></tr>
-<tr><td>Post-SCC surveillance</td><td>Not specified</td><td>Every 3–12 months for 2 years, every 6–12 months for 3 years, then yearly; <strong>70%–80%</strong> of SCC recurrences happen within 2 years (Ham's p. 490)</td></tr>
-<tr><td>BCC RT and curettage</td><td>Not specified</td><td>Radiotherapy is contraindicated in <strong>basal cell nevus syndrome</strong> and scleroderma; curettage is restricted to low-risk BCC without terminal hair or subcutis invasion (Ham's p. 493)</td></tr>
 </tbody>
 </table>
 </div>

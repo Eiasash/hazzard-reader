@@ -431,8 +431,6 @@ It predicted <strong>disease outcome (7-day mortality)</strong>; postacute and l
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
 <tbody>
 <tr><td>RSV vaccination</td><td>No licensed RSV vaccines listed; supportive care only (p. 1733).</td><td>Three respiratory syncytial virus (RSV) vaccines are approved as a single dose for all adults aged <strong>75</strong> or older and for adults aged <strong>60–74</strong> with severe RSV risk factors (including nursing-home residents) (Ham's p. 546).</td></tr>
-<tr><td>COVID-19 testing & therapy</td><td>Not specified</td><td>Two antigen or molecular tests <strong>48 hours</strong> apart confirm most symptomatic cases. Nirmatrelvir–ritonavir prevents hospitalization and death, whereas molnupiravir may only shorten recovery; start either within <strong>5 days</strong>, watching ritonavir interactions. A <strong>3-day</strong> remdesivir course within <strong>7 days</strong> suits nursing homes. Stop empiric antibacterials once COVID-19 is confirmed (Ham's p. 545).</td></tr>
-<tr><td>COVID-19 pre-exposure prophylaxis</td><td>Not specified</td><td>For moderate to severe immunocompromise, consider pre-exposure prophylaxis with the monoclonal antibody pemivibart as a single intravenous dose every <strong>3 months</strong> (Ham's p. 545).</td></tr>
 </tbody>
 </table>
 </div>

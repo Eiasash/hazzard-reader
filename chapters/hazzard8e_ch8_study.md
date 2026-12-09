@@ -499,14 +499,7 @@ Monitor progress via CGA team or primary care (p. 130) -> Reevaluate and revise 
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
 <tbody>
-<tr><td>Assessment timing</td><td>Not specified</td><td>Assess when <strong>clinically stable</strong>; acute illness or delirium misreads baseline function; full assessment often spans several visits (Ham's p. 54)</td></tr>
-<tr><td>5Ms framework</td><td>Not specified</td><td><strong>5Ms:</strong> Mind, Mobility, Medications, Multicomplexity, and What Matters Most (Ham's p. 55)</td></tr>
-<tr><td>Polypharmacy definition</td><td>Not specified</td><td>Regular use of <strong>five or more</strong> medications; ask specifically about over-the-counter products labeled <strong>"PM"</strong> (Ham's p. 56)</td></tr>
-<tr><td>Caregiver burnout</td><td>Not specified</td><td>Screen with the <strong>Zarit Burden Interview</strong>; rising burden signals need for additional care support (Ham's p. 57)</td></tr>
-<tr><td>Alcohol use</td><td>Not specified</td><td>Volume of distribution declines with age; reduce recommended intake and quantify use to anticipate <strong>withdrawal delirium</strong> (Ham's p. 57)</td></tr>
 <tr><td>Nutritional assessment trigger</td><td><strong>&gt;4%</strong> loss in <strong>1 year</strong></td><td>Unintended weight loss <strong>more than 5% in 6 months</strong> (or low body mass index) (Ham's p. 58)</td></tr>
-<tr><td>Orthostatic vitals</td><td>Not specified</td><td>Measure at <strong>1 and 3 minutes</strong> after standing; orthostatic hypotension is systolic drop <strong>&gt;20 mmHg</strong> or diastolic drop <strong>&gt;10 mmHg</strong> (Ham's p. 59)</td></tr>
-<tr><td>Cardiopulmonary exam norms</td><td>Not specified</td><td>Dry basal crackles, ectopy, fourth heart sound, and aortic sclerosis murmurs are often benign; <strong>third heart sound</strong> usually signals heart failure (Ham's p. 59)</td></tr>
 </tbody>
 </table>
 </div>

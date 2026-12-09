@@ -507,17 +507,3 @@ Obtain temporal artery biopsy (minimum 1 cm, preferably >2 cm) ideally within 1 
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
-<h3 id="hams-ch40">Ham's chapter 40: Arthritis and Related Disorders</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>PMR and GCA imaging</td><td>Not specified</td><td>PMR: bilateral subacromial-subdeltoid bursitis and bilateral biceps tenosynovitis on ultrasound or magnetic resonance imaging are most characteristic. GCA: temporal and axillary artery ultrasound and large-vessel imaging increasingly replace temporal artery biopsy (Ham's p. 423)</td></tr>
-<tr><td>PMR therapy and relapse</td><td>Not specified</td><td>Prednisone <strong>15–20 mg</strong> daily; relapse likelier in women, with erythrocyte sedimentation rate above <strong>40 mm/h</strong>, or with peripheral arthritis; sarilumab approved for refractory disease (Ham's p. 427)</td></tr>
-<tr><td>GCA glucocorticoids and prophylaxis</td><td>Not specified</td><td>Intravenous glucocorticoids first for transient or permanent visual loss, diplopia, transient ischemic attack, or stroke. Consider <em>Pneumocystis</em> and osteoporosis prophylaxis; optimal tocilizumab duration remains unknown given long-term aortic aneurysm risk (Ham's p. 427)</td></tr>
-</tbody>
-</table>
-</div>

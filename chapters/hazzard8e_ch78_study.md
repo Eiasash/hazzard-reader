@@ -442,16 +442,6 @@ Minimally invasive office ablation (sclerotherapy, chemical sealing, or thermal 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
-<h3 id="hams-ch33">Ham's chapter 33: Pressure Injury and Other Skin Ulcers</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Venous ulcer compression ABI</td><td>Not specified</td><td>Lifelong compression; contraindicated below ABI <strong>0.8</strong> (many trials use <strong>0.9</strong>) (Ham's p. 345)</td></tr>
-<tr><td>Venous ulcer cleansing, dressings</td><td>Not specified</td><td>Cleanse preferably with <strong>hypochlorous acid</strong>; sucralfate and silver dressings improved healing (Cochrane review) (Ham's p. 345)</td></tr>
-<tr><td>Arterial ulcer prognosis</td><td>Not specified</td><td><strong>5-year mortality</strong> reaches <strong>55%</strong>; in octogenarians, chronic limb-threatening ischemia is often terminal (Ham's p. 345)</td></tr>
-<tr><td>Arterial ulcer debridement</td><td>Not specified</td><td>Prompt revascularization needed; <strong>debridement is contraindicated</strong> (worsens ischemia, enlarges ulcer) (Ham's p. 346)</td></tr>
-</tbody>
-</table>
 <h3 id="hams-ch54">Ham's chapter 54: Peripheral Vascular Disease</h3>
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>

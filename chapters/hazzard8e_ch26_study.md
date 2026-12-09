@@ -427,18 +427,3 @@ All six past questions test Israeli statutes and Ministry of Health instructions
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
-<h3 id="hams-ch24">Ham's chapter 24: Driving</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Older driver crash causes</td><td>Not specified</td><td>Crashes stem mainly from slowed processing, inattention, or medical events (hypoglycemia, seizure, syncope) rather than speed or alcohol (Ham's p. 244).</td></tr>
-<tr><td>Driving screening and predictors</td><td>Not specified</td><td>Ask about driving at every visit; age alone is not a red flag. Visual field loss (<strong>18%–30%</strong> over age <strong>70</strong>) and reduced contrast sensitivity predict crashes better than acuity; cataract removal reduces risk. Limited neck rotation and taking <strong>9 seconds</strong> or more to walk <strong>3 m</strong> and back predict poor driving (Ham's p. 245).</td></tr>
-<tr><td>Medical conditions and clearance</td><td>Not specified</td><td>Crash odds ratios reach <strong>2–5</strong> or higher with dementia, epilepsy, alcohol misuse, schizophrenia, and obstructive sleep apnea (<strong>1.2–2.0</strong> with cardiovascular or cerebrovascular disease, diabetes, depression, visual, or musculoskeletal disorders). Pause driving after seizures or severe hypoglycemia needing outside help until medical clearance (Ham's p. 246).</td></tr>
-<tr><td>Medications and discharge counseling</td><td>Not specified</td><td>Taking three or more driving-impairing drugs raises crash risk <strong>1.87</strong>-fold (<strong>7.99</strong>-fold for two or more central nervous system-active drugs). Counsel about driving before discharge after infarction, stroke, brain injury, syncope, hypoglycemia, delirium, or a new sedative or opioid (Ham's p. 246).</td></tr>
-</tbody>
-</table>
-</div>

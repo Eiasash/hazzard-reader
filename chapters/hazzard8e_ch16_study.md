@@ -648,21 +648,3 @@ Past-exam questions linked to this chapter (1): [June 2025 Q87](?chapter=bank&q=
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
-<h3 id="hams-ch13">Ham's chapter 13: Long-Term Care</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Delirium prevention and antipsychotics</td><td>Not specified</td><td>Antipsychotics do <strong>not</strong> reduce delirium duration or mortality vs placebo; reserve for severe safety risks. Orientation, hydration, and evening relaxation help prevent delirium and falls (Ham's p. 115).</td></tr>
-<tr><td>Dementia agitation and aggression</td><td>Not specified</td><td>Nonpharmacologic interventions outperform drugs for dementia-related aggression and agitation; individualized music via headphones and structured touch are effective (Ham's p. 116).</td></tr>
-<tr><td>Pain assessment in dementia</td><td>Not specified</td><td>People with dementia feel pain equally but report it less; <strong>empiric pain treatment</strong> reduces neuropsychiatric symptoms (Ham's p. 117).</td></tr>
-<tr><td>Hypodermoclysis for dehydration</td><td>Not specified</td><td>Use <strong>hypodermoclysis</strong> (subcutaneous infusion) for mild-to-moderate dehydration; comfortable, effective with poor veins, and requires less nursing time (Ham's p. 116).</td></tr>
-<tr><td>Pyuria and asymptomatic bacteriuria</td><td>Not specified</td><td>Pyuria appears in <strong>90%</strong> of asymptomatic bacteriuria and <strong>34%</strong> without bacteriuria; treatment drives antimicrobial resistance without lowering morbidity (Ham's p. 116).</td></tr>
-<tr><td>Norovirus outbreak control</td><td>Not specified</td><td>For <strong>norovirus</strong> gastroenteritis outbreaks, wash hands with <strong>soap and water</strong>, isolate cases, disinfect fomites, and exclude sick staff <strong>at least 48 hours</strong> post-recovery (Ham's p. 117).</td></tr>
-<tr><td>Clostridioides difficile testing</td><td>Not specified</td><td>Test for <em>Clostridioides difficile</em> only with <strong>3 or more unformed stools within 24 hours</strong> without another cause (colonization reaches <strong>51%</strong>); clean with bleach (Ham's p. 117).</td></tr>
-</tbody>
-</table>
-</div>
