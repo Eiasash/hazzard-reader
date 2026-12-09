@@ -2,7 +2,7 @@
   "schema": 1,
   "releases": [
     {
-      "version": "591",
+      "version": "v591",
       "date": "2026-12-09",
       "changes": [
         "Memory hooks for staging scales (FAST, frailty, pressure injuries, incontinence, delirium, Parkinson, COPD, CKD, diabetes targets, pneumonia severity) and a How to read FAST box under the FAST table."
