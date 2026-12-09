@@ -323,7 +323,8 @@ window.HazzardReading = (() => {
         const cell=row.cells[index];
         if(!cell||cell.classList.contains('reading-source-former'))continue;
         const linked=questionIds(cell),years=new Set();
-        const [refs,when='']=clean(cell.textContent).split(/\s*·\s*(?=(?:20\d{2}|Asked\b|—$))/i);
+        const [refs,rawYears='']=clean(cell.textContent).split(/\s*·\s*(?=(?:20\d{2}|Asked\b|נשאל|—$))/i);
+        const when=rawYears.replace(tested,'').trim();
         if(!linked.size&&yearRange.test(when))for(const m of when.matchAll(/20\d{2}/g))years.add(m[0]);
         const refsLinks=cell.querySelectorAll('a[href]:not([href*="chapter=bank"])');
         for(const a of refsLinks)addSource(sources,sourceLabel(a),a.getAttribute('href'));
@@ -331,7 +332,11 @@ window.HazzardReading = (() => {
         cell.classList.add('reading-source-former');
         const value=row.cells[index-1];
         if(value&&legal&&yearRange.test(when)){
-          const date=meta('small','reading-row-year','Asked: '+when);date.dir='ltr';date.lang='en';value.append(date);
+          const date=meta('small','reading-row-year','נשאל: ');
+          date.dir='rtl';date.lang='he';
+          const displayYears=[...new Set(when.match(/20\d{2}/g))].sort().reverse();
+          const yearsLabel=meta('bdi','',displayYears.join(', '));yearsLabel.dir='ltr';
+          date.append(yearsLabel);value.append(date);
         }else if(value&&(linked.size||years.size&&exams.size)){
           const mark=asked(linked.size?linked:exams,years);
           mark.classList.add('reading-row-asked');
@@ -675,6 +680,7 @@ window.HazzardReading = (() => {
       if(el!==title&&!revision.includes(el))el.dataset.readingFullOnly='1';
     }
     for(const el of revision)copy.append(el);
+    if(examBlock&&title)title.after(examBlock);
     for(const el of revision)el.dataset.readingQuickOnly='1';
     const defaultFolds=numbers||hooks?[numbers,hooks]:[revision[0]];
     for(const fold of defaultFolds)if(fold?.matches('details'))fold.dataset.revisionDefaultOpen='';

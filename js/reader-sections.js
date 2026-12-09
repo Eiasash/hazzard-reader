@@ -492,7 +492,7 @@ window.HazzardSections = (() => {
       const level = heading.tagName === 'SUMMARY' ? (heading.parentElement.classList.contains('law-card') ? 3 : 2) : Number(heading.tagName.slice(1));
       return {heading, level, title: level===1?name.textContent.trim():HazzardChapterContent.headingLabel(name.textContent.trim(),chapter), ids: new Set(), counts: []};
     });
-    pane.dataset.title = 'Sections';
+     pane.dataset.title = 'Jump to section';
     const list = pane.querySelector('.rows');
     const existing = new Map();
     for (const button of list.querySelectorAll('button[data-jump]')) {
@@ -662,7 +662,7 @@ window.HazzardSections = (() => {
         const description = available ? n + ' official exam question' + (n === 1 ? '' : 's') +
           (row.heading.tagName === 'H1' ? ' at the chapter heading' : ' in this section') : 'Official exam count unavailable';
         for (const badge of row.counts) {
-          badge.textContent = available && n ? n + (n === 1 ? ' question' : ' questions') : '';
+          badge.textContent = available && n ? 'Exam questions: '+n : '';
           badge.setAttribute('aria-label', description);
           badge.title = description;
         }

@@ -27,10 +27,7 @@ window.HazzardMistakeCards = (() => {
   function redoHrefFor(card) {
     const ids = (card.questions || []).map(q => normId(q.id)).filter(Boolean);
     if (!ids.length) return '';
-    if (window.HazzardMCQ?.sessionURL) {
-      return HazzardMCQ.sessionURL(ids) + '&retry=1';
-    }
-    return '?chapter=bank&session=' + ids.map(encodeURIComponent).join(',') + '&retry=1';
+    return HazzardMCQ.sessionURL(ids)+'&retry=1&weakConcept='+encodeURIComponent(card.title);
   }
 
   function load() {
@@ -81,8 +78,7 @@ window.HazzardMistakeCards = (() => {
     return (await HazzardStats.missedTopics()).filter(topic=>topic.missed.length>=10);
   }
 
-  async function renderList(host){
-    const heading='<h2>Weak spots</h2>';
+  async function renderList(host,{heading='<h2>Weak spots</h2>'}={}){
     host.innerHTML=heading+'<p role="status">Loading…</p>';
     try{
       const [data,topics]=await Promise.all([load(),HazzardStats.missedTopics()]);
@@ -104,9 +100,10 @@ window.HazzardMistakeCards = (() => {
           for(const id of ids)groups.get(key).ids.add(id);
         }
         const cards=[...groups.values()].sort((a,b)=>b.ids.size-a.ids.size||a.card.title.localeCompare(b.card.title));
-        const practice=HazzardMCQ.sessionURL(topic.missed)+'&retry=1&weakTopic='+encodeURIComponent(topic.id);
-        return '<li><div class="weak-topic-row"><a href="'+escape(practice)+'">'+label(topic)+'</a>'+
-          '<button type="button" data-weak-topic="'+escape(topic.id)+'" aria-expanded="false" aria-controls="weak-concepts-'+escape(topic.id)+'" aria-label="Concepts for '+escape(topic.name)+'">›</button></div>'+
+        const practice=HazzardMCQ.sessionURL(topic.missed)+'&retry=1&weakTopic='+encodeURIComponent(topic.id)+'&weakTopics='+encodeURIComponent(topic.name);
+        return '<li><div class="weak-topic-row">'+
+          '<button type="button" data-weak-topic="'+escape(topic.id)+'" aria-expanded="false" aria-controls="weak-concepts-'+escape(topic.id)+'"><bdi>'+escape(topic.name)+'</bdi><span aria-hidden="true">›</span></button>'+
+          '<a class="weak-topic-practice" href="'+escape(practice)+'">Practise '+topic.missed.length+' missed</a></div>'+
           '<div id="weak-concepts-'+escape(topic.id)+'" class="weak-topic-concepts" hidden>'+
           (cards.length?cards.map(({card,ids})=>'<a href="?chapter=bank&amp;concept='+encodeURIComponent(card.id)+'"><bdi>'+escape(card.title)+'</bdi><small>'+ids.size+' missed</small></a>').join(''):'<p class="meta">No linked concepts for these misses.</p>')+'</div></li>';
       }).join('')+'</ul>';
@@ -129,11 +126,11 @@ window.HazzardMistakeCards = (() => {
         if(!groups.has(chapter))groups.set(chapter,new Map());
         groups.get(chapter).set(Number(page[1]),url.href);
       }else{
-        links.push('<a data-card-passage href="'+escape(url.href)+'">'+escape(passage.label)+'</a>');
+        links.push('<a data-card-passage data-standalone-link href="'+escape(url.href)+'">'+escape(passage.label)+'</a>');
       }
     }
     return [...groups].flatMap(([chapter,pages])=>[...pages].sort(([a],[b])=>a-b).map(([page,href])=>
-      '<a data-card-passage href="'+escape(href)+'">Hazzard Ch. '+chapter+' · p. '+page+'</a>'
+      '<a data-card-passage data-standalone-link href="'+escape(href)+'">Hazzard Ch. '+chapter+' · p. '+page+'</a>'
     )).concat(links).map(link=>'<li>'+link+'</li>').join('');
   }
 
@@ -168,7 +165,7 @@ window.HazzardMistakeCards = (() => {
 
     const questions = Array.isArray(card.questions) && card.questions.length
       ? '<p class="mistake-foot-questions" dir="ltr">' + card.questions.map(q =>
-          '<a href="?chapter=bank&amp;q=' + encodeURIComponent(normId(q.id)) + '">' + escape(q.label || q.id) + '</a>'
+          '<a data-standalone-link href="?chapter=bank&amp;q=' + encodeURIComponent(normId(q.id)) + '">' + escape(q.label || q.id) + '</a>'
         ).join(' · ') + '</p>'
       : '';
 
