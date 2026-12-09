@@ -61,7 +61,7 @@ Quantitative thresholds use colony-forming units (cfu)/mL. For CAUTI, Infectious
 
 AMDA is the Society for Post-Acute and Long-Term Care Medicine. Both AMDA and the Society for Healthcare Epidemiology of America (SHEA) use 10⁵ cfu/mL or more. However, some symptomatic CAUTI cases present at 10² cfu/mL.
 
-**Diagnostic culture thresholds for asymptomatic bacteriuria**
+**Bacteriuria and urinary tract infection diagnostic criteria (Table 106-1)**
 
 | Condition | Clinical picture | Urine or culture cutoff |
 | --- | --- | --- |
@@ -72,6 +72,12 @@ AMDA is the Society for Post-Acute and Long-Term Care Medicine. Both AMDA and th
 | Complicated UTI | Fever, rigors, nausea, vomiting, flank or pelvic pain | Pyuria and bacteriuria beyond bladder |
 | CAUTI | Catheter now or ≤48 hours prior with compatible signs | ≥10³ cfu/mL (IDSA) or ≥10⁵ cfu/mL (AMDA/SHEA) |
 | Recurrent UTI | Symptomatic episodes after prior treatment resolution | ≥3 in 12 months or ≥2 in 6 months |
+
+**How to read bacteriuria and UTI diagnostic criteria (Table 106-1)**
+
+- **Asymptomatic bacteriuria (ASB) cutoffs:** voided women need **2 consecutive** samples **≥10⁵ cfu/mL** (≤2 species); voided men need **1** sample ≥10⁵; catheterized adults need **1** sample **≥10² cfu/mL** (1 uropathogen) — **do not screen or treat ASB** outside specific indications.
+- **Symptomatic UTI & CAUTI cutoffs:** simple cystitis stays confined to the bladder; complicated UTI adds systemic/upper-tract signs (fever, rigors, flank pain); CAUTI applies with a catheter now or **≤48 h prior** (**≥10³** IDSA or **≥10⁵** AMDA/SHEA); recurrent UTI = **≥3/12 mo** or **≥2/6 mo**.
+- **Exam trap:** never apply voided culture thresholds uncritically to catheter specimens, and never use ASB definitions to justify screening asymptomatic elders.
 
 ![Table 106-1: Common definitions of bacteriuria, pyuria, and urinary tract infection syndromes (p. 1701)](hazzard8e_ch106_table-106-1_p1701.webp)
 
@@ -206,6 +212,11 @@ Original and revised McGeer criteria track facility surveillance. SHEA expanded 
 | International Delphi | Localizing sign plus systemic signs, ≥2 signs, or flank/suprapubic pain | Fever ≥24 hours, rigors, or clear delirium without retention |
 | Revised McGeer (surveillance) | Dysuria, testicular/prostate pain, fever/leukocytosis + 1 sign, or ≥2 signs | Surveillance only, requires catheter culture ≥10⁵ cfu/mL |
 
+**How to read long-term care UTI criteria (Loeb, AHRQ, IOU, Delphi, McGeer)**
+
+- **Bedside clinical tools (Loeb, AHRQ, IOU, Delphi):** without a catheter, require **acute dysuria** or **fever/systemic signs + new localizing urinary signs**; with a catheter, look for fever, rigors, flank/CVA tenderness, or new delirium without another cause.
+- **Surveillance trap (Revised McGeer):** McGeer/SHEA 2012 criteria exist for **facility surveillance** (and require culture ≥10⁵ cfu/mL with a catheter) — **never** use surveillance definitions to trigger bedside antibiotic prescribing, and investigate non-UTI causes first for isolated delirium or falls.
+
 ![Table 106-3: 2012 SHEA surveillance definitions for UTI in long-term care residents without an indwelling catheter (p. 1705)](hazzard8e_ch106_table-106-3_p1705.webp)
 
 ![Table 106-4: Consensus-based clinical criteria for evaluating suspected UTI in postacute and long-term care (p. 1706)](hazzard8e_ch106_table-106-4_p1706.webp)
@@ -237,6 +248,11 @@ Diagnosing CAUTI requires catheter exposure, compatible symptoms without another
 | IDSA 2009 (clinical) | Fever, rigors, altered mental status, malaise, flank/pelvic pain, or post-removal symptoms | ≥10³ cfu/mL (catheter or ≤48 hours midstream) |
 | AMDA 2019 (clinical) | Systemic signs/delirium, localizing tenderness, or post-removal urinary symptoms | ≥10⁵ cfu/mL (warns ≥10² cfu/mL possible) |
 | SHEA 2012 (surveillance) | Fever, rigors, hypotension, mental/functional decline with leukocytosis, or local pain/pus | ≥10⁵ cfu/mL (catheter specimen) |
+
+**How to read CAUTI diagnostic guidelines (Table 106-5)**
+
+- **Three mandatory elements:** qualifying catheter (indwelling, suprapubic, intermittent, or removed **≤48 h** — never a surgical drain) + compatible clinical signs without another source + qualifying culture (**≥10³ cfu/mL** IDSA; **≥10⁵ cfu/mL** AMDA/SHEA, though AMDA notes ≥10² possible).
+- **Exam traps:** cloudy or foul-smelling urine and pyuria **never** distinguish CAUTI from colonization (CA-ASB), and any catheter in place **>2 weeks** must be replaced *before* collecting the culture.
 
 ![Table 106-5: Definitions for urinary tract infection in residents with an indwelling catheter (p. 1708)](hazzard8e_ch106_table-106-5_p1708.webp)
 

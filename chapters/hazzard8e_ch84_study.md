@@ -323,6 +323,12 @@ Guidelines stratify CI into mild, moderate, or severe disease (<a href="?chapter
 | **Moderate** | Up to 3 of: male sex, systolic blood pressure **below 90 mm Hg**, heart rate **above 100/min**, pain without bleeding, blood urea nitrogen (BUN) **above 20 mg/dL (7.1 mmol/L)**, hemoglobin **below 12 g/dL (120 g/L)**, lactate dehydrogenase (LDH) **above 350 U/L**, sodium **below 136 mmol/L**, WBC **above 15 × 10⁹/L**, or mucosal ulceration | Volume resuscitation, broad-spectrum antibiotics, surgical consultation |
 | **Severe** | More than 3 moderate criteria, or any of: peritoneal signs, pneumatosis, portal venous gas, gangrene, pancolitis, or isolated right colon ischemia | Emergent surgical consultation, ICU care, hemodynamic support, broad-spectrum antibiotics |
 
+**How to read colon ischemia severity stages (Table 84-13)**
+
+- **Mild:** segmental non-isolated-right colitis with **zero** moderate risk factors → observation and supportive care alone.
+- **Moderate (1–3 risk factors):** SBP <90, HR >100, male sex, pain without bleeding, BUN >20, Hb <12, LDH >350, Na <136, WBC >15, or ulceration → volume resuscitation, broad-spectrum antibiotics, and surgical consult.
+- **Severe (>3 moderate criteria OR any red flag):** peritoneal signs, pneumatosis, portal venous gas, gangrene, pancolitis, or **isolated right colon ischemia** → emergent surgery consult, ICU, and antibiotics (**avoid systemic steroids**, which raise perforation risk).
+
 Core treatment includes bowel rest, cardiac optimization, serial monitoring, and systemic antibiotics for moderate or severe disease. Systemic glucocorticoids offer no proven benefit and increase perforation risk.
 
 <p class="section-sources">Sources: <a href="?chapter=84#p1309">Hazzard p. 1309–1311</a>; ACG Guideline on Colon Ischemia (2015, Table 6).</p>

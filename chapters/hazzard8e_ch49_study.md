@@ -57,6 +57,11 @@ Six consensus definitions from 2010 to 2014 added function to muscle mass. They 
 | Asian Working Group for Sarcopenia (AWGS, 2014) | Muscle mass + strength + performance |
 | Foundation of the National Institutes of Health (FNIH, 2014) | Muscle mass + muscle strength |
 
+**How to read sarcopenia consensus definitions**
+
+- **2010–2014 legacy consensus:** ESPEN, IWGS, and SSCWD pair **muscle mass + physical performance**; EWGSOP (2010) and AWGS (2014) add **muscle strength**; FNIH (2014) pairs **muscle mass + strength**.
+- **Clinical shift:** later function-first frameworks (EWGSOP2) put **low muscle strength first** because strength and gait speed predict disability better than mass alone.
+
 ### Function-first diagnostic frameworks
 
 Muscle-mass estimates lacked uniform cutoffs and correlated weakly with clinical outcomes. Diagnostic uptake therefore lagged and prompted **function-first frameworks**.
@@ -173,6 +178,11 @@ SARC-F scores five tasks from 0 to 2, yielding a 0 to 10 total. A validated posi
 | Climbing 10 steps | Tests going up, not descending |
 | Past-year falls | 4 or more falls score 2 |
 
+**How to read SARC-F (0–10; Table 49-3)**
+
+- **Cutoff:** five tasks scored 0–2 each (total 0–10); **≥4/10** is a positive screen (~95% specificity, low-to-moderate sensitivity).
+- **Item traps:** climbing **10 steps** tests going *up* (not down), chair/bed transfer does **not** test repositioning in bed, and **≥4 past-year falls** scores the maximum 2 points.
+
 Clinical triggers prompt direct strength testing without prior screening. Watch for these warning signs during evaluation:
 
 - Weakness or slowness
@@ -192,6 +202,12 @@ Under EWGSOP2, **muscle strength** is tested first. Leg strength testing require
 | SDOC | Below 35.5 kg / below 20 kg | 0.8 m/s or slower* |
 
 *\*SDOC sets no precise gait-speed cutoff. This value comes from the 2014 FNIH consensus.*
+
+**How to read sarcopenia grip and gait cutoffs (Table 49-4)**
+
+- **Grip strength thresholds (men / women):** **EWGSOP2** <27 / <16 kg; **AWGS** <28 / <18 kg; **SDOC** <35.5 / <20 kg (highest cutoffs).
+- **Gait speed thresholds:** **EWGSOP2** and **FNIH** use **≤0.8 m/s**, while **AWGS** uses **<1.0 m/s**.
+- **Clinical rule:** under EWGSOP2, low grip alone indicates probable sarcopenia — start resistance exercise and nutrition treatment even if mass testing is unavailable.
 
 ![Table 49-4: Cutoff points for low grip strength and reduced gait speed (p. 735)](hazzard8e_ch49_table-49-4_p735.webp)
 
@@ -226,6 +242,11 @@ The SPPB adds three standing balance stances and five chair rises to a 4-m walk.
 | Functional Independence Measure (FIM) | Inpatient rehabilitation disability | Does not screen fall risk |
 | Timed Up and Go (TUG) | Rising, 3-m walk, turn, sit | Usual falls screen >15 s |
 | 6-minute and 400-m walks | Endurance walking alternatives | Used in research or severe grading |
+
+**How to read functional performance tools in sarcopenia**
+
+- **Core cutoffs:** **SPPB <10** signals disability risk (≤8 marks severe sarcopenia in EWGSOP2); **TUG >15 s** flags fall risk (≥20 s severe sarcopenia); even a **0.1 m/s** drop in gait speed is clinically meaningful.
+- **Exam trap:** **Barthel Index** measures basic ADLs (not IADLs) and **FIM** measures inpatient rehabilitation disability (not fall risk).
 
 > Current practice (not the book): EWGSOP2 adds five chair rises >15 s for low strength. Low mass is ASM <20/<15 kg or <7.0/<5.5 kg/m². Severe disease is SPPB ≤8, TUG ≥20 s, or 400-m ≥6 min.
 

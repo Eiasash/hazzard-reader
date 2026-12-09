@@ -79,6 +79,11 @@ A valid decision requires three elements: it must be voluntary, informed, and ma
 | 4. Personal appreciation | Does the patient appreciate that risks and benefits apply personally? |
 | 5. Practical grasp | Does the patient understand the practical implications of each option? |
 
+**How to read the five functional capacity questions (Table 26-4)**
+
+- **Progressive depth (1 → 5):** starts with communicating a choice (1) and giving reasons (2), then verifies logical reasoning from accurate facts (3), personal appreciation of risks/benefits (4), and practical grasp of each option (5).
+- **Clinical & exam rule:** judge capacity for **one decision at one time** during the patient's most lucid period — a choice others dislike is still valid if all five steps hold, and cognitive screens cannot substitute for this assessment.
+
 **Capacity belongs to one decision, at one time.** Judge capacity specifically rather than globally, recognizing that partial capacity with support is possible. Capacity fluctuates with time of day, acute illness, surroundings, people present, and medications. Hold discussions at the most lucid time, and defer non-urgent choices during reversible impairment like uremic confusion.
 
 **Algorithm — functional assessment of decisional capacity (pp. 365–366)**

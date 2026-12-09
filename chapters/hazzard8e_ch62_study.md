@@ -28,6 +28,12 @@ In Hazzard, the **ABCD² score** assigns 1 point for age above 60 years. Present
 | Duration ≥60 minutes / 10–59 minutes | 2 / 1 |
 | Diabetes mellitus | 1 |
 
+**How to read the ABCD² score (0–7)**
+
+- **Decision threshold:** **≥4 points** marks elevated 90-day stroke recurrence risk (~10% overall, peaking in the first 48 hours).
+- **2-point drivers:** unilateral weakness (2 pts) and duration **≥60 min** (2 pts) carry the highest weight, while speech disturbance alone or 10–59 min score 1 pt each (plus 1 pt each for age >60, BP >140/90, diabetes).
+- **Current-practice caveat:** NICE NG128 advises **not** using ABCD² to delay urgent specialist referral, and an acute DWI-MRI lesion defines infarction regardless of symptom resolution.
+
 > Current practice (not the book): Validated ABCD² assigns 1 point each for age ≥60 and pressure ≥140/90 mm Hg. National Institute for Health and Care Excellence (NICE) advises against ABCD² for referral urgency.
 
 ### Arterial and lacunar mechanisms
@@ -43,6 +49,11 @@ Ischemic stroke divides into five etiologic subtypes. Identifying the mechanism 
 | **Cardioembolic** | 20% | Rises to 40% in the oldest old; deficits often peak rapidly in a large arterial territory |
 | **Cryptogenic** | 25% | Requires vessel imaging and ≥24-hour rhythm monitoring before assignment |
 | **Other causes** | 5% | Dissection, vasculitis, thrombophilia, or venous sinus thrombosis |
+
+**How to read ischemic stroke etiologic subtypes**
+
+- **Three main mechanisms (~70%):** **large-artery atherosclerosis** (25%, >50% lumen stenosis), **small-vessel lacunar** (25%, deep noncortical ≤1.5–2 cm), and **cardioembolic** (20% overall, rising to **40% in the oldest old** with rapid peak deficits).
+- **Exclusion rule for cryptogenic (25%):** do not label a stroke cryptogenic until both **vessel imaging** and **≥24-hour rhythm monitoring** are completed.
 
 **Artery-to-artery embolism** occurs when thrombus forms on diseased endothelium and travels downstream. Common embolic sources include:
 
@@ -150,6 +161,11 @@ Apraxia patterns localize to distinct networks. Major clinical subtypes include:
 | **Conduction** | Fluent, good comprehension, poor repetition (phonemic paraphasias) | Arcuate fasciculus |
 | **Global** | Nonfluent, poor comprehension, poor repetition | Entire MCA territory |
 | **Anomic** | Fluent with mild word-finding difficulty | Variable |
+
+**How to read stroke aphasia syndromes**
+
+- **Poor repetition (perisylvian):** **Broca** (nonfluent, good comp, inferior frontal), **Wernicke** (fluent jargon, poor comp, superior temporal), **conduction** (fluent, good comp, arcuate fasciculus), and **global** (all impaired, entire MCA).
+- **Good repetition (watershed/anomic):** **transcortical motor** (anterior watershed), **transcortical sensory** (posterior watershed, echolalia), and **anomic** (fluent with mild word-finding pauses).
 
 Isolated brainstem strokes typically spare cognition and language. Instead, they cause crossed cranial nerve and limb deficits, ipsilateral ataxia, and severe dysphagia.
 
@@ -394,6 +410,11 @@ Initial severity predicts outcome across Garraway's early Functional Independenc
 | Moderate (40–80) | Largest gains; 85% community discharge |
 | Severe (<40) | Slow recovery |
 
+**How to read Garraway early FIM stroke bands**
+
+- **Moderate (FIM 40–80):** achieves the **largest functional gains** with **85% community discharge** — the prime group for intensive organized stroke-unit rehabilitation.
+- **Mild (>80) vs Severe (<40):** mild strokes hit a ceiling effect early; severe strokes (<40) recover slowly (only 10% of moderate-to-severe strokes achieve full recovery by 6 months).
+
 Specialized **stroke units** reduce mortality, dependency, institutionalization, and length of stay. Mobile stroke teams alone do not achieve these gains. Task-specific, intensive, caregiver-supported therapy outperforms neurodevelopmental (Bobath) treatment. Outpatient or early supported discharge starts within 48 hours of acute discharge or 72 hours after inpatient rehabilitation.
 
 **Brunnstrom stages of poststroke motor recovery**
@@ -403,6 +424,12 @@ Specialized **stroke units** reduce mortality, dependency, institutionalization,
 | **Stages 1–2** | Flaccid paralysis without reflexes (1); emerging spasticity and synergies without voluntary movement (2) |
 | **Stages 3–4** | Marked spasticity with voluntary movement in synergies (3); decreasing spasticity, synergies still predominate (4) |
 | **Stages 5–7** | Waning spasticity with movement outside synergies (5); near-normal coordination (6); normal movement (7) |
+
+**How to read Brunnstrom motor recovery stages (1–7)**
+
+- **Stages 1–2 (no voluntary movement):** flaccid areflexia (1) transitions to emerging spasticity and synergies without voluntary control (2).
+- **Stages 3–4 (synergy phase):** voluntary movement appears inside marked spastic synergies (3), then spasticity begins declining while synergies still predominate (4).
+- **Stages 5–7 (voluntary isolation):** movement breaks free of synergies (5) toward near-normal coordination (6) and normal motor control (7).
 
 #### Mobility, upper limb, and spasticity
 
@@ -451,6 +478,11 @@ Post-stroke depression affects **23% to 40%** of survivors and 39% to 52% of car
 | Stroke Aphasic Depression Questionnaire (SAD-Q, aphasia) | >15 |
 | Aphasic Depression Rating Scale (ADRS, aphasia) | >9 |
 
+**How to read poststroke depression screening cutoffs**
+
+- **Verbal patients:** **GDS-30 >11**, **PHQ-9 >10**, or **HADS 8/9 (or 10/11)** signals probable post-stroke depression.
+- **Aphasic patients:** use **SAD-Q >15** or **ADRS >9**; formal screening is mandatory because unassisted clinician detection has only 33%–48% accuracy.
+
 Strong social support predicts 65% higher Barthel scores in severe stroke. Conversely, poor family functioning explains 28% of rehospitalization variance. Under 50% return to work, leisure drops up to 80%, and driving concerns require formal on-road assessment.
 
 ### VasCog-2-WSO Revised Diagnostic Criteria for Vascular Cognitive Impairment and Dementia (2025; not from Hazzard)
@@ -475,6 +507,11 @@ Strong social support predicts 65% higher Barthel scores in severe stroke. Conve
 | **Vascular MCI (vaMCI)** | Concern plus modest deficit in ≥1 domain (**1–2 standard deviations** below norms, 3rd–16th percentile); instrumental ADLs preserved |
 | **Vascular dementia (VaD)** | Concern plus clear deficit in ≥1 domain (**≥2 standard deviations** below norms, <3rd percentile); cognitive deficits alone impair at least instrumental ADLs |
 
+**How to read VasCog-2-WSO Step 1 severity criteria**
+
+- **vaMCI vs VaD split:** **vaMCI** = concern + **1–2 SD** deficit (3rd–16th percentile) in ≥1 of 6 domains with **IADLs preserved**; **VaD** = **≥2 SD** deficit (<3rd percentile) where cognitive deficits alone **impair at least IADLs**.
+- **Next required step:** Step 1 grades severity only — you must still satisfy **Step 2** (clinical + neuroimaging) to confirm a predominantly vascular etiology.
+
 #### Step 2 predominantly vascular etiology: clinical and neuroimaging criteria
 
 **Step 2** establishes a predominantly vascular etiology. It requires meeting both Criterion A (clinical) and Criterion B (neuroimaging).
@@ -486,6 +523,12 @@ Strong social support predicts 65% higher Barthel scores in severe stroke. Conve
 | **A.1 (Stroke-related)** | Abrupt cognitive decline linked to ≥1 stroke persisting **>3 months** (with stroke history or focal signs; covert lesions count) |
 | **A.2 (Subcortical / non-stroke)** | Gradual decline predominantly in **attention/processing speed** or **executive function**; memory shows retrieval rather than storage failure |
 | **B (Neuroimaging; ≥1 of 4)** | Multiple or strategic/extensive infarcts; **≥2 non-brainstem lacunes** (1 if strategic or with extensive white matter hyperintensities); **Fazekas 2–3** confluent white matter hyperintensities (periventricular 3 or deep 2–3); or **≥2 hemorrhages** (or 1 large, lobar, or strategic) |
+
+**How to read VasCog-2-WSO Step 2 etiology criteria**
+
+- **AND rule:** establishing predominantly vascular etiology requires **both** a clinical pattern (**A.1** abrupt post-stroke decline persisting **>3 months**, OR **A.2** gradual subcortical attention/executive slowing with retrieval memory deficit) **AND** neuroimaging (**B**, ≥1 of 4).
+- **Imaging thresholds (Criterion B):** multiple/strategic infarcts, **≥2 non-brainstem lacunes** (1 if strategic/extensive WMH), **Fazekas 2–3** confluent WMH, or **≥2 hemorrhages** (or 1 large/lobar/strategic).
+- **2025 exam traps:** gait/urinary symptoms were dropped as nonspecific, **major depression no longer excludes VCID**, and microbleeds or CAA features alone do not satisfy Criterion B.
 
 Compared with VasCog-1, gait disturbance and urinary frequency were removed as diagnostic criteria because both are too nonspecific. **Major depression** is no longer an exclusion criterion because depression and VCID frequently overlap. Microbleeds, cortical superficial siderosis, and Boston 2.0 CAA features alone are insufficient without Criterion B. The panel also advised against novel MRI, blood, or retinal biomarkers for VCID diagnosis.
 

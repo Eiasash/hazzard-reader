@@ -117,6 +117,11 @@ An abnormal PSA or DRE leads to a transrectal or transperineal ultrasound-guided
 | Grade group 4 | Gleason 8 |
 | Grade group 5 | Gleason 9 to 10 |
 
+**How to read prostate cancer Grade Groups (1–5) and Gleason scores**
+
+- **Indolent vs high-grade ladder:** **Group 1** = Gleason ≤6 (lowest score reported today is 6, never 2–5); **Group 4** = Gleason 8; **Group 5** = Gleason 9–10.
+- **Critical exam split (Gleason 7):** **Group 2 (3 + 4 = 7)** has a much better prognosis than **Group 3 (4 + 3 = 7)** because the **first (primary) pattern** drives prognosis.
+
 <p class="section-sources">Sources: <a href="?chapter=90#p1412">Hazzard p. 1412–1413</a>; Harrison 22e, pp. 696–698.</p>
 
 ## Risk groups, staging and the management pathway
@@ -135,6 +140,12 @@ Risk stratification combines clinical T stage, grade group, PSA, and biopsy core
 | Unfavorable intermediate | 2–3 intermediate factors, grade group 3, or ≥ 50% positive cores | Pelvic/abdominal imaging; bone scan if T2 and PSA > 10 ng/mL |
 | High | T3a, grade group 4–5, or PSA > 20 ng/mL | Bone scan and pelvic/abdominal imaging |
 | Very high | T3b–T4, primary Gleason pattern 5, or > 4 cores with grade group 4–5 | Bone scan and pelvic/abdominal imaging |
+
+**How to read prostate cancer risk groups (Table 90-2)**
+
+- **Very low / Low (Grade Group 1, PSA <10, T1–T2a):** no staging imaging needed (very low further requires T1c, <3 positive cores ≤50%, PSA density <0.15).
+- **Favorable vs Unfavorable intermediate:** favorable has **1** intermediate factor (T2b–T2c, GG 2, or PSA 10–20) with **<50%** positive cores; **2–3 factors**, **GG 3 (4+3)**, or **≥50% positive cores** pushes into unfavorable intermediate.
+- **High / Very high & imaging update:** T3a, GG 4–5, or PSA >20 defines high risk (T3b–T4, primary Gleason 5, or >4 GG 4–5 cores = very high); current practice omits routine CT/bone scan in low/intermediate risk and uses **PSMA PET/CT** for **GG ≥3**.
 
 > Current practice (not the book): Omit routine CT and bone scans in asymptomatic low- or intermediate-risk disease. Use PSMA PET/CT as state-of-the-art staging for grade group 3 or higher.
 

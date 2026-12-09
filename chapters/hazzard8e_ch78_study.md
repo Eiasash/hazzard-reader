@@ -140,6 +140,12 @@ Because procedural benefit accrues over years, candidates require **>5 years** (
 | ≥70% (70%–99%) | Symptomatic | Revascularize at experienced centers if life expectancy >5 years |
 | >70% to 80% | Asymptomatic | Consider CEA if life expectancy >5 years and center risk is low |
 
+**How to read carotid stenosis management thresholds**
+
+- **<50% stenosis:** medical therapy alone whether symptomatic or asymptomatic.
+- **Symptomatic ≥70% (and selected 50%–69%):** revascularize (CEA gold standard) at experienced low-risk centers if life expectancy is **>5 years**.
+- **Asymptomatic >70%–80%:** consider CEA only if life expectancy is **>5 years** and perioperative risk is low; reserve CAS for neck radiation, prior neck surgery, vocal cord injury, or high cardiac risk.
+
 **Algorithm — carotid stenosis candidate selection (p. 1213)**
 
 ```flow
@@ -206,6 +212,11 @@ AAAs grow an average of 0.1 to 0.4 cm/year under Society for Vascular Surgery (S
 | 4.0 to 4.9 cm | Every 12 months (1 year) |
 | 5.0 to 5.4 cm | Every 6 months |
 
+**How to read AAA surveillance intervals**
+
+- **Shortening schedule:** **3.0–3.9 cm** → every **3 years**; **4.0–4.9 cm** → every **12 months**; **5.0–5.4 cm** → every **6 months**.
+- **Immediate override:** **any new symptoms** possibly linked to the AAA mandate urgent repeat imaging regardless of the scheduled interval; elective repair triggers at **>5.5 cm (men)**, **>5.0 cm (women)**, or growth **>0.5 cm/6 mo (≥1.0 cm/yr)**.
+
 Medical therapy targets smoking cessation, blood pressure (**<130/<80 mm Hg**), lipids, and diabetes, adding antiplatelets and statins when indicated. Exercise and transient blood pressure spikes do not cause rupture. Encourage aerobic activities like walking, jogging, cycling, and swimming. Neither beta-blockers nor doxycycline slows small-AAA growth or prevents rupture.
 
 **Maximum AAA diameter** governs rupture risk and repair timing. Hazzard advises elective repair in good-risk candidates at >5.5 cm in men or >5.0 cm in women. Rapid growth >0.50 cm in 6 months (or ≥1.0 cm/year) also warrants repair. Elective repair mortality is ~1% to 2% for endovascular or open surgery, versus 45% to 50% for ruptured AAA.
@@ -219,6 +230,11 @@ Medical therapy targets smoking cessation, blood pressure (**<130/<80 mm Hg**), 
 | 5.0 to 5.9 cm | 1% to 11% |
 | 6.0 to 6.9 cm | 11% to 22% |
 | ≥7.0 cm | 30% |
+
+**How to read AAA yearly rupture risk by diameter**
+
+- **Low risk (<5.0 cm):** annual rupture risk stays **0%–0.5%** (<4.0 cm) and **0.5%–1.5%** (4.0–4.9 cm), below elective repair risk (~1%–2%).
+- **Inflection & high risk (≥5.0 cm):** risk jumps to **1%–11%** at 5.0–5.9 cm, **11%–22%** at 6.0–6.9 cm, and **30%/year** at **≥7.0 cm** (ruptured AAA mortality is 45%–50%).
 
 ```chart
 type: bar

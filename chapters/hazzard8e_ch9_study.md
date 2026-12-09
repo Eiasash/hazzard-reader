@@ -53,6 +53,12 @@ Altered alertness usually reflects an underlying, treatable medical illness and 
 | **Stupor** | Requires vigorous stimulation; responds with yes/no answers, groans, or grimaces |
 | **Coma** | Unresponsive to external stimuli; reflects bilateral hemispheric or brainstem dysfunction |
 
+**How to read levels of arousal**
+
+- **Lethargy vs obtundation:** both are drowsy when unstimulated, but lethargic patients stay attentive during questioning whereas obtunded patients drift off without ongoing stimulation.
+- **Stupor vs coma:** stupor needs vigorous stimulation for minimal responses (yes/no, groans, grimaces); coma is unresponsive and signals bilateral hemispheric or brainstem dysfunction.
+- **Clinical rule:** reduced alertness is never normal aging — always hunt treatable systemic illness, intracranial pathology, or medication toxicity.
+
 Hypoarousal in older adults stems from systemic illness, intracranial pathology, or medication effects. Polypharmacy and drug interactions frequently impair consciousness. Common causes include:
 
 - Systemic infection or cardiopulmonary insufficiency
@@ -148,6 +154,12 @@ Fluent aphasias show normal or excessive output, preserved melody, low informati
 | **Pure anomia** | Fluent / Normal / Normal (poor naming) | Angular or supramarginal gyrus (associated with Gerstmann syndrome) |
 | **Thalamic** | Nonfluent / Impaired / Normal (poor naming) | Dorsomedial or ventral anterior thalamus |
 
+**How to read aphasia syndromes (Table 9-4)**
+
+- **Step 1 — Check repetition:** impaired repetition maps to perisylvian lesions (**Broca, Wernicke, conduction, global**); intact repetition maps to **transcortical**, **pure anomia**, or **thalamic** aphasias.
+- **Step 2 — Split by fluency and comprehension:** nonfluent + good comprehension = Broca (or transcortical motor if repetition is intact); fluent + poor comprehension = Wernicke (or transcortical sensory if repetition is intact); fluent + good comprehension + poor repetition = conduction.
+- **Exam trap:** a nonfluent patient who repeats sentences accurately has **transcortical motor** aphasia (watershed/SMA), not Broca aphasia.
+
 **Algorithm — bedside localization of major aphasia syndromes (p. 138)**
 
 ```flow
@@ -235,6 +247,12 @@ Hazzard's chapter lists no performance screens, though <a href="?chapter=8#book-
 | **Mini-Cog** | 2–4 min | Three-word recall plus clock drawing; minimal language or education bias |
 | **Montreal Cognitive Assessment (MoCA)** | 10–15 min | Detects mild cognitive impairment; education bias at ≤12 school years |
 | **Mini-Mental State Examination (MMSE)** | 7–10 min | Subject to age, education, language, and ceiling biases |
+
+**How to read Mini-Cog, MoCA, and MMSE**
+
+- **Mini-Cog (2–4 min):** fastest screen with minimal language or education bias.
+- **MoCA (10–15 min):** preferred for detecting mild cognitive impairment; normal is ≥26/30 (18–25 mild impairment; add +1 point for ≤12 school years).
+- **MMSE (7–10 min):** prone to age, education, language, and ceiling biases, so a normal MMSE can miss early impairment in highly educated adults.
 
 > Current practice (not the book): A MoCA score ≥26/30 is normal (18–25 mild impairment; +1 point if ≤12 school years). For noticed cognitive decline, the Israeli Ministry of Health advises starting evaluation with the family physician.
 
@@ -401,6 +419,12 @@ Grade **muscle strength** from 0 to 5. Check carefully for gravity movement and 
 | **3/5** | Movement against gravity, but not against resistance |
 | **4/5** | Movement against partial resistance (often split into 4-, 4, and 4+) |
 | **5/5** | Normal, full strength |
+
+**How to read muscle strength grades (0/5–5/5)**
+
+- **0/5–2/5 (below gravity):** 0 = no contraction, 1 = visible/palpable flicker only, 2 = active movement only when gravity is eliminated.
+- **3/5 (the gravity line):** moves full range against gravity, but collapses against any added resistance.
+- **4/5–5/5 (against resistance):** 4 = overcomes partial resistance (4−/4/4+); 5 = full normal strength. Always check flicker and gravity-eliminated motion before calling paralysis, and localize proximal (myopathy) vs distal (neuropathy).
 
 The **Hoover test** is the most useful bedside sign of functional weakness or malingering. Voluntary hip extension appears weak, yet the weak heel presses down when the opposite hip flexes against resistance.
 
