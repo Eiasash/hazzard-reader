@@ -1,5 +1,31 @@
 /* The reader and search builder render the same canonical chapter files. */
 window.HazzardChapterContent=(()=>{
+// Prose decorators create HTML controls. Vector graphics, formulas and their
+// source blocks own their own text and must never receive those controls.
+const nonProse='svg,math,pre,code,script,style,textarea,template';
+function isProseNode(node){
+  const el=node?.nodeType===1?node:node?.parentElement;
+  return el?.namespaceURI==='http://www.w3.org/1999/xhtml'&&!el.closest(nonProse);
+}
+function isProseRange(range){
+  if(!isProseNode(range.startContainer)||!isProseNode(range.endContainer))return false;
+  const ancestor=range.commonAncestorContainer;
+  if(ancestor.nodeType!==1)return true;
+  return !Array.from(ancestor.querySelectorAll(nonProse)).some(el=>range.intersectsNode(el));
+}
+function proseWalker(root,filter){
+  const eligible=root.nodeType===Node.DOCUMENT_FRAGMENT_NODE||root.nodeType===Node.DOCUMENT_NODE||isProseNode(root);
+  return document.createTreeWalker(root,NodeFilter.SHOW_ELEMENT|NodeFilter.SHOW_TEXT,{
+    acceptNode(node){
+      if(!eligible)return NodeFilter.FILTER_REJECT;
+      if(node.nodeType===1){
+        return node.namespaceURI==='http://www.w3.org/1999/xhtml'&&!node.matches(nonProse)?NodeFilter.FILTER_SKIP:NodeFilter.FILTER_REJECT;
+      }
+      return filter?filter.acceptNode(node):NodeFilter.FILTER_ACCEPT;
+    }
+  });
+}
+
 function renderMarkdown(mdText,chapter,imageSizes={}){
   // marked v12 mis-pairs some **bold** runs (e.g. "cm²**, … **>"), leaving literal ** on screen. Pre-convert simple one-line bold.
   mdText=mdText.replace(/(?<![\\*])\*\*(?![\s*])([^*\n]*?\S)(?<![\\*])\*\*(?!\*)/g,'<strong>$1</strong>');
@@ -65,10 +91,10 @@ function applyLayout(article,layout){
   if(!layout)return;
   const at=path=>path.reduce((node,index)=>node?.childNodes[index],article);
   const runs=layout.runs.map(([path,key,markup])=>[at(path),key,markup]);
-  for(const [path,tag] of layout.dir){const el=at(path);if(el?.tagName===tag){el.dir='rtl';el.lang='he';}}
+  for(const [path,tag] of layout.dir){const el=at(path);if(el?.tagName===tag&&isProseNode(el)){el.dir='rtl';el.lang='he';}}
   const fragment=document.createElement('template');
   for(const [node,key,markup] of runs){
-    if(node?.nodeType!==Node.TEXT_NODE||textKey(node.data)!==key)continue;
+    if(node?.nodeType!==Node.TEXT_NODE||!isProseNode(node)||textKey(node.data)!==key)continue;
     fragment.innerHTML=markup;
     // The enclosing parentheses of a Latin-only phrase read with that phrase.
     for(const run of fragment.content.querySelectorAll('[data-bidi-edge="both"]')){
@@ -81,6 +107,7 @@ function applyLayout(article,layout){
 }
 // Isolate the Hebrew label with its number, including when a link supplies the number.
 function formatHebrewReferences(block){
+  if(!isProseNode(block))return;
   const number=String.raw`(?:(?<![A-Za-z\u05d0-\u05ea\d])[+−])?\d+(?:,\d{3})*(?:[./]\d+(?:,\d{3})*)*[%‰]?(?:[–—־-]\d+(?:,\d{3})*(?:[./]\d+(?:,\d{3})*)*[%‰]?)*\+?`;
   const label=String.raw`(?:סעיפ(?:ים|י)?|סעיף|נוהל|חוזר|עמוד(?:ים)?|עמ[׳']|מיום|פרק)`;
   const subclause=String.raw`\((?:\d+|[א-ת]{1,3})\)`;
@@ -104,9 +131,10 @@ function formatHebrewReferences(block){
       while(node.parentNode!==block&&node===(edge==='start'?node.parentNode.firstChild:node.parentNode.lastChild))node=node.parentNode;
       if(edge==='start')range.setStartBefore(node);else range.setEndAfter(node);
     }
+    if(!isProseRange(range))continue;
     const group=document.createElement('bdi');group.dir='rtl';group.lang='he';group.className='he-locator';
     group.append(range.extractContents());range.insertNode(group);
-    const nums=document.createTreeWalker(group,NodeFilter.SHOW_TEXT),nodes=[];
+    const nums=proseWalker(group),nodes=[];
     while(nums.nextNode())if(!nums.currentNode.parentElement.closest('bdi[dir=ltr],[data-bidi-edge=both]'))nodes.push(nums.currentNode);
     for(const node of nodes){
       const frag=document.createDocumentFragment();let last=0;
@@ -120,7 +148,7 @@ function formatHebrewReferences(block){
   const sub=String.raw`\((?:\d+|[א-ת]{1,3})\)`;
   const sec=String.raw`\d+[א-ת]{0,3}(?:`+sub+String.raw`)*`;
   const secPattern=new RegExp(String.raw`\u00a7{1,2}[ \t]*`+sec+String.raw`(?:[ \t]*[,/–—-][ \t]*(?:`+sec+String.raw`|`+sub+String.raw`))*|\b\d{1,2}\.\d{1,2}\.\d{2,4}\b|\b(?<!\d,)[a-zA-Z0-9-]+(?:,\d{3})*(?:\.[a-zA-Z0-9-]+)+\b`,'gu');
-  const tw=document.createTreeWalker(block,NodeFilter.SHOW_TEXT),secNodes=[];
+  const tw=proseWalker(block),secNodes=[];
   while(tw.nextNode()){
     const n=tw.currentNode;
     if(!n.parentElement.closest('bdi[dir=ltr],[data-bidi-edge=both],script,style')&&/[\u00a7.]/.test(n.data))secNodes.push(n);
@@ -188,7 +216,7 @@ function formatReadEndMatter(copy,chapter){
       const displayKeys=[];
       for(const li of options){
         li.lang=lang;li.dir=dir;
-        const walker=document.createTreeWalker(li,NodeFilter.SHOW_TEXT);
+        const walker=proseWalker(li);
         const texts=[];while(walker.nextNode())texts.push(walker.currentNode);
         const prefix=texts.find(t=>/^\s*[א-דA-D][.)]/u.test(t.data));
         if(!prefix)continue;
@@ -310,7 +338,7 @@ function presentHeadingCase(copy,chapter){
   if(!/^\d+$/.test(chapter))return;
   for(const heading of copy.querySelectorAll('h2,h3,h4,h5,h6,th')){
     if(heading.closest('[data-reader-metadata]'))continue;
-    const walker=document.createTreeWalker(heading,NodeFilter.SHOW_TEXT);
+    const walker=proseWalker(heading);
     const nodes=[];while(walker.nextNode()){const n=walker.currentNode;if(!n.parentElement.closest('[data-reader-metadata]'))nodes.push(n);}
     const original=nodes.map(n=>n.data).join(''),shown=heading.tagName==='TH'?(tableHeadingLabels.get(original)||original):headingLabel(original,chapter);
     if(shown===original)continue;
@@ -382,7 +410,7 @@ function presentChapter(copy,chapter,title,options={}){
   const base=/^(?:\d+|law)s$/.test(chapter)?chapter.slice(0,-1):chapter,nativeLaw=base==='law'||base==='articles';
   const original=h1.textContent.trim(),prefix=original.match(/^.*?\bChapter\s+\d+(?:\s+Study)?\s*[:–—-]\s*/i)?.[0]||'';
   if(prefix){
-    let left=prefix.length;const walk=document.createTreeWalker(h1,NodeFilter.SHOW_TEXT),pieces=[];
+    let left=prefix.length;const walk=proseWalker(h1),pieces=[];
     while(walk.nextNode()&&left>0){const n=walk.currentNode,len=Math.min(left,n.length);pieces.push([n,len]);left-=len;}
     for(const [n,len] of pieces){if(len<n.length)n.splitText(len);const span=document.createElement('span');span.className='book-heading-prefix';n.before(span);span.append(n);}
   }
@@ -460,7 +488,7 @@ const CITE_TOKEN=/(?:\b(?:pp?\.|Tables?|Fig(?:ure)?s?\.?|Box(?:es)?|ch\.|Rec\.|s
 function glueCiteTokens(group){
   if(group.textContent.length<=32)return;
   group.classList.add('cite-wrap');
-  const walker=document.createTreeWalker(group,NodeFilter.SHOW_TEXT),nodes=[];
+  const walker=proseWalker(group),nodes=[];
   while(walker.nextNode())nodes.push(walker.currentNode);
   for(const node of nodes){
     let at=0;const frag=document.createDocumentFragment();
@@ -488,7 +516,7 @@ function sizeStudyCitations(block,inNested,skip){
   let full='';
   while(walker.nextNode()){
     const node=walker.currentNode;
-    if(inNested(node)||node.parentElement.closest(skip+',summary,button,script,style,cite,.study-source-cite,.inline-cite-group')){
+    if(!isProseNode(node)||inNested(node)||node.parentElement.closest(skip+',summary,button,script,style,cite,.study-source-cite,.inline-cite-group')){
       full+='\u0000';continue;
     }
     segments.push({node,offset:full.length});full+=node.data;
@@ -518,14 +546,14 @@ function wrapInlineCitations(root,opts={}){
   const blockSel='p,li,td,th,dd,dt,blockquote,figcaption,details.study-self-check,.mcq-option-rationale,.mcq-explanation-text,.provenance-ref,#flashcardBack,h2,h3,h4';
   const glueWords=/\b(?:pp?|pages?|printed|tables?|figs?\.?|figures?|box(?:es)?|ch(?:ap(?:ter)?)?\.?|sec(?:tion)?s?\.?|see|also|and|or|to|from|in|of|on|the|for|hazzard|8e|book|note|image|source|excerpt|vs\.?|companion|pdf|rec|recs|items?|review|correspondence|compare|correction)\b/giu;
   const heGlue=/(?:עמודים|עמוד|עמ|סעיפים|סעיף|חוזרים|חוזר|נוהל|נהלים|חוק|לוחות|לוח|פרק|פרקים|נספח|מיום|שנתון|אינפוגרפיקה|וראה|ראה)/gu;
-  const isInlineLink=a=>a.matches('a[href]:not([data-standalone-link],[role=button],.study-abbr):not(:has(img))')&&!a.closest(skipBlock+',.inline-cite-group');
+  const isInlineLink=a=>isProseNode(a)&&a.matches('a[href]:not([data-standalone-link],[role=button],.study-abbr):not(:has(img))')&&!a.closest(skipBlock+',.inline-cite-group');
   const nestedBlockSel='p,li,td,th,dd,dt,blockquote,figcaption,details,ul,ol,table,.note';
   const hasDirectContent=el=>[...el.childNodes].some(n=>n.nodeType===3?n.data.trim():n.nodeType===1&&!n.matches(nestedBlockSel+',script,style,cite,'+skipBlock));
   const blocks=[];
-  if(root.nodeType===1&&root.matches?.(blockSel)&&!root.closest(skipBlock)&&(!root.querySelector('p,li,td,th,dd,dt,blockquote,figcaption')||hasDirectContent(root)))blocks.push(root);
+  if(isProseNode(root)&&root.matches?.(blockSel)&&!root.closest(skipBlock)&&(!root.querySelector('p,li,td,th,dd,dt,blockquote,figcaption')||hasDirectContent(root)))blocks.push(root);
   if(root.querySelectorAll){
     for(const el of root.querySelectorAll(blockSel)){
-      if(!el.closest(skipBlock)&&(!el.querySelector('p,li,td,th,dd,dt,blockquote,figcaption')||hasDirectContent(el)))blocks.push(el);
+      if(isProseNode(el)&&!el.closest(skipBlock)&&(!el.querySelector('p,li,td,th,dd,dt,blockquote,figcaption')||hasDirectContent(el)))blocks.push(el);
     }
   }
   for(const block of blocks){
@@ -538,7 +566,7 @@ function wrapInlineCitations(root,opts={}){
     const segs=[];let full='';
     while(walker.nextNode()){
       const n=walker.currentNode;
-      if(inNested(n)||n.parentElement?.closest('.inline-cite-group,script,style,cite,'+skipBlock))continue;
+      if(!isProseNode(n)||inNested(n)||n.parentElement?.closest('.inline-cite-group,script,style,cite,'+skipBlock)){full+='\u0000';continue;}
       segs.push({node:n,start:full.length,end:full.length+n.data.length});
       full+=n.data;
     }
@@ -550,6 +578,7 @@ function wrapInlineCitations(root,opts={}){
     // Collect balanced (...) and [...] pairs inside this block (innermost-first so nested citations wrap cleanly).
     const pairs=[];const pStack=[],bStack=[];
     for(let i=0;i<full.length;i++){
+      if(full[i]==='\u0000'){pStack.length=0;bStack.length=0;continue;}
       if(full[i]==='(')pStack.push(i);
       else if(full[i]===')'&&pStack.length)pairs.push([pStack.pop(),i]);
       else if(full[i]==='[')bStack.push(i);
@@ -565,6 +594,7 @@ function wrapInlineCitations(root,opts={}){
       const range=document.createRange();
       try{range.setStart(st[0],st[1]);range.setEnd(en[0],en[1]+1);}catch{continue;}
       // Must contain at least one inline citation link, and share safe non-heading ancestors.
+      if(!isProseRange(range))continue;
       const frag=range.cloneContents();
       const innerLinks=[...frag.querySelectorAll('a[href]')].filter(a=>!a.classList.contains('study-abbr')&&!a.hasAttribute('data-standalone-link')&&a.getAttribute('role')!=='button'&&!a.querySelector('img'));
       if(!innerLinks.length&&!(plain&&PLAIN_LOCATOR.test(frag.textContent)))continue;
@@ -585,5 +615,5 @@ function wrapInlineCitations(root,opts={}){
     }
   }
 }
-return {formatHebrewReferences,renderMarkdown,smoothPageMarkers,searchText,searchBlocks,textKey,applyLayout,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations};
+return {isProseNode,isProseRange,proseWalker,formatHebrewReferences,renderMarkdown,smoothPageMarkers,searchText,searchBlocks,textKey,applyLayout,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations};
 })();

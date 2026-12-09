@@ -18,16 +18,17 @@ window.HazzardLawCards = (() => {
     bdi.append(text.slice(at));
   }
   function isolateLocators(root,pattern=locators){
+    if(!HazzardChapterContent.isProseNode(root))return;
     for(const run of root.querySelectorAll('[data-bidi-edge="both"]')){
+      if(!HazzardChapterContent.isProseNode(run))continue;
       const value=run.textContent.trim();
       if(/^[([]?§{1,2}\s*\d/.test(value)){
         run.classList.add('legal-citation');run.dir='ltr';
       }
     }
-    const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),nodes=[],subNodes=[];
+    const walker=HazzardChapterContent.proseWalker(root),nodes=[],subNodes=[];
     while(walker.nextNode()){
       const n=walker.currentNode,p=n.parentElement;
-      if(!p||p.closest('script,style,textarea'))continue;
       const inLtr=p.closest('bdi[dir="ltr"],[data-bidi-edge="both"]');
       if(inLtr){
         if(!p.closest('bdi[dir="rtl"]')&&/[\u05d0-\u05ea]/u.test(n.data)&&inLtr.textContent.includes('\u00a7'))subNodes.push(n);

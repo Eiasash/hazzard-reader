@@ -77,7 +77,7 @@ window.HazzardMemoryAids = (() => {
     else window.HazzardLoadScript?.('js/law-cards.js').then(() => { if (el.isConnected) window.HazzardLawCards?.isolateLocators?.(el); }).catch(() => {});
     window.HazzardChapterContent?.formatHebrewReferences?.(el);
     if (!isRtl) return;
-    const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+    const walker = HazzardChapterContent.proseWalker(el);
     const nodes = [];
     while (walker.nextNode()) {
       const n = walker.currentNode;
