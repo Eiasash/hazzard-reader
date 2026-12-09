@@ -2884,7 +2884,22 @@ function queueNotebookPreviews(){
       }
       return text.slice(0,low?ends[low-1]:0).replace(/…$/u,'')+'…';
     });
+    // Appending the ellipsis can move its whole word onto the next line.
+    // Check the visible result and back up to the preceding word when it does.
     pending.forEach(([el],i)=>{el.textContent=fitted[i]});
+    const clipped=pending.filter(([el])=>{
+      range.selectNodeContents(el);
+      const bottom=el.getBoundingClientRect().bottom;
+      return [...range.getClientRects()].some(r=>r.bottom>bottom+1);
+    });
+    for(const [el] of clipped){
+      let preview=el.textContent.replace(/…$/u,'');
+      do{
+        preview=preview.replace(/\s*\S+$/u,'');
+        el.textContent=preview+'…';
+        range.selectNodeContents(el);
+      }while(preview&&[...range.getClientRects()].some(r=>r.bottom>el.getBoundingClientRect().bottom+1));
+    }
   });
 }
 new ResizeObserver(queueNotebookPreviews).observe(notebookPane);
