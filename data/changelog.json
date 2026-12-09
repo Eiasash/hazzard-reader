@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v567",
+      "date": "2026-12-09",
+      "changes": [
+        "Standardized page citations to (p. 935) and (pp. 935–936) across all graded flashcards, Study recall answers, and Key numbers sections.",
+        "Explicitly labeled 30 calculated or metric/SI-converted values across 19 Key numbers tables (including Pressure Injuries 60-kg protein range and wound-lavage pressure) as calculated so readers know not to search for them verbatim on the book page."
+      ]
+    },
+    {
       "version": "v565",
       "date": "2026-12-09",
       "changes": [

@@ -398,7 +398,7 @@ Hematopoietic stem cell transplant (prospective) | 68% | p. 1730
 | :--- | :--- | :--- |
 | 800 mg 5×/day × 7 d | Oral acyclovir for immunocompetent or ophthalmic zoster | 2023 |
 | ≤72 h | Antiviral start window (exceptions: ophthalmic zoster, new vesicles) | 2023 |
-| 10 mg/kg IV q8h × 7–10 d | IV acyclovir for severe immunocompromise/disseminated (700 mg at 70 kg) | 2022 |
+| 10 mg/kg IV q8h × 7–10 d | IV acyclovir for severe immunocompromise/disseminated (≈ 700 mg for 70 kg, calculated) | 2022 |
 | ≥90 days | Pain duration after rash onset defining postherpetic neuralgia (PHN) | 2021 |
 | 2 doses, 2–6 mo apart | Recombinant zoster vaccine (RZV) schedule from age ≥50 yr | 2020 |
 | Age 13–65 yr | Routine one-time HIV screening (test any age if indicator condition) | — |
@@ -417,7 +417,7 @@ Hematopoietic stem cell transplant (prospective) | 68% | p. 1730
 | 24 h / 7–10 d / 2–4 wk | Zoster rash course: vesicles appear / crust / heal | — |
 | 10–14 / 1000/yr | Zoster incidence above age 65 (30% lifetime; 50% by 85) | — |
 
-<p class="section-sources">Sources: <a href="?chapter=107#p1719">Hazzard p. 1719–1730</a></p>
+<p class="section-sources">Sources: <a href="?chapter=107#p1719">Hazzard pp. 1719–1730</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-20ec42c28a8afefb8a0ba9b1,mcq-ac1abd6998b64fa59be16762,mcq-c6b00b5d138b700320dd560b,mcq-b12477251a8488577c30c601,mcq-e2f476b23df1d76c68961d12,mcq-d99b606239fb4820b0b484db">Asked 6x · 2026, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
@@ -437,121 +437,121 @@ Hematopoietic stem cell transplant (prospective) | 68% | p. 1730
 
 <details class="study-self-check" data-check-key="107s:1"><summary>Why might HIV diagnosis be delayed in an older person?</summary>
 
-<strong>Nonspecific symptoms and underestimated risk</strong> delay diagnosis, because clinicians rarely suspect HIV in older adults who assume routine blood tests check it. (p1719–1720)
+<strong>Nonspecific symptoms and underestimated risk</strong> delay diagnosis, because clinicians rarely suspect HIV in older adults who assume routine blood tests check it. (pp. 1719–1720)
 
 </details>
 
 <details class="study-self-check" data-check-key="107s:2"><summary>What findings can prompt diagnostic HIV testing independent of routine screening age?</summary>
 
-<strong>Unexplained cytopenias, transaminitis, hyperproteinemia, or AIDS-associated conditions</strong> prompt testing; neuropathy, oral candidiasis, zoster, recurrent pneumonia, wasting, or cognitive decline suggests unrecognized HIV. (p1720)
+<strong>Unexplained cytopenias, transaminitis, hyperproteinemia, or AIDS-associated conditions</strong> prompt testing; neuropathy, oral candidiasis, zoster, recurrent pneumonia, wasting, or cognitive decline suggests unrecognized HIV. (p. 1720)
 
 </details>
 
 <details class="study-self-check" data-check-key="107s:3"><summary>Should treatment wait for CD4 decline in newly diagnosed HIV?</summary>
 
-<strong>No; start ART promptly regardless of CD4+ count</strong>, because keeping counts above 500 cells/µL improves prognosis and older adults recover CD4 slowly. (p1720–1721)
+<strong>No; start ART promptly regardless of CD4+ count</strong>, because keeping counts above 500 cells/µL improves prognosis and older adults recover CD4 slowly. (pp. 1720–1721)
 
 </details>
 
 <details class="study-self-check" data-check-key="107s:4"><summary>What factors influence ART selection in an older adult?</summary>
 
-<strong>Resistance genotype, comorbidities, organ injury, comedications, toxicity, cost, and preference</strong> guide selection with an HIV specialist to ensure safe, durable viral suppression. (p1721)
+<strong>Resistance genotype, comorbidities, organ injury, comedications, toxicity, cost, and preference</strong> guide selection with an HIV specialist to ensure safe, durable viral suppression. (p. 1721)
 
 </details>
 
 <details class="study-self-check" data-check-key="107s:5"><summary>How do accelerated and accentuated comorbidity differ?</summary>
 
-<strong>Accelerated means earlier onset; accentuated means higher prevalence</strong>; accelerated prompts earlier bone, frailty, and cancer screening, whereas accentuated requires heightened cardiovascular monitoring. (p1721)
+<strong>Accelerated means earlier onset; accentuated means higher prevalence</strong>; accelerated prompts earlier bone, frailty, and cancer screening, whereas accentuated requires heightened cardiovascular monitoring. (p. 1721)
 
 </details>
 
 <details class="study-self-check" data-check-key="107s:6"><summary>What causes shingles decades after chickenpox?</summary>
 
-<strong>Reactivation of latent varicella-zoster virus in sensory or cranial ganglia</strong> causes shingles, driven mainly by advancing age and declining cellular immunity. (p1724–1725)
+<strong>Reactivation of latent varicella-zoster virus in sensory or cranial ganglia</strong> causes shingles, driven mainly by advancing age and declining cellular immunity. (pp. 1724–1725)
 
 </details>
 
 <details class="study-self-check" data-check-key="107s:7"><summary>Which autoimmune disease is explicitly listed among zoster risk conditions?</summary>
 
-<strong>Systemic lupus erythematosus</strong> is explicitly listed, because disease-related and treatment-induced cellular immune dysfunction increases VZV reactivation alongside HIV, lymphoma, leukemia, and transplants. (p1725)
+<strong>Systemic lupus erythematosus</strong> is explicitly listed, because disease-related and treatment-induced cellular immune dysfunction increases VZV reactivation alongside HIV, lymphoma, leukemia, and transplants. (p. 1725)
 
 </details>
 
 <details class="study-self-check" data-check-key="107s:8"><summary>How can zoster mimic a noncutaneous disease?</summary>
 
-<strong>Prodromal dermatomal pain precedes the rash by days</strong> (or never erupts in zoster sine herpete), mimicking visceral, cardiac, renal, spinal, or ocular emergencies. (p1726)
+<strong>Prodromal dermatomal pain precedes the rash by days</strong> (or never erupts in zoster sine herpete), mimicking visceral, cardiac, renal, spinal, or ocular emergencies. (p. 1726)
 
 </details>
 
 <details class="study-self-check" data-check-key="107s:9"><summary>When might the clinical appearance alone be insufficient?</summary>
 
-<strong>For HSV confusion, organ involvement, or atypical immunocompromised rashes</strong>, vesicle-fluid PCR is preferred because clinical appearance alone cannot reliably confirm VZV. (p1727)
+<strong>For HSV confusion, organ involvement, or atypical immunocompromised rashes</strong>, vesicle-fluid PCR is preferred because clinical appearance alone cannot reliably confirm VZV. (p. 1727)
 
 </details>
 
 <details class="study-self-check" data-check-key="107s:10"><summary>What defines postherpetic neuralgia in this chapter?</summary>
 
-<strong>Pain persisting 90 or more days after rash onset</strong> defines postherpetic neuralgia, distinguishing chronic neuropathic pain from acute zoster neuritis. (p1725)
+<strong>Pain persisting 90 or more days after rash onset</strong> defines postherpetic neuralgia, distinguishing chronic neuropathic pain from acute zoster neuritis. (p. 1725)
 
 </details>
 
 <details class="study-self-check" data-check-key="107s:11"><summary>What should prompt ophthalmology involvement?</summary>
 
-<strong>Ocular symptoms (eye pain, blurred vision) with forehead/facial zoster</strong> require ophthalmology, because corneal and intraocular inflammation threatens sight and untreated cases risk blindness. (p1726–1728)
+<strong>Ocular symptoms (eye pain, blurred vision) with forehead/facial zoster</strong> require ophthalmology, because corneal and intraocular inflammation threatens sight and untreated cases risk blindness. (pp. 1726–1728)
 
 </details>
 
 <details class="study-self-check" data-check-key="107s:12"><summary>Can ocular involvement still warrant antiviral treatment after three days?</summary>
 
-<strong>Yes, ophthalmic zoster warrants antivirals beyond 72 hours</strong>, as does ongoing new vesicle formation, to halt viral replication and prevent ocular damage. (p1727)
+<strong>Yes, ophthalmic zoster warrants antivirals beyond 72 hours</strong>, as does ongoing new vesicle formation, to halt viral replication and prevent ocular damage. (p. 1727)
 
 </details>
 
 <details class="study-self-check" data-check-key="107s:13"><summary>What acyclovir regimen is listed for immunocompetent adults with cranial nerve involvement?</summary>
 
-<strong>Oral acyclovir 800 mg five times daily for 7 days</strong> (renal-adjusted); valacyclovir 1 g or famciclovir 500 mg every 8 hours offers simpler dosing. (p1727)
+<strong>Oral acyclovir 800 mg five times daily for 7 days</strong> (renal-adjusted); valacyclovir 1 g or famciclovir 500 mg every 8 hours offers simpler dosing. (p. 1727)
 
 </details>
 
 <details class="study-self-check" data-check-key="107s:14"><summary>Why avoid routine corticosteroids for zoster?</summary>
 
-<strong>They do not prevent postherpetic neuralgia</strong> and risk VZV dissemination plus steroid toxicity in older adults; if used selectively, always pair with antivirals. (p1728)
+<strong>They do not prevent postherpetic neuralgia</strong> and risk VZV dissemination plus steroid toxicity in older adults; if used selectively, always pair with antivirals. (p. 1728)
 
 </details>
 
 <details class="study-self-check" data-check-key="107s:15"><summary>What should patients expect after recombinant vaccination?</summary>
 
-<strong>Local soreness and transient flu-like symptoms</strong> (myalgia, fatigue, fever); about 1 in 6 pause normal activity for 1–3 days, without excess serious events. (p1728–1730)
+<strong>Local soreness and transient flu-like symptoms</strong> (myalgia, fatigue, fever); about 1 in 6 pause normal activity for 1–3 days, without excess serious events. (pp. 1728–1730)
 
 </details>
 
 <details class="study-self-check" data-check-key="107s:16"><summary>Which patients with zoster need intravenous acyclovir, and at what dose?</summary>
 
-<strong>Severely immunocompromised or disseminated zoster: IV acyclovir 10 mg/kg q8h</strong> over 1 h with hydration; lengthen interval for CrCl ≤50 mL/min/1.73 m². (p1727; Harrison 22e, pp852, 1486, 1507)
+<strong>Severely immunocompromised or disseminated zoster: IV acyclovir 10 mg/kg q8h</strong> over 1 h with hydration; lengthen interval for CrCl ≤50 mL/min/1.73 m². (p. 1727; Harrison 22e, pp. 852, 1486, 1507)
 
 </details>
 
 <details class="study-self-check" data-check-key="107s:17"><summary>Why is oral valacyclovir wrong for disseminated zoster in an immunocompromised host?</summary>
 
-<strong>Efficacy and safety are unestablished for disseminated or immunocompromised zoster</strong>; reserve oral therapy for mild transient immunosuppression or step-down after IV acyclovir. (Table 107-1, p1727; IDSA 2014; valacyclovir label)
+<strong>Efficacy and safety are unestablished for disseminated or immunocompromised zoster</strong>; reserve oral therapy for mild transient immunosuppression or step-down after IV acyclovir. (Table 107-1, p. 1727; IDSA 2014; valacyclovir label)
 
 </details>
 
 <details class="study-self-check" data-check-key="107s:18"><summary>What is the recombinant zoster vaccine recommendation for immunocompromised adults today?</summary>
 
-<strong>Two doses 2–6 months apart from age 18</strong> for high-risk immunocompromised adults (or ≥50 routinely), shortened to 4 weeks pre-immunosuppression to build timely protection. (<a href="?chapter=107#p1730">p1730</a>)
+<strong>Two doses 2–6 months apart from age 18</strong> for high-risk immunocompromised adults (or ≥50 routinely), shortened to 4 weeks pre-immunosuppression to build timely protection. (<a href="?chapter=107#p1730">p. 1730</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="107s:19"><summary>What efficacy did RZV show by age, and what does the book's efficacy chart misprint?</summary>
 
-<strong>96.6% (50–59), 97.4% (60–69), 91.3% (70–79), and 91.4% (≥80)</strong>; the adjuvanted vaccine preserves >91% protection even despite age-related immunosenescence. (p1728–1729; Shingrix label, 2026)
+<strong>96.6% (50–59), 97.4% (60–69), 91.3% (70–79), and 91.4% (≥80)</strong>; the adjuvanted vaccine preserves >91% protection even despite age-related immunosenescence. (pp. 1728–1729; Shingrix label, 2026)
 
 </details>
 
 <details class="study-self-check" data-check-key="107s:20"><summary>In Israel, from what age is Shingrix in the health basket?</summary>
 
-<strong>From age 65, or 18 if immunocompromised</strong>, with co-payment, prescription, and referral; routine recommendation starts above 50 because zoster risk rises steeply with age. (Health Ministry; compare Hazzard's recommendation from age 50, p1729)
+<strong>From age 65, or 18 if immunocompromised</strong>, with co-payment, prescription, and referral; routine recommendation starts above 50 because zoster risk rises steeply with age. (Health Ministry; compare Hazzard's recommendation from age 50, p. 1729)
 
 </details>
 

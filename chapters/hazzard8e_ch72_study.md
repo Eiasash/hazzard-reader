@@ -304,7 +304,7 @@ During COVID-19, the **Israel Ad Hoc COVID-19 Committee** issued crisis triage g
 | 5 Ls | Firearm safety: Loaded, Locked, Little children, Low, Learned | — |
 | 54% / 87% | 1-year dialysis: 54% survival (>=80y); 87% nursing-home death/decline | — |
 
-<p class="section-sources">Sources: <a href="?chapter=72#p1097">Hazzard p. 1097–1110</a></p>
+<p class="section-sources">Sources: <a href="?chapter=72#p1097">Hazzard pp. 1097–1110</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c96af8d727732c9078673e23,mcq-3cb7ddba4d5a84d56620fbae,mcq-48a5d49ae2033ae5ac32e7a1,mcq-b548e0a478043a7ca7d21e89,mcq-77439aa8a979ace4bbc4db8e,mcq-7bd5c333fb742a1192c41f33,mcq-da1e76694d63f5b833729f75,mcq-494727bd6d0b833fa37bea32">Asked 8x · 2025, 2024, 2023, 2022, 2020</a></p>
 
 ## Israeli context
@@ -369,31 +369,31 @@ An arm's-length **hospital triage team**—ideally an intensivist, geriatrician,
 
 <details class="study-self-check" data-check-key="72s:recall-1"><summary>What are the five steps of the CASES approach to an ethical dilemma, and what does the first step establish?</summary>
 
-<strong>Clarify, Assemble information, Synthesize, Explain, Support</strong>; the first step distinguishes a true value conflict from non-ethical issues like legal questions. (<a href="?chapter=72#p1098">pp1098–1099</a>)
+<strong>Clarify, Assemble information, Synthesize, Explain, Support</strong>; the first step distinguishes a true value conflict from non-ethical issues like legal questions. (<a href="?chapter=72#p1098">pp. 1098–1099</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="72s:recall-2"><summary>In the systematic review cited by the chapter, what proportion of cognitively intact and cognitively impaired people wanted to be told if they had dementia, and did disclosure increase depression or anxiety?</summary>
 
-<strong>91% (cognitively intact) and 85% (cognitively impaired) wanted disclosure</strong>; revealing a dementia diagnosis did not increase depression or anxiety. (<a href="?chapter=72#p1101">p1101</a>)
+<strong>91% (cognitively intact) and 85% (cognitively impaired) wanted disclosure</strong>; revealing a dementia diagnosis did not increase depression or anxiety. (<a href="?chapter=72#p1101">p. 1101</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="72s:recall-3"><summary>What are the six steps of SPIKES for breaking bad news?</summary>
 
-<strong>Setting, Perception, Invitation, Knowledge, Emotions, Strategy and Summary</strong>; ensure privacy, gauge understanding, ask desired detail, share plainly, validate feelings, and plan next steps. (<a href="?chapter=72#p1102">p1102</a>)
+<strong>Setting, Perception, Invitation, Knowledge, Emotions, Strategy and Summary</strong>; ensure privacy, gauge understanding, ask desired detail, share plainly, validate feelings, and plan next steps. (<a href="?chapter=72#p1102">p. 1102</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="72s:recall-4"><summary>How do substituted judgment and best interest differ, and which takes precedence?</summary>
 
-<strong>Substituted judgment takes precedence</strong> when prior wishes exist (relays patient preferences); otherwise, best interest objectively weighs risks, benefits, and burdens. (<a href="?chapter=72#p1102">pp1102–1103</a>)
+<strong>Substituted judgment takes precedence</strong> when prior wishes exist (relays patient preferences); otherwise, best interest objectively weighs risks, benefits, and burdens. (<a href="?chapter=72#p1102">pp. 1102–1103</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="72s:recall-5"><summary>How do secular bioethics and Israeli law compare withholding and withdrawing life-prolonging treatment?</summary>
 
-<strong>Secular bioethics equates both; Israeli section 21 forbids stopping continuous treatment</strong> if fatal, yet allows withholding, not renewing cyclic care, and disabling ICD shocks. (<a href="?chapter=72#p1103">p1103</a>)
+<strong>Secular bioethics equates both; Israeli section 21 forbids stopping continuous treatment</strong> if fatal, yet allows withholding, not renewing cyclic care, and disabling ICD shocks. (<a href="?chapter=72#p1103">p. 1103</a>)
 
 </details>
 
@@ -403,19 +403,19 @@ In <strong>secular bioethics</strong>, withholding and withdrawing are <strong>e
 
 <details class="study-self-check" data-check-key="72s:recall-6"><summary>What is moral distress, and what does the crescendo of moral residue lead to?</summary>
 
-<strong>Preventing clinicians from doing what is right</strong> causes moral distress; rising baseline moral residue crescendos into burnout and clinicians leaving positions or professions. (<a href="?chapter=72#p1100">p1100</a>)
+<strong>Preventing clinicians from doing what is right</strong> causes moral distress; rising baseline moral residue crescendos into burnout and clinicians leaving positions or professions. (<a href="?chapter=72#p1100">p. 1100</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="72s:recall-7"><summary>Under what four 2014 AAHPM conditions should palliative sedation be used, and on what three axes does it differ from euthanasia?</summary>
 
-<strong>Interdisciplinary evaluation, failed or futile non-sedating therapy, no expected life shortening, and symptom duration only</strong>; differs from euthanasia in intention, monitoring, and methods. (<a href="?chapter=72#p1105">p1105</a>)
+<strong>Interdisciplinary evaluation, failed or futile non-sedating therapy, no expected life shortening, and symptom duration only</strong>; differs from euthanasia in intention, monitoring, and methods. (<a href="?chapter=72#p1105">p. 1105</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="72s:recall-8"><summary>Who should make scarce-resource allocation decisions, and which ethical principle gains greater weight under scarcity?</summary>
 
-<strong>An interdisciplinary triage committee removed from bedside care</strong> decides (with retrospective review); under scarcity, justice outweighs autonomy, while advance care planning preserves autonomy. (<a href="?chapter=72#p1109">pp1109–1110</a>)
+<strong>An interdisciplinary triage committee removed from bedside care</strong> decides (with retrospective review); under scarcity, justice outweighs autonomy, while advance care planning preserves autonomy. (<a href="?chapter=72#p1109">pp. 1109–1110</a>)
 
 </details>
 
@@ -423,43 +423,43 @@ In <strong>secular bioethics</strong>, withholding and withdrawing are <strong>e
 
 <details class="study-self-check" data-check-key="72s:recall-9"><summary>What are the four elements of decision-specific capacity, and can a single cognitive cutoff score establish incapacity?</summary>
 
-<strong>Understanding, appreciation, reasoning, and expressing a choice</strong>; no single cognitive cutoff score establishes or rules out capacity, which remains decision-specific. (<a href="?chapter=72#p1099">p1099</a>)
+<strong>Understanding, appreciation, reasoning, and expressing a choice</strong>; no single cognitive cutoff score establishes or rules out capacity, which remains decision-specific. (<a href="?chapter=72#p1099">p. 1099</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="72s:recall-10"><summary>What must a clinician check before honoring a capacitated older adult's request to stop maintenance dialysis?</summary>
 
-<strong>Screen for depression and remediable burdens, confirm/document capacity</strong>, involve family and friends, and arrange multidisciplinary palliative or hospice care. (<a href="?chapter=83#p1296">Ch 83 pp1296–1297</a>)
+<strong>Screen for depression and remediable burdens, confirm/document capacity</strong>, involve family and friends, and arrange multidisciplinary palliative or hospice care. (<a href="?chapter=83#p1296">Ch. 83, pp. 1296–1297</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="72s:recall-11"><summary>What outcomes occur when starting dialysis at age over 85 or in nursing-home residents?</summary>
 
-<strong>May not extend life at age >85</strong> (multimorbidity, poor function); 1-year outcomes: 54% survival (octogenarians/nonagenarians) and 87% nursing-home mortality or functional loss. (<a href="?chapter=72#p1103">p1103</a>)
+<strong>May not extend life at age >85</strong> (multimorbidity, poor function); 1-year outcomes: 54% survival (octogenarians/nonagenarians) and 87% nursing-home mortality or functional loss. (<a href="?chapter=72#p1103">p. 1103</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="72s:recall-12"><summary>What are the 5 Ls for counseling families about firearm safety in dementia?</summary>
 
-<strong>Loaded, Locked, Little children, Low (mood/depression), and Learned</strong> (owner experience/dementia) guide clinician screening of household firearm risk when cognitive impairment develops. (<a href="?chapter=72#p1107">pp1107–1108</a>)
+<strong>Loaded, Locked, Little children, Low (mood/depression), and Learned</strong> (owner experience/dementia) guide clinician screening of household firearm risk when cognitive impairment develops. (<a href="?chapter=72#p1107">pp. 1107–1108</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="72s:recall-13"><summary>Can a surrogate or guardian consent to sexual relations on behalf of a nursing-home resident with dementia?</summary>
 
-<strong>No</strong>; sexual consent is partner-, act-, and time-specific, so surrogates cannot consent and assist only with open communication, safety, and privacy. (<a href="?chapter=37#p549">Ch 37 p549</a>)
+<strong>No</strong>; sexual consent is partner-, act-, and time-specific, so surrogates cannot consent and assist only with open communication, safety, and privacy. (<a href="?chapter=37#p549">Ch. 37, p. 549</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="72s:recall-14"><summary>Why does Hazzard argue that chronological age should not be used to ration scarce ICU resources?</summary>
 
-<strong>Age ignores individual short-term prognosis</strong>; "life-years saved" rations by age class, and imprecise life-expectancy estimates penalize underrepresented groups (Clinical Frailty Scale breaks ties). (<a href="?chapter=72#p1109">pp1109–1110</a>)
+<strong>Age ignores individual short-term prognosis</strong>; "life-years saved" rations by age class, and imprecise life-expectancy estimates penalize underrepresented groups (Clinical Frailty Scale breaks ties). (<a href="?chapter=72#p1109">pp. 1109–1110</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="72s:recall-15"><summary>What proportion of Dutch euthanasia/assisted-suicide cases (2013–2019) involved nonterminal multiple geriatric conditions?</summary>
 
-<strong>4% of cases</strong> involved nonterminal multiple geriatric syndromes, representing a small minority of Dutch euthanasia and assisted-suicide cases. (<a href="?chapter=72#p1106">p1106</a>)
+<strong>4% of cases</strong> involved nonterminal multiple geriatric syndromes, representing a small minority of Dutch euthanasia and assisted-suicide cases. (<a href="?chapter=72#p1106">p. 1106</a>)
 
 </details>
 

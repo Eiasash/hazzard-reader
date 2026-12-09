@@ -546,10 +546,10 @@ no: Clear colonic impaction with PEG 0.5–2 L/day if toilet access easy -> main
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
 | Anticholinergic drug evidence | Sole Level 1 constipating medication class | [p. 1359](?chapter=87#p1359) · 2025 |
-| Neostigmine (Ogilvie syndrome) | 1–2 mg intravenous or subcutaneous after excluding obstruction | [Ch. 84 p. 1311](?chapter=84#p1311) · 2025, 2022 |
+| Neostigmine (Ogilvie syndrome) | 1–2 mg intravenous or subcutaneous after excluding obstruction | [Ch. 84, p. 1311](?chapter=84#p1311) · 2025, 2022 |
 | Polyethylene glycol (PEG) evidence | Level 1 in adults (lactulose, psyllium Level 2; senna, bisacodyl poor) | [p. 1372](?chapter=87#p1372) · 2024 |
 | Black coffee motility effect | Rises in rectosigmoid within 4 min in young healthy volunteers | [p. 1360](?chapter=87#p1360) · 2024 |
-| Ogilvie cecal diameter | ≥10 cm with rectal air (mortality approaching 30%, 3% perforation) | [p. 1362](?chapter=87#p1362), [Ch. 84 p. 1311](?chapter=84#p1311) · 2024 |
+| Ogilvie cecal diameter | ≥10 cm with rectal air (mortality approaching 30%, 3% perforation) | [p. 1362](?chapter=87#p1362), [Ch. 84, p. 1311](?chapter=84#p1311) · 2024 |
 | Constipation criteria (Table 87-1) | ≥2 of 6 features (>25% occasions, ≥12 wk/12 mo); Bristol types 1–2 | [p. 1354](?chapter=87#p1354) |
 | Community prevalence | 26% women, 16% men ≥65 yr (34%, 26% ≥84 yr; equalizes >80 yr) | [p. 1354](?chapter=87#p1354), [p. 1355](?chapter=87#p1355) |
 | Weekly bowel frequency | Unchanged with aging; 1%–7% pass ≤2/wk (<10% of constipated elders) | [p. 1355](?chapter=87#p1355) |
@@ -557,7 +557,7 @@ no: Clear colonic impaction with PEG 0.5–2 L/day if toilet access easy -> main
 | Total gut transit & stool water | Normal <72 h vs 4–9 d (6 to >14 d bedbound); normal stool water 75% | [p. 1356](?chapter=87#p1356) |
 | Anorectal dysfunction cut-offs | Dysmotility 14% contractions (one study); dyssynergia <20% relaxation; descent <4 cm | [p. 1357](?chapter=87#p1357), [p. 1358](?chapter=87#p1358), [p. 1365](?chapter=87#p1365) |
 | Expulsion & transit tests | Balloon normal 1–5 min; Hinton ≤5/24 markers day 5; scintigraphy 48 h | [p. 1368](?chapter=87#p1368) |
-| Radiograph diameters | Chronic megacolon >6.5 cm, rectum >4 cm; mechanical megacolon ≥12 cm | [p. 1365](?chapter=87#p1365), [Ch. 84 p. 1310](?chapter=84#p1310) |
+| Radiograph diameters | Chronic megacolon >6.5 cm, rectum >4 cm; mechanical megacolon ≥12 cm | [p. 1365](?chapter=87#p1365), [Ch. 84, p. 1310](?chapter=84#p1310) |
 | Colonoscopy yield (≥80 yr) | Not indicated alone; 2% without bleeding vs 12% with bleeding (400 exams) | [p. 1368](?chapter=87#p1368) |
 | Drug & iron limits | ≥5 drugs; oral iron >325 mg/d adds toxicity; metoclopramide ≤12 wk continuously | [p. 1359](?chapter=87#p1359), [p. 1361](?chapter=87#p1361) |
 | Secondary disease rates | Parkinson disease 59% (60% dyssynergia), stroke rehab 60%, type 2 diabetes 56%, hemodialysis 63% | [p. 1360](?chapter=87#p1360), [p. 1361](?chapter=87#p1361) |
@@ -572,7 +572,7 @@ no: Clear colonic impaction with PEG 0.5–2 L/day if toilet access easy -> main
 | Suppositories & enemas | Insert ~2.5 cm (5–45 min); tap water 500 mL; oil enema first in obstruction | [p. 1367](?chapter=87#p1367), [p. 1374](?chapter=87#p1374), [p. 1378](?chapter=87#p1378) |
 
 
-<p class="section-sources">Sources: <a href="?chapter=87#p1353">Hazzard p. 1353–1380</a>; <a href="?chapter=84#p1310">Ch. 84 p. 1310–1311</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=87#p1353">Hazzard pp. 1353–1380</a>; <a href="?chapter=84#p1310">Ch. 84, pp. 1310–1311</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a106c2e93b7ced5d12e16004,mcq-811bbe2e4f19b983c1f44c2d,mcq-c35e64bb9f1ba0dc91fc878d,mcq-98debcd301b2d91929e937da,mcq-6830feff40ac5bbc0903e834,mcq-4e388b7f6e0adb26bcb83894,mcq-da57058ee45d9336a52750e4,mcq-9ae66d685bd288df1e1dae42,mcq-0b3a1e91eb40ee076419243b,mcq-0b0784b75b4373eb612a632d,mcq-e4acb3e9acd387f3ab55774a,mcq-4aa2c99dfcccf398fd3aa8c9,mcq-a7ce378a3066d828eaecb394,mcq-9569f2b9b5070fcbd3eb7175">Asked 14x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
@@ -615,91 +615,91 @@ no: Clear colonic impaction with PEG 0.5–2 L/day if toilet access easy -> main
 
 <details class="study-self-check" data-check-key="87s:recall-1"><summary>How do Hazzard's printed functional constipation criteria differ from Rome IV and Rome V?</summary>
 
-<strong>Rome IV/V (chronic constipation) require 3 months (onset ≥6 months, <3 spontaneous/week)</strong>, vs ≥12 weeks in 12 months (≤2/week); both need ≥2/6 features (>25%). (<a href="?chapter=87#p1354">p1354</a>)
+<strong>Rome IV/V (chronic constipation) require 3 months (onset ≥6 months, <3 spontaneous/week)</strong>, vs ≥12 weeks in 12 months (≤2/week); both need ≥2/6 features (>25%). (<a href="?chapter=87#p1354">p. 1354</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="87s:recall-2"><summary>How does self-reported constipation prevalence change with age, and does weekly stool frequency fall with normal aging?</summary>
 
-<strong>Prevalence rises with age; stool frequency does not fall</strong> (women 26%→34%, men 16%→26%, ≥65→≥84, equalizing >80); straining and hard stools drive complaints (1%–7% ≤2/week). (<a href="?chapter=87#p1354">p1354</a>)
+<strong>Prevalence rises with age; stool frequency does not fall</strong> (women 26%→34%, men 16%→26%, ≥65→≥84, equalizing >80); straining and hard stools drive complaints (1%–7% ≤2/week). (<a href="?chapter=87#p1354">p. 1354</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="87s:recall-3"><summary>Which age-related colonic structural, neural, and hormonal changes predispose older adults to constipation?</summary>
 
-<strong>Left-colonic collagen, reduced inhibitory innervation, and >60 beta-endorphin binding</strong> (with earlier female circular-muscle changes and fewer ACh/NO neurons) slow propulsion. (<a href="?chapter=87#p1356">p1356</a>)
+<strong>Left-colonic collagen, reduced inhibitory innervation, and >60 beta-endorphin binding</strong> (with earlier female circular-muscle changes and fewer ACh/NO neurons) slow propulsion. (<a href="?chapter=87#p1356">p. 1356</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="87s:recall-4"><summary>How do rectal dysmotility and pelvic floor dyssynergia differ mechanistically in an older adult who strains without leakage?</summary>
 
-<strong>Rectal dysmotility reduces contractions (14% post-impaction) with higher compliance/blunted urge; dyssynergia paradoxically contracts pelvic floor/EAS (<20% relaxation)</strong> via sacral loss vs discoordinated propulsion. (<a href="?chapter=87#p1357">p1357</a>)
+<strong>Rectal dysmotility reduces contractions (14% post-impaction) with higher compliance/blunted urge; dyssynergia paradoxically contracts pelvic floor/EAS (<20% relaxation)</strong> via sacral loss vs discoordinated propulsion. (<a href="?chapter=87#p1357">p. 1357</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="87s:recall-5"><summary>How prolonged is total gut transit time in bedridden or institutionalized older adults with constipation, versus normal?</summary>
 
-<strong>6 to >14 days (bedridden/institutionalized) vs <72 hours normally</strong> (4–9 days if ambulatory), because severe immobility slows colonic propulsion. (<a href="?chapter=87#p1356">p1356</a>)
+<strong>6 to >14 days (bedridden/institutionalized) vs <72 hours normally</strong> (4–9 days if ambulatory), because severe immobility slows colonic propulsion. (<a href="?chapter=87#p1356">p. 1356</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="87s:recall-6"><summary>Which medication class has Level 1 constipation evidence, and how does black coffee compare with constipating drugs?</summary>
 
-<strong>Anticholinergics have sole Level 1 evidence; black coffee boosts motility within 4 minutes</strong> (decaf too, not hot water); verapamil/nifedipine and iron >325 mg/day constipate. (<a href="?chapter=87#p1358">p1358</a>)
+<strong>Anticholinergics have sole Level 1 evidence; black coffee boosts motility within 4 minutes</strong> (decaf too, not hot water); verapamil/nifedipine and iron >325 mg/day constipate. (<a href="?chapter=87#p1358">p. 1358</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="87s:recall-7"><summary>What is the first bedside examination for watery leakage in dementia, and what if the rectum is empty?</summary>
 
-<strong>Do a digital rectal exam first; if empty, obtain a plain abdominal radiograph</strong> because proximal loading causes overflow (52% nursing-home cases; enemas/lactulose resolve 94%). (<a href="?chapter=87#p1361">p1361</a>)
+<strong>Do a digital rectal exam first; if empty, obtain a plain abdominal radiograph</strong> because proximal loading causes overflow (52% nursing-home cases; enemas/lactulose resolve 94%). (<a href="?chapter=87#p1361">p. 1361</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="87s:recall-8"><summary>What percentage of Parkinson disease patients meet Rome criteria for constipation, versus age-matched controls?</summary>
 
-<strong>59% versus 21% of controls</strong>, because pelvic dyssynergia affects 60% and prodromal constipation may precede motor signs by 10–20 years. (<a href="?chapter=87#p1360">p1360</a>)
+<strong>59% versus 21% of controls</strong>, because pelvic dyssynergia affects 60% and prodromal constipation may precede motor signs by 10–20 years. (<a href="?chapter=87#p1360">p. 1360</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="87s:recall-9"><summary>Why must metoclopramide be time-limited in older adults, and how does Hazzard compare with current boxed-warning guidance?</summary>
 
-<strong>Irreversible tardive dyskinesia limits total use to ≤12 weeks</strong> (boxed warning); Hazzard allowed a 2-week holiday/dose reduction, which fails to reset cumulative exposure. (<a href="?chapter=87#p1361">p1361</a>)
+<strong>Irreversible tardive dyskinesia limits total use to ≤12 weeks</strong> (boxed warning); Hazzard allowed a 2-week holiday/dose reduction, which fails to reset cumulative exposure. (<a href="?chapter=87#p1361">p. 1361</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="87s:recall-10"><summary>How is acute colonic pseudo-obstruction (Ogilvie syndrome) diagnosed and staged, and why is Mestinon a trap?</summary>
 
-<strong>Diagnose at cecal ≥10 cm (mechanical ≥12, chronic >6.5); treat NPO/flatus/K+/Mg2+, neostigmine 2 mg IV (3–5 min, atropine), endoscopy, PEG</strong>; Mestinon is pyridostigmine. (<a href="?chapter=87#p1361">p1361</a>)
+<strong>Diagnose at cecal ≥10 cm (mechanical ≥12, chronic >6.5); treat NPO/flatus/K+/Mg2+, neostigmine 2 mg IV (3–5 min, atropine), endoscopy, PEG</strong>; Mestinon is pyridostigmine. (<a href="?chapter=87#p1361">p. 1361</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="87s:recall-11"><summary>What postvoid residual (PVR) cutoff and relative risk link constipation to urinary retention in hospitalized older women?</summary>
 
-<strong>PVR >100 mL and 4-fold retention risk</strong> in hospitalized women ≥65; 4 months of constipation therapy lowered mean PVR from 85 to 30 mL. (<a href="?chapter=87#p1362">p1362</a>)
+<strong>PVR >100 mL and 4-fold retention risk</strong> in hospitalized women ≥65; 4 months of constipation therapy lowered mean PVR from 85 to 30 mL. (<a href="?chapter=87#p1362">p. 1362</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="87s:recall-12"><summary>What are the normal transit and balloon expulsion cutoffs, and when is colonoscopy indicated in constipation?</summary>
 
-<strong>≤5/24 markers day 5 (scintigraphy 48 h), balloon 1–5 min; colonoscopy for alarms</strong> (2% vs 12% bleeding cancer ≥80; avoid sodium phosphate in CKD). (<a href="?chapter=87#p1365">p1365</a>)
+<strong>≤5/24 markers day 5 (scintigraphy 48 h), balloon 1–5 min; colonoscopy for alarms</strong> (2% vs 12% bleeding cancer ≥80; avoid sodium phosphate in CKD). (<a href="?chapter=87#p1365">p. 1365</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="87s:recall-13"><summary>Which laxative has the highest evidence grade in Hazzard, and what signature harms match senna, mineral oil, and bisacodyl?</summary>
 
-<strong>PEG has Level 1 evidence</strong> (lactulose/psyllium Level 2); senna causes melanosis coli, mineral oil lipoid pneumonia (avoid), and bisacodyl cramps, rectal burning, or hypokalemia. (<a href="?chapter=87#p1372">p1372</a>)
+<strong>PEG has Level 1 evidence</strong> (lactulose/psyllium Level 2); senna causes melanosis coli, mineral oil lipoid pneumonia (avoid), and bisacodyl cramps, rectal burning, or hypokalemia. (<a href="?chapter=87#p1372">p. 1372</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="87s:recall-14"><summary>What daily fiber intake does Hazzard recommend, and what fluid volume enhanced fiber in trials?</summary>
 
-<strong>Target 20–35 g/day fiber (start 3–4 g/day) and 1.5–2 L/day fluid</strong> in 18–50-year RCTs; two 240-mL drinks/day for 5 weeks helped frail nursing-home residents. (<a href="?chapter=87#p1370">p1370</a>)
+<strong>Target 20–35 g/day fiber (start 3–4 g/day) and 1.5–2 L/day fluid</strong> in 18–50-year RCTs; two 240-mL drinks/day for 5 weeks helped frail nursing-home residents. (<a href="?chapter=87#p1370">p. 1370</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="87s:recall-15"><summary>Which enemas and suppositories are safest or forbidden in older adults, and how is refractory opioid-induced constipation managed?</summary>
 
-<strong>Tap-water enemas and glycerin (then bisacodyl) suppositories are safest; never soapsuds</strong> or CKD phosphate enemas; refractory OIC adds PAMORAs (naldemedine/naloxegol/methylnaltrexone; alvimopan postoperative ileus). (<a href="?chapter=87#p1376">p1376</a>)
+<strong>Tap-water enemas and glycerin (then bisacodyl) suppositories are safest; never soapsuds</strong> or CKD phosphate enemas; refractory OIC adds PAMORAs (naldemedine/naloxegol/methylnaltrexone; alvimopan postoperative ileus). (<a href="?chapter=87#p1376">p. 1376</a>)
 
 </details>
 

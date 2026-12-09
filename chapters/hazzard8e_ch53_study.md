@@ -452,12 +452,12 @@ Advancing past level 2 requires walking 46 m or climbing 12 to 14 stairs. Level 
 | Contralateral bone loss (1 yr) | Women: nearly 3% total hip, >4.5% femoral neck (12.5× expected 0.5%); men also accelerated | [p. 796](?chapter=53#p796) |
 | Vitamin D & bisphosphonate | Check serum vitamin D on admission; replete before bisphosphonate | [p. 798](?chapter=53#p798) |
 | Multistory home rule | 4 options: independent stairs, 1-floor setup, caregiver, or 1-floor family stay | [p. 798](?chapter=53#p798) |
-| 1-yr ADL impairment | Previously unimpaired: 20% pants, 40% 3 m room, 66% toilet, 90% 5 stairs | [p. 799](?chapter=53#p799) |
+| 1-yr ADL impairment | Previously unimpaired: 20% pants, 40% ≈ 3 m room (calculated), 66% toilet, 90% 5 stairs | [p. 799](?chapter=53#p799) |
 | 1-yr IADL assistance | Previously independent: 42% shopping, 53% transport, 62% housecleaning | [p. 799](?chapter=53#p799) |
 | 1-yr mobility & plateau | Up to 50% (previously independent) need cane/walker; 10× nursing-facility risk; plateau 6 mo in most | [p. 801](?chapter=53#p801) |
 | Comorbidities & age >85 yr | >75% have ≥4 chronic illnesses; >85 yr: longer stay, worse lower-limb recovery, more pain/long-term care | [p. 801](?chapter=53#p801) |
 | Stage II+ pressure ulcers | ~5% within 21 d | [p. 801](?chapter=53#p801) |
-| FIM locomotion cutoffs | >2 needs 46 m or 12–14 stairs; level 5 household ≥15 m or 6–8 steps | [p. 800](?chapter=53#p800) (Cournan) |
+| FIM locomotion cutoffs | >2 needs ≈ 46 m (calculated) or 12–14 stairs; level 5 household ≥15 m (≈ 15 m, calculated) or 6–8 steps | [p. 800](?chapter=53#p800) (Cournan) |
 | Inpatient orthopedic rehab | ≥14 d minimum (shortening needs functional rationale; non–weight bearing qualifies) | MoH 4/2009 |
 
 <p class="section-sources">Sources: <a href="?chapter=53#p793">Hazzard p. 793</a> · <a href="?chapter=53#p794">p. 794</a> · <a href="?chapter=53#p795">p. 795</a> · <a href="?chapter=53#p796">p. 796</a> · <a href="?chapter=53#p797">p. 797</a> · <a href="?chapter=53#p798">p. 798</a> · <a href="?chapter=53#p799">p. 799</a> · <a href="?chapter=53#p800">p. 800</a> · <a href="?chapter=53#p801">p. 801</a> · Bhandari 2017 · American Society of Regional Anesthesia and Pain Medicine (ASRA) 2018/2026 · Cournan 2011 · Israeli Ministry of Health (MoH) 4/2009</p>
@@ -505,91 +505,91 @@ Advancing past level 2 requires walking 46 m or climbing 12 to 14 stairs. Level 
 
 <details class="study-self-check" data-check-key="53s:recall-1"><summary>How does first-year mortality after hip fracture differ by sex, and how long does excess mortality persist?</summary>
 
-<strong>~18% women, 36% men die year 1</strong>; excess mortality rises past year 1 even in healthiest women (9 extra per 100 over 4 years). (<a href="?chapter=53#p793">p793</a>)
+<strong>~18% women, 36% men die year 1</strong>; excess mortality rises past year 1 even in healthiest women (9 extra per 100 over 4 years). (<a href="?chapter=53#p793">p. 793</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="53s:recall-2"><summary>An older adult falls onto the hip, has pain on gentle log-rolling, can still bear weight, and has negative plain radiographs. What is the next step?</summary>
 
-<strong>Obtain MRI</strong> (more sensitive than CT) for marrow edema; walking cannot exclude occult nondisplaced fracture, which risks displacement without non–weight bearing or fixation. (<a href="?chapter=53#p794">p794</a>)
+<strong>Obtain MRI</strong> (more sensitive than CT) for marrow edema; walking cannot exclude occult nondisplaced fracture, which risks displacement without non–weight bearing or fixation. (<a href="?chapter=53#p794">p. 794</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="53s:recall-3"><summary>Why are displaced femoral-neck fractures usually treated with arthroplasty whereas intertrochanteric fractures are treated with internal fixation?</summary>
 
-<strong>Displaced neck fractures disrupt medial circumflex retinacular arteries</strong>, risking nonunion and osteonecrosis (requiring arthroplasty), whereas intertrochanteric bone has redundant blood supply for fixation. (<a href="?chapter=53#p794">p794</a>)
+<strong>Displaced neck fractures disrupt medial circumflex retinacular arteries</strong>, risking nonunion and osteonecrosis (requiring arthroplasty), whereas intertrochanteric bone has redundant blood supply for fixation. (<a href="?chapter=53#p794">p. 794</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="53s:recall-4"><summary>How does fracture pattern guide surgical implant choice across Garden I–II, Garden III–IV, intertrochanteric, and subtrochanteric fractures?</summary>
 
-<strong>I–II: in situ fixation; III–IV: cemented arthroplasty</strong> (THA if active, else hemiarthroplasty); stable intertrochanteric: sliding hip screw; unstable/subtrochanteric (within 5 cm): cephalomedullary nail. (<a href="?chapter=53#p794">p794</a>)
+<strong>I–II: in situ fixation; III–IV: cemented arthroplasty</strong> (THA if active, else hemiarthroplasty); stable intertrochanteric: sliding hip screw; unstable/subtrochanteric (within 5 cm): cephalomedullary nail. (<a href="?chapter=53#p794">p. 794</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="53s:recall-5"><summary>How common is delirium after hip fracture repair, and how effective is proactive geriatric consultation?</summary>
 
-<strong>Up to 60% develop delirium; geriatric consultation cuts it one-third</strong> (severe by half) via multicomponent nonpharmacologic care, especially given baseline dementia or CHF. (<a href="?chapter=53#p795">p795</a>)
+<strong>Up to 60% develop delirium; geriatric consultation cuts it one-third</strong> (severe by half) via multicomponent nonpharmacologic care, especially given baseline dementia or CHF. (<a href="?chapter=53#p795">p. 795</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="53s:recall-6"><summary>What happens to muscle mass, fat mass, and contralateral hip bone density in the year after a hip fracture?</summary>
 
-<strong>Lose 3–6% muscle, gain 3–4% fat, lose >4.5% contralateral BMD</strong> (~3% total hip vs 0.5% expected), warranting secondary prevention in both sexes. (<a href="?chapter=53#p796">p796</a>)
+<strong>Lose 3–6% muscle, gain 3–4% fat, lose >4.5% contralateral BMD</strong> (~3% total hip vs 0.5% expected), warranting secondary prevention in both sexes. (<a href="?chapter=53#p796">p. 796</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="53s:recall-7"><summary>Is nonsurgical care excluded for every hip fracture?</summary>
 
-<strong>No; consider for selected nonambulatory or high-risk patients</strong>, including advanced dementia with contractures, minimal pain, or short life expectancy aligned with care goals. (<a href="?chapter=53#p797">p797</a>)
+<strong>No; consider for selected nonambulatory or high-risk patients</strong>, including advanced dementia with contractures, minimal pain, or short life expectancy aligned with care goals. (<a href="?chapter=53#p797">p. 797</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="53s:recall-8"><summary>What outcomes did orthogeriatric comanagement improve in the 18-study meta-analysis and the randomized ward trial?</summary>
 
-<strong>Meta-analysis: lower in-hospital (RR 0.60), long-term mortality (RR 0.83)</strong>, shorter stay; geriatric-ward trial improved 4-month mobility without reducing in-hospital delirium. (<a href="?chapter=53#p796">p796</a>)
+<strong>Meta-analysis: lower in-hospital (RR 0.60), long-term mortality (RR 0.83)</strong>, shorter stay; geriatric-ward trial improved 4-month mobility without reducing in-hospital delirium. (<a href="?chapter=53#p796">p. 796</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="53s:recall-9"><summary>What is the evidence on surgical timing (6 h vs. 24–48 h) and spinal versus general anesthesia, including when a patient takes apixaban?</summary>
 
-<strong>Repair within 24–48 h; spinal equals general anesthesia</strong> (6 h no 90-day gain); on apixaban (≥72-h neuraxial hold), general plus nerve block avoids delay. (<a href="?chapter=53#p795">p795</a>)
+<strong>Repair within 24–48 h; spinal equals general anesthesia</strong> (6 h no 90-day gain); on apixaban (≥72-h neuraxial hold), general plus nerve block avoids delay. (<a href="?chapter=53#p795">p. 795</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="53s:recall-10"><summary>When should patients mobilize and have urinary catheters removed postoperatively, and what serious complications can subtle delirium herald?</summary>
 
-<strong>Mobilize day 0 (by POD 1); remove catheter morning after</strong>; subtle delirium can herald PE, UTI, or pneumonia (CHF and AF also occur). (<a href="?chapter=53#p797">p797</a>)
+<strong>Mobilize day 0 (by POD 1); remove catheter morning after</strong>; subtle delirium can herald PE, UTI, or pneumonia (CHF and AF also occur). (<a href="?chapter=53#p797">p. 797</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="53s:recall-11"><summary>What laboratory step is mandatory before starting a bisphosphonate after hip fracture, and what did HORIZON-RFT show for zoledronic acid?</summary>
 
-<strong>Check and replete vitamin D first</strong>; yearly IV zoledronic acid 5 mg within 90 days cut new fractures 35% and all-cause mortality 28%. (<a href="?chapter=53#p798">p798</a>)
+<strong>Check and replete vitamin D first</strong>; yearly IV zoledronic acid 5 mg within 90 days cut new fractures 35% and all-cause mortality 28%. (<a href="?chapter=53#p798">p. 798</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="53s:recall-12"><summary>What nonmedical factors can determine safe discharge home?</summary>
 
-<strong>Home layout, social support, caregiver availability, and resources</strong>; multistory homes require stair safety, one-floor living, or caregiver support, guided by OT/PT assessment. (<a href="?chapter=53#p798">p798</a>)
+<strong>Home layout, social support, caregiver availability, and resources</strong>; multistory homes require stair safety, one-floor living, or caregiver support, guided by OT/PT assessment. (<a href="?chapter=53#p798">p. 798</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="53s:recall-13"><summary>In what sequence do functional domains peak after hip fracture, and what should you assess when recovery stalls?</summary>
 
-<strong>4 mo mood/UE ADLs/cognition, 9 mo gait, 1 yr LE/IADLs</strong>; if stalled, check delirium, depression, polypharmacy, vitamin D/nutrition, and isolation. (<a href="?chapter=53#p800">p800</a>)
+<strong>4 mo mood/UE ADLs/cognition, 9 mo gait, 1 yr LE/IADLs</strong>; if stalled, check delirium, depression, polypharmacy, vitamin D/nutrition, and isolation. (<a href="?chapter=53#p800">p. 800</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="53s:recall-14"><summary>How long should DVT prophylaxis continue after hip fracture surgery, and how should the reported 5% pressure-ulcer rate be interpreted?</summary>
 
-<strong>Continue DVT prophylaxis 21–31 days from surgery</strong>; ~5% stage II+ ulcer rate is per exam, while 36.1% of patients develop one by day 32. (<a href="?chapter=53#p801">p801</a>)
+<strong>Continue DVT prophylaxis 21–31 days from surgery</strong>; ~5% stage II+ ulcer rate is per exam, while 36.1% of patients develop one by day 32. (<a href="?chapter=53#p801">p. 801</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="53s:recall-15"><summary>How is the Functional Independence Measure (FIM) structured, why must motor and cognitive subscores be read separately, and what walking/stair thresholds blunt its responsiveness?</summary>
 
-<strong>18 items (13 motor, 5 cognitive), scored 1–7</strong>; read separately for safety supervision; >2 needs 46 m or 12–14 stairs (level 5: ≥15 m/6–8 steps). (<a href="?chapter=53#p800">p800</a>)
+<strong>18 items (13 motor, 5 cognitive), scored 1–7</strong>; read separately for safety supervision; >2 needs 46 m or 12–14 stairs (level 5: ≥15 m/6–8 steps). (<a href="?chapter=53#p800">p. 800</a>)
 
 </details>
 

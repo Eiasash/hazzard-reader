@@ -501,7 +501,7 @@ no: Avoid vertebral augmentation and continue conservative rehab (p. 1066)
 | Spine procedures | 80% facet or sacroiliac block relief supports denervation; height loss >66% contraindicates vertebroplasty/kyphoplasty | [p. 1066](?chapter=68#p1066) |
 
 
-<p class="section-sources">Sources: <a href="?chapter=68#p1055">Hazzard pp. 1055–1068</a> · <a href="?chapter=67#p1048">Ch. 67 p. 1048</a></p>
+<p class="section-sources">Sources: <a href="?chapter=68#p1055">Hazzard pp. 1055–1068</a> · <a href="?chapter=67#p1048">Ch. 67, p. 1048</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-dd8d86a52ab0a199b770a4f2,mcq-1a35ec921b0a54fb337bf6ae,mcq-dd85189b9b4331793e4d5fdc,mcq-17e66840ae11bd49e4b668cf,mcq-8b2cfa55422f88f802142d29,mcq-372ee0c239b0866b869ae17a,mcq-caa086c8705cdeb3606c5536,mcq-899b765d3570c519f87c4cd6,mcq-c6d5d418c0657e5ffa7923f3,mcq-7e4990226f4077abd0308485,mcq-3e123a9bd8bb77dc77805cf5,mcq-34619531f641d311ae985624,mcq-d4597da4db93e15793da0f6a,mcq-795f2687afa4d5918ddb65de,mcq-77c63ac1cd72982a0e62f19f,mcq-d705e101701ec10430730317,mcq-e37ba64de1c10f62779e63e7">Asked 17x · 2026, 2025, 2024, 2023, 2022, 2020</a></p>
 
 ## Israeli context
@@ -552,91 +552,91 @@ no: Avoid vertebral augmentation and continue conservative rehab (p. 1066)
 
 <details class="study-self-check" data-check-key="68s:recall-1"><summary>How does ICD-11 classify chronic pain, and how is high-impact chronic pain defined?</summary>
 
-<strong>Chronic primary versus six secondary categories</strong> (&gt;3 months); high-impact pain limits life or work most or every day in the past 6 months. (<a href="?chapter=68#p1055">p1055</a>)
+<strong>Chronic primary versus six secondary categories</strong> (&gt;3 months); high-impact pain limits life or work most or every day in the past 6 months. (<a href="?chapter=68#p1055">p. 1055</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="68s:recall-2"><summary>Distinguish nociceptive pain from neuropathic pain with clinical examples.</summary>
 
-<strong>Nociceptive reflects tissue injury; neuropathic reflects somatosensory lesions</strong> (7%–10% prevalence); arthritis responds to analgesics, whereas diabetic neuropathy is harder to treat. (<a href="?chapter=68#p1056">p1056</a>)
+<strong>Nociceptive reflects tissue injury; neuropathic reflects somatosensory lesions</strong> (7%–10% prevalence); arthritis responds to analgesics, whereas diabetic neuropathy is harder to treat. (<a href="?chapter=68#p1056">p. 1056</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="68s:recall-3"><summary>How does normal aging affect pain thresholds and pain tolerance?</summary>
 
-<strong>Thresholds rise slightly (especially heat), while tolerance stays unchanged</strong>; these subtle shifts matter little clinically compared with sensory or cognitive impairment. (<a href="?chapter=68#p1057">p1057</a>)
+<strong>Thresholds rise slightly (especially heat), while tolerance stays unchanged</strong>; these subtle shifts matter little clinically compared with sensory or cognitive impairment. (<a href="?chapter=68#p1057">p. 1057</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="68s:recall-4"><summary>Distinguish peripheral sensitization from central sensitization in chronic pain pathophysiology.</summary>
 
-<strong>Peripheral lowers nociceptor thresholds; central amplifies CNS transmission</strong>: inflammatory mediators cause hyperalgesia, whereas weakened central inhibition causes allodynia from nonpainful stimuli. (<a href="?chapter=68#p1056">p1056</a>)
+<strong>Peripheral lowers nociceptor thresholds; central amplifies CNS transmission</strong>: inflammatory mediators cause hyperalgesia, whereas weakened central inhibition causes allodynia from nonpainful stimuli. (<a href="?chapter=68#p1056">p. 1056</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="68s:recall-5"><summary>Which unidimensional pain scale should be avoided in older adults, and which work in cognitive impairment?</summary>
 
-<strong>Avoid Visual Analog Scale; use IPT or CAS</strong> (both need vision), or PAINAD in severe dementia, because VAS has high failure rates. (<a href="?chapter=68#p1058">p1058</a>)
+<strong>Avoid Visual Analog Scale; use IPT or CAS</strong> (both need vision), or PAINAD in severe dementia, because VAS has high failure rates. (<a href="?chapter=68#p1058">p. 1058</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="68s:recall-6"><summary>How do physical exam findings differentiate periarticular bursitis from intra-articular arthritis?</summary>
 
-<strong>Bursitis spares passive motion; arthritis restricts active and passive</strong>. Periarticular disease causes focal tenderness, whereas intra-articular disease causes effusion and diffuse pain. (<a href="?chapter=68#p1058">p1058</a>)
+<strong>Bursitis spares passive motion; arthritis restricts active and passive</strong>. Periarticular disease causes focal tenderness, whereas intra-articular disease causes effusion and diffuse pain. (<a href="?chapter=68#p1058">p. 1058</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="68s:recall-7"><summary>What starting dose, formulation, and follow-up schedule apply when initiating opioids in older adults?</summary>
 
-<strong>Start immediate-release at 25%–50% younger dose</strong>; avoid extended-release/fentanyl if naive, give laxatives, reassess 1–4 weeks then every 3 months, offering naloxone at ≥50 MME/day. (<a href="?chapter=68#p1060">p1060</a>)
+<strong>Start immediate-release at 25%–50% younger dose</strong>; avoid extended-release/fentanyl if naive, give laxatives, reassess 1–4 weeks then every 3 months, offering naloxone at ≥50 MME/day. (<a href="?chapter=68#p1060">p. 1060</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="68s:recall-8"><summary>How is opioid-induced hyperalgesia distinguished from opioid tolerance, and how is it managed?</summary>
 
-<strong>Dose increases worsen pain and spread diffuse allodynia</strong> (unlike tolerance); gradually taper or stop opioids while adding nonopioids, buprenorphine, or NMDA antagonists. (<a href="?chapter=68#p1061">p1061</a>)
+<strong>Dose increases worsen pain and spread diffuse allodynia</strong> (unlike tolerance); gradually taper or stop opioids while adding nonopioids, buprenorphine, or NMDA antagonists. (<a href="?chapter=68#p1061">p. 1061</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="68s:recall-9"><summary>Which two HLA (human leukocyte antigen) alleles should prompt genotype screening before starting carbamazepine, and why?</summary>
 
-<strong>HLA-B*15:02 and HLA-A*31:01</strong>: HLA-B*15:02 predicts SJS/TEN (East, Southeast, South Asian; also oxcarbazepine), while HLA-A*31:01 predicts broader carbamazepine hypersensitivity across ancestries. (<a href="?chapter=68#p1065">p1065</a>)
+<strong>HLA-B*15:02 and HLA-A*31:01</strong>: HLA-B*15:02 predicts SJS/TEN (East, Southeast, South Asian; also oxcarbazepine), while HLA-A*31:01 predicts broader carbamazepine hypersensitivity across ancestries. (<a href="?chapter=68#p1065">p. 1065</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="68s:recall-10"><summary>Which perioperative patients need continuous end-tidal CO2 monitoring on opioids, and why is pulse oximetry insufficient?</summary>
 
-<strong>Patients with sleep apnea, obesity, COPD, sedatives, or opioid-naive/tolerant status</strong> (first 24 hours), because supplemental oxygen masks hypoventilation on pulse oximetry. (<a href="?chapter=68#p1062">p1062</a>)
+<strong>Patients with sleep apnea, obesity, COPD, sedatives, or opioid-naive/tolerant status</strong> (first 24 hours), because supplemental oxygen masks hypoventilation on pulse oximetry. (<a href="?chapter=68#p1062">p. 1062</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="68s:recall-11"><summary>What are the daily acetaminophen ceilings in older adults, and which NSAIDs are outright avoided?</summary>
 
-<strong>4,000 mg/day (2,000–3,000 mg/day hepatic/alcohol); avoid indomethacin and ketorolac</strong>, counting all sources and avoiding systemic/COX-2 NSAIDs if CrCl &lt;30 mL/min. (<a href="?chapter=68#p1062">p1062</a>)
+<strong>4,000 mg/day (2,000–3,000 mg/day hepatic/alcohol); avoid indomethacin and ketorolac</strong>, counting all sources and avoiding systemic/COX-2 NSAIDs if CrCl &lt;30 mL/min. (<a href="?chapter=68#p1062">p. 1062</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="68s:recall-12"><summary>What renal cutoffs and safety monitoring apply to duloxetine, gabapentinoids, and baclofen?</summary>
 
-<strong>Avoid duloxetine CrCl &lt;30, baclofen eGFR &lt;60; reduce gabapentinoids &lt;60 mL/min</strong>, monitoring BP, encephalopathy, and avoiding concurrent opioids. (<a href="?chapter=68#p1063">p1063</a>)
+<strong>Avoid duloxetine CrCl &lt;30, baclofen eGFR &lt;60; reduce gabapentinoids &lt;60 mL/min</strong>, monitoring BP, encephalopathy, and avoiding concurrent opioids. (<a href="?chapter=68#p1063">p. 1063</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="68s:recall-13"><summary>What baseline and follow-up laboratory tests are recommended when starting carbamazepine or oxcarbazepine?</summary>
 
-<strong>Check sodium, CBC with differential, drug levels, and liver/renal function</strong> to detect hyponatremia or marrow suppression; monitor early sedation and warfarin/lithium interactions. (<a href="?chapter=68#p1063">p1063</a>)
+<strong>Check sodium, CBC with differential, drug levels, and liver/renal function</strong> to detect hyponatremia or marrow suppression; monitor early sedation and warfarin/lithium interactions. (<a href="?chapter=68#p1063">p. 1063</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="68s:recall-14"><summary>What response threshold supports radiofrequency denervation for facet or sacroiliac pain, and when is vertebral augmentation contraindicated?</summary>
 
-<strong>80% diagnostic-block pain relief supports denervation</strong>; vertebral augmentation is contraindicated with coagulopathy/anticoagulants, retropulsed burst fractures, or &gt;66% height loss, and not routinely supported. (<a href="?chapter=68#p1066">p1066</a>)
+<strong>80% diagnostic-block pain relief supports denervation</strong>; vertebral augmentation is contraindicated with coagulopathy/anticoagulants, retropulsed burst fractures, or &gt;66% height loss, and not routinely supported. (<a href="?chapter=68#p1066">p. 1066</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="68s:recall-15"><summary>How do Hazzard and current osteoarthritis guidelines compare on knee and hip intra-articular injections?</summary>
 
-<strong>Both support glucocorticoids (40–80 mg, &lt;3 months; hip ultrasound)</strong>, whereas current guidelines oppose hyaluronic acid (conditionally) and PRP/stem cells (strongly) despite earlier studies. (<a href="?chapter=68#p1067">p1067</a>)
+<strong>Both support glucocorticoids (40–80 mg, &lt;3 months; hip ultrasound)</strong>, whereas current guidelines oppose hyaluronic acid (conditionally) and PRP/stem cells (strongly) despite earlier studies. (<a href="?chapter=68#p1067">p. 1067</a>)
 
 </details>
 

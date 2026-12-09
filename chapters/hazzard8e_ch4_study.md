@@ -236,66 +236,66 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 - Assess caregiver strain early: chronic stress elevates cortisol, slows wound healing, impairs vaccine response and viral control, and raises mortality.
 - Consider skilled nursing facilities when 24-hour support or advanced medical technology makes home care less cost-effective.
 
-<p class="section-sources">Sources: <a href="?chapter=4#p65">Hazzard p. 65–80</a></p>
+<p class="section-sources">Sources: <a href="?chapter=4#p65">Hazzard pp. 65–80</a></p>
 
 ## Test yourself
 
 **1. Why does the life-course view avoid a fixed psychosocial threshold for old age?**
 
-<details><summary>Answer</summary>Biology, culture, personal history and resources lead to different transitions at different times. (p65–67)</details>
+<details><summary>Answer</summary>Biology, culture, personal history and resources lead to different transitions at different times. (pp. 65–67)</details>
 
 **2. What does socioemotional selectivity predict as the perceived time horizon shortens?**
 
-<details><summary>Answer</summary>Present-oriented and emotionally meaningful goals gain importance, often favoring close familiar relationships. (p68, p72)</details>
+<details><summary>Answer</summary>Present-oriented and emotionally meaningful goals gain importance, often favoring close familiar relationships. (pp. 68, 72)</details>
 
 **3. A patient's social network has become smaller. What would establish whether this is a problem?**
 
-<details><summary>Answer</summary>Ask whether the person feels lonely, has the relationships they want and can obtain practical or emotional support when needed. (p68–69)</details>
+<details><summary>Answer</summary>Ask whether the person feels lonely, has the relationships they want and can obtain practical or emotional support when needed. (pp. 68–69)</details>
 
 **4. How can selection, optimization and compensation preserve valued activities?**
 
-<details><summary>Answer</summary>Choose a priority, invest available time and effort in it and adapt the way it is carried out when earlier abilities decline. (p73)</details>
+<details><summary>Answer</summary>Choose a priority, invest available time and effort in it and adapt the way it is carried out when earlier abilities decline. (p. 73)</details>
 
 **5. What shapes how much help an older parent receives?**
 
-<details><summary>Answer</summary>The parent's needs, the family's resources and relationships, formal services and the wider cultural and policy context. (p69–70)</details>
+<details><summary>Answer</summary>The parent's needs, the family's resources and relationships, formal services and the wider cultural and policy context. (pp. 69–70)</details>
 
 **6. What is resilience in the chapter's account of stress?**
 
-<details><summary>Answer</summary>The ability to recover from or benefit from adversity, drawing on personal coping resources and available support. (p70–71)</details>
+<details><summary>Answer</summary>The ability to recover from or benefit from adversity, drawing on personal coping resources and available support. (pp. 70–71)</details>
 
 **7. Why ask about repeated small losses as well as major life events?**
 
-<details><summary>Answer</summary>Persistent strain and accumulated losses can exceed coping or regulatory capacity even without one dramatic precipitant. (p70–71)</details>
+<details><summary>Answer</summary>Persistent strain and accumulated losses can exceed coping or regulatory capacity even without one dramatic precipitant. (pp. 70–71)</details>
 
 **8. What did the women's disability study add to interpretation of age and mood?**
 
-<details><summary>Answer</summary>Depressed mood was more common with greater functional limitation. Age alone cannot explain the pattern of emotional well-being. (p72–73)</details>
+<details><summary>Answer</summary>Depressed mood was more common with greater functional limitation. Age alone cannot explain the pattern of emotional well-being. (pp. 72–73)</details>
 
 **9. What needs assessment when someone wants to stay in their own home?**
 
-<details><summary>Answer</summary>How the built environment, available help and community services fit changing functional needs and the person's preferences. (p73–76)</details>
+<details><summary>Answer</summary>How the built environment, available help and community services fit changing functional needs and the person's preferences. (pp. 73–76)</details>
 
 **10. How might a village or community program support aging in place?**
 
-<details><summary>Answer</summary>By connecting people with practical assistance, social participation and local services that make daily life at home feasible. (p75–76)</details>
+<details><summary>Answer</summary>By connecting people with practical assistance, social participation and local services that make daily life at home feasible. (pp. 75–76)</details>
 
 **11. Which circumstances make adjustment to retirement easier?**
 
-<details><summary>Answer</summary>More control over the decision, together with good health and adequate income. (p78)</details>
+<details><summary>Answer</summary>More control over the decision, together with good health and adequate income. (p. 78)</details>
 
 **12. Why ask a surviving spouse about events before the death?**
 
-<details><summary>Answer</summary>Strain, caregiving demands and the experience of end-of-life care can influence bereavement and the support the survivor needs. (p78–80)</details>
+<details><summary>Answer</summary>Strain, caregiving demands and the experience of end-of-life care can influence bereavement and the support the survivor needs. (pp. 78–80)</details>
 
 **13. What should be checked when a patient appears disengaged from a decision?**
 
-<details><summary>Answer</summary>Whether information was understandable and accessible despite sensory, physical or cognitive barriers, and how the patient wishes to take part. (p78–79)</details>
+<details><summary>Answer</summary>Whether information was understandable and accessible despite sensory, physical or cognitive barriers, and how the patient wishes to take part. (pp. 78–79)</details>
 
 **14. How does valuation of life differ from a health-status score?**
 
-<details><summary>Answer</summary>It addresses what makes continuing life worthwhile to that person. Health limitations alone do not disclose meaning or quality of life. (p79)</details>
+<details><summary>Answer</summary>It addresses what makes continuing life worthwhile to that person. Health limitations alone do not disclose meaning or quality of life. (p. 79)</details>
 
 **15. What is the purpose of the narrative produced in dignity therapy?**
 
-<details><summary>Answer</summary>To help a person with life-limiting illness reflect on what matters in their life and leave a personal account to share if they choose. (p80)</details>
+<details><summary>Answer</summary>To help a person with life-limiting illness reflect on what matters in their life and leave a personal account to share if they choose. (p. 80)</details>

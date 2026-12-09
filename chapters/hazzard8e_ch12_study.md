@@ -273,7 +273,7 @@ Participating clinics doubled fall-risk and cognitive screening, quadrupled fall
 | 10%–30% | Estimated prevalence of depression in older adults | — |
 | 10 items | Culturally appropriate What Matters assessment checklist | — |
 
-<p class="section-sources">Sources: <a href="?chapter=12#p171">Hazzard p. 171–178</a></p>
+<p class="section-sources">Sources: <a href="?chapter=12#p171">Hazzard pp. 171–178</a></p>
 
 ## Israeli context
 
@@ -290,91 +290,91 @@ No past-exam questions are currently linked to this chapter.
 
 <details class="study-self-check" data-check-key="12s:1"><summary>What are the four elements of age-friendly care, and how should they be implemented?</summary>
 
-<strong>What Matters, Medication, Mentation, Mobility</strong>, integrated across settings and handoffs, shifting care from isolated diseases to function and goals. (p172–173)
+<strong>What Matters, Medication, Mentation, Mobility</strong>, integrated across settings and handoffs, shifting care from isolated diseases to function and goals. (pp. 172–173)
 
 </details>
 
 <details class="study-self-check" data-check-key="12s:2"><summary>How do you translate a general value such as independence into an actionable What Matters care plan?</summary>
 
-<strong>Ask which activity matters, what interferes, and acceptable tradeoffs</strong>; documenting goals and preferences aligns every clinician across everyday and end-of-life decisions. (p172–173)
+<strong>Ask which activity matters, what interferes, and acceptable tradeoffs</strong>; documenting goals and preferences aligns every clinician across everyday and end-of-life decisions. (pp. 172–173)
 
 </details>
 
 <details class="study-self-check" data-check-key="12s:3"><summary>What outcomes changed in the Yale priorities-aligned care trial?</summary>
 
-<strong>More deprescribing, fewer tests, referrals, procedures, and 5-point lower Treatment Burden Questionnaire</strong> score at 6 months, reflecting fewer unneeded interventions. (p173)
+<strong>More deprescribing, fewer tests, referrals, procedures, and 5-point lower Treatment Burden Questionnaire</strong> score at 6 months, reflecting fewer unneeded interventions. (p. 173)
 
 </details>
 
 <details class="study-self-check" data-check-key="12s:4"><summary>What communication and cultural factors should be clarified before eliciting What Matters?</summary>
 
-<strong>Identity, formality, language, nonverbal cues, mistrust, trauma, and decision preferences</strong>; also clarifying acculturation, gender, and alternative therapies builds trust. (p174)
+<strong>Identity, formality, language, nonverbal cues, mistrust, trauma, and decision preferences</strong>; also clarifying acculturation, gender, and alternative therapies builds trust. (p. 174)
 
 </details>
 
 <details class="study-self-check" data-check-key="12s:5"><summary>Why can an indicated medication still conflict with an age-friendly care plan?</summary>
 
-<strong>It can impair What Matters, Mobility, or Mentation</strong>; sedation, falls, delirium, regimen complexity, or unaffordability may cause skipped doses. (p173–175)
+<strong>It can impair What Matters, Mobility, or Mentation</strong>; sedation, falls, delirium, regimen complexity, or unaffordability may cause skipped doses. (pp. 173–175)
 
 </details>
 
 <details class="study-self-check" data-check-key="12s:6"><summary>How common is medication overload in older adults, and why can an explicit prescribing list or computerized alert not replace clinical review?</summary>
 
-<strong>About 20% take 10+ drugs</strong>; Beers, STOPP/START, and alerts only flag review without weighing indication, prognosis, function, goals, or tapering. (p174–175)
+<strong>About 20% take 10+ drugs</strong>; Beers, STOPP/START, and alerts only flag review without weighing indication, prognosis, function, goals, or tapering. (pp. 174–175)
 
 </details>
 
 <details class="study-self-check" data-check-key="12s:7"><summary>What four barriers keep primary care physicians from deprescribing, and how does an age-friendly team address them?</summary>
 
-<strong>Lack of time, low harm awareness, fear of withdrawal or criticism</strong>; empowering interprofessional medication assessment distributes responsibility across the team. (p174)
+<strong>Lack of time, low harm awareness, fear of withdrawal or criticism</strong>; empowering interprofessional medication assessment distributes responsibility across the team. (p. 174)
 
 </details>
 
 <details class="study-self-check" data-check-key="12s:8"><summary>How did the pharmacist-led D-PRESCRIBE intervention engage older adults in deprescribing?</summary>
 
-<strong>Pharmacists gave educational brochures to patients and prescribers</strong>, engaging older adults actively and achieving discontinuation in almost half of intervention cases. (p175)
+<strong>Pharmacists gave educational brochures to patients and prescribers</strong>, engaging older adults actively and achieving discontinuation in almost half of intervention cases. (p. 175)
 
 </details>
 
 <details class="study-self-check" data-check-key="12s:9"><summary>Which three conditions make up the Mentation element, and how does their time course guide clinical response?</summary>
 
-<strong>Dementia, delirium, and depression</strong>: acute hours–days fluctuation prompts delirium workup, longstanding decline guides dementia support, and persistent low mood triggers depression evaluation. (p173, p175–176)
+<strong>Dementia, delirium, and depression</strong>: acute hours–days fluctuation prompts delirium workup, longstanding decline guides dementia support, and persistent low mood triggers depression evaluation. (pp. 173, 175–176)
 
 </details>
 
 <details class="study-self-check" data-check-key="12s:10"><summary>How does person-centered dementia care guide difficult clinical interactions?</summary>
 
-<strong>Know the person, accept reality, and do care with them</strong> (six fundamentals); treating behavior as communication reduces agitation and improves quality of life. (p175)
+<strong>Know the person, accept reality, and do care with them</strong> (six fundamentals); treating behavior as communication reduces agitation and improves quality of life. (p. 175)
 
 </details>
 
 <details class="study-self-check" data-check-key="12s:11"><summary>When should clinicians screen older adults for depression, and which four instruments are supported by evidence?</summary>
 
-<strong>Screen annually, post-grief, or when symptomatic</strong> using PHQ-2, PHQ-9, Geriatric Depression Scale, or short form; positive results require clinical evaluation and treatment. (p176)
+<strong>Screen annually, post-grief, or when symptomatic</strong> using PHQ-2, PHQ-9, Geriatric Depression Scale, or short form; positive results require clinical evaluation and treatment. (p. 176)
 
 </details>
 
 <details class="study-self-check" data-check-key="12s:12"><summary>Why are vision, hearing, chronic disease, and benzodiazepines all addressed under Mobility?</summary>
 
-<strong>All impair safe movement and increase fall risk</strong>; vision and hearing exams, benzodiazepine avoidance, chronic disease care, and tailored exercise preserve mobility. (p176)
+<strong>All impair safe movement and increase fall risk</strong>; vision and hearing exams, benzodiazepine avoidance, chronic disease care, and tailored exercise preserve mobility. (p. 176)
 
 </details>
 
 <details class="study-self-check" data-check-key="12s:13"><summary>What two pillars define a high-functioning interprofessional team, and what happens if cohesion is overemphasized?</summary>
 
-<strong>Function (effectiveness) and relationships (engagement)</strong>; overemphasizing cohesion can restrict communication and suppress open discussion of differing opinions. (p172)
+<strong>Function (effectiveness) and relationships (engagement)</strong>; overemphasizing cohesion can restrict communication and suppress open discussion of differing opinions. (p. 172)
 
 </details>
 
 <details class="study-self-check" data-check-key="12s:14"><summary>What outcomes changed after provider training in the Providence primary care example, and how should they be interpreted?</summary>
 
-<strong>Across 12 clinics, screening doubled, fall interventions quadrupled, high-risk prescribing fell 3%, hospitalizations dropped 2%–7%</strong>; separate process measures from clinical outcomes. (p177)
+<strong>Across 12 clinics, screening doubled, fall interventions quadrupled, high-risk prescribing fell 3%, hospitalizations dropped 2%–7%</strong>; separate process measures from clinical outcomes. (p. 177)
 
 </details>
 
 <details class="study-self-check" data-check-key="12s:15"><summary>How can routine primary care and hospital pathways operationalize the 4Ms, and what must be kept separate when citing the Hartford ADAPT clinical data?</summary>
 
-<strong>Preventive visits and 3x/day delirium pathways</strong>; separate delirium-vs-none (12 vs 4 days, 30% vs 70% home, 10% vs &lt;1% mortality) from ADAPT (16→10.6 days). (p177)
+<strong>Preventive visits and 3x/day delirium pathways</strong>; separate delirium-vs-none (12 vs 4 days, 30% vs 70% home, 10% vs &lt;1% mortality) from ADAPT (16→10.6 days). (p. 177)
 
 </details>
 

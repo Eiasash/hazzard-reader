@@ -637,91 +637,91 @@ If stopping insulin in Stage D, use daily urinalysis and give 6 units rapid-acti
 
 <details class="study-self-check" data-check-key="99s:recall-16"><summary>What share of older adults with diabetes have type 2 diabetes, and how does diabetes affect mortality and amputation risk in late life?</summary>
 
-<strong>About 90% have type 2 diabetes</strong>, doubling age-matched all-cause mortality and raising lower-extremity amputation risk ~10-fold due to vascular and neuropathic injury. (<a href="?chapter=99#p1560">p1560</a>)
+<strong>About 90% have type 2 diabetes</strong>, doubling age-matched all-cause mortality and raising lower-extremity amputation risk ~10-fold due to vascular and neuropathic injury. (<a href="?chapter=99#p1560">p. 1560</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="99s:recall-2"><summary>What eGFR and albuminuria values usually define diabetic kidney disease, and how is persistent albuminuria confirmed?</summary>
 
-<strong>eGFR &lt;60 mL/min/1.73 m² or albuminuria ≥30 mg/g creatinine</strong>, confirmed on 2 of 3 samples over 3–6 months to exclude transient elevation. (<a href="?chapter=99#p1562">p1562</a>)
+<strong>eGFR &lt;60 mL/min/1.73 m² or albuminuria ≥30 mg/g creatinine</strong>, confirmed on 2 of 3 samples over 3–6 months to exclude transient elevation. (<a href="?chapter=99#p1562">p. 1562</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="99s:recall-3"><summary>Which guideline provides Hazzard's Good, Intermediate, and Poor health glycemic framework, and what are the A1C ceilings and floors?</summary>
 
-<strong>2019 Endocrine Society</strong>: A1C &lt;7.5% (Good), &lt;8.0% (Intermediate), &lt;8.5% (Poor); add 0.5% floors (7.0%, 7.5%, 8.0%) on insulin, sulfonylureas, or glinides to prevent hypoglycemia. (<a href="?chapter=99#p1570">pp1570</a>)
+<strong>2019 Endocrine Society</strong>: A1C &lt;7.5% (Good), &lt;8.0% (Intermediate), &lt;8.5% (Poor); add 0.5% floors (7.0%, 7.5%, 8.0%) on insulin, sulfonylureas, or glinides to prevent hypoglycemia. (<a href="?chapter=99#p1570">p. 1570</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="99s:recall-4"><summary>Which sulfonylurea does Hazzard single out as not recommended in older adults, and what do the 2023 AGS Beers Criteria advise?</summary>
 
-<strong>Avoid glyburide</strong>; 2023 AGS Beers avoids first/second-line sulfonylureas unless safer agents are precluded, preferring short-acting glipizide over glyburide/glimepiride to prevent prolonged hypoglycemia. (<a href="?chapter=99#p1579">p1579</a>)
+<strong>Avoid glyburide</strong>; 2023 AGS Beers avoids first/second-line sulfonylureas unless safer agents are precluded, preferring short-acting glipizide over glyburide/glimepiride to prevent prolonged hypoglycemia. (<a href="?chapter=99#p1579">p. 1579</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="99s:recall-5"><summary>How should discordant diabetes diagnostic tests (for example, A1C 6.6% with FPG 114 mg/dL) be resolved in an asymptomatic older adult?</summary>
 
-<strong>Repeat the test above threshold</strong> (here, A1C ≥6.5% confirms diabetes), because asymptomatic diagnosis requires two abnormal tests to avoid false positives. (<a href="?chapter=99#p1561">p1561</a>)
+<strong>Repeat the test above threshold</strong> (here, A1C ≥6.5% confirms diabetes), because asymptomatic diagnosis requires two abnormal tests to avoid false positives. (<a href="?chapter=99#p1561">p. 1561</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="99s:recall-6"><summary>How does normal aging alter fasting versus postchallenge plasma glucose, and what primarily drives age-related insulin resistance?</summary>
 
-<strong>Fasting glucose rises slightly while postchallenge clearance slows dramatically</strong>, driven mainly by increased central adiposity and reduced physical activity impairing peripheral insulin sensitivity. (<a href="?chapter=99#p1563">p1563</a>)
+<strong>Fasting glucose rises slightly while postchallenge clearance slows dramatically</strong>, driven mainly by increased central adiposity and reduced physical activity impairing peripheral insulin sensitivity. (<a href="?chapter=99#p1563">p. 1563</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="99s:recall-7"><summary>In the Diabetes Prevention Program, how did intensive lifestyle intervention compare with metformin in participants older than 60 years?</summary>
 
-<strong>Lifestyle outperformed metformin after 60</strong>: 5%–7% weight loss cut diabetes over 70% (3 years) and delayed onset ~4 years (15 years), boosting insulin sensitivity. (<a href="?chapter=99#p1565">pp1565</a>)
+<strong>Lifestyle outperformed metformin after 60</strong>: 5%–7% weight loss cut diabetes over 70% (3 years) and delayed onset ~4 years (15 years), boosting insulin sensitivity. (<a href="?chapter=99#p1565">p. 1565</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="99s:recall-8"><summary>Which cognitive domain is prominently impaired in diabetes, and how do the Endocrine Society and ADA cognitive screening schedules differ?</summary>
 
-<strong>Frontal-lobe executive function</strong>; 2019 Endocrine Society screens at diagnosis (2–3 years normal, annually borderline), whereas ADA 2026 screens ≥65 initially and annually, safeguarding self-management. (<a href="?chapter=99#p1568">p1568</a>)
+<strong>Frontal-lobe executive function</strong>; 2019 Endocrine Society screens at diagnosis (2–3 years normal, annually borderline), whereas ADA 2026 screens ≥65 initially and annually, safeguarding self-management. (<a href="?chapter=99#p1568">p. 1568</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="99s:recall-9"><summary>Why are statins recommended for most older adults with diabetes, and how has the blood pressure target shifted in ADA 2026?</summary>
 
-<strong>Statins benefit within 1–2 years</strong> (2.5y, ADA 2026) unless end-stage; BP target tightened from &lt;140/90 to &lt;130/80 mm Hg when safe, reducing vascular events. (<a href="?chapter=99#p1571">p1571</a>)
+<strong>Statins benefit within 1–2 years</strong> (2.5y, ADA 2026) unless end-stage; BP target tightened from &lt;140/90 to &lt;130/80 mm Hg when safe, reducing vascular events. (<a href="?chapter=99#p1571">p. 1571</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="99s:recall-10"><summary>Which diabetic neuropathic pain drug classes are recommended as initial therapy in Hazzard versus ADA 2026?</summary>
 
-<strong>Hazzard: pregabalin, gabapentin, duloxetine</strong>; ADA 2026 recommends gabapentinoids, SNRIs, TCAs, or sodium channel blockers (combinations allowed), avoiding opioids/tramadol/tapentadol because toxicity and dependence outweigh benefit. (<a href="?chapter=99#p1573">p1573</a>)
+<strong>Hazzard: pregabalin, gabapentin, duloxetine</strong>; ADA 2026 recommends gabapentinoids, SNRIs, TCAs, or sodium channel blockers (combinations allowed), avoiding opioids/tramadol/tapentadol because toxicity and dependence outweigh benefit. (<a href="?chapter=99#p1573">p. 1573</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="99s:recall-11"><summary>What is the ADA weekly physical activity prescription for older adults with diabetes?</summary>
 
-<strong>≥150 min/week moderate aerobic</strong> over ≥3 days (≤2 consecutive days off), plus ≥2x/week resistance and flexibility/balance training, improving insulin sensitivity and preventing falls. (<a href="?chapter=99#p1574">p1574</a>)
+<strong>≥150 min/week moderate aerobic</strong> over ≥3 days (≤2 consecutive days off), plus ≥2x/week resistance and flexibility/balance training, improving insulin sensitivity and preventing falls. (<a href="?chapter=99#p1574">p. 1574</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="99s:recall-12"><summary>What is the eGFR contraindication for metformin, and how does current practice update SGLT-2 inhibitor eGFR cutoffs in CKD?</summary>
 
-<strong>Metformin: contraindicated eGFR &lt;30</strong> mL/min/1.73 m²; ADA/KDIGO initiate SGLT2i at eGFR ≥20 (vs Hazzard 25–30) and continue below 20 until intolerance/dialysis for cardiorenal protection. (<a href="?chapter=99#p1576">p1576</a>)
+<strong>Metformin: contraindicated eGFR &lt;30</strong> mL/min/1.73 m²; ADA/KDIGO initiate SGLT2i at eGFR ≥20 (vs Hazzard 25–30) and continue below 20 until intolerance/dialysis for cardiorenal protection. (<a href="?chapter=99#p1576">p. 1576</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="99s:recall-13"><summary>How does the ADA 2026 insulin simplification algorithm handle morning basal insulin, premixed insulin, and prandial doses ≤10 units versus above 10 units?</summary>
 
-<strong>Morning basal (90–150 mg/dL)</strong>, premixed to 70% TDD; stop prandial ≤10 U (noninsulin; metformin if eGFR ≥45), halve/taper &gt;10 U, avoid bedtime, preventing hypoglycemia. (<a href="?chapter=99#p1581">p1581</a>)
+<strong>Morning basal (90–150 mg/dL)</strong>, premixed to 70% TDD; stop prandial ≤10 U (noninsulin; metformin if eGFR ≥45), halve/taper &gt;10 U, avoid bedtime, preventing hypoglycemia. (<a href="?chapter=99#p1581">p. 1581</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="99s:recall-14"><summary>Which physiologic aging changes and organ impairments increase hypoglycemia risk in older adults with diabetes?</summary>
 
-<strong>Blunted β-adrenergic/autonomic, glucagon, and growth-hormone responses</strong>, renal insufficiency (insulin/sulfonylurea clearance), severe hepatic failure (glucose production), and cognitive/sensory/functional deficits impair symptom recognition and recovery. (<a href="?chapter=99#p1584">p1584</a>)
+<strong>Blunted β-adrenergic/autonomic, glucagon, and growth-hormone responses</strong>, renal insufficiency (insulin/sulfonylurea clearance), severe hepatic failure (glucose production), and cognitive/sensory/functional deficits impair symptom recognition and recovery. (<a href="?chapter=99#p1584">p. 1584</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="99s:recall-15"><summary>What distinguishes HHS from DKA in older adults, and what is the management approach for end-of-life Stage B (months prognosis)?</summary>
 
-<strong>HHS: severe volume depletion, hyperosmolality, renal insufficiency without ketoacidosis</strong> (treat fluids/sodium, precipitant, insulin); Stage B simplifies regimens and relaxes diet (108–270 mg/dL) for comfort. (<a href="?chapter=99#p1585">p1585</a>)
+<strong>HHS: severe volume depletion, hyperosmolality, renal insufficiency without ketoacidosis</strong> (treat fluids/sodium, precipitant, insulin); Stage B simplifies regimens and relaxes diet (108–270 mg/dL) for comfort. (<a href="?chapter=99#p1585">p. 1585</a>)
 
 </details>
 

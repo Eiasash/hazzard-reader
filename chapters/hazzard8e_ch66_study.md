@@ -402,7 +402,7 @@ Avoid unmonitored calorie restriction in frail or undernourished older adults. *
 | Ferritin ≤75 ng/mL | Iron replacement threshold in restless legs syndrome (or TSAT <20%) | — |
 | Up to 34% | Behavioral hospital admissions from undetected medical illness (exclude delirium first) | — |
 
-<p class="section-sources">Sources: <a href="?chapter=66#p1022">Hazzard p. 1022–1041</a></p>
+<p class="section-sources">Sources: <a href="?chapter=66#p1022">Hazzard pp. 1022–1041</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a99db0fa2bd1efb781390683">Asked 1x · 2020</a></p>
 
 ## Israeli context
@@ -417,91 +417,91 @@ Avoid unmonitored calorie restriction in frail or undernourished older adults. *
 
 <details class="study-self-check" data-check-key="66s:1"><summary>What should be established before labeling new psychosis as primary?</summary>
 
-<strong>Establish baseline, time course, medical/substance exposures, mood, and cognition</strong> via collateral history, because delirium and secondary causes must be excluded first. (<a href="?chapter=66#p1025">p1025</a>)
+<strong>Establish baseline, time course, medical/substance exposures, mood, and cognition</strong> via collateral history, because delirium and secondary causes must be excluded first. (<a href="?chapter=66#p1025">p. 1025</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="66s:2"><summary>How does delusional disorder differ from schizophrenia?</summary>
 
-<strong>Persistent delusions (≥1 month) predominate without broader psychotic features</strong>, lacking schizophrenia's prominent hallucinations, disorganized speech or behavior, or negative symptoms. (<a href="?chapter=66#p1026">p1026</a>)
+<strong>Persistent delusions (≥1 month) predominate without broader psychotic features</strong>, lacking schizophrenia's prominent hallucinations, disorganized speech or behavior, or negative symptoms. (<a href="?chapter=66#p1026">p. 1026</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="66s:3"><summary>Why is an antipsychotic decision particularly consequential in dementia?</summary>
 
-<strong>Antipsychotics carry boxed warnings for mortality and cerebrovascular events</strong> plus severe Lewy body sensitivity; prioritize nonpharmacologic care, start at 25%–50% dose, and taper. (<a href="?chapter=66#p1027">p1027</a>)
+<strong>Antipsychotics carry boxed warnings for mortality and cerebrovascular events</strong> plus severe Lewy body sensitivity; prioritize nonpharmacologic care, start at 25%–50% dose, and taper. (<a href="?chapter=66#p1027">p. 1027</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="66s:4"><summary>What should an interview cover when suicide risk is suspected?</summary>
 
-<strong>Ask directly about thoughts, intent, plans, preparation, means, prior attempts, and supports</strong>; direct inquiry clarifies risk without increasing suicidal ideation. (<a href="?chapter=66#p1029">p1029</a>)
+<strong>Ask directly about thoughts, intent, plans, preparation, means, prior attempts, and supports</strong>; direct inquiry clarifies risk without increasing suicidal ideation. (<a href="?chapter=66#p1029">p. 1029</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="66s:5"><summary>What response is appropriate to high acute suicide risk?</summary>
 
-<strong>Arrange emergent psychiatric evaluation, supervision, means removal, and collaborative safety planning</strong> (not no-suicide contracts), engaging supports to secure immediate safety. (<a href="?chapter=66#p1030">p1030</a>)
+<strong>Arrange emergent psychiatric evaluation, supervision, means removal, and collaborative safety planning</strong> (not no-suicide contracts), engaging supports to secure immediate safety. (<a href="?chapter=66#p1030">p. 1030</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="66s:6"><summary>What symptom distinguishes generalized anxiety from ordinary transient concern?</summary>
 
-<strong>Persistent, excessive, uncontrollable worry for ≥6 months</strong> plus ≥3 of 6 somatic/cognitive symptoms, distinguishing generalized anxiety by impairing daily functioning. (<a href="?chapter=66#p1032">p1032</a>)
+<strong>Persistent, excessive, uncontrollable worry for ≥6 months</strong> plus ≥3 of 6 somatic/cognitive symptoms, distinguishing generalized anxiety by impairing daily functioning. (<a href="?chapter=66#p1032">p. 1032</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="66s:7"><summary>Why investigate physical causes of newly appearing panic symptoms in late life?</summary>
 
-<strong>Panic disorder rarely begins after age 65</strong>, so new late-life panic attacks strongly suggest underlying cardiopulmonary, neurologic, or medication/substance causes. (<a href="?chapter=66#p1032">p1032</a>)
+<strong>Panic disorder rarely begins after age 65</strong>, so new late-life panic attacks strongly suggest underlying cardiopulmonary, neurologic, or medication/substance causes. (<a href="?chapter=66#p1032">p. 1032</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="66s:8"><summary>Which medication class is the cornerstone pharmacotherapy for persistent generalized anxiety in an older adult after limited psychotherapy benefit?</summary>
 
-<strong>An SSRI or SNRI</strong> (e.g. citalopram ≤20 mg/day over age 65) alongside ongoing psychotherapy, offering better safety and tolerability after excluding aggravating drugs. (<a href="?chapter=66#p1033">p1033</a>)
+<strong>An SSRI or SNRI</strong> (e.g. citalopram ≤20 mg/day over age 65) alongside ongoing psychotherapy, offering better safety and tolerability after excluding aggravating drugs. (<a href="?chapter=66#p1033">p. 1033</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="66s:9"><summary>What medication review should precede a new anxiolytic?</summary>
 
-<strong>Identify and reduce unnecessary polypharmacy or aggravating drugs</strong> (such as oxybutynin), because they frequently provoke subclinical delirium or secondary anxiety. (<a href="?chapter=66#p1034">p1034</a>)
+<strong>Identify and reduce unnecessary polypharmacy or aggravating drugs</strong> (such as oxybutynin), because they frequently provoke subclinical delirium or secondary anxiety. (<a href="?chapter=66#p1034">p. 1034</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="66s:10"><summary>How does the chapter approach initial anxiolytic dosing in older adults?</summary>
 
-<strong>Start at half the younger-adult dose</strong> (citalopram ≤20 mg/day >65; escitalopram 10 mg/day), monitoring sodium to avoid toxicity and SIADH. (<a href="?chapter=66#p1034">p1034</a>)
+<strong>Start at half the younger-adult dose</strong> (citalopram ≤20 mg/day >65; escitalopram 10 mg/day), monitoring sodium to avoid toxicity and SIADH. (<a href="?chapter=66#p1034">p. 1034</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="66s:11"><summary>Is buspirone an immediate rescue medicine in this discussion?</summary>
 
-<strong>No, buspirone is not a rescue drug</strong>, because it typically requires 2 to 4 weeks to reach maximal anxiolytic efficacy. (<a href="?chapter=66#p1034">p1034</a>)
+<strong>No, buspirone is not a rescue drug</strong>, because it typically requires 2 to 4 weeks to reach maximal anxiolytic efficacy. (<a href="?chapter=66#p1034">p. 1034</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="66s:12"><summary>Why be cautious with benzodiazepines in late-life anxiety?</summary>
 
-<strong>Benzodiazepines impair cognition and driving and increase delirium, falls, and fractures</strong>, while causing dependence and respiratory-depression overdose risk with opioids. (<a href="?chapter=66#p1034">p1034</a>)
+<strong>Benzodiazepines impair cognition and driving and increase delirium, falls, and fractures</strong>, while causing dependence and respiratory-depression overdose risk with opioids. (<a href="?chapter=66#p1034">p. 1034</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="66s:13"><summary>Which approaches have a durable role in insomnia management?</summary>
 
-<strong>First-line CBT-I and addressing perpetuating medical/drug or primary sleep causes</strong>, avoiding Z-drugs because behavioral care gives durable sleep without sedative harms. (<a href="?chapter=66#p1034">p1034</a>)
+<strong>First-line CBT-I and addressing perpetuating medical/drug or primary sleep causes</strong>, avoiding Z-drugs because behavioral care gives durable sleep without sedative harms. (<a href="?chapter=66#p1034">p. 1034</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="66s:14"><summary>How can a longstanding personality pattern be distinguished from a newly active illness?</summary>
 
-<strong>Document lifelong onset (adolescence/early adulthood) via multiple informants</strong>, because newly active mood, anxiety, cognitive, or medical illness must be treated first. (<a href="?chapter=66#p1039">p1039</a>)
+<strong>Document lifelong onset (adolescence/early adulthood) via multiple informants</strong>, because newly active mood, anxiety, cognitive, or medical illness must be treated first. (<a href="?chapter=66#p1039">p. 1039</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="66s:15"><summary>What can successful aging mean in someone with chronic psychiatric illness?</summary>
 
-<strong>Resilience, adaptation, optimism, social participation, and functional or symptomatic gains</strong> can coexist with chronic diagnosis, reflecting better adherence and occasional sustained remission. (<a href="?chapter=66#p1040">p1040</a>)
+<strong>Resilience, adaptation, optimism, social participation, and functional or symptomatic gains</strong> can coexist with chronic diagnosis, reflecting better adherence and occasional sustained remission. (<a href="?chapter=66#p1040">p. 1040</a>)
 
 </details>
 

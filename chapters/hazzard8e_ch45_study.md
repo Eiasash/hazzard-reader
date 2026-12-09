@@ -464,91 +464,91 @@ Past-exam questions linked to this chapter (9):
 
 <details class="study-self-check" data-check-key="45s:recall-1"><summary>What share of syncope in older adults is cardiac, what proportion remains unexplained, and what are the 1-year outcomes after an ED syncope visit?</summary>
 
-<strong>About one-third cardiac, up to 40% unexplained</strong>; 1-year ED outcomes are 7% mortality, 16% rehospitalization, 6.0% device insertion, as cardiac syncope raises mortality. (<a href="?chapter=45#p665">p665</a>)
+<strong>About one-third cardiac, up to 40% unexplained</strong>; 1-year ED outcomes are 7% mortality, 16% rehospitalization, 6.0% device insertion, as cardiac syncope raises mortality. (<a href="?chapter=45#p665">p. 665</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="45s:recall-2"><summary>How does normal aging alter the baroreflex and sympathetic response to standing, and why is postural heart rate unreliable for detecting hypovolemia?</summary>
 
-<strong>Aging blunts baroreflex sensitivity and beta-adrenergic signaling</strong>, diminishing standing vasoconstriction and cardioacceleration despite higher basal sympathetic tone, making postural heart-rate rise unreliable for hypovolemia. (<a href="?chapter=45#p666">p666</a>)
+<strong>Aging blunts baroreflex sensitivity and beta-adrenergic signaling</strong>, diminishing standing vasoconstriction and cardioacceleration despite higher basal sympathetic tone, making postural heart-rate rise unreliable for hypovolemia. (<a href="?chapter=45#p666">p. 666</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="45s:recall-3"><summary>What blood pressure criteria define classical orthostatic hypotension, how should it be measured, and what threshold applies in supine hypertension?</summary>
 
-<strong>≥20 SBP and/or ≥10 DBP mmHg drop</strong> (≥30/≥15 if supine hypertensive); average 2 supine readings (5 min), recheck 0/1/3 min (>3 min: delayed OH). (<a href="?chapter=45#p667">p667</a>)
+<strong>≥20 SBP and/or ≥10 DBP mmHg drop</strong> (≥30/≥15 if supine hypertensive); average 2 supine readings (5 min), recheck 0/1/3 min (>3 min: delayed OH). (<a href="?chapter=45#p667">p. 667</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="45s:recall-4"><summary>Why are alpha-1 blockers particularly hazardous in older adults, and how does chronic hypertension affect cerebral autoregulation?</summary>
 
-<strong>Baroreflex impairment mimics partial beta-blockade</strong>, so alpha-1 blockers (especially with beta-blockers) cause OH/syncope; chronic hypertension shifts cerebral autoregulation upward, risking ischemia during BP falls. (<a href="?chapter=45#p668">p668</a>)
+<strong>Baroreflex impairment mimics partial beta-blockade</strong>, so alpha-1 blockers (especially with beta-blockers) cause OH/syncope; chronic hypertension shifts cerebral autoregulation upward, risking ischemia during BP falls. (<a href="?chapter=45#p668">p. 668</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="45s:recall-5"><summary>What defines postprandial hypotension, what is its primary physiologic mechanism, and how common is it in nursing homes and unexplained syncope?</summary>
 
-<strong>≥20 mmHg SBP drop within 2h post-meal</strong> from splanchnic pooling and blunted sympathetic compensation; affects 24%–36% of nursing-home residents and 50% with unexplained syncope. (<a href="?chapter=45#p668">p668</a>)
+<strong>≥20 mmHg SBP drop within 2h post-meal</strong> from splanchnic pooling and blunted sympathetic compensation; affects 24%–36% of nursing-home residents and 50% with unexplained syncope. (<a href="?chapter=45#p668">p. 668</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="45s:recall-6"><summary>How is multiple system atrophy (MSA) distinguished clinically and biochemically from Parkinson disease and Lewy body dementia?</summary>
 
-<strong>Normal resting norepinephrine fails to rise on standing</strong>; poor levodopa response, no hallucinations/early dementia, and laryngeal stridor reflect central autonomic degeneration sparing cortex. (<a href="?chapter=45#p668">p668</a>)
+<strong>Normal resting norepinephrine fails to rise on standing</strong>; poor levodopa response, no hallucinations/early dementia, and laryngeal stridor reflect central autonomic degeneration sparing cortex. (<a href="?chapter=45#p668">p. 668</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="45s:recall-7"><summary>How long should carotid sinus massage be performed, and when does the maximal heart-rate fall occur?</summary>
 
-<strong>Massage 5 to 10 seconds</strong> per side sequentially under continuous HR/BP monitoring; maximal heart-rate fall occurs within 5 seconds because vagal slowing peaks rapidly. (<a href="?chapter=45#p669">p669</a>)
+<strong>Massage 5 to 10 seconds</strong> per side sequentially under continuous HR/BP monitoring; maximal heart-rate fall occurs within 5 seconds because vagal slowing peaks rapidly. (<a href="?chapter=45#p669">p. 669</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="45s:recall-8"><summary>What objective cutoffs define carotid sinus hypersensitivity (CSH) versus carotid sinus syndrome (CSS), and when is carotid sinus massage contraindicated?</summary>
 
-<strong>CSH: ≥3s asystole and/or ≥50-mmHg SBP drop; CSS reproduces syncope</strong>. Avoid in carotid bruits/occlusion, heart block, or TIA/stroke/MI ≤3 months (embolic/arrest risk). (<a href="?chapter=77#p1195">p1195</a>)
+<strong>CSH: ≥3s asystole and/or ≥50-mmHg SBP drop; CSS reproduces syncope</strong>. Avoid in carotid bruits/occlusion, heart block, or TIA/stroke/MI ≤3 months (embolic/arrest risk). (<a href="?chapter=77#p1195">p. 1195</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="45s:recall-9"><summary>Which clinical features distinguish a generalized tonic-clonic seizure from convulsive syncope?</summary>
 
-<strong>Seizures last 30–60 s with minutes–hours postictal confusion</strong> (syncope: ≤15 s, <5 min), plus muscle soreness and tongue biting, because cortical discharge prolongs recovery. (<a href="?chapter=45#p669">p669</a>)
+<strong>Seizures last 30–60 s with minutes–hours postictal confusion</strong> (syncope: ≤15 s, <5 min), plus muscle soreness and tongue biting, because cortical discharge prolongs recovery. (<a href="?chapter=45#p669">p. 669</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="45s:recall-10"><summary>Which diagnostic test had the highest yield in hospitalized older adults with syncope, and what cardiac biomarker thresholds predict MACE after an ED syncope visit?</summary>
 
-<strong>Postural BP measurement had the highest yield</strong> (performed in 38%); MACE predictors are abnormal troponin, BNP ≥300, and NT-proBNP >156 pg/mL, flagging myocardial injury/strain. (<a href="?chapter=45#p672">p672</a>)
+<strong>Postural BP measurement had the highest yield</strong> (performed in 38%); MACE predictors are abnormal troponin, BNP ≥300, and NT-proBNP >156 pg/mL, flagging myocardial injury/strain. (<a href="?chapter=45#p672">p. 672</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="45s:recall-11"><summary>What proportion of ED syncope patients suffer a serious outcome within 7 to 30 days, and what key ECG and clinical findings mandate hospital admission?</summary>
 
-<strong>~10% have serious 7–30-day outcomes</strong>; admit for unstable vitals, ACS/CHF, Hct <30%, exertional syncope, or prolonged QT, bradycardia <40/min, Brugada, VT (high short-term risk). (<a href="?chapter=45#p673">p673</a>)
+<strong>~10% have serious 7–30-day outcomes</strong>; admit for unstable vitals, ACS/CHF, Hct <30%, exertional syncope, or prolonged QT, bradycardia <40/min, Brugada, VT (high short-term risk). (<a href="?chapter=45#p673">p. 673</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="45s:recall-12"><summary>What is the diagnostic yield of a 24-hour ambulatory Holter monitor in an unselected syncope population, and when can longer monitoring help?</summary>
 
-<strong>Only 1%–2% yield in unselected patients</strong>; reserve Holter for daily symptoms, and use early implantable loop recorders for infrequent recurrent syncope to capture arrhythmias. (<a href="?chapter=45#p671">p671</a>)
+<strong>Only 1%–2% yield in unselected patients</strong>; reserve Holter for daily symptoms, and use early implantable loop recorders for infrequent recurrent syncope to capture arrhythmias. (<a href="?chapter=45#p671">p. 671</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="45s:recall-13"><summary>How do episode duration and audiometry separate BPPV, Ménière disease, recurrent vestibulopathy, and acoustic neuroma?</summary>
 
-<strong>BPPV <1 min, normal hearing; Ménière 20min–12h, low-frequency SNHL</strong>; recurrent vestibulopathy spares hearing; acoustic neuroma causes gradual unilateral high-frequency SNHL (retrocochlear compression). (<a href="?chapter=45#p670">p670</a>)
+<strong>BPPV <1 min, normal hearing; Ménière 20min–12h, low-frequency SNHL</strong>; recurrent vestibulopathy spares hearing; acoustic neuroma causes gradual unilateral high-frequency SNHL (retrocochlear compression). (<a href="?chapter=45#p670">p. 670</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="45s:recall-14"><summary>What head-turn angle and four criteria establish posterior-canal BPPV on the Dix-Hallpike maneuver, and when should HINTS be used instead?</summary>
 
-<strong>45° head turn</strong> (~20° extension): torsional-upbeating nystagmus, 1–5s latency, 10–20s duration, fatigability. Use HINTS strictly for acute continuous vertigo (spontaneous nystagmus) to exclude stroke. (<a href="?chapter=45#p673">p673</a>)
+<strong>45° head turn</strong> (~20° extension): torsional-upbeating nystagmus, 1–5s latency, 10–20s duration, fatigability. Use HINTS strictly for acute continuous vertigo (spontaneous nystagmus) to exclude stroke. (<a href="?chapter=45#p673">p. 673</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="45s:recall-15"><summary>What is the first-line step for orthostatic hypotension, what are the drug and pacing highlights for syncope, and what changes does current guidance make to BPPV management?</summary>
 
-<strong>Withdraw culprit OH drugs first</strong> (midodrine, droxidopa, fludrocortisone 0.05–0.2 mg/d if severe); dual-chamber pacing abolishes 85%–90% cardioinhibitory CSS syncope; Epley avoids restrictions or suppressants. (<a href="?chapter=45#p675">p675</a>)
+<strong>Withdraw culprit OH drugs first</strong> (midodrine, droxidopa, fludrocortisone 0.05–0.2 mg/d if severe); dual-chamber pacing abolishes 85%–90% cardioinhibitory CSS syncope; Epley avoids restrictions or suppressants. (<a href="?chapter=45#p675">p. 675</a>)
 
 </details>
 

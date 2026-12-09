@@ -410,7 +410,7 @@ Most tumors are infiltrating ductal carcinomas, and 70% to 80% express ER. Stage
 | Every 1–2 yr | Follow-up mammography if life expectancy ≥5–10 yr | — |
 | 5–10 yr; yearly | Tamoxifen duration (including men); annual gynecologic exam | — |
 
-<p class="section-sources">Sources: <a href="?chapter=89#p1395">Hazzard p. 1395–1406</a></p>
+<p class="section-sources">Sources: <a href="?chapter=89#p1395">Hazzard pp. 1395–1406</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-550fdfd2885a7718c788d9b9,mcq-6b33c388396f05e09b68141c,mcq-e761fdbaf9a3e692c91a5d37,mcq-754300e4e14e133ec8506c3d">Asked 4x · 2026, 2025, 2024, 2020</a></p>
 
 ## Israeli context
@@ -430,91 +430,91 @@ Most tumors are infiltrating ductal carcinomas, and 70% to 80% express ER. Stage
 
 <details class="study-self-check" data-check-key="89s:recall-1"><summary>When should screening mammography be considered in women aged 75 and older?</summary>
 
-<strong>Screen annually or biennially if life expectancy exceeds 10 years</strong>; at 5 to 10 years, mortality benefit is unlikely, so use shared decision-making. (<a href="?chapter=89#p1397">p1397</a>)
+<strong>Screen annually or biennially if life expectancy exceeds 10 years</strong>; at 5 to 10 years, mortality benefit is unlikely, so use shared decision-making. (<a href="?chapter=89#p1397">p. 1397</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="89s:recall-2"><summary>Which reproductive and lifestyle factors increase the risk of breast cancer?</summary>
 
-<strong>Early menarche, first birth >30, late menopause, postmenopausal obesity, prolonged combined HRT, moderate/excess alcohol</strong> (dense breasts, possibly smoking) carry relative risks 1.1 to >4. (<a href="?chapter=89#p1396">p1396</a>)
+<strong>Early menarche, first birth >30, late menopause, postmenopausal obesity, prolonged combined HRT, moderate/excess alcohol</strong> (dense breasts, possibly smoking) carry relative risks 1.1 to >4. (<a href="?chapter=89#p1396">p. 1396</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="89s:recall-3"><summary>Which features may preclude breast-conserving surgery?</summary>
 
-<strong>≥2 multiquadrant tumors, >5 cm tumor-to-breast ratio, diffuse suspicious microcalcifications, prior chest irradiation, or positive margins despite re-excision</strong> risk local failure. (<a href="?chapter=89#p1400">p1400</a>)
+<strong>≥2 multiquadrant tumors, >5 cm tumor-to-breast ratio, diffuse suspicious microcalcifications, prior chest irradiation, or positive margins despite re-excision</strong> risk local failure. (<a href="?chapter=89#p1400">p. 1400</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="89s:recall-4"><summary>In which older women is it generally acceptable to omit axillary assessment?</summary>
 
-<strong>Women ≥70 with ≤2 cm, clinically node-negative, ER+ cancer taking ≥5 years endocrine therapy</strong> (or conserved postmenopausal ≥50, negative ultrasound, grade 1–2, HR+/HER2−). (<a href="?chapter=89#p1400">p1400</a>)
+<strong>Women ≥70 with ≤2 cm, clinically node-negative, ER+ cancer taking ≥5 years endocrine therapy</strong> (or conserved postmenopausal ≥50, negative ultrasound, grade 1–2, HR+/HER2−). (<a href="?chapter=89#p1400">p. 1400</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="89s:recall-5"><summary>Which older women may be spared radiotherapy after breast-conserving surgery, and what is the cost in recurrence?</summary>
 
-<strong>Women with HR-positive, node-negative tumors ≤3 cm taking endocrine therapy</strong>; 10-year in-breast recurrence is ~10% without radiation versus 2%–3% with it (similar survival). (<a href="?chapter=89#p1400">p1400</a>)
+<strong>Women with HR-positive, node-negative tumors ≤3 cm taking endocrine therapy</strong>; 10-year in-breast recurrence is ~10% without radiation versus 2%–3% with it (similar survival). (<a href="?chapter=89#p1400">p. 1400</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="89s:recall-6"><summary>What is the first treatment for hormone receptor-positive metastatic breast cancer?</summary>
 
-<strong>Initial endocrine therapy (usually an aromatase inhibitor plus a CDK4/6 inhibitor)</strong>, unless metastases are rapidly progressive or life-threatening; monitor for myelosuppression or diarrhea. (<a href="?chapter=89#p1403">p1403</a>)
+<strong>Initial endocrine therapy (usually an aromatase inhibitor plus a CDK4/6 inhibitor)</strong>, unless metastases are rapidly progressive or life-threatening; monitor for myelosuppression or diarrhea. (<a href="?chapter=89#p1403">p. 1403</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="89s:recall-7"><summary>Apart from myelosuppression and nausea, which toxicity does cyclophosphamide cause?</summary>
 
-<strong>Cystitis (sometimes hemorrhagic)</strong>, caused by its metabolite acrolein, so hydration must be maintained. (<a href="?chapter=89#p1404">p1404</a>)
+<strong>Cystitis (sometimes hemorrhagic)</strong>, caused by its metabolite acrolein, so hydration must be maintained. (<a href="?chapter=89#p1404">p. 1404</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="89s:recall-8"><summary>What are the listed toxicities of trastuzumab, and how is the heart monitored?</summary>
 
-<strong>Cardiomyopathy and infusion reactions</strong>; assess left ventricular ejection fraction before starting and regularly (every 3 months) during treatment, most carefully after anthracyclines. (<a href="?chapter=89#p1404">p1404</a>)
+<strong>Cardiomyopathy and infusion reactions</strong>; assess left ventricular ejection fraction before starting and regularly (every 3 months) during treatment, most carefully after anthracyclines. (<a href="?chapter=89#p1404">p. 1404</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="89s:recall-9"><summary>How do the side effects of aromatase inhibitors and tamoxifen differ?</summary>
 
-<strong>Aromatase inhibitors cause arthralgias and bone density loss; tamoxifen causes vaginal effects, rare thrombosis, and endometrial hyperplasia/carcinoma</strong> (both: hot flashes; assess baseline fracture risk). (<a href="?chapter=89#p1404">p1404</a>)
+<strong>Aromatase inhibitors cause arthralgias and bone density loss; tamoxifen causes vaginal effects, rare thrombosis, and endometrial hyperplasia/carcinoma</strong> (both: hot flashes; assess baseline fracture risk). (<a href="?chapter=89#p1404">p. 1404</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="89s:recall-10"><summary>What do the breast cancer prevention trials of estrogen-lowering drugs show, and which older women should be considered for preventive therapy?</summary>
 
-<strong>SERMs and aromatase inhibitors roughly halve incidence without survival benefit</strong>; consider only select high-risk older women with life expectancy ≥10 years. (<a href="?chapter=89#p1405">p1405</a>)
+<strong>SERMs and aromatase inhibitors roughly halve incidence without survival benefit</strong>; consider only select high-risk older women with life expectancy ≥10 years. (<a href="?chapter=89#p1405">p. 1405</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="89s:recall-11"><summary>Which two CARG-BC predictors carry the most points, and what totals define low, intermediate and high risk?</summary>
 
-<strong>Planned treatment >3 months and ≥1 fall in 6 months (4 points each)</strong>; anthracycline adds 1. Age ≥65: low 0–5, intermediate 6–11, high ≥12. (<a href="?chapter=89#p1402">p1402</a>)
+<strong>Planned treatment >3 months and ≥1 fall in 6 months (4 points each)</strong>; anthracycline adds 1. Age ≥65: low 0–5, intermediate 6–11, high ≥12. (<a href="?chapter=89#p1402">p. 1402</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="89s:recall-12"><summary>Why is axillary staging generally not done for ductal carcinoma in situ, and when may excision alone suffice?</summary>
 
-<strong>Axillary staging finds metastases in <1%</strong>; excision alone (without radiation) may suit lesions <2.5 cm with margins >1 cm. (<a href="?chapter=89#p1399">p1399</a>)
+<strong>Axillary staging finds metastases in <1%</strong>; excision alone (without radiation) may suit lesions <2.5 cm with margins >1 cm. (<a href="?chapter=89#p1399">p. 1399</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="89s:recall-13"><summary>When is radiation recommended after mastectomy, and what does it achieve?</summary>
 
-<strong>Tumors >5 cm or ≥4 positive nodes</strong> (or reasonably any node-positive cancer); it reduces local recurrence 70% and improves breast cancer–specific survival. (<a href="?chapter=89#p1400">p1400</a>)
+<strong>Tumors >5 cm or ≥4 positive nodes</strong> (or reasonably any node-positive cancer); it reduces local recurrence 70% and improves breast cancer–specific survival. (<a href="?chapter=89#p1400">p. 1400</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="89s:recall-14"><summary>A man with ER-positive breast cancer cannot take tamoxifen because of a previous pulmonary embolism. What adjuvant endocrine therapy fits?</summary>
 
-<strong>An aromatase inhibitor plus gonadal suppression (GnRH agonist or antagonist)</strong>; an AI alone is insufficient, and tamoxifen remains preferred when it can be given. (<a href="?chapter=89#p1406">p1406</a>)
+<strong>An aromatase inhibitor plus gonadal suppression (GnRH agonist or antagonist)</strong>; an AI alone is insufficient, and tamoxifen remains preferred when it can be given. (<a href="?chapter=89#p1406">p. 1406</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="89s:recall-15"><summary>What is the follow-up schedule after early breast cancer, and which routine tests are not done?</summary>
 
-<strong>History/exam q3–6mo (yr 1–3), q6–12mo (yr 3–5), then yearly; yearly mammogram</strong> and gynecologic exam (tamoxifen, intact uterus); no routine labs, tumor markers, or asymptomatic imaging. (<a href="?chapter=89#p1405">p1405</a>)
+<strong>History/exam q3–6mo (yr 1–3), q6–12mo (yr 3–5), then yearly; yearly mammogram</strong> and gynecologic exam (tamoxifen, intact uterus); no routine labs, tumor markers, or asymptomatic imaging. (<a href="?chapter=89#p1405">p. 1405</a>)
 
 </details>
 

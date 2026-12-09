@@ -254,7 +254,7 @@ Revisit preferences as health evolves, and include surrogates so they grasp **nu
 | 5 years | Advance directive and POA validity (Dying Patient Law, 2005) | — |
 | 24/7 | Home hospice care basket (MoH Circular 30/2009) | — |
 
-<p class="section-sources">Sources: <a href="?chapter=71#p1089">Hazzard p. 1089–1095</a></p>
+<p class="section-sources">Sources: <a href="?chapter=71#p1089">Hazzard pp. 1089–1095</a></p>
 
 ## Israeli context
 
@@ -278,91 +278,91 @@ Revisit preferences as health evolves, and include surrogates so they grasp **nu
 
 <details class="study-self-check" data-check-key="71s:1"><summary>When should serious-illness and goals-of-care conversations begin, and how big is the desire-versus-delivery gap?</summary>
 
-<strong>Begin early and revisit iteratively; 61%–91% of older adults desire vs 2%–29% frail completion</strong>, preserving participation before crises. (<a href="?chapter=71#p1089">p1089</a>)
+<strong>Begin early and revisit iteratively; 61%–91% of older adults desire vs 2%–29% frail completion</strong>, preserving participation before crises. (<a href="?chapter=71#p1089">p. 1089</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="71s:2"><summary>What belongs in Step 1 (Prepare) for outpatient versus inpatient goals-of-care meetings?</summary>
 
-<strong>Outpatient: protected time; inpatient: private room and interdisciplinary staff; both: patient-chosen supporters and clinician premeeting</strong> to align prognosis and agenda. (<a href="?chapter=71#p1090">p1090</a>)
+<strong>Outpatient: protected time; inpatient: private room and interdisciplinary staff; both: patient-chosen supporters and clinician premeeting</strong> to align prognosis and agenda. (<a href="?chapter=71#p1090">p. 1090</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="71s:3"><summary>Which two separate preference questions must be clarified in Step 2 before giving detailed medical or prognostic information?</summary>
 
-<strong>Ask desired information amount (direct or surrogate) and decision-making role</strong> (independent, shared, or clinician-guided) after eliciting baseline understanding to tailor disclosure. (<a href="?chapter=71#p1090">p1090</a>)
+<strong>Ask desired information amount (direct or surrogate) and decision-making role</strong> (independent, shared, or clinician-guided) after eliciting baseline understanding to tailor disclosure. (<a href="?chapter=71#p1090">p. 1090</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="71s:4"><summary>What are the three steps of ASK–TELL–ASK, and what misprint appears in Hazzard's text?</summary>
 
-<strong>Ask baseline understanding, Tell short jargon-free chunks, Ask patient summary</strong>; repeat as needed to confirm true comprehension. (<a href="?chapter=71#p1090">p1090</a>)
+<strong>Ask baseline understanding, Tell short jargon-free chunks, Ask patient summary</strong>; repeat as needed to confirm true comprehension. (<a href="?chapter=71#p1090">p. 1090</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="71s:5"><summary>Which three domains should clinicians explore to uncover a patient's hopes and values before recommending treatment?</summary>
 
-<strong>Psychosocial burden, life meaning, and future hopes or concerns</strong>—clarifying quantity-versus-quality priorities guides goal-concordant treatment. (<a href="?chapter=71#p1091">p1091</a>)
+<strong>Psychosocial burden, life meaning, and future hopes or concerns</strong>—clarifying quantity-versus-quality priorities guides goal-concordant treatment. (<a href="?chapter=71#p1091">p. 1091</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="71s:6"><summary>What does the NURSE mnemonic stand for, and what nonverbal behaviors accompany it?</summary>
 
-<strong>Name, Understand, Respect, Support (nonabandonment), Explore</strong>, plus eye contact, open posture, leaning in, and appropriate touch to convey empathy. (<a href="?chapter=71#p1091">p1091</a>)
+<strong>Name, Understand, Respect, Support (nonabandonment), Explore</strong>, plus eye contact, open posture, leaning in, and appropriate touch to convey empathy. (<a href="?chapter=71#p1091">p. 1091</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="71s:7"><summary>How should a clinician deliver a goal-concordant recommendation in Step 5?</summary>
 
-<strong>Confirm goals, ask permission, offer only goal-concordant options</strong>—explaining jargon-free how the plan fits and revisiting major transitions like hospice. (<a href="?chapter=71#p1091">p1091</a>)
+<strong>Confirm goals, ask permission, offer only goal-concordant options</strong>—explaining jargon-free how the plan fits and revisiting major transitions like hospice. (<a href="?chapter=71#p1091">p. 1091</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="71s:8"><summary>How should you adapt communication for an older adult with hearing loss, and why must you avoid shouting?</summary>
 
-<strong>Face patient, eliminate noise, use amplifiers, speak slightly louder and slower</strong>; never shout because shouting raises pitch, reducing comprehension. (<a href="?chapter=71#p1092">p1092</a>)
+<strong>Face patient, eliminate noise, use amplifiers, speak slightly louder and slower</strong>; never shout because shouting raises pitch, reducing comprehension. (<a href="?chapter=71#p1092">p. 1092</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="71s:9"><summary>How does age-related working-memory decline affect medical discussions, and how should you adapt?</summary>
 
-<strong>It impairs processing complex embedded sentences; use short standalone sentences</strong> (one idea each) and repeat ASK–TELL–ASK comprehension checks. (<a href="?chapter=71#p1092">p1092</a>)
+<strong>It impairs processing complex embedded sentences; use short standalone sentences</strong> (one idea each) and repeat ASK–TELL–ASK comprehension checks. (<a href="?chapter=71#p1092">p. 1092</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="71s:10"><summary>What is the three-step hierarchy for surrogate decision-making when a patient lacks capacity?</summary>
 
-<strong>1) Advance directives, 2) substituted judgment, 3) best-interest standard</strong>—prioritizing the patient's voice to honor autonomy and ease surrogate burden. (<a href="?chapter=71#p1093">p1093</a>)
+<strong>1) Advance directives, 2) substituted judgment, 3) best-interest standard</strong>—prioritizing the patient's voice to honor autonomy and ease surrogate burden. (<a href="?chapter=71#p1093">p. 1093</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="71s:11"><summary>When is the best-interest standard used, and how should a clinician handle a caregiver who speaks over a capable patient?</summary>
 
-<strong>Use best interests only when no basis exists for substituted judgment; redirect caregivers</strong> via eye contact and extra time, centering the capable patient. (<a href="?chapter=71#p1093">p1093</a>)
+<strong>Use best interests only when no basis exists for substituted judgment; redirect caregivers</strong> via eye contact and extra time, centering the capable patient. (<a href="?chapter=71#p1093">p. 1093</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="71s:12"><summary>How should clinicians communicate an uncertain prognosis in a multimorbid older adult?</summary>
 
-<strong>State 100% accuracy is impossible; give time ranges and best, worst, most likely scenarios</strong>, validate with NURSE, and focus on present steps. (<a href="?chapter=71#p1090">p1090</a>)
+<strong>State 100% accuracy is impossible; give time ranges and best, worst, most likely scenarios</strong>, validate with NURSE, and focus on present steps. (<a href="?chapter=71#p1090">p. 1090</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="71s:13"><summary>What evidence should guide discussions about feeding tubes versus careful hand feeding in advanced dementia?</summary>
 
-<strong>Prefer careful hand feeding over feeding tubes</strong>: Cochrane 2021 shows similar or better survival and comfort; tubes increase agitation, restraints, and pressure ulcers. (<a href="?chapter=71#p1094">p1094</a>)
+<strong>Prefer careful hand feeding over feeding tubes</strong>: Cochrane 2021 shows similar or better survival and comfort; tubes increase agitation, restraints, and pressure ulcers. (<a href="?chapter=71#p1094">p. 1094</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="71s:14"><summary>What are the six steps of SPIKES for delivering difficult news, and how long should you pause after giving the news?</summary>
 
-<strong>Setup, Perception, Invitation, Knowledge, Empathize, Summarize/Strategize; pause silently 10–15 seconds</strong> after giving news so patients absorb it before empathizing and planning. (<a href="?chapter=71#p1094">p1094</a>)
+<strong>Setup, Perception, Invitation, Knowledge, Empathize, Summarize/Strategize; pause silently 10–15 seconds</strong> after giving news so patients absorb it before empathizing and planning. (<a href="?chapter=71#p1094">p. 1094</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="71s:15"><summary>What belongs in closing a serious-illness conversation (Step 6) and in end-of-life preference discussions beyond resuscitation?</summary>
 
-<strong>Summarize, invite questions, arrange follow-up, reaffirm nonabandonment; explore hospitalization, priorities, and preferred death place</strong> with surrogates so nuances are understood. (<a href="?chapter=71#p1092">p1092</a>)
+<strong>Summarize, invite questions, arrange follow-up, reaffirm nonabandonment; explore hospitalization, priorities, and preferred death place</strong> with surrogates so nuances are understood. (<a href="?chapter=71#p1092">p. 1092</a>)
 
 </details>
 

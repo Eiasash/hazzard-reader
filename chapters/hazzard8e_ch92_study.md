@@ -350,90 +350,90 @@ Pair every molecular result with physiological reserve and treatment goals. An a
 
 <details class="study-self-check" data-check-key="92s:recall-1"><summary>Why are age-specific cancer treatment estimates uncertain?</summary>
 
-<strong>Older adults are underrepresented in trials</strong>; function, comorbidities, treatment toxicity, and social support must guide applying evidence. (p1435)
+<strong>Older adults are underrepresented in trials</strong>; function, comorbidities, treatment toxicity, and social support must guide applying evidence. (p. 1435)
 
 </details>
 
 <details class="study-self-check" data-check-key="92s:recall-2"><summary>What CRC presentation differences are described in older adults?</summary>
 
-<strong>More right-sided tumors, obstruction, perforation, and acute presentations</strong>; stage distribution remains similar to younger adults. (p1437)
+<strong>More right-sided tumors, obstruction, perforation, and acute presentations</strong>; stage distribution remains similar to younger adults. (p. 1437)
 
 </details>
 
 <details class="study-self-check" data-check-key="92s:recall-3"><summary>Why can overall and cancer-specific survival tell different stories?</summary>
 
-<strong>Comorbidities cause substantial noncancer mortality</strong>; excluding noncancer deaths abolished age-related overall-survival differences in some studies. (p1438)
+<strong>Comorbidities cause substantial noncancer mortality</strong>; excluding noncancer deaths abolished age-related overall-survival differences in some studies. (p. 1438)
 
 </details>
 
 <details class="study-self-check" data-check-key="92s:recall-4"><summary>What limitation of sigmoidoscopy matters particularly in older adults?</summary>
 
-<strong>It misses proximal tumors beyond its reach</strong>, because older adults are more likely to have proximal neoplasia. (p1439)
+<strong>It misses proximal tumors beyond its reach</strong>, because older adults are more likely to have proximal neoplasia. (p. 1439)
 
 </details>
 
 <details class="study-self-check" data-check-key="92s:recall-5"><summary>What time horizon helps frame stopping CRC screening?</summary>
 
-<strong>5-10 years</strong>; stopping screening may be reasonable when life expectancy is shorter than polyp-to-cancer progression. (p1440)
+<strong>5-10 years</strong>; stopping screening may be reasonable when life expectancy is shorter than polyp-to-cancer progression. (p. 1440)
 
 </details>
 
 <details class="study-self-check" data-check-key="92s:recall-6"><summary>What minimum lymph-node count defines adequate evaluation in the CRC surgical analysis?</summary>
 
-<strong>At least 12 lymph nodes</strong>; inadequate nodal evaluation correlated with inferior survival. (p1440)
+<strong>At least 12 lymph nodes</strong>; inadequate nodal evaluation correlated with inferior survival. (p. 1440)
 
 </details>
 
 <details class="study-self-check" data-check-key="92s:recall-7"><summary>Is oxaliplatin's adjuvant survival benefit established equally in all older adults?</summary>
 
-<strong>No; subgroup findings are mixed</strong>, several showing no added survival advantage; consider it in fit adults with minimal comorbidity. (p1441)
+<strong>No; subgroup findings are mixed</strong>, several showing no added survival advantage; consider it in fit adults with minimal comorbidity. (p. 1441)
 
 </details>
 
 <details class="study-self-check" data-check-key="92s:recall-8"><summary>Which oxaliplatin toxicity can undermine function and increase falls?</summary>
 
-<strong>Peripheral neuropathy</strong>, which impairs sensory function and stability in older adults, undermining function and increasing falls. (p1441)
+<strong>Peripheral neuropathy</strong>, which impairs sensory function and stability in older adults, undermining function and increasing falls. (p. 1441)
 
 </details>
 
 <details class="study-self-check" data-check-key="92s:recall-9"><summary>What pancreatic-cancer diagnostic shortcut can incorrectly assign a poor prognosis?</summary>
 
-<strong>Omitting accurate tissue confirmation</strong> to spare discomfort; older patients undergo pathological confirmation less often and risk misdiagnosis. (p1445)
+<strong>Omitting accurate tissue confirmation</strong> to spare discomfort; older patients undergo pathological confirmation less often and risk misdiagnosis. (p. 1445)
 
 </details>
 
 <details class="study-self-check" data-check-key="92s:recall-10"><summary>What is the potentially curative treatment for localized pancreatic cancer?</summary>
 
-<strong>Surgical resection</strong>, which can be performed safely in carefully selected older adults. (p1445)
+<strong>Surgical resection</strong>, which can be performed safely in carefully selected older adults. (p. 1445)
 
 </details>
 
 <details class="study-self-check" data-check-key="92s:recall-11"><summary>Which rare serious toxicity is described for gemcitabine?</summary>
 
-<strong>Hemolytic uremic syndrome</strong>; liver-enzyme elevations can also occur during gemcitabine therapy. (p1445)
+<strong>Hemolytic uremic syndrome</strong>; liver-enzyme elevations can also occur during gemcitabine therapy. (p. 1445)
 
 </details>
 
 <details class="study-self-check" data-check-key="92s:recall-12"><summary>Which patients received olaparib maintenance in POLO, and at what dose?</summary>
 
-<strong>Olaparib 300 mg twice daily</strong> in germline BRCA-mutated metastatic pancreatic adenocarcinoma without progression after at least 16 weeks of continuous first-line platinum-based chemotherapy. (p1446)
+<strong>Olaparib 300 mg twice daily</strong> in germline BRCA-mutated metastatic pancreatic adenocarcinoma without progression after at least 16 weeks of continuous first-line platinum-based chemotherapy. (p. 1446)
 
 </details>
 
 <details class="study-self-check" data-check-key="92s:recall-13"><summary>Did POLO's progression-free benefit establish an overall-survival benefit in its interim analysis?</summary>
 
-<strong>No</strong>; progression-free survival improved in POLO, whereas interim overall survival did not differ. (p1446)
+<strong>No</strong>; progression-free survival improved in POLO, whereas interim overall survival did not differ. (p. 1446)
 
 </details>
 
 <details class="study-self-check" data-check-key="92s:recall-14"><summary>What symptom-directed interventions are described for pancreatic cancer?</summary>
 
-<strong>Biliary stents or percutaneous drainage, microencapsulated lipase, and possible celiac plexus neurolysis</strong> treat obstruction, pancreatic insufficiency, and pain. (p1446)
+<strong>Biliary stents or percutaneous drainage, microencapsulated lipase, and possible celiac plexus neurolysis</strong> treat obstruction, pancreatic insufficiency, and pain. (p. 1446)
 
 </details>
 
 <details class="study-self-check" data-check-key="92s:recall-15"><summary>Does the chapter describe age as an absolute exclusion from esophageal surgery?</summary>
 
-<strong>No</strong>; most, though not all, studies find age nonlimiting despite conflicting morbidity and mortality data, so assess individual fitness and comorbidities. (p1449)
+<strong>No</strong>; most, though not all, studies find age nonlimiting despite conflicting morbidity and mortality data, so assess individual fitness and comorbidities. (p. 1449)
 
 </details>

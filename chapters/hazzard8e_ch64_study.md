@@ -283,7 +283,7 @@ Post-traumatic seizure disorder develops in about **17%** of patients with brain
 | McKee I–II (< 5/10) | Mild CTE neuropathologic stage | — |
 | McKee III–IV (≥ 5/10) | Severe CTE stage; stage III adds medial temporal spread | — |
 
-<p class="section-sources">Sources: <a href="?chapter=64#p997">Hazzard p. 997–1005</a></p>
+<p class="section-sources">Sources: <a href="?chapter=64#p997">Hazzard pp. 997–1005</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-18490c5933b53a866c445587,mcq-f6a71ecfcb071e0bd0b70bca">Asked 2x · 2024</a></p>
 
 ## Test yourself
@@ -295,115 +295,115 @@ Past-exam questions linked to this chapter (2):
 
 <details class="study-self-check" data-check-key="64s:1"><summary>Which features should be documented when characterizing a TBI (traumatic brain injury)?</summary>
 
-Document <strong>severity (GCS, LOC, PTA), frequency, focal or diffuse type, blunt/penetrating/blast nature, and secondary lesions</strong> (fracture, hemorrhage, contusion, infarction) for prognosis. (p997)
+Document <strong>severity (GCS, LOC, PTA), frequency, focal or diffuse type, blunt/penetrating/blast nature, and secondary lesions</strong> (fracture, hemorrhage, contusion, infarction) for prognosis. (p. 997)
 
 </details>
 
 <details class="study-self-check" data-check-key="64s:2"><summary>What conclusion about later cognition is supported across injuries of different severities?</summary>
 
-<strong>TBI of all severities increases all-cause dementia risk (63–96%)</strong>, greatest after severe injury, although the responsible neuropathology remains largely unknown. (p997)
+<strong>TBI of all severities increases all-cause dementia risk (63–96%)</strong>, greatest after severe injury, although the responsible neuropathology remains largely unknown. (p. 997)
 
 </details>
 
 <details class="study-self-check" data-check-key="64s:3"><summary>What did the pooled study of people with TBI and loss of consciousness find about Alzheimer disease?</summary>
 
-<strong>TBI with loss of consciousness showed no Alzheimer association</strong>, as large autopsy cohorts found neither increased clinical Alzheimer dementia nor neuropathology. (p997)
+<strong>TBI with loss of consciousness showed no Alzheimer association</strong>, as large autopsy cohorts found neither increased clinical Alzheimer dementia nor neuropathology. (p. 997)
 
 </details>
 
 <details class="study-self-check" data-check-key="64s:4"><summary>How do the cohort and autopsy findings distinguish all-cause dementia from Alzheimer disease after TBI?</summary>
 
-<strong>TBI increases all-cause dementia, not Alzheimer disease</strong>, because cohorts link all severities to dementia while autopsy studies show no Alzheimer pathology. (p997)
+<strong>TBI increases all-cause dementia, not Alzheimer disease</strong>, because cohorts link all severities to dementia while autopsy studies show no Alzheimer pathology. (p. 997)
 
 </details>
 
 <details class="study-self-check" data-check-key="64s:5"><summary>Which injury history is associated with CTE (chronic traumatic encephalopathy)?</summary>
 
-<strong>Repetitive mild TBI or head impacts</strong> (concussive or asymptomatic subconcussive) from contact sports, military blasts, or physical abuse underlie CTE risk. (p997, p999)
+<strong>Repetitive mild TBI or head impacts</strong> (concussive or asymptomatic subconcussive) from contact sports, military blasts, or physical abuse underlie CTE risk. (pp. 997, 999)
 
 </details>
 
 <details class="study-self-check" data-check-key="64s:6"><summary>What is the defining cortical lesion?</summary>
 
-<strong>Irregular perivascular neuronal phosphorylated tau at sulcal depths</strong> (tangles and neurites, ± thorn-shaped astrocytes) extending deep in cortex, not confined to subpial surface. (p997, p1004)
+<strong>Irregular perivascular neuronal phosphorylated tau at sulcal depths</strong> (tangles and neurites, ± thorn-shaped astrocytes) extending deep in cortex, not confined to subpial surface. (pp. 997, 1004)
 
 </details>
 
 <details class="study-self-check" data-check-key="64s:7"><summary>Can perivascular astrocytic tau alone establish CTE?</summary>
 
-<strong>No; the lesion must involve neurons</strong>, because purely astrocytic perivascular tau, including subpial age-related tau astrogliopathy (ARTAG), does not meet CTE criteria. (p1004)
+<strong>No; the lesion must involve neurons</strong>, because purely astrocytic perivascular tau, including subpial age-related tau astrogliopathy (ARTAG), does not meet CTE criteria. (p. 1004)
 
 </details>
 
 <details class="study-self-check" data-check-key="64s:8"><summary>Must amyloid plaques be present for CTE?</summary>
 
-<strong>No; early CTE has no amyloid pathology</strong>, because diffuse amyloid plaques commonly develop with aging and merely occur alongside tau pathology. (p1004)
+<strong>No; early CTE has no amyloid pathology</strong>, because diffuse amyloid plaques commonly develop with aging and merely occur alongside tau pathology. (p. 1004)
 
 </details>
 
 <details class="study-self-check" data-check-key="64s:9"><summary>How does the pattern change from focal early disease to a more extensive stage?</summary>
 
-<strong>Stage I has 1–2 sulcal foci, II ≥3 plus superficial cortex</strong>, III medial temporal lobe, and IV widespread cortical, diencephalic, brainstem, cerebellar disease. (p1000–1003)
+<strong>Stage I has 1–2 sulcal foci, II ≥3 plus superficial cortex</strong>, III medial temporal lobe, and IV widespread cortical, diencephalic, brainstem, cerebellar disease. (pp. 1000–1003)
 
 </details>
 
 <details class="study-self-check" data-check-key="64s:10"><summary>What other long-term changes have been described after significant TBI?</summary>
 
-<strong>Axonal injury, white-matter degeneration, chronic blood–brain barrier disruption (47% after single moderate–severe TBI)</strong>, and persistent neuroinflammation with corpus callosum thinning. (p998–999)
+<strong>Axonal injury, white-matter degeneration, chronic blood–brain barrier disruption (47% after single moderate–severe TBI)</strong>, and persistent neuroinflammation with corpus callosum thinning. (pp. 998–999)
 
 </details>
 
 <details class="study-self-check" data-check-key="64s:11"><summary>Which comparator was used in the study reporting greater subsequent Parkinson risk?</summary>
 
-<strong>Middle-aged and older people with nonbrain trauma</strong> were the comparator; the TBI group had a 44% higher risk of Parkinson diagnosis. (p999)
+<strong>Middle-aged and older people with nonbrain trauma</strong> were the comparator; the TBI group had a 44% higher risk of Parkinson diagnosis. (p. 999)
 
 </details>
 
 <details class="study-self-check" data-check-key="64s:12"><summary>Why might retrospective estimates of postinjury Parkinson risk be misleading?</summary>
 
-<strong>Recall bias and reverse causation can distort retrospective associations</strong>, although more severe or frequent injuries still conferred higher Parkinson risk in the study. (p999)
+<strong>Recall bias and reverse causation can distort retrospective associations</strong>, although more severe or frequent injuries still conferred higher Parkinson risk in the study. (p. 999)
 
 </details>
 
 <details class="study-self-check" data-check-key="64s:13"><summary>Can cognitive or behavioral symptoms diagnose CTE in a living former athlete?</summary>
 
-<strong>No; CTE diagnosis requires postmortem neuropathology</strong>, because no imaging, laboratory, or cognitive test, nor 2021 TES research criteria, can definitively diagnose CTE during life. (p997, p1000, p1005)
+<strong>No; CTE diagnosis requires postmortem neuropathology</strong>, because no imaging, laboratory, or cognitive test, nor 2021 TES research criteria, can definitively diagnose CTE during life. (pp. 997, 1000, 1005)
 
 </details>
 
 <details class="study-self-check" data-check-key="64s:14"><summary>Why avoid using brain-bank series to estimate an exposed person's odds of CTE?</summary>
 
-<strong>Brain-bank donations are highly selected and lack a population denominator</strong>, so observed 1%–30% frequencies cannot estimate an exposed individual's true CTE risk. (p998)
+<strong>Brain-bank donations are highly selected and lack a population denominator</strong>, so observed 1%–30% frequencies cannot estimate an exposed individual's true CTE risk. (p. 998)
 
 </details>
 
 <details class="study-self-check" data-check-key="64s:15"><summary>What is the minimum threshold for diagnosing CTE, and how are low and high CTE separated in the simplified NINDS (National Institute of Neurological Disorders and Stroke) scheme?</summary>
 
-<strong>One pathognomonic cortical lesion suffices</strong>; &lt;5 of 10 neurofibrillary tangle features defines low CTE (stages I–II), ≥5 defines high CTE (stages III–IV). (p1001, p1004)
+<strong>One pathognomonic cortical lesion suffices</strong>; &lt;5 of 10 neurofibrillary tangle features defines low CTE (stages I–II), ≥5 defines high CTE (stages III–IV). (pp. 1001, 1004)
 
 </details>
 
 <details class="study-self-check" data-check-key="64s:16"><summary>Which variables did and did not correlate with CTE stage in the donated brains?</summary>
 
-<strong>Football career duration, years since retirement, and age at death correlated</strong>; concussion count, education, lifetime steroid use, and position played did not. (p1000)
+<strong>Football career duration, years since retirement, and age at death correlated</strong>; concussion count, education, lifetime steroid use, and position played did not. (p. 1000)
 
 </details>
 
 <details class="study-self-check" data-check-key="64s:17"><summary>What do the 2021 traumatic encephalopathy syndrome (TES) criteria require, and what do they not establish?</summary>
 
-<strong>Substantial repetitive head impacts (excluding single moderate–severe TBI), progressive cognitive/neurobehavioral dysregulation, and no better explanation</strong>; these are research criteria, not CTE. (<a href="?chapter=64#p1000">p1000</a>)
+<strong>Substantial repetitive head impacts (excluding single moderate–severe TBI), progressive cognitive/neurobehavioral dysregulation, and no better explanation</strong>; these are research criteria, not CTE. (<a href="?chapter=64#p1000">p. 1000</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="64s:18"><summary>An 82-year-old on apixaban hits her head without loss of consciousness and has no other CT indication. What does current practice advise, and how is apixaban reversed if she bleeds?</summary>
 
-<strong>Consider head CT within 8 hours (1 hour if &gt;8 hours); reverse bleeding with 4-factor PCC 25–50 units/kg</strong> (andexanet alfa withdrawn). (<a href="?chapter=64#p997">p997</a>)
+<strong>Consider head CT within 8 hours (1 hour if &gt;8 hours); reverse bleeding with 4-factor PCC 25–50 units/kg</strong> (andexanet alfa withdrawn). (<a href="?chapter=64#p997">p. 997</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="64s:19"><summary>Is dexamethasone used for chronic subdural hematoma?</summary>
 
-<strong>No; dexamethasone worsened 6-month favorable outcomes vs placebo (83.9% vs 90.3%)</strong> and increased adverse events, despite reducing repeat surgery. (<a href="?chapter=64#p997">p997</a>)
+<strong>No; dexamethasone worsened 6-month favorable outcomes vs placebo (83.9% vs 90.3%)</strong> and increased adverse events, despite reducing repeat surgery. (<a href="?chapter=64#p997">p. 997</a>)
 
 </details>
 

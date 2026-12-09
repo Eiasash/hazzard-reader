@@ -372,91 +372,91 @@ The phase III ESOGIA trial (Elderly Selection on Geriatric Index Assessment) stu
 
 <details class="study-self-check" data-check-key="91s:1"><summary>What did NLST and NELSON show, and who qualifies for low-dose CT screening in Israel?</summary>
 
-<strong>LDCT cut lung cancer deaths 20% (NLST), 24% (NELSON men)</strong>; Israel MoH screens ages 60–74, ≥20 pack-years, current or quit ≤15y (2y repeat). (<a href="?chapter=91#p1422">p1422</a>)
+<strong>LDCT cut lung cancer deaths 20% (NLST), 24% (NELSON men)</strong>; Israel MoH screens ages 60–74, ≥20 pack-years, current or quit ≤15y (2y repeat). (<a href="?chapter=91#p1422">p. 1422</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="91s:2"><summary>Why can LDCT screening offer less net benefit in a frail older adult, and what are the NLST false-positive denominators?</summary>
 
-<strong>Comorbidities limit benefit and risk overdiagnosis/biopsy harm</strong> (NLST: 25% 65–74, <1% ≥75); false positives: 23.3%/round, >96% of positives benign (1.8% invasive, 0.06% major complication). (<a href="?chapter=91#p1422">p1422</a>)
+<strong>Comorbidities limit benefit and risk overdiagnosis/biopsy harm</strong> (NLST: 25% 65–74, <1% ≥75); false positives: 23.3%/round, >96% of positives benign (1.8% invasive, 0.06% major complication). (<a href="?chapter=91#p1422">p. 1422</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="91s:3"><summary>What factors guide evaluation of an incidental solitary pulmonary nodule (SPN), and when is VATS both diagnostic and therapeutic?</summary>
 
-<strong>Size, margins, CT growth, and smoking guide SPN risk</strong>; monitor low/intermediate risk by CT, or perform curative VATS wedge/lobectomy for high-suspicion early-stage operable nodules. (<a href="?chapter=91#p1424">p1424</a>)
+<strong>Size, margins, CT growth, and smoking guide SPN risk</strong>; monitor low/intermediate risk by CT, or perform curative VATS wedge/lobectomy for high-suspicion early-stage operable nodules. (<a href="?chapter=91#p1424">p. 1424</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="91s:4"><summary>How is a diagnostic tissue sampling route selected, and what is the rule for a negative pleural cytology?</summary>
 
-<strong>Use the least invasive, highest-yield biopsy preserving NGS/PD-L1 tissue</strong> (central bronchoscopy, peripheral TTNA/EBUS, nodal EBUS); one negative cytology never excludes malignancy—repeat tap or thoracoscopy. (<a href="?chapter=91#p1424">p1424</a>)
+<strong>Use the least invasive, highest-yield biopsy preserving NGS/PD-L1 tissue</strong> (central bronchoscopy, peripheral TTNA/EBUS, nodal EBUS); one negative cytology never excludes malignancy—repeat tap or thoracoscopy. (<a href="?chapter=91#p1424">p. 1424</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="91s:5"><summary>Why is mediastinal and distant staging essential before surgery, and how is chest wall invasion (T3 N0) staged?</summary>
 
-<strong>N2 or distant spread precludes upfront surgery</strong>, requiring PET/CT and EBUS/mediastinoscopy; T3 N0 chest wall invasion is stage IIB; assess for resection, not durvalumab. (<a href="?chapter=91#p1423">p1423</a>)
+<strong>N2 or distant spread precludes upfront surgery</strong>, requiring PET/CT and EBUS/mediastinoscopy; T3 N0 chest wall invasion is stage IIB; assess for resection, not durvalumab. (<a href="?chapter=91#p1423">p. 1423</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="91s:6"><summary>What curative local option suits medically inoperable early NSCLC, and how did CALGB 140503 update surgery for small peripheral tumors?</summary>
 
-<strong>SBRT achieves >92% local control, 56%–60% 3-yr OS</strong>; for peripheral N0 ≤2 cm tumors, CALGB 140503 proved sublobar noninferior to lobectomy (DFS HR 1.01). (<a href="?chapter=91#p1425">p1425</a>)
+<strong>SBRT achieves >92% local control, 56%–60% 3-yr OS</strong>; for peripheral N0 ≤2 cm tumors, CALGB 140503 proved sublobar noninferior to lobectomy (DFS HR 1.01). (<a href="?chapter=91#p1425">p. 1425</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="91s:7"><summary>Which resected NSCLC group most benefits from adjuvant chemotherapy, how do delayed recovery and renal impairment affect it, and what did Lung ART show about PORT?</summary>
 
-<strong>Stage II (>4 cm/N1) gains most from cisplatin</strong>; delayed chemo works, renal dysfunction limits it; Lung ART showed futile pN2 PORT toxicity (11% vs 5%). (<a href="?chapter=91#p1426">p1426</a>)
+<strong>Stage II (>4 cm/N1) gains most from cisplatin</strong>; delayed chemo works, renal dysfunction limits it; Lung ART showed futile pN2 PORT toxicity (11% vs 5%). (<a href="?chapter=91#p1426">p. 1426</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="91s:8"><summary>What is the geriatric trade-off of concurrent chemoradiation in unresectable stage III NSCLC, and how do PACIFIC and LAURA guide consolidation?</summary>
 
-<strong>Concurrent CRT improves survival (≥70) despite esophagitis/neutropenia</strong>; consolidate 12-mo durvalumab (PACIFIC mOS 47.5 vs 29.1) or EGFR+ osimertinib (LAURA PFS 39.1 vs 5.6 mo). (<a href="?chapter=91#p1426">p1426</a>)
+<strong>Concurrent CRT improves survival (≥70) despite esophagitis/neutropenia</strong>; consolidate 12-mo durvalumab (PACIFIC mOS 47.5 vs 29.1) or EGFR+ osimertinib (LAURA PFS 39.1 vs 5.6 mo). (<a href="?chapter=91#p1426">p. 1426</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="91s:9"><summary>Why is broad NGS molecular testing mandatory before starting therapy in NSCLC, and what are osimertinib's key trials and toxicities?</summary>
 
-<strong>Matched targeted therapy beats chemo/ICI regardless of PD-L1</strong>; osimertinib boosts EGFR+ OS: FLAURA (38.6 vs 31.8 mo), ADAURA (85% vs 73% 5-yr); monitor pneumonitis/cardiomyopathy/QTc. (<a href="?chapter=91#p1425">p1425</a>)
+<strong>Matched targeted therapy beats chemo/ICI regardless of PD-L1</strong>; osimertinib boosts EGFR+ OS: FLAURA (38.6 vs 31.8 mo), ADAURA (85% vs 73% 5-yr); monitor pneumonitis/cardiomyopathy/QTc. (<a href="?chapter=91#p1425">p. 1425</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="91s:10"><summary>How do PD-L1 TPS, histology, and age ≥70 shape first- and second-line therapy in driver-negative metastatic NSCLC?</summary>
 
-<strong>PD-L1 ≥50% gets pembrolizumab alone; <50% adds pemetrexed (nonsquamous) or taxane</strong>; ≥70 favors weekly nab-paclitaxel (19.9 vs 10.4 mo); docetaxel-ramucirumab lacks OS gain (HR 0.96). (<a href="?chapter=91#p1427">p1427</a>)
+<strong>PD-L1 ≥50% gets pembrolizumab alone; <50% adds pemetrexed (nonsquamous) or taxane</strong>; ≥70 favors weekly nab-paclitaxel (19.9 vs 10.4 mo); docetaxel-ramucirumab lacks OS gain (HR 0.96). (<a href="?chapter=91#p1427">p. 1427</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="91s:11"><summary>Which paraneoplastic syndromes distinguish SCLC from squamous cell carcinoma and adenocarcinoma, and how is LEMS distinguished from myasthenia gravis?</summary>
 
-<strong>SCLC causes SIADH, Cushing, LEMS; squamous PTHrP hypercalcemia; adenocarcinoma osteoarthropathy</strong>. LEMS has P/Q antibodies, hyporeflexia, dry mouth, 20–50 Hz CMAP increment (vs anti-AChR MG). (<a href="?chapter=91#p1424">p1424</a>)
+<strong>SCLC causes SIADH, Cushing, LEMS; squamous PTHrP hypercalcemia; adenocarcinoma osteoarthropathy</strong>. LEMS has P/Q antibodies, hyporeflexia, dry mouth, 20–50 Hz CMAP increment (vs anti-AChR MG). (<a href="?chapter=91#p1424">p. 1424</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="91s:12"><summary>What is the standard treatment backbone for limited-stage versus extensive-stage SCLC, including ADRIATIC?</summary>
 
-<strong>Order brain MRI and platinum-etoposide</strong>: LS-SCLC gets early CRT plus durvalumab (ADRIATIC OS 55.9 vs 33.4 mo); ES-SCLC adds atezolizumab (12.3 vs 10.3) or durvalumab. (<a href="?chapter=91#p1431">p1431</a>)
+<strong>Order brain MRI and platinum-etoposide</strong>: LS-SCLC gets early CRT plus durvalumab (ADRIATIC OS 55.9 vs 33.4 mo); ES-SCLC adds atezolizumab (12.3 vs 10.3) or durvalumab. (<a href="?chapter=91#p1431">p. 1431</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="91s:13"><summary>When can carboplatin replace cisplatin in SCLC, what guides PCI in older adults, and how is relapsed SCLC treated?</summary>
 
-<strong>Substitute carboplatin if cisplatin-intolerant</strong>; LS-SCLC PCI (+5.4% 3y OS) risks MCI neurotoxicity; relapse >3 mo reuses platinum, ≤3 mo uses tarlatamab (13.6 vs 8.3 mo). (<a href="?chapter=91#p1431">p1431</a>)
+<strong>Substitute carboplatin if cisplatin-intolerant</strong>; LS-SCLC PCI (+5.4% 3y OS) risks MCI neurotoxicity; relapse >3 mo reuses platinum, ≤3 mo uses tarlatamab (13.6 vs 8.3 mo). (<a href="?chapter=91#p1431">p. 1431</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="91s:14"><summary>What outcomes did early specialist palliative care improve in metastatic NSCLC, and what supportive regimens are highlighted?</summary>
 
-<strong>Early palliative care improved QoL, depression (16% vs 38%), OS (11.6 vs 8.9 mo), and cut aggressive EOL care</strong>; give dex+5-HT3+NK1, steroids, gabapentin, bisphosphonates. (<a href="?chapter=91#p1432">p1432</a>)
+<strong>Early palliative care improved QoL, depression (16% vs 38%), OS (11.6 vs 8.9 mo), and cut aggressive EOL care</strong>; give dex+5-HT3+NK1, steroids, gabapentin, bisphosphonates. (<a href="?chapter=91#p1432">p. 1432</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="91s:15"><summary>What does ECOG performance status miss in older adults with lung cancer, and what did ESOGIA, CALGB, and ASCO 2023 establish?</summary>
 
-<strong>ECOG misses cognition, polypharmacy, nutrition, comorbidities, function, social support</strong>; CGA preserved OS with less toxicity (ESOGIA ≥70), predicted toxicity (CALGB); ASCO 2023 advises GA/GAM ≥65. (<a href="?chapter=91#p1433">p1433</a>)
+<strong>ECOG misses cognition, polypharmacy, nutrition, comorbidities, function, social support</strong>; CGA preserved OS with less toxicity (ESOGIA ≥70), predicted toxicity (CALGB); ASCO 2023 advises GA/GAM ≥65. (<a href="?chapter=91#p1433">p. 1433</a>)
 
 </details>
 

@@ -430,7 +430,7 @@ Systemic radioisotopes palliate widespread painful bone metastases refractory to
 | eGFR < 30 mL/min | Avoid zoledronic acid (adjust dose at 30–60 mL/min) | — |
 | 1–10 fractions | Palliative EBRT for bone pain (80–90% pain relief) | — |
 
-<p class="section-sources">Sources: <a href="?chapter=90#p1409">Hazzard p. 1409–1419</a></p>
+<p class="section-sources">Sources: <a href="?chapter=90#p1409">Hazzard pp. 1409–1419</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e1679665a965ea90eade835b,mcq-ac3eccdcd0b272b7e74ac6e3,mcq-44ec5232c3b70be5ec3546a8,mcq-b6010174acb8db2434926ba0">Asked 4x · 2024, 2023, 2021, 2020</a></p>
 
 ## Israeli context
@@ -447,115 +447,115 @@ Systemic radioisotopes palliate widespread painful bone metastases refractory to
 
 <details class="study-self-check" data-check-key="90s:1"><summary>Why can an elevated PSA be difficult to interpret?</summary>
 
-<strong>PSA is prostate-specific, not cancer-specific</strong>; benign enlargement, inflammation, or infection raises it, and levels below 4 ng/mL miss 15% cancer (2% high-grade). (<a href="?chapter=90#p1412">p1412</a>)
+<strong>PSA is prostate-specific, not cancer-specific</strong>; benign enlargement, inflammation, or infection raises it, and levels below 4 ng/mL miss 15% cancer (2% high-grade). (<a href="?chapter=90#p1412">p. 1412</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="90s:2"><summary>What information should influence the decision to investigate a possible localized tumor?</summary>
 
-Weigh <strong>life expectancy, comorbidities, tumor risk, and patient preferences</strong>, alongside how diagnosis and treatment affect baseline quality of life. (<a href="?chapter=90#p1409">p1409</a>)
+Weigh <strong>life expectancy, comorbidities, tumor risk, and patient preferences</strong>, alongside how diagnosis and treatment affect baseline quality of life. (<a href="?chapter=90#p1409">p. 1409</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="90s:3"><summary>How do active surveillance and watchful waiting differ?</summary>
 
-<strong>Active surveillance uses scheduled testing for curative intent</strong> (PSA, exam, MRI, biopsy); watchful waiting omits testing and palliates symptoms if they develop. (<a href="?chapter=90#p1414">p1414</a>)
+<strong>Active surveillance uses scheduled testing for curative intent</strong> (PSA, exam, MRI, biopsy); watchful waiting omits testing and palliates symptoms if they develop. (<a href="?chapter=90#p1414">p. 1414</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="90s:4"><summary>What surveillance schedule is described in the book?</summary>
 
-<strong>PSA 3-monthly, DRE 6-monthly, yearly biopsy if indicated</strong>; modern protocols space PSA 6+ months, DRE 1–2 years, plus MRI and periodic biopsy. (<a href="?chapter=90#p1414">p1414</a>)
+<strong>PSA 3-monthly, DRE 6-monthly, yearly biopsy if indicated</strong>; modern protocols space PSA 6+ months, DRE 1–2 years, plus MRI and periodic biopsy. (<a href="?chapter=90#p1414">p. 1414</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="90s:5"><summary>Which patient features support considering radical prostatectomy?</summary>
 
-<strong>Organ-confined disease, over 10-year life expectancy, and surgical fitness</strong>, aligned with patient preferences, because surgery requires long-term survival for benefit. (<a href="?chapter=90#p1414">p1414</a>)
+<strong>Organ-confined disease, over 10-year life expectancy, and surgical fitness</strong>, aligned with patient preferences, because surgery requires long-term survival for benefit. (<a href="?chapter=90#p1414">p. 1414</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="90s:6"><summary>What can a new severe backache signal in prostate cancer?</summary>
 
-<strong>Spinal cord compression</strong>; pain precedes neurologic deficits, so normal exams never exclude it: obtain urgent MRI (or CT myelography) and start corticosteroids. (<a href="?chapter=90#p1416">p1416</a>)
+<strong>Spinal cord compression</strong>; pain precedes neurologic deficits, so normal exams never exclude it: obtain urgent MRI (or CT myelography) and start corticosteroids. (<a href="?chapter=90#p1416">p. 1416</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="90s:7"><summary>What needs evaluation when a weight-bearing bone metastasis becomes painful?</summary>
 
-<strong>Impending pathologic fracture</strong>; order an x-ray, enforce non-weight-bearing status, and obtain urgent surgical and radiation oncology consults alongside analgesia. (<a href="?chapter=90#p1416">p1416</a>)
+<strong>Impending pathologic fracture</strong>; order an x-ray, enforce non-weight-bearing status, and obtain urgent surgical and radiation oncology consults alongside analgesia. (<a href="?chapter=90#p1416">p. 1416</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="90s:8"><summary>What is the therapeutic aim of ADT in advanced hormone-sensitive disease?</summary>
 
-<strong>Suppress testosterone-driven tumor growth</strong> via medical or surgical castration to palliate symptoms; fit metastatic patients add an androgen-receptor pathway inhibitor. (<a href="?chapter=90#p1416">p1416</a>)
+<strong>Suppress testosterone-driven tumor growth</strong> via medical or surgical castration to palliate symptoms; fit metastatic patients add an androgen-receptor pathway inhibitor. (<a href="?chapter=90#p1416">p. 1416</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="90s:9"><summary>Why cover an LHRH agonist with an antiandrogen in metastatic disease?</summary>
 
-<strong>Prevent flare from initial testosterone surge</strong> (7–10 days prior, 30+ days total); use degarelix, relugolix, or orchiectomy if cord compression or obstruction impends. (<a href="?chapter=90#p1416">p1416</a>)
+<strong>Prevent flare from initial testosterone surge</strong> (7–10 days prior, 30+ days total); use degarelix, relugolix, or orchiectomy if cord compression or obstruction impends. (<a href="?chapter=90#p1416">p. 1416</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="90s:10"><summary>Which skeletal consequence of ADT is distinct from metastasis?</summary>
 
-<strong>Accelerated bone mineral density loss</strong> (2%–3% yearly early on), increasing fracture risk and warranting bone-density testing and bone-protective measures. (<a href="?chapter=90#p1417">p1417</a>)
+<strong>Accelerated bone mineral density loss</strong> (2%–3% yearly early on), increasing fracture risk and warranting bone-density testing and bone-protective measures. (<a href="?chapter=90#p1417">p. 1417</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="90s:11"><summary>Which bisphosphonate has demonstrated benefit for bone metastases in the chapter's comparison?</summary>
 
-<strong>Zoledronic acid</strong>; among bisphosphonates, it reduces skeletal-related events in castration-resistant disease rather than directly treating the cancer. (<a href="?chapter=90#p1418">p1418</a>)
+<strong>Zoledronic acid</strong>; among bisphosphonates, it reduces skeletal-related events in castration-resistant disease rather than directly treating the cancer. (<a href="?chapter=90#p1418">p. 1418</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="90s:12"><summary>What should be assessed before zoledronic acid?</summary>
 
-<strong>Renal function and dental health</strong>, due to nephrotoxicity and jaw osteonecrosis; dose by creatinine clearance, check pre-dose creatinine, avoid in severe renal impairment. (<a href="?chapter=90#p1418">p1418</a>)
+<strong>Renal function and dental health</strong>, due to nephrotoxicity and jaw osteonecrosis; dose by creatinine clearance, check pre-dose creatinine, avoid in severe renal impairment. (<a href="?chapter=90#p1418">p. 1418</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="90s:13"><summary>What does denosumab target, and what outcome did the comparison assess?</summary>
 
-<strong>RANK ligand; skeletal-related event prevention</strong> in metastatic castration-resistant disease; noninferior to zoledronic acid, delaying first events longer with similar survival. (<a href="?chapter=90#p1418">p1418</a>)
+<strong>RANK ligand; skeletal-related event prevention</strong> in metastatic castration-resistant disease; noninferior to zoledronic acid, delaying first events longer with similar survival. (<a href="?chapter=90#p1418">p. 1418</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="90s:14"><summary>How do the book's descriptions of docetaxel and mitoxantrone differ?</summary>
 
-<strong>Docetaxel improves survival</strong> in castration-resistant disease, whereas mitoxantrone plus prednisone only palliates symptoms (now replaced by cabazitaxel as second-line chemotherapy). (<a href="?chapter=90#p1418">p1418</a>)
+<strong>Docetaxel improves survival</strong> in castration-resistant disease, whereas mitoxantrone plus prednisone only palliates symptoms (now replaced by cabazitaxel as second-line chemotherapy). (<a href="?chapter=90#p1418">p. 1418</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="90s:15"><summary>How can local radiotherapy help a patient on systemic treatment?</summary>
 
-<strong>Relieves focal bone pain and helps prevent impending pathologic fracture</strong>, because local and systemic therapies serve complementary roles. (<a href="?chapter=90#p1419">p1419</a>)
+<strong>Relieves focal bone pain and helps prevent impending pathologic fracture</strong>, because local and systemic therapies serve complementary roles. (<a href="?chapter=90#p1419">p. 1419</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="90s:16"><summary>Can denosumab be given safely to a man with bone metastases and a creatinine clearance below 30 mL/min?</summary>
 
-<strong>No; CrCl below 30 mL/min risks severe, fatal hypocalcemia</strong> (also dialysis). If used, correct hypocalcemia first, supplement calcium/vitamin D, and monitor calcium early. (<a href="?chapter=90#p1418">p1418</a>)
+<strong>No; CrCl below 30 mL/min risks severe, fatal hypocalcemia</strong> (also dialysis). If used, correct hypocalcemia first, supplement calcium/vitamin D, and monitor calcium early. (<a href="?chapter=90#p1418">p. 1418</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="90s:17"><summary>How is biochemical recurrence defined after radical prostatectomy and after external beam radiation?</summary>
 
-<strong>PSA 0.2+ ng/mL (rising, 2+ tests) post-prostatectomy; nadir + 2+ ng/mL post-EBRT</strong>, because radiation leaves benign PSA-producing tissue. (<a href="?chapter=90#p1415">p1415</a>)
+<strong>PSA 0.2+ ng/mL (rising, 2+ tests) post-prostatectomy; nadir + 2+ ng/mL post-EBRT</strong>, because radiation leaves benign PSA-producing tissue. (<a href="?chapter=90#p1415">p. 1415</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="90s:18"><summary>Which men need a PSA whatever the screening age limits?</summary>
 
-<strong>Men with suspected prostate cancer symptoms</strong> (bone pain, hypercalcemia, symptomatic pelvic lymphadenopathy), because hormonal therapy can provide significant clinical improvement. (<a href="?chapter=90#p1412">p1412</a>)
+<strong>Men with suspected prostate cancer symptoms</strong> (bone pain, hypercalcemia, symptomatic pelvic lymphadenopathy), because hormonal therapy can provide significant clinical improvement. (<a href="?chapter=90#p1412">p. 1412</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="90s:19"><summary>Gleason 3 + 4 and Gleason 4 + 3 both total 7: which grade groups are they?</summary>
 
-<strong>3+4 is grade group 2; 4+3 is grade group 3</strong>, because the primary Gleason pattern drives prognosis (group 3 is unfavorable intermediate-risk). (<a href="?chapter=90#p1412">p1412</a>)
+<strong>3+4 is grade group 2; 4+3 is grade group 3</strong>, because the primary Gleason pattern drives prognosis (group 3 is unfavorable intermediate-risk). (<a href="?chapter=90#p1412">p. 1412</a>)
 
 </details>
 

@@ -318,7 +318,7 @@ Improved hearing supports immediate communication, safety, and participation reg
 | 44% (60s); 66% (70s); 90% (>80 yr) | Presbycusis prevalence by age; ~25% have mixed pathology | — |
 | 10%–30% | Eligible older adults who continue wearing hearing aids | — |
 
-<p class="section-sources">Sources: <a href="?chapter=34#p489">Hazzard p. 489–501</a></p>
+<p class="section-sources">Sources: <a href="?chapter=34#p489">Hazzard pp. 489–501</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4c92ab23f4ca6e471480cf69,mcq-ca570710752bad38efb708ba,mcq-db9b505b636e803c1bb580ce">Asked 3x · 2026, 2025, 2024</a></p>
 
 ## Israeli context
@@ -331,60 +331,60 @@ Improved hearing supports immediate communication, safety, and participation reg
 
 **1. Which frequencies are usually affected early in presbycusis?**
 
-<details><summary>Answer</summary>High frequencies. As loss extends into the speech range, conversation becomes harder to understand (p489–490).</details>
+<details><summary>Answer</summary>High frequencies. As loss extends into the speech range, conversation becomes harder to understand (pp. 489–490).</details>
 
 **2. What do family comparisons of blood relatives and spouses suggest about age-related hearing loss?**
 
-<details><summary>Answer</summary>Genetic susceptibility contributes substantially to variation in hearing loss. Shared genes and acquired cochlear damage can coexist (p489–491).</details>
+<details><summary>Answer</summary>Genetic susceptibility contributes substantially to variation in hearing loss. Shared genes and acquired cochlear damage can coexist (pp. 489–491).</details>
 
 **3. Which common conditions in older people may contribute to cochlear injury?**
 
-<details><summary>Answer</summary>Diabetes and cardiovascular disease. Noise and ototoxic medicines can add further injury (p489–491).</details>
+<details><summary>Answer</summary>Diabetes and cardiovascular disease. Noise and ototoxic medicines can add further injury (pp. 489–491).</details>
 
 **4. What history suggests loss that a quiet examination room might miss?**
 
-<details><summary>Answer</summary>Difficulty understanding speech in company or against background noise despite hearing that someone is speaking (p493–495).</details>
+<details><summary>Answer</summary>Difficulty understanding speech in company or against background noise despite hearing that someone is speaking (pp. 493–495).</details>
 
 **5. What does the Hearing Handicap Inventory assess?**
 
-<details><summary>Answer</summary>A subjective self-report questionnaire (HHIE-S) assessing perceived hearing handicap in everyday life, complementing quantitative audiometry (p493).</details>
+<details><summary>Answer</summary>A subjective self-report questionnaire (HHIE-S) assessing perceived hearing handicap in everyday life, complementing quantitative audiometry (p. 493).</details>
 
 **6. Which middle-ear measures complement pure-tone audiometry?**
 
-<details><summary>Answer</summary>Tympanometry and the acoustic reflex. Audiometry determines thresholds at different frequencies, and word testing assesses recognition (p489, p493).</details>
+<details><summary>Answer</summary>Tympanometry and the acoustic reflex. Audiometry determines thresholds at different frequencies, and word testing assesses recognition (pp. 489, 493).</details>
 
 **7. Where are high- and low-frequency sounds encoded in the cochlea?**
 
-<details><summary>Answer</summary>High frequencies at the base and low frequencies at the apex (p492).</details>
+<details><summary>Answer</summary>High frequencies at the base and low frequencies at the apex (p. 492).</details>
 
 **8. How do inner and outer hair-cell functions differ?**
 
-<details><summary>Answer</summary>Outer hair cells amplify and sharpen responses to sound. Inner hair cells transmit sensory information to the auditory nerve (p492–493).</details>
+<details><summary>Answer</summary>Outer hair cells amplify and sharpen responses to sound. Inner hair cells transmit sensory information to the auditory nerve (pp. 492–493).</details>
 
 **9. What does a downward slope to the right on a conventional audiogram represent?**
 
-<details><summary>Answer</summary>The listener needs increasingly intense tones to hear higher pitches. Bilateral sloping loss can impair speech understanding in noise (p496).</details>
+<details><summary>Answer</summary>The listener needs increasingly intense tones to hear higher pitches. Bilateral sloping loss can impair speech understanding in noise (p. 496).</details>
 
 **10. Why are words containing /s/ and /f/ (such as “sefer” or “three socks” versus “free fox”) easily misheard in presbycusis?**
 
-<details><summary>Answer</summary>Their voiceless high-frequency consonants (/f/, /k/, /s/, /t/, /th/) fall in the <strong>3000–8000 Hz</strong> band in Table 34-2, which is lost early in high-frequency presbycusis (p494–495).</details>
+<details><summary>Answer</summary>Their voiceless high-frequency consonants (/f/, /k/, /s/, /t/, /th/) fall in the <strong>3000–8000 Hz</strong> band in Table 34-2, which is lost early in high-frequency presbycusis (pp. 494–495).</details>
 
 **11. What additional difficulty can a speech-in-noise test reveal?**
 
-<details><summary>Answer</summary>A need for a more favorable speech-to-noise ratio than the pure-tone thresholds alone would suggest (p495–497).</details>
+<details><summary>Answer</summary>A need for a more favorable speech-to-noise ratio than the pure-tone thresholds alone would suggest (pp. 495–497).</details>
 
 **12. Why can amplification fail despite adequate audibility?**
 
-<details><summary>Answer</summary>Neural or central processing deficits can impair discrimination even when the acoustic signal has been made louder (p496–497, p499).</details>
+<details><summary>Answer</summary>Neural or central processing deficits can impair discrimination even when the acoustic signal has been made louder (pp. 496–497, 499).</details>
 
 **13. How does a cochlear implant differ from a hearing aid?**
 
-<details><summary>Answer</summary>An aid amplifies sound for remaining sensory cells. An implant processes the signal and electrically stimulates the auditory nerve (p499).</details>
+<details><summary>Answer</summary>An aid amplifies sound for remaining sensory cells. An implant processes the signal and electrically stimulates the auditory nerve (p. 499).</details>
 
 **14. Which speech result does the book use in discussing benefit from cochlear implantation?**
 
-<details><summary>Answer</summary>A sentence-recognition score below <strong>60%</strong> in the poorer ear in quiet or noise. Functional response to aids also matters (p499).</details>
+<details><summary>Answer</summary>A sentence-recognition score below <strong>60%</strong> in the poorer ear in quiet or noise. Functional response to aids also matters (p. 499).</details>
 
 **15. Can the chapter's association between hearing loss and cognitive decline establish that aids prevent dementia?**
 
-<details><summary>Answer</summary>No. The observational association cannot establish that treating hearing loss prevents dementia (p500).</details>
+<details><summary>Answer</summary>No. The observational association cannot establish that treating hearing loss prevents dementia (p. 500).</details>

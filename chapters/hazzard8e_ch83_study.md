@@ -489,14 +489,14 @@ no: document advance directives, resuscitation wishes, and surrogate in stages 4
 
 | Measure | Value | Page / Asked |
 | :--- | :--- | :--- |
-| Alendronate cutoff | Estimated glomerular filtration rate (eGFR) <35 mL/min | [Ch. 51 p. 774](?chapter=51#p774) · 2025 |
+| Alendronate cutoff | Estimated glomerular filtration rate (eGFR) <35 mL/min | [Ch. 51, p. 774](?chapter=51#p774) · 2025 |
 | Adult nephrotic syndrome | Diabetic nephropathy leads clinically; older biopsies (~60%): membranous 30%–40%, minimal change ~15% (>50 y peak), primary amyloid ~10% | [p. 1285](?chapter=83#p1285), [p. 1286](?chapter=83#p1286) · 2024 |
 | NSAID AKI risk (>65 y) | Doubles (2×) AKI risk | [p. 1282](?chapter=83#p1282) · 2022 |
 | Urgent AKI dialysis | Refractory overload, hyperkalemia, acidosis, or uremia — never creatinine alone | [p. 1283](?chapter=83#p1283) · 2021 |
 | Chronic kidney disease (CKD) | >3 mo: eGFR <60 mL/min/1.73 m², albumin-to-creatinine ratio (ACR) >30 mg/g, or damage markers; symptoms below ~15–20; <30% drop in 2 y predicts ESKD/death | [p. 1278](?chapter=83#p1278) |
 | CKD stages (G1–G5, A1–A3) | G1 ≥90, G2 60–89, G3a 45–59, G3b 30–44, G4 15–29, G5 <15; A1 <30, A2 30–300, A3 >300 mg/g | [p. 1279](?chapter=83#p1279) |
 | CKD prevalence & referral | ~10%–13% worldwide; untreated loss 7–10 mL/min/y; refer <30 | [p. 1290](?chapter=83#p1290) |
-| Planning, ACP & metformin | Discuss dialysis below ~20; advance care planning (ACP) stages 4–5; stop metformin <30 | [p. 1280](?chapter=83#p1280), [p. 1297](?chapter=83#p1297), [Ch. 99 p. 1577](?chapter=99#p1577) |
+| Planning, ACP & metformin | Discuss dialysis below ~20; advance care planning (ACP) stages 4–5; stop metformin <30 | [p. 1280](?chapter=83#p1280), [p. 1297](?chapter=83#p1297), [Ch. 99, p. 1577](?chapter=99#p1577) |
 | CKD BP, statins & protein | 120–130/<90 mm Hg (avoid ACEI+ARB); statin <60; stages 4–5: 0.5–0.6 or 0.3–0.4 g/kg/day may slow ESKD | [p. 1279](?chapter=83#p1279), [p. 1280](?chapter=83#p1280) |
 | AKI urine & mild rise | Nonoliguric >400 mL/day (better), oliguric 100–400, anuric <100; most >65 y; <50% creatinine rise raises CKD risk | [p. 1280](?chapter=83#p1280) |
 | IgA nephropathy | ~30%–40% ESKD in 20 y; incidence ~2× higher >50 y | [p. 1283](?chapter=83#p1283) |
@@ -510,7 +510,7 @@ no: document advance directives, resuscitation wishes, and surrogate in stages 4
 | PTH & malnutrition B6 | Parathyroid hormone (PTH) rises ~GFR 40; pyridoxine 50 mg/day may help | [p. 1295](?chapter=83#p1295) |
 | Pruritus, survival & stopping | Pruritus up to 40%; 1-y survival 54% (≥80 y), 87% nursing-home decline/death; surprise question 6 mo; up to 1/3 stop yearly | [p. 1296](?chapter=83#p1296) |
 
-<p class="section-sources">Sources: <a href="?chapter=83#p1277">Hazzard p. 1277–1297</a>; <a href="?chapter=83#book-table-83-1">Table 83-1</a>; <a href="?chapter=83#book-table-83-2">Table 83-2</a>; <a href="?chapter=83#book-table-83-3">Table 83-3</a>; <a href="?chapter=51#p774">Ch. 51 p. 774</a>; <a href="?chapter=99#p1577">Ch. 99 p. 1577</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=83#p1277">Hazzard pp. 1277–1297</a>; <a href="?chapter=83#book-table-83-1">Table 83-1</a>; <a href="?chapter=83#book-table-83-2">Table 83-2</a>; <a href="?chapter=83#book-table-83-3">Table 83-3</a>; <a href="?chapter=51#p774">Ch. 51, p. 774</a>; <a href="?chapter=99#p1577">Ch. 99, p. 1577</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-37ef49b08af5012046c10790,mcq-5cc3bcb961bbfb9897e8af66,mcq-34b4e39adec6e653936a4380,mcq-56a930970c2bcf04fdd39deb,mcq-39fad91c5b4510f05efdb072,mcq-8d91e921a4f3e6b38cc30ba0,mcq-eb4176cd70d5d177aafe8cc6,mcq-7f71419177e54d446b41de5d,mcq-28b6d2af7cf87462379ebe90,mcq-7bd5c333fb742a1192c41f33,mcq-7e475d72d1c6b9b8c726614b,mcq-9534df35cf56acbc6bcb3f35">Asked 12x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>
 
 ## Israeli context
@@ -557,25 +557,25 @@ no: document advance directives, resuscitation wishes, and surrogate in stages 4
 
 <details class="study-self-check" data-check-key="83s:recall-1"><summary>What criteria define chronic kidney disease (CKD), for how long must they persist, and at what GFR do symptoms usually appear?</summary>
 
-<strong>Persistence >3 months</strong> (eGFR <60, ACR ≥30 mg/g, hematuria, casts, or imaging defects); symptoms appear below ~15–20 mL/min/1.73 m² as reserve fails. (<a href="?chapter=83#p1278">p1278</a>)
+<strong>Persistence >3 months</strong> (eGFR <60, ACR ≥30 mg/g, hematuria, casts, or imaging defects); symptoms appear below ~15–20 mL/min/1.73 m² as reserve fails. (<a href="?chapter=83#p1278">p. 1278</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="83s:recall-2"><summary>What are the main triggers for nephrology referral in CKD, and at what eGFR should dialysis preferences be discussed?</summary>
 
-<strong>Refer for GFR <30</strong>, AKI, severe albuminuria, progression, RBC casts, refractory HTN, persistent dyskalemia, recurrent stones, hereditary disease; discuss dialysis <~20 to prepare. (<a href="?chapter=83#p1278">p1278</a>)
+<strong>Refer for GFR <30</strong>, AKI, severe albuminuria, progression, RBC casts, refractory HTN, persistent dyskalemia, recurrent stones, hereditary disease; discuss dialysis <~20 to prepare. (<a href="?chapter=83#p1278">p. 1278</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="83s:recall-3"><summary>What are Hazzard's vs current KDIGO 2024 blood pressure targets in CKD, and why should an ACE inhibitor and an ARB not be combined?</summary>
 
-<strong>Hazzard targets 120–130/<90 mm Hg</strong> (<130/80 in diabetes); KDIGO 2024 targets SBP <120 (relax if frail); avoid ACEi+ARB because dual blockade increases complications. (<a href="?chapter=83#p1279">p1279</a>)
+<strong>Hazzard targets 120–130/<90 mm Hg</strong> (<130/80 in diabetes); KDIGO 2024 targets SBP <120 (relax if frail); avoid ACEi+ARB because dual blockade increases complications. (<a href="?chapter=83#p1279">p. 1279</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="83s:recall-4"><summary>How does dietary protein restriction differ by CKD stage in Hazzard vs KDIGO 2024, and how is pre-dialysis hyperphosphatemia managed?</summary>
 
-<strong>Hazzard: 0.5–0.6 (0.3–0.4) g/kg/d in stages 4–5</strong> may reduce ESKD progression, requiring monitoring against malnutrition (KDIGO 2024: 0.8 in G3–G5); treat phosphate with diet, binders, calcitriol. (<a href="?chapter=83#p1280">p1280</a>)
+<strong>Hazzard: 0.5–0.6 (0.3–0.4) g/kg/d in stages 4–5</strong> may reduce ESKD progression, requiring monitoring against malnutrition (KDIGO 2024: 0.8 in G3–G5); treat phosphate with diet, binders, calcitriol. (<a href="?chapter=83#p1280">p. 1280</a>)
 
 </details>
 
@@ -583,7 +583,7 @@ no: document advance directives, resuscitation wishes, and surrogate in stages 4
 
 <details class="study-self-check" data-check-key="83s:recall-5"><summary>How is AKI classified by urine output, and which category has the best prognosis?</summary>
 
-<strong>Nonoliguric (≥400 mL/day), oliguric (100 to <400), anuric (<100)</strong>; nonoliguric carries the better prognosis because preserved output reflects milder injury. (<a href="?chapter=83#p1280">p1280</a>)
+<strong>Nonoliguric (≥400 mL/day), oliguric (100 to <400), anuric (<100)</strong>; nonoliguric carries the better prognosis because preserved output reflects milder injury. (<a href="?chapter=83#p1280">p. 1280</a>)
 
 </details>
 
@@ -593,7 +593,7 @@ no: document advance directives, resuscitation wishes, and surrogate in stages 4
 
 <details class="study-self-check" data-check-key="83s:recall-6"><summary>In Hazzard's AKI classification, how are liver disease, malnutrition, acute cardiac failure from malignant hypertension, hepatorenal syndrome, hemolytic–uremic syndrome, and hypercalcemia vs hypocalcemia categorized?</summary>
 
-<strong>Prerenal: liver disease, malnutrition, acute cardiac failure (malignant HTN)</strong>; intrinsic: hepatorenal syndrome, HUS, hypercalcemia (hypocalcemia unlisted), reflecting oncotic/perfusion loss vs renal injury. (<a href="?chapter=83#p1281">p1281</a>)
+<strong>Prerenal: liver disease, malnutrition, acute cardiac failure (malignant HTN)</strong>; intrinsic: hepatorenal syndrome, HUS, hypercalcemia (hypocalcemia unlisted), reflecting oncotic/perfusion loss vs renal injury. (<a href="?chapter=83#p1281">p. 1281</a>)
 
 </details>
 
@@ -601,13 +601,13 @@ no: document advance directives, resuscitation wishes, and surrogate in stages 4
 
 <details class="study-self-check" data-check-key="83s:recall-7"><summary>Which drugs most commonly cause AKI in older adults, how do NSAIDs affect risk after age 65, and what are the indications for urgent dialysis in AKI?</summary>
 
-<strong>NSAIDs, diuretics, ACEi, ARBs, antibiotics</strong>; NSAIDs double risk >65 (worse with ACEi/ARB). Dialyze for refractory overload, hyperkalemia, acid–base crisis, or uremia, never creatinine alone. (<a href="?chapter=83#p1280">p1280</a>)
+<strong>NSAIDs, diuretics, ACEi, ARBs, antibiotics</strong>; NSAIDs double risk >65 (worse with ACEi/ARB). Dialyze for refractory overload, hyperkalemia, acid–base crisis, or uremia, never creatinine alone. (<a href="?chapter=83#p1280">p. 1280</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="83s:recall-8"><summary>How do IgA nephropathy and postinfectious glomerulonephritis (PIGN) behave in older adults?</summary>
 
-<strong>IgA: 30–40% ESKD in 20y</strong> (~2× >50y). PIGN (10–14d post-infection; >70% hypocomplementemia): hematuria/proteinuria, ~50% dialysis/dysfunction, ~20% recovery, ~30% ESKD as aging impairs repair. (<a href="?chapter=83#p1283">p1283</a>)
+<strong>IgA: 30–40% ESKD in 20y</strong> (~2× >50y). PIGN (10–14d post-infection; >70% hypocomplementemia): hematuria/proteinuria, ~50% dialysis/dysfunction, ~20% recovery, ~30% ESKD as aging impairs repair. (<a href="?chapter=83#p1283">p. 1283</a>)
 
 </details>
 
@@ -615,25 +615,25 @@ no: document advance directives, resuscitation wishes, and surrogate in stages 4
 
 <details class="study-self-check" data-check-key="83s:recall-9"><summary>Why does the commonest clinical cause of nephrotic syndrome in adults differ from the commonest biopsy findings in older adults, and what features prompt biopsy in a patient with diabetes?</summary>
 
-<strong>Diabetic nephropathy is rarely biopsied</strong>, leaving membranous (30–40%), minimal change (15%), amyloidosis (~10%; ~60% total); biopsy diabetes if onset <5y, rapid loss, no retinopathy. (<a href="?chapter=83#p1285">p1285</a>)
+<strong>Diabetic nephropathy is rarely biopsied</strong>, leaving membranous (30–40%), minimal change (15%), amyloidosis (~10%; ~60% total); biopsy diabetes if onset <5y, rapid loss, no retinopathy. (<a href="?chapter=83#p1285">p. 1285</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="83s:recall-10"><summary>What proportion of older patients with acute interstitial nephritis recover partially or completely within 6 months, and what is the single most important management step?</summary>
 
-<strong>~80% recover partially/completely within 6 months</strong>; stop the offending drug (PPIs, NSAIDs, antibiotics, diuretics) to halt injury; consider steroids within 14 days. (<a href="?chapter=83#p1287">p1287</a>)
+<strong>~80% recover partially/completely within 6 months</strong>; stop the offending drug (PPIs, NSAIDs, antibiotics, diuretics) to halt injury; consider steroids within 14 days. (<a href="?chapter=83#p1287">p. 1287</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="83s:recall-11"><summary>In renovascular disease, how is a renal vein renin ratio ≥1.5 interpreted, what did the CORAL trial show, and at what creatinine is revascularization not worthwhile for renal salvage?</summary>
 
-<strong>Ratio ≥1.5 predicts BP benefit</strong> (non-lateralization inconclusive); CORAL: no benefit over medical therapy; Cr >4 mg/dL (354 µmol/L) precludes salvage from irreversible damage. (<a href="?chapter=83#p1289">p1289</a>)
+<strong>Ratio ≥1.5 predicts BP benefit</strong> (non-lateralization inconclusive); CORAL: no benefit over medical therapy; Cr >4 mg/dL (354 µmol/L) precludes salvage from irreversible damage. (<a href="?chapter=83#p1289">p. 1289</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="83s:recall-12"><summary>How can uremia present atypically in older adults, what did early vs late dialysis start trials show, and how long is a time-limited dialysis trial?</summary>
 
-<strong>Behavior/cognitive decline, failure to thrive, worsening HF</strong>; early dialysis (GFR 10–15 vs 7) lacks benefit; 4–6-week trial as uremia clears in 3–4 weeks. (<a href="?chapter=83#p1291">p1291</a>)
+<strong>Behavior/cognitive decline, failure to thrive, worsening HF</strong>; early dialysis (GFR 10–15 vs 7) lacks benefit; 4–6-week trial as uremia clears in 3–4 weeks. (<a href="?chapter=83#p1291">p. 1291</a>)
 
 </details>
 
@@ -641,7 +641,7 @@ no: document advance directives, resuscitation wishes, and surrogate in stages 4
 
 <details class="study-self-check" data-check-key="83s:recall-13"><summary>Around what GFR does renal anemia typically develop, what type of anemia is it, and what hemoglobin and iron targets apply on hemodialysis?</summary>
 
-<strong>Normochromic, normocytic, hypoproliferative anemia develops ~GFR 35 mL/min</strong> from low erythropoietin; target Hb <11.5 g/dL; give HD IV iron if ferritin ≤500, TSAT ≤30%. (<a href="?chapter=83#p1294">p1294</a>)
+<strong>Normochromic, normocytic, hypoproliferative anemia develops ~GFR 35 mL/min</strong> from low erythropoietin; target Hb <11.5 g/dL; give HD IV iron if ferritin ≤500, TSAT ≤30%. (<a href="?chapter=83#p1294">p. 1294</a>)
 
 </details>
 
@@ -653,7 +653,7 @@ no: document advance directives, resuscitation wishes, and surrogate in stages 4
 
 <details class="study-self-check" data-check-key="83s:recall-14"><summary>How does bone disease differ between older and younger dialysis patients, and how should nutrition be monitored on dialysis?</summary>
 
-<strong>Phosphate, osteodystrophy, 1,25(OH)₂D₃ match, yet older patients have more bone pain, fractures, calcification</strong>; track weight, diet interviews, albumin (insufficient alone) with a dietitian. (<a href="?chapter=83#p1291">p1291</a>)
+<strong>Phosphate, osteodystrophy, 1,25(OH)₂D₃ match, yet older patients have more bone pain, fractures, calcification</strong>; track weight, diet interviews, albumin (insufficient alone) with a dietitian. (<a href="?chapter=83#p1291">p. 1291</a>)
 
 </details>
 
@@ -665,7 +665,7 @@ no: document advance directives, resuscitation wishes, and surrogate in stages 4
 
 <details class="study-self-check" data-check-key="83s:recall-15"><summary>What is the preferred pharmacologic treatment for uremic pruritus on hemodialysis, which drugs should be avoided, and what are the first steps when a cognitively intact patient asks to stop dialysis?</summary>
 
-<strong>Low-dose gabapentin</strong> (or kappa-opioid agonist); avoid diphenhydramine, hydroxyzine (anticholinergic risk). For withdrawal, check depression and burdens, document capacity, involve family, arrange palliative care. (<a href="?chapter=83#p1296">p1296</a>)
+<strong>Low-dose gabapentin</strong> (or kappa-opioid agonist); avoid diphenhydramine, hydroxyzine (anticholinergic risk). For withdrawal, check depression and burdens, document capacity, involve family, arrange palliative care. (<a href="?chapter=83#p1296">p. 1296</a>)
 
 </details>
 

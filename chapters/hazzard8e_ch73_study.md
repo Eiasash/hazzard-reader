@@ -377,43 +377,43 @@ Cardiovascular aging lowers the threshold for overt disorders even when some fin
 
 <details class="study-self-check" data-check-key="73s:recall-1"><summary>Which cardiac node suffers the largest age-related pacemaker-cell loss, and why must the quoted percentage be qualified?</summary>
 
-<strong>Sinoatrial (SA) node</strong> (75%–90% cell loss by age 70, replaced by fat); AV nodal loss is modest fibrosis, so SA figures never apply. (<a href="?chapter=73#p1116">p1116</a>)
+<strong>Sinoatrial (SA) node</strong> (75%–90% cell loss by age 70, replaced by fat); AV nodal loss is modest fibrosis, so SA figures never apply. (<a href="?chapter=73#p1116">p. 1116</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="73s:recall-2"><summary>How does normal aging alter sarcoplasmic reticulum calcium handling and cardiomyocyte size?</summary>
 
-<strong>SR Ca2+ reuptake falls (~50%), sparks rise, myocytes enlarge</strong> heterogeneously (50% loss, lower SERCA), slowing relaxation as largest cells become stress-vulnerable. (<a href="?chapter=73#p1116">p1116</a>)
+<strong>SR Ca2+ reuptake falls (~50%), sparks rise, myocytes enlarge</strong> heterogeneously (50% loss, lower SERCA), slowing relaxation as largest cells become stress-vulnerable. (<a href="?chapter=73#p1116">p. 1116</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="73s:recall-3"><summary>How does age-related myocardial fibrosis differ from an infarct scar, and how is senile cardiac amyloidosis managed today?</summary>
 
-<strong>Diffuse interstitial fibrosis (~2× MRI) differs from focal scar</strong>; ATTRwt-CM (>90% >90y) uses 99mTc-PYP/DPD/HMDP SPECT (exclude AL) plus tafamidis, acoramidis, or vutrisiran. (<a href="?chapter=73#p1117">p1117</a>)
+<strong>Diffuse interstitial fibrosis (~2× MRI) differs from focal scar</strong>; ATTRwt-CM (>90% >90y) uses 99mTc-PYP/DPD/HMDP SPECT (exclude AL) plus tafamidis, acoramidis, or vutrisiran. (<a href="?chapter=73#p1117">p. 1117</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="73s:recall-4"><summary>What happens to indexed LV mass, left atrial size, and the basal ventricular septum in healthy aging?</summary>
 
-<strong>Indexed LV mass is unchanged or slightly lower</strong>; LA enlarges (disease if <70 y); basal sigmoid septum (HTN) mimics HCM (≥15/≥13 mm men/women). (<a href="?chapter=73#p1118">p1118</a>)
+<strong>Indexed LV mass is unchanged or slightly lower</strong>; LA enlarges (disease if <70 y); basal sigmoid septum (HTN) mimics HCM (≥15/≥13 mm men/women). (<a href="?chapter=73#p1118">p. 1118</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="73s:recall-5"><summary>How do physiologic valvular regurgitation, aortic sclerosis, gross MAC, and coronary atherosclerosis separate aging from disease?</summary>
 
-<strong>Trivial/mild central regurgitation (90% by 80) is normal</strong>; coronary atherosclerosis, gross MAC (≤40% women >90y, 4:1 F:M), and aortic sclerosis (1.5× mortality) signal disease. (<a href="?chapter=73#p1120">p1120</a>)
+<strong>Trivial/mild central regurgitation (90% by 80) is normal</strong>; coronary atherosclerosis, gross MAC (≤40% women >90y, 4:1 F:M), and aortic sclerosis (1.5× mortality) signal disease. (<a href="?chapter=73#p1120">p. 1120</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="73s:recall-6"><summary>How do resting versus peak heart rate, ECG intervals, diastolic filling, and wall motion behave in healthy older adults?</summary>
 
-<strong>Resting HR stays preserved; peak HR falls</strong> (208−0.7×age), PR/QRS/QT prolong (LAD), delayed relaxation is normal, but regional wall-motion abnormalities signal disease. (<a href="?chapter=73#p1121">p1121</a>)
+<strong>Resting HR stays preserved; peak HR falls</strong> (208−0.7×age), PR/QRS/QT prolong (LAD), delayed relaxation is normal, but regional wall-motion abnormalities signal disease. (<a href="?chapter=73#p1121">p. 1121</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="73s:recall-7"><summary>How does increased pulse-wave velocity alter reflected pressure waves, blood pressure slopes, and exercise modifiability?</summary>
 
-<strong>Reflected waves return in systole</strong>, widening pulse pressure (SBP rises post-midlife, DBP plateaus or falls); aerobic training raises VO₂max ≥15% and may lower stiffness. (<a href="?chapter=73#p1130">pp1130–1131</a>)
+<strong>Reflected waves return in systole</strong>, widening pulse pressure (SBP rises post-midlife, DBP plateaus or falls); aerobic training raises VO₂max ≥15% and may lower stiffness. (<a href="?chapter=73#p1130">pp. 1130–1131</a>)
 
 </details>
 
@@ -421,49 +421,49 @@ Cardiovascular aging lowers the threshold for overt disorders even when some fin
 
 <details class="study-self-check" data-check-key="73s:recall-8"><summary>How do cardiomyocyte number, stem-cell repopulation, cell size, and lipofuscin change across the lifespan?</summary>
 
-<strong>Cardiomyocytes fall 50% as loss exceeds stem-cell repopulation</strong>; surviving cells enlarge heterogeneously (largest stress-vulnerable), and lipofuscin reaches up to 10% of cell volume. (<a href="?chapter=73#p1116">p1116</a>)
+<strong>Cardiomyocytes fall 50% as loss exceeds stem-cell repopulation</strong>; surviving cells enlarge heterogeneously (largest stress-vulnerable), and lipofuscin reaches up to 10% of cell volume. (<a href="?chapter=73#p1116">p. 1116</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="73s:recall-9"><summary>When does total body fat mass peak, and what echocardiographic artifact can epicardial/pericardial fat mimic?</summary>
 
-<strong>Total body fat peaks at ages 60–75</strong>; epicardial fat over the RV and AV groove (and pericardial fat stripes) can mimic pericardial effusion. (<a href="?chapter=73#p1117">pp1117–1118</a>)
+<strong>Total body fat peaks at ages 60–75</strong>; epicardial fat over the RV and AV groove (and pericardial fat stripes) can mimic pericardial effusion. (<a href="?chapter=73#p1117">pp. 1117–1118</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="73s:recall-10"><summary>What echocardiographic features define aortic sclerosis, and what cardiovascular risk does it carry?</summary>
 
-<strong>Thickened/calcified leaflets without obstruction (jet <2.5 m/s, gradient <25 mm Hg)</strong> carry 1.5× cardiovascular mortality; statins do not slow AS progression. (<a href="?chapter=73#p1119">p1119</a>)
+<strong>Thickened/calcified leaflets without obstruction (jet <2.5 m/s, gradient <25 mm Hg)</strong> carry 1.5× cardiovascular mortality; statins do not slow AS progression. (<a href="?chapter=73#p1119">p. 1119</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="73s:recall-11"><summary>What happens to patent foramen ovale (PFO) prevalence and size with advancing age?</summary>
 
-<strong>Prevalence declines while persistent PFO size increases</strong>: normal hearts drop from ~35% (<30 y) to 20% by age 80. (<a href="?chapter=73#p1120">p1120</a>)
+<strong>Prevalence declines while persistent PFO size increases</strong>: normal hearts drop from ~35% (<30 y) to 20% by age 80. (<a href="?chapter=73#p1120">p. 1120</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="73s:recall-12"><summary>How does maximal heart rate change with age, and what formula estimates HRmax in healthy adults?</summary>
 
-<strong>HRmax falls as 208 − (0.7 × age)</strong>; intrinsic HR drops 5–6 bpm/decade and sympathomimetic acceleration blunts (≤10 vs 25 bpm young males). (<a href="?chapter=73#p1121">pp1121–1122</a>)
+<strong>HRmax falls as 208 − (0.7 × age)</strong>; intrinsic HR drops 5–6 bpm/decade and sympathomimetic acceleration blunts (≤10 vs 25 bpm young males). (<a href="?chapter=73#p1121">pp. 1121–1122</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="73s:recall-13"><summary>Is an S4 gallop or an unexpected regional wall-motion abnormality considered normal in healthy older adults?</summary>
 
-<strong>S4 can be normal >75y; regional wall-motion abnormalities are abnormal</strong> (only 0.4% of women, 0.5% of men without CHD). (<a href="?chapter=73#p1123">pp1123–1124</a>)
+<strong>S4 can be normal >75y; regional wall-motion abnormalities are abnormal</strong> (only 0.4% of women, 0.5% of men without CHD). (<a href="?chapter=73#p1123">pp. 1123–1124</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="73s:recall-14"><summary>How fast does VO₂max decline after age 70, and by how much can endurance training improve it?</summary>
 
-<strong>VO₂max falls >20%/decade >70 y, yet training boosts it ≥15%</strong> (up from 3%–6%/decade to age 40; ~40% drop ages 20–76). (<a href="?chapter=73#p1125">p1125</a>)
+<strong>VO₂max falls >20%/decade >70 y, yet training boosts it ≥15%</strong> (up from 3%–6%/decade to age 40; ~40% drop ages 20–76). (<a href="?chapter=73#p1125">p. 1125</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="73s:recall-15"><summary>What happens to aortic pulse-wave velocity (PWV) and augmentation index (AIx) from age 20 to 80?</summary>
 
-<strong>PWV doubles (2×, BP-independent) and AIx quadruples (4×)</strong> from age 20 to 80, shifting reflected waves into systole and widening pulse pressure. (<a href="?chapter=73#p1130">pp1130–1131</a>)
+<strong>PWV doubles (2×, BP-independent) and AIx quadruples (4×)</strong> from age 20 to 80, shifting reflected waves into systole and widening pulse pressure. (<a href="?chapter=73#p1130">pp. 1130–1131</a>)
 
 </details>
 

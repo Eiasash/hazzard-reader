@@ -321,7 +321,7 @@ Risk-adjustment algorithms typically incorporate age, sex, and documented chroni
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| HbA1c <7.5% (58 mmol/mol) | AGS: avoid non-metformin drugs below this in most older adults | — |
+| HbA1c <7.5% (≈ 58 mmol/mol, calculated) | AGS: avoid non-metformin drugs below this in most older adults | — |
 | HbA1c <7.0–7.5% / <8.0% | Targets for healthy vs complex/intermediate older adults; prioritize avoiding hypoglycemia | — |
 | Age ≥75 years | Emergency hypoglycemia visits double; tight glucose benefit takes 5–10 years | — |
 | 90 days | Typical postdischarge bundled-payment window expanding diagnosis-related group (DRG) payment | — |
@@ -331,7 +331,7 @@ Risk-adjustment algorithms typically incorporate age, sex, and documented chroni
 | 3 / 5 domains | Donabedian (structure, process, outcomes) and CFIR (5 implementation framework domains) | — |
 | 4 core elements | Value-based payment: risk sharing, quality metrics, care coordination, population health | — |
 
-<p class="section-sources">Sources: <a href="?chapter=19#p263">Hazzard p. 263–275</a></p>
+<p class="section-sources">Sources: <a href="?chapter=19#p263">Hazzard pp. 263–275</a></p>
 
 ## Test yourself
 
@@ -339,91 +339,91 @@ No past-exam questions are currently linked to this chapter.
 
 <details class="study-self-check" data-check-key="19s:1"><summary>What two elements determine value in the chapter's framework?</summary>
 
-<strong>Patient health outcomes and their cost</strong> determine value (outcomes divided by cost), focusing care delivery on what matters to the patient. (p263)
+<strong>Patient health outcomes and their cost</strong> determine value (outcomes divided by cost), focusing care delivery on what matters to the patient. (p. 263)
 
 </details>
 
 <details class="study-self-check" data-check-key="19s:2"><summary>Why does providing fewer services fail as a measure of value by itself?</summary>
 
-<strong>Fewer services may withhold beneficial care</strong>, not just low-value care; cutting costs without evaluating patient outcomes can directly harm health. (p263–265)
+<strong>Fewer services may withhold beneficial care</strong>, not just low-value care; cutting costs without evaluating patient outcomes can directly harm health. (pp. 263–265)
 
 </details>
 
 <details class="study-self-check" data-check-key="19s:3"><summary>What distinguishes one-sided from two-sided financial risk?</summary>
 
-<strong>Two-sided risk adds downside repayment penalties</strong> to upside rewards; one-sided risk only rewards meeting benchmarks without liability for losses. (p265)
+<strong>Two-sided risk adds downside repayment penalties</strong> to upside rewards; one-sided risk only rewards meeting benchmarks without liability for losses. (p. 265)
 
 </details>
 
 <details class="study-self-check" data-check-key="19s:4"><summary>What is the unit of payment in a bundled episode versus full capitation?</summary>
 
-<strong>A clinical episode versus per enrolled person</strong>: bundles pay one sum (up to 90 days postdischarge); capitation pays fixed risk-adjusted per-capita amounts. (p265, p272)
+<strong>A clinical episode versus per enrolled person</strong>: bundles pay one sum (up to 90 days postdischarge); capitation pays fixed risk-adjusted per-capita amounts. (pp. 265, 272)
 
 </details>
 
 <details class="study-self-check" data-check-key="19s:5"><summary>Why must savings and capitation contracts include quality thresholds?</summary>
 
-<strong>They prevent stinting on beneficial care</strong>; without quality thresholds, providers have financial incentives to withhold needed services to retain payments. (p265, p271)
+<strong>They prevent stinting on beneficial care</strong>; without quality thresholds, providers have financial incentives to withhold needed services to retain payments. (pp. 265, 271)
 
 </details>
 
 <details class="study-self-check" data-check-key="19s:6"><summary>How does risk adjustment affect a spending or quality benchmark?</summary>
 
-<strong>It adjusts benchmarks for patient illness burden</strong>, raising expected spending or adjusting outcomes for sicker enrollees to discourage cherry-picking healthier patients. (p274–275)
+<strong>It adjusts benchmarks for patient illness burden</strong>, raising expected spending or adjusting outcomes for sicker enrollees to discourage cherry-picking healthier patients. (pp. 274–275)
 
 </details>
 
 <details class="study-self-check" data-check-key="19s:16"><summary>Which low-value practices in older adults are highlighted by the American Geriatrics Society Choosing Wisely list?</summary>
 
-<strong>Avoid feeding tubes, antipsychotics, benzodiazepines, restraints, and non-metformin HbA1c &lt;7.5%</strong> (58 mmol/mol), asymptomatic bacteriuria treatment, appetite stimulants, and unreviewed drugs, preventing harm. (p264)
+<strong>Avoid feeding tubes, antipsychotics, benzodiazepines, restraints, and non-metformin HbA1c &lt;7.5%</strong> (58 mmol/mol), asymptomatic bacteriuria treatment, appetite stimulants, and unreviewed drugs, preventing harm. (p. 264)
 
 </details>
 
 <details class="study-self-check" data-check-key="19s:17"><summary>How do care coordination and population health risk stratification work together in value-based care?</summary>
 
-<strong>Risk stratification targets high-need patients</strong> so care coordination can deliver shared records, medication reconciliation, and postdischarge support, improving outcomes while curbing duplicative spending. (p265–266)
+<strong>Risk stratification targets high-need patients</strong> so care coordination can deliver shared records, medication reconciliation, and postdischarge support, improving outcomes while curbing duplicative spending. (pp. 265–266)
 
 </details>
 
 <details class="study-self-check" data-check-key="19s:18"><summary>Why can rigid single-disease targets harm multimorbid older adults, and what five domains govern quality-improvement implementation?</summary>
 
-<strong>Delayed 5–10-year benefits risk immediate hypoglycemia and falls</strong>; CFIR evaluates intervention, outer setting, inner setting, individuals, and process for context-sensitive change. (p273–274)
+<strong>Delayed 5–10-year benefits risk immediate hypoglycemia and falls</strong>; CFIR evaluates intervention, outer setting, inner setting, individuals, and process for context-sensitive change. (pp. 273–274)
 
 </details>
 
 <details class="study-self-check" data-check-key="19s:10"><summary>What is the organizational difference between a patient-centered medical home and an accountable care organization?</summary>
 
-<strong>PCMHs coordinate single-clinic primary care; ACOs link multi-provider networks</strong> of physicians and hospitals sharing responsibility for an attributed population's quality and spending. (p271)
+<strong>PCMHs coordinate single-clinic primary care; ACOs link multi-provider networks</strong> of physicians and hospitals sharing responsibility for an attributed population's quality and spending. (p. 271)
 
 </details>
 
 <details class="study-self-check" data-check-key="19s:11"><summary>How does prospective attribution differ from retrospective attribution in an accountable care organization?</summary>
 
-<strong>Prospective assigns patients before the year; retrospective assigns afterward</strong>, using prior utilization to enable advance planning versus end-of-year majority-care tracking. (p271)
+<strong>Prospective assigns patients before the year; retrospective assigns afterward</strong>, using prior utilization to enable advance planning versus end-of-year majority-care tracking. (p. 271)
 
 </details>
 
 <details class="study-self-check" data-check-key="19s:12"><summary>Can an accountable care organization that bills individual visits still share savings?</summary>
 
-<strong>Yes, most bill fee-for-service</strong> while assuming one-sided or two-sided risk to share savings when meeting spending and quality benchmarks. (p271)
+<strong>Yes, most bill fee-for-service</strong> while assuming one-sided or two-sided risk to share savings when meeting spending and quality benchmarks. (p. 271)
 
 </details>
 
 <details class="study-self-check" data-check-key="19s:13"><summary>What three technical domains does Donabedian's quality framework evaluate, and how do they differ in measurement utility?</summary>
 
-<strong>Structure, process, and outcomes</strong>: structure suits periodic checks; process allows real-time gap closure; outcomes are the gold standard but require risk adjustment. (p272–273)
+<strong>Structure, process, and outcomes</strong>: structure suits periodic checks; process allows real-time gap closure; outcomes are the gold standard but require risk adjustment. (pp. 272–273)
 
 </details>
 
 <details class="study-self-check" data-check-key="19s:14"><summary>Why is urinary incontinence a different kind of endpoint from blood pressure?</summary>
 
-<strong>Incontinence is a patient-reported outcome; blood pressure is a proxy</strong>: patients directly experience incontinence, whereas asymptomatic blood pressure predicts later stroke or infarction. (p273)
+<strong>Incontinence is a patient-reported outcome; blood pressure is a proxy</strong>: patients directly experience incontinence, whereas asymptomatic blood pressure predicts later stroke or infarction. (p. 273)
 
 </details>
 
 <details class="study-self-check" data-check-key="19s:15"><summary>Why might uniformly applied hospital penalties fall disproportionately on safety-net facilities?</summary>
 
-<strong>Imperfect risk adjustment omits social risk and frailty</strong>; facilities treating disadvantaged, multimorbid patients face higher readmissions and disproportionate penalties unless adjusted cleanly. (p269, p274–275)
+<strong>Imperfect risk adjustment omits social risk and frailty</strong>; facilities treating disadvantaged, multimorbid patients face higher readmissions and disproportionate penalties unless adjusted cleanly. (pp. 269, 274–275)
 
 </details>
 

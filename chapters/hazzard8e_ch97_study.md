@@ -523,7 +523,7 @@ Proximal tibia and humerus (approx.) | 30% | p. 1541
 | Calcium fractions & ionized | 40% protein-bound, 15% anion, 45% free ionized; process ionized anaerobically ≤1 h | [p. 1536](?chapter=97#p1536) |
 
 
-<p class="section-sources">Sources: <a href="?chapter=97#p1525">Hazzard p. 1525–1542</a>; <a href="?chapter=97#book-table-97-3">Table 97-3</a>; <a href="?chapter=97#book-table-97-7">Table 97-7</a>; <a href="?chapter=97#book-table-97-9">Table 97-9</a>; <a href="?chapter=97#book-table-97-10">Table 97-10</a>; <a href="?chapter=82#p1271">Ch. 82 p. 1271</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=97#p1525">Hazzard pp. 1525–1542</a>; <a href="?chapter=97#book-table-97-3">Table 97-3</a>; <a href="?chapter=97#book-table-97-7">Table 97-7</a>; <a href="?chapter=97#book-table-97-9">Table 97-9</a>; <a href="?chapter=97#book-table-97-10">Table 97-10</a>; <a href="?chapter=82#p1271">Ch. 82, p. 1271</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-0dd3353be9d7e981544cb1cf,mcq-474c586de9e8dcfbda4ad496,mcq-f4c9254576a742f22bfe7d34,mcq-755606bb446afd8eb85ee844,mcq-22e94436a9815853eed097a3,mcq-f37f1403dad31e7fe082843a,mcq-f7f1da57f641c281b8dd1d40,mcq-d0fbd7b7469793665d39657d,mcq-dda6ac411f9ab187b0ed6d34,mcq-cbefe6f6ea86d7a584e4cf49,mcq-d12eab8258f56c4efbb24244,mcq-76624b03e2c62f9093ab0142,mcq-d7379922f12176eafcb6759f,mcq-bbadbe9e5282d5e1d70af0eb,mcq-0f379d4cc1e8545a79a292fb">Asked 15x · 2026, 2025, 2024, 2023, 2022, 2020</a></p>
 
 ## Israeli context
@@ -556,91 +556,91 @@ Past-exam questions linked to this chapter (15):
 
 <details class="study-self-check" data-check-key="97s:recall-3"><summary>What is the sick-day glucocorticoid rule for a patient with known adrenal insufficiency?</summary>
 
-<strong>Triple hydrocortisone (~60 mg/day) for 3 days</strong> at ≥38.6°C (double &gt;38°C, triple &gt;39°C) or 100 mg IM if unable orally, preventing adrenal crisis. (<a href="?chapter=97#p1526">p1526</a>)
+<strong>Triple hydrocortisone (~60 mg/day) for 3 days</strong> at ≥38.6°C (double &gt;38°C, triple &gt;39°C) or 100 mg IM if unable orally, preventing adrenal crisis. (<a href="?chapter=97#p1526">p. 1526</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="97s:recall-4"><summary>What serum prolactin range defines mild hyperprolactinemia that generally does not need treatment, and what should still be checked?</summary>
 
-<strong>20–50 ng/mL (µg/L)</strong>; repeat after 15 minutes quiet sitting, checking TSH, renal function, and medications (no need to stop) to exclude secondary causes. (<a href="?chapter=97#p1525">p1525</a>)
+<strong>20–50 ng/mL (µg/L)</strong>; repeat after 15 minutes quiet sitting, checking TSH, renal function, and medications (no need to stop) to exclude secondary causes. (<a href="?chapter=97#p1525">p. 1525</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="97s:recall-7"><summary>Which drug interferes with the aldosterone-to-renin ratio, and what washout is used when clinically safe?</summary>
 
-<strong>Spironolactone; stop 4 weeks</strong> (4–6 weeks currently) if safe, correcting hypokalemia, keeping liberal sodium, and monitoring K+/BP for valid ARR testing. (<a href="?chapter=97#p1533">p1533</a>)
+<strong>Spironolactone; stop 4 weeks</strong> (4–6 weeks currently) if safe, correcting hypokalemia, keeping liberal sodium, and monitoring K+/BP for valid ARR testing. (<a href="?chapter=97#p1533">p. 1533</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="97s:recall-8"><summary>In the Testosterone Trials, what was the baseline testosterone cutoff and the treatment target range?</summary>
 
-<strong>&lt;275 ng/dL (9.5 nmol/L) baseline; 500–800 ng/dL (17.3–27.8 nmol/L) target</strong>; two morning mass-spectrometry levels, treated 1 year to restore physiologic levels. (<a href="?chapter=97#p1534">p1534</a>)
+<strong>&lt;275 ng/dL (9.5 nmol/L) baseline; 500–800 ng/dL (17.3–27.8 nmol/L) target</strong>; two morning mass-spectrometry levels, treated 1 year to restore physiologic levels. (<a href="?chapter=97#p1534">p. 1534</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="97s:recall-12"><summary>What laboratory and skeletal thresholds does Hazzard give for parathyroidectomy, and how do current renal thresholds differ?</summary>
 
-<strong>Ca &gt;1 mg/dL above ULN, T-score &lt;−2.5/vertebral fracture, CrCl &lt;60 mL/min, stones, urine Ca &gt;400 mg</strong> (now &gt;300 men, &gt;250 women) prevents organ damage. (<a href="?chapter=97#p1526">p1526</a>)
+<strong>Ca &gt;1 mg/dL above ULN, T-score &lt;−2.5/vertebral fracture, CrCl &lt;60 mL/min, stones, urine Ca &gt;400 mg</strong> (now &gt;300 men, &gt;250 women) prevents organ damage. (<a href="?chapter=97#p1526">p. 1526</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="97s:recall-14"><summary>What is the safe upper limit of daily vitamin D3 intake per the Institute of Medicine, and above what serum level does early biochemical toxicity appear?</summary>
 
-<strong>4,000 IU (100 µg) daily; toxicity &gt;90 ng/mL</strong> (225 nmol/L; severe &gt;150 ng/mL [375 nmol/L]), because hypercalciuria signals overtreatment before severe hypercalcemia develops. (<a href="?chapter=97#p1540">p1540</a>)
+<strong>4,000 IU (100 µg) daily; toxicity &gt;90 ng/mL</strong> (225 nmol/L; severe &gt;150 ng/mL [375 nmol/L]), because hypercalciuria signals overtreatment before severe hypercalcemia develops. (<a href="?chapter=97#p1540">p. 1540</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="97s:recall-15"><summary>What is the treatment of choice for Paget disease, and what renal cutoff contraindicates it?</summary>
 
-<strong>Zoledronic acid 5 mg IV; contraindicated if CrCl &lt;35 mL/min</strong> (give over 15–20 min; avoid in AKI), replenishing calcium/vitamin D beforehand to prevent hypocalcemia. (<a href="?chapter=97#p1542">p1542</a>)
+<strong>Zoledronic acid 5 mg IV; contraindicated if CrCl &lt;35 mL/min</strong> (give over 15–20 min; avoid in AKI), replenishing calcium/vitamin D beforehand to prevent hypocalcemia. (<a href="?chapter=97#p1542">p. 1542</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="97s:recall-16"><summary>Which medications most commonly cause hyperprolactinemia in older adults, and which calcium-channel blocker is specifically implicated?</summary>
 
-<strong>Antipsychotics, metoclopramide, domperidone, TCAs, opioids, estrogens, and verapamil</strong> (other CCBs spared; e.g. phenothiazines, haloperidol, risperidone, clomipramine) block tonic dopaminergic prolactin inhibition. (<a href="?chapter=97#p1528">p1528</a>)
+<strong>Antipsychotics, metoclopramide, domperidone, TCAs, opioids, estrogens, and verapamil</strong> (other CCBs spared; e.g. phenothiazines, haloperidol, risperidone, clomipramine) block tonic dopaminergic prolactin inhibition. (<a href="?chapter=97#p1528">p. 1528</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="97s:recall-17"><summary>How should a 1.2-cm cystic pituitary incidentaloma be evaluated and followed?</summary>
 
-<strong>Full hypopituitarism panel, endocrinology referral, and MRI every 1–2 years</strong> (testosterone, LH, FSH, free T4, TSH, morning cortisol); solid/cystic ≥1 cm lesions risk deficits. (<a href="?chapter=97#p1529">p1529</a>)
+<strong>Full hypopituitarism panel, endocrinology referral, and MRI every 1–2 years</strong> (testosterone, LH, FSH, free T4, TSH, morning cortisol); solid/cystic ≥1 cm lesions risk deficits. (<a href="?chapter=97#p1529">p. 1529</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="97s:recall-18"><summary>Why are older adults simultaneously vulnerable to both hyponatremia and dehydration/hypernatremia?</summary>
 
-<strong>Relative ADH excess, low GFR, and SIADH drugs</strong> cause hyponatremia, while lower renin/aldosterone, blunted renal ADH response, and reduced thirst cause hypernatremia. (<a href="?chapter=97#p1529">p1529</a>)
+<strong>Relative ADH excess, low GFR, and SIADH drugs</strong> cause hyponatremia, while lower renin/aldosterone, blunted renal ADH response, and reduced thirst cause hypernatremia. (<a href="?chapter=97#p1529">p. 1529</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="97s:recall-19"><summary>What is the most common cause of both Cushing syndrome and adrenal insufficiency in older adults, and how is the chronic prednisone >10 mg/day sick-day exemption qualified today?</summary>
 
-<strong>Exogenous steroids (and abrupt withdrawal)</strong>; &gt;10 mg prednisone exemptions cover only minor stable illness, as vomiting/major stress needs parenteral hydrocortisone unless ≥50 mg. (<a href="?chapter=97#p1526">p1526</a>)
+<strong>Exogenous steroids (and abrupt withdrawal)</strong>; &gt;10 mg prednisone exemptions cover only minor stable illness, as vomiting/major stress needs parenteral hydrocortisone unless ≥50 mg. (<a href="?chapter=97#p1526">p. 1526</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="97s:recall-20"><summary>How do Hazzard and the 2023 ESE/ENSAT guideline interpret CT attenuation and size in an adrenal incidentaloma?</summary>
 
-<strong>Homogeneous ≤10 HU is benign regardless of size</strong> (lipid-rich); resect &gt;4 cm if inhomogeneous/&gt;20 HU, plus 1-mg dexamethasone (≤1.8 µg/dL) to exclude hypercortisolism. (<a href="?chapter=97#p1532">p1532</a>)
+<strong>Homogeneous ≤10 HU is benign regardless of size</strong> (lipid-rich); resect &gt;4 cm if inhomogeneous/&gt;20 HU, plus 1-mg dexamethasone (≤1.8 µg/dL) to exclude hypercortisolism. (<a href="?chapter=97#p1532">p. 1532</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="97s:recall-21"><summary>What are the absolute contraindications to testosterone therapy, the two hematocrit thresholds, and the PSA monitoring age cutoff?</summary>
 
-<strong>Active prostate or breast cancer</strong>; baseline Hct &gt;50% (caution), treatment &gt;54% (reduce/stop, check OSA), and no PSA/DRE at ≥70 or &lt;10-year survival avoiding overdiagnosis. (<a href="?chapter=97#p1534">p1534</a>)
+<strong>Active prostate or breast cancer</strong>; baseline Hct &gt;50% (caution), treatment &gt;54% (reduce/stop, check OSA), and no PSA/DRE at ≥70 or &lt;10-year survival avoiding overdiagnosis. (<a href="?chapter=97#p1534">p. 1534</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="97s:recall-22"><summary>How does intact PTH sort hypercalcemia, and what three printed textbook errors appear in Hazzard's calcium section?</summary>
 
-<strong>High/high-normal PTH means PTH-dependent (PHPT); low means PTH-independent (malignancy)</strong>, guiding workup; corrections: PTH increases phosphaturia, albumin uses g/dL, PTH/low phosphate induces 1α-hydroxylase. (<a href="?chapter=97#p1536">p1536</a>)
+<strong>High/high-normal PTH means PTH-dependent (PHPT); low means PTH-independent (malignancy)</strong>, guiding workup; corrections: PTH increases phosphaturia, albumin uses g/dL, PTH/low phosphate induces 1α-hydroxylase. (<a href="?chapter=97#p1536">p. 1536</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="97s:recall-23"><summary>Which bones are most commonly involved in Paget disease, what pain pattern characterizes it, and what should be checked if alkaline phosphatase is normal?</summary>
 
-<strong>Pelvis (~70%), spine/femur (~50%), skull (~40%), tibia/humerus (~30%)</strong>; nocturnal/weight-bearing aching pain (40%); check bone-specific ALP or P1NP because monostotic disease spares total ALP. (<a href="?chapter=97#p1541">p1541</a>)
+<strong>Pelvis (~70%), spine/femur (~50%), skull (~40%), tibia/humerus (~30%)</strong>; nocturnal/weight-bearing aching pain (40%); check bone-specific ALP or P1NP because monostotic disease spares total ALP. (<a href="?chapter=97#p1541">p. 1541</a>)
 
 </details>
 

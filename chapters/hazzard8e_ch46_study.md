@@ -433,7 +433,7 @@ When healing is unattainable in terminal illness or severe frailty, palliative c
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
 | Oral supplement duration | >4 wk combined formula (arginine, zinc, antioxidants; no isolated vitamins without deficiency) | [p. 692](?chapter=46#p692) · 2025 |
-| Oral healing nutrition | 30–35 kcal/kg/d; 1.3–1.5 g/kg/d protein (78–90 g/d for 60 kg) | [p. 692](?chapter=46#p692) · 2024, 2022, 2020 |
+| Oral healing nutrition | 30–35 kcal/kg/d; 1.3–1.5 g/kg/d protein (≈ 78–90 g/d for 60 kg, calculated) | [p. 692](?chapter=46#p692) · 2024, 2022, 2020 |
 | Bed turning interval | Every 2–3 h (tailor to patient and surface) | [p. 683](?chapter=46#p683) · 2024, 2022 |
 | Bed tilt and head angle | 30° side-lying tilt; lowest safe head elevation | [p. 684](?chapter=46#p684) · 2024, 2022 |
 | Stage 4 osteomyelitis | 32% of stage 4 wounds; cortical infection may need <6 wk antibiotics | [p. 695](?chapter=46#p695) · 2024 |
@@ -453,11 +453,11 @@ When healing is unattainable in terminal illness or severe frailty, palliative c
 | Stage 1–2 and full-thickness pace | Stage 1 may take 1–3 wk; stage 2: 2–4 wk (60 d max); full-thickness improves every 2–4 wk | [p. 679](?chapter=46#p679), [p. 686](?chapter=46#p686) |
 | Wound tracking scales | Pressure Ulcer Scale for Healing (PUSH) 0–17; Bates-Jensen (BWAT) 13–65 | [p. 689](?chapter=46#p689), [p. 690](?chapter=46#p690) |
 | Contractures and bed healing | Trochanter contractures <90°; air-fluidized 5.2 vs low-air-loss 1.8 vs pressure-reduction 1.5 cm²/wk (one study) | [p. 692](?chapter=46#p692) |
-| Lavage, antiseptics, moist care | Lavage 28–103 kPa; antiseptics 10–15 min (0.25% Dakin's, 10% povidone/1% free iodine); moist up to 40% faster, change every 3–5 d | [p. 692](?chapter=46#p692), [p. 693](?chapter=46#p693) |
+| Lavage, antiseptics, moist care | Lavage ≈ 28–103 kPa (calculated); antiseptics 10–15 min (0.25% Dakin's, 10% povidone/1% free iodine); moist up to 40% faster, change every 3–5 d | [p. 692](?chapter=46#p692), [p. 693](?chapter=46#p693) |
 | Colonization, biofilm, maggots | Colonization ≥10⁵/mL; biofilm 60% of chronic wounds; maggots 5–8/cm² (80% vs 48% cleared in controlled studies) | [p. 693](?chapter=46#p693), [p. 695](?chapter=46#p695), [p. 696](?chapter=46#p696) |
 
 
-<p class="section-sources">Sources: <a href="?chapter=46#p679">Hazzard p. 679–698</a>; National Pressure Injury Advisory Panel (NPIAP) 2016; <a href="?chapter=laws#law-card-placement">Israel MoH Circular 4/2010 &amp; Procedure 0.2.1</a>; MoH Circular 153/2019.</p>
+<p class="section-sources">Sources: <a href="?chapter=46#p679">Hazzard pp. 679–698</a>; National Pressure Injury Advisory Panel (NPIAP) 2016; <a href="?chapter=laws#law-card-placement">Israel MoH Circular 4/2010 &amp; Procedure 0.2.1</a>; MoH Circular 153/2019.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f2767b550997768d287f7738,mcq-4bd44c1b63181235607f0841,mcq-57e9758f76f4b86d937420c0,mcq-62e56f371adcced9c24300a2,mcq-c42934955cd7ee9c0f7b5a69,mcq-bda874582d05d3ff86418724,mcq-ea02383bbc4243f1efda6af0,mcq-90d840a5077cb2840fbdba04,mcq-38a0f8377b35636e2cfe5319,mcq-dc7ff82449b55e43a32f82c6,mcq-92095288eae48f2eb7420b46,mcq-5e44f7b9b75a76f17420c999,mcq-06bc1c4a093014e7bcb4f943,mcq-beb6eeb9a6b97998b481179e,mcq-86d32add6a699a7f5fa6ff43,mcq-3e85381471c86c4427c12e34,mcq-db33e5272b5446975d8f55e1,mcq-d62027de720f4bc81315d771,mcq-fb612354b8ab97a21a687655,mcq-fd9d0f637d71d1ae1ad4cae6,mcq-45749d681803996f9d8c2392,mcq-c2f3239eca775e444df39c25,mcq-afc82d0e912ff00e3c80ab3e,mcq-eb47440c5f32121d9311f418,mcq-f0cf190da9e686f97d19c9b9,mcq-985fc997b31032490b29395b,mcq-4b4070c930367032e194dba4,mcq-fd5c824187f1c0a2dd0dfcf3,mcq-f43f24aa5483c1c8750901a0">Asked 29x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
@@ -556,91 +556,91 @@ When healing is unattainable in terminal illness or severe frailty, palliative c
 
 <details class="study-self-check" data-check-key="46s:recall-1"><summary>What are the overall mortality rates for pressure-injury bacteremia and for nursing home residents whose pressure injury fails to heal within 6 months?</summary>
 
-<strong>48% for bacteremia and 64% if unhealed at 6 months</strong> (vs 11% healed), as septicemia occurs in 40% of injury deaths. (<a href="?chapter=46#p680">p680</a>)
+<strong>48% for bacteremia and 64% if unhealed at 6 months</strong> (vs 11% healed), as septicemia occurs in 40% of injury deaths. (<a href="?chapter=46#p680">p. 680</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="46s:recall-2"><summary>Why can irreversible deep muscle damage occur before the overlying skin breaks down, and how long before breakdown can preclinical edema begin?</summary>
 
-<strong>Muscle is more deformation-sensitive; edema precedes by 2–7 days</strong>, as ischemic muscle irreversibly fails after 2 hours >50% strain (>80% cell rupture). (<a href="?chapter=46#p681">p681</a>)
+<strong>Muscle is more deformation-sensitive; edema precedes by 2–7 days</strong>, as ischemic muscle irreversibly fails after 2 hours >50% strain (>80% cell rupture). (<a href="?chapter=46#p681">p. 681</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="46s:recall-3"><summary>How much tensile strength does healed full-thickness scar tissue retain compared with native tissue?</summary>
 
-<strong>Only 40% of native tensile strength</strong>, leaving previously healed sites (e.g. prior stage 4 injuries) at persistently increased risk for recurrence. (<a href="?chapter=46#p682">p682</a>)
+<strong>Only 40% of native tensile strength</strong>, leaving previously healed sites (e.g. prior stage 4 injuries) at persistently increased risk for recurrence. (<a href="?chapter=46#p682">p. 682</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="46s:recall-4"><summary>What is the single most important risk factor for pressure injury, and what nocturnal movement thresholds separated risk in the monitored geriatric study?</summary>
 
-<strong>Severely restricted mobility; 0% (>50 nocturnal movements) vs 90% (≤20/night)</strong>, as immobility is a necessary condition preventing spontaneous pressure offloading. (<a href="?chapter=46#p682">p682</a>)
+<strong>Severely restricted mobility; 0% (>50 nocturnal movements) vs 90% (≤20/night)</strong>, as immobility is a necessary condition preventing spontaneous pressure offloading. (<a href="?chapter=46#p682">p. 682</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="46s:recall-5"><summary>What were the turning-schedule results in the 942-resident nursing home randomized trial, and what side-lying angle and chair intervals does Hazzard teach?</summary>
 
-<strong>2h (2.5%), 3h (0.6%), 4h (3.1%) were similar; 30° side-lying, hourly chair</strong> (15-min shifts, 90° hip flexion) on high-density foam. (<a href="?chapter=46#p683">p683</a>)
+<strong>2h (2.5%), 3h (0.6%), 4h (3.1%) were similar; 30° side-lying, hourly chair</strong> (15-min shifts, 90° hip flexion) on high-density foam. (<a href="?chapter=46#p683">p. 683</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="46s:recall-6"><summary>How do reactive and active support surfaces differ, and how should heels be protected for prevention versus an established heel wound?</summary>
 
-<strong>Reactive adapts to load; active cycles air; float vs HOLD</strong> (wounds, not pillows), as protectors cut friction, not pressure. (<a href="?chapter=46#p684">p684</a>)
+<strong>Reactive adapts to load; active cycles air; float vs HOLD</strong> (wounds, not pillows), as protectors cut friction, not pressure. (<a href="?chapter=46#p684">p. 684</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="46s:recall-7"><summary>How do you distinguish Deep Tissue Pressure Injury (DTPI) from Stage 1 and Unstageable pressure injuries, and what precedes DTPI?</summary>
 
-<strong>DTPI is maroon/purple or blood-blistered (48–72h post-pressure)</strong>; Stage 1 excludes purple/maroon, and unstageable is obscured by slough or eschar. (<a href="?chapter=46#p685">p685</a>)
+<strong>DTPI is maroon/purple or blood-blistered (48–72h post-pressure)</strong>; Stage 1 excludes purple/maroon, and unstageable is obscured by slough or eschar. (<a href="?chapter=46#p685">p. 685</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="46s:recall-8"><summary>When should you reconsider a pressure-injury treatment plan, and what are the daily calorie and protein targets for healing in Hazzard?</summary>
 
-<strong>Reassess at 2 weeks (immediately if deteriorating); 30–35 kcal/kg, 1.3–1.5 g/kg protein</strong> daily (orally), plus arginine/zinc supplements >4 weeks for healing. (<a href="?chapter=46#p689">p689</a>)
+<strong>Reassess at 2 weeks (immediately if deteriorating); 30–35 kcal/kg, 1.3–1.5 g/kg protein</strong> daily (orally), plus arginine/zinc supplements >4 weeks for healing. (<a href="?chapter=46#p689">p. 689</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="46s:recall-9"><summary>What are the major complications of enteral tube feeding in patients with pressure injuries, and what is the role of isolated vitamin or mineral supplements?</summary>
 
-<strong>Weight loss, aspiration, displacement, diarrhea, death; no isolated micronutrients</strong> without deficiency, as tube feeding lacks healing benefit and contaminates wounds. (<a href="?chapter=46#p692">p692</a>)
+<strong>Weight loss, aspiration, displacement, diarrhea, death; no isolated micronutrients</strong> without deficiency, as tube feeding lacks healing benefit and contaminates wounds. (<a href="?chapter=46#p692">p. 692</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="46s:recall-10"><summary>How should you match moisture-retentive dressings to exudate level and macerated margins, and how fast do moist wounds re-epithelialize?</summary>
 
-<strong>Films (minimal), hydrocolloids/hydrogels (low–moderate), alginates/foams/hydrofibers (heavy/macerated); 40% faster</strong> re-epithelialization than open air; avoid alginates on low exudate. (<a href="?chapter=46#p693">p693</a>)
+<strong>Films (minimal), hydrocolloids/hydrogels (low–moderate), alginates/foams/hydrofibers (heavy/macerated); 40% faster</strong> re-epithelialization than open air; avoid alginates on low exudate. (<a href="?chapter=46#p693">p. 693</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="46s:recall-11"><summary>How is infection diagnosed in Stage 3, Stage 4, and unstageable pressure injuries, and how common is osteomyelitis in Stage 4 wounds?</summary>
 
-<strong>Tissue biopsy or Levine quantitative swab; 32% osteomyelitis</strong> in stage 4 wounds; avoid surface swabs, and confirm bone involvement with MRI/bone biopsy. (<a href="?chapter=46#p695">p695</a>)
+<strong>Tissue biopsy or Levine quantitative swab; 32% osteomyelitis</strong> in stage 4 wounds; avoid surface swabs, and confirm bone involvement with MRI/bone biopsy. (<a href="?chapter=46#p695">p. 695</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="46s:recall-12"><summary>What percentage of Stage 2 pressure injuries heal within 60 days, compared to Stage 3/4?</summary>
 
-<strong>75% of stage 2 vs only 17% of stage 3/4</strong> heal within 60 days, because full-thickness tissue loss heals far more slowly. (<a href="?chapter=46#p689">p689</a>)
+<strong>75% of stage 2 vs only 17% of stage 3/4</strong> heal within 60 days, because full-thickness tissue loss heals far more slowly. (<a href="?chapter=46#p689">p. 689</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="46s:recall-13"><summary>When is surgical or sharp debridement indicated, when is autolytic debridement contraindicated, and what is the rule for stable ischemic heel eschar?</summary>
 
-<strong>Sharp for sepsis, cellulitis, necrosis, undermining; never debride ischemic heel eschar</strong> without inflow; avoid autolytic in infection, tracts, malnutrition, or immunosuppression. (<a href="?chapter=46#p696">p696</a>)
+<strong>Sharp for sepsis, cellulitis, necrosis, undermining; never debride ischemic heel eschar</strong> without inflow; avoid autolytic in infection, tracts, malnutrition, or immunosuppression. (<a href="?chapter=46#p696">p. 696</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="46s:recall-14"><summary>Which topical agents inhibit collagenase during enzymatic debridement, and which topical antiseptics are preferred for full-thickness wounds versus avoided on clean healing wounds?</summary>
 
-<strong>Iodine and silver inhibit collagenase; prefer cadexomer iodine, silver, honey, PHMB</strong>; avoid povidone-iodine, hypochlorite, peroxide, acetic acid (fibroblast toxicity). (<a href="?chapter=46#p696">p696</a>)
+<strong>Iodine and silver inhibit collagenase; prefer cadexomer iodine, silver, honey, PHMB</strong>; avoid povidone-iodine, hypochlorite, peroxide, acetic acid (fibroblast toxicity). (<a href="?chapter=46#p696">p. 696</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="46s:recall-15"><summary>How are pain and offensive odor managed in procedural and palliative pressure-injury care?</summary>
 
-<strong>Moist nonadherent dressings, opioids/NSAIDs 30–40 min prior, topical metronidazole</strong> (plus EMLA/diamorphine gel, absorptive dressings) reduce procedural pain, odor, and changes. (<a href="?chapter=46#p697">p697</a>)
+<strong>Moist nonadherent dressings, opioids/NSAIDs 30–40 min prior, topical metronidazole</strong> (plus EMLA/diamorphine gel, absorptive dressings) reduce procedural pain, odor, and changes. (<a href="?chapter=46#p697">p. 697</a>)
 
 </details>
 

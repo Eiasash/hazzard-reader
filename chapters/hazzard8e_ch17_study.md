@@ -248,7 +248,7 @@ Social, cognitive, and functional risk factors drive substantial preventable hea
 | 4 tasks | Late-loss ADLs (bed mobility, toileting, transferring, eating) | — |
 | >16–18 years | Adult threshold where Hospital at Home reduces mortality | — |
 
-<p class="section-sources">Sources: <a href="?chapter=17#p238">Hazzard p. 238–245</a></p>
+<p class="section-sources">Sources: <a href="?chapter=17#p238">Hazzard pp. 238–245</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f236daa600ddb2c31e2d699f,mcq-ff5dff1131122d86e4378271,mcq-a02930b506592f438ff8cb02,mcq-3743629a1b555477421d2cd9,mcq-ab246d8a80dcfd2a5a047994,mcq-4b44b39c5b0c8af6453401f9,mcq-971cda5e21170c33b0d0b53a,mcq-693f1143542d4d4e9cf87a06,mcq-ddef9cf1f78256b78075c984,mcq-f5025ceee46f239e675bf3b4,mcq-e67fa2aa6374604736fbf3dd,mcq-914ae4da60a23fa3609f9656,mcq-265a3f4cda33cedc748cb1e7,mcq-9af80dd50d3021366172470f,mcq-64017e896e68192670a11fe2,mcq-08f6970a2d4d053f15197beb">Asked 16x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
@@ -358,91 +358,91 @@ Tested: [2020 Q27](?chapter=bank&q=mcq-08f6970a2d4d053f15197beb) · [2020 Q79](?
 
 <details class="study-self-check" data-check-key="17s:16"><summary>How do community-based long-term services and supports (LTSS) differ from home-based medical care (HBMC), and what proportion of care-dependent older people in Israel are cared for at home?</summary>
 
-<strong>LTSS is non-physician nursing, personal, social care; HBMC is physician/NP/PA care; 95%</strong> in Israel stay home (OECD ~70%) per elder preference. (<a href="?chapter=17#p237">p237</a>)
+<strong>LTSS is non-physician nursing, personal, social care; HBMC is physician/NP/PA care; 95%</strong> in Israel stay home (OECD ~70%) per elder preference. (<a href="?chapter=17#p237">p. 237</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="17s:2"><summary>Who provides most care for older people at home, and what indirect costs does this carry?</summary>
 
-<strong>Unpaid informal caregivers (friends/family, mostly women)</strong> provide most care, incurring lost wages, lost productivity, burden-related health costs, and future social insurance losses. (<a href="?chapter=17#p238">p238</a>)
+<strong>Unpaid informal caregivers (friends/family, mostly women)</strong> provide most care, incurring lost wages, lost productivity, burden-related health costs, and future social insurance losses. (<a href="?chapter=17#p238">p. 238</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="17s:3"><summary>What is the difference between substitution and transfer Hospital at Home (HaH)?</summary>
 
-<strong>Substitution HaH admits directly from the emergency department; transfer HaH moves inpatients</strong> home while they still require acute hospital-level care. (<a href="?chapter=17#p243">p243</a>)
+<strong>Substitution HaH admits directly from the emergency department; transfer HaH moves inpatients</strong> home while they still require acute hospital-level care. (<a href="?chapter=17#p243">p. 243</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="17s:4"><summary>Which outcomes have randomized trials and meta-analyses associated with Hospital at Home (HaH)?</summary>
 
-<strong>HaH lowers costs, complications, and mortality while raising satisfaction;</strong> Cochrane 2024 found admission-avoidance probably cuts 6-month residential care and costs, with neutral mortality. (<a href="?chapter=17#p243">p243</a>)
+<strong>HaH lowers costs, complications, and mortality while raising satisfaction;</strong> Cochrane 2024 found admission-avoidance probably cuts 6-month residential care and costs, with neutral mortality. (<a href="?chapter=17#p243">p. 243</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="17s:5"><summary>What does transitional care focus on, and over what period were readmissions reduced?</summary>
 
-<strong>Care coordination, education, follow-up, and medication management cut 30-day readmissions,</strong> lowering post-discharge mortality and ED visits (Le Berre 2017). (<a href="?chapter=17#p243">p243</a>)
+<strong>Care coordination, education, follow-up, and medication management cut 30-day readmissions,</strong> lowering post-discharge mortality and ED visits (Le Berre 2017). (<a href="?chapter=17#p243">p. 243</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="17s:6"><summary>In the Huss 2008 meta-analysis of preventive home visits, which trials reduced functional decline and in which age groups was mortality reduced?</summary>
 
-<strong>Multidimensional assessment with clinical examination reduced functional decline; mortality fell under 77 years</strong> (not >80), with nonsignificant effects on nursing-home placement. (<a href="?chapter=17#p244">p244</a>)
+<strong>Multidimensional assessment with clinical examination reduced functional decline; mortality fell under 77 years</strong> (not >80), with nonsignificant effects on nursing-home placement. (<a href="?chapter=17#p244">p. 244</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="17s:7"><summary>What did the Gomes 2013 meta-analysis find for home-based palliative care?</summary>
 
-<strong>Home-based palliative care increased dying at home and lowered symptom burden,</strong> with no impact on caregiver grief. (<a href="?chapter=17#p244">p244</a>)
+<strong>Home-based palliative care increased dying at home and lowered symptom burden,</strong> with no impact on caregiver grief. (<a href="?chapter=17#p244">p. 244</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="17s:8"><summary>Which feature of home-based primary care teams had a positive influence in the Stall 2014 review?</summary>
 
-<strong>An interprofessional team holding regular meetings with after-hours support</strong> drove positive outcomes, decreasing ED visits, hospital admissions/days, and long-term care admissions/days. (<a href="?chapter=17#p244">p244</a>)
+<strong>An interprofessional team holding regular meetings with after-hours support</strong> drove positive outcomes, decreasing ED visits, hospital admissions/days, and long-term care admissions/days. (<a href="?chapter=17#p244">p. 244</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="17s:9"><summary>What is the woodwork (moral hazard) effect in long-term services and supports (LTSS)?</summary>
 
-<strong>Broad LTSS draws impaired elders unlikely to enter institutions, substituting paid care</strong> for informal care so costs exceed savings; no precise targeting tool exists. (<a href="?chapter=17#p245">p245</a>)
+<strong>Broad LTSS draws impaired elders unlikely to enter institutions, substituting paid care</strong> for informal care so costs exceed savings; no precise targeting tool exists. (<a href="?chapter=17#p245">p. 245</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="17s:10"><summary>Which activities of daily living (ADLs) are called late-loss ADLs?</summary>
 
-<strong>Bed mobility, toileting, transferring, and eating</strong> are late-loss ADLs; public LTSS best prevents institutionalization among elders without significant impairment in these four. (<a href="?chapter=17#p245">p245</a>)
+<strong>Bed mobility, toileting, transferring, and eating</strong> are late-loss ADLs; public LTSS best prevents institutionalization among elders without significant impairment in these four. (<a href="?chapter=17#p245">p. 245</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="17s:11"><summary>How do CAPABLE and MIND at Home differ in team composition and trial outcomes?</summary>
 
-<strong>CAPABLE (5-month OT/nurse/handyperson) improves ADLs, cuts hospital/LTC use/costs;</strong> MIND at Home (CHWs, dementia team) delays transition, reduces unmet needs and inpatient/LTSS costs, improves QoL. (<a href="?chapter=17#p239">p239</a>)
+<strong>CAPABLE (5-month OT/nurse/handyperson) improves ADLs, cuts hospital/LTC use/costs;</strong> MIND at Home (CHWs, dementia team) delays transition, reduces unmet needs and inpatient/LTSS costs, improves QoL. (<a href="?chapter=17#p239">p. 239</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="17s:12"><summary>Which populations are targeted by preventive home visits versus home-based primary care (HBPC), and what defines the two axes of the home-care continuum?</summary>
 
-<strong>Preventive visits target independent elders; HBPC serves frail, chronically disabled patients;</strong> axes span nonmedical–medical intensity and chronic (months–years) to acute/episodic (days–weeks, discharge plan) care. (<a href="?chapter=17#p241">p241</a>)
+<strong>Preventive visits target independent elders; HBPC serves frail, chronically disabled patients;</strong> axes span nonmedical–medical intensity and chronic (months–years) to acute/episodic (days–weeks, discharge plan) care. (<a href="?chapter=17#p241">p. 241</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="17s:13"><summary>Under Israeli MoH rules, what separates Frail (תשוש), Mentally Frail (תשוש נפש), and Complex Nursing (סיעודי מורכב)?</summary>
 
-<strong>Frail: partial ADL (Welfare); Mentally Frail: ambulatory dementia, full ADL, 24h supervision;</strong> Complex: permanent Nursing/Mentally Frail plus stage 3–4 pressure injury, tracheostomy, prolonged IV/dialysis. (<a href="?chapter=17#p240">p240</a>)
+<strong>Frail: partial ADL (Welfare); Mentally Frail: ambulatory dementia, full ADL, 24h supervision;</strong> Complex: permanent Nursing/Mentally Frail plus stage 3–4 pressure injury, tracheostomy, prolonged IV/dialysis. (<a href="?chapter=17#p240">p. 240</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="17s:14"><summary>In an Israeli general hospital, who is authorized to classify a MoH Code (קוד), rehabilitation status, and chronic mechanical ventilation?</summary>
 
-<strong>Only the MoH District Geriatrician approves Code eligibility; geriatricians or PM&R classify Rehabilitation;</strong> respiratory ICU/pulmonology specialists classify chronic ventilation (hospital geriatricians handle Nursing/Mentally Frail/Complex). (<a href="?chapter=17#p242">p242</a>)
+<strong>Only the MoH District Geriatrician approves Code eligibility; geriatricians or PM&R classify Rehabilitation;</strong> respiratory ICU/pulmonology specialists classify chronic ventilation (hospital geriatricians handle Nursing/Mentally Frail/Complex). (<a href="?chapter=17#p242">p. 242</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="17s:15"><summary>In Israel, who funds a nursing-ward resident's hearing aid or urology consult, and what are the newest Israeli nursing-benefit, institutionalization, and welfare-registration figures?</summary>
 
-<strong>The resident's health fund covers specialist consults and hearing aids;</strong> end-2025 figures: ~392,000 (~30%, OECD ~12%) BTL nursing, ~54,000 (~4%) institutionalized, ~201,200 welfare-registered (65+). (<a href="?chapter=17#p237">p237</a>)
+<strong>The resident's health fund covers specialist consults and hearing aids;</strong> end-2025 figures: ~392,000 (~30%, OECD ~12%) BTL nursing, ~54,000 (~4%) institutionalized, ~201,200 welfare-registered (65+). (<a href="?chapter=17#p237">p. 237</a>)
 
 </details>
 

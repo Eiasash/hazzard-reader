@@ -563,7 +563,7 @@ Treat rectal prolapse surgically by reduction, fixation, or excision. Prescribe 
 | pH >4.5 | Vaginal pH in genitourinary syndrome of menopause (GSM) | — |
 | 10 mcg | Vaginal estradiol tablet: nightly 2 wk, then twice weekly | — |
 | 7.5 mcg/day | Estradiol 2-mg vaginal ring release for 90 days | — |
-| <20 pg/mL | Serum estradiol ceiling on low-dose vaginal therapy (73 pmol/L) | — |
+| <20 pg/mL | Serum estradiol ceiling on low-dose vaginal therapy (≈ 73 pmol/L, calculated) | — |
 | Age 65 | Stop cervical screening after 3 Pap or 2 cotests/10 yr | — |
 | ≥25 years | Continue cervical screening after CIN 2+ (annual if HIV) | — |
 | ≤4 mm | Endometrial stripe cutoff for ultrasound alone (one low-risk bleed) | — |
@@ -576,7 +576,7 @@ Treat rectal prolapse surgically by reduction, fixation, or excision. Prescribe 
 | 1–3 months | Pessary reassessment in cognitively impaired patients | — |
 | 6 months | Maximum interval between pessary removal and inspection | — |
 
-<p class="section-sources">Sources: <a href="?chapter=36#p527">Hazzard p. 527–545</a></p>
+<p class="section-sources">Sources: <a href="?chapter=36#p527">Hazzard pp. 527–545</a></p>
 
 ## Israeli context
 
@@ -593,169 +593,169 @@ No past-exam questions are currently linked to this chapter.
 
 <details class="study-self-check" data-check-key="36s:1"><summary>What should a gynecologic history establish after a previous operation?</summary>
 
-<strong>Indication, symptom resolution, and whether the cervix was removed</strong> (plus any dysplasia or cancer history), because these determine ongoing cervical screening needs. (p527)
+<strong>Indication, symptom resolution, and whether the cervix was removed</strong> (plus any dysplasia or cancer history), because these determine ongoing cervical screening needs. (p. 527)
 
 </details>
 
 <details class="study-self-check" data-check-key="36s:2"><summary>What else can cause pelvic pain when examination of the reproductive organs is unrevealing?</summary>
 
-<strong>Urinary, gastrointestinal, or musculoskeletal sources</strong> (constipation, diverticulitis, fracture, myofascial pain), because extragenital tenderness mimics pelvic pain; positive Carnett test does not exclude visceral disease. (p530–531)
+<strong>Urinary, gastrointestinal, or musculoskeletal sources</strong> (constipation, diverticulitis, fracture, myofascial pain), because extragenital tenderness mimics pelvic pain; positive Carnett test does not exclude visceral disease. (pp. 530–531)
 
 </details>
 
 <details class="study-self-check" data-check-key="36s:3"><summary>Which vulvar findings suggest lichen sclerosus?</summary>
 
-<strong>Porcelain-white papules or plaques, purpura, and figure-of-eight distribution</strong> (with pruritus, fissures, or labial fusion), because chronic inflammation causes progressive vulvar scarring. (p532)
+<strong>Porcelain-white papules or plaques, purpura, and figure-of-eight distribution</strong> (with pruritus, fissures, or labial fusion), because chronic inflammation causes progressive vulvar scarring. (p. 532)
 
 </details>
 
 <details class="study-self-check" data-check-key="36s:4"><summary>Why examine a persistently itchy area that has been treated as atrophy?</summary>
 
-<strong>Unresponsive itch often hides lichen sclerosus, lichen simplex, or neoplasia</strong>, because estrogen deficiency rarely causes primary vulvar disease; biopsy persistent lesions. (p531–533)
+<strong>Unresponsive itch often hides lichen sclerosus, lichen simplex, or neoplasia</strong>, because estrogen deficiency rarely causes primary vulvar disease; biopsy persistent lesions. (pp. 531–533)
 
 </details>
 
 <details class="study-self-check" data-check-key="36s:5"><summary>What symptom cluster suggests genitourinary syndrome of menopause?</summary>
 
-<strong>Dryness, burning, dyspareunia, irritative voiding, and recurrent UTIs</strong> with pale, thin mucosa and pH above 4.5, because hypoestrogenism thins urogenital epithelium. (p534)
+<strong>Dryness, burning, dyspareunia, irritative voiding, and recurrent UTIs</strong> with pale, thin mucosa and pH above 4.5, because hypoestrogenism thins urogenital epithelium. (p. 534)
 
 </details>
 
 <details class="study-self-check" data-check-key="36s:6"><summary>What vaginal estradiol tablet regimen does the book give?</summary>
 
-<strong>10 micrograms nightly for 2 weeks, then twice weekly indefinitely</strong>, because daily dosing stimulates initial mucosal remodeling that maintenance dosing alone cannot achieve. (p534)
+<strong>10 micrograms nightly for 2 weeks, then twice weekly indefinitely</strong>, because daily dosing stimulates initial mucosal remodeling that maintenance dosing alone cannot achieve. (p. 534)
 
 </details>
 
 <details class="study-self-check" data-check-key="36s:7"><summary>Is new vaginal discharge automatically an infection?</summary>
 
-<strong>No; estrogen, pessaries, atrophy, or inflammatory vaginitis also cause discharge</strong>, so confirm by exam and microscopy; brown or red discharge requires endometrial evaluation. (p533–534)
+<strong>No; estrogen, pessaries, atrophy, or inflammatory vaginitis also cause discharge</strong>, so confirm by exam and microscopy; brown or red discharge requires endometrial evaluation. (pp. 533–534)
 
 </details>
 
 <details class="study-self-check" data-check-key="36s:8"><summary>What determines whether cervical screening can stop?</summary>
 
-<strong>Age over 65, low risk, and adequate screening</strong> (3 negative cytologies or 2 cotests/10y, last within 5y; no CIN2+/25y); age alone never suffices. (p537)
+<strong>Age over 65, low risk, and adequate screening</strong> (3 negative cytologies or 2 cotests/10y, last within 5y; no CIN2+/25y); age alone never suffices. (p. 537)
 
 </details>
 
 <details class="study-self-check" data-check-key="36s:9"><summary>Why is an endometrial thickness result insufficient in recurrent bleeding?</summary>
 
-<strong>Thin lining cannot exclude pathology when bleeding recurs</strong>, so obtain tissue sampling; reserve ultrasound alone (4 mm or less) for one low-risk episode. (p539)
+<strong>Thin lining cannot exclude pathology when bleeding recurs</strong>, so obtain tissue sampling; reserve ultrasound alone (4 mm or less) for one low-risk episode. (p. 539)
 
 </details>
 
 <details class="study-self-check" data-check-key="36s:10"><summary>Why distinguish ovarian cancer screening from evaluating a suspicious mass?</summary>
 
-<strong>Ultrasound and CA-125 fail for asymptomatic low-risk screening</strong>, yet are used when symptoms or a mass arise to rule out ovarian cancer. (p527, p539)
+<strong>Ultrasound and CA-125 fail for asymptomatic low-risk screening</strong>, yet are used when symptoms or a mass arise to rule out ovarian cancer. (pp. 527, 539)
 
 </details>
 
 <details class="study-self-check" data-check-key="36s:11"><summary>What is the initial imaging modality to characterize an adnexal mass?</summary>
 
-<strong>Transvaginal ultrasound</strong>, because it best characterizes adnexal masses initially; reserve MRI for indeterminate findings and CT for extraovarian disease, following cysts consistently. (p539)
+<strong>Transvaginal ultrasound</strong>, because it best characterizes adnexal masses initially; reserve MRI for indeterminate findings and CT for extraovarian disease, following cysts consistently. (p. 539)
 
 </details>
 
 <details class="study-self-check" data-check-key="36s:12"><summary>What distinction does the book make about systemic hormone use after 65?</summary>
 
-<strong>New starts are contraindicated, while earlier therapy may continue individually</strong>; starting after 60 or over 10 years postmenopause worsens benefit-risk, requiring periodic reassessment. (p540)
+<strong>New starts are contraindicated, while earlier therapy may continue individually</strong>; starting after 60 or over 10 years postmenopause worsens benefit-risk, requiring periodic reassessment. (p. 540)
 
 </details>
 
 <details class="study-self-check" data-check-key="36s:13"><summary>When may prolapse be observed?</summary>
 
-<strong>When unbothered and without ulceration, bleeding, hydronephrosis, or UTI-causing retention</strong>, because uncomplicated prolapse is benign; add estrogen cream once or twice weekly. (p544)
+<strong>When unbothered and without ulceration, bleeding, hydronephrosis, or UTI-causing retention</strong>, because uncomplicated prolapse is benign; add estrogen cream once or twice weekly. (p. 544)
 
 </details>
 
 <details class="study-self-check" data-check-key="36s:14"><summary>Which complications of prolapse prompt specialty referral?</summary>
 
-<strong>Nonhealing ulcers, bleeding, hydronephrosis, or retention causing recurrent UTIs</strong> (elevated postvoid residual), because they signal injury or obstruction. (p544)
+<strong>Nonhealing ulcers, bleeding, hydronephrosis, or retention causing recurrent UTIs</strong> (elevated postvoid residual), because they signal injury or obstruction. (p. 544)
 
 </details>
 
 <details class="study-self-check" data-check-key="36s:15"><summary>Who may need closer follow-up after pessary fitting?</summary>
 
-<strong>Those with limited mobility, impaired cognition, or poor self-care</strong> (higher complication risk); reassess in 1–3 months and remove at least every 6 months. (p545)
+<strong>Those with limited mobility, impaired cognition, or poor self-care</strong> (higher complication risk); reassess in 1–3 months and remove at least every 6 months. (p. 545)
 
 </details>
 
 <details class="study-self-check" data-check-key="36s:16"><summary>Which nipple discharge is pathologic, and how often does it hide cancer in an older woman?</summary>
 
-<strong>Spontaneous, single-duct, bloody or serous discharge (~20% malignancy</strong> in older women vs ~2% young), because even isolated discharge requires surgical consultation. (p530)
+<strong>Spontaneous, single-duct, bloody or serous discharge (~20% malignancy</strong> in older women vs ~2% young), because even isolated discharge requires surgical consultation. (p. 530)
 
 </details>
 
 <details class="study-self-check" data-check-key="36s:17"><summary>How is biopsy-confirmed lichen sclerosus treated, in the book and in current practice?</summary>
 
-<strong>Moderate steroid at least 4 weeks (older) vs clobetasol 0.05% ~3 months</strong> then maintenance plus emollients (current), because active disease progresses even without symptoms. (p532)
+<strong>Moderate steroid at least 4 weeks (older) vs clobetasol 0.05% ~3 months</strong> then maintenance plus emollients (current), because active disease progresses even without symptoms. (p. 532)
 
 </details>
 
 <details class="study-self-check" data-check-key="36s:18"><summary>Which vulvar intraepithelial neoplasia is more likely to progress rapidly to invasive cancer?</summary>
 
-<strong>HPV-independent (differentiated) VIN</strong>, because it arises from chronic lichen sclerosus or planus in older women, unlike slowly progressing HPV-associated HSIL. (p533)
+<strong>HPV-independent (differentiated) VIN</strong>, because it arises from chronic lichen sclerosus or planus in older women, unlike slowly progressing HPV-associated HSIL. (p. 533)
 
 </details>
 
 <details class="study-self-check" data-check-key="36s:19"><summary>What is the most important prognostic factor in vulvar cancer?</summary>
 
-<strong>Lymph node metastasis</strong>, because 5-year survival drops from 91% in node-negative disease to 57% when lymph nodes are involved. (p533)
+<strong>Lymph node metastasis</strong>, because 5-year survival drops from 91% in node-negative disease to 57% when lymph nodes are involved. (p. 533)
 
 </details>
 
 <details class="study-self-check" data-check-key="36s:20"><summary>Which microscopy finding is diagnostic of vaginal candidiasis, and which marks bacterial vaginosis?</summary>
 
-<strong>Pseudohyphae diagnose candidiasis; clue cells mark bacterial vaginosis</strong> (bacteria-coated squamous cells), distinguishing thick white odorless yeast discharge from thin gray malodorous BV. (p534)
+<strong>Pseudohyphae diagnose candidiasis; clue cells mark bacterial vaginosis</strong> (bacteria-coated squamous cells), distinguishing thick white odorless yeast discharge from thin gray malodorous BV. (p. 534)
 
 </details>
 
 <details class="study-self-check" data-check-key="36s:21"><summary>What separates the Estring ring from Femring?</summary>
 
-<strong>Estring acts locally; Femring delivers systemic estrogen</strong>. Estring releases ~7.5 mcg/day over 90 days (serum below 20 pg/mL), so never confuse them. (p534, p536)
+<strong>Estring acts locally; Femring delivers systemic estrogen</strong>. Estring releases ~7.5 mcg/day over 90 days (serum below 20 pg/mL), so never confuse them. (pp. 534, 536)
 
 </details>
 
 <details class="study-self-check" data-check-key="36s:22"><summary>Which women keep cervical screening beyond 65?</summary>
 
-<strong>Those lacking negative screening, within 25 years of CIN2+, or with HIV</strong> (annual indefinitely), because risk persists; new partners never restart screening. (p537)
+<strong>Those lacking negative screening, within 25 years of CIN2+, or with HIV</strong> (annual indefinitely), because risk persists; new partners never restart screening. (p. 537)
 
 </details>
 
 <details class="study-self-check" data-check-key="36s:23"><summary>An asymptomatic 72-year-old has a 5-cm simple ovarian cyst and a normal CA-125. What does the book advise, and what changes the plan?</summary>
 
-<strong>Repeat transvaginal ultrasound and CA-125 in 3–6 months</strong>; urgent gynecology if ≥10 cm, complex, or raised CA-125, because half under 10 cm resolve. (p539)
+<strong>Repeat transvaginal ultrasound and CA-125 in 3–6 months</strong>; urgent gynecology if ≥10 cm, complex, or raised CA-125, because half under 10 cm resolve. (p. 539)
 
 </details>
 
 <details class="study-self-check" data-check-key="36s:24"><summary>Which risks did systemic hormone therapy raise in the WHI as the chapter reports it?</summary>
 
-<strong>Estrogen alone raised stroke (RR 1.39); combined HT raised coronary events (1.28), breast cancer (1.26), pulmonary embolism (2.13)</strong>; absolute risk drops if recently menopausal. (p540)
+<strong>Estrogen alone raised stroke (RR 1.39); combined HT raised coronary events (1.28), breast cancer (1.26), pulmonary embolism (2.13)</strong>; absolute risk drops if recently menopausal. (p. 540)
 
 </details>
 
 <details class="study-self-check" data-check-key="36s:25"><summary>Which nonhormonal drugs treat vasomotor symptoms?</summary>
 
-<strong>Paroxetine mesylate, fezolinetant, gabapentin, and clonidine</strong>; paroxetine and fezolinetant are approved, clonidine evidence is inconsistent, and side effects limit older-adult use. (p540)
+<strong>Paroxetine mesylate, fezolinetant, gabapentin, and clonidine</strong>; paroxetine and fezolinetant are approved, clonidine evidence is inconsistent, and side effects limit older-adult use. (p. 540)
 
 </details>
 
 <details class="study-self-check" data-check-key="36s:26"><summary>What are the "3 Ds" of a urethral diverticulum, and how often is it malignant?</summary>
 
-<strong>Dysuria, dyspareunia, and dribbling incontinence; 6%–9% are malignant</strong> (usually adenocarcinoma), sometimes with recurrent UTIs; MRI is preferred before surgery. (p541)
+<strong>Dysuria, dyspareunia, and dribbling incontinence; 6%–9% are malignant</strong> (usually adenocarcinoma), sometimes with recurrent UTIs; MRI is preferred before surgery. (p. 541)
 
 </details>
 
 <details class="study-self-check" data-check-key="36s:27"><summary>Which pessary suits which stage of prolapse?</summary>
 
-<strong>Ring (support) pessary with diaphragm for stage II–III; space-filling Gellhorn for stage IV</strong>; large genital hiatus and short vaginal length predict failure. (p545)
+<strong>Ring (support) pessary with diaphragm for stage II–III; space-filling Gellhorn for stage IV</strong>; large genital hiatus and short vaginal length predict failure. (p. 545)
 
 </details>
 
 <details class="study-self-check" data-check-key="36s:28"><summary>How does psoriasis look on the vulva?</summary>
 
-<strong>Erythematous, sharply demarcated plaques without silver scale</strong>; skin folds leave plaques moist and unscaled, usually with personal or family psoriasis history. (p532; Harrison 22e, p386)
+<strong>Erythematous, sharply demarcated plaques without silver scale</strong>; skin folds leave plaques moist and unscaled, usually with personal or family psoriasis history. (p. 532; Harrison 22e, p. 386)
 
 </details>
 

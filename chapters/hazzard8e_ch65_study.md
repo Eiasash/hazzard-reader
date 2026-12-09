@@ -457,14 +457,14 @@ Promptly refer refractory or high-risk patients to specialty psychiatric care. R
 
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
-| Patient Health Questionnaire-9 (PHQ-9) total score | 0–4 minimal; 5–9 mild (subsyndromal); 10–14 moderate; 15–19 moderately severe; 20–27 severe; ≥10 major (88% sensitivity, 88% specificity) | [p. 1011](?chapter=65#p1011), [p. 1012](?chapter=65#p1012), [Ch. 8 p. 123](?chapter=8#p123) · 2026, 2020 |
+| Patient Health Questionnaire-9 (PHQ-9) total score | 0–4 minimal; 5–9 mild (subsyndromal); 10–14 moderate; 15–19 moderately severe; 20–27 severe; ≥10 major (88% sensitivity, 88% specificity) | [p. 1011](?chapter=65#p1011), [p. 1012](?chapter=65#p1012), [Ch. 8, p. 123](?chapter=8#p123) · 2026, 2020 |
 | PHQ-9 diagnostic count | Items 1–8 ≥2, item 9 ≥1, item 10 impaired: 2–4 (+ item 1 or 2) minor; 3–4 (+ mood ≥2 years) dysthymia; ≥5 (+ item 1 or 2) major | [p. 1010](?chapter=65#p1010), [p. 1011](?chapter=65#p1011) · 2025, 2024 |
 | Antidepressant onset lag | Most take 6–8 weeks for measurable effect | [p. 1014](?chapter=65#p1014) · 2026, 2025, 2022, 2020 |
 | ECT response and remission | >80% response, >60% remission in most studies | [p. 1014](?chapter=65#p1014) · 2025, 2024 |
-| Escitalopram / sertraline titration | Verify adherence before switching: escitalopram 5 to 10 mg/day max (>60 years); sertraline 25–50 to 100 mg/day (max 200 mg/day) | [Ch. 60 p. 929](?chapter=60#p929), [p. 1015](?chapter=65#p1015) · 2022, 2020 |
-| Citalopram daily ceiling | ≤20 mg/day (>60 years Hazzard; >65 years Israeli label); corrected QT (QTc) prolongation >20 mg/day | [Ch. 60 p. 929](?chapter=60#p929) · 2022 |
-| Prolonged grief duration | ≥12 months after death in adults (complex grief up to 7% overall, 9%–25% bereaved) | [Ch. 4 p. 80](?chapter=4#p80), [Ch. 66 p. 1024](?chapter=66#p1024) · 2022 |
-| Cancer depression | 17%–25% prevalence; correlates strongly with pain severity | [Ch. 88 p. 1392](?chapter=88#p1392) · 2021 |
+| Escitalopram / sertraline titration | Verify adherence before switching: escitalopram 5 to 10 mg/day max (>60 years); sertraline 25–50 to 100 mg/day (max 200 mg/day) | [Ch. 60, p. 929](?chapter=60#p929), [p. 1015](?chapter=65#p1015) · 2022, 2020 |
+| Citalopram daily ceiling | ≤20 mg/day (>60 years Hazzard; >65 years Israeli label); corrected QT (QTc) prolongation >20 mg/day | [Ch. 60, p. 929](?chapter=60#p929) · 2022 |
+| Prolonged grief duration | ≥12 months after death in adults (complex grief up to 7% overall, 9%–25% bereaved) | [Ch. 4, p. 80](?chapter=4#p80), [Ch. 66, p. 1024](?chapter=66#p1024) · 2022 |
+| Cancer depression | 17%–25% prevalence; correlates strongly with pain severity | [Ch. 88, p. 1392](?chapter=88#p1392) · 2021 |
 | Major depression prevalence | Around 5% of older adults (lower than younger; ~5% primary care) | [p. 1007](?chapter=65#p1007), [p. 1012](?chapter=65#p1012) |
 | Primary care gap | ~50% diagnosed; ~1 in 5 guideline-concordant (~10% adequate) | [p. 1012](?chapter=65#p1012) |
 | Nursing-home antidepressants | Almost half of residents in some nursing homes | [p. 1015](?chapter=65#p1015) |
@@ -472,12 +472,12 @@ Promptly refer refractory or high-risk patients to specialty psychiatric care. R
 | Psychotherapy trial | 51% preferred vs 38% drugs; roughly ≤3 months, reassess ~1–2 months | [p. 1014](?chapter=65#p1014) |
 | Suicide risk screening | Assess all depressed older adults directly (thoughts, intent, plans, lethal means/firearms) | [p. 1007](?chapter=65#p1007), [p. 1018](?chapter=65#p1018) |
 | Suicide checklist triggers | PHQ-9 item 9 ≥1; Montgomery-Asberg Depression Rating Scale (MADRS) item 10 ≥3; Quick Inventory of Depressive Symptomatology-Self Scale (QIDS-SR) item 12 ≥1 | [p. 1013](?chapter=65#p1013) |
-| Cornell Scale (dementia) | ≥6 when insight impaired (93% sensitivity, 97% specificity) | [Ch. 8 p. 123](?chapter=8#p123) |
+| Cornell Scale (dementia) | ≥6 when insight impaired (93% sensitivity, 97% specificity) | [Ch. 8, p. 123](?chapter=8#p123) |
 | Indefinite continuation | Limit to relapse after stopping (not withdrawal) or multiple prior episodes | [p. 1016](?chapter=65#p1016) |
 | Antidepressant tapering | Most SSRIs, SNRIs, mirtazapine: 2–4 weeks; tricyclic antidepressants (TCAs): several months; fluoxetine: no taper (20 mg rescue) | [p. 1016](?chapter=65#p1016) |
-| Geriatric drug risks | Falls, syndrome of inappropriate antidiuretic hormone secretion (SIADH; hyponatremia), mortality; monitor sodium | [p. 1012](?chapter=65#p1012), [Ch. 60 p. 930](?chapter=60#p930) |
+| Geriatric drug risks | Falls, syndrome of inappropriate antidiuretic hormone secretion (SIADH; hyponatremia), mortality; monitor sodium | [p. 1012](?chapter=65#p1012), [Ch. 60, p. 930](?chapter=60#p930) |
 
-<p class="section-sources">Sources: <a href="?chapter=65#p1007">Hazzard pp. 1007–1019</a>; <a href="?chapter=4#p80">Ch. 4 p. 80</a>; <a href="?chapter=8#p123">Ch. 8 p. 123</a>; <a href="?chapter=60#p929">Ch. 60 pp. 929–930</a>; <a href="?chapter=66#p1024">Ch. 66 p. 1024</a>; <a href="?chapter=68#p1061">Ch. 68 p. 1061</a>; <a href="?chapter=88#p1392">Ch. 88 p. 1392</a>; <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum_19_392764221.pdf#page=4">Israeli Cipramil label</a>; Harrison 22e pp. 3665–3667; American Psychiatric Association (APA) Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR), 2022/2026</p>
+<p class="section-sources">Sources: <a href="?chapter=65#p1007">Hazzard pp. 1007–1019</a>; <a href="?chapter=4#p80">Ch. 4, p. 80</a>; <a href="?chapter=8#p123">Ch. 8, p. 123</a>; <a href="?chapter=60#p929">Ch. 60, pp. 929–930</a>; <a href="?chapter=66#p1024">Ch. 66, p. 1024</a>; <a href="?chapter=68#p1061">Ch. 68, p. 1061</a>; <a href="?chapter=88#p1392">Ch. 88, p. 1392</a>; <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum_19_392764221.pdf#page=4">Israeli Cipramil label</a>; Harrison 22e pp. 3665–3667; American Psychiatric Association (APA) Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR), 2022/2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d06be14df3b5c357b755243d,mcq-2375b0f8bb50a6874cdcb40d,mcq-80f153dd89506d38a83cdd6b,mcq-8d11851067332e73d676c0a9,mcq-e7a9b86ecadd6d67e6f524b1,mcq-4641bad3c4f4169ea022ed51,mcq-50ec9e1a09b76ec99af22266,mcq-853f055b351088b453cad3a1,mcq-c58814aafe2a948f65c12bd7,mcq-92a6c079601ca0714a4342c5,mcq-8ba7d7954ed6189c4c1f69cc,mcq-241d17b10ca8797e300714dc,mcq-efa1a6064be7ba2a539f8ad4,mcq-5b7cd8474f47b3387f03b012,mcq-77b00818873a0ab6f67a6a08,mcq-4b2eecbd346cf984c3b9e3ed,mcq-6592a4a2447a4a4222a125e5,mcq-a699e7fd3c5f532783da5870,mcq-05456f388b60d0b72b35923e,mcq-d999fc66e84432d68688a775">Asked 20x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
@@ -536,91 +536,91 @@ Promptly refer refractory or high-risk patients to specialty psychiatric care. R
 
 <details class="study-self-check" data-check-key="65s:recall-1"><summary>How do major depression prevalence and persistence change with advancing age?</summary>
 
-<strong>Prevalence is ~5% (lower than younger), incidence similar, persistence higher</strong>; new-onset peaks in middle age, whereas older adults remain depressed more often. (<a href="?chapter=65#p1007">p1007</a>)
+<strong>Prevalence is ~5% (lower than younger), incidence similar, persistence higher</strong>; new-onset peaks in middle age, whereas older adults remain depressed more often. (<a href="?chapter=65#p1007">p. 1007</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="65s:recall-2"><summary>Which two core features distinguish geriatric depression when unmet basic needs dominate the presentation?</summary>
 
-<strong>Anhedonia (lost interest/pleasure) and hopelessness</strong> erode motivation, though urgent safety or physiological deficits (food, shelter, critical medicines) usually outweigh treating depression alone. (<a href="?chapter=65#p1008">p1008</a>)
+<strong>Anhedonia (lost interest/pleasure) and hopelessness</strong> erode motivation, though urgent safety or physiological deficits (food, shelter, critical medicines) usually outweigh treating depression alone. (<a href="?chapter=65#p1008">p. 1008</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="65s:recall-3"><summary>How do social isolation and loneliness differ, and what are the three components of Act-Belong-Commit?</summary>
 
-<strong>Isolation is objective structure; loneliness is subjective quality deficit</strong> (unlike chosen solitude). Act-Belong-Commit uses Act (activity), Belong (groups), and Commit (value-driven volunteering). (<a href="?chapter=65#p1009">p1009</a>)
+<strong>Isolation is objective structure; loneliness is subjective quality deficit</strong> (unlike chosen solitude). Act-Belong-Commit uses Act (activity), Belong (groups), and Commit (value-driven volunteering). (<a href="?chapter=65#p1009">p. 1009</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="65s:recall-4"><summary>How do Patient Health Questionnaire-9 (PHQ-9) severity bands and diagnostic counting rules differ, and what defines probable dysthymia?</summary>
 
-<strong>0–4, 5–9, ≥10 grade severity; diagnosis counts items 1–8 ≥2, item 9 ≥1, item 10 impairment</strong>; dysthymia needs 3–4 symptoms including item 2 (2 years). (<a href="?chapter=65#p1010">p1010</a>)
+<strong>0–4, 5–9, ≥10 grade severity; diagnosis counts items 1–8 ≥2, item 9 ≥1, item 10 impairment</strong>; dysthymia needs 3–4 symptoms including item 2 (2 years). (<a href="?chapter=65#p1010">p. 1010</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="65s:recall-5"><summary>What three screening-tool thresholds trigger the suicide/safety risk factor checklist?</summary>
 
-<strong>PHQ Q9 ≥1, MADRS Q10 ≥3, or QIDS-SR Q12 ≥1</strong> triggers the safety checklist because positive ideation screens demand structured suicide risk assessment. (<a href="?chapter=65#p1013">p1013</a>)
+<strong>PHQ Q9 ≥1, MADRS Q10 ≥3, or QIDS-SR Q12 ≥1</strong> triggers the safety checklist because positive ideation screens demand structured suicide risk assessment. (<a href="?chapter=65#p1013">p. 1013</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="65s:recall-6"><summary>What proportion of depressed older adults in primary care receive "adequate" care, and what are real-world collaborative care outcomes at 6 months?</summary>
 
-<strong>~10% receive adequate care; <50% respond and <1/3 remit</strong> at 6 months, leaving 2/3 depressed (clinics <10% to >80%) from underdiagnosis and undertreatment. (<a href="?chapter=65#p1012">p1012</a>)
+<strong>~10% receive adequate care; <50% respond and <1/3 remit</strong> at 6 months, leaving 2/3 depressed (clinics <10% to >80%) from underdiagnosis and undertreatment. (<a href="?chapter=65#p1012">p. 1012</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="65s:recall-7"><summary>What six steps guide depression treatment selection, and which three major geriatric antidepressant risks must clinicians recognize?</summary>
 
-<strong>Elicit preferences; weigh falls, SIADH, and mortality</strong>; address misconceptions; give a full safe trial; monitor symptoms; and switch if ineffective to guide safe care. (<a href="?chapter=65#p1012">p1012</a>)
+<strong>Elicit preferences; weigh falls, SIADH, and mortality</strong>; address misconceptions; give a full safe trial; monitor symptoms; and switch if ineffective to guide safe care. (<a href="?chapter=65#p1012">p. 1012</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="65s:recall-8"><summary>What did the largest geriatric depression trial show about patient preference for psychotherapy versus medication, and when should a therapy modality be reconsidered?</summary>
 
-<strong>51% preferred psychotherapy versus 38% antidepressants; reconsider after 1–2 months</strong> without improvement because structured protocols last ~3 months and ineffective therapy needs timely adjustment. (<a href="?chapter=65#p1014">p1014</a>)
+<strong>51% preferred psychotherapy versus 38% antidepressants; reconsider after 1–2 months</strong> without improvement because structured protocols last ~3 months and ineffective therapy needs timely adjustment. (<a href="?chapter=65#p1014">p. 1014</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="65s:recall-9"><summary>What is the typical initial ECT (electroconvulsive therapy) course (frequency and duration), and what happens to short-term memory loss?</summary>
 
-<strong>Course: 3–6/week for 2–4 weeks (current: 2–3/week, 6–12 total); short-term memory loss almost always resolves within weeks</strong>, though autobiographical gaps sometimes persist. (<a href="?chapter=65#p1014">p1014</a>)
+<strong>Course: 3–6/week for 2–4 weeks (current: 2–3/week, 6–12 total); short-term memory loss almost always resolves within weeks</strong>, though autobiographical gaps sometimes persist. (<a href="?chapter=65#p1014">p. 1014</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="65s:recall-10"><summary>Why does Hazzard advise against antidepressants for minor/subsyndromal depression or routinely in dementia?</summary>
 
-<strong>Evidence shows no benefit in minor depression or dementia</strong>; favor nonpharmacologic care, watchful waiting, and caregiver support, discontinuing antidepressants in dementia lacking measurable benefit. (<a href="?chapter=65#p1012">p1012</a>)
+<strong>Evidence shows no benefit in minor depression or dementia</strong>; favor nonpharmacologic care, watchful waiting, and caregiver support, discontinuing antidepressants in dementia lacking measurable benefit. (<a href="?chapter=65#p1012">p. 1012</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="65s:recall-11"><summary>How long do most antidepressants take for measurable effect, why does slow up-titration help, and which side effect do patients most often withhold?</summary>
 
-<strong>Effect takes 6–8 weeks; slow titration boosts adherence; sexual dysfunction is withheld</strong> because personalized attention and fewer side effects prevent unannounced stopping. (<a href="?chapter=65#p1014">p1014</a>)
+<strong>Effect takes 6–8 weeks; slow titration boosts adherence; sexual dysfunction is withheld</strong> because personalized attention and fewer side effects prevent unannounced stopping. (<a href="?chapter=65#p1014">p. 1014</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="65s:recall-12"><summary>What are the typical SSRI/SNRI discontinuation symptoms, and why is distinguishing them from relapse critical?</summary>
 
-<strong>Flu-like/GI symptoms, dizziness/vertigo, sweating, chills, insomnia, vivid dreams, depressed mood, numbness, shock-like sensations</strong>; misreading them as relapse causes unnecessary tests, ineffective therapy, and higher costs. (<a href="?chapter=65#p1015">p1015</a>)
+<strong>Flu-like/GI symptoms, dizziness/vertigo, sweating, chills, insomnia, vivid dreams, depressed mood, numbness, shock-like sensations</strong>; misreading them as relapse causes unnecessary tests, ineffective therapy, and higher costs. (<a href="?chapter=65#p1015">p. 1015</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="65s:recall-13"><summary>How should antidepressant tapering be individualized, and how does fluoxetine's long half-life affect dose reduction?</summary>
 
-<strong>Taper SSRIs/SNRIs/mirtazapine 2–4 weeks, tricyclics months (proportionally); fluoxetine's half-life avoids tapering</strong> (or alternate-day at 20 mg/day, gradual 40–60 mg/day; 20 mg rescues withdrawal). (<a href="?chapter=65#p1016">p1016</a>)
+<strong>Taper SSRIs/SNRIs/mirtazapine 2–4 weeks, tricyclics months (proportionally); fluoxetine's half-life avoids tapering</strong> (or alternate-day at 20 mg/day, gradual 40–60 mg/day; 20 mg rescues withdrawal). (<a href="?chapter=65#p1016">p. 1016</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="65s:recall-14"><summary>What four elements are the minimum suicide risk assessment in depressed older adults, and which findings signal especially high immediate risk?</summary>
 
-<strong>Assess suicidal thoughts, intent, plans, and lethal means</strong>; rehearsed plans, firearms, uncontrolled pain (older men), or command hallucinations signal urgent risk (means removal/hospitalization). (<a href="?chapter=65#p1008">p1008</a>)
+<strong>Assess suicidal thoughts, intent, plans, and lethal means</strong>; rehearsed plans, firearms, uncontrolled pain (older men), or command hallucinations signal urgent risk (means removal/hospitalization). (<a href="?chapter=65#p1008">p. 1008</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="65s:recall-15"><summary>When should older adults be referred to general versus geriatric psychiatry, and what nonpharmacologic care helps in long-term care?</summary>
 
-<strong>General: non-response, worsening, ECT, augmentation; geriatric: medical complexity, cognitive impairment, bipolar, psychosis.</strong> In long-term care, use choices, quiet, socialization, caregiver support, and reminiscence therapy first. (<a href="?chapter=65#p1018">p1018</a>)
+<strong>General: non-response, worsening, ECT, augmentation; geriatric: medical complexity, cognitive impairment, bipolar, psychosis.</strong> In long-term care, use choices, quiet, socialization, caregiver support, and reminiscence therapy first. (<a href="?chapter=65#p1018">p. 1018</a>)
 
 </details>
 

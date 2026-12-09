@@ -440,7 +440,7 @@ Pair CSF Aβ and tau with amyloid PET to track progression while remembering tot
 | ~40 yr | Berardinelli–Seip syndrome typical lifespan (autosomal recessive) | — |
 | ~45–50 yr | Werner syndrome typical lifespan (WRN, autosomal recessive) | — |
 
-<p class="section-sources">Sources: <a href="?chapter=56#p835">Hazzard p. 835–850</a></p>
+<p class="section-sources">Sources: <a href="?chapter=56#p835">Hazzard pp. 835–850</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-ba2c6c8f21675ae60319c03f">Asked 1x · 2020</a></p>
 
 ## Test yourself
@@ -451,91 +451,91 @@ Past-exam questions linked to this chapter (1): [2020 Q53](?chapter=bank&q=mcq-b
 
 <details class="study-self-check" data-check-key="56s:1"><summary>What bedside distinction separates mild cognitive impairment from dementia?</summary>
 
-<strong>MCI preserves daily independence</strong>, whereas dementia impairs daily function; both show measurable cognitive deficits, while dementia also increases mortality. (p835–836)
+<strong>MCI preserves daily independence</strong>, whereas dementia impairs daily function; both show measurable cognitive deficits, while dementia also increases mortality. (pp. 835–836)
 
 </details>
 
 <details class="study-self-check" data-check-key="56s:2"><summary>What annual transition rate from mild cognitive impairment to dementia does the chapter describe?</summary>
 
-<strong>10% to 15% annually</strong>, most typically to Alzheimer disease, serving as a group estimate rather than an individual timetable. (p836)
+<strong>10% to 15% annually</strong>, most typically to Alzheimer disease, serving as a group estimate rather than an individual timetable. (p. 836)
 
 </details>
 
 <details class="study-self-check" data-check-key="56s:3"><summary>Why can similar autopsy findings accompany very different cognitive trajectories?</summary>
 
-<strong>Resistance and resilience vary</strong> among older adults, so equal plaques, tangles, vascular, or Lewy pathology can accompany intact cognition or dementia. (p837)
+<strong>Resistance and resilience vary</strong> among older adults, so equal plaques, tangles, vascular, or Lewy pathology can accompany intact cognition or dementia. (p. 837)
 
 </details>
 
 <details class="study-self-check" data-check-key="56s:4"><summary>What structural and cellular changes can impair memory even when memory-processing regions retain most of their neurons?</summary>
 
-<strong>Synaptic loss, remodeling, and reduced neurogenesis</strong> impair memory; altered dendrites, glial activation, and disrupted circuitry weaken cognition without major neuron loss. (p838–839)
+<strong>Synaptic loss, remodeling, and reduced neurogenesis</strong> impair memory; altered dendrites, glial activation, and disrupted circuitry weaken cognition without major neuron loss. (pp. 838–839)
 
 </details>
 
 <details class="study-self-check" data-check-key="56s:5"><summary>What is synaptic plasticity, and what are its two main components?</summary>
 
-<strong>Reorganizing pathways via long-term potentiation (LTP) and depression (LTD)</strong>; LTP inserts receptors to boost excitability while LTD internalizes them for memory. (p836–837)
+<strong>Reorganizing pathways via long-term potentiation (LTP) and depression (LTD)</strong>; LTP inserts receptors to boost excitability while LTD internalizes them for memory. (pp. 836–837)
 
 </details>
 
 <details class="study-self-check" data-check-key="56s:6"><summary>How do age-related changes in neuronal calcium handling impair plasticity in aged rodents?</summary>
 
-<strong>Increased L-type Ca²⁺ currents</strong> amplify potassium after-hyperpolarization, reducing CA1 pyramidal cell firing frequency during prolonged depolarization and impairing synaptic plasticity. (p841–842)
+<strong>Increased L-type Ca²⁺ currents</strong> amplify potassium after-hyperpolarization, reducing CA1 pyramidal cell firing frequency during prolonged depolarization and impairing synaptic plasticity. (pp. 841–842)
 
 </details>
 
 <details class="study-self-check" data-check-key="56s:7"><summary>Which protein forms neurofibrillary tangles, and how do tangles compare with plaques in predicting memory loss?</summary>
 
-<strong>Hyperphosphorylated tau</strong> forms tangles, predicting memory loss better than plaques because tangle burden and hippocampal synaptic loss closely track clinical decline. (p839–840)
+<strong>Hyperphosphorylated tau</strong> forms tangles, predicting memory loss better than plaques because tangle burden and hippocampal synaptic loss closely track clinical decline. (pp. 839–840)
 
 </details>
 
 <details class="study-self-check" data-check-key="56s:8"><summary>Why do soluble amyloid oligomers and intracellular amyloid matter despite weak plaque-cognition correlation?</summary>
 
-<strong>Soluble and intracellular Aβ are neurotoxic</strong>, sensitizing neurons to metabolic, excitotoxic, and oxidative injury and driving synaptic loss more than extracellular plaques. (p840)
+<strong>Soluble and intracellular Aβ are neurotoxic</strong>, sensitizing neurons to metabolic, excitotoxic, and oxidative injury and driving synaptic loss more than extracellular plaques. (p. 840)
 
 </details>
 
 <details class="study-self-check" data-check-key="56s:9"><summary>What cellular energy and mitochondrial problems increase neuronal vulnerability with age and neurodegeneration?</summary>
 
-<strong>Reduced glucose transport, mitochondrial loss, mtDNA damage, and oxidative stress</strong> deplete ATP and trigger excitotoxicity; AD and PD also show respiratory enzyme declines. (p840–841)
+<strong>Reduced glucose transport, mitochondrial loss, mtDNA damage, and oxidative stress</strong> deplete ATP and trigger excitotoxicity; AD and PD also show respiratory enzyme declines. (pp. 840–841)
 
 </details>
 
 <details class="study-self-check" data-check-key="56s:10"><summary>Which neurotransmitter changes explain cholinergic deficits in Alzheimer disease and susceptibility to extrapyramidal drug effects in older adults?</summary>
 
-<strong>Basal forebrain cholinergic loss and striatal dopaminergic decline</strong>; impaired muscarinic coupling marks Alzheimer disease, whereas D2/dopamine loss heightens antagonist extrapyramidal risk. (p842)
+<strong>Basal forebrain cholinergic loss and striatal dopaminergic decline</strong>; impaired muscarinic coupling marks Alzheimer disease, whereas D2/dopamine loss heightens antagonist extrapyramidal risk. (p. 842)
 
 </details>
 
 <details class="study-self-check" data-check-key="56s:11"><summary>What does the chapter conclude about estrogen treatment for preventing Alzheimer disease or enhancing cognition?</summary>
 
-<strong>No convincing clinical benefit</strong> for preventing Alzheimer disease or enhancing cognition, despite favorable epidemiologic associations and animal protection with 17β-estradiol. (p843)
+<strong>No convincing clinical benefit</strong> for preventing Alzheimer disease or enhancing cognition, despite favorable epidemiologic associations and animal protection with 17β-estradiol. (p. 843)
 
 </details>
 
 <details class="study-self-check" data-check-key="56s:12"><summary>How does selective autophagy dispose of damaged organelles or protein aggregates, and what is the translational caveat?</summary>
 
-<strong>Double-membrane autophagosomes fuse with lysosomes</strong> via >40 proteins, and compartment specificity means one strategy cannot fit all neurodegenerative diseases. (p844–845)
+<strong>Double-membrane autophagosomes fuse with lysosomes</strong> via >40 proteins, and compartment specificity means one strategy cannot fit all neurodegenerative diseases. (pp. 844–845)
 
 </details>
 
 <details class="study-self-check" data-check-key="56s:13"><summary>Which brain-protective effects does the chapter attribute to physical exercise?</summary>
 
-<strong>Improves cardiovascular function, reduces volume loss, and stimulates neurogenesis</strong>; aerobic training increased anterior hippocampal volume by 2% (reversing 1 to 2 years of loss). (p848)
+<strong>Improves cardiovascular function, reduces volume loss, and stimulates neurogenesis</strong>; aerobic training increased anterior hippocampal volume by 2% (reversing 1 to 2 years of loss). (p. 848)
 
 </details>
 
 <details class="study-self-check" data-check-key="56s:14"><summary>What brain-protective role does the chapter give intellectual and outdoor activities?</summary>
 
-<strong>They stimulate neurogenesis, synaptic plasticity, and brain capacity</strong>, supporting brain function directly rather than merely relieving loneliness. (p848–849)
+<strong>They stimulate neurogenesis, synaptic plasticity, and brain capacity</strong>, supporting brain function directly rather than merely relieving loneliness. (pp. 848–849)
 
 </details>
 
 <details class="study-self-check" data-check-key="56s:16"><summary>How do CSF Aβ42, the Aβ42/Aβ40 ratio, total tau, and phospho-tau differ in Alzheimer disease evaluation?</summary>
 
-<strong>Aβ42/Aβ40 (85%–90% sensitivity/specificity) and phospho-tau</strong> are AD-specific; low Aβ42 lacks specificity and total tau marks general neurodegeneration; interpret with function. (p849–850)
+<strong>Aβ42/Aβ40 (85%–90% sensitivity/specificity) and phospho-tau</strong> are AD-specific; low Aβ42 lacks specificity and total tau marks general neurodegeneration; interpret with function. (pp. 849–850)
 
 </details>
 

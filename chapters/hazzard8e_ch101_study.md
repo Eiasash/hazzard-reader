@@ -493,7 +493,7 @@ Continue **hydroxychloroquine** uninterrupted around vaccination. Hold acetamino
 
 <details class="study-self-check" data-check-key="101s:recall-1"><summary>What are the mandatory entry prerequisites and score threshold for the 2010 ACR/EULAR rheumatoid arthritis classification criteria?</summary>
 
-<strong>≥1 definite synovitic joint, no better explanation, and score ≥6/10</strong> classify definite RA, excluding alternative etiologies before scoring. (<a href="?chapter=101#p1607">p1607</a>)
+<strong>≥1 definite synovitic joint, no better explanation, and score ≥6/10</strong> classify definite RA, excluding alternative etiologies before scoring. (<a href="?chapter=101#p1607">p. 1607</a>)
 
 </details>
 
@@ -501,13 +501,13 @@ Continue **hydroxychloroquine** uninterrupted around vaccination. Hold acetamino
 
 <details class="study-self-check" data-check-key="101s:recall-2"><summary>What are the sensitivity and specificity of anti-CCP antibodies for RA?</summary>
 
-<strong>70%–78% sensitivity and 88%–96% specificity</strong> for RA; unlike rheumatoid factor, anti-CCP positivity does not rise with normal aging. (<a href="?chapter=101#p1608">p1608</a>)
+<strong>70%–78% sensitivity and 88%–96% specificity</strong> for RA; unlike rheumatoid factor, anti-CCP positivity does not rise with normal aging. (<a href="?chapter=101#p1608">p. 1608</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="101s:recall-3"><summary>How does the male-to-female ratio of RA differ between typical (younger-onset) RA and LORA?</summary>
 
-<strong>Typical RA favors women 2–3:1, whereas LORA is roughly 1:1</strong>, reflecting narrowing female predominance with advancing age at onset. (<a href="?chapter=101#p1608">p1608</a>)
+<strong>Typical RA favors women 2–3:1, whereas LORA is roughly 1:1</strong>, reflecting narrowing female predominance with advancing age at onset. (<a href="?chapter=101#p1608">p. 1608</a>)
 
 </details>
 
@@ -521,19 +521,19 @@ Continue **hydroxychloroquine** uninterrupted around vaccination. Hold acetamino
 
 <details class="study-self-check" data-check-key="101s:recall-4"><summary>What joint pattern and demographic features characterize late-onset rheumatoid arthritis (LORA)?</summary>
 
-<strong>Onset >60, ~1:1 ratio, acute 2–6 large/proximal joints</strong> (shoulders), sicca, and absent nodules, accompanied by systemic inflammation (weight loss, elevated ESR). (<a href="?chapter=101#p1610">p1610</a>)
+<strong>Onset >60, ~1:1 ratio, acute 2–6 large/proximal joints</strong> (shoulders), sicca, and absent nodules, accompanied by systemic inflammation (weight loss, elevated ESR). (<a href="?chapter=101#p1610">p. 1610</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="101s:recall-5"><summary>What is RS3PE syndrome and how does it typically respond to treatment?</summary>
 
-<strong>Remitting seronegative symmetric synovitis with pitting edema; low-dose prednisone</strong> works promptly in this RF/ANA-negative, high-ESR syndrome affecting older men (2–3:1). (<a href="?chapter=101#p1610">p1610</a>)
+<strong>Remitting seronegative symmetric synovitis with pitting edema; low-dose prednisone</strong> works promptly in this RF/ANA-negative, high-ESR syndrome affecting older men (2–3:1). (<a href="?chapter=101#p1610">p. 1610</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="101s:recall-6"><summary>Which airway safety evaluation is critical before endotracheal intubation in a patient with long-standing RA?</summary>
 
-<strong>Evaluate the cervical spine for atlantoaxial (C1–C2) instability</strong> in RA >10 years, because neck overextension during intubation can compress the brainstem or cord. (<a href="?chapter=101#p1612">p1612</a>)
+<strong>Evaluate the cervical spine for atlantoaxial (C1–C2) instability</strong> in RA >10 years, because neck overextension during intubation can compress the brainstem or cord. (<a href="?chapter=101#p1612">p. 1612</a>)
 
 </details>
 
@@ -541,13 +541,13 @@ Continue **hydroxychloroquine** uninterrupted around vaccination. Hold acetamino
 
 <details class="study-self-check" data-check-key="101s:recall-7"><summary>Which mandatory infection screens must precede anticytokine (anti-TNF) and rituximab therapy in RA?</summary>
 
-<strong>Latent TB (TST/IGRA, CXR) before anti-TNF; viral hepatitis (especially HBV) before anti-TNF/rituximab</strong>—treat latent TB ≥1 month first to prevent reactivation. (<a href="?chapter=101#p1614">p1614</a>)
+<strong>Latent TB (TST/IGRA, CXR) before anti-TNF; viral hepatitis (especially HBV) before anti-TNF/rituximab</strong>—treat latent TB ≥1 month first to prevent reactivation. (<a href="?chapter=101#p1614">p. 1614</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="101s:recall-8"><summary>At what glucocorticoid doses, and with what reported infection risks, did older adults (&gt;75 years) with RA show increased serious-infection rates?</summary>
 
-<strong>≤5, >5–10, and >10 mg/day</strong> increased serious infections (20.0, 32.0, 46.8 vs 12.8/100 person-years; aHR 1.31, 1.74, 2.23) via dose-dependent immunosuppression. (<a href="?chapter=101#p1618">p1618</a>)
+<strong>≤5, >5–10, and >10 mg/day</strong> increased serious infections (20.0, 32.0, 46.8 vs 12.8/100 person-years; aHR 1.31, 1.74, 2.23) via dose-dependent immunosuppression. (<a href="?chapter=101#p1618">p. 1618</a>)
 
 </details>
 
@@ -555,7 +555,7 @@ Continue **hydroxychloroquine** uninterrupted around vaccination. Hold acetamino
 
 <details class="study-self-check" data-check-key="101s:recall-9"><summary>How is late-onset lupus (LOL) defined, and what fraction of all SLE cases does it represent?</summary>
 
-<strong>Symptom onset after age 55, representing ~10% of SLE</strong>; recognizing this late onset prevents missed SLE diagnoses in older adults. (<a href="?chapter=101#p1619">p1619</a>)
+<strong>Symptom onset after age 55, representing ~10% of SLE</strong>; recognizing this late onset prevents missed SLE diagnoses in older adults. (<a href="?chapter=101#p1619">p. 1619</a>)
 
 </details>
 
@@ -563,19 +563,19 @@ Continue **hydroxychloroquine** uninterrupted around vaccination. Hold acetamino
 
 <details class="study-self-check" data-check-key="101s:recall-10"><summary>How does the female-to-male ratio of LOL compare with younger-onset lupus?</summary>
 
-<strong>About 4:1 in LOL versus 9:1 in younger-onset lupus</strong>; female predominance narrows in older adults yet remains clinically significant. (<a href="?chapter=101#p1621">p1621</a>)
+<strong>About 4:1 in LOL versus 9:1 in younger-onset lupus</strong>; female predominance narrows in older adults yet remains clinically significant. (<a href="?chapter=101#p1621">p. 1621</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="101s:recall-11"><summary>When was belimumab first approved, and when was its indication expanded to lupus nephritis?</summary>
 
-<strong>Approved in 2011; active lupus nephritis added in December 2020</strong>, expanding biologic options for severe renal SLE involvement. (<a href="?chapter=101#p1621">p1621</a>)
+<strong>Approved in 2011; active lupus nephritis added in December 2020</strong>, expanding biologic options for severe renal SLE involvement. (<a href="?chapter=101#p1621">p. 1621</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="101s:recall-12"><summary>What are the diagnostic thresholds for a positive Schirmer test and a positive minor salivary gland biopsy in Sjögren syndrome?</summary>
 
-<strong>Schirmer ≤5 mm/5 min and biopsy ≥1 focus/4 mm²</strong> (≥50 lymphocytes) per 2016 ACR/EULAR criteria, confirming objective lacrimal hypofunction and focal sialadenitis. (<a href="?chapter=101#p1622">p1622</a>)
+<strong>Schirmer ≤5 mm/5 min and biopsy ≥1 focus/4 mm²</strong> (≥50 lymphocytes) per 2016 ACR/EULAR criteria, confirming objective lacrimal hypofunction and focal sialadenitis. (<a href="?chapter=101#p1622">p. 1622</a>)
 
 </details>
 
@@ -583,19 +583,19 @@ Continue **hydroxychloroquine** uninterrupted around vaccination. Hold acetamino
 
 <details class="study-self-check" data-check-key="101s:recall-13"><summary>Which biologic class is NOT recommended for sicca symptoms in primary Sjögren syndrome, and what are the mainstays of dry-eye care?</summary>
 
-<strong>No anti-TNF; use preservative-free artificial tears, low-dose topical cyclosporine, punctal occlusion</strong> because anti-TNF trials failed (stop anticholinergics; use pilocarpine/cevimeline for dry mouth). (<a href="?chapter=101#p1623">p1623</a>)
+<strong>No anti-TNF; use preservative-free artificial tears, low-dose topical cyclosporine, punctal occlusion</strong> because anti-TNF trials failed (stop anticholinergics; use pilocarpine/cevimeline for dry mouth). (<a href="?chapter=101#p1623">p. 1623</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="101s:recall-14"><summary>What dose thresholds define higher risk for hydralazine-induced lupus (HIL)?</summary>
 
-<strong>>200 mg/day or >100 g cumulative dose</strong>; HIL risk is dose-dependent, making lower maintenance dosing essential to minimize drug-induced autoimmunity. (<a href="?chapter=101#p1625">p1625</a>)
+<strong>>200 mg/day or >100 g cumulative dose</strong>; HIL risk is dose-dependent, making lower maintenance dosing essential to minimize drug-induced autoimmunity. (<a href="?chapter=101#p1625">p. 1625</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="101s:recall-15"><summary>What is the most common rheumatic syndrome associated with malignancy, and which cancer most often causes it?</summary>
 
-<strong>Hypertrophic osteoarthropathy, almost always from metastatic lung cancer</strong> in Western populations, making occult pulmonary malignancy the primary concern. (<a href="?chapter=101#p1625">p1625</a>)
+<strong>Hypertrophic osteoarthropathy, almost always from metastatic lung cancer</strong> in Western populations, making occult pulmonary malignancy the primary concern. (<a href="?chapter=101#p1625">p. 1625</a>)
 
 </details>
 

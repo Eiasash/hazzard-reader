@@ -451,7 +451,7 @@ Because medical comorbidity severity drives disability and death, coordinate pri
 | Antimuscarinic age limit | Avoid trihexyphenidyl and benztropine at >70 years | [p. 947](?chapter=61#p947) |
 | RBD & restless legs | Clonazepam 0.5–2 mg at bedtime (melatonin may precede/combine); RLS and periodic leg movements ~2× in PD | [p. 947](?chapter=61#p947), [p. 948](?chapter=61#p948) |
 
-<p class="section-sources">Sources: <a href="?chapter=61#p935">Hazzard pp. 935–950</a>, <a href="?chapter=64#p999">Chapter 64 p. 999</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=61#p935">Hazzard pp. 935–950</a>, <a href="?chapter=64#p999">Chapter 64, p. 999</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-704a1bc1d1352115cfd1c494,mcq-c422e711b9b76e815a130a7a,mcq-5aff8ef3237b31ebc14818a4,mcq-fe0fe26539d3780822b8f018,mcq-584a3091801f4b8f87c4f086,mcq-7c399ddd1ed048f9ccb52dbf,mcq-592ed9671a2804086a3079b9,mcq-7a90308e12b3ad9cc1b6f81a,mcq-8967c8cfe2bde76fda19ff30,mcq-dac49a0a832949e5496bfde8,mcq-16cdb9d2de9f736383dda397,mcq-5461c18463aace56c08459fe,mcq-c52415f4d7c73e695361110a,mcq-639704ca0a2e07b231f57fca,mcq-d1250479506c48ee2bf3b920,mcq-991b3e62e78d2629cd03bad6,mcq-a107f1d68006598cfe6fe356,mcq-66ccc4806be30db38956eb5f,mcq-13fabc9f0d6f8fd34d20852e,mcq-3ed537d091c4ac13b638e895,mcq-229f23d07885f884509c55bc,mcq-fb38ffdddc5df94e127de7f1,mcq-c1a3dda929d99ddfdddc6b5c,mcq-7a1406b4b7eebfa0139f33f4,mcq-b722617aa8858adb7209c45d,mcq-5fc8a91de7d78511b9bbba72">Asked 26x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>
 
 ## Israeli context
@@ -474,91 +474,91 @@ Because medical comorbidity severity drives disability and death, coordinate pri
 
 <details class="study-self-check" data-check-key="61s:recall-1"><summary>What are the six independent motor features of parkinsonism, and which one is central?</summary>
 
-<strong>Bradykinesia is central</strong>, with rest tremor, rigidity, loss of postural reflexes, flexed posture, and freezing of gait, reflecting substantia nigra dopaminergic loss. (<a href="?chapter=61#p935">p935</a>)
+<strong>Bradykinesia is central</strong>, with rest tremor, rigidity, loss of postural reflexes, flexed posture, and freezing of gait, reflecting substantia nigra dopaminergic loss. (<a href="?chapter=61#p935">p. 935</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="61s:recall-2"><summary>How common is Parkinson disease after age 60, what is its sex ratio, and what proportion is sporadic?</summary>
 
-After age 60, <strong>prevalence reaches 1%–2%</strong> (incidence 27.2–107.2/100,000 person-years), with a 1.5:1 male ratio and >90% sporadic cases, reflecting age-related neurodegeneration. (<a href="?chapter=61#p935">pp935</a>)
+After age 60, <strong>prevalence reaches 1%–2%</strong> (incidence 27.2–107.2/100,000 person-years), with a 1.5:1 male ratio and >90% sporadic cases, reflecting age-related neurodegeneration. (<a href="?chapter=61#p935">p. 935</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="61s:recall-3"><summary>How does nigrostriatal terminal loss in Parkinson disease differ from normal aging, and what do Braak stages 1–2, 3, and 5–6 represent?</summary>
 
-<strong>PD loses >60%–80% posterior-dorsal putamen terminals</strong> (aging: 0.5%–1%/yr diffuse); ascending Braak spread hits medulla/olfactory (1–2, premotor), nigra (3, motor), cortex (5–6, dementia). (<a href="?chapter=61#p938">p938</a>)
+<strong>PD loses >60%–80% posterior-dorsal putamen terminals</strong> (aging: 0.5%–1%/yr diffuse); ascending Braak spread hits medulla/olfactory (1–2, premotor), nigra (3, motor), cortex (5–6, dementia). (<a href="?chapter=61#p938">p. 938</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="61s:recall-4"><summary>What are the three most helpful clinical clues to an alternative cause of parkinsonism, and which motor features respond best versus poorly to levodopa?</summary>
 
-<strong>Symmetric onset, poor levodopa response, and absent rest tremor</strong> suggest alternative parkinsonism; bradykinesia/rigidity respond best, tremor variably, and axial features resist from nondopaminergic injury. (<a href="?chapter=61#p939">p939</a>)
+<strong>Symmetric onset, poor levodopa response, and absent rest tremor</strong> suggest alternative parkinsonism; bradykinesia/rigidity respond best, tremor variably, and axial features resist from nondopaminergic injury. (<a href="?chapter=61#p939">p. 939</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="61s:recall-5"><summary>What are the four supportive criteria in the 2015 Movement Disorders Society (MDS) criteria, and how do the UK Brain Bank and Gelb criteria differ on postural instability?</summary>
 
-<strong>MDS supportive: levodopa response, dyskinesia, rest tremor, olfactory loss/cardiac denervation</strong> (≥2); UK includes postural instability while Gelb favors asymmetry, reflecting late axial balance loss. (<a href="?chapter=61#p940">p940</a>)
+<strong>MDS supportive: levodopa response, dyskinesia, rest tremor, olfactory loss/cardiac denervation</strong> (≥2); UK includes postural instability while Gelb favors asymmetry, reflecting late axial balance loss. (<a href="?chapter=61#p940">p. 940</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="61s:recall-6"><summary>What can dopamine transporter single-photon emission computed tomography (DaT SPECT) distinguish, and what can it not distinguish?</summary>
 
-<strong>DaT SPECT separates PD from essential tremor and drug-induced parkinsonism</strong>, not from PSP, MSA, or DLB, because all neurodegenerative parkinsonisms reduce striatal uptake. (<a href="?chapter=61#p940">pp940</a>)
+<strong>DaT SPECT separates PD from essential tremor and drug-induced parkinsonism</strong>, not from PSP, MSA, or DLB, because all neurodegenerative parkinsonisms reduce striatal uptake. (<a href="?chapter=61#p940">p. 940</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="61s:recall-7"><summary>What signature clinical and magnetic resonance imaging (MRI) features distinguish progressive supranuclear palsy (PSP), multiple system atrophy (MSA), and corticobasal syndrome (CBS)?</summary>
 
-<strong>PSP: falls (<1 yr), downgaze palsy, hummingbird MRI</strong>; MSA: dysautonomia, stridor, hot cross bun; CBS: asymmetric dystonia/myoclonus, alien-limb, parietofrontal atrophy (distinct tau/synuclein pathology). (<a href="?chapter=61#p941">p941</a>)
+<strong>PSP: falls (<1 yr), downgaze palsy, hummingbird MRI</strong>; MSA: dysautonomia, stridor, hot cross bun; CBS: asymmetric dystonia/myoclonus, alien-limb, parietofrontal atrophy (distinct tau/synuclein pathology). (<a href="?chapter=61#p941">p. 941</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="61s:recall-8"><summary>What is the &quot;1-year rule&quot; used to distinguish Parkinson disease dementia (PDD) from dementia with Lewy bodies (DLB), and what defines probable DLB?</summary>
 
-<strong>PDD: parkinsonism >1 yr pre-dementia; DLB: ≤1 yr</strong>; probable DLB needs dementia, ≥2 core (parkinsonism, fluctuations, RBD, hallucinations) or 1+biomarker, reflecting cortical Lewy pathology. (<a href="?chapter=61#p939">p939</a>)
+<strong>PDD: parkinsonism >1 yr pre-dementia; DLB: ≤1 yr</strong>; probable DLB needs dementia, ≥2 core (parkinsonism, fluctuations, RBD, hallucinations) or 1+biomarker, reflecting cortical Lewy pathology. (<a href="?chapter=61#p939">p. 939</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="61s:recall-9"><summary>Why does Hazzard favor levodopa over dopamine agonists after age 70, and which adverse effects are more common with dopamine agonists?</summary>
 
-<strong>Levodopa is preferred over agonists after age 70</strong> because agonists cause more hallucinations, confusion, psychosis, sleep attacks, somnolence, ankle edema, and impulse control disorders. (<a href="?chapter=61#p943">pp943</a>)
+<strong>Levodopa is preferred over agonists after age 70</strong> because agonists cause more hallucinations, confusion, psychosis, sleep attacks, somnolence, ankle edema, and impulse control disorders. (<a href="?chapter=61#p943">p. 943</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="61s:recall-10"><summary>How is levodopa wearing-off defined and treated, and how does management differ for peak-dose versus diphasic dyskinesia?</summary>
 
-<strong>Wearing-off (<6-hour dose) needs shorter intervals</strong>, entacapone 200 mg/MAO-B inhibitors, or duodenal infusion (≥6 doses); peak-dose dyskinesia needs lower doses/amantadine, unlike start/end leg diphasic. (<a href="?chapter=61#p944">p944</a>)
+<strong>Wearing-off (<6-hour dose) needs shorter intervals</strong>, entacapone 200 mg/MAO-B inhibitors, or duodenal infusion (≥6 doses); peak-dose dyskinesia needs lower doses/amantadine, unlike start/end leg diphasic. (<a href="?chapter=61#p944">p. 944</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="61s:recall-11"><summary>Which ergot dopamine agonists carry a fibrosis risk, and which one was withdrawn for valvular fibrosis?</summary>
 
-<strong>Pergolide (withdrawn for valvulopathy), bromocriptine, and cabergoline</strong> are avoided because ergot agonists cause cardiac valvular, retroperitoneal, pleuropulmonary, and pericardial fibrosis. (<a href="?chapter=61#p944">p944</a>)
+<strong>Pergolide (withdrawn for valvulopathy), bromocriptine, and cabergoline</strong> are avoided because ergot agonists cause cardiac valvular, retroperitoneal, pleuropulmonary, and pericardial fibrosis. (<a href="?chapter=61#p944">p. 944</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="61s:recall-12"><summary>Why should antimuscarinics be avoided after age 70, and what is the geriatric safety caveat for antidyskinetic amantadine?</summary>
 
-<strong>Avoid antimuscarinics >70 (cognition, hallucinations, gait freezing)</strong>; renally cleared amantadine (300–400 mg/day) causes confusion, hallucinations, livedo, and edema, requiring ≥65 and renal dose reduction. (<a href="?chapter=61#p946">pp946</a>)
+<strong>Avoid antimuscarinics >70 (cognition, hallucinations, gait freezing)</strong>; renally cleared amantadine (300–400 mg/day) causes confusion, hallucinations, livedo, and edema, requiring ≥65 and renal dose reduction. (<a href="?chapter=61#p946">p. 946</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="61s:recall-13"><summary>What is the stepwise management of Parkinson disease psychosis, including the safe drug-withdrawal rule and antipsychotic selection?</summary>
 
-<strong>Reduce dopaminergic/encephalopathic drugs, tapering over 3 days</strong> to prevent neuroleptic-malignant-like syndrome; use quetiapine 25 mg, pimavanserin, or clozapine (1%–2% agranulocytosis; weekly CBC). (<a href="?chapter=61#p946">p946</a>)
+<strong>Reduce dopaminergic/encephalopathic drugs, tapering over 3 days</strong> to prevent neuroleptic-malignant-like syndrome; use quetiapine 25 mg, pimavanserin, or clozapine (1%–2% agranulocytosis; weekly CBC). (<a href="?chapter=61#p946">p. 946</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="61s:recall-14"><summary>How are rapid eye movement (REM) sleep behavior disorder and depression managed differently in Parkinson disease?</summary>
 
-<strong>RBD uses bedroom safety, antidepressant withdrawal, and clonazepam (0.5–2 mg)</strong> or melatonin (loss of REM atonia); depression uses SSRIs/SNRIs, bupropion, nortriptyline, mirtazapine, or ECT/CBT. (<a href="?chapter=61#p947">p947</a>)
+<strong>RBD uses bedroom safety, antidepressant withdrawal, and clonazepam (0.5–2 mg)</strong> or melatonin (loss of REM atonia); depression uses SSRIs/SNRIs, bupropion, nortriptyline, mirtazapine, or ECT/CBT. (<a href="?chapter=61#p947">p. 947</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="61s:recall-15"><summary>Who is a good versus poor candidate for deep brain stimulation (DBS), and how does focused ultrasound compare?</summary>
 
-<strong>DBS treats fluctuations, dyskinesias, or refractory tremor</strong>; avoid in cognitive/gait/speech deficits, suicidality, or atypical parkinsonism (axial deficits fail); focused ultrasound creates permanent, nonprogrammable lesions. (<a href="?chapter=61#p949">p949</a>)
+<strong>DBS treats fluctuations, dyskinesias, or refractory tremor</strong>; avoid in cognitive/gait/speech deficits, suicidality, or atypical parkinsonism (axial deficits fail); focused ultrasound creates permanent, nonprogrammable lesions. (<a href="?chapter=61#p949">p. 949</a>)
 
 </details>
 

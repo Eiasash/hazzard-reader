@@ -414,7 +414,7 @@ Always type the amyloid deposit so transthyretin (ATTR) amyloidosis is not misse
 | 4 mg | IV zoledronic acid dose for myeloma bone protection | — |
 | 120 mg | Denosumab dose for myeloma bone disease in renal impairment | — |
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1483">Hazzard p. 1483–1506</a></p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1483">Hazzard pp. 1483–1506</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c0958b48b6b8fb43106b759b,mcq-39946414e0773be4fb99f910,mcq-d7ef5d7a467c8ade6436f4f5,mcq-834756aabc08598d8f45a7f5,mcq-356253b1a4c51ce96b4853a6,mcq-bd9893fe8c4027b4668a863e,mcq-e3641c7ad953ca3a3d403746,mcq-7f65ec8a88d55d3dce770791,mcq-bdd5fcf0889facd18a58bee9,mcq-e8b485ecde3675dc9786a734">Asked 10x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
@@ -431,19 +431,19 @@ Always type the amyloid deposit so transthyretin (ATTR) amyloidosis is not misse
 
 <details class="study-self-check" data-check-key="95s:recall-3"><summary>Which patients with MDS (myelodysplastic syndromes) are more likely to benefit from erythropoietin?</summary>
 
-<strong>Lower-risk IPSS-R, erythropoietin &lt;500 mU/mL</strong>, low transfusion need, and shorter diagnosis-to-treatment interval, because residual erythroid precursors remain responsive. (<a href="?chapter=95#p1485">p1485</a>)
+<strong>Lower-risk IPSS-R, erythropoietin &lt;500 mU/mL</strong>, low transfusion need, and shorter diagnosis-to-treatment interval, because residual erythroid precursors remain responsive. (<a href="?chapter=95#p1485">p. 1485</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="95s:recall-5"><summary>What is the lenalidomide-responsive cytogenetic MDS subset, and what cautions matter?</summary>
 
-<strong>Transfusion-dependent lower-risk MDS with isolated 5q deletion (5q–)</strong>; monitor myelosuppression and adjust dose even for mild renal impairment given renal clearance. (<a href="?chapter=95#p1486">p1486</a>)
+<strong>Transfusion-dependent lower-risk MDS with isolated 5q deletion (5q–)</strong>; monitor myelosuppression and adjust dose even for mild renal impairment given renal clearance. (<a href="?chapter=95#p1486">p. 1486</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="95s:recall-7"><summary>What is critical for successful oral TKI (tyrosine kinase inhibitor) treatment of CML (chronic myelogenous leukemia)?</summary>
 
-<strong>Daily adherence, PCR molecular monitoring, and comorbidity-guided first-line TKI selection</strong> (cardiac, QT-prolongation, pulmonary, thrombotic) prevent resistance and toxicity. (<a href="?chapter=95#p1490">p1490</a>)
+<strong>Daily adherence, PCR molecular monitoring, and comorbidity-guided first-line TKI selection</strong> (cardiac, QT-prolongation, pulmonary, thrombotic) prevent resistance and toxicity. (<a href="?chapter=95#p1490">p. 1490</a>)
 
 </details>
 
@@ -451,7 +451,7 @@ Always type the amyloid deposit so transthyretin (ATTR) amyloidosis is not misse
 
 <details class="study-self-check" data-check-key="95s:recall-10"><summary>What BTK (Bruton tyrosine kinase)-inhibitor risks matter in an anticoagulated or antiplatelet-treated patient with CLL?</summary>
 
-<strong>Bleeding (even with normal platelets) plus atrial fibrillation, heart failure, and hypertension</strong>; antiplatelets and anticoagulants compound this platelet-dysfunction bleeding risk. (<a href="?chapter=95#p1491">p1491</a>)
+<strong>Bleeding (even with normal platelets) plus atrial fibrillation, heart failure, and hypertension</strong>; antiplatelets and anticoagulants compound this platelet-dysfunction bleeding risk. (<a href="?chapter=95#p1491">p. 1491</a>)
 
 </details>
 
@@ -459,7 +459,7 @@ Always type the amyloid deposit so transthyretin (ATTR) amyloidosis is not misse
 
 <details class="study-self-check" data-check-key="95s:recall-11"><summary>How should new anemia in CLL (chronic lymphocytic leukemia) be evaluated for hemolysis?</summary>
 
-Check <strong>reticulocyte count and direct Coombs (antiglobulin: IgG, C3)</strong> to distinguish autoimmune hemolysis from decreased bone marrow production. (<a href="?chapter=95#p1492">p1492</a>)
+Check <strong>reticulocyte count and direct Coombs (antiglobulin: IgG, C3)</strong> to distinguish autoimmune hemolysis from decreased bone marrow production. (<a href="?chapter=95#p1492">p. 1492</a>)
 
 </details>
 
@@ -471,13 +471,13 @@ Check <strong>reticulocyte count and direct Coombs (antiglobulin: IgG, C3)</stro
 
 <details class="study-self-check" data-check-key="95s:recall-13"><summary>What are the protein and marrow thresholds for non-IgM MGUS (monoclonal gammopathy of undetermined significance)?</summary>
 
-<strong>Serum monoclonal protein &lt;30 g/L and &lt;10% clonal marrow plasma cells</strong>, without CRAB end-organ damage or amyloidosis, which would define myeloma. (<a href="?chapter=95#p1502">p1502</a>)
+<strong>Serum monoclonal protein &lt;30 g/L and &lt;10% clonal marrow plasma cells</strong>, without CRAB end-organ damage or amyloidosis, which would define myeloma. (<a href="?chapter=95#p1502">p. 1502</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="95s:recall-15"><summary>How do renal dosing requirements differ for lenalidomide and bortezomib in multiple myeloma?</summary>
 
-<strong>Adjust lenalidomide in renal insufficiency; bortezomib needs no renal adjustment</strong>, because lenalidomide is renally excreted. (<a href="?chapter=95#p1505">p1505</a>)
+<strong>Adjust lenalidomide in renal insufficiency; bortezomib needs no renal adjustment</strong>, because lenalidomide is renally excreted. (<a href="?chapter=95#p1505">p. 1505</a>)
 
 </details>
 
@@ -491,49 +491,49 @@ Check <strong>reticulocyte count and direct Coombs (antiglobulin: IgG, C3)</stro
 
 <details class="study-self-check" data-check-key="95s:recall-1"><summary>Which clinical and geriatric variables predict MDS prognosis, and which physical finding is NOT an MDS prognostic variable?</summary>
 
-<strong>Marrow blasts, cytogenetics, cytopenias (IPSS-R), ADL dependence, and Clinical Frailty Scale</strong> predict prognosis; splenomegaly does not, since outcomes track marrow biology and frailty. (<a href="?chapter=95#p1484">pp1484–1485</a>)
+<strong>Marrow blasts, cytogenetics, cytopenias (IPSS-R), ADL dependence, and Clinical Frailty Scale</strong> predict prognosis; splenomegaly does not, since outcomes track marrow biology and frailty. (<a href="?chapter=95#p1484">pp. 1484–1485</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="95s:recall-2"><summary>What hypomethylating agent improves overall survival in higher-risk MDS even above age 75, and what early hematologic pattern should clinicians expect?</summary>
 
-<strong>Azacitidine</strong> improves survival even above age 75; expect worsening myelosuppression for several months before response, so avoid stopping treatment early. (<a href="?chapter=95#p1485">p1485</a>)
+<strong>Azacitidine</strong> improves survival even above age 75; expect worsening myelosuppression for several months before response, so avoid stopping treatment early. (<a href="?chapter=95#p1485">p. 1485</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="95s:recall-4"><summary>Why does AML in older adults carry worse biology, and how did venetoclax plus azacitidine change outcomes in unfit patients?</summary>
 
-<strong>Secondary AML from MDS, unfavorable cytogenetics, and MDR1 expression</strong> drive chemoresistance; venetoclax plus azacitidine extended median OS from 9.6 to 14.7 months. (<a href="?chapter=95#p1488">pp1488–1489</a>)
+<strong>Secondary AML from MDS, unfavorable cytogenetics, and MDR1 expression</strong> drive chemoresistance; venetoclax plus azacitidine extended median OS from 9.6 to 14.7 months. (<a href="?chapter=95#p1488">pp. 1488–1489</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="95s:recall-6"><summary>What immediate treatment is mandatory in suspected acute promyelocytic leukemia (APL, t(15;17)), and how does WBC count split induction?</summary>
 
-<strong>Start all-trans retinoic acid (ATRA) immediately</strong> to halt DIC bleeding; add arsenic trioxide if WBC ≤10,000/µL, or anthracycline if &gt;10,000/µL. (<a href="?chapter=95#p1489">p1489</a>)
+<strong>Start all-trans retinoic acid (ATRA) immediately</strong> to halt DIC bleeding; add arsenic trioxide if WBC ≤10,000/µL, or anthracycline if &gt;10,000/µL. (<a href="?chapter=95#p1489">p. 1489</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="95s:recall-8"><summary>How is chronic lymphocytic leukemia (CLL) diagnosed, and what defines Rai stages 0, 3, and 4?</summary>
 
-<strong>Blood flow cytometry (≥5×10⁹/L monoclonal CD5+/20/23+ weak-Ig B cells</strong>; smudge cells; marrow unnecessary); Rai 0 lymphocytosis (observe), 3 Hb &lt;11 g/dL, 4 platelets &lt;100,000/µL. (<a href="?chapter=95#p1490">pp1490–1491</a>)
+<strong>Blood flow cytometry (≥5×10⁹/L monoclonal CD5+/20/23+ weak-Ig B cells</strong>; smudge cells; marrow unnecessary); Rai 0 lymphocytosis (observe), 3 Hb &lt;11 g/dL, 4 platelets &lt;100,000/µL. (<a href="?chapter=95#p1490">pp. 1490–1491</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="95s:recall-9"><summary>Why is fine-needle aspiration (FNA) inadequate for subtyping suspected lymphoma, and what translocations typify Burkitt, follicular, and mantle cell lymphoma?</summary>
 
-<strong>FNA lacks intact nodal architecture</strong> and tissue for subtyping (use excisional/core biopsy); Burkitt t(8;14) (MYC), follicular t(14;18) (BCL-2), mantle cell t(11;14) (CCND1). (<a href="?chapter=95#p1494">p1494</a>)
+<strong>FNA lacks intact nodal architecture</strong> and tissue for subtyping (use excisional/core biopsy); Burkitt t(8;14) (MYC), follicular t(14;18) (BCL-2), mantle cell t(11;14) (CCND1). (<a href="?chapter=95#p1494">p. 1494</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="95s:recall-12"><summary>How are DLBCL in octogenarians and early-stage Hodgkin lymphoma in older adults adapted to limit toxicity?</summary>
 
-<strong>R-mini-CHOP (~50% dose) for DLBCL ≥80</strong> (watch doxorubicin &gt;400 mg/m²); older HL: drop bleomycin after 2 ABVD cycles (continue AVD) preventing pulmonary toxicity. (<a href="?chapter=95#p1497">pp1497–1500</a>)
+<strong>R-mini-CHOP (~50% dose) for DLBCL ≥80</strong> (watch doxorubicin &gt;400 mg/m²); older HL: drop bleomycin after 2 ABVD cycles (continue AVD) preventing pulmonary toxicity. (<a href="?chapter=95#p1497">pp. 1497–1500</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="95s:recall-14"><summary>Why does a negative SPEP not exclude multiple myeloma, and which bone-modifying agent is used in severe renal impairment (with what precaution)?</summary>
 
-<strong>~20% light-chain myeloma</strong> (free light chains, immunofixation); denosumab 120 mg SC q4wk avoids nephrotoxicity; give Ca/vitamin D, monitor Ca (hypocalcemia if CrCl &lt;30 mL/min). (<a href="?chapter=95#p1501">p1501</a>)
+<strong>~20% light-chain myeloma</strong> (free light chains, immunofixation); denosumab 120 mg SC q4wk avoids nephrotoxicity; give Ca/vitamin D, monitor Ca (hypocalcemia if CrCl &lt;30 mL/min). (<a href="?chapter=95#p1501">p. 1501</a>)
 
 </details>
 

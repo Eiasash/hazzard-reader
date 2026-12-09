@@ -524,7 +524,7 @@ Exam trap: Hazzard explicitly states that developing PCS **does NOT directly cor
 | FTLD tau isoforms | Pick disease usually 3Rtau; PSP and CBD 4Rtau | [p. 990](?chapter=63#p990) |
 
 
-<p class="section-sources">Sources: <a href="?chapter=63#p981">Hazzard p. 981–995</a></p>
+<p class="section-sources">Sources: <a href="?chapter=63#p981">Hazzard pp. 981–995</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-547eebb19117759411a47609,mcq-e5b559956f7d5143d12a8b45,mcq-220af0ce42a5a8e6b5aa8ccc,mcq-b6e0367710cf1836980a73db,mcq-67b7012b2c6b8397c06e1497,mcq-127a926990dd25ce35544cb7,mcq-300e85c3df241e45f364fa87,mcq-14a74b272deb47e84ad4ed44,mcq-bdc90ebe3c1c31ceaf06284d,mcq-8ebd24e88685391b550381e3,mcq-703cfc1d9afec925dcee40fd,mcq-4de2f99d12c0f96618a8056a,mcq-09dd973c12abe37ee635c2e7,mcq-9643bbe4c185d5b5e3955d8b,mcq-98b49863a810b2eb913c19a8,mcq-39daaaaa01ff78a8a4d73bcf,mcq-5bf331fde8ae2c6f9f86f24b,mcq-75f20a243f65f847ffef005f,mcq-7892555b8057c689d6d7f8d4,mcq-4856c7ff9699788b6989204c,mcq-1c14df9a7f211b844a328592,mcq-11cd4c7df5f06368806ea398">Asked 22x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Test yourself
@@ -575,91 +575,91 @@ Exam trap: Hazzard explicitly states that developing PCS **does NOT directly cor
 
 <details class="study-self-check" data-check-key="63s:recall-1"><summary>What is the "1-year rule" used to separate DLB from PDD, and how does Chapter 63's wording differ from Chapter 57 and current criteria?</summary>
 
-<strong>DLB precedes or starts within 1 year</strong> of motor onset (>1 year: PDD); clinically before or concurrent, because the 12-month research cutoff is arbitrary. (<a href="?chapter=63#p984">pp984–985</a>)
+<strong>DLB precedes or starts within 1 year</strong> of motor onset (>1 year: PDD); clinically before or concurrent, because the 12-month research cutoff is arbitrary. (<a href="?chapter=63#p984">pp. 984–985</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="63s:recall-2"><summary>How does the typical annual MMSE decline rate in DLB compare with Alzheimer disease?</summary>
 
-<strong>DLB drops 4 to 5 MMSE points</strong> yearly vs 3 in AD, because DLB often progresses faster. (<a href="?chapter=63#p984">p984</a>)
+<strong>DLB drops 4 to 5 MMSE points</strong> yearly vs 3 in AD, because DLB often progresses faster. (<a href="?chapter=63#p984">p. 984</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="63s:recall-3"><summary>What percentage of DLB, PD, and MSA patients develop REM sleep behavior disorder (RBD)?</summary>
 
-<strong>85% DLB, 15% PD, and 60% MSA</strong> develop RBD, because it is uncommon in dementias lacking α-synuclein pathology. (<a href="?chapter=63#p983">p983</a>)
+<strong>85% DLB, 15% PD, and 60% MSA</strong> develop RBD, because it is uncommon in dementias lacking α-synuclein pathology. (<a href="?chapter=63#p983">p. 983</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="63s:recall-4"><summary>What are the orthostatic blood pressure thresholds and the prognostic significance of nocturnal stridor in MSA?</summary>
 
-<strong>≥20 mmHg SBP or ≥10 mmHg DBP</strong> drop (30 classic; ΔHR/ΔSBP <0.5, 3/10 min); nocturnal stridor predicts lower survival and sudden death. (<a href="?chapter=63#p986">p986</a>)
+<strong>≥20 mmHg SBP or ≥10 mmHg DBP</strong> drop (30 classic; ΔHR/ΔSBP <0.5, 3/10 min); nocturnal stridor predicts lower survival and sudden death. (<a href="?chapter=63#p986">p. 986</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="63s:recall-5"><summary>Which 3-of-6 early symptoms define possible bvFTD, and how does symptomatic drug therapy differ from AD/DLB?</summary>
 
-<strong>Disinhibition, apathy, lost empathy, repetitive behaviors, hyperorality, executive deficits</strong> (visuospatial spared); SSRIs help behavior/compulsions, while cholinesterase inhibitors lack basis and worsen agitation. (<a href="?chapter=63#p982">p982</a>)
+<strong>Disinhibition, apathy, lost empathy, repetitive behaviors, hyperorality, executive deficits</strong> (visuospatial spared); SSRIs help behavior/compulsions, while cholinesterase inhibitors lack basis and worsen agitation. (<a href="?chapter=63#p982">p. 982</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="63s:recall-6"><summary>How do svPPA and lvPPA differ in speech profile, anatomy, pathology, and cholinesterase-inhibitor eligibility?</summary>
 
-<strong>svPPA: fluent, semantic loss, anterior temporal, TDP-43C</strong>; lvPPA: slow, poor repetition, left temporoparietal, AD pathology, so biomarker-confirmed lvPPA suits cholinesterase inhibitors. (<a href="?chapter=63#p988">pp988–989</a>)
+<strong>svPPA: fluent, semantic loss, anterior temporal, TDP-43C</strong>; lvPPA: slow, poor repetition, left temporoparietal, AD pathology, so biomarker-confirmed lvPPA suits cholinesterase inhibitors. (<a href="?chapter=63#p988">pp. 988–989</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="63s:recall-7"><summary>What distinguishes the three major autosomal-dominant FTD genes (MAPT, GRN, and C9orf72)?</summary>
 
-<strong>MAPT: FTDP-17 (~52 yr); GRN: 11% sporadic, 25% familial</strong> (TDP-A, autoimmunity, ~10% >70 yr); C9orf72: hexanucleotide repeat, TDP-B, 6th-decade FTD-ALS or psychiatric onset. (<a href="?chapter=63#p990">p990</a>)
+<strong>MAPT: FTDP-17 (~52 yr); GRN: 11% sporadic, 25% familial</strong> (TDP-A, autoimmunity, ~10% >70 yr); C9orf72: hexanucleotide repeat, TDP-B, 6th-decade FTD-ALS or psychiatric onset. (<a href="?chapter=63#p990">p. 990</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="63s:recall-8"><summary>What are the clinical hallmarks, neuropathology (versus Pick disease), and key drug cautions in CBD?</summary>
 
-<strong>Asymmetric rigid arm, alien limb, dystonia, apraxia, myoclonus</strong>; 4R-tau astrocytic plaques, sensorimotor ballooned neurons (no Pick bodies); botulinum/clonazepam help, cholinesterase inhibitors lack basis. (<a href="?chapter=63#p991">pp991–992</a>)
+<strong>Asymmetric rigid arm, alien limb, dystonia, apraxia, myoclonus</strong>; 4R-tau astrocytic plaques, sensorimotor ballooned neurons (no Pick bodies); botulinum/clonazepam help, cholinesterase inhibitors lack basis. (<a href="?chapter=63#p991">pp. 991–992</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="63s:recall-9"><summary>What proportion of nfvPPA cases show TDP-43 pathology versus tau pathology at autopsy?</summary>
 
-<strong>~20% show TDP-43 (usually type A); most show tau</strong> pathology, predominantly CBD followed by PSP and Pick disease. (<a href="?chapter=63#p988">p988</a>)
+<strong>~20% show TDP-43 (usually type A); most show tau</strong> pathology, predominantly CBD followed by PSP and Pick disease. (<a href="?chapter=63#p988">p. 988</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="63s:recall-10"><summary>What MRI sign, 5-year dysphagia rate, and fall/rigidity profile characterize PSP?</summary>
 
-<strong>Hummingbird sign (dorsal midbrain atrophy, dilated third ventricle)</strong>, 46% 5-year dysphagia, 60% early backward falls, axial > appendicular rigidity, ~25% bradykinesia. (<a href="?chapter=63#p993">p993</a>)
+<strong>Hummingbird sign (dorsal midbrain atrophy, dilated third ventricle)</strong>, 46% 5-year dysphagia, 60% early backward falls, axial > appendicular rigidity, ~25% bradykinesia. (<a href="?chapter=63#p993">p. 993</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="63s:recall-11"><summary>What is the approximate 3-year survival in ALS, and what is the most common cause of death?</summary>
 
-<strong>Only 50% survive 3 years</strong>, most commonly dying from aspiration or respiratory failure as bulbar and respiratory motor neurons degenerate. (<a href="?chapter=63#p991">p991</a>)
+<strong>Only 50% survive 3 years</strong>, most commonly dying from aspiration or respiratory failure as bulbar and respiratory motor neurons degenerate. (<a href="?chapter=63#p991">p. 991</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="63s:recall-12"><summary>How frequently do ALS and FTLD overlap clinically, and what disease-directed drugs are used in ALS?</summary>
 
-<strong>~15% of FTLD develops ALS; ~50% of ALS</strong> shows FTLD symptoms (~15% in pure ALS), linked by TDP-43; use riluzole, edaravone, or tofersen (SOD1). (<a href="?chapter=63#p991">p991</a>)
+<strong>~15% of FTLD develops ALS; ~50% of ALS</strong> shows FTLD symptoms (~15% in pure ALS), linked by TDP-43; use riluzole, edaravone, or tofersen (SOD1). (<a href="?chapter=63#p991">p. 991</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="63s:recall-13"><summary>In PSP, is downward or upward vertical gaze palsy more diagnostically specific, and why?</summary>
 
-<strong>Downward vertical gaze palsy</strong> is more specific because mild vertical gaze limitation occurs with aging; preserved vertical oculocephalic reflex confirms supranuclear localization. (<a href="?chapter=63#p992">p992</a>)
+<strong>Downward vertical gaze palsy</strong> is more specific because mild vertical gaze limitation occurs with aging; preserved vertical oculocephalic reflex confirms supranuclear localization. (<a href="?chapter=63#p992">p. 992</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="63s:recall-14"><summary>How do acute versus chronic post-stroke seizures differ, what is epilepsy prevalence in AD, and which AEDs does the chapter favor (with what current caution)?</summary>
 
-<strong>Acute seizures are hemorrhagic</strong> (lobar CAA vs deep HTN), chronic both; 10–22% AD epilepsy; use lamotrigine, levetiracetam, lacosamide, or oxcarbazepine (monitor sodium/SIADH). (<a href="?chapter=63#p993">pp993–994</a>)
+<strong>Acute seizures are hemorrhagic</strong> (lobar CAA vs deep HTN), chronic both; 10–22% AD epilepsy; use lamotrigine, levetiracetam, lacosamide, or oxcarbazepine (monitor sodium/SIADH). (<a href="?chapter=63#p993">pp. 993–994</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="63s:recall-15"><summary>How is mild TBI (concussion) defined, and what are the prevalence and injury-severity relationship of postconcussive syndrome?</summary>
 
-<strong>LOC <30 min, PTA <24 h, GCS 13–15</strong> define mild TBI; PCS affects 30–80% (headache, vertigo, mood, fatigue), unrelated to severity, managed supportively. (<a href="?chapter=63#p994">pp994–995</a>)
+<strong>LOC <30 min, PTA <24 h, GCS 13–15</strong> define mild TBI; PCS affects 30–80% (headache, vertigo, mood, fatigue), unrelated to severity, managed supportively. (<a href="?chapter=63#p994">pp. 994–995</a>)
 
 </details>
 
