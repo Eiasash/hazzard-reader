@@ -34,7 +34,7 @@ window.HazzardReading = (() => {
     return pastSittings||=(HazzardStudyHome.catalog().then(rows=>new Map(rows.filter(q=>q.kind==='past').map(q=>[q.id,q.t])))
       .catch(error=>{pastSittings=null;throw error;}));
   }
-  function asked(map,years){
+  function asked(map,years,keepAll=false){
     const ids=[...map.keys()],href=items=>HazzardMCQ.sessionURL(items);
     const a=makeLink(years?'Asked':'Exam questions',href(ids),'reading-asked');a.dir='ltr';a.lang='en';
     sittings().then(byId=>{
@@ -42,7 +42,7 @@ window.HazzardReading = (() => {
       const exams=new Set(matched.map(id=>byId.get(id))).size;
       if(!exams)return;
       const label=HazzardEvidence.askedLabel(exams);
-      a.href=href(matched);
+      if(!keepAll)a.href=href(matched);
       if(!years)a.textContent=label;
       else a.setAttribute('aria-label',label+' · questions from this section');
     }).catch(()=>{});
@@ -339,6 +339,8 @@ window.HazzardReading = (() => {
   }
   function sectionFooter(nodes,container){
     const sources=new Map(),exams=new Map(),folds=[];
+    const lesson=container.matches('.law-lesson');
+    const article=lesson&&container.closest('[data-chapter-id=articles]');
     for(const node of nodes){
       for(const block of [node,...node.querySelectorAll('li,p')]){
         if(!proseOnly(block)||block.closest('.law-sources,.clinical-sources,.reading-sources'))continue;
@@ -363,7 +365,7 @@ window.HazzardReading = (() => {
       }
       for(const badge of [node,...node.querySelectorAll('.exam-evidence')]){
         const ids=HazzardEvidence.badgeEntries(badge);
-        if(!ids?.length||container.matches('.law-lesson'))continue;
+        if(!ids?.length||lesson&&!article)continue;
         for(const [id] of ids)exams.set(id,'');
         badge.classList.add('reading-tested-former');
       }
@@ -390,7 +392,8 @@ window.HazzardReading = (() => {
     }
     const last=nodes.at(-1);
     if(!last||!(sources.size||exams.size||folds.length))return;
-    const footer=sourceFooter(sources,exams,rtl(last));
+    const footer=sourceFooter(sources,article?new Map():exams,rtl(last));
+    if(article&&exams.size)footer.append(asked(exams,undefined,true));
     const generated=footer.querySelector('.reading-sources'),first=folds.shift();
     last.after(footer);
     if(first){
