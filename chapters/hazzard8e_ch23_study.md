@@ -268,9 +268,6 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 
 ## Key numbers
 
-### What the exam asked
-- **2026:** Avoid benzodiazepines (clonazepam) per Beers Criteria even with intact cognition; delirium, falls, fractures, crashes.
-
 | Number | What it means | Asked? |
 |---|---|---|
 | 14 g (18 mL) ethanol | 1 standard drink (355 mL beer, 148 mL wine, 44 mL spirits) | — |

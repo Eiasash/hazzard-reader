@@ -294,12 +294,6 @@ Improved hearing supports immediate communication, safety, and participation reg
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026:** Refer bilateral sensorineural loss failing well-fitted aids for cochlear implantation, which bypasses hair cells.
-- **2025:** Sensory presbycusis damages basal hair cells early, impairing voiceless consonants before vowels.
-- **2024:** Age-related hearing loss is multifactorial, combining genetic predisposition with noise, smoking, and diabetes.
-
 | Number | What it means | Asked? |
 |---|---|---|
 | 70 dB PTA4 (better ear) | Severe loss; refer for cochlear implant if aids fail | 2026 |

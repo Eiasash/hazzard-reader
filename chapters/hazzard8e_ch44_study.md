@@ -442,15 +442,6 @@ Most insomnia drugs are relatively contraindicated in significant dementia becau
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026:** Nursing home dementia with poor night sleep: start with daytime bright light and alerting routines (avoid hypnotics).
-- **2026, 2023:** Normal aging lengthens sleep latency, increases fragmentation and wake after sleep onset (WASO), and reduces efficiency and slow-wave (N3) sleep.
-- **2025, 2024:** Dream enactment with amnesia signals rapid eye movement (REM) sleep behavior disorder (RBD), which can precede alpha-synucleinopathies; give melatonin first-line and keep bupropion.
-- **2024:** Magnesium is unsuitable for initiating restless legs syndrome (RLS); check ferritin and use alpha-2-delta (α2δ) ligands or iron.
-- **2022, 2020:** Review alerting beta-blockers first in new insomnia; avoid Z-drugs (minimal latency gain, benzodiazepine fall and delirium risk), and taper chronic benzodiazepines gradually with cognitive behavioral therapy for insomnia (CBT-I).
-- **2021:** Unexplained nocturia with morning headaches, resistant hypertension, and obesity warrants sleep testing for obstructive sleep apnea (OSA) without snoring.
-
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
 | RBD episode onset | Usually ≥90 min after sleep onset | [p. 654](?chapter=44#p654) · 2024 |
@@ -482,7 +473,6 @@ Most insomnia drugs are relatively contraindicated in significant dementia becau
 | Benzodiazepine sleep gain | Shortens onset ~10 min; adds 30–60 min total sleep | [p. 659](?chapter=44#p659) |
 | Temazepam (insomnia) | Start 7.5 mg, usual 7.5–30 mg (half-life 8.8 h) | [p. 660](?chapter=44#p660) |
 | Z-drugs (insomnia) | Zolpidem 5 mg (3 h older, 10 h cirrhosis); zaleplon 5–10 mg (1 h); eszopiclone 1–2 mg (6 h) | [p. 660](?chapter=44#p660) |
-
 
 <p class="section-sources">Sources: <a href="?chapter=44#p643">Hazzard pp. 643–663</a>; <a href="?chapter=44#book-table-44-2">Table 44-2</a>; <a href="?chapter=44#book-table-44-5">Table 44-5</a>; <a href="?chapter=44#book-table-44-6">Tables 44-6</a>–<a href="?chapter=44#book-table-44-9">44-9</a>; <a href="?chapter=44#book-figure-44-1">Figure 44-1</a>; <a href="?chapter=44#book-figure-44-8">Figure 44-8</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-7049069651d5b4f5ebce9c85,mcq-722507b469ee330def4732a6,mcq-0e047bf953f0e6f426a35fb0,mcq-4c92bbd3cca86626e195a256,mcq-eebcff8ec2efad1443c4bb06,mcq-b279e83e228404a30ed965fe,mcq-c6818d990da1a7ac4b1db4da,mcq-bec9f7bc700b6732cb9a08cd,mcq-9263ca029323c02206b33370,mcq-b7bab775e701c6dacdbdbbcc,mcq-940e1a2218bb564522f838ea">Asked 11x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

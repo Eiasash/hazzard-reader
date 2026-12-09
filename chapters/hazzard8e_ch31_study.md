@@ -353,19 +353,6 @@ AGS Choosing Wisely Recommendation 8 advises against prescription appetite stimu
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026:** Hiatal hernia increases postoperative aspiration risk alongside weaker airway reflexes and LES tone.
-- **2025:** Fatigable chewing and diplopia suggest myasthenia gravis; test serum anti-AChR antibodies.
-- **2025:** Maintaining oral hygiene helps prevent aspiration pneumonia in at-risk older adults.
-- **2025:** Tube feeding in advanced dementia increases pressure ulcers without improving survival.
-- **2023:** Ptosis, diplopia, dysphagia, and fatigable proximal weakness warrant serum anti-AChR antibody testing.
-- **2020:** Proton pump inhibitors raise aspiration pneumonia risk; ACE inhibitors may lower microaspiration.
-- **2020:** Tube feeding in advanced dementia often requires restraints; prefer careful hand feeding.
-- **2020:** Poststroke dysphagia commonly causes silent aspiration without cough; screen before oral intake.
-
-### Key numbers
-
 | Number | What it means | Asked? |
 | :--- | :--- | :--- |
 | ~30% (up to 1/3) | Silent aspiration rate in poststroke dysphagia | 2020 |
@@ -388,6 +375,7 @@ AGS Choosing Wisely Recommendation 8 advises against prescription appetite stimu
 | 2 mm in 2 min | MG ice-pack test positive lid elevation threshold | — |
 | 10%–15% | Thymoma prevalence in myasthenia gravis | — |
 | ~2/3 for ≥6 months | Achalasia dysphagia response to botulinum toxin | — |
+| Hiatal hernia | Increases postoperative aspiration risk alongside weaker airway reflexes and LES tone | 2026 |
 
 <p class="section-sources">Sources: <a href="?chapter=31#p437">Hazzard pp. 437–451</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f065ded45c3214b7bc02b061,mcq-f2448541fe026f7c28b9ebe5,mcq-4c3fda6b97055d09bfccf60c,mcq-caa086c8705cdeb3606c5536,mcq-5ca3f594502cdce2347b4070,mcq-1fc7887b9f88109afaaaf18b,mcq-0763892c4fe5cc16609cece1,mcq-bcae0dab35a2e9279066d221">Asked 8x · 2026, 2025, 2023, 2020</a></p>

@@ -269,16 +269,6 @@ Pooled oropharyngeal secretions near death ("death rattle") do not cause choking
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026:** Early concurrent palliative care in metastatic NSCLC improves quality of life and survival.
-- **2025:** In advanced dementia, antibiotics improve pneumonia survival without comfort; tube feeding increases pressure ulcers.
-- **2023:** Assess pain in nonverbal severe dementia with agitation and pressure ulcers using PAINAD.
-- **2022:** Long-term oxygen in hypoxemic COPD prolongs survival; integrate palliative care early in IPF.
-- **2021:** Advanced dementia matches cancer symptom burden; NIV eases dyspnea despite normal saturation.
-- **2021:** Screen routinely for constipation in palliative heart failure once dialysis is declined.
-- **2020:** Under Israel's Dying Patient Act, continue oral comfort feeding and IV fluids if needed.
-
 | Number | What it means | Asked? |
 | --- | --- | --- |
 | 11.6 vs 8.9 mo | Median survival in metastatic NSCLC with early palliative vs usual care | 2026 |

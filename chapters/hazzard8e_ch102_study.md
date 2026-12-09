@@ -348,15 +348,6 @@ no: For lumbar spinal stenosis or mechanical back pain, continue PT, cautious an
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026, 2025, 2023, 2020:** Stenosis (normal labs, radiographs, pulses) causes leg tingling, numbness, cramping, or burning; flexion (walker, sitting, forward bending) eases pain, while extension (standing, walking, downhill, prone) worsens it.
-- **2024:** Insidious, gradual, poorly localized pain fits spine osteoarthritis (or silent compression fracture) over strain or disc herniation.
-- **2023:** Night-worsening back pain warns of malignancy or spinal infection.
-- **2022:** Spine osteoarthritis (spondylosis) causes most acquired lumbar spinal stenosis.
-- **2022:** Prolonged glucocorticoids and osteoporosis (steroid-dependent chronic obstructive pulmonary disease) are systemic red flags.
-- **2021:** Negative spine magnetic resonance imaging (MRI) and bone scan make occult osteoporotic fracture unlikely.
-
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
 | Neurogenic vs vascular claudication | Neurogenic: variable distance, eases 15 min to over hours (worse treadmill, eases bicycle); vascular: fixed distance, ≤10 min standing still (persists both) | [p. 1632](?chapter=102#p1632), [p. 1636](?chapter=102#p1636), Chapter 78 [p. 1209](?chapter=78#p1209), [p. 1210](?chapter=78#p1210) · 2026 |

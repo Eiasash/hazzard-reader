@@ -243,17 +243,6 @@ Never assume group identity predicts individual wishes. Provide literacy- and la
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026:** Honor capable dying patient's refusal; gently encourage oxygen, food, fluids, routine, and palliative care.
-- **2026:** Incapacitated final-stage dying patients stop routine and life-prolonging care, continuing fluids unless harmful.
-- **2025:** Non-dying adults may sign Dying Act directives after explanation by a physician or nurse.
-- **2025:** A "close person" requires family or emotional devotion plus continuous, ongoing familiarity.
-- **2024:** Medical EPOA governs non-terminal incapacity; urgent hospital care accepts proxy consent before formal approval.
-- **2023:** Capable dying patient's current explicit wish overrides prior advance directives.
-- **2021:** Responsible physician removes competence presumption; expired proxies guide consultation with close person over guardian.
-- **2020:** Dying Act forbids stopping continuous care, permits withholding cyclic dialysis; SWs witness medical EPOA.
-
 | Number | What it means | Asked? |
 | :--- | :--- | :--- |
 | ≥17 years | Competence presumption and Dying Patient Act minimum signing age | 2026, 2025, 2023, 2021, 2020 |
@@ -269,6 +258,13 @@ Never assume group identity predicts individual wishes. Provide literacy- and la
 | 89% / 84% | Carotid DUS sensitivity / specificity (+LR 5.6, −LR 0.13) | — |
 | 95% / 93% | Contrast-enhanced MRA sensitivity / specificity (+LR 13, −LR 0.06) | — |
 | 77% / 95% | Carotid CTA sensitivity / specificity (+LR 15, −LR 0.24) | — |
+| Capable refusal | Honor capable dying patient's refusal; gently encourage oxygen, food, fluids, routine, and palliative care | 2026 |
+| Final-stage care | Incapacitated final-stage dying patients stop routine and life-prolonging care, continuing fluids unless harmful | 2026 |
+| Physician or nurse | Explains Dying Patient Act directives before capable non-dying adults sign | 2025 |
+| Medical EPOA | Governs non-terminal incapacity; urgent hospital care accepts proxy consent before formal approval | 2024 |
+| Current wish | Capable dying patient's current explicit wish overrides prior advance directives | 2023 |
+| Responsible physician | Removes competence presumption; expired proxies guide consultation with a close person over a guardian | 2021 |
+| Continuous vs cyclic | Dying Patient Act forbids stopping continuous care, permits withholding cyclic dialysis; social workers witness medical EPOA | 2020 |
 
 <p class="section-sources">Sources: <a href="?chapter=7#p109">Hazzard pp. 109–115</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-8ceb825522dee040d6bc0a79,mcq-7fbd59a824fc038d8fdb2a37,mcq-347194b95c71c6d4fcbb34f4,mcq-a5af01dd00d786e51c85ce5b,mcq-e72e8a76b8db84bd613defc5,mcq-ece2bd90f12d03c630b999f9,mcq-2420c29631c2ef60e0dcfac5,mcq-558754bdd0a7904a5c8cdd50,mcq-34851c7f12c60ea021445215,mcq-09467962fb342d44fd6b55fc,mcq-4f69e7c2f0d4c3517a8f1e6b,mcq-30ca809d5327e7a3f40fa96f,mcq-1491a19270cfe5e385a4c663,mcq-46770db589a259ce0b35d4b0,mcq-5ad0bdc999886ea23dd577f8,mcq-25977eff884454c1df2ec0a8,mcq-9356163afe4cd0cf36ad01a6">Asked 17x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

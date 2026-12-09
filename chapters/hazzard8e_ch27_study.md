@@ -441,15 +441,6 @@ Chronologic age never defines operative risk alone. Disease burden, baseline fun
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026:** Aspiration rises with weak cough/gag reflexes (stroke) and reflux-prone aging like **hiatal hernia**.
-- **2026:** Gradual night shoulder pain limiting active/passive motion with normal imaging indicates **adhesive capsulitis**.
-- **2025:** Pulmonary aging raises **ventilation–perfusion (V/Q) mismatch** and chest stiffness while lowering recoil, risking sedative respiratory failure.
-- **2024:** Skin aging reduces **dermal blood vessels** and re-epithelialization, slowing wound healing.
-- **2023:** Prior **stroke**, coronary disease, and heart failure predict major adverse cardiovascular events (MACE).
-- **2021:** Unfit, comorbid acute cholecystitis requires **gallbladder drainage** (percutaneous or endoscopic).
-
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
 | Direct oral anticoagulant (DOAC) | Stop **1–4 days** preoperatively by bleeding, thrombosis, and renal risk (no heparin bridging) | [p. 380](?chapter=27#p380) · 2024 |

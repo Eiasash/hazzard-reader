@@ -403,11 +403,6 @@ Conversely, if widespread pain settles while one movement stays restricted, retu
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026:** Start an SNRI (duloxetine) for severe widespread pain in older adults; prefer over TCAs.
-- **2025:** Nonrestorative sleep features reduced REM duration, alpha-wave intrusion in slow-wave sleep, and frequent awakenings.
-
 | Number | What it means | Asked? |
 | :--- | :--- | :--- |
 | ≥30% | Target pain reduction alongside improved 20-item FIQ function score | — |

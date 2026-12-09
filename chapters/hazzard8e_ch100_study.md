@@ -352,15 +352,6 @@ Obtain temporal artery biopsy (minimum 1 cm, preferably >2 cm) ideally within 1 
 
 ## Key numbers
 
-### What the exam asked
-- **2026:** Negative temporal artery biopsy never excludes GCA; start steroids first, repeat biopsy or image.
-- **2025:** Add early tocilizumab to glucocorticoids in new-onset GCA at high risk of steroid toxicity.
-- **2023:** PMR causes symmetric shoulder-over-hip aching with preserved true muscle strength and normal CK.
-- **2023:** Classic dermatomyositis shows proximal myopathic EMG (short, small, polyphasic MUAPs) and mononuclear perivascular infiltrate.
-- **2022:** Temporal artery tenderness or weak pulse meets 1990 ACR criteria; CRP and neutrophils do not.
-- **2021:** PMR shows negative ANA/RF, normal CK, and normocytic anemia; microcytic anemia suggests another cause.
-- **2020:** Amiodarone inhibits CYP3A4, raising statin myopathy risk; PMR arthritis is mild, symmetric, and nonerosive.
-
 | Number | What it means | Asked? |
 | :--- | :--- | :--- |
 | 10%–15% | Permanent GCA vision loss (AION; rarely recovers >few hours) | 2026, 2025 |

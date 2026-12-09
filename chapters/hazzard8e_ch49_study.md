@@ -372,15 +372,6 @@ Substantial clinical improvement is a **gait-speed gain of 0.1 m/s or more**. A 
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026:** Low muscle mass with preserved grip strength and gait speed (plus poor intake) favors malnutrition over sarcopenia under Global Leadership Initiative on Malnutrition (GLIM).
-- **2024, 2020:** Progressive resistance exercise is the primary proven treatment; supervised physiotherapy builds mass even after acute bedrest deconditioning.
-- **2024:** SARC-F screens Strength, Assistance walking, Rising from a chair or bed, Climbing stairs (up), and Falls.
-- **2024:** Short Physical Performance Battery (SPPB) evaluates sarcopenia performance; Barthel covers basic activities of daily living (ADLs), Functional Independence Measure (FIM) inpatient rehabilitation, and Timed Up and Go (TUG) mobility.
-- **2023:** Bioelectrical impedance analysis (BIA; printed "bioimpedance absorptiometry") and dual-energy X-ray absorptiometry (DXA) estimate mass; handgrip measures strength, SPPB performance.
-- **2021:** Under European Working Group on Sarcopenia in Older People (EWGSOP2), low handgrip strength (assessed first) plus low lean mass defines sarcopenia; physical performance grades severity.
-
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
 | GLIM malnutrition criteria | 5 criteria (3 phenotypic, 2 etiologic); low mass with normal strength/gait favors malnutrition | [p. 736](?chapter=49#p736) · 2026 |
@@ -401,7 +392,6 @@ Substantial clinical improvement is a **gait-speed gain of 0.1 m/s or more**. A 
 | Inpatient & care prevalence | >20% hospitalized (acutely ill); >40% nursing homes; may exceed 50% post-acute/rehabilitation | [p. 733](?chapter=49#p733) |
 | Mortality risk | 3–4× higher than peers of similar health (impact may be higher >80 years) | [p. 733](?chapter=49#p733) |
 | Muscle mass & strength aging | Mass ~8%/decade after 40 (mean 24% lost by 70 vs 30; rate almost doubles >70); strength ~3%–4%/year after 50 | [p. 729](?chapter=49#p729) |
-
 
 <p class="section-sources">Sources: <a href="?chapter=49#p729">Hazzard pp. 729–738</a>; <a href="?chapter=30#p415">Ch. 30, p. 415</a>, <a href="?chapter=30#p425">p. 425</a>; <a href="?chapter=42#p621">Ch. 42, p. 621</a>; <a href="?chapter=50#p743">Ch. 50, pp. 743–744</a>; <a href="?chapter=51#p771">Ch. 51, p. 771</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-26395cd7bc1ac5981b1b7da5,mcq-e8a56f26a86525647deb9581,mcq-59f85952926fe582c920abfa,mcq-54abfb3201d262c46e1c4f83,mcq-e04066f84a3a95a8b9aab699,mcq-a476927383fb7c173d729ef2,mcq-f6ef6ea91e391566fe18e81f,mcq-31782ec7576d24363ccf2c35">Asked 8x · 2026, 2024, 2023, 2021, 2020</a></p>

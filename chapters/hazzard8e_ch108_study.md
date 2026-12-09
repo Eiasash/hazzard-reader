@@ -286,14 +286,6 @@ Hazzard describes early vaccine candidates showing **>90% effectiveness**. Messe
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026:** RSV causes more prominent wheezing than influenza in older adults; overlapping symptoms require testing.
-- **2024:** Give oral oseltamivir for post-exposure influenza prophylaxis; avoid inhaled zanamivir in asthma or COPD.
-- **2024:** Fever is more typical of influenza than RSV despite overlapping winter respiratory symptoms.
-- **2024:** SARS-CoV-2 enters human respiratory epithelial cells via angiotensin-converting enzyme 2 (ACE2) receptors.
-- **2023:** Post-influenza bacterial pneumonia in older adults is led by *Streptococcus pneumoniae* and *Staphylococcus aureus*.
-
 | Number | What it means | Asked? |
 | :--- | :--- | :--- |
 | ≥65 y | High-risk influenza threshold; treat promptly regardless of duration | — |

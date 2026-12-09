@@ -507,15 +507,6 @@ no: Finish 6-month total course (positive culture at 4-5 months = failure) (p. 1
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026:** In hospital-acquired pneumonia (HAP) with risk factors, **cefepime** and **ceftazidime** cover *Pseudomonas aeruginosa*.
-- **2025, 2020:** **Oral hygiene** may reduce aspiration pneumonia (unproven in nursing-home trials); **omeprazole** raises risk; ACE inhibitors may protect.
-- **2025:** Prior **BCG** can cause false-positive **tuberculin skin test (TST)** results.
-- **2024:** Severe COPD, bronchiectasis, and repeated admissions raise *Pseudomonas* and ESBL risk; **ertapenem** covers ESBL without *Pseudomonas*.
-- **2022:** Non-frail outpatient CAP receives **cefuroxime** or amoxicillin-clavulanate plus **azithromycin** or fluoroquinolone.
-- **2021:** **Diabetes mellitus** is a pneumonia risk factor.
-
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
 | CURB-65 | 1 pt each: confusion, urea >44 mg/dL (BUN >20), RR ≥30/min, SBP <90 or DBP ≤60 mm Hg, age ≥65 y; mortality: 0–1 (0.7%–2.1%, home), 2 (9.2%, consider hospital), 3 (15%, admit), 4–5 (>40%, admit/ICU) | [p. 1686](?chapter=105#p1686) · 2026, 2024, 2023, 2022, 2020 |
@@ -537,6 +528,7 @@ no: Finish 6-month total course (positive culture at 4-5 months = failure) (p. 1
 | Latent TB & toxicity | Prophylaxis generally if TST ≥15 mm rise; isoniazid 9 mo, rifampin 4 mo, isoniazid–rifapentine 12 wk; isoniazid hepatotoxicity up to 4%–5% (>65 y) vs <1% | [p. 1694](?chapter=105#p1694) |
 | Active TB & failure | 2 mo 4-drug (≥4% isoniazid resistance) + ≥4 mo isoniazid–rifampin (6 mo; 9 mo if no pyrazinamide or cavitary + month-2 + culture 10%); pyridoxine 10–50 mg/d; MDR 18–24 mo; failure: + culture 4–5 mo | [p. 1694](?chapter=105#p1694), [p. 1695](?chapter=105#p1695) |
 | TB hepatotoxicity | Asymptomatic AST ~20%; stop if bilirubin ≥3 mg/dL or transaminases >5× ULN (>3× symptomatic); restart <2× normal | [p. 1696](?chapter=105#p1696) |
+| Non-frail outpatient CAP | Cefuroxime (second-generation cephalosporin) or amoxicillin-clavulanate plus azithromycin or fluoroquinolone | [p. 1688](?chapter=105#p1688) · 2022 |
 
 <p class="section-sources">Sources: <a href="?chapter=105#p1679">Hazzard pp. 1679–1696</a> · <a href="?chapter=105#p1681">Pathogens p. 1681</a> · <a href="?chapter=105#p1685">Severity p. 1685</a> · <a href="?chapter=105#p1688">Regimens p. 1688</a> · <a href="?chapter=105#p1691">Tuberculosis p. 1691</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-dd3ca4e7f3e974c9a3ac3e3f,mcq-227a6daa38612e9f01223419,mcq-4c3fda6b97055d09bfccf60c,mcq-cb2418301a941a2746f83dca,mcq-d9bbf859bdecffecf6be2702,mcq-58ac2b29058e672521531e55,mcq-3877d8bf6c827ba155cc74d5,mcq-a755639ae8845f1d1ee36a9e,mcq-2248e492e6c2e7ba57331629,mcq-f3014e4124339403b1e47209,mcq-f547478edb34790220a0c2ec,mcq-ffcc81375b777601f194e52e,mcq-0bb518af51e4c54d65f5c097,mcq-5d2910508d3a03b9779ece99,mcq-1fc7887b9f88109afaaaf18b,mcq-c982624ebb3a0cc1c5b9af74">Asked 16x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

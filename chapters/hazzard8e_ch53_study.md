@@ -420,15 +420,6 @@ Advancing past level 2 requires walking 46 m or climbing 12 to 14 stairs. Level 
 
 ## Key numbers
 
-### What the exam asked
-
-- **2024, 2023:** Lag screw in preserved native head identifies **intertrochanteric** repair; prosthetic head and stem identify displaced **intracapsular (femoral-neck)** arthroplasty.
-- **2024, 2022:** Postfracture **depression slows rehabilitation**, even when transient.
-- **2021:** Nondisplaced **Garden I–II** neck and intertrochanteric fractures receive **internal fixation**; displaced neck gets **arthroplasty**.
-- **2021:** **Total hip arthroplasty** yields better hip function than hemiarthroplasty in active, intact walkers (higher dislocation risk).
-- **2021:** **Orthogeriatric collaboration** lowers in-hospital and long-term mortality and stay.
-- **2021:** Interpret **motor and cognitive Functional Independence Measure (FIM) subscores separately**; high motor with low cognition requires supervision.
-
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Apixaban hold (atrial fibrillation) | ≥72 h pre-neuraxial; immediate general anesthesia avoids wait (mortality matches spinal) | [p. 797](?chapter=53#p797) (ASRA) · 2025 |

@@ -438,15 +438,6 @@ Continue **hydroxychloroquine** uninterrupted around vaccination. Hold acetamino
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026:** **Anti-tumor necrosis factor (anti-TNF)** is not recommended for Sjögren dry eyes; use preservative-free tears, topical cyclosporine, or punctal occlusion.
-- **2024:** **Erythrocyte sedimentation rate (ESR)** rises with normal aging (especially in women), lowering specificity for joint inflammation.
-- **2024:** In late- and young-onset rheumatoid arthritis (RA), **rheumatoid factor (RF)** predicts erosions, poorer function, and higher mortality.
-- **2024:** Screen for **latent tuberculosis** (Mantoux test or interferon-gamma release assay plus chest radiograph) before anti-TNF therapy.
-- **2023:** **Late-onset RA (LORA)** lacks rheumatoid nodules; late-onset lupus (LOL) causes milder skin and renal disease.
-- **2021:** **Sicca symptoms** are characteristically common in LORA.
-
 | Measure | Value | Page / Asked |
 | :--- | :--- | :--- |
 | Methotrexate after flu vaccine | Hold 2 weeks post-vaccine if RA activity permits | [p. 1619](?chapter=101#p1619) · 2024 |
@@ -473,7 +464,6 @@ Continue **hydroxychloroquine** uninterrupted around vaccination. Hold acetamino
 | Sjögren organ rates and serology | 13%–45% thyroid; ~10% renal; ANA >75%, RF >66%, anti-Ro 70%, anti-La 40% | [p. 1623](?chapter=101#p1623) |
 | Drug-induced lupus | 100% ANA+; >90% antihistone+ (procainamide/hydralazine); procainamide 1/3 symptomatic >1 year; hydralazine <20% (>200 mg/day or >100 g) | [p. 1625](?chapter=101#p1625) |
 | Myeloma and metastatic arthritis | Myeloma amyloidosis 15%; metastatic arthritis 2–5 large joints | [p. 1625](?chapter=101#p1625) |
-
 
 <p class="section-sources">Sources: <a href="?chapter=101#p1607">Hazzard pp. 1607–1628</a>; <a href="?chapter=101#book-table-101-1">Table 101-1</a>; <a href="?chapter=101#book-table-101-2">Table 101-2</a>; <a href="?chapter=101#book-table-101-4">Table 101-4</a>; <a href="?chapter=101#book-table-101-5">Table 101-5</a>; <a href="?chapter=101#book-table-101-7">Table 101-7</a>; <a href="?chapter=101#book-table-101-8">Table 101-8</a>; <a href="?chapter=101#book-table-101-11">Table 101-11</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-dc6cb801b618efb366d202a9,mcq-0102d7d6e5b1cbbe232c2184,mcq-089f5e7bee6ff0439beb7058,mcq-dd417a7bb5968ba747380bb0,mcq-345208681a53f5565b36e6b5,mcq-cfab57b8fd5040313f58e263,mcq-1e0a386f06ead1859e01f5c4,mcq-5e98e5b4f20aeaa91b485dcd,mcq-5bd556826b1d81bb1416aceb,mcq-01e5bcbd23cbdd830e31b724">Asked 10x · 2026, 2024, 2023, 2021</a></p>

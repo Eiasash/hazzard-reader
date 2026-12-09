@@ -283,12 +283,6 @@ Physical activity, a low-meat, vegetable-rich diet, and managing obesity and dia
 
 ## Key numbers
 
-### What the exam asked
-
-- **2024:** Urodynamics before prostatectomy in neurologic disease rules out detrusor hyperactivity with impaired contractility (DHIC).
-- **2022:** Finasteride and dutasteride (5α-reductase inhibitors) cause gynecomastia and sexual dysfunction.
-- **2020:** High-PVR (overflow) incontinence in BPH causes constant wetness, hesitancy, and dribbling; bladder relaxants worsen it.
-
 | Number | What it means | Asked? |
 | :--- | :--- | :--- |
 | < 1/3 bladder volume | Emptied during involuntary contractions on urodynamics in DHIC | 2024 |
@@ -306,6 +300,7 @@ Physical activity, a low-meat, vegetable-rich diet, and managing obesity and dia
 | 0.4–0.8 mg / 8 mg / 10 mg | Daily doses: tamsulosin / silodosin / alfuzosin (IFIS, orthostasis risk) | — |
 | 40%–60% (≥ 6 months) | 5-ARI PSA reduction; rebaseline PSA after ≥ 6 months | — |
 | 5 mg/day | Tadalafil daily dose (avoid nitrates; hypotension with α-blockers) | — |
+| High PVR (overflow) | Constant wetness, hesitancy, and dribbling in BPH; bladder relaxants worsen it | 2020 |
 
 <p class="section-sources">Sources: <a href="?chapter=38#p555">Hazzard pp. 555–570</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e2d127b4b2b341b7154a9425,mcq-c5345b7ff1fe72dfb2afcbb8,mcq-7c2dad0adf8d1917ff506524">Asked 3x · 2024, 2022, 2020</a></p>
