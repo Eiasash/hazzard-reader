@@ -1360,24 +1360,26 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
         else outside.add(id);
       }
     }
-    const dueOrder=[...new Set([...batch.ids,...ownedDue,...fullDue].map(currentId))].filter(id=>available(byId.get(id)));
-    const dueCount=HazzardReview.dailySize();
-    const pendingDue=dueOrder.filter(id=>alreadyDue.has(id)&&!ownedDue.has(id)).slice(0,Math.max(0,dueCount-ownedDue.size));
-    const include=new Set([...ownedDue,...pendingDue]);
+    const answered=new Set([...outside,...ownedNew,...ownedDue]).size;
+    // An extra batch has its own progress. Earlier Today answers still count on Home.
+    const completedDue=batch.extra?new Set(batch.ids.map(currentId).filter(id=>ownedDue.has(id))):ownedDue;
+    const dueOrder=[...new Set([...batch.ids,...completedDue,...fullDue].map(currentId))].filter(id=>available(byId.get(id)));
+    const dueCount=batch.extra?batch.ids.length:HazzardReview.dailySize();
+    const pendingDue=dueOrder.filter(id=>alreadyDue.has(id)&&!ownedDue.has(id)).slice(0,Math.max(0,dueCount-completedDue.size));
+    const include=new Set([...completedDue,...pendingDue]);
     const dueIds=dueOrder.filter(id=>include.has(id));
     const candidates=items.filter(q=>{
       const id=currentId(q.id);
       return q.kind==='past'&&available(q)&&!alreadyDue.has(id)&&!include.has(id)&&!attempted.has(id)&&!HazzardChanged.priorAnswer(q,answers[id])?.checked;
     });
-    return {byId,answers,available,candidates,quota:Math.max(0,10-ownedNew.size),ownedNew,ownedDue,outside,dueIds,pendingDue};
+    return {byId,answers,available,candidates,quota:batch.extra?0:Math.max(0,10-ownedNew.size),ownedNew:batch.extra?new Set():ownedNew,ownedDue:completedDue,outside,answered,dueIds,pendingDue};
   }
   function todaySummary(items){
     const batch=HazzardReview.todayBatch(items),daily=todayQuestions(items,batch);
     const left=daily.pendingDue.length+Math.min(daily.quota,daily.candidates.length);
     const mistakeIds=HazzardReview.todaysMistakes(items);
     const missedPast=mistakeIds.filter(id=>daily.byId.get(currentId(id))?.kind==='past').length;
-    const answered=new Set([...daily.outside,...daily.ownedNew,...daily.ownedDue]).size;
-    return {left,answered,outsideAnswered:daily.outside.size,mistakeIds,missedPast,missedBook:mistakeIds.length-missedPast};
+    return {left,answered:daily.answered,outsideAnswered:daily.outside.size,mistakeIds,missedPast,missedBook:mistakeIds.length-missedPast};
   }
   function todayLeft(items){return todaySummary(items).left;}
   function mount({chapter,viewport,readerScroll,onShow,onNotes,onHeader,openImage,readOnlyChapter=false}){
@@ -3113,6 +3115,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
         flushErrorRule();pinnedQuestionId=null;crossed.clear();
         if(todayMode){todayNewIds=[];todayNewAnswers.clear();todayMisses.clear();try{history.replaceState({...history.state,reviewView:null,todaySession:{day:HazzardReview.day(),newIds:[],answers:{}}},'');}catch{}}
         reviewBatch=HazzardReview.nextBatch(items,officialReview);
+        if(todayMode)reviewBatch.extra=true;
         HazzardReview.rememberToday(reviewBatch);
         position=reviewDisplayPosition();
         render();host.scrollTop=0;

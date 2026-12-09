@@ -57,7 +57,7 @@ body:has(#readerUpdateButton:not([hidden])) #readerViewport{inset-block-end:calc
 
 
 .open-table { display:block; margin-inline-start:auto; margin-bottom:2px; color:var(--accent); min-height:44px; }
-.open-table + .table-wrap { margin-top:0; max-width:100%; }
+.table-wrap > .open-table { position:sticky; inset-inline-end:0; }
 @media (max-width: 700px) {
   #copy table :is(td,th):not(:first-child) { min-inline-size:9em; }
 }
