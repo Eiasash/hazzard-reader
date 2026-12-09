@@ -2012,8 +2012,7 @@ function rememberAnchor(){
 }
 readerScroll.addEventListener('scroll',()=>{
   clearTimeout(anchorScrollTimer);
-  if(performance.now()<resizeGuardUntil||document.querySelector('dialog:modal'))return;
-  if(readerScroll.scrollTop<1){lastReadingAnchor=null;return;}
+  if(performance.now()<resizeGuardUntil)return;
   anchorScrollTimer=setTimeout(rememberAnchor,120);
 },{passive:true});
 addEventListener('resize',()=>{
@@ -5328,6 +5327,7 @@ async function refreshLibraryMarks(){
   const rows=$$('#chapterRows [data-chapter-row]');
   try{
     const [,{stats,evidence,law,articles,examShares,examShareOrder}]=await Promise.all([HazzardLoadScript('js/stats.js'),HazzardStudyHome.libraryStats()]);
+    if(currentView!=='library')return;
     const model=HazzardStats.model(stats),weak=chapterSort==='weak',weakItems=[];
     $('#library').toggleAttribute('data-weakest',weak);
     if(weak){
@@ -5768,7 +5768,7 @@ function followScroll(scroller,root=false){
   if(maxY>40&&y>=maxY-2)return;
   if(delta>0){
     postTouchUpTravel=0;
-    if(y>16&&y-(prior.from??0)>=16){
+    if(!topBarHidden&&y>16&&y-(prior.from??0)>=16){
       setHeaderHidden(true);expectUserScroll();
     }
     return;

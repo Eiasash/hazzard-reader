@@ -1522,7 +1522,8 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
          return marked;
        },
        clear(){if(paper)delete paper.crossed;}
-     }:crossouts(()=>attemptRoute+(reviewMode?':'+HazzardReview.day():'')+(missedOnly?':missed':''));
+     }:crossouts(()=>weakTopic?'weak:'+weakTopic+':'+(weakSession?.token||params.get('weakRun')||''):
+       attemptRoute+(reviewMode?':'+HazzardReview.day():'')+(missedOnly?':missed':''));
      const directoryRun=bankMode&&params.has('startPractice')&&params.has('kind');
      let listTab=bankMode&&!params.has('statsFilter')&&!params.has('practiceResume')&&/^#(missed|saved|unsure|changed)$/.test(location.hash)?location.hash.slice(1):'';
     let preferredVariant=params.get('q');
@@ -3171,7 +3172,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
         }
         const explicitMissed=bankMode&&location.hash==='#missed'&&new URL(location.href).searchParams.get('practiceResume')!=='1';
         const samePlace=!reviewMode&&!specialScope()&&!freshCollection&&!explicitMissed&&!explicitBuilder&&!new URL(location.href).searchParams.has('statsFilter')&&!target&&resumePlace&&resumePlace.screen===practiceScreen();
-        if(history.state?.hazzardFreshAttempt){
+        if(history.state?.hazzardFreshAttempt&&!weakTopic){
           crossed.clear();
           history.replaceState({...history.state,hazzardFreshAttempt:false},'');
         }

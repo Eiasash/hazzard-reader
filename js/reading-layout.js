@@ -880,6 +880,13 @@ window.HazzardReading = (() => {
         if(ids&&seen.has(ids)){node.remove();continue;}
         seen.add(ids);
       }
+      if(/^\d+$/.test(ch)){
+        // The closing passage may have both a passage footer and a Book-section
+        // footer separated by the original Further Reading container.
+        const links=[...copy.querySelectorAll('.reading-section-footer > a.reading-asked')].filter(link=>!link.closest('[hidden]'));
+        const last=links.at(-1),previous=links.at(-2);
+        if(last&&previous&&last.textContent===previous.textContent&&session(last)===session(previous))last.remove();
+      }
       for(const link of copy.querySelectorAll('[data-reading-quick-only] .reading-section-footer > a.reading-asked')){
         if(!chapterLink)break;
         if(session(link)===session(chapterLink))link.remove();
