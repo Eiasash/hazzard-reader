@@ -78,10 +78,7 @@ body #readerViewport>.exam-return{margin-block-end:var(--tabs-height,52px)}
 .mcq-multi-options{padding:0 5px 5px}
 .mcq-multi-options label{display:flex;align-items:center;gap:8px;min-height:44px;color:var(--ink);cursor:pointer;overflow-wrap:anywhere}
 .mcq-multi-options input{width:20px;height:20px;flex:none;accent-color:var(--accent)}
-.mcq-unsure-status{margin:-4px 0 12px;font:var(--type-label)/1.5 var(--ui);color:var(--ink)}
-.mcq-unsure-removed{animation:mcq-status-fade 3s forwards}
 @keyframes mcq-status-fade{0%,70%{opacity:1}100%{opacity:0;visibility:hidden}}
-@media(prefers-reduced-motion:reduce){.mcq-unsure-removed{animation-timing-function:steps(1,end)}}
 
 /* Verified source tables replace only their exact flattened display span. */
 .mcq-lab-scroll{overflow-x:auto;max-width:100%;margin:12px 0;direction:ltr}
@@ -101,7 +98,6 @@ body #readerViewport>.exam-return{margin-block-end:var(--tabs-height,52px)}
   #mcqViewport{scroll-padding-top:calc(var(--mcq-filter-height,0px) + 16px)}
   .mcq-confidence{justify-content:flex-end;gap:8px;margin:4px 0}
   .mcq-confidence button{min-height:44px;padding:4px 12px}
-  .mcq-unsure-status{text-align:end;margin:0 0 6px}
 }
 #mcqViewport .mcq-page{max-width:740px;max-inline-size:740px}
 

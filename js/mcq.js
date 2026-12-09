@@ -426,7 +426,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     const latin=(text.match(/[A-Za-z]/g)||[]).length;
     const isHebrew=hebrew>0&&(hebrew>=latin/3||/^\s*[^A-Za-zא-ת]*[א-ת]/u.test(text));
     // An imported pack question may have up to ten options; the bank's own questions keep five letters.
-    if(q.privatePack)return isHebrew?{dir:'rtl',lang:'he',letters:'אבגדהוזחטי'}:{dir:'ltr',lang:'en',letters:'ABCDEFGHIJ'};
+    if(q.o?.length>5)return isHebrew?{dir:'rtl',lang:'he',letters:'אבגדהוזחטי'}:{dir:'ltr',lang:'en',letters:'ABCDEFGHIJ'};
     return isHebrew?{dir:'rtl',lang:'he',letters:'אבגדה'}:{dir:'ltr',lang:'en',letters:'ABCDE'};
   }
   function optionOrder(q,allowPast=true){
@@ -911,10 +911,12 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
   }
   let startupMetadata;
   function preload() {
-    return startupMetadata ||= Promise.all([loadIndex(),json('data/mcq/hazzard8e-toc.json'),json('data/mcq/topics.json').then(list=>window.HazzardPrivateBank?HazzardPrivateBank.topics(list):list),json('data/mcq/collections.json')]).catch(error=>{startupMetadata=null;throw error;});
+    return startupMetadata ||= Promise.all([
+      loadIndex(),json('data/mcq/hazzard8e-toc.json'),json('data/mcq/topics.json'),json('data/mcq/collections.json')
+    ]).catch(error=>{startupMetadata=null;throw error;});
   }
   function sourceLabel(q) {
-    if (q.privatePack) return q.sourceLine || q.t;
+    if (q.sourceLine) return q.sourceLine;
     if (q.sourceChecked) return 'Book question';
     if (q.kind === 'practice' && (q.t === 'Israeli law' || q.t === 'Israeli law / MoH')) return 'Israeli law question';
     if (q.source === 'drill') return 'Book question';
@@ -968,13 +970,8 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     const atom = `(?:${bracketed}|${quoted}|${minus}|${tail}|${token}%?)`;
     return new RegExp(`${atom}(?:(?:[.,;:]?[ \\t]+(?:[<>=≤≥±×→←]+[ \\t]*)?|${connector}|${plus}|(?<=[\\p{Script=Latin}0-9+-])(?=\\()|(?<=\\))[;:]?(?=[\\p{Script=Latin}0-9]))${atom})*${terminal?'[.,;:!?]?':''}`, 'gu');
   }
-  // Plain-text view of a stem or option: a private pack's envelope (marker, pack id, HTML) becomes its text only.
-  function plainText(value) {
-    return String((window.HazzardPrivateBank ? HazzardPrivateBank.plain(value) : value) ?? '');
-  }
+  const plainText=value=>String(value??'');
   function rich(value) {
-    // A private pack's HTML (this device only) is rebuilt from an allow-list, never parsed as Markdown.
-    if(typeof value==='string'&&window.HazzardPrivateBank&&value.startsWith(HazzardPrivateBank.MARK))return HazzardPrivateBank.html(value);
     const box = document.createElement('div');
     const decoder = document.createElement('textarea');
     let text = String(value).replace(/\\n/g, '\n').replace(/\\t/g, ' ');
@@ -1237,7 +1234,6 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     return output+text.slice(end);
   }
   function stemHTML(q){
-    if(q.privatePack)return rich(q.q);
     const table=q.labTable;
     const stem=text=>{
       if(!text.includes('•'))return rich(text);

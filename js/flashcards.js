@@ -37,7 +37,7 @@ window.HazzardFlashcards = (() => {
   }
   async function dailyHook(){
     const plan=dailyState();
-    await HazzardLoadScript('js/memory-aids.js');
+    await Promise.all([HazzardLoadScript('js/reading-layout.js'),HazzardLoadScript('js/memory-aids.js')]);
     const [library,items]=await Promise.all([HazzardMemoryAids.load(),HazzardStudyHome.catalog()]);
     const aids=library.chapters,chapters=Object.keys(aids).filter(ch=>aids[ch]?.length);
     let key=plan.hook;
@@ -124,7 +124,7 @@ window.HazzardFlashcards = (() => {
     }
     return records;
   }
-  let dataset, bank, pane, session, requested, catalog, lookup, onResize, manifestPromise, lastUndo = null;
+  let dataset, pane, session, requested, catalog, lookup, onResize, manifestPromise, lastUndo = null;
   let currentRequest = 0, saving = false, pendingGrade = Promise.resolve();
   let chapterTitles = new Map();
   function chapterName(chapter) {
@@ -149,27 +149,6 @@ window.HazzardFlashcards = (() => {
       if (!response.ok) throw Error('Flashcards could not load. Reconnect or update the offline copy.');
       return response.json();
     }).catch(error => {dataset = null; throw error;});
-  }
-
-  function loadBank() {
-    return bank ||= Promise.all([HazzardQuestionData.catalog(), HazzardMCQ.loadAliases()])
-      .then(([rows]) => new Map(rows.filter(q =>
-        !q.retired && !HazzardMCQ.retired(q.id) && !HazzardMCQ.excluded(q.id)
-      ).map(q => [q.id, q])))
-      .catch(error => {bank = null; throw error;});
-  }
-
-  function missedQuestionIds(questions) {
-    const missed = new Set();
-    const answers = HazzardMCQ.readStore().answers;
-    for (const [id, stored] of Object.entries(answers)) {
-      const q = questions.get(id);
-      if (!q) continue;
-      const answer = HazzardChanged.priorAnswer(q, stored);
-      if (!answer?.checked || q.accepted.includes(answer.selected)) continue;
-      missed.add(id);
-    }
-    return missed;
   }
 
   const isShowing = () => pane && !pane.hidden && document.body.classList.contains('flashcards-open');

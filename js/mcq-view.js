@@ -329,7 +329,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
 
       const assigned=ref?.chapters.length?ref.chapters:[String(q.chapter)];
       if(q.requiredReadingNote&&!String(note||'').toLowerCase().includes(q.requiredReadingNote.toLowerCase()))html+='<p class="mcq-source-note" role="note">'+escape(q.requiredReadingNote)+'</p>';
-      if(!q.privatePack&&!q.requiredCard&&!/not on the 2026 required list/i.test(q.requiredReadingNote||'')&&(assigned.some(c=>['2','3','4','5','6','34','62'].includes(c))))html+='<p class="mcq-source-note" role="note">chapter not on the 2026 required list</p>';
+      if(!q.requiredCard&&!/not on the 2026 required list/i.test(q.requiredReadingNote||'')&&(assigned.some(c=>['2','3','4','5','6','34','62'].includes(c))))html+='<p class="mcq-source-note" role="note">chapter not on the 2026 required list</p>';
       if(ref){
         const chapterLinked=['title-8e','topic-8e','chapter-only'].includes(ref.status);
         if(q.sourceType==='Hazzard'&&ref.status!=='resolved'&&!chapterLinked)html+='<p class="meta">'+(ref.edition===7?'7e source: not mapped into this 8e reader':'8e page not mapped')+'</p>';
@@ -878,23 +878,10 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     function selection(name,value,choices,label){return '<label>'+label+'<select data-select="'+name+'">'+choices.map(([v,text])=>'<option value="'+escape(v)+'" '+(String(v)===value?'selected':'')+'>'+escape(text)+'</option>').join('')+'</select></label>';}
     let sessionTopics=null;
     // Imported pack topics sit outside the built-in categories: one group of their own, only on a device with a pack.
-    function privateTopicGroup(option){
-      const extra=window.HazzardPrivateBank?.extraTopicChoices?.()||[];
-      return extra.length?'<details data-topic-category="private-packs"><summary>Private packs</summary>'+extra.map(([id,name])=>option(id,name)).join('')+'</details>':'';
-    }
-    function topicFilter(value,choices){
-      const selected=sessionTopics||topicChoicesOf(value),byId=new Map(choices);
-       byId.set('law','Israeli law');byId.set('articles','Required articles');
-      const option=(v,text,category=false)=>'<label><input type="checkbox" data-select="'+(category?'topic-category':'topic')+'" value="'+escape(v)+'" '+((category?HazzardTopicCategories.find(c=>c.id===v).topics.every(t=>selected.includes(t)):v==='all'?!selected.length:selected.includes(v))?'checked':'')+'><span>'+escape(text)+'</span></label>';
-      const labels=selected.map(t=>byId.get(t)||t),summary=labels.length>2?labels.length+' topics':labels.join(', ')||'All topics';
-      return '<div class="mcq-multi"><span>Topic</span><details data-multi="topic"><summary aria-label="Topic: '+escape(summary)+'">'+escape(summary)+'</summary><div class="mcq-multi-options" role="group" aria-label="Topic">'+option('all','All topics')+HazzardTopicCategories.map(c=>'<details data-topic-category="'+c.id+'"><summary>'+escape(c.name)+'</summary>'+option(c.id,'All in '+c.name,true)+c.topics.map(t=>option(t,byId.get(t)||topics[t])).join('')+'</details>').join('')+privateTopicGroup(option)+'</div></details></div>';
-    }
-    function topicMatches(q){const chosen=sessionTopics||topicChoicesOf(topic);return !chosen.length||chosen.some(t=>t==='law'?lawIds.has(q.id):t==='articles'?articleIds.has(q.id):membership(q).includes(Number(t))&&!flagged(q,'topic:'+t));}
-    function multiSelection(name,value,choices,label){
-      if(name==='topic')return topicFilter(value,choices);
-      const selected=name==='topic'?topicChoicesOf(value):choicesOf(value),labels=choices.filter(([v])=>selected.includes(v)).map(([,text])=>text);
-      const summary=labels.length>2?labels.length+(name==='topic'?' topics':name.endsWith('year')?' years':' levels'):labels.join(', ')||choices[0][1];
-      return '<div class="mcq-multi"><span>'+label+'</span><details data-multi="'+name+'"><summary aria-label="'+label+': '+escape(summary)+'">'+escape(summary)+'</summary><div class="mcq-multi-options" role="group" aria-label="'+label+'">'+choices.map(([v,text])=>'<label><input type="checkbox" data-select="'+name+'" value="'+escape(v)+'" '+((v==='all'?!selected.length:selected.includes(v))?'checked':'')+'><span>'+escape(text)+'</span></label>').join('')+'</div></details></div>';
+    function topicMatches(q){
+      const selected=sessionTopics||topicChoicesOf(topic);
+      return !selected.length||selected.some(id=>id==='law'?lawIds.has(q.id):
+        id==='articles'?articleIds.has(q.id):membership(q).includes(Number(id))&&!flagged(q,'topic:'+id));
     }
     function collectionName(){
       if(conceptsMode||conceptCardId)return 'Weak spots';
@@ -1320,7 +1307,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     function builderPool(){
       const badFlags=badItems();
       const candidates=items.filter(q=>!q.retired&&!badFlags[currentId(q.id)]?.bad&&!excluded(q.id)&&!standoutHidden(q.id)&&
-        testEligible(q,testTrack)&&!isAnnulledOfficial(q)&&!flagged(q,'mock')&&!flagged(q,'source:'+q.kind)&&
+        (testEligible(q,testTrack)||draft.timing==='untimed'&&q.kind==='practice')&&!isAnnulledOfficial(q)&&!flagged(q,'mock')&&!flagged(q,'source:'+q.kind)&&
         (!generated(q)||generatedSelected)&&(!drillTier(q)||drillSelected));
       return HazzardPracticeDirectory.selected(candidates,{...draft,term:poolTerm});
     }
@@ -1395,13 +1382,17 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         '<button type="button" data-pool-filter="'+key+'" value="'+escape(value)+'" aria-pressed="'+(value===draft[key])+'"><span dir="auto">'+escape(name)+'</span></button>').join('')+'</div>';
       const yearOptions=years.map(year=>[year,year]);
       const topics=topicChoices().map(([id,label])=>[String(id),label]);
+      const harrison=topics.filter(([,label])=>label.startsWith('Harrison:'));
+      const general=topics.filter(([,label])=>!label.startsWith('Harrison:'));
+      const harrisonChips=harrison.length?'<h3>Harrison</h3>'+chips('Harrison topics','topic',
+        harrison.map(([id,label])=>[id,label.slice('Harrison:'.length).trim()])):'';
       const resume=paper?'<section class="previous-test"><h2>'+(paper.finished?'Previous test result':'Previous test')+'</h2><p>'+paper.ids.length+' questions · '+testAnswerCount(paper)+' answered</p><button type="button" class="test-outline" data-mcq="resume">'+(paper.finished?'View result':'Resume test')+'</button></section>':'';
       host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page mock-builder">'+
         '<input class="directory-search" type="search" id="testPoolSearch" placeholder="Search questions" aria-label="Search questions" dir="auto" autocomplete="off" value="'+escape(draft.term)+'">'+
         '<details class="mock-extra test-filters"'+(draft.filters?' open':'')+'><summary>Filters</summary>'+
         chips('Source','kind',[['past','Past exams'],['practice','Book questions']])+
         (draft.kind==='practice'?'':chips('Year','year',yearOptions))+
-        '<details data-pool-topics'+(draft.topicsOpen?' open':'')+'><summary>Topic'+(draft.topic?' · '+escape(topics.find(([id])=>id===draft.topic)?.[1]||''):'')+'</summary>'+chips('Topic','topic',topics)+'</details></details>'+
+        '<details data-pool-topics'+(draft.topicsOpen?' open':'')+'><summary>Topic'+(draft.topic?' · '+escape(topics.find(([id])=>id===draft.topic)?.[1]||''):'')+'</summary>'+chips('Topic','topic',general)+harrisonChips+'</details></details>'+
         '<p role="status" data-pool-status></p>'+
         '<h2><label for="testQuestionCount">Number of questions</label></h2><input id="testQuestionCount" type="number" inputmode="numeric" min="1" max="100" required value="'+draft.length+'">'+
         '<h2>Mode</h2>'+chips('Test mode','timing',[['untimed','Tutor'],['timed','Timed']])+
@@ -1412,7 +1403,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       if(poolTerm!==draft.term.trim())return;
       const chosen=onePerDecision(shuffle(builderPool())).slice(0,draft.length);
       if(!chosen.length)return;
-      if(draft.timing==='untimed'&&chosen.some(q=>!q.id.startsWith('mcq-'))){
+      if(draft.timing==='untimed'&&chosen.some(q=>!testEligible(q,testTrack)||!q.id.startsWith('mcq-'))){
         HazzardRouter.go(sessionURL(chosen.map(q=>q.id))+'&retry=1&from=tutor');return;
       }
       settings.length=draft.length;
@@ -1704,7 +1695,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           else if(restoringView&&sessionViewState&&Number.isFinite(sessionViewState.scroll))restoreScroll(sessionViewState);
           else if(restoringView&&savedDrillState&&Number.isFinite(savedDrillState.scroll))restoreScroll(savedDrillState);
         }
-      }catch(error){host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page"><p role="alert">'+escape(HazzardHealth.plain(error,'Questions could not be loaded. Reload the reader and try again.'))+'</p><button data-mcq="load">Reload questions</button>'+(!bankMode&&!mockMode?' <button data-mcq="notes">'+(readOnlyChapter?'Book text':'Summary')+'</button>':'')+'</div>';}
+      }catch(error){HazzardHealth.error('questions',error);host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page"><p role="alert">'+escape(HazzardHealth.plain(error,'Questions could not be loaded. Reload the reader and try again.'))+'</p><button data-mcq="load">Reload questions</button>'+(!bankMode&&!mockMode?' <button data-mcq="notes">'+(readOnlyChapter?'Book text':'Summary')+'</button>':'')+'</div>';}
       finally{busy=false;}
     }
     function commit(q,state,log){if(log)pendingLogs.set(q.id,log);state.at=Math.max(Date.now(),(answers.get(q.id)?.at||0)+1,(state.at||0)+1);answers.set(q.id,state);pending.set(q.id,state);if(missedOnly||retrySession)retryAnswers.set(q.id,state);if(mockMode){paper.answers[paperId(q)]=state;paperPending=true;}save();}
