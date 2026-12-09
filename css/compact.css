@@ -78,8 +78,6 @@ button.tip:active{background:var(--tint)}
 #mcqViewport .directory-more{margin:2px 0;border:0;background:transparent;color:var(--accent)}
 #mcqViewport .directory-count{margin:0 0 2px;font:400 var(--chrome)/1.4 var(--ui)}
 /* A row: the stem at the reading text's size and weight, the sitting and chapter in small grey. */
-#mcqViewport .directory-list .directory-question[href]{display:grid;box-sizing:border-box;width:100%;direction:ltr;grid-template-columns:minmax(0,1fr) 1em;gap:1px 8px;align-content:center;min-block-size:44px;padding:7px 0}
-#mcqViewport .directory-question::after{position:static;transform:none;grid-column:2;grid-row:1 / span 2;align-self:center;justify-self:end}
 .directory-question>.directory-stem,.directory-question>.directory-meta{grid-column:1;min-width:0}
 .directory-meta{display:flex;align-items:center}
 .directory-source{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -134,19 +132,7 @@ button.tip:active{background:var(--tint)}
 #desk .resume-actions a{display:inline-flex;align-items:center;min-block-size:var(--tap-min)!important;color:var(--accent);font:600 var(--chrome-strong)/1.2 var(--ui);text-decoration:none}
 #desk .resume-actions a::after{content:"";position:absolute;inset:0}
 /* Daily review: the day's work — Start today (one filled primary action) + Flashcards. */
-#desk .home-daily{margin:8px 0 0;padding:2px 12px;border:1px solid var(--rule);border-radius:10px;background:var(--surface)}
-#desk .home-daily>h2{margin:0;padding:6px 0 0;color:var(--muted);font:600 var(--chrome)/1.3 var(--ui)}
-#desk .home-daily :is(a,button){box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:10px;inline-size:100%;min-block-size:var(--tap-min)!important;margin:0;padding:0;border:0;border-block-end:1px solid var(--rule);border-radius:0;background:transparent;color:var(--ink);text-align:start;text-decoration:none;font:400 var(--chrome-strong)/1.3 var(--ui)}
-#desk .home-daily :is(a,button):last-child{border-block-end:0}
-#desk .home-daily :is(a,button)>span:last-child{flex:0 0 auto;max-inline-size:60%;color:var(--accent);font-weight:600;text-align:end}
-#desk .home-daily a.home-start-today{min-block-size:38px!important;margin:6px 0 4px;padding:6px 12px;border:1px solid var(--accent);border-radius:8px;background:var(--action-fill,var(--accent));color:var(--on-accent);font:600 var(--chrome-strong)/1.25 var(--ui)}
-#desk .home-daily a.home-start-today>.ic,#desk .home-daily a.home-start-today>span:last-child{color:inherit}
-#desk .home-daily a.home-start-today:active{opacity:.9}
 /* Shortcuts: one row of plain links. */
-#desk .home-shortcuts{display:flex;gap:4px;margin:6px 0 0}
-#desk .home-shortcuts a{flex:1 1 auto;white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:5px;min-inline-size:0!important;min-block-size:var(--tap-min)!important;padding:2px 4px;border-radius:6px;color:var(--accent);text-align:center;text-decoration:none;font:600 var(--chrome)/1.2 var(--ui)}
-#desk .home-shortcuts a:active{background:var(--tint)}
-#desk .home-shortcut-icon{flex:none;inline-size:16px;block-size:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 /* Exam coverage: the first-try ring beside three bars (chapters, summaries, official questions); it opens Statistics. */
 #desk a.home-coverage{box-sizing:border-box;display:flex;align-items:center;gap:12px;margin:6px 0 0;padding:6px 12px;border:1px solid var(--rule);border-radius:10px;background:var(--surface);color:var(--ink);text-decoration:none;font:400 var(--chrome)/1.3 var(--ui)}
 #desk .home-ring{flex:none;display:grid;justify-items:center;gap:1px;color:var(--muted);font:var(--secondary-weight,400) var(--chrome)/1.2 var(--ui)}
@@ -169,8 +155,6 @@ button.tip:active{background:var(--tint)}
 #desk .home-foot{display:flex;flex-wrap:wrap;align-items:center;gap:0 16px;margin:8px 2px 0;color:var(--muted);font:var(--secondary-weight,400) var(--chrome)/1.3 var(--ui)}
 #desk #homeBackupReminder:not([hidden]){display:contents}
 #desk #homeBackupReminder button{color:var(--accent)}
-#desk .home-daily :is(a,button)>.ic{color:var(--muted)}
-#desk .home-daily :is(a,button)>span:first-of-type{flex:1 1 auto}
 #desk .resume-actions a{gap:5px}
 
 /* ---------- Chapters list (all sort orders, Weakest chapters included) ---------- */

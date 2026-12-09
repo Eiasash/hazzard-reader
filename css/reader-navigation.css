@@ -120,10 +120,6 @@ body #panel #notebookChapterList .nb-chapter-summary {display:flex;gap:10px;alig
 body #panel :is(#notebookChapterList,#notebookSearchResults) :is(.nb-highlight,.nb-place-row) > .nb-quote {
   position:relative;box-sizing:border-box;min-inline-size:0;padding-inline-start:1.3em;text-align:start;
 }
-body #panel :is(#notebookChapterList,#notebookSearchResults) :is(.nb-quote-text,.nb-history-quote) {
-  display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;
-  white-space:normal;overflow-wrap:normal;word-break:normal;hyphens:none;text-overflow:ellipsis;line-height:1.4;
-}
 body #panel [data-pane=notebook] :is(.nb-highlight,.nb-place-row) > .nb-quote::before {
   content:'';position:absolute;inset-inline-start:1px;inset-block-start:.8em;width:.65em;height:.65em;border-radius:50%;
   background:var(--quote-colour,var(--accent));border:1px solid var(--control);
@@ -308,7 +304,7 @@ body #mcqViewport .today-complete .practice-result-actions > :is(a,button) {
   margin:0;padding:8px 12px;border:1px solid var(--control);border-radius:8px;
   background:var(--surface);color:var(--accent);font:600 var(--type-label)/1.3 var(--ui);text-align:center;text-decoration:none;
 }
-body #mcqViewport .today-complete .practice-result-actions > :first-child {
+body #mcqViewport .today-complete .practice-result-actions > .primary {
   border-color:var(--primary-blue);background:var(--primary-blue);color:var(--primary-text);
 }
 body #reader #copy .reading-digest-heading:has(+ul:empty){display:none}

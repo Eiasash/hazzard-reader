@@ -33,11 +33,16 @@ window.HazzardSimulation = (() => {
   }
   function read(){const v=HazzardStorage.readProtected(KEY,empty);if(!valid(v))throw Error('Saved exam simulation is unreadable. Existing data has been kept.');return v;}
   const orderedResults=history=>Object.entries(history).sort((a,b)=>b[1].at-a[1].at);
+  // Older history keeps the score alone. A zero score does not prove that
+  // the paper was blank unless its original answers are still available.
+  const resultLabel=(r,session)=>r.correct===0&&session&&Object.keys(session.answers).length===0
+    ?'Not answered':'Score '+r.correct+' of '+r.total;
   function latestResult(){
-    const entry=orderedResults(read().history)[0];
+    const {history,session}=read();
+    const entry=orderedResults(history)[0];
     if(!entry)return null;
     const [id,r]=entry;
-    return {id,label:label(r.sitting),correct:r.correct,total:r.total};
+    return {id,label:label(r.sitting),status:resultLabel(r,session?.id===id?session:null)};
   }
   function merge(a,b){
     if(!a)return b;if(!b)return a;
@@ -272,7 +277,7 @@ window.HazzardSimulation = (() => {
       }catch(e){error=HazzardHealth.plain(e,'The exam simulation could not be opened. Reload the reader and try again.');host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page"><p role="alert">'+esc(error)+'</p><button data-sim="load">Try again</button></div>';}
     }
     const search=HazzardQuestionSearch.mount({host,allowAll:false,
-      getItems:async(_all,chapterQuery)=>{const s=read().session;if(!loaded||!s)throw Error('Start or resume a simulation to search its paper.');const byId=new Map(all.map(q=>[q.id,q])),members=chapterQuery?await HazzardPracticeDirectory.chapterIds(chapterQuery):null;return s.ids.map(id=>byId.get(id)).filter(q=>q&&(!members||String(q.chapter)===chapterQuery||members.has(q.id))).map(q=>({id:q.id,label:label(s.sitting)+' · Q'+q.examNumber,stem:q.q,text:[label(s.sitting),'Q'+q.examNumber,s.sitting,q.q,...q.o].join(' ')}));},
+      getItems:async(_all,chapterQuery)=>{const s=read().session;if(!loaded||!s)throw Error('Start or resume a simulation to search its paper.');const byId=new Map(all.map(q=>[q.id,q])),members=chapterQuery?await HazzardPracticeDirectory.chapterIds(chapterQuery):null;return s.ids.map(id=>byId.get(id)).filter(q=>q&&(!members||String(q.chapter)===chapterQuery||members.has(q.id))).map(q=>({id:q.id,kind:'past',t:s.sitting,examNumber:q.examNumber,stem:q.q,text:[label(s.sitting),'Q'+q.examNumber,s.sitting,q.q,...q.o].join(' ')}));},
       openQuestion:(id,leave)=>{const s=read().session,index=s?.ids.indexOf(id);if(index===undefined||index<0)return;edit(v=>{v.position=index;},true);setup=false;reviewing=s.status==='submitted';gridOpen=false;leave();history.replaceState({...history.state,hazzardSimulationSearch:s.status==='submitted'},'');render();host.scrollTop=0;}
     });
     function sittings(){
@@ -283,19 +288,19 @@ window.HazzardSimulation = (() => {
       const log=HazzardMCQ.rawValue(HazzardMCQ.LOG_KEY,HazzardMCQ.validLog,HazzardMCQ.emptyLog);
       for(const [id,events] of Object.entries(log.items))if(events.some(e=>e[4]==='answer'&&!e[5]))add(id);
       return [...new Set(all.filter(q=>q.kind==='past'&&sittingOK(q.t)).map(q=>q.t))].map(sitting=>{const ids=basicIds(sitting);return {sitting,count:all.filter(q=>(ids?ids.includes(q.id):q.t===sitting)&&answered.has(q.id)).length};}).sort((a,b)=>a.count-b.count||b.sitting.localeCompare(a.sitting));}
-    function historyHTML(v){const entries=orderedResults(v.history);return entries.length?'<details class="sim-history"><summary>Result history ('+entries.length+')</summary><ul>'+entries.map(([,r])=>'<li><strong>'+esc(label(r.sitting))+'</strong><br>'+esc(date(r.at))+' · '+r.correct+'/'+r.total+' · '+elapsed(r.timeMs)+'</li>').join('')+'</ul></details>':'';}
+    function historyHTML(v){const entries=orderedResults(v.history);return entries.length?'<details class="sim-history"><summary>Result history ('+entries.length+')</summary><ul>'+entries.map(([id,r])=>'<li><strong>'+esc(label(r.sitting))+'</strong><br>'+esc(date(r.at))+' · '+resultLabel(r,v.session?.id===id?v.session:null)+' · '+elapsed(r.timeMs)+'</li>').join('')+'</ul></details>':'';}
     function setupHTML(v){
       const latest=new Map();
-      for(const [,record] of orderedResults(v.history))if(!latest.has(record.sitting))latest.set(record.sitting,record);
+      for(const [id,record] of orderedResults(v.history))if(!latest.has(record.sitting))latest.set(record.sitting,{...record,status:resultLabel(record,v.session?.id===id?v.session:null)});
       const rows=sittings().sort((a,b)=>b.sitting.localeCompare(a.sitting)).map(({sitting})=>{
         const active=v.session?.sitting===sitting,score=latest.get(sitting);
-        const state=active&&v.session.status!=='submitted'?'In progress':score?'Done · '+score.correct+'/'+score.total:'Not started';
+        const state=active&&v.session.status!=='submitted'?'In progress':score?score.status:'Not answered';
         const name=esc(label(sitting));
         const button=active?'type="button" data-sim="resume"':score?'type="button" data-past-score="'+sitting+'"':'type="submit" name="sitting" value="'+sitting+'"';
         return '<button class="sitting-row" '+button+' '+(!active&&!score&&v.session&&v.session.status!=='submitted'?'disabled':'')+'>'+HazzardIcon('calendar')+'<strong>'+name+'</strong><small>'+state+'</small></button>'+
-          (score&&!active?'<div data-score-for="'+sitting+'" hidden><p>'+score.correct+' of '+score.total+' correct · '+esc(date(score.at))+'</p><button type="submit" name="sitting" value="'+sitting+'">Sit again</button></div>':'');
+           (score&&!active?'<div data-score-for="'+sitting+'" hidden><p>'+esc(date(score.at))+'</p><button type="submit" name="sitting" value="'+sitting+'">Sit again</button></div>':'');
       }).join('');
-      return '<form data-sim-start><p class="meta">Answers appear after submission.</p><details class="sim-duration"><summary>Time limit · '+duration+' minutes</summary><label>Minutes <input name="duration" type="number" min="1" max="1440" required value="'+duration+'"></label></details>'+rows+'</form>';
+      return '<form data-sim-start><details class="sim-duration"><summary>Time limit · '+duration+' minutes</summary><label>Minutes <input name="duration" type="number" min="1" max="1440" required value="'+duration+'"></label></details>'+rows+'</form>';
     }
     function appealHTML(s){const byId=new Map(all.map(q=>[q.id,q]));return Object.keys(BASIC_SITTINGS[s.sitting]?.acceptedOverrides||{}).map(id=>{const q=byId.get(id),note=appealNote(q,s.sitting);return note?'<p>Q'+q.examNumber+' · '+esc(note)+'</p>':'';}).join('');}
     function practiceIds(s){const list=questions(s,all);return s.ids.filter((id,i)=>s.flags.includes(id)||(scored(list[i],s.sitting)&&!scoreAccepted(list[i],s.sitting).includes(s.answers[id])));}
@@ -330,14 +335,16 @@ window.HazzardSimulation = (() => {
       return '<section class="sim-result-breakdown"><h2>Score by chapter</h2>'+first.map(render).join('')+
         (rest.length?'<details class="sim-all-chapters"><summary>Show all ('+rows.length+')</summary>'+rest.map(render).join('')+'</details>':'')+'</section>';
     }
-    function scoreHeading(r){
-      return '<h1 class="practice-sr-title">Past exam result</h1><h2>'+esc(label(r.sitting))+'</h2><p class="mcq-score-value">'+r.correct+' / '+r.total+'</p><p>'+Math.round(r.correct/r.total*100)+'% of scored questions correct</p>';
+    function scoreHeading(r,session){
+      const status=resultLabel(r,session);
+      return '<h1 class="practice-sr-title">Past exam result</h1><h2>'+esc(label(r.sitting))+'</h2><p class="mcq-score-value">'+status+'</p>'+
+        (status==='Not answered'?'':'<p>'+Math.round(r.correct/r.total*100)+'% of scored questions correct</p>');
     }
     function resultHTML(v){
       ensureRefs();
       const r=v.history[v.session.id],practice=practiceIds(v.session),unscored=v.session.ids.length-r.total;
       const allAccepted=unscored&&questions(v.session,all).filter(q=>!scored(q,r.sitting)).every(q=>q.o.every((_,i)=>scoreAccepted(q,r.sitting).includes(i)));
-      return '<section class="practice-result">'+scoreHeading(r)+(unscored?'<p>'+unscored+' '+(unscored===1?'question':'questions')+' not scored'+(allAccepted?' (all answers accepted after appeal)':'')+'.</p>':'')+'<p class="meta">Time used: '+elapsed(r.timeMs)+(r.automatic?' · Time expired; automatically submitted':'')+'</p>'+
+      return '<section class="practice-result">'+scoreHeading(r,v.session)+(unscored?'<p>'+unscored+' '+(unscored===1?'question':'questions')+' not scored'+(allAccepted?' (all answers accepted after appeal)':'')+'.</p>':'')+'<p class="meta">Time used: '+elapsed(r.timeMs)+(r.automatic?' · Time expired; automatically submitted':'')+'</p>'+
         (appealHTML(v.session)?'<p class="meta">The exam score follows the Basic-track appeal key. Review scheduling follows the question bank key.</p>':'')+
         '<div class="practice-result-actions"><button class="primary" data-sim="review">Review answers ('+v.session.ids.length+')</button><button data-sim="practice-missed" '+(!practice.length?'disabled':'')+'>Practice missed, unanswered or flagged ('+practice.length+')</button><button data-sim="setup">Choose another exam</button></div></section>'+chapterResults(v.session)+appealHTML(v.session)+historyHTML(v);
     }

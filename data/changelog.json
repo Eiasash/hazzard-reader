@@ -2,6 +2,11 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v585",
+      "date": "2026-12-09",
+      "changes": ["Simpler study screens, questions grouped by exam, and source labels for Notebook saves."]
+    },
+    {
       "version": "v584",
       "date": "2026-12-09",
       "changes": [

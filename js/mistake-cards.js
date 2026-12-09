@@ -33,12 +33,6 @@ window.HazzardMistakeCards = (() => {
     return '?chapter=bank&session=' + ids.map(encodeURIComponent).join(',') + '&retry=1';
   }
 
-  function chapterGroupLabel(chapter, chapterTitle) {
-    return /^\d+$/.test(String(chapter || ''))
-      ? 'Chapter ' + chapter + ' · ' + chapterTitle
-      : String(chapterTitle || chapter || '');
-  }
-
   function load() {
     if (promise) return promise;
     const aliasesReady = window.HazzardMCQ?.loadAliases
@@ -83,22 +77,18 @@ window.HazzardMistakeCards = (() => {
     return data.byQuestionId.get(normId(qid)) || data.byQuestionId.get(qid) || null;
   }
 
-  async function renderList(host,{limit=5,icon=''}={}){
-    if(!host)return;
-    host.innerHTML='<p role="status">Loading weak concepts…</p>';
-    try{
+  async function weakSpots(){
       const [data,catalog]=await Promise.all([load(),HazzardStudyHome.catalog()]);
-      if(!host.isConnected)return;
       const byId=new Map(catalog.map(q=>[normId(q.id),q])),answers=HazzardMCQ.readStore().answers;
+      if(Object.values(answers).filter(a=>a.checked).length<20)return [];
       const concepts=new Map();
       for(const card of data.cards){
         const key=card.lang+'|'+card.title.normalize('NFKC').trim().replace(/\s+/g,' ').toLocaleLowerCase();
         let group=concepts.get(key);
         if(!group){
-          group={title:card.title,cards:new Map(),questions:new Map(),tried:0,count:0};
+          group={title:card.title,card,questions:new Set(),tried:0,count:0};
           concepts.set(key,group);
         }
-        group.cards.set(card.id,card);
         for(const item of card.questions){
           const id=normId(item.id),q=byId.get(id);
           if(group.questions.has(id)||!q||q.retired||HazzardMCQ.bad(id)||HazzardMCQ.excluded(id))continue;
@@ -106,14 +96,41 @@ window.HazzardMistakeCards = (() => {
           const missed=answer?.checked&&!q.accepted.includes(answer.selected);
           if(answer?.checked)group.tried++;
           if(missed)group.count++;
-          group.questions.set(id,{label:item.label||HazzardMCQ.sourceLabel(q),missed});
+          group.questions.add(id);
         }
       }
-      const rows=[...concepts.values()].filter(g=>g.count).sort((a,b)=>b.count/b.tried-a.count/a.tried||b.count-a.count||a.title.localeCompare(b.title));
-      if(!rows.length||Object.values(answers).filter(a=>a.checked).length<20){host.hidden=true;return;}
-      host.innerHTML='<h2>'+(icon?HazzardIcon(icon):'')+'Weak spots</h2><ul class="weak-card-list">'+rows.slice(0,limit).map(g=>'<li><a href="?chapter=bank&amp;concept='+encodeURIComponent(g.cards.keys().next().value)+'"><bdi>'+escape(g.title)+'</bdi> <small>'+g.count+' missed</small></a></li>').join('')+'</ul>';
-      host.hidden=false;
-    }catch{if(host.isConnected)host.innerHTML='<p role="alert">Weak concepts unavailable.</p>';}
+      return [...concepts.values()].filter(g=>g.count).sort((a,b)=>b.count/b.tried-a.count/a.tried||b.count-a.count||a.title.localeCompare(b.title));
+  }
+
+  async function renderList(host){
+    const heading='<h2>Weak spots</h2>';
+    host.innerHTML=heading+'<p role="status">Loading…</p>';
+    try{
+      const rows=await weakSpots();
+      if(!host.isConnected)return;
+      host.innerHTML=heading+(rows.length?'<ul class="weak-card-list">'+rows.map(({card,title,count})=>{
+        const words=title.trim().split(/\s+/);
+        const name=words.slice(0,6).join(' ')+(words.length>6?'…':'');
+        return '<li><a href="?chapter=bank&amp;concept='+encodeURIComponent(card.id)+'"><bdi>'+escape(name)+'</bdi><small>'+count+' missed</small><span>Open</span></a></li>';
+      }).join('')+'</ul>':'<p class="meta">No weak spots yet.</p>');
+    }catch{if(host.isConnected)host.innerHTML=heading+'<p role="alert">Weak spots unavailable.</p>';}
+  }
+
+  function sourceLinks(passages){
+    const groups=new Map(),links=[];
+    for(const passage of passages){
+      const url=new URL(ensureExamBack(passage.href),location.href);
+      const chapter=url.searchParams.get('chapter'),page=/^#p(\d+)$/.exec(url.hash);
+      if(page&&/^\d+$/.test(chapter)){
+        if(!groups.has(chapter))groups.set(chapter,new Map());
+        groups.get(chapter).set(Number(page[1]),url.href);
+      }else{
+        links.push('<a data-card-passage href="'+escape(url.href)+'">'+escape(passage.label)+'</a>');
+      }
+    }
+    return [...groups].map(([chapter,pages])=>'Hazzard Ch. '+chapter+' · '+(pages.size===1?'p. ':'pp. ')+
+      [...pages].sort(([a],[b])=>a-b).map(([page,href])=>'<a data-card-passage href="'+escape(href)+'">'+page+'</a>').join(', ')
+    ).concat(links).map(link=>'<li>'+link+'</li>').join('');
   }
 
   function renderCardInto(host, data, cardId) {
@@ -127,8 +144,6 @@ window.HazzardMistakeCards = (() => {
     const isHe = card.lang === 'he';
     const dir = isHe ? 'rtl' : 'ltr';
     const lang = isHe ? 'he' : 'en';
-    const ruleLabel = isHe ? 'הכלל המכריע' : 'Deciding rule';
-    const trapLabel = isHe ? 'המלכודת' : 'The trap';
     const redoHref = redoHrefFor(card);
 
     let ruleBody = '';
@@ -145,11 +160,7 @@ window.HazzardMistakeCards = (() => {
       ruleBody = '<ul>' + items.map(item => '<li>' + escape(item) + '</li>').join('') + '</ul>';
     }
 
-    const passages = Array.isArray(card.passages) && card.passages.length
-      ? '<p class="mistake-foot-passages">' + card.passages.map(p =>
-          '<a class="mistake-passage-link" data-card-passage href="' + escape(ensureExamBack(p.href)) + '">' + escape(p.label) + '</a>'
-        ).join(' · ') + '</p>'
-      : '';
+    const passages = sourceLinks(card.passages || []);
 
     const questions = Array.isArray(card.questions) && card.questions.length
       ? '<p class="mistake-foot-questions" dir="ltr">' + card.questions.map(q =>
@@ -158,28 +169,36 @@ window.HazzardMistakeCards = (() => {
       : '';
 
     const redoRow = redoHref
-      ? '<p class="mistake-redo-row" dir="ltr"><a class="mistake-redo-link" href="' + escape(redoHref) + '">Practise these</a></p>'
+      ? '<a class="mistake-redo-link primary" href="' + escape(redoHref) + '">Practise '+questionCountLabel(card.questions.length)+'</a>'
       : '';
 
     host.innerHTML = '<div class="weak-concepts-page">' +
       '<article class="mistake-card" dir="' + dir + '" lang="' + lang + '">' +
-        '<h1 class="mistake-title">' + escape(card.title) + '</h1>' +
+        '<header class="mistake-heading"><h1 class="mistake-title">' + escape(card.title) + '</h1></header>' +
         '<p class="mistake-concept">' + escape(card.concept) + '</p>' +
         '<section class="mistake-rule">' +
-          '<h2 class="mistake-label">' + escape(ruleLabel) + '</h2>' +
           ruleBody +
         '</section>' +
         '<section class="mistake-trap">' +
-          '<h2 class="mistake-label">' + escape(trapLabel) + '</h2>' +
-          '<p>' + escape(card.trap) + '</p>' +
+          '<p><bdi lang="en">Trap:</bdi> ' + escape(card.trap) + '</p>' +
         '</section>' +
-        (passages || questions || redoRow
-          ? '<footer class="mistake-foot">' + passages + questions + redoRow + '</footer>'
-          : '') +
+        '<footer class="mistake-foot" dir="ltr">'+redoRow+(passages||questions?'<details class="mistake-sources"><summary>Sources</summary>'+
+          (passages?'<ul>'+passages+'</ul>':'')+questions+'</details>':'')+'</footer>'+
       '</article>' +
     '</div>';
     const rule = host.querySelector('.mistake-rule');
-    window.HazzardTables?.mount(rule, card.chapter, {chapter:'bank', concept:card.id}, card.title + ' · ' + ruleLabel);
+    // Keep the existing table ID, title and saved destinations. Use a separate
+    // invisible hit target so the table remains readable as a table.
+    const savedTitle=card.title+' · '+(isHe?'הכלל המכריע':'Deciding rule');
+    window.HazzardTables?.mount(rule,card.chapter,{chapter:'bank',concept:card.id},savedTitle);
+    const bookmark=rule.querySelector('.table-bookmark'),open=rule.querySelector('.open-table');
+    if(bookmark)host.querySelector('.mistake-heading').append(bookmark);
+    if(open){
+      open.textContent='';
+      open.setAttribute('aria-label','Open '+card.title+' table');
+      rule.append(open);
+      rule.querySelector('.table-actions')?.remove();
+    }
   }
 
   function renderCard(host, cardId) {
@@ -194,56 +213,5 @@ window.HazzardMistakeCards = (() => {
     });
   }
 
-  async function topForMisses(missedIds, catalogItems) {
-    const missedSet = new Set();
-    for (const id of (missedIds || [])) {
-      if (id) missedSet.add(normId(id));
-    }
-    if (!missedSet.size) return null;
-    const data = await load();
-    const cards = data.cards || [];
-    if (!cards.length) return null;
-
-    let bestCard = null;
-    let bestHits = 0;
-    for (const card of cards) {
-      const qs = card.questions || [];
-      let hits = 0;
-      for (const q of qs) {
-        if (q?.id && missedSet.has(normId(q.id))) hits++;
-      }
-      if (hits > 0 && (
-        hits > bestHits ||
-        (hits === bestHits && qs.length > (bestCard?.questions?.length || 0))
-      )) {
-        bestCard = card;
-        bestHits = hits;
-      }
-    }
-    if (bestCard) return { card: bestCard, hits: bestHits };
-
-    const byId = new Map();
-    for (const item of (catalogItems || [])) {
-      if (item?.id) byId.set(normId(item.id), item);
-    }
-    const chapterMisses = new Map();
-    for (const id of missedSet) {
-      const q = byId.get(id);
-      if (q?.chapter == null || q.chapter === '') continue;
-      const ch = String(q.chapter);
-      chapterMisses.set(ch, (chapterMisses.get(ch) || 0) + 1);
-    }
-    if (!chapterMisses.size) return null;
-
-    const rankedChapters = [...chapterMisses.entries()].sort((a, b) => b[1] - a[1]);
-    for (const [ch] of rankedChapters) {
-      const matching = cards
-        .filter(c => String(c.chapter) === ch)
-        .sort((a, b) => (b.questions?.length || 0) - (a.questions?.length || 0));
-      if (matching.length) return { card: matching[0], hits: 0 };
-    }
-    return null;
-  }
-
-  return { load, forQuestion, cachedForQuestion, renderList, renderCard, topForMisses };
+  return { load, forQuestion, cachedForQuestion, weakSpots, renderList, renderCard };
 })();
