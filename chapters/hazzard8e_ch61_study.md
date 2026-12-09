@@ -2,7 +2,7 @@
 
 # Parkinson Disease and Related Disorders
 
-First establish whether the motor syndrome is **parkinsonism** with bradykinesia at its core. Asymmetry, rest tremor, and a clear levodopa response support idiopathic Parkinson disease over mimics. Subsequent care balances dopaminergic timing, nonmotor complications, rehabilitation, and goals of care.
+First confirm **parkinsonism** with bradykinesia at its core; asymmetry, rest tremor, and clear levodopa response favor idiopathic Parkinson disease over mimics. Care balances dopaminergic timing, nonmotor complications, and gait rehabilitation.
 
 ## Definition, epidemiology, and causes
 
@@ -392,60 +392,33 @@ Because medical comorbidity severity drives disability and death, coordinate pri
 
 ## Book quirks
 
-- Key Clinical Point 1 prints 'PD is he most common' instead of 'the most common' (p. 935).
-- Key Clinical Point 4 says atypical parkinsonisms generally do not respond to dopaminergic drugs, whereas the text notes many with MSA and DLB gain milder benefit (p. 935).
-- The text prints pesticides as containing MPTP ('1-methyl-4-phenyl-1,2,3,6-tetrahydropyradine'), whereas MPTP is an illicit-drug by-product unrelated to sporadic PD (p. 937).
-- Table 61-2 lists VPS35 twice, lists PARK10 twice, and prints FBXO7 with a digit zero as 'FBX07' (p. 937).
-- The chapter spells alpha-synuclein as 'alpha-synculein' in one passage on the same page where it uses the standard spelling (p. 938).
-- The basal ganglia schematic describes the direct pathway to GPi and SNpr as excitatory to thalamocortical output, whereas those output nuclei inhibit the thalamus (p. 938).
-- Table 61-4 prints rapid eye movement sleep behavior disorder as a supportive feature for DLB, whereas the text lists it among the four core 2017 criteria (p. 941).
-- Table 61-5 lists 'selegiline' twice among monoamine oxidase type B inhibitors (p. 943).
-- The text describes tolcapone as withdrawn from the market for hepatotoxicity, whereas it remains available under restricted liver-enzyme monitoring (p. 944).
-- The psychosis text prints pimavanserin at 17 mg once or twice daily and omits it from Table 61-7, whereas the approved regimen is 34 mg once daily (p. 946).
-- Table 61-7 lists trihexyphenidyl and benztropine for tremor without restriction, whereas the text warns to avoid antimuscarinics after age 70 (p. 947).
-- The antidepressant section misprints mirtazapine as an SNRI instead of a central presynaptic alpha-2 antagonist, and prints 'neuroleptic mediations' for 'medications' (p. 947).
-- The constipation section misprints polyethylene glycol as 'polypropylene glycol' (p. 948).
-- The surgical section describes focused ultrasound as delivering 'radiofrequency ablation to the STN' without anesthesia, whereas it uses MRI-guided ultrasound thermal ablation with local frame anesthesia (p. 949).
+- Key Clinical Point 4 says atypical parkinsonisms generally do not respond to dopaminergic drugs, whereas the text notes milder benefit in many MSA and DLB cases (p. 935).
+- Table 61-4 prints RBD as supportive for DLB, whereas text lists it among the 4 core 2017 criteria (p. 941).
+- Table 61-7 lists trihexyphenidyl/benztropine for tremor without age restriction, whereas text warns to avoid antimuscarinics >70 years (p. 947); pimavanserin is printed as 17 mg once/twice daily vs approved 34 mg daily (p. 946).
 
 ## Key numbers
 
 ### What the exam asked
 
-- **2026, 2024, 2023:** Asymmetric rest tremor (lessened by action) favors Parkinson disease (PD); bradykinesia is mandatory across criteria (United Kingdom Brain Bank includes postural instability), and bradykinesia plus limb rigidity respond best to levodopa while axial features resist.
-- **2026:** Severe early dysautonomia and cerebellar ataxia with spared cognition favor multiple system atrophy (MSA); treat wearing-off via shorter levodopa intervals or catechol-*O*-methyltransferase (COMT) inhibitors.
-- **2026, 2024, 2021:** For dopaminergic hallucinations, rule out delirium, lower dopaminergic load first, then use low-dose quetiapine (avoid other antipsychotics); lowering dopaminergic drugs does not treat PD depression.
-- **2025, 2021:** Dopamine transporter single-photon emission computed tomography (DaT SPECT) distinguishes essential tremor (beta-blocker responsive) from PD, not atypical mimics; deep brain stimulation (DBS) treats refractory tremor or fluctuations when cognition is intact.
-- **2025, 2024, 2022:** Dopamine agonists cause impulse control disorders and sudden sleep attacks, whereas levodopa causes more fluctuations; lower each levodopa dose (or use intestinal infusion) for peak-dose dyskinesias.
-- **2024, 2022, 2021:** Manganese and contact-sport head trauma associate with higher risk; constipation is an early nonmotor feature, melatonin helps rapid eye movement (REM) sleep behavior disorder (RBD), and wide-based foot-watching gait signals sensory neuropathy.
+- **2026, 2024, 2023:** Asymmetric rest tremor (lessened by action) favors PD; bradykinesia is mandatory (UK Brain Bank includes postural instability); bradykinesia and limb rigidity respond best to levodopa while axial signs resist.
+- **2026:** Severe early dysautonomia + cerebellar ataxia with spared cognition favors MSA; treat wearing-off with shorter levodopa intervals or COMT inhibitors.
+- **2026, 2024, 2021:** For PD hallucinations: rule out delirium, lower dopaminergic load first, then bedtime quetiapine (avoid other antipsychotics); lowering dopamine does NOT treat PD depression.
+- **2025, 2024, 2022, 2021:** DaT SPECT separates essential tremor (beta-blocker responsive) from PD, NOT atypical mimics; DBS treats refractory tremor/fluctuations only with intact cognition. Dopamine agonists cause ICDs and sleep attacks; levodopa causes fluctuations (shrink each dose for peak-dose dyskinesia); melatonin helps RBD; wide-based foot-watching gait = sensory neuropathy.
 
-### Numbers and clinical thresholds
+### Must-know thresholds
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Initial levodopa age | Levodopa safer than dopamine agonists at >70 years | [p. 944](?chapter=61#p944) · 2024 |
-| Levodopa wearing-off | Adequate dose lasts <6 hours | [p. 944](?chapter=61#p944) · 2026 |
-| Levodopa fluctuations | >50% develop wearing-off or dyskinesias after 5 years | [p. 943](?chapter=61#p943) · 2025 |
+| Initial levodopa & antimuscarinics | Prefer levodopa and avoid antimuscarinics (trihexyphenidyl/benztropine) at >70 yr | [p. 944](?chapter=61#p944), [p. 947](?chapter=61#p947) · 2024 |
+| Wearing-off & fluctuations | Wearing-off: adequate dose <6 h; >50% develop fluctuations/dyskinesias after 5 yr | [p. 943](?chapter=61#p943), [p. 944](?chapter=61#p944) · 2026, 2025 |
 | Antiparkinsonian taper | Stepwise 3-day taper (avoids neuroleptic-malignant-like syndrome) | [p. 946](?chapter=61#p946) · 2026 |
-| PDD vs DLB (1-year rule) | Dementia before or ≤1 year of motor onset = DLB; >1 year after = PDD | [p. 939](?chapter=61#p939) · 2026 |
-| Early freezing / falls | Freezing within 3 years excludes PD; year-1 falls favor PSP | [p. 941](?chapter=61#p941) · 2026 |
+| PDD vs DLB (1-year rule) | Dementia before or ≤1 yr of motor onset = DLB; >1 yr after = PDD (~50% by 10 yr) | [p. 939](?chapter=61#p939), [p. 942](?chapter=61#p942) · 2026 |
+| Early freezing / falls | Freezing ≤3 yr excludes PD; year-1 falls favor PSP; atypical mimics ~5%–10% of PD | [p. 938](?chapter=61#p938), [p. 941](?chapter=61#p941) · 2026, 2024 |
 | MDS established PD | Bradykinesia, no exclusions, ≥2 of 4 supportive criteria | [p. 940](?chapter=61#p940) · 2024, 2023 |
-| Atypical parkinsonism rate | Roughly 5%–10% of PD (PSP, MSA, CBS); DLB more common | [p. 938](?chapter=61#p938) · 2024 |
-| Duodenal infusion / DBS | ≥6 levodopa doses/day with erratic gastric emptying | [p. 945](?chapter=61#p945) · 2022 |
-| Quetiapine (PD psychosis) | Start 25 mg at bedtime (if dose reduction fails) | [p. 946](?chapter=61#p946) · 2021 |
-| PD prevalence & sex | >1% (about 1%–2%) at >60 years; 100–200/100,000 overall; ~1.5× men | [p. 935](?chapter=61#p935), [p. 936](?chapter=61#p936) |
-| PD incidence | 4.5–19/100,000 person-years overall; 27.2–107.2 at >60 years | [p. 936](?chapter=61#p936) |
-| Autopsy & incidental Lewy bodies | 10%–20% misdiagnosed in life; ~20% asymptomatic elders have midbrain Lewy bodies | [p. 936](?chapter=61#p936) |
-| Sporadic vs genetic PD | >90% sporadic; 20 *PARK* loci | [p. 937](?chapter=61#p937) |
-| Nigral terminal loss | >60%–80% putamen loss at motor onset (aging: 0.5%–1%/year after decade 3) | [p. 938](?chapter=61#p938) |
-| Braak staging (6 stages) | 1–2: medulla/olfactory (premotor); 3: nigra (motor); 5–6: cortex (dementia) | [p. 939](?chapter=61#p939) |
-| Probable DLB (2017) | Dementia + ≥2 of 4 core features, or 1 core + 1 biomarker | [p. 942](?chapter=61#p942) |
-| Early nonmotor & PDD | ≥3 unexplained nonmotor symptoms prompt workup; ~50% PDD by 10 years | [p. 942](?chapter=61#p942) |
-| MSA disability course | Median onset 6th decade; mean ~5 years to severe disability | [p. 942](?chapter=61#p942) |
-| Wearing-off adjuncts | Entacapone 200 mg/dose; opicapone daily; Rytary every 2–4 hours; inhaled levodopa may act in 10–30 min | [p. 944](?chapter=61#p944), [p. 945](?chapter=61#p945) |
-| Dyskinesia drugs | Amantadine 100 mg up to 200 mg twice daily (antidyskinetic 300–400 mg/day); buspirone ≤20 mg/day may help | [p. 944](?chapter=61#p944), [p. 946](?chapter=61#p946) |
-| Clozapine agranulocytosis | ~1%–2% risk; weekly blood counts required | [p. 946](?chapter=61#p946) |
-| Antimuscarinic age limit | Avoid trihexyphenidyl and benztropine at >70 years | [p. 947](?chapter=61#p947) |
-| RBD & restless legs | Clonazepam 0.5–2 mg at bedtime (melatonin may precede/combine); RLS and periodic leg movements ~2× in PD | [p. 947](?chapter=61#p947), [p. 948](?chapter=61#p948) |
+| Duodenal infusion / DBS | Consider when ≥6 levodopa doses/day fail | [p. 945](?chapter=61#p945) · 2022 |
+| Psychosis & clozapine | Start quetiapine 25 mg QHS (after dose cut); clozapine ~1%–2% agranulocytosis (weekly CBC) | [p. 946](?chapter=61#p946) · 2021 |
+| Nigral loss & Braak | >60%–80% putamen loss at motor onset; Braak 1–2 premotor, 3 nigra, 5–6 cortex; >90% sporadic | [p. 937](?chapter=61#p937), [p. 938](?chapter=61#p938), [p. 939](?chapter=61#p939) |
+| Wearing-off & dyskinesia drugs | Entacapone 200 mg/dose; amantadine 100–200 mg BID (300–400 mg/d antidyskinetic); RBD clonazepam 0.5–2 mg QHS or melatonin | [p. 944](?chapter=61#p944), [p. 947](?chapter=61#p947) |
 
 <p class="section-sources">Sources: <a href="?chapter=61#p935">Hazzard pp. 935–950</a>, <a href="?chapter=64#p999">Chapter 64, p. 999</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-704a1bc1d1352115cfd1c494,mcq-c422e711b9b76e815a130a7a,mcq-5aff8ef3237b31ebc14818a4,mcq-fe0fe26539d3780822b8f018,mcq-584a3091801f4b8f87c4f086,mcq-7c399ddd1ed048f9ccb52dbf,mcq-592ed9671a2804086a3079b9,mcq-7a90308e12b3ad9cc1b6f81a,mcq-8967c8cfe2bde76fda19ff30,mcq-dac49a0a832949e5496bfde8,mcq-16cdb9d2de9f736383dda397,mcq-5461c18463aace56c08459fe,mcq-c52415f4d7c73e695361110a,mcq-639704ca0a2e07b231f57fca,mcq-d1250479506c48ee2bf3b920,mcq-991b3e62e78d2629cd03bad6,mcq-a107f1d68006598cfe6fe356,mcq-66ccc4806be30db38956eb5f,mcq-13fabc9f0d6f8fd34d20852e,mcq-3ed537d091c4ac13b638e895,mcq-229f23d07885f884509c55bc,mcq-fb38ffdddc5df94e127de7f1,mcq-c1a3dda929d99ddfdddc6b5c,mcq-7a1406b4b7eebfa0139f33f4,mcq-b722617aa8858adb7209c45d,mcq-5fc8a91de7d78511b9bbba72">Asked 26x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>
@@ -454,15 +427,11 @@ Because medical comorbidity severity drives disability and death, coordinate pri
 
 <div dir="rtl" lang="he">
 
-<p><strong>פרקינסון וגמלת סיעוד בבית.</strong> רעד או ברדיקינזיה אינם כשלעצמם מדד לתלות. אצל אדם עם פרקינסון בודקים, למשל, אם הוא זקוק לאדם אחר כדי ללכת בתוך הבית, להתלבש, להתרחץ, לאכול או לטפל בהפרשות. אפשר לעמוד בתנאי התפקודי גם כשנדרשת השגחה צמודה עקב סכנת חיים מיידית או סכנת פגיעה באדם עצמו או בזולת. הזכאות תלויה גם בגיל הפרישה ובתושבות, בהכנסות, במסגרת המגורים ובכללים בדבר גמלאות אחרות.</p>
+<p><strong>גמלת סיעוד ותנודות מוטוריות:</strong> רעד או ברדיקינזיה אינם מזכים כשלעצמם — נבדקת תלות באדם אחר ב־ADL או צורך בהשגחה צמודה עקב סכנה מיידית. בתנודות מוטוריות (on/off) תעדו שעות ופעולות שבהן נדרשת עזרה וצרפו רשימת תרופות עדכנית; בבדיקה ביתית עם ירידה קוגניטיבית נדרשת נוכחות בן משפחה או אפוטרופוס.</p>
 
-<p><strong>מה לתעד כאשר התפקוד משתנה לאורך היום.</strong> אם המטופל הולך בכוחות עצמו לאחר נטילת לבודופה אך זקוק לליווי או לעזרה פיזית לפני המנה הבאה, חשוב לתאר באילו שעות ובאילו פעולות נדרשת העזרה. זו דרך ליישם את הערכת התפקוד במחלה עם תנודות מוטוריות. הביטוח הלאומי מבקש מסמכים רפואיים ותפקודיים עדכניים, ובכללם מידע על הטיפול התרופתי. המעריך רשאי להשלים פרטים בטלפון או בביקור בית, ובבדיקה ביתית של אדם עם ירידה קוגניטיבית נדרשת נוכחות בן משפחה או אפוטרופוס.</p>
+<p><strong>שיקום גריאטרי (חוזר 4/2009):</strong> משווים למצב שלפני האירוע החריף; קופת החולים אחראית לשיקום (בית/מכון/יום/אשפוז). אשפוז שיקומי מיועד כשנדרשת השגחה רפואית־סיעודית ממושכת או כשאין מענה מתאים בקהילה, וההמלצה נרשמת במכתב השחרור.</p>
 
-<p><strong>הערכה שיקומית לאחר אשפוז.</strong> אם אדם עם פרקינסון הלך לפני מחלה חריפה וכעת זקוק לעזרה בקימה ובהעברות, יש להשוות את תפקודו הנוכחי לתפקוד שקדם לאירוע. מגבלה קודמת מאפשרת שיקום אם הרופא מעריך שאפשר לשוב לתפקוד הקודם או להשיג שיפור משמעותי. בירידה קוגניטיבית בודקים אם שיתוף הפעולה מאפשר טיפול. מומחה בגריאטריה או בשיקום קובע את ההמלצה ואת היעדים בהתייעצות רב־מקצועית.</p>
-
-<p><strong>בחירת מסגרת השיקום.</strong> קופת החולים אחראית לשיקום, ולפי הצורך והתנאים בבית ניתן לשקול שיקום בבית, במכון, בשיקום יום או באשפוז. אצל מטופל שנמצא מתאים לשיקום, צורך בהשגחה רפואית וסיעודית ממושכת או היעדר אפשרות לטיפול מתאים בבית ובקהילה הם התוויות לשיקום באשפוז. לאחר אשפוז בבית חולים ההמלצה צריכה להופיע במכתב השחרור.</p>
-
-<p class="section-sources">מקורות: <a href="https://www.btl.gov.il/benefits/Long_Term_Care/Pages/zakaut.aspx">הביטוח הלאומי — תנאי הזכאות לגמלת סיעוד (תנאים 1–5)</a>; <a href="https://www.btl.gov.il/benefits/Long_Term_Care/Pages/adltest.aspx">הביטוח הלאומי — בדיקת יכולת תפקוד (מסלול המעריך המוסמך)</a>; <a href="https://www.gov.il/BlobFolder/policy/mr04-2009/he/files_circulars_mr_mr04_2009.pdf">משרד הבריאות — חוזר מינהל רפואה 4/2009 (סעיפים 4.1, 5.1.4, 5.2, 6.1–6.4, 7 ו־10.1)</a>; <a href="https://me.health.gov.il/older-adult/keep-me-healthy/rehabilitation/geriatric-rehabilitation/">משרד הבריאות — שיקום גריאטרי</a>; <a href="?chapter=61#p944">Hazzard עמ׳ 944–945</a>.</p>
+<p class="section-sources">מקורות: <a href="https://www.btl.gov.il/benefits/Long_Term_Care/Pages/zakaut.aspx">הביטוח הלאומי — גמלת סיעוד</a>; <a href="https://www.btl.gov.il/benefits/Long_Term_Care/Pages/adltest.aspx">בדיקת יכולת תפקוד</a>; <a href="https://www.gov.il/BlobFolder/policy/mr04-2009/he/files_circulars_mr_mr04_2009.pdf">חוזר מינהל רפואה 4/2009</a>; <a href="?chapter=61#p944">Hazzard עמ׳ 944–945</a>.</p>
 
 </div>
 
@@ -568,11 +537,6 @@ After age 60, <strong>prevalence reaches 1%–2%</strong> (incidence 27.2–107.
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
 <tbody>
 <tr><td>Monogenic vs sporadic PD</td><td><strong>Over 90%</strong> are sporadic (p. 938)</td><td>Monogenic disease causes <strong>up to 15%</strong> (Ham's p. 585)</td></tr>
-<tr><td>LRRK2 and GBA1 mutations</td><td>Not specified</td><td><strong>LRRK2</strong>: <strong>40%</strong> North African, <strong>10%–15%</strong> Ashkenazi; <strong>GBA1</strong>: at least <strong>5%</strong> overall (up to <strong>20%</strong> Ashkenazi), predicting dementia and dysautonomia (Ham's p. 585)</td></tr>
-<tr><td>PD vs essential tremor</td><td>Not specified</td><td>Parkinson tremor: <strong>4 to 6 Hz</strong>, <strong>re-emerges</strong> with posture; essential tremor: <strong>6–10 Hz</strong> (about <strong>50%</strong> familial) (Ham's p. 585–590)</td></tr>
-<tr><td>Multiple system atrophy</td><td>Not specified</td><td><strong>2022</strong> criteria require core dysautonomia; most need <strong>wheelchair within 5 years</strong>, dying within <strong>10 years</strong> (Ham's p. 586)</td></tr>
-<tr><td>Carbidopa-levodopa dosing and diet</td><td>Not specified</td><td>Give <strong>at least 25 mg carbidopa per 100 mg levodopa</strong> (prevents nausea); avoid <strong>protein, calcium, or iron</strong> (Ham's p. 587)</td></tr>
-<tr><td>MAO-B inhibitor interactions</td><td>Not specified</td><td>Monoamine oxidase B inhibitors carry serotonin syndrome risk; <strong>rasagiline cannot combine with dextromethorphan</strong> (Ham's p. 587)</td></tr>
 </tbody>
 </table>
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>PD initial therapy stop rates (%) (From Ham's 8e, p. 587)</strong></p>

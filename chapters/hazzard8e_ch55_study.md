@@ -708,11 +708,6 @@ In sarcopenia, training at **60% to 80% of one-repetition maximum (1RM)**, 2 to 
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
 <tbody>
-<tr><td>FASI functional scoring</td><td>Not specified</td><td><strong>Functional Assessment Standardized Items (FASI)</strong> scores <strong>seven self-care</strong> and <strong>six mobility</strong> items <strong>1</strong> (dependent) to <strong>6</strong> (independent), total <strong>13–78</strong> (Ham's p. 138)</td></tr>
-<tr><td>Hip fracture precautions</td><td>Not specified</td><td><strong>Femoral neck</strong> usually needs arthroplasty (hip dislocation precautions); <strong>intertrochanteric</strong> fixed with nail and screw leaves capsule intact without precautions (Ham's p. 140–141)</td></tr>
-<tr><td>Posterior hip precautions</td><td>Not specified</td><td>Last about <strong>4–6 weeks</strong>; use <strong>triangular abduction pillow</strong>, elevated toilet seat, and hip kit (<strong>sock aid, reacher, dressing hook</strong>) (Ham's p. 141)</td></tr>
-<tr><td>Pre-therapy analgesia</td><td>Not specified</td><td>Schedule an analgesic about <strong>30 minutes before therapy</strong>, avoiding oversedation and delirium (Ham's p. 141)</td></tr>
-<tr><td>Poststroke blood pressure</td><td>Not specified</td><td>Systolic blood pressure <strong>&gt;200 mmHg</strong> may prevent therapy; cautious lowering allows rehabilitation (Ham's p. 142)</td></tr>
 <tr><td>Poststroke depression prevalence</td><td><strong>15% to 70%</strong> (p. 831)</td><td><strong>Up to one-third</strong> of patients (Ham's p. 142)</td></tr>
 </tbody>
 </table>

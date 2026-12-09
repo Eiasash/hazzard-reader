@@ -368,18 +368,3 @@ In Israel, end-of-life decisions follow the **Dying Patient Law (2005)**. The la
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
-<h3 id="hams-ch14">Ham's chapter 14: Palliative Care</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Specialist referral triggers</td><td>Not specified</td><td>Beyond refractory symptoms, refer for difficult decision-making, <strong>team moral distress or burnout</strong>, family conflict, maladaptive coping, severe psychiatric illness, limited supports, <strong>death anxiety</strong>, <strong>spiritual distress</strong>, or lack of trust (Ham's p. 125)</td></tr>
-<tr><td>Inpatient hospice care</td><td>Not specified</td><td>When comfort fails at home, hospice offers <strong>general inpatient (GIP)</strong> care in a hospital, nursing facility, or inpatient hospice with <strong>intravenous medications and continuous nursing</strong>, plus medications, oxygen, and hospital beds (Ham's p. 134)</td></tr>
-<tr><td>Recommending hospice</td><td>Not specified</td><td>Link to needs and values the patient voiced, ask what they have heard about it, and clarify it is not only for final days (Ham's p. 134)</td></tr>
-<tr><td>Hospice transition checklist</td><td>Not specified</td><td>Stop routine labs, vitals, weights, non-comfort tests, and <strong>life-prolonging or preventive</strong> drugs; start <strong>as-needed (prn) crisis medications</strong> anticipating <strong>loss of the oral route</strong>; arrange equipment, spiritual care, and bereavement support (Ham's p. 134)</td></tr>
-</tbody>
-</table>
-</div>

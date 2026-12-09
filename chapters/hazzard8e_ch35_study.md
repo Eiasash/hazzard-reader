@@ -389,18 +389,3 @@ Phosphodiesterase (PDE) inhibitors lack proven benefit or geriatric safety in wo
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
-<h3 id="hams-ch28">Ham's chapter 28: Genitourinary Disorders in Older Men and Sexual Health in Older Adults</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Comorbidities and sexual dysfunction</td><td>Not specified</td><td>Insulin-treated diabetes doubles lubrication and orgasm difficulty; sexual dysfunction is highest in Sjögren syndrome (<strong>74%</strong>) and systemic sclerosis (<strong>69%</strong>), and breast cancer survivors on chemotherapy or aromatase inhibitors face particular risk (Ham's pp. 290–291).</td></tr>
-<tr><td>Stepwise GSM therapy</td><td>Not specified</td><td>Vaginal moisturizers first-line for mild genitourinary syndrome of menopause (GSM) and lubricants first-line in hormone-sensitive cancers; for moderate-to-severe symptoms, topical estrogen cream <strong>1–2 g</strong> applied to the lower third of the vagina daily for <strong>2 weeks</strong>, then two to three times weekly (Ham's p. 292).</td></tr>
-<tr><td>DHEA and ospemifene safety</td><td>Not specified</td><td>Describes vaginal dehydroepiandrosterone (DHEA; prasterone) and ospemifene as safe in breast cancer survivors (Ham's p. 292); prescribing information disagrees: ospemifene is contraindicated in estrogen-dependent neoplasia or breast cancer with a boxed warning (endometrial cancer, stroke, deep vein thrombosis), while prasterone is unstudied after breast cancer and metabolizes to contraindicated estrogen.</td></tr>
-<tr><td>Vulvar dermatoses management</td><td>Not specified</td><td>Vulvar dermatoses should generally be biopsied to exclude malignancy; lichen sclerosus and lichen planus are treated with superpotent topical steroids (Ham's pp. 291–292).</td></tr>
-</tbody>
-</table>
-</div>

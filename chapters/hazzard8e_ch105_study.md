@@ -686,7 +686,6 @@ If initial TST is <strong>&lt;10 mm, repeat at 2 weeks (positive: â‰¥10 mm and â
 <tbody>
 <tr><td>Pneumonia signs and imaging</td><td>Chest film signs may not be obvious in up to <strong>30%</strong> (p. 1684).</td><td>Chest film confirms nursing-home pneumonia in over <strong>90%</strong>. Only <strong>56%</strong> have cough, dyspnea, and fever; <strong>60%</strong> have cough, <strong>40%</strong> dyspnea, <strong>45%</strong> lack crackles, and <strong>66%</strong> have tachypnea with tachycardia. Respiratory rate <strong>25</strong> or more with oxygen saturation below <strong>90%</strong> predicts respiratory failure (Ham's p. 543).</td></tr>
 <tr><td>Hospital admission criteria</td><td>Admit for PSI class <strong>III</strong> or higher, or CURB-65 <strong>2</strong> or more (p. 1687).</td><td>Refers for possible admission every older adult with CURB-65 <strong>1</strong> or more (age alone) or oxygen saturation <strong>90%</strong> or less (Ham's p. 544).</td></tr>
-<tr><td>Active tuberculosis diagnosis</td><td>Not specified</td><td>In older adults with active tuberculosis, <strong>25%</strong> of skin tests are negative, so negative results never exclude disease; lower-lobe infiltrates, nodes, and effusions occur alongside apical disease (Ham's p. 546).</td></tr>
 </tbody>
 </table>
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Pneumonia feature rates (%) (From Ham's 8e, p. 543)</strong></p>

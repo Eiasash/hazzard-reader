@@ -2,7 +2,7 @@
 
 # Dementia Including Alzheimer Disease
 
-Establish cognitive decline from the person's prior baseline, then test whether daily independence remains intact. Clinical syndrome, time course, and **core biomarkers** separate Alzheimer disease from other dementias. Treatment shifts from symptom-delaying drugs and risk reduction toward comfort-focused care as dependence deepens.
+Confirm cognitive decline from baseline and test whether daily independence remains intact. Time course, clinical syndrome, and **core biomarkers** separate Alzheimer disease from mimics; care shifts from symptom-delaying drugs toward comfort as dependence deepens.
 
 ## Epidemiology, risk factors and biology
 
@@ -441,60 +441,33 @@ no: Continue symptom therapy and caregiver respite support (p. 916)
 
 ## Book quirks
 
-- In the Framingham study summary, Hazzard reports 55% of APOE ε4 homozygotes developed Alzheimer disease by age 85, whereas the original Framingham report sets age 80 for homozygotes (p. 895).
-- Figure 59-2's caption omits the Greek letter ε before "-site" when describing ε-site cleavage of the β-C-terminal fragment (p. 899).
-- Table 59-6 lists phosphorylated tau under neurodegeneration rather than tau pathology and prints soluble TREM2 as "TERM2" while omitting biomarker directions (p. 909).
+- Framingham summary reports 55% of *APOE* ε4 homozygotes developed AD by age 85, whereas the original study set age 80 (p. 895).
+- Table 59-6 places phosphorylated tau under neurodegeneration rather than tau pathology and omits biomarker directions (p. 909).
 
 ## Key numbers
 
-### What the exam asked
+### Exam essentials
 
-- **2026, 2023, 2021, 2020:** Start AChEIs only in diagnosed dementia (AD and DLB, never MCI or FTD); they plateau or slow decline without restoring memory. Take with food for GI upset; use memantine first-line if intolerant.
-- **2026:** MoCA tests abstraction via similarities; plasma p-tau217 is Core 1 diagnostic. Under IWG 2024, Down syndrome is presymptomatic AD, while isolated amyloid with normal cognition is asymptomatic at risk.
-- **2026, 2021, 2020:** Lost daily independence separates dementia from MCI; probable AD worsens insidiously over months to years. Defer diagnosis until delirium clears, interpret screens against baseline and norms, and tailor activities to intact domains.
-- **2024, 2023:** FTD causes early empathy loss, disinhibition, apathy, and executive or language deficits while memory stays relatively spared.
-- **2022:** CSF Aβ42 falls while phosphorylated tau rises in AD; late-life smoking cessation lowers dementia risk.
-
-### Must-know thresholds and rules
+- **Diagnosis & biomarkers (2026–2020):** Lost daily independence separates dementia from MCI; defer diagnosis until delirium clears. FTD causes early empathy loss, disinhibition, apathy, or aphasia with memory spared. MoCA tests abstraction via similarities; CSF Aβ42 falls and p-tau rises; plasma p-tau217 is Core 1 diagnostic (AA 2024), whereas IWG 2024 requires a clinical phenotype (Down syndrome = presymptomatic AD; isolated amyloid = asymptomatic at risk).
+- **Therapy & genetics (2026–2020):** Start AChEIs only in diagnosed dementia (AD/DLB, never MCI or FTD); they plateau/slow decline (18%–48% may improve), take with food, stop for bradycardia/AV block/syncope/weight loss, or use memantine first-line if intolerant. PSEN1 accounts for 78% of familial AD mutations. APOE ε4: one copy increases AD risk fourfold, two copies 12-fold.
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| AA 2024 Stages 2 vs 3 | Both independent: Stage 2 (1–3 yr decline, ≥6 mo) expected-range scores vs Stage 3 impaired; Stage 0 gene, 1 Core 1+, 4–6 dementia | AA 2024 · 2026 |
-| VasCog-2-WSO vascular dementia | Clinical proof + ≥2 non-brainstem lacunes (or 1 strategic/extensive white matter disease, Fazekas 2–3); vascular MCI 1–2 SD vs dementia ≥2 SD; mixed if AD biomarkers+ | VasCog-2-WSO 2025 · 2026 |
-| Dementia vs MCI domains | NIA-AA dementia ≥2 of 5 domains impairing function (DSM-5 ≥1); MCI ≥1 domain with preserved independence | [p. 895](?chapter=59#p895), [p. 896](?chapter=59#p896) · 2026 |
-| Modifiable dementia risk | ~40% (12 factors, 2020) to ~45% (14 factors, 2024; adds LDL, vision loss); modifiable regardless of *APOE* ε4; no conclusive RCT proof | Lancet 2020 & 2024 · 2026, 2025 |
-| Donepezil | 5 mg daily × 4–6 wk → 10 mg (23 mg severe after 3 mo; never crush); insomnia; stop if bradycardia, AV block, syncope, or weight loss | [p. 911](?chapter=59#p911), [p. 912](?chapter=59#p912) · 2026, 2024, 2022, 2020 |
-| AChEI cognitive response | 18%–48% may improve; most plateau or decline more slowly | [p. 911](?chapter=59#p911) · 2026, 2021, 2020 |
-| Lecanemab (early amyloid+ AD) | Slowed 18-mo CDR-SB by 0.45 points (1.21 vs 1.66; clinical meaning uncertain); ARIA-E 12.6% vs 1.7%, ARIA-H 17.3% | Clarity AD 2023 · 2025 |
-| 6-mo hospice prognosis | Functional Assessment Staging (FAST) ≥7c (nonambulatory) + ≥1 past-year event: aspiration pneumonia, pyelonephritis/upper UTI, sepsis, ≥2 stage 3–4 ulcers, recurrent fever, or tube-fed >10% weight loss (6 mo) / albumin <2.5 g/dL | Mitchell NEJM 2015 · 2024, 2020 |
-| Familial AD (<65 yr) | 1%–5% of AD (~40% familial explained): *PSEN1* (chr 14, 78%), *APP* (chr 21, ~18%), *PSEN2* (chr 1, ~4%) | [p. 897](?chapter=59#p897), [p. 898](?chapter=59#p898) · 2024, 2023 |
-| *APOE* (chr 19) late-onset risk | Sole established late-onset gene: ε4 4× (≥1 copy), 12× (2 copies); ε2 protective; neither necessary nor sufficient | [p. 895](?chapter=59#p895), [p. 898](?chapter=59#p898) · 2024 |
-| Memantine (mod–severe AD) | Weekly to 10 mg twice daily or extended 28 mg daily; CrCl 5–29 mL/min: 5 mg twice daily or extended 14 mg; headache; combo not superior | [p. 911](?chapter=59#p911), [p. 913](?chapter=59#p913), [p. 914](?chapter=59#p914) · 2024, 2023, 2021 |
-| Midlife hearing loss share | Largest modifiable share: 8.2% (2020) and 7% (2024, tied with LDL); encourage hearing aids | Lancet 2020 & 2024 · 2023, 2021 |
-| Hypertension prevention target | Sole trial-backed preventive drug: SBP ≤130 mm Hg from age 40; SPRINT-MIND <120 vs <140 mm Hg cut MCI 19% | [p. 915](?chapter=59#p915); Lancet 2020 · 2023 |
-| Age & late-onset AD | Strongest risk factor; >95% late-onset (>65 yr); global dementia ~5%–9% (>60 yr), doubling every 20 yr to 115M by 2050 | [p. 893](?chapter=59#p893), [p. 894](?chapter=59#p894), [p. 897](?chapter=59#p897) · 2022 |
-| Advanced dementia complications | Eating problems 86%, febrile episodes 53%, pneumonia 41%; median survival 1.3 yr | Mitchell NEJM 2015 · 2022 |
-| MCI prevalence & conversion | Up to 15%–20% prevalence; ~12%–15%/yr convert to dementia; reassess every 6–12 mo (exercise + vascular control) | [p. 907](?chapter=59#p907) · 2021 |
-
+| MCI vs dementia | MCI: approximately 12% to 15% progress each year to AD or other dementia; NIA-AA dementia ≥2 of 5 domains impairing function (DSM-5 ≥1) | [p. 907](?chapter=59#p907), [p. 895](?chapter=59#p895) · 2026, 2021 |
+| AA 2024 & VasCog-2 | AA Stage 2 (decline, expected scores) vs Stage 3 (impaired), both independent; VasCog-2: ≥2 non-brainstem lacunes or Fazekas 2–3 (MCI 1–2 SD, dementia ≥2 SD) | AA 2024; VasCog-2 2025 · 2026 |
+| Modifiable risk & BP | ~45% across 14 factors (2024; hearing loss 7% tied with LDL); SPRINT-MIND: systolic goal 120 mm Hg versus 140 mm Hg gave a 19% reduction in incident MCI | [p. 915](?chapter=59#p915); Lancet 2024 · 2026, 2025, 2023 |
+| Donepezil & memantine | Donepezil 5→10 mg/d (23 mg severe; never crush); memantine 10 mg BID / 28 mg ER (CrCl 5–29: 5 mg BID / 14 mg ER; headache; combo not superior) | [p. 911](?chapter=59#p911), [p. 913](?chapter=59#p913) · 2026–2020 |
+| Lecanemab & familial AD | Lecanemab slowed 18-mo CDR-SB 0.45 pts (ARIA-E 12.6%, ARIA-H 17.3%); familial AD (<65 yr) 1%–5% (*PSEN1* 78%, *APP* chr 21 ~18%, *PSEN2* ~4%); >95% late-onset | [p. 897](?chapter=59#p897), [p. 898](?chapter=59#p898); Clarity AD 2023 · 2025–2022 |
+| 6-mo hospice & advanced | FAST ≥7c + ≥1 past-year event (aspiration pneumonia, pyelonephritis, sepsis, ≥2 stage 3–4 ulcers, recurrent fever, or tube-fed >10% loss / albumin <2.5 g/dL); eating problems 86%, pneumonia 41%, median survival 1.3 yr | Mitchell NEJM 2015 · 2024, 2022, 2020 |
 
 <p class="section-sources">Sources: <a href="?chapter=59#p893">Hazzard pp. 893–916</a> (<a href="?chapter=59#p895">pp. 895–898</a>, <a href="?chapter=59#p903">p. 903</a>, <a href="?chapter=59#p907">p. 907</a>, <a href="?chapter=59#p911">pp. 911–916</a>); Lancet 2020 & 2024; Lee et al. 2020; VasCog-2-WSO 2025; AA 2024 & 2025; IWG 2024; Clarity AD 2023; TRAILBLAZER-ALZ 2 2023; Mitchell NEJM 2015.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-987cf6b109f3fe9f8d976b83,mcq-969d468917902ea022b54f50,mcq-a1dae018a6c6f55cc5b317e8,mcq-a27bfbe9359d6d1da40dbdc6,mcq-5df16a1d0d61c7ad67f08df6,mcq-892f3ac99385c931f627310d,mcq-6512e0a92fe1fe2be71f47ee,mcq-50913261c9d08f2875dc46ce,mcq-26ba0a6e4969ec4edfbd0987,mcq-333c6cc4d497b022ec3bf4c1,mcq-4bec111cf773419535c13cb7,mcq-be30faa89f4f223edef3ac59,mcq-f7dd1def9d494cc738077131,mcq-7f8661f001992e760b345025,mcq-e571d83442c0d0404eb7e495,mcq-68133d1fcd7810143b5b5659,mcq-dfce84d3a202c484afe8b6bc,mcq-6983d574baa602f3d7b1fc45,mcq-99b3495842400fac1e566ca7,mcq-d867a75a5001c634eaea9903,mcq-4de2f99d12c0f96618a8056a,mcq-2a6291bad9a3b4e07c81b32e,mcq-d174954cc165e4a4bf4cb9e3,mcq-432e69e7294ba1333bbb87f6,mcq-4dff765078655193f686e847,mcq-187eadc07d0f6464af5a1c18,mcq-cae00a287bb5d67f443b04bb,mcq-22ad374d60860dc3b36fced5,mcq-dcd1c4f9584716e2e478c212,mcq-910c7b9e34f0328d4580d477,mcq-f1b068fb860ad775dde65af8,mcq-08e57c41fba38974834cfcc7,mcq-1c4533a4cd0e8662d06d60b3,mcq-a68f3e9d6b27e3350372761f,mcq-141fb224311d4c71ea10eacd,mcq-afc59f4904977cff5ceae519,mcq-2ef61450ff3feeb769b59483,mcq-7c85e40d5ccc8aaa1481c211,mcq-a0fa9b557074f9332ce13a1b,mcq-b779bb4d9377055ce33a959e,mcq-98ec853f03c4ddcd93ba163a,mcq-aa26bdef996a98dd1c649114,mcq-41b2b9e9aed4c3e21ea1a031,mcq-825df84a1ac736a4d39649d1,mcq-6d95836c1f971f2123c4f768,mcq-14495b2b993ed80a455dcf47,mcq-0971fea2ad0a50b32c98cc69">Asked 47x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
 
-<p dir="rtl"><strong>מי מקבל את ההחלטה הרפואית?</strong> בודקים אם האדם מבין את ההחלטה המסוימת ויכול להביע את רצונו לאחר שהמידע הונגש לו. אם תמיכה מאפשרת לו להחליט, ההחלטה נשארת בידיו. בעודו מסוגל להבין, אדם בגיר יכול לקבוע בייפוי כוח מתמשך מי יטפל בעתיד בענייניו הרפואיים ובאילו עניינים. אפוטרופוס מתמנה בצו של בית המשפט, שיכול להגביל את המינוי לעניין מסוים.</p>
+<p dir="rtl"><strong>החלטות רפואיות:</strong> תומך החלטות שומר את ההחלטה בידי המטופל; <strong>ייפוי כוח מתמשך</strong> מופעל בהודעה לאפוטרופוס הכללי (ובמקרה דחוף חריג — בהצגת המסמך, התחייבות לאישור מיידי ותיעוד). <strong>מקבל החלטות זמני</strong> (תיקון 16): מומחה קובע דחיפות ואי־כשרות; סדר קדימויות בן/בת זוג → ילד → הורה → אח; תקף עד 6 חודשים. <strong>נהיגה:</strong> מדווחים למרב״ד בסיכון ממשי ומתעדים (אינו פוסל מיד); דמנציה &lt;65 היא &lt;2% מהמקרים בישראל.</p>
 
-<p dir="rtl"><strong>ייפוי כוח שנערך מראש.</strong> בדרך הרגילה, כשהממנה חדל להבין בעניין שלגביו ניתן ייפוי הכוח, מיופה הכוח מודיע לאפוטרופוס הכללי ומצרף את המסמכים הנדרשים. במקרה רפואי דחוף וחריג שבו ההמתנה לאישור תעכב את הטיפול, ההנחיה מאפשרת לקבל הסכמה ממיופה הכוח לאחר שהצוות התרשם שהמטופל אינו מסוגל לתת הסכמה מדעת ושייפוי הכוח חל על הטיפול. מציגים את המסמך, מתחייבים לפעול בהקדם לקבלת האישור ומתעדים ברשומה.</p>
-
-<p dir="rtl"><strong>מקבל החלטות זמני.</strong> תיקון 16 לחוק זכויות החולה מסדיר מסלול לטיפול רפואי דחוף בבגיר שאינו יכול לתת הסכמה מדעת גם לאחר התאמות רלוונטיות. רופא מומחה קובע את הדחיפות ואת יכולת המטופל להסכים. העובד הסוציאלי בודק מינויים, ייפוי כוח והנחיות קודמות, ומברר את הסכמת המשפחה. אם אין הנחיה קודמת מתאימה, סדר הקדימויות הוא בן או בת זוג, ילד, הורה ואח, ובני המשפחה יכולים להסכים על בחירת בן משפחה אחר. המינוי מתועד ומאושר במוסד הרפואי לתקופה של עד שישה חודשים. לפני כל טיפול בודקים מחדש אם המטופל מסוגל להסכים בעצמו.</p>
-
-<p dir="rtl"><strong>נהיגה.</strong> הרופא מעריך אם הפגיעה הקוגניטיבית או התפקודית יוצרת בפועל סיכון בנהיגה, בהתחשב בחומרה, בתפקוד ובסוג הרישיון. כשמחליטים לדווח למכון הרפואי לבטיחות בדרכים (מרב״ד), מזהירים את הנהג, ממליצים להפסיק לנהוג עד הבדיקה ומתעדים את ההסבר. הדיווח עצמו אינו פוסל מיד את הרישיון, ולאחר הבדיקה המרב״ד ממליץ לרשות הרישוי.</p>
-
-<p dir="rtl"><strong>רצף הטיפול והמשפחה.</strong> התוכנית הלאומית משנת 2013 המליצה להרחיב גישה לאבחון בקהילה ובמרפאות זיכרון, להכין לאחר האבחון תוכנית טיפול עם האדם ומשפחתו, ולתאם את שירותי הבריאות והרווחה. בשלבים מתקדמים היא הציעה לשלב טיפול פליאטיבי בבית ולהכין את המשפחה לסיבוכים ולהחלטות הצפויות. מרכזי יום, נופשונים וייעוץ לבני המשפחה נועדו לתת מענה גם לצורכי המטפלים.</p>
-
-<p dir="rtl"><strong>שכיחות ועומס בישראל.</strong> דמנציה לפני גיל 65 מהווה פחות מ־2% ממקרי הדמנציה בישראל. במחקר ישראלי של 117 בני משפחה שטיפלו בבית באדם מבוגר עם דמנציה מתקדמת, 74% תיארו עומס כבד או כבד מאוד.</p>
-
-<p class="section-sources" dir="rtl">מקורות: <a href="https://me.health.gov.il/older-adult/services-rights/before-saying-goodbye/guardianship/">משרד הבריאות — אפוטרופסות</a> (30.11.2023, תיקון 18 לחוק הכשרות המשפטית והאפוטרופסות); <a href="https://www.gov.il/BlobFolder/generalpage/info_210823/he/medical%20directors.pdf">משרד הבריאות והאפוטרופוס הכללי — הפעלת ייפוי כוח מתמשך בבי״ח במקרים דחופים</a> (07.08.2023, עמ׳ 1–2); <a href="https://emda.org.il/wp-content/uploads/2024/04/%D7%9E%D7%A7%D7%91%D7%9C-%D7%94%D7%97%D7%9C%D7%98%D7%95%D7%AA-%D7%96%D7%9E%D7%A0%D7%99-%D7%9C%D7%A2%D7%A0%D7%99%D7%99%D7%A0%D7%99%D7%9D-%D7%A8%D7%A4%D7%95%D7%90%D7%99%D7%99%D7%9D.pdf">משרד הבריאות — מקבל החלטות זמני לעניינים רפואיים</a> (15.02.2024, סעיפים 14א–14ג לחוק זכויות החולה); <a href="https://www.gov.il/BlobFolder/policy/mk06-2023/he/files_circulars_mk_mk06_2023.pdf">חוזר מנכ״ל משרד הבריאות 6/2023</a> ו<a href="https://www.gov.il/BlobFolder/policy/mk06-2023/he/files_circulars_mk_mk-275558923.pdf">עדכון 24.08.2023</a>; <a href="https://brookdale-web.s3.amazonaws.com/uploads/2018/01/Dementia_strategy_heb_ES.pdf">התוכנית הלאומית להתמודדות עם מחלת האלצהיימר ודמנציות אחרות</a> (2013, עמ׳ ii–iv); <a href="https://brookdale.jdc.org.il/publication/assessing-quality-end-life-care-older-persons-advanced-dementia-living-community/">ברוקדייל, 2015</a>; <a href="https://brookdale.jdc.org.il/publication/dealing-with-early-onset-dementia/">ברוקדייל, 2024</a>.</p>
+<p class="section-sources" dir="rtl">מקורות: <a href="https://me.health.gov.il/older-adult/services-rights/before-saying-goodbye/guardianship/">משרד הבריאות — אפוטרופסות</a>; <a href="https://www.gov.il/BlobFolder/generalpage/info_210823/he/medical%20directors.pdf">ייפוי כוח דחוף</a>; <a href="https://emda.org.il/wp-content/uploads/2024/04/%D7%9E%D7%A7%D7%91%D7%9C-%D7%94%D7%97%D7%9C%D7%98%D7%95%D7%AA-%D7%96%D7%9E%D7%A0%D7%99-%D7%9C%D7%A2%D7%A0%D7%99%D7%99%D7%A0%D7%99%D7%9D-%D7%A8%D7%A4%D7%95%D7%90%D7%99%D7%99%D7%9D.pdf">מקבל החלטות זמני</a>; <a href="https://www.gov.il/BlobFolder/policy/mk06-2023/he/files_circulars_mk_mk06_2023.pdf">חוזר 6/2023</a>; <a href="https://brookdale.jdc.org.il/publication/dealing-with-early-onset-dementia/">ברוקדייל, 2024</a>.</p>
 
 ## Test yourself
 
@@ -692,10 +665,8 @@ no: Continue symptom therapy and caregiver respite support (p. 916)
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
 <tbody>
 <tr><td>Amnestic MCI progression</td><td><strong>12% to 15% per year</strong> (p. 907)</td><td>About <strong>15% over 2 years</strong> (table: <strong>50%</strong> progress) (Ham's p. 164–170)</td></tr>
-<tr><td>LATE mimicking AD</td><td>Not specified</td><td><strong>LATE</strong> (limbic-predominant age-related TDP-43 encephalopathy) mimics AD at <strong>80 years and older</strong>, with negative AD biomarkers unless coexisting (Ham's p. 170)</td></tr>
 <tr><td>APOE ε4 AD risk</td><td><em>APOE</em> ε4 heterozygotes <strong>fourfold</strong>, homozygotes <strong>12-fold</strong> risk (p. 895)</td><td><em>APOE</em> ε4 heterozygotes <strong>double</strong>, homozygotes <strong>8-fold</strong> risk (Ham's p. 165)</td></tr>
 <tr><td>Brain imaging indications</td><td>Images all cognitive impairment (p. 906)</td><td>Only neurologic deficits, trauma, anticoagulants, age under <strong>65</strong>, or rapid progression (Ham's p. 169)</td></tr>
-<tr><td>Severity staging cut-points</td><td>Not specified</td><td><strong>Mild</strong>: Clinical Dementia Rating (CDR) <strong>&lt;1</strong> (as printed) or MoCA <strong>18–25</strong>; <strong>moderate</strong>: CDR <strong>2</strong> or MoCA <strong>10–17</strong>; <strong>severe</strong>: CDR <strong>3</strong> or MoCA <strong>&lt;10</strong> (Ham's p. 172)</td></tr>
 <tr><td>Memantine combination therapy</td><td>Combination therapy not shown superior (p. 911)</td><td>Adding memantine to a cholinesterase inhibitor <strong>may confer some benefit</strong> (Ham's p. 175)</td></tr>
 </tbody>
 </table>

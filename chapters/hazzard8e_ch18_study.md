@@ -373,12 +373,8 @@ Burdensome transfers correlate with feeding tubes, ICU stays, and stage IV press
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
 <tbody>
-<tr><td>Readmission predictors and mortality</td><td>Not specified</td><td>Older age (<strong>&gt;80 years</strong>), depression, and <strong>poor discharge education</strong> predict 30-day readmission; readmitted patients had <strong>1-year mortality of 39% vs 12%</strong> (Ham's p. 81)</td></tr>
 <tr><td>Preventable hospital readmissions</td><td><strong>Nearly half</strong> of early rehospitalizations could be avoided with better transitional care (p. 250)</td><td><strong>Up to 25%</strong> of hospital readmissions are preventable (Ham's p. 70)</td></tr>
-<tr><td>Naylor Transitional Care Model</td><td>Not specified</td><td>Master's-prepared advanced practice nurses provide up to <strong>12 weeks</strong> of support (in-hospital visits, weekly home visits, phone contact), improving physical function, quality of life, and rehospitalizations (Ham's p. 81)</td></tr>
-<tr><td>Coleman Care Transitions Intervention</td><td>Not specified</td><td>A transition coach visits <strong>once in hospital and once at home</strong>, reinforcing medication self-management, follow-up, disease warning signs, and a personal health record (Ham's p. 81)</td></tr>
 <tr><td>Transitional care coach role</td><td>Both Coleman's and Naylor's programs use posthospital home visits with a <strong>nurse practitioner</strong> (p. 258)</td><td>Coleman transition coach is <strong>usually a nurse, social worker, or community health worker</strong> (Ham's p. 81)</td></tr>
-<tr><td>Ideal discharge elements</td><td>Not specified</td><td>Written medication schedule (new, changed, unchanged, stopped); <strong>clinical pharmacist</strong> if cognitive impairment or <strong>&gt;3 medication changes</strong>; <strong>6th-grade level</strong> instructions, 24/7 call-back number, and teach-back; follow-up within <strong>2 weeks</strong> (sooner for hazardous drugs or fragility); document mentation and code status (Ham's p. 82)</td></tr>
 </tbody>
 </table>
 </div>

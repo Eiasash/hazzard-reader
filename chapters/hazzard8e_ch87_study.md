@@ -711,11 +711,6 @@ no: Hard impaction: clear firm rectal impaction manually plus tap-water enemas (
 <tbody>
 <tr><td>Rome IV constipation criteria</td><td><strong>≥12 weeks</strong> in 12 months; <strong>≤2 stools</strong> weekly (p. 1354)</td><td><strong>3 consecutive months</strong> (onset ≥<strong>6 months</strong>); under 3 stools weekly (Ham's p. 200–201)</td></tr>
 <tr><td>IBS-C pain threshold</td><td>Abdominal pain ≥<strong>1 day weekly</strong> over 3 months (p. 1354)</td><td>Pain ≥<strong>3 days monthly</strong> over 3 months; onset ≥<strong>6 months</strong> (Ham's p. 200)</td></tr>
-<tr><td>Coexisting slow transit and dyssynergia</td><td>Not specified</td><td>Treat <strong>dyssynergia first</strong> (Ham's p. 203)</td></tr>
-<tr><td>Fluid intake targets</td><td>Not specified</td><td>Consensus total <strong>2.7 L daily</strong>; <strong>30 mL/kg</strong> daily with fiber (Ham's p. 203–204)</td></tr>
-<tr><td>Fiber and drug timing</td><td>Not specified</td><td>Take <strong>1 hour before</strong> or <strong>2 hours after</strong> other drugs (Ham's p. 204)</td></tr>
-<tr><td>Bulk laxative contraindications</td><td>Not specified</td><td>Avoid in high-dose opioids, dysphagia, major colectomy, suspected obstruction, immobility, or poor fluids (Ham's p. 204–205)</td></tr>
-<tr><td>PEG dose tolerability</td><td>Not specified</td><td>Low-dose PEG <strong>17 g daily</strong> well tolerated; <strong>34 g daily</strong> risks bloating and cramps (Ham's p. 205)</td></tr>
 </tbody>
 </table>
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Bulk-fiber contraindication and PEG dosing flow (From Ham's 8e, p. 204–205)</strong></p>

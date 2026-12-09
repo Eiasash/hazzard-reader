@@ -727,21 +727,3 @@ It may <strong>reduce the need for endoscopic hemostasis</strong>, although it d
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
-<h3 id="hams-ch45">Ham's chapter 45: Geriatric Gastroenterology: A Case-Based Approach</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Gastroparesis prevalence & features</td><td>Not specified</td><td>Delayed gastric emptying without obstruction affects <strong>0.16%–0.24%</strong>, more often older adults, women, and patients with diabetes, causing early satiety, bloating, nausea, and vomiting (Ham's p. 474)</td></tr>
-<tr><td>Gastroparesis diagnostic work-up</td><td>Not specified</td><td>Review calcium-channel blockers, anticholinergics, and opioids; check calcium, TSH, and HbA1c; exclude obstruction by upper endoscopy; confirm with <strong>gastric emptying study</strong> (Ham's p. 474)</td></tr>
-<tr><td>Gastroparesis diet & pharmacotherapy</td><td>Not specified</td><td>Small, frequent <strong>low-fat, low-fiber</strong> meals first, then <strong>prucalopride</strong> or short courses of erythromycin; avoid metoclopramide first-line in older adults due to tardive dyskinesia (Ham's p. 474)</td></tr>
-<tr><td>Refractory gastroparesis nutrition</td><td>Not specified</td><td>Severe refractory cases needing enteral nutrition require <strong>jejunal feeding</strong> rather than gastrostomy, which does not bypass the stomach (Ham's p. 474)</td></tr>
-<tr><td>Celiac disease prevalence & risk</td><td>Not specified</td><td>Global prevalence near <strong>1.4%</strong>; often newly diagnosed in older adults, especially with autoimmune thyroiditis or type 1 diabetes (Ham's p. 475)</td></tr>
-<tr><td>Celiac presentation & deficiencies</td><td>Not specified</td><td>Suspect in unexplained iron-deficiency anemia (rarely constipation-predominant); check folate, vitamin B<sub>12</sub>, and vitamin D (Ham's p. 476)</td></tr>
-<tr><td>Celiac serology & biopsy</td><td>Not specified</td><td>Test <strong>tissue transglutaminase IgA</strong> with total serum IgA (use IgG deamidated gliadin peptide if deficient); confirm by small-bowel biopsy; negative HLA-DQ2/DQ8 excludes celiac disease (Ham's p. 476)</td></tr>
-</tbody>
-</table>
-</div>

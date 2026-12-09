@@ -418,19 +418,3 @@ Clear goals guide both starting and stopping burdensome care. At follow-up, ask 
 <strong>Patients often revise priorities after experiencing benefits or burdens</strong>, requiring ongoing reassessment to align care with what matters most now. (<a href="?chapter=69#p1075">p. 1075</a>)
 
 </details>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
-<h3 id="hams-ch14">Ham's chapter 14: Palliative Care</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Nausea, dyspnea, delirium, anxiety</td><td>Not specified</td><td>First- to second-line: <strong>nausea</strong>, promethazine, prochlorperazine, or ondansetron then benzodiazepines or typical antipsychotics; <strong>dyspnea/cough</strong>, moderate then high-potency opioids; <strong>delirium</strong>, trazodone then antipsychotics; <strong>anxiety</strong>, lorazepam or selective serotonin reuptake inhibitors then atypical antipsychotics (Ham's p. 129).</td></tr>
-<tr><td>Itching, anorexia, fatigue, hiccups</td><td>Not specified</td><td>First- to second-line: <strong>itching</strong>, antihistamines then steroids; <strong>anorexia</strong>, mirtazapine then steroids; <strong>fatigue</strong>, methylphenidate then steroids; <strong>hiccups</strong>, chlorpromazine or metoclopramide then typical antipsychotics. Always treat the cause and add nonpharmacologic care (Ham's p. 129).</td></tr>
-<tr><td>Nausea pathways and antiemetics</td><td>Not specified</td><td>Target by pathway: <strong>chemoreceptor trigger zone</strong>, <strong>vomiting center</strong>, and <strong>gastrointestinal tract</strong>. Use <strong>scopolamine</strong> cautiously in older adults; serotonin antagonists (ondansetron, granisetron) suit chemotherapy nausea and are <strong>not typically sedating</strong> (Ham's p. 130).</td></tr>
-<tr><td>Depression in serious illness</td><td>Not specified</td><td>Somatic symptoms (insomnia, anorexia, fatigue, weight loss) poorly indicate depression in serious illness; ask directly about mood. Selective serotonin reuptake inhibitors need <strong>4 to 6 weeks</strong>, while <strong>methylphenidate</strong> can act <strong>within days</strong> (Ham's p. 130).</td></tr>
-<tr><td>Opioid-naive dyspnea management</td><td>Not specified</td><td>In opioid-naive dyspnea, low-dose oral <strong>morphine 2–4 mg</strong> often helps; benzodiazepines ease anxiety, though both risk oversedation and apnea. Cooler rooms, repositioning, humidified air, and a bedside fan also help (Ham's p. 131).</td></tr>
-</tbody>
-</table>
-</div>

@@ -659,16 +659,6 @@ Past-exam questions linked to this chapter (14):
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch55">Ham's chapter 55: Pulmonary Disease</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Asthma prevalence and phenotypes</td><td>Not specified</td><td>Self-reported asthma affects <strong>7.2%</strong> over <strong>65</strong> (lifetime <strong>13.5%</strong>), peak mortality in old age; phenotypes are childhood-onset atopic (<strong>60%</strong>) and after-<strong>40</strong> late-onset (<strong>40%</strong>) tied to obesity, smoking, and exposures (Ham's p. 604).</td></tr>
-<tr><td>Positive bronchodilator response</td><td>Not specified</td><td>Rise of at least <strong>10%</strong> in FEV<sub>1</sub> or FVC (Ham's p. 602).</td></tr>
-<tr><td>Spirometry and asthma testing</td><td>Not specified</td><td>About <strong>10% to 20%</strong> of older adults cannot perform spirometry; methacholine challenge loses specificity with age, whereas exhaled nitric oxide tracks steroid response (Ham's p. 604).</td></tr>
-<tr><td>Exacerbation triage and risk</td><td>Not specified</td><td>Exacerbations with respiratory rate <strong>25</strong> or more or fatigue despite outpatient care warrant emergency evaluation; cardiovascular risk stays raised up to <strong>1 year</strong> after admission (Ham's p. 607).</td></tr>
-<tr><td>Home and nocturnal oxygen</td><td>Not specified</td><td>Isolated nocturnal oxygen does not alter <strong>3-year</strong> survival or admissions; reassess hospital-started oxygen within <strong>90 days</strong> and review home oxygen or ventilation every <strong>6–12 months</strong> (Ham's p. 611).</td></tr>
-</tbody>
-</table>
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Home oxygen reassessment and nocturnal O2 timeline (From Ham's 8e, p. 611)</strong></p>
 <pre data-reader-metadata="hams-visual"><code class="language-flow">Home oxygen started during acute admission (rather than established chronic O2 or NIV) (Ham's 8e, p. 611)?
 yes: Reassess continuing oxygen need within 90 days (Ham's 8e, p. 611)
