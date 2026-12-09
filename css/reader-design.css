@@ -413,13 +413,15 @@ body #panel [data-pane=tools] .settings-exam-date.settings-active-section>#examD
 #panel .settings-exam-date.settings-active-section>#examDateNote:empty {display:none}
 #panel #examDateSave:not([hidden]) {min-height:44px;background:var(--primary-blue);color:var(--primary-text);border-color:var(--primary-blue);font-weight:600}
 
-/* Home, Chapters, Practice, Settings and Flashcards share a desktop column. */
-@media(min-width:1024px) {
-  :root {--tab-content-width:64rem}
-  body :is(#desk,#library).page,
-  body #panel[open][data-primary=true]:is([data-current-pane=practice],[data-current-pane=tools])>[data-pane]:not([hidden]) {
-    width:100%!important;max-width:var(--tab-content-width)!important;
-    box-sizing:border-box;margin-inline:auto;padding-inline:24px!important;
+/* The tab roots share one desktop column. Chapter reading keeps its side panels. */
+@media(min-width:900px) {
+  :root {--tab-content-width:56rem}
+  body #panel[open][data-primary=true] {padding-inline:0!important;align-items:center}
+  body :is(#desk,#library).page:not([hidden]),
+  body #panel[open][data-primary=true][data-current-pane]>[data-pane]:not([hidden]),
+  body #readerViewport :is(#mcqViewport,#statsViewport)>.mcq-page {
+    width:min(100%,var(--tab-content-width))!important;max-width:none!important;max-inline-size:none!important;
+    box-sizing:border-box;margin-inline:auto!important;padding-inline:24px!important;
   }
   body #flashcardView:not([hidden]) {padding-inline:max(24px,calc((100% - var(--tab-content-width)) / 2 + 24px))}
   body #chapterHeader[data-tab-root] {
@@ -427,3 +429,7 @@ body #panel [data-pane=tools] .settings-exam-date.settings-active-section>#examD
   }
   body #desk .dashboard-intro {max-width:none}
 }
+body #reader.page:has(>#copy.drug-index) {padding-block-start:0}
+body #reader #copy h1.chapter-canonical-title .law-title-subtitle {display:block;margin-block:4px;font:400 var(--type-label)/1.45 var(--ui)!important;color:var(--muted)}
+body #reader #copy[data-chapter-id=law] a[href*="peg-dementia"] {font:inherit!important}
+#panel #resumeBonus:not([hidden]) {display:flex;align-items:center;min-height:44px;color:var(--accent)}
