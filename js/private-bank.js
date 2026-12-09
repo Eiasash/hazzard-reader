@@ -97,7 +97,12 @@ window.HazzardPrivateBank = (() => {
 
   // Pack images are filled in wherever they appear (bank, explanation, Summary notes) from the images store.
   let filling = null;
+  const imageURLs=new Map();
+  function releaseDetachedImages(){
+    for(const [image,url] of imageURLs)if(!image.isConnected){URL.revokeObjectURL(url);image.removeAttribute('src');delete image.dataset.packLoading;imageURLs.delete(image);}
+  }
   async function fillImages() {
+    releaseDetachedImages();
     const imgs = [...document.querySelectorAll('img[data-pack-img][data-pack]:not([src]):not([data-pack-loading])')];
     if (!imgs.length) return;
     for (const img of imgs) img.dataset.packLoading = '';
@@ -108,7 +113,7 @@ window.HazzardPrivateBank = (() => {
         await new Promise(resolve => {
           try {
             const request = base.transaction(['images'], 'readonly').objectStore('images').get(img.dataset.pack + '|' + img.dataset.packImg);
-            request.onsuccess = () => { const blob = request.result?.blob; if (blob && img.isConnected) img.src = URL.createObjectURL(blob); resolve(); };
+            request.onsuccess = () => { const blob = request.result?.blob; if (blob && img.isConnected) {const url=URL.createObjectURL(blob);imageURLs.set(img,url);img.src=url;} resolve(); };
             request.onerror = () => resolve();
           } catch { resolve(); }
         });
@@ -198,7 +203,17 @@ window.HazzardPrivateBank = (() => {
         for (const point of section.points) {
           const body = rebuild(point.html, note.pack);
           const cite = point.page ? Object.assign(document.createElement('span'), {className: 'hams-cite', textContent: ' (Ham’s p. ' + point.page + ')'}) : null;
-          const figure = body.childNodes.length === 1 && body.firstChild.nodeName === 'FIGURE' ? body.firstChild : null;
+          const content=[...body.childNodes].filter(node=>node.nodeType!==Node.TEXT_NODE||node.textContent.trim());
+          const media=content.length===1&&content[0].nodeType===Node.ELEMENT_NODE?content[0]:null;
+          let figure=media?.matches('figure')?media:null;
+          const standaloneTable=media?.matches('.private-table-scroll')?media:null;
+          if(standaloneTable){figure=document.createElement('figure');figure.append(standaloneTable);}
+          for(const wrap of (figure||body).querySelectorAll('.private-table-scroll')){
+            const table=wrap.querySelector('table');if(!table)continue;
+            wrap.classList.add('table-wrap');const button=document.createElement('button');
+            button.type='button';button.className='open-table';button.textContent='Open table';
+            button.setAttribute('aria-label','Open private study table in full screen');table.before(button);
+          }
           if (figure) {   // a table or figure stands on its own, its page cite in the caption
             if (cite) (figure.querySelector('figcaption') || figure.appendChild(document.createElement('figcaption'))).append(cite);
             box.append(figure); list = null; continue;
@@ -211,13 +226,16 @@ window.HazzardPrivateBank = (() => {
     // The Summary renders in steps (sections, then their regrouping and order): place the notes once it has settled.
     await settled(copy);
     if (!copy.isConnected || copy.querySelector('[data-reader-metadata="private-notes"]')) return;
+    const fold=copy.querySelector('details[data-reading-extra="hams"]');
+    if(fold){fold.append(box);watchImages();return;}
     const section = copy.querySelector(':scope > #hams-8e');
     const after = section?.nextElementSibling?.matches('.hams-notes') ? section.nextElementSibling : null;
-    if (after) after.after(box);
+    if (after) after.append(box);
     else {
-      const h2 = document.createElement('h2'); h2.textContent = 'From Ham’s Primary Care Geriatrics 8e'; h2.dataset.readerMetadata = 'private-notes-heading';
+      const fold=document.createElement('details'),heading=document.createElement('summary');
+      fold.className='reading-extra';fold.dataset.readingExtra='hams';heading.textContent='From Ham’s Primary Care Geriatrics 8e';fold.append(heading,box);
       const tail = [...copy.children].find(el => el.matches(TRAILING));
-      if (tail) tail.before(h2, box); else copy.append(h2, box);
+      if (tail) tail.before(fold); else copy.append(fold);
     }
     watchImages();
   }

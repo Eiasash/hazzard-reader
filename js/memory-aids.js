@@ -40,6 +40,31 @@ window.HazzardMemoryAids = (() => {
     }
     if (last < str.length) parent.append(str.slice(last));
   }
+  function appendPages(node,chapter,value){
+    const text=String(value),rangeList=/\d+(?:\s*[–—-]\s*\d+)?(?:\s*,\s*\d+(?:\s*[–—-]\s*\d+)?)*/.source;
+    const refs=new RegExp('(?:\\bCh(?:apter)?\\.?\\s+(\\d+)\\s+pp?\\.?\\s*|^)('+rangeList+')','gi');
+    if(!/^\d|^Ch(?:apter)?\.?\s+\d/i.test(text)){node.append(text);return;}
+    let cursor=0;
+    for(const ref of text.matchAll(refs)){
+      node.append(text.slice(cursor,ref.index));
+      const target=ref[1]||chapter.replace(/s$/,''),part=ref[2],prefix=ref[1]?ref[0].slice(0,-part.length):'p';
+      let offset=0;
+      for(const m of part.matchAll(/\d+(?:\s*[–—-]\s*\d+)?/g)){
+        node.append(part.slice(offset,m.index));
+        const token=document.createElement('span');token.className='cite-token';token.dir='ltr';
+        if(!offset)token.append(prefix);
+        for(const segment of m[0].split(/(\d+)/)){
+          if(!segment)continue;
+          if(!/^\d+$/.test(segment)){token.append(segment);continue;}
+          const a=document.createElement('a');a.className='pg-cite cram-cite';a.textContent=segment;
+          a.href='?chapter='+target+'#p'+segment;a.setAttribute('aria-label','Hazzard chapter '+target+', page '+segment);token.append(a);
+        }
+        node.append(token);offset=m.index+m[0].length;
+      }
+      cursor=ref.index+ref[0].length;
+    }
+    node.append(text.slice(cursor));
+  }
   const HE_NUM_RE = /(?<![A-Za-z\u05d0-\u05ea\d])[+−]?\d+(?:,\d{3})*(?:[./]\d+(?:,\d{3})*)*[%‰]?(?:[ \t]*[–—−-][ \t]*\d+(?:,\d{3})*(?:[./]\d+(?:,\d{3})*)*[%‰]?)*\+?/gu;
   function formatHebrewAidNode(el) {
     const text = el.textContent || '';
@@ -142,21 +167,10 @@ window.HazzardMemoryAids = (() => {
         if (list.childElementCount > 0 && rtlItems === list.childElementCount) list.dir = 'rtl';
         section.append(list);
       }
-      const pageMatch = aid.page ? String(aid.page).match(/\d+/) : null;
-      if (pageMatch) {
-        section.dataset.studyPages = String(aid.page);
-        const citation = document.createElement('p'); citation.className = 'memory-aid-source';
-        const page = document.createElement('a');
-        page.className = 'pg-cite cram-cite';
-        page.href = '?chapter=' + chapter.replace(/s$/, '') + '#p' + pageMatch[0];
-        page.setAttribute('aria-label', 'Hazzard 8e printed p' + aid.page);
-        // A long page list ("p1278, 1289–1294, 1296–1297") may wrap only between its parts.
-        ('p' + aid.page).split(/(?<=,) /).forEach((part, i) => {
-          if (i) page.append(' ');
-          const token = document.createElement('span'); token.className = 'cite-token'; token.textContent = part; page.append(token);
-        });
-        citation.append(page);
-        section.append(citation);
+      if (aid.page) {
+        section.dataset.studyPages=String(aid.page);
+        const citation=document.createElement('p');citation.className='memory-aid-source';
+        appendPages(citation,chapter,aid.page);section.append(citation);
       } else if (aid.source) {
         section.dataset.nonHazzard = '1';
         const citation = document.createElement('p'); citation.className = 'memory-aid-source';
@@ -216,11 +230,8 @@ window.HazzardMemoryAids = (() => {
         const cue=document.createElement('strong');cue.textContent=aid.mnemonic;
         const label=aid.title.replace(/\s*\(Table [^)]+\)/i,'');
         line.append(label+' · ',cue);
-        const pages=aid.page?String(aid.page).match(/\d+/g)||[]:[];
-        if(pages.length){
-          line.append(' (');
-          pages.forEach((page,i)=>{if(i)line.append('–');const link=document.createElement('a');link.className='pg-cite cram-cite';link.href='?chapter='+chapter.slice(0,-1)+'#p'+page;link.textContent=(i?'':'p')+page;line.append(link);});
-          line.append(')');
+        if(aid.page){
+          line.append(' (');appendPages(line,chapter,aid.page);line.append(')');
         }else if(aid.source){
           line.append(' ('+aid.source+')');
         }

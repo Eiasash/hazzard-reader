@@ -26,7 +26,7 @@ body #desk .dashboard-resume h2 {grid-column:1;margin:0;font:600 var(--type-body
 body #desk .home-daily a.home-start-today {
   display:flex;justify-content:flex-start;align-items:center;gap:8px;min-height:38px!important;
   margin:6px 0 4px;padding:6px 10px;border:1px solid var(--accent);border-radius:8px;
-  color:var(--on-accent)!important;background:var(--accent)!important;text-decoration:none
+  color:var(--primary-text)!important;background:var(--primary-blue)!important;text-decoration:none
 }
 body #desk .home-daily a.home-start-today>.home-plan-label {display:grid;flex:1 1 auto;max-inline-size:none;gap:2px;text-align:start}
 #desk .home-plan-title,#desk .home-plan-title strong,#desk .home-plan-title #homeStartTodayCount {
@@ -68,7 +68,7 @@ body #desk a.home-coverage {display:flex;align-items:center;gap:12px;margin:6px 
 
 /* Share the available viewport between the study actions and the two help links. */
 body #desk.page:not([hidden]) {
-  display:flex;flex-direction:column;justify-content:space-between;gap:clamp(12px,2.2dvh,24px);
+  display:flex;flex-direction:column;justify-content:flex-start;gap:clamp(10px,1.8dvh,18px);
   min-block-size:calc(var(--vv-height,100dvh) - var(--tabs-height,52px) - var(--update-gap,0px));
   padding-block-end:14px;
 }
@@ -87,3 +87,23 @@ body #desk .dashboard-resume, body #desk a.home-coverage {padding-block:12px;mar
 #desk .home-start-today.completed .home-plan-title>span[aria-hidden] {display:none}
 #desk .home-start-today.completed #homeStartTodayCount {font:400 var(--type-small)/1.4 var(--ui)}
 #desk .home-start-today.completed [data-today-extras] {display:none!important}
+
+#desk #homeRecent {background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:10px 14px}
+#desk #homeRecent h2 {font:600 var(--type-small)/1.4 var(--ui);margin:0 0 3px}
+#desk #homeRecent ul {list-style:none;padding:0;margin:0}
+#desk #homeRecent a {display:block;padding:5px 0;min-height:32px;font:500 var(--type-body)/1.35 var(--ui);color:var(--accent);text-decoration:none}
+#desk .home-shortcuts {border-block:1px solid var(--rule);padding:2px 0}
+#desk #homeExamPace {margin:0;padding:8px 12px;background:var(--accent-soft);border-radius:8px}
+#desk .home-help {margin-block-start:0}
+#desk .dashboard-resume {flex:.5 0 auto;align-content:center}
+#desk .home-daily {flex:1 0 auto;display:flex;flex-direction:column;justify-content:center}
+#desk .home-progress-card {flex:.7 0 auto;display:flex;flex-direction:column;justify-content:center;border:1px solid var(--rule);border-radius:10px;background:var(--surface)}
+#desk .home-progress-card:has(#homeCoverage[hidden]):has(#homeStatusLink[hidden]) {display:none}
+body #desk .home-progress-card #homeCoverage {border:0;background:transparent}
+#desk .home-progress-card #homeStatusLink:not([hidden]) {padding:4px 12px 8px}
+#desk .home-help a {min-height:44px}
+#desk #homeStatusLink:not([hidden]) {display:block;font:400 var(--type-small)/1.3 var(--ui);color:var(--muted)}
+#desk #homeStatusLink svg {display:none}
+#desk #homeStatusLink::after {content:'';display:block;margin-top:3px;height:3px;background:linear-gradient(to right,var(--accent) var(--download),var(--soft) var(--download));border-radius:3px}
+#desk .home-meter i {transition:width .6s ease;background:var(--accent)!important}
+@media(prefers-reduced-motion:reduce){#desk .home-meter i{transition:none}}
