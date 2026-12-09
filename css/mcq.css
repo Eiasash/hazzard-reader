@@ -287,8 +287,7 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 .sim-tools:has(.mcq-question-tools){flex-wrap:wrap}
 .sim-tools>.mcq-question-tools{margin-inline-start:0}
 .mcq-bank .mcq-docked-actions{bottom:0;margin-bottom:0;padding-bottom:8px}
-.mcq-bank .mcq-docked-actions>[data-mcq="next"]{flex:1.3 1 0;background:transparent;color:var(--page)}
-.mcq-bank .mcq-docked-actions>[data-mcq="next"]::before{background:var(--action-fill,var(--accent));border-color:var(--accent)}
+.mcq-bank .mcq-docked-actions>[data-mcq="next"]{flex:1.3 1 0}
 .mcq-harrison-study a,.law-question-links a{min-height:44px;display:inline-flex;align-items:center}
 
 /* Compact bank filter controls and a single-line topic label. */
