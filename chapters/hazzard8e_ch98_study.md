@@ -58,10 +58,10 @@ Patients with the full abnormal constellation face an **80%** mortality rate. Du
 ```chart
 type: bar
 title: Daily T4 and T3 production with aging (μg/day)
-Younger adult T4 production | 80 μg/day | p. 1546
-Older adult T4 production | 60 μg/day | p. 1546
-Younger adult T3 production | 30 μg/day | p. 1546
-Older adult T3 production | 20 μg/day | p. 1546
+Younger adult T4 production | 80 | p. 1546
+Older adult T4 production | 60 | p. 1546
+Younger adult T3 production | 30 | p. 1546
+Older adult T3 production | 20 | p. 1546
 ```
 
 **Nonthyroidal illness progression and recovery timeline**

@@ -407,12 +407,12 @@ Dextromethorphan-quinidine is approved for pseudobulbar affect. It reduced AD ag
 ```chart
 type: bar
 title: Maximum antidepressant daily doses over age 60 (mg)
-Escitalopram (SSRI) | 10 mg | p. 929
-Citalopram (QTc risk above max) | 20 mg | p. 929
-Paroxetine (anticholinergic delirium risk) | 40 mg | p. 929
-Fluoxetine (SSRI) | 80 mg | p. 929
-Duloxetine (SNRI) | 120 mg | p. 929
-Sertraline (SSRI) | 200 mg | p. 929
+Escitalopram (SSRI) | 10 | p. 929
+Citalopram (QTc risk above max) | 20 | p. 929
+Paroxetine (anticholinergic delirium risk) | 40 | p. 929
+Fluoxetine (SSRI) | 80 | p. 929
+Duloxetine (SNRI) | 120 | p. 929
+Sertraline (SSRI) | 200 | p. 929
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=60#p928">Hazzard pp. 928–932</a>; <a href="?chapter=60#book-table-60-9">Table 60-9</a>; <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum_19_392764221.pdf#page=4">Israeli Cipramil Label</a>; NICE NG97; AGS Beers Criteria (2023); AGS Safer Alternatives (2025); IPA (2023); CitAD (2014); S-CitAD (2025); SYMBAD (Lancet, 2021); Lit-AD (2022); Donepezil, rivastigmine, galantamine, and memantine prescribing information.</p>

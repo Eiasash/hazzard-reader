@@ -298,8 +298,8 @@ Transtibial amputation requires much less walking energy than transfemoral amput
 ```chart
 type: bar
 title: Heart failure cardiac rehab trial effects (%)
-Peak VO2 improvement | 15–30% | p. 830
-Dyspnea, ADLs, and well-being gain | 15–50% | p. 830
+Peak VO2 improvement (15–30%) | 30% | p. 830
+Dyspnea, ADLs, and well-being gain (15–50%) | 50% | p. 830
 Mortality and hospitalization drop | 28% | p. 830
 Death rate reduction | 29% | p. 830
 ```
@@ -428,9 +428,9 @@ Never classify aphasia by word-error style alone. **Nonfluent speech with intact
 ```chart
 type: bar
 title: Poststroke complication frequency ranges (%)
-Month-1 bladder incontinence | 50–70% | p. 831
-Hemiplegic shoulder pain | 34–84% | p. 831
-Poststroke depression | 15–70% | p. 831
+Month-1 bladder incontinence (50–70%) | 70% | p. 831
+Hemiplegic shoulder pain (34–84%) | 84% | p. 831
+Poststroke depression (15–70%) | 70% | p. 831
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=55#p831">Hazzard p. 831</a>, <a href="?chapter=62#ch62-praxis">Ch 62 praxis note</a>, Teasell et al. (<em>Stroke Rehabilitation Clinician Handbook</em> 2020, Ch. 1–3, 7), <a href="https://doi.org/10.1161/STR.0000000000000536">Richards et al. (2026 American Heart Association/American Stroke Association [AHA/ASA] Stroke Rehabilitation Guideline)</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/42657476/">PubMed 42657476</a>, Harrison's 22e (Ch. 32, 437–438)</p>

@@ -86,10 +86,10 @@ Generating toxic Aβ oligomers from *APP* requires **β-secretase (BACE1, the ra
 ```chart
 type: bar
 title: Traumatic brain injury and APOE ε4 AD risk (fold increase)
-Moderate traumatic brain injury (veterans) | 2x | p. 896
-Severe TBI with loss of consciousness (veterans) | 4x | p. 896
-One APOE ε4 allele | 4x | p. 898
-Two APOE ε4 alleles | 12x | p. 898
+Moderate traumatic brain injury (veterans) (2x) | 2 | p. 896
+Severe TBI with loss of consciousness (veterans) (4x) | 4 | p. 896
+One APOE ε4 allele (4x) | 4 | p. 898
+Two APOE ε4 alleles (12x) | 12 | p. 898
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=59#p893">Hazzard pp. 893–901</a>, <a href="?chapter=59#p906">pp. 906–908</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/39096926/">Lancet Commission 2024</a>; Livingston et al. Lancet 2020; Lee et al. JAGS 2020; Reuben et al. JAMA Intern Med 2024; <a href="https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf#page=4">Israel Central Bureau of Statistics 2026</a>; Harrison 22e pp. 3475–3479.</p>
@@ -362,12 +362,12 @@ no: Explore nonpharmacologic therapies first, tailored to intact domains (p. 915
 ```chart
 type: bar
 title: Standard vs renal-capped daily AD drug doses (mg/d)
-Galantamine standard max | 24 mg/d | p. 912
-Galantamine max (CrCl 9–59 mL/min) | 16 mg/d | p. 912
-Memantine IR standard | 20 mg/d | p. 913
-Memantine IR (CrCl 5–29 mL/min) | 10 mg/d | p. 913
-Memantine ER standard | 28 mg/d | p. 914
-Memantine ER (CrCl 5–29 mL/min) | 14 mg/d | p. 914
+Galantamine standard max | 24 | p. 912
+Galantamine max (CrCl 9–59 mL/min) | 16 | p. 912
+Memantine IR standard | 20 | p. 913
+Memantine IR (CrCl 5–29 mL/min) | 10 | p. 913
+Memantine ER standard | 28 | p. 914
+Memantine ER (CrCl 5–29 mL/min) | 14 | p. 914
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=59#p905">Hazzard p. 905</a>, <a href="?chapter=59#p910">pp. 910–916</a> (<a href="?chapter=59#p913">p. 913</a>, <a href="?chapter=59#book-table-59-7">Table 59-7</a>); <a href="https://pubmed.ncbi.nlm.nih.gov/36449413/">Clarity AD 2023</a>; <a href="https://jamanetwork.com/journals/jama/fullarticle/2807533">TRAILBLAZER-ALZ 2 2023</a>; Reuben et al. JAMA Intern Med 2024; Lancet Commission 2024; SPRINT-MIND, JAMA 2019; <a href="?chapter=laws#law-card-ima-2026-13">Ministry of Health driving circular</a>; Harrison 22e pp. 3480–3481.</p>

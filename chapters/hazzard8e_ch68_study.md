@@ -363,11 +363,11 @@ Muscle relaxants treat acute spasm or nocturnal jaw clenching, yet avoid cyclobe
 ```chart
 type: bar
 title: Nonopioid and adjuvant daily dose maximums (mg/day)
-Acetaminophen (standard max) | 4,000 mg/day | p. 1062
-Ibuprofen (avoid long-term) | 2,400 mg/day | p. 1063
-Oxcarbazepine (max daily) | 2,400 mg/day | p. 1063
-Carbamazepine (max daily) | 1,200 mg/day | p. 1063
-Naproxen (avoid long-term) | 1,000 mg/day | p. 1063
+Acetaminophen (standard max) | 4,000 | p. 1062
+Ibuprofen (avoid long-term) | 2,400 | p. 1063
+Oxcarbazepine (max daily) | 2,400 | p. 1063
+Carbamazepine (max daily) | 1,200 | p. 1063
+Naproxen (avoid long-term) | 1,000 | p. 1063
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=68#p1062">Hazzard pp. 1062–1065</a> · <a href="?chapter=68#book-table-68-7">Table 68-7</a> · <a href="?chapter=68#book-table-68-8">Table 68-8</a> · <a href="https://doi.org/10.1111/jgs.18372">AGS Beers Criteria 2023</a> · <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dd7adad2-e2f5-4b43-90a4-522bce0be5b3">Gabapentin prescribing information</a> · <a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021446s046%2C022488s022lbl.pdf">Pregabalin prescribing information 2025</a> · STOPP/START v3 · ACR 2026 · NICE CG173 · WHO 2023 · Harrison 22e ch. 14, p. 97</p>

@@ -387,12 +387,12 @@ no: Continue behavioral therapy and avoid OTC diphenhydramine or alcohol (p. 661
 ```chart
 type: bar
 title: Insomnia medication half-lives in older adults (h)
-Zaleplon | 1 h | p. 660
-Ramelteon (older adults) | 2.6 h | p. 660
-Zolpidem (older adults) | 3 h | p. 660
-Eszopiclone | 6 h | p. 660
-Temazepam | 8.8 h | p. 660
-Suvorexant | 12 h | p. 660
+Zaleplon | 1 | p. 660
+Ramelteon (older adults) | 2.6 | p. 660
+Zolpidem (older adults) | 3 | p. 660
+Eszopiclone | 6 | p. 660
+Temazepam | 8.8 | p. 660
+Suvorexant | 12 | p. 660
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=44#p657">Hazzard pp. 657–662</a>; <a href="?chapter=44#book-table-44-3">Table 44-3</a>; <a href="?chapter=44#book-table-44-5">Table 44-5</a>; <a href="?chapter=44#book-table-44-6">Table 44-6</a>; <a href="?chapter=44#book-table-44-7">Table 44-7</a>; <a href="?chapter=44#book-table-44-8">Table 44-8</a>; Harrison 22e, p. 216; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5263087/">AASM pharmacologic guideline, 2017</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/">AGS Beers Criteria, 2023</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12448428/">AGS Alternatives, 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40526204/">Joint benzodiazepine tapering guideline, 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/41975142/">AASM combination guideline, 2026</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/31944580/">Herring et al. 2020</a>; <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e5b72731-1acb-45b7-9c13-290ad12d3951">Belsomra prescribing information, 2025</a>; Ambien CR prescribing information, 2025.</p>

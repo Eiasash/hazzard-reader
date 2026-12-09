@@ -301,10 +301,10 @@ In ventilated ICU patients, **dexmedetomidine** shortened delirium duration and 
 ```chart
 type: bar
 title: Antipsychotic 24-hour dose ceilings (mg)
-Quetiapine 24-h maximum | 25 mg | p. 889
-Olanzapine 24-h maximum | 10 mg | p. 889
-Haloperidol naive load (most) | 2.5 mg | p. 889
-Risperidone 24-h maximum | 1.5 mg | p. 889
+Quetiapine 24-h maximum | 25 | p. 889
+Olanzapine 24-h maximum | 10 | p. 889
+Haloperidol naive load (most) | 2.5 | p. 889
+Risperidone 24-h maximum | 1.5 | p. 889
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=58#p887">Hazzard p. 887–889</a> · <a href="?chapter=58#book-figure-58-2">Figure 58-2</a> · <a href="?chapter=60#p928">Ch. 60 p. 928</a> · <a href="?chapter=60#book-table-60-8">Table 60-8</a> · APA Delirium Guideline, 2025 · SCCM Pain, Agitation/Sedation, Delirium, Immobility, and Sleep (PADIS) Focused Update, 2025</p>
