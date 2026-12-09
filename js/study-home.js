@@ -106,7 +106,7 @@ window.HazzardStudyHome = (() => {
     const stores = HazzardStats.snapshot(), now = Date.now(), today = HazzardReview.day(now);
     const hasCatalog = catalog.status === 'fulfilled' && aliases.status === 'fulfilled';
     let answered = null, total = 0;
-    const pace=element('homeExamPace'),left=window.HazzardPlan?.daysLeft(now);
+    const pace=element('homeExamPace');
     pace.hidden=true;
     if (hasCatalog && changes.status === 'fulfilled' && stores.answers.ok && stores.bad.ok) {
       const model = HazzardStats.model({all:catalog.value, changes:changes.value}, stores);
@@ -133,14 +133,6 @@ window.HazzardStudyHome = (() => {
           .map(row=>row.read+' of '+row.total+' '+row.label.toLowerCase());
         card.setAttribute('aria-label',['Progress: '+answered+' of '+total.toLocaleString('en-GB')+' exam questions',
           ...(accuracy.enough?[accuracy.percent+'% right first time']:[]),...completed].join(', '));
-      }
-      // Shown only when Eias has entered an exam date.
-      if(left!==null&&left!==undefined){
-        const untouched=coverage.subspecialty.total-coverage.subspecialty.answered;
-        const full=left===0?'Exam is today'+(untouched>0?' · '+untouched+' subspecialty '+(untouched===1?'question':'questions')+' untouched':' · every subspecialty question answered'):'Exam in '+left+(left===1?' day':' days')+(untouched>0?' · '+Math.ceil(untouched/left)+' new subspecialty questions a day covers the rest':' · every subspecialty question answered');
-        pace.innerHTML=HazzardIcon('calendar')+'<span></span>';pace.title=full;pace.setAttribute('aria-label',full);
-        pace.lastChild.textContent=(left===0?'Exam today':'Exam in '+left+(left===1?' day':' days'))+(untouched>0?' · '+(left===0?untouched+' untouched':Math.ceil(untouched/left)+' new a day'):' · all answered');
-        pace.hidden=false;
       }
     }
     if(answered===null)element('homeCoverage').hidden=true;

@@ -315,7 +315,7 @@ window.HazzardFlashcards = (() => {
     const question = element('flashcardFront');
     const article = element('flashcardArticle'), completion = element('flashcardCompletion');
     const daily=dailyRoute(),hookHost=element('dailyMemoryHook');
-    element('flashcardOrder').hidden=daily;hookHost.hidden=!daily||!!card;
+    element('flashcardOrder').parentElement.hidden=daily;hookHost.hidden=!daily||!!card;
     if(daily&&!card)showDailyHook(hookHost).catch(error=>showError(error.message||'Memory hook unavailable.'));
     article.hidden = !card;
     completion.hidden = !!card;
@@ -324,19 +324,18 @@ window.HazzardFlashcards = (() => {
     const modeLabel = session.order === 'new' ? 'Learning new · ' : '';
     if (card) {
       article.dataset.cardId = card.id;
-      const previous=records[card.id],saved=previous?.grade;
+      const previous=records[card.id];
       const knownStep=HazzardReview.advance(previous?.step??0,true,!previous);
       const todayStr=HazzardReview.day();
       const rawKnowDue=HazzardReview.plus(todayStr,HazzardReview.STEPS[knownStep]);
       const cappedKnowDue=window.HazzardPlan?HazzardPlan.capDue(rawKnowDue,todayStr):rawKnowDue;
       const knowDays=window.HazzardPlan?Math.max(0,HazzardPlan.daysBetween(todayStr,cappedKnowDue)):HazzardReview.STEPS[knownStep];
-      pane.querySelector('[data-flash-grade="know"]').textContent='Know · '+(knowDays===0?'done for today':knowDays===1?'tomorrow':knowDays+' days');
-      pane.querySelector('[data-flash-grade="again"]').textContent=knowDays===0?'Again · done for today':'Again · tomorrow';
-      const grade = saved === 'again' ? ' · Again' : saved === 'know' ? ' · Know' : '';
+      pane.querySelector('[data-flash-grade="know"]').textContent='Remembered · '+(knowDays===0?'done for today':knowDays===1?'tomorrow':knowDays+' days');
+      pane.querySelector('[data-flash-grade="again"]').textContent=knowDays===0?'Study again · done for today':'Study again · tomorrow';
       const rank = session.missed?.[card.id];
       const priority = session.order === 'missed' && rank != null ? [' · Missed question', ' · Missed topic', ' · Missed chapter'][rank] || '' : '';
       const elective = window.HazzardElectiveChapters?.has(String(card.chapter)) ? ' · Elective (outside P005)' : '';
-      element('flashcardCount').textContent = modeLabel + chapterName(card.chapter) + elective + ' · ' + (session.position + 1) + ' of ' + session.ids.length + priority + grade;
+      element('flashcardCount').textContent = modeLabel + chapterName(card.chapter) + elective + ' · ' + (session.position + 1) + ' of ' + session.ids.length + priority;
       question.textContent = card.front;
       const [printed,...practice]=isPersonal(card.id)?[card.back]:card.back.split(/(?:^|\s+)(?:>\s*)?Current practice(?:\s*\(not the book\))?:\s*/i);
       const back=element('flashcardBack');back.replaceChildren();
@@ -648,7 +647,7 @@ window.HazzardFlashcards = (() => {
     pane.dataset.title = 'Flashcards';
     pane.dataset.readerMetadata = 'flashcards';
     pane.id='flashcardView';pane.setAttribute('aria-label','Flashcards');
-    pane.innerHTML = '<h1 class="flash-screen-title">Flashcards</h1><div id="flashcardOrder" class="choice-chips" role="group" aria-label="Card order"><button type="button" data-order="all">Browse</button><button type="button" data-order="due">Due</button><button type="button" data-order="missed">Missed first</button></div>' +
+    pane.innerHTML = '<h1 class="flash-screen-title">Flashcards</h1><details class="flash-mode"><summary>Mode</summary><div id="flashcardOrder" class="choice-chips" role="group" aria-label="Card order"><button type="button" data-order="all">Browse</button><button type="button" data-order="due">Due</button><button type="button" data-order="missed">Missed first</button></div></details>' +
       '<p id="flashcardCount" class="meta" role="status"></p>' +
       '<div id="flashcardUndo" class="flashcard-undo" role="status" aria-live="polite" hidden><span id="flashcardUndoText"></span><button type="button" id="flashcardUndoBtn">Undo</button></div>' +
       '<article id="flashcardArticle" hidden><h2 id="flashcardFront" dir="auto" tabindex="-1"></h2><button type="button" id="flashcardReveal" aria-controls="flashcardAnswer" aria-expanded="false">Show answer</button><div id="flashcardAnswer" hidden>' +
@@ -676,7 +675,7 @@ window.HazzardFlashcards = (() => {
     },true);
     element('flashcardUndoBtn').addEventListener('click',()=>{if(!saving&&lastUndo)pendingGrade=undoGrade();});
     element('flashcardBrowseAll').onclick = () => restart('all');
-    element('flashcardOrder').onclick=event=>{const choice=event.target.closest('[data-order]');if(choice&&choice.dataset.order!==session?.order)restart(choice.dataset.order);};
+    element('flashcardOrder').onclick=event=>{const choice=event.target.closest('[data-order]');if(choice){choice.closest('details').open=false;if(choice.dataset.order!==session?.order)restart(choice.dataset.order);}};
     element('flashcardRestart').addEventListener('click', () => restart(session.order,session.ids));
     element('flashcardReviewAgain').addEventListener('click', () => {
       const grades = gradesFor(catalog);

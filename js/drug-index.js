@@ -151,7 +151,6 @@ window.HazzardDrugs = (() => {
     },true);
     function detailsFor(entry, body, saved = null) {
       body.append(el('p',detailCounts(entry),'drug-totals'));
-      body.append(el('p','This index links selected book and summary passages and questions that mention the drug, an alias or its class, including in explanations.','meta'));
       const chapterPassages = entry.passages.filter(p => p.kind === 'chapter');
       const studyPassages = entry.passages.filter(p => p.kind === 'study');
       function renderPassageItem(p) {
@@ -185,11 +184,11 @@ window.HazzardDrugs = (() => {
       }
       for (const [type, heading, passages] of [['chapter', 'Book passages', chapterPassages], ['study', 'Summary passages', studyPassages]]) {
         if (!passages.length) continue;
-        const group = el('details', '', 'drug-links'), summary = el('summary', heading + ' · ' + passages.length);
+        const group = el('section', '', 'drug-links'), summary = el('h3', heading);
         group.dataset.drugSection = type;
-        group.append(summary); group.open = type === 'chapter';
+        group.append(summary);
         const list = el('ul');
-        const canPreview = type === 'chapter' && passages.length > 2;
+        const canPreview = passages.length > 2;
         const previewCount = 1;
         let expanded = !canPreview || !!saved?.expandedPassages;
         const paintList = () => {
@@ -212,9 +211,9 @@ window.HazzardDrugs = (() => {
         }
         body.append(group);
       }
-      const questions = el('details', '', 'drug-links');
+      const questions = el('section', '', 'drug-links');
       questions.dataset.drugSection = 'questions';
-      questions.append(el('summary', 'Questions · ' + entry.questions.length));
+      questions.append(el('h3', 'Questions'));
       if (!entry.questions.length) questions.append(el('p', 'No matching question in this bank.'));
       else {
         const list = el('ul');
@@ -228,7 +227,7 @@ window.HazzardDrugs = (() => {
         }
         questions.append(list);
       }
-      body.append(questions);
+      if(entry.questions.length)body.append(questions);
       if(entry.kind==='drug'){
         const cls=data.entries.find(item=>item.kind==='class' && item.name===entry.class);
         if(cls){

@@ -51,7 +51,6 @@ body #chapterHeader.study-header .chapter-switch,#reader #copy .reading-switch {
 .memory-aid-label {display:block;color:var(--muted);font:400 var(--type-small)/1.4 var(--ui)}
 .memory-hook-body {padding:0 12px 8px}
 .memory-hook-body ul {margin:.4em 0;padding-inline-start:1.4em}
-.memory-hook-more>summary {color:var(--accent);font:600 var(--type-control)/1.5 var(--ui)}
 body #reader .chapter-nav.reading-finished {display:flex;flex-wrap:wrap;align-items:center;gap:7px 14px;margin:1.5em 0 .7em;padding:1em 0 .3em;border-block-start:1px solid var(--rule);direction:inherit}
 .reading-finished .reading-end-heading {flex-basis:100%;font:600 var(--type-heading)/1.35 var(--ui);margin:0}
 body #reader .reading-finished .reading-test-action {display:inline-flex;justify-content:center;align-items:center;min-height:42px;padding:5px 15px;border:0;border-radius:7px;background:var(--accent);color:var(--surface);font:600 var(--type-control)/1.3 var(--ui);text-decoration:none;flex:0 0 auto}
