@@ -649,7 +649,10 @@ window.HazzardEvidence = (() => {
   }
   const NON_HAZZARD_SOURCE_RE=/\b(?:Harrison|Beers|NEJM|N\s+Engl\s+J\s+Med|Lancet|JAMA|Blood|Haematologica|BMJ|FDA|AGS|ATS|ASRA|NICE|WHS|WHO|AHA|ESC|GOLD|KDIGO|NPIAP|USPSTF|ASCO|ESPEN|Brookdale|VasCog|ADA|CDC|ACR|EULAR|Endocrine\s+Society|Warden|JAMDA|Stroke\s+Rehab|DSM-5|STEP-HFpEF|Choosing\s+Wisely|IDSA|ACG|AAN|APA|AUA|MASCC|AHRQ|EAU)\b|\u05d7\u05d5\u05e7|\u05d7\u05d5\u05d6\u05e8|\u05e0\u05d5\u05d4\u05dc|\u05de\u05e9\u05e8\u05d3\s+\u05d4\u05d1\u05e8\u05d9\u05d0\u05d5\u05ea/i;
   const HAZZARD_CONTINUATION_RE=/^(?:and\s+|also\s+)?(?:pp?\.?\s*\d|pages?\s*\d|ch(?:apter)?\.?\s*\d|tables?\s+\d+[-–]\d+|fig(?:ure)?s?\.?\s*\d+[-–]\d+|\u05e2\u05de[\u05f3']?\s*\d|\u05e4\u05e8\u05e7\s*\d)/i;
-  const HAZZARD_HEAD_RE=/(?:\bHazzard(?:\s*,?\s*(?:8e|8th\s*ed\.?|7e|7th\s*ed\.?))?|\u05d4\u05d6\u05d0\u05e8\u05d3(?:\s*,?\s*\u05de\u05d4\u05d3\u05d5\u05e8\u05d4\s*\d+)?|\u05d4\u05d0\u05d6\u05d0\u05e8\u05d3(?:\s*,?\s*\u05de\u05d4\u05d3\u05d5\u05e8\u05d4\s*\d+)?)/i;
+  const HAZZARD_HEAD_RE=/(?:\bHazzard(?:['’]s\s+Geriatric\s+Medicine\s+and\s+Gerontology)?(?:\s*,?\s*(?:8e|8th\s*ed\.?|7e|7th\s*ed\.?))?|\u05d4\u05d6\u05d0\u05e8\u05d3(?:\s*,?\s*\u05de\u05d4\u05d3\u05d5\u05e8\u05d4\s*\d+)?|\u05d4\u05d0\u05d6\u05d0\u05e8\u05d3(?:\s*,?\s*\u05de\u05d4\u05d3\u05d5\u05e8\u05d4\s*\d+)?)/i;
+  // Historical exam-list locators remain printable but have no destination in the 8e reader.
+  const oldEditionAside=/\([^()]*(?:\b7(?:e|th)\b|\u05de\u05d4\u05d3\u05d5\u05e8\u05d4\s*7\b)[^()]*\)/giu;
+  function priorEditionAsides(text){return [...text.matchAll(oldEditionAside)];}
   function splitReferenceClausesWithSpans(rest,baseOffset=0){
     const parts=[];let start=0;
     for(let i=0;i<rest.length;i++){
@@ -686,6 +689,8 @@ window.HazzardEvidence = (() => {
     }
     const start=prefixLen+hMatch.index;
     let end=prefixLen+endIdx;
+    const aside=priorEditionAsides(raw.slice(start,end))[0];
+    if(aside)end=start+aside.index;
     while(end>start&&/\s/.test(raw[end-1]))end--;
     const beforeBody=raw.slice(prefixLen,start).trim();
     const afterBody=raw.slice(end).replace(/^[\s.;,\u00b7]+|[\s.;,\u00b7]+$/g,'');
@@ -746,7 +751,7 @@ window.HazzardEvidence = (() => {
   function parseHazzardReference(text,tocChapters=[]){
     const raw=String(text||'');
     const lineMatch=raw.match(/^(?:Reference|\u05d0\u05e1\u05de\u05db\u05ea\u05d0)\s*\u00b7\s*([^\n]+)/mu);
-    const line=lineMatch?lineMatch[1]:raw;
+    const line=(lineMatch?lineMatch[1]:raw).replace(oldEditionAside,' ');
     const hMatch=line.match(HAZZARD_HEAD_RE);
     if(!hMatch)return null;
     if(/(?:7e|7th|\u05de\u05d4\u05d3\u05d5\u05e8\u05d4\s*7)/i.test(hMatch[0]))return null;
@@ -923,5 +928,5 @@ window.HazzardEvidence = (() => {
     const refLinkHref=hasNonHazzardRefLine?'':readHref;
     return {readHref,refLinkHref,readChapter,readPage,readAnchor,readLabel,isBookPage,isChapterOnly,hasRelatedTeaching,parsed,extraReadLinks};
   }
-  return {askedBadge,cloneTableControls,syncCaseLabels,sittingLabel,load,forChapter,preload:references,references,parseHazzardReference,splitReferenceLine,linkifyReferenceParagraph,resolveReferenceTarget,label,questionURL,pageURL,openPage,decorate,addPassages,backControl,studyIds,counts,citationLine,isRebuilt};
+  return {askedBadge,cloneTableControls,syncCaseLabels,sittingLabel,load,forChapter,preload:references,references,parseHazzardReference,priorEditionAsides,splitReferenceLine,linkifyReferenceParagraph,resolveReferenceTarget,label,questionURL,pageURL,openPage,decorate,addPassages,backControl,studyIds,counts,citationLine,isRebuilt};
 })();

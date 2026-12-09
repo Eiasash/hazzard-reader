@@ -98,13 +98,9 @@ body #desk .dashboard-resume, body #desk a.home-coverage {padding-block:12px;mar
 #desk .dashboard-resume {flex:none}
 #desk .home-daily {flex:none;display:flex;flex-direction:column}
 #desk .home-progress-card {flex:none;display:flex;flex-direction:column;border:1px solid var(--rule);border-radius:10px;background:var(--surface)}
-#desk .home-progress-card:has(#homeCoverage[hidden]):has(#homeStatusLink[hidden]) {display:none}
+#desk .home-progress-card:has(#homeCoverage[hidden]) {display:none}
 body #desk .home-progress-card #homeCoverage {border:0;background:transparent}
-#desk .home-progress-card #homeStatusLink:not([hidden]) {padding:4px 12px 8px}
 #desk .home-help a {min-height:44px}
-#desk #homeStatusLink:not([hidden]) {display:block;font:400 var(--type-small)/1.3 var(--ui);color:var(--muted)}
-#desk #homeStatusLink svg {display:none}
-#desk #homeStatusLink::after {content:'';display:block;margin-top:3px;height:3px;background:linear-gradient(to right,var(--accent) var(--download),var(--soft) var(--download));border-radius:3px}
 #desk .home-meter i {transition:width .6s ease;background:var(--accent)!important}
 @media(prefers-reduced-motion:reduce){#desk .home-meter i{transition:none}}
 
