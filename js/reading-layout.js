@@ -676,6 +676,8 @@ window.HazzardReading = (() => {
     }
     for(const el of revision)copy.append(el);
     for(const el of revision)el.dataset.readingQuickOnly='1';
+    const defaultFolds=numbers||hooks?[numbers,hooks]:[revision[0]];
+    for(const fold of defaultFolds)if(fold?.matches('details'))fold.dataset.revisionDefaultOpen='';
     if(!revision.length){
       const fallback=meta('p','revision-empty','Nothing extra beyond the Summary for this chapter. ');
       fallback.dataset.readingQuickOnly='1';
