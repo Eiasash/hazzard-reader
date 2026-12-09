@@ -60,7 +60,16 @@ def generate():
         HazzardFlashcards.foldRecall(root,id,{});
         if (id === 'laws' || id === 'articles') await HazzardLawCards.decorate(root, '', {});
         smoothPageMarkers(root);
-        out.push([id, searchBlocks(root).map(searchText), prompts, pages]);
+        const blocks=searchBlocks(root), ranges=[];
+        let inTest=false;
+        for(const [i,block] of blocks.entries()){
+          if(block.matches('h1,h2'))inTest=/^(?:Test yourself|בדיקה עצמית|בחינה עצמית)$/i.test(searchText(block));
+          if(!inTest&&!block.closest('.read-inline-question,details.study-self-check,[data-recall-key]'))continue;
+          const last=ranges.at(-1);
+          if(last&&last[1]===i-1)last[1]=i;
+          else ranges.push([i,i]);
+        }
+        out.push([id, blocks.map(searchText), prompts, pages, ranges]);
       }
       return out;
     }"""
@@ -77,8 +86,11 @@ def generate():
             rows = page.evaluate(javascript, [entries, law_cards, law_layout])
         finally:
             browser.close()
-    publish([row for _,_,prompts,_ in rows for row in prompts],
-            {chapter: set(pages) for chapter,_,_,pages in rows if chapter.isdigit()})
+    sections = {chapter: ranges for chapter, _, _, _, ranges in rows if ranges}
+    (ROOT / "data/search-sections.json").write_text(
+        json.dumps(sections, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
+    publish([row for _,_,prompts,_,_ in rows for row in prompts],
+            {chapter: set(pages) for chapter,_,_,pages,_ in rows if chapter.isdigit()})
     rows = [row[:2] for row in rows]
     output = ROOT / "data/search-index.json"
     text = json.dumps(rows, ensure_ascii=False, separators=(",", ":")) + "\n"

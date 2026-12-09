@@ -11,14 +11,8 @@
     try { seen = localStorage.getItem(KEY) || ''; } catch {}
     // A first visit has no earlier release to announce: start from the current one.
     if (!seen && version()) { seen = version(); try { localStorage.setItem(KEY, seen); } catch {} }
-    button.textContent = 'What’s new';
-    const unread = !!version() && seen !== version();
-    const gear = document.querySelector('#appTabs [data-tab="tools"], #settingsGear');
-    if (gear) {
-      gear.classList.toggle('has-new-release', unread);
-      gear.setAttribute('aria-label', unread ? 'Settings (new update notes)' : 'Settings');
-      gear.title = unread ? 'Settings (new update notes)' : 'Settings';
-    }
+    button.textContent = version() ? 'What’s new · '+version() : 'What’s new';
+    button.classList.toggle('has-new-release',Boolean(seen && version() && seen!==version()));
   }
   window.HazzardWhatsNewRefresh = dot;
   function markVisible() {

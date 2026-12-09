@@ -141,10 +141,8 @@ window.HazzardChanged = (() => {
   }
   async function refresh() {
     const ticket = ++refreshTicket;
-    const host = document.getElementById('changedQuestions');
-    const panelOpen = !!document.getElementById('panel')?.open;
-    const settingsVisible = panelOpen && (!document.querySelector('[data-pane="tools"]')?.hidden || !document.querySelector('[data-pane="backup"]')?.hidden || !!document.getElementById('appearanceStatus')?.open);
-    if (!host || (!(panelOpen && document.querySelector('[data-pane="practice"]')?.hidden === false) && !settingsVisible)) return;
+    const status=document.getElementById('changedQuestionsStatus');
+    if(!status||!document.getElementById('appearanceStatus')?.open)return;
     try {
       const entries = await load();
       await HazzardMCQ.loadAliases();
@@ -161,67 +159,8 @@ window.HazzardChanged = (() => {
       if(questions.length)counts.push(questions.length+' to redo');
       if(optional.length)counts.push(optional.length+' wording updates');
       const label='Changed questions · '+(counts.join(' · ')||'None to redo');
-      const status=document.getElementById('changedQuestionsStatus');if(status)status.textContent=label;
-      const details = document.createElement('details'), summary = document.createElement('summary');
-      details.className='changed-questions';
-      details.open=host.querySelector('details')?.open||false;
-      const title=document.createElement('strong'),count=document.createElement('small');
-      title.innerHTML=HazzardIcon('redo')+'Changed questions';
-      count.textContent=counts.join(' · ');
-      summary.append(title,count);
-      details.append(summary);
-      function runLink(href,text){
-        const link=document.createElement('a');
-        link.href=href;link.textContent=text;link.className='sim-entry';details.append(link);
-      }
-      if(questions.length)runLink('?chapter=bank&redo=1&q='+encodeURIComponent(questions[0].id),'Redo questions');
-      if(optional.length)runLink('?chapter=bank&redo=optional','Review wording updates');
-      const note = document.createElement('p');
-      note.textContent = 'You answered these before they were updated. Answer again to clear them.';
-      if(questions.length)details.append(note);
-      const list = document.createElement('ul'); list.className = 'rows';
-      let loadingStems=false;
-      async function populateList(){
-        if(!questions.length||!details.open||loadingStems||list.children.length)return;
-        loadingStems=true;
-        try{
-          const [all,topics]=await Promise.all([HazzardQuestionData.catalog(),fetch('data/mcq/topics.json').then(r=>{if(!r.ok)throw Error();return r.json();})]),byId=new Map(all.map(q=>[q.id,q]));
-          const practiceNumber=new Map(),perChapter=new Map();
-          for(const item of all){
-            if(item.kind!=='practice'||item.retired)continue;
-            const chapter=item.chapter||'',position=(perChapter.get(chapter)||0)+1;
-            perChapter.set(chapter,position);practiceNumber.set(item.id,position);
-          }
-          for(const entry of questions){
-            const q=byId.get(entry.id),row=document.createElement('li'),link=document.createElement('a');
-            link.href='?chapter=bank&redo=1&q='+encodeURIComponent(entry.id);
-            const topic=topics[q.topic]||q.chapterTitle||'General medicine';
-            const source=q.kind==='past'?HazzardEvidence.sittingLabel(q.t)+' · Q'+q.examNumber:'Practice'+(q.chapter&&!Number.isNaN(Number(q.chapter))?' · Ch. '+q.chapter:'')+' · Q'+practiceNumber.get(q.id);
-            link.textContent=source+' · '+topic;
-            link.title=window.HazzardPrivateBank?HazzardPrivateBank.plain(q.q):q.q;
-            const script=HazzardMCQ.questionScript({q:link.textContent});link.dir=script.dir;link.lang=script.lang;
-            row.append(link);list.append(row);
-          }
-        }catch{note.textContent='Question text could not load. Close and reopen the list to retry.';}
-        finally{loadingStems=false;}
-      }
-      details.addEventListener('toggle',populateList);
-      if(details.open)populateList();
-      if(questions.length)details.append(list);
-      host.hidden=false;
-      if(counts.length)host.replaceChildren(details);
-      else {
-        const empty=document.createElement('p');empty.className='meta';empty.textContent=label;host.replaceChildren(empty);
-      }
-    } catch {
-      const status=document.getElementById('changedQuestionsStatus');if(status)status.textContent='Changed questions could not be read.';
-      host.textContent = 'Changed questions could not be read. ';
-      const retry = document.createElement('button'); retry.textContent = 'Try again'; retry.onclick = refresh; host.append(retry);
-    }
-  }
-  const pane = document.querySelector('[data-pane="practice"]');
-  if (pane) {
-    new MutationObserver(() => { if (!pane.hidden) refresh(); }).observe(pane, {attributes:true,attributeFilter:['hidden']});
+      status.textContent=label;
+    }catch{status.textContent='Changed questions could not be read.';}
   }
   const appearanceStatus = document.getElementById('appearanceStatus');
   if (appearanceStatus) appearanceStatus.addEventListener('toggle', () => { if (appearanceStatus.open) refresh(); });
@@ -229,38 +168,6 @@ window.HazzardChanged = (() => {
     const target = document.querySelector(selector);
     if (target) new MutationObserver(() => { if (!target.hidden) refresh(); }).observe(target, {attributes:true,attributeFilter:['hidden']});
   }
-  // Keep the existing due updater; format its number as a Practice row and honor today's completed batch.
-  const reviewLink=pane?.querySelector('[data-review-link]');
-  let syncingPracticeDue=false;
-  async function syncPracticeDue(){
-    if(syncingPracticeDue||!window.HazzardReview?.batchStatus||!window.HazzardStudyHome?.catalog)return;
-    if(!reviewLink?.closest('[open]')&&localStorage.getItem(HazzardReview.KEY)===null&&localStorage.getItem(HazzardMCQ.KEY)===null)return;
-    syncingPracticeDue=true;
-    try{
-      const status=HazzardReview.batchStatus(await HazzardStudyHome.catalog());
-      if(!status.doneToday)return;
-      const countEl=reviewLink?.querySelector('[data-practice-due]');
-      if(countEl&&countEl.textContent===status.cap+' today ('+status.totalDue+' due)'){
-        countEl.textContent=status.completedToday?(status.totalDue>0?'Done for today · '+status.totalDue+' due':'Done for today'):status.remainingToday+' left today ('+status.totalDue+' due)';
-        reviewLink.classList.toggle('nothing-due',status.completedToday&&status.totalDue===0);
-      }
-      const tab=document.querySelector('#appTabs [data-tab="practice"]'),badge=tab?.querySelector('.review-due-count');
-      if(badge&&badge.textContent===String(status.cap)&&status.remainingToday!==status.cap){
-        badge.hidden=!status.remainingToday;
-        badge.textContent=status.remainingToday?String(status.remainingToday):'';
-        tab.setAttribute('aria-label',status.remainingToday?'Practice — '+status.remainingToday+(status.remainingToday===1?' question':' questions')+' left in today’s review ('+status.totalDue+' total due)':'Practice — today’s review done'+(status.totalDue?' ('+status.totalDue+' due later)':''));
-      }
-    }catch{}finally{syncingPracticeDue=false;}
-  }
-  function reviewRow(){
-    syncPracticeDue();
-    if(!reviewLink||reviewLink.querySelector('strong'))return;
-    const match=/Review \((.*)\)/.exec(reviewLink.textContent);if(!match)return;
-    const title=document.createElement('strong'),detail=document.createElement('small');
-    title.textContent='Review';detail.textContent=match[1]+' \u00b7 spaced repetition';
-    reviewLink.replaceChildren(title,detail);
-  }
-  if(reviewLink){new MutationObserver(reviewRow).observe(reviewLink,{childList:true,subtree:true,characterData:true});reviewRow();}
   addEventListener('pageshow', refresh);
   addEventListener('hazzard-reader-ready', refresh);
   addEventListener('storage', event => { if (event.key === HazzardMCQ.KEY || event.key === null) refresh(); });

@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v558",
+      "date": "2026-12-09",
+      "changes": [
+        "Open a chapter or search passage in one tap, follow your daily questions in Today, and review past-exam results by chapter."
+      ]
+    },
+    {
       "version": "v557",
       "date": "2026-12-09",
       "changes": [

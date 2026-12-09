@@ -366,6 +366,13 @@ window.HazzardFlashcards = (() => {
       for(const button of pane.querySelectorAll('[data-flash-grade]'))button.disabled=!session.revealed;
       if (focus) question.focus();
     } else {
+      const emptyDue = !daily && !session.ids.length && session.order === 'due';
+      const learn = element('flashcardLearnNew');
+      const unseen = emptyDue ? catalog.filter(item => (session.scope === 'all' || item.chapter === session.scope) && !records[item.id]).slice(0, 10) : [];
+      learn.hidden = !unseen.length;
+      learn.textContent = 'Learn ' + unseen.length + (unseen.length === 1 ? ' new card' : ' new cards');
+      learn.onclick = () => restart('all', unseen.map(item => item.id));
+      element('flashcardBrowseAll').hidden = !emptyDue;
       const again = session.ids.filter(id => records[id]?.grade === 'again').length;
       const know = session.ids.filter(id => records[id]?.grade === 'know').length;
       element('flashcardCount').textContent = session.scope === 'all' ? 'All chapters' : 'Chapter ' + session.scope;
@@ -630,7 +637,7 @@ window.HazzardFlashcards = (() => {
       '<div id="flashcardBack" dir="auto"></div><div class="flashcard-sources"><a id="flashcardSource" href="?home=1"></a><a id="flashcardContext" href="?home=1" hidden></a></div></div><div class="flashcard-actions"><button type="button" data-flash-grade="again" disabled>Again</button>' +
       '<button type="button" class="primary" data-flash-grade="know" disabled>Know</button></div></article>' +
       '<div id="flashcardCompletion" hidden><h2 id="flashcardDone" tabindex="-1">Deck complete</h2><p id="flashcardTotals"></p>' +
-      '<div class="flashcard-actions"><button type="button" id="flashcardReviewAgain">Repeat cards marked Again</button><button type="button" id="flashcardRestart">Repeat this deck</button></div></div>' +
+      '<div class="flashcard-actions"><button type="button" class="primary" id="flashcardLearnNew" hidden></button><button type="button" id="flashcardBrowseAll" hidden>Browse all</button><button type="button" id="flashcardReviewAgain">Repeat cards marked Again</button><button type="button" id="flashcardRestart">Repeat this deck</button></div></div>' +
       '<section id="dailyMemoryHook" hidden></section><p role="alert" id="flashcardError" hidden></p>';
     document.querySelector('main').append(pane);
     const dueButton=document.getElementById('homeFlashDue');
@@ -650,10 +657,7 @@ window.HazzardFlashcards = (() => {
       if(session?.revealed&&['1','2'].includes(e.key)){e.preventDefault();pane.querySelector('[data-flash-grade="'+(e.key==='1'?'again':'know')+'"]').click();}
     },true);
     element('flashcardUndoBtn').addEventListener('click',()=>{if(!saving&&lastUndo)pendingGrade=undoGrade();});
-    const row = document.createElement('li');
-    const launch=buttonFor('all'),name=document.createElement('strong'),detail=document.createElement('small');
-    name.textContent='Flashcards';detail.textContent='Recall and grade one card at a time';launch.replaceChildren(name,detail);row.append(launch);
-    element('resumePracticeRow')?.after(row);
+    element('flashcardBrowseAll').onclick = () => restart('all');
     element('flashcardOrder').onclick=event=>{const choice=event.target.closest('[data-order]');if(choice&&choice.dataset.order!==session?.order)restart(choice.dataset.order);};
     element('flashcardRestart').addEventListener('click', () => restart(session.order,session.ids));
     element('flashcardReviewAgain').addEventListener('click', () => {

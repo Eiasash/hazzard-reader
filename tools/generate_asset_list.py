@@ -100,7 +100,7 @@ paths.update({'js/flashcards.js', 'css/flashcards.css', 'data/flashcards.json'})
 paths.add('js/stats.js')
 paths.add('js/study-home.js')
 paths.add('js/answer-passage-aliases.js')
-paths.add('data/search-index.json')
+paths.update({'data/search-index.json','data/search-sections.json'})
 paths.add('data/redo-history.json')
 if (ROOT / 'data/mistake-cards.json').exists():
     paths.add('data/mistake-cards.json')

@@ -580,7 +580,11 @@ window.HazzardReading = (() => {
       if(el.closest('details:not([open])')&&!el.closest('summary'))continue;
       if(!section.has(key)){section.add(key);if(el.matches('.study-abbr'))el.dataset.abbrSectionFirst='1';}
       if(used.has(key))continue;used.add(key);
-      if(el.matches('.study-abbr')&&el.dataset.abbr)el.after(meta('span','reading-abbr-first',' ('+el.dataset.abbr+')'));
+      if(el.matches('.study-abbr')&&el.dataset.abbr){
+        const englishRun=el.closest('[data-bidi-edge],bdi[dir=ltr]');
+        if(englishRun&&clean(englishRun.textContent).toLowerCase().includes(el.dataset.abbr.toLowerCase()))continue;
+        el.after(meta('span','reading-abbr-first',' ('+el.dataset.abbr+')'));
+      }
     }
   }
   function finish(copy,{chapter,base,study,isStudy,next,nextId,readButton,flashcards}){
@@ -612,16 +616,23 @@ window.HazzardReading = (() => {
       if(original){card.hidden=original.hidden;original.classList.add('reading-flash-proxy');}
       nav.append(card);
     }
+    const actions=document.createElement('div');actions.className='reading-end-actions';
     if(next){
       const b=makeLink(he?'הפרק הבא':'Next chapter','?chapter='+encodeURIComponent(nextId),'reading-end-link');
-      b.setAttribute('aria-label',(he?'הפרק הבא: ':'Next chapter: ')+next.title);b.title=next.title;nav.append(b);
+      b.setAttribute('aria-label',(he?'הפרק הבא: ':'Next chapter: ')+next.title);b.title=next.title;actions.append(b);
     }
-    nav.append(readButton);copy.after(nav);
+    actions.append(readButton);nav.append(actions);copy.after(nav);
   }
   function prepareBook(copy,ch){
     if(copy.dataset.readingBook)return;copy.dataset.readingBook='1';
     const title=copy.querySelector(':scope>h1');
     if(!title)return;
+    for(const caption of copy.querySelectorAll('em')){
+      const m=/^\(printed\s+(\d+(?:[–—-]\d+)?)\)$/i.exec(clean(caption.textContent));
+      if(!m)continue;
+      const original=document.createElement('span');original.hidden=true;original.append(...caption.childNodes);
+      const display=meta('span','reading-printed-page','p'+m[1]);caption.append(original,display);
+    }
     const bylines=[];
     for(let el=title.nextElementSibling;el;el=el.nextElementSibling){
       if(el.matches('[data-reader-metadata],.chapter-byline')){if(el.matches('.chapter-byline'))bylines.push(el);continue;}
