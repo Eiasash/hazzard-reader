@@ -42,15 +42,11 @@ if mcq_images_dir.exists():
         if image_path.suffix.lower() in {'.png', '.jpg', '.jpeg', '.gif', '.webp'}:
             with Image.open(image_path) as image:
                 mcq_image_sizes[image_path.name] = list(image.size)
-index_path = ROOT / 'index.html'
-with index_path.open(encoding='utf-8', newline='') as source:
-    html = source.read()
-html, count = re.subn(r'const imageSizes=\{[^\n]+\};(?:window\.HazzardQuestionImages=\{[^\n]+\};)?',
-    'const imageSizes=' + json.dumps(image_sizes, separators=(',', ':')) + ';window.HazzardQuestionImages=' + json.dumps(mcq_image_sizes, separators=(',', ':')) + ';', html)
-if count != 1:
-    raise ValueError(f'Expected one chapter image-size map, found {count}')
-with index_path.open('w', encoding='utf-8', newline='') as target:
-    target.write(html)
+dimensions_path = 'js/image-dimensions.js'
+(ROOT / dimensions_path).write_text(
+    'window.HazzardChapterImages=' + json.dumps(image_sizes, separators=(',', ':')) + ';\n'
+    'window.HazzardQuestionImages=' + json.dumps(mcq_image_sizes, separators=(',', ':')) + ';\n',
+    encoding='utf-8', newline='\n')
 print(f'Generated dimensions for {len(image_sizes)} chapter images and {len(mcq_image_sizes)} question images')
 manifest = json.loads((ROOT / 'manifest.json').read_text(encoding='utf-8'))
 references = json.loads((ROOT / 'data/mcq/exam-references.json').read_text(encoding='utf-8'))
@@ -61,6 +57,7 @@ manifest['examShares'] = exam_shares
 manifest['examShareOrder'] = exam_share_order
 manifest['examYieldOrder'] = exam_yield_order
 paths = {'js/reader-input.js', 'js/chapter-content.js', 'js/reader-debug.js', 'js/reader-whats-new.js', 'css/reader-tools.css', 'data/changelog.json', 'index.html', 'manifest.json', 'js/marked.min.js', 'js/reader-markdown.js', 'js/mcq.js', 'js/mistake-cards.js', 'js/question-search.js', 'js/mcq-review.js', 'js/exam-simulation.js', 'js/reader-storage.js', 'js/reader-status.js', 'css/mcq.css', 'data/mcq/index.json', 'data/mcq/topics.json', 'data/mcq/collections.json', 'data/mcq/id-aliases.json', 'data/mcq/exam-references.json', 'data/mcq/hazzard8e-toc.json', 'js/exam-evidence.js', 'js/law-cards.js', 'css/law-cards.css', 'data/law-cards.json', 'js/memory-aids.js', 'css/memory-aids.css', 'data/memory-aids.json', 'js/drug-index.js', 'css/drug-index.css'}
+paths.add(dimensions_path)
 from generate_law_layout import generate as generate_law_layout
 paths.add(generate_law_layout())
 paths.update({'css/reader-accessibility.css', 'css/reader-theme.css', 'css/reader-design.css', 'css/home-dashboard.css', 'css/reading-layout.css', 'js/reading-layout.js'})

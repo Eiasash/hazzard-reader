@@ -27,5 +27,15 @@
       sheet.close();
       document.getElementById(link.hash.slice(1))?.focus({preventScroll:true});
     });
+    const steps=[...document.querySelectorAll('main > section[id^="step-"]')];
+    let frame=0;
+    addEventListener('scroll',()=>{
+      if(frame)return;
+      frame=requestAnimationFrame(()=>{
+        frame=0;
+        const step=steps.findLast(section=>section.getBoundingClientRect().top<=100);
+        if(step&&location.hash!=='#'+step.id)history.replaceState(history.state,'','#'+step.id);
+      });
+    },{passive:true});
   });
 })();
