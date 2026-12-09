@@ -669,7 +669,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
         reason?.querySelector('.mcq-option-lead')?.remove();
         return text(reason);
       });
-      parts.push([caption,paragraphs.join(' ').trim(),label+' '+letter]);
+      parts.push([caption,paragraphs.join(' ').trim(),label+' '+letter,questionScript({q:text(option)||letter})]);
     };
     if(Number.isInteger(selected)&&!accepted.includes(selected))reason(selected,he?'הבחירה שלך':'Your choice');
     const keyed=accepted.includes(selected)?selected:accepted.includes(q.c)?q.c:accepted[0];
@@ -677,10 +677,10 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     const trap=paragraphs.find(p=>/^(?:Trap|מלכודת|נקודת בלבול)\s*[:·—]/iu.test(text(p)));
     if(trap)parts.push([he?'מלכודת':'Trap',text(trap).replace(/^[^:·—]+[:·—]\s*/,'')]);
     const brief=document.createElement('div');brief.className='answer-brief';brief.dataset.readerMetadata='answer-preview';
-    for(const [label,raw,description] of parts){
+    for(const [label,raw,description,optionScript] of parts){
       const row=document.createElement('p'),caption=document.createElement('strong');
       row.dir=lang.dir;caption.textContent=label;
-      if(description){row.className='answer-option-summary';row.setAttribute('aria-label',description);caption.dir='auto';}
+      if(description){row.className='answer-option-summary';row.setAttribute('aria-label',description);caption.dir=optionScript.dir;caption.lang=optionScript.lang;}
       row.append(caption,' ',raw);brief.append(row);
     }
     const full=document.createElement('details'),summary=document.createElement('summary');

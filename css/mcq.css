@@ -88,6 +88,7 @@ body #readerViewport>.exam-return{margin-block-end:var(--tabs-height,52px)}
 .mcq-lab-table{border-collapse:collapse;font:400 var(--type-label)/1.45 var(--ui);text-align:left;white-space:normal;width:100%;max-width:100%;overflow-wrap:normal;word-break:normal}
 .mcq-lab-table th,.mcq-lab-table td{border:1px solid var(--rule);padding:6px 9px;background:var(--page);color:var(--ink)}
 .mcq-lab-table thead th{background:var(--soft)}
+@media(max-width:480px){.mcq-lab-table :is(th,td){padding-inline:3px}}
 .mcq-lab-table[dir="rtl"]{text-align:right}
 .mcq-lab-number{white-space:nowrap}
 .mcq-lab-table[dir="rtl"] p{margin:0}
@@ -156,8 +157,7 @@ body #readerViewport>.exam-return{margin-block-end:var(--tabs-height,52px)}
 #statsViewport :is(h1,h2,h3){font-family:var(--ui)}
 
 .mcq-short-bracket,.mcq-bracket-edge{white-space:nowrap}
-.mcq-stem .mcq-short-bracket{display:inline-block;inline-size:max-content;max-inline-size:100%;white-space:normal;overflow-wrap:anywhere;vertical-align:baseline}
-.mcq-option .mcq-short-bracket{white-space:normal;overflow-wrap:anywhere}
+:is(.mcq-stem,.mcq-option) .mcq-short-bracket{display:inline-block;inline-size:max-content;max-inline-size:100%;white-space:normal;overflow-wrap:anywhere;vertical-align:baseline}
 
 /* Explanation tables must fit the answer column, independently of Read tables. */
 .mcq-explanation table{max-inline-size:100%;overflow-wrap:anywhere}
@@ -408,6 +408,7 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 #mcqViewport .answer-brief{display:grid;gap:.55rem}
 #mcqViewport .answer-brief p{margin:0;line-height:1.55}
 #mcqViewport .answer-brief strong{font-family:var(--ui);font-weight:600;margin-inline-end:.25rem}
+.answer-option-summary[dir=ltr]>strong[dir=rtl],.answer-option-summary[dir=rtl]>strong[dir=ltr]{display:block;text-align:start}
 #mcqViewport .answer-full{border-block-start:1px solid var(--rule);margin-block-start:.7rem;padding-block-start:.2rem}
 #mcqViewport .answer-full>summary,.test-areas label,.mock-builder details>summary{min-block-size:44px;align-content:center;cursor:pointer}
 #mcqViewport .mcq-error-tags{display:flex;gap:.25rem;flex-wrap:nowrap}

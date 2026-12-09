@@ -2134,7 +2134,7 @@ document.addEventListener('pointerdown',e=>{
     if(el===root||el.matches('span,a'))el.draggable=false;
   }
 },true);
-function disableTextDrag(root){root.draggable=false;for(const el of root.querySelectorAll('span,a'))el.draggable=false;}
+function disableTextDrag(root){root.draggable=false;for(const el of root.querySelectorAll('a'))el.draggable=false;}
 addEventListener('hazzard-answer-highlights-ready',()=>{syncMarkingUI();});
 addEventListener('hazzard-answer-highlight-tap',()=>syncMarkingUI());
 addEventListener('hazzard-answer-highlight-error',e=>flash(e.detail,6000));
@@ -4598,11 +4598,11 @@ function openZoom(src){
   if(currentView==='reader'&&(readingPage||cid==='drugs')){zoomSavedY=readerScroll.scrollTop;zoomSavedAnchor=visibleReadingAnchor()||lastReadingAnchor;zoomSavedWidth=innerWidth;}
   else{zoomSavedY=null;zoomSavedAnchor=null;zoomSavedWidth=0;}
   const stage=zoom.querySelector('.zoom-stage');stage.replaceChildren();
-  const label=src.getAttribute?.('alt')||src.getAttribute?.('aria-label')||'Zoomed figure';
+  const label=src.getAttribute('alt')||src.querySelector(':scope>title')?.textContent||src.getAttribute('aria-label')||'Zoomed figure';
   zoom.setAttribute('aria-label',label);
   zoom.querySelector('.zoom-caption').textContent=src.closest('figure')?.querySelector('figcaption')?.innerText?.trim()||label;
   if(src.tagName.toLowerCase()==='img'){zEl=new Image();zEl.src=src.currentSrc||src.src;zEl.alt=src.alt||'';zEl._w=src.naturalWidth||Number(src.getAttribute('width'))||src.width;zEl._h=src.naturalHeight||Number(src.getAttribute('height'))||src.height}
-  else{const r=src.getBoundingClientRect();zEl=src.cloneNode(true);zEl.setAttribute('width',r.width);zEl.setAttribute('height',r.height);zEl._w=r.width;zEl._h=r.height}
+  else{const r=src.getBoundingClientRect();zEl=src.cloneNode(true);zEl.setAttribute('aria-label',label);zEl.removeAttribute('aria-haspopup');zEl.setAttribute('width',r.width);zEl.setAttribute('height',r.height);zEl._w=r.width;zEl._h=r.height}
   zLastTap.t=0;zEl.setAttribute('class','zoom-img');zEl.removeAttribute('tabindex');zEl.removeAttribute('role');zEl.removeAttribute('data-unit');zEl.removeAttribute('data-marked');zEl.style.width=zEl._w+'px';zEl.style.height=zEl._h+'px';stage.append(zEl);
   zoom.showModal();zFit();
   try{
@@ -4631,6 +4631,14 @@ zoom.querySelector('.zoom-actual').onclick=()=>{
   const stage=zoom.querySelector('.zoom-stage'),space=stage.clientHeight-zoom.querySelector('.zoom-caption').offsetHeight;
   zs.scale=1;zs.x=(stage.clientWidth-zEl._w)/2;zs.y=(space-zEl._h)/2;zApply();
 };
+zoom.addEventListener('keydown',event=>{
+  const direction={ArrowLeft:[1,0],ArrowRight:[-1,0],ArrowUp:[0,1],ArrowDown:[0,-1]}[event.key];
+  if(!direction||event.altKey||event.ctrlKey||event.metaKey||!zEl)return;
+  const stage=zoom.querySelector('.zoom-stage');
+  zs.x+=direction[0]*stage.clientWidth/5;
+  zs.y+=direction[1]*stage.clientHeight/5;
+  event.preventDefault();zApply();
+});
 zoom.querySelector('.zoom-close').onclick=()=>closeZoom(false);
 // After a pinch Chrome may omit the compatibility click for the next touch.
 const zoomBar=zoom.querySelector('.zoom-bar');let zoomBarTap=null;
@@ -4675,7 +4683,9 @@ const tableWidths=new ResizeObserver(entries=>{
 function resizeTable(value){
   tableScale=Math.min(3,Math.max(tableFit,value));
   const [less,more]=tableDialog.querySelectorAll('header button');
-  tableDialog.querySelector('.table-scroll').firstElementChild.style.zoom=tableScale;
+  const enlarged=tableDialog.querySelector('.table-scroll').firstElementChild;
+  enlarged.style.zoom=tableScale;
+  enlarged.style.setProperty('--control-hit-height',Math.max(44,44/tableScale)+'px');
   less.disabled=tableScale<=tableFit;more.disabled=tableScale===3;
 }
 function showTable(table){
@@ -4696,8 +4706,11 @@ function showTable(table){
   const enlarged=table.cloneNode(true);
   HazzardEvidence.cloneTableControls(table,enlarged);
   for(const node of enlarged.querySelectorAll('[id],[tabindex],[data-unit]')){
-    node.removeAttribute('id');node.removeAttribute('tabindex');node.removeAttribute('data-unit');
-    if(node.getAttribute('role')==='button')node.removeAttribute('role');
+    node.removeAttribute('id');node.removeAttribute('data-unit');
+    if(!node.matches('.study-abbr')){
+      node.removeAttribute('tabindex');
+      if(node.getAttribute('role')==='button')node.removeAttribute('role');
+    }
   }
   const stage=tableDialog.lastElementChild;
   tableDialog.dir=getComputedStyle(table).direction;tableDialog.lang=table.closest('[lang]')?.lang||document.documentElement.lang;
@@ -4751,9 +4764,11 @@ function installTableViewer(){
       return;
     }
     const title=wrap.previousElementSibling?.textContent.trim().match(/^Table\s+[\d.-]+[^\n]*/i)?.[0];
-    if(wrap.getAttribute('aria-label')==='Table')wrap.setAttribute('aria-label',title||'Table '+(index+1));
+    const he=cid==='law'||cid==='laws';
+    const tableName=title||(he?'טבלה ':'Table ')+(index+1);
+    if(wrap.getAttribute('aria-label')==='Table')wrap.setAttribute('aria-label',tableName);
     for(const th of table.querySelectorAll('th'))if(!th.textContent.trim()&&!th.children.length)th.setAttribute('role','presentation');
-    const button=document.createElement('button');button.type='button';button.className='open-table';button.textContent='Open table';button.setAttribute('aria-label','Open '+(title||'table '+(index+1))+' in full screen');button.dataset.readerMetadata='table';
+    const button=document.createElement('button');button.type='button';button.className='open-table';button.textContent=he?'פתיחת טבלה':'Open table';button.setAttribute('aria-label',he?'פתיחת '+tableName+' במסך מלא':'Open '+tableName+' in full screen');button.dataset.readerMetadata='table';
     table.before(button);
   });
 }
@@ -5067,6 +5082,9 @@ function showNotebookArrival(parts,snippet=''){
     landOnMatch(target);return true;
   }
   revealReading(nodes[0],{block:'center',inline:'nearest'});
+  const landing=nodes.find(node=>node.matches('[data-mark-key]'))||nodes[0].closest('[data-mark-key]')||nodes[0];
+  if(!landing.hasAttribute('tabindex'))landing.tabIndex=-1;
+  landing.focus({preventScroll:true});
   const first=ranges.flatMap(r=>[...r.getClientRects()]).find(rect=>rect.height>0),viewport=readerScroll.getBoundingClientRect(),topEdge=readingTopEdge();
   if(first&&(first.top<topEdge||first.bottom>viewport.bottom))readerScroll.scrollTop+=first.top-topEdge-Math.max(24,(viewport.bottom-topEdge)*.25);
   clearTimeout(notebookArrivalTimer);for(const node of arrivalParts)node.classList.remove('notebook-arrival-fallback');arrivalParts=[];
@@ -6602,6 +6620,7 @@ async function landAtRoute(url,state,back,snap=null){
         exam?.querySelector('.exam-count-toggle[aria-expanded="false"]')?.click();
       }
       setTimeout(()=>{
+        if(location.href!==url.href||!t.isConnected)return;
         if(examBack?.anchor===h && Number.isFinite(examBack.offset)){
           const offset=t.getBoundingClientRect().top-readerScroll.getBoundingClientRect().top;
           readerScroll.scrollBy({top:offset-examBack.offset,behavior:'instant'});
@@ -6613,6 +6632,11 @@ async function landAtRoute(url,state,back,snap=null){
           landedScrollTop=readerScroll.scrollTop;
         }
         else if(!HazzardSections.jump(h)){if(/^book-/.test(h))landOnMatch(t);else{HazzardStudyPage.reveal(t);t.scrollIntoView();}}
+        if(!back&&document.documentElement.hasAttribute('data-keyboard-navigation')){
+          const target=t.matches('a.pg')?(t.closest('p,li,figure,h1,h2,h3')||t):t;
+          if(!target.matches('a[href],button,input,select,textarea,summary,[tabindex]'))target.tabIndex=-1;
+          target.focus({preventScroll:true});
+        }
       },60);
       done=true;
     }
@@ -7554,8 +7578,9 @@ function showBookHint(){
   }catch{return;}
   const heading=copy.querySelector('h1');
   if(!heading)return;
-  const tip=document.createElement('aside');tip.className='read-highlight-tip';tip.dataset.readerMetadata='tip';tip.dir='ltr';tip.lang='en';
-  tip.innerHTML='<span>Tip: Press and drag any words to highlight.</span><button type="button" class="quiet">Dismiss</button>';
+  const he=cid==='law';
+  const tip=document.createElement('aside');tip.className='read-highlight-tip';tip.dataset.readerMetadata='tip';tip.dir=he?'rtl':'ltr';tip.lang=he?'he':'en';
+  tip.innerHTML=he?'<span>להדגשה, לחצו לחיצה ממושכת וגררו על פני המילים.</span><button type="button" class="quiet">סגירה</button>':'<span>Tip: Press and drag any words to highlight.</span><button type="button" class="quiet">Dismiss</button>';
   const remember=()=>{
     if(highlightHintSeen)return;
     highlightHintSeen=true;saveDisplay();

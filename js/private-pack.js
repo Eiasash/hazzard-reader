@@ -9,27 +9,6 @@
 (() => {
 'use strict';
 
-// ---- Theme and text size, read-only from the reader's display setting --------------------------------
-const root = document.documentElement;
-const darkQuery = matchMedia('(prefers-color-scheme: dark)');
-let display = {};
-function readDisplay() {
-  try { const value = JSON.parse(localStorage.getItem('stage-a-display-v4')); display = value && typeof value === 'object' ? value : {}; }
-  catch { display = {}; }
-}
-function applyDisplay() {
-  const dark = display.theme === 'dark' || (display.theme !== 'light' && darkQuery.matches);
-  root.dataset.theme = dark ? 'dark' : 'light';
-  root.dataset.textSize = display.size || 'small';
-  root.dataset.font = display.font === 'inter' ? 'inter' : 'noto';
-  root.style.setProperty('--fs', String({small: 1, medium: 1.125, large: 1.25}[display.size] || 1));
-  const meta = document.querySelector('meta[name="theme-color"]');
-  if (meta) meta.content = getComputedStyle(document.documentElement).getPropertyValue('--page').trim();
-}
-readDisplay(); applyDisplay();
-darkQuery.addEventListener?.('change', applyDisplay);
-addEventListener('storage', event => { if (event.key === null || event.key === 'stage-a-display-v4') { readDisplay(); applyDisplay(); } });
-
 // ---- Storage: one IndexedDB database, keys are "<pack id>|<item id>" --------------------------------
 // v1 packs hold questions; v2 packs may also hold Study notes (shown by js/private-bank.js in the reader's Study pages).
 const DB_NAME = 'hazzard-private-packs-v1', FORMAT = 'hazzard-private-pack-v1', FORMAT_V2 = 'hazzard-private-pack-v2';
@@ -287,6 +266,7 @@ function el(tag, props = {}, ...children) {
 const number = n => Number(n).toLocaleString('en-GB');
 const day = time => { const d = new Date(time); return [d.getDate(), d.getMonth() + 1].map(n => String(n).padStart(2, '0')).join('.') + '.' + d.getFullYear(); };
 const LETTERS = 'ABCDEFGHIJ';
+const questionCount = n => number(n) + (n === 1 ? ' question' : ' questions');
 let main, imageURLs = [], view = 'home', current = null, lastResult = null, optionNotes = 0;
 function releaseImages() { for (const url of imageURLs) URL.revokeObjectURL(url); imageURLs = []; }
 function show(nodes, title = 'Private question packs') {
@@ -310,6 +290,11 @@ async function addImages(host, pack) {
 function richBlock(className, html) {
   const block = el('div', {class: className});
   block.append(displayHTML(html));
+  for (const part of [block, ...block.querySelectorAll('p,li,th,td,figcaption')]) {
+    part.dir = 'auto';
+    if (/^\P{L}*\p{Script=Hebrew}/u.test(part.textContent)) part.lang = 'he';
+    else if (/^\P{L}*\p{Script=Latin}/u.test(part.textContent)) part.lang = 'en';
+  }
   // Wide tables scroll inside their own box, never the page.
   for (const table of block.querySelectorAll('table')) { const wrap = el('div', {class: 'pp-table'}); table.replaceWith(wrap); wrap.append(table); }
   return block;
@@ -342,7 +327,7 @@ async function renderHome(message = '') {
     try {
       const meta = await importFile(file, text => { status.textContent = text; });
       const noteText = meta.noteChapters?.length ? 'Notes for ' + number(meta.noteChapters.length) + ' chapters' : '';
-      await renderHome('Imported “' + meta.title + '”: ' + [meta.count ? number(meta.count) + ' questions' : '', noteText].filter(Boolean).join(' and ') +
+      await renderHome('Imported “' + meta.title + '”: ' + [meta.count ? questionCount(meta.count) : '', noteText].filter(Boolean).join(' and ') +
         (meta.skipped ? ' (' + number(meta.skipped) + ' incomplete question' + (meta.skipped === 1 ? '' : 's') + ' left out)' : '') + '.');
     } catch (error) {
       importButton.disabled = false;
@@ -386,7 +371,7 @@ async function packCard(pack) {
   if (!pack.count) return el('section', {class: 'pp-card', 'aria-label': pack.title}, el('h2', {text: pack.title}), notesLine, remove);
   return el('section', {class: 'pp-card', 'aria-label': pack.title},
     el('h2', {text: pack.title}),
-    el('p', {class: 'pp-meta', text: number(pack.count) + ' questions · imported ' + day(pack.importedAt) + (pack.skipped ? ' · ' + number(pack.skipped) + ' left out' : '')}),
+    el('p', {class: 'pp-meta', text: questionCount(pack.count) + ' · imported ' + day(pack.importedAt) + (pack.skipped ? ' · ' + number(pack.skipped) + ' left out' : '')}),
     notesLine,
     counts.answered ? el('p', {class: 'pp-meta', text: 'Answered ' + number(counts.answered) + ' · right ' + number(counts.right) + ' · missed ' + number(counts.missed)}) : null,
     el('label', {class: 'pp-field'}, el('span', {text: 'Topic'}), select),

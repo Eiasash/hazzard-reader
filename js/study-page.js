@@ -473,17 +473,19 @@ window.HazzardStudyPage = (() => {
       if (!tipEl) {
         tipEl = document.createElement('div');
         tipEl.id = 'abbrTip';
-        tipEl.setAttribute('role', 'tooltip');
         tipEl.dataset.readerMetadata = 'abbr-tip';
         tipEl.hidden = true;
-        document.body.append(tipEl);
       }
+      const host=target.closest('#tableViewer .table-scroll')||document.body;
+      if(tipEl.parentElement!==host)host.append(tipEl);
       if (activeAbbr) activeAbbr.removeAttribute('aria-describedby');
       activeAbbr = target;
       tipPinned = pinned;
       target.setAttribute('aria-describedby', 'abbrTip');
       tipEl.replaceChildren(document.createTextNode(target.textContent + ' — ' + expansion));
       const href = target.tagName === 'A' ? target.getAttribute('href') : '';
+      tipEl.setAttribute('role', href ? 'dialog' : 'tooltip');
+      if(href)tipEl.setAttribute('aria-label', expansion);else tipEl.removeAttribute('aria-label');
       if (href && href.startsWith('#')) {
         const jump = document.createElement('a');
         jump.className = 'abbr-tip-jump';
@@ -496,6 +498,7 @@ window.HazzardStudyPage = (() => {
           const defEl = document.getElementById(href.slice(1));
           if (!defEl) return;
           const u = new URL(location.href);
+          if(target.closest('#tableViewer'))u.searchParams.delete('table');
           if (window.HazzardRevisionFocus?.on?.() && (window.HazzardRevisionFocus.hides?.(defEl) || defEl.offsetParent === null)) {
             u.searchParams.delete('focus');
           }
@@ -561,12 +564,15 @@ window.HazzardStudyPage = (() => {
         if (event.key === 'Escape' && tipEl && !tipEl.hidden) {
           event.preventDefault();
           event.stopPropagation();
+          const trigger=activeAbbr,returnFocus=tipEl.contains(document.activeElement);
           hideAbbrTip();
+          if(returnFocus)trigger?.focus({preventScroll:true});
           return;
         }
         if ((event.key === 'Enter' || event.key === ' ') && event.target?.matches?.(ABBR_SEL) && !isMarkedAbbr(event.target)) {
           event.preventDefault();
           showAbbrTip(event.target, true);
+          if(tipEl&&!tipEl.hidden)tipEl.querySelector('.abbr-tip-jump')?.focus({preventScroll:true});
         }
       }, true);
       document.addEventListener('scroll', hideAbbrTip, {capture: true, passive: true});
@@ -757,6 +763,9 @@ window.HazzardStudyPage = (() => {
             el.tabIndex = 0;
           }
           el.className = 'study-abbr';
+          el.setAttribute('role','button');
+          el.setAttribute('aria-description', hit.exp);
+          if(defId)el.setAttribute('aria-haspopup','dialog');
           el.dataset.abbr = hit.exp;
           el.textContent = hit.rawTok;
           frag.append(el);
