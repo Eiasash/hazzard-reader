@@ -3580,7 +3580,10 @@ async function chapterIndex(){
 }
 const yieldToReader=()=>window.scheduler?.yield?.()||new Promise(resolve=>setTimeout(resolve,0));
 function bankSearchIndex(){
-  return bankTextIndex ||= Promise.all([HazzardQuestionData.catalog(),readingJSON('data/mcq/search-options.json')]).then(async ([catalog,options])=>{
+  return bankTextIndex ||= Promise.all([
+    HazzardQuestionData.catalog(),readingJSON('data/mcq/search-options.json'),
+    readingJSON('data/mcq/reader-chapters.json').catch(()=>({}))
+  ]).then(async ([catalog,options,chapters])=>{
     const rows=[];let slice=performance.now();
     for(const item of catalog){
       if(item.retired)continue;
@@ -3588,7 +3591,9 @@ function bankSearchIndex(){
       const choices=item.privatePack&&window.HazzardPrivateBank?item.o.map(HazzardPrivateBank.plain):options[item.id];
       if(!Array.isArray(choices)||choices.length!==item.o.length)throw Error('Question search options unavailable');
       const stem=window.HazzardPrivateBank?HazzardPrivateBank.plain(item.q):item.q;
-      rows.push({item,fields:[stem,...choices,item.id].map(cleanSearchSnippet)});
+      const chapter=chapters[item.id];
+      rows.push({item:chapter?{...item,chapter:chapter[0],chapterTitle:chapter[1]}:item,
+        fields:[stem,...choices,item.id].map(cleanSearchSnippet)});
       if(performance.now()-slice>12){await yieldToReader();slice=performance.now();}
     }
     return rows;
