@@ -128,11 +128,8 @@ In the last 3 months of life, **proxy prognostic understanding lowered burdensom
 ```flow
 Patient lacks decision-making capacity from advanced dementia or delirium (p. 1092) -> Review written advance directive and prior patient-surrogate conversations (p. 1093)
 Applicable advance directive resolves the clinical choice (p. 1093)?
-yes: Honor the documented advance directive preferences (p. 1093)
-no: Apply substituted judgment ("What would they choose?"), or best-interest standard only if no basis exists to infer wishes (p. 1093)
-Persistent ethical conflict over best interest (p. 1093)?
-yes: Consult medical center administration for next steps (p. 1093)
-no: Document aligned care plan and educate family proactively on future illness stages (p. 1093)
+yes: Honor the documented advance directive preferences and educate family proactively on future illness stages (p. 1093)
+no: Apply substituted judgment ("What would they choose?"), or best-interest standard only if wishes cannot be inferred; consult medical center administration if ethical conflict persists (p. 1093)
 ```
 
 ### Israeli legal framework for surrogate decisions

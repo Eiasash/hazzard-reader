@@ -254,11 +254,10 @@ Severe native aortic stenosis and bioprosthetic valves are nonvalvular AF and ta
 **Algorithm — atrial fibrillation anticoagulation selection (pp. 1202–1203)**
 
 ```flow
-Calculate CHA2DS2-VASc and HAS-BLED scores and assess frailty, liver, renal function, and drug interactions (p. 1202)
-Does the patient have valvular AF (moderate-to-severe mitral stenosis or a mechanical heart valve) (p. 1203)?
-yes: Prescribe warfarin with INR monitoring regardless of CHA2DS2-VASc score (p. 1203)
-no: Prescribe a DOAC first-line (apixaban and edoxaban show lower major bleeding at age >= 75), checking renal function and Child-Pugh class (p. 1202)
-Correct modifiable bleeding risks (blood pressure, alcohol, NSAIDs, unneeded antiplatelets) and follow labs regularly (p. 1202)
+Calculate CHA2DS2-VASc and HAS-BLED scores, use shared decision-making, assess frailty, cognition, liver and renal function, and drug interactions, and correct modifiable bleeding risks (pp. 1202–1203)
+Valvular AF (moderate-to-severe mitral stenosis or mechanical valve) OR nonvalvular AF meeting stroke-risk threshold (CHA2DS2-VASc >= 2 in men or >= 3 in women, Table 77-8) (p. 1203)?
+yes: For valvular AF, prescribe warfarin regardless of CHA2DS2-VASc score (p. 1203); for eligible nonvalvular AF, prescribe a DOAC over warfarin (dosing by renal function and avoiding Child-Pugh C, or B and C for rivaroxaban), or consider LAA occlusion if chronic anticoagulation is contraindicated (pp. 1202–1203)
+no: Low stroke-risk nonvalvular AF below anticoagulation threshold: do not start routine oral anticoagulation; control modifiable cardiovascular risks and reassess CHA2DS2-VASc periodically (pp. 1202–1203)
 ```
 
 ### Selecting and dosing oral anticoagulants

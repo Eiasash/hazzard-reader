@@ -338,7 +338,7 @@ Increasing **physical activity and exercise** is among the most effective treatm
 ```flow
 Screen older cancer patients (17% to 25% prevalence, closely linked to pain) and exclude medical mimics with TSH, vitamin B12, calcium, and liver function tests (p. 1392)
 Are prominent poor appetite and insomnia present alongside depression in a patient with cancer (p. 1392)?
-yes: Consider mirtazapine (second-line), which addresses mood, appetite, and sleep with minimal side effects (p. 1392)
+yes: Start a first-line SSRI, or consider second-line mirtazapine when addressing mood, poor appetite, and insomnia together is prioritized (p. 1392)
 no: Start a first-line SSRI (such as sertraline or citalopram), preferred over tricyclics in ischemic heart disease, conduction defects, BPH, or uncontrolled glaucoma (p. 1392)
 ```
 

@@ -240,11 +240,11 @@ General anesthesia is unsafe in frail, cardiopulmonary-unstable patients. Exampl
 
 ```flow
 Suspect acute biliary disease despite atypical signs (>50% lack fever, nausea, or vomiting, and 33% even with gangrene or perforation) (p. 1345)
-Perform initial transabdominal ultrasound (90% accuracy for gallstones, only 20%-38% sensitive for CBD stones) (p. 1345)
+Start IV fluids, analgesia, and antibiotics when infection is suspected -> perform initial transabdominal ultrasound (90% accuracy for gallstones, 20%-38% sensitive for CBD stones) (p. 1345)
 Are CBD stones or ascending cholangitis (Charcot triad) suspected despite negative ultrasound (p. 1345)?
-yes: Confirm with MRCP or EUS (94% sensitive, 95% specific), then perform therapeutic ERCP sphincterotomy and stone extraction (p. 1345)
-no: Start IV fluids, antibiotics, and analgesia for acute cholecystitis, and consider HIDA scan if cystic-duct obstruction is uncertain (p. 1345)
-Is the patient fit for general anesthesia and surgery (p. 1346)?
+yes: Confirm with MRCP or EUS (94% sensitive, 95% specific) and perform therapeutic ERCP sphincterotomy and stone extraction before definitive gallbladder management (p. 1345)
+no: Consider HIDA scan if cystic-duct obstruction in acute cholecystitis remains uncertain (p. 1345)
+When acute cholecystitis requires source control, is the patient fit for general anesthesia and surgery (p. 1346)?
 yes: Perform early same-admission laparoscopic cholecystectomy (p. 1346)
 no: Perform percutaneous cholecystostomy drainage as a bridge or definitive source control, including in acalculous cholecystitis (p. 1346)
 ```
@@ -295,10 +295,8 @@ Severe AP frequently requires intensive care unit (ICU) multiorgan support. **Pr
 
 ```flow
 Confirm clinical diagnosis with amylase or lipase >=3x ULN (lipase more sensitive and stays elevated longer) -> Measure admission triglycerides before fluids lower them (p. 1348)
-Are gallstones and heavy alcohol use absent in an older adult (p. 1348)?
-yes: Maintain high suspicion for underlying pancreatic malignancy and evaluate with cross-sectional imaging (p. 1348)
-no: Give bowel rest, analgesia, and IV fluids (within 72 hours improves outcomes) plus AUD intervention if alcohol-related (p. 1349)
-Is ascending cholangitis or biliary obstruction present in gallstone pancreatitis (p. 1349)?
+Start bowel rest, analgesia, and IV fluids within 72 hours; evaluate for pancreatic malignancy with cross-sectional imaging when gallstones and heavy alcohol use are absent, or provide AUD intervention if alcohol-related (pp. 1348–1349)
+Gallstone pancreatitis complicated by ascending cholangitis or persistent biliary obstruction (p. 1349)?
 yes: Perform urgent ERCP with biliary sphincterotomy and stone extraction (p. 1349)
 no: Avoid routine urgent ERCP and avoid prophylactic antibiotics in sterile necrosis, reserving imipenem and drainage for CT-proven infected necrosis (p. 1349)
 ```
