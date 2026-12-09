@@ -403,6 +403,7 @@ window.HazzardSimulation = (() => {
         if(wasTimed!==isTimed)requestAnimationFrame(()=>dispatchEvent(new Event('resize')));
         for(const img of host.querySelectorAll('img'))img.onerror=()=>{img.replaceWith(Object.assign(document.createElement('p'),{textContent:'Question image unavailable. Reconnect to download it.'}));};
         if(s?.status==='submitted'&&host.querySelector('.mcq-explanation')){const q=questions(s,all)[s.position];linkifyReviewReferences(q);HazzardMCQ.answerOverview(host.querySelector('.mcq-explanation'),q,q.o.map((_,i)=>i),scoreAccepted(q,s.sitting));HazzardMCQ.summaryPassage(host.querySelector('.mcq-explanation'),summaryURL(q,reviewTargetFor(q)));window.HazzardAnswerHighlights?.attach(host.querySelector('.mcq-explanation'),q,q.o.map((_,i)=>i));}
+        if(host.querySelector('.mcq-question'))window.HazzardTables?.question(host,questions(s,all)[s.position]);
         HazzardMCQ.dockActions(host);
         tick();requestAnimationFrame(remember);
       }catch(e){HazzardHealth.error('simulation render',e);host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page"><p role="alert">'+esc(HazzardHealth.plain(e,'The exam simulation could not be shown. Reload the reader and try again.'))+'</p></div>';}

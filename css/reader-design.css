@@ -418,7 +418,7 @@ body :is(#mcqViewport,#reader,#library,#flashcardView,#panel)
   margin-block:.45em;padding:.45em .9em;border-radius:8px;
   background:var(--primary-blue);color:var(--primary-text);font-weight:600;text-align:center;text-decoration:none
 }
-#mcqViewport .practice-result-actions>button:not(.primary):enabled {
+#mcqViewport .practice-empty:not(.today-complete) .practice-result-actions>button:not(.primary):enabled {
   border:1px solid var(--rule);border-radius:8px;padding:.4em .8em;color:var(--accent);background:var(--surface)
 }
 

@@ -216,9 +216,7 @@ window.HazzardPrivateBank = (() => {
           if(standaloneTable){figure=document.createElement('figure');figure.append(standaloneTable);}
           for(const wrap of (figure||body).querySelectorAll('.private-table-scroll')){
             const table=wrap.querySelector('table');if(!table)continue;
-            wrap.classList.add('table-wrap');const button=document.createElement('button');
-            button.type='button';button.className='open-table';button.textContent='Open table';
-            button.setAttribute('aria-label','Open private study table in full screen');table.before(button);
+             wrap.classList.add('table-wrap');
           }
           if (figure) {
             group.append(figure); list = null; continue;
@@ -237,17 +235,18 @@ window.HazzardPrivateBank = (() => {
     // The Summary renders in steps (sections, then their regrouping and order): place the notes once it has settled.
     await settled(copy);
     if (!copy.isConnected || copy.querySelector('[data-reader-metadata="private-notes"]')) return;
-    const fold=copy.querySelector('details[data-reading-extra="hams"]');
-    if(fold){fold.append(box);watchImages();return;}
     const section = copy.querySelector(':scope > #hams-8e');
     const after = section?.nextElementSibling?.matches('.hams-notes') ? section.nextElementSibling : null;
-    if (after) after.append(box);
+    const target=copy.querySelector('details[data-reading-extra="hams"]')||after;
+    if (target) target.append(box);
     else {
       const fold=document.createElement('details'),heading=document.createElement('summary');
       fold.className='reading-extra';fold.dataset.readingExtra='hams';heading.textContent='From Ham’s Primary Care Geriatrics 8e';fold.append(heading,box);
       const tail = [...copy.children].find(el => el.matches(TRAILING));
       if (tail) tail.before(fold); else copy.append(fold);
     }
+    // Store only a locator and a generic label for tables from private notes.
+    window.HazzardTables?.mount(box,chapter,{chapter:String(chapter)},null,'private');
     watchImages();
   }
   const TRAILING = '.chapter-nav,.study-flashcards,[data-study-flashcards],.memory-aids,#memory-aids,[data-reader-metadata="memory-aids"],.study-cram,.endcap';
