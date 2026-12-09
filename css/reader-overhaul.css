@@ -14,8 +14,6 @@
 .book-heading-prefix,.book-heading-prior {display:none}
 [data-mark-key] .book-heading-prefix,.book-heading-prefix:has([data-mark-key]),.book-heading-prior:has([data-mark-key]) {display:inline}
 .book-heading-prior:has([data-mark-key])+[data-reader-metadata=canonical-title] {display:none}
-#copy :is(p,li,td,th,blockquote) {line-height:1.65}
-#copy :is(p,li,blockquote)[lang=he] {line-height:1.72}
 #copy :is(h2,h3,h4) {text-wrap:pretty;overflow-wrap:break-word}
 #copy :is(h2,h3,h4,h5,h6):not(summary *) {scroll-margin-block-start:calc(var(--reading-top-clearance,var(--active-header-height,50px)) + 8px)}
 #copy>h2,#copy.study-v2>h2 {margin:1.45em 0 .58em;padding-top:.78em;border-block-start:1px solid var(--rule);font-weight:600}
@@ -36,11 +34,10 @@
 #copy .reader-plate,#copy figure:not(.point-rail) {margin:1.25em 0;padding:12px;background:var(--surface);border:1px solid var(--rule);border-radius:12px}
 #copy figure img {display:block;max-inline-size:100%;height:auto;margin-inline:auto;cursor:zoom-in}
 #copy .reader-plate>p {margin:0}
-#copy .reader-plate figcaption {margin-block-start:9px;color:var(--muted);font:400 var(--type-control)/1.47 var(--ui)}
 #copy .reader-plate figcaption :is(p,blockquote) {border:0;padding:0;background:transparent;font:inherit;color:inherit}
 #copy .open-table {min-block-size:44px;min-height:44px;padding:3px 4px;margin:0 0 2px auto;border:0;background:transparent;color:var(--accent);font:600 var(--type-label)/1.35 var(--ui);text-decoration:none}
 #copy figure:has(.continuous-caption) {padding:0;margin:1em 0;border:0;background:transparent}
-#copy .continuous-caption {margin:.35em 0 0;color:var(--muted);font:400 var(--type-control)/1.45 var(--ui)}
+#copy .continuous-caption {margin:.4em 0 0}
 #copy .continuous-caption details {margin:0;border:0;padding:0}
 #copy .continuous-caption details>summary {display:none}
 #copy .continuous-caption .printed-figure-caption {margin:0;background:transparent;border:0;padding:0;color:inherit;font:inherit}

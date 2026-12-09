@@ -71,7 +71,7 @@ window.HazzardReview = (() => {
   function result(previous,{correct,unsure,review=false},now=Date.now()){
     const counts=review||isDue(previous,day(now));
     const r={...scheduled(previous||blank()),unsure,gradedAt:now,at:Math.max(now,(previous?.at||0)+1)};
-    if(!correct||unsure)return {...r,active:true,step:advance(r.step,false),due:window.HazzardPlan?.capDue(plus(day(now),1),day(now)) || plus(day(now),1)};
+    if(!correct)return {...r,active:true,step:advance(r.step,false),due:window.HazzardPlan?.capDue(plus(day(now),1),day(now)) || plus(day(now),1)};
     // With an exam date set, a longer interval stops just before the exam.
     if(counts&&(r.active||!previous)){r.active=true;r.step=advance(r.step,true);r.due=window.HazzardPlan?HazzardPlan.capDue(plus(day(now),STEPS[r.step]),day(now)):plus(day(now),STEPS[r.step]);}
     return r;
@@ -131,7 +131,7 @@ window.HazzardReview = (() => {
       const r=review.items[id],q=byId.get(id);
       if(!r||!q||day(r.at)!==yesterday)return false;
       const a=HazzardChanged.priorAnswer(q,answers[id]);
-      return r.unsure||(a?.checked&&!q.accepted.includes(a.selected));
+      return a?.checked&&!q.accepted.includes(a.selected);
     });
     // Leave a place for an older due item even on a day with a full batch of new misses.
     const priority=fresh.slice(0, fresh.length<dueIds.length ? size-1 : size);

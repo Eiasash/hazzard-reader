@@ -153,7 +153,6 @@ html body #copy#copy p.revision-switch>a.chapter-revision-link,html body.revisio
 
 /* v451 final pass (06.12). */
 /* Quick revision: memory-aid source and Tested lines at the citation size of the Full summary (65% of body), not 65% of the smaller card text. */
-#copy section.memory-aid p.memory-aid-source{font-size:calc(var(--type-body) * .65)}
 /* Quick revision switch: the Full summary half is one full-height tap target, like the other half. */
 html body.revision-focus #copy#copy>p.revision-focus-bar.revision-switch>a[href]{display:flex!important;align-self:stretch;min-block-size:36px!important;min-height:36px!important;block-size:auto!important;height:auto!important}
 /* Home small print never under 12 px. */

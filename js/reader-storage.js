@@ -11,8 +11,8 @@ window.HazzardStorage = (() => {
   keys.add(HazzardMCQ.SETTINGS_KEY);
   keys.add(HazzardMCQ.PLACE_KEY);
   keys.add(HazzardReview.KEY);
-  keys.add(HazzardSimulation.KEY);
-  keys.add(HazzardFlashcards.KEY);
+  keys.add(HazzardExamAttempts.KEY);
+  keys.add(HazzardFlashcardStore.KEY);
   keys.add(HazzardPlan.KEY);
   const highlightKey=key=>typeof key==='string'&&key.startsWith('stage-a-highlights-v1:')&&!key.includes('-unreadable-');
   const owns=key=>typeof key==='string'&&(keys.has(key)||highlightKey(key));
@@ -98,7 +98,7 @@ window.HazzardStorage = (() => {
   else if(key===READING_KEY)valid=isRecord(value)&&isRecord(value.chapters)&&Object.values(value.chapters).every(p=>isRecord(p)&&Number.isFinite(p.ratio)&&p.ratio>=0&&p.ratio<=1&&typeof p.read==='boolean'&&(p.readAt===undefined||Number.isSafeInteger(p.readAt)&&p.readAt>=0));
   else if(key===MISSED_KEY)valid=isRecord(value)&&isRecord(value.questions)&&Object.entries(value.questions).every(([id,p])=>/^(?:\d+s|laws|articles):(?:recall-)?\d+$/.test(id)&&isRecord(p)&&(p.grade===0||p.grade===1)&&Number.isFinite(p.at));
   else if(key===HazzardAnswerHighlights.KEY)valid=HazzardAnswerHighlights.valid(value);
-  else if(key===HazzardFlashcards.KEY)valid=HazzardFlashcards.valid(value);
+  else if(key===HazzardFlashcardStore.KEY)valid=HazzardFlashcardStore.valid(value);
   else if(key===HazzardPlan.KEY)valid=HazzardPlan.valid(value);
   else if(key===HazzardMCQ.KEY)valid=HazzardMCQ.validStore(value);
   else if(key===HazzardMCQ.PAPER_KEY)valid=HazzardMCQ.validPaper(value);
@@ -111,7 +111,7 @@ window.HazzardStorage = (() => {
   else if(key===HazzardMCQ.GENERATED_FLAGS_KEY)valid=HazzardMCQ.validGeneratedFlags(value);
   else if(key===HazzardMCQ.SYSTEM_KEY)valid=HazzardMCQ.validSystem(value);
   else if(key===HazzardReview.KEY)valid=HazzardReview.valid(value);
-  else if(key===HazzardSimulation.KEY)valid=HazzardSimulation.valid(value);
+  else if(key===HazzardExamAttempts.KEY)valid=HazzardExamAttempts.valid(value);
   else if(key===HazzardMCQ.VIEW_KEY)valid=HazzardMCQ.validView(value);
   else if(key==='hazzard-timer-v2'||key==='hazzard-timer-v1')valid=isRecord(value);
   else if(key==='hazzard-chapters-sort-v1')valid=['number','title','yield','recent','weak'].includes(value);
@@ -129,10 +129,10 @@ window.HazzardStorage = (() => {
     }catch{return false;}
   }
   // Unreadable stores stay byte-for-byte intact until an explicit recovery.
-  const sharedRecoveryStore=key=>key===DRILL_KEY||key===MOCK_KEY||key===MISSED_KEY||key===REMOVALS_KEY||key===HazzardFlashcards.KEY||key===HazzardPlan.KEY;
+  const sharedRecoveryStore=key=>key===DRILL_KEY||key===MOCK_KEY||key===MISSED_KEY||key===REMOVALS_KEY||key===HazzardFlashcardStore.KEY||key===HazzardPlan.KEY;
   const readerStore=key=>key===PLACE_KEY||key===BOOKMARK_KEY||key===READING_KEY||sharedRecoveryStore(key)||key===HazzardAnswerHighlights.KEY||highlightKey(key);
   const protectedStores=new Map([
-    [HazzardFlashcards.KEY,{label:'Flashcard progress',fresh:'flashcard progress',empty:HazzardFlashcards.empty}],
+    [HazzardFlashcardStore.KEY,{label:'Flashcard progress',fresh:'flashcard progress',empty:HazzardFlashcardStore.empty}],
     [HazzardAnswerHighlights.KEY,{label:'Answer-key highlights',fresh:'answer-key highlights',empty:HazzardAnswerHighlights.empty}],
     [PLACE_KEY,{label:'Reading place',fresh:'reading place',empty:()=>({chapters:{}})}],
     [BOOKMARK_KEY,{label:'Bookmarks',fresh:'bookmarks',empty:()=>[]}],
@@ -152,7 +152,7 @@ window.HazzardStorage = (() => {
     [HazzardMCQ.GENERATED_FLAGS_KEY,{label:'Generated-practice flags',fresh:'generated-practice flags',empty:()=>[]}],
     [HazzardMCQ.SYSTEM_KEY,{label:'Source choices',fresh:'source choices',empty:()=>({version:1,selected:false,at:0,flags:{}})}],
     [HazzardMCQ.PAPER_KEY,{label:'Saved paper',fresh:'paper',empty:()=>({version:1,settings:{length:25,sources:['past','practice'],year:'all',level:'all',topic:'all'},paper:null,at:0})}],
-    [HazzardSimulation.KEY,{label:'Exam simulation',fresh:'simulation',empty:()=>({version:1,at:0,session:null,history:{}})}],
+    [HazzardExamAttempts.KEY,{label:'Exam simulation',fresh:'simulation',empty:()=>({version:1,at:0,session:null,history:{}})}],
     [HazzardPlan.KEY,{label:'Exam date and error log',fresh:'exam date and error log',empty:HazzardPlan.empty}]
   ]);
   function protectedStore(key){
@@ -202,7 +202,7 @@ window.HazzardStorage = (() => {
   }
   function preserveUnreadable(key,raw){
   // Grades own one key. Keep its raw value there until explicit recovery.
-  if(key===HazzardFlashcards.KEY)return;
+  if(key===HazzardFlashcardStore.KEY)return;
   const date=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Jerusalem',year:'numeric',month:'2-digit',day:'2-digit'}).format().replaceAll('-','');
   const base=key+'-unreadable-'+date;let side=base;
     if(raw===null)return;
