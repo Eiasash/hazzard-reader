@@ -43,6 +43,9 @@ body #chapterHeader #findToggle {right:48px}
 .reader-standalone #bottomSlot #appTabs > [aria-current=page] {
   color:var(--accent);font-weight:600;box-shadow:inset 0 3px var(--accent);
 }
+@media(max-width:899px) {
+  .reader-standalone #appTabs {--nav-bar-height:calc(48px + env(safe-area-inset-bottom,0px))}
+}
 
 /* Simple lists: a shared touch target, spacing and only one rule between adjacent rows. */
 :where(#desk,#panel,#reader,#mcqViewport,#statsViewport) {

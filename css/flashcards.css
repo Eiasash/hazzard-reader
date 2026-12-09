@@ -45,10 +45,16 @@
 }
 
 .flashcard-sources {
+  margin-block: .2em;
+}
+.flashcard-sources summary {
+  color:var(--accent);
+  align-content:center;
+  cursor:pointer;
+}
+.flashcard-sources > div {
   display: grid;
   justify-items: start;
-  gap: 0;
-  margin-block: .2em;
 }
 
 .flashcard-sources a {
