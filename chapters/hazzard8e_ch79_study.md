@@ -91,6 +91,16 @@ Measure **supine and standing BP** at baseline and every follow-up visit. Nearly
 
 Chapter 79 defines postural hypotension as an SBP fall of **20 mm Hg or more** within several minutes. Consensus criteria add a DBP fall of 10 mm Hg or more within 3 minutes. In the Systolic Blood Pressure Intervention Trial (SPRINT), nearly 10% of candidates were excluded. Their standing SBP fell below 110 mm Hg after 1 minute.
 
+**Algorithm — blood pressure measurement, diagnosis, and secondary evaluation (p. 1222)**
+
+```flow
+Seated 5 minutes, feet on floor, proper cuff, validated or AOBP device (p. 1222) -> Never diagnose on one reading; average ≥9 readings across 3 office visits or confirm via home or 24-hour ambulatory BP (p. 1222)
+Obtain supine and standing BP at baseline and follow-up to detect ≥20 mm Hg systolic postural drop (p. 1222)
+Abrupt or primarily diastolic hypertension, pressor drugs (NSAIDs, steroids), or sleep apnea present (p. 1222)?
+yes: Evaluate targeted secondary causes (especially renovascular disease), review pressor medications, and assess sleep apnea (p. 1222)
+no: Essential systolic hypertension (>90% of older adults); assess target-organ damage and cardiovascular risk factors (p. 1222)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=79#p1219">Hazzard p. 1219</a>, <a href="?chapter=79#p1222">p. 1222</a>; Harrison 22e, pp. 159, 2134–2135, 3880; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11067441/">AHA scientific statement, 2024</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13550040/">Giacona and Vongpatanasin, 2026</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4988796/">Williamson et al. JAMA 2016</a>.</p>
 
 ## Evaluation and secondary causes
@@ -145,6 +155,15 @@ SPRINT stopped early at **3.14 years** with no overall excess in serious adverse
 > Current practice (not the book): Post-SPRINT cardiovascular and mortality benefits disappeared by median 8.8 years (hazard ratios 1.02 and 1.08) as systolic pressure rose toward 140 mm Hg; in type 2 diabetes, targeting below 120 mm Hg reduced events by 21%.
 
 In **SPRINT Memory and Cognition in Decreased Hypertension (SPRINT-MIND)**, the 17% drop in probable dementia was not statistically significant. The SPRINT magnetic resonance imaging (SPRINT-MRI) substudy showed slower white-matter hyperintensity progression. Total brain volume did not differ between treatment arms.
+
+```chart
+type: bar
+title: SPRINT intensive SBP (<120 vs <140 mm Hg) risk reductions at age ≥75 (%)
+Primary composite cardiovascular events (NNT 27) | 34% | p. 1223
+All-cause mortality (NNT 41) | 33% | p. 1223
+Mild cognitive impairment (SPRINT-MIND) | 19% | p. 1223
+Composite MCI or probable dementia (SPRINT-MIND) | 15% | p. 1223
+```
 
 > Current practice (not the book): Extended SPRINT-MIND follow-up confirmed lower mild cognitive impairment (hazard ratio 0.87) but uncertain dementia reduction; a community program targeting below 130/80 mm Hg cut all-cause dementia by 15%.
 
@@ -253,6 +272,16 @@ When stage 1 hypertension persists after 6 months of lifestyle therapy, start a 
 **Stage 2 hypertension** almost always requires at least two agents. Initiate two drugs at reduced doses from the outset. Trials averaged two drugs for <140/90 mm Hg and three drugs for <130/80 mm Hg.
 
 > Current practice (not the book): The 2025 AHA/ACC favors a single-pill two-drug combination for stage 2 hypertension; the 2024 ESC (and 2026 Israeli paper at age ≥80) allows initial monotherapy in age ≥85, frailty, or orthostatic hypotension.
+
+**Algorithm — initiating antihypertensive therapy in older adults (p. 1225)**
+
+```flow
+Confirmed hypertension without acute target-organ emergency (p. 1224)
+Stage 2 hypertension (SBP ≥140 or DBP ≥90 mm Hg) (p. 1225)?
+yes: Start two reduced-dose drugs upfront (typically thiazide plus synergistic or compelling-indication agent) and titrate gradually (p. 1225)
+no: Stage 1 without diabetes (SBP 130 to 139 mm Hg), try 6 months of lifestyle modification, then start reduced-dose thiazide (chlorthalidone) if still above goal (p. 1225)
+Monitor supine and standing BP at every visit; if seated SBP <130 mm Hg causes postural hypotension, base target on standing BP (p. 1223)
+```
 
 ### Thiazide-type diuretics and aldosterone receptor blockers
 

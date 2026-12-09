@@ -112,6 +112,16 @@ Many receiving facilities lack on-site pharmacies and central supply. Phone unav
 
 Fourth, perform **high-quality medication reconciliation** at every care interface. The next section details the required sources and five sequential steps.
 
+**Algorithm — safe hospital discharge and inter-team handoff pathway (p. 251–252, 255–257)**
+
+```flow
+Engage patient and caregiver early to align goals, assess capacity, and match post-acute setting acuity (p. 251–252, 255–256) -> Teach medication management, follow-up care, worsening red flags, and contact info via observed performance (p. 256)
+Are last-minute medication or equipment order changes needed before transfer (p. 256)?
+yes: Phone the receiving facility before patient transport in addition to updating the standardized discharge summary (p. 256–257)
+no: Have one familiar clinician sign a standardized EMR summary with interdisciplinary input and complete nurse-to-nurse verbal handoff (p. 256–257)
+Complete formal medication reconciliation and reinforce learning through early postdischarge follow-up contacts (p. 256–257)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=18#p253">Hazzard p. 253</a>, <a href="?chapter=18#p255">p. 255–257</a>.</p>
 
 ## High-quality medication reconciliation
@@ -139,6 +149,16 @@ Execute **five core steps** in sequence at every care transition. Never skip ver
 5. Communicate the unified list to the patient, caregivers, and receiving team while documenting all changes.
 
 To prevent postdischarge drift, World Health Organization (WHO) guidance stresses documenting **stop dates** for temporary inpatient courses. Also specify hold parameters, required monitoring laboratory tests, and temporarily held chronic medications needing outpatient reassessment.
+
+**Workflow — formal medication reconciliation across care interfaces (p. 257)**
+
+```flow
+Gather preadmission history from patient and caregiver interview, past records, and community pharmacy or external providers (p. 257) -> Build complete current list including OTC drugs, herbals, vitamins, supplements, and nonoral agents (p. 257) -> Build list of medications to be prescribed and compare both lists (p. 257)
+Discrepancies such as omissions, additions, duplications, or dosing errors identified (p. 257)?
+yes: Make explicit clinical decisions on each discrepancy and document all regimen changes in the chart (p. 257)
+no: Confirm appropriateness of each medication and dose for the receiving setting (p. 257)
+Communicate the unified reconciled medication list to the patient, caregiver, and next clinical team (p. 257)
+```
 
 <p class="section-sources">Sources: <a href="?chapter=18#p257">Hazzard p. 257</a>; World Health Organization (WHO) 2019 (Harrison's 22e).</p>
 
@@ -188,6 +208,13 @@ Develop longitudinal care plans and dementia-specific advance directives early t
 A classic case involved an 87-year-old woman with Alzheimer disease (cognitive score 23/30) needing thickened liquids after pneumonia. At discharge, diet orders were omitted and her **primary care physician (PCP)** was never notified. Staff also made flawed assumptions about teaching and capacity, and she was readmitted 5 days later with aspiration pneumonia. This case underscores the need for reliable order transmission and individualized assessment.
 
 Late-life care transitions are common. Over **80%** experience at least one transition in the last 6 months of life. One-third experience four or more transitions during that period. Persons with dementia undergo more transitions in the last 3 months of life than those without.
+
+```chart
+type: bar
+title: Health care transitions in the last 6 months of life (%)
+At least one transition (more than) | 80% | p. 260
+Four or more transitions (approximately) | 33% | p. 260
+```
 
 Burdensome late-life transfers may not improve quality of life. They include three high-risk patterns:
 

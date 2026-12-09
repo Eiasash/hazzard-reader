@@ -76,6 +76,15 @@ Prescribers and dispensers should explain safe use, storage, and disposal in pla
 
 Effective nonopioid medications and nonmedication strategies treat many painful conditions. Therefore, **opioids should not be first-line treatment for most pain conditions**.
 
+**Algorithm — medication review, antibiotic stewardship, and opioid counseling (p. 288–290)**
+
+```flow
+Conduct a comprehensive medication review covering prescriptions, supplements, interactions, and costs (p. 288) -> Prescribe exact antibiotic quantities and advise safe disposal of leftover pills (p. 289)
+Opioid being considered for pain management (p. 289–290)?
+yes: Prefer nonopioid and nonmedication strategies first; if prescribed, counsel on side effects, tapering, addiction, overdose, and leftover disposal (p. 289–290)
+no: Maintain nonopioid pain plan and revisit medication affordability and adherence (p. 288, 290)
+```
+
 ### Medical cannabis
 
 Interest in medical cannabis among older adults has outpaced primary-care screening and rigorous geriatric safety trials. In <a href="?chapter=21#book-figure-21-2">Figure 21-2</a>, willingness to ask a clinician or belief in pain relief differs from current use. Both also differ from proven analgesic efficacy. Many older adults are open to discussing medical cannabis yet are rarely asked during routine visits.
@@ -179,6 +188,15 @@ Informal conversations with family are more common than completed legal document
 
 Clinicians should actively invite advance care planning conversations and help facilitate formal documentation. Confirm that trusted surrogates understand the patient's values and can locate the directive in a crisis. Remind patients to **regularly review previous plans** so they remain accurate.
 
+**Workflow — advance care planning from values to documentation (p. 294)**
+
+```flow
+Proactively invite discussion of personal values, goals, and serious-illness care preferences (p. 294) -> Share preferences with likely surrogate decision-makers such as family or friends (p. 294)
+Legal advance care documents already completed (p. 294)?
+yes: Confirm trusted surrogates know the wishes and review plans regularly so they stay accurate (p. 294)
+no: Address barriers such as discomfort or not knowing how, and facilitate medical durable power of attorney and advance directive completion (p. 294)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=21#p293">Hazzard p. 293–295</a> · <a href="?chapter=21#book-figure-21-5">Figure 21-5</a> · <a href="?chapter=21#book-figure-21-6">Figure 21-6</a> · <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/02/shnaton-2024-internet.pdf#page=137">Brookdale Shnaton 2024, Table 2.21 (p. 135)</a> · CBS Social Survey 2022–2024 &amp; 2022 Household Data (Brookdale Shnaton 2025, p. 187, p. 233, p. 255)</p>
 
 ## Social aspects of health and well-being
@@ -224,6 +242,15 @@ Older adults with chronic illness or impaired mobility face heightened risks dur
 - A shared evacuation and contact plan
 
 For patients using essential electric medical equipment, a medication refill does not address power loss. Ask explicitly whether the patient has an **alternative power source**. Verify transport plans and accessible written emergency instructions. Confirm who can step in if routine household support is disrupted.
+
+**Workflow — disaster and outage preparedness for older adults (p. 296–297)**
+
+```flow
+Check for a 7-day supply of essential medications, health supplies, food, and water (p. 297) -> Confirm enrollment in local emergency alerts and an evacuation plan discussed with family or friends (p. 297)
+Uses essential medical equipment requiring electricity (p. 297)?
+yes: Verify an alternative power source and contingency plan for power outages lasting over a day (p. 296–297)
+no: Review mobility, chronic-condition, and support-network plans for severe weather or evacuation (p. 296–297)
+```
 
 ### Pets
 

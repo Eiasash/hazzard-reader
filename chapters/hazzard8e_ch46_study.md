@@ -185,6 +185,10 @@ Skin failure or terminal ulcers present as sacral color changes near death. They
 
 ## Wound assessment, offloading, and nutrition in treatment
 
+![Table 46-2: General characteristics of moisture retentive dressing categories (p. 693)](hazzard8e_ch46_table46-2_p693.webp)
+
+![Table 46-2 (continued): General characteristics of moisture retentive dressing categories (p. 694)](hazzard8e_ch46_table46-2-continued_p694.webp)
+
 ### Serial wound assessment and healing benchmarks
 
 Record full baseline wound status at every initial evaluation. Weekly reassessment then tracks size, tissue type, periwound skin, drainage, and infection:
@@ -367,13 +371,9 @@ Recurrence ranges from 30% to 70% and is higher in younger paraplegic patients t
 
 ```flow
 Lower-extremity injury -> verify arterial supply before debridement (p. 696)
-Stable dry eschar on heel or ischemic limb? (p. 688)
-yes: Leave eschar intact; do not remove or debride (p. 688)
-no: Assess infection, necrosis extent, and tunneling (p. 696)
-Sepsis, advancing cellulitis, extensive necrosis, infected bone, or unclear tunneling? (p. 696)
-yes: Perform surgical or sharp debridement; avoid autolytic care (p. 696)
-no: Stagnant non-infected bed -> enzymatic collagenase (avoid iodine/silver) or autolytic (p. 696)
-Clean debrided bed -> start NPWT if poor granulation or excess exudate (p. 697)
+Stable dry eschar on heel or ischemic limb without infection (p. 688)?
+yes: Leave stable dry eschar intact as a biological cover; do not remove or debride, and monitor closely for infection (p. 688)
+no: Debridement indicated: use urgent surgical or sharp debridement for sepsis, advancing cellulitis, extensive necrosis, infected bone, or unclear tunneling; otherwise use enzymatic collagenase (avoid iodine or silver) or autolytic care, then consider NPWT on clean beds with poor granulation (pp. 696–697)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=46#p695">Hazzard p. 695–697</a>, <a href="?chapter=46#p688">p. 688–689</a>; NPIAP 2016; <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6b6fbfc6-98fa-46aa-88ef-ab00fbb08ffd">Collagenase prescribing information</a>; IPIG 4th ed. 2026 (WC3–WC4).</p>

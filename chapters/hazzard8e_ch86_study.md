@@ -236,6 +236,19 @@ Asymptomatic gallstones need no treatment because their natural history is benig
 
 General anesthesia is unsafe in frail, cardiopulmonary-unstable patients. Examples include a bedbound 92-year-old with advanced dementia developing atrial fibrillation and pulmonary congestion despite IV fluids and antibiotics. **Percutaneous cholecystostomy (gallbladder drainage)** provides nonoperative source control, including in acalculous cholecystitis, as a bridge or definitive therapy. For patients declining surgery, ursodiol dissolves cholesterol stones only, with at least 50% recurrence.
 
+**Algorithm — diagnosing and managing acute biliary disease in older adults (p. 1345)**
+
+```flow
+Suspect acute biliary disease despite atypical signs (>50% lack fever, nausea, or vomiting, and 33% even with gangrene or perforation) (p. 1345)
+Start IV fluids, analgesia, and antibiotics when infection is suspected -> perform initial transabdominal ultrasound (90% accuracy for gallstones, 20%-38% sensitive for CBD stones) (p. 1345)
+Are CBD stones or ascending cholangitis (Charcot triad) suspected despite negative ultrasound (p. 1345)?
+yes: Confirm with MRCP or EUS (94% sensitive, 95% specific) and perform therapeutic ERCP sphincterotomy and stone extraction before definitive gallbladder management (p. 1345)
+no: Consider HIDA scan if cystic-duct obstruction in acute cholecystitis remains uncertain (p. 1345)
+When acute cholecystitis requires source control, is the patient fit for general anesthesia and surgery (p. 1346)?
+yes: Perform early same-admission laparoscopic cholecystectomy (p. 1346)
+no: Perform percutaneous cholecystostomy drainage as a bridge or definitive source control, including in acalculous cholecystitis (p. 1346)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=86#p1338">Hazzard p. 1338</a>, <a href="?chapter=86#p1344">p. 1344–1346</a>; Harrison 22e, p. 2733</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-79233eb27b6824ea7b609f8d">Asked 1x · 2021</a></p>
 
@@ -278,6 +291,16 @@ Hazzard advises bowel rest, IV fluids (improving outcomes within 72 hours), and 
 
 Severe AP frequently requires intensive care unit (ICU) multiorgan support. **Prophylactic antibiotics are not indicated** for predicted severe AP or sterile necrosis. CT-proven infected necrosis warrants pancreatic-penetrating antibiotics like imipenem, diagnostic aspiration, and drainage or debridement. Pseudocysts occur in ~10% of cases and are drained (endoscopic cystogastrostomy, interventional radiology, or surgery) only if symptomatic.
 
+**Algorithm — evaluating and managing acute pancreatitis in older adults (p. 1348)**
+
+```flow
+Confirm clinical diagnosis with amylase or lipase >=3x ULN (lipase more sensitive and stays elevated longer) -> Measure admission triglycerides before fluids lower them (p. 1348)
+Start bowel rest, analgesia, and IV fluids within 72 hours; evaluate for pancreatic malignancy with cross-sectional imaging when gallstones and heavy alcohol use are absent, or provide AUD intervention if alcohol-related (pp. 1348–1349)
+Gallstone pancreatitis complicated by ascending cholangitis or persistent biliary obstruction (p. 1349)?
+yes: Perform urgent ERCP with biliary sphincterotomy and stone extraction (p. 1349)
+no: Avoid routine urgent ERCP and avoid prophylactic antibiotics in sterile necrosis, reserving imipenem and drainage for CT-proven infected necrosis (p. 1349)
+```
+
 ### Chronic pancreatitis
 
 Chronic pancreatitis is a progressive fibroinflammatory disorder causing pancreatic atrophy, duct strictures, calcifications, exocrine and endocrine loss, and dysplasia. **Alcohol use disorder accounts for ~70%** of cases, followed by idiopathic disease. In older adults, always exclude an obstructing pancreatic tumor.
@@ -310,6 +333,15 @@ Only **~15% lack vascular invasion or distant metastases** at diagnosis and qual
 | Serous cystadenoma (SCN) | Glycogen-rich cells; amylase **<250 U/L**, CEA **<10 ng/mL** | Extremely low; **~30%** of neoplasms, central scar, women **>70 yr** |
 | Mucinous cystic neoplasm (MCN) | Mucin cells ± dysplasia; amylase **<250 U/L**, CEA **>192 ng/mL** | **Up to 20%**; peripheral calcification, no duct link; **resect** if fit |
 | Intraductal papillary mucinous neoplasm (IPMN) | Mucin cells ± dysplasia; amylase **<250 U/L**, CEA **>192 ng/mL** | **50%** main-duct (**resect**) vs **10%** branch-duct (resect or monitor); communicates with duct |
+
+```chart
+type: bar
+title: Malignancy risk of pancreatic cystic lesions (%)
+Main-duct IPMN (CEA > 192 ng/mL, resect if fit) | 50% | p. 1350
+Mucinous cystic neoplasm (up to, CEA > 192 ng/mL, resect if fit) | 20% | p. 1350
+Branch-duct IPMN (CEA > 192 ng/mL, resect or monitor) | 10% | p. 1350
+Pseudocyst (amylase > 250 U/L, drain only if symptomatic) | 0% | p. 1350
+```
 
 <p class="section-sources">Sources: <a href="?chapter=86#p1349">Hazzard p. 1349–1350</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7295005/">International Cancer of the Pancreas Screening (CAPS) Consortium, 2020</a>; Harrison 22e, pp. 671–672</p>
 

@@ -64,6 +64,8 @@ The Neuropsychiatric Inventory (NPI) and its variations can be a useful tool in 
 
 <a id="p921"></a>**[p. 921]**
 
+![Table 60-1: Neuropsychiatric symptoms (p. 921)](hazzard8e_ch60_table60-1_p921.webp)
+
 **Table 60-1 — Neuropsychiatric symptoms**  *(printed 921)*
 
 | Domain | Examples of symptoms |
@@ -101,6 +103,8 @@ For acute, new-onset NPS in dementia, work-up with a physical examination and la
 
 Differential diagnosis for NPS includes: medical conditions, delirium and primary psychiatric disorders such as major depression, bipolar disorder schizophrenia, etc. Presentation with acute changes in cognition and behavior should raise suspicion for delirium, and the underlying medical cause for delirium should be investigated accordingly.
 
+![Table 60-2: Common contributing causes of neuropsychiatric symptoms (p. 922)](hazzard8e_ch60_table60-2_p922.webp)
+
 **Table 60-2 — Common contributing causes of neuropsychiatric symptoms**  *(printed 922)*
 
 - A biological stress or delirium due to a recurrent or new medical condition
@@ -111,6 +115,8 @@ Differential diagnosis for NPS includes: medical conditions, delirium and primar
 - Sensory deficit (eg, unable to see or hear properly without the use of eyeglasses or hearing aids)
 - Unsophisticated caregiving (eg, poor communication, rushing patient)
 - Medication side effects
+
+![Table 60-3: Medications with anticholinergic activity, which have increased risk of causing delirium (p. 922)](hazzard8e_ch60_table60-3_p922.webp)
 
 **Table 60-3 — Medications with anticholinergic activity, which have increased risk of causing delirium**  *(printed 922)*
 
@@ -290,6 +296,8 @@ Due to the elevated risk of extrapyramidal side effects, typical antipsychotics,
 
 ### Antidepressants
 
+![Table 60-8: Select antipsychotic dosages and side effects (p. 928)](hazzard8e_ch60_table60-8_p928.webp)
+
 **Table 60-8 — Select antipsychotic dosages and side effects**  *(printed 928)*
 
 | Medication | Formulationsᵃ | Recommended daily dose for treating NPS in dementia | Side effectsᵇ |
@@ -309,6 +317,8 @@ Due to the elevated risk of extrapyramidal side effects, typical antipsychotics,
 > **US drug information.** The formulations and doses refer to US products at publication. Israeli registration and reimbursement can differ from US practice, and newer approvals may change the available choices. Exam questions on this table use these values. For a specific product in Israel, check its current local label.
 
 Aside from depression, antidepressants are also used to treat other NPS, including anxiety, agitation, and apathy. Up to 50% of community dwelling older adults with dementia in <a id="p929"></a>**[p. 929]** ⟨2026: Q52⟩ the United States are prescribed antidepressants. Although systematic reviews of the literature have found limited evidence to support the efficacy of antidepressants in the treatment of depression, anxiety, and apathy in dementia, there is emerging evidence for their use in agitation. A summary of dosing and side effects of antidepressants is in Table 60-9.
+
+![Table 60-9: Antidepressant oral dosages and side effects (p. 929)](hazzard8e_ch60_table60-9_p929.webp)
 
 **Table 60-9 — Antidepressant oral dosages and side effects**  *(printed 929)*
 

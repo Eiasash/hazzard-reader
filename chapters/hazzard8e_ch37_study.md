@@ -77,6 +77,14 @@ ISB creates ethical tension between patient autonomy and preventing trauma to fa
 - **Performance anxiety and widower's syndrome:** Equating masculinity with sexual speed and magnitude fuels self-reinforcing anxiety, depression, and stress. Widower's syndrome is failure to achieve erection after a spouse's death.
 - **Inability to climax or resolution without ejaculation:** University of Chicago rates were ~16% at ages 57 to 64. Prevalence reached 33% at age 75 and older.
 
+```chart
+type: line
+title: Erectile dysfunction prevalence by age group (Olmsted County cohort, %)
+Ages 50 to 59 | 6% | p. 550
+Ages 60 to 69 | 17% | p. 550
+Age 70 and older | 39% | p. 550
+```
+
 ### Vascular disease and sentinel cardiovascular risk
 
 **Vascular disease is the most common cause of ED** (<a href="?chapter=37#book-table-37-2">Table 37-2</a>). It includes atherosclerotic arterial occlusive disease and corpora cavernosal venous leak. Penile hypoxia replaces cavernosal smooth muscle with connective tissue. This impairs sinusoidal expansion and compression of draining subtunical venules.
@@ -133,6 +141,14 @@ Oral **phosphodiesterase type 5 (PDE-5) inhibitors** are first-line ED therapy (
 - **Contraindications and interactions:** Strictly contraindicated with nitrates because synergistic vasodilation causes severe hypotension. Use caution with alpha-adrenergic blockers for LUTS/BPH due to additive hypotension.
 - **Adverse effects:** Headache, flushing, rhinitis, dyspepsia, myalgias, dizziness, back pain, and lowered blood pressure. Sildenafil and vardenafil cross-react with retinal phosphodiesterase type 6 (PDE-6), causing visual disturbances like a "blue haze."
 
+**Algorithm — evaluation and stepped management of erectile dysfunction (p. 551)**
+
+```flow
+Screen for ED, take sexual/partner history, evaluate diabetes, occult CVD (<70 y), depression, and medications (p. 551) -> Address lifestyle, offending drugs, and reversible causes (p. 551) -> Is patient taking nitrates (p. 552)?
+yes: Oral PDE-5 inhibitors contraindicated, consider intracavernous PGE1, vacuum device (ring <=30 min), or penile implant (p. 552)
+no: Offer first-line oral PDE-5 inhibitor (45% to 90% efficacy), caution with alpha-blockers, empty stomach for sildenafil/vardenafil (p. 552)
+```
+
 ### Local pharmacotherapy, vacuum devices, implants, and rarely used oral agents
 
 | Modality | Reported efficacy | Key rules and adverse effects |
@@ -181,6 +197,14 @@ Check calculated or equilibrium-dialysis free testosterone when sex hormone-bind
 - **Meta-analysis of hypogonadal trials:** Across 1,779 symptomatic men with morning testosterone ≤ 10.4 nmol/L (≤ 300 ng/dL), treatment lasted ≥ 12 weeks. Testosterone yielded modest, significant gains in libido, erectile function, and sexual satisfaction.
 - **Testosterone Trials (Sexual Function Trial):** Enrolled 459 older men (mean age 72) with low libido. Two morning mass-spectrometry testosterone levels were < 9.5 nmol/L (< 275 ng/dL). One year of therapy gave moderate, sustained gains in sexual activity, libido, and erectile function. International Index of Erectile Function (IIEF) gains were clinically meaningful yet smaller than PDE-5 inhibitors. IIEF gains did not track sex-steroid rises, whereas libido and activity did without a single threshold.
 - **Eugonadal men:** Testosterone does NOT improve libido, sexual activity, or erectile function with normal testosterone. For PDE-5 inhibitor nonresponders, adding testosterone helps severe hypogonadism, not eugonadal men.
+
+**Algorithm — hypogonadism diagnosis and testosterone therapy (p. 552)**
+
+```flow
+Sexual symptoms or signs of testosterone deficiency (low libido, ED, lost spontaneous erections) (p. 552) -> Consistently low morning (preferably fasting) serum testosterone on >=2 occasions (p. 552)?
+yes: Confirmed hypogonadism, testosterone therapy yields modest-to-moderate gains in libido, activity, and ED (p. 553)
+no: Eugonadal man, testosterone does NOT improve libido, activity, or ED, treat ED directly instead (p. 553)
+```
 
 > Current practice (not the book): In TRAVERSE, testosterone was noninferior for major cardiovascular events (**7.0% vs 7.3%**). It increased atrial fibrillation, acute kidney injury, pulmonary embolism, and fractures (hazard ratio 1.43). Desire and activity improved, not erectile function.
 

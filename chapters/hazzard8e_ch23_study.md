@@ -134,6 +134,14 @@ Clinicians often miss unhealthy substance use during routine visits. Common barr
 | CAGE (4 items, 0–4) and CAGE Adapted to Include Drugs (CAGE-AID) | ≥1 in older adults and women | 86% sensitivity, 78% specificity for lifetime AUD; misses binge use and cannot distinguish current from past use; CAGE-AID unvalidated in older adults |
 | Multi-substance tools (NIDA Quick Screen V1.0, TAPS, WHO ASSIST) | Any positive screen | Not specifically validated in older adults; cover past-year alcohol, tobacco, prescription misuse, and illicit drugs |
 
+```chart
+type: bar
+title: Sensitivity of older-adult alcohol screening tools (%)
+MAST-G (cutoff ≥5 of 24 items) | 95% | p. 322
+CARET (comorbidity and medication algorithm) | 91% | p. 323
+CAGE (cutoff ≥1, lifetime AUD) | 86% | p. 323
+```
+
 ### Screening follow-up and assessment
 The National Institute on Drug Abuse (NIDA) Quick Screen V1.0 screens four past-year categories. These include alcohol, tobacco, nonmedical prescriptions, and illicit drugs.
 
@@ -173,6 +181,16 @@ Motivational interviewing (MI) explores ambivalence through shared decision-maki
 
 Problem-solving therapy (PST) defines one problem, selects a feasible solution, and tracks adjustments. Suspected SUD warrants warm handoffs to age-tailored specialty care. Refer patients to 12-step groups such as Alcoholics Anonymous (AA) and Narcotics Anonymous (NA).
 
+**Algorithm — SBIRT screening, assessment, and referral pathway (p. 321–324, 326)**
+
+```flow
+Screen with nonstigmatizing language using age-adjusted tools such as AUDIT, AUDIT-C, MAST-G, or CARET (p. 321–323) -> Complete DSM-5 SUD assessment, medication reconciliation, comorbidity review, and cognitive plus fall-risk exam (p. 323)
+Suspected SUD or acute alcohol or benzodiazepine withdrawal risk (p. 323–324)?
+yes: Arrange inpatient or closely monitored care for withdrawal, refer to age-tailored specialty SUD care, and offer pharmacotherapy (p. 324)
+no: Deliver nonjudgmental brief advice or brief intervention (15 minutes to four 1-hour sessions) using MI, adapted CBT, or PST (p. 323–324)
+Maintain longitudinal nonjudgmental follow-up, treating return to use as a prompt to adjust care and re-engage (p. 324, 326)
+```
+
 ### Acute withdrawal care
 Older adults in **acute alcohol or benzodiazepine withdrawal** require inpatient or closely monitored specialty care. Their risk of medical complications is high.
 
@@ -186,6 +204,16 @@ Evidence-based medications are severely underutilized in older adults. Approved 
 | Naltrexone | 50–100 mg orally daily (standard 50 mg) or 380 mg deep gluteal intramuscular (IM) monthly | Only AUD drug tested in short-term older-adult RCTs; oral form can start while drinking; safe with HIV therapy. Requires ≥7–10 opioid-free days (up to 14 from methadone or buprenorphine); avoid in acute hepatitis, liver failure, or liver enzymes >3× upper limit of normal (ULN). Side effects: nausea, headache, fatigue, somnolence, injection-site reactions. |
 | Acamprosate | 666 mg orally three times daily (333 mg three times daily if creatinine clearance [CrCl] 30–50 mL/min) | Eases protracted withdrawal and craving after initial abstinence; safe in liver disease and with opioids; combinable with naltrexone. Avoid if CrCl <30 mL/min; three-times-daily dosing challenges adherence. Side effects: diarrhea, nausea, myalgia, rash, dizziness. |
 | Disulfiram | 250 mg orally daily (range 125–500 mg) | Inhibits aldehyde dehydrogenase, causing flushing, tachycardia, nausea, and blood pressure shifts with alcohol. Requires ≥12 hours abstinence (reactions occur up to 14 days post-stop) and full consent; avoid in liver or cardiovascular disease; generally avoid in older adults. |
+
+**Algorithm — selecting pharmacotherapy for alcohol use disorder (p. 324–325)**
+
+```flow
+Confirm moderate-to-severe AUD and assess liver status, renal function, and prescribed opioid need (p. 324–325)
+Acute hepatitis, liver failure, or concurrent prescribed opioid use present (p. 324–325)?
+yes: Avoid naltrexone and consider acamprosate after initial abstinence, reducing dose in renal insufficiency and avoiding in severe renal impairment (p. 324–325)
+no: Offer naltrexone orally (can start while drinking) or monthly IM injection as first-line therapy (p. 324–325)
+Generally avoid disulfiram in older adults because acetaldehyde reactions endanger cardiovascular and hepatic comorbidities (p. 324–325)
+```
 
 **Medications for opioid use disorder (MOUD)** decrease opioid use and reduce all-cause mortality. They are first-line therapy over counseling alone. Combining MOUD with psychosocial support further improves outcomes.
 

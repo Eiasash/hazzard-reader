@@ -24,6 +24,16 @@ Fourth, review harms like false-positive distress and **overdiagnosis**, which r
 
 Encourage screening when life expectancy exceeds time to benefit, and avoid it when life expectancy is shorter. Rely on **patient values** when both are similar (<a href="?chapter=11#book-figure-11-1">Figure 11-1</a>). Discuss follow-up upfront, because patients who decline work-up should not be screened. In dementia, involve caregivers, respect refusal, and forgo distressing tests.
 
+**Algorithm — individualized prevention decision framework (p. 158)**
+
+```flow
+Estimate life expectancy using age, function, and comorbidity (p. 158) -> Determine intervention time-to-benefit (p. 159)
+Review likely benefits and immediate harms, including false positives and overdiagnosis (p. 160) -> Discuss downstream work-up and elicit patient values (p. 160)
+Estimated life expectancy greater than time-to-benefit (p. 160)?
+yes: Encourage preventive intervention when aligned with patient goals and willingness for work-up (p. 160)
+no: Avoid if shorter than time-to-benefit; let patient values guide close calls (p. 160)
+```
+
 **Pitfall.** Detecting more asymptomatic disease does not guarantee net benefit during a patient's lifetime. The timing of immediate harms versus delayed benefits is always decisive.
 
 <p class="section-sources">Sources: <a href="?chapter=11#p157">Hazzard pp. 157–160</a>, <a href="?chapter=11#p164">164</a>; <a href="?chapter=11#book-figure-11-1">Figures 11-1</a> and <a href="?chapter=11#book-figure-11-2">11-2</a>; ePrognosis (eprognosis.ucsf.edu)</p>
@@ -99,6 +109,14 @@ Hazzard advises annual low-dose CT for >=30-pack-year smokers or those who quit 
 Prostate-specific antigen (PSA) screening carries immediate harms. Elevated results trigger biopsies causing hematuria, pain, or infection. Treating indolent cancers causes incontinence or sexual dysfunction. Any small mortality benefit takes over **10 years** to appear, so Hazzard's authors advise against routine screening.
 
 > Current practice (not the book): Israel’s Ministry of Health advises against routine population prostate-specific antigen screening. Clinicians should favor individualized decisions based on personal and family history.
+
+```chart
+type: bar
+title: Time to mortality benefit in cancer screening trials (years)
+Breast mammography (1 death prevented per 1,000) | 11 | p. 160
+Colorectal FOBT (1 death prevented per 1,000) | 10 | p. 161
+Lung low-dose CT (heavy smokers) | 6 | p. 163
+```
 
 **Cancer screening time to benefit and Israeli guidelines**
 
@@ -253,6 +271,15 @@ Major depression affects 2% of adults older than 55, and 14% report depressive s
 ### Tobacco, alcohol and weight
 
 Smoking remains the largest single preventable cause of illness and premature death. Up to **25%** of older smokers quit or reduce smoking when advised. Establish readiness, agree on a quit attempt, and arrange follow-up. Offer counseling plus nicotine replacement, varenicline, or bupropion, monitoring the latter two for neuropsychiatric symptoms.
+
+**Algorithm — office tobacco cessation counseling in older adults (p. 168)**
+
+```flow
+Ask about tobacco use at every clinic visit (p. 168) -> Advise quitting using health, family, cost, and symptom motivators (p. 168)
+Patient willing to attempt smoking cessation (p. 168)?
+yes: Start counseling plus nicotine replacement, varenicline, or bupropion; monitor neuropsychiatric symptoms on varenicline or bupropion (p. 168)
+no: Deliver brief motivational intervention to build readiness to quit (p. 168)
+```
 
 Nearly 15% of adults older than 65 exceed moderate drinking. Excess intake means more than **7 drinks weekly** or binge drinking. Brief counseling reduces heavy intake. Dependent drinkers need specialist referral and consideration of naltrexone.
 

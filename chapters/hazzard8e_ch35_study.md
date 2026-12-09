@@ -37,6 +37,16 @@ Men with cognitive impairment are more often partnered than women. Many partnere
 
 Sexual problems are common, yet few patients discuss them with clinicians. Some engage in obligatory sex or sex without arousal. Because **consent capacity fluctuates**, address sexual effects early and include sexual wishes in advance directives.
 
+```chart
+type: bar
+title: Sexuality in community-dwelling adults with cognitive impairment (%)
+Men with cognitive impairment who are partnered | 83% | p. 505
+Women with cognitive impairment who are partnered | 57% | p. 505
+Partnered adults aged 80-91 who are sexually active | 40% | p. 505
+Men engaging in obligatory or unaroused sex | 17% | p. 505
+Women engaging in obligatory or unaroused sex | 14% | p. 505
+```
+
 **Long-term care** residents are less active due to partner scarcity, lack of privacy, dysfunction, and negative staff attitudes. Older lesbian, gay, bisexual, and transgender (LGBT) residents face heightened stigma where privacy is limited. Cognitive impairment also raises exploitation risk. Rights-oriented facilities offer private rooms, train staff for consensual intimacy, and navigate relationships involving dementia or community spouses.
 
 Serious illness in **palliative care** does not end the wish for closeness. When comfort and intimacy are primary goals, clinicians may offer sex hormone therapy. This option applies even with a history of an estrogen-sensitive cancer. Time breakthrough pain medication before sexual activity to ease nonhormonal dyspareunia.
@@ -143,6 +153,15 @@ Ask about last sexual activity, stopping reasons, contact types (genital, anal, 
 
 Structure counseling with **PLISSIT**: Permission, Limited Information, Specific Suggestions, and Intensive Therapy or specialist referral. Extended PLISSIT (Ex-PLISSIT) embeds permission-giving at every stage. Pair this with the Therapeutic Moment framework: Empathy, Validation, Healing, Expectations, and Hope.
 
+**Algorithm — evaluating sexual concerns with PLISSIT (p. 516–522)**
+
+```flow
+Normalize sexual health inquiry privately (intake screen, inclusive cues, partner health, IPV and STI risk) (p. 510, p. 516, p. 517) -> Apply PLISSIT steps 1-2: grant Permission and offer Limited Information on normal aging and health links (p. 518) -> Gauge personal distress and perform consensual gynecologic exam if indicated (p. 521)
+Treatable underlying illness, vaginal atrophy, medication effect, or partner factor found (p. 518)?
+yes: Treat underlying condition first (incontinence, atrophy, sleep, depression, drug review) and give PLISSIT Specific Suggestions (p. 518)
+no: Evaluate DSM-5 criteria (≥6 months with personal distress) and consider PLISSIT Intensive Therapy, sex therapy, or pelvic physical therapy (p. 518, p. 519, p. 522)
+```
+
 The Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5) updated female sexual diagnoses. It merged dyspareunia and vaginismus into genito-pelvic pain/penetration disorder. It also merged hypoactive sexual desire disorder (HSDD) and arousal disorder into female sexual interest/arousal disorder.
 
 Across all three disorders, symptoms must last **≥~6 months** and cause clinically significant personal distress, not partner dissatisfaction alone. Exclude nonsexual mental disorders, severe relationship distress, partner violence, substance or medication effects, and other medical conditions. Low sexual frequency alone is not a diagnostic criterion.
@@ -206,6 +225,15 @@ Routine progestogen is not indicated with low-dose vaginal estrogen. However, en
 **Oral ospemifene** (60 mg orally daily with food) treats moderate-to-severe dyspareunia or dryness. It carries a boxed warning for endometrial cancer, stroke, and deep vein thrombosis (DVT). Contraindications include known, suspected, or prior breast cancer, estrogen-dependent neoplasia, active or prior thromboembolism, and undiagnosed bleeding. Never combine it with estrogens, selective estrogen receptor modulators (SERMs), fluconazole, or rifampin.
 
 **Intravaginal prasterone** (vaginal DHEA, 6.5 mg daily at bedtime) has no boxed warning. It is contraindicated in undiagnosed abnormal genital bleeding. Prasterone metabolizes to estrogen and has not been studied in women with prior breast cancer.
+
+**Algorithm — stepwise management of GSM and genitopelvic pain (p. 513, p. 521–523)**
+
+```flow
+Persistent vaginal dryness, dyspareunia, or postcoital bleeding (p. 513) -> Perform skilled gynecologic exam to identify underlying gynecologic pathology and educate on anatomy (p. 521, p. 522) -> Initiate nonhormonal care: vaginal moisturizers, water- or silicone-based lubricants, pelvic physical therapy, or graded dilators (p. 522, p. 523)
+Moderate-to-severe dyspareunia or VVA persists despite nonhormonal therapy (p. 522, p. 523)?
+yes: Consider local vaginal estrogen, conjugated equine estrogen, intravaginal prasterone, or oral ospemifene when medically appropriate (p. 513, p. 523)
+no: Continue nonhormonal therapy and regular sexual or pelvic-floor activity to help preserve vulvovaginal elasticity (p. 513, p. 522)
+```
 
 ### Interest, arousal, and off-label therapies
 

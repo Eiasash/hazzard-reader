@@ -88,6 +88,15 @@ Colonoscopy completion averages **84%** in older adults (78%–86% at 70 or olde
 
 Hazzard's textbook schedule starts average-risk screening at age **50**. Options are flexible sigmoidoscopy, barium enema, or CT colonography every 5 years, or colonoscopy every 10 years. People with prior adenomas, CRC, or family history follow surveillance protocols. Because life expectancy at 80–85 varies by comorbidity and function, individualize when to stop screening.
 
+**Algorithm — colorectal cancer screening stopping decision in older adults (p. 1440)**
+
+```flow
+Confirm patient is asymptomatic without alarm symptoms (p. 1439) -> Estimate remaining life expectancy adjusted for comorbidity and function (p. 1440)
+Is remaining life expectancy shorter than the 5- to 10-year adenoma-to-cancer window (p. 1440)?
+yes: Reasonable to discontinue routine screening, reserve workup for symptoms (p. 1440)
+no: Individualize screening modality, note sigmoidoscopy misses proximal tumors more common in older adults (p. 1439)
+```
+
 > Current practice (not the book): Israel’s national screening program offers average-risk adults annual fecal immunochemical testing (FIT) at ages 50–74. A positive test requires colonoscopy.
 
 <p class="section-sources">Sources: <a href="?chapter=92#p1437">Hazzard p. 1437</a>, <a href="?chapter=92#p1439">pp. 1439–1440</a>; Harrison 22e, p. 653; <a href="https://www.gov.il/BlobFolder/policy/mr12-2014/he/files_circulars_mr_mr12_2014.pdf#page=2">Israel Ministry of Health (MoH) screening circular</a>.</p>
@@ -146,6 +155,14 @@ Resecting an asymptomatic primary tumor with unresectable metastases does not im
 
 Avoid anti-epidermal growth factor receptor (EGFR) antibodies (cetuximab or panitumumab) when *KRAS* codon 12 or 13 is mutated. In third-line human epidermal growth factor receptor 2 (HER2) 3+ tumors, trastuzumab deruxtecan reached a **45.3%** response rate. Regorafenib gave modest survival gains, so match each option to treatment goals and daily function.
 
+```chart
+type: bar
+title: Arterial thrombosis risk with bevacizumab at age 65 or older (%)
+Chemotherapy alone | 2.3% | p. 1444
+Chemotherapy plus bevacizumab | 7.1% | p. 1444
+Chemotherapy plus bevacizumab with prior thrombosis | 17.9% | p. 1444
+```
+
 > Current practice (not the book): test metastatic CRC for RAS, BRAF V600E, and mismatch-repair status. Anti-EGFR therapy fits only left-sided RAS/RAF-wild-type tumors, and encorafenib–cetuximab treats BRAF V600E disease. Later options include trifluridine–tipiracil, regorafenib, and fruquintinib.
 
 <p class="section-sources">Sources: <a href="?chapter=92#p1441">Hazzard pp. 1441–1445</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/33264544/">André et al. 2020</a>; <a href="https://ascopubs.org/doi/10.1200/JCO.22.01690">ASCO metastatic colorectal cancer guideline, 2022</a>; Harrison 22e, p. 658.</p>
@@ -165,6 +182,16 @@ After resection, gemcitabine plus capecitabine beat gemcitabine alone in ESPAC-4
 In metastatic disease, FOLFIRINOX carries risks of febrile neutropenia, diarrhea, and sensory neuropathy. Nab-paclitaxel plus **gemcitabine** beats gemcitabine alone for response and survival, causing peripheral neuropathy and cytopenias.
 
 POLO tested maintenance olaparib (**300 mg twice daily**) in germline *BRCA*-mutated disease controlled at least 16 weeks on platinum. Olaparib improved progression-free survival (7.4 vs 3.8 months) without significant interim overall survival gain (18.9 vs 18.1 months). Final overall survival was also neutral at 19.0 versus 19.2 months (hazard ratio 0.83, P = 0.35).
+
+**Algorithm — workup and treatment pathway in pancreatic cancer (p. 1445)**
+
+```flow
+Suspected pancreatic cancer -> Obtain pathologic tissue confirmation rather than assuming incurability (p. 1445)
+Offer germline genetic testing regardless of age or family history, integrate early palliative care (p. 1445)
+Localized and resectable in a carefully selected older adult (p. 1445)?
+yes: Surgical resection for cure, followed by adjuvant gemcitabine plus capecitabine or modified FOLFIRINOX (p. 1445)
+no: Systemic therapy by fitness (FOLFIRINOX, nab-paclitaxel plus gemcitabine, or gemcitabine alone), consider maintenance olaparib if germline BRCA-mutated after platinum (p. 1446)
+```
 
 > Current practice (not the book): neoadjuvant therapy is standard for borderline resectable or locally advanced pancreatic cancer. NALIRIFOX (liposomal irinotecan, fluorouracil, leucovorin, oxaliplatin) adds a first-line metastatic option (11.1 vs 9.2 months overall survival).
 

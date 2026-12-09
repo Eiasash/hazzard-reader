@@ -12,6 +12,16 @@ Resistance training adds independent survival benefit, cutting all-cause mortali
 
 **Sedentary behavior** is waking sitting, reclining, or lying at ≤1.5 metabolic equivalents (METs). Older adults are the most sedentary age group, promoting sarcopenia, metabolic risk, and functional decline. Frequent breaks in sitting improve physical function independent of MVPA. Reducing sedentary time over 2 years also lowered all-cause mortality.
 
+```chart
+type: bar
+title: All-cause mortality risk reduction by exercise modality and fitness (%)
+Any resistance training (meta-analysis) | 21% | p. 805
+Moderate-to-vigorous activity at least 150 min/wk (>60 yr) | 28% | p. 805
+Resistance plus aerobic training (meta-analysis) | 40% | p. 805
+Strength plus at least 150 min/wk aerobic (older women) | 46% | p. 805
+Elite cardiorespiratory fitness (>2 SD vs lowest) | 80% | p. 805
+```
+
 <p class="section-sources">Sources: <a href="?chapter=54#p805">Hazzard pp. 805–806</a>.</p>
 
 ## Aging Physiology: Aerobic Reserve, Muscle Power, and the Functional Threshold
@@ -170,6 +180,15 @@ Antihypertensives, insulin, sulfonylureas, and diuretics may require dose adjust
 
 > Current practice (not the book): Screening uses activity level, symptoms, and cardiovascular, metabolic, or renal disease, not risk-factor counts. Inactive patients with these conditions or symptoms need medical clearance first. CKD targets ≥150 minutes/week as tolerated.
 
+**Algorithm — pre-exercise safety screening and diabetes precautions (p. 809, 813–814)**
+
+```flow
+Screen for cardiac contraindications (unstable angina, uncontrolled hypertension or arrhythmias, recent MI, severe aortic stenosis, acute pericarditis, decompensated HF) (p. 809)
+Any cardiac contraindication or unstable symptoms present (p. 809, 813–814)?
+yes: Defer exercise training and evaluate medically before initiating activity (p. 809, 813–814)
+no: Asymptomatic adults starting moderate exercise need no routine stress test; review medications, start low and go slow, and counsel diabetic patients on 24 to 48 hour delayed hypoglycemia, foot care, and avoiding Valsalva with proliferative retinopathy (p. 813–814)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=54#p813">Hazzard pp. 813–814</a>; American College of Sports Medicine (ACSM) Preparticipation Screening (Riebe et al. 2015); Kidney Disease: Improving Global Outcomes (KDIGO) CKD Guideline, 2024 (Rec 3.2.2.1); ICFSR Global Consensus, 2025; Harrison's Principles of Internal Medicine, 22nd ed. p. 3206.</p>
 
 ## Exercise Prescription, Progression, and Adherence
@@ -206,6 +225,16 @@ Specific **written exercise prescriptions** boost activity in sedentary adults b
 - Spousal or family support
 - Participant-set flexible goals based on time rather than distance
 - Distractions such as music
+
+**Workflow — prescribing and sustaining older-adult therapeutic exercise (p. 813–814)**
+
+```flow
+Write a specific tailored prescription across endurance, strength, flexibility, and balance domains rather than generic advice (p. 813–814)
+Able to reach 150 to 300 minutes/week of moderate aerobic activity (p. 813–814)?
+yes: Combine 150 to 300 min/wk moderate (or 75 to 150 min/wk vigorous) aerobic work with 8 to 10 strength exercises and static stretching at least 2 days/week, plus balance training if fall-prone (p. 813–814)
+no: Stay as active as chronic conditions allow, judge effort relative to personal fitness, and start with low-intensity, strength, or balance work in very frail adults (p. 813–814)
+Prevent injury and recidivism -> use warm-ups, slow progression, flexible time-based goals, family support, and regular praise (p. 813–814)
+```
 
 <p class="section-sources">Sources: <a href="?chapter=54#p813">Hazzard pp. 813–814</a>; World Health Organization (WHO) Physical Activity Guidelines, 2020; World Falls Guidelines, 2022; ICFSR Global Consensus, 2025.</p>
 

@@ -161,6 +161,8 @@ Median survival from diagnosis to death generally spans **7 to 10 years**, thoug
 
 ## Assessment, differential diagnosis and biomarkers
 
+![Table 59-5: Clinical features of common dementias (p. 908)](hazzard8e_ch59_table59-5_p908.webp)
+
 ### Structured clinical workup
 
 Routine cognitive screening of asymptomatic older adults lacks sufficient evidence to weigh benefits against harms. When concern arises, arrange **separate patient and informant interviews** to establish first symptom, course, and baseline.

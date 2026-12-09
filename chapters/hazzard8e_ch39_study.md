@@ -178,6 +178,16 @@ Next assess renal diluting capacity using urine osmolality or specific gravity p
 
 Suppressed ADH reflects water excess or low solute intake (<50–100 mmol/L), as in tea-and-toast diets or beer potomania. A patient on a selective serotonin reuptake inhibitor (SSRI) with very dilute urine has water excess, not SIADH.
 
+**Algorithm — evaluating hyponatremia by tonicity and renal diluting capacity (p. 586)**
+
+```flow
+Low serum sodium detected -> Exclude hyperglycemia (+1.5 mEq/L per 100 mg/dL glucose >100) and severe hyperlipidemia or hyperproteinemia (p. 586)
+Measure urine osmolality or specific gravity to assess renal diluting capacity (p. 587)
+Is urine osmolality inappropriately elevated rather than dilute (p. 587)?
+yes: Excess ADH likely, treat by volume status (hypovolemic 0.9% saline, SIADH hypertonic saline +/- loop diuretic, hypervolemic loop diuretic plus water restriction) keeping rise <=8 mEq/L per 24 h (p. 587)
+no: Dilute urine reflects water excess or low solute intake, may self-correct with frequent serum sodium checks (p. 587)
+```
+
 **Hyponatremia causes, clues, and management by volume status**
 
 | Volume status | Causes and diagnostic clues | Book management |
@@ -198,6 +208,15 @@ Severe symptomatic hyponatremia (seizures, coma, or obtundation) is an emergency
 
 Hypernatremia affects 0.3% to 8.9% of nursing home residents and up to 30% of hospitalized older adults. It is less common than hyponatremia but carries higher morbidity and mortality. Reduced thirst, cognitive impairment, dependency, fever, and gastrointestinal or renal losses drive water deficits. Acute rises cause lethargy, weakness, irritability, seizures, or coma, whereas chronic hypernatremia brings milder signs.
 
+```chart
+type: bar
+title: Reported prevalence of dysnatremias in older adults (%)
+Hypernatremia in nursing home residents (up to) | 8.9% | p. 587
+Hyponatremia in ambulatory older adults (approximately) | 10% | p. 586
+Hypernatremia in nursing home hospital admissions (up to) | 30% | p. 587
+Hyponatremia in hospitalized or institutionalized adults (up to) | 50% | p. 586
+```
+
 Urine concentration separates extrarenal from renal water loss. Intact kidneys produce low-volume, concentrated urine (<20 mL/hour and >600 mOsm/kg), indicating extrarenal loss or poor access. Polyuria (>50–100 mL/hour) or urine osmolality ≤300 mOsm/kg points to osmotic diuresis or diabetes insipidus. Diabetes insipidus is now termed arginine vasopressin deficiency or resistance.
 
 Hazzard estimates water deficit (L) as **0.45 × weight (kg) × (measured sodium / 140 − 1)**. Harrison 22e uses total body water fractions of 50% in women and 60% in men. Limit the sodium fall to 8 to 10 mmol/L per 24 hours over 48–72 hours. Adjust fluid rates using serial sodium checks and ongoing losses.
@@ -212,6 +231,16 @@ Hazzard estimates water deficit (L) as **0.45 × weight (kg) × (measured sodium
 | Stable circulation, deficit ≥3 L or unsafe swallow | Intravenous (IV) D5W | Replaces pure water deficit directly without sodium load |
 
 In pneumonia with poor oral intake, shock, and marked hypernatremia, treat the **circulatory threat first**. Give isotonic saline initially to restore blood pressure and tissue perfusion alongside infection antibiotics. Once hemodynamics stabilize, transition to hypotonic water replacement to correct hypernatremia safely.
+
+**Algorithm — circulatory stabilization and water replacement in hypernatremia (p. 588)**
+
+```flow
+Hypernatremia confirmed -> Check urine output (<20 mL/h and >600 mOsm/kg = extrarenal loss, >50–100 mL/h or <=300 mOsm/kg = renal loss) (p. 588)
+Estimate water deficit as 0.45 x weight (kg) x (Na/140 - 1) and limit sodium fall to approximately 8–10 mEq/L per 24 h (p. 588)
+Is cardiovascular status compromised with hypotension or shock (p. 588)?
+yes: Give 0.9% saline first to restore intravascular volume, switch to hypotonic fluid once stabilized (p. 588)
+no: Moderate depletion gets 5% dextrose in 0.45% saline, stable deficit <3 L with safe swallow gets oral water, deficit >=3 L or unsafe swallow gets IV D5W (p. 588)
+```
 
 <p class="section-sources">Sources: <a href="?chapter=39#p587">Hazzard p. 587–588</a>; Harrison 22e, pp. 351, 3016, 2025.</p>
 

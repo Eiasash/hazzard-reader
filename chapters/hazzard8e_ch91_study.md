@@ -156,6 +156,15 @@ Seminal adjuvant trials had median ages 60–65 and excluded adults aged `≥75`
 
 **Postoperative radiotherapy (PORT)** is considered for positive surgical margins, not routinely after complete pathologic N2 (pN2) resection. In the Lung Adjuvant Radiotherapy Trial (Lung ART), PORT increased late grade 3–4 cardiopulmonary toxicity (11% vs 5%). It failed to improve 3-year disease-free survival (DFS; 47% vs 44%, HR 0.86, *p* = 0.18) or OS.
 
+**Algorithm — early-stage (I–II) NSCLC curative management (pp. 1425–1426)**
+
+```flow
+Confirm stage I–II NSCLC with PET/CT and pathologic mediastinal staging (p. 1425)
+Medically operable based on comorbidities and pulmonary function (p. 1425)?
+yes: Surgical lobectomy (VATS preferred), add adjuvant chemotherapy for stage II (p. 1426)
+no: Stereotactic body radiotherapy (SBRT) achieving over 92% local control (p. 1425)
+```
+
 > Current practice (not the book): Without *EGFR* or *ALK* drivers, neoadjuvant nivolumab (CheckMate 816: 5-year OS 65.4% vs 55.0%) improves survival in resectable stage II–IIIA disease. Perioperative pembrolizumab (KEYNOTE-671: 36-month OS 71% vs 64%) with chemotherapy also improves survival.
 
 > Current practice (not the book): Osimertinib improves *EGFR*-mutant IB–IIIA DFS (HR 0.17, ADAURA). Five-year OS is 85% vs 73% (II–IIIA; 88% vs 78% overall). Alectinib improves *ALK*-positive DFS (93.8% vs 63.0%; brain HR 0.22, ALINA).
@@ -208,6 +217,16 @@ Without an actionable driver, first-line treatment follows histology and **PD-L1
 | Nonsquamous (any PD-L1) | KEYNOTE-189: platinum + pemetrexed + pembrolizumab → maintenance pemetrexed ± pembrolizumab (49.4% `≥65` years) | ORR 48%, median OS not reached vs 11.3 months (HR 0.49; `≥65` HR 0.64); grade 3–4 AEs 67.2% vs 65.8% |
 | Nonsquamous (alternative) | IMpower150: carboplatin + paclitaxel + atezolizumab + bevacizumab | ORR 64%, median OS 19.2 vs 14.7 months (HR 0.78); bevacizumab adds hypertension, proteinuria, hemorrhage, thrombosis, impaired wound healing |
 | Squamous | KEYNOTE-407: carboplatin + paclitaxel or nab-paclitaxel + pembrolizumab (54.6% `≥65` years) | ORR 58%, median OS 15.9 vs 11.3 months (HR 0.64) |
+
+**Algorithm — first-line metastatic NSCLC systemic therapy selection (pp. 1425, 1427–1429)**
+
+```flow
+Perform multigene NGS molecular testing and PD-L1 TPS on tumor tissue (p. 1425)
+Actionable driver mutation detected such as EGFR, ALK, ROS1, BRAF, RET, MET, or NTRK (p. 1425)?
+yes: Start matched oral targeted TKI, e.g. osimertinib for EGFR (p. 1427)
+no: Pembrolizumab if PD-L1 at least 50%, platinum-ICI doublet if lower, or chemo if ICI contraindicated (p. 1429)
+Integrate early palliative care and geriatric assessment to guide therapy trade-offs (p. 1433)
+```
 
 ### Immune-related adverse events and contraindications
 
@@ -265,6 +284,17 @@ Sensitive relapse (`>3 months`) retains good responsiveness to **platinum plus e
 In the Temel trial (*n* = 151), **early palliative care** at diagnosis improved quality of life. Functional Assessment of Cancer Therapy–Lung (FACT-L) scores reached 98.0 vs 91.5, and depression halved (16% vs 38%). Aggressive end-of-life care fell (33% vs 54%), including intravenous (IV) chemotherapy near death (9.4% vs 50%). Accurate prognosis understanding rose (83% vs 60%), and median OS improved (11.6 vs 8.9 months).
 
 Discuss chemotherapy intent explicitly because patient expectations often diverge from reality. In the Weeks cohort (*n* = 710 receiving palliative chemotherapy), 69% misunderstood that chemotherapy was unlikely to cure. This misunderstanding was unrelated to education or functional status. A trend toward higher misunderstanding appeared at ages 70–79 (odds ratio [OR] 1.68).
+
+```chart
+type: bar
+title: Early palliative care vs standard care in metastatic NSCLC (%)
+Depressive symptoms, early palliative | 16% | p. 1432
+Depressive symptoms, standard care | 38% | p. 1432
+Aggressive end-of-life care, early palliative | 33% | p. 1432
+Aggressive end-of-life care, standard care | 54% | p. 1432
+IV chemo near end of life, early palliative | 9.4% | p. 1433
+IV chemo near end of life, standard care | 50% | p. 1433
+```
 
 ### Supportive care
 

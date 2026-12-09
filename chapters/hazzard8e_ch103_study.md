@@ -105,6 +105,17 @@ Central sensitization explains why pain becomes widespread and persistent. Howev
 - Psychological symptoms affect 60% of patients, with 30% experiencing current depression and over 50% having a history of depression; headaches are common, whereas tinnitus, dizziness, vertigo, and Raynaud phenomenon occur in under 20%.
 - Neuropsychological testing shows objective deficits in inhibitory control and short- and long-term memory; interpret cognitive testing in older adults with fibromyalgia in this context.
 
+```chart
+type: bar
+title: Common symptom prevalence in fibromyalgia (%)
+Debilitating fatigue (up to) | 80% | p. 1646
+Musculoskeletal stiffness | 75% | p. 1644
+Psychological and cognitive symptoms | 60% | p. 1644
+Sensation of swelling or depression history (over) | 50% | p. 1644
+Current depression | 30% | p. 1644
+Tinnitus, dizziness, vertigo, or Raynaud (under) | 20% | p. 1644
+```
+
 <p class="section-sources">Sources: <a href="?chapter=103#p1644">Hazzard p. 1644</a>, <a href="?chapter=103#p1646">p. 1646</a></p>
 
 ## Sleep in fibromyalgia
@@ -263,6 +274,18 @@ If cardiac risk or symptoms exist, perform stress testing and treat coronary dis
 
 Each decision point requires **at least 30% less pain and significantly improved function**. Track outcomes with the 20-question Fibromyalgia Impact Questionnaire (FIQ, <a href="?chapter=103#book-figure-103-3">Figure 103-3</a>), which takes a few minutes:
 
+**Algorithm — stepped-care management of fibromyalgia (p. 1647, p. 1652–1654)**
+
+```flow
+Confirm fibromyalgia clinically, treat or refer sleep and mood disorders, stop fatigue-inducing drugs, and provide tailored education (p. 1647, p. 1652)
+Cardiac risk or cardiac symptoms present before aerobic exercise (p. 1652)?
+yes: Perform cardiac stress testing, treat coronary disease, and then initiate cleared individualized aerobic exercise (p. 1652)
+no: Start individualized aerobic exercise via physical therapy (20 min, 2-3 times/wk), with optional tai chi, yoga, or acupuncture (p. 1649, p. 1652, p. 1654)
+At least 30% pain reduction and significantly improved function on FIQ (p. 1652, p. 1654)?
+yes: Maintain ongoing exercise and consider gradual drug tapering if improvement is sustained (p. 1652)
+no: Add CBT with or without stepped-care drugs (prefer SNRI over TCA, or low bedtime gabapentinoid), then multidisciplinary pain program if refractory (p. 1647, p. 1649, p. 1652)
+```
+
 - **Function and work:** 11 daily tasks scored 0 to 3, days feeling good, and missed workdays.
 - **Weekly symptom ratings:** Work interference, pain, fatigue, morning tiredness, stiffness, anxiety, and depression.
 
@@ -340,6 +363,15 @@ By ACR clinical criteria, hip osteoarthritis requires hip pain plus one of two c
 - **Leg length & posture:** A shoe lift helps acute leg-length discrepancy after total hip replacement. In chronic discrepancy, it can disrupt compensation and provoke falls, so treat pelvic and lower-limb muscle dysfunction first. For severe kyphosis from vertebral compression fractures, a walker unloads the spine.
 - **Self-care first (<a href="?chapter=103#book-figure-103-6">Figure 103-6</a>):** Begin with self-stretching, self-massage, assistive devices, home exercise, and heat or ice. Add safe over-the-counter analgesics such as acetaminophen, plus topical menthol, capsaicin, or lidocaine. Progress to physical therapy, physiatry, or chiropractic for assisted stretching, spray-and-stretch, massage, and myofascial release.
 - **Target response:** Aim for **at least 30% less pain and significantly improved function**. Track daily tasks, mobility, work, and recreation. Pain relief without improved regional function warrants re-evaluating the diagnosis and remaining mechanical obstacles.
+
+**Algorithm — two-phase, three-pronged management of myofascial pain syndrome (p. 1662–1664)**
+
+```flow
+Confirm MPS on palpation (taut band, tender MTrP nodule, familiar pain reproduction) and identify mechanical, postural, vitamin, or mood perpetuating factors (p. 1656, p. 1662) -> Phase 1 (pain control): start self-stretching, self-massage, heat or ice, safe OTC or topical options, and PT myofascial release while correcting perpetuating factors (p. 1662, p. 1663)
+At least 30% pain reduction and improved regional function achieved (p. 1663)?
+yes: Advance to Phase 2 (deep conditioning): targeted stretching, joint and neurodynamic mobilization, strengthening, and sustained home exercise program (p. 1662, p. 1664)
+no: Escalate to dry needling of MTrPs (first-line invasive option), reassess perpetuating factors or coexisting fibromyalgia, and consider interdisciplinary pain clinic (p. 1662, p. 1664)
+```
 
 **Invasive myofascial pain interventions and supporting evidence**
 
