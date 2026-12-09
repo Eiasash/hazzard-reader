@@ -360,8 +360,7 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 #mcqViewport .mcq-page.mock-builder .mock-extra { margin:calc(6px * var(--fs,1)) 0; }
 #mcqViewport .mcq-page.mock-builder .mcq-pool-count { margin:calc(6px * var(--fs,1)) 0; }
 .mock-builder-actions { position:sticky; bottom:0; z-index:3; display:flex; flex-wrap:wrap; gap:calc(8px * var(--fs,1)); margin:calc(10px * var(--fs,1)) calc(-1 * var(--gutter,16px)) 0; padding:calc(8px * var(--fs,1)) var(--gutter,16px) calc(10px * var(--fs,1)); background:var(--page); border-top:1px solid var(--rule); }
-#mcqViewport .mcq-page .mock-builder-actions > [data-mcq="start"],
-#mcqViewport .mcq-page .mock-builder-actions > [data-mcq="resume"] { margin-top:0; flex:1 1 auto; min-height:calc(44px * var(--fs,1)); padding:calc(8px * var(--fs,1)) calc(14px * var(--fs,1)); }
+#mcqViewport .mcq-page .mock-builder-actions > [data-mcq="start"] { margin-top:0; flex:1 1 auto; min-height:calc(44px * var(--fs,1)); padding:calc(8px * var(--fs,1)) calc(14px * var(--fs,1)); }
 
 .mcq-key-hints { display:none; }
 @media (min-width:900px) {
@@ -398,8 +397,6 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 .question-grid button[aria-current=step]{outline:2px solid var(--accent)}
 .mock-builder{max-width:42rem;margin-inline:auto}
 .test-chips,.mock-builder-actions{display:flex;flex-wrap:wrap;gap:.45rem}
-.test-chips button{min-height:44px;border:1px solid var(--rule);border-radius:.45rem;padding:.4rem .75rem;background:var(--surface)}
-.test-chips [aria-pressed=true]{border-color:var(--accent);color:var(--accent)}
 .test-areas{max-height:38vh;overflow:auto}
 .test-areas label{display:flex;align-items:center;gap:.55rem}
 #testQuestionCount{width:6rem;min-height:44px;padding:.3rem .6rem;font:inherit}
