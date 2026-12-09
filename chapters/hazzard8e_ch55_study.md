@@ -76,6 +76,12 @@ Standardized scales create a shared language across basic and instrumental activ
 | **Key levels and cutoffs** | Minimal clinically important difference 9.8 points; Israel Ministry of Health (MoH) neuro inpatient cutoff <16/20 | Level 5 = supervision or setup; level 6 = device or extra time; Israel MoH cutoff <75 |
 | **Evidence and clinical use** | Simpler to administer; coarser sensitivity to change | Higher reliability, validity, and responsiveness than Barthel and Katz; validated >80 yr; beats Sickness Impact Profile (SIP) and Short Form-36 (SF-36); motor predicts stay, care hours, discharge |
 
+**How to read Barthel Index vs FIM**
+
+- **Construct & range:** **Barthel** rates capacity across 10 BADL items (0–100 or 0–20; MCID 9.8); **FIM** quantifies actual **burden of care** across 18 items (13 motor + 5 cognitive, total 18–126).
+- **Decision cutoffs:** Israeli MoH inpatient neuro-rehab threshold is **Barthel <16/20** or **FIM <75**; on FIM, level 5 = supervision/setup and level 6 = device/extra time.
+- **Exam trap:** always inspect **individual FIM motor and cognitive items** separately — a walker at motor level 6 with poor problem solving (2) and memory (3) still requires safety supervision.
+
 FIM outperformed the Barthel and Katz indices in reliability, validity, and responsiveness. It is validated in adults over age 80. Its motor score predicts inpatient stay, care hours, and discharge destination. It beats the Sickness Impact Profile (SIP) and Short Form-36 (SF-36).
 
 Postdischarge self-report matches clinician ratings when cognition is intact. Caregiver proxies agree closely on motor and total scores, but less on cognition. Always inspect **individual FIM items** rather than relying solely on the total score. Walking at level 6 with low problem solving (2) and memory (3) still requires safety supervision.
@@ -335,6 +341,12 @@ Motor recovery follows **seven Brunnstrom stages**, progressing from flaccid are
 | **Stage 4** | Movement begins breaking out of spastic synergy patterns |
 | **Stages 5–7** | Isolated joint control (5) progressing to near-normal (6) and normal motor control (7) |
 
+**How to read the Brunnstrom motor recovery stages (1–7)**
+
+- **Stages 1–3 (flaccidity → peak spasticity):** **1** = flaccid areflexia; **2** = emerging spasticity/synergies; **3** = peak spasticity with voluntary movement locked inside synergy patterns.
+- **Stages 4–7 (breaking synergies → normal):** **4** = movement starts breaking out of synergies; **5** = isolated joint control; **6** = near-normal; **7** = normal motor control.
+- **Clinical trap:** do not routinely treat lower-limb spasticity unless painful or disabling, because extensor tone helps support standing.
+
 **Stepwise poststroke spasticity management options and cautions**
 
 | Management step | Interventions and dosing | Key clinical caution |
@@ -386,6 +398,12 @@ Communication disorders including **aphasia** affect one-third of stroke survivo
 | **Mixed transcortical** | Nonfluent / Impaired / Intact | Perisylvian watershed, echolalia |
 | **Anomic** | Fluent / Intact / Intact | Word-finding pauses |
 
+**How to read poststroke aphasia syndromes**
+
+- **Poor repetition (perisylvian):** nonfluent + intact comprehension = **Broca**; fluent + impaired comprehension = **Wernicke**; fluent + intact comprehension = **conduction**; all impaired = **global**.
+- **Intact repetition (watershed/extrasylvian):** **transcortical motor** (nonfluent, intact comp), **transcortical sensory** (fluent, impaired comp, echolalia), **mixed transcortical** (nonfluent, impaired comp), and **anomic** (fluent with word-finding pauses).
+- **Exam trap:** never classify aphasia by word-error style alone — nonfluent speech + intact comprehension + poor repetition is Broca even if neologisms appear.
+
 Never classify aphasia by word-error style alone. **Nonfluent speech with intact comprehension and poor repetition** defines Broca aphasia even if neologisms occur. Mixed transcortical is also called isolation aphasia. Anomic aphasia is fluent aside from word-finding pauses, though some rehabilitation texts rate it mildly nonfluent.
 
 **Apraxia** is inability to perform learned purposeful movement despite intact strength, sensation, coordination, and comprehension. The right hemisphere attends to both visual fields in over 90% of people. Right strokes cause unilateral neglect in 42% (versus 8% left; median recovery 9 weeks). Anosognosia occurs in up to 36%, masking fall risk.
@@ -420,6 +438,12 @@ Never classify aphasia by word-error style alone. **Nonfluent speech with intact
 | **HADS** (Hospital Anxiety and Depression Scale) | Verbal patients | Elevated anxiety/depression |
 | **SAD-Q** (Stroke Aphasic Depression Questionnaire) | Patients with aphasia | >15 |
 | **ADRS** (Aphasic Depression Rating Scale) | Patients with aphasia | >9 |
+
+**How to read poststroke depression (PSD) screens**
+
+- **Verbal stroke survivors:** **GDS-30 >11**, **PHQ-9 >10**, or elevated **HADS** flags PSD.
+- **Patients with aphasia:** use observational tools — **SAD-Q >15** or **ADRS >9** — because verbal questionnaires fail in aphasia.
+- **Clinical rule:** screen routinely (3 days to 3 months and periodically) because PSD affects 23%–40% and is missed in over half of cases, but avoid prophylactic antidepressants.
 
 ```chart
 type: bar

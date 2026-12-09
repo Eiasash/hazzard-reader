@@ -53,6 +53,12 @@ Include CSM in routine syncope evaluation unless a **carotid bruit** is present.
 | Vasodepressor / mixed VVS | Systolic BP drop ≥50 mm Hg (or 30–50 with symptoms), heart rate ≤10% drop | Counterpressure maneuvers, orthostatic training, fluids |
 | Carotid sinus syndrome | Pause ≥3 seconds or systolic BP drop ≥50 mm Hg on CSM with syncope | Dual-chamber permanent pacing if no CSM contraindication |
 
+**How to read syncope subtype cutoffs (Tables 77-1, 77-2)**
+
+- **OH timing:** initial **≤15 s**, classic **≤3 min**, delayed **>3 min** after standing — stop culprits first, then salt/fluids/compression or midodrine/fludrocortisone.
+- **Pacing vs counterpressure:** **cardioinhibitory VVS** (pause ≥3 s or HR <40 for >10 s) and **carotid sinus syndrome** (pause ≥3 s or SBP drop ≥50 mm Hg on CSM with syncope) respond to dual-chamber pacing; **vasodepressor VVS** uses counterpressure and fluids.
+- **Safety trap:** never perform carotid sinus massage with a **carotid bruit** or within **3 months** of TIA, stroke, or MI.
+
 ### Cardiogenic syncope
 
 Cardiogenic syncope stems from arrhythmias, low cardiac output, or outflow obstruction. Low output arises in shock, tamponade, or amyloidosis, while obstruction reflects valvular stenosis or hypertrophic obstructive cardiomyopathy. Prioritize cardiac workup whenever a **brief or absent prodrome** or these red flags appear:
@@ -101,6 +107,12 @@ Atrioventricular block (AVB) usually reflects degenerative fibrosis of the AV no
 | High-grade AVB | Two or more consecutive blocked P waves | Permanent pacemaker indicated |
 | Complete (third-degree) AVB | Total AV dissociation with independent atrial and ventricular rates | Permanent pacemaker indicated |
 
+**How to read AV block pacing rules (Table 77-3)**
+
+- **Always pace (if nonreversible, regardless of symptoms):** **Mobitz type II** (constant PR before/after dropped beat), **high-grade AVB** (≥2 consecutive blocked P waves), and **complete (3rd-degree) AVB**.
+- **Pace selectively:** **1st-degree AVB** (PR >200 ms) needs no pacemaker alone; **Mobitz I** (progressive PR prolongation) and **2:1 AVB** require pacing only if symptomatic or infra-Hisian/infranodal.
+- **Pre-pacing check:** always exclude transient/reversible causes (drugs, ischemia, electrolytes) before implanting a permanent pacemaker.
+
 > Current practice (not the book): The 2018 ACC/AHA/HRS guideline paces acquired Mobitz II, high-grade, and third-degree AVB. Pace nonreversible blocks regardless of symptoms.
 
 ### Pacing burden and cardiac resynchronization
@@ -131,6 +143,12 @@ no: Use atrial-based pacing (AAI or DDD), reserving VVI or leadless pacing for i
 | Moderate likelihood | LVEF ≤35%, LBBB QRS 120–149 ms or non-LBBB ≥120 ms | Sinus rhythm NYHA II–IV (non-LBBB <150: III–IV), AF pacing, RV upgrade >40% |
 | Moderate (ischemic) | LVEF <30%, sinus rhythm, LBBB, QRS ≥150 ms | Ischemic cardiomyopathy with NYHA class I |
 | No benefit | Non-LBBB with QRS <150 ms | NYHA class I–II, or frailty limiting survival <1 year |
+
+**How to read CRT eligibility tiers (Table 77-5)**
+
+- **Strongest indication:** **LVEF ≤35%**, sinus rhythm, **LBBB**, **QRS ≥150 ms**, and NYHA class II, III, or ambulatory IV.
+- **Moderate indication:** LVEF ≤35% with LBBB QRS 120–149 ms, non-LBBB ≥120 ms (NYHA III–IV if <150 ms), AF pacing, RV pacing upgrade (>40% burden), or ischemic NYHA I with LVEF <30% + LBBB ≥150 ms.
+- **Do not implant:** non-LBBB with **QRS <150 ms** in NYHA I–II, or frailty limiting expected survival to **<1 year**.
 
 ### TAVR conduction injury and end-of-life care
 

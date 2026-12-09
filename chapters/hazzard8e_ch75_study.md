@@ -42,6 +42,12 @@ Computed tomography (CT) angiography plans transcatheter aortic valve replacemen
 | Moderate | 1.0–1.5 cm² | 3.0–4.0 m/s | 25–40 mm Hg |
 | Severe | <1.0 cm² | >4.0 m/s | >40 mm Hg |
 
+**How to read aortic stenosis severity grades (Table 75-1)**
+
+- **Severe AS thresholds:** valve area **<1.0 cm²**, peak velocity **>4.0 m/s**, and mean gradient **>40 mm Hg** (current ACC/AHA uses ≤1.0 cm², ≥4.0 m/s, ≥40 mm Hg).
+- **Mild vs Moderate:** mild is area >1.5 cm² (<3.0 m/s, <25 mm Hg); moderate sits at **1.0–1.5 cm²** (3.0–4.0 m/s, 25–40 mm Hg).
+- **Safety trap:** supervised exercise testing can unmask symptoms in apparently asymptomatic severe AS, but is **contraindicated in symptomatic AS**.
+
 > Current practice (not the book): Severe AS is velocity ≥4.0 m/s or gradient ≥40 mm Hg (area ≤1.0 cm²). Moderate is 3.0–3.9 m/s (20–39 mm Hg). Mild is 2.0–2.9 m/s (<20 mm Hg).
 
 In apparently asymptomatic severe AS, closely supervised exercise testing unmasks symptoms in up to one-third of patients. Stop testing immediately for any blood pressure (BP) drop, significant ST depression, or arrhythmia. Exercise testing is **contraindicated in symptomatic AS** because it risks hemodynamic collapse.
@@ -170,6 +176,12 @@ Exercise testing clarifies equivocal symptoms, though it inconsistently predicts
 | Regurgitant fraction | <30% / 30%–49% | ≥50% |
 | Effective regurgitant orifice area (EROA) | <10 / 10–29 mm² | ≥30 mm² |
 
+**How to read aortic regurgitation severity grades (Table 75-4)**
+
+- **Severe AR cutoffs:** jet/LVOT width **≥65%**, vena contracta **≥0.6 cm**, regurgitant volume **≥60 mL/beat**, regurgitant fraction **≥50%**, or EROA **≥30 mm²**.
+- **Mild vs Moderate:** mild sits below 25% jet width / 0.3 cm VC / 30 mL / 30% RF / 10 mm² EROA; moderate spans the intermediate values.
+- **Clinical traps:** avoid **beta-blockers** first-line for HTN in AR (bradycardia prolongs diastole), and **IABP and isometric exercise are contraindicated**.
+
 ### Medical therapy and surveillance
 
 Vasodilators reduce afterload in nonsurgical candidates, preoperative optimization, or asymptomatic hypertension with normal LV function. They are not indicated in normotensive asymptomatic patients with normal LV function. **Beta-blockers are not first-line** for hypertension in AI because bradycardia prolongs diastole, though they may help LV dysfunction.
@@ -228,6 +240,11 @@ TTE confirms the diagnosis and grades severity, though transmitral gradients var
 | Mild | >1.5 cm² | <5 mm Hg / <30 mm Hg |
 | Moderate | 1.0–1.5 cm² | 5–10 mm Hg / 30–50 mm Hg |
 | Severe | <1.0 cm² | >10 mm Hg / >50 mm Hg |
+
+**How to read mitral stenosis severity grades (Table 75-7)**
+
+- **Book grading (Hazzard):** mild = MVA **>1.5 cm²** (<5 mm Hg gradient, PA <30); moderate = **1.0–1.5 cm²** (5–10 / 30–50); severe = **<1.0 cm²** (>10 / >50).
+- **Guideline update & caveat:** ACC/AHA 2020 defines severe rheumatic MS at **MVA ≤1.5 cm²** without using mean gradient (since gradients fluctuate with heart rate and flow).
 
 > Current practice (not the book): Severe rheumatic MS is MVA ≤1.5 cm². Mean gradient does not define severity, and there is no very severe stage.
 
@@ -301,6 +318,11 @@ TTE confirms and quantifies MR, though TEE is often superior for mitral anatomy.
 | Regurgitant fraction | <30% / 30%–49% | ≥50% |
 | EROA | <0.20 / 0.20–0.39 cm² | ≥0.40 cm² |
 
+**How to read mitral regurgitation severity grades (Table 75-10)**
+
+- **Severe MR cutoffs:** vena contracta **≥0.7 cm**, regurgitant volume **≥60 mL/beat**, regurgitant fraction **≥50%**, or EROA **≥0.40 cm²**.
+- **Follow-up cadence:** repeat TTE every **3–5 years** (mild), **1–2 years** (moderate), or **6–12 months** (asymptomatic severe), and remember the murmur can soften in severe MR as LA/LV pressures equalize.
+
 ### Medical therapy and surgical indications
 
 Follow asymptomatic primary MR with TTE every 3 to 5 years (mild) or 1 to 2 years (moderate). Repeat TTE every 6 to 12 months for severe MR after exercise testing confirms absent symptoms. Patients with normal EF, normal LV size, and no pulmonary hypertension may exercise unrestricted. Vasodilators and diuretics control BP, whereas normotensive asymptomatic patients with normal LV function need no drugs.
@@ -351,6 +373,11 @@ A 5-domain frailty index assesses nutrition, activity, mobility, strength, and e
 | Intermediate | 4%–8% OR 1 frailty | 1 organ system, possible impediment |
 | High | >8%, ≥2 frailty | ≤2 organ systems, possible impediment |
 | Prohibitive | >50% morbidity/mortality risk | ≥3 organ systems, severe impediment |
+
+**How to read cardiac surgical risk tiers (Table 75-12)**
+
+- **Escalation rule (worst column drives tier):** **Low** (<4% STS-PROM AND 0 frailty/organ limits), **Intermediate** (4%–8% OR 1 frailty/1 organ system), **High** (>8% or ≥2 frailty, ≤2 organ systems), **Prohibitive** (>50% morbidity/mortality, ≥3 organ systems, or severe impediment).
+- **Exam trap:** STS-PROM and EuroSCORE-II derive **only from operated patients** — never use them alone to judge conservative-care outcomes without a geriatric heart valve team.
 
 ### Endocarditis prophylaxis
 

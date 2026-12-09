@@ -2,9 +2,18 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v593",
+      "date": "2026-12-09",
+      "changes": [
+        "How to read boxes under 148 staging, classification and scoring tables, and every such table now named by its own title."
+      ]
+    },
+    {
       "version": "v592",
       "date": "2026-12-09",
-      "changes": ["Search prioritizes whole words, and Back returns you to the same spot."]
+      "changes": [
+        "Search prioritizes whole words, and Back returns you to the same spot."
+      ]
     },
     {
       "version": "v591",

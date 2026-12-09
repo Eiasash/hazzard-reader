@@ -65,7 +65,7 @@ Syncope divides into cardiac and noncardiac causes. **Cardiac syncope** causes a
 
 Structural heart lesions, arrhythmias, and noncardiac conditions all contribute. Up to 40% of cases remain **unexplained**, often from missed OH, postprandial hypotension, drugs, or occult arrhythmias.
 
-**Comparison of reflex, orthostatic, cardiac, and noncardiac syncope**
+**Syncope classification: reflex, orthostatic, cardiac, and mimics (Table 45-1)**
 
 | Syncope category | Key mechanisms and causes | Distinguishing clinical features |
 | --- | --- | --- |
@@ -74,6 +74,12 @@ Structural heart lesions, arrhythmias, and noncardiac conditions all contribute.
 | **Cardiac — structural or myocardial** | Severe aortic stenosis, hypertrophic cardiomyopathy (HCM), valve or prosthetic disease, coronary anomalies, masses, myocardial infarction (MI), pericardial disease, dilated cardiomyopathy, myocarditis | Together with arrhythmias, about one-third of older-adult cases; higher mortality; MI may lack chest pain |
 | **Cardiac — arrhythmias** | Bradyarrhythmias (atrioventricular [AV] block, sinus node dysfunction [SND]); tachyarrhythmias (supraventricular [SVT] or ventricular tachycardia [VT], long QT, Wolff-Parkinson-White [WPW] syndrome) | Higher morbidity and mortality at any age; may cause dyspnea, chest pain, palpitations, cyanosis, or abnormal ECG |
 | **Other noncardiac and mimics** | Vascular or pulmonary (hemorrhage, aortic dissection, pulmonary embolism [PE], pulmonary hypertension, respiratory failure, vertebral artery compression); mimics (seizure, stroke, transient ischemic attack [TIA], hypoxemia, hypoglycemia) | Focal neurologic deficits or recovery needing oxygen or glucose exclude true syncope; seizures rarely cause syncope |
+
+**How to read syncope categories (Table 45-1)**
+
+- **Cardiac (structural + arrhythmias):** accounts for about **one-third** of older-adult syncope and carries the highest mortality at any age — look for chest pain, dyspnea, palpitations, or abnormal ECG (MI may lack chest pain).
+- **Reflex vs orthostatic:** reflex (vasovagal, situational, carotid sinus) often lacks a prodrome in older adults; orthostatic follows standing, meals, or preload-lowering drugs.
+- **Mimics rule:** focal neurologic deficits, seizures, or recovery requiring oxygen/glucose exclude true syncope.
 
 > Current practice (not the book): Current guidelines group syncope into reflex (vasovagal, situational, carotid sinus), orthostatic hypotension, and cardiac. Seizures, stroke, transient ischemic attack, hypoglycemia, and hypoxemia are non-syncopal mimics.
 
@@ -89,6 +95,12 @@ Structural heart lesions, arrhythmias, and noncardiac conditions all contribute.
 | Delayed OH | Drop appears after 3 minutes | Missed on brief standing |
 | Initial OH | Abrupt fall >40/>20 mm Hg within 30 seconds | Rapid transient drop |
 | Neurogenic OH | Upright HR rise <15/min or HR/SBP ratio <0.5 | Weakness, falls, coat-hanger pain, platypnea |
+
+**How to read orthostatic hypotension (OH) diagnostic patterns**
+
+- **Classic vs supine hypertension:** standard OH is SBP drop **≥20** or DBP drop **≥10 mm Hg** within 3 minutes (either alone suffices); baseline supine hypertension raises the threshold to **≥30/≥15 mm Hg**.
+- **Timing variants:** **initial OH** plunges **>40/>20 mm Hg within 30 seconds**; **delayed OH** appears **after 3 minutes** and is missed by brief standing checks.
+- **Neurogenic OH trigger:** blunted upright heart-rate rise (**<15/min** or HR/SBP ratio **<0.5**) with coat-hanger pain, weakness, or platypnea separates autonomic failure from volume depletion.
 
 Neurogenic OH presents with weakness, falls, coat-hanger pain, or platypnea. Non-neurogenic causes span seven common conditions:
 
@@ -155,7 +167,7 @@ Dizziness has four subtypes: **vertigo**, presyncope, disequilibrium, and nonspe
 
 **Presyncope** signals impending loss of consciousness from diffuse cerebral hypoperfusion. Disequilibrium is unsteadiness felt in the legs or trunk rather than the head. It stems from stroke, neuropathy, sensory loss, deconditioning, or cerebellar disease. Vague dizziness lasting ≥3 months, worse upright or in busy visual scenes, is persistent postural-perceptual dizziness (PPPD).
 
-**Comparison of the four clinical dizziness subtypes**
+**Four clinical dizziness subtypes**
 
 | Dizziness subtype | Sensation and typical course | Main mechanisms and causes |
 | --- | --- | --- |
@@ -163,6 +175,11 @@ Dizziness has four subtypes: **vertigo**, presyncope, disequilibrium, and nonspe
 | **Presyncope** | Impending loss of consciousness; usually acute and episodic | Diffuse cerebral ischemia, typically from vascular or cardiac causes |
 | **Disequilibrium** | Unsteadiness in legs or trunk rather than head; usually chronic and sustained | Visual, vestibulospinal, proprioceptive, somatosensory, cerebellar, or motor deficits (strokes, neuropathy, deconditioning, cerebellar disease) |
 | **Other (nonspecific)** | Vague symptoms hard to describe; usually chronic and sustained | May be associated with anxiety or other psychological diagnoses; often multifactorial |
+
+**How to read the four dizziness subtypes**
+
+- **Acute/episodic (vertigo vs presyncope):** **vertigo** is a spinning/motion illusion (vestibular inner ear, brainstem, or cerebellum); **presyncope** is impending fainting from diffuse cerebral hypoperfusion.
+- **Chronic/sustained (disequilibrium vs nonspecific):** **disequilibrium** is unsteadiness felt in the legs/trunk (neuropathy, sensory loss, stroke, cerebellum); **nonspecific** dizziness is vague, often multifactorial, and lasts ≥3 months in PPPD.
 
 Episode duration, head-position triggers, and auditory symptoms narrow the differential diagnosis. Continuous daily dizziness suggests multisensory loss, stroke, or medication toxicity.
 
@@ -228,6 +245,11 @@ About **10%** of ED syncope patients suffer a serious outcome within 7 to 30 day
 | Vitals and labs | Persistent hypotension, volume depletion, GI bleeding, hematocrit <30%, acute coronary syndrome (ACS) |
 | ECG and devices | Prolonged QT interval, bradycardia or slow AF <40 beats/min, sinus pauses, fascicular block, VT, Brugada pattern, device dysfunction |
 
+**How to read high-risk syncope admission criteria**
+
+- **Admit ≥24 h if any row triggers:** exertional/supine syncope, heart failure, murmur, family SCD, persistent hypotension, Hct <30%, ACS, prolonged QT, HR/AF <40/min, sinus pauses, VT, Brugada, or device dysfunction.
+- **Low-risk discharge vs social safety:** uncomplicated reflex or orthostatic syncope can go home after hydration/observation, unless syncope is recurrent or the patient lives alone without help.
+
 Watch for **drug-induced QT prolongation** causing torsades de pointes when QT-prolonging drugs combine. Direct oral anticoagulants such as rivaroxaban do not prolong the QT interval. High-risk QT-prolonging culprits include six common medication groups:
 
 - Amiodarone, fluoroquinolones (such as levofloxacin), and macrolides
@@ -285,6 +307,12 @@ Posterior-canal BPPV produces torsional-upbeating nystagmus after a 1 to 5 secon
 | Spontaneous nystagmus | Unidirectional horizontal, suppressed by visual fixation | Pure vertical, pure torsional, or direction-changing |
 | HINTS exam in continuous vertigo | Abnormal head impulse, no skew deviation | Normal head impulse, vertical skew deviation |
 | Associated clues | Positional (<1 min) or unilateral hearing symptoms | Diplopia, dysarthria, ataxia, severe inability to walk |
+
+**How to read HINTS and peripheral vs central vertigo**
+
+- **Reassuring peripheral pattern:** unidirectional horizontal nystagmus suppressed by fixation, **abnormal** head impulse test, and **no** skew deviation.
+- **Central stroke red flags:** pure vertical/torsional or direction-changing nystagmus, **normal** head impulse test, vertical skew deviation, or diplopia/dysarthria/ataxia/inability to walk.
+- **Exam trap:** use **HINTS only in continuous acute vestibular syndrome**, never in brief positional spells (use Dix-Hallpike for BPPV).
 
 ### Laboratory and specialized testing
 

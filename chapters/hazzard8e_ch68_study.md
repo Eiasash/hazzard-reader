@@ -144,6 +144,11 @@ Unidimensional scales rate pain intensity using one measure. Multidimensional sc
 | Faces Pain Scale-Revised (FPS-R) | Six horizontal faces, needs vision | Recommended in older adults and ethnic minorities |
 | PAINAD | Observational scale (no vision needed) | Use when severe dementia prevents self-report |
 
+**How to read unidimensional pain scales (Table 68-3)**
+
+- **Match to cognition:** use vertical **NRS** in intact cognition; switch to **IPT** or **FPS-R** in mild-to-moderate cognitive decline; use observational **PAINAD** in severe dementia when self-report fails.
+- **Exam traps:** **avoid VAS** (100-mm line) in older adults due to high failure and poor reliability; remember **CAS, IPT, and FPS-R all require intact vision**.
+
 ![Table 68-3: Unidimensional scales for pain measurement in older adults (p. 1059)](hazzard8e_ch68_table68-3_p1059.webp)
 
 **Exam trap:** picture and color scales (CAS, IPT, and FPS-R) all require visual acuity. Poor vision therefore limits all three equally.
@@ -161,6 +166,11 @@ Multidimensional tools track pain intensity alongside daily function and treatme
 | Brief Pain Inventory-Short Form (BPI-SF) | 15 questions | Evaluate life interference and fall risk |
 | McGill Pain Questionnaire | 78 words in 20 categories | Long and harder to score routinely |
 | Western Ontario and McMaster Universities Arthritis Index (WOMAC) | Arthritis-specific index | Longer and harder to score routinely |
+
+**How to read multidimensional pain scales (Table 68-4)**
+
+- **Routine clinic tools:** **PEG** (3 items) tracks treatment response quickly; **GPM-SF** (12 yes/no items) evaluates mobility/sleep/function; **BPI-SF** (15 items) measures life interference and fall risk.
+- **Longer/specialty tools:** **McGill** (78 words) and **WOMAC** (arthritis-specific) are too long for routine primary-care scoring.
 
 ![Table 68-4: Multidimensional pain scales for pain measurement (p. 1059)](hazzard8e_ch68_table68-4_p1059.webp)
 

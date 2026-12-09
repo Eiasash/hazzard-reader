@@ -134,6 +134,12 @@ Clinicians often miss unhealthy substance use during routine visits. Common barr
 | CAGE (4 items, 0–4) and CAGE Adapted to Include Drugs (CAGE-AID) | ≥1 in older adults and women | 86% sensitivity, 78% specificity for lifetime AUD; misses binge use and cannot distinguish current from past use; CAGE-AID unvalidated in older adults |
 | Multi-substance tools (NIDA Quick Screen V1.0, TAPS, WHO ASSIST) | Any positive screen | Not specifically validated in older adults; cover past-year alcohol, tobacco, prescription misuse, and illicit drugs |
 
+**How to read older-adult alcohol screening thresholds**
+
+- **Lower geriatric cutoffs:** **AUDIT ≥5** (vs ≥8 general adult), **AUDIT-C ≥3**, **MAST-G ≥5** (SMAST-G ≥2), and **CAGE ≥1** flag risky drinking in older adults.
+- **Best sensitivity vs clinical context:** MAST-G (95% sens) targets late-life stressors, while CARET (91% sens) captures alcohol–drug and comorbidity interactions even at lower intake.
+- **Exam trap:** CAGE misses binge drinking, cannot separate past from current drinking, and CAGE-AID is unvalidated in older adults.
+
 ```chart
 type: bar
 title: Sensitivity of older-adult alcohol screening tools (%)

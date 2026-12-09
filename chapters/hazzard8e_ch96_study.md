@@ -240,6 +240,11 @@ The **two-level Wells PE model** stratifies pretest probability before D-dimer o
 | 1.5 points each | Heart rate `>100 beats/min`; immobilization or surgery within 4 weeks; prior VTE |
 | 1.0 point each | Hemoptysis; active cancer |
 
+**How to read the two-level Wells PE score**
+
+- **Decision threshold:** **≤4** (including exact 4) = **PE unlikely** → order D-dimer (at age ≥50, use age × 10 µg/L on 500 µg/L assays) and exclude PE if negative; **>4** = **PE likely** → go straight to CTPA (or V/Q).
+- **Point tiers & trap:** 3.0 pts (DVT signs; PE most likely diagnosis), 1.5 pts (HR >100, recent immobility/surgery ≤4 wk, prior VTE), 1.0 pt (hemoptysis, active cancer); **oxygen saturation is not in the Wells score**.
+
 A PE-unlikely score (`≤4`) with a negative D-dimer safely excludes PE. For outpatients aged **≥50 years**, use `age × 10 µg/L` (`ng/mL`) on 500 µg/L assays. Pulmonary imaging is required when D-dimer is positive or PE is likely (`>4`).
 
 **Computed tomographic pulmonary angiography (CTPA)** is the primary imaging test for suspected PE. It also detects right ventricular (RV) dilation, but severe renal insufficiency or contrast allergy limits use. Chest radiography mainly excludes mimics and rarely shows Westermark sign or Hampton hump. Rising multidetector computed tomography (CT) detection of subsegmental PE raises overtreatment concerns without lowering mortality.
@@ -290,6 +295,11 @@ The **HAS-BLED** score estimates bleeding risk during anticoagulation. It assign
 | 1 point each | Hypertension (`SBP >160 mm Hg`); stroke; bleeding history (hospitalization, hemoglobin drop `>2 g/dL` [`>20 g/L`], or transfusion); labile INR (time in therapeutic range [TTR] `<60%`); elder (`age >65`) |
 | 1–2 points each | Abnormal liver (cirrhosis, bilirubin `>2×` upper limit of normal [ULN], transaminases/alkaline phosphatase `>3× ULN`) or kidney function (dialysis, transplant, creatinine `≥2.26 mg/dL` [`≥200 µmol/L`]); drugs (antiplatelets/NSAIDs) or alcohol (`>8 drinks/week`) |
 
+**How to read the HAS-BLED bleeding risk score**
+
+- **Point structure:** 1 point each for uncontrolled HTN (SBP >160), stroke, bleeding history, labile INR (TTR <60%), and age >65; 1 point each (up to 2 per row) for abnormal liver, abnormal kidney (Cr ≥2.26 mg/dL / dialysis), antiplatelet/NSAID drugs, or alcohol (>8 drinks/wk).
+- **Critical exam rule:** a high HAS-BLED score is a prompt to **fix modifiable risks** (stop NSAIDs/unindicated antiplatelets, control BP, add gastroprotection) — **never** a standalone reason to withhold anticoagulation.
+
 Use bleeding scores to **correct modifiable risks rather than withhold anticoagulation**. Address these factors proactively:
 
 - Stop unindicated antiplatelets and replace NSAIDs with acetaminophen or a selective cyclooxygenase-2 (COX-2) inhibitor
@@ -319,6 +329,11 @@ Evaluate every hospitalized older adult individually for VTE prophylaxis. In hos
 | 3 points each | Active malignancy (ongoing treatment or within 6 months); previous VTE; immobilization `≥3 days`; known thrombophilia |
 | 2 points | Recent trauma or surgery (`≤1 month`) |
 | 1 point each | Age `≥70 years`; cardiac or respiratory failure; acute ischemic stroke or myocardial infarction; acute infection or rheumatologic disease; obesity (body mass index [BMI] `>30 kg/m²`); active hormonal treatment |
+
+**How to read the Padua Prediction Score for VTE prophylaxis**
+
+- **Decision threshold:** **≥4 points** identifies high VTE risk (32-fold higher incidence than <4) in hospitalized medical patients and indicates pharmacologic prophylaxis.
+- **Quick sum & bleeding check:** any 3-point factor (active cancer, prior VTE, ≥3-day immobility, thrombophilia) plus one 1-point factor (e.g., age ≥70) reaches **4**; switch to mechanical prophylaxis alone if bleeding risk is prohibitive (active PUD, **platelets <50 × 10⁹/L**).
 
 Active peptic ulcer disease, **platelets `<50 × 10⁹/L`**, and age `>85 years` create high bleeding risk. This risk may preclude pharmacologic agents. Pharmacologic prophylaxis is generally more effective than mechanical devices, using low-dose UFH, LMWH, fondaparinux, dose-adjusted warfarin, apixaban, rivaroxaban, or aspirin.
 

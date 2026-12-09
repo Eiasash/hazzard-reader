@@ -115,6 +115,11 @@ Biopsy is mandatory before treating suspected keratinocyte carcinoma. Low-risk B
 | Medium risk | Cheeks, forehead, scalp, neck | >9 mm |
 | Low risk | Trunk and extremities (excluding pretibial, hands, feet, ankles) | >19 mm |
 
+**How to read skin cancer anatomic risk zones**
+
+- **High-risk size cutoffs by zone:** **>5 mm** on mask areas/special sites (eyelid, nose, lip, ear, temple, chin/mandible, genitalia, hands, feet); **>9 mm** on cheeks, forehead, scalp, or neck; **>19 mm** on trunk/extremities (excluding pretibial/hands/feet/ankles).
+- **Non-size high-risk overrides:** recurrent lesions, ill-defined borders, perineural/vascular invasion, immunosuppression, aggressive histology, or SCC depth **≥2 mm** (Clark IV–V) make any lesion high risk regardless of size.
+
 Several features signal high risk for recurrence or invasion in both BCC and SCC. Aggressive histology also differs by tumor type:
 - Shared BCC and SCC risks: recurrent tumors, ill-defined borders, perineural or vascular invasion, immunosuppression, scars, radiation, or chronic inflammation.
 - Aggressive BCC histology: morpheaform, fibrosing, sclerosing, infiltrating, and micronodular patterns.
@@ -225,6 +230,11 @@ Noninvasive lentigo maligna has nonsurgical options when surgery is unsuitable. 
 | Invasive ≤1.0 mm | 1 cm |
 | Invasive >1.0 to 2.0 mm | 1 to 2 cm |
 | Invasive >2.0 mm | 2 cm |
+
+**How to read melanoma Breslow excision margins and SLNB cutoffs**
+
+- **Margin ladder:** **in situ** = 0.5–1.0 cm; **≤1.0 mm** = 1 cm; **>1.0–2.0 mm** = 1–2 cm; **>2.0 mm** = 2 cm (never do a superficial shave biopsy, which destroys Breslow staging).
+- **Sentinel lymph node biopsy (AJCC 8th ed.):** consider SLNB for **T1b (0.8–1.0 mm, or <0.8 mm ulcerated)** and recommend SLNB at **>1.0 mm**; ultrasound nodal surveillance replaces routine completion lymphadenectomy.
 
 Radiolabeled colloid and blue dye locate the **sentinel lymph node (SLN)** during wide excision. Sentinel lymph node biopsy (SLNB) carries 5%–10% complications (infection, seroma, lymphedema) yet remains appropriate in fit adults aged ≥75. Hazzard cites older AJCC 7th-edition criteria (>1 mm, or 0.76–1.0 mm with high-risk features). It also cites routine completion lymph node dissection (CLND).
 
