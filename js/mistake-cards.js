@@ -126,11 +126,11 @@ window.HazzardMistakeCards = (() => {
         if(!groups.has(chapter))groups.set(chapter,new Map());
         groups.get(chapter).set(Number(page[1]),url.href);
       }else{
-        links.push('<a data-card-passage href="'+escape(url.href)+'">'+escape(passage.label)+'</a>');
+        links.push('<a data-card-passage data-standalone-link href="'+escape(url.href)+'">'+escape(passage.label)+'</a>');
       }
     }
     return [...groups].flatMap(([chapter,pages])=>[...pages].sort(([a],[b])=>a-b).map(([page,href])=>
-      '<a data-card-passage href="'+escape(href)+'">Hazzard Ch. '+chapter+' · p. '+page+'</a>'
+      '<a data-card-passage data-standalone-link href="'+escape(href)+'">Hazzard Ch. '+chapter+' · p. '+page+'</a>'
     )).concat(links).map(link=>'<li>'+link+'</li>').join('');
   }
 
@@ -165,7 +165,7 @@ window.HazzardMistakeCards = (() => {
 
     const questions = Array.isArray(card.questions) && card.questions.length
       ? '<p class="mistake-foot-questions" dir="ltr">' + card.questions.map(q =>
-          '<a href="?chapter=bank&amp;q=' + encodeURIComponent(normId(q.id)) + '">' + escape(q.label || q.id) + '</a>'
+          '<a data-standalone-link href="?chapter=bank&amp;q=' + encodeURIComponent(normId(q.id)) + '">' + escape(q.label || q.id) + '</a>'
         ).join(' · ') + '</p>'
       : '';
 

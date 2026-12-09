@@ -821,7 +821,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <button class="quiet panel-back" data-panel="tools" id="panelBack" hidden aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">Back to settings</button>
 <p id="highlightStorageStatus" class="meta" role="status" hidden></p>
 <section data-pane="tools" data-title="Settings">
-   <small id="settingsVersion">Version v588</small>
+   <small id="settingsVersion">Version v589</small>
   <div class="settings-controls">
      <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-pressed="true">Small</button><button data-size="medium" aria-pressed="false">Medium</button><button data-size="large" aria-pressed="false">Large</button></div>
     <span class="settings-label" id="fontLabel">Font</span><div id="fontChoices" role="group" aria-labelledby="fontLabel"><button type="button" data-font="noto" aria-pressed="true">Noto Sans</button><button type="button" data-font="inter" aria-pressed="false">Inter</button></div>
@@ -1086,10 +1086,10 @@ function ensureChapterRows(){
     context.className='chapter-row-context';context.innerHTML='<svg class="chapter-ring" viewBox="0 0 40 40" aria-hidden="true"><circle class="mini-track" cx="20" cy="20" r="17.5"/><circle class="mini-value" cx="20" cy="20" r="17.5" pathLength="100"/></svg>';
     const number=document.createElement('span');if(id==='law'||id==='articles')number.innerHTML=HazzardIcon(id==='law'?'book':'page');else number.textContent=id;
     context.append(number);context.setAttribute('aria-hidden','true');
-    label.className='chapter-row-title';label.textContent=entry.title;
+    label.className='chapter-row-title';label.textContent=id==='law'?'Israeli law':entry.title;
     info.className='chapter-row-body';info.append(label);
     const status=document.createElement('small');status.className='library-status';info.append(status);
-    name.setAttribute('aria-label','Read '+entry.title);name.append(context,info);li.append(name);
+    name.setAttribute('aria-label','Read '+label.textContent);name.append(context,info);li.append(name);
     li.dataset.chapterRow=id;li.dataset.readingChapter=hasSummary?studyId:id;li.dataset.search=id+' '+entry.title+' '+name.textContent+' '+(chapterSearchNames[id]||'');frag.append(li);
   }
   $('#chapterRows').append(frag);
@@ -2568,6 +2568,7 @@ function restoreHighlights(persistOrder=true){
   updateStorageNotice();
 }
 let notebookUndoTimer;
+panel.append($('#notebookUndo'));
 function hideNotebookUndo(){
   clearTimeout(notebookUndoTimer);
   const toast=$('#notebookUndo');toast.hidden=true;toast.querySelector('button').onclick=null;
@@ -3976,7 +3977,7 @@ function revealReading(el,options){
 function readJSON(k,d){try{return HazzardStorage.readProtected(k,()=>d)??d}catch{return d}}
 function writeJSON(k,v){try{HazzardStorage.setItem(k,JSON.stringify(v));return true}catch{return false}}
 function searchLabel(entry){const id=String(entry.number);if(id==='law')return 'Israeli law';if(id==='laws')return 'Israeli law';if(id==='articles')return 'Required articles';return 'Chapter '+id.replace(/s$/,'')+' — '+entry.title.replace(/ — Study$/i,'')}
-function chapterLabel(ch){ch=String(ch);if(ch==='mock')return 'Mock paper';if(ch==='articles')return 'Required articles';const base=ch.replace(/s$/,''),entry=orderedChapters.find(c=>String(c.number)===base);
+function chapterLabel(ch){ch=String(ch);if(ch==='mock')return 'Mock paper';if(ch==='articles')return 'Required articles';if(/^laws?$/.test(ch))return 'Israeli law';const base=ch.replace(/s$/,''),entry=orderedChapters.find(c=>String(c.number)===base);
   if(!entry)return ch==='bank'?'Question bank':ch;
   return (base==='law'?'Israeli law':'Chapter '+base)+' · '+(ch===base?'Book':'Summary')+' — '+entry.title;
 }
@@ -4785,10 +4786,11 @@ function openZoom(src){
   if(src.tagName.toLowerCase()==='img'){zEl=new Image();zEl.src=src.currentSrc||src.src;zEl.alt=src.alt||'';zEl._w=src.naturalWidth||Number(src.getAttribute('width'))||src.width;zEl._h=src.naturalHeight||Number(src.getAttribute('height'))||src.height}
   else{const r=src.getBoundingClientRect();zEl=src.cloneNode(true);zEl.setAttribute('aria-label',label);zEl.removeAttribute('aria-haspopup');zEl.setAttribute('width',r.width);zEl.setAttribute('height',r.height);zEl._w=r.width;zEl._h=r.height}
   zLastTap.t=0;zEl.setAttribute('class','zoom-img');zEl.removeAttribute('tabindex');zEl.removeAttribute('role');zEl.removeAttribute('data-unit');zEl.removeAttribute('data-marked');zEl.style.width=zEl._w+'px';zEl.style.height=zEl._h+'px';stage.append(zEl);
-   zoom.showModal();zFit();
+   zoom.showModal();
+   zFit();
    if(isTable){
      zs.scale=Math.max(zs.base,Math.min(1,Math.max(zs.base*1.6,.55)));
-     zs.x=(stage.clientWidth-zEl._w*zs.scale)/2;zApply();
+     zApply();
    }
   if(new URL(location.href).searchParams.get('savedTable')===tableRecords.get(src)?.tableId)return;
   try{
@@ -4980,7 +4982,7 @@ function addTableControls(table,root,chapter,route,title,kind,counts){
     const captionText=captionSource?.querySelector('.reading-fold-label')?.textContent||tableText(plainCaption);
     const firstColumn=tableText(table.tHead?.rows[0]?.cells[0]);
     const comparison=chapter==='59'&&firstColumn==='Subtype'?'Dementia subtype comparison':chapter==='59'&&firstColumn==='Biomarker framework'?'Alzheimer disease biomarker frameworks':'';
-   const context=/^(?:\d+|law|articles)$/.test(chapter)?notebookTitle(chapter):'';
+    const context=scan&&/^\d+$/.test(chapter)?'Ch. '+chapter:/^(?:\d+|law|articles)$/.test(chapter)?notebookTitle(chapter):'';
    const suppliedTitle=title&&tableDisplayTitle(record);
     tableHeadings.set(table,{chapter:context,caption:privateTable?fallback:scan?caption||fallback:comparison||suppliedTitle||captionText||caption||fallback});
     if(!scan&&wrap.closest('.study-numbers')){
@@ -5000,6 +5002,9 @@ function addTableControls(table,root,chapter,route,title,kind,counts){
           digits.dir='ltr';digits.textContent=years.join(', ');
           label.append(he?'נשאל: ':'Asked in ',digits);value.append(label);
         }
+      }
+      if(headings.filter(cell=>!cell.matches('.numbers-original-years,.reading-source-former')).length<=2){
+        table.classList.add('numbers-one-value');
       }
     }
    if(!scan)phoneTableRows(table,Boolean(route.concept)||chapter==='16'&&table.tHead?.rows[0]?.cells[1]?.textContent.trim()==='Representative NH problems');
@@ -5434,11 +5439,15 @@ function storedSheetFields(p){
   return out;
 }
 function showResumeNotice(){
-   if(cid==='drugs')return;
-  if(history.state?.readerResumeNotice===cid)return;
+   if(history.state?.readerResumeNotice===cid)return;
   history.replaceState({...history.state,readerResumeNotice:cid},'');
   const text=document.createElement('span');text.id='resumeNotice';text.setAttribute('role','status');text.textContent='Back where you left off.';
-  document.getElementById('resumeNotice')?.remove();
+   document.getElementById('resumeNotice')?.remove();
+   if(cid==='drugs'){
+     text.className='drug-resume-notice';
+     copy.querySelector('#drugResults')?.before(text);
+     return;
+   }
   document.body.append(text);
   setTimeout(()=>text.remove(),3000);
 }

@@ -1604,9 +1604,10 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       if(browsing){directoryRemember?.();return;}
       savePracticePlace();
       if(!loaded||!controller.active||viewport.hidden||restoringView||redoMode||savedView)return;
-      if(sessionIds!==null){
-        const cur=visible()[position];
-        try{history.replaceState({...history.state,sessionView:{sessionKey:params.get('session'),id:cur?.id||null,scroll:Math.max(0,host.scrollTop),lastAnswer,retryAnswers:retrySession?[...retryAnswers]:null}},'');}catch{}
+       if(sessionIds!==null||directoryRun){
+         const cur=visible()[position];
+         const sessionKey=directoryRun?location.search:params.get('session');
+         try{history.replaceState({...history.state,sessionView:{sessionKey,id:cur?.id||null,scroll:Math.max(0,host.scrollTop),lastAnswer,retryAnswers:retrySession?[...retryAnswers]:null}},'');}catch{}
         return;
       }
       if(savedOnly){
@@ -1650,7 +1651,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     function jump(id){
       preferredVariant=currentId(id);
       pinnedQuestionId=null;flushErrorRule();
-      if(scoped()||directoryPick){
+       if(scoped()||directoryPick||directoryRun){
         id=currentId(id);const found=visible().findIndex(q=>q.id===id);
         if(found>=0||!savedOnly){position=found<0?0:found;render();host.scrollTop=0;saveView();return;}
       }
@@ -2062,9 +2063,9 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     const lawSelected=()=>settings.sources.includes('law')||systemPrefs.selected;
     function activeFlags(){const entries=new Map(Object.entries(personal.flags).filter(([,f])=>f.hidden).map(([id,f])=>[id,{...f,scopes:[...f.scopes]}]));for(const[id,f]of Object.entries(systemPrefs.flags))if(f.hidden){const item=entries.get(id)||{hidden:true,at:f.at,scopes:[]};item.scopes.push('source:system');item.at=Math.max(item.at,f.at);entries.set(id,item)}return [...entries].filter(([id])=>!retired(id));}
     const flagCount=()=>{try{return activeFlags().length+generatedFlags().filter(f=>!retired(f.id)).length+Object.entries(readBad().items).filter(([id,r])=>r.bad&&!retired(id)).length;}catch{return '?';}};
-    const sourceChoices=()=>[['past','Past exams'],['practice',mockMode?'Book questions':'Book questions'],['drill','Book exercises'],['law','Israeli law & ethics'],...(collections.suppliedArticles?.enabled?[['articles','Supplied articles']]:[])];
+     const sourceChoices=()=>[['past','Past exams'],['practice','Book questions'],['drill','Book exercises'],['law','Israeli law'],...(collections.suppliedArticles?.enabled?[['articles','Supplied articles']]:[])];
     const topicChoices=()=>topics.map((name,i)=>[String(i),name]).filter(([id])=>filter!=='law'||topicChoicesOf(topic).includes(id)||items.some(q=>lawIds.has(q.id)&&membership(q).includes(Number(id)))).sort((a,b)=>a[1].localeCompare(b[1],'en',{sensitivity:'base'}));
-    const scopeLabel=scope=>scope.startsWith('topic:')?(topics[Number(scope.slice(6))]||scope):({'source:law':'Israeli law & ethics','source:articles':'Required articles','source:past':'Shlav A past exams','source:practice':'Practice','source:system':'Israeli law & ethics','chapter:law':'Law study','chapter:articles':'Required articles','mock':'Practice exams'}[scope]||scope.replace('chapter:','Chapter '));
+     const scopeLabel=scope=>scope.startsWith('topic:')?(topics[Number(scope.slice(6))]||scope):({'source:law':'Israeli law','source:articles':'Required articles','source:past':'Shlav A past exams','source:practice':'Practice','source:system':'Israeli law','chapter:law':'Israeli law','chapter:articles':'Required articles','mock':'Practice exams'}[scope]||scope.replace('chapter:','Chapter '));
     function writeFlag(q,undo=false){
       try{
         const saved=readFlags(),system=readSystem();let systemChanged=false;
@@ -2285,7 +2286,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     }
     function topicFilter(value,choices){
       const selected=sessionTopics||topicChoicesOf(value),byId=new Map(choices);
-      byId.set('law','Israeli law & ethics');byId.set('articles','Required articles');
+       byId.set('law','Israeli law');byId.set('articles','Required articles');
       const option=(v,text,category=false)=>'<label><input type="checkbox" data-select="'+(category?'topic-category':'topic')+'" value="'+escape(v)+'" '+((category?HazzardTopicCategories.find(c=>c.id===v).topics.every(t=>selected.includes(t)):v==='all'?!selected.length:selected.includes(v))?'checked':'')+'><span>'+escape(text)+'</span></label>';
       const labels=selected.map(t=>byId.get(t)||t),summary=labels.length>2?labels.length+' topics':labels.join(', ')||'All topics';
       return '<div class="mcq-multi"><span>Topic</span><details data-multi="topic"><summary aria-label="Topic: '+escape(summary)+'">'+escape(summary)+'</summary><div class="mcq-multi-options" role="group" aria-label="Topic">'+option('all','All topics')+HazzardTopicCategories.map(c=>'<details data-topic-category="'+c.id+'"><summary>'+escape(c.name)+'</summary>'+option(c.id,'All in '+c.name,true)+c.topics.map(t=>option(t,byId.get(t)||topics[t])).join('')+'</details>').join('')+privateTopicGroup(option)+'</div></details></div>';
@@ -2321,7 +2322,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
         if(paper.finished){
           if(!reviewingPaper)return storageAlertHTML()+statusBanners();
           const answered=list.filter(q=>stateFor(q).checked).length,missing=paper.ids.length-list.length;
-          return storageAlertHTML()+'<h1 class="practice-sr-title">Practice exam answers</h1><div class="paper-progress"><strong>'+(paper.retry?'Retry · ':'')+'Question '+(position+1)+' of '+list.length+'</strong><span>'+answered+' answered</span></div>'+
+          return storageAlertHTML()+'<h1 class="practice-sr-title">Test answers</h1><div class="paper-progress"><strong>'+(paper.retry?'Retry · ':'')+'Question '+(position+1)+' of '+list.length+'</strong><span>'+answered+' answered</span></div>'+
           (missing?'<p class="meta">'+missing+' saved questions are unavailable.</p>':'')+
           '<div class="mock-paper-tools" style="display:flex;flex-wrap:wrap;gap:8px;margin-block:4px"><button class="quiet" data-mcq="paper-score">Back to result</button><button class="quiet" data-mcq="builder">Create another test</button></div>'+statusBanners();
         }
@@ -2364,7 +2365,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
         const sittings=[...new Set(items.filter(q=>q.kind==='past'&&matchesTrack(q)).map(q=>q.t))].sort().reverse();
         const summary=sourceHasPapers()?[trackChoices.find(([id])=>id===track)[1]]:[];
         if(filter!=='all')summary.push(sourceChoices().find(([id])=>id===filter)?.[1]||filter);
-        for(const id of (sessionTopics||topicChoicesOf(topic)))summary.push(id==='law'?'Israeli law & ethics':id==='articles'?'Required articles':(topicChoices().find(([value])=>String(value)===String(id))?.[1]||id));
+         for(const id of (sessionTopics||topicChoicesOf(topic)))summary.push(id==='law'?'Israeli law':id==='articles'?'Required articles':(topicChoices().find(([value])=>String(value)===String(id))?.[1]||id));
         summary.push(...choicesOf(year));
         if(savedOnly)summary.push('Saved');if(skipAnswered)summary.push('Unanswered');if(quick!=='all'&&!['unanswered',''].includes(quick))summary.push(quick);
         const filterSummary=(summary.join(' \u00b7 ')||'All questions')+' \u00b7 '+(sitting?'Paper order':{source:'Source order',topic:'Topic order',shuffled:'Shuffled'}[sort]);
@@ -3088,7 +3089,8 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
           const savedTargetId=savedDrillState?.id||((samePlace||params.get('practiceResume')==='1'||keepReloadPosition)&&resumePlace?.screen==='saved-practice'?resumePlace.id:null);
           if(savedTargetId){const n=visible().findIndex(q=>q.id===currentId(savedTargetId));if(n>=0)position=n;}
         }
-        const sessionViewState=(sessionIds!==null&&history.state?.sessionView?.sessionKey===params.get('session'))?history.state.sessionView:null;
+         const sessionKey=directoryRun?location.search:params.get('session');
+         const sessionViewState=(directoryRun||sessionIds!==null)&&history.state?.sessionView?.sessionKey===sessionKey?history.state.sessionView:null;
         if(sessionViewState?.id){
           const n=visible().findIndex(q=>q.id===currentId(sessionViewState.id));
           if(n>=0){position=n;lastAnswer=sessionViewState.lastAnswer||null;}

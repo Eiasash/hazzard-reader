@@ -162,7 +162,7 @@ window.HazzardStats=(()=>{
   function topicRows(data,m,pool=officialCoverage(m).available){const live=new Set(m.questions.map(q=>q.id)),rows=[];
     const row=(fixed,r)=>rows.push(weakMeasure(m,live,fixed,r));
     for(const[id,name]of Object.entries(data.topics))row(pool.filter(q=>M().membership(q).map(String).includes(id)),{id,name:M().topicName(name)});
-    for(const[id,name,key]of [['law','Israeli law & ethics','israeliLawEthics'],['articles','Required articles','suppliedArticles']]){const ids=new Set((data.collections[key]?.ids||[]).map(M().currentId));row(pool.filter(q=>ids.has(q.id)),{id,name,collection:true});}
+    for(const[id,name,key]of [['law','Israeli law','israeliLawEthics'],['articles','Required articles','suppliedArticles']]){const ids=new Set((data.collections[key]?.ids||[]).map(M().currentId));row(pool.filter(q=>ids.has(q.id)),{id,name,collection:true});}
     return rows.sort((a,b)=>b.risk-a.risk||a.name.localeCompare(b.name));
   }
   async function missedTopics(){
