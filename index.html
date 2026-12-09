@@ -829,7 +829,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <button class="quiet panel-back" data-panel="tools" id="panelBack" hidden aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">Back to settings</button>
 <p id="highlightStorageStatus" class="meta" role="status" hidden></p>
 <section data-pane="tools" data-title="Settings">
-  <small id="settingsVersion">Version v565</small>
+  <small id="settingsVersion">Version v566</small>
   <div class="settings-controls">
     <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-label="Small" title="Small" aria-pressed="true">A</button><button data-size="medium" aria-label="Medium" title="Medium" aria-pressed="false">A</button><button data-size="large" aria-label="Large" title="Large" aria-pressed="false">A</button></div>
     <span class="settings-label" id="fontLabel">Font</span><div id="fontChoices" role="group" aria-labelledby="fontLabel"><button type="button" data-font="noto" aria-pressed="true">Noto Sans</button><button type="button" data-font="inter" aria-pressed="false">Inter</button></div>
@@ -1516,6 +1516,7 @@ function renderVerification(){
     return entry;
   }
   for(const node of copy.querySelectorAll('[data-claim]')){
+    if(!HazzardChapterContent.isProseNode(node))continue;
     const id=node.dataset.claim,review=claimReview(registry,id),{record,refs,sources,negative,pending,state}=review;
     node.dataset.reviewStatus=state;
     if(registry.contextPolicy?.roles?.[id])node.classList.add('book-context');
@@ -3718,19 +3719,12 @@ function wordStart(text,q,from=0){
   while((at=lower.indexOf(q,at))!==-1){if(at===0||!/[\p{L}\p{N}\p{M}_]/u.test(lower[at-1]))return at;at+=1}return -1;
 }
 function blockTextMap(block){
-  const walker=document.createTreeWalker(block,NodeFilter.SHOW_TEXT);
-  let text='',points=[],node,space=false,barrier=false;
-  while(node=walker.nextNode()){
-    if(!HazzardChapterContent.isProseNode(node)){barrier=true;continue;}
-    if(node.parentElement.closest('[data-reader-metadata]:not([data-reader-metadata="cram-panel"]),button'))continue;
-    // A Find range cannot span a graphic between two otherwise adjacent prose runs.
-    if(barrier&&text){text+='\u0000';points.push(null);space=false;}
-    barrier=false;
-    for(let i=0;i<node.length;i++){const c=node.data[i],blank=/\s/.test(c);if(blank&&space)continue;text+=blank?' ':c;points.push({node,offset:i});space=blank}
-  }
+  const walker=HazzardChapterContent.proseWalker(block,{acceptNode:n=>n.parentElement.closest('[data-reader-metadata]:not([data-reader-metadata="cram-panel"]),button')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  let text='',points=[],node,space=false;
+  while(node=walker.nextNode())for(let i=0;i<node.length;i++){const c=node.data[i],blank=/\s/.test(c);if(blank&&space)continue;text+=blank?' ':c;points.push({node,offset:i});space=blank}
   return {text,points};
 }
-function mappedRange(map,at,length){const a=map.points[at],z=map.points[at+length-1];if(!a||!z)return null;const range=document.createRange();range.setStart(a.node,a.offset);range.setEnd(z.node,z.offset+1);return range}
+function mappedRange(map,at,length){const a=map.points[at],z=map.points[at+length-1];if(!a||!z)return null;const range=document.createRange();range.setStart(a.node,a.offset);range.setEnd(z.node,z.offset+1);return HazzardChapterContent.isProseRange(range)?range:null}
 let landingUntil=0;
 function clearLanding(){CSS.highlights?.delete('page-find-current');if(findBar.hidden)CSS.highlights?.delete('page-find');}
 function landOnMatch(target,block){
@@ -3915,6 +3909,7 @@ function uniqueAnnotationOffset(text,mark,valid){
 function resolveRangeInIndex(mark,index,chapterId){
   if(!index||!mark?.text||index.root.dataset.chapterId!==chapterId)return null;
   const boundary=(start,end)=>{
+    if(!HazzardChapterContent.isProseNode(index.nodes[start])||!HazzardChapterContent.isProseNode(index.nodes[end-1]))return false;
     const word=c=>c&&/[\p{L}\p{N}]/u.test(c);
     if(mark.prefix&&word(mark.text[0])&&!word(mark.prefix.at(-1))&&word(index.s[start-1]))return false;
     if(mark.suffix&&word(mark.text.at(-1))&&!word(mark.suffix[0])&&word(index.s[end]))return false;
@@ -3952,7 +3947,7 @@ function bookTextIndex(root=copy){
   const headings=[...root.querySelectorAll('h2,h3,h4')].filter(h=>!h.closest('[data-reader-metadata]:not([data-reader-metadata="cram-panel"])'));
   ix.sections=[];
   for(const heading of headings){
-    const walker=document.createTreeWalker(heading,NodeFilter.SHOW_TEXT);
+    const walker=HazzardChapterContent.proseWalker(heading);
     while(walker.nextNode()){
       const offset=ix.first.get(walker.currentNode);
       if(offset!==undefined){ix.sections.push({offset,heading});break;}
@@ -4510,7 +4505,7 @@ document.addEventListener('keydown',e=>{
 });
 function previewPen(range){
   if(!CSS.highlights)return;
-  if(range)CSS.highlights.set('pen-preview',new Highlight(range));else CSS.highlights.delete('pen-preview');
+  if(range&&HazzardChapterContent.isProseRange(range))CSS.highlights.set('pen-preview',new Highlight(range));else CSS.highlights.delete('pen-preview');
 }
 installSavedHighlightPaint(document.querySelector('main'));
 function cancelPenGesture(){stopStroke();}
@@ -4519,6 +4514,7 @@ stopStroke=bindReaderInput({
   state:readerInputState,
   main:document.querySelector('main'),wordAt:caretWord,paint:previewPen,edit:editMark,close:dismissMarkBar,
   commit(stroke){
+    if(!stroke.range||!HazzardChapterContent.isProseRange(stroke.range))return;
     const rect=stroke.range?.getBoundingClientRect?.();
     lastStrokeClientY=rect?.bottom||stroke.y||null;
     const tap=rect?{x:rect.left,y:rect.bottom}:{x:stroke.x,y:stroke.y};
@@ -4810,7 +4806,7 @@ readerScroll.addEventListener('click',event=>{
 const lawCitationSize=new ResizeObserver(entries=>{
   for(const {target} of entries){
     for(const link of target.querySelectorAll('.section-sources a[href],.reading-sources a[href],.law-sources a[href],a.cite-line,a.pg-cite')){
-      if(link.dataset.fullCitation||!link.clientWidth||link.scrollWidth<=link.clientWidth+1)continue;
+      if(!HazzardChapterContent.isProseNode(link)||link.dataset.fullCitation||!link.clientWidth||link.scrollWidth<=link.clientWidth+1)continue;
       // On a narrow screen keep the entire long title in readable prose and provide one compact source link.
       const title=link.textContent.trim(),label=document.createElement('span');
       label.className='law-source-title';label.dir='auto';label.append(...link.childNodes);
@@ -7495,8 +7491,8 @@ function collectChapterInfo(){
   const details=chapterInfo().querySelector('.chapter-info-body'),nodes=[];
   foldFrontEditorialNotes(copy,cid);
   function textRun(p){
-    const result=[],walk=document.createTreeWalker(p,NodeFilter.SHOW_TEXT);
-    while(walk.nextNode())if(HazzardChapterContent.isProseNode(walk.currentNode)&&!walk.currentNode.parentElement.closest('[data-reader-metadata],.exam-links'))result.push(walk.currentNode);
+    const result=[],walk=HazzardChapterContent.proseWalker(p);
+    while(walk.nextNode())if(!walk.currentNode.parentElement.closest('[data-reader-metadata],.exam-links'))result.push(walk.currentNode);
     return result;
   }
   function styleRange(run,start,end,className,hidden=false){

@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v566",
+      "date": "2026-12-09",
+      "changes": [
+        "Read every abbreviation in study diagrams, follow clearer Hebrew tables and exam feedback, and use larger touch targets and keyboard controls across the reader."
+      ]
+    },
+    {
       "version": "v565",
       "date": "2026-12-09",
       "changes": [

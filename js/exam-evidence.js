@@ -120,6 +120,7 @@ window.HazzardEvidence = (() => {
     }
     if(!wanted.size)return;
     function place(p,node,boundary){
+      if(!HazzardChapterContent.isProseNode(node)||boundary&&!HazzardChapterContent.isProseNode(boundary.startContainer))return;
       if(copy.querySelector('[id="'+p.anchor+'"]'))return;
       const marker=document.createElement('span');
       marker.id=p.anchor;
@@ -164,7 +165,7 @@ window.HazzardEvidence = (() => {
               while(at>=0){
                 const boundary=document.createRange();
                 boundary.setStart(ix.nodes[at],ix.offs[at]);boundary.collapse(true);
-                if(boundary.compareBoundaryPoints(Range.START_TO_START,after)>=0){
+                if(HazzardChapterContent.isProseNode(boundary.startContainer)&&boundary.compareBoundaryPoints(Range.START_TO_START,after)>=0){
                   place(p,block,boundary);active.splice(i,1);break;
                 }
                 const next=findRangeTextOffset(ix.s.slice(at+1),p.rangeText);
@@ -208,7 +209,7 @@ window.HazzardEvidence = (() => {
       for(const p of list){
         if(copy.querySelector('[id="'+CSS.escape(p.anchor)+'"]'))continue;
         const pg=copy.querySelector('[id="p'+p.page+'"]');
-        if(pg){
+        if(pg&&HazzardChapterContent.isProseNode(pg)){
           const alias=document.createElement('span');
           alias.id=p.anchor;alias.className='exam-passage-target';
           if(p.printed){alias.dataset.examIds=p.id;alias.dataset.examReadPage=String(p.page);}
