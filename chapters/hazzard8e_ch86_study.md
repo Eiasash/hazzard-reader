@@ -386,6 +386,22 @@ Pseudocyst (amylase > 250 U/L, drain only if symptomatic) | 0% | p. 1350
 <p class="section-sources">Sources: <a href="?chapter=86#p1337">Hazzard pp. 1337–1350</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-7d142f5429d687f80e6f9eef,mcq-79233eb27b6824ea7b609f8d">Asked 2x · 2022, 2021</a></p>
 
+## Israeli context
+
+**Israel's National Program for Hepatitis C Elimination (launched 2021).** Israel's Ministry of Health launched a nationwide HCV elimination program in **2021** in collaboration with all four HMOs, combining targeted screening of defined high-risk cohorts, **reflex HCV RNA PCR** testing on positive serology, simplified workup, a national registry, and **universal Healthcare Basket coverage for direct-acting antivirals (DAAs)** (with estimated general-population HCV seroprevalence ~**1.96%**) ([Emerg Infect Dis, 2024](https://pubmed.ncbi.nlm.nih.gov/39320161/)).
+- **Key Israeli screening risk groups relevant to older adults:** Immigrants from the **former Soviet Union** (a large geriatric cohort in Israel), recipients of **blood transfusions before 1992** (when routine Israeli blood-bank HCV screening began), persons who inject drugs, patients with HIV or HBV coinfection, and persons who underwent invasive procedures lacking universal bloodborne precautions ([Emerg Infect Dis, 2024](https://pubmed.ncbi.nlm.nih.gov/39320161/)).
+- **National cascade outcomes (through May 2023):** Of **865,382** at-risk Israelis identified, **555,083 (64.3%)** completed serology and **24,361 (4.4%)** tested anti-HCV positive. Among 20,928 seropositives tested for RNA, **13,379 (63.9%)** were viremic; **10,711 (80%)** received DAA therapy, and **4,618 of 4,786 (96.5%)** with post-treatment RNA testing achieved sustained virologic response (SVR), at an estimated direct program cost of **₪14,426** per cured patient ([Emerg Infect Dis, 2024](https://pubmed.ncbi.nlm.nih.gov/39320161/)).
+- **Historical linkage gap now addressed by reflex testing:** Prior to the national program, a Maccabi cohort (2009–2020; 2,809 newly anti-HCV-positive adults) showed **94.4%** eventually underwent PCR (**50.4%** viremic), but with a median **3.9-year** delay from positive antibody to PCR — illustrating why reflex PCR and QICH tracking of antiviral treatment among HCV RNA–positive insureds (QICH 2025, slide 5) are clinically crucial ([Adv Ther, 2025](https://pubmed.ncbi.nlm.nih.gov/39912989/)).
+
+| Israel HCV Elimination Program metric (through May 2023) | Value (Emerg Infect Dis 2024) |
+|---|---|
+| Identified at-risk population / serologically screened | **865,382** / **555,083 (64.3%)** |
+| Anti-HCV positivity among screened | **24,361 (4.4%)** |
+| Viremic among tested seropositives / treated with DAAs | **63.9%** / **80%** |
+| Sustained virologic response (SVR) among tested | **96.5%** (direct cost **₪14,426**/cured) |
+
+<p class="section-sources">Sources: <a href="https://pubmed.ncbi.nlm.nih.gov/39320161/">Emerg Infect Dis 2024 (PMID:39320161, PMC11431911)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/39912989/">Adv Ther 2025 (PMID:39912989)</a> · <a href="https://israelhealthindicators.org/wp-content/uploads/2026/11/Quality-Indicators-in-Community-Healthcare-2025.pdf">QICH 2025 indicator framework (Nov 2026), slide 5</a></p>
+
 ## Test yourself
 
 Past-exam questions linked to this chapter (2): [December 2021 Q39](?chapter=bank&q=mcq-79233eb27b6824ea7b609f8d) (p1346) · [June 2022 Q65](?chapter=bank&q=mcq-7d142f5429d687f80e6f9eef) (p1348).

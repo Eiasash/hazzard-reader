@@ -431,6 +431,21 @@ Bleeding is painless and often chronic, though occasionally brisk. Endoscopic op
 <p class="section-sources">Sources: <a href="?chapter=84#p1299">Hazzard pp. 1299–1313</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-93ccedd90799481334f485da,mcq-e4acb3e9acd387f3ab55774a">Asked 2x · 2024, 2023</a></p>
 
+## Israeli context
+
+**מניעת התפשטות *Clostridioides difficile* במוסדות רפואיים (חוזר מינהל רפואה 15/2022, נספח 2.4, עדכון 08.03.2022).** הנוהל הארצי של היחידה הארצית למניעת זיהומים (המבטל את חוזר 23/2014) מגדיר את כללי האבחון, הבידוד והניקוי במוסדות אשפוז:
+- **אוכלוסיית יעד לאבחון (סעיף 2.3):** שלשול מימי לא מוסבר (**3 פעמים ביום ומעלה**) במאושפזים, לאחר אשפוז קודם, בחולים כרוניים אמבולטוריים או לאחר טיפול אנטיביוטי — וכן חשד קליני ללא שלשול כגון **מגה־קולון**.
+- **בידוד והיגיינת ידיים (סעיפים 3–4, 6):** אין לאשפז חולה משלשל עם *Clostridioides difficile* בחדר משותף עם מטופלים ללא הזיהום; נדרש חדר עם **שירותים צמודים ייעודיים**. בהיגיינת ידיים **יש להעדיף רחיצה במים זורמים וסבון אנטימיקרוביאלי על פני חיטוי אלכוהולי** (וחובה ברחיצה ביציאה מהבידוד). מפסיקים בידוד רק לאחר **48 שעות לפחות** מחלוף השלשול (ומבודדים מחדש בכל הישנות קלינית בתוך **חודשיים**).
+- **ניקוי סביבתי ודיווח (סעיפים 5, 7):** ניקוי שגרתי של החדר ונקודות מגע תכוף ב**תמיסת כלור 2,000 חל״מ**, ושירותים/מקלחת (לפחות פעם במשמרת) וניקוי טרמינלי ב**כלור 5,000 חל״מ**. כל בית חולים מעביר דיווח חודשי פרטני למשרד הבריאות.
+
+**מעקב לאחר דם סמוי חיובי בצואה (QICH, נתוני 2025).** שיעור המבוטחים בעלי בדיקת דם סמוי חיובית שעברו קולונוסקופיה בתוך **180 יום** עמד בישראל ב־2025 על **65.6%** ארצית (שקף 95).
+
+**Israeli clinical cohorts in lower GI disease (elderly-onset IBD and FMT for CDI).**
+- **Elderly-onset IBD (epi-IIRN nationwide Israeli cohort, 2005–2020):** Across all four Israeli HMOs (**2,826** patients diagnosed with IBD at age **≥65** matched to non-IBD older controls and 11,304 adult-onset IBD patients), overall mortality (`292.3` vs `291.2` per 1,000 person-years) and age-related complications (pneumonia, fractures, bacteremia, venous thromboembolism) did **not** differ from non-IBD peers. Compared with adult-onset IBD, older-onset patients had lower exposure to thiopurines (`aHR 0.44`) and anti-TNF agents (`aHR 0.37`), **higher abdominal surgery risk** in both Crohn disease (`aHR 1.23`) and ulcerative colitis (`aHR 1.51`), and lower perianal surgery risk in Crohn disease (`HR 0.27`) ([Clin Gastroenterol Hepatol, 2025](https://pubmed.ncbi.nlm.nih.gov/40089251/)).
+- **Fecal microbiota transplantation (FMT) for recurrent/refractory CDI:** In Israel's national five-center cohort (**111** FMTs, median age **70 years**, IQR 53–82), overall 2-month cure was **87.4%** with similar efficacy across colonoscopy (45%), capsules (33%), and upper-GI routes (22%); severe CDI (`OR 0.14`) and inpatient FMT (`OR 0.19`) predicted lower success ([World J Gastroenterol, 2018](https://pubmed.ncbi.nlm.nih.gov/30598584/)).
+
+<p class="section-sources">מקורות: <a href="https://www.gov.il/BlobFolder/policy/mr15-2022/he/files_regulation_National_Center_for_Infection_Control_mr15-2022-n2.4.pdf">משרד הבריאות, נספח 2.4 לחוזר מינהל רפואה 15/2022 (08.03.2022), סעיפים 2–7</a> · <a href="https://israelhealthindicators.org/wp-content/uploads/2026/11/Quality-Indicators-in-Community-Healthcare-2025.pdf">QICH — דוח נתוני 2025 (נובמבר 2026), שקף 95</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/40089251/">Clin Gastroenterol Hepatol 2025 (PMID:40089251)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/30598584/">World J Gastroenterol 2018 (PMID:30598584)</a></p>
+
 ## Test yourself
 
 Past-exam questions linked to this chapter (2):

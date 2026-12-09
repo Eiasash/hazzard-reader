@@ -413,6 +413,23 @@ Many transplant centers routinely offer transplantation to otherwise healthy old
 <p class="section-sources">Sources: <a href="?chapter=82#p1267">Hazzard pp. 1267–1276</a>; <a href="?chapter=82#book-figure-82-1">Figures 82-1</a> and <a href="?chapter=82#book-figure-82-2">82-2</a>; <a href="?chapter=82#book-table-82-1">Tables 82-1</a>, <a href="?chapter=82#book-table-82-2">82-2</a>, and <a href="?chapter=82#book-table-82-3">82-3</a>; Harrison 22e.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-379839aaebec0e3a1494bbd7,mcq-a1aa8dc766d2c3afb2e30713,mcq-9d2304f27d614fa4907fbfd2,mcq-f7f1da57f641c281b8dd1d40,mcq-8af38ea7cc6ef7cd16c20dde,mcq-03e515ea1394f1b7d0176064,mcq-644ec3dbed6cc9d59591d245,mcq-ed04f987b65bb44e392ebaeb,mcq-3000a3b52a1c7be7af13bd6b">Asked 9x · 2025, 2024, 2023, 2022, 2020</a></p>
 
+## Israeli context
+
+**הרישום הלאומי לטיפול כלייתי חליפי בישראל (מלב״ם, משרד הבריאות — דוח 2024).** כלל מכוני הדיאליזה מדווחים מדי רבעון לרישום הלאומי המנוהל במלב״ם מאז 2006 (מכוח תקנות בריאות העם). נכון לסוף שנת 2024 טופלו בישראל **7,060** חולים בדיאליזה כרונית (לעומת 7,063 ב־2023), מהם **1,643** חולים חדשים שהחלו דיאליזה במהלך 2024, ונפטרו **1,309** מטופלי דיאליזה.
+
+| מדד כליות ודיאליזה בישראל | נתון עדכני | פירוט ומקור |
+|---|---|---|
+| הימצאות בדיאליזה (סוף 2024) | **7,060** מטופלים | **6,484 (91.8%)** המודיאליזה (רגילה **78.0%**, המודיאפילטרציה **13.8%**); **576 (8.2%)** דיאליזה צפקית (מלב״ם 2024, עמ׳ 5) |
+| היארעות ותמותה בדיאליזה (2024) | **1,643** חדשים; **1,309** פטירות | 408 מטופלי דיאליזה עברו השתלת כליה במהלך השנה (מלב״ם 2024, עמ׳ 5) |
+| מקום הטיפול בדיאליזה (סוף 2024) | קהילה **47.9%**, בי״ח **43.9%**, בית **8.1%** | **51.1%** מהמטופלים (3,606) במכונים ובתי חולים פרטיים, כולם בהמודיאליזה (מלב״ם 2024, עמ׳ 5) |
+| השתלות כליה (2024) | **496** מושתלים (**470** בארץ, **26** בחו״ל) | **88** השתלות מקדימות ללא דיאליזה; בילינסון מוביל עם **205 (43.6%)** בארץ (מלב״ם 2024, עמ׳ 5, 15) |
+| ניטור והגנה כלייתית בסוכרת (2025) | תיעוד eGFR ב־**90.3%**, חלבון בשתן **74.3%**, פגיעה כלייתית **33.0%** | **75.4%** מהסוכרתיים (18–84) עם פגיעה כלייתית מטופלים ב־SGLT-2i ו/או GLP-1RA (QICH 2026, שקפים 37–39) |
+| איזון LDL במחלת כליות כרונית (2025) | **43.1%** | מדד חדש בחולי CKD בני 35–74 בקהילה (QICH 2026, שקף 103) |
+
+**Older-adult dialysis demographics and vascular access in Israel.** More than half of Israel's maintenance hemodialysis population is older than **68 years**. In an Israeli single-center analysis of **612** vascular accesses (196 in patients >75 years, mean age 80.5 ± 4.3), advanced age did **not** independently increase primary access failure (`OR 1.5`, `p = 0.648`), whereas a radiocephalic arteriovenous fistula site carried a higher primary failure risk (`OR 3.5`), and **8%** of patients aged >75 died before their access was used — underscoring individualized access planning ([J Vasc Access, 2024](https://pubmed.ncbi.nlm.nih.gov/35791072/)). For Israeli dialysis facility nutrition audits and end-of-life cyclic-treatment rules under the Dying Patient Law, see [Ch 83 Israeli context](?chapter=83s#israeli-context).
+
+<p class="section-sources">מקורות: <a href="https://www.gov.il/BlobFolder/reports/dialysis-in-israel-2024/he/files_publications_units_ICDC_dialysisinisrael2024.pdf">משרד הבריאות (מלב״ם), דו״ח מטופלי דיאליזה והשתלות כליה בישראל 2024 (2025), עמ׳ 5–6, 15</a> · <a href="https://israelhealthindicators.org/wp-content/uploads/2026/11/Quality-Indicators-in-Community-Healthcare-2025.pdf">QICH — דוח נתוני 2025 (נובמבר 2026), שקפים 37–39, 103</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/35791072/">J Vasc Access 2024 (PMID:35791072)</a></p>
+
 ## Test yourself
 
 Past-exam questions linked to this chapter (9):
