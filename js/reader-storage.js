@@ -26,7 +26,7 @@ window.HazzardStorage = (() => {
   const emptyRemovals=()=>({version:1,bookmarks:{},generatedFlags:{},highlights:{}});
   const removalTimes=v=>isRecord(v)&&Object.values(v).every(at=>Number.isFinite(at)&&at>=0);
   function validRemovals(v){return isRecord(v)&&v.version===1&&Object.keys(v).every(k=>['version','bookmarks','generatedFlags','highlights'].includes(k))&&removalTimes(v.bookmarks)&&removalTimes(v.generatedFlags)&&isRecord(v.highlights)&&Object.entries(v.highlights).every(([chapter,entries])=>/^(?:\d+s?|laws?|articles|mock|bank)$/.test(chapter)&&removalTimes(entries)&&Object.keys(entries).every(k=>/^m:u\d+$/.test(k)||k.startsWith('r:')));}
-  const bookmarkSignature=b=>JSON.stringify([b.chapter,b.unit??null,b.snippet??null,b.ratio]);
+  const bookmarkSignature=b=>JSON.stringify(b.kind==='table'?['table',b.route,b.tableId]:[b.chapter,b.unit??null,b.snippet??null,b.ratio]);
   const rangeSignature=m=>'r:'+JSON.stringify([m.text,m.prefix||'',m.suffix||'']);
   const addTime=m=>Number.isFinite(m?.at)?m.at:0;
   function mergeRemovals(a,b,now=Date.now()){
@@ -87,7 +87,12 @@ window.HazzardStorage = (() => {
       &&(value.history===undefined||Array.isArray(value.history)&&value.history.every(m=>/^u\d+$/.test(m.id)&&validHighlight(m)))
       &&(value.ranges===undefined||isRecord(value.ranges)&&Object.entries(value.ranges).every(([id,m])=>/^r[\w-]*$/.test(id)&&validHighlight(m)&&(m.prefix===undefined||typeof m.prefix==='string')&&(m.suffix===undefined||typeof m.suffix==='string')));
   }else if(key===PLACE_KEY)valid=isRecord(value)&&(value.chapters===undefined||isRecord(value.chapters)&&Object.entries(value.chapters).every(([id,p])=>/^(?:\d+s?|laws?|articles|drugs|cram|mock|bank)$/.test(id)&&place(p)))&&(value.last==null||place(value.last));
-  else if(key===BOOKMARK_KEY)valid=Array.isArray(value)&&value.every(place);
+  else if(key===BOOKMARK_KEY)valid=Array.isArray(value)&&value.every(b=>b?.kind==='table'
+    ? isRecord(b)&&typeof b.chapter==='string'&&/^(?:\d+|law|articles|unassigned)$/.test(b.chapter)&&
+      typeof b.title==='string'&&b.title.trim().length>0&&Number.isFinite(b.at)&&
+      typeof b.route==='string'&&/^(?:chapter=(?:\d+s?|laws?|articles)(?:&lawCard=[\w-]+)?|chapter=bank&(?:q|concept)=[\w-]+)$/.test(b.route)&&
+      typeof b.tableId==='string'&&/^(?:table|scan|stem|private)-[a-z0-9]+-\d+$/.test(b.tableId)
+    : place(b));
   else if(key===MOCK_KEY)valid=progress(value)&&stringList(value.ids);
   else if(key===DRILL_KEY)valid=isRecord(value)&&(value.chapters===undefined||isRecord(value.chapters)&&Object.entries(value.chapters).every(([id,p])=>/^(?:\d+s|laws|articles)$/.test(id)&&progress(p)));
   else if(key===READING_KEY)valid=isRecord(value)&&isRecord(value.chapters)&&Object.values(value.chapters).every(p=>isRecord(p)&&Number.isFinite(p.ratio)&&p.ratio>=0&&p.ratio<=1&&typeof p.read==='boolean'&&(p.readAt===undefined||Number.isSafeInteger(p.readAt)&&p.readAt>=0));

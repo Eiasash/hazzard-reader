@@ -197,8 +197,6 @@ body.statistics-open #mcqViewport,body.flashcards-open :is(#desk,#library,#reade
   #copy a[href]:has(img){padding:0}
   #desk a[href]:not([hidden]),#library .chapter-actions a[href] {align-content:center}
   #chapterRows .chapter-name {align-content:center}
-  #drugLetters:not([hidden]) {display:block;text-align:center;text-wrap:balance}
-  #drugLetters button {display:inline-block;vertical-align:top}
 }
 
 body :is(#copy,#cramBody,#revisionCards,.mcq-explanation,.mcq-stem,#notebookChapterList,#flashcardAnswer,.cram-numbers) :is(p,li,td,th,dd,dt,blockquote,figcaption,.mcq-option-rationale,h2,h3,h4,.provenance-ref) a[href]:not(:is(nav,.rows,.clinical-sources,.exam-count-list,.study-question-row,.law-source-index,.drug-index,.reference-backlinks,.nb-topic,.nb-question,.nb-place,.memory-aid-source,cite) a):not([data-standalone-link],[role=button],.study-abbr):not(:has(img)),
@@ -357,12 +355,6 @@ body #copy .tested-repeat {display:none}
   background: var(--surface);
   color: var(--muted);
   border-color: var(--control);
-}
-.mcq-page:has([data-mcq="start"]) [data-mcq="resume"] {
-  display: block;
-  width: 100%;
-  min-height: 44px;
-  margin-top: calc(8px * var(--fs, 1));
 }
 #panel [data-pane="practice"] button.practice-due {display:grid;inline-size:calc(100% - 2px);box-sizing:border-box;text-align:start;font-family:var(--ui);cursor:pointer}
 .practice-due [data-flash-due] {grid-column:1;font:400 var(--type-label)/1.25 var(--ui)}

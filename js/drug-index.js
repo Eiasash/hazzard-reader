@@ -15,7 +15,8 @@ window.HazzardDrugs = (() => {
   }
   function detailCounts(entry){
     const books=entry.passages.filter(p=>p.kind==='chapter').length,study=entry.passages.filter(p=>p.kind==='study').length;
-    return books+' book passages · '+study+' summary passages · '+entry.questions.length+' questions';
+    const questions=entry.questions.length;
+    return books+' book passages · '+study+' summary passages · '+questions+(questions===1?' question':' questions');
   }
   function load() {
     if(pending)return pending;
@@ -44,9 +45,9 @@ window.HazzardDrugs = (() => {
     return '?chapter='+encodeURIComponent(p.chapter)+(anchor?'#'+anchor:'');
   }
   function locationLabel(p) {
-    const section = p.section === 'Table 59-x' ? 'Table 59-7' : p.section;
+    const section = p.section === 'Table 59-x' ? 'Table 59-7' : p.section === 'Printed page' ? '' : p.section;
     const own=String(p.chapter).replace(/s$/,'');
-    return 'Ch '+own+(p.kind==='study'?' Summary':'')+' · '+(p.readChapter&&String(p.readChapter)!==own?'Ch '+p.readChapter+' ':'')+'p'+p.page+(section?' · '+section:'')+(p.sourceType==='bibliography'?' · Bibliography':'');
+    return 'Ch '+own+(p.kind==='study'?' Summary':'')+' · '+(p.readChapter&&String(p.readChapter)!==own?'Ch '+p.readChapter+' ':'')+'p. '+p.page+(section?' · '+section:'')+(p.sourceType==='bibliography'?' · Bibliography':'');
   }
 
   function artInfo(asset){
@@ -59,17 +60,16 @@ window.HazzardDrugs = (() => {
     return {key:kind.toLowerCase()+':'+num.toLowerCase(),label:kind+' '+num,rank};
   }
 
-  const INITIAL_LETTERS=['#',...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'].map(l=>'<button type="button" data-letter="'+l+'" aria-label="Jump to '+l+'">'+l+'</button>').join('');
-
   function routeKey(params){return JSON.stringify(['drug','drugSearch','drugKind'].map(name=>params.get(name)||''));}
   async function mount(copy) {
     copy.classList.add('drug-index');
     const titleHeading = copy.querySelector(':scope > h1');
     if (titleHeading) titleHeading.hidden = true;
-    const panel = el('section'); panel.dataset.readerMetadata = 'drugs';
-    panel.innerHTML = '<input id="drugSearch" type="search" aria-label="Search drugs and classes" autocomplete="off" placeholder="Search medicines or classes">' +
+    const panel = el('section', '', 'drug-directory-layout'); panel.dataset.readerMetadata = 'drugs';
+    panel.innerHTML = '<div class="drug-directory-content"><input id="drugSearch" type="search" aria-label="Search drugs and classes" autocomplete="off" placeholder="Search medicines or classes">' +
       '<div id="drugKind" class="choice-chips" role="group" aria-label="Show entries"><button type="button" data-kind="all">All</button><button type="button" data-kind="drug">Drugs</button><button type="button" data-kind="class">Classes</button></div>' +
-      '<p id="drugStatus" role="status" aria-live="polite">Loading medicines…</p><div class="drug-directory-layout"><div id="drugResults"></div><nav id="drugLetters" aria-label="Jump to a letter">' + INITIAL_LETTERS + '</nav></div>';
+      '<p id="drugStatus" role="status" aria-live="polite">Loading medicines…</p><div id="drugResults"></div></div>' +
+      '<nav id="drugLetters" aria-label="Jump to a letter" hidden></nav>';
     copy.prepend(panel);
     const input = panel.querySelector('#drugSearch'), kind = panel.querySelector('#drugKind');
     const status = panel.querySelector('#drugStatus'), results = panel.querySelector('#drugResults');
@@ -220,9 +220,6 @@ window.HazzardDrugs = (() => {
         for (const q of entry.questions) {
           const row = el('li'), link = el('a', q.sitting&&q.number?HazzardEvidence.label(q):(q.label||'Practice question'));
           link.href = HazzardEvidence.questionURL(q.id); row.append(link);
-          const fields=(q.matchFields||[]).map(f=>({stem:'stem','correct option':'option',explanation:'explanation'}[f])).filter(Boolean);
-          const match=[q.match==='class'?'Drug class':q.match==='member'?'Drug in this class':'',...fields].filter(Boolean).join(' · ');
-          if(match)row.append(el('small',match));
           list.append(row);
         }
         questions.append(list);
@@ -305,7 +302,7 @@ window.HazzardDrugs = (() => {
       for (const s of entry.sources) {
         const page=s.page||(/^p\d+$/.test(s.anchor)?Number(s.anchor.slice(1)):null);
         if(!page)continue;
-        const p=el('p'),link=el('a','Ch '+s.chapter+' · p'+page);
+        const p=el('p'),link=el('a','Ch '+s.chapter+' · p. '+page);
         link.href=passageURL(s);p.append(link,el('q',s.quote));sources.append(p);
       }
       if(sources.children.length>1)body.append(sources);
@@ -369,7 +366,6 @@ window.HazzardDrugs = (() => {
       for(const letter of sortedLetters){
         const jump=el('button',letter);jump.type='button';jump.dataset.letter=letter;jump.setAttribute('aria-label','Jump to '+letter);jumps.append(jump);
       }
-      letters.style.setProperty('--drug-columns',String(groups.size>13?Math.ceil(groups.size/2):Math.max(1,groups.size)));
       letters.replaceChildren(jumps);letters.hidden=groups.size<2;
       status.textContent=matches.length+(matches.length===1?' entry':' entries');
       if(!matches.length){results.replaceChildren(el('p','No matching drug or class.'));return;}
