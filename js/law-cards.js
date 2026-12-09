@@ -381,9 +381,7 @@ window.HazzardLawCards = (() => {
 
 
   let harrisonIndex;
-  async function searchHarrison(query) {
-    const terms = HazzardSearchTerms.compile(query);
-    if (!terms.text) return [];
+  async function searchHarrison(match) {
     if (!harrisonIndex) {
       const {cards} = await read();
       harrisonIndex = cards.filter(c => isHarrisonCard(c) && teaches(c)).map(card => {
@@ -391,12 +389,19 @@ window.HazzardLawCards = (() => {
         // Listed under "Harrison lessons": the row names edition and chapter only.
         const parts = harrisonParts(card.studyTitle || card.title);
         return {title:parts.edition ? parts.edition.replace(/^Harrison\s+/i, '') + ' · ' + parts.label : parts.label, href:sourceURL(card.id, true),
-          passages:[...new Set([card.studyTitle || card.title,card.title,...bullets])].map(text => ({text, search:HazzardSearchTerms.prepare(text)}))};
+           passages:[...new Set([card.studyTitle || card.title,card.title,...bullets])]};
       });
     }
     return harrisonIndex.flatMap(card => {
-      const passage = card.passages.find(p => terms.test(p.search));
-      return passage ? [{title:card.title, href:card.href, text:passage.text}] : [];
+      const hits=card.passages.flatMap((text,i)=>{
+        const heading=i===0,hit=match(text,heading);
+        return hit?[{text,hit,heading}]:[];
+      });
+      const best=hits.find(row=>row.hit.exact)||hits[0];
+      if(!best)return [];
+      const url=new URL(card.href,location.href),{text,hit}=best,lo=Math.max(0,hit.at-65);
+      url.hash='search-'+encodeURIComponent(JSON.stringify({q:hit.term,excerpt:text.slice(lo,hit.at+hit.length+100),offset:hit.at-lo}));
+      return [{...best,href:url.href}];
     });
   }
 

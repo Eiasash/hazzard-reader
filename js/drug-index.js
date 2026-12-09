@@ -480,13 +480,7 @@ window.HazzardDrugs = (() => {
     };
     await open();
   }
-  let lookupNames;
-  async function search(query){
-    const match=HazzardSearchTerms.compile(drugQuery(query)),{entries}=await load();
-    lookupNames ||= entries.map(entry=>({entry,names:[entry.name,...entry.aliases].map(HazzardSearchTerms.prepare)}));
-    return lookupNames.map(({entry,names})=>({entry,rank:Math.min(...names.map(match.rank)),nameRank:match.rank(names[0])}))
-      .filter(hit=>Number.isFinite(hit.rank)).sort((a,b)=>a.rank-b.rank||a.nameRank-b.nameRank).slice(0,10).map(hit=>hit.entry);
-  }
+  async function lookup(){return (await load()).entries;}
   function getState() {
     const url = new URL(location.href);
     const scroller = document.getElementById('readerScroll');
@@ -499,5 +493,5 @@ window.HazzardDrugs = (() => {
   }
   function flush(host){host?._drugsFlush?.();}
   async function restorePlace(host,openKeys){if(host?._drugsRestore)await host._drugsRestore(openKeys);}
-  return {mount,search,counts,detail:loadEntry,detailCounts,routeKey,getState,flush,restorePlace};
+  return {mount,lookup,counts,detail:loadEntry,detailCounts,routeKey,getState,flush,restorePlace};
 })();
