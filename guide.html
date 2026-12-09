@@ -17,7 +17,6 @@ h2{margin:0 0 8px;font:600 var(--type-heading)/1.3 var(--ui)}
 figure{position:relative;margin:0 0 8px;border:1px solid var(--rule);border-radius:10px;overflow:hidden;background:var(--surface)}
 img{display:block;width:100%;height:auto}
  :root[data-theme=dark] .guide-light,:root:not([data-theme=dark]) .guide-dark{display:none}
- section p{margin:0 0 8px}
  section[id] {scroll-margin-block-start:76px}
  #guideSections {position:fixed;inset:auto 0 0;margin:0 auto;width:min(100%,500px);max-width:none;
    max-height:min(70dvh,560px);padding:0 12px 12px;background:var(--surface);color:var(--ink);border:1px solid var(--rule);
@@ -33,6 +32,7 @@ img{display:block;width:100%;height:auto}
 <link rel="stylesheet" href="css/reader-theme.css">
 <link rel="stylesheet" href="css/reader-chrome.css">
 <link rel="stylesheet" href="css/reader-sections.css">
+<link rel="stylesheet" href="css/content-blocks.css">
 <script src="js/standalone-display.js"></script>
 </head><body class="reader-standalone">
 <header id="chapterHeader"><a id="navBack" href="./?home=1" aria-label="Back to Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 4-8 8 8 8"/></svg></a><div class="nav-page-title"><h1>Reader guide</h1></div><button type="button" id="guideSectionsButton" aria-haspopup="dialog" aria-controls="guideSections">Sections</button></header>

@@ -1,0 +1,48 @@
+/* Reading content shared by chapters, explanations, references and the guide. */
+:is(#reader #copy, #cramBody, #revisionCards, .mcq-explanation, #syllabusContent, .guide-content) {
+  --content-text:400 var(--type-body)/1.5 var(--reading);
+  --content-caption:400 max(13px,var(--type-small))/1.5 var(--reading);
+}
+:is(#reader #copy, #cramBody, #revisionCards, .mcq-explanation, #syllabusContent, .guide-content)
+  :is(p,li):not(.meta,.reading-sources,.eyebrow,.directory-source,.mcq-source-row,.memory-aid-source) {
+  line-height:1.5;
+}
+:is(#syllabusContent,.guide-content) :is(p,li) {font:var(--content-text);margin-block:0 .55em}
+#syllabusContent {max-inline-size:72ch;margin-inline:auto;padding:16px}
+#syllabusContent :is(h2,h3) {font:600 var(--type-heading)/1.3 var(--ui);margin-block:1em .45em}
+#syllabusContent :is(ul,ol) {padding-inline-start:1.5em}
+#syllabusContent [dir=rtl] {text-align:start}
+
+/* Printed captions, diagram captions, and citations have the same reading size. */
+body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#mcqViewport .mcq-explanation,#syllabusContent,.guide-content)
+  :is(figcaption,.continuous-caption,.reading-sources,.answer-sources,.hams-cite,.memory-aid-source,.mcq-source-row,
+      .reading-sources :is(a,span,summary,button,p,bdi),.answer-sources :is(a,span,button,p,bdi)) {
+  font:var(--content-caption)!important;
+  color:var(--muted);
+  overflow-wrap:anywhere;
+}
+:is(#reader #copy,#cramBody,#revisionCards,.mcq-explanation,#syllabusContent,.guide-content) figcaption {
+  margin-block-start:.4em;
+}
+.guide-content figcaption {padding-inline:8px;padding-block-end:6px}
+
+/* Text tables and key-number tables use the same cell rhythm and zebra striping. */
+:is(.reading-copy,.mcq-explanation,#tableViewer,#cramBody,#revisionCards,.guide-content) table {
+  border-collapse:separate;
+  border-spacing:0;
+}
+:is(.reading-copy,.mcq-explanation,#tableViewer,#cramBody,#revisionCards,.guide-content) :is(td,th) {
+  border-block-end:1px solid var(--rule);
+  vertical-align:top;
+  text-align:start;
+}
+:is(.reading-copy,.mcq-explanation,#tableViewer,#cramBody,#revisionCards,.guide-content) tbody tr:nth-child(even)>* {
+  background-color:var(--soft);
+}
+
+.settings-row {
+  display:flex;
+  align-items:center;
+  min-block-size:44px;
+  color:var(--accent);
+}

@@ -225,8 +225,7 @@ window.HazzardRouter=(()=>{
       render(url,history.state,true,false,snap);
     }
     addEventListener('pagehide',event=>{
-      // BFCache freezes this DOM; keep its current reading position and open groups for restoration.
-      if(event.persisted&&!rendering)saveCurrentSnapshot(location.href);
+      if(!rendering)saveCurrentSnapshot(location.href);
     });
     addEventListener('popstate',()=>restoreEntry(false));
     addEventListener('pageshow',event=>{if(event.persisted)restoreEntry(true);});
@@ -236,7 +235,7 @@ window.HazzardRouter=(()=>{
          link.hasAttribute('download')||link.target&&link.target!=='_self')return;
       const url=new URL(link.href);
       if(!owns(url)||!url.search&&!url.hash)return;
-      const startsAttempt=url.searchParams.has('startPractice')||url.searchParams.get('retry')==='1'||url.searchParams.has('redo')&&url.searchParams.get('run')==='1';
+      const startsAttempt=url.searchParams.has('startPractice')||url.searchParams.get('retry')==='1';
       event.preventDefault();go(url,{state:startsAttempt?{hazzardFreshAttempt:true}:{}});
     });
     const initialSnap=trail.entries[trail.cursor]?.snapshot||history.state?.hazzardSnapshot||null;
@@ -247,17 +246,37 @@ window.HazzardRouter=(()=>{
 // Device-local reading UI; kept out of notebook exports and snapshots.
 window.HazzardScreenResume = (() => {
   const key='hazzard-screen-resume-v1';
-  function read(){try{return JSON.parse(localStorage.getItem(key))||{};}catch{return {};}}
+  function read(store=key){try{return JSON.parse(localStorage.getItem(store))||{};}catch{return {};}}
+  function write(store,name,value,limit){
+    const state=read(store);
+    if(JSON.stringify(state[name])===JSON.stringify(value))return;
+    delete state[name];
+    if(value!==null)state[name]=value;
+    localStorage.setItem(store,JSON.stringify(Object.fromEntries(Object.entries(state).slice(-limit))));
+  }
+  const detailKey=detail=>detail.id||detail.dataset.notebookChapter||detail.dataset.cramChapter||
+    detail.querySelector(':scope > summary')?.textContent.trim().slice(0,48);
   return {
-    get(name){return read()[name];},
-    set(name,value){
-      try{
-        const state=read(), before=JSON.stringify(state[name]);
-        if(before===JSON.stringify(value))return;
-        delete state[name];
-        if(value!==null)state[name]=value;
-        localStorage.setItem(key,JSON.stringify(Object.fromEntries(Object.entries(state).slice(-80))));
-      }catch{}
+    get(name,store){return read(store)[name];},
+    set(name,value){try{write(key,name,value,80);}catch{}},
+    update(store,name,limit,update){
+      const value=update(read(store)[name]||{});
+      write(store,name,value,limit);
+      return value;
+    },
+    captureSurface(host){
+      if(!host)return null;
+      return {scrollTop:host.scrollTop,details:Object.fromEntries(
+        [...host.querySelectorAll('details')].map(detail=>[detailKey(detail),detail.open]).filter(([id])=>id)
+      )};
+    },
+    restoreSurface(host,snapshot){
+      if(!host||!snapshot)return;
+      for(const detail of host.querySelectorAll('details')){
+        const id=detailKey(detail);
+        if(Object.hasOwn(snapshot.details||{},id))detail.open=snapshot.details[id];
+      }
+      if(Number.isFinite(snapshot.scrollTop))host.scrollTop=snapshot.scrollTop;
     }
   };
 })();

@@ -92,6 +92,9 @@ window.HazzardStudyHome = (() => {
     return {stats,evidence,law:meta[3].israeliLawEthics.ids,articles:meta[3].suppliedArticles?.ids||[]};
   }
   async function refresh(chapters, keys) {
+    if(!element('desk').dataset.firstActivity&&document.documentElement.hasAttribute('data-initial-home')){
+      await new Promise(resolve=>requestAnimationFrame(()=>setTimeout(resolve,0)));
+    }
     const ticket = ++generation;
     const reading = readingCounts();
 
