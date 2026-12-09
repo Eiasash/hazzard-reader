@@ -55,11 +55,11 @@ Serious illness in **palliative care** does not end the wish for closeness. When
 
 ## Sexual partnership, activity, problems, STIs, and violence
 
-Partnership is the dominant determinant of late-life sexual activity. It falls steeply with age due to earlier male mortality. Only a minority of all women in their 80s are sexually active. Always check the denominator: overall rates include all women, whereas activity-among-partnered rates exclude unpartnered women.
+Partnership is the dominant determinant of late-life sexual activity. It falls steeply with age due to earlier male mortality. Only a minority of all women in their 80s are sexually active; by age 85, roughly 40% of women remain partnered and fewer than 20% overall engage in sexual activity. Always check the denominator: overall rates include all women, whereas activity-among-partnered rates exclude unpartnered women.
 
 Among sexually active partnered women, frequency matches younger adults. Masturbation persists regardless of partner status. Some partnered women also believe their partner has concurrent partners.
 
-Same-sex partnership is likely underreported. Lesbian and bisexual adults aged ≥50 are less likely to be partnered or married than heterosexual peers. Sexually active life expectancy is longer for partnered women, and **good health adds years** of sexually active life.
+Same-sex partnership is likely underreported. Lesbian and bisexual adults aged ≥50 are less likely to be partnered or married than heterosexual peers. Sexually active life expectancy is longer for partnered women, and **good health adds 3–6 years** of sexually active life.
 
 About **50%** of sexually active older women report one bothersome sexual problem, and nearly one-third report two. Far more women experience a problem than are bothered by it. Some remain active for relational closeness despite discomfort. Others feel obligated or unable to refuse.
 
