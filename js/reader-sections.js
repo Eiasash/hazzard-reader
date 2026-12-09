@@ -150,7 +150,7 @@ window.HazzardSections = (() => {
   function sectionNodes(copy) {
     // Source cards and study Memory aids belong in the chapter outline.
     return [...copy.querySelectorAll(headings + ',' + cardTitles)].filter(node => {
-      if (node.closest('.sr-only,[hidden],.reading-past-list,.reading-end-test,.reading-section-footer')||node.matches('h1'))return false;
+      if (!HazzardChapterContent.isProseNode(node)||node.closest('.sr-only,[hidden],.reading-past-list,.reading-end-test,.reading-section-footer')||node.matches('h1'))return false;
       if (node.matches('#chapter-cram > summary') && node.parentElement?.querySelector('#memory-aids')) return false;
       return !node.closest('[data-reader-metadata]') || node.closest('.law-cards,#memory-aids,#chapter-cram,.chapter-exam-membership[data-exam-list-standalone]');
     });
@@ -329,6 +329,7 @@ window.HazzardSections = (() => {
       map.get(id).add(section);
     }
     for (const node of copy.querySelectorAll(scan.join(','))) {
+      if(!HazzardChapterContent.isProseNode(node))continue;
       const row = byHeading.get(node);
       if (row) { section = row; continue; }
       if (section && node.matches('a[href*="q="]') && node.closest('.chapter-exam-membership')) {

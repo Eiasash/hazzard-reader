@@ -1,3 +1,21 @@
+/* Keep the hit area independent of text size, visual chip size and route-specific styling. */
+@layer reader-hit-areas {
+  :where(button,select,textarea,input:not([type="checkbox"],[type="radio"],[type="hidden"]),
+         summary,a[href],[role="button"],[role="tab"]) {min-block-size:var(--control-hit-height,44px)!important}
+  :where(.reading-copy,.mcq-explanation,#tableViewer,#cramBody,#revisionCards) :is(.study-abbr,a.pg-cite,a.source-item,
+      a[href]:not([class]),.reading-source-detail>summary):not([hidden]),
+  #abbrTip a {display:inline-block!important;min-block-size:var(--control-hit-height,44px)!important;vertical-align:middle;align-content:center;max-inline-size:100%}
+  #tableViewer :is(button,[role="button"],a[href]) {min-inline-size:var(--control-hit-height,44px)!important}
+  :where(#chapterHeader button,#findBar button,#examBar button,#mcqViewport .mcq-cross,#markBar button,.zoom-bar button) {min-inline-size:44px!important}
+  :where(#chapterHeader,.chapter-heading:has(>button:not([hidden])),#bottomSlot #appTabs) {min-block-size:46px!important}
+}
+/* A saved passage still wraps as prose. Reserve its touch area on each line
+   while keeping the colour on the words, including a one-word highlight. */
+:is(.reading-copy,.mcq-explanation) span[data-mark-key] {
+  line-height:calc(44px + .5em);
+  padding-block:max(0px,calc((44px - 1em)/2));
+  background-clip:content-box;
+}
 /* Shared reading and control metrics, after the individual view styles. */
 :root {
   --type-body:calc(1rem * var(--fs,1));

@@ -1,10 +1,11 @@
 /* Study disclosures preserve the printed order of headings and text. */
 window.HazzardStudyPage = (() => {
+  const {isProseNode,isProseRange,proseWalker}=HazzardChapterContent;
   const repeats = new WeakMap();
   const normalize = text => text.replace(/\s+/g, ' ').trim();
   const generated = '[data-reader-metadata]';
   function sourceText(node) {
-    const walker = document.createTreeWalker(node, NodeFilter.SHOW_TEXT, {
+    const walker = proseWalker(node, {
       acceptNode(text) {
         return text.parentElement.closest(generated) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
       }
@@ -42,6 +43,7 @@ window.HazzardStudyPage = (() => {
       if(offset+node.length<=start){offset+=node.length;continue;}
       const range=document.createRange();
       range.setStart(node,start-offset);range.setEnd(paragraph,paragraph.childNodes.length);
+      if(!isProseRange(range))return;
       const suffix=range.extractContents(),details=practiceDisclosure();
       details.append(suffix);paragraph.append(details);
       // extractContents clones an inline ancestor only when the cut divides it.
@@ -52,7 +54,7 @@ window.HazzardStudyPage = (() => {
   }
 
   function hideLeadingLabel(container,pattern){
-    const walker=document.createTreeWalker(container,NodeFilter.SHOW_TEXT);
+    const walker=proseWalker(container);
     const nodes=[];let total='';
     while(walker.nextNode()){
       const n=walker.currentNode;
@@ -367,7 +369,7 @@ window.HazzardStudyPage = (() => {
   // after highlights were restored; every question keeps its own link and href.
   const BANK_LINK=/[?&]chapter=bank&(?:amp;)?q=/;
   function groupTested(copy){
-    const walker=document.createTreeWalker(copy,NodeFilter.SHOW_TEXT),starts=[];
+    const walker=proseWalker(copy),starts=[];
     while(walker.nextNode()){const n=walker.currentNode;if(n.data.includes('Tested:')&&!n.parentElement.closest('[data-reader-metadata],.memory-aid-source,a,.study-tested-line'))starts.push(n);}
     for(const start of starts){
       const block=start.parentElement.closest('p,li');if(!block||block.dataset.testedGrouped)continue;
@@ -375,6 +377,7 @@ window.HazzardStudyPage = (() => {
       const w=document.createTreeWalker(block,NodeFilter.SHOW_TEXT);
       while(w.nextNode()){
         const n=w.currentNode;
+        if(!isProseNode(n)){if(seenStart)break;continue;}
         if(!seenStart){if(n===start){seenStart=true;gapNodes=[];}continue;}
         const link=n.parentElement.closest('a[href]');
         if(link&&block.contains(link)){
@@ -473,17 +476,19 @@ window.HazzardStudyPage = (() => {
       if (!tipEl) {
         tipEl = document.createElement('div');
         tipEl.id = 'abbrTip';
-        tipEl.setAttribute('role', 'tooltip');
         tipEl.dataset.readerMetadata = 'abbr-tip';
         tipEl.hidden = true;
-        document.body.append(tipEl);
       }
+      const host=target.closest('#tableViewer .table-scroll')||document.body;
+      if(tipEl.parentElement!==host)host.append(tipEl);
       if (activeAbbr) activeAbbr.removeAttribute('aria-describedby');
       activeAbbr = target;
       tipPinned = pinned;
       target.setAttribute('aria-describedby', 'abbrTip');
       tipEl.replaceChildren(document.createTextNode(target.textContent + ' — ' + expansion));
       const href = target.tagName === 'A' ? target.getAttribute('href') : '';
+      tipEl.setAttribute('role', href ? 'dialog' : 'tooltip');
+      if(href)tipEl.setAttribute('aria-label', expansion);else tipEl.removeAttribute('aria-label');
       if (href && href.startsWith('#')) {
         const jump = document.createElement('a');
         jump.className = 'abbr-tip-jump';
@@ -496,6 +501,7 @@ window.HazzardStudyPage = (() => {
           const defEl = document.getElementById(href.slice(1));
           if (!defEl) return;
           const u = new URL(location.href);
+          if(target.closest('#tableViewer'))u.searchParams.delete('table');
           if (window.HazzardRevisionFocus?.on?.() && (window.HazzardRevisionFocus.hides?.(defEl) || defEl.offsetParent === null)) {
             u.searchParams.delete('focus');
           }
@@ -561,19 +567,22 @@ window.HazzardStudyPage = (() => {
         if (event.key === 'Escape' && tipEl && !tipEl.hidden) {
           event.preventDefault();
           event.stopPropagation();
+          const trigger=activeAbbr,returnFocus=tipEl.contains(document.activeElement);
           hideAbbrTip();
+          if(returnFocus)trigger?.focus({preventScroll:true});
           return;
         }
         if ((event.key === 'Enter' || event.key === ' ') && event.target?.matches?.(ABBR_SEL) && !isMarkedAbbr(event.target)) {
           event.preventDefault();
           showAbbrTip(event.target, true);
+          if(tipEl&&!tipEl.hidden)tipEl.querySelector('.abbr-tip-jump')?.focus({preventScroll:true});
         }
       }, true);
       document.addEventListener('scroll', hideAbbrTip, {capture: true, passive: true});
       window.addEventListener('resize', hideAbbrTip, {passive: true});
     }
     async function decorateAbbreviations(root, chapter, options = {}) {
-      if (!root) return;
+      if (!root || (root.nodeType===1&&!isProseNode(root))) return;
       ensureAbbrListeners();
       let dict;
       try { dict = await loadAbbreviations(); } catch { return; }
@@ -598,7 +607,9 @@ window.HazzardStudyPage = (() => {
         }
         return true;
       };
-      const fullText = root.textContent || '';
+      const prose=proseWalker(root),parts=[];
+      for(let n;n=prose.nextNode();)parts.push(n.data);
+      const fullText=parts.join('');
       for (const m of fullText.matchAll(/(?<![A-Za-z0-9₀-₉–-])([A-Z][A-Za-z0-9₀-₉–-]{1,13})\s*(?:\(|\[)([A-Za-z][A-Za-z0-9\s/'–—-]{4,85}?)(?:\)|\])/gu)) {
         const raw = normAbbr(m[1]), ex = m[2].trim();
         const ab = raw.length >= 3 && raw.endsWith('s') && !matchesInitials(raw, ex) && matchesInitials(raw.slice(0, -1), ex) ? raw.slice(0, -1) : raw;
@@ -623,7 +634,7 @@ window.HazzardStudyPage = (() => {
       const skipSelector = options.allowMetadata
         ? 'script,style,code,pre,a,button,summary,input,textarea,select,abbr,template,.pg,.sr-only'
         : 'script,style,code,pre,a,button,summary,input,textarea,select,abbr,template,.pg,.sr-only,[data-reader-metadata]';
-      const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+      const walker = proseWalker(root, {
         acceptNode(n) {
           return !n.data.trim() || n.parentElement?.closest(skipSelector) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
         }
@@ -640,7 +651,7 @@ window.HazzardStudyPage = (() => {
           const offsets = new WeakMap();
           const parts = [];
           let len = 0;
-          const bw = document.createTreeWalker(block, NodeFilter.SHOW_TEXT, {
+          const bw = proseWalker(block, {
             acceptNode(n) {
               return n.parentElement?.closest(CTX_SKIP) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
             }
@@ -757,6 +768,9 @@ window.HazzardStudyPage = (() => {
             el.tabIndex = 0;
           }
           el.className = 'study-abbr';
+          el.setAttribute('role','button');
+          el.setAttribute('aria-description', hit.exp);
+          if(defId)el.setAttribute('aria-haspopup','dialog');
           el.dataset.abbr = hit.exp;
           el.textContent = hit.rawTok;
           frag.append(el);
@@ -803,12 +817,12 @@ window.HazzardStudyPage = (() => {
     }
     function linkifyCitations(root,chapter,options={}){
       const base=String(chapter||'').replace(/s$/,'');
-      if(!root||!/^\d+$/.test(base))return;
+      if(!root||root.nodeType===1&&!isProseNode(root)||!/^\d+$/.test(base))return;
       const ownIdx=Number(base)-1;
       if(ownIdx<0||ownIdx>=CHAPTER_RANGES.length)return;
       const skipBase='a,button,summary,code,pre,script,style,textarea,input,select,template,.pg,.sr-only,cite.study-locator,.hams-cite,.study-current-practice,.note,blockquote,.law-cards,.article-cards,.law-lessons,.memory-aid-source';
       const skipSelector=options.allowCram?skipBase+',[data-reader-metadata]:not([data-reader-metadata="cram-panel"])':skipBase+',[data-reader-metadata]';
-      const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{
+      const walker=proseWalker(root,{
         acceptNode(n){
           if(!n.data.trim()||!/\d/.test(n.data))return NodeFilter.FILTER_REJECT;
           return n.parentElement?.closest(skipSelector)?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT;
@@ -831,6 +845,7 @@ window.HazzardStudyPage = (() => {
       };
       // Keep an authored printed page number when its link names the wrong chapter.
       for(const link of root.querySelectorAll('a[href^="?chapter="]')){
+        if(!isProseNode(link))continue;
         const ref=/^\?chapter=(\d+)#p(\d+)\\?$/.exec(link.getAttribute('href'));if(!ref)continue;
         const ch=chapterForPage(+ref[2],+ref[2]);if(ch)link.setAttribute('href','?chapter='+ch+'#p'+ref[2]);
       }
@@ -840,7 +855,7 @@ window.HazzardStudyPage = (() => {
         let info=citeBlockCache.get(block);
         if(!info){
           const offsets=new WeakMap(),parts=[];let len=0;
-          const w=document.createTreeWalker(block,NodeFilter.SHOW_TEXT);
+          const w=proseWalker(block);
           let cur;
           while((cur=w.nextNode())){offsets.set(cur,len);parts.push(cur.data);len+=cur.data.length;}
           info={full:parts.join(''),offsets};

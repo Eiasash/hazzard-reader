@@ -2,7 +2,7 @@
 window.compileChapterLayout=function(root,chapter){
   const hebrew=/[\u0590-\u05ff]/u,letters=/\p{L}/u;
   const blocks='p,li,td,th,summary,h1,h2,h3,h4,h5,h6,figcaption,blockquote,div,section';
-  const skip='bdi,script,style,textarea,input,option,svg,[data-reader-metadata],[data-bidi-edge]';
+  const skip='bdi,script,style,textarea,input,option,svg,math,[data-reader-metadata],[data-bidi-edge]';
   const numeric=/(?<![\p{L}\d])[+−]?\d+(?:,\d{3})*(?:[./]\d+(?:,\d{3})*)*[%‰]?(?:[ \t]*[–—−-][ \t]*\d+(?:,\d{3})*(?:[./]\d+(?:,\d{3})*)*[%‰]?)*\+?/u;
   const latin=/\p{Script=Latin}[\p{Script=Latin}\p{M}\d]*(?:(?:[-–—−’'/_.:]|[ \t]+|,[ \t]+)[\p{Script=Latin}\d][\p{Script=Latin}\p{M}\d]*)*/u;
   const subclause=/\((?:\d+|[\u05d0-\u05ea]{1,3})\)/.source;

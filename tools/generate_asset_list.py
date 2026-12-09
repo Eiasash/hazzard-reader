@@ -68,7 +68,7 @@ paths.add('css/reader-fonts.css')
 paths.update(p.relative_to(ROOT).as_posix() for p in (ROOT/'fonts').iterdir() if p.is_file() and (p.suffix=='.woff2' or p.name.endswith('-OFL.txt')))
 paths.update({'app.webmanifest','icons/hazzard-192.png','icons/hazzard-512.png','data/highlight-aliases.json'})
 # The picture guide (tools/build_guide.py): a static page and its screenshots.
-paths.add('guide.html')
+paths.update({'guide.html', 'js/standalone-display.js'})
 paths.update(path.relative_to(ROOT).as_posix() for path in (ROOT / 'guide').glob('*.webp'))
 # The private question packs page: code only. Pack files are imported on the device and never listed.
 paths.update({'private-pack.html', 'js/private-pack.js', 'css/private-pack.css'})
