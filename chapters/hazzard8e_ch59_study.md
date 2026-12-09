@@ -149,6 +149,14 @@ Advanced dementia (GDS 7) brings minimal speech, inability to walk or recognize 
 | **7e** | Loss of ability to smile |
 | **7f** | Loss of ability to hold head up independently |
 
+**How to read FAST**
+
+- **Stage 3:** decreased job functioning noticed by co-workers, trouble traveling to new places, and lower organizational capacity (stages 1–2 are normal or subjective slips only).
+- **Stage 4:** complex IADLs fall — planning dinner for guests, personal finances/paying bills, and shopping.
+- **Stage 5:** needs help **choosing** proper clothing for the day, season, or occasion.
+- **Stages 6a–6e:** basic ADLs are lost in order — **dress** (6a) → **bathe** (6b) → **toilet** mechanics (6c) → **urine** (6d) → **stool** (6e).
+- **Stages 7a–7f:** **few words** (7a, ≤6/day) → **one word** (7b) → **walk** (7c, **hospice line**) → **sit** (7d) → **smile** (7e) → **head** (7f).
+
 **Hospice 6-month prognosis (LCD L34538, *Hospice Determining Terminal Status*, 2015; rev. 2026):** FAST stage 7 with **7c** reached (all earlier 6a–7c losses present in order: unable to dress, bathe, or ambulate without assistance, intermittent or constant urinary and fecal incontinence, ≤6 intelligible words/day) **plus ≥1 complication in the past 12 months** (aspiration pneumonia, pyelonephritis/upper UTI, septicemia, multiple stage 3–4 decubitus ulcers, recurrent fever after antibiotics, or inability to maintain sufficient fluid/calorie intake with 10% weight loss over 6 months or serum albumin <2.5 g/dL).
 
 Not the book: [Reisberg 1988](https://pubmed.ncbi.nlm.nih.gov/3249767/) (*Psychopharmacol Bull*; PMID 3249767); [LCD L34538](https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=34538) (*Hospice Determining Terminal Status*, rev. 2026).
