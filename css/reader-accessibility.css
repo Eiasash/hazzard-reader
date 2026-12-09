@@ -135,10 +135,7 @@ html.browser-text-selection :is(#copy,.mcq-explanation) :is(button,summary) {
   /* The 44px scroll handle sits on the physical right, including on Hebrew rows. */
   #copy .study-question-row:has(.study-source-link),
   #copy #drugLetters,
-  #library #chapterRows .chapter-actions:has(.reading-toggle),
-  #mcqViewport .directory-question:has(> .directory-stem[dir="rtl"]),
-  #mcqViewport :is(.directory-tools, .directory-types),
-  #statsViewport :is(.stats-donuts, .stats-next, .stats-topic-line) {
+  #library #chapterRows .chapter-actions:has(.reading-toggle) {
     margin-right:calc(max(4px, env(safe-area-inset-right, 0px)) + 46px - var(--gutter));
   }
   #reader.page:has(#copy.points-left),.mcq-explanation.points-left { padding-left:50px; }
