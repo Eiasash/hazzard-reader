@@ -2,228 +2,376 @@
 
 # Aging of the Kidney
 
-A reassuring serum creatinine can conceal substantially reduced filtration in an older adult. Interpret every renal value alongside muscle mass, declining physiologic reserve, and the aging kidney's blunted response to fluid, acid, and potassium challenges.
+Normal-range serum creatinine can hide severely reduced filtration in an older adult. Muscle mass falls alongside filtration, so **any creatinine rise reflects true filtration loss**. Baseline homeostasis stays intact, yet the aging kidney fails under fluid, acid, or potassium challenges.
 
 ## Clinical relevance and how kidney aging is studied
 
-Kidney failure—end-stage kidney disease (ESKD)—is predominantly a disease of older adults: incidence rises steeply with advancing age and peaks in the **80-to-84** age group, whereas rates among adults aged **20 to 44** have remained flat (<a href="?chapter=82#p1267">p1267</a>). Although part of the expanding use of kidney replacement therapy (KRT) in later life reflects greater willingness to offer treatment to older patients, much of the growth reflects people surviving long enough to experience the chronic structural and functional changes of aging, accelerated by common age-related conditions such as hypertension and diabetes (<a href="?chapter=82#p1267">p1267</a>).
+### Epidemiology and core clinical principles
 
-The chapter frames clinical care around five Key Clinical Points (<a href="?chapter=82#p1267">p1267</a>):
+End-stage kidney disease (ESKD) is predominantly a disorder of older adults. Incidence rises steeply with age and peaks in the 80-to-84 group. Rates at ages 20 to 44 stay flat.
 
-- All older adults have some decline in renal function *(note an internal tension with the chapter's own population data on <a href="?chapter=82#p1268">p1268</a> and <a href="?chapter=82#p1273">p1273</a>, in which about 30% show no measurable decline)*.
-- Older patients can typically maintain normal baseline physiologic homeostasis but are compromised in their ability to respond to physiologic challenges.
-- Kidneys become more susceptible to injury with advancing age.
-- Rates of decline in renal function with aging are quite variable and shaped by genetic and environmental factors.
-- Preventing progression to end-stage renal disease (ESRD) reduces care costs and dramatically improves quality of life.
+Rising use of kidney replacement therapy (KRT) reflects two trends. Broader access and longer survival with hypertension and diabetes drive growth. Five clinical principles anchor geriatric renal care:
 
-Studying normal human kidney aging requires separating true aging from comorbidity and species differences. **Human kidney mass and size decline with age, whereas rat kidney weight increases throughout life** (<a href="?chapter=82#p1267">p1267</a>), so rodent aging findings cannot be extrapolated uncritically to humans. *(Note a small internal discrepancy: <a href="?chapter=82#p1267">p1267</a> places peak human kidney mass and size in the **fourth decade**, whereas the gross-anatomy text on <a href="?chapter=82#p1271">p1271</a> places maximum weight and volume in the **third decade**; both agree that renal mass declines after the **fourth decade**.)* Historical human postmortem studies made no effort to exclude kidney disease or significant comorbidities; more reliable healthy-aging data come from longitudinal cohorts of well-documented volunteers and from older living kidney donors who undergo rigorous pre-donation evaluation (<a href="?chapter=82#p1268">p1268</a>). Across these human data, the aging kidney is generally characterized by a spontaneous, progressive decline in function accompanied by **thickening of the basement membrane, mesangial expansion, and progressive glomerulosclerosis** (<a href="?chapter=82#p1268">p1268</a>).
+- Key Clinical Points state all older adults lose renal function, though population cohorts disagree.
+- Baseline homeostasis remains normal.
+- Acute physiologic challenges and injury overwhelm the aging kidney.
+- Decline rates vary widely under genetic and environmental influences.
+- Preventing end-stage renal disease (ESRD) lowers care costs and markedly improves quality of life.
 
-*Hazzard 8e <a href="?chapter=82#p1267">pp1267–1268</a>, <a href="?chapter=82#p1271">p1271</a> · Tested: <a href="?chapter=bank&amp;q=mcq-9d2304f27d614fa4907fbfd2">September 2024 Q44</a> · <a href="?chapter=bank&amp;q=mcq-644ec3dbed6cc9d59591d245">June 2022 Q64</a>.*
+### Studying healthy human kidney aging
+
+Studying normal aging requires separating aging from disease and species artifacts. Historical postmortems included sick patients. Longitudinal volunteer cohorts and screened older living kidney donors reflect healthy aging. Across healthy human cohorts, aging produces three structural changes:
+
+- Thickening of the glomerular basement membrane
+- Mesangial expansion
+- Progressive glomerulosclerosis
+
+Exam trap: do not assume every older adult loses filtration or that rat aging mirrors humans. Key Clinical Points state all older adults lose renal function. However, population data show **two-thirds decline while about 30% have no measurable loss**. Human kidney mass shrinks after the fourth decade, whereas rat kidney weight grows for life.
+
+| Feature | Healthy human aging | Rat model or postmortem artifact |
+| --- | --- | --- |
+| Kidney mass trajectory | Peaks in early adulthood, shrinks after fourth decade | Rat kidney weight grows throughout life |
+| Filtration loss pattern | Two-thirds decline, ~30% no measurable loss | Assumed universal decline |
+| Study population validity | Volunteer cohorts and screened living donors | Historical postmortems included sick patients |
+
+<p class="section-sources">Sources: <a href="?chapter=82#p1267">Hazzard pp. 1267–1268</a>, <a href="?chapter=82#p1271">p. 1271</a>.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9d2304f27d614fa4907fbfd2,mcq-644ec3dbed6cc9d59591d245">Asked 2x · 2024, 2022</a></p>
 
 ## Physiologic changes and estimating glomerular filtration rate
 
 ### Renal reserve, blood flow, and filtration variability
 
-With normal aging, baseline fluid and electrolyte homeostasis is preserved, but **renal reserve declines progressively** (<a href="?chapter=82#p1268">p1268</a>). As a result, the aging kidney handles a salt or water load or deficit poorly, leaving older adults vulnerable to superimposed renal complications during acute illness; chronic conditions such as hypertension accelerate this loss of reserve (<a href="?chapter=82#p1268">p1268</a>).
+With normal aging, baseline fluid and electrolyte balance remains intact, but renal reserve falls steadily. Older adults handle salt or water loads and deficits poorly during acute illness. Hypertension accelerates this decline. Replace fluids cautiously in older patients to avoid extracellular fluid overload.
 
-Average **renal blood flow (RBF) falls about 10% per decade**, dropping from **600** to **300 mL/min/1.73 m²** by the **ninth decade**, accompanied by **increasing resistance in both the afferent and the efferent arterioles** (<a href="?chapter=82#p1268">p1268</a>). These hemodynamic changes occur independently of any decline in cardiac output or renal mass and directly reduce the kidney's efficiency in handling fluid and electrolyte loads and losses (<a href="?chapter=82#p1268">p1268</a>).
+Average **renal blood flow (RBF) falls about 10% per decade**. It drops from 600 to 300 mL/min/1.73 m² by the ninth decade. Resistance rises in both afferent and efferent arterioles independently of cardiac output or renal mass.
 
-Changes in **glomerular filtration rate (GFR)** vary widely across older individuals (<a href="?chapter=82#p1268">p1268</a>, <a href="?chapter=82#p1273">p1273</a>):
+Glomerular filtration rate (GFR) varies widely across older adults:
 
-- About **30%** of the population shows **no measurable decline** in renal function with normal aging (<a href="?chapter=82#p1268">p1268</a>, <a href="?chapter=82#p1273">p1273</a>) *(mean healthy decline ~0.75 mL/min/year)*.
-- The bulk of the population loses about **10% of GFR and 10% of renal plasma flow per decade after the fourth decade** (<a href="?chapter=82#p1268">p1268</a>) *(Harrison 22e, p. 2387 expresses the average as a fall of about 1 mL/min/1.73 m² per year from a peak of about 120 in the third decade to a mean of about 70 at age 70, with wide interindividual variability)*.
-- Between **5% and 10%** of the population shows an **accelerated loss** even without identifiable comorbidities or accelerating factors such as hypertension (<a href="?chapter=82#p1268">p1268</a>, <a href="?chapter=82#p1273">p1273</a>).
+- About 30% show no measurable loss.
+- Most lose roughly 10% of GFR and renal plasma flow per decade after the fourth decade.
+- Another 5% to 10% experience accelerated decline without comorbidity.
 
-### Serum creatinine and the Cockcroft–Gault equation
+### Serum creatinine and renal dosing
 
-Because skeletal muscle mass—and therefore creatinine production—falls steadily alongside GFR, **serum creatinine should remain relatively constant with normal aging** (<a href="?chapter=82#p1268">p1268</a>). Any rise in serum creatinine must therefore be taken seriously and never dismissed as normal aging: a serum creatinine at the upper limit of the laboratory normal range in an older adult already signifies a substantial decline in renal function and warrants renal medication dosing (<a href="?chapter=82#p1268">p1268</a>) *(Harrison 22e, p. 2387: even a mild creatinine rise often marks a large GFR drop, and a woman in her eighties with a normal-range creatinine may have a GFR below 50 mL/min/1.73 m²)*.
+Muscle mass and creatinine production fall alongside GFR. Thus, **serum creatinine should remain relatively constant** in normal aging. Never dismiss a rising or high-normal creatinine as aging. It signals real filtration loss and requires renal dosing.
 
-The **Cockcroft–Gault equation** estimates creatinine clearance (CrCl) in mL/min (not indexed to 1.73 m²) using body weight: **[(140 − age) × weight in kg] / [72 × serum creatinine in mg/dL]**, multiplied by **0.85 for women** *(serum creatinine in µmol/L divided by 88.4 gives mg/dL)* (<a href="?chapter=82#p1268">p1268</a>). In frail older women with very little residual muscle mass, Cockcroft–Gault probably overestimates GFR (<a href="?chapter=82#p1268">p1268</a>) *(current practice, Kidney Disease: Improving Global Outcomes [KDIGO] chronic kidney disease [CKD] guideline, 2024: creatinine-based estimates generally overestimate GFR in sarcopenia, risking drug overdosing; Harrison 22e, p. 3887 notes that in older adults overall, Cockcroft–Gault tends to underestimate creatinine clearance and is therefore considered the safer dosing formula)*.
+For example, consider a 79-year-old whose creatinine rises from 0.8 to 1.1 mg/dL. Converted to µmol/L, that rise is 71 to 97. It signals true filtration loss because shrinking muscle lowers creatinine.
 
-<a href="?chapter=82#book-figure-82-1">Figure 82-1</a> plots Cockcroft–Gault clearance against serum creatinine for a **70-kg man** aged **35, 65, and 85** (the **0.85** multiplier shifts every curve downward for women) (<a href="?chapter=82#p1268">p1268</a>). At a creatinine of 1.0 mg/dL (88 µmol/L), clearance reads about 102 mL/min at age 35, 73 mL/min at age 65, and 53 mL/min at age 85. Crucially, the relationship is a **hyperbolic curve, not a straight line**: clearance drops most steeply at the low end of the creatinine range and flattens at higher values, so a small early rise (for example from 0.8 to 1.5 mg/dL [71 to 133 µmol/L]) reflects a far larger absolute loss of filtration than an equal or larger rise at higher creatinine values (<a href="?chapter=82#p1268">p1268</a>). Because falling filtration impairs excretion of a salt or water load, replace fluids cautiously in older adults to prevent extracellular fluid overload (<a href="?chapter=82#p1268">p1268</a>).
+### Cockcroft–Gault and the hyperbolic curve
+
+The Cockcroft–Gault equation estimates creatinine clearance (CrCl) in mL/min. Use [(140 − age) × weight in kg] ÷ [72 × creatinine in mg/dL]. Multiply by 0.85 for women, and divide µmol/L by 88.4 to get mg/dL.
+
+Clearance and creatinine follow a **hyperbolic curve, not a straight line**. Filtration falls most steeply at low creatinine values. An early rise (0.8 to 1.5 mg/dL) drops clearance far more than a late rise.
+
+![Figure 82-1: Serum creatinine versus calculated creatinine clearance for a 70-kg man at ages 35, 65, and 85 (p. 1268)](hazzard8e_ch82_figure-82-1_p1268.webp)
 
 ### Comparing GFR estimation methods
 
-Each method for estimating or measuring GFR carries important geriatric limitations (<a href="?chapter=82#p1268">pp1268–1269</a>):
+Each method for calculating estimated glomerular filtration rate (eGFR) or measuring clearance carries geriatric caveats. Six common methods differ in bedside accuracy:
 
-- **Modification of Diet in Renal Disease (MDRD) equation (1999):** Automatically reported by many laboratories, but derived from community-dwelling volunteers aged **18 to 70** and **never validated in very old or frail populations**. Comparisons with Cockcroft–Gault, 24-hour urine creatinine clearance, and iothalamate clearance show significant discrepancies at advanced age and at both extremes of body weight (<a href="?chapter=82#p1268">pp1268–1269</a>).
-- **Iothalamate clearance:** The gold standard for measuring GFR, but expensive and impractical for routine care (<a href="?chapter=82#p1269">p1269</a>).
-- **24-hour urine creatinine clearance:** Hazzard calls a **24-hour urine** creatinine clearance the most reliable routine method in very old and frail adults, while noting that it **always overestimates GFR** because the proximal tubule actively secretes creatinine into the urine *(more pronounced in advanced CKD; Harrison 22e, p. 337)* (<a href="?chapter=82#p1269">p1269</a>). *(Current practice, Harrison 22e, p. 2387: timed 24-hour urine collections have proven cumbersome and unreliable and have largely been replaced by estimating equations.)*
-- **Chronic Kidney Disease Epidemiology Collaboration (CKD-EPI) equation and cystatin C:** Developed in **2009** as a more accurate modification of MDRD and now reported by most laboratories; measuring **cystatin C** circumvents the age-related fall in creatinine production (<a href="?chapter=82#p1269">p1269</a>). *(Current practice, KDIGO CKD guideline, 2024 [Recommendation 1.2.2.1; Practice Points 1.2.2.2, 4.2.2–4.2.3] and Harrison 22e, p. 2387: laboratories now report race-free equations such as the 2021 CKD-EPI creatinine equation; when creatinine-based estimated GFR [eGFRcr] is less accurate—such as in sarcopenia or frailty—and GFR guides a clinical decision like drug dosing, use a combined creatinine–cystatin C estimated GFR [eGFRcr-cys], or measured GFR with an exogenous marker if greater accuracy will change treatment. Validated eGFRcr is appropriate for most drug dosing, though many drug labels and pharmacokinetic studies were based on Cockcroft–Gault.)*
+| Method | Key feature | Geriatric limitation |
+| --- | --- | --- |
+| Cockcroft–Gault | Weight-based CrCl for drug dosing | Probably overestimates GFR in frail women |
+| Modification of Diet in Renal Disease (MDRD, 1999) | Automated laboratory eGFR | Derived in ages 18–70, unvalidated in frail elderly |
+| Chronic Kidney Disease Epidemiology Collaboration (CKD-EPI, 2009) | Improved accuracy over MDRD | Still relies on muscle-dependent creatinine |
+| 24-hour urine CrCl | Book's best routine frail-adult check | Overestimates GFR via tubular secretion |
+| Iothalamate clearance | Gold-standard GFR measurement | Expensive and impractical routinely |
+| Cystatin C | Independent of muscle mass | Circumvents falling creatinine production |
 
-*Hazzard 8e <a href="?chapter=82#p1268">pp1268–1269</a>, <a href="?chapter=82#book-figure-82-1">Figure 82-1</a> · Tested: <a href="?chapter=bank&amp;q=mcq-379839aaebec0e3a1494bbd7">June 2025 Q3</a> · <a href="?chapter=bank&amp;q=mcq-9d2304f27d614fa4907fbfd2">September 2024 Q44</a> · <a href="?chapter=bank&amp;q=mcq-644ec3dbed6cc9d59591d245">June 2022 Q64</a> · <a href="?chapter=bank&amp;q=mcq-3000a3b52a1c7be7af13bd6b">2020 Q3</a> · <a href="?chapter=bank&amp;q=mcq-ed04f987b65bb44e392ebaeb">2020 Q91</a>.*
+> Current practice (not the book): Laboratories now report race-free 2021 CKD-EPI equations. Use combined creatinine–cystatin C eGFR when sarcopenia clouds creatinine, or measured GFR if treatment changes. Timed urine collections are unreliable.
+
+<p class="section-sources">Sources: <a href="?chapter=82#p1268">Hazzard pp. 1268–1269</a>, <a href="?chapter=82#p1273">p. 1273</a>; <a href="?chapter=82#book-figure-82-1">Figure 82-1</a>; Kidney Disease: Improving Global Outcomes (KDIGO) 2024 guideline; Harrison 22e, pp. 337, 2387.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-379839aaebec0e3a1494bbd7,mcq-9d2304f27d614fa4907fbfd2,mcq-644ec3dbed6cc9d59591d245,mcq-ed04f987b65bb44e392ebaeb,mcq-3000a3b52a1c7be7af13bd6b">Asked 5x · 2025, 2024, 2022, 2020</a></p>
 
 ## Chronic kidney disease staging, proteinuria, and tubular function
 
-### Chronic kidney disease classification, complications, and referral
+### Chronic kidney disease staging, complications, and referral
 
-The **2002** National Kidney Foundation (NKF) guidelines renamed chronic renal insufficiency **chronic kidney disease (CKD)** and end-stage renal disease **kidney failure** to standardize diagnosis and enable preventive care (<a href="?chapter=82#p1269">p1269</a>). CKD is defined as kidney damage (primarily proteinuria) or decreased kidney function lasting **3 or more months**; kidney failure is defined as a GFR **less than 15 mL/min** or the need to initiate kidney replacement therapy (<a href="?chapter=82#p1269">p1269</a>).
+The 2002 National Kidney Foundation (NKF) guidelines define chronic kidney disease (CKD) by persistence. Kidney damage (chiefly proteinuria) or reduced function must last **3 or more months**. Kidney failure means a GFR below 15 mL/min or needing kidney replacement therapy.
 
-<a href="?chapter=82#book-table-82-1">Table 82-1</a> stages CKD into five stages by GFR (in mL/min/1.73 m²) regardless of underlying diagnosis (<a href="?chapter=82#p1269">p1269</a>):
+| CKD stage | GFR (mL/min/1.73 m²) | Definition and clinical action |
+| --- | --- | --- |
+| Stage 1 | ≥90 | Kidney damage with normal or high GFR |
+| Stage 2 | 60–89 | Kidney damage with mild GFR reduction |
+| Stage 3A | 45–59 | Moderate loss, lower complication burden |
+| Stage 3B | 30–44 | Moderate loss, higher complication heterogeneity |
+| Stage 4 | 15–29 | Severe loss, refer to nephrology |
+| Stage 5 | <15 or dialysis | Kidney failure |
 
-- **Stage 1:** Kidney damage with normal or increased GFR, **90 or more** (<a href="?chapter=82#p1269">p1269</a>) *(Table 82-1 prints `> 90` [sic], leaving exactly 90 uncovered; KDIGO 2024 category G1 is ≥90)*.
-- **Stage 2:** Kidney damage with mild reduction in GFR, **60 to 89** (<a href="?chapter=82#p1269">p1269</a>).
-- **Stage 3:** Moderate decrease in GFR, **30 to 59**—subdivided in **2007** into **3A (45 to 59)** and **3B (30 to 44)** because stage 3 holds by far the largest number of patients and shows wide heterogeneity in complications (<a href="?chapter=82#p1269">p1269</a>).
-- **Stage 4:** Severe decrease in GFR, **15 to 29** (<a href="?chapter=82#p1269">p1269</a>).
-- **Stage 5:** Kidney failure, **less than 15** or dialysis (<a href="?chapter=82#p1269">p1269</a>).
+Declining GFR brings nine major complications shown in Table 82-2:
 
-*(Current practice, KDIGO CKD guideline, 2024 [Table 2; Practice Points 1.1.1.2, 1.3.1.1] and Harrison 22e, pp. 2387–2388: CKD is defined as abnormalities of kidney structure or function present for ≥3 months with health implications and classified by Cause, GFR category [G1 ≥90, G2 60–89, G3a 45–59, G3b 30–44, G4 15–29, G5 <15 mL/min/1.73 m²], and Albuminuria category using a spot first-morning urine albumin-to-creatinine ratio (ACR) [A1 <30, A2 30–300, A3 >300 mg/g, or <3, 3–30, and >30 mg/mmol], which has replaced 24-hour urine protein collection. Without kidney damage, G1 and G2 do not meet CKD criteria; in sarcopenia, low urine creatinine can falsely elevate ACR. Always repeat an incidental low eGFR or raised ACR to confirm chronicity. The same GFR thresholds apply at all ages, though most older adults with stage 2 or 3 eGFR show no further deterioration.)*
+- Hypertension
+- Anemia
+- Cardiovascular disease
+- Calcium–phosphorus disorders and metabolic bone disease
+- Poor nutrition
+- Neuropathy, impaired functioning, and depression
 
-Declining GFR carries nine major complications cataloged in <a href="?chapter=82#book-table-82-2">Table 82-2</a>: **hypertension, anemia, increased cardiovascular mortality and morbidity, disorders of calcium and phosphorus metabolism, compromised nutritional status, metabolic bone disease, neuropathy, impaired functioning and well-being, and depression** (<a href="?chapter=82#p1269">p1269</a>). Early recognition enables screening and management to preserve quality of life. NKF guidelines recommend **referral to a nephrologist at stage 4 CKD** to manage complications such as acidosis, phosphorus retention, and anemia, and to begin an informed discussion of kidney replacement therapy (<a href="?chapter=82#p1269">p1269</a>) *(current practice, KDIGO CKD guideline, 2024, Figure 48: also refer at eGFR <30 mL/min/1.73 m², a 5-year kidney replacement therapy risk >3% to 5% on a validated risk equation, consistent ACR ≥300 mg/g [30 mg/mmol] with hematuria, consistent ACR >700 mg/g [70 mg/mmol], refractory hypertension on ≥4 agents, or persistent potassium abnormalities)*.
+![Table 82-2: Complications of chronic kidney disease (p. 1269)](hazzard8e_ch82_table-82-2_p1269.webp)
+
+Refer to a nephrologist at stage 4 CKD. Nephrology manages acidosis, phosphorus retention, and anemia and plans replacement options.
+
+Exam trap: eGFR 51 mL/min/1.73 m² is stage 3A (45–59), not stage 2 (60–89). Always repeat an isolated low eGFR to confirm chronicity. Screen albuminuria with a spot urine albumin-to-creatinine ratio (ACR), not a 24-hour urine collection.
+
+> Current practice (not the book): Classify CKD by cause, GFR (G1–G5), and spot first-morning ACR. Categories are A1 <30, A2 30–300, and A3 >300 mg/g. Refer for eGFR <30, ACR >700 mg/g, refractory hypertension, persistent potassium abnormality, or >3%–5% 5-year failure risk.
 
 ### Proteinuria is not normal aging
 
-**Despite the substantial fall in GFR with age, proteinuria is not a normal feature of human aging: sustained proteinuria is pathological and requires a full work-up** (<a href="?chapter=82#p1269">p1269</a>) *(Hazzard states it is "always a pathological finding"; Harrison 22e, pp. 342, 2414 clarifies that healthy adults excrete <150 mg/24 h and that this rule applies to sustained proteinuria—nonsustained functional or transient proteinuria, generally <1 g/24 h with fever, exercise, obesity, sleep apnea, emotional stress, or heart failure, and orthostatic proteinuria carry a benign prognosis)*. In contrast, most rodent models—especially the rat—develop age-related proteinuria spontaneously, a key species difference when interpreting experimental renal aging studies (<a href="?chapter=82#p1269">p1269</a>).
+**Sustained proteinuria is never a normal feature of human aging** and requires a full evaluation. Healthy adults excrete under 150 mg/24 h. By contrast, aging rats develop proteinuria spontaneously, which limits rodent tubular aging models.
 
-### Tubular function and vulnerability to acute injury
+Two benign proteinuria patterns do not reflect intrinsic glomerular aging:
 
-Older adults are markedly more susceptible to **acute kidney injury (AKI)** (termed acute renal failure in the chapter) (<a href="?chapter=82#p1269">p1269</a>). Much of the tubular-aging literature derives from rats, whose spontaneous age-related proteinuria is thought to be toxic to renal tubules and therefore may not reflect human aging. Animal studies implicating impaired responses to **atrial natriuretic peptide (ANP)** and acetylcholine and blunted **cyclic adenosine monophosphate (cAMP)** responses to β-adrenergic stimulation have virtually not been confirmed in humans (<a href="?chapter=82#p1269">p1269</a>).
+- Transient proteinuria (<1 g/24 h with fever, exercise, or heart failure)
+- Orthostatic proteinuria
 
-In humans, **functional magnetic resonance imaging (MRI)** in older volunteers demonstrates an impaired ability to modulate **renal medullary oxygenation**—whether from fixed vascular changes or altered autocrine systems (prostaglandins, dopamine, nitric oxide [NO], natriuretic peptides, or endothelin) remains unclear—resulting clinically in heightened sensitivity to **acute ischemic renal failure** (<a href="?chapter=82#p1269">p1269</a>). Both animal and human studies also show **impaired urine-concentrating ability** (intrinsic tubular defect versus impaired **antidiuretic hormone [ADH]** response is unclear) and **impaired urine acidification**, manifested clinically as reduced excretion of an acid load (<a href="?chapter=82#p1269">pp1269–1270</a>). Declines in tubular **glucose and amino acid transport** closely parallel the fall in GFR and are attributed to nephron loss rather than intrinsic tubular aging (<a href="?chapter=82#p1270">p1270</a>). Finally, older adults are more sensitive to **nephrotoxic injury**, requiring careful selection and dosing of antibiotics, other nephrotoxic drugs, and iodinated contrast agents (<a href="?chapter=82#p1270">p1270</a>) *(current practice, American College of Radiology and National Kidney Foundation consensus, 2020: intravenous iodinated contrast AKI risk was historically overstated; intravenous normal saline prophylaxis is indicated for AKI or eGFR <30 mL/min/1.73 m² not on maintenance dialysis, and may be considered at 30–44 in individual high-risk patients)*. Age-related changes in sodium and water handling are covered in Chapter 39 (<a href="?chapter=82#p1270">p1270</a>).
+### Tubular function and acute kidney injury
 
-*Hazzard 8e <a href="?chapter=82#p1269">pp1269–1270</a>, <a href="?chapter=82#book-table-82-1">Tables 82-1</a> and <a href="?chapter=82#book-table-82-2">82-2</a> · Tested: <a href="?chapter=bank&amp;q=mcq-379839aaebec0e3a1494bbd7">June 2025 Q3</a> · <a href="?chapter=bank&amp;q=mcq-9d2304f27d614fa4907fbfd2">September 2024 Q44</a> · <a href="?chapter=bank&amp;q=mcq-03e515ea1394f1b7d0176064">June 2023 Q16</a> · <a href="?chapter=bank&amp;q=mcq-644ec3dbed6cc9d59591d245">June 2022 Q64</a> · <a href="?chapter=bank&amp;q=mcq-ed04f987b65bb44e392ebaeb">2020 Q91</a>.*
+Older adults are markedly more vulnerable to **acute kidney injury (AKI)**. Functional magnetic resonance imaging (MRI) shows impaired regulation of renal medullary oxygenation. This raises sensitivity to acute ischemic injury.
+
+Aging also impairs urine concentration and acid excretion. Whether impaired concentration stems from an intrinsic tubular or antidiuretic hormone (ADH) defect remains unclear.
+
+Declining glucose and amino acid transport parallels nephron loss rather than intrinsic tubular aging. Animal defects in atrial natriuretic peptide (ANP), acetylcholine, and beta-adrenergic cyclic adenosine monophosphate (cAMP) remain unconfirmed in humans. Clinically, select and dose antibiotics, nonsteroidal anti-inflammatory drugs (NSAIDs), and iodinated contrast carefully.
+
+> Current practice (not the book): Intravenous (IV) iodinated contrast AKI risk was historically overstated. Give prophylactic IV normal saline for AKI or eGFR <30 mL/min/1.73 m² not on dialysis. Consider saline at eGFR 30–44 in high-risk patients.
+
+<p class="section-sources">Sources: <a href="?chapter=82#p1269">Hazzard pp. 1269–1270</a>; <a href="?chapter=82#book-table-82-1">Tables 82-1</a> and <a href="?chapter=82#book-table-82-2">82-2</a>; KDIGO 2024 CKD guideline; Harrison 22e, pp. 342, 2387–2388, 2414; Davenport et al., Radiology 2020.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-379839aaebec0e3a1494bbd7,mcq-9d2304f27d614fa4907fbfd2,mcq-03e515ea1394f1b7d0176064,mcq-644ec3dbed6cc9d59591d245,mcq-ed04f987b65bb44e392ebaeb">Asked 5x · 2025, 2024, 2023, 2022, 2020</a></p>
 
 ## Potassium homeostasis: hypokalemia and hyperkalemia
 
 ### Physiologic regulation of potassium
 
-Potassium is the major intracellular cation and the principal determinant of transmembrane potential, governing neural, muscular, and neuromuscular excitability (<a href="?chapter=82#p1270">p1270</a>). Because the vast majority of body potassium resides inside skeletal muscle cells, serum potassium reflects total body stores imperfectly, especially under physiologic stress. Serum potassium is governed by two mechanisms: **kidney function** and **transcellular movement** of potassium into and out of cells, regulated by insulin and glucagon, α- and β-adrenergic stimulation, acid–base balance, and serum osmolality (<a href="?chapter=82#p1270">p1270</a>).
+Potassium resides predominantly inside skeletal muscle cells. Serum levels therefore reflect total body stores imperfectly during stress. Levels depend on kidney excretion and transcellular shifts driven by five regulators:
 
-Under unstressed conditions with relatively preserved kidney function, older adults maintain a normal serum potassium. As GFR declines, however, **fractional potassium excretion does not rise as much as in young adults**, partly because of lower aldosterone levels or aldosterone resistance—a **blunted compensatory rise**, not a fall in fractional excretion (<a href="?chapter=82#p1270">p1270</a>).
+- Insulin and glucagon
+- Adrenergic stimulation
+- Acid–base status
+- Serum osmolality
+
+As GFR declines, **fractional potassium excretion still rises, but less than in young adults**. This represents a blunted compensatory rise rather than a fall.
 
 ### Hypokalemia
 
-**Definition and epidemiology.** **Hypokalemia** is defined as a serum potassium **less than 3.5 mEq/L (3.5 mmol/L)** (<a href="?chapter=82#p1270">p1270</a>). It is rare in healthy adults, but because older adults frequently take potassium-altering drugs such as diuretics or consume low-potassium diets, its frequency reaches up to **5%** in older adults and has been reported in **21%** of hospitalized patients in association with medications, underlying disease, or diet (<a href="?chapter=82#p1270">p1270</a>) *(Harrison 22e, p. 354: up to 20% of hospitalized patients)*.
+Hypokalemia means a serum potassium **below 3.5 mEq/L (3.5 mmol/L)**. Rare in healthy adults, it affects up to 5% of older adults on diuretics or low-potassium diets. It also affects 21% of hospitalized patients.
 
-**Causes.** Hypokalemia arises from poor intake (eating disorders, alcoholism), increased renal or gastrointestinal losses (diuretics, mineralocorticoid excess, diarrhea), or transcellular shift into cells (insulin therapy) (<a href="?chapter=82#p1270">p1270</a>) *(Harrison 22e, p. 355: diuretics increase distal sodium delivery, tubular flow, and secondary hyperaldosteronism, with thiazides lowering potassium more than loop diuretics)*.
+Three mechanisms cause hypokalemia:
 
-**Presentation and electrocardiogram.** Many patients are asymptomatic; clinical manifestations include **muscle weakness (including proximal muscle weakness and intestinal ileus), cardiac arrhythmias, polyuria, and fatigue** (<a href="?chapter=82#p1270">p1270</a>). Hypokalemia frequently coexists with other electrolyte abnormalities—hyponatremia or hypernatremia, metabolic acidosis or alkalosis, and **hypomagnesemia** (<a href="?chapter=82#p1270">p1270</a>) *(Harrison 22e, p. 356: hypomagnesemia makes hypokalemia refractory until magnesium is repleted)*. Hazzard does not detail the **electrocardiogram (ECG)** of hypokalemia; *(Harrison 22e, pp. 356, 1874–1875, Figure 247-15: hypokalemia prolongs ventricular repolarization, producing broad flat T waves, ST-segment depression, prominent U waves, and apparent QT/QU prolongation—most marked below 2.7 mmol/L and mimicked by drugs such as amiodarone)*.
+- Poor intake (alcoholism or eating disorders)
+- Renal or gastrointestinal losses (diuretics, mineralocorticoid excess, or diarrhea)
+- Insulin-driven cellular shifts
 
-**Diagnosis.** History usually suggests the etiology; urine potassium, creatinine, and osmolality confirm whether renal wasting is present, and an isolated **urine potassium greater than 40 mEq/L (40 mmol/L)** suggests excessive renal potassium loss (<a href="?chapter=82#p1270">p1270</a>).
+Many patients remain asymptomatic, while others develop systemic features and electrolyte deficits:
 
-**Treatment and hidden deficits.** Severely malnourished older adults (such as those with alcoholism or eating disorders) may present with a normal or minimally reduced serum potassium that masks a large total-body deficit; serum potassium can plummet dangerously during **refeeding, aggressive insulin therapy, or aggressive bicarbonate replacement**, risking catastrophic cardiac events—especially with underlying organic heart disease (<a href="?chapter=82#p1270">p1270</a>). Start parenteral, enteral, or combined potassium replacement as soon as these therapies are anticipated, and consider **avoiding dextrose-containing intravenous (IV) fluids** in severe hypokalemia until potassium is at least partly corrected (<a href="?chapter=82#p1270">p1270</a>) *(Harrison 22e, p. 357: infuse IV potassium chloride [KCl] in saline rather than dextrose, because dextrose-stimulated insulin release acutely worsens hypokalemia)*. **Oral replacement** via potassium-rich foods or supplements is safest because overdose is unlikely. Severe hypokalemia or acute arrhythmias may require IV potassium given cautiously in small increments—such as **10 or 20 mEq (10 or 20 mmol) at a time** with frequent repeat levels (<a href="?chapter=82#p1270">p1270</a>) *(Harrison 22e, pp. 356–357: restrict IV potassium bags, for example 20 mmol in 100 mL saline at 10–20 mmol/h)*. For continuous diuretic therapy, adding a low-dose potassium-sparing diuretic may blunt losses, used carefully in CKD or alongside potassium-retaining drugs (<a href="?chapter=82#p1270">p1270</a>).
+- Proximal muscle weakness and intestinal ileus
+- Cardiac arrhythmias, polyuria, and fatigue
+- Coexisting sodium or acid–base disorders
+- Hypomagnesemia (which blocks potassium repletion until magnesium is corrected)
 
-### Hyperkalemia: susceptibility, recognition, and causes
+Electrocardiogram (ECG) findings are marked below 2.7 mmol/L and mimicked by amiodarone. Look for **broad flat T waves, ST-segment depression, prominent U waves, and apparent QT or QU prolongation**.
 
-**Definition and epidemiology.** Definitions vary across laboratories; Hazzard generally accepts a serum potassium **greater than 5.3 mEq/L (5.3 mmol/L)** (<a href="?chapter=82#p1271">p1271</a>) *(current practice, Harrison 22e, p. 358 and UK Kidney Association [UKKA] hyperkalaemia guideline, July 2026: commonly defined as ≥5.5 mmol/L, graded mild 5.5–5.9, moderate 6.0–6.4, and severe ≥6.5 mmol/L)*. Hyperkalemia occurs in up to **10%** of hospitalized patients, though it rarely develops with normal kidney function because healthy kidneys can excrete the daily potassium load (<a href="?chapter=82#p1270">pp1270–1271</a>). Despite theoretical vulnerability, studies have struggled to demonstrate a higher incidence of hyperkalemia in older versus younger users of **renin–angiotensin–aldosterone system (RAAS)** inhibitors, whether used singly or in combination (<a href="?chapter=82#p1271">p1271</a>).
+### Diagnosing and treating hypokalemia
 
-**Susceptibility and high-risk causes.** Older adults are predisposed to hyperkalemia by reduced kidney function, lower muscle mass and altered regulation of muscle ion content, lower renin and aldosterone levels, potassium-raising drugs (**angiotensin-converting enzyme [ACE] inhibitors**, **angiotensin receptor blockers [ARBs]**, and potassium-sparing diuretics), glucose intolerance blunting intracellular potassium shift, and **type IV renal tubular acidosis (RTA)**, which reduces renal potassium excretion even with relatively normal kidney function (<a href="?chapter=82#p1270">pp1270–1271</a>) *(Harrison 22e, pp. 366, 372: hyporeninemic hypoaldosteronism in older adults with diabetes or tubulointerstitial disease produces a normal-anion-gap hyperchloremic metabolic acidosis with hyperkalemia out of proportion to GFR)*. Most clinically significant hyperkalemia is multifactorial—reduced kidney function combined with excess potassium intake, drugs impairing excretion or cellular uptake, or AKI superimposed on CKD (<a href="?chapter=82#p1271">p1271</a>). Particularly high-risk situations include:
+History usually identifies the cause. An isolated urine potassium above 40 mEq/L (40 mmol/L) indicates renal wasting.
 
-- **Trimethoprim–sulfamethoxazole (TMP-SMX) in a patient taking spironolactone** *(Harrison 22e, pp. 358–359: spironolactone blocks the mineralocorticoid receptor while trimethoprim blocks the epithelial sodium channel [ENaC] like amiloride)*,
-- **Dual RAAS blockade** (two inhibitors of the renin–angiotensin–aldosterone axis),
-- **Nonsteroidal anti-inflammatory drugs (NSAIDs)** *(causing hyporeninemic hypoaldosteronism)*, and
-- **Type 2 diabetes** (<a href="?chapter=82#p1271">p1271</a>).
+Oral potassium is safest. Give IV potassium cautiously for severe hypokalemia or arrhythmias. Infuse **10 or 20 mEq (10 or 20 mmol) increments** in saline with frequent checks. Avoid dextrose fluids that stimulate insulin release.
 
-When an older adult presents with unexpected hyperkalemia, also consider **adrenal insufficiency**, which in older adults can present episodically with recurrent volume depletion, AKI, and varying hyponatremia and hyperkalemia that correct readily with parenteral sodium chloride (NaCl); fatigue is often the only symptom (<a href="?chapter=82#p1270">pp1270–1271</a>).
+Exam trap: severely malnourished patients (such as with alcoholism) may show deceptively normal serum potassium despite deep deficits. Start replacement before refeeding, aggressive insulin, or bicarbonate therapy to prevent catastrophic arrhythmias. Low-dose potassium-sparing diuretics can blunt ongoing diuretic losses if kidney function allows.
 
-**Spurious hyperkalemia (pseudohyperkalemia).** A high measured potassium with normal circulating potassium occurs with sample hemolysis (difficult phlebotomy or sample deterioration), **severe thrombocytosis**, **severe leukocytosis**, or red-cell disorders. When suspected, the next step is a **plasma potassium** (<a href="?chapter=82#p1271">p1271</a>).
+### Hyperkalemia: susceptibility and triggers
 
-**Presentation and ECG pitfalls.** True hyperkalemia is frequently asymptomatic; **muscle weakness and fatigue** are the commonest symptoms, and examination may reveal weakness, **reduced deep tendon reflexes**, and **bradycardia** (<a href="?chapter=82#p1271">p1271</a>). The heart is the primary target, with rising potassium producing progressive heart block culminating in cardiac arrest. Critically, **a normal or unimpressive ECG never proves that hyperkalemia is spurious or insignificant**: ECG changes may be subtle or absent, the widely taught progression (peaked T waves → prolonged PR interval → absent P wave → QRS widening) is seldom seen cleanly, and the same potassium level can produce sinus bradycardia, complete heart block, wide-QRS tachycardia, or a classic sine-wave pattern (<a href="?chapter=82#p1271">p1271</a>) *(Harrison 22e, pp. 359–360: ECG changes are notoriously insensitive, especially in CKD; treat any ECG manifestation as a medical emergency, and manage serum potassium ≥6.5 mmol/L aggressively even without ECG changes)*.
+Hazzard defines hyperkalemia as serum potassium **above 5.3 mEq/L (5.3 mmol/L)**. It affects up to 10% of inpatients, and five factors predispose older adults:
+
+- Reduced GFR and lower muscle mass
+- Glucose intolerance
+- Lower renin and aldosterone
+- Type IV renal tubular acidosis (RTA)
+
+High-risk medication and disease triggers include:
+
+- Angiotensin-converting enzyme (ACE) inhibitors, angiotensin receptor blockers (ARBs), and potassium-sparing diuretics
+- Trimethoprim–sulfamethoxazole (TMP-SMX) with spironolactone
+- Dual renin–angiotensin–aldosterone system (RAAS) blockade
+- NSAIDs and type 2 diabetes
+
+Despite theoretical risk, studies struggle to show higher hyperkalemia rates in older than younger RAAS-inhibitor users. Consider adrenal insufficiency in episodic unexplained hyperkalemia with volume depletion and fatigue correcting with sodium chloride.
+
+### Hyperkalemia: signs, spurious results, and ECG
+
+Many patients remain asymptomatic, though clinical examination can reveal:
+
+- Muscle weakness and fatigue
+- Reduced deep tendon reflexes
+- Bradycardia
+
+First exam trap: an unexpectedly high potassium in a well patient suggests **spurious hyperkalemia**. Confirm with a plasma potassium when any of four causes apply:
+
+- Sample hemolysis
+- Severe thrombocytosis
+- Severe leukocytosis
+- Red-cell disorders
+
+Second exam trap: **a normal ECG never excludes dangerous hyperkalemia**. Classic progressive changes seldom appear cleanly.
+
+| Feature | Hypokalemia | Hyperkalemia |
+| --- | --- | --- |
+| Hazzard cutoff | <3.5 mEq/L (3.5 mmol/L) | >5.3 mEq/L (5.3 mmol/L) |
+| Inpatient frequency | 21% (up to 5% outpatients on risk diets/drugs) | Up to 10% |
+| Diagnostic clue | Urine potassium >40 mEq/L indicates renal wasting | Plasma potassium confirms spurious elevation |
+| Classic pitfall | Normal level in malnutrition masks total deficit | Normal ECG never excludes cardiac danger |
 
 ### Treating hyperkalemia
 
-Management is guided by severity and cardiac toxicity (<a href="?chapter=82#p1271">p1271</a>). Asymptomatic, non–life-threatening hyperkalemia can be managed as an outpatient by stopping offending drugs, improving hydration, and correcting reversible causes of reduced kidney function such as medications and volume depletion (<a href="?chapter=82#p1271">p1271</a>) *(current practice, KDIGO CKD guideline, 2024, Practice Points 3.6.3 and 3.6.5: in CKD, RAAS-inhibitor–associated hyperkalemia can often be controlled with potassium-lowering measures—dietary counseling targeting bioavailable potassium, kaliuretic diuretics, or potassium binders—rather than reducing or stopping the inhibitor, reserving dose reduction or withdrawal for symptomatic hypotension or hyperkalemia uncontrolled despite medical therapy)*.
+Outpatient mild hyperkalemia responds to stopping culprit drugs, hydrating, and reversing kidney insults. Severe hyperkalemia with conduction delay or bradycardia requires immediate three-stage treatment.
 
-Severe hyperkalemia with advanced conduction delay or bradycardia requires immediate three-stage therapy (<a href="?chapter=82#p1271">p1271</a>):
+| Stage | Hazzard treatment | Key clinical rule |
+| --- | --- | --- |
+| 1. Stabilize myocardium | IV calcium gluconate | Immediate, transient protection without lowering potassium |
+| 2. Shift into cells | IV insulin (fastest, <15 min), inhaled beta-agonists, IV bicarbonate if acidotic | Insulin acts faster than beta-agonists, but more briefly |
+| 3. Remove potassium | Loop-diuretic diuresis, sodium polystyrene sulfonate (SPS), dialysis | Forced diuresis works best when GFR is preserved |
 
-1. **Stabilize the myocardium:** **IV calcium gluconate** stabilizes the myocardial cell membrane essentially immediately but transiently, decreasing cardiac arrest risk **without lowering serum potassium** (<a href="?chapter=82#p1271">p1271</a>) *(Harrison 22e, p. 361: 10 mL of 10% calcium gluconate IV over 2–3 minutes starts acting in 1–3 minutes and lasts 30–60 minutes; repeat if the ECG does not improve, and use with extreme caution in patients taking digoxin. Current practice, UKKA July 2026, Guidelines 16.2a and 25.1: following the 2025 International Liaison Committee on Resuscitation [ILCOR] review, IV calcium was downgraded to a weak suggestion [2C] for ECG changes or hyperkalemic arrest, though it remains used for ECG toxicity)*.
-2. **Shift potassium into cells:** **IV insulin** (fastest—acts **within 15 minutes**, though more transient than β-agonists), **inhaled β-agonists**, and—in Hazzard, **if metabolic acidosis is present**—**IV bicarbonate** (<a href="?chapter=82#p1271">p1271</a>). *(Current practice, Harrison 22e, p. 361 and UKKA July 2026, Guideline 16.5: IV regular insulin 10 units with 25 g glucose begins working in 10–20 minutes, peaks at 30–60 minutes, lasts 4–6 hours, and requires blood-glucose monitoring for hypoglycemia; **IV bicarbonate has no role in the acute treatment of hyperkalemia** and must not be given as a hypertonic bolus, as even an isotonic infusion in metabolic acidosis acts only after 4–6 hours.)*
-3. **Remove potassium from the body:** Because stabilization and shifting are temporary, potassium must ultimately be eliminated. In order of aggressiveness, Hazzard lists **forced diuresis with loop diuretics** (least invasive and highly effective when kidney function is preserved), **cation-exchange resins** such as **sodium polystyrene sulfonate (SPS)**, and **dialysis**—selecting according to severity, kidney function, intestinal disease, and patient/physician preference, with severe hyperkalemia requiring immediate therapies alongside oral binders or dialysis (<a href="?chapter=82#p1271">p1271</a>). *(Current practice, Harrison 22e, p. 361 and UKKA July 2026, Guidelines 8.1, 9.1, 10.1, 10.3, 16.2, 16.6.1a–b, 16.6.2: SPS acts slowly [up to 24 hours] and carries a rare, usually fatal risk of **intestinal necrosis**, and UKKA advises against routine calcium resonium for acute [2B] or chronic [2C] hyperkalemia; newer binders **patiromer** and **sodium zirconium cyclosilicate [SZC]** lack this toxicity and are preferred—UKKA recommends SZC in emergencies at ≥6.5 mmol/L, suggests SZC at 6.0–6.4 and patiromer at ≥6.0, and lowers the SZC threshold to ≥5.5 mmol/L in primary or secondary care for persistent hyperkalemia in CKD stage 3b–5 not on dialysis or heart failure on a suboptimal RAAS-inhibitor dose, while patiromer remains ≥6.0 mmol/L. Hemodialysis is the most effective and reliable removal method, and binders never replace urgent stabilization or dialysis.)*
+> Current practice (not the book): Hyperkalemia is commonly ≥5.5 mmol/L (mild 5.5–5.9, moderate 6.0–6.4, severe ≥6.5). Manage CKD RAAS-inhibitor hyperkalemia with dietary counseling, kaliuretic diuretics, or binders instead of routinely stopping therapy.
 
-*Hazzard 8e <a href="?chapter=82#p1270">pp1270–1271</a> · Tested: <a href="?chapter=bank&amp;q=mcq-a1aa8dc766d2c3afb2e30713">September 2024 Q66</a> · <a href="?chapter=bank&amp;q=mcq-f7f1da57f641c281b8dd1d40">May 2024 Q55</a> · <a href="?chapter=bank&amp;q=mcq-8af38ea7cc6ef7cd16c20dde">June 2023 Basic Q105</a> · <a href="?chapter=bank&amp;q=mcq-03e515ea1394f1b7d0176064">June 2023 Q16</a>.*
+> Current practice (not the book): Avoid acute IV bicarbonate and never give a bolus. Give 10 units IV insulin plus 25 g glucose and monitor glucose. Prefer patiromer or sodium zirconium cyclosilicate (SZC) over SPS (intestinal necrosis risk).
+
+> Current practice (not the book): Avoid routine calcium resonium. Give SZC emergently at ≥6.5 mmol/L. In CKD stage 3b–5 or heart failure on suboptimal RAAS inhibitors, lower thresholds apply. Start SZC at ≥5.5 mmol/L or patiromer at ≥6.0 mmol/L.
+
+<p class="section-sources">Sources: <a href="?chapter=82#p1270">Hazzard pp. 1270–1271</a>; Harrison 22e, pp. 354–361, 366, 372, 1874–1875; KDIGO 2024 CKD guideline; UK Kidney Association 2026.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a1aa8dc766d2c3afb2e30713,mcq-f7f1da57f641c281b8dd1d40,mcq-8af38ea7cc6ef7cd16c20dde,mcq-03e515ea1394f1b7d0176064">Asked 4x · 2024, 2023</a></p>
 
 ## Structural, genetic, and environmental mechanisms of kidney aging
 
 ### Structural changes with age
 
-- **Gross anatomy:** Kidneys grow vigorously from birth through adolescence, reaching maximum weight and volume in the **third decade** (<a href="?chapter=82#p1271">p1271</a>; <a href="?chapter=82#p1267">p1267</a> says fourth decade). In humans—unlike most laboratory animals—renal mass declines after the **fourth decade** throughout life, chiefly in the **cortex** with relative sparing of the **medulla** (<a href="?chapter=82#p1271">p1271</a>).
-- **Nephron number:** A young healthy human kidney contains roughly **1 million nephrons** with no evidence of postnatal nephrogenesis (<a href="?chapter=82#p1271">p1271</a>). While some observational data support the hypothesis that low-birth-weight infants start with fewer nephrons and face greater late-life renal failure risk, no causal link has been proved (<a href="?chapter=82#p1271">pp1271–1272</a>). Nephron number declines steadily from around the **fourth decade**, apparently driven by podocyte loss, and is believed to underlie the age-related fall in GFR (<a href="?chapter=82#p1272">p1272</a>).
-- **Age-related glomerulosclerosis and podocyte loss:** Autopsy kidneys from individuals without known kidney disease show focal sclerosis with **thickening of the glomerular basement membrane (GBM)**; sclerotic glomeruli typically first appear in the **fourth decade**, and **by age 50 all examined subjects had some sclerosis**, with the proportion rising steadily thereafter (<a href="?chapter=82#p1272">p1272</a>). Sclerosis begins segmentally—an acellular area is replaced by extracellular matrix and the tuft adheres to Bowman capsule (<a href="?chapter=82#book-figure-82-2">Figure 82-2</a>, 24-month Fischer 344 rat)—before progressing to global sclerosis and nephron loss, scattered randomly across the cortex by an unknown trigger. As the glomerular tuft enlarges with age, endothelial and mesangial cells multiply proportionally, whereas **podocytes are postmitotic** and cannot divide; forced to cover a larger area, they detach, leaving bare basement membrane that triggers sclerosis (<a href="?chapter=82#p1272">p1272</a>). Supporting evidence includes a diphtheria-toxin transgenic rat model (where podocyte depletion precedes sclerosis and urinary podocyte markers appear before global sclerosis), selective podocyte loss in human type 1 diabetic nephropathy, and podocyte number per glomerulus being the best predictor of diabetic nephropathy progression in Pima Indians with type 2 diabetes (<a href="?chapter=82#p1272">p1272</a>).
-- **Mesangium:** Although mesangial matrix and cell numbers increase with age, this increase occurs just as strongly in rat strains that do not develop glomerulosclerosis and shows little or no mesangial activation, suggesting **mesangial expansion is a benign aging change** rather than a pathological driver (<a href="?chapter=82#p1272">p1272</a>).
-- **Tubules:** When a glomerulus is lost, its tubule usually degenerates and is replaced by connective tissue; remaining nephrons undergo compensatory **tubular hypertrophy**, principally in the **proximal convoluted tubule**, via both hypertrophy and hyperplasia (<a href="?chapter=82#p1272">p1272</a>). Cortical thinning shortens tubules and produces **diverticula of the distal convoluted tubule** *(printed "diverticuli" [sic])*, alongside generalized tubulointerstitial fibrosis, while distal tubule structure otherwise changes little (<a href="?chapter=82#p1272">p1272</a>).
-- **Vasculature and emboli:** Renal arteries thicken and small arteries become tortuous with luminal irregularities. When a glomerulus scleroses, afferent and efferent arterioles frequently join directly into an **arteriovenous shunt** that is crucial for preserving medullary blood flow (<a href="?chapter=82#p1272">p1272</a>). In healthy potential kidney donors, renal perfusion declined more than renal mass, indicating that reduced blood flow contributes significantly to age-related functional loss, compounded by central arterial stiffness (Chapter 73) transmitting damaging pressure pulsatility to renal microvessels (<a href="?chapter=82#p1272">pp1272–1273</a>). Because **one-fifth** of the circulating blood volume passes through the kidneys each minute, suspect **renal embolization** in an older adult with widespread vascular disease and accelerated renal decline, especially when embolization is visible elsewhere (<a href="?chapter=82#p1273">p1273</a>).
+Human kidneys grow through adolescence, peak in early adulthood, and shrink after the fourth decade. Mass loss occurs chiefly in the cortex, with relative sparing of the medulla.
+
+Young healthy kidneys hold roughly 1 million nephrons with no postnatal nephrogenesis. Nephron counts decline from around the fourth decade. Low birth weight remains an unproved risk hypothesis.
+
+| Structure | Normal aging change | Mechanism or clinical note |
+| --- | --- | --- |
+| Glomeruli | Glomerular basement membrane (GBM) thickening and focal sclerosis | Present in all autopsies by age 50 |
+| Podocytes | Postmitotic detachment as tufts enlarge | Bare GBM triggers segmental then global sclerosis |
+| Mesangium | Matrix and cell expansion without activation | Benign aging change |
+| Tubules | Compensatory proximal hypertrophy and distal diverticula | Degenerated tubules form interstitial fibrosis |
+| Vasculature | Arterial thickening and arteriovenous shunts | Shunts preserve medullary flow, stiff arteries harm microvessels |
+
+![Figure 82-2: Normal glomerulus versus age-related glomerulosclerosis with matrix expansion and Bowman capsule adherence (p. 1272)](hazzard8e_ch82_figure-82-2_p1272.webp)
+
+Exam trap: suspect **renal embolization** in older patients with widespread vascular disease and rapid renal decline. One-fifth of circulating blood passes through the kidneys every minute. Embolic injury is common when systemic emboli appear.
 
 ### Genetic predisposition
 
-No single gene has yet been identified as causing normal age-related glomerulosclerosis, although podocyte genes cause childhood **focal segmental glomerulosclerosis (FSGS)** and general aging pathways—**insulin-like growth factor 1 (IGF-1)** and **target of rapamycin (TOR)**—appear to participate (with rodent rapamycin studies ongoing) (<a href="?chapter=82#p1273">p1273</a>). Marked differences among pathogen-free rat strains fed uniform diets strongly support genetic susceptibility: glomerulosclerosis appears by **5 months** in Milan normotensive rats (extensive by **10 months**, without hypertension and unprevented by ACE inhibitors; Wistar controls spared), around **9 months** in Sprague-Dawley rats (widespread by **18 months**), near **2 years** in Fischer 344 rats, and remains minimal even at **32 months** in Brown Norway rats (<a href="?chapter=82#p1273">p1273</a>).
+No single gene causes normal age-related glomerulosclerosis. However, podocyte genes cause childhood focal segmental glomerulosclerosis (FSGS). Aging pathways like insulin-like growth factor 1 (IGF-1) and target of rapamycin (TOR) may participate. Varying sclerosis timelines across pathogen-free rat strains on uniform diets confirm genetic susceptibility.
 
-Human observational data mirror this genetic variability: some people with diabetes never develop nephropathy whereas others progress rapidly, and kidney disease rates are much higher in people of recent African ancestry independent of the precipitating cause (<a href="?chapter=82#p1273">p1273</a>). In Hazzard's cohort data, an African-American patient with hypertension, diabetes, or lupus who has a first-degree relative on kidney replacement therapy carries a **ninefold** higher risk of kidney disease than one with the same disease burden and no family history; likewise, **human immunodeficiency virus (HIV)**-associated glomerulosclerosis occurs almost exclusively in this population, whereas HIV-associated mesangial hyperplasia and immune-complex glomerulonephritis occur equally across ethnic groups (<a href="?chapter=82#p1273">p1273</a>). Much of this disparity is explained by variants in the **apolipoprotein L1 (APOL1)** gene, found only in individuals with recent African ancestry, which greatly increase hypertension-associated ESKD, FSGS, HIV-associated nephropathy, and other nondiabetic kidney diseases (<a href="?chapter=82#p1273">p1273</a>).
+Human susceptibility also varies widely. People of recent African ancestry face much higher nondiabetic kidney disease rates. Risk is driven largely by **apolipoprotein L1 (APOL1)** variants. These variants raise hypertension-related ESKD, FSGS, and human immunodeficiency virus (HIV)-associated nephropathy.
 
-### Environmental factors: diet, lipids, hyperfiltration, and ACE inhibition
+In cohort data, family history strongly multiplies risk. Consider a patient of African ancestry with hypertension, diabetes, or lupus. Having a first-degree relative on KRT confers a ninefold higher kidney disease risk.
 
-By far the most prevalent diseases accelerating age-related glomerulosclerosis are **hypertension and diabetes** (<a href="?chapter=82#p1273">p1273</a>). Experimental and clinical observations clarify several proposed mechanisms:
+### Environmental modifiers: diet, hyperfiltration, and ACE inhibition
 
-- **Caloric restriction and free radicals:** In rodents fed **two-thirds** of ad libitum calories, both anatomical and functional kidney aging are completely abolished even though lifespan increases by **one-third** (<a href="?chapter=82#p1273">pp1273–1274</a>). Reduced generation of free radicals (whose main effect is lipid peroxidation damaging proteins, lipids, and nucleic acids) is one proposed mechanism; however, vitamin E in Sprague-Dawley rats lowered oxidative stress markers and slowed GFR fall without preventing glomerulosclerosis, and human vitamin E trials have been disappointing (<a href="?chapter=82#p1274">p1274</a>).
-- **Protein restriction:** Older animal studies often confounded protein restriction with caloric restriction. In Fischer 344 rats, isocaloric protein restriction (or switching casein to soy) gave only modest benefits compared with caloric restriction—even rats fed a high-protein diet restricted to **60%** of ad libitum calories were dramatically protected, and phosphate restriction duplicates many effects of protein restriction (<a href="?chapter=82#p1274">p1274</a>). In one human observational study up to age **80**, healthy vegetarians averaging **30 g/day** of protein and nonvegetarians averaging **100 g/day** showed no differences in kidney function (<a href="?chapter=82#p1274">p1274</a>). Protein restriction helps reduce uremic symptoms in established kidney disease, but no evidence supports it to prevent normal renal aging (<a href="?chapter=82#p1274">p1274</a>) *(current practice, KDIGO CKD guideline, 2024 [Recommendation 3.3.1.1; Practice Points 3.3.1.1, 3.3.1.5]: suggest maintaining 0.8 g/kg body weight/day in CKD G3–G5, avoid >1.3 g/kg/day in CKD at progression risk, and consider higher protein and calorie targets in older adults with frailty or sarcopenia)*.
-- **Lipids:** High-fat or lipogenic diets accelerate glomerular injury in animal models and lipid-lowering agents attenuate it; patients with established kidney disease (with or without diabetes) lose function faster when hyperlipidemic, making a low-fat diet and lipid control reasonable in declining renal function (<a href="?chapter=82#p1274">p1274</a>).
-- **Hyperfiltration:** Hyperfiltration is a proposed injury mechanism—not an established feature of normal aging—in which nephron loss triggers intraglomerular hypertension and compensatory glomerular hypertrophy, supported mainly by remnant-kidney animal models (<a href="?chapter=82#p1274">p1274</a>). Crucially, **human living kidney donors followed for more than 20 years have not shown accelerated renal decline** despite compensatory hypertrophy of the remaining kidney (<a href="?chapter=82#p1274">p1274</a>). Because protein meals acutely raise renal blood flow and GFR in animals and humans, heavy animal-protein intake could theoretically cause sustained hyperperfusion (<a href="?chapter=82#p1274">pp1274–1275</a>).
-- **ACE inhibition:** Angiotensin II maintains glomerular filtration pressure by constricting the efferent arteriole; ACE inhibitors lower intraglomerular pressure by blocking that constriction and dramatically reduced age-related glomerulosclerosis in Munich-Wistar rats, though at doses that also lowered systolic blood pressure (SBP) (<a href="?chapter=82#p1275">p1275</a>). ACE inhibitors clearly slow progression when underlying kidney disease is present, but whether they modify normal age-related decline remains unproven (<a href="?chapter=82#p1275">p1275</a>).
+Hypertension and diabetes are by far the commonest diseases accelerating glomerulosclerosis. In rodents, **restricting intake to two-thirds of ad libitum calories abolishes kidney aging**. Lifespan also rises by one-third. By contrast, isocaloric protein restriction and vitamin E offer little or disappointing protection.
 
-*Hazzard 8e <a href="?chapter=82#p1271">pp1271–1275</a>, <a href="?chapter=82#book-figure-82-2">Figure 82-2</a> · Tested: <a href="?chapter=bank&amp;q=mcq-9d2304f27d614fa4907fbfd2">September 2024 Q44</a> · <a href="?chapter=bank&amp;q=mcq-03e515ea1394f1b7d0176064">June 2023 Q16</a> · <a href="?chapter=bank&amp;q=mcq-ed04f987b65bb44e392ebaeb">2020 Q91</a>.*
+One human study followed adults up to age 80. Vegetarians eating 30 g/day of protein matched nonvegetarians eating 100 g/day in kidney function. Protein restriction eases uremia in established CKD, not normal aging. Lipid control is reasonable when kidney function declines.
+
+**Hyperfiltration** (intraglomerular pressure injury) remains an injury hypothesis rather than normal aging. Living kidney donors followed over 20 years showed no accelerated decline despite compensatory hypertrophy. ACE inhibitors slow established CKD by dilating the efferent arteriole, though benefit in normal aging is unproven.
+
+> Current practice (not the book): Suggest 0.8 g/kg/day protein in stage 3–5 CKD and avoid >1.3 g/kg/day. Consider higher protein and calorie targets in older adults with frailty or sarcopenia.
+
+<p class="section-sources">Sources: <a href="?chapter=82#p1271">Hazzard pp. 1271–1275</a>; <a href="?chapter=82#book-figure-82-2">Figure 82-2</a>; KDIGO 2024 CKD guideline.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9d2304f27d614fa4907fbfd2,mcq-03e515ea1394f1b7d0176064,mcq-ed04f987b65bb44e392ebaeb">Asked 3x · 2024, 2023, 2020</a></p>
 
 ## Consequences of impaired kidney function, kidney protection, and transplantation
 
 ### Prognosis and preserving residual kidney function
 
-Patients with significantly diminished kidney function should be managed aggressively regardless of age (<a href="?chapter=82#p1275">p1275</a>). Reaching dialysis carries a mortality rate **four to five times** that of age-matched controls and **10 times** the risk of a cardiovascular event, with sharply shortened life expectancy compared with the general population (<a href="?chapter=82#book-table-82-3">Table 82-3</a>, <a href="?chapter=82#p1275">p1275</a>); dialysis is costly, and transplantation requires lifelong toxic immunosuppression (<a href="?chapter=82#p1275">p1275</a>). Preserving residual kidney function confers a vastly superior prognosis through four pillars (<a href="?chapter=82#p1275">pp1275–1276</a>):
+Manage significantly reduced kidney function aggressively regardless of age. Reaching dialysis carries **four to five times** the mortality of age-matched controls. It also brings 10 times the cardiovascular event risk and sharply reduces life expectancy.
 
-- **Blood pressure and RAAS blockade:** Lower blood pressure aggressively to a **systolic blood pressure goal of less than 120 mm Hg**, using a regimen that includes an **ACE inhibitor or ARB**, particularly when albuminuria is present—remembering that neither class offers significant renal protection without good blood pressure control (<a href="?chapter=82#p1275">p1275</a>). *(Current practice, KDIGO CKD guideline, 2024 [Recommendations 3.4.1, 3.6.1–3.6.4; Practice Point 3.4.1]: suggest systolic blood pressure <120 mm Hg when tolerated using standardized office measurement, with less intensive lowering in frailty, high fall or fracture risk, very limited life expectancy, or symptomatic postural hypotension; recommend an ACE inhibitor or ARB for CKD with A3 albuminuria without diabetes and A2–A3 with diabetes, suggest one for A2 without diabetes, and recommend against combining an ACE inhibitor, an ARB, and a direct renin inhibitor [DRI].)*
-- **Sodium–glucose cotransporter-2 (SGLT2) inhibitors, lipids, glucose, and weight:** Aggressively manage lipids, blood glucose, and other accelerators of decline, and encourage weight loss in overweight patients. Hazzard highlights that **SGLT2 inhibitors** reduce kidney disease progression in diabetic kidney disease among patients already taking ACE inhibitors and lower cardiovascular disease incidence (<a href="?chapter=82#p1275">p1275</a>). *(Current practice, KDIGO CKD guideline, 2024 [Recommendations 3.7.1–3.7.3, 3.8.1; Practice Point 3.7.1]: SGLT2 inhibitors are recommended for type 2 diabetes with CKD and eGFR ≥20 mL/min/1.73 m², and for any adult with CKD and eGFR ≥20 plus urine ACR ≥200 mg/g [20 mg/mmol] or heart failure irrespective of albuminuria, and suggested at eGFR 20–45 with ACR <200 mg/g; once started, continue even if eGFR falls below 20 until intolerance or kidney replacement therapy begins. A nonsteroidal mineralocorticoid receptor antagonist [MRA], finerenone, is suggested for type 2 diabetes with eGFR >25, normal potassium, and ACR >30 mg/g despite maximum tolerated RAAS blockade.)*
-- **Nephrotoxins, drug dosing, and imaging contrast:** Avoid potential nephrotoxins—including aminoglycoside antibiotics, NSAIDs, and unnecessary radiocontrast dyes—and adjust both dose and interval of renally cleared drugs (<a href="?chapter=82#p1275">pp1275–1276</a>) *(current practice, American College of Radiology and National Kidney Foundation consensus, 2020: IV normal saline prophylaxis is indicated for IV iodinated contrast in AKI or eGFR <30 mL/min/1.73 m² not on dialysis, and may be considered at 30–44 in individual high-risk settings)*.
-- **Individualized GFR assessment:** Hazzard concludes that every older adult should have GFR estimated so impaired function can be treated early and medications and contrast adjusted as CKD progresses (<a href="?chapter=82#p1276">p1276</a>) *(current practice, KDIGO CKD guideline, 2024: universal age-agnostic CKD screening is debated, so tailor detection to the patient's goals of care)*.
+![Table 82-3: Life expectancies by age group for dialysis patients versus the general population (p. 1275)](hazzard8e_ch82_table-82-3_p1275.webp)
+
+Preserving residual kidney function confers a vastly better prognosis. Four core pillars guide long-term renal protection:
+
+| Pillar | Hazzard target | Clinical key |
+| --- | --- | --- |
+| Blood pressure and RAAS | Systolic blood pressure (SBP) <120 mm Hg with ACE inhibitor or ARB | Neither drug protects well without controlled pressure |
+| Metabolic and SGLT2 care | Sodium–glucose cotransporter-2 (SGLT2) inhibitors, lipids, glucose, weight | Slows diabetic CKD already on an ACE inhibitor |
+| Nephrotoxin avoidance | Avoid aminoglycosides, NSAIDs, unnecessary contrast | Adjust dose and interval of renally cleared drugs |
+| GFR assessment | Estimate GFR in every older adult | Guides early therapy, drug dosing, and contrast use |
+
+> Current practice (not the book): Target SBP <120 mm Hg only when tolerated, relaxing in frailty, fall risk, limited life expectancy, or orthostasis. Use an ACE inhibitor or ARB for albuminuria without dual RAAS or direct renin blockade.
+
+> Current practice (not the book): Give SGLT2 inhibitors at eGFR ≥20 for type 2 diabetes, heart failure, or ACR ≥200 mg/g. Continue below 20. Consider finerenone in diabetes with eGFR >25, normal potassium, and ACR >30 mg/g.
+
+> Current practice (not the book): Universal age-agnostic CKD screening remains debated, so tailor eGFR testing to goals of care. Give IV normal saline before iodinated contrast only for AKI or eGFR <30 (consider 30–44 if high risk).
 
 ### Kidney donation and transplantation in older adults
 
-Kidneys from older donors have a shorter life expectancy in recipients than kidneys from younger donors, yet the widening mismatch between organ demand and supply has expanded use of organs from older living donors while use of kidneys from older deceased donors has remained relatively limited (<a href="?chapter=82#p1275">p1275</a>). Reluctance to accept older deceased-donor organs reflects concern that age-related structural changes are accentuated by peri-donation and peri-transplant ischemia–reperfusion injury and subsequent immune and nonimmune stresses in the recipient—accelerating structural damage, early graft loss, or recipient death—as well as institutional concern over poor-outcome penalties (<a href="?chapter=82#p1275">p1275</a>). Nevertheless, studies show that **recipients of older-donor kidneys still do better on average than patients who remain on dialysis** (<a href="?chapter=82#p1275">p1275</a>).
+Kidneys from older donors have shorter longevity in recipients. Widening organ shortages have expanded older living-donor use, while older deceased-donor use stays more limited. Hesitation over older deceased kidneys reflects three main concerns:
 
-Older adults account for a growing share of transplant waitlists—driven by a rising burden of kidney disease, greater willingness of transplant centers to list older candidates, and lower waitlist mortality—and many programs routinely offer transplantation to otherwise healthy adults in their late sixties and early seventies (<a href="?chapter=82#p1275">pp1275–1276</a>) *(current practice, Harrison 22e, pp. 2405–2406: most centers set no official upper age limit for transplantation, the survival advantage over chronic dialysis emerges within days to months even after adjusting for age, diabetes, and cardiovascular risk, and absolute contraindications include chronic illness limiting predicted survival to less than 2 years)*.
+- Ischemia–reperfusion injury
+- Post-transplant immune stress
+- Poor-outcome penalties
 
-*Hazzard 8e <a href="?chapter=82#p1275">pp1275–1276</a>, <a href="?chapter=82#book-table-82-3">Table 82-3</a>.*
+Crucially, **recipients of older-donor kidneys still fare better on average than patients remaining on dialysis**. Older adults form a growing share of transplant waitlists due to three trends:
+
+- Rising CKD burden
+- Broader listing
+- Lower waitlist mortality
+
+Many transplant centers routinely offer transplantation to otherwise healthy older candidates. This commonly includes patients in their late sixties and early seventies.
+
+> Current practice (not the book): Most centers set no upper age limit for kidney transplantation. Survival benefits over chronic dialysis emerge within months. Chronic illness limiting predicted survival below 2 years is an absolute contraindication.
+
+<p class="section-sources">Sources: <a href="?chapter=82#p1275">Hazzard pp. 1275–1276</a>; <a href="?chapter=82#book-table-82-3">Table 82-3</a>; KDIGO 2024 CKD guideline; Harrison 22e, pp. 2405–2406; Davenport et al., Radiology 2020.</p>
+
+## Book quirks
+
+- Table 82-1 prints stage 1 chronic kidney disease as glomerular filtration rate >90 rather than ≥90 mL/min/1.73 m², leaving exactly 90 uncovered (p. 1269).
+- The tubule anatomy text misspells distal convoluted tubule diverticula as 'diverticuli' (p. 1272).
 
 ## Key numbers
 
-**Structure and blood flow**
+### What the exam asked
 
-- Human kidney mass and size decline after the **fourth decade** (peak placed in the **fourth decade** on <a href="?chapter=82#p1267">p1267</a> and **third decade** on <a href="?chapter=82#p1271">p1271</a>), mainly in the **cortex** with relative sparing of the **medulla**, whereas rat kidney weight rises throughout life (<a href="?chapter=82#p1267">p1267</a>, <a href="?chapter=82#p1271">p1271</a>). *Asked September 2024, 2020.*
-- The young healthy kidney has roughly **1 million nephrons** with no postnatal nephrogenesis; nephron number falls from about the **fourth decade**, driven by loss of postmitotic podocytes (<a href="?chapter=82#p1271">pp1271–1272</a>).
-- Aging glomeruli show **glomerular basement membrane thickening**, benign mesangial expansion, and focal glomerulosclerosis; **by age 50**, all autopsy subjects without known renal disease had some sclerosis (<a href="?chapter=82#p1268">p1268</a>, <a href="?chapter=82#p1272">p1272</a>). *Asked June 2023.*
-- Average renal blood flow falls about **10% per decade**, from **600 to 300 mL/min/1.73 m²** by the **ninth decade**, with rising resistance in **both afferent and efferent arterioles** independent of cardiac output or renal mass (<a href="?chapter=82#p1268">p1268</a>). *Asked 2020.*
-- **One-fifth** of the circulating blood volume passes through the kidneys each minute, making them highly susceptible to embolization in widespread vascular disease (<a href="?chapter=82#p1273">p1273</a>).
-- **Hyperfiltration** is an injury hypothesis rather than normal aging: living kidney donors followed for **more than 20 years** showed no accelerated renal decline despite compensatory hypertrophy (<a href="?chapter=82#p1274">p1274</a>). *Asked June 2023.*
-- **APOL1** variants (recent African ancestry) explain much of the excess nondiabetic kidney disease risk; in Hazzard's cohort data, an African-American patient with hypertension, diabetes, or lupus who has a first-degree relative on kidney replacement therapy has a **ninefold** higher risk of kidney disease compared with another African-American patient with the same disease burden and no family history (<a href="?chapter=82#p1273">p1273</a>).
-- Rodents fed **two-thirds** of ad libitum calories avoid kidney aging and live **one-third** longer; in one human study up to age **80**, healthy vegetarians eating **30 g/day** of protein and nonvegetarians eating **100 g/day** showed no differences in kidney function (<a href="?chapter=82#p1273">pp1273–1274</a>).
+- **2025:** Creatinine stays constant as muscle falls with GFR. A 0.8 to 1.1 mg/dL (71 to 97 µmol/L) rise shows true loss. An eGFR of 51 mL/min/1.73 m² is stage 3A (45–59), not stage 2 (60–89).
+- **2024:** Aging shrinks kidney volume, mostly cortical while sparing the medulla. Proteinuria and rising creatinine are pathological.
+- **2024:** Severe thrombocytosis causes spurious hyperkalemia in a well patient. Check plasma potassium next.
+- **2024, 2023:** Diuretic hypokalemia (<3.5 mmol/L) causes weakness, ileus, and polyuria (loop diuretics). ECG shows flat T waves, ST depression, and U waves (thiazides).
+- **2023:** Aging brings GBM thickening, mesangial expansion, and glomerulosclerosis (all autopsies by age 50). Hyperfiltration is an injury hypothesis (donors >20 years stable). Fractional potassium excretion shows a blunted rise.
+- **2022:** Two-thirds lose ~10% GFR per decade after the fourth decade; ~30% stay stable. Sustained proteinuria (≥150 mg/24 h) is pathological.
+- **2020:** Rising afferent and efferent arteriolar resistance lowers RBF ~10% per decade. By the ninth decade, RBF drops from 600 to 300 mL/min/1.73 m².
+- **2020:** Creatinine and clearance follow a hyperbolic curve. A small early rise (0.8 to 1.5 mg/dL) causes the largest filtration loss.
 
-**GFR, creatinine and measurement**
+### Must-know thresholds and rules
 
-- Most people lose about **10% of GFR and 10% of renal plasma flow per decade after the fourth decade**, about **30%** show no measurable decline, and **5% to 10%** show accelerated loss without identifiable comorbidity (<a href="?chapter=82#p1268">p1268</a>, <a href="?chapter=82#p1273">p1273</a>). *Asked June 2022.*
-- **Serum creatinine should remain relatively constant** with normal aging because muscle mass and creatinine production fall alongside GFR; any rise represents true filtration loss (<a href="?chapter=82#p1268">p1268</a>). *Asked June 2025, September 2024.*
-- Creatinine and clearance follow a **hyperbolic curve, not a straight line**: clearance drops most steeply at low creatinine values, so a small early rise marks the largest filtration loss (<a href="?chapter=82#p1268">p1268</a>). *Asked 2020.*
-- Cockcroft–Gault: **[(140 − age) × weight in kg] / [72 × serum creatinine in mg/dL]**, × **0.85** for women (µmol/L ÷ 88.4 = mg/dL; gives mL/min, not per 1.73 m²); curves use a **70-kg man** aged **35, 65, and 85** (<a href="?chapter=82#p1268">p1268</a>).
-- Original **MDRD** (1999) was derived from volunteers aged **18 to 70** and never validated in very old or frail adults (<a href="?chapter=82#p1268">p1268</a>).
-- **Iothalamate clearance** is the gold standard but impractical; Hazzard favors **24-hour urine** creatinine clearance in very old/frail adults despite overestimation from proximal tubular secretion, notes **CKD-EPI** (**2009**) improves on MDRD, and notes **cystatin C** avoids low creatinine production (<a href="?chapter=82#p1269">p1269</a>) *(current practice, KDIGO 2024 & Harrison 22e p. 2387: race-free 2021 CKD-EPI; use combined eGFRcr-cys when creatinine is unreliable such as sarcopenia/frailty; timed urine collections are cumbersome and unreliable)*.
+Young kidneys hold ~1 million nephrons with no postnatal nephrogenesis. Cortical mass falls after the fourth decade while arteriovenous shunts preserve medullary flow. One-fifth of cardiac output traverses the kidneys each minute. Suspect emboli with vascular disease and rapid decline.
 
-**CKD staging and kidney protection**
+Most adults lose ~10% of GFR and renal plasma flow per decade. About 30% stay unchanged, and 5%–10% have accelerated loss. Living donors followed >20 years avoid accelerated decline.
 
-- CKD requires kidney damage or reduced function for **3 or more months**; GFR stages (mL/min/1.73 m²): stage **1** **90 or more** *(printed `> 90` [sic])*, stage **2** **60 to 89**, stage **3A** **45 to 59**, stage **3B** **30 to 44**, stage **4** **15 to 29**, stage **5** **less than 15** or dialysis, with nephrology referral at **stage 4** (<a href="?chapter=82#p1269">p1269</a>) *(current practice, KDIGO 2024: add albuminuria A1 <30, A2 30–300, A3 >300 mg/g [<3, 3–30, >30 mg/mmol]; G1/G2 require damage for CKD)*. *Asked June 2025.*
-- **Proteinuria is not normal human aging**: sustained proteinuria is pathological and requires work-up (<a href="?chapter=82#p1269">p1269</a>) *(Harrison 22e p. 2414: transient proteinuria <1 g/24 h and orthostatic proteinuria are benign)*. *Asked September 2024, June 2023, June 2022, 2020.*
-- Reaching dialysis carries **four to five times** the mortality of age-matched controls and **10 times** the cardiovascular event risk (<a href="?chapter=82#p1275">p1275</a>).
-- Kidney protection targets **systolic blood pressure less than 120 mm Hg** with an ACE inhibitor or ARB (especially with albuminuria), plus aggressive lipid/glucose/weight control and **SGLT2 inhibitors** in diabetic kidney disease (<a href="?chapter=82#p1275">p1275</a>) *(current practice, KDIGO 2024: <120 mm Hg when tolerated, less intensive in frailty/falls/postural hypotension; SGLT2 inhibitor for type 2 diabetes with CKD and eGFR ≥20 and for CKD with eGFR ≥20 plus ACR ≥200 mg/g or heart failure, continued below 20; finerenone for type 2 diabetes with eGFR >25, normal potassium, and persistent ACR >30 mg/g despite maximum tolerated RAAS blockade; protein 0.8 g/kg/day in G3–G5 but higher targets in frailty/sarcopenia; American College of Radiology / NKF 2020 saline prophylaxis for IV contrast at AKI or eGFR <30)*.
+### Equations, genetics, and diet
 
-**Potassium handling and hypokalemia**
+Cockcroft–Gault equals [(140 − age) × weight in kg] ÷ [72 × creatinine in mg/dL]. Multiply by 0.85 for women, and divide µmol/L by 88.4. At creatinine 1.0 mg/dL, a 70-kg man has ~102 mL/min at age 35. Clearance falls to 73 at 65 and 53 at 85.
 
-- As GFR falls, **fractional potassium excretion rises less** than in young adults (blunted compensatory rise from lower aldosterone or aldosterone resistance, not a fall) (<a href="?chapter=82#p1270">p1270</a>). *Asked June 2023.*
-- **Hypokalemia** is serum potassium **less than 3.5 mEq/L (3.5 mmol/L)**: up to **5%** in older adults on potassium-altering drugs or low-potassium diets and **21%** in hospitalized patients (<a href="?chapter=82#p1270">p1270</a>) *(Harrison 22e p. 354: up to 20% of inpatients)*.
-- Key manifestations: **proximal muscle weakness, intestinal ileus, cardiac arrhythmias, polyuria, and fatigue** (<a href="?chapter=82#p1270">p1270</a>); ECG *(Harrison 22e pp. 356, 1874–1875, not in Hazzard)* shows **broad flat T waves, ST depression, prominent U waves, and QT/QU prolongation**, most marked below 2.7 mmol/L (mimicked by amiodarone). *Asked September 2024, June 2023 Basic.*
-- Isolated urine potassium **greater than 40 mEq/L (40 mmol/L)** suggests excessive renal potassium loss (<a href="?chapter=82#p1270">p1270</a>).
-- Replace **orally** when safe; give IV potassium for severe hypokalemia or arrhythmias in small increments of **10 or 20 mEq (10 or 20 mmol)** with frequent checks, and avoid dextrose-containing IV fluids in severe hypokalemia (refeeding, aggressive insulin, or bicarbonate can precipitate sharp drops) (<a href="?chapter=82#p1270">p1270</a>).
+**Apolipoprotein L1 (APOL1)** variants drive nondiabetic risk in recent African ancestry. Hypertension, diabetes, or lupus plus a first-degree relative on KRT carries ninefold risk. Rodent caloric restriction (two-thirds intake) abolishes aging (+one-third lifespan). Vegetarians (30 g/day protein) and nonvegetarians (100 g/day) matched to age 80.
 
-**Hyperkalemia**
+| Domain | Hazzard rule | Current practice |
+| --- | --- | --- |
+| eGFR & diet | Cockcroft–Gault, MDRD (18–70), CKD-EPI (2009), cystatin C | Race-free 2021 CKD-EPI, eGFRcr-cys in sarcopenia, 0.8 g/kg/day protein in G3–G5 |
+| CKD stages (≥3 mo) | 1: ≥90, 2: 60–89, 3A: 45–59, 3B: 30–44, 4: 15–29, 5: <15 | Spot ACR: A1 <30, A2 30–300, A3 >300 mg/g |
+| Referral | Stage 4 (15–29 mL/min/1.73 m²) | eGFR <30, ACR >700 mg/g, 5-year risk >3%–5% |
+| Dialysis & graft | Dialysis: 4–5× mortality, 10× cardiovascular risk | Older-donor graft beats dialysis, avoid if survival <2 years |
+| Blood pressure | SBP <120 mm Hg with ACE inhibitor or ARB | Target <120 when tolerated, relax in frailty/falls |
+| Renal drugs | SGLT2 inhibitor in diabetic CKD | SGLT2 if eGFR ≥20, finerenone if eGFR >25 & ACR >30 |
+| IV contrast | Avoid nephrotoxins and unnecessary contrast | IV saline only if AKI or eGFR <30 |
 
-- Hazzard accepts **greater than 5.3 mEq/L (5.3 mmol/L)** while noting lab definitions vary; occurs in up to **10%** of hospitalized patients (<a href="?chapter=82#p1271">p1271</a>) *(current practice, Harrison 22e p. 358 & UKKA July 2026: ≥5.5 mmol/L; mild 5.5–5.9, moderate 6.0–6.4, severe ≥6.5 mmol/L)*.
-- **Spurious hyperkalemia** stems from hemolysis, severe thrombocytosis, severe leukocytosis, or red-cell disorders → check **plasma potassium** (<a href="?chapter=82#p1271">p1271</a>). *Asked May 2024.*
-- **Type IV renal tubular acidosis** reduces potassium excretion even with relatively normal GFR; high-risk combinations include **TMP-SMX + spironolactone**, dual RAAS blockade, NSAIDs, and type 2 diabetes; consider **adrenal insufficiency** in unexpected episodic hyperkalemia (<a href="?chapter=82#p1270">pp1270–1271</a>). *Asked June 2025 Basic, September 2024 Basic.*
-- A **normal ECG does not rule out** dangerous hyperkalemia; classic progression is seldom seen (<a href="?chapter=82#p1271">p1271</a>).
-- Acute severe hyperkalemia: **IV calcium gluconate** protects myocardium immediately/transiently without lowering potassium; **IV insulin** acts fastest (**within 15 minutes**, shorter than inhaled β-agonists; Hazzard adds IV bicarbonate if acidotic); remove via **loop-diuretic diuresis**, **exchange resins**, or **dialysis** (<a href="?chapter=82#p1271">p1271</a>) *(current practice, Harrison 22e p. 361 & UKKA July 2026: IV bicarbonate has no acute role; prefer patiromer or SZC over SPS [intestinal necrosis risk] and avoid routine calcium resonium; UKKA SZC emergencies ≥6.5 and persistent ≥5.5 mmol/L in CKD stage 3b–5 or heart failure on a suboptimal RAAS inhibitor; monitor glucose after IV insulin)*. *Asked September 2024 Basic.*
+| Potassium | Hazzard rule | Current practice |
+| --- | --- | --- |
+| Hypokalemia | <3.5 mEq/L (≤5% older adults, 21% inpatients), urine K >40 | Oral safest, IV 10–20 mEq in saline, avoid dextrose, ECG <2.7 |
+| Hyperkalemia | >5.3 mEq/L (≤10% inpatients), normal ECG unreliable | ≥5.5 mmol/L (5.5–5.9 mild, 6.0–6.4 moderate, ≥6.5 severe) |
+| Stabilize heart | IV calcium gluconate (immediate, no potassium drop) | 10 mL of 10% over 2–3 min, caution with digoxin |
+| Shift potassium | IV insulin (<15 min), beta-agonist, bicarbonate if acidotic | Insulin 10 U + 25 g glucose, avoid acute IV bicarbonate |
+| Remove potassium | Loop diuretics, SPS, dialysis | Prefer SZC (≥6.5 acute, ≥5.5 CKD 3b–5) or patiromer (≥6.0) |
+
+<p class="section-sources">Sources: <a href="?chapter=82#p1267">Hazzard pp. 1267–1276</a>; <a href="?chapter=82#book-figure-82-1">Figures 82-1</a> and <a href="?chapter=82#book-figure-82-2">82-2</a>; <a href="?chapter=82#book-table-82-1">Tables 82-1</a>, <a href="?chapter=82#book-table-82-2">82-2</a>, and <a href="?chapter=82#book-table-82-3">82-3</a>; KDIGO 2024 CKD guideline; Harrison 22e; UK Kidney Association 2026; Davenport et al., Radiology 2020.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-379839aaebec0e3a1494bbd7,mcq-a1aa8dc766d2c3afb2e30713,mcq-9d2304f27d614fa4907fbfd2,mcq-f7f1da57f641c281b8dd1d40,mcq-8af38ea7cc6ef7cd16c20dde,mcq-03e515ea1394f1b7d0176064,mcq-644ec3dbed6cc9d59591d245,mcq-ed04f987b65bb44e392ebaeb,mcq-3000a3b52a1c7be7af13bd6b">Asked 9x · 2025, 2024, 2023, 2022, 2020</a></p>
 
 ## Test yourself
 
@@ -241,91 +389,91 @@ Past-exam questions linked to this chapter (9):
 
 <details class="study-self-check" data-check-key="82s:recall-1"><summary>How do human kidneys differ from rat kidneys in mass changes with age, and which anatomic region loses the most volume?</summary>
 
-In humans, kidney mass and size decline after the <strong>fourth decade</strong> (peaking in the third to fourth decade), whereas rat kidney weight increases throughout life (<a href="?chapter=82#p1267">p1267</a>, <a href="?chapter=82#p1271">p1271</a>). Most of the loss in human weight and volume occurs in the <strong>cortex</strong>, with relative sparing of the <strong>medulla</strong> (<a href="?chapter=82#p1271">p1271</a>).
+<strong>Human kidneys lose cortical mass after the fourth decade; rat kidneys grow lifelong</strong>, because volume loss relatively spares the medulla. (<a href="?chapter=82#p1267">p1267</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="82s:recall-2"><summary>How do renal blood flow, arteriolar resistance, and GFR change across the older population with normal aging?</summary>
 
-Average renal blood flow falls about <strong>10% per decade</strong>, from <strong>600 to 300 mL/min/1.73 m²</strong> by the <strong>ninth decade</strong>, with rising resistance in <strong>both afferent and efferent arterioles</strong> independent of cardiac output or renal mass (<a href="?chapter=82#p1268">p1268</a>). About <strong>30%</strong> of people show no measurable GFR decline, the bulk lose about <strong>10% of GFR and 10% of renal plasma flow per decade after the fourth decade</strong>, and <strong>5% to 10%</strong> have accelerated loss without identifiable comorbidity (<a href="?chapter=82#p1268">p1268</a>, <a href="?chapter=82#p1273">p1273</a>).
+<strong>RBF (600→300 mL/min/1.73 m²) and GFR fall ~10%/decade with rising afferent-efferent resistance</strong>; 30% stay stable and 5–10% decline faster without comorbidity. (<a href="?chapter=82#p1268">p1268</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="82s:recall-3"><summary>Why should serum creatinine remain constant with normal aging, and what does the shape of the creatinine–clearance curve imply clinically?</summary>
 
-Because muscle mass and creatinine production fall steadily alongside GFR, <strong>serum creatinine should stay relatively constant</strong>; any rise signals a true fall in filtration beyond normal aging, and even an upper-normal value warrants renal drug dosing (<a href="?chapter=82#p1268">p1268</a>). Creatinine and clearance follow a <strong>hyperbolic curve</strong> that is steepest at low creatinine values, so a small early rise (such as 0.8 to 1.5 mg/dL) marks a far larger loss of clearance than a larger jump at high creatinine values (<a href="?chapter=82#p1268">p1268</a>).
+<strong>Creatinine stays stable because muscle loss matches falling GFR</strong>; its steep hyperbolic curve means small early rises (0.8→1.5 mg/dL) signal large clearance drops. (<a href="?chapter=82#p1268">p1268</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="82s:recall-4"><summary>What is the main geriatric limitation of the original MDRD formula, and how does current guidance estimate GFR in frail or sarcopenic older adults?</summary>
 
-The original 1999 MDRD formula was derived from community-dwelling volunteers aged <strong>18 to 70</strong> and was <strong>never validated in very old or frail populations</strong>, showing significant discrepancies at advanced age and weight extremes (<a href="?chapter=82#p1268">pp1268–1269</a>). Current practice (KDIGO 2024): laboratories use race-free equations (2021 CKD-EPI), and when creatinine-based eGFR is less accurate (as in frailty or sarcopenia) and affects a decision like drug dosing, use <strong>combined creatinine–cystatin C eGFR (eGFRcr-cys)</strong>—or measured GFR when greater accuracy will change treatment.
+<strong>Original MDRD (ages 18–70) excluded frail older adults; use eGFRcr-cys</strong> or measured GFR in sarcopenia because creatinine-only eGFR is inaccurate for dosing. (<a href="?chapter=82#p1268">pp1268–1269</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="82s:recall-5"><summary>What are the book&#x27;s CKD duration requirement and stage subdivisions for moderately reduced GFR?</summary>
 
-Kidney damage or reduced function for at least <strong>3 months</strong>. Stage 3 spans <strong>30–59 mL/min/1.73 m²</strong>: <strong>3A is 45–59</strong> and <strong>3B is 30–44</strong> (<a href="?chapter=82#p1269">p1269</a>).
+<strong>CKD requires ≥3 months; stage 3A is 45–59 and 3B is 30–44</strong> (total 30–59 mL/min/1.73 m²), separating chronic kidney damage from acute injury. (<a href="?chapter=82#p1269">p1269</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="82s:recall-6"><summary>Why does measured creatinine clearance overestimate GFR, and what marker avoids reduced creatinine production?</summary>
 
-Some urinary creatinine is actively secreted by <strong>proximal tubules</strong> rather than filtered. <strong>Cystatin C</strong> avoids the age-related decline in creatinine production (<a href="?chapter=82#p1269">p1269</a>).
+<strong>Proximal tubules actively secrete creatinine; cystatin C avoids falling production</strong> because it does not depend on muscle mass, preventing GFR overestimation. (<a href="?chapter=82#p1269">p1269</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="82s:recall-7"><summary>Is proteinuria a normal feature of human kidney aging, when should a patient be referred to nephrology, and what benign exceptions exist?</summary>
 
-<strong>No</strong>—despite falling GFR, sustained proteinuria is <strong>not</strong> normal human aging (unlike in aging rats) and requires a full work-up (<a href="?chapter=82#p1269">p1269</a>); Harrison 22e (p. 2414) notes that nonsustained functional/transient proteinuria (&lt;1 g/24 h with fever, exercise, obesity, sleep apnea, stress, or heart failure) and orthostatic proteinuria are benign. Hazzard cites NKF guidelines recommending <strong>nephrology referral at stage 4 CKD</strong> (GFR 15–29 mL/min/1.73 m²) to manage acidosis, phosphorus retention, and anemia and begin kidney replacement discussions (<a href="?chapter=82#p1269">p1269</a>).
+<strong>No; refer at stage 4 CKD (15–29 mL/min/1.73 m²); transient (<1 g/24 h) or orthostatic is benign</strong>; sustained proteinuria warrants workup and dialysis planning. (<a href="?chapter=82#p1269">p1269</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="82s:recall-8"><summary>What tubular changes predispose older adults to acute kidney injury and electrolyte challenges, and how does fractional potassium excretion change as GFR falls?</summary>
 
-Functional MRI shows reduced ability to modulate <strong>renal medullary oxygenation</strong>, increasing sensitivity to <strong>acute ischemic renal failure</strong>; urine-concentrating and urine-acidifying capacities are impaired, nephrotoxin sensitivity rises, and glucose/amino acid transport declines in parallel with GFR from nephron loss (<a href="?chapter=82#p1269">pp1269–1270</a>). As GFR falls, <strong>fractional potassium excretion still rises, but less than in young adults</strong> (a blunted compensatory rise from lower aldosterone or aldosterone resistance, not a fall) (<a href="?chapter=82#p1270">p1270</a>).
+<strong>Impaired medullary oxygenation, concentration, and acidification occur; fractional potassium excretion rises less</strong>, because nephron loss and reduced aldosterone response blunt ischemic and electrolyte compensation. (<a href="?chapter=82#p1269">pp1269–1270</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="82s:recall-9"><summary>What defines hypokalemia, what clinical and ECG findings does it produce, and what spot urine potassium suggests renal wasting?</summary>
 
-Hypokalemia is serum potassium <strong>less than 3.5 mEq/L (3.5 mmol/L)</strong> (up to <strong>5%</strong> of older adults on contributing drugs/diet; <strong>21%</strong> of inpatients). It causes <strong>proximal muscle weakness, intestinal ileus, cardiac arrhythmias, polyuria, and fatigue</strong>, often with hypomagnesemia (which must be repleted for potassium to correct), and an isolated urine potassium <strong>greater than 40 mEq/L (40 mmol/L)</strong> suggests renal wasting (<a href="?chapter=82#p1270">p1270</a>). Harrison 22e (pp. 356, 1874–1875) adds ECG findings: <strong>broad flat T waves, ST depression, prominent U waves, and QT/QU prolongation</strong> (most marked below 2.7 mmol/L).
+<strong>K <3.5 mEq/L; weakness, ileus, arrhythmias, flat T, ST depression, U waves, urine K >40 mEq/L</strong>; replete magnesium because hypomagnesemia prevents correction. (<a href="?chapter=82#p1270">p1270</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="82s:recall-10"><summary>Which therapies can abruptly drop potassium in severely malnourished patients, why avoid dextrose IV fluids in severe hypokalemia, and what is the safest replacement approach?</summary>
 
-<strong>Refeeding, aggressive insulin therapy, and aggressive bicarbonate replacement</strong> can precipitate catastrophic falls in serum potassium when malnutrition hides a large deficit; initiate replacement immediately when anticipated and avoid <strong>dextrose-containing IV fluids</strong> in severe hypokalemia (dextrose stimulates insulin release and worsens hypokalemia) (<a href="?chapter=82#p1270">p1270</a>; Harrison 22e, p. 357). <strong>Oral replacement</strong> is safest; when IV potassium is required for severe hypokalemia or arrhythmias, give small doses of <strong>10 or 20 mEq (10 or 20 mmol)</strong> at a time with frequent rechecks (<a href="?chapter=82#p1270">p1270</a>).
+<strong>Refeeding, insulin, and bicarbonate drop potassium; avoid dextrose; oral is safest</strong> (or 10–20 mEq IV with rechecks), as dextrose stimulates insulin-driven cellular K shift. (<a href="?chapter=82#p1270">p1270</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="82s:recall-11"><summary>What causes spurious hyperkalemia, why is a normal ECG unreliable in hyperkalemia, and which drug combinations and endocrine disorder deserve special attention?</summary>
 
-<strong>Spurious hyperkalemia</strong> results from hemolysis, <strong>severe thrombocytosis</strong>, severe leukocytosis, or red-cell disorders; confirm with a <strong>plasma potassium</strong> (<a href="?chapter=82#p1271">p1271</a>). A <strong>normal ECG never proves hyperkalemia is spurious or benign</strong> because the classic ECG sequence is seldom seen (<a href="?chapter=82#p1271">p1271</a>). High-risk settings include <strong>trimethoprim–sulfamethoxazole plus spironolactone</strong>, dual RAAS blockade, NSAIDs, type 2 diabetes, and type IV RTA; in unexpected episodic hyperkalemia with volume depletion and fatigue, consider <strong>adrenal insufficiency</strong> (<a href="?chapter=82#p1270">pp1270–1271</a>).
+<strong>Hemolysis, thrombocytosis, or leukocytosis causes spurious hyperkalemia; watch TMP-SMX plus spironolactone, dual RAAS, and adrenal insufficiency</strong>; normal ECGs mislead because classic changes rarely appear. (<a href="?chapter=82#p1271">p1271</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="82s:recall-12"><summary>What does calcium accomplish in severe hyperkalemia, and which treatment removes potassium rather than merely shifting it?</summary>
 
-<strong>IV calcium gluconate</strong> stabilizes the myocardial membrane immediately and transiently without lowering potassium. Insulin (fastest, within <strong>15 minutes</strong>), inhaled β-agonists, and (in Hazzard, with metabolic acidosis) bicarbonate shift potassium into cells; <strong>loop-diuretic forced diuresis, exchange resins, and dialysis</strong> remove it (<a href="?chapter=82#p1271">p1271</a>). Current practice (Harrison 22e, p. 361; UKKA July 2026): IV bicarbonate has <strong>no role</strong> in acute treatment, and <strong>patiromer or sodium zirconium cyclosilicate (SZC)</strong> is preferred over sodium polystyrene sulfonate (which risks intestinal necrosis).
+<strong>Calcium stabilizes myocardium transiently without lowering K; loop diuretics, patiromer, SZC, and dialysis remove it</strong>, whereas insulin and β-agonists only shift potassium intracellularly. (<a href="?chapter=82#p1271">p1271</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="82s:recall-13"><summary>What drives age-related glomerulosclerosis microscopically, how do tubules and arterioles adapt, and why are older kidneys prone to emboli?</summary>
 
-As the glomerular tuft enlarges, <strong>postmitotic podocytes</strong> cannot multiply, detach, and expose bare basement membrane that triggers focal segmental then global <strong>glomerulosclerosis</strong> (by <strong>age 50</strong>, <strong>all</strong> examined autopsy subjects without known kidney disease had some evidence of sclerosis; accompanied by <strong>GBM thickening</strong>, while mesangial expansion is benign) (<a href="?chapter=82#p1272">p1272</a>). Remaining nephrons show <strong>proximal convoluted tubule hypertrophy/hyperplasia</strong>, cortical thinning creates <strong>distal convoluted tubule diverticula</strong>, and sclerosed glomeruli form <strong>afferent–efferent arteriovenous shunts</strong> that preserve medullary blood flow (<a href="?chapter=82#p1272">p1272</a>). Because <strong>one-fifth</strong> of cardiac output passes through the kidneys each minute, embolic disease is likely when systemic embolization or widespread vascular disease accompanies rapid renal decline (<a href="?chapter=82#p1273">p1273</a>).
+<strong>Nondividing podocytes detach, causing glomerulosclerosis; tubules hypertrophy with diverticula, shunts preserve medullary flow</strong>, and one-fifth of cardiac output brings high embolic exposure. (<a href="?chapter=82#p1272">p1272</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="82s:recall-14"><summary>What genetic and dietary findings distinguish disease progression from normal renal aging, and what do long-term kidney-donor data show about hyperfiltration?</summary>
 
-<strong>APOL1</strong> variants (recent African ancestry) markedly raise nondiabetic ESKD, FSGS, and HIV-associated nephropathy risk, and in Hazzard's cohort data an African-American patient with hypertension, diabetes, or lupus who has a first-degree relative on kidney replacement therapy carries a <strong>ninefold</strong> higher risk of kidney disease compared with another African-American patient with the same disease burden and no family history (<a href="?chapter=82#p1273">p1273</a>). In rodents, <strong>caloric restriction</strong> (two-thirds calories) abolishes kidney aging far more effectively than protein restriction; in humans up to age 80, vegetarians (<strong>30 g/day</strong> protein) and nonvegetarians (<strong>100 g/day</strong>) had identical kidney function, so protein restriction is for uremic symptoms, not aging prevention (KDIGO 2024: 0.8 g/kg/day in CKD G3–G5, higher in frailty/sarcopenia) (<a href="?chapter=82#p1273">pp1273–1274</a>). Living kidney donors followed <strong>more than 20 years</strong> show <strong>no accelerated renal decline</strong> despite compensatory hypertrophy, challenging hyperfiltration as normal aging (<a href="?chapter=82#p1274">p1274</a>).
+<strong>APOL1 drives progression, protein restriction (0.8 g/kg/day) treats uremia not aging, and donors (>20 years) stay stable</strong>, refuting hyperfiltration-driven kidney aging. (<a href="?chapter=82#p1273">p1273</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="82s:recall-15"><summary>What mortality and cardiovascular risks accompany dialysis, what are the key pillars of kidney protection, and how do older-donor kidneys compare with staying on dialysis?</summary>
 
-Dialysis carries <strong>four to five times</strong> age-matched mortality and <strong>10 times</strong> cardiovascular event risk (<a href="?chapter=82#p1275">p1275</a>). Preserve residual function via <strong>systolic blood pressure &lt;120 mm Hg</strong> (KDIGO 2024: when tolerated; less intensive in frailty, fall risk, or postural hypotension) with an <strong>ACE inhibitor or ARB</strong> for albuminuria, <strong>SGLT2 inhibitors</strong> (KDIGO 2024: eGFR ≥20 in type 2 diabetes with CKD, ACR ≥200 mg/g, or heart failure; finerenone in type 2 diabetes with eGFR &gt;25, normal potassium, and persistent ACR &gt;30 mg/g despite maximum tolerated RAAS blockade), lipid/glucose/weight control, avoiding nephrotoxins, and renal drug dosing (<a href="?chapter=82#p1275">pp1275–1276</a>). Older-donor kidneys have shorter graft longevity than younger-donor organs, yet <strong>recipients still do better on average than patients remaining on dialysis</strong>, and healthy older adults in their late sixties and early seventies are routinely offered transplantation (<a href="?chapter=82#p1275">pp1275–1276</a>).
+<strong>Dialysis carries 4–5× mortality, 10× CV risk; use SBP <120 mm Hg, RAAS, SGLT2i, finerenone</strong> to preserve function; older-donor transplants beat dialysis. (<a href="?chapter=82#p1275">p1275</a>)
 
 </details>
 
@@ -337,9 +485,9 @@ Dialysis carries <strong>four to five times</strong> age-matched mortality and <
 <h3 id="hams-ch50">Ham's chapter 50: Chronic Kidney Disease in the Geriatric Population</h3>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Normal aging versus CKD</strong></p>
 <ul>
-<li>Kidney volume and nephron number fall from age <strong>30</strong>, accelerating after <strong>45–50</strong>; GFR loss may speed up after <strong>65–70</strong>, and by age <strong>70</strong> more than <strong>40 mL/min/1.73 m²</strong> has been lost. Total GFR falls while single-nephron GFR stays stable. <span class="hams-cite">(Ham's p. 555–556)</span></li>
-<li>In an older adult with eGFR <strong>45–59</strong>, a urinary creatinine clearance or measured GFR may be needed to confirm CKD. Sarcopenia lowers urinary creatinine and can falsely raise the spot ACR. <span class="hams-cite">(Ham's p. 556)</span></li>
-<li>Normal aging shows a normal urinalysis and no albuminuria; age-related GFR decline does not usually raise ESKD risk or shorten life expectancy, but it increases AKI susceptibility and the need for dose adjustment. <span class="hams-cite">(Ham's p. 556)</span></li>
+<li>Kidney volume and nephron number fall from age <strong>30</strong>, accelerating after <strong>45–50</strong>; GFR loss may speed up after <strong>65–70</strong>, and by age <strong>70</strong> more than <strong>40 mL/min/1.73 m²</strong> is lost. Total GFR falls while single-nephron GFR stays stable. <span class="hams-cite">(Ham's p. 555–556)</span></li>
+<li>At eGFR <strong>45–59</strong>, urinary creatinine clearance or measured GFR may be needed to confirm CKD. Sarcopenia lowers urinary creatinine and can falsely raise spot ACR. <span class="hams-cite">(Ham's p. 556)</span></li>
+<li>Age-related GFR decline shows normal urinalysis without albuminuria and does not usually raise ESKD risk or shorten lifespan, though it increases AKI risk and dose-adjustment needs. <span class="hams-cite">(Ham's p. 556)</span></li>
 <li>Prematurity reduces nephron endowment and raises lifetime CKD risk. <span class="hams-cite">(Ham's p. 556)</span></li>
 </ul>
 </div>

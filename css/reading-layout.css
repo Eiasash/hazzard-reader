@@ -135,3 +135,6 @@ body #reader #copy .reading-sources .reading-page-trigger,#panel .reading-source
 body #reader .reading-end-actions {display:flex;align-items:center;justify-content:space-between;gap:12px;flex-basis:100%;min-width:0}
 body #reader .reading-end-actions .reading-toggle {margin:0;min-width:0;white-space:normal;text-align:end}
 :root[data-theme="dark"] body #reader .reading-finished .reading-test-action {color:var(--page)}
+
+/* Allow room for outside list markers at every Hebrew reading size. */
+#copy [dir=rtl] > :is(ul,ol) {padding-inline-start:1.5em}

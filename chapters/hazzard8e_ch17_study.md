@@ -6,122 +6,217 @@ Most older adults who develop functional disability prefer to age in place rathe
 
 ## Scope and spectrum of home- and community-based care
 
-### Community preference, terminology, and home health care
+### Community preference and care terminology
 
-Most older adults who develop chronic illness and functional disability prefer remaining in the community with supportive services rather than moving into a nursing home—in Israel, **95%** of care-dependent older people are cared for at home compared with an Organisation for Economic Co-operation and Development (OECD) average of about **70%** (State Comptroller, June 2026). Fragmented LTSS systems are difficult to navigate, leave needs unmet, and exacerbate health disparities, while the COVID-19 pandemic reinforced preference for non-facility-based care and accelerated telehealth adoption, increasing demand for home-based services.
+Most older adults with chronic illness and disability prefer staying home with support over a nursing home. In Israel, **95%** of care-dependent older people receive home care. By comparison, the Organisation for Economic Co-operation and Development (OECD) average is about 70%.
 
-Terminology in the medical and social sciences literature overlaps substantially:
+Fragmented care systems are difficult to navigate, leave needs unmet, and worsen health disparities. The coronavirus disease 2019 (COVID-19) pandemic strengthened preference for non-facility care. It also accelerated telehealth adoption across community settings.
 
-- **Community-based LTSS** (overlapping with *home care*, *personal care services*) generally refers to non-physician nursing, personal care, or social services designed to fill unmet needs and maintain older adults in the community.
-- **Home-based medical care (HBMC)** covers models involving direct care by a physician or advanced practice provider (APP: nurse practitioner [NP] or physician assistant [PA]), spanning both longitudinal and episodic care. Interdisciplinary programs combining comprehensive geriatric assessment, longitudinal primary care, inpatient management, and posthospital follow-up—as well as housing-integrated LTSS—blur boundaries across categories.
-- **Home health care** encompasses unpaid informal care, paid personal care, community resources, and skilled home health care. **Unpaid informal caregivers**—most commonly female family members—provide the vast majority of home care and LTSS. Paid home health aides assist with activities of daily living (ADLs) such as bathing and dressing, while community agencies supply home-delivered meals, social services, case management, and pastoral care. **Skilled home health care** is delivered by home health care agencies (HHAs) employing nurses and physical, occupational, or speech therapists for intermittent clinical needs (such as respiratory monitoring and physical therapy to restore mobility after an acute exacerbation of chronic obstructive pulmonary disease [COPD]), sometimes alongside personal care. Because a skilled visit leaves the remaining hours of the day uncovered, its effectiveness often depends on an informal caregiver to reinforce home exercises, dress pressure injuries, or assist with bathing, dressing, and toileting.
+Medical and social sciences terminology overlaps substantially across community programs. **Community-based long-term services and support (LTSS)** overlaps with home care and personal care. It provides non-physician nursing, personal care, and social services that maintain community living.
+
+Home-based medical care (HBMC) delivers longitudinal or episodic care by a physician or advanced practice provider (APP). APPs include nurse practitioners (NPs) and physician assistants (PAs). Comprehensive geriatric programs and housing-integrated services often blur these category boundaries.
+
+### Informal caregivers and home health care agencies
+
+Home health care spans unpaid family help, paid personal care, community agencies, and skilled clinical visits. **Unpaid informal caregivers**, most commonly female family members, deliver the vast majority of LTSS. Paid home health aides assist with activities of daily living (ADLs) such as bathing and dressing. Community agencies provide meals, social work, case management, and pastoral care.
+
+Home health care agencies (**HHAs**) employ nurses and physical, occupational, or speech therapists for intermittent skilled care. For example, teams deliver respiratory monitoring and mobility therapy after acute chronic obstructive pulmonary disease (COPD) exacerbations. In Hazzard Chapter 17, HHA always means the agency rather than a home health aide. Because visits leave most hours uncovered, success often depends on an informal caregiver reinforcing exercises or ADLs.
 
 ### Longitudinal and episodic home-based medical care models
 
-**Longitudinal models** follow patients over months to years:
+Home-based medical care encompasses ongoing longitudinal models and time-limited episodic interventions. The tables below summarize key clinical teams, care settings, and primary goals.
 
-- **Home-based primary care (HBPC):** Physicians, NPs, and PAs deliver routine and urgent longitudinal medical care at home for older adults who struggle to reach an office.
-- **HBPC co-management:** An interdisciplinary team provides wraparound assessment, care coordination, and home support for complex patients in collaboration with their office-based primary care provider (PCP).
-- **Home-based integrated medical and social care:** An interdisciplinary team—typically including behavioral health specialists—delivers wraparound medical, behavioral health, and social services for high-need patients.
-- **Home-based palliative care and home hospice:** Home-based palliative care (basic or specialist, embedded within HBPC or offered prior to hospice, longitudinal or episodic) accompanies disease-directed treatment to clarify goals of care and relieve physical and emotional symptoms. Home hospice focuses on comfort care for patients approaching the end of life.
+| Longitudinal model | Clinical focus and team | Typical patient need |
+| --- | --- | --- |
+| **Home-based primary care (HBPC)** | Routine and urgent longitudinal medical care by physicians, NPs, or PAs | Homebound older adults struggling to reach an office |
+| **HBPC co-management** | Interdisciplinary wraparound assessment and coordination partnering with office primary care providers (PCPs) | Complex patients needing added home support |
+| **Integrated medical and social care** | Wraparound medical, behavioral health, and social services | High-need patients with complex medical and social risks |
+| **Home-based palliative care** | Clarifying goals and relieving physical and emotional symptoms alongside disease treatment | Serious illness (embedded in HBPC or prior to hospice) |
+| **Home hospice** | Comfort-focused interdisciplinary end-of-life care | Patients in the last **6 months** of life |
 
-**Episodic and targeted models** address acute illnesses, care transitions, hidden risks, or specific functional goals:
-
-- **Preventive home visits and home-based geriatric assessment:** Multidisciplinary evaluations (medical, social, functional, and cognitive) or health-maintenance visits aim to identify and modify hidden risks for illness or functional decline in community-dwelling older adults.
-- **Home-based disease management programs:** Condition-specific teaching and coordination (e.g., diabetes or heart failure [HF]) aim to delay progression and avoid hospitalization.
-- **Community paramedicine and mobile integrated health (MIH):** Emergency medical services (EMS) deliver two models for high utilizers of emergency department (ED) or hospital care (or in partnership with HBPC): (1) urgent, unplanned prehospital triage and treatment to avoid unnecessary ED or hospital visits, and (2) nonurgent, planned posthospital discharge visits to prevent readmissions.
-- **Home-based urgent care:** Episodic, typically one-time urgent visits (sometimes arranged via apps or telemedicine) rather than ongoing longitudinal care.
-- **Hospital at Home (HaH):** Acute hospital-level care at home with daily nurse and physician in-person and/or virtual visits substituting for acute hospital admission—either **substitution HaH** (admitted directly from the ED) or **transfer HaH** (moved home from an inpatient ward while still needing hospital-level care).
-- **Rehabilitation at home** provides post-acute therapy when transfers and mobility are safe with available support. If they remain unsafe after stroke or fracture, plan inpatient rehabilitation and reassess support before discharge.
-- **CAPABLE (Community Aging in Place, Advancing Better Living for Elders):** A time-limited interprofessional intervention uniting an occupational therapist (OT), nurse, and handyperson to achieve patient-set functional goals.
-- **MIND (Maximizing Independence) at Home:** A home-based dementia care coordination program in which community health workers serve as liaisons between patients with dementia and a dementia-expert team.
+| Episodic or targeted model | Care delivery and duration | Primary clinical goal |
+| --- | --- | --- |
+| **Preventive home visits & geriatric assessment** | Multidisciplinary medical, social, functional, and cognitive evaluation | Detect and modify hidden risks for decline |
+| **Home-based disease management** | Condition-specific education and coordination (e.g., diabetes or heart failure) | Delay progression and prevent hospitalization |
+| **Community paramedicine & mobile integrated health (MIH)** | Emergency medical services (EMS) delivering unplanned prehospital triage or planned postdischarge visits | Avoid unnecessary emergency department (ED) visits and readmissions |
+| **Home-based urgent care** | One-time acute visits via apps or telemedicine | Immediate episodic care without ongoing follow-up |
+| **Hospital at Home (HaH)** | Daily nurse and physician in-person or virtual visits (substitution from ED or transfer from ward) | Acute hospital-level care at home |
+| **Rehabilitation at home** | Post-acute skilled therapy when home transfers and mobility are safe | Substitute for inpatient rehabilitation (plan inpatient stay if transfers remain unsafe after stroke or fracture) |
+| **Community Aging in Place, Advancing Better Living for Elders (CAPABLE)** | Five-month team of occupational therapist (OT), nurse, and handyperson | Achieve patient-set functional ADL goals |
+| **Maximizing Independence (MIND) at Home** | Community health workers linking patients to a dementia-expert team | Dementia care coordination at home |
 
 ### Location-based services and the care continuum
 
-Some LTSS models operate outside the home or involve relocating to supported housing:
+Some LTSS models operate outside the private home or involve relocating to supported housing. Before selecting daytime programs like adult day care, always verify evening and overnight caregiver coverage.
 
-- **Adult day care:** Supervised congregate activities **1 to 7 days per week** for several hours per day while the older adult remains at home, generally including transportation and caregiver respite. **Medical** day care includes medication administration and basic monitoring, whereas **social** day care is limited to social interaction; evening and overnight transfer support at home must still be verified.
-- **Assisted living facilities (ALFs):** Apartment-style residences with on-site skilled and/or unskilled personal care (variable services may include medication administration, vital-sign monitoring, and physician access).
-- **Sheltered housing ("senior apartments"):** Independent apartments with varying on-site social services (such as friendly visitors, congregate meals, transportation, and social work) and sometimes an on-site clinic or domiciliary visits.
-- **Adult foster care and group homes:** In **adult foster care**, an older adult needing assistance or supervision moves in with a foster family; in a **group home**, multiple adults needing assistance or supervision live together in one building with on-site skilled and/or unskilled services.
-- **Continuing care retirement communities (CCRCs):** Self-contained multi-level residential campuses allowing residents to transition across increasing levels of care—from independent housing to assisted living to on-site nursing care—as needs grow.
+| Location-based model | Housing and supervision structure | Available clinical or social services |
+| --- | --- | --- |
+| **Adult day care** | Congregate daytime care **1 to 7 days per week** with transportation and caregiver respite | Medical day care adds medication administration and monitoring; social day care offers social activities |
+| **Assisted living facilities (ALFs)** | Apartment-style residences with on-site skilled or unskilled personal care | Variable medication administration, vital-sign monitoring, and physician access |
+| **Sheltered housing ("senior apartments")** | Independent apartments with varying on-site support | Friendly visitors, congregate meals, transportation, social work, and occasional on-site clinics |
+| **Adult foster care & group homes** | Older adult lives with a foster family, or several adults share one supervised residence | On-site personal care and variable skilled services |
+| **Continuing care retirement communities (CCRCs)** | Self-contained multi-level campuses | Transitions from independent living to assisted living and on-site nursing care |
 
-At the bedside, two questions organize this quasi-continuum: *how much medical care is required* (**nonmedical** with little or no physician involvement vs. **medical** with physician/NP involvement) and *how long will the team stay involved* (**chronic/longitudinal** over months to years, some with no intent to discharge, vs. **acute/episodic** over days to weeks with a discharge plan). **HBPC**, **integrated medical and social care**, and **HBPC co-management** sit in the medical-longitudinal quadrant; **paid/unpaid personal care** and **community-based LTSS** sit in the nonmedical-longitudinal quadrant; **palliative care**, **skilled home health**, and **transitional care** bridge longitudinal and episodic care; and **HaH** (highest medical acuity), **Rehabilitation at Home**, and **community paramedicine** sit in the acute-episodic zone. Patients rarely move linearly along this continuum: selection depends on clinical need, personal preferences, practical caregiver capacity (who is present for bathing, medications, and night transfers), and local availability.
+Two bedside questions organize this continuum: medical intensity (**nonmedical** versus medical) and duration (longitudinal versus episodic). HBPC, co-management, and integrated care sit in the medical-longitudinal quadrant. Personal care and general LTSS sit in the nonmedical-longitudinal quadrant.
 
-Pages: <a href="?chapter=17#p237">pp237–241</a>
+Palliative care, skilled home health, and transitional care bridge both longitudinal zones. HaH (highest acuity), rehabilitation at home, and community paramedicine sit in the acute-episodic zone. Model selection depends on clinical need, patient preferences, and caregiver capacity.
+
+<p class="section-sources">Sources: <a href="?chapter=17#p237">Hazzard pp. 237–241</a>, <a href="?chapter=17#p243">p. 243</a>; Israeli State Comptroller Report, June 2026.</p>
 
 ## Who receives home- and community-based care
 
-Target populations span the frailty spectrum: preventive home visits and geriatric assessment focus on relatively robust, functionally independent older adults; **CCRCs** explicitly transition robust adults through progressive functional decline; and **HBPC** serves frailer, impaired patients. Post-acute home health, HBPC, rehabilitation at home, and HaH can serve both robust and frail older adults in specific circumstances, but the primary intended users of most LTSS and HBMC are older adults with chronic complex illness and functional disability requiring prolonged or indefinite support.
+Target populations span the frailty spectrum across community settings. Preventive home visits and geriatric assessments target robust, functionally independent older adults. Continuing care retirement communities (CCRCs) support robust residents through progressive decline. In contrast, home-based primary care (HBPC) serves frailer, impaired patients.
 
-Across community-dwelling older adults, formal paid care use rises with greater dependence in ADLs and instrumental activities of daily living (IADLs) and among unmarried adults without an informal household caregiver. Severe cognitive impairment profoundly increases formal care demand: as dementia advances, reliance on paid personal care rises sharply, particularly among unmarried older adults and those with greater functional impairment.
+Post-acute home health, rehabilitation at home, and Hospital at Home (HaH) serve both robust and frail adults. Most **long-term services and support (LTSS)** and home-based medical care (HBMC) serve adults with chronic illness and disability.
 
-Pages: <a href="?chapter=17#p241">p241</a>
+Formal paid care rises steeply as dependence increases in activities of daily living (ADLs). Greater impairment in instrumental activities of daily living (IADLs) drives this demand similarly. Unmarried older adults lacking a household caregiver rely most heavily on paid services. Severe cognitive impairment also sharply increases paid personal care demand as dementia advances.
+
+### Israeli Ministry of Health functional classification (outside Hazzard)
+
+Israeli long-term placement classifies older adults strictly by **permanent functional status**. Never classify patients during temporary decline such as unresolved acute delirium. No rule requires a prior rehabilitation trial before Nursing classification. Likewise, prior disability does not bar rehabilitation when meaningful recovery remains achievable.
+
+| Classification | Core criteria | Pathway, authority, and funding |
+| --- | --- | --- |
+| **Frail** (*תשוש*) | Mild-to-moderate basic ADL (BADL) decline needing partial daily help; mobile, continent, and oriented | Classified and funded via Welfare Ministry (*משרד הרווחה*) |
+| **Standard Nursing** (*סיעודי*) | Chronic illness needing prolonged medical follow-up plus bed/wheelchair confinement, sphincter incontinence, or pathological gait difficulty | Geriatrician defines; Ministry of Health district geriatrician (*גריאטר מחוזי*) approves "Code" funding (income-tested on patient and children) |
+| **Mentally Frail** (*תשוש נפש*) | Ambulatory with severe cognitive decline (memory, orientation, intellect) needing full ADL help and 24-hour safety supervision | Geriatrician defines; district geriatrician approves "Code"; bedbound dementia patients belong in Standard Nursing |
+| **Complex Nursing** (*סיעודי מורכב*) | Permanent Nursing or Mentally Frail baseline plus one of seven high-burden conditions such as tracheostomy, noninvasive bilevel positive airway pressure (BiPAP) ventilation, or stage 3–4 pressure injury | Geriatrician defines; funded by health fund (*קופת חולים*) with statutory co-payment |
+| **Psychiatric Disability** (*נכה נפש*) | Daily disability from mental illness (e.g., schizophrenia), independent BADLs, needing IADL or housing support | Excluded from nursing wards; eligible residents aged ≥18 years with ≥40% National Insurance disability use Mental Health Rehabilitation Basket (*סל שיקום*) |
+
+Chronic hemodialysis or venous leg ulcers alone never qualify a mobile, oriented Frail patient for Complex Nursing. A Mini-Mental State Examination (MMSE) score alone never defines Mentally Frail placement, and independent ambulation is required. Assigning **chronic mechanical ventilation** (*מונשם כרוני*) requires a pulmonology or respiratory intensive care unit (ICU) specialist, not a geriatrician. Inside nursing wards, the health fund still covers medications, labs, imaging, specialist visits, catheter supplies, and hearing aids.
+
+<p class="section-sources">Sources: <a href="?chapter=17#p241">Hazzard p. 241</a>; Israeli Ministry of Health Procedures 0.2.1 (2019) &amp; 2.3.13 (2019), Circulars 4/2009, 4/2010 &amp; 26/2010.</p>
 
 ## Caregivers, interdisciplinary teams, and care delivery
 
-Unpaid informal caregiving is not directly reimbursed by health systems, yet carries enormous indirect societal costs: **lost wages**, **lost productivity**, **health care costs from caregiver burden**, and **future social insurance losses** for relatives who leave paid employment.
+Unpaid informal caregiving is not directly reimbursed by health systems, yet imposes major indirect societal costs. These include **lost wages**, lost productivity, caregiver health care expenses, and reduced future social insurance for relatives leaving employment.
 
-Three operational principles govern formal home care delivery:
+Two operational principles distinguish formal home care delivery:
 
-- **Skilled care vs. personal care:** Clinically, skilled home health care consists of intermittent, part-time services by specially trained personnel (nurses or therapists) for homebound patients with a defined skilled need, distinct from basic ADL personal care assistance. Crucially, skilled home care is clinically justified not only for functional recovery, but also to **prevent further deterioration or maintain current function** when potential to improve is limited.
-- **Consumer-directed ("cash and counseling") care:** Instead of using an agency intermediary, selected recipients receive designated public funds to choose, train, and directly pay their own personal care helpers—who may be family members or previously unpaid caregivers. Evaluations show **increased patient empowerment and satisfaction** and **fewer unmet needs**, although unmet needs persist and new burdens emerge because patients must function as employers.
-- **How interdisciplinary leadership shifts by model:** In **HaH**, physicians or APPs actively direct acute care via in-person and/or virtual house calls with close team coordination. In **Rehabilitation at Home**, the interdisciplinary team built around skilled therapists (supported by physician, nurse, and social worker) drives most management, focusing on restoring function and monitoring medical issues. By contrast, **nurse-driven protocols** commonly anchor disease management, post-acute home health, and medical day care; specially trained registered nurses (RNs) deliver **transitional care** (telephone/video support, remote weight, blood pressure [BP], and pulse oximetry monitoring, and PCP communication); geriatric nurses or NPs usually perform **home-based geriatric assessment** (consulting physicians as needed); and trained "health visitors" or community health workers conduct **preventive home visits**.
+- **Skilled care vs. personal care:** Skilled home care provides intermittent, part-time services by trained nurses or therapists for homebound patients with defined clinical needs. Crucially, skilled care is justified not only for recovery, but also to maintain function or prevent deterioration when improvement potential is limited.
+- **Consumer-directed ("cash and counseling") care:** Selected recipients receive public funds to hire, train, and pay their own helpers, who may be family members. Evaluations show higher patient satisfaction and empowerment with fewer unmet needs, though acting as an employer creates new burdens.
 
-Pages: <a href="?chapter=17#p241">pp241–243</a>
+Interdisciplinary leadership shifts substantially across home-based models:
+
+| Care model | Team lead | Core delivery responsibilities |
+| --- | --- | --- |
+| **Hospital at Home (HaH)** | Physician or advanced practice provider (APP) | Directs acute care via in-person or virtual house calls with close team coordination |
+| **Rehabilitation at home** | Skilled therapists (with physician, nurse, social worker) | Drives post-acute functional restoration while monitoring medical issues |
+| **Disease management, post-acute care & medical day care** | Nurse-driven protocols | Manages structured clinical monitoring and chronic care algorithms |
+| **Transitional care** | Specially trained registered nurses (RNs) | Provides phone or video support, remote weight, blood pressure (BP), and pulse oximetry monitoring, and primary care provider (PCP) coordination |
+| **Home-based geriatric assessment** | Geriatric nurses or nurse practitioners (NPs) | Performs multidimensional assessments, consulting physicians as needed |
+| **Preventive home visits** | Trained "health visitors" or community health workers | Conducts routine preventive home screening |
+
+<p class="section-sources">Sources: <a href="?chapter=17#p241">Hazzard pp. 241–243</a>.</p>
 
 ## Effectiveness of home-based care models
 
-Evaluating home-based care is methodologically challenging because of semantic overlap, intervention heterogeneity, difficulty adjusting for disability severity or morbidity burden, patient attrition, regulatory shifts over time, and disparate outcome measures. Even so, the evidence base has grown substantially—with clearer effectiveness for HBMC than for general LTSS—and specific models are probably effective when appropriately targeted.
+Evaluating home-based care is challenging due to overlapping terms, varied interventions, patient attrition, and shifting regulations. Even so, the evidence base has grown substantially over time. Studies show clearer effectiveness for home-based medical care (HBMC) than for general long-term services and support (LTSS).
 
-### Longitudinal model outcomes
+### Longitudinal and episodic model outcomes
 
-- **Home-based primary care (HBPC):** Systematic reviews show lower costs and improved patient and caregiver quality of life (QoL) and satisfaction. In homebound community-dwelling older adults, **Stall 2014** reported fewer ED visits, hospital admissions and days of care, and LTC admissions and days of care, highlighting the positive influence of an **interprofessional team holding regular team meetings and providing after-hours support**.
-- **HBPC co-management:** Randomized controlled trials (RCTs) of selected wraparound co-management models for high-need, high-cost patients demonstrate reduced health care utilization and improved care coordination and satisfaction.
-- **Home-based integrated medical and social care:** Observational and case-control studies show lower utilization and institutionalization with higher patient satisfaction; the **Valluru 2019** case-cohort study found that HBPC integrated with long-term support services delayed nursing home placement.
-- **Home-based palliative care:** Broader evidence supports improved QoL and reduced health care utilization and costs; in the **Gomes 2013** meta-analysis of adults with advanced illness, home palliative care **increased the chance of dying at home** and **reduced symptom burden**, with **no impact on caregiver grief**.
+Controlled trials, systematic reviews, and meta-analyses demonstrate meaningful clinical benefits when models are well targeted. Outcomes vary by clinical acuity, interdisciplinary staffing, and follow-up duration.
 
-### Episodic and targeted model outcomes
+| Care model | Target population | Key outcomes |
+| --- | --- | --- |
+| **Home-based primary care (HBPC)** | Homebound older adults | Lower costs, higher quality of life (QoL) and satisfaction; fewer emergency department (ED) visits, hospitalizations, and long-term care (LTC) days (aided by regular team meetings and after-hours support) |
+| **HBPC co-management** | High-need, high-cost patients | Randomized controlled trials (RCTs) show lower utilization with better coordination and satisfaction |
+| **Integrated medical and social care** | Complex high-need adults | Lower utilization and delayed nursing home placement with higher satisfaction |
+| **Home-based palliative care** | Advanced illness | Higher chance of dying at home, lower symptom burden, improved QoL, and lower costs, with no impact on caregiver grief |
+| **Hospital at Home (HaH)** | Acutely ill adults (**>16** and **>18 years** in Hazzard reviews) | Lower costs, lower complications, and reduced 6-month mortality in earlier reviews despite a nonsignificant rise in 3-month transfers or readmissions |
+| **Transitional care** | Hospital-to-home discharges | Lower mortality, fewer ED visits, and fewer **30-day** hospital readmissions via education and medication management |
+| **Community paramedicine / mobile integrated health (MIH)** | High-utilizer patients | Early evidence shows fewer ED visits and hospitalizations plus higher satisfaction |
+| **Preventive home visits** | Community-dwelling older adults | Less functional decline when multidimensional exams are included; lower mortality at **<77 years** (not **>80 years**) |
+| **Community Aging in Place, Advancing Better Living for Elders (CAPABLE)** | Older adults with ADL impairment | Five-month intervention improved ADLs and reduced hospital use, LTC use, and overall costs |
+| **Maximizing Independence (MIND) at Home** | Older adults with cognitive disorders | Delayed transition from home, reduced unmet needs, improved QoL, and lowered inpatient and LTSS costs |
 
-- **Hospital at Home (HaH):** Multiple RCTs, systematic reviews, and meta-analyses in Hazzard associate HaH with **lower costs**, **lower complications and mortality**, and **improved patient and caregiver satisfaction**—including **Caplan 2012** (meta-analysis, acutely ill patients **>16 years**: significantly reduced mortality, readmissions, and cost; higher satisfaction) and **Shepperd 2016** (systematic review, acutely ill adults **>18 years**: substitution HaH reduced **6-month mortality** and cost despite a nonsignificant increase in hospital transfer or readmission within **3 months**). In an updated admission-avoidance review for older people (**Cochrane 2024**, Edgar et al.), HaH probably makes little or no difference to 6-month mortality (relative risk [RR] 0.88, 95% confidence interval [CI] 0.68–1.13) or readmission within 3 to 12 months, probably reduces the likelihood of living in residential care at 6 months, and probably reduces health-service costs.
-- **Transitional care:** Focuses on care coordination, education, follow-up, and medication management during hospital-to-home handover; the **Le Berre 2017** systematic review (*[sic — printed as LaBerre 2017 in Table 17-2, p244; Le Berre M in Further Reading, p247]*) demonstrated **lower mortality**, **fewer ED visits**, and **fewer 30-day hospital readmissions**.
-- **Community paramedicine / MIH:** The **Gregg 2019** systematic review showed early evidence of decreased ED and hospital utilization and improved patient satisfaction.
-- In one retrospective study of patients eligible for inpatient post-acute rehabilitation, home-based care was feasible and associated with functional improvement. (Augustine et al., 2020)
-- **Preventive home visits:** In the **Huss 2008** meta-analysis in community-dwelling older adults, **functional decline was reduced in trials with multidimensional assessment including a clinical examination**, and **mortality was reduced in younger (<77 years) but not older (>80 years) populations**, with favorable but nonsignificant heterogeneous effects on nursing home placement.
-- **CAPABLE:** In the **Szanton 2018** clinical trial in older adults with ADL impairment, this **5-month** intervention improved ADL performance and lowered hospital utilization, LTC use, and overall health care costs.
-- **MIND at Home:** In the **Samus 2014** clinical trial in older adults with cognitive disorders, MIND at Home **delayed time to transition from home**, **reduced unmet needs**, **improved QoL**, and reduced inpatient and LTSS costs.
-- **Community-based vs. nursing home care:** In the **Wysocki 2015** comparative effectiveness review, outcomes were similar for assisted living and nursing home (NH) residents, harms differed between community-care and NH recipients, and evidence was insufficient for cost comparison.
+> Current practice (not the book): Admission-avoidance hospital at home probably yields similar 6-month mortality (RR 0.88, 95% CI 0.68–1.13). It lowers 6-month residential-care placement (RR 0.53) and costs, with similar 3–12 month readmission.
+
+In one retrospective study of rehabilitation-eligible patients, home-based post-acute care was feasible and improved function. A comparative review found similar clinical outcomes between assisted living and nursing home residents. However, harms differed between these two settings, and cost evidence remained insufficient.
 
 ### Targeting, the woodwork effect, and late-loss ADLs
 
-Cost-effectiveness depends heavily on targeting services to high-risk populations:
+Cost-effectiveness depends heavily on targeting home services to high-risk populations. In theory, broad LTSS availability creates a **moral hazard ("woodwork") effect**. Impaired adults may substitute paid services for unpaid family care and raise program costs.
 
-- **Moral hazard ("woodwork") effect:** In theory, making LTSS widely available may lead functionally impaired adults—most of whom would never enter an institution anyway—to "come out of the woodwork" and substitute paid services for unpaid informal care, causing total program costs to overwhelm potential savings from avoided institutionalization.
-- **Targeting limitations and late-loss ADLs:** Although targeting high-risk individuals is widely accepted to optimize cost-effectiveness, **no practical, precise, and accurate targeting tool** has been developed and tested because LTC placement is multifactorial and deeply person-centered. Greater public LTSS support reduces institutional placement most effectively among older adults **without** significant impairment in **"late-loss" ADLs** (**bed mobility, toileting, transferring, and eating**).
-- **Health-system generalizability:** Economic results depend on who pays across care settings; findings from single-payer systems—where one public payer funds LTSS, institutional LTC, and acute hospital care—do not translate directly to fragmented multi-payer fee-for-service (FFS) systems with complex cost-shifting pressures.
+No practical targeting tool is yet validated because institutional placement is multifactorial and person-centered. Public LTSS prevents nursing home placement best before impairment in four **late-loss ADLs**:
 
-Pages: <a href="?chapter=17#p243">pp243–245</a>, <a href="?chapter=17#p247">p247</a>
+- Bed mobility
+- Toileting
+- Transferring
+- Eating
+
+Economic findings from single-payer systems do not translate directly to fragmented fee-for-service (FFS) systems. Multi-payer systems also face distinct cost-shifting pressures across clinical settings.
+
+<p class="section-sources">Sources: <a href="?chapter=17#p243">Hazzard pp. 243–245</a>, <a href="?chapter=17#p247">p. 247</a> (Stall 2014; Valluru 2019; Gomes 2013; Caplan 2012; Shepperd 2016; Le Berre 2017; Gregg 2019; Augustine et al. 2020; Huss 2008; Szanton 2018; Samus 2014; Wysocki 2015); <a href="https://pubmed.ncbi.nlm.nih.gov/38438116/">Edgar et al., Cochrane Database Syst Rev, 2024</a>.</p>
 
 ## Telehealth, remote monitoring, and emerging delivery trends
 
-**Telemedicine and virtual care:** Historically concentrated in rural settings or integrated systems for dermatology, ophthalmology, and wound care, telemedicine uses real-time video visits and **"store-and-forward"** workflows (collecting images or video for later clinician review) alongside disease management. Although limited by methodologic variability, sparse comparisons with in-person evaluation, and inconsistent clinical outcome measures, a **2019** systematic review (**Totten 2019**) found generally better outcomes or no difference from comparators across inpatient, emergency, and outpatient settings—including **reduced intensive care unit (ICU) mortality** from teleconsultations, **reduced ED time** from specialty teleconsultations, **reduced heart attack mortality** from prehospital EMS teleconsultations, and likely **improved access and clinical outcomes** from outpatient specialty teleconsultations. The COVID-19 pandemic accelerated rapid scaling of virtual outpatient, primary, specialty, and HaH care delivery.
+### Telemedicine and virtual care
 
-**Point-of-care diagnostics and remote patient monitoring:** Portable point-of-care technologies—**electrocardiography (ECG), ultrasound, blood analysis, and intravenous (IV) therapy**—paired with broadband links between portable **electronic medical records (EMRs)** and hospital or office systems support safer continuity for complex homebound patients. Intermittent and continuous **remote patient monitoring** (most commonly via wireless and smartphone applications alongside teleconsultation) is now feasible across posthospital discharges, HF, COPD, home dialysis, Parkinson disease, postoperative care, diabetes, and BP management, though few RCTs have been conducted.
+Telemedicine historically served rural or integrated systems for dermatology, ophthalmology, and wound care. It pairs real-time video visits with **"store-and-forward"** workflows that capture images for later clinician review. A 2019 systematic review found generally better outcomes or no difference compared with standard care. However, outcome measures and study methods varied widely across trials.
 
-**Value-based payment and integrated team trends:** Growing recognition that social, cognitive, and functional risk factors drive substantial preventable spending has accelerated value-based delivery models (aligning financial incentives with clinical outcomes and quality rather than service volume) and wider adoption of interdisciplinary home-based medical, nursing, and social-work teams focused on patient-centered goals rather than single-disease management.
+| Care setting | Teleconsultation impact |
+| --- | --- |
+| **Intensive care unit (ICU)** | Reduced ICU mortality |
+| **Emergency department (ED)** | Reduced ED length of stay via specialty teleconsultations |
+| **Prehospital emergency medical services (EMS)** | Reduced heart attack mortality |
+| **Outpatient specialty care** | Likely improved access and clinical outcomes |
 
-Pages: <a href="?chapter=17#p245">pp245–246</a>
+The coronavirus disease 2019 (COVID-19) pandemic rapidly scaled virtual outpatient, primary, and specialty care. It also accelerated virtual delivery within Hospital at Home (HaH) programs.
+
+### Point-of-care diagnostics and remote patient monitoring
+
+Portable **point-of-care technologies** enhance care continuity for complex homebound patients. These tools include electrocardiography (ECG), ultrasound, blood analysis, and intravenous (IV) therapy. Broadband links connect portable electronic medical records (EMRs) directly to hospital and office systems.
+
+Intermittent and continuous **remote patient monitoring** typically pairs wireless or smartphone applications with teleconsultation. Although few randomized controlled trials (RCTs) exist, remote monitoring is feasible across several conditions:
+
+- Posthospital discharges and postoperative care
+- Heart failure (HF) and blood pressure (BP) management
+- Chronic obstructive pulmonary disease (COPD) and home dialysis
+- Diabetes and Parkinson disease
+
+### Value-based payment and integrated team trends
+
+Social, cognitive, and functional risk factors drive substantial preventable health spending. This recognition accelerated **value-based payment** models tying incentives to quality and outcomes rather than volume. It also expanded interdisciplinary home medical, nursing, and social-work teams. These teams focus on patient-centered goals rather than single-disease management.
+
+<p class="section-sources">Sources: <a href="?chapter=17#p245">Hazzard pp. 245–246</a> (Totten 2019).</p>
+
+## Book quirks
+
+- Hazzard Table 17-2 (p. 244) prints the transitional-care review author as 'LaBerre 2017,' whereas Further Reading (p. 247) prints 'Le Berre M.'
 
 ## Key numbers
 
-**Care schedules and clinical benchmarks**
+### What the exam asked
 
-- **1 to 7 days/week** (several hours/day): typical schedule for adult day care (<a href="?chapter=17#p240">p240</a>).
-- **30 days** postdischarge: window of reduced hospital readmissions in transitional care reviews (**Le Berre 2017**) (<a href="?chapter=17#p243">p243</a>–<a href="?chapter=17#p244">p244</a>).
-- **6-month mortality** and cost reduced in **Shepperd 2016** substitution HaH review (acutely ill adults **older than 18 years**; **Caplan 2012** **older than 16 years**), despite nonsignificant transfer/readmission increase within **3 months** (<a href="?chapter=17#p244">p244</a>) — Current practice (not the book): Cochrane 2024 update (Edgar et al.) found little or no difference in **6-month** mortality for older people (**RR 0.88, 95% CI 0.68–1.13**) or 3–12 month readmission, with probably lower residential-care residence at 6 months and lower health-service costs.
-- **Under 77 years vs. over 80 years:** in **Huss 2008**, preventive home visits reduced mortality in younger (**<77 years**) but not older (**>80 years**) populations (<a href="?chapter=17#p244">p244</a>).
-- **5-month** CAPABLE intervention improved ADLs and lowered hospital/LTC use and overall costs (**Szanton 2018**) (<a href="?chapter=17#p243">p243</a>).
-- **4 "late-loss" ADLs:** **bed mobility, toileting, transferring, and eating** — greater public LTSS support reduces institutional placement most effectively among older adults without significant impairment in these four tasks (<a href="?chapter=17#p245">p245</a>).
+- **2026, 2025:** Mobile patients needing partial ADL help classify as Frail (*תשוש*), despite complex illness.
+- **2024:** Complex Nursing requires a permanent Nursing/Mentally Frail baseline plus tracheostomy or qualifying burden.
+- **2024:** Independent basic ADLs with psychiatric IADL needs indicate *נכה נפש* (*סל שיקום*), not Nursing.
+- **2023, 2022, 2021, 2020:** District geriatricians approve "Code"; pulmonology or ICU approves chronic ventilation.
+- **2023, 2022:** Health funds (*קופת חולים*) cover medications, tests, specialists, catheters, and hearing aids.
+- **2023:** Never assign permanent Nursing status during acute delirium or reversible decline.
+- **2022, 2020:** Mentally Frail (*תשוש נפש*) requires ambulation, full ADL help, and continuous supervision.
+- **2020:** Standard Nursing funding depends on both patient and adult children's income.
+
+| Number | What it means | Asked? |
+| --- | --- | --- |
+| Stage 3–4 | Pressure injury needing Complex Nursing (if Nursing baseline) | 2026, 2024 |
+| ≥40% (age ≥18) | Psychiatric disability threshold for Rehabilitation Basket (*סל שיקום*) | 2024 |
+| >1/day | Suction or inhalation frequency qualifying for Complex Nursing | 2024 |
+| Stage ≤2 | Pressure injury managed in standard Nursing ward | 2023 |
+| MMSE 18/30 | Score alone never qualifies for Mentally Frail (*תשוש נפש*) | 2022 |
+| 24 hours/day | Continuous safety supervision required for Mentally Frail (*תשוש נפש*) | 2022, 2020 |
+| 30.2% (age ≥65) | Israelis registered with municipal social services (2015 data) | 2020 |
+| ≤6 months | Prognosis threshold for home hospice eligibility | — |
+| 1–7 days/week | Adult day care attendance schedule (several hours daily) | — |
+| 30 days | Transitional care window reducing readmissions, ED visits, mortality | — |
+| <77 years | Preventive home visits cut mortality (no benefit >80 years) | — |
+| 5 months | CAPABLE home intervention duration improving ADLs | — |
+| 4 tasks | Late-loss ADLs (bed mobility, toileting, transferring, eating) | — |
+| >16–18 years | Adult threshold where Hospital at Home reduces mortality | — |
+
+<p class="section-sources">Sources: <a href="?chapter=17#p238">Hazzard p. 238–245</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f236daa600ddb2c31e2d699f,mcq-ff5dff1131122d86e4378271,mcq-a02930b506592f438ff8cb02,mcq-3743629a1b555477421d2cd9,mcq-ab246d8a80dcfd2a5a047994,mcq-4b44b39c5b0c8af6453401f9,mcq-971cda5e21170c33b0d0b53a,mcq-693f1143542d4d4e9cf87a06,mcq-ddef9cf1f78256b78075c984,mcq-f5025ceee46f239e675bf3b4,mcq-e67fa2aa6374604736fbf3dd,mcq-914ae4da60a23fa3609f9656,mcq-265a3f4cda33cedc748cb1e7,mcq-9af80dd50d3021366172470f,mcq-64017e896e68192670a11fe2,mcq-08f6970a2d4d053f15197beb">Asked 16x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
 
@@ -132,7 +227,7 @@ Pages: <a href="?chapter=17#p245">pp245–246</a>
 - About **392,000** people received the National Insurance long-term care benefit at the end of 2025, roughly **30%** of people of pension age. [State Comptroller, 2026](https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-001-EN.pdf)
 - About **201,200** Israelis aged 65 or older were registered with social services in 2025. Among those with a defined need, **34.9%** needed help with personal care or daily activities. [CBS, 2026](https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf#page=3)
 
-All 16 official board-exam questions linked to this chapter test Israeli Ministry of Health (MoH) functional classification, placement authority, institutional financing, health-fund obligations, National Insurance Institute (Bituach Leumi [BTL]) nursing benefits, and national older-adult service data (not from Hazzard 8e). Cross-references in this reader: [MoH procedure 0.2.1 & circular 4/2010](?chapter=law#law-complex-nursing) · [post-acute transfer — MoH circular 26/2010](?chapter=laws&lawCard=ima-2026-02#law-card-ima-2026-02) · [Israeli geriatric rehabilitation criteria — MoH circular 4/2009](?chapter=laws&lawCard=ima-2026-03#law-card-ima-2026-03) · [subsidized nursing admission & financing — MoH circulars 20/2009 & 8/2018](?chapter=laws&lawCard=circular-20-2009#law-card-circular-20-2009).
+All 16 official board-exam questions linked to this chapter test Israeli Ministry of Health (MoH) functional classification, placement authority, institutional financing, health-fund obligations, National Insurance Institute (ביטוח לאומי [BTL]) nursing benefits, and national older-adult service data (not from Hazzard 8e). Cross-references in this reader: [MoH procedure 0.2.1 & circular 4/2010](?chapter=law#law-complex-nursing) · [post-acute transfer — MoH circular 26/2010](?chapter=laws&lawCard=ima-2026-02#law-card-ima-2026-02) · [Israeli geriatric rehabilitation criteria — MoH circular 4/2009](?chapter=laws&lawCard=ima-2026-03#law-card-ima-2026-03) · [subsidized nursing admission & financing — MoH circulars 20/2009 & 8/2018](?chapter=laws&lawCard=circular-20-2009#law-card-circular-20-2009).
 
 ### סיווג תפקודי גריאטרי: תשוש, סיעודי, תשוש נפש ונכה נפש (נוהל 0.2.1; חוזר 26/2010)
 
@@ -228,54 +323,96 @@ Tested: [2020 Q27](?chapter=bank&q=mcq-08f6970a2d4d053f15197beb) · [2020 Q79](?
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-f236daa600ddb2c31e2d699f"><span>June 2026 Q96</span> Frail (תשוש) classification and Welfare pathway despite chronic hemodialysis</a></p>
 
-<details class="study-self-check" data-check-key="17s:16"><summary>How do community-based long-term services and supports (LTSS) differ from home-based medical care (HBMC), and what proportion of care-dependent older people in Israel are cared for at home?</summary>Most older adults who develop disability prefer remaining in the community—in Israel, <strong>95%</strong> of care-dependent older people are cared for at home (OECD average ~70%; State Comptroller, June 2026). <strong>Community-based LTSS</strong> covers non-physician nursing, personal care, and social services maintaining community living, whereas <strong>HBMC</strong> involves direct care by a physician or advanced practice provider (nurse practitioner or physician assistant) (<a href="?chapter=17#p237">p237</a>–<a href="?chapter=17#p238">p238</a>).</details>
+<details class="study-self-check" data-check-key="17s:16"><summary>How do community-based long-term services and supports (LTSS) differ from home-based medical care (HBMC), and what proportion of care-dependent older people in Israel are cared for at home?</summary>
 
-<details class="study-self-check" data-check-key="17s:2"><summary>Who provides most care for older people at home, and what indirect costs does this carry?</summary><strong>Unpaid informal caregivers</strong> (friends and family, most commonly female family members) provide the vast majority. Indirect costs include <strong>lost wages</strong>, <strong>lost productivity</strong>, health care costs from caregiver burden, and <strong>future social insurance losses</strong> (<a href="?chapter=17#p238">p238</a>, <a href="?chapter=17#p241">p241</a>).</details>
+<strong>LTSS is non-physician nursing, personal, social care; HBMC is physician/NP/PA care; 95%</strong> in Israel stay home (OECD ~70%) per elder preference. (<a href="?chapter=17#p237">p237</a>)
 
-<details class="study-self-check" data-check-key="17s:3"><summary>What is the difference between substitution and transfer Hospital at Home (HaH)?</summary><strong>Substitution</strong> HaH admits patients to their home <strong>directly from the emergency department</strong>; <strong>transfer</strong> HaH moves patients who still need hospital-level care <strong>from the traditional hospital</strong> to their home (<a href="?chapter=17#p243">p243</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="17s:4"><summary>Which outcomes have randomized trials and meta-analyses associated with Hospital at Home (HaH)?</summary>HaH has been associated in Hazzard with <strong>lower costs</strong>, <strong>lower complications and mortality</strong>, and <strong>improved patient and caregiver satisfaction</strong> (<a href="?chapter=17#p243">p243</a>–<a href="?chapter=17#p244">p244</a>); in the <strong>Cochrane 2024</strong> update for older people, admission-avoidance HaH probably makes little or no difference to 6-month mortality while probably reducing residential-care living at 6 months and health-service costs.</details>
+<details class="study-self-check" data-check-key="17s:2"><summary>Who provides most care for older people at home, and what indirect costs does this carry?</summary>
 
-<details class="study-self-check" data-check-key="17s:5"><summary>What does transitional care focus on, and over what period were readmissions reduced?</summary>Transitional care focuses on <strong>care coordination, education, follow-up, and medication management</strong>; systematic reviews (Le Berre 2017) show reductions in mortality, emergency department visits, and hospital readmissions in the <strong>30 days</strong> after discharge (<a href="?chapter=17#p243">p243</a>–<a href="?chapter=17#p244">p244</a>).</details>
+<strong>Unpaid informal caregivers (friends/family, mostly women)</strong> provide most care, incurring lost wages, lost productivity, burden-related health costs, and future social insurance losses. (<a href="?chapter=17#p238">p238</a>)
 
-<details class="study-self-check" data-check-key="17s:6"><summary>In the Huss 2008 meta-analysis of preventive home visits, which trials reduced functional decline and in which age groups was mortality reduced?</summary>Functional decline was reduced in trials with <strong>multidimensional assessment including a clinical examination</strong>; mortality was reduced in <strong>younger (under 77 years)</strong> but not older (over 80 years) populations, with favorable but nonsignificant heterogeneous effects on nursing home placement (<a href="?chapter=17#p244">p244</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="17s:7"><summary>What did the Gomes 2013 meta-analysis find for home-based palliative care?</summary>Home-based palliative care <strong>increased the chance of dying at home</strong> and <strong>reduced symptom burden</strong>, with <strong>no impact on caregiver grief</strong> (<a href="?chapter=17#p244">p244</a>).</details>
+<details class="study-self-check" data-check-key="17s:3"><summary>What is the difference between substitution and transfer Hospital at Home (HaH)?</summary>
 
-<details class="study-self-check" data-check-key="17s:8"><summary>Which feature of home-based primary care teams had a positive influence in the Stall 2014 review?</summary>Home-based primary care decreased emergency department visits, hospital admissions and days of care, and long-term care admissions and days of care, with a positive influence from an <strong>interprofessional team with regular team meetings and after-hours support</strong> (<a href="?chapter=17#p244">p244</a>).</details>
+<strong>Substitution HaH admits directly from the emergency department; transfer HaH moves inpatients</strong> home while they still require acute hospital-level care. (<a href="?chapter=17#p243">p243</a>)
 
-<details class="study-self-check" data-check-key="17s:9"><summary>What is the woodwork (moral hazard) effect in long-term services and supports (LTSS)?</summary>In theory, if LTSS are made widely available, functionally impaired patients—most of whom would <strong>never enter an institution</strong> anyway—come out of the woodwork to use them, so <strong>paid care substitutes for informal care</strong> and costs overwhelm institutionalization savings; <strong>targeting</strong> high-risk patients is accepted to optimize cost-effectiveness, though no practical, precise, and accurate targeting tool exists (<a href="?chapter=17#p245">p245</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="17s:10"><summary>Which activities of daily living (ADLs) are called late-loss ADLs?</summary>The late-loss ADLs are <strong>bed mobility, toileting, transferring, and eating</strong>; greater public LTSS support reduces institutional placement most effectively among older adults without significant impairment in these four tasks (<a href="?chapter=17#p245">p245</a>).</details>
+<details class="study-self-check" data-check-key="17s:4"><summary>Which outcomes have randomized trials and meta-analyses associated with Hospital at Home (HaH)?</summary>
 
-<details class="study-self-check" data-check-key="17s:11"><summary>How do CAPABLE and MIND at Home differ in team composition and trial outcomes?</summary><strong>CAPABLE</strong> unites an <strong>occupational therapist, nurse, and handyperson</strong> (5-month intervention) to improve ADLs and reduce hospital use, long-term care use, and overall health care costs (Szanton 2018); <strong>MIND at Home</strong> uses <strong>community health workers</strong> linked to a dementia-expert team to delay transition from home, reduce unmet needs, improve quality of life, and lower inpatient and LTSS costs (Samus 2014) (<a href="?chapter=17#p239">p239</a>–<a href="?chapter=17#p240">p240</a>, <a href="?chapter=17#p243">p243</a>–<a href="?chapter=17#p244">p244</a>).</details>
+<strong>HaH lowers costs, complications, and mortality while raising satisfaction;</strong> Cochrane 2024 found admission-avoidance probably cuts 6-month residential care and costs, with neutral mortality. (<a href="?chapter=17#p243">p243</a>)
 
-<details class="study-self-check" data-check-key="17s:12"><summary>Which populations are targeted by preventive home visits versus home-based primary care (HBPC), and what defines the two axes of the home-care continuum?</summary><strong>Preventive home visits</strong> target relatively robust, functionally independent older adults, whereas <strong>HBPC</strong> serves frailer, complex patients with chronic illness and functional disability. The care continuum spans <strong>nonmedical to medical</strong> intensity and <strong>chronic/longitudinal</strong> (months to years) to <strong>acute/episodic</strong> (days to weeks, with a discharge plan) care (<a href="?chapter=17#p241">p241</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="17s:13"><summary>Under Israeli MoH rules, what separates Frail (תשוש), Mentally Frail (תשוש נפש), and Complex Nursing (סיעודי מורכב)?</summary><strong>Frail (תשוש)</strong> needs partial ADL help and routes to Welfare—even with chronic dialysis or venous leg ulcers if mobile and continent; <strong>Mentally Frail (תשוש נפש)</strong> requires an <strong>ambulatory</strong> patient with dementia needing full ADL help and 24-hour safety supervision; <strong>Complex Nursing</strong> requires a <strong>two-layer rule</strong> (permanent Nursing or Mentally Frail PLUS a qualifying burden such as stage 3–4 pressure injury, tracheostomy even without suctioning, prolonged IV therapy, or chronic dialysis; stage ≤2 pressure injury or Foley catheter alone stays in standard Nursing) — Israeli MoH Procedure 0.2.1 &amp; Circular 4/2010 (compare continuum matching on <a href="?chapter=17#p240">p240</a>).</details>
+<details class="study-self-check" data-check-key="17s:5"><summary>What does transitional care focus on, and over what period were readmissions reduced?</summary>
 
-<details class="study-self-check" data-check-key="17s:14"><summary>In an Israeli general hospital, who is authorized to classify a MoH Code (קוד), rehabilitation status, and chronic mechanical ventilation?</summary>A hospital <strong>geriatrician</strong> classifies Nursing, Mentally Frail (no Code), and Complex Nursing; <strong>only the MoH District Geriatrician</strong> approves medical eligibility for a <strong>MoH Code (קוד)</strong>; <strong>geriatricians or PM&amp;R specialists</strong> classify Rehabilitation; and <strong>Chronic Mechanical Ventilation</strong> exceeds a geriatrician's authority and requires a <strong>respiratory ICU and/or pulmonology specialist</strong> — Israeli MoH Circular 26/2010 (compare team roles on <a href="?chapter=17#p242">p242</a>).</details>
+<strong>Care coordination, education, follow-up, and medication management cut 30-day readmissions,</strong> lowering post-discharge mortality and ED visits (Le Berre 2017). (<a href="?chapter=17#p243">p243</a>)
 
-<details class="study-self-check" data-check-key="17s:15"><summary>In Israel, who funds a nursing-ward resident's hearing aid or urology consult, and what are the newest Israeli nursing-benefit, institutionalization, and welfare-registration figures?</summary>The resident's <strong>health fund (קופת חולים)</strong> continues funding health-basket medications, specialist consultations, and medical equipment including <strong>hearing aids</strong> (Procedure 0.4.4). By end-2025, <strong>~392,000</strong> (~30% of pension-age; OECD ~12%) received BTL nursing benefits (State Comptroller June 2026; vs. 362,119 / 28.9% end-2023 and 16.2% in 2015), <strong>~54,000</strong> (~4%) of adults 65+ lived in institutions (CBS 344/2026, end-2025; 1.7% in LTC institutions end-2023, Shnaton 2025), and <strong>~201,200</strong> aged 65+ were registered with municipal social services in 2025 (CBS 344/2026; 16.3% / 204.7k end-2023 after the 2019 BTL transfer vs. 30.2% in 2015 exam data) (compare community preference on <a href="?chapter=17#p237">p237</a>).</details>
+</details>
+
+<details class="study-self-check" data-check-key="17s:6"><summary>In the Huss 2008 meta-analysis of preventive home visits, which trials reduced functional decline and in which age groups was mortality reduced?</summary>
+
+<strong>Multidimensional assessment with clinical examination reduced functional decline; mortality fell under 77 years</strong> (not >80), with nonsignificant effects on nursing-home placement. (<a href="?chapter=17#p244">p244</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="17s:7"><summary>What did the Gomes 2013 meta-analysis find for home-based palliative care?</summary>
+
+<strong>Home-based palliative care increased dying at home and lowered symptom burden,</strong> with no impact on caregiver grief. (<a href="?chapter=17#p244">p244</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="17s:8"><summary>Which feature of home-based primary care teams had a positive influence in the Stall 2014 review?</summary>
+
+<strong>An interprofessional team holding regular meetings with after-hours support</strong> drove positive outcomes, decreasing ED visits, hospital admissions/days, and long-term care admissions/days. (<a href="?chapter=17#p244">p244</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="17s:9"><summary>What is the woodwork (moral hazard) effect in long-term services and supports (LTSS)?</summary>
+
+<strong>Broad LTSS draws impaired elders unlikely to enter institutions, substituting paid care</strong> for informal care so costs exceed savings; no precise targeting tool exists. (<a href="?chapter=17#p245">p245</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="17s:10"><summary>Which activities of daily living (ADLs) are called late-loss ADLs?</summary>
+
+<strong>Bed mobility, toileting, transferring, and eating</strong> are late-loss ADLs; public LTSS best prevents institutionalization among elders without significant impairment in these four. (<a href="?chapter=17#p245">p245</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="17s:11"><summary>How do CAPABLE and MIND at Home differ in team composition and trial outcomes?</summary>
+
+<strong>CAPABLE (5-month OT/nurse/handyperson) improves ADLs, cuts hospital/LTC use/costs;</strong> MIND at Home (CHWs, dementia team) delays transition, reduces unmet needs and inpatient/LTSS costs, improves QoL. (<a href="?chapter=17#p239">p239</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="17s:12"><summary>Which populations are targeted by preventive home visits versus home-based primary care (HBPC), and what defines the two axes of the home-care continuum?</summary>
+
+<strong>Preventive visits target independent elders; HBPC serves frail, chronically disabled patients;</strong> axes span nonmedical–medical intensity and chronic (months–years) to acute/episodic (days–weeks, discharge plan) care. (<a href="?chapter=17#p241">p241</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="17s:13"><summary>Under Israeli MoH rules, what separates Frail (תשוש), Mentally Frail (תשוש נפש), and Complex Nursing (סיעודי מורכב)?</summary>
+
+<strong>Frail: partial ADL (Welfare); Mentally Frail: ambulatory dementia, full ADL, 24h supervision;</strong> Complex: permanent Nursing/Mentally Frail plus stage 3–4 pressure injury, tracheostomy, prolonged IV/dialysis. (<a href="?chapter=17#p240">p240</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="17s:14"><summary>In an Israeli general hospital, who is authorized to classify a MoH Code (קוד), rehabilitation status, and chronic mechanical ventilation?</summary>
+
+<strong>Only the MoH District Geriatrician approves Code eligibility; geriatricians or PM&R classify Rehabilitation;</strong> respiratory ICU/pulmonology specialists classify chronic ventilation (hospital geriatricians handle Nursing/Mentally Frail/Complex). (<a href="?chapter=17#p242">p242</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="17s:15"><summary>In Israel, who funds a nursing-ward resident's hearing aid or urology consult, and what are the newest Israeli nursing-benefit, institutionalization, and welfare-registration figures?</summary>
+
+<strong>The resident's health fund covers specialist consults and hearing aids;</strong> end-2025 figures: ~392,000 (~30%, OECD ~12%) BTL nursing, ~54,000 (~4%) institutionalized, ~201,200 welfare-registered (65+). (<a href="?chapter=17#p237">p237</a>)
+
+</details>
 
 Past-exam questions linked to this chapter (16): [2020 Q27](?chapter=bank&q=mcq-08f6970a2d4d053f15197beb) · [2020 Q79](?chapter=bank&q=mcq-64017e896e68192670a11fe2) · [2020 Q85](?chapter=bank&q=mcq-9af80dd50d3021366172470f) · [2020 Q89](?chapter=bank&q=mcq-265a3f4cda33cedc748cb1e7) · [December 2021 Q42](?chapter=bank&q=mcq-914ae4da60a23fa3609f9656) · [June 2022 Q8](?chapter=bank&q=mcq-e67fa2aa6374604736fbf3dd) · [June 2022 Q58](?chapter=bank&q=mcq-f5025ceee46f239e675bf3b4) · [June 2022 Q96](?chapter=bank&q=mcq-ddef9cf1f78256b78075c984) · [June 2023 Q14](?chapter=bank&q=mcq-693f1143542d4d4e9cf87a06) · [June 2023 Q86](?chapter=bank&q=mcq-971cda5e21170c33b0d0b53a) · [June 2023 Q90](?chapter=bank&q=mcq-4b44b39c5b0c8af6453401f9) · [May 2024 Q76](?chapter=bank&q=mcq-ab246d8a80dcfd2a5a047994) · [September 2024 Q47](?chapter=bank&q=mcq-3743629a1b555477421d2cd9) · [September 2024 Q58](?chapter=bank&q=mcq-a02930b506592f438ff8cb02) · [June 2025 Q13](?chapter=bank&q=mcq-ff5dff1131122d86e4378271) · [June 2026 Q96](?chapter=bank&q=mcq-f236daa600ddb2c31e2d699f)
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>House calls and home-based primary care</strong></p>
-<ul>
-<li>Comparing office evaluations with in-home assessment, a <strong>substantial minority</strong> of patients had important problems found <strong>only on the home visit</strong>, and almost all had problems at home that raised the risk of morbidity or functional decline. <span class="hams-cite">(Ham's p. 65)</span></li>
-<li>A systematic review of HBPC (2010–2020) found fewer hospital admissions, ED visits, shorter hospital stays and fewer long-term care admissions, plus <strong>decreased caregiver burden</strong> and better quality of life. <span class="hams-cite">(Ham's p. 65)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Dementia care at home</strong></p>
-<ul>
-<li>Comprehensive, coordinated dementia care at home includes <strong>caregiver education, support and respite</strong>. <span class="hams-cite">(Ham's p. 65–66)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Hospital at Home</strong></p>
-<ul>
-<li>Conditions shown suitable for Hospital at Home in early programs: <strong>community-acquired pneumonia</strong>, exacerbations of <strong>COPD or heart failure</strong>, <strong>cellulitis</strong>, <strong>DVT and PE</strong>, volume depletion/dehydration, <strong>UTI and urosepsis</strong>. <span class="hams-cite">(Ham's p. 66)</span></li>
-<li>A <strong>2009</strong> meta-analysis: Hospital at Home patients were more satisfied, care was less expensive, and the risk of death at <strong>6 months</strong> was reduced by <strong>38%</strong> compared with controls. A later Cochrane update found that admission-avoidance Hospital at Home probably makes little or no difference to mortality at that time point (Current practice line above). <span class="hams-cite">(Ham's p. 66)</span></li>
-</ul>
-</div>

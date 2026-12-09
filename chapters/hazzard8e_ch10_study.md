@@ -6,80 +6,249 @@ Every clinician must be able to evaluate decision-making capacity for common cli
 
 ## Autonomy, paternalism, and the four elements of capacity
 
-**Autonomy** is self-determination, bounded by resources, opportunity, societal and legal prohibitions, and the rights of others; real-world decisions also involve emotion and personal or community relationships. **Paternalism**—limiting autonomy to prevent harm to self or others, or to prevent missing a substantial benefit—is never justified merely by the risky choice or its probable adverse consequences (such as heavy drinking or hang gliding). Overriding autonomy is justified only when the person lacks capacity to make that specific decision and understand its consequences. In patients with cognitive impairment or a clouded sensorium (fixed brain lesions, dementia, or delirium), clinicians balance three imperatives: respecting patient rights, protecting the person, and considering public safety.
+**Autonomy** is self-determination in medical care. Real-world choices also involve emotion and personal or community relationships. Autonomy is bounded by three main factors:
 
-**Competence** is a legal ruling by a judge determining whether an individual requires a court-appointed guardian for specific area(s). By contrast, **decisional capacity** is a task-specific, potentially time-limited clinical judgment made at the bedside by the treating clinician without routine court action or mandatory specialist consultation. Neither incompetence nor incapacity can be determined solely from a medical diagnosis, age, education level, or personal eccentricity; adjudication combines decisional capacity with demonstrated ability or inability to carry out a plan. Frame every assessment narrowly around the concrete decision at hand (surgery today, safe home medication use, or finances) so the conclusion guides care without implying a broader loss of rights, and ensure patients who agree with recommendations receive the same disclosure as those who refuse.
+- Available resources and opportunity
+- Legal prohibitions
+- The rights of others
 
-Making a capable decision requires **four necessary elements**:
+**Paternalism** limits autonomy to prevent harm or secure a major benefit. Risky choices alone never justify paternalism. Clinicians may override autonomy only when a patient lacks capacity for that specific choice. The patient must be unable to understand its consequences.
 
-- **Understanding:** Comprehending appropriately communicated relevant information, retaining it long enough for discussion, and perceiving the relationship between interventions and outcomes. Before judging understanding impaired, explain clearly without jargon and remove sensory, literacy, and language barriers (hearing aids, prescription glasses, interpreter); also account for interference from aphasia, delirium, or depression. Begin by asking what the patient thinks is happening, then ask them to explain the illness, options, and consequences of declining in their own words rather than accepting verbatim repetition.
-- **Appreciation:** Recognizing how the disclosed facts apply to one's own circumstances, with insight into the advantages, disadvantages, risks, benefits, and personal life consequences of each option. Asking at both the start and end of the discussion what the patient understands and what consequences follow from their choice verifies understanding and appreciation together.
-- **Reasoning:** Manipulating information to compare alternatives and their consequences within the patient's own values and beliefs, and justifying a rationale for that comparison. Opposite choices (comfort at home versus intensive life-prolonging treatment) can both reflect intact reasoning.
-- **Expressing a choice:** Articulating a clear decision about the specific matter—the **lowest bar** for capacity, yet still vulnerable to language lesions, frontal lobe damage, or severe global cognitive impairment. Reliable communication need not be fluent speech; verify that halting or paraphasic responses represent the patient's true intent rather than letting relatives answer for them.
+A clouded sensorium or cognitive impairment occurs with fixed brain lesions, dementia, or delirium. In these patients, clinicians balance three core imperatives:
 
-Reasoning does not require making a choice clinicians or society consider rational. Even a refusal with grave consequences does not negate self-determination, although refusal should be probed to exclude misunderstanding or reversible barriers; a plausible rationale grounded in personal or religious values offers secondary evidence against delusional or incoherent beliefs. Inconsistency with prior choices is a **red flag** warranting exploration for cognitive or psychiatric illness (or difficulty remembering disclosed facts), but does not by itself remove the right to decide. A capable patient may also voluntarily forego hearing medical details or choosing and **delegate decision making** to another person (**waiver of informed consent**) based on personal, family, societal, or cultural preferences.
+- Respecting patient rights
+- Protecting the person
+- Considering public safety
 
-Hazzard 8e: <a href="?chapter=10#p151">p151</a>–<a href="?chapter=10#p152">152</a> (<a href="?chapter=10#book-table-10-1">Table 10-1</a>), <a href="?chapter=10#p154">p154</a> · Harrison 22e: pp70–71, 3877 · Tested: [September 2024 Q77](?chapter=bank&q=mcq-3cb7ddba4d5a84d56620fbae)
+### Competence, capacity, and narrow assessment
+
+**Competence** is a legal ruling by a judge on whether an adult needs a guardian. By contrast, decisional capacity is a task-specific, time-limited clinical judgment made at the bedside. The treating clinician assesses it without routine court action or specialist consultation. Adjudication combines decisional capacity with demonstrated ability or inability to carry out a plan.
+
+Neither incompetence nor incapacity follows from a diagnosis, age, education, or eccentricity alone. Frame every assessment narrowly around the concrete decision at hand. Examples include surgery today, safe home medication use, or finances.
+
+A narrow scope guides care without implying a broader loss of rights. Give patients who agree with recommendations the same disclosure as those who refuse. Making a capable decision requires **four necessary elements**, summarized below.
+
+| Element | What it tests | Bedside technique & adjustments |
+| :--- | :--- | :--- |
+| Understanding | Grasping disclosed facts, retaining them during discussion, and linking interventions to outcomes | Use plain language; remove hearing, vision, literacy, and language barriers; ask the patient to explain in their own words |
+| Appreciation | Recognizing how facts apply personally, including risks, benefits, and life consequences | Ask at the start and end what the patient understands and what follows from their choice |
+| Reasoning | Comparing options and consequences within personal values and explaining a rationale | Accept coherent value-based logic; opposite choices (comfort at home vs intensive care) can both reflect intact reasoning |
+| Expressing a choice | Communicating a clear decision (lowest bar for capacity) | Vulnerable to aphasia, frontal damage, or severe impairment; verify halting speech rather than letting relatives answer |
+
+### Reasoning, refusal, and waiver of consent
+
+Reasoning does not require a choice that clinicians or society view as rational. Refusing treatment does not negate self-determination, even when consequences are grave. Still, refusal warrants probing for misunderstanding or reversible barriers. A plausible rationale grounded in personal or religious values offers secondary evidence against delusions.
+
+Inconsistency with prior choices is a **red flag** for cognitive illness, psychiatric illness, or poor recall. However, inconsistency alone does not remove decision-making rights. A capable patient may also forego medical details and delegate choices to another person. This *waiver of informed consent* can reflect personal or cultural preferences.
+
+<p class="section-sources">Sources: <a href="?chapter=10#p151">Hazzard p. 151–152</a> (<a href="?chapter=10#book-table-10-1">Table 10-1</a>), <a href="?chapter=10#p154">p. 154</a>; Harrison 22e pp. 70–71, 3877.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-3cb7ddba4d5a84d56620fbae">Asked 1x · 2024</a></p>
 
 ## Guardianship, informal management, and scope of protection
 
-Formal **guardianship** falls into two broad categories—**guardianship of finance** (money and property) and **guardianship of person** (safety, medical care, living arrangements, and support services)—with modern practice favoring **limited guardianship** restricted to specific domains of demonstrated incapacity. Not every incapacitated adult requires judicial action: informal family care management is common (no statistics exist), and formal adjudication is often unnecessary when a **power of attorney (POA)** for finances or a **durable POA** for health affairs was granted beforehand and concerned parties agree.
+Formal **guardianship** divides into guardianship of finance and guardianship of person. Guardianship of finance covers money and property. Guardianship of person covers safety, medical care, living arrangements, and support services. Modern practice favors limited guardianship restricted to domains of demonstrated incapacity.
 
-Court appointment provides judicial oversight, though appointed surrogates vary widely in suitability, and family closeness alone does not guarantee knowledge of prior wishes, freedom from conflict, or practical competence. Capacity often goes unchallenged when informal supports cover daily needs, surfacing only when a complex decision or safety crisis occurs. Israeli statutory alternatives—enduring POA, urgent hospital activation, temporary medical decision-maker, supported decision-making, and least-restrictive guardianship—are covered in Hebrew in the Israeli context section below.
+Not every incapacitated adult requires judicial action. Informal family care management is common, though no statistics exist. Formal adjudication is often unnecessary when a financial **power of attorney (POA)** or health care POA exists. Concerned parties must also agree on the plan.
 
-Hazzard 8e: <a href="?chapter=10#p152">p152</a>–<a href="?chapter=10#p153">153</a>
+Court appointment provides judicial oversight, though appointed surrogates vary widely in suitability. Family closeness alone never guarantees knowledge of prior wishes, freedom from conflict, or practical competence. Capacity often goes unchallenged when informal supports cover daily needs. It may surface only during a complex decision or safety crisis.
+
+> Current practice (not the book): Israeli law favors alternatives over guardianship, including enduring power of attorney (urgent hospital activation; 2026 payment-account authority), supported decision-making, and a 6-month temporary medical decision-maker when family agrees.
+
+### Israeli alternatives to guardianship
+
+Under Israeli law, adults aged 18 years or older are presumed capable unless restricted by law or court ruling. Courts appoint a **guardian** only as a last resort when three conditions hold:
+
+- Rights or needs would suffer without protection
+- No enduring POA is deposited
+- No less-restrictive alternative suffices
+
+Any guardianship order must minimize scope and duration. Courts must respect advance guardianship directives. Urgent guardianship must never be sought solely to refuse life-prolongation under the Dying Patient Act.
+
+| Israeli mechanism | Eligibility & execution | Scope, activation & limits |
+| :--- | :--- | :--- |
+| Supported decision-making | Family court appoints for an adult able to decide with support; requires mutual consent and Administrator General info session within 45 days before filing | Preserves full capacity; 3 types: relative (3-month initial order, 60-day orientation), volunteer (≥5 hours + 6 sessions in 18 months; max 5 adults, or 20 with 40 hours), professional (≥40 hours + 8 sessions in 18 months + ≥3 years experience; max 20 adults) |
+| Enduring POA (full vs medical-only) | Principal ≥18 with capacity; full POA signed before trained lawyer without proxy present; medical-only POA signed before any lawyer, physician, social worker, psychologist, or nurse | Proxy ≥18 (not paid provider or drafter; max 3 non-relatives); deposit required to activate (undeposited medical POA expires in 1 year); routine approval ~3 business days; inactive reminder every 3 years; 2024 Amendment 21 sets 60-day review for restricted property/fees; 2026 Amendment 24 affirms payment-account authority; barred under Dying Patient Act |
+| Temporary medical decision-maker | Urgent non-emergency care (not psychiatric admission) when lacking a guardian or active POA; priority goes to person named in unactivated POA or advance directives | Family priority: spouse > adult child > parent > adult sibling (full agreement, no patient objection); specialist → social worker → hospital director (or health plan district physician); valid 6 months with re-verification before care and discharge; 24-hour stay on court notice; expires immediately on guardianship filing or POA activation |
+
+### Activation rules and supporter limits
+
+An enduring **POA** activates only when the principal cannot understand the specific issue despite accommodations. Age, malignancy, or unaided hearing loss alone never triggers activation. Activation requires notifying designees and filing a declaration with a specialist opinion, never sole proxy discretion. The patient resumes deciding if capacity returns.
+
+Urgent non-delayable hospital care allows immediate proxy consent under specific safeguards. All joint proxies must commit in writing to seek confirmation. Clinicians must attach formal approval within 5 days or document any delay.
+
+A court-appointed **supporter** obtains medical information, explains options plainly, and accompanies the patient to care. Implementing already-made choices requires an explicit request and documented agency authorization. The supporter never decides or signs for surgery, directives, or general banking. Third parties cannot require the supporter's presence or approval.
+
+Supporters must hold monthly documented meetings to track ongoing support. They must also fulfill three key statutory duties:
+
+- Report cognitive decline that prevents supported decisions
+- Avoid any illegal acts
+- Seek prior court approval for transactions involving themselves or relatives
+
+<p class="section-sources">Sources: <a href="?chapter=10#p152">Hazzard p. 152–153</a>; Israeli Legal Capacity and Guardianship Law 1962, ss. 2, 32א–35א, 47א, 67ב, 74א (Amendments 21 [2024] & 24 [2026]); Supported Decision-Making Regulations 2024 (K.T. 11262); Joint Ministry of Health & Administrator General Directive (07.08.2023); Patient's Rights Law 1996, Amendment 16 (ss. 14א–14ג, 2024).</p>
 
 ## Neurocognitive processes, assessment tools, and voluntarism
 
-Decisional incapacity is common and frequently overlooked: in medical inpatients, incapacity prevalence is **26%** (95% confidence interval [CI] 18%–35%) compared with **2.8%** (95% CI 1.7%–3.9%) in healthy older controls, yet clinicians recognize it in only **42%** (95% CI 30%–53%) of affected patients (current practice, [Sessums et al., *JAMA* 2011](https://pubmed.ncbi.nlm.nih.gov/21791691/)). Clinicians evaluate decision making in two complementary ways: testing underlying cognitive dysfunction and directly observing the patient's decision-making process.
+Decisional incapacity is common and frequently overlooked. It affects **26%** of medical inpatients (95% confidence interval, 18%–35%). By contrast, only 2.8% of healthy older controls are affected (95% CI, 1.7%–3.9%). Clinicians recognize only 42% of cases (95% CI, 30%–53%).
 
-Three critical cortical functions support—but never substitute for—the four capacity elements:
+Clinicians evaluate decision making by testing cognitive dysfunction and directly observing the decision process. Three critical cortical functions support, but never substitute for, the four capacity elements. Immediate memory holds new facts over seconds, such as repeating three named words. Language comprehension predicts understanding, whereas expressive lesions cause paraphasic errors that misrepresent intent.
 
-- **Immediate memory:** Immediate registration and repetition of newly presented items over seconds (such as repeating three named words), enabling facts to be held during discussion (Harrison 22e, p3380; Hazzard p153 prints *"rehearsed or consolidated materials"* *sic*, which describes long-term memory).
-- **Language:** Comprehension strongly correlates with understanding decision information, while expressive cortical lesions cause word misuse, word substitutions, or paraphasic errors that misrepresent the patient's intent.
-- **Frontal lobe (executive) function:** Concentrating (filtering internal and external distracting stimuli), expressing oneself, abstract reasoning, organizing and self-applying information, initiating action, problem solving, self-monitoring, and judgment. Frontal dysfunction can impair **all four** decision-making elements—understanding, appreciation, reasoning, and expressing a choice (Hazzard p153 omits *"appreciation"* in its summary clause *sic*)—even when social conversation sounds fluent.
+**Frontal lobe (executive) function** can impair all four capacity elements even when conversation sounds fluent. Key affected executive skills include:
 
-Brief cognitive screens serve as triggers for deeper evaluation, and item-level performance helps predict how specific deficits affect a choice, but **no single cutoff score determines capacity**. When screening is used, Hazzard recommends cortical-plus-frontal tools such as the **St Louis University Mental Status (SLUMS)** examination or the **Montreal Cognitive Assessment (MoCA)**, reserving detailed neuropsychological testing for complex or research cases. Because standard cognitive screens correlate poorly with specific consent capacity (current practice, Harrison 22e, p3877), the **Mini-Mental State Examination (MMSE)** is informative only at extremes—scores **`<20`** increase incapacity likelihood (**likelihood ratio [LR] 6.3**, 95% CI 3.7–11), **`20–24`** have no meaningful effect (**LR 0.87**, 95% CI 0.53–1.2), and **`>24`** lower likelihood (**LR 0.14**, 95% CI 0.06–0.34) without excluding executive deficits. To structure the bedside evaluation directly, validated capacity instruments include the **Aid to Capacity Evaluation (ACE)** (best-supported brief bedside tool: **LR+ 8.5** [95% CI 3.9–19], **LR− 0.21** [95% CI 0.11–0.41]), the **MacArthur Competence Assessment Tool–Treatment (MacCAT-T)** (assesses all four elements with high interrater reliability, though lengthy in ill older adults), and the **Capacity to Consent to Treatment Instrument (CCTI)** (validated in mild-to-moderate Alzheimer disease [AD]), applied along **Drane's three-level sliding scale**, in which higher-risk decisions demand a progressively stricter capacity threshold (current practice, [Sessums et al., *JAMA* 2011](https://pubmed.ncbi.nlm.nih.gov/21791691/); [Grisso et al., *Psychiatr Serv* 1997](https://pubmed.ncbi.nlm.nih.gov/9355168/); [Drane, *JAMA* 1984](https://pubmed.ncbi.nlm.nih.gov/6748193/)).
+- Concentration and abstract reasoning
+- Organizing information and initiating action
+- Problem solving, self-monitoring, and judgment
 
-Capable consent also requires **voluntarism**: power of choice free from force, fraud, deceit, duress, overreaching, or other coercion (Nuremberg Code) and free from legal undue influence by shared values, inducements, persuasion, or force. Ask *why* the patient is choosing as they are—in private when caregivers or relatives may have financial or other secondary gain—recognizing that judging undue influence remains a clinical judgment. Address reversible psychological factors (emotional distress, life history, pain and suffering, genuineness, coherence with prior life choices, and power relationships) that may alter a choice in the moment. Finally, five **interaction-context** domains—**trust, cultural competence, information quality, provider competence, and communication quality**—shape understanding and appreciation; clinicians themselves can exert subtle or blatant coercion, and **narrative ethics** helps align care with the patient's context and values.
+### Cognitive screens and structured capacity tools
 
-Hazzard 8e: <a href="?chapter=10#p151">p151</a>, <a href="?chapter=10#p153">p153</a>–<a href="?chapter=10#p154">154</a> · Harrison 22e: pp3380, 3877, 3880
+Brief cognitive screens trigger deeper evaluation, and item-level deficits help predict how impairment affects a choice. However, **no single cutoff score determines capacity**. Hazzard recommends screens like the St Louis University Mental Status (SLUMS) examination or Montreal Cognitive Assessment (MoCA). These tests cover cortical and frontal domains, reserving formal neuropsychological testing for complex or research cases.
+
+| Instrument | Performance or role | Bedside interpretation |
+| :--- | :--- | :--- |
+| Mini-Mental State Examination (MMSE) | `<20` likelihood ratio (LR) **6.3** (95% CI 3.7–11); `20–24` LR 0.87; `>24` LR 0.14 | Informative only at extremes; `>24` never excludes frontal executive deficits |
+| Aid to Capacity Evaluation (ACE) | Positive LR **8.5** (95% CI 3.9–19); negative LR 0.21 (95% CI 0.11–0.41) | Best-supported brief structured bedside capacity tool |
+| MacArthur Competence Assessment Tool–Treatment (MacCAT-T) | Assesses all four capacity elements with high interrater reliability | Thorough structured interview, though lengthy in acutely ill older adults |
+| Capacity to Consent to Treatment Instrument (CCTI) | Validated in mild-to-moderate Alzheimer disease | Structured vignette-based assessment of treatment consent |
+| Drane's three-level sliding scale | Adjusts strictness to risk-benefit ratio | Higher-risk decisions demand a progressively stricter capacity threshold |
+
+> Current practice (not the book): Standard cognitive screens correlate poorly with consent capacity; use structured capacity tools (ACE, MacCAT-T, or CCTI) applied along Drane's three-level risk-adjusted sliding scale.
+
+### Voluntarism and the interaction context
+
+Capable consent also requires **voluntarism**, meaning a choice free from undue influence. Under the Nuremberg Code, consent must be free from:
+
+- Force, fraud, or deceit
+- Duress, overreaching, or coercion
+
+Ask *why* the patient is choosing as they are, interviewing privately when relatives may have secondary gain. Judging undue influence remains a clinical judgment. Address reversible factors such as pain and emotional distress. Also weigh power relationships and coherence with prior life choices.
+
+Clinicians themselves can exert subtle or blatant coercion. Narrative ethics helps align care with the patient's context and values. Five **interaction-context** domains shape understanding and appreciation:
+
+- Trust
+- Cultural competence
+- Information quality
+- Provider competence
+- Communication quality
+
+<p class="section-sources">Sources: <a href="?chapter=10#p151">Hazzard p. 151</a>, <a href="?chapter=10#p153">p. 153–154</a>; Harrison 22e pp. 3380, 3877, 3880; <a href="https://pubmed.ncbi.nlm.nih.gov/21791691/">Sessums et al., <em>JAMA</em> 2011</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/9355168/">Grisso et al., <em>Psychiatr Serv</em> 1997</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/6748193/">Drane, <em>JAMA</em> 1984</a>.</p>
 
 ## Task-specific capacities: medical decisions, self-care, and finances
 
-Because decisional incapacity is task-specific, deficits in one area do not predict incapacity in another:
+Decisional incapacity is task-specific, so deficits in one domain do not predict incapacity in another. **Medical decisions**, especially treatment consent or refusal, often trigger the first capacity evaluation.
 
-- **Medical decisions and documentation:** Treatment consent or refusal often prompts the first capacity evaluation. In most cases, documenting a formal cognitive test score is unnecessary; a thoughtful interview and written description of specific functional abilities and deficits—the condition, alternatives including no treatment, potential outcomes, personal appreciation, reasoning and values, and expressed choice—is sufficient. Identify the exact option declined (refusing an invasive procedure may coexist with accepting analgesia or monitoring) rather than reducing consent to obedience.
-- **Self-care and home safety:** Distinguish eccentricity or denial from dangerous cognitive impairment. Gross short-term memory loss impairs daily life, while subtle **frontal lobe dysfunction** (inability to plan, initiate, monitor, and self-correct) poses high safety risk. Combining frontal testing findings, demonstrated inability to care for oneself (corroborated by concrete collateral observations such as spoiled food or missed medications), and inability to accept safe support often justifies intervention. Conversely, patients unable to perform **instrumental activities of daily living (IADLs)** such as organizing medications or cooking who recognize the risk and accept workable help (home care or meal-delivery services) may retain intact capacity to solve those problems. A **structured self-care assessment** tests four steps: (1) understand and appreciate the known functional problem, (2) understand and appreciate the practicality, risks, and benefits of options, (3) choose an option, and (4) explain why it is preferable to alternatives.
-- **Finances:** Financial ability can fail while medical and self-care capacities remain intact. Unpaid bills or gross errors in handling money warrant supervision, and an occupational therapist or neuropsychologist can assist in uncertain cases. With adequate insight and a reliable helper, granting a **POA for finances** suffices; if the patient refuses to relinquish control or judicial oversight is advisable, pursue **guardianship of finance**.
+Most medical cases do not require documenting a formal cognitive test score. Identify the exact option declined rather than equating consent with obedience. Refusing an invasive procedure can coexist with accepting analgesia or monitoring. Instead, document a focused interview covering:
 
-Hazzard 8e: <a href="?chapter=10#p154">p154</a>
+- The condition, alternatives (including no treatment), and outcomes
+- Personal appreciation, reasoning, values, and expressed choice
+
+Under Israeli law, informed consent requires disclosing six core facts before treatment. Patients must understand these details before deciding:
+
+- Diagnosis and prognosis
+- Treatment nature and expected benefit
+- Risks and pain
+- Alternatives, including no treatment, and whether care is experimental
+
+Six First-Schedule procedures require **written consent** under Israeli law. If the patient cannot sign, two witnesses plus chart documentation are required:
+
+- Surgeries beyond minor surgery
+- Vascular catheterizations
+- Dialysis
+- Ionizing radiation
+- In vitro fertilization
+- Chemotherapy for malignancy
+
+### Self-care, home safety, and finances
+
+Self-care and home safety evaluations must distinguish eccentricity or denial from dangerous cognitive impairment. Gross short-term memory loss impairs daily life. Subtle **frontal lobe dysfunction** impairs the ability to plan, initiate, monitor, and self-correct. This deficit poses a high safety risk.
+
+Combining frontal findings with collateral evidence, such as spoiled food or missed medications, reveals real-world risk. Inability to accept safe support alongside these findings often justifies intervention. Conversely, some patients cannot perform instrumental activities of daily living (IADLs). Those who recognize the risk and accept workable help, like home care or meal delivery, may retain capacity.
+
+Clinicians can evaluate problem-solving systematically at the bedside. A **structured self-care assessment** tests four sequential steps:
+
+| Step | Functional ability tested |
+| :--- | :--- |
+| 1 | Understand and appreciate the known functional problem |
+| 2 | Understand and appreciate the practicality, risks, and benefits of options |
+| 3 | Choose a workable option |
+| 4 | Explain why that choice is preferable to alternatives |
+
+### Financial capacity
+
+**Finances** represent a distinct domain that can fail while medical and self-care capacities remain intact. Unpaid bills or gross errors in handling money warrant supervision. An occupational therapist or neuropsychologist can assist in uncertain cases.
+
+With adequate insight and a reliable helper, a financial POA suffices. If the patient refuses or judicial oversight is needed, pursue guardianship of finance.
+
+<p class="section-sources">Sources: <a href="?chapter=10#p154">Hazzard p. 154</a>; Israeli Patient's Rights Law 1996, ss. 13–14, First Schedule.</p>
 
 ## Legal documents, temporary incapacity, assent, and research consent
 
-Capacity thresholds vary across **legal documents**. **Testamentary capacity** (making or revising a last will and testament) is generally felt to be retained even after ongoing financial management and other complex capacities are lost: recalling what one is doing with the estate and expressing some logic behind distribution choices is usually sufficient, alongside checking voluntarism privately. Appointing a **durable POA for health care** (a trusted health care proxy) carries a similarly lower threshold—identifying who would be best suited and why. By contrast, **instructional advance directives** specifying future medical treatments require conceptualizing abstract hypothetical scenarios that can be challenging even for cognitively intact adults. Document the specific instrument evaluated rather than rendering a blanket judgment.
+Capacity thresholds vary across legal instruments. Clinicians should document the specific instrument evaluated rather than giving a blanket judgment. **Testamentary capacity**, or making or revising a will, is often retained after ongoing financial management is lost.
 
-When incapacity may be **transient or uncertain**—such as in delirium or after a recent stroke—postpone non-urgent decisions if feasible and reassess once capacity recovers. If a decision cannot wait, rely on an interim surrogate (informal surrogate, designated health care proxy, or temporary guardian) limited to urgent care while clarifying prognosis. Follow known prior wishes; if prior wishes are unknown during uncertainty, err on the side of **aggressive protection of life or continued function** until the patient can express wishes or the permanence and extent of impairment become clear.
+For a will, recalling what one is doing with the estate and expressing some distribution logic suffices. Clinicians must also check voluntarism privately. Appointing a durable POA for health care carries a similarly lower threshold. The patient only needs to identify who is best suited and why.
 
-Surrogates (formal or informal) should apply **substituted judgment** first—deciding as the patient would have decided ("standing in their shoes") from prior wishes and long-held beliefs—and use **best interests** (objectively weighing risks, benefits, and burdens) when prior preferences cannot be established. Because cognitive impairment lies on a continuum, patients unable to give full informed consent should still participate: **assent** reflects present willingness to cooperate with a care plan (even severely impaired adults can indicate pleasure or pain). Combining surrogate informed consent with patient assent (**assent-consent model**) is central to shared decision making and may be essential when cooperation is required to perform an intervention.
+| Context or document | Capacity threshold | Key clinical or Israeli legal rule |
+| :--- | :--- | :--- |
+| Testamentary will | Lower threshold | Know estate scope and distribution rationale; verify voluntarism privately |
+| Durable health care proxy | Lower threshold | Identify trusted proxy and why; in Israel, medical-only POA is invalid under Dying Patient Act |
+| Instructional advance directives | Higher threshold | Requires conceptualizing abstract future scenarios, challenging even for intact adults |
+| Clinical research | Highest threshold | Requires greater capacity than standard care plus dual assent-consent and private voluntarism check |
+| Dying Patient Act vs acute care | Terminal ≤6 months only | Acute non-terminal ICU or surgical incapacity uses enduring/medical POA, not Dying Patient Act |
 
-In **clinical research**, risks and benefits are more abstract than in established care, so decisional capacity must be **even greater** than for accepting or declining standard treatment. Dual decision making (surrogate consent plus patient assent) is especially important for cognitively impaired participants, and explicitly probing voluntarism—asking *why* the patient or surrogate is volunteering—is vital.
+### Transient incapacity, surrogates, and research consent
 
-Hazzard 8e: <a href="?chapter=10#p151">p151</a>, <a href="?chapter=10#p153">p153</a>, <a href="?chapter=10#p154">p154</a>–<a href="?chapter=10#p155">155</a> (<a href="?chapter=26#p366">Ch 26 p366</a>, <a href="?chapter=72#p1102">Ch 72 pp1102–1103</a>) · Harrison 22e: pp71, 3877
+Incapacity may be transient or uncertain, as in delirium or after a recent stroke. Postpone non-urgent decisions when feasible and reassess once capacity recovers. If a decision cannot wait, use an interim surrogate for urgent care while clarifying prognosis. Follow known prior wishes, or err toward **aggressive protection of life or continued function** until clarity emerges.
+
+Surrogates apply **substituted judgment** first, deciding as the patient would from prior wishes and long-held beliefs. When prior preferences cannot be established, surrogates use objective best interests. Because impairment lies on a continuum, patients unable to give full consent should still express assent. Assent reflects present willingness to cooperate, pleasure, or pain.
+
+Combining surrogate informed consent with patient assent defines the assent-consent model of shared decision making. This model is central when patient cooperation is needed. In clinical research, risks and benefits are more abstract than in established care. Research capacity must be **even greater** than for standard care, and checking *why* participants volunteer is vital.
+
+### Treatment without consent and the Dying Patient Act
+
+Israel's Patient's Rights Law permits treatment without consent in three specific settings. Clinicians must document which legal pathway applies:
+
+- Non-First-Schedule care when the patient cannot consent and has no representative or objection
+- Ethics committee override in grave danger expecting marked improvement and retroactive consent
+- Immediate emergencies, requiring 3 physicians for First-Schedule procedures, never for elective or next-day surgery
+
+Under the **Dying Patient Act 2005**, advance directives and Dying Patient proxies apply only in terminal illness. The responsible physician must certify an incurable condition with up to 6 months life expectancy. Sometimes an incapacitated Dying Patient lacks valid directives, a proxy, or a committee ruling. The physician then decides while weighing an explicit declaration from a close person (*adam karov*).
+
+An *adam karov* is a devoted relative or close friend with ongoing contact with the patient. Their declaration states the patient's wish not to prolong life.
+
+<p class="section-sources">Sources: <a href="?chapter=10#p151">Hazzard p. 151</a>, <a href="?chapter=10#p153">p. 153</a>, <a href="?chapter=10#p154">p. 154</a>–<a href="?chapter=10#p155">155</a> (<a href="?chapter=26#p366">Ch 26 p. 366</a>, <a href="?chapter=72#p1102">Ch 72 pp. 1102–1103</a>); Harrison 22e pp. 71, 3877; Israeli Patient's Rights Law 1996, s. 15; Dying Patient Act 2005.</p>
+
+## Book quirks
+
+- Hazzard p. 153 prints "rehearsed or consolidated materials" when defining immediate memory, which describes long-term rather than immediate registration.
+- Hazzard p. 153 omits "appreciation" in its summary clause on frontal executive dysfunction, though all four capacity elements can be impaired.
 
 ## Key numbers
 
-**Core assessment**
-- **Four capacity elements:** understanding, appreciation, reasoning, expressing a choice (lowest bar); supported by **3** cortical functions (immediate memory, language, frontal executive function) (<a href="?chapter=10#p151">p151</a>–<a href="?chapter=10#p153">153</a>, <a href="?chapter=10#book-table-10-1">Table 10-1</a>). *Asked September 2024.*
-- **Structured self-care steps:** **4** (problem, options/risks/benefits, choice, rationale); **interaction context:** **5** domains (<a href="?chapter=10#p154">p154</a>).
+### What the exam asked
 
-**Epidemiology, screens, and validated tools**
-- **Incapacity prevalence & recognition (*JAMA* 2011):** **26%** medical inpatients vs **2.8%** healthy older controls; clinician recognition **42%**.
-- **MMSE LRs (*JAMA* 2011):** **`<20`** → **LR 6.3**; **`20–24`** → **LR 0.87** (no effect); **`>24`** → **LR 0.14** (never excludes frontal deficits); no single cutoff decides capacity (<a href="?chapter=10#p153">p153</a>).
-- **ACE (*JAMA* 2011):** **LR+ 8.5**, **LR− 0.21** (best-supported brief bedside capacity tool).
+- **2026:** Decision supporters gather info without signing; urgent surgery activates an enduring POA.
+- **2024:** Capacity needs Understanding, Appreciation, Reasoning, Expression; non-terminal surgery uses enduring POA over dying directives.
+- **2023:** Advanced dementia without directives or proxy requires Dying Patient status and an *adam karov* declaration.
+- **2022:** Acute non-terminal ICU sepsis needing tracheostomy uses enduring POA, not Dying Patient Act documents.
+- **2021:** Incapacity is decision-specific; delirium needing a new dialysis catheter activates a medical enduring POA.
+- **2020:** Delirium with sepsis activates medical POA; medical-only POA signs before clinician, social worker, or lawyer.
 
-**Capacity gradient**
-- **Threshold gradient:** wills / health proxy → ongoing finances / standard care → hypothetical instructional directives / clinical research (<a href="?chapter=10#p154">p154</a>–<a href="?chapter=10#p155">155</a>).
+| Number | What it means | Asked? |
+| :--- | :--- | :--- |
+| 3 business days | Routine Guardian General confirmation to activate enduring POA | 2026, 2024 |
+| 4 elements | Capacity criteria: Understanding, Appreciation, Reasoning, Expression | 2024 |
+| ≤ 6 months | Dying Patient Act terminal prognosis; excludes non-terminal illness | 2022 |
+| MMSE < 20 | Increases incapacity odds (LR 6.3); never sole proof | — |
+| MMSE > 24 | Lowers incapacity odds (LR 0.14); never excludes frontal deficits | — |
+| ACE +LR 8.5 / -LR 0.21 | Best-supported brief bedside capacity assessment tool | — |
+| 3-level scale | Drane sliding scale matches capacity threshold to clinical risk | — |
+| ≥ 18 years | Minimum age for adult legal capacity and POA | — |
+| 5 days | Urgent hospital POA use limit to attach approval | — |
+| 1 year | Expiration of undeposited medical-only enduring POA | — |
+| 6 months | Temporary medical decision-maker validity (24-hour court stay) | — |
+| 45 days / monthly | Supported decision-making pre-filing info and review interval | — |
+| 3 physicians (2 witnesses) | First-Schedule emergency care without consent if unable to sign | — |
+
+<p class="section-sources">Sources: <a href="?chapter=10#p151">Hazzard p. 151–155</a> (<a href="?chapter=10#book-table-10-1">Table 10-1</a>); Israeli Legal Capacity, Patient's Rights, and Dying Patient Laws</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9976242ecf825d241593f4bd,mcq-ecd64ab60c729ac9474151bc,mcq-3cb7ddba4d5a84d56620fbae,mcq-e72e8a76b8db84bd613defc5,mcq-b548e0a478043a7ca7d21e89,mcq-34851c7f12c60ea021445215,mcq-30ca809d5327e7a3f40fa96f,mcq-46770db589a259ce0b35d4b0,mcq-25977eff884454c1df2ec0a8">Asked 9x · 2026, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
 
@@ -113,32 +282,92 @@ Hazzard 8e: <a href="?chapter=10#p151">p151</a>, <a href="?chapter=10#p153">p153
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-3cb7ddba4d5a84d56620fbae"><span>September 2024 Q77</span> Four required elements of clinical decision-making capacity</a> <a class="study-source-link" href="?chapter=10#p151" aria-label="8e teaching passage, p151">p151</a></p>
 
-<details class="study-self-check" data-check-key="10s:1"><summary>Which four abilities are required to make a capable decision?</summary><strong>Understanding, appreciation, reasoning, and expressing a choice</strong> (<a href="?chapter=10#p151">p151</a>–<a href="?chapter=10#p152">152</a>, <a href="?chapter=10#book-table-10-1">Table 10-1</a>).</details>
+<details class="study-self-check" data-check-key="10s:1"><summary>Which four abilities are required to make a capable decision?</summary>
 
-<details class="study-self-check" data-check-key="10s:2"><summary>Which question tests understanding?</summary>Ask the patient to explain the <strong>condition, available options, and likely consequences</strong> in their own words (<a href="?chapter=10#p152">p152</a>).</details>
+<strong>Understanding, appreciation, reasoning, and expressing a choice</strong> are required; each ability contributes separately to a capable clinical decision. (<a href="?chapter=10#p151">p151</a>)
 
-<details class="study-self-check" data-check-key="10s:3"><summary>How do you move from understanding to appreciation?</summary>Ask how the described risks, benefits, and outcomes would affect <strong>this individual personally</strong> (<a href="?chapter=10#p152">p152</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="10s:4"><summary>How can a patient show reasoning while declining the clinician's recommendation?</summary>Compare the options and explain how their consequences fit a <strong>consistent personal or religious priority</strong> (<a href="?chapter=10#p152">p152</a>).</details>
+<details class="study-self-check" data-check-key="10s:2"><summary>Which question tests understanding?</summary>
 
-<details class="study-self-check" data-check-key="10s:5"><summary>What must the assessment establish about the patient's choice?</summary>That the patient can <strong>communicate a decision</strong> (the lowest bar). A person with capacity may also voluntarily choose to <strong>delegate decision making</strong> (<a href="?chapter=10#p152">p152</a>).</details>
+<strong>Have the patient explain in their own words</strong> the condition, available options, and likely consequences to confirm factual comprehension. (<a href="?chapter=10#p152">p152</a>)
 
-<details class="study-self-check" data-check-key="10s:6"><summary>Why clarify hearing and language before reaching a conclusion?</summary>A <strong>communication barrier</strong> can look like poor understanding. Present the information in an accessible form and then reassess (<a href="?chapter=10#p152">p152</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="10s:7"><summary>Where do memory, language, and frontal executive functions fit?</summary>They enable comprehension, retention, comparison, and communication. They are <strong>underlying cortical abilities</strong> rather than substitutes for the four required criteria (<a href="?chapter=10#p151">p151</a>–<a href="?chapter=10#p153">153</a>).</details>
+<details class="study-self-check" data-check-key="10s:3"><summary>How do you move from understanding to appreciation?</summary>
 
-<details class="study-self-check" data-check-key="10s:8"><summary>Can a screening score establish capacity for a particular decision?</summary><strong>No single cutoff settles the question.</strong> Evaluate the four abilities needed for the actual decision under consideration (<a href="?chapter=10#p153">p153</a>–<a href="?chapter=10#p154">154</a>).</details>
+<strong>Ask how risks, benefits, and outcomes apply personally</strong>; appreciation requires recognizing personal relevance rather than merely repeating abstract facts. (<a href="?chapter=10#p152">p152</a>)
 
-<details class="study-self-check" data-check-key="10s:9"><summary>Why ask a patient why they are making a choice in private when appropriate?</summary>The answer may clarify their values or reveal <strong>coercion or undue influence</strong>. Interpretation depends on the clinical circumstances (<a href="?chapter=10#p153">p153</a>–<a href="?chapter=10#p154">154</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="10s:10"><summary>Does inability to manage bills establish incapacity to consent to medical treatment?</summary><strong>No.</strong> Capacity is task-specific and these tasks require different abilities. Look for observed financial errors and examine treatment capacity separately (<a href="?chapter=10#p154">p154</a>).</details>
+<details class="study-self-check" data-check-key="10s:4"><summary>How can a patient show reasoning while declining the clinician's recommendation?</summary>
 
-<details class="study-self-check" data-check-key="10s:11"><summary>What belongs in documentation of a treatment decision?</summary>The <strong>options including no treatment</strong>, the patient's account of potential outcomes, how they apply personally, the reasons and values behind the choice, and the expressed choice (<a href="?chapter=10#p154">p154</a>).</details>
+<strong>Compare options and link consequences to a consistent priority</strong>; valid reasoning reflects coherent personal or religious values, not clinician agreement. (<a href="?chapter=10#p152">p152</a>)
 
-<details class="study-self-check" data-check-key="10s:12"><summary>What arrangement can suffice when financial capacity is impaired?</summary>A previously authorized <strong>power of attorney (POA)</strong> or appropriate assistance may make formal guardianship unnecessary, depending on insight and circumstances (<a href="?chapter=10#p153">p153</a>–<a href="?chapter=10#p154">154</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="10s:13"><summary>How should an uncertain period of incapacity be approached?</summary>Postpone non-urgent choices if feasible, or use an <strong>interim surrogate</strong>—following known prior wishes, or erring toward <strong>aggressive protection of life or continued function</strong> if wishes are unknown—while treating reversible causes and reassessing recovery (<a href="?chapter=10#p155">p155</a>).</details>
+<details class="study-self-check" data-check-key="10s:5"><summary>What must the assessment establish about the patient's choice?</summary>
 
-<details class="study-self-check" data-check-key="10s:14"><summary>How do substituted judgment and best interests differ?</summary><strong>Substituted judgment</strong> follows what the person would have chosen based on prior wishes and beliefs. <strong>Best interests</strong> guides decisions when those preferences cannot be established (<a href="?chapter=10#p153">p153</a>, <a href="?chapter=10#p155">p155</a>; <a href="?chapter=72#p1102">Ch 72 pp1102–1103</a>).</details>
+<strong>The patient can communicate a decision</strong> (the lowest bar); without expression no choice exists, though capable patients may voluntarily delegate. (<a href="?chapter=10#p152">p152</a>)
 
-<details class="study-self-check" data-check-key="10s:15"><summary>How can an individual participate even if unable to give full consent?</summary>Seek <strong>assent</strong> and attend to present preferences or distress alongside the surrogate's informed consent; cooperation may be essential to carry out the intervention (<a href="?chapter=10#p155">p155</a>).</details>
+</details>
+
+<details class="study-self-check" data-check-key="10s:6"><summary>Why clarify hearing and language before reaching a conclusion?</summary>
+
+<strong>Communication barriers mimic poor understanding</strong>; present information in an accessible form and reassess before judging capacity. (<a href="?chapter=10#p152">p152</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="10s:7"><summary>Where do memory, language, and frontal executive functions fit?</summary>
+
+<strong>They are underlying cortical abilities, not substitutes</strong> for the four criteria; they enable comprehension, retention, comparison, and communication. (<a href="?chapter=10#p151">p151</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="10s:8"><summary>Can a screening score establish capacity for a particular decision?</summary>
+
+<strong>No single cutoff establishes capacity</strong>; evaluate the four required abilities directly for the actual decision under consideration. (<a href="?chapter=10#p153">p153</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="10s:9"><summary>Why ask a patient why they are making a choice in private when appropriate?</summary>
+
+<strong>To clarify values or detect coercion or undue influence</strong>; private questioning removes pressure, though interpretation depends on clinical circumstances. (<a href="?chapter=10#p153">p153</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="10s:10"><summary>Does inability to manage bills establish incapacity to consent to medical treatment?</summary>
+
+<strong>No; capacity is task-specific across different abilities</strong>. Verify observed financial errors and assess medical treatment capacity separately. (<a href="?chapter=10#p154">p154</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="10s:11"><summary>What belongs in documentation of a treatment decision?</summary>
+
+<strong>Options (including no treatment), patient's outcome account, personal impact, reasons, values, and choice</strong>; this documents each capacity criterion. (<a href="?chapter=10#p154">p154</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="10s:12"><summary>What arrangement can suffice when financial capacity is impaired?</summary>
+
+<strong>A previously authorized power of attorney (POA) or assistance</strong> may avoid formal guardianship, depending on insight and clinical circumstances. (<a href="?chapter=10#p153">p153</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="10s:13"><summary>How should an uncertain period of incapacity be approached?</summary>
+
+<strong>Defer non-urgent choices or use an interim surrogate</strong> while treating reversible causes; follow prior wishes, or protect life and function if unknown. (<a href="?chapter=10#p155">p155</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="10s:14"><summary>How do substituted judgment and best interests differ?</summary>
+
+<strong>Substituted judgment honors prior wishes; best interests applies when unknown</strong>, guiding decisions when the person's own beliefs and preferences cannot be established. (<a href="?chapter=10#p153">p153</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="10s:15"><summary>How can an individual participate even if unable to give full consent?</summary>
+
+<strong>Seek assent and attend to preferences or distress</strong> alongside surrogate consent; patient cooperation may be essential to carry out the intervention. (<a href="?chapter=10#p155">p155</a>)
+
+</details>

@@ -6,111 +6,238 @@ Anchor geriatric evaluation, diagnostic testing, and treatment recommendations t
 
 ## Perspectives, ethical foundations, and cognitive framing
 
-Every medical decision is viewed through the lens of the decision maker, and differing motivations across **patients, family caregivers, clinicians, health care systems, and society** can yield widely disparate choices. A clinician may recommend an expensive new chemotherapy to prolong survival, while the patient prioritizes comfort or finds side effects intolerable, the family caregiver is overwhelmed by care coordination, the health system gains infusion revenue, and society questions high cost for marginal value. Patients' and families' perspectives, goals, and values should remain the primary drivers of clinical decisions.
+Medical decisions look different through each stakeholder's lens. Patients' and families' goals and values should remain the **primary drivers of clinical decisions**. Still, five groups often pull in different directions for the same treatment:
 
-Modern patient-centered care rests on the ethical principle of **autonomy** and the right of a patient (or surrogate) to direct or refuse treatment through informed consent—a shift reinforced over the twentieth century as courts moved from charging physicians with battery to negligence for nonconsensual procedures (for Israeli statutory consent and end-of-life rules, see **Israeli context** below).
+- **Patient:** may prioritize comfort over survival.
+- **Family caregiver:** may feel overwhelmed by caregiving demands.
+- **Clinician:** may recommend expensive chemotherapy for survival.
+- **Health care system:** gains infusion revenue from therapy.
+- **Society:** questions high costs for marginal value.
 
-Patient-centered rhetoric often assumes rational weighing of risks and benefits (**normative decision theories**, such as **expected utility theory**). By contrast, **descriptive decision theories** from behavioral economics show that cognitive biases systematically shift real-world choices. In **prospect theory** (Daniel Kahneman and Amos Tversky), framing mathematically identical outcomes reverses preferences: facing an unusual flu-like disease expected to kill **600** people, when options were framed as **gains** (saving **200** people for certain versus a one-third chance of saving all 600 and a two-thirds chance of saving none), **72%** chose certainty (**risk averse for gains**); when framed as **losses** (**400** people dying for certain versus a two-thirds chance that 600 die), **78%** chose the riskier gamble (**risk seeking for losses**). Hazzard describes the respondents as medical professionals *[sic — in Tversky and Kahneman (1981), the 72% and 78% figures came from university students at Stanford University and the University of British Columbia, though the same reversal was also observed among physicians and university faculty]*, underscoring that clinicians and patients alike are susceptible to framing. Presenting equivalent benefits and harms consistently—and grounding choices in the patient's overarching outcome priorities—bridges ethical autonomy with behavioral reality.
+Modern patient-centered care rests on **autonomy**. Patients or surrogates hold the right to direct or refuse treatment via informed consent. Over the twentieth century, courts reinforced this right by shifting nonconsensual procedures from battery to negligence. See the Israeli context below for local statutory rules.
 
-Pages: <a href="?chapter=7#p109">pp109–110</a>
+### Cognitive framing and prospect theory
+
+Patient-centered rhetoric often assumes rational risk-benefit weighing under normative decision theories, such as expected utility theory. By contrast, **descriptive decision theories** from behavioral economics show that cognitive biases systematically shift real-world choices.
+
+In **prospect theory**, framing identical outcomes reverses preferences for an unusual disease expected to kill 600 people. People are risk averse for gains and risk seeking for losses:
+
+| Framing of 600 lives at risk | Options presented | Choice made |
+| :--- | :--- | :--- |
+| **Gain frame** (risk averse) | Save 200 for certain vs. one-third chance to save 600 | 72% chose certainty |
+| **Loss frame** (risk seeking) | 400 die for certain vs. two-thirds chance 600 die | 78% chose the gamble |
+
+Clinicians should present equivalent harms and benefits consistently. Anchoring choices to patient priorities bridges ethical autonomy with behavioral reality.
+
+<p class="section-sources">Sources: <a href="?chapter=7#p109">Hazzard pp. 109–110</a></p>
 
 ## Unique challenges of clinical decision making in older adults
 
-In younger adults, medical care typically focuses on diagnosing the discrete disease behind symptoms, targeting its pathophysiology, and aiming for survival or cure. That conventional disease-specific model is suboptimal in older adults for five interconnected reasons:
+In younger adults, care typically targets a discrete disease to achieve survival or cure. That conventional disease-specific model is suboptimal in older adults for five interconnected reasons.
 
-1. **Age-related physiologic changes and multimorbidity.** Organ-system aging alters test interpretation and treatment responses, and the average **75-year-old** has **3.5 chronic diseases**. Coexisting conditions weaken the link between pathology, disease severity, and clinical manifestations; one disease can obscure another, and treating one can worsen another, often making it impossible to ascribe health or functional status to a single diagnosis.
-2. **Multifactorial symptoms.** Distressing symptoms and impairments—**pain, dizziness, fatigue, sleep problems, sensory impairments, and gait disorders**—typically reflect accumulated physical, psychological, social, and environmental factors rather than a single disease. Pursuing only discrete diagnoses risks expensive, inconclusive, or harmful invasive testing; **symptom-focused treatment** is often appropriate when comfort and function are the primary goals.
-3. **Altered diagnostic test accuracy and treatment benefit–harm balance.** Aging and comorbidity change test performance and shift treatment risks and benefits. In cancer screening, for example, **false-positive rates** often increase with age, and true positives may uncover indolent disease (such as low-grade prostate cancer) better left undiagnosed.
-4. **Variable patient priorities across outcome domains.** Older adults differ widely in how they weigh competing health outcomes (detailed under shared decision making below) and may favor comfort or function over survival. Optimal clinical decision making therefore integrates three components: **(a)** articulating patient preferences and goals of care, **(b)** estimating prognosis from both disease and non-disease factors, and **(c)** clarifying how cognitive, mobility, and sensory impairments and non-disease factors affect goal attainment.
-5. **Family involvement and loss of decision-making capacity.** Spouses, adult children, relatives, and family of choice frequently participate in care—especially when cognitive impairment is present—contributing history, adherence support, and emotional or instrumental help, while also creating potential tensions over confidentiality, independence, or divergent goals. Hazzard writes that up to **70%** of older adults lose decision-making capacity before death and require surrogates *[sic — in Silveira et al. (2010; Harrison 22e, p. 78), 42.5% of decedents aged ≥60 years required treatment decisions in their final days, and 70.3% of that subgroup lacked decision-making capacity]*.
+### Multimorbidity, symptoms, and test accuracy
 
-Pages: <a href="?chapter=7#p110">pp110–111</a>
+**Age-related physiologic changes and multimorbidity** alter test interpretation and treatment responses. The average 75-year-old has 3.5 chronic diseases. Coexisting conditions weaken links between pathology, severity, and symptoms. One disease can mask another, and treating one can worsen another.
+
+**Multifactorial symptoms** combine physical and psychological health with social and environmental context. Pursuing only discrete diagnoses risks expensive or harmful invasive testing. Symptom-focused care is appropriate when comfort and function are primary goals. Common examples include:
+
+- Pain
+- Dizziness
+- Fatigue
+- Sleep problems
+- Sensory loss
+- Gait disorders
+
+**Altered diagnostic accuracy and benefit-harm balance** change screening decisions in older adults. Aging and comorbidity shift test performance and treatment risks. In cancer screening, false-positive rates often rise with age. True positives may uncover indolent disease, such as low-grade prostate cancer, better left undiagnosed.
+
+### Patient priorities, capacity, and family roles
+
+Older adults show **variable patient priorities** across competing outcome domains. Many favor comfort or function over survival. Optimal decision making integrates three core clinical steps:
+
+- Articulate the patient's specific goals.
+- Estimate prognosis using both disease and non-disease factors.
+- Assess how cognitive, mobility, or sensory impairments affect goal attainment.
+
+**Family involvement and lost capacity** add complexity to geriatric decisions. Spouses, adult children, and family of choice often aid history taking, adherence, and daily care. Their involvement can also create tensions over confidentiality, independence, or divergent goals. Many older adults lose decision-making capacity before death and require surrogates.
+
+<p class="section-sources">Sources: <a href="?chapter=7#p110">Hazzard pp. 110–111</a></p>
 
 ## Clinical evaluation and diagnostic testing
 
 ### History and physical examination
 
-Clinicians evaluate the patient, select appropriate workups, outline medically reasonable options, and confirm early who and how family members or care partners should participate in decisions. Because diseases present in altered, attenuated ways alongside coexisting processes and symptom underreporting, the **chief complaint has decreased relevance** in older adults.
+Clinicians evaluate the patient, select workups, and outline reasonable options. They also confirm early how family or care partners will participate. Diseases often present in altered, attenuated ways alongside coexisting illnesses and symptom underreporting. As a result, the **chief complaint has decreased relevance** in older adults.
 
-**Social history is paramount:** document living arrangements, financial situation, how decisions are made, caregiver support, and the patient's preference or need for a **surrogate medical decision maker**. Actively assess **cognition, affect, and mood** to catch undiagnosed dementia affecting capacity or depression, using the **two-question depression screen**: *"In the past month, have you been sad, blue, or down in the dumps?"* and *"Have you lost interest in most things or been unable to enjoy them?"*—followed by formal evaluation when positive.
+**Social history is paramount** during the geriatric evaluation. Actively assess cognition, affect, and mood to catch undiagnosed dementia or depression. Document key social supports and decision-making needs:
 
-Beyond diagnosing discrete diseases, the **physical examination** identifies treatable impairments (**muscle weakness, gait instability, sensory impairments**) and directly observes key functional tasks. Under time constraints, high-yield functional checks take precedence: on **day 5 of a hospitalization**, watching whether a patient can sit up or stand may matter more than auscultating heart sounds. Other high-yield items include **postural blood pressure (BP), cognitive status, hearing (including ear canal inspection for cerumen), visual acuity, and foot examination**.
+- Living arrangements and finances
+- Decision-making style and caregiver support
+- Need for a surrogate medical decision maker
+
+Use the two-question depression screen, followed by formal evaluation if positive. First ask: *"In the past month, have you been sad, blue, or down in the dumps?"* Then ask: *"Have you lost interest in most things or been unable to enjoy them?"*
+
+### High-yield functional examination
+
+Beyond diagnosing discrete diseases, the **physical examination** identifies treatable impairments like muscle weakness, gait instability, and sensory loss. It also directly observes functional tasks. Under time constraints, high-yield functional checks take precedence.
+
+On hospital day 5, watching a patient sit up or stand may matter more than heart auscultation. Other high-yield items include:
+
+- Postural blood pressure (BP)
+- Cognitive status
+- Hearing (including cerumen check)
+- Visual acuity
+- Foot examination
 
 ### Diagnostic testing and carotid imaging
 
-A diagnostic test's clinical value depends on four core criteria: whether the test is **accurate**, the target disorder is **dangerous if left undiagnosed**, the test has **acceptable risks**, and **effective treatment exists**. Ordering a test requires judging how meaningfully it shifts **pretest probability** to **posttest probability**. Because aging and comorbidities alter sensitivity, specificity, predictive value, and interpretability—and age-referenced normal ranges exist for only some laboratory tests—most tests carry **lower value** in older adults. Before ordering any test, assess practical feasibility (severe gait impairment precludes an exercise treadmill stress test) and goal alignment (diagnosing dyslipidemia is clinically irrelevant in advanced cancer).
+Ordering a test requires judging how meaningfully it shifts pretest probability to posttest probability. A test's clinical value depends on **four criteria**:
 
-**Pre-test checklist (Table 7-1; note Table 7-1 misprints a cross-reference to Table 7-2 for defining normal *[sic — Table 7-2 shows carotid imaging accuracy]*):**
-- **How results will be used:** to establish a **diagnosis** (is safe, effective treatment available? do comorbidities preclude it or make it ineffective? will the patient accept it?) or **prognosis** (does the patient want the information? will it monitor progression or treatment response?).
-- **Accuracy, discrimination, value, and competence:** is the test accurate in *this* patient, does it distinguish those with and without the condition, do potential consequences justify cost and inconvenience, and can it be performed and interpreted competently in your setting?
+- Test accuracy
+- Whether missing the disorder is dangerous
+- Acceptable test risks
+- Available effective treatment
 
-**Clinical illustration: carotid stenosis after a transient ischemic attack (TIA).** Consider an 80-year-old who presents with a TIA and has **>70%** ipsilateral carotid stenosis on **Doppler ultrasonography (DUS)**, for whom **magnetic resonance angiography (MRA)** is proposed. Before ordering further imaging, confirm that effective surgery is available and ask **whether the patient would consider carotid endarterectomy**—if the answer is **no**, further diagnostic testing is not warranted. Weigh comorbidities and functional reserve: in advanced dementia and poor functional status, surgical benefit is questionable because competing morbidity limits time to benefit and impairs perioperative care and rehabilitation.
+Aging and comorbidities alter sensitivity, specificity, and predictive value. Age-referenced norms also exist for few labs, so most tests carry lower value. Before testing, verify practical feasibility and goal alignment. For instance, severe gait impairment precludes treadmill testing, and dyslipidemia screening is irrelevant in advanced cancer.
 
-In the systematic review cited by Hazzard (**41 studies**, **2,541** symptomatic patients evaluating noninvasive imaging for **70% to 99%** carotid stenosis against intra-arterial angiography; Table 7-2):
-- **Contrast-enhanced MRA (CEMRA):** sensitivity **95%** (95% confidence interval [CI] 88%–97%), specificity **93%** (89%–96%), positive likelihood ratio (+LR) **13**, negative likelihood ratio (−LR) **0.06**.
-- **DUS:** sensitivity **89%** (85%–92%), specificity **84%** (77%–89%), +LR **5.6**, −LR **0.13**.
-- **Noncontrast MRA:** sensitivity **88%** (82%–92%), specificity **84%** (76%–97%), +LR **5.5**, −LR **0.14**.
-- **Computed tomographic angiography (CTA):** sensitivity **77%** (68%–84%), specificity **95%** (91%–97%), +LR **15**, −LR **0.24**.
+Before ordering any test, apply the pre-test checklist (Table 7-1). Confirm both how results will guide care and whether testing is accurate locally.
 
-Because specificity was lowest for noncontrast MRA and DUS (**84%** each), false positives mean MRA alone could lead to inappropriate surgery in **up to 1 in 7 patients**; based on that 2006 review, Hazzard concludes that noninvasive testing cannot alone recommend endarterectomy and that patients **will likely require intra-arterial angiography** (which carries a small but real complication risk). In current practice (**European Society for Vascular Surgery [ESVS] 2023**, Recommendations 1, 2, and 5), extracranial carotid stenosis is evaluated with duplex ultrasound, CTA, and/or MRA (Class I, Level B); when endarterectomy is considered, duplex stenosis estimates are corroborated with CTA, MRA, or repeat duplex ultrasound by a second operator (Class I, Level B), and intra-arterial **digital subtraction angiography (DSA)** is **not recommended** before revascularization unless noninvasive imaging shows significant discrepancies (Class III, Level B).
+| Checklist domain | Key questions before ordering |
+| :--- | :--- |
+| **How results will be used** | For diagnosis: is safe, effective treatment available, tolerable alongside comorbidities, and acceptable to the patient? For prognosis: does the patient want it, or will it track progression or response? |
+| **Accuracy and competence** | Is the test accurate in this patient, does it separate those with and without disease, do benefits justify cost and burden, and can your setting perform and interpret it competently? |
 
-Pages: <a href="?chapter=7#p111">pp111–113</a>
+### Carotid imaging decision example
+
+Consider an 80-year-old with a **transient ischemic attack (TIA)** and >70% ipsilateral carotid stenosis on Doppler ultrasonography (DUS). Suppose magnetic resonance angiography (MRA) is proposed next. Confirm first whether the patient would consider carotid endarterectomy, because declining surgery makes further imaging unwarranted. Also weigh comorbidities and reserve, since advanced dementia or poor function limits benefit and impairs rehabilitation.
+
+Hazzard reviewed 41 studies (2,541 symptomatic patients) comparing noninvasive carotid imaging against intra-arterial angiography. Table 7-2 summarizes accuracy for 70%–99% stenosis:
+
+| Carotid imaging modality | Sensitivity / Specificity (95% confidence interval [CI]) | Positive / negative likelihood ratio (+LR / −LR) |
+| :--- | :--- | :--- |
+| **Contrast-enhanced MRA (CEMRA)** | 95% (88%–97%) / 93% (89%–96%) | 13 / 0.06 |
+| **DUS** | 89% (85%–92%) / 84% (77%–89%) | 5.6 / 0.13 |
+| **Noncontrast MRA** | 88% (82%–92%) / 84% (76%–97%) | 5.5 / 0.14 |
+| **Computed tomographic angiography (CTA)** | 77% (68%–84%) / 95% (91%–97%) | 15 / 0.24 |
+
+Noncontrast MRA and DUS both have **84%** specificity. Relying on MRA alone risks inappropriate surgery in up to 1 in 7 patients. Hazzard notes that noninvasive tests alone cannot justify endarterectomy, so patients often need intra-arterial angiography.
+
+> Current practice (not the book): Evaluate carotid stenosis with duplex ultrasound, CTA, or MRA. Before endarterectomy, confirm duplex results with CTA, MRA, or second-operator duplex; reserve digital subtraction angiography (DSA) for major discrepancies.
+
+<p class="section-sources">Sources: <a href="?chapter=7#p111">Hazzard pp. 111–113</a> (Tables 7-1, 7-2); <a href="https://doi.org/10.1016/j.ejvs.2022.04.011">European Society for Vascular Surgery (ESVS) 2023</a> (Recommendations 1, 2, 5)</p>
 
 ## Shared decision making and matching care to patient goals
 
-Because preferences vary widely among older patients and people with multimorbidity—and older adults **rarely volunteer** them—clinicians must actively solicit priorities **early and often** (p. 113 prints `(see Chapter 7)` *[sic — this is Chapter 7]*). Shared decision making avoids two opposite failures: **paternalism** (the clinician dictating treatment) and **patient abandonment** (placing a "smorgasbord of options" before the patient and telling them to choose). Instead, a shared decision is a **conversation between two experts**: the clinician brings expertise in medical evidence and reasonable options, and the patient brings expertise in themselves and what matters most.
+Preferences vary widely among older adults with multimorbidity. Because patients **rarely volunteer** their priorities, clinicians must ask early and often. Shared decision making avoids both paternalism (clinician dictation) and patient abandonment (unassisted choice). Two experts collaborate: the clinician contributes evidence and options, and the patient contributes personal values.
 
-In a survey across **9 medical conditions** (DECISIONS), patients scored low on knowledge even after undergoing those procedures, and studies show patients frequently receive care they would not want. Because choosing among numerous discrete interventions is difficult and often infeasible, clinicians should invite older adults to rank four overarching, often competing health outcome domains—**longevity, comfort/symptom relief, cognitive functioning, and physical functioning**—using those rankings to drive evaluation and management.
+In a survey across **9 medical conditions**, patients scored poorly on knowledge even after undergoing procedures. Studies also show that patients frequently receive unwanted care, and choosing among discrete interventions is rarely feasible. Instead, ask older adults to rank four overarching outcome domains to guide care:
 
-Sensory impairments (hearing and visual acuity) and cognitive impairment are common and mandate a **quiet, well-lit, unhurried setting** and often **multiple encounters** to gather preferences; keep the patient as the primary informant while supplementing with the family of choice or caregivers when cognitive impairment is present. When a stated goal is no longer attainable (such as continuing to live alone), guide the patient empathetically toward **feasible alternative goals**—an emotional process that frequently requires a careful, honest discussion of **prognosis**.
+- Longevity
+- Comfort and symptom relief
+- Cognitive functioning
+- Physical functioning
 
-Pages: <a href="?chapter=7#p113">p113</a>
+Hearing, visual, and cognitive impairments are common. Use a **quiet, well-lit, unhurried setting** across multiple encounters. Keep the patient as primary informant, adding family of choice or caregivers when cognition is impaired. When a goal like living alone becomes unattainable, discuss prognosis honestly and guide toward feasible alternatives.
+
+<p class="section-sources">Sources: <a href="?chapter=7#p113">Hazzard p. 113</a> (DECISIONS survey)</p>
 
 ## Advance care planning for future medical decisions
 
-**Advance care planning (ACP)** supports adults at any age or stage of health in understanding and sharing their personal values, life goals, and preferences for future medical care, aiming to ensure care aligns with their values if they cannot speak for themselves. ACP is **multistep and iterative**: exploring values, identifying a surrogate decision maker, translating preferences into current or future care plans through shared decision making, and documenting plans in advance directives, portable medical orders, and/or the clinical record. For patients at risk of a life-threatening event from a serious life-limiting illness—which may include **advanced frailty**—clinicians should offer voluntary shared decision making regarding specific life-sustaining treatments (**cardiopulmonary resuscitation [CPR], intensive care unit [ICU] level care, hospitalization, and comfort care**) and record actionable orders under local statutory mechanisms (see **Israeli context** below for Israeli advance directives and end-of-life statutes).
+**Advance care planning (ACP)** helps adults understand and share personal values, goals, and future care preferences. It is an iterative process with four ongoing tasks:
+
+- Exploring personal values
+- Naming a surrogate decision maker
+- Translating preferences into care plans
+- Documenting advance directives
+
+Offer voluntary shared decision making to patients at risk of life-threatening events from serious illness or **advanced frailty**. Record actionable orders under local statutory rules, as detailed in the Israeli context below. Cover key treatment choices together:
+
+- Cardiopulmonary resuscitation (CPR)
+- Intensive care unit (ICU) care
+- Hospitalization
+- Comfort care
 
 ### Conducting multistep conversations over time
 
-ACP and goals-of-care conversations occur across **ambulatory care, emergency departments (EDs), inpatient hospitalization, post-acute care, and long-term care**, involving patients, surrogates, and clinicians in brief encounters or structured **family meetings**. Although ideally longitudinal in outpatient care, ACP commonly arises around **changes in medical conditions, new diagnoses, changes in functional or cognitive status, or care transitions** such as hospitalization or admission to residential care.
+ACP and goals-of-care talks occur across clinics, **emergency departments (EDs)**, inpatient wards, and post-acute or long-term care. Longitudinal outpatient discussions are ideal. However, ACP often begins during specific triggers:
 
-Open by normalizing the discussion (*"We're taking a step back to talk about the big picture with your care. I do this with all my patients so I can provide you with the kind of care you would want"*). Introduce four core steps gradually over time (Table 7-3)—**each concept can often be discussed individually in 5 minutes or less**:
-1. **Explore readiness and barriers:** Ask permission to discuss future care and check whether any existing advance directive is up-to-date.
-2. **Identify a trusted medical decision maker:** Name who will help apply overarching goals if decisional capacity is lost and invite them to clinic visits.
-3. **Explore values, priorities, and acceptable quality of life:** Discuss prior serious-illness experiences (hospitalizations, death of a loved one) and states the patient would consider unacceptable.
-4. **Document and ensure retrievability:** Record preferences in an official advance directive or the **electronic medical record (EMR)** so written plans are communicated, stored, and retrievable across care sites.
+- New serious diagnoses
+- Clinical decline
+- Functional or cognitive changes
+- Care transitions, such as hospitalization
 
-To structure discussions and navigate strong emotions, clinicians can use the **Serious Illness Conversation Guide** (Ariadne Labs, an intentional sequence with patient-tested language) and brief **VitalTalk** communication training videos (note p. 114 refers to Table 7-4 for VitalTalk *[sic — VitalTalk is omitted from Table 7-4]*).
+Open by normalizing the conversation. Say: *"We're taking a step back to talk about the big picture with your care."* Add: *"I do this with all my patients to provide the care you would want."* Introduce four core steps gradually (Table 7-3), spending **5 minutes or less** per concept:
+
+- **Step 1, readiness and barriers:** Ask permission to discuss future care and check whether existing advance directives are current.
+- **Step 2, trusted decision maker:** Name who will apply overarching goals if capacity is lost and invite them to visits.
+- **Step 3, values and acceptable quality of life:** Discuss prior serious-illness experiences and health states the patient finds unacceptable.
+- **Step 4, documentation and retrievability:** Record preferences in an official advance directive or the electronic medical record (EMR) across care sites.
+
+Strong emotions are common during goals-of-care conversations. Clinicians can use the **Serious Illness Conversation Guide** (Ariadne Labs) and VitalTalk videos to navigate them.
 
 ### Patient-centered preparation tools and cultural values
 
-Because ACP is time- and personnel-intensive, pre-visit tools help patients and families reflect before appointments (Table 7-4):
-- **PREPARE (Prepare for Your Care):** Video-based **five-step** process modeling personal reflection, family discussions, and deciding how much flexibility to grant a surrogate.
-- **Stanford Letter Project:** Online template expressing wishes as a letter to family or physician, written at a **fifth-grade reading level** in multiple languages.
-- **GO WISH Card Game** and **The Conversation Project:** Interactive card and values-based question toolkits to initiate family conversations.
-- **ACP Decisions** (decision-aid videos covering overall goals of care, CPR, and mechanical ventilation), **Respecting Choices** (facilitator-based clinician training), and the **Serious Illness Care Program** (scalable team workflows).
+ACP is time- and personnel-intensive for clinical teams. Pre-visit tools help patients and families prepare before appointments (Table 7-4).
 
-In a multiethnic study of patient-reported barriers to high-quality end-of-life care, patients identified **six** barrier domains: **(1) financial/coverage barriers, (2) doctor behaviors, (3) communication chasm between doctors and patients, (4) family beliefs/behaviors, (5) health system barriers, and (6) cultural/religious barriers**. Clinicians must **never assume** group identity predicts individual wishes; provide literacy- and language-appropriate materials and ask directly, nonjudgmentally how cultural, spiritual, or religious beliefs shape care preferences. Few older adults experience truly compressed morbidity—most face gradual decline, mounting multimorbidity, and frailty—making the ongoing partnership of aligning treatments with what matters most an irreplaceable human core of geriatric medicine.
+| Preparation or training tool | Purpose and format |
+| :--- | :--- |
+| **PREPARE (Prepare for Your Care)** | Video-based five-step process modeling reflection, family talks, and surrogate flexibility |
+| **Stanford Letter Project** | Online letter template for family or physician at a fifth-grade reading level in multiple languages |
+| **GO WISH Card Game & The Conversation Project** | Interactive card and values-based question toolkits to start family conversations |
+| **ACP Decisions** | Decision-aid videos covering overall goals of care, CPR, and mechanical ventilation |
+| **Respecting Choices & Serious Illness Care Program** | Facilitator-based clinician training and scalable team workflows |
 
-Pages: <a href="?chapter=7#p113">pp113–115</a>
+Most older adults face gradual decline, multimorbidity, and frailty rather than compressed morbidity. A multiethnic study identified **six** end-of-life care barrier domains:
+
+- Financial or coverage barriers
+- Doctor behaviors
+- Doctor-patient communication chasms
+- Family beliefs
+- Health system barriers
+- Cultural or religious barriers
+
+Never assume group identity predicts individual wishes. Provide literacy- and language-appropriate materials for every patient. Ask nonjudgmentally how cultural or spiritual beliefs shape preferences. **Ongoing alignment** with what matters most remains essential to geriatric care.
+
+<p class="section-sources">Sources: <a href="?chapter=7#p113">Hazzard pp. 113–115</a> (Tables 7-3, 7-4)</p>
+
+## Book quirks
+
+- p. 110: Hazzard describes the 72% and 78% prospect-theory respondents as medical professionals, whereas Tversky and Kahneman (1981) obtained those figures from university students (while also observing the reversal in physicians and faculty).
+- p. 111: Hazzard states that up to 70% of older adults lose decision-making capacity before death, whereas Silveira et al. (2010) found that 42.5% of decedents aged >=60 years required end-of-life decisions and 70.3% of that subgroup lacked capacity.
+- p. 112: Table 7-1 misprints a cross-reference to Table 7-2 for defining normal values, whereas Table 7-2 actually presents carotid imaging accuracy.
+- p. 113: Running text prints a self-referential cross-reference "(see Chapter 7)" inside Chapter 7.
+- p. 114: Running text refers readers to Table 7-4 for VitalTalk communication training videos, which are omitted from Table 7-4.
 
 ## Key numbers
 
-**Multimorbidity, framing, and capacity**
-- Average **75-year-old**: **3.5** chronic diseases (<a href="?chapter=7#p110">p110</a>).
-- Prospect-theory framing (disease expected to kill **600** people): **72%** chose the certain option (**200** saved) under gain framing, whereas **78%** chose the riskier gamble under loss framing (**400** dying) — Stanford and University of British Columbia students, with the same reversal observed in physicians and faculty (*Tversky & Kahneman 1981*) (<a href="?chapter=7#p110">p110</a>).
-- Loss of decision-making capacity before death: Hazzard states up to **70%** of older adults (<a href="?chapter=7#p111">p111</a>); in Silveira et al. (2010; Harrison 22e, p. 78), **42.5%** of decedents aged **≥60** years required treatment decisions in their final days, and **70.3%** of that subgroup lacked decision-making capacity.
+### What the exam asked
 
-**Diagnostic test accuracy: carotid imaging (70%–99% symptomatic stenosis)**
-- Meta-analysis of **41** studies (**2,541** symptomatic patients) vs intra-arterial angiography (<a href="?chapter=7#p112">p112</a>): **CEMRA** sensitivity **95%** (95% CI 88%–97%), specificity **93%** (89%–96%), +LR **13**, −LR **0.06**; **DUS** sensitivity **89%** (85%–92%), specificity **84%** (77%–89%), +LR **5.6**, −LR **0.13**; **noncontrast MRA** sensitivity **88%** (82%–92%), specificity **84%** (76%–97%), +LR **5.5**, −LR **0.14**; **CTA** sensitivity **77%** (68%–84%), specificity **95%** (91%–97%), +LR **15**, −LR **0.24**.
-- Low specificity of noncontrast MRA (**84%**) may lead to inappropriate surgery in **up to 1 in 7** patients; Hazzard states patients will **likely require intra-arterial angiography** (<a href="?chapter=7#p112">p112</a>–<a href="?chapter=7#p113">p113</a>).
-- Current practice (not the book): Evaluate extracranial carotid stenosis with duplex ultrasound, CTA, and/or MRA; corroborate duplex with CTA, MRA, or repeat duplex by a second operator when endarterectomy is considered; intra-arterial DSA is not recommended before revascularization unless noninvasive imaging shows significant discrepancies (ESVS 2023, Recommendations 1, 2, and 5).
+- **2026:** Honor capable dying patient's refusal; gently encourage oxygen, food, fluids, routine, and palliative care.
+- **2026:** Incapacitated final-stage dying patients stop routine and life-prolonging care, continuing fluids unless harmful.
+- **2025:** Non-dying adults may sign Dying Act directives after explanation by a physician or nurse.
+- **2025:** A "close person" requires family or emotional devotion plus continuous, ongoing familiarity.
+- **2024:** Medical EPOA governs non-terminal incapacity; urgent hospital care accepts proxy consent before formal approval.
+- **2023:** Capable dying patient's current explicit wish overrides prior advance directives.
+- **2021:** Responsible physician removes competence presumption; expired proxies guide consultation with close person over guardian.
+- **2020:** Dying Act forbids stopping continuous care, permits withholding cyclic dialysis; SWs witness medical EPOA.
 
-**Shared decision making and advance care planning**
-- Four competing health outcome domains: **longevity, comfort/symptom relief, cognitive functioning, and physical functioning** (<a href="?chapter=7#p111">p111</a>, <a href="?chapter=7#p113">p113</a>).
-- Individual ACP concepts (4 multistep tasks) can often be discussed in **5 minutes or less** (<a href="?chapter=7#p114">p114</a>).
-- Common ACP triggers: **changes in medical conditions, new diagnoses, changes in functional or cognitive status, or care transitions** (hospitalization or residential care admission) (<a href="?chapter=7#p114">p114</a>).
-- Multiethnic patient-reported end-of-life care barriers: **6** domains; Stanford Letter Project is written at a **fifth-grade** reading level; PREPARE uses a **five-step** video process (<a href="?chapter=7#p114">p114</a>–<a href="?chapter=7#p115">p115</a>).
+| Number | What it means | Asked? |
+| :--- | :--- | :--- |
+| >=17 years | Competence presumption and Dying Patient Act minimum signing age | 2026, 2025, 2023, 2021, 2020 |
+| **<=6 months** | Dying patient cutoff: incurable life expectancy despite treatment | 2026, 2024, 2022 |
+| <=2 weeks | Final-stage dying patient cutoff with multi-organ failure | 2026 |
+| 2 witnesses | Disinterested, non-proxy witnesses for Dying Patient Act forms | 2025, 2021 |
+| 2 criteria | Cumulative "close person" test: devotion plus continuous contact | 2025 |
+| <=3 business days | Routine Administrator General approval for medical EPOA activation | 2024 |
+| 5 years | Maximum Dying Patient Act document validity before renewal | 2021 |
+| >=18 years | Minimum age for Medical-only EPOA (Form D) | — |
+| <=5 min | Typical time per ACP step across 4 steps | — |
+| 70%–99% | Symptomatic carotid stenosis cutoff needing confirmatory angiography | — |
+| 89% / 84% | Carotid DUS sensitivity / specificity (+LR 5.6, −LR 0.13) | — |
+| 95% / 93% | Contrast-enhanced MRA sensitivity / specificity (+LR 13, −LR 0.06) | — |
+| 77% / 95% | Carotid CTA sensitivity / specificity (+LR 15, −LR 0.24) | — |
+
+<p class="section-sources">Sources: <a href="?chapter=7#p109">Hazzard p. 109–115</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-8ceb825522dee040d6bc0a79,mcq-7fbd59a824fc038d8fdb2a37,mcq-347194b95c71c6d4fcbb34f4,mcq-a5af01dd00d786e51c85ce5b,mcq-e72e8a76b8db84bd613defc5,mcq-ece2bd90f12d03c630b999f9,mcq-2420c29631c2ef60e0dcfac5,mcq-558754bdd0a7904a5c8cdd50,mcq-34851c7f12c60ea021445215,mcq-09467962fb342d44fd6b55fc,mcq-4f69e7c2f0d4c3517a8f1e6b,mcq-30ca809d5327e7a3f40fa96f,mcq-1491a19270cfe5e385a4c663,mcq-46770db589a259ce0b35d4b0,mcq-5ad0bdc999886ea23dd577f8,mcq-25977eff884454c1df2ec0a8,mcq-9356163afe4cd0cf36ad01a6">Asked 17x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
 
@@ -183,35 +310,95 @@ Tested: [2020 Q21](?chapter=bank&q=mcq-9356163afe4cd0cf36ad01a6) · [2020 Q61](?
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-8ceb825522dee040d6bc0a79"><span>June 2026 Q95</span> Capable dying patient refusing chemotherapy, routine drugs, food, and fluids — persuade without coercion</a></p>
 
-<details class="study-self-check" data-check-key="7s:1"><summary>How many chronic diseases does the average 75-year-old have?</summary>The average 75-year-old suffers from <strong>3.5 chronic diseases</strong>, so one disease may obscure the presentation of another and treating one may worsen another (<a href="?chapter=7#p110">p110</a>).</details>
+<details class="study-self-check" data-check-key="7s:1"><summary>How many chronic diseases does the average 75-year-old have?</summary>
 
-<details class="study-self-check" data-check-key="7s:2"><summary>In the prospect theory framing experiment with a disease expected to kill 600 people, how did choices change between gain and loss framing?</summary>When framed as gains, <strong>72%</strong> chose to save 200 people for certain; when framed as losses, <strong>78%</strong> chose the riskier option. People tend to be <strong>risk averse with gains</strong> and <strong>risk seeking with losses</strong>. The 72% and 78% figures came from university students (Stanford and University of British Columbia); the same reversal was also observed among physicians and university faculty (<a href="?chapter=7#p110">p110</a>; Tversky and Kahneman 1981).</details>
+<strong>3.5 chronic diseases</strong> on average, so one condition can mask another or worsen during treatment of a coexisting illness. (<a href="?chapter=7#p110">p110</a>)
 
-<details class="study-self-check" data-check-key="7s:3"><summary>Of older adults who need treatment decisions in their final days, what proportion lack decision-making capacity?</summary><strong>About 70%</strong> (in Silveira et al., 2010, among decedents aged 60 or older, <strong>42.5%</strong> needed treatment decisions and <strong>70.3%</strong> of that subgroup lacked capacity); Hazzard words it as up to 70% of older adults losing capacity before death (<a href="?chapter=7#p111">p111</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="7s:4"><summary>Which four criteria best determine the value of a diagnostic test?</summary>Whether the test is <strong>accurate</strong>, the target disorder is <strong>dangerous if left undiagnosed</strong>, the test has <strong>acceptable risks</strong>, and <strong>effective treatment exists</strong> (<a href="?chapter=7#p112">p112</a>).</details>
+<details class="study-self-check" data-check-key="7s:2"><summary>In the prospect theory framing experiment with a disease expected to kill 600 people, how did choices change between gain and loss framing?</summary>
 
-<details class="study-self-check" data-check-key="7s:5"><summary>An 80-year-old with a transient ischemic attack has more than 70% carotid stenosis on Doppler; what question should come before ordering magnetic resonance angiography?</summary>Ask whether the patient would <strong>consider carotid endarterectomy</strong>. If the answer is no, <strong>further diagnostic testing is not warranted</strong>; also weigh comorbidities such as advanced dementia and poor functional status (<a href="?chapter=7#p112">p112</a>).</details>
+<strong>Gain framing: 72% chose certainty; loss framing: 78% chose risk</strong> (saving 200 vs gambling), showing risk aversion for gains and risk seeking for losses. (<a href="?chapter=7#p110">p110</a>)
 
-<details class="study-self-check" data-check-key="7s:6"><summary>For 70% to 99% symptomatic carotid stenosis, what were the sensitivity and specificity of Doppler ultrasonography, and what is the consequence of low specificity with noncontrast magnetic resonance angiography?</summary>Doppler ultrasonography had <strong>89% sensitivity</strong> and <strong>84% specificity</strong>; specificity was lowest for noncontrast MRA (<strong>84%</strong>) and Doppler, so MRA may result in inappropriate surgery in <strong>up to 1 in 7</strong> patients (current ESVS 2023 guidelines corroborate duplex with CTA, MRA, or repeat duplex by a second operator and reserve catheter DSA for significant discrepancies) (<a href="?chapter=7#p112">p112</a>–<a href="?chapter=7#p113">p113</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="7s:7"><summary>Which four competing health outcome domains should patients be asked to prioritize?</summary><strong>Longevity</strong>, <strong>comfort or symptom relief</strong>, <strong>cognitive functioning</strong>, and <strong>physical functioning</strong>; prioritizing among these should ideally drive evaluation and management rather than asking patients to choose among every isolated intervention (<a href="?chapter=7#p111">p111</a>, <a href="?chapter=7#p113">p113</a>).</details>
+<details class="study-self-check" data-check-key="7s:3"><summary>Of older adults who need treatment decisions in their final days, what proportion lack decision-making capacity?</summary>
 
-<details class="study-self-check" data-check-key="7s:8"><summary>What does the chapter call putting a smorgasbord of options in front of a patient and telling them to choose?</summary>That approach has been called <strong>patient abandonment</strong>. Decisions should instead be <strong>shared</strong> as a conversation between two experts: clinicians bring medical expertise and patients bring expertise in themselves (<a href="?chapter=7#p113">p113</a>).</details>
+<strong>Up to ~70% (70.3%)</strong> lack capacity among the 42.5% of adults ≥60 needing final-days decisions, making early advance care planning essential. (<a href="?chapter=7#p111">p111</a>)
 
-<details class="study-self-check" data-check-key="7s:9"><summary>How long can each advance care planning concept often take to discuss?</summary>Each concept (readiness, trusted decision maker, values and acceptable quality of life, documentation) can be discussed individually and often in <strong>5 minutes or less</strong>, unfolding over time based on time constraints and patient needs (<a href="?chapter=7#p114">p114</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="7s:10"><summary>Around which clinical events does advance care planning often occur in older adults?</summary>Advance care planning should unfold over time in longitudinal outpatient care, but often occurs around <strong>changes in medical conditions</strong>, <strong>new diagnoses</strong>, <strong>changes in functional or cognitive status</strong>, or <strong>care transitions</strong> such as hospitalization or admission to residential care (<a href="?chapter=7#p114">p114</a>).</details>
+<details class="study-self-check" data-check-key="7s:4"><summary>Which four criteria best determine the value of a diagnostic test?</summary>
 
-<details class="study-self-check" data-check-key="7s:11"><summary>What communication adaptations and six multiethnic barriers affect shared decision making and advance care planning in older adults?</summary>Sensory and cognitive impairments require a <strong>quiet, well-lit, unhurried setting</strong> and often <strong>multiple encounters</strong> (<a href="?chapter=7#p113">p113</a>). Multiethnic patients reported six barriers to high-quality end-of-life care: <strong>financial/coverage barriers, doctor behaviors, communication chasm between doctors and patients, family beliefs/behaviors, health system barriers, and cultural/religious barriers</strong>—never assume group identity predicts individual wishes (<a href="?chapter=7#p114">p114</a>–<a href="?chapter=7#p115">p115</a>).</details>
+<strong>Accurate test, dangerous untreated disorder, acceptable risks, and effective treatment</strong>; otherwise testing adds risk without changing clinical management. (<a href="?chapter=7#p112">p112</a>)
 
-<details class="study-self-check" data-check-key="7s:12"><summary>Under Israel's Dying Patient Act (2005), what two thresholds activate advance directives or a dying-patient proxy, and who removes the presumption of competence?</summary>Both conditions must be met: (1) formal determination by the <strong>responsible physician</strong> that the patient is a <strong>dying patient</strong> (incurable problem, life expectancy <strong>≤6 months</strong> even with treatment, §8(a)), AND (2) <strong>loss of decision-making capacity</strong> (§§30–31). Competence is presumed from age <strong>17</strong>; only a <strong>reasoned, documented medical decision of the responsible physician</strong> after consultation removes a dying patient from that presumption (§§6–7) (compare general surrogate planning on <a href="?chapter=7#p111">p111</a> and <a href="?chapter=7#p113">p113</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="7s:13"><summary>Under Israel's Dying Patient Act (2005), how do rules on food and fluids differ between an incapacitated dying patient and an incapacitated final-stage patient?</summary>In an incapacitated <strong>dying patient</strong> (≤6 months, §16), <strong>ancillary care</strong>—including <strong>food and fluids even artificially</strong>—must <strong>not</strong> be withheld even if previously refused. In an incapacitated <strong>final-stage patient</strong> (failure of several vital systems, life expectancy <strong>≤2 weeks</strong>, §17) with significant suffering who does not want life prolonged, ancillary care including artificial nutrition is withheld per wish, <strong>but fluids still continue unless the responsible physician determines they cause suffering or harm</strong> (compare general ACP orders on <a href="?chapter=7#p113">p113</a>).</details>
+<details class="study-self-check" data-check-key="7s:5"><summary>An 80-year-old with a transient ischemic attack has more than 70% carotid stenosis on Doppler; what question should come before ordering magnetic resonance angiography?</summary>
 
-<details class="study-self-check" data-check-key="7s:14"><summary>Under Israel's Dying Patient Act (2005), how does the law distinguish continuous versus cyclic treatment, and what two criteria define a close person?</summary>Stopping a <strong>continuous</strong> life-sustaining treatment that may cause death is <strong>prohibited</strong> even at a capable patient's request, whereas <strong>not renewing cyclic treatment</strong> (such as intermittent dialysis) is <strong>permitted</strong> (§§3, 21). A <strong>close person (אדם קרוב, §3)</strong> must meet two cumulative criteria in the responsible physician's view: (1) <strong>family or emotional closeness and devotion</strong>, AND (2) <strong>good familiarity from continuous, ongoing contact</strong>—whereas a court-appointed guardian has no representation authority under the Act (§57) (compare family-of-choice involvement on <a href="?chapter=7#p111">p111</a>).</details>
+<strong>Ask if the patient would consider carotid endarterectomy</strong>; if not, or given advanced dementia or poor function, further imaging is unwarranted. (<a href="?chapter=7#p112">p112</a>)
 
-<details class="study-self-check" data-check-key="7s:15"><summary>In Israel, when does a medical enduring power of attorney apply instead of the Dying Patient Act, who may witness a medical-only form, and what is the urgent hospital activation pathway?</summary>An <strong>enduring power of attorney</strong> applies to <strong>non-terminal incapacity</strong> (when the person cannot understand the specific matter, such as delirium or ICU sepsis needing tracheostomy—it grants <strong>no authority under the Dying Patient Act</strong>, §§32ו(ב)(5), 32לג). A <strong>medical-only</strong> form can be signed before <strong>any lawyer, a licensed physician, a registered nurse, a social worker, or a registered psychologist</strong> (§32טו). In an urgent hospital case before Administrator General approval, accept proxy consent if treating physicians confirm incapacity, urgency, and alignment with the document; the proxy presents the EPOA and commits to act promptly (all joint proxies must consent), and formal approval or a delay explanation is filed after <strong>5 days</strong> (MoH/Administrator General Circular, 07.08.2023; compare surrogate ACP on <a href="?chapter=7#p113">p113</a>).</details>
+</details>
+
+<details class="study-self-check" data-check-key="7s:6"><summary>For 70% to 99% symptomatic carotid stenosis, what were the sensitivity and specificity of Doppler ultrasonography, and what is the consequence of low specificity with noncontrast magnetic resonance angiography?</summary>
+
+<strong>Doppler: 89% sensitivity, 84% specificity</strong>; noncontrast MRA (84% specificity) risks inappropriate surgery in up to 1 in 7 patients, requiring corroboration. (<a href="?chapter=7#p112">p112</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="7s:7"><summary>Which four competing health outcome domains should patients be asked to prioritize?</summary>
+
+<strong>Longevity, comfort (symptom relief), cognitive functioning, and physical functioning</strong>; prioritizing these guides management better than choosing among isolated interventions. (<a href="?chapter=7#p111">p111</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="7s:8"><summary>What does the chapter call putting a smorgasbord of options in front of a patient and telling them to choose?</summary>
+
+<strong>Patient abandonment</strong>; decisions should instead be shared between two experts, combining the clinician's medical knowledge with the patient's self-expertise. (<a href="?chapter=7#p113">p113</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="7s:9"><summary>How long can each advance care planning concept often take to discuss?</summary>
+
+<strong>5 minutes or less</strong> per concept (readiness, surrogate, values, documentation), allowing advance care planning to unfold gradually over longitudinal visits. (<a href="?chapter=7#p114">p114</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="7s:10"><summary>Around which clinical events does advance care planning often occur in older adults?</summary>
+
+<strong>Medical changes, new diagnoses, functional/cognitive shifts, or care transitions</strong> (hospitalization, residential care), though ongoing outpatient planning is ideal. (<a href="?chapter=7#p114">p114</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="7s:11"><summary>What communication adaptations and six multiethnic barriers affect shared decision making and advance care planning in older adults?</summary>
+
+<strong>Quiet, well-lit, unhurried multiple visits; six barriers: financial, doctor behavior, communication chasm, family beliefs, health system, cultural/religious</strong>; never assume group identity predicts wishes. (<a href="?chapter=7#p113">p113</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="7s:12"><summary>Under Israel's Dying Patient Act (2005), what two thresholds activate advance directives or a dying-patient proxy, and who removes the presumption of competence?</summary>
+
+<strong>Incurable ≤6-month prognosis plus incapacity</strong>; competence (from 17) ends only via responsible physician's reasoned, documented post-consultation decision, safeguarding autonomy. (<a href="?chapter=7#p111">p111</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="7s:13"><summary>Under Israel's Dying Patient Act (2005), how do rules on food and fluids differ between an incapacitated dying patient and an incapacitated final-stage patient?</summary>
+
+<strong>Dying (≤6 months): never withhold food/fluids; final-stage (≤2 weeks, organ failure, suffering): withhold artificial nutrition per wish</strong>, continuing fluids unless harmful. (<a href="?chapter=7#p113">p113</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="7s:14"><summary>Under Israel's Dying Patient Act (2005), how does the law distinguish continuous versus cyclic treatment, and what two criteria define a close person?</summary>
+
+<strong>Stopping continuous treatment is prohibited; not renewing cyclic treatment (dialysis) is permitted.</strong> Close person: family/emotional devotion plus continuous familiarity (guardians excluded). (<a href="?chapter=7#p111">p111</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="7s:15"><summary>In Israel, when does a medical enduring power of attorney apply instead of the Dying Patient Act, who may witness a medical-only form, and what is the urgent hospital activation pathway?</summary>
+
+<strong>Non-terminal incapacity</strong>; witnessed by lawyer, physician, RN, social worker, or psychologist. Urgent: physicians confirm incapacity, urgency, alignment; all proxies consent; 5-day filing. (<a href="?chapter=7#p113">p113</a>)
+
+</details>
 
 Past-exam questions linked to this chapter (17): [2020 Q21](?chapter=bank&q=mcq-9356163afe4cd0cf36ad01a6) · [2020 Q61](?chapter=bank&q=mcq-25977eff884454c1df2ec0a8) · [2020 Q64](?chapter=bank&q=mcq-5ad0bdc999886ea23dd577f8) · [2020 Q66](?chapter=bank&q=mcq-46770db589a259ce0b35d4b0) · [December 2021 Q8](?chapter=bank&q=mcq-1491a19270cfe5e385a4c663) · [December 2021 Q22](?chapter=bank&q=mcq-30ca809d5327e7a3f40fa96f) · [December 2021 Q33](?chapter=bank&q=mcq-4f69e7c2f0d4c3517a8f1e6b) · [December 2021 Q95](?chapter=bank&q=mcq-09467962fb342d44fd6b55fc) · [June 2022 Q5](?chapter=bank&q=mcq-34851c7f12c60ea021445215) · [June 2023 Q22](?chapter=bank&q=mcq-558754bdd0a7904a5c8cdd50) · [May 2024 Q15](?chapter=bank&q=mcq-2420c29631c2ef60e0dcfac5) · [May 2024 Q86](?chapter=bank&q=mcq-ece2bd90f12d03c630b999f9) · [September 2024 Q38](?chapter=bank&q=mcq-e72e8a76b8db84bd613defc5) · [June 2025 Q37](?chapter=bank&q=mcq-a5af01dd00d786e51c85ce5b) · [June 2025 Q52](?chapter=bank&q=mcq-347194b95c71c6d4fcbb34f4) · [June 2026 Q93](?chapter=bank&q=mcq-7fbd59a824fc038d8fdb2a37) · [June 2026 Q95](?chapter=bank&q=mcq-8ceb825522dee040d6bc0a79)
 

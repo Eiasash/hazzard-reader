@@ -6,112 +6,177 @@ Study summary of Chapter 6; the book and the full chapter are the reference.
 
 ## Summary
 
-**Separate the concepts**
-- Social determinants are conditions of daily life: education, economic stability, health-care access, neighborhood and built environment, and social and community context (p95–96).
-- Health disparities are differences in outcomes driven by unjust or inequitable conditions. Health equity is an ongoing pursuit of optimal health for all, centering historically disenfranchised people (p97-98).
-- Identity itself does not create disparities. Race is a social construct, not a biologic category; structural forces and discrimination shape exposure and opportunity (p98).
-- Intersectionality considers overlapping identities and systems of disadvantage; avoid treating any group as homogeneous (p98, p100).
+### Separate the concepts
 
-**History and the life course**
-- Colonialism, slavery, segregation and later policies can have lasting health effects. Understand mistrust as potentially reflecting trust that institutions have not earned (p98-99).
-- The developmental life-course view emphasizes critical periods or developmental windows; the structural view emphasizes cumulative, socially patterned exposures and weathering (p100).
-- Older Indigenous, LGBT+ (lesbian, gay, bisexual, and transgender), incarcerated, immigrant and rural populations may face distinct and intersecting barriers; individual assessment remains necessary (p99-100).
+- Social determinants of health (SDOH) are daily life conditions across five domains. They contribute to about 80% of health outcomes.
+- The five domains are economic stability, education, and health-care access and quality. They also cover neighborhood and built environment plus social and community context.
+- Health disparities are outcome differences driven by unjust or inequitable conditions. Health equity pursues optimal health for all by centering historically disenfranchised people.
+- Race is a social construct, not a biological category. Structural forces and discrimination shape exposure and opportunity.
+- Intersectionality addresses overlapping identities and systems of disadvantage. Avoid treating any group as homogeneous.
 
-**Translate assessment into action**
-- Ask about education, work, income, housing, transport, food, safety, social support and health-care access. Life-story prompts can make screening more meaningful (p101-103).
-- Invite discussion of discrimination and prior care experiences; also recognize coping strategies, strengths and health-promoting behaviors (p101-102).
-- Use the patient's terms and pronouns, accessible communication and appropriate language services. Cultural knowledge should not become stereotyping (p100, p102).
-- Include family, friends and supports chosen by the patient; avoid restrictive definitions of family or imposing clinician preferences (p102).
-- Organizational and policy approaches include workforce diversity, integrated health and community services, expanded funding, training in implicit bias, antiracism, and cultural competency, and structured local screening and follow-up (p102–103).
-- Community services may meet nutritional, housing, counseling, safety and financial needs, but availability, quality and access vary; check actual local resources before referral (p104).
-- Avoid assumptions about marital status or chosen supports when addressing sensitive decisions such as driving cessation; ask whom the patient wants involved and connect safety recommendations with practical transport support (p104-105).
+### History and the life course
+
+- Colonialism, slavery, segregation, and discriminatory lending create lasting health effects. View medical mistrust as trust that institutions have not earned.
+- The developmental life-course perspective emphasizes critical developmental windows. The structural view emphasizes cumulative exposures and weathering.
+- Older Indigenous, incarcerated, immigrant, and rural adults face intersecting barriers. Lesbian, gay, bisexual, and transgender plus (LGBT+) older adults do too. Assess each person individually.
+
+### Translate assessment into action
+
+- Use open life-story prompts to explore daily life. Ask about education, work, income, housing, transport, food, safety, social support, and health-care access.
+- Invite discussion of discrimination and prior care. Also recognize coping strategies, strengths, and health-promoting behaviors.
+- Use the patient's chosen terms and pronouns. Provide accessible communication and qualified language services without stereotyping.
+- Include family, friends, and chosen supporters. Never assume identity, withhold standard treatment for SDOH barriers, or commit attribution error.
+- Pair clinic screening with workforce diversity, bias training, and mental health integration. Build community-based organization (CBO) partnerships and verified referral follow-up.
+- Check local availability, waiting lists, and transport before referring. Confirm capacity before sending patients to community-based supports and services (CBSS).
+- Never rely on marital status alone for sensitive decisions like driving cessation. Ask whom the patient wants involved and arrange practical transport.
 
 ### Applying the social ecological model to a fall
 
-One person's fall can have causes at several levels. Ask what the person is able to do at home, whether the rental agreement allows repairs and whether safe, affordable housing is available locally. The same housing hazard can persist because of an interpersonal agreement, organizational practice or public policy. A community intervention may reach people who would never be identified through office screening alone (p95–97, p101).
+A single fall can involve causes across the **five** nested levels of the Social Ecological Model. These levels span from personal habits to broad laws.
 
-Socioeconomic disparities—including higher poverty rates among marginalized groups—prompt inquiry about structural exposure. It cannot tell a clinician what a particular patient earns or whether the person wants assistance. Historical restrictions on lending and homeownership affected where families could live and the wealth they could pass on (p98–100).
+- Individual level: fall-prevention education for a renter.
+- Interpersonal and organizational levels: lease terms and landlord rules.
+- Community level: affordable housing supply.
+- Public policy level: patterns of homeownership.
 
-Ask what an older adult's neighborhood was like growing up, what work they did and who helps them now. These questions can uncover a barrier as well as a source of support. A clinic that asks about transportation or food needs should identify a community partner, document the referral and follow up on whether the person obtained help (p101–104).
+Population-level socioeconomic gaps show where structural barriers cluster. They never tell you what one person earns or wants. Ask about the patient's childhood neighborhood, past work, and current helpers. Clinics screening for transport or food needs must partner with CBOs, document referrals, and verify whether help arrived.
 
 ### Name the determinant, the unequal outcome and the aim of intervention
 
-A social determinant is a condition in which people grow up, work, live or age that can influence health. The chapter groups these conditions into economic stability, education, access to and quality of health care, neighborhood and built environment, and social or community context. A determinant may expose someone to risk or provide protection. Having a neighbor who clears a snowy entrance is a resource; having a landlord who will not repair an unsafe step is a constraint. Neither fact can be inferred from diagnosis, race, income category or the patient's age alone (p95–97).
+Social determinants of health influence an estimated **80%** of health outcomes. They act directly when air pollution triggers asthma exacerbations. They also act indirectly when chronic social stressors drive respiratory and cardiovascular disease. A neighbor clearing snow protects mobility, whereas a landlord refusing step repairs creates risk.
 
-A health difference is an observation. Calling it a disparity asks whether unjust or inequitable conditions contributed to that difference, particularly for people who have experienced disadvantage. Pursuing health equity then requires action on those conditions and attention to whether opportunities for good health improve. Recording that two groups have different fall rates is an initial description. Learning that safe housing modifications and access to therapy differ between them identifies possible points for action. The same education leaflet given to everyone may leave the gap untouched when the barrier is housing control, transport or ability to pay (p95–98).
+A health difference is simply an observation. A health disparity arises from unjust or inequitable conditions. Health equity requires changing those conditions rather than giving identical leaflets when housing, transport, or cost blocks care.
 
-Figure 6-1 uses falls to distinguish a *domain* from a *level of action*. Education includes understanding prevention advice; money and housing tenure affect whether the person can install a rail. Family or neighbors can assist with household tasks, neighborhood design affects opportunities for exercise, and the health system may or may not provide geriatric assessment or public-health prevention. Each domain can operate at individual, interpersonal, organizational, community or public-policy level. The links in the figure are examples rather than an assignment of each domain to one fixed level (p96–97).
+Figure 6-1 groups social determinants into five distinct domains. Any domain can act at the individual, interpersonal, organizational, community, or public-policy level.
+
+- Economic stability
+- Education
+- Health care access and quality
+- Neighborhood and built environment
+- Social and community context
 
 ### Follow a plausible pathway rather than using identity as an explanation
 
-Figure 6-2 is the National Institute on Aging research framework. Its environmental column includes residential segregation, geographic access, toxins, income, education and health services. The sociocultural column includes social norms, institutional racism, family and workplace stress, bias and loneliness. The behavioral column includes coping, resilience, social support, discrimination and health practices. The biological column includes physiological stress responses, inflammation and cellular processes. All are interpreted over the life course. A group label at the top of the diagram identifies a dimension along which experiences may differ. It does not provide the biological mechanism by which a particular patient developed an illness (p97–98).
+Figure 6-2 outlines a life-course framework linking external exposures to clinical disease. Group labels at the top mark where experiences differ, not personal biology. Repeated relocation can disrupt care continuity, social ties, medications, and exercise, altering blood pressure or mood.
 
-For example, repeated relocation may disrupt access to a regular clinician, socially supportive relationships, medications and a place to exercise. The resulting change in blood pressure, mobility or mood can be recorded as a biological or clinical outcome. The diagram encourages asking how that endpoint came about and which part of the sequence can be changed. Observing that an outcome is more common in one group cannot establish which pathway operated, and a proposed stress mechanism should not be treated as proof about a particular individual. Information about opportunities, exposures and the patient's account is necessary to move beyond the association (p96–100).
+| Framework domain (Figure 6-2) | Representative exposures and pathways |
+| --- | --- |
+| Environmental | Residential segregation, geographic access, toxins, income, education, health services |
+| Sociocultural | Social norms, institutional racism, workplace and family stress, bias, loneliness |
+| Behavioral | Coping, resilience, social support, discrimination, daily health practices |
+| Biological | Physiological stress responses, chronic inflammation, cellular aging processes |
 
-Figure 6-3 illustrates intersectionality with overlapping identities of an older adult, a Black person and a woman. The overlap matters because an individual's experience may reflect intersecting systems of ageism, racism and gender discrimination. Simply adding the mean risk from separate group comparisons misses that interaction. Two people with the same labels may have different neighborhoods, occupations, social ties, health resources and encounters with institutions. Ask how the person identifies and what experiences have mattered to them. A clinical assessment can recognize patterns of exclusion while avoiding stereotypes about what a patient values, whom they trust or what help they require (p98–100).
+Racism operates at systemic or institutional, interpersonal, and **internalized** levels. Internalized racism occurs when people absorb biases from broader racial narratives.
+
+Among older adults of color, racism often compounds ageism. Figure 6-3 illustrates intersectionality through an older Black woman's experience. Her risk reflects interacting ageism, racism, and gender discrimination, not simple addition. Ask how each patient identifies and which experiences matter most to their care.
 
 ### Why history belongs in a present-day assessment
 
-The chapter's historical examples connect a policy with later opportunities. Discriminatory mortgage lending restricted where some households could purchase homes or obtain credit. Housing location affects exposure to hazards, schools, transport, employment and accessible services. Homeownership can also affect whether a person accumulates and transmits wealth or can modify a home when mobility declines. The enduring pathway is constrained opportunity and resources across generations. A neighborhood with many residents sharing an identity is not itself evidence of a harmful cultural preference; involuntary exclusion from other options is the relevant distinction (p98–99).
+Historical policies shape present-day housing, environmental hazards, and family wealth. For African-Americans, slavery, sharecropping, Reconstruction backlash, and 10 decades of segregation blocked inherited wealth. The Great Migration (roughly 1916 to 1970) also pushed families into hazardous work. Discriminatory **1930s** redlining denied credit, while 2000s reverse redlining targeted Black and Latinx communities with high-cost subprime loans.
 
-Other examples include colonial dispossession, slavery and segregation, coercive treatment of people with disabilities, exclusion from benefits and disproportionate incarceration. They affect health through different routes, such as separation from family, trauma, loss of income or barriers to treatment. A patient who has previously been denied respectful care may have good reason to hesitate when a new clinician requests sensitive information. Describing this only as a patient's “mistrust” obscures what the institution must do to earn trust. Explain why a question is being asked, whom an answer will be shared with and how the information could help (p98–102).
+Segregated and restricted neighborhoods carry disproportionate environmental and infrastructure harms. Other historical policies also disrupt income, family ties, and trust.
 
-Population-level demographic disparities illustrate why a uniform older-adult profile is inadequate: a high group-level risk supports attention to barriers and allocation of resources; it does not establish one patient's income, need for assistance or desire for a particular service (p99).
+- Neighborhood harms: industrial zoning, highways, poorer air and water quality, and fewer grocery stores or green spaces.
+- Policy harms: colonial dispossession, institutionalization of people with disabilities, benefit exclusions, and disproportionate incarceration.
+
+Some patients hesitate to share sensitive history. Explain why you ask, who sees the answers, and how the information helps.
+
+More adults aged 65 and older now stay in the workforce, and late-life poverty has declined. Still, poverty affects about **10%** of older adults and nearly double that among racial and ethnic minorities. Population gaps justify removing barriers and funding resources, never assuming an individual patient's income or wishes.
 
 ### Developmental timing, cumulative exposure and resilience
 
-Figure 6-4 spans infancy, childhood, early and middle adulthood, and late adulthood. The illustrative foci move from family and education to occupation and retirement. Environmental quality, housing, psychological stress, income, social connectedness and health-care access can operate over different parts of that sequence. The diagram places outcomes such as maternal and fetal health, disease burden, functional capacity and life expectancy on different time scales. Arrows indicate that onset and duration vary; they are not a timetable requiring every person to experience a fixed exposure at a fixed age (p100–101).
+Figure 6-4 maps exposures across infancy, childhood, early and middle adulthood, and late life. It tracks outcomes from fetal health to life expectancy. Arrows show that onset and duration vary rather than following a rigid timetable. The developmental perspective highlights **critical windows** when early adversity leaves lasting effects.
 
-The developmental life-course perspective emphasizes critical periods or developmental windows during which an exposure may have long-lasting consequences. An adverse exposure during fetal development or infancy may affect health long after the immediate exposure has ended. The structural perspective asks why harmful and protective exposures recur unevenly over a lifetime. Housing insecurity, hazardous employment, restricted access to education and difficulty obtaining care can accumulate rather than acting as isolated events. The weathering hypothesis links chronic exposure to such structural disadvantage with a greater burden of disease. The two perspectives answer different questions about *when* an exposure matters and *why* it remains concentrated (p100–101).
-
-A life history can also reveal health-promoting resources. Long-standing relationships, community organizations, spiritual practices and strategies learned during prior adversity may help an older adult manage illness or maintain independence. Asking only about deficits can miss the person who provides transport, the group that shares meals or the coping routine that sustains activity. Ask what has helped the patient address similar problems before and which support they want involved now. Recognizing resilience does not imply that an individual should be left to compensate for a remediable structural barrier (p97, p100–103).
+The structural perspective asks why housing insecurity, dangerous work, and restricted education recur across life. The **weathering hypothesis** links cumulative structural disadvantage to earlier and heavier chronic disease burden. Asking only about deficits misses protective assets like spiritual practices, community meals, and lifelong coping skills. However, resilience never excuses leaving structural barriers unaddressed.
 
 ### Population-specific barriers require individual questions
 
-The chapter describes Indigenous communities affected by displacement, historical trauma and uneven access to care, as well as cultural and community resources that may support well-being. For an older immigrant, clarify language, prior health-care experience, insurance or eligibility concerns, and whether relocation has disrupted support networks. An individual in a rural area may have a regular clinician but impractical travel for specialty care, or strong local support despite geographic isolation. Ask what makes the proposed care hard to obtain and which local resources are already working instead of assuming that identity, geography or immigration history determines access in one direction (p99–102).
+Indigenous older adults face displacement and uneven care alongside strong cultural resources. Immigrant subpopulations are highly diverse, so avoid broad Latinx or Asian generalizations. Clarify each patient's preferred language, disrupted support networks, and legal eligibility.
 
-For LGBT+ older adults, family-of-choice relationships may be central to daily help, care decisions and safety. Earlier discrimination and restrictions on benefits may influence whether someone feels safe disclosing a relationship. Ask who matters to the person, which names or pronouns they use and who may receive information. A marriage entry, emergency contact or next-of-kin field cannot answer each of those questions. Invite the chosen supporter with the patient's permission and give the patient space to speak privately when needed. The same open approach can benefit people who do not use any particular identity label (p98–102, p104–105).
+- Common countries of origin: Mexico, China, India, the Philippines, and El Salvador.
+- Legal statuses affecting eligibility: naturalized citizen, lawful permanent resident, unauthorized immigrant, and refugee.
 
-Older incarcerated adults face barriers during imprisonment and after release. The chapter notes that **age 50** is often cited as the cutoff point for older age among incarcerated persons, as incarceration may accelerate aging by **10 to 15 years**; this is not a universal biological threshold for old age. A person may need mental health care, accessible accommodation or nursing-home-level support after release while facing barriers to admission, benefits or housing. The applicable question is whether an actual transition plan can provide those services. Counting an eligible referral as completed can conceal the very barrier the team hoped to address (p100, p103–104).
+Rural older adults face higher mortality, poverty, and outdated infrastructure. They also encounter limited healthy food, fewer exercise spaces, and long travel for specialty care. These barriers compound when a rural resident is Indigenous, Latinx, or Black.
+
+LGBT+ older adults more often live single, childless, and economically vulnerable. Many also face provider discrimination, delayed care, and stigma. Ask who matters to the patient, which pronouns they use, and whom to include privately or together.
+
+Among incarcerated people, **age 50** often marks older age. Imprisonment can accelerate aging by 10 to 15 years. After release, patients may need mental health care, accessible housing, or nursing-home support despite major benefit and admission barriers. Transition plans must confirm actual placement rather than counting an eligible referral as success.
 
 ### Use a life story to choose one useful action
 
-Table 6-1 pairs open questions with social domains. Childhood and early-adult history can disclose education, segregation, family ties and work exposures. Asking who relies on the patient may uncover caregiving responsibilities that limit availability for appointments. A description of the house and neighborhood can reveal steep steps, unsafe conditions, absence of food shops or lack of transport. A clinician who asks only “Do you have any social problems?” is unlikely to learn which part of the current treatment plan is practically impossible (p101–103).
+Table 6-1 pairs open life-story questions with social domains. Asking about a usual day or stopped activities reveals practical barriers better than generic social screening. Common barriers include a cancelled bus route, steep stairs, caregiver fatigue, and unaffordable medications. Separate a positive screen from what the patient prioritizes and accepts, using more than one visit when needed.
 
-A question about a usual day can be more informative than an inventory of deficits. If the person stopped attending a valued activity, ask what changed. The answer may be fatigue, a bus route that no longer runs, fear of falling outside, cost, caregiving for a partner or a combination. A question about what gets in the way of self-care can elicit difficulty paying for medication, finding a clinician who speaks the preferred language or understanding an instruction written in technical English. Distinguish a positive screening response, a need the patient identifies as important, and the intervention they are ready to accept (p102–104).
+A brief chart note like "lives with family" hides real caregiving roles. The patient may receive care, provide all household care, or both. Record the treatment implication, confirm the preferred next step, and follow three core prohibitions.
 
-The book suggests using more than one visit when necessary. Explain the reason for the questions, invite disclosure of previous discrimination without demanding it, and avoid duplicating or collecting sensitive details without a clinical purpose. A structured form can support consistency, while a conversational history can give meaning to an apparently simple entry such as “lives with family.” The person living with relatives may provide all the household's care, receive substantial assistance, or both. Record the practical implication for the plan and check the patient's preferred next step (p101–103).
+| Prohibition | Clinical rationale and required action |
+| --- | --- |
+| Do not assume social identities | Identities are self-constructed and shift over time; ask rather than infer from appearance or old records |
+| Do not withhold treatment | Never skip standard therapy due to SDOH complexity; discuss preferences and arrange tailored support |
+| Do not commit attribution error | Never blame symptoms solely on identity or background, which drives invasive questioning or inappropriate escalation |
 
 ### What changes at the level of a team or an organization
 
-A clinician can immediately adapt communication, obtain language assistance, ask permission before involving relatives and identify a practical obstacle to a treatment. An interpersonal intervention may engage the patient's chosen supporters or address unequal power in an encounter. Community partners can identify barriers that are hard to see from the clinic and help design services acceptable to those who will use them. Structural change may require a more diverse workforce, different funding, accessible facilities or stronger connections between medical and social organizations. These approaches can work together: resolving today's missed appointment does not preclude addressing the transport problem affecting many patients (p101–103).
+Clinicians can immediately adapt communication, arrange interpreters, and ask permission before involving relatives. Durable system change requires broader organizational investment.
 
-Before introducing a screening template, decide who asks the questions, where patients can answer privately, who responds, which local organizations can realistically help and how the team will learn whether the patient obtained assistance. Tailor what is asked to needs the team can address or document meaningfully. If people report hunger but the only offered meal service has a long wait or a transport barrier, the number of referrals overstates success. Follow up on access, acceptability and what changed in the patient's daily life; recurring gaps may then identify a service or policy change requiring collective action (p102–104).
+- Workforce diversity
+- Implicit-bias and antiracism training
+- Accessible facilities
+- **Mental health integration**
+- Funded medical-social links
+
+Identifying unmet social needs without a clinic workflow limits real-world impact. Before screening, decide who asks privately, which CBOs can realistically respond, and how referrals are documented and verified. Counting unfulfilled meal or transport referrals masks bottlenecks needing collective service or policy reform.
 
 ### Community-based services: match the service to the actual bottleneck
 
-Table 6-2 presents examples of community-based organizations with different functions. Local or regional coordinating centers focus on older adults, described in the chapter as serving people aged **60 or older**. Dedicated resource centers can connect older adults and people with disabilities to long-term services and supports. A meal program can address food access while also providing social contact or an opportunity for someone to notice deterioration. A senior center offers a different kind of connection. Adult day services can provide supervision, activity and respite, but program hours, transport, level of medical support and payment requirements can determine whether attendance is feasible (p104).
+More than **20%** of older adults regularly use CBSS, totaling over 3 million regular and 9 million intermittent users. These programs address nutrition, wellness, counseling, financial, safety, and housing needs.
 
-Home-based approaches such as CAPABLE (Community Aging in Place—Advancing Better Living for Elders) connect the older adult's own functional goals with changes in the home and health care for low-income older adults. For a caregiver seeking a break during work hours, adult day care and comprehensive medical coordination are not synonymous. Ask what part of the week is difficult, what the patient can do safely when alone and what the household can afford. A resource locator can identify possibilities, but it does not establish that a service is open, appropriate or available to this person (p103–104).
+Effective CBSS use reduces skipped meals, improves nutrition and social contact, lowers caregiver burden, and delays institutionalization. However, service availability, quality, waiting lists, and rural travel distances vary widely by region.
+
+| Service example (Table 6-2) | Primary focus and practical bottleneck |
+| --- | --- |
+| Aging coordinating centers | Serve adults aged **60** or older; connect to local long-term services and resource locators |
+| Meal programs and senior centers | Improve food security and social contact; check waiting lists and delivery or transit access |
+| Adult day services | Provide supervision, activity, and caregiver respite; verify hours, medical support, transport, and fees |
+| Home-based programs such as Community Aging in Place: Advancing Better Living for Elders (CAPABLE) | Align functional goals with home modifications and nursing care for low-income older adults |
+
+Match the service to the household's real constraint, such as work-hour respite versus home repair. A directory listing confirms that a program exists, not that a slot is open or affordable.
 
 ### The driving case: address safety and preserve the relationship needed to make it possible
 
-The chapter's case concerns a **75-year-old** veteran who identifies as African-American and attends a memory clinic. Visuospatial and short-term memory impairment and repeated minor collisions raise an immediate concern about driving safety. A marital-status entry leads the clinician to assume that the person the patient wants called is his wife. He leaves before a safe plan is arranged and is later hospitalized after a crash. Only then does the team meet his male partner and learn about earlier discrimination during military service. The case does not suggest that the concern about unsafe driving was mistaken. It shows how an assumption about family can undermine the relationship needed to address the risk (p104–105).
+In the chapter's case, a **75-year-old** African-American veteran named Marshall visits a memory clinic. He has visuospatial and short-term memory impairment plus recent minor collisions. Seeing "married" in the chart, the clinician assumed his wife should be called.
 
-A more informative discussion would still name the specific safety concern. Ask whom the patient trusts to join the conversation, how that person should be contacted and what permission the patient gives. Establish how stopping driving would affect access to food, health care, social contact and activities that maintain identity. Address immediate transport and follow up on a sustainable alternative rather than leaving the patient with a restriction and no way home. The relevant life-course information is not a justification for stereotyping a veteran or anyone who identifies as queer. It helps explain what made an apparently routine question consequential and how to avoid repeating the harm (p101–105).
+Marshall stormed out and suffered minor injuries in a crash. The driving safety concern was valid, yet the unverified family assumption broke therapeutic trust.
+
+Only afterward did the team meet his male partner and learn Marshall always identified as queer. Severe military discrimination had left him isolated. About 5 years earlier, he lost contact with his children after coming out. Asking whom he trusted and arranging immediate transport could have kept him safe and honored his support network.
+
+<p class="section-sources">Sources: <a href="?chapter=6#p95">Hazzard p. 95–105</a></p>
 
 ## Exam traps
 
-- A population difference requires investigation of the relevant social and structural mechanisms before attributing causation (p97–99).
-- A protective community network can coexist with housing or economic disadvantage. Ask about existing strengths as well as unmet needs (p97, p101–103).
-- A documented spouse, a chosen supporter and a person authorized to receive information need not be the same individual (p102, p104–105).
-- The level of an intervention and the domain of a determinant are different: housing can be addressed at individual, community or policy level (p95–97).
-- Historical disadvantage can accumulate across a lifetime and across generations (p98–100).
-- A referral entered into the chart cannot establish that a patient obtained the service (p103–104).
+- A population difference requires investigating social, environmental, and structural pathways before assuming causation.
+- Never assume social identity from appearance or chart entries, withhold treatment due to SDOH barriers, or commit attribution error by blaming illness on identity.
+- A protective community network can coexist with housing or economic disadvantage; ask about existing strengths alongside unmet needs.
+- A documented spouse, a chosen supporter, and a person authorized to receive health information need not be the same individual.
+- The domain of a determinant and the level of intervention are distinct: housing barriers can be addressed at individual, community, or policy levels.
+- Historical disadvantage can accumulate across a lifetime and across generations.
+- Entering a referral in the chart does not confirm that a patient overcame waiting lists, cost, or transport barriers to receive the service.
+
+<p class="section-sources">Sources: <a href="?chapter=6#p95">Hazzard p. 95–105</a></p>
 
 ## Past exam questions
 
 No past exam questions are mapped to this chapter in the 2020–2026 reference list.
+
+## Key numbers
+
+| Number | What it means | Asked? |
+| --- | --- | --- |
+| 80% | Estimated share of health outcomes driven by SDOH | — |
+| 5 domains; 5 levels | SDOH domains and Social Ecological Model action levels | — |
+| Age ≥50 years | Incarcerated older-adult cutoff; 10–15 years accelerated aging | — |
+| Age ≥60 years | Aging coordinating center eligibility threshold | — |
+
+<p class="section-sources">Sources: <a href="?chapter=6#p95">Hazzard p. 95–105</a></p>
 
 ## Test yourself
 

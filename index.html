@@ -783,7 +783,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
     </section>
 
   </div>
-  <nav class="home-shortcuts" aria-label="Find study material"><a id="homeChapters" href="?tab=chapters" aria-label="Browse chapters"><svg class="home-shortcut-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></svg><span>Browse chapters</span></a><a id="homeWeakest" href="?stats=1#stats-weak" data-home-experienced hidden aria-label="Weakest topics"><svg class="home-shortcut-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20h16"/><path d="M7 16v-5M12 16V8M17 16v-2"/></svg><span>Weakest topics</span></a><a href="?chapter=bank" data-home-experienced hidden><svg class="home-shortcut-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="3.5" width="16" height="17" rx="2"/><path d="M8 8.5h8M8 12h8M8 15.5h5"/></svg><span>Questions</span></a></nav>
+  <nav class="home-shortcuts" aria-label="Find study material"><a id="homeChapters" href="?tab=chapters" aria-label="Browse chapters"><svg class="home-shortcut-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></svg><span>Chapters</span></a><a id="homeWeakest" href="?stats=1#stats-weak" data-home-experienced hidden aria-label="Weakest topics"><svg class="home-shortcut-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20h16"/><path d="M7 16v-5M12 16V8M17 16v-2"/></svg><span>Weakest</span></a><a href="?chapter=bank" data-home-experienced hidden><svg class="home-shortcut-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="3.5" width="16" height="17" rx="2"/><path d="M8 8.5h8M8 12h8M8 15.5h5"/></svg><span>Questions</span></a></nav>
   <a class="home-coverage" id="homeCoverage" hidden href="?stats=1"><span class="home-ring"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle class="stats-ring" cx="50" cy="50" r="40"/><circle class="stats-arc" id="homeArc" cx="50" cy="50" r="40" pathLength="100" stroke-dasharray="0 100" transform="rotate(-90 50 50)"/><text id="homeFirstTry" x="50" y="52" text-anchor="middle" dominant-baseline="middle">–</text></svg><span>Right first time</span></span><span class="home-bars"><span class="home-bars-title">Exam progress</span><span class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5.5c2.5-1 5.5-1 8 .5v13c-2.5-1.5-5.5-1.5-8-.5zM20 5.5c-2.5-1-5.5-1-8 .5v13c2.5-1.5 5.5-1.5 8-.5z"/></svg><span>Book chapters</span><span id="homeReadCount">…</span><span class="home-meter" id="homeRead" role="progressbar" aria-label="Book chapters read" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><i></i></span></span><span class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="3.5" width="14" height="17" rx="2"/><path d="M8.5 8.5h7M8.5 12h7M8.5 15.5h4"/></svg><span>Summaries</span><span id="homeStudiedCount">…</span><span class="home-meter" id="homeStudied" role="progressbar" aria-label="Summaries read" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><i></i></span></span><span id="homeCoverageLine" class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1 1-1.1 1.8M12 17v.01"/></svg><span>Past-exam questions</span><span id="homeAnsweredCount">…</span><span class="home-meter" id="homeAnswered" role="progressbar" aria-label="Official exam questions answered" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><i></i></span></span></span></a>
   <p class="meta" id="homeExamPace" hidden></p>
   <button type="button" id="homeRetry" hidden>Retry study progress</button>
@@ -823,7 +823,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <button class="quiet panel-back" data-panel="tools" id="panelBack" hidden aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">Back to settings</button>
 <p id="highlightStorageStatus" class="meta" role="status" hidden></p>
 <section data-pane="tools" data-title="Settings">
-  <small id="settingsVersion">Version v558</small>
+  <small id="settingsVersion">Version v559</small>
   <div class="settings-controls">
     <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-label="Small" title="Small" aria-pressed="true">A</button><button data-size="medium" aria-label="Medium" title="Medium" aria-pressed="false">A</button><button data-size="large" aria-label="Large" title="Large" aria-pressed="false">A</button></div>
     <span class="settings-label" id="fontLabel">Font</span><div id="fontChoices" role="group" aria-labelledby="fontLabel"><button type="button" data-font="noto" aria-pressed="true">Noto Sans</button><button type="button" data-font="inter" aria-pressed="false">Inter</button></div>
@@ -2400,14 +2400,14 @@ function unplacedItemsSummary(){
 function syncUnplacedNoticeState(){
   const {count,sig}=unplacedItemsSummary();
   if(!count){activeUnplacedNotice=null;return;}
-  const relKey=cid+'@'+(window.HazzardRelease?.version||'v558');
+  const relKey=cid+'@'+(window.HazzardRelease?.version||'v559');
   if(readUnplacedSeen()[relKey]){activeUnplacedNotice=null;return;}
   if(activeUnplacedNotice&&activeUnplacedNotice.ch===cid&&activeUnplacedNotice.sig===sig)return;
   activeUnplacedNotice={ch:cid,sig,count,dismissed:false};
 }
 function dismissUnplacedNotice(targetCh=cid,sig=activeUnplacedNotice?.sig||'1'){
   if(activeUnplacedNotice)activeUnplacedNotice.dismissed=true;
-  const relKey=targetCh+'@'+(window.HazzardRelease?.version||'v558');
+  const relKey=targetCh+'@'+(window.HazzardRelease?.version||'v559');
   const seen=readUnplacedSeen();
   seen[relKey]=sig||'1';
   writeUnplacedSeen(seen);

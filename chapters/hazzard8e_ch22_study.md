@@ -6,170 +6,369 @@ Safe prescribing for older adults balances the harms of polypharmacy, age- and s
 
 ## Burden of adverse drug events and undisclosed supplements
 
-Writing a prescription is the most frequent medical intervention, and older adults take roughly **three times** as many prescription medications as younger people because chronic conditions accumulate with age. Combining multiple drugs sharply increases drug interactions and adverse events, and older women are more likely than men to experience an **adverse drug event (ADE)**. Prescribing errors stem largely from inadequate training in geriatric prescribing and inconsistent routine safety checks—verifying allergies, confirming doses, adjusting for kidney function, screening for drug–drug interactions, and reconciling medication lists.
+Writing a prescription is the most frequent medical intervention. Older adults take roughly **three times** as many prescription drugs as younger people as chronic conditions accumulate. Combining multiple drugs sharply increases interactions and harms. Older women are more likely than men to suffer an adverse drug event (ADE).
 
-A foundational geriatric rule holds that when evaluating **virtually any new symptom** in an older adult, an ADE belongs in the differential diagnosis. Key patient-level risk factors include **female sex**, **advanced age**, **frailty**, **cognitive impairment**, and **increased drug utilization**.
+Prescribing errors stem largely from limited geriatric pharmacology training. They also reflect missed routine checks on:
 
-- **Hospital and nursing-home burden:** Older adults carry markedly higher risk of ADEs requiring outpatient, emergency department (ED), or inpatient hospital care. In nursing homes, ADE incidence approaches **10 per 100 resident-months**, a conservative figure because preventable events are strictly defined; p302 states over half may be preventable *[sic — p308 cites more than 40% preventable, the underlying study by Gurwitz et al. (2005) judged 42% preventable, and Table 22-3 on p309 lists 318 preventable of 815 total ADEs (39%)]*.
-- **Undisclosed herbal medicines and supplements:** Older adults frequently use herbal products and supplements such as ginseng, *Ginkgo biloba* extract, and glucosamine, yet in one survey **almost 75%** of patients did not tell their physician they were taking unconventional therapies. Clinicians must ask explicitly because herbal–drug interactions cause serious harm: **warfarin with *Ginkgo biloba* extract** may increase bleeding risk, and **serotonin-reuptake inhibitors with St. John's wort** can precipitate serotonin syndrome.
+- Allergies
+- Drug doses
+- Kidney function
+- Drug interactions
+- Medication reconciliation
 
-Pages: <a href="?chapter=22#p301">pp301–302</a>
+A foundational geriatric rule guides clinical assessment. **Virtually any new symptom** in an older adult warrants considering an ADE in the differential diagnosis. Key patient-level risk factors include:
+
+- Female sex
+- Advanced age
+- Frailty
+- Cognitive impairment
+- Higher drug utilization
+
+### Care settings and undisclosed supplements
+
+Older adults carry markedly higher risk of ADEs requiring outpatient, emergency department (ED), or hospital care. In nursing homes, ADE incidence approaches **10 per 100 resident-months**. This figure is conservative because preventable events are strictly defined.
+
+Older adults frequently take herbal products and supplements, such as ginseng, *Ginkgo biloba* extract, and glucosamine. In one survey, **almost 75%** of patients did not tell their physician about unconventional therapies.
+
+Clinicians must ask explicitly about supplement use. Warfarin combined with *Ginkgo biloba* extract may increase bleeding risk. Serotonin-reuptake inhibitors combined with St. John's wort can precipitate serotonin syndrome.
+
+<p class="section-sources">Sources: <a href="?chapter=22#p301">Hazzard pp. 301–302</a></p>
 
 ## Pharmacokinetics and pharmacodynamics
 
-Prescribing for older adults requires integrating age- and sex-related changes in **pharmacokinetics** (how the body handles a drug) and **pharmacodynamics** (how the drug affects the body), without applying textbook rules dogmatically.
+Older-adult prescribing integrates age- and sex-related shifts in **pharmacokinetics** and pharmacodynamics. Pharmacokinetics describes how the body handles a drug. Pharmacodynamics describes how the drug affects the body. Clinicians should apply these physiologic shifts flexibly rather than dogmatically.
 
-- **Absorption:** Drug absorption is **largely unchanged** with aging.
-- **Distribution:** Advancing age reduces lean body mass and increases body fat—a shift that **may affect women more than men**—giving **highly lipid-soluble drugs** such as **benzodiazepines** (for example, clonazepam) an **increased volume of distribution** and prolonged elimination. Cross-referenced chapters note an estimated **13%** prevalence of benzodiazepine use in older adults (Chapter 23, <a href="?chapter=23#p319">p319</a>), with up to **one-third** of users taking them long term, **female gender** consistently associated with prescription benzodiazepine misuse, and chronic sedative-hypnotic use causing physical dependence and withdrawal on stopping (Chapter 11, <a href="?chapter=11#p169">p169</a>).
-- **Metabolism:** Hepatic oxidative metabolism via **cytochrome P450 (CYP450)** isoenzymes declines with age, and CYP450 inhibition or induction by co-prescribed drugs drives frequent drug–drug interactions.
-- **Elimination:** Kidney function declines with age, reducing clearance of renally excreted drugs. Together, changes in distribution, metabolism, and excretion substantially reduce clearance of many common medications, demanding special dosing care for **highly lipid-soluble**, **CYP450-metabolized**, and **renally excreted** agents.
-- **Pharmacodynamic sensitivity:** Independent of pharmacokinetics, aging and female sex increase target-organ sensitivity to several drug classes—classically **benzodiazepines, opioids, and warfarin**—and **older women may be even more sensitive than men** to some therapies, frequently requiring lower doses.
-- **Limits of pure pharmacology:** Clinical outcomes do not always follow simple half-life predictions: fall-related injury risk with **short half-life benzodiazepines and "Z-drugs"** (such as zolpidem) **may be similar** to that of long half-life benzodiazepines. As Schwartz emphasized, clinical variables—**disease, concomitant medications, lifestyle, diet, and nutraceutical intake**—often drive greater variability in clearance and response than aging or sex alone.
-- **Individualized dosing:** Weight-based and renal-based dosing—especially for drugs with a **narrow therapeutic index**—are supported by routine laboratory **estimated glomerular filtration rate (eGFR)** reporting and clinical decision support embedded in electronic health records (EHRs). **Pharmacogenetic dosing** (for example, for warfarin) remains controversial in routine care but holds future promise.
+| Domain | Age- and sex-related shift | Clinical implication |
+| --- | --- | --- |
+| **Absorption** | Largely unchanged with aging | Oral drug absorption generally remains preserved |
+| **Distribution** | Lower lean mass and higher body fat (may affect women more than men) | **Highly lipid-soluble drugs** (e.g., clonazepam) gain a larger volume of distribution and slower elimination |
+| **Hepatic metabolism** | Oxidative cytochrome P450 (CYP450) activity declines | Enzyme inhibition or induction drives frequent drug–drug interactions |
+| **Renal elimination** | Kidney function declines with age | Clearance falls for renally excreted medications |
+| **Pharmacodynamics** | Increased target-organ sensitivity (may be greater in women) | Lower starting doses often needed for **benzodiazepines, opioids, and warfarin** |
 
-Pages: <a href="?chapter=22#p302">pp302–303</a> · Tested: [2020 Q18](?chapter=bank&q=mcq-6dd18e86c2b0884c947a0130) · [December 2021 Q50](?chapter=bank&q=mcq-89fe56c9f8817bf5df610ee7) · [June 2026 Q10](?chapter=bank&q=mcq-a542a3a627e208dabd1e6265)
+Benzodiazepine use reaches an estimated **13%** prevalence in older adults. Up to one-third take these agents long term. Female sex is consistently linked to prescription benzodiazepine misuse. Chronic sedative-hypnotic use causes physical dependence and withdrawal upon stopping.
+
+Clinical outcomes do not always mirror elimination half-life. Fall-related injury risk with **short half-life benzodiazepines and Z-drugs**, such as zolpidem, may match longer-acting agents.
+
+Clearance variability often depends more on clinical context than on aging or sex alone. Major non-age drivers include:
+
+- Concomitant disease
+- Concurrent drugs
+- Lifestyle and diet
+- Nutraceutical intake
+
+Weight- and renal-based dosing is vital for **narrow therapeutic index** drugs. Routine estimated glomerular filtration rate (eGFR) reporting and electronic health record (EHR) decision support aid safety. Pharmacogenetic dosing, such as for warfarin, remains controversial in routine care but holds future promise.
+
+<p class="section-sources">Sources: <a href="?chapter=22#p302">Hazzard pp. 302–303</a>; <a href="?chapter=11#p169">Ch. 11 p. 169</a>; <a href="?chapter=23#p319">Ch. 23 p. 319</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a542a3a627e208dabd1e6265,mcq-89fe56c9f8817bf5df610ee7,mcq-6dd18e86c2b0884c947a0130">Asked 3x · 2026, 2021, 2020</a></p>
 
 ## Measuring prescribing quality and high-risk drug classes
 
-Explicit prescribing criteria—chiefly the **Beers Criteria** and the **Screening Tool of Older Persons' potentially inappropriate Prescriptions (STOPP)** and **Screening Tool to Alert to Right Treatment (START)** criteria—flag **potentially inappropriate medications (PIMs)** and prescribing omissions. They are decision aids rather than rigid bans, intended to guide shared decision-making alongside patient preferences, clinical pharmacy input, computerized alerts, **time-to-benefit**, life stage, and frailty.
+Explicit prescribing criteria flag **potentially inappropriate medications (PIMs)** and prescribing omissions. Chief tools include the Beers Criteria and STOPP/START. STOPP is the Screening Tool of Older Persons' potentially inappropriate Prescriptions. START is the Screening Tool to Alert to Right Treatment.
 
-### Beers Criteria (book 2019 framework, AGS Beers 2023 update, and 2025 alternatives)
+These tools serve as clinical decision aids rather than rigid rules. Clinicians must integrate them with key patient factors:
 
-First created in **1991** and updated in **2019** by an **American Geriatrics Society (AGS)** panel of **13** experts, the Beers Criteria organize guidance for adults aged **65 years and older** (outside hospice and end-of-life care) into **five core lists**: (1) drugs potentially inappropriate in most older adults, (2) drug–disease or drug–syndrome interactions, (3) drugs to use with caution, (4) clinically important drug–drug interactions, and (5) renal dose adjustments. **AGS Beers 2023** (with companion **AGS 2025 alternatives**) updates the 2019 criteria as follows:
+- Patient preferences and life stage
+- Frailty and time-to-benefit
+- Clinical pharmacy input
 
-- **Anticoagulants and antiplatelets (AGS Beers 2023):** Avoid **initiating warfarin** for **nonvalvular atrial fibrillation (NVAF)** or **venous thromboembolism (VTE)** unless **direct oral anticoagulants (DOACs)** are contraindicated or substantial barriers exist (new in 2023; long-term users with well-controlled **international normalized ratio [INR]** above **70% time in therapeutic range [TTR]** and no adverse effects may continue). Avoid **rivaroxaban** for long-term NVAF or VTE in favor of safer DOACs such as **apixaban** because rivaroxaban carries higher major and gastrointestinal bleeding (moved from caution to avoid in 2023; once-daily adherence is a special exception). Use **dabigatran** with caution; use **prasugrel** and **ticagrelor** (added 2023) with caution especially at age **≥75 years** (consider prasugrel 5 mg). Avoid initiating **aspirin for primary prevention** of cardiovascular disease and consider deprescribing in current primary-prevention users (moved from caution to avoid in 2023; secondary prevention remains indicated).
-- **Cardiovascular drugs (AGS Beers 2023):** Avoid **clonidine** as first-line treatment for hypertension and avoid other central alpha-agonists (such as guanfacine) for hypertension due to **central nervous system (CNS)** effects, **bradycardia**, and **orthostatic hypotension**; avoid nonselective peripheral alpha-1 blockers (doxazosin, prazosin, terazosin) for hypertension; avoid immediate-release nifedipine; avoid amiodarone first-line for atrial fibrillation unless heart failure or substantial left ventricular hypertrophy is present; and avoid **digoxin** first-line for atrial fibrillation or heart failure as well as doses **>0.125 mg daily** (caution withdrawing in **heart failure with reduced ejection fraction [HFrEF]**).
-- **Diabetes and endocrine drugs (AGS Beers 2023; AGS 2025 alternatives):** Avoid **all sulfonylureas**—both short- and long-acting (glipizide, gliclazide, glimepiride, glyburide)—as first- or second-line monotherapy or add-on therapy because of cardiovascular events, all-cause mortality, and hypoglycemia (expanded from long-acting only in 2023; if barriers compel use, prefer shorter-acting glipizide). Avoid **sliding-scale short- or rapid-acting insulin** without concurrent basal insulin. *AGS 2025 alternatives:* maximize tolerated **metformin** first-line, then **sodium-glucose cotransporter-2 (SGLT2) inhibitors** (heart failure, atherosclerotic cardiovascular disease [ASCVD], chronic kidney disease [CKD]; *Beers 2023 caution:* monitor for urogenital infections—especially in women during month 1—and euglycemic diabetic ketoacidosis), **glucagon-like peptide-1 (GLP-1) receptor agonists** (obesity, ASCVD, CKD), or **dipeptidyl peptidase-4 (DPP-4) inhibitors**; replace sliding-scale insulin with **basal insulin** (plus preprandial bolus if needed). Also avoid **desmopressin** for nocturia, initiating systemic oral or transdermal **estrogens** (*AGS 2025:* low-dose **vaginal estrogen** is acceptable for vaginal symptoms and first-line to prevent recurrent urinary tract infections [UTIs] in most older women), and **megestrol** for involuntary weight loss (*AGS Choosing Wisely:* increases thrombosis, fluid retention, and death—**1 in 12** gains weight while **1 in 23** dies; *AGS 2025 alternatives:* use feeding assistance, review appetite-suppressing drugs, offer appealing foods, social support, and calorie-dense supplements; consider mirtazapine only if comorbid depression is present).
-- **CNS drugs, sleep, anxiety, and strong anticholinergics (AGS Beers 2023; AGS 2025 alternatives):** Avoid first-generation antihistamines (diphenhydramine—acceptable only for acute severe allergic reactions—hydroxyzine, doxylamine, meclizine, promethazine; *AGS 2025:* prefer second- or third-generation agents such as **fexofenadine**, nasal sprays, or emollients), strong anticholinergic antidepressants (amitriptyline, nortriptyline, imipramine, clomipramine, desipramine, **doxepin >6 mg daily**, paroxetine; low-dose doxepin **≤6 mg daily** has placebo-like safety), benztropine and trihexyphenidyl, **all benzodiazepines** (exceptions: seizures, **rapid eye movement [REM]** sleep behavior disorder, benzodiazepine or ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia), **Z-drugs** (zolpidem, eszopiclone, zaleplon), barbiturates, and musculoskeletal **skeletal muscle relaxants (SMRs)** (cyclobenzaprine, methocarbamol, carisoprodol, orphenadrine; excludes spasticity drugs baclofen and tizanidine). *AGS 2025 alternatives for insomnia and anxiety:* offer **cognitive behavioral therapy for insomnia (CBT-I)** (in-person or digital) first-line (sleep hygiene alone is ineffective); if short-term drug therapy is needed after CBT-I fails, **low-dose doxepin (3 or 6 mg)**, **dual orexin receptor antagonists** (daridorexant, lemborexant, suvorexant), or **ramelteon** may be safer short-term choices, whereas evidence is insufficient for **trazodone, mirtazapine, or melatonin**. For generalized anxiety disorder, nonpharmacologic therapy comes first, with escitalopram, sertraline, venlafaxine, duloxetine, buspirone, or pregabalin as drug options. Caution applies to all bladder antimuscarinics (**oxybutynin** has the strongest evidence for cognitive harm; *AGS 2025:* prefer **beta-3 adrenergic agonists** for overactive bladder).
-- **Antipsychotics and clozapine toxicity (AGS Beers 2023; Hazzard Chapter 60, <a href="?chapter=60#p928">p928</a>):** Avoid antipsychotics except for approved indications—schizophrenia, **bipolar disorder**, Parkinson disease psychosis, adjunctive major depressive disorder, or short-term antiemetic use—noting dementia-independent mortality risk added in 2023. For **behavioral and psychological symptoms of dementia (BPSD)**, use only when documented nonpharmacologic options have failed and/or the person threatens substantial harm to self or others; in **delirium**, use only when nonpharmacologic care (*AGS 2025:* **AGS CoCare: Hospital Elder Life Program [HELP]**) has failed or is impossible **and** substantial harm is threatened, with periodic deprescribing attempts. Across individual agents (Table 60-8, <a href="?chapter=60#p928">p928</a>), **clozapine** requires **weekly blood draws in the first 6 months** for **agranulocytosis** (and causes neutropenia, sialorrhea, seizures, sustained tachycardia, and anticholinergic effects), **olanzapine** and **quetiapine** are anticholinergic at higher doses, and typical antipsychotics such as **haloperidol** carry high **extrapyramidal symptom (EPS)** risk (avoid first-line nonemergently). Patients with **dementia with Lewy bodies (DLB)** and **Parkinson disease** are exquisitely EPS-sensitive: avoid metoclopramide, prochlorperazine, promethazine, and all antipsychotics **except clozapine, pimavanserin** (approved for Parkinson disease psychosis), and **quetiapine**.
-- **Gastrointestinal and pain drugs (AGS Beers 2023; Hazzard Chapters 83 & 85; AGA 2022; AGS 2025):**
-  - *Proton pump inhibitors (PPIs):* Avoid scheduled PPIs **>8 weeks** unless the patient is high-risk (chronic **nonsteroidal anti-inflammatory drugs [NSAIDs]** or oral corticosteroids), has erosive esophagitis, Barrett esophagus, pathologic hypersecretion, or failed a discontinuation or **histamine-2 receptor antagonist (H2RA)** trial (*AGS Beers 2023*). Long-term PPIs are associated with **vitamin B12 deficiency**, **subclinical magnesium deficiency**, **hip, wrist, or spine fractures** (higher with multiple daily doses or use **≥1 year**), enteric infections (*Salmonella*, *Campylobacter*, and roughly a **double risk** of *Clostridioides* [*Clostridium*] *difficile*), **acute interstitial nephritis (AIN)**, and **clopidogrel inhibition via cytochrome P450 2C19 (CYP2C19)** (Chapter 83, <a href="?chapter=83#p1287">p1287</a>; Chapter 85, <a href="?chapter=85#p1322">pp1322–1323</a>). Hazzard Chapter 85 (<a href="?chapter=85#p1323">p1323</a>) notes meta-analyses show no increased hospitalization for community-acquired pneumonia, whereas **AGS Beers 2023** lists pneumonia and gastrointestinal malignancies alongside *C. difficile* and fractures; worsening **chronic obstructive pulmonary disease (COPD)** is not a recognized PPI harm. *AGA 2022 PPI deprescribing guidance:* document and regularly review indications, step down twice-daily regimens to once daily when chronic therapy is needed, and trial deprescribing (taper or abrupt stop) whenever no definitive indication exists; do **not** deprescribe in complicated **gastroesophageal reflux disease (GERD)** (severe erosive esophagitis, esophageal ulcer, peptic stricture), Barrett esophagus, eosinophilic esophagitis, idiopathic pulmonary fibrosis, or high upper gastrointestinal bleeding risk; warn about transient rebound acid hypersecretion, and base withdrawal on lack of indication rather than adverse-event fear alone. *AGS 2025 alternatives for GERD:* lifestyle measures, **alginate** for breakthrough symptoms (separate other drugs by **2 hours**), and nighttime H2RAs.
-  - *Other GI and pain agents (AGS Beers 2023):* Avoid **metoclopramide** except for gastroparesis (not **>12 weeks** except in rare cases); avoid chronic oral non-**cyclooxygenase-2 (COX-2)**-selective NSAIDs—and their short-term scheduled use with corticosteroids, anticoagulants, or antiplatelets—unless alternatives fail and gastroprotection (PPI or misoprostol) is used; avoid indomethacin, ketorolac, meperidine, and oral mineral oil.
-- **Disease interactions, caution, drug–drug interactions, and renal limits (AGS Beers 2023):**
-  - *Disease interactions:* **Heart failure** — avoid cilostazol, dextromethorphan-quinidine (added 2023), diltiazem/verapamil in HFrEF, and NSAIDs/COX-2 inhibitors/pioglitazone/dronedarone in symptomatic heart failure (caution if asymptomatic). **Syncope** — avoid cholinesterase inhibitors, nonselective peripheral alpha-1 blockers, tertiary **tricyclic antidepressants (TCAs)**, chlorpromazine, and olanzapine. **Delirium** — avoid anticholinergics, antipsychotics, benzodiazepines, oral/parenteral corticosteroids, H2RAs (cimetidine, famotidine, nizatidine), Z-drugs, and **all opioids** (expanded from meperidine in 2023). **Dementia** — avoid anticholinergics, chronic/persistent as-needed antipsychotics, benzodiazepines, and Z-drugs. **Falls or fractures** — avoid, unless safer alternatives are unavailable, anticholinergics (added 2023), **selective serotonin reuptake inhibitors (SSRIs)**, **serotonin-norepinephrine reuptake inhibitors (SNRIs)**, TCAs, antiepileptics (except seizures/mood), antipsychotics, benzodiazepines (shorter-acting not safer), Z-drugs, and opioids (except severe acute pain).
-  - *Use with caution:* Drugs causing **syndrome of inappropriate antidiuretic hormone secretion (SIADH)** or hyponatremia (mirtazapine, SSRIs, SNRIs, TCAs, carbamazepine, oxcarbazepine, antipsychotics, diuretics, tramadol—monitor sodium when starting or changing doses); dextromethorphan-quinidine; **trimethoprim-sulfamethoxazole (TMP-SMX)** with an **angiotensin-converting enzyme (ACE) inhibitor**, **angiotensin receptor blocker (ARB)**, or **angiotensin receptor–neprilysin inhibitor (ARNI)** in reduced **creatinine clearance (CrCl)** (hyperkalemia).
-  - *Drug–drug interactions:* Avoid **≥3 CNS-active drugs** across antiepileptics (including gabapentinoids), antidepressants (TCAs, SSRIs, SNRIs), antipsychotics, benzodiazepines, Z-drugs, opioids, and **SMRs** (added 2023, evidence raised to High); avoid **opioids plus benzodiazepines** (overdose, respiratory depression, death) and **opioids plus gabapentin or pregabalin** (except cross-tapering or opioid-sparing with caution); avoid **≥2 anticholinergics**; avoid routinely combining **≥2 renin-angiotensin system (RAS) inhibitors** (or a RAS inhibitor plus a potassium-sparing diuretic) in **CKD stage ≥3a**; avoid **lithium** with ACE inhibitors, ARBs, ARNIs (ARBs/ARNIs added 2023), or loop diuretics; avoid phenytoin plus TMP-SMX; avoid theophylline plus cimetidine or ciprofloxacin; and avoid when possible **warfarin** with amiodarone, ciprofloxacin, macrolides (excluding azithromycin), TMP-SMX, or **SSRIs** (added 2023; monitor INR closely if co-prescribed).
-  - *Renal thresholds:* Reduce **levetiracetam** at CrCl **≤80 mL/min**; **avoid baclofen if eGFR <60 mL/min** (encephalopathy, added 2023); reduce gabapentin and pregabalin **<60 mL/min**; reduce dofetilide at **20–59 mL/min** (avoid **<20**); reduce H2RAs **<50 mL/min**; reduce rivaroxaban and edoxaban at **15–50 mL/min** (avoid **<15**, and avoid edoxaban **>95**). Below **30 mL/min**, avoid **nitrofurantoin** (also avoid for long-term suppression at any CrCl), dabigatran, fondaparinux, amiloride, spironolactone, triamterene, duloxetine, **all NSAIDs** (moved from disease table in 2023), probenecid, and extended-release tramadol, and reduce ciprofloxacin, enoxaparin, immediate-release tramadol, colchicine, and TMP-SMX (reduce **15–29**, avoid **<15**). The 2023 update **removed the apixaban CrCl <25 mL/min restriction** given end-stage kidney disease safety data. Low-use or withdrawn drugs dropped from the main tables (such as chlorpropamide, methyldopa, reserpine, ranitidine, and rosiglitazone) **remain PIMs**.
+### Beers Criteria (2019 framework, 2023 update, and 2025 alternatives)
 
-### STOPP/START, anticholinergic burden, and other high-risk harms
+Created in 1991, the Beers Criteria were updated in 2019 by 13 American Geriatrics Society (AGS) experts. They guide care for adults aged **65 years and older** outside hospice care. The framework uses five lists:
 
-- **STOPP and START criteria:** Developed in Ireland in **2008** via Delphi consensus and organized by organ system with clinical rationales, STOPP identifies drug–drug and drug–disease interactions, fall-risk medications, and duplicate classes. Across studies, **≥1** STOPP-defined potentially inappropriate prescription occurs in **21%–39%** of primary care patients, **26%–77%** of hospitalized patients, and **23%–70%** of nursing-home residents, and is linked to avoidable ADEs causing acute hospitalization. **STOPP version 2** (2015) includes **80** criteria plus Section A indicators (Table 22-1, <a href="?chapter=22#p304">p304</a>): (1) any drug **without an evidence-based clinical indication**, (2) any drug **beyond well-defined recommended duration**, and (3) any **duplicate drug class prescription** (e.g., two NSAIDs, SSRIs, loop diuretics, ACE inhibitors, or anticoagulants—optimize monotherapy first). **STOPP/START version 3 (O'Mahony et al., 2023)**—validated by 11 European academic experts across 8 countries over four Delphi rounds—expanded by **66.7%** over version 2 (114 criteria: 80 STOPP + 34 START) to **190 criteria total**: **133 STOPP** and **57 START** criteria, reflecting expanded evidence in heart disease, diabetes, COPD, and drug–drug/drug–disease interactions.
-- **Cumulative anticholinergic burden:** Assessing the **cumulative load** of anticholinergic medications (used for depression, incontinence, neuropathic pain, or migraine) predicts **confusion, urinary retention, and constipation** better than evaluating single drugs alone. The **Drug Burden Index (DBI)** is most widely used in community and database studies, whereas the **Anticholinergic Risk Scale (ARS)** is used more often in care homes and hospitals; higher ARS scores correlate with **falls, confusion, dry mouth, and constipation**.
-- **Limits of explicit lists and top three ADE classes:** Explicit lists such as Beers capture **only a very small fraction** of drugs causing emergency or post-discharge ADEs, and only a minority of Beers and STOPP/START recommendations rest on high-quality evidence. Broader patient-safety analyses identify **three classes** carrying the highest risk of serious ADEs in older adults: **anticoagulants** (bleeding), **opioids** (delirium and mental status changes), and **insulin** (hypoglycemia).
-- **Hydralazine and drug-induced lupus (DIL) (Hazzard Chapter 101, <a href="?chapter=101#p1624">pp1624–1625</a>):** Hydralazine and procainamide are classic DIL models; **<20%** of hydralazine-treated patients develop DIL, dose-dependently and highest **>200 mg daily** or **>100 g** cumulative dose. All patients with DIL are **antinuclear antibody (ANA)**-positive, and **>90%** with hydralazine DIL have **antihistone antibodies**. Among **>100** implicated drugs, the strongest associations include **carbamazepine, chlorpromazine, hydralazine, isoniazid, methyldopa, minocycline, penicillamine, phenytoin, procainamide, quinidine, sulfasalazine**, **tumor necrosis factor (TNF) antagonists** (etanercept, infliximab), and **interferon-alpha**. Compared with idiopathic lupus, hydralazine and procainamide DIL cause **fewer renal, neuropsychiatric, and skin manifestations**, pleuropulmonary complaints are common with procainamide, and immune cytopenias are uncommon.
+- Generally inappropriate drugs
+- Drug–disease interactions
+- Drugs to use with caution
+- Drug–drug interactions
+- Renal dose adjustments
 
-Pages: <a href="?chapter=22#p303">pp303–304</a> · Tested: [June 2026 Q10](?chapter=bank&q=mcq-a542a3a627e208dabd1e6265) · [June 2026 Q76](?chapter=bank&q=mcq-1003c2e78dcf195a31c9d5a2) · [June 2025 Q84](?chapter=bank&q=mcq-2d928ababba95770cc9cd5c7) · [June 2022 Q21](?chapter=bank&q=mcq-13327a29535d18ffb684c32a) · [June 2022 Q37](?chapter=bank&q=mcq-55806966640834d88ff96fbd) · [June 2022 Q81](?chapter=bank&q=mcq-5148c45e20a14edc6b3c205b) · [December 2021 Q83](?chapter=bank&q=mcq-d9dad11b70ff02c71e9f53e4) · [2020 Q19](?chapter=bank&q=mcq-96e73d093ad671f5ad7ae40e)
+| Drug class | Avoid or limit (AGS Beers 2023) | Safer exceptions & AGS 2025 alternatives |
+| --- | --- | --- |
+| **Anticoagulants & antiplatelets** | Avoid starting **warfarin** for nonvalvular atrial fibrillation (NVAF) or venous thromboembolism (VTE); avoid **rivaroxaban** for long-term NVAF/VTE; avoid primary-prevention **aspirin**; caution with dabigatran, prasugrel, and ticagrelor (especially ≥75 years; consider prasugrel 5 mg) | Prefer **apixaban**; continue stable warfarin if international normalized ratio (INR) time in therapeutic range (TTR) >70%; once-daily rivaroxaban adherence exception; keep aspirin for secondary prevention |
+| **Cardiovascular drugs** | Avoid **clonidine** and central alpha-agonists (e.g., guanfacine) first-line for hypertension; avoid nonselective alpha-1 blockers (doxazosin, prazosin, terazosin) for hypertension, immediate-release nifedipine, first-line amiodarone for atrial fibrillation (unless heart failure or marked left ventricular hypertrophy), and **digoxin** first-line or **>0.125 mg daily** | Use caution when withdrawing digoxin in heart failure with reduced ejection fraction (HFrEF) |
+| **Diabetes & endocrine** | Avoid **all sulfonylureas** (glipizide, gliclazide, glimepiride, glyburide); avoid **sliding-scale insulin** without basal insulin; avoid desmopressin for nocturia, systemic estrogens, and **megestrol** for weight loss (1 in 12 gains weight 23 dies) | Maximize metformin, then sodium-glucose cotransporter-2 (SGLT2) inhibitors (watch month-1 urogenital infections and euglycemic ketoacidosis), glucagon-like peptide-1 (GLP-1) agonists, or dipeptidyl peptidase-4 (DPP-4) inhibitors; use basal insulin; low-dose vaginal estrogen for urinary tract infection (UTI) prevention; feeding support for weight loss (mirtazapine only if depressed) |
+| **CNS, sleep & anticholinergics** | Avoid first-generation antihistamines (diphenhydramine, hydroxyzine, doxylamine, meclizine, promethazine), anticholinergic antidepressants (amitriptyline, nortriptyline, imipramine, clomipramine, desipramine, **doxepin >6 mg/day**, paroxetine), benztropine, trihexyphenidyl, **all benzodiazepines**, Z-drugs (zolpidem, eszopiclone, zaleplon), barbiturates, and skeletal muscle relaxants (SMRs; cyclobenzaprine, methocarbamol, carisoprodol, orphenadrine); caution with bladder antimuscarinics (**oxybutynin** highest cognitive risk) | Diphenhydramine only for severe allergy; second/third-generation antihistamines (fexofenadine); benzodiazepine exceptions (seizures, rapid eye movement [REM] sleep behavior disorder, withdrawal, severe generalized anxiety, anesthesia); baclofen/tizanidine for spasticity; cognitive behavioral therapy for insomnia (CBT-I) first-line, then low-dose doxepin (3–6 mg), orexin antagonists (daridorexant, lemborexant, suvorexant), or ramelteon (insufficient evidence for trazodone, mirtazapine, melatonin); beta-3 agonists for overactive bladder; escitalopram, sertraline, venlafaxine, duloxetine, buspirone, or pregabalin for anxiety |
+| **Antipsychotics** | Avoid except for approved uses: schizophrenia, **bipolar disorder**, Parkinson disease psychosis, adjunctive major depression, or short-term antiemetics (dementia-independent mortality risk added 2023) | For behavioral and psychological symptoms of dementia (BPSD) or delirium, use only if nonpharmacologic care (e.g., AGS CoCare: Hospital Elder Life Program [HELP]) fails and substantial harm threatens; in dementia with Lewy bodies (DLB) and Parkinson disease, avoid metoclopramide, prochlorperazine, promethazine, and all antipsychotics except **clozapine, pimavanserin, and quetiapine** |
+| **Gastrointestinal & pain** | Avoid scheduled **proton pump inhibitors (PPIs) >8 weeks** without high-risk/maintenance indication; avoid metoclopramide (>12 weeks except gastroparesis), chronic oral non-cyclooxygenase-2 (COX-2)-selective nonsteroidal anti-inflammatory drugs (NSAIDs) (or short-term with steroids/anticoagulants/antiplatelets), indomethacin, ketorolac, meperidine, and oral mineral oil | PPI exceptions: chronic NSAIDs/corticosteroids, erosive esophagitis, Barrett esophagus, hypersecretion, failed taper or histamine-2 receptor antagonist (H2RA); use PPI or misoprostol gastroprotection if NSAIDs unavoidable; lifestyle measures, alginate (2-hour drug separation), and nighttime H2RAs for gastroesophageal reflux disease (GERD) |
+
+**Clozapine** carries agranulocytosis risk and requires weekly blood draws for the first 6 months. Olanzapine and quetiapine become anticholinergic at higher doses. Typical antipsychotics, such as haloperidol, carry high extrapyramidal symptom (EPS) risk. Additional clozapine harms include:
+
+- Neutropenia and sialorrhea
+- Seizures and sustained tachycardia
+- Anticholinergic effects
+
+Long-term PPIs roughly **double the risk** of *Clostridioides difficile* and raise *Salmonella* and *Campylobacter* infections. Fractures increase at ≥1 year of use or with multiple daily doses. Other documented PPI risks include:
+
+- Vitamin B12 and magnesium deficiency
+- Acute interstitial nephritis (AIN)
+- Clopidogrel inhibition via cytochrome P450 2C19 (CYP2C19)
+
+Meta-analyses show no rise in community-acquired pneumonia hospitalization, though Beers 2023 lists pneumonia and gastrointestinal malignancies. Worsening chronic obstructive pulmonary disease (COPD) is not a PPI harm. The 2022 American Gastroenterological Association (AGA) guidance advises **stepping down twice-daily dosing** to once daily. Trial deprescribing when no definitive indication exists, warning of transient rebound acid.
+
+Continue long-term PPI therapy when a definitive high-risk indication exists. Key AGA maintenance indications include:
+
+- Complicated GERD and Barrett esophagus
+- Eosinophilic esophagitis
+- Idiopathic pulmonary fibrosis
+- High gastrointestinal bleeding risk
+
+| Interaction or renal category | High-risk drugs or combinations | Clinical rule or threshold |
+| --- | --- | --- |
+| **Heart failure** | Cilostazol, dextromethorphan-quinidine, diltiazem/verapamil (in HFrEF), NSAIDs, COX-2 inhibitors, pioglitazone, dronedarone | Avoid in symptomatic heart failure (caution if asymptomatic) |
+| **Syncope** | Cholinesterase inhibitors, nonselective alpha-1 blockers, tertiary tricyclic antidepressants (TCAs), chlorpromazine, olanzapine | Avoid due to orthostasis, bradycardia, or arrhythmia |
+| **Delirium & dementia** | Anticholinergics, antipsychotics, benzodiazepines, Z-drugs; also corticosteroids, H2RAs, and **all opioids** in delirium | Avoid to prevent worsening confusion and delirium |
+| **Falls & fractures** | Anticholinergics, selective serotonin reuptake inhibitors (SSRIs), serotonin-norepinephrine reuptake inhibitors (SNRIs), TCAs, antiepileptics, antipsychotics, benzodiazepines, Z-drugs, opioids | Avoid unless safer options fail (exceptions: seizures/mood; severe acute pain for opioids) |
+| **Use with caution** | Mirtazapine, SSRIs, SNRIs, TCAs, carbamazepine, oxcarbazepine, antipsychotics, diuretics, tramadol; trimethoprim-sulfamethoxazole (TMP-SMX) + renin-angiotensin system (RAS) blocker | Monitor sodium for syndrome of inappropriate antidiuretic hormone secretion (SIADH); watch hyperkalemia in reduced creatinine clearance (CrCl) |
+| **Drug–drug interactions** | **≥3 CNS-active drugs** (including SMRs and gabapentinoids); opioids + benzodiazepines or gabapentinoids; ≥2 anticholinergics; ≥2 RAS inhibitors (or + potassium-sparing diuretic) in chronic kidney disease (CKD) stage ≥3a; lithium + angiotensin-converting enzyme (ACE) inhibitors/angiotensin receptor blockers (ARBs)/angiotensin receptor–neprilysin inhibitors (ARNIs)/loop diuretics; phenytoin + TMP-SMX; theophylline + cimetidine/ciprofloxacin; warfarin + amiodarone/ciprofloxacin/macrolides (not azithromycin)/TMP-SMX/SSRIs | Avoid combinations or monitor INR closely when warfarin interaction is unavoidable |
+| **Renal limits (CrCl / eGFR)** | Levetiracetam (≤80 mL/min); **baclofen** (eGFR <60); gabapentin/pregabalin (<60); dofetilide (20–59 reduce, <20 avoid); H2RAs (<50); rivaroxaban/edoxaban (15–50 reduce, <15 avoid; edoxaban >95 avoid); **<30 mL/min** avoid nitrofurantoin (any CrCl for suppression), dabigatran, fondaparinux, amiloride, spironolactone, triamterene, duloxetine, **all NSAIDs**, probenecid, extended-release tramadol (reduce ciprofloxacin, enoxaparin, immediate-release tramadol, colchicine); TMP-SMX (15–29 reduce, <15 avoid) | **Apixaban** CrCl <25 mL/min restriction removed in 2023; withdrawn drugs (chlorpropamide, methyldopa, reserpine, ranitidine, rosiglitazone) remain PIMs |
+
+### STOPP/START and anticholinergic burden
+
+Developed in Ireland in 2008, STOPP flags drug interactions, fall-risk drugs, and duplicate classes. Inappropriate prescribing appears in 21%–39% of primary care patients, 26%–77% of inpatients, and 23%–70% of nursing-home residents.
+
+STOPP version 2 (2015) includes 80 criteria plus Section A rules against unindicated, prolonged, or duplicate drugs. Version 3 (2023) grew **66.7%** from version 2's 114 criteria. It now totals 190 criteria: 133 STOPP and 57 START.
+
+Assessing **cumulative anticholinergic burden** predicts confusion, urinary retention, and constipation better than single-drug checks. The Drug Burden Index (DBI) is widely used in community studies. Higher Anticholinergic Risk Scale (ARS) scores correlate with falls, confusion, dry mouth, and constipation in care homes and hospitals.
+
+### High-risk ADE classes and drug-induced lupus
+
+Explicit lists capture only a fraction of drugs causing emergency adverse events. Few list recommendations rest on high-quality evidence. Safety analyses identify **three highest-risk classes** for serious ADEs: anticoagulants (bleeding), opioids (delirium), and insulin (hypoglycemia).
+
+Hydralazine and procainamide are classic models of **drug-induced lupus (DIL)**. DIL affects <20% of hydralazine-treated patients dose-dependently, peaking at >200 mg daily or >100 g cumulative. Every DIL patient (100%) is antinuclear antibody (ANA)-positive, and >90% with hydralazine DIL have antihistone antibodies. Renal, neuropsychiatric, and skin features occur less often than in idiopathic lupus.
+
+Over 100 medications have been implicated in DIL. Alongside hydralazine and procainamide, the strongest triggers include:
+
+- Antihypertensives and antiarrhythmics: methyldopa, quinidine
+- Antiseizure and psychiatric drugs: carbamazepine, phenytoin, chlorpromazine
+- Anti-infectives and anti-inflammatory agents: isoniazid, minocycline, sulfasalazine, penicillamine
+- Biologics: tumor necrosis factor (TNF) antagonists and interferon-alpha
+
+<p class="section-sources">Sources: <a href="?chapter=22#p303">Hazzard pp. 303–304</a> (Table 22-1), <a href="?chapter=60#p928">Ch. 60 p. 928</a> (Table 60-8), <a href="?chapter=83#p1287">Ch. 83 p. 1287</a>, <a href="?chapter=85#p1322">Ch. 85 pp. 1322–1323</a>, <a href="?chapter=101#p1624">Ch. 101 pp. 1624–1625</a>; AGS Beers Criteria (2023); AGS Beers Alternatives (2025); AGA PPI Deprescribing Update (2022); STOPP/START v3 (O'Mahony et al., 2023)</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1003c2e78dcf195a31c9d5a2,mcq-a542a3a627e208dabd1e6265,mcq-2d928ababba95770cc9cd5c7,mcq-5148c45e20a14edc6b3c205b,mcq-55806966640834d88ff96fbd,mcq-13327a29535d18ffb684c32a,mcq-d9dad11b70ff02c71e9f53e4,mcq-96e73d093ad671f5ad7ae40e">Asked 8x · 2026, 2025, 2022, 2021, 2020</a></p>
 
 ## Prescribing cascades
 
-Introduced by Rochon and Gurwitz in **1997** and updated in **2017**, a **prescribing cascade** occurs when a drug adverse effect is misinterpreted as a new medical condition (or normal aging or dementia progression) and treated with another intervention, exposing the patient to avoidable harms. The expanded 2017 model (Figure 22-1) recognizes that the added intervention may be a prescription drug, an **over-the-counter (OTC) drug**, or a **medical device**. Stopping, reducing, or switching the culprit drug breaks a cascade; adding a second drug creates one.
+A **prescribing cascade** occurs when a drug side effect is misread as a new condition. Rochon and Gurwitz introduced this concept in 1997 and updated it in 2017. The 2017 model covers added prescription drugs, over-the-counter (OTC) products, or medical devices. Stopping, reducing, or switching the culprit breaks a cascade, whereas adding an agent creates one.
 
 ![Examples of prescribing cascades, p305](hazzard8e_ch22_table-22-2_p305.webp)
 
-*Classic prescribing cascades (Table 22-2, <a href="?chapter=22#p305">p305</a>).*
+*Classic prescribing cascades.*
 
-- **Calcium channel blockers (CCBs) → edema → diuretic:** In an Ontario population-based cohort of **>41,000** hypertensive adults aged **≥66 years**, newly dispensed CCB users had an increased risk of subsequently receiving a **loop diuretic** compared with patients started on other antihypertensives or unrelated medications.
-- **Antipsychotics (typical and atypical) → parkinsonism → anti-Parkinson therapy:** Antidopaminergic extrapyramidal signs are easily misdiagnosed as Parkinson disease. Among **3,512** older adults aged **65–99 years** initiated on anti-Parkinson therapy, those dispensed a typical antipsychotic or clozapine in the preceding **90 days** were **>5 times** more likely to start anti-Parkinson therapy than controls, with a **dose–response relationship**; atypical antipsychotics and **metoclopramide** also cause dose-related parkinsonism. Adding anti-Parkinson therapy risks **orthostatic hypotension and delirium**; the right response is discontinuing or lowering the antipsychotic, or selecting an agent with less potent antidopaminergic blockade at the lowest dose if essential.
-- **Cholinesterase inhibitors → urge urinary incontinence → anticholinergic bladder therapy:** Cholinesterase inhibitors (**donepezil, rivastigmine, galantamine**) can trigger **urge urinary incontinence** via autonomic effects. Because urge incontinence also arises during dementia progression, clinicians often miss the drug trigger and add a bladder anticholinergic—which risks **urinary retention and postural hypotension** and may **counter the neurocognitive benefits** of the cholinesterase inhibitor.
-- **Other cascades and the six-step clinical process map:** Additional cascades include **hydrochlorothiazide → gout → anti-gout therapy**, **NSAIDs → elevated blood pressure → antihypertensives**, and **cholinesterase inhibitors or sennosides → diarrhea → gastrointestinal investigations and antidiarrheal therapy** (Figure 22-2). A **six-step clinical process flow map** helps unravel cascades at the bedside or in clinic: (1) write down the new condition; (2) review the medication list for accuracy, recent dose/frequency changes, and high-risk drugs; (3) list drugs that could cause the condition; (4) ask *"Has my patient recently been prescribed a new drug?"* and *"Could the new symptom be a drug side effect rather than a new condition?"*; (5) connect the condition to suspect drugs; and (6) reassess indication—consider alternatives, dose reduction, or deprescribing.
+| Culprit drug → Misread effect → Added drug | Evidence, harm, and right clinical action |
+| --- | --- |
+| **Calcium channel blockers (CCBs)** → peripheral edema → loop diuretic | Observed in **>41,000** hypertensive adults aged **≥66 years**; adjust or switch the CCB instead of adding furosemide |
+| **Antipsychotics** (typical/atypical) or metoclopramide → parkinsonism → anti-Parkinson drug | **>5-fold** higher odds with typical antipsychotics or clozapine in prior **90 days** (n = 3,512 aged 65–99); anti-Parkinson drugs risk orthostasis and delirium: stop or reduce culprit |
+| **Cholinesterase inhibitors** (donepezil, rivastigmine, galantamine) → urge incontinence → bladder anticholinergic | Anticholinergics risk retention and orthostasis and counter cognitive benefit; reassess or stop the cholinesterase inhibitor |
+| **Hydrochlorothiazide** → gout → anti-gout therapy | Reassess thiazide indication or lower dose |
+| **NSAIDs** → elevated blood pressure → antihypertensives | Replace systemic NSAIDs with safer pain options |
+| **Cholinesterase inhibitors or sennosides** → diarrhea → gastrointestinal workup and antidiarrheals | Check medication timeline before launching investigations |
 
-Pages: <a href="?chapter=22#p304">pp304–306</a> · Tested: [June 2023 Q79](?chapter=bank&q=mcq-95f642a729895dc17239d748) · [June 2023 Q98](?chapter=bank&q=mcq-6e143cb30a2a136307230c2d) · [June 2022 Q20](?chapter=bank&q=mcq-9ede49a4be37835024268ced)
+A **six-step clinical process** unravels prescribing cascades at the bedside. Apply these steps sequentially when evaluating any new symptom:
+
+- Document the new condition.
+- Verify the full medication list and recent dose changes.
+- List drugs that could cause the symptom.
+- Ask whether a new drug started recently or caused the problem.
+- Connect the condition to suspect drugs.
+- Reassess the original indication to substitute, lower the dose, or deprescribe.
+
+<p class="section-sources">Sources: <a href="?chapter=22#p304">Hazzard pp. 304–306</a> (Table 22-2, Figures 22-1 &amp; 22-2)</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6e143cb30a2a136307230c2d,mcq-95f642a729895dc17239d748,mcq-9ede49a4be37835024268ced">Asked 3x · 2023, 2022</a></p>
 
 ## Underuse of beneficial therapy and individualized blood pressure targets
 
-Optimal prescribing balances avoiding inappropriate drugs (**"errors of commission"**) against avoiding underuse of beneficial drugs (**"errors of omission"**). Polypharmacy can be appropriate in multimorbidity; paradoxically, overprescribing and underprescribing are correlated and **coexist simultaneously in >40%** of older adults in some studies.
+Optimal prescribing balances avoiding inappropriate drugs ("errors of commission") against preventing underuse (**"errors of omission"**). Polypharmacy can be appropriate in multimorbidity. Yet overprescribing and underprescribing coexist in >40% of older adults in some studies.
 
-- **Defining and measuring underuse:** Underuse is failing to initiate an effective therapy with a favorable benefit-to-risk ratio for an existing condition. Because frail older adults are underrepresented in pivotal **randomized controlled trials (RCTs)**, clinicians must verify trial generalizability alongside post-marketing pharmacosurveillance. Operationally, the **START** criteria (34 indications in version 2; expanded to 57 in version 3) detect potential prescribing omissions in **23%** of primary care older adults, **42%–66%** of hospitalized older adults, and **42%–44%** of nursing-home residents. Disease-specific guidelines also document underuse in heart failure, myocardial infarction, osteoporotic fractures, atrial fibrillation, and depression, yet rarely factor in remaining life expectancy or lag time to benefit.
-- **Holmes framework for striking the balance:** Holmes and colleagues integrate four domains to minimize unwarranted polypharmacy: **(1) remaining life expectancy**, **(2) time until treatment benefit (lag time)**, **(3) primary goals of care** (prevention, cure, or palliation), and **(4) validity of specific treatment targets**. In advanced dementia where quality of life is primary, deprescribing preventive therapies such as **statins** lowers pill burden, cost, interactions, and ADEs (*Harrison 22e:* a pragmatic trial in patients with life expectancy **≤1 year** confirmed statin discontinuation improved quality of life without increasing cardiovascular events).
-- **Individualizing blood pressure targets:** In the **2015 Systolic Blood Pressure Intervention Trial (SPRINT)**, a **systolic blood pressure (SBP)** target **<120 mm Hg** reduced all-cause death in high-cardiovascular-risk patients (book prints `> 75 years` *[sic — SPRINT's older subgroup was aged ≥75 years, and Harrison 22e notes SPRINT excluded diabetes, prior stroke or heart failure, and standing SBP <110 mm Hg]*). Applying `<120 mm Hg` broadly without accounting for frailty, comorbidities, and fall risk can cause harm. Exercise caution regarding harm from **SBP <140 mm Hg** in five groups: **(1) age >80 years**, **(2) moderate to severe frailty**, **(3) cognitive impairment or functional limitations**, **(4) history of orthostatic hypotension or labile blood pressure**, and **(5) syncope and falls**. Intensifying antihypertensives in **hospitalized** older adults is especially problematic and can precipitate **syncope and falls**.
+Underuse means failing to start an effective therapy with a favorable benefit-to-risk ratio. This gap is often obscured because randomized controlled trials (RCTs) underrepresent frail older adults. The **START criteria** detect prescribing omissions in 23% of primary care patients. Omissions reach 42%–66% in hospitalized older adults and 42%–44% in nursing-home residents.
 
-Pages: <a href="?chapter=22#p306">pp306–307</a>
+Disease-specific guidelines also document underuse across several common conditions. These guidelines omit life expectancy and lag time to benefit. Documented underuse conditions include:
+
+- Heart failure and myocardial infarction
+- Osteoporotic fractures
+- Atrial fibrillation
+- Depression
+
+### Balancing life expectancy and blood pressure targets
+
+The **Holmes framework** balances polypharmacy across four practical domains. Clinicians should weigh each domain before continuing preventive drugs:
+
+- Remaining life expectancy
+- Time until treatment benefit (lag time)
+- Care goals (prevention, cure, or palliation)
+- Validity of treatment targets
+
+In advanced dementia, quality of life leads care decisions. Deprescribing preventive agents such as statins reduces pill burden, interactions, and ADEs. A trial in patients with **≤1 year** life expectancy tested statin withdrawal. Stopping statins improved quality of life without increasing cardiovascular events.
+
+In SPRINT (2015), a **systolic blood pressure (SBP) target <120 mm Hg** reduced all-cause mortality in high-risk adults aged ≥75 years. SPRINT excluded diabetes, prior stroke, heart failure, and standing SBP <110 mm Hg. Intensifying antihypertensives during hospitalization is hazardous and can precipitate syncope and falls.
+
+Applying `<120 mm Hg` broadly without assessing frailty risks harm. Exercise caution below **140 mm Hg** in five patient groups:
+
+- Age >80 years
+- Moderate-to-severe frailty
+- Cognitive or functional impairment
+- Orthostatic hypotension or labile blood pressure
+- Syncope or falls
+
+<p class="section-sources">Sources: <a href="?chapter=22#p306">Hazzard pp. 306–307</a>; Harrison's 22e</p>
 
 ## Long-term care prescribing and preventable adverse drug events
 
-Long-term care (LTC) residents are disproportionately older women, people of advanced age, and adults with multimorbidity and dementia; **nearly half** take **≥9 medications daily**, creating exceptional ADE vulnerability.
+Long-term care (LTC) residents are disproportionately older women, adults of advanced age, and patients with multimorbidity and dementia. Nearly half take **≥9 medications daily**. This heavy regimen creates exceptional vulnerability to ADEs.
 
-- **Antipsychotic prescribing in long-term care:** Prescribing varies dramatically across facilities: a Canadian study of provincially regulated nursing homes found antipsychotic rates **more than double** in the highest- versus lowest-prescribing homes, with residents in highest-rate homes **three times** more likely to receive an antipsychotic **irrespective of clinical indication**. Because benefits in Alzheimer-type BPSD may be offset by ADEs and **both conventional and atypical antipsychotics increase mortality** in dementia-related behavioral disorders, reserve antipsychotics for clear benefit—such as behavior posing a **risk to the resident or others**—and reassess frequently for dose reduction or stopping in favor of nonpharmacologic care.
-- **Preventable ADEs and systems prevention:** In a 9-month study across two academic LTC facilities (Ontario and Connecticut; Table 22-3, <a href="?chapter=22#p309">p309</a>), residents on **anticoagulants, atypical antipsychotics, diuretics, anti-infectives, and anticonvulsants** faced the highest overall ADE risk. Among **preventable ADEs** (N = 318 of 815 total; **>40%** preventable on p308, **42%** in the source study, and **70%** of fatal or life-threatening ADEs potentially preventable), the largest implicated classes were **cardiovascular drugs (31%)**, **anticoagulants (20%)**, and **psychoactive drugs**—**antipsychotics (16%)**, **sedatives/hypnotics (14%)**, and **antidepressants (13%)** *(note: Table 22-3 prints 110 [11%] for antipsychotics out of N = 815 total ADEs [sic — 110/815 = 13.5%])*. The commonest preventable manifestations were **confusion, oversedation, delirium, and hemorrhagic events**, and independent risk factors included antipsychotics, anticoagulants, diuretics, and antiepileptics. Errors occurred chiefly at **ordering** (wrong dose, wrong drug choice, known interaction) and **monitoring** rather than dispensing or administration. As Leape et al. concluded, correcting **underlying systems faults** outperforms targeting individual providers; **computerized physician order entry (CPOE)** and **clinical decision support** reduce inappropriate inpatient psychotropic dosing and improve renal-dose prescribing in LTC.
+Antipsychotic prescribing varies sharply across nursing homes. Highest-prescribing facilities show **more than double** the rates and threefold higher dispensing odds regardless of indication. Both conventional and atypical antipsychotics raise mortality in dementia-related behavioral disorders. Reserve them strictly for clear risk of harm, and reassess often to taper toward nonpharmacologic care.
 
-Pages: <a href="?chapter=22#p308">pp308–309</a>
+A 9-month study across two academic LTC facilities in Ontario and Connecticut examined 815 ADEs. Over 40% of all events (N = 318) and **70%** of fatal or life-threatening ADEs were preventable. Confusion, oversedation, delirium, and bleeding were the commonest preventable presentations.
+
+| Risk category in LTC study | Implicated drug classes |
+| --- | --- |
+| **Highest overall ADE risk** | Anticoagulants, atypical antipsychotics, diuretics, anti-infectives, anticonvulsants |
+| **Preventable ADE share** | Cardiovascular drugs (31%), anticoagulants (20%), antipsychotics (16%), sedatives/hypnotics (14%), antidepressants (13%) |
+
+Errors occurred chiefly at ordering and monitoring rather than dispensing or administration. Ordering errors included wrong doses, wrong drugs, and known interactions. As Leape and colleagues concluded, fixing **underlying systems faults** outperforms targeting individual clinicians. Deploying computerized physician order entry (CPOE) and clinical decision support improves psychotropic and renal prescribing.
+
+<p class="section-sources">Sources: <a href="?chapter=22#p308">Hazzard pp. 308–309</a> (Table 22-3)</p>
 
 ## Evidence gaps, pharmacoepidemiology, and sex and gender
 
-Older adults—particularly women, frail patients, and those with multimorbidity—are routinely excluded from clinical trials, limiting guideline applicability. A review of clinical practice guidelines for **nine** chronic diseases found they failed to address multimorbidity, medication burden, goals, evidence quality, or patient preferences; Boyd and colleagues showed that following single-disease guidelines for a hypothetical **79-year-old** with five chronic conditions (osteoporosis, osteoarthritis, type 2 diabetes, hypertension, and COPD) yields **12 medications**, often at doses too high for older women.
+Clinical trials routinely exclude older adults, particularly women, frail patients, and multimorbid adults. This exclusion limits guideline applicability. A review of guidelines for nine chronic diseases found major gaps. Those guidelines failed to address multimorbidity, medication burden, patient goals, or preferences.
 
-- **Persistent trial exclusions:** Even when research policies encourage broader recruitment, older women often fall through the intersection of age and sex. Clinical trials frequently exclude older adults either through explicit age limits or implicitly through criteria tied to functional status, cognitive impairment, polypharmacy, cardiac comorbidity, or reduced life expectancy—and rarely measure outcomes central to older patients such as function, mobility, or quality of life. Screening costs, study timelines, and clinician bias further restrict enrollment.
-- **Pharmacoepidemiology—strengths and pitfalls:** Applying clinical epidemiology to large, diverse real-world populations offers **four advantages** over RCTs: (1) detecting **rare or delayed** adverse events, (2) assessing **long-term efficacy** in broader and frail populations, (3) capturing **functional and quality-of-life** outcomes omitted from trials, and (4) measuring safety under **real-world adherence and monitoring**. Key **limitations** are bias and **confounding** (by indication, severity, prognosis, variable comorbidities, time-dependent exposure, and sparse indication data in databases), addressed by restricting to homogeneous groups, **propensity scores**, and within-patient **crossover designs**.
-- **Sex- and gender-based disparities:** Age exclusions disproportionately exclude women, who outnumber men at older ages, and sex-disaggregated reporting remains rare: **<5%** of **coronavirus disease 2019 (COVID-19)** studies planned sex-disaggregated analysis. Clinically, **SGLT2 inhibitors** appear less effective at reducing major adverse cardiac events in women than in men, and **zolpidem** stayed on the market **>20 years** before post-marketing data revealed greater next-morning drowsiness impairing driving in women, leading to **halving the recommended female dose**.
+Single-disease guidelines create heavy polypharmacy for a hypothetical 79-year-old with five conditions. Those conditions are osteoporosis, osteoarthritis, type 2 diabetes, hypertension, and COPD. Following every guideline yields **12 medications**, often at excessive doses for older women.
 
-Pages: <a href="?chapter=22#p309">pp309–311</a>
+Trials exclude older adults through explicit age cutoffs or implicit criteria. Implicit criteria target function, cognition, polypharmacy, cardiac comorbidity, and reduced life expectancy. Screening costs, timelines, and clinician bias also restrict enrollment. As a result, trials omit key patient outcomes such as mobility and quality of life.
+
+### Pharmacoepidemiology and sex differences
+
+**Pharmacoepidemiology** studies large real-world populations. It offers four key advantages over RCTs:
+
+- Detecting rare or delayed harms
+- Assessing long-term efficacy in frail groups
+- Capturing functional and quality-of-life endpoints
+- Measuring safety under real-world adherence
+
+Its main limitation is bias and confounding from sparse database detail. Confounders include indication, severity, prognosis, and comorbidities. Researchers control confounding using homogeneous restriction, propensity scores, and within-patient crossover designs.
+
+Age exclusions disproportionately omit older women, and sex-disaggregated reporting remains scarce. Fewer than **5%** of coronavirus disease 2019 (COVID-19) studies planned sex-disaggregated analysis.
+
+Clinically, SGLT2 inhibitors appear less effective against major adverse cardiac events in women than in men. **Zolpidem** stayed marketed for >20 years before post-marketing data showed greater next-morning driving impairment in women. Regulators then halved the recommended female dose.
+
+<p class="section-sources">Sources: <a href="?chapter=22#p309">Hazzard pp. 309–311</a></p>
 
 ## Practical barriers, medication reconciliation, nonpharmacologic care, and deprescribing
 
-Even an evidence-based prescription fails if cost, formulation gaps, transition errors, or therapeutic inertia interfere.
+High out-of-pocket costs cause multimorbid older adults in fair-to-poor health to skip doses or leave prescriptions unfilled. In Israel, **Ministry of Health (MoH)** discounts cover citizens aged ≥72 years and old-age pension recipients with income supplements. Health maintenance organization (HMO)-specific rules appear on the Kol Habriut portal. Recommended low-dose strengths, such as low-dose thiazides and lower female doses, are often unavailable commercially.
 
-- **Cost barriers and missing low-dose formulations:** High out-of-pocket drug costs cause prescriptions to go undispensed or be taken irregularly, especially among multimorbid older adults in fair-to-poor health (see the Israeli context section below for drug-registry and copayment-discount tools). In addition, recommended low doses—such as **low-dose thiazide diuretics** (comparable antihypertensive efficacy with fewer metabolic adverse effects) and lower female doses—are often not manufactured in suitable strengths.
-- **Medication review and reconciliation:** Regular **medication review** generates prescribing improvements, though RCT effects on total drug counts and costs are mixed; **direct consulting pharmacist–patient contact** appears more effective than recommendations sent solely to physicians, and patients frequently resist tapering **psychoactive drugs**. **Medication reconciliation** establishes the most accurate list of what the patient actually takes (name, dose, frequency, route) by comparing the medical record against external lists to prevent omissions, duplications, dosing errors, and interactions via **five clinical steps** (Table 22-4): (1) list current medications, (2) list medications to be prescribed, (3) compare both lists, (4) make a clinical decision, and (5) communicate the new list to the patient and caregivers. Care transitions are high-risk: medication-change ADEs occurred in **20%** of patients transferred from hospital to a nursing home (highest on readmission), and in a Canadian multisite study **25%** of **325** older adults had an ADE after discharge home (**half** preventable); discharged patients also understood potential side effects less often than physicians assumed. Conversely, pharmacy technicians taking pre-surgical histories cut potential ADEs by **80%** within **3 months**, and targeting vulnerable older adults may outperform untargeted widescale reconciliation.
-- **Nonpharmacologic care first:** Prescribe a new drug only after safer alternatives are attempted. For **osteoarthritis**, oral NSAIDs risk gastrointestinal bleeding and kidney injury: begin with **gentle exercise and weight reduction**, and try **acetaminophen** before oral NSAIDs when medication is needed (*ACR 2026 / AGS 2025 alternatives:* **topical NSAIDs** such as diclofenac gel are strongly recommended for knee and hand osteoarthritis and preferred before oral NSAIDs; capsaicin or lidocaine are additional nociceptive options, while SNRIs or gabapentinoids without opioids address neuropathic pain). For **BPSD**, use first-line nonpharmacologic care—**caregiver education and support**, **problem-solving training**, and **trigger-targeted interventions** (such as structured nighttime routines).
-- **Deprescribing, chronic digoxin, and inertia versus momentum:** Scott defines **deprescribing** as *"identifying and discontinuing drugs in instances in which existing or potential harms outweigh existing or potential benefits within the context of an individual patient's care goal, current level of functioning, life expectancy, values, and preferences."* Tolerating a long-standing drug does not prove ongoing benefit. **Chronic digoxin** in older adults with normal systolic function illustrates risk without benefit: **progressive renal impairment** or **dehydration** (from gastrointestinal illness, respiratory illness, or UTI) predisposes to toxicity. In a small study of **23** nursing-home residents with **normal sinus rhythm, normal ejection fraction (EF), and no clinical heart failure**, digoxin was stopped in **14** residents; **1** restarted after an asymptomatic EF drop from **60% to 50%**, and all others remained clinically stable at **2 months**. Because stopping digoxin in **impaired systolic function** can be detrimental, verify the original indication and ventricular function before withdrawing. Guard against **therapeutic inertia** (continuing drugs without periodic net-benefit review) and **therapeutic momentum** (adding drugs for questionable new indications, including unrecognized side effects that launch prescribing cascades) by repeating comprehensive review at **important health transitions** (new illness, hospitalization, or shifted goals). *Lee et al. (2021) meta-analysis:* across 5 RCTs (1,305 adults aged ≥65 years), deprescribing **fall-risk increasing drugs (FRIDs)** as a **sole intervention** did not significantly change fall rate (rate ratio 0.98, 95% confidence interval [CI] 0.63–1.51), fall incidence (relative risk 1.04, 95% CI 0.86–1.26), or fall-related injuries (rate ratio 0.89, 95% CI 0.57–1.39) over 6–12 months—indicating FRID deprescribing should be integrated into multifactorial fall prevention rather than used alone.
+### Medication review and reconciliation
 
-Pages: <a href="?chapter=22#p311">pp311–313</a> · Tested: [June 2026 Q80](?chapter=bank&q=mcq-6394b74a1a69f2de3bcda7b2)
+Regular **medication review** improves prescribing quality, though RCT effects on drug counts and costs vary. Direct consulting pharmacist–patient contact outperforms physician-only notes. Patients often resist tapering psychoactive medications.
+
+**Medication reconciliation** records each drug's name, dose, frequency, and route. It follows five core steps:
+
+- List current medications.
+- List planned prescriptions.
+- Compare both lists.
+- Make clinical decisions.
+- Share the updated list.
+
+Care transitions carry high risk for medication harm. Medication changes caused ADEs in **20%** of hospital-to-nursing-home transfers. Among 325 older adults discharged home, 25% suffered ADEs, and half were preventable. Pre-surgical pharmacy-technician histories cut potential ADEs by 80% within 3 months.
+
+### Nonpharmacologic care and deprescribing
+
+Always attempt **nonpharmacologic care** before starting drugs with serious harms. For osteoarthritis, start with gentle exercise and weight reduction. Use topical NSAIDs or acetaminophen before oral NSAIDs.
+
+Topical diclofenac gel is strongly recommended for knee and hand osteoarthritis. Both 2026 American College of Rheumatology (ACR) and 2025 AGS guidelines endorse it. Alternatives to opioids include capsaicin, lidocaine, SNRIs, or gabapentinoids. For BPSD, prioritize caregiver education, problem-solving training, and trigger-targeted nighttime routines.
+
+### Deprescribing evidence and pitfalls
+
+Scott defines **deprescribing** as stopping drugs when harms outweigh benefits. Decisions must fit the patient's care goals, function, life expectancy, and preferences. Verify the original indication and ventricular function before withdrawal. Stopping digoxin in impaired systolic function can be detrimental.
+
+Chronic **digoxin** in normal systolic function exemplifies risk without benefit because renal decline or dehydration causes toxicity. One study followed 23 nursing-home residents with normal sinus rhythm, normal ejection fraction (EF), and no heart failure. Stopping digoxin in 14 residents left 13 stable at 2 months. Only 1 restarted after an asymptomatic EF drop from 60% to 50%.
+
+**Therapeutic inertia** means continuing drugs without periodic review. Therapeutic momentum means adding drugs for questionable indications. Guard against both by repeating comprehensive reviews at major health transitions.
+
+A 2021 meta-analysis of 5 RCTs (1,305 adults aged ≥65 years) tested stopping fall-risk increasing drugs (FRIDs) alone. Sole FRID deprescribing did not reduce falls over 6–12 months (rate ratio 0.98, 95% confidence interval [CI] 0.63–1.51). Fall injuries also did not change (rate ratio 0.89, 95% CI 0.57–1.39). Deprescribing works best within multifactorial fall prevention.
+
+<p class="section-sources">Sources: <a href="?chapter=22#p311">Hazzard pp. 311–313</a> (Table 22-4); ACR Osteoarthritis Guideline (2026); AGS Beers Alternatives (2025); Lee et al. (2021); Israeli MoH Medicines and Copayments (Kol Habriut)</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-6394b74a1a69f2de3bcda7b2">Asked 1x · 2026</a></p>
 
 ## Practical approach to optimizing medications: the DRUGS guide
 
-Created by **eight geriatricians from six countries**, the **DRUGS** guide provides a five-step workflow that embeds **sex and gender considerations** at every stage (Figure 22-3):
+Eight geriatricians from six countries created the **DRUGS** guide. It embeds sex and gender considerations into a five-step prescribing workflow.
 
-1. **D — DISCUSS goals of care and what matters most:** Ground prescribing in primary goals (prevention, cure, or palliation—Holmes framework) and patient priorities (Canadian Geriatrics Society **5Ms**: Mind, Mobility, Medications, Multicomplexity, **Matters Most**). *Sex/gender:* women are more often caregivers and may lack a caregiver to advocate for them.
-2. **R — REVIEW medications:** Have patients bring **all** pill bottles, dosettes, blister packs, OTC products, ointments, vitamins, eye drops, and herbals, and keep a patient-generated list across prescribers and pharmacies to build the best possible medication history (indications, allergies, prior ADEs, sociodemographics). Simplify regimens with a **medication grid** (dose and frequency), note when and why each drug started to spot cascades, prioritize nonpharmacologic care, and repeat at health transitions. *Sex/gender:* women use more prescribed and OTC drugs than men.
-3. **U — USE tools and frameworks:** Apply Beers, STOPP, **STOPPFrail** (extremely frail patients near the end of life), DBI, ARS, narrow-therapeutic-window checks, and three prescribing-cascade questions (*Is a new drug treating a side effect? Could the initial drug be replaced or dose-reduced? Does the patient still need the first drug?*). Because explicit tools omit sex and gender, clinicians must supply that lens. *Sex/gender:* women more often receive psychoactive drugs and may need lower doses; men more often receive secondary prevention and more aggressive therapy.
-4. **G — GERIATRIC medicine approach:** Apply **Steinman and Hanlon's condition-to-medication matching** to detect drugs without indication, untreated conditions, or suboptimal agents/doses while weighing multimorbidity, frailty, cognition, limited life expectancy, sociocultural factors, and affordability. *Sex/gender:* women have more multimorbidity, frailty, ADEs, and cost barriers; men adhere more often.
-5. **S — STOP medications where appropriate:** Use **Scott's five-step CEASE protocol** (1. ascertain all drugs and reasons; 2. assess overall drug-harm risk; 3. weigh benefit vs harm/burden per drug; 4. prioritize lowest benefit-harm and lowest withdrawal/rebound risk; 5. implement taper/stop and monitor closely) or the **Good Palliative–Geriatric Practice** algorithm. *Sex/gender:* women are more likely than men to discuss deprescribing with providers.
+| Step | Core clinical action | Sex and gender lens |
+| --- | --- | --- |
+| **D: Discuss** | Align prescribing with care goals (prevention, cure, palliation) and the 5Ms (Mind, Mobility, Medications, Multicomplexity, Matters Most) | Women are more often caregivers and may lack an advocate |
+| **R: Review** | Inspect all bottles, blister packs, OTC items, herbals, and eye drops; build a medication grid noting start dates and reasons | Women use more prescription and OTC drugs than men |
+| **U: Use tools** | Apply Beers, STOPP, **STOPPFrail** (end-of-life frailty), DBI, ARS, narrow-therapeutic-index checks, and three cascade questions | Women receive more psychoactive drugs and may need lower doses; men receive more aggressive secondary prevention |
+| **G: Geriatric approach** | Apply Steinman and Hanlon's condition-to-medication matching while weighing multimorbidity, frailty, cognition, and cost | Women face more multimorbidity, frailty, ADEs, and cost barriers; men adhere more often |
+| **S: Stop drugs** | Apply **Scott's five-step CEASE protocol** (ascertain drugs, assess harm risk, weigh benefit vs harm, prioritize lowest benefit/withdrawal risk, taper and monitor) or Good Palliative–Geriatric Practice | Women are more likely to initiate deprescribing discussions |
 
-**Minimum effective dose and glycemic de-intensification.** Many ADEs are dose-dependent—classically **hip fractures** linked dose-dependently to **long elimination half-life hypnotic-anxiolytics, antipsychotics, and tricyclic antidepressants**—so always prescribe the minimum effective dose. In type 2 diabetes, tight glycemic control consistently increases hypoglycemia without proven benefit in older adults. **AGS Choosing Wisely** advises avoiding medications to reach **hemoglobin A1c (HbA1c) <7.5%** in most older adults and setting individualized targets: **7%–7.5%** (healthy, long life expectancy), **7.5%–8%** (moderate comorbidity, life expectancy **<10 years**), and **8%–9%** (multiple comorbidities, shorter life expectancy). **ADA 2026 (Section 13, Table 13.2)** aligns closely: **HbA1c <7.0%–7.5%** (<53–58 mmol/mol) for healthy older adults (few chronic illnesses, intact cognition and function), **<8.0%** (<64 mmol/mol) for complex/intermediate health (multiple chronic illnesses, ≥2 activities of daily living [ADL] impairments, or mild-to-moderate cognitive impairment), and **avoid reliance on HbA1c** (focusing on avoiding hypoglycemia and symptomatic hyperglycemia) for very complex/poor health (LTC, end-stage illness, moderate-to-severe cognitive impairment, or ≥2 ADL impairments).
+Always prescribe the **minimum effective dose** because many ADEs are dose-dependent. Examples include hip fractures from long half-life hypnotic-anxiolytics, antipsychotics, and TCAs. In type 2 diabetes, tight glycemic control raises hypoglycemia without proven benefit. AGS Choosing Wisely advises avoiding drugs to push hemoglobin A1c (HbA1c) <7.5% in most older adults.
 
-**Broader AGS Choosing Wisely (2013–2014) geriatric care priorities:** Alongside glycemic de-intensification (Item 3), avoiding first-line antipsychotics in BPSD (Item 2), avoiding first-line benzodiazepines/sedative-hypnotics where motor vehicle crashes, falls, and hip fractures can **more than double** (Item 4), and avoiding megestrol/high-calorie supplements (Item 8, detailed above), the ten-item list highlights six additional deprescribing and care-restraint benchmarks:
+Individualized HbA1c targets reflect health status and life expectancy. The **2026 American Diabetes Association (ADA)** standards align closely with AGS stratified targets:
 
-- **Percutaneous feeding tubes in advanced dementia (Item 1):** Do not recommend; offer careful **oral assisted hand-feeding** instead (at least as good for mortality, aspiration pneumonia, function, and comfort, whereas tube feeding increases agitation, physical/chemical restraints, and pressure ulcers).
-- **Asymptomatic bacteriuria (Item 5):** Do not treat bacteriuria without specific urinary tract symptoms; **exception:** screen and treat before **urologic procedures where mucosal bleeding is anticipated**.
-- **Cholinesterase inhibitors in dementia (Item 6):** Do not prescribe without periodic assessment for perceived cognitive benefit and gastrointestinal adverse effects; consider stopping if predefined goals are unmet after a reasonable trial (such as **12 weeks**), noting that benefits **beyond 1 year** have not been investigated.
-- **Cancer screening (Item 7):** Do not recommend breast, colorectal, or **prostate-specific antigen (PSA)** screening without weighing life expectancy and harms of overdiagnosis and overtreatment—roughly **1,000** people must be screened to prevent **1** breast or colorectal death in **10 years** (**1,055** men screened and **37** treated to prevent **1** prostate cancer death in **11 years**), so patients with life expectancy **<10 years** face immediate harms with little chance of benefit.
-- **Drug regimen review before prescribing (Item 9):** Never prescribe without reviewing the full regimen for high-risk drugs, interactions, expired indications, unnecessary drugs, and underuse; **annual medication review** is a quality indicator in vulnerable older adults.
-- **Physical restraints in hospitalized delirium (Item 10):** Avoid physical restraints (can cause injury or death and worsen agitation/delirium); use restraint-free care—treat discomfort, try reorientation **once only**, hide unnecessary intravenous lines and monitors, avoid short-term memory questions, promote frequent family contact, and use continuous observation.
+| Patient health tier | AGS target | 2026 ADA standard |
+| --- | --- | --- |
+| **Healthy older adults** | **7%–7.5%** | **<7.0%–7.5%** (<53–58 mmol/mol) |
+| **Moderate comorbidity / complex health** (life expectancy <10 years, multiple chronic illnesses, ≥2 ADL impairments, or mild-to-moderate cognitive impairment) | **7.5%–8%** | **<8.0%** (<64 mmol/mol) |
+| **Multiple comorbidities / very complex or LTC** | **8%–9%** | Avoid HbA1c reliance; prevent hypoglycemia and symptomatic hyperglycemia |
 
-Pages: <a href="?chapter=22#p313">pp313–315</a> · Tested: [2020 Q42](?chapter=bank&q=mcq-0763892c4fe5cc16609cece1) · [2020 Q92](?chapter=bank&q=mcq-5f5bd52885b3e44f366df72b)
+**AGS Choosing Wisely** advises avoiding first-line antipsychotics, megestrol, and benzodiazepines, which can more than double crashes, falls, and hip fractures. Alongside glycemic de-intensification, it sets six further restraint benchmarks:
+
+- **Feeding tubes in advanced dementia:** Offer careful oral assisted hand-feeding instead of percutaneous tubes. Tubes increase agitation, physical or chemical restraints, and pressure ulcers.
+- **Asymptomatic bacteriuria:** Do not treat without specific urinary symptoms. Screen and treat only before urologic procedures expecting mucosal bleeding.
+- **Cholinesterase inhibitors:** Periodically assess cognitive benefit and gastrointestinal harms. Consider stopping after a reasonable trial, such as 12 weeks, as benefit beyond 1 year is unproven.
+- **Cancer screening:** Avoid breast, colorectal, or prostate-specific antigen (PSA) screening when life expectancy is <10 years. Preventing 1 breast or colorectal death over 10 years requires screening ~1,000 people. Preventing 1 prostate death over 11 years requires screening 1,055 and treating 37.
+- **Pre-prescribing regimen review:** Never add a drug without reviewing the full list for interactions, expired indications, and underuse. Perform annual reviews in vulnerable older adults.
+- **Physical restraints in delirium:** Avoid restraints, which risk injury, death, and worse agitation. Treat discomfort, reorient once only, hide unnecessary lines, involve family, and use continuous observation.
+
+<p class="section-sources">Sources: <a href="?chapter=22#p313">Hazzard pp. 313–315</a> (Figure 22-3); ADA Standards of Care (2026, Section 13, Table 13.2)</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5f5bd52885b3e44f366df72b,mcq-0763892c4fe5cc16609cece1">Asked 2x · 2020</a></p>
+
+## Book quirks
+
+- On p. 302, Hazzard states over half of nursing-home adverse drug events are preventable, whereas p. 308 cites more than 40% and Table 22-3 on p. 309 lists 318 preventable of 815 total events (39%).
+- On p. 307, Hazzard prints the SPRINT older subgroup age cutoff as >75 years rather than ≥75 years.
+- In Table 22-3 on p. 309, Hazzard prints 110 (11%) for antipsychotics out of 815 total adverse drug events, whereas 110 of 815 equals 13.5%.
 
 ## Key numbers
 
-**Epidemiology and pharmacokinetics**
-- Older adults take about **3 times** as many prescription drugs as younger people and carry markedly higher ADE-related ED and hospitalization risk (<a href="?chapter=22#p301">p301</a>–<a href="?chapter=22#p302">p302</a>).
-- Nursing-home ADE incidence approaches **10 per 100 resident-months** (p302 prints "over half" preventable *[sic — p308 cites >40%, Gurwitz 2005 judged 42%, Table 22-3 shows 318/815 = 39%]*; **70%** of fatal or life-threatening ADEs potentially preventable; <a href="?chapter=22#p302">p302</a>, <a href="?chapter=22#p308">p308</a>–<a href="?chapter=22#p309">p309</a>).
-- Almost **75%** of patients in one survey did not inform their physician about herbal/unconventional therapies (<a href="?chapter=22#p302">p302</a>).
-- Drug **absorption is largely unchanged** with aging; **3** classic examples of enhanced pharmacodynamic sensitivity are **benzodiazepines, opioids, and warfarin** (<a href="?chapter=22#p302">p302</a>–<a href="?chapter=22#p303">p303</a>). *Asked 2020, December 2021.*
-- Benzodiazepine use prevalence in older adults: **13%** (Chapter 23, <a href="?chapter=23#p319">p319</a>), with up to **one-third** taking them long term (Chapter 11, <a href="?chapter=11#p169">p169</a>). *Asked June 2026.*
+### What the exam asked
 
-**Quality criteria and high-risk drugs**
-- Beers Criteria (1991; 2019 update by **13** experts): **5** lists (<a href="?chapter=22#p303">p303</a>). *Asked 2020, June 2022, June 2025, June 2026.*
-- STOPP version 2 (2015): **80** criteria (≥1 potentially inappropriate prescription in **21%–39%** primary care, **26%–77%** hospital, **23%–70%** nursing homes); START version 2: **34** indications (omissions in **23%** primary care, **42%–66%** hospital, **42%–44%** nursing homes; <a href="?chapter=22#p303">p303</a>–<a href="?chapter=22#p304">p304</a>, <a href="?chapter=22#p307">p307</a>).
-- Current practice (not the book): STOPP/START version 3 (2023) contains **190** criteria (**133 STOPP** + **57 START**, a **66.7%** increase over version 2's 114 criteria; O'Mahony et al., 2023).
-- Current practice (not the book): 2023 AGS Beers key thresholds—**>8 weeks** scheduled PPI limit without high-risk/maintenance indication, **>70% TTR** for continuing stable warfarin, **>0.125 mg/day** digoxin avoid, **≤6 mg/day** low-dose doxepin exception, **≥3** CNS-active drugs avoid (including SMRs), **eGFR <60 mL/min** baclofen avoid, **CrCl <30 mL/min** NSAIDs/nitrofurantoin/dabigatran avoid (apixaban **<25 mL/min** restriction removed; AGS Beers Criteria, 2023). *Asked June 2022, June 2025, June 2026.*
-- Highest-risk ADE classes: **3** classes—**anticoagulants** (bleeding), **opioids** (delirium/mental status), and **insulin** (hypoglycemia) (<a href="?chapter=22#p304">p304</a>).
-- Cross-chapter exam-tested drug numbers: clozapine **weekly blood draws for first 6 months** (<a href="?chapter=60#p928">p928</a>, *Asked December 2021*); PPIs **double risk** of *C. difficile* and higher fracture risk at **≥1 year** or multiple daily doses (<a href="?chapter=85#p1322">p1322</a>–<a href="?chapter=85#p1323">p1323</a>, *Asked June 2022*); hydralazine DIL affects **<20%**, highest **>200 mg/day** or **>100 g** cumulative, **>90%** antihistone-positive (<a href="?chapter=101#p1625">p1625</a>, *Asked June 2022*).
+- **2026:** Reassess and taper chronic digoxin without heart failure; avoid clonidine and benzodiazepines per Beers.
+- **2025:** Avoid starting warfarin for nonvalvular atrial fibrillation or VTE; prefer DOACs unless unsuitable.
+- **2023:** Stop prescribing cascades: CCBs causing edema, antipsychotics causing parkinsonism, and rivastigmine causing urge incontinence.
+- **2022:** Recognize hydralazine-induced lupus, PPI harms (not COPD exacerbation), and donepezil-to-anticholinergic urinary prescribing cascades.
+- **2021:** Higher body fat slows lipophilic benzodiazepine elimination; monitor clozapine closely for agranulocytosis.
+- **2020:** Drug absorption stays largely unchanged with aging; antipsychotics remain permitted in bipolar disorder.
+- **2020:** Stop appetite-suppressing drugs for weight loss; prefer hand feeding over tubes in advanced dementia.
 
-**Prescribing cascades, underuse, blood pressure, and long-term care**
-- Ontario hypertension cohort (**>41,000** adults aged **≥66 years**): new CCB increased loop diuretic dispensing (<a href="?chapter=22#p305">p305</a>). *Asked June 2023.*
-- Antipsychotic–parkinsonism cohort (**3,512** adults aged 65–99): typical antipsychotic or clozapine in prior **90 days** made anti-Parkinson therapy **>5 times** more likely (<a href="?chapter=22#p305">p305</a>). *Asked June 2022, June 2023.*
-- Overprescribing and underprescribing coexist in **>40%** of older adults in some studies (<a href="?chapter=22#p307">p307</a>).
-- SPRINT intensive target **SBP <120 mm Hg** reduced all-cause death in high-risk adults (aged ≥75 years; book prints `> 75 years` *[sic]*); caution with **SBP <140 mm Hg** if age **>80 years**, moderate-to-severe frailty, cognitive/functional impairment, orthostatic hypotension/labile blood pressure, or syncope/falls (<a href="?chapter=22#p307">p307</a>).
-- **Nearly half** of nursing-home residents take **≥9 medications daily**; Canadian facility variation showed **>2×** antipsychotic rates and **3×** likelihood of dispensing irrespective of clinical indication (<a href="?chapter=22#p308">p308</a>).
-- LTC preventable ADEs (Table 22-3, N = 318): **cardiovascular 31%**, **anticoagulants 20%**, **antipsychotics 16%**, **sedatives/hypnotics 14%**, **antidepressants 13%** (<a href="?chapter=22#p309">p309</a>).
+### Key numbers
 
-**Evidence gaps, transitions, deprescribing, and glycemic targets**
-- Boyd et al. hypothetical **79-year-old** with **5** chronic conditions under single-disease guidelines: **12 medications** (<a href="?chapter=22#p309">p309</a>).
-- **<5%** of COVID-19 studies planned sex-disaggregated analysis; zolpidem was marketed **>20 years** before halving the female dose (<a href="?chapter=22#p311">p311</a>).
-- Care-transition ADEs: **20%** on hospital-to-nursing-home transfer; **25%** of **325** older adults post-discharge home in a Canadian multisite study (**half** preventable); pre-surgical pharmacy technician histories cut potential ADEs by **80%** within **3 months** (<a href="?chapter=22#p312">p312</a>).
-- Chronic digoxin discontinuation study (**23** nursing-home residents, normal sinus rhythm, normal EF, no clinical heart failure): stopped in **14**, **1** restarted after asymptomatic EF drop **60% → 50%**, all others clinically stable at **2 months** (<a href="?chapter=22#p313">p313</a>). *Asked June 2026.*
-- AGS Choosing Wisely HbA1c targets: avoid medications for **HbA1c <7.5%** in most older adults; **7%–7.5%** (healthy, long life expectancy), **7.5%–8%** (moderate comorbidity, **<10 years**), **8%–9%** (multiple comorbidities, shorter life expectancy) (<a href="?chapter=22#p315">p315</a>).
-- Current practice (not the book): ADA 2026 Table 13.2 sets **HbA1c <7.0%–7.5%** (healthy), **<8.0%** (complex/intermediate), and **avoid reliance on HbA1c**—focus on avoiding hypoglycemia and symptomatic hyperglycemia (very complex/poor health; ADA Standards of Care, 2026).
+| Number | What it means | Asked? |
+| --- | --- | --- |
+| >8 weeks | Scheduled PPI limit unless high-risk indication (Beers) | 2022 |
+| >200 mg/day | Hydralazine dose with highest drug-induced lupus risk | 2022 |
+| ≥1 year (~2×) | PPI duration raising fracture risk; ~2× *C. difficile* risk | 2022 |
+| Weekly × 6 mo | Clozapine CBC monitoring (1%–2% agranulocytosis risk) | 2021 |
+| <500 / 500–999 /µL | Severe / moderate neutropenia ANC cutoffs (mild 1,000–1,499/µL) | 2021 |
+| ~1/3 | Advanced dementia patients developing dysphagia (prefer hand feeding) | 2020 |
+| >0.125 mg/day | Digoxin dose limit to avoid per Beers Criteria | — |
+| ≥3 CNS-active drugs | Beers threshold to avoid (falls and fracture risk) | — |
+| ≤6 mg/day | Maximum doxepin dose allowed for insomnia (Beers) | — |
+| >70% TTR | Warfarin time in therapeutic range to consider continuing | — |
+| eGFR <60 mL/min | Renal cutoff to avoid baclofen (encephalopathy risk) | — |
+| CrCl <30 mL/min | Cutoff to avoid NSAIDs, nitrofurantoin, dabigatran, K-sparing diuretics | — |
+| <120 mm Hg SBP | Intensive BP target benefiting fit adults aged ≥75 years | — |
+| <140 mm Hg SBP | Lower BP cautiously if age >80, frail, or orthostatic | — |
+| 7.0%–7.5% HbA1c | Glycemic target for healthy older adults | — |
+| <8.0% / 8%–9% HbA1c | Complex-adult target; relaxed range (avoid HbA1c in LTC) | — |
+| 12 weeks | Cholinesterase inhibitor trial period before reassessing response | — |
+| 90 days | Antipsychotic window raising anti-Parkinson starts >5-fold | — |
+| <10 years | Life expectancy below which cancer screening is discouraged | — |
+| ≥9 medications/day | Daily drug burden in nearly half of LTC residents | — |
+
+<p class="section-sources">Sources: <a href="?chapter=22#p301">Hazzard pp. 301–315</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6394b74a1a69f2de3bcda7b2,mcq-1003c2e78dcf195a31c9d5a2,mcq-a542a3a627e208dabd1e6265,mcq-2d928ababba95770cc9cd5c7,mcq-6e143cb30a2a136307230c2d,mcq-95f642a729895dc17239d748,mcq-5148c45e20a14edc6b3c205b,mcq-55806966640834d88ff96fbd,mcq-13327a29535d18ffb684c32a,mcq-9ede49a4be37835024268ced,mcq-d9dad11b70ff02c71e9f53e4,mcq-89fe56c9f8817bf5df610ee7,mcq-5f5bd52885b3e44f366df72b,mcq-0763892c4fe5cc16609cece1,mcq-96e73d093ad671f5ad7ae40e,mcq-6dd18e86c2b0884c947a0130">Asked 16x · 2026, 2025, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
 
@@ -210,35 +409,95 @@ Pages: <a href="?chapter=22#p313">pp313–315</a> · Tested: [2020 Q42](?chapter
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-96e73d093ad671f5ad7ae40e"><span>2020 Q19</span> Appropriate Beers Criteria indication for antipsychotics in older adults (bipolar disorder)</a></p>
 
-<details class="study-self-check" data-check-key="22s:1"><summary>Which pharmacokinetic step is largely unchanged with aging, and why do highly lipid-soluble benzodiazepines have a larger volume of distribution in older people?</summary>Drug <strong>absorption is largely unchanged</strong> with aging. Older people have <strong>less lean body mass and greater fat stores</strong> (which may affect women more than men), so highly lipid-soluble drugs such as benzodiazepines have an <strong>increased volume of distribution</strong> (<a href="?chapter=22#p302">p302</a>).</details>
+<details class="study-self-check" data-check-key="22s:1"><summary>Which pharmacokinetic step is largely unchanged with aging, and why do highly lipid-soluble benzodiazepines have a larger volume of distribution in older people?</summary>
 
-<details class="study-self-check" data-check-key="22s:2"><summary>Which three drugs does the chapter give as examples of increased pharmacodynamic sensitivity in older people?</summary>Older people may be more sensitive to <strong>benzodiazepines, opioids, and warfarin</strong>, exclusive of any pharmacokinetic changes; older women may be even more sensitive than men to some drugs (<a href="?chapter=22#p303">p303</a>).</details>
+<strong>Drug absorption is largely unchanged</strong>; lower lean mass and greater fat stores expand benzodiazepines' volume of distribution. (<a href="?chapter=22#p302">p302</a>)
 
-<details class="study-self-check" data-check-key="22s:3"><summary>How does the risk of fall-related injury with short half-life benzodiazepines and Z-drugs compare with long half-life benzodiazepines?</summary>The risk with short half-life benzodiazepines and Z-drugs such as zolpidem <strong>may actually be similar</strong> to that of long half-life benzodiazepines, at odds with what pure pharmacokinetic principles would predict (<a href="?chapter=22#p303">p303</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="22s:4"><summary>What is a prescribing cascade, and what cascade follows a calcium channel blocker (CCB)?</summary>A prescribing cascade begins when a <strong>drug side effect is misinterpreted as a new medical condition</strong> and another drug (or OTC product or medical device) is prescribed. A CCB can cause <strong>edema</strong>, which is then treated with a <strong>diuretic</strong>; in an Ontario cohort of more than 41,000 hypertensive adults aged 66 or older, new CCB users had an increased risk of being dispensed a loop diuretic (<a href="?chapter=22#p304">p304</a>–<a href="?chapter=22#p305">p305</a>).</details>
+<details class="study-self-check" data-check-key="22s:2"><summary>Which three drugs does the chapter give as examples of increased pharmacodynamic sensitivity in older people?</summary>
 
-<details class="study-self-check" data-check-key="22s:5"><summary>How much more likely were older adults who had received a typical antipsychotic or clozapine in the previous 90 days to start anti-Parkinson therapy, and what is the better approach?</summary>They were <strong>more than five times</strong> more likely to begin anti-Parkinson therapy, with a dose–response relationship. A better approach may be to <strong>discontinue or reduce the dose of the antipsychotic</strong>, or select one with less potent antidopaminergic blockade at the lowest possible dose (<a href="?chapter=22#p305">p305</a>).</details>
+<strong>Benzodiazepines, opioids, and warfarin</strong> show heightened sensitivity independent of pharmacokinetics; older women may be even more sensitive. (<a href="?chapter=22#p303">p303</a>)
 
-<details class="study-self-check" data-check-key="22s:6"><summary>A patient with dementia on rivastigmine develops new urge incontinence; which prescribing cascade should you suspect?</summary>Cholinesterase inhibitors can <strong>precipitate urge urinary incontinence</strong> through autonomic effects, which may be misread as dementia progression and treated with an <strong>anticholinergic bladder drug</strong>; anticholinergics risk urinary retention and postural hypotension and may <strong>counter the cognitive benefit</strong> of the cholinesterase inhibitor (<a href="?chapter=22#p306">p306</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="22s:7"><summary>In some studies, in what proportion of older adults are overprescribing of inappropriate drugs and underprescribing of beneficial drugs present together?</summary>Overprescribing ("errors of commission") and underprescribing ("errors of omission") are correlated, with both simultaneously present in <strong>more than 40%</strong> of older adults in some studies (<a href="?chapter=22#p307">p307</a>).</details>
+<details class="study-self-check" data-check-key="22s:3"><summary>How does the risk of fall-related injury with short half-life benzodiazepines and Z-drugs compare with long half-life benzodiazepines?</summary>
 
-<details class="study-self-check" data-check-key="22s:8"><summary>In which older patients should prescribers be cautious about harm from a systolic blood pressure target below 140 mm Hg?</summary>Those <strong>older than 80 years</strong>, with <strong>moderate to severe frailty</strong>, <strong>cognitive impairment or functional limitations</strong>, a history of <strong>orthostatic hypotension or labile blood pressure</strong>, or <strong>syncope and falls</strong>; intensifying antihypertensives in hospitalized older adults is also particularly problematic (<a href="?chapter=22#p307">p307</a>).</details>
+<strong>Fall-injury risk may be similar</strong> for short half-life benzodiazepines and Z-drugs like zolpidem versus long half-life agents, defying pharmacokinetic predictions. (<a href="?chapter=22#p303">p303</a>)
 
-<details class="study-self-check" data-check-key="22s:9"><summary>In the small study of 23 nursing home residents with normal sinus rhythm, normal ejection fraction, and no heart failure, what happened when digoxin was stopped?</summary>Digoxin was stopped in <strong>14</strong> residents; <strong>1</strong> restarted after ejection fraction fell from <strong>60% to 50%</strong> while clinically asymptomatic, and at <strong>2 months</strong> all who stayed off digoxin remained clinically stable. Stopping digoxin in patients with <strong>impaired systolic function</strong> can be detrimental (<a href="?chapter=22#p313">p313</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="22s:10"><summary>What is the difference between therapeutic inertia and therapeutic momentum?</summary><strong>Therapeutic inertia</strong> is continuing drugs without periodic review of net benefit; <strong>therapeutic momentum</strong> is adding more drugs for new, questionable indications—including unrecognized side effects—which may create a prescribing cascade. Counter inertia by repeating comprehensive medication review at <strong>important health transitions</strong> (<a href="?chapter=22#p313">p313</a>).</details>
+<details class="study-self-check" data-check-key="22s:4"><summary>What is a prescribing cascade, and what cascade follows a calcium channel blocker (CCB)?</summary>
 
-<details class="study-self-check" data-check-key="22s:11"><summary>What are the five categories of the Beers Criteria, and how did STOPP/START criteria counts change from version 2 (book) to version 3 (2023)?</summary>The five Beers Criteria lists cover (1) <strong>potentially inappropriate drugs in most older adults</strong>, (2) <strong>drug–disease/syndrome interactions</strong>, (3) <strong>drugs to use with caution</strong>, (4) <strong>drug–drug interactions</strong>, and (5) <strong>renal dose adjustments</strong> (<a href="?chapter=22#p303">p303</a>). STOPP/START expanded from <strong>114</strong> criteria in version 2 (<strong>80 STOPP + 34 START</strong>; <a href="?chapter=22#p304">p304</a>, <a href="?chapter=22#p307">p307</a>) to <strong>190</strong> criteria in version 3 (<strong>133 STOPP + 57 START</strong>, a 66.7% increase).</details>
+<strong>Misinterpreting a drug side effect as a new condition</strong> triggers new therapy; CCB-induced edema increases loop diuretic prescribing. (<a href="?chapter=22#p304">p304</a>)
 
-<details class="study-self-check" data-check-key="22s:12"><summary>Which major anticoagulant and diabetes updates appeared in the 2023 AGS Beers Criteria compared with the 2019 edition cited in Hazzard?</summary>The 2023 Beers Criteria advise avoiding <strong>initiating warfarin</strong> for NVAF or VTE (unless DOACs are contraindicated or have substantial barriers; stable users with <strong>more than 70% TTR</strong> may continue), avoiding <strong>long-term rivaroxaban</strong> in favor of safer DOACs such as <strong>apixaban</strong>, removing the <strong>apixaban CrCl below 25 mL/min</strong> restriction, avoiding <strong>all sulfonylureas</strong> (short- and long-acting) as first- or second-line therapy, and using <strong>SGLT2 inhibitors</strong> with caution (updating the 2019 criteria summarized on <a href="?chapter=22#p303">p303</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="22s:13"><summary>Which three drug classes carry the highest risk of serious ADEs in older adults, and which classes and error stages dominate preventable ADEs in long-term care?</summary>The three highest-risk classes are <strong>anticoagulants</strong> (bleeding), <strong>opioids</strong> (delirium and mental status changes), and <strong>insulin</strong> (hypoglycemia) (<a href="?chapter=22#p304">p304</a>). In long-term care, <strong>cardiovascular drugs (31%)</strong>, <strong>anticoagulants (20%)</strong>, and <strong>psychoactive drugs</strong> dominate preventable ADEs, with errors occurring mainly at <strong>ordering and monitoring</strong> (<a href="?chapter=22#p308">p308</a>–<a href="?chapter=22#p309">p309</a>).</details>
+<details class="study-self-check" data-check-key="22s:5"><summary>How much more likely were older adults who had received a typical antipsychotic or clozapine in the previous 90 days to start anti-Parkinson therapy, and what is the better approach?</summary>
 
-<details class="study-self-check" data-check-key="22s:14"><summary>What are the five steps of medication reconciliation, and what ADE rates occur after hospital transitions?</summary>The five steps are: (1) <strong>list current medications</strong>, (2) <strong>list medications to be prescribed</strong>, (3) <strong>compare the two lists</strong>, (4) <strong>make a clinical decision</strong>, and (5) <strong>communicate the new list</strong> to the patient and caregivers (<a href="?chapter=22#p312">p312</a>). Medication-change ADEs occurred in <strong>20%</strong> of hospital-to-nursing-home transfers, and <strong>25%</strong> of 325 older adults in a Canadian multisite study had an ADE after discharge home (<strong>half</strong> preventable; <a href="?chapter=22#p312">p312</a>).</details>
+<strong>More than five times more likely</strong> (dose-dependent); instead stop or reduce the antipsychotic, or choose weaker antidopaminergic blockade at lowest dose. (<a href="?chapter=22#p305">p305</a>)
 
-<details class="study-self-check" data-check-key="22s:15"><summary>What does the DRUGS acronym stand for, and what HbA1c targets does AGS Choosing Wisely cite for older adults?</summary><strong>DRUGS</strong> stands for <strong>D</strong>iscuss goals of care, <strong>R</strong>eview medications, <strong>U</strong>se tools and frameworks, <strong>G</strong>eriatric medicine approach, and <strong>S</strong>top medications where appropriate, integrating sex and gender at each step (<a href="?chapter=22#p301">p301</a>–<a href="?chapter=22#p302">p302</a>, <a href="?chapter=22#p313">p313</a>–<a href="?chapter=22#p315">p315</a>). AGS Choosing Wisely advises avoiding medications for <strong>HbA1c below 7.5%</strong> in most older adults, targeting <strong>7%–7.5%</strong> (healthy, long life expectancy), <strong>7.5%–8%</strong> (moderate comorbidity, under 10 years), and <strong>8%–9%</strong> (multiple comorbidities, shorter life expectancy; <a href="?chapter=22#p315">p315</a>).</details>
+</details>
+
+<details class="study-self-check" data-check-key="22s:6"><summary>A patient with dementia on rivastigmine develops new urge incontinence; which prescribing cascade should you suspect?</summary>
+
+<strong>Bladder anticholinergic added for cholinesterase-inhibitor incontinence</strong> (misread as dementia progression), risking retention, postural hypotension, and lost cognitive benefit. (<a href="?chapter=22#p306">p306</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="22s:7"><summary>In some studies, in what proportion of older adults are overprescribing of inappropriate drugs and underprescribing of beneficial drugs present together?</summary>
+
+<strong>More than 40%</strong> in some studies experience both simultaneously because errors of commission and omission are correlated. (<a href="?chapter=22#p307">p307</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="22s:8"><summary>In which older patients should prescribers be cautious about harm from a systolic blood pressure target below 140 mm Hg?</summary>
+
+<strong>Age >80, moderate-to-severe frailty, cognitive or functional limitations</strong>, orthostatic hypotension, labile BP, or syncope/falls; inpatient intensification also risks harm. (<a href="?chapter=22#p307">p307</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="22s:9"><summary>In the small study of 23 nursing home residents with normal sinus rhythm, normal ejection fraction, and no heart failure, what happened when digoxin was stopped?</summary>
+
+<strong>Of 14 stopped, 13 stayed stable at 2 months</strong>; 1 restarted (asymptomatic EF 60% to 50%), though stopping can harm systolic dysfunction. (<a href="?chapter=22#p313">p313</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="22s:10"><summary>What is the difference between therapeutic inertia and therapeutic momentum?</summary>
+
+<strong>Inertia continues drugs without net-benefit review; momentum adds questionable drugs</strong>, including for side effects, risking cascades; review at health transitions. (<a href="?chapter=22#p313">p313</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="22s:11"><summary>What are the five categories of the Beers Criteria, and how did STOPP/START criteria counts change from version 2 (book) to version 3 (2023)?</summary>
+
+<strong>Inappropriate drugs, drug–disease, caution, drug–drug, renal dosing</strong>; STOPP/START rose 66.7% from 114 (80 STOPP, 34 START) to 190 (133, 57). (<a href="?chapter=22#p303">p303</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="22s:12"><summary>Which major anticoagulant and diabetes updates appeared in the 2023 AGS Beers Criteria compared with the 2019 edition cited in Hazzard?</summary>
+
+<strong>Avoid starting warfarin for NVAF/VTE (keep if TTR >70%), long-term rivaroxaban, all 1st/2nd-line sulfonylureas</strong>; lift apixaban CrCl <25 mL/min limit; caution with SGLT2is. (<a href="?chapter=22#p303">p303</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="22s:13"><summary>Which three drug classes carry the highest risk of serious ADEs in older adults, and which classes and error stages dominate preventable ADEs in long-term care?</summary>
+
+<strong>Anticoagulants, opioids, and insulin</strong> (bleeding, delirium, hypoglycemia); LTC preventable ADEs involve cardiovascular (31%), anticoagulants (20%), and psychoactives, mostly during ordering and monitoring. (<a href="?chapter=22#p304">p304</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="22s:14"><summary>What are the five steps of medication reconciliation, and what ADE rates occur after hospital transitions?</summary>
+
+<strong>List current and prescribed drugs, compare, decide, and communicate</strong>; ADEs occur in 20% of nursing-home transfers and 25% of home discharges (half preventable). (<a href="?chapter=22#p312">p312</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="22s:15"><summary>What does the DRUGS acronym stand for, and what HbA1c targets does AGS Choosing Wisely cite for older adults?</summary>
+
+<strong>Discuss goals, Review medications, Use tools, Geriatric approach, Stop drugs</strong> (sex/gender); avoid drugs <7.5% in most, targeting 7%–7.5% (healthy), 7.5%–8% (<10 yr), 8%–9% (complex). (<a href="?chapter=22#p301">p301</a>)
+
+</details>
 
 Past-exam questions linked to this chapter (14): [June 2026 Q10](?chapter=bank&q=mcq-a542a3a627e208dabd1e6265) · [June 2026 Q76](?chapter=bank&q=mcq-1003c2e78dcf195a31c9d5a2) · [June 2026 Q80](?chapter=bank&q=mcq-6394b74a1a69f2de3bcda7b2) · [June 2025 Q84](?chapter=bank&q=mcq-2d928ababba95770cc9cd5c7) · [June 2023 Q79](?chapter=bank&q=mcq-95f642a729895dc17239d748) · [June 2023 Q98](?chapter=bank&q=mcq-6e143cb30a2a136307230c2d) · [June 2022 Q20](?chapter=bank&q=mcq-9ede49a4be37835024268ced) · [June 2022 Q21](?chapter=bank&q=mcq-13327a29535d18ffb684c32a) · [June 2022 Q37](?chapter=bank&q=mcq-55806966640834d88ff96fbd) · [June 2022 Q81](?chapter=bank&q=mcq-5148c45e20a14edc6b3c205b) · [December 2021 Q50](?chapter=bank&q=mcq-89fe56c9f8817bf5df610ee7) · [December 2021 Q83](?chapter=bank&q=mcq-d9dad11b70ff02c71e9f53e4) · [2020 Q18](?chapter=bank&q=mcq-6dd18e86c2b0884c947a0130) · [2020 Q19](?chapter=bank&q=mcq-96e73d093ad671f5ad7ae40e)
 
@@ -250,27 +509,14 @@ Past-exam questions linked to this chapter (14): [June 2026 Q10](?chapter=bank&q
 <h3 id="hams-ch02">Ham's chapter 2: Optimal Prescribing in Older Adults</h3>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Pharmacokinetics with age</strong></p>
 <ul>
-<li>Absorption: low gastric acidity (age or acid suppression) reduces absorption of calcium carbonate and ketoconazole, while a smaller first-pass effect can raise levels of drugs with low bioavailability such as propranolol and morphine; fentanyl patches give higher serum levels in older adults. <span class="hams-cite">(Ham's p. 15.e5)</span></li>
-<li>Distribution: more fat gives lipophilic drugs (diazepam, phenytoin, valproate, olanzapine, amiodarone) a larger volume and longer half-life; less body water raises levels of water-soluble drugs (digoxin, lithium, gentamicin, theophylline), so digoxin loading doses are reduced. <span class="hams-cite">(Ham's p. 15.e5)</span></li>
-<li>Albumin falls with prolonged illness rather than age, raising the free fraction of bound acidic drugs (naproxen, phenytoin, warfarin): a total level that looks therapeutic can hide a toxic free level. <span class="hams-cite">(Ham's p. 15.e6)</span></li>
-<li>Metabolism: clearance of CYP1A2 and 2C19 substrates falls, of 3A4 and 2C9 substrates falls or stays, of 2D6 substrates is unchanged; phase II drugs (lorazepam, oxazepam) are unaffected. Lower doses may be needed for high-extraction drugs: lidocaine, morphine, labetalol, propranolol, verapamil, imipramine. <span class="hams-cite">(Ham's p. 15.e6)</span></li>
-<li>Kidney function: about two-thirds of older adults have a lower creatinine clearance. MDRD and CKD-EPI eGFR overestimate it in older people, and dosing labels use creatinine clearance, so use Cockcroft-Gault, CrCl = (<strong>140</strong> − age) × weight / (<strong>72</strong> × creatinine), × <strong>0.85</strong> for women, or a cystatin C equation. Low muscle mass inflates the result; rounding creatinine up to <strong>1 mg/dL</strong> may underestimate it; near <strong>30 mL/min</strong> check each renally cleared drug's monograph. <span class="hams-cite">(Ham's p. 15.e6)</span></li>
-<li>Pharmacodynamics: older adults respond more to benzodiazepine sedation (even with lower midazolam doses), opioid analgesia and the anticoagulant effect of warfarin and heparin, and less to beta-agonists and beta-blockers. <span class="hams-cite">(Ham's p. 15.e7)</span></li>
-<li>Amiodarone inhibits CYP3A4, CYP2D6, CYP2C9, CYP1A2 and P-glycoprotein, persists for weeks to months (long half-life), and with metoprolol can cause bradycardia; with amlodipine and amiodarone, keep simvastatin at no more than <strong>20 mg</strong> daily. <span class="hams-cite">(Ham's p. 15.e7)</span></li>
+<li>Low gastric acidity reduces calcium carbonate and ketoconazole absorption, reduced first-pass metabolism raises propranolol and morphine levels, and fentanyl patches produce higher serum concentrations. <span class="hams-cite">(Ham's p. 15.e5)</span></li>
+<li>Serum albumin falls with prolonged illness rather than age, raising the free fraction of naproxen, phenytoin, and warfarin so therapeutic total levels can hide toxicity. <span class="hams-cite">(Ham's p. 15.e6)</span></li>
+<li>Phase I cytochrome P450 1A2 and 2C19 clearance declines while 2D6 and phase II conjugation (lorazepam, oxazepam) stay intact; lower doses of high-extraction drugs like morphine and propranolol. <span class="hams-cite">(Ham's p. 15.e6)</span></li>
+<li>Use Cockcroft-Gault creatinine clearance—(<strong>140</strong> − age) × weight / (<strong>72</strong> × creatinine), times <strong>0.85</strong> in women—because standard creatinine equations overestimate clearance in older adults. <span class="hams-cite">(Ham's p. 15.e6)</span></li>
+<li>Amiodarone inhibits multiple cytochrome P450 enzymes and P-glycoprotein for weeks to months; cap simvastatin at <strong>20 mg</strong> daily with amiodarone or amlodipine. <span class="hams-cite">(Ham's p. 15.e7)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Criteria, burden and deprescribing</strong></p>
 <ul>
-<li>Differs from Hazzard p. 304: Ham's cites the <strong>2023</strong> STOPP/START update, with <strong>133</strong> STOPP criteria and <strong>57</strong> START criteria; Hazzard describes version <strong>2</strong> (<strong>2015</strong>) with <strong>80</strong> potentially inappropriate prescriptions. <span class="hams-cite">(Ham's p. 15.e9)</span></li>
-<li>A meta-analysis of <strong>33</strong> studies (Beers or STOPP) linked potentially inappropriate medications in people over <strong>60</strong> with adverse drug events and hospital admission but not with mortality; two or more such drugs raised the risk further. <span class="hams-cite">(Ham's p. 15.e9)</span></li>
-<li>Several drugs with only subtle anticholinergic effects add up: the Drug Burden Index (anticholinergics, sedatives and drug count) predicts falls and worse function and cognition, and at least seven anticholinergic scales rank drugs from <strong>0</strong> to <strong>3</strong>. <span class="hams-cite">(Ham's p. 15.e10)</span></li>
-<li>Deprescribe one drug at a time to catch withdrawal or rebound, taper where needed, and tell the pharmacy so the stopped drug is not refilled automatically. <span class="hams-cite">(Ham's p. 15.e10)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Adherence and the pharmacist</strong></p>
-<ul>
-<li>From age <strong>55</strong>, non-adherence raises all-cause admissions by <strong>17%</strong>, and good adherence lowers long-term mortality by <strong>21%</strong>. <span class="hams-cite">(Ham's p. 15.e7)</span></li>
-<li>About <strong>17%</strong> of new primary-care prescriptions are never filled, more often after <strong>65</strong> and with seven or more drugs; adherence to chronic-disease treatment after <strong>50</strong> ranged from <strong>13% to 53%</strong>. <span class="hams-cite">(Ham's p. 15.e10)</span></li>
-<li>Practical aids: spacers for every older adult using a metered-dose inhaler, a non-child-resistant cap on request, eye-drop guides, and no crushing of most extended-release tablets. Ask open questions about missed doses (how many in the past week). <span class="hams-cite">(Ham's p. 15.e10)</span></li>
-<li>Prescribing details from the chapter's case: SGLT2 inhibitors lose glycemic effect below an eGFR of <strong>45 mL/min</strong>; once-daily metoprolol succinate has better heart-failure evidence than the tartrate; once-daily rivaroxaban carries more ischemic and bleeding events than apixaban. <span class="hams-cite">(Ham's p. 15.e11)</span></li>
-<li>Pharmacist-led interventions cut adverse drug reactions by <strong>35%</strong>, against <strong>21%</strong> for other interventions. Advise one pharmacy for all prescriptions. <span class="hams-cite">(Ham's p. 15.e11)</span></li>
+<li>Differs from Hazzard: Ham's cites the <strong>2023</strong> Screening Tool of Older Persons' Prescriptions (STOPP) and Screening Tool to Alert to Right Treatment (START) update (<strong>133</strong> STOPP and <strong>57</strong> START criteria), whereas Hazzard describes version <strong>2</strong> (<strong>2015</strong>, <strong>80</strong> STOPP criteria). <span class="hams-cite">(Ham's p. 15.e9)</span></li>
 </ul>
 </div>

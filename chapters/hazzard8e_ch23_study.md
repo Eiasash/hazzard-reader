@@ -6,89 +6,253 @@ Unhealthy substance use—spanning alcohol, tobacco, cannabis, illicit drugs, an
 
 ## Spectrum of unhealthy substance use and epidemiology
 
-**Definitions and alcohol limits.** Unhealthy substance use includes both **hazardous (at-risk) use**—exposure that raises the chance of medical harm—and **harmful use or substance use disorders (SUDs)** that have already produced physical or social consequences. A standard drink contains **14 g** (about **18 mL**) of pure ethanol: **355 mL** of beer, **148 mL** of table wine, or **44 mL** of distilled spirits *(Harrison 22e uses 10–12 g in round figures; standard 40% [80-proof] spirits apply, whereas Hazzard prints 86 proof)*. Older clinical benchmarks for healthy adults aged ≥65 years taking no interacting medicines advised **≤3 drinks/day** and **≤7 drinks/week**, later tightened to **≤2 drinks/day for men** and **≤1 drink/day for women** on drinking days; current dietary guidance advises simply consuming **less alcohol for better overall health** without fixed sex-specific daily targets (2025–2030 dietary guidelines, current practice). Complete abstinence remains advised when driving or operating machinery, taking interacting medications, living with contraindicating medical conditions, recovering from alcohol use disorder (AUD), or unable to control intake. Binge drinking is defined as **≥5 drinks** on one occasion for men or **≥4 drinks** for women. Because cannabis potency is rising and no safe threshold is defined in later life, **any cannabis use** can be considered at-risk in older adults.
+Unhealthy substance use spans **hazardous (at-risk) use**, harmful use, and substance use disorders (SUDs). Hazardous use increases the risk of medical harm. Harmful use and SUDs already cause physical or social consequences.
 
-**Late-life substance use patterns in adults aged ≥65 years.** Alcohol and tobacco are the two most common substances used in later life, while cannabis use and prescription psychotherapeutic misuse have risen among aging cohorts:
-- **Alcohol and tobacco:** Alcohol is the most frequently used substance among older adults (with AUD frequently underdiagnosed), and tobacco—mainly cigarettes—remains the second most common substance, with smoking prevalence declining far more slowly in older cohorts than in younger adults.
-- **Cannabis and illicit drugs:** Late-life cannabis use—including concurrent use among older drinkers—has increased markedly alongside rising potency and broader access. Non-cannabis illicit drug use (cocaine, methamphetamine, heroin, hallucinogens) is uncommon overall in the general older population but substantially more prevalent among justice-involved older adults, people experiencing homelessness, and older adults living with human immunodeficiency virus (HIV).
-- **Prescription psychotherapeutics and benzodiazepines:** Nonmedical prescription use (using without a prescription, in higher doses or longer than directed, or for unintended reasons) is led by prescription opioids. Older adults who misuse psychoactive drugs rely predominantly on **physician sources**, and late-life misuse is frequently **unintentional**—driven by overprescription, misdiagnosis (symptoms mistaken for depression or dementia), accidentally taking more than intended, mixing prescriptions with over-the-counter (OTC) drugs or supplements, and potentially inappropriate prescribing. Despite contraindications, **benzodiazepines** remain disproportionately prescribed to older adults, often for long-term use.
+A standard drink holds 14 g (about 18 mL) of pure ethanol. This equals 355 mL of beer, 148 mL of table wine, or 44 mL of distilled spirits. Cannabis potency is rising, and no safe geriatric limit exists. Any cannabis use therefore counts as at-risk in older adults.
 
-*<a href="?chapter=23#p317">p317</a>–<a href="?chapter=23#p319">p319</a>*
+Older benchmarks for healthy adults aged ≥65 taking no interacting drugs advised ≤3 drinks daily and ≤7 weekly. Later guidance tightened this to ≤2 drinks daily for men and ≤1 daily for women. Current dietary guidance simply recommends **less alcohol for better overall health** without fixed sex-specific daily targets.
+
+Complete abstinence remains advised whenever alcohol poses heightened risk. Counsel patients to avoid all alcohol in these situations:
+- Driving
+- Taking interacting medications
+- Living with contraindicating conditions
+- Recovering from alcohol use disorder (AUD)
+- Inability to control intake
+
+| Alcohol benchmark | Threshold |
+|---|---|
+| Standard drink (14 g ethanol) | 355 mL beer, 148 mL table wine, or 44 mL distilled spirits |
+| Prior older-adult limit | ≤2 drinks/day (men) or ≤1 drink/day (women); earlier ≤3/day, ≤7/week |
+| Current dietary guidance | Less alcohol overall; no fixed sex-specific daily targets |
+| Binge drinking | ≥5 drinks (men) or ≥4 drinks (women) on one occasion |
+
+### Epidemiology and prescription misuse
+Alcohol and tobacco (mainly cigarettes) are the two most common substances used in later life. **Alcohol use disorder (AUD)** is frequently underdiagnosed. Smoking prevalence also declines far more slowly in older cohorts than in younger adults.
+
+Late-life cannabis use has risen markedly alongside higher potency and broader access. Concurrent use of cannabis and alcohol has increased as well.
+
+Non-cannabis illicit drug use includes cocaine, methamphetamine, heroin, and hallucinogens. This pattern is uncommon in the general older population. However, prevalence is substantially higher among justice-involved older adults and people experiencing homelessness. Rates are also elevated in older adults living with **human immunodeficiency virus (HIV)**.
+
+### Nonmedical prescription use
+Nonmedical prescription use is led by prescription opioids. It means taking drugs without a prescription, at higher doses, longer than directed, or for unintended reasons. Older adults who misuse psychoactive drugs rely predominantly on **physician sources**, and misuse is frequently unintentional.
+
+Unintentional misuse often stems from clinical and prescribing pitfalls. Key drivers include the following:
+- Overprescription
+- Misdiagnosis of symptoms as depression or dementia
+- Accidental dosing errors
+- Mixing prescriptions with over-the-counter (OTC) products
+- Continued long-term benzodiazepine prescribing despite contraindications
+
+<p class="section-sources">Sources: <a href="?chapter=23#p317">Hazzard p. 317–319</a>; <a href="https://www.realfood.gov/documents/DGA.pdf">Dietary Guidelines for Americans, 2025–2030</a>.</p>
 
 ## Risk factors, age-related vulnerability, and clinical presentation
 
-**Demographic, social, and health-related drivers.** Unhealthy alcohol use is more frequent at ages **65–74** than ≥75, in **men** (though unhealthy drinking has risen sharply among older women), and among people who are **single, divorced, or separated** (especially men), affluent, or socially active in retirement communities. Male sex also associates with tobacco and cannabis use, whereas **female sex** is consistently linked to prescription benzodiazepine misuse. Major late-life transitions—bereavement, living-arrangement changes, declining health or function, caregiving stress, involuntary retirement, and preretirement workplace stress—raise risk alongside chronic pain (the overwhelming motive for prescription opioid misuse), insomnia, anxiety, depression, cognitive impairment, prior SUD history, avoidance coping, loneliness, and boredom. Observational studies often suggest older drinkers have fewer comorbidities than nondrinkers because ill older adults reduce or stop drinking—the **"sick quitter" selection bias**—whereas older adults who continue non-alcohol substances (tobacco, opioids, cannabis, methamphetamine) generally carry *more* physical and psychiatric comorbidities.
+Unhealthy alcohol use is more common at ages 65–74 than ≥75. It is more frequent in men, though rates are rising sharply in older women. Risk is also higher among single, divorced, separated, or affluent adults.
 
-**Physiologic aging and how substance harm presents.** Even modest exposures can destabilize an older patient because aging alters both pharmacokinetics and neurobiology. Decreased lean body mass and **decreased total body water** produce **higher blood alcohol concentrations** per drink, while **increased total body fat** prolongs the half-life and sedation of lipophilic agents such as **benzodiazepines** (especially long-acting drugs like diazepam) and **Δ9-tetrahydrocannabinol (Δ9-THC)** (Harrison 22e). Diminished hepatic and renal clearance, cerebral white-matter loss, increased blood-brain barrier (BBB) permeability, and altered dopaminergic, glutaminergic, and serotoninergic signaling combine to produce **greater impairment, lower tolerance, and reduced awareness of impairment**, presenting clinically as confusion or delirium, falls, fractures, intoxicated driving, injuries, functional decline, emergency department (ED) visits, hospitalizations, and nursing home placement.
+Sex patterns differ across other substances. Male sex associates with tobacco and cannabis use. In contrast, female sex links consistently to prescription benzodiazepine misuse.
 
-**Comorbidity exacerbation, drug interactions, and benzodiazepine deprescribing priority.** Geriatric harm data are strongest for **alcohol** and **sedating medications (opioids, benzodiazepines)**, whereas cannabis and other-drug evidence derives largely from younger adults. Substances worsen chronic disease (alcohol aggravates **gout**; tobacco worsens **chronic obstructive pulmonary disease [COPD]**; alcohol and stimulants worsen **insomnia**; **benzodiazepines and cannabis** worsen **memory impairment**) and interact with high-risk classes—antihypertensives, antiplatelets, anticoagulants (e.g., warfarin), central nervous system (CNS) depressants, nonsteroidal anti-inflammatory drugs (NSAIDs), and serotonin reuptake inhibitors. Classic interactions include **alcohol + niacin** (flushing/itching), **alcohol + nitrates** (hypotension), **opioids + sedatives** (excessive sedation/respiratory depression), **alcohol + benzodiazepines** (magnified injury and cognitive impairment), and **smoking + cytochrome P450 (CYP450) substrates** such as warfarin (altered clearance when hospitalized or quitting, Harrison 22e). Multiple prescribers without reconciliation, borrowing household drugs, and stockpiling further compound risk.
+Late-life transitions and comorbidities further increase vulnerability. Chronic pain is the primary driver of prescription opioid misuse. Additional risk factors include:
+- Bereavement and living-arrangement changes
+- Caregiving stress, involuntary retirement, and declining function
+- Insomnia and mood disorders
+- Prior substance use disorder (SUD)
+- Loneliness and boredom
 
-When reviewing psychoactive polypharmacy, apply the **2023 American Geriatrics Society (AGS) Beers Criteria (current practice)**: all benzodiazepines (including long-acting clonazepam) are on the general avoid list for older adults—**even when cognition is intact**—because of delirium, cognitive impairment, fall, fracture, and crash risks (exceptions: seizure disorders, rapid eye movement [REM] sleep behavior disorder, benzodiazepine or ethanol withdrawal, severe generalized anxiety disorder, and periprocedural anesthesia). In an alert older adult taking venlafaxine, mirtazapine, quetiapine, and regularly scheduled clonazepam, **scheduled clonazepam** is the top priority to taper or discontinue (venlafaxine, quetiapine, and clonazepam also constitute ≥3 CNS-active drugs, an avoid combination for falls and fractures, while quetiapine carries an exception as adjunctive major-depression therapy when cognition is preserved). Under the **2025 American Society of Addiction Medicine (ASAM) / Joint Clinical Practice Guideline (current practice)**, clinicians should taper benzodiazepines in most adults aged ≥65 years unless compelling indications exist, using shared decision-making and adjunctive psychosocial support (e.g., cognitive-behavioral therapy for insomnia): **never discontinue abruptly** once physical dependence is likely (dependence develops within weeks and is distinct from SUD)—typically reduce by **5%–10% every 2–4 weeks** (generally **≤25% every 2 weeks**), reserving inpatient or medically managed care for high risk of severe withdrawal.
+Observational studies often report fewer comorbidities in older drinkers. This reflects the **"sick quitter" selection bias**, because ill adults reduce or stop drinking. By contrast, older adults who continue tobacco, opioids, cannabis, or methamphetamine generally carry more physical and psychiatric comorbidities.
 
-*<a href="?chapter=23#p319">p319</a>–<a href="?chapter=23#p321">p321</a> · <a href="?chapter=11#p169">Ch 11 p169</a> · Tested: [June 2026 Q10](?chapter=bank&q=mcq-a542a3a627e208dabd1e6265)*
+### Age-related vulnerability
+Even modest exposures can destabilize an older adult because aging alters pharmacokinetics and neurobiology. Decreased lean mass and **decreased total body water** raise blood alcohol concentrations per drink. Meanwhile, increased body fat prolongs sedation from lipophilic agents like diazepam and Δ9-tetrahydrocannabinol (Δ9-THC).
+
+Multiple central and clearance changes further increase sensitivity and lower tolerance. Patients also have reduced awareness of impairment. Key physiologic drivers include:
+- Reduced hepatic and renal drug clearance
+- White-matter loss and increased blood-brain barrier (BBB) permeability
+- Altered dopaminergic, glutaminergic, and serotoninergic signaling
+
+### Clinical presentation and drug interactions
+Because impairment goes unrecognized, substance harm often presents atypically in later life. Common clinical presentations include:
+- Delirium and functional decline
+- Falls, fractures, and motor vehicle crashes
+- Emergency department (ED) visits, hospitalizations, and nursing home placement
+
+Geriatric harm evidence is strongest for alcohol and **sedating medications**, specifically opioids and benzodiazepines. Data for cannabis and other drugs come mainly from younger adults. Alcohol worsens gout and insomnia, while tobacco worsens chronic obstructive pulmonary disease (COPD). Benzodiazepines and cannabis worsen memory impairment.
+
+Co-prescribing multiplies adverse events, compounded by multiple prescribers, borrowing, and stockpiling. High-risk concurrent medication classes include:
+- Antihypertensives
+- Antiplatelets, anticoagulants, and nonsteroidal anti-inflammatory drugs (NSAIDs)
+- Central nervous system (CNS) depressants
+- Serotonin reuptake inhibitors
+
+| Substance–drug combination | Clinical effect |
+|---|---|
+| Alcohol + niacin | Flushing and itching |
+| Alcohol + nitrates | Hypotension |
+| Opioids + sedatives | Excessive sedation and respiratory depression |
+| Alcohol + benzodiazepines | Magnified injury and cognitive impairment |
+| Smoking + cytochrome P450 (CYP450) substrates (e.g., warfarin) | Altered drug clearance during hospitalization or cessation |
+
+### Benzodiazepines and physical dependence
+Under the 2023 American Geriatrics Society (AGS) Beers Criteria, avoid all benzodiazepines **even when cognition is intact**. This rule includes clonazepam because benzodiazepines increase delirium, cognitive impairment, falls, fractures, and crashes. Acceptable exceptions include:
+- Seizure disorders
+- Rapid eye movement (REM) sleep behavior disorder
+- Benzodiazepine or ethanol withdrawal
+- Severe generalized anxiety disorder
+- Periprocedural anesthesia
+
+Consider an alert older adult taking venlafaxine, mirtazapine, quetiapine, and scheduled clonazepam. Here, clonazepam is the top deprescribing priority. Venlafaxine, quetiapine, and clonazepam also represent ≥3 CNS-active drugs, an avoid combination for falls and fractures. However, quetiapine carries an exception as adjunctive major-depression therapy when cognition is preserved.
+
+Physical dependence develops within weeks of regular benzodiazepine use and is distinct from SUD. Reserve inpatient or medically managed care for patients at high risk of severe withdrawal.
+
+> Current practice (not the book): With physical dependence, the 2025 American Society of Addiction Medicine (ASAM) guideline advises against abrupt benzodiazepine cessation. Taper by 5%–10% every 2–4 weeks (≤25% every 2 weeks) with psychosocial support.
+
+<p class="section-sources">Sources: <a href="?chapter=23#p319">Hazzard p. 319–321</a>; <a href="?chapter=11#p169">Hazzard Ch. 11 p. 169</a>; Harrison 22e; AGS Beers Criteria (2023); <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12463801/">Brunner et al., J Gen Intern Med 2025</a>.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a542a3a627e208dabd1e6265">Asked 1x · 2026</a></p>
 
 ## Nonstigmatizing communication, screening, and diagnosis
 
-**Communication and generational stigma.** Older adults born before or during World War II often view substance use as a moral failure and require heightened sensitivity, whereas Baby Boomers (1946–1964) hold more permissive attitudes and may engage more readily in screening. Avoid stigmatizing labels ("abuse/abuser," "user," "addict," "junkie," "clean vs dirty") and frame SUD as a **chronic, relapsing brain disease** with a strong genetic component—discussed like diabetes or cardiovascular disease to preserve health, function, and independence.
+Older adults born before or during World War II often view substance use as moral failure. Approach this cohort with heightened sensitivity. By contrast, Baby Boomers (1946–1964) hold more permissive attitudes and may engage more readily in screening.
 
-**Routine screening and instrument selection.** Preventive care guidelines (USPSTF) recommend screening all adults aged ≥18 years for unhealthy alcohol use (Grade B, 2018), unhealthy drug use by questionnaire when care/referral exists (Grade B, 2020), and tobacco use (Grade A, 2021). Older adults are under-screened because of visit time limits, competing comorbidities, stigma, misattribution of weight loss, depression, insomnia, or cognitive decline to normal aging, and adult cutoffs set too high for older physiology. Normalize questions within routine health review (self-administered tools can reduce discomfort) and match the screen to the clinical question:
-- **Alcohol Use Disorders Identification Test (AUDIT; World Health Organization [WHO], 10 items, scored 0–40 over the past year):** Conventional potential AUD threshold is **`≥8`** (Harrison 22e), while a lower cutoff of **`≥5`** better detects unhealthy drinking in older adults. Its 3-item consumption short form (**AUDIT-C**, scored 0–12) uses **`≥3`** in Hazzard *(clinical practice often uses sex-specific thresholds of **`≥4` in men** and **`≥3` in women**)*.
-- **Michigan Alcohol Screening Test–Geriatric Version (MAST-G):** First screen tailored to older adults (**24 yes/no items** reflecting late-life stressors), positive at **`≥5`** (sensitivity **95%**, specificity **78%**); its 10-item **Short MAST-G (SMAST-G)** is positive at **`≥2`**.
-- **Comorbidity Alcohol Risk Evaluation Tool (CARET):** Geriatric algorithm integrating alcohol quantity with alcohol-worsened conditions (liver disease, gout, hypertension, stomach pain, memory issues), interacting medications (pain/sedating agents), and risky behaviors (drinking and driving) *(Hazzard prints "sensitivity of 91% and sensitivity of 68%" [sic]; the second figure refers to specificity, and Moore et al., 2002 validated the predecessor short Alcohol-Related Problems Survey [shARPS] at 91% sensitivity and 66% specificity)*.
-- **CAGE (4 items, 0–4) and CAGE-AID:** Suggested threshold **`≥1`** in older adults and women (sensitivity **86%**, specificity **78%** for lifetime AUD), but **misses binge drinking** and **cannot distinguish lifetime from current use**; CAGE-AID adds drug use (not validated in older adults).
-- **Multi-substance tools (not specifically validated in older adults):** **National Institute on Drug Abuse (NIDA) Quick Screen V1.0** (past-year alcohol, tobacco, nonmedical prescription, and illicit drugs), **Tobacco, Alcohol, Prescription Medication, and Other Substance Use (TAPS)** tool (4-item screen plus substance-specific risk level, face-to-face or tablet; validated in adult primary care), and **WHO Alcohol, Smoking, and Substance Involvement Screening Test (ASSIST)** (8-item interview).
+Avoid stigmatizing labels such as "abuse," "addict," "junkie," or "clean versus dirty." Instead, frame substance use disorder (SUD) as a **chronic, relapsing brain disease** with a strong genetic component. Compare it to diabetes or cardiovascular disease, and focus on preserving health and independence.
 
-**Comprehensive assessment and DSM-5 diagnosis.** A positive screen triggers assessment—it does not diagnose SUD. Evaluate use circumstances (when, with whom, why), medical and psychiatric comorbidities, complete medication reconciliation, self-treated symptoms (pain, insomnia, anxiety, depression, loneliness), social supports, and functional status, paired with a **physical exam including cognitive and fall-risk assessments**. Under the *Diagnostic and Statistical Manual of Mental Disorders*, 5th Edition (DSM-5; unchanged in DSM-5-TR and Harrison 22e), SUD requires **≥2 of 11 criteria within 12 months**—graded **mild (2–3)**, **moderate (4–5)**, and **severe (≥6)**—spanning impaired control (larger amounts/longer than intended, unsuccessful cut-down efforts, excessive time spent, craving), social impairment (role failure, interpersonal problems, activities given up), risky use (physically hazardous use, continued use despite harm), and pharmacologic adaptation (tolerance, withdrawal). DSM-5 criteria frequently **underdiagnose older adults** because physiologic sensitivity produces **lowered rather than increased tolerance**, retirement removes workplace clues (late-life roles more often involve caregiving for a spouse or grandchild), cognitive impairment or aging misattribution obscures links to use, withdrawal can be subtle and protracted, and appropriately prescribed benzodiazepines or opioids can cause physical dependence without SUD. Older adults meeting only **1 criterion ("diagnostic orphans")** are subthreshold yet still warrant intervention for unhealthy use.
+Older adults are frequently under-screened, and standard adult cutoffs are set too high for older physiology. Normalize screening within routine health reviews, using self-administered tools when helpful. Match the screening instrument to the clinical question.
 
-*<a href="?chapter=23#p318">p318</a>, <a href="?chapter=23#p321">p321</a>–<a href="?chapter=23#p323">p323</a>*
+Clinicians often miss unhealthy substance use during routine visits. Common barriers to screening include:
+- Visit time limits and competing comorbidities
+- Stigma surrounding substance use
+- Misattribution of weight loss, depression, insomnia, or cognitive decline to normal aging
+
+| Screening tool | Older-adult threshold | Key performance and caveats |
+|---|---|---|
+| Alcohol Use Disorders Identification Test (AUDIT; World Health Organization [WHO], 10 items, 0–40) | ≥5 unhealthy drinking (≥8 adult AUD) | Past-year screen; 3-item AUDIT-Consumption (AUDIT-C, 0–12) uses ≥3 |
+| Michigan Alcohol Screening Test–Geriatric Version (MAST-G; 24 yes/no items) | ≥5 (Short MAST-G [SMAST-G] ≥2) | Tailored to late-life stressors; 95% sensitivity, 78% specificity |
+| Comorbidity Alcohol Risk Evaluation Tool (CARET) | Algorithm-based risk | Integrates quantity, alcohol-worsened conditions, interacting drugs, and driving risk; 91% sensitivity, 68% specificity |
+| CAGE (4 items, 0–4) and CAGE Adapted to Include Drugs (CAGE-AID) | ≥1 in older adults and women | 86% sensitivity, 78% specificity for lifetime AUD; misses binge use and cannot distinguish current from past use; CAGE-AID unvalidated in older adults |
+| Multi-substance tools (NIDA Quick Screen V1.0, TAPS, WHO ASSIST) | Any positive screen | Not specifically validated in older adults; cover past-year alcohol, tobacco, prescription misuse, and illicit drugs |
+
+### Screening follow-up and assessment
+The National Institute on Drug Abuse (NIDA) Quick Screen V1.0 screens four past-year categories. These include alcohol, tobacco, nonmedical prescriptions, and illicit drugs.
+
+The **Tobacco, Alcohol, Prescription Medication, and Other Substance Use (TAPS)** tool pairs a 4-item screen with substance-specific risk levels. Clinicians administer it by interview or tablet. The WHO Alcohol, Smoking, and Substance Involvement Screening Test (ASSIST) is an 8-item interview.
+
+A positive screen triggers comprehensive evaluation rather than diagnosing SUD. Perform a physical exam that includes **cognitive and fall-risk assessments**. Evaluate the following domains:
+- Use context: when, with whom, and why
+- Medical and psychiatric comorbidities
+- Complete medication reconciliation
+- Self-treated symptoms: pain, insomnia, anxiety, depression, and loneliness
+- Social supports and functional status
+
+### DSM-5 diagnosis and geriatric caveats
+Under the *Diagnostic and Statistical Manual of Mental Disorders*, 5th Edition (DSM-5), SUD requires ≥2 of 11 criteria. These 12-month rules remain unchanged in DSM-5-TR. Severity is mild (2–3), moderate (4–5), or severe (≥6). Older adults meeting 1 criterion (**"diagnostic orphans"**) are subthreshold yet still warrant intervention.
+
+The 11 DSM-5 criteria cover behavior, function, risk, and physiology. They span four domains:
+- Impaired control: excessive amounts or time, failed cut-down efforts, and craving
+- Social impairment: role failure, interpersonal problems, and abandoned activities
+- Risky use: hazardous situations and continued use despite harm
+- Pharmacologic adaptation: tolerance and withdrawal
+
+DSM-5 criteria frequently underdiagnose older adults. Physiologic sensitivity produces **lowered rather than increased tolerance**. Furthermore, retirement removes workplace clues, as late-life roles more often involve caregiving for a spouse or grandchild.
+
+Several clinical pitfalls further obscure the diagnosis. Clinicians must watch for these limitations:
+- Cognitive impairment or misattribution to aging hides substance links
+- Withdrawal can be subtle and protracted
+- Appropriately prescribed benzodiazepines or opioids cause physical dependence without SUD
+
+<p class="section-sources">Sources: <a href="?chapter=23#p318">Hazzard p. 318</a>, <a href="?chapter=23#p321">p. 321–323</a>; Harrison 22e.</p>
 
 ## Psychosocial interventions, withdrawal care, and pharmacotherapy
 
-**SBIRT, counseling, and acute withdrawal safety.** **Screening, Brief Intervention, and Referral to Treatment (SBIRT)** matches treatment intensity to severity. **Brief interventions** (**15 minutes of brief advice** up to **four 1-hour sessions**) work best for unhealthy use *without* an SUD and are proven effective in older adults for alcohol and prescription misuse; **brief advice** shares screening results nonjudgmentally, links use to chronic illness and function, and offers clear medical recommendations. **Motivational interviewing (MI)** explores ambivalence via shared decision-making, though it can be harder in later life when substances are viewed as **"one last pleasure"** or low self-efficacy frames aging harms as unmodifiable. **Cognitive-behavioral therapy (CBT)** builds coping skills and is adapted for older adults by **encouraging note-taking, slowing session pace, and summarizing and repeating key points**; **problem-solving therapy (PST)** defines the problem, selects a feasible solution, and tracks adjustments over time. Refer suspected SUD to specialty programs—especially **age-tailored services**—and 12-step mutual-help groups (**Alcoholics Anonymous [AA]** and **Narcotics Anonymous [NA]**), maintaining warm handoffs and primary-care continuity. Because complication risk is elevated, older adults undergoing **acute alcohol or benzodiazepine withdrawal/detoxification require inpatient or closely monitored specialty care** *(Harrison 22e: alcohol withdrawal begins 5–10 hours after cessation, peaks on days 2–3, and carries ~2% seizure and ~1% delirium tremens risk; benzodiazepines and oral thiamine 50–100 mg/day are mainstays, whereas antipsychotics are avoided because they lower seizure threshold)*.
+### Psychosocial interventions
+**Screening, Brief Intervention, and Referral to Treatment (SBIRT)** matches intervention intensity to severity. Brief interventions range from 15 minutes of advice up to four 1-hour sessions. They work best for nondependent unhealthy use and reduce older-adult alcohol and prescription misuse. Brief advice shares results nonjudgmentally, links substance use to disease and function, and offers clear goals.
 
-**Pharmacotherapy for alcohol use disorder (AUD).** Evidence-based medications for SUDs are severely underutilized in older adults; geriatricians should be comfortable initiating and maintaining them while recognizing that **none of the approved medications for AUD, opioid use disorder (OUD), or tobacco have been studied in long-term randomized controlled trials (RCTs) specifically in older adults**:
-- **Naltrexone** (**50–100 mg** orally daily [standard **50 mg/day**] or **380 mg** deep gluteal intramuscular [IM] monthly): Opioid receptor antagonist reducing alcohol reward and craving; **only AUD drug tested in short-term older-adult RCTs**, first-line for many, safe with HIV regimens, and (orally) can be started while still drinking *(FDA Vivitrol IM label advises not actively drinking at initial injection)*. **Contraindicated with current opioids** (**≥7–10 opioid-free days**, or up to **14 days** from methadone/buprenorphine, to avoid severe precipitated withdrawal); avoid in **acute hepatitis, liver failure, or decompensated cirrhosis** (Harrison 22e: most clinicians refrain if liver enzymes exceed 3× the upper limit of normal [ULN]). Side effects: nausea, vomiting, headache, fatigue, somnolence, injection-site reactions.
-- **Acamprosate** (**666 mg** orally three times daily [TID]): Modulates glutamate-mediated neuronal hyperexcitability to ease protracted withdrawal (sleep, mood) and craving; most effective **after initial abstinence**; **safe in alcohol-related liver disease and in patients requiring opioid analgesia**; combinable with naltrexone, though TID dosing challenges adherence. **Renal dosing (FDA label, 2026):** creatinine clearance (CrCl) **`>50 mL/min`** → **666 mg TID**; **`>30–50 mL/min`** → **333 mg TID**; **`≤30 mL/min`** → **contraindicated** *(Hazzard Table 23-4 prints `30–50` and avoid `<30 mL/min`, omitting exact `30 mL/min` from the contraindicated range)*. Side effects: diarrhea, nausea, vomiting, myalgia, rash, dizziness.
-- **Disulfiram** (**250 mg** orally daily; range **125–500 mg**): Inhibits aldehyde dehydrogenase, triggering an acute acetaldehyde reaction with alcohol (flushing, tachycardia, nausea, chest pain, dizziness, blood pressure shifts); requires **≥12 hours** of abstinence (reactions can occur up to **14 days** after stopping) and full informed consent (**never covertly or during intoxication**); avoid in hepatic or cardiovascular disease; **generally not recommended in older adults**.
+Motivational interviewing (MI) explores ambivalence through shared decision-making. It can be harder when substances feel like "one last pleasure" or aging harms seem unmodifiable. Cognitive-behavioral therapy (CBT) builds coping skills. Adapt CBT for older adults by **encouraging note-taking, slowing session pace, and summarizing key points**.
 
-**Pharmacotherapy for opioid use disorder (OUD) and overdose reversal.** **Medications for opioid use disorder (MOUD)** decrease opioid use and **reduce all-cause mortality** and are **first-line treatment for OUD** over psychosocial therapy alone (combining MOUD with counseling and mutual help further improves outcomes):
-- **Methadone:** Full, long-acting μ-opioid agonist dispensed for outpatient OUD through licensed opioid treatment programs (OTPs); may offer slightly higher treatment retention than buprenorphine, but carries greater **respiratory depression/overdose risk**, **QTc prolongation**, **CYP450 interactions**, sedation, constipation, weight gain, edema, amenorrhea, decreased bone density, and reduced libido.
-- **Buprenorphine–naloxone:** Partial μ-opioid agonist co-formulated 4:1 with naloxone specifically to **deter parenteral injection misuse** (induce sublingually only once objective opioid withdrawal begins: example regimen **4 mg/1 mg**, up to **8 mg/2 mg** on day 1; typical maintenance **16–24 mg/day** buprenorphine [labeled range **4/1–24/6 mg/day**]). Often the **safer choice for older adults initiating MOUD** because its **partial-agonist ceiling limits respiratory depression** (though overdose still occurs with concurrent benzodiazepines or other sedatives), it carries **lower arrhythmia/QTc risk** than methadone, and it needs **no dose adjustment in renal impairment or dialysis** (monitor liver enzymes). *(FDA Suboxone label corrects Table 23-4: buprenorphine–naloxone is approved strictly for OUD, NOT pain—only single-ingredient buprenorphine formulations carry pain indications—and is **not recommended in severe hepatic impairment** due to disproportionate naloxone accumulation.)*
-- **Extended-release naltrexone** (**380 mg** deep gluteal IM monthly): Full opioid antagonist blocking opioid euphoria without physiologic dependence or withdrawal when stopped; requires **≥7–10 opioid-free days** (up to 14 days from long-acting opioids), suits co-occurring AUD + OUD, is contraindicated when prescribed opioids are required for pain, and lowers tolerance—raising fatal overdose vulnerability if stopped and opioids are resumed *(Hazzard Table 23-4's OUD row contains a copy-paste slip printing "alcohol use" instead of opioid use)*.
-- **Opioid overdose reversal (naloxone):** Does not treat OUD, but **low-dose naloxone safely reverses potentially fatal opioid overdose** alongside ventilatory support (monitor for renarcotization because naloxone wears off faster than most opioids; Harrison 22e also notes **intranasal nalmefene** as a longer-acting reversal option). Provide intranasal naloxone and overdose education to patients and **friends, family members, or caregivers** whenever risk is elevated—including opioid doses **`≥50 morphine milligram equivalents (MME)/day`**, **concurrent benzodiazepines**, **COPD, obstructive sleep apnea (OSA), other SUDs, or mental health disorders** *(current practice: CDC 2022 Opioid Guideline Recommendation 8)*.
+Problem-solving therapy (PST) defines one problem, selects a feasible solution, and tracks adjustments. Suspected SUD warrants warm handoffs to age-tailored specialty care. Refer patients to 12-step groups such as Alcoholics Anonymous (AA) and Narcotics Anonymous (NA).
 
-**Tobacco use disorder.** Offer all smokers without contraindications at least one of **7 approved therapies**—5 nicotine replacement therapies (NRTs: patch, gum, lozenge, nasal spray, oral inhaler), bupropion SR, and varenicline—paired with behavioral counseling (USPSTF 2021 Grade A; insufficient evidence for e-cigarettes as cessation therapy). In adult populations, **varenicline** is more efficacious than other single agents, **varenicline combined with NRT** is the most effective regimen, **dual NRT** (long-acting patch + short-acting gum/lozenge) beats single NRT, and **starting varenicline 1–2 weeks before the quit date** (**0.5 mg** daily days 1–3, **0.5 mg** twice daily days 4–7, then **1 mg** twice daily for 12 weeks; FDA label/Harrison 22e) increases quit rates.
+### Acute withdrawal care
+Older adults in **acute alcohol or benzodiazepine withdrawal** require inpatient or closely monitored specialty care. Their risk of medical complications is high.
 
-*<a href="?chapter=23#p323">p323</a>–<a href="?chapter=23#p326">p326</a>*
+Alcohol withdrawal starts 5–10 hours after cessation and peaks on days 2–3. It carries about 2% seizure risk and 1% delirium tremens risk. Benzodiazepines and oral thiamine (50–100 mg/day) are mainstays. Avoid antipsychotics because they lower the seizure threshold.
+
+### Medications for alcohol and opioid use disorders
+Evidence-based medications are severely underutilized in older adults. Approved drugs exist for AUD, opioid use disorder (OUD), and tobacco. However, none have long-term randomized controlled trials (RCTs) exclusively in older adults.
+
+| AUD medication | Dose | Key profile and contraindications |
+|---|---|---|
+| Naltrexone | 50–100 mg orally daily (standard 50 mg) or 380 mg deep gluteal intramuscular (IM) monthly | Only AUD drug tested in short-term older-adult RCTs; oral form can start while drinking; safe with HIV therapy. Requires ≥7–10 opioid-free days (up to 14 from methadone or buprenorphine); avoid in acute hepatitis, liver failure, or liver enzymes >3× upper limit of normal (ULN). Side effects: nausea, headache, fatigue, somnolence, injection-site reactions. |
+| Acamprosate | 666 mg orally three times daily (333 mg three times daily if creatinine clearance [CrCl] 30–50 mL/min) | Eases protracted withdrawal and craving after initial abstinence; safe in liver disease and with opioids; combinable with naltrexone. Avoid if CrCl <30 mL/min; three-times-daily dosing challenges adherence. Side effects: diarrhea, nausea, myalgia, rash, dizziness. |
+| Disulfiram | 250 mg orally daily (range 125–500 mg) | Inhibits aldehyde dehydrogenase, causing flushing, tachycardia, nausea, and blood pressure shifts with alcohol. Requires ≥12 hours abstinence (reactions occur up to 14 days post-stop) and full consent; avoid in liver or cardiovascular disease; generally avoid in older adults. |
+
+**Medications for opioid use disorder (MOUD)** decrease opioid use and reduce all-cause mortality. They are first-line therapy over counseling alone. Combining MOUD with psychosocial support further improves outcomes.
+
+| MOUD option | Regimen and route | Geriatric advantages and risks |
+|---|---|---|
+| Methadone | Full, long-acting μ-opioid agonist via licensed opioid treatment programs (OTPs) | Slight retention advantage over buprenorphine, but higher overdose/respiratory depression risk, QTc prolongation, and CYP450 interactions. Causes sedation, constipation, weight gain, edema, amenorrhea, reduced libido, and lower bone density. |
+| Buprenorphine–naloxone (4:1) | Sublingual after objective withdrawal begins: 4/1 mg up to 8/2 mg day 1; maintenance 16–24 mg/day buprenorphine (range 4/1–24/6 mg/day) | Safer initial option in older adults: partial-agonist ceiling limits respiratory depression (risk persists with sedatives), lower QTc risk, and no renal dose adjustment. Naloxone deters injection misuse; used for OUD (not pain); avoid in severe hepatic impairment. |
+| Extended-release naltrexone | 380 mg deep gluteal IM monthly | Full antagonist requiring ≥7–10 opioid-free days (up to 14 from long-acting opioids); suits co-occurring AUD + OUD; contraindicated when opioids are needed for pain. Lowered tolerance raises fatal overdose risk if stopped and opioids are resumed. |
+
+> Current practice (not the book): In Israel, Ministry of Health-supervised addiction centers treat opioid use disorder. They combine long-term medication with medical follow-up and psychosocial care.
+
+### Opioid overdose reversal and smoking cessation
+Low-dose naloxone does not treat OUD, but it safely reverses fatal opioid overdose alongside ventilatory support. Monitor patients for **renarcotization** because naloxone wears off faster than most opioids. Intranasal nalmefene is a longer-acting reversal option.
+
+Provide naloxone and overdose education to patients, families, and caregivers when overdose risk is elevated. High-risk situations include:
+- Concurrent benzodiazepine use
+- Chronic obstructive pulmonary disease (COPD) or obstructive sleep apnea (OSA)
+- Other substance use disorders
+- Co-occurring mental health disorders
+
+> Current practice (not the book): In Israel, Nyxoid is a prescription naloxone nasal spray for suspected opioid overdose. Giving naloxone does not replace calling for emergency medical help.
+
+Offer all smokers without contraindications behavioral counseling plus one of **7 approved therapies**. E-cigarettes lack sufficient evidence as cessation therapy. The approved pharmacotherapies include:
+- Five nicotine replacement therapies (NRTs): patch, gum, lozenge, nasal spray, and inhaler
+- Sustained-release (SR) bupropion
+- Varenicline
+
+Varenicline is the most effective single cessation agent. Varenicline plus NRT is the most effective regimen overall. Dual NRT (patch plus gum or lozenge) beats single NRT.
+
+Starting varenicline 1–2 weeks before the quit date increases quit rates. Give 0.5 mg daily on days 1–3, then 0.5 mg twice daily on days 4–7. Continue with 1 mg twice daily for 12 weeks.
+
+<p class="section-sources">Sources: <a href="?chapter=23#p323">Hazzard p. 323–326</a>; Harrison 22e; <a href="https://me.health.gov.il/mental-health/therapy-rehabilitation/public-care/addiction-treatment/substitution-centers/">Israel Ministry of Health (Substitution Centers)</a>; <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_19_702105524.pdf">Israel Ministry of Health (Nyxoid label)</a>.</p>
 
 ## Follow-up and long-term outcomes
 
-Older adults engage well in specialized SUD care and often achieve outcomes equal to or better than younger adults, particularly in **age-tailored programs**. Maintain regular check-ins after any brief intervention, pharmacotherapy start, or specialty referral: stay supportive and available for patients not yet ready to change, reinforce progress in those reducing or stopping use, and respond nonjudgmentally to **return to use**—an expected part of chronic behavioral disorders just like exacerbations of congestive heart failure (CHF) or diabetes—by adjusting treatment and re-engaging the patient in care.
+Older adults engage well in specialized SUD care. They often achieve outcomes equal to or better than younger adults, particularly in **age-tailored programs**. Maintain regular check-ins after any brief intervention, pharmacotherapy start, or specialty referral.
 
-*<a href="?chapter=23#p321">p321</a>, <a href="?chapter=23#p324">p324</a>, <a href="?chapter=23#p326">p326</a>*
+Stay supportive for patients not yet ready to change. Reinforce progress in those reducing or stopping use. Return to use is expected, akin to exacerbations of congestive heart failure (CHF) or diabetes. Respond nonjudgmentally by adjusting treatment and re-engaging the patient in care.
+
+<p class="section-sources">Sources: <a href="?chapter=23#p321">Hazzard p. 321</a>, <a href="?chapter=23#p324">p. 324</a>, <a href="?chapter=23#p326">p. 326</a>.</p>
+
+## Book quirks
+
+- Standard drink spirits are 40% ethanol (80-proof) in a 44 mL serving, whereas Hazzard prints 86 proof (p. 317).
+- For CARET, Hazzard prints "sensitivity of 91% and sensitivity of 68%" [sic], where the second figure refers to specificity (p. 322–323).
+- Table 23-4 lists pain under buprenorphine–naloxone and omits its precaution in severe hepatic impairment, whereas only single-ingredient buprenorphine is indicated for pain (p. 325).
+- In Table 23-4's opioid use disorder row for extended-release naltrexone, Hazzard prints "alcohol use" instead of "opioid use" (p. 325).
+- Table 23-4 advises acamprosate 333 mg three times daily for creatinine clearance 30–50 mL/min and avoiding it below 30 mL/min, leaving an exact value of 30 mL/min ambiguous (p. 325).
 
 ## Key numbers
 
-**Alcohol limits, prevalence, and DSM-5 criteria**
-- **Standard drink:** **14 g** (~**18 mL**) pure ethanol = **355 mL** beer, **148 mL** table wine, or **44 mL** distilled spirits (<a href="?chapter=23#p317">p317</a>).
-- **Alcohol guidelines:** Prior older-adult limit **≤3/day, ≤7/week** → **≤2/day men, ≤1/day women** → **current practice:** consume less alcohol (no sex-specific daily targets); binge **≥5** men / **≥4** women (<a href="?chapter=23#p317">p317</a>).
-- **DSM-5 SUD:** **≥2 of 11** criteria in **12 months** (**2–3** mild, **4–5** moderate, **≥6** severe); **1** criterion = diagnostic orphan (<a href="?chapter=23#p318">p318</a>, <a href="?chapter=23#p322">p322</a>).
+### What the exam asked
+- **2026:** Avoid benzodiazepines (clonazepam) per Beers Criteria even with intact cognition; delirium, falls, fractures, crashes.
 
-**Screening cutoffs and psychometrics**
-- **AUDIT (10 items, 0–40):** **`≥8`** conventional AUD, **`≥5`** older-adult unhealthy use; **AUDIT-C (0–12):** **`≥3`** in Hazzard (**`≥4`** men / **`≥3`** women clinically) (<a href="?chapter=23#p322">p322</a>).
-- **MAST-G (24 items):** **`≥5`** (sens **95%**, spec **78%**); **SMAST-G (10 items):** **`≥2`** (<a href="?chapter=23#p322">p322</a>).
-- **CARET:** Hazzard prints sens **91%** / "sens" [*sic*] **68%** (Moore 2002 shARPS: **91%** / **66%**) (<a href="?chapter=23#p322">p322</a>–<a href="?chapter=23#p323">p323</a>).
-- **CAGE (4 items, 0–4):** **`≥1`** older adults/women (sens **86%**, spec **78%** for lifetime AUD) (<a href="?chapter=23#p323">p323</a>).
+| Number | What it means | Asked? |
+|---|---|---|
+| 14 g (18 mL) ethanol | 1 standard drink (355 mL beer, 148 mL wine, 44 mL spirits) | — |
+| ≥5 (men), ≥4 (women) | Binge drinking drinks per single occasion | — |
+| ≥2 of 11 criteria (12 mo) | DSM-5 SUD diagnosis (2–3 mild, 4–5 moderate, ≥6 severe) | — |
+| AUDIT ≥5 (AUDIT-C ≥3) | Older-adult unhealthy alcohol use (≥8 adult AUD) | — |
+| MAST-G ≥5 (Short ≥2) | Positive geriatric alcohol screen (95% sensitivity, 78% specificity) | — |
+| CAGE ≥1 | Positive screen in older adults/women (86% sensitivity; misses binge use) | — |
+| 50–100 mg/d | Oral thiamine in acute alcohol/benzodiazepine withdrawal (avoid antipsychotics) | — |
+| 5%–10% q2–4 wk | Chronic benzodiazepine taper rate (max 25% q2 wk; never abrupt) | — |
+| 50 mg/d (380 mg IM/mo) | Naltrexone (AUD/OUD); ≥7–10 opioid-free days (14 if methadone/buprenorphine) | — |
+| 666 mg TID | Acamprosate (AUD); halve to 333 mg TID if CrCl 30–50 mL/min | — |
+| CrCl <30 mL/min | Acamprosate contraindicated (safe in liver disease and with opioids) | — |
+| 250 mg/d (≥12 h abstinent) | Disulfiram (avoid in liver/heart disease and generally in older adults) | — |
+| 16–24 mg/d | Buprenorphine–naloxone (4:1) maintenance; start 4/1–8/2 mg in objective withdrawal | — |
+| 1 mg BID × 12 wk | Varenicline target (titrate 0.5 mg d1–7); start 1–2 wk pre-quit | — |
 
-**Interventions, pharmacotherapy, and overdose thresholds**
-- **Brief interventions:** **15 min** advice up to **four 1-h** sessions (<a href="?chapter=23#p323">p323</a>).
-- **Benzodiazepine taper (2025 ASAM):** **5%–10% every 2–4 weeks** (**≤25% every 2 weeks**).
-- **Naltrexone:** oral **50–100 mg/day** (standard **50 mg/day**) or **380 mg IM gluteal monthly**; **`≥7–10` opioid-free days** (up to **14 d** from methadone/buprenorphine) (<a href="?chapter=23#p324">p324</a>–<a href="?chapter=23#p326">p326</a>).
-- **Acamprosate (FDA label, 2026):** CrCl **`>50 mL/min`** → **666 mg TID**; **`>30–50 mL/min`** → **333 mg TID**; **`≤30 mL/min`** → **contraindicated** (Hazzard prints `30–50` / `<30`) (<a href="?chapter=23#p324">p324</a>–<a href="?chapter=23#p325">p325</a>).
-- **Disulfiram:** **250 mg/day** (range **125–500 mg**); **`≥12 h`** abstinent (reactions up to **14 d** post-stop) (<a href="?chapter=23#p324">p324</a>–<a href="?chapter=23#p325">p325</a>).
-- **Buprenorphine–naloxone (4:1):** day 1 **4/1 mg** up to **8/2 mg**; maintenance **16–24 mg/day** buprenorphine (labeled range **4/1–24/6 mg/day**) (<a href="?chapter=23#p325">p325</a>–<a href="?chapter=23#p326">p326</a>).
-- **Take-home naloxone:** **`≥50 MME/day`**, concurrent benzodiazepines, COPD, OSA, SUD, or psychiatric illness; **4 mg** intranasal naloxone (<a href="?chapter=23#p326">p326</a>).
-- **Tobacco cessation:** **7** approved drugs; varenicline starts **1–2 wk** pre-quit (**0.5 mg** daily d 1–3, **0.5 mg** BID d 4–7, **1 mg** BID × **12 wk**) (<a href="?chapter=23#p326">p326</a>).
+<p class="section-sources">Sources: <a href="?chapter=23#p317">Hazzard p. 317–326</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a542a3a627e208dabd1e6265">Asked 1x · 2026</a></p>
 
 ## Israeli context
 
@@ -100,35 +264,95 @@ Older adults engage well in specialized SUD care and often achieve outcomes equa
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-a542a3a627e208dabd1e6265"><span>June 2026 Q10</span> Prioritizing deprescribing of scheduled clonazepam over venlafaxine, mirtazapine, and quetiapine in an alert 90-year-old under Beers Criteria</a> <a class="study-source-link" href="?chapter=23#p319" aria-label="exam reference, p319">p319</a></p>
 
-<details class="study-self-check" data-check-key="23s:1"><summary>How much pure ethanol is in a standard drink, and how have drinking guidelines evolved?</summary><strong>14 g</strong> (~<strong>18 mL</strong>) of pure ethanol (355 mL beer, 148 mL wine, or 44 mL distilled spirits). Hazzard notes the prior NIAAA older-adult limit (≤3/day, ≤7/week) was replaced by the 2020–2025 Dietary Guidelines (≤2/day men, ≤1/day women); the <strong>2025–2030 Dietary Guidelines</strong> now advise consuming less alcohol without sex-specific daily targets and complete avoidance with interacting medicines, medical conditions, or AUD recovery (<a href="?chapter=23#p317">p317</a>).</details>
+<details class="study-self-check" data-check-key="23s:1"><summary>How much pure ethanol is in a standard drink, and how have drinking guidelines evolved?</summary>
 
-<details class="study-self-check" data-check-key="23s:2"><summary>Why do DSM-5 SUD criteria often underestimate substance problems in older adults?</summary>Age-related sensitivity produces <strong>lowered rather than increased tolerance</strong>, retirement and reduced social roles mask functional consequences, cognitive impairment or aging misattribution obscures links to use, withdrawal can be subtle/protracted, and many older adults are <strong>diagnostic orphans</strong> meeting only 1 criterion (<a href="?chapter=23#p318">p318</a>, <a href="?chapter=23#p322">p322</a>).</details>
+<strong>14 g (~18 mL) ethanol</strong>; limits shifted from ≤3/day (≤7/wk) to ≤2 men/≤1 woman, now advising less alcohol given comorbidities or interacting drugs. (<a href="?chapter=23#p317">p317</a>)
 
-<details class="study-self-check" data-check-key="23s:3"><summary>What forms of unintentional prescription misuse occur in older adults?</summary>Accidentally taking more than intended, mixing up medications (not knowing indications or combining prescriptions, OTC drugs, and dietary supplements), borrowing or stockpiling medications, and harm from overprescription, misdiagnosis, or potentially inappropriate prescribing (<a href="?chapter=23#p319">p319</a>, <a href="?chapter=23#p321">p321</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="23s:4"><summary>In an alert older adult taking venlafaxine, mirtazapine, quetiapine, and scheduled clonazepam, which drug is top priority to taper or stop?</summary><strong>Scheduled clonazepam</strong> (a long-acting benzodiazepine on the Beers avoid list for all older adults regardless of cognition, and part of a ≥3 CNS-active drug combination). Taper gradually (e.g., <strong>5%–10% every 2–4 weeks</strong>, ≤25% every 2 weeks per ASAM 2025) rather than stopping abruptly, recognizing that physical dependence does not equal SUD (<a href="?chapter=23#p318">p318</a>–<a href="?chapter=23#p321">p321</a>, <a href="?chapter=23#p324">p324</a>; <a href="?chapter=11#p169">Ch 11 p169</a>).</details>
+<details class="study-self-check" data-check-key="23s:2"><summary>Why do DSM-5 SUD criteria often underestimate substance problems in older adults?</summary>
 
-<details class="study-self-check" data-check-key="23s:5"><summary>How do age-related body composition changes and concurrent alcohol plus benzodiazepines raise harm?</summary>Decreased total body water produces <strong>higher blood alcohol levels</strong> while increased body fat prolongs <strong>fat-soluble benzodiazepines</strong>; combining alcohol and benzodiazepines further magnifies <strong>injury and cognitive impairment</strong> risks (<a href="?chapter=23#p320">p320</a>–<a href="?chapter=23#p321">p321</a>).</details>
+<strong>Lowered tolerance, masked role impairment, and subtle withdrawal</strong> obscure use; aging misattribution leaves many as diagnostic orphans meeting only 1 criterion. (<a href="?chapter=23#p318">p318</a>)
 
-<details class="study-self-check" data-check-key="23s:6"><summary>Which alcohol screens are suited to older adults, and what are their key cutoffs?</summary><strong>AUDIT</strong> (≥8 conventional AUD; <strong>≥5</strong> older-adult unhealthy drinking) or <strong>AUDIT-C</strong> (≥3 in Hazzard; ≥4 men / ≥3 women clinically), <strong>MAST-G</strong> (≥5/24; SMAST-G ≥2/10), and <strong>CARET</strong> (adds comorbidities, interacting medications, and risky behaviors) (<a href="?chapter=23#p322">p322</a>–<a href="?chapter=23#p323">p323</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="23s:7"><summary>What clinical steps follow a positive substance use screen?</summary>Evaluate <strong>DSM-5 SUD criteria</strong>, use circumstances (when, with whom, why), medical/psychiatric comorbidities, full medication reconciliation, self-treated symptoms (pain, insomnia, anxiety, depression, loneliness), social supports, functional status, and a <strong>physical exam with cognitive and fall-risk assessments</strong> (<a href="?chapter=23#p323">p323</a>).</details>
+<details class="study-self-check" data-check-key="23s:3"><summary>What forms of unintentional prescription misuse occur in older adults?</summary>
 
-<details class="study-self-check" data-check-key="23s:8"><summary>How do brief interventions and CBT adapt to older adults?</summary><strong>Brief interventions</strong> (15 min advice to four 1-h sessions) use nonjudgmental motivational interviewing to link harms to health/independence and address barriers like "one last pleasure" or low self-efficacy; <strong>CBT</strong> is adapted via <strong>note-taking, slower pace, and summarizing/repeating</strong> (<a href="?chapter=23#p323">p323</a>–<a href="?chapter=23#p324">p324</a>).</details>
+<strong>Accidental overdosing, drug mix-ups, borrowing, and stockpiling</strong> often reflect unclear indications, OTC/supplement combinations, overprescription, misdiagnosis, or inappropriate prescribing. (<a href="?chapter=23#p319">p319</a>)
 
-<details class="study-self-check" data-check-key="23s:9"><summary>Which acute withdrawal syndromes require inpatient or closely monitored specialty care in older adults?</summary><strong>Alcohol withdrawal</strong> and <strong>benzodiazepine withdrawal</strong>, because older adults carry heightened risks of severe complications (including seizures and delirium tremens) (<a href="?chapter=23#p324">p324</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="23s:10"><summary>Which AUD medication precipitates opioid withdrawal, and what opioid-free interval is required?</summary><strong>Naltrexone</strong> (an opioid receptor antagonist). Check all prescribed and illicit opioids first; patients must be opioid-free for at least <strong>7–10 days</strong> (up to <strong>14 days</strong> from methadone or buprenorphine), and it is avoided in acute hepatitis, liver failure, or decompensated cirrhosis (<a href="?chapter=23#p324">p324</a>–<a href="?chapter=23#p325">p325</a>).</details>
+<details class="study-self-check" data-check-key="23s:4"><summary>In an alert older adult taking venlafaxine, mirtazapine, quetiapine, and scheduled clonazepam, which drug is top priority to taper or stop?</summary>
 
-<details class="study-self-check" data-check-key="23s:11"><summary>What two formulations of naltrexone are used, and why is naltrexone often first-line for AUD in older adults?</summary>Daily oral dosing (<strong>50–100 mg/day</strong>; standard 50 mg/day) or <strong>380 mg</strong> deep gluteal IM injection monthly. It is the <strong>only AUD drug tested in short-term older-adult RCTs</strong>, is generally well tolerated, is safe with HIV medications, and (orally) can be started while still drinking (<a href="?chapter=23#p324">p324</a>–<a href="?chapter=23#p325">p325</a>).</details>
+<strong>Scheduled clonazepam</strong> (long-acting benzodiazepine, ≥3 CNS-active drugs); taper 5%–10% every 2–4 weeks (≤25% per 2 weeks) to avoid withdrawal; dependence ≠ SUD. (<a href="?chapter=23#p318">p318</a>)
 
-<details class="study-self-check" data-check-key="23s:12"><summary>Which organ function guides acamprosate dosing, and what are the exact renal cutoffs?</summary><strong>Renal function (CrCl)</strong>: <strong>666 mg TID</strong> if CrCl <strong>&gt;50 mL/min</strong>; reduce to <strong>333 mg TID</strong> if CrCl <strong>&gt;30–50 mL/min</strong>; <strong>contraindicated</strong> if CrCl <strong>≤30 mL/min</strong> per FDA label (Hazzard Table prints 30–50 and avoid &lt;30 mL/min). Safe in liver disease and with opioids; TID dosing challenges adherence (<a href="?chapter=23#p324">p324</a>–<a href="?chapter=23#p325">p325</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="23s:13"><summary>Why is disulfiram generally discouraged in older adults?</summary>The <strong>acetaldehyde-mediated disulfiram–alcohol reaction</strong> (flushing, tachycardia, chest pain, hypotension/hypertension, nausea) can be dangerous in older adults with cardiovascular or hepatic comorbidities; it requires ≥12 h abstinence and must never be given covertly or during intoxication (<a href="?chapter=23#p324">p324</a>–<a href="?chapter=23#p325">p325</a>).</details>
+<details class="study-self-check" data-check-key="23s:5"><summary>How do age-related body composition changes and concurrent alcohol plus benzodiazepines raise harm?</summary>
 
-<details class="study-self-check" data-check-key="23s:14"><summary>How do methadone, buprenorphine–naloxone, and naltrexone differ for OUD, and why may buprenorphine be safer in older adults?</summary><strong>Methadone</strong> is a full agonist (QTc prolongation, CYP450 interactions, overdose risk), <strong>buprenorphine</strong> is a partial agonist (co-formulated 4:1 with naloxone to deter injection), and <strong>naltrexone</strong> is a full antagonist. Buprenorphine is often safer in older adults due to its <strong>partial-agonist ceiling on respiratory depression</strong>, lower arrhythmia risk, and <strong>no renal/dialysis dose adjustment</strong> (avoid combination in severe hepatic impairment) (<a href="?chapter=23#p325">p325</a>–<a href="?chapter=23#p326">p326</a>).</details>
+<strong>Lower body water concentrates alcohol; higher fat prolongs benzodiazepines</strong>, and combining both further magnifies injury and cognitive impairment risks. (<a href="?chapter=23#p320">p320</a>)
 
-<details class="study-self-check" data-check-key="23s:15"><summary>Who should receive take-home intranasal naloxone, and why is ongoing follow-up essential after any SUD intervention?</summary>Provide intranasal naloxone (also available OTC since 2023) and caregiver education for opioid doses <strong>≥50 MME/day</strong>, concurrent benzodiazepines, COPD, OSA, or other SUD/mental health disorders. Ongoing nonjudgmental follow-up is essential because <strong>return to use is common</strong> in chronic SUDs and prompts re-engagement rather than discharge (<a href="?chapter=23#p326">p326</a>).</details>
+</details>
+
+<details class="study-self-check" data-check-key="23s:6"><summary>Which alcohol screens are suited to older adults, and what are their key cutoffs?</summary>
+
+<strong>AUDIT (≥5 older; ≥8 AUD), AUDIT-C (≥3; ≥4 men/≥3 women), MAST-G (≥5/24; SMAST-G ≥2/10), and CARET</strong>; CARET flags comorbidities, interacting drugs, and risky behaviors. (<a href="?chapter=23#p322">p322</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="23s:7"><summary>What clinical steps follow a positive substance use screen?</summary>
+
+<strong>Assess DSM-5 SUD criteria, use context, comorbidities, medication reconciliation, and exam</strong> (cognitive, fall-risk) to clarify self-treated symptoms (pain, insomnia, mood), function, and supports. (<a href="?chapter=23#p323">p323</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="23s:8"><summary>How do brief interventions and CBT adapt to older adults?</summary>
+
+<strong>Nonjudgmental motivational brief interventions (15 min–four 1-h sessions); paced, note-assisted CBT</strong> link harms to independence, counter low self-efficacy, and reinforce learning via summarizing. (<a href="?chapter=23#p323">p323</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="23s:9"><summary>Which acute withdrawal syndromes require inpatient or closely monitored specialty care in older adults?</summary>
+
+<strong>Alcohol and benzodiazepine withdrawal</strong> require inpatient or closely monitored specialty care because older adults face heightened risk of seizures and delirium tremens. (<a href="?chapter=23#p324">p324</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="23s:10"><summary>Which AUD medication precipitates opioid withdrawal, and what opioid-free interval is required?</summary>
+
+<strong>Naltrexone; requires ≥7–10 opioid-free days</strong> (up to 14 after methadone/buprenorphine) because opioid antagonism precipitates withdrawal; avoid in acute hepatitis or decompensated cirrhosis. (<a href="?chapter=23#p324">p324</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="23s:11"><summary>What two formulations of naltrexone are used, and why is naltrexone often first-line for AUD in older adults?</summary>
+
+<strong>Oral 50–100 mg/day (50 mg standard) or monthly 380 mg IM</strong>; only AUD drug with older-adult RCTs, well tolerated; oral can start while drinking. (<a href="?chapter=23#p324">p324</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="23s:12"><summary>Which organ function guides acamprosate dosing, and what are the exact renal cutoffs?</summary>
+
+<strong>Renal function (CrCl)</strong>: 666 mg TID (>50 mL/min), 333 mg TID (>30–50), contraindicated ≤30 mL/min; safe in liver disease/opioids, but TID challenges adherence. (<a href="?chapter=23#p324">p324</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="23s:13"><summary>Why is disulfiram generally discouraged in older adults?</summary>
+
+<strong>Acetaldehyde reactions endanger cardiovascular and hepatic comorbidities</strong> (tachycardia, chest pain, hypotension/hypertension); requires ≥12 h abstinence and never covert or intoxicated dosing. (<a href="?chapter=23#p324">p324</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="23s:14"><summary>How do methadone, buprenorphine–naloxone, and naltrexone differ for OUD, and why may buprenorphine be safer in older adults?</summary>
+
+<strong>Methadone full agonist, buprenorphine–naloxone (4:1) partial agonist, naltrexone antagonist</strong>; buprenorphine has a respiratory-depression ceiling, lower arrhythmia/QTc risk, and no renal adjustment. (<a href="?chapter=23#p325">p325</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="23s:15"><summary>Who should receive take-home intranasal naloxone, and why is ongoing follow-up essential after any SUD intervention?</summary>
+
+<strong>Opioids ≥50 MME/day, concurrent benzodiazepines, COPD/OSA, or SUD/mental disorders</strong>; ongoing nonjudgmental follow-up is essential because return to use prompts re-engagement, not discharge. (<a href="?chapter=23#p326">p326</a>)
+
+</details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
 
@@ -136,22 +360,15 @@ Older adults engage well in specialized SUD care and often achieve outcomes equa
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch35">Ham's chapter 35: Substance Use in Older Adults</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Scale of the problem</strong></p>
-<ul>
-<li>Aging liver and kidney clearance and sarcopenia increase sensitivity to alcohol and drugs in older adults. <span class="hams-cite">(Ham's p. 371)</span></li>
-</ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Screening and diagnosis</strong></p>
 <ul>
-<li>USPSTF: screen all adults for unhealthy alcohol and drug use. NIDA Quick Screen covers alcohol, tobacco, non-medical prescription use and illicit drugs in four questions. Single question: in the past year, on how many days did you drink <strong>4</strong> or more (women) or <strong>5</strong> or more (men); any such day is positive. Heavy weekly drinking is <strong>8</strong> or more drinks (women) or <strong>15</strong> or more (men). CAGE misses binge drinking in people who do not drink daily. <span class="hams-cite">(Ham's p. 372)</span></li>
-<li>Differs from Hazzard p. 322: Ham's scores AUDIT-C positive at <strong>4</strong> or more in men and <strong>3</strong> or more in women (range <strong>0–12</strong>); Hazzard gives a single cut-off of three or more. A positive screen is followed by the <strong>10</strong>-item AUDIT. <span class="hams-cite">(Ham's p. 374)</span></li>
-<li>DSM-5-TR: <strong>11</strong> criteria within <strong>12 months</strong>, at least <strong>2</strong> needed; mild <strong>2-3</strong>, moderate <strong>4-5</strong>, severe <strong>6</strong> or more. Abstinence gives the best outcomes, but fewer drinks or fewer heavy episodes are acceptable goals for those unwilling to stop; mild disorder responds to brief motivational counselling plus a mutual-help group. <span class="hams-cite">(Ham's p. 373)</span></li>
+<li>Single-question screen: any past-year day with <strong>4</strong> or more drinks (women) or <strong>5</strong> or more (men) is positive. Heavy weekly drinking is <strong>8</strong> or more drinks (women) or <strong>15</strong> or more (men). <span class="hams-cite">(Ham's p. 372)</span></li>
+<li>Differs from Hazzard: AUDIT-C is scored positive at <strong>4</strong> or more in men and <strong>3</strong> or more in women (scale <strong>0–12</strong>), whereas Hazzard uses a single cutoff of <strong>3</strong> or more. <span class="hams-cite">(Ham's p. 374)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Treatment</strong></p>
 <ul>
-<li>Alcohol: naltrexone <strong>50 mg</strong> daily (or monthly injection) is first line and works for abstinence or cutting down, but not with opioids; acamprosate is taken three times a day, which hampers adherence; disulfiram deters by acetaldehyde build-up. Inpatient care may suit older adults withdrawing from alcohol; light-to-moderate drinking is linked to mild cognitive impairment. <span class="hams-cite">(Ham's p. 373)</span></li>
-<li>Tobacco: for more than <strong>10</strong> cigarettes a day start a <strong>21 mg/day</strong> patch, rising to <strong>35</strong> or <strong>42 mg/day</strong> if smoking continues. Varenicline, first line: <strong>0.5 mg</strong> daily for <strong>3 days</strong>, twice daily on days <strong>4–7</strong>, then <strong>1 mg</strong> twice daily for at least <strong>11 weeks</strong>; NRT can be added. A flexible quit plan halves smoking by week <strong>4</strong>, halves it again by week <strong>8</strong>, and stops by week <strong>12</strong>. <span class="hams-cite">(Ham's p. 374)</span></li>
-<li>Cannabis: THC is fat-soluble, so effects last longer with more body fat, and both THC and CBD alter CYP450 drug metabolism (warfarin interaction); memory, attention and driving suffer. In one survey <strong>15%</strong> of older adults had used cannabis in <strong>3 years</strong>, mostly for medical reasons, many first starting after <strong>60</strong>. <span class="hams-cite">(Ham's p. 375)</span></li>
-<li>Opioid use disorder: methadone (full agonist, only from an opioid treatment program, interaction-prone with polypharmacy), buprenorphine (partial agonist, usually with naloxone), or long-acting naltrexone after <strong>7</strong> or more opioid-free days. Start buprenorphine only once withdrawal has begun, or it precipitates withdrawal. <span class="hams-cite">(Ham's p. 376)</span></li>
-<li>About <strong>9%</strong> of adults <strong>65–80</strong> use benzodiazepines, which raise hip fracture risk by at least <strong>50%</strong>. Taper slowly: cut a supratherapeutic dose by about <strong>25%–30%</strong>, then in <strong>5% to 10%</strong> steps at daily, weekly or monthly intervals guided by withdrawal. Cocaine use disorder has no approved drug; contingency management (vouchers or cash) works. <span class="hams-cite">(Ham's p. 377)</span></li>
+<li>For smoking over <strong>10</strong> cigarettes/day, start a <strong>21 mg/day</strong> nicotine patch, rising to <strong>35</strong> or <strong>42 mg/day</strong> if smoking continues. A flexible quit plan halves smoking by week <strong>4</strong>, halves again by week <strong>8</strong>, and stops by week <strong>12</strong>. <span class="hams-cite">(Ham's p. 374)</span></li>
+<li>Both tetrahydrocannabinol and cannabidiol alter cytochrome P450 metabolism, interacting with warfarin. In one survey, <strong>15%</strong> of older adults used cannabis over <strong>3</strong> years, mostly medically and often starting after age <strong>60</strong>. <span class="hams-cite">(Ham's p. 375)</span></li>
+<li>About <strong>9%</strong> of adults aged <strong>65–80</strong> use benzodiazepines, raising hip fracture risk by at least <strong>50%</strong>. Supratherapeutic doses are cut by <strong>25%–30%</strong> initially, then tapered in <strong>5%–10%</strong> steps. Cocaine use disorder responds to contingency management (no approved drug). <span class="hams-cite">(Ham's p. 377)</span></li>
 </ul>
 </div>

@@ -6,245 +6,337 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 
 ## Scope of geriatric assessment and settings
 
-**Geriatric assessment looks beyond the diseases to how the person functions.** It extends the traditional disease-oriented evaluation to cognitive, affective, social, economic, environmental, spiritual, functional and frailty status, plus a discussion of the patient's preferences for advance care planning; <a href="?chapter=8#book-figure-8-1">Figure 8-1</a> places functional status and frailty at the center, linked to the medical, cognitive, affective, social support, economic, environmental and spiritual domains (<a href="?chapter=8#p117">p117</a>–<a href="?chapter=8#p118">118</a>). Instruments support rather than replace clinical judgment: they guide the evaluation, and the answers to less formal probing questions should still be documented in the record. "Geriatric assessment" may mean evaluation by one clinician (described mainly for the office) or the interdisciplinary process, comprehensive geriatric assessment (CGA), with its adaptations by various specialties (<a href="?chapter=8#p117">p117</a>).
+**Geriatric assessment looks beyond disease to function.** It evaluates cognitive, affective, social, economic, environmental, spiritual, and functional domains, plus advance care planning. Instruments guide rather than replace clinical judgment, and informal probing answers belong in the chart. One clinician or an interdisciplinary team can perform comprehensive geriatric assessment (CGA).
 
-**Ask systematically, because older patients often do not report these problems.** They may not recognize falling as a treatable medical problem, may be embarrassed to mention urinary incontinence, and may believe that hearing loss is a normal part of aging that cannot be helped (<a href="?chapter=8#p118">p118</a>).
+**Ask systematically, because older patients underreport problems.** Many do not recognize falls as treatable. Others feel embarrassed by urinary incontinence or assume hearing loss is untreatable with age.
 
-**Match the assessment to the setting.** In hospital the first assessment is directed at the acute problem and its change from baseline; social support and the environment gain weight as discharge nears. Function changes quickly: a patient may temporarily become dependent on all measures of function while acutely ill and improve before discharge. Because patients may overestimate their function from their previous level, direct observation by nurses or rehabilitation therapists is more accurate, and the full potential for rehabilitation may not be known until near discharge. In a nursing home, nutrition and self-care matter most, and instrumental activities of daily living (IADLs) such as shopping and meal preparation are less relevant. At home, the environment (home safety) and details such as the cleanliness of the home give further clues to function (<a href="?chapter=8#p118">p118</a>).
+**Match the assessment to the clinical setting.** In hospital, prioritize the acute illness and baseline change, adding social and environmental planning near discharge. Acute illness causes temporary dependence. Direct observation by nurses or therapists predicts rehabilitation potential better than self-report.
+
+**Tailor nursing-home and home visits to daily realities.** In nursing homes, focus on nutrition and self-care rather than instrumental activities of daily living (IADLs) like shopping. At home, inspect home safety and cleanliness.
+
+<p class="section-sources">Sources: <a href="?chapter=8#p117">Hazzard p. 117–118</a>; <a href="?chapter=8#book-figure-8-1">Figure 8-1</a>.</p>
 
 ## Vision and hearing
 
-**Vision.** Cataract, age-related macular degeneration, diabetic retinopathy and glaucoma become more common with age, presbyopia is virtually universal, and visual impairment is associated with falls, functional and cognitive decline, immobility and depression; the chapter argues that high prevalence, a brief screen and available treatment justify screening. Measure corrected visual acuity with the patient's glasses. In the chapter's Snellen procedure, a patient standing **6 m** (20 ft) away fails if unable to read all the letters on the 20/40 line (best corrected vision); a home-printable vision test for telemedicine has been validated. An abnormal office result directs further assessment. Ask about the impact on reading, medicines, mobility and falls. <a href="?chapter=8#p118">Pp. 118</a>–<a href="?chapter=8#p119">119</a>.
+**Vision screening targets common, treatable impairment.** Cataract, age-related macular degeneration, diabetic retinopathy, glaucoma, and presbyopia all increase with age. They raise risks of falls, immobility, depression, and functional decline. Measure best-corrected visual acuity using the patient's glasses on a Snellen chart at 6 meters.
 
-> **Current practice: Vision screening.** The US Preventive Services Task Force (USPSTF, 2022) again found the evidence insufficient to assess screening for impaired visual acuity in asymptomatic adults aged 65 or older (I statement); the chapter cites the revised 2016 statement. [USPSTF, JAMA 2022](https://pubmed.ncbi.nlm.nih.gov/35608838/).
+**Act on a failed 20/40 screen.** Failing to read all letters on the 20/40 line warrants further evaluation. Ask about difficulties with reading, medications, and mobility. A home-printable telemedicine visual acuity test is also validated.
 
-**An office hearing screen can precede formal audiometry.** Hearing impairment affects about one-third of people aged 65 or older and is associated with reduced cognitive, emotional, social and physical function, hospitalizations and delirium; amplification has improved function and quality of life. Ask whether hearing has become difficult ("Do you have difficulty hearing?"). A positive answer warrants referral for audiologic evaluation. The most accurate office screen is a handheld otoscope with a built-in audiometer (the AudioScope 3, set at **40 dB** after a **60 dB** pretone across **500, 1,000, 2,000, and 4,000 Hz**; failing if unable to hear either **1,000 or 2,000 Hz** in both ears or both frequencies in one ear), which calls for formal audiometry. In the whisper test, stand behind the patient, occlude the opposite ear and whisper three to six random numbers, words or letters at a set distance (15, 20, 30 or 61 cm; 6, 8, 12 or 24 inches); a patient unable to repeat half of them correctly fails the screen. Self-administered questionnaires (Hearing Handicap Inventory for the Elderly–Screening Version [HHIE-S], Hearing Self-Assessment Questionnaire [HSAQ], Revised Five Minute test; about 10–15 items) are brief but less accurate than audiometry for mild loss, and a 2011 review found that asking about hearing or a whisper test at 60 cm (2 ft) detected loss about as well as the tone-emitting otoscope or a questionnaire. Addressing hearing loss matters because it affects conversation, social participation and the assessment of cognition. The US Preventive Services Task Force (USPSTF, 2021) found the evidence insufficient to assess hearing screening of asymptomatic adults aged 50 or older (I statement), so no office screen is formally recommended. [Hearing assessment, p. 119](?chapter=8#exam-p119-mcq-e8ffe5e4732e7d63293662ad).
+> Current practice (not the book): The Israeli Ministry of Health advises older adults to have an eye examination every two years to look for eye disease.
 
-**Why the other parts of the screening question differ.** The book describes fasting glucose or hemoglobin A1c (HbA1c) screening after age 65. For an older woman considering mammography, model-based cost-effectiveness at a life expectancy of at least 9.5 years is distinct from a recommendation for an individual. Discuss expected survival, burdens of a false positive and preferences around ten years. Colonoscopy is one colorectal screening method alongside stool testing and flexible sigmoidoscopy. A positive stool blood test requires diagnostic follow-up. [Breast and colorectal screening, p. 161](?chapter=11#exam-p161-mcq-e8ffe5e4732e7d63293662ad) · [Diabetes screening, p. 1561](?chapter=99#exam-mcq-e8ffe5e4732e7d63293662ad).
+**Hearing loss affects one-third of adults aged 65 or older.** It impairs cognition, mood, and social participation, while increasing hospitalizations and delirium. Amplification improves function and quality of life. Ask whether hearing feels difficult, or run an office screen before formal audiometry.
+
+| Office screen (minutes [min]) | Procedure and failure rule | Positive / negative likelihood ratio (LR) |
+| --- | --- | --- |
+| Single question (< 1 min) | "Do you have difficulty hearing?" (or "Do you think you have a hearing loss?"); yes fails | Loss >= 25 or > 30 decibels (dB): 2.5 / 0.40; > 40 dB: 3.0 / 0.26 |
+| AudioScope 3 (1–2 min) | 60-dB pretone, then 500, 1,000, 2,000, and 4,000 hertz (Hz) at 40 dB; fail if missing 1,000 or 2,000 Hz in both ears or both in one ear | Loss >= 25 or > 30 dB: 3.1–5.8 / 0.20–0.40; > 40 dB: 3.4 / 0.05 |
+| Whispered voice (1 min) | Stand behind patient, occlude opposite ear, whisper 3–6 random items at 15–61 centimeters (cmches); fail if < half repeated | Loss >= 25 or > 30 dB: 5.1 / 0.03 |
+| Questionnaires (2 min) | Hearing Handicap Inventory for the Elderly–Screening Version (HHIE-S), Hearing Self-Assessment Questionnaire (HSAQ), Revised Five Minute test (10–15 items) | HHIE-S: 3.5 and 3.1 / 0.52 and 0.43; less accurate for mild loss |
+
+**Simple office hearing screens perform well.** A 2011 review compared asking about hearing and a 60-cm whisper test against questionnaires and tone-emitting otoscopes. Both simple checks detected hearing loss at similar rates.
+
+### Preventive screening and life expectancy
+
+**Weigh life expectancy against time to benefit before screening.** Fasting glucose or hemoglobin A1c (HbA1c) may be checked after age 65. Breast and colorectal screening are reasonable above 10 years of expected survival. Modeling supports biennial mammography at 9.5 years or more.
+
+> Current practice (not the book): The Israeli Ministry of Health advises evaluating hearing as needed; the family physician can refer to an ear, nose and throat specialist or an audiologist.
+
+<p class="section-sources">Sources: <a href="?chapter=8#p118">Hazzard p. 118–119</a>; <a href="?chapter=8#book-table-8-1">Table 8-1</a>; <a href="https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/">Israeli Ministry of Health</a>.</p>
 
 ## Malnutrition and weight loss
 
-**Both extremes of body weight carry risk.** Both extremes raise the risk of functional impairment, morbidity and mortality. Among community-dwelling older people the most common nutritional disorder is obesity, while a small percentage have protein-energy undernutrition, defined by clinical (wasting, low body mass index [BMI]) and biochemical (albumin or other protein) evidence of insufficient intake, which raises the risk of death and functional decline (<a href="?chapter=8#p119">p119</a>).
+**Both extremes of body weight carry risk.** Obesity is the most common nutritional disorder in community-dwelling older adults. Protein-energy undernutrition raises morbidity, functional decline, and mortality. It is marked by wasting, low body mass index (BMI), and biochemical signs of insufficient intake.
 
-**Compare current weight with a measured baseline.** At the first visit ask about weight loss in the previous year: more than 4% loss should trigger further evaluation. Measure height at the first visit for the BMI (kg/m²) and weigh the patient at every later visit. Screening for specific nutrients or vitamins is not recommended, but ask about calcium and vitamin D intake (<a href="?chapter=8#p120">p120</a>).
+**Track weight against a measured baseline.** Measure height at the first visit to calculate BMI (kilograms per square meter [kg/m²]). Weigh the patient at every visit and ask about prior weight loss. Losing more than 4% over the previous year prompts further evaluation.
 
-**In hospital, measure intake rather than proteins.** In hospitalized older people malnutrition is associated with higher mortality, delayed functional recovery and more nursing-home use. The simplest and most practical method is the nurses' daily report of the percentage of the diet eaten, or formal calorie counts; laboratory monitoring is less likely to be useful. Serum albumin can drop acutely with inflammation, physiologic stress, trauma or surgery; the chapter notes that its long half-life (approximately **18 days**) may give an idea of baseline status, whereas prealbumin, with a half-life of approximately **2 days**, may better track the response to nutritional treatment. In nursing homes, weight loss or gain of **5% or more in 30 days** or **10% or more in 180 days** triggers evaluation for malnutrition (<a href="?chapter=8#p120">p120</a>).
+**Target calcium and vitamin D rather than broad nutrient panels.** Routine vitamin or nutrient screening is not recommended. Assess calcium and vitamin D intake instead.
 
-> **Current practice: Albumin and prealbumin.** Both are negative acute-phase reactants, lowered by injury, disease or inflammation, with poor sensitivity and specificity as indicators of malnutrition; neither is recommended as a malnutrition indicator (Harrison 22e, pp. 2617–2618).
+### Inpatient and nursing-home nutrition
+
+**In hospital, monitor food intake rather than serum proteins.** Hospital malnutrition increases mortality, delayed recovery, and nursing-home placement. The most practical assessment is nurses' daily meal intake percentage or formal calorie counts.
+
+**Serum proteins fall with inflammation, and nursing homes track rapid weight shifts.** Hazzard notes albumin (half-life about 18 days) may reflect baseline status. Prealbumin (half-life about 2 days) may reflect treatment response, though inflammation lowers both acutely. In nursing homes, >= 5% weight loss or gain in 30 days, or >= 10% in 180 days, triggers evaluation.
+
+> Current practice (not the book): Albumin and prealbumin are negative acute-phase reactants with poor sensitivity and specificity and are not recommended as malnutrition indicators.
+
+<p class="section-sources">Sources: <a href="?chapter=8#p119">Hazzard p. 119–120</a>; Harrison 22e, pp. 2617–2618.</p>
 
 ## Urinary incontinence
 
-**Ask directly about urinary leakage.** Urinary incontinence is estimated to affect 11% to 34% of older men and 17% to 55% of older women. It is often under-recognized because patients find it embarrassing or think it a normal part of aging; it is associated with depressive symptoms and is a major factor in nursing-home placement, and effective treatments exist, so screening is an indicator of quality of care. Two questions screen for it: "In the last year, have you ever lost your urine and gotten wet?" and, if so, "Have you lost urine on at least six separate days?"; in a research setting a yes to both identified clinician-confirmed incontinence in 79% of women and 76% of men. The Women's Preventive Services Initiative (WPSI; the book prints "Women's Preventative Screening Initiative") recommends annual screening of women, not limited by age, parity or weight (<a href="?chapter=8#p120">p120</a>).
+**Ask directly about urinary leakage.** Urinary incontinence affects 11% to 34% of older men and 17% to 55% of older women. Patients often hide it out of embarrassment. The Women's Preventive Services Initiative (WPSI) recommends annual screening for women regardless of age, parity, or weight.
 
-**The 3IQ types the leakage.** The 3IQ (3 Incontinence Questions), a brief interviewer-administered questionnaire developed for women in primary care, classifies stress, urge and mixed patterns through the circumstances of leakage: (1) any leakage in the last 3 months (no ends the questionnaire); (2) when it happened (with physical activity such as coughing, sneezing, lifting or exercise; with an urge that could not wait for the toilet; or without either), all that apply; (3) which happened most often, which classifies stress-only or stress-predominant, urge-only or urge-predominant, other, or mixed (about equally with activity and urgency). Its accuracy was acceptable: for stress incontinence sensitivity 86% and specificity 60%, for urge incontinence 75% and 77% ([Brown et al., 2006](https://pubmed.ncbi.nlm.nih.gov/16702587/); the book calls it an instrument with high sensitivity and specificity). [Table 8-2, p. 120](?chapter=8#ch8-bladder).
+**Use a two-question screen.** Ask about any urine loss in the past year. Then ask whether leakage occurred on at least 6 separate days. Answering yes to both identified incontinence in 79% of women and 76% of men in one study.
+
+**The 3 Incontinence Questions (3IQ) classify leakage type in women.** Developed for primary care, it asks about any leakage in the past 3 months. It also asks about triggers and the predominant leakage pattern.
+
+**Triggers distinguish stress from urge incontinence.** Coughing, sneezing, lifting, or exercise points to stress-only or stress-predominant leakage. Inability to wait for the toilet indicates urge-only or urge-predominant leakage; other patterns are mixed or other. Accuracy is acceptable: 86% sensitivity and 60% specificity for stress, and 75% and 77% for urge.
+
+<p class="section-sources">Sources: <a href="?chapter=8#p120">Hazzard p. 120</a>; <a href="?chapter=8#book-table-8-2">Table 8-2</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/16702587/">Brown et al., 2006</a>.</p>
 
 ## Falls, balance and gait
 
-**From a fall to an intervention.** Over one-third of community-dwelling people older than 65 fall every year, and falls are independently associated with functional and mobility decline. At the first visit and yearly ask whether a fall caused injury in the past year, whether two or more falls occurred in the past year (the best predictor of fall-related injury) and whether gait or balance causes fear of falling; the 12-item Stay Independent questionnaire of the Centers for Disease Control and Prevention (CDC) is also useful. With a positive screen assess balance, gait, lower-extremity strength, orthostatic blood pressures, vision, medicines, feet, footwear, home safety and osteoporotic fracture risk (FRAX [World Health Organization (WHO) Fracture Risk Assessment Tool], with or without bone mineral density data). <a href="?chapter=8#p120">Pp. 120</a>–<a href="?chapter=8#p121">121</a>.
+**Screen annually for falls and fall risk.** Over one-third of community-dwelling adults older than 65 fall each year. Ask at the first visit and annually about injurious falls, fear of falling, and two or more falls. Two or more falls best predict injury, and the 12-item Stay Independent questionnaire can also assist.
 
-**Look at what the patient actually does.** Watching the patient walk, even while entering or leaving the room, and perform balance maneuvers best assesses gait and balance disorders. Office maneuvers (2–3 minutes) include side-by-side, semitandem and full-tandem stance for 10 seconds each, resistance to a nudge and stability during a 360° turn, and quadriceps strength is briefly assessed by watching the patient rise from a hard armless chair without using the hands. In the June 2023 photograph, arms are crossed in front of the chest and the chair is immediately behind the standing patient. A chair stand tests the ability to lift the body using the legs. Arms crossed prevent pushing off. A static balance test uses increasingly challenging foot positions. A gait-speed test times walking a measured distance. The Timed Up and Go (TUG) test times getting up from an armchair, walking 3 m (10 ft), turning, walking back and sitting; taking **12 seconds or more** flags fall risk and calls for further evaluation (CDC STEADI [Stopping Elderly Accidents, Deaths and Injuries], 2017; the chapter text prints "longer than 12 seconds", <a href="?chapter=24#p331">p331</a> "≥ 12 seconds"). <a href="?chapter=8#book-table-8-3">Table 8-3</a> on the same page reports test accuracy (sensitivity 88%, specificity 94% against a geriatrician's evaluation) at a different cutpoint, **more than 15 seconds**. [Related passage, p. 121](?chapter=8#ch8-chair-stand).
+**Positive fall screens trigger a multifactorial evaluation.** Assess these domains:
 
-**Gait speed and the Short Physical Performance Battery.** Taking more than **13 seconds to walk 10 m** (slower than about 0.8 m/s) makes recurrent falls more likely (likelihood ratio 2.0; 95% confidence interval 1.5–2.7). The Short Physical Performance Battery (SPPB; 5–7 minutes) combines chair stands (quadriceps strength), standing balance (side-by-side, semitandem and full-tandem stance) and gait speed into a score from 0 (worst) to 12 (best). In functional reach (2 minutes), the adjusted odds of more than 2 falls within 6 months were 8.1 if unable to reach, 4.0 with a reach of 15 cm (6 inches) or less and 2.0 with a reach of at least 15 cm but under 25 cm (10 inches); the table puts exactly 15 cm (6 inches) in both bands. Slowness identifies a need to examine the limiting step. It does not reveal the cause by itself (<a href="?chapter=8#p121">p121</a>, <a href="?chapter=8#book-table-8-3">Table 8-3</a>).
+- Gait, balance, and lower-extremity strength
+- Orthostatic blood pressure, vision, and medications
+- Footwear, home safety, and fracture risk using the World Health Organization (WHO) Fracture Risk Assessment Tool (FRAX)
 
-> **Current practice: Fall-risk stratification.** The World Falls Guidelines recommend gait speed, with a cut-off below 0.8 m/s, to stratify fall risk; the Timed Up and Go is the alternative, at a cut-off of more than 15 seconds, although its evidence for fall-risk stratification is mixed. [World Falls Guidelines, Age Ageing 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9523684/).
+**Observe gait and balance maneuvers directly.** Watch the patient walk into the room, resist a nudge, and make a 360-degree turn. Test three 10-second stances: side-by-side, semitandem, and full-tandem.
 
-### Mobility Assessment in Older Adults (James et al., NEJM 2021) — not from Hazzard
+**Test quadriceps strength with an armless chair.** Watch the patient rise from a hard armless chair without using hands. Keep arms crossed across the chest with the chair directly behind to prevent pushing off. Slowness flags a limiting step that requires diagnostic evaluation.
 
-*Not from Hazzard — Source: James K, Schwartz AW, Orkaby AR. Mobility Assessment in Older Adults. N Engl J Med. 2021;385:e22 (Videos in Clinical Medicine, summary points and video, doi:10.1056/NEJMvcm2009406; Authors' Reply, N Engl J Med 2021;385(21):e76, doi:10.1056/NEJMc2115294, PMC9671394).*
+| Test (time) | Protocol | Cutoff and clinical meaning |
+| --- | --- | --- |
+| Timed Up and Go (TUG) | Rise from armchair, walk 3 meters, turn, walk back, sit | >= 12 seconds flags fall risk; Table 8-3 gives 88% sensitivity and 94% specificity at > 15 seconds |
+| Gait speed | Time a 10-meter walk | > 13 seconds (< 0.8 meters/second) doubles recurrent fall odds (LR 2.0, 95% confidence interval [CI] 1.5–2.7) |
+| Short Physical Performance Battery (SPPB; 5–7 min) | Combines chair stands, standing balance, and gait speed | Scored 0 (worst) to 12 (best) |
+| Functional reach (2 min) | Measure forward reach distance | Adjusted odds of > 2 falls in 6 months: 8.1 if unable, 4.0 if <= 15 cm, 2.0 if 15 to < 25 cm |
 
-#### Bedside mobility tests and clinical impact
+> Current practice (not the book): The World Falls Guidelines recommend gait speed below 0.8 meters/second to stratify fall risk; Timed Up and Go above 15 seconds is an alternative, with mixed evidence.
 
-Structured mobility assessment provides an accessible clinical framework for detecting early gait and balance changes that should trigger further diagnostic evaluation and management (James et al. 2021). Key bedside components include evaluating lower-limb strength with the **chair stand test** (seated with the arms crossed over the chest, the patient rises to full standing and sits again without using the armrests, as many times as possible in **30 seconds**; a count below the age- and sex-specific norm, for example fewer than 10 for men and fewer than 9 for women aged 80–84, indicates fall risk), holding four progressively harder stances (feet together, semitandem, tandem, one leg) for **10 seconds** each in the **four-stage balance test**, and timing **gait speed** at the usual pace over a **4-meter** zone between 2-meter acceleration and deceleration zones (below **0.8 m/s** is slow). The article lists the **Timed Up and Go** among other validated tests (standing from a chair, walking **3 meters**, turning, returning, and sitting).
+### Mobility Assessment in Older Adults (James et al., 2021): not from Hazzard
 
-In their published reply, James, Schwartz, and Orkaby emphasize that performing a validated mobility assessment and responding to abnormal findings with appropriate investigations, differential diagnosis, and evidence-based treatments are equally important. Detecting and promptly managing gait and balance disorders can enhance safe mobility, improve quality of life, and help prevent falls, frailty, and death. Citing observational survival data (Studenski et al., JAMA 2011), they note that an improvement in gait speed of **0.1 meters per second** is associated with a **12%** reduction in the risk of death (**hazard ratio 0.88**, 95% confidence interval **0.87 to 0.90**). Completing validated mobility assessments and acting on abnormal results with evidence-based interventions are central to individualizing care and measuring quality within an age-friendly health system (James et al. 2021, Authors' Reply).
+**Structured bedside testing detects early mobility decline.** The 30-second chair stand test counts full stands with arms crossed over the chest, without armrests. Fewer than 10 stands for men or 9 for women aged 80 to 84 indicates fall risk.
 
-Tested: [June 2023 Q50](?chapter=bank&q=mcq-04264ad2870fe33fb2ff62e0)
+**Measure four-stage balance and 4-meter gait speed.** The four-stage balance test holds feet together, semitandem, tandem, and one-leg stances for 10 seconds each. Time usual gait speed over 4 meters between 2-meter acceleration and deceleration zones. Speed below 0.8 meters/second is slow.
+
+**Abnormal mobility tests require diagnostic follow-up and treatment.** Detecting gait and balance disorders enables targeted interventions against falls, frailty, and disability. A 0.1-meter-per-second gait speed gain links to 12% lower mortality (hazard ratio 0.88, 95% CI 0.87–0.90). Acting on validated mobility screens is central to age-friendly care.
+
+<p class="section-sources">Sources: <a href="?chapter=8#p120">Hazzard p. 120–121</a>; <a href="?chapter=8#book-table-8-3">Table 8-3</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9523684/">World Falls Guidelines, Age Ageing 2022</a>; James et al., <em>New England Journal of Medicine</em> 2021;385:e22 (https://doi.org/10.1056/NEJMvcm2009406; Reply 385:e76, PMC9671394); Studenski et al., <em>JAMA</em> 2011.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-04264ad2870fe33fb2ff62e0">Asked 1x · 2023</a></p>
 
 ## Medicines and polypharmacy
 
-**Reconcile prescription and nonprescription products at every visit.** Polypharmacy is associated with adverse drug reactions, reduced adherence and inappropriate medication use. Older people often see several prescribers and fill prescriptions at several pharmacies, so they should bring all prescription and nonprescription medicines to each visit for a thorough reconciliation and a check for drug–drug interactions. Balance chronic-disease guidelines against the person's goals of care and against risk factors for adverse drug events such as cognitive impairment, frailty and renal impairment. A prescribing cascade starts when another drug is given to treat a side effect of a prescription, so every new symptom should prompt a medication review and a trial of stopping the suspected drug before the symptom is treated with another prescription. The American Geriatrics Society (AGS) develops and updates the Beers Criteria (printed "Beer's Criteria") to help clinicians identify and avoid potentially inappropriate medications (<a href="?chapter=8#p121">p121</a>).
+**Reconcile all prescription and nonprescription products at every visit.** Multiple prescribers and pharmacies raise risks of adverse reactions, nonadherence, and inappropriate prescribing. Have patients bring every medication to each visit. Check for drug–drug interactions and align regimens with care goals, cognition, frailty, and kidney function.
 
-> **Current practice: Medication review.** Reconcile medicines against the patient's goals. STOPP (Screening Tool of Older Person's potentially inappropriate Prescriptions)/START (Screening Tool to Alert doctors to the Right Treatment) version 3 pairs potentially harmful treatment with important prescribing omissions. The AGS Beers Criteria (2023) list potentially inappropriate medications, drug–disease and drug–drug interactions; for example, anticholinergics are to be avoided in dementia or cognitive impairment, and among bladder antimuscarinics oxybutynin has the best evidence for adverse cognitive effects. [STOPP/START version 3, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10447584/) · [AGS (American Geriatrics Society) Beers Criteria, 2023, Tables 2–5 and 7](https://doi.org/10.1111/jgs.18372).
+**Watch for prescribing cascades.** A prescribing cascade starts a new drug to treat an unrecognized side effect of an existing drug. Before prescribing for any new symptom, review the medication list and consider stopping the culprit. The American Geriatrics Society (AGS) updates the Beers Criteria to avoid potentially inappropriate medications.
+
+> Current practice (not the book): Use Screening Tool of Older Persons' Prescriptions (STOPP)/Screening Tool to Alert to Right Treatment (START) version 3 and AGS Beers Criteria (2023) to reconcile medicines; avoid anticholinergics, especially oxybutynin, in dementia.
+
+<p class="section-sources">Sources: <a href="?chapter=8#p121">Hazzard p. 121</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10447584/">STOPP/START version 3, 2023</a>; <a href="https://doi.org/10.1111/jgs.18372">AGS Beers Criteria, 2023</a>.</p>
 
 ## Cognition and delirium
 
-**Assess cognition when impairment is suspected.** The yield of screening rises with age because dementia and cognitive impairment become more common. The US Preventive Services Task Force (USPSTF, 2020) found insufficient evidence on the balance of benefits and harms of screening for cognitive impairment, but clinicians should assess cognition when there is a suspicion of impairment, for example when a patient or informant describes change. Screens of 5 minutes or less include the Mini-Cog (three-item recall plus clock drawing; 2–4 minutes), the Memory Impairment Screen (MIS; 4 minutes), the General Practitioner Assessment of Cognition (GPCOG; patient 2–5 and informant 1–3 minutes) and the Brief Alzheimer Screen (BAS; under 5 minutes). Longer screens are the Mini-Mental State Examination (MMSE; 7–10 minutes, must be purchased), the Montreal Cognitive Assessment (MoCA; 10–15 minutes, requires paid certification, designed for mild cognitive impairment, education bias with 12 years of schooling or less) and the Rowland Universal Dementia Assessment Scale (RUDAS; 10 minutes, developed for culturally and linguistically diverse populations) (<a href="?chapter=8#p121">p121</a>, <a href="?chapter=8#book-table-8-4">Table 8-4</a>).
+**Assess cognition whenever impairment is suspected.** Dementia prevalence rises sharply with age. Evaluate promptly when a patient or informant reports memory or functional change. Brief screens shift dementia probability without establishing a diagnosis.
 
-**A brief test changes the likelihood of dementia; it does not diagnose it.** Normal results vastly reduce the probability of dementia and abnormal results increase it, but the screens are not diagnostic and a normal result does not exclude dementia. Abnormal results warrant in-depth assessment of memory, language, visual–spatial and executive function (<a href="?chapter=8#p121">p121</a>–<a href="?chapter=8#p122">122</a>).
+**Follow abnormal screens with comprehensive testing.** Normal brief screens reduce dementia probability substantially, while abnormal results raise it. Abnormal screens require detailed testing of memory, language, visuospatial, and executive function.
 
-**In hospital, judge mental status against the baseline.** Assess mental status on admission and then periodically, because older people are especially prone to delirium during a hospital stay, and interpret abnormal findings against the baseline and the clinical situation. The Confusion Assessment Method (CAM; it has an intensive care unit version) assesses acute change or fluctuating course, inattention, disorganized thinking and altered level of consciousness. For UB-2 (Ultra-Brief 2-Item Screen), ask for today's weekday and the months backward from December; an error on either item is a positive screen that calls for a fuller delirium assessment ([Table 58-3, p884](?chapter=58#book-table-58-3)); p123 prints days backward. Reassess cognition several weeks after a delirium. [Pp. 121–123](?chapter=8#ch8-cognitive).
+| Screen (time) | Sensitivity / specificity | Features and limitations |
+| --- | --- | --- |
+| Mini-Cog (2–4 min) | 76% / 89% | 3-item recall plus clock drawing; low education or language bias; word-list variability, needs in-person clock |
+| Memory Impairment Screen (MIS; 4 min) | 87% / 97% | Verbal memory only; low education bias; omits executive and visuospatial skills |
+| General Practitioner Assessment of Cognition (GPCOG; 2–5 min patient, 1–3 min informant) | 96% / 62% | Low education bias; indeterminate score needs informant input; informant section alone has low specificity |
+| Brief Alzheimer Screen (BAS; < 5 min) | 92% / 97% | No visual tasks; hard for clinicians to recall items; insensitive to mild cognitive impairment (MCI) |
+| Mini-Mental State Examination (MMSE; 7–10 min) | Not listed | Requires purchase; affected by education and age |
+| Montreal Cognitive Assessment (MoCA; 10–15 min) | Not listed | Designed for MCI; requires paid certification; bias with <= 12 years schooling |
+| Rowland Universal Dementia Assessment Scale (RUDAS; 10 min) | 89% / 98% | Easily translated for diverse groups; needs in-person testing and education adjustment for cube drawing |
+
+**In hospital, evaluate mental status against baseline.** Older adults are highly vulnerable to delirium. Screen on admission and periodically during hospitalization. The Confusion Assessment Method (CAM), including an intensive care unit (ICU) version, assesses four core features:
+
+- Acute or fluctuating change
+- Inattention
+- Disorganized thinking
+- Altered consciousness
+
+**Use the Ultra-Brief 2-Item Screen (UB-2) for rapid delirium checks.** Ask the patient for the day of the week and months backward from December. Any error triggers a full delirium workup. Recheck cognition weeks after recovery.
+
+<p class="section-sources">Sources: <a href="?chapter=8#p121">Hazzard p. 121–123</a>; <a href="?chapter=8#book-table-8-4">Table 8-4</a>.</p>
 
 ## Mood
 
-**Depression is common, underdiagnosed and treatable.** Major depression and other affective disorders are likely underdiagnosed because symptoms are underreported, presentations are atypical, or cognitive impairment or Parkinson disease coexists; they are associated with more disability, health care use, morbidity and mortality and lower quality of life. For mood, ask about low mood and loss of pleasure over **2 weeks**: the PHQ-2 (Patient Health Questionnaire-2) asks how often depressed mood and anhedonia occurred. Follow a positive PHQ-2 with the full nine-item PHQ-9, which detects depression and monitors its severity. Caregiver observations can help when the person cannot reliably describe mood. [Affective assessment, p. 123](?chapter=8#ch8-mood).
+**Depression is common, underdiagnosed, and treatable.** Underreporting, atypical presentations, cognitive impairment, or Parkinson disease often mask affective disorders. Unrecognized depression worsens disability, morbidity, mortality, and health care use. Gather caregiver input when needed.
 
-A PHQ-9 (Patient Health Questionnaire-9) score of **10 or more** has **88%** sensitivity and **88%** specificity for major depression ([Kroenke et al., 2001](https://pmc.ncbi.nlm.nih.gov/articles/PMC1495268/); <a href="?chapter=65#p1012">p1012</a> also uses 10 or higher; p123 prints "more than 10"). In dementia the clinician rates the 19-item Cornell Scale for Depression in Dementia after interviewing the patient and a caregiver or nurse who knows the patient ([Alexopoulos et al., 1988](https://pubmed.ncbi.nlm.nih.gov/3337862/); p123 says caregivers can complete it); a score of **6 or more** has **93%** sensitivity and **97%** specificity for depression in dementia (<a href="?chapter=8#p123">p123</a>).
+**Screen with the Patient Health Questionnaire-2 (PHQ-2) and confirm with PHQ-9.** Ask about depressed mood and anhedonia over the past 2 weeks. Follow a positive PHQ-2 with the nine-item PHQ-9 to monitor severity. A PHQ-9 score of 10 or more has 88% sensitivity and 88% specificity for major depression.
+
+**Use the Cornell Scale for Depression in Dementia.** Clinicians score this 19-item scale after interviewing both the patient and a caregiver or nurse. A Cornell score of 6 or more gives 93% sensitivity and 97% specificity for depression in dementia.
+
+<p class="section-sources">Sources: <a href="?chapter=8#p123">Hazzard p. 123</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1495268/">Kroenke et al., 2001</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/3337862/">Alexopoulos et al., 1988</a>.</p>
 
 ## Function
 
-**Separate what a person can do from what another person does for them.** Function summarizes the overall impact of health conditions in the person's environment and support system; a change in function should prompt diagnostic evaluation and intervention, self-perceived difficulty with tasks is an early indicator of impending disability, and function helps monitor treatment and plan long-term care. Bathing, dressing, toileting, continence, grooming, feeding and transferring are basic activities of daily living (BADLs). Shopping, transportation, telephone use, meals, housework, home repair, laundry, managing medicines and finances are instrumental (IADLs). Occupational, recreational and social roles are advanced activities (AADLs); they vary between people and may help monitor function before disability develops. Ask who helps, with which part of the task and why. Giving up a valued role or finding a task increasingly difficult can precede outright dependence. [Pages 118 and 123](?chapter=8#ch8-function).
+**Distinguish what a person can do from what others do for them.** Function reflects the net impact of health conditions within a person's environment and support system. Any functional change should trigger diagnostic evaluation, because perceived task difficulty often precedes dependence. Ask who helps, with which task step, and why.
 
-**Combine reported function with observed performance.** BADL and IADL questions are built into quality-of-life instruments such as the Short-Form 36 (SF-36) and SF-12, and in healthier people open-ended questions about how they spend their days may assess function better. Performance-based measures (directly observed tasks) exist for ambulatory, nursing-home and hospital settings, and combining self-report with performance refines prognosis. Whenever possible combine a history from the patient and family with observed performance, especially during recovery from acute illness (<a href="?chapter=8#p118">p118</a>, <a href="?chapter=8#p123">p123</a>).
+| Level | Examples | Clinical role |
+| --- | --- | --- |
+| Basic activities of daily living (BADLs) | Bathing, dressing, toileting, continence, grooming, feeding, transferring | Essential self-care; tracks severe disability |
+| Instrumental activities of daily living (IADLs) | Shopping, transportation, telephone, meals, housework, home repair, laundry, medicines, finances | Independent community living |
+| Advanced activities of daily living (AADLs) | Occupational, recreational, and social roles | Early decline before overt disability |
+
+**Combine self-report with observed performance.** Quality-of-life tools like the Short-Form 36 (SF-36) and Short-Form 12 (SF-12) include BADL and IADL items. Open-ended questions suit healthier adults, while observed performance tests refine prognosis across settings. Pairing patient and family history with direct observation helps during acute illness recovery.
+
+<p class="section-sources">Sources: <a href="?chapter=8#p118">Hazzard p. 118, 123</a>.</p>
 
 ## Frailty
 
-**Frailty is a state of heightened vulnerability.** Frailty is a clinical syndrome in which dysregulation of multiple physiologic systems reaches a critical threshold, producing heightened vulnerability to falls, fractures, hospitalization, surgical complications, disability and dependency, and death. It is conceptualized as physical (phenotypic) or as deficit accumulation, and more than 60 instruments exist, most often used for risk assessment. Effective preventive strategies include interventions that maintain muscle mass and strength and a Mediterranean diet; when frailty is identified, review advance care planning (<a href="?chapter=8#p123">p123</a>).
+**Frailty is a state of heightened vulnerability.** Multisystem dysregulation crosses a threshold, raising risks of falls, fractures, hospitalization, surgical complications, disability, and death. More than 60 instruments measure frailty as a physical phenotype or accumulated deficits.
+
+**Prevention targets muscle and planning.** Interventions focus on maintaining muscle mass and strength alongside a Mediterranean diet. Identifying frailty should also prompt an advance care planning review.
 
 ### The Clinical Frailty Scale
 
-**Ask for the usual day before assigning a Clinical Frailty Scale score.** The Clinical Frailty Scale (CFS) is an effective and rapid frailty assessment with nine levels, from very fit (1) to terminally ill (9), built on activity level, dependence in activities of daily living (ADL) and IADL, and life expectancy (<a href="?chapter=8#p123">p123</a>). Someone who lives alone can still depend on another person for shopping, bathing or dressing. Conversely, a walker can make a transfer independent. Ask separately about outside activities, housekeeping, bathing and dressing. Age alone cannot assign the score. The current nine-level scale (version 2.0, 2020) appears in <a href="?chapter=8#book-figure-8-2">Figure 8-2</a>. The older seven-level scale summarized in <a href="?chapter=42#book-table-42-3">Table 42-3</a> also describes level 6 as requiring help with both instrumental and basic activities. [Figure 8-2, p. 124](?chapter=8#exam-p124-mcq-9f480bcc831187d54db7aa64) · [Table 42-3, p. 621](?chapter=42#exam-p621-mcq-9f480bcc831187d54db7aa64).
+**Ask about a typical day before scoring the Clinical Frailty Scale (CFS).** The nine-level CFS spans 1 (very fit) to 9 (terminally ill). It reflects activity, dependence in activities of daily living (ADLs) and IADLs, and life expectancy. Age alone never assigns a score.
 
-**Levels 1–4.** At 1, the person is robust and exercises regularly. At 2, the person is fit and may be active only occasionally. At 3, medical problems are controlled but regular activity may be limited to ordinary walking. At 4 (living with very mild frailty, formerly "vulnerable"), the person is not dependent on others for daily help, but symptoms often limit activities and a common complaint is being "slowed up" or tired.
+**Probe outside activities, housekeeping, bathing, and dressing separately.** Living alone does not exclude dependence on others for bathing or shopping. Walking slowly with a walker can still be independent.
 
-**Levels 5–6.** At 5, help is needed with higher-order tasks such as finances, transportation or heavy housework, and shopping, walking outside alone, meal preparation, medicines and light housework become progressively impaired. At 6, help is needed with all outside activities and with keeping house; stairs are often a problem, bathing needs help and dressing may need minimal assistance (cuing, standby). The centenarian needs someone to go out with him and help wash and put on shoes. These details distinguish 6 from a slower independent person or someone needing instrumental help alone.
+| Score | Category | Key features |
+| --- | --- | --- |
+| 1–3 | Very fit to managing well | 1: robust, exercises regularly; 2: fit, occasionally active; 3: controlled illness, limited to ordinary walking |
+| 4 | Living with very mild frailty | Not dependent for daily help, but symptoms limit activity; often feels "slowed up" or tired |
+| 5 | Mild frailty | Needs help with higher-order tasks (finances, transport, heavy housework); progressive limits in shopping, solo walking, meals, medicines |
+| 6 | Moderate frailty | Needs help with all outside activities and housekeeping; stair problems; needs bathing help and minimal dressing assistance |
+| 7 | Severe frailty | Completely dependent for personal care (physical or cognitive), yet stable without high 6-month mortality risk |
+| 8 | Very severe frailty | Completely dependent and approaching end of life; typically cannot recover even from minor illness |
+| 9 | Terminally ill | Expected survival under 6 months in someone not otherwise living with severe frailty |
 
-**Levels 7–9.** At 7, the person is completely dependent for personal care, from a physical or cognitive cause, yet seems stable and not at high risk of dying within about six months. At 8, complete dependence accompanies approaching the end of life, and the person typically could not recover even from a minor illness. Level 9 describes an expected survival under six months in someone **not otherwise living with severe frailty** (<a href="?chapter=8#book-figure-8-2">Figure 8-2</a>, <a href="?chapter=8#p124">p124</a>). Terminal illness and extreme functional dependence answer different questions. [Pp. 123–124](?chapter=8#exam-p124-mcq-9f480bcc831187d54db7aa64).
+**Frailty generally parallels dementia severity.** In mild dementia (roughly CFS 5), patients forget recent event details, repeat questions, and withdraw socially. Moderate dementia (CFS 6) impairs recent memory and requires prompting for personal care.
 
-**Scoring frailty in dementia.** The degree of frailty generally corresponds to the degree of dementia: in mild dementia people forget the details of a recent event (though they remember the event itself), repeat questions or stories and withdraw socially; in moderate dementia recent memory is very impaired and personal care is done with prompting; in severe dementia personal care is impossible without help; in very severe dementia people are often bedfast and many are virtually mute (<a href="?chapter=8#p124">p124</a>). Mild, moderate and severe dementia generally map to CFS 5, 6 and 7 (Dalhousie CFS guidance, 2020).
+**Advanced dementia corresponds to severe frailty.** Severe dementia (CFS 7) makes personal care impossible without help. Very severe dementia often leaves patients bedfast and nearly mute.
 
 ### The physical frailty phenotype and the Vulnerable Elders Survey
 
-**How other instruments differ.** The physical frailty phenotype counts five criteria (**3 or more** of **5** indicate frailty, **1 to 2** intermediate or prefrail, and **0** robust): shrinking (unintentional loss of more than 4.5 kg [10 lb] or 5% of body weight in the past year, or a BMI below 19 kg/m²); weakness (grip strength in the lowest 20% by sex and BMI on a hand dynamometer); exhaustion (an answer of 2 or 3, meaning 3–4 days or most of the time in the last week, to "I felt that everything I did was an effort" or "I could not get going"); slowness (the slowest 20% for a 4.6-m [15-ft] walk by sex and height: **7 seconds or more** for men 173 cm or shorter and women 159 cm or shorter, **6 seconds or more** for taller men and women; the table prints these with reversed signs and "0.7 s"); and low activity (the lowest 20% on the short Minnesota Leisure Time Activity questionnaire: under 383 kcal a week for men, under 270 for women). Accumulated-deficit approaches consider a person's burden of health deficits. The VES-13 (Vulnerable Elders Survey-13) asks about age (75–84 years 1 point, 85 or older 3), perceived health (fair or poor 1), six physical tasks (1 point each for "a lot of difficulty" or "unable to do", maximum 2) and five functional difficulties caused by health (shopping, managing money, walking across the room, light housework, bathing or showering: 4 points for any "yes") (maximum **10 points**; a score of **3 or more** indicates vulnerability, with 4.2 times the risk of death or functional decline over 2 years in the original study). Choose the measure to suit the decision. With early weakness or slower gait, investigate disease and address strength, activity and nutrition while the patient can still participate. <a href="?chapter=8#book-table-8-5">Tables 8-5</a> and <a href="?chapter=8#book-table-8-6">8-6</a>, <a href="?chapter=8#p125">p125</a>–<a href="?chapter=8#p126">126</a>.
+**The physical frailty phenotype scores five criteria.** Three or more criteria indicate frailty, 1 to 2 prefrailty, and 0 robustness. Early weakness or slow gait prompts evaluation for underlying disease. Intervene with strength, activity, and nutrition while the patient can participate.
+
+| Criterion | Cutoff / definition |
+| --- | --- |
+| Shrinking | Unintentional loss > 4.5 kilograms (kg) or 5% in past year, or BMI < 19 kg/m² |
+| Weakness (lowest 20% grip strength) | Men: <= 29 kg (BMI <= 24), <= 30 kg (BMI 24–28), <= 32 kg (BMI > 28); Women: <= 17 kg (BMI <= 26), <= 18 kg (BMI 26–29), <= 21 kg (BMI > 29) |
+| Exhaustion | Answer of 2 or 3 (3–4 days or most of week) to "everything was an effort" or "could not get going" |
+| Slowness (4.6-meter [15-foot] walk) | >= 7 seconds (men <= 173 cm, women <= 159 cm); >= 6 seconds (taller men and women) |
+| Low activity | Minnesota Leisure Time Activity < 383 kilocalories/week (men) or < 270 kilocalories/week (women) |
+
+**A Vulnerable Elders Survey-13 (VES-13) score of 3 or more signals vulnerability.** Scored up to 10 points, 3 or more carried 4.2 times the 2-year risk of death or decline.
+
+**VES-13 points come from age, health, physical tasks, and daily activities.** Points accumulate across three groups:
+
+- Age 75–84 scores 1, age >= 85 scores 3, and fair or poor health scores 1.
+- Six physical tasks give up to 2 points: stooping, lifting 4.5 kg, reaching, small objects, 400-meter walk, heavy housework.
+- Health-related difficulty with shopping, money, walking across a room, light housework, or bathing scores 4 points.
+
+<p class="section-sources">Sources: <a href="?chapter=8#p123">Hazzard p. 123–126</a>; <a href="?chapter=8#book-figure-8-2">Figure 8-2</a>; <a href="?chapter=8#book-table-8-5">Table 8-5</a>; <a href="?chapter=8#book-table-8-6">Table 8-6</a>; Dalhousie CFS guidance, 2020; Saliba et al., 2001.</p>
 
 ## Social support, finances, environment and spirituality
 
-**Establish who helps and whether the arrangement can last.** For frail people, help from family and friends often decides whether a functionally dependent person remains at home or is institutionalized. Ask about relationships and their quality; when dependency is found, establish who helps with specific BADL and IADL tasks and whether that help is paid or voluntary, and even in healthy people ask who could assist during an illness. Be mindful of signs of abuse, neglect or exploitation in vulnerable older adults (the Israeli rules are under Israeli context). During the COVID-19 pandemic social isolation lowered quality of life and worsened mood and cognition; no single clinical tool is widely used, and research tools such as the 12-item Lubben Social Network Scale and the 20-item UCLA Loneliness Scale take time to administer (<a href="?chapter=8#p124">p124</a>).
+**Establish who helps and whether support is sustainable.** Family or friend support often decides whether a dependent person stays home or enters a facility. Identify who helps with specific BADLs and IADLs, and whether help is paid or voluntary. Also clarify who can assist during illness.
 
-**Money and the home environment.** Fixed incomes and the rising cost of medical care, paid caregivers and residential facilities can cause financial hardship that shows as medication nonadherence, weight loss or apparent self-neglect; asking about financial stress, including food insecurity, can prompt referral to social work, and patients and families need anticipatory guidance on the cost of care at home or in a facility (<a href="?chapter=8#p124">p124</a>–<a href="?chapter=8#p125">125</a>). The environmental assessment covers home safety (especially fall risk) and access to needed services such as shopping and banking, which matters once IADL dependence begins; many frail people are uncomfortable buying services online. A home safety checklist can be completed by the patient or family, and home inspections can recommend adaptive devices such as shower bars and raised toilet seats. In the CAPABLE trial, home visits by occupational therapists and registered nurses with home modifications aimed at functional goals reduced disability in low-income community-dwelling older adults compared with social visits by a research assistant. Older drivers are at higher risk of motor vehicle accidents from functional impairments, medications and medical conditions (<a href="?chapter=8#p125">p125</a>–<a href="?chapter=8#p126">126</a>).
+**Screen for social isolation and mistreatment.** Stay alert for signs of abuse, neglect, or exploitation. Social isolation worsens mood, cognition, and quality of life. Research tools include the 12-item Lubben Social Network Scale and 20-item University of California, Los Angeles (UCLA) Loneliness Scale.
 
-**Spirituality.** Spirituality, whether religious or not, influences health and quality of life, and frequent attendance at religious services is associated with lower health care use and mortality. Formal tools such as FICA and HOPE are little used in practice; simply asking whether religion or spirituality is important can tailor care, and in hospital pastoral care can help frame medical decisions (<a href="?chapter=8#p126">p126</a>).
+### Financial strain, home safety, driving, and spirituality
+
+**Assess financial strain and refer early to social work.** Fixed incomes and rising care costs cause medication nonadherence, weight loss, or apparent self-neglect. Screen for financial stress and food insecurity. Offer anticipatory guidance on care costs and refer to social work when needed.
+
+**Review home safety and driving risk.** Check home fall hazards and service access; recommend adaptive devices like shower bars or raised toilet seats. Therapist and nurse home modifications reduced disability in low-income older adults. Also review driving safety, because functional impairments and medications increase crash risk.
+
+**Ask simply about spirituality.** Spirituality, whether religious or secular, influences health and quality of life. Frequent religious service attendance associates with lower health care use and mortality. Formal tools are rarely used clinically, so simply ask whether spirituality matters to engage hospital pastoral support.
+
+<p class="section-sources">Sources: <a href="?chapter=8#p124">Hazzard p. 124–126</a>.</p>
 
 ## Goals of care and advance directives
 
-**Make the next visit actionable.** Ask about spiritual or personal priorities and a concrete goal such as bathing safely or returning to an activity. Goals of care are patient-directed wishes for a state of wellbeing to attain (sleeping through the night without pain) or maintain (continuing volunteer work), or for specific accomplishments (walking again after a stroke); they may be short or long term but should be realistic. In frail or multimorbid people goals are overarching, span several diseases and are often nonmedical (time with family, a grandchild's wedding); once elicited they focus care planning, their attainment can be measured, and they can be modified or replaced. Advance directives concern care in serious, usually acute, illness and allow the patient to appoint an enduring health-care proxy. Discuss preferences for future care early, while the person can participate (before progressive cognitive impairment or acute illness), and especially before surgery, when complications or postoperative delirium may prevent a later discussion; focus on overall goals rather than detailed interventions, revisit them whenever the condition or prognosis changes, and respect cultural differences. <a href="?chapter=8#p126">Pp. 126</a>–<a href="?chapter=8#p127">127</a>.
+**Elicit realistic, patient-directed goals of care.** Ask about personal priorities and concrete goals, such as bathing safely, sleeping pain-free, or attending a family event. In multimorbid or frail patients, goals often span diseases and focus on nonmedical priorities. These goals can guide care planning, be measured, and change over time.
+
+**Discuss advance directives early.** Advance directives guide care during serious acute illness and allow appointing an enduring health-care proxy. Hold these talks while the patient can still participate, especially before surgery when delirium or complications may arise. Focus on overall goals rather than isolated procedures, respect cultural differences, and revisit preferences when prognosis changes.
+
+<p class="section-sources">Sources: <a href="?chapter=8#p126">Hazzard p. 126–127</a>.</p>
 
 ## Assessment in the office and by telehealth
 
-**Free clinician time for follow-up.** Much of the history can come from old records, other staff, and previsit questionnaires completed by the patient or a proxy (past history, medications, prevention and function, including who helps); with validated screens they can case-find geriatric syndromes, and they can be completed electronically. Trained office staff can administer screens (10–20 minutes, at a cost in staff time), leaving the clinician to review the results and decide which domains need more evaluation; integrating screening into the office workflow with structured electronic health record (EHR) templates improved the quality of care for falls, dementia and urinary incontinence and patient-reported outcomes for falls and incontinence (<a href="?chapter=8#p127">p127</a>). In the chapter's office strategy, the previsit questionnaire gathers past history, nutrition, mood, function, environment and prevention in detail and briefly screens vision, hearing, continence, sexual function, medicines, teeth and gait or falls (it has no cognitive item); office staff screen vision, hearing (if needed), continence, gait or falls and cognition; the clinician reviews everything, screens gait and falls briefly and evaluates continence, gait or falls, mood, cognition and function in detail as needed (<a href="?chapter=8#book-table-8-7">Table 8-7</a>, <a href="?chapter=8#p128">p128</a>).
+**Streamline office assessment using previsit data and staff.** Past records, electronic previsit questionnaires, and trained staff (10–20 min) collect history and initial screens, freeing clinician time. Structured electronic health record (EHR) templates improved care quality for falls, dementia, and urinary incontinence. They also improved patient-reported fall and incontinence outcomes.
 
-**Telehealth.** Telehealth use by older adults rose by over 20% in 1 year during the COVID-19 pandemic, yet about 38% are not ready for it. Video visits require equipment and adequate hearing, vision and cognition, sometimes with help from a family member, a hired caregiver or assisted-living staff. Telehealth is not recommended when a physical examination or other diagnostic studies are needed for a diagnosis, and subtle gait findings are hard to observe, so telephone or video visits suit follow-up better than first visits; arrange an in-person visit when the examination will determine management (<a href="?chapter=8#p127">p127</a>–<a href="?chapter=8#p128">128</a>).
+**Divide screening between previsit forms and office staff.** Previsit forms cover history, nutrition, mood, function, environment, and brief syndrome screens, excluding cognition. Office staff then screen vision, hearing, continence, falls, and cognition. The clinician evaluates positive results.
+
+**Use telehealth selectively for follow-up.** Telehealth grew over 20% during coronavirus disease 2019 (COVID-19), yet roughly 38% of older adults remain unready. Video visits require working equipment plus adequate vision, hearing, and cognition, often with a caregiver. Use telephone or video mainly for follow-up, because physical exams and subtle gait signs require in-person visits.
+
+<p class="section-sources">Sources: <a href="?chapter=8#p127">Hazzard p. 127–128</a>; <a href="?chapter=8#book-table-8-7">Table 8-7</a>.</p>
 
 ## Comprehensive geriatric assessment
 
-**CGA is a team evaluation of frail older people.** Comprehensive geriatric assessment (CGA) is a systematic evaluation of frail older persons by a team of health professionals that may uncover treatable problems and lead to better outcomes. It includes physical health, function, psychological health (cognitive and affective) and socioenvironmental factors. Early randomized trials of hospital-based and rehabilitation units, which typically required several weeks of treatment, showed better survival, better function and more desirable placement (home rather than nursing home) after discharge (<a href="?chapter=8#p128">p128</a>).
+**CGA is an interdisciplinary evaluation of frail older adults.** It evaluates physical health, function, cognition, mood, and socioenvironmental factors to uncover treatable problems. Early trials of multiweek inpatient and rehabilitation units improved survival, function, and home discharge.
 
-**Each of the three steps is essential.** CGA's essential sequence is targeting appropriate patients, assessment with recommendations, then implementation, including clinician and patient adherence; assessment alone does not ensure benefit (<a href="?chapter=8#p128">p128</a>). Programs range from the most intensive (CGA, geriatric evaluation and management [GEM] and rehabilitation units: the most restrictive targeting, a large team, extensive evaluations and very high cost), through inpatient or outpatient consultation and comanagement, to the least intensive community-based and in-home outreach (the least restrictive targeting, screening and referral, relatively inexpensive). Shorter hospital stays moved many programs to post-discharge and community settings, and many newer programs aim at primary and secondary rather than tertiary prevention (<a href="?chapter=8#book-table-8-8">Table 8-8</a>, <a href="?chapter=8#p128">p128</a>–<a href="?chapter=8#p129">129</a>).
+**Three steps are essential: targeting, assessment, and implementation.** Assessment alone fails without clinician and patient adherence. Programs range from inpatient CGA, geriatric evaluation and management (GEM), and rehabilitation units to consultation, comanagement, and community outreach. Shorter hospital stays have shifted many programs toward post-discharge care and primary or secondary prevention.
 
-**Select a patient whose needs can respond to an intervention.** Targeting excludes the too sick (terminal illness, severe dementia, complete functional dependence, inevitable nursing-home placement) and the too healthy. No easily administered, validated targeting criteria exist, but chronological age, functional disability, physical illness, geriatric conditions, psychosocial conditions and previous or predicted high health care use all have randomized-trial support. The core team is a physician, nurse and social worker, drawing as needed on physical and occupational therapists, nutritionists, pharmacists, psychiatrists, psychologists, dentists, audiologists, podiatrists and opticians; a "virtual team" can assess at different sites on different days and confer by telephone or electronically (<a href="?chapter=8#p129">p129</a>).
+**Target patients who can benefit from intervention.** Exclude patients who are too healthy or too sick. Examples include terminal illness, severe dementia, total dependence, or inevitable nursing-home placement. Selection often uses age, disability, multimorbidity, geriatric syndromes, psychosocial vulnerability, or high health care use.
 
-**How to use comprehensive geriatric assessment.** The process has six elements: data gathering, discussion among the team, development of a treatment plan, implementation, monitoring the response and revising the plan. During the team discussion, identify problems that need action and might respond to treatment. Involve the patient and, where appropriate, family members in the plan; motivational interviewing asks patients for their priorities and willingness to change, making them active partners. Prioritize the major recommendations most likely to produce the desired outcomes and decide their urgency: a drug that may be causing delirium is stopped immediately; other steps can wait until the patient is more stable. Assign someone to start and complete each recommendation and plan its monitoring. The team can implement directly, advise physicians and patients verbally or by a note in the chart, or coach patients to discuss the recommendations with their physicians. The CGA team or the primary care physician monitors implementation and progress; longer and more frequent monitoring uses more resources, and some teams take over primary care for several months. When progress stalls, reevaluate the patient and resume the team discussion, re-engage the patient (readiness to change or goals may have changed), revise the plan and continue monitoring. [Pp. 128–130](?chapter=8#ch8-plan).
+**Build an interdisciplinary core and extended team.** A core team includes a physician, nurse, and social worker. Programs add therapists, pharmacists, nutritionists, psychologists, or sensory specialists as needed. Teams may also collaborate as a virtual team across care sites.
+
+### Applying CGA in six steps
+
+**Apply CGA in six structured steps.** First gather data, discuss team priorities, and build a plan with the patient and family. Use motivational interviewing to gauge readiness. Then implement recommendations, monitor progress, and revise the plan whenever progress stalls.
+
+**Prioritize urgent interventions and assign clear ownership.** Address emergencies first, such as stopping a delirium-inducing drug immediately. Assign responsibility for starting and tracking each action. Teams may implement changes directly, advise primary clinicians, or coach patients to advocate for recommendations.
+
+<p class="section-sources">Sources: <a href="?chapter=8#p128">Hazzard p. 128–130</a>; <a href="?chapter=8#book-table-8-8">Table 8-8</a>.</p>
 
 ## Evidence for comprehensive geriatric assessment and its adaptations
 
-**What the trials measured.** In virtually all CGA studies the process improved detection and documentation of geriatric problems, but identification has not always improved outcomes (<a href="?chapter=8#p130">p130</a>). Geriatric evaluation and management units, also called acute care of the elderly (ACE) units, have their physicians take over primary care with a dedicated team; in a meta-analysis of 29 trials (through 2016) more patients were living at home and fewer entered nursing homes at three to twelve months, with little or no difference in mortality or dependence ([Ellis et al., Cochrane review, 2017](https://doi.org/10.1002/14651858.CD006211.pub3); the book's sentence on these outcomes omits "no"). Earlier studies were more favorable than recent ones, suggesting that usual hospital care may be improving, and mobile ACE services reproduce the core elements without a dedicated unit. In eight randomized trials of joint hip-fracture care by a geriatrician and a surgeon, fewer patients left hospital needing a higher care level than before the fracture. The lower inpatient mortality trend was statistically inconclusive. Another meta-analysis of 12 studies found shorter stays and fewer complications, with low-quality evidence. One posthospital trial reduced readmissions without a demonstrable improvement in functional decline, acute-care visits or depression at 24 weeks; components of CGA are part of care-transition interventions that reduced rehospitalizations and emergency department visits, and CGA for patients discharged home from the emergency department reduced emergency visits and hospital admissions. [Pp. 130–131](?chapter=8#ch8-hip-fracture).
+**CGA consistently improves problem detection, while clinical outcomes vary by setting.** Inpatient geriatric evaluation and management, or acute care of the elderly (ACE), units let dedicated teams assume primary care. Mobile ACE services replicate these elements without a separate ward.
 
-**Outpatient and home programs.** Outpatient studies had inconsistent results: some improved quality of care and functional decline, but there was no benefit on hospitalization or nursing-home placement, and a meta-analysis of controlled trials found no survival benefit. Home assessment programs are preventive and aimed at people at low rather than high risk of nursing-home admission; meta-analyses found them consistently effective in reducing functional decline when a clinical examination was part of the assessment, and in reducing overall mortality among younger patients (73–78 years). The best evidence for CGA is for inpatient geriatric units and home assessments of young-old patients (<a href="?chapter=8#p118">p118</a>, <a href="?chapter=8#p131">p131</a>).
+**Strongest evidence favors inpatient units and young-old home visits.** Earlier inpatient trials showed stronger benefits than newer ones, suggesting baseline hospital care has improved. Overall, the best evidence supports inpatient geriatric units and preventive home visits for adults aged 73–78 years.
 
-**Specialty adaptations.** Geriatric comanagement of frail patients on nongeriatric wards decreased length of stay and improved function in meta-analyses. CGA has been adapted to oncology, cardiology (patients with aortic stenosis evaluated for transcatheter aortic valve replacement [TAVR]), emergency department post-discharge care, inpatient orthopedics and preoperative evaluation, and built into stroke and heart-failure disease-management programs (<a href="?chapter=8#p131">p131</a>).
+| Setting / model | Key outcomes | Notes |
+| --- | --- | --- |
+| Inpatient ACE / GEM units (29 trials) | More living at home at 3–12 months (relative risk [RR] 1.06); fewer in nursing homes (RR 0.80) | Little or no change in mortality or dependence |
+| Surgical / hip-fracture comanagement (8–12 trials) | Fewer discharged to higher care level (RR 0.71); shorter stay, fewer complications | Mortality trend inconclusive; low-quality complication evidence |
+| Posthospital & emergency department (ED) transitions | Lower readmissions and repeat ED visits | No clear 24-week gain in function or depression |
+| Outpatient CGA | Some gains in care quality and functional decline | No survival, hospitalization, or nursing-home benefit |
+| Preventive home visits (low-risk adults) | Reduced functional decline when clinical exam included; lower mortality at ages 73–78 | Aimed at primary/secondary prevention |
 
-**Tumor stage and ability to undergo treatment answer different questions.** An older man with lung cancer had fallen, been hospitalized and left his own home. Establish his previous and present function, cognition, mood, nutritional status, medication burden and support. Ask what outcomes he would accept. Findings can change the treatment choice or identify barriers that the team can address. Symptom treatment and family support can proceed alongside anticancer treatment. The chapter gives chemotherapy as an example of specialty adaptation; the cancer chapter adds that the assessment can identify patients aged 65 or older at increased risk of chemotherapy toxicity and should be incorporated in the care of older adults with cancer (<a href="?chapter=88#p1388">p1388</a>, <a href="?chapter=88#p1393">p1393</a>). [Pp. 128–131](?chapter=8#ch8-oncology)
+**Specialty adaptations extend CGA beyond geriatric wards.** Nongeriatric ward comanagement shortens hospital stays and improves function. CGA now guides cardiology (transcatheter aortic valve replacement [TAVR] evaluation), orthopedics, preoperative care, and ED discharge. It is also used in stroke, heart failure, and oncology.
 
-> **Current practice: Geriatric assessment in older adults with cancer.** ASCO (American Society of Clinical Oncology) recommends geriatric assessment for every patient older than 65 with cancer, covering physical and cognitive function, emotional health, comorbid conditions, polypharmacy, nutrition and social support, to find vulnerabilities that oncology assessments miss, and geriatric-assessment-guided management for those receiving systemic therapy who have deficits. In the GAP70+ trial (age 70 or older, incurable cancer), giving oncologists the assessment with management recommendations lowered grade 3–5 toxicity (51% versus 71%; relative risk 0.74) and falls over 3 months, with similar survival at 6 months. [ASCO 2023 guideline](https://doi.org/10.1200/JCO.23.00933) · [GAP70+, Lancet 2021](https://pubmed.ncbi.nlm.nih.gov/34741815/).
+**In oncology, tumor stage does not predict treatment tolerance.** When a newly staged older adult shows functional decline or falls, assess baseline status and acceptable treatment goals. Evaluate function, cognition, mood, nutrition, medications, and social support. CGA identifies patients aged 65 or older at higher chemotherapy toxicity risk and guides supportive care.
+
+> Current practice (not the book): American Society of Clinical Oncology recommends geriatric assessment for all patients over 65 with cancer to guide systemic therapy, reducing grade 3–5 toxicity (51% versus 71%; relative risk 0.74) and falls.
+
+<p class="section-sources">Sources: <a href="?chapter=8#p118">Hazzard p. 118, 130–131</a>; <a href="?chapter=88#p1388">p. 1388, 1393</a>; <a href="https://doi.org/10.1002/14651858.CD006211.pub3">Ellis et al., Cochrane 2017</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/29385235/">Cochrane 2018</a>; <a href="https://doi.org/10.1200/JCO.23.00933">ASCO 2023</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/34741815/">GAP70+, Lancet 2021</a>.</p>
+
+## Book quirks
+
+- p120 prints "Women's Preventative Screening Initiative" instead of "Women's Preventive Services Initiative".
+- Table 8-3 (p121) reports Timed Up and Go accuracy at > 15 seconds while the p121 text uses > 12 seconds, and puts exactly 15 cm in both functional-reach bands.
+- p121 prints "Beer's Criteria" instead of "Beers Criteria".
+- Table 8-4 (p122) prints "GPCOC" instead of "GPCOG".
+- p123 prints "days backward" instead of "months backward from December" for the Ultra-Brief 2-Item Screen (UB-2).
+- p123 prints PHQ-9 > 10 (rather than >= 10) and states caregivers can complete the clinician-rated Cornell Scale.
+- Table 8-5 (p125) prints slowness cutoffs as "<= 0.7 s" and "<= 6 s" / "<= 7 s" (instead of >= 7 s and >= 6 s), omits grip-strength units (kg), and leaves superscript "a" unreferenced.
+- p130 omits the word "no" in summarizing the 29-trial inpatient CGA meta-analysis, printing that there were benefits on mortality, dependence, cognition, or length of stay.
 
 ## Key numbers
 
-**Sensory and nutrition screens**
+### What the exam asked
 
-- Vision screen: Snellen chart read at **6 m** (20 ft) with the patient's own glasses; the screen is failed when the patient cannot read every letter on the **20/40** line (<a href="?chapter=8#p119">p119</a>).
+- **2026:** Clinical Frailty Scale moderate frailty needs outside, housekeeping, bathing, and minimal dressing help.
+- **2024:** Cancer screening weighs life expectancy against test lag time, not chronological age alone.
+- **2023:** Chair stand test assesses lower-limb strength with arms crossed and chair behind patient.
+- **2022:** Perform comprehensive geriatric assessment after cancer staging to guide systemic therapy in older adults.
 
-- Current practice (not the book): the US Preventive Services Task Force (USPSTF, 2022) found the evidence insufficient to assess vision screening of asymptomatic adults aged **65** or older; the chapter cites the revised 2016 statement.
+| Number | What it means | Asked? |
+| --- | --- | --- |
+| CFS grade 6 | Moderate frailty: outside, housekeeping, bathing, minimal dressing help | 2026 |
+| > 9.5 yr | Biennial mammography cost-effective life expectancy threshold | 2024 |
+| < 10 / > 10 yr | Breast/colorectal screening: avoid < 10 yr, offer > 10 yr | 2024 |
+| > 65 yr | Cancer age cutoff requiring geriatric assessment after staging | 2022 |
+| 6 m; 20/40 | Snellen vision screen at 6 m; fail at 20/40 | — |
+| 40 dB (1, 2 kHz) | AudioScope 3 hearing screen fail; refer for audiometry | — |
+| > 4% in 1 yr | Weight loss threshold requiring evaluation | — |
+| 5% / 30 d; 10% / 180 d | Nursing-home weight change requiring evaluation | — |
+| >= 6 d/yr | Urinary leakage frequency screening positive for continence | — |
+| >= 2 falls/yr | Annual fall count best predicting future injury | — |
+| >= 12 sec | Timed Up and Go fall-risk cutoff (World Falls: > 15 sec) | — |
+| < 0.8 m/s | Gait speed (> 13 s per 10 m) raising fall risk | — |
+| < 10 M; < 9 F | 30-sec chair stand low norm (ages 80–84) | — |
+| 0–12 pts | Short Physical Performance Battery score range | — |
+| <= 10 min | Brief cognitive screen duration (Mini-Cog, MIS, GPCOG, RUDAS) | — |
+| >= 10 | PHQ-9 depression screen cutoff (88% sensitivity/specificity) | — |
+| >= 6 | Cornell Scale depression cutoff in dementia | — |
+| >= 3 of 5 | Physical Frailty Phenotype frailty cutoff (1–2 prefrail) | — |
+| >= 6–7 sec / 4.6 m | Slow walking speed criterion in Frailty Phenotype | — |
+| >= 3 of 10 | Vulnerable Elders Survey-13 (VES-13) vulnerability cutoff | — |
+| CFS 9: < 6 mo | Terminally ill life expectancy without severe frailty | — |
+| RR 1.06; RR 0.80 | Inpatient CGA raises home living (1.06), cuts nursing home (0.80) | — |
 
-- Hearing can be screened in the office before formal audiometry: a patient who says hearing has become difficult has a **positive screen** and is referred for audiologic evaluation (<a href="?chapter=8#p119">p119</a>). *Asked September 2024.*
-
-- AudioScope 3: set at **40 dB** after a **60 dB** pretone, then 500, 1,000, 2,000 and 4,000 Hz; failing **1,000 or 2,000 Hz** in both ears, or both in one ear, calls for formal audiometry; likelihood ratios for a loss of 25 or more than 30 dB: positive **3.1–5.8**, negative **0.20–0.40** (<a href="?chapter=8#p119">p119</a>, <a href="?chapter=8#book-table-8-1">Table 8-1</a>).
-
-- Whispered voice test: **three to six** random words whispered with the examiner behind the patient; patients fail if they are unable to repeat **half** of the whispered words correctly; likelihood ratios positive **5.1** and negative **0.03** for a loss of 25 or more than 30 dB (<a href="?chapter=8#p119">p119</a>, <a href="?chapter=8#book-table-8-1">Table 8-1</a>).
-
-- Hearing screening: the USPSTF (**2021**) found the evidence insufficient for asymptomatic adults aged **50** or older (I statement); the chapter says there is insufficient evidence to formally recommend it (<a href="?chapter=8#p119">p119</a>).
-
-- Weight loss of more than **4%** in the previous year prompts evaluation; obtain baseline height and weight and weigh patients at subsequent visits (<a href="?chapter=8#p120">p120</a>).
-
-- In hospital, serum **albumin** (half-life about **18 days**) may reflect baseline nutritional status; **prealbumin** (about **2 days**) may better track the response to nutritional treatment (<a href="?chapter=8#p120">p120</a>). *Asked September 2024 Basic.*
-
-- Current practice (not the book): albumin and prealbumin are negative acute-phase reactants with poor sensitivity and specificity and are not recommended as malnutrition indicators (Harrison 22e, pp. 2617–2618).
-
-- Nursing-home trigger to evaluate for malnutrition: weight loss or gain of **5% or more in 30 days** or **10% or more in 180 days** (<a href="?chapter=8#p120">p120</a>).
-
-- Urinary incontinence affects an estimated **11%–34%** of older men and **17%–55%** of older women; the 3IQ (3 Incontinence Questions) asks about leakage in the last **3 months** and classifies stress, urge or mixed incontinence, with sensitivity **86%** and specificity **60%** for stress and **75%** and **77%** for urge (Brown et al., 2006; the book says "high sensitivity and specificity") (<a href="?chapter=8#p120">p120</a>).
-
-**Falls and gait**
-
-- Three fall-screening questions at the first visit and annually: an injurious fall, **two or more falls** in the past year (the best predictor of fall-related injury), and fear of falling because of balance or gait (<a href="?chapter=8#p120">p120</a>).
-
-- **Chair stand**: watch the patient rise from a hard armless chair without using the hands; this briefly assesses quadriceps strength (<a href="?chapter=8#p121">p121</a>). *Asked June 2023.*
-
-- Timed Up and Go (TUG): rise from an arm chair, walk **3 m**, turn, walk back and sit; **12 seconds or more** flags fall risk and calls for further evaluation (CDC STEADI; the chapter text prints "longer than 12 seconds", p331 "≥ 12 seconds"); Table 8-3 reports its accuracy (sensitivity 88%, specificity 94% against a geriatrician's evaluation) at a different cutpoint, **more than 15 seconds** (<a href="?chapter=8#p121">p121</a>).
-
-- Gait speed: taking **more than 13 seconds to walk 10 m** (slower than about 0.8 m/s) makes recurrent falls more likely (likelihood ratio **2.0**) (<a href="?chapter=8#p121">p121</a>).
-
-- The **Short Physical Performance Battery (SPPB)** is made up of chair stands, standing balance and gait speed, scored from **0** (worst) to **12** (best) (<a href="?chapter=8#p121">p121</a>). *Asked September 2024.*
-
-- Current practice (not the book): the World Falls Guidelines (2022) stratify fall risk by gait speed below **0.8 m/s**, with the TUG at more than **15 seconds** as the alternative.
-
-**Article-based (not Hazzard)**
-
-- Chair stand test in the mobility-assessment article: the chair is immediately behind the patient and the **arms are crossed over the chest**, so the legs do the work without pushing off (James et al. 2021). *Asked June 2023.*
-
-**Medicines**
-
-- **Prescribing cascade**: a drug is started to treat the side effect of another prescription; every new symptom should prompt a medication review and a trial of stopping the suspected agent (<a href="?chapter=8#p121">p121</a>).
-
-- Current practice (not the book): reconcile medicines against the patient's goals. STOPP/START version 3 (2023) pairs potentially harmful treatment with important prescribing omissions; the American Geriatrics Society (AGS) Beers Criteria (2023) list potentially inappropriate medications and drug–disease and drug–drug interactions.
-
-**Cognition and mood**
-
-- US Preventive Services Task Force (USPSTF) **2020**: insufficient evidence on the benefits and harms of screening for cognitive impairment; clinicians should still assess cognition when impairment is suspected (<a href="?chapter=8#p121">p121</a>).
-
-- Cognitive screens: Mini-Cog **2–4 minutes** (sensitivity **76%**, specificity **89%**); Mini-Mental State Examination (MMSE) **7–10 minutes** (**88%**, **94%**); Montreal Cognitive Assessment (MoCA) **10–15 minutes** (**94%**, **94%**) (<a href="?chapter=8#book-table-8-4">Table 8-4</a>, <a href="?chapter=8#p122">p122</a>).
-
-- The **Confusion Assessment Method** (it has an Intensive Care Unit version) assesses acute change or fluctuating course, inattention, disorganized thinking and altered level of consciousness (<a href="?chapter=8#p123">p123</a>).
-
-- Ultra-Brief 2-Item Screen (UB-2): today's weekday and the **months backward from December** (<a href="?chapter=58#p884">Ch 58 Table 58-3, p884</a>; <a href="?chapter=8#p123">p123</a> prints days backward).
-
-- Ask about depressed mood and loss of interest over **2 weeks** (<a href="?chapter=8#p123">p123</a>).
-
-- PHQ-9 (Patient Health Questionnaire-9) score of **10 or more**: sensitivity **88%** and specificity **88%** for major depression (<a href="?chapter=8#p123">p123</a> prints "more than 10"; <a href="?chapter=65#p1012">Ch 65 p1012</a> and Kroenke 2001: 10 or higher); clinician-rated Cornell scale score of **6** or more: sensitivity **93%** and specificity **97%** for depression in dementia (<a href="?chapter=8#p123">p123</a>).
-
-**Function and frailty**
-
-- ADL (activities of daily living) levels: **basic** = bathing, dressing, toileting, continence, grooming, feeding, transferring; **instrumental** = shopping, transportation, telephone, meals, housework, home repair, laundry, medicines, finances; **advanced** = occupational, recreational and social roles (<a href="?chapter=8#p123">p123</a>).
-
-- Clinical Frailty Scale: **nine** levels, from very fit at level **1** to terminally ill at level **9** (<a href="?chapter=8#p123">p123</a>).
-
-- On the Clinical Frailty Scale (CFS), level **6** (moderate frailty) means needing help with all outside activities, keeping house, and bathing. Level **7** (severe frailty) means complete dependence for personal care, and level **9** (terminally ill) means a life expectancy of **less than 6 months** in people not otherwise living with severe frailty (<a href="?chapter=8#book-figure-8-2">Figure 8-2</a>, <a href="?chapter=8#p124">p124</a>). *Asked June 2026.*
-
-- Physical frailty phenotype (weight loss, weakness, exhaustion, slow walking, low activity): **3 or more of 5** criteria = frail, **1 to 2** = intermediate or prefrail, **0** = robust; slowness = **7 seconds or more** (shorter people) or **6 seconds or more** (taller) for a 4.6-m walk (Table 8-5 prints the signs reversed) (<a href="?chapter=8#p125">p125</a>).
-
-- **VES-13** (Vulnerable Elders Survey-13): maximum **10 points** from age, perceived health, physical tasks and functional difficulties; a score of **3 or more** indicates vulnerability (<a href="?chapter=8#p126">p126</a>).
-
-**Social context, office and telehealth**
-
-- Research tools for social isolation: Lubben Social Network Scale (**12** items) and UCLA Loneliness Scale (**20** items) (<a href="?chapter=8#p124">p124</a>).
-
-- Screens given by trained office staff take **10–20 minutes** (<a href="?chapter=8#p127">p127</a>); telehealth use by older adults rose by **over 20%** in 1 year during COVID-19, yet about **38%** are not ready for it (<a href="?chapter=8#p127">p127</a>–<a href="?chapter=8#p128">128</a>).
-
-**Comprehensive geriatric assessment**
-
-- CGA (comprehensive geriatric assessment) is a **three-step process**: targeting appropriate patients, assessment with recommendations, and implementation, including clinician and patient adherence; each step is essential for health and functional benefit (<a href="?chapter=8#p128">p128</a>).
-
-- CGA covers **four** dimensions (physical health, function, psychological health, socioenvironmental factors), and its team process has **six** elements: data gathering, team discussion, treatment plan, implementation, monitoring, revision (<a href="?chapter=8#p128">p128</a>–<a href="?chapter=8#p129">129</a>).
-
-- After cancer staging, the remaining question is fitness for treatment: **comprehensive geriatric assessment** (function, cognition, mood, nutrition, medication burden, support) can change the treatment choice; the chapter gives chemotherapy as an example of CGA adapted to a specialty (<a href="?chapter=8#p131">p131</a>). *Asked June 2022.*
-
-- Current practice (not the book): ASCO (2023 guideline) recommends **geriatric assessment** for every patient older than 65 with cancer and geriatric-assessment-guided management for those receiving systemic therapy who have deficits.
-
-- The best evidence that CGA is effective is for **inpatient geriatric units** and for **home assessments of young-old** patients (<a href="?chapter=8#p118">p118</a>).
-
-- Inpatient geriatric units (meta-analysis of **29** trials): living at home relative risk **1.06**, nursing-home admission **0.80** at 3–12 months, with little or no difference in mortality or dependence (Ellis 2017; p130 omits "no") (<a href="?chapter=8#p130">p130</a>).
-
-- Geriatric comanagement of hip fracture (meta-analysis of **eight** randomized trials): fewer discharges to a higher level of care than before admission; the fall in inpatient mortality was a nonsignificant trend (<a href="?chapter=8#p130">p130</a>).
-
-- Preventive home assessment reduced functional decline when it included a clinical examination and reduced overall mortality among younger patients (**73–78 years**) (<a href="?chapter=8#p131">p131</a>).
+<p class="section-sources">Sources: <a href="?chapter=8#p117">Hazzard p. 117–131</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9f480bcc831187d54db7aa64,mcq-e8ffe5e4732e7d63293662ad,mcq-04264ad2870fe33fb2ff62e0,mcq-d197b64bdd5cccc4cb77d9b4">Asked 4x · 2026, 2024, 2023, 2022</a></p>
 
 ## Israeli context
 
@@ -266,37 +358,99 @@ A PHQ-9 (Patient Health Questionnaire-9) score of **10 or more** has **88%** sen
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-d197b64bdd5cccc4cb77d9b4"><span>June 2022 Q27</span> Assessment after cancer staging</a> <a class="study-source-link" href="?chapter=8#p128" aria-label="8e teaching passage, p128">p128</a></p>
 
+
+
+<details class="study-self-check" data-check-key="8s:1"><summary>How is office vision screening performed with a Snellen chart, and what defines failure?</summary>
+
+<strong>At 6 m in own glasses, missing any 20/40 letter fails</strong>, detecting correctable refractive error or ocular disease. (<a href="?chapter=8#p119">p119</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="8s:2"><summary>What are the AudioScope 3 tone settings and referral criteria for formal audiometry?</summary>
+
+<strong>40 dB (60 dB pretone) at 500, 1,000, 2,000, 4,000 Hz; refer if 1,000 or 2,000 Hz fail bilaterally or both unilaterally</strong> (speech frequencies). (<a href="?chapter=8#p119">p119</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="8s:3"><summary>How is the bedside whispered voice test performed and scored?</summary>
+
+<strong>Stand behind, occlude opposite ear, whisper 3–6 items at 15–61 cm; &lt;half repeated fails</strong> (LR+ 5.1, LR− 0.03; 25 or &gt;30 dB loss). (<a href="?chapter=8#p119">p119</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="8s:4"><summary>What outpatient and nursing-home weight-change thresholds trigger nutritional evaluation?</summary>
+
+<strong>Outpatient &gt;4% loss in 1 year; nursing-home ≥5% loss/gain in 30 days or ≥10% in 180 days</strong> flags malnutrition risk. (<a href="?chapter=8#p120">p120</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="8s:5"><summary>What time window and incontinence types does the Three Incontinence Questions (3IQ) instrument evaluate?</summary>
+
+<strong>Evaluates past 3 months for stress, urge, mixed, or other-cause incontinence</strong> in primary-care women to guide subtype-specific treatment. (<a href="?chapter=8#p120">p120</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="8s:6"><summary>Which three fall-screening questions are asked at the initial visit and annually, and which best predicts fall-related injury?</summary>
+
+<strong>Ask about injurious falls, ≥2 past-year falls (best injury predictor), and fear from balance/gait problems</strong> to guide fall prevention. (<a href="?chapter=8#p120">p120</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="8s:7"><summary>What is the Timed Up and Go (TUG) protocol and cutoff flagging fall risk?</summary>
+
+<strong>Rise from armchair, walk 3 m, turn, walk back, sit; &gt;12 s (≥12 s) flags fall risk</strong>, prompting multifactorial evaluation. (<a href="?chapter=8#p121">p121</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="8s:8"><summary>What gait-speed threshold on a 10-m walk predicts recurrent falls, and what are the three components of the SPPB?</summary>
+
+<strong>&gt;13 s per 10 m (&lt;~0.8 m/s; LR 2.0) predicts recurrent falls;</strong> SPPB (0–12) assesses standing balance, chair stands, and gait speed. (<a href="?chapter=8#p121">p121</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="8s:9"><summary>What is a prescribing cascade, and what clinical action should every new symptom prompt?</summary>
+
+<strong>Starting a drug for another drug's side effect;</strong> every new symptom prompts medication review and considering culprit withdrawal to prevent polypharmacy. (<a href="?chapter=8#p121">p121</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="8s:10"><summary>How do Mini-Cog, MMSE, and MoCA compare in administration time and sensitivity/specificity?</summary>
+
+<strong>Mini-Cog takes 2–4 min (76%/89% sens/spec), MMSE 7–10 min (88%/94%), and MoCA 10–15 min (94%/94%)</strong>, trading brief speed for sensitivity. (<a href="?chapter=8#p122">p122</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="8s:11"><summary>Which four features comprise the Confusion Assessment Method (CAM) for delirium?</summary>
+
+<strong>Acute onset or fluctuating course, inattention, disorganized thinking, and altered level of consciousness</strong> rapidly detect delirium at bedside. (<a href="?chapter=8#p123">p123</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="8s:12"><summary>How is the physical frailty phenotype scored, and what distinguishes Clinical Frailty Scale levels 6, 7, and 9?</summary>
+
+<strong>Phenotype (5): 0 robust, 1–2 prefrail, ≥3 frail;</strong> CFS 6 needs outside/housekeeping/bathing help; 7 care-dependent, stable; 9 terminal (&lt;6 mo, not severely frail). (<a href="?chapter=8#p125">p125</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="8s:13"><summary>What score on the Vulnerable Elders Survey-13 (VES-13) identifies a vulnerable older adult?</summary>
+
+<strong>A score ≥3 of 10 points identifies vulnerability</strong> across age, self-rated health, physical tasks, and function, predicting higher mortality and functional decline. (<a href="?chapter=8#p126">p126</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="8s:14"><summary>What are the three essential steps and four dimensions of Comprehensive Geriatric Assessment (CGA)?</summary>
+
+<strong>Steps: targeting, assessment with recommendations, and implementation/adherence; dimensions: physical health, function, psychological health, socioenvironmental factors</strong>, guiding multidisciplinary care. (<a href="?chapter=8#p128">p128</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="8s:15"><summary>In which two settings is the evidence for Comprehensive Geriatric Assessment (CGA) strongest?</summary>
+
+<strong>Inpatient geriatric units and preventive home assessments</strong> (units: home RR 1.06, nursing-home RR 0.80, 3–12 mo; low-risk exams cut decline, mortality ages 73–78). (<a href="?chapter=8#p117">p117</a>)
+
+</details>
+
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<details class="study-self-check" data-check-key="8s:1"><summary>How is office vision screening performed with a Snellen chart, and what defines failure?</summary>Read the Snellen chart at <strong>6 m</strong> wearing the patient's own glasses; failing to read every letter on the <strong>20/40</strong> line is a positive screen (<a href="?chapter=8#p119">p119</a>).</details>
-
-<details class="study-self-check" data-check-key="8s:2"><summary>What are the AudioScope 3 tone settings and referral criteria for formal audiometry?</summary>Set at <strong>40 dB</strong> after a <strong>60 dB</strong> pretone across 500, 1,000, 2,000, and 4,000 Hz; failing <strong>1,000 or 2,000 Hz in both ears</strong>, or <strong>both frequencies in one ear</strong>, calls for formal audiometry (<a href="?chapter=8#p119">p119</a>).</details>
-
-<details class="study-self-check" data-check-key="8s:3"><summary>How is the bedside whispered voice test performed and scored?</summary>Stand behind the patient, <strong>occlude the opposite ear</strong>, and whisper <strong>three to six</strong> random words (numbers, words, or letters) at a set distance (15–61 cm); inability to repeat <strong>half</strong> correctly is a failed screen (LR+ 5.1, LR− 0.03 for 25 or &gt;30 dB loss) (<a href="?chapter=8#p119">p119</a>).</details>
-
-<details class="study-self-check" data-check-key="8s:4"><summary>What outpatient and nursing-home weight-change thresholds trigger nutritional evaluation?</summary>Outpatient weight loss of <strong>more than 4%</strong> in the previous year, or in a nursing home a weight loss or gain of <strong>5% or more in 30 days</strong> or <strong>10% or more in 180 days</strong> (<a href="?chapter=8#p120">p120</a>).</details>
-
-<details class="study-self-check" data-check-key="8s:5"><summary>What time window and incontinence types does the Three Incontinence Questions (3IQ) instrument evaluate?</summary>Developed for <strong>women in primary care</strong>, it asks about leakage over the past <strong>3 months</strong> and classifies <strong>stress, urge, mixed, or other-cause</strong> urinary incontinence (<a href="?chapter=8#p120">p120</a>).</details>
-
-<details class="study-self-check" data-check-key="8s:6"><summary>Which three fall-screening questions are asked at the initial visit and annually, and which best predicts fall-related injury?</summary>Ask about an injurious fall, <strong>two or more falls in the past year</strong> (the single best predictor of fall-related injury), and fear of falling due to balance or gait problems (<a href="?chapter=8#p120">p120</a>).</details>
-
-<details class="study-self-check" data-check-key="8s:7"><summary>What is the Timed Up and Go (TUG) protocol and cutoff flagging fall risk?</summary>Rise from an armchair, walk <strong>3 m</strong>, turn, walk back, and sit down; taking <strong>longer than 12 seconds</strong> (≥12 seconds in STEADI) flags fall risk and warrants further evaluation (<a href="?chapter=8#p121">p121</a>).</details>
-
-<details class="study-self-check" data-check-key="8s:8"><summary>What gait-speed threshold on a 10-m walk predicts recurrent falls, and what are the three components of the SPPB?</summary>Taking <strong>more than 13 seconds to walk 10 m</strong> (slower than ~0.8 m/s; LR 2.0) predicts recurrent falls; the <strong>Short Physical Performance Battery (SPPB, 0–12)</strong> combines <strong>chair stands, standing balance, and gait speed</strong> (<a href="?chapter=8#p121">p121</a>).</details>
-
-<details class="study-self-check" data-check-key="8s:9"><summary>What is a prescribing cascade, and what clinical action should every new symptom prompt?</summary>A <strong>prescribing cascade</strong> occurs when a new drug is started to treat an adverse effect of another medication; every new symptom should prompt a <strong>medication review</strong> and consideration of stopping the suspected culprit (<a href="?chapter=8#p121">p121</a>).</details>
-
-<details class="study-self-check" data-check-key="8s:10"><summary>How do Mini-Cog, MMSE, and MoCA compare in administration time and sensitivity/specificity?</summary><strong>Mini-Cog</strong> takes 2–4 min (76% sens / 89% spec), <strong>MMSE</strong> 7–10 min (88% / 94%), and <strong>MoCA</strong> 10–15 min (94% / 94%) (<a href="?chapter=8#p122">p122</a>).</details>
-
-<details class="study-self-check" data-check-key="8s:11"><summary>Which four features comprise the Confusion Assessment Method (CAM) for delirium?</summary><strong>Acute onset or fluctuating course</strong>, <strong>inattention</strong>, <strong>disorganized thinking</strong>, and <strong>altered level of consciousness</strong> (<a href="?chapter=8#p123">p123</a>).</details>
-
-<details class="study-self-check" data-check-key="8s:12"><summary>How is the physical frailty phenotype scored, and what distinguishes Clinical Frailty Scale levels 6, 7, and 9?</summary>Phenotype (weight loss, weakness, exhaustion, slow walking, low activity): <strong>0 = robust, 1–2 = prefrail, ≥3 = frail</strong> (<a href="?chapter=8#p125">p125</a>). On the 9-level <strong>Clinical Frailty Scale</strong>, level <strong>6</strong> needs help with all outside activities, housekeeping, and bathing; level <strong>7</strong> is completely dependent for personal care yet stable (not at high risk of dying within ~6 months); and level <strong>9</strong> is terminally ill (<strong>life expectancy &lt;6 months</strong>, not otherwise severely frail) (<a href="?chapter=8#p124">p124</a>).</details>
-
-<details class="study-self-check" data-check-key="8s:13"><summary>What score on the Vulnerable Elders Survey-13 (VES-13) identifies a vulnerable older adult?</summary>A score of <strong>3 or more</strong> out of 10 points (based on age, self-rated health, physical tasks, and functional difficulties) identifies vulnerability (<a href="?chapter=8#p126">p126</a>).</details>
-
-<details class="study-self-check" data-check-key="8s:14"><summary>What are the three essential steps and four dimensions of Comprehensive Geriatric Assessment (CGA)?</summary>Three steps: <strong>targeting appropriate patients, assessment with recommendations, and implementation/adherence</strong>; four dimensions: <strong>physical health, function, psychological health, and socioenvironmental factors</strong> (<a href="?chapter=8#p128">p128</a>).</details>
-
-<details class="study-self-check" data-check-key="8s:15"><summary>In which two settings is the evidence for Comprehensive Geriatric Assessment (CGA) strongest?</summary><strong>Inpatient geriatric units</strong> (higher likelihood of living at home, RR 1.06, and lower nursing-home admission, RR 0.80, at <strong>3–12 months</strong>) and <strong>preventive home assessments</strong> in low-risk older adults (reducing functional decline if a clinical exam is included, and overall mortality in young-old patients aged <strong>73–78 years</strong>) (<a href="?chapter=8#p117">p117</a>, <a href="?chapter=8#p130">pp130–131</a>).</details>
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
@@ -304,57 +458,28 @@ A PHQ-9 (Patient Health Questionnaire-9) score of **10 or more** has **88%** sen
 <h3 id="hams-ch07">Ham's chapter 7: Geriatric Assessment</h3>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>When and how to assess</strong></p>
 <ul>
-<li>Do the geriatric assessment when the patient is <strong>stable</strong>: an acutely ill or hospitalized patient may be delirious or temporarily unable to perform ADLs/IADLs, so the baseline is misread. A complete assessment usually takes a <strong>series of visits</strong>. <span class="hams-cite">(Ham's p. 54)</span></li>
-<li>With cognitive impairment the assessment must include a <strong>care partner</strong> for collateral history (if absent: schedule a close follow-up with them, add them by speakerphone, or call them after the visit). <span class="hams-cite">(Ham's p. 54)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Function, nutrition and frailty tools</strong></p>
-<ul>
-<li>Of all ADLs, <strong>bathing</strong> is the one older adults most often cannot do alone, which is why home-health care supplies bath aides. <span class="hams-cite">(Ham's p. 54)</span></li>
-<li>New trouble with <strong>IADLs can come before</strong> a drop on brief cognitive screens; it is a reason to test cognition in more depth. <span class="hams-cite">(Ham's p. 54)</span></li>
-<li>Named instruments: <strong>Katz index</strong> (ADLs), <strong>Lawton scale</strong> (IADLs), plus the <strong>OARS</strong> questionnaire or the <strong>Functional Activities Questionnaire (FAQ)</strong>; nutrition by <strong>MNA</strong> or <strong>SNAQ</strong> (Simplified Nutritional Appetite Questionnaire). <span class="hams-cite">(Ham's p. 54)</span></li>
-<li>The <strong>FRAIL scale</strong> is a brief frailty tool that also predicts mortality; the Fried phenotype and the Rockwood Clinical Frailty Scale may be hard to use in primary care because of their length. <span class="hams-cite">(Ham's p. 54–55)</span></li>
+<li>Assess when the patient is <strong>clinically stable</strong>; acute illness or delirium misreads baseline function, and full assessment often spans several visits. <span class="hams-cite">(Ham's p. 54)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>The 5Ms framework</strong></p>
 <ul>
-<li>The <strong>5Ms</strong> (Tinetti): <strong>Mind</strong> (memory and mood), <strong>Mobility</strong> (falls, balance, walking), <strong>Medications</strong> (high-risk drugs, polypharmacy, deprescribing), <strong>Multicomplexity</strong> (social support, comorbidities, access to care) and <strong>What Matters Most</strong>. <span class="hams-cite">(Ham's p. 55)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Mind and mobility</strong></p>
-<ul>
-<li>Ask whether the patient has ever had <strong>delirium</strong> in a previous illness or hospitalization as part of the cognitive history. <span class="hams-cite">(Ham's p. 55)</span></li>
-<li>Low performance on the <strong>Timed Up and Go</strong> is associated not only with falls risk but also with <strong>long-term care use and mortality</strong>; the <strong>30-second chair stand</strong> is the other named fall-risk test. <span class="hams-cite">(Ham's p. 56)</span></li>
+<li><strong>5Ms framework:</strong> Mind, Mobility, Medications, Multicomplexity, and What Matters Most. <span class="hams-cite">(Ham's p. 55)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Medications</strong></p>
 <ul>
-<li><strong>Polypharmacy</strong> = regular use of <strong>five or more</strong> medications; associated with physical and cognitive impairment, falls and hospitalization. <span class="hams-cite">(Ham's p. 56)</span></li>
-<li>To uncover nonadherence, first say that skipping doses a few times a week is common, then ask how often it happens. Screen for drug-cost burden with a single direct question about whether paying for medicines is hard. Ask specifically about over-the-counter products labelled <strong>"PM"</strong>. <span class="hams-cite">(Ham's p. 56)</span></li>
+<li><strong>Polypharmacy:</strong> regular use of <strong>five or more</strong> medications; ask specifically about over-the-counter products labeled <strong>"PM"</strong>. <span class="hams-cite">(Ham's p. 56)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Multicomplexity: caregiver, social, alcohol</strong></p>
 <ul>
-<li>Caregiving carries a high prevalence of <strong>depression and anxiety</strong>; burnout can be measured with the <strong>Zarit Burden Interview</strong>, and rising burden signals the need to step up care (more care partners, paid aides or a facility). <span class="hams-cite">(Ham's p. 57)</span></li>
-<li>The <strong>Structural Vulnerability Checklist</strong> is an efficient way to review social drivers that affect a patient's health. <span class="hams-cite">(Ham's p. 57)</span></li>
-<li>The <strong>volume of distribution for alcohol declines with age</strong>, so regular intake should be reduced accordingly; quantify usual substance use because of the risk of <strong>withdrawal and associated delirium</strong>. <span class="hams-cite">(Ham's p. 57)</span></li>
+<li><strong>Caregiver burnout:</strong> screen with the <strong>Zarit Burden Interview</strong>; rising burden signals the need for additional care support. <span class="hams-cite">(Ham's p. 57)</span></li>
+<li><strong>Alcohol:</strong> volume of distribution declines with age, so reduce recommended intake and quantify use to anticipate <strong>withdrawal delirium</strong>. <span class="hams-cite">(Ham's p. 57)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Geriatric review of systems</strong></p>
 <ul>
-<li>Hearing impairment most often begins <strong>after age 75</strong>, is mostly <strong>high-frequency and bilateral</strong>, and is a risk factor for dementia; a pocket talker or amplifier during visits improves communication. <span class="hams-cite">(Ham's p. 58)</span></li>
-<li>Do a nutritional assessment when weight has fallen unintentionally by <strong>more than 5% in 6 months</strong>, or when BMI is <strong>low</strong>; compare weight against last year's. <span class="hams-cite">(Ham's p. 58)</span></li>
-<li>Differs from Hazzard p. 120: Ham's trigger for nutritional assessment is unintended loss of <strong>more than 5% in 6 months</strong> (or a low BMI); Hazzard's is loss of <strong>more than 4% within the previous year</strong>. <span class="hams-cite">(Ham's p. 58)</span></li>
-<li>The <strong>International Prostate Symptom Score</strong> helps diagnose prostatic obstruction but has a <strong>high false-positive rate</strong>. <span class="hams-cite">(Ham's p. 58)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>What matters most</strong></p>
-<ul>
-<li>Use a structured method to find what matters most: <strong>Patient Priorities Care</strong> (online clinician training, with a website for patients) or the <strong>IHI "What Matters"</strong> toolkit. Without either, start by asking the patient what matters to them and what gives them joy. <span class="hams-cite">(Ham's p. 58)</span></li>
+<li><strong>Nutritional assessment trigger:</strong> Ham's uses unintended weight loss of <strong>more than 5% in 6 months</strong> (or low body mass index), whereas Hazzard uses <strong>more than 4% in 1 year</strong>. <span class="hams-cite">(Ham's p. 58)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Physical examination</strong></p>
 <ul>
-<li>Orthostatic vital signs are part of routine vitals: BP sitting or supine, then at <strong>1 and 3 minutes</strong> after standing; orthostatic hypotension = systolic drop <strong>&gt;20 mmHg</strong> or diastolic drop <strong>&gt;10 mmHg</strong>, increasing with age through altered baroreceptor sensitivity. <span class="hams-cite">(Ham's p. 59)</span></li>
-<li>Visual acuity on a Snellen chart or Rosenbaum card (with corrective lenses): <strong>worse than 20/40</strong> is the cut-off for visual impairment; the whisper test detects inability to hear speech, after excluding occluding cerumen. <span class="hams-cite">(Ham's p. 59)</span></li>
-<li>Findings usually harmless in older adults: <strong>dry basal crackles</strong>, atrial or ventricular <strong>ectopy</strong>, a <strong>fourth heart sound</strong> (common even without hypertension or heart disease) and <strong>systolic murmurs</strong> from aortic sclerosis. By contrast a <strong>third heart sound usually means disease</strong>, pointing to heart failure. <span class="hams-cite">(Ham's p. 59)</span></li>
-<li>Incontinence exam: locate the urethral meatus and ask the patient to cough (leakage = <strong>stress incontinence</strong>), look for cystocele; rectal exam for sphincter tone, impaction and perirectal hygiene; abdominal colonic fullness suggests impaction as the cause of fecal soiling. <span class="hams-cite">(Ham's p. 59)</span></li>
-<li>Cane or walker height: with the patient standing and arms hanging straight, the handle should reach the <strong>wrist crease</strong>. <span class="hams-cite">(Ham's p. 59)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tests</strong></p>
-<ul>
-<li>There are <strong>no standard lab tests or imaging</strong> required in a geriatric assessment; order them by conditions, risk factors, symptoms and preferences, weighing false positives, incidental findings and cost. <span class="hams-cite">(Ham's p. 59)</span></li>
+<li><strong>Orthostatic vitals:</strong> measure at <strong>1 and 3 minutes</strong> after standing; orthostatic hypotension is a systolic drop <strong>&gt;20 millimeters of mercury</strong> or diastolic drop <strong>&gt;10 millimeters of mercury</strong>. <span class="hams-cite">(Ham's p. 59)</span></li>
+<li><strong>Exam norms:</strong> dry basal crackles, ectopy, a fourth heart sound, and aortic sclerosis murmurs are often benign; a <strong>third heart sound</strong> usually signals heart failure. <span class="hams-cite">(Ham's p. 59)</span></li>
 </ul>
 </div>
