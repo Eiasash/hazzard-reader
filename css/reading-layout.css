@@ -60,10 +60,7 @@ body #reader .reading-finished .reading-toggle {color:var(--muted);font-weight:4
 #copy .reading-end-test:not([open]) {display:none}
 #copy .reading-end-test[open]>summary {color:var(--ink);font-weight:600}
 #cramBody .cram-primary-list {display:grid;gap:.4em}
-#cramBody .cram-all {margin:1em 0}
-#cramBody .cram-all>summary {min-height:42px;cursor:pointer;font:600 var(--type-control)/1.4 var(--ui)}
 #cramBody .cram-card[open] {background:var(--surface)}
-#cramBody .cram-open-label {flex:none;white-space:nowrap;color:var(--accent);font:600 var(--type-small)/1.4 var(--ui)}
 
 /* Only the first expandable term in each section needs a visible dotted mark. */
 :is(#copy,#cramBody,#revisionCards) .study-abbr:not([data-abbr-section-first]) {text-decoration:none!important}

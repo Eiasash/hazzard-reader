@@ -122,7 +122,7 @@ window.HazzardPlan = (() => {
     // The explanation of what the date does is behind the (i) beside the field.
     note.textContent = value ? left === null ? 'Exam date has passed' : left === 0 ? 'Exam is today' : left + (left === 1 ? ' day left' : ' days left') : '';
   }
-  addEventListener('DOMContentLoaded', () => {
+  function bindSettings(){
     const input = document.getElementById('examDateInput'); if (!input) return;
     input.dir='ltr';
     input.addEventListener('change', () => {
@@ -154,11 +154,10 @@ window.HazzardPlan = (() => {
       input.value = '';input.removeAttribute('aria-invalid');syncSettings();
     });
     syncSettings();
-  });
+  }
   addEventListener('hazzard-plan-change', syncSettings);
   addEventListener('hazzard-storage-status', syncSettings);
-  window.HazzardStorage?.ready?.then?.(syncSettings);
   addEventListener('storage', event => { if (event.key === KEY || event.key === null) dispatchEvent(new Event('hazzard-plan-change')); });
   const clock = seconds => { const s = Math.max(0, Math.round(seconds)); const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), r = s % 60; return (h ? h + ':' + String(m).padStart(2, '0') : m) + ':' + String(r).padStart(2, '0'); };
-  return {KEY, TAGS, SUBSPEC_PACE, BASIC_PACE, empty, valid, canonical, merge, read, write, examDate, daysLeft, setExamDate, capDue, errorFor, errors, setError, timer, paperId, startTimer, stopTimer, clock, daysBetween, syncSettings};
+  return {KEY, TAGS, SUBSPEC_PACE, BASIC_PACE, empty, valid, canonical, merge, read, write, examDate, daysLeft, setExamDate, capDue, errorFor, errors, setError, timer, paperId, startTimer, stopTimer, clock, daysBetween, bindSettings, syncSettings};
 })();

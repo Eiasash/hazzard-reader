@@ -251,17 +251,14 @@ window.HazzardCram = (() => {
       statusText = (rows.length - 1) + ' chapters and Israeli law, ' + note;
     }
     if(!rows){body.textContent=statusText;return;}
-    const weak=rows.filter(r=>HazzardStats.firstTry(r).enough).sort((a,b)=>HazzardStats.firstTry(a).percent-HazzardStats.firstTry(b).percent).slice(0,5);
-    const selected=weak.length?weak:rows.slice(0,5),topIds=new Set(selected.map(r=>r.id));
-    function card(r,featured){
+    function card(r){
       const title=r.id==='law'?r.title:r.id+' · '+r.title,score=HazzardStats.firstTry(r);
       const progress=score.enough?score.percent+'% right first time':(r.answered?r.answered+' answered':'');
       return '<details class="cram-card" data-cram-chapter="'+esc(r.id)+'"><summary><span class="cram-head"><span dir="auto">'+esc(title)+'</span>'+
-        (progress?'<small class="cram-rank">'+esc(progress)+'</small>':'')+'</span><span class="cram-open-label">'+(featured?'Start':'Key numbers')+'</span></summary><div class="cram-chapter"></div></details>';
+        (progress?'<small class="cram-rank">'+esc(progress)+'</small>':'')+'</span></summary><div class="cram-chapter"></div></details>';
     }
     body.innerHTML='<p>Open a chapter to review the numbers and thresholds used in exam questions.</p>'+
-      '<div id="cramNumbers"><section class="cram-primary-list"><h2>'+(weak.length?'Your weakest topics':'High-yield chapters')+'</h2>'+selected.map(r=>card(r,true)).join('')+'</section>'+
-      '<details class="cram-all"><summary>All chapters</summary>'+rows.filter(r=>!topIds.has(r.id)).map(r=>card(r,false)).join('')+'</details></div>';
+      '<section id="cramNumbers" class="cram-primary-list"><h2>High-yield chapters</h2>'+rows.map(card).join('')+'</section>';
 
     function renderLawCramSlot(slot, r) {
       slot.replaceChildren();
@@ -320,7 +317,6 @@ window.HazzardCram = (() => {
       for (const id of openIds) {
         const d = body.querySelector('details[data-cram-chapter="' + CSS.escape(id) + '"]');
         if (d) {
-          const all=d.closest('.cram-all');if(all)all.open=true;
           d.open = true;
           const slot = d.querySelector(':scope > .cram-chapter');
           const r = byId.get(id);

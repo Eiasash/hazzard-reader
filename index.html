@@ -152,7 +152,7 @@ window.HazzardTip = (id, label, text) => '<button type="button" class="tip" popo
   const urls=['manifest.json','data/mcq/id-aliases.json'];
   if(isHome||query.has('home')||query.has('tab')||query.has('stats')||query.get('review')==='1'||id==='bank'||query.get('view')==='questions')urls.push('data/home-question-summary.json');
   if((id==='bank'&&!query.has('practiceResume')&&!query.has('review')&&!query.has('redo')&&!query.has('q')&&!query.has('concepts')&&!query.has('concept'))||query.get('view')==='questions')urls.push('data/mcq/directory-start.json');
-  if(query.get('focus')==='revision'||query.get('panel')==='revision'||query.get('panel')==='cram'){
+  if(query.get('panel')==='revision'||query.get('panel')==='cram'){
     urls.push('data/cram-key-numbers.json');
   }
   const readingRoute=/^(?:\d+s?|laws?|articles)$/.test(id||'')&&!query.has('tab')&&query.get('view')!=='questions';
@@ -161,7 +161,8 @@ window.HazzardTip = (id, label, text) => '<button type="button" class="tip" popo
   early.get=key=>rawEarlyGet(key)?.then(r=>r.clone());
   function start(url){
     if(!url||early.has(url))return;
-    const job=fetch(url);job.catch(()=>{});early.set(url,job);
+    const secondary=url==='data/home-question-summary.json'||url==='data/mcq/id-aliases.json';
+    const job=fetch(url,{priority:secondary?'low':'auto'});job.catch(()=>{});early.set(url,job);
   }
   urls.forEach(start);
   if(readingRoute){
@@ -176,9 +177,7 @@ window.HazzardTip = (id, label, text) => '<button type="button" class="tip" popo
 })();
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<script defer src="js/reader-health.js"></script>
-<script defer src="js/reader-debug.js"></script>
-<script defer src="js/reading-companion.js"></script>
+
 <title>Hazzard Reader</title>
 <script>if(!location.search&&!location.hash)document.documentElement.dataset.resolvingRoot='';</script>
 <meta name="description" content="A quiet reading desk for geriatrics study.">
@@ -777,7 +776,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
     </section>
     <section class="home-daily" aria-labelledby="homeDailyHeading">
       <h2 id="homeDailyHeading">Practice</h2>
-      <a class="primary home-start-today" id="homeStartToday" href="?chapter=bank&amp;review=1&amp;today=1"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5l11 7-11 7z"/></svg><span class="home-plan-label"><span class="home-plan-title"><strong>Today</strong><span aria-hidden="true"> · </span><span id="homeStartTodayCount" role="status">Loading…</span></span><small data-today-extras></small></span></a>
+      <a class="primary home-start-today" id="homeStartToday" href="?chapter=bank&amp;review=1&amp;today=1"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5l11 7-11 7z"/></svg><span class="home-plan-label"><span class="home-plan-title"><strong>Today</strong><span aria-hidden="true"> · </span><span id="homeStartTodayCount" role="status"></span></span><small data-today-extras></small></span></a>
       <button type="button" id="homeFlashDue" data-home-experienced hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="7" width="13" height="10" rx="2"/><path d="M7.5 4h11a2 2 0 0 1 2 2v8"/></svg><span>Flashcards</span><span data-flash-due hidden></span><span aria-hidden="true">›</span></button>
       <p id="homeAnsweredToday" class="meta" hidden></p>
     </section>
@@ -800,7 +799,12 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
   <section id="libraryDrugMatches" hidden><h2>Drugs and classes</h2><ul class="rows"></ul></section>
   <details id="harrisonResults" class="library-result-group" hidden><summary>Harrison lessons</summary><ul class="rows"></ul></details><p id="chapterSearchStatus" class="meta" role="status" hidden></p><details id="chapterPassageGroup" class="library-result-group" hidden><summary>In book and summary text</summary><ul class="rows" id="chapterResults" hidden></ul></details><details id="bankSearchGroup" class="library-result-group" hidden><summary>In questions</summary><ul class="rows" id="bankSearchResults"></ul></details><ul class="rows" id="chapterRows"></ul><p id="noChapters" hidden>No matches.</p>
 </div>
-</main><nav id="fastScroll" hidden aria-label="Fast scroll"><button type="button" id="fastScrollTop" aria-label="Jump to top" title="Jump to top">↑</button><div id="fastScrollTrack" aria-hidden="true"><div id="fastScrollThumb"></div></div><button type="button" id="fastScrollBottom" aria-label="Jump to bottom" title="Jump to bottom">↓</button></nav><button id="readerTools" class="reader-tools" data-panel="tools" aria-label="Reading tools" aria-controls="panel" aria-expanded="false" aria-haspopup="dialog" title="Reading tools"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M5 3v18M12 3v18M19 3v18"/><path d="M2 8h6M9 16h6M16 7h6" stroke-width="3"/></svg></button>
+</main><div id="bottomSlot"><nav id="appTabs" aria-label="Main navigation">
+<a href="?home=1" data-view="desk" data-tab="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v12h14V9M10 21v-7h4v7"/></svg><span>Home</span></a>
+<a href="?tab=chapters" data-view="library" data-tab="chapters"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h7l2 2 2-2h7v15h-7l-2 2-2-2H3zM12 6v15"/></svg><span>Chapters</span></a>
+<a href="?practice=1" data-panel="practice" data-tab="practice"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="m8 9 2 2 5-5M8 16h8"/></svg><span>Practice</span></a>
+<a href="?tab=settings" data-panel="tools" data-tab="tools"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="m9 3 1-2h4l1 2 2 1 2-.3 2 3-1.1 1.8.1 2.2 1.5 1.6-1 3.5-2.2.5-1.6 1.6-.5 2.1-3.5 1-1.7-1.4-2.2-.1L6.9 21l-3-2 .3-2-1.1-2L1 14v-4l2-1 1-2-.3-2 3-2L9 4z"/></svg><span>Settings</span></a>
+</nav></div><nav id="fastScroll" hidden aria-label="Fast scroll"><button type="button" id="fastScrollTop" aria-label="Jump to top" title="Jump to top">↑</button><div id="fastScrollTrack" aria-hidden="true"><div id="fastScrollThumb"></div></div><button type="button" id="fastScrollBottom" aria-label="Jump to bottom" title="Jump to bottom">↓</button></nav><button id="readerTools" class="reader-tools" data-panel="tools" aria-label="Reading tools" aria-controls="panel" aria-expanded="false" aria-haspopup="dialog" title="Reading tools"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M5 3v18M12 3v18M19 3v18"/><path d="M2 8h6M9 16h6M16 7h6" stroke-width="3"/></svg></button>
 
 <div id="highlightEditor" role="group" aria-label="Highlight tools" hidden>
   <div class="mark-row"><div id="inkStyle" role="group" aria-label="Highlight colour"></div><button id="markDelete" type="button" aria-label="Remove highlight" title="Remove"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 12a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1l1-12M9 7V4h6v3"/></svg></button><button type="button" id="markMore" aria-label="More highlight options" title="More" aria-expanded="false" aria-controls="markMoreList"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12v.01M12 12v.01M19 12v.01" stroke-width="3"/></svg></button></div>
@@ -823,7 +827,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <button class="quiet panel-back" data-panel="tools" id="panelBack" hidden aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">Back to settings</button>
 <p id="highlightStorageStatus" class="meta" role="status" hidden></p>
 <section data-pane="tools" data-title="Settings">
-  <small id="settingsVersion">Version v562</small>
+  <small id="settingsVersion">Version v563</small>
   <div class="settings-controls">
     <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-label="Small" title="Small" aria-pressed="true">A</button><button data-size="medium" aria-label="Medium" title="Medium" aria-pressed="false">A</button><button data-size="large" aria-label="Large" title="Large" aria-pressed="false">A</button></div>
     <span class="settings-label" id="fontLabel">Font</span><div id="fontChoices" role="group" aria-labelledby="fontLabel"><button type="button" data-font="noto" aria-pressed="true">Noto Sans</button><button type="button" data-font="inter" aria-pressed="false">Inter</button></div>
@@ -877,6 +881,10 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 
 
 
+<template id="readerModules">
+<script defer src="js/reader-health.js"></script>
+<script defer src="js/reader-debug.js"></script>
+<script defer src="js/reading-companion.js"></script>
 <script defer src="js/marked.min.js"></script>
 <script defer src="js/reader-markdown.js"></script>
 <script defer src="js/chapter-content.js"></script>
@@ -885,12 +893,12 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <script defer src="js/exam-evidence.js"></script>
 <script defer src="js/reader-sections.js"></script>
 <script defer src="js/reading-layout.js"></script>
-<script defer src="js/study-diagrams.js"></script>
+<script data-on-demand src="js/study-diagrams.js"></script>
 <script defer src="js/memory-aids.js"></script>
 <script defer src="js/search-terms.js"></script>
-<script defer src="js/practice-directory.js"></script>
+<script data-on-demand src="js/practice-directory.js"></script>
 <script defer src="js/mcq.js"></script>
-<script defer src="js/mistake-cards.js"></script>
+<script data-on-demand src="js/mistake-cards.js"></script>
 <script defer src="js/stats.js"></script>
 <script defer src="js/study-home.js"></script>
 <script defer src="js/mcq-review.js"></script>
@@ -902,9 +910,10 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <script defer src="js/study-page.js"></script>
 <script defer src="js/reader-storage.js"></script>
 <script defer src="js/settings-controls.js"></script>
-<script type="module" src="js/reader-status.js"></script>
 <script defer src="js/reader-whats-new.js"></script>
 <script defer src="js/changed-questions.js"></script>
+</template>
+<script async type="module" src="js/reader-status.js"></script>
 <script>{const bootReader=async()=>{const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const router=window.HazzardRouter;
 let launchParams=new URLSearchParams(location.search),mcq=null;
@@ -914,6 +923,7 @@ const manifestRequest=(window.HazzardEarlyFetch?.get('manifest.json')||fetch('ma
   return r.json();
 }).then(m=>({markUnitFiles:m.markUnitFiles===true,chapters:m.chapters,order:m.examYieldOrder||[],shareOrder:m.examShareOrder||m.examYieldOrder||[],examShares:m.examShares||{},loaded:true})).catch(()=>({chapters:[],order:[],shareOrder:[],examShares:{},loaded:false}));
 await HazzardStorage.ready;
+HazzardPlan.bindSettings();
 const PLACE_KEY='hazzard-place-v1',BOOKMARK_KEY='hazzard-bookmarks-v1',READING_KEY='hazzard-reading-progress-v1';
 const homeReadingKeys={reading:READING_KEY,place:PLACE_KEY,bookmarks:BOOKMARK_KEY};
 const manifestData=await manifestRequest;
@@ -1003,6 +1013,7 @@ async function buildChapterElement(chapter,yieldSteps=false){
   const id=String(chapter),entry=manifestChapters.find(e=>String(e.number)===id);
   if(!entry)throw Error('Chapter unavailable');
   const [text,layout]=await Promise.all([loadChapterText(entry),entry.textLayout?readingJSON(entry.textLayout):null]);
+  if(/^~~~(?:flow|chart)\b|^```(?:flow|chart)\b/m.test(text))HazzardLoadScript('js/study-diagrams.js').catch(()=>{});
   const html=HazzardChapterContent.renderMarkdown(text,id,imageSizes);
   if(yieldSteps&&text.length>8000)await macroYield();
   const article=document.createElement('article');article.innerHTML=html;
@@ -1163,12 +1174,13 @@ else if(typeof requestIdleCallback==='function')requestIdleCallback(()=>ensureCh
 else setTimeout(()=>ensureChapterRows(),120);
 let copy=$('#copy'),chapterTitle='Home',cid='home';
 const panel=$('#panel'),fab=$('#readerTools');
-const appTabs=document.createElement('nav');appTabs.id='appTabs';appTabs.setAttribute('aria-label','Main navigation');
+const appTabs=$('#appTabs');
 const tabIcon=path=>'<svg viewBox="0 0 24 24" aria-hidden="true">'+path+'</svg>';
-appTabs.innerHTML='<button data-view="desk" data-tab="home">'+tabIcon('<path d="m3 10 9-7 9 7M5 9v12h14V9M10 21v-7h4v7"/>')+'<span>Home</span></button>'+'<button data-view="library" data-tab="chapters">'+tabIcon('<path d="M3 4h7l2 2 2-2h7v15h-7l-2 2-2-2H3zM12 6v15"/>')+'<span>Chapters</span></button>'+
-  '<button data-panel="practice" data-tab="practice">'+tabIcon('<rect x="4" y="3" width="16" height="18" rx="2"/><path d="m8 9 2 2 5-5M8 16h8"/>')+'<span>Practice</span></button>'+
-  '<button data-panel="tools" data-tab="tools">'+tabIcon('<circle cx="12" cy="12" r="3"/><path d="m9 3 1-2h4l1 2 2 1 2-.3 2 3-1.1 1.8.1 2.2 1.5 1.6-1 3.5-2.2.5-1.6 1.6-.5 2.1-3.5 1-1.7-1.4-2.2-.1L6.9 21l-3-2 .3-2-1.1-2L1 14v-4l2-1 1-2-.3-2 3-2L9 4z"/>')+'<span>Settings</span></button>';
-fab.className='header-notebook';fab.id='headerNotebook';fab.removeAttribute('aria-haspopup');fab.removeAttribute('aria-expanded');fab.dataset.panel='notebook';fab.dataset.tab='notebook';fab.setAttribute('aria-label','Notebook');fab.title='Notebook';fab.innerHTML=tabIcon('<rect x="5" y="3" width="15" height="18" rx="2"/><path d="M3 7h4M3 12h4M3 17h4M10 8h6M10 12h6"/>')+'';document.body.append(appTabs);
+for(const link of appTabs.querySelectorAll('a')){
+  const button=document.createElement('button');button.type='button';Object.assign(button.dataset,link.dataset);
+  button.append(...link.childNodes);link.replaceWith(button);
+}
+fab.className='header-notebook';fab.id='headerNotebook';fab.removeAttribute('aria-haspopup');fab.removeAttribute('aria-expanded');fab.dataset.panel='notebook';fab.dataset.tab='notebook';fab.setAttribute('aria-label','Notebook');fab.title='Notebook';fab.innerHTML=tabIcon('<rect x="5" y="3" width="15" height="18" rx="2"/><path d="M3 7h4M3 12h4M3 17h4M10 8h6M10 12h6"/>')+'';
 const chapterHeader=document.createElement('header');chapterHeader.id='chapterHeader';
 const navBack=document.createElement('button'),navForward=document.createElement('button');
 navBack.type=navForward.type='button';navBack.id='navBack';navForward.id='navForward';
@@ -1239,7 +1251,7 @@ document.addEventListener('keydown',e=>{
     e.preventDefault();undoToast.querySelector('button').click();
   }
 });
-const bottomSlot=document.createElement('div');bottomSlot.id='bottomSlot';
+const bottomSlot=$('#bottomSlot');
 bottomSlot.append(examBar,appTabs);document.body.append(bottomSlot,markBar,undoToast);
 {let lastTabsH=0;new ResizeObserver(()=>{const zoomFactor=parseFloat(getComputedStyle(document.documentElement).zoom)||1;const height=Math.round(bottomSlot.getBoundingClientRect().height/zoomFactor);if(height&&height!==lastTabsH){lastTabsH=height;document.documentElement.style.setProperty('--tabs-height',height+'px');}}).observe(bottomSlot);}
 let examIndex=-1;
@@ -4762,9 +4774,21 @@ const lawCitationSize=new ResizeObserver(entries=>{
     }
   }
 });
+// Hidden folds and distant tables only need width measurements as they approach the reader.
+const nearbyTables=new IntersectionObserver(entries=>{
+  for(const {target,isIntersecting} of entries){
+    if(!copy.contains(target))continue;
+    const table=target.querySelector('table');
+    for(const node of [target,table].filter(Boolean)){
+      if(isIntersecting)tableWidths.observe(node);else tableWidths.unobserve(node);
+    }
+  }
+},{root:readerScroll,rootMargin:'400px 0px'});
 function measureTables(){
   lawCitationSize.disconnect();if(cid==='law'||cid==='laws')lawCitationSize.observe(copy);
-  tableWidths.disconnect();for(const node of copy.querySelectorAll('table,.table-wrap'))tableWidths.observe(node);}
+  tableWidths.disconnect();nearbyTables.disconnect();
+  for(const wrap of copy.querySelectorAll('.table-wrap'))nearbyTables.observe(wrap);
+}
 
 // ---------- top / end ----------
 // ---------- reading place: saved automatically, plus explicit saved places ----------
@@ -5348,6 +5372,7 @@ document.addEventListener('reader-scroll-bars',event=>setHeaderHidden(event.deta
       return pane?{el:pane,root:false}:null;
     }
     const sc=currentPrimaryScroller();
+    if(sc?.matches('#statsViewport,#mcqViewport.is-directory'))return null;
     if(sc?.id==='mcqViewport'&&(sc.hasAttribute('data-timed-exam')||sc.querySelector('[data-unavailable-question]')||sc.querySelectorAll('.mcq-question[data-bank-id]').length===1))return null;
     return sc?{el:sc,root:sc===document.scrollingElement}:null;
   }
@@ -6434,21 +6459,6 @@ if(/^(?:\d+s|laws|articles)$/.test(cid)){
     targetCopy._abbrReady=HazzardStudyPage.decorateAbbreviations(targetCopy,targetCid);
     window.HazzardAbbrReady=targetCopy._abbrReady;
     await targetCopy._abbrReady;
-  }else{
-    targetCopy._abbrReady=new Promise(resolve=>{
-      requestAnimationFrame(()=>setTimeout(()=>{
-        if(targetCopy.isConnected&&copy===targetCopy){
-          Promise.resolve(HazzardStudyPage.decorateAbbreviations(targetCopy,targetCid)).finally(()=>{
-            if(targetCopy.isConnected&&copy===targetCopy){
-              if(!findBar.hidden)updateFind();
-              if(lastReadingAnchor?.range&&!lastReadingAnchor.range.startContainer.isConnected)lastReadingAnchor=visibleReadingAnchor();
-            }
-            resolve();
-          });
-        }else resolve();
-      },0));
-    });
-    window.HazzardAbbrReady=targetCopy._abbrReady;
   }
 }
 // A link occupying the whole paragraph or cell is a standalone action; external links open outside standalone windows.
@@ -6475,7 +6485,9 @@ HazzardReading.arrange(copy,cid,part=>{
 });
 if(cid==='articles'||cid==='laws')for(const lesson of copy.querySelectorAll('.law-lesson'))HazzardReading.sourceSections(lesson);
 if(/^\d+$/.test(cid))HazzardReading.prepareBook(copy,cid);
-HazzardDiagrams.mount(copy);
+if(copy.querySelector('pre>code:is(.language-flow,.language-chart)')){
+  await HazzardLoadScript('js/study-diagrams.js');HazzardDiagrams.mount(copy);
+}
 installTableViewer();
 if(copy.querySelector('[data-point]'))syncPointBadges(copy);
 }
@@ -7513,6 +7525,33 @@ function disposeQuestions(){
   if(mcq){mcq.dispose?.();mcq=null;}$('#mcqViewport')?.remove();
   $('#readerViewport').classList.remove('has-study-views');readerScroll.hidden=false;readerScroll.style.visibility='';readerScroll.inert=false;questionRoute='';
 }
+let clearBookHint;
+function showBookHint(){
+  if(clearBookHint||highlightHintSeen||!readingPage||currentMode!=='read'||!(/^\d+$/.test(cid)||cid==='law'))return;
+  try{
+    if(readJSON('stage-a-display-v4',{}).highlightHintSeen||sessionStorage.getItem('hazzard-hl-tip-dismissed')==='1')return;
+    if(Object.keys(localStorage).some(key=>{
+      if(!key.startsWith('stage-a-highlights-v1:'))return false;
+      const saved=readJSON(key,{});
+      return Object.keys(saved.marks||{}).length||Object.keys(saved.ranges||{}).length;
+    }))return;
+  }catch{return;}
+  const heading=copy.querySelector('h1');
+  if(!heading)return;
+  const tip=document.createElement('aside');tip.className='read-highlight-tip';tip.dataset.readerMetadata='tip';tip.dir='ltr';tip.lang='en';
+  tip.innerHTML='<span>Tip: Press and drag any words to highlight.</span><button type="button" class="quiet">Dismiss</button>';
+  const remember=()=>{
+    if(highlightHintSeen)return;
+    highlightHintSeen=true;saveDisplay();
+    try{sessionStorage.setItem('hazzard-hl-tip-dismissed','1');}catch{}
+  };
+  const observer=new IntersectionObserver(entries=>{
+    if(entries.some(entry=>entry.isIntersecting)&&tip.isConnected){remember();observer.disconnect();}
+  },{root:readerScroll});
+  clearBookHint=()=>{observer.disconnect();tip.remove();clearBookHint=null;};
+  tip.querySelector('button').onclick=()=>{remember();clearBookHint();};
+  heading.after(tip);observer.observe(tip);
+}
 function leaveRoute(){
   flushPendingNote();finishNativeSelection();clearEraseMode();
   if(!activeURL)return;
@@ -7522,6 +7561,7 @@ function leaveRoute(){
   rememberTabVisit();
   // Store the viewport on this history entry. Opening a view never counts as study.
   history.replaceState({...history.state,hazzardSurfaceY:tabSurface()?.scrollTop||0,hazzardReaderY:readerScroll.scrollTop,hazzardWindowY:scrollY,hazzardReadingAnchor:readingReturnAnchor()},'');
+  clearBookHint?.();
 }
 async function loadArticle(id,force=false,isCurrent=null){
   const nextKey='stage-a-highlights-v1:'+id,raw=localStorage.getItem(nextKey);
@@ -7604,19 +7644,6 @@ async function loadArticle(id,force=false,isCurrent=null){
         if(stale())return;
         // Section citations such as (§15(א)) read left-to-right inside Hebrew law text; isolated inside their units.
         if(id==='law'){await HazzardLoadScript('js/law-cards.js');if(stale())return;HazzardLawCards.isolateLocators(copy);}
-        if((/^\d+$/.test(id)||id==='law')&&!copy.querySelector('.read-highlight-tip')){
-          // First use only: shown until the reader has a highlight, or dismissed for this session.
-          let dismissed=true;try{dismissed=readJSON('stage-a-display-v4',{}).highlightHintSeen||sessionStorage.getItem('hazzard-hl-tip-dismissed')==='1'||Object.keys(localStorage).some(k=>k.startsWith('stage-a-highlights-v1:')&&localStorage.getItem(k)?.length>2);}catch{}
-          if(!dismissed){
-            const tip=document.createElement('div');tip.className='read-highlight-tip';tip.dataset.readerMetadata='tip';tip.dir='ltr';tip.lang='en';
-            tip.innerHTML='<span>Tip: Press and drag any words to highlight.</span><button type="button" class="quiet">Dismiss</button>';
-            tip.querySelector('button').onclick=()=>{tip.remove();try{sessionStorage.setItem('hazzard-hl-tip-dismissed','1');}catch{}};
-            document.body.append(tip);
-            setTimeout(()=>tip.remove(),6500);
-            highlightHintSeen=true;saveDisplay();
-            try{sessionStorage.setItem('hazzard-hl-tip-dismissed','1');}catch{}
-          }
-        }
         const chEntry=orderedChapters.find(c=>String(c.number)===baseChapterId(cid));
         if(chEntry)HazzardChapterContent.presentChapter(copy,cid,chEntry.title,{hamsNotes:chEntry.hamsNotes===true});
         if(/^\d+s$/.test(cid))window.HazzardPrivateBank?.decorateStudy(copy,cid);
@@ -7641,6 +7668,7 @@ async function loadArticle(id,force=false,isCurrent=null){
     bindChapterTools();
     const baseCompanion=baseChapterId(id),companionTarget=baseCompanion==='articles'?null:currentMode==='read'?(baseCompanion==='law'?'laws':baseCompanion+'s'):baseCompanion;
     document.body.classList.toggle('with-chapter-companion',!companionCollapsed&&wideReader.matches&&reading&&currentMode!=='questions'&&!panel.open&&Boolean(companionTarget)&&manifestChapters.some(c=>String(c.number)===companionTarget));
+    if(copy.dataset.readingArranged)HazzardReading.mode(copy,HazzardRevisionFocus.requested(new URL(location.href),id));
     pane.replaceChildren(copy);if(prevCopy!==copy)prevCopy.remove();mountedId=id;
     mounted=true;
   }finally{
@@ -7656,6 +7684,17 @@ async function loadArticle(id,force=false,isCurrent=null){
   $('#studyPane').hidden=pane!==$('#studyPane');$('#readPane').hidden=pane!==$('#readPane');scrollReadingTo(0);
   if(!reusable)markDefaultDisclosures(copy);
   copy._mounting=false;
+  if(/^(?:\d+s|laws|articles)$/.test(id)&&reading){
+    const target=copy;
+    target._abbrReady||=new Promise(resolve=>requestAnimationFrame(resolve))
+      .then(()=>HazzardStudyPage.decorateAbbreviations(target,id))
+      .then(()=>{
+        if(copy!==target||!target.isConnected)return;
+        if(!findBar.hidden)updateFind();
+        if(lastReadingAnchor?.range&&!lastReadingAnchor.range.startContainer.isConnected)lastReadingAnchor=visibleReadingAnchor();
+      });
+    window.HazzardAbbrReady=target._abbrReady;
+  }
   if(copy._pendingResync){copy._pendingResync=false;resyncHighlights(false);}
   HazzardFlashcards.install(copy,id,button=>openPanel('flashcards',button),viewport,()=>setPanelExpanded(true));
   measureTables();
@@ -7675,7 +7714,7 @@ async function loadArticle(id,force=false,isCurrent=null){
 const HazzardRevisionFocus=window.HazzardRevisionFocus=(()=>{
   function on(){return copy?.dataset.summaryMode==='quick';}
   function hides(node){return !!node?.closest?.(on()?'[data-reading-full-only]':'[data-reading-quick-only]');}
-  function sync(want){document.body.classList.remove('revision-pending');HazzardReading.mode(copy,want);}
+  function sync(want){HazzardReading.mode(copy,want);}
   function requested(url,chapter){
     if(!/^(?:\d+s|laws)$/.test(chapter)||url.searchParams.get('view')==='questions')return false;
     if(url.hash?.startsWith('#search-'))return readJSON(PLACE_KEY,{}).chapters?.[chapter]?.summaryMode!=='full';
@@ -7739,20 +7778,18 @@ async function renderRoute(url,state,back,isCurrent,force=false,snap=null){
   if(!stats&&currentMode!=='questions'&&!['bank','mock'].includes(routeChapter)||opensOnHome)disposeQuestions();
   const restored={...state,hazzardView:screen[0],hazzardPane:panelName,hazzardStats:stats,hazzardFind:launchParams.get('find')==='1',hazzardExam:launchParams.get('examPages')==='1'};
   closingHistory=false;
-  // Quick revision opened from a link: keep the full page from painting before the revision view is set,
-  // so the page does not jump (sync() clears this).
   const showShort=HazzardRevisionFocus.requested(url,routeChapter);
-  if(showShort&&!stats&&!panelName)document.body.classList.add('revision-pending');
   await renderScreen(restored,activeSnap);
   if(!isCurrent())return;
   const revisionFocus=!opensOnHome&&!stats&&!panelName&&currentMode==='study'&&showShort&&!copy.dataset.notLoaded;
   HazzardRevisionFocus.sync(revisionFocus);
+  if(!opensOnHome&&!stats&&!panelName)showBookHint();
   if(!opensOnHome&&!stats){
     chapterNavigation();syncLibraryHeader();syncTabs();
     const showQuestions=currentMode==='questions'||['bank','mock'].includes(routeChapter);
     if(showQuestions&&!copy.dataset.notLoaded){
       await Promise.all([
-        HazzardLoadScript('js/question-search.js'),
+        HazzardLoadScript('js/question-search.js'),HazzardLoadScript('js/practice-directory.js'),HazzardLoadScript('js/mistake-cards.js'),
         HazzardAnswerHighlights.items().length?HazzardLoadScript('js/answer-passage-aliases.js').catch(()=>{}):null
       ]);
       if(!HazzardAnswerHighlights.items().length)HazzardLoadScript('js/answer-passage-aliases.js').catch(()=>{});
@@ -7801,7 +7838,6 @@ async function renderRoute(url,state,back,isCurrent,force=false,snap=null){
       }
     }
   }else if(hub||screen[0]==='desk'){refreshReview().catch(error=>flash(error.message,6000));}
-  if(revisionFocus)HazzardRevisionFocus.sync(true);
   if(launchParams.has('table')){const table=copy.querySelectorAll('table')[Number(launchParams.get('table'))];if(table&&!tableDialog?.open)showTable(table);}
   else if(tableDialog?.open)tableDialog.close();
   if(launchParams.get('info')==='1')showChapterInfo();else if(chapterInfo().open)chapterInfo().close();
@@ -7838,7 +7874,7 @@ async function renderRoute(url,state,back,isCurrent,force=false,snap=null){
   }
   document.dispatchEvent(new CustomEvent('reader-route-ready',{detail:{chapter:mountedId,mode:currentMode,url:url.href}}));
   }finally{
-    if(isCurrent()){loadingRoute=false;landedScrollTop=readerHasScrolled&&!$('#reader').hidden?readerScroll.scrollTop:0;document.body.classList.remove('revision-pending');}
+    if(isCurrent()){loadingRoute=false;landedScrollTop=readerHasScrolled&&!$('#reader').hidden?readerScroll.scrollTop:0;}
   }
 }
 document.addEventListener('reader-route-error',event=>{
@@ -7876,8 +7912,8 @@ const onBootError=error=>{
   if(!window.HazzardPrepareUpdate)window.HazzardPrepareUpdate=async()=>{await window.HazzardStorage?.flush();};
   if(!readyAnnounced){readyAnnounced=true;dispatchEvent(new Event('hazzard-reader-ready'));}
 };
-if(document.readyState==='loading')addEventListener('DOMContentLoaded',()=>bootReader().catch(onBootError),{once:true});
-else bootReader().catch(onBootError);
+const modules=document.querySelector('#readerModules').content.querySelectorAll('script:not([data-on-demand])');
+Promise.all(Array.from(modules,node=>HazzardLoadScript(node.getAttribute('src')))).then(bootReader).catch(onBootError);
 }</script>
 
 
