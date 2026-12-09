@@ -237,7 +237,11 @@ window.HazzardMCQ = (() => {
       const menu=document.createElement('details');menu.className='exam-actions-menu';
       menu.innerHTML='<summary aria-label="More exam actions">⋯</summary><div></div>';
       const actions=menu.lastElementChild;
-      for(const button of bar.querySelectorAll('[data-sim="exit"],[data-sim="submit"]'))actions.append(button);
+      const last=bar.querySelector('[data-sim="next"]:disabled'),submit=bar.querySelector('[data-sim="submit"]');
+      if(last&&submit){submit.classList.add('primary');last.replaceWith(submit);}
+      for(const button of bar.querySelectorAll('[data-sim="exit"],[data-sim="submit"]')){
+        if(!last||button!==submit)actions.append(button);
+      }
       bar.append(menu);
     }
     const save=page.querySelector('[data-revision="questions"]');
@@ -2257,6 +2261,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       if(flagsView)return 'Questions I reported';
       if(missedOnly)return 'Missed questions';
       if(savedOnly)return 'Saved questions';
+      if(retrySession&&params.get('from')==='past-exam')return 'Past exam practice';
       if(retrySession)return params.has('chapterMisses')?'Practice missed':'Today\u2019s mistakes';
       if(params.has('weakDrill'))return 'Weak-topic drill';
       if(redoMode)return 'Changed questions';
