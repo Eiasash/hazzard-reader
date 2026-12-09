@@ -26,7 +26,7 @@ body #desk .dashboard-resume h2 {grid-column:1;margin:0;font:600 var(--type-body
 body #desk .home-daily a.home-start-today {
   display:flex;justify-content:flex-start;align-items:center;gap:8px;min-height:38px!important;
   margin:6px 0 4px;padding:6px 10px;border:1px solid var(--accent);border-radius:8px;
-  color:var(--on-accent)!important;background:var(--accent)!important;text-decoration:none
+  color:var(--primary-text)!important;background:var(--primary-blue)!important;text-decoration:none
 }
 body #desk .home-daily a.home-start-today>.home-plan-label {display:grid;flex:1 1 auto;max-inline-size:none;gap:2px;text-align:start}
 #desk .home-plan-title,#desk .home-plan-title strong,#desk .home-plan-title #homeStartTodayCount {
