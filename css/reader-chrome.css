@@ -181,7 +181,7 @@ body #panel [data-pane=notebook] .nb-quote[aria-expanded=true] .nb-quote-text {
 }
 @media(max-width:380px) {
   body #panel [data-pane=notebook] .nb-place-row .nb-quote[aria-expanded=false] .nb-quote-text {
-    font-size:calc(var(--type-body) * .9);
+    font-size:var(--type-label);
   }
 }
 body #panel [data-pane=notebook] .nb-open {
