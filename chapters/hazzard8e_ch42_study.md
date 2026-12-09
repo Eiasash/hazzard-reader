@@ -188,12 +188,10 @@ Before procedures such as **transcatheter aortic valve implantation (TAVI)**, ma
 **Matching frailty scales to clinical data**
 
 ```flow
-Review available patient data -> match frailty tool to clinical workflow (p. 621)
-Physical performance tests -> Fried phenotype (≥3/5) or Gill 3-m walk/chair test (p. 621)
-Medical-record deficit ratio -> Frailty Index (nonlinear age rise; ceiling ~0.7) (p. 623)
-Bedside clinical judgment -> 7-tier Clinical Frailty Scale (5 mild, 6 moderate, 7 severe) (p. 621)
-Nine-domain clinical screen -> Edmonton Frail Scale (0–17; higher = more frail) (p. 621)
-Brief self-report screen -> FRAIL Scale (≥3/5) or VES-13 (≥3/10) (p. 622)
+Identify clinical setting, available time, and whether objective physical performance testing is feasible (pp. 621–622)
+Are objective physical performance tests (grip dynamometry and timed walk/chair stand) feasible at the visit (p. 621)?
+yes: Use a performance-based phenotype: Fried physical phenotype (≥3 of 5 criteria = frail, 1–2 = prefrail) or Gill 3-m walk and chair-stand test (p. 621)
+no: Match non-performance scale to data source: brief self-report (FRAIL Scale ≥3/5 or VES-13 ≥3/10), bedside 7-tier Clinical Frailty Scale (5 mild, 6 moderate, 7 severe), 9-domain Edmonton Frail Scale (0–17), or EHR deficit-ratio Frailty Index (ceiling ~0.7) (pp. 621–623)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=42#p620">Hazzard p. 620–623</a>, <a href="?chapter=42#book-table-42-3">Table 42-3</a>; <a href="?chapter=8#p124">Ch. 8 p. 124</a>, <a href="?chapter=8#book-figure-8-2">Figure 8-2</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7458601/">Rockwood and Theou (2020)</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4084863/">Morley et al. (2013)</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4515112/">Morley et al. (2012)</a>.</p>

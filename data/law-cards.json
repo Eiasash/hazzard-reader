@@ -179,7 +179,7 @@
       "sources": [
         {
           "document": "חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
-          "locator": "סעיף 67ב(א), (ג)–(ה); PDF pp. 61–62",
+          "locator": "סעיף 67ב(א), (ג)–(ה); PDF עמ׳ 61–62",
           "via": "Direct visual reading of the local statute, PDF pp. 61–62"
         },
         {
@@ -214,7 +214,7 @@
       "sources": [
         {
           "document": "israel-law-new/ng-0-2-1.pdf",
-          "locator": "נוהל 0.2.1, מהדורה 5, 01/11/2019; סעיף 3.1, definitions 4–8; pp. 2–3",
+          "locator": "נוהל 0.2.1, מהדורה 5, 01/11/2019; סעיף 3.1, הגדרות 4–8; עמ׳ 2–3",
           "via": "Direct visual reading of pp. 2–3; existing chapters/israel_law.md"
         },
         {
@@ -318,7 +318,7 @@
       "sources": [
         {
           "document": "files_circulars_mr_mr20_2009.pdf",
-          "locator": "20/2009, attached נוהל 01-09; סעיפים 3.3, 4.1, 6.3.1, 6.3.3, 11.2.2, 11.3",
+          "locator": "חוזר מינהל רפואה 20/2009, נוהל מצורף 01-09; סעיפים 3.3, 4.1, 6.3.1, 6.3.3, 11.2.2, 11.3",
           "via": "chapters/israel_law.md — חוזר 20/2009"
         }
       ],
@@ -357,7 +357,7 @@
       "sources": [
         {
           "document": "files_circulars_mk_MK08_2018.pdf",
-          "locator": "חוזר מנכ״ל 8/2018; cover / PDF p. 1",
+          "locator": "חוזר מנכ״ל 8/2018; שער / PDF עמ׳ 1",
           "via": "chapters/israel_law.md — חוזר 8/2018"
         }
       ],
@@ -392,7 +392,7 @@
         },
         {
           "document": "israel-law-new/ng-0-2-1.pdf",
-          "locator": "נוהל 0.2.1, מהדורה 5, 01/11/2019; סעיף 3.1, definitions 4–8; pp. 2–3",
+          "locator": "נוהל 0.2.1, מהדורה 5, 01/11/2019; סעיף 3.1, הגדרות 4–8; עמ׳ 2–3",
           "via": "Direct visual reading of pp. 2–3; existing chapters/israel_law.md"
         },
         {
@@ -1200,7 +1200,7 @@
         },
         {
           "document": "חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
-          "locator": "סעיף 67ב(א), (ג)–(ה); PDF pp. 61–62",
+          "locator": "סעיף 67ב(א), (ג)–(ה); PDF עמ׳ 61–62",
           "via": "Direct visual reading of the local statute, PDF pp. 61–62"
         }
       ],

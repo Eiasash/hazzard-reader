@@ -501,13 +501,10 @@ Hazzard's treatment algorithm clears impaction first, stops culprit drugs, and o
 **Impaction and outlet-delay stepwise flow**
 
 ```flow
-Suspect impaction or outlet delay -> perform DRE first (p. 1364)
-Clinical or radiologic colonic obstruction present? (p. 1378)
-yes: Give daily arachis oil retention enemas before any oral laxative (p. 1378)
-no: Clear firm rectal impaction manually + tap-water enemas (never soapsuds) (p. 1376)
-Predominant rectal outlet delay without hard stool? (p. 1379)
-yes: Step glycerin to bisacodyl suppositories post-breakfast (p. 1377)
-no: Clear colonic impaction with PEG 0.5–2 L/day if toilet access easy -> maintain senna + osmotic (p. 1378)
+Suspect fecal impaction or rectal outlet delay -> perform DRE first and exclude clinical or radiologic colonic obstruction (if obstructed, give daily arachis oil retention enemas before any oral laxative, p. 1378) (pp. 1364, 1378)
+Without obstruction, does DRE show predominant rectal outlet delay without hard stool (rather than hard rectal or proximal colonic impaction) (pp. 1376–1379)?
+yes: Step from glycerin to bisacodyl suppositories 15–30 min after breakfast (pp. 1377, 1379)
+no: Hard impaction: clear firm rectal impaction manually plus tap-water enemas (never soapsuds), or clear proximal colonic impaction with oral PEG 0.5–2 L/day when toilet access is easy -> maintain with senna plus an osmotic laxative (pp. 1376, 1378)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=87#p1372">Hazzard p. 1372–1380</a>, <a href="?chapter=87#p1355">p. 1355</a>, <a href="?chapter=87#p1367">p. 1367–1368</a>; <a href="?chapter=87#book-table-87-7">Table 87-7</a>; <a href="?chapter=87#book-table-87-9">Table 87-9</a>; <a href="?chapter=87#book-table-87-10">Table 87-10</a>; <a href="?chapter=87#book-table-87-11">Table 87-11</a>; <a href="?chapter=87#book-figure-87-6">Figure 87-6</a>; AGA-ACG 2023; AGS Beers Criteria 2023; AGA 2019; Harrison 22e p. 98.</p>
