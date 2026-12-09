@@ -215,20 +215,20 @@ window.HazzardSimulation = (() => {
         }
       }
       const sourceEl=host.querySelector('.mcq-source');
-      if(sourceEl&&target.href&&!sourceEl.querySelector('a[href]')){
-        const wrap=document.createElement('div');wrap.className='sim-review-links';
-        const link=document.createElement('a');link.href=target.href;link.className='mcq-page-link';link.dataset.standaloneLink='1';link.textContent=target.label;
-        wrap.append(link);
-        for(const extra of target.extraReadLinks||[]){
-          const extraLink=document.createElement('a');extraLink.href=extra.href;extraLink.className='mcq-page-link';extraLink.dataset.standaloneLink='1';extraLink.textContent=extra.label;
-          wrap.append(extraLink);
+      if(sourceEl&&target.href){
+        if(!exp.querySelector('.mcq-ref-bar')&&target.refLinkHref&&target.refEntry?.pages?.some(p=>p.page===target.page&&p.available&&!p.citationOnly)){
+          HazzardEvidence.linkifyReferenceParagraph(sourceEl,target.refLinkHref);
         }
-        const studyChapter=target.chapter&&examRefs?.study?.[target.chapter]?target.chapter:(/^\d+$/.test(String(q.chapter||''))&&examRefs?.study?.[String(q.chapter)]?String(q.chapter):null);
-        if(studyChapter){
-          const studyLink=document.createElement('a');studyLink.href='?chapter='+encodeURIComponent(studyChapter+'s')+'&examBack=1';studyLink.className='mcq-page-link';studyLink.dataset.standaloneLink='1';studyLink.textContent='Summary: Chapter '+studyChapter;
-          wrap.append(studyLink);
+        const wrap=document.createElement('span');wrap.className='mcq-ref-links';wrap.dataset.readerMetadata='ref-links';wrap.dir=exp.dir;
+        const linked=new Set([...sourceEl.querySelectorAll('a[href]'),...exp.querySelectorAll('.mcq-ref-bar a[href]')].map(a=>a.href));
+        for(const dest of [target,...(target.extraReadLinks||[])]){
+          const url=new URL(dest.href,location.href).href;
+          if(linked.has(url))continue;
+          linked.add(url);
+          const link=document.createElement('a');link.href=dest.href;link.className='mcq-page-link';link.dataset.standaloneLink='1';
+          link.textContent=HazzardMCQ.sourceLinkLabel(dest.label,exp.lang==='he');wrap.append(' · ',link);
         }
-        sourceEl.prepend(wrap);
+        if(wrap.childElementCount)sourceEl.append(wrap);
       }
       const qEl=host.querySelector('.mcq-question');
       if(qEl){
@@ -344,10 +344,10 @@ window.HazzardSimulation = (() => {
             (confirmSubmit&&!done?'<section class="sim-confirm" role="region" aria-label="Confirm submission"><p>Finish exam? '+unansweredCount+' unanswered, '+flaggedCount+' flagged. Answers will be locked.</p><button type="button" data-sim="confirm">Submit and show score</button> <button type="button" data-sim="cancel">Continue exam</button></section>':'')+'</div>';
         }
         host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page sim-page">'+(error||backgroundError?'<p role="alert">'+esc(error||backgroundError)+'</p>':'')+html+'</div>';
-        HazzardMCQ.dockActions(host);
         if(wasTimed!==isTimed)requestAnimationFrame(()=>dispatchEvent(new Event('resize')));
         for(const img of host.querySelectorAll('img'))img.onerror=()=>{img.replaceWith(Object.assign(document.createElement('p'),{textContent:'Question image unavailable. Reconnect to download it.'}));};
-        if(s?.status==='submitted'&&host.querySelector('.mcq-explanation')){const q=questions(s,all)[s.position];linkifyReviewReferences(q);HazzardMCQ.answerOverview(host.querySelector('.mcq-explanation'),q,q.o.map((_,i)=>i),s.answers[q.id],scoreAccepted(q,s.sitting));HazzardMCQ.summaryPassage(host.querySelector('.mcq-explanation'),summaryURL(q,reviewTargetFor(q)));window.HazzardAnswerHighlights?.attach(host.querySelector('.mcq-explanation'),q,q.o.map((_,i)=>i));}
+        if(s?.status==='submitted'&&host.querySelector('.mcq-explanation')){const q=questions(s,all)[s.position];linkifyReviewReferences(q);HazzardMCQ.answerOverview(host.querySelector('.mcq-explanation'),q,q.o.map((_,i)=>i),scoreAccepted(q,s.sitting));HazzardMCQ.summaryPassage(host.querySelector('.mcq-explanation'),summaryURL(q,reviewTargetFor(q)));window.HazzardAnswerHighlights?.attach(host.querySelector('.mcq-explanation'),q,q.o.map((_,i)=>i));}
+        HazzardMCQ.dockActions(host);
         tick();requestAnimationFrame(remember);
       }catch(e){HazzardHealth.error('simulation render',e);host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page"><p role="alert">'+esc(HazzardHealth.plain(e,'The exam simulation could not be shown. Reload the reader and try again.'))+'</p></div>';}
     }

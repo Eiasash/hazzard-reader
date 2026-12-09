@@ -343,13 +343,6 @@ body:has(#mcqViewport[data-timed-exam]:not([hidden])) #mcqViewport .mcq-page > .
 .sim-grid .sim-flagged {
   border-color: var(--exam);
 }
-.sim-review-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: calc(6px * var(--fs, 1));
-  margin-bottom: calc(6px * var(--fs, 1));
-}
-
 /* Audit 15: Tighten Mock Builder and stick Start paper above tabs at Large text. */
 .mcq-page:has([data-mcq="start"]) {
   padding-block: calc(8px * var(--fs, 1));

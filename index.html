@@ -1190,9 +1190,17 @@ navBack.type=navForward.type='button';navBack.id='navBack';navForward.id='navFor
 navBack.className=navForward.className='quiet nav-trail-btn';
 navBack.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 4-8 8 8 8"/></svg>';navBack.setAttribute('aria-label','Back');navBack.title='Back';navBack.hidden=navBack.disabled=true;
 navForward.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg>';navForward.setAttribute('aria-label','Forward');navForward.title='Forward';navForward.hidden=navForward.disabled=true;
+function questionScreenOpen(){
+  return !!document.querySelector('#readerViewport:not([hidden]):not([inert]) #mcqViewport.question-run:not([hidden])');
+}
 navBack.onclick=()=>{
   const route=new URLSearchParams(location.search);
-  if(router?.canBack?.()||route.get('tab')!=='flashcards'){router?.back?.();return;}
+  if(router?.canBack?.()||document.querySelector('#mcqViewport[data-timed-exam]:not([hidden])')){router?.back?.();return;}
+  if(questionScreenOpen()){
+    const chapter=route.get('chapter');
+    router.go(/^(?:\d+s?|laws?|articles)$/.test(chapter)?'?chapter='+encodeURIComponent(chapter):'?practice=1',{replace:true});return;
+  }
+  if(route.get('tab')!=='flashcards')return;
   const scope=route.get('scope');
   router.go(/^(?:\d+|law)$/.test(scope)?'?chapter='+scope+'s':'?practice=1',{replace:true});
 };
@@ -1202,7 +1210,7 @@ function syncTrailButtons(){
   const route=new URLSearchParams(location.search);
   const tabRoot=!route.has('panel')&&(route.has('home')||route.has('practice')||['chapters','settings'].includes(route.get('tab')));
   chapterHeader.toggleAttribute('data-tab-root',tabRoot||(!route.size&&!document.getElementById('desk').hidden));
-  navBack.disabled=chapterHeader.hasAttribute('data-tab-root')||(!router?.canBack?.()&&route.get('tab')!=='flashcards');navForward.disabled=!router?.canForward?.();
+  navBack.disabled=chapterHeader.hasAttribute('data-tab-root')||(!router?.canBack?.()&&route.get('tab')!=='flashcards'&&!questionScreenOpen());navForward.disabled=!router?.canForward?.();
   navBack.hidden=navBack.disabled;navForward.hidden=navForward.disabled;
 }
 addEventListener('hazzard-trail-change',syncTrailButtons);
@@ -5285,7 +5293,7 @@ let touchActive=false,nativeScrollTouch=false,nativeScrollTimer=0,touchStartY=0,
 let lastTouchEndTime=0,flingUpUntil=0,postTouchUpTravel=0,lastEdgeTapAt=0,pointerDownInfo=null;
 const desktopPersistentBars=matchMedia('(min-width: 900px) and (hover: hover) and (pointer: fine)');
 function setHeaderHidden(topHidden){
-  if(desktopPersistentBars.matches)topHidden=false;
+  if(desktopPersistentBars.matches||questionScreenOpen())topHidden=false;
   if(currentView==='library'||currentView==='desk'||panel.open||(currentView==='reader'&&cid==='drugs'))topHidden=false;
   if(topHidden&&(document.querySelector('dialog:modal,#panel[open][data-primary="false"],#panel[open][data-current-pane="tools"],#highlightEditor:not([hidden])')||!undoToast.hidden||!markBar.hidden||!findBar.hidden)){
     topHidden=false;
@@ -5429,6 +5437,7 @@ document.addEventListener('scroll',event=>{
 window.addEventListener('scroll',()=>followScroll(document.scrollingElement,true),{passive:true});
 window.visualViewport?.addEventListener('scroll',()=>followScroll(document.scrollingElement,true),{passive:true});
 document.addEventListener('reader-scroll-bars',event=>setHeaderHidden(event.detail===true));
+document.addEventListener('reader-question-navigation',()=>{syncTrailButtons();if(questionScreenOpen())setHeaderHidden(false);});
 // Fast-scroll handle on the physical right edge: hidden when still, shown while scrolling, draggable with Top/Bottom jumps.
 {
   const fastScroll=$('#fastScroll'),fastScrollTrack=$('#fastScrollTrack'),fastScrollThumb=$('#fastScrollThumb');

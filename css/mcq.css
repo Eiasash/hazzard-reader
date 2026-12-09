@@ -405,12 +405,7 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 #mcqViewport .mcq-stem-points li{margin-block:.35em}
 #mcqViewport.question-run .mcq-docked-actions{gap:.35rem;flex-wrap:wrap}
 #mcqViewport.question-run .mcq-docked-actions :is([data-mcq=prev],[data-mcq=next],[data-sim=prev],[data-sim=next]){min-inline-size:52px!important}
-#mcqViewport .answer-brief{display:grid;gap:.55rem}
-#mcqViewport .answer-brief p{margin:0;line-height:1.55}
-#mcqViewport .answer-brief strong{font-family:var(--ui);font-weight:600;margin-inline-end:.25rem}
-.answer-option-summary[dir=ltr]>strong[dir=rtl],.answer-option-summary[dir=rtl]>strong[dir=ltr]{display:block;text-align:start}
-#mcqViewport .answer-full{border-block-start:1px solid var(--rule);margin-block-start:.7rem;padding-block-start:.2rem}
-#mcqViewport .answer-full>summary,.test-areas label,.mock-builder details>summary{min-block-size:44px;align-content:center;cursor:pointer}
+.test-areas label,.mock-builder details>summary{min-block-size:44px;align-content:center;cursor:pointer}
 #mcqViewport .mcq-error-tags{display:flex;gap:.25rem;flex-wrap:nowrap}
 #mcqViewport .mcq-error-tags button{flex:1;min-width:0;white-space:normal}
 .question-counter{color:var(--accent);font:600 var(--type-label)/1.35 var(--ui);font-variant-numeric:tabular-nums;border:1px solid var(--rule);border-radius:.5rem;background:var(--surface);padding:.35rem .6rem;min-height:40px}
@@ -446,32 +441,30 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
   padding:0;margin:.9em 0;border:0;border-radius:0;background:transparent;box-shadow:none;
   color:var(--ink);font:400 var(--type-body)/1.5 var(--reading)
 }
-#mcqViewport .mcq-explanation .answer-brief{display:block}
-#mcqViewport .mcq-explanation :is(.answer-brief,.answer-full>.mcq-mixed) p{margin:0 0 .95em;line-height:1.5}
-#mcqViewport .mcq-explanation .answer-full>.mcq-mixed>p:last-child{margin-block-end:.95em}
-#mcqViewport .mcq-explanation .mcq-explanation-head{padding:0;margin:0 0 .9em}
-#mcqViewport .mcq-explanation .mcq-explanation-head h2{font:600 1em/1.5 var(--reading);color:var(--ink)}
-#mcqViewport .mcq-explanation :is(b,strong){font-weight:600}
-#mcqViewport .mcq-explanation .answer-full{padding:0;margin:.7em 0;background:transparent;border:0;border-block-start:1px solid var(--rule);border-radius:0}
-#mcqViewport .mcq-explanation .answer-full>summary{padding:.3em 0;color:var(--accent);font:600 var(--type-label)/1.5 var(--ui);min-height:44px}
-#mcqViewport .mcq-explanation .answer-full[open]>summary{margin-bottom:.9em}
+#mcqViewport .mcq-explanation .mcq-mixed>p{margin:0 0 .75em;line-height:1.5}
+#mcqViewport .mcq-explanation .mcq-explanation-head{padding:0;margin:0 0 .5em}
+#mcqViewport .mcq-explanation .mcq-explanation-head h2{font:500 1em/1.5 var(--reading);color:var(--ink)}
+#mcqViewport .mcq-explanation :is(b,strong){font-weight:500}
 #mcqViewport .mcq-explanation .mcq-option-explanation{
-  display:block;padding:0;margin:0 0 .95em;background:transparent;border:0;border-radius:0;box-shadow:none;
+  display:block;padding:0;margin:0 0 .65em;background:transparent;border:0;border-radius:0;box-shadow:none;
   color:var(--ink);font:inherit;text-align:start
 }
-#mcqViewport .mcq-explanation .mcq-option-explanation .mcq-option-reason{display:inline}
-#mcqViewport .mcq-explanation .mcq-option-lead,
-#mcqViewport .mcq-explanation .answer-option-alias,
-#mcqViewport .mcq-explanation .mcq-option-rationale,
-#mcqViewport .mcq-explanation .mcq-option-explanation .mcq-explanation-icon{display:inline;position:static;padding:0;margin:0;border:0;background:none;line-height:inherit;font-size:inherit;unicode-bidi:isolate}
-#mcqViewport .mcq-explanation .answer-option-alias,#mcqViewport .mcq-explanation .mcq-option-lead{font-weight:600}
-#mcqViewport .mcq-explanation .mcq-option-reason>p{display:inline;margin:0}
-#mcqViewport .mcq-explanation .mcq-option-lead .mcq-explanation-icon{margin-inline-end:.3em}
+#mcqViewport .mcq-explanation .mcq-option-reason>p{margin:0;line-height:1.5}
+#mcqViewport .mcq-explanation :is(.mcq-option-lead,.answer-option-alias){
+  display:flex;align-items:baseline;gap:.25em;unicode-bidi:isolate;
+  padding:0;margin:0;line-height:inherit;font-size:inherit;font-weight:500
+}
+#mcqViewport .mcq-explanation :is(.mcq-option-lead,.answer-option-alias)>bdi:first-of-type{flex:none;white-space:nowrap}
+#mcqViewport .mcq-explanation :is(.mcq-option-lead,.answer-option-alias)>bdi:last-of-type{min-inline-size:0;text-align:start}
+#mcqViewport .mcq-explanation .mcq-option-explanation .mcq-explanation-icon{
+  position:static;flex:none;width:auto;padding:0;margin:0;border:0;background:none;line-height:inherit;font-size:inherit
+}
+#mcqViewport .mcq-explanation .mcq-option-rationale{display:block;margin:0;padding:0;line-height:inherit}
 #mcqViewport .mcq-explanation .answer-source-original,
 #mcqViewport .mcq-explanation .answer-option-original{display:none!important}
 #mcqViewport .mcq-explanation .show-saved-reference{display:inline!important}
 #mcqViewport .mcq-explanation .answer-sources,
-#mcqViewport .mcq-explanation .answer-full .answer-key-note{display:block;font:400 max(13px,.83em)/1.5 var(--reading);color:var(--muted);padding:0;margin:.9em 0;text-align:start}
+#mcqViewport .mcq-explanation .answer-key-note{display:block;font:400 max(13px,.83em)/1.5 var(--reading);color:var(--muted);padding:0;margin:.9em 0;text-align:start}
 #mcqViewport .mcq-explanation .answer-sources :is(a,span,bdi){display:inline;min-height:0;padding:0;font:inherit;color:inherit}
 #mcqViewport .mcq-explanation .answer-sources a{text-decoration:underline;text-underline-offset:.16em}
 #mcqViewport .mcq-explanation .mcq-mistake-link a{display:inline-flex;align-items:center;min-height:44px;color:var(--accent);font:600 var(--type-label)/1.5 var(--ui);text-decoration:underline;text-underline-offset:.18em}
@@ -489,7 +482,7 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 
 #mcqViewport .mcq-explanation details.answer-sources{display:block;margin-block:1em;padding:0;border-block-start:1px solid var(--rule)}
 #mcqViewport .answer-sources summary{min-block-size:44px;align-content:center;cursor:pointer}
-#mcqViewport .answer-brief>.answer-study-link{justify-self:start;font:600 var(--type-label)/1.4 var(--ui);color:var(--accent)}
+#mcqViewport .mcq-explanation>.answer-study-link{display:block;width:fit-content;font:600 var(--type-label)/1.4 var(--ui);color:var(--accent)}
 
 #mcqViewport .practice-result .mcq-score-value{font-family:var(--ui)}
 .sim-result-chapter{border-block-end:1px solid var(--rule)}
