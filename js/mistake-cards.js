@@ -83,7 +83,7 @@ window.HazzardMistakeCards = (() => {
     return data.byQuestionId.get(normId(qid)) || data.byQuestionId.get(qid) || null;
   }
 
-  async function renderList(host){
+  async function renderList(host,{limit=5,icon=''}={}){
     if(!host)return;
     host.innerHTML='<p role="status">Loading weak concepts…</p>';
     try{
@@ -111,7 +111,8 @@ window.HazzardMistakeCards = (() => {
       }
       const rows=[...concepts.values()].filter(g=>g.count).sort((a,b)=>b.count/b.tried-a.count/a.tried||b.count-a.count||a.title.localeCompare(b.title));
       if(!rows.length||Object.values(answers).filter(a=>a.checked).length<20){host.hidden=true;return;}
-      host.innerHTML='<h2>Weak spots</h2><ul class="weak-card-list">'+rows.slice(0,5).map(g=>'<li><a href="?chapter=bank&amp;concept='+encodeURIComponent(g.cards.keys().next().value)+'"><bdi>'+escape(g.title)+'</bdi> <small>'+g.count+' missed</small></a></li>').join('')+'</ul>';
+      host.innerHTML='<h2>'+(icon?HazzardIcon(icon):'')+'Weak spots</h2><ul class="weak-card-list">'+rows.slice(0,limit).map(g=>'<li><a href="?chapter=bank&amp;concept='+encodeURIComponent(g.cards.keys().next().value)+'"><bdi>'+escape(g.title)+'</bdi> <small>'+g.count+' missed</small></a></li>').join('')+'</ul>';
+      host.hidden=false;
     }catch{if(host.isConnected)host.innerHTML='<p role="alert">Weak concepts unavailable.</p>';}
   }
 
