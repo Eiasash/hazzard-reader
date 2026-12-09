@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v581",
+      "date": "2026-12-09",
+      "changes": [
+        "Jump to any exam question by number, see when search finishes, and read flashcards at full width on a computer."
+      ]
+    },
+    {
       "version": "v580",
       "date": "2026-12-09",
       "changes": [

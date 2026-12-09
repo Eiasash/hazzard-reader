@@ -186,7 +186,7 @@ body.flashcards-open #chapterHeader>:not(#navBack,#navForward,.flash-header,#hea
 body.flashcards-open #chapterHeader{display:flex!important;height:46px!important;padding-inline:4px!important;gap:2px}
 body.flashcards-open #chapterHeader .flash-header{display:flex!important;align-items:center;gap:8px;flex:1;min-inline-size:0;width:auto}
 .flash-header strong{font:600 var(--type-body)/1.2 var(--ui);color:var(--ink)}
-#flashcardView:not([hidden]){position:fixed;inset:0 0 calc(var(--vv-bottom-gap,0px) + var(--tabs-height)) 0;z-index:5;overflow:auto;scrollbar-width:thin;background:var(--page);color:var(--ink);padding:calc(var(--vv-top,0px) + 52px) max(var(--gutter),calc((var(--vv-width,100vw) - 750px)/2)) 20px}
+#flashcardView:not([hidden]){position:fixed;inset:0 0 calc(var(--vv-bottom-gap,0px) + var(--tabs-height)) 0;z-index:5;overflow:auto;scrollbar-width:thin;background:var(--page);color:var(--ink);padding:calc(var(--vv-top,0px) + 52px) var(--gutter) 20px}
 #flashcardView #flashcardArticle,#flashcardView #flashcardCompletion{padding:var(--s4);border:1px solid var(--rule);border-radius:var(--radius);background:var(--surface)}
 #flashcardView .flashcard-actions{margin-block:10px}
 #flashcardView .flashcard-actions button{flex:1;min-height:44px;border:1px solid var(--control);border-radius:8px}
@@ -483,6 +483,8 @@ body:has(#mcqViewport .mcq-docked-actions:not([hidden])) #fastScroll { bottom: c
 .printed-mark-legend::before {content:"";display:inline-block;width:1.8em;margin-inline-end:.45em;border-bottom:2px dotted var(--printed-mark,#996c16)}
 .hide-printed-marks .reading-copy mark {text-decoration:none}
 .hide-printed-marks .printed-mark-legend {display:none}
+:root.hide-page-marks .reading-copy a.pg::before {content:none}
+.hide-page-marks .reading-copy .read-opening-page-label {display:none}
 body>.reader-selection-hint:not([hidden]) {position:fixed;z-index:8;inset-inline:0;bottom:calc(var(--vv-bottom-gap,0px) + env(safe-area-inset-bottom,0px) + var(--tabs-height,52px) + var(--update-gap,0px));justify-content:center;background:var(--surface);color:var(--ink);border-block:1px solid var(--rule);border-bottom:1px solid var(--rule);box-shadow:0 2px 8px rgba(0,0,0,.08)}
 body:has(#panel[open])>.reader-selection-hint,body>.reader-selection-hint[hidden]{display:none}
 .chapter-nav .reading-toggle {grid-column:1/-1;justify-self:start;display:inline-flex;align-items:center;text-align:start}
