@@ -342,11 +342,7 @@ no: Eugonadal man, testosterone does NOT improve libido, activity, or ED, treat 
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
 <tbody>
-<tr><td>IIEF-5 ED severity</td><td>Not specified</td><td><strong>1–7</strong> severe, <strong>8–11</strong> moderate, <strong>12–16</strong> mild-moderate, <strong>17–21</strong> mild, <strong>22–25</strong> none (Ham's p. 287)</td></tr>
-<tr><td>Drug-induced ED</td><td>Not specified</td><td>Drugs cause up to <strong>25%</strong> of ED; <strong>clonidine and spironolactone</strong> carry highest antihypertensive risk and ACE inhibitors/ARBs the lowest; fibrates, cimetidine, and omeprazole also contribute (Ham's p. 287)</td></tr>
-<tr><td>ED onset clues</td><td>Not specified</td><td>Sudden onset with preserved sleep or masturbation erections suggests psychogenic; sudden loss of both suggests a new drug; gradual with low libido suggests hypogonadism; gradual with intact libido suggests vascular or neurogenic disease (Ham's p. 288)</td></tr>
 <tr><td>PDE-5 inhibitor efficacy</td><td>All four PDE-5 inhibitors have similar efficacy</td><td>Adequate rigidity in <strong>67%–89%</strong>; lower efficacy for avanafil than sildenafil or tadalafil (2021 meta-analysis); as-needed dosing suits most (Ham's p. 288)</td></tr>
-<tr><td>PDE-5 inhibitor dosing</td><td>Not specified</td><td>Sildenafil <strong>25–100 mg</strong> (onset 60 min, 4 h); vardenafil <strong>5–20 mg</strong> (45 min, 4 h; avoid with QT prolongation or class IA/III antiarrhythmics); tadalafil <strong>5–20 mg</strong> (45–60 min, 24–36 h); avanafil <strong>100 mg</strong> (30 min, 5 h; avoid in severe renal/hepatic impairment) (Ham's p. 289)</td></tr>
 </tbody>
 </table>
 </div>

@@ -460,22 +460,3 @@ Use <strong>MACE, ACE Consult Service, or ACE Tracker (with e-geriatrician)</str
 <strong>What Matters, Medication, Mentation, Mobility, plus fifth M Multicomplexity</strong>; together they provide a structured framework for whole-person geriatric care across settings. (<a href="?chapter=14#p192">p. 192</a>)
 
 </details>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
-<h3 id="hams-ch09">Ham's chapter 9: Hospital Care</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Hospitalization ADL disability</td><td>Not specified</td><td><strong>≥30% risk of new activities of daily living disability</strong>; under half regain baseline function by 1 year (Ham's p. 69).</td></tr>
-<tr><td>Bed rest muscle loss</td><td>Not specified</td><td>After age 60, <strong>10 days of bed rest</strong> causes muscle loss equal to a decade of aging (Ham's p. 71).</td></tr>
-<tr><td>Alcohol withdrawal treatment</td><td>Not specified</td><td>Treat mild (Clinical Institute Withdrawal Assessment for Alcohol, revised [CIWA-Ar] &lt;10) with carbamazepine or gabapentin; moderate (10–18) with <strong>symptom-triggered benzodiazepines</strong> (Ham's p. 79).</td></tr>
-<tr><td>Hospital fall prevention</td><td>Not specified</td><td>Only ~20% of hospital falls are preventable; <strong>alarms and restraints do not reduce falls</strong> and must not override mobility (Ham's p. 75–77).</td></tr>
-<tr><td>Repositioning and skin assessment</td><td>Not specified</td><td>Reposition bed-bound patients every <strong>2 hours awake</strong> and 4 hours asleep; assess darker skin by palpation plus visualization (Ham's p. 77–78).</td></tr>
-<tr><td>C. difficile hand hygiene</td><td>Not specified</td><td>For <em>C. difficile</em>, wash with <strong>soap and water</strong> because alcohol hand rubs act poorly on spores (Ham's p. 78).</td></tr>
-<tr><td>Pre-discharge pneumococcal vaccination</td><td>Not specified</td><td><strong>65% of patients</strong> with severe pneumococcal hospitalization missed vaccination during a stay 3–5 years prior; vaccinate before discharge (Ham's p. 78).</td></tr>
-<tr><td>Noncritical inpatient glucose target</td><td>Not specified</td><td>In noncritical older inpatients, target glucose <strong>140–180 mg/dL</strong> to avoid hypoglycemia (Ham's p. 80–81).</td></tr>
-</tbody>
-</table>
-</div>

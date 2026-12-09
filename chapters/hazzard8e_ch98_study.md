@@ -488,7 +488,6 @@ no: Perform ultrasound-guided FNA if nodule meets size and risk criteria -> if F
 <tbody>
 <tr><td>Thyroid nodule cancer risks</td><td>Multiple nodules carry equal malignancy risk to solitary; men have higher risk (p. 1555)</td><td>Cancer risks: solitary nodule, female sex, head/neck or whole-body radiation, hoarseness, rapid growth, multiple endocrine neoplasia type 2 (MEN 2), or PTEN hamartoma tumor syndrome. Over <strong>70%</strong> of centenarians have nodules; hyperfunctioning nodules need no workup (Ham's p. 627)</td></tr>
 <tr><td>Thyroid cancer prognosis</td><td>Five-year survival: <strong>98%</strong> (ages <strong>50–64</strong>), <strong>97%</strong> (<strong>65–74</strong>), <strong>88%</strong> (<strong>≥75</strong>) (p. 1556)</td><td>Five-year relative survival over <strong>98%</strong> at all ages. Over <strong>65</strong>, comorbidities, non-papillary histology, size over <strong>4 cm</strong>, and spread drive mortality; anaplastic cancer (under <strong>2%</strong>) peaks after <strong>60</strong> (Ham's p. 627)</td></tr>
-<tr><td>Subclinical hypothyroidism follow-up</td><td>Not specified</td><td>2023 study: most untreated older adults with subclinical hypothyroidism normalized TSH within <strong>12 months</strong>, supporting repeat testing first (Ham's p. 628)</td></tr>
 </tbody>
 </table>
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Subclinical and coronary-risk levothyroxine approach (From Ham's 8e, p. 628)</strong></p>

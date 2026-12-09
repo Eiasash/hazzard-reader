@@ -554,11 +554,6 @@ Past-exam questions linked to this chapter (14): [June 2026 Q10](?chapter=bank&q
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
 <tbody>
-<tr><td>Absorption and first-pass metabolism</td><td>Not specified</td><td>Low gastric acidity reduces calcium carbonate and ketoconazole absorption, reduced first-pass metabolism raises propranolol and morphine levels, and fentanyl patches produce higher serum concentrations (Ham's p. 15.e5)</td></tr>
-<tr><td>Serum albumin and free fraction</td><td>Not specified</td><td>Serum albumin falls with prolonged illness rather than age, raising the free fraction of naproxen, phenytoin, and warfarin so therapeutic total levels can hide toxicity (Ham's p. 15.e6)</td></tr>
-<tr><td>Hepatic CYP and conjugation</td><td>Not specified</td><td>Phase I cytochrome P450 1A2 and 2C19 clearance declines while 2D6 and phase II conjugation (lorazepam, oxazepam) stay intact; lower doses of high-extraction drugs like morphine and propranolol (Ham's p. 15.e6)</td></tr>
-<tr><td>Cockcroft-Gault creatinine clearance</td><td>Not specified</td><td>Use Cockcroft-Gault—(<strong>140</strong> − age) × weight / (<strong>72</strong> × creatinine), times <strong>0.85</strong> in women—because standard creatinine equations overestimate clearance in older adults (Ham's p. 15.e6)</td></tr>
-<tr><td>Amiodarone and simvastatin cap</td><td>Not specified</td><td>Amiodarone inhibits multiple cytochrome P450 enzymes and P-glycoprotein for weeks to months; cap simvastatin at <strong>20 mg</strong> daily with amiodarone or amlodipine (Ham's p. 15.e7)</td></tr>
 <tr><td>STOPP/START criteria version</td><td>Version <strong>2</strong> (<strong>2015</strong>), with <strong>80</strong> STOPP criteria (p. 304)</td><td>Cites <strong>2023</strong> Screening Tool of Older Persons' Prescriptions (STOPP) and Screening Tool to Alert to Right Treatment (START) update: <strong>133</strong> STOPP and <strong>57</strong> START criteria (Ham's p. 15.e9)</td></tr>
 </tbody>
 </table>
