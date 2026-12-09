@@ -307,67 +307,67 @@ Racial and ethnic comparisons reflect lifelong exposures, migration histories, a
 | >30% M / >25% W (80+) | CHD prevalence; sensory loss doubles after age 80 | — |
 | 18 yr M / 21 yr W | Remaining life expectancy at 65 (5.9 M / 7 W at 85) | — |
 
-<p class="section-sources">Sources: <a href="?chapter=2#p23">Hazzard p. 23–44</a>; <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/02/shnaton-2024-internet.pdf">Brookdale 2024</a>; <a href="https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf">CBS 2026</a></p>
+<p class="section-sources">Sources: <a href="?chapter=2#p23">Hazzard pp. 23–44</a>; <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/02/shnaton-2024-internet.pdf">Brookdale 2024</a>; <a href="https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf">CBS 2026</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-180704b480f1812b1672abc2,mcq-c67df43fb4f95364375f911d,mcq-d2ff40cf73dadddd2214f235,mcq-e5e171a0f9f64094a50ab544,mcq-53129c84f608ac807da5bc14,mcq-6e0a38035542e644273558de,mcq-6bdf0a9ecbc4429ad722fe0c,mcq-6f21fad051c4bdf45e220b18,mcq-dc794bb08255721e56f05ae8,mcq-b43997ccbaf4ab24fb543218,mcq-265a3f4cda33cedc748cb1e7,mcq-c94fa29e4b2ba5f1c341cbc1,mcq-ba59a9ce44a01ad7c2566471">Asked 13x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Test yourself
 
 **1. Which two demographic changes increase the proportion of older adults?**
 
-<details><summary>Answer</summary>Declining fertility reduces the relative number of younger people, and improving survival allows more people to reach advanced ages. (p23–25)</details>
+<details><summary>Answer</summary>Declining fertility reduces the relative number of younger people, and improving survival allows more people to reach advanced ages. (pp. 23–25)</details>
 
 **2. What does rectangularization of the survival curve describe?**
 
-<details><summary>Answer</summary>More of the population surviving until late life before deaths become concentrated at older ages. (p25)</details>
+<details><summary>Answer</summary>More of the population surviving until late life before deaths become concentrated at older ages. (p. 25)</details>
 
 **3. What would constitute compression of morbidity?**
 
-<details><summary>Answer</summary>A later onset of morbidity or disability relative to the end of life, concentrating the period lived with illness or disability nearer death. (p26)</details>
+<details><summary>Answer</summary>A later onset of morbidity or disability relative to the end of life, concentrating the period lived with illness or disability nearer death. (p. 26)</details>
 
 **4. Why use remaining life expectancy for someone already aged 65?**
 
-<details><summary>Answer</summary>That person has survived risks occurring before that age. A figure calculated at birth includes those earlier deaths. (p25)</details>
+<details><summary>Answer</summary>That person has survived risks occurring before that age. A figure calculated at birth includes those earlier deaths. (p. 25)</details>
 
 **5. How does a cohort effect differ from a period effect?**
 
-<details><summary>Answer</summary>A cohort shares exposures associated with its birth period. A period effect reflects an event or circumstance experienced across age groups at a particular time. (p26–27)</details>
+<details><summary>Answer</summary>A cohort shares exposures associated with its birth period. A period effect reflects an event or circumstance experienced across age groups at a particular time. (pp. 26–27)</details>
 
 **6. Why is the age-based dependency ratio an imperfect estimate of financial burden?**
 
-<details><summary>Answer</summary>Many people classified by age as dependent still work, and assets and transfers also affect dependence. (p27–28)</details>
+<details><summary>Answer</summary>Many people classified by age as dependent still work, and assets and transfers also affect dependence. (pp. 27–28)</details>
 
 **7. Which chronic condition is most common among older adults in the chapter?**
 
-<details><summary>Answer</summary>Hypertension. The distribution derives from a particular covered population, and several conditions can coexist in one person. (p29–31)</details>
+<details><summary>Answer</summary>Hypertension. The distribution derives from a particular covered population, and several conditions can coexist in one person. (pp. 29–31)</details>
 
 **8. How do comorbidity and multimorbidity differ?**
 
-<details><summary>Answer</summary>Comorbidity is considered relative to an index disease. Multimorbidity describes multiple conditions without designating one as primary. (p31)</details>
+<details><summary>Answer</summary>Comorbidity is considered relative to an index disease. Multimorbidity describes multiple conditions without designating one as primary. (p. 31)</details>
 
 **9. What age contrast in US multiple chronic conditions did the chapter report for 2018?**
 
-<details><summary>Answer</summary><strong>64%</strong> among adults 65 or older, compared with <strong>33%</strong> among adults 45–64. (p31)</details>
+<details><summary>Answer</summary><strong>64%</strong> among adults 65 or older, compared with <strong>33%</strong> among adults 45–64. (p. 31)</details>
 
 **10. Why can shopping reveal difficulty before a person needs help dressing?**
 
-<details><summary>Answer</summary>Shopping is an instrumental activity that combines mobility, planning and community access. Dressing is a basic self-care task. (p33)</details>
+<details><summary>Answer</summary>Shopping is an instrumental activity that combines mobility, planning and community access. Dressing is a basic self-care task. (p. 33)</details>
 
 **11. What three types of performance does the SPPB (Short Physical Performance Battery) sample?**
 
-<details><summary>Answer</summary>Standing balance, gait speed over <strong>4 meters</strong> and repeated chair stands as a measure of lower-extremity strength. (p34)</details>
+<details><summary>Answer</summary>Standing balance, gait speed over <strong>4 meters</strong> and repeated chair stands as a measure of lower-extremity strength. (p. 34)</details>
 
 **12. How do progressive and catastrophic disability differ?**
 
-<details><summary>Answer</summary>Progressive disability develops slowly over time, whereas catastrophic disability has a sudden onset, such as after an acute event like a stroke. (p37)</details>
+<details><summary>Answer</summary>Progressive disability develops slowly over time, whereas catastrophic disability has a sudden onset, such as after an acute event like a stroke. (p. 37)</details>
 
 **13. Why repeat functional assessment after an episode of disability?**
 
-<details><summary>Answer</summary>Disability can improve and recur. Measuring only at onset may wrongly imply permanent dependence. (p36–37)</details>
+<details><summary>Answer</summary>Disability can improve and recur. Measuring only at onset may wrongly imply permanent dependence. (pp. 36–37)</details>
 
 **14. Why interpret a near-perfect cognitive screening score cautiously?**
 
-<details><summary>Answer</summary>A ceiling effect can obscure subtle differences. Education, the domains assessed and physical or sensory function affect interpretation. (p40)</details>
+<details><summary>Answer</summary>A ceiling effect can obscure subtle differences. Education, the domains assessed and physical or sensory function affect interpretation. (p. 40)</details>
 
 **15. How can a neighborhood change disability without changing a diagnosis?**
 
-<details><summary>Answer</summary>Transport, street design and social resources can facilitate or restrict activity and participation for someone with the same underlying impairment. (p43–44)</details>
+<details><summary>Answer</summary>Transport, street design and social resources can facilitate or restrict activity and participation for someone with the same underlying impairment. (pp. 43–44)</details>

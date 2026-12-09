@@ -264,7 +264,7 @@ In Israel, end-of-life decisions follow the **Dying Patient Law (2005)**. The la
 | ~5% | Sickest older adults targeted by palliative and geriatric care | — |
 | ≥80 years | Age group facing missed goals talks and dementia-only referrals | — |
 
-<p class="section-sources">Sources: <a href="?chapter=70#p1077">Hazzard p. 1077–1086</a></p>
+<p class="section-sources">Sources: <a href="?chapter=70#p1077">Hazzard pp. 1077–1086</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a4591cf08e389264496b6571">Asked 1x · 2024</a></p>
 
 ## Israeli context
@@ -279,91 +279,91 @@ In Israel, end-of-life decisions follow the **Dying Patient Law (2005)**. The la
 
 <details class="study-self-check" data-check-key="70s:1"><summary>When in a serious illness can palliative care begin?</summary>
 
-<strong>At serious illness diagnosis or escalating frailty and multimorbidity</strong>, running alongside disease-directed and rehabilitative treatment to address evolving needs. (<a href="?chapter=70#p1079">p1079</a>)
+<strong>At serious illness diagnosis or escalating frailty and multimorbidity</strong>, running alongside disease-directed and rehabilitative treatment to address evolving needs. (<a href="?chapter=70#p1079">p. 1079</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="70s:2"><summary>What domains belong in the initial assessment beyond bodily symptoms?</summary>
 
-<strong>Psychological/spiritual distress, function, cognition, caregiver strain, home environment, and goals</strong>, ensuring treatment aligns with patient values and support needs. (<a href="?chapter=70#p1077">p1077</a>)
+<strong>Psychological/spiritual distress, function, cognition, caregiver strain, home environment, and goals</strong>, ensuring treatment aligns with patient values and support needs. (<a href="?chapter=70#p1077">p. 1077</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="70s:3"><summary>Which admission-history finding is a day-one consultation trigger?</summary>
 
-<strong>More than one same-reason admission over several months</strong> in life-limiting illness, because recurrent admissions signal unmet or poorly controlled needs. (<a href="?chapter=70#p1082">p1082</a>)
+<strong>More than one same-reason admission over several months</strong> in life-limiting illness, because recurrent admissions signal unmet or poorly controlled needs. (<a href="?chapter=70#p1082">p. 1082</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="70s:4"><summary>When do physical or psychological symptoms (such as pain or delirium) trigger inpatient palliative care consultation?</summary>
 
-<strong>When symptoms are difficult to control</strong> despite primary management, since an opioid prescription or delirium diagnosis alone does not prove uncontrolled distress. (<a href="?chapter=70#p1082">p1082</a>)
+<strong>When symptoms are difficult to control</strong> despite primary management, since an opioid prescription or delirium diagnosis alone does not prove uncontrolled distress. (<a href="?chapter=70#p1082">p. 1082</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="70s:5"><summary>Which changes illustrate failure to thrive on admission screening?</summary>
 
-<strong>Functional decline, anorexia, and weight loss</strong> on admission screening, as this triad signals advancing debility warranting day-one palliative assessment. (<a href="?chapter=70#p1082">p1082</a>)
+<strong>Functional decline, anorexia, and weight loss</strong> on admission screening, as this triad signals advancing debility warranting day-one palliative assessment. (<a href="?chapter=70#p1082">p. 1082</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="70s:6"><summary>What social circumstances can justify consultation at admission?</summary>
 
-<strong>A complex home environment or difficult care transition</strong>, because instability across settings threatens patient safety and care-plan continuity. (<a href="?chapter=70#p1082">p1082</a>)
+<strong>A complex home environment or difficult care transition</strong>, because instability across settings threatens patient safety and care-plan continuity. (<a href="?chapter=70#p1082">p. 1082</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="70s:7"><summary>What time horizon does the surprise question use?</summary>
 
-<strong>Death within 12 months</strong>; answering "No" triggers palliative assessment on admission day 1 and subsequent days to catch high-risk patients. (<a href="?chapter=70#p1082">p1082</a>)
+<strong>Death within 12 months</strong>; answering "No" triggers palliative assessment on admission day 1 and subsequent days to catch high-risk patients. (<a href="?chapter=70#p1082">p. 1082</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="70s:8"><summary>Which ICU duration appears in the later-days pathway?</summary>
 
-<strong>An ICU stay of ≥7 days</strong> triggers later-days consultation, because prolonged critical illness raises risk of poor outcomes and unclarified goals. (<a href="?chapter=70#p1082">p1082</a>)
+<strong>An ICU stay of ≥7 days</strong> triggers later-days consultation, because prolonged critical illness raises risk of poor outcomes and unclarified goals. (<a href="?chapter=70#p1082">p. 1082</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="70s:9"><summary>Which communication needs prompt later inpatient consultation?</summary>
 
-<strong>Clarifying goals of care, resuscitation preferences, and prognostication</strong>, because evolving hospital trajectories require aligning treatment with realistic outcomes. (<a href="?chapter=70#p1082">p1082</a>)
+<strong>Clarifying goals of care, resuscitation preferences, and prognostication</strong>, because evolving hospital trajectories require aligning treatment with realistic outcomes. (<a href="?chapter=70#p1082">p. 1082</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="70s:10"><summary>What advantage does an outpatient clinic offer after discharge?</summary>
 
-<strong>Longitudinal continuity alongside disease-directed therapy</strong> for symptoms, advance planning, function, and caregivers, reducing hospital and post-acute facility days. (<a href="?chapter=70#p1083">p1083</a>)
+<strong>Longitudinal continuity alongside disease-directed therapy</strong> for symptoms, advance planning, function, and caregivers, reducing hospital and post-acute facility days. (<a href="?chapter=70#p1083">p. 1083</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="70s:11"><summary>What happens when mobility worsens after a clinic referral?</summary>
 
-<strong>Patients lose clinic access despite rising needs</strong>; linking clinics to home or facility bridge programs prevents a continuity gap. (<a href="?chapter=70#p1083">p1083</a>)
+<strong>Patients lose clinic access despite rising needs</strong>; linking clinics to home or facility bridge programs prevents a continuity gap. (<a href="?chapter=70#p1083">p. 1083</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="70s:12"><summary>Why might someone who is homebound need specialist support before hospice?</summary>
 
-<strong>Completely homebound adults face ~40% 2-year mortality</strong> and heavy symptom, medication, caregiver, and planning burdens even before hospice eligibility. (<a href="?chapter=70#p1084">p1084</a>)
+<strong>Completely homebound adults face ~40% 2-year mortality</strong> and heavy symptom, medication, caregiver, and planning burdens even before hospice eligibility. (<a href="?chapter=70#p1084">p. 1084</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="70s:13"><summary>What should the ideal home model offer during crises?</summary>
 
-<strong>24/7 clinician access and timely medications</strong> via a six-discipline team integrated with home primary care, ensuring crisis symptom control, coaching, and respite. (<a href="?chapter=70#p1084">p1084</a>)
+<strong>24/7 clinician access and timely medications</strong> via a six-discipline team integrated with home primary care, ensuring crisis symptom control, coaching, and respite. (<a href="?chapter=70#p1084">p. 1084</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="70s:14"><summary>Which barriers complicate palliative care in long-term care facilities?</summary>
 
-<strong>Unpredictable noncancer trajectories, unclarified transfers, high turnover, and restorative incentives</strong> delay hospice referral, erode staff education, and displace comfort care. (<a href="?chapter=70#p1085">p1085</a>)
+<strong>Unpredictable noncancer trajectories, unclarified transfers, high turnover, and restorative incentives</strong> delay hospice referral, erode staff education, and displace comfort care. (<a href="?chapter=70#p1085">p. 1085</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="70s:15"><summary>What should be handed over when the place of care changes?</summary>
 
-<strong>Goals, resuscitation preferences, symptom/deprescribing plans, supports, crisis responder, and reassessment</strong>, preserving continuity and preventing unwanted interventions across care settings. (<a href="?chapter=70#p1078">p1078</a>)
+<strong>Goals, resuscitation preferences, symptom/deprescribing plans, supports, crisis responder, and reassessment</strong>, preserving continuity and preventing unwanted interventions across care settings. (<a href="?chapter=70#p1078">p. 1078</a>)
 
 </details>
 

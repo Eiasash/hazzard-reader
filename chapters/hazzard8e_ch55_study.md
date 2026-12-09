@@ -501,12 +501,12 @@ In sarcopenia, training at **60% to 80% of one-repetition maximum (1RM)**, 2 to 
 | **FIM structure & item reading** | 18 items (13 motor, 13–91; 5 cognitive, 5–35); scored 1–7 (total 18–126); level 5 = supervision/setup, 6 = modified independence; motor 6 with problem solving 2 or memory 3 needs supervision; walk/stairs 1 despite intact transfers/cognition points to non-weight-bearing | [p. 821](?chapter=55#p821), [IMA FIM](?chapter=laws&lawCard=ima-2026-15#law-card-ima-2026-15) · 2026, 2021 |
 | **Timed rise to standing** | 5 rises from sitting to standing; screens leg strength for ambulation and stairs | [p. 820](?chapter=55#p820) · 2026 |
 | **Posterolateral hip precautions** | May need to avoid hip flexion >90°, leg crossing, and inward/outward rotation for initial months; raised toilet seat | [p. 832](?chapter=55#p832) · 2024 |
-| **Hip surgery mobilization** | Surgery day or by postoperative day 1; weight bearing as tolerated when stable | [p. 832](?chapter=55#p832), [Ch 53 p. 797](?chapter=53#p797) · 2023 |
+| **Hip surgery mobilization** | Surgery day or by postoperative day 1; weight bearing as tolerated when stable | [p. 832](?chapter=55#p832), [Ch. 53, p. 797](?chapter=53#p797) · 2023 |
 | **Heart failure cardiac rehab** | Fluid-stable ≥3–4 wk; peak VO2 +15%–30%, symptoms/ADLs +15%–50% (quality of life by 2 mo), death/hospitalization −28%, death −29% | [p. 830](?chapter=55#p830) · 2023 |
 | **Poststroke silent aspiration** | May be silent in up to 1/3 (~30%) of patients with dysphagia | [p. 831](?chapter=55#p831) · 2020 |
 | **Hemiplegic shoulder pain** | Affects 34%–84% poststroke; some evidence electric stimulation may ease pain up to 6 mo | [p. 831](?chapter=55#p831) · 2020 |
-| **Barthel Index** | 10 items scored 0, 5, 10, or 15; total 0–100 (100 = independent) | [Ch 50 p. 743](?chapter=50#p743) |
-| **FIM locomotion cutoffs** | Score >2 requires 46 m walking or 12–14 stairs; level 5 household exception ≥15 m or 6–8 steps | Cournan (2011) |
+| **Barthel Index** | 10 items scored 0, 5, 10, or 15; total 0–100 (100 = independent) | [Ch. 50, p. 743](?chapter=50#p743) |
+| **FIM locomotion cutoffs** | Score >2 requires ≈ 46 m walking (calculated) or 12–14 stairs; level 5 household exception ≥15 m (≈ 15 m, calculated) or 6–8 steps | Cournan (2011) |
 | **MoH Circular 4/2009 inpatient & stay** | Inpatient if poststroke/neuro FIM <75 or Barthel <16/20, non-weight-bearing, or lacking home support; minimum ≥14 d orthopedic, ≥25 d neurological | [MoH Circular 4/2009](?chapter=laws&lawCard=ima-2026-03#law-card-ima-2026-03) |
 | **MoH Circular 4/2009 timelines** | Notice ≥2 working days pre-discharge; insurer reply ≤2; community assessment ≤2; plan ≤5; weekly follow-up if declining inpatient; 6-mo primary-care review | [MoH Circular 4/2009](?chapter=laws&lawCard=ima-2026-03#law-card-ima-2026-03) |
 | **Office screens** | Short Physical Performance Battery = 3 tests; Life-Space tracks prior 4 wk (1 mo) mobility | [p. 820](?chapter=55#p820) |
@@ -514,7 +514,7 @@ In sarcopenia, training at **60% to 80% of one-repetition maximum (1RM)**, 2 to 
 | **Strength & sarcopenia** | 60%–80% one-repetition maximum (1RM), every 2–3 d (2–3×/wk in sarcopenia); beginners ~40%–50%; check bone status; high-velocity power ≥1×/wk | [p. 824](?chapter=55#p824), [p. 825](?chapter=55#p825), [p. 832](?chapter=55#p832) |
 
 
-<p class="section-sources">Sources: <a href="?chapter=55#p820">Hazzard p. 820–821</a>, <a href="?chapter=55#p824">824–828</a>, <a href="?chapter=55#p829">829–832</a>, <a href="?chapter=50#p743">Ch 50 p. 743</a>, <a href="?chapter=53#p797">Ch 53 p. 797</a>, <a href="?chapter=laws&amp;lawCard=ima-2026-15#law-card-ima-2026-15">IMA FIM card</a>, <a href="?chapter=laws&amp;lawCard=ima-2026-03#law-card-ima-2026-03">MoH Circular 4/2009</a>, Cournan (2011), Teasell (2020)</p>
+<p class="section-sources">Sources: <a href="?chapter=55#p820">Hazzard pp. 820–821</a>, <a href="?chapter=55#p824">824–828</a>, <a href="?chapter=55#p829">829–832</a>, <a href="?chapter=50#p743">Ch. 50, p. 743</a>, <a href="?chapter=53#p797">Ch. 53, p. 797</a>, <a href="?chapter=laws&amp;lawCard=ima-2026-15#law-card-ima-2026-15">IMA FIM card</a>, <a href="?chapter=laws&amp;lawCard=ima-2026-03#law-card-ima-2026-03">MoH Circular 4/2009</a>, Cournan (2011), Teasell (2020)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5323c51583402673a5d61738,mcq-042c42b64a6aa877df1f6c7b,mcq-cb821058a8ec2093841fd0cb,mcq-e494106a09620abcbc2a7e06,mcq-1bbe7663ed422d20fc60e429,mcq-2bf17228f99344b4887b156b,mcq-403fd909d8963b5766ac33df,mcq-b68a3e95e9873facb2f5f6cc,mcq-9bbc0fdb792de2dfb28c9eb8,mcq-f8e2b002ef51e8ed9620074a,mcq-de35ec8f8613614fad033467,mcq-92187e5ab10d4fe7ecd14771,mcq-7c8fa25ec27c548ea01bc678,mcq-94046bbc8c7e9ec313c279d7,mcq-f6c1d45922e1027bb5ab4324,mcq-87d97d9a7a60602c31a10797,mcq-04094d640ab7256b38fe0c81,mcq-ae0d624a5184f046705b0afe,mcq-7edc67e3460bd7dcaca620c0,mcq-2f6126281b7935fddb54098c,mcq-1c216c76c7ca78a420618afe,mcq-76c3fe4d0034388d48825975,mcq-f36a867b1cc82a728769c382,mcq-93ed9b58f5e9451decd9ae85,mcq-fda71abd73e488940f33d8a8,mcq-6ba05d11f3ef3af2f94b0786,mcq-584efd4ae05bbe5c48d0409f,mcq-d77dd3b1ab1dbb492058f5df,mcq-e9726c2e2313e5408517930a,mcq-f7cdd68518d6671b51791c12,mcq-ef77c3f440fa29a46ca59282,mcq-0a63b1fdce0707c8e2c49e60,mcq-bcae0dab35a2e9279066d221,mcq-9e41920180218015f9a52e2c,mcq-610da062dae0a19d869b2ef7">Asked 35x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
@@ -615,91 +615,91 @@ In sarcopenia, training at **60% to 80% of one-repetition maximum (1RM)**, 2 to 
 
 <details class="study-self-check" data-check-key="55s:recall-1"><summary>How does the WHO ICF (2001) model differ from Nagi's 1960s disablement model?</summary>
 
-<strong>WHO ICF is a dynamic biopsychosocial framework</strong> versus Nagi's linear model because environmental and personal factors modify body functions/structures, activities, and participation. (<a href="?chapter=55#p818">p818</a>)
+<strong>WHO ICF is a dynamic biopsychosocial framework</strong> versus Nagi's linear model because environmental and personal factors modify body functions/structures, activities, and participation. (<a href="?chapter=55#p818">p. 818</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="55s:recall-2"><summary>Which brief office screening maneuver evaluates lower-extremity strength for ambulation and stair climbing, and what does the Life-Space Assessment add?</summary>
 
-<strong>Timed 5-times sit-to-stand</strong> screens leg strength; Life-Space Assessment captures prior 4-week community mobility to uncover emotional or socioeconomic barriers beyond physical ability. (<a href="?chapter=55#p820">p820</a>)
+<strong>Timed 5-times sit-to-stand</strong> screens leg strength; Life-Space Assessment captures prior 4-week community mobility to uncover emotional or socioeconomic barriers beyond physical ability. (<a href="?chapter=55#p820">p. 820</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="55s:recall-3"><summary>How do the Barthel Index and FIM differ in what they measure, and why must discharge planners inspect individual FIM items?</summary>
 
-<strong>Barthel rates ability; FIM gauges care burden</strong> (10 items, 0–100 vs 18 [13 motor/5 cognitive], 1–7); mobility (6) masks low cognition (2–3) needing supervision. (<a href="?chapter=55#p820">p820</a>)
+<strong>Barthel rates ability; FIM gauges care burden</strong> (10 items, 0–100 vs 18 [13 motor/5 cognitive], 1–7); mobility (6) masks low cognition (2–3) needing supervision. (<a href="?chapter=55#p820">p. 820</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="55s:recall-4"><summary>Which acute medical conditions may delay referral to rehabilitation, and does cognitive impairment alone exclude a patient?</summary>
 
-<strong>Delay for delirium, hemodynamic instability, acute infection/inflammation, occult fracture/metastasis, or orthopedic instability</strong>; cognitive impairment alone does not exclude rehab, though limited goals use existing skills. (<a href="?chapter=55#p821">p821</a>)
+<strong>Delay for delirium, hemodynamic instability, acute infection/inflammation, occult fracture/metastasis, or orthopedic instability</strong>; cognitive impairment alone does not exclude rehab, though limited goals use existing skills. (<a href="?chapter=55#p821">p. 821</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="55s:recall-5"><summary>What are the optimal resistance and aerobic exercise prescriptions for older adults, and how should beginners start?</summary>
 
-<strong>Strength: 60%–80% max (beginners 40%–50%); aerobic: ≥20 min at 50%–80% VO2max, 3–5×/week</strong> (beginners 5–10 min), as split 10-min bouts match one 30-min session. (<a href="?chapter=55#p824">p824</a>)
+<strong>Strength: 60%–80% max (beginners 40%–50%); aerobic: ≥20 min at 50%–80% VO2max, 3–5×/week</strong> (beginners 5–10 min), as split 10-min bouts match one 30-min session. (<a href="?chapter=55#p824">p. 824</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="55s:recall-6"><summary>What knee and shoulder range-of-motion thresholds are required for reciprocal stairs and overhead reach, and what are key contraindications to ultrasound, cryotherapy, and TENS?</summary>
 
-<strong>Reciprocal stairs need ≥90° knee flexion; overhead reach 120°–150° shoulder flexion/abduction.</strong> Avoid ultrasound (brain/eyes/gonads/pacemakers/arthroplasties), cryotherapy (ischemia/Raynaud/cold/sensory loss), TENS (pacemakers/defibrillators/sensory-cognitive loss), keeping heat-intolerance pools &lt;32.2°C. (<a href="?chapter=55#p825">p825</a>)
+<strong>Reciprocal stairs need ≥90° knee flexion; overhead reach 120°–150° shoulder flexion/abduction.</strong> Avoid ultrasound (brain/eyes/gonads/pacemakers/arthroplasties), cryotherapy (ischemia/Raynaud/cold/sensory loss), TENS (pacemakers/defibrillators/sensory-cognitive loss), keeping heat-intolerance pools &lt;32.2°C. (<a href="?chapter=55#p825">p. 825</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="55s:recall-7"><summary>What is the MIRE (monochromatic infrared energy) protocol, and how did sensation after treatment compare with placebo?</summary>
 
-<strong>890-nm near-infrared pads for 30 min, 3×/week (12 treatments)</strong>; despite conflicting studies, most trials show MIRE improves sensation no better than placebo. (<a href="?chapter=55#p826">p826</a>)
+<strong>890-nm near-infrared pads for 30 min, 3×/week (12 treatments)</strong>; despite conflicting studies, most trials show MIRE improves sensation no better than placebo. (<a href="?chapter=55#p826">p. 826</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="55s:recall-8"><summary>How is a cane fitted and held, what happens if held on the involved side, and what is the stair sequence?</summary>
 
-<strong>Fit wrist-level (arm extended) opposite involved leg, advancing together.</strong> Same-side bracing causes abnormal gait/limited hip-knee ROM; stairs: uninvolved leg up, cane/involved leg down. (<a href="?chapter=55#p827">p827</a>)
+<strong>Fit wrist-level (arm extended) opposite involved leg, advancing together.</strong> Same-side bracing causes abnormal gait/limited hip-knee ROM; stairs: uninvolved leg up, cane/involved leg down. (<a href="?chapter=55#p827">p. 827</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="55s:recall-9"><summary>Match the clinical scenario to the best walker: unilateral amputee before prosthesis, Parkinson disease with freezing, and pulmonary fibrosis with exertional dyspnea.</summary>
 
-<strong>Amputee (non-weight-bearing): 4-point pick-up; Parkinson: 2-wheeled rolling; dyspnea: 4-wheeled rollator</strong>—2 wheels smooth gait stably, and rollators provide a resting seat (needing hand-brake coordination). (<a href="?chapter=55#p827">p827</a>)
+<strong>Amputee (non-weight-bearing): 4-point pick-up; Parkinson: 2-wheeled rolling; dyspnea: 4-wheeled rollator</strong>—2 wheels smooth gait stably, and rollators provide a resting seat (needing hand-brake coordination). (<a href="?chapter=55#p827">p. 827</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="55s:recall-10"><summary>Why are fixed wheelchair footrests discouraged, and which patients may benefit from a power wheelchair versus a scooter?</summary>
 
-<strong>Fixed footrests risk falls</strong> (use removable armrests/footrests); power wheelchairs need safe cognition without arm function (SCI/MS/ALS/multiple amputations), whereas scooters need arm control (cardiopulmonary disease). (<a href="?chapter=55#p827">p827</a>)
+<strong>Fixed footrests risk falls</strong> (use removable armrests/footrests); power wheelchairs need safe cognition without arm function (SCI/MS/ALS/multiple amputations), whereas scooters need arm control (cardiopulmonary disease). (<a href="?chapter=55#p827">p. 827</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="55s:recall-11"><summary>What stability period is required before exercise in heart failure, and what outcomes does cardiac rehabilitation achieve in heart failure trials?</summary>
 
-<strong>Require ≥3–4 weeks of clinical/fluid stability</strong>; rehab raises peak VO2 15%–30% and dyspnea/ADLs/mood/QoL 15%–50% (2 months), cutting total mortality/hospitalization 28% and death 29%. (<a href="?chapter=55#p830">p830</a>)
+<strong>Require ≥3–4 weeks of clinical/fluid stability</strong>; rehab raises peak VO2 15%–30% and dyspnea/ADLs/mood/QoL 15%–50% (2 months), cutting total mortality/hospitalization 28% and death 29%. (<a href="?chapter=55#p830">p. 830</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="55s:recall-12"><summary>How does Hazzard's PAD claudication exercise prescription compare with the 2024 ACC/AHA PAD guideline, and how common is phantom limb pain after lower-extremity amputation?</summary>
 
-<strong>Hazzard: pain-onset walking ≥6 months</strong> (treadmill beats strength) vs 2024 ACC/AHA supervised moderate-max claudication/rest (≥30–45 min, ≥3×/wk, ≥12 wk); phantom pain: 60%–80% (~10% disabling). (<a href="?chapter=55#p830">p830</a>)
+<strong>Hazzard: pain-onset walking ≥6 months</strong> (treadmill beats strength) vs 2024 ACC/AHA supervised moderate-max claudication/rest (≥30–45 min, ≥3×/wk, ≥12 wk); phantom pain: 60%–80% (~10% disabling). (<a href="?chapter=55#p830">p. 830</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="55s:recall-13"><summary>When can stroke rehabilitation start, what is the denominator for silent aspiration, and how is hemiplegic shoulder pain treated (including what to avoid in 2026 guidance)?</summary>
 
-<strong>Start 24–48 h once stable</strong>; silent aspiration affects ≤1/3 with dysphagia; treat shoulder pain (34%–84%) with positioning/ROM/stimulation (≤6 mo)—avoid overhead pulleys (AHA/ASA 2026 harm). (<a href="?chapter=55#p831">p831</a>)
+<strong>Start 24–48 h once stable</strong>; silent aspiration affects ≤1/3 with dysphagia; treat shoulder pain (34%–84%) with positioning/ROM/stimulation (≤6 mo)—avoid overhead pulleys (AHA/ASA 2026 harm). (<a href="?chapter=55#p831">p. 831</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="55s:recall-14"><summary>How do ACA, MCA, and lower-pontine strokes differ clinically, and what defines apraxia?</summary>
 
-<strong>ACA: leg&gt;arm (abulia, incontinence); MCA: face/arm&gt;leg (aphasia/left neglect); lower-pontine: crossed CN VI (Raymond)/VII (Millard-Gubler).</strong> Apraxia impairs learned purposeful movement despite intact strength/sensation/coordination/comprehension. (<a href="?chapter=55#p831">p831</a>)
+<strong>ACA: leg&gt;arm (abulia, incontinence); MCA: face/arm&gt;leg (aphasia/left neglect); lower-pontine: crossed CN VI (Raymond)/VII (Millard-Gubler).</strong> Apraxia impairs learned purposeful movement despite intact strength/sensation/coordination/comprehension. (<a href="?chapter=55#p831">p. 831</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="55s:recall-15"><summary>What are the early posterolateral total hip replacement precautions, how does knee replacement rehab differ, and what loading is preferred after hip fracture?</summary>
 
-<strong>Posterolateral THR avoids leg-crossing, &gtlexion, and in/out rolling</strong>; TKR uniquely prioritizes intensive ROM; stable hip fractures mobilize early with weight-bearing as tolerated over touchdown. (<a href="?chapter=55#p832">p832</a>)
+<strong>Posterolateral THR avoids leg-crossing, &gtlexion, and in/out rolling</strong>; TKR uniquely prioritizes intensive ROM; stable hip fractures mobilize early with weight-bearing as tolerated over touchdown. (<a href="?chapter=55#p832">p. 832</a>)
 
 </details>
 

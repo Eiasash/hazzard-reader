@@ -284,7 +284,7 @@ Programs succeed best when integrated into existing health systems and targeted 
 | 1–2, 2–5, 6–10, 10+ years | Prognostic time horizons for weighing treatment lag time | — |
 | 1% ARR (50% RRR) | 2% to 1% risk drop; use ARR over RRR in decisions | — |
 
-<p class="section-sources">Sources: <a href="?chapter=41#p605">Hazzard p. 605–614</a></p>
+<p class="section-sources">Sources: <a href="?chapter=41#p605">Hazzard pp. 605–614</a></p>
 
 ## Israeli context
 
@@ -301,91 +301,91 @@ No past-exam questions are currently linked to this chapter.
 
 <details class="study-self-check" data-check-key="41s:1"><summary>Why can adherence to several single-disease clinical practice guidelines create a clinical problem?</summary>
 
-<strong>Guidelines conflict, interact adversely, and create excessive workload</strong>—for example, 12 medicines in 19 daily doses across 5 chronic conditions. (p609–610)
+<strong>Guidelines conflict, interact adversely, and create excessive workload</strong>—for example, 12 medicines in 19 daily doses across 5 chronic conditions. (pp. 609–610)
 
 </details>
 
 <details class="study-self-check" data-check-key="41s:2"><summary>What should a clinician check before applying clinical trial evidence to a patient with multiple chronic conditions?</summary>
 
-<strong>Verify multimorbid enrollment, effect modification, patient-important outcomes, and harms</strong>, because cost, interactions, and surrogate-marker trials often mislead clinical decisions. (p611)
+<strong>Verify multimorbid enrollment, effect modification, patient-important outcomes, and harms</strong>, because cost, interactions, and surrogate-marker trials often mislead clinical decisions. (p. 611)
 
 </details>
 
 <details class="study-self-check" data-check-key="41s:3"><summary>If event risk falls from 2% with placebo to 1% with treatment, what are the absolute and relative risk reductions?</summary>
 
-<strong>ARR is 1% (1 percentage point) and RRR is 50%</strong>; clinicians should prioritize ARR because RRR alone exaggerates perceived treatment benefit. (p611)
+<strong>ARR is 1% (1 percentage point) and RRR is 50%</strong>; clinicians should prioritize ARR because RRR alone exaggerates perceived treatment benefit. (p. 611)
 
 </details>
 
 <details class="study-self-check" data-check-key="41s:4"><summary>Why might a trial's observed risk reduction differ for a specific patient with multiple chronic conditions?</summary>
 
-<strong>Multimorbidity alters baseline risk and relative risk reduction</strong>, while competing risks and limited life expectancy can prevent realizing delayed benefits. (p611–612)
+<strong>Multimorbidity alters baseline risk and relative risk reduction</strong>, while competing risks and limited life expectancy can prevent realizing delayed benefits. (pp. 611–612)
 
 </details>
 
 <details class="study-self-check" data-check-key="41s:5"><summary>What are time to benefit and time to harm, and how do they guide prescribing?</summary>
 
-<strong>Intervals until meaningful benefit or adverse effect appear</strong>; avoid starting treatments when time to benefit (e.g. 5 years) exceeds likely life expectancy. (p611–613)
+<strong>Intervals until meaningful benefit or adverse effect appear</strong>; avoid starting treatments when time to benefit (e.g. 5 years) exceeds likely life expectancy. (pp. 611–613)
 
 </details>
 
 <details class="study-self-check" data-check-key="41s:6"><summary>What are the chapter's approximate time-to-benefit examples for preventive and chronic interventions?</summary>
 
-<strong>Many cancer screenings take ~10 years; antihypertensives take 2–3 years</strong>, guiding whether delayed benefit fits remaining life expectancy. (p613)
+<strong>Many cancer screenings take ~10 years; antihypertensives take 2–3 years</strong>, guiding whether delayed benefit fits remaining life expectancy. (p. 613)
 
 </details>
 
 <details class="study-self-check" data-check-key="41s:7"><summary>How should a clinician begin a discussion about health trajectory and life expectancy?</summary>
 
-<strong>Ask permission and desired detail</strong>, then frame functional expectations over 1–2, 2–5, 6–10, or 10+ years rather than exact prognoses. (p613)
+<strong>Ask permission and desired detail</strong>, then frame functional expectations over 1–2, 2–5, 6–10, or 10+ years rather than exact prognoses. (p. 613)
 
 </details>
 
 <details class="study-self-check" data-check-key="41s:8"><summary>What does treatment burden mean, and how can it trigger a self-reinforcing cycle?</summary>
 
-<strong>Quality-of-life harm from managing treatments and tasks</strong>; it causes nonadherence and worse outcomes, prompting clinicians to escalate therapy further. (p613)
+<strong>Quality-of-life harm from managing treatments and tasks</strong>; it causes nonadherence and worse outcomes, prompting clinicians to escalate therapy further. (p. 613)
 
 </details>
 
 <details class="study-self-check" data-check-key="41s:9"><summary>How common is treatment burden among older adults, and how much time do patients and caregivers spend on health care tasks?</summary>
 
-<strong>About 40% report burden; patients and caregivers average 2 hours daily</strong> on tasks and 2 hours per visit, compounding nonadherence risk. (p613)
+<strong>About 40% report burden; patients and caregivers average 2 hours daily</strong> on tasks and 2 hours per visit, compounding nonadherence risk. (p. 613)
 
 </details>
 
 <details class="study-self-check" data-check-key="41s:10"><summary>What should accompany eliciting a patient's health goals and priorities, and when should they be revisited?</summary>
 
-<strong>Pair priorities with feasible tasks, document and share teamwide</strong>, and revisit after major changes (e.g. functional decline) to maintain care alignment. (p612–613)
+<strong>Pair priorities with feasible tasks, document and share teamwide</strong>, and revisit after major changes (e.g. functional decline) to maintain care alignment. (pp. 612–613)
 
 </details>
 
 <details class="study-self-check" data-check-key="41s:11"><summary>What can trigger a medication dose review even when the original indication remains valid?</summary>
 
-<strong>Renal or hepatic changes, adverse drug events, or interactions</strong> (drug–drug, drug–food, or drug–disease) may require dose adjustment, substitution, or discontinuation. (p611)
+<strong>Renal or hepatic changes, adverse drug events, or interactions</strong> (drug–drug, drug–food, or drug–disease) may require dose adjustment, substitution, or discontinuation. (p. 611)
 
 </details>
 
 <details class="study-self-check" data-check-key="41s:12"><summary>Which medications are candidates for deprescribing, and how do explicit and implicit assessment tools compare?</summary>
 
-<strong>Target unindicated, duplicative, toxic, interacting, costly, or low-benefit drugs</strong>; Beers and STOPP/START are fast, whereas implicit MAI (10 questions/drug) is tailored yet slow. (p611)
+<strong>Target unindicated, duplicative, toxic, interacting, costly, or low-benefit drugs</strong>; Beers and STOPP/START are fast, whereas implicit MAI (10 questions/drug) is tailored yet slow. (p. 611)
 
 </details>
 
 <details class="study-self-check" data-check-key="41s:13"><summary>What steps follow selecting a medication for deprescribing?</summary>
 
-<strong>Incorporate patient goals, plan tapering or stopping, and monitor response</strong>, informing clinicians and using decision aids to guide safe withdrawal. (p611, p613)
+<strong>Incorporate patient goals, plan tapering or stopping, and monitor response</strong>, informing clinicians and using decision aids to guide safe withdrawal. (pp. 611, 613)
 
 </details>
 
 <details class="study-self-check" data-check-key="41s:14"><summary>How should clinicians partner with informal caregivers or care partners in multiple chronic conditions?</summary>
 
-<strong>Identify caregivers, assess capacity and needs, and connect to services</strong> while respecting privacy and autonomy, since almost half assist unasked. (p612)
+<strong>Identify caregivers, assess capacity and needs, and connect to services</strong> while respecting privacy and autonomy, since almost half assist unasked. (p. 612)
 
 </details>
 
 <details class="study-self-check" data-check-key="41s:15"><summary>How should disagreements be resolved when clinicians or patients and clinicians hold conflicting recommendations?</summary>
 
-<strong>Explore goals and revisit patient decisions; negotiate clinician conflicts collaboratively</strong> by sharing data, clarifying differences, and brainstorming alternatives around documented priorities. (p612–613)
+<strong>Explore goals and revisit patient decisions; negotiate clinician conflicts collaboratively</strong> by sharing data, clarifying differences, and brainstorming alternatives around documented priorities. (pp. 612–613)
 
 </details>
 

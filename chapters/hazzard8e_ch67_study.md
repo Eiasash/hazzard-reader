@@ -295,7 +295,7 @@ Pooled oropharyngeal secretions near death ("death rattle") do not cause choking
 | 17% / 7% | In-hospital CPR (>65 yr): survive to discharge / discharged home | — |
 | ≤12 hours | Reassessment interval for terminal secretions (death rattle) on treatment | — |
 
-<p class="section-sources">Sources: <a href="?chapter=67#p1045">Hazzard p. 1045–1053</a></p>
+<p class="section-sources">Sources: <a href="?chapter=67#p1045">Hazzard pp. 1045–1053</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4ec2512c26a7775166980a4b,mcq-8b2cfa55422f88f802142d29,mcq-caa086c8705cdeb3606c5536,mcq-795f2687afa4d5918ddb65de,mcq-d0c122ff80001a3a8a9c3490,mcq-541d754d4b0be259fbc19247,mcq-a7281baa9e47a1ae8a80819e,mcq-07d5f0df11465a7265260599,mcq-436c68e83cfd3b4ab7732abc,mcq-e30d5b23a9f65b0c495739e2">Asked 10x · 2026, 2025, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
@@ -341,13 +341,13 @@ Pooled oropharyngeal secretions near death ("death rattle") do not cause choking
 
 <details class="study-self-check" data-check-key="67s:recall-1"><summary>What four goals are commonly balanced in geriatric palliative care, and can palliative care be provided alongside curative treatment?</summary>
 
-<strong>Yes, alongside curative treatment; balance life prolongation, functional preservation, harm mitigation, and symptom relief</strong>, appropriate at any serious-illness diagnosis or stage. (<a href="?chapter=67#p1045">p1045</a>)
+<strong>Yes, alongside curative treatment; balance life prolongation, functional preservation, harm mitigation, and symptom relief</strong>, appropriate at any serious-illness diagnosis or stage. (<a href="?chapter=67#p1045">p. 1045</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="67s:recall-2"><summary>What distinguishes primary from specialist palliative care?</summary>
 
-<strong>Any clinician gives primary care (symptoms, goals, coordination); specialists add an interprofessional palliative team</strong> providing dedicated expertise alongside the patient's other clinicians. (<a href="?chapter=67#p1045">p1045</a>)
+<strong>Any clinician gives primary care (symptoms, goals, coordination); specialists add an interprofessional palliative team</strong> providing dedicated expertise alongside the patient's other clinicians. (<a href="?chapter=67#p1045">p. 1045</a>)
 
 </details>
 
@@ -355,19 +355,19 @@ Pooled oropharyngeal secretions near death ("death rattle") do not cause choking
 
 <details class="study-self-check" data-check-key="67s:recall-3"><summary>What outcomes were associated with early concurrent palliative care in metastatic non-small-cell lung cancer (Temel trial), and what did ENABLE III find for 1-year survival?</summary>
 
-<strong>Better QoL, less depression (16% vs 38%), survival 11.6 vs 8.9 months</strong>; ENABLE III raised 1-year survival (48% to 63%) without 3-month delay. (<a href="?chapter=67#p1047">p1047</a>)
+<strong>Better QoL, less depression (16% vs 38%), survival 11.6 vs 8.9 months</strong>; ENABLE III raised 1-year survival (48% to 63%) without 3-month delay. (<a href="?chapter=67#p1047">p. 1047</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="67s:recall-4"><summary>After what enrollment duration do the highest-quality hospice outcomes tend to occur, and what two benefits are reported in nursing-home residents with dementia?</summary>
 
-<strong>Enrollment longer than 30 days; fewer hospital deaths and more opioid pain treatment</strong>, allowing residents to die in their preferred residence. (<a href="?chapter=67#p1047">p1047</a>)
+<strong>Enrollment longer than 30 days; fewer hospital deaths and more opioid pain treatment</strong>, allowing residents to die in their preferred residence. (<a href="?chapter=67#p1047">p. 1047</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="67s:recall-5"><summary>What did the noncancer palliative-care meta-analysis associate with palliative care?</summary>
 
-<strong>Less ED use, fewer hospitalizations, and lower symptom burden</strong> (28 trials, 13,664 patients, mean age 74), though benefits were least promising in dementia. (<a href="?chapter=67#p1047">p1047</a>)
+<strong>Less ED use, fewer hospitalizations, and lower symptom burden</strong> (28 trials, 13,664 patients, mean age 74), though benefits were least promising in dementia. (<a href="?chapter=67#p1047">p. 1047</a>)
 
 </details>
 
@@ -377,7 +377,7 @@ Pooled oropharyngeal secretions near death ("death rattle") do not cause choking
 
 <details class="study-self-check" data-check-key="67s:recall-6"><summary>What should precede medication for dementia-related behavioral symptoms?</summary>
 
-<strong>Define behavior severity, identify and remove triggers, and try nonpharmacologic measures</strong>; avoid first-line antipsychotics because drugs remain a last resort for safety. (<a href="?chapter=67#p1047">pp1047–1048</a>)
+<strong>Define behavior severity, identify and remove triggers, and try nonpharmacologic measures</strong>; avoid first-line antipsychotics because drugs remain a last resort for safety. (<a href="?chapter=67#p1047">pp. 1047–1048</a>)
 
 </details>
 
@@ -385,7 +385,7 @@ Pooled oropharyngeal secretions near death ("death rattle") do not cause choking
 
 <details class="study-self-check" data-check-key="67s:recall-7"><summary>What pain-treatment approach reduced behavioral symptoms in a nursing-home trial?</summary>
 
-<strong>An empiric stepwise pain protocol</strong> (step-1 acetaminophen, opioids for nonresponders; PAINAD assessment) reduced agitation by 17% because untreated pain drives behavioral symptoms. (<a href="?chapter=67#p1048">p1048</a>)
+<strong>An empiric stepwise pain protocol</strong> (step-1 acetaminophen, opioids for nonresponders; PAINAD assessment) reduced agitation by 17% because untreated pain drives behavioral symptoms. (<a href="?chapter=67#p1048">p. 1048</a>)
 
 </details>
 
@@ -395,7 +395,7 @@ Pooled oropharyngeal secretions near death ("death rattle") do not cause choking
 
 <details class="study-self-check" data-check-key="67s:recall-8"><summary>What five behaviors does PAINAD score, and how do percutaneous feeding tubes affect outcomes in advanced dementia (plus how does Israeli law compare)?</summary>
 
-<strong>Breathing, negative vocalization, facial expression, body language, consolability</strong>; tubes add ulcers without survival benefit; Israeli law prefers oral feeding, barring acute or final-stage PEG. (<a href="?chapter=67#p1048">p1048</a>)
+<strong>Breathing, negative vocalization, facial expression, body language, consolability</strong>; tubes add ulcers without survival benefit; Israeli law prefers oral feeding, barring acute or final-stage PEG. (<a href="?chapter=67#p1048">p. 1048</a>)
 
 </details>
 
@@ -403,43 +403,43 @@ Pooled oropharyngeal secretions near death ("death rattle") do not cause choking
 
 <details class="study-self-check" data-check-key="67s:recall-9"><summary>How did aspiration-pneumonia antibiotics affect survival and comfort in advanced dementia?</summary>
 
-<strong>Improved survival but not comfort</strong>; survival was similar across routes, whereas IV therapy and hospitalization caused the greatest discomfort (use opioids, fans, acetaminophen). (<a href="?chapter=67#p1048">p1048</a>)
+<strong>Improved survival but not comfort</strong>; survival was similar across routes, whereas IV therapy and hospitalization caused the greatest discomfort (use opioids, fans, acetaminophen). (<a href="?chapter=67#p1048">p. 1048</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="67s:recall-10"><summary>How are the three stages of frailty distinguished and managed?</summary>
 
-<strong>Pre-frail (1–2 criteria): prevention/exercise; early (3): resistance exercise, nutrition, prehab; severe (4–5, low cholesterol/albumin): palliative care</strong> for high 6–12 month mortality. (<a href="?chapter=67#p1049">p1049</a>)
+<strong>Pre-frail (1–2 criteria): prevention/exercise; early (3): resistance exercise, nutrition, prehab; severe (4–5, low cholesterol/albumin): palliative care</strong> for high 6–12 month mortality. (<a href="?chapter=67#p1049">p. 1049</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="67s:recall-11"><summary>What domains structure care for multimorbidity?</summary>
 
-<strong>Patient preferences, interpreting evidence, prognosis, treatment complexity/feasibility, and optimizing therapies</strong>; this aligns care because trial evidence has limits in older adults. (<a href="?chapter=67#p1045">p1045</a>)
+<strong>Patient preferences, interpreting evidence, prognosis, treatment complexity/feasibility, and optimizing therapies</strong>; this aligns care because trial evidence has limits in older adults. (<a href="?chapter=67#p1045">p. 1045</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="67s:recall-12"><summary>What drives disparities in palliative care, and why should trained medical interpreters be used?</summary>
 
-<strong>Clinical-encounter bias/stereotypes and health-system barriers</strong> (not patient preferences) drive disparities; use trained interpreters because family members risk withheld or incomplete translation. (<a href="?chapter=67#p1050">p1050</a>)
+<strong>Clinical-encounter bias/stereotypes and health-system barriers</strong> (not patient preferences) drive disparities; use trained interpreters because family members risk withheld or incomplete translation. (<a href="?chapter=67#p1050">p. 1050</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="67s:recall-13"><summary>By how much do clinicians tend to overestimate survival, and how does time to benefit guide preventive care?</summary>
 
-<strong>By a factor of 3 to 5</strong>; forgo interventions taking years to benefit when life expectancy is shorter, preventing immediate harms without benefit. (<a href="?chapter=67#p1051">p1051</a>)
+<strong>By a factor of 3 to 5</strong>; forgo interventions taking years to benefit when life expectancy is shorter, preventing immediate harms without benefit. (<a href="?chapter=67#p1051">p. 1051</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="67s:recall-14"><summary>How can a clinician express prognostic uncertainty?</summary>
 
-<strong>Give time ranges (days–weeks to months–years) or best-, worst-, and most-common scenarios</strong>, supporting emotional reactions via empathic emotion-naming and therapeutic silence. (<a href="?chapter=67#p1052">p1052</a>)
+<strong>Give time ranges (days–weeks to months–years) or best-, worst-, and most-common scenarios</strong>, supporting emotional reactions via empathic emotion-naming and therapeutic silence. (<a href="?chapter=67#p1052">p. 1052</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="67s:recall-15"><summary>What are the reported in-hospital CPR outcomes in adults older than 65 years, and what do ICARE and FICA stand for?</summary>
 
-<strong>17% survive to discharge, 7% home</strong> (worse with cancer, sepsis, organ failure); ICARE: Introduction, Care goals, Alignment, Recommendation, Exploration; FICA: Faith, Importance, Community, Address. (<a href="?chapter=67#p1053">p1053</a>)
+<strong>17% survive to discharge, 7% home</strong> (worse with cancer, sepsis, organ failure); ICARE: Introduction, Care goals, Alignment, Recommendation, Exploration; FICA: Faith, Importance, Community, Address. (<a href="?chapter=67#p1053">p. 1053</a>)
 
 </details>
 

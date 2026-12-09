@@ -364,7 +364,7 @@ Effective follow-up across every setting tests one practical outcome. Clinicians
 | ~1% (>40 years) | Schizophrenia prevalence; rarely newly diagnosed after age 40 | — |
 | <1% | Bipolar I/II prevalence; high suicide risk in untreated older men | — |
 
-<p class="section-sources">Sources: <a href="?chapter=20#p281">Hazzard p. 281–285</a></p>
+<p class="section-sources">Sources: <a href="?chapter=20#p281">Hazzard pp. 281–285</a></p>
 
 ## Test yourself
 
@@ -372,91 +372,91 @@ No past-exam questions are currently linked to this chapter.
 
 <details class="study-self-check" data-check-key="20s:1"><summary>What can a social worker add when clinicians and relatives disagree about discharge?</summary>
 
-<strong>Mediate conflict and explore goals, supports, and underlying concerns</strong> so discharge plans reflect the patient's values, safety, and realistic caregiver capacity. (p277–279, p280–281)
+<strong>Mediate conflict and explore goals, supports, and underlying concerns</strong> so discharge plans reflect the patient's values, safety, and realistic caregiver capacity. (pp. 277–279, 280–281)
 
 </details>
 
 <details class="study-self-check" data-check-key="20s:2"><summary>How does direct counseling differ from brokerage?</summary>
 
-<strong>Counseling builds coping; brokerage links to services</strong>, addressing emotional or behavioral problems directly versus connecting patients to needed resources. (p277–278)
+<strong>Counseling builds coping; brokerage links to services</strong>, addressing emotional or behavioral problems directly versus connecting patients to needed resources. (pp. 277–278)
 
 </details>
 
 <details class="study-self-check" data-check-key="20s:3"><summary>What does a group add for someone caring for a relative with dementia?</summary>
 
-<strong>Disease education, peer coping strategies, and isolation relief</strong>, which improve outcomes while clinicians still assess for hands-on supports like respite. (p278, p284)
+<strong>Disease education, peer coping strategies, and isolation relief</strong>, which improve outcomes while clinicians still assess for hands-on supports like respite. (pp. 278, 284)
 
 </details>
 
 <details class="study-self-check" data-check-key="20s:4"><summary>A patient needs rehabilitation, psychotherapy and transportation. Which role coordinates the whole plan?</summary>
 
-<strong>Case management</strong>, because it assesses holistic needs and coordinates, monitors, and reassesses interdependent services as circumstances change. (p278–279)
+<strong>Case management</strong>, because it assesses holistic needs and coordinates, monitors, and reassesses interdependent services as circumstances change. (pp. 278–279)
 
 </details>
 
 <details class="study-self-check" data-check-key="20s:5"><summary>Why follow up after making a referral?</summary>
 
-<strong>To confirm actual service delivery and revise failed plans</strong>, because cost, transport, language, stigma, or fear often block uptake. (p278–279, p282)
+<strong>To confirm actual service delivery and revise failed plans</strong>, because cost, transport, language, stigma, or fear often block uptake. (pp. 278–279, 282)
 
 </details>
 
 <details class="study-self-check" data-check-key="20s:6"><summary>Which concerns become more apparent during a home visit?</summary>
 
-<strong>Environmental hazards, caregiver strain, drug misuse, and neglect</strong>, revealing daily treatment adherence, financial strain, and real-world safety. (p279–280)
+<strong>Environmental hazards, caregiver strain, drug misuse, and neglect</strong>, revealing daily treatment adherence, financial strain, and real-world safety. (pp. 279–280)
 
 </details>
 
 <details class="study-self-check" data-check-key="20s:7"><summary>How can a community social worker reach people beyond those receiving individual counseling?</summary>
 
-<strong>Through outreach, groups, facility consultations, and advocacy</strong>, expanding population-level access via service development and practice-standard reform. (p279–280)
+<strong>Through outreach, groups, facility consultations, and advocacy</strong>, expanding population-level access via service development and practice-standard reform. (pp. 279–280)
 
 </details>
 
 <details class="study-self-check" data-check-key="20s:8"><summary>What should be established before relying on a family discharge plan?</summary>
 
-<strong>Caregiver willingness and ability, functional needs, and home feasibility</strong>, ensuring required equipment, finances, and external services are actually securable. (p280–281)
+<strong>Caregiver willingness and ability, functional needs, and home feasibility</strong>, ensuring required equipment, finances, and external services are actually securable. (pp. 280–281)
 
 </details>
 
 <details class="study-self-check" data-check-key="20s:9"><summary>What can social work contribute after a person enters long-term care?</summary>
 
-<strong>Adjustment support, psychosocial assessment, mediation, and preference advocacy</strong>, guiding interdisciplinary care planning and detecting mood or behavioral issues. (p279–280)
+<strong>Adjustment support, psychosocial assessment, mediation, and preference advocacy</strong>, guiding interdisciplinary care planning and detecting mood or behavioral issues. (pp. 279–280)
 
 </details>
 
 <details class="study-self-check" data-check-key="20s:10"><summary>Which hospice tasks extend beyond locating services?</summary>
 
-<strong>Readiness assessment, psychosocial-spiritual care, advance planning, and bereavement support</strong>, honoring the dying person's wishes and helping families process grief. (p281)
+<strong>Readiness assessment, psychosocial-spiritual care, advance planning, and bereavement support</strong>, honoring the dying person's wishes and helping families process grief. (p. 281)
 
 </details>
 
 <details class="study-self-check" data-check-key="20s:11"><summary>Why ask an immigrant about language and personal history instead of inferring needs from nationality?</summary>
 
-<strong>Cultural groups are heterogeneous</strong>; language, residence length, and migrating after age 60 alter institutional barriers and acceptable support. (p282)
+<strong>Cultural groups are heterogeneous</strong>; language, residence length, and migrating after age 60 alter institutional barriers and acceptable support. (p. 282)
 
 </details>
 
 <details class="study-self-check" data-check-key="20s:12"><summary>Why might someone entering residential care conceal a long-standing relationship?</summary>
 
-<strong>Fear of biased treatment after lifetime discrimination</strong> prompts concealment, so clinicians should ask privately about involvement and protect confidentiality. (p282–283)
+<strong>Fear of biased treatment after lifetime discrimination</strong> prompts concealment, so clinicians should ask privately about involvement and protect confidentiality. (pp. 282–283)
 
 </details>
 
 <details class="study-self-check" data-check-key="20s:13"><summary>Which warning signs might prompt assessment of neglect?</summary>
 
-<strong>Pressure wounds, poor hygiene, inadequate nutrition, and unsanitary conditions</strong>, requiring private assessment because disability, poverty, and caregiver strain overlap. (p283–284)
+<strong>Pressure wounds, poor hygiene, inadequate nutrition, and unsanitary conditions</strong>, requiring private assessment because disability, poverty, and caregiver strain overlap. (pp. 283–284)
 
 </details>
 
 <details class="study-self-check" data-check-key="20s:14"><summary>What does a dementia assessment need beyond a cognitive test?</summary>
 
-<strong>Medical-social history, ADL/IADL function, caregiver stress, and advance planning</strong>, enabling stage-tailored support across living environment, family, and legal needs. (p284–285)
+<strong>Medical-social history, ADL/IADL function, caregiver stress, and advance planning</strong>, enabling stage-tailored support across living environment, family, and legal needs. (pp. 284–285)
 
 </details>
 
 <details class="study-self-check" data-check-key="20s:15"><summary>Why explore alcohol or other substance use in a newly isolated older adult?</summary>
 
-<strong>Isolation and loss drive misuse often misattributed to aging</strong>, raising fall and crash risks from alcohol, opioids, or benzodiazepines. (p284–285)
+<strong>Isolation and loss drive misuse often misattributed to aging</strong>, raising fall and crash risks from alcohol, opioids, or benzodiazepines. (pp. 284–285)
 
 </details>
 

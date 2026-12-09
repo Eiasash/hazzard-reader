@@ -469,7 +469,7 @@ Preventing and treating constipation stops fecal impaction and overflow FI. Dilu
 | Alpha blockers & tadalafil | Tamsulosin 0.4–0.8 mg, silodosin 4–8 mg (4 mg CrCl 30–50), tadalafil 5 mg/day (avoid nitrates, nonselective alpha blockers) | [p. 713](?chapter=47#p713), [p. 714](?chapter=47#p714) |
 
 
-<p class="section-sources">Sources: <a href="?chapter=47#p699">Hazzard p. 699–717</a> · <a href="?chapter=47#p700">p. 700</a> · <a href="?chapter=47#p705">p. 705</a> · <a href="?chapter=47#p707">p. 707–708</a> · <a href="?chapter=47#p711">p. 711–716</a></p>
+<p class="section-sources">Sources: <a href="?chapter=47#p699">Hazzard pp. 699–717</a> · <a href="?chapter=47#p700">p. 700</a> · <a href="?chapter=47#p705">p. 705</a> · <a href="?chapter=47#p707">pp. 707–708</a> · <a href="?chapter=47#p711">pp. 711–716</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-ec5cbb9f7b28b3e7733522d9,mcq-c6b6b0376463f87b97f47931,mcq-9dcabfcf87a03b3d498fce3d,mcq-b0830837aa5b57c0f1e2f3e2,mcq-44ea7b7d5de2b617e3e9bfed,mcq-911d970243b87dbe2fe1c675,mcq-d3016371143763c986f9973c,mcq-30f0309dc8329f9569c19e59,mcq-2e7dd4430690d60bc89b80f4,mcq-08d1f5a8c0d9c28af969b1a0,mcq-3452f8f6cfd764cc9e8162f6,mcq-01cdc59c55369cf2a42ea5c5,mcq-f29bfd95e2f83369c82a4b34,mcq-c2ee36b048f810572296abfe,mcq-e2d127b4b2b341b7154a9425,mcq-93174381fd654b82b0cca672,mcq-7b5f1873a64c120ce3892039,mcq-a77459f28aa5bea68b87e0b9,mcq-7fdc07afc2be6fd590641b66,mcq-c5345b7ff1fe72dfb2afcbb8,mcq-f9e01c5c473afd5df4957617,mcq-77e6ef73149271bca24a7601,mcq-16901cf73d684c18a48a5302,mcq-7c2dad0adf8d1917ff506524,mcq-d332a08b6fe7baa4d221260c">Asked 25x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
@@ -534,91 +534,91 @@ Preventing and treating constipation stops fecal impaction and overflow FI. Dilu
 
 <details class="study-self-check" data-check-key="47s:recall-1"><summary>What is the prevalence of urinary incontinence in community-dwelling older adults and nursing home residents?</summary>
 
-<strong>Community: ~35% women, ~22% men; nursing homes: approaches 60%</strong>; daily incontinence affects ~12% of women and ~5% of men. (<a href="?chapter=47#p699">p699</a>)
+<strong>Community: ~35% women, ~22% men; nursing homes: approaches 60%</strong>; daily incontinence affects ~12% of women and ~5% of men. (<a href="?chapter=47#p699">p. 699</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="47s:recall-2"><summary>Which neural pathways govern bladder storage versus emptying?</summary>
 
-<strong>Storage: T11–L2 sympathetic, S2–S4 somatic; emptying: S2–S4 parasympathetic cholinergic.</strong> Beta relaxes dome, alpha closes outlet, somatic guards sphincter; parasympathetic contracts detrusor as both relax. (<a href="?chapter=47#p700">p700</a>)
+<strong>Storage: T11–L2 sympathetic, S2–S4 somatic; emptying: S2–S4 parasympathetic cholinergic.</strong> Beta relaxes dome, alpha closes outlet, somatic guards sphincter; parasympathetic contracts detrusor as both relax. (<a href="?chapter=47#p700">p. 700</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="47s:recall-3"><summary>What are the normal bladder filling pressure, first urge volume, capacity, waking voiding interval, and flow duration?</summary>
 
-<strong>Filling ≤15 cm H₂O, urge 150–350 mL, capacity 300–600 mL, waking voiding every 3–4 h, flow &lt;2 min</strong>; compliant detrusor storage prevents pressure spikes. (<a href="?chapter=47#p701">p701</a>)
+<strong>Filling ≤15 cm H₂O, urge 150–350 mL, capacity 300–600 mL, waking voiding every 3–4 h, flow &lt;2 min</strong>; compliant detrusor storage prevents pressure spikes. (<a href="?chapter=47#p701">p. 701</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="47s:recall-4"><summary>How common are involuntary bladder contractions with aging, and what defines detrusor hyperactivity with impaired contractility (DHIC)?</summary>
 
-<strong>40%–75% of incontinent older adults; DHIC empties &lt;1/3 volume</strong> during involuntary contractions from widespread detrusor degeneration (also 5%–10% continent women, ≤1/3 minimally symptomatic men). (<a href="?chapter=47#p701">p701</a>)
+<strong>40%–75% of incontinent older adults; DHIC empties &lt;1/3 volume</strong> during involuntary contractions from widespread detrusor degeneration (also 5%–10% continent women, ≤1/3 minimally symptomatic men). (<a href="?chapter=47#p701">p. 701</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="47s:recall-5"><summary>Which calcium and vascular disorders cause acute reversible urinary incontinence, and should asymptomatic bacteriuria be treated in nursing home residents with chronic incontinence?</summary>
 
-<strong>Hypercalcemia, venous insufficiency with edema; do not treat asymptomatic bacteriuria.</strong> They drive metabolic or nocturnal polyuria, while antibiotics yield no benefit even with pyuria. (<a href="?chapter=47#p702">p702</a>)
+<strong>Hypercalcemia, venous insufficiency with edema; do not treat asymptomatic bacteriuria.</strong> They drive metabolic or nocturnal polyuria, while antibiotics yield no benefit even with pyuria. (<a href="?chapter=47#p702">p. 702</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="47s:recall-6"><summary>How do ACE inhibitors, cholinesterase inhibitors, and antimuscarinics each worsen urinary continence?</summary>
 
-<strong>ACE inhibitors: cough stress leakage; cholinesterase inhibitors: urgency; antimuscarinics: retention.</strong> Switch ACE inhibitors; cholinergic detrusor tone causes urgency; BPH increases overflow and stool impaction. (<a href="?chapter=47#p702">p702</a>)
+<strong>ACE inhibitors: cough stress leakage; cholinesterase inhibitors: urgency; antimuscarinics: retention.</strong> Switch ACE inhibitors; cholinergic detrusor tone causes urgency; BPH increases overflow and stool impaction. (<a href="?chapter=47#p702">p. 702</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="47s:recall-7"><summary>How is the cough stress test performed, and what does delayed leakage indicate?</summary>
 
-<strong>Stand comfortably full (~200 mL); cough once (+3 if negative).</strong> Delayed leakage (after 3 s) indicates cough-induced detrusor contraction; simultaneous leakage confirms stress UI. (<a href="?chapter=47#p705">p705</a>)
+<strong>Stand comfortably full (~200 mL); cough once (+3 if negative).</strong> Delayed leakage (after 3 s) indicates cough-induced detrusor contraction; simultaneous leakage confirms stress UI. (<a href="?chapter=47#p705">p. 705</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="47s:recall-8"><summary>What are the postvoid residual (PVR) interpretation cutoffs and key specialist referral criteria?</summary>
 
-<strong>PVR &lt;100 mL adequate, 100–200 symptom-guided, &gt;200 abnormal.</strong> Refer: ≥200, difficult 14-Fr catheter, noninfectious ≥3 RBC/HPF, ≥2 UTIs/12mo, surgery/radiation 6–12mo, prolapse, prostate cancer, failed therapy. (<a href="?chapter=47#p707">p707</a>)
+<strong>PVR &lt;100 mL adequate, 100–200 symptom-guided, &gt;200 abnormal.</strong> Refer: ≥200, difficult 14-Fr catheter, noninfectious ≥3 RBC/HPF, ≥2 UTIs/12mo, surgery/radiation 6–12mo, prolapse, prostate cancer, failed therapy. (<a href="?chapter=47#p707">p. 707</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="47s:recall-9"><summary>What pelvic floor (Kegel) exercise regimen does Hazzard describe, and how are contractions timed for stress versus urgency leakage?</summary>
 
-<strong>3 sets/day of 15 contractions (3–10 s holds, no Valsalva).</strong> Squeeze before cough/laugh/sneeze for stress UI; rapid serial squeezes abort urgency detrusor contractions. (<a href="?chapter=47#p709">p709</a>)
+<strong>3 sets/day of 15 contractions (3–10 s holds, no Valsalva).</strong> Squeeze before cough/laugh/sneeze for stress UI; rapid serial squeezes abort urgency detrusor contractions. (<a href="?chapter=47#p709">p. 709</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="47s:recall-10"><summary>In postcatheter bladder retraining, is clamping required before removal, and what PVR thresholds guide monitoring and re-catheterization?</summary>
 
-<strong>Clamping unnecessary; check PVR q6–8h until ≤200 mL</strong> if output ≤240 mL/8h (adequate fluids); reinsert Foley, retry later if PVR &gt;300–400 mL. (<a href="?chapter=47#p711">p711</a>)
+<strong>Clamping unnecessary; check PVR q6–8h until ≤200 mL</strong> if output ≤240 mL/8h (adequate fluids); reinsert Foley, retry later if PVR &gt;300–400 mL. (<a href="?chapter=47#p711">p. 711</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="47s:recall-11"><summary>How do scheduled toileting, habit training, and prompted voiding differ?</summary>
 
-<strong>Scheduled: fixed q2–3h; habit: recorded-pattern variable schedule; prompted: ≤3 prompts/2h daytime</strong> checking wetness, toileting on request with praise/fluids; scheduled ignores urge. (<a href="?chapter=47#p710">p710</a>)
+<strong>Scheduled: fixed q2–3h; habit: recorded-pattern variable schedule; prompted: ≤3 prompts/2h daytime</strong> checking wetness, toileting on request with praise/fluids; scheduled ignores urge. (<a href="?chapter=47#p710">p. 710</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="47s:recall-12"><summary>What proportion of nursing home residents respond to daytime prompted voiding, and how are responders identified?</summary>
 
-<strong>25%–40% of nursing home residents respond; identify responders with a 3-day trial</strong> of daytime prompted voiding. (<a href="?chapter=47#p710">p710</a>)
+<strong>25%–40% of nursing home residents respond; identify responders with a 3-day trial</strong> of daytime prompted voiding. (<a href="?chapter=47#p710">p. 710</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="47s:recall-13"><summary>What reduction in incontinence episode frequency is typical with bladder-relaxant drug therapy, and how long should a trial run before judging it a failure?</summary>
 
-<strong>60%–70% episode reduction in selected older adults; trial for 2–4 weeks</strong> when starting a new bladder-relaxant drug before judging treatment failure. (<a href="?chapter=47#p711">p711</a>)
+<strong>60%–70% episode reduction in selected older adults; trial for 2–4 weeks</strong> when starting a new bladder-relaxant drug before judging treatment failure. (<a href="?chapter=47#p711">p. 711</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="47s:recall-14"><summary>How do mirabegron and vibegron differ in blood pressure, renal/hepatic dosing, and drug interactions, and how is trospium timed with meals?</summary>
 
-<strong>Mirabegron ↑BP/mod-CYP2D6; vibegron neither; trospium ≥1h pre-meal (fasting).</strong> Mirabegron 25–50mg (avoid ≥180/110, eGFR&lt;15/Child-Pugh C; 25mg 15–29/B); vibegron 75mg (↑digoxin, crushable); trospium 20mg BID (CrCl&lt;30 QHS). (<a href="?chapter=47#p712">p712</a>)
+<strong>Mirabegron ↑BP/mod-CYP2D6; vibegron neither; trospium ≥1h pre-meal (fasting).</strong> Mirabegron 25–50mg (avoid ≥180/110, eGFR&lt;15/Child-Pugh C; 25mg 15–29/B); vibegron 75mg (↑digoxin, crushable); trospium 20mg BID (CrCl&lt;30 QHS). (<a href="?chapter=47#p712">p. 712</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="47s:recall-15"><summary>What are the targets for intermittent catheterization, the removal interval for an external penile clamp, and the key behavioral rule for fecal incontinence in dependent patients?</summary>
 
-<strong>Catheterize 2–4+ times/day (&lt;300–400 mL), unclamp q2h, toilet after meals.</strong> Postprandial toileting uses the gastrocolic reflex (fecal UI affects 30%–50% of institutionalized frequent-UI residents). (<a href="?chapter=47#p715">p715</a>)
+<strong>Catheterize 2–4+ times/day (&lt;300–400 mL), unclamp q2h, toilet after meals.</strong> Postprandial toileting uses the gastrocolic reflex (fecal UI affects 30%–50% of institutionalized frequent-UI residents). (<a href="?chapter=47#p715">p. 715</a>)
 
 </details>
 

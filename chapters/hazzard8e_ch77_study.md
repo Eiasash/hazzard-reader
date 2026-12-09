@@ -387,7 +387,7 @@ Age alone should not bar an ICD, though octogenarian survival data remain limite
 | AF stroke & renal checks | 5-fold stroke risk (<two-thirds octogenarians treated, almost 40% in DOAC trials ≥75 yr); check renal function ≥yearly (≥every 6 mo if impaired) | [p. 1202](?chapter=77#p1202) |
 
 
-<p class="section-sources">Sources: <a href="?chapter=77#p1193">Hazzard p. 1193–1207</a> · <a href="?chapter=77#book-table-77-1">Tables 77-1</a>–<a href="?chapter=77#book-table-77-10">77-10</a></p>
+<p class="section-sources">Sources: <a href="?chapter=77#p1193">Hazzard pp. 1193–1207</a> · <a href="?chapter=77#book-table-77-1">Tables 77-1</a>–<a href="?chapter=77#book-table-77-10">77-10</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2f108a771e027a49d0986f2e,mcq-102e4ab82b9fd8d644e4dbbb,mcq-9cf3a3d46c26e13809d224e1,mcq-0cd20cd280f46d0acf25449c,mcq-ef2bb73ec06eb89fbd6291e8,mcq-cdc9bd78706bb7538460a9ec,mcq-f2071d46927ab12d9f43632b,mcq-93e0cbe108de9a8412f0af06,mcq-52e0e246a50af6e23d65cdc9,mcq-80487577b314a49f9eb9ccb2,mcq-eea29e0984ea5088b834d159,mcq-85190c8c8b3e355b84d145cd">Asked 12x · 2026, 2025, 2024, 2023, 2020</a></p>
 
 ## Israeli context
@@ -426,91 +426,91 @@ Age alone should not bar an ICD, though octogenarian survival data remain limite
 
 <details class="study-self-check" data-check-key="77s:recall-1"><summary>In a nursing-home resident, what blood-pressure drop defines orthostatic hypotension, and how prevalent is it in frail nursing-home residents?</summary>
 
-<strong>Sustained ≥20/≥10 mm Hg (SBP/DBP) drop; up to 50%</strong> of frail residents (30% &gt;75 yr) are affected as aging blunts baroreflexes. (<a href="?chapter=77#p1193">p1193</a>)
+<strong>Sustained ≥20/≥10 mm Hg (SBP/DBP) drop; up to 50%</strong> of frail residents (30% &gt;75 yr) are affected as aging blunts baroreflexes. (<a href="?chapter=77#p1193">p. 1193</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="77s:recall-2"><summary>What are the four subtypes of orthostatic hypotension?</summary>
 
-<strong>Initial (≤15 s), classic (≥20/≥10 mm Hg ≤3 min), delayed (after 3 min), neurogenic</strong> (autonomic dysfunction, not just drugs or dehydration), guiding workup. (<a href="?chapter=77#p1194">p1194</a>)
+<strong>Initial (≤15 s), classic (≥20/≥10 mm Hg ≤3 min), delayed (after 3 min), neurogenic</strong> (autonomic dysfunction, not just drugs or dehydration), guiding workup. (<a href="?chapter=77#p1194">p. 1194</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="77s:recall-3"><summary>What defines a cardioinhibitory vasovagal response, and at what age is dual-chamber pacing reasonable for recurrent vasovagal syncope with spontaneous pauses?</summary>
 
-<strong>Pauses ≥3 s or HR &lt;40 bpm (&gt;10 s); pace &gt;40</strong> years (dual-chamber) for recurrent syncope with spontaneous pauses, preventing bradycardic collapse. (<a href="?chapter=77#p1194">p1194</a>)
+<strong>Pauses ≥3 s or HR &lt;40 bpm (&gt;10 s); pace &gt;40</strong> years (dual-chamber) for recurrent syncope with spontaneous pauses, preventing bradycardic collapse. (<a href="?chapter=77#p1194">p. 1194</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="77s:recall-4"><summary>What carotid sinus massage finding defines carotid sinus hypersensitivity, what turns it into carotid sinus syndrome, and when is massage avoided?</summary>
 
-<strong>Pause ≥3 s or SBP drop ≥50 mm Hg; syndrome adds syncope or presyncope.</strong> Avoid if bruit, TIA, stroke, MI ≤3 mo (embolic risk). (<a href="?chapter=77#p1195">p1195</a>)
+<strong>Pause ≥3 s or SBP drop ≥50 mm Hg; syndrome adds syncope or presyncope.</strong> Avoid if bruit, TIA, stroke, MI ≤3 mo (embolic risk). (<a href="?chapter=77#p1195">p. 1195</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="77s:recall-5"><summary>What proportion of permanent pacemakers are placed in patients 65 or older, and what is the leading indication?</summary>
 
-<strong>More than 80% (age ≥65), led by sinoatrial (sinus node) dysfunction</strong>, because cardiac conduction tissue degenerates and fibroses with aging. (<a href="?chapter=77#p1193">p1193</a>)
+<strong>More than 80% (age ≥65), led by sinoatrial (sinus node) dysfunction</strong>, because cardiac conduction tissue degenerates and fibroses with aging. (<a href="?chapter=77#p1193">p. 1193</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="77s:recall-6"><summary>What are the highest-likelihood-to-respond criteria for cardiac resynchronization therapy in heart failure, and how does the AV-block CRT pathway differ?</summary>
 
-<strong>LVEF ≤35%, sinus rhythm, LBBB, QRS ≥150 ms, NYHA II–III or ambulatory IV;</strong> AV block: LVEF &lt;50%, &gt;40% pacing, preventing pacing-induced dyssynchrony. (<a href="?chapter=77#p1199">p1199</a>)
+<strong>LVEF ≤35%, sinus rhythm, LBBB, QRS ≥150 ms, NYHA II–III or ambulatory IV;</strong> AV block: LVEF &lt;50%, &gt;40% pacing, preventing pacing-induced dyssynchrony. (<a href="?chapter=77#p1199">p. 1199</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="77s:recall-7"><summary>How do Mobitz type I, Mobitz type II, high-grade, and third-degree AV block differ on ECG, and which acquired blocks warrant permanent pacing?</summary>
 
-<strong>Mobitz I: lengthening PR; II: fixed PR; high-grade: ≥2 consecutive nonconducted Ps; third-degree: no AV conduction.</strong> Pace acquired nonreversible II, high-grade, third-degree (asystole risk). (<a href="?chapter=77#p1198">p1198</a>)
+<strong>Mobitz I: lengthening PR; II: fixed PR; high-grade: ≥2 consecutive nonconducted Ps; third-degree: no AV conduction.</strong> Pace acquired nonreversible II, high-grade, third-degree (asystole risk). (<a href="?chapter=77#p1198">p. 1198</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="77s:recall-8"><summary>After TAVR, what percentages develop new LBBB and high-degree AV block, and why is post-discharge surveillance needed?</summary>
 
-<strong>New LBBB occurs in 19%–55%, high-degree AV block in 10%;</strong> up to 30% with new LBBB develop post-discharge block, risking syncope. (<a href="?chapter=77#p1200">p1200</a>)
+<strong>New LBBB occurs in 19%–55%, high-degree AV block in 10%;</strong> up to 30% with new LBBB develop post-discharge block, risking syncope. (<a href="?chapter=77#p1200">p. 1200</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="77s:recall-9"><summary>In AF, which rate-control drugs are avoided when LVEF is reduced, and which antiarrhythmic drugs are usable for rhythm control in coronary disease versus reduced EF or heart failure?</summary>
 
-<strong>Avoid diltiazem, verapamil (LVEF ≤40%); CAD uses Class III; HFrEF only amiodarone or dofetilide</strong>, avoiding Class Ic and dronedarone mortality risk. (<a href="?chapter=77#p1201">p1201</a>)
+<strong>Avoid diltiazem, verapamil (LVEF ≤40%); CAD uses Class III; HFrEF only amiodarone or dofetilide</strong>, avoiding Class Ic and dronedarone mortality risk. (<a href="?chapter=77#p1201">p. 1201</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="77s:recall-10"><summary>How many patients were randomized in CABANA, and did catheter ablation beat antiarrhythmic drugs on the primary endpoint?</summary>
 
-<strong>2,204 patients; ablation was not superior</strong> on the 5-year primary composite, though it reduced AF recurrence and death or cardiovascular hospitalization. (<a href="?chapter=77#p1201">p1201</a>)
+<strong>2,204 patients; ablation was not superior</strong> on the 5-year primary composite, though it reduced AF recurrence and death or cardiovascular hospitalization. (<a href="?chapter=77#p1201">p. 1201</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="77s:recall-11"><summary>What CHA₂DS₂-VASc thresholds trigger anticoagulation in men versus women, what is the maximum score, and which valve lesions require warfarin regardless of score?</summary>
 
-<strong>≥2 men, ≥3 women (max 9); warfarin for moderate-to-severe mitral stenosis or mechanical valves</strong> because DOACs carry excess thrombosis risk there. (<a href="?chapter=77#p1202">p1202</a>)
+<strong>≥2 men, ≥3 women (max 9); warfarin for moderate-to-severe mitral stenosis or mechanical valves</strong> because DOACs carry excess thrombosis risk there. (<a href="?chapter=77#p1202">p. 1202</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="77s:recall-12"><summary>What HAS-BLED score ranges indicate low versus high bleeding risk, and how should a high score be used clinically?</summary>
 
-<strong>0–2 low, 3–9 high; fix modifiable bleeding risks and monitor closely</strong> rather than withholding anticoagulation because stroke risk usually outweighs bleeding. (<a href="?chapter=77#p1202">p1202</a>)
+<strong>0–2 low, 3–9 high; fix modifiable bleeding risks and monitor closely</strong> rather than withholding anticoagulation because stroke risk usually outweighs bleeding. (<a href="?chapter=77#p1202">p. 1202</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="77s:recall-13"><summary>Which two DOACs lower major bleeding versus warfarin in adults 75 or older, which two raise GI bleeding at full dose, and what happened to Andexxa?</summary>
 
-<strong>Apixaban, edoxaban lower ≥75 major bleeding; full-dose dabigatran, rivaroxaban raise GI bleeding; Andexxa withdrawn</strong> (Dec 2025, safety); use 4-factor PCC (25–50 units/kg) or aPCC. (<a href="?chapter=77#p1202">p1202</a>)
+<strong>Apixaban, edoxaban lower ≥75 major bleeding; full-dose dabigatran, rivaroxaban raise GI bleeding; Andexxa withdrawn</strong> (Dec 2025, safety); use 4-factor PCC (25–50 units/kg) or aPCC. (<a href="?chapter=77#p1202">p. 1202</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="77s:recall-14"><summary>What antithrombotic regimen and follow-up imaging did Hazzard describe after Watchman left atrial appendage occlusion?</summary>
 
-<strong>Warfarin (INR 2–3) 45 days, TEE to confirm closure</strong>, then aspirin plus clopidogrel 6 months, then long-term aspirin (preventing device thrombus during endothelialization). (<a href="?chapter=77#p1203">p1203</a>)
+<strong>Warfarin (INR 2–3) 45 days, TEE to confirm closure</strong>, then aspirin plus clopidogrel 6 months, then long-term aspirin (preventing device thrombus during endothelialization). (<a href="?chapter=77#p1203">p. 1203</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="77s:recall-15"><summary>What are the primary-prevention ICD criteria for ischemic cardiomyopathy, including post-event waiting periods?</summary>
 
-<strong>On GDMT, &gt;40 days post-MI or &gt;90 days post-revascularization:</strong> LVEF ≤35% (NYHA II–III) or ≤30% (NYHA I), survival &gt;1 year, allowing myocardial recovery. (<a href="?chapter=77#p1206">p1206</a>)
+<strong>On GDMT, &gt;40 days post-MI or &gt;90 days post-revascularization:</strong> LVEF ≤35% (NYHA II–III) or ≤30% (NYHA I), survival &gt;1 year, allowing myocardial recovery. (<a href="?chapter=77#p1206">p. 1206</a>)
 
 </details>
 

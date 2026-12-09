@@ -283,7 +283,7 @@ Phosphodiesterase (PDE) inhibitors lack proven benefit or geriatric safety in wo
 | 100 mg at bedtime | Flibanserin; stop at 8 weeks if no benefit; avoid age ≥65 | — |
 | 1.75 mg SC ≥45 min pre-sex | Bremelanotide (max 1/24 h, ≤8/month); premenopausal only | — |
 
-<p class="section-sources">Sources: <a href="?chapter=35#p507">Hazzard p. 507–523</a></p>
+<p class="section-sources">Sources: <a href="?chapter=35#p507">Hazzard pp. 507–523</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-73968351b84a111fae178765">Asked 1x · 2021</a></p>
 
 ## Israeli context
@@ -300,91 +300,91 @@ Phosphodiesterase (PDE) inhibitors lack proven benefit or geriatric safety in wo
 
 <details class="study-self-check" data-check-key="35s:1"><summary>Who should be offered an opportunity to raise a sexual concern?</summary>
 
-<strong>All older women</strong> regardless of age, partner, orientation, cognition, or illness; private normalized discussion lets patients set priorities. (<a href="?chapter=35#p503">p503</a>)
+<strong>All older women</strong> regardless of age, partner, orientation, cognition, or illness; private normalized discussion lets patients set priorities. (<a href="?chapter=35#p503">p. 503</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="35s:2"><summary>What distinguishes a sexual difficulty from a diagnosable female sexual interest/arousal disorder?</summary>
 
-<strong>At least 3 of 6 symptoms for ~6 months</strong> with personal distress (not partner dissatisfaction), excluding substances, relationship, medical, or mental causes. (<a href="?chapter=35#p519">p519</a>)
+<strong>At least 3 of 6 symptoms for ~6 months</strong> with personal distress (not partner dissatisfaction), excluding substances, relationship, medical, or mental causes. (<a href="?chapter=35#p519">p. 519</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="35s:3"><summary>How do acquired and lifelong sexual symptoms differ?</summary>
 
-<strong>Acquired follows normal function; lifelong starts at first sexual activity</strong>, distinguishing new medical/relational precipitants from baseline dysfunction. (<a href="?chapter=35#p519">p519</a>)
+<strong>Acquired follows normal function; lifelong starts at first sexual activity</strong>, distinguishing new medical/relational precipitants from baseline dysfunction. (<a href="?chapter=35#p519">p. 519</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="35s:4"><summary>What distinguishes generalized from situational symptoms, and which DSM-5 disorder omits this specifier?</summary>
 
-<strong>Generalized spans all stimulation/partners; situational is selective; genito-pelvic pain/penetration omits it</strong>, retaining only lifelong/acquired and severity specifiers. (<a href="?chapter=35#p519">p519</a>)
+<strong>Generalized spans all stimulation/partners; situational is selective; genito-pelvic pain/penetration omits it</strong>, retaining only lifelong/acquired and severity specifiers. (<a href="?chapter=35#p519">p. 519</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="35s:5"><summary>Which genital and urinary symptoms can accompany genitourinary syndrome of menopause (GSM)?</summary>
 
-<strong>Dryness, irritation, burning, tenderness, itching, dyspareunia, postcoital bleeding, low arousal/orgasm; dysuria, urgency, frequency, incontinence, recurrent UTIs</strong>, as hypoestrogenism affects urogenital tissues. (<a href="?chapter=35#p513">p513</a>)
+<strong>Dryness, irritation, burning, tenderness, itching, dyspareunia, postcoital bleeding, low arousal/orgasm; dysuria, urgency, frequency, incontinence, recurrent UTIs</strong>, as hypoestrogenism affects urogenital tissues. (<a href="?chapter=35#p513">p. 513</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="35s:6"><summary>Which physiologic and tissue changes explain GSM symptoms after menopause?</summary>
 
-<strong>Estrogen depletion lowers lubrication, blood flow, glycogen, and lactobacilli</strong>, raising pH (vaginitis) while thinning, shortening, narrowing, and fissuring fold-less vulvovaginal mucosa. (<a href="?chapter=35#p513">p513</a>)
+<strong>Estrogen depletion lowers lubrication, blood flow, glycogen, and lactobacilli</strong>, raising pH (vaginitis) while thinning, shortening, narrowing, and fissuring fold-less vulvovaginal mucosa. (<a href="?chapter=35#p513">p. 513</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="35s:7"><summary>What alternative diagnoses must be ruled out before attributing persistent genital symptoms or postcoital bleeding to GSM?</summary>
 
-<strong>Exclude contact irritant dermatitis, vulvar dermatoses, infections, and urogenital malignancy</strong> (including lichen sclerosus/planus and dysplasia) because they mimic GSM yet require targeted therapy. (<a href="?chapter=35#p513">p513</a>)
+<strong>Exclude contact irritant dermatitis, vulvar dermatoses, infections, and urogenital malignancy</strong> (including lichen sclerosus/planus and dysplasia) because they mimic GSM yet require targeted therapy. (<a href="?chapter=35#p513">p. 513</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="35s:8"><summary>What are the four steps of PLISSIT, and what does Ex-PLISSIT add?</summary>
 
-<strong>Permission, Limited Information, Specific Suggestions, Intensive Therapy; Ex-PLISSIT embeds permission throughout</strong>, pacing education, tailored steps, and specialist referral to patient readiness. (<a href="?chapter=35#p518">p518</a>)
+<strong>Permission, Limited Information, Specific Suggestions, Intensive Therapy; Ex-PLISSIT embeds permission throughout</strong>, pacing education, tailored steps, and specialist referral to patient readiness. (<a href="?chapter=35#p518">p. 518</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="35s:9"><summary>What can a vulvar cotton-swab examination and hand mirror contribute to evaluating sexual pain?</summary>
 
-<strong>Cotton-swab maps/quantifies vulvar tenderness; mirror teaches anatomy and findings</strong>, despite questioned swab specificity, helping patients understand physical signs and penetration depth. (<a href="?chapter=35#p521">p521</a>)
+<strong>Cotton-swab maps/quantifies vulvar tenderness; mirror teaches anatomy and findings</strong>, despite questioned swab specificity, helping patients understand physical signs and penetration depth. (<a href="?chapter=35#p521">p. 521</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="35s:10"><summary>Which nonhormonal and prescription options treat GSM-related painful penetration, and what are the breast-cancer cautions?</summary>
 
-<strong>Lubricants, moisturizers 2–3×/week, PT, dilators; low-dose vaginal estrogen, prasterone 6.5 mg, ospemifene 60 mg daily</strong>; breast cancer: start nonhormonal (prasterone unstudied; ospemifene contraindicated, endometrial/stroke/DVT). (<a href="?chapter=35#p522">p522</a>)
+<strong>Lubricants, moisturizers 2–3×/week, PT, dilators; low-dose vaginal estrogen, prasterone 6.5 mg, ospemifene 60 mg daily</strong>; breast cancer: start nonhormonal (prasterone unstudied; ospemifene contraindicated, endometrial/stroke/DVT). (<a href="?chapter=35#p522">p. 522</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="35s:11"><summary>What should be discussed when choosing a lubricant or condom for a postmenopausal woman?</summary>
 
-<strong>Water/silicone lubricants fit latex; skip spermicides</strong> (oil degrades latex, water dries, silicone harms silicone toys, spermicides risk UTIs); female condoms need no full erection. (<a href="?chapter=35#p509">p509</a>)
+<strong>Water/silicone lubricants fit latex; skip spermicides</strong> (oil degrades latex, water dries, silicone harms silicone toys, spermicides risk UTIs); female condoms need no full erection. (<a href="?chapter=35#p509">p. 509</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="35s:12"><summary>How can treating vulvovaginal atrophy improve sexual desire, and how does local prasterone differ from systemic DHEA?</summary>
 
-<strong>Relieving dyspareunia restores desire; local prasterone treats VVA while systemic DHEA lacks efficacy</strong>, because comfortable sex rebuilds arousal (unapproved for interest/arousal disorder). (<a href="?chapter=35#p523">p523</a>)
+<strong>Relieving dyspareunia restores desire; local prasterone treats VVA while systemic DHEA lacks efficacy</strong>, because comfortable sex rebuilds arousal (unapproved for interest/arousal disorder). (<a href="?chapter=35#p523">p. 523</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="35s:13"><summary>What cautions apply to testosterone therapy for low sexual desire in older women?</summary>
 
-<strong>Off-label; evidence supports only postmenopausal HSDD at premenopausal doses</strong>, lacking long-term safety, diagnostic serum levels, and risking rare irreversible virilization (deepened voice, facial hair). (<a href="?chapter=35#p513">p513</a>)
+<strong>Off-label; evidence supports only postmenopausal HSDD at premenopausal doses</strong>, lacking long-term safety, diagnostic serum levels, and risking rare irreversible virilization (deepened voice, facial hair). (<a href="?chapter=35#p513">p. 513</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="35s:14"><summary>How should orgasmic difficulty be evaluated and managed in older women?</summary>
 
-<strong>Classify lifelong/acquired, generalized/situational; offer skills/masturbation training, clitoral education, psychotherapy, and arousal/sleep screening</strong>, noting acquired situational predominates and women ≥75 often have less prior experience. (<a href="?chapter=35#p519">p519</a>)
+<strong>Classify lifelong/acquired, generalized/situational; offer skills/masturbation training, clitoral education, psychotherapy, and arousal/sleep screening</strong>, noting acquired situational predominates and women ≥75 often have less prior experience. (<a href="?chapter=35#p519">p. 519</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="35s:15"><summary>Why and how should clinicians screen older women for intimate partner violence, trauma, or elder sexual abuse?</summary>
 
-<strong>Screen privately, normalize, note reporting limits, probe threats, forced sex, device/care interference</strong>, as 20%–26% face lifetime IPV (dyspareunia/vaginismus/anorgasmia), especially unpartnered, cognitively impaired, or institutionalized women. (<a href="?chapter=35#p509">p509</a>)
+<strong>Screen privately, normalize, note reporting limits, probe threats, forced sex, device/care interference</strong>, as 20%–26% face lifetime IPV (dyspareunia/vaginismus/anorgasmia), especially unpartnered, cognitively impaired, or institutionalized women. (<a href="?chapter=35#p509">p. 509</a>)
 
 </details>
 

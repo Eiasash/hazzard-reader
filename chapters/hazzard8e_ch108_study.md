@@ -312,7 +312,7 @@ Hazzard describes early vaccine candidates showing **>90% effectiveness**. Messe
 | 4× antigen (≥65 y) | High-dose annual influenza vaccine improves outcomes in older adults | — |
 | ≥60 y (1 dose); ≥75 y (2/y) | RSV single dose; COVID-19 2 doses/y (6 mo apart; LTC ≥65) | — |
 
-<p class="section-sources">Sources: <a href="?chapter=108#p1733">Hazzard p. 1733–1740</a></p>
+<p class="section-sources">Sources: <a href="?chapter=108#p1733">Hazzard pp. 1733–1740</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-79f5aabcf9100a6621351cea,mcq-64640bac662198d1ca08d8b2,mcq-b0f7ab1d00cb03ea73d29af6,mcq-f297a4ae2b83c4e68890a250,mcq-fd87e9c1bd94354816599257">Asked 5x · 2026, 2024, 2023</a></p>
 
 ## Israeli context
@@ -333,91 +333,91 @@ Past-exam questions linked to this chapter (5):
 
 <details class="study-self-check" data-check-key="108s:recall-1"><summary>Which influenza types are clinically relevant, how many RNA segments does the virus carry, and what are the roles of hemagglutinin and neuraminidase?</summary>
 
-Only <strong>types A and B</strong> are clinically relevant, carrying 8 RNA segments; hemagglutinin mediates entry, whereas neuraminidase cleaves sialic acid for virion release. (<a href="?chapter=108#p1733">p1733</a>)
+Only <strong>types A and B</strong> are clinically relevant, carrying 8 RNA segments; hemagglutinin mediates entry, whereas neuraminidase cleaves sialic acid for virion release. (<a href="?chapter=108#p1733">p. 1733</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="108s:recall-2"><summary>What is the biological difference between antigenic "drift" and antigenic "shift," and which one carries pandemic risk?</summary>
 
-<strong>Antigenic shift</strong> carries pandemic risk by recombining RNA segments with animal strains against minimal immunity; drift causes small annual mutations. (<a href="?chapter=108#p1733">pp1733–1734</a>)
+<strong>Antigenic shift</strong> carries pandemic risk by recombining RNA segments with animal strains against minimal immunity; drift causes small annual mutations. (<a href="?chapter=108#p1733">pp. 1733–1734</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="108s:recall-3"><summary>Which hemagglutinin and neuraminidase subtypes currently have stable human lineages, and which pandemic years resulted from antigenic shift?</summary>
 
-Only <strong>H1, H2, H3 and N1, N2</strong> have stable human lineages; antigenic shift caused the 1957–1958, 1968–1969, and 2009 pandemics. (<a href="?chapter=108#p1734">p1734</a>)
+Only <strong>H1, H2, H3 and N1, N2</strong> have stable human lineages; antigenic shift caused the 1957–1958, 1968–1969, and 2009 pandemics. (<a href="?chapter=108#p1734">p. 1734</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="108s:recall-4"><summary>Compare influenza hospitalization rates in older adults with those in people aged 5 to 49 years.</summary>
 
-Rates are <strong>136–508 per 100,000</strong> in older adults versus 10–25 per 100,000 in ages 5–49 years, reflecting greater vulnerability. (<a href="?chapter=108#p1734">p1734</a>)
+Rates are <strong>136–508 per 100,000</strong> in older adults versus 10–25 per 100,000 in ages 5–49 years, reflecting greater vulnerability. (<a href="?chapter=108#p1734">p. 1734</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="108s:recall-5"><summary>Why is a negative rapid antigen test insufficient to rule out influenza in an older adult, and what test should be used instead?</summary>
 
-Use <strong>RT-PCR</strong> (>90%–95% sensitive, >95% specific); rapid antigen sensitivity can be as low as 20%, failing to rule out influenza. (<a href="?chapter=108#p1734">pp1734–1735</a>)
+Use <strong>RT-PCR</strong> (>90%–95% sensitive, >95% specific); rapid antigen sensitivity can be as low as 20%, failing to rule out influenza. (<a href="?chapter=108#p1734">pp. 1734–1735</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="108s:recall-6"><summary>What vaccine-effectiveness range was found for strain-match seasons compared with mismatch seasons in the 2014 systematic review?</summary>
 
-Effectiveness was <strong>38%–70% in strain-match</strong> versus 15%–59% in mismatch seasons against medically attended acute respiratory illness, offering modest protection. (<a href="?chapter=108#p1735">p1735</a>)
+Effectiveness was <strong>38%–70% in strain-match</strong> versus 15%–59% in mismatch seasons against medically attended acute respiratory illness, offering modest protection. (<a href="?chapter=108#p1735">p. 1735</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="108s:recall-7"><summary>How does high-dose influenza vaccine differ from standard-dose inactivated vaccine, and what were the results of the nursing-home prophylaxis trial comparing zanamivir with rimantadine?</summary>
 
-High-dose delivers <strong>4× antigen (60 vs 15 µg)</strong>, boosting antibodies; zanamivir prophylaxis cut nursing-home influenza to 3% vs 8% with rimantadine (p=0.038). (<a href="?chapter=108#p1735">p1735</a>)
+High-dose delivers <strong>4× antigen (60 vs 15 µg)</strong>, boosting antibodies; zanamivir prophylaxis cut nursing-home influenza to 3% vs 8% with rimantadine (p=0.038). (<a href="?chapter=108#p1735">p. 1735</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="108s:recall-8"><summary>Within what time window do neuraminidase inhibitors (zanamivir and oseltamivir) reduce clinical severity when used as treatment, and what is their approximate prophylactic effectiveness?</summary>
 
-Start within <strong>48 hours of symptom onset</strong> to curb severity (treat severe illness regardless of duration); prophylactic effectiveness is ~70%–90%. (<a href="?chapter=105#p1689">p1689</a>)
+Start within <strong>48 hours of symptom onset</strong> to curb severity (treat severe illness regardless of duration); prophylactic effectiveness is ~70%–90%. (<a href="?chapter=105#p1689">p. 1689</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="108s:recall-9"><summary>Which clinical features help distinguish RSV from influenza in older adults, and how do current adult RSV vaccine recommendations differ from Hazzard?</summary>
 
-RSV shows <strong>less fever, more wheezing (82% vs 68%)</strong>; once unlicensed, a single non-annual vaccine now targets all ≥75 and high-risk 50–74. (<a href="?chapter=108#p1737">p1737</a>)
+RSV shows <strong>less fever, more wheezing (82% vs 68%)</strong>; once unlicensed, a single non-annual vaccine now targets all ≥75 and high-risk 50–74. (<a href="?chapter=108#p1737">p. 1737</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="108s:recall-10"><summary>How do RSV viral shedding titers and duration differ between infants and adults?</summary>
 
-Infants shed higher titers (<strong>10⁵–10⁶ pfu/mL for 10–14 days</strong>), whereas adults shed lower titers (10²–10³ pfu/mL) for only 3–6 days. (<a href="?chapter=108#p1737">p1737</a>)
+Infants shed higher titers (<strong>10⁵–10⁶ pfu/mL for 10–14 days</strong>), whereas adults shed lower titers (10²–10³ pfu/mL) for only 3–6 days. (<a href="?chapter=108#p1737">p. 1737</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="108s:recall-11"><summary>In the Rochester prospective cohorts (Falsey 2005), what proportion of high-risk adults (chronic heart or lung disease) developed RSV, and what fraction were hospitalized?</summary>
 
-<strong>10% (56/540; 4%–10% annually)</strong> developed RSV, and 16% were hospitalized; chronic heart or lung disease conferred risk regardless of age ≥65. (<a href="?chapter=108#p1737">p1737</a>)
+<strong>10% (56/540; 4%–10% annually)</strong> developed RSV, and 16% were hospitalized; chronic heart or lung disease conferred risk regardless of age ≥65. (<a href="?chapter=108#p1737">p. 1737</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="108s:recall-12"><summary>What is the only licensed antiviral for RSV, and what limits its practical use in older adults?</summary>
 
-<strong>Ribavirin</strong>, limited by sparse adult efficacy data, difficult mask aerosol delivery, and teratogenicity risking staff and visitors; care is otherwise supportive. (<a href="?chapter=108#p1737">p1737</a>)
+<strong>Ribavirin</strong>, limited by sparse adult efficacy data, difficult mask aerosol delivery, and teratogenicity risking staff and visitors; care is otherwise supportive. (<a href="?chapter=108#p1737">p. 1737</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="108s:recall-13"><summary>Which receptor does SARS-CoV-2 use to enter cells, and why does its upper-respiratory-tract tropism matter for transmission?</summary>
 
-SARS-CoV-2 enters via <strong>ACE2</strong>; high upper-respiratory viral loads and immediate pharyngeal shedding peak at onset, enabling efficient presymptomatic transmission. (<a href="?chapter=108#p1738">p1738</a>)
+SARS-CoV-2 enters via <strong>ACE2</strong>; high upper-respiratory viral loads and immediate pharyngeal shedding peak at onset, enabling efficient presymptomatic transmission. (<a href="?chapter=108#p1738">p. 1738</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="108s:recall-14"><summary>What proportion of COVID-19 patients in one study (mean age 81) presented with atypical symptoms, and what did those look like?</summary>
 
-<strong>40% presented atypically</strong> with falls, generalized weakness, and delirium rather than classic fever, cough, fatigue, and dyspnea. (<a href="?chapter=108#p1738">p1738</a>)
+<strong>40% presented atypically</strong> with falls, generalized weakness, and delirium rather than classic fever, cough, fatigue, and dyspnea. (<a href="?chapter=108#p1738">p. 1738</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="108s:recall-15"><summary>What did the Clinical Frailty Scale predict better than age or comorbidity alone, and what fraction of COVID-19 deaths occurred in the postacute and long-term care sector despite its small share of cases?</summary>
 
-It predicted <strong>disease outcome (7-day mortality)</strong>; postacute and long-term care had >25% of deaths despite only 2% of confirmed cases. (<a href="?chapter=108#p1739">p1739</a>)
+It predicted <strong>disease outcome (7-day mortality)</strong>; postacute and long-term care had >25% of deaths despite only 2% of confirmed cases. (<a href="?chapter=108#p1739">p. 1739</a>)
 
 </details>
 

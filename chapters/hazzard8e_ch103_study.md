@@ -431,7 +431,7 @@ Conversely, if widespread pain settles while one movement stays restricted, retu
 | QTc >500 ms | TCA toxicity threshold (or rise ≥60 ms; alert >10–20 ms) | — |
 | ~4 kg | Firm palpation force over piriformis, TFL, paralumbar trigger points | — |
 
-<p class="section-sources">Sources: <a href="?chapter=103#p1643">Hazzard p. 1643–1664</a></p>
+<p class="section-sources">Sources: <a href="?chapter=103#p1643">Hazzard pp. 1643–1664</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a84c59a354c18de39d822ccd,mcq-70ad7b8acd5368cde6d6a062">Asked 2x · 2026, 2025</a></p>
 
 ## Test yourself
@@ -442,90 +442,90 @@ Conversely, if widespread pain settles while one movement stays restricted, retu
 
 <details class="study-self-check" data-check-key="103s:1"><summary>How does the typical distribution of myofascial pain differ from fibromyalgia?</summary>
 
-<strong>Myofascial pain is often regional; fibromyalgia is widespread.</strong> Regional trigger points occur in taut bands, though both disorders can coexist. (p1643–1644, p1654)
+<strong>Myofascial pain is often regional; fibromyalgia is widespread.</strong> Regional trigger points occur in taut bands, though both disorders can coexist. (pp. 1643–1644, 1654)
 
 </details>
 
 <details class="study-self-check" data-check-key="103s:2"><summary>What symptoms should accompany the pain history in suspected fibromyalgia?</summary>
 
-<strong>Ask about fatigue, unrefreshing sleep, cognitive symptoms, and mood.</strong> Evaluating their effect on daily function captures the full clinical impact. (p1643–1646)
+<strong>Ask about fatigue, unrefreshing sleep, cognitive symptoms, and mood.</strong> Evaluating their effect on daily function captures the full clinical impact. (pp. 1643–1646)
 
 </details>
 
 <details class="study-self-check" data-check-key="103s:3"><summary>Does a positive fibromyalgia screening score establish the diagnosis?</summary>
 
-<strong>No; a positive score is not diagnostic.</strong> Interpret it alongside history, examination, and evaluation for other treatable explanations or comorbid disease. (p1643–1646)
+<strong>No; a positive score is not diagnostic.</strong> Interpret it alongside history, examination, and evaluation for other treatable explanations or comorbid disease. (pp. 1643–1646)
 
 </details>
 
 <details class="study-self-check" data-check-key="103s:4"><summary>Which alteration in sleep architecture occurs in fibromyalgia?</summary>
 
-<strong>REM deficiency and alpha-wave intrusion into slow-wave sleep.</strong> This disruption produces frequent awakenings and less total sleep. (p1649)
+<strong>REM deficiency and alpha-wave intrusion into slow-wave sleep.</strong> This disruption produces frequent awakenings and less total sleep. (p. 1649)
 
 </details>
 
 <details class="study-self-check" data-check-key="103s:5"><summary>What treatable sleep disorders deserve consideration?</summary>
 
-<strong>Sleep apnea, restless legs syndrome, and periodic limb movement disorder.</strong> Use diagnostic polysomnography when indicated because these disorders are treatable. (p1649)
+<strong>Sleep apnea, restless legs syndrome, and periodic limb movement disorder.</strong> Use diagnostic polysomnography when indicated because these disorders are treatable. (p. 1649)
 
 </details>
 
 <details class="study-self-check" data-check-key="103s:6"><summary>Why examine the joints and soft tissues even when the pain is widespread?</summary>
 
-<strong>To detect rheumatic disease that may coexist with fibromyalgia.</strong> Synovitis or extrasynovial signs indicate an underlying disorder warranting evaluation. (p1646)
+<strong>To detect rheumatic disease that may coexist with fibromyalgia.</strong> Synovitis or extrasynovial signs indicate an underlying disorder warranting evaluation. (p. 1646)
 
 </details>
 
 <details class="study-self-check" data-check-key="103s:7"><summary>What accompanies a medication trial in fibromyalgia?</summary>
 
-<strong>Education, individualized activity, and aerobic exercise.</strong> Psychological or interdisciplinary approaches can also be added to improve pain and function. (p1647, p1653–1654)
+<strong>Education, individualized activity, and aerobic exercise.</strong> Psychological or interdisciplinary approaches can also be added to improve pain and function. (pp. 1647, 1653–1654)
 
 </details>
 
 <details class="study-self-check" data-check-key="103s:8"><summary>How do the authors start duloxetine in an older adult?</summary>
 
-<strong>Start 20 mg daily, titrating slowly toward 60 mg.</strong> Advance over several weeks if tolerated; monitor BP and orthostasis; avoid if CrCl <30 mL/min. (p1647, p1649)
+<strong>Start 20 mg daily, titrating slowly toward 60 mg.</strong> Advance over several weeks if tolerated; monitor BP and orthostasis; avoid if CrCl <30 mL/min. (pp. 1647, 1649)
 
 </details>
 
 <details class="study-self-check" data-check-key="103s:9"><summary>Why might an SNRI be chosen before a tricyclic antidepressant?</summary>
 
-<strong>SNRIs carry a lower burden of adverse effects.</strong> Still, this preference over tricyclics does not define a universal first treatment for fibromyalgia. (p1647)
+<strong>SNRIs carry a lower burden of adverse effects.</strong> Still, this preference over tricyclics does not define a universal first treatment for fibromyalgia. (p. 1647)
 
 </details>
 
 <details class="study-self-check" data-check-key="103s:10"><summary>How should duloxetine be stopped according to the chapter?</summary>
 
-<strong>Taper by no more than 50% every 1–2 weeks.</strong> Gradual tapering reduces withdrawal symptoms. (p1649)
+<strong>Taper by no more than 50% every 1–2 weeks.</strong> Gradual tapering reduces withdrawal symptoms. (p. 1649)
 
 </details>
 
 <details class="study-self-check" data-check-key="103s:11"><summary>Why start a gabapentinoid cautiously?</summary>
 
-<strong>Sedation and dizziness can impair balance.</strong> Titrate gradually, reduce the dose if CrCl <60 mL/min, and avoid combining with an opioid. (p1649, p1653)
+<strong>Sedation and dizziness can impair balance.</strong> Titrate gradually, reduce the dose if CrCl <60 mL/min, and avoid combining with an opioid. (pp. 1649, 1653)
 
 </details>
 
 <details class="study-self-check" data-check-key="103s:12"><summary>What finding supports a myofascial trigger point?</summary>
 
-<strong>A palpable nodule in a taut muscle band.</strong> Palpation reproduces usual local or referred pain; stimulation may also elicit a local twitch response. (p1654, p1656–1658)
+<strong>A palpable nodule in a taut muscle band.</strong> Palpation reproduces usual local or referred pain; stimulation may also elicit a local twitch response. (pp. 1654, 1656–1658)
 
 </details>
 
 <details class="study-self-check" data-check-key="103s:13"><summary>Why might myofascial pain resemble radiculopathy?</summary>
 
-<strong>It refers pain outside the muscle with burning or paresthesias.</strong> Examine for a reproducible trigger point and neurologic findings to differentiate them. (p1643, p1656–1658)
+<strong>It refers pain outside the muscle with burning or paresthesias.</strong> Examine for a reproducible trigger point and neurologic findings to differentiate them. (pp. 1643, 1656–1658)
 
 </details>
 
 <details class="study-self-check" data-check-key="103s:14"><summary>What perpetuating factors should be sought before repeating local treatment?</summary>
 
-<strong>Abnormal mechanics, limited joint motion, postural strain, muscle weakness, or leg-length discrepancy.</strong> Uncorrected stressors sustain pain despite repeat local treatment. (p1656–1657, p1660, p1662–1664)
+<strong>Abnormal mechanics, limited joint motion, postural strain, muscle weakness, or leg-length discrepancy.</strong> Uncorrected stressors sustain pain despite repeat local treatment. (pp. 1656–1657, 1660, 1662–1664)
 
 </details>
 
 <details class="study-self-check" data-check-key="103s:15"><summary>Which approach does the chapter emphasize for myofascial functional recovery?</summary>
 
-<strong>Combine stretching, local treatment, and correcting perpetuating factors.</strong> Pair these with education and activity because medication alone usually does not restore function. (p1664)
+<strong>Combine stretching, local treatment, and correcting perpetuating factors.</strong> Pair these with education and activity because medication alone usually does not restore function. (p. 1664)
 
 </details>

@@ -431,15 +431,15 @@ The **coronavirus disease 2019 (`COVID-19`)** pandemic exposed widespread NH vul
 | Within 24–48 h | Start oseltamivir/zanamivir in suspected influenza outbreak | — |
 | q10 yr (q5 yr if prone); TIG 250–500 U | Tetanus booster; unimmunized: toxoid + TIG, repeat 4–6 wk, 6–12 mo | — |
 | Isoniazid 300 mg/day × 9–12 mo | Latent TB conversion prophylaxis in high-risk residents | — |
-| Temp >38.1 °C; SpO2 <90% | INTERACT respiratory alert for immediate clinician notification | — |
+| Temp >38.1 °C (≈ 38.1 °C, calculated); SpO2 <90% | INTERACT respiratory alert for immediate clinician notification | — |
 | HR >100 or <50/min; RR >28 or <10/min | INTERACT respiratory alert for immediate clinician notification | — |
 | SBP <90 or >200 mm Hg | INTERACT respiratory alert for immediate clinician notification | — |
-| Glucose <70 or >300 mg/dL | INTERACT alert (<3.9 or >16.7 mmol/L); unable to eat/drink | — |
+| Glucose <70 or >300 mg/dL | INTERACT alert (≈ <3.9 or >16.7 mmol/L, calculated); unable to eat/drink | — |
 | WBC >14,000/µL; neutrophils >90% | INTERACT CBC threshold for immediate clinician notification | — |
 | Vitals q4–8 h | Onsite monitoring interval during INTERACT respiratory care | — |
 | ≥14 days | Minimum staff quarantine after COVID-19 test or exposure | — |
 
-<p class="section-sources">Sources: <a href="?chapter=16#p221">Hazzard p. 221–235</a></p>
+<p class="section-sources">Sources: <a href="?chapter=16#p221">Hazzard pp. 221–235</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f236daa600ddb2c31e2d699f,mcq-911d970243b87dbe2fe1c675,mcq-1bbe7663ed422d20fc60e429,mcq-ff5dff1131122d86e4378271,mcq-a02930b506592f438ff8cb02,mcq-3743629a1b555477421d2cd9,mcq-4b44b39c5b0c8af6453401f9,mcq-971cda5e21170c33b0d0b53a,mcq-693f1143542d4d4e9cf87a06,mcq-fb612354b8ab97a21a687655,mcq-ddef9cf1f78256b78075c984,mcq-f5025ceee46f239e675bf3b4,mcq-e67fa2aa6374604736fbf3dd,mcq-914ae4da60a23fa3609f9656,mcq-9af80dd50d3021366172470f,mcq-f7cdd68518d6671b51791c12,mcq-64017e896e68192670a11fe2,mcq-08f6970a2d4d053f15197beb">Asked 18x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
@@ -559,91 +559,91 @@ Past-exam questions linked to this chapter (1): [June 2025 Q87](?chapter=bank&q=
 
 <details class="study-self-check" data-check-key="16s:1"><summary>What distinguishes short-stay from long-stay goals?</summary>
 
-<strong>Short-stay targets functional recovery; long-stay maintains abilities and comfort.</strong> Rehabilitation enables returning home, while chronic care prioritizes autonomy and quality of life. (p222, p224, p227)
+<strong>Short-stay targets functional recovery; long-stay maintains abilities and comfort.</strong> Rehabilitation enables returning home, while chronic care prioritizes autonomy and quality of life. (pp. 222, 224, 227)
 
 </details>
 
 <details class="study-self-check" data-check-key="16s:2"><summary>Who may detect an important change before the clinician sees the resident?</summary>
 
-<strong>Direct-care staff, especially nursing assistants</strong>, because daily care reveals changes in usual mobility, intake, and behavior to guide care planning. (p221, p223)
+<strong>Direct-care staff, especially nursing assistants</strong>, because daily care reveals changes in usual mobility, intake, and behavior to guide care planning. (pp. 221, 223)
 
 </details>
 
 <details class="study-self-check" data-check-key="16s:3"><summary>What makes an interdisciplinary care plan actionable?</summary>
 
-<strong>Specific problems, resident goals, interventions, responsible disciplines, and review dates</strong> enable coordinated treatment and primary clinician oversight. (p225, p227)
+<strong>Specific problems, resident goals, interventions, responsible disciplines, and review dates</strong> enable coordinated treatment and primary clinician oversight. (pp. 225, 227)
 
 </details>
 
 <details class="study-self-check" data-check-key="16s:4"><summary>Why document baseline function on admission as well as medical diagnoses?</summary>
 
-<strong>To distinguish established impairments from relocation effects or reversible decline</strong>, because mental and functional status equal medical diagnoses in importance. (p223, p226)
+<strong>To distinguish established impairments from relocation effects or reversible decline</strong>, because mental and functional status equal medical diagnoses in importance. (pp. 223, 226)
 
 </details>
 
 <details class="study-self-check" data-check-key="16s:16"><summary>What tops the differential diagnosis of an acute change in status, and why is onsite evaluation preferred over telephone management?</summary>
 
-<strong>Infection, dehydration, and adverse drug effects</strong>; onsite assessment improves diagnostic accuracy and treatment while reducing unnecessary emergency visits and hospitalizations. (p226)
+<strong>Infection, dehydration, and adverse drug effects</strong>; onsite assessment improves diagnostic accuracy and treatment while reducing unnecessary emergency visits and hospitalizations. (p. 226)
 
 </details>
 
 <details class="study-self-check" data-check-key="16s:6"><summary>What should a pharmacist check in the transferred medication list?</summary>
 
-<strong>Reconcile high-risk drugs, indications, interactions, stop dates, and monitoring parameters</strong> on the transferred list to prevent adverse drug events. (p227)
+<strong>Reconcile high-risk drugs, indications, interactions, stop dates, and monitoring parameters</strong> on the transferred list to prevent adverse drug events. (p. 227)
 
 </details>
 
 <details class="study-self-check" data-check-key="16s:7"><summary>Which nutrition intervention may be missed when weight falls?</summary>
 
-<strong>Assessing food preferences and liberalizing unnecessary restrictive diets</strong>, while evaluating treatable medical, psychiatric, or functional causes of poor intake. (p227, p231)
+<strong>Assessing food preferences and liberalizing unnecessary restrictive diets</strong>, while evaluating treatable medical, psychiatric, or functional causes of poor intake. (pp. 227, 231)
 
 </details>
 
 <details class="study-self-check" data-check-key="16s:8"><summary>What is a reasonable rehabilitation goal when further functional gains are unlikely?</summary>
 
-<strong>Maintaining existing abilities</strong>, because small gains and environmental modifications can still meaningfully support daily function, quality of life, or discharge. (p227)
+<strong>Maintaining existing abilities</strong>, because small gains and environmental modifications can still meaningfully support daily function, quality of life, or discharge. (p. 227)
 
 </details>
 
 <details class="study-self-check" data-check-key="16s:17"><summary>What clinical factors determine whether an acute change in a nursing home resident can be managed on site rather than transferring to a hospital?</summary>
 
-<strong>Clinical severity, facility capabilities, preferences, advance directives, and logistics</strong> determine safe onsite care when trained staff and clinician follow-up are available. (p230, p232)
+<strong>Clinical severity, facility capabilities, preferences, advance directives, and logistics</strong> determine safe onsite care when trained staff and clinician follow-up are available. (pp. 230, 232)
 
 </details>
 
 <details class="study-self-check" data-check-key="16s:10"><summary>Why can a hospital transfer permanently alter baseline function?</summary>
 
-<strong>Hospitalization triggers delirium and immobility-related iatrogenic harms</strong>, including deconditioning, infections, incontinence, catheters, polypharmacy, and pressure ulcers, especially in dementia. (p230)
+<strong>Hospitalization triggers delirium and immobility-related iatrogenic harms</strong>, including deconditioning, infections, incontinence, catheters, polypharmacy, and pressure ulcers, especially in dementia. (p. 230)
 
 </details>
 
 <details class="study-self-check" data-check-key="16s:11"><summary>What does the Interventions to Reduce Acute Care Transfers (INTERACT) program add when an acute illness develops?</summary>
 
-<strong>Early recognition, 10-condition assessment, notification criteria, and q4–8h vitals</strong> guide safe onsite treatment (T&gt;38.1°C, SpO2&lt;90%, RR&gt;28/&lt;10, SBP&lt;90/&gt;200 mmHg) or needed transfer. (p230, p232–233)
+<strong>Early recognition, 10-condition assessment, notification criteria, and q4–8h vitals</strong> guide safe onsite treatment (T&gt;38.1°C, SpO2&lt;90%, RR&gt;28/&lt;10, SBP&lt;90/&gt;200 mmHg) or needed transfer. (pp. 230, 232–233)
 
 </details>
 
 <details class="study-self-check" data-check-key="16s:12"><summary>Which bladder-drainage method reduces catheter-associated urinary tract infection risk in neurogenic bladder after paraplegia?</summary>
 
-<strong>Intermittent straight catheterization</strong> (2–4 or more times daily, residual generally below 300–400 mL) when practical, because it avoids continuous indwelling catheter exposure. (<a href="?chapter=47#p715">Ch 47 pp715–716</a>)
+<strong>Intermittent straight catheterization</strong> (2–4 or more times daily, residual generally below 300–400 mL) when practical, because it avoids continuous indwelling catheter exposure. (<a href="?chapter=47#p715">Ch. 47, pp. 715–716</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="16s:13"><summary>Should chronic catheter use itself trigger continuous antibiotic prophylaxis?</summary>
 
-<strong>No; avoid continuous antimicrobial prophylaxis</strong> in chronically catheterized residents, along with routine monthly surveillance cultures and arbitrary monthly catheter changes. (<a href="?chapter=47#p715">Ch 47 pp715–716</a>)
+<strong>No; avoid continuous antimicrobial prophylaxis</strong> in chronically catheterized residents, along with routine monthly surveillance cultures and arbitrary monthly catheter changes. (<a href="?chapter=47#p715">Ch. 47, pp. 715–716</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="16s:14"><summary>Why discuss goals of care before an acute illness develops?</summary>
 
-<strong>To align care with preferences and likely benefit before crisis</strong>, letting residents or surrogates weigh onsite, hospital, or comfort care, including DNH beyond DNR. (p232–235)
+<strong>To align care with preferences and likely benefit before crisis</strong>, letting residents or surrogates weigh onsite, hospital, or comfort care, including DNH beyond DNR. (pp. 232–235)
 
 </details>
 
 <details class="study-self-check" data-check-key="16s:15"><summary>Where does autonomy enter routine long-term care?</summary>
 
-<strong>In everyday choices and supported decisions</strong>, letting capable residents control meals, sleep, and activities, while residents with impaired capacity still participate with surrogates. (p227, p234)
+<strong>In everyday choices and supported decisions</strong>, letting capable residents control meals, sleep, and activities, while residents with impaired capacity still participate with surrogates. (pp. 227, 234)
 
 </details>
 

@@ -289,7 +289,7 @@ Consider surgery when **significant pain and disability persist** despite maxima
 | ≤30 min | Morning stiffness duration in OA (>1 h suggests inflammatory arthritis) | 2024 |
 | Up to 2 months | Pain relief duration after intra-articular knee glucocorticoid injection | 2024 |
 | eGFR <30 mL/min/1.73 m² | CKD stage IV–V; avoid oral NSAIDs (exam vignette: eGFR 28) | 2024 |
-| <2,000 WBC/mm³ | Synovial fluid limit for OA (<2.0 × 10⁹/L), with no crystals | — |
+| <2,000 WBC/mm³ | Synovial fluid limit for OA (≈ <2.0 × 10⁹/L, calculated), with no crystals | — |
 | >2 MCP joints | Hand involvement suggesting non-OA inflammatory arthritis | — |
 | >5% weight loss | Weight reduction over 20 weeks that improves knee/hip OA | — |
 | ≥150 / ≥75 min/wk | Weekly moderate or vigorous activity for OA prevention | — |
@@ -302,7 +302,7 @@ Consider surgery when **significant pain and disability persist** despite maxima
 | 3–6 / 9–12 months | Peak gain / plateau timing after total joint replacement | — |
 | ≥15 years | Expected lifespan of a total joint replacement prosthesis | — |
 
-<p class="section-sources">Sources: <a href="?chapter=52#p779">Hazzard p. 779–790</a></p>
+<p class="section-sources">Sources: <a href="?chapter=52#p779">Hazzard pp. 779–790</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-be42dc9ffed6104e5fdedf88,mcq-08422871dc127dcc0309a5da,mcq-21da5c61dfcebe5d355fab8f,mcq-df7cdf261f46a089b090d1a5,mcq-38f357fdf35289d175b07a3e,mcq-06ed2999f88c1ab0c78b66e4,mcq-7de65b6035bfccb52beb4ddb">Asked 7x · 2025, 2024, 2022, 2020</a></p>
 
 ## Israeli context
@@ -329,91 +329,91 @@ Consider surgery when **significant pain and disability persist** despite maxima
 
 <details class="study-self-check" data-check-key="52s:recall-1"><summary>How many people worldwide have symptomatic OA, what is the lifetime risk of symptomatic knee OA, and what excess mortality accompanies hip or knee OA?</summary>
 
-<strong>~240 million, 1 in 2 knee risk, 20% excess mortality</strong>, partly because hip or knee OA reduces physical activity. (<a href="?chapter=52#p779">p779</a>)
+<strong>~240 million, 1 in 2 knee risk, 20% excess mortality</strong>, partly because hip or knee OA reduces physical activity. (<a href="?chapter=52#p779">p. 779</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="52s:recall-2"><summary>Which non-weight-bearing joint group is linked to obesity, and what separates nodal generalized OA from erosive OA?</summary>
 
-<strong>Hand OA; erosive OA adds DIP/PIP inflammatory erosions</strong>, unlike nodal generalized OA (DIP, PIP, first CMC plus knee, hip, spine predisposition). (<a href="?chapter=52#p780">p780</a>)
+<strong>Hand OA; erosive OA adds DIP/PIP inflammatory erosions</strong>, unlike nodal generalized OA (DIP, PIP, first CMC plus knee, hip, spine predisposition). (<a href="?chapter=52#p780">p. 780</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="52s:recall-3"><summary>By how much is weight loss from obese to normal weight estimated to reduce knee OA incidence in men compared with women?</summary>
 
-<strong>21% in men and 33% in women</strong>, because dropping from obese to normal weight removes the strongest modifiable knee OA risk. (<a href="?chapter=52#p780">p780</a>)
+<strong>21% in men and 33% in women</strong>, because dropping from obese to normal weight removes the strongest modifiable knee OA risk. (<a href="?chapter=52#p780">p. 780</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="52s:recall-4"><summary>Which symptom pattern distinguishes inflammatory arthritis from OA, and which radiographic pair confirms knee OA?</summary>
 
-<strong>Stiffness >1 hour improving with activity; joint-space narrowing with osteophytes</strong>. Persistent swelling favors inflammation; OA worsens with activity (stiffness ≤30 min, medial tibiofemoral/patellofemoral). (<a href="?chapter=52#p781">p781</a>)
+<strong>Stiffness >1 hour improving with activity; joint-space narrowing with osteophytes</strong>. Persistent swelling favors inflammation; OA worsens with activity (stiffness ≤30 min, medial tibiofemoral/patellofemoral). (<a href="?chapter=52#p781">p. 781</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="52s:recall-5"><summary>What ACR criteria classify joint pain as OA, and what is their clinical limitation?</summary>
 
-<strong>Age >50, pain, <30-min stiffness, crepitus, bony enlargement/tenderness, osteophytes, normal inflammatory labs, negative RF, OA fluid</strong>; classifies symptomatic primary OA (studies, not diagnosis). (<a href="?chapter=52#p781">p781</a>)
+<strong>Age >50, pain, <30-min stiffness, crepitus, bony enlargement/tenderness, osteophytes, normal inflammatory labs, negative RF, OA fluid</strong>; classifies symptomatic primary OA (studies, not diagnosis). (<a href="?chapter=52#p781">p. 781</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="52s:recall-6"><summary>What synovial fluid white blood cell threshold separates OA from inflammatory or infectious arthritis, and which hand radiograph finding points away from OA?</summary>
 
-<strong><2,000 WBC/mm³ (2.0×10⁹/L) for OA; >2 MCPs</strong> suggest non-OA arthritis, as counts >2,000 or crystals indicate inflammatory or infectious arthritis. (<a href="?chapter=52#p783">p783</a>)
+<strong><2,000 WBC/mm³ (2.0×10⁹/L) for OA; >2 MCPs</strong> suggest non-OA arthritis, as counts >2,000 or crystals indicate inflammatory or infectious arthritis. (<a href="?chapter=52#p783">p. 783</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="52s:recall-7"><summary>How does bending direction affect OA-related lumbar spinal stenosis symptoms?</summary>
 
-<strong>Relieved bending slightly forward, worsened bending backward</strong>; flexion (uphill, upstairs, shopping cart) eases stenosis, whereas extension (downhill, downstairs) worsens compression. (<a href="?chapter=52#p782">p782</a>)
+<strong>Relieved bending slightly forward, worsened bending backward</strong>; flexion (uphill, upstairs, shopping cart) eases stenosis, whereas extension (downhill, downstairs) worsens compression. (<a href="?chapter=52#p782">p. 782</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="52s:recall-8"><summary>How should exercise progress in advanced OA, what share of advanced knee OA patients improve with physical therapy, and which thermal modality applies to the hand?</summary>
 
-<strong>Mobilization/isometrics then isotonic/aerobic; two-thirds improve; ≤20-min heat/cold (warm water/paraffin)</strong>. Neuromuscular PT strengthens joints; aquatic exercise suits severe deconditioning; TENS is recommended against. (<a href="?chapter=52#p784">p784</a>)
+<strong>Mobilization/isometrics then isotonic/aerobic; two-thirds improve; ≤20-min heat/cold (warm water/paraffin)</strong>. Neuromuscular PT strengthens joints; aquatic exercise suits severe deconditioning; TENS is recommended against. (<a href="?chapter=52#p784">p. 784</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="52s:recall-9"><summary>Which hand should hold a cane, at what height should it be fitted, and what elbow angle is targeted?</summary>
 
-<strong>Opposite hand, greater trochanter height, 15°–20° elbow flexion</strong>, which optimizes leverage to offload the affected hip or knee during walking. (<a href="?chapter=52#p787">p787</a>)
+<strong>Opposite hand, greater trochanter height, 15°–20° elbow flexion</strong>, which optimizes leverage to offload the affected hip or knee during walking. (<a href="?chapter=52#p787">p. 787</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="52s:recall-10"><summary>What realistic initial weight-loss target and timeframe are recommended for knee or hip OA?</summary>
 
-<strong>>5% body weight within 20 weeks</strong>, achieved via gradual diet and physical-activity habits (avoiding fad diets) for sustainable joint offloading. (<a href="?chapter=52#p786">p786</a>)
+<strong>>5% body weight within 20 weeks</strong>, achieved via gradual diet and physical-activity habits (avoiding fad diets) for sustainable joint offloading. (<a href="?chapter=52#p786">p. 786</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="52s:recall-11"><summary>Which OA drugs do the chapter's guideline figures recommend against, and where do the two figures contradict each other?</summary>
 
-<strong>All-joint glucosamine, bisphosphonates, hydroxychloroquine, methotrexate, TNF/IL-1 antagonists; knee/hip chondroitin, PRP, stem cells; hip hyaluronic acid</strong>; figures split conditionally (for vs against) on hand chondroitin. (<a href="?chapter=52#p786">p786</a>)
+<strong>All-joint glucosamine, bisphosphonates, hydroxychloroquine, methotrexate, TNF/IL-1 antagonists; knee/hip chondroitin, PRP, stem cells; hip hyaluronic acid</strong>; figures split conditionally (for vs against) on hand chondroitin. (<a href="?chapter=52#p786">p. 786</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="52s:recall-12"><summary>Which joints are treated first-line with topical NSAIDs (and why not the hip), and what do PPIs or COX-2 selectivity protect against during oral NSAID therapy?</summary>
 
-<strong>Hand, knee, symptomatic foot (hip too deep); upper GI ulcers/bleeding only</strong>; PPIs/COX-2 still risk renal injury, hypertension, fluid retention, or cardiovascular events. (<a href="?chapter=52#p787">p787</a>)
+<strong>Hand, knee, symptomatic foot (hip too deep); upper GI ulcers/bleeding only</strong>; PPIs/COX-2 still risk renal injury, hypertension, fluid retention, or cardiovascular events. (<a href="?chapter=52#p787">p. 787</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="52s:recall-13"><summary>Below what eGFR should systemic NSAIDs be avoided, and what harms (and mechanism misprint) does Hazzard list for tramadol?</summary>
 
-<strong>eGFR <30 mL/min/1.73 m²; nausea, dizziness, somnolence, vomiting, dependence, mortality; μ-opioid agonist/SNRI (misprinted "inhibitor")</strong>, plus seizures/serotonin syndrome (less constipation, respiratory depression). (<a href="?chapter=52#p788">p788</a>)
+<strong>eGFR <30 mL/min/1.73 m²; nausea, dizziness, somnolence, vomiting, dependence, mortality; μ-opioid agonist/SNRI (misprinted "inhibitor")</strong>, plus seizures/serotonin syndrome (less constipation, respiratory depression). (<a href="?chapter=52#p788">p. 788</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="52s:recall-14"><summary>How many intra-articular glucocorticoid injections are recommended within 6 months, and roughly how long does pain relief last?</summary>
 
-<strong>At most 3 injections in 6 months; relief ≤2 months</strong> (EULAR: ≤3–4/year; NICE: 2–10 weeks), a consensus limit lacking research evidence. (<a href="?chapter=52#p789">p789</a>)
+<strong>At most 3 injections in 6 months; relief ≤2 months</strong> (EULAR: ≤3–4/year; NICE: 2–10 weeks), a consensus limit lacking research evidence. (<a href="?chapter=52#p789">p. 789</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="52s:recall-15"><summary>What is the 10-year failure rate of high tibial osteotomy, and what are the preferred surgeries for first CMC, PIP, and DIP hand OA?</summary>
 
-<strong>~25% failure; 1st CMC trapeziectomy; PIP silicone arthroplasty (except 2nd PIP: arthrodesis); DIP arthrodesis</strong>; high tibial osteotomy treats unilateral varus medial knee OA. (<a href="?chapter=52#p789">p789</a>)
+<strong>~25% failure; 1st CMC trapeziectomy; PIP silicone arthroplasty (except 2nd PIP: arthrodesis); DIP arthrodesis</strong>; high tibial osteotomy treats unilateral varus medial knee OA. (<a href="?chapter=52#p789">p. 789</a>)
 
 </details>
 

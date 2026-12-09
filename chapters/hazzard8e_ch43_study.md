@@ -312,7 +312,7 @@ Community exercise (64 RCTs) | 23% | p. 638
 | Subacute & post-discharge exercise | Subacute hospital balance/mobility programs prevent falls (3 RCTs); unsupervised post-discharge home program increased falls by 43% in one trial; single exercise ineffective in long-term stroke | [p. 639](?chapter=43#p639) |
 
 
-<p class="section-sources">Sources: <a href="?chapter=43#p633">Hazzard p. 633–641</a> (<a href="?chapter=43#book-table-43-1">Tables 43-1</a>–<a href="?chapter=43#book-table-43-3">43-3</a>); <a href="?chapter=45#p669">Ch. 45 p. 669–670</a>, <a href="?chapter=45#p675">p. 675</a>; <a href="?chapter=74#p1147">Ch. 74 p. 1147</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=43#p633">Hazzard pp. 633–641</a> (<a href="?chapter=43#book-table-43-1">Tables 43-1</a>–<a href="?chapter=43#book-table-43-3">43-3</a>); <a href="?chapter=45#p669">Ch. 45, pp. 669–670</a>, <a href="?chapter=45#p675">p. 675</a>; <a href="?chapter=74#p1147">Ch. 74, p. 1147</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2fdd846e83242323d98210d5,mcq-3929e741ee0d01c333a58865,mcq-ebb48fc2c1941aee8ce92d21,mcq-a95e9c5ca09aca36f108c948,mcq-ff953c4f5cde2966a8ac98cc,mcq-172d42c25d100b9c49976bb4,mcq-041747d2188be93271d452d3,mcq-e71329f82512960352dd33a0,mcq-1075f6c0fed2b86a8c672639,mcq-ea5d2390c7896a41cfa7e3a6,mcq-c24f583e2f83fe771a93990b,mcq-8bb3225a8c4eb0919527c5c1,mcq-57c4cc79fa07a7e570f0a73b,mcq-7a1406b4b7eebfa0139f33f4,mcq-4cd9324a98a56ce5a20d1d9d,mcq-5324b8a6225029bff2dabcee">Asked 16x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
@@ -359,91 +359,91 @@ Community exercise (64 RCTs) | 23% | p. 638
 
 <details class="study-self-check" data-check-key="43s:recall-1"><summary>How does the sex distribution of falls differ between the community and hospitals or institutions, and why do community-dwelling older women fall and fracture more often?</summary>
 
-<strong>Community falls favor women (moderate); hospitals/institutions equalize or favor men</strong>, driven by living alone, underweight, psychotropics, weakness, and osteoporosis. (<a href="?chapter=43#p633">p633</a>)
+<strong>Community falls favor women (moderate); hospitals/institutions equalize or favor men</strong>, driven by living alone, underweight, psychotropics, weakness, and osteoporosis. (<a href="?chapter=43#p633">p. 633</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="43s:recall-2"><summary>How strongly are orthostatic hypotension and vestibular disorders graded as community fall risk factors compared with dementia, stroke, and advanced age?</summary>
 
-<strong>Weak evidence (1 star) vs strong (3 stars) for dementia, stroke, advanced age</strong>; still relevant in Parkinson disease or standing falls. (<a href="?chapter=43#p634">p634</a>)
+<strong>Weak evidence (1 star) vs strong (3 stars) for dementia, stroke, advanced age</strong>; still relevant in Parkinson disease or standing falls. (<a href="?chapter=43#p634">p. 634</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="43s:recall-3"><summary>How strongly does the chapter grade alcohol consumption and nonsteroidal anti-inflammatory drugs (NSAIDs) as fall risk factors, and what alcohol-related fall harms still matter clinically?</summary>
 
-<strong>Little or no evidence (dash) for both</strong>; yet heavy alcohol causes osteoporosis, cerebellar atrophy, neuropathy, and doubles traumatic brain injury prevalence in ED falls. (<a href="?chapter=43#p634">p634</a>)
+<strong>Little or no evidence (dash) for both</strong>; yet heavy alcohol causes osteoporosis, cerebellar atrophy, neuropathy, and doubles traumatic brain injury prevalence in ED falls. (<a href="?chapter=43#p634">p. 634</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="43s:recall-4"><summary>Which medication patterns carry strong evidence for falls, and how does antihypertensive timing affect fall risk?</summary>
 
-<strong>Psychoactives and ≥4 drugs (3 stars)</strong>: benzodiazepines, antidepressants, antipsychotics (2–3× falls, 2× hip fracture); antihypertensive risk rises ≤24 hours after start/dose change. (<a href="?chapter=43#p634">p634</a>)
+<strong>Psychoactives and ≥4 drugs (3 stars)</strong>: benzodiazepines, antidepressants, antipsychotics (2–3× falls, 2× hip fracture); antihypertensive risk rises ≤24 hours after start/dose change. (<a href="?chapter=43#p634">p. 634</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="43s:recall-5"><summary>Why is a carotid bruit not a strong-evidence fall risk factor, and which carotid-sinus condition benefits from cardiac pacing?</summary>
 
-<strong>Carotid bruit reflects stenosis; pacing treats cardioinhibitory carotid sinus hypersensitivity</strong>, cutting drop attacks, syncope, and falls (3 studies) in this reflex disorder. (<a href="?chapter=43#p635">p635</a>)
+<strong>Carotid bruit reflects stenosis; pacing treats cardioinhibitory carotid sinus hypersensitivity</strong>, cutting drop attacks, syncope, and falls (3 studies) in this reflex disorder. (<a href="?chapter=43#p635">p. 635</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="43s:recall-6"><summary>Which visual impairment carries the strongest evidence for falls, and how does severe peripheral sensory loss present during walking?</summary>
 
-<strong>Reduced visual contrast sensitivity (3 stars)</strong> beats acuity/fields (2 stars); peripheral sensory loss causes wide-based gait watching feet and losing balance looking away. (<a href="?chapter=43#p635">p635</a>)
+<strong>Reduced visual contrast sensitivity (3 stars)</strong> beats acuity/fields (2 stars); peripheral sensory loss causes wide-based gait watching feet and losing balance looking away. (<a href="?chapter=43#p635">p. 635</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="43s:recall-7"><summary>Which spatiotemporal gait changes predict falls, and which lower-limb muscle groups matter most in the community versus residential aged care?</summary>
 
-<strong>Slower speed, shorter steps, variable step time, wider step, more double support</strong>; knee extension weakness in community, plus ankle dorsiflexion in residential care. (<a href="?chapter=43#p636">p636</a>)
+<strong>Slower speed, shorter steps, variable step time, wider step, more double support</strong>; knee extension weakness in community, plus ankle dorsiflexion in residential care. (<a href="?chapter=43#p636">p. 636</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="43s:recall-8"><summary>How do cognition, dual-tasking, and fear of falling contribute to fall risk?</summary>
 
-<strong>Executive/attention deficits and prefrontal inefficiency impair dual-task walking</strong>; fear of falling and depression restrict activity and cause maladaptive postural stiffening. (<a href="?chapter=43#p636">p636</a>)
+<strong>Executive/attention deficits and prefrontal inefficiency impair dual-task walking</strong>; fear of falling and depression restrict activity and cause maladaptive postural stiffening. (<a href="?chapter=43#p636">p. 636</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="43s:recall-9"><summary>What share of injurious falls involves extrinsic environmental factors, where do falls occur away from home, and how dangerous are stairs?</summary>
 
-<strong>Extrinsic factors underlie 35–45% of injurious falls</strong>; 25–50% occur away from home (stairs, slips, temporary hazards), and stair falls double injury risk. (<a href="?chapter=43#p636">p636</a>)
+<strong>Extrinsic factors underlie 35–45% of injurious falls</strong>; 25–50% occur away from home (stairs, slips, temporary hazards), and stair falls double injury risk. (<a href="?chapter=43#p636">p. 636</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="43s:recall-10"><summary>How is the Timed Up and Go (TUG) test performed, and what did the 25-study systematic review conclude about its predictive value in community-dwelling older adults?</summary>
 
-<strong>Rise, walk 3 m normally (usual device), turn, return, sit</strong> (time plus quality); 25 studies showed limited community prediction and no cut-point. (<a href="?chapter=43#p637">p637</a>)
+<strong>Rise, walk 3 m normally (usual device), turn, return, sit</strong> (time plus quality); 25 studies showed limited community prediction and no cut-point. (<a href="?chapter=43#p637">p. 637</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="43s:recall-11"><summary>What are the protocols and impairment thresholds for the Alternate Step Test, Sit to Stand Test, and Short Physical Performance Battery?</summary>
 
-<strong>Alternate Step: 8 steps onto 18cm (≥10s)</strong>; Sit to Stand: 5 fast chair rises (≥12s); SPPB: balance, rises, gait (0–4 each, max 12). (<a href="?chapter=43#p637">p637</a>)
+<strong>Alternate Step: 8 steps onto 18cm (≥10s)</strong>; Sit to Stand: 5 fast chair rises (≥12s); SPPB: balance, rises, gait (0–4 each, max 12). (<a href="?chapter=43#p637">p. 637</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="43s:recall-12"><summary>Who receives automatic inpatient fall assessment under UK NICE criteria, and what six items make up the CaHFRiS Fall Screen in residential aged care?</summary>
 
-<strong>NICE assesses inpatients ≥65 or 50–64 at risk</strong>; CaHFRiS: MMSE <17, impulsivity, poor balance, frame, prior-year fall, antidepressant or hypnotic/anxiolytic (0–100% risk). (<a href="?chapter=43#p637">p637</a>)
+<strong>NICE assesses inpatients ≥65 or 50–64 at risk</strong>; CaHFRiS: MMSE <17, impulsivity, poor balance, frame, prior-year fall, antidepressant or hypnotic/anxiolytic (0–100% risk). (<a href="?chapter=43#p637">p. 637</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="43s:recall-13"><summary>How much does community exercise reduce falls, what program features maximize benefit, and in which populations did exercise alone fail or cause harm?</summary>
 
-<strong>Community exercise cuts falls 23%</strong> (52% rapid stepping) with high balance challenge and ≥3h/wk; failed in long-term stroke and post-discharge (+43% home trial). (<a href="?chapter=43#p638">p638</a>)
+<strong>Community exercise cuts falls 23%</strong> (52% rapid stepping) with high balance challenge and ≥3h/wk; failed in long-term stroke and post-discharge (+43% home trial). (<a href="?chapter=43#p638">p. 638</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="43s:recall-14"><summary>Which visual interventions prevent falls, and which spectacle changes failed or increased falls?</summary>
 
-<strong>First-eye cataract surgery (-34%), outdoor distance glasses (-40%), home safety (-41%)</strong> cut falls; general spectacle updates gave no benefit or ~50% more falls. (<a href="?chapter=43#p639">p639</a>)
+<strong>First-eye cataract surgery (-34%), outdoor distance glasses (-40%), home safety (-41%)</strong> cut falls; general spectacle updates gave no benefit or ~50% more falls. (<a href="?chapter=43#p639">p. 639</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="43s:recall-15"><summary>Compare the fall-prevention evidence for drug withdrawal alone, vitamin D by setting, occupational therapy home safety, podiatry, cognitive-behavioral therapy, and multifactorial delivery.</summary>
 
-<strong>OT (-21%; -39% high-risk), podiatry (-23%), and direct multifactorial (-23%)</strong> work; drug withdrawal (RR 0.98), CBT, community vitamin D fail (may help deficient RACF). (<a href="?chapter=43#p639">p639</a>)
+<strong>OT (-21%; -39% high-risk), podiatry (-23%), and direct multifactorial (-23%)</strong> work; drug withdrawal (RR 0.98), CBT, community vitamin D fail (may help deficient RACF). (<a href="?chapter=43#p639">p. 639</a>)
 
 </details>
 

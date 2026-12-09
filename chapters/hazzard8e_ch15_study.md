@@ -341,7 +341,7 @@ Improving emergency care for older adults does not require building a dedicated 
 | 33% (>65); 50% (>80) | Annual fall incidence in older adults | — |
 | 36%–50% | 1-year recurrent fall, ED revisit, or death post-fall | — |
 
-<p class="section-sources">Sources: <a href="?chapter=15#p207">Hazzard p. 207–219</a></p>
+<p class="section-sources">Sources: <a href="?chapter=15#p207">Hazzard pp. 207–219</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-be0342d1614ce894a9a67d87,mcq-632ba530eb4611e16d60adfe,mcq-c67df43fb4f95364375f911d,mcq-e3a98b6ee3b58c73a12e6ed4,mcq-8c8695c6e0e9292f086c2501,mcq-b345342fb42d42167d25ca2b,mcq-c040b7a76725684cad927088,mcq-65c8bffe42c22e000a778db8">Asked 8x · 2026, 2024, 2023, 2020</a></p>
 
 ## Israeli context
@@ -391,13 +391,13 @@ Improving emergency care for older adults does not require building a dedicated 
 
 <details class="study-self-check" data-check-key="15s:recall-14"><summary>Can generic post-ED vulnerability scores reliably separate all high- and low-risk patients?</summary>
 
-<strong>No</strong>; generic scores lack accuracy (LR+ ~0.98–1.40), and CFS (30-day mortality AUC 0.81) has undetermined benefit for returns or decline. (<a href="?chapter=15#p214">p214</a>)
+<strong>No</strong>; generic scores lack accuracy (LR+ ~0.98–1.40), and CFS (30-day mortality AUC 0.81) has undetermined benefit for returns or decline. (<a href="?chapter=15#p214">p. 214</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="15s:recall-15"><summary>What are the components of EQUiPPED?</summary>
 
-<strong>Clinician education, individual prescribing feedback, and electronic clinical decision support</strong> to reduce potentially inappropriate medications; communicate deprescribing plans to usual clinicians. (<a href="?chapter=15#p218">p218</a>)
+<strong>Clinician education, individual prescribing feedback, and electronic clinical decision support</strong> to reduce potentially inappropriate medications; communicate deprescribing plans to usual clinicians. (<a href="?chapter=15#p218">p. 218</a>)
 
 </details>
 
@@ -405,79 +405,79 @@ Improving emergency care for older adults does not require building a dedicated 
 
 <details class="study-self-check" data-check-key="15s:recall-1"><summary>Which seven domains does geriatric emergency care evaluate at presentation and again at disposition?</summary>
 
-<strong>Function, cognition, comorbid disease, polypharmacy, social isolation, emotional status, and bioethical considerations</strong> to guide targeted care and safe disposition. (<a href="?chapter=15#p209">p209</a>)
+<strong>Function, cognition, comorbid disease, polypharmacy, social isolation, emotional status, and bioethical considerations</strong> to guide targeted care and safe disposition. (<a href="?chapter=15#p209">p. 209</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="15s:recall-2"><summary>How common is ED delirium in adults older than 65, which subtype is most often missed, and what downstream harms follow?</summary>
 
-<strong>Occurs in 6%–38%; hypoactive delirium is most missed</strong> and is associated with longer stays, cognitive/functional decline, and post-hospital depression. (<a href="?chapter=15#p209">p209</a>)
+<strong>Occurs in 6%–38%; hypoactive delirium is most missed</strong> and is associated with longer stays, cognitive/functional decline, and post-hospital depression. (<a href="?chapter=15#p209">p. 209</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="15s:recall-3"><summary>Which three bedside delirium tools does Chapter 15 favor over unaided clinical judgment?</summary>
 
-<strong>bCAM (Brief Confusion Assessment Method), RASS (Richmond Agitation–Sedation Scale), and 4AT</strong>, because structured tools catch missed hypoactive delirium. (<a href="?chapter=15#p209">p209</a>)
+<strong>bCAM (Brief Confusion Assessment Method), RASS (Richmond Agitation–Sedation Scale), and 4AT</strong>, because structured tools catch missed hypoactive delirium. (<a href="?chapter=15#p209">p. 209</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="15s:recall-4"><summary>How is the 4AT scored, and what thresholds define possible delirium versus cognitive impairment?</summary>
 
-<strong>≥4 possible delirium, 1–3 cognitive impairment, 0 unlikely</strong> (if acute info complete): alertness 0/4, AMT4 0/1/2 (0/1/≥2 errors), months <7=1 (untestable=2), acute change 0/4. (<a href="?chapter=15#p211">p211</a>)
+<strong>≥4 possible delirium, 1–3 cognitive impairment, 0 unlikely</strong> (if acute info complete): alertness 0/4, AMT4 0/1/2 (0/1/≥2 errors), months <7=1 (untestable=2), acute change 0/4. (<a href="?chapter=15#p211">p. 211</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="15s:recall-5"><summary>What distinguishes RASS −1 from RASS −2?</summary>
 
-<strong>−1 (drowsy) sustains eye contact to voice ≥10 seconds</strong>, whereas −2 (light sedation) briefly awakens to voice for <10 seconds. (<a href="?chapter=15#p211">p211</a>)
+<strong>−1 (drowsy) sustains eye contact to voice ≥10 seconds</strong>, whereas −2 (light sedation) briefly awakens to voice for <10 seconds. (<a href="?chapter=15#p211">p. 211</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="15s:recall-6"><summary>Which four orientation items make up AMT4, and which three ED screening workflows use it?</summary>
 
-<strong>Age, date of birth, place (hospital/building), and current year</strong> (not name); used in 4AT, ED dementia screening, and the Senior Aid Tool. (<a href="?chapter=15#p211">pp211–214</a>)
+<strong>Age, date of birth, place (hospital/building), and current year</strong> (not name); used in 4AT, ED dementia screening, and the Senior Aid Tool. (<a href="?chapter=15#p211">pp. 211–214</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="15s:recall-7"><summary>What Caregiver AD8 cutoff flags high risk for dementia, and why does AD8 complement AMT4 and Ottawa 3DY?</summary>
 
-<strong>AD8 ≥2 flags high risk</strong>; querying a reliable informant on baseline change avoids education-related false negatives of AMT4 and Ottawa 3DY (not diagnostic). (<a href="?chapter=15#p212">pp212–213</a>)
+<strong>AD8 ≥2 flags high risk</strong>; querying a reliable informant on baseline change avoids education-related false negatives of AMT4 and Ottawa 3DY (not diagnostic). (<a href="?chapter=15#p212">pp. 212–213</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="15s:recall-8"><summary>How is the ED Senior Aid Tool structured, and when does the clinician proceed to the structured physical assessment?</summary>
 
-<strong>AMT4 plus 6 elder-abuse questions (past 6 months)</strong>; perform structured physical assessment directly if not confident in reporting, or if confident yet uncertain. (<a href="?chapter=15#p214">p214</a>)
+<strong>AMT4 plus 6 elder-abuse questions (past 6 months)</strong>; perform structured physical assessment directly if not confident in reporting, or if confident yet uncertain. (<a href="?chapter=15#p214">p. 214</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="15s:recall-9"><summary>What proportion of older ED fall patients experience a recurrent fall, ED revisit, or death within 1 year?</summary>
 
-<strong>36% to 50%</strong> experience recurrent fall, ED revisit, or death within 1 year, making an ED fall a sentinel trigger for fall prevention. (<a href="?chapter=15#p213">p213</a>)
+<strong>36% to 50%</strong> experience recurrent fall, ED revisit, or death within 1 year, making an ED fall a sentinel trigger for fall prevention. (<a href="?chapter=15#p213">p. 213</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="15s:recall-10"><summary>How do the three mechanisms of fall injury differ, and what cord syndrome results from cervical hyperextension?</summary>
 
-<strong>Predisposing risks, impaired protective responses, and injury-severity amplifiers</strong> drive fall risk, impact, and harm; cervical hyperextension in spondylotic stenosis causes central cord syndrome. (<a href="?chapter=15#p215">pp215–216</a>)
+<strong>Predisposing risks, impaired protective responses, and injury-severity amplifiers</strong> drive fall risk, impact, and harm; cervical hyperextension in spondylotic stenosis causes central cord syndrome. (<a href="?chapter=15#p215">pp. 215–216</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="15s:recall-11"><summary>How did STRIDE, IMPROveFALL, and GAPcare compare on fall prevention outcomes?</summary>
 
-<strong>Only GAPcare (ED PT/pharmacy) cut 6-month revisits</strong> (all-cause IRR 0.47; fall-related 0.34); STRIDE and IMPROveFALL showed no significant fall reduction. (<a href="?chapter=15#p213">pp213–214</a>)
+<strong>Only GAPcare (ED PT/pharmacy) cut 6-month revisits</strong> (all-cause IRR 0.47; fall-related 0.34); STRIDE and IMPROveFALL showed no significant fall reduction. (<a href="?chapter=15#p213">pp. 213–214</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="15s:recall-12"><summary>Which outcome does the Clinical Frailty Scale (CFS) predict well in the ED, and which outcomes remain unproven?</summary>
 
-<strong>CFS accurately predicts 30-day mortality (AUC 0.81)</strong>, while stratifying ED returns, functional decline, or altering patient outcomes remains undetermined. (<a href="?chapter=15#p217">p217</a>)
+<strong>CFS accurately predicts 30-day mortality (AUC 0.81)</strong>, while stratifying ED returns, functional decline, or altering patient outcomes remains undetermined. (<a href="?chapter=15#p217">p. 217</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="15s:recall-13"><summary>How do ED observation units and transitional care nurses (TCNs) affect geriatric emergency dispositions?</summary>
 
-<strong>Observation units provide short-stay workups; TCNs cut admissions/readmissions</strong> while increasing 72-hour ED returns (observational data), enabling targeted consults and safer transitions. (<a href="?chapter=15#p218">pp218–219</a>)
+<strong>Observation units provide short-stay workups; TCNs cut admissions/readmissions</strong> while increasing 72-hour ED returns (observational data), enabling targeted consults and safer transitions. (<a href="?chapter=15#p218">pp. 218–219</a>)
 
 </details>
 

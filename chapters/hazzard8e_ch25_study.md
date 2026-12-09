@@ -413,7 +413,7 @@ Both PPC and Whole Health rest on one unifying rule. **Adherence to evidence and
 | 5 levels | Social Ecological model levels shaping self-management | — |
 | 4 tenets | Health Belief Model tenets guiding health behavior | — |
 
-<p class="section-sources">Sources: <a href="?chapter=25#p345">Hazzard p. 345–359</a></p>
+<p class="section-sources">Sources: <a href="?chapter=25#p345">Hazzard pp. 345–359</a></p>
 
 ## Test yourself
 
@@ -421,91 +421,91 @@ No past-exam questions are currently linked to this chapter.
 
 <details class="study-self-check" data-check-key="25s:1"><summary>Where does most work of chronic disease management take place?</summary>
 
-<strong>At home in daily life</strong>, carried out by patients or care partners because even frequent clinician visits leave day-to-day management to them. (p345)
+<strong>At home in daily life</strong>, carried out by patients or care partners because even frequent clinician visits leave day-to-day management to them. (p. 345)
 
 </details>
 
 <details class="study-self-check" data-check-key="25s:2"><summary>What are the three broad types of self-management task?</summary>
 
-<strong>Medical, emotional, and role management</strong>, addressing clinical care, emotional adjustment, and shifts in family or social roles and relationships. (p346)
+<strong>Medical, emotional, and role management</strong>, addressing clinical care, emotional adjustment, and shifts in family or social roles and relationships. (p. 346)
 
 </details>
 
 <details class="study-self-check" data-check-key="25s:3"><summary>Which six skills help a patient adapt the plan when a problem arises?</summary>
 
-<strong>Problem solving, decision making, resource utilization, patient–clinician relationship, self-tailoring, and taking action</strong>, enabling patients to adapt care when problems arise. (p346)
+<strong>Problem solving, decision making, resource utilization, patient–clinician relationship, self-tailoring, and taking action</strong>, enabling patients to adapt care when problems arise. (p. 346)
 
 </details>
 
 <details class="study-self-check" data-check-key="25s:4"><summary>What is self-efficacy in chronic disease self-management?</summary>
 
-<strong>Confidence in managing chronic disease</strong> and sustaining behavior change despite barriers; it is task-specific rather than a general personality trait. (p346–347)
+<strong>Confidence in managing chronic disease</strong> and sustaining behavior change despite barriers; it is task-specific rather than a general personality trait. (pp. 346–347)
 
 </details>
 
 <details class="study-self-check" data-check-key="25s:5"><summary>Why might education alone fail to change health behavior?</summary>
 
-<strong>Education is necessary but insufficient</strong>; behavior change also requires self-efficacy, practical skills, goal alignment, clinician feedback, and financial, social, or environmental resources. (p347, p354–355)
+<strong>Education is necessary but insufficient</strong>; behavior change also requires self-efficacy, practical skills, goal alignment, clinician feedback, and financial, social, or environmental resources. (pp. 347, 354–355)
 
 </details>
 
 <details class="study-self-check" data-check-key="25s:6"><summary>Which outcomes improved in the Arthritis Self-Management Program?</summary>
 
-<strong>Self-efficacy and self-management behaviors improved</strong>; general health status may possibly improve, and the program is reportedly associated with cost savings. (p351)
+<strong>Self-efficacy and self-management behaviors improved</strong>; general health status may possibly improve, and the program is reportedly associated with cost savings. (p. 351)
 
 </details>
 
 <details class="study-self-check" data-check-key="25s:7"><summary>When are single-disease clinical practice guidelines most readily applicable?</summary>
 
-<strong>In younger or fit, functional older adults with few conditions</strong> resembling single-disease trial participants, facing few trade-offs when recommendations match care preferences. (p349–350)
+<strong>In younger or fit, functional older adults with few conditions</strong> resembling single-disease trial participants, facing few trade-offs when recommendations match care preferences. (pp. 349–350)
 
 </details>
 
 <details class="study-self-check" data-check-key="25s:8"><summary>What becomes the central aim in a patient with serious, life-limiting disease?</summary>
 
-<strong>Urgent symptom relief and short-term quality of life</strong> over longevity, guiding treatment de-escalation, advance care planning, palliative or hospice care, and caregiver support. (p349–350)
+<strong>Urgent symptom relief and short-term quality of life</strong> over longevity, guiding treatment de-escalation, advance care planning, palliative or hospice care, and caregiver support. (pp. 349–350)
 
 </details>
 
 <details class="study-self-check" data-check-key="25s:9"><summary>How does cognitive impairment affect heart failure self-management?</summary>
 
-<strong>It impairs self-care ability, maintenance, management, and self-confidence</strong> in HFrEF (14-study review), driving poor engagement, worse health outcomes, and increased mortality. (p354)
+<strong>It impairs self-care ability, maintenance, management, and self-confidence</strong> in HFrEF (14-study review), driving poor engagement, worse health outcomes, and increased mortality. (p. 354)
 
 </details>
 
 <details class="study-self-check" data-check-key="25s:10"><summary>What social and structural factors deserve assessment before labeling a self-management plan unsuccessful?</summary>
 
-<strong>Inadequate housing, food insecurity, financial or access barriers (low-income or rural), mistrust, dysfunctional relationships, and cultural fit</strong>, which block plan execution. (p354–355)
+<strong>Inadequate housing, food insecurity, financial or access barriers (low-income or rural), mistrust, dysfunctional relationships, and cultural fit</strong>, which block plan execution. (pp. 354–355)
 
 </details>
 
 <details class="study-self-check" data-check-key="25s:16"><summary>What are the four domains of everyday treatment burden in multimorbidity, and why is burden itself a clinical harm?</summary>
 
-<strong>Self-management tasks, medication management, appointments, and procedures</strong>; when complexity exceeds cognitive or functional capacity, it reduces adherence and worsens health outcomes. (p355)
+<strong>Self-management tasks, medication management, appointments, and procedures</strong>; when complexity exceeds cognitive or functional capacity, it reduces adherence and worsens health outcomes. (p. 355)
 
 </details>
 
 <details class="study-self-check" data-check-key="25s:12"><summary>What makes a health outcome goal actionable in Patient Priorities Care?</summary>
 
-<strong>Values-aligned, specific, realistic, and timely</strong> (e.g. mobility to attend church rather than abstract independence), providing concrete clinical targets to guide care. (p356–358)
+<strong>Values-aligned, specific, realistic, and timely</strong> (e.g. mobility to attend church rather than abstract independence), providing concrete clinical targets to guide care. (pp. 356–358)
 
 </details>
 
 <details class="study-self-check" data-check-key="25s:13"><summary>What is a health care preference?</summary>
 
-<strong>Care activities a person is willing and able to accept</strong> (or refuse)—medications, self-management, visits, tests, procedures—defining acceptable trade-offs toward outcome goals. (p356, p358)
+<strong>Care activities a person is willing and able to accept</strong> (or refuse)—medications, self-management, visits, tests, procedures—defining acceptable trade-offs toward outcome goals. (pp. 356, 358)
 
 </details>
 
 <details class="study-self-check" data-check-key="25s:14"><summary>How can a clinical team resolve uncertainty about whether a treatment serves a patient's goal?</summary>
 
-<strong>Use priority-guided serial trials</strong> (starting, stopping, or continuing therapy) with agreed outcomes and shared communication so other clinicians do not reverse changes. (p356–358)
+<strong>Use priority-guided serial trials</strong> (starting, stopping, or continuing therapy) with agreed outcomes and shared communication so other clinicians do not reverse changes. (pp. 356–358)
 
 </details>
 
 <details class="study-self-check" data-check-key="25s:15"><summary>What are the four elements of the Whole Health approach?</summary>
 
-<strong>Me, Self-care, Professional care, and Community</strong>, uniting personal purpose, daily choices, conventional plus complementary therapies, and social ties around what matters most. (p356, p358–359)
+<strong>Me, Self-care, Professional care, and Community</strong>, uniting personal purpose, daily choices, conventional plus complementary therapies, and social ties around what matters most. (pp. 356, 358–359)
 
 </details>
 

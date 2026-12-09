@@ -521,91 +521,91 @@ Most insomnia drugs are relatively contraindicated in significant dementia becau
 
 <details class="study-self-check" data-check-key="44s:recall-1"><summary>What AHI value alone is diagnostic of SDB, and what value defines severe disease?</summary>
 
-<strong>AHI &gt;15/hour (≥15) diagnoses SDB alone; &gt;30 (≥30) is severe</strong>, reflecting worse hypoxia, whereas &gt;5 (≥5) requires symptoms or comorbidities. (<a href="?chapter=44#p645">p645</a>)
+<strong>AHI &gt;15/hour (≥15) diagnoses SDB alone; &gt;30 (≥30) is severe</strong>, reflecting worse hypoxia, whereas &gt;5 (≥5) requires symptoms or comorbidities. (<a href="?chapter=44#p645">p. 645</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="44s:recall-2"><summary>Which sleep architecture changes occur with normal aging, and what happens to daytime nap propensity in healthy older adults?</summary>
 
-<strong>Longer latency, higher WASO, lower efficiency, less N3, and lower nap propensity</strong> mark healthy aging; daytime napping instead signals comorbidities (depression, pain, nocturia). (<a href="?chapter=44#p643">p643</a>)
+<strong>Longer latency, higher WASO, lower efficiency, less N3, and lower nap propensity</strong> mark healthy aging; daytime napping instead signals comorbidities (depression, pain, nocturia). (<a href="?chapter=44#p643">p. 643</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="44s:recall-3"><summary>How can OSA present atypically in older adults, what exam cut-offs predict SDB, and why does a negative home sleep apnea test not rule out OSA?</summary>
 
-<strong>Nocturia, insomnia, confusion, headaches; neck &gt;43 cm (men)/&gt;41 cm (women), Friedman III–IV</strong>; negative HSAT doesn't measure sleep directly, so confirm via polysomnography. (<a href="?chapter=44#p646">p646</a>)
+<strong>Nocturia, insomnia, confusion, headaches; neck &gt;43 cm (men)/&gt;41 cm (women), Friedman III–IV</strong>; negative HSAT doesn't measure sleep directly, so confirm via polysomnography. (<a href="?chapter=44#p646">p. 646</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="44s:recall-4"><summary>What is first-line OSA therapy in older adults (including mild-to-moderate dementia), what is 1-year adherence, and what pharmacotherapy is now approved for OSA with obesity?</summary>
 
-<strong>CPAP (5–20 cm H2O), 50%–70% 1-year adherence, and weekly tirzepatide</strong>; CPAP is well tolerated in mild-moderate dementia, and tirzepatide reduces obesity-driven moderate-severe OSA. (<a href="?chapter=44#p649">p649</a>)
+<strong>CPAP (5–20 cm H2O), 50%–70% 1-year adherence, and weekly tirzepatide</strong>; CPAP is well tolerated in mild-moderate dementia, and tirzepatide reduces obesity-driven moderate-severe OSA. (<a href="?chapter=44#p649">p. 649</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="44s:recall-5"><summary>Below which ejection fraction (EF) does Hazzard generally advise against ASV for central sleep apnea in heart failure?</summary>
 
-Avoid routine ASV at <strong>LVEF &lt;45% (≤45%)</strong> for central sleep apnea in heart failure because trials showed higher all-cause and cardiovascular mortality. (<a href="?chapter=44#p649">p649</a>)
+Avoid routine ASV at <strong>LVEF &lt;45% (≤45%)</strong> for central sleep apnea in heart failure because trials showed higher all-cause and cardiovascular mortality. (<a href="?chapter=44#p649">p. 649</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="44s:recall-6"><summary>How do restless legs syndrome (RLS) and periodic limb movement disorder (PLMD) differ in timing and diagnosis?</summary>
 
-<strong>RLS occurs awake evenings (clinical); PLMD occurs asleep (PSG ≥15 or &gt;15/h)</strong>, excluding OSA and RBD because secondary disorders mimic sleep limb movements. (<a href="?chapter=44#p651">p651</a>)
+<strong>RLS occurs awake evenings (clinical); PLMD occurs asleep (PSG ≥15 or &gt;15/h)</strong>, excluding OSA and RBD because secondary disorders mimic sleep limb movements. (<a href="?chapter=44#p651">p. 651</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="44s:recall-7"><summary>What iron threshold guides RLS supplementation, which drug class is now favored first-line, and is magnesium a recommended treatment?</summary>
 
-<strong>Ferritin ≤75 µg/L (IV 75–100; TSAT &lt;20%), α2δ ligands, no magnesium</strong>; iron corrects brain deficiency while α2δ ligands avoid dopaminergic augmentation. (<a href="?chapter=44#p652">p652</a>)
+<strong>Ferritin ≤75 µg/L (IV 75–100; TSAT &lt;20%), α2δ ligands, no magnesium</strong>; iron corrects brain deficiency while α2δ ligands avoid dopaminergic augmentation. (<a href="?chapter=44#p652">p. 652</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="44s:recall-8"><summary>What is &quot;augmentation&quot; in RLS pharmacotherapy, and how often does it occur per year on long-acting dopamine agonists?</summary>
 
-<strong>Earlier onset, worse severity, or arm/trunk spread; 2%–15% per year</strong> on long-acting dopamine agonists, with risk rising at higher doses and longer duration. (<a href="?chapter=44#p652">p652</a>)
+<strong>Earlier onset, worse severity, or arm/trunk spread; 2%–15% per year</strong> on long-acting dopamine agonists, with risk rising at higher doses and longer duration. (<a href="?chapter=44#p652">p. 652</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="44s:recall-9"><summary>What confirms a diagnosis of REM sleep behavior disorder (RBD), when in the night does it appear, and what is its long-term neurodegenerative risk?</summary>
 
-<strong>PSG REM without atonia plus dream enactment; ≥90 min post-onset; up to 90% α-synucleinopathy</strong> (10–15 yr, &gt;90% by 25), reflecting REM-sleep brainstem pathology. (<a href="?chapter=44#p654">p654</a>)
+<strong>PSG REM without atonia plus dream enactment; ≥90 min post-onset; up to 90% α-synucleinopathy</strong> (10–15 yr, &gt;90% by 25), reflecting REM-sleep brainstem pathology. (<a href="?chapter=44#p654">p. 654</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="44s:recall-10"><summary>What is the first-line pharmacologic and nonpharmacologic management of RBD in older adults, and which antidepressant is the exception among RBD precipitants?</summary>
 
-<strong>Bedroom safety, immediate-release melatonin (3–15 mg), and bupropion (safe antidepressant exception)</strong>; melatonin lowers injury risk while avoiding benzodiazepine falls in older adults. (<a href="?chapter=44#p655">p655</a>)
+<strong>Bedroom safety, immediate-release melatonin (3–15 mg), and bupropion (safe antidepressant exception)</strong>; melatonin lowers injury risk while avoiding benzodiazepine falls in older adults. (<a href="?chapter=44#p655">p. 655</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="44s:recall-11"><summary>How do NREM parasomnias differ from RBD, and how is bright light timed in circadian phase disorders?</summary>
 
-<strong>NREM occurs early-night without recall; morning light advances, evening light delays</strong> circadian phase; late-life NREM is rare unless Z-drug–triggered and hard to arouse. (<a href="?chapter=44#p655">p655</a>)
+<strong>NREM occurs early-night without recall; morning light advances, evening light delays</strong> circadian phase; late-life NREM is rare unless Z-drug–triggered and hard to arouse. (<a href="?chapter=44#p655">p. 655</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="44s:recall-12"><summary>Is polysomnography needed to diagnose insomnia, and which antihypertensive drug classes are listed as alerting in Hazzard?</summary>
 
-<strong>No PSG needed; β-blockers and calcium channel blockers</strong> are alerting, whereas insomnia is evaluated with a 1–2-week diary unless comorbid OSA is suspected. (<a href="?chapter=44#p658">p658</a>)
+<strong>No PSG needed; β-blockers and calcium channel blockers</strong> are alerting, whereas insomnia is evaluated with a 1–2-week diary unless comorbid OSA is suspected. (<a href="?chapter=44#p658">p. 658</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="44s:recall-13"><summary>What is first-line treatment for chronic insomnia in older adults, and what are the exact time rules for stimulus control and sleep restriction?</summary>
 
-<strong>CBT-I; exit bed at ~20 min; set bed time to sleep +15 min</strong>, advancing 15 min at 80%–85% efficiency since sleep hygiene fails. (<a href="?chapter=44#p659">p659</a>)
+<strong>CBT-I; exit bed at ~20 min; set bed time to sleep +15 min</strong>, advancing 15 min at 80%–85% efficiency since sleep hygiene fails. (<a href="?chapter=44#p659">p. 659</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="44s:recall-14"><summary>How should long-term hypnotic use with falls be managed, and which short-term medications are potentially safer if CBT-I fails?</summary>
 
-<strong>Gradual taper with CBT-I; low-dose doxepin (≤6 mg), orexin antagonists, or ramelteon</strong> if CBT-I fails, avoiding abrupt withdrawal and Z-drug/benzodiazepine falls or delirium. (<a href="?chapter=44#p659">p659</a>)
+<strong>Gradual taper with CBT-I; low-dose doxepin (≤6 mg), orexin antagonists, or ramelteon</strong> if CBT-I fails, avoiding abrupt withdrawal and Z-drug/benzodiazepine falls or delirium. (<a href="?chapter=44#p659">p. 659</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="44s:recall-15"><summary>What are the most promising approaches and key sleep-hygiene rules for disturbed sleep in nursing-home residents with dementia?</summary>
 
-<strong>Daytime light, nighttime melatonin, acupressure; ≤1-hour early-afternoon nap, limit bed time, no caffeine</strong>, regular schedules, dark nights, since hypnotics risk dementia harm. (<a href="?chapter=44#p663">p663</a>)
+<strong>Daytime light, nighttime melatonin, acupressure; ≤1-hour early-afternoon nap, limit bed time, no caffeine</strong>, regular schedules, dark nights, since hypnotics risk dementia harm. (<a href="?chapter=44#p663">p. 663</a>)
 
 </details>
 

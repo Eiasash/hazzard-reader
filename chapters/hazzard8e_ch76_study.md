@@ -631,91 +631,91 @@ The Systolic Blood Pressure Intervention Trial (SPRINT) tested intensive systoli
 
 <details class="study-self-check" data-check-key="76s:recall-16"><summary>How does heart failure prevalence change with age after 40, and how does the sex distribution of hospitalizations shift after age 65?</summary>
 
-<strong>Prevalence doubles each decade after 40</strong> (>10% in both sexes >80); hospitalizations shift from mostly men <65 to >50% women >65. (<a href="?chapter=76#p1166">p1166</a>)
+<strong>Prevalence doubles each decade after 40</strong> (>10% in both sexes >80); hospitalizations shift from mostly men <65 to >50% women >65. (<a href="?chapter=76#p1166">p. 1166</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="76s:recall-17"><summary>Why are heart failure incidence and prevalence rising despite falling coronary and stroke mortality, and what Doppler filling pattern signals advanced disease rather than normal aging?</summary>
 
-<strong>Improved survival (60% lower stroke mortality)</strong> and aging expand HF; restrictive Doppler (tall narrow E, rapid deceleration, A <50% E) marks high diastolic pressure. (<a href="?chapter=76#p1165">pp1165–1166</a>)
+<strong>Improved survival (60% lower stroke mortality)</strong> and aging expand HF; restrictive Doppler (tall narrow E, rapid deceleration, A <50% E) marks high diastolic pressure. (<a href="?chapter=76#p1165">pp. 1165–1166</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="76s:recall-3"><summary>What are the four principal age-related cardiovascular changes that predispose older adults to heart failure?</summary>
 
-<strong>Beta-receptor desensitization, arterial stiffness, impaired relaxation, mitochondrial ATP deficit</strong> raise HF risk as afterload rises and atrial contraction supplies 30%–40% of EDV. (<a href="?chapter=76#p1167">pp1167–1170</a>)
+<strong>Beta-receptor desensitization, arterial stiffness, impaired relaxation, mitochondrial ATP deficit</strong> raise HF risk as afterload rises and atrial contraction supplies 30%–40% of EDV. (<a href="?chapter=76#p1167">pp. 1167–1170</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="76s:recall-4"><summary>What are the five often-overlooked causes of high-output heart failure, and what is the single most common precipitant of exacerbations in established heart failure?</summary>
 
-<strong>Chronic anemia, hyperthyroidism, thiamine deficiency, AV shunting, morbid obesity</strong> cause high-output HF; medication or diet nonadherence drives up to two-thirds of exacerbations. (<a href="?chapter=76#p1171">pp1171–1172</a>)
+<strong>Chronic anemia, hyperthyroidism, thiamine deficiency, AV shunting, morbid obesity</strong> cause high-output HF; medication or diet nonadherence drives up to two-thirds of exacerbations. (<a href="?chapter=76#p1171">pp. 1171–1172</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="76s:recall-5"><summary>How common is wild-type transthyretin cardiac amyloidosis in hospitalized older adults with thickened-wall HFpEF, what classic extracardiac clue points to it, and what did tafamidis achieve in ATTR-ACT?</summary>
 
-<strong>13% prevalence</strong> (wall >12 mm; bilateral carpal tunnel); tafamidis (80 mg meglumine, 61 mg free acid) cut mortality 29.5% vs 42.9%, CV hospitalizations 32%. (<a href="?chapter=76#p1171">p1171</a>)
+<strong>13% prevalence</strong> (wall >12 mm; bilateral carpal tunnel); tafamidis (80 mg meglumine, 61 mg free acid) cut mortality 29.5% vs 42.9%, CV hospitalizations 32%. (<a href="?chapter=76#p1171">p. 1171</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="76s:recall-6"><summary>Which physical examination findings are highly specific for heart failure in older adults, and which bedside findings favor HFpEF over HFrEF?</summary>
 
-<strong>Pulsus alternans, S3, and JVD</strong> (abdominojugular reflux) are specific; HFpEF favors age >70, female, hypertension, preserved PMI, S4, LVH, absent JVD and edema. (<a href="?chapter=76#p1173">p1173</a>)
+<strong>Pulsus alternans, S3, and JVD</strong> (abdominojugular reflux) are specific; HFpEF favors age >70, female, hypertension, preserved PMI, S4, LVH, absent JVD and edema. (<a href="?chapter=76#p1173">p. 1173</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="76s:recall-7"><summary>What BNP cutoffs make heart failure highly likely versus much less likely in a nonobese older adult, and why does specificity decline with age?</summary>
 
-<strong>BNP >500 pg/mL supports HF; <100 pg/mL makes it unlikely</strong> (nonobese), as specificity drops when aging, female sex, renal decline, and anemia raise BNP. (<a href="?chapter=76#p1174">p1174</a>)
+<strong>BNP >500 pg/mL supports HF; <100 pg/mL makes it unlikely</strong> (nonobese), as specificity drops when aging, female sex, renal decline, and anemia raise BNP. (<a href="?chapter=76#p1174">p. 1174</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="76s:recall-8"><summary>What general ejection fraction range and narrower working cutoff does Hazzard use to separate HFrEF from HFpEF, and how do current guidelines classify LVEF?</summary>
 
-<strong>Hazzard separates HFrEF (<45%) and HFpEF (≥45%)</strong> (general <40%–50%); AHA/ACC 2022 uses ≤40%, 41%–49% (HFmrEF), ≥50%, while ESC 2026 uses <50% and ≥50%. (<a href="?chapter=76#p1175">p1175</a>)
+<strong>Hazzard separates HFrEF (<45%) and HFpEF (≥45%)</strong> (general <40%–50%); AHA/ACC 2022 uses ≤40%, 41%–49% (HFmrEF), ≥50%, while ESC 2026 uses <50% and ≥50%. (<a href="?chapter=76#p1175">p. 1175</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="76s:recall-9"><summary>Which three beta blockers are the guideline-recommended evidence-based agents for HFrEF, what are their target maintenance doses, and what did SENIORS show?</summary>
 
-<strong>Carvedilol 25–50 mg BID, metoprolol succinate 100–200 mg daily, bisoprolol 10 mg daily</strong>; in SENIORS (n=2,128, ≥70 years), nebivolol cut death or CV hospitalization. (<a href="?chapter=76#p1179">p1179</a>)
+<strong>Carvedilol 25–50 mg BID, metoprolol succinate 100–200 mg daily, bisoprolol 10 mg daily</strong>; in SENIORS (n=2,128, ≥70 years), nebivolol cut death or CV hospitalization. (<a href="?chapter=76#p1179">p. 1179</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="76s:recall-10"><summary>How did sacubitril/valsartan compare with enalapril in PARADIGM-HF, what washout is required after an ACE inhibitor, and what alternative is used for ACE-inhibitor or ARB intolerance?</summary>
 
-<strong>Cut CV death or HF hospitalization 20% vs enalapril</strong> (more hypotension, angioedema; less renal, K+ harm); ≥36h ACEi washout; hydralazine plus nitrates if intolerant. (<a href="?chapter=76#p1180">pp1180–1182</a>)
+<strong>Cut CV death or HF hospitalization 20% vs enalapril</strong> (more hypotension, angioedema; less renal, K+ harm); ≥36h ACEi washout; hydralazine plus nitrates if intolerant. (<a href="?chapter=76#p1180">pp. 1180–1182</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="76s:recall-11"><summary>What renal and potassium contraindications does Hazzard list for MRAs in HFrEF, what is the spironolactone dose range, and what cutoffs do current guidelines use?</summary>
 
-<strong>Hazzard contraindicates Cr ≥2.5 mg/dL or hyperkalemia</strong>; spironolactone 12.5–50 mg daily (check 3–14 days). AHA/ACC 2022 requires eGFR >30, K+ <5.0 (1w, 4w, q6mo). (<a href="?chapter=76#p1181">p1181</a>)
+<strong>Hazzard contraindicates Cr ≥2.5 mg/dL or hyperkalemia</strong>; spironolactone 12.5–50 mg daily (check 3–14 days). AHA/ACC 2022 requires eGFR >30, K+ <5.0 (1w, 4w, q6mo). (<a href="?chapter=76#p1181">p. 1181</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="76s:recall-12"><summary>What serum digoxin target range may be associated with better survival in HFrEF, and what did the overall DIG trial show for mortality and hospitalizations?</summary>
 
-<strong>0.5–0.9 ng/mL associates with better survival</strong>; DIG cut HF hospitalizations 28% with neutral mortality (34.8% vs 35.1%), and toxicity occurs at therapeutic levels. (<a href="?chapter=76#p1182">pp1182–1183</a>)
+<strong>0.5–0.9 ng/mL associates with better survival</strong>; DIG cut HF hospitalizations 28% with neutral mortality (34.8% vs 35.1%), and toxicity occurs at therapeutic levels. (<a href="?chapter=76#p1182">pp. 1182–1183</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="76s:recall-13"><summary>What are the core criteria for cardiac resynchronization therapy (CRT), and how does its benefit differ from an implantable cardioverter-defibrillator (ICD)?</summary>
 
-<strong>NYHA II–IV, LVEF ≤35%, QRS ≥150 ms</strong> (LBBB best; moderate 120–149 ms); unlike ICDs preventing sudden death only, CRT improves symptoms, QoL, and survival. (<a href="?chapter=76#p1184">p1184</a>)
+<strong>NYHA II–IV, LVEF ≤35%, QRS ≥150 ms</strong> (LBBB best; moderate 120–149 ms); unlike ICDs preventing sudden death only, CRT improves symptoms, QoL, and survival. (<a href="?chapter=76#p1184">p. 1184</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="76s:recall-14"><summary>What did EMPEROR-Preserved show for empagliflozin in HFpEF, and which two foundational drug classes now carry Class I recommendations across all symptomatic HF in the 2026 ESC guideline?</summary>
 
-<strong>Empagliflozin cut CV death/hospitalization (HR 0.79</strong>, 0.69–0.90; EF >40%) via fewer HF admissions regardless of diabetes; ESC 2026 gives Class I to SGLT2i, MRA. (<a href="?chapter=76#p1185">p1185</a>)
+<strong>Empagliflozin cut CV death/hospitalization (HR 0.79</strong>, 0.69–0.90; EF >40%) via fewer HF admissions regardless of diabetes; ESC 2026 gives Class I to SGLT2i, MRA. (<a href="?chapter=76#p1185">p. 1185</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="76s:recall-15"><summary>What is 5-year survival in older adults with established heart failure and in hospitalized patients aged 80 or older, and how do sex and etiology affect prognosis?</summary>
 
-<strong>Five-year survival is <50% in established HF</strong> and <25% if hospitalized at ≥80 years; prognosis is worse in men and ischemic (vs nonischemic) etiology. (<a href="?chapter=76#p1190">p1190</a>)
+<strong>Five-year survival is <50% in established HF</strong> and <25% if hospitalized at ≥80 years; prognosis is worse in men and ischemic (vs nonischemic) etiology. (<a href="?chapter=76#p1190">p. 1190</a>)
 
 </details>
 

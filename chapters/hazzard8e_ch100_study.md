@@ -389,7 +389,7 @@ Obtain temporal artery biopsy (minimum 1 cm, preferably >2 cm) ideally within 1 
 | 15%–20% / 40%–60% | GCA occurs in PMR / PMR occurs in GCA (presenting 25%) | — |
 | ≥20 mg/day | Prednisone threshold for *Pneumocystis jirovecii* prophylaxis in GCA | — |
 
-<p class="section-sources">Sources: <a href="?chapter=100#p1589">Hazzard p. 1589–1606</a></p>
+<p class="section-sources">Sources: <a href="?chapter=100#p1589">Hazzard pp. 1589–1606</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6a914458cacf7c8f2fe7390b,mcq-0aa5f686e3b59340f14db1f7,mcq-1fcd40e8291a57c865060963,mcq-b278a02fd7eb7f2e75f74912,mcq-186034b9ada01a15d0310a5d,mcq-d9237aba5608ead24fbab02e,mcq-775eea0fe2be25460871ab1d,mcq-12c69c59f425d3c5e2eb601a">Asked 8x · 2026, 2025, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
@@ -402,7 +402,7 @@ Obtain temporal artery biopsy (minimum 1 cm, preferably >2 cm) ideally within 1 
 
 <details class="study-self-check" data-check-key="100s:recall-1"><summary>What is the most common inflammatory myopathy after age 50, what weakness pattern characterizes it, and what is its mainstay treatment?</summary>
 
-<strong>Sporadic inclusion body myositis</strong> causes asymmetric finger/wrist flexor, quadriceps, tibialis anterior weakness; use strength training, bracing, dysphagia care because immunosuppression fails (CK ≤12×). (<a href="?chapter=100#p1595">p1595</a>)
+<strong>Sporadic inclusion body myositis</strong> causes asymmetric finger/wrist flexor, quadriceps, tibialis anterior weakness; use strength training, bracing, dysphagia care because immunosuppression fails (CK ≤12×). (<a href="?chapter=100#p1595">p. 1595</a>)
 
 </details>
 
@@ -410,13 +410,13 @@ Obtain temporal artery biopsy (minimum 1 cm, preferably >2 cm) ideally within 1 
 
 <details class="study-self-check" data-check-key="100s:recall-2"><summary>At what CK threshold must a statin be discontinued, how does the SLCO1B1 C-allele increase myopathy risk, and what if CK stays elevated after stopping?</summary>
 
-<strong>Stop statins when CK &gt;10× ULN</strong>; SLCO1B1 c.521T&gt;C reduces hepatic uptake, raising systemic exposure; persistent hyperCKemia/weakness requires ruling out anti-HMGCR necrotizing or other myopathy. (<a href="?chapter=100#p1598">p1598</a>)
+<strong>Stop statins when CK &gt;10× ULN</strong>; SLCO1B1 c.521T&gt;C reduces hepatic uptake, raising systemic exposure; persistent hyperCKemia/weakness requires ruling out anti-HMGCR necrotizing or other myopathy. (<a href="?chapter=100#p1598">p. 1598</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="100s:recall-3"><summary>How do you distinguish corticosteroid myopathy from active inflammatory myositis relapse, and how is colchicine myopathy prevented?</summary>
 
-<strong>Steroid myopathy has normal CK, noninflammatory EMG, type II/IIb atrophy, 24-h creatinuria &gt;6%</strong>; prevent colchicine vacuolar myopathy (microtubule disruption) via renal dose adjustment. (<a href="?chapter=100#p1597">p1597</a>)
+<strong>Steroid myopathy has normal CK, noninflammatory EMG, type II/IIb atrophy, 24-h creatinuria &gt;6%</strong>; prevent colchicine vacuolar myopathy (microtubule disruption) via renal dose adjustment. (<a href="?chapter=100#p1597">p. 1597</a>)
 
 </details>
 
@@ -428,7 +428,7 @@ Obtain temporal artery biopsy (minimum 1 cm, preferably >2 cm) ideally within 1 
 
 <details class="study-self-check" data-check-key="100s:recall-4"><summary>How do the 2025 EULAR recommendations differentiate starting glucocorticoids and adjunctive therapy in suspected PMR versus GCA?</summary>
 
-<strong>Start glucocorticoids immediately in suspected GCA (40–60 mg/day; IV if vision threatened), vs delaying PMR until confirmed (15–25 mg/day)</strong>; add tocilizumab/sarilumab or upadacitinib (GCA). (<a href="?chapter=100#p1601">p1601</a>)
+<strong>Start glucocorticoids immediately in suspected GCA (40–60 mg/day; IV if vision threatened), vs delaying PMR until confirmed (15–25 mg/day)</strong>; add tocilizumab/sarilumab or upadacitinib (GCA). (<a href="?chapter=100#p1601">p. 1601</a>)
 
 </details>
 
@@ -442,67 +442,67 @@ Obtain temporal artery biopsy (minimum 1 cm, preferably >2 cm) ideally within 1 
 
 <details class="study-self-check" data-check-key="100s:recall-5"><summary>How do EMG motor unit action potentials (MUAPs) differ between myopathy and neuropathy, and do normal aging or cool limbs cause fibrillations?</summary>
 
-<strong>Myopathy gives short, small, polyphasic MUAPs, whereas neuropathy prolongs MUAP duration</strong>; aging never causes fibrillations/positive sharp waves, and cooling reduces spontaneous activity. (<a href="?chapter=100#p1590">pp1590–1591</a>)
+<strong>Myopathy gives short, small, polyphasic MUAPs, whereas neuropathy prolongs MUAP duration</strong>; aging never causes fibrillations/positive sharp waves, and cooling reduces spontaneous activity. (<a href="?chapter=100#p1590">pp. 1590–1591</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="100s:recall-6"><summary>Which muscle biopsy changes occur with normal aging (&gt;70 years), and does aging ruin biopsy accuracy for myositis?</summary>
 
-<strong>Aging shows type II atrophy, neurogenic grouping, ragged red/COX-negative fibers, and central nuclei</strong>; no, myositis biopsy accuracy at ≥65 approximates younger adults. (<a href="?chapter=100#p1591">p1591</a>)
+<strong>Aging shows type II atrophy, neurogenic grouping, ragged red/COX-negative fibers, and central nuclei</strong>; no, myositis biopsy accuracy at ≥65 approximates younger adults. (<a href="?chapter=100#p1591">p. 1591</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="100s:recall-7"><summary>Which autoantibodies in dermatomyositis and IMNM signal malignancy screening versus myocarditis screening?</summary>
 
-<strong>Screen for malignancy with anti-TIF1-γ (40%–75% of cancer-associated DM) and anti-HMGCR or seronegative IMNM</strong>; screen anti-SRP IMNM for myocarditis. (<a href="?chapter=100#p1592">pp1592–1594</a>)
+<strong>Screen for malignancy with anti-TIF1-γ (40%–75% of cancer-associated DM) and anti-HMGCR or seronegative IMNM</strong>; screen anti-SRP IMNM for myocarditis. (<a href="?chapter=100#p1592">pp. 1592–1594</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="100s:recall-8"><summary>How do anti-Jo-1 versus anti-PL-7/PL-12 differ in antisynthetase syndrome (ASyS)?</summary>
 
-<strong>Anti-Jo-1 (15%–20% of IIMs) causes more prominent myositis, whereas anti-PL-7/PL-12 cause more prevalent, severe ILD</strong>, lowering 5-year survival (~90% vs 75% non-Jo-1). (<a href="?chapter=100#p1592">p1592</a>)
+<strong>Anti-Jo-1 (15%–20% of IIMs) causes more prominent myositis, whereas anti-PL-7/PL-12 cause more prevalent, severe ILD</strong>, lowering 5-year survival (~90% vs 75% non-Jo-1). (<a href="?chapter=100#p1592">p. 1592</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="100s:recall-9"><summary>How do acute and chronic alcoholic myopathy differ on CK and early management?</summary>
 
-<strong>Acute alcoholic myopathy shows high CK (avoid early steroids) versus normal CK in chronic (type II atrophy)</strong>; acute CK drops within days–1 week conservatively. (<a href="?chapter=100#p1597">pp1597–1598</a>)
+<strong>Acute alcoholic myopathy shows high CK (avoid early steroids) versus normal CK in chronic (type II atrophy)</strong>; acute CK drops within days–1 week conservatively. (<a href="?chapter=100#p1597">pp. 1597–1598</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="100s:recall-10"><summary>What cardiac complications occur with immune checkpoint inhibitor (ICI) myositis and hydroxychloroquine (HCQ) myopathy?</summary>
 
-<strong>ICI myositis carries concomitant myocarditis (32% of cases), while HCQ myopathy causes heart failure and QT prolongation</strong> (with rimmed vacuoles/curvilinear bodies on biopsy). (<a href="?chapter=100#p1599">p1599</a>)
+<strong>ICI myositis carries concomitant myocarditis (32% of cases), while HCQ myopathy causes heart failure and QT prolongation</strong> (with rimmed vacuoles/curvilinear bodies on biopsy). (<a href="?chapter=100#p1599">p. 1599</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="100s:recall-11"><summary>How do hypothyroid and hyperthyroid myopathy differ on serum CK, and what distinguishes oculopharyngeal muscular dystrophy (OPMD)?</summary>
 
-<strong>Hypothyroid myopathy usually raises CK (pseudomyotonia), whereas hyperthyroid CK is paradoxically normal/minimal</strong>; AD OPMD (PABPN1, 5th–6th decade) causes ptosis/dysphagia before limb weakness. (<a href="?chapter=100#p1596">pp1596–1597</a>)
+<strong>Hypothyroid myopathy usually raises CK (pseudomyotonia), whereas hyperthyroid CK is paradoxically normal/minimal</strong>; AD OPMD (PABPN1, 5th–6th decade) causes ptosis/dysphagia before limb weakness. (<a href="?chapter=100#p1596">pp. 1596–1597</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="100s:recall-12"><summary>How strongly do polymyalgia rheumatica (PMR) and giant cell arteritis (GCA) overlap?</summary>
 
-<strong>GCA occurs in 15%–20% of PMR patients, whereas PMR occurs in 40%–60% of GCA patients</strong> (and is the presenting feature in 25%). (<a href="?chapter=100#p1600">p1600</a>)
+<strong>GCA occurs in 15%–20% of PMR patients, whereas PMR occurs in 40%–60% of GCA patients</strong> (and is the presenting feature in 25%). (<a href="?chapter=100#p1600">p. 1600</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="100s:recall-13"><summary>What are the mandatory entry criteria and score thresholds of the 2012 EULAR/ACR PMR classification criteria?</summary>
 
-<strong>Mandatory: age ≥50, bilateral shoulder aching, abnormal ESR/CRP; ≥4/6 (no US) or ≥5/8 (US)</strong> (stiffness &gt;45min +2, hip +1, RF/CCP− +2, other-joints− +1). (<a href="?chapter=100#p1601">pp1601–1602</a>)
+<strong>Mandatory: age ≥50, bilateral shoulder aching, abnormal ESR/CRP; ≥4/6 (no US) or ≥5/8 (US)</strong> (stiffness &gt;45min +2, hip +1, RF/CCP− +2, other-joints− +1). (<a href="?chapter=100#p1601">pp. 1601–1602</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="100s:recall-14"><summary>Which clinical features carry the highest positive likelihood ratios for giant cell arteritis (GCA)?</summary>
 
-<strong>Jaw claudication (LR+ 6.9), diplopia (3.7), and scalp tenderness (3.1)</strong>; combining jaw claudication with decreased vision markedly raises diagnostic likelihood to LR+ 44. (<a href="?chapter=100#p1604">p1604</a>)
+<strong>Jaw claudication (LR+ 6.9), diplopia (3.7), and scalp tenderness (3.1)</strong>; combining jaw claudication with decreased vision markedly raises diagnostic likelihood to LR+ 44. (<a href="?chapter=100#p1604">p. 1604</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="100s:recall-15"><summary>What are the 1990 ACR GCA criteria, what temporal artery biopsy length is needed, and how do standard initial steroids differ from dosing for active visual symptoms?</summary>
 
-<strong>≥3/5: age ≥50, new headache, TA tenderness/low pulse, ESR ≥50, abnormal biopsy</strong> (≥1cm/&gt;2cm ideal); prednisone 1mg/kg (40–60mg/d) vs IV methylprednisolone 15mg/kg (1,000mg/d) for visual symptoms. (<a href="?chapter=100#p1604">pp1604–1605</a>)
+<strong>≥3/5: age ≥50, new headache, TA tenderness/low pulse, ESR ≥50, abnormal biopsy</strong> (≥1cm/&gt;2cm ideal); prednisone 1mg/kg (40–60mg/d) vs IV methylprednisolone 15mg/kg (1,000mg/d) for visual symptoms. (<a href="?chapter=100#p1604">pp. 1604–1605</a>)
 
 </details>
 

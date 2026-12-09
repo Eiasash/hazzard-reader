@@ -383,7 +383,7 @@ Pseudocyst (amylase > 250 U/L, drain only if symptomatic) | 0% | p. 1350
 | >192 ng/mL | Cyst CEA cutoff suggesting mucinous neoplasm or IPMN | — |
 | Up to 20% / 50% | Malignancy risk in mucinous cyst vs main-duct IPMN | — |
 
-<p class="section-sources">Sources: <a href="?chapter=86#p1337">Hazzard p. 1337–1350</a></p>
+<p class="section-sources">Sources: <a href="?chapter=86#p1337">Hazzard pp. 1337–1350</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-7d142f5429d687f80e6f9eef,mcq-79233eb27b6824ea7b609f8d">Asked 2x · 2022, 2021</a></p>
 
 ## Test yourself
@@ -396,91 +396,91 @@ Past-exam questions linked to this chapter (2): [December 2021 Q39](?chapter=ban
 
 <details class="study-self-check" data-check-key="86s:1"><summary>Which liver test abnormalities should prompt investigation instead of attribution to age?</summary>
 
-<strong>Any abnormal liver chemistries, coagulation, or markedly low albumin</strong> require evaluation; aging leaves standard liver tests normal (albumin drops only slightly). (p1338)
+<strong>Any abnormal liver chemistries, coagulation, or markedly low albumin</strong> require evaluation; aging leaves standard liver tests normal (albumin drops only slightly). (p. 1338)
 
 </details>
 
 <details class="study-self-check" data-check-key="86s:2"><summary>Which component of hepatic drug metabolism is relatively preserved with aging, and how should phase I drugs be dosed?</summary>
 
-<strong>Phase II conjugation stays intact; start 30%–40% lower</strong> and titrate slowly, as phase I CYP metabolism drops up to 50%. (p1338, p1342)
+<strong>Phase II conjugation stays intact; start 30%–40% lower</strong> and titrate slowly, as phase I CYP metabolism drops up to 50%. (pp. 1338, 1342)
 
 </details>
 
 <details class="study-self-check" data-check-key="86s:3"><summary>Which antibody supports primary biliary cholangitis in cholestatic liver disease, and what are the treatment priorities?</summary>
 
-<strong>AMA-M2 antibody; give UDCA, treat pruritus, replace fat-soluble vitamins</strong> (elafibranor or seladelpar second-line) to slow progression and prevent osteoporosis. (p1342)
+<strong>AMA-M2 antibody; give UDCA, treat pruritus, replace fat-soluble vitamins</strong> (elafibranor or seladelpar second-line) to slow progression and prevent osteoporosis. (p. 1342)
 
 </details>
 
 <details class="study-self-check" data-check-key="86s:4"><summary>How is suspected primary sclerosing cholangitis usually assessed, and what are the four keys to management?</summary>
 
-<strong>MRCP/ERCP; manage pruritus, cholangitis, dominant-stricture dilation/stenting, and annual cholangiocarcinoma surveillance</strong> because no approved medical therapy exists. (p1342–1343)
+<strong>MRCP/ERCP; manage pruritus, cholangitis, dominant-stricture dilation/stenting, and annual cholangiocarcinoma surveillance</strong> because no approved medical therapy exists. (pp. 1342–1343)
 
 </details>
 
 <details class="study-self-check" data-check-key="86s:5"><summary>What should trigger a renewed search for bleeding, infection, or medication effects in cirrhosis?</summary>
 
-<strong>Every new episode of hepatic encephalopathy</strong> should prompt checking for bleeding, infection (SBP), drugs, or electrolytes instead of blaming dementia. (p1343)
+<strong>Every new episode of hepatic encephalopathy</strong> should prompt checking for bleeding, infection (SBP), drugs, or electrolytes instead of blaming dementia. (p. 1343)
 
 </details>
 
 <details class="study-self-check" data-check-key="86s:6"><summary>Why might an older patient with hepatic encephalopathy stop taking lactulose?</summary>
 
-<strong>Unpalatable taste, flatulence, loose stools, and fecal incontinence</strong> reduce adherence, so verify actual intake and arrange caregiver and continence support. (p1343)
+<strong>Unpalatable taste, flatulence, loose stools, and fecal incontinence</strong> reduce adherence, so verify actual intake and arrange caregiver and continence support. (p. 1343)
 
 </details>
 
 <details class="study-self-check" data-check-key="86s:7"><summary>What distinguishes acute cholecystitis from ascending cholangitis anatomically?</summary>
 
-<strong>Cholecystitis is gallbladder inflammation; cholangitis is biliary-tree infection</strong>, typically reflecting cystic-duct (5%–10% acalculous) versus common bile duct obstruction. (p1344–1345)
+<strong>Cholecystitis is gallbladder inflammation; cholangitis is biliary-tree infection</strong>, typically reflecting cystic-duct (5%–10% acalculous) versus common bile duct obstruction. (pp. 1344–1345)
 
 </details>
 
 <details class="study-self-check" data-check-key="86s:8"><summary>Which three clinical findings suggest ascending cholangitis?</summary>
 
-<strong>Abdominal pain, jaundice, and fever</strong>—collectively known as Charcot triad, signaling ascending biliary infection. (p1345)
+<strong>Abdominal pain, jaundice, and fever</strong>—collectively known as Charcot triad, signaling ascending biliary infection. (p. 1345)
 
 </details>
 
 <details class="study-self-check" data-check-key="86s:9"><summary>What does a negative transabdominal ultrasound mean when common bile duct stones are suspected?</summary>
 
-<strong>It does not rule out choledocholithiasis</strong> because ultrasound sensitivity is 20%–38% (specificity 80%–100%); use MRCP or EUS (94% sensitive, 95% specific). (p1345)
+<strong>It does not rule out choledocholithiasis</strong> because ultrasound sensitivity is 20%–38% (specificity 80%–100%); use MRCP or EUS (94% sensitive, 95% specific). (p. 1345)
 
 </details>
 
 <details class="study-self-check" data-check-key="86s:10"><summary>How does ERCP differ from MRCP in biliary obstruction, and is ERCP safe in very old adults?</summary>
 
-<strong>MRCP diagnoses; ERCP treats safely >90 years</strong> (6.3% vs 8.4% complications at 70–89; pancreatitis risk; recurrence 20% >80 vs 4% ≤50). (p1345–1346)
+<strong>MRCP diagnoses; ERCP treats safely >90 years</strong> (6.3% vs 8.4% complications at 70–89; pancreatitis risk; recurrence 20% >80 vs 4% ≤50). (pp. 1345–1346)
 
 </details>
 
 <details class="study-self-check" data-check-key="86s:11"><summary>When is percutaneous gallbladder drainage a reasonable alternative to immediate surgery in acute cholecystitis?</summary>
 
-<strong>In very ill, unstable, or severely comorbid older patients</strong> when surgery is unsafe, providing source control as a bridge or definitive care. (p1346)
+<strong>In very ill, unstable, or severely comorbid older patients</strong> when surgery is unsafe, providing source control as a bridge or definitive care. (p. 1346)
 
 </details>
 
 <details class="study-self-check" data-check-key="86s:12"><summary>How do pancreatic weight, composition, duct caliber, and bicarbonate secretion change with normal aging?</summary>
 
-<strong>Weight falls, fat/fibrosis rise, head-body duct widens, bicarbonate drops</strong> after the 7th and 4th decades; overt insufficiency stays rare. (p1348)
+<strong>Weight falls, fat/fibrosis rise, head-body duct widens, bicarbonate drops</strong> after the 7th and 4th decades; overt insufficiency stays rare. (p. 1348)
 
 </details>
 
 <details class="study-self-check" data-check-key="86s:13"><summary>Why is serum lipase especially valuable when acute pancreatitis presents late?</summary>
 
-<strong>Lipase is more sensitive and stays elevated longer</strong> than amylase; both typically reach ≥3× the upper limit of normal. (p1348)
+<strong>Lipase is more sensitive and stays elevated longer</strong> than amylase; both typically reach ≥3× the upper limit of normal. (p. 1348)
 
 </details>
 
 <details class="study-self-check" data-check-key="86s:14"><summary>What diagnosis warrants particular suspicion in otherwise unexplained acute pancreatitis in an older adult?</summary>
 
-<strong>Underlying pancreatic malignancy</strong>, especially without gallstones or heavy alcohol use; also check admission triglycerides before bowel rest and fluids lower them. (p1338, p1348)
+<strong>Underlying pancreatic malignancy</strong>, especially without gallstones or heavy alcohol use; also check admission triglycerides before bowel rest and fluids lower them. (pp. 1338, 1348)
 
 </details>
 
 <details class="study-self-check" data-check-key="86s:15"><summary>What treatment targets malabsorption in chronic pancreatitis, and do normal pancreatic enzymes exclude the diagnosis?</summary>
 
-<strong>Pancreatic enzyme replacement; normal enzymes do not exclude it</strong> because progressive parenchymal loss blunts amylase and lipase elevation. (p1349)
+<strong>Pancreatic enzyme replacement; normal enzymes do not exclude it</strong> because progressive parenchymal loss blunts amylase and lipase elevation. (p. 1349)
 
 </details>
 

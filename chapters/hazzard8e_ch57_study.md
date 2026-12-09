@@ -464,7 +464,7 @@ Cognitive test gain at 5 years (under 10%) | 10% | p. 876
 | FTLD rank, onset & AD overlap | 2nd under age 65 (onset late 50s–early 60s); up to 75% appear to meet probable AD criteria | [p. 873](?chapter=57#p873) |
 
 
-<p class="section-sources">Sources: <a href="?chapter=57#p853">Hazzard p. 853–856</a>, <a href="?chapter=57#p856">p. 856–862</a>, <a href="?chapter=57#p862">p. 862–877</a> · <a href="?chapter=61#p948">Ch. 61 p. 948</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=57#p853">Hazzard pp. 853–856</a>, <a href="?chapter=57#p856">pp. 856–862</a>, <a href="?chapter=57#p862">pp. 862–877</a> · <a href="?chapter=61#p948">Ch. 61, p. 948</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-8e48e83c0431ef1068a73da5,mcq-2a3ea14e94c9dbd28fcf1c08,mcq-d6cc2532e17ec18447c17651,mcq-10163f2b99f5abe875d7d917,mcq-2123175e42ed252688cfa361,mcq-2c222ff05e233d6a6fe09f61,mcq-fd46d1f8dfade18bbb3c4376,mcq-bdc90ebe3c1c31ceaf06284d,mcq-84574748534649bfe7575675,mcq-d916d6ad3dc4260447e9cfc6,mcq-6e959b7192d8e122edb0cdea,mcq-7b2b812163373e9d00543031,mcq-4f1b671f9d13f1ba7f55b9b9,mcq-de043ba5e122226b81f19afc">Asked 14x · 2026, 2025, 2024, 2023, 2020</a></p>
 
 ## Test yourself
@@ -499,91 +499,91 @@ Cognitive test gain at 5 years (under 10%) | 10% | p. 876
 
 <details class="study-self-check" data-check-key="57s:recall-1"><summary>In normal aging, which type of intelligence is relatively preserved and which declines?</summary>
 
-<strong>Crystallized (verbal) intelligence stays relatively intact; fluid (nonverbal) intelligence declines</strong>, largely reflecting slower information processing rather than lost knowledge. (<a href="?chapter=57#p853">p853</a>)
+<strong>Crystallized (verbal) intelligence stays relatively intact; fluid (nonverbal) intelligence declines</strong>, largely reflecting slower information processing rather than lost knowledge. (<a href="?chapter=57#p853">p. 853</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="57s:recall-2"><summary>Which aspect of attention holds up well with normal aging, and which may decline?</summary>
 
-<strong>Sustained and primary attention hold up; divided attention may decline</strong> once sensory and speed changes are controlled; marked impairment is abnormal. (<a href="?chapter=57#p854">p854</a>)
+<strong>Sustained and primary attention hold up; divided attention may decline</strong> once sensory and speed changes are controlled; marked impairment is abnormal. (<a href="?chapter=57#p854">p. 854</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="57s:recall-3"><summary>Which memory systems remain preserved in normal aging, and how does new learning change?</summary>
 
-<strong>Remote, sensory, procedural, and semantic memory hold; new acquisition slows</strong> with lower total recall, though 15–30-minute retention stays stable. (<a href="?chapter=57#p854">p854</a>)
+<strong>Remote, sensory, procedural, and semantic memory hold; new acquisition slows</strong> with lower total recall, though 15–30-minute retention stays stable. (<a href="?chapter=57#p854">p. 854</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="57s:recall-4"><summary>In normal aging, which verbal fluency type declines (semantic or phonemic), and which stays stable?</summary>
 
-<strong>Semantic (category) fluency declines while phonemic fluency generally stays stable</strong>; spontaneous word finding also declines because retrieval slows, improving with cues. (<a href="?chapter=57#p856">p856</a>)
+<strong>Semantic (category) fluency declines while phonemic fluency generally stays stable</strong>; spontaneous word finding also declines because retrieval slows, improving with cues. (<a href="?chapter=57#p856">p. 856</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="57s:recall-6"><summary>What proportion of patients show postoperative cognitive decline (POCD) after cardiac surgery at hospital discharge, and at 12 months?</summary>
 
-<strong>30%–70% at discharge and 15%–25% at 12 months</strong> show POCD, carrying higher long-term risk of Alzheimer, vascular, and mixed dementia. (<a href="?chapter=57#p859">p859</a>)
+<strong>30%–70% at discharge and 15%–25% at 12 months</strong> show POCD, carrying higher long-term risk of Alzheimer, vascular, and mixed dementia. (<a href="?chapter=57#p859">p. 859</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="57s:recall-5"><summary>Across the dementias compared in Chapter 57, which two consistently impair recognition memory, and which one also impairs remote memory?</summary>
 
-<strong>Alzheimer and Wernicke–Korsakoff impair recognition; only Wernicke–Korsakoff impairs remote memory</strong> consistently, distinguishing them from dementias with preserved recognition. (<a href="?chapter=57#p863">p863</a>)
+<strong>Alzheimer and Wernicke–Korsakoff impair recognition; only Wernicke–Korsakoff impairs remote memory</strong> consistently, distinguishing them from dementias with preserved recognition. (<a href="?chapter=57#p863">p. 863</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="57s:recall-8"><summary>What fraction of patients diagnosed with MCI progress to Alzheimer disease, over what time frame, and what fraction may revert to normal?</summary>
 
-<strong>80% progress in 5–8 years while 15%–40% revert to normal</strong>; MCI converts at 10%–15% yearly versus 1%–2% in the general population. (<a href="?chapter=57#p869">p869</a>)
+<strong>80% progress in 5–8 years while 15%–40% revert to normal</strong>; MCI converts at 10%–15% yearly versus 1%–2% in the general population. (<a href="?chapter=57#p869">p. 869</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="57s:recall-7"><summary>How does the 1-year rule separate Parkinson disease dementia from dementia with Lewy bodies, and what defines probable DLB?</summary>
 
-<strong>PDD: &gt;1 year after parkinsonism; DLB: before/&le;1 year</strong>; probable DLB needs dementia plus &ge;2 core features or 1 plus &ge;1 biomarker, never biomarkers alone. (<a href="?chapter=57#p870">p870</a>)
+<strong>PDD: &gt;1 year after parkinsonism; DLB: before/&le;1 year</strong>; probable DLB needs dementia plus &ge;2 core features or 1 plus &ge;1 biomarker, never biomarkers alone. (<a href="?chapter=57#p870">p. 870</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="57s:recall-9"><summary>How do behavioral variant FTD and the three primary progressive aphasia variants differ in early clinical profile and typical underlying pathology?</summary>
 
-<strong>bvFTD (50%–60%; tau/TDP-43) impairs behavior/executive function</strong>, sparing early memory; PPA splits into PNFA (tau; agrammatic), semantic (TDP-43; lost meaning), logopenic (Alzheimer; poor sentence repetition). (<a href="?chapter=57#p873">p873</a>)
+<strong>bvFTD (50%–60%; tau/TDP-43) impairs behavior/executive function</strong>, sparing early memory; PPA splits into PNFA (tau; agrammatic), semantic (TDP-43; lost meaning), logopenic (Alzheimer; poor sentence repetition). (<a href="?chapter=57#p873">p. 873</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="57s:recall-16"><summary>Which features separate corticobasal syndrome from Alzheimer disease early on?</summary>
 
-<strong>Progressive asymmetric motor signs, alien limb, and unilateral ideomotor apraxia</strong> separate early CBS, where memory is typically preserved early unlike Alzheimer disease. (<a href="?chapter=57#p874">p874</a>)
+<strong>Progressive asymmetric motor signs, alien limb, and unilateral ideomotor apraxia</strong> separate early CBS, where memory is typically preserved early unlike Alzheimer disease. (<a href="?chapter=57#p874">p. 874</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="57s:recall-17"><summary>Which primary progressive aphasia variant preserves single-word repetition while sentence repetition fails, and why?</summary>
 
-<strong>Logopenic aphasia (LPA)</strong>, because a short-term working memory deficit impairs multiword sentence repetition while single-word repetition demands minimal working memory. (<a href="?chapter=57#p874">p874</a>)
+<strong>Logopenic aphasia (LPA)</strong>, because a short-term working memory deficit impairs multiword sentence repetition while single-word repetition demands minimal working memory. (<a href="?chapter=57#p874">p. 874</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="57s:recall-10"><summary>What distinguishes mixed vascular/Alzheimer dementia, LATE, and syphilitic dementia in prevalence, presentation, and treatment response?</summary>
 
-<strong>Mixed (20%–40%) resembles vascular dementia; LATE (&gt;20%–50%, 80+) mimics Alzheimer</strong>; syphilitic (5–25 years) causes psychosis, ataxia, strokes with limited IV penicillin response. (<a href="?chapter=57#p872">p872</a>)
+<strong>Mixed (20%–40%) resembles vascular dementia; LATE (&gt;20%–50%, 80+) mimics Alzheimer</strong>; syphilitic (5–25 years) causes psychosis, ataxia, strokes with limited IV penicillin response. (<a href="?chapter=57#p872">p. 872</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="57s:recall-18"><summary>As prion disease progresses, which neurologic signs may appear, and what supports the diagnosis?</summary>
 
-<strong>Hyperreflexia, incoordination, abnormal saccades, and incontinence</strong> emerge; EEG, MRI hyperintensities, less-specific CSF 14-3-3, and CSF RT-QuIC (90%–95% sensitivity, 98%–99% specificity) support diagnosis. (<a href="?chapter=57#p876">p876</a>)
+<strong>Hyperreflexia, incoordination, abnormal saccades, and incontinence</strong> emerge; EEG, MRI hyperintensities, less-specific CSF 14-3-3, and CSF RT-QuIC (90%–95% sensitivity, 98%–99% specificity) support diagnosis. (<a href="?chapter=57#p876">p. 876</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="57s:recall-14"><summary>What percentage of dementia cases does normal pressure hydrocephalus make up, and what are its shunt outcomes at 6 months versus 5 years?</summary>
 
-<strong>~6% of dementia; 6-month gait/memory improve in 83%/46%</strong>, falling at 5 years (survivors) to 39% gait and &lt;10% cognitive improvement. (<a href="?chapter=57#p876">p876</a>)
+<strong>~6% of dementia; 6-month gait/memory improve in 83%/46%</strong>, falling at 5 years (survivors) to 39% gait and &lt;10% cognitive improvement. (<a href="?chapter=57#p876">p. 876</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="57s:recall-15"><summary>In patients with HIV receiving combination antiretroviral therapy, how common is HIV-associated dementia versus milder cognitive deficits, and which domains are most affected?</summary>
 
-<strong>On cART, dementia is 2%–3% versus 50%–60% milder deficits</strong>, impairing processing/motor speed, attention, executive function, learning, prospective memory; early language/visuospatial stay intact. (<a href="?chapter=57#p866">p866</a>)
+<strong>On cART, dementia is 2%–3% versus 50%–60% milder deficits</strong>, impairing processing/motor speed, attention, executive function, learning, prospective memory; early language/visuospatial stay intact. (<a href="?chapter=57#p866">p. 866</a>)
 
 </details>
 

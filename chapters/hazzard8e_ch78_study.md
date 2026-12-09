@@ -304,7 +304,7 @@ Minimally invasive office ablation (sclerotherapy, chemical sealing, or thermal 
 | 80% (>70%–80%) | Asymptomatic ICA stenosis for CEA in fit patients | 2021 |
 | **≤0.90** | Abnormal resting ABI (0.91–0.99 borderline; 1.00–1.40 normal) | — |
 | >1.40 / ≤0.70 | Noncompressible ABI (>1.40); check TBI (abnormal ≤0.70) | — |
-| 150–300 m | Fixed walking distance triggering vascular claudication | — |
+| ≈ 150–300 m (calculated) | Fixed walking distance triggering vascular claudication | — |
 | 15 min–hours | Neurogenic claudication relief time (improves leaning forward) | — |
 | ≤14 days | Target CEA timing for symptomatic ≥70% ICA stenosis | — |
 | >5 yr | Minimum life expectancy needed for carotid revascularization | — |
@@ -341,13 +341,13 @@ Minimally invasive office ablation (sclerotherapy, chemical sealing, or thermal 
 
 <details class="study-self-check" data-check-key="78s:recall-1"><summary>How does neurogenic claudication from spinal stenosis differ from vascular claudication?</summary>
 
-<strong>Neurogenic claudication varies in distance and eases sitting or leaning forward</strong> (relieves stenosis; 15 min–hours); fixed vascular (150–300 m) resolves standing ≤10 min. (<a href="?chapter=78#p1210">p1210</a>)
+<strong>Neurogenic claudication varies in distance and eases sitting or leaning forward</strong> (relieves stenosis; 15 min–hours); fixed vascular (150–300 m) resolves standing ≤10 min. (<a href="?chapter=78#p1210">p. 1210</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="78s:recall-2"><summary>What are the resting ABI categories, what do you measure if ABI exceeds 1.40, and what is the major contraindication to cilostazol?</summary>
 
-<strong>ABI ≤0.90 abnormal, 0.91–0.99 borderline, 1.00–1.40 normal, >1.40 noncompressible (toe-brachial index ≤0.70); cilostazol is contraindicated in any heart failure</strong> (PDE-III inhibitor; ≤50% walking gain). (<a href="?chapter=78#p1210">p1210</a>)
+<strong>ABI ≤0.90 abnormal, 0.91–0.99 borderline, 1.00–1.40 normal, >1.40 noncompressible (toe-brachial index ≤0.70); cilostazol is contraindicated in any heart failure</strong> (PDE-III inhibitor; ≤50% walking gain). (<a href="?chapter=78#p1210">p. 1210</a>)
 
 </details>
 
@@ -357,13 +357,13 @@ Minimally invasive office ablation (sclerotherapy, chemical sealing, or thermal 
 
 <details class="study-self-check" data-check-key="78s:recall-3"><summary>What are the accepted 30-day stroke-and-death limits for carotid revascularization, and how do CEA and transfemoral CAS complications differ in octogenarians?</summary>
 
-<strong>30-day limits: <3% (ESVS ≤3%) asymptomatic, <6% symptomatic; CEA preferred >80 y (ESVS ≥70)</strong> because transfemoral CAS carries more stroke, CEA more MI/cranial nerve injury. (<a href="?chapter=78#p1214">p1214</a>)
+<strong>30-day limits: <3% (ESVS ≤3%) asymptomatic, <6% symptomatic; CEA preferred >80 y (ESVS ≥70)</strong> because transfemoral CAS carries more stroke, CEA more MI/cranial nerve injury. (<a href="?chapter=78#p1214">p. 1214</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="78s:recall-4"><summary>What are the surveillance intervals and elective repair thresholds for an asymptomatic AAA, and what overrides routine surveillance?</summary>
 
-<strong>Surveil 3.0–3.9 cm q3y, 4.0–4.9/4.0–4.4 q12mo, 5.0–5.4/≥4.5 q6mo (men/women, ACC/AHA); repair ≥5.5/≥5.0 or ≥0.5 cm/6mo</strong>; symptoms require prompt imaging (rupture risk). (<a href="?chapter=78#p1215">p1215</a>)
+<strong>Surveil 3.0–3.9 cm q3y, 4.0–4.9/4.0–4.4 q12mo, 5.0–5.4/≥4.5 q6mo (men/women, ACC/AHA); repair ≥5.5/≥5.0 or ≥0.5 cm/6mo</strong>; symptoms require prompt imaging (rupture risk). (<a href="?chapter=78#p1215">p. 1215</a>)
 
 </details>
 
@@ -371,7 +371,7 @@ Minimally invasive office ablation (sclerotherapy, chemical sealing, or thermal 
 
 <details class="study-self-check" data-check-key="78s:recall-5"><summary>What reflux duration is significant on venous duplex, and how should a venous stasis ulcer with superficial reflux be treated?</summary>
 
-<strong>Reflux ≥0.5 s is significant; confirm arterial perfusion, apply 30–40 mm Hg compression, elevation, and early endovenous ablation</strong>, speeding healing and extending ulcer-free time. (<a href="?chapter=78#p1217">p1217</a>)
+<strong>Reflux ≥0.5 s is significant; confirm arterial perfusion, apply 30–40 mm Hg compression, elevation, and early endovenous ablation</strong>, speeding healing and extending ulcer-free time. (<a href="?chapter=78#p1217">p. 1217</a>)
 
 </details>
 
@@ -379,61 +379,61 @@ Minimally invasive office ablation (sclerotherapy, chemical sealing, or thermal 
 
 <details class="study-self-check" data-check-key="78s:recall-6"><summary>What are the 5-year limb outcomes versus cardiovascular outcomes of intermittent claudication?</summary>
 
-<strong>>55 y 5-year limb outlook is benign (73% stable, 16% worse, 7% bypass, 4% major amputation)</strong> versus 20% nonfatal MI/stroke, 20%–30% mortality (atherosclerosis). (<a href="?chapter=78#p1211">p1211</a>)
+<strong>>55 y 5-year limb outlook is benign (73% stable, 16% worse, 7% bypass, 4% major amputation)</strong> versus 20% nonfatal MI/stroke, 20%–30% mortality (atherosclerosis). (<a href="?chapter=78#p1211">p. 1211</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="78s:recall-7"><summary>What determines acute foot viability in severe limb ischemia, rather than palpable pulses?</summary>
 
-<strong>Neuromotor function (toe and foot sensation and movement)</strong> determines acute viability and urgency, since deficits reflect threatened irreversible ischemic tissue loss. (<a href="?chapter=78#p1210">p1210</a>)
+<strong>Neuromotor function (toe and foot sensation and movement)</strong> determines acute viability and urgency, since deficits reflect threatened irreversible ischemic tissue loss. (<a href="?chapter=78#p1210">p. 1210</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="78s:recall-8"><summary>How is supervised exercise therapy structured for intermittent claudication, and how much does it increase walking distance?</summary>
 
-<strong>Walk beyond pain onset in repeated bouts 30 min 3×/week (guidelines: 30–45 min, 12 weeks), raising walking distance 50%–200%</strong> via collateral/metabolic adaptation. (<a href="?chapter=78#p1211">p1211</a>)
+<strong>Walk beyond pain onset in repeated bouts 30 min 3×/week (guidelines: 30–45 min, 12 weeks), raising walking distance 50%–200%</strong> via collateral/metabolic adaptation. (<a href="?chapter=78#p1211">p. 1211</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="78s:recall-9"><summary>How do stent patency and surgical bypass patency compare by anatomic segment in PAD?</summary>
 
-<strong>Short focal stenting (2-year) nears 80% iliac, 70% SFA; 5-year open bypass is 90% aortobifemoral, 70%–80% femoropopliteal, 60%–70% femorotibial</strong> (higher proximal flow). (<a href="?chapter=78#p1212">p1212</a>)
+<strong>Short focal stenting (2-year) nears 80% iliac, 70% SFA; 5-year open bypass is 90% aortobifemoral, 70%–80% femoropopliteal, 60%–70% femorotibial</strong> (higher proximal flow). (<a href="?chapter=78#p1212">p. 1212</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="78s:recall-10"><summary>What stenosis thresholds define symptomatic carotid revascularization, and what is the ideal timing after a nondisabling event?</summary>
 
-<strong>Revascularize (usually CEA) 70%–99% (>5-yr expectancy, experienced center), individualize 50%–69% (excellent outcomes), medical <50%; preferably ≤14 days (ESVS 2023)</strong> given peak early recurrence. (<a href="?chapter=78#p1213">pp1213–1214</a>)
+<strong>Revascularize (usually CEA) 70%–99% (>5-yr expectancy, experienced center), individualize 50%–69% (excellent outcomes), medical <50%; preferably ≤14 days (ESVS 2023)</strong> given peak early recurrence. (<a href="?chapter=78#p1213">pp. 1213–1214</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="78s:recall-11"><summary>What proportion of AAAs are infrarenal, what is the strongest risk factor, and how sensitive is abdominal palpation?</summary>
 
-<strong>~95% are infrarenal, >95% have smoking history, and palpation detects 76% (>5 cm) vs 29% (3.0–3.9 cm)</strong>; physical exam misses most small AAAs. (<a href="?chapter=78#p1214">pp1214–1215</a>)
+<strong>~95% are infrarenal, >95% have smoking history, and palpation detects 76% (>5 cm) vs 29% (3.0–3.9 cm)</strong>; physical exam misses most small AAAs. (<a href="?chapter=78#p1214">pp. 1214–1215</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="78s:recall-12"><summary>How does annual AAA rupture risk escalate from &lt;4 cm to ≥7 cm?</summary>
 
-<strong>Annual rupture risk: <4 cm 0%–0.5%, 4.0–4.9 cm 0.5%–1.5%, 5.0–5.9 cm 1%–11%, 6.0–6.9 cm 11%–22%, ≥7.0 cm 30%/yr</strong> as wall tension escalates exponentially. (<a href="?chapter=78#p1215">p1215</a>)
+<strong>Annual rupture risk: <4 cm 0%–0.5%, 4.0–4.9 cm 0.5%–1.5%, 5.0–5.9 cm 1%–11%, 6.0–6.9 cm 11%–22%, ≥7.0 cm 30%/yr</strong> as wall tension escalates exponentially. (<a href="?chapter=78#p1215">p. 1215</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="78s:recall-13"><summary>How do elective versus ruptured AAA operative mortality and EVAR versus open repair compare?</summary>
 
-<strong>Elective mortality ~1%–2% vs 45%–50% ruptured; EVAR (>90% suitable) cuts 30-day mortality, gains 6–8-wk recovery</strong> (similar long-term survival/QoL); surveil endoleaks (1-mo CT, annual DUS). (<a href="?chapter=78#p1215">p1215</a>)
+<strong>Elective mortality ~1%–2% vs 45%–50% ruptured; EVAR (>90% suitable) cuts 30-day mortality, gains 6–8-wk recovery</strong> (similar long-term survival/QoL); surveil endoleaks (1-mo CT, annual DUS). (<a href="?chapter=78#p1215">p. 1215</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="78s:recall-14"><summary>What is the most common site of superficial venous reflux, and when is CT venography indicated?</summary>
 
-<strong>The saphenofemoral junction is most common; obtain CT venography for suspected proximal obstruction</strong> (May–Thurner syndrome or, more often in older adults, extrinsic tumor compression). (<a href="?chapter=78#p1216">p1216</a>)
+<strong>The saphenofemoral junction is most common; obtain CT venography for suspected proximal obstruction</strong> (May–Thurner syndrome or, more often in older adults, extrinsic tumor compression). (<a href="?chapter=78#p1216">p. 1216</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="78s:recall-15"><summary>What graduated compression pressures are prescribed for varicose veins versus venous ulcers, and what must be verified first?</summary>
 
-<strong>20–30 mm Hg for varicose veins, 30–40 mm Hg for active ulcers (~90% heal); verify arterial perfusion (pulses/ABI) first</strong> to prevent ischemia. (<a href="?chapter=78#p1217">p1217</a>)
+<strong>20–30 mm Hg for varicose veins, 30–40 mm Hg for active ulcers (~90% heal); verify arterial perfusion (pulses/ABI) first</strong> to prevent ischemia. (<a href="?chapter=78#p1217">p. 1217</a>)
 
 </details>
 

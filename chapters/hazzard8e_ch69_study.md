@@ -293,13 +293,13 @@ Clear goals guide both starting and stopping burdensome care. At follow-up, ask 
 | **≤88%** (≤89% cor pulmonale) | Resting SpO2 cutoff for long-term O2 in COPD | — |
 | ≥2 | Chronic conditions defining multimorbidity | — |
 | Grades 1–5 (mMRC 0–4) | Medical Research Council dyspnea scale range | — |
-| 1.6 km / 91 m | MRC grade 3 / grade 4 stopping distance | — |
+| ≈ 1.6 km / ≈ 91 m (calculated) | MRC grade 3 / grade 4 stopping distance | — |
 | 0–10 (9 symptoms) | Edmonton Symptom Assessment Scale (ESAS) | — |
 | 9 items (past 24 h) | Brief Fatigue Inventory severity and interference | — |
 | 10 symptoms | Brief Symptom Inventory scope | — |
 | 32 symptoms | Memorial Symptom Assessment Scale (MSAS) scope | — |
 
-<p class="section-sources">Sources: <a href="?chapter=69#p1071">Hazzard p. 1071–1075</a>; <a href="?chapter=81#p1261">Hazzard p. 1261–1264</a></p>
+<p class="section-sources">Sources: <a href="?chapter=69#p1071">Hazzard pp. 1071–1075</a>; <a href="?chapter=81#p1261">Hazzard pp. 1261–1264</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5e5cd34f012ab932c14a4736,mcq-04041334b8bb59711f917744,mcq-d0c122ff80001a3a8a9c3490,mcq-07d5f0df11465a7265260599,mcq-436c68e83cfd3b4ab7732abc">Asked 5x · 2024, 2022, 2021</a></p>
 
 ## Test yourself
@@ -316,91 +316,91 @@ Clear goals guide both starting and stopping burdensome care. At follow-up, ask 
 
 <details class="study-self-check" data-check-key="69s:1"><summary>What is the difference between fatigue and fatigability?</summary>
 
-<strong>Fatigue is the symptom; fatigability relates it to defined activity</strong>, such as a 5-minute treadmill test, quantifying exertional intolerance. (<a href="?chapter=69#p1072">p1072–1073</a>)
+<strong>Fatigue is the symptom; fatigability relates it to defined activity</strong>, such as a 5-minute treadmill test, quantifying exertional intolerance. (<a href="?chapter=69#p1072">pp. 1072–1073</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="69s:2"><summary>What should a fatigue history establish before testing?</summary>
 
-<strong>Onset, pattern, triggers, relievers, life impact, sleep, mood, and medications</strong>, because clinical context narrows reversible causes before testing. (<a href="?chapter=69#p1073">p1073</a>)
+<strong>Onset, pattern, triggers, relievers, life impact, sleep, mood, and medications</strong>, because clinical context narrows reversible causes before testing. (<a href="?chapter=69#p1073">p. 1073</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="69s:3"><summary>What important acute causes can present as new fatigue?</summary>
 
-<strong>Myocardial infarction or heart failure</strong> can present this way, so evaluate promptly before history guides anemia and infection testing. (<a href="?chapter=69#p1073">p1073</a>)
+<strong>Myocardial infarction or heart failure</strong> can present this way, so evaluate promptly before history guides anemia and infection testing. (<a href="?chapter=69#p1073">p. 1073</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="69s:4"><summary>What limits enthusiasm for psychostimulants in fatigue?</summary>
 
-<strong>Inconsistent trial results and methylphenidate side effects</strong> limit use, as raised blood pressure and tachycardia endanger older adults with cardiovascular disease or arrhythmias. (<a href="?chapter=69#p1073">p1073</a>)
+<strong>Inconsistent trial results and methylphenidate side effects</strong> limit use, as raised blood pressure and tachycardia endanger older adults with cardiovascular disease or arrhythmias. (<a href="?chapter=69#p1073">p. 1073</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="69s:5"><summary>Whose report best measures breathlessness when it is available?</summary>
 
-<strong>The patient's self-report</strong> is best, because oxygen saturation, carbon dioxide, and respiratory rate often correlate poorly with perceived breathlessness. (<a href="?chapter=69#p1073">p1073</a>)
+<strong>The patient's self-report</strong> is best, because oxygen saturation, carbon dioxide, and respiratory rate often correlate poorly with perceived breathlessness. (<a href="?chapter=69#p1073">p. 1073</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="69s:6"><summary>How can an activity-based breathlessness scale improve assessment?</summary>
 
-<strong>It ties breathlessness to concrete tasks</strong>, like walking up a slight hill or undressing, which shows its functional impact. (<a href="?chapter=69#p1074">p1074</a>)
+<strong>It ties breathlessness to concrete tasks</strong>, like walking up a slight hill or undressing, which shows its functional impact. (<a href="?chapter=69#p1074">p. 1074</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="69s:7"><summary>What three broad mechanisms can cause breathlessness?</summary>
 
-<strong>Increased effort from obstruction/restriction, respiratory muscle weakness, and V/Q mismatch</strong> cause dyspnea by overloading mechanics or impairing gas exchange. (<a href="?chapter=69#p1073">p1073</a>)
+<strong>Increased effort from obstruction/restriction, respiratory muscle weakness, and V/Q mismatch</strong> cause dyspnea by overloading mechanics or impairing gas exchange. (<a href="?chapter=69#p1073">p. 1073</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="69s:8"><summary>What can relieve dyspnea without adding a medication?</summary>
 
-<strong>Directed airflow, pursed-lip breathing, positioning, relaxation, and energy conservation</strong> reduce breathlessness perception and ventilatory demand without drug side effects. (<a href="?chapter=69#p1074">p1074</a>)
+<strong>Directed airflow, pursed-lip breathing, positioning, relaxation, and energy conservation</strong> reduce breathlessness perception and ventilatory demand without drug side effects. (<a href="?chapter=69#p1074">p. 1074</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="69s:9"><summary>In which group did nasal oxygen give no more symptom relief than nasal air?</summary>
 
-<strong>Patients without hypoxia</strong> derived no greater dyspnea relief from nasal oxygen than air, contrasting with proven long-term oxygen benefit in hypoxic COPD. (<a href="?chapter=69#p1074">p1074</a>)
+<strong>Patients without hypoxia</strong> derived no greater dyspnea relief from nasal oxygen than air, contrasting with proven long-term oxygen benefit in hypoxic COPD. (<a href="?chapter=69#p1074">p. 1074</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="69s:10"><summary>What limits noninvasive ventilation as a comfort treatment?</summary>
 
-<strong>Mask-induced anxiety and intolerance</strong> often limit comfort use, so reassess symptom relief, burden, cooperation, and patient goals rather than diagnosis alone. (<a href="?chapter=69#p1074">p1074–1075</a>)
+<strong>Mask-induced anxiety and intolerance</strong> often limit comfort use, so reassess symptom relief, burden, cooperation, and patient goals rather than diagnosis alone. (<a href="?chapter=69#p1074">pp. 1074–1075</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="69s:11"><summary>What does refractory dyspnea mean in this discussion?</summary>
 
-<strong>Breathlessness persisting at rest or minimal exertion</strong> despite optimal treatment of the underlying chronic disease, requiring targeted symptom-directed therapy. (<a href="?chapter=69#p1074">p1074</a>)
+<strong>Breathlessness persisting at rest or minimal exertion</strong> despite optimal treatment of the underlying chronic disease, requiring targeted symptom-directed therapy. (<a href="?chapter=69#p1074">p. 1074</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="69s:12"><summary>How strong is the evidence for opioids in refractory dyspnea?</summary>
 
-<strong>Evidence is inconsistent across underpowered studies</strong>, though some show benefit, making individual monitoring for relief and adverse effects essential. (<a href="?chapter=69#p1074">p1074</a>)
+<strong>Evidence is inconsistent across underpowered studies</strong>, though some show benefit, making individual monitoring for relief and adverse effects essential. (<a href="?chapter=69#p1074">p. 1074</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="69s:13"><summary>Which findings suggest morphine metabolite accumulation in renal impairment?</summary>
 
-<strong>Myoclonus, hyperalgesia, or allodynia</strong> signal neurotoxicity because morphine-3-glucuronide accumulates when renal clearance is impaired. (<a href="?chapter=69#p1074">p1074</a>)
+<strong>Myoclonus, hyperalgesia, or allodynia</strong> signal neurotoxicity because morphine-3-glucuronide accumulates when renal clearance is impaired. (<a href="?chapter=69#p1074">p. 1074</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="69s:14"><summary>Why revisit an opioid trial that has reduced breathlessness?</summary>
 
-<strong>Confusion or reduced alertness may outweigh relief</strong> for patients valuing conversation, and opioid use also requires constipation prophylaxis. (<a href="?chapter=69#p1074">p1074–1075</a>)
+<strong>Confusion or reduced alertness may outweigh relief</strong> for patients valuing conversation, and opioid use also requires constipation prophylaxis. (<a href="?chapter=69#p1074">pp. 1074–1075</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="69s:15"><summary>What can change an end-of-life decision after treatment begins?</summary>
 
-<strong>Patients often revise priorities after experiencing benefits or burdens</strong>, requiring ongoing reassessment to align care with what matters most now. (<a href="?chapter=69#p1075">p1075</a>)
+<strong>Patients often revise priorities after experiencing benefits or burdens</strong>, requiring ongoing reassessment to align care with what matters most now. (<a href="?chapter=69#p1075">p. 1075</a>)
 
 </details>
 
