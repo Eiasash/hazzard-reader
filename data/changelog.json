@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v576",
+      "date": "2026-12-09",
+      "changes": [
+        "Audited all 159 review-pool explanations against cited Hazzard 8e, Harrison 22e, guideline, and Israeli law pages, softening unsupported absolutes (starting with Dec 2021 Q82) and correcting 5 number/threshold wording slips across 73 items."
+      ]
+    },
+    {
       "version": "v575",
       "date": "2026-12-09",
       "changes": [
