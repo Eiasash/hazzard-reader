@@ -56,6 +56,15 @@ NO_VERSION = """() => {
     const style = document.createElement('style');
     style.textContent = '#settingsVersion{display:none!important}';
     document.head.append(style);
+    const homeRelease = document.getElementById('whatsNewButton');
+    if (homeRelease) {
+        const stripVersion = () => {
+            const text = homeRelease.textContent.replace(/\\s*·\\s*v\\d+$/, '');
+            if (text !== homeRelease.textContent) homeRelease.textContent = text;
+        };
+        stripVersion();
+        new MutationObserver(stripVersion).observe(homeRelease, {childList: true, subtree: true});
+    }
     const line = document.getElementById('appearanceSummary');
     if (!line) return;
     const strip = () => { const text = line.textContent.replace(/^v\\d+ \\u00b7 /, ''); if (text !== line.textContent) line.textContent = text; };
@@ -70,27 +79,24 @@ def steps(page, url):
         page.evaluate(NO_VERSION)
         settle(page, ms)
 
-    go('?tab=settings')
-    more = page.locator('#settingsMore')
-    if not more.evaluate('el => el.open'):
-        more.locator(':scope > summary').click()
-    page.locator('#settingsGuide').evaluate("el => el.scrollIntoView({block:'center', behavior:'instant'})")
-    settle(page, 350)
-    page.locator('#settingsGuide').click(trial=True)
-    guide = box(page, '#settingsGuide')
+    go('?home=1')
+    guide_link = '#desk a[href="guide.html"]'
+    page.locator(guide_link).scroll_into_view_if_needed()
+    guide = box(page, guide_link)
     top = max(0, int(guide[1]) - 12)
     yield ('Keep the reader handy',
-           'In Chrome, open the browser menu and choose Add to Home screen. To reopen this guide, choose More in Settings, then Reader guide.',
+           'In Chrome, open the browser menu and choose Add to Home screen. You can reopen this guide from How to use this site on Home.',
            (top, min(int(guide[3] + 70), HEIGHT - top)), [guide], [])
 
     go('?home=1')
+    today = box(page, '#homeStartToday')
     yield ('Today',
            'Tap Today on Home to see your daily review and new questions, then continue with the flashcards and memory hook for the day.',
-           440, [box(page, '#homeStartToday')], [])
+           min(HEIGHT, max(360, int(today[1] + today[3] + 24))), [today], [])
 
     go('?chapter=50s', 1500)
     yield ('Read a chapter',
-           'In Chapters, tap Read beside a title. Summary opens the short review. Choose Full summary for more detail, Book for the text or Questions to practise.',
+           'Tap a chapter row to open its short summary. Choose Full summary for more detail, Book for the text or Questions to practise.',
            440, [box(page, '#chapterHeader .chapter-switch')], [])
 
     go('?chapter=50', 1500)
@@ -151,15 +157,12 @@ def steps(page, url):
            500, [box(page, first_numbers)], [])
 
     go('?practice=1', 1200)
-    exam_group = page.locator('#practiceExamGroup')
-    if not exam_group.evaluate('el => el.open'):
-        exam_group.locator(':scope > summary').click()
-    create_test = box(page, '#practiceExamGroup [data-mock=builder]')
-    past_exam = box(page, '#practiceExamGroup [href*="simulation=1"]')
+    create_test = box(page, '[data-pane="practice"] a[href*="chapter=mock"][href*="n="]')
+    past_exam = box(page, '[data-pane="practice"] a[href*="simulation=1"]')
     top = max(0, int(min(create_test[1], past_exam[1])) - 200)
     bottom = min(HEIGHT, int(max(create_test[1]+create_test[3], past_exam[1]+past_exam[3])) + 30)
     yield ('Create a test or sit a past exam',
-           'In Practice, open Exam practice. Choose Create a test to select topics, length and mode. Choose Past exams for a complete official paper.',
+           'In Practice, choose Create a test to select topics, length and mode. Choose Past exams for a complete official paper.',
            (top, bottom - top), [create_test, past_exam], [])
 
     go('?chapter=drugs', 1500)
@@ -171,7 +174,7 @@ def steps(page, url):
 
     go('?tab=settings', 1200)
     yield ('Adjust the display',
-           'In Settings, choose your text size and colour theme. Tap Update when a new version is ready.',
+           'In Settings, choose your text size, font and colour theme. Tap Update when a new version is ready.',
            300, [box(page, '#sizeChoices'), box(page, '#themeChoices')], [])
 
     go('?tab=settings&panel=backup', 1200)

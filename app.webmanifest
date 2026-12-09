@@ -4,8 +4,8 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "theme_color": "#205b4b",
-  "background_color": "#f8f5ed",
+  "theme_color": "#f7f6f1",
+  "background_color": "#f7f6f1",
   "icons": [
     {
       "src": "icons/hazzard-192.png",

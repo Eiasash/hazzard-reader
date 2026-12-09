@@ -174,13 +174,14 @@ window.HazzardReview = (() => {
     const rawPos=allDone?ids.length:(validHist&&stored&&validHist.ids.length===stored.ids.length?Math.max(stored.position,validHist.position):saved.position);
     const position=Number.isInteger(rawPos)?Math.max(0,Math.min(rawPos,ids.length)):0;
     const completedNonDue=Object.keys(answers).filter(id=>answers[id]?.checked&&!remaining.has(id)).length;
-    return {scope,day:today,ids,totalDue:dueIds.length+completedNonDue,position,answers};
+    return {scope,day:today,ids,totalDue:dueIds.length+completedNonDue,position,answers,...(saved.extra===true?{extra:true}:{})};
   }
   function rememberToday(batch){
     const {day:batchDay,ids:rawIds,position:rawPos,scope,answers:rawAnswers}=batch;
     const ids=[...new Set((rawIds||[]).map(HazzardMCQ.currentId))].filter(idOK).slice(0,50);
     const position=Math.max(0,Math.min(Number.isInteger(rawPos)?rawPos:0,ids.length));
-    try{history.replaceState({...history.state,hazzardDueQueue:{day:batchDay,ids,position,scope:scope||'today'}},'');}catch{}
+    const extra=batch.extra===true?{extra:true}:{};
+    try{history.replaceState({...history.state,hazzardDueQueue:{day:batchDay,ids,position,scope:scope||'today',...extra}},'');}catch{}
     if(!ids.length)return;
     try{
       const v=read();
@@ -207,7 +208,7 @@ window.HazzardReview = (() => {
       for(const [qid,ans] of Object.entries(incomingAns)){
         if(!mergedAns[qid]||(ans?.at??0)>=(mergedAns[qid]?.at??0))mergedAns[qid]=ans;
       }
-      const persisted={day:batchDay,ids,position,answers:mergedAns};
+      const persisted={day:batchDay,ids,position,answers:mergedAns,...extra};
       if(!v.batch||JSON.stringify(v.batch)!==JSON.stringify(persisted)){
         v.batch=persisted;
         v.batchAt=Math.max(Date.now(),(v.batchAt||0)+1);

@@ -137,7 +137,7 @@ window.HazzardSimulation = (() => {
     const listen=(el,type,handler,options={})=>el.addEventListener(type,handler,{...options,signal:lifetime.signal});
 
     const host=document.createElement('section');host.id='mcqViewport';host.hidden=true;host.setAttribute('aria-label','Past exams');viewport.append(host);
-    let all=[],loaded=false,busy=false,error='',setup=false,reviewing=!!history.state?.hazzardSimulationSearch,gridOpen=false,gridFilter='all',confirmSubmit=false,exitAttempt=null,selectedSitting='',duration='240',custom='240',examRefs=null,tocChapters=[];
+    let all=[],loaded=false,busy=false,error='',setup=false,reviewing=!!history.state?.hazzardSimulationSearch,gridOpen=false,gridFilter='all',confirmSubmit=false,exitAttempt=null,selectedSitting='',duration='240',custom='240',examRefs=null,loadingRefs=false,tocChapters=[];
     const place=HazzardMCQ.readPracticePlace();let restoringPlace=true;
     function remember(){if(!loaded||!controller.active||viewport.hidden||restoringPlace)return;const session=read().session;HazzardMCQ.rememberPractice('simulation',{id:session?.ids[session.position]||null,scroll:host.scrollTop,sessionId:session?.id||null,setup,reviewing,gridOpen});}
     listen(host,'scroll',remember,{passive:true});
@@ -145,9 +145,10 @@ window.HazzardSimulation = (() => {
     listen(window,'pagehide',remember);listen(document,'visibilitychange',()=>{if(document.hidden)remember();});
     const controller={active:false,dispose(){this.active=false;lifetime.abort();search.dispose();clearInterval(clock);host.remove();},search(){search.open();},get hasUnsaved(){try{return read().session?.status==='submitting';}catch{return true;}},save(){check();},remember,sync(){if(loaded)render();},show(){controller.active=true;host.hidden=false;readerScroll.style.visibility='hidden';readerScroll.inert=true;onShow();if(!loaded)return load();else render();}};
     function ensureRefs(){
-      if(examRefs||!window.HazzardEvidence?.references)return;
+      if(examRefs||loadingRefs||!window.HazzardEvidence?.references)return;
+      loadingRefs=true;
       const tocReq=window.HazzardHomeSummary&&window.HazzardStudyHome?.reviewContext?HazzardStudyHome.reviewContext().then(ctx=>ctx?.toc?.chapters||[]).catch(()=>[]):fetch('data/mcq/hazzard8e-toc.json').then(r=>r.ok?r.json():{chapters:[]}).then(t=>t.chapters||[]).catch(()=>[]);
-      Promise.all([HazzardEvidence.references(),tocReq]).then(([data,chapters])=>{examRefs=data;tocChapters=chapters;if(loaded&&!busy&&reviewing){const y=host.scrollTop;render();host.scrollTop=y;}}).catch(()=>{});
+      Promise.all([HazzardEvidence.references(),tocReq]).then(([data,chapters])=>{examRefs=data;tocChapters=chapters;if(loaded&&!lifetime.signal.aborted&&read().session?.status==='submitted'){const y=host.scrollTop;render();host.scrollTop=y;}}).catch(()=>{}).finally(()=>{loadingRefs=false;});
     }
     function nextFlaggedIndex(s){
       if(!s?.flags?.length)return -1;
@@ -232,11 +233,45 @@ window.HazzardSimulation = (() => {
     }
     function appealHTML(s){const byId=new Map(all.map(q=>[q.id,q]));return Object.keys(BASIC_SITTINGS[s.sitting]?.acceptedOverrides||{}).map(id=>{const q=byId.get(id),note=appealNote(q,s.sitting);return note?'<p>Q'+q.examNumber+' · '+esc(note)+'</p>':'';}).join('');}
     function practiceIds(s){const list=questions(s,all);return s.ids.filter((id,i)=>s.flags.includes(id)||(scored(list[i],s.sitting)&&!scoreAccepted(list[i],s.sitting).includes(s.answers[id])));}
+    function summaryURL(q,target){
+      const chapter=String(q.chapter||target.chapter||'');
+      if(/^\d+$/.test(chapter))return '?chapter='+chapter+'s&examBack=1&studyQ='+encodeURIComponent(q.id)+(target.page?'&studyP='+target.page:'')+'#study-target';
+      if(/^ima-harrison-/.test(chapter))return '?chapter=articles&examBack=1&lawCard='+encodeURIComponent(chapter)+'#law-card-'+encodeURIComponent(chapter);
+      if(target.href&&/[?&]chapter=(laws?|articles)\b/.test(target.href))return target.href;
+      if(chapter==='law')return '?chapter=laws&examBack=1';
+      if(chapter==='articles'||q.suppliedArticle)return '?chapter=articles&examBack=1';
+      return '';
+    }
+    function chapterResults(s){
+      const groups=new Map(),titles=Object.fromEntries(tocChapters.map(c=>[c.chapter,c.title]));
+      for(const [i,q] of questions(s,all).entries()){
+        if(!scored(q,s.sitting))continue;
+        const target=reviewTargetFor(q),key=String(q.chapter||target.chapter||'other');
+        if(!groups.has(key))groups.set(key,{key,title:HazzardMCQ.chapterLabel(q,titles)||'Other questions',correct:0,skipped:0,total:0,misses:[]});
+        const group=groups.get(key),answer=s.answers[s.ids[i]];group.total++;
+        if(scoreAccepted(q,s.sitting).includes(answer))group.correct++;
+        else{
+          const skipped=answer===undefined;
+          if(skipped)group.skipped++;
+          group.misses.push({q,i,skipped,href:summaryURL(q,target)});
+        }
+      }
+      const wrong=g=>g.total-g.correct-g.skipped;
+      const missedRate=g=>wrong(g)/Math.max(1,g.total-g.skipped);
+      const rows=[...groups.values()].sort((a,b)=>missedRate(b)-missedRate(a)||wrong(b)-wrong(a)||b.skipped-a.skipped||a.title.localeCompare(b.title));
+      const render=g=>{
+        const mistakes=g.misses.map(({q,i,skipped,href})=>'<li data-result-id="'+q.id+'"><button type="button" data-result-slot="'+i+'">Q'+(i+1)+(skipped?' · Unanswered':' · Missed')+'</button>'+(href?'<a href="'+esc(href)+'">Read summary</a>':'')+'</li>').join('');
+        return '<details class="sim-result-chapter" data-chapter="'+esc(g.key)+'" data-correct="'+g.correct+'" data-total="'+g.total+'" data-missed="'+(g.misses.length-g.skipped)+'" data-skipped="'+g.skipped+'"><summary><span>'+esc(g.title)+'</span><span>'+g.correct+' / '+g.total+'</span><progress max="'+g.total+'" value="'+g.correct+'" aria-label="Correct answers"></progress></summary>'+(mistakes?'<ul>'+mistakes+'</ul>':'<p>All correct.</p>')+'</details>';
+      };
+      const weakest=rows.filter(group=>wrong(group)>0).slice(0,3);
+      return '<section class="sim-result-breakdown"><h2>Score by chapter</h2>'+(weakest.length?'<p class="meta">Revise first · '+weakest.map(g=>esc(g.title)).join(' · ')+'</p>':'')+rows.map(render).join('')+'</section>';
+    }
     function resultHTML(v){
+      ensureRefs();
       const r=v.history[v.session.id],practice=practiceIds(v.session);
       return '<section class="practice-result"><h1 class="practice-sr-title">Past exam result</h1><h2>'+esc(label(r.sitting))+'</h2><p class="mcq-score-value">'+r.correct+' / '+r.total+'</p><p>'+Math.round(r.correct/r.total*100)+'% of scored questions correct</p><p class="meta">Time used: '+elapsed(r.timeMs)+(r.automatic?' · Time expired; automatically submitted':'')+'</p>'+
         (appealHTML(v.session)?'<p class="meta">The exam score follows the Basic-track appeal key. Review scheduling follows the question bank key.</p>':'')+
-        '<div class="practice-result-actions"><button class="primary" data-sim="review">Review answers ('+v.session.ids.length+')</button><button data-sim="practice-missed" '+(!practice.length?'disabled':'')+'>Practice missed, unanswered or flagged ('+practice.length+')</button><button data-sim="setup">Choose another exam</button></div></section>'+appealHTML(v.session)+historyHTML(v);
+        '<div class="practice-result-actions"><button class="primary" data-sim="review">Review answers ('+v.session.ids.length+')</button><button data-sim="practice-missed" '+(!practice.length?'disabled':'')+'>Practice missed, unanswered or flagged ('+practice.length+')</button><button data-sim="setup">Choose another exam</button></div></section>'+chapterResults(v.session)+appealHTML(v.session)+historyHTML(v);
     }
     function render(){
       host.classList.remove('question-run');
@@ -269,7 +304,7 @@ window.HazzardSimulation = (() => {
             (!done?'<button type="button" data-sim="flag" aria-pressed="'+flaggedSet.has(id)+'">'+(flaggedSet.has(id)?'⚑ Marked':'⚑ Mark')+'</button>':'')+
             '<div class="mcq-stem mcq-mixed" dir="'+HazzardMCQ.questionScript(q).dir+'" lang="'+HazzardMCQ.questionScript(q).lang+'">'+HazzardMCQ.stemHTML(q)+'</div>'+(q.images||[]).map((url,i)=>HazzardMCQ.questionImageHTML(url,i)).join('')+
             '<div class="mcq-options" dir="'+HazzardMCQ.questionScript(q).dir+'" lang="'+HazzardMCQ.questionScript(q).lang+'" role="group" aria-label="Answer options">'+q.o.map((option,i)=>{const crossed=HazzardMCQ.crossed.has(q.id,i),letter=HazzardMCQ.questionScript(q).letters[i];return '<div class="mcq-option-row'+(crossed?' is-crossed':'')+'">'+'<button type="button" data-choice="'+i+'" class="mcq-option '+(choice===i?'selected ':'')+(feedback&&accepted.includes(i)?'correct ':feedback&&choice===i?'wrong':'')+'" aria-pressed="'+(choice===i)+'" aria-describedby="sim-option-note-'+q.id+'-'+i+'" '+(done?'disabled':'')+'><span class="mcq-letter" aria-hidden="true">'+HazzardMCQ.questionScript(q).letters[i]+'</span><span class="mcq-option-note" id="sim-option-note-'+q.id+'-'+i+'" hidden>Option '+letter+(crossed?', crossed out':'')+(feedback&&accepted.includes(i)?(choice===i?', your choice, the answer':', the answer'):feedback&&choice===i?', your choice, wrong':'')+'</span><span class="mcq-mixed" dir="auto" lang="'+HazzardMCQ.questionScript({q:option}).lang+'">'+HazzardMCQ.rich(option)+'</span></button>'+'<button type="button" class="mcq-cross" title="Cross out or restore this option" data-cross="'+i+'" aria-pressed="'+crossed+'" aria-label="'+(crossed?'Restore option ':'Cross out option ')+letter+'" '+(done?'hidden':'')+'><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M6.4 17.6 17.6 6.4"/></svg><span>'+(crossed?'Restore':'Cross out')+'</span></button></div>';}).join('')+'</div>'+
-            (done?'<div class="mcq-confidence">'+HazzardMCQ.revisionButtons(q)+'</div>'+HazzardMCQ.revisionStatus():'')+(feedback?'<p class="mcq-result">'+(!isScored?'Not scored':choice===undefined?'Unanswered':accepted.includes(choice)?'Correct':'Incorrect')+' · Key: '+accepted.map(i=>HazzardMCQ.questionScript(q).letters[i]).join(', ')+'</p>'+(note?'<p class="mcq-source-note" role="note">'+esc(note)+'</p>':'')+'<section class="mcq-explanation" dir="auto" lang="'+HazzardMCQ.questionScript({q:q.explanation}).lang+'"><div class="mcq-explanation-head" data-answer-heading dir="'+HazzardMCQ.questionScript(q).dir+'"><h2 dir="'+HazzardMCQ.questionScript(q).dir+'">'+(HazzardMCQ.questionScript(q).lang==='he'?'הסבר':'Explanation')+'</h2></div><div class="mcq-mixed" dir="auto">'+HazzardMCQ.explanationHTML(q,q.o.map((_,i)=>i))+'</div>'+HazzardMCQ.explanationReviewHTML(q)+'</section><p class="mcq-source" dir="auto">'+esc(HazzardMCQ.sourceTitle(q.ref||''))+'<br>'+esc(q.keySource||'')+'</p>':'')+
+            (done?'<div class="mcq-confidence">'+HazzardMCQ.revisionButtons(q)+'</div>'+HazzardMCQ.revisionStatus():'')+(feedback?'<p class="mcq-result">'+(!isScored?'Not scored':choice===undefined?'Unanswered':accepted.includes(choice)?'Correct':'Incorrect')+' · Key: '+accepted.map(i=>HazzardMCQ.questionScript(q).letters[i]).join(', ')+'</p>'+(note?'<p class="mcq-source-note" role="note">'+esc(note)+'</p>':'')+'<section class="mcq-explanation" dir="auto" lang="'+HazzardMCQ.questionScript({q:q.explanation}).lang+'"><div class="mcq-explanation-head" data-answer-heading dir="'+HazzardMCQ.questionScript(q).dir+'"><h2 dir="'+HazzardMCQ.questionScript(q).dir+'">'+(HazzardMCQ.questionScript(q).lang==='he'?'הסבר':'Explanation')+'</h2></div><div class="mcq-mixed" dir="auto">'+HazzardMCQ.explanationHTML(q,q.o.map((_,i)=>i))+'</div>'+HazzardMCQ.explanationReviewHTML(q)+'</section><p class="mcq-source" dir="auto">'+esc(HazzardMCQ.sourceTitle(q.ref||''))+'</p>':'')+
             '<div class="sim-actions"><button type="button" data-sim="prev" '+(s.position===0?'disabled':'')+'>Prev</button><button type="button" data-sim="next" '+(s.position===s.ids.length-1?'disabled':'')+'>Next</button>'+(!done?'<button type="button" data-sim="exit" aria-expanded="'+(exitAttempt===s.id)+'">Exit exam</button>':'')+(!done?'<button type="button" data-sim="submit">End paper</button>':'')+'</div>'+
             (exitAttempt===s.id&&!done?'<section class="sim-confirm" aria-label="Exit simulation"><h2>Leave this exam?</h2><p>Keep your answers and flags with the timer running, or discard this attempt.</p><button type="button" data-sim="keep-exit">Save and leave</button> <button type="button" data-sim="discard-exit">Discard this attempt</button></section>':'')+
             (confirmSubmit&&!done?'<section class="sim-confirm" role="region" aria-label="Confirm submission"><p>Submit now? '+(s.ids.length-count)+' unanswered. Answers will be locked.</p><button type="button" data-sim="confirm">Submit and show score</button> <button type="button" data-sim="cancel">Continue exam</button></section>':'')+'</div>';
@@ -278,7 +313,7 @@ window.HazzardSimulation = (() => {
         HazzardMCQ.dockActions(host);
         if(wasTimed!==isTimed)requestAnimationFrame(()=>dispatchEvent(new Event('resize')));
         for(const img of host.querySelectorAll('img'))img.onerror=()=>{img.replaceWith(Object.assign(document.createElement('p'),{textContent:'Question image unavailable. Reconnect to download it.'}));};
-        if(s?.status==='submitted'&&host.querySelector('.mcq-explanation')){const q=questions(s,all)[s.position];linkifyReviewReferences(q);HazzardMCQ.answerOverview(host.querySelector('.mcq-explanation'),q,q.o.map((_,i)=>i),s.answers[q.id],scoreAccepted(q,s.sitting));window.HazzardAnswerHighlights?.attach(host.querySelector('.mcq-explanation'),q,q.o.map((_,i)=>i));}
+        if(s?.status==='submitted'&&host.querySelector('.mcq-explanation')){const q=questions(s,all)[s.position];linkifyReviewReferences(q);HazzardMCQ.answerOverview(host.querySelector('.mcq-explanation'),q,q.o.map((_,i)=>i),s.answers[q.id],scoreAccepted(q,s.sitting));HazzardMCQ.summaryPassage(host.querySelector('.mcq-explanation'),summaryURL(q,reviewTargetFor(q)));window.HazzardAnswerHighlights?.attach(host.querySelector('.mcq-explanation'),q,q.o.map((_,i)=>i));}
         tick();requestAnimationFrame(remember);
       }catch(e){HazzardHealth.error('simulation render',e);host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page"><p role="alert">'+esc(HazzardHealth.plain(e,'The exam simulation could not be shown. Reload the reader and try again.'))+'</p></div>';}
     }
@@ -304,6 +339,9 @@ window.HazzardSimulation = (() => {
         const crossed=HazzardMCQ.crossed.toggle(question.dataset.bankId,Number(b.dataset.cross));row.classList.toggle('is-crossed',crossed);b.setAttribute('aria-pressed',String(crossed));{const note=row.querySelector('.mcq-option-note');if(note)note.textContent='Option '+row.querySelector('.mcq-letter').textContent+(crossed?', crossed out':'');}b.setAttribute('aria-label',(crossed?'Restore option ':'Cross out option ')+row.querySelector('.mcq-letter').textContent);b.querySelector('span').textContent=crossed?'Restore':'Cross out';return;
       }
       if(b.dataset.simGridFilter){gridFilter=b.dataset.simGridFilter;render();host.scrollTop=y;if(gridOpen)scrollGridToCurrent();return;}
+      if(b.hasAttribute('data-result-slot')){
+        reviewing=true;edit(s=>{s.position=Number(b.dataset.resultSlot);},true);render();host.scrollTop=0;return;
+      }
       if(!action&&b.dataset.choice===undefined&&b.dataset.slot===undefined&&b.dataset.image===undefined)return;
       try{
         error='';if(['result','review','setup','resume'].includes(action))history.replaceState({...history.state,hazzardSimulationSearch:false},'');if(action==='load'){await load();return;}

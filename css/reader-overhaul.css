@@ -71,14 +71,14 @@ body:not(.nav-page-open):not(.flashcards-open) {
   --header-fallback-height:92px;
 }
 body:not(.nav-page-open):not(.flashcards-open) #chapterHeader.study-header:not([data-library=home]):not([data-library=chapters]):not([data-library=drugs]) {
-  display:grid!important;grid-template-columns:var(--back-column,0px) var(--next-column,0px) minmax(0,1fr) auto 44px!important;grid-template-rows:auto auto;
+  display:grid!important;grid-template-columns:var(--back-column,0px) minmax(0,1fr) auto 44px var(--next-column,0px)!important;grid-template-rows:auto auto;
   height:auto!important;min-block-size:44px;gap:0 2px;padding:0 max(4px,calc((var(--vv-width,100vw) - 760px)/2)) 0!important;
 }
 #chapterHeader.study-header #navBack {grid-row:1;grid-column:1;align-self:center}
-#chapterHeader.study-header #navForward {grid-row:1;grid-column:2;align-self:center}
-#chapterHeader.study-header .chapter-heading {grid-row:1;grid-column:3;min-width:0;width:auto}
-#chapterHeader.study-header #findToggle {grid-row:1;grid-column:4;align-self:center}
-#chapterHeader.study-header #headerNotebook {grid-row:1;grid-column:5;justify-self:end;position:relative}
+#chapterHeader.study-header #navForward {grid-row:1;grid-column:-2;align-self:center}
+#chapterHeader.study-header .chapter-heading {grid-row:1;grid-column:2;min-width:0;width:auto}
+#chapterHeader.study-header #findToggle {grid-row:1;grid-column:3;align-self:center}
+#chapterHeader.study-header #headerNotebook {grid-row:1;grid-column:4;justify-self:end;position:relative}
 #chapterHeader #headerNotebook {position:relative}
 #chapterHeader.study-header #chapterHeaderTitle {
   display:block;-webkit-line-clamp:unset;overflow:hidden;width:100%;min-height:44px;height:44px;max-height:none;
@@ -98,16 +98,16 @@ body:has(#chapterHeader.study-header):not(.top-bar-hidden) #readerViewport #mcqV
     --header-fallback-height:48px;
   }
   body:not(.nav-page-open):not(.flashcards-open) #chapterHeader.study-header:not([data-library=home]):not([data-library=chapters]):not([data-library=drugs]) {
-    grid-template-columns:var(--back-column,0px) var(--next-column,0px) minmax(0,1fr) auto auto 44px!important;grid-template-rows:auto;
+    grid-template-columns:var(--back-column,0px) minmax(0,1fr) auto auto 44px var(--next-column,0px)!important;grid-template-rows:auto;
     height:48px!important;min-block-size:48px;align-items:center;
   }
   #chapterHeader.study-header .chapter-switch:not([hidden]) {
-    grid-row:1;grid-column:4;display:inline-grid;grid-template-columns:repeat(3,auto);width:auto;
+    grid-row:1;grid-column:3;display:inline-grid;grid-template-columns:repeat(3,auto);width:auto;
     border-top:0;background:var(--soft);padding:1px 2px;border-radius:8px;
   }
   #chapterHeader.study-header .chapter-switch button {padding:4px 10px}
-  #chapterHeader.study-header #findToggle {grid-row:1;grid-column:5}
-  #chapterHeader.study-header #headerNotebook {grid-row:1;grid-column:6}
+  #chapterHeader.study-header #findToggle {grid-row:1;grid-column:4}
+  #chapterHeader.study-header #headerNotebook {grid-row:1;grid-column:5}
   body:has(#chapterHeader.study-header):not(.top-bar-hidden) #readerViewport #mcqViewport {inset-block-start:var(--active-header-height,48px)}
 }
 @media(max-height:460px){

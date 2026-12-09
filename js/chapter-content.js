@@ -54,7 +54,7 @@ function smoothPageMarkers(copy){
 }
 
 const searchText=node=>node.textContent.replace(/\s+/g,' ').trim();
-function searchBlocks(root){return [...root.querySelectorAll('h1,h2,h3,h4,p,li,td,th,caption,figcaption,.book-caption,summary')].filter(n=>!window.HazzardRevisionFocus?.hides(n)&&!n.closest('[data-reader-metadata]:not([data-reader-metadata="cram-panel"])')&&!n.querySelector('p,li,td,th,details,h1,h2,h3,h4')&&searchText(n))}
+function searchBlocks(root,allModes=false){return [...root.querySelectorAll('h1,h2,h3,h4,p,li,td,th,caption,figcaption,.book-caption,summary')].filter(n=>(allModes||!window.HazzardRevisionFocus?.hides(n))&&!n.closest('[data-reader-metadata]:not([data-reader-metadata="cram-panel"])')&&!n.querySelector('p,li,td,th,details,h1,h2,h3,h4')&&searchText(n))}
 // Only build-listed nodes are visited. Personal markup and user gestures never trigger a bidi scan.
 function textKey(value){
   let hash=2166136261;
@@ -69,7 +69,14 @@ function applyLayout(article,layout){
   const fragment=document.createElement('template');
   for(const [node,key,markup] of runs){
     if(node?.nodeType!==Node.TEXT_NODE||textKey(node.data)!==key)continue;
-    fragment.innerHTML=markup;node.replaceWith(fragment.content);
+    fragment.innerHTML=markup;
+    // The enclosing parentheses of a Latin-only phrase read with that phrase.
+    for(const run of fragment.content.querySelectorAll('[data-bidi-edge="both"]')){
+      const left=run.previousSibling,right=run.nextSibling;
+      if(left?.nodeType!==3||right?.nodeType!==3||!left.data.endsWith('(')||!right.data.startsWith(')')||!/[A-Za-z]/.test(run.textContent))continue;
+      left.deleteData(left.length-1,1);right.deleteData(0,1);run.prepend('(');run.append(')');
+    }
+    node.replaceWith(fragment.content);
   }
 }
 // Isolate the Hebrew label with its number, including when a link supplies the number.
@@ -394,6 +401,8 @@ function presentChapter(copy,chapter,title,options={}){
     const tag=image.alt.match(/^(?:fig(?:ure)?\.?|table)\s+\d+[-–.]\d+[a-z]?/i)?.[0];
     if(tag&&next?.matches('blockquote,p')&&next.textContent.trim().toLowerCase().startsWith(tag.toLowerCase())){
       const caption=document.createElement('figcaption');figure.append(caption);caption.append(next);
+    }else if(image.alt){
+      const caption=document.createElement('figcaption');caption.dataset.readerMetadata='figure-caption';caption.textContent=image.alt;figure.append(caption);
     }
   }
   for(const img of copy.querySelectorAll('img:not(a img,button img)')){

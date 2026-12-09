@@ -121,7 +121,8 @@ window.HazzardStudyHome = (() => {
       const card=element('homeCoverage');
       for(const button of element('desk').querySelectorAll('[data-home-experienced]'))button.hidden=tried===0;
       const measure=model.measure(coverage.current),accuracy=HazzardStats.firstTry(measure);
-      card.hidden=!accuracy.enough||!total;
+      card.hidden=!total;
+      card.querySelector('.home-ring').hidden=!accuracy.enough;
       if(!card.hidden){
         meter('homeRead',reading?.[0].read,reading?.[0].total);
         meter('homeStudied',reading?.[1].read,reading?.[1].total);
@@ -131,7 +132,7 @@ window.HazzardStudyHome = (() => {
         const completed=(reading||[]).filter(row=>Number.isInteger(row.read)&&row.total>0)
           .map(row=>row.read+' of '+row.total+' '+row.label.toLowerCase());
         card.setAttribute('aria-label',['Progress: '+answered+' of '+total.toLocaleString('en-GB')+' exam questions',
-          accuracy.percent+'% right first time',...completed].join(', '));
+          ...(accuracy.enough?[accuracy.percent+'% right first time']:[]),...completed].join(', '));
       }
       // Shown only when Eias has entered an exam date.
       if(left!==null&&left!==undefined){
@@ -142,7 +143,6 @@ window.HazzardStudyHome = (() => {
         pace.hidden=false;
       }
     }
-    if(answered===null)element('homeCoverage').hidden=true;
     if(answered===null)element('homeCoverage').hidden=true;
     element('homeRetry').hidden = stores.review.ok && stores.log.ok && answered != null && !!reading;
     watchDay(today, chapters, keys);

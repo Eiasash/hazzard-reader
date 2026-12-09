@@ -32,3 +32,5 @@
 
 :root[data-text-size="large"]{--type-body:1.125rem;--type-control:var(--type-body)}
 body,input,select,textarea,button,table{font-family:var(--ui)}
+
+:root[data-font=inter] {--ui:Inter,Heebo,"Noto Sans","Noto Sans Hebrew",system-ui,sans-serif;--reading:var(--ui)}
