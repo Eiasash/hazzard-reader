@@ -7531,6 +7531,33 @@ function disposeQuestions(){
   if(mcq){mcq.dispose?.();mcq=null;}$('#mcqViewport')?.remove();
   $('#readerViewport').classList.remove('has-study-views');readerScroll.hidden=false;readerScroll.style.visibility='';readerScroll.inert=false;questionRoute='';
 }
+let clearBookHint;
+function showBookHint(){
+  if(clearBookHint||highlightHintSeen||!readingPage||currentMode!=='read'||!(/^\d+$/.test(cid)||cid==='law'))return;
+  try{
+    if(readJSON('stage-a-display-v4',{}).highlightHintSeen||sessionStorage.getItem('hazzard-hl-tip-dismissed')==='1')return;
+    if(Object.keys(localStorage).some(key=>{
+      if(!key.startsWith('stage-a-highlights-v1:'))return false;
+      const saved=readJSON(key,{});
+      return Object.keys(saved.marks||{}).length||Object.keys(saved.ranges||{}).length;
+    }))return;
+  }catch{return;}
+  const heading=copy.querySelector('h1');
+  if(!heading)return;
+  const tip=document.createElement('aside');tip.className='read-highlight-tip';tip.dataset.readerMetadata='tip';tip.dir='ltr';tip.lang='en';
+  tip.innerHTML='<span>Tip: Press and drag any words to highlight.</span><button type="button" class="quiet">Dismiss</button>';
+  const remember=()=>{
+    if(highlightHintSeen)return;
+    highlightHintSeen=true;saveDisplay();
+    try{sessionStorage.setItem('hazzard-hl-tip-dismissed','1');}catch{}
+  };
+  const observer=new IntersectionObserver(entries=>{
+    if(entries.some(entry=>entry.isIntersecting)&&tip.isConnected){remember();observer.disconnect();}
+  },{root:readerScroll});
+  clearBookHint=()=>{observer.disconnect();tip.remove();clearBookHint=null;};
+  tip.querySelector('button').onclick=()=>{remember();clearBookHint();};
+  heading.after(tip);observer.observe(tip);
+}
 function leaveRoute(){
   flushPendingNote();finishNativeSelection();clearEraseMode();
   if(!activeURL)return;
@@ -7540,6 +7567,7 @@ function leaveRoute(){
   rememberTabVisit();
   // Store the viewport on this history entry. Opening a view never counts as study.
   history.replaceState({...history.state,hazzardSurfaceY:tabSurface()?.scrollTop||0,hazzardReaderY:readerScroll.scrollTop,hazzardWindowY:scrollY,hazzardReadingAnchor:readingReturnAnchor()},'');
+  clearBookHint?.();
 }
 async function loadArticle(id,force=false,isCurrent=null){
   const nextKey='stage-a-highlights-v1:'+id,raw=localStorage.getItem(nextKey);
@@ -7622,19 +7650,6 @@ async function loadArticle(id,force=false,isCurrent=null){
         if(stale())return;
         // Section citations such as (§15(א)) read left-to-right inside Hebrew law text; isolated inside their units.
         if(id==='law'){await HazzardLoadScript('js/law-cards.js');if(stale())return;HazzardLawCards.isolateLocators(copy);}
-        if((/^\d+$/.test(id)||id==='law')&&!copy.querySelector('.read-highlight-tip')){
-          // First use only: shown until the reader has a highlight, or dismissed for this session.
-          let dismissed=true;try{dismissed=readJSON('stage-a-display-v4',{}).highlightHintSeen||sessionStorage.getItem('hazzard-hl-tip-dismissed')==='1'||Object.keys(localStorage).some(k=>k.startsWith('stage-a-highlights-v1:')&&localStorage.getItem(k)?.length>2);}catch{}
-          if(!dismissed){
-            const tip=document.createElement('div');tip.className='read-highlight-tip';tip.dataset.readerMetadata='tip';tip.dir='ltr';tip.lang='en';
-            tip.innerHTML='<span>Tip: Press and drag any words to highlight.</span><button type="button" class="quiet">Dismiss</button>';
-            tip.querySelector('button').onclick=()=>{tip.remove();try{sessionStorage.setItem('hazzard-hl-tip-dismissed','1');}catch{}};
-            document.body.append(tip);
-            setTimeout(()=>tip.remove(),6500);
-            highlightHintSeen=true;saveDisplay();
-            try{sessionStorage.setItem('hazzard-hl-tip-dismissed','1');}catch{}
-          }
-        }
         const chEntry=orderedChapters.find(c=>String(c.number)===baseChapterId(cid));
         if(chEntry)HazzardChapterContent.presentChapter(copy,cid,chEntry.title,{hamsNotes:chEntry.hamsNotes===true});
         if(/^\d+s$/.test(cid))window.HazzardPrivateBank?.decorateStudy(copy,cid);
@@ -7774,6 +7789,7 @@ async function renderRoute(url,state,back,isCurrent,force=false,snap=null){
   if(!isCurrent())return;
   const revisionFocus=!opensOnHome&&!stats&&!panelName&&currentMode==='study'&&showShort&&!copy.dataset.notLoaded;
   HazzardRevisionFocus.sync(revisionFocus);
+  if(!opensOnHome&&!stats&&!panelName)showBookHint();
   if(!opensOnHome&&!stats){
     chapterNavigation();syncLibraryHeader();syncTabs();
     const showQuestions=currentMode==='questions'||['bank','mock'].includes(routeChapter);
