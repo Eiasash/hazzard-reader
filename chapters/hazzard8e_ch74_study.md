@@ -10,6 +10,8 @@ Coronary heart disease spans silent plaque, stable exertional ischemia, and acut
 
 Coronary heart disease (CHD) is the leading cause of death in both sexes. **>80%** of CHD deaths occur after age 65. Initial presentation is acute myocardial infarction (MI) in ~40% of cases and sudden death in 10%–20%. First MI averages age 66 in men versus 72 in women, a 10-year lag.
 
+**Myocardial infarction mortality and CHD prevalence by age**
+
 | Epidemiologic measure | Subgroup | Rate |
 | --- | --- | --- |
 | In-hospital MI mortality | Age <50 / 60–69 years | <1% / ~2.5% |
@@ -48,6 +50,8 @@ Lipoproteins carry lipids through the circulation. Five major lipoprotein classe
 Atherogenic particles carry apolipoprotein B (ApoB) or lipoprotein(a) (Lp[a]). Arterial stiffening widens pulse pressure. Heart failure with preserved ejection fraction (HFpEF) impairs diastolic coronary flow. Older plaques raise events through **greater total lesion burden** despite smaller lipid cores.
 
 By the Fourth Universal Definition, abnormal troponin is **above (>)** the 99th percentile upper reference limit (URL). The table below classifies myocardial injury and acute MI subtypes.
+
+**Distinguishing chronic myocardial injury, acute injury, and acute MI**
 
 | Classification | Troponin & diagnostic criteria | Key features & management |
 | --- | --- | --- |
@@ -101,6 +105,8 @@ Pretest probability governs testing because predictive accuracy depends on disea
 
 First exclude unstable angina before stress testing. Test choice depends on exercise ability and ECG interpretability. Prior percutaneous coronary intervention (PCI) or coronary artery bypass grafting (CABG) also guides selection.
 
+**Stable coronary heart disease testing by pretest probability**
+
 | Clinical scenario | Recommended approach | Key details |
 | --- | --- | --- |
 | Low pretest probability (≤20%) | Clinical follow-up or noncardiac workup | No risk factors, normal ECG, very atypical pain |
@@ -134,6 +140,8 @@ Aspirin efficacy plateaus above 150 mg/day while bleeding rises. Use **81 mg dai
 > Current practice (not the book): The Israel Medical Association (IMA) discourages routine primary-prevention aspirin. Bleeding often outweighs benefit, though established atherosclerosis remains an indication.
 
 During acute MI undergoing PCI, pair **DAPT (aspirin plus a P2Y12 inhibitor) with one parenteral anticoagulant**. Never combine two anticoagulants without a P2Y12 inhibitor. Never use fondaparinux alone during PCI because of catheter thrombosis.
+
+**P2Y12 antiplatelet dosing and geriatric safety rules**
 
 | Agent | Dose / indication | Geriatric & safety rules |
 | --- | --- | --- |
@@ -172,6 +180,8 @@ Pooled JUPITER and HOPE-3 (>70 years) showed a 26% reduction driven mainly by ag
 
 Older adults tolerate statins similarly to younger patients. In STOMP, high-dose atorvastatin slightly increased myalgias (9.4% vs 4.6%) without impairing strength or exercise performance. In the n-of-1 SAMSON trial, **90% of statin symptoms** occurred on placebo (nocebo effect). Half of participants successfully restarted therapy.
 
+**Nonstatin lipid-lowering drugs, efficacy, and key trials**
+
 | Agent | Mechanism & LDL-C lowering | Key trial & clinical note |
 | --- | --- | --- |
 | Ezetimibe | Inhibits intestinal cholesterol absorption; -24% LDL-C added to simvastatin | IMPROVE-IT: 2% absolute reduction at 7 years, largest gain at ≥75; EWTOPIA 75 positive (open-label) |
@@ -188,7 +198,7 @@ Older CHD patients carry higher baseline risk. Therefore, absolute prevention be
 
 > Current practice (not the book): In Israel, physicians refer patients to approved institutes for intake, stress testing, and exercise or telerehabilitation. Teams give biweekly feedback and monitor blood pressure, glucose, and lipids.
 
-<p class="section-sources">Sources: <a href="?chapter=74#p1139">Hazzard pp. 1139–1143</a>, <a href="?chapter=74#p1147">p. 1147</a>; Harrison's Principles of Internal Medicine, 22nd ed., pp. 2110, 3250–3251; <a href="https://www.ima.org.il/MedicineQuality/ViewContent.aspx?rId=51">Israel Medical Association</a>; Israeli Ministry of Health — Cardiac Rehabilitation guidelines; <a href="https://pubmed.ncbi.nlm.nih.gov/32334703/">POPular AGE, Lancet 2020</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11103637/">2023 AHA/ACC CCD Guideline</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/31475793/">AFIRE, NEJM 2019</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/38587241/">REDUCE-AMI, 2024</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40897190/">Rossello et al., Lancet 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/36876740/">CLEAR Outcomes, 2023</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/41824590/">2026 ACC/AHA Dyslipidemia Guideline</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40878289/">2025 ESC/EAS Focused Update</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/42670961/">STAREE, 2026</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=74#p1139">Hazzard pp. 1139–1143</a>, <a href="?chapter=74#p1147">p. 1147</a>; Harrison's Principles of Internal Medicine, 22nd ed. pp. 2110, 3250–3251; <a href="https://www.ima.org.il/MedicineQuality/ViewContent.aspx?rId=51">Israel Medical Association</a>; Israeli Ministry of Health — Cardiac Rehabilitation guidelines; <a href="https://pubmed.ncbi.nlm.nih.gov/32334703/">POPular AGE, Lancet 2020</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11103637/">2023 AHA/ACC CCD Guideline</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/31475793/">AFIRE, NEJM 2019</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/38587241/">REDUCE-AMI, 2024</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40897190/">Rossello et al. Lancet 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/36876740/">CLEAR Outcomes, 2023</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/41824590/">2026 ACC/AHA Dyslipidemia Guideline</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40878289/">2025 ESC/EAS Focused Update</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/42670961/">STAREE, 2026</a>.</p>
 
 ## Catheterization and revascularization
 
@@ -205,6 +215,8 @@ The After Eighty trial (≥80 years) favored invasive care. Italian Elderly ACS 
 Deferring catheterization is safe in stable ischemic heart disease (IHD) when LVEF is ≥35% without left main CAD. In **ISCHEMIA**, routine invasive care did not lower death or ischemic events versus medical therapy. However, revascularization relieved angina (50% vs 20% angina-free at 1 year). Revascularization improves survival in multivessel disease with LVEF <35%.
 
 > Current practice (not the book): In ISCHEMIA-EXTEND (9-year median follow-up), 11-year mortality matched between invasive and conservative arms. All-cause (25.8% vs 26.9%) and cardiovascular mortality (15.8% vs 17.1%) did not differ.
+
+**Coronary revascularization versus medical therapy trial outcomes**
 
 | Evidence or indication | Strategy comparison | Key clinical outcome |
 | --- | --- | --- |
@@ -231,7 +243,7 @@ When timely PCI is unavailable, fibrinolysis still saves lives. The Fibrinolytic
 
 > Current practice (not the book): 2025 ACC/AHA ACS guidelines favor radial access, complete multivessel PCI, and complex-PCI intravascular imaging. They advise nonstatins if LDL-C ≥70 mg/dL, ticagrelor monotherapy ≥1 month, and Impella CP in shock.
 
-<p class="section-sources">Sources: <a href="?chapter=74#p1138">Hazzard p. 1138</a>, <a href="?chapter=74#p1143">pp. 1143–1146</a>; Harrison's Principles of Internal Medicine, 22nd ed., p. 2130; <a href="https://pubmed.ncbi.nlm.nih.gov/39225274/">SENIOR-RITA, 2024</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/42998244/">ISCHEMIA-EXTEND, JAMA 2026</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40014670/">2025 ACC/AHA ACS Guideline</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=74#p1138">Hazzard p. 1138</a>, <a href="?chapter=74#p1143">pp. 1143–1146</a>; Harrison's Principles of Internal Medicine, 22nd ed. p. 2130; <a href="https://pubmed.ncbi.nlm.nih.gov/39225274/">SENIOR-RITA, 2024</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/42998244/">ISCHEMIA-EXTEND, JAMA 2026</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40014670/">2025 ACC/AHA ACS Guideline</a>.</p>
 
 ## Special considerations
 
@@ -428,18 +440,13 @@ Inpatient palliative care use in acute MI rose from 0.2% (2002) to 3.0% (2016). 
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch42">Ham's chapter 42: Coronary Artery Disease and Atrial Fibrillation</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Risk factors in older adults</strong></p>
-<ul>
-<li>In diabetes with coronary disease, SGLT2 inhibitors and GLP-1 receptor agonists cut cardiac events (metformin first if estimated glomerular filtration rate ≥45 and no decompensated heart failure); hold SGLT2 inhibitors during poor oral intake or surgery to prevent euglycemic ketoacidosis. <span class="hams-cite">(Ham's p. 438)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Stable ischaemic heart disease</strong></p>
-<ul>
-<li>Differs from Hazzard: Ham's grades pretest probability as very low under <strong>5%</strong>, low up to <strong>10%</strong>, medium up to <strong>80%</strong>, and high beyond. Nuclear perfusion suits left bundle branch block better than echocardiography; a normal stress test predicts <strong>1%–2%</strong> annual events. <span class="hams-cite">(Ham's p. 441)</span></li>
-<li>Antianginal sequence: beta-blocker, then calcium channel blocker (avoid short-acting dihydropyridines), then long-acting nitrates; ranolazine spares heart rate and blood pressure but interacts via CYP3A4 with calcium channel blockers and simvastatin. <span class="hams-cite">(Ham's p. 440)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Acute coronary syndromes</strong></p>
-<ul>
-<li>Measure high-sensitivity troponin at presentation, <strong>2 hours</strong>, and <strong>6 hours</strong> if uncertain; stop nonsteroidal anti-inflammatory drugs and give oxygen only for hypoxia. <span class="hams-cite">(Ham's p. 442)</span></li>
-<li>Differs from Hazzard: Ham's cites TACTICS-TIMI 18 at <strong>6 months</strong> in age ≥65 (<strong>8.8% vs 13.6%</strong> death or myocardial infarction, ~40% relative reduction), whereas Hazzard cites the 30-day 44% reduction. <span class="hams-cite">(Ham's p. 442)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Diabetes with coronary disease</td><td>Not specified</td><td>SGLT2 inhibitors and GLP-1 receptor agonists cut cardiac events (metformin first if eGFR ≥45 and no decompensated heart failure); hold SGLT2 inhibitors during poor oral intake or surgery to prevent euglycemic ketoacidosis (Ham's p. 438).</td></tr>
+<tr><td>Pretest probability and LBBB</td><td>Pretest probability: low ≤20%, intermediate 20%–70%, high &gt;70% (p. 1137); nuclear perfusion or stress echocardiography for LBBB (p. 1138).</td><td>Pretest probability: very low under <strong>5%</strong>, low up to <strong>10%</strong>, medium up to <strong>80%</strong>, high beyond; nuclear perfusion suits LBBB better than echocardiography; normal stress test predicts <strong>1%–2%</strong> annual events (Ham's p. 441).</td></tr>
+<tr><td>Antianginal drug sequence</td><td>Not specified</td><td>Beta-blocker, then calcium channel blocker (avoid short-acting dihydropyridines), then long-acting nitrates; ranolazine spares heart rate and blood pressure but interacts via CYP3A4 with calcium channel blockers and simvastatin (Ham's p. 440).</td></tr>
+<tr><td>Troponin timing, NSAIDs, oxygen</td><td>Not specified</td><td>Measure high-sensitivity troponin at presentation, <strong>2 hours</strong>, and <strong>6 hours</strong> if uncertain; stop nonsteroidal anti-inflammatory drugs and give oxygen only for hypoxia (Ham's p. 442).</td></tr>
+</tbody>
+</table>
 </div>

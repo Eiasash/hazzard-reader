@@ -44,6 +44,8 @@ When a patient reports memory loss, ask for specific examples. Examples include 
 
 Altered alertness usually reflects an underlying, treatable medical illness and should never be attributed to aging. Decreasing arousal forms a continuum from drowsiness to unresponsiveness.
 
+**Levels of arousal and their defining clinical features**
+
 | Arousal state | Clinical features |
 | --- | --- |
 | **Lethargy** | Drowsy when unstimulated; usually attends during questioning |
@@ -98,6 +100,8 @@ Movement disorders are classified by speed, regularity, and relation to posture 
 
 > Current practice (not the book): Consensus criteria classify parkinsonian rest tremor at 4–7 hertz (Hz). Intention tremor is below 5 Hz, essential tremor is 6–10 Hz, and physiologic tremor is 10–12 Hz.
 
+**Abnormal movement signs, key features, and common causes**
+
 | Movement sign | Key feature | Common causes |
 | --- | --- | --- |
 | **Bradykinesia** | Slowed initiation and sustained movement | Parkinson disease, drugs, normal aging variant |
@@ -110,7 +114,7 @@ Movement disorders are classified by speed, regularity, and relation to posture 
 | **Tics** | Sudden coordinated movements or vocalizations | Tourette syndrome, drugs |
 | **Akathisia** | Inner restlessness with an urge to move | Drugs, encephalopathy, Parkinson disease, restless legs syndrome |
 
-<p class="section-sources">Sources: <a href="?chapter=9#p135">Hazzard pp. 135–137</a>; Harrison 22e, pp. 3508–3509; Bhatia et al., Mov Disord, 2018</p>
+<p class="section-sources">Sources: <a href="?chapter=9#p135">Hazzard pp. 135–137</a>; Harrison 22e, pp. 3508–3509; Bhatia et al. Mov Disord, 2018</p>
 
 ## Speech, mutism and aphasia
 
@@ -129,6 +133,8 @@ Judge spontaneous speech by rate, rhythm, volume, latency, and prosody. Accelera
 Fluent aphasias show normal or excessive output, preserved melody, low informational content, and poor insight. Patients often produce phonemic or semantic paraphasias. Nonfluent aphasias show sparse, effortful, telegraphic output, agrammatism, and poor initiation. Insight remains intact with frustration, though swearing and well-learned singing may persist.
 
 **Repetition** separates the aphasia syndromes (<a href="?chapter=9#book-table-9-4">Table 9-4</a>). Normal repetition marks transcortical, pure anomic, and thalamic aphasias; poor repetition marks Broca, Wernicke, conduction, and global aphasias. Always test both command following and sentence repetition. A nonfluent patient who repeats accurately has transcortical motor rather than Broca aphasia.
+
+**Aphasia syndromes compared by language features and localization**
 
 | Syndrome | Output / Comprehension / Repetition | Typical localization |
 | --- | --- | --- |
@@ -203,6 +209,8 @@ Brief informant questionnaires require no special training and capture functiona
 
 Hazzard's chapter lists no performance screens, though <a href="?chapter=8#book-table-8-4">Table 8-4</a> compares three common tools. Each balances testing time against education and language biases.
 
+**Cognitive screening tools, administration times, and key biases**
+
 | Screening tool | Time | Key features and biases |
 | --- | --- | --- |
 | **Mini-Cog** | 2–4 min | Three-word recall plus clock drawing; minimal language or education bias |
@@ -211,7 +219,7 @@ Hazzard's chapter lists no performance screens, though <a href="?chapter=8#book-
 
 > Current practice (not the book): A MoCA score ≥26/30 is normal (18–25 mild impairment; +1 point if ≤12 school years). For noticed cognitive decline, the Israeli Ministry of Health advises starting evaluation with the family physician.
 
-<p class="section-sources">Sources: <a href="?chapter=9#p136">Hazzard pp. 136</a>, <a href="?chapter=9#p139">139–142</a>; <a href="?chapter=8#p122">Ch. 8 p. 122</a>; Harrison 22e, p. 208; Galvin et al., Neurology, 2005; Nasreddine et al., J Am Geriatr Soc, 2005; <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/dementia-and-alzheimer/diagnosis/diagnosis/">Israeli Ministry of Health</a></p>
+<p class="section-sources">Sources: <a href="?chapter=9#p136">Hazzard pp. 136</a>, <a href="?chapter=9#p139">139–142</a>; <a href="?chapter=8#p122">Ch. 8 p. 122</a>; Harrison 22e, p. 208; Galvin et al. Neurology, 2005; Nasreddine et al. J Am Geriatr Soc, 2005; <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/dementia-and-alzheimer/diagnosis/diagnosis/">Israeli Ministry of Health</a></p>
 
 ## Neuropsychiatric assessment
 
@@ -252,7 +260,7 @@ Patients with Alzheimer disease typically lack insight into their deficits. By c
 
 Personality changes include egocentricity, rigidity, apathy, and poor emotional control. No brief personality scale exists, so clinicians use the **Neuroticism-Extroversion-Openness Five-Factor Inventory (NEO-FFI)**. Assess behavioral symptoms (irritability, depression, anxiety, hallucinations, delusions) with the long or short Neuropsychiatric Inventory (NPI).
 
-<p class="section-sources">Sources: <a href="?chapter=9#p141">Hazzard pp. 141–142</a>, <a href="?chapter=9#p148">148–149</a>; <a href="?chapter=61#p942">Ch. 61 p. 942</a>; Dinarvand et al., Diseases, 2026; Christoph et al., Brain Res Bull, 2025</p>
+<p class="section-sources">Sources: <a href="?chapter=9#p141">Hazzard pp. 141–142</a>, <a href="?chapter=9#p148">148–149</a>; <a href="?chapter=61#p942">Ch. 61 p. 942</a>; Dinarvand et al. Diseases, 2026; Christoph et al. Brain Res Bull, 2025</p>
 
 ## Cranial nerves
 
@@ -268,6 +276,8 @@ Monocular field loss suggests glaucoma, whereas abrupt visual loss suggests a va
 
 Test **pupillary light reflexes** with a bright flashlight rather than an ophthalmoscope. Note size, symmetry, direct and consensual constriction, and accommodation. A pupil size difference up to 1 mm is normal. Atropine-like agents dilate pupils, whereas parasympathomimetics constrict them.
 
+**Pupillary patterns, key exam features, and common causes**
+
 | Pupillary pattern | Key features | Common causes |
 | --- | --- | --- |
 | **Miosis** | Constricted pupil | Pontine lesion, opioids (except meperidine), organophosphates, cholinergics, barbiturates, phenothiazines, monoamine oxidase inhibitors, phencyclidine, hypothermia, Horner syndrome, Argyll Robertson pupil |
@@ -281,6 +291,8 @@ Test **pupillary light reflexes** with a bright flashlight rather than an ophtha
 The **trochlear nerve (IV)** supplies the superior oblique, and the abducens nerve (VI) supplies the lateral rectus. The oculomotor nerve (III) supplies all other extraocular muscles, the eyelid levator, and pupillary parasympathetic fibres. Normal aging can restrict convergence and upward gaze. It also diminishes the Bell phenomenon (upward eye roll on closure) and impairs eye–head dissociation.
 
 New diplopia, anisocoria, nystagmus, or any ocular movement deficit always warrants diagnostic evaluation. For example, an isolated abducens palsy can signal raised intracranial pressure.
+
+**Nystagmus types and their typical localization or causes**
 
 | Oscillation / Nystagmus | Typical localization or cause |
 | --- | --- |
@@ -360,6 +372,8 @@ Increased tone appears as velocity-dependent spasticity in pyramidal lesions. **
 
 Grade **muscle strength** from 0 to 5. Check carefully for gravity movement and palpable flicker before declaring paralysis. Distal weakness favors neuropathy, whereas proximal weakness favors myopathy. Test individual muscles like thumb abduction rather than grip, and check pronator drift for subtle focal deficits.
 
+**Muscle strength grades and corresponding physical examination findings**
+
 | Strength grade | Examination finding |
 | --- | --- |
 | **0/5** | No visible or palpable muscle contraction |
@@ -391,6 +405,8 @@ Cerebellar lesions also produce hypotonia, ataxic speech, and a wide-based unste
 
 Observe walking straight for at least **9 m**, turning, and passing through a narrow space (<a href="?chapter=9#book-table-9-12">Table 9-12</a>). Also test tandem, toe, and heel walking. Check postural stability from behind with the pull test; one or two retropulsion steps are normal. Interpret gait alongside postural blood pressure, pulses, medications, and joint pain.
 
+**Abnormal gait patterns, key features, and typical causes**
+
 | Gait pattern | Key features | Typical cause |
 | --- | --- | --- |
 | **Festinating** | Slow shuffling that accelerates; reduced arm swing, rest tremor, masked face | Parkinson disease |
@@ -410,6 +426,8 @@ Observe walking straight for at least **9 m**, turning, and passing through a na
 Stretch reflexes decrease in muscle, peripheral nerve, and root disorders, and increase in upper motor neuron lesions. Lateralized hyperreflexia with spasticity and a **Babinski sign** (great toe dorsiflexion) localizes to a contralateral pyramidal lesion. While Achilles reflexes often vanish in normal aging, knee reflexes persist. In cervical or lumbar spondylosis, reflexes may initially be brisk and later diminish with root compression.
 
 Pathologic and primitive (frontal release) reflexes help localize cerebral disease, though most prefrontal lesion patients lack them. An isolated Babinski sign is less reliable than tone, strength, and coordination. Primitive reflexes appear mainly with large structural lesions reaching the premotor frontal lobe or with metabolic encephalopathy.
+
+**Abnormal reflexes, response patterns, and clinical significance**
 
 | Reflex | Response / Pattern | Clinical significance |
 | --- | --- | --- |
@@ -432,6 +450,8 @@ Combine focal examination signs with time course and arousal level when evaluati
 Cognitive decline in a **clear sensorium** indicates dementia from neurodegeneration or medical disease (<a href="?chapter=9#book-table-9-13">Table 9-13</a>). Alzheimer disease causes prominent early memory loss with poor insight, later affecting language and visuospatial skills. Frontotemporal dementia causes early disinhibition, apathy, perseveration, dietary changes, and executive or language deficits. It spares posterior visuospatial and calculation skills.
 
 **Dementia with Lewy bodies (DLB)** presents with fluctuating cognition, recurrent well-formed visual hallucinations, and parkinsonism. Always screen for treatable medical causes of dementia. These include cerebrovascular disease, vitamin B12 deficiency, hypothyroidism, and meningoencephalitis.
+
+**Major categories and selected causes of dementia**
 
 | Category | Selected dementia causes |
 | --- | --- |

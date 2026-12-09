@@ -260,8 +260,6 @@ Once a diagnosis of diabetes is established, a thorough medical evaluation is ne
 
 **Table 99-4 — Evaluation of older patients with diabetes**  *(printed 1567)*
 
-> The page prints three independent lists side by side; nothing links an item to the item beside it.
-
 **General health assessmentᵃ**
 
 - Functional status (ADLs/IADLsᵈ)
@@ -587,10 +585,6 @@ As the different classes of drugs have different mechanisms of action, there is 
 > **Printed wording.** Glargine 100 duration prints as "20–> 24 h"; Lispro 50/50 as "1 – 5 h" and "11– 22 h". Under Rapid acting, one set of values ("5–15 min", "45–75 min", "2–4 h") prints level with Lispro, while the Aspart and Glulisine rows are blank.
 
 > Current practice (not the book): Simplify complex insulin plans when their burden or hypoglycemia risk exceeds the benefit. Match injections, glucose monitoring and device use to cognitive and functional ability and available caregiver support. [ADA Standards of Care, 2026, §13](https://doi.org/10.2337/dc26-s013) (13.14a–c).
-
-
-
-*(The paragraph above, from p. 1576, runs on here; pages 1577–1578 carry only Table 99-11.)*
 
 older adults with type 2 diabetes. As first-generation sulfonylureas are rarely used, Table 99-11 only includes second-generation agents. Because of their long history, there is a substantial body of knowledge about the mechanism of action and side effect profile of sulfonylureas. Their primary mechanism of action is to enhance insulin secretion by the β-cells of the endocrine pancreas.
 

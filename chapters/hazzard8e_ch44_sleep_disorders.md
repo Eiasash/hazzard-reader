@@ -69,7 +69,7 @@ Many of the risk factors for OSA increase with age ( **Table 44-1** ). Estimates
 
 ![Table 44-1](hazzard8e_ch44_table44-1_p646.webp)
 
-> *Table 44-1 reproduced as a page image (printed p. 646) — the grid did not extract reliably as text for this fast build.*
+> *Table 44-1 (p. 646).*
 
 A cohort between 2007 and 2010 of middle-aged adults has estimated moderate to severe SDB to occur in 6% of women and 13% men. Evidence suggests that OSA is underdiagnosed in the general population, particularly in women. If the rate of obesity and overweight continues to increase, the rates of SDB will also increase. Less is known about the epidemiology of SDB in an older population; however, most studies have shown that the risk of OSA increases with increasing age until the age of 70 at which time there is a plateau (Figure 44-4). Furthermore, premenopausal status appears to protect against OSA meaning that the gender discrepancy between men and women narrows in the older population. OSA may be more severe in African-American and Asian populations compared to the Caucasian population.
 
@@ -429,7 +429,7 @@ Behavioral and nonpharmacologic interventions appear to have better long-term ef
 
 ![Table 44-4](hazzard8e_ch44_table44-4_p659.webp)
 
-> *Table 44-4 reproduced as a page image (printed p. 659) — the grid did not extract reliably as text for this fast build.*
+> *Table 44-4 (p. 659).*
 
 <p class="caption-in-image"><sup>a</sup>1 = excellent to 5 = very poor; <sup>b</sup>1 = not tired to 5 = very tired.</p>
 
@@ -447,7 +447,7 @@ _Melatonin receptor agonists_ (eg, ramelteon) are approved for insomnia. Rather 
 
 ![Table 44-5](hazzard8e_ch44_table44-5_p660.webp)
 
-> *Table 44-5 reproduced as a page image (printed p. 660) — the grid did not extract reliably as text for this fast build.*
+> *Table 44-5 (p. 660).*
 
 However, somnolence, dizziness, headache, and fatigue can be side effects of this agent. Ramelteon does not seem to be associated with significant withdrawal or rebound insomnia effects. The major downside of ramelteon is that its lack of amnestic properties makes it somewhat less effective for subjective improvement in sleep.
 

@@ -18,6 +18,8 @@ Although 70% of adults welcome clinician discussion of sexuality, sexual problem
 
 Normal male aging slows response times across arousal, climax, and recovery. This produces 10 classic physiologic changes (<a href="?chapter=37#book-table-37-1">Table 37-1</a>):
 
+**Age-related male sexual changes by testosterone dependence**
+
 | Relationship to testosterone | Classic age-related changes in the male sexual response cycle |
 | --- | --- |
 | **Unaffected by testosterone** (6 changes) | Longer excitement (plateau) phase; longer interval to ejaculation; fewer and less forceful urethral contractions; lower ejaculatory volume; faster post-orgasm detumescence; longer refractory period |
@@ -62,7 +64,7 @@ ISB creates ethical tension between patient autonomy and preventing trauma to fa
 
 > Current practice (not the book): A 2025 review (74 studies, 1 small randomized trial) confirmed scarce controlled evidence. Use person-centered nonpharmacologic care first, reserving drugs for refractory, unsafe, or distressing behaviors.
 
-<p class="section-sources">Sources: <a href="?chapter=37#p549">Hazzard p. 549</a> (<a href="?chapter=37#book-figure-37-1">Figure 37-1B</a>); Lane et al., <em>J Am Geriatr Soc</em>, 2025 (PMID 40292929)</p>
+<p class="section-sources">Sources: <a href="?chapter=37#p549">Hazzard p. 549</a> (<a href="?chapter=37#book-figure-37-1">Figure 37-1B</a>); Lane et al. <em>J Am Geriatr Soc</em>, 2025 (PMID 40292929)</p>
 
 ## Categories and etiologies of erectile dysfunction
 
@@ -104,7 +106,7 @@ ED requires high arterial flow and shares key risk factors with cardiovascular d
 
 > Current practice (not the book): A small uncontrolled hemodialysis series reported higher International Index of Erectile Function-5 (IIEF-5) scores on intramuscular testosterone. Without a randomized placebo group, benefit remains unproven.
 
-<p class="section-sources">Sources: <a href="?chapter=37#p549">Hazzard p. 549–551</a> (<a href="?chapter=37#book-figure-37-2">Figure 37-2</a>; <a href="?chapter=37#book-table-37-2">Table 37-2</a>); EAU Guidelines on Sexual and Reproductive Health, 2026; Skiba et al., <em>Nutrients</em>, 2022 (PMID 36014950)</p>
+<p class="section-sources">Sources: <a href="?chapter=37#p549">Hazzard p. 549–551</a> (<a href="?chapter=37#book-figure-37-2">Figure 37-2</a>; <a href="?chapter=37#book-table-37-2">Table 37-2</a>); EAU Guidelines on Sexual and Reproductive Health, 2026; Skiba et al. <em>Nutrients</em>, 2022 (PMID 36014950)</p>
 
 ## Evaluation and treatments for erectile dysfunction
 
@@ -155,6 +157,8 @@ A 16-week GnRH-agonist suppression and add-back trial in healthy older men revea
 
 Studies linking age-related testosterone decline to ED show inconsistent results. By contrast, **libido correlates more consistently with serum testosterone** in healthy older men:
 
+**Cohort studies linking testosterone levels and erectile dysfunction**
+
 | Cohort | Population | Testosterone and ED finding |
 | --- | --- | --- |
 | **Massachusetts Male Aging Study** | Men without baseline ED (8 years) | 16% developed ED (22% in lowest testosterone tertile vs 12% in highest) |
@@ -180,7 +184,7 @@ Check calculated or equilibrium-dialysis free testosterone when sex hormone-bind
 
 > Current practice (not the book): In TRAVERSE, testosterone was noninferior for major cardiovascular events (**7.0% vs 7.3%**). It increased atrial fibrillation, acute kidney injury, pulmonary embolism, and fractures (hazard ratio 1.43). Desire and activity improved, not erectile function.
 
-<p class="section-sources">Sources: <a href="?chapter=37#p551">Hazzard p. 551–553</a>; <a href="?chapter=44#p647">Ch. 44 p. 647</a>; <a href="?chapter=97#p1534">Ch. 97 p. 1534</a>; Endocrine Society Clinical Practice Guideline, 2018 (Rec 2.2); <a href="https://www.nejm.org/doi/10.1056/NEJMoa2215025">TRAVERSE, 2023</a>; Pencina et al., <em>JCEM</em> 2024</p>
+<p class="section-sources">Sources: <a href="?chapter=37#p551">Hazzard p. 551–553</a>; <a href="?chapter=44#p647">Ch. 44 p. 647</a>; <a href="?chapter=97#p1534">Ch. 97 p. 1534</a>; Endocrine Society Clinical Practice Guideline, 2018 (Rec 2.2); <a href="https://www.nejm.org/doi/10.1056/NEJMoa2215025">TRAVERSE, 2023</a>; Pencina et al. <em>JCEM</em> 2024</p>
 
 ## Book quirks
 
@@ -311,21 +315,14 @@ Check calculated or equilibrium-dialysis free testosterone when sex hormone-bind
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch28">Ham's chapter 28: Genitourinary Disorders in Older Men and Sexual Health in Older Adults</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Epidemiology and IIEF-5</strong></p>
-<ul>
-<li>IIEF-5 erectile dysfunction severity: <strong>1–7</strong> severe, <strong>8–11</strong> moderate, <strong>12–16</strong> mild-moderate, <strong>17–21</strong> mild, <strong>22–25</strong> none. <span class="hams-cite">(Ham's p. 287)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Causes</strong></p>
-<ul>
-<li>Drugs cause up to <strong>25%</strong> of erectile dysfunction. <strong>Clonidine and spironolactone</strong> carry the highest antihypertensive risk and angiotensin-converting enzyme (ACE) inhibitors/angiotensin receptor blockers (ARBs) the lowest; fibrates, cimetidine, and omeprazole also contribute. <span class="hams-cite">(Ham's p. 287)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Evaluation</strong></p>
-<ul>
-<li>Onset clues: sudden onset with preserved sleep or masturbation erections suggests psychogenic; sudden loss of both suggests a new drug; gradual with low libido suggests hypogonadism; gradual with intact libido suggests vascular or neurogenic disease. <span class="hams-cite">(Ham's p. 288)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Treatment</strong></p>
-<ul>
-<li><strong>Differs from Hazzard:</strong> Ham's reports adequate rigidity in <strong>67%–89%</strong> and lower efficacy for avanafil than sildenafil or tadalafil (2021 meta-analysis), whereas Hazzard states all four have similar efficacy. As-needed dosing suits most. <span class="hams-cite">(Ham's p. 288)</span></li>
-<li>PDE-5 inhibitor doses: sildenafil <strong>25–100 mg</strong> (onset 60 min, 4 h); vardenafil <strong>5–20 mg</strong> (45 min, 4 h; avoid with QT prolongation or class IA/III antiarrhythmics); tadalafil <strong>5–20 mg</strong> (45–60 min, 24–36 h); avanafil <strong>100 mg</strong> (30 min, 5 h; avoid in severe renal/hepatic impairment). <span class="hams-cite">(Ham's p. 289)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>IIEF-5 ED severity</td><td>Not specified</td><td><strong>1–7</strong> severe, <strong>8–11</strong> moderate, <strong>12–16</strong> mild-moderate, <strong>17–21</strong> mild, <strong>22–25</strong> none (Ham's p. 287)</td></tr>
+<tr><td>Drug-induced ED</td><td>Not specified</td><td>Drugs cause up to <strong>25%</strong> of ED; <strong>clonidine and spironolactone</strong> carry highest antihypertensive risk and ACE inhibitors/ARBs the lowest; fibrates, cimetidine, and omeprazole also contribute (Ham's p. 287)</td></tr>
+<tr><td>ED onset clues</td><td>Not specified</td><td>Sudden onset with preserved sleep or masturbation erections suggests psychogenic; sudden loss of both suggests a new drug; gradual with low libido suggests hypogonadism; gradual with intact libido suggests vascular or neurogenic disease (Ham's p. 288)</td></tr>
+<tr><td>PDE-5 inhibitor efficacy</td><td>All four PDE-5 inhibitors have similar efficacy</td><td>Adequate rigidity in <strong>67%–89%</strong>; lower efficacy for avanafil than sildenafil or tadalafil (2021 meta-analysis); as-needed dosing suits most (Ham's p. 288)</td></tr>
+<tr><td>PDE-5 inhibitor dosing</td><td>Not specified</td><td>Sildenafil <strong>25–100 mg</strong> (onset 60 min, 4 h); vardenafil <strong>5–20 mg</strong> (45 min, 4 h; avoid with QT prolongation or class IA/III antiarrhythmics); tadalafil <strong>5–20 mg</strong> (45–60 min, 24–36 h); avanafil <strong>100 mg</strong> (30 min, 5 h; avoid in severe renal/hepatic impairment) (Ham's p. 289)</td></tr>
+</tbody>
+</table>
 </div>

@@ -15,6 +15,8 @@ Lower-extremity peripheral arterial disease (PAD) narrows arteries from the infr
 
 Classic claudication causes calf or buttock cramping at a fixed distance. Standing still eases pain within 10 minutes. However, fewer than half of older adults with documented PAD and leg symptoms report classic claudication. Neurogenic claudication from lumbar spinal stenosis and hip or knee osteoarthritis (OA) often coexist and mimic PAD.
 
+**Comparing vascular claudication with neurogenic and joint pain**
+
 | Condition | Pain & onset | Relief & key clues |
 | :--- | :--- | :--- |
 | Vascular claudication | Calf or buttock cramping at a fixed distance (150–300 m) | Eases within 10 min of standing still (calf pain + standing relief: positive likelihood ratio [PLR] 20) |
@@ -60,6 +62,8 @@ Short focal stenoses respond well to angioplasty and stenting. Long occlusions d
 - Renal failure
 - Oxygen-dependent chronic obstructive pulmonary disease (COPD)
 - Congestive heart failure (CHF)
+
+**Peripheral artery revascularization patency rates by approach and vessel**
 
 | Approach & vessel | Benchmark patency | Limb salvage / notes |
 | :--- | :--- | :--- |
@@ -110,12 +114,16 @@ Hazzard targets systolic blood pressure <120 mm Hg. European Society for Vascula
 
 Because procedural benefit accrues over years, candidates require **>5 years** (at least 4 to 5 years) of anticipated survival. Frail older adults undergoing carotid artery stenting (CAS) face high competing multi-year mortality. Risk is especially high with symptoms or renal failure.
 
+**Mortality rates after carotid stenting by symptom status**
+
 | Years after CAS | Asymptomatic mortality | Symptomatic mortality |
 | :--- | :--- | :--- |
 | 1 year | 6.20% | 10.00% |
 | 2 years | 13.10% | 18.80% |
 | 3 years | 19.80% | 27.10% |
 | 4 years | 27.90% | 36.30% |
+
+**Carotid artery stenosis management by severity and symptoms**
 
 | Stenosis severity | Clinical status | Management |
 | :--- | :--- | :--- |
@@ -152,6 +160,8 @@ An **abdominal aortic aneurysm (AAA)** is a dilation exceeding 50% of normal dia
 
 Men present from age 65, with a 2:1 male-to-female ratio below 80 that equalizes above 80. Over 95% have a smoking history, driving medial inflammation and degradation by matrix metalloproteinases (MMPs).
 
+**Abdominal aortic aneurysm risk factors by disease stage**
+
 | Stage | Key risk factors |
 | :--- | :--- |
 | Development | Tobacco (current/former), advanced age, CAD, atherosclerosis, hypercholesterolemia, hypertension, affected first-degree relative, male sex, Marfan or Ehlers-Danlos syndrome |
@@ -172,6 +182,8 @@ In Israel, the **basic health basket** covers one-time ultrasound for men aged 6
 
 AAAs grow an average of 0.1 to 0.4 cm/year under Society for Vascular Surgery (SVS) ultrasound surveillance. **Any symptoms potentially related to the aneurysm mandate prompt repeat imaging**. Rule out rapid expansion or impending rupture immediately, regardless of surveillance schedule.
 
+**Abdominal aortic aneurysm ultrasound surveillance intervals by diameter**
+
 | AAA diameter | Surveillance interval |
 | :--- | :--- |
 | 3.0 to 3.9 cm | Every 3 years |
@@ -181,6 +193,8 @@ AAAs grow an average of 0.1 to 0.4 cm/year under Society for Vascular Surgery (S
 Medical therapy targets smoking cessation, blood pressure (**<130/<80 mm Hg**), lipids, and diabetes, adding antiplatelets and statins when indicated. Exercise and transient blood pressure spikes do not cause rupture. Encourage aerobic activities like walking, jogging, cycling, and swimming. Neither beta-blockers nor doxycycline slows small-AAA growth or prevents rupture.
 
 **Maximum AAA diameter** governs rupture risk and repair timing. Hazzard advises elective repair in good-risk candidates at >5.5 cm in men or >5.0 cm in women. Rapid growth >0.50 cm in 6 months (or ≥1.0 cm/year) also warrants repair. Elective repair mortality is ~1% to 2% for endovascular or open surgery, versus 45% to 50% for ruptured AAA.
+
+**Annual abdominal aortic aneurysm rupture risk by diameter**
 
 | AAA diameter | Yearly rupture risk |
 | :--- | :--- |
@@ -221,6 +235,8 @@ Obtain CT venography if proximal obstruction is suspected, such as May-Thurner s
 Noninvasive care relies on leg elevation when sitting and **graduated compression therapy** (stockings, elastic wraps, or Unna boots). Use 20 to 30 mm Hg for varicose veins and 30 to 40 mm Hg for active ulcers. With good adherence and normal perfusion, 90% of venous ulcers heal. Always verify pulses or ABI/TBI before strong compression to avoid ischemic skin injury.
 
 Minimally invasive office ablation (sclerotherapy, chemical sealing, or thermal obliteration) has largely replaced stripping for superficial saphenous incompetence. In the Early Venous Reflux Ablation (EVRA) trial, **early endovenous ablation** healed venous ulcers faster than deferred ablation. Both groups received compression therapy.
+
+**EVRA trial outcomes for early versus deferred venous ablation**
 
 | EVRA trial outcome | Early vs deferred ablation |
 | :--- | :--- |
@@ -401,25 +417,22 @@ Minimally invasive office ablation (sclerotherapy, chemical sealing, or thermal 
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch33">Ham's chapter 33: Pressure Injury and Other Skin Ulcers</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Venous leg ulcers</strong></p>
-<ul>
-<li>Compression therapy is lifelong and contraindicated below an ABI of <strong>0.8</strong> (many trials use <strong>0.9</strong>). <span class="hams-cite">(Ham's p. 345)</span></li>
-<li>Cleanse venous ulcers preferably with <strong>hypochlorous acid</strong>; sucralfate and silver dressings improved healing in a Cochrane review. <span class="hams-cite">(Ham's p. 345)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Arterial ulcers</strong></p>
-<ul>
-<li><strong>5-year mortality</strong> after an arterial ulcer reaches <strong>55%</strong>; in octogenarians, chronic limb-threatening ischemia is often terminal. <span class="hams-cite">(Ham's p. 345)</span></li>
-<li>An arterial ulcer warrants prompt revascularization; <strong>debridement is contraindicated</strong> because it worsens ischemia and enlarges the ulcer. <span class="hams-cite">(Ham's p. 346)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Venous ulcer compression ABI</td><td>Not specified</td><td>Lifelong compression; contraindicated below ABI <strong>0.8</strong> (many trials use <strong>0.9</strong>) (Ham's p. 345)</td></tr>
+<tr><td>Venous ulcer cleansing, dressings</td><td>Not specified</td><td>Cleanse preferably with <strong>hypochlorous acid</strong>; sucralfate and silver dressings improved healing (Cochrane review) (Ham's p. 345)</td></tr>
+<tr><td>Arterial ulcer prognosis</td><td>Not specified</td><td><strong>5-year mortality</strong> reaches <strong>55%</strong>; in octogenarians, chronic limb-threatening ischemia is often terminal (Ham's p. 345)</td></tr>
+<tr><td>Arterial ulcer debridement</td><td>Not specified</td><td>Prompt revascularization needed; <strong>debridement is contraindicated</strong> (worsens ischemia, enlarges ulcer) (Ham's p. 346)</td></tr>
+</tbody>
+</table>
 <h3 id="hams-ch54">Ham's chapter 54: Peripheral Vascular Disease</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Carotid stenosis</strong></p>
-<ul>
-<li><strong>Differs from Hazzard:</strong> Ham's prefers endarterectomy over stenting above age <strong>75</strong> (Hazzard: above <strong>80</strong>), and cites <strong>1.4%</strong> 30-day stroke with TCAR in ROADSTER. <span class="hams-cite">(Ham's p. 594)</span></li>
-<li><strong>Differs from Hazzard:</strong> Ham's notes CREST-2 showed stenting outperformed medical therapy alone in asymptomatic stenosis <strong>≥70%</strong> without an age cutoff; Hazzard advises against asymptomatic stenting. <span class="hams-cite">(Ham's p. 594)</span></li>
-<li><strong>Differs from Hazzard:</strong> Ham's accepts asymptomatic carotid repair above <strong>60%</strong> stenosis if procedural risk is <strong>≤3%</strong> and life expectancy exceeds <strong>5 years</strong> (Hazzard: <strong>&gt;70%–80%</strong>). <span class="hams-cite">(Ham's p. 595)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Abdominal aortic aneurysm</strong></p>
-<ul>
-<li>At <strong>6 years</strong> after AAA repair, EVAR carries higher reintervention (<strong>29.6%</strong> vs <strong>18.1%</strong> open) with similar survival (<strong>68.9%</strong> vs <strong>69.9%</strong>); coronary disease is the leading cause of death. <span class="hams-cite">(Ham's p. 596)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Carotid CEA vs stenting age</td><td>Prefers endarterectomy over stenting above age <strong>80</strong> (p. 1214)</td><td>Prefers endarterectomy over stenting above age <strong>75</strong>; cites <strong>1.4%</strong> 30-day stroke with TCAR in ROADSTER (Ham's p. 594)</td></tr>
+<tr><td>Asymptomatic carotid stenting (CREST-2)</td><td>Advises against asymptomatic carotid stenting (pp. 1209–1210)</td><td>CREST-2: stenting outperformed medical therapy alone in asymptomatic stenosis <strong>≥70%</strong> without an age cutoff (Ham's p. 594)</td></tr>
+<tr><td>Asymptomatic carotid repair threshold</td><td>Asymptomatic CEA above <strong>70%–80%</strong> stenosis; risk <strong>&lt;3%</strong>, life expectancy <strong>&gt;5 years</strong> (p. 1214)</td><td>Accepts asymptomatic repair above <strong>60%</strong> stenosis if procedural risk <strong>≤3%</strong> and life expectancy <strong>&gt;5 years</strong> (Ham's p. 595)</td></tr>
+</tbody>
+</table>
 </div>

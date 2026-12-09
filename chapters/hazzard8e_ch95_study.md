@@ -28,6 +28,8 @@ Classic peripheral smear findings include macrocytosis alongside hypogranular, h
 
 The original International Prognostic Scoring System (IPSS) stratified MDS into four risk groups. It scored cytogenetics, marrow blast percentage, and the number of cytopenic lineages. Median survival exceeded 5 years in low-risk disease versus under 1 year in high-risk disease. The five-category **Revised IPSS (IPSS-R)** refines cytogenetics into five groups, weights blasts higher, and scores cytopenia depth.
 
+**IPSS-R prognostic scoring variables and cutoffs in MDS**
+
 | IPSS-R variable | Score 0 | Higher-score cutoffs |
 |---|---|---|
 | Cytogenetics | Very good (0) | Good (1), Intermediate (2), Poor (3), Very poor (4) |
@@ -35,6 +37,8 @@ The original International Prognostic Scoring System (IPSS) stratified MDS into 
 | Hemoglobin (g/dL) | ≥10 | 8 to <10 (1), <8 (1.5) |
 | Platelets (×10⁹/L) | ≥100 | 50 to <100 (0.5), <50 (1) |
 | Absolute neutrophil count (×10⁹/L) | ≥0.8 | <0.8 (equivalent to <800/µL; 0.5) |
+
+**IPSS-R risk groups, survival, and AML progression in MDS**
 
 | IPSS-R risk group | Total score | Median overall survival / 25% AML evolution |
 |---|---|---|
@@ -56,6 +60,8 @@ Functional measures add independent prognostic value beyond disease biology. Ass
 
 Supportive care uses red-cell transfusions, platelet transfusions, and prompt antibiotics for all patients. It forms the treatment mainstay for lower-risk or frail older adults. Select disease-modifying treatments according to **IPSS-R risk, karyotype, and fitness**.
 
+**Therapies and clinical caveats by MDS patient group**
+
 | Patient group | Therapy | Key rules and caveats |
 |---|---|---|
 | Lower-risk anemia | Erythropoiesis-stimulating agents (ESAs) | Best response if serum erythropoietin <500 mU/mL, low transfusion burden, and early start |
@@ -69,9 +75,9 @@ Supportive care uses red-cell transfusions, platelet transfusions, and prompt an
 
 > Current practice (not the book): Luspatercept is first-line in erythropoiesis-stimulating agent–naive transfusion-dependent lower-risk MDS (59% vs 31% transfusion independence vs epoetin alfa). Oral decitabine–cedazuridine and ivosidenib (*IDH1*-mutated) are also used.
 
-<div hidden data-study-aid="MDS diagnosis, IPSS-R scoring, frailty &amp; risk-adapted therapy" data-reader-metadata="study-aid"></div>
+<div hidden data-study-aid="MDS scoring and therapy" data-reader-metadata="study-aid"></div>
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1483">Hazzard p. 1483–1486</a>; Harrison 22e, pp. 816–818, Table 107-7; Greenberg et al., Blood 2012; Bernard et al., NEJM Evid 2022; <a href="https://pubmed.ncbi.nlm.nih.gov/37311468/">COMMANDS, Lancet 2023</a></p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1483">Hazzard p. 1483–1486</a>; Harrison 22e, pp. 816–818, Table 107-7; Greenberg et al. Blood 2012; Bernard et al. NEJM Evid 2022; <a href="https://pubmed.ncbi.nlm.nih.gov/37311468/">COMMANDS, Lancet 2023</a></p>
 
 ## Acute myeloid leukemia and acute promyelocytic leukemia
 
@@ -95,6 +101,8 @@ Core-binding factor leukemias carry a favorable prognosis: `inv(16)`, `t(8;21)`,
 
 Untreated or unresponsive AML is rapidly fatal, with median survival below 2 months from infection and hemorrhage. Adults aged 60 years or older face higher toxicity, and age above 75 years predicts worse outcomes. Even so, **antileukemic therapy improves survival over best supportive care (BSC)** for many older adults. Reserve supportive care alone for pre-existing frailty, limited non-AML life expectancy, or hospice preference.
 
+**AML induction regimens and maintenance by patient fitness**
+
 | Patient group | Recommended regimen | Key evidence and maintenance |
 |---|---|---|
 | Fit, minimal comorbidity | Anthracycline plus cytarabine (add midostaurin if *FLT3*-mutated) | Follow with oral azacitidine maintenance or reduced-intensity allogeneic HSCT |
@@ -115,15 +123,17 @@ Use ATRA plus arsenic trioxide (ATO) when the white blood cell (WBC) count is 10
 
 Monitor closely for APL differentiation syndrome during the first 3 weeks and treat with glucocorticoids. Treat APL aggressively even in very old or frail adults, because non-chemotherapy regimens yield high cure rates.
 
-<div hidden data-study-aid="AML and APL biology, geriatric assessment &amp; therapy" data-reader-metadata="study-aid"></div>
+<div hidden data-study-aid="AML and APL management" data-reader-metadata="study-aid"></div>
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1486">Hazzard p. 1486–1489</a>; Harrison 22e, pp. 826, 829–830, 833–834, Tables 109-2 and 109-5; DiNardo et al., NEJM 2020; Klepin et al., Blood 2013</p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1486">Hazzard p. 1486–1489</a>; Harrison 22e, pp. 826, 829–830, 833–834, Tables 109-2 and 109-5; DiNardo et al. NEJM 2020; Klepin et al. Blood 2013</p>
 
 ## Chronic myelogenous leukemia
 
 Chronic myelogenous leukemia (CML) is a myeloproliferative neoplasm with excess mature granulocytes, basophilia, eosinophilia, and marrow hypercellularity. It accounts for slightly over 10% of leukemias, with an average diagnosis age of roughly 65 years. **The Philadelphia chromosome `t(9;22)` (*BCR::ABL1*)** defines CML on peripheral-blood polymerase chain reaction (PCR) or fluorescence in situ hybridization (FISH). Bone marrow biopsy remains required for complete cytogenetic evaluation.
 
 Roughly 85% of patients present in **chronic phase**, often asymptomatic or with fatigue, weight loss, or splenomegaly-related abdominal fullness. Disease can progress through accelerated phase to blast phase, which is myeloid in 85% and lymphoid in 15%.
+
+**Chronic myelogenous leukemia phases, diagnostic criteria, and clinical features**
 
 | CML phase | Diagnostic criteria | Clinical notes |
 |---|---|---|
@@ -132,6 +142,8 @@ Roughly 85% of patients present in **chronic phase**, often asymptomatic or with
 | Blast phase | ≥20% blasts or extramedullary blast proliferation | 85% myeloid, 15% lymphoid |
 
 Oral **tyrosine kinase inhibitors (TKIs)** yield durable control over more than a decade, replacing interferon-α plus low-dose cytarabine. Second-generation agents (dasatinib, nilotinib, bosutinib) produce faster and deeper responses than imatinib without an overall-survival advantage. Daily adherence and serial PCR monitoring are essential. Allogeneic HSCT has a minimal role in older chronic-phase patients.
+
+**Tyrosine kinase inhibitor toxicities and selection in CML**
 
 | Tyrosine kinase inhibitor | Key toxicities and selection considerations |
 |---|---|
@@ -142,7 +154,7 @@ Oral **tyrosine kinase inhibitors (TKIs)** yield durable control over more than 
 
 > Current practice (not the book): Asciminib is now a first-line and T315I-mutated CML option, and treatment-free remission is possible after durable deep molecular response. European LeukemiaNet guidelines tailor therapy to survival versus remission goals.
 
-<div hidden data-study-aid="CML phases, TKI selection &amp; monitoring" data-reader-metadata="study-aid"></div>
+<div hidden data-study-aid="CML and TKI therapy" data-reader-metadata="study-aid"></div>
 
 <p class="section-sources">Sources: <a href="?chapter=95#p1489">Hazzard p. 1489–1490</a>; Harrison 22e, pp. 838, 840–841; European LeukemiaNet, Leukemia 2025</p>
 
@@ -155,6 +167,8 @@ Chronic lymphocytic leukemia (CLL) is the most common leukemia in the Western He
 CLL cells coexpress CD5, dim CD20, CD23, CD43, and weak surface immunoglobulin (`+/−`), while lacking CD10 and CD103. The peripheral smear shows small mature-appearing lymphocytes and smudge cells, so **bone marrow biopsy is usually unnecessary**. Perform a marrow biopsy only for unexplained cytopenias or before starting therapy.
 
 Exclude mantle cell lymphoma (CD5+, CD23−) using cyclin D1 or FISH for `t(11;14)`; hairy-cell leukemia is CD103++. Because marked lymphocytosis lowers the neutrophil percentage, always calculate the absolute neutrophil count (ANC). For example, 11% neutrophils at a WBC of 31.2 × 10³/µL equals 3,432/µL, not neutropenia.
+
+**Rai staging, clinical features, and management of CLL**
 
 | Rai stage | Risk and clinical features | Management and prognosis |
 |---|---|---|
@@ -176,7 +190,7 @@ Autoimmune hemolytic anemia (**AIHA**) is the most common autoimmune cytopenia i
 
 > Current practice (not the book): Second-generation Bruton tyrosine kinase inhibitors (acalabrutinib, zanubrutinib) cause less atrial fibrillation, hypertension, and bruising than ibrutinib. Noncovalent pirtobrutinib follows covalent inhibitors and venetoclax.
 
-<div hidden data-study-aid="CLL diagnosis, Rai staging, targeted therapy &amp; autoimmune complications" data-reader-metadata="study-aid"></div>
+<div hidden data-study-aid="CLL staging and therapy" data-reader-metadata="study-aid"></div>
 
 <p class="section-sources">Sources: <a href="?chapter=95#p1490">Hazzard p. 1490–1492, 1497</a>; Harrison 22e, pp. 852–856, Table 112-3; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8547923/">ELEVATE-RR, 2021</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/36511784/">ALPINE, 2023</a></p>
 
@@ -194,6 +208,8 @@ Predisposing infectious and immune factors increase NHL risk. Key triggers inclu
 
 **An excisional or incisional core lymph node biopsy is preferred** for lymphoma diagnosis and classification. Fine-needle aspiration (FNA) may initially distinguish reactive nodes, carcinoma, and lymphoma, but it cannot determine subtype. Subtyping requires intact architecture for immunohistochemistry, flow cytometry, FISH, and molecular studies.
 
+**Signature chromosomal translocations and genes in lymphoma subtypes**
+
 | Lymphoma subtype | Signature translocation | Genes and clinical pearl |
 |---|---|---|
 | Burkitt lymphoma | `t(8;14)(q24;q32)` | *MYC* / *IGH*; also `t(8;22)`, `t(2;8)` |
@@ -208,6 +224,8 @@ Predisposing infectious and immune factors increase NHL risk. Key triggers inclu
 
 The **Lugano classification** integrates `¹⁸F-FDG PET-CT` (18F-fluorodeoxyglucose positron emission tomography–computed tomography) into staging. It drops A/B suffixes except in Hodgkin lymphoma (HL). Omit routine marrow biopsy in HL and most diffuse large B-cell lymphoma (DLBCL) if PET-CT shows no bone disease. End-of-treatment complete metabolic response equals complete remission despite residual masses, and routine surveillance imaging is discouraged.
 
+**Prognostic scoring indices and adverse variables in lymphoma**
+
 | Index | Lymphoma | Adverse scoring variables |
 |---|---|---|
 | International Prognostic Index (IPI) | DLBCL | Age >60, stage III/IV, performance status >1, LDH > upper limit of normal (ULN), >1 extranodal site |
@@ -216,7 +234,7 @@ The **Lugano classification** integrates `¹⁸F-FDG PET-CT` (18F-fluorodeoxyglu
 
 Because 60%–70% of older NHL patients have comorbidities, societies recommend **comprehensive geriatric assessment (CGA)** over performance status alone. In DLBCL over 69 years, CGA-fit patients (46%) achieved 84% survival versus 47% in nonfit patients (p < 0.0001). Frail patients gained no benefit from curative-intent therapy. The simplified Fondazione Italiana Linfomi (FIL) CGA scores age ≥80 years, Cumulative Illness Rating Scale–Geriatrics (CIRS-G), ADLs, and IADLs.
 
-<div hidden data-study-aid="Lymphoma biopsy, signature translocations, staging &amp; prognostic scores" data-reader-metadata="study-aid"></div>
+<div hidden data-study-aid="Lymphoma biopsy and staging" data-reader-metadata="study-aid"></div>
 
 ### Diffuse large B-cell lymphoma
 
@@ -230,6 +248,8 @@ A 1-week corticosteroid plus vincristine prephase reduced early treatment mortal
 
 Histologic transformation to DLBCL occurs in up to 50% overall (~3% per year), reducing median survival below 2 years. Suspect transformation with rapid nodal growth, new B symptoms, hypercalcemia, or elevated LDH, Ki-67, or standardized uptake value (SUV). Transformed disease requires DLBCL-directed therapy.
 
+**GELF criteria defining high tumor burden in lymphoma**
+
 | GELF category | High-tumor-burden threshold |
 |---|---|
 | Nodal or organ bulk | ≥3 nodal sites ≥3 cm, single site ≥7 cm, symptomatic splenomegaly, or serous effusion |
@@ -240,9 +260,9 @@ Histologic transformation to DLBCL occurs in up to 50% overall (~3% per year), r
 
 > Current practice (not the book): Polatuzumab frontline therapy, second-line CAR-T, and bispecific antibodies expand diffuse large B-cell lymphoma options. Phosphoinositide 3-kinase inhibitors are withdrawn in follicular lymphoma. Nivolumab–AVD outperforms brentuximab–AVD in advanced Hodgkin lymphoma.
 
-<div hidden data-study-aid="DLBCL, follicular lymphoma &amp; Hodgkin lymphoma management" data-reader-metadata="study-aid"></div>
+<div hidden data-study-aid="DLBCL follicular Hodgkin therapy" data-reader-metadata="study-aid"></div>
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1492">Hazzard p. 1492–1501</a>; Harrison 22e, pp. 860–865, 869–870, 893, Table 113-4; Cheson et al., JCO 2014; Tucci et al.; Evens et al., JCO 2018</p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1492">Hazzard p. 1492–1501</a>; Harrison 22e, pp. 860–865, 869–870, 893, Table 113-4; Cheson et al. JCO 2014; Tucci et al.; Evens et al. JCO 2018</p>
 
 ## Plasma cell disorders
 
@@ -251,6 +271,8 @@ Histologic transformation to DLBCL occurs in up to 50% overall (~3% per year), r
 Plasma cell disorders produce a clonal **monoclonal protein (M-protein)**, most often an intact immunoglobulin. About 20% of myelomas produce light chains only, and rarely heavy chains only. Serum protein electrophoresis (SPEP) quantifies an M-spike but can miss light-chain myeloma. Low total protein with normal albumin on serum testing is a key clue to light-chain myeloma.
 
 Serum immunofixation (SIFE) confirms protein clonality and immunoglobulin class. Obtain 24-hour urine electrophoresis and immunofixation because urine dipsticks miss Bence Jones protein. The serum free light chain (FLC) assay measures excess kappa or lambda chains. A normal κ/λ ratio is 0.26–1.65, and renal impairment raises both light-chain levels similarly.
+
+**Diagnostic criteria and progression risk in plasma cell disorders**
 
 | Disorder | M-protein and marrow criteria | End-organ status and progression |
 |---|---|---|
@@ -271,7 +293,7 @@ Serum immunofixation (SIFE) confirms protein clonality and immunoglobulin class.
 
 > Current practice (not the book): In AQUILA, subcutaneous daratumumab reduced progression to active myeloma or death versus active monitoring in high-risk smoldering myeloma.
 
-<div hidden data-study-aid="Monoclonal protein testing, MGUS, smoldering &amp; multiple myeloma criteria" data-reader-metadata="study-aid"></div>
+<div hidden data-study-aid="MGUS smoldering and myeloma" data-reader-metadata="study-aid"></div>
 
 ### Active multiple myeloma, solitary plasmacytoma, and AL amyloidosis
 
@@ -280,6 +302,8 @@ Multiple myeloma is the second most common hematologic malignancy and is virtual
 Low-dose whole-body CT, `¹⁸F-FDG PET-CT`, or whole-body MRI replace skeletal surveys alone. Nuclear bone scans are typically negative in purely lytic bone disease. Staging uses the **Revised International Staging System (R-ISS)** alongside the International Myeloma Working Group (IMWG) frailty score. Select fit adults younger than 75 years remain candidates for high-dose therapy with autologous stem cell transplantation (ASCT).
 
 The R-ISS incorporates serum albumin, β2-microglobulin, LDH, and high-risk cytogenetics. High-risk cytogenetics include `t(4;14)`, `t(14;16)`, and `del(17p)`. The IMWG frailty score evaluates age above 80 years, ADLs, IADLs, and comorbidities.
+
+**Myeloma drug dosing, renal adjustments, and key toxicities**
 
 | Agent or strategy | Dosing and renal rules | Toxicities and prophylaxis |
 |---|---|---|
@@ -304,7 +328,7 @@ Always type the amyloid deposit so transthyretin (ATTR) amyloidosis is not misse
 
 > Current practice (not the book): Four-drug anti-CD38 induction, B-cell maturation antigen CAR-T, and bispecific antibodies expand myeloma therapy. Mass spectrometry types amyloid, and daratumumab plus cyclophosphamide–bortezomib–dexamethasone is frontline for AL amyloidosis.
 
-<div hidden data-study-aid="Active myeloma therapy, renal dosing, skeletal protection, plasmacytoma &amp; AL amyloidosis" data-reader-metadata="study-aid"></div>
+<div hidden data-study-aid="Myeloma therapy and amyloidosis" data-reader-metadata="study-aid"></div>
 
 <p class="section-sources">Sources: <a href="?chapter=95#p1501">Hazzard p. 1501–1506</a>; Harrison 22e, pp. 888–895, 898, Table 116-1; <a href="https://pubmed.ncbi.nlm.nih.gov/39652675/">AQUILA</a>; <a href="https://www.pi.amgen.com/united_states/xgeva/xgeva_pi.pdf">Xgeva prescribing information, 2026</a></p>
 

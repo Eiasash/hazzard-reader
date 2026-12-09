@@ -16,6 +16,8 @@ Global prevalence is 10% to 12%, representing up to 384 million cases in 2010. B
 
 Respiratory symptoms are common in older adults and predict inactivity and death. Dyspnea also predicts disability in activities of daily living (ADLs). However, **symptoms do not prove airflow obstruction** because many symptomatic patients have normal spirometry.
 
+**Prevalence and prognosis of respiratory symptoms in older adults**
+
 | Indicator | Frequency in older adults or COPD | Clinical significance |
 |---|---|---|
 | Dyspnea | One-third of older adults | Predicts inactivity, ADL disability, and death |
@@ -47,6 +49,8 @@ Healthy aging shifts respiratory mechanics in the same direction as COPD, only l
 Aging lowers forced expiratory volume in 1 second (FEV₁) about 30 mL/year. Forced vital capacity (FVC) falls less, so FEV₁/FVC declines. Residual volume (RV) and functional residual capacity (FRC) rise. Total lung capacity (TLC) stays unchanged or lower.
 
 Maximum breathing capacity (MBC) falls with FEV₁. Resting arterial oxygen (PaO₂) drops from 100 (ages 18–24) to **89 mm Hg (age ≥65)**. Arterial carbon dioxide (PaCO₂) stays normal at rest and during exercise because MBC compensates.
+
+**Lung physiology in healthy aging versus COPD**
 
 | Feature | Healthy aging | COPD |
 |---|---|---|
@@ -85,6 +89,8 @@ Early disease stems from oxidant-antioxidant imbalance, protease-antiprotease im
 
 Extrapulmonary effects of normal aging and COPD move in the same direction. Together they independently raise disability, hospitalizations, and mortality beyond airflow obstruction alone.
 
+**Extrapulmonary impairments in normal aging versus COPD**
+
 | System | Normal aging | Added COPD impairment |
 |---|---|---|
 | Cardiovascular | Lower cardiac output, higher arterial stiffness and resistance | Cor pulmonale, lower left ventricular preload, heart failure |
@@ -117,6 +123,8 @@ Diagnosing COPD requires compatible symptoms and exposures plus incompletely rev
 Aging lowers FEV₁/FVC and widens spirometric variability by ≥50% from age 40 to 80. Because the fixed GOLD ratio (<0.70) ignores aging, **GOLD labels 37.7% of older adults obstructed**. These extra cases occur mainly in healthy never-smokers aged ≥65. They show no excess symptoms, mobility impairment, hospitalizations, or mortality.
 
 Age-adjusted criteria use the lower limit of normal (LLN, 5th percentile) or GLI Z-scores up to age 95. Global Lung Initiative (GLI) Z-score obstruction (<−1.64) predicts symptoms, frailty, hospitalization, and mortality. Severe obstruction sits below −2.55 (0.5th percentile).
+
+**Spirometry diagnostic criteria for COPD in older adults**
 
 | Diagnostic standard | Obstruction cutoff | Severity bands and older-adult performance |
 |---|---|---|
@@ -162,6 +170,8 @@ Patients average 3.7 chronic conditions and 35 filled prescriptions yearly. Cogn
 - **Opiates and benzodiazepines:** Depress ventilation and raise aspiration risk.
 - **Statins and β-blockers:** Statins risk muscle myopathy, while β-blockers can worsen heart failure or bradycardia.
 
+**Autopsy causes of death during COPD exacerbations**
+
 | Autopsy cause of death (n = 43 flares) | Share of deaths |
 |---|---|
 | Heart failure | 37% |
@@ -169,7 +179,16 @@ Patients average 3.7 chronic conditions and 35 filled prescriptions yearly. Cogn
 | Pulmonary thromboembolism | 21% |
 | Respiratory failure | 14% |
 
-<p class="section-sources">Sources: <a href="?chapter=81#p1235">Hazzard pp. 1235–1236</a>, <a href="?chapter=81#p1242">pp. 1242–1247</a>, <a href="?chapter=81#book-table-81-4">Tables 81-4</a>–<a href="?chapter=81#book-table-81-8">81-8</a>; Stanojevic et al., Eur Respir J 2022; GOLD 2027 report (PDF pp. 25–26, 56–57, 79); Harrison 22e (pp. 2207, 2254–2257, Table 303-1).</p>
+```chart
+type: bar
+title: Autopsy causes of death in hospitalized COPD flares (%)
+Heart failure | 37% | p. 1247
+Pneumonia | 28% | p. 1247
+Pulmonary thromboembolism | 21% | p. 1247
+Respiratory failure | 14% | p. 1247
+```
+
+<p class="section-sources">Sources: <a href="?chapter=81#p1235">Hazzard pp. 1235–1236</a>, <a href="?chapter=81#p1242">pp. 1242–1247</a>, <a href="?chapter=81#book-table-81-4">Tables 81-4</a>–<a href="?chapter=81#book-table-81-8">81-8</a>; Stanojevic et al. Eur Respir J 2022; GOLD 2027 report (PDF pp. 25–26, 56–57, 79); Harrison 22e (pp. 2207, 2254–2257, Table 303-1).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-e53fe32921107e7f9d4490f5">Asked 1x · 2026</a></p>
 
 ## Stable COPD: inhaler selection and pharmacotherapy
@@ -187,6 +206,8 @@ Physical barriers also disrupt delivery. Weak grip impairs pressurized metered-d
 Device choice depends on cognition, caregiver support, command-following, and PIF. Dry powder inhalers (DPIs) require PIF above 45 L/min, whereas soft-mist inhalers (SMIs) need a gentle breath. If an impaired patient lacks caregiver help, weigh nonuse risk against benefit.
 
 ![Figure 81-2: Algorithm for inhaler selection by cognition, teach-back, caregiver support, and PIF (p. 1248)](hazzard8e_ch81_figure81-2.webp)
+
+**Inhaler device selection and lung delivery in COPD**
 
 | Device option | Patient fit and flow requirement | Lung delivery and notes |
 |---|---|---|
@@ -224,6 +245,8 @@ ICS adverse effects depend on dose and duration. Technique, frailty, and calcium
 
 Reserve oral and biologic therapies for persistent symptoms or flares despite optimal inhaled treatment. Each agent carries distinct geriatric risks:
 
+**Adjunctive oral and airway therapies in stable COPD**
+
 | Agent and dose | Primary indication | Key cautions |
 |---|---|---|
 | Roflumilast 500 micrograms daily (oral PDE-4 inhibitor) | Severe obstruction (FEV₁ <50%) with chronic bronchitis and flares | Ineffective in emphysema; more nausea, diarrhea, weight loss at age ≥65 |
@@ -251,6 +274,8 @@ The textbook schedule gives **PCV13 followed once by PPSV23** after age 65. Pair
 
 Smoking cessation slows lung decline and cuts exacerbations and mortality at **any age**, with young-adult quit rates. Use the 5 A's (Ask, Advise, Assess, Assist, Arrange) with medication at every visit. Hospitalized smokers need nicotine replacement therapy (NRT) to prevent withdrawal.
 
+**Smoking cessation medications, clinical fit, and cautions**
+
 | Cessation drug | Best clinical fit | Key cautions and notes |
 |---|---|---|
 | Nicotine replacement (NRT) | Preferred in bipolar disorder; hospital withdrawal | Avoid after recent myocardial infarction or stroke |
@@ -262,6 +287,8 @@ Smoking cessation slows lung decline and cuts exacerbations and mortality at **a
 Needing long-term oxygen therapy (LTOT) signals poor prognosis. **Daily LTOT improves survival only in severe resting hypoxemia.** LOTT showed no survival or hospitalization benefit in moderate resting or isolated exertional desaturation.
 
 Pulse oxygen saturation (SpO₂) and arterial oxygen guide LTOT dosing. Noninvasive positive pressure ventilation (NPPV) treats overlap sleep apnea with continuous positive airway pressure (CPAP). Bilevel positive airway pressure (BPAP) treats acute hypercapnic acidosis.
+
+**Criteria for long-term and nocturnal oxygen therapy**
 
 | Support modality | Threshold criteria | Duration and clinical rule |
 |---|---|---|
@@ -286,6 +313,17 @@ Consider chronic nocturnal noninvasive ventilation (NIV) after prior assisted ve
 - **Mental status or anatomy:** Severe encephalopathy, combativeness, facial trauma, mask intolerance, or recent gastroesophageal surgery.
 - **Structural caution:** Use caution with giant bullae because of pneumothorax risk.
 
+**Long-term oxygen and NIV initiation flow**
+
+```flow
+Resting PaO2 ≤55 mm Hg or SpO2 ≤88% (or ≤59 / ≤89% with cor pulmonale, pulmonary HTN, or Hct >55%)? (p. 1256)
+yes: Prescribe daily LTOT at least 16 h/day to improve survival (p. 1256)
+no: Check exertional desaturation (≤55 mm Hg / ≤88% with O2 improvement) or sleep desaturation >5 min (p. 1256)
+Acute hypercarbia (PaCO2 >45–50 mm Hg) with acidosis and no contraindications -> start BPAP (p. 1257)
+Persistent PaCO2 >53 mm Hg ≤4 weeks post-flare -> add home NIV to cut readmission and death (p. 1257)
+Daytime PaCO2 ≥50 mm Hg or sleep hypoventilation >5 min on ≥2 L/min O2 -> consider nocturnal NPPV (p. 1257)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=81#p1255">Hazzard pp. 1255–1257</a>, <a href="?chapter=81#book-table-81-11">Table 81-11</a>; GOLD 2027 report (PDF pp. 73–75, 98–101); Harrison 22e (p. 2259); <a href="https://www.gov.il/BlobFolder/policy/influenza/he/files_publications_units_epidemiology_vaccine_guidelines_360_Influenza.pdf">Israel MoH Influenza</a>; <a href="https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/pneumonia-vaccine/">Israel MoH PCV20</a>; <a href="https://www.gov.il/BlobFolder/policy/mr09-2026/he/files_circulars_mr_mr09-2026.pdf#page=10">Israel MoH Adult Vaccines</a>; <a href="https://www.gov.il/BlobFolder/policy/rsv-vaccine/he/files_publications_units_epidemiology_vaccine_guidelines_380_RSV_vaccine.pdf#page=8">Israel MoH RSV</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f94957c688e051f74a5dd7d3,mcq-6a3a4989b7a53b19593f44a7,mcq-26e8f15baa3a145e21c8d533">Asked 3x · 2024, 2023</a></p>
 
@@ -304,6 +342,8 @@ PR improves exercise capacity and quality of life. Key benefits and referral rul
 ### Volume reduction and lung transplantation
 
 Selected severe emphysema patients may receive lung volume reduction surgery (LVRS), bronchoscopic valves or coils, or lung transplantation. Median survival after lung transplantation is 5 to 6 years. *Exam trap:* **Avoid surgical LVRS** in high-risk homogeneous emphysema with severely reduced FEV₁ or DLCO.
+
+**Lung volume reduction and transplant criteria in COPD**
 
 | Intervention | Ideal or referral criteria | Contraindications and risks |
 |---|---|---|
@@ -342,6 +382,8 @@ Diagnosis is clinical, so always rule out acute mimics. Targeted tests also guid
 
 Site of care matches flare severity and home support. Escalate a short-acting β₂-agonist (with or without ipratropium) in every flare:
 
+**Care setting indications for acute COPD exacerbations**
+
 | Care setting | Clinical indications |
 |---|---|
 | Outpatient | Mild flare with one symptom change and no respiratory failure |
@@ -349,6 +391,8 @@ Site of care matches flare severity and home support. Escalate a short-acting β
 | Intensive care (ICU) | Impending respiratory failure |
 
 Use nebulizers in severe dyspnea or cognitive impairment. Hold long-acting bronchodilators briefly if arrhythmia threatens. For moderate-to-severe flares, give **oral prednisone 40 mg/day for 5 days**. This matches a 7- to 14-day taper with shorter stays; delirium rises above 60 mg/day.
+
+**Severity and antibiotic selection in acute COPD exacerbations**
 
 | Severity | Clinical criteria | Empiric antibiotics (3–7 d, or 10–14 d in bronchiectasis) |
 |---|---|---|
@@ -372,6 +416,18 @@ Reserve intubation for severe failure aligned with care goals (hospital mortalit
 
 Coronavirus disease 2019 (COVID-19) does not clearly raise SARS-CoV-2 acquisition in COPD. However, infection increases hospitalization, ICU admission, respiratory failure, and possibly death. Continue baseline inhalers, monitor oxygenation, treat COVID-19 per guidance, and give messenger RNA (mRNA) vaccines.
 
+**Acute COPD exacerbation triage and therapy flow**
+
+```flow
+Acute dyspnea, sputum volume, or purulence -> exclude pneumonia, PE, and heart failure (p. 1260)
+Escalate SABA (with or without ipratropium); consider nebulizer for severe dyspnea or cognitive impairment (p. 1260)
+Moderate-to-severe flare (≥2 cardinal symptoms)? (p. 1260)
+yes: Add prednisone 40 mg/day for 5 days (avoid >60 mg/day) and antibiotics for 3–7 days (p. 1261)
+no: Continue maintenance inhalers and short-acting bronchodilators without antibiotics (p. 1260)
+Titrate O2 to SaO2 >88%; use NPPV for impending respiratory failure unless contraindicated (p. 1261)
+Before discharge -> refer to PR, reconcile medications, assess O2/NIV, and review care goals (p. 1261)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=81#p1236">Hazzard p. 1236</a>, <a href="?chapter=81#p1259">pp. 1259–1262</a>, <a href="?chapter=81#book-table-81-12">Table 81-12</a>, <a href="?chapter=81#book-table-81-13">Table 81-13</a>; IDSA seasonal influenza guideline 2019; GOLD 2027 report (PDF pp. 114–116, 125–129); Harrison 22e (p. 2259).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1f85de60d97070cafa120390,mcq-5db8763148c6144657ed06fc">Asked 2x · 2025, 2024</a></p>
 
@@ -388,6 +444,8 @@ Very severe obstruction alone (FEV₁ <30% predicted or Z-score <−2.55) is ins
 - **Surprise question:** Answering "no" to "Would you be surprised if this patient died in the next 12 months?"
 
 Respiratory symptoms affect up to 98% of patients with advanced COPD. Yet measured SpO₂ often correlates poorly with breathlessness. Continue symptom-relieving inhalers and smoking cessation while deprescribing non-comfort drugs.
+
+**Palliative symptom management in advanced COPD**
 
 | Symptom (prevalence) | Non-drug and core care | Medications and cautions |
 |---|---|---|
@@ -411,7 +469,18 @@ For refractory nausea, exclude constipation or obstruction first, then use halop
 
 Break distressing news using the **SPIKES** framework: Setting, Perception, Invitation, Knowledge without jargon, Empathy, and Strategy with summary. Elicit what matters most during an unhurried visit with a trusted clinician. Complete an advance directive and name a healthcare proxy early.
 
-<p class="section-sources">Sources: <a href="?chapter=81#p1262">Hazzard pp. 1262–1264</a>, <a href="?chapter=81#book-table-81-14">Table 81-14</a>, <a href="?chapter=88#p1391">Ch. 88 p. 1391</a>; Ekström et al., JAMA 2022 (BEAMS); GOLD 2027 report (PDF p. 103); AGS Beers Criteria 2023.</p>
+```chart
+type: bar
+title: Symptom prevalence in advanced COPD (%)
+Dyspnea | 94% | p. 1263
+Fatigue or weakness | 68% | p. 1263
+Anorexia | 67% | p. 1263
+Pain | 54% | p. 1263
+Constipation | 44% | p. 1263
+Sleep disturbances | 40% | p. 1263
+```
+
+<p class="section-sources">Sources: <a href="?chapter=81#p1262">Hazzard pp. 1262–1264</a>, <a href="?chapter=81#book-table-81-14">Table 81-14</a>, <a href="?chapter=88#p1391">Ch. 88 p. 1391</a>; Ekström et al. JAMA 2022 (BEAMS); GOLD 2027 report (PDF p. 103); AGS Beers Criteria 2023.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-765f7737231c2578f2a85a38">Asked 1x · 2024</a></p>
 
 ## Book quirks
@@ -429,45 +498,44 @@ Break distressing news using the **SPIKES** framework: Setting, Perception, Invi
 
 ### What the exam asked
 
-- **2026:** Fixed GOLD ratio (FEV₁/FVC <0.70) overdiagnoses COPD because aging lowers it. Use GLI Z-score below −1.64.
-- **2025:** In winter exacerbations without prior-year admission or antibiotics, test for influenza (antivirals indicated). Positive rhinovirus PCR never excludes bacteria, procalcitonin is discouraged, and culture waits for failure or *Pseudomonas* risk.
-- **2024:** Moderate exacerbations (dyspnea plus purulent sputum without failure) need short-acting bronchodilators. Add oral prednisone 40 mg/day for 5 days and oral antibiotics.
-- **2024:** Theophylline has a narrow window, and clearance falls with age, heart failure, cirrhosis, and ciprofloxacin. Toxicity causes tachyarrhythmias and seizures without prior epilepsy.
-- **2024:** Haloperidol treats refractory nausea in advanced illness after ondansetron and metoclopramide fail. Exclude constipation or obstruction first.
-- **2024, 2023:** Daily oxygen (≥16 hours/day) requires resting PaO₂ ≤55 mm Hg or SpO₂ ≤88%. Use ≤59 mm Hg or ≤89% with heart failure, cor pulmonale, pulmonary hypertension, or hematocrit >55%.
-- **2024, 2023:** Inhaled corticosteroids (ICS) raise pneumonia (1.2–1.6×), dysphonia, candidiasis, cataracts, and indirect falls. Doses >1000 micrograms/day fluticasone-equivalent cause osteoporosis, not upper gastrointestinal bleeding.
-- **2023:** Textbook pneumococcal schedule (>65 years) gave PCV13 then PPSV23 once, never every 5 years. Current practice recommends one PCV20 dose (≥65, or ≥18 with lung disease).
-- **2023, 2020:** Cognitive impairment (MMSE <24, failed pentagons, EXIT-25 ≥15) prompts teach-back. With a caregiver and command failure or low PIF, choose a nebulizer (DPIs need >45 L/min).
-- **2021:** Normal aging compounds COPD: cardiac output falls while peripheral resistance, pulmonary arterial pressure, and osteoporosis risk rise.
-- **2020:** After hospitalization, refer to pulmonary rehabilitation to cut readmissions. Starting within 90 days improves survival, and benefit holds above age 70.
+- **2025:** In winter exacerbations without prior-year admission or antibiotics, test for influenza; positive rhinovirus polymerase chain reaction (PCR) never excludes bacteria, procalcitonin is discouraged, and routine sputum culture waits for failure or *Pseudomonas* risk.
+- **2024:** Theophylline toxicity causes tachyarrhythmias and seizures without prior epilepsy; clearance falls with heart failure, cirrhosis, hypothyroidism, cimetidine, and ciprofloxacin.
+- **2024:** Haloperidol treats refractory nausea in advanced illness after ondansetron and metoclopramide fail; exclude constipation or obstruction first.
+- **2024, 2023:** Inhaled corticosteroids (ICS) link to dysphonia, candidiasis, cataracts, and indirect falls, not upper gastrointestinal bleeding.
+- **2021:** Aging compounds chronic obstructive pulmonary disease (COPD) by lowering cardiac output while raising peripheral resistance, pulmonary arterial pressure, and osteoporosis risk.
 
 ### Must-know thresholds and rules
 
-Global COPD prevalence is 10% to 12%, with 20% to 40% never-smokers and 480 million affected. Aging lowers FEV₁ about 30 mL/year and drops resting PaO₂ from 100 to 89 mm Hg. Arterial PaCO₂ remains normal.
-
-Extrapulmonary disease doubles frailty, adding muscle dysfunction (30%) and sarcopenia (22%, 63% in nursing homes). Left ventricular dysfunction affects 40% of ventilated patients. Patients average 3.7 conditions and 35 prescriptions yearly.
-
-Postmortem flare deaths (n = 43) were mostly cardiovascular and infectious. Causes were heart failure (37%), pneumonia (28%), pulmonary embolism (21%), and respiratory failure (14%).
-
-| Domain | Book threshold | Rule or update |
+| Measure | Value | Page / Asked |
 |---|---|---|
-| Obstruction | GOLD <0.70 (37.7%) vs GLI Z <−1.64 (15.4%) | Lower limit 5th percentile (19.2%), GLI to age 95 |
-| Severity | GLI Z ≥−1.64, −1.64 to −2.55, <−2.55 | 2022 Z-scores (−1.65, −2.51, <−4.1), GOLD <30% very severe |
-| Preserved ratio & types | Normal ratio, low FEV₁ + inflammation | GOLD 2027 ratio ≥0.70 + FEV₁ <80%, eosinophils ≥300, AAT <11 µmol/L |
-| Sleep / exercise O₂ | Sleep ≤55/≤88% >5 min or fall >10/>5% | Exertional ≤55/≤88% needs relief; confirm home O₂ 2×/3 wk (≥15 h/d) |
-| Ventilation | Acute PaCO₂ >45–50, chronic ≥50 mm Hg | Acidosis >45 + pH ≤7.35; post-flare >53 (≤4 wk) cuts 12-mo death |
-| Surgery & transplant | LVRS FEV₁ <50%, RV >150%–200% | Avoid ≤20% + homogeneous/DLCO ≤20% (16% vs 0%); transplant <25%, BODE >5, BMI >35 |
+| Obstruction cutoff (GOLD vs GLI) | GOLD FEV₁/FVC <0.70 mislabels aging; GLI Z-score <−1.64 (5th percentile, to age 95) | [p. 1236](?chapter=81#p1236) · 2026 |
+| Prevalence by criterion | GOLD <0.70: 37.7%; GLI Z <−1.64: 15.4%; ATS/ERS LLN (<5th percentile): 19.2% | [p. 1244](?chapter=81#p1244) · 2026 |
+| *Pseudomonas* culture triggers | Hospitalization ≤3 mo, ≥4 antibiotic courses/yr, or severe obstruction | [p. 1260](?chapter=81#p1260) · 2025 |
+| Moderate flare regimen | ≥2 symptoms (dyspnea, sputum volume, purulence), no failure; SABA + oral antibiotic | [p. 1260](?chapter=81#p1260) · 2024 |
+| Flare prednisone & delirium | Oral 40 mg/day × 5 d (noninferior to 7–14 d taper); delirium more likely >60 mg/day | [p. 1261](?chapter=81#p1261) · 2024 |
+| Daily LTOT (uncomplicated) | Resting PaO₂ ≤55 mm Hg or SpO₂ ≤88% for ≥16 h/day (survival benefit) | [p. 1256](?chapter=81#p1256) · 2024 |
+| Theophylline & ciprofloxacin | 8–12 µg/mL (mg/L) target; ciprofloxacin doubles hospitalization risk | [p. 1255](?chapter=81#p1255) · 2024 |
+| ICS pneumonia risk | 1.2–1.6-fold higher risk (highest with frailty, low BMI, high dose) | [p. 1254](?chapter=81#p1254) · 2024 |
+| Daily LTOT (complicated) | PaO₂ ≤59 mm Hg or SpO₂ ≤89% with heart failure, cor pulmonale, pulmonary hypertension, or hematocrit >55% | [p. 1256](?chapter=81#p1256) · 2023 |
+| ICS bone loss & deposition | Accelerated bone loss/fracture >1000 µg/day fluticasone-equivalent; 60%–90% oropharyngeal | [p. 1253](?chapter=81#p1253) · 2023 |
+| Textbook pneumococcal schedule | PCV13 (>65 yr or high-risk) + PPSV23 once (never every 5 yr) | [p. 1256](?chapter=81#p1256) · 2023 |
+| Cognitive screen & nebulizer | MMSE <24, failed pentagons, or EXIT-25 ≥15; command failure + caregiver → nebulizer | [p. 1248](?chapter=81#p1248) · 2023, 2020 |
+| DPI flow & deposition | PIF >45 L/min (10%–40% lung, up to 80% oropharyngeal) | [p. 1255](?chapter=81#p1255) · 2023 |
+| Pulmonary rehab post-flare | ≤90 d post-hospitalization links to survival gain; >70 yr benefit equally | [p. 1258](?chapter=81#p1258) · 2020 |
+| Global COPD burden | 10%–12% (up to 384 million, 2010), estimated half ≥75 yr by 2030; 2/3 bronchitis & 1/2 diagnosed COPD have normal spirometry | [p. 1235](?chapter=81#p1235) |
+| Never-smokers & FEV₁ decline | Estimated 20%–40% never-smokers worldwide; healthy FEV₁ falls ~30 mL/yr | [p. 1237](?chapter=81#p1237) |
+| Normal aging gas exchange | Resting PaO₂ drops 100 to 89 mm Hg (≥65 yr); PaCO₂ stays normal | [p. 1238](?chapter=81#p1238) |
+| Chronic bronchitis & bronchiectasis | Cough/sputum ≥3 mo/yr × 2 yr; bronchiectasis in up to 30% | [p. 1239](?chapter=81#p1239) |
+| Extrapulmonary burden | Frailty ~2-fold; muscle dysfunction ~30%; sarcopenia ~22% (up to 63% nursing homes); ~40% left ventricular dysfunction if ventilated | [p. 1241](?chapter=81#p1241) |
+| Multimorbidity & flare deaths | Mean 3.7 conditions, 35 prescriptions/yr; autopsies (n = 43): heart failure 37%, pneumonia 28%, pulmonary embolism 21%, respiratory failure 14% | [p. 1247](?chapter=81#p1247) |
+| GLI & GOLD severity grades | GLI FEV₁ Z-score: ≥−1.64 mild, −1.64 to −2.55 moderate, <−2.55 severe; GOLD <50% (<30% very severe) | [p. 1244](?chapter=81#p1244) |
+| Phenotype & AAT cutoffs | Flares ≥2/yr; overlap ≥10 pack-yr; eosinophils >200–300/µL; suspect AAT ≤45 yr, treat <11 µmol/L (≥18 yr) | [p. 1246](?chapter=81#p1246) |
+| Inhaler adherence & delivery | Nonadherence 50%–60%; lung delivery: SMI 40%–60%, DPI 10%–40%, pMDI 10%–20% | [p. 1255](?chapter=81#p1255) |
+| ICS add-on & LABA/LAMA watch | Add ICS ≥300/µL (nearly 40% eosinophilic; >2 flares/yr survival benefit); cardiac watch 30 d | [p. 1253](?chapter=81#p1253) |
+| ICS stop & roflumilast criteria | Consider stopping ICS <300 (<100/µL) or >1 yr flare-free; roflumilast if FEV₁ <50% + bronchitis | [p. 1254](?chapter=81#p1254) |
 
-| Therapy / flare | Dose or cutoff | Caution or update |
-|---|---|---|
-| Inhalers | DPI PIF >45 L/min (10%–40% lung) | Soft-mist 40%–60%, pMDI 10%–20%, nonadherence 50%–60%, 30-d watch |
-| Add-on drugs | Roflumilast 500 µg (FEV₁ <50% + bronchitis) | Azithromycin 250 mg (5% hearing loss), theophylline 8–12 mg/L |
-| Flare drugs | Prednisone 40 mg/d × 5 d, antibiotics 3–7 d | Delirium >60 mg/d, bronchiectasis 10–14 d, GOLD 5–7 d (≤5 d outpatient) |
-| Resistant risk | Nursing home, care ≤90 d, FEV₁ <30% (Z <−2.55) | Culture if admission ≤3 mo or ≥4 courses/yr; O₂ 88%–92% (textbook >88%), intubated mortality 17%–49% |
-| Vaccines | MoH: flu (high-dose ≥65), PCV20 (≥65/18+), RSV ≥60 | Textbook: influenza 24.2% benefit, PCV13 then PPSV23 once |
-| Palliative care | Survival 14 vs 21 yr, morphine 10–30 mg | Dyspnea 94%, pain 20%–70%; 2022 morphine negative, Beers avoids benzodiazepines/Z-drugs |
 
-<p class="section-sources">Sources: <a href="?chapter=81#p1235">Hazzard pp. 1235–1264</a>, <a href="?chapter=81#book-table-81-5">Tables 81-5</a>, <a href="?chapter=81#book-table-81-11">81-11</a>, <a href="?chapter=81#book-table-81-13">81-13</a>, <a href="?chapter=81#book-table-81-14">81-14</a>, <a href="?chapter=81#book-figure-81-2">Figure 81-2</a>; GOLD 2027; Harrison 22e; Israel MoH.</p>
+<p class="section-sources">Sources: <a href="?chapter=81#p1235">Hazzard pp. 1235–1264</a>, <a href="?chapter=81#book-table-81-5">Tables 81-5</a>, <a href="?chapter=81#book-table-81-7">81-7</a>, <a href="?chapter=81#book-table-81-10">81-10</a>, <a href="?chapter=81#book-table-81-11">81-11</a>, <a href="?chapter=81#book-table-81-13">81-13</a>, <a href="?chapter=81#book-table-81-14">81-14</a>, <a href="?chapter=81#book-figure-81-2">Figure 81-2</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e53fe32921107e7f9d4490f5,mcq-1f85de60d97070cafa120390,mcq-5db8763148c6144657ed06fc,mcq-d70f2a703a025f91d3f9a0c2,mcq-f94957c688e051f74a5dd7d3,mcq-765f7737231c2578f2a85a38,mcq-8a61d27740b818d564cb66db,mcq-6a3a4989b7a53b19593f44a7,mcq-0a8fce186272773039f15df2,mcq-18741c7ea62219890efeda8a,mcq-26e8f15baa3a145e21c8d533,mcq-ad9a121e09ed2474df94ccb9,mcq-9e6331f91eab9337062372ca,mcq-1d7675d40164e88332093c6a">Asked 14x · 2026, 2025, 2024, 2023, 2021, 2020</a></p>
 
 ## Israeli context
@@ -593,17 +661,18 @@ Past-exam questions linked to this chapter (14):
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch55">Ham's chapter 55: Pulmonary Disease</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Asthma in older adults</strong></p>
-<ul>
-<li>Self-reported asthma affects <strong>7.2%</strong> over <strong>65</strong> (lifetime <strong>13.5%</strong>), with peak mortality in old age; phenotypes are childhood-onset atopic (<strong>60%</strong>) and after-<strong>40</strong> late-onset (<strong>40%</strong>) tied to obesity, smoking, and exposures. <span class="hams-cite">(Ham's p. 604)</span></li>
-<li>A positive bronchodilator response is a rise of at least <strong>10%</strong> in FEV<sub>1</sub> or FVC. <span class="hams-cite">(Ham's p. 602)</span></li>
-<li>About <strong>10% to 20%</strong> of older adults cannot perform spirometry; methacholine challenge loses specificity with age, whereas exhaled nitric oxide tracks steroid response. <span class="hams-cite">(Ham's p. 604)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>COPD exacerbations, oxygen and ventilation</strong></p>
-<ul>
-<li>Exacerbations with respiratory rate <strong>25</strong> or more or fatigue despite outpatient care warrant emergency evaluation; cardiovascular risk stays raised up to <strong>1 year</strong> after admission. <span class="hams-cite">(Ham's p. 607)</span></li>
-<li>Isolated nocturnal oxygen does not alter <strong>3-year</strong> survival or admissions; reassess hospital-started oxygen within <strong>90 days</strong> and review home oxygen or ventilation every <strong>6–12 months</strong>. <span class="hams-cite">(Ham's p. 611)</span></li>
-<li>Portable oxygen: cylinders deliver up to <strong>6 L/min</strong> (empty quickly above <strong>3 L/min</strong>); liquid systems are light but costly; portable concentrator dial setting <strong>1</strong> need not equal <strong>1 L/min</strong>. <span class="hams-cite">(Ham's p. 612)</span></li>
-<li>Abrupt smoking cessation outperforms cutting down, yet <strong>6-month</strong> abstinence reaches <strong>22%</strong> (roughly one in four multimodal); vaping is discouraged due to acute lung injury. <span class="hams-cite">(Ham's p. 612)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Asthma prevalence and phenotypes</td><td>Not specified</td><td>Self-reported asthma affects <strong>7.2%</strong> over <strong>65</strong> (lifetime <strong>13.5%</strong>), peak mortality in old age; phenotypes are childhood-onset atopic (<strong>60%</strong>) and after-<strong>40</strong> late-onset (<strong>40%</strong>) tied to obesity, smoking, and exposures (Ham's p. 604).</td></tr>
+<tr><td>Positive bronchodilator response</td><td>Not specified</td><td>Rise of at least <strong>10%</strong> in FEV<sub>1</sub> or FVC (Ham's p. 602).</td></tr>
+<tr><td>Spirometry and asthma testing</td><td>Not specified</td><td>About <strong>10% to 20%</strong> of older adults cannot perform spirometry; methacholine challenge loses specificity with age, whereas exhaled nitric oxide tracks steroid response (Ham's p. 604).</td></tr>
+<tr><td>Exacerbation triage and risk</td><td>Not specified</td><td>Exacerbations with respiratory rate <strong>25</strong> or more or fatigue despite outpatient care warrant emergency evaluation; cardiovascular risk stays raised up to <strong>1 year</strong> after admission (Ham's p. 607).</td></tr>
+<tr><td>Home and nocturnal oxygen</td><td>Not specified</td><td>Isolated nocturnal oxygen does not alter <strong>3-year</strong> survival or admissions; reassess hospital-started oxygen within <strong>90 days</strong> and review home oxygen or ventilation every <strong>6–12 months</strong> (Ham's p. 611).</td></tr>
+</tbody>
+</table>
+<p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Home oxygen reassessment and nocturnal O2 timeline (From Ham's 8e, p. 611)</strong></p>
+<pre data-reader-metadata="hams-visual"><code class="language-flow">Oxygen started during admission -&gt; reassess requirement within 90 days (Ham's 8e, p. 611)
+Chronic home oxygen or ventilation -&gt; review every 6–12 months (Ham's 8e, p. 611)
+Isolated nocturnal oxygen -&gt; no 3-year survival or admission change (Ham's 8e, p. 611)</code></pre>
 </div>

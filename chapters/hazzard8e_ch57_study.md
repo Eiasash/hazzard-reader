@@ -8,6 +8,8 @@ Normal aging slows processing speed and new learning while preserving **everyday
 
 Normal aging causes mild, circumscribed cognitive slowing that leaves everyday life intact. Its effects are far smaller than age-related medical illnesses or neurodegenerative disease. Disease, not normal aging, causes pronounced attentional failure, cue-resistant naming trouble, or **loss of real-world independence**.
 
+**Cognitive domains preserved versus declining with normal aging**
+
 | Domain | Preserved with aging | Declines with aging |
 | --- | --- | --- |
 | Intelligence | Crystallized (verbal) knowledge and skills | Fluid (nonverbal) reasoning and speed |
@@ -76,6 +78,8 @@ Midlife essential hypertension is a major modifiable risk factor for **Alzheimer
 
 Chronic obstructive pulmonary disease (COPD) causes diffuse hypoxemic deficits that improve modestly with oxygen therapy. Obstructive sleep apnea (OSA) impairs cognition mainly in middle age. However, OSA still raises late-life dementia risk and may respond to continuous positive airway pressure (CPAP).
 
+**Medical conditions, cognitive patterns, and long-term dementia risk**
+
 | Condition | Key cognitive pattern | Long-term dementia risk |
 | --- | --- | --- |
 | Coronary artery disease | Executive, memory, fluency decline | Alzheimer, vascular, Parkinson |
@@ -110,6 +114,17 @@ Drugs crossing the blood–brain barrier and polypharmacy interactions pose high
 - Antiparkinsonian agents and stimulants
 
 Delirium presents abruptly with disorientation, inattention, reduced awareness, and **altered consciousness** as its primary indicator. Treat the medical trigger in a supportive environment before diagnosing dementia, since delirium may last weeks. Postoperative delirium can unmask early dementia. Never diagnose primary dementia during active delirium, and recall thyroid dementia risk spares adults aged 75 and older.
+
+**Delirium and reversible cognitive work-up flow**
+
+```flow
+Rapid onset + altered consciousness -> suspect delirium first (p. 862)
+Treat acute medical trigger in supportive setting; defer dementia label (p. 862)
+Review anticholinergic and blood-brain barrier-crossing drugs (p. 861)
+Screen depression (11–30%) and thyroid disease (<75 yr risk) (p. 861)
+Check B vitamins, diabetes, CKD, COPD, and sleep apnea (p. 860)
+Persistent functional decline after medical care -> evaluate for dementia (p. 862)
+```
 
 <p class="section-sources">Sources: <a href="?chapter=57#p856">Hazzard p. 856–862</a>; Lancet Commission (2024); SPRINT MIND (Harrison 22e p. 3489); <a href="https://www.nice.org.uk/guidance/ng97/chapter/Recommendations">NICE NG97 (2018)</a>.</p>
 
@@ -171,6 +186,8 @@ Later agitation needs routine structure, sleep hygiene, and pain or infection ch
 
 Symptomatic drugs improve cognition and function temporarily across disease stages. **Donepezil**, galantamine, and rivastigmine treat early-to-moderate AD, while memantine treats moderate-to-severe AD. Donepezil and the rivastigmine patch extend through severe disease.
 
+**Cholinesterase inhibitors by Alzheimer disease severity stage**
+
 | Medication | Standard AD stage | Severe AD use |
 | --- | --- | --- |
 | Donepezil | Early to moderate | Extends to severe |
@@ -180,12 +197,23 @@ Symptomatic drugs improve cognition and function temporarily across disease stag
 
 > Current practice (not the book): Lecanemab and donanemab modestly slow early amyloid-confirmed AD but risk amyloid-related imaging abnormalities. Israel's donanemab label limits use to *APOE* ε4 noncarriers or heterozygotes. Cholinesterase inhibitors and memantine lack benefit in MCI.
 
-<p class="section-sources">Sources: <a href="?chapter=57#p862">Hazzard p. 862–870</a>; <a href="?chapter=59#p906">Ch. 59 p. 906</a>; Harrison 22e p. 195, 3475–3481; Alzheimer's Association Workgroup (Jack et al., 2024); <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_28_53152626.pdf">Israel Ministry of Health (MoH) donanemab label</a>.</p>
+```chart
+type: bar
+title: MCI conversion and reversion outcomes (%)
+MCI converting to AD in 5–8 years | 80% | p. 869
+MCI reverting to normal (up to) | 40% | p. 869
+Annual MCI conversion to AD (up to) | 15% | p. 869
+General population annual conversion (up to) | 2% | p. 869
+```
+
+<p class="section-sources">Sources: <a href="?chapter=57#p862">Hazzard p. 862–870</a>; <a href="?chapter=59#p906">Ch. 59 p. 906</a>; Harrison 22e p. 195, 3475–3481; Alzheimer's Association Workgroup (Jack et al. 2024); <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_28_53152626.pdf">Israel Ministry of Health (MoH) donanemab label</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7b2b812163373e9d00543031">Asked 1x · 2020</a></p>
 
 ## Parkinson disease dementia and dementia with Lewy bodies
 
 Lewy body dementia (LBD) spans Parkinson disease dementia (PDD) and dementia with Lewy bodies (DLB). Both feature cortical α-synuclein aggregates, disrupted frontostriatal dopamine signaling, and frequent tau, vascular, or AD co-pathology. Under the **1-year rule**, dementia over 1 year after motor onset is PDD; earlier onset is DLB.
+
+**Comparing Parkinson disease dementia and Lewy body dementia**
 
 | Feature | Parkinson disease dementia (PDD) | Dementia with Lewy bodies (DLB) |
 | --- | --- | --- |
@@ -232,7 +260,7 @@ Palliative care remains underused in advanced Lewy body dementias. Comprehensive
 - Occupational therapy
 - Caregiver education
 
-<p class="section-sources">Sources: <a href="?chapter=57#p863">Hazzard p. 863</a>, <a href="?chapter=57#p870">p. 870–872</a>; <a href="?chapter=61#p948">Ch. 61 p. 948</a>; DLB Consortium Fourth Consensus Report (McKeith et al., 2017); Harrison 22e p. 3491, 3506.</p>
+<p class="section-sources">Sources: <a href="?chapter=57#p863">Hazzard p. 863</a>, <a href="?chapter=57#p870">p. 870–872</a>; <a href="?chapter=61#p948">Ch. 61 p. 948</a>; DLB Consortium Fourth Consensus Report (McKeith et al. 2017); Harrison 22e p. 3491, 3506.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-d6cc2532e17ec18447c17651">Asked 1x · 2025</a></p>
 
 ## Vascular cognitive impairment and mixed dementia
@@ -267,7 +295,7 @@ Mixed AD and VaD pathology affects **20% to 40%** of dementia patients, amplifyi
 - Caregiver support
 - Advance end-of-life planning
 
-<p class="section-sources">Sources: <a href="?chapter=57#p863">Hazzard p. 863</a>, <a href="?chapter=57#p872">p. 872–873</a>; VasCog-2-WSO Criteria (Sachdev et al., 2025); Harrison 22e p. 3491.</p>
+<p class="section-sources">Sources: <a href="?chapter=57#p863">Hazzard p. 863</a>, <a href="?chapter=57#p872">p. 872–873</a>; VasCog-2-WSO Criteria (Sachdev et al. 2025); Harrison 22e p. 3491.</p>
 
 ## Frontotemporal lobar degeneration, SNAP, and LATE
 
@@ -290,6 +318,8 @@ Behavioral variant frontotemporal dementia (bvFTD) accounts for 50% to 60% of FT
 
 Primary progressive aphasia (PPA) starts in the fifth or sixth decade with isolated language decline. Brain imaging shows no explanatory lesion. Poor verbal memory scores reflect language difficulty rather than true amnesia. **Logopenic aphasia (LPA)** reflects short-term working memory failure, impairing sentence repetition while sparing single-word repetition and grammar.
 
+**Primary progressive aphasia variants, features, and pathology**
+
 | PPA variant | Core clinical profile | Usual pathology |
 | --- | --- | --- |
 | Nonfluent/agrammatic (PNFA) | Labored speech, apraxia of speech, complex grammar lost | Tau |
@@ -299,6 +329,8 @@ Primary progressive aphasia (PPA) starts in the fifth or sixth decade with isola
 ### FTLD movement syndromes, SNAP, and LATE
 
 Three movement syndromes overlap with FTLD pathology. **Vertical supranuclear gaze palsy** distinguishes progressive supranuclear palsy (PSP), though it is sometimes absent early. Corticobasal syndrome (CBS) typically spares memory early.
+
+**FTLD movement syndromes, onset, pathology, and clinical features**
 
 | Movement syndrome | Onset and pathology | Key clinical features |
 | --- | --- | --- |
@@ -312,12 +344,26 @@ FTLD management centers on caregiver safety counseling and selective serotonin r
 
 Limbic-predominant age-related TDP-43 encephalopathy (LATE) mimics amnestic AD. LATE affects 5% to 50% of autopsies past age 80. Suspect SNAP or LATE in amyloid-negative amnestic dementia, and never exclude bvFTD from a normal MMSE.
 
+**FTLD, PPA, and movement syndrome flow**
+
+```flow
+Insidious behavior or language decline around age 60 -> suspect FTLD (p. 873)
+Disinhibition, apathy, lost empathy, compulsions, hyperorality -> possible bvFTD (p. 873)
+Frontal or temporal imaging atrophy or mutation -> probable bvFTD (p. 873)
+Isolated early language loss -> classify primary progressive aphasia (PPA) (p. 873)
+Labored agrammatic speech -> PNFA (tau); lost word meaning -> semantic (TDP-43) (p. 873)
+Word pauses + poor sentence repetition + intact single words -> logopenic PPA (p. 874)
+Early falls + vertical gaze palsy -> PSP; asymmetric apraxia + alien limb -> CBS (p. 874)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=57#p864">Hazzard p. 864–865</a>, <a href="?chapter=57#p873">p. 873–875</a>; <a href="?chapter=63#p982">Ch. 63 p. 982</a>, <a href="?chapter=63#p987">p. 987</a>, <a href="?chapter=63#p990">p. 990</a>; Harrison 22e p. 194, 3486–3488; Rascovsky et al. (2011); Gorno-Tempini et al. (2011); Nelson et al. (2019).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2123175e42ed252688cfa361,mcq-bdc90ebe3c1c31ceaf06284d,mcq-84574748534649bfe7575675,mcq-6e959b7192d8e122edb0cdea">Asked 4x · 2025, 2024, 2023</a></p>
 
 ## Alcohol-related, prion, hydrocephalus, and infectious dementias
 
 Dementias from alcohol, prions, hydrocephalus, or chronic infection require prompt recognition. Targeted intervention can alter symptoms or clarify prognosis in these non-degenerative conditions. Chronic heavy alcohol use injures cognition chiefly through **thiamine deficiency** and impaired hepatic thiamine regulation.
+
+**Alcohol, prion, and secondary dementias: features and management**
 
 | Condition | Key clinical features | Primary diagnostic or treatment rule |
 | --- | --- | --- |
@@ -358,6 +404,15 @@ Both infections spare language and visuospatial skills early and often coexist, 
 
 Intravenous penicillin G (18 to 24 million units daily for 10 to 14 days) yields limited cognitive recovery. Rehabilitation helps, and neither shunting nor penicillin reliably restores cognition.
 
+```chart
+type: bar
+title: NPH shunt improvement at 6 months vs 5 years (%)
+Gait improvement at 6 months | 83% | p. 876
+Memory improvement at 6 months | 46% | p. 876
+Gait improvement at 5 years | 39% | p. 876
+Cognitive test gain at 5 years (under 10%) | 10% | p. 876
+```
+
 <p class="section-sources">Sources: <a href="?chapter=57#p865">Hazzard p. 865–866</a>, <a href="?chapter=57#p875">p. 875–877</a>; Harrison 22e p. 1432, 1434, 3483, 3525–3532; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12682072/">Placebo-Controlled Effectiveness in Idiopathic NPH Shunting (PENS) trial (New England Journal of Medicine [NEJM] 2025)</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2a3ea14e94c9dbd28fcf1c08,mcq-fd46d1f8dfade18bbb3c4376,mcq-d916d6ad3dc4260447e9cfc6,mcq-4f1b671f9d13f1ba7f55b9b9">Asked 4x · 2025, 2024, 2023, 2020</a></p>
 
@@ -374,46 +429,42 @@ Intravenous penicillin G (18 to 24 million units daily for 10 to 14 days) yields
 
 ### What the exam asked
 
-- **2026, 2024, 2020:** Normal aging spares semantic memory, basic syntax, comprehension, and independence. It slows speed, new learning, word finding, semantic fluency, and complex visuospatial skills.
-- **2025:** Syphilitic dementia develops 5–25 years post-infection with hallucinations, delusions, ataxia, and global decline. Penicillin recovery evidence is limited.
-- **2025:** Parkinson disease dementia (>1 year after motor onset) uses cholinesterase inhibitors for cognition. Avoid higher levodopa or dopamine agonists.
-- **2025:** Corticobasal syndrome (early 60s) causes asymmetric rigidity, dystonia, myoclonus, alien limb, and unilateral apraxia. Slowed fluency follows later.
-- **2025:** Hip fracture on apixaban favors immediate general anesthesia over neuraxial washout delay. Delirium and mortality match spinal.
-- **2024, 2023:** Sporadic Creutzfeldt–Jakob disease progresses over months from depression-like onset to hyperreflexia, incoordination, and abnormal saccades. Incontinence, MRI hyperintensities, and hospice follow.
-- **2024:** Early behavioral variant FTD causes executive loss and disinhibition with spared memory and often normal MMSE. Pathology is tau or TDP-43 (FUS <10%).
-- **2023:** Nonfluent/agrammatic primary progressive aphasia causes labored speech, apraxia of speech, and intact simple but impaired complex comprehension. Pathology is usually tau.
-- **2020:** Mild cognitive impairment preserves independence despite minor trouble with unfamiliar navigation or finances. Testing shows ≥1 impaired domain.
-- **2020:** Normal pressure hydrocephalus causes gait/falls, incontinence, and late executive decline with ventriculomegaly. Shunting improves gait most and cognition least.
+- **2026, 2024, 2020:** Normal aging preserves semantic memory, basic syntax, comprehension, and functional independence; speed, new learning, word finding, semantic fluency, and complex visuospatial tasks decline.
+- **2025:** Parkinson disease dementia (PDD) cognition uses cholinesterase inhibitors (avoid raising levodopa or dopamine agonists); corticobasal syndrome causes asymmetric rigidity, tremor, incoordination, myoclonus, alien limb, and unilateral apraxia.
+- **2025:** Syphilitic dementia presents with hallucinations, delusions, ataxia, strokes, and global decline; penicillin cognitive recovery evidence is limited (consider in unclear dementias).
+- **2024, 2023:** Sporadic Creutzfeldt–Jakob disease (CJD) advances rapidly from mood symptoms to hyperreflexia, incoordination, abnormal saccades, incontinence, and magnetic resonance imaging (MRI) hyperintensities; care centers on hospice.
+- **2024, 2023:** Early behavioral variant frontotemporal dementia (bvFTD) causes disinhibition and executive loss with often normal Mini-Mental State Examination (MMSE) and tau or transactive response DNA-binding protein 43 (TDP-43) pathology; progressive nonfluent/agrammatic aphasia (PNFA; tau) causes speech apraxia and loses complex comprehension.
+- **2020:** Mild cognitive impairment (MCI) preserves independence despite mild trouble with unfamiliar navigation or finances; normal pressure hydrocephalus (NPH) causes wide-based gait disturbance, incontinence, and late executive decline (shunt helps gait most).
 
-### Must-know thresholds and rules
-
-Fourteen modifiable risk factors explain **~45%** of worldwide dementia. In SPRINT MIND (age ≥50), systolic targets <120 vs 140 mm Hg lowered MCI (hazard ratio 0.81). Combined MCI or dementia also fell (hazard ratio 0.85).
-
-Alzheimer pathology starts ≥20 years before dementia; >50% show semantic deficits at diagnosis. Only AD and **Wernicke–Korsakoff syndrome** consistently impair recognition memory. Wernicke–Korsakoff alone impairs remote memory.
-
-One abnormal Core 1 biomarker establishes biological AD, while Stage 3 parallels MCI. Qualifying tests include amyloid PET, approved CSF assays, or plasma **p-tau217** (≥90% accuracy). Donepezil and rivastigmine patch extend through severe AD (galantamine mild-to-moderate; memantine moderate-to-severe). Israel's donanemab label limits therapy to *APOE* ε4 noncarriers or heterozygotes.
-
-| Condition or criterion | Key cutoff, prevalence, or conversion rate | Clinical or treatment rule |
+| Measure | Value | Page / Asked |
 | --- | --- | --- |
-| Normal aging delay | 15–30 min delay, ~50% list recall by age 85 | Stable retention ratio, cues help word finding |
-| Cardiac surgery POCD | 30%–70% at discharge, 15%–25% at 12 mo | CAD without stroke >60% impaired in one cohort |
-| CKD, depression, thyroid | CKD 10%–40%, depression 11%–30% | Thyroid dementia risk spares age ≥75 yr |
-| Vitamin E / D | Vitamin E 2,000 IU/day in one AD trial | NICE advises against vitamin E for dementia |
-| MCI outcomes | 1–1.5 SD below norms, MoCA normal ≥26 (+1 if ≤12 yr) | 80% convert in 5–8 yr (10%–15%/yr), 15%–40% revert |
-| AD vs mixed VaD | AD dementia ≥2 domains, mixed AD+VaD 20%–40% | VasCog-2-WSO mild 1–2 SD, major ≥2 SD |
+| Syphilitic dementia onset | Generally 5–25 years post-infection (advanced disease) | [p. 876](?chapter=57#p876) · 2025 |
+| PDD vs dementia with Lewy bodies (DLB) | 1-year rule: PDD >1 yr after motor onset; DLB before or ≤1 yr | [p. 870](?chapter=57#p870) · 2025 |
+| Corticobasal syndrome (CBS) onset | Mean onset in early 60s | [p. 874](?chapter=57#p874) · 2025 |
+| Sporadic prion disease (CJD) | Generally 60s (range 40–80 yr); advances within months | [p. 876](?chapter=57#p876) · 2024, 2023 |
+| Behavioral variant (bvFTD) | Nearly 50%–60% of frontotemporal lobar degeneration (FTLD); ≥3 core features | [p. 873](?chapter=57#p873) · 2024 |
+| MCI diagnostic threshold | ≥1 domain impaired; typically 1–1.5 standard deviations (SD) below norms (no formal cutoff) | [p. 868](?chapter=57#p868), [p. 869](?chapter=57#p869) · 2020 |
+| NPH prevalence & shunt response | About 6% of dementia; one 5-yr study: 6 mo 83% gait, 46% memory → 5 yr survivors 39% gait, <10% cognition | [p. 876](?chapter=57#p876) · 2020 |
+| Normal aging delayed recall | 15–30 min delay (retained proportion generally stays stable) | [p. 855](?chapter=57#p855) |
+| Cardiac surgery postoperative decline | 30%–70% at discharge; 15%–25% at 12-mo follow-up | [p. 859](?chapter=57#p859) |
+| Chronic kidney disease (CKD) | 10%–40% cognitive impairment (varies with duration and severity) | [p. 860](?chapter=57#p860) |
+| Vitamin E in mild-to-moderate Alzheimer disease (AD) | 2,000 international units (IU)/day slowed functional decline in one trial (risk–benefit unclear) | [p. 860](?chapter=57#p860) |
+| Thyroid disease dementia risk | Does not appear to extend to older adults aged ≥75 yr | [p. 861](?chapter=57#p861) |
+| Late-life depression prevalence | 11%–30% (may mimic or precede dementia) | [p. 861](?chapter=57#p861) |
+| AD pathology lead time | Often begins ≥20 yr before clinical dementia | [p. 862](?chapter=57#p862) |
+| AD dementia domain threshold | ≥2 cognitive domains impairing daily independence | [p. 862](?chapter=57#p862) |
+| Early recognition vs remote memory | Recognition impaired in AD and Wernicke–Korsakoff; remote impaired in Wernicke–Korsakoff alone | [p. 863](?chapter=57#p863), [p. 865](?chapter=57#p865) |
+| AD memory list-learning test | ≥10-item list with recognition plus story recall | [p. 867](?chapter=57#p867) |
+| AD semantic language deficit | >50% at diagnosis (phonemic cues do not help naming) | [p. 867](?chapter=57#p867) |
+| MCI progression & reversion | 80% convert in 5–8 yr (~10%–15%/yr vs 1%–2% general); up to 15%–40% may revert | [p. 869](?chapter=57#p869) |
+| AD symptomatic drug staging | Cholinesterase inhibitors early–moderate (donepezil & rivastigmine patch also severe); memantine moderate–severe | [p. 870](?chapter=57#p870) |
+| Parkinson disease cognitive decline | 10%–30% at diagnosis; ~30%–40% PD mild cognitive impairment (PD-MCI); upwards of 80% PDD at ≥20 yr | [p. 870](?chapter=57#p870) |
+| Probable DLB & MMSE clue | Dementia + ≥2 core features (or 1 + ≥1 biomarker); visual hallucinations + MMSE >20 suggests DLB | [p. 871](?chapter=57#p871) |
+| Vascular cognitive impairment (VCI) | ≥1 domain; vascular dementia (VaD) impairs daily activities; mixed AD+VaD in 20%–40% | [p. 872](?chapter=57#p872) |
+| FTLD rank, onset & AD overlap | 2nd under age 65 (onset late 50s–early 60s); up to 75% appear to meet probable AD criteria | [p. 873](?chapter=57#p873) |
 
-| Non-AD disorder | Key frequency, age, or diagnostic cutoff | High-yield clinical or dosing pearl |
-| --- | --- | --- |
-| PD-MCI and PDD | 10%–30% at PD onset, 30%–40% MCI, >80% at ≥20 yr | 1-year rule separates PDD from DLB |
-| Probable DLB | ≥2 core features (or 1 core + ≥1 biomarker) | Hallucinations + MMSE >20 favors DLB over AD |
-| FTLD and bvFTD | 2nd under 65, bvFTD 50%–60%, ≥3 of 6 criteria | Up to 75% meet AD criteria; 30%–40% familial |
-| FTD-MND and CBS | FTD-MND onset 35–75 (death 3–5 yr), CBS early 60s | Up to 30% CBS is AD; PNFA tau, LPA AD, semantic TDP-43 |
-| SNAP and LATE | SNAP rare <50, rises >60; LATE 5%–50% at ≥80 | Autopsy consensus >20%–50%, mimics amnestic AD |
-| Sporadic CJD | ~85% prion, onset 40–80 (survival 6–12 mo) | CSF RT-QuIC 90%–95% sens, 98%–99% spec |
-| NPH | ~6% of dementia, 5-yr shunt gait 39%, cog <10% | PENS trial +0.21 m/s gait, bleeding 14.3% vs 2.0% |
-| HIV and syphilis | HIV dementia 2%–3%, mild 50%–60% on ART | Intravenous penicillin G 18–24 million U/day × 10–14 days |
 
-<p class="section-sources">Sources: <a href="?chapter=57#p853">Hazzard p. 853–856</a>, <a href="?chapter=57#p856">p. 856–862</a>, <a href="?chapter=57#p862">p. 862–877</a> (2025 apixaban/hip fracture item cross-cataloged from Ch. 28/53); Harrison 22e; Lancet Commission (2024); SPRINT MIND; Alzheimer's Association Workgroup (2024); VasCog-2-WSO (2025); <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_28_53152626.pdf">Israel MoH donanemab label</a>; <a href="https://www.nice.org.uk/guidance/ng97/chapter/Recommendations">NICE NG97</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12682072/">PENS trial (NEJM 2025)</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=57#p853">Hazzard p. 853–856</a>, <a href="?chapter=57#p856">p. 856–862</a>, <a href="?chapter=57#p862">p. 862–877</a> · <a href="?chapter=61#p948">Ch. 61 p. 948</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-8e48e83c0431ef1068a73da5,mcq-2a3ea14e94c9dbd28fcf1c08,mcq-d6cc2532e17ec18447c17651,mcq-10163f2b99f5abe875d7d917,mcq-2123175e42ed252688cfa361,mcq-2c222ff05e233d6a6fe09f61,mcq-fd46d1f8dfade18bbb3c4376,mcq-bdc90ebe3c1c31ceaf06284d,mcq-84574748534649bfe7575675,mcq-d916d6ad3dc4260447e9cfc6,mcq-6e959b7192d8e122edb0cdea,mcq-7b2b812163373e9d00543031,mcq-4f1b671f9d13f1ba7f55b9b9,mcq-de043ba5e122226b81f19afc">Asked 14x · 2026, 2025, 2024, 2023, 2020</a></p>
 
 ## Test yourself

@@ -95,6 +95,8 @@ In 2017 heart-disease data, **24% of male deaths** and 22% of female deaths look
 
 Men died at higher age-adjusted rates for **8 of the top 10** causes in 1960 and 9 in 2017. Women resisted fatal infections like pneumonia, influenza, and tuberculosis, which killed twice as many Japanese men in 1960. Men also died at higher rates from coronavirus disease 2019 (COVID-19) in 2020–2021. Similar male-biased mortality holds across the 28 European Union countries and Japan.
 
+**Male-to-female mortality ratios by cause, 1960 and 2017**
+
 | Cause of death | 1960 male-to-female ratio | 2017 male-to-female ratio |
 | --- | --- | --- |
 | Heart disease | 80% higher in men | 1.6 |

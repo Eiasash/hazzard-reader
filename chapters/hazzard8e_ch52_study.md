@@ -10,6 +10,8 @@ Symptomatic **osteoarthritis (OA)** affects roughly 240 million people worldwide
 
 **Age** is the strongest overall OA risk factor, and radiographic changes far outpace symptoms. Women develop hand, hip, and knee OA more often than men, particularly after menopause. Hip OA is more common in people of European descent than in Asian or African populations. In one study, symptomatic foot OA affected 17% of adults over age 50 and caused disability in 9.5%.
 
+**Osteoarthritis prevalence and radiographic patterns by joint site**
+
 | Site | Symptomatic prevalence | Age / radiographic pattern |
 | --- | --- | --- |
 | Hand | 13%–26% of adults | Thumb-base radiographs: 5.8% men, 7.3% women at age 50; 33% men, 39% women at age 80 |
@@ -22,6 +24,8 @@ Symptomatic **osteoarthritis (OA)** affects roughly 240 million people worldwide
 Links between obesity and hip OA are less consistent. Single-leg stance places 3 to 6 times body weight across the knee. Adipokines such as leptin also drive pain across non-weight-bearing joints.
 
 **Occupational loading** in farmers and construction laborers raises knee and hip OA risk, especially alongside overweight. Squatting or kneeling over 30 minutes daily, or climbing over 10 flights daily, increases radiographic knee OA. Recreational walking and jogging do not appear to increase knee OA risk in older adults. In contrast, high-impact sports predispose specific joints through joint injury.
+
+**Sports exposures and structural factors predisposing to osteoarthritis**
 
 | Exposure or structural factor | Predisposed OA joint |
 | --- | --- |
@@ -47,6 +51,8 @@ OA is divided into **primary (idiopathic)** and secondary forms (<a href="?chapt
 
 **Secondary OA** arises from structural, metabolic, crystal, inflammatory, traumatic, or neurovascular joint insults (<a href="?chapter=52#book-table-52-1">Table 52-1</a>). Watch the endocrine distractor: hyperparathyroidism causes secondary OA, whereas hyperthyroidism causes secondary osteoporosis. Smoking does not cause secondary OA.
 
+**Causes of secondary osteoarthritis by disease category**
+
 | Category | Causes of secondary OA |
 | --- | --- |
 | Anatomical | Bone dysplasia, congenital hip dislocation |
@@ -64,6 +70,8 @@ The **American College of Rheumatology (ACR)** classification criteria are desig
 > Current practice (not the book): National Institute for Health and Care Excellence (NICE) guidelines diagnose OA clinically without imaging. Criteria require age 45 years or older, activity-related joint pain, and morning stiffness lasting 30 minutes or less.
 
 **Pathophysiology** reflects failed joint repair from mechanical trauma, chronic inflammation, metabolic stress, oxidative injury, and chondrocyte senescence. Superficial cartilage fibrillation with glycosaminoglycan loss progresses to subchondral fissures, fragmentation, and denuded bone. Subchondral bone thickens around healing microfractures and forms cyst-like cavities, while marginal osteophytes form as the hallmark. Unlike normal aging, the synovium becomes inflamed and hypertrophic.
+
+**Key molecular mediators in osteoarthritis pathophysiology**
 
 | Mediator / pathway | Role in OA pathophysiology |
 | --- | --- |
@@ -84,6 +92,8 @@ Physical examination may be **completely normal**. Classic findings include join
 
 Loss of range of motion (ROM), contractures, deformity, and laxity emerge later. Always confirm which movement reproduces pain before blaming an incidental radiograph.
 
+**Osteoarthritis symptoms and exam findings by joint**
+
 | Joint or region | Typical symptoms | Examination findings |
 | --- | --- | --- |
 | Knee | Medial, lateral, or diffuse pain; stair/walking difficulty; instability and falls | Active-motion crepitus, bony tenderness, cool effusion, popliteal (Baker) cyst, late varus ("bow-legged") or valgus ("knock-kneed") deformity |
@@ -98,6 +108,8 @@ Loss of range of motion (ROM), contractures, deformity, and laxity emerge later.
 ## Evaluation
 
 OA is diagnosed **clinically** from history and examination; radiographs are unnecessary unless assessing severity or clarifying atypical presentations. First exclude referred pain, inflammatory or crystal arthritis, and periarticular bursitis such as trochanteric or pes anserine bursitis. Radiographic OA is common in asymptomatic older adults and correlates poorly with pain or walking ability. Classic radiographic signs are joint-space narrowing, osteophytes, subchondral sclerosis, subchondral cysts, and altered bone contours.
+
+**Characteristic osteoarthritis radiographic findings by joint**
 
 | Joint | Characteristic radiographic findings |
 | --- | --- |
@@ -118,7 +130,7 @@ Aspirate any acute, warm, or atypical joint effusion, because known OA never exp
 
 Counts above 2,000 WBC/mm³ (such as 45,000/mm³) suggest inflammatory or infectious arthritis. These effusions require Gram stain, culture, and crystal search under polarized light. Crystals confirm gout or pseudogout without excluding coexisting infection. Serum hyaluronan and C-telopeptide of type II collagen (CTX-II) remain investigational.
 
-<p class="section-sources">Sources: <a href="?chapter=52#p782">Hazzard p. 782–784</a>; Harrison's Principles of Internal Medicine, 22nd ed., p. 2946, 2958.</p>
+<p class="section-sources">Sources: <a href="?chapter=52#p782">Hazzard p. 782–784</a>; Harrison's Principles of Internal Medicine, 22nd ed. p. 2946, 2958.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-21da5c61dfcebe5d355fab8f">Asked 1x · 2024</a></p>
 
 ## Management: physical, psychosocial, and mind-body approaches
@@ -170,6 +182,8 @@ Topical capsaicin relieves knee OA pain at 0.03% and 0.08%, with 0.03% better to
 
 **Oral NSAIDs** inhibit cyclooxygenase-1 (COX-1) and cyclooxygenase-2 (COX-2) for moderate-to-severe or multi-joint OA. They provide roughly 30% greater pain relief than high-dose acetaminophen, with similar efficacy across agents. Start a short-acting drug like ibuprofen at the lowest dose, or switch to meloxicam or naproxen.
 
+**NSAID organ risks, drug distinctions, and mitigation strategies**
+
 | Organ system | Key risks and drug distinctions | Mitigation and contraindications |
 | --- | --- | --- |
 | Upper GI | Peptic ulcers and bleeding rise with age, glucocorticoids, anticoagulants, and duration | Add a proton-pump inhibitor (PPI) or choose celecoxib (note: Hazzard calls meloxicam COX-2 selective, whereas American Geriatrics Society [AGS] Beers groups it with nonselective NSAIDs) |
@@ -202,6 +216,8 @@ No disease-modifying osteoarthritis drugs (DMOADs) are currently marketed. Bisph
 ## Surgical interventions and prevention
 
 Consider surgery when **significant pain and disability persist** despite maximal nonpharmacologic and pharmacologic therapy. Candidates must be medically fit for the operation. Shared decision-making aligns expectations, satisfaction, and functional goals.
+
+**Osteoarthritis surgical procedures, indications, outcomes, and risks**
 
 | Procedure | Primary indication | Outcomes and key risks |
 | --- | --- | --- |
@@ -379,17 +395,13 @@ Consider surgery when **significant pain and disability persist** despite maxima
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch40">Ham's chapter 40: Arthritis and Related Disorders</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Osteoarthritis: diagnosis and joint fluid</strong></p>
-<ul>
-<li>Synovial fluid: <strong>≤1,000</strong> white cells/mm³ is non-inflammatory, <strong>≥2,000</strong> inflammatory, and <strong>≥100,000</strong> septic until proven otherwise. Use an <strong>18- to 21-gauge</strong> needle for the knee or <strong>22- to 25-gauge</strong> if anticoagulated; anticoagulation need not be stopped. <span class="hams-cite">(Ham's p. 424)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Osteoarthritis: drug and injection details</strong></p>
-<ul>
-<li>Differs from Hazzard p. 787: Ham's lists paracetamol up to <strong>4 g</strong> daily (cumulatively under <strong>3–4 g</strong>) alongside topical NSAIDs first-line, whereas Hazzard sets a <strong>3 g</strong> daily ceiling. Add gastric protection if oral NSAIDs exceed <strong>2 weeks</strong>; opioids, including tramadol, do not improve symptoms or function. <span class="hams-cite">(Ham's p. 425)</span></li>
-<li>Differs from Hazzard p. 789: Ham's states intra-articular steroid relieves knee pain for only <strong>1–2 weeks</strong>, whereas Hazzard reports relief up to <strong>2 months</strong>. Injections every <strong>3 months</strong> for <strong>2 years</strong> caused slightly more cartilage loss than placebo, and they rarely help hand osteoarthritis. <span class="hams-cite">(Ham's p. 425)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Gout and calcium pyrophosphate disease</strong></p>
-<ul>
-<li>Crystals: urate crystals are needle-shaped and negatively birefringent (yellow when parallel) with punched-out erosions; calcium pyrophosphate crystals are rod- or rhomboid-shaped and positively birefringent (blue when parallel) with chondrocalcinosis. Crowned dens calcification causes acute neck pain, fever, and raised inflammatory markers. <span class="hams-cite">(Ham's p. 423)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Synovial fluid and arthrocentesis</td><td>Not specified</td><td><strong>≤1,000</strong> white cells/mm³ non-inflammatory, <strong>≥2,000</strong> inflammatory, and <strong>≥100,000</strong> septic until proven otherwise. Use an <strong>18- to 21-gauge</strong> needle for the knee or <strong>22- to 25-gauge</strong> if anticoagulated; anticoagulation need not be stopped (Ham's p. 424).</td></tr>
+<tr><td>Paracetamol, NSAIDs, and opioids</td><td>Paracetamol ceiling <strong>3 g</strong> daily (p. 787).</td><td>Paracetamol up to <strong>4 g</strong> daily (cumulatively under <strong>3–4 g</strong>) alongside topical NSAIDs first-line; add gastric protection if oral NSAIDs exceed <strong>2 weeks</strong>; opioids, including tramadol, do not improve symptoms or function (Ham's p. 425).</td></tr>
+<tr><td>Intra-articular corticosteroid injections</td><td>Pain relief typically lasts up to <strong>2 months</strong>; long-term cartilage effects controversial (p. 789).</td><td>Relieves knee pain for only <strong>1–2 weeks</strong>; injections every <strong>3 months</strong> for <strong>2 years</strong> caused slightly more cartilage loss than placebo, and they rarely help hand osteoarthritis (Ham's p. 425).</td></tr>
+<tr><td>Crystal arthritis and crowned dens</td><td>Not specified</td><td>Urate crystals: needle-shaped, negatively birefringent (yellow when parallel) with punched-out erosions. Calcium pyrophosphate crystals: rod- or rhomboid-shaped, positively birefringent (blue when parallel) with chondrocalcinosis. Crowned dens calcification causes acute neck pain, fever, and raised inflammatory markers (Ham's p. 423).</td></tr>
+</tbody>
+</table>
 </div>

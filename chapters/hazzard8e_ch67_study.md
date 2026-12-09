@@ -19,6 +19,8 @@ End-of-life trajectories have shifted from brief acute infections to chronic ill
 
 In Israel, **95%** of care-dependent older adults receive care at home. Palliative planning must therefore include structured caregiver support.
 
+**Primary palliative care, specialty palliative care, and hospice**
+
 | Model | Team and scope | Core role |
 | --- | --- | --- |
 | **Primary palliative care** | Any clinician caring for older adults | Manages common symptoms, coordinates care, leads goals-of-care and advance care planning (ACP) talks, supports caregivers |
@@ -86,6 +88,8 @@ Guidelines recommend **against percutaneous feeding tubes** and favor oral assis
 
 Israel's Dying Patient Act and Ministry of Health National Committee guidelines require multidisciplinary feeding decisions. The team includes a physician, nurse, caregiver, speech-language pathologist, dietitian, occupational therapist, physiotherapist, and social worker. Adapted slow oral feeding with texture modification and small portions is always preferred first.
 
+**Food and hydration rules by legal end-of-life status**
+
 | Legal status | Food and hydration rule | Clinical requirement |
 | --- | --- | --- |
 | **Dying patient (§16(b))** | Must receive food and fluids, even artificially | Prior competent refusal of ancillary care does not override §16(b)(2); withhold only for specific medical contraindication or significant suffering |
@@ -114,6 +118,8 @@ Begin ACP early while the patient can participate (<a href="?chapter=67#book-tab
 ## Frailty and multimorbidity
 
 Severely frail older adults are vulnerable to adverse outcomes and may be harmed by intensive rehabilitation. When reversibility is uncertain, offer a **therapeutic trial** aimed at improving function. Revisit goals and prognosis if performance does not improve.
+
+**Frailty and multimorbidity: Stage vs Clinical features (<a href="?chapter=67#book-table-67-2">Table 67-2</a>)**
 
 | Stage | Clinical features (<a href="?chapter=67#book-table-67-2">Table 67-2</a>) | Management approach |
 | --- | --- | --- |
@@ -151,6 +157,8 @@ Encourage formal **surrogate designation** specifying chosen name, pronouns, gen
 
 Prognostication aligns care goals with realistic expectations. It prevents exposing frail older adults to preventive measures like cancer screening or tight glycemic control. When the **time horizon to benefit** exceeds life expectancy, these measures leave only immediate harms.
 
+**Steps for estimating, communicating, and interpreting prognosis**
+
 | Step | Key principles and tools |
 | --- | --- |
 | **1. Estimating** | Integrate chronic diseases, labs, function, and cognition; clinicians overestimate survival by **3- to 5-fold** (5.3-fold at hospice referral), so use validated indices (www.ePrognosis.org) |
@@ -162,6 +170,8 @@ Prognostication aligns care goals with realistic expectations. It prevents expos
 ## Advance care planning and goals of care
 
 Advance care planning (ACP) is an **ongoing conversation**, not a one-time form, for adults at any health stage. When culturally sensitive, ACP raises patient and surrogate satisfaction and lowers surrogate distress without increasing anxiety or hopelessness. Trigger goals-of-care talks when you answer "no" to the surprise question. Ask yourself whether death within 1 year would surprise you.
+
+**Advance care planning documents, roles, and limits**
 
 | Document function (<a href="?chapter=67#book-table-67-4">Table 67-4</a>) | Role and clinical limits |
 | --- | --- |
@@ -186,6 +196,8 @@ For telehealth ACP, position the camera at eye level with clear audio and invite
 
 Anchor cardiopulmonary resuscitation (CPR) recommendations in patient priorities, such as independence versus maximal life extension. Among adults older than 65 years undergoing in-hospital CPR, **17%** survive to hospital discharge and 7% return home. Outcomes are worse in metastatic cancer, sepsis, or multiple organ failure.
 
+**Structured steps for cardiopulmonary resuscitation discussions**
+
 | Step (<a href="?chapter=67#book-table-67-5">Table 67-5</a>) | Action |
 | --- | --- |
 | **I:** Introduction | Orient the conversation and ask permission to discuss resuscitation |
@@ -208,6 +220,8 @@ Dyspnea correlates poorly with hypoxia, hypercarbia, or tachypnea, so patient se
 - Anxiety control and energy conservation
 
 For refractory dyspnea, systemic opioids may help despite mixed trial data, whereas nebulized opioids lack trial support. Start a weak opioid in opioid-naive patients and a strong opioid in opioid-tolerant patients. Beware that **morphine-3-glucuronide** accumulates in renal insufficiency and causes neurotoxicity (hyperalgesia, allodynia, and myoclonus).
+
+**Oxygen and noninvasive ventilation for dyspnea**
 
 | Intervention | Clinical setting | Evidence and role |
 | --- | --- | --- |
@@ -408,22 +422,15 @@ Pooled oropharyngeal secretions near death ("death rattle") do not cause choking
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch14">Ham's chapter 14: Palliative Care</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Advance directives and the healthcare agent</strong></p>
-<ul>
-<li>Differs from Hazzard p. 1052: Ham's applies the surprise question over <strong>2 years</strong> to prompt portable treatment orders, whereas Hazzard applies it over <strong>the next year</strong> for goals-of-care discussions. <span class="hams-cite">(Ham's p. 128)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Capacity, competency and guardianship</strong></p>
-<ul>
-<li><strong>Competency</strong> is a court-determined legal status (appointing a guardian), whereas <strong>capacity</strong> is a clinician's decision- and time-specific judgment. <span class="hams-cite">(Ham's p. 128)</span></li>
-<li>Capacity is specific to time and complexity: a patient with early dementia may consent to an x-ray but not major surgery, and delirious patients can <strong>regain</strong> capacity. <span class="hams-cite">(Ham's p. 128)</span></li>
-<li>Decision-specific capacity requires <strong>all four</strong>: understanding the condition and risks, risks and benefits of accepting, risks and benefits of declining, and a consistent choice over time. <span class="hams-cite">(Ham's p. 128)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Breaking bad news</strong></p>
-<ul>
-<li>When breaking bad news, pause after delivering it rather than jumping to a plan; respond to emotion using <strong>NURSE</strong> (<strong>N</strong>aming, <strong>U</strong>nderstanding, <strong>R</strong>especting, <strong>S</strong>upporting, <strong>E</strong>xploring). <span class="hams-cite">(Ham's p. 131–132)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Requests for hastened death</strong></p>
-<ul>
-<li>In requests for hastened death, suspect <strong>suicidality</strong> (requiring immediate psychiatric safety planning) when marked psychiatric illness, an impulsive or violent plan, cognitive impairment, value inconsistency, or likely clinical improvement is present. <span class="hams-cite">(Ham's p. 133)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Surprise question timeframe</td><td>Applies over <strong>the next year</strong> for goals-of-care discussions (p. 1052)</td><td>Applies over <strong>2 years</strong> to prompt portable treatment orders (Ham's p. 128)</td></tr>
+<tr><td>Competency vs. capacity</td><td>Not specified</td><td><strong>Competency</strong> is a court-determined legal status (appointing a guardian); <strong>capacity</strong> is a clinician's decision- and time-specific judgment (Ham's p. 128)</td></tr>
+<tr><td>Capacity time and complexity</td><td>Not specified</td><td>Time- and complexity-specific: early dementia patients may consent to an x-ray but not major surgery; delirious patients can <strong>regain</strong> capacity (Ham's p. 128)</td></tr>
+<tr><td>Decision-specific capacity criteria</td><td>Not specified</td><td>Requires <strong>all four</strong>: understanding the condition and risks, risks and benefits of accepting, risks and benefits of declining, and a consistent choice over time (Ham's p. 128)</td></tr>
+<tr><td>Breaking bad news (NURSE)</td><td>Not specified</td><td>Pause after delivering news rather than jumping to a plan; respond to emotion using <strong>NURSE</strong> (<strong>N</strong>aming, <strong>U</strong>nderstanding, <strong>R</strong>especting, <strong>S</strong>upporting, <strong>E</strong>xploring) (Ham's p. 131–132)</td></tr>
+<tr><td>Hastened death vs. suicidality</td><td>Not specified</td><td>Suspect <strong>suicidality</strong> (requiring immediate psychiatric safety planning) when marked psychiatric illness, an impulsive or violent plan, cognitive impairment, value inconsistency, or likely clinical improvement is present (Ham's p. 133)</td></tr>
+</tbody>
+</table>
 </div>

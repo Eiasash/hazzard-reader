@@ -21,6 +21,8 @@ Four core observations support the geroscience hypothesis (<a href="?chapter=40#
 
 Hazzard defines **eight interrelated hallmarks** or pillars of biological aging (<a href="?chapter=40#book-table-40-1">Table 40-1</a>). Each hallmark interacts with the others to drive age-related vulnerability:
 
+**Hallmarks of aging and their core biological mechanisms**
+
 | Hallmark or Pillar | Core Biological Mechanism |
 |---|---|
 | Macromolecular damage | Accumulated injury to proteins, lipids, and deoxyribonucleic acid (DNA), often from oxidative damage |
@@ -43,7 +45,7 @@ Model-organism studies prove that biological aging is malleable across diverse s
 
 Restricting food intake in laboratory rodents without malnutrition was first reported in the 1930s. This dietary restriction extended rodent lifespan by **up to 40%**. Nutrient-sensing pathways such as mechanistic target of rapamycin (mTOR) signaling mediate this effect. Pharmacologic agents can also modulate these pathways.
 
-<p class="section-sources">Sources: <a href="?chapter=40#p593">Hazzard pp. 593–595</a>; López-Otín et al., <em>Cell</em> 2023; Harrison 22e, pp. 3870–3872</p>
+<p class="section-sources">Sources: <a href="?chapter=40#p593">Hazzard pp. 593–595</a>; López-Otín et al. <em>Cell</em> 2023; Harrison 22e, pp. 3870–3872</p>
 
 ## Multifactorial geriatric syndromes and upstream targeting
 
@@ -96,6 +98,8 @@ Important sex and replication nuances govern how clinicians interpret these resu
 - Both-sex lifespan gain: rapamycin (larger effect in females) and glycine (4%–6% gain).
 - Negative or healthspan-only findings: metformin alone (0.1% diet) did not extend lifespan in ITP mice. Regular exercise extends rodent healthspan without extending maximal lifespan.
 
+**Interventions extending healthspan, lifespan, or both**
+
 | Table 40-3 Category | Representative Interventions |
 |---|---|
 | Healthspan plus lifespan | Agents extending both endpoints (such as rapamycin) |
@@ -109,6 +113,8 @@ Important sex and replication nuances govern how clinicians interpret these resu
 
 Senescent cells resist programmed cell death by upregulating **senescent cell anti-apoptotic pathways (SCAPs)**. Senolytic agents transiently inhibit SCAPs to induce selective apoptosis. In contrast, senomorphics suppress the proinflammatory SASP secretome. Early human studies assess safety, dosing, and target engagement rather than routine anti-aging efficacy:
 
+**Early human geroscience trials, regimens, and clinical caveats**
+
 | Trial or Agent | Cohort and Regimen | Findings and Clinical Caveats |
 |---|---|---|
 | Rapamycin analogues: target of rapamycin complex 1 (TORC1) inhibitors | Community-dwelling older adults; oral RTB101 (10 mg daily) | Phase 2a/2b improved flu vaccine responses and lowered lab-confirmed respiratory infections (19% vs. 28%, p = 0.02), but phase 3 (n = 1,024) missed its primary endpoint (26% vs. 25%, p = 0.65) |
@@ -118,7 +124,7 @@ Senescent cells resist programmed cell death by upregulating **senescent cell an
 
 > Current practice (not the book): Phase 3 RTB101 (n = 1,024; 26% vs. 25%) missed its primary endpoint. Phase 2 D+Q in osteoporosis (n = 60) also failed. TAME remains unlaunched, and no anti-aging drug is approved.
 
-<p class="section-sources">Sources: <a href="?chapter=40#p597">Hazzard pp. 597–599</a>, <a href="?chapter=40#p602">p. 602</a>; Harrison 22e, pp. 3874–3875; Pignolo et al., <em>Trends Mol Med</em> 2020; Miller et al., <em>JCI Insight</em> 2020; Mannick et al., <em>Lancet Healthy Longev</em> 2021; Ravussin et al., <em>J Gerontol A</em> 2015; Nambiar et al., <em>EBioMedicine</em> 2023; Gonzales et al., <em>Nat Med</em> 2023; Harrison et al., <em>GeroScience</em> 2024; Farr et al., <em>Nat Med</em> 2024</p>
+<p class="section-sources">Sources: <a href="?chapter=40#p597">Hazzard pp. 597–599</a>, <a href="?chapter=40#p602">p. 602</a>; Harrison 22e, pp. 3874–3875; Pignolo et al. <em>Trends Mol Med</em> 2020; Miller et al. <em>JCI Insight</em> 2020; Mannick et al. <em>Lancet Healthy Longev</em> 2021; Ravussin et al. <em>J Gerontol A</em> 2015; Nambiar et al. <em>EBioMedicine</em> 2023; Gonzales et al. <em>Nat Med</em> 2023; Harrison et al. <em>GeroScience</em> 2024; Farr et al. <em>Nat Med</em> 2024</p>
 
 ## Translational geroscience and clinical trial design
 
@@ -128,10 +134,12 @@ Human pilot studies must first confirm safety, dosing, and target engagement acr
 
 Clinical trials use **two conceptual frameworks** to test aging interventions. Both frameworks focus on three core clinical targets: geriatric syndromes, multimorbidity, and resilience.
 
+**Geroscience trial frameworks, targets, and tradeoffs**
+
 | Trial Framework | Clinical Target | Strengths and Weaknesses |
 |---|---|---|
 | Healthspan trials | Gradual decline, chronic diseases, and geriatric syndromes | High impact on multimorbidity and quality of life; hard to separate single-disease benefit from primary aging effects |
-| Resilience trials | Recovery after acute stressors (surgery, trauma, myocardial infarction, hospitalization, hip fracture, chemotherapy, vaccination) | Short-term endpoints (e.g., 30-day survival after myocardial infarction, surgical length of stay); high stressor heterogeneity and acute-illness risk |
+| Resilience trials | Recovery after acute stressors (surgery, trauma, myocardial infarction, hospitalization, hip fracture, chemotherapy, vaccination) | Short-term endpoints (e.g. 30-day survival after myocardial infarction, surgical length of stay); high stressor heterogeneity and acute-illness risk |
 
 ### Outcome measures and geriatric-centric populations
 
@@ -184,6 +192,8 @@ Candidate biomarkers must climb **six progressive validation criteria** (<a href
 
 Four major classes of candidate aging biomarkers are currently under study. Each class captures different biological signals and carries distinct clinical limits:
 
+**Aging biomarker classes, utility, and limitations**
+
 | Biomarker Class | Examples and Mechanism | Clinical Utility and Limits |
 |---|---|---|
 | Multivariable blood panels | Combine insulin-like growth factor 1 (IGF-1), insulin-like growth factor-binding protein 3 (IGFBP-3), N-terminal pro-B-type natriuretic peptide (NT-proBNP), dehydroepiandrosterone sulfate (DHEAS), and IL-6 | Predict mortality beyond chronologic age, but remain prognostic tools rather than validated surrogates |
@@ -191,7 +201,7 @@ Four major classes of candidate aging biomarkers are currently under study. Each
 | Telomere length | Progressive erosion caps human fibroblast replication at the Hayflick limit (~50 divisions) | Wide inter-individual and temporal variability in peripheral white blood cell telomere length limits clinical use |
 | Epigenetic clocks | Calibrate DNA methylation patterns to chronologic age, phenotypes, or biomarkers | Predict disease and mortality; in a 2023 CALERIE analysis, calorie restriction slowed DunedinPACE without changing PhenoAge or GrimAge |
 
-<p class="section-sources">Sources: <a href="?chapter=40#p601">Hazzard pp. 601–602</a>; Waziry et al., <em>Nat Aging</em> 2023</p>
+<p class="section-sources">Sources: <a href="?chapter=40#p601">Hazzard pp. 601–602</a>; Waziry et al. <em>Nat Aging</em> 2023</p>
 
 ## Counseling patients on anti-aging therapies and field barriers
 

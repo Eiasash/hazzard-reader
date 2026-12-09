@@ -17,6 +17,8 @@ Primary care clinicians hold a trusted role. Yet brief visits often miss key top
 
 Before applying survey results, evaluate **four methodological details**. Each detail determines how far the finding generalizes to your patient:
 
+**Checklist for reading patient-reported geriatric surveys**
+
 | Methodological detail | What to check |
 | :--- | :--- |
 | Eligible population | All older adults versus a narrower age group, women, or caregivers |
@@ -135,6 +137,8 @@ Yet <a href="?chapter=21#book-figure-21-5">Figure 21-5</a> highlights five core 
 
 Digital divides compound these clinical limits in Israel, especially at ages 75 and older. Survey data show lower internet adoption at older ages and among women aged 75 and older:
 
+**Digital access indicators among older Israeli adults**
+
 | Israeli digital access indicator | Adults aged 65+ | Subgroup comparison |
 | :--- | :--- | :--- |
 | Internet use (prior 3 months) | 73.7% (versus 89.0% aged 20+) | 79.9% aged 65–74 versus 64.7% aged 75+ (61.8% women 75+) |
@@ -182,6 +186,8 @@ Clinicians should actively invite advance care planning conversations and help f
 ### Everyday ageism
 
 Ageism encompasses stereotypes, prejudice, and discrimination toward older adults. Everyday ageism organizes into **three categories spanning nine forms** (<a href="?chapter=21#book-table-21-2">Table 21-2</a>):
+
+**Categories and daily-life forms of ageism**
 
 | Category | Forms observed in daily life |
 | :--- | :--- |
@@ -253,6 +259,8 @@ Chronic loneliness worsens memory, mental and physical health, and longevity. As
 - **Infrequent social contact** (once a week or less outside the home)
 
 Loneliness is subjective and distinct from living alone or contact frequency alone. It tracks closely with depressive symptoms, poorer health, caregiving burden, less exercise, and inadequate sleep. Israeli survey and administrative data show how living arrangements and loneliness diverge:
+
+**Social isolation indicators among older Israeli adults**
 
 | Israeli social indicator (adults aged 65+) | Overall rate | Subgroup pattern |
 | :--- | :--- | :--- |

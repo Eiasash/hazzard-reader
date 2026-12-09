@@ -52,6 +52,8 @@ Figure 2-2 illustrates **rectangularization of the survival curve**. Combined ea
 
 Several forces threaten these survival gains. Obesity, health inequities, and coronavirus disease 2019 (COVID-19) all slow progress. Living longer also does not guarantee fewer years lived with disease.
 
+**Male and female life expectancy at key age benchmarks**
+
 | Age Benchmark | Males (2017) | Females (2017) |
 | --- | --- | --- |
 | At birth | 76 years | 81 years |
@@ -101,6 +103,8 @@ Leading outpatient diagnoses (Table 2-5):
 - Diabetes
 - Cancer
 
+**Leading hospitalization causes and rates in adults aged 65+**
+
 | Leading Hospitalization Cause (65+, Table 2-6) | Rate per 10,000 / Year | Notable Subtype or Context |
 | --- | --- | --- |
 | Heart disease (#1) | 582 | Heart failure is top subtype (178) |
@@ -134,6 +138,8 @@ Disability is dynamic rather than one-way. Death is a competing outcome rather t
 ### Disablement model and last-year trajectories
 
 The **Verbrugge and Jette disablement process model** traces how pathology progresses through impairment and functional limitation to disability. Personal and environmental modifiers shape every step. Pooled surveys from 2000 to 2008 showed stable disability at ages 65 to 84. Disability rose at 55 to 64 and fell at 85+, reflecting improved oldest-old care alongside obesity and inactivity.
+
+**Functional decline trajectories in the last year of life**
 
 | Last-Year-of-Life Trajectory (Fig. 2-14) | Onset and Course | Planning Implication |
 | --- | --- | --- |
@@ -197,6 +203,8 @@ Racial and ethnic comparisons reflect lifelong exposures, migration histories, a
 
 בגיל 65 הייתה תוחלת החיים הנותרת בשנת 2025 כ־20.2 שנים לגברים וכ־23.0 שנים לנשים. בשנים 2018–2022 היא עמדה על 19.4 ו־22.0 שנים. לפיכך, אישה בת 65 צפויה לחיות בממוצע עד גיל **87**. מספר שנות החיים הבריאות בגיל 65 בשנת 2025 עמד על 11.7 לגברים ו־11.0 לנשים.
 
+**נתוני תמותה, קושי בניידות וזכאות לסיעוד בישראל (65+)**
+
 | מדד בישראל | נתון עיקרי | פירוט משלים |
 | --- | --- | --- |
 | סיבות פטירה (65+) | שאתות ממאירות במקום הראשון | חלקן של מחלות לב וכלי דם ושל דמנציה עולה עם הגיל |
@@ -210,6 +218,8 @@ Racial and ethnic comparisons reflect lifelong exposures, migration histories, a
 
 באשפוז הכללי מהווים בני 65 ומעלה **38.8%** מכלל האשפוזים בשנת 2023. בשנת 2022 היה חלקם 38.2%, מעל שליש מהאשפוזים ופי 3 מחלקם באוכלוסייה. המחלקה השכיחה ביותר לאשפוזם היא המחלקה הפנימית. משך השהייה הארוך ביותר נרשם בהשתלת מוח עצם, גריאטריה חריפה וטיפול נמרץ מחלת נגיף הקורונה 2019 (COVID-19).
 
+**צריכת שירותי מלר״ד ואשפוז לפי קבוצות גיל בישראל**
+
 | מדד שירותי בריאות | 65–74 | 75–84 | 85+ / כלל בני 65+ |
 | --- | --- | --- | --- |
 | ביקורים במלר״ד ל־1,000 נפש (2022) | 419.0 | 712.3 | 1,046.8 (85+, פי ~2.5 מ־65–74) |
@@ -217,6 +227,8 @@ Racial and ethnic comparisons reflect lifelong exposures, migration histories, a
 | מחלקת אשפוז שכיחה ומשך שהייה | פנימית: 44.0% (2023) | פנימית: 41.2% (2022) | ממוצע שהייה: 4.7 ימים (4.9 ב־2022) |
 
 בקופות החולים (נובמבר 2024) מבטחת **שירותי בריאות כללית** את השיעור הגבוה ביותר של בני 65 ומעלה. היא מחזיקה ברוב המבוטחים בגילים המבוגרים בישראל.
+
+**התפלגות בני 65 ומעלה לפי קופות החולים בישראל**
 
 | קופת חולים (נובמבר 2024) | שיעור בני 65+ בקופה | חלקה מכלל בני 65+ בישראל |
 | --- | --- | --- |

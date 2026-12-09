@@ -23,6 +23,8 @@ Several clinical and social factors predict rehospitalization. Recognizable pati
 
 Poorly managed transitions cause predictable, measurable harms. The table below summarizes the main postdischarge adverse outcomes.
 
+**Postdischarge adverse events, frequency, and underlying mechanisms**
+
 | Postdischarge harm | Frequency and impact | Primary mechanism |
 | --- | --- | --- |
 | Adverse events within 3 weeks | **19%** (~1 in 5 medical patients); 66% adverse drug events (ADEs), ~1/3 preventable and ~1/3 ameliorable | Over half of avoidable events stem from poor inter-provider communication |
@@ -36,9 +38,11 @@ Poorly managed transitions cause predictable, measurable harms. The table below 
 
 Matching medical acuity, rehabilitation potential, nursing needs, and overnight home support to setting capacity is essential. **Poorly matched placement increases rehospitalization** in both directions. An under-resourced setting risks clinical deterioration and loss of family confidence. An overly intensive setting triggers another handoff via rapid step-down transfer.
 
+**Post-acute and long-term care settings by acuity**
+
 | Care setting (highest to lowest acuity) | Staffing and clinical scope | Typical stay or threshold |
 | --- | --- | --- |
-| Extended complex-care hospital | Multidisciplinary care (e.g., prolonged mechanical ventilation); daily physician visits | ~27 days |
+| Extended complex-care hospital | Multidisciplinary care (e.g. prolonged mechanical ventilation); daily physician visits | ~27 days |
 | Intensive inpatient rehabilitation | Multidisciplinary registered nurse (RN), occupational therapy (OT), physical therapy (PT), speech therapy (ST), and social work (SW) team; physician ≥3 days/week | ≥3 hours/day therapy, 5 days/week; ~12 days |
 | Post-acute nursing ward | 24-hour nursing for major ADL deficits; limited therapy; higher patient-to-RN ratios than acute wards; intermittent physician visits | ~14–25 days |
 | Institutional long-term care (nursing home) | 24-hour supportive RN and certified nursing assistant (CNA) care for chronic physical or cognitive impairment | ~26 months |
@@ -61,6 +65,8 @@ Families frequently do not recognize they are unprepared until a care failure oc
 ### Inter-provider communication gaps and timing targets
 
 Third, **delayed and incomplete inter-provider communication** leaves receiving teams without essential facts. Discharge summaries lack a universal format and routinely omit code status, diet, anticoagulation plans, and pending tests. In nursing facilities, initial hospital orders may govern care for up to 30 days. Meanwhile, nurses spend days clarifying conflicting information.
+
+**Discharge communication gap rates and timing standards**
 
 | Communication gap or timing target | Reported rate or recommended standard |
 | --- | --- |
@@ -93,6 +99,8 @@ Second, build structured empowerment in-hospital and after discharge through obs
 Third, ensure **reliable written and verbal team handoffs**. One familiar clinician should sign a standardized summary that incorporates interdisciplinary electronic medical record (EMR) input. Pair this summary with a nurse-to-nurse verbal handoff and a direct clarification contact.
 
 Many receiving facilities lack on-site pharmacies and central supply. Phone unavoidable last-minute medication or equipment changes to the receiving team before transport.
+
+**Essential handoff elements for hospital discharge communication**
 
 | Handoff domain | Essential elements to transmit |
 | --- | --- |
@@ -138,6 +146,8 @@ To prevent postdischarge drift, World Health Organization (WHO) guidance stresse
 
 Most proven transitional care programs position **nurses as clinical leaders** within interdisciplinary teams. These programs coordinate medication safety, self-management coaching, and early follow-up. Emerging post-acute clinical decision-support tools also show promise for matching patients to appropriate settings and potentially lowering readmissions.
 
+**Hospital-to-community transitional care models and evidence**
+
 | Hospital-to-community model | Delivery and staffing | Key findings and limits |
 | --- | --- | --- |
 | Care Transitions Intervention (CTI) | Transition coach (nurse, social worker, or community health worker); home visits | ~1/3 fewer 30- and 90-day readmissions; durable to 180 days; requires home-visit reach |
@@ -159,7 +169,7 @@ Observational studies suggest benefit in engaged facilities. Full-time on-site n
 
 > Current practice (not the book): An 85-nursing-home randomized trial found **INTERACT training alone did not cut hospitalizations** (*P* = 0.25). Readmissions (*P* = 0.36) and ED visits (*P* = 0.83) also stayed unchanged without embedded on-site clinicians.
 
-<p class="section-sources">Sources: <a href="?chapter=18#p257">Hazzard p. 257–259</a>, <a href="?chapter=18#p261">p. 261</a>; Coleman et al. 2006; Naylor et al. 2004; Kind et al. 2012; Jack et al. 2009; Hansen et al. 2013; <a href="https://pubmed.ncbi.nlm.nih.gov/28672291/">Kane et al., <em>JAMA Intern Med</em> 2017</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/28757334/">Rantz et al., <em>JAMDA</em> 2017</a>; Harrison's 22e; Ham's 8e.</p>
+<p class="section-sources">Sources: <a href="?chapter=18#p257">Hazzard p. 257–259</a>, <a href="?chapter=18#p261">p. 261</a>; Coleman et al. 2006; Naylor et al. 2004; Kind et al. 2012; Jack et al. 2009; Hansen et al. 2013; <a href="https://pubmed.ncbi.nlm.nih.gov/28672291/">Kane et al. <em>JAMA Intern Med</em> 2017</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/28757334/">Rantz et al. <em>JAMDA</em> 2017</a>; Harrison's 22e; Ham's 8e.</p>
 
 ## Cognitive impairment and end-of-life transitions
 
@@ -333,19 +343,15 @@ Burdensome transfers correlate with feeding tubes, ICU stays, and stage IV press
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch09">Ham's chapter 9: Hospital Care</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Readmissions</strong></p>
-<ul>
-<li>Older age (<strong>&gt;80 years</strong>), depression, and <strong>poor discharge education</strong> predict 30-day readmission; readmitted patients had <strong>1-year mortality of 39% vs 12%</strong>. <span class="hams-cite">(Ham's p. 81)</span></li>
-<li>Differs from Hazzard p. 250: Ham's says <strong>up to 25%</strong> of hospital readmissions are preventable; Hazzard says <strong>nearly half</strong> of early rehospitalizations could be avoided with better transitional care. <span class="hams-cite">(Ham's p. 70)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Transitional care programs</strong></p>
-<ul>
-<li><strong>Naylor Transitional Care Model</strong>: master's-prepared advanced practice nurses provide up to <strong>12 weeks</strong> of support (in-hospital visits, weekly home visits, phone contact), improving physical function, quality of life, and rehospitalizations. <span class="hams-cite">(Ham's p. 81)</span></li>
-<li><strong>Coleman Care Transitions Intervention</strong>: a transition coach visits <strong>once in hospital and once at home</strong>, reinforcing medication self-management, follow-up, disease warning signs, and a personal health record. <span class="hams-cite">(Ham's p. 81)</span></li>
-<li>Differs from Hazzard p. 258: Ham's says the Coleman transition coach is <strong>usually a nurse, social worker, or community health worker</strong>; Hazzard says both Coleman's and Naylor's programs use posthospital home visits with a <strong>nurse practitioner</strong>. <span class="hams-cite">(Ham's p. 81)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>The ideal discharge</strong></p>
-<ul>
-<li>Ideal discharge elements: written medication schedule (new, changed, unchanged, stopped); <strong>clinical pharmacist</strong> if cognitive impairment or <strong>&gt;3 medication changes</strong>; <strong>6th-grade level</strong> instructions, 24/7 call-back number, and teach-back; follow-up within <strong>2 weeks</strong> (sooner for hazardous drugs or fragility); document mentation and code status. <span class="hams-cite">(Ham's p. 82)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Readmission predictors and mortality</td><td>Not specified</td><td>Older age (<strong>&gt;80 years</strong>), depression, and <strong>poor discharge education</strong> predict 30-day readmission; readmitted patients had <strong>1-year mortality of 39% vs 12%</strong> (Ham's p. 81)</td></tr>
+<tr><td>Preventable hospital readmissions</td><td><strong>Nearly half</strong> of early rehospitalizations could be avoided with better transitional care (p. 250)</td><td><strong>Up to 25%</strong> of hospital readmissions are preventable (Ham's p. 70)</td></tr>
+<tr><td>Naylor Transitional Care Model</td><td>Not specified</td><td>Master's-prepared advanced practice nurses provide up to <strong>12 weeks</strong> of support (in-hospital visits, weekly home visits, phone contact), improving physical function, quality of life, and rehospitalizations (Ham's p. 81)</td></tr>
+<tr><td>Coleman Care Transitions Intervention</td><td>Not specified</td><td>A transition coach visits <strong>once in hospital and once at home</strong>, reinforcing medication self-management, follow-up, disease warning signs, and a personal health record (Ham's p. 81)</td></tr>
+<tr><td>Transitional care coach role</td><td>Both Coleman's and Naylor's programs use posthospital home visits with a <strong>nurse practitioner</strong> (p. 258)</td><td>Coleman transition coach is <strong>usually a nurse, social worker, or community health worker</strong> (Ham's p. 81)</td></tr>
+<tr><td>Ideal discharge elements</td><td>Not specified</td><td>Written medication schedule (new, changed, unchanged, stopped); <strong>clinical pharmacist</strong> if cognitive impairment or <strong>&gt;3 medication changes</strong>; <strong>6th-grade level</strong> instructions, 24/7 call-back number, and teach-back; follow-up within <strong>2 weeks</strong> (sooner for hazardous drugs or fragility); document mentation and code status (Ham's p. 82)</td></tr>
+</tbody>
+</table>
 </div>

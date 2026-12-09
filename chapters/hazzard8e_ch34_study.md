@@ -92,6 +92,8 @@ Multiple demographic and vascular exposures accelerate cochlear hair-cell injury
 
 The 2020 Lancet Commission on Dementia named mid- and late-life hearing loss the largest modifiable dementia risk factor. It accounts for **8% of cases**. Proposed pathways include greater cognitive load, brain atrophy, and social isolation.
 
+**Speech perception components and common causes of impairment**
+
 | Component of speech perception | Mechanism or common cause of impairment |
 |---|---|
 | 1. Speech signal quality | Degraded by distance, background noise, and reverberant rooms |
@@ -114,6 +116,8 @@ Bedside whispered-voice and finger-rub tests show widely varying accuracy. Routi
 
 The World Health Organization (WHO) grades hearing by the **four-frequency pure-tone average (PTA4)**. This metric averages better-ear thresholds at 500, 1000, 2000, and 4000 Hz. Clinicians also refer to it as the "hearing number".
 
+**WHO hearing loss grades, decibel thresholds, and functional impact**
+
 | WHO PTA4 (better ear) | Grade | Typical functional impact |
 |---|---|---|
 | <20 dB | Normal | No significant difficulty |
@@ -127,6 +131,8 @@ The World Health Organization (WHO) grades hearing by the **four-frequency pure-
 ### Management by PTA4 range, hearing technologies, and ACHIEVE trial outcomes
 
 No therapy restores lost cochlear hair cells, and device uptake remains low. Fewer than 20% of eligible adults use hearing aids. Fewer than 5% receive cochlear implants. Barriers include stigma, cost, limited access, and incomplete peripheral sound restoration.
+
+**Hearing loss interventions by PTA4 severity range**
 
 | PTA4 range | Intervention | Key clinical notes |
 |---|---|---|
@@ -181,6 +187,8 @@ Figure 34-4 compares mouse surface preparations at ages 3 and 23 months. Orderly
 
 Decibels measure sound intensity, whereas hertz measure vibration frequency and pitch. Increasing speaking volume alone cannot restore lost high-frequency consonant cues. Table 34-1 and Table 34-2 link common sound levels, exposure limits, and speech frequency bands.
 
+**Sound decibel levels and safe exposure duration limits**
+
 | Sound or exposure benchmark (Table 34-1) | Decibel level | Duration limit or risk |
 |---|---|---|
 | Whisper / ordinary conversation | 35 dB / 50–60 dB | Safe everyday speech |
@@ -189,10 +197,12 @@ Decibels measure sound intensity, whereas hertz measure vibration frequency and 
 | Brief loud machinery | 100 dB / 105–110 dB | Safe ≤15 min (100 dB); mower/chainsaw 105–110 dB (~1 min 29 s at 110 dB) |
 | Peak recreational / impulse noise | 115–140 dB | Maximum portable player 115 dB; concert 120 dB; tinnitus risk 127 dB; jet 120–130 dB; rifle 130–140 dB (**<1 s deficit at 140 dB**) |
 
+**Speech frequency bands and clinical effects when lost**
+
 | Speech component (Table 34-2) | Frequency band | Clinical consequence when lost |
 |---|---|---|
 | Spoken vowels | 500–750 Hz | Carries loudness and syllable timing |
-| /c/, /p/, /ch/, /g/, /h/, /sh/ | 1000–2000 Hz | Preserves quiet conversation (e.g., *shalom*) |
+| /c/, /p/, /ch/, /g/, /h/, /sh/ | 1000–2000 Hz | Preserves quiet conversation (e.g. *shalom*) |
 | **/f/, /k/, /s/, /t/, /th/** | 3000–8000 Hz | Lost early; confuses "sick"/"thick" or *sefer* |
 
 In Figure 34-5, panel A (62-year-old man) slopes bilaterally at high frequencies. Panel B (64-year-old man) shows a broad flat loss tied to metabolic support failure. Panel C (32-year-old man) shows an isolated left **45-dB notch at 4 kilohertz (kHz)**. This pattern typifies unilateral noise exposure such as target shooting.

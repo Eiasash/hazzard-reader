@@ -8,6 +8,8 @@ Aging remodels hematopoietic stem cells (HSCs) and their bone marrow microenviro
 
 Adult hematopoiesis occurs in the bone marrow, where rare, largely quiescent hematopoietic stem cells (HSCs) sit at the apex. Downstream multipotent repopulating progenitors (MultiRPs) retain self-renewal capacity for daily blood production. Multipotent progenitors (MPPs) lose self-renewal and differentiate into myeloid and lymphoid lineages. Three aging hallmarks drive three clinical consequences:
 
+**Hallmarks, mechanisms, and consequences of hematopoietic aging**
+
 | Aging hallmark | Mechanism | Clinical consequence |
 | --- | --- | --- |
 | HSC functional decline | Defective stress-induced hematopoiesis | Slow count recovery during bleeding, infection, or inflammation |
@@ -45,7 +47,7 @@ Concurrently, lymphoid precursors decline and cause lymphopenia. B cells and na�
 
 These shifts blunt vaccine responses. They also raise risks of new infections, autoimmunity, and latent viral reactivation. **About 25% of older adults have baseline lymphopenia**, which independently predicts mortality.
 
-<p class="section-sources">Sources: <a href="?chapter=94#p1473">Hazzard p. 1473</a>–<a href="?chapter=94#p1476">1476</a>; Bernitz et al., 2016; <a href="https://pubmed.ncbi.nlm.nih.gov/35732831/">WHO 2022 Myeloid Classification</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=94#p1473">Hazzard p. 1473</a>–<a href="?chapter=94#p1476">1476</a>; Bernitz et al. 2016; <a href="https://pubmed.ncbi.nlm.nih.gov/35732831/">WHO 2022 Myeloid Classification</a>.</p>
 
 ## Intrinsic mechanisms of hematopoietic stem cell aging
 
@@ -72,6 +74,8 @@ Mutations in *DNMT3A*, *TET2*, and *ASXL1* alone do not reproduce full HSC aging
 Mitochondrial DNA (mtDNA) mutations accumulate with age and impair organelle function. Young HSCs contain fewer mitochondria and occupy hypoxic marrow niches. They are highly sensitive to **reactive oxygen species (ROS)**. Aging brings progressive ROS accumulation and oxidative HSC dysfunction.
 
 Key signaling shifts in aged HSCs are reversible experimentally. However, Hazzard cautions against short-sighted interventions outside established medical treatment:
+
+**Intrinsic signaling pathways and factors in stem cell aging**
 
 | Pathway or factor | Age-related change | Functional consequence or experimental reversal |
 | --- | --- | --- |
@@ -109,6 +113,8 @@ Senescent CD4+ and CD8+ T cells have shortened telomeres and lose CD27 and CD28.
 ### Young versus aged HSC summary
 
 Aging reshapes every intrinsic and niche feature. The table below contrasts young and aged HSCs:
+
+**Comparison of young versus aged hematopoietic stem cells**
 
 | Feature | Young HSCs | Aged HSCs |
 | --- | --- | --- |
@@ -151,6 +157,8 @@ Isolated normocytic anemia right after hip fixation points to postoperative bloo
 
 Cause distributions vary across cohorts. Roughly one-third to nearly half of late-life anemia remains unexplained:
 
+**Common anemia causes, frequencies, and features in older adults**
+
 | Cause | Frequency range | Key diagnostic feature |
 | --- | --- | --- |
 | Unexplained anemia of the elderly (UAE) | 34%–44% | Diagnosis of exclusion; often low erythropoietin (EPO) without chronic kidney disease (CKD) |
@@ -182,6 +190,8 @@ Many affected patients have insufficient EPO production despite preserved renal 
 ### Diagnostic evaluation
 
 Hazzard structures anemia evaluation into two laboratory tiers. Bone marrow sampling is added when indicated:
+
+**Tiered diagnostic workup for anemia in older adults**
 
 | Tier | Required tests | Clinical role |
 | --- | --- | --- |
@@ -221,7 +231,7 @@ Blood transfusion is the most effective therapy for acute symptomatic anemia. As
 
 > **Current practice (not the book):** AABB 2023 recommends <7 g/dL generally. Cutoffs are <7.5 g/dL for cardiac surgery and <8 g/dL for orthopedic surgery or CVD. AABB 2025 conditionally suggests <10 g/dL in acute myocardial infarction (AMI).
 
-<p class="section-sources">Sources: <a href="?chapter=94#p1474">Hazzard p. 1474</a>, <a href="?chapter=94#p1479">1479</a>–<a href="?chapter=94#p1480">1480</a>; Harrison 22e, pp. 450, 765–769, 788–789, 807; Halm et al., 2004; Stoffel et al., 2017, 2023; WHO 2024; <a href="https://pubmed.ncbi.nlm.nih.gov/32810434/">American Gastroenterological Association (AGA) 2020 IDA Guideline</a>; IMA 2025; <a href="https://kdigo.org/guidelines/anemia-in-ckd/">Kidney Disease: Improving Global Outcomes (KDIGO) 2026 Anemia in CKD</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/37311468/">COMMANDS, Lancet 2023</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/37824153/">AABB 2023</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40825204/">AABB 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/37952133/">Myocardial Ischemia and Transfusion (MINT) Trial, NEJM 2023</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=94#p1474">Hazzard p. 1474</a>, <a href="?chapter=94#p1479">1479</a>–<a href="?chapter=94#p1480">1480</a>; Harrison 22e, pp. 450, 765–769, 788–789, 807; Halm et al. 2004; Stoffel et al. 2017, 2023; WHO 2024; <a href="https://pubmed.ncbi.nlm.nih.gov/32810434/">American Gastroenterological Association (AGA) 2020 IDA Guideline</a>; IMA 2025; <a href="https://kdigo.org/guidelines/anemia-in-ckd/">Kidney Disease: Improving Global Outcomes (KDIGO) 2026 Anemia in CKD</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/37311468/">COMMANDS, Lancet 2023</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/37824153/">AABB 2023</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40825204/">AABB 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/37952133/">Myocardial Ischemia and Transfusion (MINT) Trial, NEJM 2023</a>.</p>
 
 ## Book quirks
 
@@ -369,22 +379,14 @@ Avoid intravenous iron <strong>during active infection</strong>, as exogenous ir
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch39">Ham's chapter 39: Anemia in Older Adults</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Thresholds and how common</strong></p>
-<ul>
-<li>Age-60 fifth-percentile hemoglobin thresholds (g/dL): Black men <strong>12.7</strong>, White men <strong>13.2</strong>; Black women <strong>11.5</strong>, White women <strong>12.2</strong>. <span class="hams-cite">(Ham's p. 413)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Causes</strong></p>
-<ul>
-<li>When upper and lower endoscopy are normal in older iron deficiency, small-bowel angiodysplasia is often the source; test vitamin B<sub>12</sub> even without anemia if neurological or cognitive signs exist. <span class="hams-cite">(Ham's p. 414)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Workup</strong></p>
-<ul>
-<li><strong>Differs from Hazzard:</strong> Average hemoglobin drops roughly <strong>1 g/dL</strong> per <strong>15 years</strong> with age; investigate a sustained drop of <strong>1 g/dL</strong> in <strong>5 years</strong> or <strong>2 g/dL</strong> in <strong>10 years</strong>, and check folate only with specific risk. <span class="hams-cite">(Ham's p. 415)</span></li>
-<li>Refer to hematology for platelets below <strong>120</strong> × 10<sup>9</sup>/L, neutrophils below <strong>1000</strong>, abnormal smear, unexplained macrocytosis, or unexplained transfusion need; recheck stable unexplained anemia every <strong>6 months</strong>. <span class="hams-cite">(Ham's p. 416)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Treatment</strong></p>
-<ul>
-<li>Ferrous sulfate <strong>325 mg</strong> supplies <strong>65 mg</strong> elemental iron; reticulocyte hemoglobin rise is the best early response marker. <span class="hams-cite">(Ham's p. 416)</span></li>
-<li>Stop any iron or vitamin trial after <strong>3 months</strong> if ineffective despite adherence; cutoffs: B<sub>12</sub> below <strong>200 pg/mL</strong> (methylmalonic acid above <strong>0.4</strong> µmol/L), folate below <strong>4.0 ng/mL</strong>; refer renal anemia below <strong>10 g/dL</strong> to nephrology. <span class="hams-cite">(Ham's p. 417)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Age-60 hemoglobin thresholds</td><td>Not specified</td><td>Fifth-percentile thresholds (g/dL): Black men <strong>12.7</strong>, White men <strong>13.2</strong>; Black women <strong>11.5</strong>, White women <strong>12.2</strong> (Ham's p. 413)</td></tr>
+<tr><td>Endoscopy-negative IDA and B12</td><td>Not specified</td><td>Normal upper and lower endoscopy in older iron deficiency often reflects small-bowel angiodysplasia; test vitamin B<sub>12</sub> even without anemia if neurological or cognitive signs exist (Ham's p. 414)</td></tr>
+<tr><td>Hemoglobin aging and folate</td><td>Mean hemoglobin remains unchanged with age (p. 1479); initial work-up includes RBC folate (p. 1480)</td><td>Average hemoglobin drops roughly <strong>1 g/dL</strong> per <strong>15 years</strong>; investigate a sustained drop of <strong>1 g/dL</strong> in <strong>5 years</strong> or <strong>2 g/dL</strong> in <strong>10 years</strong>; check folate only with specific risk (Ham's p. 415)</td></tr>
+<tr><td>Hematology referral and monitoring</td><td>Not specified</td><td>Refer to hematology for platelets below <strong>120</strong> × 10<sup>9</sup>/L, neutrophils below <strong>1000</strong>, abnormal smear, unexplained macrocytosis, or unexplained transfusion need; recheck stable unexplained anemia every <strong>6 months</strong> (Ham's p. 416)</td></tr>
+<tr><td>Ferrous sulfate and response</td><td>Not specified</td><td>Ferrous sulfate <strong>325 mg</strong> supplies <strong>65 mg</strong> elemental iron; reticulocyte hemoglobin rise is the best early response marker (Ham's p. 416)</td></tr>
+</tbody>
+</table>
 </div>

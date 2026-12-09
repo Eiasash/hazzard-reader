@@ -52,18 +52,15 @@ Aging is no longer a mysterious “black box.” It used to be common for a rese
 
 *TABLE 40-1 ■ GEROSCIENCE GLOSSARY*
 
-
 ![Figure 40-1](hazzard8e_ch40_figure-40-1_p594.webp)
 
 *FIGURE 40-1. Hallmarks/pillars of aging.*
-
 
 These insightful discoveries suggest that aging processes can be modified to increase lifespan through more than one pathway intervention. Such an approach was first shown viable with laboratory-based genetic interventions that extended median lifespan, and this approach is further supported by decades of research demonstrating the aging-related benefits of dietary restriction (see Chapter 1, Biology of Aging and Longevity). It was first observed in the 1930s that restricting the food intake of laboratory rodents, without malnutrition, would extend their lifespan up to 40%. While there are important genetic and environmental variables, this basic effect has now been replicated in many species including non-human primates. Careful mechanistic studies in model organisms revealed that many of the biological effects of dietary restriction on conditions of aging are mediated by specific molecular signaling pathways that can be manipulated genetically or pharmacologically. We are now witnessing an emergence of pharmacological approaches that may extend median lifespan and healthspan in model organisms. First among these were studies conducted using worms (C. elegans), fruit flies (Drosophila), and rodents, demonstrating that targeting pathways such as mammalian target of rapamycin (mTOR) signaling with drugs or drug-like molecules could also extend lifespan and healthspan.
 
 ![Table 40-2](hazzard8e_ch40_table-40-2_p594.webp)
 
 *TABLE 40-2 ■ GEROSCIENCE HYPOTHESIS: SUPPORTING OBSERVATIONS AND DISCOVERIES*
-
 
 <a id="p595"></a>**[p. 595]**
 
@@ -72,7 +69,6 @@ These insightful discoveries suggest that aging processes can be modified to inc
 *FIGURE 40-2. Age (y axis) represents the major shared risk factor of death from most chronic diseases.*
 
 > *[sic — Figure 40-2 actually plots age groups on the horizontal axis and deaths per 100,000 per year on the vertical axis.]*
-
 
 ### Geroscience-Driven Interventions to Modulate Aging in Humans
 
@@ -92,13 +88,11 @@ The observation that multifactorial risk profiles often include both predisposin
 
 *FIGURE 40-3. Shared risk factors may contribute to multiple different geriatric syndromes. (Reproduced with permission from Inouye SK, Studenski S, Tinetti ME, et al. Geriatric syndromes: clinical, research, and policy implications of a core geriatric concept. J Am Geriatr Soc. 2007;55[5]:780–791.)*
 
-
 <a id="p596"></a>**[p. 596]**
 
 ![Figure 40-4](hazzard8e_ch40_figure-40-4_p596.webp)
 
 *FIGURE 40-4. The evolving view of multifactorial complexity and hallmarks of biological aging in geriatric syndromes and clinical diseases.*
-
 
 Therefore, interventions such as exercise and physical activity may result in functional improvements across diverse outcomes because they target shared risk factors for different conditions or geriatric syndromes. Such approaches offer a path to treating individuals with multiple morbidities. Moreover, evidence that some combinations of risk factors may influence each other and mediate their downstream effects via common shared pathways opens the possibility of targeting such points of risk factor synergism.
 
@@ -134,7 +128,6 @@ A broad range of preclinical studies has established the feasibility of geroscie
 
 *FIGURE 40-5. Categories of geroscience-guided interventions.*
 
-
 ### Types of Geroscience Interventions Based on Preclinical Studies
 
 One way to assess the likelihood of successful translation of a geroscience-based intervention into clinical trials is to weigh the evidence from preclinical studies. Thus, a major prediction of translational geroscience is that healthspan, and perhaps lifespan, would be extended in model organisms. The National Institute on Aging (NIA) Interventions Testing Program (ITP) tests drugs to determine if they prevent disease and extend lifespan in genetically heterogeneous (outbred) mice. The ITP has shown that of 26 drugs tested to date, 7 extended lifespan significantly: nor-dihydroguaiaretic acid, aspirin, acarbose<sup>\*</sup>, protandim<sup>\*</sup>, rapamycin, 17-α-estradiol<sup>\*</sup>, glycine, and a synergistic combination of rapamycin + metformin (<sup>\*</sup>indicates mainly effective in males). Table 40-3 lists examples of interventions that successfully target primary aging processes to extend health- and lifespans, healthspan alone, or lifespan alone. Several interventions include currently available pharmacologic agents that have been repurposed for studying effects on human aging, such as rapamycin, angiotensin-converting enzyme (ACE) inhibitors/angiotensin II receptor blockers (ARBs), metformin, and so-called “senolytic” compounds.
@@ -146,7 +139,6 @@ One way to assess the likelihood of successful translation of a geroscience-base
 ![Table 40-3](hazzard8e_ch40_table-40-3_p598.webp)
 
 *TABLE 40-3 ■ PRECLINICAL EVIDENCE FOR GEROSCIENCE-BASED INTERVENTIONS*
-
 
 ### Senotherapeutics as an Example of Geroscience Discovery-to-Translation
 
@@ -178,7 +170,6 @@ Translation of therapies rooted in the basic concepts of the geroscience hypothe
 
 *FIGURE 40-6. Targeting biological aging processes could delay the incidence of multiple age-related diseases. (Reproduced with permission from Justice JN, Niedernhofer L, Robbins PD, et al. Development of clinical trials to extend healthy lifespan. Cardiovasc Endocrinol Metab. 2018;7(4):80–83.)*
 
-
 These general principles of translational geroscience serve to identify and target primary aging mechanisms in older adults; confirm efficacy through disease-based, functional, and other outcomes; “de-risk” interventions in a vulnerable population; and assure wide applicability in real-world settings.
 
 ### Framework for Geroscience-Based Clinical Trials
@@ -188,7 +179,6 @@ Conceptually, two categories of clinical trial approaches for geroscience-based 
 ![Figure 40-7](hazzard8e_ch40_figure-40-7_p600.webp)
 
 *FIGURE 40-7. Extending healthspan and enhancing resilience with interventions that target aging. (Reproduced with permission from Newman JC, Milman S, Hashmi SK, et al. Strategies and challenges in clinical trials targeting human aging. J Gerontol A Biol Sci Med Sci. 2016;71(11):1424–1434.)*
-
 
 In the second approach, the effects of an acute event that cause sudden, severe morbidity and functional dependence is targeted to optimize recovery to prior functioning and independence. Resiliency, or rebound after an acute event to prior baseline functional and health status, is difficult to achieve in older, frail individuals. In this approach, the goal would be to evaluate interventions that would minimize common physiological stressors such as surgery, trauma, or myocardial infarction. A successful intervention would reduce the severity of consequences in older individuals, including longer recovery times, higher risk of death, and lower likelihood of recovery to baseline function and independence. Strengths of this strategy include the focus on acute events that cause the most disability (eg, trauma) and the potential to evaluate short-term, high-impact outcomes for high-incident acutely deleterious events (eg, 30-day survival after myocardial infarction). Weaknesses are the likely heterogeneity of a specific stressor and the population or circumstances of the acute event as well as the greater possibly for harm associated with very serious stressors.
 
@@ -223,7 +213,6 @@ The search for biomarkers of longevity or use in clinical trials in geroscience 
 ![Table 40-5](hazzard8e_ch40_table-40-5_p602.webp)
 
 *TABLE 40-5 ■ CRITERIA FOR BIOMARKERS OF AGING IN CLINICAL TRIALS*
-
 
 Collaborative efforts to develop and validate biomarkers of aging for use in clinical research and practice are underway. Several candidate biomarkers outlined below reflect underlying cellular and molecular aging pathways, are associated with long-term mortality, and show association with multiple age-related conditions and outcomes other than mortality. The latter criteria are most difficult to meet. Longitudinal assessment of biomarkers not implicated in specific disease pathways are infrequently measured clinically or in large cohort studies; this greatly limits evaluation of sensitivity to change and association of change in biomarker with change in outcome risk. In order to meet the final criteria, “evidence of mediation in the context of effective intervention,” there must first be: (1) an accepted outcome for a geroscience trial, and (2) an intervention that is proven effective at changing the risk of that outcome. The field is making strides to meet these challenges. Aging outcomes trials are in progress, and interventions are under investigation that could one day demonstrate efficacy. Such investigations will provide needed validation of biomarkers of aging for use in clinical trials targeting aging biology.
 

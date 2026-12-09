@@ -18,6 +18,8 @@ An abrupt focal deficit demands urgent assessment even if it resolves. Under the
 
 In Hazzard, the **ABCD² score** assigns 1 point for age above 60 years. Presenting blood pressure above 140/90 mm Hg adds 1 point. A total score of 4 or higher indicates elevated recurrence risk.
 
+**ABCD² score criteria and points after TIA**
+
 | ABCD² feature | Points |
 | --- | --- |
 | Age above 60 years | 1 |
@@ -31,6 +33,8 @@ In Hazzard, the **ABCD² score** assigns 1 point for age above 60 years. Present
 ### Arterial and lacunar mechanisms
 
 Ischemic stroke divides into five etiologic subtypes. Identifying the mechanism directly guides acute treatment and prevention.
+
+**Ischemic stroke subtypes, frequency, and key features**
 
 | Ischemic subtype | Share | Key features |
 | --- | --- | --- |
@@ -61,6 +65,8 @@ A **lacune** results from lipohyalinosis or proximal atheroma of one penetrating
 
 **Atrial fibrillation** is a major cardioembolic cause in older adults. It raises stroke risk 3- to 5-fold, and prevalence rises 5% per year after age 65. <a href="?chapter=62#book-table-62-1">Table 62-1</a> groups cardiac sources by whether anticoagulation is standard, relatively contraindicated, or uncertain.
 
+**Cardioembolic stroke sources and anticoagulation categories**
+
 | Source category (<a href="?chapter=62#book-table-62-1">Table 62-1</a>) | Examples |
 | --- | --- |
 | **Definite, anticoagulation standard** | Atrial fibrillation, left atrial or ventricular thrombi, rheumatic valve disease, mechanical prosthetic valves, nonbacterial thrombotic endocarditis |
@@ -75,7 +81,7 @@ Cryptogenic stroke warrants cervical and intracranial vessel imaging plus at lea
 - Heart rhythm monitoring
 - Selected echocardiography
 
-<p class="section-sources">Sources: <a href="?chapter=62#p953">Hazzard pp. 953–966</a>; <a href="https://doi.org/10.1016/S0140-6736(07)60150-0">Johnston et al., 2007</a>; <a href="https://www.nice.org.uk/guidance/ng128/chapter/Recommendations">NICE NG128, 1.1.6</a></p>
+<p class="section-sources">Sources: <a href="?chapter=62#p953">Hazzard pp. 953–966</a>; <a href="https://doi.org/10.1016/S0140-6736(07)60150-0">Johnston et al. 2007</a>; <a href="https://www.nice.org.uk/guidance/ng128/chapter/Recommendations">NICE NG128, 1.1.6</a></p>
 
 ## Localizing a stroke
 
@@ -105,7 +111,7 @@ ICA microemboli to the **ophthalmic artery** cause transient monocular vision lo
 
 Proximal posterior cerebral artery (PCA) or top-of-the-basilar occlusion injures the midbrain and thalamus. Bilateral ptosis, upgaze paralysis, and reduced consciousness suggest Artery of Percheron occlusion. Distal occipital PCA infarction causes contralateral homonymous hemianopia, whereas medial temporal ischemia causes memory loss or delirium. A **fetal PCA** arises directly from the ICA in 20% to 30% of people.
 
-### Stroke Rehabilitation Clinician Handbook: Clinical consequences and localization (Teasell et al., 2020; not from Hazzard)
+### Stroke Rehabilitation Clinician Handbook: Clinical consequences and localization (Teasell et al. 2020; not from Hazzard)
 
 ACA infarcts represent **less than 3%** of strokes. Typical clinical features include:
 
@@ -133,6 +139,8 @@ Apraxia patterns localize to distinct networks. Major clinical subtypes include:
 - Verbal: accompanies Broca aphasia
 - Gait: frontal lobes
 
+**Aphasia syndromes by speech profile and lesion site**
+
 | Aphasia syndrome | Fluency, comprehension, repetition | Typical lesion site |
 | --- | --- | --- |
 | **Broca** | Nonfluent, good comprehension, poor repetition | Posterior-inferior frontal lobe |
@@ -145,6 +153,8 @@ Apraxia patterns localize to distinct networks. Major clinical subtypes include:
 
 Isolated brainstem strokes typically spare cognition and language. Instead, they cause crossed cranial nerve and limb deficits, ipsilateral ataxia, and severe dysphagia.
 
+**Posterior circulation and lacunar stroke localizing features**
+
 | Posterior circulation / lacunar syndrome | Key localizing features |
 | --- | --- |
 | **Lateral medullary (Wallenberg)** | Vertebral or posterior inferior cerebellar artery (PICA): vertigo, dysphagia, hoarseness, ipsilateral facial and contralateral body pain/temperature loss, ipsilateral ataxia, Horner syndrome |
@@ -156,6 +166,8 @@ Isolated brainstem strokes typically spare cognition and language. Instead, they
 
 Lacunar infarcts occur most often in the lenticular nuclei and putamen (**65%**). They produce four classic syndromes: pure motor, pure sensory, dysarthria–clumsy hand, and ataxic hemiparesis.
 
+**Common lacunar infarct locations and relative frequencies**
+
 | Common lacunar location | Frequency |
 | --- | --- |
 | Lenticular nuclei and putamen | 65% |
@@ -165,7 +177,7 @@ Lacunar infarcts occur most often in the lenticular nuclei and putamen (**65%**)
 | Caudate | 24% |
 | Frontal white matter | 17% |
 
-<p class="section-sources">Sources: <a href="?chapter=62#p955">Hazzard pp. 955–960</a>; Teasell et al., <em>Stroke Rehabilitation Clinician Handbook</em> (2020), Ch. 1, pp. 6–24 (<a href="?chapter=62#ch62-praxis">praxis</a>, <a href="?chapter=62#ch62-aphasia">aphasia</a>, <a href="?chapter=62#ch62-crossed">crossed signs</a>)</p>
+<p class="section-sources">Sources: <a href="?chapter=62#p955">Hazzard pp. 955–960</a>; Teasell et al. <em>Stroke Rehabilitation Clinician Handbook</em> (2020), Ch. 1, pp. 6–24 (<a href="?chapter=62#ch62-praxis">praxis</a>, <a href="?chapter=62#ch62-aphasia">aphasia</a>, <a href="?chapter=62#ch62-crossed">crossed signs</a>)</p>
 
 ## Evaluation and reperfusion
 
@@ -183,6 +195,8 @@ Normal cerebral blood flow is about **50 mL/100 g/min**. At 20 to 30 mL/100 g/mi
 
 In unexplained recurrent arterial stroke, persistent thrombocytopenia should prompt testing for **antiphospholipid syndrome**. Palpitations prompt rhythm monitoring, whereas fever and systemic signs prompt endocarditis evaluation. Less common stroke causes (<a href="?chapter=96#book-table-96-3">Table 96-3</a>) are guided by accompanying symptoms and vessel imaging.
 
+**Uncommon ischemic stroke causes and clinical features**
+
 | Uncommon cause | Key clinical features |
 | --- | --- |
 | **Cervical arterial dissection** | Most common "other" cause; ICA (~2 cm above bifurcation) causes unilateral neck pain and Horner syndrome; vertebral causes occipital pain and lateral medullary ischemia |
@@ -193,6 +207,8 @@ In unexplained recurrent arterial stroke, persistent thrombocytopenia should pro
 ### Intravenous thrombolysis
 
 Earlier alteplase yields greater functional recovery. Hazzard's printed intravenous (IV) dose is **0.9 mg/kg**: 10% as an immediate bolus, remainder over 1 hour. In PRISMS, alteplase showed no benefit over aspirin for nondisabling minor stroke. Tenecteplase offers higher fibrin specificity via a single bolus.
+
+**Major stroke thrombolysis trials, windows, and outcomes**
 
 | Thrombolysis trial | Window and selection | Outcomes and hemorrhage |
 | --- | --- | --- |
@@ -261,6 +277,8 @@ High-dose statin therapy is supported by SPARCL using atorvastatin **80 mg** dai
 
 Hypertension control is the single most important modifiable target for stroke prevention. Lifestyle and metabolic prevention goals are summarized below.
 
+**AHA Life's Simple 7 stroke prevention targets**
+
 | Risk factor | AHA Life's Simple 7 target |
 | --- | --- |
 | **Blood pressure / fasting glucose** | Below **120/80 mm Hg** / below 100 mg/dL |
@@ -307,6 +325,8 @@ A ruptured berry aneurysm causes sudden severe headache, vomiting, neck stiffnes
 
 > Current practice (not the book): NICE advises against routine LP after a negative CT within 6 hours of onset. After a later negative CT, consider LP ≥12 hours post-onset for cerebrospinal fluid (CSF) bilirubin spectrophotometry.
 
+**Subarachnoid hemorrhage complications, timing, and management**
+
 | SAH complication | Timing and management |
 | --- | --- |
 | **Rerupture** | Peaks in first **72 hours**; prevented by early clipping or coiling (ISAT favored coiling at 1 year) |
@@ -319,7 +339,7 @@ In normal pressure hydrocephalus, patients present with gait or balance disturba
 
 > Current practice (not the book): For persistent or progressive chronic hydrocephalus, NICE advises considering CSF drainage or diversion. Use a temporary drainage trial first if permanent benefit is uncertain.
 
-<p class="section-sources">Sources: <a href="?chapter=62#p954">Hazzard p. 954</a>, <a href="?chapter=62#p975">pp. 975–978</a>; <a href="?chapter=57#p876">Ch. 57 p. 876</a>; <a href="?chapter=62#ch62-seizure">Harrison 21e p. 3310</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5316476/">Szaflarski et al., Table 2</a>; <a href="https://doi.org/10.1161/STR.0000000000000407">AHA/ASA spontaneous ICH guideline, section 5.2.1, 2022</a>; <a href="https://www.nice.org.uk/guidance/ng228/chapter/Recommendations">NICE NG228, recommendations 1.1.11–1.1.14, 1.3.3–1.3.5</a></p>
+<p class="section-sources">Sources: <a href="?chapter=62#p954">Hazzard p. 954</a>, <a href="?chapter=62#p975">pp. 975–978</a>; <a href="?chapter=57#p876">Ch. 57 p. 876</a>; <a href="?chapter=62#ch62-seizure">Harrison 21e p. 3310</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5316476/">Szaflarski et al. Table 2</a>; <a href="https://doi.org/10.1161/STR.0000000000000407">AHA/ASA spontaneous ICH guideline, section 5.2.1, 2022</a>; <a href="https://www.nice.org.uk/guidance/ng228/chapter/Recommendations">NICE NG228, recommendations 1.1.11–1.1.14, 1.3.3–1.3.5</a></p>
 
 ## Recovery and goals of care
 
@@ -329,13 +349,15 @@ Plan recovery around meaningful tasks with physical, occupational, and speech-la
 
 > Current practice (not the book): High-dose mobilization within 24 hours of ischemic stroke can worsen outcomes. For immobile patients, use intermittent pneumatic compression or prophylactic heparin instead of elastic stockings, which harm skin.
 
-### Stroke Rehabilitation Clinician Handbook: Recovery, rehabilitation, cognition, and complications (Teasell et al., 2020; not from Hazzard)
+### Stroke Rehabilitation Clinician Handbook: Recovery, rehabilitation, cognition, and complications (Teasell et al. 2020; not from Hazzard)
 
 #### Recovery timelines, organized care, and limb rehabilitation (Chs. 2–4)
 
 Peak neurological recovery occurs in the **first 1 to 3 months** and slows through 6 months. Recovery continues up to 1 year in 5% of survivors, and only 10% with moderate-to-severe stroke recover fully.
 
 Initial severity predicts outcome across Garraway's early Functional Independence Measure (FIM) bands. These three prognostic bands guide rehabilitation planning:
+
+**Stroke recovery trajectories by early FIM score**
 
 | Early FIM band | Clinical trajectory |
 | --- | --- |
@@ -344,6 +366,8 @@ Initial severity predicts outcome across Garraway's early Functional Independenc
 | Severe (<40) | Slow recovery |
 
 Specialized **stroke units** reduce mortality, dependency, institutionalization, and length of stay. Mobile stroke teams alone do not achieve these gains. Task-specific, intensive, caregiver-supported therapy outperforms neurodevelopmental (Bobath) treatment. Outpatient or early supported discharge starts within 48 hours of acute discharge or 72 hours after inpatient rehabilitation.
+
+**Brunnstrom stages of poststroke motor recovery**
 
 | Brunnstrom stages | Motor recovery pattern |
 | --- | --- |
@@ -388,6 +412,8 @@ Post-stroke seizures affect **10%** over 9 to 10 years (5-year cumulative incide
 
 Post-stroke depression affects **23% to 40%** of survivors and 39% to 52% of caregivers. Unassisted clinician detection has only 33% to 48% accuracy, so routine formal screening is essential. Pharmacotherapy includes selective serotonin reuptake inhibitors (citalopram, escitalopram), nortriptyline, and faster-acting methylphenidate.
 
+**Poststroke depression screening tools and positive cutoffs**
+
 | Depression screening tool | Positive cutoff |
 | --- | --- |
 | Geriatric Depression Scale-30 (GDS-30) | >11 |
@@ -413,6 +439,8 @@ Strong social support predicts 65% higher Barthel scores in severe stroke. Conve
 - Perceptual-motor function
 - Social cognition
 
+**Vascular MCI vs dementia Step 1 criteria**
+
 | Category | Step 1 objective deficit and functional criteria |
 | --- | --- |
 | **Vascular MCI (vaMCI)** | Concern plus modest deficit in ≥1 domain (**1–2 standard deviations** below norms, 3rd–16th percentile); instrumental ADLs preserved |
@@ -421,6 +449,8 @@ Strong social support predicts 65% higher Barthel scores in severe stroke. Conve
 #### Step 2 predominantly vascular etiology: clinical and neuroimaging criteria
 
 **Step 2** establishes a predominantly vascular etiology. It requires meeting both Criterion A (clinical) and Criterion B (neuroimaging).
+
+**Vascular cognitive impairment Step 2 stroke and imaging criteria**
 
 | Step 2 criterion | Requirements |
 | --- | --- |
@@ -445,7 +475,7 @@ AD biomarkers include CSF or plasma amyloid-beta 42:40 (Aβ42:40) ratio, phospho
 
 **Probable VCID** pairs clinical criteria with neuroimaging or genetic cerebrovascular disease (such as CADASIL or COL4A1-related disorders). Possible VCID lacks imaging or genetic confirmation. Preclinical or At-Risk VCID captures covert Criterion B lesions without cognitive concern, MCI, or dementia to guide prevention.
 
-<p class="section-sources">Sources: <a href="?chapter=62#p970">Hazzard p. 970</a>, <a href="?chapter=62#p974">pp. 974–979</a>; <a href="https://doi.org/10.1161/STR.0000000000000513">AHA/ASA acute ischemic stroke guideline, 2026</a>; Teasell et al., <em>Stroke Rehabilitation Clinician Handbook</em> (2020), Ch. 2–7 (www.ebrsr.com); Sachdev et al., VasCog-2-WSO Criteria, <em>JAMA Neurology</em> 2025;82(11):1103–1112</p>
+<p class="section-sources">Sources: <a href="?chapter=62#p970">Hazzard p. 970</a>, <a href="?chapter=62#p974">pp. 974–979</a>; <a href="https://doi.org/10.1161/STR.0000000000000513">AHA/ASA acute ischemic stroke guideline, 2026</a>; Teasell et al. <em>Stroke Rehabilitation Clinician Handbook</em> (2020), Ch. 2–7 (www.ebrsr.com); Sachdev et al. VasCog-2-WSO Criteria, <em>JAMA Neurology</em> 2025;82(11):1103–1112</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a27bfbe9359d6d1da40dbdc6,mcq-5df16a1d0d61c7ad67f08df6,mcq-2bf17228f99344b4887b156b,mcq-f8e2b002ef51e8ed9620074a,mcq-de35ec8f8613614fad033467,mcq-ce5e6c2fec8b48bc7e0444b6,mcq-87d97d9a7a60602c31a10797,mcq-04094d640ab7256b38fe0c81,mcq-1c216c76c7ca78a420618afe,mcq-76c3fe4d0034388d48825975">Asked 10x · 2026, 2025, 2024, 2023, 2022</a></p>
 
 ## Book quirks
@@ -506,11 +536,11 @@ An <strong>acute diffusion-weighted lesion</strong> establishes infarction under
 
 </details>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-1c216c76c7ca78a420618afe"><span>June 2023 Q5</span> Classifying nonfluent speech</a> <a class="study-source-link" href="?chapter=62#ch62-aphasia" aria-label="Stroke Rehabilitation Clinician Handbook 2020, pp11–14, classification of aphasia., Handbook p12">Handbook p12</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-1c216c76c7ca78a420618afe"><span>June 2023 Q5</span> Classifying nonfluent speech</a> <a class="study-source-link" href="?chapter=62#ch62-aphasia" aria-label="Stroke Rehabilitation Clinician Handbook 2020, pp11–14, classification of aphasia. Handbook p12">Handbook p12</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-f8e2b002ef51e8ed9620074a"><span>September 2024 Q48</span> Testing aphasia</a> <a class="study-source-link" href="?chapter=62#ch62-aphasia" aria-label="Stroke Rehabilitation Clinician Handbook 2020, pp11–14, classification of aphasia., Handbook pp11–14">Handbook pp11–14</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-f8e2b002ef51e8ed9620074a"><span>September 2024 Q48</span> Testing aphasia</a> <a class="study-source-link" href="?chapter=62#ch62-aphasia" aria-label="Stroke Rehabilitation Clinician Handbook 2020, pp11–14, classification of aphasia. Handbook pp11–14">Handbook pp11–14</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-ce5e6c2fec8b48bc7e0444b6"><span>May 2024 Q69</span> Recognizing apraxia</a> <a class="study-source-link" href="?chapter=62#ch62-praxis" aria-label="May 2024 exam atlas, Figure 5. The bibliography marks the book and page X., Atlas fig. 5">Atlas fig. 5</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-ce5e6c2fec8b48bc7e0444b6"><span>May 2024 Q69</span> Recognizing apraxia</a> <a class="study-source-link" href="?chapter=62#ch62-praxis" aria-label="May 2024 exam atlas, Figure 5. The bibliography marks the book and page X. Atlas fig. 5">Atlas fig. 5</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-fd265aa00a76f0d393b73d2a"><span>December 2021 Q1</span> Artery-to-artery embolism</a> <a class="study-source-link" href="?chapter=62#p957" aria-label="8e teaching passage, p957">p957</a></p>
 
@@ -532,7 +562,7 @@ An <strong>acute diffusion-weighted lesion</strong> establishes infarction under
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-e6b1e9f6cadbead54a532673"><span>December 2021 Q30</span> Recurrent lobar hemorrhage</a> <a class="study-source-link" href="?chapter=62#p975" aria-label="8e teaching passage, p975">p975</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-e093e5a4b6fbeef11a52e246"><span>May 2024 Q18</span> Seizures after stroke</a> <a class="study-source-link" href="?chapter=62#ch62-seizure" aria-label="Harrison 21e, p3310, Table 425-4 and adjacent stroke text., Harrison p3310">Harrison p3310</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-e093e5a4b6fbeef11a52e246"><span>May 2024 Q18</span> Seizures after stroke</a> <a class="study-source-link" href="?chapter=62#ch62-seizure" aria-label="Harrison 21e, p3310, Table 425-4 and adjacent stroke text. Harrison p3310">Harrison p3310</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-452a5972839367e2dbab3541"><span>June 2023 Q17</span> Delayed hydrocephalus after SAH</a> <a class="study-source-link" href="?chapter=62#p978" aria-label="exam reference, p978">p978</a></p>
 
@@ -634,23 +664,15 @@ Crossed signs localize to <strong>brainstem</strong> (CN VI lower pons; CN III m
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch56">Ham's chapter 56: Ischemic Stroke and Transient Ischemic Attack</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Thrombolysis and thrombectomy in older patients</strong></p>
-<ul>
-<li>Differs from Hazzard: Ham's caps alteplase at <strong>90 mg</strong> and reports a <strong>30%</strong> gain in 90-day minimal-symptom recovery within 3 hours (6.4% hemorrhage) versus Hazzard's 12% good-outcome gain. <span class="hams-cite">(Ham's p. 619)</span></li>
-<li>Keep blood pressure <strong>&lt;185/110 mm Hg</strong> before thrombolysis using intravenous labetalol 10–20 mg, nicardipine 5–15 mg/h, or clevidipine 1–2 mg/h. <span class="hams-cite">(Ham's p. 620)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Transient ischaemic attack</strong></p>
-<ul>
-<li>Differs from Hazzard: Ham's scores ABCD2 at <strong>≥60 years</strong> and <strong>≥140/90 mm Hg</strong> (2-day stroke risk: 1.0% score 0–3, 4.1% score 4–5, 8.1% score 6–7). <span class="hams-cite">(Ham's p. 621)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Secondary prevention</strong></p>
-<ul>
-<li>Differs from Hazzard: Ham's single antiplatelet options are aspirin <strong>50–100 mg</strong>, clopidogrel 75 mg, or aspirin-dipyridamole 25/200 mg twice daily (Hazzard: aspirin 50–325 mg). <span class="hams-cite">(Ham's p. 622)</span></li>
-<li>Bridge anticoagulation pauses with low-molecular-weight heparin only for CHADS2 <strong>5–6</strong>, rheumatic valves, or stroke within 3 months; smoking stroke risk normalizes in 5 years. <span class="hams-cite">(Ham's p. 622)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Complications after stroke</strong></p>
-<ul>
-<li>Differs from Hazzard: Ham's treats post-stroke pain (onset 1–3 months) with gabapentin, pregabalin, carbamazepine, lamotrigine, amitriptyline, venlafaxine, or duloxetine, whereas Hazzard prefers nortriptyline. <span class="hams-cite">(Ham's p. 623)</span></li>
-<li>Differs from Hazzard: Ham's links fluoxetine and citalopram with motor and cognitive gains despite bleeding and falls, whereas Hazzard reports no fluoxetine motor benefit. <span class="hams-cite">(Ham's p. 624)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Alteplase dose and outcome</td><td>0.9 mg/kg; <strong>12%</strong> good-outcome gain within 3 hours, 6% hemorrhage (p. 966)</td><td>Caps at <strong>90 mg</strong>; <strong>30%</strong> 90-day minimal-symptom recovery gain within 3 hours, 6.4% hemorrhage (Ham's p. 619)</td></tr>
+<tr><td>Pre-thrombolysis blood pressure</td><td>Not specified</td><td>Keep <strong>&lt;185/110 mm Hg</strong> with intravenous labetalol 10–20 mg, nicardipine 5–15 mg/h, or clevidipine 1–2 mg/h (Ham's p. 620)</td></tr>
+<tr><td>ABCD2 score cutoffs</td><td>Age &gt;60 years, blood pressure &gt;140/90 mm Hg; score ≥4 elevated risk (p. 957)</td><td>Age <strong>≥60 years</strong>, blood pressure <strong>≥140/90 mm Hg</strong>; 2-day stroke risk: 1.0% (0–3), 4.1% (4–5), 8.1% (6–7) (Ham's p. 621)</td></tr>
+<tr><td>Single antiplatelet options</td><td>Aspirin <strong>50–325 mg/day</strong> or clopidogrel; aspirin-dipyridamole limited by side effects (pp. 970–971)</td><td>Aspirin <strong>50–100 mg</strong>, clopidogrel 75 mg, or aspirin-dipyridamole 25/200 mg twice daily (Ham's p. 622)</td></tr>
+<tr><td>Bridging and smoking cessation</td><td>Not specified</td><td>Bridge with low-molecular-weight heparin only for CHADS2 <strong>5–6</strong>, rheumatic valves, or stroke within 3 months; smoking risk normalizes in 5 years (Ham's p. 622)</td></tr>
+<tr><td>Post-stroke pain treatment</td><td>Prefers <strong>nortriptyline</strong> over amitriptyline in older adults (p. 978)</td><td>Onset 1–3 months; gabapentin, pregabalin, carbamazepine, lamotrigine, amitriptyline, venlafaxine, or duloxetine (Ham's p. 623)</td></tr>
+</tbody>
+</table>
 </div>

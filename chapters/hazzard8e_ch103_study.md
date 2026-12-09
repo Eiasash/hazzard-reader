@@ -34,6 +34,8 @@ The American College of Rheumatology (ACR) 1990 criteria separate fibromyalgia f
 
 In 2010, Wolfe and colleagues published criteria requiring no tender-point examination (<a href="?chapter=103#book-figure-103-1">Figure 103-1</a>). These criteria also incorporated nonpain symptoms. In 2011, a self-report questionnaire adapted them for epidemiologic research.
 
+**Fibromyalgia diagnostic criteria scoring and threshold rules**
+
 | Component | Scoring & timeframe | Diagnostic rule |
 | :--- | :--- | :--- |
 | Widespread pain index (WPI), 0–19 | Count 19 listed body areas with pain or tenderness over the past 7 days (jaws, shoulders, arms, hips/buttocks, legs, neck, back, chest, abdomen) | **WPI ≥7 with SS ≥5**, or WPI 3–6 with SS ≥9; symptoms at a similar level for ≥3 months with no other explanatory disorder |
@@ -56,13 +58,15 @@ Do not mix the cutoff of one system with the symptom list of another. Counting t
 
 In older adults, the 2016 allowance for coexisting diagnoses matters. Osteoarthritis or inflammatory arthritis can explain joint pain. They cannot explain fatigue, unrefreshing sleep, and widespread sensitivity.
 
-<p class="section-sources">Sources: <a href="?chapter=103#p1643">Hazzard p. 1643–1646</a>, <a href="?chapter=103#p1652">p. 1652</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/2306288/">Wolfe 1990</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/20461783/">Wolfe 2010</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/21285161/">Wolfe 2011</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/27916278/">Wolfe 2016</a>; Harrison's Principles of Internal Medicine, 22nd ed., Figure 385-1</p>
+<p class="section-sources">Sources: <a href="?chapter=103#p1643">Hazzard p. 1643–1646</a>, <a href="?chapter=103#p1652">p. 1652</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/2306288/">Wolfe 1990</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/20461783/">Wolfe 2010</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/21285161/">Wolfe 2011</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/27916278/">Wolfe 2016</a>; Harrison's Principles of Internal Medicine, 22nd ed. Figure 385-1</p>
 
 ## Epidemiology and overlapping conditions
 
 **Prevalence and the female-to-male ratio depend on the criteria used.** Estimated prevalence ranges from 1.7% under 1990 criteria to 5.4% on the modified 2011 scale. Under 1990 criteria, women are 4 to 7 times as likely as men to have fibromyalgia. Prevalence peaks between ages 60 and 79 years.
 
 On the 2011 survey, the female-to-male ratio drops to 1.8:1 overall and **3.4:1** at age 60 and older. Dropping tender points and adding somatic symptoms likely identifies more men. Worldwide prevalence is about 2%, affecting 4% of women and under 1% of men. Population ratios are 3:1 female-to-male, compared with 8:1 in clinics.
+
+**Fibromyalgia overlapping pain conditions and comorbidity prevalence**
 
 | Overlapping category | Associated conditions & prevalence |
 | :--- | :--- |
@@ -77,6 +81,8 @@ These overlapping conditions are commoner in women. They correlate with sleep di
 ## Pathogenesis
 
 **The cause is unknown and multifactorial; abnormal central pain regulation (central sensitization) is thought to play the central role.** Potential triggers include acute pain, trauma, infections (Epstein-Barr virus, Lyme disease, Q fever, viral hepatitis), and psychological stress. A central pain-prone phenotype includes female sex, early-life trauma, and a family history of pain or mood disorders. <a href="?chapter=103#book-table-103-3">Table 103-3</a> summarizes the supporting pathophysiologic evidence.
+
+**Proposed mechanisms and findings in fibromyalgia pathogenesis**
 
 | Domain | Key findings |
 | :--- | :--- |
@@ -130,6 +136,8 @@ Clinical complaints mirror trouble falling asleep, staying asleep, and early-mor
 - **Metabolic, neuropathic, and systemic disease:** Hypothyroidism, vitamin D deficiency, demyelinating polyneuropathies, and paraneoplastic syndromes.
 
 A targeted laboratory panel often clarifies the diagnosis. Routine screening typically includes erythrocyte sedimentation rate (ESR) or C-reactive protein (CRP), complete blood count, and thyroid-stimulating hormone. Guide further tests by history and examination. <a href="?chapter=103#book-table-103-5">Table 103-5</a> summarizes key differential features.
+
+**Differential diagnosis of fibromyalgia and rheumatic disorders**
 
 | Condition | Morning stiffness | Key clinical & diagnostic features |
 | :--- | :--- | :--- |
@@ -187,6 +195,8 @@ Duloxetine (**60 mg/day**) and milnacipran (100–200 mg/day) are approved for f
 
 SNRIs can raise blood pressure, so monitor vital signs. Taking doses with food and titrating slowly reduce nausea and orthostatic hypotension. <a href="?chapter=103#book-table-103-6">Table 103-6</a> advises avoiding SNRIs in uncontrolled hypertension, liver disease, and narrow-angle glaucoma.
 
+**SNRI dosing, efficacy, and cautions in fibromyalgia**
+
 | SNRI | Book dosing & taper | Efficacy (<a href="?chapter=103#book-table-103-7">Table 103-7</a>) & cautions |
 | :--- | :--- | :--- |
 | Duloxetine | Authors start **20 mg/day** → 60 mg over weeks (<a href="?chapter=103#book-table-103-6">Table 103-6</a>: 30–60 mg/day); taper ≤50% every 1–2 weeks | High grade (++) for pain, sleep, mood, and health-related quality of life (HRQOL); lower grade (+) for fatigue; headache, nausea, diarrhea, hepatotoxicity |
@@ -237,6 +247,8 @@ Repleting vitamin D deficiency may reduce pain and improve function. Check **25-
 
 **Aerobic exercise is a key component of fibromyalgia treatment.** Nonpharmacologic options include exercise, cognitive-behavioral techniques, acupuncture, balneotherapy (bathing), and massage. Regular aerobic exercise (20 minutes, 2–3 times weekly) improved pain, function, aerobic capacity, and well-being.
 
+**Nonpharmacologic exercise and behavioral therapies for fibromyalgia**
+
 | Modality | Evidence & clinical guidance |
 | :--- | :--- |
 | Aerobic & strength exercise | Individualize intensity and start low, advancing slowly; during post-exertional flares, modify rather than stop activity. Water aerobics suits inactive patients or those struggling with land physical therapy; strength training helps deconditioned patients, who are up to **30%** weaker than controls. |
@@ -266,11 +278,13 @@ Combining medications raises severe adverse-effect risk. Consider specialist or 
 
 MPS can occur alone or alongside temporomandibular joint dysfunction, visceral pain syndromes, radiculopathy, and fibromyalgia. In <a href="?chapter=103#book-figure-103-4">Figure 103-4</a>, a central trigger point in the endplate zone holds contraction knots. The taut band extends to attachment trigger points at both ends. <a href="?chapter=103#book-table-103-8">Table 103-8</a> summarizes four proposed pathogenic mechanisms.
 
+**Proposed pathophysiologic hypotheses for myofascial pain syndrome**
+
 | Hypothesis | Proposed mechanism |
 | :--- | :--- |
 | Integrated | Direct trauma (whiplash, injury) or indirect overuse causes an energy crisis: aberrant acetylcholine release, excess calcium, adenosine triphosphate (ATP) depletion, sustained contracture, and capillary compression. This forms contraction knots and local inflammation (substance P, calcitonin gene-related peptide [CGRP], bradykinin, serotonin, tumor necrosis factor-alpha, interleukins); electromyography (EMG) shows spontaneous electrical activity in the MTrP. |
 | Neurogenic | Visceral or somatic primary disease (irritable bowel syndrome, chronic pelvic pain, osteoarthritis) bombards the dorsal horn via group III and IV fibers, driving central and peripheral sensitization, antidromic CGRP and substance P release, and alpha motor neuron excitation without direct muscle trauma. |
-| Cinderella | Small motor fibers are recruited first and deactivated last during low- to moderate-level exertion, causing selective overload (e.g., upper trapezius MTrPs after 30 minutes of typing). |
+| Cinderella | Small motor fibers are recruited first and deactivated last during low- to moderate-level exertion, causing selective overload (e.g. upper trapezius MTrPs after 30 minutes of typing). |
 | Shift | Postural muscles rotate fiber recruitment in shifts; MPS develops when relaxation intervals shorten. |
 
 Chronic MPS and fibromyalgia share central sensitization, though not all fibromyalgia patients have MTrPs. Patients with active MTrPs describe regional rather than widespread pain. Deactivating MTrPs in fibromyalgia helps relieve local perpetuating pain. Disabling unilateral hip pain still needs a focal hip and muscle exam, not systemic drug escalation alone.
@@ -303,6 +317,8 @@ By ACR clinical criteria, hip osteoarthritis requires hip pain plus one of two c
 
 **MPS can arise in any region, so it belongs in the differential diagnosis of every regional pain.** It frequently mimics radiculopathy, sciatica, or trochanteric bursitis.
 
+**Common myofascial pain syndromes and referral patterns**
+
 | Syndrome / Muscle | Pain & referral pattern | Triggers, signs & clinical notes |
 | :--- | :--- | :--- |
 | Cervicogenic headache | Unilateral, moderate-to-severe non-pulsating neck and pericranial pain; occasional photophobia, phonophobia, nausea, vomiting, or dizziness | Often with cervical OA or facet arthrosis; triggered by neck extension/rotation or pressure over facets, greater occipital nerve, or cervical spine; MTrPs in suboccipital/cervical/shoulder muscles; no cervical radiculopathy; confirmed by facet, nerve, or medial branch blocks |
@@ -324,6 +340,8 @@ By ACR clinical criteria, hip osteoarthritis requires hip pain plus one of two c
 - **Leg length & posture:** A shoe lift helps acute leg-length discrepancy after total hip replacement. In chronic discrepancy, it can disrupt compensation and provoke falls, so treat pelvic and lower-limb muscle dysfunction first. For severe kyphosis from vertebral compression fractures, a walker unloads the spine.
 - **Self-care first (<a href="?chapter=103#book-figure-103-6">Figure 103-6</a>):** Begin with self-stretching, self-massage, assistive devices, home exercise, and heat or ice. Add safe over-the-counter analgesics such as acetaminophen, plus topical menthol, capsaicin, or lidocaine. Progress to physical therapy, physiatry, or chiropractic for assisted stretching, spray-and-stretch, massage, and myofascial release.
 - **Target response:** Aim for **at least 30% less pain and significantly improved function**. Track daily tasks, mobility, work, and recreation. Pain relief without improved regional function warrants re-evaluating the diagnosis and remaining mechanical obstacles.
+
+**Invasive myofascial pain interventions and supporting evidence**
 
 | Intervention (<a href="?chapter=103#book-table-103-11">Table 103-11</a>) | Evidence & clinical role |
 | :--- | :--- |
@@ -377,7 +395,7 @@ Conversely, if widespread pain settles while one movement stays restricted, retu
 | 100–600 mg/day | Gabapentin dose (max 1800 mg/day; reduce at CrCl <60 mL/min) | — |
 | 300 mg BID | Gabapentin dose for neuropathic MPS with cervical spondylosis | — |
 | 50–100 mg q6h | Tramadol PRN; max 300 mg/day (>75 yr), 200 mg/day (CrCl <30) | — |
-| 10–50 mg nightly | TCA (e.g., nortriptyline) dose; avoid in older adults (Beers) | — |
+| 10–50 mg nightly | TCA (e.g. nortriptyline) dose; avoid in older adults (Beers) | — |
 | QTc >500 ms | TCA toxicity threshold (or rise ≥60 ms; alert >10–20 ms) | — |
 | ~4 kg | Firm palpation force over piriformis, TFL, paralumbar trigger points | — |
 

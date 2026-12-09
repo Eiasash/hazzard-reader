@@ -24,6 +24,8 @@ Hospital-acquired injuries carry 11% in-hospital mortality. Nursing home mortali
 
 Four interacting mechanisms combine extrinsic mechanical load with intrinsic tissue vulnerability. Muscle is more metabolically active than skin, so deep muscle necrosis can occur beneath intact skin.
 
+**Pressure injury mechanisms, tissue effects, and clinical traps**
+
 | Mechanism | Primary tissue effect | Key clinical trap |
 | --- | --- | --- |
 | Perpendicular pressure | Compresses tissue between bone and surface | Muscle dies deep under intact skin |
@@ -52,13 +54,24 @@ Intrinsic factors also lower tissue tolerance to mechanical load. Screen every p
 - Extreme body mass index (BMI)
 - Prior skin scarring
 
+```chart
+type: bar
+title: Pressure injury mortality and sepsis outcomes (%)
+Unhealed 6-month nursing home mortality | 64% | p. 680
+Pressure-injury bacteremia mortality | 48% | p. 680
+Septicemia in injury-associated deaths | 40% | p. 680
+Hospital-acquired 30-day post-discharge mortality | 15% | p. 680
+Healed 6-month nursing home mortality | 11% | p. 680
+Hospital-acquired in-hospital mortality | 11% | p. 680
+```
+
 <p class="section-sources">Sources: <a href="?chapter=46#p679">Hazzard p. 679–682</a>.</p>
 
 ## Risk assessment and prevention
 
 ### Risk screening and structured assessment
 
-Severely restricted mobility is the strongest risk factor across all populations. It is a necessary condition for pressure injury. In one monitored geriatric study, **none** of the patients with over 50 nocturnal movements developed injury. Ninety percent of those with 20 or fewer movements did.
+Severely restricted mobility is the strongest risk factor across all populations. It is a necessary condition for pressure injury.
 
 Asking whether the patient moves their body or leg offers a simple bedside screen. Also watch for seven secondary risk triggers:
 
@@ -70,16 +83,14 @@ Asking whether the patient moves their body or leg offers a simple bedside scree
 - Diabetes
 - Prior pressure injury
 
-Structured scales outperform clinical judgment alone, especially at moderate risk, and increase documented prevention. Both the Braden Scale and Norton Scale identify risk through lower scores across functional domains. Reassess risk on admission and whenever mobility or oral intake worsens:
+Structured scales outperform clinical judgment alone, especially at moderate risk, and increase documented prevention. Both the Braden Scale and Norton Scale identify risk through lower scores across functional domains. Reassess risk on admission and whenever mobility or oral intake worsens.
 
-- **Acute care:** every shift
-- **Home health:** weekly for 4 weeks, then every other week
-- **Nursing homes:** weekly for 4 weeks, then quarterly
+**Braden vs Norton pressure-injury risk scales**
 
-| Risk scale | Scored domains | Score range and cutoff |
-| --- | --- | --- |
-| Braden Scale | Sensory perception, moisture, activity, mobility, nutrition, friction/shear | 6–23 total (≤18 flags risk) |
-| Norton Scale | Physical condition, mental condition, activity, mobility, incontinence | 5–20 total (≤14 flags risk) |
+| Scale | Domains | Score range | At risk if | Reassess (acute / home / nursing home) |
+| --- | --- | --- | --- | --- |
+| Braden Scale | Sensory perception, moisture, activity, mobility, nutrition, friction/shear | 6–23 | ≤18 | Every shift / weekly for 4 wk, then every other wk / weekly for 4 wk, then quarterly |
+| Norton Scale | Physical condition, mental condition, activity, mobility, incontinence | 5–20 | ≤14 | Every shift / weekly for 4 wk, then every other wk / weekly for 4 wk, then quarterly |
 
 > Current practice (not the book): Screen rapidly on admission for mobility limits, devices, and existing injuries. Follow with a full risk and skin assessment when at risk, and tailor prevention directly.
 
@@ -91,11 +102,11 @@ Use a **30-degree** side-lying tilt with a pillow between the legs to spare sacr
 
 Float heels completely off the bed using calf support or suspension devices, especially in arterial disease or hip fracture. Heel, ankle, and elbow protectors only reduce friction and never relieve pressure.
 
-> Current practice (not the book): Turn every 2 to 3 hours rather than 4 to 6 hours. Use a 40° tilt in obesity and keep head ≤30°. Use small shifts if unstable and dedicated heel devices first.
+> Current practice (not the book): Turn every 2 to 3 hours, not 4 to 6. Use a 40° tilt in obesity, head ≤30°, small shifts if unstable, and dedicated heel devices.
 
 Upright sitting loads the ischial tuberosities, while slouching loads the sacrum. Reposition dependent sitters hourly using a stand-and-march reset instead of pulling them up. Teach able sitters to shift weight every **15 minutes**. Maintain 90-degree hip flexion with footrests or cushions, and consider tilt-in-space wheelchairs.
 
-> Current practice (not the book): Limit dependent initial sitting to ≤2 hours on a pressure-redistributing cushion. Never use ring cushions, and tilt ≥30° for ischial injuries. Prefer full-body redistributing surfaces over sheepskin.
+> Current practice (not the book): Limit dependent initial sitting to ≤2 hours on a pressure-redistributing cushion. Avoid ring cushions, tilt ≥30° for ischial injuries, and prefer full-body redistributing surfaces over sheepskin.
 
 ### Support surfaces, operating room, and prophylactic dressings
 
@@ -117,7 +128,9 @@ Malnutrition and weight loss carry a **fourfold** higher risk of pressure injury
 
 Oral nutritional supplements may lower incidence by 25% when intake is inadequate, though trial evidence is inconsistent. Liberalize restrictive diets and give a daily multivitamin for suspected deficits. Never diagnose malnutrition from serum albumin or prealbumin alone, because both reflect systemic inflammation.
 
-<p class="section-sources">Sources: <a href="?chapter=46#p682">Hazzard p. 682–685</a>; <a href="https://www.internationalguideline.com/repositioning">International Pressure Injury Guideline (IPIG) 4th edition, 2026 (RISK1–RISK5, STA5, R7–R11, H1–H5, S2–S5, SS8.1)</a>; <a href="https://static1.squarespace.com/static/6479484083027f25a6246fcb/t/6aa1d3b8d615723ca31f8de9/1788990393971/NPIAP-EPUAP-PPPIA-Quick-Ref-2026-FINAL.pdf#page=15">IPIG 2026 Quick Reference</a>; Harrison's Principles of Internal Medicine, 22nd ed., Ch. 60, p. 385; <a href="https://dermnetnz.org/topics/asteatotic-eczema">DermNet: Asteatotic Eczema</a>.</p>
+![Table 46-1: Pressure injury risk factors and prevention interventions (p. 683)](hazzard8e_ch46_table46-1.webp)
+
+<p class="section-sources">Sources: <a href="?chapter=46#p682">Hazzard p. 682–685</a>; <a href="https://www.internationalguideline.com/repositioning">International Pressure Injury Guideline (IPIG) 4th edition, 2026 (RISK1–RISK5, STA5, R7–R11, H1–H5, S2–S5, SS8.1)</a>; <a href="https://static1.squarespace.com/static/6479484083027f25a6246fcb/t/6aa1d3b8d615723ca31f8de9/1788990393971/NPIAP-EPUAP-PPPIA-Quick-Ref-2026-FINAL.pdf#page=15">IPIG 2026 Quick Reference</a>; Harrison's Principles of Internal Medicine, 22nd ed. Ch. 60, p. 385; <a href="https://dermnetnz.org/topics/asteatotic-eczema">DermNet: Asteatotic Eczema</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-dc7ff82449b55e43a32f82c6,mcq-fd9d0f637d71d1ae1ad4cae6,mcq-afc82d0e912ff00e3c80ab3e,mcq-985fc997b31032490b29395b">Asked 4x · 2024, 2022, 2020</a></p>
 
 ## Diagnosis, early detection, and staging
@@ -126,11 +139,13 @@ Diagnosis starts with a history of pressure exposure paired with reduced tissue 
 
 Three nonvisual tools detect preclinical damage before skin breaks down. Handheld **surface electrical capacitance** meters measure subepidermal moisture in 3 to 8 seconds across all skin tones.
 
+**Nonvisual tools for early pressure-injury detection**
+
 | Nonvisual tool | Preclinical signal | Key finding or limitation |
 | --- | --- | --- |
-| Surface electrical capacitance | Subepidermal moisture in 3–8 seconds | Works across all skin tones |
-| High-resolution ultrasound | Occult tissue edema without erythema | Abnormal in ~80%; costly, operator-dependent |
-| Thermography | Early local temperature shifts | Cooler blanchable erythema predicted necrosis within 7 days |
+| Surface electrical capacitance | Subepidermal moisture in 3–8 seconds | Detects early edema across all skin tones |
+| High-resolution ultrasound | Occult tissue edema without erythema | ~80% with abnormal scans lacked erythema; large, costly, needs trained staff |
+| Thermography | Early local temperature shifts | Cooler blanchable erythema more likely to necrose in 7 days |
 
 > Current practice (not the book): Subepidermal edema devices and tactile or infrared temperature checks are inspection adjuncts. They help especially in dark skin where erythema is obscured.
 
@@ -140,14 +155,16 @@ Blanchable erythema reflects normal reperfusion. It often appears as a discolore
 
 Classify injuries using the 2016 **National Pressure Injury Advisory Panel (NPIAP)** system by deepest visible tissue layer. Stage mixed wounds by their worst area. Compare skin temperature, firmness, and tenderness against adjacent tissue in dark skin. Never reverse-stage a healing wound; restage only if deeper tissue is exposed.
 
+**NPIAP 2016 pressure-injury staging categories**
+
 | Category | Key wound features | Key clinical rule |
 | --- | --- | --- |
-| Stage 1 | Intact skin with nonblanchable redness | Purple skin is not stage 1 |
-| Stage 2 | Partial-thickness dermis or serum blister | No fat, slough, or eschar |
-| Stage 3 | Full-thickness loss with visible fat | No muscle, tendon, or bone |
-| Stage 4 | Exposed or palpable muscle, tendon, or bone | Suspect osteomyelitis if nonhealing |
-| Unstageable | Full-thickness base hidden by slough or eschar | Do not remove stable heel eschar |
-| DTPI | Intact or open purple skin, or blood blister | Evolves rapidly to full necrosis |
+| Stage 1 | Intact skin with localized nonblanchable erythema (may differ in dark skin) | Excludes purple or maroon skin (may indicate DTPI) |
+| Stage 2 | Partial-thickness skin loss, exposed dermis, or serum-filled blister | No fat, granulation, slough, or eschar; exclude MASD, MARSI, skin tears |
+| Stage 3 | Full-thickness skin loss with visible fat; granulation and epibole often present | No exposed fascia, muscle, tendon, ligament, cartilage, or bone |
+| Stage 4 | Full-thickness loss with exposed or palpable fascia, muscle, tendon, ligament, cartilage, or bone | Undermining/tunneling often occur; suspect osteomyelitis if nonhealing |
+| Unstageable | Full-thickness loss obscured by slough or eschar | Debriding reveals stage 3 or 4; leave stable dry heel/ischemic eschar |
+| Deep tissue pressure injury (DTPI) | Intact or nonintact deep red, maroon, or purple skin, or blood-filled blister | May evolve rapidly or resolve without tissue loss |
 
 ![Figure 46-1a: Stages of pressure injury, part 1 (p. 687)](hazzard8e_ch46_figure46-1a.webp)
 
@@ -194,6 +211,8 @@ Keep patients off existing injuries whenever possible. When lying on a wound is 
 
 For stage 1 or 2 wounds, use reactive overlays or **low-air-loss (LAL)** beds. For full-thickness injuries, use air-fluidized beds, LAL beds, or powered dynamic alternating-air mattresses. In one retrospective comparison, air-fluidized beds healed 5.2 cm²/wk versus 1.8 cm²/wk on LAL beds.
 
+**Pressure offloading strategies and traps by anatomical site**
+
 | Injury site | Offloading strategy | Key clinical trap |
 | --- | --- | --- |
 | Sacrum | Turn side-to-side, keeping sacrum suspended | Do not park supine on wound |
@@ -222,7 +241,7 @@ Formula-related diarrhea also soils open wounds, although constipation can occur
 
 Cleanse wounds at every dressing change to clear debris and surface bacteria. For clean granulating beds, use gentle **0.9% normal saline**. Avoid fibroblast-toxic antiseptics like povidone-iodine, hypochlorite, acetic acid, or hydrogen peroxide.
 
-Low-pressure lavage at 28 to 103 kilopascals (kPa) removes loose slough. That equals 4 to 15 pounds per square inch (psi). For dirty, colonized beds, apply a selected antiseptic for 10 to 15 minutes:
+Low-pressure lavage at 28 to 103 kilopascals (kPa) removes loose slough. For dirty, colonized beds, apply a selected antiseptic for 10 to 15 minutes:
 
 - Hypochlorous acid
 - 0.25% Dakin's solution
@@ -238,17 +257,32 @@ Moist dressings outperform dry gauze and let wounds re-epithelialize up to **40%
 
 Periwound maceration looks white and waterlogged, and may develop during autolytic debridement. Switch to a more absorptive dressing while keeping the wound bed moist.
 
+**Moisture-retentive dressings matched to wound exudate**
+
 | Exudate level | Dressing class | Clinical role and trap |
 | --- | --- | --- |
-| Minimal | Transparent films | Visualize wound, nonabsorbent so can macerate edges |
-| Low to moderate | Hydrocolloids | Good for stage 2, avoid heavy exudate |
-| Dry or low | Hydrogels | Cooling pain relief, needs secondary cover |
+| Minimal | Transparent films | Visualize wound; nonabsorbent so can macerate edges |
+| Low to moderate | Hydrocolloids | Good for stage 2; avoid heavy exudate |
+| Dry or low | Hydrogels | Cooling pain relief; needs secondary cover |
 | Low to moderate slough | Enzymatic alginogel | Flaminal Hydro for light exudate, Forte for heavy |
-| Moderate to heavy | Alginates and hydrofibers | Pack cavities and bleeders, avoid on dry beds |
-| Moderate to heavy | Foams and wound fillers | Nonadherent absorption, needs secondary cover unless composite |
+| Moderate to heavy | Alginates and hydrofibers | Pack cavities and bleeders; avoid on dry or low-exudate beds |
+| Moderate to heavy | Foams and wound fillers | Nonadherent absorption; needs secondary cover unless composite |
 | Heavy and infected | Silver alginate or hydrofiber | Absorbs cavity drainage and lowers bioburden |
 
 Transparent films vary in moisture vapor transmission rate (MVTR), and hydrocolloids require caution in diabetic or infected wounds. Hydrogels cool painful wounds with high water and glycerin, while Flaminal Hydro treats low-exudate sloughy beds. Standard polymeric membrane foam combines a cleanser, glycerin, and superabsorbent. Alginates, hydrofibers, hydrogels, and fillers all require a secondary cover dressing.
+
+**Wound cleansing and dressing selection flow**
+
+```flow
+Necrotic debris or wound infection present? (p. 693)
+yes: Apply antiseptic cleanser 10–15 min; avoid hydrogen peroxide (p. 692)
+no: Cleanse with normal saline; use nonstick dressings instead of dry gauze (p. 693)
+Moderate to heavy exudate or wound cavity? (p. 694)
+yes: Use foam, hydrofiber, or cavity alginate (avoid alginate in low exudate) (p. 694)
+no: Use transparent film (minimal) or hydrocolloid (low to moderate) (p. 693)
+Moist care re-epithelializes up to 40% faster; change hydrocolloids or foams every 3–5 days (p. 693)
+Full-thickness bioburden -> add cadexomer iodine, silver, honey, or PHMB (p. 697)
+```
 
 <p class="section-sources">Sources: <a href="?chapter=46#p692">Hazzard p. 692–694</a>, <a href="?chapter=46#p697">p. 697</a>; WHS Guidelines, 2023 (3.5, 4.5); <a href="https://www.flenhealth.com/faq/flaminal-faq">Flaminal FAQ</a>; <a href="https://polymem.com/wp-content/uploads/2025/06/IFU-5930-PolyMem-Pad-or-Roll-Dressing-NLDEGKPLSLPTHEITARTHKOZHSKFRESEN.pdf">PolyMem Instructions for Use</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c42934955cd7ee9c0f7b5a69,mcq-90d840a5077cb2840fbdba04,mcq-38a0f8377b35636e2cfe5319,mcq-86d32add6a699a7f5fa6ff43,mcq-d62027de720f4bc81315d771,mcq-c2f3239eca775e444df39c25,mcq-f0cf190da9e686f97d19c9b9">Asked 7x · 2025, 2024, 2023, 2022, 2021</a></p>
@@ -280,6 +314,8 @@ Suspected bacteremia requires empiric coverage of aerobic gram-negative rods, gr
 
 Topically, cadexomer iodine, silver, medical honey, and PHMB lower bioburden. Mupirocin targets MRSA, while ground metronidazole controls anaerobic wound odor.
 
+**Antibiotic choices and rules for pressure injury infections**
+
 | Clinical scenario | Antimicrobial options | Key clinical rule |
 | --- | --- | --- |
 | Oral methicillin-susceptible *S. aureus* or streptococci | Cephalexin, cefadroxil, dicloxacillin, or clindamycin | Covers non-MRSA skin flora |
@@ -303,6 +339,8 @@ Such eschar is dry, adherent, and intact without erythema or fluctuance, and isc
 
 Use surgical or sharp debridement for extensive necrosis or rapid clearance. Autolytic or enzymatic care suits stagnant, non-infected wounds. Sterile conservative sharp debridement outside the operating room supports maintenance care. Because iodine and heavy metals like **silver inhibit collagenase**, cleanse thoroughly with normal saline before applying collagenase.
 
+**Wound debridement methods, indications, and key contraindications**
+
 | Method | Primary indication | Key contraindication or trap |
 | --- | --- | --- |
 | Surgical or sharp | Extensive necrosis, sepsis, cellulitis, bone removal | Relative: anticoagulation or bleeding disorders |
@@ -325,6 +363,19 @@ Myocutaneous or fasciocutaneous flap surgery suits nonhealing full-thickness inj
 
 Recurrence ranges from 30% to 70% and is higher in younger paraplegic patients than older adults. Among older surgical patients, 30% develop new injury sites, and long-term mortality reaches 50% to 68%. Major amputation is occasionally needed for unreconstructible infected limbs.
 
+**Pressure injury debridement decision flow**
+
+```flow
+Lower-extremity injury -> verify arterial supply before debridement (p. 696)
+Stable dry eschar on heel or ischemic limb? (p. 688)
+yes: Leave eschar intact; do not remove or debride (p. 688)
+no: Assess infection, necrosis extent, and tunneling (p. 696)
+Sepsis, advancing cellulitis, extensive necrosis, infected bone, or unclear tunneling? (p. 696)
+yes: Perform surgical or sharp debridement; avoid autolytic care (p. 696)
+no: Stagnant non-infected bed -> enzymatic collagenase (avoid iodine/silver) or autolytic (p. 696)
+Clean debrided bed -> start NPWT if poor granulation or excess exudate (p. 697)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=46#p695">Hazzard p. 695–697</a>, <a href="?chapter=46#p688">p. 688–689</a>; NPIAP 2016; <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6b6fbfc6-98fa-46aa-88ef-ab00fbb08ffd">Collagenase prescribing information</a>; IPIG 4th ed. 2026 (WC3–WC4).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4bd44c1b63181235607f0841,mcq-ea02383bbc4243f1efda6af0,mcq-92095288eae48f2eb7420b46,mcq-5e44f7b9b75a76f17420c999,mcq-db33e5272b5446975d8f55e1">Asked 5x · 2026, 2024, 2023</a></p>
 
@@ -345,6 +396,8 @@ Eutectic mixture of local anesthetics (EMLA) cream contains lidocaine 2.5% and p
 ### Palliative pressure injury care
 
 When healing is unattainable in terminal illness or severe frailty, palliative care prioritizes comfort without aiming for closure. Use highly absorptive dressings to reduce changes, and apply **topical metronidazole** with room deodorizers for foul anaerobic odor. Restrict debridement and antibiotics to symptom relief. Continue support surfaces while adjusting turning schedules for comfort, and give analgesia 30 to 40 minutes before repositioning.
+
+**Pressure injury pain control and dressing selection**
 
 | Clinical goal | Preferred intervention | Key timing or rule |
 | --- | --- | --- |
@@ -370,48 +423,41 @@ When healing is unattainable in terminal illness or severe frailty, palliative c
 
 ### What the exam asked
 
-- **2026:** Stage 3 pain responds to moisture-retentive dressings like cooling **hydrogel**.
-- **2026, 2024:** Verify lower-limb perfusion first. Use **surgical debridement** for extensive necrosis, purulent infection, advancing cellulitis, sepsis, or undetermined tunneling.
-- **2025:** **Tube feeding** fails to heal wounds. It raises weight loss, aspiration pneumonia, tube displacement, formula diarrhea, and death; constipation is not classic.
-- **2025:** Oral **arginine, zinc, antioxidants, and micronutrients** aid healing **>4 weeks**. Isolated vitamins lack benefit without deficiency.
-- **2025, 2024:** Heavily draining infected full-thickness wounds need antimicrobial **silver hydrofiber** or **silver alginate**.
-- **2025, 2022:** Patients unable to offload wounds or immobilized by sepsis need a **dynamic alternating-air mattress**.
-- **2024:** Never debride or soften **stable dry eschar** on a heel or ischemic limb.
-- **2024, 2022, 2020:** High-energy, high-protein **oral nutrition** improves healing. Give **30–35 kcal/kg** and **1.3–1.5 g/kg/day** (**90 g/day** for 60 kg).
-- **2024:** Clean stage 2 or low-moderate exudate wounds suit **hydrocolloids**, not dry gauze.
-- **2024:** Prevent heel injuries in immobile post-stroke patients by **floating heels** off beds.
-- **2024:** Control foul anaerobic palliative odor with **topical metronidazole** and absorptive dressings.
-- **2024:** Pack deep heavy-exudate cavities with **alginate** ropes or pads (never dry beds).
-- **2024:** Nonhealing heel ulcer with pain, warmth, erythema, and raised C-reactive protein (CRP) without fever signals **osteomyelitis**. Biopsy bone and start broad intravenous antibiotics.
-- **2023:** Non-infected partial necrosis suits **autolytic debridement** under occlusive dressings.
-- **2023:** Periwound **maceration** during autolysis requires switching to a **more absorptive dressing**.
-- **2022:** **Israeli complex-nursing** needs permanent nursing or cognitively frail status plus one criterion. **Stage 3–4 or unstageable** injury qualifies.
-- **2022:** Low-exudate sloughy wounds without acute infection suit **enzymatic gel** (Flaminal Hydro).
-- **2022:** Itchy, fissured older shins (**asteatotic eczema**) improve with thick **emollients**, brief **topical steroids**, and stopping harsh soaps.
-- **2021, 2020:** Spreading cellulitis, persistent purulence, or **38.5 °C** fever in deep wounds warrants **broad-spectrum empiric systemic antibiotics**.
-- **2021:** Cleanse routine wounds before redressing with **0.9% normal saline**.
-- **2020:** **Norton Scale** domains: physical condition, mental condition, activity, mobility, and incontinence.
-- **2020:** Intact nonblanchable purple or maroon skin over bone is **deep tissue pressure injury (DTPI)**.
+- **2026, 2024:** Verify lower-limb perfusion first; leave stable dry heel or ischemic eschar intact. Debride surgically for extensive necrosis, purulence, cellulitis, sepsis, or tunneling.
+- **2026, 2025, 2024, 2023, 2022:** Hydrogel cools pain; hydrocolloid fits clean low-moderate exudate; enzymatic gel or foam fits low-exudate slough; alginate or silver hydrofiber/alginate packs heavy/infected cavities; absorb maceration.
+- **2025:** Tube feeding fails to heal wounds and raises weight loss, aspiration, displacement, diarrhea, and death.
+- **2025, 2024, 2022:** Float immobile heels off beds; use an active alternating-air mattress when turning or offloading fails.
+- **2024, 2023, 2021, 2020:** Give broad systemic antibiotics for cellulitis or sepsis; biopsy bone for suspected osteomyelitis. Use topical metronidazole for odor; use autolysis only without infection.
+- **2022, 2021, 2020:** Cleanse with normal saline; treat asteatotic eczema with emollients and brief mild steroids. Deep tissue pressure injury (DTPI) is intact maroon/purple skin; Norton grades physical, mental, activity, mobility, continence.
 
-### Must-know thresholds and rules
-
-Relieve pressure first and assess lower-limb arteries before debriding. Reconsider plans showing no healing within **2 weeks**. Shift to comfort and odor control when healing is impossible.
-
-| Domain | Core cutoffs and targets | Secondary ranges |
+| Measure | Value | Page / Asked |
 | --- | --- | --- |
-| Risk and turning | Braden ≤18 (6–23), Norton ≤14 (5–20), bed q2–3h | Acute every shift, home/nursing home weekly ×4, chair hourly (sit ≤2h initially), shift q15min |
-| Positioning and surfaces | Tilt 30° (40° high BMI), head ≤30°, 90° hips, 10-cm foam | Foam trial 2.5% vs 0.6% vs 3.1% (2/3/4h), OR >3h, ASA ≥3, ICU silicone NNT 10 (heel 3% vs 12%, sacrum 1% vs 5%) |
-| Nutrition | 30–35 kcal/kg, 1.3–1.5 g/kg protein (current ~25–30, 1.2–1.5, ICU 1.2–2.0) | Malnutrition 4× risk, supplements −25% risk, combined formula >4 wk, WHS 1.25–1.50 g/kg |
-| Wound care | Lavage 28–103 kPa (4–15 psi), moist 40% faster, change q3–5d | Antiseptic 10–15 min (0.25% Dakin's, 10% povidone/1% iodine), colonization ≥10⁵/mL, biofilm 60% |
+| Oral supplement duration | >4 wk combined formula (arginine, zinc, antioxidants; no isolated vitamins without deficiency) | [p. 692](?chapter=46#p692) · 2025 |
+| Oral healing nutrition | 30–35 kcal/kg/d; 1.3–1.5 g/kg/d protein (78–90 g/d for 60 kg) | [p. 692](?chapter=46#p692) · 2024, 2022, 2020 |
+| Bed turning interval | Every 2–3 h (tailor to patient and surface) | [p. 683](?chapter=46#p683) · 2024, 2022 |
+| Bed tilt and head angle | 30° side-lying tilt; lowest safe head elevation | [p. 684](?chapter=46#p684) · 2024, 2022 |
+| Stage 4 osteomyelitis | 32% of stage 4 wounds; cortical infection may need <6 wk antibiotics | [p. 695](?chapter=46#p695) · 2024 |
+| Complex-nursing (Ministry of Health, MoH) | Stage 3–4 (or unstageable) injury + permanent nursing/cognitively frail (≥1 of 7 criteria) | [MoH](?chapter=laws#law-card-placement) · 2022 |
+| Age and setting prevalence | ~70% age >65 y; 9%–22% nursing homes; 5%–32% hospitals | [p. 679](?chapter=46#p679) |
+| Pain and analgesia gap | Able reporters: 87% dressing changes, 84% rest; only 6% medicated | [p. 680](?chapter=46#p680) |
+| Sepsis and bacteremia | 48% bacteremia mortality (40% of deaths); up to 50% transient bacteremia post-debridement | [p. 680](?chapter=46#p680) |
+| Hospital and nursing home mortality | Hospital-acquired: 11% inpatient, 15% 30-d; 6-mo nursing home: 11% healed vs 64% unhealed | [p. 680](?chapter=46#p680) |
+| Scar tensile strength | 40% of native tissue | [p. 682](?chapter=46#p682) |
+| High-risk admission and surgery | Age >75 y; transport >1 h; age >65 y surgery ≥3 h; operating room >3 h or American Society of Anesthesiologists (ASA) ≥3; intensive care unit (ICU) ≥8 h | [p. 682](?chapter=46#p682), [p. 683](?chapter=46#p683), [p. 684](?chapter=46#p684) |
+| Risk reassessment | Braden (6 areas): hospital every shift; home/nursing home weekly ×4 wk, then every 2 wk / quarterly | [p. 683](?chapter=46#p683) |
+| Chair and bed offloading | Chair: turn hourly, shift every 15 min, 90° hips; bed: 10-cm foam | [p. 684](?chapter=46#p684) |
+| Prophylactic ICU silicone foam | Number needed to treat (NNT) 10 (heel 3% vs 12%; sacrum 1% vs 5%) | [p. 685](?chapter=46#p685) |
+| Malnutrition and prevention | Malnutrition 4× risk; oral supplements may cut incidence 25% (modest evidence) | [p. 685](?chapter=46#p685) |
+| DTPI and early detection | DTPI almost always 48–72 h post-pressure; capacitance 3–8 s; ultrasound nearly 80% pre-erythema | [p. 685](?chapter=46#p685), [p. 686](?chapter=46#p686) |
+| Reassessment and 60-d healing | Reassess at 2 wk (sooner if worsening); 60-d healing 75% stage 2 vs 17% stage 3–4 | [p. 689](?chapter=46#p689) |
+| Stage 1–2 and full-thickness pace | Stage 1 may take 1–3 wk; stage 2: 2–4 wk (60 d max); full-thickness improves every 2–4 wk | [p. 679](?chapter=46#p679), [p. 686](?chapter=46#p686) |
+| Wound tracking scales | Pressure Ulcer Scale for Healing (PUSH) 0–17; Bates-Jensen (BWAT) 13–65 | [p. 689](?chapter=46#p689), [p. 690](?chapter=46#p690) |
+| Contractures and bed healing | Trochanter contractures <90°; air-fluidized 5.2 vs low-air-loss 1.8 vs pressure-reduction 1.5 cm²/wk (one study) | [p. 692](?chapter=46#p692) |
+| Lavage, antiseptics, moist care | Lavage 28–103 kPa; antiseptics 10–15 min (0.25% Dakin's, 10% povidone/1% free iodine); moist up to 40% faster, change every 3–5 d | [p. 692](?chapter=46#p692), [p. 693](?chapter=46#p693) |
+| Colonization, biofilm, maggots | Colonization ≥10⁵/mL; biofilm 60% of chronic wounds; maggots 5–8/cm² (80% vs 48% cleared in controlled studies) | [p. 693](?chapter=46#p693), [p. 695](?chapter=46#p695), [p. 696](?chapter=46#p696) |
 
-| Outcome or tool | Headline figure | Secondary benchmarks |
-| --- | --- | --- |
-| Epidemiology and sepsis | 70% age >65, nursing home 9%–22%, hospital 5%–32%, bacteremia 48% mortality | Bacteremia 1.7/10,000, 40% of deaths, 6% infected nursing home, hospital 11% inpatient / 15% 30d mortality, stay 11.6 vs 4.9d |
-| Tissue and early signs | >80% cell rupture, 2h >50% strain, scar 40% strength | Edema 2–7d pre-breakdown, DTPI 48–72h, ultrasound ~80% occult, capacitance 3–8s, cooler redness 7d, >50 vs ≤20 moves (0% vs 90%) |
-| Healing and tracking | Reassess 2 wk, 60d healing 75% stage 2 vs 17% stage 3–4 | Stage 1 1–3 wk, stage 2 2–4 wk, PUSH 0–17 (area 0–10, exudate 0–3, tissue 0–4), BWAT 13–65 (13×1–5), air-fluidized 5.2 vs LAL 1.8 vs reduction 1.5 cm²/wk |
-| Infection, surgery, pain | Stage 4 osteomyelitis 32%, flap complications ≤50%, 87% procedural pain | Cortical <6 wk, maggots 5–8/cm² (80% vs 48%), flap healed 70%–80%, recurrence 30%–70% (older 40%, paraplegic >70%), mortality 50%–68%, rest 84% (42% both, 6% treated), EMLA −21/100 mm, analgesia 30 min (palliative 30–40 min) |
 
-<p class="section-sources">Sources: <a href="?chapter=46#p679">Hazzard p. 679–698</a>; NPIAP 2016; IPIG 2026; WHS 2023; IDSA 2014.</p>
+<p class="section-sources">Sources: <a href="?chapter=46#p679">Hazzard p. 679–698</a>; National Pressure Injury Advisory Panel (NPIAP) 2016; <a href="?chapter=laws#law-card-placement">Israel MoH Circular 4/2010 &amp; Procedure 0.2.1</a>; MoH Circular 153/2019.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f2767b550997768d287f7738,mcq-4bd44c1b63181235607f0841,mcq-57e9758f76f4b86d937420c0,mcq-62e56f371adcced9c24300a2,mcq-c42934955cd7ee9c0f7b5a69,mcq-bda874582d05d3ff86418724,mcq-ea02383bbc4243f1efda6af0,mcq-90d840a5077cb2840fbdba04,mcq-38a0f8377b35636e2cfe5319,mcq-dc7ff82449b55e43a32f82c6,mcq-92095288eae48f2eb7420b46,mcq-5e44f7b9b75a76f17420c999,mcq-06bc1c4a093014e7bcb4f943,mcq-beb6eeb9a6b97998b481179e,mcq-86d32add6a699a7f5fa6ff43,mcq-3e85381471c86c4427c12e34,mcq-db33e5272b5446975d8f55e1,mcq-d62027de720f4bc81315d771,mcq-fb612354b8ab97a21a687655,mcq-fd9d0f637d71d1ae1ad4cae6,mcq-45749d681803996f9d8c2392,mcq-c2f3239eca775e444df39c25,mcq-afc82d0e912ff00e3c80ab3e,mcq-eb47440c5f32121d9311f418,mcq-f0cf190da9e686f97d19c9b9,mcq-985fc997b31032490b29395b,mcq-4b4070c930367032e194dba4,mcq-fd5c824187f1c0a2dd0dfcf3,mcq-f43f24aa5483c1c8750901a0">Asked 29x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
@@ -522,7 +568,7 @@ Relieve pressure first and assess lower-limb arteries before debriding. Reconsid
 
 <details class="study-self-check" data-check-key="46s:recall-3"><summary>How much tensile strength does healed full-thickness scar tissue retain compared with native tissue?</summary>
 
-<strong>Only 40% of native tensile strength</strong>, leaving previously healed sites (e.g., prior stage 4 injuries) at persistently increased risk for recurrence. (<a href="?chapter=46#p682">p682</a>)
+<strong>Only 40% of native tensile strength</strong>, leaving previously healed sites (e.g. prior stage 4 injuries) at persistently increased risk for recurrence. (<a href="?chapter=46#p682">p682</a>)
 
 </details>
 
@@ -604,36 +650,20 @@ Relieve pressure first and assess lower-limb arteries before debriding. Reconsid
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch33">Ham's chapter 33: Pressure Injury and Other Skin Ulcers</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Epidemiology and prognosis</strong></p>
-<ul>
-<li>In advanced dementia, median survival was <strong>96 days</strong> with pressure ulcers versus <strong>863 days</strong> without. <span class="hams-cite">(Ham's p. 330)</span></li>
-<li>Differs from Hazzard: Ham's cites <strong>60,000</strong> annual deaths versus Hazzard's <strong>114,000</strong>. <span class="hams-cite">(Ham's p. 341)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Pathophysiology and risk</strong></p>
-<ul>
-<li>Differs from Hazzard: Ham's cites <strong>80%</strong> scar tensile strength versus Hazzard's <strong>40%</strong>. <span class="hams-cite">(Ham's p. 332)</span></li>
-<li>Medications delaying healing: cytotoxic antineoplastics, immunosuppressants, <strong>corticosteroids, nonsteroidal anti-inflammatory drugs, and anticoagulants</strong>. <span class="hams-cite">(Ham's p. 332)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Staging and presentation</strong></p>
-<ul>
-<li><strong>Oxygen delivery devices</strong> cause the most medical device pressure injuries. <span class="hams-cite">(Ham's p. 332)</span></li>
-<li>Differs from Hazzard: Ham's states stage 1 recovers within hours versus Hazzard's <strong>1 to 3 weeks</strong>. <span class="hams-cite">(Ham's p. 339)</span></li>
-<li>Differential includes <strong>Marjolin ulcer (squamous cell carcinoma)</strong>, <strong>pyoderma gangrenosum</strong>, and necrotizing fasciitis. <span class="hams-cite">(Ham's p. 336)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Treatment: pressure, surfaces and nutrition</strong></p>
-<ul>
-<li>Differs from Hazzard: Ham's recommends supplements with <strong>vitamins A, E, C, and zinc</strong>; Hazzard finds no benefit without deficiency. <span class="hams-cite">(Ham's p. 339–341)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Debridement</strong></p>
-<ul>
-<li>Treat stable ischemic heel eschar with <strong>daily topical povidone-iodine</strong> and trim lifted edges. <span class="hams-cite">(Ham's p. 338)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Diabetic foot ulcers</strong></p>
-<ul>
-<li>Diabetic ulcers form as plantar calluses (Charcot medial navicular or cuboid), sparing the <strong>posterior heel</strong>. <span class="hams-cite">(Ham's p. 343)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Incontinence-associated dermatitis</strong></p>
-<ul>
-<li>Incontinence dermatitis requires incontinence; cleanse daily and post-episode with <strong>pH 4.0–6.8</strong> no-rinse cleanser, avoiding soap. <span class="hams-cite">(Ham's p. 347)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Advanced dementia survival</td><td>Not specified</td><td>Median <strong>96 days</strong> with pressure ulcers vs <strong>863 days</strong> without (Ham's p. 330)</td></tr>
+<tr><td>Annual mortality</td><td><strong>114,000</strong> annual deaths</td><td><strong>60,000</strong> annual deaths (Ham's p. 341)</td></tr>
+<tr><td>Scar tensile strength</td><td><strong>40%</strong> tensile strength</td><td><strong>80%</strong> tensile strength (Ham's p. 332)</td></tr>
+<tr><td>Healing-delaying medications</td><td>Not specified</td><td>Cytotoxic antineoplastics, immunosuppressants, <strong>corticosteroids, nonsteroidal anti-inflammatory drugs, and anticoagulants</strong> (Ham's p. 332)</td></tr>
+<tr><td>Medical device injuries</td><td>Not specified</td><td><strong>Oxygen delivery devices</strong> cause the most cases (Ham's p. 332)</td></tr>
+<tr><td>Stage 1 recovery</td><td><strong>1 to 3 weeks</strong></td><td>Recovers within hours (Ham's p. 339)</td></tr>
+<tr><td>Differential diagnosis</td><td>Not specified</td><td>Includes <strong>Marjolin ulcer (squamous cell carcinoma)</strong>, <strong>pyoderma gangrenosum</strong>, and necrotizing fasciitis (Ham's p. 336)</td></tr>
+<tr><td>Vitamin and zinc supplements</td><td>No benefit without deficiency</td><td>Recommends <strong>vitamins A, E, C, and zinc</strong> (Ham's p. 339–341)</td></tr>
+<tr><td>Stable ischemic heel eschar</td><td>Not specified</td><td><strong>Daily topical povidone-iodine</strong>; trim lifted edges (Ham's p. 338)</td></tr>
+<tr><td>Diabetic ulcer distribution</td><td>Not specified</td><td>Plantar calluses (Charcot medial navicular or cuboid), sparing <strong>posterior heel</strong> (Ham's p. 343)</td></tr>
+<tr><td>Incontinence dermatitis care</td><td>Not specified</td><td>Requires incontinence; cleanse daily and post-episode with <strong>pH 4.0–6.8</strong> no-rinse cleanser, avoiding soap (Ham's p. 347)</td></tr>
+</tbody>
+</table>
 </div>

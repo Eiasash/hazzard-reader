@@ -10,6 +10,8 @@ Benign prostatic hyperplasia is a histologic finding; prostate enlargement, outl
 
 Benign prostatic hyperplasia (BPH) is a histologic diagnosis. It only partly overlaps with benign prostatic enlargement (BPE), bladder outlet obstruction (BOO), and lower urinary tract symptoms (LUTS). Storage and voiding symptoms often reflect comorbidity, medications, or functional impairment rather than prostate disease alone.
 
+**Benign prostatic hyperplasia pathology, prevalence, and anatomic features**
+
 | Feature | Clinical meaning and prevalence |
 | :--- | :--- |
 | Histologic BPH | Reaches about 88% at autopsy in men aged 81–90 |
@@ -76,6 +78,8 @@ Digital rectal examination cannot reach anterior or median lobes and estimates p
 ### Targeted testing
 
 Routine evaluation requires only urinalysis, mainly to detect microscopic hematuria. Routine serum creatinine is unnecessary because renal insufficiency is rare in LUTS. Consider checking vitamin B12 in patients with high PVR or retention. Offer PSA testing according to cancer-screening decisions.
+
+**Diagnostic tests and thresholds for lower urinary tract symptoms**
 
 | Diagnostic test | Role and key thresholds |
 | :--- | :--- |
@@ -159,6 +163,8 @@ Frail men can still benefit from treatment when aligned with goals. Some need po
 
 Match medical therapy to the patient's primary goal. Choose between rapid symptom relief, long-term gland shrinkage, or concurrent erectile or storage treatment.
 
+**Medications for benign prostatic hyperplasia by effect and harms**
+
 | Drug class and daily dose | Speed and primary effect | Key caveats and harms |
 | :--- | :--- | :--- |
 | α1-Blockers: tamsulosin 0.4–0.8 mg, silodosin 8 mg (4 mg in renal impairment), alfuzosin 10 mg with meal | 2–4 weeks; relaxes smooth muscle without shrinking gland or preventing AUR | Hypotension, dizziness, ejaculatory effects, intraoperative floppy iris syndrome (IFIS); ineffective for nocturia |
@@ -213,6 +219,8 @@ Trials of saw palmetto show no consistent advantage over placebo for moderate-to
 Consider surgery for moderate-to-severe LUTS (AUASI ≥ 8) failing medical therapy. It is also indicated for recurrent retention, bladder stones, or obstructive renal insufficiency. Confirmed outlet obstruction with preserved detrusor function predicts the best result. Counsel patients on bleeding, **retrograde ejaculation** (74% after TURP), postoperative retention, and functional or cognitive decline.
 
 Men over 80 experience more early (30%–40%) and late (13%–22%) complications after TURP. They face 4% annual reoperation versus 1%–2% overall. Perioperative mortality is **2%–3% versus 0.4%**, without lower long-term survival.
+
+**Surgical procedures for enlarged prostate and their trade-offs**
 
 | Procedure | Mechanism and gland size | Key trade-offs |
 | :--- | :--- | :--- |
@@ -386,24 +394,16 @@ Physical activity, a low-meat, vegetable-rich diet, and managing obesity and dia
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch28">Ham's chapter 28: Genitourinary Disorders in Older Men and Sexual Health in Older Adults</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>OAB drugs in men</strong></p>
-<ul>
-<li><strong>Differs from Hazzard:</strong> Antimuscarinics combined with alpha-blockers carry about <strong>3%</strong> retention risk when postvoid residual is <strong>&lt; 250 mL</strong> (Hazzard cites trials mostly &lt; 200 mL); antimuscarinic monotherapy lacks benefit. <span class="hams-cite">(Ham's p. 282)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>BPH drugs</strong></p>
-<ul>
-<li>Intraoperative floppy iris syndrome (worst with tamsulosin) can occur <strong>more than 1 year</strong> after stopping the drug. <span class="hams-cite">(Ham's p. 282)</span></li>
-<li>Finasteride suppresses prostatic vascular endothelial growth factor and can reduce recurrent BPH-related hematuria. <span class="hams-cite">(Ham's p. 282–283)</span></li>
-<li>Pregnant women must not handle 5-alpha-reductase inhibitor tablets due to risk to a male fetus. <span class="hams-cite">(Ham's p. 282)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>BPH surgery</strong></p>
-<ul>
-<li><strong>Differs from Hazzard:</strong> Simple prostatectomy (open or robot-assisted) is reserved for glands <strong>&gt; 80–150 g</strong>, whereas Hazzard cites &gt; 60 mL for open surgery. <span class="hams-cite">(Ham's p. 284)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Prostatitis: classification and diagnosis</strong></p>
-<ul>
-<li>Prostatitis categories: <strong>I</strong> acute bacterial, <strong>II</strong> chronic bacterial, <strong>III</strong> chronic pelvic pain syndrome (~90% of symptomatic cases), <strong>IV</strong> asymptomatic inflammatory (no treatment). <span class="hams-cite">(Ham's p. 278–285)</span></li>
-<li>Chronic bacterial prostatitis is the leading cause of recurrent urinary tract infection in men (same organism, usually <em>Escherichia coli</em>). <span class="hams-cite">(Ham's p. 285–286)</span></li>
-<li>The <strong>two-glass</strong> urine test matches the four-glass test; prostatic massage is <strong>contraindicated</strong> in acute bacterial prostatitis (bacteremia and sepsis risk). <span class="hams-cite">(Ham's p. 285–286)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Antimuscarinics with α-blockers</td><td>Combination trials mostly included PVR &lt; 200 mL; retention risk with monotherapy (p. 567)</td><td>With α-blockers, about <strong>3%</strong> retention risk when PVR <strong>&lt; 250 mL</strong>; monotherapy lacks benefit (Ham's p. 282)</td></tr>
+<tr><td>Floppy iris syndrome timing</td><td>Not specified</td><td>Intraoperative floppy iris syndrome (worst with tamsulosin) can occur <strong>more than 1 year</strong> after stopping the drug (Ham's p. 282)</td></tr>
+<tr><td>Finasteride for BPH hematuria</td><td>Not specified</td><td>Suppresses prostatic vascular endothelial growth factor and can reduce recurrent BPH-related hematuria (Ham's p. 282–283)</td></tr>
+<tr><td>5-ARI handling in pregnancy</td><td>Not specified</td><td>Pregnant women must not handle 5-alpha-reductase inhibitor tablets due to risk to a male fetus (Ham's p. 282)</td></tr>
+<tr><td>Simple prostatectomy gland size</td><td>Open surgery cited for &gt; 60 mL (p. 569)</td><td>Simple prostatectomy (open or robot-assisted) is reserved for glands <strong>&gt; 80–150 g</strong> (Ham's p. 284)</td></tr>
+<tr><td>Prostatitis classification</td><td>Not specified</td><td>Categories: <strong>I</strong> acute bacterial, <strong>II</strong> chronic bacterial, <strong>III</strong> chronic pelvic pain syndrome (~90% of symptomatic cases), <strong>IV</strong> asymptomatic inflammatory (no treatment) (Ham's p. 278–285)</td></tr>
+<tr><td>Chronic bacterial prostatitis</td><td>Not specified</td><td>Leading cause of recurrent urinary tract infection in men (same organism, usually <em>Escherichia coli</em>) (Ham's p. 285–286)</td></tr>
+</tbody>
+</table>
 </div>

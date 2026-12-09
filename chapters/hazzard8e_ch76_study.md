@@ -23,6 +23,8 @@ Prevalence doubles each decade after age 40 and **exceeds 10%** in both sexes af
 
 Without coexistent heart disease, resting left ventricular (LV) ejection fraction (EF) remains preserved into old age. Resting cardiac output is also unchanged. The hallmark of cardiovascular aging is reduced **cardiac reserve**. Peak output becomes blunted during exercise, hypertension, or myocardial ischemia.
 
+**Cardiovascular aging changes, mechanisms, and clinical consequences**
+
 | Aging change | Mechanism | Clinical consequence |
 |---|---|---|
 | Blunted beta-adrenergic response | Receptor desensitization from high catecholamines | Lower peak heart rate (HR) and contractility, impaired vasodilation |
@@ -121,6 +123,8 @@ Acute infections and systemic illnesses also destabilize compensated HF. Screen 
 
 Roughly **30% to 50%** of older patients with HF take a drug that worsens cardiac status. Review every prescription and over-the-counter agent against common offenders:
 
+**Medications that precipitate or worsen heart failure**
+
 | Offending class | Examples | Mechanism and clinical exam trap |
 |---|---|---|
 | Nonsteroidal anti-inflammatory drugs (NSAIDs) | Ibuprofen, naproxen, cyclooxygenase-2 (COX-2) inhibitors | Retain sodium, raise BP, injure kidneys, and block angiotensin-converting enzyme (ACE) inhibitors; proton-pump inhibitors (PPIs) prevent ulcer bleeding only |
@@ -181,15 +185,41 @@ A BNP below 100 pg/mL in a nonobese patient makes HF unlikely. Levels **rise wit
 
 HFrEF is generally defined as an EF below 40% to 50%. The textbook uses a working cutoff **below 45%** for HFrEF and ≥45% for HFpEF. Systolic and diastolic dysfunction often overlap, so bedside signs alone cannot separate them. Transthoracic echocardiography, cardiac magnetic resonance imaging (MRI), or radionuclide ventriculography is essential in new or worsening HF.
 
-> Current practice (not the book): ACC/AHA 2022 defines HFrEF as LVEF ≤40%, mildly reduced 41%–49%, HFpEF ≥50%, and improved >40%. ESC 2026 sets HFrEF <50% and HFpEF ≥50%.
+> Current practice (not the book): ACC/AHA 2022 defines HFrEF as left ventricular ejection fraction (LVEF) ≤40%, mildly reduced (HFmrEF) 41%–49%, HFpEF ≥50%, and improved (HFimpEF) >40%. ESC 2026 sets HFrEF <50% and HFpEF ≥50%.
+
+**HFrEF, HFmrEF, and HFpEF definitions across classification systems**
+
+| Phenotype | Hazzard 8e | AHA/ACC/HFSA 2022 | ESC 2026 |
+|---|---|---|---|
+| **HFrEF** (reduced EF) | Usually <40%–50%; working cutoff <45% | LVEF ≤40% | LVEF <50% |
+| **HFmrEF** (mildly reduced EF) | 40%–50% subgroup may resemble HFrEF | LVEF 41%–49% | Merged into HFrEF (<50%) |
+| **HFpEF** (preserved EF) | Working cutoff ≥45% | LVEF ≥50% | LVEF ≥50% |
+| **HFimpEF** (improved EF) | Not separately classified | Prior LVEF ≤40%, now >40% | — |
+
+**Clinical features distinguishing HFrEF from HFpEF**
 
 | Clinical feature | Favors HFrEF | Favors HFpEF |
 |---|---|---|
-| Typical patient | Younger (<60 y), male, prior MI, alcohol use | Older (>70 y), female, HTN, chronic kidney disease (CKD), obesity, diabetes, amyloidosis |
-| BP and congestion | Normal or low BP, JVD, pitting edema | Hypertensive, JVD and edema often absent |
-| Apex and gallop | Displaced point of maximal impulse (PMI), **S3 gallop** | Preserved PMI, **S4 gallop** (stiff ventricle) |
-| ECG | Q waves | LV hypertrophy |
-| Guidelines (LVEF) | ACC/AHA ≤40% (41%–49% mildly reduced), ESC <50% | ≥50% (with diastolic dysfunction or raised filling pressure) |
+| Demographics | Age <60 y, male sex | Age >70 y, female sex |
+| Comorbid illnesses | Prior MI, alcoholism, valvular insufficiency | Chronic HTN, renal disease, obesity, diabetes, aortic stenosis, amyloidosis |
+| BP and congestion | May be normotensive or hypotensive; JVD, pitting edema | Often hypertensive; JVD and peripheral edema often absent |
+| Apex and gallop | Displaced point of maximal impulse (PMI), **S3 gallop** | Preserved PMI, **S4 gallop** |
+| Electrocardiogram (ECG) | Q waves due to prior MI | LV hypertrophy |
+
+![Table 76-7: Clinical features of heart failure with reduced versus preserved ejection fraction (p. 1175)](hazzard8e_ch76_table76-7_p1175.webp)
+
+**Heart failure evaluation and classification flow**
+
+```flow
+Classic dyspnea/edema or >80 y atypical clues -> check BNP or NT-proBNP (p. 1173)
+Nonobese BNP <100 pg/mL? (p. 1174)
+yes: HF much less likely (obesity lowers BNP) -> seek alternative causes (p. 1174)
+no: BNP >500 pg/mL supports HF -> get CXR, etiology, and precipitants (p. 1174)
+Order labs, TSH, ECG, and Doppler echo -> classify LVEF <45% vs >=45% (p. 1175)
+Angina, significant ischemia, or surgical valve lesion in candidate? (p. 1175)
+yes: Weigh contrast kidney risk and goals before angiography (p. 1175)
+no: Avoid routine angiography and guide therapy by LVEF and goals (p. 1175)
+```
 
 <p class="section-sources">Sources: <a href="?chapter=76#p1173">Hazzard pp. 1173–1176</a> (<a href="?chapter=76#book-table-76-5">Tables 76-5</a>, <a href="?chapter=76#book-table-76-6">76-6</a>, <a href="?chapter=76#book-table-76-7">76-7</a>) · <a href="https://pubmed.ncbi.nlm.nih.gov/35363499/">AHA/ACC/HFSA 2022</a> · <a href="https://doi.org/10.1093/eurheartj/ehag100">ESC 2026</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-551b3101ea16a79edb40dc20,mcq-1464838102c98ff3a34184c7,mcq-b2813530d13478a3f7078dae">Asked 3x · 2024, 2023, 2020</a></p>
@@ -222,35 +252,46 @@ Prolonged inactivity worsens deconditioning in older adults. Structured exercise
 
 HF-ACTION (2,331 patients, EF ≤35%) tested supervised exercise in HFrEF. Exercise cut adjusted all-cause death or hospitalization by 11% (7% unadjusted). It also delivered sustained health-status gains. Trials confirm improved New York Heart Association (NYHA) class, 6-minute walk distance, and QoL.
 
+**Heart failure exercise prescription and deferral contraindications**
+
 | Exercise component | Practical prescription | Contraindications to defer exercise |
 |---|---|---|
 | Schedule and mode | Flexibility, resistance bands or weights, walking or cycling **≥3 times weekly** | Recent MI or unstable angina (within 2 weeks) |
 | Progression | Start 2–5 min slow walking, adding 1–2 min weekly toward 20–30 min | Severe decompensated HF (NYHA class IV) |
 | Intensity target | Borg 5-level scale (very light to moderate), off rate drugs max HR = 208 − 0.7 × age | Uncontrolled arrhythmias, severe aortic stenosis, acute illness |
 
-<p class="section-sources">Sources: <a href="?chapter=76#p1176">Hazzard pp. 1176–1179</a> (<a href="?chapter=76#book-table-76-8">Tables 76-8</a>, <a href="?chapter=76#book-table-76-9">76-9</a>, <a href="?chapter=76#book-table-76-10">76-10</a>) · <a href="https://pubmed.ncbi.nlm.nih.gov/35381194/">Ezekowitz et al., Lancet, 2022 (SODIUM-HF)</a></p>
+```chart
+type: bar
+title: Multidisciplinary care outcome reductions (%)
+Heart failure readmissions (33 trials) | 42% | p. 1176
+All-cause readmissions (33 trials) | 24% | p. 1176
+All-cause mortality (33 trials) | 20% | p. 1176
+```
+
+<p class="section-sources">Sources: <a href="?chapter=76#p1176">Hazzard pp. 1176–1179</a> (<a href="?chapter=76#book-table-76-8">Tables 76-8</a>, <a href="?chapter=76#book-table-76-9">76-9</a>, <a href="?chapter=76#book-table-76-10">76-10</a>) · <a href="https://pubmed.ncbi.nlm.nih.gov/35381194/">Ezekowitz et al. Lancet, 2022 (SODIUM-HF)</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d034cd9715f2f2dd845cca98,mcq-df621afa3901e0520fadaaf0">Asked 2x · 2023, 2022</a></p>
 
 ## Pharmacologic treatment of heart failure with reduced ejection fraction
 
 HFrEF drugs lower mortality, reduce hospitalizations, promote reverse remodeling, and improve QoL. Tailor therapy to frailty and patient priorities around BP, heart rate, renal function, and potassium. Beta blockers, ivabradine, and digoxin slow heart rate, whereas **MRAs do not**.
 
-Start and titrate all four foundational classes when tolerated. Core guideline-directed classes include:
+Start and titrate all four foundational classes when tolerated. Core guideline-directed medical therapy (GDMT) classes include:
 
 - Evidence-based beta blockers
 - Angiotensin receptor-neprilysin inhibitors (ARNIs) or renin-angiotensin blockers
 - Mineralocorticoid receptor antagonists (MRAs)
 - Sodium-glucose cotransporter-2 (SGLT2) inhibitors
 
-| Class / key agents | Target daily dose | Key monitoring and exam notes |
-|---|---|---|
-| Beta blockers (carvedilol, metoprolol succinate, bisoprolol) | 25–50 mg twice daily, 100–200 mg once daily, 10 mg once daily | Slow HR, avoid atenolol and propranolol, hold if HR <50 or systolic BP <90–100 or >1st-degree AV block |
-| ACE inhibitors (captopril, enalapril, lisinopril, ramipril) | Enalapril 10–20 mg twice daily, captopril 50 mg three times daily | Cough in 5%–10%, stop if creatinine rises ≥1 mg/dL, potassium >5.5 mEq/L, or symptomatic low BP |
-| Angiotensin II receptor blockers (ARBs; valsartan, candesartan, losartan) | 160 mg twice daily, 32 mg once daily, 150 mg once daily | No bradykinin cough, never combine with an ACE inhibitor |
-| ARNI (sacubitril/valsartan) | Start 24/26 mg twice daily toward 97/103 mg twice daily | Mandatory ≥36-h ACE washout, less creatinine and potassium rise, more hypotension and angioedema |
-| MRAs (spironolactone, eplerenone) | 12.5–50 mg once daily, 25–50 mg once daily | **No HR slowing**, gynecomastia up to 10% on spironolactone, monitor potassium and creatinine |
-| SGLT2 inhibitors (dapagliflozin, empagliflozin) | 10 mg once daily (no titration) | Start down to estimated glomerular filtration rate (eGFR) ≥20, watch genital/urinary infections and volume loss (not low magnesium) |
-| Loop diuretics (furosemide, bumetanide, torsemide) | 20–160 mg, 0.5–5 mg, 5–100 mg daily | Symptom relief only (no survival gain), IV route bypasses bowel edema |
+**HFrEF GDMT drug classes, target doses, and safety limits**
+
+| Drug class | Start → target dose | Contraindications & limits | Monitoring & key caveats |
+|---|---|---|---|
+| **Beta blockers** (carvedilol, metoprolol succinate, bisoprolol) | Carvedilol 3.125–6.25 → 25–50 mg twice daily; metoprolol succinate 12.5–25 → 100–200 mg daily; bisoprolol 1.25–2.5 → 10 mg daily | Severe decompensated HF, significant bronchospastic lung disease, resting HR <50/min, systolic BP <90–100 mm Hg, >1st-degree heart block, intolerance | Titrate at ~2-wk intervals; slows HR; benefit is drug-specific (also nebivolol at ≥70 y); early fatigue usually resolves |
+| **ACE inhibitors** (captopril, enalapril, lisinopril, ramipril) | Start low (captopril 6.25–12.5 mg three times daily, enalapril 2.5–5 mg twice daily) → captopril 50 mg three times daily; enalapril 10–20 mg or quinapril 40 mg twice daily; lisinopril 20–40 mg, ramipril 10 mg, fosinopril 40 mg, or trandolapril 4 mg daily | Down-titrate or stop if symptomatic hypotension, persistent creatinine rise ≥1 mg/dL, or potassium >5.5 mEq/L; never combine with ARB | Check BP, renal function, potassium; dry cough causes stop in 5%–10%; lower doses may be used (benefits may be attenuated) |
+| **ARBs** (valsartan, candesartan, losartan) | Valsartan 20–40 → 160 mg twice daily; candesartan 4–8 → 32 mg daily; losartan 25–50 → up to 150 mg daily | Hypotension, renal insufficiency, hyperkalemia; never combine with ACE inhibitor | Alternative if ACE-inhibitor cough or intolerance; no bradykinin cough; start low, go slow |
+| **ARNI** (sacubitril/valsartan) | Start 24/26 mg twice daily and uptitrate (unless on high-dose ACE inhibitor or ARB) | Mandatory ≥36-h washout after ACE inhibitor (angioedema risk); caution with low systemic BP | Cut CV death or HF admission 20% vs enalapril; more hypotension and angioedema, less creatinine/potassium rise and cough |
+| **MRAs** (spironolactone, eplerenone) | Spironolactone 12.5–50 mg once daily; eplerenone 25–50 mg once daily | Serum creatinine ≥2.5 mg/dL or preexisting hyperkalemia | **No HR slowing**; check renal function and potassium in 3–14 days; spironolactone gynecomastia up to 10% |
+| **SGLT2 inhibitors** (dapagliflozin, empagliflozin) | Standard once-daily dose (empagliflozin 10 mg once daily in trials) | Genital yeast infections, UTIs, urinary frequency, renal dysfunction; rare DKA and amputation (more common in older adults) | Benefit holds with or without diabetes and at age >75 y; does not cause hypomagnesemia |
 
 ### Beta blockers
 
@@ -300,6 +341,27 @@ Routine warfarin or aspirin is unproven without AF, prior embolus, LV/LA thrombu
 
 > Current practice (not the book): ESC 2026 defines HF iron deficiency as transferrin saturation (TSAT) <20%. In LVEF <50%, intravenous iron is Class I for symptoms and Class IIa for hospitalizations.
 
+**Alternative, symptom-relief, and rate-control HFrEF drug limits**
+
+| Agent / class | Dose or threshold | Indication & safety limits | Monitoring & key caveats |
+|---|---|---|---|
+| **Hydralazine + isosorbide dinitrate** | Start hydralazine 12.5–25 mg + isosorbide dinitrate 10 mg three to four times daily; titrate up | Alternative if renal insufficiency or hyperkalemia precludes ACE inhibitor/ARB; headache, dizziness, rare lupus | Frequent dosing hurts adherence; lowered mortality in Black patients with NYHA III–IV (mean age 57; older-age efficacy unknown) |
+| **Loop diuretics** (furosemide, bumetanide, torsemide) **± metolazone** | Furosemide 20–160 mg, bumetanide 0.5–5 mg, torsemide 5–100 mg daily; metolazone 2.5–10 mg daily | Congestion relief only (no mortality benefit); hypokalemia, hyponatremia, hypomagnesemia, metabolic alkalosis | IV route bypasses bowel edema; metolazone risks severe electrolyte loss; dizziness signals overdiuresis |
+| **Digoxin** | Usually 0.125 mg daily (lower if CKD or small habitus); target 0.5–0.9 ng/mL | Toxicity can occur even at therapeutic levels; worsened by low potassium/magnesium, CKD, low weight, lung disease, amyloidosis | Slows HR / AV conduction; DIG neutral on mortality (34.8% vs 35.1%), 28% fewer HF admissions; check level at 2–4 wk |
+| **Ivabradine** | Sinus rhythm with LVEF ≤35% and resting HR ≥70/min | Optimize beta blocker to target dose first (only 25% in SHIFT were on optimal beta blocker) | Inhibits sinoatrial *I*f current to slow HR; cut composite CV death/HF admission via fewer HF admissions |
+| **Calcium channel blockers** (CCBs) | No approved HFrEF indication | Avoid nondihydropyridines (diltiazem, verapamil) due to adverse outcomes and negative inotropy | Amlodipine and felodipine neutral (PRAISE-2, V-HeFT-3); long-acting CCB reasonable only for refractory angina |
+
+```chart
+type: bar
+title: HFrEF trial relative risk reductions (%)
+RALES spironolactone: HF admissions | 35% | p. 1181
+RALES spironolactone: all-cause mortality | 30% | p. 1181
+CHARM-Alt candesartan: CV death/HF admit | 30% | p. 1180
+DIG digoxin: HF admissions (neutral survival) | 28% | p. 1182
+PARADIGM-HF ARNI vs enalapril: CV death/admit | 20% | p. 1180
+EPHESUS eplerenone post-MI: mortality | 15% | p. 1181
+```
+
 <p class="section-sources">Sources: <a href="?chapter=76#p1179">Hazzard pp. 1179–1184</a> · <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_25_358806525.pdf#page=3">Israeli MoH eplerenone label</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/35363499/">AHA/ACC/HFSA 2022</a> · KDIGO 2024 · <a href="https://doi.org/10.1093/eurheartj/ehag100">ESC 2026</a> · Harrison 22e</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-538cb2dab0c6ea72540a81e9,mcq-777d91eb7840ca302219d066,mcq-65f1b2348078e99a77093d23,mcq-d6f42ab8d1be3a2ddc5790b8,mcq-cb7d90148e8999fdf9097145,mcq-d034cd9715f2f2dd845cca98,mcq-df621afa3901e0520fadaaf0,mcq-81577a261d274597c2f04b65">Asked 8x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>
 
@@ -312,6 +374,8 @@ Cardiac resynchronization therapy (CRT) uses biventricular pacing via right vent
 Left bundle branch block (LBBB) occurs in 20% to 30% of HFrEF and predicts the strongest response. Benefit is moderate when LBBB accompanies QRS 120 to 149 ms, especially in women. Patients aged 80 or older more often receive pacing-only CRT (CRT-P) rather than defibrillator CRT (CRT-D).
 
 **Transcatheter mitral valve repair (MitraClip)** was tested in a 614-patient trial of HFrEF. It cut HF admissions and all-cause death in moderate-to-severe or severe secondary MR despite maximal therapy. Optimize diuretics and vasodilators first via a multidisciplinary heart team including a geriatrician. Mild secondary MR is not an indication for edge-to-edge repair.
+
+**Device and transcatheter therapies in older heart failure patients**
 
 | Device / procedure | Core indication | Key benefit and geriatric caveat |
 |---|---|---|
@@ -334,19 +398,26 @@ Avoid routine beta blockers in HFpEF (EF ≥50%) because they worsen chronotropi
 
 ### Pharmacologic pillars and trials in preserved ejection fraction
 
-**No HFpEF drug trial conclusively lowered all-cause mortality alone.** Newer trials establish SGLT2 inhibitors and MRAs as foundational therapy across ejection fractions.
+**No HFpEF drug trial conclusively lowered all-cause mortality alone.** In Hazzard, only SGLT2 inhibitors showed major trial benefit, while other agents remain largely empiric.
 
 > Current practice (not the book): SGLT2 inhibitors (empagliflozin or dapagliflozin) are now Class I foundational therapy regardless of LVEF. MRAs (spironolactone or finerenone) share this Class I status in symptomatic HF.
 
-| Drug class / trial | Primary finding | Clinical takeaway |
+**HFpEF drug trials, primary outcomes, and clinical role**
+
+| Drug class / trials | Book trial findings | Clinical takeaway in Hazzard |
 |---|---|---|
-| SGLT2 inhibitors (EMPEROR-Preserved, DELIVER) | **Empagliflozin cut cardiovascular death or HF admission** by 21% (driven by admissions) | First-line across HFpEF regardless of diabetes |
-| MRAs: spironolactone (TOPCAT, *n* = 3,445) & finerenone (FINEARTS-HF, *n* = 6,001) | TOPCAT neutral overall (HR 0.89, 17% fewer HF admissions, *p* = 0.04); finerenone rate ratio 0.84 (*p* = 0.007) | Monitor potassium closely (hyperkalemia more frequent) |
-| ACE inhibitors (PEP-CHF, perindopril) | Neutral overall, 37% lower 1-year HF admissions (HR 0.63) | No overall mortality reduction |
-| ARBs (CHARM-Preserved, I-PRESERVE) | Candesartan cut HF admissions (230 vs 279) without survival gain; irbesartan neutral | Use mainly for comorbid hypertension |
-| ARNI (PARAGON-HF) | Narrowly missed significance for total admissions and cardiovascular death | Possible benefit at LVEF 40%–50% and in women |
-| Digoxin (Ancillary DIG) & nitrates (NEAT-HFpEF) | No survival gain on digoxin (fewer admissions noted despite nonsignificant trial trend); nitrates cut activity | Avoid routine digoxin (AF rate adjunct only) and nitrates |
-| Exploratory (sildenafil, sitaxsentan) | No meaningful clinical benefit (sitaxsentan added 43 s treadmill time without secondary gains) | Not recommended in HFpEF |
+| **SGLT2 inhibitors** (EMPEROR-Preserved, *n* = 5,988; Preserved-HF, *n* = 324) | Empagliflozin (LVEF >40%) **reduced CV death or HF hospitalization** (HR 0.79, 95% CI 0.69–0.90, *p* < 0.001), mainly via fewer HF admissions regardless of diabetes; dapagliflozin improved 12-wk symptoms and exercise | Only class clearly beneficial in Hazzard trials; consider to reduce HF hospitalizations |
+| **MRAs** (TOPCAT, *n* = 3,445, spironolactone) | Neutral primary composite in LVEF ≥45% (HR 0.89, *p* = 0.14); **17% fewer HF hospitalizations** (HR 0.83, *p* = 0.04) | May benefit selected patients with HFpEF; monitor potassium closely |
+| **Beta blockers** (SENIORS EF >35% subgroup, *n* = 643; ELANDD; SWEDIC) | Neutral all-cause death/CV admission in SENIORS (HR 0.81, 0.63–1.04); no clinical or exercise gain in ELANDD/SWEDIC; observational data suggested higher HF admissions | Avoid routine use in LVEF ≥50% (worsens chronotropic incompetence); reserve for CAD or AF |
+| **ACE inhibitors** (PEP-CHF, *n* = 850, perindopril) | Neutral primary death/unplanned HF admission at 1 y (HR 0.69, *p* = 0.055); 37% fewer 1-y HF admissions (HR 0.63, *p* = 0.033) | No overall mortality reduction; may be reasonable for comorbid HTN or diabetes |
+| **ARBs** (CHARM-Preserved, *n* = 3,023; I-PRESERVE, *n* = 4,128) | No mortality difference; candesartan CV death/HF admission HR 0.89 (*p* = 0.118), HF admission HR 0.85 (*p* = 0.072); irbesartan neutral (HR 0.95) | No survival gain; reasonable for comorbid HTN |
+| **ARNI** (PARAGON-HF, *n* = 4,822, sacubitril/valsartan) | Did not significantly lower total HF admissions and CV death in LVEF ≥45% | Possible benefit in lower LVEF (40%–50%) and in women |
+| **Digoxin** (DIG Ancillary, *n* = 988) | No mortality effect in LVEF >45%; nonsignificant trends toward fewer HF admissions (HR 0.79, *p* = 0.09) and more unstable angina (HR 1.37, *p* = 0.06) | Not recommended except as adjunct for AF rate control |
+| **Nitrates & exploratory** (isosorbide mononitrate; RELAX, *n* = 216; ESS-DHF, *n* = 192) | Nitrates: no QoL/exercise gain and may reduce activity; sildenafil neutral; sitaxsentan +43 s median treadmill time (*p* = 0.03) without secondary gains | Not recommended in HFpEF |
+
+![Table 76-11: Trials for heart failure with preserved ejection fraction (p. 1185)](hazzard8e_ch76_table76-11_p1185.webp)
+
+![Table 76-11 continued: Lifestyle interventions and trial footnotes (p. 1186)](hazzard8e_ch76_table76-11_p1186.webp)
 
 ### Transthyretin cardiac amyloidosis
 
@@ -382,6 +453,8 @@ Treat the underlying cause first and relieve congestion with cautious diuretics.
 
 Refractory HF fails to respond to standard corrective and medical therapy. Before labeling disease refractory, **review adherence, verify optimal dosing, and search for treatable triggers**. Apparent resistance often reflects nonadherence rather than end-stage disease.
 
+**Diuretic and inotrope options in advanced heart failure**
+
 | Intervention | Regimen / selection | Role and geriatric caveats |
 |---|---|---|
 | High-dose oral loop diuretics | Furosemide 200 mg twice daily or bumetanide 10 mg daily (± metolazone) | Overcomes outpatient congestion; watch electrolytes and kidney function |
@@ -393,6 +466,18 @@ Refractory HF fails to respond to standard corrective and medical therapy. Befor
 For refractory HFrEF, a **left ventricular assist device (LVAD)** serves as bridge or destination therapy. It improves symptoms, exercise tolerance, QoL, and survival even in selected patients in their 70s and early 80s. Older recipients face higher gastrointestinal bleeding risk alongside infection, stroke, and pump thrombosis.
 
 In a frail 73-year-old with narrow QRS, mild MR, and transplant contraindications, choose destination LVAD. Prefer LVAD over CRT, MitraClip, or chronic inotropes, and arrange palliative goals-of-care consultation early. Heart transplantation offers excellent survival above age 65, though most centers exclude candidates over 70 to 75 years.
+
+**Refractory heart failure escalation flow**
+
+```flow
+Suspected refractory HF -> verify adherence, optimal drugs, and triggers first (p. 1189)
+Persistent congestion -> try high-dose oral loops (+/- metolazone) or IV infusion (p. 1189)
+Persistent NYHA III-IV with LBBB or marked conduction delay -> consider CRT (p. 1189)
+Transplant candidate (usually <=70 to 75 y without exclusions)? (p. 1190)
+yes: Refer for heart transplant evaluation (favorable outcomes at >=65 y) (p. 1190)
+no: Consider destination LVAD (even 70s-early 80s) with palliative consult (p. 1189)
+If LVAD unsuitable -> continuous dobutamine or milrinone may palliate symptoms (p. 1189)
+```
 
 <p class="section-sources">Sources: <a href="?chapter=76#p1189">Hazzard pp. 1189–1190</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-78efef2ee60d19f031350bbc,mcq-eb45fa8e6fd33a1b05b2b1d4">Asked 2x · 2025, 2020</a></p>
@@ -411,6 +496,8 @@ Progressive pump failure causes 40% to 50% of deaths. Arrhythmias cause 40%, and
 - Cognitive impairment, AF, and ventricular arrhythmias
 
 Manage older adults using a **four-domain management approach**. Address each domain systematically across clinic visits and care transitions:
+
+**Geriatric assessment domains in older heart failure care**
 
 | Domain | Key focus areas |
 |---|---|
@@ -443,56 +530,47 @@ The Systolic Blood Pressure Intervention Trial (SPRINT) tested intensive systoli
 - Prose reports 3,024 participants and a 29% reduction in total admissions for CHARM-Preserved, whereas Table 76-11 lists 3,023 participants and an unadjusted hazard ratio of 0.85 (pp. 1185, 1187).
 - Prose prints a 37-second treadmill gain for sitaxsentan in ESS-DHF (the placebo change), whereas Table 76-11 gives a 43-second relative increase (pp. 1185, 1188).
 - Text prints 'free salt' instead of 'free acid' for tafamidis 61 mg and prints 'EMU' instead of European Medicines Agency (p. 1188).
+- Prose states digoxin reduced heart failure hospitalizations and increased acute coronary hospitalizations in HFpEF, whereas Table 76-11 reports nonsignificant trends (HF hospitalization HR 0.79, p = 0.09; unstable angina HR 1.37, p = 0.06) (pp. 1185, 1188).
+- Prose describes EMPEROR-Preserved's primary endpoint as death or hospitalization, whereas Table 76-11 specifies cardiovascular death or hospitalization for heart failure (pp. 1185, 1188).
 
 ## Key numbers
 
 ### What the exam asked
 
-- **2026:** Sodium-glucose cotransporter-2 (SGLT2) inhibitors cause genital and urinary infections, volume depletion, and rare ketoacidosis or amputation. They do not cause hypomagnesemia.
-- **2025:** Mineralocorticoid receptor antagonists (MRAs; eplerenone, spironolactone) do not slow heart rate, unlike beta blockers, ivabradine, and digoxin.
-- **2025, 2020:** Refractory HFrEF (narrow QRS, mild mitral regurgitation, transplant-ineligible) calls for a left ventricular assist device (LVAD). It improves survival and quality of life.
-- **2024:** Sacubitril/valsartan cuts cardiovascular death or HF admission 20% versus enalapril. It causes less creatinine rise, hyperkalemia, and cough, but more hypotension and angioedema.
-- **2024:** Hydralazine plus isosorbide dinitrate is the vasodilator alternative. Use it when angiotensin-converting enzyme (ACE) inhibitors or angiotensin receptor blockers (ARBs) are not tolerated.
-- **2024, 2022:** Thiamine (vitamin B1) deficiency causes high-output HF alongside anemia, hyperthyroidism, arteriovenous shunting, and morbid obesity. Malnutrition and diuretics deplete thiamine.
-- **2024:** Aging and hypertension impair left ventricular (LV) relaxation. Ventricular filling then relies on atrial contraction for up to 30% to 40% of end-diastolic volume.
-- **2024:** Cardiac resynchronization therapy (CRT) treats New York Heart Association (NYHA) class II–IV HFrEF. Indications require LV ejection fraction (LVEF) ≤35% and QRS ≥150 ms (best with LBBB).
-- **2024:** In HFpEF, empagliflozin lowers combined cardiovascular death or HF admission, driven by fewer hospitalizations. No drug trial cut all-cause mortality alone.
-- **2024:** Nonsteroidal anti-inflammatory drugs (NSAIDs) trigger HF via sodium retention and hypertension. They also raise gastrointestinal bleeding, lowered by proton-pump inhibitors.
-- **2023:** Volume-sensitive diastolic HF develops pulmonary congestion from intravenous fluids, treated with loop diuretics (furosemide).
-- **2023:** HFrEF beta-blocker benefit is drug-specific (carvedilol, bisoprolol, metoprolol succinate). Atenolol does not reduce hospitalizations.
-- **2023:** B-type natriuretic peptide (BNP) rises with kidney disease, age (especially women), and anemia, and falls with obesity.
-- **2023:** Influenza vaccination lowers mortality in older adults with HF.
-- **2023:** Medication and diet nonadherence is the top precipitant of HF exacerbations (up to two-thirds).
-- **2022:** In HFrEF with LVEF ≤35%, add spironolactone with potassium monitoring and limit excess fluids.
-- **2022:** Carpal tunnel syndrome in HFpEF with thickened ventricles flags transthyretin cardiac amyloidosis despite normal BNP.
-- **2022:** No HFpEF drug lowered all-cause mortality. Digoxin showed fewer admissions in text despite nonsignificant trial trends.
-- **2021:** Female sex favors better HF prognosis, whereas men and ischemic disease fare worse. Overall 5-year survival is <50%.
-- **2021:** Digoxin toxicity occurs even at therapeutic levels (0.5 to 0.9 ng/mL) in kidney impairment. Hold and lower the dose.
-- **2020:** An S4 gallop favors HFpEF on exam, whereas an S3 gallop favors HFrEF.
+- **2026, 2025, 2023:** Sodium-glucose cotransporter-2 (SGLT2) inhibitors cause genital/urinary infections, volume depletion, renal dysfunction, and rare ketoacidosis or amputation (not hypomagnesemia); mineralocorticoid receptor antagonists (MRAs) do not slow heart rate (HR); atenolol lacks heart failure (HF) hospitalization benefit.
+- **2025, 2020:** Refractory HF with reduced ejection fraction (HFrEF), narrow QRS, mild mitral regurgitation, and transplant ineligibility warrants a left ventricular assist device (LVAD) for survival and quality of life.
+- **2024:** Sacubitril/valsartan causes less creatinine and potassium rise than enalapril (more hypotension, angioedema); hydralazine plus nitrates replaces intolerant angiotensin-converting enzyme (ACE) inhibitors or angiotensin receptor blockers (ARBs); nonsteroidal anti-inflammatory drugs (NSAIDs) worsen HF (proton-pump inhibitors prevent ulcer bleeding).
+- **2024, 2022:** Thiamine deficiency causes high-output HF with anemia, hyperthyroidism, arteriovenous (AV) shunting, and obesity (helps diuretic users); carpal tunnel syndrome in HF with preserved ejection fraction (HFpEF) flags transthyretin (TTR) amyloidosis despite normal B-type natriuretic peptide (BNP).
+- **2023:** Influenza vaccine lowers mortality; BNP rises with renal failure, age (especially women), and anemia (falls with obesity); intravenous (IV) fluids trigger congestion in volume-sensitive HFpEF, treated with loop diuretics.
+- **2022, 2021, 2020:** Female sex favors survival (worse in men, ischemic disease); S4 gallop favors HFpEF (S3 in HFrEF); digoxin showed fewer HFpEF admissions in text without survival gain.
 
-### Must-know thresholds and rules
-
-Prioritize symptom relief, renal and potassium safety, and goal-concordant care across both phenotypes. Interpret natriuretic peptides by age and kidney function, and optimize medical therapy before devices.
-
-| Threshold / metric | Textbook rule | Guideline / secondary range |
+| Measure | Value | Page / Asked |
 |---|---|---|
-| Ejection fraction cutoff | <45% vs ≥45% | ACC/AHA: ≤40%, 41%–49%, ≥50% / ESC: <50% vs ≥50% |
-| BNP / NT-proBNP | >500 likely, <100 rules out | ESC acute rule-out <100 / <300, chronic ≥125 (<50 y), ≥250 (50–75 y), ≥500 (>75 y) |
-| Acute NT-proBNP rule-in | Adjust for CKD, obesity | ESC: >450 (<50 y), >900 (50–74 y), >1,800 (>74 y) pg/mL |
-| Sodium / fluids | ≤2–3 g/d, ≤2 L/d if sodium <130 | SODIUM-HF: <1,500 mg/d gave no 12-month gain |
-| Iron deficiency | Ferritin <100 or 100–299 + TSAT <20% | ESC 2026: TSAT <20%, intravenous iron if LVEF <50% |
-| Prognosis & amyloidosis | 5-yr <50% (<25% if ≥80 y hospitalized) | Wild-type TTR in 13% of HFpEF with wall >12 mm |
+| LVAD & transplant age | LVAD benefits selected 70s–early 80s; most centers exclude transplant >70–75 y | [p. 1189](?chapter=76#p1189), [p. 1190](?chapter=76#p1190) · 2025, 2020 |
+| Sacubitril/valsartan vs enalapril | −20% cardiovascular (CV) death/HF admission; start 24/26 mg 2×/d; ≥36-h ACE-inhibitor washout | [p. 1180](?chapter=76#p1180), [p. 1181](?chapter=76#p1181) · 2024 |
+| Atrial kick LV filling | Up to 30%–40% of left ventricular (LV) end-diastolic volume | [p. 1169](?chapter=76#p1169) · 2024 |
+| Cardiac resynchronization (CRT) | New York Heart Association (NYHA) II–IV HFrEF, LV ejection fraction (LVEF) ≤35%, QRS ≥150 ms (left bundle branch block 20%–30%) | [p. 1184](?chapter=76#p1184) · 2024 |
+| Empagliflozin in HFpEF | Hazard ratio 0.79 CV death/HF admission (LVEF >40%, admission-driven) | [p. 1188](?chapter=76#p1188) · 2024 |
+| HFpEF trial mortality | No drug trial significantly cut all-cause mortality alone | [p. 1186](?chapter=76#p1186) · 2024, 2022 |
+| Nonadherence precipitant | May cause up to two-thirds of exacerbations | [p. 1172](?chapter=76#p1172) · 2023 |
+| MRA criteria & doses | NYHA II–IV, LVEF ≤35% (≤40% post-infarction); spironolactone 12.5–50, eplerenone 25–50 mg/d; avoid creatinine ≥2.5 mg/dL, hyperkalemia; check 3–14 d | [p. 1181](?chapter=76#p1181) · 2022 |
+| Sodium & fluid limits | Avoid >2–3 g/d sodium, >2 L/d fluids (sodium <130 mEq/L) | [p. 1177](?chapter=76#p1177) · 2022 |
+| Digoxin target & dose | 0.5–0.9 ng/mL (may improve survival); 0.125 mg/d (lower in renal impairment); check 2–4 wk; toxic even at therapeutic levels | [p. 1182](?chapter=76#p1182), [p. 1183](?chapter=76#p1183) · 2021 |
+| 5-year HF survival | <50% overall; <25% if hospitalized ≥80 y | [p. 1190](?chapter=76#p1190) · 2021 |
+| Prevalence & admissions | Doubles per decade >40 y (>10% after 80 y); women >half of admissions >65 y | [p. 1166](?chapter=76#p1166) |
+| Restrictive Doppler | A-wave <50% of E-wave (advanced disease, not aging) | [p. 1169](?chapter=76#p1169) |
+| Etiology & drug triggers | Hypertension/coronary disease >70%; ~30%–50% take ≥1 offending drug | [p. 1170](?chapter=76#p1170), [p. 1173](?chapter=76#p1173) |
+| Wild-type TTR amyloid | Diagnosed >60 y; 13% of hospitalized HFpEF (LV wall >12 mm) | [p. 1171](?chapter=76#p1171) |
+| BNP diagnostic cutoffs | >500 pg/mL likely; <100 pg/mL unlikely (nonobese) | [p. 1174](?chapter=76#p1174) |
+| LVEF phenotype cutoff | Working cutoff <45% vs ≥45% (range <40%–50%) | [p. 1175](?chapter=76#p1175) |
+| Multidisciplinary care | −42% HF readmissions, −20% mortality (33 trials) | [p. 1176](?chapter=76#p1176) |
+| Exercise prescription | ≥3×/wk, 2–5→20–30 min (+1–2 min/wk); max HR 208 − 0.7 × age; defer ≤2 wk post-infarction | [p. 1178](?chapter=76#p1178) |
+| Beta blockers (HFrEF) | Carvedilol 3.125–6.25→25–50 mg 2×/d; metoprolol succinate 12.5–25→100–200, bisoprolol 1.25–2.5→10 mg/d; hold HR <50/min, systolic blood pressure (BP) <90–100 mm Hg, >1st° AV block | [p. 1179](?chapter=76#p1179) |
+| ACE inhibitors (HFrEF) | Captopril 6.25–12.5→50 mg 3×/d; enalapril 2.5–5→10–20 mg 2×/d; lisinopril 20–40, ramipril 10, fosinopril 40, trandolapril 4 mg/d, quinapril 40 mg 2×/d; stop creatinine +≥1 mg/dL, potassium >5.5 mEq/L (5%–10% cough) | [p. 1179](?chapter=76#p1179), [p. 1180](?chapter=76#p1180) |
+| ARBs (HFrEF) | Valsartan 20–40→160 mg 2×/d; candesartan 4–8→32, losartan 25–50→150 mg/d (−30% CV death/admission with candesartan); no ACE-inhibitor combo | [p. 1180](?chapter=76#p1180) |
 
-| Drug / class | Start → target daily dose | Safety limit / note |
-|---|---|---|
-| ACE inhibitors | Captopril 6.25–12.5→50 three times, enalapril 2.5–5→10–20 twice, lisinopril 20–40 once | Ramipril 10, fosinopril 40, trandolapril 4, quinapril 40 twice daily; stop if creatinine +≥1 or potassium >5.5 |
-| ARBs | Valsartan 20–40→160 twice, candesartan 4–8→32 once, losartan 25–50→150 once | Never combine with ACE inhibitor |
-| Beta blockers | Carvedilol 3.125→25–50 twice, metoprolol succinate 12.5→100–200, bisoprolol 1.25→10 | Hold if HR <50, SBP <90–100, >1st° AV block |
-| ARNI / MRA | Sacubitril/valsartan 24/26→97/103 twice / spironolactone 12.5–50, eplerenone 25–50 | ARNI ≥36-h ACE washout, Ministry of Health MRA: potassium ≤5.0, CrCl ≥30 |
-| Diuretics / metolazone | Furosemide 20–160 (max 400), bumetanide 0.5–5, torsemide 5–100 | Metolazone 2.5–10 mg: severe low potassium/sodium |
 
-
-<p class="section-sources">Sources: <a href="?chapter=76#p1166">Hazzard pp. 1166–1191</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/35363499/">AHA/ACC/HFSA 2022</a> · <a href="https://doi.org/10.1093/eurheartj/ehag100">ESC 2026</a> · <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_25_358806525.pdf#page=3">Israeli MoH eplerenone label</a></p>
+<p class="section-sources">Sources: <a href="?chapter=76#p1166">Hazzard pp. 1166–1191</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-538cb2dab0c6ea72540a81e9,mcq-777d91eb7840ca302219d066,mcq-78efef2ee60d19f031350bbc,mcq-65f1b2348078e99a77093d23,mcq-d6f42ab8d1be3a2ddc5790b8,mcq-3b316d09c1a5d91bc326475c,mcq-551b3101ea16a79edb40dc20,mcq-61c1dacfc6182349c975f40d,mcq-edd8a3bd4e1d30138e1e61de,mcq-38f357fdf35289d175b07a3e,mcq-6109da3d3d42107aafeb13c6,mcq-cb7d90148e8999fdf9097145,mcq-1464838102c98ff3a34184c7,mcq-d034cd9715f2f2dd845cca98,mcq-0081f896ab2a7645732697e6,mcq-e21515dd83a262fc0568e173,mcq-df621afa3901e0520fadaaf0,mcq-ad8f9b04acffdb6278c04c33,mcq-84d3d5742962924755e8f0b3,mcq-df5594e108f43358e8380f42,mcq-81577a261d274597c2f04b65,mcq-eb45fa8e6fd33a1b05b2b1d4,mcq-b2813530d13478a3f7078dae">Asked 23x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
@@ -651,25 +729,19 @@ Past-exam questions linked to this chapter (23): [2020 Q68](?chapter=bank&q=mcq-
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch47">Ham's chapter 47: Heart Failure in Older Adults</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Burden and stages</strong></p>
-<ul>
-<li>Differs from Hazzard p. 1175: Ham's uses the 2020 universal HFrEF cutoff of LVEF <strong>≤40%</strong>, whereas Hazzard defines HFrEF as below <strong>40% to 50%</strong>. <span class="hams-cite">(Ham's p. 510)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Examination and natriuretic peptides</strong></p>
-<ul>
-<li>Peptides fall as BMI rises; up to <strong>one-third</strong> of HFpEF outpatients have BNP below diagnostic cutoffs. <span class="hams-cite">(Ham's p. 513–519)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Comorbidities and precipitants</strong></p>
-<ul>
-<li>Differs from Hazzard p. 1186: Ham's targets BP <strong>&lt;130/80 mm Hg</strong> (avoid pushing below <strong>120/70</strong>) vs Hazzard's <strong>&lt;130/90</strong> in HFpEF; targets resting AF rate <strong>~80 bpm</strong> (DOAC over warfarin) and contraindicates TZDs in NYHA <strong>III–IV</strong>. <span class="hams-cite">(Ham's p. 514)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Diuretics and GDMT in HFrEF</strong></p>
-<ul>
-<li>Differs from Hazzard p. 1183: Ham's uses <strong>ivabradine</strong> for sinus rate <strong>&gt;70 bpm</strong> (Hazzard: <strong>≥70 bpm</strong>; benefit seen over age <strong>69</strong>); contraindicated with BP <strong>&lt;90/50</strong>, baseline rate <strong>&lt;60 bpm</strong>, severe liver disease, acute decompensation, or pacemaker dependence. <span class="hams-cite">(Ham's p. 517)</span></li>
-<li><strong>Vericiguat</strong> (class <strong>2b</strong>, 2022 guideline) is an add-on for worsening HFrEF on GDMT. <span class="hams-cite">(Ham's p. 517–518)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Lifestyle, devices and advanced HF</strong></p>
-<ul>
-<li>Differs from Hazzard p. 1184: Ham's requires LVEF <strong>≤35%</strong>, LBBB, NYHA <strong>II–IV</strong>, and QRS <strong>&gt;150 ms</strong> for CRT (Hazzard: <strong>≥150 ms</strong>); both CRT and ICD (NYHA <strong>II–III</strong>) require survival over <strong>1 year</strong>. <span class="hams-cite">(Ham's p. 518)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>HFrEF LVEF cutoff</td><td>LVEF below <strong>40% to 50%</strong> (p. 1175)</td><td>2020 universal cutoff: LVEF <strong>≤40%</strong> (Ham's p. 510)</td></tr>
+<tr><td>Natriuretic peptides and BMI</td><td>Not specified</td><td>Peptides fall as BMI rises; up to <strong>one-third</strong> of HFpEF outpatients have BNP below diagnostic cutoffs (Ham's p. 513–519)</td></tr>
+<tr><td>HFpEF BP, AF, and TZDs</td><td>BP <strong>&lt;130/90 mm Hg</strong> in HFpEF (p. 1186)</td><td>BP <strong>&lt;130/80 mm Hg</strong> in HFpEF (avoid below <strong>120/70</strong>); resting AF rate <strong>~80 bpm</strong> (DOAC over warfarin); TZDs contraindicated in NYHA <strong>III–IV</strong> (Ham's p. 514)</td></tr>
+<tr><td>Ivabradine criteria and contraindications</td><td><strong>Ivabradine</strong> for sinus rate <strong>≥70 bpm</strong>; benefit seen over age <strong>69</strong> (p. 1183)</td><td><strong>Ivabradine</strong> for sinus rate <strong>&gt;70 bpm</strong>; contraindicated if BP <strong>&lt;90/50</strong>, baseline rate <strong>&lt;60 bpm</strong>, severe liver disease, acute decompensation, or pacemaker dependence (Ham's p. 517)</td></tr>
+<tr><td>Vericiguat in worsening HFrEF</td><td>Not specified</td><td><strong>Vericiguat</strong> (class <strong>2b</strong>, 2022 guideline) add-on for worsening HFrEF on GDMT (Ham's p. 517–518)</td></tr>
+</tbody>
+</table>
+<p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Ivabradine screening and contraindications (From Ham's 8e, p. 517)</strong></p>
+<pre data-reader-metadata="hams-visual"><code class="language-flow">Sinus &gt;70 bpm -&gt; check ivabradine safety (Ham's 8e, p. 517)
+BP &lt;90/50, HR &lt;60, advanced liver disease, acute HF, or paced? (Ham's 8e, p. 517)
+yes: Avoid ivabradine (Ham's 8e, p. 517)
+no: Eligible; benefit seen &gt;69 y (Ham's 8e, p. 517)</code></pre>
 </div>

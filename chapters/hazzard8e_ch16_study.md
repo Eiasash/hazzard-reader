@@ -8,6 +8,8 @@ Caring for older adults in a nursing home (NH) is not hospital medicine delivere
 
 Many older adults who once lived in a nursing home (`NH`) now reside in assisted living or at home. Modern NHs therefore deliver both short-term post-acute care and long-term residential care. Traditional disease management rests on **eight** person-centered goals (<a href="?chapter=16#book-table-16-1">Table 16-1</a>):
 
+**Core clinical goal domains in nursing home care**
+
 | Goal domain | Clinical focus |
 |---|---|
 | Safety & environment | Provide a safe, supportive living environment |
@@ -39,6 +41,8 @@ In Israel, about **54,000** adults aged 65 years or older lived in institutions 
 
 Israel Ministry of Health (`MoH`) institutions held 21,492 supervised beds at the end of 2022. Of these, 78.5% were nursing beds and 21.5% were for cognitively frail residents. Israeli MoH Procedure 0.2.1 and related circulars classify adult placement into six functional categories:
 
+**Israeli nursing home resident categories and defining criteria**
+
 | Category (Hebrew term) | Core defining criteria | Placement & notes |
 |---|---|---|
 | **Frail** (תשוש) | Partial help needed in basic activities of daily living (`ADLs`), without nursing criteria | Ministry of Welfare framework; not an MoH nursing ward |
@@ -46,7 +50,7 @@ Israel Ministry of Health (`MoH`) institutions held 21,492 supervised beds at th
 | **Cognitively Frail** (תשוש נפש) | Ambulatory resident with severe decline in memory, orientation, and intellect needing full ADL help and 24-hour safety supervision | Dedicated cognitively frail ward |
 | **Complex Nursing** (סיעודי מורכב) | Permanently Nursing or Cognitively Frail, plus one of seven high medical or nursing burden conditions | Complex nursing ward; dialysis or ulcer alone without permanent dependence does not qualify |
 | **Chronic Ventilated** (*Munsham Chroni*) | Prolonged mechanical ventilation via tracheostomy after at least 1 month in a general hospital and at least 3 failed weaning attempts | Prolonged mechanical ventilation ward |
-| **Mentally Disabled** (*Neche Nefesh*) | Daily-living disability from chronic psychiatric illness (e.g., schizophrenia) with intact basic ADLs and instrumental ADL (`IADL`) or sheltered-work support | Mental-health community rehabilitation basket; not geriatric wards |
+| **Mentally Disabled** (*Neche Nefesh*) | Daily-living disability from chronic psychiatric illness (e.g. schizophrenia) with intact basic ADLs and instrumental ADL (`IADL`) or sheltered-work support | Mental-health community rehabilitation basket; not geriatric wards |
 
 <p class="section-sources">Sources: <a href="?chapter=16#p221">Hazzard pp. 221–224, 234</a>; <a href="https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf">Central Bureau of Statistics (CBS) 344/2026</a>; <a href="https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-102.pdf">State Comptroller 2026</a>; Myers-JDC-Brookdale Yearbook 2025 (ch. 4); <a href="?chapter=law#law-complex-nursing">Israel MoH Procedure 0.2.1 &amp; Circulars 26/2010, 4/2010</a>.</p>
 
@@ -71,6 +75,8 @@ Even with a clear diagnosis, intensive tests or tight targets carry high risks. 
 
 NH clinical problems span chronic illness, neuropsychiatric disease, geriatric syndromes, and iatrogenic harm (<a href="?chapter=16#book-table-16-3">Table 16-3</a>). Understanding these overlapping domains guides safer bedside care:
 
+**Common clinical problems across nursing home care domains**
+
 | Clinical domain | Representative NH problems |
 |---|---|
 | **Chronic medical illnesses** | `CHF`, osteoarthritis, diabetes mellitus, gastroesophageal reflux, constipation, diarrhea, respiratory/urinary/skin infections, conjunctivitis, chronic kidney disease (`CKD`), chronic obstructive pulmonary disease (`COPD`), asthma, malignancies |
@@ -86,6 +92,8 @@ A single fall shows why a diagnosis list cannot replace bedside interdisciplinar
 Most physicians visit NHs intermittently, often once or twice monthly across multiple facilities. Many sites also lack rapid laboratory, radiology, or pharmacy services. Safe care therefore depends on structured schedules, timely onsite evaluation, and early goal setting.
 
 On admission, the team helps the resident or surrogate define the overall care goal. Clinicians reconstruct the pre-illness trajectory and flag pending hospital tests or medication stop dates. They also screen for overlooked barriers such as hearing loss or foot pain. Each discipline contributes a distinct clinical perspective (<a href="?chapter=16#book-table-16-4">Table 16-4</a>):
+
+**Interdisciplinary nursing home assessment schedule by discipline**
 
 | Discipline | Assessment schedule | Core focus |
 |---|---|---|
@@ -127,6 +135,8 @@ Preventable harms drive many nursing home complications and transfers. Four core
 
 Strong leadership from a trained **medical director** sets clinical standards and models direct resident care. The director also leads quality and infection-control committees, conducts teaching rounds, and tracks quality metrics. NH-specific electronic health records (`EHRs`) using discrete data support team communication and quality tracking. Three structured tools prevent dangerous handoff gaps:
 
+**Essential nursing home documentation tools and purposes**
+
 | Documentation tool | Required elements & purpose |
 |---|---|
 | **Clinical face sheet** (<a href="?chapter=16#book-figure-16-2">Figure 16-2</a>) | Kept updated and **accompanies resident on transfer**; lists active problems, hospitalizations in last 12 months, major surgeries, allergies, functional and cognitive baseline, advance directives (`Do Not Hospitalize [DNH]`), surrogate contacts, and updating clinician |
@@ -136,6 +146,8 @@ Strong leadership from a trained **medical director** sets clinical standards an
 ### Screening, health maintenance, and infection prevention
 
 Preventive care must always be **individualized to prognosis and goals** (<a href="?chapter=16#book-table-16-6">Table 16-6</a>). Routine annual screening is inappropriate for short-stay patients. It is also inappropriate for long-stay residents with end-stage dementia whose time to benefit exceeds life expectancy:
+
+**Long-stay nursing home screening and monitoring schedule**
 
 | Screening or monitoring area | Recommended schedule | Clinical action or threshold |
 |---|---|---|
@@ -194,7 +206,7 @@ Recurring adverse events stem from flawed processes rather than individual carel
 
 Frontline teams routinely track falls, incontinence, ADRs, and skin breakdown. They inspect handoff failures such as delayed medication reconciliation. Administrators and clinical leaders provide dedicated support to verify harm reduction.
 
-<p class="section-sources">Sources: <a href="?chapter=16#p224">Hazzard pp. 224–225, 228–232</a>; <a href="?chapter=47#p715">Hazzard Ch 47, pp. 715–716</a>; Israel MoH Epidemiology Division Immunization Guide (May 2025, pp. 1, 7–8); <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11287483/">Patel et al., 2022</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=16#p224">Hazzard pp. 224–225, 228–232</a>; <a href="?chapter=47#p715">Hazzard Ch 47, pp. 715–716</a>; Israel MoH Epidemiology Division Immunization Guide (May 2025, pp. 1, 7–8); <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11287483/">Patel et al. 2022</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-911d970243b87dbe2fe1c675">Asked 1x · 2025</a></p>
 
 ## Post-acute care and the hospital interface
@@ -216,6 +228,8 @@ The **Interventions to Reduce Acute Care Transfers (`INTERACT`)** program provid
 
 <a href="?chapter=16#book-figure-16-3">Figure 16-3</a> details the INTERACT care path for **possible lower respiratory infection**. New or worsened cough, sputum, dyspnea, pleuritic pain, or abnormal lung sounds trigger immediate checks. Measure vital signs and oxygen saturation (`SpO2`), plus finger-stick glucose in residents with diabetes:
 
+**Vital sign triggers requiring immediate clinician notification**
+
 | Clinical domain | Immediate clinician notification trigger (any one met) |
 |---|---|
 | **Temperature** | Above 38.1 °C |
@@ -235,6 +249,8 @@ When managing on site, monitor vital signs **every 4 to 8 hours**. Provide oral,
 ### Israeli hospital-to-facility transfer criteria
 
 Circular 26/2010 governs functional status determination for adult general-hospital inpatients who cannot return home. It applies to ward and ED patients, but not community-dwelling patients:
+
+**Authorized clinicians by inpatient long-term care status**
 
 | Inpatient status | Authorized clinician |
 |---|---|
@@ -285,6 +301,8 @@ Hospitals notify the health maintenance organization (`HMO`) at least **2 workin
 
 Financing rules under Circulars 20/2009 and 8/2018 and Procedure 0.4.4 divide coverage by care setting. Rehabilitation, subacute, and prolonged ventilation carry no patient copayment, whereas Complex Nursing and MoH "Code" care require copayments:
 
+**Post-acute and nursing care payers and copayment rules**
+
 | Care setting | Primary payer & copayment rule |
 |---|---|
 | **Rehabilitation, Subacute, Prolonged Ventilation** | HMO under 2nd Schedule (no patient copayment) |
@@ -320,7 +338,7 @@ Under Procedure 0.4.4, the **HMO** finances five domains for nursing and cogniti
 
 Facility doctors act like primary-care physicians without extra pre-authorization beyond community rules. Disputes escalate via the HMO coordinating clinic to the MoH Geriatrics Division or District Geriatrician.
 
-<p class="section-sources">Sources: <a href="?chapter=16#p221">Hazzard pp. 221, 228–233</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/28672291/">Kane et al., 2017</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/19072244/">High et al., 2009</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3538836/">Stone et al., 2012</a>; <a href="?chapter=law#law-complex-nursing">Israel MoH Procedure 0.2.1 &amp; Circular 4/2010</a>; <a href="?chapter=laws&amp;lawCard=ima-2026-02#law-card-ima-2026-02">MoH Circulars 26/2010 &amp; 4/2009</a>; <a href="?chapter=laws&amp;lawCard=circular-20-2009#law-card-circular-20-2009">MoH Circulars 20/2009, 8/2018, Procedure 0.4.4 &amp; HMO Circular 2/2026</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=16#p221">Hazzard pp. 221, 228–233</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/28672291/">Kane et al. 2017</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/19072244/">High et al. 2009</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3538836/">Stone et al. 2012</a>; <a href="?chapter=law#law-complex-nursing">Israel MoH Procedure 0.2.1 &amp; Circular 4/2010</a>; <a href="?chapter=laws&amp;lawCard=ima-2026-02#law-card-ima-2026-02">MoH Circulars 26/2010 &amp; 4/2009</a>; <a href="?chapter=laws&amp;lawCard=circular-20-2009#law-card-circular-20-2009">MoH Circulars 20/2009, 8/2018, Procedure 0.4.4 &amp; HMO Circular 2/2026</a>.</p>
 
 ## Ethical issues and outbreak preparedness
 
@@ -608,21 +626,16 @@ Past-exam questions linked to this chapter (1): [June 2025 Q87](?chapter=bank&q=
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch13">Ham's chapter 13: Long-Term Care</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Delirium, depression and cognition</strong></p>
-<ul>
-<li>Antipsychotics do <strong>not</strong> reduce delirium duration or mortality versus placebo; reserve them for severe safety risks. Orientation, hydration, and evening relaxation help prevent delirium and falls. <span class="hams-cite">(Ham's p. 115)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Behavioral symptoms and pain</strong></p>
-<ul>
-<li>Nonpharmacologic interventions outperform drugs for dementia-related aggression and agitation; individualized music via headphones and structured touch are effective. <span class="hams-cite">(Ham's p. 116)</span></li>
-<li>People with dementia feel pain equally but report it less; <strong>empiric pain treatment</strong> reduces neuropsychiatric symptoms. <span class="hams-cite">(Ham's p. 117)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Infections</strong></p>
-<ul>
-<li>Use <strong>hypodermoclysis</strong> (subcutaneous infusion) for mild-to-moderate dehydration: it is comfortable, effective with poor veins, and requires less nursing time. <span class="hams-cite">(Ham's p. 116)</span></li>
-<li>Pyuria appears in <strong>90%</strong> of asymptomatic bacteriuria and <strong>34%</strong> without bacteriuria; treating asymptomatic bacteriuria drives antimicrobial resistance without lowering morbidity. <span class="hams-cite">(Ham's p. 116)</span></li>
-<li>For <strong>norovirus</strong> gastroenteritis outbreaks, wash hands with <strong>soap and water</strong>, isolate cases, disinfect fomites, and exclude sick staff for <strong>at least 48 hours</strong> post-recovery. <span class="hams-cite">(Ham's p. 117)</span></li>
-<li>Test for <em>Clostridioides difficile</em> only with <strong>3 or more unformed stools within 24 hours</strong> without another cause (colonization reaches <strong>51%</strong>); clean with bleach. <span class="hams-cite">(Ham's p. 117)</span></li>
-<li>Poor oral hygiene drives up to half of nursing-home pneumonia; controlling plaque and gingivitis reduces pneumonia rates. <span class="hams-cite">(Ham's p. 117)</span></li>
-</ul>
+<table class="hams-compare-table">
+<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
+<tbody>
+<tr><td>Delirium prevention and antipsychotics</td><td>Not specified</td><td>Antipsychotics do <strong>not</strong> reduce delirium duration or mortality vs placebo; reserve for severe safety risks. Orientation, hydration, and evening relaxation help prevent delirium and falls (Ham's p. 115).</td></tr>
+<tr><td>Dementia agitation and aggression</td><td>Not specified</td><td>Nonpharmacologic interventions outperform drugs for dementia-related aggression and agitation; individualized music via headphones and structured touch are effective (Ham's p. 116).</td></tr>
+<tr><td>Pain assessment in dementia</td><td>Not specified</td><td>People with dementia feel pain equally but report it less; <strong>empiric pain treatment</strong> reduces neuropsychiatric symptoms (Ham's p. 117).</td></tr>
+<tr><td>Hypodermoclysis for dehydration</td><td>Not specified</td><td>Use <strong>hypodermoclysis</strong> (subcutaneous infusion) for mild-to-moderate dehydration; comfortable, effective with poor veins, and requires less nursing time (Ham's p. 116).</td></tr>
+<tr><td>Pyuria and asymptomatic bacteriuria</td><td>Not specified</td><td>Pyuria appears in <strong>90%</strong> of asymptomatic bacteriuria and <strong>34%</strong> without bacteriuria; treatment drives antimicrobial resistance without lowering morbidity (Ham's p. 116).</td></tr>
+<tr><td>Norovirus outbreak control</td><td>Not specified</td><td>For <strong>norovirus</strong> gastroenteritis outbreaks, wash hands with <strong>soap and water</strong>, isolate cases, disinfect fomites, and exclude sick staff <strong>at least 48 hours</strong> post-recovery (Ham's p. 117).</td></tr>
+<tr><td>Clostridioides difficile testing</td><td>Not specified</td><td>Test for <em>Clostridioides difficile</em> only with <strong>3 or more unformed stools within 24 hours</strong> without another cause (colonization reaches <strong>51%</strong>); clean with bleach (Ham's p. 117).</td></tr>
+</tbody>
+</table>
 </div>
