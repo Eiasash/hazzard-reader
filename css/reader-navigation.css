@@ -48,11 +48,7 @@ body #chapterHeader.study-header nav.chapter-switch:not([hidden]) {
 .chapter-switch .ic {width:1em;height:1em}
 body #chapterHeader #chapterHeaderTitle {display:block;line-height:var(--header-row)}
 #reader #copy .reading-sources>summary .ic,#reader #copy details>summary>.ic,.settings-label>.ic {width:1em;height:1em;margin-inline-end:.3em;vertical-align:-.12em;color:var(--accent)}
-#reader #copy[data-summary-mode=quick] #study-key-numbers h3:has(+ul:not(:has(>li))) {display:none}
-body #reader #copy[data-summary-mode=full] :is(p,li) .reading-source-former:not(.reading-tested-former) {
-  display:inline!important;color:var(--muted);font-size:.85em;vertical-align:baseline;
-}
-#reader #copy .exam-evidence>.exam-count-toggle {border:0;background:none;color:var(--muted);font-size:var(--type-small);padding-inline:2px}
+#reader #copy #study-key-numbers h3:has(+ul:not(:has(>li))) {display:none}
 @media(max-width:380px){body #chapterHeader.study-header nav.chapter-switch:not([hidden]){gap:0}.chapter-switch .ic{width:.85em}}
 #reader #copy:is([data-reading-arranged],[data-reading-book],[data-chapter-id=articles])>h1,
 #reader #copy .study-flashcards,#reader #copy .reading-switch,#readerSectionStrip,
@@ -62,8 +58,6 @@ body #reader #copy[data-summary-mode=full] :is(p,li) .reading-source-former:not(
 :is(#reader,#panel) details.reading-sources>summary,.flash-mode>summary {
   display:list-item; width:fit-content; cursor:pointer; color:var(--accent); padding-block:.3em;
 }
-#reader #copy .reading-asked {background:none; color:var(--muted); font-weight:500; padding:0}
-#copy .exam-years {color:var(--muted);font-size:.82em}
 body #readerViewport>.reading-scroll-tools.is-visible:not([hidden]) {
   position:fixed; inset:auto max(2px,var(--companion-width,0px)) calc(var(--tabs-height) + 12px) auto;
   width:auto; margin:0; padding:0; border:0; flex-direction:column; background:transparent;
@@ -129,8 +123,7 @@ body #reader #copy table :is(td,th),body #tableViewer table :is(td,th) {
   body #reader #copy table.phone-records td::before {content:attr(data-field) " · ";color:var(--muted);font-weight:600}
   body #reader #copy table.phone-records td:first-child {font-weight:650}
   body #reader #copy table.phone-records td:first-child::before,
-  body #reader #copy table.phone-records td:is([data-field="Value"],[data-field="Page / Asked"])::before {content:none}
-  body #reader #copy table.phone-records td[data-field="Page / Asked"] {color:var(--muted);font-size:var(--type-small)}
+  body #reader #copy table.phone-records td[data-field="Value"]::before {content:none}
 }
 body #mcqViewport .mcq-page .mcq-option-row {
   display:grid;grid-template-columns:minmax(0,1fr) 38px;gap:0;align-items:stretch;
@@ -161,18 +154,8 @@ body #mcqViewport .mcq-option-explanation :is(h3,h4,strong) {text-indent:0}
 .session-question-list button small,.sitting-row small,.test-pool-row small {margin-inline-start:auto;color:var(--muted)}
 .session-question-list button[aria-current],.test-pool-row:hover,.sitting-row:hover{background:var(--accent-soft)}
 .sitting-row .ic,.test-pool-row .ic {color:var(--accent)}
-body #panel[open] [data-pane=practice] a.practice-due {
-  min-height:clamp(48px,8dvh,76px)!important;min-block-size:clamp(48px,8dvh,76px)!important;
-  margin-block:0 clamp(7px,1.7dvh,18px)
-}
 @media(max-width:899px) {
-  body #panel[open][data-primary=true][data-current-pane=practice]>[data-pane=practice]:not([hidden]) {
-    display:grid!important;align-content:space-evenly;grid-template-columns:minmax(0,1fr);
-  }
-  body #panel[open][data-primary=true][data-current-pane=practice]>[data-pane=practice]:has(.practice-history-card:not([hidden])) {
-    align-content:space-between;gap:8px;
-  }
-  body #panel[open][data-current-pane=practice] [data-pane=practice] a.practice-due {margin:0}
+  #panel .practice-history-card:not([hidden]) {width:100%;box-sizing:border-box;margin-block:0 6px}
 }
 #panel .practice-history-card:not([hidden]){
   display:block;min-width:0;padding:12px 14px;border:1px solid var(--rule);border-radius:10px;
@@ -195,6 +178,10 @@ body #reader #copy .reading-sources>summary {font-weight:600!important}
 body #reader:has(#unplacedInlineNotice:not([hidden])) #unplacedInlineNotice {margin:0;color:var(--muted)}
 body #reader #copy .study-current-practice:not([open]) {margin-block:.3em}
 @media(min-width:900px){
+  body #panel[open] [data-pane=practice] a.practice-due {
+    min-height:clamp(48px,8dvh,76px)!important;min-block-size:clamp(48px,8dvh,76px)!important;
+    margin-block:0 clamp(7px,1.7dvh,18px)
+  }
   #readerViewport #readerScroll>#reader.page,#readerViewport #mcqViewport>.mcq-page,
   #readerViewport #statsViewport>.mcq-page,body.flashcards-open [data-pane=flashcards] {
     width:min(100%,max(62.5vw,800px))!important;max-width:none!important;max-inline-size:none!important;margin-inline:auto;

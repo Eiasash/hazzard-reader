@@ -831,7 +831,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <button class="quiet panel-back" data-panel="tools" id="panelBack" hidden aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">Back to settings</button>
 <p id="highlightStorageStatus" class="meta" role="status" hidden></p>
 <section data-pane="tools" data-title="Settings">
-  <small id="settingsVersion">Version v578</small>
+  <small id="settingsVersion">Version v579</small>
   <div class="settings-controls">
     <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-label="Small" title="Small" aria-pressed="true">A</button><button data-size="medium" aria-label="Medium" title="Medium" aria-pressed="false">A</button><button data-size="large" aria-label="Large" title="Large" aria-pressed="false">A</button></div>
     <span class="settings-label" id="fontLabel">Font</span><div id="fontChoices" role="group" aria-labelledby="fontLabel"><button type="button" data-font="noto" aria-pressed="true">Noto Sans</button><button type="button" data-font="inter" aria-pressed="false">Inter</button></div>
@@ -4722,7 +4722,7 @@ zStage.addEventListener('pointerup',e=>{const info=zPtr.get(e.pointerId);zPtr.de
 zStage.addEventListener('pointercancel',e=>{zPtr.delete(e.pointerId);zPrev=null});
 zStage.addEventListener('dblclick',e=>{if(e.target===zStage||e.sourceCapabilities?.firesTouchEvents)return;if(zs.scale>zs.base*1.05)zFit();else zAbout(e.clientX,e.clientY,2.5);});
 zStage.addEventListener('wheel',e=>{e.preventDefault();zAbout(e.clientX,e.clientY,e.deltaY<0?1.2:1/1.2)},{passive:false});
-readerScroll.addEventListener('click',e=>{const im=e.target.closest('img,svg');if(!im||!copy.contains(im)||im.closest('button,a,.provenance-ref'))return;const fig=im.closest('svg')||im;e.preventDefault();e.stopPropagation();openZoom(fig)},true);
+readerScroll.addEventListener('click',e=>{const im=e.target.closest('img,svg');if(!im||!copy.contains(im)||im.closest('button,a,summary,.provenance-ref'))return;const fig=im.closest('svg')||im;e.preventDefault();e.stopPropagation();openZoom(fig)},true);
 let tableDialog,tableScale=1,tableFit=1;
 const tableWidths=new ResizeObserver(entries=>{
   for(const {target} of entries){
@@ -6424,16 +6424,12 @@ for(const marker of copy.querySelectorAll('a.pg,.exam-page-badge')){
   if(!HazzardChapterContent.isProseNode(marker))continue;
   const block=marker.closest('p,li,td,th,figcaption,h1,h2,h3,h4,h5,h6');
   if(!block)continue;
-  let chip=marker;
-  if(marker.matches('.exam-page-badge')){
-    // Old ranges count the printed exam flag at its original character offset.
-    // Keep that source in place but display only the plain, unmarked chip at the end.
-    marker.hidden=true;
-    if(block.querySelector('a.pg-integrated[data-exam-annotation]'))continue;
-    chip=document.createElement('span');chip.className=marker.className;
-    chip.dataset.readerMetadata='exam';chip.textContent=marker.textContent;
-  }
-  block.insertBefore(chip,block.querySelector(':scope > .exam-links'));
+   if(marker.matches('.exam-page-badge')){
+     // Old ranges count the printed exam flag at its original character offset.
+     marker.hidden=true;
+     continue;
+   }
+   block.insertBefore(marker,block.querySelector(':scope > .exam-links'));
 }
 HazzardChapterContent.placeOpeningPage(copy,cid);
 const figureId=node=>node?.textContent.trim().match(/^(?:Hazzard 8e,?\s*)?(fig(?:ure)?\.?|table)\s+(\d+)[–-](\d+[a-z]?)(?![\w-])/i)?.slice(1).map((part,i)=>i===0?(/^fig/i.test(part)?'figure':'table'):part.toLowerCase()).join('-');
@@ -6569,12 +6565,13 @@ for(const block of copy.querySelectorAll('li,p,td,th,dd')){
   const href=parts[0].getAttribute('href');
   if(parts.every(a=>a.getAttribute('href')===href)&&parts.map(a=>a.textContent).join('').replace(/\s+/g,'')===block.textContent.replace(/\s+/g,''))for(const a of parts){a.dataset.standaloneLink='';a.dataset.splitLink='';}
 }
-HazzardChapterContent.wrapInlineCitations(copy,{studySources:/^(?:\d+s|laws)$/.test(cid)});
-HazzardReading.arrange(copy,cid,part=>{
+ HazzardChapterContent.wrapInlineCitations(copy,{studySources:/^(?:\d+s|laws|articles)$/.test(cid)});
+ HazzardReading.arrange(copy,cid,part=>{
   const unit=unitMap.get(part.dataset.unit);
   if(unit&&!unit.parts.includes(part))unit.parts.push(part);
-});
-if(cid==='articles'||cid==='laws')for(const lesson of copy.querySelectorAll('.law-lesson'))HazzardReading.sourceSections(lesson);
+ });
+ if(cid==='articles')HazzardReading.sourceSections(copy);
+ if(cid==='articles'||cid==='laws')for(const lesson of copy.querySelectorAll('.law-lesson'))HazzardReading.sourceSections(lesson);
 if(/^\d+$/.test(cid))HazzardReading.prepareBook(copy,cid);
 // Some saved text only has its final whitespace once page markers and source notes move.
 // Paint a late match only if the full original quote is unique in this chapter.

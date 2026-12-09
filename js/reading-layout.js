@@ -21,23 +21,31 @@ window.HazzardReading = (() => {
   }
   function questionIds(node){
     const map=new Map();
-    for(const a of node.querySelectorAll('a[href*="q="]')){
+    for(const a of node.querySelectorAll('a[href*="chapter=bank"]')){
       if(!HazzardChapterContent.isProseNode(a))continue;
-      const url=new URL(a.href),id=url.searchParams.get('q');
-      if(!/^mcq-[\da-f]{24}$/.test(id||''))continue;
-      const year=(a.getAttribute('aria-label')||a.textContent).match(/\b20\d{2}\b/)||
-        a.parentElement?.textContent.match(/\b20\d{2}\b/);
-      map.set(id,year?.[0]||'');
+      const params=new URL(a.href).searchParams,id=params.get('q');
+      const ids=id?[id]:(params.get('session')||'').split(',');
+      for(const key of ids)if(/^mcq-[\da-f]{24}$/.test(key))map.set(key,'');
     }
     return map;
   }
-  function asked(map,he){
-    const years=[...new Set(map.values())].filter(Boolean).sort().reverse();
-    const label='Asked · '+(years.length?years.join(', '):map.size+' exam question'+(map.size===1?'':'s'));
-    const ids=[...map.keys()];
-    const url=window.HazzardMCQ?.sessionURL?window.HazzardMCQ.sessionURL(ids):'?chapter=bank&session='+encodeURIComponent(ids.join(','));
-    const a=makeLink(label,url,'reading-asked');a.dir=he?'rtl':'ltr';
-    a.setAttribute('aria-label',he?'תרגול '+map.size+' שאלות מבחינה':('Practise '+map.size+' past-exam question'+(map.size===1?'':'s')));
+  let pastSittings;
+  function sittings(){
+    return pastSittings||=(HazzardStudyHome.catalog().then(rows=>new Map(rows.filter(q=>q.kind==='past').map(q=>[q.id,q.t])))
+      .catch(error=>{pastSittings=null;throw error;}));
+  }
+  function asked(map,years){
+    const ids=[...map.keys()],href=items=>HazzardMCQ.sessionURL(items);
+    const a=makeLink(years?'Asked':'Exam questions',href(ids),'reading-asked');a.dir='ltr';a.lang='en';
+    sittings().then(byId=>{
+      const matched=ids.filter(id=>byId.has(id)&&(!years?.size||years.has(byId.get(id).slice(0,4))));
+      const exams=new Set(matched.map(id=>byId.get(id))).size;
+      if(!exams)return;
+      const label=HazzardEvidence.askedLabel(exams);
+      a.href=href(matched);
+      if(!years)a.textContent=label;
+      else a.setAttribute('aria-label',label+' · questions from this section');
+    }).catch(()=>{});
     return a;
   }
   let nextSourcePopup=0;
@@ -57,7 +65,7 @@ window.HazzardReading = (() => {
           else if(prev?.href!==page.href)runs.push([page]);
         }
         const book=meta('span','reading-book-pages');
-        book.append(he?'הזארד עמ׳ ':'Hazzard p. ');
+        book.append(he?'הזארד עמ׳ ':(pages.length===1?'Hazzard p. ':'Hazzard pp. '));
         runs.forEach((run,i)=>{
           if(i)book.append(', ');
           const first=run[0],last=run.at(-1);
@@ -93,35 +101,58 @@ window.HazzardReading = (() => {
           if(hasBook){label=label.slice(edition[0].length).trim();if(!label)continue;}
           hasBook=true;
         }
-        if(v.href)groups.push(makeLink(label,v.href,'source-item'));
-        else{
-          const detail=disclosure(label,'reading-source-detail');
-          detail.append(meta('p','reading-source-excerpt',v.context||v.text));groups.push(detail);
-        }
+        groups.push(v.href?makeLink(label,v.href,'source-item'):meta('span','source-item',label));
       }
-      groups.forEach((g,i)=>{if(i)line.append(' · ');line.append(g);});
-      footer.append(line);
+      if(groups.length){
+        groups.forEach((g,i)=>{if(i)line.append(' · ');line.append(g);});
+        footer.append(line);
+      }
     }
-    if(exam.size)footer.append(asked(exam,he));
+    if(exam.size)footer.prepend(asked(exam));
     return footer;
   }
   const sourcesSelect='.inline-cite-group,.study-source-cite,.hams-cite,cite.study-locator,a.cite-line,a.pg-cite,a[href^="http"]';
+  function addSource(sources,text,href){
+    text=clean(text).replace(/^(?:(?:Sources?|References?)\s*:\s*|From\s+(?=Ham['’]s))/i,'')
+      .replace(/^[\s,;·:()[\].]+|[\s,;·:()[\].]+$/g,'');
+    if(!/[\p{L}\p{N}]/u.test(text))return;
+    const match=href?.match(/[?&]chapter=(\d+)#p(\d+)$/);
+    if(match){
+      const locator=text.match(/\bpp?\.?\s*(\d+(?:\s*[–—−-]\s*\d+)?(?:\s*,\s*\d+(?:\s*[–—−-]\s*\d+)?)*)/i)?.[1]||text;
+      const [first,...rest]=[...locator.matchAll(/(\d+)(?:\s*[–—−-]\s*(\d+))?/g)].map(m=>[Number(m[1]),Number(m[2]||m[1])]);
+      const page=Number(match[2]),chapter=match[1];
+      const ranges=first?.[0]===page?[first,...rest]:[];
+      sources.set(href,{text,href,chapter,page});
+      for(const [start,stop] of ranges){
+        if(stop<start||stop-start>50)continue;
+        for(let n=start;n<=stop;n++){
+          const link='?chapter='+chapter+'#p'+n;
+          sources.set(link,{text,href:link,chapter,page:n});
+        }
+      }
+      return;
+    }
+    const key=href?new URL(href,location.href).href:text.toLowerCase().replace(/[–—−]/g,'-').replace(/['’]/g,"'");
+    if(!sources.has(key))sources.set(key,{text,href});
+  }
+  function collectSourceLine(line,sources){
+    const remaining=line.cloneNode(true),links=[...remaining.querySelectorAll('a[href]:not(.study-abbr)')];
+    for(const a of links){
+      addSource(sources,sourceLabel(a),a.getAttribute('href'));
+      a.replaceWith(' · ');
+    }
+    for(const text of remaining.textContent.split(/\s*[;·]\s*|,\s*(?=[);])/))
+      if(!/^(?:(?:Sources?|References?)\s*:)?[\s(),.]*$/i.test(text))addSource(sources,text);
+  }
   // Extract or rewrite a prose range only when it contains no graphic, formula or source block.
   function proseOnly(el){
     return HazzardChapterContent.isProseNode(el)&&[...el.querySelectorAll('*')].every(HazzardChapterContent.isProseNode);
   }
   function collectSources(node,sources){
-    const put=(text,href)=>{
-      if(!text)return;
-      const match=href?.match(/[?&]chapter=(\d+)#p(\d+)$/);
-      if(match){sources.set(href,{text,href,chapter:match[1],page:Number(match[2])});return;}
-      const key=href||text;
-      if(!sources.has(key))sources.set(key,{text,href,context:clean(node.closest('p,li')?.textContent||node.textContent)});
-    };
-    const selected=new Set(node.matches(sourcesSelect)?[node,...node.querySelectorAll(sourcesSelect)]:node.querySelectorAll(sourcesSelect));
+    const put=(text,href)=>addSource(sources,text,href);
+    const selected=node.matches(sourcesSelect)?[node,...node.querySelectorAll(sourcesSelect)]:node.querySelectorAll(sourcesSelect);
     for(const cite of selected){
-      // A table citation belongs to its row, including when that table is opened full-screen.
-      if(!proseOnly(cite)||cite.closest('td,th,.section-sources,.reading-section-footer,.reading-source-former,.study-abbr,nav,.law-source-index,.study-question-row,[data-reader-metadata="abbr-expansion"]'))continue;
+      if(!proseOnly(cite)||cite.closest('.section-sources,.reading-section-footer,.reading-source-former,.study-abbr,nav,.law-source-index,.study-question-row,[data-reader-metadata="abbr-expansion"]'))continue;
       if(cite.closest('details')!==node.closest('details')&&node.tagName!=='DETAILS')continue;
       if(cite.querySelector('img')||cite.matches('a')&&cite.closest('summary'))continue;
       const links=cite.matches('a[href]')?[cite]:[...cite.querySelectorAll('a[href]:not(.study-abbr)')];
@@ -141,15 +172,12 @@ window.HazzardReading = (() => {
           if(tail&&/[\p{L}]{3,}/u.test(tail)&&!/^(?:and|or|see)$/i.test(tail))put(tail,null);
         }
       }else put(sourceLabel(cite),null);
-      // The printed page travels with the figure into its full-screen caption.
-      if(cite.matches('a.pg-cite')&&cite.closest('figcaption'))continue;
       if(cite.matches('.study-source-cite')&&!/^\s*[([]/.test(cite.textContent)){
         const following=cite.nextSibling?.textContent||'';
         if(/^\s*(?:recommend|describ|report|lists?\b|state|suggest|found|advise)/i.test(following))
           cite.after(meta('span','reading-attribution',/^Harrison|^Hazzard|^Ham[’']/i.test(cite.textContent)?'The textbook':'The authors'));
       }
       cite.classList.add('reading-source-former');
-
     }
   }
   // Remove only the typography belonging to relocated citations. A snapshot of the
@@ -280,49 +308,116 @@ window.HazzardReading = (() => {
       }
     }
   }
-  const tested=/^(?:(?:Hazzard|Harrison|Source|מקור)[^.!?]*[.:]\s*)?(?:Tested\s*:|Asked\s*:|נשאל(?:ו)?\s*:)/i;
-  function sectionFooter(nodes){
-    const sources=new Map(),exams=new Map();
-    let last;
-    for(const node of nodes){
-      if(!node.parentNode||!HazzardChapterContent.isProseNode(node)||node.matches('[hidden],.reading-section-footer,.reading-past-list,.reading-source-former'))continue;
-      if(node.matches('h2,h3,h4,header,nav,details,.study-flashcards,[data-reader-metadata]'))continue;
-      last=node;
-      for(const block of [node,...node.querySelectorAll('li,p')]){
-        const text=clean(block.textContent);
-        if(block.matches('li,p')&&(tested.test(text)||/^(?:Hazzard|Harrison|Sources?|מקור)\b.{0,250}?\bTested:/iu.test(text))&&proseOnly(block)&&questionIds(block).size){
-          for(const [id,y] of questionIds(block))exams.set(id,y);
-          block.classList.add('reading-tested-former');
+  const sourceLine=/^(?:Sources?|References?)\s*:/i;
+  const tested=/^(?:Tested|Asked|נשאל(?:ו)?)\s*:/i;
+  const yearRange=/^(?:20\d{2})(?:\s*[,–—-]\s*20\d{2})*$/;
+  function tableSources(node,sources,exams){
+    for(const table of [node,...node.querySelectorAll('table')]){
+      if(!table.matches('table'))continue;
+      const column=[...table.tHead?.rows[0]?.cells||[]].find(th=>/^Pages?\s*\/\s*Asked$/i.test(clean(th.textContent)));
+      if(!column)continue;
+      column.classList.add('reading-source-former');
+      const index=column.cellIndex;
+      for(const row of [...table.tBodies].flatMap(body=>[...body.rows])){
+        const cell=row.cells[index];
+        if(!cell)continue;
+        const linked=questionIds(cell),years=new Set();
+        const [refs,when='']=clean(cell.textContent).split(/\s*·\s*(?=(?:20\d{2}|Asked\b))/i);
+        if(!linked.size&&yearRange.test(when))for(const m of when.matchAll(/20\d{2}/g))years.add(m[0]);
+        const refsLinks=cell.querySelectorAll('a[href]:not([href*="chapter=bank"])');
+        for(const a of refsLinks)addSource(sources,sourceLabel(a),a.getAttribute('href'));
+        if(!refsLinks.length&&/[\p{L}\p{N}]/u.test(refs)&&!yearRange.test(refs)&&!/^(?:not asked|asked\b|none|no)/i.test(refs))addSource(sources,refs);
+        cell.classList.add('reading-source-former');
+        const value=row.cells[index-1];
+        if(value&&(linked.size||years.size&&exams.size)){
+          const mark=asked(linked.size?linked:exams,years);
+          mark.classList.add('reading-row-asked');
+          value.append(' ',mark);
         }
       }
+    }
+  }
+  function sectionFooter(nodes,container){
+    const sources=new Map(),exams=new Map(),folds=[];
+    for(const node of nodes){
+      for(const block of [node,...node.querySelectorAll('li,p')]){
+        if(!proseOnly(block)||block.closest('.law-sources,.clinical-sources,.reading-sources'))continue;
+        const text=clean(block.textContent);
+        if(block.matches('p,li')){
+          if(block.classList.contains('section-sources')||sourceLine.test(text)){
+            collectSourceLine(block,sources);block.classList.add('reading-source-former');continue;
+          }
+          const parts=block.querySelectorAll('a.exam-chip');
+          const badgeOnly=parts.length&&clean([...parts].map(a=>a.textContent).join(' '))===text;
+          if(tested.test(text)||badgeOnly||block.matches('.memory-aid-source')){
+            const ids=questionIds(block);
+            if(ids.size){
+              for(const entry of ids)exams.set(...entry);
+              block.classList.add('reading-tested-former');continue;
+            }
+          }
+          if(block.matches('.memory-aid-source')){
+            collectSourceLine(block,sources);block.classList.add('reading-source-former');
+          }
+        }
+      }
+      for(const badge of [node,...node.querySelectorAll('.exam-evidence')]){
+        const ids=HazzardEvidence.badgeEntries(badge);
+        if(!ids?.length||container.matches('.law-lesson'))continue;
+        for(const [id] of ids)exams.set(id,'');
+        badge.classList.add('reading-tested-former');
+      }
+    }
+    for(const node of nodes){
+      if(node.matches('.reading-source-former,.reading-tested-former'))continue;
+      if(node.matches('.law-sources,.clinical-sources')){folds.push(node);continue;}
+      for(const fold of node.querySelectorAll('.clinical-sources'))folds.push(fold);
+      tableSources(node,sources,exams);
       collectSources(node,sources);
+      for(const code of node.querySelectorAll('code:is(.language-flow,.language-chart)')){
+        HazzardChapterContent.withoutCitationAsides(code.textContent,text=>addSource(sources,text));
+        if(code.matches('.language-chart'))for(const line of code.textContent.split('\n')){
+          const cells=line.split('|');
+          if(cells.length===3)addSource(sources,cells[2]);
+        }
+      }
       if(node.querySelector('.reading-source-former'))cleanSourceGaps(node);
     }
-    if(last&&(sources.size||exams.size)){
-      const authored=nodes.find(n=>n.matches('.section-sources'));
-      if(authored)for(const a of authored.querySelectorAll('a[href]'))sources.delete(a.getAttribute('href'));
-      if(authored&&!sources.size){
-        const fold=disclosure('Sources','reading-sources');authored.before(fold);fold.append(authored);
+    for(const fold of folds){
+      for(const a of fold.querySelectorAll('a[href]')){
+        sources.delete(new URL(a.href).href);
       }
-      if(!sources.size&&!exams.size)return;
-      const f=sourceFooter(sources,exams,rtl(last));last.after(f);
-      const line=f.querySelector('.reading-sources');
-      if(authored&&line){
-        line.append(authored);authored.classList.add('reading-source-authored');
-      }
-      if(nodes.every(n=>n.hasAttribute('data-reading-full-only')))f.dataset.readingFullOnly='1';
     }
+    const last=nodes.at(-1);
+    if(!last||!(sources.size||exams.size||folds.length))return;
+    const footer=sourceFooter(sources,exams,rtl(last));
+    const generated=footer.querySelector('.reading-sources'),first=folds.shift();
+    last.after(footer);
+    if(first){
+      first.open=false;
+      for(const fold of folds){first.append(...[...fold.children].filter(el=>!el.matches('summary')));fold.hidden=true;}
+      if(generated){first.append(...[...generated.childNodes].slice(1));generated.replaceWith(first);}else footer.append(first);
+    }
+    if(!footer.childElementCount){footer.remove();return;}
+    if(nodes.every(n=>n.hasAttribute('data-reading-full-only')))footer.dataset.readingFullOnly='1';
+    if(nodes.every(n=>n.hasAttribute('data-reading-quick-only')))footer.dataset.readingQuickOnly='1';
   }
   function sourceSections(container){
     if(!HazzardChapterContent.isProseNode(container)||container.dataset.readingSources)return;
     container.dataset.readingSources='1';
     let nodes=[];
-    const flush=()=>{if(nodes.length)sectionFooter(nodes);nodes=[];};
+    const flush=()=>{if(nodes.length)sectionFooter(nodes,container);nodes=[];};
     for(const node of [...container.children]){
-      if(!HazzardChapterContent.isProseNode(node))continue;
-      if(node.matches('h1,h2,h3,h4,.hams-notes>p[data-grouped-units]:has(>strong:only-child)')){flush();continue;}
-      if(node.matches('details,[data-reader-metadata],nav,.reading-section-footer'))continue;
-      if(node.matches('div,section')&&node.querySelector(':scope>h2,:scope>h3,:scope>h4')){
+      if(!node.matches('pre:has(>code:is(.language-flow,.language-chart))')&&!HazzardChapterContent.isProseNode(node))continue;
+      if(node.matches('.law-lessons')){flush();continue;}
+      if(node.matches('h1,h2,h3,h4')&&(!nodes.length||node.matches('h1,h2')||container.matches('.hams-notes'))){flush();nodes.push(node);continue;}
+      if(node.matches('summary,[hidden],nav,.reading-section-footer,.reading-past-list'))continue;
+      if(node.matches('details')&&!node.matches('.clinical-sources,.law-sources')){
+        if(node.matches('.study-self-check'))sourceSections(node);
+        continue;
+      }
+      if(node.matches('[data-reader-metadata]')&&!node.matches('.exam-evidence,.law-sources,.study-memory,.hams-visual-caption,pre'))continue;
+      if(node.matches('div:not(.hams-notes),section')&&node.querySelector(':scope>h2,:scope>h3,:scope>h4')){
         flush();sourceSections(node);continue;
       }
       nodes.push(node);
@@ -543,13 +638,12 @@ window.HazzardReading = (() => {
       for(const row of list.children){
         const walker=document.createTreeWalker(row,NodeFilter.SHOW_TEXT);
         let node;while((node=walker.nextNode())&&!node.textContent.trim()){}
-        if(!node||node.parentElement.closest('[hidden],.exam-years'))continue;
+        if(!node||node.parentElement.closest('[hidden]'))continue;
         const years=node.data.match(/^\s*((?:20\d{2},?\s*)+):\s*/);
         if(!years)continue;
         // Keep the original words and mark coordinates; only the visual label moves.
         const rest=node.splitText(years[0].length),original=document.createElement('span');original.hidden=true;
         rest.before(original);original.append(node);
-        row.append(meta('small','exam-years',' · '+years[1].trim()));
       }
     }
     for(const intro of copy.querySelectorAll(':scope>.note,:scope>blockquote')){
@@ -687,12 +781,8 @@ window.HazzardReading = (() => {
     if(copy.dataset.readingBook)return;copy.dataset.readingBook='1';
     const title=copy.querySelector(':scope>h1');
     if(!title)return;
-    for(const caption of copy.querySelectorAll('em')){
-      const m=/^\(printed\s+(\d+(?:[–—-]\d+)?)\)$/i.exec(clean(caption.textContent));
-      if(!m||!proseOnly(caption))continue;
-      const original=document.createElement('span');original.hidden=true;original.append(...caption.childNodes);
-      const display=meta('span','reading-printed-page','p'+m[1]);caption.append(original,display);
-    }
+    for(const caption of copy.querySelectorAll('em'))
+      if(/^\(printed\s+\d+(?:[–—-]\d+)?\)$/i.test(clean(caption.textContent))&&proseOnly(caption))caption.classList.add('reading-source-former');
     const bylines=[];
     for(let el=title.nextElementSibling;el;el=el.nextElementSibling){
       if(el.matches('[data-reader-metadata],.chapter-byline')){if(el.matches('.chapter-byline'))bylines.push(el);continue;}
@@ -713,12 +803,13 @@ window.HazzardReading = (() => {
       if(!(node.compareDocumentPosition(opening)&Node.DOCUMENT_POSITION_FOLLOWING))continue;
       if(node.matches('.exam-count,.exam-links,.chapter-exams-reader,.front-practice-note'))opening.after(node);
     }
-    const references=[...copy.querySelectorAll(':scope>#asked-chapter,:scope>.hams-notes-link')];
-    if(opening&&references.length){
-      const fold=copy.querySelector('details[data-reader-metadata="chapter-sources"]')||disclosure('Chapter sources','reading-sources');
+    const references=[...copy.querySelectorAll(':scope>.hams-notes-link')];
+    const current=copy.querySelector('details[data-reader-metadata="chapter-sources"]');
+    if(current||references.length){
+      const fold=current||disclosure('Chapter sources','reading-sources');
       fold.dataset.readerMetadata='chapter-sources';
       if(!fold.firstElementChild.querySelector('.ic'))fold.firstElementChild.insertAdjacentHTML('afterbegin',HazzardIcon('link'));
-      opening.after(fold);fold.append(...references);
+      copy.append(fold);fold.append(...references);
     }
     for(const block of copy.querySelectorAll(':scope>.note,:scope>blockquote')){
       if(!/^\s*current (?:practice|guidance|clinical distinction)/i.test(clean(block.textContent)))continue;
@@ -747,6 +838,32 @@ window.HazzardReading = (() => {
     finishNotes();
     const quirks=[...copy.children].find(e=>e.matches('h2')&&/^book quirks\b/i.test(clean(e.textContent)));
     if(quirks){const fold=foldRun(quirks,'reading-extra');fold.dataset.readingExtra='quirks';copy.append(fold);}
+    // Keep printed page anchors and complete case controls. Other exam links
+    // share one section footer; their original anchors still accept old deep links.
+    let entries=new Map(),last=null,section=0;
+    function finishExams(){
+      if(last&&entries.size){
+        const footer=sourceFooter(new Map(),entries,false);
+        footer.id='book-asked-'+(++section);
+        last.after(footer);
+      }
+      entries=new Map();
+    }
+    for(const block of [...copy.children]){
+      if(block.matches('h1,h2'))finishExams();
+      for(const marker of [block,...block.querySelectorAll('.exam-evidence,.section-practice')]){
+        if(marker.matches('.exam-evidence:not([data-case-label])')){
+          for(const [id] of HazzardEvidence.badgeEntries(marker)||[])entries.set(id,'');
+          marker.classList.add('reading-tested-former');
+        }
+        if(marker.matches('.section-practice')){
+          for(const [id] of questionIds(marker))entries.set(id,'');
+          marker.classList.add('reading-tested-former');
+        }
+      }
+      if(!block.matches('[hidden],[data-reader-metadata],.reading-tested-former,.chapter-nav'))last=block;
+    }
+    finishExams();
   }
   return {arrange,mode,finish,prepareBook,expandFirst,cleanSourceGaps,sourceSections,sourceFooter,questionIds,asked,limitBold,tableFor,disclosure};
 })();
