@@ -101,7 +101,7 @@ window.HazzardStats=(()=>{
   const pill=(r,answers=false)=>{const f=firstTry(r),n=f.percent;if(!f.enough)return '<span class="stats-pill stats-too-few">'+f.label+'</span>';return '<span class="stats-pill '+(n<BANDS.amber?'stats-red':n<BANDS.green?'stats-amber':'stats-green')+'">'+f.label+(answers?' \u00b7 '+r.answered+' answers':'')+'</span>';};
   function donut(value,total,label,legend,small=false,legendHTML=null){
     const percent=total?Math.round(100*value/total):0;
-    return '<figure class="stats-donut'+(small?' stats-donut-small':'')+'"><svg viewBox="0 0 100 100" role="img" aria-label="'+esc(label+': '+value+' of '+total+'; '+(legend||(total-value)+' not yet answered'))+'"><circle class="stats-ring" cx="50" cy="50" r="40"/><circle class="stats-arc" cx="50" cy="50" r="40" pathLength="100" stroke-dasharray="'+percent+' 100" transform="rotate(-90 50 50)"/><text x="50" y="51" text-anchor="middle" dominant-baseline="middle">'+(total?percent+'%':'\u2014')+'</text></svg>'+(small?'':'<figcaption><strong>'+esc(label)+'</strong><span>'+(legendHTML||esc(legend))+'</span></figcaption>')+'</figure>';
+    return '<figure class="stats-donut'+(small?' stats-donut-small':'')+'"><svg viewBox="0 0 100 100" role="img" aria-label="'+esc(label+': '+value+' of '+total+'; '+(legend||(total-value)+' not yet answered'))+'"><circle class="stats-ring" cx="50" cy="50" r="40"/><circle class="stats-arc" cx="50" cy="50" r="40" pathLength="100" stroke-dasharray="'+percent+' 100" transform="rotate(-90 50 50)"/><text x="50" y="51" text-anchor="middle" dominant-baseline="middle">'+(total?(value>0&&percent===0?'&lt;1%':percent+'%'):'\u2014')+'</text></svg>'+(small?'':'<figcaption><strong>'+esc(label)+'</strong><span>'+(legendHTML||esc(legend))+'</span></figcaption>')+'</figure>';
   }
   function officialCoverage(m){
     const official=q=>q.kind==='past'&&!M().excluded(q.id);
@@ -137,7 +137,7 @@ window.HazzardStats=(()=>{
   function overview(m){
     if(!m.ready)return '<p>Saved progress is unavailable.</p>';
     const coverage=officialCoverage(m),score=m.measure(coverage.current),rate=firstTry(score);
-    return '<p class="exam-coverage"><strong>'+coverage.answered+' of '+coverage.total+'</strong> past-exam questions answered'+(rate.enough?' · '+rate.percent+'% right first time':'')+'</p>'+
+    return donut(coverage.answered,coverage.total,'Past-exam coverage','',true)+'<p class="exam-coverage"><strong>'+coverage.answered+' of '+coverage.total+'</strong> past-exam questions answered'+(rate.enough?' · '+rate.percent+'% right first time':'')+'</p>'+
       '<progress aria-label="Past-exam questions answered" max="'+(coverage.total||1)+'" value="'+coverage.answered+'"></progress>'+
       '<details class="stats-more"><summary>By exam track</summary><p>Subspecialty exam · '+coverage.subspecialty.answered+' of '+coverage.subspecialty.total+
       ' answered</p><p>Basic track exam · '+coverage.basic.answered+' of '+coverage.basic.total+' answered</p></details>';
@@ -194,7 +194,7 @@ window.HazzardStats=(()=>{
   function weakTopics(data,m){
     if(!m.ready)return '<p>Topic results unavailable.</p>';
     const rows=topicRows(data,m),weak=rows.filter(r=>r.answered>=MIN_WEAK&&r.rate<.8);
-    const row=r=>'<a class="topic-performance-row" href="?chapter=bank&amp;statsFilter='+encodeURIComponent(r.id)+'"><span dir="auto">'+esc(r.name)+'</span><small>'+r.answered+' / '+r.total+(r.answered?' · '+Math.round(100*r.clean/r.answered)+'% right first time':'')+'</small></a>';
+    const row=r=>'<a class="topic-performance-row" href="?chapter=bank&amp;statsFilter='+encodeURIComponent(r.id)+'"><span dir="auto">'+esc(r.name)+'</span><small>'+r.answered+' of '+r.total+' answered'+(r.answered?' · '+Math.round(100*r.clean/r.answered)+'% right first time':'')+'</small><progress value="'+r.clean+'" max="'+(r.answered||1)+'" aria-label="Right first time"></progress></a>';
     const rest=rows.filter(r=>!weak.slice(0,5).includes(r));
     return (weak.length?weak.slice(0,5).map(row).join('')+'<a class="quiet" href="#" data-weak-drill>Practise weakest topics</a>':'<p class="meta">A topic is ranked after 20 answers.</p>')+
       '<details class="stats-more"><summary>Performance by topic</summary>'+rest.map(row).join('')+'</details>';

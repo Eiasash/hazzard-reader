@@ -73,7 +73,7 @@ function applyLayout(article,layout){
     // The enclosing parentheses of a Latin-only phrase read with that phrase.
     for(const run of fragment.content.querySelectorAll('[data-bidi-edge="both"]')){
       const left=run.previousSibling,right=run.nextSibling;
-      if(left?.nodeType!==3||right?.nodeType!==3||!left.data.endsWith('(')||!right.data.startsWith(')')||!/[A-Za-z]/.test(run.textContent))continue;
+      if(left?.nodeType!==3||right?.nodeType!==3||!left.data.endsWith('(')||!right.data.startsWith(')')||!/[A-Za-z]|\d{1,2}[./]\d{1,2}[./]\d{2,4}/.test(run.textContent))continue;
       left.deleteData(left.length-1,1);right.deleteData(0,1);run.prepend('(');run.append(')');
     }
     node.replaceWith(fragment.content);
@@ -372,7 +372,11 @@ function presentChapter(copy,chapter,title,options={}){
     const line=document.createElement('div'),link=document.createElement('a');
     line.className='hams-notes-link';line.dataset.readerMetadata='hams-link';
     link.href='?chapter='+chapter+'s#hams-8e';link.textContent='Ham’s 8e notes';
-    line.append(link, ' · Notes from another geriatrics textbook.');h1.after(line);
+    line.append(link);
+    const opening=findFirstBookProse(copy);
+    let boundary=opening?.nextElementSibling;
+    while(boundary&&!boundary.matches('h2'))boundary=boundary.nextElementSibling;
+    if(boundary)boundary.before(line);else copy.append(line);
   }
   copy.dataset.chapterPresentation='true';copy.dataset.canonicalTitle=title;presentHeadingCase(copy,chapter);
   const base=/^(?:\d+|law)s$/.test(chapter)?chapter.slice(0,-1):chapter,nativeLaw=base==='law'||base==='articles';

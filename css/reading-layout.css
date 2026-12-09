@@ -138,3 +138,42 @@ body #reader .reading-end-actions .reading-toggle {margin:0;min-width:0;white-sp
 
 /* Allow room for outside list markers at every Hebrew reading size. */
 #copy [dir=rtl] > :is(ul,ol) {padding-inline-start:1.5em}
+
+.study-diagram {padding:.6em;border:1px solid var(--rule);border-radius:8px;background:var(--surface)}
+.study-diagram svg {display:block;width:100%;max-width:35rem;margin:auto;cursor:zoom-in;touch-action:manipulation}
+.study-diagram figcaption {font:600 var(--type-body)/1.4 var(--ui);margin-bottom:.4em}
+.study-diagram small {display:block;color:var(--muted);font:400 var(--type-small)/1.4 var(--ui)}
+:is(.study-diagram,#imageZoom) svg text {fill:var(--ink);font:16px var(--ui)}
+:is(.study-diagram,#imageZoom) .diagram-box{fill:var(--soft);stroke:var(--rule)}
+:is(.study-diagram,#imageZoom) .diagram-box.decision{fill:var(--accent-soft);stroke:var(--accent)}
+:is(.study-diagram,#imageZoom) .diagram-edge,:is(.study-diagram,#imageZoom) .diagram-axis {fill:none;stroke:var(--muted);stroke-width:1.6}
+:is(.study-diagram,#imageZoom) .diagram-series{fill:none;stroke:var(--accent);stroke-width:3}
+:is(.study-diagram,#imageZoom) .diagram-track{fill:var(--soft)}
+:is(.study-diagram,#imageZoom) .diagram-bar{fill:var(--accent)}
+:is(.study-diagram,#imageZoom) .diagram-branch{font-size:13px;fill:var(--accent)}
+#copy pre.diagram-fallback{white-space:pre-wrap;overflow-wrap:anywhere}
+
+#copy p.reading-source-authored{display:block;margin:.4em 0;font:inherit!important;color:inherit}
+#copy .reading-source-authored *{font:inherit!important}
+#copy .legal-citation, #copy .legal-citation [data-unit]{direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+#copy .book-table-footnote{margin:.4em 0 0;font:400 var(--type-small)/1.4 var(--ui)}
+
+:root[data-theme=dark] #copy figure:has(img){padding:5px;border:1px solid var(--rule);border-radius:8px;background:var(--surface)}
+#imageZoom[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
+#imageZoom .zoom-bar{position:static;grid-row:1}
+#imageZoom .zoom-stage{position:relative;inset:auto;grid-row:2;min-height:0}
+#imageZoom .zoom-caption{position:absolute;inset-inline:0;margin:0;padding:5px 12px;max-height:18dvh;overflow:auto;text-align:center;background:var(--surface);color:var(--ink);font:400 var(--type-small)/1.4 var(--ui)}
+#imageZoom .zoom-img{filter:none;background:var(--surface)}
+#copy .book-section-notes{margin:.45em 0 .7em;border:0;border-top:1px solid var(--rule);background:transparent}
+#copy .book-section-notes>summary{width:fit-content;max-width:100%;min-height:36px;cursor:pointer;color:var(--muted);font:600 var(--type-small)/1.4 var(--ui);align-content:center}
+#copy .book-note-entry{margin:.5em 0}
+body #reader #copy[data-chapter-id^=law] :is(.section-sources,.reading-sources,.law-sources,.study-locator) a[href],
+body #reader #copy[data-chapter-id^=law] a:is(.cite-line,.pg-cite) {display:inline-block!important;max-inline-size:100%!important;white-space:nowrap!important;overflow:hidden;text-overflow:ellipsis;vertical-align:bottom;direction:rtl;unicode-bidi:isolate}
+
+#copy .law-source-title :is(bdi[dir=ltr],[data-bidi-edge=both]){white-space:nowrap;unicode-bidi:isolate}
+
+/* Nested mark and bidi spans inherit a single caption size instead of shrinking it again. */
+body #reader #copy :is(.section-sources,.reading-sources,.law-sources) :is(a,span,bdi,small,summary){font-size:var(--type-small)!important;line-height:1.5}
+
+#copy details.book-note-entry:not([open]){display:none!important}
+#copy details.book-note-entry[open]{margin:.45em 0;border:0}
