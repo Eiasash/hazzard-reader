@@ -222,7 +222,7 @@ def overlay(height, boxes, arrows):
 
 PAGE = '''<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Reader guide \u2014 Hazzard Reader</title>
 <link rel="icon" href="icons/hazzard-192.png">
@@ -233,7 +233,7 @@ PAGE = '''<!doctype html>
 *{box-sizing:border-box}
 body{margin:0;background:var(--page);color:var(--ink);font:400 var(--type-body)/1.55 var(--ui)}
 header{position:sticky;top:0;z-index:1;display:flex;align-items:center;gap:10px;min-height:54px;padding:3px max(8px,calc((100vw - 680px)/2));background:var(--surface);border-bottom:1px solid var(--rule)}
-header a{display:inline-flex;align-items:center;justify-content:center;flex:none;width:40px;height:40px;background:var(--surface);border:1px solid var(--accent);border-radius:50%;color:var(--ink);font:600 var(--type-heading)/1 var(--ui);text-decoration:none}
+header a{display:inline-flex;align-items:center;justify-content:center;flex:none;width:44px;height:44px;background:var(--surface);border:1px solid var(--accent);border-radius:50%;color:var(--ink);font:600 var(--type-heading)/1 var(--ui);text-decoration:none}
 header h1{margin:0;font:600 var(--type-heading)/1.2 var(--ui)}
 main{max-width:500px;margin:0 auto;padding:18px 16px calc(3.75rem + env(safe-area-inset-bottom))}
 main>p{margin:0 0 18px;color:var(--muted);font-size:var(--type-control)}
@@ -241,6 +241,7 @@ section{margin:0 0 28px}
 h2{margin:0 0 8px;font:600 var(--type-heading)/1.3 var(--ui)}
 figure{position:relative;margin:0 0 8px;border:1px solid var(--rule);border-radius:10px;overflow:hidden;background:var(--surface)}
 img{display:block;width:100%;height:auto}
+:root[data-theme=dark] figure img{filter:brightness(.81)}
 figure svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;fill:none;stroke:%(mark)s;stroke-width:3px;stroke-linecap:round}
 figure svg *{vector-effect:non-scaling-stroke}
 section p{margin:0}
@@ -249,6 +250,7 @@ section p{margin:0}
 .reader-links svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 </style>
 <link rel="stylesheet" href="css/reader-theme.css">
+<script src="js/standalone-display.js"></script>
 </head><body>
 <svg width="0" height="0" style="position:absolute"><defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="%(mark)s" stroke="none"/></marker></defs></svg>
 <header><a href="./?home=1" aria-label="Back to Home">\u2039</a><h1>Reader guide</h1></header>

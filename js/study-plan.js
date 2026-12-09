@@ -105,9 +105,13 @@ window.HazzardPlan = (() => {
     const iso=m[3]+'-'+m[2].padStart(2,'0')+'-'+m[1].padStart(2,'0');
     return dateOK(iso)?iso:undefined;
   }
-  function syncSettings() {
+  function syncSettings(reset = false) {
     const input = document.getElementById('examDateInput'), clear = document.getElementById('examDateClear'), note = document.getElementById('examDateNote');
     if (!input) return;
+    if (reset===true) {
+      delete input.dataset.draft;
+      input.removeAttribute('aria-invalid');
+    }
     try { checkReadable(); } catch {
       if (document.activeElement !== input) input.value = '';
       clear.hidden = true;
@@ -115,44 +119,48 @@ window.HazzardPlan = (() => {
       note.setAttribute('role', 'alert');
       return;
     }
+    if(input.dataset.draft&&input.form.classList.contains('settings-active-section'))return;
     note.removeAttribute('role');
     const value = examDate() || '', left = daysLeft();
-    if (document.activeElement !== input) input.value = displayDate(value);
-    clear.hidden = !value;
-    // The explanation of what the date does is behind the (i) beside the field.
+    if (reset===true || document.activeElement !== input) input.value = displayDate(value);
+    clear.hidden = !value || input.form.classList.contains('settings-active-section');
     note.textContent = value ? left === null ? 'Exam date has passed' : left === 0 ? 'Exam is today' : left + (left === 1 ? ' day left' : ' days left') : '';
   }
   function bindSettings(){
     const input = document.getElementById('examDateInput'); if (!input) return;
     input.dir='ltr';
-    input.addEventListener('change', () => {
-      const value=inputDate(input.value);
-      if(value===undefined){
-        input.setAttribute('aria-invalid','true');
-        const note=document.getElementById('examDateNote');note.setAttribute('role','alert');note.textContent='Enter a valid date as DD/MM/YYYY.';
-        return;
+    const form=input.form, note=document.getElementById('examDateNote');
+    const countdown=()=>form.classList.contains('settings-active-section');
+    function persist(value) {
+      let message='';
+      if(value===undefined || (countdown() && value===null)) message='Enter a valid date as DD/MM/YYYY.';
+      else if(countdown() && value<day()) message='Choose today or a future date for the countdown.';
+      if(message) {
+        input.setAttribute('aria-invalid','true');note.setAttribute('role','alert');note.textContent=message;
+        return false;
       }
-      input.removeAttribute('aria-invalid');
-      try { setExamDate(value); input.value=displayDate(value); } catch (err) {
-        const note = document.getElementById('examDateNote');
-        input.value = displayDate(examDate());
+      try { setExamDate(value); } catch (err) {
         if (!HazzardHealth.isQuota(err)) HazzardHealth.error('exam date save', err);
         note.textContent = HazzardHealth.isQuota(err) ? 'Not saved — storage full.' : 'Not saved — ' + HazzardHealth.plain(err, 'something went wrong while saving.');
-        note.setAttribute('role', 'alert');
-        return;
+        note.setAttribute('role','alert');
+        return false;
       }
-      syncSettings();
+      syncSettings(true);
+      return true;
+    }
+    input.addEventListener('input',()=>{
+      if(countdown())input.dataset.draft='1';
     });
-    document.getElementById('examDateClear').addEventListener('click', () => {
-      try { setExamDate(null); } catch (err) {
-        const note = document.getElementById('examDateNote');
-        if (!HazzardHealth.isQuota(err)) HazzardHealth.error('exam date save', err);
-        note.textContent = HazzardHealth.isQuota(err) ? 'Not saved — storage full.' : 'Not saved — ' + HazzardHealth.plain(err, 'something went wrong while saving.');
-        note.setAttribute('role', 'alert');
-        return;
-      }
-      input.value = '';input.removeAttribute('aria-invalid');syncSettings();
+    input.addEventListener('change',()=>{
+      if(!countdown())persist(inputDate(input.value));
     });
+    form.addEventListener('submit',event=>{
+      event.preventDefault();
+      if(!countdown()){input.blur();return;}
+      if(persist(inputDate(input.value)))HazzardRouter.go('?home=1');
+      else input.focus();
+    });
+    document.getElementById('examDateClear').addEventListener('click',()=>persist(null));
     syncSettings();
   }
   addEventListener('hazzard-plan-change', syncSettings);

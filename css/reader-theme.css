@@ -17,7 +17,7 @@
   --primary-blue:#256ba5;
   color-scheme:dark;
   --page:#07090c; --surface:#2c2e30; --soft:#222426; --ink:#ffffff; --muted:#d8dee4;
-  --accent:#5999da; --accent-soft:#1c2a37; --action-fill:#203e58; --on-accent:var(--ink); --rule:#78848d; --control:#8c98a1;
+  --accent:#83b6ec; --accent-soft:#1c2a37; --action-fill:#203e58; --on-accent:var(--ink); --rule:#78848d; --control:#8c98a1;
   --panel-edge:#78848d; --feature:#2c2e30; --feature-ink:#ffffff; --feature-muted:var(--muted);
   --exam-chip:#514321; --exam-chip-ink:#fff0c1; --secondary-weight:600;
   --type-small:calc(.8125rem * var(--fs,1)); --type-label:var(--type-small); --chrome:var(--type-small);
@@ -26,7 +26,7 @@
   :root:not([data-theme]){
   color-scheme:dark;
   --page:#07090c; --surface:#2c2e30; --soft:#222426; --ink:#ffffff; --muted:#d8dee4;
-  --accent:#5999da; --accent-soft:#1c2a37; --action-fill:#203e58; --on-accent:var(--ink); --rule:#78848d; --control:#8c98a1;
+  --accent:#83b6ec; --accent-soft:#1c2a37; --action-fill:#203e58; --on-accent:var(--ink); --rule:#78848d; --control:#8c98a1;
   --panel-edge:#78848d; --feature:#2c2e30; --feature-ink:#ffffff; --feature-muted:var(--muted);
   --exam-chip:#514321; --exam-chip-ink:#fff0c1; --secondary-weight:600;
   }
@@ -36,3 +36,5 @@
 body,input,select,textarea,button,table{font-family:var(--ui)}
 
 :root[data-font=inter] {--ui:Inter,Heebo,"Noto Sans","Noto Sans Hebrew",system-ui,sans-serif;--reading:var(--ui)}
+
+:root[data-text-size=medium]:has(.reader-links){--type-body:1.125rem;--type-control:var(--type-body)}
