@@ -233,7 +233,7 @@ PAGE = '''<!doctype html>
 *{box-sizing:border-box}
 body{margin:0;background:var(--page);color:var(--ink);font:400 var(--type-body)/1.55 var(--ui)}
 header{position:sticky;top:0;z-index:1;display:flex;align-items:center;gap:10px;min-height:54px;padding:3px max(8px,calc((100vw - 680px)/2));background:var(--surface);border-bottom:1px solid var(--rule)}
-header a{display:inline-flex;align-items:center;justify-content:center;flex:none;width:48px;height:48px;background:var(--surface);border:1px solid var(--rule);border-radius:10px;color:var(--ink);font:600 var(--type-heading)/1 var(--ui);text-decoration:none}
+header a{display:inline-flex;align-items:center;justify-content:center;flex:none;width:40px;height:40px;background:var(--surface);border:1px solid var(--accent);border-radius:50%;color:var(--ink);font:600 var(--type-heading)/1 var(--ui);text-decoration:none}
 header h1{margin:0;font:600 var(--type-heading)/1.2 var(--ui)}
 main{max-width:500px;margin:0 auto;padding:18px 16px calc(3.75rem + env(safe-area-inset-bottom))}
 main>p{margin:0 0 18px;color:var(--muted);font-size:var(--type-control)}

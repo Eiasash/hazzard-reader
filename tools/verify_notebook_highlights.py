@@ -50,7 +50,7 @@ def check(notebook, root, output):
                 # A sentence can move to a different display unit when an edition changes.
                 # Opening and removing its Notebook row must still address its saved ID.
                 if records:
-                    page.locator('#appTabs [data-tab="notebook"]').click()
+                    page.evaluate("()=>HazzardRouter.go('?tab=notebook')")
                     page.evaluate("()=>HazzardRouter.settled()")
                     base_ch = chapter if chapter == "articles" else chapter.removesuffix("s")
                     current = page.locator(f'details[data-notebook-chapter="{base_ch}"]')
@@ -63,7 +63,7 @@ def check(notebook, root, output):
                       const seen=new Set(), errors=[];
                       for(const row of rows){
                         const id=row.dataset.notebookMark;
-                        const text=row.querySelector('button').cloneNode(true);
+                        const text=row.querySelector('.nb-quote').cloneNode(true);
                         text.querySelectorAll('small').forEach(node=>node.remove());
                         const words=clean(text.textContent.replace(/^\\d+\\.\\s*/u,''));
                         if(seen.has(id)||!saved[id]||words!==clean(saved[id].text)) errors.push(id);

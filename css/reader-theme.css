@@ -1,5 +1,6 @@
 /* One scale for the reader and its standalone pages, including text-size preferences. */
 :root{
+  --primary-blue:#11639d;--primary-text:#fff;
   color-scheme:light;
   --ui:"Noto Sans","Noto Sans Hebrew",Inter,Heebo,system-ui,sans-serif; --reading:var(--ui);
   --page:#fafaf8; --surface:#ffffff; --soft:#eef0f1; --ink:#11191f; --muted:#404c55;
@@ -13,6 +14,7 @@
   --radius:12px; --row-min:48px; --tap-min:44px; --gutter:clamp(16px,4vw,24px);
 }
 :root[data-theme=dark]{
+  --primary-blue:#256ba5;
   color-scheme:dark;
   --page:#07090c; --surface:#2c2e30; --soft:#222426; --ink:#ffffff; --muted:#d8dee4;
   --accent:#5999da; --accent-soft:#1c2a37; --action-fill:#203e58; --on-accent:var(--ink); --rule:#78848d; --control:#8c98a1;

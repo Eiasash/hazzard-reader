@@ -139,7 +139,7 @@ window.HazzardStudyHome = (() => {
         const untouched=coverage.subspecialty.total-coverage.subspecialty.answered;
         const full=left===0?'Exam is today'+(untouched>0?' · '+untouched+' subspecialty '+(untouched===1?'question':'questions')+' untouched':' · every subspecialty question answered'):'Exam in '+left+(left===1?' day':' days')+(untouched>0?' · '+Math.ceil(untouched/left)+' new subspecialty questions a day covers the rest':' · every subspecialty question answered');
         pace.innerHTML=HazzardIcon('calendar')+'<span></span>';pace.title=full;pace.setAttribute('aria-label',full);
-        pace.lastChild.textContent=(left===0?'Exam today':left+(left===1?' day':' days'))+(untouched>0?' · '+(left===0?untouched+' untouched':Math.ceil(untouched/left)+' new a day'):' · all answered');
+        pace.lastChild.textContent=(left===0?'Exam today':'Exam in '+left+(left===1?' day':' days'))+(untouched>0?' · '+(left===0?untouched+' untouched':Math.ceil(untouched/left)+' new a day'):' · all answered');
         pace.hidden=false;
       }
     }

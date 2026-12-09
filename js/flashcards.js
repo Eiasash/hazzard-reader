@@ -372,7 +372,10 @@ window.HazzardFlashcards = (() => {
       learn.hidden = !unseen.length;
       learn.textContent = 'Learn ' + unseen.length + (unseen.length === 1 ? ' new card' : ' new cards');
       learn.onclick = () => restart('all', unseen.map(item => item.id));
-      element('flashcardBrowseAll').hidden = !emptyDue;
+      const browse=element('flashcardBrowseAll');
+      const chapterCount=catalog.filter(item=>item.chapter===session.scope).length;
+      browse.hidden=!emptyDue||(session.scope!=='all'&&!chapterCount);
+      browse.textContent=session.scope==='all'?'Browse all':'Study this chapter’s cards anyway ('+chapterCount+')';
       const again = session.ids.filter(id => records[id]?.grade === 'again').length;
       const know = session.ids.filter(id => records[id]?.grade === 'know').length;
       element('flashcardCount').textContent = session.scope === 'all' ? 'All chapters' : 'Chapter ' + session.scope;

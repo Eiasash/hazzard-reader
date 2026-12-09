@@ -14,13 +14,13 @@ body{margin:0;font:400 var(--body)/1.5 var(--ui);overflow-wrap:break-word}
 button,select{font:400 var(--ctl)/1.3 var(--ui);color:inherit}
 button{min-block-size:44px;padding:6px 12px;border:1px solid var(--rule);border-radius:10px;background:var(--surface);cursor:pointer;touch-action:manipulation}
 button:disabled{color:var(--muted);cursor:default}
-button.pp-primary{background:var(--action-fill);border-color:var(--rule);color:var(--on-accent);font-weight:600}
+button.pp-primary{background:var(--primary-blue);border-color:var(--primary-blue);color:var(--primary-text);font-weight:600}
 button.pp-quiet{border-color:transparent;background:transparent;color:var(--accent)}
 button.pp-danger{color:var(--ink);font-weight:600}
 dialog button.pp-danger{border-color:var(--control)}
 select{min-block-size:44px;max-inline-size:100%;padding:4px 8px;border:1px solid var(--rule);border-radius:10px;background:var(--surface)}
 .pp-head{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:4px;min-height:44px;padding:2px 4px;background:var(--surface);border-bottom:1px solid var(--rule)}
-.pp-head a{display:inline-flex;align-items:center;justify-content:center;flex:none;width:48px;height:48px;border:1px solid var(--rule);border-radius:10px;color:var(--ink);font:600 var(--type-heading)/1 var(--ui);text-decoration:none}
+.pp-head a{display:inline-flex;align-items:center;justify-content:center;flex:none;width:40px;height:40px;border:1px solid var(--accent);border-radius:50%;color:var(--ink);font:600 var(--type-heading)/1 var(--ui);text-decoration:none}
 .pp-head h1{margin:0;font:600 var(--type-heading)/1.2 var(--ui);min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 main{max-width:680px;margin:0 auto;padding:10px 12px calc(7rem + env(safe-area-inset-bottom));outline:0}
 .pp-intro,.pp-meta{font:400 var(--label)/1.45 var(--ui);color:var(--muted);margin:4px 0}
