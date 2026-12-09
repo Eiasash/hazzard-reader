@@ -184,7 +184,9 @@ window.HazzardDiagrams=(()=>{
         continue;
       }
       const svg=existing?.querySelector(':scope>svg')||node('svg',{role:'button',tabindex:0,'aria-haspopup':'dialog'});
-      const raw=code.textContent,isFlow=code.classList.contains('language-flow');
+       const isFlow=code.classList.contains('language-flow');
+       const hideSources=!!pre.closest('[data-reading-arranged]');
+       const raw=hideSources?HazzardChapterContent.withoutCitationAsides(code.textContent):code.textContent;
       const languageSample=isFlow?raw:raw.match(/^\s*title:\s*(.+)$/im)?.[1]||raw;
       const rtl=/\p{Script=Hebrew}/u.test(languageSample.match(/\p{L}/u)?.[0]||'');
       svg.dataset.readerMetadata='diagram';
@@ -193,8 +195,8 @@ window.HazzardDiagrams=(()=>{
       const result=isFlow?flow(svg,raw,width,rtl):chart(svg,raw,width,rtl);
       if(!result){pre.classList.add('diagram-fallback');continue;}
       const previous=(existing||pre).previousElementSibling;
-      const heading=previous?.matches('p')?previous.querySelector(':scope>strong:only-child')?.textContent.trim():'';
-      const authoredTitle=heading&&heading===previous.textContent.trim()&&(isFlow||heading===result.title)?heading:'';
+       const heading=previous?.matches('p')?previous.querySelector(':scope>strong:only-child')?.innerText.trim():'';
+       const authoredTitle=heading&&heading===previous.innerText.trim()&&(isFlow||heading===result.title)?heading:'';
       const title=authoredTitle||result.title;
       const name=isFlow&&!authoredTitle?title+' · '+result.firstStep:title;
       svg.setAttribute('viewBox','0 0 '+width+' '+result.height);
@@ -211,7 +213,7 @@ window.HazzardDiagrams=(()=>{
       if(authoredTitle)caption.className='sr-only';
       for(const key of ['readingFullOnly','readingQuickOnly','readingPoint'])if(key in pre.dataset)fig.dataset[key]=pre.dataset[key];
       pre.before(fig);fig.append(caption,svg);
-      if(result.pages.length){const cite=document.createElement('small');cite.textContent=result.pages.join(' · ');fig.append(cite);}
+       if(!hideSources&&result.pages.length){const cite=document.createElement('small');cite.textContent=result.pages.join(' · ');fig.append(cite);}
       pre.hidden=true;fig.append(pre);
     }
   }

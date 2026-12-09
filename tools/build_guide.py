@@ -161,7 +161,7 @@ def steps(page, url):
            HEIGHT, [box(page, first_numbers)], [])
 
     go('?practice=1', 1200)
-    create_test = box(page, '[data-pane="practice"] a[href*="chapter=mock"][href*="n="]')
+    create_test = box(page, '[data-pane="practice"] a[href*="chapter=mock"][href*="&n="]')
     past_exam = box(page, '[data-pane="practice"] a[href*="simulation=1"]')
     top = max(0, int(min(create_test[1], past_exam[1])) - 200)
     bottom = min(HEIGHT, int(max(create_test[1]+create_test[3], past_exam[1]+past_exam[3])) + 30)

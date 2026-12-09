@@ -27,7 +27,14 @@ body #chapterHeader.study-header .chapter-switch,#reader #copy .reading-switch {
 :is(#copy,#cramBody,#revisionCards) .reading-sources {display:inline;margin:0;color:var(--muted);font:400 var(--type-small)/1.6 var(--ui);overflow-wrap:anywhere}
 :is(#copy,#cramBody,#revisionCards) .reading-sources :is(a,span) {display:inline;font:inherit;vertical-align:baseline}
 :is(#copy,#cramBody,#revisionCards) .reading-sources a.source-item {color:var(--accent);text-decoration:underline;text-underline-offset:.15em;min-height:0!important;min-width:0!important;padding:2px 0}
-:is(#copy,#cramBody,#revisionCards) a.reading-asked {display:inline-flex;align-items:center;border-radius:10px;padding:2px 8px;color:var(--exam);background:var(--exam-soft);font:600 var(--type-small)/1.5 var(--ui);text-decoration:none}
+body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#tableViewer) :is(a.reading-asked,.exam-evidence>.exam-count-toggle) {
+  display:inline-flex;align-items:center;background:none;color:var(--muted)!important;border:0;
+  padding:0;min-inline-size:0;min-block-size:28px;font:500 var(--type-small)/1.4 var(--ui)!important;
+  text-decoration:underline;text-underline-offset:.16em;
+}
+body :is(#reader #copy,#tableViewer) a.reading-row-asked {margin-inline-start:.35em;min-block-size:24px}
+body #reader #copy[data-reading-book] :is(.exam-page-badge,.exam-missed) {display:none!important}
+body #reader #copy p:has(>.reading-source-former:only-child):not(:has(.reading-revealed-target)) {display:none}
 #copy details:is(.reading-extra,.study-numbers,.study-cram,.study-current-practice),#cramBody details.memory-aids {border:0;border-top:1px solid var(--rule);background:transparent;border-radius:0;margin:1em 0;padding:.3em 0}
 #copy details.study-cram#chapter-cram:not([open]) {display:block!important}
 #copy details.study-current-practice {margin:.4em 0;border:0}
@@ -49,7 +56,9 @@ body #chapterHeader.study-header .chapter-switch,#reader #copy .reading-switch {
 :is(#copy,#cramBody,#revisionCards) .memory-aid {margin:.45em 0;padding:0;border:1px solid var(--rule);border-radius:8px;background:var(--surface);overflow:hidden}
 :is(#copy,#cramBody,#revisionCards) .memory-aid>summary {display:list-item;cursor:pointer;padding:8px 12px;font:600 var(--type-body)/1.4 var(--ui);color:var(--ink)}
 .memory-aid-label {display:block;color:var(--muted);font:400 var(--type-small)/1.4 var(--ui)}
-.memory-hook-body {padding:0 12px 8px}
+.memory-hook-body {padding:0 8px 8px}
+#reader #copy :is(.memory-aids-body,.study-cram-body) {padding-inline:0}
+#reader #copy :is(.memory-aid,.memory-hook,.study-cram) {margin-inline:0}
 .memory-hook-body ul {margin:.4em 0;padding-inline-start:1.4em}
 body #reader .chapter-nav.reading-finished {display:flex;flex-wrap:wrap;align-items:center;gap:7px 14px;margin:1.5em 0 .7em;padding:1em 0 .3em;border-block-start:1px solid var(--rule);direction:inherit}
 .reading-finished .reading-end-heading {flex-basis:100%;font:600 var(--type-heading)/1.35 var(--ui);margin:0}
@@ -70,19 +79,14 @@ html body :is(#copy,#cramBody,#revisionCards,.mcq-explanation) :is(p,li,td,dd,bl
 #panel .sections-recent-link {padding:.2em 0;min-height:32px}
 :is(#copy,#cramBody,#revisionCards) .memory-aid>.memory-hook>summary {display:list-item;cursor:pointer;margin:0;padding:8px 12px;font:600 var(--type-body)/1.45 var(--ui)}
 
-.reading-source-detail {display:inline-block;vertical-align:baseline}
-:is(#copy,#cramBody,#revisionCards) .reading-source-detail>summary {display:inline;min-height:0!important;padding:0;color:var(--muted);font:inherit;cursor:pointer}
-.reading-source-detail>summary::-webkit-details-marker {display:none}
-.reading-sources .reading-source-detail[open] {display:block}
-.reading-sources .reading-source-excerpt {font:400 var(--type-small)/1.5 var(--ui)}
 #copy.reading-copy .reading-attribution {font:inherit}
 
 /* The scroll controls take a row outside the reading viewport after a quick swipe. */
-body #readerViewport>.reading-scroll-tools {position:static;inset:auto;align-self:stretch;display:none;height:auto;width:auto;flex:none;gap:6px;flex-direction:row;justify-content:flex-end;align-items:center;padding:2px 16px;margin:0 0 var(--tabs-height,52px);border-top:1px solid var(--rule);background:var(--surface)}
-body #readerViewport>.reading-scroll-tools.is-visible:not([hidden]) {display:flex;opacity:1}
-body #readerViewport>.reading-scroll-tools #fastScrollTrack {display:none}
-body #readerViewport>.reading-scroll-tools :is(#fastScrollTop,#fastScrollBottom) {min-width:44px!important;min-height:36px!important;width:44px;height:36px;text-align:center;font:600 var(--type-control)/1 var(--ui);background:var(--surface);border:1px solid var(--control);border-radius:6px}
-body #readerViewport>.reading-scroll-tools :is(#fastScrollTop,#fastScrollBottom)::before {content:none}
+body #readerActions>.reading-scroll-tools {position:static;inset:auto;display:none;height:auto;width:auto;flex:none;gap:6px;flex-direction:row;justify-content:flex-end;align-items:center;margin:0;padding:0;background:transparent}
+body #readerActions>.reading-scroll-tools.is-visible:not([hidden]) {display:flex;opacity:1}
+body #readerActions>.reading-scroll-tools #fastScrollTrack {display:none}
+body #readerActions>.reading-scroll-tools :is(#fastScrollTop,#fastScrollBottom) {min-width:44px!important;min-height:40px!important;width:44px;height:40px;padding:0;text-align:center;font:600 var(--type-control)/1 var(--ui);background:var(--surface);border:1px solid var(--control);border-radius:6px}
+body #readerActions>.reading-scroll-tools :is(#fastScrollTop,#fastScrollBottom)::before {content:none}
 @media(max-width:899px) {
   body #reader.page {padding-inline:16px}
 }
