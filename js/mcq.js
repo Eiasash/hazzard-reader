@@ -1516,7 +1516,8 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
          if(!stored||stored.startedAt!==paper?.startedAt||stored.finished)throw Error('The active test changed');
          const options={...stored.crossed?.[id]};
          const marked=options[index]=!options[index];
-         paper.crossed={...stored.crossed,[id]:options};
+         paper={...stored,answers:mergePaperAnswers(stored.answers,paper.answers),
+           crossed:{...stored.crossed,[id]:options}};
          paperPending=true;save();
          if(paperPending)throw Error('Crossed-out option could not be saved');
          return marked;
