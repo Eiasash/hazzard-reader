@@ -174,7 +174,10 @@ window.HazzardMCQ = (() => {
     for(const option of page.querySelectorAll('.mcq-option:is(.correct,.wrong)')){
       const feedback=document.createElement('small');feedback.className='option-feedback';feedback.lang='en';feedback.dir='ltr';
       feedback.textContent=option.classList.contains('correct')?(option.classList.contains('selected')?'Your answer · Correct':'Correct answer'):'Your answer';
-      option.querySelector('.mcq-mixed')?.after(feedback);
+       const text=option.querySelector(':scope > .mcq-mixed');
+       if(!text)continue;
+       const body=document.createElement('span');body.className='mcq-option-body';
+       text.replaceWith(body);body.append(text,feedback);
     }
     mountQuestionTools(page);
     const flags=page.querySelector('[data-sim="flag"]');
@@ -2308,7 +2311,8 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       if(drill){
         const topicsLine=params.get('weakTopics');
         const toggleBtn=savedOnly&&list.length?' <button type="button" class="quiet" data-mcq="toggle-saved-answers" aria-pressed="'+maskSavedAnswers+'">'+(maskSavedAnswers?'Show my answers':'Hide my answers')+'</button>':'';
-        html+='<p class="meta mcq-drill-progress"><span>Question '+Math.min(position+1,list.length)+' of '+list.length+(topicsLine?' · '+escape(topicsLine):'')+'</span>'+toggleBtn+'</p>';
+         if(name!=='Today\u2019s mistakes'||!list.length)
+           html+='<p class="meta mcq-drill-progress"><span>Question '+Math.min(position+1,list.length)+' of '+list.length+(topicsLine?' · '+escape(topicsLine):'')+'</span>'+toggleBtn+'</p>';
       }
       if(bankMode&&!collection&&!drill)html+='<div class="mcq-view-links"><a href="?chapter=bank#missed">My lists</a></div>';
       if(bankMode&&!flagsView&&!savedView){

@@ -56,7 +56,9 @@ body #reader #copy p:has(>.reading-source-former:only-child):not(:has(.reading-r
 :is(#copy,#cramBody,#revisionCards) .memory-aid {margin:.45em 0;padding:0;border:1px solid var(--rule);border-radius:8px;background:var(--surface);overflow:hidden}
 :is(#copy,#cramBody,#revisionCards) .memory-aid>summary {display:list-item;cursor:pointer;padding:8px 12px;font:600 var(--type-body)/1.4 var(--ui);color:var(--ink)}
 .memory-aid-label {display:block;color:var(--muted);font:400 var(--type-small)/1.4 var(--ui)}
-.memory-hook-body {padding:0 12px 8px}
+.memory-hook-body {padding:0 8px 8px}
+#reader #copy :is(.memory-aids-body,.study-cram-body) {padding-inline:0}
+#reader #copy :is(.memory-aid,.memory-hook,.study-cram) {margin-inline:0}
 .memory-hook-body ul {margin:.4em 0;padding-inline-start:1.4em}
 body #reader .chapter-nav.reading-finished {display:flex;flex-wrap:wrap;align-items:center;gap:7px 14px;margin:1.5em 0 .7em;padding:1em 0 .3em;border-block-start:1px solid var(--rule);direction:inherit}
 .reading-finished .reading-end-heading {flex-basis:100%;font:600 var(--type-heading)/1.35 var(--ui);margin:0}
@@ -80,11 +82,11 @@ html body :is(#copy,#cramBody,#revisionCards,.mcq-explanation) :is(p,li,td,dd,bl
 #copy.reading-copy .reading-attribution {font:inherit}
 
 /* The scroll controls take a row outside the reading viewport after a quick swipe. */
-body #readerViewport>.reading-scroll-tools {position:static;inset:auto;align-self:stretch;display:none;height:auto;width:auto;flex:none;gap:6px;flex-direction:row;justify-content:flex-end;align-items:center;padding:2px 16px;margin:0 0 var(--tabs-height,52px);border-top:1px solid var(--rule);background:var(--surface)}
-body #readerViewport>.reading-scroll-tools.is-visible:not([hidden]) {display:flex;opacity:1}
-body #readerViewport>.reading-scroll-tools #fastScrollTrack {display:none}
-body #readerViewport>.reading-scroll-tools :is(#fastScrollTop,#fastScrollBottom) {min-width:44px!important;min-height:36px!important;width:44px;height:36px;text-align:center;font:600 var(--type-control)/1 var(--ui);background:var(--surface);border:1px solid var(--control);border-radius:6px}
-body #readerViewport>.reading-scroll-tools :is(#fastScrollTop,#fastScrollBottom)::before {content:none}
+body #readerActions>.reading-scroll-tools {position:static;inset:auto;display:none;height:auto;width:auto;flex:none;gap:6px;flex-direction:row;justify-content:flex-end;align-items:center;margin:0;padding:0;background:transparent}
+body #readerActions>.reading-scroll-tools.is-visible:not([hidden]) {display:flex;opacity:1}
+body #readerActions>.reading-scroll-tools #fastScrollTrack {display:none}
+body #readerActions>.reading-scroll-tools :is(#fastScrollTop,#fastScrollBottom) {min-width:44px!important;min-height:40px!important;width:44px;height:40px;padding:0;text-align:center;font:600 var(--type-control)/1 var(--ui);background:var(--surface);border:1px solid var(--control);border-radius:6px}
+body #readerActions>.reading-scroll-tools :is(#fastScrollTop,#fastScrollBottom)::before {content:none}
 @media(max-width:899px) {
   body #reader.page {padding-inline:16px}
 }

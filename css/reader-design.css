@@ -208,14 +208,19 @@ body #panel[open][data-primary=true]>[data-pane=practice]:not([hidden]){
 }
 #panel [data-pane=practice] .practice-due {
   display:grid!important;grid-template-columns:minmax(0,1fr) auto;align-content:center;align-items:center;gap:2px 8px;
-  min-height:48px!important;margin:0 0 4px;padding:5px 12px!important;border:1px solid var(--rule);border-radius:8px;background:var(--surface);color:var(--ink)
+  height:auto;block-size:auto;min-height:48px!important;margin:0 0 4px;padding:5px 12px!important;border:1px solid var(--rule);border-radius:8px;background:var(--surface);color:var(--ink)
 }
 #panel [data-pane=practice] .practice-due[data-review-link]{background:var(--action-fill);border-color:var(--action-fill);color:var(--on-accent)}
 #panel [data-pane=practice] .practice-due strong{grid-column:1;grid-row:1;font:600 var(--type-body)/1.3 var(--ui)}
 #panel [data-pane=practice] .practice-due strong>.ic{width:16px;height:16px;margin-inline-end:8px;color:inherit}
 #panel [data-pane=practice] .practice-due strong [data-practice-due]{font:400 var(--type-body)/1.3 var(--ui);color:inherit}
 #panel [data-pane=practice] .practice-due>small,#panel [data-pane=practice] .practice-due>[data-flash-due]{grid-column:1;grid-row:2;font:400 var(--type-small)/1.3 var(--ui);color:inherit}
-#panel [data-pane=practice] .practice-due>span:last-child {grid-column:2;grid-row:1 / span 2;align-self:center;color:inherit}
+#panel [data-pane=practice] .practice-due>span:last-child {grid-column:2;grid-row:1;align-self:center;color:inherit;font-size:0}
+#panel [data-pane=practice] .practice-due>span:last-child::before {
+  content:'';display:block;width:7px;height:7px;border:solid currentColor;
+  border-width:2px 2px 0 0;transform:rotate(45deg);
+}
+#panel [data-pane=practice] .practice-due:has(>small:not([hidden]),>[data-flash-due]:not([hidden]))>span:last-child {grid-row:1 / span 2}
 #panel [data-pane=practice] .practice-group{border:0;margin:4px 0;padding:0;background:transparent}
 #panel [data-pane=practice] .practice-group>summary{min-height:36px;padding:4px 6px;color:var(--muted);font:600 var(--type-body)/1.3 var(--ui)}
 #panel [data-pane=practice] .practice-routes{overflow:hidden;border:1px solid var(--rule);border-radius:10px;background:var(--surface);margin:0 0 8px;padding:0}
@@ -296,7 +301,7 @@ body #panel[open][data-current-pane=tools] [data-pane=tools]>.settings-exam-date
 #panel [data-pane=tools] #settingsBackup {padding-block:3px}
 
 /* Action hierarchy across the reader, question bank and exam modes. */
-body #mcqViewport :is(button.primary,[data-sim-start] button[type=submit],[data-mcq=next],[data-sim=next]):not(:disabled),
+body #mcqViewport :is(button.primary,[data-sim-start] button[type=submit]:not(.sitting-row),[data-mcq=next],[data-sim=next]):not(:disabled),
 body #reader .reading-finished .reading-test-action,
 body #desk .home-daily a.home-start-today,
 body #panel [data-pane=practice] .practice-due[data-review-link] {
@@ -339,7 +344,7 @@ body #copy details:is(.reading-extra,.study-cram,.study-numbers,.study-test){pad
 body #copy details:is(.reading-extra,.study-cram,.study-numbers,.study-test)>summary {display:flex;align-items:center;gap:8px;min-height:52px;padding:6px 0;list-style:none}
 body #copy details[dir=rtl]:not([open])>summary::before{content:'◂'}
 body #copy details:is(.reading-extra,.study-cram,.study-numbers,.study-test)>summary::after {content:none}
-body :is(#copy,#cramBody,#revisionCards,#dailyMemoryHook) .memory-hook>summary {display:grid!important;gap:2px;list-style:none}
+body :is(#cramBody,#revisionCards,#dailyMemoryHook) .memory-hook>summary {display:grid!important;gap:2px;list-style:none}
 #copy .hams-notes-link a {display:inline-block;background:var(--soft);border-radius:12px;padding:5px 10px;font:500 var(--type-small)/1.4 var(--ui)}
 body #bottomSlot #appTabs button {position:relative}
 body #bottomSlot #appTabs button .review-due-count {position:absolute;top:0;left:calc(50% + 8px);right:auto;transform:none;margin:0;background:var(--primary-blue)!important;color:white!important;line-height:1.1}
@@ -350,7 +355,6 @@ body #markBar #markMoreList>button>svg {width:17px;height:17px}
 body #reader #copy :is(ul,ol):is(:dir(rtl),:has(>li[dir=rtl]:first-child)){padding-inline-start:1.6em}
 
 body>#markUndoToast:not([hidden]){top:calc(var(--vv-top,0px) + var(--active-header-height,52px) + 6px);bottom:auto}
-body #notebookChapterList .nb-highlight>.nb-quote:before {content:'';display:inline-block;width:.65em;height:.65em;border-radius:50%;background:var(--quote-colour,var(--accent));border:1px solid var(--control);margin-inline-end:7px}
 body #notebookChapterList .nb-quote {text-decoration:none}
 body #chapterRows,body #panel [data-pane=whatsNew] .release-list {height:auto;max-height:none;overflow:visible}
 
@@ -418,6 +422,13 @@ body #chapterHeader>#readerConnection:not([hidden]) {position:absolute;display:f
     width:.45em;height:.45em;margin:0;border:solid var(--accent);border-width:0 2px 2px 0;
     transform:translateY(-50%) rotate(var(--fold-angle,-45deg));pointer-events:none
   }
+}
+body #reader #copy details.memory-hook>summary {display:block;padding-inline:8px;list-style:none}
+body #reader #copy .memory-hook .memory-aid-label:not([hidden]) {display:inline}
+body #reader #copy .memory-hook .memory-aid-label:not([hidden])+strong {display:block}
+body #reader #copy details.memory-hook>summary::before {
+  display:inline-block;position:static;margin-inline-end:.5em;vertical-align:.18em;
+  transform:rotate(var(--fold-angle,-45deg));
 }
 details:dir(rtl)>summary {--fold-angle:135deg}
 details[open]>summary {--fold-angle:45deg}
