@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v563",
+      "date": "2026-12-09",
+      "changes": [
+        "Read complete practice explanations, browse every Key numbers chapter in one list, and open Home and summaries with less waiting and shifting."
+      ]
+    },
+    {
       "version": "v562",
       "date": "2026-12-09",
       "changes": [
