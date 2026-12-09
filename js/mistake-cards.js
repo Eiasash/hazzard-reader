@@ -78,41 +78,45 @@ window.HazzardMistakeCards = (() => {
   }
 
   async function weakSpots(){
-      const [data,catalog]=await Promise.all([load(),HazzardStudyHome.catalog()]);
-      const byId=new Map(catalog.map(q=>[normId(q.id),q])),answers=HazzardMCQ.readStore().answers;
-      if(Object.values(answers).filter(a=>a.checked).length<20)return [];
-      const concepts=new Map();
-      for(const card of data.cards){
-        const key=card.lang+'|'+card.title.normalize('NFKC').trim().replace(/\s+/g,' ').toLocaleLowerCase();
-        let group=concepts.get(key);
-        if(!group){
-          group={title:card.title,card,questions:new Set(),tried:0,count:0};
-          concepts.set(key,group);
-        }
-        for(const item of card.questions){
-          const id=normId(item.id),q=byId.get(id);
-          if(group.questions.has(id)||!q||q.retired||HazzardMCQ.bad(id)||HazzardMCQ.excluded(id))continue;
-          const answer=HazzardChanged.priorAnswer(q,answers[id]);
-          const missed=answer?.checked&&!q.accepted.includes(answer.selected);
-          if(answer?.checked)group.tried++;
-          if(missed)group.count++;
-          group.questions.add(id);
-        }
-      }
-      return [...concepts.values()].filter(g=>g.count).sort((a,b)=>b.count/b.tried-a.count/a.tried||b.count-a.count||a.title.localeCompare(b.title));
+    return (await HazzardStats.missedTopics()).filter(topic=>topic.missed.length>=10);
   }
 
   async function renderList(host){
     const heading='<h2>Weak spots</h2>';
     host.innerHTML=heading+'<p role="status">Loading…</p>';
     try{
-      const rows=await weakSpots();
+      const [data,topics]=await Promise.all([load(),HazzardStats.missedTopics()]);
       if(!host.isConnected)return;
-      host.innerHTML=heading+(rows.length?'<ul class="weak-card-list">'+rows.map(({card,title,count})=>{
-        const words=title.trim().split(/\s+/);
-        const name=words.slice(0,6).join(' ')+(words.length>6?'…':'');
-        return '<li><a href="?chapter=bank&amp;concept='+encodeURIComponent(card.id)+'"><bdi>'+escape(name)+'</bdi><small>'+count+' missed</small><span>Open</span></a></li>';
-      }).join('')+'</ul>':'<p class="meta">No weak spots yet.</p>');
+      const rows=topics.filter(topic=>topic.missed.length>=10);
+      const label=topic=>'<bdi>'+escape(topic.name)+'</bdi><small>'+topic.missed.length+' missed</small>';
+      if(!rows.length){
+        host.innerHTML=heading+'<p>No topic has 10 misses yet</p><ul class="weak-card-list weak-nearest">'+
+          topics.slice(0,3).map(topic=>'<li>'+label(topic)+'</li>').join('')+'</ul>';
+        return;
+      }
+      host.innerHTML=heading+'<ul class="weak-card-list">'+rows.map(topic=>{
+        const missed=new Set(topic.missed),groups=new Map();
+        for(const card of data.cards){
+          const ids=card.questions.map(q=>normId(q.id)).filter(id=>missed.has(id));
+          if(!ids.length)continue;
+          const key=card.lang+'|'+card.title.normalize('NFKC').trim().replace(/\s+/g,' ').toLocaleLowerCase();
+          if(!groups.has(key))groups.set(key,{card,ids:new Set()});
+          for(const id of ids)groups.get(key).ids.add(id);
+        }
+        const cards=[...groups.values()].sort((a,b)=>b.ids.size-a.ids.size||a.card.title.localeCompare(b.card.title));
+        const practice=HazzardMCQ.sessionURL(topic.missed)+'&retry=1&weakTopic='+encodeURIComponent(topic.id);
+        return '<li><div class="weak-topic-row"><a href="'+escape(practice)+'">'+label(topic)+'</a>'+
+          '<button type="button" data-weak-topic="'+escape(topic.id)+'" aria-expanded="false" aria-controls="weak-concepts-'+escape(topic.id)+'" aria-label="Concepts for '+escape(topic.name)+'">›</button></div>'+
+          '<div id="weak-concepts-'+escape(topic.id)+'" class="weak-topic-concepts" hidden>'+
+          (cards.length?cards.map(({card,ids})=>'<a href="?chapter=bank&amp;concept='+encodeURIComponent(card.id)+'"><bdi>'+escape(card.title)+'</bdi><small>'+ids.size+' missed</small></a>').join(''):'<p class="meta">No linked concepts for these misses.</p>')+'</div></li>';
+      }).join('')+'</ul>';
+      host.onclick=event=>{
+        const button=event.target.closest('[data-weak-topic]');
+        if(!button)return;
+        const list=document.getElementById(button.getAttribute('aria-controls'));
+        list.hidden=!list.hidden;
+        button.setAttribute('aria-expanded',String(!list.hidden));
+      };
     }catch{if(host.isConnected)host.innerHTML=heading+'<p role="alert">Weak spots unavailable.</p>';}
   }
 
@@ -128,9 +132,9 @@ window.HazzardMistakeCards = (() => {
         links.push('<a data-card-passage href="'+escape(url.href)+'">'+escape(passage.label)+'</a>');
       }
     }
-    return [...groups].map(([chapter,pages])=>'Hazzard Ch. '+chapter+' · '+(pages.size===1?'p. ':'pp. ')+
-      [...pages].sort(([a],[b])=>a-b).map(([page,href])=>'<a data-card-passage href="'+escape(href)+'">'+page+'</a>').join(', ')
-    ).concat(links).map(link=>'<li>'+link+'</li>').join('');
+    return [...groups].flatMap(([chapter,pages])=>[...pages].sort(([a],[b])=>a-b).map(([page,href])=>
+      '<a data-card-passage href="'+escape(href)+'">Hazzard Ch. '+chapter+' · p. '+page+'</a>'
+    )).concat(links).map(link=>'<li>'+link+'</li>').join('');
   }
 
   function renderCardInto(host, data, cardId) {

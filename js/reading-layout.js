@@ -573,12 +573,7 @@ window.HazzardReading = (() => {
     const he=ch==='laws',title=copy.querySelector(':scope>h1');
     flowPassages(copy,register);
     const originals=[...copy.children];
-    const lead=originals.find(el=>el.matches('p:not([hidden],[data-reader-metadata])'));
     const authored=originals.find(el=>el.matches('h2')&&/^(?:quick revision\b|quick summary\b|חזרה מהירה(?:\s|$)|תקציר מהיר(?:\s|$))/iu.test(clean(el.textContent)));
-    if(authored){
-      authored.dataset.readingQuickOnly='1';
-      for(let el=authored.nextElementSibling;el&&!el.matches('h2,details.study-numbers,details.study-test,details.study-cram');el=el.nextElementSibling)el.dataset.readingQuickOnly='1';
-    }
     const late=[];
     for(const e of copy.querySelectorAll(':scope>[data-book-quirks]')){
       if(e.matches('details')){e.open=false;e.dataset.readingExtra='quirks';late.push(e);}
@@ -593,7 +588,7 @@ window.HazzardReading = (() => {
           if(n.matches('.chapter-exam-membership,p,ul,ol')&&(!n.querySelector('details.study-self-check')||n.matches('.chapter-exam-membership')))n.classList.add('reading-past-list');
         }
       }
-      if(el.id==='hams-8e'||!he&&/^(?:israeli? context|in israel|הקשר ישראלי)/i.test(text)){
+      if(el.id==='hams-8e'||!he&&(HazzardStudyPage.israelHeading(el)||/^(?:israeli? context|in israel)/i.test(text))){
         const d=foldRun(el,'reading-extra');d.dataset.readingExtra=el.id==='hams-8e'?'hams':'israel';late.push(d);
         if(d.dataset.readingExtra==='hams'){
           const note=d.querySelector('.hams-notes-intro');
@@ -631,44 +626,15 @@ window.HazzardReading = (() => {
         }
       }
     }
-    // When the source has its own short layer, it wins. Otherwise expose complete original teaching passages.
-    let needPoint=true,heading=null,mainHeading=null;
-    for(const el of [...copy.children]){
-      if(el===title||el.dataset.readingQuickOnly||el.matches('[hidden],[data-reader-metadata],.reading-past-list,details.study-test,details.study-cram,details.study-numbers,.reading-extra,.revision-switch,.study-flashcards'))continue;
-      if(el.matches('h2,h3')){heading=el;if(el.matches('h2'))mainHeading=el;needPoint=true;continue;}
-      if(!authored&&needPoint&&el.matches('p,ul,ol,div[dir],details.study-group[data-study-group="summary"]')){
-        let point=el.matches('div[dir]')?el.querySelector(':scope>p,:scope>ul,:scope>ol'):el;
-        if(!point||point.matches('.study-tested-line,.study-question-row,.reading-tested-former')||clean(point.textContent).length<50)continue;
-        point.dataset.readingPoint='1';el.dataset.readingPoint='1';
-        if(point!==el){for(const kid of el.children)if(kid!==point)kid.dataset.readingFullOnly='1';}
-        if(heading){heading.dataset.readingPoint='1';heading=null;}
-        if(mainHeading)mainHeading.dataset.readingPoint="1";
-        needPoint=false;continue;
-      }
-    }
-    for(const el of copy.children){
-      if(el!==title&&!el.dataset.readingQuickOnly&&!el.dataset.readingPoint&&!el.matches('[data-reading-extra],.revision-switch,details.study-test,.study-flashcards'))
-        el.dataset.readingFullOnly='1';
-    }
-    for(const e of [numbers,hooks,...late.sort((a,b)=>['hams','israel','quirks'].indexOf(a.dataset.readingExtra)-['hams','israel','quirks'].indexOf(b.dataset.readingExtra)),test].filter(Boolean))copy.append(e);
-    if(test)delete test.dataset.readingFullOnly;
+    for(const e of [numbers,hooks,...late,test].filter(Boolean))copy.append(e);
     for(const box of copy.querySelectorAll('details.study-current-practice'))box.open=false;
     for(const group of copy.querySelectorAll('.chapter-exam-membership'))group.classList.add('reading-past-list');
     for(const group of copy.querySelectorAll('details.study-group[data-study-group="exams"]'))group.classList.add('reading-past-list');
     let update=0;copy.addEventListener('toggle',e=>{
-      if(e.target===numbers)placeDigestRows(copy,copy.dataset.summaryMode==='quick');
       if(e.target.open&&!update){update=requestAnimationFrame(()=>{update=0;expandFirst(copy);});}
     },true);
     numberedItems(copy,register);limitBold(copy);sourceSections(copy);
     for(const part of copy.querySelectorAll('details.study-group,details.study-numbers,details.study-current-practice,details.reading-extra,.law-lesson'))sourceSections(part);
-    if(!authored&&!he)buildDigest(copy,numbers||copy.querySelector('details.study-group[data-study-group="summary"]'),he);
-    if(lead?.hasAttribute('data-reading-point')&&!lead.hasAttribute('data-reading-full-only')){
-      lead.dataset.readingQuickOnly='1';lead.dataset.summaryLead='';
-    }else if(lead&&authored&&!lead.hasAttribute('data-reading-quick-only')&&originals.some(el=>
-      el!==lead&&el.matches('p[data-reading-quick-only]')&&clean(el.textContent)===clean(lead.textContent)
-    )){
-      lead.dataset.readingQuickOnly='1';lead.dataset.summaryLead='';
-    }
     for(const list of copy.querySelectorAll('ul,ol')){
       for(const row of list.children){
         const walker=document.createTreeWalker(row,NodeFilter.SHOW_TEXT);
@@ -681,62 +647,47 @@ window.HazzardReading = (() => {
         rest.before(original);original.append(node);
       }
     }
-    for(const intro of copy.querySelectorAll(':scope>.note,:scope>blockquote')){
-      if(/^Excluded from the IMA|not on the.*syllabus/i.test(clean(intro.textContent)))delete intro.dataset.readingFullOnly;
+    if(numbers){
+      const lists=[...numbers.querySelectorAll('ul,ol')];
+      // Keep the existing Key numbers table shape and saved table identities.
+      const retainedLists=!authored&&!he&&lists.some(list=>
+        !list.parentElement.closest('li,ul,ol,details.study-current-practice')&&
+        [...list.children].some(el=>el.matches('li')&&!el.querySelector('ul,ol,details')&&!/^Current practice\b/i.test(clean(el.textContent))));
+      if(!retainedLists)for(const list of lists)tableFor(list,he);
     }
-    if(numbers&&!digests.has(copy))for(const list of [...numbers.querySelectorAll('ul,ol')])tableFor(list,he);
     if(he)comparePopulation(copy);
-    cleanSourceGaps(copy);
-  }
-  const digests=new WeakMap();
-  function buildDigest(copy,numbers,he){
-    if(!numbers)return;
-    const digest=document.createElement('section');digest.className='reading-digest';digest.dataset.readingQuickOnly='1';digest.dir=he?'rtl':'auto';
-    const moves=[];
-    const candidates=[...numbers.querySelectorAll('ul,ol')].filter(list=>!list.parentElement.closest('li,ul,ol,details.study-current-practice'));
-    for(const list of candidates){
-      const rows=[...list.children].filter(el=>el.matches('li')&&!el.querySelector('ul,ol,details')&&!/^Current practice\b/i.test(clean(el.textContent)));
-      if(!rows.length)continue;
-      const prev=list.previousElementSibling;
-      const named=prev?.matches('h2,h3,h4,p')&&!prev.querySelector('a,details')&&clean(prev.textContent).length<85;
-       const heading=named?meta('h2','reading-digest-heading',clean(prev.textContent)):null;
-      const ul=document.createElement('ul');ul.className='reading-digest-points';ul.dir=he?'rtl':'auto';
-      const sources=new Map();
-      for(const row of rows.slice(0,candidates.length>1?2:6)){
-        const anchor=document.createComment('summary point');row.before(anchor);moves.push({row,anchor,ul});
-        for(const cite of row.querySelectorAll('.reading-source-former, a.pg-cite, a.cite-line')){
-          if(!proseOnly(cite))continue;
-          const links=cite.matches('a[href]')?[cite]:[...cite.querySelectorAll('a[href]')];
-          for(const link of links){const href=link.getAttribute('href'),m=href.match(/[?&]chapter=(\d+)#p(\d+)$/);
-            if(m)sources.set(href,{text:sourceLabel(link),href,chapter:m[1],page:Number(m[2])});
-            else sources.set(href,{text:sourceLabel(link),href});}
-          if(!links.length){const t=sourceLabel(cite);if(t)sources.set(t,{text:t,context:clean(row.textContent)});}
-        }
+    const extras=[numbers,hooks,...late.filter(el=>el.dataset.readingExtra==='quirks'),
+      ...late.filter(el=>el.dataset.readingExtra==='israel'||el.dataset.readingExtra==='exam-topics')].filter(Boolean);
+    const hams=late.find(el=>el.dataset.readingExtra==='hams');
+    const exams=new Map();
+    for(const el of copy.querySelectorAll('.reading-past-list,.chapter-exam-membership,.exam-evidence')){
+      for(const [id] of [...questionIds(el),...(HazzardEvidence.badgeEntries(el)||[])])exams.set(id,'');
+    }
+    for(const a of copy.querySelectorAll('a.reading-asked')){
+      for(const id of (new URL(a.href).searchParams.get('session')||'').split(',')){
+        if(/^mcq-[\da-f]{24}$/.test(id))exams.set(id,'');
       }
-       if(heading)digest.append(heading);
-       digest.append(ul);if(sources.size)digest.append(sourceFooter(sources,new Map(),he));
     }
-    if(!moves.length)return;
-    const first=copy.querySelector(':scope>p[data-reading-point]');
-    for(const el of [...copy.children]){
-      if(el===first)continue;
-      if(el.hasAttribute('data-reading-point')||el.matches('.reading-section-footer'))el.dataset.readingFullOnly='1';
+    const examBlock=exams.size?meta('section','revision-exams',''):null;
+    if(examBlock)examBlock.append(asked(exams));
+    const revision=[...extras,examBlock,hams].filter(Boolean);
+    for(const el of copy.children){
+      if(el!==title&&!revision.includes(el))el.dataset.readingFullOnly='1';
     }
-    (first||copy.querySelector('h1')).after(digest);
-    digests.set(copy,{moves,numbers});
-  }
-  function placeDigestRows(copy,quick){
-    const digest=digests.get(copy);
-    if(!digest)return;
-    for(const {row,anchor,ul} of digest.moves){
-      if(quick&&!digest.numbers.open){if(row.parentElement!==ul)ul.append(row);}
-      else if(copy.contains(anchor)&&anchor.nextSibling!==row)anchor.after(row);
+    for(const el of revision)copy.append(el);
+    for(const el of revision)el.dataset.readingQuickOnly='1';
+    if(!revision.length){
+      const fallback=meta('p','revision-empty','Nothing extra beyond the Summary for this chapter. ');
+      fallback.dataset.readingQuickOnly='1';
+      const link=makeLink('Open Summary','?chapter='+encodeURIComponent(ch)+'&focus=full','reading-mode-link');
+      link.dataset.summaryMode='full';
+      fallback.append(link);copy.append(fallback);
     }
+    cleanSourceGaps(copy);
   }
   function mode(copy,want){
     const value=want?'quick':'full';
     if(!copy?.dataset.readingArranged)return;
-    if(copy.dataset.summaryMode!==value)placeDigestRows(copy,want);
     copy.dataset.summaryMode=value;
     for(const a of copy.querySelectorAll('.reading-mode-link')){
       if(a.dataset.summaryMode===value)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
@@ -802,7 +753,8 @@ window.HazzardReading = (() => {
       if(!selfChecks)box.classList.add('reading-past-list');
       else for(const links of box.querySelectorAll('.study-question-row,.chapter-exam-membership'))links.classList.add('reading-past-list');
     }
-    const test=makeLink('Test yourself','?chapter='+encodeURIComponent(study)+'&view=questions&kind=all','reading-test-action');
+    const test=makeLink('Questions','?chapter='+encodeURIComponent(study)+'&view=questions&kind=all','reading-test-action');
+    test.setAttribute('aria-label','Chapter questions');
     test.insertAdjacentHTML('afterbegin',HazzardIcon('question'));
     nav.append(test);
     window.HazzardStudyHome.libraryStats().then(({stats,evidence,law,articles})=>{
@@ -810,6 +762,7 @@ window.HazzardReading = (() => {
       const flags=HazzardMCQ.rawValue(HazzardMCQ.FLAGS_KEY,HazzardMCQ.validFlags,()=>({version:1,flags:{}})).flags;
       const count=stats.all.filter(q=>((base!=='articles'&&String(q.chapter)===base)||linked.has(q.id))&&!q.retired&&!HazzardMCQ.excluded(q.id)&&!HazzardMCQ.standoutHidden(q.id)&&!HazzardMCQ.bad(q.id)&&!(flags[q.id]?.hidden&&flags[q.id].scopes.includes('chapter:'+base))).length;
       test.append(' ('+count+')');
+      test.setAttribute('aria-label','Chapter questions ('+count+')');
     }).catch(()=>{});
     if(next){
       const link=makeLink('Next chapter','?chapter='+encodeURIComponent(nextId),'reading-end-link');
@@ -935,6 +888,7 @@ window.HazzardReading = (() => {
     const references=sourceFooter(pages,new Map(),false);
     const final=references.querySelector('details')||disclosure('Sources','reading-sources');
     final.classList.add('chapter-sources');final.dataset.readerMetadata='chapter-sources';final.dir='ltr';
+    if(copy.dataset.readingArranged)final.dataset.readingFullOnly='1';
     const seen=new Set();
     for(const fold of folds){
       const entries=[...fold.childNodes].filter(node=>!node.matches?.('summary,[hidden],details:is(.reading-sources,.law-sources,.clinical-sources,.read-references)')&&(node.nodeType!==3||node.textContent.trim()));

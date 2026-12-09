@@ -150,7 +150,7 @@ window.HazzardSections = (() => {
   function sectionNodes(copy) {
     // Source cards and study Memory aids belong in the chapter outline.
     return [...copy.querySelectorAll(headings + ',' + cardTitles)].filter(node => {
-      if (!HazzardChapterContent.isProseNode(node)||node.closest('.sr-only,[hidden],.reading-past-list,.reading-end-test,.reading-section-footer')||node.matches('h1'))return false;
+       if (!HazzardChapterContent.isProseNode(node)||window.HazzardRevisionFocus?.hides(node)||node.closest('.sr-only,[hidden],.reading-past-list,.reading-end-test,.reading-section-footer')||node.matches('h1'))return false;
       if (node.matches('#chapter-cram > summary') && node.parentElement?.querySelector('#memory-aids')) return false;
       return !node.closest('[data-reader-metadata]') || node.closest('.law-cards,#memory-aids,#chapter-cram,.chapter-exam-membership[data-exam-list-standalone]');
     });
@@ -245,7 +245,8 @@ window.HazzardSections = (() => {
       button.dir = isHe ? 'rtl' : 'auto';
       item.dir = isHe ? 'rtl' : 'auto';
       button.dataset.jump = row.heading.id;
-      button.className = 'reader-section-link';
+       button.className = 'reader-section-link';
+       button.setAttribute('aria-label','Jump to '+row.title);
       button.replaceChildren(name, count);
       item.className = row.level > 2 ? 'section-nested' : '';
       item.replaceChildren(button);
@@ -262,12 +263,13 @@ window.HazzardSections = (() => {
       const head = document.createElement('div'), toggle = document.createElement('button'), nested = document.createElement('ul');
       head.className = 'section-group-head';
       toggle.type = 'button';
-      toggle.className = 'section-group-toggle';
+       toggle.className = 'section-group-toggle';
       toggle.setAttribute('aria-label', (cram ? 'Memory hooks' : 'Sub-sections') + ' of ' + row.title);
       if (cram) {
         // The Cram group is one row that opens to its card titles.
-        delete button.dataset.jump;
-        button.dataset.groupToggle = '';
+         delete button.dataset.jump;
+         button.dataset.groupToggle = '';
+         button.setAttribute('aria-label','Show Memory hooks');
         toggle.tabIndex = -1;
         toggle.setAttribute('aria-hidden', 'true');
       }

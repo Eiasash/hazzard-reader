@@ -82,7 +82,15 @@ window.HazzardStats=(()=>{
       return true;
     };
     const measure=list=>{const done=list.filter(answered),n=done.length,c=ready?done.filter(clean).length:0;return {total:list.length,answered:n,clean:c,rate:n?c/n:null};};
-    return {s,all,questions,changes,ready,eligible,answered,clean,measure};
+    const missedFirst=q=>{
+      if(!answered(q))return false;
+      const cutoff=changedAt(q)||0;
+      const first=s.log.value?.[q.id]?.find(event=>event[4]==='answer'&&event[2]===1&&!event[5]&&(event[0]+1)*60000>cutoff);
+      if(first)return first[1]==='w';
+      const answer=HazzardChanged.priorAnswer(q,s.answers.value[q.id]);
+      return !q.accepted.includes(answer.selected);
+    };
+    return {s,all,questions,changes,ready,eligible,answered,clean,measure,missedFirst};
   }
   // One rule for every first-try percentage: shown only when it rests on at least 10 answers (Eias, 06.12).
   const MIN_FIRST_TRY=10;
@@ -139,7 +147,7 @@ window.HazzardStats=(()=>{
   function overview(m){
     if(!m.ready)return '<p>Saved progress is unavailable.</p>';
     const coverage=officialCoverage(m),score=m.measure(coverage.current),rate=firstTry(score);
-    return (rate.enough?donut(score.clean,score.answered,'Right first time','Past-exam questions'):'')+'<p class="exam-coverage"><strong>'+ratio(coverage.answered,coverage.total)+'</strong> past-exam questions answered</p>'+
+    return (rate.enough?donut(score.clean,score.answered,'Right first time',number(score.clean)+' of '+number(score.answered)+' answered past-exam questions'):'')+'<p class="exam-coverage"><strong>'+ratio(coverage.answered,coverage.total)+'</strong> past-exam questions answered</p>'+
       '<progress aria-label="Past-exam questions answered" max="'+(coverage.total||1)+'" value="'+coverage.answered+'"></progress>'+
       '<details class="stats-more"><summary>By exam track</summary><p>Subspecialty exam · '+ratio(coverage.subspecialty.answered,coverage.subspecialty.total)+
       ' answered</p><p>Basic track exam · '+ratio(coverage.basic.answered,coverage.basic.total)+' answered</p></details>';
@@ -151,11 +159,17 @@ window.HazzardStats=(()=>{
   function weakMeasure(m,live,fixed,r){const list=fixed.filter(q=>live.has(q.id)),row={...r,list,...m.measure(list),total:fixed.length};row.frequency=row.total/8;row.risk=row.frequency*(1-(row.clean+1.95)/(row.answered+3));return row;}
   // A topic is ranked as a weak spot only from 20 answers (Eias, 06.12); from 10 it shows its percentage without being ranked.
   const MIN_WEAK=20;
-  function topicRows(data,m){const official=officialCoverage(m).available,live=new Set(m.questions.map(q=>q.id)),rows=[];
+  function topicRows(data,m,pool=officialCoverage(m).available){const live=new Set(m.questions.map(q=>q.id)),rows=[];
     const row=(fixed,r)=>rows.push(weakMeasure(m,live,fixed,r));
-    for(const[id,name]of Object.entries(data.topics))row(official.filter(q=>M().membership(q).map(String).includes(id)),{id,name:M().topicName(name)});
-    for(const[id,name,key]of [['law','Israeli law & ethics','israeliLawEthics'],['articles','Required articles','suppliedArticles']]){const ids=new Set((data.collections[key]?.ids||[]).map(M().currentId));row(official.filter(q=>ids.has(q.id)),{id,name,collection:true});}
-    return rows.filter(r=>r.total>0).sort((a,b)=>b.risk-a.risk||a.name.localeCompare(b.name));
+    for(const[id,name]of Object.entries(data.topics))row(pool.filter(q=>M().membership(q).map(String).includes(id)),{id,name:M().topicName(name)});
+    for(const[id,name,key]of [['law','Israeli law & ethics','israeliLawEthics'],['articles','Required articles','suppliedArticles']]){const ids=new Set((data.collections[key]?.ids||[]).map(M().currentId));row(pool.filter(q=>ids.has(q.id)),{id,name,collection:true});}
+    return rows.sort((a,b)=>b.risk-a.risk||a.name.localeCompare(b.name));
+  }
+  async function missedTopics(){
+    const data=await files(),m=model(data);
+    if(!m.ready)throw Error('Topic results unavailable.');
+    return topicRows(data,m,m.questions.filter(q=>!M().excluded(q.id))).map(row=>({...row,missed:row.list.filter(m.missedFirst).map(q=>q.id)}))
+      .sort((a,b)=>b.missed.length-a.missed.length||a.name.localeCompare(b.name));
   }
   const rankedWeak=(data,m)=>topicRows(data,m).filter(r=>r.answered>=MIN_WEAK&&r.rate<.8);
   const untriedTopics=(data,m)=>topicRows(data,m).filter(r=>r.answered<MIN_WEAK);
@@ -197,17 +211,21 @@ window.HazzardStats=(()=>{
     if(!m.ready)return '<p>Topic results unavailable.</p>';
     const rows=topicRows(data,m);
     const row=r=>{
-      const rate=firstTry(r);
-      return '<a class="topic-performance-row" href="?chapter=bank&amp;statsFilter='+encodeURIComponent(r.id)+'"><span dir="auto">'+esc(r.name)+'</span><small>'+ratio(r.answered,r.total)+' answered'+(rate.enough?' · '+rate.label:'')+'</small>'+
+      const rate=r.answered>=5?{enough:true,label:Math.round(r.rate*100)+'% right first time'}:firstTry(r);
+      return '<a class="topic-performance-row'+(r.answered?'':' topic-unanswered')+'" href="?chapter=bank&amp;statsFilter='+encodeURIComponent(r.id)+'"><span dir="auto">'+esc(r.name)+'</span><small>'+ratio(r.answered,r.total)+' answered'+(rate.enough?' · '+rate.label:'')+'</small>'+
         (rate.enough?'<progress value="'+r.clean+'" max="'+r.answered+'" aria-label="Right first time"></progress>':'')+'</a>';
     };
     const performance=rows.sort((a,b)=>{
-      const qualifiesA=a.answered>=MIN_WEAK,qualifiesB=b.answered>=MIN_WEAK;
-      return Number(qualifiesB)-Number(qualifiesA)||(qualifiesA&&qualifiesB?a.rate-b.rate:0)||a.name.localeCompare(b.name);
+      const qualifiesA=a.answered>=5,qualifiesB=b.answered>=5;
+      return Number(qualifiesB)-Number(qualifiesA)||Number(Boolean(b.answered))-Number(Boolean(a.answered))||
+        (qualifiesA&&qualifiesB?a.rate-b.rate:0)||a.name.localeCompare(b.name);
     });
     const hasWeakTopics=performance.some(r=>r.answered>=MIN_WEAK&&r.rate<.8);
+    const first=performance.filter(r=>r.answered>=5).slice(0,10);
+    const remaining=performance.filter(r=>!first.includes(r));
     return '<details class="stats-more" id="stats-weak"><summary>By topic</summary>'+
-      (hasWeakTopics?'<a class="quiet" href="#" data-weak-drill>Practise a mix of weak topics</a>':'')+performance.map(row).join('')+'</details>';
+      first.map(row).join('')+'<details class="stats-more"><summary>Show all topics</summary>'+
+      (hasWeakTopics?'<a class="quiet" href="#" data-weak-drill>Practise a mix of weak topics</a>':'')+remaining.map(row).join('')+'</details></details>';
   }
   // Home and Progress use the same past-exam pool.
   async function headline(){
@@ -216,7 +234,7 @@ window.HazzardStats=(()=>{
     // tone: the colour band the Progress pills use (red below 60%, amber below 80%, else green).
     const tone=f=>f.enough?(f.percent<BANDS.amber?'red':f.percent<BANDS.green?'amber':'green'):'';
     const acc=firstTry(r),weak=top?firstTry(top):null;
-    return {accuracy:{...acc,tone:tone(acc),answered:r.answered,missed:r.answered-r.clean},
+    return {accuracy:{...acc,tone:tone(acc),answered:r.answered,clean:r.clean,missed:r.answered-r.clean},
       weakest:top?{id:top.id,name:top.name,answered:top.answered,...weak,tone:tone(weak)}:null};
   }
   // 20 official subspecialty questions, unanswered or missed, from the three top-ranked topics.
@@ -273,7 +291,14 @@ window.HazzardStats=(()=>{
     }
   }
   async function open(viewport,snap=null){const ticket=++openTicket;active=true;let host=document.getElementById('statsViewport');if(!host){host=document.createElement('section');host.id='statsViewport';host.setAttribute('aria-label','Progress');viewport.append(host);}host.hidden=false;const recovery=()=>window.HazzardStorage?HazzardStorage.recoveryHTML(null):'';host.innerHTML='<div class="mcq-page"><h1 class="stats-screen-title">Progress</h1>'+recovery()+'<p>Loading\u2026</p></div>';
-    try{const data=await files();if(ticket!==openTicket||!host.isConnected)return;const m=model(data),weak=weakTopics(data,m);
+     try{const data=await files();if(ticket!==openTicket||!host.isConnected)return;const m=model(data),weak=weakTopics(data,m);
+       if(location.hash==='#weak-spots'){
+         host.innerHTML='<div class="mcq-page stats-page"><section id="weak-spots"></section></div>';
+         await HazzardLoadScript('js/mistake-cards.js');
+         if(ticket===openTicket&&host.isConnected)await HazzardMistakeCards.renderList(host.querySelector('#weak-spots'));
+         if(snap)restoreState(snap);
+         return;
+       }
        host.innerHTML='<div class="mcq-page stats-page"><h1 class="stats-screen-title">Progress</h1>'+recovery()+section('overview','Exam progress'+HazzardTip('tipStatsCount','About these counts','Chapters count once marked read. Changed questions count again after you redo them.'),overview(m))+weak+'<section class="stats-weak-spots" id="weak-spots" tabindex="-1"></section></div>';
       const spots=host.querySelector('.stats-weak-spots');
        HazzardLoadScript('js/mistake-cards.js').then(()=>HazzardMistakeCards.renderList(spots)).then(()=>{
@@ -283,5 +308,5 @@ window.HazzardStats=(()=>{
   }
   async function chapter(chapter,evidence){try{const lib=window.HazzardHomeSummary?await HazzardStudyHome.libraryStats():await files().then(stats=>({stats,law:stats.collections?.israeliLawEthics?.ids||null,articles:stats.collections?.suppliedArticles?.ids||null})),m=model(lib.stats);if(!m.ready)return 'record unavailable';const r=chapterMeasure(chapter,evidence,m,lib.law,lib.articles);return count(r,r.total);}catch{return 'record unavailable';}}
   addEventListener('hazzard-saved-change',()=>{const host=document.getElementById('statsViewport');if(!active||!host)return;try{const saved=M().readSaved();for(const b of host.querySelectorAll('[data-revision="topics"]')){const on=!!saved.topics[b.dataset.revisionIds]?.saved;b.textContent=on?'\u2605':'\u2606';b.setAttribute('aria-label',on?'Topic saved':'Save topic');b.title=on?'Topic saved':'Save topic';b.setAttribute('aria-pressed',String(on));}}catch{}});
-  return {get active(){return active;},open,close,captureState,restoreState,chapter,firstTry,chapterMeasure,flaggedInChapter,files,snapshot,model,officialCoverage,officialMissedIds,week,weakDrillURL,rankChapters,cramOrder,headline};
+  return {get active(){return active;},open,close,captureState,restoreState,chapter,firstTry,chapterMeasure,flaggedInChapter,files,snapshot,model,officialCoverage,officialMissedIds,week,weakDrillURL,missedTopics,rankChapters,cramOrder,headline};
 })();

@@ -126,7 +126,11 @@ window.HazzardStudyHome = (() => {
         meter('homeRead',reading?.[0].read,reading?.[0].total);
         meter('homeStudied',reading?.[1].read,reading?.[1].total);
         meter('homeAnswered',answered,total);
-        element('homeFirstTry').textContent=accuracy.percent+'%';
+        const accuracyLabel=element('homeFirstTry');
+        accuracyLabel.textContent=accuracy.percent+'%';
+        const caption=card.querySelector('.home-ring>span');
+        caption.replaceChildren('Right first time',document.createElement('small'));
+        caption.lastElementChild.textContent=measure.clean+' of '+measure.answered+' answered';
         element('homeArc').setAttribute('stroke-dasharray',accuracy.percent+' 100');
         const completed=(reading||[]).filter(row=>Number.isInteger(row.read)&&row.total>0)
           .map(row=>row.read+' of '+row.total+' '+row.label.toLowerCase());

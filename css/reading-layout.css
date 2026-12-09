@@ -45,11 +45,6 @@ body #reader #copy p:has(>.reading-source-former:only-child):not(:has(.reading-r
 #copy .reading-byline {margin:0 0 .85em}
 #copy .reading-byline>p {display:inline;font:inherit;margin:0}
 .reading-abbr-first {font:inherit}
-#copy .reading-digest {max-inline-size:70ch;margin:0}
-#copy .reading-digest-heading {font:600 var(--type-heading)/1.35 var(--ui);margin:1.15em 0 .45em;padding:0;border:0}
-#copy .reading-digest-points {padding-inline-start:1.2em;margin:0}
-#copy .reading-digest-points>li {margin:.45em 0}
-#copy .reading-digest-points p {margin:0}
 #copy .reading-number-table,#cramBody .reading-number-table {width:100%;table-layout:auto;border-collapse:collapse;margin:.55em 0;font:400 var(--type-body)/1.45 var(--ui)}
 .reading-number-table th,.reading-number-table td {text-align:start;vertical-align:top;border-bottom:1px solid var(--rule);padding:8px 6px;overflow-wrap:anywhere}
 .reading-number-table th {width:34%;font-weight:600}
@@ -125,7 +120,7 @@ body #reader #copy .reading-sources .reading-page-trigger,#panel .reading-source
 :is(.reading-copy,.mcq-explanation,#tableViewer) :is(td,th) {border-block-end:1px solid var(--rule);vertical-align:top;text-align:start}
 :is(#copy[data-summary-mode],#tableViewer) tbody tr>:first-child {font-weight:600}
 :is(.reading-copy,.mcq-explanation,#tableViewer) tbody tr:nth-child(even)>* {background-color:var(--soft)}
-:is(.table-wide,#tableViewer .table-scroll) tr>:first-child {position:sticky;inset-inline-start:0;z-index:1;background:var(--surface);box-shadow:1px 0 var(--rule)}
+ .table-wide tr>:first-child {position:sticky;inset-inline-start:0;z-index:1;background:var(--surface);box-shadow:1px 0 var(--rule)}
 .reading-copy figure {margin-inline:0}
 .reading-copy figure>img,.reading-copy .reader-plate img {display:block;max-inline-size:100%;height:auto;margin-inline:auto;cursor:zoom-in}
 .reading-copy figure figcaption {margin-block-start:.4em;font:400 var(--small)/1.45 var(--ui);color:var(--muted)}
@@ -166,7 +161,15 @@ body #reader .reading-end-actions .reading-toggle {margin:0;min-width:0;white-sp
 #copy .book-section-notes>summary{width:fit-content;max-width:100%;min-height:36px;cursor:pointer;color:var(--muted);font:600 var(--type-small)/1.4 var(--ui);align-content:center}
 #copy .book-note-entry{margin:.5em 0}
 body #reader #copy[data-chapter-id^=law] :is(.section-sources,.reading-sources,.law-sources,.study-locator) a[href],
-body #reader #copy[data-chapter-id^=law] a:is(.cite-line,.pg-cite) {display:inline-block!important;max-inline-size:100%!important;white-space:nowrap!important;overflow:hidden;text-overflow:ellipsis;vertical-align:bottom;direction:rtl;unicode-bidi:isolate}
+ body #reader #copy[data-chapter-id^=law] a:is(.cite-line,.pg-cite):not(.reading-source-former) {display:inline-flex!important;align-items:center;min-block-size:40px;max-inline-size:100%!important;white-space:normal!important;overflow-wrap:anywhere;vertical-align:middle;direction:rtl;unicode-bidi:isolate;font-size:max(13px,var(--type-label))}
+ body #reader #copy[data-chapter-id=law] :is(.chapter-sources,.law-source-directory) a[href]:not(.reading-source-former) {
+   display:flex!important;align-items:center;min-block-size:44px!important;width:fit-content;max-inline-size:100%;white-space:normal!important;font-size:max(13px,var(--type-label))!important
+ }
+ #copy .revision-exams {margin-block:8px}
+ #copy .bidi-comparison,
+ #copy [dir=rtl] [data-bidi-edge=both]:has(.reading-abbr-first) {
+   display:inline-block;max-inline-size:100%;direction:ltr;unicode-bidi:isolate
+ }
 
 #copy .law-source-title :is(bdi[dir=ltr],[data-bidi-edge=both]){white-space:nowrap;unicode-bidi:isolate}
 

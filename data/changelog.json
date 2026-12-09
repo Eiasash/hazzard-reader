@@ -2,6 +2,11 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v586",
+      "date": "2026-12-09",
+      "changes": ["Revision focuses on extras, tables read as cards on phones, and Weak spots groups misses by topic."]
+    },
+    {
       "version": "v585",
       "date": "2026-12-09",
       "changes": ["Simpler study screens, questions grouped by exam, and source labels for Notebook saves."]

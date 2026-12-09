@@ -160,16 +160,16 @@ def steps(page, url):
     pools = page.locator('.test-pool-row')
     pools.first.wait_for()
     yield ('Choose questions',
-           'In Create a test, choose Review later for saved or unsure questions, Missed to try errors again, or a chapter or topic.',
+           'In Create a test, choose Saved questions for saved or unsure questions, Missed to try errors again, or a chapter or topic.',
            550, [box(page, '[data-mock-status="review"]')], [])
 
-    go('?chapter=58s&focus=full', 1500)
+    go('?chapter=58s&focus=revision', 1500)
     first_numbers = '#study-key-numbers > summary'
     page.locator(first_numbers).first.wait_for()
     page.locator(first_numbers).first.evaluate("e=>e.scrollIntoView({block:'center'})")
     settle(page, 300)
     yield ('Review key numbers',
-           'Open Key numbers within the chapter for its figures and thresholds.',
+           'In Revision, open Key numbers for the chapter’s figures and thresholds.',
            HEIGHT, [box(page, first_numbers)], [])
 
     go('?practice=1', 1200)
@@ -178,14 +178,14 @@ def steps(page, url):
     top = max(0, int(min(create_test[1], past_exam[1])) - 200)
     bottom = min(HEIGHT, int(max(create_test[1]+create_test[3], past_exam[1]+past_exam[3])) + 30)
     yield ('Create a test or sit a past exam',
-           'In Practice, choose Create a test to select topics, length and mode. Choose Past exams for a complete official paper.',
+           'In Practice, choose Create a test to select topics, length and mode. In Past exams, choose a sitting and check its details before tapping Start exam.',
            (top, bottom - top), [create_test, past_exam], [])
 
     go('?chapter=drugs&via=practice', 1500)
     page.locator('#drugSearch').fill('Donepezil'); page.wait_for_timeout(1300)
     page.locator('summary', has_text='Donepezil').first.click(); page.wait_for_timeout(1000)
     yield ('Look up a medicine',
-           'In Practice, open Medicines. Search by medicine name or tap a letter. Expand a medicine to find book pages, questions and Israeli brand names where available.',
+           'Open Medicines in Practice. Search for a medicine or choose Jump to letter. Expand a medicine for Israeli brands, book passages and linked questions.',
            500, [box(page, '#drugSearch')], [])
 
     go('?tab=settings', 1200)
@@ -259,7 +259,11 @@ img{display:block;width:100%;height:auto}
 :root[data-theme=dark] figure img{filter:brightness(.81)}
 figure svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;fill:none;stroke:%(mark)s;stroke-width:3px;stroke-linecap:round}
 figure svg *{vector-effect:non-scaling-stroke}
-section p{margin:0}
+ section p{margin:0}
+ .guide-contents {margin-block-end:24px}
+ .guide-contents ol {padding-inline-start:1.55em;margin:4px 0}
+ .guide-contents a {display:inline-flex;min-height:36px;align-items:center}
+ section[id] {scroll-margin-block-start:60px}
 </style>
 <link rel="stylesheet" href="css/reader-theme.css">
 <link rel="stylesheet" href="css/reader-chrome.css">
@@ -269,7 +273,7 @@ section p{margin:0}
 <header id="chapterHeader"><a id="navBack" href="./?home=1" aria-label="Back to Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 4-8 8 8 8"/></svg></a><div class="nav-page-title"><h1>Reader guide</h1></div></header>
 <main>
 <p>The orange outlines show where to tap.</p>
-%(steps)s</main>
+%(contents)s%(steps)s</main>
 <div id="bottomSlot"><nav id="appTabs" aria-label="Main navigation">
 <a href="./?home=1" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v12h14V9M10 21v-7h4v7"/></svg><span>Home</span></a>
 <a href="./?tab=chapters"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h7l2 2 2-2h7v15h-7l-2 2-2-2H3zM12 6v15"/></svg><span>Chapters</span></a>
@@ -289,15 +293,18 @@ def main():
     server.daemon_threads = True
     Thread(target=server.serve_forever, daemon=True).start()
     url = 'http://127.0.0.1:%d/' % server.server_port
-    sections, total = [], 0
+    sections, contents, total = [], [], 0
     with sync_playwright() as pw:
         browser = pw.chromium.launch(executable_path=CHROME, headless=True)
         ctx = browser.new_context(viewport={'width': WIDTH, 'height': HEIGHT}, device_scale_factor=SCALE, color_scheme='light', service_workers='block')
         page = ctx.new_page()
         for number, (title, text, height, boxes, arrows) in enumerate(steps(page, url), 1):
             name = 'guide/%02d.webp' % number
+            anchor = 'step-%d' % number
+            contents.append('<li><a href="#%s">%s</a></li>' % (anchor, html.escape(title)))
             if only and number not in only:
-                sections.append(re.search(r'<section><h2>%d\. .*?</section>\n' % number, kept, re.S).group(0))
+                section = re.search(r'<section(?: id="step-\d+")?><h2>%d\. .*?</section>\n' % number, kept, re.S).group(0)
+                sections.append(re.sub(r'^<section[^>]*>', '<section id="%s">' % anchor, section))
                 total += (ROOT / name).stat().st_size
                 continue
             top = 0
@@ -308,12 +315,13 @@ def main():
             (ROOT / name).write_bytes(data)
             total += len(data)
             alt = 'Screenshot for step %d, %s; the orange marks show where to tap.' % (number, title)
-            sections.append('<section><h2>%d. %s</h2><figure><img src="%s" alt="%s" width="%d" height="%d" loading="lazy" decoding="async">%s</figure><p>%s</p></section>\n'
-                            % (number, html.escape(title), name, html.escape(alt), w, h, overlay(height, boxes, arrows), html.escape(text)))
+            sections.append('<section id="%s"><h2>%d. %s</h2><figure><img src="%s" alt="%s" width="%d" height="%d" loading="lazy" decoding="async">%s</figure><p>%s</p></section>\n'
+                            % (anchor, number, html.escape(title), name, html.escape(alt), w, h, overlay(height, boxes, arrows), html.escape(text)))
             print('%s %6d bytes  %s' % (name, len(data), title))
         browser.close()
     server.shutdown()
-    page_html = PAGE.replace('%(mark)s', MARK).replace('%(steps)s', ''.join(sections))
+    navigation = '<nav class="guide-contents" aria-label="Guide contents"><h2>Contents</h2><ol>' + ''.join(contents) + '</ol></nav>\n'
+    page_html = PAGE.replace('%(mark)s', MARK).replace('%(contents)s', navigation).replace('%(steps)s', ''.join(sections))
     (ROOT / 'guide.html').write_text(page_html, encoding='utf-8', newline='\n')
     total += len(page_html.encode('utf-8'))
     print('guide.html %d bytes; guide total %d bytes in %d pictures' % (len(page_html.encode('utf-8')), total, len(sections)))
