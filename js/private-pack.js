@@ -318,7 +318,7 @@ async function renderHome(message = '') {
   const status = el('p', {class: 'pp-meta pp-status', role: 'status', text: message});
   const input = el('input', {type: 'file', accept: '.json,application/json', hidden: true});
   const importButton = el('button', {type: 'button', class: packs.length ? '' : 'pp-primary'},
-    el('span', {text: packs.length ? 'Import another pack' : 'Import pack'}));
+    el('span', {text: packs.length ? 'Import another pack' : 'Import a .json pack'}));
   importButton.addEventListener('click', () => input.click());
   input.addEventListener('change', async () => {
     const file = input.files?.[0]; input.value = '';
@@ -343,7 +343,7 @@ async function renderHome(message = '') {
     el('p', {class: 'pp-intro', text: 'Import a pack to add its questions to Questions and its notes to chapter summaries. The pack stays on this device and works offline.'}),
     ...cards,
     el('section', {class: 'pp-import', 'aria-label': 'Import'}, importButton, input, status,
-      el('p', {class: 'pp-meta', text: 'Choose a .json pack file from this device. Keep the file to restore the pack on another device.'})),
+      el('p', {class: 'pp-meta', text: 'Keep the .json file to restore the pack on another device.'})),
   ]);
   return true;
 }

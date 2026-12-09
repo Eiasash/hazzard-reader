@@ -573,6 +573,7 @@ window.HazzardReading = (() => {
     const he=ch==='laws',title=copy.querySelector(':scope>h1');
     flowPassages(copy,register);
     const originals=[...copy.children];
+    const lead=originals.find(el=>el.matches('p:not([hidden],[data-reader-metadata])'));
     const authored=originals.find(el=>el.matches('h2')&&/^(?:quick revision\b|quick summary\b|חזרה מהירה(?:\s|$)|תקציר מהיר(?:\s|$))/iu.test(clean(el.textContent)));
     if(authored){
       authored.dataset.readingQuickOnly='1';
@@ -659,12 +660,15 @@ window.HazzardReading = (() => {
       if(e.target.open&&!update){update=requestAnimationFrame(()=>{update=0;expandFirst(copy);});}
     },true);
     numberedItems(copy,register);limitBold(copy);sourceSections(copy);
-    for(const box of copy.querySelectorAll('details.study-numbers,details.study-cram')){
-      const summary=box.querySelector(':scope>summary');
-      if(summary)summary.insertAdjacentHTML('afterbegin',HazzardIcon(box.classList.contains('study-numbers')?'number':'bulb'));
-    }
     for(const part of copy.querySelectorAll('details.study-group,details.study-numbers,details.study-current-practice,details.reading-extra,.law-lesson'))sourceSections(part);
     if(!authored&&!he)buildDigest(copy,numbers||copy.querySelector('details.study-group[data-study-group="summary"]'),he);
+    if(lead?.hasAttribute('data-reading-point')&&!lead.hasAttribute('data-reading-full-only')){
+      lead.dataset.readingQuickOnly='1';lead.dataset.summaryLead='';
+    }else if(lead&&authored&&!lead.hasAttribute('data-reading-quick-only')&&originals.some(el=>
+      el!==lead&&el.matches('p[data-reading-quick-only]')&&clean(el.textContent)===clean(lead.textContent)
+    )){
+      lead.dataset.readingQuickOnly='1';lead.dataset.summaryLead='';
+    }
     for(const list of copy.querySelectorAll('ul,ol')){
       for(const row of list.children){
         const walker=document.createTreeWalker(row,NodeFilter.SHOW_TEXT);
@@ -695,7 +699,7 @@ window.HazzardReading = (() => {
       if(!rows.length)continue;
       const prev=list.previousElementSibling;
       const named=prev?.matches('h2,h3,h4,p')&&!prev.querySelector('a,details')&&clean(prev.textContent).length<85;
-      const heading=meta('h2','reading-digest-heading',named?clean(prev.textContent):(he?'נקודות לבחינה':'Exam essentials'));
+       const heading=named?meta('h2','reading-digest-heading',clean(prev.textContent)):null;
       const ul=document.createElement('ul');ul.className='reading-digest-points';ul.dir=he?'rtl':'auto';
       const sources=new Map();
       for(const row of rows.slice(0,candidates.length>1?2:6)){
@@ -709,7 +713,8 @@ window.HazzardReading = (() => {
           if(!links.length){const t=sourceLabel(cite);if(t)sources.set(t,{text:t,context:clean(row.textContent)});}
         }
       }
-      digest.append(heading,ul);if(sources.size)digest.append(sourceFooter(sources,new Map(),he));
+       if(heading)digest.append(heading);
+       digest.append(ul);if(sources.size)digest.append(sourceFooter(sources,new Map(),he));
     }
     if(!moves.length)return;
     const first=copy.querySelector(':scope>p[data-reading-point]');

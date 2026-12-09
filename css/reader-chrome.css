@@ -69,19 +69,6 @@ body #mcqViewport .sim-page .sitting-row ~ .sitting-row {border-block-start:1px 
 body #mcqViewport .sim-page .sitting-row:hover {background:var(--accent-soft)}
 body #mcqViewport .mock-builder .test-pool-row {min-height:var(--list-row-height);padding-inline:0;background:transparent}
 body #mcqViewport .mock-builder .test-pool-list {border:0;background:transparent}
-body #mcqViewport .directory-list {border:0}
-body #mcqViewport .directory-list li {border:0}
-body #mcqViewport .directory-list li+li {border-block-start:1px solid var(--rule)}
-body #mcqViewport .directory-list .directory-question[href] {
-  grid-template-columns:minmax(0,1fr) auto;gap:2px var(--list-row-gap);align-items:center;
-  min-block-size:var(--list-row-height);padding-block:var(--list-row-pad);
-}
-body #mcqViewport .directory-question::after {content:none}
-body #mcqViewport .directory-stem {
-  -webkit-line-clamp:2;unicode-bidi:isolate;overflow-wrap:anywhere;
-}
-body #mcqViewport .directory-meta {grid-column:2;grid-row:1;max-inline-size:14ch;justify-content:end;color:var(--muted)}
-body #mcqViewport .directory-source {white-space:nowrap;text-align:end}
 body #mcqViewport .directory-tools {justify-content:start;gap:8px;margin-block:4px}
 body #mcqViewport .directory-tools :is(a,button) {
   display:inline-flex;align-items:center;min-height:44px;padding:3px 12px;border:1px solid var(--control);border-radius:6px;
@@ -201,3 +188,142 @@ body #reader #copy #drugResults .drug-entry>summary {
   justify-content:space-between;
 }
 body #reader #copy #drugResults .drug-row-caption {justify-content:end;text-align:end}
+
+/* Compact study lists share their row geometry and let the stem set direction. */
+body :is(#mcqViewport,#library,.question-search) .question-sitting {
+  margin:0;border:0;border-block-start:1px solid var(--rule);border-radius:0;background:transparent;
+}
+body :is(#mcqViewport,#library,.question-search) .question-sitting>summary {
+  min-height:44px;align-content:center;color:var(--muted);
+  font:600 var(--type-label)/1.3 var(--ui);cursor:pointer;
+}
+body .question-search .question-sitting>summary {
+  list-style:none;padding-inline-start:20px;
+}
+body .question-search .question-sitting>summary::-webkit-details-marker {display:none}
+body .question-search .question-sitting>summary::before {
+  content:"";display:inline-block;width:7px;height:7px;margin-inline:-14px 7px;
+  border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(-45deg);vertical-align:2px;
+}
+body .question-search .question-sitting[open]>summary::before {transform:rotate(45deg)}
+body :is(#mcqViewport,#library,.question-search) .question-sitting .directory-list {list-style:none;padding:0;margin:0}
+body :is(#mcqViewport,#library,.question-search) .question-list-entry {
+  display:flex;align-items:center;gap:8px;margin:0;padding:0;border-block-end:1px solid var(--rule);
+}
+body :is(#mcqViewport,#library,.question-search) .question-list-entry:last-child {border-block-end:0}
+body :is(#mcqViewport,#library,.question-search) .question-list-entry>.directory-question {
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1px 8px;align-content:center;
+  flex:1;min-inline-size:0;min-height:44px;width:100%;padding:6px 4px;
+  border:0;border-radius:0;background:transparent;text-decoration:none;color:var(--ink);
+}
+body :is(#mcqViewport,#library,.question-search) .question-list-entry>.directory-question::after {
+  content:"";position:static;grid-column:2;grid-row:1 / 3;align-self:center;
+  margin:0 2px;inline-size:7px;block-size:7px;border:solid var(--accent);
+  border-width:0 2px 2px 0;transform:rotate(-45deg);
+}
+body :is(#mcqViewport,#library,.question-search) .question-list-entry>.directory-question[dir=rtl]::after {transform:rotate(135deg)}
+body :is(#mcqViewport,#library,.question-search) .question-sitting .directory-stem {
+  display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;text-align:start;
+  grid-column:1;grid-row:1;
+  font:400 var(--type-body)/1.4 var(--reading);
+}
+body :is(#mcqViewport,#library,.question-search) .question-sitting .directory-meta {
+  display:flex;align-items:center;flex-wrap:nowrap;gap:6px;justify-self:start;max-inline-size:100%;min-inline-size:0;
+  grid-column:1;grid-row:2;justify-content:start;
+  color:var(--muted);font:400 var(--type-small)/1.25 var(--ui);
+}
+body .question-sitting .directory-meta .directory-source {
+  min-inline-size:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin:0;font:inherit;
+}
+.question-sitting .directory-mark {flex:none}
+.question-sitting .directory-mark .ic {inline-size:14px;block-size:14px}
+body :is(#mcqViewport,#library,.question-search) .question-sitting .directory-more {
+  min-height:44px;padding-inline:8px;border:0;background:none;color:var(--accent);font:600 var(--type-label)/1.3 var(--ui);
+}
+body :is(#mcqViewport,#library,.question-search) .question-sitting .directory-more[hidden] {display:none}
+
+body #mcqViewport .today-complete .practice-result-actions>:is(button,a):not(.primary) {
+  width:100%;min-height:44px;justify-content:flex-start;margin:0;padding:4px 0;
+  border:0;border-block-start:1px solid var(--rule);border-radius:0;background:transparent;
+  color:var(--accent);text-align:start;
+}
+body #reader #copy[data-summary-mode=full] h2:has(+h3) {margin-block-end:.25em}
+body #reader #copy[data-summary-mode=full] h2+h3 {margin-block-start:0;padding-block-start:0;border-block-start:0}
+body #reader #copy.drug-index {padding-block-start:0}
+body #reader #copy.drug-index #drugSearch {margin-block:4px 6px}
+
+body #panel [data-pane=notebook] #notebookCurrentPlace:not([hidden]) {
+  display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:6px;align-items:center;
+  min-height:44px;margin:0 0 6px;padding:0;border:0;border-bottom:1px solid var(--rule);
+  border-radius:0;background:transparent;text-decoration:none;color:var(--accent);
+}
+#notebookCurrentPlaceLabel {overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#notebookCurrentView {color:var(--muted);font:400 var(--type-small)/1.3 var(--ui)}
+body #panel [data-pane=contents] .reading-bookmark {
+  display:inline-flex;align-items:center;justify-content:flex-start;gap:7px;
+  width:auto;min-height:44px;padding:4px 8px;color:var(--accent);
+}
+body #panel [data-pane=contents] .reading-bookmark[hidden] {display:none}
+body #panel #notebookChapterList .nb-chapter-summary>.ic {display:none}
+body #panel #notebookChapterList details.nb-chapter {border-block-end:0}
+body #panel [data-pane=notebook] .nb-item[hidden] {display:none!important}
+body #panel [data-pane=notebook] .nb-quote-text {display:block;min-inline-size:0}
+body #panel [data-pane=notebook] .nb-quote[aria-expanded=false] .nb-quote-text,
+body #panel [data-pane=notebook] .nb-stem {
+  display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+}
+body #panel [data-pane=notebook] .nb-quote[aria-expanded=false]>small:not(.nb-source-tag) {display:none}
+body #panel [data-pane=notebook] .nb-quote[aria-expanded=true] .nb-quote-text {white-space:normal}
+body #panel [data-pane=notebook] .nb-source-tag {
+  display:block;width:fit-content;margin:0 0 1px;padding:0 4px;border-radius:4px;background:var(--soft);color:var(--muted);
+  font:600 var(--type-small)/1.3 var(--ui);
+}
+body #panel [data-pane=notebook] .nb-undo-toast:not([hidden]) {
+  position:fixed;z-index:2;inset-block-end:calc(var(--app-tabs-height,48px) + 8px);
+  inset-inline-start:50%;transform:translateX(-50%);display:flex;align-items:center;gap:8px;
+  inline-size:max-content;max-inline-size:calc(100% - 24px);padding-inline:10px 4px;
+  border:1px solid var(--control);border-radius:8px;background:var(--surface);box-shadow:0 2px 8px #0003;
+}
+body #panel [data-pane=notebook] .nb-undo-toast button {
+  width:auto;min-height:44px;margin:0;padding:0 8px;border:0;background:none;color:var(--accent);font-weight:600;
+}
+body #panel [data-pane=notebook] .nb-undo-toast button::before {content:'·';margin-inline-end:8px;color:var(--muted)}
+
+#weak-spots {scroll-margin-block-start:calc(var(--active-header-height,46px) + 8px)}
+body #statsViewport #weak-spots .weak-card-list li>a {
+  display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:10px;
+  width:100%;min-height:44px;text-decoration:none;
+}
+#weak-spots .weak-card-list bdi {overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#weak-spots .weak-card-list small {color:var(--muted);white-space:nowrap}
+#weak-spots .weak-card-list a>span {color:var(--accent);font-weight:600}
+body:has(#library[data-weakest]:not([hidden])) #fastScroll,
+body:has(#statsViewport:not([hidden])) #fastScroll {display:none}
+
+#mcqViewport .mistake-heading {display:flex;align-items:center;justify-content:space-between;gap:8px}
+#mcqViewport .mistake-heading>.table-bookmark {flex:none;min-width:44px;min-height:44px}
+#mcqViewport .mistake-rule {position:relative;display:block;border-block-start:0;padding-block-start:0}
+#mcqViewport .mistake-rule>.open-table {
+  position:absolute;inset:0;width:100%;height:100%;border:0;background:none;cursor:zoom-in;
+}
+#mcqViewport .mistake-rule>.open-table:focus-visible {outline:2px solid var(--accent);outline-offset:2px}
+#mcqViewport .mistake-trap {border-block-start:0;border-inline-start:2px solid var(--rule);padding-block:2px}
+#mcqViewport .mistake-trap p {font:400 var(--type-body)/1.45 var(--reading)}
+#mcqViewport .mistake-trap bdi {font-weight:600;color:var(--muted)}
+#mcqViewport .mistake-foot {gap:6px}
+body #mcqViewport .mistake-foot>a.mistake-redo-link {
+  justify-self:start;min-block-size:44px!important;padding:4px 10px;border-radius:6px;
+  font:600 var(--type-label)/1.25 var(--ui);color:var(--primary-text)!important;background:var(--primary-blue);
+}
+#mcqViewport .mistake-sources li {margin:0}
+#mcqViewport .mistake-sources>summary {min-height:44px;align-content:center}
+body #mcqViewport .mistake-sources a[data-card-passage] {font:inherit}
+@media(max-width:640px) {
+  body:has(#mcqViewport:not([hidden]) .mistake-card) #fastScroll {display:none}
+  #mcqViewport .mistake-rule .table-content-scroll {overflow:visible}
+  #mcqViewport .mistake-card table,
+  #mcqViewport .mistake-card :is(thead,tbody,tr,th,td) {display:block;min-inline-size:0}
+  #mcqViewport .mistake-card tr {border-block-end:1px solid var(--rule);padding:5px 0}
+  #mcqViewport .mistake-card :is(th,td) {padding:1px 4px;border:0}
+  #mcqViewport .mistake-card td:first-child {font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+}
