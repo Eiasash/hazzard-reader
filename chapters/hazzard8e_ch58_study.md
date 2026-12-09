@@ -2,226 +2,364 @@
 
 # Delirium
 
-An acute change in attention or arousal warrants a simultaneous clinical diagnosis, a targeted search for precipitants, and supportive nonpharmacologic care. Establish the cognitive baseline from a knowledgeable informant, follow the fluctuating time course, and reserve medications strictly for safety or essential-care threats while treating every contributing cause.
+Delirium is an acute, fluctuating disorder of **attention and awareness** that signals serious underlying illness. Establish the cognitive baseline from a knowledgeable informant while searching for every precipitant. Start nonpharmacologic care for everyone. Reserve medications strictly for threats to safety or essential treatment.
 
 ## Definition, epidemiology, and mechanisms
 
-Delirium is an acute disorder of attention and global cognitive function that serves as a critical marker of poor hospital outcomes and care quality (<a href="?chapter=58#p879">p879</a>). The *Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition* (DSM-5) defines delirium by five criteria: (A) a disturbance in attention and awareness; (B) an acute onset and fluctuating course; (C) an additional cognitive deficit (such as memory, orientation, language, or visuoperceptual ability); (D) impairments not better explained by dementia and not occurring in severely impaired consciousness or coma; and (E) evidence of one or more underlying medical etiologies (<a href="?chapter=58#p879">p879</a>–<a href="?chapter=58#p880">880</a>). Because DSM-5 criteria were developed by expert consensus, their diagnostic sensitivity and specificity have not yet been reported, so bedside recognition commonly relies on the validated Confusion Assessment Method (CAM) algorithm detailed below (<a href="?chapter=58#p880">p880</a>).
+### Clinical definition and bedside diagnosis
 
-Delirium affects **as many as half** of hospitalized adults aged **65 and older**, and **up to 50%** of cases are preventable (<a href="?chapter=58#p879">p879</a>). In Israel, **38.8%** of general hospital admissions in 2023 were in people aged 65 or older. [Brookdale, 2025, p. 134](https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter2_2025.pdf) Across prior studies, prevalence at hospital admission was estimated at **7% to 80%** and hospital incidence at **8% to 82%**, with the highest rates among **ventilated intensive care unit (ICU)** patients (<a href="?chapter=58#p880">p880</a>). Reported rates vary by care setting: incidence is **16% to 82%** in the ICU and **8% to 58%** in surgical settings; delirium occurs in up to **48%** of patients in nursing homes or postacute care, up to **83%** at the end of life (<a href="?chapter=58#p880">p880</a>; stated as more than **80%** on <a href="?chapter=58#p890">p890</a>), and **8% to 27%** of older adults presenting to the emergency department (ED) (<a href="?chapter=58#p880">p880</a>; the emergency-care chapter cites 6% to 38% of ED adults over 65, <a href="?chapter=15#p209">p209</a>). Although less common in the community, outpatient delirium frequently heralds serious underlying disease (<a href="?chapter=58#p880">p880</a>). Across all settings, clinicians fail to detect up to **70% to 85%** of affected patients (noted as up to **70%** in Key Clinical Points, <a href="?chapter=58#p879">p879</a>–<a href="?chapter=58#p880">880</a>). Prognosis is serious: ICU delirium carries a **fourfold** increased risk of in-hospital mortality and a **sixfold** increased risk of mortality at **6 months**, ED delirium carries a **sevenfold** increased risk of mortality at **6 months**, and prolonged hospital stays, institutionalization, and cognitive and functional sequelae can persist for **up to 1 year** postoperatively (<a href="?chapter=58#p880">p880</a>).
+Delirium is an acute disorder of attention and global cognitive function. It signals poor hospital outcomes and care quality. Under the *Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition* (DSM-5), diagnosis requires three core elements:
 
-Pathophysiologically, delirium is considered a functional rather than structural lesion ("acute brain failure")—a final common pathway of interacting mechanisms disrupting large-scale attention and arousal networks, or an acute stressor such as surgery or sepsis superimposed on underlying brain vulnerability (<a href="?chapter=58#p880">p880</a>–<a href="?chapter=58#p881">881</a>). The characteristic electroencephalography (EEG) finding is global functional derangement with **generalized slowing** of the cortical background (**alpha**) activity (<a href="?chapter=58#p880">p880</a>); focal epileptiform spikes or temporal sharp waves raise a different question such as a seizure focus (site teaching point, not the book). Localization studies implicate the prefrontal cortex, thalamus, basal ganglia, temporoparietal cortex, and nondominant fusiform and lingual gyri, and computed tomography (CT) or magnetic resonance imaging (MRI) may show coexisting structural abnormalities, while single-photon emission computed tomography (SPECT) mostly shows decreased cerebral blood flow with variable results; no single focal lesion or perfusion defect identifies delirium (<a href="?chapter=58#p880">p880</a>–<a href="?chapter=58#p881">881</a>).
+- Disturbed attention and awareness.
+- Acute onset with fluctuating course.
+- An additional cognitive deficit not explained by dementia or coma, linked to an underlying medical cause.
 
-Associated neurotransmitter abnormalities involve **elevated dopaminergic** function, **reduced cholinergic** function, or a relative imbalance between the two, while **serotonin** levels may be either increased or decreased (<a href="?chapter=58#p881">p881</a>). Extensive evidence supports cholinergic deficiency: acetylcholine is central to attention and consciousness, anticholinergic drugs induce delirium, serum anticholinergic activity is elevated in delirious patients, physostigmine can reverse anticholinergic-drug delirium, and cholinesterase inhibitors appear to have some benefit even in nondrug delirium (<a href="?chapter=58#p881">p881</a>). Neurotransmitter systems are also disrupted indirectly: systemic inflammation (as in sepsis) triggers brain neuroinflammation, endothelial activation, impaired blood flow, neuronal apoptosis, and microglial overactivation, while animal studies show that prior neurodegeneration primes astrocytes and microglia and alters the blood-brain barrier (BBB) (<a href="?chapter=58#p881">p881</a>). Severe illness or surgery further activates sympathetic and immune pathways, the hypothalamic-pituitary-adrenal (HPA) axis with hypercortisolism, and cerebral cytokines that alter neurotransmitters, the thyroid axis, and BBB permeability (<a href="?chapter=58#p881">p881</a>).
+DSM-5 sensitivity and specificity are unreported. Bedside recognition therefore relies on the **Confusion Assessment Method (CAM)** algorithm. Delirium is a bedside clinical diagnosis made before confirming one reversible cause. Even with normal brain imaging and an unclear trigger, investigate and treat the patient as delirious.
 
-Hazzard 8e: <a href="?chapter=58#p879">p879</a>–<a href="?chapter=58#p881">881</a>. Tested: [June 2026 Q34](?chapter=bank&q=mcq-951c823a478f4026c20d4bad) · [June 2025 Q33](?chapter=bank&q=mcq-6b6488b782c2b2fe03cb2ac8) · [September 2024 Q6](?chapter=bank&q=mcq-729fbafd5c19ea7d160566e7) · [May 2024 Q83](?chapter=bank&q=mcq-5f192d8d33ffd433758e1fc3) · [June 2022 Q57](?chapter=bank&q=mcq-d764e07a9fdb51c47a768144)
+### Epidemiology and outcomes
+
+Delirium affects **as many as half** of hospitalized adults aged 65 and older. Up to 50% of cases are preventable, yet clinicians miss up to 70% to 85% across clinical settings. In Israel, 38.8% of general hospital admissions in 2023 involved adults aged 65 or older.
+
+Emergency department (ED) and outpatient clinic cases often herald serious underlying disease. Delirium rates are highest in several key settings:
+
+- Intensive care unit (ICU) and surgical wards.
+- Nursing homes and postacute rehabilitation.
+- End-of-life care.
+
+| Clinical setting or metric | Delirium burden or outcome |
+|---|---|
+| Hospitalized adults ≥65 years | Up to 50% affected; up to 50% preventable |
+| Missed cases across settings | Up to 70% to 85% unrecognized |
+| ICU delirium mortality | 4-fold in-hospital risk; 6-fold 6-month risk |
+| ED delirium mortality | 7-fold 6-month risk |
+| Postsurgical recovery | Cognitive and functional sequelae up to 1 year |
+
+### Brain networks and imaging
+
+Delirium reflects a functional rather than structural brain lesion, often called acute brain failure. An acute stressor like surgery or sepsis disrupts large-scale attention and arousal networks in a vulnerable brain. Characteristic electroencephalography (EEG) shows **generalized slowing** of cortical background (alpha) activity.
+
+Computed tomography (CT) or magnetic resonance imaging (MRI) may show coexisting structural changes. Single-photon emission computed tomography (SPECT) mostly shows variable cerebral blood flow reductions. No single focal lesion or perfusion defect identifies delirium. Localization studies implicate several regions:
+
+- Prefrontal cortex, thalamus, and basal ganglia.
+- Temporoparietal cortex and nondominant fusiform and lingual gyri.
+
+### Neurotransmitters and neuroinflammation
+
+Neurotransmitter dysfunction features **elevated dopaminergic and reduced cholinergic** activity, or an imbalance between them. Serotonin levels may rise or fall. Acetylcholine drives attention and consciousness, so anticholinergic drugs readily induce delirium.
+
+During delirium, serum anticholinergic activity rises and physostigmine can reverse anticholinergic toxicity. Cholinesterase inhibitors also show some benefit even in nondrug cases. Systemic inflammation like sepsis triggers brain neuroinflammation, endothelial activation, and impaired perfusion. It also drives microglial overactivation and neuronal apoptosis.
+
+Prior neurodegeneration primes astrocytes and microglia and alters the blood-brain barrier (BBB). Severe illness or surgery activates sympathetic pathways and the hypothalamic-pituitary-adrenal (HPA) axis with hypercortisolism. Cerebral cytokines then affect thyroid signaling and BBB permeability.
+
+<p class="section-sources">Sources: <a href="?chapter=58#p879">Hazzard p. 879–881</a> · <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter2_2025.pdf">Brookdale Statistical Abstract, 2025, p. 134</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-951c823a478f4026c20d4bad,mcq-6b6488b782c2b2fe03cb2ac8,mcq-729fbafd5c19ea7d160566e7,mcq-5f192d8d33ffd433758e1fc3,mcq-d764e07a9fdb51c47a768144">Asked 5x · 2026, 2025, 2024, 2022</a></p>
 
 ## Causes, culprit drugs, and the dementia interface
 
-Delirium is usually multifactorial, arising from the interplay between baseline vulnerability (predisposing factors) and acute noxious insults (precipitating factors) (<a href="?chapter=58#book-figure-58-1">Figure 58-1</a>, <a href="?chapter=58#p881">p881</a>). A highly vulnerable patient (such as one with severe dementia, severe illness, or sensory impairment) may develop delirium after a single dose of a sleeping medication, whereas a resilient patient develops delirium only after multiple coinciding insults such as general anesthesia, major surgery, an ICU stay, multiple psychoactive drugs, immobilization, and infection (<a href="?chapter=58#p881">p881</a>). Because risk factors act cumulatively, addressing only one factor often fails to resolve delirium; multiple predisposing and precipitating contributors must usually be treated together (<a href="?chapter=58#p881">p881</a>).
+### Multifactorial model and baseline vulnerability
 
-**Predisposing factors (baseline vulnerability)** in validated predictive models include preexisting cognitive impairment or dementia—the most powerful and consistent risk factor, conferring a **two- to fivefold** increased risk and present in about **two-thirds** of delirium cases (up to two-thirds on <a href="?chapter=58#p881">p881</a>, fully two-thirds on <a href="?chapter=58#p883">p883</a>)—along with age **older than 70 years**, severe underlying illness and multimorbidity, functional impairment, depression, vision or hearing impairment, prior delirium, prior stroke or transient ischemic attack (TIA), hypertension, carotid artery disease, and alcohol abuse (<a href="?chapter=58#book-table-58-1">Table 58-1</a>, <a href="?chapter=58#p881">p881</a>–<a href="?chapter=58#p882">882</a>). Nearly any chronic central nervous system or systemic condition (infectious, metabolic, cardiac, pulmonary, endocrine, or neoplastic) can increase vulnerability (<a href="?chapter=58#p881">p881</a>–<a href="?chapter=58#p882">882</a>).
+Delirium is usually multifactorial. Baseline vulnerability (predisposing factors) collides with acute noxious insults (precipitating factors). A highly vulnerable patient with severe dementia can become delirious after one sleeping pill. A resilient adult needs multiple coinciding insults.
 
-**Precipitating factors (acute insults)** in validated models include drugs (polypharmacy, psychoactive medications, sedatives, hypnotics), physical restraints, indwelling bladder catheters, infection, iatrogenic complications, major surgery (such as aortic aneurysm repair, noncardiac thoracic surgery, and neurosurgery), urgent or trauma admission, coma, an **ICU stay longer than 10 days**, dehydration, malnutrition, and physiologic derangements: an elevated blood urea nitrogen (BUN)-to-creatinine ratio, **elevated serum urea**, **abnormal serum albumin**, abnormal sodium, glucose, or potassium, and metabolic acidosis (<a href="?chapter=58#book-table-58-1">Table 58-1</a>, <a href="?chapter=58#p882">p882</a>). Additional metabolic and endocrine contributors include **hypercalcemia**, hypo- or hypernatremia, acid-base disorders, hypo- and hyperglycemia, and thyroid or adrenal disorders (<a href="?chapter=58#p882">p882</a>). Decreased mobility and immobilizing devices strongly promote delirium, and major iatrogenic events occur in up to **40%** of older hospitalized adults (**three to five times** the risk of adults younger than **65 years**) and **double** delirium risk (<a href="?chapter=58#p882">p882</a>). Crucially, occult infection may lack fever or leukocytosis, occult respiratory failure often lacks dyspnea and tachypnea, and acute myocardial infarction or heart failure may present primarily with delirium or "failure to thrive" (<a href="?chapter=58#p882">p882</a>). Five validated hospital precipitants—**physical restraints**, **malnutrition**, **more than 3 medications** added during the previous day (**more than 70%** of which were psychoactive drugs), an **indwelling bladder catheter**, and **any iatrogenic event**—each independently confer a **two- to fourfold** increased risk of delirium with cumulative, yet modifiable, effects (<a href="?chapter=58#p882">p882</a>).
+![Figure 58-1: Multifactorial model of baseline vulnerability and acute insults causing delirium (p. 881)](hazzard8e_ch58_figure58-1.webp)
 
-**Culprit medications** contribute to **30% or more** of delirium cases and represent the most common remediable cause (<a href="?chapter=58#p882">p882</a>). Delirium risk rises directly with the number of prescribed drugs: in prior studies, any psychoactive medication carried a **fourfold** increased risk, **2 or more** psychoactive medications carried a **fivefold** risk, sedative-hypnotics carried a **3- to 12-fold** risk, narcotics a **threefold** risk, and anticholinergic drugs a **5- to 12-fold** risk (<a href="?chapter=58#p882">p882</a>). The **2019** American Geriatrics Society (AGS) Beers Criteria list of drugs that induce or worsen delirium includes **anticholinergics** (first-generation antihistamines such as diphenhydramine, antiparkinsonian agents, skeletal muscle relaxants such as orphenadrine, tricyclic antidepressants and paroxetine, bladder antimuscarinics, antispasmodics, and antiemetics including prochlorperazine and promethazine), **antipsychotics** (chronic and as-needed), **benzodiazepines**, **corticosteroids** (oral and parenteral), **histamine-2 (H2)-receptor antagonists** (cimetidine, famotidine, nizatidine, and ranitidine), **meperidine**, **nonbenzodiazepine hypnotics** (zolpidem, eszopiclone, and zaleplon), and **tricyclic antidepressants** (<a href="?chapter=58#book-table-58-2">Table 58-2</a>, <a href="?chapter=58#p883">p883</a>). Over-the-counter sleep or pain products and combination analgesics containing sedating anticholinergic muscle relaxants can hide offending ingredients, and because of age-related pharmacokinetic and pharmacodynamic changes, psychoactive drugs can cause delirium even at **customary doses** and with serum levels inside the **therapeutic range** (<a href="?chapter=58#p885">p885</a>; AGS Beers 2023, <a href="?chapter=articles#law-card-ima-article-beers-2023">Tables 3 and 7</a>).
+Risk factors act cumulatively. Fixing only one trigger often fails unless all contributors are addressed together. Preexisting cognitive impairment or dementia is the strongest predisposing factor, conferring a **two- to fivefold** risk. It underlies about two-thirds of delirium cases.
 
-> Current practice (not the book): AGS Beers Criteria 2023 expands the delirium drug–disease list from meperidine to opioids generally (avoid in delirium or high delirium risk while balancing pain management using validated pain assessment and multimodal/nondrug approaches to minimize opioid use) and removes ranitidine after its market withdrawal ([AGS Beers 2023 card](?chapter=articles#law-card-ima-article-beers-2023)) — AGS Beers Criteria, 2023, Table 3, p. 2066; Table 8, p. 2075.
+Additional baseline vulnerabilities add to preexisting cognitive risk. Validated predisposing factors include:
 
-**The delirium–dementia interface** runs in both directions (<a href="?chapter=58#p883">p883</a>–<a href="?chapter=58#p884">884</a>). Dementia is the leading risk factor for delirium, and both conditions share decreased cerebral metabolism, cholinergic deficiency, inflammation, and abnormal glucose metabolism (<a href="?chapter=58#p883">p883</a>). In the opposite direction, delirium dramatically worsens the cognitive trajectory of underlying dementia, accelerates postoperative cognitive decline, and is associated with **increased risk of developing dementia** even among patients without prior dementia, as some patients never return to cognitive baseline (<a href="?chapter=58#p883">p883</a>–<a href="?chapter=58#p884">884</a>). Its exact contribution to permanent cognitive impairment remains an area of active research—representing an elevated risk over follow-up rather than an inevitable outcome for every individual (<a href="?chapter=58#p883">p883</a>–<a href="?chapter=58#p884">884</a>).
+- Age older than 70 years, severe illness, multimorbidity, and functional impairment.
+- Depression and vision or hearing loss.
+- Prior delirium, stroke, transient ischemic attack (TIA), hypertension, carotid disease, and alcohol abuse.
 
-Hazzard 8e: <a href="?chapter=58#p881">p881</a>–<a href="?chapter=58#p883">883</a>, <a href="?chapter=58#p885">885</a>. Tested: [June 2026 Q40](?chapter=bank&q=mcq-b14f606286b7110d9c822ade) · [June 2023 Q77](?chapter=bank&q=mcq-af7e2902ab0c68c1979a7e51) · [June 2023 Q71](?chapter=bank&q=mcq-2300745d4729a76c5c6eaf36) · [June 2022 Q90](?chapter=bank&q=mcq-ac5dbf93b93126b7b23d4967) · [December 2021 Q98](?chapter=bank&q=mcq-392a084da2a4b39dd0a1eaed) · [December 2021 Q85](?chapter=bank&q=mcq-816b58388ce467ec350c72c3) · [December 2021 Q80](?chapter=bank&q=mcq-04351e8011b5f96dae499b8d) · [2020 Q51](?chapter=bank&q=mcq-1ad50c81f4e5e743efca813b)
+### Acute precipitants in the hospital
+
+Hospitalized older adults often encounter multiple acute insults together. Five validated hospital precipitants each carry a two- to fourfold cumulative risk:
+
+- **Physical restraints** and indwelling bladder catheters.
+- Malnutrition.
+- More than 3 medications added the prior day (over 70% are psychoactive).
+- Any iatrogenic event (major events occur in up to 40% of older inpatients and double risk).
+
+Additional triggers include major surgery, urgent or trauma admission, coma, and ICU stay over 10 days. Occult infection may lack fever or leukocytosis. Respiratory failure may lack dyspnea. Myocardial infarction or heart failure may present solely with delirium.
+
+Metabolic and endocrine disturbances also precipitate delirium. Physiologic culprits require prompt laboratory evaluation:
+
+- Dehydration, raised blood urea nitrogen (BUN)-to-creatinine ratio, and elevated urea.
+- **Abnormal serum albumin** and metabolic acidosis.
+- Abnormal sodium, potassium, glucose, hypercalcemia, and thyroid or adrenal disorders.
+
+### Culprit medications and the Beers criteria
+
+Medications contribute to **30% or more** of delirium cases and are the most common remediable cause. Any psychoactive drug carries a fourfold risk, and 2 or more carry a fivefold risk. Risk rises with total drug count.
+
+Psychoactive agents can trigger delirium even at customary doses and therapeutic serum levels. Check for hidden anticholinergics in over-the-counter sleep aids and combination analgesics like orphenadrine.
+
+| Drug or class | Avoid when | Strength · quality |
+|---|---|---|
+| Anticholinergics (diphenhydramine, antiparkinsonian drugs, orphenadrine, bladder antimuscarinics, antispasmodics, prochlorperazine, promethazine) | Delirium or high risk (5- to 12-fold risk); stop or avoid | Strong · Moderate |
+| Sedative-hypnotics and Z-drugs (zolpidem, eszopiclone, zaleplon) | Delirium or high risk (3- to 12-fold risk) | Strong · Moderate |
+| Benzodiazepines | Delirium or high risk (oversedation); avoid outside withdrawal | Strong · Moderate |
+| Narcotics or opioids (meperidine) | Delirium or high risk (3-fold risk); avoid meperidine | Strong · Moderate |
+| Antipsychotics (chronic or as-needed) | Unless nonpharmacologic care fails and harm threatens | Strong · Moderate |
+| Tricyclic antidepressants and paroxetine | Delirium or high risk from high anticholinergic load | Strong · Moderate |
+| Corticosteroids (oral or parenteral) | Delirium risk; use lowest dose for shortest time | Strong · Moderate |
+| Histamine-2 (H2)-receptor antagonists (cimetidine, famotidine, nizatidine, ranitidine) | Delirium or high risk; review need | Strong · Low |
+
+> Current practice (not the book): American Geriatrics Society (AGS) Beers Criteria 2023 expands meperidine to opioids generally. Avoid opioids unless balancing multimodal pain care, and omit withdrawn ranitidine.
+
+### The delirium and dementia interface
+
+Delirium and dementia influence each other in both directions. They share reduced cerebral metabolism, cholinergic loss, inflammation, and abnormal glucose handling. Dementia leads into delirium, while delirium worsens underlying dementia and accelerates postoperative cognitive decline.
+
+Even without prior dementia, delirium increases the **risk of future dementia**. Some patients never regain baseline function, though permanent causal injury remains under research.
+
+<p class="section-sources">Sources: <a href="?chapter=58#p881">Hazzard p. 881–885</a> · <a href="?chapter=58#book-figure-58-1">Figure 58-1</a> · <a href="?chapter=58#book-table-58-1">Table 58-1</a> · <a href="?chapter=58#book-table-58-2">Table 58-2</a> · <a href="?chapter=articles#law-card-ima-article-beers-2023">AGS Beers Criteria, 2023, Tables 3 and 8</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-b14f606286b7110d9c822ade,mcq-af7e2902ab0c68c1979a7e51,mcq-2300745d4729a76c5c6eaf36,mcq-ac5dbf93b93126b7b23d4967,mcq-392a084da2a4b39dd0a1eaed,mcq-816b58388ce467ec350c72c3,mcq-04351e8011b5f96dae499b8d,mcq-1ad50c81f4e5e743efca813b">Asked 8x · 2026, 2023, 2022, 2021, 2020</a></p>
 
 ## Clinical presentation, bedside screening, and evaluation
 
 ### How delirium presents and its prognosis
 
-**Acute onset** and **inattention** are the central clinical features of delirium (<a href="?chapter=58#p883">p883</a>). Start by asking a relative, caregiver, or nurse when the patient last followed a conversation normally: delirium typically develops over **hours to days**, whereas dementia progresses insidiously over **weeks to months** (<a href="?chapter=58#p883">p883</a>). Symptoms characteristically **fluctuate** over 24 hours, with lucid intervals that can deceive even experienced clinicians (<a href="?chapter=58#p883">p883</a>). **Inattention**—difficulty focusing, maintaining, and shifting attention—shows at the bedside when a patient is easily distracted, loses the thread of a conversation, perseverates on an earlier question, struggles with multistep commands, or fails digit spans or months backward; a patient may still register three words yet fail sustained attention (<a href="?chapter=58#p883">p883</a>). Additional major features are **disorganized thinking** (disjointed, incoherent, or illogical speech) and **altered level of consciousness** (typically lethargy with reduced environmental awareness and diurnal variation) (<a href="?chapter=58#p883">p883</a>). Frequently associated—though noncardinal—features include disorientation (more to time and place than to self), memory and problem-solving deficits, dysnomia, psychomotor agitation or retardation, paranoid delusions, emotional lability, and sleep-wake disruption (<a href="?chapter=58#p883">p883</a>), as well as perceptual disturbances such as **illusions** and **hallucinations** in **about 15%** of cases (<a href="?chapter=58#p886">p886</a>).
+**Acute onset** and inattention are the central features of delirium. Ask a relative, caregiver, or nurse when the patient last followed a conversation normally. Delirium develops over hours to days. Dementia progresses insidiously over weeks to months.
 
-Delirium presents in three motor forms—**hypoactive**, **hyperactive**, and **mixed**—plus **partial (subsyndromal)** forms (<a href="?chapter=58#p883">p883</a>). The **hypoactive** form (lethargy, reduced psychomotor activity) is the more common presentation in older patients; it is frequently misattributed to fatigue or low mood, often goes unrecognized, and carries an **overall poorer prognosis** (<a href="?chapter=58#p883">p883</a>). A quiet older adult who becomes slow and drowsy over hours requires the same medical workup as an agitated patient trying to climb out of bed (<a href="?chapter=58#p883">p883</a>). The **hyperactive** form (agitation, hypervigilance, often hallucinations) is rarely missed, while **mixed** delirium alternates between states and **subsyndromal** delirium also worsens long-term outcomes (<a href="?chapter=58#p883">p883</a>). Far from being transient, delirium independently predicts prolonged hospitalization, mortality, nursing-home placement, and functional and cognitive decline: symptoms generally persist for **1 month or more**, as few as **20%** of patients attain complete symptom resolution at **6 months**, and cognitive function can remain affected for **up to 1 year** (<a href="?chapter=58#p884">p884</a>).
+Symptoms fluctuate over 24 hours, often worsening in the evening. Lucid intervals can deceive experienced clinicians. A patient may register three words yet still fail sustained attention. Inattention shows in key ways:
+
+- Distractibility, losing the conversation thread, or perseverating on earlier answers.
+- Failing multistep commands, digit spans, or months backward.
+
+Major associated features include disorganized thinking and altered consciousness, typically lethargy with diurnal variation. Noncardinal features include disorientation (mostly time and place), memory or naming deficits, and psychomotor changes. Delusions, sleep-wake reversal, and **visual hallucinations** (about 15% of cases) also occur.
+
+Delirium occurs in hypoactive, hyperactive, mixed, and partial (subsyndromal) forms. **Hypoactive delirium** presents with lethargy and slowed responses, often misdiagnosed as depression or fatigue. It is most common in older adults and carries a poorer prognosis. Symptoms typically last 1 month or more, with as few as 20% resolving by 6 months.
 
 ### Bedside screening and diagnostic tools
 
-The **CAM Short Form** is the most widely used instrument—applied in **more than 10,000** studies and translated into **more than 19** languages—and takes about **5 minutes** to score a 4-item algorithm (derived from 9 operationalized DSM-III-R criteria) after a brief cognitive assessment, with interviewer training recommended (<a href="?chapter=58#book-table-58-3">Table 58-3</a>, <a href="?chapter=58#p884">p884</a>). A positive CAM requires **(1) acute onset and fluctuating course** plus **(2) inattention**, plus **either (3) disorganized thinking or (4) altered level of consciousness**, achieving a sensitivity of **94% to 100%**, specificity of **90% to 95%**, and high interrater reliability (<a href="?chapter=58#p880">p880</a>). Normal arousal during one exam or preserved orientation to place does not exclude a positive CAM, whereas disorientation without collateral baseline history leaves Feature 1 uncertain so the CAM cannot be finalized until family or nursing observations establish the time course (<a href="?chapter=58#p880">p880</a>, <a href="?chapter=58#p884">p884</a>). Validated adaptations include **CAM-ICU** (nonverbal tasks for intensive care), **NH-CAM** (nursing home), **CAM-ED** and **Brief CAM (bCAM)** (emergency department and palliative care), and **CAM-S** (delirium severity) (<a href="?chapter=58#book-table-58-3">Table 58-3</a>, <a href="?chapter=58#p884">p884</a>).
+The CAM Short Form takes about 5 minutes after brief cognitive testing. It achieves 94% to 100% sensitivity and 90% to 95% specificity. Diagnosis requires **acute onset with fluctuation and inattention**, plus disorganized thinking or altered consciousness. Normal alertness or place orientation does not exclude CAM, while missing onset history prevents finalizing it.
 
-Brief screening tools designed for minimal training should be followed by comprehensive assessment when positive (<a href="?chapter=58#book-table-58-3">Table 58-3</a>, <a href="?chapter=58#p884">p884</a>):
-- **Ultra-Brief CAM (UB-CAM):** A **1-minute**, 2-step protocol starting with the **Ultra-Brief 2-Item Screener (UB-2)**—asking (1) the day of the week and (2) months of the year backward starting with December—where **1 or both** wrong answers make the screen positive and trigger the **3-Minute Diagnostic CAM (3D-CAM)** interview (minimal training, skip patterns, probing the 2 essential and at least 1 of 2 secondary CAM features) (<a href="?chapter=58#book-table-58-3">Table 58-3</a>, <a href="?chapter=58#p884">p884</a>).
-- **4 A's Test (4AT):** A **2-minute**, 4-item general-practice tool scored **0 to 12**, where **4 or higher** suggests possible delirium (<a href="?chapter=58#book-table-58-3">Table 58-3</a>, <a href="?chapter=58#p884">p884</a>). Item 1 rates alertness (clearly abnormal = 4); item 2 (Abbreviated Mental Test-4 [AMT4]) asks age, date of birth, place (hospital or building name), and current year (0 = no mistakes, 1 = 1 mistake, 2 = 2 or more mistakes or untestable); item 3 tests months backward from December (7 or more correct = 0, fewer than 7 or refusal = 1, untestable = 2); and item 4 scores 4 for significant acute change or fluctuation arising over the past 2 weeks and still evident in the past 24 hours (<a href="?chapter=15#book-figure-15-2">Figure 15-2</a>, <a href="?chapter=15#p211">p211</a>; 4AT user guide). Because acute change alone scores 4, during a lucid morning with intact attention the short CAM can be negative while an incorrect day makes UB-2 positive and overnight acute change still gives a 4AT of 4 (<a href="?chapter=58#p880">p880</a>, <a href="?chapter=58#p884">p884</a>). Conversely, an acute change plus inattention in pneumonia scores 4 on the 4AT, whereas a positive CAM still requires disorganized thinking or altered consciousness (<a href="?chapter=58#p880">p880</a>, <a href="?chapter=58#p884">p884</a>).
-- **Other validated screens:** **Delirium Triage Screen (DTS)** (altered consciousness plus spelling "LUNCH" backward in the ED, followed by the 7-item **bCAM** if positive), **Nursing Delirium Screening Scale (Nu-DESC)** (5-item, **1-minute** nurse floor screen scored **0 to 10**), **Recognizing Acute Delirium as part of Routine (RADAR)** (3 observational items validated in nursing homes and the ED), and **family-informed tools** (sensitivity **67% to 90%**, specificity **56% to 90%**) (<a href="?chapter=58#book-table-58-3">Table 58-3</a>, <a href="?chapter=58#p884">p884</a>).
+Setting-specific CAM adaptations include Confusion Assessment Method for the ICU (CAM-ICU) using nonverbal tasks. Brief Confusion Assessment Method (bCAM) fits the ED and palliative care. Nursing Home CAM (NH-CAM) and CAM Severity (CAM-S) serve other settings. Brief screens requiring minimal training precede full assessment when positive:
 
-> Current practice (not the book): When delirium indicators are present, a competent practitioner should assess with the 4AT; use CAM-ICU or the Intensive Care Delirium Screening Checklist (ICDSC) in critical care or the recovery room after surgery; if assessment indicates delirium, a healthcare professional with relevant expertise makes the final diagnosis — National Institute for Health and Care Excellence (NICE) CG103, recommendations updated 2023, 1.6.1–1.6.2, <a href="https://www.nice.org.uk/guidance/cg103/chapter/Recommendations#assessment-and-diagnosis">p11</a>.
+- **Ultra-Brief CAM (UB-CAM):** A 1-minute protocol starting with the Ultra-Brief 2-Item Screener (UB-2). It asks the weekday and months backward from December. One or two errors trigger the 3-Minute Diagnostic CAM (3D-CAM) interview.
+- **4 A's Test (4AT):** A 2-minute, 0-to-12 tool where 4 or higher flags possible delirium. Alertness scores 0 or 4, and the 4-Item Abbreviated Mental Test (AMT4: age, birth date, place, year) scores 0 to 2. Months backward from December scores 0 to 2. Acute change or fluctuation over 2 weeks still evident within 24 hours scores 4.
+- **CAM versus 4AT trap:** In a lucid morning with intact attention, Short CAM turns negative while weekday errors trigger UB-2. Overnight change alone keeps the 4AT at 4. In pneumonia with acute change plus inattention, 4AT reaches 4. CAM still requires disorganized thinking or altered consciousness.
+- **Other validated tools:** The Delirium Triage Screen (DTS) pairs altered consciousness with spelling "LUNCH" backward before bCAM in the ED. The Nursing Delirium Screening Scale (Nu-DESC) aids ward screening. Recognizing Acute Delirium as part of Routine (RADAR) and family-informed tools support nursing homes.
+
+> Current practice (not the book): National Institute for Health and Care Excellence (NICE) recommends 4AT when indicators appear. Use CAM-ICU or the Intensive Care Delirium Screening Checklist (ICDSC) in critical care, with expert diagnostic confirmation.
 
 <div hidden data-study-aid="Confusion Assessment Method (CAM)" data-reader-metadata="study-aid"></div>
 
-### Simultaneous medical workup and differential diagnosis
+### Simultaneous medical workup
 
-Acute evaluation centers on **three simultaneous tasks**: (1) establishing the clinical diagnosis of delirium, (2) identifying potential causes and ruling out life-threatening contributors, and (3) managing symptoms while ensuring patient safety (<a href="?chapter=58#p884">p884</a>–<a href="?chapter=58#p885">885</a>). Delirium is a bedside clinical diagnosis: do not delay recognizing and investigating it while waiting to identify a single reversible cause (for example, decompensated heart failure with new fluctuating drowsiness fits delirium even with a normal CT scan) (<a href="?chapter=58#p879">p879</a>–<a href="?chapter=58#p880">880</a>, <a href="?chapter=58#p885">p885</a>). Remember that delirium is often the *only* sign of life-threatening illness such as sepsis, pneumonia, or myocardial infarction (<a href="?chapter=58#p885">p885</a>).
+Acute evaluation performs **three simultaneous tasks**: confirm delirium clinically, identify life-threatening precipitants, and manage symptoms safely. Delirium is often the only sign of sepsis, pneumonia, or myocardial infarction. A newly drowsy older adult needs the same urgent workup as an agitated patient. Never delay diagnosis while waiting for one clear cause or brain scan.
 
-**History, examination, medication review, and pain.** Combine a brief cognitive screen (Mini-Cog or UB-CAM) with bedside attention testing—on digit span, inattention is shown by inability to repeat **5 digits forward** or **3 digits backward**—and elicit baseline cognition, chronology, intercurrent illness, drug changes, and possible alcohol or medication withdrawal from a reliable informant (<a href="?chapter=58#p885">p885</a>). Check vital signs (fever, tachycardia, hypoxia), hydration, and chest, cardiac, abdominal, and serial neurologic exams: nonspecific findings such as **tremor** and **asterixis** may accompany delirium itself, whereas new focal neurologic deficits point to stroke or subdural hematoma (<a href="?chapter=58#p885">p885</a>). Reconstruct actual exposure across prescription, as-needed, over-the-counter, and herbal products; discontinue or minimize psychoactive drugs whenever possible, but assess dependence and carefully taper regular benzodiazepines or other withdrawal-prone agents because abrupt cessation can itself precipitate delirium (<a href="?chapter=58#p885">p885</a>, <a href="?chapter=58#book-figure-58-2">Figure 58-2</a> on <a href="?chapter=58#p887">p887</a>). Also assess pain—patients who cannot communicate reliably may show untreated pain by grimacing or resisting dressings, transfers, or mobilization—and treat continuous pain with **regular scheduled analgesia plus rescue doses** for breakthrough pain, balancing analgesia against opioid sedation through validated pain assessment and multimodal care (<a href="?chapter=58#p882">p882</a>–<a href="?chapter=58#p883">883</a>, <a href="?chapter=58#p885">p885</a>, <a href="?chapter=58#p890">p890</a>; AGS persistent-pain guideline recommendations IX and XII; AGS Beers 2023, <a href="?chapter=articles#law-card-ima-article-beers-2023">Table 3, p2066</a>).
+![Figure 58-2: Flowchart for evaluating suspected delirium in an older adult (p. 887)](hazzard8e_ch58_figure58-2.webp)
 
-**Focused laboratory testing and selective advanced studies.** History, physical examination, medication review, focused labs—complete blood count (CBC), chemistries (including calcium, such as in a patient with bone metastases and an unchanged fentanyl patch), glucose, renal and liver function tests, and urinalysis (UA)—and a search for occult infection identify most contributors (<a href="?chapter=58#p882">p882</a>, <a href="?chapter=58#p885">p885</a>, <a href="?chapter=58#p890">p890</a>). Order thyroid function tests (TFTs), vitamin B12, cortisol, drug levels or toxicology screen, syphilis serologies, ammonia, electrocardiogram (ECG), chest radiograph (CXR), or arterial blood gas (ABG) selectively based on clinical clues (<a href="?chapter=58#p885">p885</a>, <a href="?chapter=58#book-figure-58-2">Figure 58-2</a> on <a href="?chapter=58#p887">p887</a>). Lumbar puncture (LP), brain imaging, and EEG have low overall yield and are probably indicated in **fewer than 5% to 10%** of delirium cases (<a href="?chapter=58#p885">p885</a>):
-- **Lumbar puncture** is reserved for the febrile delirious patient when **meningitis or encephalitis** is suspected (fever alone is common with systemic infections; <a href="?chapter=58#book-figure-58-2">Figure 58-2</a> summarizes this as "LP, if unexplained fever") (<a href="?chapter=58#p885">p885</a>, <a href="?chapter=58#p887">p887</a>).
-- **Brain CT or MRI** is reserved for **new focal neurologic signs**, history or signs of **head trauma**, or **delirium without another identifiable cause** (<a href="?chapter=58#p885">p885</a>).
-- **EEG** has a **17%** false-negative rate and a **22%** false-positive rate for distinguishing delirious from nondelirious patients, limiting its role mainly to detecting **subclinical seizures (nonconvulsive status epilepticus)** and differentiating delirium from nonorganic psychiatric illness (<a href="?chapter=58#p885">p885</a>, <a href="?chapter=58#p887">p887</a>).
+Combine a brief screen with bedside attention testing. Inability to repeat **5 digits forward or 3 digits backward** confirms inattention. Check vital signs, hydration, cardiopulmonary and abdominal exams, and serial neurologic exams. Nonspecific tremor or asterixis can reflect delirium itself, whereas new focal deficits suggest stroke or subdural hematoma.
 
-**Differential diagnosis (<a href="?chapter=58#book-table-58-4">Table 58-4</a>).** Compare onset, course, attention, consciousness, memory, and hallucinations across competing diagnoses (<a href="?chapter=58#p885">p885</a>–<a href="?chapter=58#p886">886</a>):
-- **Delirium vs. dementia:** Delirium has acute onset (hours to days), a waxing-and-waning course, impaired attention, and altered consciousness, whereas dementia progresses insidiously (weeks to months) with an unrelenting course, prominent short- and/or long-term memory loss, parsimonious/aphasic/anomic speech, and attention, consciousness, and orientation usually **normal until end-stage disease** (<a href="?chapter=58#book-table-58-4">Table 58-4</a>, <a href="?chapter=58#p886">p886</a>). A patient conversing yesterday who is now sleepy, distractible, and misidentifying people has delirium even if dementia is already diagnosed (<a href="?chapter=58#p885">p885</a>–<a href="?chapter=58#p886">886</a>).
-- **Delirium vs. acute psychosis:** Both begin acutely and often feature delusions and disorganized speech, and attention overlaps (impaired in delirium vs. variable in acute psychosis). **Level of consciousness** cleanly separates them—**altered** (lethargic to hyperalert) in delirium versus **normal** in acute psychosis—and hallucinations are **usually visual** in delirium versus **usually auditory and more complex** in acute psychosis, while memory and orientation are usually normal in acute psychosis (<a href="?chapter=58#book-table-58-4">Table 58-4</a>, <a href="?chapter=58#p886">p886</a>).
-- **Delirium vs. depression:** Depression (acute or insidious, variable course) reduces concentration and slows speech (psychomotor retardation) with some short-term forgetfulness, but leaves **level of consciousness normal** and **hallucinations rare** (<a href="?chapter=58#book-table-58-4">Table 58-4</a>, <a href="?chapter=58#p886">p886</a>).
-- **When uncertain, manage as delirium:** Because delirium is potentially life-threatening and treating mistaken depression or affective disorders with **anticholinergic** drugs can exacerbate unrecognized delirium, manage uncertain cases as delirium and search for precipitants first (<a href="?chapter=58#p886">p886</a>).
+Review all prescription, over-the-counter, and herbal drugs. Stop psychoactive agents when possible while tapering regular benzodiazepines carefully to avoid withdrawal. Assess nonverbal pain cues around dressings and transfers. Treat continuous pain with **scheduled around-the-clock analgesia** plus rescue doses while minimizing opioid sedation.
 
-**Pitfall.** Hazzard prints two different time windows for acute onset: Cardinal Features (<a href="?chapter=58#p883">p883</a>) and <a href="?chapter=58#book-table-58-4">Table 58-4</a> (<a href="?chapter=58#p886">p886</a>) state "hours to days" for delirium (and "weeks to months" for dementia), whereas the Evaluation Algorithm narrative states "hours to weeks" for acute change (and "months to years" for dementia), so a **2- to 3-week** history falls inside one window and outside the other (<a href="?chapter=58#p886">p886</a>).
+Focused tests identify most contributors. Advanced workup with LP, brain imaging, and EEG is indicated in **fewer than 5% to 10%** of cases:
 
-Hazzard 8e: <a href="?chapter=58#p880">p880</a>, <a href="?chapter=58#p883">p883</a>–<a href="?chapter=58#p887">887</a>. Tested: [June 2026 Q74](?chapter=bank&q=mcq-36c1dda6663cb9192906f6ae) · [June 2026 Q14](?chapter=bank&q=mcq-dfc6865b46f8f70ea32d00cb) · [June 2025 Q8](?chapter=bank&q=mcq-dbb934b7ace8c448489dcf01) · [September 2024 Q89](?chapter=bank&q=mcq-e0b0fade0816cdb5edd41071) · [September 2024 Q40](?chapter=bank&q=mcq-dc0464bd4d984c0b0a739fe8) · [September 2024 Q25](?chapter=bank&q=mcq-db4fae1b49abb4c1cb9d0127) · [May 2024 Q75](?chapter=bank&q=mcq-8c8695c6e0e9292f086c2501) · [December 2021 Q29](?chapter=bank&q=mcq-179fc62f1a0fa33f6358d88b) · [December 2021 Q10](?chapter=bank&q=mcq-598f048abb98dabbd6c59fd5) · [2020 Q88](?chapter=bank&q=mcq-13dba157a8b968526f8555b0) · [2020 Q52](?chapter=bank&q=mcq-ce0328117dbe2b4d9dd6b779) · [2020 Q38](?chapter=bank&q=mcq-64427e17545bbfb4d2df9118)
+- **Routine initial workup:** Complete blood count, chemistries with calcium and glucose, renal and liver panels, urinalysis, and infection workup.
+- **Selective tests:** Thyroid function, vitamin B12, cortisol, toxicology, syphilis serology, ammonia, electrocardiogram, chest radiograph, or arterial blood gas.
+- **Lumbar puncture (LP):** Reserve for febrile delirium when meningitis or encephalitis is suspected, not systemic fever alone.
+- **Brain CT or MRI:** Reserve for new focal neurologic signs, head trauma, or delirium without another identifiable cause.
+- **EEG:** Mainly detects subclinical seizures (nonconvulsive status epilepticus) or nonorganic psychiatric illness. It has a 17% false-negative and 22% false-positive rate.
+
+### Differential diagnosis
+
+| Condition | Onset, course, attention | Consciousness, memory, hallucinations |
+|---|---|---|
+| Delirium | Acute (hours–days), fluctuating, impaired attention | Altered consciousness, impaired memory, usually visual |
+| Acute psychosis | Acute, episodic, variable attention | Normal consciousness, usually normal memory, usually auditory |
+| Dementia | Insidious (weeks–months), unrelenting, intact early | Normal consciousness early, prominent memory loss, sometimes |
+| Depression | Acute or insidious, variable, poor concentration | Normal consciousness, mild forgetfulness, rare |
+
+**Level of consciousness** cleanly separates delirium (altered from lethargic to hyperalert) from acute psychosis and depression (normal). Hallucinations also diverge, tending to be visual in delirium versus auditory and complex in psychosis. When diagnostic uncertainty remains, manage as delirium first. Anticholinergic antidepressants can worsen unrecognized delirium.
+
+<p class="section-sources">Sources: <a href="?chapter=58#p880">Hazzard p. 880</a> · <a href="?chapter=58#p883">Hazzard p. 883–887</a> · <a href="?chapter=58#book-table-58-3">Table 58-3</a> · <a href="?chapter=58#book-table-58-4">Table 58-4</a> · <a href="?chapter=58#book-figure-58-2">Figure 58-2</a> · <a href="?chapter=15#p211">Ch. 15 p. 211</a> · <a href="?chapter=articles#law-card-ima-article-beers-2023">AGS Beers Criteria, 2023, Table 3</a> · <a href="https://www.nice.org.uk/guidance/cg103/chapter/Recommendations#assessment-and-diagnosis">NICE CG103, 2023</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-36c1dda6663cb9192906f6ae,mcq-dfc6865b46f8f70ea32d00cb,mcq-dbb934b7ace8c448489dcf01,mcq-e0b0fade0816cdb5edd41071,mcq-dc0464bd4d984c0b0a739fe8,mcq-db4fae1b49abb4c1cb9d0127,mcq-8c8695c6e0e9292f086c2501,mcq-179fc62f1a0fa33f6358d88b,mcq-598f048abb98dabbd6c59fd5,mcq-13dba157a8b968526f8555b0,mcq-ce0328117dbe2b4d9dd6b779,mcq-64427e17545bbfb4d2df9118">Asked 12x · 2026, 2025, 2024, 2021, 2020</a></p>
 
 ## Prevention and nonpharmacologic care
 
-**Primary prevention**—stopping delirium before it develops—is the most effective strategy, with trials suggesting that **up to 50%** of cases may be preventable when strategies start early during hospitalization (<a href="?chapter=58#p886">p886</a>–<a href="?chapter=58#p887">887</a>). <a href="?chapter=58#book-table-58-5">Table 58-5</a> matches seven modifiable risk factors to practical protocols incorporated into the **Hospital Elder Life Program (HELP)** (now AGS CoCare HELP), using an interdisciplinary team of trained volunteers, family members, physical therapists, nurses, dietitians, pharmacists, chaplains, and social workers (<a href="?chapter=58#p886">p886</a>–<a href="?chapter=58#p888">888</a>):
-- **Cognitive impairment:** orienting communication, orientation board, therapeutic activities.
-- **Immobilization:** early mobilization (ambulation or bedside exercises, such as early physiotherapy after hip fracture) and minimizing immobilizing equipment (restraints, bladder catheters). In Israel, physical restraint is regulated by Ministry of Health Circular 15/2009: permitted only after exhausting alternatives, prohibited in a competent objecting adult, ordered for up to **8 hours** at a time (department-head approval required beyond **24 hours**), with nursing checks every **2 hours** ([Physical restraint circular 15/2009](?chapter=laws#law-card-moh-physical-restraint-15-2009)).
-- **Psychoactive medications:** restricting as-needed sleep and psychoactive drugs; nonpharmacologic sleep and anxiety protocols.
-- **Sleep deprivation:** noise reduction and scheduling nighttime medications, vitals, and procedures for uninterrupted sleep.
-- **Vision and hearing impairment:** eyeglasses, magnifiers, special lighting, large-print materials, working hearing aids, amplifying devices, and staff communication training.
-- **Dehydration:** early recognition and volume repletion (<a href="?chapter=58#book-table-58-5">Table 58-5</a>, <a href="?chapter=58#p888">p888</a>).
+### Primary prevention and the HELP protocol
 
-Compared with standard care, this targeted multicomponent protocol achieved what the chapter calls a **40%** risk reduction in hospitalized older adults (<a href="?chapter=58#p886">p886</a>; in the underlying trial of adults aged 70 or older, delirium fell from 15.0% to 9.9%, matched odds ratio [OR] 0.60, Inouye 1999). At least **14** controlled studies of multicomponent prevention demonstrated reductions in delirium rates, in-hospital falls, costs, and/or delirium duration (<a href="?chapter=58#p887">p887</a>). In hip-fracture care, **proactive geriatric consultation** reduced postoperative delirium by what the chapter gives as **40%** in a randomized controlled trial (RCT) (<a href="?chapter=58#p887">p887</a>; 32% vs. 50%, relative risk [RR] 0.64), and another trial found **home rehabilitation** after acute hospitalization lowered delirium risk and improved patient satisfaction compared with an institutional setting (<a href="?chapter=58#p887">p887</a>). System-wide prevention calls for routine cognitive and functional admission screening starting in the ED, treating mental status as a "vital sign," staff education, and pathways discouraging tethers and deliriogenic drugs (<a href="?chapter=58#p888">p888</a>).
+**Primary prevention** stops delirium before it starts and is the most effective strategy. Up to 50% of cases are preventable through early hospital measures. The Hospital Elder Life Program (HELP) uses an interdisciplinary team:
 
-**Nonpharmacologic management is first-line for every delirious patient** and usually ameliorates symptoms (<a href="?chapter=58#p888">p888</a>). Core bedside measures include frequent **family presence** (shown to reduce length of stay and family anxiety), sitters, moving a disruptive patient to a private room or near the nurses' station, calendars, clocks, daily schedules, familiar objects from home, clear repeated reorientation with eye contact, eyeglasses and hearing aids, early mobility and self-care, limiting room and staff changes, and a quiet, low-light room at night with clustered care (<a href="?chapter=58#p888">p888</a>). Reassess the continuing indication for every **catheter, line, or monitor** (keeping cardiac monitoring after a myocardial infarction while clinically required), and **avoid physical restraints**, which decrease mobility, worsen agitation and delirium, and increase injury (<a href="?chapter=58#p888">p888</a>). For relaxation and sleep, the three-component **nonpharmacologic sleep protocol**—(1) a glass of warm milk or herbal tea, (2) relaxation music or tapes, and (3) back massage—reduced hospital sleeping-medication use from **54% to 31%** (<a href="?chapter=58#p888">p888</a>–<a href="?chapter=58#p889">889</a>).
+- Volunteers, family members, and nurses.
+- Physical or occupational therapists, dietitians, pharmacists, chaplains, and social workers.
 
-Hazzard 8e: <a href="?chapter=58#p886">p886</a>–<a href="?chapter=58#p889">889</a>. Tested: [June 2023 Q73](?chapter=bank&q=mcq-44875ac01536e75940855557) · [June 2023 Q11](?chapter=bank&q=mcq-194c7693fedb20234ecb92da) · [2020 Q6](?chapter=bank&q=mcq-ac16b91fc581bb67ba82ac50)
+| Modifiable risk factor | Preventive protocol |
+|---|---|
+| Cognitive impairment | Orienting communication, orientation board, therapeutic activities |
+| Immobilization | Early mobilization (post-hip-fracture physiotherapy), fewer tethers |
+| Psychoactive drugs | Restrict as-needed sleep and psychoactive drugs, nonpharmacologic sleep care |
+| Sleep deprivation | Noise reduction, cluster night medications and vitals for sleep |
+| Vision impairment | Eyeglasses, magnifiers, special lighting, large-print materials |
+| Hearing impairment | Working hearing aids, amplifiers, staff communication training |
+| Dehydration | Early recognition and volume repletion |
+
+Compared with standard care, this targeted multicomponent protocol achieved a **40% risk reduction** in hospitalized older adults. At least 14 controlled trials confirmed lower delirium incidence, fewer falls, lower costs, or shorter duration.
+
+After hip fracture, proactive geriatric consultation lowered postoperative delirium by 40% in a randomized trial. Home rehabilitation also lowered risk compared with institutional care. System-wide prevention starts with admission cognitive and functional screening in the ED. Staff should treat mental status as a vital sign.
+
+### Nonpharmacologic management and sleep care
+
+**Nonpharmacologic management** is first-line for every delirious patient and usually resolves symptoms without medication. Provide clear reorientation, eyeglasses, hearing aids, and early mobility. Move disruptive patients to a private room or near the nurses' station.
+
+Limit room and staff changes, and cluster night care in quiet, low-light rooms. Include key bedside supports and daily tether review:
+
+- Family presence (shortening stays and easing anxiety), sitters, clocks, calendars, and familiar objects.
+- Daily reassessment of every bladder catheter, line, and monitor to remove unneeded tethers.
+- Continued cardiac monitoring after myocardial infarction while clinically required.
+
+Avoid physical restraints, which worsen immobility, agitation, delirium, and injury. In Israel, Ministry of Health Circular 15/2009 permits physical restraint only after exhausting alternatives. It prohibits restraint in competent objecting adults. Orders last up to **8 hours** (department-head approval beyond 24 hours), with nursing checks every 2 hours.
+
+A three-part **nonpharmacologic sleep protocol** pairs warm milk or herbal tea with relaxation music and a back massage. This protocol cut hospital sleeping-medication use from 54% to 31%.
+
+<p class="section-sources">Sources: <a href="?chapter=58#p886">Hazzard p. 886–889</a> · <a href="?chapter=58#book-table-58-5">Table 58-5</a> · <a href="?chapter=laws#law-card-moh-physical-restraint-15-2009">Israel Ministry of Health Physical Restraint Circular 15/2009</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-44875ac01536e75940855557,mcq-194c7693fedb20234ecb92da,mcq-ac16b91fc581bb67ba82ac50">Asked 3x · 2023, 2020</a></p>
 
 ## Pharmacologic treatment
 
-Medications supplement nonpharmacologic care **only as a last resort** in selected patients with severe agitation that would **interrupt essential medical therapies** (such as mechanical ventilation or central lines) or **endanger the safety** of the patient or others (<a href="?chapter=58#p888">p888</a>). A patient pulling out an endotracheal tube or climbing out of bed with an unstable hip fracture differs sharply from a patient mumbling at night, having hypoactive delirium awaiting rehabilitation, or resisting painful burn dressings (which calls for analgesia, not sedation) (<a href="?chapter=58#p887">p887</a>–<a href="?chapter=58#p889">889</a>). Almost any drug can further cloud mental status, prolong delirium, and obscure monitoring; start at the lowest dose for the shortest duration, targeting an **awake but manageable patient** ("start low and go slow"), and taper as soon as agitation resolves (<a href="?chapter=58#p888">p888</a>–<a href="?chapter=58#p889">889</a>). Trials of haloperidol and atypical antipsychotics—including a placebo-controlled ICU RCT of haloperidol and ziprasidone—have shown no consistent benefit on delirium duration, severity, symptom relief, length of stay, or mortality, and no single agent has proved superior (<a href="?chapter=58#p889">p889</a>).
+### Indications and antipsychotics
 
-> Current practice (not the book): The American Psychiatric Association (APA) recommends antipsychotics only for neuropsychiatric disturbances causing significant distress or risk of physical harm after verbal/nonverbal de-escalation has failed and contributing factors have been addressed, and recommends against antipsychotics to prevent delirium or hasten its resolution; it recommends against benzodiazepines unless a specific indication exists (such as alcohol or sedative withdrawal) — APA delirium guideline, 2025.
+Medications supplement nonpharmacologic care **only as a last resort**. Use them only when severe agitation threatens safety or interrupts essential therapies like ventilation or central lines. Do not sedate nighttime mumbling, hypoactive delirium, or pain-related resistance to dressings that needs analgesia.
 
-**Antipsychotic regimens and cautions:**
-- **Haloperidol** (longest track record): start at **0.25 mg** orally (PO) or parenterally (intramuscular [IM] or intravenous [IV]) and repeat every **30 minutes** after rechecking vital signs; most antipsychotic-naïve older adults need a total loading dose of **no more than 2.5 mg**, followed by a maintenance dose of **one-half** the loading dose in divided doses over the next **24 hours**, tapered over the ensuing **48 hours** (<a href="?chapter=58#p889">p889</a>). Reserve the **IV route** for monitored settings because of the risk of **torsades de pointes and sudden death** (IV gives rapid onset/short duration, whereas PO or IM gives more optimal duration) (<a href="?chapter=58#p889">p889</a>). Key adverse effects include **extrapyramidal symptoms (EPS)** and **acute dystonias** (<a href="?chapter=58#p889">p889</a>), as well as **sedation**, **orthostatic hypotension**, and **seizure** (<a href="?chapter=60#book-table-60-8">Table 60-8</a>, <a href="?chapter=60#p928">p928</a>).
-- **Atypical antipsychotic alternatives** (low starting dose, continual reassessment for ongoing need): **quetiapine** starts at **12.5 mg** (**24-hour maximum 25 mg**); **olanzapine** starts at **2.5 mg** (**24-hour maximum 10 mg**); and **risperidone** starts at **0.25 to 0.5 mg** (**24-hour maximum 1.5 mg**) (<a href="?chapter=58#p889">p889</a>).
-- **Class warnings and movement disorders:** Official warnings note **increased mortality** with both haloperidol and atypical antipsychotics in patients with **dementia** (<a href="?chapter=58#p889">p889</a>). Antipsychotics should be **avoided in Parkinson disease and Lewy body dementia** (<a href="?chapter=58#p889">p889</a>); the behavioral-symptoms chapter notes **clozapine** as the exception (carrying a risk of serious **neutropenia/agranulocytosis** requiring close blood monitoring) and identifies clozapine and **quetiapine** as less likely to worsen parkinsonism (<a href="?chapter=60#p928">p928</a>).
+Any drug can cloud cognition and prolong delirium. Start at the lowest dose for the shortest duration, aiming for an awake, manageable patient.
 
-**Benzodiazepines and other agents:**
-- **Benzodiazepines** (such as lorazepam) are **not recommended as first-line treatment** because they cause oversedation and worsen acute mental status changes, **except** they remain the **treatment of choice** for delirium caused by **seizures** or **alcohol- or medication-related withdrawal syndromes** (<a href="?chapter=58#p889">p889</a>). In postoperative agitation with alcohol dependence, establish the timing of the last drink while also excluding intracranial injury (<a href="?chapter=58#p885">p885</a>, <a href="?chapter=58#p889">p889</a>).
-- **ICU sedatives and sleep agents:** In **ventilated ICU** patients, trials of **dexmedetomidine** showed shorter delirium duration, shorter ICU length of stay, and better effectiveness and safety in haloperidol-resistant patients (<a href="?chapter=58#p889">p889</a>). **Clonidine** (an alpha-2 agonist) is safe but showed no detected effect on delirium, and randomized trials of **melatonin** and **ramelteon** have been mixed to date (<a href="?chapter=58#p889">p889</a>).
+Antipsychotics are preferred when medication is unavoidable. Yet trials show no consistent benefit on duration, severity, length of stay, or mortality. An ICU placebo-controlled trial of haloperidol and ziprasidone likewise showed no benefit, and antipsychotics may prolong delirium.
 
-> Current practice (not the book): The Society of Critical Care Medicine (SCCM) 2025 focused update of its ICU pain, agitation/sedation, delirium, immobility, and sleep (PADIS) guideline suggests dexmedetomidine over propofol for sedating mechanically ventilated adults when light sedation or less delirium is the priority (conditional, moderate certainty) and makes no recommendation for or against antipsychotics for ICU delirium; the 2025 guidelines disagree on melatonin—SCCM suggests melatonin in ICU adults (conditional, low certainty), whereas APA suggests against melatonin and ramelteon to prevent or treat delirium (conditional, low certainty) — SCCM PADIS focused update, 2025; APA delirium guideline, 2025.
+> Current practice (not the book): American Psychiatric Association (APA) limits antipsychotics to severe distress or harm. Address underlying causes first and try de-escalation. Avoid antipsychotics for prevention and benzodiazepines without clear indication.
 
-**Pitfall.** <a href="?chapter=58#book-figure-58-2">Figure 58-2</a> (<a href="?chapter=58#p887">p887</a>) ends with "avoid benzodiazepines and other psychoactive drugs," lists starting doses only (printing risperidone as **0.25 mg**, as well as olanzapine IV and risperidone IM which <a href="?chapter=60#book-table-60-8">Table 60-8</a> on <a href="?chapter=60#p928">p928</a> does not list), and omits ceilings—whereas the body text on <a href="?chapter=58#p889">p889</a> adds the seizure/withdrawal benzodiazepine exceptions, specifies **24-hour** antipsychotic maximums, and gives risperidone starting at **0.25 to 0.5 mg**.
+### Dosing and safety
 
-Hazzard 8e: <a href="?chapter=58#p887">p887</a>–<a href="?chapter=58#p889">889</a>. Tested: [June 2026 Q27](?chapter=bank&q=mcq-535b7272267f485ef68e8cac) · [September 2024 Q62](?chapter=bank&q=mcq-6b8ad9219ef01f065f26f949) · [May 2024 Q13](?chapter=bank&q=mcq-f50f078f4e52cacdf4dd1730) · [May 2024 Q10](?chapter=bank&q=mcq-274382e2c38144a8f8c22a15)
+Haloperidol has the longest clinical record, given oral (PO), intramuscular (IM), or intravenous (IV). Reserve IV dosing for monitored settings because of **torsades de pointes and sudden death**. PO or IM dosing gives more optimal duration.
+
+Common adverse effects include extrapyramidal symptoms (EPS) and acute dystonias. Sedation, orthostatic hypotension, and seizures also occur.
+
+| Antipsychotic | Starting dose and titration | 24-hour cap and key cautions |
+|---|---|---|
+| Haloperidol | 0.25 mg PO, IM, or IV every 30 min after vitals | Most naive ≤2.5 mg load, half/24 h then taper 48 h, IV monitored |
+| Quetiapine | 12.5 mg | 25 mg/24 h max, sedation, orthostasis, less parkinsonism |
+| Olanzapine | 2.5 mg | 10 mg/24 h max, weight gain, hyperglycemia |
+| Risperidone | 0.25 to 0.5 mg | 1.5 mg/24 h max, EPS risk at higher doses |
+
+Official warnings note **increased mortality** with both haloperidol and atypical antipsychotics in dementia. Avoid antipsychotics in Parkinson disease and Lewy body dementia. In parkinsonism, clozapine and quetiapine are least likely to worsen motor symptoms. Clozapine carries serious neutropenia or agranulocytosis risk requiring blood monitoring.
+
+### Benzodiazepines and ICU alternatives
+
+Benzodiazepines like lorazepam are not first-line because they oversedate and worsen delirium. Yet they remain the **treatment of choice** for seizures or alcohol- or drug-withdrawal delirium. In postoperative agitation, establish the timing of the last drink while still excluding intracranial injury.
+
+In ventilated ICU patients, **dexmedetomidine** shortened delirium duration and ICU length of stay. It also improved outcomes in haloperidol-resistant delirium. Clonidine is safe without detected benefit on delirium. Randomized trials of melatonin and ramelteon remain mixed.
+
+> Current practice (not the book): Society of Critical Care Medicine (SCCM) suggests dexmedetomidine over propofol for light ICU sedation. Guidelines conflict on melatonin: SCCM suggests it in the ICU, whereas APA advises against melatonin and ramelteon.
+
+<p class="section-sources">Sources: <a href="?chapter=58#p887">Hazzard p. 887–889</a> · <a href="?chapter=58#book-figure-58-2">Figure 58-2</a> · <a href="?chapter=60#p928">Ch. 60 p. 928</a> · <a href="?chapter=60#book-table-60-8">Table 60-8</a> · APA Delirium Guideline, 2025 · SCCM Pain, Agitation/Sedation, Delirium, Immobility, and Sleep (PADIS) Focused Update, 2025</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-535b7272267f485ef68e8cac,mcq-6b8ad9219ef01f065f26f949,mcq-f50f078f4e52cacdf4dd1730,mcq-274382e2c38144a8f8c22a15">Asked 4x · 2026, 2024</a></p>
 
 ## Special settings, capacity, and end-of-life care
 
-**COVID-19**. In one study of older adults presenting to the ED with severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) infection, delirium was the **sixth** most common presenting symptom and sometimes occurred without typical respiratory symptoms; reported delirium rates during hospitalization with COVID-19 range from **25% to 84%** (<a href="?chapter=58#p889">p889</a>). Social isolation, personal protective equipment (PPE) communication barriers, reduced reorientation, prolonged mechanical ventilation, immobilization, deeper sedation, and drug shortages can make COVID-19 delirium more severe and prolonged (<a href="?chapter=58#p889">p889</a>).
+### Coronavirus disease 2019 (COVID-19) and decision-making capacity
 
-**Decision-making capacity.** Because attention and capacity fluctuate in delirium, neither a diagnosis of delirium nor a brief test such as a Mini-Cog score settles capacity for a specific procedure (<a href="?chapter=58#p889">p889</a>–<a href="?chapter=58#p890">890</a>). When a decision can safely wait, return during a **lucid interval** (the patient's best time) to involve the patient in informed consent—explaining the specific choice and assessing understanding, appreciation, reasoning, and expressing a preference (general capacity criteria, not from this chapter)—involve appropriate surrogates when needed, and stay alert to ongoing subclinical delirium (<a href="?chapter=58#p889">p889</a>–<a href="?chapter=58#p890">890</a>).
+Older adults with severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) infection often present atypically. In one ED study, delirium ranked sixth among presenting symptoms and sometimes lacked respiratory signs. During coronavirus disease 2019 (COVID-19) hospitalization, delirium is often more severe and prolonged due to:
 
-**Postacute rehabilitation and nursing homes.** Persistent delirium after hospitalization is a major barrier to recovery (<a href="?chapter=58#p890">p890</a>). In prior studies of short-term postacute rehabilitation admissions, **16%** met full CAM criteria and another **50%** had signs of subsyndromal delirium; delirium on admission tracked with falls, rehospitalization, and mortality (<a href="?chapter=58#p890">p890</a>). Of those admitted delirious, **more than 50%** remained delirious at **1 month**, and only patients whose delirium cleared within **2 weeks** of admission recovered to their prehospitalization functional status (<a href="?chapter=58#p890">p890</a>). Record baseline function, residual attention deficits, and reliable informants at discharge. Long-term care residents carry high baseline risk (dementia, functional impairment, staffing turnover), where incident delirium often heralds acute illness leading to hospitalization or death; notably, a recent nursing-home trial of nonpharmacologic prevention did not prevent delirium or reduce symptoms, with greater-than-expected improvement in both intervention and usual-care arms (<a href="?chapter=58#p890">p890</a>).
+- Isolation, personal protective equipment (PPE) barriers, and reduced reorientation.
+- Deep sedation and prolonged mechanical ventilation.
 
-**Palliative and end-of-life care.** Delirium affects up to **83%** of patients at the end of life (<a href="?chapter=58#p880">p880</a>; stated as **more than 80%** on <a href="?chapter=58#p890">p890</a>) and may serve as a marker of approaching death. Establish **goals of care** with the patient and family—balancing alertness and family communication against comfort and intensity of workup—while starting symptom relief immediately (<a href="?chapter=58#p890">p890</a>). Even in the terminal phase, reversible contributors such as medication effects, dehydration, hypoglycemia, or hypoxia may be amenable to comfort-improving treatment when consistent with goals (<a href="?chapter=58#p890">p890</a>). Nonpharmacologic care applies to every patient; Hazzard names **haloperidol as first-line therapy** for terminally ill patients with delirium while noting that a recent RCT did not support its use (<a href="?chapter=58#p890">p890</a>). For **severe agitated delirium** causing marked distress, sedation may be added consistent with goals of care (weighing reduced family interaction, increased confusion, and respiratory depression) using an agent that is **short acting and easily titrated to effect**—Hazzard recommends **lorazepam** starting at **0.5 to 1.0 mg** PO, IV, or subcutaneously (SQ) (<a href="?chapter=58#p890">p890</a>).
+Because attention fluctuates, neither a delirium diagnosis nor the Mini-Cog settles **decision-making capacity** for a procedure. When a decision can safely wait, return during a lucid interval for informed consent. Explain the options and assess understanding, appreciation, reasoning, and choice. Use surrogates when urgent decisions cannot wait, while watching for subclinical delirium.
 
-> Current practice (not the book): In a randomized palliative-care inpatient trial (88% with cancer; delirium symptom score of 1 or more), supportive care plus placebo produced better symptom scores than adding oral haloperidol (0.24 points worse) or risperidone (0.48 points worse), both increased extrapyramidal effects, and survival was worse with haloperidol (hazard ratio [HR] 1.73, 95% confidence interval [CI] 1.20–2.50), though the trial did not settle refractory severe terminal agitation; AGS Beers Criteria 2023 excludes hospice and end-of-life care — [Agar et al., 2017](https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2588810); [AGS Beers Criteria, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/). For palliative sedation, the revised European Association for Palliative Care (EAPC) framework designates midazolam as first-line (starting 2.5 mg SQ or 1.25 mg IV for light sedation, maintenance about 1 mg/hour, halving the starting dose if older than 60 years), with lorazepam 1–3 mg SQ or IV as the alternative — EAPC, 2024.
+### Postacute rehabilitation and long-term care
 
-Hazzard 8e: <a href="?chapter=58#p889">p889</a>–<a href="?chapter=58#p890">890</a>. Tested: [June 2026 Q58](?chapter=bank&q=mcq-eccca84830066af8dba63fda) · [June 2025 Q90](?chapter=bank&q=mcq-72a9aa156cbc5b8eae1840a9) · [June 2022 Q53](?chapter=bank&q=mcq-48b3e914fdc09c76a0914ec8)
+Persistent delirium blocks recovery in postacute rehabilitation. Prior studies found 16% of rehab admissions met full CAM criteria and 50% had subsyndromal delirium. Admission delirium tracked with falls, rehospitalization, and mortality, and over half stayed delirious at 1 month.
+
+Only patients clearing within **2 weeks** regained prehospital function. Record baseline function and reliable informants at discharge. In long-term care, incident delirium often heralds acute illness leading to hospitalization or death. A recent nursing-home prevention trial failed to prevent delirium.
+
+| Care setting | Delirium burden and key priority |
+|---|---|
+| Emergency department (COVID-19) | Ranked 6th presenting symptom; may lack respiratory signs |
+| Postacute rehabilitation | 16% CAM, 50% subsyndromal; >50% persist at 1 mo; recovery ≤2 wk |
+| Long-term care | Heralds acute illness, hospitalization, or death |
+| End of life | Affects >80%; align workup and sedation with care goals |
+
+### End-of-life care
+
+Delirium affects **more than 80%** of patients at the end of life and can mark approaching death. Set goals of care with the patient and family, starting symptom care immediately. Balance alertness and communication against comfort and workup burden. Reversible comfort triggers like medications, dehydration, hypoglycemia, or hypoxia may still merit treatment.
+
+Nonpharmacologic measures apply to every dying patient. Haloperidol is used first-line despite an unsupportive randomized trial. For severe agitated delirium causing marked distress, add short-acting, titratable sedation guided by goals of care. Start **lorazepam** at 0.5 to 1.0 mg PO, IV, or subcutaneous (SQ).
+
+> Current practice (not the book): A palliative trial favored placebo over haloperidol (mortality hazard ratio 1.73) and risperidone. The European Association for Palliative Care (EAPC) prefers midazolam first-line, halving starting doses over age 60.
+
+<p class="section-sources">Sources: <a href="?chapter=58#p880">Hazzard p. 880</a> · <a href="?chapter=58#p889">Hazzard p. 889–890</a> · <a href="https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2588810">Agar et al., 2017</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/">AGS Beers Criteria, 2023</a> · EAPC Palliative Sedation Framework, 2024</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-eccca84830066af8dba63fda,mcq-72a9aa156cbc5b8eae1840a9,mcq-48b3e914fdc09c76a0914ec8">Asked 3x · 2026, 2025, 2022</a></p>
+
+## Book quirks
+
+- Cardinal Features (p. 883) and Table 58-4 list delirium onset as hours to days and dementia as weeks to months, whereas the evaluation algorithm text states hours to weeks and months to years, p. 886.
+- Figure 58-2 prints a blanket directive to avoid benzodiazepines, lists risperidone as 0.25 mg with intravenous olanzapine and intramuscular risperidone, and omits 24-hour maximums, whereas the text adds withdrawal and seizure exceptions, 24-hour ceilings, and risperidone 0.25 to 0.5 mg, pp. 887–889.
+- The antipsychotic section writes "parenteral administration" when contrasting rapid onset and short duration against oral or intramuscular dosing, meaning intravenous administration, p. 889.
 
 ## Key numbers
 
-**Epidemiology and outcome**
+### What the exam asked
 
-- Delirium affects **as many as half** of hospitalized adults aged **65 and older**, is preventable in **up to 50%** of cases, and goes unrecognized by clinicians in up to **70% to 85%** across settings (<a href="?chapter=58#p879">p879</a>–<a href="?chapter=58#p880">880</a>).
+- **2026, 2025, 2024, 2020:** Altered consciousness separates delirium from acute psychosis and depression (normal). Hallucinations are usually visual in delirium versus auditory in psychosis.
+- **2026, 2025:** End-of-life agitated delirium needs short-acting titrated benzodiazepines per goals of care. Midazolam is currently first-line; Hazzard names lorazepam.
+- **2026, 2024:** Confusion Assessment Method (CAM) requires acute fluctuating onset, inattention, and disorganized thinking or altered consciousness. A 4 A's Test (4AT) score ≥ 4 flags delirium (acute change alone scores 4).
+- **2026, 2024:** Reserve antipsychotics for severe agitation threatening safety or care. Options are titrated haloperidol (IV monitored only) or dexmedetomidine in ventilated intensive care unit (ICU) patients.
+- **2026:** Delirium raises later cognitive decline and dementia risk even without prior dementia.
+- **2026:** Diagnose delirium clinically at bedside even without a clear etiology.
+- **2025:** Neurochemistry features elevated dopaminergic and reduced cholinergic activity.
+- **2024:** Electroencephalography (EEG) shows generalized slowing of cortical background (alpha) activity.
+- **2024:** Benzodiazepines (IV lorazepam) are first-line for alcohol- or drug-withdrawal and seizure delirium.
+- **2024:** Clozapine causes neutropenia/agranulocytosis among antipsychotic adverse effects.
+- **2023, 2021, 2020:** Stop or taper culprit drugs: zolpidem, benzodiazepines, anticholinergics (trospium, antihistamines), and hidden orphenadrine (Muscol).
+- **2023, 2022:** Check metabolic precipitants: abnormal serum albumin and hypercalcemia (cancer with bone metastases).
+- **2023, 2020:** Guide family reorientation and remove tethers (bladder catheters, unneeded monitors, restraints).
+- **2023:** Early mobilization (physiotherapy) after hip fracture prevents delirium.
+- **2022:** Inpatient delirium independently increases 1-year mortality.
+- **2022:** Reassess decision-making capacity during a lucid interval if safe to wait.
+- **2021, 2020:** Inattention is the hallmark bedside cognitive deficit.
+- **2021:** Physical restraints are a validated precipitant that worsens delirium.
+- **2021:** Treat continuous pain with scheduled around-the-clock analgesia plus rescue doses.
+- **2020:** Perform lumbar puncture (LP) only when meningitis or encephalitis is suspected.
 
-- Delirium incidence is **16% to 82%** in the ICU and **8% to 58%** in surgical settings; delirium occurs in up to **48%** of nursing-home or postacute patients, up to **83%** at the end of life (<a href="?chapter=58#p880">p880</a>; more than **80%** on <a href="?chapter=58#p890">p890</a>), and **25% to 84%** of hospitalized COVID-19 patients (<a href="?chapter=58#p889">p889</a>).
+### Must-know thresholds and rules
 
-- ICU delirium carries a **fourfold** higher in-hospital mortality and **sixfold** higher **6-month** mortality; ED delirium carries a **sevenfold** higher **6-month** mortality; cognitive and functional sequelae can last **up to 1 year** postoperatively, and as few as **20%** achieve complete symptom resolution at **6 months** (<a href="?chapter=58#p880">p880</a>, <a href="?chapter=58#p884">p884</a>). *Asked June 2022.*
+Delirium affects up to half of hospitalized adults ≥65 years (up to 50% preventable, up to 70%–85% missed). Dementia confers 2- to 5-fold risk and underlies two-thirds of cases. Symptoms persist ≥1 month, and as few as 20% resolve by 6 months. Cognitive sequelae last up to 1 year.
 
-- In postacute rehabilitation admissions, **16%** met full CAM criteria and **50%** had subsyndromal delirium; **more than 50%** admitted delirious remained delirious at **1 month**, and only clearance within **2 weeks** allowed functional recovery to prehospital baseline (<a href="?chapter=58#p890">p890</a>).
+CAM has 94%–100% sensitivity and 90%–95% specificity. The 4AT scores 0–12 (alertness 0 or 4, 4-Item Abbreviated Mental Test 0–2). Months backward scores 0–2, and acute change scores 0 or 4.
 
-**Mechanisms and risk factors**
+Inattention is <5 digits forward or <3 backward. LP, brain imaging, and EEG apply in <5%–10% (EEG 17% false-negative, 22% false-positive). American Geriatrics Society (AGS) Beers 2023 expands meperidine to opioids generally and drops ranitidine. Ministry of Health Circular 15/2009 caps restraints at 8 hours (department-head >24 hours) with 2-hourly checks.
 
-- Characteristic EEG finding: **generalized slowing** of the cortical background (**alpha**) activity (<a href="?chapter=58#p880">p880</a>). *Asked September 2024, May 2024.*
+| Setting or precipitant | Rate, prevalence, or risk |
+|---|---|
+| Admission / hospital / ICU / surgical | 7%–80% / 8%–82% / 16%–82% / 8%–58% |
+| Emergency department / nursing home / coronavirus disease 2019 | 8%–27% / ≤48% / 25%–84% |
+| End of life / postacute rehab | >80%–83% / 16% CAM, 50% subsyndromal (>50% at 1 mo, recovery ≤2 wk) |
+| Mortality multipliers | ICU 4x in-hospital and 6x 6-mo, emergency department 7x 6-mo |
+| Prevention trials | Hospital Elder Life Program and hip-fracture consult ~40% lower, sleep protocol 54% to 31% |
+| 5 hospital precipitants (2–4x each) | Restraints, malnutrition, >3 added drugs, catheter, iatrogenic (40% of elders, 2x risk) |
+| Drug risk (≥30% of cases) | Psychoactive 4x (≥2: 5x), hypnotics 3–12x, anticholinergics 5–12x, narcotics 3x |
 
-- Neurotransmitters: **elevated dopaminergic** function, **reduced cholinergic** function, or a relative imbalance; **serotonin** levels may be increased or decreased (<a href="?chapter=58#p881">p881</a>). *Asked June 2025.*
+| Medication | Starting dose | 24-hour cap and clinical note |
+|---|---|---|
+| Haloperidol (Hazzard) | 0.25 mg oral, intramuscular, or IV every 30 min | Most naive ≤2.5 mg load, half/24 h then taper 48 h, IV monitored |
+| Quetiapine / olanzapine / risperidone | 12.5 mg / 2.5 mg / 0.25–0.5 mg | 25 mg / 10 mg / 1.5 mg per 24 h max |
+| Lorazepam (Hazzard end of life) | 0.5–1.0 mg oral, IV, or subcutaneous | Severe terminal agitation, first-line in withdrawal or seizures |
+| Midazolam (European Association for Palliative Care 2024) | 2.5 mg subcutaneous or 1.25 mg IV (~1 mg/h) | First-line palliative sedation, halve if >60 y (lorazepam 1–3 mg alternative) |
 
-- Dementia confers a **two- to fivefold** increased risk of delirium and underlies about **two-thirds** of cases (up to two-thirds on <a href="?chapter=58#p881">p881</a>, fully two-thirds on <a href="?chapter=58#p883">p883</a>); conversely, delirium accelerates cognitive decline, increases the risk of incident dementia, and affects cognition for up to **1 year** (<a href="?chapter=58#p883">p883</a>–<a href="?chapter=58#p884">884</a>). *Asked June 2026.*
-
-- Five validated hospital precipitants—physical restraints, malnutrition, **more than 3** medications added in the previous day, an indwelling bladder catheter, and any iatrogenic event—each confer a **two- to fourfold** increased risk (<a href="?chapter=58#p882">p882</a>).
-
-- **Abnormal serum albumin** is a physiologic precipitant alongside raised BUN/creatinine ratio, raised serum urea, abnormal sodium, glucose, or potassium, metabolic acidosis, and **hypercalcemia** (<a href="?chapter=58#p882">p882</a>). *Asked June 2023, June 2022.*
-
-- Medications contribute in **30%** or more of cases (any psychoactive **fourfold**, **2 or more** **fivefold**, sedative-hypnotics **3- to 12-fold**, narcotics **threefold**, anticholinergics **5- to 12-fold**); the **2019** AGS Beers delirium list includes anticholinergics, antipsychotics, **benzodiazepines**, corticosteroids, H2-receptor antagonists, meperidine, nonbenzodiazepine hypnotics (**zolpidem**, eszopiclone, zaleplon), and tricyclic antidepressants (<a href="?chapter=58#p882">p882</a>–<a href="?chapter=58#p883">883</a>). *Asked June 2023, December 2021.*
-
-- Current practice (not the book): AGS Beers Criteria 2023 expands the delirium drug–disease list from meperidine to opioids generally (avoid in delirium or high risk while balancing pain with validated assessment and multimodal/nondrug approaches) and removes ranitidine after its market withdrawal (AGS Beers Criteria, 2023, Table 3, p. 2066; Table 8, p. 2075).
-
-**Recognition and screening**
-
-- Delirium develops over **hours to days** (Algorithm text <a href="?chapter=58#p886">p886</a>: hours to weeks), whereas dementia develops insidiously over **weeks to months**; **hypoactive** delirium is more common in older adults and carries a poorer prognosis (<a href="?chapter=58#p883">p883</a>, <a href="?chapter=58#book-table-58-4">Table 58-4</a>).
-
-- The **CAM** algorithm requires acute onset and fluctuating course **plus** inattention, **plus either** disorganized thinking **or** altered level of consciousness; sensitivity is **94% to 100%** and specificity **90% to 95%** (<a href="?chapter=58#p880">p880</a>). *Asked September 2024, May 2024, December 2021, 2020.*
-
-- Acute evaluation has **three simultaneous tasks**: establish the clinical diagnosis, identify causes and rule out life-threatening contributors, and manage symptoms while ensuring safety (<a href="?chapter=58#p884">p884</a>–<a href="?chapter=58#p885">885</a>). *Asked June 2026.*
-
-- The **4AT** scores **0 to 12**, with **4 or higher** suggesting possible delirium (<a href="?chapter=58#book-table-58-3">Table 58-3</a>, <a href="?chapter=58#p884">p884</a>); item 2 (**AMT4**) tests age, date of birth, place, and current year (0 = no mistakes, 1 = 1 mistake, 2 = 2 or more mistakes or untestable) (<a href="?chapter=58#p884">p884</a>; <a href="?chapter=15#book-figure-15-2">Figure 15-2</a>, <a href="?chapter=15#p211">p211</a>). *Asked June 2026.*
-
-- Current practice (not the book): when delirium indicators are present, assess with the 4AT; use CAM-ICU or ICDSC in critical care or postoperative recovery; a healthcare professional with relevant expertise makes the final diagnosis (NICE CG103, recommendations updated 2023, 1.6.1–1.6.2).
-
-**Differential and work-up**
-
-- **Level of consciousness** cleanly separates delirium (altered) from acute psychosis (normal) and depression (normal), whereas attention overlaps more (impaired in delirium vs. variable in acute psychosis) (<a href="?chapter=58#book-table-58-4">Table 58-4</a>, <a href="?chapter=58#p886">p886</a>). *Asked June 2026, 2020.*
-
-- Hallucinations are **usually visual** in delirium (perceptual disturbances occur in **about 15%** of cases), **usually auditory** and more complex in acute psychosis, and **rare** in depression (<a href="?chapter=58#p886">p886</a>). *Asked June 2025, September 2024.*
-
-- On digit span, inattention is inability to repeat **5 digits forward** or **3 digits backward** (<a href="?chapter=58#p885">p885</a>).
-
-- Lumbar puncture, brain imaging, or EEG is probably indicated in fewer than **5% to 10%** of cases (LP for febrile suspected meningitis/encephalitis; CT/MRI for focal signs, head trauma, or unexplained delirium; EEG **17%** false-negative, **22%** false-positive) (<a href="?chapter=58#p885">p885</a>). *Asked 2020.*
-
-**Prevention and non-drug care**
-
-- **Nonpharmacologic strategies are first-line for every patient**: reorientation, **early mobilization**, correcting vision and hearing, avoiding physical restraints, protecting sleep, and treating dehydration early; targeted multicomponent care (HELP) and post-hip-fracture proactive geriatric consultation each achieved what the book calls a **40%** delirium reduction (<a href="?chapter=58#p886">p886</a>–<a href="?chapter=58#p888">888</a>). *Asked June 2023.*
-
-- Reassess the continuing indication for every **catheter, line, or monitor** (keep cardiac monitoring after an infarct while clinically needed); **restraints** worsen agitation, immobility, and injury (<a href="?chapter=58#p888">p888</a>). *Asked 2020.*
-
-- The three-part **nonpharmacologic sleep protocol** (warm milk or herbal tea, relaxation music/tapes, back massage) cut hospital sleeping-medication use from **54% to 31%** (<a href="?chapter=58#p889">p889</a>).
-
-- Continuous pain in a delirious patient is treated with **regular scheduled analgesia plus rescue doses** for breakthrough pain, balanced against opioid sedation (AGS persistent-pain guideline). *Asked December 2021.*
-
-**Drug treatment**
-
-- Drugs supplement nonpharmacologic care only as a last resort when severe agitation would **interrupt needed medical therapies** (eg, mechanical ventilation, central lines) or **endanger safety** (<a href="?chapter=58#p888">p888</a>). *Asked June 2026, September 2024.*
-
-- Current practice (not the book): APA recommends antipsychotics only for neuropsychiatric disturbances causing significant distress or risk of harm after de-escalation fails and contributors are addressed, and not to prevent delirium or hasten resolution; avoid benzodiazepines unless specifically indicated such as alcohol or sedative withdrawal (APA delirium guideline, 2025).
-
-- **Haloperidol:** start **0.25 mg** PO/IM/IV, repeat every **30 minutes** after rechecking vitals toward an awake, manageable clinical endpoint (**most** antipsychotic-naïve older adults should require **no more than 2.5 mg** total load), maintenance **one-half** of load divided over **24 hours**, taper over **48 hours**; IV only in monitored settings (torsades, sudden death); atypical 24-hour maximums: quetiapine **12.5 mg** (max **25 mg**), olanzapine **2.5 mg** (max **10 mg**), risperidone **0.25 to 0.5 mg** (max **1.5 mg**) (<a href="?chapter=58#p889">p889</a>).
-
-- Antipsychotic cautions: EPS and acute dystonias (<a href="?chapter=58#p889">p889</a>), plus haloperidol **sedation, orthostatic hypotension, and seizure** (<a href="?chapter=60#book-table-60-8">Table 60-8</a>, <a href="?chapter=60#p928">p928</a>); official **increased mortality** warning in dementia; avoid in Parkinson disease and Lewy body dementia (ch60 <a href="?chapter=60#p928">p928</a>: **clozapine** exception with serious **neutropenia** risk; **quetiapine** less likely to worsen parkinsonism). *Asked May 2024, December 2021.*
-
-- **Benzodiazepines** remain treatment of choice for **seizure** and **alcohol- or medication-withdrawal** delirium; otherwise they oversedate and worsen delirium (<a href="?chapter=58#p889">p889</a>). *Asked May 2024.*
-
-- **Dexmedetomidine** in **ventilated ICU** patients shortened delirium duration and ICU stay (and outperformed in haloperidol-resistant patients); clonidine had no detected effect, and melatonin/ramelteon trials are mixed (<a href="?chapter=58#p889">p889</a>). *Asked June 2026.*
-
-- Current practice (not the book): SCCM PADIS 2025 suggests dexmedetomidine over propofol in mechanically ventilated ICU adults when light sedation or less delirium is prioritized (conditional, moderate certainty) and makes no recommendation on ICU antipsychotics; on melatonin, SCCM 2025 suggests melatonin in ICU adults (conditional, low certainty), whereas APA 2025 suggests against melatonin/ramelteon to prevent or treat delirium (conditional, low certainty) (SCCM PADIS focused update, 2025; APA delirium guideline, 2025).
-
-**Capacity and end of life**
-
-- A delirium diagnosis alone does not settle capacity: when a decision can safely wait, return at the patient's **best (lucid) time** to involve them in informed consent (<a href="?chapter=58#p889">p889</a>–<a href="?chapter=58#p890">890</a>). *Asked June 2022.*
-
-- At the end of life, delirium occurs in up to **83%** of patients (<a href="?chapter=58#p880">p880</a>) and is stated as more than **80%** on <a href="?chapter=58#p890">p890</a>; Hazzard names haloperidol first-line while noting an RCT did not support it, and for **severe agitated delirium**, short-acting, easily titrated sedation may be added—Hazzard recommends **lorazepam** starting at **0.5 to 1.0 mg** PO, IV, or SQ (<a href="?chapter=58#p890">p890</a>). *Asked June 2026, June 2025.*
-
-- Current practice (not the book): EAPC 2024 names midazolam first-line for palliative sedation (starting 2.5 mg SQ or 1.25 mg IV for light sedation, maintenance about 1 mg/hour, halve starting dose if older than 60 years), with lorazepam 1–3 mg SQ or IV as alternative (EAPC, 2024).
-
-- Current practice (not the book): In a palliative-care RCT (88% cancer; delirium symptom score 1 or more), supportive care plus placebo gave better symptom scores than oral haloperidol or risperidone; both increased EPS, and survival was worse with haloperidol (HR 1.73) (Agar et al., 2017).
+<p class="section-sources">Sources: <a href="?chapter=58#p879">Hazzard p. 879–881</a> · <a href="?chapter=58#p882">p. 882–886</a> · <a href="?chapter=58#p887">p. 887–890</a> · <a href="?chapter=15#p211">Ch. 15 p. 211</a> · <a href="?chapter=60#p928">Ch. 60 p. 928</a> · <a href="?chapter=articles#law-card-ima-article-beers-2023">AGS Beers Criteria 2023</a> · <a href="?chapter=laws#law-card-moh-physical-restraint-15-2009">Israel Ministry of Health Circular 15/2009</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-36c1dda6663cb9192906f6ae,mcq-eccca84830066af8dba63fda,mcq-b14f606286b7110d9c822ade,mcq-951c823a478f4026c20d4bad,mcq-535b7272267f485ef68e8cac,mcq-dfc6865b46f8f70ea32d00cb,mcq-72a9aa156cbc5b8eae1840a9,mcq-6b6488b782c2b2fe03cb2ac8,mcq-dbb934b7ace8c448489dcf01,mcq-e0b0fade0816cdb5edd41071,mcq-6b8ad9219ef01f065f26f949,mcq-dc0464bd4d984c0b0a739fe8,mcq-db4fae1b49abb4c1cb9d0127,mcq-729fbafd5c19ea7d160566e7,mcq-5f192d8d33ffd433758e1fc3,mcq-8c8695c6e0e9292f086c2501,mcq-f50f078f4e52cacdf4dd1730,mcq-274382e2c38144a8f8c22a15,mcq-af7e2902ab0c68c1979a7e51,mcq-44875ac01536e75940855557,mcq-2300745d4729a76c5c6eaf36,mcq-194c7693fedb20234ecb92da,mcq-ac5dbf93b93126b7b23d4967,mcq-d764e07a9fdb51c47a768144,mcq-48b3e914fdc09c76a0914ec8,mcq-392a084da2a4b39dd0a1eaed,mcq-816b58388ce467ec350c72c3,mcq-04351e8011b5f96dae499b8d,mcq-179fc62f1a0fa33f6358d88b,mcq-598f048abb98dabbd6c59fd5,mcq-13dba157a8b968526f8555b0,mcq-ce0328117dbe2b4d9dd6b779,mcq-1ad50c81f4e5e743efca813b,mcq-64427e17545bbfb4d2df9118,mcq-ac16b91fc581bb67ba82ac50">Asked 35x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
 
-<p dir="rtl"><strong>מה השתנה מאז אתמול?</strong> כדאי לבקש מהמשפחה דוגמאות לשינוי בקשב ובערנות, ולברר עם צוות הלילה אם הופיעו אי־שקט או ישנוניות. משרד הבריאות מתאר הערכה ליד המיטה בשיטת CAM ובירור של חמצון, כאב, עצירות ואצירת שתן לצד מדדים חיוניים. אחרי ניתוח גם בוקר צלול יכול לבוא לאחר לילה של בלבול. אם הבלבול נמשך אחרי השחרור, נדרש מעקב רפואי בקהילה. משרד הבריאות, ״דליריום ובלבול חריף בגיל השלישי״, 9.10.2024, סעיפים ״איך מאבחנים דליריום״, ״בדיקות שצריך לערוך לאחר אבחון דליריום״ ו״הטיפול בדליריום״.</p>
+<p dir="rtl"><strong>מה השתנה מאז אתמול?</strong> כדאי לבקש מהמשפחה דוגמאות לשינוי בקשב ובערנות, ולברר עם צוות הלילה אם הופיעו אי־שקט או ישנוניות. משרד הבריאות מתאר הערכה ליד המיטה בשיטת ה־Confusion Assessment Method (CAM), וכן בירור של חמצון, כאב, עצירות ואצירת שתן לצד מדדים חיוניים. אחרי ניתוח, גם בוקר צלול יכול לבוא לאחר לילה של בלבול. אם הבלבול נמשך אחרי השחרור, נדרש מעקב רפואי בקהילה.</p>
 
-<p dir="rtl"><strong>מה המשפחה יכולה לעשות במחלקה?</strong> בעלון של המרכז הרפואי וולפסון מוצע לבחור בן משפחה שירכז את הקשר עם הצוות, להזכיר למטופל היכן הוא ומדוע אושפז, להביא משקפיים ומכשיר שמיעה ולעזור בהליכה ובשתייה בהתאם למצבו ולהנחיות הרפואיות. אם קשה להשיג אחת מהמטרות, משתפים את הצוות. העלון מבקש להימנע ממתן תרופות שהובאו מהבית בלי לעדכן את הרופאים. המרכז הרפואי וולפסון, עלון למטופל ולמטפל העיקרי בנושא בלבול חריף, עמ׳ 1–2.</p>
+<p dir="rtl"><strong>מה המשפחה יכולה לעשות במחלקה?</strong> בעלון של המרכז הרפואי וולפסון מוצע לבחור בן משפחה שירכז את הקשר עם הצוות, ולהזכיר למטופל היכן הוא ומדוע אושפז. עוד מומלץ להביא משקפיים ומכשיר שמיעה, ולעזור בהליכה ובשתייה בהתאם למצבו ולהנחיות הרפואיות. אם קשה להשיג אחת מהמטרות, משתפים את הצוות. העלון מבקש להימנע ממתן תרופות מהבית בלי לעדכן את הרופאים.</p>
 
-<p dir="rtl"><strong>כשאדם עם דמנציה מתנגד לטיפול.</strong> לפי נייר העמדה של האיגודים הישראליים לגריאטריה ולרפואה פליאטיבית, כאב אצל אדם שמתקשה לדבר עשוי להתבטא גם בצעקות, מיעוט אכילה או אפתיה. מחפשים גורם גופני ומעריכים כאב, ובדליריום מוסיפים תמיכה סביבתית, ניידות ועזרה בשמירה על שינה. טיפול אנטיפסיכוטי נשקל כשיש סכנה, הפרעה לטיפול נחוץ או הזיות שמסבות סבל רב. מטרתו להקל על התסמין. ההסתדרות הרפואית בישראל, ״טיפול פליאטיבי בחולי דמנציה״, ספטמבר 2026, סעיפים 4 ו־11, עמ׳ 5–6 ו־12.</p>
+<p dir="rtl"><strong>כשאדם עם דמנציה מתנגד לטיפול.</strong> לפי נייר העמדה של האיגודים הישראליים לגריאטריה ולרפואה פליאטיבית, כאב אצל אדם שמתקשה לדבר עשוי להתבטא בצעקות, במיעוט אכילה או באפתיה. מחפשים גורם גופני ומעריכים כאב, ובדליריום מוסיפים תמיכה סביבתית, ניידות ושמירה על שינה. טיפול אנטיפסיכוטי נשקל כשיש סכנה, הפרעה לטיפול נחוץ או הזיות שמסבות סבל רב, ומטרתו להקל על התסמין.</p>
 
-<p dir="rtl"><strong>משככי כאבים משולבים בישראל (מוסקול).</strong> בתשאול תרופתי מלא בישראל חשוב לברר גם על תכשירים ללא מרשם ותכשירים משולבים לכאבי שרירים ושלד: התכשיר מוסקול (Muscol) מכיל פרצטמול לצד אורפנדרין (orphenadrine) — מרפה שרירים בעל פעילות אנטיכולינרגית ומטשטשת חזקה שעלול לגרום או להחמיר דליריום ושקיעה במצב ההכרה במבוגרים (הערת הקשר מקומי, לא מהספר).</p>
+<p dir="rtl"><strong>משככי כאבים משולבים בישראל (מוסקול).</strong> בתשאול תרופתי מלא בישראל חשוב לברר גם על תכשירים ללא מרשם ותכשירים משולבים לכאבי שרירים ושלד. התכשיר מוסקול (Muscol) מכיל פרצטמול לצד אורפנדרין (orphenadrine) — מרפה שרירים בעל פעילות אנטיכולינרגית ומטשטשת חזקה שעלול לגרום דליריום ושקיעה במצב ההכרה במבוגרים.</p>
 
-[משרד הבריאות](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/delirium/) · [העלון של וולפסון](https://www.gov.il/BlobFolder/generalpage/delirium-guide/he/Delirium.pdf) · [נייר העמדה הישראלי](https://www.ima.org.il/main/EditClinicalInstruction.aspx?ClinicalInstructionId=2706)
+<p class="section-sources" dir="rtl">מקורות: <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/delirium/">משרד הבריאות, דליריום ובלבול חריף בגיל השלישי (9.10.2024)</a> · <a href="https://www.gov.il/BlobFolder/generalpage/delirium-guide/he/Delirium.pdf">המרכז הרפואי וולפסון, עלון למטופל ולמטפל העיקרי (עמ׳ 1–2)</a> · <a href="https://www.ima.org.il/main/EditClinicalInstruction.aspx?ClinicalInstructionId=2706">ההסתדרות הרפואית בישראל, טיפול פליאטיבי בחולי דמנציה (ספטמבר 2026)</a></p>
 
 ## Test yourself
 
@@ -237,13 +375,13 @@ Hazzard 8e: <a href="?chapter=58#p889">p889</a>–<a href="?chapter=58#p890">890
 
 <details class="study-self-check" data-check-key="58s:recall-1"><summary>What are the characteristic EEG finding and neurotransmitter changes in delirium?</summary>
 
-EEG characteristically shows global functional derangement with <strong>generalized slowing</strong> of the cortical background (<strong>alpha</strong>) activity (<a href="?chapter=58#p880">p880</a>). Neurotransmitter changes involve <strong>elevated brain dopaminergic</strong> function, <strong>reduced cholinergic</strong> function, or a relative imbalance between the two, while <strong>serotonin</strong> levels may be either increased or decreased (<a href="?chapter=58#p881">p881</a>).
+<strong>Generalized slowing of cortical background (alpha) activity</strong> with elevated dopamine, reduced acetylcholine (or imbalance), and increased or decreased serotonin from global functional derangement. (<a href="?chapter=58#p880">p880</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="58s:recall-2"><summary>What mortality multipliers are associated with delirium in the ICU and emergency department, and what fraction of cases do clinicians miss?</summary>
 
-ICU delirium carries a <strong>fourfold</strong> increased risk of in-hospital mortality and a <strong>sixfold</strong> increased risk at <strong>6 months</strong>; emergency department delirium carries a <strong>sevenfold</strong> increased risk at <strong>6 months</strong>. Clinicians fail to detect up to <strong>70% to 85%</strong> of affected patients across settings (<a href="?chapter=58#p880">p880</a>).
+<strong>ICU: 4-fold in-hospital and 6-fold 6-month mortality; ED: 7-fold 6-month</strong>. Clinicians miss up to 70%–85% across settings, making structured screening essential. (<a href="?chapter=58#p880">p880</a>)
 
 </details>
 
@@ -257,19 +395,19 @@ ICU delirium carries a <strong>fourfold</strong> increased risk of in-hospital m
 
 <details class="study-self-check" data-check-key="58s:recall-3"><summary>What are the CAM (Confusion Assessment Method)&#x27;s sensitivity and specificity?</summary>
 
-The CAM has a sensitivity of <strong>94% to 100%</strong> and a specificity of <strong>90% to 95%</strong> (<a href="?chapter=58#p880">p880</a>).
+<strong>Sensitivity is 94%–100% and specificity is 90%–95%</strong>, making the Confusion Assessment Method highly accurate for bedside delirium detection. (<a href="?chapter=58#p880">p880</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="58s:recall-4"><summary>What are the five validated in-hospital precipitating factors for delirium, and what risk does each confer?</summary>
 
-<strong>Physical restraints</strong>, <strong>malnutrition</strong>, <strong>more than 3 medications</strong> added during the previous day (over 70% psychoactive), an <strong>indwelling bladder catheter</strong>, and <strong>any iatrogenic event</strong>—each independently confers a <strong>two- to fourfold</strong> increased risk with cumulative effects (<a href="?chapter=58#p882">p882</a>).
+<strong>Physical restraints, malnutrition, >3 medications added previous day (>70% psychoactive), indwelling bladder catheter, and any iatrogenic event</strong>; each confers 2–4-fold independent cumulative risk. (<a href="?chapter=58#p882">p882</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="58s:recall-5"><summary>In what share of delirium cases do medications contribute, and what are the risk multipliers by drug class?</summary>
 
-Medications contribute in <strong>30% or more</strong> of cases. Risk multipliers from prior studies: any psychoactive drug <strong>fourfold</strong>, 2 or more psychoactive drugs <strong>fivefold</strong>, sedative-hypnotics <strong>3- to 12-fold</strong>, narcotics <strong>threefold</strong>, and anticholinergics <strong>5- to 12-fold</strong> (<a href="?chapter=58#p882">p882</a>).
+<strong>≥30% of cases</strong>: any psychoactive 4-fold, ≥2 psychoactives 5-fold, sedative-hypnotics 3–12-fold, narcotics 3-fold, anticholinergics 5–12-fold, making medication review essential. (<a href="?chapter=58#p882">p882</a>)
 
 </details>
 
@@ -289,19 +427,19 @@ Medications contribute in <strong>30% or more</strong> of cases. Risk multiplier
 
 <details class="study-self-check" data-check-key="58s:recall-6"><summary>Which medication classes appear on the 2019 AGS Beers delirium list in Hazzard, and how did the 2023 Beers update modify opioids?</summary>
 
-Hazzard lists <strong>anticholinergics</strong>, <strong>antipsychotics</strong>, <strong>benzodiazepines</strong>, <strong>corticosteroids</strong>, <strong>H2-receptor antagonists</strong> (cimetidine, famotidine, nizatidine, ranitidine), <strong>meperidine</strong>, <strong>nonbenzodiazepine hypnotics</strong> (zolpidem, eszopiclone, zaleplon), and <strong>tricyclic antidepressants</strong> (<a href="?chapter=58#p883">p883</a>). AGS Beers 2023 expands meperidine to <strong>opioids generally</strong> (while advising balanced multimodal pain management) and removes ranitidine.
+<strong>Anticholinergics, antipsychotics, benzodiazepines, corticosteroids, H2-receptor antagonists, meperidine, nonbenzodiazepine hypnotics, tricyclic antidepressants</strong>; 2023 expands meperidine to opioids (balanced multimodal analgesia) and removes ranitidine. (<a href="?chapter=58#p883">p883</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="58s:recall-7"><summary>How strongly does dementia predispose to delirium, and what are the 6-month resolution and 1-year cognitive outcomes after delirium?</summary>
 
-Dementia carries a <strong>two- to fivefold</strong> increased risk of delirium and is present in about <strong>two-thirds</strong> of cases (<a href="?chapter=58#p881">p881</a>, <a href="?chapter=58#p883">p883</a>). After delirium, symptoms generally persist for a month or more, as few as <strong>20%</strong> attain complete resolution at <strong>6 months</strong>, and cognitive function remains affected for <strong>up to 1 year</strong> with increased risk of incident dementia (<a href="?chapter=58#p884">p884</a>).
+<strong>2–5-fold risk (~2/3 have dementia)</strong>; symptoms last ≥1 month, as few as 20% resolve at 6 months, impairing cognition ≤1 year (incident dementia risk). (<a href="?chapter=58#p881">p881</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="58s:recall-8"><summary>Which motor subtype of delirium is most common in older adults and carries the poorer prognosis?</summary>
 
-The <strong>hypoactive</strong> form (lethargy and reduced psychomotor functioning) is more common in older adults, is often misattributed to low mood or fatigue, and carries an <strong>overall poorer prognosis</strong> (<a href="?chapter=58#p883">p883</a>).
+<strong>Hypoactive delirium</strong> (lethargy, reduced psychomotor function) predominates in older adults and carries poorer prognosis because it is misattributed to low mood or fatigue. (<a href="?chapter=58#p883">p883</a>)
 
 </details>
 
@@ -321,19 +459,19 @@ The <strong>hypoactive</strong> form (lethargy and reduced psychomotor functioni
 
 <details class="study-self-check" data-check-key="58s:recall-9"><summary>What are the two questions of the UB-2 screen, and what score on the 4AT suggests possible delirium?</summary>
 
-The <strong>UB-2</strong> asks (1) the <strong>day of the week</strong> and (2) the <strong>months of the year backward</strong> starting with December (1 or both wrong is positive and triggers the 3D-CAM). The <strong>4AT</strong> ranges from <strong>0 to 12</strong>, with a score of <strong>4 or higher</strong> suggesting possible delirium (<a href="?chapter=58#p884">p884</a>).
+<strong>Day of week and months backward from December (UB-2)</strong>; ≥1 wrong triggers 3D-CAM. A 4AT score ≥4 (0–12 scale) suggests possible delirium. (<a href="?chapter=58#p884">p884</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="58s:recall-10"><summary>What digit-span results indicate inattention, and when are lumbar puncture, brain imaging, and EEG indicated in delirium?</summary>
 
-Inattention on digit span is inability to repeat <strong>5 digits forward</strong> or <strong>3 digits backward</strong>. LP, CT/MRI, and EEG are indicated in <strong>fewer than 5% to 10%</strong> of cases: <strong>LP</strong> for febrile delirium with suspected meningitis or encephalitis; <strong>CT/MRI</strong> for new focal neurologic signs, head trauma, or no other identifiable cause; and <strong>EEG</strong> (17% false-negative, 22% false-positive) mainly for subclinical seizures or nonorganic psychiatric differentiation (<a href="?chapter=58#p885">p885</a>).
+<strong>Cannot repeat 5 forward or 3 backward digits</strong>. Used <5%–10%: LP (febrile/meningitis), CT/MRI (focal signs, trauma, unexplained), EEG (17% FN/22% FP; subclinical seizures, psychiatric). (<a href="?chapter=58#p885">p885</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="58s:recall-11"><summary>Which clinical feature best separates delirium from acute psychosis, and how do hallucinations differ between them?</summary>
 
-<strong>Level of consciousness</strong> cleanly separates them—<strong>altered</strong> (lethargic to hyperalert) in delirium versus <strong>normal</strong> in acute psychosis (whereas attention overlaps as impaired vs. variable). Hallucinations are <strong>usually visual</strong> in delirium (perceptual disturbances occur in about <strong>15%</strong>) and <strong>usually auditory</strong> and more complex in acute psychosis (<a href="?chapter=58#p886">p886</a>).
+<strong>Level of consciousness</strong> (altered vs normal; attention overlaps) separates them; hallucinations are usually visual in delirium (~15% perceptual disturbances) versus complex auditory in psychosis. (<a href="?chapter=58#p886">p886</a>)
 
 </details>
 
@@ -351,13 +489,13 @@ Inattention on digit span is inability to repeat <strong>5 digits forward</stron
 
 <details class="study-self-check" data-check-key="58s:recall-12"><summary>What are the three components of Hazzard&#x27;s nonpharmacologic sleep protocol, and how much did it reduce hospital sleeping-medication use?</summary>
 
-(1) A glass of <strong>warm milk or herbal tea</strong>, (2) <strong>relaxation music or tapes</strong>, and (3) a <strong>back massage</strong>; it reduced sleeping-medication use from <strong>54% to 31%</strong> in a hospital environment (<a href="?chapter=58#p889">p889</a>).
+<strong>Warm milk or herbal tea, relaxation music/tapes, and back massage</strong> reduced hospital sleeping-medication use from 54% to 31%, avoiding sedative exposure. (<a href="?chapter=58#p889">p889</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="58s:recall-13"><summary>What are Hazzard&#x27;s haloperidol loading, maintenance, and taper rules and the 24-hour maximums for quetiapine, olanzapine, and risperidone?</summary>
 
-Start <strong>haloperidol</strong> at <strong>0.25 mg</strong> PO/IM/IV every <strong>30 minutes</strong> after rechecking vitals, titrating to an awake, manageable clinical endpoint (<strong>most</strong> antipsychotic-naïve older adults should require <strong>no more than 2.5 mg</strong> total load, not an absolute ceiling), followed by <strong>one-half</strong> the load divided over <strong>24 hours</strong> and tapered over <strong>48 hours</strong> (IV only in monitored settings). Atypical 24-hour ceilings: <strong>quetiapine</strong> 12.5 mg start / <strong>25 mg</strong> max; <strong>olanzapine</strong> 2.5 mg start / <strong>10 mg</strong> max; <strong>risperidone</strong> 0.25–0.5 mg start / <strong>1.5 mg</strong> max (<a href="?chapter=58#p889">p889</a>).
+<strong>Haloperidol 0.25 mg PO/IM/IV q30m</strong> (IV monitored; usually ≤2.5 mg), ½ load/24h, 48h taper. Start/24h max (mg): quetiapine 12.5/25, olanzapine 2.5/10, risperidone 0.25–0.5/1.5. (<a href="?chapter=58#p889">p889</a>)
 
 </details>
 
@@ -375,13 +513,13 @@ Start <strong>haloperidol</strong> at <strong>0.25 mg</strong> PO/IM/IV every <s
 
 <details class="study-self-check" data-check-key="58s:recall-14"><summary>In prior studies of postacute care admissions, what fraction of patients met full CAM criteria for delirium at admission, and what fraction of those admitted with delirium were still delirious a month later?</summary>
 
-<strong>16%</strong> met full CAM criteria on admission (another <strong>50%</strong> had signs of subsyndromal delirium); of those admitted with delirium, <strong>over 50%</strong> were still delirious <strong>1 month</strong> later (<a href="?chapter=58#p890">p890</a>).
+<strong>16% met full CAM criteria at admission</strong> (another 50% subsyndromal), and >50% of delirious admissions remained delirious at 1 month, reflecting protracted postacute delirium. (<a href="?chapter=58#p890">p890</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="58s:recall-15"><summary>When are benzodiazepines the treatment of choice in delirium, and what dose of lorazepam does Hazzard recommend for severe agitated delirium at the end of life?</summary>
 
-Benzodiazepines remain treatment of choice for delirium from <strong>seizures</strong> or <strong>alcohol- or medication-related withdrawal</strong> (<a href="?chapter=58#p889">p889</a>). At the end of life (where delirium affects <strong>more than 80%</strong> / up to <strong>83%</strong>), Hazzard recommends short-acting, easily titrated sedation as additional therapy for severe agitated delirium, naming <strong>lorazepam 0.5 to 1.0 mg</strong> PO, IV, or SQ (<a href="?chapter=58#p890">p890</a>).
+<strong>Seizures or alcohol/medication withdrawal</strong>; at end of life (>80%, up to 83%), add short-acting lorazepam 0.5–1.0 mg PO/IV/SQ for severe agitated delirium. (<a href="?chapter=58#p889">p889</a>)
 
 </details>
 
@@ -393,72 +531,29 @@ Benzodiazepines remain treatment of choice for delirium from <strong>seizures</s
 <h3 id="hams-ch09">Ham's chapter 9: Hospital Care</h3>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Delirium frequency and prevention</strong></p>
 <ul>
-<li>Differs from Hazzard p. 879: Ham's puts delirium at <strong>8% to 30%</strong> of inpatients over <strong>65</strong>, with <strong>thirty to forty percent</strong> of hospital delirium preventable; Hazzard gives <strong>as many as half</strong> of hospitalized people 65 and older, preventable in <strong>up to 50%</strong>. <span class="hams-cite">(Ham's p. 75)</span></li>
+<li>Differs from Hazzard p. 879: Ham's gives <strong>8% to 30%</strong> delirium over <strong>65</strong>, <strong>30% to 40%</strong> preventable (Hazzard: up to half, up to <strong>50%</strong>). <span class="hams-cite">(Ham's p. 75)</span></li>
 </ul>
 <h3 id="hams-ch21">Ham's chapter 21: Delirium</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Pathogenesis and biomarkers</strong></p>
-<ul>
-<li>Functional studies in delirium show a <strong>disconnect between the dorsolateral prefrontal cortex</strong> (executive function) and the <strong>posterior cingulate gyrus</strong> (limbic); FDG-PET shows <strong>hypometabolism in both cortical and subcortical regions</strong>. <span class="hams-cite">(Ham's p. 209)</span></li>
-<li>Delirium in a previously robust brain can be an early warning of neurodegeneration: after recovery, consider assessing for MCI or dementia. <span class="hams-cite">(Ham's p. 209)</span></li>
-<li>Inflammatory markers (<strong>CRP, IL-6, TNF-alpha</strong>) show some promise for predicting delirium risk, but there are no recommendations yet for clinical use. <span class="hams-cite">(Ham's p. 210)</span></li>
-</ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Prevalence by setting</strong></p>
 <ul>
-<li>Delirium prevalence was <strong>3.64%</strong> among outpatients referred to a memory clinic (hyperactive the most common form), <strong>36.8%</strong> in inpatient hospice and <strong>25.2%</strong> in outpatient hospice. <span class="hams-cite">(Ham's p. 210)</span></li>
-<li>Differs from Hazzard p. 880: Ham's gives nursing-home estimates of <strong>4.3% to 38%</strong>, with DSM-5 citing <strong>up to 60%</strong> in nursing home and postacute settings, and emergency room prevalence of <strong>10% to 30%</strong>; Hazzard gives <strong>up to 48%</strong> in nursing homes or postacute settings and <strong>8% to 27%</strong> in the emergency department. <span class="hams-cite">(Ham's p. 210)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Impact on patients and families</strong></p>
-<ul>
-<li><strong>Delirium superimposed on dementia (DSD)</strong> carries longer hospitalization, worse cognitive and functional outcomes, and higher risk of institutionalization and death than dementia alone; postoperative delirium is linked to more complications, <strong>unplanned ICU admission</strong> and nonhome discharge. <span class="hams-cite">(Ham's p. 210)</span></li>
-<li><strong>70%</strong> of relatives in one study were distressed by a family member's delirium; caregivers of terminally ill cancer patients who noticed delirium had <strong>12 times</strong> the odds of generalized anxiety. Some patients later avoid care for fear of another episode. <span class="hams-cite">(Ham's p. 210)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Risk factors and prediction</strong></p>
-<ul>
-<li>A systematic review identified <strong>33</strong> predisposing and <strong>112</strong> precipitating risk factors; finding a single responsible factor is rare. <span class="hams-cite">(Ham's p. 211)</span></li>
-<li>The <strong>AWOL</strong> score (<strong>A</strong>ge, <strong>W</strong>ORLD spelled backwards, <strong>O</strong>rientation, i<strong>L</strong>lness severity) predicts delirium risk on hospital admission; area under the ROC curve <strong>0.73</strong> (acceptable, not excellent). <span class="hams-cite">(Ham's p. 211)</span></li>
+<li>Differs from Hazzard p. 880: Ham's gives nursing homes <strong>4.3%–38%</strong> (DSM-5 up to <strong>60%</strong>), ED <strong>10%–30%</strong> (Hazzard: up to <strong>48%</strong>, <strong>8%–27%</strong>). <span class="hams-cite">(Ham's p. 210)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Anticholinergic burden</strong></p>
 <ul>
-<li>Anticholinergic burden scores each drug <strong>1 to 3</strong> (mild, moderate, high) and sums them; drug activity is rated by in vitro muscarinic affinity, expert opinion or <strong>serum anticholinergic activity (SAA)</strong>. <span class="hams-cite">(Ham's p. 211)</span></li>
-<li>Scores worth knowing (score <strong>3</strong> = high): <strong>paroxetine</strong>, all listed tricyclics including nortriptyline and desipramine, <strong>doxepin above 6 mg/day</strong>, <strong>olanzapine, quetiapine, clozapine</strong>, chlorpromazine, every bladder antimuscarinic listed (including <strong>trospium, solifenacin, darifenacin</strong>), benztropine, methocarbamol and orphenadrine. Moderate (<strong>2</strong>): cyclobenzaprine, loxapine, carbamazepine, oxcarbazepine, meperidine. Mild (<strong>1</strong>): <strong>haloperidol, risperidone, aripiprazole</strong>, prochlorperazine. <span class="hams-cite">(Ham's p. 211)</span></li>
-<li>Anticholinergic load matters: each definite anticholinergic drug was linked to <strong>46%</strong> more cognitive impairment over <strong>6 years</strong>, and each <strong>1-point</strong> rise in burden score to an MMSE fall of <strong>0.33 points</strong> over <strong>2 years</strong> and <strong>26%</strong> more deaths. <span class="hams-cite">(Ham's p. 212)</span></li>
+<li>Anticholinergic score <strong>3</strong>: <strong>paroxetine</strong>, tricyclics, <strong>olanzapine, quetiapine, clozapine</strong>, bladder antimuscarinics (<strong>trospium, solifenacin, darifenacin</strong>), orphenadrine; <strong>2</strong>: meperidine; <strong>1</strong>: <strong>haloperidol, risperidone, aripiprazole</strong>. <span class="hams-cite">(Ham's p. 211)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Detection and missed diagnosis</strong></p>
 <ul>
-<li>Delirium is often missed: <strong>8.1%</strong> of psychiatric consults were rediagnosed as delirium, and <strong>61%</strong> of palliative-care consults had delirium missed by the referring team. In one survey <strong>75.6%</strong> of clinicians wrongly named the MMSE as the best way to diagnose delirium. <span class="hams-cite">(Ham's p. 210–212)</span></li>
-<li>Differs from Hazzard p. 880: Ham's gives the CAM an overall sensitivity of <strong>94%</strong> and specificity of <strong>89%</strong>; Hazzard gives sensitivity <strong>94% to 100%</strong> and specificity <strong>90% to 95%</strong>. <span class="hams-cite">(Ham's p. 212)</span></li>
-<li><strong>4AT</strong>: pooled sensitivity <strong>86%</strong> and specificity <strong>89%</strong> across <strong>17</strong> studies in varied settings. <strong>CAM-ICU</strong>: pooled sensitivity <strong>80%</strong> and specificity <strong>95.9%</strong> (<strong>nine</strong> studies). <span class="hams-cite">(Ham's p. 212)</span></li>
-<li>For <strong>delirium superimposed on dementia</strong> no tool is ideal; the <strong>CAM and CAM-ICU</strong> have the most support. <span class="hams-cite">(Ham's p. 212)</span></li>
-<li>Outside the ICU, four detection tools met quality criteria: <strong>CAM, Delirium Observation Screening Scale, DRS-R-98 and Memorial Delirium Assessment Scale</strong>. High-quality severity instruments: <strong>CAM-Severity Score</strong>, Confusional State Examination, Delirium-O-Meter, Delirium Observation Scale, Delirium Rating Scale and Memorial Delirium Assessment Scale. <span class="hams-cite">(Ham's p. 212)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Bedside work-up</strong></p>
-<ul>
-<li>Assess emergent factors and vital signs first. Fever: consider infection or a drug reaction such as <strong>neuroleptic malignant syndrome or serotonin syndrome</strong>; bradycardia: heart block or medication effect; abnormal heart rate may reflect thyroid disease. <span class="hams-cite">(Ham's p. 213)</span></li>
-<li>Examine for <strong>urinary retention</strong> (palpate the suprapubic area) and <strong>constipation</strong> (abdominal masses or tenderness), do a complete skin exam for wounds, and check trauma imaging for overlooked stool burden or a distended bladder; review the medication record for stopped home drugs (withdrawal). <span class="hams-cite">(Ham's p. 213)</span></li>
-<li>Head CT has low yield: of <strong>1653</strong> delirious inpatients about a third had a CT and only <strong>11%</strong> (<strong>57</strong> patients) of those were positive. <span class="hams-cite">(Ham's p. 213)</span></li>
-<li>Sensory screens at the bedside: <strong>whisper test</strong> for hearing and <strong>Snellen chart</strong> for vision, with aids such as a Pocket Talker and magnifying lights; an <strong>empty oxygen tank</strong> is listed among hypoxic causes. <span class="hams-cite">(Ham's p. 214)</span></li>
+<li>Differs from Hazzard p. 880: Ham's gives CAM sensitivity <strong>94%</strong>, specificity <strong>89%</strong> (Hazzard: <strong>94%–100%</strong>, <strong>90%–95%</strong>). <span class="hams-cite">(Ham's p. 212)</span></li>
+<li><strong>4AT</strong> pooled sensitivity <strong>86%</strong>, specificity <strong>89%</strong>; <strong>CAM-ICU</strong> sensitivity <strong>80%</strong>, specificity <strong>95.9%</strong>. <span class="hams-cite">(Ham's p. 212)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Prevention</strong></p>
 <ul>
-<li>Meta-analysis outside the ICU: multicomponent programs clearly <strong>prevent</strong> delirium on medical and surgical wards; evidence that they lessen <strong>severity</strong> is weaker and evidence on <strong>duration</strong> is inconclusive. <span class="hams-cite">(Ham's p. 213)</span></li>
-<li><strong>HELP</strong> (Hospital Elder Life Program) screens patients on admission and individualizes a daily visitor program, therapeutic activities, early mobilization, sleep enhancement and feeding assistance; it reduces delirium incidence and <strong>falls</strong>, prevents cognitive and functional decline, <strong>shortens length of stay</strong> and reduces use of professional sitters. <span class="hams-cite">(Ham's p. 213)</span></li>
-<li>The <strong>ABCDEF bundle</strong> for intubated ICU patients: <strong>A</strong>ssess, prevent and manage pain; <strong>B</strong>oth spontaneous awakening and breathing trials; <strong>C</strong>hoice of analgesia and sedation; <strong>D</strong>elirium assessment, prevention and management; <strong>E</strong>arly mobility and exercise; <strong>F</strong>amily engagement and empowerment. <span class="hams-cite">(Ham's p. 213–214)</span></li>
-<li><strong>Prophylactic antipsychotics are not recommended</strong> in hospitalized patients or outpatients: quetiapine versus placebo in older medical inpatients did not change delirium incidence or duration, prophylactic haloperidol did not change incidence or length of stay, and in critically ill patients haloperidol did not improve <strong>28-day survival</strong> or delirium. <span class="hams-cite">(Ham's p. 213–214)</span></li>
+<li>ICU <strong>ABCDEF bundle</strong>: <strong>A</strong>ssess pain, <strong>B</strong>oth awakening/breathing trials, <strong>C</strong>hoice of sedation, <strong>D</strong>elirium care, <strong>E</strong>arly mobility, <strong>F</strong>amily. <span class="hams-cite">(Ham's p. 213–214)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Drug treatment of hyperactive delirium</strong></p>
 <ul>
-<li>Differs from Hazzard p. 889: Ham's lists the atypicals (<strong>olanzapine, quetiapine, risperidone, ziprasidone</strong>) as <strong>first-line</strong> for hyperactive delirium and <strong>haloperidol as second-line</strong>; Hazzard gives haloperidol as the recommended starting drug (<strong>0.25 mg</strong>) with an atypical as the alternative. <span class="hams-cite">(Ham's p. 215)</span></li>
-<li>Differs from Hazzard p. 889: Ham's doses <strong>quetiapine 12.5–25.0 mg q12h</strong> as needed; Hazzard caps quetiapine at a <strong>24-hour maximum of 25 mg</strong>. <span class="hams-cite">(Ham's p. 215)</span></li>
-<li>Differs from Hazzard p. 889: Ham's doses <strong>haloperidol 0.25–0.5 mg</strong> PO, IV or IM <strong>q4h</strong> as needed (prolonged QT; avoid in Parkinson disease); Hazzard starts at <strong>0.25 mg</strong> repeated <strong>every 30 minutes</strong> after rechecking vital signs, to a loading total of no more than <strong>2.5 mg</strong>, and keeps the IV route for monitored settings because of torsades and sudden death. IV haloperidol is off-label and warrants ECG monitoring when given IV. <span class="hams-cite">(Ham's p. 215)</span></li>
-<li>Differs from Hazzard p. 889: Ham's doses <strong>olanzapine 2.5–5.0 mg</strong> PO or IM <strong>q4h</strong> as needed with no 24-hour ceiling (sedating; more adverse events in Lewy body dementia; <strong>avoid IV</strong>, respiratory depression); Hazzard caps olanzapine at <strong>10 mg</strong> and risperidone at <strong>1.5 mg</strong> in <strong>24 h</strong>. Ham's other doses: <strong>risperidone 0.5 mg</strong> <strong>q12h</strong> as needed (nonsedating; EPS, cardiac toxicity); <strong>ziprasidone 5.0–10.0 mg IM</strong>, max <strong>20.0 mg/24 h</strong> (arrhythmia, heart failure, agranulocytosis). All carry the boxed warning of higher mortality in older adults with dementia-related psychosis. <span class="hams-cite">(Ham's p. 215)</span></li>
-<li><strong>Lorazepam 0.5–1 mg</strong> PO <strong>q4h</strong> as needed only for alcohol withdrawal; otherwise benzodiazepines can worsen delirium and cause <strong>paradoxical agitation</strong>. <span class="hams-cite">(Ham's p. 215–216)</span></li>
-<li>Antipsychotic risks: short term <strong>sedation, EPS and QTc prolongation</strong>; long term <strong>metabolic syndrome, tardive dyskinesia</strong> and higher all-cause mortality. Remove them as quickly as possible. <span class="hams-cite">(Ham's p. 215)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Hypoactive delirium and deprescribing</strong></p>
-<ul>
-<li><strong>Hypoactive delirium</strong> care focuses on frequent reorientation, correction of sensory impairment, <strong>skin protection</strong>, mobilization and minimizing sedatives. <span class="hams-cite">(Ham's p. 215)</span></li>
-<li>To taper a suspected culprit drug, weigh dose, duration, <strong>half-life</strong>, withdrawal potential and care setting; consult a pharmacist for complex regimens. <span class="hams-cite">(Ham's p. 215)</span></li>
-<li>An antipsychotic started in hospital should not continue for mild, redirectable confusion after discharge: stop the as-needed doses and taper the scheduled dose by about <strong>25%</strong> of the total dose <strong>weekly</strong> until off (case example). <span class="hams-cite">(Ham's p. 216)</span></li>
-<li>Delirium on regular opioids: look for <strong>constipation</strong> (palpable stool) and treat it, then add scheduled acetaminophen and a <strong>5% lidocaine patch</strong> to cut opioid use (case example). <span class="hams-cite">(Ham's p. 216)</span></li>
+<li>Differs from Hazzard p. 889: Ham's puts atypicals (<strong>olanzapine, quetiapine, risperidone, ziprasidone</strong>) <strong>first-line</strong> for hyperactive delirium, <strong>haloperidol second-line</strong>. <span class="hams-cite">(Ham's p. 215)</span></li>
+<li>Differs from Hazzard p. 889: Ham's doses <strong>quetiapine 12.5–25.0 mg q12h</strong> PRN (Hazzard max <strong>25 mg/24 h</strong>). <span class="hams-cite">(Ham's p. 215)</span></li>
 </ul>
 </div>

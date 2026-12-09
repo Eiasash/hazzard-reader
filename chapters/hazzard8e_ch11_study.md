@@ -6,237 +6,321 @@ Start with baseline risk and the time until a preventive intervention can help. 
 
 ## Individualizing prevention
 
-Prevention acts before symptoms but can impose immediate burdens. Individualize using values, overall health, life expectancy, harms and time-to-benefit (<a href="?chapter=11#p157">p157</a>).
+Prevention acts before symptoms appear, yet it can impose immediate burdens. Clinicians must tailor preventive care to each patient's **overall health**, life expectancy, and values.
 
-**Which interventions need targeting.** For immunizations, healthy-behavior counseling and counseling against unhealthy behaviors, the risks are much lower than the benefits, so targeting matters less and nearly all older adults should receive them. Cancer screening and treatment of asymptomatic chronic conditions impose risks and burdens now for a benefit later, so they must be targeted: some patients are more likely to be harmed than helped. Older adults with serious illness or advanced dementia, or living in nursing homes, have limited life expectancy and more adverse effects, which lowers the chance of net benefit (<a href="?chapter=11#p157">p157</a>).
+Immunizations and behavioral counseling carry **low risks** relative to benefits. Nearly all older adults should receive them. Cancer screening and treatment of asymptomatic hypertension, diabetes, or dyslipidemia impose immediate burdens for delayed gains. Frail adults, nursing-home residents, and patients with serious illness or advanced dementia face higher harm rates.
 
-Few studies of preventive interventions have enrolled people older than **75**, and most cancer-screening randomized controlled trials (RCTs) did not include them, so benefits and harms are extrapolated from younger people. Trials also report average effects and do not address an individual's comorbidity or function, and with age people become more varied in health, function, remaining life expectancy and values (<a href="?chapter=11#p157">pp157</a>–<a href="?chapter=11#p158">158</a>).
+Few randomized controlled trials (RCTs) of preventive care enrolled adults older than **75**. Clinicians must extrapolate from younger cohorts. Trials report average effects rather than individual function or comorbidity, which vary widely with age. Consider cancer screening primarily when estimated life expectancy exceeds 10 years.
 
-Consider cancer screening primarily when life expectancy exceeds **10 years**, after weighing the particular test's benefits and harms (<a href="?chapter=11#p157">p157</a>).
+### Five-step framework
 
-Treating asymptomatic hypertension, diabetes or dyslipidemia is also preventive: immediate treatment burdens must be balanced against delayed benefits (<a href="?chapter=11#p157">p157</a>, <a href="?chapter=11#p164">p164</a>).
+First, estimate life expectancy using age, function, and comorbidity. The 16 validated calculators at ePrognosis outperform clinical judgment alone. <a href="?chapter=11#book-figure-11-2">Figure 11-2</a> shows wide variation among 80-year-old women. The healthiest quartile lives well over a decade, whereas the frailest quartile lives roughly 5 years or less.
 
-**The five steps.** First, estimate life expectancy: finding an asymptomatic cancer in someone who will die of another cause before it would cause symptoms does not help and may cause considerable harm. Second, determine the time to benefit, the time from the intervention, when harms are most likely, to the time improved health outcomes are seen; no standardized measure exists, so it is estimated from survival meta-analyses of screening trials or, where none exists, from the point where the Kaplan–Meier curves of the two groups last clearly separate. Third, review the likely benefits: for cancer screening, fewer cancer deaths among the few people whose otherwise lethal early cancer is found; there is good evidence that mammography, fecal occult blood testing (FOBT) and Papanicolaou (Pap) smears reduce cancer-specific mortality, but few older people were in the trials and effects on quality of life or function have not been studied. Fourth, review the likely harms: false-positive results bring distress and further procedures, and overdiagnosis, finding a cancer that would never have become clinically significant, rises as life expectancy falls; fewer than **25%** of ductal carcinoma in situ (DCIS) lesions progress to invasive cancer within 5 to 10 years, yet many older women with DCIS have surgery. Finally, integrate the patient's values and preferences (<a href="?chapter=11#p158">pp158</a>–<a href="?chapter=11#p160">160</a>, <a href="?chapter=11#book-figure-11-1">Figure 11-1</a>).
+Second, determine the **time to benefit** from survival meta-analyses or Kaplan–Meier curve separation. Third, weigh likely benefits. Mammography, fecal occult blood testing (FOBT), and Papanicolaou (Pap) smears reduce cancer-specific mortality. Quality-of-life effects remain unstudied in older adults.
 
-**The decision rule.** If life expectancy is more than the time to benefit, the patient has a substantial chance of benefit and the intervention should be encouraged. If it is less, the patient is more likely to be harmed than helped and the intervention should not be offered. If the two are about equal, the patient's values and preferences should play the dominant role. <a href="?chapter=11#book-figure-11-1">Figure 11-1</a> adds the practical side: explain harms, benefits and possible downstream tests, ask whether the person would accept work-up of an abnormal result, use visual displays of data, set the decision against competing medical priorities, and plan to re-evaluate whether the intervention should continue (<a href="?chapter=11#p158">p158</a>, <a href="?chapter=11#p160">p160</a>).
+Fourth, review harms like false-positive distress and **overdiagnosis**, which rises as life expectancy falls. Fewer than 25% of ductal carcinoma in situ (DCIS) lesions become invasive within 5 to 10 years. Yet many older women still undergo surgery. Finally, integrate patient values and preferences before ordering any test.
 
-**Dementia and refusal.** With dementia, discuss preferences with an involved caregiver. Many people with dementia who cannot give consent can still refuse, and their assent is essential before invasive or potentially harmful testing or treatment; a test likely to frighten or agitate them should be forgone. Discuss before screening what an abnormal result could lead to, because a person who would not want work-up or treatment of an abnormal result should not be screened (<a href="?chapter=11#p160">p160</a>).
+### Decision rule and dementia
 
-**Estimating life expectancy.** A test may find cancer today, yet several years may pass before screening reduces deaths. Estimate prognosis from function, comorbidity and age, then compare that estimate with the time to a benefit large enough to matter, and discuss the whole pathway, including follow-up tests and treatment. <a href="?chapter=11#book-figure-11-2">Figure 11-2</a> illustrates how wide remaining life expectancy is within a single age band: the healthiest quartile of 80-year-old women lives well over a decade, the median nearly a decade, and the frailest quartile roughly 5 years or less. These are population estimates, not individual predictions; clinical judgment can still say whether a person is likely to live substantially longer or shorter than the average for their age. A systematic review found **16** validated general mortality calculators for older adults, gathered at ePrognosis (eprognosis.ucsf.edu), which may estimate life expectancy better than judgment alone (<a href="?chapter=11#p158">pp158</a>–<a href="?chapter=11#p159">159</a>, <a href="?chapter=11#book-figure-11-1">Figures 11-1</a> and <a href="?chapter=11#book-figure-11-2">11-2</a>).
+Encourage screening when life expectancy exceeds time to benefit, and avoid it when life expectancy is shorter. Rely on **patient values** when both are similar (<a href="?chapter=11#book-figure-11-1">Figure 11-1</a>). Discuss follow-up upfront, because patients who decline work-up should not be screened. In dementia, involve caregivers, respect refusal, and forgo distressing tests.
 
-**Pitfall.** Detecting more disease is not the same as producing net benefit during the patient's lifetime; timing of harms and benefits matters (<a href="?chapter=11#p157">p157</a>, <a href="?chapter=11#p164">p164</a>).
+**Pitfall.** Detecting more asymptomatic disease does not guarantee net benefit during a patient's lifetime. The timing of immediate harms versus delayed benefits is always decisive.
+
+<p class="section-sources">Sources: <a href="?chapter=11#p157">Hazzard pp. 157–160</a>, <a href="?chapter=11#p164">164</a>; <a href="?chapter=11#book-figure-11-1">Figures 11-1</a> and <a href="?chapter=11#book-figure-11-2">11-2</a>; ePrognosis (eprognosis.ucsf.edu)</p>
 
 ## Cancer screening
 
 ### Breast cancer
 
-**What the 9.5-year figure means.** Modeling studies suggest biennial mammography is cost-effective with a life expectancy of at least **9.5 years** (<a href="?chapter=11#p161">p161</a>). A separate survival meta-analysis estimated about **11 years** (10.7 in the source meta-analysis) to avert one breast cancer death per thousand women screened; <a href="?chapter=11#book-figure-11-1">Figure 11-1</a> rounds this to 10 years. Serious complications of screening mammography occur in about 1 in 1,000 women, so it may be most appropriate with a life expectancy greater than 10 years. The authors consider biennial mammography reasonable for healthy women with more than ten years of life expectancy, regardless of age. No mammography trial has included women older than 75, and the only trial with a small number of women aged 70 to 74 found no breast-cancer mortality reduction in them. Among women aged 75 or older screened every two years, the ten-year cumulative probability of a false positive was 14%–27% and nearly doubled with annual testing. A false positive leads to work-up for a lesion that proves benign. Overdiagnosis means that a real cancer was found that would never have troubled the patient during her lifetime (<a href="?chapter=11#p160">pp160</a>–<a href="?chapter=11#p161">161</a>).
+Mammography is the only screening test shown to reduce breast cancer mortality. It achieves a **27%** relative reduction at ages 50 to 69. No trial enrolled women over 75, and the trial including ages 70 to 74 showed no mortality reduction. Older tumors are more often hormone-receptor positive (60% to 70%), yet breast-cancer-specific survival is lower.
 
-**Benefit and harms.** Mammography is the only screening modality shown in randomized controlled trials to decrease breast cancer mortality; a pooled meta-analysis gave a **27%** relative reduction for women aged 50 to 69. Overdiagnosis rises with age because life expectancy falls and slower-growing cancers are more common: one study estimated it at 12% to 29% when biennial screening stops at 74, 17% to 41% at 80 and 32% to 48% at 90. In one study of frail community-living women, 17% experienced burden from screening through work-up refusals, false positives or overdiagnosis, and biopsies can distress women with cognitive impairment who do not understand what is being done (<a href="?chapter=11#p161">p161</a>). Tumors in older women are more often hormone-receptor positive (60% to 70%), yet breast cancer mortality is not lower in older women (<a href="?chapter=89#p1395">pp1395</a>–<a href="?chapter=89#p1396">1396</a>).
+Survival meta-analysis estimates **11 years** (10.7 years) to prevent 1 breast cancer death per 1,000 women screened. Modeling suggests biennial mammography is cost-effective when life expectancy reaches 9.5 years. Serious complications occur in roughly 1 per 1,000 women. Over 10 years from age 75, cumulative false-positive risk reaches 14% to 27%, nearly doubling with annual testing.
 
-For an asymptomatic woman, compare life expectancy with the time needed for screening to reduce breast cancer mortality. The chapter authors advise against screening when life expectancy is under ten years. Around ten years, ask how she weighs a possible later benefit against a false positive or biopsy now. ([pp161–162](?chapter=11#p161))
+**Overdiagnosis** rises with age, affecting 12% to 29% when biennial screening stops at 74. It reaches 17% to 41% at age 80 and 32% to 48% at age 90. In one study of frail community-dwelling women, 17% experienced burdens from false positives, overdiagnosis, or refused work-ups. Biopsies can also distress cognitively impaired women.
 
-> Current practice (not the book): In Israel, the national program offers average-risk women **mammography every two years at ages 50–74**. [Israel MoH](https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/)
+The American Cancer Society (ACS) advises annual screening at ages 45 to 54. From age 55, it advises biennial or optional annual screening while life expectancy is **10 years** or longer. Hazzard's authors advise against screening below 10 years of life expectancy.
+
+> Current practice (not the book): Israel’s Ministry of Health recommends biennial screening mammography for average-risk women aged 50–74.
 
 ### Colorectal cancer
 
-**Colorectal screening and prognosis.** Across fecal occult blood screening trials, it took about ten years to avert one colorectal cancer death per thousand people screened. Sigmoidoscopy trials suggested a similar interval. For an asymptomatic 82-year-old with prior normal screening and an estimated five years of life, switching from colonoscopy to FIT (fecal immunochemical testing) leaves the time-to-benefit problem in place. The chapter authors recommend against screening when estimated life expectancy is less than ten years. Near that horizon, discuss the patient's preferences and previous screening. An otherwise healthy person who was never screened may have more to gain (<a href="?chapter=11#p161">pp161</a>–<a href="?chapter=11#p163">163</a>).
+Guaiac-based FOBT reduced colorectal cancer mortality by 11% to 16% in three European trials. Another large trial showed a 22% to 32% overall reduction and 53% at ages 70 to 80. Meta-analysis indicates FOBT takes about **10 years** (10.3 years) to prevent 1 death per 1,000 screened. Flexible sigmoidoscopy every 3 to 5 years shows a similar interval, and colonoscopy also permits polypectomy to prevent cancer.
 
-Fecal occult blood screening takes approximately **10 years** (10.3 in the source meta-analysis) to prevent **1** colorectal-cancer death per **1000** screened, and flexible sigmoidoscopy has a similar estimated time to benefit. Serious complications of colorectal screening occur in about 1 in 1,000, so screening may be most appropriate with a life expectancy greater than 10 years (<a href="?chapter=11#p161">p161</a>).
+Guidelines offer annual FOBT or fecal immunochemical testing (FIT), flexible sigmoidoscopy every **5 years**, or colonoscopy every 10 years. No trial proves one option superior. Recommend screening from ages 45 or 50 to 75, and offer it selectively at 76 to 85.
 
-**Which test works.** Guaiac-based FOBT has the strongest evidence: three European RCTs showed 11% to 16% reductions in colorectal cancer mortality, and a large US trial 22% to 32% overall and 53% among adults aged 70 to 80. Randomized trials of sigmoidoscopy every 3 to 5 years suggest similar mortality benefit, and polypectomy during colonoscopy can prevent colorectal cancer as well as find it early (<a href="?chapter=11#p161">p161</a>).
+Selective screening at ages 76 to 85 depends on overall health and prior screening. Discourage screening after age 85 or when life expectancy is under **10 years**. Never-screened healthy older adults have the most to gain.
 
-**What colonoscopy adds.** Most guidelines offer an average-risk patient annual FOBT or FIT, and/or flexible sigmoidoscopy every **5 years**, or colonoscopy every **10 years**, and no evidence shows which method is preferable or when screening should stop. Colonoscopy examines the colon and permits polypectomy. About 1 in 10 older adults doing a guaiac test has a false positive, and a positive stool test requires colonoscopic evaluation, so ask before ordering FOBT or FIT whether the patient would pursue that evaluation, and explain its procedural risks, sedation and the need for transport. Bowel preparation can cause dizziness, nausea and fecal incontinence, and colonoscopy can cause perforation (1 per 1,000), serious bleeding (3 per 1,000), cardiorespiratory events (12 per 1,000) and death (1 per 1,000), more with polypectomy or poor health. The September 2024 question awarded credit to both the mammography and the colonoscopy answers. The text presents colonoscopy as one acceptable option (<a href="?chapter=11#p161">pp161</a>–<a href="?chapter=11#p163">163</a>, <a href="?chapter=11#book-table-11-1">Table 11-1</a>).
+**Procedural harms.** About 1 in 10 older adults completing a guaiac test has a false positive requiring colonoscopy. Confirm willingness for follow-up beforehand. Bowel preparation can cause dizziness, nausea, and fecal incontinence. Colonoscopy carries risks per 1,000 procedures that rise with polypectomy or frailty:
 
-Israel’s population screening program offers average-risk adults **annual fecal occult blood testing at ages 50–74**. Refer a positive test for colonoscopy. [Israel MoH](https://www.gov.il/BlobFolder/policy/mr12-2014/he/files_circulars_mr_mr12_2014.pdf#page=2) The authors advise against screening when estimated life expectancy is less than ten years. ([p163](?chapter=11#p163))
+- Perforation: 1 per 1,000
+- Serious bleeding: 3 per 1,000
+- Cardiorespiratory events: 12 per 1,000
+- Death: 1 per 1,000
 
-> Current practice (not the book): in the COLONPREV trial of adults aged 50–69, invitation to biennial FIT was noninferior to invitation to one-time colonoscopy for colorectal cancer mortality at ten years, and more people took part with FIT; that comparison does not give a time to benefit versus no screening — [COLONPREV, 2025](https://pubmed.ncbi.nlm.nih.gov/40158525/).
+> Current practice (not the book): Israel offers average-risk adults annual fecal occult blood testing at ages 50–74, referring positive tests for colonoscopy.
 
-### Hearing and diabetes screening in the September 2024 question
+> Current practice (not the book): In COLONPREV, biennial fecal immunochemical testing was noninferior to colonoscopy for 10-year mortality. At ages 50–69, participation was 39.9% versus 31.8%.
 
-**Why the other two answers fell short.** People aged 65 or older without known diabetes are screened (the Endocrine Society's form; the diabetes chapter writes "older than age 65") with fasting plasma glucose or hemoglobin A1c (HbA1c), repeated every 2 to 3 years according to the patient's situation, so the life-expectancy limit of cancer screening does not apply (<a href="?chapter=99#p1561">p1561</a>). The geriatric assessment chapter describes office screens for hearing: a single question, the bedside whispered voice test (three to six words whispered 15 to 61 cm (6 to 24 inches) from the ear, failed if the patient cannot repeat half), a questionnaire such as the Hearing Handicap Inventory for the Elderly–Screening Version (HHIE-S), or a handheld audioscope set at **40 dB**, the most accurate of them. An abnormal screen or reported difficulty leads to referral for formal audiometry by an audiologist (in Israel, a communication clinician at a hearing institute); audiometry is the diagnostic step, not the screen. The USPSTF found insufficient evidence to recommend routine hearing screening (<a href="?chapter=8#p119">p119</a>).
+### Hearing and diabetes screening
+
+Unlike cancer screening, diabetes and hearing screening do not use a 10-year life-expectancy cutoff. Screen adults aged **65** or older without known diabetes every 2 to 3 years. Use fasting plasma glucose or hemoglobin A1c (HbA1c) based on clinical context.
+
+Office hearing screening uses one of four tools. The **40-decibel (dB)** handheld audioscope is the most accurate option.
+
+- A single screening question
+- The whispered voice test (3 to 6 words at 15 to 61 cm; failed if under half repeated)
+- The Hearing Handicap Inventory for the Elderly–Screening Version (HHIE-S)
+- A 40-decibel (dB) handheld audioscope
+
+Abnormal screens or reported hearing difficulty warrant referral for formal audiometry. Formal audiometry is diagnostic rather than screening.
 
 ### Cervical cancer
 
-**Cervix.** At age 65, check the actual screening history: a woman who had normal screens in her reproductive years is very unlikely to die of cervical cancer. The chapter defines adequate prior screening as three consecutive negative cytology results or two consecutive negative HPV (human papillomavirus) co-tests within ten years of stopping, with the most recent within five years; screening then stops in women older than 65 (<a href="?chapter=11#book-table-11-1">Table 11-1</a> writes "discontinue at age 65"). A healthy older woman without adequate prior screening may still benefit, if she could undergo treatment if a lesion is found. Women aged 21 to 65 are screened with cytology every 3 years, or, from 30 to 65, with cytology plus HPV co-testing every 5 years (<a href="?chapter=11#p163">p163</a>, <a href="?chapter=11#book-table-11-1">Table 11-1</a>; [USPSTF, 2018](https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/cervical-cancer-screening)).
+Women aged 21 to 65 undergo cytology every **3 years**. From age 30 to 65, cytology plus human papillomavirus (HPV) co-testing every 5 years is an option. Healthy older women lacking adequate prior screening may still benefit if eligible for treatment.
 
-Direct time-to-benefit data are absent for women **65** and older; in younger women (30 to 59) HPV testing reduced mortality within 2 to 3 years and cytology within 6 to 7 years. Pap screening coincided with a 20% to 60% fall in US cervical cancer mortality. False positives are common after menopause: of 2,561 older women with a normal prior smear, 110 had an abnormal smear within 2 years and only 1 was a true positive (positive predictive value under 1%), and false positives lead to colposcopy and biopsy (<a href="?chapter=11#p163">p163</a>).
+Discontinue screening after age **65** if prior testing was adequate. Adequate history requires three consecutive negative cytology tests or two negative co-tests within 10 years. The latest negative test must fall within the past 5 years.
+
+Direct time-to-benefit data are absent after age 65. At ages 30 to 59, HPV testing lowered mortality within 2 to 3 years. Cytology lowered it within 6 to 7 years. Pap screening coincided with a **20% to 60%** fall in cervical cancer mortality.
+
+Postmenopausal false positives are frequent. Among 2,561 older women with normal prior smears, 110 had abnormal smears within 2 years. Only 1 was a **true positive** (positive predictive value under 1%), causing unnecessary colposcopies.
 
 ### Lung cancer
 
-**Lung.** Low-dose computed tomography (CT) reduced lung cancer mortality after 6 years in two large trials of heavy smokers; in one large trial, chest radiography showed no lung cancer mortality benefit. In the National Lung Screening Trial (NLST), smokers aged 55 to 74, about four lung cancer deaths were averted per thousand people screened over six years (a 20% reduction), and the NELSON trial found a 24% reduction at 10 years (3.3 per thousand). In one trial 39% had at least one positive scan and 96% of positive results were false; complications after invasive lung procedures may occur in 1 in 5 older adults, and overdiagnosis is reported at 3% to 9%. Screening offers little prospect of benefit if comorbidity precludes cancer-directed treatment (<a href="?chapter=11#p163">pp163</a>–<a href="?chapter=11#p164">164</a>).
+Low-dose computed tomography (CT) lowered lung cancer mortality after **6 years** in heavy smokers. Chest radiography showed no mortality benefit. The National Lung Screening Trial (NLST; ages 55–74) averted 4 deaths per 1,000 at 6 years (20% reduction). The NELSON trial showed a 24% reduction at 10 years (3.3 per 1,000).
 
-Before offering low-dose CT, discuss false-positive nodules, repeat imaging and potential invasive procedures. Screening offers little benefit if competing illness limits life expectancy or the patient could not receive curative treatment. ([p164](?chapter=11#p164))
+False positives and harms are common. In NLST, 39% of screened participants had a positive scan, and **96%** were false positives. Invasive-procedure complications reached 1 in 5 older adults. Overdiagnosis ranged from 3% to 9%.
 
-> Current practice (not the book): In Israel, low-dose CT screening is offered at **60–74 years** after at least **20 pack-years** to people who smoke or quit within **15 years**. After a negative Lung-RADS 1 scan, repeat in **two years**. [Israel MoH](https://www.gov.il/BlobFolder/policy/mtr01-2026/he/files_circulars_mtr_mtr01-2026.pdf#page=3)
+Hazzard advises annual low-dose CT for >=30-pack-year smokers or those who quit within **15 years**. Screening starts at age 55 and continues to ages 74 to 80, depending on the society. Stop after 15 smoke-free years, when comorbidities preclude curative treatment, or when life expectancy is under 10 years. Always discuss false-positive nodules, repeat scans, and invasive follow-up beforehand.
+
+> Current practice (not the book): Israel offers low-dose chest computed tomography at ages 60–74 with at least 20 pack-years. Eligible adults smoke or quit within 15 years, repeating negative scans every two years.
 
 ### Prostate cancer
 
-**Prostate.** A prostate-specific antigen (PSA) signal may trigger biopsy, with hematuria, pain or infection, and detection of a slow-growing cancer may lead to treatment with incontinence or sexual dysfunction. The small possible mortality benefit takes over ten years. The chapter authors advise against routine PSA screening of older men (<a href="?chapter=11#p164">p164</a>).
+Prostate-specific antigen (PSA) screening carries immediate harms. Elevated results trigger biopsies causing hematuria, pain, or infection. Treating indolent cancers causes incontinence or sexual dysfunction. Any small mortality benefit takes over **10 years** to appear, so Hazzard's authors advise against routine screening.
 
-Israel does not offer routine population screening with PSA. Discuss individual and family risk, potential benefit, and the risks of biopsy and overtreatment before testing. [Israel MoH](https://www.gov.il/BlobFolder/reports/prostate-cancer-2024/he/files_publications_units_ICDC_prostate-cancer-2024.pdf#page=3)
+> Current practice (not the book): Israel’s Ministry of Health advises against routine population prostate-specific antigen screening. Clinicians should favor individualized decisions based on personal and family history.
 
-> Current practice (not the book): the AUA and the Society of Urologic Oncology (SUO) recommend offering regular screening every 2 to 4 years at 50 to 69, a baseline PSA at 45 to 50 if wanted, starting at 40 to 45 when risk is increased, and stopping by preference, age, PSA, risk, life expectancy and health rather than at a fixed age — [AUA/SUO, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC11060750/).
+| Cancer | Time to benefit (Hazzard) | Hazzard stop criteria | Israeli Ministry of Health |
+| :--- | :--- | :--- | :--- |
+| Breast | ~11 years (9.5 years cost-effective) | Life expectancy <10 years | Biennial mammography ages 50–74 |
+| Colorectal | ~10 years | Age >85 or life expectancy <10 years | Annual FOBT ages 50–74 |
+| Cervical | 2–7 years (ages 30–59) | Age >65 with adequate negative history | Not listed |
+| Lung | 6 years | 15 smoke-free years or unfit for surgery | Low-dose CT ages 60–74 (>=20 pack-years) |
+| Prostate | >10 years | Routine screening advised against | Routine PSA screening advised against |
+
+<p class="section-sources">Sources: <a href="?chapter=11#p160">Hazzard pp. 160–164</a>, <a href="?chapter=11#book-table-11-1">Table 11-1</a>, <a href="?chapter=11#book-figure-11-1">Figure 11-1</a>; <a href="?chapter=8#p119">pp. 119</a>, <a href="?chapter=89#p1395">1395–1396</a>, <a href="?chapter=99#p1561">1561</a>; <a href="https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/">Israel MoH (mammography)</a>; <a href="https://www.gov.il/BlobFolder/policy/mr12-2014/he/files_circulars_mr_mr12_2014.pdf#page=2">Israel MoH (colorectal)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40158525/">COLONPREV (Castells, Lancet 2025)</a>; <a href="https://www.gov.il/BlobFolder/policy/mtr01-2026/he/files_circulars_mtr_mtr01-2026.pdf#page=3">Israel MoH 1/2026 (lung)</a>; <a href="https://www.gov.il/BlobFolder/reports/prostate-cancer-2024/he/files_publications_units_ICDC_prostate-cancer-2024.pdf#page=3">Israel MoH (prostate)</a></p>
 
 ## Treating asymptomatic chronic conditions
 
-**A ten-year prognosis has different meanings for different treatments.** <a href="?chapter=11#book-table-11-2">Table 11-2</a> gives **1–5 years** for hypertension treatment and **3 months–2.5 years** for statins in primary prevention; the first number is when event rates first diverge and the second when the benefit is near-maximal. The prose gives **1 to 3 years** for more intensive blood pressure control, so both place the first blood pressure benefit at about 1 year. In adults aged 60 or older, intensive blood pressure lowering prevented one major adverse cardiovascular event (MACE) per 500 treated in 9.1 months and per 100 in 34.4 months, so benefit is likely with a life expectancy over 3 years and harms may outweigh it under 1 year (Chen, JAMA Intern Med 2022). Statin benefit is nearly immediate (**under 3 months**) after a recent myocardial infarction and takes years in primary prevention; a meta-analysis of adults 50 to 75 found 2.5 years to prevent one MACE per 100 treated (Yourman, JAMA Intern Med 2021). Intensive glycemic treatment raises hypoglycemia risk now and may take eight to fifteen years to reduce vascular complications. Most antidepressants take **6 to 8 weeks** to have a measurable effect (<a href="?chapter=65#p1014">p1014</a>), and psychostimulants act within days (Harrison 22e, p85), so treating depression can help even with a prognosis of months. Life expectancy matters especially in colorectal screening (<a href="?chapter=11#p161">pp161</a>, <a href="?chapter=11#p163">163</a>, <a href="?chapter=11#p164">164</a>–<a href="?chapter=11#p165">165</a>, <a href="?chapter=11#book-table-11-2">Table 11-2</a>).
+Preventive drug therapy for asymptomatic chronic disease must weigh delayed benefits against immediate adverse effects. <a href="?chapter=11#book-table-11-2">Table 11-2</a> lists **1 to 5 years** for hypertension treatment to reach near-maximal benefit. Intensive blood pressure control studies report 1 to 3 years. Both estimates place initial benefit near 1 year.
 
-Intensive glycemic treatment immediately increases serious hypoglycemia risk; antihypertensive initiation appears to increase hip-fracture risk in the first **45 days**, with orthostatic hypotension and falls; statins bring myalgias, rhabdomyolysis and cost (<a href="?chapter=11#p164">p164</a>, <a href="?chapter=11#book-table-11-2">Table 11-2</a>).
+In adults 60 or older, intensive lowering prevented 1 major adverse cardiovascular event (MACE) per 500 in **9.1 months**. It prevented 1 MACE per 200 in 19.1 months and per 100 in 34.4 months. Benefit is likely when life expectancy exceeds 3 years, whereas harm may dominate under 1 year.
 
-**Statins at 75 or older.** Randomized evidence for primary prevention after 75 is sparse. The American College of Cardiology/American Heart Association guideline recommends a clinical assessment of risk when deciding whether to start or continue a statin, says a moderate-intensity statin may be reasonable with low-density lipoprotein cholesterol (LDL-C) of 70 to 189 mg/dL (1.8 to 4.9 mmol/L), and says stopping may be reasonable with functional decline, multimorbidity, frailty or reduced life expectancy; the Pooled Cohort Equations risk calculator was derived only up to age 79 and performs suboptimally in older adults (<a href="?chapter=74#p1141">p1141</a>).
+Statin benefit appears within **3 months** after myocardial infarction. Primary prevention takes 2.5 years to prevent 1 MACE per 100 adults aged 50 to 75. Intensive glycemic control takes 8 to 15 years to reduce vascular complications, while immediately raising serious hypoglycemia risk.
 
-> Current practice (not the book): the USPSTF recommends a statin for primary prevention at 40 to 75 with one or more cardiovascular risk factors (dyslipidemia, diabetes, hypertension or smoking) and a 10-year risk of 10% or more, offers it selectively at 7.5% to less than 10%, and finds the evidence insufficient to start a statin at 76 or older — [USPSTF, 2022](https://pubmed.ncbi.nlm.nih.gov/35997723/).
+Antihypertensive initiation increases hip-fracture risk in the first **45 days**. It also causes orthostatic hypotension and falls. Statins carry risks of myalgia and rhabdomyolysis.
+
+### Depression and statins after age 75
+
+Treating depression differs because most antidepressants act within **6 to 8 weeks** and psychostimulants within days. Depression treatment remains worthwhile even when life expectancy is measured in months.
+
+Randomized primary-prevention statin evidence after age 75 is sparse. The American College of Cardiology/American Heart Association (ACC/AHA) guideline recommends clinical risk assessment. Moderate-intensity statins are reasonable for low-density lipoprotein cholesterol (LDL-C) of **70 to 189 mg/dL** (1.8 to 4.9 mmol/L).
+
+Stopping statins may be reasonable with frailty, multimorbidity, functional decline, or limited life expectancy. The **Pooled Cohort Equations** risk calculator was derived only up to age 79. It performs suboptimally in older adults.
+
+> Current practice (not the book): Israeli guidelines allow low- or moderate-intensity statins for primary prevention after age 75. Consider them when cardiovascular risk is high and functional status permits.
+
+| Condition / Intervention | Time to benefit | Immediate harms & notes |
+| :--- | :--- | :--- |
+| Hypertension (standard vs. intensive) | 1–5 years (intensive: 1–3 years) | Hip fracture in first **45 days**, orthostatic hypotension, falls |
+| Statins (secondary vs. primary) | <3 months post-myocardial infarction; **2.5 years** primary | Myalgia, rhabdomyolysis, pill burden |
+| Intensive glycemic control | **8–15 years** | Immediate serious hypoglycemia |
+| Depression | **6–8 weeks** (stimulants: days) | Worthwhile even with months to live |
+
+<p class="section-sources">Sources: <a href="?chapter=11#p161">Hazzard pp. 161</a>, <a href="?chapter=11#p163">163</a>, <a href="?chapter=11#p164">164–165</a>, <a href="?chapter=11#book-table-11-2">Table 11-2</a>; <a href="?chapter=65#p1014">pp. 1014</a>, <a href="?chapter=74#p1141">1141</a>; Chen, JAMA Intern Med 2022; Yourman, JAMA Intern Med 2021; <a href="https://www.ias.org.il/dislipidemia2021.pdf#page=38">Israeli dyslipidemia guideline (2021)</a></p>
 
 ## Immunization
 
 ### Vaccination by age, disease and exposure
 
-Immunization has a more favorable near-term risk–benefit balance than many screening interventions; the chapter emphasizes influenza, pneumococcal and zoster vaccination (<a href="?chapter=11#p165">p165</a>).
+Immunization offers a favorable near-term risk–benefit balance compared with cancer screening. Hazzard highlights **influenza**, pneumococcal, and zoster vaccination as routine age-based priorities for older adults.
 
-**The exception in the 2022 question.** Influenza, pneumococcal and zoster vaccines all have broad age-based indications. For an older adult, meningococcal vaccination depends on a specific condition or exposure, such as functional or anatomic asplenia, a complement deficiency, a complement inhibitor, HIV infection, laboratory exposure or travel to an area where the disease is common; routine meningococcal vaccination is for adolescents. The serogroup-specific product depends on the indication (<a href="?chapter=11#p165">p165</a> for age-based vaccination; Harrison 22e, pp1118, 1594). [Centers for Disease Control and Prevention (CDC), Indications for MenACWY and MenB vaccination](https://www.cdc.gov/meningococcal/hcp/vaccine-recommendations/risk-indications.html)
+Unlike those age-based vaccines, **meningococcal vaccination** in adults depends on specific risks or exposures. Routine adolescent schedules use quadrivalent serogroup A, C, W, and Y (MenACWY) at ages 11–18. Serogroup B (MenB) targets ages 16–23. Adult indications include:
+
+- Functional or anatomic asplenia
+- Complement deficiency or complement-inhibitor therapy
+- Human immunodeficiency virus (HIV) infection
+- Laboratory exposure, outbreaks, or travel to hyperendemic areas
 
 ### Pneumococcal vaccination
 
-**The pneumococcal sequence in the 2023 question.** Chronic obstructive pulmonary disease (COPD) increases the risk of pneumonia and exacerbations. The book's schedule is the 2014 recommendation of the Advisory Committee on Immunization Practices (ACIP; p165 misnames it the "Advisory Council"): for a previously unvaccinated adult 65 or older (the book: older than 65), one PCV13 (13-valent pneumococcal conjugate vaccine) dose first, then one PPSV23 (23-valent pneumococcal polysaccharide vaccine) dose six to twelve months later, 8 weeks being the minimum interval (<a href="?chapter=105#p1690">p1690</a>). Giving both products every five years, alternating either product, or routinely adding Hib (Haemophilus influenzae type b) for COPD changes that regimen. Adults younger than 65 with risk factors such as cigarette smoking, diabetes or chronic lung disease were also vaccinated. Pain and redness at the injection site were common with either pneumococcal product, while serious reactions were rare. Adults 65 and older have the highest mortality from invasive pneumococcal disease, 15% to 20% (<a href="?chapter=3#p61">p61</a>). The COPD chapter starts its influenza discussion on <a href="?chapter=81#p1255">p1255</a> and gives its pneumococcal advice on <a href="?chapter=81#p1256">p1256</a> (<a href="?chapter=11#p165">p165</a>).
+Chronic obstructive pulmonary disease (COPD) raises pneumonia and exacerbation risk. Adults aged 65 or older have the highest invasive pneumococcal mortality (**15% to 20%**). The Community-Acquired Pneumonia Immunization Trial in Adults (CAPiTA) enrolled over 80,000 vaccine-naive adults aged 65 or older. There, 13-valent pneumococcal conjugate vaccine (PCV13) cut vaccine-type infection over roughly 4 years.
 
-> Current practice (not the book): Israel recommends **one dose of PCV20 from age 65**, and from **age 18** for specified risk conditions including chronic lung disease. [Israel MoH](https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/pneumonia-vaccine/)
+In Hazzard's schedule, unvaccinated adults aged 65 or older receive one **PCV13** dose first. Give one 23-valent pneumococcal polysaccharide vaccine (PPSV23) dose 6 to 12 months later (minimum 8 weeks). Neither 5-year boosters nor routine *Haemophilus influenzae* type b (Hib) vaccination is added.
+
+Vaccination is also advised below age 65 for risk factors such as smoking, diabetes, and chronic lung disease. Local pain and erythema are common. Serious adverse reactions are rare.
+
+> Current practice (not the book): Israel recommends one 20-valent pneumococcal conjugate vaccine (PCV20) dose from age 65. Give it from age 18 for risk conditions including chronic lung disease.
 
 ### Influenza vaccination
 
-**Immunity and timing.** Influenza vaccination is seasonal because winter epidemics repeatedly threaten older adults; it reduces influenza morbidity and mortality and is recommended for everyone aged 6 months or older (the book: older than 6 months). Some evidence discussed in the book suggests the high-dose preparation may elicit a stronger immunogenic response than standard dose in adults older than 65; in a randomized trial of 31,989 adults aged 65 or older, high-dose vaccine had a relative efficacy of 24% against laboratory-confirmed influenza compared with standard dose (<a href="?chapter=3#p60">p60</a>, which describes the endpoint as influenza-like illness; DiazGranados, NEJM 2014). Local soreness is the commonest adverse event, and influenza vaccination carries only a small estimated risk of Guillain–Barré syndrome (**1 to 2 excess cases per 1 million** vaccinated) (<a href="?chapter=11#p165">p165</a>).
+Annual influenza vaccination protects older adults against winter epidemics, lowering morbidity and mortality. It is recommended from age 6 months. In a trial of 31,989 adults aged 65 or older, high-dose vaccine cut laboratory-confirmed influenza by **24.2%** versus standard dose. Local soreness is common, whereas Guillain–Barré syndrome is rare (1 to 2 excess cases per 1 million vaccinated).
 
-> Current practice (not the book): Israel recommends annual influenza vaccination from **6 months** if there is no contraindication. Give an available age-appropriate vaccine. High-dose vaccine is registered from age 60 and showed greater clinical protection from age 65. [Israel MoH](https://www.gov.il/BlobFolder/policy/influenza/he/files_publications_units_epidemiology_vaccine_guidelines_360_Influenza.pdf)
+> Current practice (not the book): Israel recommends annual influenza vaccination from 6 months with an age-appropriate vaccine. From age 65, high-dose vaccine shows clinical benefit over standard dose.
 
 ### Tetanus, diphtheria and pertussis
 
-Waning immunity leaves a large share of tetanus cases in adults older than 60, and a 1988–1994 national serosurvey found only 30% of adults aged 60 to 69 with appropriate diphtheria antitoxin concentrations; acellular pertussis vaccine works as well in older as in younger adults. The chapter describes Td (tetanus and diphtheria) or Tdap (tetanus, diphtheria, and acellular pertussis) boosters every ten years, including a one-time Tdap dose in place of Td after age **65** if no adult pertussis revaccination was received after age **19** (<a href="?chapter=11#p165">p165</a>).
+Waning immunity leaves many tetanus cases in adults older than **60**. A 1988–1994 serosurvey found adequate diphtheria antitoxin in only 30% of adults aged 60 to 69. Acellular pertussis vaccine works as well in older as in younger adults.
 
-> Current practice (not the book): one Tdap dose for any adult who never received Tdap, given at any time regardless of the last Td, then Td or Tdap every 10 years — [CDC pertussis, 2025](https://www.cdc.gov/pertussis/hcp/vaccine-recommendations/index.html); Harrison 22e, p1004.
+Hazzard describes tetanus and diphtheria (Td) or tetanus, diphtheria, and acellular pertussis (Tdap) boosters every 10 years. Substitute one **Tdap** dose after age 65 if none was received after age 19.
+
+> Current practice (not the book): Israel’s Ministry of Health recommends one Tdap dose for unvaccinated adults. Follow with a Td or Tdap booster every 10 years.
 
 ### Zoster vaccination
 
-Herpes zoster has a 30% lifetime risk, and its complications include postherpetic neuralgia and ophthalmic zoster. For zoster, the recombinant glycoprotein E provides the antigen and the adjuvant strengthens the innate response. In adults aged **70 years or older**, two-dose recombinant zoster vaccine (RZV) prevented about **91%** of herpes zoster and **89%** of postherpetic neuralgia (the book prints 91% for both; 91% is the postherpetic-neuralgia figure from age 50), compared with **38%** and **67%** respectively for one-dose live zoster vaccine (ZVL). Severe (grade 3) injection-site reactions occurred in about **9%** of RZV recipients against about **1%** with ZVL, and injection-site pain of any grade in **78%** of RZV recipients (the book's p165 gives 9% and 1% as all local reactions); serious adverse reactions are rare. A two-dose recombinant series is indicated even after prior live vaccination, usually spaced two to six months apart in immunocompetent adults (<a href="?chapter=11#p165">pp165</a>, <a href="?chapter=81#p1256">1256</a> and <a href="?chapter=107#p1728">1728</a>–<a href="?chapter=107#p1729">1729</a>; [ACIP, MMWR 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC5812314/)).
+Herpes zoster carries a **30%** lifetime risk. Over age 50, it causes ophthalmic zoster and postherpetic neuralgia (PHN) in 10% to 13% of cases. At age 70 or older, two-dose recombinant zoster vaccine (RZV) prevented 91% of zoster and 89% (88.8%) of PHN.
 
-Israel recommends recombinant zoster vaccine in **two doses 2–6 months apart**, from **age 50** and from **age 18** for specified high-risk conditions. The health basket covers routine vaccination from 65. Before immunosuppression the second dose may be given after **4 weeks**. [Israel MoH](https://www.gov.il/BlobFolder/policy/herpeszoster/he/files_publications_units_epidemiology_vaccine_guidelines_290_HerpesZoster.pdf#page=3)
+At ages 50 to 69, RZV efficacy is about 97%. One-dose live zoster vaccine (ZVL) prevented only **38%** of zoster and 67% of PHN (0.1% versus 0.4% PHN). Severe (grade 3) injection-site reactions occurred in 9% with RZV versus 1% with ZVL.
 
-> Current practice (not the book): the book still lists the live zoster vaccine from age 60; recombinant zoster vaccine (RZV) has replaced the discontinued live vaccine and is also recommended for immunocompromised adults from age 19.
+With RZV, any injection-site pain occurred in 78% and myalgia or fatigue in 45%, while serious reactions were rare. Two RZV doses spaced **2 to 6 months** apart are recommended even after prior ZVL.
+
+> Current practice (not the book): Israel recommends two recombinant zoster doses from age 50 (covered from 65), replacing live vaccine. Give from age 18 with risk conditions, 2–6 months apart or 4 weeks before immunosuppression.
 
 ### Respiratory syncytial virus vaccine (not in the book)
 
-> Current practice (not the book): Israel recommends discussing **one RSV vaccine dose from age 60**, particularly with chronic heart or lung disease. Adults aged **18–59** with increased risk may also be vaccinated. [Israel MoH](https://www.gov.il/BlobFolder/policy/rsv-vaccine/he/files_publications_units_epidemiology_vaccine_guidelines_380_RSV_vaccine.pdf#page=8)
+> Current practice (not the book): Israel advises shared decision-making for one respiratory syncytial virus (RSV) dose from age 60. Prioritize chronic heart or lung disease, and include high-risk adults aged 18–59.
+
+| Vaccine | Hazzard recommendation | Israeli Ministry of Health |
+| :--- | :--- | :--- |
+| Pneumococcal | PCV13 then PPSV23 after 6–12 months (minimum 8 weeks) | Single PCV20 at >=65 (>=18 with risk) |
+| Influenza | Annual >=6 months; high-dose **24.2%** more effective >=65 | Annual >=6 months; high-dose beneficial >=65 |
+| Tetanus / Pertussis | 1 Tdap >=65 if none since 19, then Td every 10 years | 1 Tdap anytime if unvaccinated, then Td/Tdap every 10 years |
+| Herpes zoster | 2 RZV doses (2–6 months apart); ZVL listed >=60 | 2 RZV doses >=50 (covered >=65) or >=18 high-risk |
+| RSV | Not in book | Shared decision >=60; eligible 18–59 if high-risk |
+| Meningococcal | Risk-based in adults (asplenia, complement, HIV, exposure) | Risk-based |
+
+<p class="section-sources">Sources: <a href="?chapter=11#p165">Hazzard p. 165</a>; <a href="?chapter=3#p60">pp. 60–61</a>, <a href="?chapter=81#p1255">1255–1256</a>, <a href="?chapter=105#p1690">1690</a>, <a href="?chapter=107#p1728">1728–1729</a>; Harrison 22e pp. 1004, 1118, 1594; DiazGranados, NEJM 2014; <a href="https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/pneumonia-vaccine/">Israel MoH (pneumococcal)</a>; <a href="https://www.gov.il/BlobFolder/policy/influenza/he/files_publications_units_epidemiology_vaccine_guidelines_360_Influenza.pdf">Israel MoH (influenza)</a>; <a href="https://www.gov.il/BlobFolder/policy/dtap/he/files_publications_units_epidemiology_vaccine_guidelines_200_DTaP.pdf#page=5">Israel MoH (Tdap)</a>; <a href="https://www.gov.il/BlobFolder/policy/herpeszoster/he/files_publications_units_epidemiology_vaccine_guidelines_290_HerpesZoster.pdf#page=3">Israel MoH (zoster)</a>; <a href="https://www.gov.il/BlobFolder/policy/rsv-vaccine/he/files_publications_units_epidemiology_vaccine_guidelines_380_RSV_vaccine.pdf#page=8">Israel MoH (RSV)</a></p>
 
 ## Activity, nutrition and social health
 
-Weigh the patient and ask how weight and intake have changed. Use the Mini Nutritional Assessment or Malnutrition Screening Tool to characterize risk; unintended loss of 5% or more of body weight over 6 to 12 months should prompt investigation (<a href="?chapter=30#p406">p406</a>). When taste or appetite changes after a medication change, review the timing before adding supplements. Dental problems, depression, food insecurity, lonely meals and an unnecessarily restrictive diet can each reduce intake. A normal appearance or current body mass index (BMI) can conceal meaningful recent loss. Serum albumin and prealbumin reflect inflammation and disease severity rather than nutritional status (<a href="?chapter=30#p406">p406</a>). The traditional Mediterranean diet (olive oil, vegetables, nuts, fruit) is associated with prevention of progression of cardiovascular disease and reversal of the metabolic syndrome (<a href="?chapter=11#p165">pp165</a>–<a href="?chapter=11#p166">166</a>, <a href="?chapter=11#book-table-11-3">Table 11-3</a>).
+### Nutrition
 
-The benefits of physical activity appear to outweigh the risks for nearly all older adults, including those at high risk of falling, and by age 75 one in three men and one in two women do no regular physical activity. An older adult with arthritis or fear of falling can start with five to ten minutes of comfortable low-impact activity and increase gradually. Combine strength and endurance with balance and flexibility. The book cites the national guidelines (CDC) of at least **30 minutes** of moderate-intensity activity on **5 or more days per week** (or **20 or more minutes** of vigorous activity on **3 or more days per week**), which may be accumulated in **10- to 15-minute** bouts; short bouts can confer similar coronary protection to a continuous session when total energy expenditure is comparable. Confidence in one's ability to exercise (self-efficacy) is strongly associated with starting and keeping up exercise—built through readiness assessment, motivational interviewing, weekly action planning with feedback, and collaborative problem-solving—while depression and anxiety are inversely associated with activity and may need treatment first, and social support and a safe, accessible environment also influence participation (<a href="?chapter=11#p166">pp166</a>–<a href="?chapter=11#p167">167</a> and <a href="?chapter=54#p807">807</a>).
+Population surveys show age-related declines in protein, zinc, calcium, and vitamin E intakes. Routine screening should measure body weight, track weight change, and assess food insecurity. Screen with the Mini Nutritional Assessment (MNA) or Malnutrition Screening Tool (MST). Unintended loss of **5%** or more over 6 to 12 months requires investigation.
 
-> Current practice (not the book): current physical-activity guidelines express the goal as at least 150 minutes a week of moderate activity (or 75 minutes of vigorous activity), plus muscle strengthening on 2 days and, for older adults, multicomponent activity with balance training; those with chronic conditions should be as active as their abilities allow — Harrison 22e, pp11–12.
+Normal body mass index (BMI) masks recent loss, while serum albumin and prealbumin reflect **inflammation**, not nutrition. Address reversible causes of poor intake before adding supplements:
 
-Ask whether the patient wants more social contact and what kind. Someone living alone may value privacy, while someone surrounded by people may feel lonely. Loneliness, the distress of perceiving one's relationships as inadequate, is independently linked to psychological distress, pain and mortality; clinicians can screen social ties and loneliness with the **abbreviated Berkman–Syme social network index** and the **University of California, Los Angeles (UCLA) 3-item loneliness questionnaire** (<a href="?chapter=11#p166">pp166</a>–<a href="?chapter=11#p167">167</a>, Table 11-3). Social connections influence health through three pathways: **health-behavioral** (habits, screening, relapse, and mistreatment risk), **psychological** (distress, pain, and mortality), and **physiologic** (hypothalamic–pituitary–adrenal [HPA] axis and immune or cardiovascular reactivity, with higher resting plasma epinephrine when acquaintance contacts are few and higher urinary norepinephrine with low social support) (<a href="?chapter=11#p166">pp166</a>–<a href="?chapter=11#p167">167</a>). Hearing, mobility and cognitive difficulties can prevent participation in otherwise accessible groups. Address the identified barrier and connect the person with an activity they want. Depression is common: 2% of adults older than 55 meet criteria for major depression and 14% report depressive symptoms, and screening is recommended where systems ensure accurate diagnosis, effective treatment and follow-up. A positive PHQ-2 (Patient Health Questionnaire-2) or PHQ-9 (Patient Health Questionnaire-9) prompts clinical assessment, treatment when appropriate and follow-up (<a href="?chapter=11#p166">pp166</a>–<a href="?chapter=11#p168">168</a>, <a href="?chapter=11#book-table-11-3">Table 11-3</a>).
+- Recent medication changes affecting taste or appetite
+- Dental problems or depression
+- Lonely meals or overly restrictive diets
 
-Support healthy behaviors and smoking cessation; maintaining behavior change requires the patient's participation (<a href="?chapter=11#p165">p165</a>, <a href="?chapter=11#p168">p168</a>).
+Dietary quality still matters in older age. A traditional **Mediterranean diet** includes olive oil, vegetables, nuts, and fruit. It is associated with reduced cardiovascular progression and reversal of metabolic syndrome.
+
+### Physical activity
+
+Exercise benefits nearly all older adults, including those at high fall risk. Yet by age 75, one in three men and one in two women are inactive. Hazzard cites guidelines of at least **30 minutes** of moderate activity on 5 or more days weekly. Vigorous activity for 20 minutes on 3 or more days is an alternative, accumulable in 10- to 15-minute bouts.
+
+Deconditioned patients or those fearing falls can start with 5 to 10 minutes of low-impact activity. Programs should combine endurance, strength, balance, and flexibility. **Self-efficacy** strongly predicts adherence and grows through readiness assessment, motivational interviewing, weekly action planning, and problem-solving. Treat mood symptoms and arrange social support, because depression and anxiety reduce activity.
+
+> Current practice (not the book): Israel advises 150 minutes of moderate or 75 minutes of vigorous aerobic activity weekly. Add strength and balance exercises.
+
+### Social connection and depression
+
+Ask whether patients want more social contact. Living alone differs from **loneliness**, which is the distress of perceiving relationships as inadequate. Loneliness independently predicts pain, distress, and mortality. Screen with the abbreviated Berkman–Syme social network index and the University of California, Los Angeles (UCLA) 3-item loneliness questionnaire.
+
+Resolve barriers to social engagement such as hearing or mobility impairment. Social ties affect health through behavioral pathways, including habits and mistreatment risk. They also act through psychological pathways and physiologic reactivity. Low support alters the **hypothalamic–pituitary–adrenal (HPA)** axis and raises catecholamines.
+
+Major depression affects 2% of adults older than 55, and 14% report depressive symptoms. Screen with the **Patient Health Questionnaire-2 (PHQ-2)** or Patient Health Questionnaire-9 (PHQ-9). Only screen when systems guarantee diagnostic confirmation, treatment, and follow-up.
+
+| Domain | Screening / Tool (<a href="?chapter=11#book-table-11-3">Table 11-3</a>) | Action threshold / Target |
+| :--- | :--- | :--- |
+| Nutrition | Weight, MNA, MST, food-insecurity screen | Weight loss **>=5%** in 6–12 months; Mediterranean diet |
+| Physical activity | Readiness & barrier assessment | **>=150 min/week** moderate (or >=75 min vigorous) + strength/balance |
+| Social health | Abbreviated Berkman–Syme index; UCLA 3-item scale | Identify loneliness; address sensory or mobility barriers |
+| Depression | PHQ-2 or PHQ-9 | Positive screen triggers clinical evaluation and follow-up |
+
+<p class="section-sources">Sources: <a href="?chapter=11#p165">Hazzard pp. 165–168</a>, <a href="?chapter=11#book-table-11-3">Table 11-3</a>; <a href="?chapter=30#p406">pp. 406</a>, <a href="?chapter=54#p807">807</a>; <a href="https://me.health.gov.il/older-adult/keep-me-healthy/healthy-lifestyle/physical-exercise/physical-activity/">Israel MoH (physical activity)</a></p>
 
 ## Tobacco, alcohol, obesity and drug use
 
-Smoking cessation helps even late in life. Tobacco is the largest single preventable cause of illness and premature death; clinicians under-counsel older smokers, yet up to 25% quit or cut down when advised. Establish current use and readiness, agree on a quit attempt, offer counseling and first-line pharmacotherapy (nicotine replacement, varenicline or bupropion, monitoring the latter two for neuropsychiatric symptoms), and arrange follow-up. Ask about quantity and pattern of alcohol use—nearly **15%** of adults older than **65 years** drink more than the recommended moderate level (**more than 7 drinks per week** or binge-drinking; the paragraph before calls up to two 240-mL drinks a day moderate)—and counsel on health and injury risks; brief counseling reduces heavy drinking, and dependent drinkers are referred to treatment and considered for naltrexone. With obesity (BMI 30 kg/m² or more), assess the consequences for mobility, sleep, and joint pain, while recognizing that after age **70 years**, underweight (body mass index **below 19**) was associated with higher mortality than obesity (body mass index **above 35**), and that weight cycling and loss of lean mass carry risk in later life (<a href="?chapter=11#p168">pp168</a>–<a href="?chapter=11#p169">169</a>).
+### Tobacco, alcohol and weight
 
-The chapter also encourages asking directly about nonprescribed drugs: people who used them only once or a few times rarely volunteer it, and noninjection drug use contributes to gastroduodenal ulcers, chest pain, myocardial infarction and death (<a href="?chapter=11#p169">p169</a>).
+Smoking remains the largest single preventable cause of illness and premature death. Up to **25%** of older smokers quit or reduce smoking when advised. Establish readiness, agree on a quit attempt, and arrange follow-up. Offer counseling plus nicotine replacement, varenicline, or bupropion, monitoring the latter two for neuropsychiatric symptoms.
+
+Nearly 15% of adults older than 65 exceed moderate drinking. Excess intake means more than **7 drinks weekly** or binge drinking. Brief counseling reduces heavy intake. Dependent drinkers need specialist referral and consideration of naltrexone.
+
+Obesity (BMI **30 kg/m²** or higher) impairs mobility, sleep, and joint pain. Overweight (BMI 25 to under 30) does not increase mortality at any age. After age 70, underweight (BMI under 19) carries higher mortality than severe obesity (BMI over 35). Weight cycling also risks lean-mass loss.
+
+Counseling obese older adults to lose weight improves mobility, function, osteoarthritis, and sleep apnea. It also helps gallbladder disease, nonalcoholic fatty liver disease, and breast, endometrial, or colon cancers. Ask directly about **nonprescribed drugs**, as occasional users rarely volunteer this history. Noninjection drug use contributes to gastroduodenal ulcers, chest pain, myocardial infarction, and death.
 
 ### Medication review and preventable harm
 
-**An alert patient can still be harmed by a sedative.** Prescription-drug misuse is more common than illicit drug use among older adults, and benzodiazepines are meant only for short-term use and their intended indications. For the 90-year-old receiving clonazepam three times a day, review the indication, dose, duration, falls and daytime function. Increased sensitivity and slower elimination of long-acting benzodiazepines can contribute to delirium, impaired balance and fractures. Chronic use can produce physical dependence. Where no continuing indication justifies treatment, plan a gradual reduction with monitoring. Regular use alone does not diagnose a substance use disorder (<a href="?chapter=11#p169">p169</a> and <a href="?chapter=23#p319">p319</a>, AGS (American Geriatrics Society) Beers Criteria 2023, <a href="?chapter=articles#law-card-ima-article-beers-2023">Table 2</a>, <a href="?chapter=articles#law-card-ima-article-beers-2023">pp2059</a>–<a href="?chapter=articles#law-card-ima-article-beers-2023">2060</a>).
+Prescription-drug misuse exceeds illicit drug use in older adults. Regular use alone does not define a substance use disorder. Under the **American Geriatrics Society (AGS) Beers Criteria**, benzodiazepines such as clonazepam should be avoided. Increased sensitivity and slower elimination of long-acting agents raise risks of delirium, cognitive impairment, falls, and fractures.
 
-**The rest of the medication list still matters.** Quetiapine warrants an indication review, and a normal cognitive examination does not tell us why it was prescribed. Venlafaxine and mirtazapine can contribute to adverse effects and should be reviewed against their individual benefits. If a regularly used opioid such as tramadol is stopped around surgery, anxiety, tremor and agitation raise concern for withdrawal, because long-term tramadol may also cause physical dependence. Review dose timing and exposures before attributing these symptoms to alcohol or benzodiazepines (<a href="?chapter=11#p169">p169</a>, <a href="?chapter=52#p788">p788</a>).
+When evaluating an alert older adult on scheduled benzodiazepines, review indication, dose, duration, and daytime function. Taper gradually if no continuing indication exists. Review the rest of the regimen just as carefully. Antipsychotics such as quetiapine require a **documented indication** even when cognition appears normal.
+
+Antidepressants such as venlafaxine and mirtazapine require ongoing review of benefit versus adverse effects. If a scheduled opioid such as tramadol is stopped perioperatively, watch for anxiety, tremor, and agitation. Recognize these as **opioid withdrawal** rather than attributing them solely to alcohol or benzodiazepines.
+
+| Substance / Risk | Threshold / Rule | Clinical action |
+| :--- | :--- | :--- |
+| Tobacco | Any smoking at any age | Advise quit attempt, counseling, and pharmacotherapy |
+| Alcohol | **>7 drinks/week** or binge drinking | Brief counseling; refer dependent users (consider naltrexone) |
+| Body mass index | BMI <19 carries higher mortality >70 than BMI >35; >=30 obesity | Avoid lean-mass loss; target function and obesity comorbidities |
+| Benzodiazepines & opioids | AGS Beers avoid; perioperative opioid stop | Taper unneeded benzodiazepines; recognize tramadol withdrawal |
+
+<p class="section-sources">Sources: <a href="?chapter=11#p168">Hazzard pp. 168–169</a>; <a href="?chapter=23#p319">pp. 319</a>, <a href="?chapter=52#p788">788</a>; AGS Beers Criteria 2023, <a href="?chapter=articles#law-card-ima-article-beers-2023">Table 2, pp. 2059–2060</a></p>
 
 ## Nursing-home residents and serious illness
 
-In nursing homes, over half of residents need help with toileting, bathing or transferring, nearly half have dementia and more than half take 9 or more routine medications, so preventive care weighs time to benefit against limited life expectancy, short-term harms and competing medical needs. In a nursing home or with serious illness, ask what a positive test would require of the patient, including transport, an invasive procedure or a treatment they may decline. Prevention can still address immediate priorities such as nutrition, manageable activity and vaccination. Review preventive medications whose burdens have become more immediate than their expected benefit, for example by de-intensifying glycemic control, give families anticipatory guidance on what the disease itself will bring, and involve the patient or surrogate in choosing goals (<a href="?chapter=11#p169">pp169</a>–<a href="?chapter=11#p170">170</a>).
+In nursing homes, over half of residents need help with toileting, bathing, or transferring. Nearly half have dementia, and over half take **9 or more** routine medications. Preventive decisions in nursing homes or serious illness must weigh limited life expectancy and competing needs against immediate harms. Before ordering any screen, ask whether the patient would accept transport, invasive procedures, or downstream treatment.
 
-**Pitfall.** For nursing-home residents or serious illness, prioritize near-term harms, competing needs and time-to-benefit rather than simply continuing routine preventive care (<a href="?chapter=11#p169">p169</a>).
+Prevention in this setting shifts toward **immediate comfort** and function, including nutrition, manageable activity, and vaccination. De-intensify preventive drugs whose immediate burdens outweigh delayed benefits, such as tight glycemic control. Offer families anticipatory guidance, and align goals with the patient or surrogate.
+
+**Pitfall.** Continuing routine preventive care automatically in serious illness or nursing-home residents ignores near-term harms. Always reassess competing clinical priorities before continuing preventive interventions.
+
+<p class="section-sources">Sources: <a href="?chapter=11#p169">Hazzard pp. 169–170</a></p>
+
+## Book quirks
+
+- Table 11-1 (pp. 161–162) misprints the American Cancer Society breast cancer screening group as "older than 55", whereas the text specifies age 55 or older.
+- Page 165 misnames the Advisory Committee on Immunization Practices (ACIP) as the "Advisory Council".
+- Page 165 prints 91% efficacy for recombinant zoster vaccine against both herpes zoster and postherpetic neuralgia in adults aged 70 or older, whereas 91% is the postherpetic neuralgia figure from age 50 and efficacy at 70 or older was 91% against zoster and 89% (88.8%) against postherpetic neuralgia.
+- Page 165 labels 9% (recombinant zoster vaccine) and 1% (live zoster vaccine) as all local reactions, whereas those figures represent severe (grade 3) injection-site reactions (any injection-site pain occurred in 78% with recombinant vaccine).
+- Page 168 misprints the body mass index definition of overweight as "25 to 30 kg/m² or more" instead of 25 to less than 30 kg/m².
 
 ## Key numbers
 
-**Cancer screening: breast, colorectal**
+### What the exam asked
 
-- Cancer screening should be primarily considered in older adults with more than **10-year** life expectancy; the authors recommend against colorectal cancer screening with an estimated life expectancy of less than **10 years** (<a href="?chapter=11#p157">p157</a>, <a href="?chapter=11#p163">p163</a>).
+- **2026:** Beers Criteria advise avoiding benzodiazepines (clonazepam) due to delirium, cognitive decline, falls, and fractures.
+- **2024:** Weigh remaining life expectancy against time-to-benefit for cancer screening; continue diabetes and hearing screening.
+- **2023:** Pair annual influenza immunization with sequential pneumococcal vaccination in older adults with COPD.
+- **2022:** Adult meningococcal vaccination is risk-based (asplenia, complement deficiency/inhibitor, HIV), unlike routine age-based vaccines.
+- **2022:** Avoid asymptomatic preventive interventions when harms precede benefit or comorbidities prevent curative treatment.
 
-- Mammography trial meta-analysis: approximately **11 years** to prevent **1** breast-cancer death per **1000** women screened (<a href="?chapter=11#p160">p160</a>).
+| Number | What it means | Asked? |
+| :--- | :--- | :--- |
+| 0.5 mg 3x/day | Clonazepam regimen in 2026 stem; avoid benzodiazepines per Beers Criteria | 2026 |
+| >9.5 years | Life expectancy for cost-effective biennial mammography | 2024 |
+| 40 dB | Pure-tone audioscope level for hearing screening | 2024 |
+| >10 years | Minimum life expectancy for colorectal/cancer screening benefit | 2024, 2022 |
+| >=65 years | Continue diabetes screening; routine pneumococcal and Tdap age cutoff | 2024, 2023 |
+| 6–12 months (min 8 wk) | Interval from single PCV13 to PPSV23 in COPD/age >=65 | 2023 |
+| 1 / 5 / 10 years | Colorectal screening: annual FOBT/FIT, sigmoidoscopy q5y, colonoscopy q10y | — |
+| Age 65 (3 neg / 10 yr) | Stop cervical screening after 3 cytology or 2 HPV tests | — |
+| >=30 pack-yr, <15 yr quit | Lung CT screening criteria; benefit appears at 6 years | — |
+| 1–5 years (1–3 intensive) | Time to benefit for antihypertensive therapy | — |
+| 2.5 years (<3 mo post-MI) | Time to benefit for statins (primary vs secondary) | — |
+| 8–15 years | Time to benefit for intensive glycemic control | — |
+| 6–8 weeks | Time to benefit for antidepressant therapy | — |
+| 2 doses, 2–6 months | RZV schedule (91% zoster, 89% PHN efficacy at >=70) | — |
+| 24.2% | Higher efficacy of high-dose influenza vaccine at age >=65 | — |
+| Every 10 years | Td booster interval after single Tdap at age >=65 | — |
+| >=5% in 6–12 months | Unintentional weight loss warranting clinical evaluation | — |
+| BMI <19 kg/m² | Carries higher mortality at age >70 than BMI >35 | — |
+| >7 drinks/week | Exceeds moderate alcohol intake in older adults | — |
 
-- Modeling studies suggest biennial screening mammography is cost-effective as long as an older woman has a life expectancy of at least **9.5 years** (<a href="?chapter=11#p161">p161</a>). *Asked September 2024.*
-
-- No mammography trial included women **older than 75**; the only trial with a small number of women aged 70 to 74 found no breast-cancer mortality reduction, so benefit is extrapolated from younger women (<a href="?chapter=11#p161">p161</a>). *Asked 2020.*
-
-- Biennial mammography at age 75 or older: the cumulative probability of a false-positive result over 10 years is **14% to 27%**, and nearly doubles with annual screening (<a href="?chapter=11#p161">p161</a>).
-
-- In Israel, the national program offers average-risk women **mammography every two years at ages 50–74**. [Israel MoH](https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/)
-
-- A survival meta-analysis suggested fecal occult blood testing takes **10 years** to prevent **1** colorectal cancer death after screening **1000** persons (<a href="?chapter=11#p161">p161</a>).
-
-- Israel’s population screening program offers average-risk adults **annual fecal occult blood testing at ages 50–74**. Refer a positive test for colonoscopy. [Israel MoH](https://www.gov.il/BlobFolder/policy/mr12-2014/he/files_circulars_mr_mr12_2014.pdf#page=2)
-
-- Average-risk colorectal screening: annual fecal occult blood or fecal immunochemical testing, and/or flexible sigmoidoscopy every **5 years**, or colonoscopy every **10 years** (<a href="?chapter=11#p163">p163</a>).
-
-- Current practice (not the book): In COLONPREV (2025), adults aged 50–69 invited to biennial FIT had noninferior colorectal cancer mortality at ten years compared with invitation to one-time colonoscopy; this gives no time to benefit versus no screening.
-
-**Cancer screening: cervix, lung, prostate**
-
-- Stop Pap smears after age **65** if prior screening was adequate: three consecutive negative cytology results or two consecutive negative HPV co-tests within 10 years, the most recent within 5 years (<a href="?chapter=11#p163">p163</a>).
-
-- Low-dose chest CT trials show lung-cancer mortality reduction after **6 years**; chest x-ray screening did not provide such benefit (<a href="?chapter=11#p163">p163</a>).
-
-- Lung cancer screening has potential benefit when a high-risk patient would be able and willing to receive curative treatment. ([p164](?chapter=11#p164))
-
-- In Israel, low-dose CT screening is offered at **60–74 years** after at least **20 pack-years** to people who smoke or quit within **15 years**. After a negative Lung-RADS 1 scan, repeat in **two years**. [Israel MoH](https://www.gov.il/BlobFolder/policy/mtr01-2026/he/files_circulars_mtr_mtr01-2026.pdf#page=3)
-
-- PSA screening: the small possible mortality benefit takes **over ten years**, while a PSA signal may lead to biopsy and to treatment with incontinence or sexual dysfunction; the authors advise against routine screening of older men (<a href="?chapter=11#p164">p164</a>).
-
-- Israel does not offer routine population screening with PSA. Discuss individual and family risk, potential benefit, and the risks of biopsy and overtreatment before testing. [Israel MoH](https://www.gov.il/BlobFolder/reports/prostate-cancer-2024/he/files_publications_units_ICDC_prostate-cancer-2024.pdf#page=3)
-
-**Other screening, silent disease**
-
-- Hearing is screened in the office with a single question, the bedside **whispered voice test**, a questionnaire or a handheld audioscope (**40 dB**); formal audiometry by an audiologist follows an abnormal screen or reported difficulty (<a href="?chapter=8#p119">p119</a>). *Asked September 2024.*
-
-- Diabetes screening does not stop at 65: the diabetes chapter describes fasting plasma glucose or **HbA1c** testing from age 65 (the book: older than 65; the Endocrine Society: 65 or older), repeated every **2 to 3 years** according to the patient's situation (<a href="?chapter=99#p1561">p1561</a>). *Asked September 2024.*
-
-- Time to benefit is uncertain and varies by condition. Table 11-2 gives **1 to 5 years** for hypertension treatment (first divergence to near-maximal benefit), and studies of more intensive blood pressure control suggest **1 to 3 years**; both place the first benefit at about 1 year. Long-term follow-up studies suggest more intensive glycemic control takes **8 to 15 years**. Statin benefit appears nearly immediate (**less than 3 months**) after a recent myocardial infarction; for primary prevention <a href="?chapter=11#book-table-11-2">Table 11-2</a> gives **3 months to 2.5 years** (<a href="?chapter=11#p164">p164</a>).
-
-- Harms arrive before benefits: more intensive glycemic control raises serious hypoglycemia risk immediately, and starting antihypertensive drugs appears to raise hip-fracture risk in the first **45 days** (<a href="?chapter=11#p164">p164</a>).
-
-- Current practice (not the book): USPSTF (2022) recommends a primary-prevention statin at **40 to 75** with 1 or more risk factors and a 10-year cardiovascular risk of **10%** or more, and finds the evidence insufficient to start one at **76** or older.
-
-**Immunization**
-
-- Influenza, pneumococcal and zoster vaccines are indicated broadly by age; per CDC, for an older adult **meningococcal** vaccine is the exception, depending on a specific condition or exposure such as asplenia, a complement deficiency or a complement inhibitor (<a href="?chapter=11#p165">p165</a>). *Asked June 2022.*
-
-- ACIP (Advisory Committee on Immunization Practices; p165 prints "Council"), book's schedule (ACIP 2014): adults older than **65** (ACIP: 65 and older) receive PCV13 followed in **6 to 12 months** by PPSV23 — 8 weeks was the minimum interval (<a href="?chapter=11#p165">p165</a>, <a href="?chapter=105#p1690">p1690</a>). Replaced in October 2021 (see next line). *Asked June 2023.*
-
-- Israel recommends **one dose of PCV20 from age 65**, and from **age 18** for specified risk conditions including chronic lung disease. [Israel MoH](https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/pneumonia-vaccine/)
-
-- Influenza vaccine: a high-dose vaccine may elicit a stronger immune response after age 65; Guillain-Barre risk appears small, an estimated **1 to 2 excess cases per 1 million** vaccinated (<a href="?chapter=11#p165">p165</a>).
-
-- ACIP: Td or Tdap booster every **10 years**; adults older than 65 get a one-time Tdap dose in place of Td if they had no pertussis revaccination after age 19 (<a href="?chapter=11#p165">p165</a>).
-
-- Current practice (not the book): one **Tdap** dose for any adult who never received Tdap, given at any time regardless of the last Td, then Td or Tdap every 10 years (CDC, 2025).
-
-- Israel recommends recombinant zoster vaccine in **two doses 2–6 months apart**, from **age 50** and from **age 18** for specified high-risk conditions. The health basket covers routine vaccination from 65. Before immunosuppression the second dose may be given after **4 weeks**. [Israel MoH](https://www.gov.il/BlobFolder/policy/herpeszoster/he/files_publications_units_epidemiology_vaccine_guidelines_290_HerpesZoster.pdf#page=3)
-
-- At 70 or older, two-dose RZV prevented about **91%** of herpes zoster and **89%** of postherpetic neuralgia (book p165: 91% for both; 91% is the postherpetic-neuralgia figure from age 50), compared with 38% and 67% for the one-dose live vaccine (<a href="?chapter=11#p165">p165</a>; ACIP, MMWR 2018). *Asked 2020.*
-
-**Lifestyle, sedatives, frailty**
-
-- The book cites national guidelines (CDC) of at least **30 minutes** of moderate-intensity exercise on 5 or more days per week, or vigorous-intensity exercise for 20 or more minutes on 3 or more days per week (<a href="?chapter=11#p167">p167</a>).
-
-- Current practice (not the book): current physical-activity guidelines set at least **150 minutes** a week of moderate activity, muscle strengthening on **2 days** and balance training for older adults (Harrison 22e, pp11–12).
-
-- After age **70**, being underweight (BMI below 19) was associated with higher mortality than being obese (BMI above 35), so the optimal BMI appears slightly higher in older adults (<a href="?chapter=11#p169">p169</a>).
-
-- Nearly **15%** of adults older than 65 drink above the recommended moderate level, meaning more than 7 drinks per week or binge-drinking (<a href="?chapter=11#p168">p168</a>).
-
-- Sedative review (AGS Beers Criteria 2023): with long-acting benzodiazepines such as regular **clonazepam**, increased sensitivity and slower elimination can contribute to delirium, impaired balance and fractures; without a continuing indication, reduce gradually with monitoring (<a href="?chapter=11#p169">p169</a>). *Asked June 2026.*
-
-- Nursing-home residents and the seriously ill: preventive care should weigh **time-to-benefit** against limited life expectancy, short-term harms and competing medical needs (<a href="?chapter=11#p169">p169</a>).
+<p class="section-sources">Sources: <a href="?chapter=11#p157">Hazzard pp. 157–170</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a542a3a627e208dabd1e6265,mcq-e8ffe5e4732e7d63293662ad,mcq-6a3a4989b7a53b19593f44a7,mcq-b12477251a8488577c30c601,mcq-96c14291d2e808ba8a7b3d45">Asked 5x · 2026, 2024, 2023, 2022</a></p>
 
 ## Israeli context
 
@@ -262,65 +346,116 @@ In nursing homes, over half of residents need help with toileting, bathing or tr
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-a542a3a627e208dabd1e6265"><span>June 2026 Q10</span> Prioritizing deprescribing</a> <a class="study-source-link" href="?chapter=11#p169" aria-label="exam reference, p169">p169</a></p>
 
+
+
+<details class="study-self-check" data-check-key="11s:1"><summary>What estimated life expectancy guides cancer screening decisions, and when do the authors advise against colorectal cancer screening?</summary>
+
+<strong>Screen primarily if life expectancy >10 years; avoid colorectal screening <10 years</strong> because limited survival precludes delayed mortality benefits. (<a href="?chapter=11#p157">p157</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="11s:2"><summary>What is the time to benefit for mammography and for fecal occult blood testing (FOBT) to prevent 1 cancer death per 1,000 screened?</summary>
+
+<strong>About 11 years for mammography and 10 years for FOBT</strong>, so older adults with shorter life expectancy face harms without mortality benefit. (<a href="?chapter=11#p160">pp160–161</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="11s:3"><summary>Were women older than 75 included in randomized mammography trials, and what is the 10-year false-positive risk of biennial mammography at age ≥75?</summary>
+
+<strong>No women >75 studied; 14%–27% 10-year biennial false-positive risk</strong> (nearly double annually), limiting cost-effective net benefit unless life expectancy is ≥9.5 years. (<a href="?chapter=11#p161">p161</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="11s:4"><summary>How is an average-risk adult screened for colorectal cancer in Israel, and what follows a positive test?</summary>
+
+<strong>Annual FOBT at ages 50–74; refer positive results for colonoscopy</strong> because noninvasive screening requires endoscopic evaluation to find and remove neoplasia. (<a href="?chapter=11#p162">pp162–163</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="11s:5"><summary>When can cervical cancer (Pap) screening safely stop after age 65?</summary>
+
+<strong>After 3 consecutive negative cytology or 2 negative HPV co-tests within 10 years</strong> (latest ≤5 years), because subsequent cervical cancer risk is minimal. (<a href="?chapter=11#p163">p163</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="11s:6"><summary>When did low-dose CT show a mortality benefit in the chapter, and who qualifies for screening in Israel?</summary>
+
+<strong>Benefit emerged after 6 years; screen ages 60–74, ≥20 pack-years</strong> (smoking or quit ≤15 years; repeat Lung-RADS 1 biennially) to detect early lung cancers. (<a href="?chapter=11#p163">pp163–164</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="11s:7"><summary>Why discuss PSA screening before ordering a test?</summary>
+
+<strong>Small mortality benefit takes >10 years, while harms occur sooner</strong>, including biopsy complications and treatment-induced incontinence or sexual dysfunction; discuss risk and overtreatment first. (<a href="?chapter=11#p164">p164</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="11s:8"><summary>How do times to benefit compare for treating hypertension versus intensive glycemic control, and which harms arrive first?</summary>
+
+<strong>BP takes 1–5 years (1–3 intensive), intensive glycemia 8–15</strong>; immediate hypoglycemia and 45-day hip fractures after starting antihypertensives precede delayed treatment benefits. (<a href="?chapter=11#p164">p164</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="11s:9"><summary>Which vaccines are indicated broadly by age in older adults, and which is reserved for specific conditions like asplenia or complement deficiency?</summary>
+
+<strong>Broadly age-indicated: influenza, pneumococcal, zoster; reserved: meningococcal</strong>, which targets specific conditions or exposures like asplenia and complement deficiency rather than aging alone. (<a href="?chapter=11#p165">p165</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="11s:10"><summary>What pneumococcal interval does Hazzard Chapter 11 print, and what is the Td/Tdap schedule for adults older than 65?</summary>
+
+<strong>PCV13 then PPSV23 in 6–12 months (≥8 weeks); one Tdap replacing Td if unboosted after 19, then Td/Tdap every 10 years</strong> for ongoing immunity. (<a href="?chapter=11#p165">p165</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="11s:11"><summary>How effective is two-dose recombinant zoster vaccine (RZV) compared with one-dose live zoster vaccine (ZVL) at age ≥70?</summary>
+
+<strong>RZV: ~91% zoster, 89% PHN prevention vs ZVL 38%, 67%</strong>, providing far stronger protection from age 50 even after prior ZVL. (<a href="?chapter=11#p165">p165</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="11s:12"><summary>What physical activity volume does Hazzard cite, and how can clinicians build exercise self-efficacy?</summary>
+
+<strong>≥30 min moderate ≥5d/wk (or ≥20 vigorous ≥3d/wk) in 10–15 min bouts</strong>; boost self-efficacy via readiness checks, motivational interviewing, action plans, and barrier problem-solving. (<a href="?chapter=11#p166">pp166–167</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="11s:13"><summary>Which two brief tools screen social connection and loneliness, and through what three pathways do social ties affect health?</summary>
+
+<strong>Abbreviated Berkman–Syme social network index and UCLA 3-item loneliness questionnaire</strong>; ties act via health-behavioral, psychological, and physiologic (HPA, catecholamine, immune) pathways. (<a href="?chapter=11#p166">pp166–167</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="11s:14"><summary>What threshold defines risky alcohol consumption in adults older than 65, and how does BMI relate to mortality after age 70?</summary>
+
+<strong>>7 drinks/week or binge drinking; after 70, BMI <19 kg/m² has higher mortality</strong> than >35 (BMI >35 vs 19–25 nonsignificant, RR 1.2). (<a href="?chapter=11#p168">pp168–169</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="11s:15"><summary>What core principle governs preventive care for nursing-home residents and seriously ill older adults?</summary>
+
+<strong>Weigh time to benefit against limited life expectancy, short-term harms, and competing priorities</strong>, avoiding burdensome care unlikely to yield benefit before death. (<a href="?chapter=11#p169">p169</a>)
+
+</details>
+
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<details class="study-self-check" data-check-key="11s:1"><summary>What estimated life expectancy guides cancer screening decisions, and when do the authors advise against colorectal cancer screening?</summary>Cancer screening is primarily considered when estimated life expectancy exceeds <strong>10 years</strong>; the authors recommend against colorectal cancer screening when estimated life expectancy is <strong>under 10 years</strong> (<a href="?chapter=11#p157">p157</a>, <a href="?chapter=11#p163">p163</a>).</details>
-
-<details class="study-self-check" data-check-key="11s:2"><summary>What is the time to benefit for mammography and for fecal occult blood testing (FOBT) to prevent 1 cancer death per 1,000 screened?</summary>Approximately <strong>11 years</strong> for mammography and <strong>10 years</strong> for fecal occult blood testing (<a href="?chapter=11#p160">pp160–161</a>).</details>
-
-<details class="study-self-check" data-check-key="11s:3"><summary>Were women older than 75 included in randomized mammography trials, and what is the 10-year false-positive risk of biennial mammography at age ≥75?</summary><strong>No</strong> trial included women older than 75; biennial screening at age ≥75 carries a <strong>14% to 27%</strong> 10-year cumulative false-positive risk (nearly doubling with annual screening), and modeling studies <strong>suggest</strong> biennial screening is cost-effective if life expectancy is at least <strong>9.5 years</strong> (<a href="?chapter=11#p161">p161</a>).</details>
-
-<details class="study-self-check" data-check-key="11s:4"><summary>How is an average-risk adult screened for colorectal cancer in Israel, and what follows a positive test?</summary>For average-risk adults, the chapter describes annual stool testing as one screening option (<a href="?chapter=11#p162">pp162–163</a>). Israel’s population screening program offers average-risk adults <strong>annual fecal occult blood testing at ages 50–74</strong>. Refer a positive test for colonoscopy. <a href="https://www.gov.il/BlobFolder/policy/mr12-2014/he/files_circulars_mr_mr12_2014.pdf#page=2">Israel MoH</a></details>
-
-<details class="study-self-check" data-check-key="11s:5"><summary>When can cervical cancer (Pap) screening safely stop after age 65?</summary>After age <strong>65</strong> if prior screening was adequate: <strong>three consecutive negative cytology tests</strong> or <strong>two consecutive negative HPV co-tests within 10 years</strong>, with the most recent within <strong>5 years</strong> (<a href="?chapter=11#p163">p163</a>).</details>
-
-<details class="study-self-check" data-check-key="11s:6"><summary>When did low-dose CT show a mortality benefit in the chapter, and who qualifies for screening in Israel?</summary>A lung-cancer mortality reduction emerged after <strong>6 years</strong> in the trial described (<a href="?chapter=11#p163">pp163–164</a>). In Israel, low-dose CT screening is offered at <strong>60–74 years</strong> after at least <strong>20 pack-years</strong> to people who smoke or quit within <strong>15 years</strong>. After a negative Lung-RADS 1 scan, repeat in <strong>two years</strong>. <a href="https://www.gov.il/BlobFolder/policy/mtr01-2026/he/files_circulars_mtr_mtr01-2026.pdf#page=3">Israel MoH</a></details>
-
-<details class="study-self-check" data-check-key="11s:7"><summary>Why discuss PSA screening before ordering a test?</summary>Any small mortality benefit takes <strong>more than 10 years</strong>. Bleeding, pain or infection from biopsy and incontinence or sexual dysfunction after treatment can occur sooner (<a href="?chapter=11#p164">p164</a>). Israel does not offer routine population screening with PSA. Discuss individual and family risk, potential benefit, and the risks of biopsy and overtreatment before testing. <a href="https://www.gov.il/BlobFolder/reports/prostate-cancer-2024/he/files_publications_units_ICDC_prostate-cancer-2024.pdf#page=3">Israel MoH</a></details>
-
-<details class="study-self-check" data-check-key="11s:8"><summary>How do times to benefit compare for treating hypertension versus intensive glycemic control, and which harms arrive first?</summary>Estimated time to benefit is <strong>1 to 5 years</strong> for hypertension treatment (studies suggest <strong>1–3 years</strong> for intensive BP control) versus <strong>8 to 15 years</strong> for intensive glycemic control; intensive glycemic control immediately increases <strong>serious hypoglycemia</strong>, and starting antihypertensives <strong>appears to</strong> increase <strong>hip-fracture risk in the first 45 days</strong> (<a href="?chapter=11#p164">p164</a>).</details>
-
-<details class="study-self-check" data-check-key="11s:9"><summary>Which vaccines are indicated broadly by age in older adults, and which is reserved for specific conditions like asplenia or complement deficiency?</summary><strong>Influenza, pneumococcal, and zoster</strong> vaccines are emphasized broadly by age (<a href="?chapter=11#p165">p165</a>); <strong>meningococcal</strong> vaccine is reserved for specific conditions or exposures such as asplenia or complement deficiency (adult immunization guidelines; Harrison 22e, pp1118, 1594).</details>
-
-<details class="study-self-check" data-check-key="11s:10"><summary>What pneumococcal interval does Hazzard Chapter 11 print, and what is the Td/Tdap schedule for adults older than 65?</summary>Chapter 11 prints PCV13 followed in <strong>6 to 12 months</strong> by PPSV23 (<a href="?chapter=11#p165">p165</a>; <strong>8 weeks</strong> minimum per <a href="?chapter=105#p1690">p1690</a>); adults older than 65 receive a <strong>one-time Tdap</strong> in lieu of Td if they had no <strong>pertussis revaccination after age 19</strong>, plus Td/Tdap every <strong>10 years</strong> (<a href="?chapter=11#p165">p165</a>).</details>
-
-<details class="study-self-check" data-check-key="11s:11"><summary>How effective is two-dose recombinant zoster vaccine (RZV) compared with one-dose live zoster vaccine (ZVL) at age ≥70?</summary>Two-dose <strong>RZV</strong> (recommended from age 50 even after prior ZVL) prevents about <strong>91%</strong> of herpes zoster and <strong>89%</strong> of postherpetic neuralgia at age ≥70 per ACIP (book prints <strong>91%</strong> for both), versus <strong>38%</strong> and <strong>67%</strong> for ZVL (<a href="?chapter=11#p165">p165</a>).</details>
-
-<details class="study-self-check" data-check-key="11s:12"><summary>What physical activity volume does Hazzard cite, and how can clinicians build exercise self-efficacy?</summary>At least <strong>30 minutes</strong> of moderate activity on <strong>≥5 days/week</strong> (or ≥20 min vigorous ≥3 days/week), which <strong>may be</strong> accumulated in 10–15 min bouts; suggested strategies to enhance <strong>self-efficacy</strong> include readiness assessment, motivational interviewing, weekly action planning/feedback, collaborative problem-solving, and addressing barriers (comorbid depression/anxiety <strong>may</strong> also require treatment first) (<a href="?chapter=11#p166">pp166–167</a>).</details>
-
-<details class="study-self-check" data-check-key="11s:13"><summary>Which two brief tools screen social connection and loneliness, and through what three pathways do social ties affect health?</summary>The <strong>abbreviated Berkman–Syme social network index</strong> and <strong>UCLA 3-item loneliness questionnaire</strong>; ties act via <strong>health-behavioral</strong>, <strong>psychological</strong>, and <strong>physiologic</strong> (HPA axis, catecholamine/immune reactivity) pathways (<a href="?chapter=11#p166">pp166–167</a>).</details>
-
-<details class="study-self-check" data-check-key="11s:14"><summary>What threshold defines risky alcohol consumption in adults older than 65, and how does BMI relate to mortality after age 70?</summary><strong>More than 7 drinks per week</strong> or binge drinking (nearly 15% of adults &gt;65); after age <strong>70</strong>, observational data suggest <strong>BMI &gt;35 kg/m²</strong> did not differ statistically from BMI 19–25 (RR 1.2), and being <strong>underweight (BMI &lt;19 kg/m²)</strong> was associated with higher mortality than obesity (BMI &gt;35 kg/m²) (<a href="?chapter=11#p168">pp168–169</a>).</details>
-
-<details class="study-self-check" data-check-key="11s:15"><summary>What core principle governs preventive care for nursing-home residents and seriously ill older adults?</summary>Weigh each intervention's <strong>time to benefit</strong> against limited remaining life expectancy, immediate short-term harms, and competing clinical priorities (<a href="?chapter=11#p169">p169</a>).</details>
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch16">Ham's chapter 16: Wellness and Prevention</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Vaccines</strong></p>
-<ul>
-<li>Ham's schedule for older adults: influenza yearly (high-dose, recombinant or adjuvanted preferred); one Tdap after <strong>65</strong>, then Td every <strong>10 years</strong>; recombinant zoster as two doses <strong>2–6 months</strong> apart; RSV once; hepatitis A or B only with high risk. Tetanus cover is poor: within the last <strong>10 years</strong> only about <strong>50%</strong> of those <strong>65</strong> or older had any tetanus vaccine. <span class="hams-cite">(Ham's p. 152)</span></li>
-<li>RSV vaccine is a shared decision, best given in late summer or early autumn, especially with heart, lung, neurological, kidney, liver or blood disease, immunodeficiency or diabetes. <span class="hams-cite">(Ham's p. 151)</span></li>
-<li>RSV is also offered to everyone over <strong>75</strong>, and one dose should protect for about <strong>3 years</strong>. Recombinant zoster vaccine prevents shingles and postherpetic neuralgia with nearly <strong>90%</strong> efficacy and is given even if the patient does not recall chickenpox. <span class="hams-cite">(Ham's p. 152)</span></li>
-</ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Substance use</strong></p>
 <ul>
-<li>Differs from Hazzard p. 168: Ham's gives a general limit of no more than two drinks a day for men and one for women, and defines binge drinking as four or more drinks (women) or five or more (men) within <strong>2 hours</strong>; Hazzard counts more than seven drinks a week or binge drinking as above the moderate level in older adults. <span class="hams-cite">(Ham's p. 153)</span></li>
-<li>Differs from Hazzard p. 323: Ham's counts two or more yes answers on the CAGE as a positive screen; Hazzard's substance-use chapter suggests a cut-off of <strong>1</strong> for older adults and women. About <strong>12%</strong> of people over <strong>65</strong> report current binge drinking. Cannabis use after <strong>65</strong> rose from <strong>1.4%</strong> in <strong>2012</strong> to <strong>7%</strong> in <strong>2021</strong>, yet only about <strong>40%</strong> tell their doctor; it is fat-soluble, so dizziness, sleepiness and falls are more likely. <span class="hams-cite">(Ham's p. 153)</span></li>
-<li>The five-item Severity of Dependence Scale (about <strong>1 minute</strong>) detects medication misuse in older adults. Stopping smoking lowers mortality at every age, including over <strong>80</strong>. <span class="hams-cite">(Ham's p. 154)</span></li>
+<li><em>Differs from Hazzard:</em> Ham's sets a general limit of up to <strong>2</strong> drinks daily for men and <strong>1</strong> for women, defining binge drinking as <strong>4</strong> or more (women) or <strong>5</strong> or more (men) within <strong>2 hours</strong>; Hazzard considers over <strong>7</strong> drinks weekly or binge drinking excessive. <span class="hams-cite">(Ham's p. 153)</span></li>
+<li><em>Differs from Hazzard:</em> Ham's requires <strong>2</strong> or more positive answers on the CAGE alcohol questionnaire, whereas Hazzard uses a cutoff of <strong>1</strong> for older adults and women. Fat-soluble cannabis causes dizziness, sleepiness, and falls; use rose to <strong>7%</strong> after age 65, yet only <strong>40%</strong> disclose it. <span class="hams-cite">(Ham's p. 153)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Aspirin, nutrition and activity</strong></p>
 <ul>
-<li>After ASCEND, ARRIVE and ASPREE (<strong>2018</strong>), the USPSTF advises against starting aspirin for primary prevention at <strong>60</strong> or older; consider stopping it in those already taking it without cardiovascular disease, especially from <strong>75</strong>. With aspirin for secondary prevention, add a PPI if there is one more bleeding risk factor (steroids, dyspepsia, reflux). <span class="hams-cite">(Ham's p. 155)</span></li>
-<li>Calories after <strong>60</strong>: women <strong>1600–2000</strong>, men <strong>2000–2600</strong> (sedentary to active). Protein <strong>1–1.6 g/kg</strong> a day (intake falls short in up to <strong>50%</strong> of women and <strong>30%</strong> of men at older ages); fiber <strong>14 g</strong> per <strong>1000 kcal</strong>. A BMI of <strong>25–27</strong> may protect against deficiency and osteoporosis, and one study found higher mortality above <strong>33</strong> or below <strong>23</strong>. <span class="hams-cite">(Ham's p. 155)</span></li>
-<li>Involuntary weight loss affects about <strong>15%</strong> of older people in the community and up to half of those in hospital. Ham's daily micronutrient table: vitamin B12 <strong>2.4 mcg</strong>, vitamin D <strong>600 IU</strong>, calcium <strong>1000–1200 mg</strong> (men) and <strong>1200 mg</strong> (women), iron <strong>8 mg</strong>. <span class="hams-cite">(Ham's p. 156)</span></li>
-<li>Activity: at least <strong>150</strong> minutes a week of moderate or <strong>75</strong> of vigorous exercise, strengthening at least <strong>2 days</strong> a week, plus balance; multicomponent forms (dance, water aerobics, tai chi) are most efficient, and tai chi also reduces falls. <span class="hams-cite">(Ham's p. 157)</span></li>
+<li>After ASCEND, ARRIVE, and ASPREE, avoid starting aspirin for primary prevention at age <strong>60</strong> or older and consider stopping from <strong>75</strong>; for secondary prevention, add a proton pump inhibitor if another bleeding risk factor (steroids, dyspepsia, reflux) is present. <span class="hams-cite">(Ham's p. 155)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Bone, cognition and cancer screening</strong></p>
 <ul>
-<li>Bone density: women from <strong>65</strong> (younger postmenopausal women at higher risk) and men from <strong>70</strong> (from <strong>50</strong> with risk factors); repeat every <strong>2 to 3</strong> years on treatment, on the same machine. The femoral neck is the preferred site, but the lowest T-score of spine, radius or femur can diagnose, and a fragility fracture diagnoses osteoporosis without a scan. <span class="hams-cite">(Ham's p. 157)</span></li>
-<li>Total calcium <strong>1200 to 1500 mg</strong> a day from food and supplements; calcium citrate absorbs better than carbonate, needs no food and suits patients on PPIs; vitamin D <strong>800 to 1000</strong> IU (International Osteoporosis Foundation). <span class="hams-cite">(Ham's p. 157)</span></li>
-<li>USPSTF finds insufficient evidence to screen all asymptomatic older adults for cognitive impairment; when cognition is assessed, the Mini-Cog (three-word recall and a clock) takes about <strong>3 minutes</strong>. <span class="hams-cite">(Ham's p. 157)</span></li>
+<li>Screen bone density in women from <strong>65</strong> and men from <strong>70</strong> (earlier with risk factors), repeating every <strong>2–3 years</strong> on the same machine; a fragility fracture diagnoses osteoporosis without a scan. <span class="hams-cite">(Ham's p. 157)</span></li>
+<li>Target <strong>1200–1500 mg</strong> daily total calcium (calcium citrate absorbs without food and suits proton pump inhibitor users) and <strong>800–1000 IU</strong> vitamin D. <span class="hams-cite">(Ham's p. 157)</span></li>
 </ul>
 </div>

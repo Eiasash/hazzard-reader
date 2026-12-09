@@ -6,164 +6,311 @@ Coronary heart disease spans silent plaque, stable exertional ischemia, and acut
 
 ## Epidemiology and aging pathophysiology
 
-Coronary heart disease (CHD) remains the leading cause of death in both men and women, with more than **80%** of CHD deaths occurring in adults older than **65** years (<a href="?chapter=74#p1133">p1133</a>). The initial manifestation is acute myocardial infarction (MI) in about **40%** of cases and sudden death in **10% to 20%**; average age at first MI is **66** years in men and **72** years in women. Most CHD patients older than **75** years are women because of longer life expectancy and a **10-year** lag in clinical onset compared with men (<a href="?chapter=74#p1133">p1133</a>).
+### Epidemiology and age trends
 
-In-hospital mortality after MI rises steeply with age: **less than 1%** under age 50, about **2.5%** at ages 60 to 69, about **4%** at ages 70 to 79, and about **8%** at age **80** or older, with 1-year mortality rising similarly (<a href="?chapter=74#p1133">p1133</a>). Population prevalence at age **80** or older reaches **31.0%** in men versus **25.4%** in women for CHD, **17.3%** versus **12.7%** for MI, and **11.2%** versus **12.4%** for angina (<a href="?chapter=74#p1134">p1134</a>, <a href="?chapter=74#p1135">p1135</a>, <a href="?chapter=74#p1137">p1137</a>). Subclinical cardiovascular disease (CVD)—detected by ECG or echocardiographic MI, abnormal carotid wall thickness, or abnormal ankle-brachial index (ABI)—rises sharply with advancing age in both women and men (<a href="?chapter=74#p1133">p1133</a>–<a href="?chapter=74#p1134">1134</a>).
+Coronary heart disease (CHD) is the leading cause of death in both sexes. **>80%** of CHD deaths occur after age 65. Initial presentation is acute myocardial infarction (MI) in ~40% of cases and sudden death in 10%–20%. First MI averages age 66 in men versus 72 in women, a 10-year lag.
 
-**Dyslipidemia across the lifespan.** Traditional CHD risk factors include dyslipidemia, hypertension, diabetes mellitus, tobacco use, obesity, chronic kidney disease (CKD), and genetic predisposition; non-traditional risk factors include early menopause, connective tissue disease, and human immunodeficiency virus (HIV) (<a href="?chapter=74#p1134">p1134</a>). Total cholesterol, low-density lipoprotein cholesterol (LDL-C), and triglycerides (TG) increase from the **third to seventh** (Key Clinical Point 3) or **seventh to eighth** decades (body text)—accelerated in women after menopause as systemic estrogen declines—then plateau and often fall (<a href="?chapter=74#p1133">p1133</a>–<a href="?chapter=74#p1134">1134</a>). Lower cholesterol at age **75** or older may reflect healthy survivorship bias or adverse states (malnutrition, multimorbidity, inflammation, frailty), creating higher event and mortality risk at **both** ends of the cholesterol curve. Consequently, dyslipidemia is a clear risk factor up to age **80**, with attenuated epidemiologic association at older ages (though higher LDL-C still predicted MI at ages 70 to 100 in the Copenhagen General Population Study) (<a href="?chapter=74#p1133">p1133</a>–<a href="?chapter=74#p1134">1134</a>).
+| Epidemiologic measure | Subgroup | Rate |
+| --- | --- | --- |
+| In-hospital MI mortality | Age <50 / 60–69 years | <1% / ~2.5% |
+| In-hospital MI mortality | Age 70–79 / ≥80 years | ~4% / ~8% |
+| CHD prevalence at age ≥80 | Men vs women | 31.0% vs 25.4% |
+| MI prevalence at age ≥80 | Men vs women | 17.3% vs 12.7% |
+| Angina prevalence at age ≥80 | Men vs women | 11.2% vs 12.4% |
 
-Five lipoprotein subpopulations—chylomicrons, very low-density lipoproteins (VLDLs), intermediate-density lipoproteins (IDLs), low-density lipoproteins (LDLs), and high-density lipoproteins (HDLs)—differ in atherogenicity. Atherogenic subparticles include apolipoprotein B (ApoB), the structural ligand for the LDL receptor on chylomicrons, VLDLs, IDLs, and LDLs, and lipoprotein(a) (Lp[a]), an LDL-like particle bound to ApoB (<a href="?chapter=74#p1135">p1135</a>).
+One-year post-MI mortality rises in parallel with in-hospital mortality. Subclinical cardiovascular disease (CVD) also increases sharply with age in both sexes. Subclinical markers include:
 
-**Vascular aging and myocardial infarction mechanisms.** Arterial stiffening produces isolated systolic hypertension and widened pulse pressure, heart failure with preserved ejection fraction (HFpEF) elevates left ventricular end-diastolic pressure and impairs diastolic coronary perfusion, and endotheliopathy accelerates plaque accumulation (<a href="?chapter=74#p1135">p1135</a>). Older plaques have smaller lipid cores with greater fibrosis and calcification—making individual plaques less rupture-prone—yet the sheer increase in total lesion burden raises CHD event rates (<a href="?chapter=74#p1135">p1135</a>).
+- Electrocardiogram (ECG) or echocardiographic MI.
+- Carotid wall thickening.
+- Abnormal ankle-brachial index (ABI).
 
-**Fourth universal definition of myocardial infarction.** Per the Fourth Universal Definition and Harrison 22e (pp. 2108, 2116), abnormal cardiac troponin is defined as a value **above (`>`) the 99th percentile upper reference limit (URL)** (note that Hazzard p. 1136 states "above" first, then "greater than or equal to" two sentences later and in its diagram):
-- **Chronic myocardial injury:** stable elevated troponin `>99th percentile URL` without rise and fall (seen in left ventricular hypertrophy [LVH], structural heart disease, or CKD) (<a href="?chapter=74#p1136">p1136</a>).
-- **Acute myocardial injury:** rise and/or fall in troponin `>99th percentile URL` **without** clinical evidence of acute ischemia (e.g., acute heart failure, myocarditis) (<a href="?chapter=74#p1136">p1136</a>).
-- **Acute MI:** rise and/or fall in troponin `>99th percentile URL` **with** acute ischemia (ischemic symptoms, ischemic ECG changes, pathologic Q waves, imaging ischemia, or coronary thrombus on angiography or autopsy) (<a href="?chapter=74#p1136">p1136</a>).
-- **Type 1 (spontaneous) MI:** atherosclerotic plaque rupture or erosion with complete occlusion (often ST-segment elevation MI [STEMI]) or partial occlusion (subendocardial ischemia / non-ST-segment elevation MI [NSTEMI]), managed with antithrombotic therapy and catheterization (<a href="?chapter=74#p1135">p1135</a>–<a href="?chapter=74#p1136">1136</a>, <a href="?chapter=74#p1139">p1139</a>).
-- **Type 2 (secondary) MI:** oxygen supply–demand imbalance (fixed coronary artery disease [CAD], spasm, embolism, dissection, severe anemia or acute blood loss, severe hypotension or hypertension, tachyarrhythmias, sepsis, pneumonia, pulmonary embolism, chronic obstructive pulmonary disease [COPD], or congestive heart failure [CHF]). About **30%** of MI patients in a retrospective study presented with a concomitant acute noncardiac illness, associated with higher mortality and less cardiac therapy; management prioritizes correcting the precipitating stressor and risk stratification (<a href="?chapter=74#p1136">p1136</a>, <a href="?chapter=74#p1139">p1139</a>).
+### Risk factors and lipid changes
+
+Both traditional and nontraditional risk factors drive CHD. Clinicians assess both groups in older adults:
+
+- **Traditional:** dyslipidemia, hypertension, diabetes mellitus, smoking, obesity, chronic kidney disease (CKD), and genetics.
+- **Nontraditional:** early menopause, connective tissue disease, and human immunodeficiency virus (HIV).
+
+Total cholesterol, low-density lipoprotein cholesterol (LDL-C), and triglycerides (TG) rise through the seventh or eighth decades. Levels then plateau and often decline. This rise accelerates in women after menopause as systemic estrogen falls.
+
+Low cholesterol at age ≥75 can reflect frailty, malnutrition, or inflammation. This creates **higher mortality at both ends**. Epidemiologic risk attenuates after age 80. Still, higher LDL-C predicted MI at ages 70–100 in Copenhagen.
+
+### Lipoproteins, vascular aging, and MI classification
+
+Lipoproteins carry lipids through the circulation. Five major lipoprotein classes exist:
+
+- Chylomicrons.
+- Very low-density lipoproteins (VLDLs).
+- Intermediate-density lipoproteins (IDLs).
+- Low-density lipoproteins (LDLs).
+- High-density lipoproteins (HDLs).
+
+Atherogenic particles carry apolipoprotein B (ApoB) or lipoprotein(a) (Lp[a]). Arterial stiffening widens pulse pressure. Heart failure with preserved ejection fraction (HFpEF) impairs diastolic coronary flow. Older plaques raise events through **greater total lesion burden** despite smaller lipid cores.
+
+By the Fourth Universal Definition, abnormal troponin is **above (>)** the 99th percentile upper reference limit (URL). The table below classifies myocardial injury and acute MI subtypes.
+
+| Classification | Troponin & diagnostic criteria | Key features & management |
+| --- | --- | --- |
+| Chronic myocardial injury | Stable troponin >99th percentile URL without rise/fall | Left ventricular hypertrophy (LVH), structural heart disease, or CKD |
+| Acute myocardial injury | Troponin rise/fall >99th percentile URL without acute ischemia | Acute heart failure or myocarditis |
+| Acute MI | Troponin rise/fall >99th percentile URL with acute ischemia | Symptoms, ECG changes, Q waves, imaging loss, or thrombus |
+| Type 1 (spontaneous) MI | Atherosclerotic plaque rupture or erosion | ST-segment elevation MI (STEMI) or non-ST-segment elevation MI (NSTEMI); antithrombotic therapy and catheterization |
+| Type 2 (secondary) MI | Oxygen supply–demand imbalance | Fixed coronary artery disease (CAD), spasm, anemia, hypotension, tachyarrhythmia, sepsis, chronic obstructive pulmonary disease (COPD), or congestive heart failure (CHF); ~30% have acute noncardiac illness; treat stressor |
+
+<p class="section-sources">Sources: <a href="?chapter=74#p1133">Hazzard pp. 1133–1137</a>, <a href="?chapter=74#p1139">p. 1139</a>.</p>
 
 ## Clinical presentation
 
-Typical angina remains the most common presenting symptom of CHD at any age, yet older adults frequently present with **anginal equivalents**—dyspnea, epigastric pain, fatigue, confusion, or malaise—often misattributed to aging or comorbid illness (<a href="?chapter=74#p1133">p1133</a>, <a href="?chapter=74#p1136">p1136</a>). Incidental coronary calcifications on nongated chest CT identify atherosclerosis and should prompt evaluation of risk factors and symptoms (<a href="?chapter=74#p1135">p1135</a>–<a href="?chapter=74#p1136">1136</a>).
+Typical angina remains most common at any age. However, older adults often report **anginal equivalents**. Common equivalents include:
 
-In the Global Registry of Acute Coronary Events (GRACE), patients presenting with anginal-equivalent symptoms were less likely to receive evidence-based cardiac medications or cardiac catheterization and suffered **higher in-hospital morbidity and mortality** (<a href="?chapter=74#p1136">p1136</a>). Older adults also have an impaired ischemia warning system: during treadmill testing, patients older than **70** years took **more than twice as long** as younger adults to report angina after ECG-documented ischemia began (<a href="?chapter=74#p1136">p1136</a>). **More than two-thirds** of MI patients older than **65** years fail to reach an emergency department within **6 hours** of symptom onset, and the Rapid Early Action for Coronary Treatment (REACT) study quantified an extra **14 minutes** of prehospital delay per 10-year increment in age beginning at age 30 (<a href="?chapter=74#p1136">p1136</a>).
+- Dyspnea.
+- Epigastric pain.
+- Fatigue.
+- Confusion.
+
+Incidental coronary calcification on nongated chest computed tomography (CT) marks atherosclerosis. This finding warrants evaluating symptoms and cardiovascular risk.
+
+The Global Registry of Acute Coronary Events (GRACE) studied patients with anginal equivalents. They received fewer evidence-based therapies and suffered higher hospital mortality. Patients >70 also took **more than twice as long** to report angina after ECG ischemia during treadmill testing.
+
+Presentation to care is often delayed in older adults. More than two-thirds of MI patients >65 arrive at the emergency department (ED) past 6 hours. Rapid Early Action for Coronary Treatment (REACT) showed 14 extra minutes of delay per decade after age 30.
+
+<p class="section-sources">Sources: <a href="?chapter=74#p1133">Hazzard p. 1133</a>, <a href="?chapter=74#p1135">pp. 1135–1136</a>.</p>
 
 ## Evaluation of stable coronary heart disease
 
-Patients with new, progressive, or refractory symptoms require expedited—and potentially inpatient—evaluation (<a href="?chapter=74#p1137">p1137</a>). Physical examination clues include pseudohypertension from calcified arteries, diminished femoral pulses or brachial-femoral delay with lower-extremity hair loss (aorto-iliac atherosclerosis), abnormal ABI screening for peripheral vascular disease (PVD), heart failure signs (pulmonary edema, displaced point of maximal impulse, third heart sound, peripheral edema), and valvular murmurs (<a href="?chapter=74#p1137">p1137</a>). A baseline ECG is reasonable in asymptomatic older adults because silent MI is common, but routine carotid ultrasound, stress testing, echocardiography, or CT solely to screen asymptomatic older adults is controversial and generally not recommended (<a href="?chapter=74#p1137">p1137</a>).
+### Initial evaluation and pretest probability
 
-**Bayesian pretest probability.** Because predictive value depends on disease prevalence, pretest probability guides testing (<a href="?chapter=74#p1137">p1137</a>–<a href="?chapter=74#p1138">1138</a>):
-- **Low pretest probability (`≤20%`):** no risk factors, normal ECG, very atypical symptoms → often follow clinically or evaluate noncardiac (gastrointestinal, pulmonary, musculoskeletal) causes.
-- **Intermediate pretest probability (`>20% to 70%`):** stress testing has the greatest clinical impact.
-- **High pretest probability (`>70%`):** consider direct cardiac catheterization if revascularization aligns with goals of care. Using treadmill sensitivity **68%** and specificity **77%**, a 75-year-old woman with typical chest pain and hyperlipidemia (**80%** pretest probability) still carries a **63%** posttest probability of significant CAD after a **negative** treadmill test (**92%** if positive), compared with a 45-year-old woman with typical pain (**30%** pretest → **56%** positive / **16%** negative), a 75-year-old with non-anginal pain and no risk factors (**35%** pretest → **62%** / **18%**), and a 45-year-old with non-anginal pain (**5%** pretest → **12%** / **3%**) (<a href="?chapter=74#p1138">p1138</a>).
+New, progressive, or refractory symptoms warrant prompt evaluation, sometimes inpatient. Key examination clues include:
 
-**Selecting the stress test.** After excluding intermediate- or high-risk unstable angina and recent cardiac testing, three questions determine the modality (<a href="?chapter=74#p1137">p1137</a>–<a href="?chapter=74#p1139">1139</a>):
-1. **Can the patient exercise adequately?** If not (e.g., severe knee or hip osteoarthritis, disability), perform a **pharmacologic stress test** (dobutamine, adenosine, or dipyridamole) with imaging. Deconditioned patients who can walk may use modified protocols with lower starting workloads and slower stage progression (<a href="?chapter=74#p1138">p1138</a>–<a href="?chapter=74#p1139">1139</a>).
-2. **Has the patient had prior coronary revascularization (percutaneous coronary intervention [PCI] or coronary artery bypass grafting [CABG])?** Exercisers with prior revascularization go directly to **exercise stress imaging** (nuclear myocardial perfusion imaging [MPI] or stress echocardiography) (<a href="?chapter=74#p1139">p1139</a>).
-3. **Is the resting ECG interpretable?** Baseline ST depression, **left bundle branch block (LBBB)**, **LVH with strain**, or **paced rhythms** render exercise ST segments uninterpretable and require **stress imaging** (MPI or stress echocardiography). Otherwise, for an exerciser with a normal resting ECG and no prior revascularization, textbook guidelines recommend **standard exercise ECG** first (assessing exercise duration, hemodynamic response, symptoms, and ST depression), with exercise imaging or pharmacologic cardiac magnetic resonance (CMR) favored at intermediate-to-high likelihood (<a href="?chapter=74#p1137">p1137</a>–<a href="?chapter=74#p1139">1139</a>).
+- Calcific pseudohypertension.
+- Diminished femoral pulses.
+- Abnormal ABI indicating peripheral vascular disease (PVD).
+- Heart failure signs.
+- Murmurs.
 
-**Anatomic versus functional testing, repeat testing, and catheterization safety.** In the Prospective Multicenter Imaging Study for Evaluation of Chest Pain (PROMISE) trial, functional testing stratified future cardiovascular death or MI at age **65** or older, whereas positive coronary CT angiography (CCTA; stenosis **≥70%** or left main **≥50%**) did not correlate with shorter-term outcomes in older patients; CCTA may still help exclude surgical CAD in asymptomatic nonfrail older adults with low ejection fraction (EF) (<a href="?chapter=74#p1138">p1138</a>). Do not repeat stress tests without a change in symptoms; guidelines advise against routine repeat testing within **2 years of PCI** or **5 years of CABG** (<a href="?chapter=74#p1138">p1138</a>). Diagnostic cardiac catheterization is safe in contemporary practice: even at age **75** or older, risk to life is **<0.2%** and other serious adverse events (vascular injury, bleeding, MI, stroke) are **<0.5%** (<a href="?chapter=74#p1138">p1138</a>).
+A baseline resting ECG is reasonable to screen for silent MI. Without symptoms, avoid routine:
 
-> **Current practice: Noninvasive testing and 10-year PROMISE follow-up.** Contemporary guidelines (AHA/ACC 2021 Chest Pain & 2023 Chronic Coronary Disease; ESC 2024 Chronic Coronary Syndromes) favor CCTA or functional stress imaging over exercise ECG alone when available, noting that dense coronary calcification frequently limits CCTA interpretation in older adults (Harrison 22e p. 2097 favors CCTA below age 65). In 10-year PROMISE follow-up (median 10.6 years; *JAMA Cardiol* 2025), initial CCTA and initial stress testing yielded similar all-cause mortality (**14.3% vs 14.5%**, HR 0.98) and cardiovascular mortality (HR 0.84, 95% CI 0.67–1.05) across ages (`<60` vs `≥60`), while any abnormal CCTA (including mild nonobstructive CAD) predicted mortality (adjusted HR 1.99–3.44) versus only severe abnormalities on stress testing (HR 1.45). [PROMISE 10-year follow-up, 2025](https://pubmed.ncbi.nlm.nih.gov/40864459/).
+- Carotid ultrasound.
+- Stress testing.
+- Echocardiography.
+- CT.
+
+Pretest probability governs testing because predictive accuracy depends on disease prevalence. A 75-year-old woman with typical angina and hyperlipidemia has an 80% pretest probability. A treadmill test has 68% sensitivity and 77% specificity. Her posttest CAD probability remains **63% if negative** and 92% if positive.
+
+### Stress testing and imaging selection
+
+First exclude unstable angina before stress testing. Test choice depends on exercise ability and ECG interpretability. Prior percutaneous coronary intervention (PCI) or coronary artery bypass grafting (CABG) also guides selection.
+
+| Clinical scenario | Recommended approach | Key details |
+| --- | --- | --- |
+| Low pretest probability (≤20%) | Clinical follow-up or noncardiac workup | No risk factors, normal ECG, very atypical pain |
+| Intermediate probability (>20%–70%) | Noninvasive stress testing | Band with greatest diagnostic impact |
+| High pretest probability (>70%) | Consider direct angiography | If revascularization aligns with care goals |
+| Unable to exercise | Pharmacologic stress imaging | Dobutamine, adenosine, or dipyridamole; modified walking protocols if deconditioned |
+| Prior PCI or CABG (can exercise) | Exercise stress imaging | Nuclear myocardial perfusion imaging (MPI) or stress echocardiography |
+| Abnormal ECG (can exercise, no prior revascularization) | Exercise stress imaging | Baseline ST depression, left bundle branch block (LBBB), LVH with strain, or paced rhythm |
+| Normal ECG, can exercise, no prior revascularization | Standard exercise ECG first | Stress imaging or pharmacologic cardiac magnetic resonance (CMR) if higher likelihood |
+
+The Prospective Multicenter Imaging Study for Evaluation of Chest Pain (PROMISE) showed functional testing stratified events at ≥65. Coronary CT angiography (CCTA) did not stratify events in that group. Still, CCTA (≥70% stenosis or ≥50% left main) helps exclude surgical CAD when ejection fraction (EF) is low.
+
+Avoid routine repeat stress testing without symptom change within **2 years of PCI or 5 years of CABG**. Diagnostic catheterization at age ≥75 carries <0.2% mortality and <0.5% serious adverse events.
+
+> Current practice (not the book): AHA/ACC and ESC guidelines favor CCTA or stress imaging over exercise ECG. Calcification limits CCTA; 10-year PROMISE mortality matched.
+
+<p class="section-sources">Sources: <a href="?chapter=74#p1137">Hazzard pp. 1137–1139</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40864459/">PROMISE 10-year follow-up, 2025</a>.</p>
 
 ## Medical management
 
 ### Antiplatelet and antithrombotic therapy
 
-**Aspirin: secondary benefit versus primary-prevention trials.** Aspirin provides strong secondary-prevention protection: the Antithrombotic Trialists' Collaboration (`>135,000` patients) demonstrated a **25%** reduction in cardiovascular events (<a href="?chapter=74#p1139">p1139</a>). Earlier primary-prevention evidence came from the Physicians' Health Study (**22,071** male physicians—Hazzard p. 1139 misprints `44,000`—showing **44%** fewer MIs) and observational Nurses' Health Study data, but three contemporary randomized controlled trials (RCTs) shifted practice (<a href="?chapter=74#p1139">p1139</a>–<a href="?chapter=74#p1140">1140</a>):
-- **ARRIVE** (nondiabetic moderate-risk men ≥55, women ≥60; aspirin 100 mg daily × 5 years): no composite cardiovascular benefit and more gastrointestinal bleeding.
-- **ASCEND** (diabetes; aspirin 100 mg daily × mean 7 years): reduced vascular events (rate ratio **0.88**, 95% CI 0.79–0.97, *p* = 0.01) offset by increased major bleeding (**4.1% vs 3.2%**, *p* = 0.003).
-- **ASPREE** (healthy adults `>70` years, or `≥65` years in US Black and Hispanic participants; 5 years): **no prolongation of disability-free survival**, **more major hemorrhage**, and higher mortality attributed to cancer-related death (<a href="?chapter=74#p1140">p1140</a>).
+In secondary prevention, aspirin reduced cardiovascular events by **25%** across more than 135,000 patients. Earlier primary-prevention studies (Physicians' Health Study of 22,071 men; Nurses' Health Study) suggested benefit. Three modern randomized controlled trials (RCTs) later reversed routine primary use:
 
-Aspirin efficacy does not increase above **150 mg/day**, whereas higher doses increase bleeding; **81 mg daily** (75–100 mg/day) has the best secondary-prevention evidence and should be used in all older patients with an aspirin indication, including those on dual antiplatelet therapy (DAPT) or warfarin (<a href="?chapter=74#p1140">p1140</a>).
+- **ARRIVE** (nondiabetic moderate-risk men ≥55, women ≥60; aspirin 100 mg daily): no cardiovascular benefit and more gastrointestinal bleeding.
+- **ASCEND** (diabetes; aspirin 100 mg daily for 7 years) cut vascular events (rate ratio 0.88). Major bleeding rose (4.1% vs 3.2%).
+- **ASPREE** (healthy adults >70, or ≥65 in Black and Hispanic participants) showed no disability-free survival gain. Major hemorrhage and cancer mortality rose.
 
-> **Current practice: Primary-prevention aspirin.** The US Preventive Services Task Force (USPSTF, 2022) recommends **against initiating** low-dose aspirin for primary CVD prevention in adults aged **60 years or older** (Grade D), reserving individualized initiation for ages 40 to 59 with ≥10% 10-year CVD risk and low bleeding risk (Grade C). Secondary prevention after established ASCVD remains strongly indicated. [USPSTF Aspirin Recommendation, 2022](https://pubmed.ncbi.nlm.nih.gov/35471505/).
+Aspirin efficacy plateaus above 150 mg/day while bleeding rises. Use **81 mg daily** (75–100 mg/day) for all older patients with an indication. This lower dose also applies with dual antiplatelet therapy (DAPT) or warfarin.
 
-**P2Y12 inhibitors.** Clopidogrel (a thienopyridine inhibiting ADP-dependent platelet aggregation; also the alternative for aspirin allergy/intolerance) added to aspirin after NSTEMI reduced cardiovascular death, MI, or stroke by **20%** in CURE, with similar benefit in older adults (~1% absolute rise in major bleeding) (<a href="?chapter=74#p1140">p1140</a>). **Prasugrel** carries a boxed warning because of excess major, intracranial, and fatal bleeding (1.0% vs 0.1% with clopidogrel at age ≥75): it is **contraindicated** after prior stroke or transient ischemic attack (TIA), **generally not recommended at age ≥75 years** (except selected high-risk patients with diabetes or prior MI, using a 5 mg/day maintenance dose once coronary anatomy is known), and carries added bleeding risk at **body weight `<60 kg`** (note that Hazzard p. 1140 simplifies this as "against use in those age 75 or older or those with prior stroke or low body mass index"). **Ticagrelor** (reversible P2Y12 inhibitor; 180 mg load, 90 mg twice daily) carries a general bleeding boxed warning with **no age cutoff** and seems safe at age ≥75 in Hazzard (<a href="?chapter=74#p1140">p1140</a>; Harrison 22e p. 2110).
+> Current practice (not the book): The Israel Medical Association (IMA) discourages routine primary-prevention aspirin. Bleeding often outweighs benefit, though established atherosclerosis remains an indication.
 
-> **Current practice: P2Y12 choice in older NSTE-ACS patients.** In the POPular AGE trial (adults aged **≥70 years** with NSTE-ACS; *n* = 1,002), **clopidogrel** significantly reduced PLATO major or minor bleeding versus ticagrelor or prasugrel (**18% vs 24%**, HR 0.71, *p* = 0.02; 95% received ticagrelor) and was noninferior for net clinical benefit (**28% vs 32%**), making clopidogrel a favorable option in older patients at elevated bleeding risk. [POPular AGE, *Lancet* 2020](https://pubmed.ncbi.nlm.nih.gov/32334703/).
+During acute MI undergoing PCI, pair **DAPT (aspirin plus a P2Y12 inhibitor) with one parenteral anticoagulant**. Never combine two anticoagulants without a P2Y12 inhibitor. Never use fondaparinux alone during PCI because of catheter thrombosis.
 
-**Parenteral and oral anticoagulants.** During acute MI going to PCI, pair **DAPT (aspirin + P2Y12 inhibitor) with ONE parenteral anticoagulant** (never combine two anticoagulants without a P2Y12 inhibitor, and never use fondaparinux alone during PCI due to catheter thrombosis) (<a href="?chapter=74#p1140">p1140</a>; Harrison 22e p. 2110). Unfractionated heparin (UFH) significantly lowers death or MI in ACS, though older adults are prone to overdosing (elevated partial thromboplastin time [aPTT]) and bleeding. Low-molecular-weight heparin (LMWH, e.g., enoxaparin) delivers a **greater relative benefit** in older than younger ACS patients, but renal elimination requires calculating creatinine clearance (CrCl) and adjusting enoxaparin by indication, age, and renal function (**0.5 mg/kg IV** procedurally at PCI; **1 mg/kg SC q12h** in NSTE-ACS; **0.75 mg/kg SC q12h** with no initial IV bolus, capped at **75 mg** for each of the first two doses, in **STEMI aged ≥75 years**; and **1 mg/kg SC once daily** if **CrCl `<30 mL/min`**) (<a href="?chapter=74#p1140">p1140</a>, <a href="?chapter=74#p1147">p1147</a>; Harrison 22e p. 2110). Bivalirudin (direct thrombin inhibitor) offers equivalent efficacy with less bleeding in invasively managed ACS (<a href="?chapter=74#p1140">p1140</a>).
+| Agent | Dose / indication | Geriatric & safety rules |
+| --- | --- | --- |
+| Clopidogrel | Add to aspirin post-NSTEMI (or aspirin substitute) | 20% reduction in cardiovascular death/MI/stroke in CURE (~1% absolute bleed rise) |
+| Prasugrel | PCI once anatomy known (5 mg/day if selected) | Contraindicated in prior stroke or transient ischemic attack (TIA); generally avoid at ≥75 years; added bleed risk <60 kg |
+| Ticagrelor | 180 mg load, then 90 mg twice daily | Reversible P2Y12 inhibitor; bleeding boxed warning with no age cutoff |
+| Unfractionated heparin (UFH) | Procedural or acute coronary syndrome (ACS) infusion | Lowers death or MI, but older adults risk activated partial thromboplastin time (aPTT) overdosing and bleeding |
+| Enoxaparin (low-molecular-weight heparin [LMWH]) | PCI: 0.5 mg/kg intravenous (IV); non-ST-segment elevation acute coronary syndrome (NSTE-ACS): 1 mg/kg subcutaneous (SC) every 12 hours | Greater relative benefit in older ACS; STEMI ≥75: 0.75 mg/kg SC every 12 hours (no IV bolus, cap 75 mg first 2 doses); creatinine clearance (CrCl) <30 mL/min: 1 mg/kg SC daily |
+| Bivalirudin | Procedural direct thrombin inhibitor | Equivalent efficacy with less bleeding in invasively managed ACS |
 
-For chronic oral anticoagulation, APPRAISE-2 (apixaban 5 mg twice daily + antiplatelet post-MI) raised major bleeding without significant ischemic reduction, and COMPASS (rivaroxaban 2.5 mg twice daily + aspirin in stable ASCVD) reduced cardiovascular events at the cost of more bleeding; Hazzard does not recommend oral anticoagulation for acute or chronic CHD without another indication such as atrial fibrillation (AF) or deep vein thrombosis (DVT) (<a href="?chapter=74#p1140">p1140</a>).
+> Current practice (not the book): POPular AGE (≥70, NSTE-ACS) favored clopidogrel over ticagrelor or prasugrel. Bleeding fell (18% vs 24%) with noninferior net benefit.
 
-> **Current practice: Low-dose rivaroxaban in chronic coronary disease and AF.** The 2023 AHA/ACC Chronic Coronary Disease Guideline allows vascular-dose **rivaroxaban 2.5 mg twice daily plus low-dose aspirin** in selected patients with high recurrent ischemic risk and low-to-moderate bleeding risk who lack another indication for therapeutic anticoagulation or DAPT (this dose never replaces therapeutic anticoagulation for AF). Conversely, in AF with stable CAD (>1 year post-PCI), the AFIRE trial showed rivaroxaban monotherapy was noninferior for ischemic events and caused less major bleeding than rivaroxaban plus antiplatelet therapy. [2023 AHA/ACC CCD Guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC11103637/) · [AFIRE, *NEJM* 2019](https://pubmed.ncbi.nlm.nih.gov/31475793/).
+In APPRAISE-2, apixaban 5 mg twice daily post-MI increased major bleeding without reducing ischemia. In COMPASS, rivaroxaban 2.5 mg twice daily plus aspirin in stable atherosclerotic cardiovascular disease (ASCVD) cut events. However, major bleeding also increased. Hazzard advises against oral anticoagulation for CHD alone without atrial fibrillation (AF) or deep vein thrombosis (DVT).
+
+> Current practice (not the book): Rivaroxaban 2.5 mg twice daily plus aspirin suits low-bleeding-risk chronic coronary disease. In AF >1 year post-PCI, rivaroxaban alone cuts bleeding versus adding an antiplatelet.
 
 ### Beta-blockers and renin-angiotensin-aldosterone system blockade
 
-**Beta-blockers** lower myocardial oxygen demand and improve diastolic coronary blood flow, treating angina, hypertension, and heart failure with reduced left ventricular ejection fraction (LVEF) (<a href="?chapter=74#p1140">p1140</a>). Pre-reperfusion trials (25 RCTs) showed **25%** lower mortality or MI, and observational older-adult post-MI data showed **33%** lower 1-year mortality; however, the contemporary REACH registry found no mortality/MI/stroke reduction overall except a **25%** lower composite (including cardiac rehospitalization) within **1 year** post-MI, suggesting greatest benefit during the **first post-MI year** (<a href="?chapter=74#p1140">p1140</a>–<a href="?chapter=74#p1141">1141</a>). Early MI beta-blockers can worsen CHF risk, and older adults face hypotension and **profound bradycardia** from **cardiac conduction-system calcification** and beta-receptor desensitization, so titrate cautiously and reassess ongoing indications (<a href="?chapter=74#p1141">p1141</a>, <a href="?chapter=74#p1147">p1147</a>).
+Beta-blockers lower myocardial oxygen demand. They treat angina, hypertension, and heart failure with reduced left ventricular ejection fraction (LVEF). Older trials showed 25%–33% lower mortality. However, the modern REACH registry found benefit mainly in the **first post-MI year** (25% lower composite).
 
-> **Current practice: Post-MI beta-blockers by ejection fraction.** In **REDUCE-AMI** (*NEJM* 2024; *n* = 5,020, revascularized AMI with preserved **LVEF ≥50%**), long-term beta-blockers did **not** reduce death or recurrent MI (**7.9% vs 8.3%**, HR 0.96, *p* = 0.64). By contrast, a 2025 individual-patient meta-analysis of REBOOT, BETAMI, DANBLOCK, and CAPITAL-RCT (*n* = 1,885, AMI with **mildly reduced LVEF 40%–49%** and no heart failure) showed beta-blockers reduced death, reinfarction, or heart failure (**HR 0.75**, 95% CI 0.58–0.97, *p* = 0.031). Weigh a beta-blocker in mildly reduced EF when resting heart rate and blood pressure allow. [REDUCE-AMI, 2024](https://pubmed.ncbi.nlm.nih.gov/38587241/) · [Rossello et al., *Lancet* 2025](https://pubmed.ncbi.nlm.nih.gov/40897190/).
+Titrate beta-blockers cautiously in older adults. Cardiac conduction-system calcification increases sensitivity to these drugs. Side effects include hypotension, worsening heart failure, and profound bradycardia.
 
-**Angiotensin-converting enzyme (ACE) inhibitors and angiotensin receptor blockers (ARBs).** ACE inhibitors strongly improve hypertension and post-MI survival with depressed LV function, heart failure, or anterior MI (<a href="?chapter=74#p1143">p1143</a>). In the Heart Outcomes Prevention Evaluation (HOPE) trial (ramipril **10 mg daily** vs placebo in CHD or high-risk patients such as diabetes plus ≥1 risk factor), 5-year CHD death fell by **26%** alongside fewer MIs, CHF, strokes, renal decline, and incident diabetes—with **greater treatment effects at age ≥65** than in younger adults (<a href="?chapter=74#p1143">p1143</a>). Consider ACE inhibitors in all CHD patients with depressed LV function, diabetes, or hypertension; substitute an **ARB** for ACE-inhibitor intolerance (most commonly cough), and monitor **serum creatinine and potassium** for renal decline and hyperkalemia (<a href="?chapter=74#p1143">p1143</a>).
+> Current practice (not the book): REDUCE-AMI found no beta-blocker benefit at LVEF ≥50% (hazard ratio 0.96). A 2025 meta-analysis showed benefit at LVEF 40%–49% without heart failure (0.75).
+
+Angiotensin-converting enzyme (ACE) inhibitors improve survival after anterior MI or MI with heart failure. They also improve survival when left ventricular (LV) function is depressed.
+
+In Heart Outcomes Prevention Evaluation (HOPE), ramipril 10 mg daily cut **5-year CHD death by 26%**. Benefit was greater at age ≥65. Substitute an angiotensin receptor blocker (ARB) for cough intolerance, and monitor serum creatinine and potassium.
 
 ### Statins and nonstatin lipid-lowering therapy
 
-**Secondary prevention (age ≥75 years).** Moderate-intensity statins unequivocally reduce major vascular events in established ASCVD at age ≥75, and continuing a tolerated **high-intensity statin** is reasonable (<a href="?chapter=74#p1141">p1141</a>). Cholesterol Treatment Trialists' (CTT) meta-analyses found no heterogeneity between high- and moderate-intensity statin effects across ages, and a large US observational study (ages 76–84) showed a small survival advantage for high-intensity therapy. Immediately post-MI, a post hoc analysis of **PROVE IT-TIMI 22** found patients aged **≥70** derived **greater absolute and relative** event reductions from high-intensity lipid lowering than younger patients—yet the Patient and Provider Assessment of Lipid Management (PALM) registry showed adults ≥75 received high-intensity statins less often despite comparable tolerability (<a href="?chapter=74#p1141">p1141</a>–<a href="?chapter=74#p1142">1142</a>).
+Moderate-intensity statins clearly reduce vascular events in established ASCVD at age ≥75. Continuing a tolerated **high-intensity statin** is also reasonable. However, the Patient and Provider Assessment of Lipid Management (PALM) registry showed undertreatment in older adults.
 
-**Primary prevention (age ≥75 years) and time to benefit.** In the 28-trial CTT meta-analysis (186,854 total participants; 134,537 in the 22 individual-participant statin-vs-control trials), primary-prevention statin therapy showed **no statistically significant benefit above age 75** (**RR 0.92**, 95% CI 0.73–1.16 vs overall RR 0.75; trend *p* = 0.05) (<a href="?chapter=74#p1141">p1141</a>–<a href="?chapter=74#p1142">1142</a>). Pooled JUPITER and HOPE-3 data (`>70` years) showed a **26%** relative risk reduction (**HR 0.74**, *p* = 0.0048), mostly driven by ages 70 to 75 (note that elevated C-reactive protein was required in JUPITER, not in HOPE-3) (<a href="?chapter=74#p1141">p1141</a>). Under 2018 cholesterol guidelines cited in Hazzard, the Pooled Cohort Equations (PCE) extended only to age **79**, clinical risk assessment was Class IIa, and a **moderate-intensity statin** at age **≥75** with LDL-C **70 to 189 mg/dL (1.8 to 4.9 mmol/L)** was Class IIb—balanced against stopping when physical or cognitive decline, multimorbidity, frailty, or reduced life expectancy limits benefit (Class IIb) (<a href="?chapter=74#p1141">p1141</a>). A meta-analysis of primary-prevention RCTs (ages 50–75) estimated a **time to benefit of 2.5 years** (95% CI 1.7–3.4) per 100 adults treated to prevent 1 major adverse cardiovascular event (MACE)—yet more than **one-third** of nursing home residents aged ≥65 with life-limiting illness remained on statins (<a href="?chapter=74#p1142">p1142</a>). Observational data (including ASPREE baseline statins ≥70) suggested fewer CV events without improving dementia or overall disability-free survival (<a href="?chapter=74#p1141">p1141</a>).
+Cholesterol Treatment Trialists' (CTT) analyses show consistent statin benefit across ages. PROVE IT-TIMI 22 found greater event reductions at age ≥70 post-MI. In primary prevention, CTT found **no significant benefit above age 75** (relative risk [RR] 0.92). The 95% confidence interval (CI) was 0.73–1.16.
 
-**Statin tolerability.** Reassuringly, older adults tolerate statins similarly to younger patients (PALM; Australian cohort ≥65) (<a href="?chapter=74#p1142">p1142</a>). In **STOMP**, high-dose atorvastatin modestly raised myalgias (**9.4% vs 4.6%**, *p* = 0.05) without decreasing muscle strength or exercise performance. In the double-blind n-of-1 **SAMSON** trial, **90%** of statin-attributed symptom burden was elicited by placebo alone (**nocebo effect**), and **50%** of participants successfully restarted a statin (<a href="?chapter=74#p1142">p1142</a>).
+Pooled JUPITER and HOPE-3 (>70 years) showed a 26% reduction driven mainly by ages 70–75. Under 2018 guidelines, Pooled Cohort Equations (PCE) stopped at age 79. Statins at age ≥75 with LDL-C 70–189 mg/dL were Class IIb. Preventing 1 major adverse cardiovascular event (MACE) per 100 patients takes 2.5 years, so reassess in frailty.
 
-**Nonstatin therapies.** Hazzard p. 1141 states that only statins (alone or with ezetimibe or PCSK9 inhibitors) have proven secondary-prevention efficacy, which has since expanded with bempedoic acid and icosapent ethyl:
-- **Ezetimibe** (inhibits intestinal NPC1L1 cholesterol absorption): in **IMPROVE-IT** (18,144 post-ACS patients within 10 days), adding ezetimibe to simvastatin lowered LDL-C by **24%** and yielded a **2%** absolute risk reduction at 7 years—with patients aged **≥75 deriving the greatest absolute risk reduction without added safety events** (<a href="?chapter=74#p1142">p1142</a>–<a href="?chapter=74#p1143">1143</a>). **EWTOPIA 75** (Japan, primary prevention ≥75) also reported fewer CV events, though open-label design and early termination limit interpretation (<a href="?chapter=74#p1143">p1143</a>).
-- **PCSK9 monoclonal antibodies** (alirocumab, evolocumab): lower LDL-C by **~50% to 60%** (book: up to 50%; Harrison 22e p. 3251: ~60%); **ODYSSEY OUTCOMES** (alirocumab post-ACS) showed increasing absolute benefit with advancing age and no major safety signal, though evidence in high-risk multimorbid elders remains sparse (<a href="?chapter=74#p1143">p1143</a>). **Inclisiran** (twice-yearly siRNA targeting PCSK9) lowers LDL-C by ~50%–60% with outcomes trials ongoing (Harrison 22e p. 3251).
-- **Bempedoic acid** (180 mg daily, hepatic ATP citrate lyase inhibitor sparing skeletal muscle): in **CLEAR Outcomes** (*NEJM* 2023; *n* = 13,970 statin-intolerant patients), lowered LDL-C by **21.1%** vs placebo and reduced 4-component MACE by **13%** (**11.7% vs 13.3%**, HR 0.87, *p* = 0.004), with slightly higher gout (3.1% vs 2.1%) and cholelithiasis (2.2% vs 1.2%); avoid combining with simvastatin `>20 mg` (Harrison 22e p. 3251). **Icosapent ethyl** also reduces CV events in statin-treated hypertriglyceridemia (Harrison 22e p. 3250).
+Older adults tolerate statins similarly to younger patients. In STOMP, high-dose atorvastatin slightly increased myalgias (9.4% vs 4.6%) without impairing strength or exercise performance. In the n-of-1 SAMSON trial, **90% of statin symptoms** occurred on placebo (nocebo effect). Half of participants successfully restarted therapy.
 
-> **Current practice: 2026 ACC/AHA Dyslipidemia Guideline, 2025 ESC/EAS Focused Update & STAREE (2026).** The **2026 ACC/AHA Dyslipidemia Guideline** retires the 2018 guideline: (1) replaces PCE with **PREVENT-ASCVD** (ages 30–79); (2) restores explicit risk-based LDL-C goals of **`<55 mg/dL` (<1.4 mmol/L)** in very high-risk clinical ASCVD, **`<70 mg/dL` (<1.8 mmol/L)** in other clinical ASCVD and heterozygous familial hypercholesterolemia, and **`<100 mg/dL` (<2.6 mmol/L)** in severe primary hypercholesterolemia (baseline LDL-C ≥190 mg/dL [4.9 mmol/L]); (3) recommends **universal once-in-lifetime adult Lp(a)** measurement; and (4) for adults **>75 years**, recommends holistic geriatric assessment—a moderate-intensity statin is reasonable for primary prevention if life expectancy is **≥2.5 years** (with **coronary artery calcium [CAC] = 0** helping defer therapy if uncertain), and secondary-prevention statins should **not** be stopped or de-intensified for age alone unless life expectancy is very limited (~<1 year) or severe frailty/comfort goals dominate. The **2025 ESC/EAS Focused Update** adopts **SCORE2** (40–69 y) and **SCORE2-OP** (≥70 y, extending to **age 89** using non-HDL-C), universal lifetime Lp(a) (`>50 mg/dL` / `>105 nmol/L` Class IIa modifier), **Class I bempedoic acid** for statin-intolerant patients, and **early combination lipid lowering** (high-intensity statin + ezetimibe) during index ACS hospitalization. In **STAREE** (2026; *n* = 9,971 adults ≥70 without CVD, diabetes, or dementia; median 5.9 years), atorvastatin 40 mg cut MACE (**HR 0.70**, *p* < 0.001) without extending disability-free survival (**HR 0.94**, *p* = 0.25). [2026 ACC/AHA Dyslipidemia](https://pubmed.ncbi.nlm.nih.gov/41824590/) · [2025 ESC/EAS Update](https://pubmed.ncbi.nlm.nih.gov/40878289/) · [STAREE, 2026](https://pubmed.ncbi.nlm.nih.gov/42670961/) · [CLEAR Outcomes, 2023](https://pubmed.ncbi.nlm.nih.gov/36876740/).
+| Agent | Mechanism & LDL-C lowering | Key trial & clinical note |
+| --- | --- | --- |
+| Ezetimibe | Inhibits intestinal cholesterol absorption; -24% LDL-C added to simvastatin | IMPROVE-IT: 2% absolute reduction at 7 years, largest gain at ≥75; EWTOPIA 75 positive (open-label) |
+| Alirocumab, evolocumab | Proprotein convertase subtilisin/kexin type 9 (PCSK9) antibodies; -50% to 60% LDL-C | ODYSSEY OUTCOMES: growing absolute benefit with age; limited data in severe multimorbidity |
+| Inclisiran | Twice-yearly small interfering RNA (siRNA) against PCSK9; -50% to 60% LDL-C | Outcomes trials ongoing |
+| Bempedoic acid (180 mg daily) | Hepatic adenosine triphosphate (ATP) citrate lyase inhibitor; -21.1% LDL-C | CLEAR Outcomes: 13% MACE reduction (HR 0.87) in statin intolerance; slight gout/cholelithiasis rise; avoid simvastatin >20 mg |
+| Icosapent ethyl | Prescription omega-3 fatty acid for hypertriglyceridemia | Reduces cardiovascular events on background statin therapy |
+
+> Current practice (not the book): 2026 guidelines target LDL-C <55 mg/dL (very high-risk) or <70 mg/dL (other ASCVD). ACC/AHA and EAS also score risk to age 89, advise lifetime Lp(a), and continue secondary statins.
 
 ### Lifestyle and cardiac rehabilitation
 
-Because older CHD patients carry higher baseline risk, absolute prevention benefit rises and number needed to treat (NNT) falls (<a href="?chapter=74#p1143">p1143</a>). Control blood pressure and smoking, and apply exercise and lifestyle therapy across all ages—there is **no upper age limit** for the benefit of exercise, even when physical limitations modify activity type. **Cardiac rehabilitation** is especially valuable post-event to establish a sustainable exercise routine (<a href="?chapter=74#p1143">p1143</a>).
+Older CHD patients carry higher baseline risk. Therefore, absolute prevention benefit rises and number needed to treat (NNT) falls. Control blood pressure and smoking across all ages. **Exercise has no upper age limit**, and cardiac rehabilitation helps establish a sustainable post-event routine.
+
+> Current practice (not the book): In Israel, physicians refer patients to approved institutes for intake, stress testing, and exercise or telerehabilitation. Teams give biweekly feedback and monitor blood pressure, glucose, and lipids.
+
+<p class="section-sources">Sources: <a href="?chapter=74#p1139">Hazzard pp. 1139–1143</a>, <a href="?chapter=74#p1147">p. 1147</a>; Harrison's Principles of Internal Medicine, 22nd ed., pp. 2110, 3250–3251; <a href="https://www.ima.org.il/MedicineQuality/ViewContent.aspx?rId=51">Israel Medical Association</a>; Israeli Ministry of Health — Cardiac Rehabilitation guidelines; <a href="https://pubmed.ncbi.nlm.nih.gov/32334703/">POPular AGE, Lancet 2020</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11103637/">2023 AHA/ACC CCD Guideline</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/31475793/">AFIRE, NEJM 2019</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/38587241/">REDUCE-AMI, 2024</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40897190/">Rossello et al., Lancet 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/36876740/">CLEAR Outcomes, 2023</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/41824590/">2026 ACC/AHA Dyslipidemia Guideline</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40878289/">2025 ESC/EAS Focused Update</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/42670961/">STAREE, 2026</a>.</p>
 
 ## Catheterization and revascularization
 
 ### Non-ST-segment elevation acute coronary syndromes
 
-All MI patients require assessment of **both LV function** (echocardiography or equivalent) **and CAD severity** (<a href="?chapter=74#p1143">p1143</a>). In NSTEMI, choices are routine early angiography with revascularization versus a conservative, ischemia-driven strategy. In **TACTICS-TIMI 18** (early invasive within 48 hours; 40% aged ≥65), early invasive care cut 6-month death, MI, or rehospitalization by nearly **20%** overall and achieved greater relative reductions in older subgroups: **44%** lower 30-day death or nonfatal MI at age **≥65** (**5.7% vs 9.8%**) and **56%** lower at age **>75** (**10.8% vs 21.6%**) (<a href="?chapter=74#p1144">p1144</a>). The Norwegian After Eighty trial (`≥80` years) likewise favored invasive therapy; the Italian Elderly ACS trial (actually enrolling patients **≥75** years, mean 82—Hazzard p. 1144 misprints "80 years or older"—with a nonsignificant overall primary outcome [*p* = 0.26] and benefit confined to the troponin-positive subgroup [HR 0.43]) and an NSTEMI CKD study (`≥80` years: survival benefit across eGFR, higher bleeding if **eGFR `<30 mL/min/1.73 m²`**) further shaped textbook preference for routine invasive care (<a href="?chapter=74#p1144">p1144</a>).
+Every MI patient needs assessment of both LV function and CAD severity. In NSTEMI, **TACTICS-TIMI 18** showed early invasive care (<48 hours) reduced 30-day death or MI. Events fell by 44% at age ≥65 and by 56% above age 75. Severe CKD (estimated glomerular filtration rate [eGFR] <30 mL/min/1.73 m²) increases procedural bleeding.
 
-> **Current practice: SENIOR-RITA (2024) in older adults with NSTEMI.** In **SENIOR-RITA** (*NEJM* 2024; *n* = 1,518 NSTEMI patients aged **≥75**, mean 82 years, 32% frail; median 4.1 years), routine invasive care did **not** significantly reduce the composite of cardiovascular death or nonfatal MI compared with conservative medical therapy (**25.6% vs 26.3%**, HR 0.94, *p* = 0.53), although nonfatal MI (**11.7% vs 15.0%**, HR 0.75) and subsequent revascularization were lower, with `<1%` procedural complications. Individualize NSTEMI invasiveness using ischemic risk, frailty, renal reserve, bleeding risk, and patient goals. [SENIOR-RITA, 2024](https://pubmed.ncbi.nlm.nih.gov/39225274/).
+The After Eighty trial (≥80 years) favored invasive care. Italian Elderly ACS (≥75 years) helped only troponin-positive patients (HR 0.43).
+
+> Current practice (not the book): SENIOR-RITA (NSTEMI ≥75, 32% frail) showed similar 4.1-year cardiovascular death or nonfatal MI (25.6% vs 26.3%). Nonfatal MI and repeat revascularization fell.
 
 ### Stable ischemic heart disease
 
-Deferring catheterization for initial medical optimization is safe in stable ischemic heart disease (IHD) with **LVEF ≥35%** and no left main CAD (<a href="?chapter=74#p1138">p1138</a>). In **ISCHEMIA**, initial invasive care did not reduce composite cardiovascular events or all-cause mortality versus optimized medical therapy even with moderate-to-severe ischemia, whereas revascularization improved angina and quality of life (**50% vs 20%** angina-free at 1 year among patients with daily or weekly angina) and improves survival in **multivessel disease with LVEF `<35%`** (<a href="?chapter=74#p1138">p1138</a>, <a href="?chapter=74#p1145">p1145</a>).
+Deferring catheterization is safe in stable ischemic heart disease (IHD) when LVEF is ≥35% without left main CAD. In **ISCHEMIA**, routine invasive care did not lower death or ischemic events versus medical therapy. However, revascularization relieved angina (50% vs 20% angina-free at 1 year). Revascularization improves survival in multivessel disease with LVEF <35%.
 
-> **Current practice: ISCHEMIA-EXTEND (2026).** Over a median 9-year follow-up (*n* = 5,179), 11-year all-cause mortality (**25.8% invasive vs 26.9% conservative**; adjusted HR 0.97) and cardiovascular mortality (**15.8% vs 17.1%**; adjusted HR 0.88, 95% CI 0.75–1.02) still did not differ significantly between routine initial invasive and conservative strategies. [ISCHEMIA-EXTEND, *JAMA* 2026](https://pubmed.ncbi.nlm.nih.gov/42998244/).
+> Current practice (not the book): In ISCHEMIA-EXTEND (9-year median follow-up), 11-year mortality matched between invasive and conservative arms. All-cause (25.8% vs 26.9%) and cardiovascular mortality (15.8% vs 17.1%) did not differ.
 
-Supporting stable-IHD data include **ORBITA** (*n* = 200, single-vessel PCI vs sham: no exercise or angina gain after medical run-in), **COURAGE** (angina relief), **TIME** (305 patients ≥75: better symptoms, function, QoL, and fewer nonfatal MIs with early revascularization, 33% conservative crossover by 6 months, but higher 6-month mortality), and **APPROACH** (`>6,000` aged 70–79: adjusted 4-year survival **CABG 87%**, **PCI 84%**, **medical therapy 79%**, *p* < 0.001) (<a href="?chapter=74#p1145">p1145</a>).
+| Evidence or indication | Strategy comparison | Key clinical outcome |
+| --- | --- | --- |
+| ORBITA / COURAGE | PCI vs sham or medical therapy | No exercise gain over medical run-in (ORBITA); angina relief (COURAGE) |
+| TIME (≥75 years) | Early invasive vs medical | Better symptoms and quality of life; 33% crossover, higher 6-month mortality |
+| APPROACH (ages 70–79) | CABG vs PCI vs medical | 4-year adjusted survival: CABG 87%, PCI 84%, medical 79% |
+| Fractional flow reserve (FFR) | Guiding PCI by FFR ≤0.80 | Improves outcomes; drug-eluting stents (DES) outperformed bare-metal stents (BMS) |
+| Surgical preference (CABG) | Reduced LVEF (<35%), left main CAD, or multivessel diabetes | Superior 5-year survival and fewer events than PCI |
 
-**Fractional flow reserve (FFR) and CABG versus PCI.** Guiding PCI by **FFR `≤0.80`** (Harrison 22e p. 2130; book prints `<0.8`) improves outcomes, and sequential eras from balloon angioplasty to bare-metal stents (BMS) to drug-eluting stents (DES) lowered post-PCI death, MI, and repeat revascularization (<a href="?chapter=74#p1144">p1144</a>). **CABG** remains optimal for **reduced LVEF (`<35%` with viable myocardium)**, **left main CAD (or equivalent)**, and **multivessel disease with diabetes** (superior 5-year survival and fewer events vs PCI) (<a href="?chapter=74#p1144">p1144</a>). Procedural risk rises sharply after age **75**—biological age matters more than chronological age—and CABG carries **2 to 3 times** higher mortality than PCI (Society of Thoracic Surgeons [STS] ≥65 mortality ~**4%**; octogenarian CABG mortality ranges from **2%** in healthy patients up to **~30% or more** with multiple risk factors [book prints "less than 30%"]) and a **3% to 6%** stroke rate at age ≥75 versus **<1%** with PCI (<a href="?chapter=74#p1144">p1144</a>–<a href="?chapter=74#p1145">1145</a>). Although sensitive testing detected discharge neurocognitive deficits in up to **50%** of CABG patients (half recovering by 6 months, many recurring long-term), newer comparative studies and on-pump versus off-pump RCTs found comparable clinical cognitive trajectories (<a href="?chapter=74#p1144">p1144</a>–<a href="?chapter=74#p1145">1145</a>).
+Surgical risk rises sharply after age 75, where biological age outweighs chronological age. Compared with PCI, CABG carries **2 to 3 times higher mortality** and a 3%–6% stroke rate versus <1%. In the Society of Thoracic Surgeons (STS) database, mortality at age ≥65 averages ~4%. Mortality ranges from 2% in healthy octogenarians to ≥30% with multiple risk factors.
+
+Postoperative neurocognitive deficits appear in up to 50% of patients at discharge. However, longer-term cognitive trajectories match medical and off-pump controls.
 
 ### ST-segment elevation myocardial infarction
 
-Timely reperfusion is the primary STEMI objective, yet older adults more often experience door-to-balloon delays **>90 minutes** and prehospital delays (linked to non-White race, atypical symptoms, and heart failure) (<a href="?chapter=74#p1145">p1145</a>). **Primary PCI** is preferred across all age groups (**40%** relative risk reduction in death, MI, or stroke within 3 hours vs thrombolysis; lower 30-day and 1-year mortality in ACTION Registry) (<a href="?chapter=74#p1146">p1146</a>). When timely PCI is unavailable, **fibrinolysis** within the window still improves survival—Fibrinolytic Therapy Trialists' (FTT) meta-analysis (`>58,000` patients) showed a **15%** relative mortality reduction at age **≥75** with a trend toward **3 times** more absolute lives saved above age 75 than below age 55—but carries nearly **3 times** higher relative **intracranial hemorrhage (ICH)** risk above age 70 vs under 60 (absolute ICH **0.7% to 2.1%** at `>70`, nearing **3%** at `>85`). ICH risk factors are low body weight, elevated blood pressure, facial or head trauma, and **dementia** (**3×** risk in one trial) (<a href="?chapter=74#p1145">p1145</a>–<a href="?chapter=74#p1146">1146</a>). In ACTION Registry–GWTG, adults ≥85 comprised ~**6%** of STEMIs (median 88 years); `>42%` were cited as having contraindications despite only **10%** true contraindications (**45%** patient preference), and nursing home STEMI patients received less reperfusion with higher in-hospital mortality (<a href="?chapter=74#p1145">p1145</a>–<a href="?chapter=74#p1146">1146</a>).
+Timely reperfusion is the primary STEMI goal, yet older adults face frequent door-to-balloon delays >90 minutes. **Primary PCI** is preferred at all ages, cutting 3-hour death, MI, or stroke by 40% versus thrombolysis. In ACTION Registry-GWTG, adults ≥85 comprised ~6% of STEMIs. Nursing home residents received less reperfusion and suffered higher mortality.
 
-> **Current practice: 2025 ACC/AHA Acute Coronary Syndromes Guideline.** Unifying STEMI and NSTE-ACS management, the 2025 guideline assigns **Class 1** recommendations to: (1) **transradial arterial access** over transfemoral access to reduce bleeding and mortality; (2) **complete revascularization** of relevant non-culprit lesions in multivessel STEMI or NSTE-ACS; (3) **intracoronary imaging (IVUS or OCT)** to guide PCI in left main or complex lesions; and (4) **early non-statin add-on therapy** (ezetimibe, PCSK9 inhibitor, inclisiran, or bempedoic acid) when LDL-C remains **`≥70 mg/dL` (1.8 mmol/L)** on maximally tolerated statins (intensification reasonable at `55 to <70 mg/dL`). For post-PCI antiplatelet de-escalation, **ticagrelor monotherapy** (stopping aspirin after **≥1 month** of DAPT) is supported to reduce bleeding without excess ischemic risk, alongside individualized high-bleeding-risk DAPT shortening. In selected STEMI **cardiogenic shock**, microaxial flow pumps (**Impella CP**) receive a **Class 2a** recommendation (DanGer Shock), whereas routine intra-aortic balloon pump (IABP) and routine venoarterial extracorporeal membrane oxygenation (VA-ECMO) are **Class 3** (no benefit). [2025 ACC/AHA ACS Guideline](https://pubmed.ncbi.nlm.nih.gov/40014670/).
+When timely PCI is unavailable, fibrinolysis still saves lives. The Fibrinolytic Therapy Trialists' (FTT) meta-analysis showed a 15% relative mortality reduction at age ≥75. However, **intracranial hemorrhage (ICH)** triples above age 70 (0.7%–2.1%, nearing 3% past age 85). ICH risk factors include:
+
+- Low weight.
+- Hypertension.
+- Head trauma.
+- Dementia (3-fold risk in one study).
+
+> Current practice (not the book): 2025 ACC/AHA ACS guidelines favor radial access, complete multivessel PCI, and complex-PCI intravascular imaging. They advise nonstatins if LDL-C ≥70 mg/dL, ticagrelor monotherapy ≥1 month, and Impella CP in shock.
+
+<p class="section-sources">Sources: <a href="?chapter=74#p1138">Hazzard p. 1138</a>, <a href="?chapter=74#p1143">pp. 1143–1146</a>; Harrison's Principles of Internal Medicine, 22nd ed., p. 2130; <a href="https://pubmed.ncbi.nlm.nih.gov/39225274/">SENIOR-RITA, 2024</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/42998244/">ISCHEMIA-EXTEND, JAMA 2026</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40014670/">2025 ACC/AHA ACS Guideline</a>.</p>
 
 ## Special considerations
 
-**Multimorbidity, frailty, and trial gaps.** Older adults with IHD carry heavy comorbidity burdens (commonly coexisting hypertension, hyperlipidemia, diabetes, arthritis, anemia, heart failure, and CKD) (<a href="?chapter=74#p1146">p1146</a>). Adults older than **75** represent **>37%** of community ACS patients yet only **~9%** of ACS trial enrollees (<a href="?chapter=74#p1146">p1146</a>). **Frailty** doubles 1-year post-MI mortality, rehospitalization, bleeding, stroke, or dialysis and increases length of stay and delirium—**yet PCI still confers a survival benefit in frail acute MI patients** with no significant excess in procedural complications vs nonfrail peers assuming no contraindications (<a href="?chapter=74#p1146">p1146</a>). In **SILVER-AMI** (`≥75` years), **hearing impairment, mobility impairment, recent weight loss, and lower self-reported health** strongly predicted 6-month post-MI mortality (<a href="?chapter=74#p1146">p1146</a>).
+### Frailty, vascular access, and stent choice
 
-**Procedural preferences.** **Transradial access** is first choice to cut bleeding despite right-radial tortuosity. Contemporary **DES** are preferred over BMS even when short DAPT is required: **XIMA** (octogenarians: everolimus DES lowered MI and target-vessel revascularization without raising major bleeding) and **SENIOR** (DES + short DAPT outperformed BMS + similar DAPT for death, MI, stroke, or target-lesion revascularization) (<a href="?chapter=74#p1146">p1146</a>–<a href="?chapter=74#p1147">1147</a>).
+Older adults with IHD carry heavy multimorbidity. They represent >37% of community ACS cases versus only ~9% of trial enrollees. Frailty doubles 1-year post-MI death, bleeding, stroke, and rehospitalization. Still, **PCI improves survival** in frail MI patients without excess procedural complications.
 
-**Renal function and pharmacology.** Calculate **creatinine clearance (CrCl)** in **all ACS patients aged ≥75 years** and recheck during hospitalization and post-discharge—serum creatinine alone underestimates impairment in low-muscle-mass elders (<a href="?chapter=74#p1147">p1147</a>). In the Cooperative Cardiovascular Project, 1-year post-MI mortality jumped from **24%** if serum creatinine was `<1.5 mg/dL` to **66%** if `>2.5 mg/dL`; in **GRACE**, every **10 mL/min** decline in CrCl carried the same in-hospital mortality impact as a **10-year** increase in age (<a href="?chapter=74#p1147">p1147</a>). Aging alters pharmacokinetics (lower lean body mass and total body water decrease volume of distribution [Vd] for **water-soluble** drugs, whereas higher body fat increases Vd and prolongs half-life for **lipid-soluble** drugs—Hazzard p. 1147 simplifies this as decreased Vd) and pharmacodynamics (conduction-system calcification heightens AV-blocker sensitivity, causing **profound bradycardia**). Falls amplify anticoagulant bleeding, and polypharmacy drives interactions and nonadherence (<a href="?chapter=74#p1147">p1147</a>).
+SILVER-AMI studied adults ≥75 years after MI. Four geriatric impairments predicted 6-month mortality:
 
-**Palliative care and patient preferences.** Inpatient AMI palliative care use rose from **0.2%** (2002) to **3.0%** (2016), and from **0.6%** to **14.0%** in cardiogenic shock; outpatient palliative care can also prioritize comfort and avoid unwanted hospitalizations or procedures (<a href="?chapter=74#p1147">p1147</a>). Elicit individual health values actively—shared decision-making rests on **autonomy** (goals of care) and **nonmaleficence** (do no harm) (<a href="?chapter=74#p1147">p1147</a>–<a href="?chapter=74#p1148">1148</a>).
+- Hearing impairment.
+- Mobility impairment.
+- Weight loss.
+- Poor self-rated health.
+
+**Transradial access** is preferred to cut bleeding despite right-radial tortuosity. Contemporary drug-eluting stents outperform bare-metal stents even with short DAPT. In the XIMA and SENIOR trials, they lowered MI and revascularization without extra bleeding.
+
+### Renal dosing, pharmacology, and goals of care
+
+Calculate **CrCl in all ACS patients aged ≥75**. Low muscle mass masks renal impairment on serum creatinine alone. In GRACE, each 10 mL/min CrCl drop equaled 10 years of age. Serum creatinine >2.5 mg/dL raised 1-year mortality from 24% to 66%.
+
+Aging alters drug handling and increases medication toxicity. Clinicians must adjust regimens for four geriatric vulnerabilities:
+
+- **Water-soluble drugs:** reduced volume of distribution (Vd).
+- **Lipid-soluble drugs:** prolonged half-life.
+- **Atrioventricular (AV) blockers:** heightened sensitivity from conduction-system calcification.
+- **Bleeding risk:** increased by falls and polypharmacy.
+
+Inpatient palliative care use in acute MI rose from 0.2% (2002) to 3.0% (2016). In cardiogenic shock, use rose from 0.6% to 14.0%. Shared decision-making balances **autonomy and nonmaleficence**. Inpatient or outpatient palliative care helps align interventions with patient goals.
+
+<p class="section-sources">Sources: <a href="?chapter=74#p1146">Hazzard pp. 1146–1148</a>.</p>
+
+## Book quirks
+
+- Key Clinical Point 3 states total cholesterol, LDL-C, and triglycerides peak in the third to seventh decades, whereas the body text states the seventh to eighth decades (pp. 1133–1134).
+- Hazzard defines abnormal cardiac troponin as above the 99th percentile upper reference limit initially, then writes "greater than or equal to" two sentences later and in its diagram (p. 1136).
+- Hazzard misprints the Physicians' Health Study sample size as 44,000 instead of 22,071 male physicians (p. 1139).
+- Hazzard simplifies the prasugrel body-weight caution (<60 kg) as "low body mass index" (p. 1140).
+- Hazzard misprints the Italian Elderly ACS trial age inclusion threshold as 80 years or older instead of 75 years or older (p. 1144).
+- Hazzard prints the fractional flow reserve threshold for guiding percutaneous coronary intervention as <0.8 rather than ≤0.80 (p. 1144).
+- Hazzard prints octogenarian coronary artery bypass grafting mortality with multiple risk factors as "less than 30%" rather than up to ~30% or more (p. 1145).
+- Hazzard simplifies aging-related volume-of-distribution changes as uniformly decreased, whereas lipid-soluble drugs gain a larger volume of distribution (p. 1147).
 
 ## Key numbers
 
-**Epidemiology, lipids, and MI classification**
-- **>80%** of CHD deaths occur at age **>65**; initial manifestation is MI in **~40%** or sudden death in **10%–20%**; average first MI age **66** (men) vs **72** (women; **10-year** female lag) (<a href="?chapter=74#p1133">p1133</a>).
-- In-hospital MI mortality by age: **<1%** (`<50`), **~2.5%** (`60–69`), **~4%** (`70–79`), **~8%** (`≥80`) (<a href="?chapter=74#p1133">p1133</a>).
-- Prevalence at age **≥80**: CHD **31.0%** M / **25.4%** F; MI **17.3%** M / **12.7%** F; angina **11.2%** M / **12.4%** F (<a href="?chapter=74#p1134">p1134</a>, <a href="?chapter=74#p1135">p1135</a>, <a href="?chapter=74#p1137">p1137</a>).
-- Cardiac troponin threshold: **`>99th percentile URL`** (Fourth Universal Definition & Harrison 22e pp. 2108, 2116; book text/diagram mixes `>` and `≥`). Stable = chronic injury; rise/fall without ischemia = acute injury; rise/fall + ischemia = acute MI (Type 1 plaque thrombosis vs Type 2 supply–demand mismatch; **~30%** of MIs have concomitant acute noncardiac illness) (<a href="?chapter=74#p1136">p1136</a>, <a href="?chapter=74#p1139">p1139</a>).
-- Presentation delay: **>2×** longer to report angina on treadmill (`>70` y); **>2/3** of MI patients `>65` miss the **6-hour** ED window; REACT **+14 min** delay per 10-year age increment from age 30 (<a href="?chapter=74#p1136">p1136</a>).
+### What the exam asked
 
-**Stable CHD evaluation and stress testing**
-- Pretest probability bands: low **`≤20%`** (follow/noncardiac), intermediate **`>20%–70%`** (stress testing highest yield), high **`>70%`** (consider direct angiography). Bayes trap: **80%** pretest + **negative** treadmill (sens **68%**, spec **77%**) still leaves **63%** posttest CAD probability (**92%** if positive) (<a href="?chapter=74#p1137">p1137</a>–<a href="?chapter=74#p1138">1138</a>).
-- Stress test choice: normal ECG + can exercise + no prior revasc → **exercise ECG**; unable to exercise → **pharmacologic stress** (dobutamine, adenosine, dipyridamole) + imaging; abnormal resting ECG (ST depression, LBBB, LVH with strain, paced rhythm) **or** prior PCI/CABG → **stress imaging** (MPI or stress echo) (<a href="?chapter=74#p1137">p1137</a>–<a href="?chapter=74#p1139">1139</a>). *Asked June 2023 Basic, May 2024.*
-- No routine repeat stress testing without symptom change within **2 years** of PCI or **5 years** of CABG; diagnostic cath risk at ≥75: mortality **<0.2%**, other serious AE **<0.5%** (<a href="?chapter=74#p1138">p1138</a>). *Asked May 2024.*
-- PROMISE: positive CCTA (`≥70%` or LM `≥50%`) did not predict shorter-term outcomes at ≥65; 10-year follow-up (2025) showed identical mortality (**14.3% vs 14.5%**, HR 0.98) (<a href="?chapter=74#p1138">p1138</a>).
+- **2024:** Acute MI for PCI pairs aspirin, parenteral heparin, and ticagrelor or clopidogrel (avoid prasugrel).
+- **2024:** Adding clopidogrel to aspirin after NSTEMI reduces recurrent cardiovascular complications.
+- **2024:** Suspected stable ischemia late after prior PCI requires stress imaging such as stress echocardiography.
+- **2023:** Independent older adults with exertional angina and normal resting ECG start with exercise ECG.
+- **2020:** Post-NSTEMI with hypertension and mildly reduced systolic function warrants an ACE inhibitor like ramipril.
 
-**Antiplatelet and antithrombotic therapy**
-- Aspirin: **25%** CV event reduction in secondary prevention (ATC); **81 mg daily** (75–100 mg) for all older patients on aspirin (no added benefit `>150 mg/day`). Primary prevention: **ASCEND** (diabetes) RR **0.88** vs major bleed **4.1% vs 3.2%**; **ASPREE** (`>70` y) no disability-free survival gain + more major bleed + higher cancer mortality; **USPSTF 2022** Grade D against initiating at **≥60 y** (<a href="?chapter=74#p1139">p1139</a>–<a href="?chapter=74#p1140">1140</a>). *Asked May 2024.*
-- **Clopidogrel** + aspirin post-NSTEMI (CURE): **20%** RRR in CV death/MI/stroke across ages (~1% absolute bleed rise); **POPular AGE** (≥70 NSTE-ACS): clopidogrel bled less than ticagrelor (**18% vs 24%**, HR 0.71) (<a href="?chapter=74#p1140">p1140</a>). *Asked May 2024, September 2024 Basic.*
-- **Prasugrel** boxed warning: contraindicated in prior **stroke/TIA**; generally not recommended at **≥75 y** (fatal bleed **1.0% vs 0.1%**; consider only in high-risk DM/prior MI at **5 mg/day**); added bleed risk at **body weight `<60 kg`** (book prints low BMI). **Ticagrelor** (180 mg load, 90 mg BID): no age cutoff (<a href="?chapter=74#p1140">p1140</a>; Harrison 22e p. 2110). *Asked May 2024, September 2024 Basic.*
-- PCI triad: **aspirin + P2Y12 inhibitor + ONE parenteral anticoagulant** (UFH, enoxaparin, or bivalirudin; never fondaparinux alone). Enoxaparin dosing: **0.5 mg/kg IV** at PCI; NSTE-ACS **1 mg/kg SC q12h**; STEMI **≥75 y** **0.75 mg/kg SC q12h** (no IV bolus, max **75 mg** first 2 doses); **1 mg/kg SC once daily** if **CrCl `<30 mL/min`** (<a href="?chapter=74#p1140">p1140</a>; Harrison 22e p. 2110). *Asked September 2024 Basic.*
-- Oral anticoagulants: not for CHD alone in Hazzard (APPRAISE-2, COMPASS); **2023 AHA/ACC CCD** permits vascular-dose **rivaroxaban 2.5 mg BID** + aspirin in high ischemic / low-moderate bleeding risk CCD (<a href="?chapter=74#p1140">p1140</a>).
+| Number | What it means | Asked? |
+| --- | --- | --- |
+| ≥75 yr | Avoid prasugrel in PCI; pair aspirin, heparin, ticagrelor or clopidogrel | 2024 |
+| 100 mg | ASCEND aspirin: fewer CV events, major bleeding 4.1% vs 3.2% | 2024 |
+| >70 yr | ASPREE primary aspirin: no survival gain; clopidogrel bleeds less | 2024 |
+| >2 yr post-PCI | Repeat ischemia workup needs stress imaging (case: 3 yr) | 2024 |
+| 3 flights / 10 min | Fit 82-year-old with normal ECG: start with exercise ECG | 2023 |
+| LVEF 45% | Post-NSTEMI systolic dysfunction: start ACE inhibitor (ramipril) | 2020 |
+| 26% | 5-year CHD death reduction with ramipril (HOPE trial) | 2020 |
+| >99th percentile URL | Abnormal cardiac troponin cutoff for myocardial injury or MI | — |
+| ≤20% / >20%–70% / >70% | Low, intermediate (highest testing yield), and high pretest probability | — |
+| <2 yr PCI / <5 yr CABG | Avoid routine repeat stress testing within these intervals | — |
+| 81 mg/day (>150 mg) | Aspirin maintenance dose; higher doses add no ischemic benefit | — |
+| 180 mg → 90 mg BID | Ticagrelor loading and twice-daily maintenance dose | — |
+| <60 kg | Caution with prasugrel due to excess bleeding risk | — |
+| 0.5 mg/kg IV; 1 mg/kg SC q12h | Enoxaparin dosing for PCI and NSTE-ACS respectively | — |
+| 0.75 mg/kg SC q12h | Enoxaparin STEMI ≥75 yr: no IV bolus, cap 75 mg ×2 | — |
+| CrCl <30 mL/min | Reduce enoxaparin to 1 mg/kg SC once daily | — |
+| 10 mg/day | Target ramipril dose for post-MI or CHD prevention | — |
+| 1 yr; LVEF 40%–49% | Beta-blocker duration post-MI; no gain if LVEF ≥50% | — |
+| <55 / <70 mg/dL | Secondary LDL-C goals; statin time to benefit ~2.5 yr | — |
+| LVEF <35%; FFR ≤0.80 | Favor CABG (or left main/multivessel diabetes); defer if ≥35% | — |
+| >6 h; ~8% | Most MI patients >65 arrive late; ≥80 in-hospital mortality | — |
+| 15% vs 2.1%–3% | Fibrinolysis ≥75 yr: mortality cut vs intracranial hemorrhage risk | — |
 
-**Beta-blockers, ACE inhibitors, and lipid-lowering therapy**
-- Beta-blockers: **25%** RRR in REACH composite within **1 year** post-MI; **REDUCE-AMI (2024)** no benefit at **LVEF ≥50%** (HR 0.96); **Rossello (2025)** benefit at **LVEF 40%–49%** without HF (**HR 0.75**); watch for **profound bradycardia** from conduction calcification (<a href="?chapter=74#p1140">p1140</a>–<a href="?chapter=74#p1141">1141</a>, <a href="?chapter=74#p1147">p1147</a>). *Asked 2020.*
-- ACE inhibitors: **HOPE** (ramipril 10 mg daily) cut 5-year CHD death by **26%** (greater benefit at **≥65 y**); monitor **creatinine and potassium**; ARB if cough (<a href="?chapter=74#p1143">p1143</a>). *Asked 2020.*
-- Statins: secondary prevention clearly works at **≥75 y** (continue tolerated high-intensity; PROVE IT-TIMI 22 greater benefit at `≥70`). Primary prevention: CTT `>75` RR **0.92 (0.73–1.16)**; TTB **2.5 years** per 100 treated (ages 50–75); **STAREE (2026)** atorvastatin 40 mg (`≥70`) cut MACE (**HR 0.70**) without extending disability-free survival (**HR 0.94**); **STOMP** myalgia **9.4% vs 4.6%**, preserved strength; **SAMSON** **90%** nocebo / **50%** restarted (<a href="?chapter=74#p1141">p1141</a>–<a href="?chapter=74#p1142">1142</a>).
-- **2026 ACC/AHA Dyslipidemia & 2025 ESC/EAS**: **PREVENT-ASCVD** (30–79 y) & **SCORE2-OP** (up to **age 89**); explicit LDL-C goals **`<55 mg/dL` (<1.4 mmol/L)** very high-risk ASCVD, **`<70 mg/dL` (<1.8 mmol/L)** other ASCVD/HeFH, **`<100 mg/dL` (<2.6 mmol/L)** severe primary hypercholesterolemia; universal lifetime **Lp(a)** (`>50 mg/dL` / `>105 nmol/L` modifier); **ezetimibe** (IMPROVE-IT `−24%` LDL, `2%` ARR, greatest benefit `≥75`), **PCSK9i** (`−50%–60%`), **bempedoic acid** (CLEAR Outcomes `−13%` MACE, HR 0.87, Class I ESC/EAS for statin intolerance) (<a href="?chapter=74#p1142">p1142</a>–<a href="?chapter=74#p1143">1143</a>).
-
-**Revascularization, STEMI/NSTEMI, frailty, and renal dosing**
-- NSTEMI: **TACTICS-TIMI 18** early invasive `≤48 h` cut 30-day death/MI by **44%** (`≥65`: 5.7% vs 9.8%) and **56%** (`>75`: 10.8% vs 21.6%); **SENIOR-RITA (2024, ≥75)** neutral primary CV death/MI (**25.6% vs 26.3%**, HR 0.94) but lower nonfatal MI (**11.7% vs 15.0%**, HR 0.75) (<a href="?chapter=74#p1144">p1144</a>).
-- Stable IHD: **ISCHEMIA** (LVEF `≥35%`) & **ISCHEMIA-EXTEND (2026, 11-y)** no mortality difference (**25.8% vs 26.9%**, aHR 0.97); angina-free at 1 y **50% vs 20%**. **FFR `≤0.80`** (book `<0.8`). **CABG** survival indications: **LVEF `<35%` + viable myocardium**, **left main**, **multivessel + diabetes**; stroke at ≥75 **3%–6%** CABG vs **<1%** PCI (<a href="?chapter=74#p1138">p1138</a>, <a href="?chapter=74#p1144">p1144</a>–<a href="?chapter=74#p1145">1145</a>).
-- STEMI & **2025 ACC/AHA ACS**: timely **primary PCI** preferred (`−40%` death/MI/stroke ≤3 h vs lytics); lytic ICH **0.7%–2.1%** (`>70`), nearing **3%** (`>85`), dementia **3×**; **Class 1** radial access, complete revascularization, IVUS/OCT in LM/complex PCI, early non-statin if LDL-C **`≥70 mg/dL`**; **ticagrelor monotherapy** after ≥1 mo post-PCI; **Class 2a Impella CP** in selected STEMI shock (<a href="?chapter=74#p1145">p1145</a>–<a href="?chapter=74#p1147">1147</a>).
-- Frailty & renal: frailty **2×** 1-y post-MI risk yet **PCI still improves survival**; **>37%** community ACS vs **~9%** trial enrollees; calculate **CrCl in ALL ACS patients ≥75 y**; CCP 1-y mortality **24%** (`Cr <1.5 mg/dL`) vs **66%** (`>2.5 mg/dL`); GRACE **`−10 mL/min` CrCl = `+10 years` age**; DES preferred over BMS (XIMA, SENIOR) (<a href="?chapter=74#p1146">p1146</a>–<a href="?chapter=74#p1147">1147</a>).
+<p class="section-sources">Sources: <a href="?chapter=74#p1133">Hazzard pp. 1133–1148</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-92fb4b43790e0815a2591e91,mcq-50a8d3094541c315ba9859cf,mcq-a4e3d6ba430e0534aff9d3e6,mcq-fa33b286f3d03d33e2242529,mcq-13e618f70748ac4d528540ae">Asked 5x · 2024, 2023, 2020</a></p>
 
 ## Israeli context
 
@@ -183,37 +330,99 @@ Timely reperfusion is the primary STEMI objective, yet older adults more often e
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-13e618f70748ac4d528540ae"><span>2020 Q55</span> Post-NSTEMI discharge therapy with LVEF 45%, pulse 58–59, and controlled blood pressure</a> <a class="study-source-link" href="?chapter=74#p1143" aria-label="8e teaching passage, p1143">p1143</a></p>
 
-<details class="study-self-check" data-check-key="74s:recall-1"><summary>What troponin pattern separates chronic myocardial injury, acute myocardial injury, and acute myocardial infarction?</summary>An elevated troponin <strong>above (&gt;) the 99th percentile URL</strong> that is <strong>stable</strong> indicates chronic myocardial injury (LVH, structural heart disease, CKD); a <strong>rise and/or fall without acute ischemia</strong> indicates acute myocardial injury (acute HF, myocarditis); and a <strong>rise and/or fall with acute ischemia</strong> indicates acute MI (Type 1 plaque thrombosis vs Type 2 oxygen supply–demand mismatch) (<a href="?chapter=74#p1136">p1136</a>).</details>
+<details class="study-self-check" data-check-key="74s:recall-1"><summary>What troponin pattern separates chronic myocardial injury, acute myocardial injury, and acute myocardial infarction?</summary>
 
-<details class="study-self-check" data-check-key="74s:recall-2"><summary>Which baseline ECG findings or history require stress imaging instead of exercise ECG alone, and when should repeat testing be avoided?</summary><strong>Resting ST depression, LBBB, LVH with strain, paced rhythm</strong>, or <strong>prior coronary revascularization (PCI/CABG)</strong> require stress imaging (nuclear perfusion or stress echocardiography); avoid routine repeat stress testing without symptom change within <strong>2 years of PCI</strong> or <strong>5 years of CABG</strong> (<a href="?chapter=74#p1138">p1138</a>–<a href="?chapter=74#p1139">1139</a>).</details>
+<strong>Stable &gt;99th-percentile URL: chronic; rise/fall: acute injury or ischemic MI</strong>, distinguished by acute ischemia (Type 1 thrombosis vs Type 2 mismatch). (<a href="?chapter=74#p1136">p1136</a>)
 
-<details class="study-self-check" data-check-key="74s:recall-3"><summary>How does the boxed warning for prasugrel differ from ticagrelor, and what did POPular AGE show in older NSTE-ACS patients?</summary>Prasugrel is <strong>contraindicated in prior stroke or TIA</strong>, <strong>generally not recommended at age ≥75</strong> (except high-risk diabetes or prior MI, 5 mg/day), and has added bleeding risk at <strong>body weight &lt;60 kg</strong>; ticagrelor has no age restriction. In <strong>POPular AGE (≥70 y NSTE-ACS)</strong>, clopidogrel caused less bleeding than ticagrelor/prasugrel (<strong>18% vs 24%</strong>) with noninferior net clinical benefit (<a href="?chapter=74#p1140">p1140</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="74s:recall-4"><summary>What are the 2026 ACC/AHA Dyslipidemia LDL-C goals and key older-adult updates from 2025–2026 guidelines and STAREE?</summary>2026 ACC/AHA replaces PCE with <strong>PREVENT-ASCVD</strong>, sets LDL-C goals of <strong>&lt;55 mg/dL (&lt;1.4 mmol/L)</strong> in very high-risk ASCVD, <strong>&lt;70 mg/dL (&lt;1.8 mmol/L)</strong> in other ASCVD/HeFH, and <strong>&lt;100 mg/dL (&lt;2.6 mmol/L)</strong> in severe primary hypercholesterolemia, recommends universal lifetime <strong>Lp(a)</strong>, and weighs moderate-intensity statins at age &gt;75 if life expectancy is <strong>≥2.5 years</strong> (optional CAC = 0). 2025 ESC/EAS adds <strong>SCORE2-OP (up to age 89)</strong> and <strong>Class I bempedoic acid</strong>. <strong>STAREE (2026)</strong> showed atorvastatin 40 mg cut MACE (<strong>HR 0.70</strong>) without prolonging disability-free survival (<a href="?chapter=74#p1141">p1141</a>–<a href="?chapter=74#p1143">1143</a>).</details>
+<details class="study-self-check" data-check-key="74s:recall-2"><summary>Which baseline ECG findings or history require stress imaging instead of exercise ECG alone, and when should repeat testing be avoided?</summary>
 
-<details class="study-self-check" data-check-key="74s:recall-5"><summary>What are the major Class 1 and Class 2a updates in the 2025 ACC/AHA ACS Guideline relevant to older adults?</summary><strong>Class 1</strong>: <strong>transradial access</strong>, <strong>complete revascularization</strong> in multivessel ACS, <strong>intracoronary imaging (IVUS/OCT)</strong> in left main or complex PCI, and <strong>early non-statin add-on</strong> if LDL-C ≥70 mg/dL; <strong>ticagrelor monotherapy</strong> after ≥1 month post-PCI cuts bleeding; <strong>Class 2a Impella CP</strong> in selected STEMI cardiogenic shock (<a href="?chapter=74#p1145">p1145</a>–<a href="?chapter=74#p1147">1147</a>).</details>
+<strong>Stress imaging for resting ST depression, LBBB, LVH-strain, paced rhythm, or prior PCI/CABG</strong>; avoid routine repeat &lt;2y post-PCI or &lt;5y post-CABG if stable. (<a href="?chapter=74#p1138">p1138</a>)
 
-<details class="study-self-check" data-check-key="74s:recall-6"><summary>Why must creatinine clearance be calculated in every ACS patient aged ≥75 years, and what did GRACE show about renal decline?</summary>Low lean muscle mass makes serum creatinine misleading; calculating <strong>CrCl</strong> guides renally cleared drugs such as <strong>enoxaparin</strong> (0.5 mg/kg IV at PCI; 1 mg/kg SC q12h in NSTE-ACS; 0.75 mg/kg SC q12h without an IV bolus, max 75 mg for first 2 doses, in STEMI ≥75 y; 1 mg/kg SC once daily if CrCl &lt;30 mL/min). In <strong>GRACE</strong>, every <strong>10 mL/min drop in CrCl</strong> had the same in-hospital mortality impact as a <strong>10-year increase in age</strong> (<a href="?chapter=74#p1140">p1140</a>, <a href="?chapter=74#p1147">p1147</a>).</details>
+</details>
+
+<details class="study-self-check" data-check-key="74s:recall-3"><summary>How does the boxed warning for prasugrel differ from ticagrelor, and what did POPular AGE show in older NSTE-ACS patients?</summary>
+
+<strong>Prasugrel contraindicated in stroke/TIA, discouraged ≥75y (5 mg/d DM/MI) or &lt;60 kg</strong>; ticagrelor unrestricted. POPular AGE (≥70y): clopidogrel cut bleeding (18% vs 24%), noninferior. (<a href="?chapter=74#p1140">p1140</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="74s:recall-4"><summary>What are the 2026 ACC/AHA Dyslipidemia LDL-C goals and key older-adult updates from 2025–2026 guidelines and STAREE?</summary>
+
+<strong>LDL-C &lt;55/&lt;70/&lt;100 mg/dL (very high-risk, ASCVD/HeFH, severe)</strong>; PREVENT-ASCVD, Lp(a), statin &gt;75y (≥2.5y); SCORE2-OP, bempedoic acid; STAREE (atorvastatin 40mg): MACE HR 0.70, no disability-free survival. (<a href="?chapter=74#p1141">p1141</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="74s:recall-5"><summary>What are the major Class 1 and Class 2a updates in the 2025 ACC/AHA ACS Guideline relevant to older adults?</summary>
+
+<strong>Class 1: transradial access, complete multivessel revascularization, IVUS/OCT, non-statin if LDL-C ≥70mg/dL</strong>, ticagrelor monotherapy ≥1mo (cuts bleeding); Class 2a: Impella CP in STEMI shock. (<a href="?chapter=74#p1145">p1145</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="74s:recall-6"><summary>Why must creatinine clearance be calculated in every ACS patient aged ≥75 years, and what did GRACE show about renal decline?</summary>
+
+<strong>Low muscle mass makes creatinine misleading; CrCl guides renal dosing</strong> (enoxaparin daily if &lt;30 mL/min). GRACE: every 10-mL/min drop equaled +10y age for mortality. (<a href="?chapter=74#p1140">p1140</a>)
+
+</details>
+
+
+
+<details class="study-self-check" data-check-key="74s:recall-7"><summary>What proportion of coronary heart disease deaths occur over age 65, and how does in-hospital MI mortality rise by age decade?</summary>
+
+<strong>Over 80% of CHD deaths occur after age 65</strong>; in-hospital MI mortality rises from &lt;1% (&lt;50y) to ~2.5% (60–69), ~4% (70–79), and ~8% (≥80y). (<a href="?chapter=74#p1133">p1133</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="74s:recall-8"><summary>Why do older adults delay seeking emergency care for myocardial infarction?</summary>
+
+<strong>Angina perception takes &gt;2× longer (&gt;70y) and dyspnea/atypical symptoms predominate</strong>, so over two-thirds aged &gt;65y miss the 6-hour emergency care window. (<a href="?chapter=74#p1136">p1136</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="74s:recall-9"><summary>What pretest probability band gives the highest yield for noninvasive stress testing, and what is the Bayesian trap at 80% pretest probability?</summary>
+
+<strong>Intermediate pretest probability (&gt;20%–70%) has highest yield</strong>; at 80% pretest (68% sensitivity, 77% specificity), a negative treadmill still leaves 63% post-test CAD probability. (<a href="?chapter=74#p1137">pp1137–1138</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="74s:recall-10"><summary>What aspirin dose is used for secondary prevention in older adults, and what did ASPREE show for primary prevention?</summary>
+
+<strong>81 mg daily</strong> (no added benefit &gt;150 mg/d; −25% CV events); ASPREE (&gt;70y, 5y) showed higher hemorrhage and cancer death, no disability-free survival gain. (<a href="?chapter=74#p1139">pp1139–1140</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="74s:recall-11"><summary>What enoxaparin dose adjustment applies to STEMI patients aged ≥75 years?</summary>
+
+<strong>Omit IV bolus; give 0.75 mg/kg SC q12h</strong> (max 75 mg first 2 doses), or 1 mg/kg SC daily if CrCl &lt;30 mL/min. (<a href="?chapter=74#p1140">p1140</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="74s:recall-12"><summary>What did HOPE show for ACE inhibitors in older CHD/high-risk patients, and what monitoring is required?</summary>
+
+<strong>Ramipril 10 mg daily cut 5-year CHD death by 26%</strong> (greater at ≥65y); monitor creatinine and potassium, using an ARB for cough intolerance. (<a href="?chapter=74#p1143">p1143</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="74s:recall-13"><summary>What did TACTICS-TIMI 18 versus SENIOR-RITA show for early invasive management in older NSTEMI patients?</summary>
+
+<strong>TACTICS-TIMI 18 (≤48h) cut 30-day death/MI by 44% (≥65y) and 56% (&gt;75y)</strong>; SENIOR-RITA (≥75y, 4.1y) was neutral (25.6% vs 26.3%) with fewer MIs/revascularizations. (<a href="?chapter=74#p1144">p1144</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="74s:recall-14"><summary>Which stable ischemic heart disease indications favor CABG, and what did ISCHEMIA show?</summary>
+
+<strong>CABG: left main CAD, LVEF &lt;35% (viable), or diabetic multivessel disease</strong>; ISCHEMIA (LVEF ≥35%) showed no mortality/CV benefit over medical therapy, but relieved angina. (<a href="?chapter=74#p1144">p1144</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="74s:recall-15"><summary>Why is timely primary PCI preferred over fibrinolysis in older STEMI patients?</summary>
+
+<strong>Primary PCI within 3 h cuts death/MI/stroke by 40%</strong> and avoids fibrinolytic ICH risk (0.7%–2.1% &gt;70y; ~3% &gt;85y; 3× higher with dementia). (<a href="?chapter=74#p1146">p1146</a>)
+
+</details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<details class="study-self-check" data-check-key="74s:recall-7"><summary>What proportion of coronary heart disease deaths occur over age 65, and how does in-hospital MI mortality rise by age decade?</summary><strong>More than 80%</strong> of CHD deaths occur over age 65; in-hospital MI mortality rises from <strong>&lt;1%</strong> (&lt;50 y) to ~<strong>2.5%</strong> (60–69), ~<strong>4%</strong> (70–79), and ~<strong>8%</strong> (≥80 y) (<a href="?chapter=74#p1133">p1133</a>).</details>
-
-<details class="study-self-check" data-check-key="74s:recall-8"><summary>Why do older adults delay seeking emergency care for myocardial infarction?</summary>Older adults take <strong>more than twice as long</strong> to perceive angina on stress testing (&gt;70 y) and present more often with dyspnea or atypical symptoms; <strong>over two-thirds</strong> over age 65 miss the 6-hour ED window (<a href="?chapter=74#p1136">p1136</a>).</details>
-
-<details class="study-self-check" data-check-key="74s:recall-9"><summary>What pretest probability band gives the highest yield for noninvasive stress testing, and what is the Bayesian trap at 80% pretest probability?</summary>Intermediate pretest probability (<strong>&gt;20%–70%</strong>) has the highest yield; at <strong>80%</strong> pretest probability (treadmill sensitivity 68%, specificity 77%), even a negative treadmill leaves a <strong>63%</strong> post-test probability of significant CAD (<a href="?chapter=74#p1137">pp1137–1138</a>).</details>
-
-<details class="study-self-check" data-check-key="74s:recall-10"><summary>What aspirin dose is used for secondary prevention in older adults, and what did ASPREE show for primary prevention?</summary><strong>81 mg daily</strong> (no added benefit &gt;150 mg/day; 25% CV event reduction in ATC); in primary prevention over 5 years in healthy older adults (&gt;70 y), <strong>ASPREE</strong> found no disability-free survival benefit, higher major hemorrhage, and higher mortality attributed to cancer-related death (<a href="?chapter=74#p1139">pp1139–1140</a>).</details>
-
-<details class="study-self-check" data-check-key="74s:recall-11"><summary>What enoxaparin dose adjustment applies to STEMI patients aged ≥75 years?</summary>Omit the initial IV bolus and reduce subcutaneous dosing to <strong>0.75 mg/kg SC every 12 hours</strong> (capped at <strong>75 mg</strong> for each of the first 2 doses), and reduce to <strong>1 mg/kg SC once daily</strong> if <strong>CrCl &lt;30 mL/min</strong> (<a href="?chapter=74#p1140">p1140</a>, <a href="?chapter=74#p1147">p1147</a>; Harrison 22e p. 2110).</details>
-
-<details class="study-self-check" data-check-key="74s:recall-12"><summary>What did HOPE show for ACE inhibitors in older CHD/high-risk patients, and what monitoring is required?</summary>In <strong>HOPE</strong> (CHD or high CHD risk, e.g., diabetes + ≥1 risk factor), ramipril 10 mg daily reduced 5-year CHD death by <strong>26%</strong> with greater treatment effects at age ≥65; monitor <strong>serum creatinine and electrolytes (potassium)</strong>, and consider an ARB for ACE-inhibitor intolerance (most commonly cough) (<a href="?chapter=74#p1143">p1143</a>).</details>
-
-<details class="study-self-check" data-check-key="74s:recall-13"><summary>What did TACTICS-TIMI 18 versus SENIOR-RITA show for early invasive management in older NSTEMI patients?</summary><strong>TACTICS-TIMI 18</strong> (UA/NSTEMI, ≤48 h invasive) cut 30-day death/nonfatal MI by <strong>44%</strong> (≥65 y) and <strong>56%</strong> (&gt;75 y) (<a href="?chapter=74#p1144">p1144</a>); in <strong>SENIOR-RITA</strong> (Current practice, not the book; 2024, NSTEMI ≥75 y over 4.1 y), routine invasive care was neutral for CV death/nonfatal MI (25.6% vs 26.3%) with fewer nonfatal MIs and revascularizations.</details>
-
-<details class="study-self-check" data-check-key="74s:recall-14"><summary>Which stable ischemic heart disease indications favor CABG, and what did ISCHEMIA show?</summary>CABG is favored for <strong>left main CAD (or equivalent)</strong>, <strong>reduced LVEF (&lt;35% with viable myocardium)</strong>, and <strong>multivessel disease with diabetes</strong> (<a href="?chapter=74#p1144">p1144</a>); <strong>ISCHEMIA</strong> found no overall mortality or composite CV benefit over optimal medical therapy in stable IHD with LVEF ≥35% (excluding left main CAD) despite moderate-to-severe ischemia, but improved angina relief (<a href="?chapter=74#p1138">p1138</a>, <a href="?chapter=74#p1145">p1145</a>).</details>
-
-<details class="study-self-check" data-check-key="74s:recall-15"><summary>Why is timely primary PCI preferred over fibrinolysis in older STEMI patients?</summary>In a randomized study, primary PCI cut death/MI/stroke by <strong>40%</strong> versus thrombolysis when given <strong>within 3 hours</strong> and avoids fibrinolytic intracranial hemorrhage risk (<strong>0.7%–2.1%</strong> at &gt;70 y, nearing <strong>3%</strong> at &gt;85 y; <strong>3×</strong> with dementia in one trial), though timely fibrinolysis may still improve outcomes when primary PCI is unavailable (<a href="?chapter=74#p1146">p1146</a>).</details>
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
@@ -221,24 +430,16 @@ Timely reperfusion is the primary STEMI objective, yet older adults more often e
 <h3 id="hams-ch42">Ham's chapter 42: Coronary Artery Disease and Atrial Fibrillation</h3>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Risk factors in older adults</strong></p>
 <ul>
-<li>Stopping smoking is linked to a <strong>36%</strong> relative fall in death, with benefit in the first few years. The ASCVD risk estimator is not validated from age <strong>80</strong>, and most risk calculators were derived with few older adults. <span class="hams-cite">(Ham's p. 437)</span></li>
-<li>Statin benefit is similar or greater in older adults, yet they are undertreated; weigh muscle weakness, falls-related injury, joint pain and sleep problems, time to benefit, and a possible cognitive and all-cause mortality signal in primary prevention above <strong>75</strong>. <span class="hams-cite">(Ham's p. 437)</span></li>
-<li>In diabetes with coronary disease, SGLT2 inhibitors and GLP-1 receptor agonists reduce cardiac events; metformin first if there is no decompensated heart failure and eGFR is <strong>45</strong> or more. SGLT2 inhibitors can cause euglycemic ketoacidosis when continued while eating poorly (acute illness, procedures, after surgery), with subtle anorexia, nausea or dyspnoea. <span class="hams-cite">(Ham's p. 438)</span></li>
-<li>One in five older adults having PCI had depressive symptoms, and moderate or severe symptoms nearly doubled mortality (HR <strong>1.90</strong>); screen with the PHQ. Weight-loss therapy aims first at <strong>5%–10%</strong> of baseline weight; walk or similar <strong>30 to 60</strong> minutes on at least <strong>5 days</strong> a week; yearly influenza vaccine. <span class="hams-cite">(Ham's p. 439)</span></li>
+<li>In diabetes with coronary disease, SGLT2 inhibitors and GLP-1 receptor agonists cut cardiac events (metformin first if estimated glomerular filtration rate ≥45 and no decompensated heart failure); hold SGLT2 inhibitors during poor oral intake or surgery to prevent euglycemic ketoacidosis. <span class="hams-cite">(Ham's p. 438)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Stable ischaemic heart disease</strong></p>
 <ul>
-<li>Fatigue, dizziness or nausea should not be called "atypical": they often accompany classic symptoms and are commoner in women and older adults. Stress imaging has sensitivity and specificity of about <strong>75%–85%</strong>. <span class="hams-cite">(Ham's p. 440)</span></li>
-<li>Differs from Hazzard p. 1137: Ham's grades pretest probability of obstructive disease as very low under <strong>5%</strong>, low up to <strong>10%</strong>, medium up to <strong>80%</strong> and high beyond; Hazzard calls <strong>20%</strong> or less low and <strong>20% to 70%</strong> intermediate, the band where stress testing helps most. A normal stress test predicts about <strong>1%–2%</strong> events over the next year, more with diabetes or multimorbidity. Dobutamine can provoke rapid AF; use adenosine or dipyridamole cautiously with reactive airways or AV block. Nuclear perfusion suits left bundle branch block or existing wall-motion abnormality better than echo. <span class="hams-cite">(Ham's p. 441)</span></li>
-<li>Antianginal order: beta-blocker, then a calcium channel blocker (avoid short-acting dihydropyridines, which cause reflex tachycardia), then long-acting nitrates; ranolazine (late sodium current blocker) barely changes heart rate or pressure but interacts through CYP3A4 with calcium channel blockers and simvastatin. Clopidogrel <strong>75 mg</strong> replaces aspirin <strong>81 mg</strong> if aspirin cannot be taken. <span class="hams-cite">(Ham's p. 440)</span></li>
-<li>In ISCHEMIA, initial revascularisation for moderate or severe ischemia did not reduce ischemic events or death compared with medical therapy; revascularise for angina that limits quality of life despite medical therapy (CABG for complex disease, low ejection fraction or diabetes; PCI for simpler disease if dual antiplatelet therapy is tolerable). <span class="hams-cite">(Ham's p. 441)</span></li>
+<li>Differs from Hazzard: Ham's grades pretest probability as very low under <strong>5%</strong>, low up to <strong>10%</strong>, medium up to <strong>80%</strong>, and high beyond. Nuclear perfusion suits left bundle branch block better than echocardiography; a normal stress test predicts <strong>1%–2%</strong> annual events. <span class="hams-cite">(Ham's p. 441)</span></li>
+<li>Antianginal sequence: beta-blocker, then calcium channel blocker (avoid short-acting dihydropyridines), then long-acting nitrates; ranolazine spares heart rate and blood pressure but interacts via CYP3A4 with calcium channel blockers and simvastatin. <span class="hams-cite">(Ham's p. 440)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Acute coronary syndromes</strong></p>
 <ul>
-<li>High-sensitivity troponin is measured at presentation and at <strong>2 hours</strong>, and at <strong>6 hours</strong> if still uncertain. Initial NSTEMI care: aspirin, heparin, clopidogrel or ticagrelor, stop NSAIDs, nitrates, an oral beta-blocker unless contraindicated, an early statin, and oxygen only for hypoxia. <span class="hams-cite">(Ham's p. 442)</span></li>
-<li>Differs from Hazzard p. 1144: Ham's reports the TACTICS-TIMI 18 result in patients <strong>65</strong> or older as death or MI at <strong>6 months</strong> (<strong>8.8%</strong> invasive against <strong>13.6%</strong> conservative, nearly <strong>40%</strong> relative reduction) and <strong>56%</strong> at <strong>75</strong> or older; Hazzard gives the 30-day result, a 44% reduction from 65 and 56% above 75. <span class="hams-cite">(Ham's p. 442)</span></li>
-<li>In APEX-AMI, age was the strongest predictor of <strong>90-day</strong> death after primary PCI for STEMI (HR <strong>2.07</strong> per <strong>10 years</strong>); STEMI is still up to a third of MI admissions. Primary PCI is preferred over fibrinolysis when quick, particularly given older adults' bleeding risk, but any reperfusion matters more than the type. <span class="hams-cite">(Ham's p. 443)</span></li>
-<li>Glycoprotein IIb/IIIa inhibitors are often overdosed in older adults, causing bleeding. Prasugrel is not advised at <strong>75</strong> or older, after stroke or TIA, below <strong>60 kg</strong>, or before angiography; shorter dual antiplatelet therapy suits high bleeding risk. <span class="hams-cite">(Ham's p. 443)</span></li>
-<li>Radial rather than femoral access is the default in ACS (less bleeding, fewer transfusions, earlier walking). Clopidogrel and aspirin continue for at least <strong>1 year</strong> after PCI for ACS; if the patient also needs an oral anticoagulant, the antiplatelet stops after <strong>1 year</strong> and the anticoagulant continues alone. <span class="hams-cite">(Ham's p. 446)</span></li>
+<li>Measure high-sensitivity troponin at presentation, <strong>2 hours</strong>, and <strong>6 hours</strong> if uncertain; stop nonsteroidal anti-inflammatory drugs and give oxygen only for hypoxia. <span class="hams-cite">(Ham's p. 442)</span></li>
+<li>Differs from Hazzard: Ham's cites TACTICS-TIMI 18 at <strong>6 months</strong> in age ≥65 (<strong>8.8% vs 13.6%</strong> death or myocardial infarction, ~40% relative reduction), whereas Hazzard cites the 30-day 44% reduction. <span class="hams-cite">(Ham's p. 442)</span></li>
 </ul>
 </div>

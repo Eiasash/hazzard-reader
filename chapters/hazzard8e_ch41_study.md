@@ -8,179 +8,250 @@ Older adults with multiple chronic conditions (MCC) face greater risks of death,
 
 ### Multiple chronic conditions, multimorbidity, and comorbidity
 
-Terminology in this field lacks universal consensus, with **multiple chronic conditions** and **multimorbidity** used most frequently; this chapter adopts multiple chronic conditions. Although **comorbidity** is often used interchangeably, it specifically refers to the presence of a second condition **in reference to an index condition**—for example, a clinician treating hypertension who considers comorbid chronic renal disease when selecting therapy. In older adults with several concurrent illnesses, treating each disease sequentially as the "index" condition is disjointed and disease-centric, because from the patient's perspective there is often no single central or focal disease: breathlessness may dominate one week while painful arthritis determines whether the patient can reach the bathroom the next.
+Terminology in this field lacks universal consensus. **Multiple chronic conditions (MCC)** and multimorbidity are used most often, and this chapter uses MCC. Comorbidity differs because it describes a second condition relative to one index condition. For example, a clinician treating hypertension considers comorbid chronic kidney disease when choosing therapy.
 
-A **chronic condition** is generally defined as a condition that **lasts at least 1 year** and **requires ongoing medical attention and/or limits activities of daily living (ADLs)**. Because not every pair of chronic diagnoses carries the same clinical weight, this chapter defines **multiple chronic conditions** as **two or more concurrent chronic conditions** that collectively have an **adverse effect on health status, function, or quality of life** and that **require complex health care management, decision-making, or coordination**.
+Treating each illness sequentially as an index condition becomes disjointed and disease-centric. From the patient's perspective, no single disease stays central over time. Breathlessness may dominate one week. Painful arthritis may decide whether the patient reaches the bathroom the next week.
+
+A **chronic condition** lasts at least 1 year. It requires ongoing medical care or limits activities of daily living (ADLs). MCC means two or more concurrent chronic conditions that impair health status, function, or quality of life. Managing MCC also requires complex coordination and decision-making, because not every diagnosis pair carries equal clinical weight.
 
 ### Why counting conditions alone falls short
 
-Simply counting chronic conditions misses how specific illnesses interact with one another, with treatments, and with daily function. Managing two disparate conditions such as **osteoarthritis and hypothyroidism** differs fundamentally from managing two tightly coupled conditions such as **congestive heart failure and chronic kidney disease (CKD)**, where the treatment of one directly alters the course and safety of the other. Consequently, deciding which diagnoses "count" in a multimorbidity definition remains an area of ongoing disagreement, and an incidental chart diagnosis does not necessarily define today's clinical priorities.
+Simply counting conditions misses how illnesses interact with each other, treatments, and daily function. Managing disparate illnesses like osteoarthritis and hypothyroidism differs from managing tightly coupled diseases. For example, **congestive heart failure and chronic kidney disease (CKD)** directly affect each other's course and safety. Which diagnoses count remains debated, and incidental chart diagnoses do not define today's clinical priorities.
 
-<a href="?chapter=41#p605">p605–606</a>
+<p class="section-sources">Sources: <a href="?chapter=41#p605">Hazzard p. 605–606</a></p>
 
 ## Epidemiology and social determinants
 
 ### Global prevalence, denominators, and disease clustering
 
-Worldwide, **1 in 3 adults** has more than one chronic condition (p605). Beyond global averages, prevalence estimates vary dramatically depending on which conditions are eligible to be counted—a short list of common physical diseases, dozens of physical conditions, or any physical or mental condition lasting more than 1 year that requires ongoing care or limits ADLs—as well as population age, care setting, time period, and ascertainment method. Always verify that two statistics share the same denominator and disease list before comparing them.
+Worldwide, **1 in 3 adults** has more than one chronic condition. Always verify that two statistics share the same denominator and eligible condition list before comparing them. Prevalence estimates vary widely based on five methodological factors:
 
-Specific chronic diseases rarely occur in isolation: **CKD** is especially likely to co-occur with other chronic illnesses—most often **diabetes or congestive heart failure**—and conditions such as **heart failure** and **chronic obstructive pulmonary disease (COPD)** likewise frequently cluster with additional chronic diagnoses (p606–607).
+- Eligible physical or mental illnesses
+- Population age
+- Care setting
+- Time period
+- Ascertainment method
+
+Specific chronic diseases rarely occur in isolation. **Chronic kidney disease (CKD)** frequently co-occurs with other illnesses, most often diabetes or congestive heart failure. Heart failure and chronic obstructive pulmonary disease (COPD) also commonly cluster with additional chronic diagnoses.
 
 ### Mental health co-occurrence and the socioeconomic gradient
 
-Including mental health disorders changes both prevalence estimates and care planning because physical multimorbidity correlates positively with depression. Among adults aged **50 to 74**, depression was found in **14%** of those with **1** physical chronic condition, **21%** with **2**, **30%** with **3**, and **37%** with **4** chronic conditions (p607). Cross-sectional gradients do not prove the direction of causation in a given patient: depression can impair motivation and self-management, while pain and lost independence can worsen mood, so a care plan that addresses physical diseases while ignoring mood or social support often breaks down in practice.
+Including mental health disorders alters prevalence estimates and care planning because physical multimorbidity tracks with depression. Cross-sectional gradients do not prove causation. Depression can impair self-management, while chronic pain and lost independence can worsen mood. Among adults aged **50 to 74**, depression prevalence rises steadily with physical condition count:
 
-In high-income countries, **socioeconomic status (SES)** strongly affects the age at which multimorbidity begins. In a **2012 Scottish study** (<a href="?chapter=41#book-figure-41-3">Figure 41-3</a>), populations living in the **poorest areas** experienced a **10- to 15-year earlier onset** of multimorbidity on average than peers in the **most affluent neighborhoods**. This area-level disparity **begins in the second decade of life** and **disappears in the eighth decade—perhaps due to survival bias**—while **all socioeconomic groups show a steep increase starting at age 50** (for example, ages 50 to 54 had 18.3% prevalence in the most affluent decile vs 36.8% in the most deprived decile, converging near 80.6% to 82.9% by age 85 and older) (p607–608). Low SES in that study was particularly linked to **mental health disorders co-occurring with MCC**. **Globally**, however, SES correlates only weakly with MCC prevalence, potentially because behavioral risk factors (smoking, physical inactivity, alcohol consumption, unhealthy diet) cluster in **lower SES in high-income countries** but in **higher SES in low- and middle-income countries**.
+- 1 physical condition: 14%
+- 2 physical conditions: 21%
+- 3 physical conditions: 30%
+- 4 physical conditions: 37%
 
-<a href="?chapter=41#p605">p605–608</a>
+In high-income countries, **socioeconomic status (SES)** strongly affects the age at which multimorbidity begins. In a 2012 Scottish study (<a href="?chapter=41#book-figure-41-3">Figure 41-3</a>), people in the poorest areas developed MCC earlier. Their onset occurred 10 to 15 years earlier on average than peers in the most affluent neighborhoods. Low SES in that study was particularly linked to mental health disorders co-occurring with MCC.
+
+This area-level disparity begins in the second decade of life and disappears in the eighth decade. Survival bias may explain why this gap narrows in very old age. All groups show a **steep rise at age 50**, reaching 80.6% to 82.9% by age 85 and older. At ages 50 to 54, prevalence is 18.3% in the most affluent decile versus 36.8% in the most deprived.
+
+### Global socioeconomic patterns
+
+Globally, SES correlates only weakly with MCC prevalence. Risk behaviors cluster in lower SES in high-income nations, but in higher SES in low- and middle-income nations. Four key behaviors drive this contrasting pattern:
+
+- Smoking
+- Inactivity
+- Alcohol use
+- Unhealthy diet
+
+<p class="section-sources">Sources: <a href="?chapter=41#p605">Hazzard p. 605–608</a></p>
 
 ## Impact on utilization, care quality, and function
 
 ### Health care utilization and hospitalization risk
 
-Patients with MCC require substantially more health care resources across the continuum of care: as the number of concurrent chronic conditions rises, medication spending, primary care and specialty outpatient visits, hospital admission risk, and total nights spent in the hospital all escalate markedly (p607–608; see Israeli context below for national Israeli hospital, emergency department, and cost-barrier figures).
+Patients with MCC require substantially more care across the entire health system. As chronic conditions accumulate, four major **utilization and cost measures** rise markedly:
+
+- Medication spending
+- Outpatient visits
+- Hospital admission risk
+- Total hospital nights
+
+Financial barriers also limit access to needed care. In 2022–2024, among Israelis aged 65 or older needing care, 8.0% forwent non-dental care due to cost. In that same group, 5.7% forwent needed medications because of cost.
 
 ### Quality of care, functional disability, and quality of life
 
-Despite heavy utilization, older adults with MCC tend to experience **lower quality of care**, more **adverse drug effects** (including **drug–drug interactions**), and greater difficulty participating in their own care because of disease and regimen complexity. Specific disease combinations can shift treatment likelihood in opposite directions: adults with **both psychoses and arthritis** are **less likely** to receive arthritis treatment than those with arthritis alone, whereas older adults with a concurrent somatic chronic condition such as **diabetes** are **more likely** to be treated for **psychiatric disorders** (p608).
+Despite heavy utilization, older adults with MCC often receive **lower quality of care**. They also experience more adverse drug events, including drug-drug interactions, and struggle with complex regimens. Adults with both psychoses and arthritis receive less arthritis treatment than those with arthritis alone. Conversely, older adults with somatic diseases such as diabetes are more likely to receive psychiatric treatment.
 
-Need for assistance with basic **ADLs** and **instrumental activities of daily living (IADLs)**, as well as physical, social, work/home, and cognitive limitations, escalates steadily as the number of chronic conditions grows—and **older adults experience more limitations in daily activity and cognitive ability than younger adults with the exact same number of chronic conditions** (p608–609). Because a diagnosis count cannot replace functional assessment, ask directly about basic ADLs, complex IADLs, social participation, and decision-making capacity.
+Functional limitations rise steadily as chronic conditions accumulate. Older adults experience more daily activity and cognitive limitations than younger adults with the exact same condition count. Clinicians should ask directly about **basic ADLs, instrumental ADLs (IADLs)**, and broader daily function:
 
-Not all chronic conditions impair quality of life and disability equally. In a **2014 Spanish cross-sectional study** of adults **older than 50 years** across 10 common conditions using the **World Health Organization Quality of Life (WHOQoL)** instrument and **World Health Organization Disability Assessment Schedule (WHODAS)**, **depression, anxiety, and stroke** had the **greatest impact** on quality of life and disability scores, whereas **hypertension** had the **least impact** on both (p608). **Women** tended to report worse quality-of-life and disability scores than **men** for the same number of conditions—for example, for **2 chronic conditions**, average disability score was **9.9 in women vs 7.3 in men**. Condition-specific sex patterns also emerged: **women** reported worse disability outcomes for **anxiety and angina**, whereas **men** reported worse disability outcomes for **edentulism and asthma**. Finally, not every pair of concurrent conditions reduces quality of life beyond a single illness: **COPD and asthma** have overlapping symptoms and have **not been shown to worsen quality of life** when both are present compared with having only one (p608–609).
+- Basic ADLs and complex IADLs
+- Physical, social, and work limitations
+- Cognitive function and decision-making capacity
 
-<a href="?chapter=41#p607">p607–609</a>
+Not all chronic conditions impair quality of life and disability equally. A 2014 Spanish study of adults over age 50 evaluated 10 common conditions. It used the **World Health Organization Quality of Life (WHOQoL)** and Disability Assessment Schedule (WHODAS) tools. Overlapping COPD and asthma have not been shown to worsen quality of life beyond having one.
+
+| Measure in adults >50 years | Key finding |
+| --- | --- |
+| Greatest impact on quality of life and disability | Depression, anxiety, and stroke |
+| Least impact on quality of life and disability | Hypertension |
+| Disability score for 2 conditions (by sex) | 9.9 in women versus 7.3 in men |
+| Worse disability in women | Anxiety and angina |
+| Worse disability in men | Edentulism and asthma |
+
+<p class="section-sources">Sources: <a href="?chapter=41#p607">Hazzard p. 607–609</a>; <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter3_2025-1.pdf">Brookdale 2025, table 3.24</a></p>
 
 ## Clinical challenges and potential solutions
 
 ### Single-disease clinical practice guidelines
 
-Single-disease clinical practice guidelines frequently foster disease-focused rather than patient-centered care, address MCC only minimally, and omit patient-centered topics such as incorporating patient preferences; applying them to an older adult with MCC therefore requires active clinician interpretation.
+Single-disease guidelines promote disease-focused rather than patient-centered care. They address MCC minimally and often omit how to incorporate patient preferences. Clinicians must actively interpret recommendations before combining them for an older adult with MCC.
 
-In a landmark illustration (<a href="?chapter=41#book-table-41-1">Table 41-1</a>, adapted from Boyd et al., 2005), implementing single-disease guidelines for a hypothetical older woman with **5 common chronic conditions** (**COPD, hypertension, diabetes, osteoarthritis, and osteoporosis**—the prose on p610 misprints "hypertension" twice, while Table 41-1 reflects osteoporosis care) generated **12 different medicines in 19 doses per day**, alongside extensive nonpharmacologic, monitoring, and referral demands (p610):
+A landmark illustration (<a href="?chapter=41#book-table-41-1">Table 41-1</a>) applied guidelines to one woman with five chronic conditions. This generated **12 different medicines in 19 doses per day**, plus extensive diet, monitoring, exercise, and referral demands. Her five modeled diagnoses were:
 
-- **Early morning (7 AM):** ipratropium metered-dose inhaler (MDI) and weekly alendronate **70 mg**, plus checking feet, sitting upright **30 minutes**, and checking blood sugar.
-- **8 AM (8 oral drugs simultaneously):** hydrochlorothiazide **12.5 mg**, lisinopril **40 mg**, glyburide **10 mg**, aspirin **81 mg**, metformin **850 mg**, naproxen **250 mg**, omeprazole **20 mg**, and calcium plus vitamin D **500 mg**, alongside dietary rules (**2.4 g** sodium, **90 mmol** potassium [printed as "90 mm K"], adequate magnesium, low cholesterol and saturated fat, diabetes medical nutrition therapy, and the Dietary Approaches to Stop Hypertension [DASH] diet).
-- **Midday, evening, and night:** ipratropium MDI again at **12 PM, 7 PM, and 11 PM**; calcium plus vitamin D **500 mg** repeated at **12 PM and 7 PM**; metformin **850 mg**, naproxen **250 mg**, and lovastatin **40 mg** at **7 PM**; and continuing the combined diet at lunch and dinner.
-- **All-day and conflicting tasks:** joint protection, energy conservation, muscle-strengthening, aerobic, and range-of-motion (ROM) exercises, avoiding COPD environmental triggers, appropriate footwear, as-needed albuterol MDI (printed as "PM"), limiting alcohol, maintaining normal body weight, and directly **conflicting exercise advice**—**non-weight-bearing exercise if severe foot disease vs weight-bearing exercise for osteoporosis**.
-- **Periodic visits, labs, and referrals:** pneumonia and yearly influenza vaccines; blood glucose review, foot exam, and blood pressure (BP) at every visit; quarterly hemoglobin A1c (HbA1c); biannual liver function tests (LFTs); yearly creatinine, electrolytes, microalbuminuria, cholesterol, and eye exam; dual-energy x-ray absorptiometry (DEXA) every **2 years**; referrals for pulmonary rehabilitation, physical therapy, and medical nutrition therapy; and multi-condition patient education (p610).
+- COPD
+- Hypertension
+- Diabetes
+- Osteoarthritis
+- Osteoporosis
 
-Crucially, <a href="?chapter=41#book-table-41-1">Table 41-1</a> is a **historical 2005 illustration of cumulative guideline workload, not a modern prescribing template**: several of its drugs—including long-acting sulfonylureas such as glyburide, primary-prevention aspirin, and chronic systemic nonsteroidal anti-inflammatory drugs (NSAIDs) such as naproxen—are now flagged for avoidance or heightened caution under the updated geriatric prescribing criteria detailed next.
+| Schedule or interval | Medications | Diet, monitoring, and other tasks |
+| --- | --- | --- |
+| 7 AM | Ipratropium metered-dose inhaler (MDI); weekly alendronate 70 mg | Check feet, sit upright 30 minutes, check blood sugar |
+| 8 AM (8 oral drugs) | Hydrochlorothiazide 12.5 mg, lisinopril 40 mg, glyburide 10 mg, aspirin 81 mg, metformin 850 mg, naproxen 250 mg, omeprazole 20 mg, calcium + vitamin D 500 mg | 2.4 g sodium, 90 mmol potassium, adequate magnesium, low cholesterol/saturated fat, diabetes medical nutrition therapy, Dietary Approaches to Stop Hypertension (DASH) diet |
+| 12 PM | Ipratropium MDI; calcium + vitamin D 500 mg | Continue combined diet at lunch |
+| 7 PM | Ipratropium MDI; calcium + vitamin D 500 mg; metformin 850 mg; naproxen 250 mg; lovastatin 40 mg | Continue combined diet at dinner |
+| 11 PM and as needed | Ipratropium MDI at 11 PM; as-needed albuterol MDI | Avoid COPD triggers; proper footwear; limit alcohol; maintain normal weight |
+| All-day exercise | None | Joint protection, energy conservation, strengthening, aerobic, and range-of-motion (ROM) exercises; conflicting advice (non-weight-bearing for severe foot disease versus weight-bearing for osteoporosis) |
+| Periodic care | Pneumonia and yearly influenza vaccines | Visit: glucose review, foot exam, blood pressure (BP). Quarterly: hemoglobin A1c (HbA1c). Biannual: liver function tests (LFTs). Yearly: creatinine, electrolytes, microalbuminuria, cholesterol, eye exam. Every 2 years: dual-energy x-ray absorptiometry (DEXA). Referrals: pulmonary rehab, physical therapy, nutrition, multi-condition education |
+
+> Current practice (not the book): Table 41-1 is a 2005 illustration. The 2023 American Geriatrics Society (AGS) Beers Criteria avoid sulfonylureas like glyburide. They also avoid primary-prevention aspirin and chronic systemic nonsteroidal anti-inflammatory drugs (NSAIDs).
 
 ### Polypharmacy, potentially inappropriate medications, and deprescribing
 
-MCC is a strong risk factor for polypharmacy: **approximately 50%** of people aged **65 years or older** take **more than 5 regular medications**, and **up to 91%** of **long-term care** residents take **5 or more regular medications** (p610). **Taking more than 4 medications is associated with a higher risk of injurious falls, and fall risk increases further with each additional medication regardless of drug type.** Although polypharmacy can sometimes be appropriate (**"evidence-based polypharmacy"**), even drugs individually recommended by disease guidelines may be ineffective or unsafe when combined in an older adult with MCC.
+MCC drives polypharmacy: **about 50%** of adults aged 65 or older take over five regular medications. In long-term care, up to 91% of residents take five or more regular medications. Exceeding four drugs raises injurious fall risk, increasing further with each added drug regardless of class. Even individually recommended drugs can become unsafe or ineffective when combined.
 
-Many patients with polypharmacy take **potentially inappropriate medications (PIMs)**—drugs whose risks may outweigh their benefits (such as high-risk or unnecessary medicines). **20% to 79%** of older adults take **at least one PIM**, placing them at increased risk of **adverse drug events and mortality** (p610). Two complementary families of assessment tools guide systematic medication review:
+Many patients with polypharmacy take **potentially inappropriate medications (PIMs)**. These are drugs whose risks may outweigh their benefits. Between 20% and 79% of older adults take at least one PIM, raising adverse drug events and mortality. Two complementary tool families guide systematic medication review:
 
-- **Explicit criteria (faster, standardized lists):** The **American Geriatrics Society (AGS) Beers Criteria** are regularly updated by an expert panel and list medications whose risk of adverse effects may exceed benefit (p610–611). In current practice ([AGS Beers Criteria, 2023](https://pubmed.ncbi.nlm.nih.gov/37139824/)), recommendations for adults aged 65 and older outside hospice and end-of-life care span five categories (PIMs to avoid, drug–disease or syndrome interactions, drugs to use with caution, drug–drug interactions, and renal-function adjustments): key updates advise **avoiding all sulfonylureas** as first- or second-line therapy (especially long-acting agents such as glyburide), **avoiding aspirin initiation for primary cardiovascular prevention** (and considering deprescribing in existing primary-prevention users), avoiding **rivaroxaban** and initial **warfarin** for nonvalvular atrial fibrillation or venous thromboembolism when safer direct-acting oral anticoagulants (DOACs) such as apixaban are feasible, and using **sodium-glucose co-transporter-2 (SGLT2) inhibitors** with caution while monitoring early for urogenital infection and euglycemic ketoacidosis; the companion [AGS Beers Alternatives (2025)](https://pubmed.ncbi.nlm.nih.gov/40697073/) panel outlines nonpharmacologic-first and safer pharmacologic options across 21 common conditions while emphasizing that Beers drugs are *potentially*—not definitely—inappropriate for every patient. Similarly, the **Screening Tool of Older People's Prescriptions (STOPP)** and **Screening Tool to Alert to the Right Treatment (START)** provide clear standards guiding clinicians both on stopping potentially risky medications and on starting alternative or indicated treatments that were omitted (p610–611). In current practice ([STOPP/START v3, 2023](https://pubmed.ncbi.nlm.nih.gov/37256475/)), version 3 expanded from 114 to **190 physiological-systems-based criteria** (**133 STOPP** PIMs and **57 START** potential prescribing omissions [PPOs]); experience from the OPERAM trial showed that over half of automated clinical decision support software (CDSS) alerts were not clinically relevant to the individual patient, reinforcing that explicit lists and software flags still require trained clinical judgment.
-- **Implicit criteria (judgment-based, individualized):** The **Medication Appropriateness Index (MAI)** asks **10 questions** about each medication and relies on physician judgment—allowing a more patient-centered assessment, but requiring **much more time** than explicit tools (p611).
+- **Explicit criteria (standardized lists):** The AGS Beers Criteria list drugs whose adverse risks may exceed benefits. The Screening Tool of Older People's Prescriptions (STOPP) flags risky medications. The Screening Tool to Alert to the Right Treatment (START) flags omitted indicated therapies.
+- **Implicit criteria (judgment-based):** The Medication Appropriateness Index (MAI) asks 10 questions per medication using physician judgment. It enables individualized review but takes much more time than explicit tools.
 
-**Deprescribing** is the process of **stopping or decreasing medications** (p611). Guidance on safely stopping inappropriate medications lags behind guidance on starting drugs, yet **patients are more likely to consider deprescribing when their physician recommends it**. Begin by reviewing every medication actually taken—including over-the-counter products, intermittent use, and prescriptions from other clinicians—and check for eight reasons to consider deprescribing listed in the chapter:
+> Current practice (not the book): 2023 Beers Criteria (2025 Alternatives cover 21 conditions) avoid sulfonylureas, primary-prevention aspirin, and chronic NSAIDs. Prefer apixaban over rivaroxaban or initial warfarin. Use caution with sodium-glucose co-transporter-2 (SGLT2) inhibitors.
 
-1. **Lack of a valid indication** in the patient's medical history (an old chart diagnosis does not prove an ongoing need).
-2. **Duplicative therapy** (for example, taking both a **proton pump inhibitor [PPI]** and a **histamine-2 [H2]-blocker** prompts an indication review).
-3. **Dose adjustment for hepatic or renal impairment**.
-4. **Drug–drug, drug–food, or drug–disease interactions**.
-5. **Lack of time to benefit** relative to health trajectory.
-6. **Low magnitude of effect**.
-7. **Adverse drug events**.
-8. **Medication cost**.
+> Current practice (not the book): STOPP/START version 3 (2023) expanded to 190 criteria (133 STOPP, 57 START). Trials confirm automated alerts still require clinician judgment for individual relevance.
 
-Incorporate **patient and family preferences and therapy goals** when selecting deprescribing candidates; once a drug is selected, establish a **concrete plan to taper or stop** it and **monitor for consequences** (rebound symptoms, withdrawal, or clinical changes), and communicate the reasoning across clinicians so another service does not inadvertently restart it. Evidence-based algorithms (such as for PPIs and antihyperglycemics) and shared decision-making aids are available through the **Canadian Deprescribing Network** (`www.deprescribing.org`) (p611). In current practice ([Scott et al., 2015](https://pubmed.ncbi.nlm.nih.gov/25798731/); Harrison 22e, pp3884–3888), a structured **5-step deprescribing protocol** operationalizes this process—ascertain all drugs and indications, gauge overall risk of drug-induced harm, weigh current and future benefit against harm and burden, prioritize drugs with the lowest benefit–harm ratio and lowest withdrawal or rebound risk, and implement a taper or stop with close follow-up—while checking for **prescribing cascades** (such as a diuretic started to treat amlodipine-induced edema) and reconciling medications at every care transition.
+**Deprescribing** means stopping or reducing medications. Guidance on stopping drugs lags behind starting them, yet physician recommendations make patients more open to deprescribing. First review every product actually taken, including over-the-counter items, intermittent drugs, and outside prescriptions. Then screen each medication for eight reasons to deprescribe:
+
+| Reason to consider deprescribing | Clinical note |
+| --- | --- |
+| Lack of valid indication | An old chart diagnosis does not prove ongoing need |
+| Duplicative therapy | Example: taking both a proton pump inhibitor (PPI) and a histamine-2 (H2)-blocker |
+| Organ impairment | Adjust doses for hepatic or renal impairment |
+| Interactions | Check drug-drug, drug-food, and drug-disease interactions |
+| Lack of time to benefit | Expected benefit exceeds the patient's health trajectory |
+| Low magnitude of effect | Minimal clinically meaningful benefit |
+| Adverse drug events | Side effects outweigh therapeutic value |
+| Medication cost | Financial burden affecting adherence or well-being |
+
+Incorporate **patient and family preferences and therapy goals** when choosing drugs to stop. Set a concrete plan to taper or stop the drug, and monitor for withdrawal or rebound symptoms. Communicate the plan across clinicians so another service does not restart it. Evidence-based algorithms are available through the Canadian Deprescribing Network (`www.deprescribing.org`).
+
+> Current practice (not the book): 5-step deprescribing screens for prescribing cascades, like a diuretic for amlodipine edema. Also reconcile medications at every care transition.
 
 ### Appraising limited clinical trial evidence
 
-Older adults with MCC are routinely excluded from single-disease clinical trials: **the average clinical trial participant has half the number of chronic conditions of the average primary care patient** (p611). Recruiting and retaining multimorbid older adults is challenging; proactive retention, missing-data analytic strategies, inclusion-across-the-lifespan research policies, and **multivariate risk prediction** (which addresses heterogeneity without the pitfalls of multiple subgroup analyses) help broaden applicability, yet direct trial evidence remains scarce.
+Single-disease clinical trials routinely exclude older adults with MCC. **The average trial participant has half the chronic conditions of the average primary care patient.** Proactive retention, missing-data methods, lifespan inclusion policies, and multivariate risk prediction broaden applicability, yet trial evidence remains scarce. The AGS Expert Panel on the Care of Older Adults with Multimorbidity proposes five appraisal questions:
 
-To appraise clinical trial literature for an older adult with MCC, the **AGS Expert Panel on the Care of Older Adults with Multimorbidity** proposes five core questions:
-
-- **Applicability and effect modification:** Were older adults with MCC included, and did specific conditions (such as chronic renal disease) make the treatment less effective or more likely to cause adverse effects?
-- **Evidence quality and patient-important outcomes:** How strong is the evidence, and is the outcome meaningful to the patient—such as **stroke requiring hospitalization** or **walking distance limited by shortness of breath**—rather than a surrogate disease marker such as **low-density lipoprotein (LDL) level** or change in **forced expiratory volume in 1 second (FEV1)**?
-- **Harms, interactions, cost, and burden:** Were adverse effects adequately explored and reported, how does the therapy interact with existing treatments, and what are its **financial cost** and **treatment complexity/burden** (which directly affect adherence)?
-- **Absolute risk reduction (ARR) vs relative risk reduction (RRR):** **ARR** is the arithmetic difference in risk between compared groups, whereas **RRR** is ARR divided by baseline risk. **If a negative outcome falls from 2% with placebo to 1% with treatment, that is a 1% (1 percentage point) ARR and a 50% RRR** (p611). Because MCC alters baseline risk and may change the magnitude of RRR—and because **focusing on RRR promotes overestimation of effect**—grounding interpretation in **ARR** (while accounting for competing risks) gives a clearer picture of expected benefit.
-- **Time to benefit and time to harm:** **Time to benefit** is the interval needed to achieve an observable, clinically meaningful outcome change; **time to harm** is the interval needed to observe an adverse effect (p611–612). **If the time to benefit of a preventive treatment is 5 years and an older adult is unlikely to live that long, starting the treatment may not help**—whereas adverse effects and treatment workload often begin immediately.
+- **Applicability and effect modification:** Were older adults with MCC included? Did conditions like CKD reduce benefit or increase harm?
+- **Patient-important outcomes:** Does the study measure stroke requiring hospitalization or breathlessness-limited walking distance? Surrogate markers like low-density lipoprotein (LDL) or forced expiratory volume in 1 second (FEV1) are less meaningful.
+- **Harms, interactions, cost, and burden:** Were adverse effects adequately reported? How does the drug interact with current therapies, financial cost, and regimen complexity?
+- **ARR versus RRR:** Lowering risk from 2% to 1% equals 1% ARR and 50% RRR. Focusing on relative risk reduction (RRR) overestimates benefit, so anchor decisions in absolute risk reduction (ARR) and competing risks.
+- **Time to benefit and harm:** Preventive drugs needing 5 years may not help patients with shorter survival. Meanwhile, drug harms and treatment workload begin immediately.
 
 ### Care coordination across multiple clinicians
 
-Managing MCC typically involves multiple clinicians across several specialties, increasing the need for coordination as the number of providers grows (p612). Scattered care across a health system built for single-disease, episodic visits increases **unnecessary tests and procedures**, exposes patients to **harm**, and adds logistical **burden** for patients and caregivers arranging orders.
+Managing MCC typically involves multiple clinicians across specialties. Coordination needs rise rapidly as the number of providers grows. Scattered care in an episodic, single-disease system increases **unnecessary tests and procedures**. It also increases patient harm and logistical burden for families.
 
-Historically, the primary care clinician has been expected to coordinate care across specialists, but time constraints and administrative burdens often limit coordination. To bridge this gap, health systems increasingly deploy **care managers or case managers** (typically **nurses or social workers**) who assist panels of complex older adults with care coordination and disease self-management; evidence for these programs is **mixed**, though some have improved outcomes and lowered costs. In practice, clarify who is responsible for following tests, monitoring side effects, and adjusting shared regimens, and communicate documented priorities across all involved clinicians.
+Primary care clinicians face time and administrative limits when coordinating specialist care. Health systems increasingly use **care or case managers**, typically nurses or social workers, to support coordination and self-management. Evidence for these programs is mixed, though some improve outcomes and lower costs. In practice, clearly assign who follows tests, monitors side effects, and adjusts shared regimens.
 
 ### Partnering with informal caregivers and care partners
 
-Most day-to-day care for older adults with MCC is provided by **informal caregivers**—unpaid family members or friends assisting the **care recipient**. Beyond self-care, emotional support, and household work, **almost half of caregivers also help with health care activities** such as coordinating and attending visits and managing medications (p612). Because individuals assisting mainly with medical tasks may not identify as caregivers—and because help is often **bidirectional** (for instance, two spouses assisting each other with different tasks) with the care recipient still actively involved—the term **"care partners"** is increasingly used.
+Most daily care for older adults with MCC comes from **informal caregivers**, meaning unpaid family or friends. Almost half of caregivers also assist with health tasks like coordinating visits and managing medications. Because help is often bidirectional with active recipient involvement, clinicians increasingly use the term "care partners."
 
-Caregiving creates a dual reality: it is associated with **increased caregiver burden and reduced health-related quality of life** for the caregiver, whereas having a caregiver is associated with **improved medication adherence, healthy lifestyle promotion, and reduced emergency services utilization** for the care recipient. Yet caregivers are rarely identified or supported systematically: studies suggest **almost one half of older adults' caregivers were not asked during routine health encounters whether they needed help managing care**, partly because clinicians feel uncertain how to engage caregivers while respecting **patient privacy and autonomy** and balancing differing priorities (p612). Three practical best-practice steps guide effective caregiver partnership:
+Caregiving has a dual impact. Caregivers face higher burden and worse quality of life. Recipients gain **better medication adherence, healthier behaviors, and fewer emergency visits**. Nearly half of caregivers were never asked during routine visits if they needed help managing care. Clinicians often hesitate because balancing caregiver engagement with patient privacy and autonomy feels uncertain.
 
-1. **Routinely identify** caregivers involved in an older adult's care (and verify which specific tasks they can realistically sustain).
+Follow three practical steps to partner effectively with caregivers:
+
+1. **Routinely identify** involved caregivers and verify which tasks they can realistically sustain.
 2. **Assess caregiver needs** and capacity.
-3. **Support identified needs** through referrals and connections to health system and community services, while safeguarding patient autonomy and privacy.
+3. **Support identified needs** through health system and community referrals while safeguarding patient autonomy and privacy.
 
-<a href="?chapter=41#p609">p609–612</a>
+<p class="section-sources">Sources: <a href="?chapter=41#p609">Hazzard p. 609–612</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/37139824/">AGS Beers Criteria, 2023</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40697073/">AGS Beers Alternatives, 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/37256475/">O'Mahony et al., 2023</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/25798731/">Scott et al., 2015</a></p>
 
 ## Stepwise clinical approach to the patient
 
-Because clinical trial evidence in MCC is limited, management frameworks rely heavily on expert consensus. Two AGS work groups developed **5 Guiding Principles** and an **Action Steps** framework (p612)—complementing the geriatric "5Ms" (mentation, medications, mobility, multicomplexity, and what matters most; Harrison 22e, p3876)—translated below into four practical steps.
+Because MCC trial evidence is limited, management relies heavily on expert consensus. Two AGS work groups created **5 Guiding Principles** and an Action Steps framework, translated below into four practical steps. This framework complements the geriatric "5Ms": mentation, medications, mobility, multicomplexity, and what matters most.
 
 ### Eliciting patient goals and priorities
 
-Older adults with MCC differ widely in values, medical status, and life context, so **eliciting and communicating health goals and priorities is the essential first step**. Translate broad values into concrete, actionable outcomes (such as staying at home, walking to a nearby shop, or reducing pain while dressing) paired with what treatment workload the patient is willing and able to undertake. Validated tools guide these conversations: the **Patient Priorities Identification** tool (`www.patientprioritiescare.org`) and **AGS validated questions** (`GeriatricsCareOnline.org`) apply to all older adults with MCC, whereas **VITALtalk** (`www.vitaltalk.org`) and **Prepare for your Care** (`www.prepareforyourcare.org`) are more appropriate in **advanced illness**. Because goals shift over time, **revisit and update priorities** particularly after major clinical or life changes (such as **functional decline or loss of a spouse**), and **clearly document and share them in the medical record with all members of the care team**.
+Older adults with MCC vary widely in values, medical status, and life context. Therefore, **eliciting and communicating health goals and priorities** is the essential first step. Translate broad values into concrete outcomes, such as staying home, walking to a shop, or dressing without pain. Pair each outcome with an acceptable level of treatment workload.
+
+Validated tools guide these conversations across care settings. The **Patient Priorities Identification** tool (`www.patientprioritiescare.org`) and AGS questions (`GeriatricsCareOnline.org`) fit all older adults with MCC. VITALtalk (`www.vitaltalk.org`) and Prepare for your Care (`www.prepareforyourcare.org`) fit advanced illness. Revisit priorities after major changes like functional decline or spousal loss, and document them for the whole team.
 
 ### Assessing and discussing health trajectory
 
-**Health trajectory** refers to likely pathways or patterns of change in **function, health status, or quality of life, including likelihood of death**. Although few validated tools precisely predict functional decline or mortality, discussing general functional expectations (such as the likelihood of repeated hospitalizations or needing a more supportive living environment) can be just as helpful as a numeric prognosis:
+**Health trajectory** means likely patterns of change in function, health status, or quality of life, including death risk. Discussing functional expectations, such as repeated hospitalizations or needing supportive housing, helps as much as numeric prognosis.
 
-- **Time horizons:** Frame decisions in **1–2, 2–5, 6–10, or 10+ year** time frames, supported when helpful by online life-expectancy calculators at **`www.eprognosis.org`**.
-- **Lag time (time to benefit):** Compare the expected horizon against approximate lag times—**estimated at 10 years for many cancer screenings** compared with **2 to 3 years for antihypertensive therapy** (p613)—using them as practical guides rather than rigid survival cutoffs.
-- **Ask permission first:** Before discussing prognosis or trajectory, explore whether and how much the patient wants to know. Helpful prompts include *"What is your understanding of how your illnesses will affect your day-to-day life and your health?"* followed by *"Would you like to talk more about this?"*, or offering explicit choices: a **"big picture view," "lots of details,"** or **"not wanting to talk about this at all."**
+- **Time horizons:** Frame decisions across 1–2, 2–5, 6–10, or 10+ year horizons. Life-expectancy calculators at `www.eprognosis.org` can support these estimates.
+- **Lag time (time to benefit):** Compare expected survival against lag times as practical guides, not rigid survival cutoffs. Many cancer screenings take about 10 years, versus 2 to 3 years for antihypertensive therapy.
+- **Ask permission first:** Explore how much detail the patient wants before discussing trajectory. Offer a "big picture view," "lots of details," or "not wanting to talk about this at all."
 
 ### Addressing treatment complexity and treatment burden
 
-**Treatment burden** is the **negative effect of managing health-related treatments and tasks on quality of life** (also addressed in Chapter 25). **Approximately 40% of older adults report some degree of treatment burden**, and **older adults and their caregivers spend an average of 2 hours per day on health care–related tasks** (such as measuring blood sugar) and **2 hours for each health care visit** (p613).
+**Treatment burden** is the negative effect of managing treatments and health tasks on quality of life. Approximately 40% of older adults report treatment burden. Patients and caregivers average 2 hours per day on health tasks, such as checking blood sugar. They also spend an average of 2 hours per health care visit.
 
-Treatment burden can trigger a **self-reinforcing cycle**: heavy workload increases **nonadherence** to effective treatments, leading to poor outcomes (such as uncontrolled BP), which prompt clinicians to **intensify therapy further** without realizing the existing plan was already unmanageable. Ask the patient and caregiver to walk through an actual day to learn which tasks are achievable, which are skipped, and why. Minimizing treatment burden is not therapeutic nihilism: stopping low-value workload improves quality of life and frees capacity for more beneficial, goal-concordant care. Although multiquestion treatment-burden surveys exist, in their current form they are **more useful in research than in routine clinical practice**.
+Heavy burden triggers a **self-reinforcing cycle**: workload causes nonadherence, poor control (high BP) follows, and clinicians intensify therapy. Walk through an actual day with the patient and caregiver to identify what is feasible or skipped. Cutting low-value tasks improves quality of life and frees capacity for goal-concordant care. Existing burden surveys remain more useful in research than routine practice.
 
 ### Refining and aligning the treatment plan
 
-Using documented patient priorities, health trajectory, and time to benefit as the guide, **periodically review and modify all health care activities together—medications, appointments, and self-management tasks**—and **stop care that is harmful, burdensome, or misaligned** with patient priorities. Invite patients and involved family members to participate actively, and **align care decisions across all clinicians** around the patient's overarching priorities rather than single-organ targets.
+Guided by priorities, trajectory, and time to benefit, **periodically review all medications, appointments, and self-management tasks together**. Stop care that is harmful, burdensome, or misaligned with priorities. Align decisions across all clinicians around overarching patient goals rather than isolated organ targets.
 
-When perspectives diverge, match the response to the source of disagreement:
+- **Patient versus clinician disagreement:** First explore any disconnect between the patient's goals and preferences (what they will accept). Clarifying this often resolves decisions. If disagreement persists, accept the patient's choice and revisit it later if appropriate.
+- **Clinician versus clinician disagreement:** Refocus on patient priorities through collaborative negotiation:
+  1. Define the issue around a common goal.
+  2. Ensure everyone shares the same information.
+  3. Identify sources of differing recommendations.
+  4. Brainstorm alternative options.
 
-- **Patient vs clinician disagreement:** First explore whether there is a disconnect between the patient's **goals** and their **preferences** (what they are willing to do), as clarifying that discrepancy often resolves the decision. If disagreement persists, **accept the patient's decision**, move forward, and **revisit the topic in the future** if appropriate.
-- **Clinician vs clinician disagreement:** Shift focus from individual diseases back to patient priorities using **collaborative negotiation**: (1) **define the issue around a common goal**, (2) **ensure all parties are using the same information**, (3) **identify the sources of differing recommendations**, and (4) **brainstorm therapeutic alternatives**.
-
-<a href="?chapter=41#p612">p612–613</a>
+<p class="section-sources">Sources: <a href="?chapter=41#p612">Hazzard p. 612–613</a></p>
 
 ## Evidence for multimorbidity interventions
 
-A **2015 Cochrane review** evaluated **17 interventions** aimed at improving care for people with MCC: **12 of 17 studies** used an **organizational or system-level approach** employing a **care or case manager** to assist with care coordination and self-management, and the remaining **5 studies** focused directly on **patient education and engagement** through chronic disease self-management and patient engagement workshops (p614).
+A **2015 Cochrane review** evaluated 17 interventions aimed at improving care for people with MCC. Twelve studies used an organizational approach with a care or case manager supporting coordination and self-management. The remaining five studies focused on patient education and engagement through chronic disease self-management workshops.
 
-Across studies reporting each endpoint, interventions produced **modest improvements in mental health outcomes** and **possible improvements in functional outcomes**, but showed **no clear positive improvements in clinical outcomes (such as BP or symptom scores), health service use, medication adherence, patient-related health behaviors, health professional behaviors, or costs**. Interventions appear **most successful when integrated into existing health care systems** and **focused on specific problems or outcomes** experienced by people with MCC—meaning clinicians should match a program to a targeted patient difficulty rather than assuming case management automatically lowers utilization or costs.
+Interventions produced **modest improvements in mental health** and possible gains in functional outcomes. However, they showed no clear benefit across several key areas:
 
-<a href="?chapter=41#p614">p614</a>
+- Clinical outcomes (such as BP or symptom scores)
+- Health service use or costs
+- Medication adherence, health behaviors, or clinician behaviors
+
+Programs succeed best when integrated into existing health systems and targeted to specific patient problems. Clinicians should not assume case management automatically lowers utilization or costs.
+
+<p class="section-sources">Sources: <a href="?chapter=41#p614">Hazzard p. 614</a></p>
+
+## Book quirks
+
+- On p610, the prose lists hypertension twice among the five chronic conditions, whereas Table 41-1 includes osteoporosis.
+- Table 41-1 on p610 prints 90 mmol potassium as "90 mm K".
+- Table 41-1 on p610 prints as-needed (PRN) albuterol metered-dose inhaler as "PM".
 
 ## Key numbers
 
-**Definitions, epidemiology, and social gradient**
+| Number | What it means | Asked? |
+| --- | --- | --- |
+| ≥ 1 year | Minimum duration defining a chronic condition (ongoing care or ADL limit) | — |
+| ≥ 2 conditions | Diagnostic threshold defining multiple chronic conditions (MCC) | — |
+| > 4 drugs | Medication count threshold where injurious fall risk increases | — |
+| ≥ 5 drugs | Polypharmacy threshold (~50% of adults ≥ 65; 91% long-term care) | — |
+| 10 questions | Medication Appropriateness Index (MAI) structured review items | — |
+| 12 drugs / 19 doses | Regimen from applying single-disease guidelines to 5 chronic conditions | — |
+| 2–3 years | Antihypertensive treatment lag time to clinical benefit | — |
+| ~10 years | Cancer screening lag time to clinical benefit | — |
+| 1–2, 2–5, 6–10, 10+ years | Prognostic time horizons for weighing treatment lag time | — |
+| 1% ARR (50% RRR) | 2% to 1% risk drop; use ARR over RRR in decisions | — |
 
-- Worldwide, **1 in 3 adults** has more than 1 chronic condition (p605).
-- Chronic condition threshold: lasts **at least 1 year** and requires ongoing medical attention and/or limits ADLs; MCC definition: **2 or more** concurrent chronic conditions with collective adverse impact requiring complex management/coordination (p605–606).
-- Depression by physical condition count (adults aged **50 to 74**): **14%** (1 condition), **21%** (2), **30%** (3), and **37%** (4) (p607).
-- Scottish socioeconomic gradient (<a href="?chapter=41#book-figure-41-3">Figure 41-3</a>): **10- to 15-year earlier onset** in the poorest vs most affluent areas, beginning in the **2nd decade**, steep rise across all groups from **age 50**, disappearing in the **8th decade** (p607–608).
-
-**Quality of life and disability**
-
-- 2014 Spanish study (adults >50, 2 chronic conditions): average disability score **9.9** in women vs **7.3** in men; greatest impact from depression, anxiety, and stroke, least from hypertension (p608).
-
-**Guidelines, polypharmacy, evidence, caregivers, and care approach**
-
-- Single-disease guidelines applied to **5** conditions (<a href="?chapter=41#book-table-41-1">Table 41-1</a>): **12 medicines in 19 doses per day** (p610).
-- Polypharmacy: **approximately 50%** of adults **65 or older** take **more than 5** regular medications; **up to 91%** in long-term care take **5 or more**; **more than 4 medications** raises **injurious fall** risk (rising further with each added drug) (p610).
-- PIMs: **20% to 79%** of older adults take at least **1** PIM; MAI asks **10 questions** per medication (p610–611). Current practice: STOPP/START v3 has **190 criteria** (**133 STOPP**, **57 START**) ([O'Mahony et al., 2023](https://pubmed.ncbi.nlm.nih.gov/37256475/)).
-- Clinical trials: average trial participant has **half** the chronic conditions of the average primary care patient; **2% vs 1%** risk = **1% ARR** and **50% RRR**; example time to benefit **5 years** (p611–612).
-- Informal caregivers: **almost half** perform health care tasks and **almost half** were not asked if they needed help (p612).
-- Health trajectory and treatment burden: frame in **1–2, 2–5, 6–10, or 10+ year** horizons; illustrative lag times **~10 years** (many cancer screenings) vs **2 to 3 years** (antihypertensive therapy); **approximately 40%** of older adults report treatment burden, spending an average of **2 hours/day** on health tasks and **2 hours/visit** (p613).
-- 2015 Cochrane review: **17 interventions** (**12** organizational/care-manager, **5** patient education/engagement) -> modest mental-health improvement and possible functional benefit, without consistent improvement in clinical measures, service use, adherence, behaviors, or costs (p614).
+<p class="section-sources">Sources: <a href="?chapter=41#p605">Hazzard p. 605–614</a></p>
 
 ## Israeli context
 
@@ -197,91 +268,91 @@ No past-exam questions are currently linked to this chapter.
 
 <details class="study-self-check" data-check-key="41s:1"><summary>Why can adherence to several single-disease clinical practice guidelines create a clinical problem?</summary>
 
-Combined single-disease recommendations can interact adversely, generate conflicting instructions (such as weight-bearing exercise for osteoporosis versus non-weight-bearing exercise for severe foot disease), and impose an impractical cumulative workload—illustrated by <strong>12 medicines in 19 doses per day</strong> across 5 chronic conditions (p609–610).
+<strong>Guidelines conflict, interact adversely, and create excessive workload</strong>—for example, 12 medicines in 19 daily doses across 5 chronic conditions. (p609–610)
 
 </details>
 
 <details class="study-self-check" data-check-key="41s:2"><summary>What should a clinician check before applying clinical trial evidence to a patient with multiple chronic conditions?</summary>
 
-Check whether older adults with multiple chronic conditions were enrolled and whether specific conditions (such as chronic renal disease) modified effectiveness or side effects, whether the evidence is strong and measures a <strong>patient-important outcome</strong> (such as stroke hospitalization or walking distance) rather than a disease marker (such as LDL or FEV1), and how harms, treatment interactions, financial cost, and treatment complexity weigh against benefits (p611).
+<strong>Verify multimorbid enrollment, effect modification, patient-important outcomes, and harms</strong>, because cost, interactions, and surrogate-marker trials often mislead clinical decisions. (p611)
 
 </details>
 
 <details class="study-self-check" data-check-key="41s:3"><summary>If event risk falls from 2% with placebo to 1% with treatment, what are the absolute and relative risk reductions?</summary>
 
-The absolute risk reduction (ARR) is <strong>1% (1 percentage point)</strong> and the relative risk reduction (RRR) is <strong>50%</strong>; focusing on RRR alone promotes overestimation of treatment effect, so clinicians should ground interpretation in ARR (p611).
+<strong>ARR is 1% (1 percentage point) and RRR is 50%</strong>; clinicians should prioritize ARR because RRR alone exaggerates perceived treatment benefit. (p611)
 
 </details>
 
 <details class="study-self-check" data-check-key="41s:4"><summary>Why might a trial's observed risk reduction differ for a specific patient with multiple chronic conditions?</summary>
 
-The presence of multiple chronic conditions can alter the patient's <strong>baseline risk</strong> of an outcome and may change the magnitude of the relative risk reduction, while competing risks and limited life expectancy can prevent the patient from realizing a delayed trial benefit (p611–612).
+<strong>Multimorbidity alters baseline risk and relative risk reduction</strong>, while competing risks and limited life expectancy can prevent realizing delayed benefits. (p611–612)
 
 </details>
 
 <details class="study-self-check" data-check-key="41s:5"><summary>What are time to benefit and time to harm, and how do they guide prescribing?</summary>
 
-<strong>Time to benefit</strong> is the interval required to achieve an observable, clinically meaningful change in an outcome from a treatment, while <strong>time to harm</strong> is the interval to observe an adverse effect; if time to benefit (for example, <strong>5 years</strong>) exceeds an older adult's likely life expectancy or health trajectory, starting the treatment may not help (p611–613).
+<strong>Intervals until meaningful benefit or adverse effect appear</strong>; avoid starting treatments when time to benefit (e.g., 5 years) exceeds likely life expectancy. (p611–613)
 
 </details>
 
 <details class="study-self-check" data-check-key="41s:6"><summary>What are the chapter's approximate time-to-benefit examples for preventive and chronic interventions?</summary>
 
-Estimated lag time is approximately <strong>10 years</strong> for many cancer screenings compared with <strong>2 to 3 years</strong> for antihypertensive therapy (p613).
+<strong>Many cancer screenings take ~10 years; antihypertensives take 2–3 years</strong>, guiding whether delayed benefit fits remaining life expectancy. (p613)
 
 </details>
 
 <details class="study-self-check" data-check-key="41s:7"><summary>How should a clinician begin a discussion about health trajectory and life expectancy?</summary>
 
-<strong>Ask permission</strong> and explore how much detail the patient wants (for example, offering a big-picture view, lots of details, or opting not to discuss it), and recognize that discussing general expectations for <strong>function, quality of life, repeated hospitalizations, or living support</strong>—framed in <strong>1–2, 2–5, 6–10, or 10+ year</strong> horizons—can be just as helpful as a precise numeric prognosis (p613).
+<strong>Ask permission and desired detail</strong>, then frame functional expectations over 1–2, 2–5, 6–10, or 10+ years rather than exact prognoses. (p613)
 
 </details>
 
 <details class="study-self-check" data-check-key="41s:8"><summary>What does treatment burden mean, and how can it trigger a self-reinforcing cycle?</summary>
 
-Treatment burden is the <strong>negative effect of managing health-related treatments and tasks on quality of life</strong>. It increases the risk of <strong>nonadherence</strong> to effective treatments, which can lead to poor outcomes (such as uncontrolled blood pressure) that prompt clinicians to intensify therapy further (p613).
+<strong>Quality-of-life harm from managing treatments and tasks</strong>; it causes nonadherence and worse outcomes, prompting clinicians to escalate therapy further. (p613)
 
 </details>
 
 <details class="study-self-check" data-check-key="41s:9"><summary>How common is treatment burden among older adults, and how much time do patients and caregivers spend on health care tasks?</summary>
 
-Approximately <strong>40%</strong> of older adults report some degree of treatment burden, and older adults and their caregivers spend an average of <strong>2 hours per day</strong> on health care–related tasks and <strong>2 hours per health care visit</strong> (p613).
+<strong>About 40% report burden; patients and caregivers average 2 hours daily</strong> on tasks and 2 hours per visit, compounding nonadherence risk. (p613)
 
 </details>
 
 <details class="study-self-check" data-check-key="41s:10"><summary>What should accompany eliciting a patient's health goals and priorities, and when should they be revisited?</summary>
 
-Pair what matters most with what care tasks the patient is willing and able to take on, <strong>document priorities clearly in the medical record and share them across the entire care team</strong>, and revisit and update them after major clinical or life changes such as <strong>functional decline or loss of a spouse</strong> (p612–613).
+<strong>Pair priorities with feasible tasks, document and share teamwide</strong>, and revisit after major changes (e.g., functional decline) to maintain care alignment. (p612–613)
 
 </details>
 
 <details class="study-self-check" data-check-key="41s:11"><summary>What can trigger a medication dose review even when the original indication remains valid?</summary>
 
-Changes in <strong>hepatic or renal function</strong>, emergence of <strong>adverse drug events</strong>, or <strong>drug–drug, drug–food, or drug–disease interactions</strong> may require dose adjustment, substitution, or discontinuation (p611).
+<strong>Renal or hepatic changes, adverse drug events, or interactions</strong> (drug–drug, drug–food, or drug–disease) may require dose adjustment, substitution, or discontinuation. (p611)
 
 </details>
 
 <details class="study-self-check" data-check-key="41s:12"><summary>Which medications are candidates for deprescribing, and how do explicit and implicit assessment tools compare?</summary>
 
-Candidates include drugs with <strong>no valid indication</strong>, <strong>duplicative therapy</strong> (such as a proton pump inhibitor plus an H2-blocker), renal/hepatic dosing issues, interactions, <strong>lack of time to benefit</strong>, low magnitude of effect, adverse drug events, or prohibitive cost (p611). Explicit lists (<strong>AGS Beers Criteria</strong>, <strong>STOPP/START</strong>) are faster standardized references, whereas the implicit <strong>Medication Appropriateness Index (10 questions per drug)</strong> relies on physician judgment and is more patient-centered but much more time-consuming (p610–611).
+<strong>Target unindicated, duplicative, toxic, interacting, costly, or low-benefit drugs</strong>; Beers and STOPP/START are fast, whereas implicit MAI (10 questions/drug) is tailored yet slow. (p611)
 
 </details>
 
 <details class="study-self-check" data-check-key="41s:13"><summary>What steps follow selecting a medication for deprescribing?</summary>
 
-Incorporate <strong>patient and family preferences and therapy goals</strong>, establish a concrete plan to <strong>taper or stop</strong> the medication, and <strong>monitor for effects</strong> of the change—using algorithms and shared decision-making aids (such as Canadian Deprescribing Network tools) when available and communicating the plan across clinicians (p611, p613).
+<strong>Incorporate patient goals, plan tapering or stopping, and monitor response</strong>, informing clinicians and using decision aids to guide safe withdrawal. (p611, p613)
 
 </details>
 
 <details class="study-self-check" data-check-key="41s:14"><summary>How should clinicians partner with informal caregivers or care partners in multiple chronic conditions?</summary>
 
-Because almost half of caregivers assist with health care tasks and almost half are never asked whether they need help, follow three practical best practices: <strong>routinely identify</strong> involved caregivers, <strong>assess their needs and capacity</strong>, and <strong>connect them to health system and community services</strong>, while respecting patient privacy, autonomy, and differing priorities (p612).
+<strong>Identify caregivers, assess capacity and needs, and connect to services</strong> while respecting privacy and autonomy, since almost half assist unasked. (p612)
 
 </details>
 
 <details class="study-self-check" data-check-key="41s:15"><summary>How should disagreements be resolved when clinicians or patients and clinicians hold conflicting recommendations?</summary>
 
-For <strong>patient–clinician disagreement</strong>, explore any disconnect between the patient's goals and preferences (what they are willing to do), and if disagreement persists, accept the patient's decision and revisit later. For <strong>clinician–clinician disagreement</strong>, return to documented patient priorities using <strong>collaborative negotiation</strong>: define a common goal, ensure shared information, identify sources of differing recommendations, and brainstorm therapeutic alternatives (p612–613).
+<strong>Explore goals and revisit patient decisions; negotiate clinician conflicts collaboratively</strong> by sharing data, clarifying differences, and brainstorming alternatives around documented priorities. (p612–613)
 
 </details>
 

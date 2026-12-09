@@ -6,120 +6,265 @@ Ethical dilemmas arise from conflicts in values between patients, families, and 
 
 ## Ethical dilemmas, decisional capacity, and frameworks
 
-Older adults hold heterogeneous views about illness, independence, and end-of-life care—often more diverse than those of their clinicians—so never assume a patient's values from age, diagnosis, race, ethnicity, or religion without asking (<a href="?chapter=72#p1098">p1098</a>). Ethical dilemmas usually stem from a conflict in values between stakeholders, such as respecting self-determination (autonomy) versus preventing harm (beneficence and nonmaleficence).
+Older adults hold diverse views on illness, independence, and end-of-life care. Never assume values from age, diagnosis, race, ethnicity, or religion without asking. Ethical dilemmas usually involve conflicting duties, such as respecting autonomy versus preventing harm (beneficence and nonmaleficence).
 
-Two structured approaches help bedside teams analyze ethical conflict (<a href="?chapter=72#p1098">p1098</a>–<a href="?chapter=72#p1099">1099</a>):
+Teams can analyze conflicts with the **Jonsen four-box method** or the CASES framework. The four boxes cover medical indications, patient preferences, quality of life, and contextual features. CASES stands for Clarify, Assemble, Synthesize, Explain, and Support. Ethics consultants advise on justifiable options rather than issuing binding orders.
 
-- **Jonsen et al. four-box method:** collects medical condition and indications, patient preferences, quality of life, and contextual features.
-- **Veterans Administration (VA) CASES five-step approach:** (**1**) **Clarify** whether the dilemma is truly an ethical conflict in values rather than a legal or communication issue; (**2**) **Assemble** relevant information (medical facts, patient preferences, other parties' preferences, ethics knowledge—codes, literature, precedent cases, institutional policy/law, outside experts—and stakeholders to interview); (**3**) **Synthesize** ethically justifiable options and weigh their impacts; (**4**) **Explain** the synthesis to stakeholders; and (**5**) **Support** follow-up. Steps 4 and 5 are less critical for bedside clinicians than for formal ethics consultants, and ethics consultation advises on justifiable options rather than issuing binding treatment orders (<a href="?chapter=72#p1099">p1099</a>; Harrison 22e, p. 70).
+| CASES step | Bedside or ethics consultation action |
+| --- | --- |
+| **1. Clarify** | Confirm whether the issue is a true ethical conflict rather than a legal or communication problem |
+| **2. Assemble** | Gather medical facts, patient and stakeholder preferences, ethics codes, law, and institutional policy |
+| **3. Synthesize** | Identify ethically justifiable options and weigh their clinical and personal impacts |
+| **4. Explain** | Communicate the ethical synthesis clearly to stakeholders (primarily formal consultants) |
+| **5. Support** | Arrange follow-up and ongoing support (primarily formal consultants) |
 
-**Decisional capacity versus legal competence.** Competence is a legal adjudication by a court, whereas decisional capacity is a clinical determination made by the treating clinician for a **specific decision at a specific time** (<a href="?chapter=10#p151">Chapter 10, pp151–152</a>; Harrison 22e, p. 71). Four abilities are required for a capable decision: **understanding** (comprehending and retaining communicated information and perceiving intervention–outcome links), **appreciation** (recognizing how information applies to one's own circumstances), **reasoning** (comparing alternatives and consequences within one's own values), and **expressing a choice** (the lowest bar, yet vulnerable to aphasia, frontal-lobe injury, or severe global cognitive impairment) (<a href="?chapter=10#p151">Chapter 10, pp151–152</a>). Immediate memory, language, and executive function are the supporting cortical functions, not the four capacity elements themselves, and **no single cognitive screening cutoff** (such as a Mini-Mental State Examination [MMSE] of 30/30) establishes or rules out capacity (<a href="?chapter=10#p151">Chapter 10, pp151, 153</a>).
+### Assessing decisional capacity
 
-A capacitated patient has the ethical and legal right to decline recommended care—such as subacute rehabilitation, surgery, dialysis, or a feeding tube—even when clinicians and family disagree (<a href="?chapter=72#p1097">p1097</a>, <a href="?chapter=72#p1099">p1099</a>; Harrison 22e, p. 71). Disagreeing with medical advice is not evidence of depression or incapacity. When cognition fluctuates, assess capacity during a lucid period rather than defaulting immediately to a surrogate; when a capacitated patient chooses a riskier plan (such as discharging home), explore the underlying reason and arrange risk-reducing supports (visiting nurse, home therapy, meal delivery, alert system) (<a href="?chapter=72#p1099">p1099</a>; Harrison 22e, p. 71).
+Legal competence is judged by a court. In contrast, decisional capacity is a clinical judgment for a **specific decision at a specific time**. A capable decision requires four distinct abilities:
+
+- **Understanding:** Comprehend and retain information, and link interventions to likely outcomes.
+- **Appreciation:** Apply that clinical information to one's own situation.
+- **Reasoning:** Compare treatment options against personal values.
+- **Expressing a choice:** Communicate a consistent decision.
+
+Immediate memory, language, and executive function support these abilities. However, they are not capacity elements themselves. **No single cognitive screening cutoff** establishes or rules out capacity. For example, a Mini-Mental State Examination (MMSE) score of 30/30 does not prove capacity alone.
+
+A capacitated patient may refuse recommended care, including rehabilitation, surgery, dialysis, or a feeding tube. Disagreeing with medical advice does not prove depression or incapacity. When cognition fluctuates, assess capacity during a lucid period.
+
+Sometimes a capacitated patient chooses a riskier discharge home. Explore the reason behind that choice. Then arrange home supports such as nursing, therapy, meal delivery, or an alert system.
+
+### Israeli legal capacity framework
+
+Under Israel's Legal Capacity and Guardianship Law (1962), adults age 18 years or older are presumed capable. Supported decision-making assists adults who can decide with help. **Guardianship is a last resort** when an enduring power of attorney or less restrictive option fails.
+
+A medical-only power of attorney not deposited with the Administrator General stays valid for 1 year. It remains active if invoked within that year. For urgent hospital care, clinicians may temporarily rely on the document and proxy commitment. Formal confirmation usually takes 3 to 5 business days.
+
+<p class="section-sources">Sources: <a href="?chapter=72#p1097">Hazzard p. 1097–1099</a>; <a href="?chapter=10#p151">Ch. 10 p. 151–153</a>; Harrison 22e, p. 70–71; Legal Capacity and Guardianship Law (1962) &amp; Ministry of Health/Administrator General Joint Directive (2023)</p>
 
 ## Moral distress and moral residue
 
-Coined by Jameton in 1984, **moral distress** occurs when someone or something prevents clinicians from doing what they believe is right, forcing them to act contrary to core values (<a href="?chapter=72#p1097">p1097</a>, <a href="?chapter=72#p1100">p1100</a>). Although studied most in nursing, it affects all health care professions and leaders, and different team members may feel distress from different aspects of the same case (<a href="?chapter=72#p1100">p1100</a>).
+Jameton coined the term **moral distress** in 1984. It occurs when external or internal barriers force clinicians to act against core values. Although studied most often in nursing, it affects all professions and leaders. Different team members may feel distress from different aspects of the same case.
 
-Root causes fall into three domains (<a href="?chapter=72#p1100">p1100</a>):
+| Root-cause domain | Key examples |
+| --- | --- |
+| **Clinical situations** | Non-beneficial treatment, prolonging dying, inadequate consent or analgesia, false hope, poor truth-telling, conflicting duties, or inappropriate resource use |
+| **Internal constraints** | Perceived powerlessness, self-doubt, low assertiveness, missed ethical alternatives, heightened moral sensitivity, and socialization to defer |
+| **External constraints** | Poor team communication, interprofessional (registered nurse to physician) or intraprofessional hierarchies, understaffing, conflicting policies, litigation pressure, and tolerated disruptive behavior |
 
-- **Clinical situations:** unnecessary or non-beneficial treatment, prolonging dying via aggressive care, inadequate informed consent or pain relief, false hope, lack of truth-telling, disregard for patient wishes, conflicting duties, hastening dying, or inappropriate resource use.
-- **Internal constraints:** perceived powerlessness, self-doubt, lack of assertiveness, inability to recognize ethical issues or alternative plans, heightened moral sensitivity, and socialization to defer to others.
-- **External constraints:** poor team communication, interprofessional (registered nurse to physician) or intraprofessional hierarchies, inadequate staffing and turnover, weak administrative support, conflicting policies, excluding nurses from decisions, cost/insurance or litigation pressures, and tolerance of disruptive behavior.
+Distress may not fully return to baseline after a difficult episode. Instead, repeated events accumulate **moral residue** in a crescendo effect. Over time, this buildup drives burnout, job resignation, or leaving practice.
 
-One theory proposes that distress does not fully return to baseline after an episode; repeated cases build **moral residue** in a **crescendo effect** that drives burnout, resignation, or leaving professional practice (<a href="?chapter=72#p1100">p1100</a>). Impacts cascade across three levels (<a href="?chapter=72#p1101">p1101</a>): for **patients**, reduced advocacy and clinician avoidance increase discomfort and suffering; for **clinicians**, suffering leads to burnout, resignation, or leaving practice; and for **organizations**, high turnover hampers recruitment while lower quality of care and patient satisfaction threaten reputation and accreditation. Helpful responses include structured ethics frameworks (such as CASES), team debriefing on each member's distress, building moral resilience, and escalating institutional root causes to leadership (<a href="?chapter=72#p1098">p1098</a>, <a href="?chapter=72#p1100">p1100</a>).
+| Affected level | Consequences of moral distress and residue |
+| --- | --- |
+| **Patients** | Reduced clinician advocacy and avoidance increase patient discomfort and suffering |
+| **Clinicians** | Emotional suffering leads to burnout, job resignation, or leaving the profession |
+| **Organizations** | High turnover hampers recruitment while lower care quality and satisfaction threaten reputation and accreditation |
+
+Clinicians and organizations can respond to moral distress with practical steps. Effective strategies include:
+
+- Applying structured ethics frameworks such as CASES.
+- Holding team debriefings on each member's distress.
+- Building individual moral resilience.
+- Escalating institutional root causes to leadership.
 
 <div hidden data-study-aid="Moral distress, moral residue & root causes" data-reader-metadata="study-aid"></div>
 
+<p class="section-sources">Sources: <a href="?chapter=72#p1097">Hazzard p. 1097–1098, 1100–1101</a></p>
+
 ## Truthful disclosure and breaking bad news
 
-Modern patient-centered care replaces paternalistic nondisclosure with offering patients the opportunity to learn their diagnosis while respecting their right to decline details or delegate disclosure to family (<a href="?chapter=72#p1101">p1101</a>; <a href="?chapter=10#p152">Chapter 10, p152</a>). In a systematic review of **23** articles (**more than 9,000** participants) cited in the chapter, **91%** of cognitively intact people and **85%** of cognitively impaired people wanted to know if they had dementia, and a second study found **no increase in depression or anxiety** after learning of a dementia diagnosis (<a href="?chapter=72#p1101">p1101</a>).
+Modern care replaces paternalistic nondisclosure by offering patients their diagnosis. Clinicians still respect a patient's right to decline details or delegate disclosure to family. A systematic review of 23 articles included more than 9,000 participants. **91% of cognitively intact and 85% of cognitively impaired people** wanted to know a dementia diagnosis.
 
-However, group statistics never dictate an individual's preference. In some cultural traditions (such as *familismo*), serious news is shared with family rather than the patient, and giving unwanted diagnostic information without permission is not ethically justifiable (<a href="?chapter=72#p1101">p1101</a>). When a relative asks you to conceal a diagnosis, first explore the relative's concerns (for example, prior patient statements or fear of distress), then speak privately with the patient—using a professional interpreter if needed—to learn what the patient understands and how much they want to know (<a href="?chapter=72#p1101">p1101</a>). Disclosure is appropriate in mild dementia when the patient has capacity to decide whether to hear it, whereas repeatedly re-disclosing to a patient with advanced dementia who cannot retain or understand it may cause recurring distress without benefit (<a href="?chapter=72#p1101">p1101</a>–<a href="?chapter=72#p1102">1102</a>).
+A second study showed no increase in depression or anxiety after dementia disclosure. Still, group preferences never dictate an individual patient's wishes. Some cultural traditions (such as *familismo*) favor informing family first. Giving unwanted diagnostic information without permission is not ethically justifiable.
 
-The six-step **SPIKES** protocol structures breaking bad news (<a href="?chapter=72#p1102">p1102</a>; <a href="?chapter=81#p1264">Chapter 81, p1264</a>; Harrison 22e, p. 77):
+### Handling family nondisclosure requests
 
-1. **Setting:** private, quiet room with seating for all participants, family/involved others encouraged to join, pagers and phones silenced, rapport through eye contact and touch.
-2. **Perception:** ask what the patient and family already understand and correct misperceptions.
-3. **Invitation:** ask how much and what kind of information they want or do not want.
-4. **Knowledge:** give a brief warning that difficult news is coming, share facts succinctly in plain language, and pause to allow absorption.
-5. **Emotions** (written **Empathy** in some texts): acknowledge and validate emotional responses empathetically before adding more clinical detail.
-6. **Strategy and Summary:** summarize the discussion, answer questions, and agree on a clear plan for next steps.
+When a relative asks you to hide a diagnosis, explore their concerns first. Ask about fear of causing distress or prior patient statements. Next, speak privately with the patient, using a professional interpreter if needed. Learn what the patient understands and how much they wish to know.
+
+Disclosure is appropriate in mild dementia when the patient retains capacity. By contrast, patients with advanced dementia often cannot retain the diagnosis. Repeatedly re-disclosing it causes **recurring distress without benefit**.
+
+### Breaking bad news with SPIKES
+
+Structured communication improves difficult conversations. The six-step **SPIKES** protocol guides clinicians through breaking bad news. SPIKES stands for Setting, Perception, Invitation, Knowledge, Emotions, and Strategy and Summary.
+
+| SPIKES step | Key clinical action |
+| --- | --- |
+| **1. Setting** | Private, quiet room with seating for all, family invited, phones silenced, rapport via eye contact and touch |
+| **2. Perception** | Ask what the patient and family already understand and correct misperceptions |
+| **3. Invitation** | Ask how much and what kind of information they want or do not want |
+| **4. Knowledge** | Give a brief warning, share facts succinctly in plain language, and pause for absorption |
+| **5. Emotions** | Acknowledge and validate emotional responses empathetically (termed *Empathy* in some texts) before giving more detail |
+| **6. Strategy and Summary** | Summarize the discussion, answer questions, and agree on a clear next-step plan |
 
 <div hidden data-study-aid="SPIKES protocol for breaking bad news" data-reader-metadata="study-aid"></div>
 
+<p class="section-sources">Sources: <a href="?chapter=72#p1101">Hazzard p. 1101–1102</a>; <a href="?chapter=10#p152">Ch. 10 p. 152</a>; <a href="?chapter=81#p1264">Ch. 81 p. 1264</a>; Harrison 22e, p. 77</p>
+
 ## Decision-making in chronic and advanced illness
 
-When a patient lacks decision-specific capacity, an authorized surrogate decision-maker guides care. Making choices for loved ones is stressful for surrogates, and knowing the patient's prior wishes reduces that burden (<a href="?chapter=72#p1102">p1102</a>). Two standards apply (<a href="?chapter=72#p1102">p1102</a>–<a href="?chapter=72#p1103">1103</a>):
+When a patient lacks decision-specific capacity, an authorized surrogate guides care. Knowing prior wishes reduces surrogate stress. **Substituted judgment** applies the patient's known values and directives whenever evidence exists. Otherwise, the surrogate and team use the best-interest standard by weighing benefits, risks, and burdens.
 
-- **Substituted judgment** (**takes precedence** whenever evidence of wishes exists): the surrogate "stands in the patient's shoes," applying prior conversations, values, or directives.
-- **Best interest** (used when explicit wishes for the scenario are unknown): the surrogate, guided by the primary team, objectively weighs likely benefits, risks, and treatment burdens.
+Shared decision-making pairs patient values with goal-concordant recommendations rather than isolated survival statistics. Avoid calling care "futile" in family talks. Survival estimates are imprecise, and qualitative judgments risk imposing clinician values.
 
-Shared decision-making pairs the patient's or surrogate's values with clinician guidance and goal-concordant recommendations—rather than presenting survival statistics or technical procedures in isolation (<a href="?chapter=72#p1098">p1098</a>, <a href="?chapter=72#p1102">p1102</a>–<a href="?chapter=72#p1103">1103</a>). Avoid using the term **"futile"** in routine conversations with patients or families: it is professional jargon rather than lay language, quantitative survival predictions are imprecise, and qualitative futility risks projecting clinicians' own quality-of-life standards (<a href="?chapter=72#p1103">p1103</a>; Harrison 22e, p. 89). Instead, elicit **what Matters** to the patient (Institute for Healthcare Improvement and John A. Hartford Foundation Age-Friendly Health Systems **4Ms** framework) and clarify what **"doing everything"** means in concrete outcomes. Clinicians need not offer every technically feasible test or procedure (such as surveillance imaging that would not change care); evaluate whether an intervention is clinically meaningful and serves the patient's goals (<a href="?chapter=72#p1103">p1103</a>).
+Instead, ask **what Matters** to the patient, using the Age-Friendly Health Systems 4Ms framework. Clarify what "doing everything" actually means for them. Clinicians need not offer interventions that cannot serve those goals.
 
-**Common chronic-illness decisions:**
+| Chronic-illness decision | Evidence and ethical guidance |
+| --- | --- |
+| **Feeding tubes** | The American Geriatrics Society (AGS) and Choosing Wisely advise against feeding tubes in **advanced dementia** (no benefit in survival, comfort, aspiration, or pressure ulcers) |
+| **Antibiotics** | Weigh burden, multidrug-resistant organisms, and *Clostridioides difficile* risk; one prospective study linked antimicrobials in advanced dementia pneumonia to increased discomfort, whereas opioids and antipyretics relieve symptoms |
+| **Dialysis initiation** | Starting dialysis over **age 85 years** with poor function and multimorbidity may not extend life (54% 1-year survival in octogenarians/nonagenarians; 87% of nursing-home starters die or decline within 1 year) |
+| **Dialysis withdrawal** | Before honoring a capacitated patient's request to stop, screen for **depression** and remediable burdens, document capacity, involve family, clarify resuscitation and nutrition wishes, and arrange palliative care |
+| **Withholding versus withdrawing** | Secular bioethics views both as **ethically equivalent**, though withdrawing feels psychologically harder |
 
-- **Feeding tubes:** The American Geriatrics Society (AGS) and Choosing Wisely argue against feeding tubes in **advanced dementia** (no benefit in survival, comfort, aspiration, or pressure ulcers; <a href="?chapter=59#p916">Chapter 59, p916</a>). In other acute or mild-dementia settings, appropriateness depends on overall goals of care (<a href="?chapter=72#p1103">p1103</a>).
-- **Antibiotics:** Standard for acute pneumonia or urinary tract infection, yet in advanced serious illness antimicrobials carry risks of multidrug-resistant organisms, *Clostridioides difficile* infection, societal resistance selection, and treatment burden. Studies conflict on whether antibiotics improve symptoms of pneumonia in advanced dementia; one prospective study linked antimicrobials to **increased discomfort**, whereas opioids and antipyretics effectively relieve pain, fever, and dyspnea (<a href="?chapter=72#p1103">p1103</a>).
-- **Starting or stopping dialysis:** Starting dialysis at **age over 85 years** with poor functional status and multiple chronic conditions may not extend life (<a href="?chapter=72#p1103">p1103</a>); in octogenarians and nonagenarians overall, 1-year survival is **54%**, and **87%** of nursing-home residents died or lost functional status within 1 year of starting dialysis (<a href="?chapter=83#p1296">Chapter 83, p1296</a>). Stopping maintenance dialysis is a common cause of death. Before honoring a capacitated patient's request to stop dialysis, screen for **depression** and remediable burdens, document decisional capacity, involve family and friends, document resuscitation and nutrition preferences, and arrange multidisciplinary conservative and palliative care (<a href="?chapter=83#p1294">Chapter 83, pp1294, 1296–1297</a>).
-- **Withholding versus withdrawing treatment:** Under secular bioethics, withholding and withdrawing unwanted life-prolonging treatment are **ethically equivalent**, although withdrawing feels psychologically harder (<a href="?chapter=72#p1103">p1103</a>; Harrison 22e, p. 88). In **Israel**, Dying Patient Law section 21 prohibits stopping **continuous** life-sustaining treatment (such as mechanical ventilation or continuous pacing in a pacemaker-dependent patient) if stopping could cause death, while permitting withholding initiation and not renewing **cyclic** treatments such as dialysis (see Israeli context below).
+### Israeli Dying Patient Act (2005)
+
+In Israel, the **Dying Patient Act (2005)** sets legal thresholds that differ from secular bioethics. A "dying patient" has an incurable condition with life expectancy up to 6 months. A "final stage" patient has multi-organ failure and life expectancy up to 2 weeks. The responsible physician determines this status (in hospital, the department or unit director).
+
+Competence under the Act begins at **age 17 years**. For an incapacitated dying patient, clinicians determine wishes using this hierarchy:
+
+- Valid advance directives (5-year validity).
+- A medical proxy (up to 5 years).
+- An institutional or national committee.
+- The responsible physician considering a close person's explicit affidavit or close-person guardian.
+
+Under section 21, clinicians cannot stop **continuous** life-sustaining treatment if stopping could cause death. Examples include mechanical ventilation and continuous pacing. However, clinicians may withhold or not renew cyclic treatments, such as dialysis. They may also disable an implantable cardioverter-defibrillator (ICD) per the patient's wishes.
+
+Even when competent patients decline life prolongation, clinicians reasonably urge accepting oxygen, nutrition, and fluids. In the final stage, fluids continue unless they cause harm or suffering. For dying patients, emergency life-saving care applies unless refusal is documented. In the final stage, emergency life-saving treatment may be withheld unless wishes specify otherwise.
 
 <div hidden data-study-aid="CASES ethics framework, surrogates & goals of care" data-reader-metadata="study-aid"></div>
 
+<p class="section-sources">Sources: <a href="?chapter=72#p1098">Hazzard p. 1098, 1102–1103</a>; <a href="?chapter=59#p916">Ch. 59 p. 916</a>; <a href="?chapter=83#p1294">Ch. 83 p. 1294, 1296–1297</a>; Harrison 22e, p. 88–89; Israeli Dying Patient Act (2005) &amp; Israel Medical Association guidance on ICD deactivation (2020)</p>
+
 ## Managing refractory suffering near the end of life
 
-When severe, intolerable symptoms persist near the end of life despite maximal skilled palliative care, clinicians and families must distinguish four ethically and legally distinct options (<a href="?chapter=72#p1104">p1104</a>–<a href="?chapter=72#p1106">1106</a>):
+Severe, intolerable symptoms sometimes persist near the end of life despite skilled palliative care. Clinicians and families must distinguish four ethically and legally distinct approaches.
 
-- **Palliative sedation:** last-resort **intentional lowering of consciousness** using sedating medications to relieve intractable, intolerable symptoms (such as agitated delirium, dyspnea, pain, nausea and vomiting, clot-related urinary retention, gastrointestinal pain, uncontrolled bleeding, or myoclonus) in terminally ill, comfort-focused patients. **Proportional palliative sedation** lowers awareness only as much and for as long as needed (from mild sedation to deep continuous sedation as a final step; **respite sedation** offers a time-limited trial with reassessment). Four 2014 American Academy of Hospice and Palliative Medicine (AAHPM) criteria apply: (**1**) careful interdisciplinary evaluation and treatment first, (**2**) non-sedating palliative measures have failed or are very likely to fail, (**3**) not expected to shorten time to death, and (**4**) limited to the actual or expected duration of symptoms. Sedation for existential, psychological, or spiritual distress alone remains controversial and requires interdisciplinary mental health and spiritual care input; clinicians with conscientious objections must not be forced to participate (<a href="?chapter=72#p1105">p1105</a>).
+| End-of-life option | Key definition and ethical or legal rule |
+| --- | --- |
+| **Palliative sedation** | Last-resort intentional lowering of consciousness to relieve intractable symptoms (agitated delirium, dyspnea, pain, nausea, uncontrolled bleeding, or myoclonus) in comfort-focused terminal patients |
+| **Voluntary stopping of eating and drinking (VSED)** | Voluntarily initiated by a capacitated person near the end of life; stopping eating and drinking by advance directive (SED by AD) in advanced dementia is contested |
+| **Physician aid in dying (PAD)** | Clinician supplies means or information and a capacitated patient self-administers lethal medication (also termed physician-assisted suicide [PAS]) |
+| **Euthanasia** | Another person, such as a clinician, intentionally administers a lethal agent to end life |
 
-> Current practice (not the book): The 2024 revised European Association for Palliative Care (EAPC) framework formally embeds proportionality into the definition of palliative sedation, recommends titrated sedatives (Step 1 subcutaneous or intravenous midazolam; lorazepam alternative; Step 3 propofol) rather than opioids for sedation, sets no fixed remaining life-expectancy cutoff, and separates artificial hydration decisions from sedation — [EAPC Palliative Sedation Framework, Palliat Med 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC10865771/).
+### Proportional palliative sedation
 
-- **Palliative sedation versus euthanasia:** The ethical distinction hinges on **intention** (symptom relief vs hastening death), **monitoring** (minimum depth needed for relief), and **methods** (careful titration). The American Medical Association (AMA) notes that repeated/titrated doses and continuous infusions in the medical record suggest palliative sedation, whereas a single large dose or rapidly accelerating doses out of proportion to immediate suffering may reflect intent to hasten death (<a href="?chapter=72#p1106">p1106</a>).
-- **Voluntary stopping of eating and drinking (VSED):** voluntarily initiated by a competent, capacitated person approaching the end of life due to unacceptable suffering (<a href="?chapter=72#p1104">p1104</a>–<a href="?chapter=72#p1105">1105</a>). By contrast, **stopping eating and drinking by advance directive (SED by AD)** in advanced dementia relies on contested "precedent autonomy" and is hard to implement in nursing homes; the Ethics Subcommittee of AMDA—The Society for Post-Acute and Long-Term Care Medicine advocates **comfort feeding** (assisted oral food and fluids as tolerated, stopping upon refusal or distress) based on justice, beneficence, and nonmaleficence (<a href="?chapter=72#p1105">p1105</a>).
-- **Physician aid in dying (PAD; physician-assisted suicide [PAS]) versus euthanasia:** In PAD, a physician supplies the means or information and a capacitated patient **self-administers** lethal medication; in **euthanasia**, another person (such as a clinician) intentionally administers a lethal agent to end life (<a href="?chapter=72#p1104">p1104</a>, <a href="?chapter=72#p1106">p1106</a>). Even where PAD is illegal or a clinician cannot participate, a patient raising PAD is an opportunity to explore unbearable suffering and fears about dying (<a href="?chapter=72#p1098">p1098</a>, <a href="?chapter=72#p1106">p1106</a>). In the Netherlands from 2013 to 2019, nonterminal multiple geriatric conditions accounted for **4%** of euthanasia and PAS cases (<a href="?chapter=72#p1106">p1106</a>).
+**Proportional palliative sedation** lowers awareness only as deeply and for as long as needed. Time-limited respite trials with reassessment are also an option. Four 2014 American Academy of Hospice and Palliative Medicine (AAHPM) criteria apply:
 
-> Current practice (not the book): Euthanasia remains illegal in Israel (Dying Patient Law section 19; PAS prohibited under section 20). Internationally, voluntary active euthanasia is legal not only in Belgium, the Netherlands, and Luxembourg (note the chapter prose on p. 1106 omitted Luxembourg from Table 72-4), but also in Canada (including nonterminal chronic illness since 2021), Colombia, Spain (2021), Western Australia, and New Zealand (Portugal enacted legislation in 2023 that has not entered into force after Constitutional Court Ruling 307/2025 invalidated core provisions) — Harrison 22e, Table 13-8, pp. 89–90.
+- Interdisciplinary evaluation first.
+- Failure, or expected failure, of non-sedating measures.
+- No expectation of shortening life.
+- Limitation to symptom duration.
+
+Sedation for isolated existential or spiritual distress remains controversial. It requires mental health and spiritual care input. Clinicians with conscientious objections must not be compelled to participate.
+
+> Current practice (not the book): The 2024 European Association for Palliative Care (EAPC) framework uses titrated sedatives, not opioids. It uses midazolam, lorazepam, or propofol, sets no life-expectancy cutoff, and separates hydration decisions from sedation.
+
+The ethical line between palliative sedation and euthanasia rests on **intention, monitoring, and methods**. Sedation aims for symptom relief at minimum depth with careful titration. Per the American Medical Association (AMA), repeated titrated doses and continuous infusions indicate palliative sedation. A single large dose or rapidly escalating doses disproportionate to suffering may signal intent to hasten death.
+
+### Comfort feeding and aid in dying
+
+In nursing homes, SED by AD is difficult to implement. The Society for Post-Acute and Long-Term Care Medicine favors **comfort feeding** instead. Clinicians offer assisted oral food and fluids as tolerated, stopping upon refusal or distress. This approach rests on justice, beneficence, and nonmaleficence.
+
+A patient asking about PAD invites exploring unbearable suffering and fears of dying. This holds true even where PAD is illegal or a clinician declines participation. In the Netherlands (2013–2019), nonterminal multiple geriatric conditions accounted for 4% of euthanasia and PAS cases.
+
+> Current practice (not the book): Israel’s Dying Patient Law prohibits active euthanasia (section 19) and assisted suicide (section 20), even by request. Voluntary euthanasia is legal in Canada, Spain, Colombia, Western Australia, and New Zealand.
 
 <div hidden data-study-aid="Intractable end-of-life suffering: sedation, VSED, PAD & euthanasia" data-reader-metadata="study-aid"></div>
 
+<p class="section-sources">Sources: <a href="?chapter=72#p1098">Hazzard p. 1098, 1104–1106</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10865771/">EAPC Palliative Sedation Framework, Palliat Med 2024</a>; <a href="https://me.health.gov.il/older-adult/services-rights/before-saying-goodbye/euthanasia/">Israeli Ministry of Health</a>; Harrison 22e, Table 13-8, p. 89–90</p>
+
 ## Balancing autonomy with safety: driving, firearms, and long-term care
 
-**Driving cessation.** Common medical triggers include epilepsy, stroke, dementia, visual impairment, and medication adverse effects (<a href="?chapter=72#p1106">p1106</a>). Ethical analysis weighs **patient safety**, **public safety**, and **patient confidentiality**. Counsel patients empathetically (including a written recommendation letter), document objective functional risks and referrals (social work, driving rehabilitation specialist), and follow local reporting law (<a href="?chapter=72#p1106">p1106</a>–<a href="?chapter=72#p1107">1107</a>). Where reporting is not legally mandated, obtain a release of information or weigh confidentiality against serious crash harm (<a href="?chapter=72#p1107">p1107</a>). For Israel's mandatory reporting law (age 16 years and older, Ministry of Health Circular 6/2023), see the Israeli context section below.
+Common medical triggers for **driving cessation** include epilepsy, stroke, dementia, visual impairment, and medication adverse effects. Ethical analysis balances patient safety, public safety, and confidentiality. Counsel patients empathetically and provide a written recommendation. Document objective functional risks, referrals (social work or driving rehabilitation), and reporting steps.
 
-**Firearms and dementia.** Access to household firearms increases completed suicide risk. Ask routinely about household firearms in patients with dementia or depression (<a href="?chapter=72#p1107">p1107</a>). Use the **5 Ls** counseling tool (<a href="?chapter=72#p1108">p1108</a>): **Loaded?** **Locked** (separate from ammunition)? **Little children** present? Feeling **Low** (suicide risk, e.g., Patient Health Questionnaire-2 [PHQ-2])? **Learned** (knows how to use the firearm, or dementia present)? Include the patient in counseling during mild dementia; as severity increases, involve family members only and plan safe storage, disabling, or removal ("firearm sunset").
+Follow local reporting laws carefully. In Israel, physicians must report medically unsafe drivers age 16 years or older. Traffic Ordinance section 12B and Ministry of Health Circular 6/2023 override confidentiality here. Where reporting is not mandatory, seek a release or weigh confidentiality against crash harm.
 
-**Long-term care ethics and sexual consent.** Nursing home dilemmas pit resident autonomy against beneficence, safety, and regulatory quality metrics—including refusal of care or bathing, end-of-life decisions, inclusive care for lesbian, gay, bisexual, and transgender (LGBT) residents, facility ethics committees, and surrogate research consent (<a href="?chapter=72#p1108">p1108</a>). **Sexual consent capacity** is **partner-, act-, and time-specific** (for instance, kissing versus intercourse carry different thresholds), and **there are no surrogate decision-makers for sexual relations** (<a href="?chapter=37#p549">Chapter 37, p549</a>; <a href="?chapter=72#p1108">p1108</a>–<a href="?chapter=72#p1109">1109</a>). Neither a dementia diagnosis nor intermittent partner recognition settles capacity. Assess five resident elements—recognition of partner and relationship without mistaken identity, ability to name acceptable intimate acts, ability to say "no" or physically stop unwanted contact, ability to articulate reaction if contact ends, and consistency with prior beliefs—alongside facility steps: assessing the proposed partner (cognition, awareness of wishes, coercion or undue influence), addressing family/surrogate and staff concerns, and planning for physical/cardiovascular safety and privacy (<a href="?chapter=72#p1109">p1109</a>). When a spouse feels uneasy during episodes of dementia-related confusion, discuss mutually welcome nonsexual intimacy such as holding hands, touching, or massage (<a href="?chapter=37#p549">Chapter 37, p549</a>).
+Household firearms increase completed suicide risk. Ask routinely about firearms in patients with dementia or depression. Include the patient in counseling during mild dementia. As dementia progresses, plan safe storage, disabling, or removal ("firearm sunset") with family.
+
+| 5 Ls firearm screen | Counseling focus |
+| --- | --- |
+| **Loaded** | Is the firearm kept loaded? |
+| **Locked** | Is it locked and stored separately from ammunition? |
+| **Little children** | Are young children present in the home? |
+| **Low** | Is suicide risk present (for example, Patient Health Questionnaire-2 [PHQ-2] screen)? |
+| **Learned** | Does the person know how to use it, or is dementia present? |
+
+### Long-term care and sexual consent capacity
+
+Nursing-home dilemmas pit resident autonomy against safety and quality metrics. Frequent challenges include care refusal, end-of-life choices, facility ethics committees, and surrogate research consent. Inclusive care for lesbian, gay, bisexual, and transgender (LGBT) residents is another key concern.
+
+**Sexual consent capacity** is partner-, act-, and time-specific. For example, kissing and intercourse carry different thresholds. There are no surrogate decision-makers for sexual relations. Neither a dementia diagnosis nor intermittent recognition alone settles capacity.
+
+Clinicians should assess sexual consent capacity systematically. Evaluate the resident using five core criteria:
+
+- Recognizing the partner without mistaken identity.
+- Naming acceptable intimate acts.
+- Refusing or stopping unwanted contact.
+- Explaining expected reactions if contact ends.
+- Matching the resident's prior beliefs.
+
+Facilities must also evaluate the proposed partner's cognition, awareness of wishes, and freedom from coercion. Address family and staff concerns, and plan for cardiovascular safety and privacy. When confusion distresses a spouse, suggest mutually welcome **nonsexual intimacy** such as holding hands, touching, or massage.
 
 <div hidden data-study-aid="Driving, firearms (5 Ls), sexual consent & scarce-resource triage" data-reader-metadata="study-aid"></div>
 
+<p class="section-sources">Sources: <a href="?chapter=72#p1106">Hazzard p. 1106–1109</a>; <a href="?chapter=37#p549">Ch. 37 p. 549</a>; Traffic Ordinance section 12B &amp; Israeli Ministry of Health Circular 6/2023</p>
+
 ## Resource allocation and ageism
 
-Under ordinary conditions in Western medicine, autonomy predominates; under genuine resource scarcity ("space" [intensive care unit beds], "staff," and "stuff" [ventilators, medications]), **distributive justice** carries greater weight (<a href="?chapter=72#p1109">p1109</a>). Front-line clinicians must **not** make bedside rationing decisions—doing so invites ad hoc bias (including first-come, first-served inequity) and severe moral distress. Instead, an **interdisciplinary triage committee removed from direct clinical care** should apply transparent crisis standards fairly, with retrospective review (<a href="?chapter=72#p1098">p1098</a>, <a href="?chapter=72#p1109">p1109</a>; Harrison 22e, p. 72).
+In Western medicine, autonomy predominates under ordinary conditions. Genuine scarcity of "space" (intensive care unit [ICU] beds), "staff," and "stuff" (ventilators) elevates distributive justice. Front-line clinicians must not ration at the bedside, as it invites ad hoc bias and moral distress. Instead, an **interdisciplinary triage committee** outside direct care applies transparent crisis standards with retrospective review.
 
-The chapter argues that **patient age should not factor into resource allocation** (<a href="?chapter=72#p1098">p1098</a>, <a href="?chapter=72#p1109">p1109</a>–<a href="?chapter=72#p1110">1110</a>):
+Age alone is an unjust triage criterion. Hazzard argues that **chronological age should not govern allocation** for three reasons:
 
-- Fixed upper age cutoffs ignore individual variation in short-term prognosis.
-- Long-term predicted life expectancy is imprecise and penalizes underrepresented groups whose life expectancy is shortened by social determinants of health.
-- "Life-years saved" withholds care by age-class membership rather than individual prognosis, and "fair innings" relies on contested value judgments about which life stages matter most.
-- Physiological crisis scores differ in age weighting (Modified Sequential Organ Failure Assessment [MSOFA] is non-age-based, whereas the 4C mortality score weights age heavily). In rare true ties after physiological assessment, non-age tools such as the **Clinical Frailty Scale** are gaining acceptance (<a href="?chapter=72#p1110">p1110</a>).
-- Even under scarcity, autonomy still matters: hold unpressured advance care planning discussions without pressuring older adults to decline care to conserve resources (<a href="?chapter=72#p1110">p1110</a>).
+- Upper age cutoffs ignore individual short-term prognosis.
+- Predicted life expectancy penalizes disadvantaged groups.
+- "Life-years saved" and "fair innings" rely on contested value judgments.
+
+Crisis scores also differ in how they weight age. The Modified Sequential Organ Failure Assessment (MSOFA) omits age, while the 4C mortality score weights age heavily. In rare physiological ties, non-age tools like the Clinical Frailty Scale are gaining acceptance. Clinicians must still hold unpressured advance care planning talks without urging older adults to refuse care.
+
+### Israeli crisis triage guidelines
+
+During COVID-19, the **Israel Ad Hoc COVID-19 Committee** issued crisis triage guidelines. They apply only when ICU and ventilator demand overwhelms supply. An arm's-length triage team uses a "soft utilitarian" framework. Ideally, this team includes an intensivist, geriatrician, palliative care physician, and senior nurse.
+
+| Israeli crisis triage element | Guideline rule |
+| --- | --- |
+| **Primary criteria** | Premorbid basic activities of daily living (ADLs) (flagging chair-bound, bedridden, or long-term nursing care) and severe comorbidities (heart failure, chronic renal or lung failure, diabetes, advanced cancer, or advanced dementia) |
+| **Role of age** | Chronological age alone is rejected; "biological age" serves only as an advisory tie-breaker when function and comorbidity are equal (noting borderline cases and age 85 years or older) |
+| **Priority order** | Prioritize severely ill patients likely to survive only if ventilated, followed by those whose survival rises substantially with treatment; withhold ICU/ventilation when prognosis is poor even if treated (providing active palliative care) |
+| **Upstream preparation** | Encourage advance directives or enduring power of attorney in advance; if home pulse oximetry is unavailable for dyspnea, a respiratory rate over 20 breaths/min suggests worsening |
+
+<p class="section-sources">Sources: <a href="?chapter=72#p1098">Hazzard p. 1098, 1109–1110</a>; Harrison 22e, p. 72; Clarfield et al., J Am Geriatr Soc 2020;68:1370–1375</p>
+
+## Book quirks
+
+- On p. 1106, the chapter prose omits Luxembourg when listing countries where voluntary active euthanasia is legal, whereas Table 72-4 includes Luxembourg.
 
 ## Key numbers
 
-**Capacity, disclosure, and surrogates**
+### What the exam asked
 
-- **Four** elements of decision-specific capacity: **understanding, appreciation, reasoning, and expressing a choice**; supporting cortical functions are immediate memory, language, and executive function, with **no single screening cutoff score** (<a href="?chapter=10#p151">Chapter 10, pp151–153</a>). *Asked September 2024.*
-- Dementia disclosure review (23 articles, >9,000 participants): **91%** of cognitively intact and **85%** of cognitively impaired people wanted to know; a second study showed **no increase** in depression or anxiety (<a href="?chapter=72#p1101">p1101</a>).
-- **SPIKES** six steps in order: **Setting, Perception, Invitation, Knowledge, Emotions (or Empathy), Strategy and Summary** (<a href="?chapter=72#p1102">p1102</a>). *Asked May 2024.*
-- Surrogate hierarchy: **substituted judgment** takes precedence over **best interest** whenever evidence of the patient's wishes exists (<a href="?chapter=72#p1102">pp1102–1103</a>).
+- **2025:** Disabling an ICD is legally permitted for capacitated dying patients declining life prolongation.
+- **2024:** Decision-making capacity requires understanding, appreciation, reasoning, and expressing a choice.
+- **2024:** Breaking bad news follows SPIKES: Setting, Perception, Invitation, Knowledge, Emotions, Strategy.
+- **2023:** For incapacitated dying patients, follow directives, proxy, committee, or close person's affidavit.
+- **2023:** In hospital, the Dying Patient Act "responsible physician" is the department or unit director.
+- **2023:** Before stopping dialysis in a capacitated patient, verify the refusal is not depression.
+- **2022:** In final-stage dying patients, withholding emergency care (e.g., hyperkalemia) is allowed unless requested.
+- **2020:** Scarce-ventilator triage prioritizes premorbid function, comorbidities, and biological age over chronological age.
 
-**Dialysis, end-of-life suffering, and safety**
+| Number | What it means | Asked? |
+| --- | --- | --- |
+| <= 6 months | Dying Patient Act life-expectancy cutoff despite treatment | 2025, 2023, 2022 |
+| 4 elements | Capacity criteria: understanding, appreciation, reasoning, expression | 2024 |
+| 6 steps | SPIKES protocol for breaking bad news | 2024 |
+| <= 2 weeks | Final-stage dying patient with multi-organ failure | 2023, 2022 |
+| 3 criteria | COVID-19 triage: function, comorbidities, biological age | 2020 |
+| >= 17 years | Minimum competence age under Dying Patient Act | — |
+| 5 years | Maximum validity of advance directives and medical proxy | — |
+| >= 16 years | Mandatory unsafe-driver reporting age in Israel | — |
+| 5 Ls | Firearm safety: Loaded, Locked, Little children, Low, Learned | — |
+| 54% / 87% | 1-year dialysis: 54% survival (>=80y); 87% nursing-home death/decline | — |
 
-- Dialysis withdrawal is a common end-of-life decision; before honoring a capacitated request to stop, screen for **depression** and remediable burdens, document capacity, and arrange palliative follow-up (<a href="?chapter=83#p1296">Chapter 83, pp1296–1297</a>). *Asked June 2023.*
-- Starting dialysis at **age over 85 years** with poor function and multimorbidity may not extend life (**54%** 1-year survival in octogenarians/nonagenarians; **87%** of nursing-home residents died or declined in 1 year) (<a href="?chapter=72#p1103">p1103</a>; <a href="?chapter=83#p1296">Chapter 83, p1296</a>).
-- Palliative sedation versus euthanasia hinges on **intention, monitoring, and methods**; **4%** of Dutch euthanasia/PAS cases (2013–2019) involved nonterminal multiple geriatric conditions (<a href="?chapter=72#p1106">p1106</a>).
-- Firearms **5 Ls**: **Loaded, Locked, Little children, Low, Learned** (<a href="?chapter=72#p1107">pp1107–1108</a>).
-- **Sexual consent:** partner-, act-, and time-specific; **no surrogate decision-makers** for sexual relations (<a href="?chapter=37#p549">Chapter 37, p549</a>; <a href="?chapter=72#p1108">pp1108–1109</a>).
+<p class="section-sources">Sources: <a href="?chapter=72#p1097">Hazzard p. 1097–1110</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c96af8d727732c9078673e23,mcq-3cb7ddba4d5a84d56620fbae,mcq-48a5d49ae2033ae5ac32e7a1,mcq-b548e0a478043a7ca7d21e89,mcq-77439aa8a979ace4bbc4db8e,mcq-7bd5c333fb742a1192c41f33,mcq-da1e76694d63f5b833729f75,mcq-494727bd6d0b833fa37bea32">Asked 8x · 2025, 2024, 2023, 2022, 2020</a></p>
 
 ## Israeli context
 
@@ -183,29 +328,33 @@ An arm's-length **hospital triage team**—ideally an intensivist, geriatrician,
 
 <details class="study-self-check" data-check-key="72s:recall-1"><summary>What are the five steps of the CASES approach to an ethical dilemma, and what does the first step establish?</summary>
 
-<strong>Clarify, Assemble the relevant information, Synthesize, Explain the synthesis, Support the consultation process</strong>; the first step clarifies whether the dilemma is <strong>really about ethics</strong> (a conflict in values between stakeholders) or something else, such as a legal issue (<a href="?chapter=72#p1098">pp1098–1099</a>).
+<strong>Clarify, Assemble information, Synthesize, Explain, Support</strong>; the first step distinguishes a true value conflict from non-ethical issues like legal questions. (<a href="?chapter=72#p1098">pp1098–1099</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="72s:recall-2"><summary>In the systematic review cited by the chapter, what proportion of cognitively intact and cognitively impaired people wanted to be told if they had dementia, and did disclosure increase depression or anxiety?</summary>
 
-<strong>91%</strong> of cognitively intact and <strong>85%</strong> of cognitively impaired people wanted to know; a second study found <strong>no increase in depression or anxiety</strong> after learning of a dementia diagnosis (<a href="?chapter=72#p1101">p1101</a>).
+<strong>91% (cognitively intact) and 85% (cognitively impaired) wanted disclosure</strong>; revealing a dementia diagnosis did not increase depression or anxiety. (<a href="?chapter=72#p1101">p1101</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="72s:recall-3"><summary>What are the six steps of SPIKES for breaking bad news?</summary>
 
-<strong>Setting</strong> (private, quiet room, seating, minimal distractions), <strong>Perception</strong> (ask what they understand, correct misperceptions), <strong>Invitation</strong> (ask how much and what information they want), <strong>Knowledge</strong> (warning statement, plain language, pause), <strong>Emotions</strong> (acknowledge and validate empathetically), and <strong>Strategy and Summary</strong> (summarize, answer questions, agree on next steps) (<a href="?chapter=72#p1102">p1102</a>).
+<strong>Setting, Perception, Invitation, Knowledge, Emotions, Strategy and Summary</strong>; ensure privacy, gauge understanding, ask desired detail, share plainly, validate feelings, and plan next steps. (<a href="?chapter=72#p1102">p1102</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="72s:recall-4"><summary>How do substituted judgment and best interest differ, and which takes precedence?</summary>
 
-In <strong>substituted judgment</strong> the surrogate relays the patient's known wishes ("standing in her shoes"); in <strong>best interest</strong>, used when wishes for the scenario are unknown, the surrogate objectively weighs risks, benefits, and burdens; when evidence of wishes exists, <strong>substituted judgment takes precedence</strong> (<a href="?chapter=72#p1102">pp1102–1103</a>).
+<strong>Substituted judgment takes precedence</strong> when prior wishes exist (relays patient preferences); otherwise, best interest objectively weighs risks, benefits, and burdens. (<a href="?chapter=72#p1102">pp1102–1103</a>)
 
 </details>
 
-<details class="study-self-check" data-check-key="72s:recall-5"><summary>How do secular bioethics and Israeli law compare withholding and withdrawing life-prolonging treatment?</summary>In <strong>secular bioethics</strong>, withholding and withdrawing are <strong>ethically equivalent</strong> (though withdrawing may be psychologically harder) (<a href="?chapter=72#p1103">p1103</a>). In <strong>Israel</strong>, Dying Patient Law section 21 prohibits stopping <strong>continuous</strong> life-sustaining treatment (e.g., ventilation or continuous pacing in a pacemaker-dependent patient) if stopping could cause death, while permitting withholding initiation, not renewing <strong>cyclic</strong> treatment (e.g., dialysis), and deactivating future <strong>ICD shocks</strong> while leaving pacing active (IMA 2020).</details>
+<details class="study-self-check" data-check-key="72s:recall-5"><summary>How do secular bioethics and Israeli law compare withholding and withdrawing life-prolonging treatment?</summary>
+
+<strong>Secular bioethics equates both; Israeli section 21 forbids stopping continuous treatment</strong> if fatal, yet allows withholding, not renewing cyclic care, and disabling ICD shocks. (<a href="?chapter=72#p1103">p1103</a>)
+
+</details>
 
 In <strong>secular bioethics</strong>, withholding and withdrawing are <strong>ethically equivalent</strong> (though withdrawing may be psychologically harder) (<a href="?chapter=72#p1103">p1103</a>). In <strong>Israel</strong>, Dying Patient Law section 21 prohibits stopping <strong>continuous</strong> life-sustaining treatment when stopping could cause death, while permitting withholding initiation and not renewing <strong>cyclic</strong> treatment (such as dialysis or future ICD shocks).
 
@@ -213,37 +362,67 @@ In <strong>secular bioethics</strong>, withholding and withdrawing are <strong>e
 
 <details class="study-self-check" data-check-key="72s:recall-6"><summary>What is moral distress, and what does the crescendo of moral residue lead to?</summary>
 
-Moral distress occurs when someone or something <strong>prevents clinicians from doing what they believe is right</strong>, forcing action contrary to core values; with repeated episodes moral residue rises to a higher baseline, and this crescendo can lead to <strong>burnout</strong> and to clinicians leaving their positions or professions (<a href="?chapter=72#p1100">p1100</a>).
+<strong>Preventing clinicians from doing what is right</strong> causes moral distress; rising baseline moral residue crescendos into burnout and clinicians leaving positions or professions. (<a href="?chapter=72#p1100">p1100</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="72s:recall-7"><summary>Under what four 2014 AAHPM conditions should palliative sedation be used, and on what three axes does it differ from euthanasia?</summary>
 
-(1) After <strong>careful interdisciplinary evaluation and treatment</strong>; (2) when non-sedating palliative treatments <strong>have failed or are very likely to fail</strong>; (3) where it is <strong>not expected to shorten time to death</strong>; and (4) only for the <strong>actual or expected duration of symptoms</strong> (<a href="?chapter=72#p1105">p1105</a>). It differs from euthanasia in <strong>intention, monitoring, and methods</strong> (<a href="?chapter=72#p1106">p1106</a>).
+<strong>Interdisciplinary evaluation, failed or futile non-sedating therapy, no expected life shortening, and symptom duration only</strong>; differs from euthanasia in intention, monitoring, and methods. (<a href="?chapter=72#p1105">p1105</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="72s:recall-8"><summary>Who should make scarce-resource allocation decisions, and which ethical principle gains greater weight under scarcity?</summary>
 
-An <strong>interdisciplinary triage committee removed from front-line clinical care</strong>, with decisions subject to retrospective review; under scarcity <strong>justice</strong> outweighs autonomy, although unpressured advance care planning still respects autonomy (<a href="?chapter=72#p1109">pp1109–1110</a>).
+<strong>An interdisciplinary triage committee removed from bedside care</strong> decides (with retrospective review); under scarcity, justice outweighs autonomy, while advance care planning preserves autonomy. (<a href="?chapter=72#p1109">pp1109–1110</a>)
+
+</details>
+
+
+
+<details class="study-self-check" data-check-key="72s:recall-9"><summary>What are the four elements of decision-specific capacity, and can a single cognitive cutoff score establish incapacity?</summary>
+
+<strong>Understanding, appreciation, reasoning, and expressing a choice</strong>; no single cognitive cutoff score establishes or rules out capacity, which remains decision-specific. (<a href="?chapter=72#p1099">p1099</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="72s:recall-10"><summary>What must a clinician check before honoring a capacitated older adult's request to stop maintenance dialysis?</summary>
+
+<strong>Screen for depression and remediable burdens, confirm/document capacity</strong>, involve family and friends, and arrange multidisciplinary palliative or hospice care. (<a href="?chapter=83#p1296">Ch 83 pp1296–1297</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="72s:recall-11"><summary>What outcomes occur when starting dialysis at age over 85 or in nursing-home residents?</summary>
+
+<strong>May not extend life at age >85</strong> (multimorbidity, poor function); 1-year outcomes: 54% survival (octogenarians/nonagenarians) and 87% nursing-home mortality or functional loss. (<a href="?chapter=72#p1103">p1103</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="72s:recall-12"><summary>What are the 5 Ls for counseling families about firearm safety in dementia?</summary>
+
+<strong>Loaded, Locked, Little children, Low (mood/depression), and Learned</strong> (owner experience/dementia) guide clinician screening of household firearm risk when cognitive impairment develops. (<a href="?chapter=72#p1107">pp1107–1108</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="72s:recall-13"><summary>Can a surrogate or guardian consent to sexual relations on behalf of a nursing-home resident with dementia?</summary>
+
+<strong>No</strong>; sexual consent is partner-, act-, and time-specific, so surrogates cannot consent and assist only with open communication, safety, and privacy. (<a href="?chapter=37#p549">Ch 37 p549</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="72s:recall-14"><summary>Why does Hazzard argue that chronological age should not be used to ration scarce ICU resources?</summary>
+
+<strong>Age ignores individual short-term prognosis</strong>; "life-years saved" rations by age class, and imprecise life-expectancy estimates penalize underrepresented groups (Clinical Frailty Scale breaks ties). (<a href="?chapter=72#p1109">pp1109–1110</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="72s:recall-15"><summary>What proportion of Dutch euthanasia/assisted-suicide cases (2013–2019) involved nonterminal multiple geriatric conditions?</summary>
+
+<strong>4% of cases</strong> involved nonterminal multiple geriatric syndromes, representing a small minority of Dutch euthanasia and assisted-suicide cases. (<a href="?chapter=72#p1106">p1106</a>)
 
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<details class="study-self-check" data-check-key="72s:recall-9"><summary>What are the four elements of decision-specific capacity, and can a single cognitive cutoff score establish incapacity?</summary><strong>Understanding, appreciation, reasoning, and expressing a choice</strong>; <strong>no single screening cutoff score</strong> establishes or rules out capacity (<a href="?chapter=72#p1099">p1099</a>; <a href="?chapter=10#p151">Ch 10 pp151–153</a>).</details>
-
-<details class="study-self-check" data-check-key="72s:recall-10"><summary>What must a clinician check before honoring a capacitated older adult's request to stop maintenance dialysis?</summary>Screen for <strong>depression</strong> and remediable treatment burdens, confirm and document decision-making capacity, involve family and friends, and arrange multidisciplinary palliative/hospice care (<a href="?chapter=83#p1296">Ch 83 pp1296–1297</a>).</details>
-
-<details class="study-self-check" data-check-key="72s:recall-11"><summary>What outcomes occur when starting dialysis at age over 85 or in nursing-home residents?</summary>Starting dialysis at <strong>age &gt;85</strong> with poor function and multimorbidity <strong>may not necessarily extend life</strong> (<a href="?chapter=72#p1103">p1103</a>); overall 1-year survival is <strong>54%</strong> in octogenarians/nonagenarians, and <strong>87%</strong> of nursing-home residents died or lost functional status within 1 year of starting hemodialysis (<a href="?chapter=83#p1296">Ch 83 p1296</a>).</details>
-
-<details class="study-self-check" data-check-key="72s:recall-12"><summary>What are the 5 Ls for counseling families about firearm safety in dementia?</summary><strong>Loaded, Locked, Little children, Low (mood/depression), and Learned (owner experience/dementia)</strong> (<a href="?chapter=72#p1107">pp1107–1108</a>).</details>
-
-<details class="study-self-check" data-check-key="72s:recall-13"><summary>Can a surrogate or guardian consent to sexual relations on behalf of a nursing-home resident with dementia?</summary><strong>No</strong>—sexual consent is <strong>partner-, act-, and time-specific</strong>, and <strong>there are no surrogate decision-makers for sexual relations</strong> (involve surrogates only for open communication, safety, and privacy) (<a href="?chapter=37#p549">Ch 37 p549</a>; <a href="?chapter=72#p1108">pp1108–1109</a>).</details>
-
-<details class="study-self-check" data-check-key="72s:recall-14"><summary>Why does Hazzard argue that chronological age should not be used to ration scarce ICU resources?</summary>Fixed upper age cutoffs ignore individual variation in short-term prognosis, "life-years saved" withholds care by age-class membership, and long-term life-expectancy estimates are imprecise and penalize underrepresented groups; for <strong>rare true ties</strong> after physiological assessment, non-age tools like the <strong>Clinical Frailty Scale</strong> are promising approaches gaining acceptance (<a href="?chapter=72#p1109">pp1109–1110</a>).</details>
-
-<details class="study-self-check" data-check-key="72s:recall-15"><summary>What proportion of Dutch euthanasia/assisted-suicide cases (2013–2019) involved nonterminal multiple geriatric conditions?</summary><strong>4%</strong> of cases involved nonterminal multiple geriatric syndromes (<a href="?chapter=72#p1106">p1106</a>).</details>
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
@@ -251,30 +430,20 @@ An <strong>interdisciplinary triage committee removed from front-line clinical c
 <h3 id="hams-ch05">Ham's chapter 5: Ethics</h3>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Frameworks for an ethical problem</strong></p>
 <ul>
-<li>Beyond the four principles (autonomy, beneficence, nonmaleficence, justice), Ham's uses narrative ethics (whose story and voices), virtue ethics (useful for moral distress), ethics of care (the surrogate's caring relationship) and casuistry (comparison with a paradigm case). In communal settings two more values matter: community (individual against shared needs) and authenticity (living by one's own values and habits). <span class="hams-cite">(Ham's p. 33)</span></li>
-<li>Jonsen's four topics organize a case: medical indications (beneficence, nonmaleficence), patient preferences (autonomy), quality of life, and contextual features (justice, loyalty, fairness). Several ethically defensible answers may exist for one conflict, and a root-cause review afterwards helps prevent the next one. <span class="hams-cite">(Ham's p. 34)</span></li>
-<li>Truth-telling has shifted decisively toward open disclosure; most people, with or without cognitive impairment, want to be told a diagnosis of dementia. <span class="hams-cite">(Ham's p. 32)</span></li>
+<li>Beyond the four core principles, Ham's highlights narrative ethics, virtue ethics (for moral distress), care ethics, casuistry, and communal values of community and authenticity. <span class="hams-cite">(Ham's p. 33)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Consent and decisional capacity</strong></p>
 <ul>
-<li>Informed consent needs information exchange, voluntariness and capacity. Disclosure standards compare what a reasonable clinician would say with what a reasonable patient would need. Make seeing the older patient alone a routine, so excluding family is never singled out, and reassure patients they will not be abandoned if they decline advice. <span class="hams-cite">(Ham's p. 35)</span></li>
-<li>Capacity is the ability to understand, appreciate (apply the facts to oneself), reason and express a choice; a choice alone is not enough, and declining to choose is not inability. Dementia, an abnormal cognitive screen or depression do not by themselves remove capacity. Capacity is decision-specific and the bar rises with risk: a patient unable to consent to vascular surgery may still appoint a healthcare agent. <span class="hams-cite">(Ham's p. 36)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Advance directives and surrogates</strong></p>
-<ul>
-<li>Proxy directives name a decision-maker; treatment directives (living wills) cover named states such as permanent unconsciousness and must be read in context. Because written directives alone may not raise goal-concordant care, plan in stable health and review periodically. <span class="hams-cite">(Ham's p. 37)</span></li>
-<li>Surrogates decide by the patient's known preferences and values, and otherwise by best interests. Many feel unprepared: explain the role, ask about their experience, support them, and let one skilled communicator from the team lead the conversations. <span class="hams-cite">(Ham's p. 38)</span></li>
+<li>Informed consent compares what a reasonable clinician would say with what a reasonable patient needs. Routinely see older patients alone so family exclusion feels normal, and reassure them they will not be abandoned if they decline advice. <span class="hams-cite">(Ham's p. 35)</span></li>
+<li>Capacity follows a risk-based sliding scale: a patient unable to consent to vascular surgery may still appoint a healthcare agent. Declining to choose is not incapacity. <span class="hams-cite">(Ham's p. 36)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Potentially inappropriate treatment and DNAR</strong></p>
 <ul>
-<li>Prefer "potentially inappropriate" to "futile" and always ask: futile for what goal? Physiological futility (cannot work) means do not offer; quantitative futility has been defined as failure in the last <strong>100</strong> cases, without consensus; qualitative futility is a disagreement about worth. Age alone rarely, if ever, makes a treatment inappropriate. <span class="hams-cite">(Ham's p. 38)</span></li>
-<li>Resuscitation is attempted by default unless a DNAR order exists, and a DNAR order changes no other treatment (do-not-intubate is a separate order). Discuss it with an individual survival estimate, ideally after learning the patient's goals; laws on what a surrogate may authorize differ between jurisdictions. <span class="hams-cite">(Ham's p. 39)</span></li>
+<li>Distinguish physiological futility (cannot work; do not offer), quantitative futility (defined without consensus as failure in the last <strong>100</strong> cases), and qualitative futility (disagreement over worth). <span class="hams-cite">(Ham's p. 38)</span></li>
+<li>Resuscitation proceeds by default without a do-not-attempt-resuscitation (DNAR) order. A DNAR order changes no other treatment, and do-not-intubate is a separate order. <span class="hams-cite">(Ham's p. 39)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Errors, aid in dying, nutrition and driving</strong></p>
 <ul>
-<li>After a medical error, the AMA code asks clinicians to disclose and explain it, acknowledge it with compassion, explain prevention steps, and secure continuity of care (including transfer if trust is lost); open disclosure may even lower liability payments. Nursing-home residents may suffer more preventable errors. <span class="hams-cite">(Ham's p. 40)</span></li>
-<li>Medical aid in dying (self-ingested lethal prescription) differs ethically and legally from euthanasia (where another person acts). Withholding and withdrawing, including food and fluids, are ethically equivalent in secular ethics, and AGS and PALTC advise against feeding tubes in advanced dementia. <span class="hams-cite">(Ham's p. 40)</span></li>
-<li>VSED by advance directive (no food or fluids in, say, advanced dementia) becomes a dilemma when the patient later asks to eat or drink: on a sliding scale the capacity needed to accept food is low, and many argue for honouring the present choice; staff may suffer moral distress. <span class="hams-cite">(Ham's p. 41)</span></li>
-<li>Driving with possible dementia: self-report is unreliable and clinical assessment may miss unsafe drivers, so it is ethically permissible, arguably obligatory, to involve family or report to the licensing authority as local law allows or requires. An ethics committee offers consultation, education and policy review; anyone involved in a patient's care may ask for a consultation, whose recommendations are advisory. <span class="hams-cite">(Ham's p. 41)</span></li>
+<li>After a medical error, disclose and explain it compassionately, outline prevention steps, and ensure care continuity (even transfer if trust is lost); open disclosure may reduce liability payments. <span class="hams-cite">(Ham's p. 40)</span></li>
 </ul>
 </div>

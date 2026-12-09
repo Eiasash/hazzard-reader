@@ -6,191 +6,328 @@ Aging simultaneously raises the risk of bleeding—most commonly from acquired c
 
 ## Overview of coagulation
 
-Normal hemostasis localizes thrombus formation to the site of vascular wall injury in four coordinated stages: initial **platelet plug** formation, activation of the **coagulation cascade**, regulation by **endogenous anticoagulants**, and **fibrinolysis** for clot removal (<a href="?chapter=96#p1509">p1509</a>–<a href="?chapter=96#p1510">1510</a>).
+Normal hemostasis confines clot formation to injured vessels. It operates through four coordinated stages:
 
-**Platelets.** Exposed subendothelial collagen, laminin, and microfibrils activate platelets, which adhere to **von Willebrand factor (VWF)** via **glycoprotein (GP) Ib-alpha** and aggregate by binding **fibrinogen** via **GP IIb/IIIa (integrin αIIbβ3)** to build the primary hemostatic plug (<a href="?chapter=96#p1509">p1509</a>–<a href="?chapter=96#p1510">1510</a>).
+- **Primary platelet plug** formation
+- Coagulation cascade activation
+- Endogenous anticoagulant regulation
+- Fibrinolysis
 
-**Cell-based model of coagulation.** Alongside the classic intrinsic and extrinsic pathways used to interpret laboratory tests, physiologic clotting proceeds on cell surfaces in four overlapping phases (<a href="?chapter=96#p1509">p1509</a>, <a href="?chapter=96#p1511">p1511</a>–<a href="?chapter=96#p1512">1512</a>):
-- **Initiation:** On tissue factor (TF)–bearing cells (monocytes, endothelial cells, platelets), **TF–activated factor VII (FVIIa)** (extrinsic tenase) activates **factor IX (FIX)** and **factor X (FX)**; activated FX (FXa) converts a small amount of prothrombin (factor II [FII]) to thrombin (FIIa). *(Note: the book's cell-based table misprints factor V under initiation; both the chapter text and Harrison 22e p. 470 confirm that TF–FVIIa activates FIX and FX while thrombin activates FV during amplification.)*
-- **Amplification:** That initial thrombin burst activates platelets, **factor V (FV)**, **factor VIII (FVIII)**, and **factor XI (FXI)** on the activated platelet surface.
-- **Propagation:** Activated FXI (FXIa) generates FIXa, which pairs with FVIIIa to form the **intrinsic tenase complex** (`FIXa:FVIIIa`), driving large-scale FXa generation; FXa plus FVa forms the **prothrombinase complex** (`FXa:FVa`) on activated platelets, producing a burst of thrombin that converts fibrinogen to fibrin, which **activated factor XIII (FXIIIa)** cross-links and stabilizes.
-- **Termination:** Endogenous anticoagulants confine clotting to the injured vessel: **antithrombin (AT)** inactivates thrombin and FXa; **activated protein C** with cofactor **protein S** inactivates FVa and FVIIIa; and **tissue factor pathway inhibitor (TFPI)** inhibits TF–FVIIa and FXa (<a href="?chapter=96#p1510">p1510</a>, <a href="?chapter=96#p1512">p1512</a>).
+Exposed subendothelial collagen, laminin, and microfibrils trigger platelet activation. Platelets adhere to **von Willebrand factor (VWF)** via glycoprotein (GP) Ib-alpha. They then aggregate by binding fibrinogen through GP IIb/IIIa (integrin αIIbβ3).
 
-**Fibrinolytic system.** Endothelial **tissue plasminogen activator (tPA)** converts plasminogen to **plasmin**, which cleaves cross-linked fibrin into soluble fibrin degradation products including **D-dimer**. Fibrinolysis is inhibited by **plasminogen activator inhibitor-1 (PAI-1)** (inhibits tPA) and **α2-antiplasmin (α2AP)** (inhibits plasmin) (<a href="?chapter=96#p1510">p1510</a>).
+Alongside classic laboratory pathways, physiologic clotting occurs on cell surfaces in four overlapping phases. **Tissue factor (TF)** sits on monocytes, endothelial cells, and platelets. Activated factor VII (FVIIa) binds TF to form an extrinsic tenase complex.
+
+| Phase | Key factors / complexes | Primary action |
+| :--- | :--- | :--- |
+| Initiation | TF–FVIIa (extrinsic tenase) | Activates factor IX (FIX) and factor X (FX); activated FX (FXa) generates trace thrombin (factor IIa [FIIa]) from prothrombin (factor II [FII]) |
+| Amplification | Trace thrombin on platelets | Activates platelets, factor V (FV), factor VIII (FVIII), and factor XI (FXI) |
+| Propagation | Intrinsic tenase (FIXa:FVIIIa) and prothrombinase (FXa:FVa) | Drives large-scale FXa and thrombin burst; activated factor XIII (FXIIIa) cross-links fibrin |
+| Termination | Antithrombin (AT), protein C/S, tissue factor pathway inhibitor (TFPI) | AT inhibits thrombin and FXa; activated protein C with protein S inactivates FVa and FVIIIa; TFPI blocks TF–FVIIa and FXa |
+
+Endothelial **tissue plasminogen activator (tPA)** converts plasminogen to plasmin. Plasmin then cleaves cross-linked fibrin into soluble degradation products, including D-dimer. Plasminogen activator inhibitor-1 (PAI-1) blocks tPA, whereas α2-antiplasmin (α2AP) inhibits plasmin.
+
+<p class="section-sources">Sources: <a href="?chapter=96#p1509">Hazzard p. 1509–1512</a>.</p>
 
 ## Bleeding disorders
 
 ### Aging hemostasis and clinical evaluation
 
-Bleeding risk rises with age and is most commonly driven by **acquired bleeding disorders**—affecting coagulation factors (sepsis and disseminated intravascular coagulation [DIC], liver disease, acquired hemophilia A [AHA], acquired von Willebrand syndrome, anticoagulants) or **platelet number or function** (immune thrombocytopenia [ITP], chronic kidney disease [CKD], myeloproliferative neoplasms [MPNs], drug-induced thrombocytopenia, antiplatelet agents) (<a href="?chapter=96#p1509">p1509</a>–<a href="?chapter=96#p1510">1510</a>).
+Bleeding risk rises with age and reflects primarily **acquired bleeding disorders**. These disorders impair either coagulation factors or platelet count and function:
 
-Independent of comorbidities or drugs, aging itself shifts net hemostasis toward **thrombosis** (<a href="?chapter=96#p1510">p1510</a>–<a href="?chapter=96#p1511">1511</a>): plasma **fibrinogen** rises by approximately **10 mg/dL (0.10 g/L) per decade**, **VWF** increases by approximately **10% to 20% per decade** (both associated with cardiovascular disease), and **PAI-1** increases (impairing fibrinolysis), alongside higher plasmin–antiplasmin complexes and D-dimer.
+- Factor defects: sepsis, disseminated intravascular coagulation (DIC), liver disease, acquired hemophilia A (AHA), acquired von Willebrand syndrome, and anticoagulants
+- Platelet defects: immune thrombocytopenia (ITP), chronic kidney disease (CKD), myeloproliferative neoplasms (MPNs), drug-induced thrombocytopenia, and antiplatelet agents
 
-**History and physical examination.** Clarify bleeding onset, site, spontaneous versus postprocedural or traumatic triggers, prior iron-deficiency anemia or transfusions, heavy menstrual or postpartum bleeding, family history (early childhood onset suggests an inherited disorder), recent dietary changes (dietary vitamin K deficiency), and **every prescription, over-the-counter (OTC), and herbal medication** (specifically aspirin and nonsteroidal anti-inflammatory drugs [NSAIDs]) (<a href="?chapter=96#p1511">p1511</a>). **Petechiae** (especially on the legs), epistaxis, and gingival bleeding point toward **platelet or vascular** disorders, whereas **large palpable ecchymoses, soft-tissue hematomas, hemarthroses, and extensive postprocedural bleeding** point toward **coagulation factor** disorders (<a href="?chapter=96#p1511">p1511</a>).
+Independent of disease or drugs, aging shifts net hemostasis toward **thrombosis**. Plasma fibrinogen rises by 10 mg/dL (0.10 g/L) per decade. VWF increases by 10% to 20% per decade, alongside higher PAI-1, plasmin–antiplasmin complexes, and D-dimer.
+
+A targeted bleeding history distinguishes acquired from inherited causes. Always ask about the following details:
+
+- Onset, bleeding sites, triggers, diet, and childhood or family bleeding history
+- Prior iron-deficiency anemia, transfusions, and heavy menstrual or postpartum bleeding
+- Prescription, over-the-counter (OTC), and herbal drugs, especially aspirin and nonsteroidal anti-inflammatory drugs (NSAIDs)
+
+**Petechiae**, especially on the legs, epistaxis, and gingival bleeding suggest platelet or vascular defects. By contrast, coagulation factor disorders cause palpable ecchymoses, hematomas, and hemarthroses. Extensive postprocedural bleeding also points to a factor deficiency.
 
 ### Laboratory evaluation of prolonged PT and aPTT
 
-General screening tests are platelet count, hemoglobin/hematocrit, **prothrombin time (PT)**, and **activated partial thromboplastin time (aPTT)** (<a href="?chapter=96#p1512">p1512</a>).
-- **PT** tests the **extrinsic and common pathways** (factors **VII, X, V, II, and fibrinogen**) and is the most sensitive test for factor VII deficiency. *(Note: the chapter text on p. 1512 erroneously includes factor IX among factors detected by PT; although factor IX is vitamin K–dependent, it belongs to the intrinsic pathway and prolongs the aPTT with a normal PT per p. 1513 and Harrison 22e p. 474.)*
-- **aPTT** tests the **intrinsic and common pathways** (deficiencies of, or inhibitors to, factors **II, V, VIII, IX, X, XI, and XII**, plus fibrinogen) (<a href="?chapter=96#p1512">p1512</a>).
+Initial screening measures platelet count, hemoglobin, hematocrit, **prothrombin time (PT)**, and activated partial thromboplastin time (aPTT). PT tests the extrinsic and common pathways (factors VII, X, V, II, and fibrinogen). It is most sensitive to factor VII deficiency. The aPTT tests the intrinsic and common pathways (factors II, V, VIII, IX, X, XI, XII, and fibrinogen).
 
-**Interpreting PT and aPTT patterns** (<a href="?chapter=96#p1512">p1512</a>–<a href="?chapter=96#p1513">1513</a>):
-- **Prolonged PT, normal aPTT:** vitamin K antagonist (VKA) use (intended or surreptitious), **dietary vitamin K deficiency** (common in hospitalized older adults with poor intake), factor VII deficiency (inherited or acquired), early liver disease, and early DIC. *(Note: p. 1512–1513 misprint systemic/high-dose heparin under isolated prolonged PT; unfractionated heparin characteristically prolongs the aPTT, and very high concentrations can prolong both aPTT and PT depending on reagent neutralizers, not the PT alone — Harrison 22e p. 475.)*
-- **Normal PT, prolonged aPTT:** heparin exposure (**subcutaneous heparin for VTE prophylaxis is the most common cause in hospitalized patients**), deficiencies of **factor VIII** (hemophilia A), **factor IX** (hemophilia B), **factor XI** (hemophilia C), or **factor XII** (prolongs aPTT without clinical bleeding — Harrison 22e p. 932), **von Willebrand disease (VWD)** (most common inherited bleeding disorder, affecting up to **1%** of the general population, typically causing mucocutaneous bleeding), and circulating inhibitors (**lupus anticoagulant** and **acquired factor VIII inhibitors**). Whereas hemophilia A and B usually present in childhood or young adulthood with recurrent soft-tissue and joint bleeding, **factor XI deficiency (hemophilia C)** has a **variable bleeding history, often emerging only after surgical or dental procedures** (<a href="?chapter=96#p1512">p1512</a>–<a href="?chapter=96#p1513">1513</a>).
-- **Prolonged PT and aPTT:** **supratherapeutic VKA anticoagulation** or **concomitant heparin and VKA bridging** (most common causes in older adults), end-stage liver disease, established DIC, systemic fibrinolytic therapy (e.g., tPA), accidental **rodenticide (brodifacoum)** poisoning, and inherited or acquired deficiencies/inhibitors of common-pathway factors (II, V, X) or fibrinogen (<a href="?chapter=96#p1512">p1512</a>–<a href="?chapter=96#p1513">1513</a>).
+| Test pattern | Common causes | Key clinical notes |
+| :--- | :--- | :--- |
+| Prolonged PT, normal aPTT | Vitamin K antagonist (VKA) use, dietary vitamin K deficiency, factor VII deficiency, early liver disease, early DIC | Dietary vitamin K deficiency is common in hospitalized older adults with poor intake |
+| Normal PT, prolonged aPTT | Subcutaneous (SC) heparin prophylaxis (#1 hospital cause), FVIII/FIX/FXI/FXII deficiency, von Willebrand disease (VWD), lupus anticoagulant, acquired FVIII inhibitors | VWD affects up to 1% of the population (mucocutaneous bleeding); factor XII (FXII) deficiency causes no clinical bleeding |
+| Prolonged PT and aPTT | Supratherapeutic VKA or heparin–VKA bridging (#1 older adult causes), end-stage liver disease, established DIC, systemic tPA, brodifacoum poisoning, common-pathway defects | Common-pathway deficiencies or inhibitors affect factors II, V, X, or fibrinogen |
 
-**Circulating inhibitors and acquired hemophilia A.** The **lupus anticoagulant** is the most common acquired inhibitor, prolonging the aPTT in vitro while clinically causing **thrombosis** rather than bleeding (<a href="?chapter=96#p1512">p1512</a>). By contrast, **acquired hemophilia A (AHA)** is a rare autoimmune bleeding disorder (**~1.5 cases per million/year**) caused by immunoglobulin G (IgG) autoantibodies against endogenous FVIII, predominantly affecting older adults (**median age 64–78 years**) with **up to 50%** having no identifiable underlying cause (others linked to malignancy, autoimmune disease, or pregnancy). Suspect AHA whenever an older adult without trauma or prior bleeding history develops acute **subcutaneous, gastrointestinal (GI), or muscle bleeding** (unlike congenital hemophilia, hemarthrosis is rare — Harrison 22e p. 936) with an isolated prolonged aPTT; **mortality exceeds 20%** if diagnosis is delayed or missed (<a href="?chapter=96#p1512">p1512</a>). Mixing studies fail to correct after incubation at 37 °C; treatment combines bypassing agents (activated prothrombin complex concentrate [aPCC], recombinant FVIIa, or recombinant porcine FVIII) with immunosuppression (Harrison 22e pp. 475, 936).
+Unlike hemophilia A and B, **factor XI deficiency (hemophilia C)** causes a variable bleeding history. Bleeding often appears only after surgical or dental procedures. Prevalence is high in Ashkenazi and Iraqi Jewish populations, with 6% heterozygotes.
+
+The **lupus anticoagulant** is the most common acquired inhibitor. It prolongs the aPTT in vitro but causes thrombosis rather than bleeding.
+
+### Acquired hemophilia A
+
+By contrast, **acquired hemophilia A (AHA)** is a rare autoimmune bleeding disorder. Its incidence is about 1.5 cases per million/year, with a median age of 64–78 years. Immunoglobulin G (IgG) autoantibodies target endogenous FVIII.
+
+Up to 50% of AHA cases have no identifiable cause. Other cases reflect malignancy, autoimmune disease, or pregnancy. Suspect AHA in older adults without trauma or prior bleeding who develop an isolated prolonged aPTT. Bleeding affects subcutaneous tissue, muscle, or the gastrointestinal (GI) tract, whereas hemarthrosis is rare.
+
+Delayed diagnosis carries **mortality exceeding 20%**. Mixing studies fail to correct after incubation at 37 °C. Treatment pairs immunosuppression with one of three bypassing agents:
+
+- Activated prothrombin complex concentrate (aPCC)
+- Recombinant FVIIa
+- Recombinant porcine FVIII
 
 ### Thrombocytopenia: primary ITP, drug-induced, HIT, and nonimmune causes
 
-Circulating platelets have a normal **lifespan of 7 to 10 days** (Harrison 22e pp. 921, 937; note that Hazzard p. 1513 prints "half-life" of 8 to 10 days *[sic]*). Thrombocytopenia in older adults falls into three broad mechanistic groups (<a href="?chapter=96#p1513">p1513</a>):
-- **Decreased platelet production:** nutrient deficiencies (**vitamin B12 deficiency in up to 24%** and **folate deficiency in up to 10%** of older adults), **myelodysplastic syndromes (MDS)** (median age at diagnosis **>65 years**; onset `<50` very uncommon), bone marrow failure (aplastic anemia, paroxysmal nocturnal hemoglobinuria [PNH]) or infiltration (solid malignancy, tuberculosis, sarcoidosis), medications, chronic alcohol use, and acute or chronic infection (most commonly via marrow suppression, though immune mechanisms also occur).
-- **Increased platelet destruction or consumption:** primary or secondary **ITP**, systemic lupus erythematosus (SLE), **antiphospholipid syndrome (APS)**, **heparin-induced thrombocytopenia (HIT)**, **drug-induced thrombocytopenia (DITP)**, infection, DIC, mechanical prosthetic valves, and thrombotic thrombocytopenic purpura (TTP).
-- **Sequestration and other mechanisms:** chronic liver disease, hypersplenism, **spurious thrombocytopenia (pseudothrombocytopenia)**, and **dilutional thrombocytopenia** (massive fluid resuscitation with large-volume packed red blood cell transfusions in trauma) (<a href="?chapter=96#p1513">p1513</a>, <a href="?chapter=96#p1515">p1515</a>).
+Circulating platelets have a normal **lifespan of 7 to 10 days**. Thrombocytopenia in older adults falls into three mechanistic groups.
 
-**Spurious thrombocytopenia (pseudothrombocytopenia)** occurs in about **0.1%** of adult blood samples from exogenous platelet clumping in **ethylenediaminetetraacetic acid (EDTA)** collection tubes; confirm by reviewing the peripheral blood smear for clumps and repeating the count in **citrate** (<a href="?chapter=96#p1515">p1515</a>).
+| Mechanism | Key causes |
+| :--- | :--- |
+| Decreased production | Vitamin B12 deficiency (up to 24%) and folate deficiency (up to 10%) in older adults; myelodysplastic syndromes (MDS; median age >65 years, rare <50); marrow failure (aplastic anemia, paroxysmal nocturnal hemoglobinuria [PNH]) or infiltration; drugs, alcohol, infection |
+| Increased destruction | Primary or secondary ITP, systemic lupus erythematosus (SLE), antiphospholipid syndrome (APS), heparin-induced thrombocytopenia (HIT), drug-induced thrombocytopenia (DITP), infection, DIC, mechanical valves, thrombotic thrombocytopenic purpura (TTP) |
+| Sequestration / other | Chronic liver disease, hypersplenism, spurious thrombocytopenia (pseudothrombocytopenia), dilutional thrombocytopenia after massive packed red blood cell resuscitation |
 
-**Primary ITP.** An autoimmune diagnosis of exclusion defined by isolated thrombocytopenia (**`<100 × 10⁹/L`**), with an incidence of **2 to 5 per 100,000** that rises with age (<a href="?chapter=96#p1514">p1514</a>). Petechiae, purpura, and epistaxis typically appear below **`30 × 10⁹/L`**, though many patients remain asymptomatic at `10 to 30 × 10⁹/L`. Initial evaluation includes history, physical examination, complete blood count (CBC), reticulocyte count, comprehensive metabolic panel (CMP), peripheral smear (low platelets with occasional large platelets, otherwise normal), and **human immunodeficiency virus (HIV) and hepatitis C virus (HCV)** serologies; **bone marrow examination is not routinely required** unless another unexplained cytopenia is present. For newly diagnosed primary ITP (within **3 months**) with platelets **`<30 × 10⁹/L`** who are asymptomatic or have minor mucocutaneous bleeding, first-line therapy is **prednisone 0.5–2.0 mg/kg/day** or **dexamethasone 40 mg/day for 4 days**, with close monitoring for hypertension, hyperglycemia, insomnia, depression, gastric irritation, myopathy, and osteoporosis (<a href="?chapter=96#p1514">p1514</a>).
+**Spurious thrombocytopenia (pseudothrombocytopenia)** occurs in about 0.1% of adult blood samples. It results from platelet clumping in ethylenediaminetetraacetic acid (EDTA) tubes. Confirm clumps on the peripheral smear and repeat the platelet count in citrate.
 
-**Secondary ITP and drug-induced thrombocytopenia (DITP).** Secondary ITP includes infections (HCV, HIV, influenza, *Helicobacter pylori*), autoimmune/immunodeficiency disorders (SLE, APS, IgA deficiency, common variable immunodeficiency [CVID]), and **DITP—the most common cause of thrombocytopenia in older adults**, usually evident within the **first week** of starting the culprit drug (<a href="?chapter=96#p1514">p1514</a>–<a href="?chapter=96#p1515">1515</a>). Time from drug initiation to thrombocytopenia separates the mechanism (<a href="?chapter=96#p1514">p1514</a>):
-- **`<24 hours`:** **immune-mediated** by **preexisting alloantibodies or autoantibodies** (classically GP IIb/IIIa inhibitors such as abciximab, eptifibatide, or tirofiban).
-- **`3 to 10 days`:** **immune-mediated anamnestic recall response** in a previously sensitized patient—even if no prior exposure is documented—causing abrupt, severe isolated platelet clearance (classic culprits include **trimethoprim–sulfamethoxazole [TMP–SMX]**, quinine, vancomycin, piperacillin, meropenem, gentamicin, phenytoin, furosemide, and clopidogrel).
-- **`>2 weeks`:** **nonimmune myelosuppression** (e.g., chemotherapy, prolonged linezolid or folate-antagonist marrow toxicity, usually gradual and often with other cytopenias) OR **immune-mediated primary alloimmunization** (first-time sensitization, median ~21 days — Harrison 22e p. 923).
+**Primary ITP** is an autoimmune diagnosis of exclusion defined by isolated thrombocytopenia (`<100 × 10⁹/L`). Its incidence is 2 to 5 per 100,000 and rises with age. Petechiae, purpura, and epistaxis typically appear below `30 × 10⁹/L`. However, many patients remain asymptomatic at 10 to 30 × 10⁹/L.
 
-**Heparin-induced thrombocytopenia (HIT).** Antibodies (typically IgG) against **platelet factor 4 (PF4)–heparin** complexes activate platelets via Fc receptors and trigger thrombin generation, causing platelet consumption plus **both arterial and venous thrombosis** (venous more common than arterial; nadir rarely `<20 × 10⁹/L`) (<a href="?chapter=96#p1514">p1514</a>–<a href="?chapter=96#p1515">1515</a>; Harrison 22e pp. 923, 948). HIT typically appears **5 to 14 days** after starting heparin (earlier if exposed within the past ~3 months / `<100` days), is more common with unfractionated heparin (UFH) than low-molecular-weight heparin (LMWH) and in surgical than medical patients, and is evaluated with validated clinical prediction scores (**4Ts score** or HIT Expert Probability Score) paired with PF4 immunoassays and functional assays (**serotonin release assay [SRA]** is most specific) (<a href="?chapter=96#p1514">p1514</a>–<a href="?chapter=96#p1515">1515</a>; Harrison 22e pp. 923, 948). Stop all heparins (including LMWH), start a non-heparin anticoagulant (argatroban [hepatic clearance, useful in severe CKD], bivalirudin, fondaparinux, or a direct oral anticoagulant [DOAC]), avoid platelet transfusions, and do not start warfarin until platelets recover (risk of warfarin-induced venous limb gangrene/skin necrosis — Harrison 22e p. 948).
+Initial ITP evaluation excludes secondary causes and alternative marrow disorders. Bone marrow examination is unnecessary unless another cytopenia is unexplained. Order the following baseline tests:
+
+- Complete blood count (CBC) and reticulocyte count
+- Comprehensive metabolic panel (CMP)
+- Peripheral blood smear
+- Human immunodeficiency virus (HIV) and hepatitis C virus (HCV) serologies
+
+Treat newly diagnosed ITP (`<3 months`) when platelets are `<30 × 10⁹/L` with no or minor bleeding. First-line therapy is **prednisone 0.5–2.0 mg/kg/day** or dexamethasone 40 mg/day for 4 days. Monitor older adults closely for steroid toxicities.
+
+Secondary ITP arises from infections, autoimmune conditions, or immunodeficiency disorders. Review medications carefully alongside the following non-drug causes:
+
+- Infections: HCV, HIV, influenza, and *Helicobacter pylori*
+- Autoimmune or immunodeficiency conditions: SLE, APS, immunoglobulin A (IgA) deficiency, and common variable immunodeficiency (CVID)
+
+**DITP** is the most common cause of thrombocytopenia in older adults. It usually emerges within the first week after starting a culprit drug.
+
+| Time from drug start | Mechanism | Classic culprits |
+| :--- | :--- | :--- |
+| `<24 hours` | Immune-mediated via preexisting alloantibodies or autoantibodies | GP IIb/IIIa inhibitors (abciximab, eptifibatide, tirofiban) |
+| `3 to 10 days` | Immune-mediated anamnestic recall in prior sensitization | Trimethoprim–sulfamethoxazole (TMP–SMX), quinine, vancomycin, piperacillin, meropenem, gentamicin, phenytoin, furosemide, clopidogrel |
+| `>2 weeks` | Nonimmune myelosuppression or primary immune alloimmunization (median ~21 days) | Chemotherapy, prolonged linezolid, folate antagonists |
+
+### Heparin-induced thrombocytopenia (HIT)
+
+In **HIT**, IgG antibodies target platelet factor 4 (PF4)–heparin complexes. These complexes activate platelets via Fc receptors and drive thrombin generation. Platelet consumption causes both venous and arterial thrombosis, with venous events more common. The platelet nadir rarely drops below `20 × 10⁹/L`.
+
+HIT typically appears **5 to 14 days** after starting heparin. Onset is faster after heparin exposure within 3 months (`<100` days). Risk is higher with unfractionated heparin (UFH) than low-molecular-weight heparin (LMWH). Surgical patients carry higher risk than medical patients.
+
+Suspected HIT requires clinical scoring paired with laboratory confirmation. Use the 4Ts score or HIT Expert Probability Score to estimate pretest probability. Confirm with PF4 immunoassays and functional testing; the **serotonin release assay (SRA)** is most specific.
+
+Stop all heparins immediately, including LMWH, and start a **non-heparin anticoagulant**. Avoid platelet transfusions, and defer warfarin until platelets recover to prevent venous limb gangrene. Choose among these alternatives:
+
+- Argatroban (hepatically cleared and useful in severe CKD)
+- Bivalirudin
+- Fondaparinux
+- Direct oral anticoagulant (DOAC)
 
 ### Abnormal platelet function
 
-Qualitative platelet dysfunction impairs activation, adhesion, or aggregation even with a normal platelet count (<a href="?chapter=96#p1515">p1515</a>). Implicated drugs include traditional antiplatelets (**aspirin, NSAIDs, clopidogrel, ticagrelor, dipyridamole, cilostazol**) as well as commonly prescribed medications—**nitrates, calcium channel blockers, and selective serotonin reuptake inhibitors (SSRIs)** (which increase bleeding risk rather than causing VTE). Underlying **chronic liver disease** and **acute or chronic kidney disease** (impaired adenosine diphosphate [ADP] and epinephrine aggregation and platelet adhesion) also impair platelet function independently of platelet count (<a href="?chapter=96#p1515">p1515</a>).
+Qualitative platelet dysfunction impairs activation, adhesion, or aggregation despite a normal platelet count. Multiple drug classes impair platelet function without causing venous thromboembolism (VTE):
+
+- Traditional antiplatelets: aspirin, NSAIDs, clopidogrel, ticagrelor, dipyridamole, and cilostazol
+- Other bleeding-risk drugs: **nitrates, calcium channel blockers, and selective serotonin reuptake inhibitors (SSRIs)**
+
+Underlying chronic liver disease and acute or chronic kidney disease also impair platelet function independently of platelet count. Renal dysfunction impairs platelet adhesion and aggregation mediated by adenosine diphosphate (ADP) and epinephrine.
+
+<p class="section-sources">Sources: <a href="?chapter=96#p1509">Hazzard p. 1509–1515</a>; Harrison 22e.</p>
 
 ## Venous thromboembolism
 
 ### Epidemiology, risk factors, and thrombophilias
 
-Deep vein thrombosis (DVT) and pulmonary embolism (PE)—collectively **VTE**—are common, often preventable causes of in-hospital death that remain underrecognized in older adults because presentations are frequently atypical (<a href="?chapter=96#p1515">p1515</a>). Annual VTE incidence is approximately **2 to 3 per 1,000** overall (Harrison 22e p. 939 cites 1–2 per 1,000), climbing to approximately **7 per 1,000** in adults older than **70 years** (<a href="?chapter=96#p1515">p1515</a>).
+Deep vein thrombosis (DVT) and pulmonary embolism (PE) are together termed VTE. They are common preventable causes of in-hospital death and often present atypically in older adults. Overall annual VTE incidence is 2 to 3 per 1,000. Incidence climbs to **7 per 1,000** in adults older than 70 years.
 
-**Clinical risk factors.** In patients presenting with a **first VTE episode, recent hospitalization is the most common risk factor** (<a href="?chapter=96#p1515">p1515</a>). Other major triggers include recent surgery—especially **elective hip or knee arthroplasty and hip fracture repair**—malignancy, acute infection, impaired mobility, heart failure exacerbation, chronic lung disease, central venous catheter (CVC), inflammatory bowel disease (IBD), obesity, hormonal therapy, and prior VTE. Less common risk factors include APS, **nephrotic syndrome**, MPNs, HIT, and inherited thrombophilias (<a href="?chapter=96#p1515">p1515</a>). Aging is nonmodifiable and compounds risk additively.
+In patients with a **first VTE episode**, recent hospitalization is the most common risk factor. Evaluate every patient for major and less common triggers:
 
-**Virchow's triad and hyperviscosity.** Endothelial injury (exposing TF and collagen), **venous stasis** (immobility, varicosities, valve-cusp sinuses, extrinsic tumor compression, prior incomplete DVT resolution, or **blood hyperviscosity** from polycythemia [MPN, chronic hypoxemia, dehydration] or hypergammaglobulinemia [multiple myeloma, chronic inflammation]), and hypercoagulability drive venous clot formation (<a href="?chapter=96#p1515">p1515</a>–<a href="?chapter=96#p1516">1516</a>).
+- Major triggers: recent surgery (especially hip or knee arthroplasty and hip fracture repair), malignancy, acute infection, immobility, and prior VTE
+- Medical and iatrogenic triggers: heart failure exacerbation, chronic lung disease, central venous catheter (CVC), inflammatory bowel disease (IBD), obesity, and hormonal therapy
+- Less common risks: APS, nephrotic syndrome, MPNs, HIT, and inherited thrombophilias
 
-**Inherited thrombophilias** (<a href="?chapter=96#p1516">p1516</a>):
-- **Factor V Leiden (FVL):** most common inherited thrombophilia (**5%** prevalence in unselected White populations); Arg506Gln mutation resists inactivation by activated protein C, raising VTE risk **3- to 5-fold** (incomplete penetrance—many carriers never clot).
-- **Prothrombin G20210A:** second most common (**~2%** unselected White populations); raises prothrombin levels by **30%**, conferring a **3-fold** VTE risk.
-- **Protein C, protein S, and antithrombin deficiencies:** uncommon (**0.02%–0.3%** of the population).
+**Virchow's triad** drives venous clotting through endothelial injury, venous stasis, and hypercoagulability. Venous stasis stems from immobility, varicosities, valve-cusp sinuses, or tumor compression. Incomplete DVT resolution and blood hyperviscosity (polycythemia or hypergammaglobulinemia) also slow flow.
 
-**Acquired thrombophilias** (<a href="?chapter=96#p1516">p1516</a>):
-- **Antiphospholipid syndrome (APS):** persistent circulating **antiphospholipid antibodies (aPL)**—IgG/IgM anticardiolipin, IgG/IgM anti-β2-glycoprotein I, or lupus anticoagulant—causing **arterial or venous thrombosis**, pregnancy morbidity, **thrombocytopenia** (~30% of APS patients — Harrison 22e p. 2838), and cardiac valve disease. Because acute thrombosis can cause transient positivity, **repeat an initially positive aPL test after at least 12 weeks** to confirm APS; routine screening of asymptomatic older adults is **not recommended** (<a href="?chapter=96#p1516">p1516</a>).
-- **Postmenopausal hormone replacement therapy (HRT):** raises VTE risk nearly **3-fold**, highest in the **first year**.
-- **Myeloproliferative neoplasms (polycythemia vera, essential thrombocythemia):** cause **both arterial and venous thrombosis**; patients carrying the **Janus kinase-2 (JAK2) V617F** mutation have a classic predilection for **splanchnic vein thrombosis** (hepatic, portal, splenic, and mesenteric veins).
-- **Malignancy:** confers a **4- to 7-fold** VTE risk and accounts for **up to 20%** of all VTEs; prothrombotic anticancer agents include **lenalidomide, cisplatin, and L-asparaginase** (<a href="?chapter=96#p1516">p1516</a>).
+| Thrombophilia | Prevalence / VTE risk | Key clinical feature |
+| :--- | :--- | :--- |
+| Factor V Leiden (FVL) | 5% unselected White; 3- to 5-fold risk | Arg506Gln mutation resists activated protein C; incomplete penetrance |
+| Prothrombin G20210A | ~2% unselected White; 3-fold risk | Raises prothrombin levels by 30% |
+| Protein C, protein S, AT deficiencies | 0.02%–0.3% prevalence | Uncommon inherited anticoagulant deficiencies |
+| Antiphospholipid syndrome (APS) | ~30% have thrombocytopenia | Persistent lupus anticoagulant, immunoglobulin M (IgM) or IgG anticardiolipin, or anti-β2-glycoprotein I; confirm `≥12 weeks` apart; avoid asymptomatic screening |
+| Postmenopausal hormone replacement therapy (HRT) | Nearly 3-fold risk | Highest VTE risk in the first year |
+| Myeloproliferative neoplasms | Arterial and venous thrombosis | Janus kinase-2 (JAK2) V617F mutation favors splanchnic veins (hepatic, portal, splenic, mesenteric) |
+| Malignancy | 4- to 7-fold risk (up to 20% of VTEs) | Prothrombotic drugs include lenalidomide, cisplatin, and L-asparaginase |
 
-> **Current practice: 2023 ACR/EULAR APS criteria and VKA over DOACs.** The **2023 ACR/EULAR APS classification criteria** require ≥1 positive aPL within 3 years of a clinical criterion plus **≥3 clinical points** (6 weighted domains, including unexplained thrombocytopenia **`20–130 × 10⁹/L`** = 2 points) and **≥3 laboratory points** (persistent LA or moderate/high-titer IgG/IgM aCL or anti-β2GPI confirmed **≥12 weeks** apart). For thrombotic APS—especially triple-positive aPL or prior arterial thrombosis—**warfarin (VKA)** is standard therapy; DOACs increase recurrent arterial thrombosis compared with warfarin (TRAPS trial; Harrison 22e pp. 2838–2839). [2023 ACR/EULAR APS Criteria](https://pubmed.ncbi.nlm.nih.gov/37635643/) · [EULAR APS Recommendations, 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC11034817/).
+> Current practice (not the book): Warfarin is preferred over DOACs for thrombotic APS (especially triple-positive or arterial thrombosis). Updated 2023 classification criteria score unexplained thrombocytopenia (20–130 × 10⁹/L) and persistent antibodies ≥12 weeks apart.
 
 ### Clinical presentation and chronic sequelae
 
-Lower-extremity DVT is classified as **proximal** (popliteal, femoral, or iliac veins—typically causing asymmetrical swelling, tenderness, erythema, and engorged collateral veins) or **distal** (calf veins only: gastrocnemius, soleal, peroneal, or posterior tibial—representing **up to 50%** of leg DVTs and often minimally symptomatic or asymptomatic) (<a href="?chapter=96#p1516">p1516</a>). Upper-extremity deep veins include the brachial, axillary, subclavian, and brachiocephalic veins; superficial venous thrombosis (SVT) produces localized tenderness, erythema, warmth, and a palpable cord (<a href="?chapter=96#p1516">p1516</a>–<a href="?chapter=96#p1517">1517</a>). Acute PE ranges from asymptomatic or mild dyspnea to pleuritic chest pain, hemoptysis, tachypnea, tachycardia, syncope, hypoxemia, or sudden death; DVT symptoms occur in **>40%** of acute PE patients and simultaneous DVT is found in **up to 60%** (<a href="?chapter=96#p1517">p1517</a>–<a href="?chapter=96#p1518">1518</a>).
+Lower-extremity DVT is classified as **proximal** or distal. Proximal DVT affects popliteal, femoral, or iliac veins, causing asymmetrical swelling, tenderness, erythema, and collateral veins. Distal DVT affects gastrocnemius, soleal, peroneal, or posterior tibial veins. It accounts for up to 50% of leg DVTs and is often minimally symptomatic.
 
-**Chronic VTE complications** (<a href="?chapter=96#p1517">p1517</a>):
-- **Post-thrombotic syndrome (PTS):** most frequent complication of DVT, affecting **20% to 50%** of patients **1 to 2 years** post-DVT (chronic pain, heaviness, edema, induration, hyperpigmentation, and **venous ulcerations in 5%–10%**).
-- **Chronic thromboembolic pulmonary hypertension (CTEPH):** occurs after **0.4% to 6.2%** of PEs, causing chronic dyspnea and fatigue that can progress to right heart failure and death if untreated.
+Upper-extremity deep veins include the brachial, axillary, subclavian, and brachiocephalic veins. **Superficial venous thrombosis (SVT)** causes localized tenderness, erythema, warmth, and a palpable cord.
+
+Acute PE ranges from mild dyspnea to pleuritic chest pain, hemoptysis, tachypnea, tachycardia, syncope, hypoxemia, or sudden death. DVT symptoms occur in `>40%` of acute PE patients. Simultaneous DVT is detected in up to **60%** of cases.
+
+**Post-thrombotic syndrome (PTS)** develops in 20% to 50% of patients 1 to 2 years after DVT. It causes chronic pain, edema, hyperpigmentation, and venous ulcers in 5% to 10%. Chronic thromboembolic pulmonary hypertension (CTEPH) follows 0.4% to 6.2% of PEs. Untreated CTEPH can progress to right heart failure.
 
 ### Diagnosis of deep vein thrombosis
 
-Clinical assessment alone is inaccurate—only about **20%** of evaluated patients have DVT—so pair a validated pretest probability model with D-dimer and imaging (<a href="?chapter=96#p1517">p1517</a>).
+Clinical assessment alone confirms DVT in only about 20% of evaluated patients. Pair pretest probability with D-dimer testing and imaging. The **two-level Wells DVT model** assigns +1 point for each of nine clinical variables. Subtract 2 points if an alternative diagnosis is at least as likely.
 
-**Wells DVT model (two-level).** Award **+1 point** each for 9 variables: active cancer (ongoing, within 6 months, or palliative); leg paralysis, paresis, or recent plaster immobilization; recently bedridden `>3 days` or major surgery within `4 weeks` *(modified Wells / Harrison 22e p. 2159 uses `<12 weeks`)*; localized deep venous tenderness; entire leg swollen; calf swelling **`>3 cm`** measured **`10 cm` below the tibial tuberosity**; asymmetric pitting edema; nonvaricose collateral superficial veins; and history of DVT. Subtract **−2 points** if an alternative diagnosis is at least as likely. **Cutoff: `<2` = DVT unlikely; `≥2` = DVT likely** (note: **exact 2 is likely**) (<a href="?chapter=96#p1517">p1517</a>).
+A Wells DVT score `<2` indicates DVT unlikely. A score `≥2` (including exact 2) indicates DVT likely. The nine +1-point variables are:
 
-**Diagnostic pathway and imaging** (<a href="?chapter=96#p1517">p1517</a>–<a href="?chapter=96#p1518">1518</a>):
-- **DVT unlikely (`<2`):** check **D-dimer** first. A negative D-dimer safely **excludes DVT**; a positive D-dimer requires **compression ultrasonography (CUS)** (a negative two-point CUS in an unlikely patient safely excludes DVT).
-- **DVT likely (`≥2`):** perform **CUS** first. Loss of complete venous compressibility confirms thrombus. If initial CUS is negative, measure **D-dimer**; if D-dimer is negative, DVT is essentially excluded, whereas if D-dimer is positive, **repeat CUS in 1 week**—especially when initial imaging was simplified **two-point CUS** (common femoral and popliteal veins) rather than **whole-leg CUS**. Whole-leg CUS avoids repeat scanning but frequently detects isolated distal DVT, most of which resolves spontaneously without proximal extension, risking overtreatment bleeding in older adults.
-- **Magnetic resonance (MR) venography:** reserved when CUS is inconclusive or infeasible (e.g., severe obesity).
+- Active cancer (ongoing, within 6 months, or palliative)
+- Leg paralysis, paresis, or plaster immobilization
+- Bedridden `>3 days` or major surgery within 4 weeks
+- Localized deep venous tenderness
+- Entire leg swollen
+- Calf swelling `>3 cm` measured 10 cm below the tibial tuberosity
+- Asymmetric pitting edema
+- Nonvaricose collateral veins
+- Prior DVT
 
-> **Current practice: ADJUST-DVT (2026) prospective validation of age-adjusted D-dimer for DVT.** Hazzard p. 1517 notes that an age-adjusted D-dimer for DVT (`NCT02384135`) was awaiting prospective validation. In the multicenter **ADJUST-DVT** management study (*JAMA* 2026; *n* = 3,205 emergency outpatients with suspected DVT), applying **`age × 10 µg/L`** (`ng/mL`) at age **≥50 years** (with a `500 µg/L` assay) alongside the Wells score yielded **0%** (95% CI, 0%–2.3%) 3-month VTE failures among patients ruled out between `500 µg/L` and their age-adjusted cutoff, and tripled negative D-dimer rates in adults **≥75 years** (**8.7% → 26.1%**) with zero false negatives. [ADJUST-DVT, *JAMA* 2026](https://pubmed.ncbi.nlm.nih.gov/41490105/).
+When DVT is **unlikely (`<2`)**, measure D-dimer first. A negative D-dimer safely excludes DVT. A positive D-dimer requires compression ultrasonography (CUS).
+
+When DVT is **likely (`≥2`)**, perform CUS first. If CUS is negative, measure D-dimer and repeat CUS in 1 week if D-dimer is positive. Repeat scanning matters especially after two-point CUS, whereas whole-leg CUS detects many self-resolving distal DVTs. Reserve magnetic resonance (MR) venography for inconclusive or infeasible CUS.
+
+> Current practice (not the book): ADJUST-DVT (2026) paired the Wells score with age-adjusted D-dimer (age × 10 µg/L at ≥50 years, 500 µg/L assay). It excluded DVT with 0% 3-month failures and tripled negative results at ≥75 years.
 
 ### Diagnosis of pulmonary embolism
 
-**Wells PE model (two-level).** Award **3.0 points** each for signs/symptoms of DVT and alternative diagnosis less likely than PE; **1.5 points** each for heart rate **`>100 beats/min`**, immobilization or surgery in the previous **4 weeks**, and prior DVT or PE; and **1.0 point** each for **hemoptysis** and **active cancer**. **Cutoff: `≤4` = PE unlikely; `>4` = PE likely** (note: **exact 4 remains unlikely**, and oxygen saturation is **not** a Wells variable) (<a href="?chapter=96#p1518">p1518</a>–<a href="?chapter=96#p1519">1519</a>).
+The **two-level Wells PE model** stratifies pretest probability before D-dimer or imaging. A score `≤4` (including exact 4) means PE unlikely, while `>4` means PE likely. Oxygen saturation is not part of the score.
 
-**D-dimer and imaging** (<a href="?chapter=96#p1519">p1519</a>):
-- **PE unlikely (`≤4`) + negative D-dimer** safely excludes PE. For outpatients aged **≥50 years**, the prospectively validated **age-adjusted D-dimer cutoff is `age (years) × 10 µg/L`** (equivalent to `ng/mL`) for assays with a conventional **`500 µg/L`** threshold (may not generalize to all assays).
-- **PE unlikely with positive D-dimer** or **any PE likely (`>4`)** requires definitive pulmonary vascular imaging.
-- **Chest radiography:** usually normal in acute PE; primarily excludes mimics (pneumonia, pneumothorax). Classic infrequent findings are focal oligemia (**Westermark sign**), pleural-based wedge opacity (**Hampton hump**, pulmonary infarct), and hilar enlargement.
-- **Computed tomographic pulmonary angiography (CTPA):** primary imaging test for suspected PE unless contraindicated (**severe renal insufficiency or contrast allergy**); also identifies **right ventricular (RV) dilation** for risk stratification and alternative thoracic diagnoses. Rising detection of **subsegmental PE** with multidetector CT has not been matched by lower mortality, raising concern for overtreatment.
-- **Ventilation–perfusion (V/Q) lung scanning:** useful when CTPA is contraindicated (severe renal insufficiency, contrast allergy); interprets best with a normal chest radiograph and pretest probability (high clinical + high-probability scan = **96%** PE; low clinical + low-probability scan = **4%** PE; normal perfusion essentially excludes PE; many older adults have nondiagnostic scans).
+| Wells PE points | Clinical variables |
+| :--- | :--- |
+| 3.0 points each | Clinical signs or symptoms of DVT; alternative diagnosis less likely than PE |
+| 1.5 points each | Heart rate `>100 beats/min`; immobilization or surgery within 4 weeks; prior VTE |
+| 1.0 point each | Hemoptysis; active cancer |
+
+A PE-unlikely score (`≤4`) with a negative D-dimer safely excludes PE. For outpatients aged **≥50 years**, use `age × 10 µg/L` (`ng/mL`) on 500 µg/L assays. Pulmonary imaging is required when D-dimer is positive or PE is likely (`>4`).
+
+**Computed tomographic pulmonary angiography (CTPA)** is the primary imaging test for suspected PE. It also detects right ventricular (RV) dilation, but severe renal insufficiency or contrast allergy limits use. Chest radiography mainly excludes mimics and rarely shows Westermark sign or Hampton hump. Rising multidetector computed tomography (CT) detection of subsegmental PE raises overtreatment concerns without lowering mortality.
+
+Use **ventilation–perfusion (V/Q)** scanning when CTPA is contraindicated. High clinical suspicion plus a high-probability scan gives 96% PE probability, whereas low plus low gives 4%. A normal perfusion scan excludes PE. However, older adults frequently have nondiagnostic V/Q scans.
 
 ### Treatment of venous thromboembolism
 
-**Home versus hospital care.** Uncomplicated DVT is generally treated safely at home (reducing PE, recurrent DVT, and major bleeding vs inpatient care), unless comorbidities, high bleeding risk, or limited home/financial support warrant admission (<a href="?chapter=96#p1519">p1519</a>). Low-risk acute PE may also be managed as an outpatient using the **Pulmonary Embolism Severity Index (PESI)** or **simplified PESI** (estimating 30-day mortality) plus clinical judgment (<a href="?chapter=96#p1519">p1519</a>–<a href="?chapter=96#p1520">1520</a>).
+Uncomplicated DVT is usually treated safely at home unless comorbidities, bleeding risk, or limited support require admission. Low-risk acute PE may also be managed at home. Use the **Pulmonary Embolism Severity Index (PESI)** or simplified PESI alongside clinical judgment.
 
-**Parenteral anticoagulants and warfarin** (<a href="?chapter=96#p1520">p1520</a>):
-- **Unfractionated heparin (UFH):** preferred in **severe renal insufficiency** or **high bleeding risk requiring rapid reversibility** (extrarenal clearance, short half-life 30–60 minutes, reversible with protamine). Typical IV regimen: **80 U/kg bolus**, then **18 U/kg/h infusion**, monitoring aPTT or anti-Xa **every 6 hours** until stable (**anti-Xa target 0.35–0.7 U/mL** [Harrison 22e p. 947: `0.3–0.7 U/mL`]; typically **1.5–2.5×** control aPTT). Fixed-dose SC alternative (less common): **333 U/kg** load, then **250 U/kg q12h** without routine monitoring.
-- **LMWH:** weight-based SC dosing without routine monitoring in most patients; associated with **fewer thrombotic complications, less major bleeding, and lower mortality** than UFH, though renally cleared.
-- **Warfarin:** narrow therapeutic window (**target international normalized ratio (INR) 2.0–3.0**), heightened sensitivity and polypharmacy interactions in older adults. Because antithrombotic action is delayed, **overlap with parenteral UFH or LMWH for at least 5 days AND until INR is `>2.0` for at least 24 hours** (Harrison 22e p. 952: at least 2 consecutive days) (<a href="?chapter=96#p1520">p1520</a>).
+**Unfractionated heparin** is preferred in severe renal insufficiency or high bleeding risk needing rapid protamine reversal. Its half-life is 30–60 minutes. Give an IV 80 U/kg bolus followed by 18 U/kg/h, monitored every 6 hours. Target anti-Xa 0.35–0.7 U/mL or 1.5–2.5× control aPTT.
 
-> **Current practice: Avoid routine warfarin loading/bolus doses.** Per FDA warfarin prescribing information (2026) and the CHEST 2022 Perioperative Antithrombotic Guideline, **routine warfarin loading or bolus doses are not recommended**—they increase hemorrhagic and other complications (and can transiently deplete protein C) without offering faster clot protection. Consider lower initiation and maintenance doses in older or debilitated adults, and after perioperative interruption resume warfarin at the patient's **usual maintenance dose** once hemostasis is secured. [CHEST 2022 Perioperative Guideline](https://pubmed.ncbi.nlm.nih.gov/35964704/).
+Fixed-dose SC UFH (333 U/kg load, then 250 U/kg every 12 hours) is a less common alternative. **LMWH** provides weight-based SC dosing without routine monitoring. Compared with UFH, LMWH reduces thrombotic complications, major bleeding, and mortality, though it is renally cleared.
 
-**Direct oral anticoagulants (DOACs).** Across phase III VTE trials (RE-COVER I–II, EINSTEIN DVT–PE, AMPLIFY, HOKUSAI), subgroup meta-analysis at age **≥75 years** showed DOACs reduced both **VTE recurrence (RR 0.55, 95% CI 0.38–0.82)** and **major bleeding (RR 0.39, 95% CI 0.17–0.90)** compared with warfarin, with fewer interactions and no routine monitoring (<a href="?chapter=96#p1520">p1520</a>):
-- **Apixaban** (factor Xa inhibitor, **no parenteral lead-in**): **10 mg twice daily for 7 days**, then **5 mg twice daily** (book renal column: no dose adjustment).
-- **Rivaroxaban** (factor Xa inhibitor, **no parenteral lead-in**, take with food): **15 mg twice daily for 21 days**, then **20 mg daily** (book renal column: avoid if `CrCl <30 mL/min`).
-- **Dabigatran** (direct thrombin inhibitor, **after 5 days of parenteral anticoagulation**): **150 mg twice daily** (avoid if `CrCl ≤30 mL/min`; book prints `<30`).
-- **Edoxaban** (factor Xa inhibitor, **after 5 days of parenteral anticoagulation**): **60 mg daily**, reduced to **30 mg daily** for `CrCl 15–50 mL/min`; avoid if `CrCl <15 mL/min` (<a href="?chapter=96#p1520">p1520</a>).
+**Warfarin** requires parenteral UFH or LMWH overlap to reach a target international normalized ratio (INR) of 2.0–3.0. Continue overlap for at least 5 days AND until INR remains `>2.0` for at least 24 hours.
 
-> **Current practice: FDA DOAC VTE boundaries, extended reduced-dose DOACs, cancer-associated VTE, and perioperative holds.** Current FDA VTE labels specify: (1) **rivaroxaban** with food down to `CrCl ≥15 mL/min` (EINSTEIN excluded `<30 mL/min`, so observe closely for bleeding at `15 to <30 mL/min`); (2) **dabigatran** strictly at **`CrCl >30 mL/min`** after **5–10 days** of parenteral therapy; (3) **edoxaban** reduced to **30 mg daily** not only for `CrCl 15–50 mL/min` but also for **body weight `≤60 kg`** or certain **potent P-glycoprotein (P-gp) inhibitors**; and (4) **extended secondary VTE prevention** after `≥6 months` using **apixaban 2.5 mg twice daily** or **rivaroxaban 10 mg daily** (Harrison 22e p. 953). For **cancer-associated VTE**, oral factor Xa inhibitors (apixaban, edoxaban, rivaroxaban) or LMWH are preferred over warfarin, favoring LMWH or apixaban in unresected luminal GI/GU cancers (ASH 2021; Harrison 22e p. 2163). For elective procedures requiring interruption (PAUSE 2019; CHEST 2022), hold apixaban/rivaroxaban/edoxaban **1 day** (low/moderate bleeding risk) or **2 days** (high risk), and dabigatran **1–2 days** (`CrCl ≥50`) or **2–4 days** (`CrCl <50`), **without routine heparin bridging**. [ASH 2020 VTE](https://pubmed.ncbi.nlm.nih.gov/33007077/) · [ASH 2021 Cancer VTE](https://pubmed.ncbi.nlm.nih.gov/33570602/) · [PAUSE, 2019](https://pubmed.ncbi.nlm.nih.gov/31380891/).
+> Current practice (not the book): Routine warfarin loading or bolus doses are not recommended because they increase bleeding without faster clot protection. Use lower starting doses in older or debilitated adults and resume usual maintenance postoperatively.
 
-**Thrombolytic therapy and duration of anticoagulation** (<a href="?chapter=96#p1520">p1520</a>–<a href="?chapter=96#p1521">1521</a>):
-- **Acute PE thrombolysis:** Systemic thrombolysis may be warranted for **hemodynamic compromise** (`systolic blood pressure [SBP] <90 mm Hg` or a drop `≥40 mm Hg` from baseline). In submassive PE (RV dysfunction without hypotension), **PEITHO** showed less hemodynamic decompensation without mortality benefit, at the cost of marked major bleeding and hemorrhagic stroke—particularly at age **`>75 years`** (a **relative contraindication** to thrombolysis).
-- **Acute proximal DVT catheter-directed thrombolysis (CDT):** Not routinely recommended to prevent PTS. In **ATTRACT**, adding CDT did not reduce overall PTS (**RR 0.96**) and increased 10-day major bleeding (**1.7% vs 0.3%**); **CaVenT** showed a **14.4%** absolute PTS reduction at 2 years in selected iliofemoral DVT, but **both trials excluded patients aged `>75 years`**.
-- **Duration of anticoagulation:** VTE provoked by a **transient reversible** risk factor (surgery, trauma) requires **3 months**. **Unprovoked VTE** carries nearly **20% recurrence at 2 years** and **30% at 8 years**; reserve extended therapy (`>3 months`) for unprovoked VTE with low–moderate bleeding risk (and recurrent unprovoked VTE even with high bleeding risk), and reassess net clinical benefit **annually** (<a href="?chapter=96#p1521">p1521</a>). Contemporary guidelines (ASH 2020; CHEST 2021; Harrison 22e p. 2163) also favor extended therapy for VTE provoked by **persistent** risk factors (e.g., active cancer, APS, IBD).
+Across VTE trials, **DOACs** outperform warfarin in adults aged ≥75 years. They reduced VTE recurrence (relative risk [RR] 0.55, 95% confidence interval [CI] 0.38–0.82). Major bleeding also fell (RR 0.39, 95% CI 0.17–0.90).
+
+| DOAC (class) | Acute VTE regimen | Renal / clinical notes |
+| :--- | :--- | :--- |
+| Apixaban (FXa inhibitor) | 10 mg twice daily × 7 d, then 5 mg twice daily | No parenteral lead-in; no renal dose adjustment in VTE table |
+| Rivaroxaban (FXa inhibitor) | 15 mg twice daily × 21 d, then 20 mg daily (with food) | No parenteral lead-in; avoid if creatinine clearance (CrCl) `<30 mL/min` |
+| Dabigatran (thrombin inhibitor) | 150 mg twice daily after 5 d parenteral therapy | Avoid if CrCl `≤30 mL/min` |
+| Edoxaban (FXa inhibitor) | 60 mg daily after 5 d parenteral therapy | Reduce to 30 mg daily if CrCl 15–50 mL/min; avoid if `<15 mL/min` |
+
+> Current practice (not the book): After ≥6 months of VTE therapy, reduced-dose apixaban (2.5 mg twice daily) or rivaroxaban (10 mg daily) prevents recurrence. Prefer DOACs or LMWH in cancer VTE; hold DOACs perioperatively without routine bridging.
+
+Systemic thrombolysis is reserved for acute PE with hemodynamic compromise. Criteria are **systolic blood pressure (SBP) `<90 mm Hg`** or a drop `≥40 mm Hg`. In submassive PE (PEITHO), thrombolysis reduced decompensation without lowering mortality. It increased hemorrhagic stroke, especially at age `>75 years` (a relative contraindication).
+
+Catheter-directed thrombolysis (CDT) is not routinely recommended for proximal DVT. In ATTRACT, CDT gave no overall PTS reduction (RR 0.96) and raised **10-day major bleeding** (1.7% vs 0.3%). Moreover, both ATTRACT and CaVenT excluded adults aged `>75 years`.
+
+Transient provoked VTE requires **3 months** of anticoagulation. Unprovoked VTE recurs in ~20% at 2 years and 30% at 8 years. Extended therapy (`>3 months`) is warranted when bleeding risk is low to moderate, with annual reassessment.
 
 ### Bleeding risk assessment and anticoagulant reversal
 
-Anticoagulated older adults experience a **3% to 5% annual major bleeding rate** versus **1% to 2%** in younger adults (<a href="?chapter=96#p1521">p1521</a>). Assess baseline renal and hepatic function, platelet count, and concomitant medications before starting and periodically thereafter.
+Anticoagulated older adults experience a **3% to 5%** annual major bleeding rate versus 1% to 2% in younger adults. Assess renal and hepatic function, platelet counts, and concomitant medications at baseline and periodically.
 
-**HAS-BLED score and modifiable risk reduction.** HAS-BLED assigns 1 point each for **H**ypertension (`SBP >160 mm Hg`), **S**troke, **B**leeding history (hospitalization, hemoglobin drop **`>2 g/dL`** [`>20 g/L`; note book footnote prints `>2 g/L` *[sic]*], or transfusion), **L**abile INR (time in therapeutic range [TTR] **`<60%`**, irrelevant for DOACs), and **E**lder (`age >65`), plus **1 or 2 points** each for **A**bnormal liver (cirrhosis, bilirubin `>2× ULN`, transaminases/alkaline phosphatase `>3× ULN`) or kidney function (dialysis, transplant, or creatinine `≥2.26 mg/dL` [`≥200 µmol/L`]) and **D**rugs (antiplatelets/NSAIDs) or alcohol (`>8 drinks/week`) (<a href="?chapter=96#p1521">p1521</a>). **Use bleeding scores to eliminate modifiable risks—NOT to withhold needed anticoagulation:** stop unindicated antiplatelets, replace NSAIDs with acetaminophen or a selective cyclooxygenase-2 (COX-2) inhibitor, control blood pressure, evaluate frequent falls, consider a proton pump inhibitor (PPI) or histamine-2 receptor antagonist (H2RA) for prior GI bleeding, and refer to an **anticoagulation/thrombosis clinic** (or switch from VKA to a DOAC for labile TTR) (<a href="?chapter=96#p1521">p1521</a>–<a href="?chapter=96#p1522">1522</a>).
+The **HAS-BLED** score estimates bleeding risk during anticoagulation. It assigns 1 point each for clinical risks and 1–2 points for organ dysfunction or exposures:
 
-**Reversal agents** (<a href="?chapter=96#p1522">p1522</a>):
-- **UFH / LMWH:** **protamine sulfate** reverses UFH (and partially reverses LMWH).
-- **Warfarin:** **vitamin K** reverses over ~**24 hours** (IV partial recovery 8–10 hours); **four-factor prothrombin complex concentrate (4F-PCC)** provides **immediate reversal** for life-threatening bleeding or urgent surgery (always paired with IV vitamin K 5–10 mg for sustained effect — Harrison 22e p. 952).
-- **Dabigatran:** **idarucizumab** (humanized monoclonal antibody fragment) rapidly neutralizes dabigatran in life-threatening/uncontrolled bleeding or emergency surgery.
-- **Factor Xa inhibitors (rivaroxaban, apixaban):** Hazzard p. 1522 describes **andexanet alfa** (recombinant inactive factor Xa decoy protein, granted accelerated approval in 2018) while noting formulary barriers and the then-recruiting postmarketing trial (`NCT03661528`).
+| HAS-BLED points | Risk factors |
+| :--- | :--- |
+| 1 point each | Hypertension (`SBP >160 mm Hg`); stroke; bleeding history (hospitalization, hemoglobin drop `>2 g/dL` [`>20 g/L`], or transfusion); labile INR (time in therapeutic range [TTR] `<60%`); elder (`age >65`) |
+| 1–2 points each | Abnormal liver (cirrhosis, bilirubin `>2×` upper limit of normal [ULN], transaminases/alkaline phosphatase `>3× ULN`) or kidney function (dialysis, transplant, creatinine `≥2.26 mg/dL` [`≥200 µmol/L`]); drugs (antiplatelets/NSAIDs) or alcohol (`>8 drinks/week`) |
 
-> **Current practice: December 2025 withdrawal of andexanet alfa and use of 4F-PCC.** In the **ANNEXA-I** trial (*NEJM* 2024; `NCT03661528`), andexanet alfa improved 12-hour hematoma control versus usual care (85.5% PCC) but doubled thrombotic events (**14.6% vs 6.9%**) and 30-day thrombosis-related death (**2.5% vs 0.9%**) without improving mortality or functional outcomes; andexanet alfa was **withdrawn in December 2025**. **Four-factor PCC (4F-PCC)** is used for urgent life-threatening bleeding on rivaroxaban or apixaban. [ANNEXA-I, *NEJM* 2024](https://pubmed.ncbi.nlm.nih.gov/38749032/).
+Use bleeding scores to **correct modifiable risks rather than withhold anticoagulation**. Address these factors proactively:
+
+- Stop unindicated antiplatelets and replace NSAIDs with acetaminophen or a selective cyclooxygenase-2 (COX-2) inhibitor
+- Control blood pressure and evaluate fall risk
+- Consider a proton pump inhibitor (PPI) or histamine-2 receptor antagonist (H2RA) for prior GI bleeding
+- Refer to an anticoagulation clinic or switch labile VKA therapy to a DOAC
+
+| Anticoagulant | Reversal agent | Key clinical note |
+| :--- | :--- | :--- |
+| UFH / LMWH | Protamine sulfate | Fully reverses UFH; partially reverses LMWH |
+| Warfarin | Vitamin K + four-factor prothrombin complex concentrate (4F-PCC) | Vitamin K reverses over ~24 h (IV partial 8–10 h); 4F-PCC + IV vitamin K 5–10 mg gives immediate reversal |
+| Dabigatran | Idarucizumab | Humanized monoclonal antibody fragment for rapid neutralization in emergency bleeding or surgery |
+| Factor Xa inhibitors | Andexanet alfa (book) / 4F-PCC (current practice) | See current practice update below |
+
+> Current practice (not the book): In ANNEXA-I, andexanet alfa improved hematoma control in factor Xa inhibitor intracerebral hemorrhage versus usual care (mostly 4F-PCC). However, it increased thrombosis without improving 30-day mortality or functional outcomes; 4F-PCC remains standard.
 
 ### Primary VTE prophylaxis
 
-Evaluate every hospitalized older adult for VTE prophylaxis individually (<a href="?chapter=96#p1522">p1522</a>). For hospitalized medical patients, the **Padua Prediction Score** assigns:
-- **3 points each (4 items):** active malignancy (Barbar 2010: local/distant metastases and/or chemotherapy or radiotherapy within 6 months; book prints ongoing treatment or within 6 months), previous VTE, immobilization **`≥3 days`**, known thrombophilia.
-- **2 points (1 item):** surgery and/or trauma within **`≤1 month`** (book prints "recent").
-- **1 point each (6 items):** age **`≥70 years`**, cardiac or respiratory failure, acute ischemic stroke or myocardial infarction, acute infection or rheumatologic disease, obesity (**`BMI ≥30 kg/m²`** per Barbar 2010; book prints `>30`), and active hormonal treatment.
-- **Threshold:** cumulative score **`≥4` = high VTE risk** (**32-fold** higher VTE incidence than `<4`) (<a href="?chapter=96#p1522">p1522</a>).
+Evaluate every hospitalized older adult individually for VTE prophylaxis. In hospitalized medical patients, a **Padua Prediction Score `≥4`** indicates high VTE risk (32-fold higher incidence than `<4`).
 
-Weigh bleeding risk independently: **active peptic ulcer disease, thrombocytopenia (`platelets <50 × 10⁹/L`), and age `>85 years`** carry high bleeding risk and may preclude pharmacologic prophylaxis (<a href="?chapter=96#p1522">p1522</a>). **Pharmacologic prophylaxis** (low-dose UFH, LMWH, fondaparinux, dose-adjusted warfarin, apixaban, rivaroxaban, or aspirin depending on indication) is generally more effective than mechanical devices. **Mechanical prophylaxis** (intermittent pneumatic compression [IPC] or graduated compression stockings) is used as a **stand-alone method when bleeding risk precludes drugs**, or combined with pharmacologic prophylaxis in high-risk orthopedic surgery (total hip/knee arthroplasty, hip fracture surgery) (<a href="?chapter=96#p1522">p1522</a>).
+| Padua points | Risk factors |
+| :--- | :--- |
+| 3 points each | Active malignancy (ongoing treatment or within 6 months); previous VTE; immobilization `≥3 days`; known thrombophilia |
+| 2 points | Recent trauma or surgery (`≤1 month`) |
+| 1 point each | Age `≥70 years`; cardiac or respiratory failure; acute ischemic stroke or myocardial infarction; acute infection or rheumatologic disease; obesity (body mass index [BMI] `>30 kg/m²`); active hormonal treatment |
+
+Active peptic ulcer disease, **platelets `<50 × 10⁹/L`**, and age `>85 years` create high bleeding risk. This risk may preclude pharmacologic agents. Pharmacologic prophylaxis is generally more effective than mechanical devices, using low-dose UFH, LMWH, fondaparinux, dose-adjusted warfarin, apixaban, rivaroxaban, or aspirin.
+
+Mechanical prophylaxis uses intermittent pneumatic compression (IPC) or graduated compression stockings. Use devices alone when bleeding risk is prohibitive. Combine mechanical and pharmacologic prophylaxis in high-risk orthopedic surgery.
+
+<p class="section-sources">Sources: <a href="?chapter=96#p1515">Hazzard p. 1515–1522</a>; Harrison 22e; <a href="https://pubmed.ncbi.nlm.nih.gov/37635643/">2023 ACR/EULAR APS Criteria</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11034817/">EULAR APS 2019</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/41490105/">ADJUST-DVT, JAMA 2026</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/35964704/">CHEST 2022</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/33007077/">ASH 2020 VTE</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/33570602/">ASH 2021 Cancer VTE</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/31380891/">PAUSE 2019</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/38749032/">ANNEXA-I, NEJM 2024</a>.</p>
+
+## Book quirks
+
+- Hazzard p. 1511–1512: The cell-based coagulation table misprints factor V under initiation, whereas the text confirms TF–FVIIa activates factors IX and X and thrombin activates factor V during amplification.
+- Hazzard p. 1512: The text erroneously includes factor IX among factors detected by PT, though factor IX belongs to the intrinsic pathway (aPTT).
+- Hazzard p. 1512–1513: The text misprints systemic or high-dose heparin under isolated prolonged PT; unfractionated heparin prolongs the aPTT (or both at very high levels).
+- Hazzard p. 1513: Prints platelet "half-life" as 8 to 10 days instead of a normal circulating platelet lifespan of 7 to 10 days.
+- Hazzard p. 1520: Prints dabigatran renal avoidance as CrCl <30 mL/min, whereas prescribing information sets the threshold at CrCl ≤30 mL/min.
+- Hazzard p. 1521: The HAS-BLED table footnote prints bleeding hemoglobin drop as >2 g/L instead of >2 g/dL (>20 g/L).
 
 ## Key numbers
 
-**Hemostasis, aging changes, and coagulation panels**
-- Aging shifts: fibrinogen **+10 mg/dL (0.10 g/L) per decade**, VWF **+10%–20% per decade**, PAI-1 rises → net prothrombotic shift (<a href="?chapter=96#p1510">p1510</a>–<a href="?chapter=96#p1511">1511</a>).
-- **Isolated prolonged aPTT (normal PT):** SC heparin prophylaxis (#1 hospital cause), FVIII/FIX/FXI/FXII deficiency, **VWD** (up to **1%** of population), **lupus anticoagulant** (thrombosis, not bleeding), **acquired hemophilia A** (**~1.5/million/year**, median age **64–78**, **≤50%** idiopathic, **>20%** mortality if delayed). **Factor XI deficiency (hemophilia C)** = variable postprocedural bleeding (<a href="?chapter=96#p1512">p1512</a>–<a href="?chapter=96#p1513">1513</a>). *Asked June 2023.*
-- **Book corrections:** PT detects factors **VII, X, V, II, fibrinogen** (not FIX, which is intrinsic/aPTT); heparin prolongs **aPTT** (or both at very high levels), not isolated PT; TF–FVIIa activates **FIX and FX** (thrombin activates FV); platelet **lifespan** is **7–10 days** (book prints "half-life 8–10 days") (<a href="?chapter=96#p1512">p1512</a>–<a href="?chapter=96#p1513">1513</a>).
+### What the exam asked
 
-**Thrombocytopenia, ITP, DITP, and HIT**
-- Decreased production: **B12** deficiency in up to **24%** and **folate** in up to **10%** of older adults; **MDS** median age **>65** (`<50` rare). **Spurious/EDTA pseudothrombocytopenia:** **~0.1%** of adult samples → check smear, redraw in citrate (<a href="?chapter=96#p1513">p1513</a>, <a href="?chapter=96#p1515">p1515</a>).
-- **Primary ITP:** isolated platelets **`<100 × 10⁹/L`** (incidence **2–5/100,000**); mucocutaneous bleeding typically **`<30 × 10⁹/L`**; newly diagnosed (`<3 mo`) `<30 × 10⁹/L` with no/minor bleeding → **prednisone 0.5–2.0 mg/kg/day** or **dexamethasone 40 mg/day × 4 d** (<a href="?chapter=96#p1514">p1514</a>).
-- **DITP (#1 cause of thrombocytopenia in older adults) onset:** **`<24 h`** = preexisting allo/autoantibodies (GP IIb/IIIa inhibitors); **`3–10 days`** = immune **anamnestic response** (e.g., TMP–SMX); **`>2 weeks`** = nonimmune myelosuppression or primary alloimmunization (median ~21 d) (<a href="?chapter=96#p1514">p1514</a>). *Asked June 2026.*
-- **HIT:** anti-PF4/heparin IgG → **venous > arterial thrombosis** (not bleeding); typical onset **5–14 days** (`<5 d` if heparin within ~3 mo); use **4Ts score** + PF4 ELISA + **serotonin release assay**; stop all heparins/LMWH, start non-heparin anticoagulant, hold warfarin until platelets recover (<a href="?chapter=96#p1514">p1514</a>–<a href="?chapter=96#p1515">1515</a>). *Asked June 2022.*
+- **2026:** Recurrent stroke with unexplained chronic thrombocytopenia suggests antiphospholipid syndrome (APS).
+- **2026:** Abrupt severe thrombocytopenia after trimethoprim–sulfamethoxazole reflects anamnestic immune platelet destruction.
+- **2025:** SSRIs (escitalopram) do not raise DVT risk; recent hospitalization is the top VTE risk factor.
+- **2023:** Isolated postprocedural bleeding (prostatectomy, dental extraction) without spontaneous bleeding suggests factor XI deficiency.
+- **2022:** In suspected HIT after cardiac surgery, a new DVT supports prothrombotic platelet activation.
+- **2021:** Highest PE probability combines recent hip-fracture surgery, tachycardia, and hemoptysis (Wells PE).
+- **2021:** Highest Padua VTE score occurs immediately after colon cancer surgery.
 
-**VTE epidemiology, thrombophilias, and diagnosis**
-- Annual VTE incidence: **2–3/1,000** overall → **~7/1,000** at age **`>70`**. **#1 risk factor for first VTE: recent hospitalization.** **SSRIs** impair platelet function (bleeding), NOT VTE risk (<a href="?chapter=96#p1515">p1515</a>). *Asked June 2025.*
-- Thrombophilias: **FVL** **5%** White (**3–5×** VTE); **prothrombin G20210A** **~2%** White (+30% prothrombin, **3×**); PC/PS/AT **0.02%–0.3%**; **HRT ~3×** (esp. year 1); **cancer 4–7×** (**up to 20%** of VTEs); **JAK2 V617F MPN** → arterial, venous & **splanchnic veins** + **hyperviscosity**; **APS** → confirm aPL **`≥12 weeks`** apart, thrombocytopenia in **~30%** (`20–130 × 10⁹/L` = 2 pts in 2023 ACR/EULAR), treat thrombotic APS with **VKA (not DOACs)** (<a href="?chapter=96#p1516">p1516</a>). *Asked June 2026 Basic.*
-- Sequelae: distal calf DVT = **up to 50%** of leg DVTs; **PTS** = **20%–50%** at 1–2 y (**5%–10%** ulcers); **CTEPH** = **0.4%–6.2%** post-PE (<a href="?chapter=96#p1516">p1516</a>–<a href="?chapter=96#p1517">1517</a>).
-- **Wells cutoffs (exact boundaries!):** **Wells DVT** `<2` unlikely / **`≥2` likely** (exact 2 = likely; calf asymmetry `>3 cm` at `10 cm` below tibial tuberosity); **Wells PE** **`≤4` unlikely** / `>4` likely (exact 4 = unlikely; O2 saturation NOT scored). **Age-adjusted D-dimer (age ≥50):** **`age × 10 µg/L`** (`ng/mL`, 500 µg/L assay) — validated for PE and now prospectively validated for DVT (**ADJUST-DVT 2026**: 0% failures, `≥75` negative rate **8.7% → 26.1%**) (<a href="?chapter=96#p1517">p1517</a>–<a href="?chapter=96#p1519">1519</a>). *Asked December 2021.*
+| Number | What it means | Asked? |
+| :--- | :--- | :--- |
+| ~100 × 10⁹/L | Unexplained chronic thrombocytopenia raising APS suspicion | 2026 |
+| 3–10 days (day 5) | Anamnestic immune drug-induced thrombocytopenia onset after drug start | 2026 |
+| 5–14 days | Typical HIT onset after starting heparin | 2022 |
+| HR >100 /min (1.5 pts) | Wells PE tachycardia (DVT signs or PE likely = 3) | 2021 |
+| 3 pts / 2 pts (Padua) | Cancer, prior VTE, immobility ≥3 d (3); surgery ≤1 mo (2) | 2021 |
+| <24 h / >2 wk | DITP: preexisting antibody (<24 h) or marrow suppression (>2 wk) | — |
+| <100 × 10⁹/L | Isolated platelet threshold defining primary ITP | — |
+| <30 × 10⁹/L | ITP threshold with minor bleeding to start steroids | — |
+| 0.5–2.0 mg/kg/d | First-line ITP prednisone (or dexamethasone 40 mg/d × 4 d) | — |
+| Age × 10 µg/L (≥50 y) | Age-adjusted D-dimer cutoff (500 µg/L assay) | — |
+| Wells DVT <2 / PE ≤4 | Unlikely cutoffs (DVT ≥2 likely; PE >4 likely) | — |
+| Padua ≥4 | High VTE risk in hospitalized medical patients | — |
+| HAS-BLED ≥3 | Flags modifiable bleeding risks; do not withhold anticoagulation | — |
+| ≥12 weeks | Minimum interval between repeat positive APS antibody tests | — |
+| 80 U/kg; 18 U/kg/h | UFH VTE bolus/infusion (target anti-Xa 0.35–0.7 U/mL) | — |
+| INR 2.0–3.0 | Warfarin target; overlap parenteral ≥5 d and INR >2.0 ≥24 h | — |
+| 10 mg BID × 7 d → 5 mg BID | Apixaban acute VTE (extended 2.5 mg BID after ≥6 mo) | — |
+| 15 mg BID × 21 d → 20 mg/d | Rivaroxaban acute VTE (avoid CrCl <30 mL/min; extended 10 mg/d) | — |
+| 150 mg BID (after 5 d) | Dabigatran VTE after parenteral lead-in (avoid CrCl ≤30 mL/min) | — |
+| 60 mg/d (after 5 d) | Edoxaban VTE (30 mg/d if CrCl 15–50; avoid <15 mL/min) | — |
+| 3 mo / >3 mo | Provoked VTE duration (3 mo); unprovoked (>3 mo; ~20% 2-y recurrence) | — |
 
-**Anticoagulants, bleeding risk, reversal, and prophylaxis**
-- **IV UFH:** **80 U/kg** bolus → **18 U/kg/h**, check q6h (**anti-Xa 0.35–0.7 U/mL**; 1.5–2.5× aPTT); preferred in severe CKD or need for rapid reversal. **Warfarin:** target INR **2.0–3.0**, overlap parenteral **≥5 days** AND INR **`>2.0` ≥24 h**; **avoid routine loading/bolus doses** (FDA 2026; CHEST 2022) (<a href="?chapter=96#p1520">p1520</a>).
-- **DOACs in acute VTE (≥75 y meta-analysis: RR 0.55 recurrence, RR 0.39 major bleed vs warfarin):** **apixaban** `10 mg BID × 7 d → 5 mg BID` (extended `2.5 mg BID`); **rivaroxaban** `15 mg BID × 21 d → 20 mg daily` with food (extended `10 mg daily`; FDA `≥15 mL/min`, watch `<30`); **dabigatran** `150 mg BID` after **5–10 d** parenteral (`CrCl >30`); **edoxaban** `60 mg daily` (`30 mg` if CrCl `15–50`, weight `≤60 kg`, or potent P-gp inhibitor) after **5–10 d** parenteral (<a href="?chapter=96#p1520">p1520</a>).
-- **Thrombolysis & duration:** systemic lysis for PE with **`SBP <90 mm Hg`** or drop **`≥40 mm Hg`**; age **`>75`** = relative contraindication (PEITHO, ATTRACT). Transient provoked VTE → **3 months**; unprovoked recurrence **~20% at 2 y** / **30% at 8 y** (reassess annually) (<a href="?chapter=96#p1520">p1520</a>–<a href="?chapter=96#p1521">1521</a>).
-- **Bleeding & reversal:** major bleed **3%–5%/y** older vs **1%–2%/y** younger; **HAS-BLED** (`SBP >160`, Hb drop **`>2 g/dL`** [book `2 g/L` *sic*], TTR `<60%`, age `>65`) guides risk modification, not withholding therapy. **Reversal:** protamine (UFH/partial LMWH), **4F-PCC + IV vitamin K** (warfarin), **idarucizumab** (dabigatran), **4F-PCC** for life-threatening FXa-inhibitor bleeding (**andexanet alfa withdrawn Dec 2025** after ANNEXA-I thrombosis **14.6% vs 6.9%**, fatal thrombosis **2.5% vs 0.9%**) (<a href="?chapter=96#p1521">p1521</a>–<a href="?chapter=96#p1522">1522</a>).
-- **Padua Score (medical inpatients):** **`≥4` = high VTE risk (32× incidence)** (3 pts: active cancer, prior VTE, immobility `≥3 d`, thrombophilia; 2 pts: surgery/trauma `≤1 mo`; 1 pt: age `≥70`, HF/resp failure, acute MI/stroke, acute infection/rheum, `BMI ≥30 kg/m²`, hormones). Bleeding cautions: active PUD, **platelets `<50 × 10⁹/L`**, **age `>85`** → mechanical prophylaxis (IPC/stockings) (<a href="?chapter=96#p1522">p1522</a>). *Asked December 2021.*
+<p class="section-sources">Sources: <a href="?chapter=96#p1509">Hazzard p. 1509–1522</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-08ad58cb588514eb5cb52bcb,mcq-3906ed2ba944bc31f884ba0c,mcq-531c47b20663cad65778d880,mcq-b80e76fc9d76538fb9789ac7,mcq-367e30a2ed9b80657da3ed48,mcq-d45a5cf2195ae867feb692a3,mcq-15cb6cf6f024d61f71bb1c94">Asked 7x · 2026, 2025, 2023, 2022, 2021</a></p>
 
 ## Israeli context
 
@@ -214,37 +351,99 @@ Weigh bleeding risk independently: **active peptic ulcer disease, thrombocytopen
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-08ad58cb588514eb5cb52bcb"><span>June 2026 Basic Q107</span> Recurrent cryptogenic ischemic strokes with chronic thrombocytopenia in APS</a> <a class="study-source-link" href="?chapter=96#p1513" aria-label="exam reference, p1513">p1513</a></p>
 
-<details class="study-self-check" data-check-key="96s:recall-1"><summary>How do isolated prolonged aPTT causes differ clinically, and what two coagulation-panel errors appear in the book?</summary>Isolated prolonged aPTT points to <strong>heparin</strong> (subcutaneous VTE prophylaxis is the #1 hospital cause), <strong>factor VIII, IX, XI, or XII deficiency</strong>, <strong>von Willebrand disease</strong>, <strong>lupus anticoagulant</strong> (causes thrombosis, not bleeding), or <strong>acquired hemophilia A</strong> (older adults, acute skin/muscle/GI bleeds, &gt;20% mortality if delayed). <strong>Factor XI deficiency</strong> bleeds variably, often only after surgery. Book errors: PT tests factors <strong>VII, X, V, II, and fibrinogen</strong> (not factor IX, which is intrinsic/aPTT), and heparin prolongs the <strong>aPTT</strong> (or both at high levels), not isolated PT (<a href="?chapter=96#p1512">p1512</a>–<a href="?chapter=96#p1513">1513</a>).</details>
+<details class="study-self-check" data-check-key="96s:recall-1"><summary>How do isolated prolonged aPTT causes differ clinically, and what two coagulation-panel errors appear in the book?</summary>
 
-<details class="study-self-check" data-check-key="96s:recall-2"><summary>How does time from drug initiation distinguish drug-induced thrombocytopenia mechanisms, and why is day-5 TMP–SMX thrombocytopenia not myelosuppression?</summary><strong>&lt;24 hours</strong> reflects preexisting allo/autoantibodies (e.g., GP IIb/IIIa inhibitors); <strong>3–10 days</strong> reflects an <strong>immune-mediated anamnestic recall response</strong> (rapid clearance of platelets upon re-exposure, even if unrecorded); and <strong>&gt;2 weeks</strong> reflects <strong>nonimmune myelosuppression</strong> or primary alloimmunization. Because platelets live <strong>7–10 days</strong>, marrow suppression causes a gradual drop after &gt;2 weeks rather than a precipitous isolated plunge by day 5 (<a href="?chapter=96#p1513">p1513</a>–<a href="?chapter=96#p1514">1514</a>).</details>
+<strong>Heparin, lupus anticoagulant (thrombosis), acquired hemophilia A (&gt;20% mortality), vWD, or intrinsic deficiencies</strong>; PT excludes factor IX and heparin prolongs aPTT, not isolated PT. (<a href="?chapter=96#p1512">p1512</a>)
 
-<details class="study-self-check" data-check-key="96s:recall-3"><summary>Why does thrombocytopenia accompany arterial or venous clotting in APS and HIT, and how is each confirmed and treated?</summary>In <strong>HIT</strong>, anti-PF4/heparin IgG activates platelets and drives venous (&gt;arterial) clots typically <strong>5–14 days</strong> after heparin; score with <strong>4Ts</strong>, confirm with PF4 ELISA + <strong>serotonin release assay</strong>, stop all heparins/LMWH, and give a non-heparin anticoagulant. In <strong>APS</strong>, aPL antibodies activate endothelium/platelets while causing immune thrombocytopenia (~30%; 20–130 × 10⁹/L = 2 pts in 2023 ACR/EULAR); confirm persistent antibodies <strong>≥12 weeks apart</strong> and treat thrombotic APS with <strong>warfarin (VKA)</strong> rather than DOACs (<a href="?chapter=96#p1514">p1514</a>–<a href="?chapter=96#p1516">1516</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="96s:recall-4"><summary>What exact cutoff equality distinguishes the two-level Wells DVT and Wells PE scores, and how does age-adjusted D-dimer work now?</summary><strong>Wells DVT</strong> is unlikely at <strong>&lt;2</strong> and likely at <strong>≥2</strong> (exact 2 = likely); <strong>Wells PE</strong> is unlikely at <strong>≤4</strong> and likely at <strong>&gt;4</strong> (exact 4 = unlikely; oxygen saturation is not scored). In outpatients aged <strong>≥50 years</strong>, the age-adjusted D-dimer threshold is <strong>age × 10 µg/L</strong> (for 500 µg/L assays)—validated for PE and now prospectively validated for DVT in <strong>ADJUST-DVT (2026)</strong> with 0% 3-month failures (<a href="?chapter=96#p1517">p1517</a>–<a href="?chapter=96#p1519">1519</a>).</details>
+<details class="study-self-check" data-check-key="96s:recall-2"><summary>How does time from drug initiation distinguish drug-induced thrombocytopenia mechanisms, and why is day-5 TMP–SMX thrombocytopenia not myelosuppression?</summary>
 
-<details class="study-self-check" data-check-key="96s:recall-5"><summary>Which DOACs need a parenteral lead-in for acute VTE, what are the key renal/weight limits, and why should warfarin loading doses be avoided?</summary><strong>Apixaban</strong> (10 mg BID × 7 d → 5 mg BID) and <strong>rivaroxaban</strong> (15 mg BID × 21 d → 20 mg daily with food; FDA ≥15 mL/min, watch &lt;30) need <strong>no lead-in</strong>. <strong>Dabigatran</strong> (150 mg BID; requires <strong>CrCl &gt;30 mL/min</strong>) and <strong>edoxaban</strong> (60 mg daily; <strong>30 mg</strong> if CrCl 15–50, weight ≤60 kg, or potent P-gp inhibitor) follow <strong>5–10 days</strong> of parenteral anticoagulation. For <strong>warfarin</strong>, overlap parenteral therapy ≥5 days and INR &gt;2.0 ≥24 h, and <strong>avoid routine loading/bolus doses</strong> (FDA 2026; CHEST 2022)—resume at usual maintenance dose once hemostasis is secured (<a href="?chapter=96#p1520">p1520</a>).</details>
+<strong>&lt;24 h reflects preexisting antibodies, 3–10 days anamnestic immunity, &gt;2 weeks myelosuppression</strong>; 7–10 day platelet lifespan prevents myelosuppressive plunge by day 5. (<a href="?chapter=96#p1513">p1513</a>)
 
-<details class="study-self-check" data-check-key="96s:recall-6"><summary>How is life-threatening bleeding reversed for each anticoagulant class after the December 2025 withdrawal of andexanet alfa?</summary><strong>UFH</strong> (and partially LMWH) → <strong>protamine</strong>; <strong>warfarin</strong> → <strong>4F-PCC</strong> for immediate reversal plus <strong>IV vitamin K</strong> (5–10 mg) for sustained effect; <strong>dabigatran</strong> → <strong>idarucizumab</strong>; <strong>rivaroxaban or apixaban</strong> → <strong>4F-PCC</strong> in current clinical practice, because <strong>andexanet alfa</strong> was withdrawn in <strong>December 2025</strong> after ANNEXA-I showed excess thrombosis (14.6% vs 6.9%) and 30-day fatal thrombosis (2.5% vs 0.9%) (<a href="?chapter=96#p1522">p1522</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="96s:recall-7"><summary>What Padua Prediction Score threshold defines high VTE risk in medical inpatients, and which bleeding factors favor mechanical prophylaxis alone?</summary>A Padua total of <strong>≥4 points</strong> marks high VTE risk (<strong>32-fold</strong> higher VTE incidence; 3 pts each for active cancer, prior VTE, immobility ≥3 d, thrombophilia; 2 pts for surgery/trauma ≤1 mo; 1 pt each for age ≥70, HF/resp failure, acute MI/stroke, acute infection/rheum, BMI ≥30 kg/m², hormones). <strong>Active peptic ulcer disease, platelets &lt;50 × 10⁹/L, or age &gt;85</strong> may preclude drugs, favoring stand-alone <strong>intermittent pneumatic compression</strong> or graduated stockings (<a href="?chapter=96#p1522">p1522</a>).</details>
+<details class="study-self-check" data-check-key="96s:recall-3"><summary>Why does thrombocytopenia accompany arterial or venous clotting in APS and HIT, and how is each confirmed and treated?</summary>
+
+<strong>Antibodies activate and consume platelets</strong>: HIT (4Ts, PF4 ELISA, SRA) needs non-heparin anticoagulation; APS (aPL ≥12 weeks apart) needs warfarin over DOACs. (<a href="?chapter=96#p1514">p1514</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="96s:recall-4"><summary>What exact cutoff equality distinguishes the two-level Wells DVT and Wells PE scores, and how does age-adjusted D-dimer work now?</summary>
+
+<strong>Wells DVT likely ≥2 versus PE &gt;4</strong>; in age ≥50, D-dimer cutoff is age × 10 µg/L, prospectively validated for both PE and DVT. (<a href="?chapter=96#p1517">p1517</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="96s:recall-5"><summary>Which DOACs need a parenteral lead-in for acute VTE, what are the key renal/weight limits, and why should warfarin loading doses be avoided?</summary>
+
+<strong>Dabigatran (&gt;30 mL/min) and edoxaban (15–50 or ≤60 kg halved) need 5–10 d lead-in</strong>; apixaban/rivaroxaban do not. Start maintenance warfarin during ≥5 d overlap. (<a href="?chapter=96#p1520">p1520</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="96s:recall-6"><summary>How is life-threatening bleeding reversed for each anticoagulant class after the December 2025 withdrawal of andexanet alfa?</summary>
+
+<strong>Protamine (UFH), 4F-PCC plus IV vitamin K 5–10 mg (warfarin), idarucizumab (dabigatran), and 4F-PCC (apixaban, rivaroxaban)</strong>; andexanet alfa caused excess thrombosis (14.6% vs 6.9%). (<a href="?chapter=96#p1522">p1522</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="96s:recall-7"><summary>What Padua Prediction Score threshold defines high VTE risk in medical inpatients, and which bleeding factors favor mechanical prophylaxis alone?</summary>
+
+<strong>Padua ≥4 points defines high risk</strong> (32-fold higher VTE); active peptic ulcer, platelets &lt;50 × 10⁹/L, or age &gt;85 favor IPC or stockings alone. (<a href="?chapter=96#p1522">p1522</a>)
+
+</details>
+
+
+
+<details class="study-self-check" data-check-key="96s:recall-8"><summary>How do fibrinogen, von Willebrand factor, and PAI-1 change with normal aging?</summary>
+
+<strong>All three increase</strong>: fibrinogen ~10 mg/dL per decade, VWF 10%–20% per decade, and PAI-1, shifting hemostasis toward a net prothrombotic state. (<a href="?chapter=96#p1510">pp1510–1511</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="96s:recall-9"><summary>What is the first step when isolated thrombocytopenia appears unexpectedly on an automated CBC without bleeding?</summary>
+
+<strong>Review the peripheral smear for clumping and redraw in citrate</strong> to exclude EDTA-dependent pseudothrombocytopenia (~0.1% of adult samples). (<a href="?chapter=96#p1515">p1515</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="96s:recall-10"><summary>What platelet threshold defines primary ITP, when is first-line steroid treatment started, and what regimens are used?</summary>
+
+<strong>Isolated platelets &lt;100 × 10⁹/L defines ITP; treat &lt;30 × 10⁹/L</strong> (&lt;3 mo) with prednisone 0.5–2.0 mg/kg/day or dexamethasone 40 mg/day × 4 days. (<a href="?chapter=96#p1514">p1514</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="96s:recall-11"><summary>What is the single most common risk factor for a first VTE in older adults, and do SSRIs raise VTE risk?</summary>
+
+<strong>Recent hospitalization is #1; SSRIs do not raise VTE risk</strong> because SSRIs impair platelet aggregation, increasing bleeding rather than thrombosis. (<a href="?chapter=96#p1515">p1515</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="96s:recall-12"><summary>Which inherited thrombophilias are most common, and what malignancy-linked mutation predisposes to splanchnic venous thrombosis?</summary>
+
+<strong>Factor V Leiden (5%, 3–5× VTE) and prothrombin G20210A (~2%, 3×); JAK2 V617F</strong> myeloproliferative neoplasms predispose to arterial, venous, and splanchnic thrombosis. (<a href="?chapter=96#p1516">p1516</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="96s:recall-13"><summary>How common are post-thrombotic syndrome (PTS) after DVT and CTEPH after PE?</summary>
+
+<strong>PTS occurs in 20%–50% and CTEPH in 0.4%–6.2%</strong>; 5%–10% of DVT patients develop severe PTS with venous ulcers at 1–2 years. (<a href="?chapter=96#p1517">p1517</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="96s:recall-14"><summary>What is the standard IV unfractionated heparin dosing protocol, and when is UFH preferred over DOACs/LMWH?</summary>
+
+<strong>80 U/kg IV bolus then 18 U/kg/h infusion</strong> (q6h; anti-Xa 0.35–0.7 or 1.5–2.5× aPTT), preferred in severe renal insufficiency or high bleeding risk. (<a href="?chapter=96#p1520">p1520</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="96s:recall-15"><summary>What hemodynamic criterion justifies systemic thrombolysis in acute PE, and what is the minimum anticoagulation duration for transiently provoked VTE?</summary>
+
+<strong>Massive PE with SBP &lt;90 mm Hg (or ≥40 drop); 3 months for provoked VTE</strong> (age &gt;75 is a relative thrombolysis contraindication). (<a href="?chapter=96#p1520">pp1520–1521</a>)
+
+</details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<details class="study-self-check" data-check-key="96s:recall-8"><summary>How do fibrinogen, von Willebrand factor, and PAI-1 change with normal aging?</summary>Fibrinogen rises ~<strong>10 mg/dL per decade</strong>, VWF rises <strong>10%–20% per decade</strong>, and <strong>PAI-1 increases</strong>, shifting baseline hemostasis toward a net prothrombotic state (<a href="?chapter=96#p1510">pp1510–1511</a>).</details>
-
-<details class="study-self-check" data-check-key="96s:recall-9"><summary>What is the first step when isolated thrombocytopenia appears unexpectedly on an automated CBC without bleeding?</summary>Review the <strong>peripheral blood smear</strong> for platelet clumping and redraw in citrate to rule out <strong>EDTA-dependent pseudothrombocytopenia</strong> (~0.1% of adult blood samples) (<a href="?chapter=96#p1515">p1515</a>).</details>
-
-<details class="study-self-check" data-check-key="96s:recall-10"><summary>What platelet threshold defines primary ITP, when is first-line steroid treatment started, and what regimens are used?</summary>Isolated platelets <strong>&lt;100 × 10⁹/L</strong>; treat newly diagnosed primary ITP (&lt;3 mo) at <strong>&lt;30 × 10⁹/L</strong> (asymptomatic or minor mucocutaneous bleeding) with <strong>prednisone 0.5–2.0 mg/kg/day</strong> or <strong>dexamethasone 40 mg/day × 4 days</strong> (<a href="?chapter=96#p1514">p1514</a>).</details>
-
-<details class="study-self-check" data-check-key="96s:recall-11"><summary>What is the single most common risk factor for a first VTE in older adults, and do SSRIs raise VTE risk?</summary><strong>Recent hospitalization</strong> is the #1 risk factor for first VTE; <strong>SSRIs impair platelet aggregation (bleeding risk)</strong> and do <em>not</em> raise VTE risk (<a href="?chapter=96#p1515">p1515</a>).</details>
-
-<details class="study-self-check" data-check-key="96s:recall-12"><summary>Which inherited thrombophilias are most common, and what malignancy-linked mutation predisposes to splanchnic venous thrombosis?</summary><strong>Factor V Leiden</strong> (5% unselected White, 3–5× VTE) and <strong>prothrombin G20210A</strong> (~2% unselected White, 3× VTE); <strong>JAK2 V617F</strong> myeloproliferative neoplasms predispose to arterial, venous, and <strong>splanchnic</strong> thrombosis (<a href="?chapter=96#p1516">p1516</a>).</details>
-
-<details class="study-self-check" data-check-key="96s:recall-13"><summary>How common are post-thrombotic syndrome (PTS) after DVT and CTEPH after PE?</summary><strong>PTS</strong> develops in <strong>20%–50%</strong> at 1–2 years (5%–10% severe with venous ulcers), and <strong>CTEPH</strong> occurs in <strong>0.4%–6.2%</strong> after PE (<a href="?chapter=96#p1517">p1517</a>).</details>
-
-<details class="study-self-check" data-check-key="96s:recall-14"><summary>What is the standard IV unfractionated heparin dosing protocol, and when is UFH preferred over DOACs/LMWH?</summary><strong>80 U/kg IV bolus</strong> followed by <strong>18 U/kg/hour</strong> infusion (check q6h until stable; target anti-Xa 0.35–0.7 U/mL or 1.5–2.5× control aPTT); preferred in <strong>severe renal insufficiency</strong> or high bleeding risk when rapid reversal may be needed (<a href="?chapter=96#p1520">p1520</a>).</details>
-
-<details class="study-self-check" data-check-key="96s:recall-15"><summary>What hemodynamic criterion justifies systemic thrombolysis in acute PE, and what is the minimum anticoagulation duration for transiently provoked VTE?</summary>Systemic lysis is reserved for massive PE with <strong>SBP &lt;90 mm Hg</strong> (or drop ≥40 mm Hg; age &gt;75 is a relative contraindication); transiently provoked VTE is treated for <strong>3 months</strong> (<a href="?chapter=96#p1520">pp1520–1521</a>).</details>
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
@@ -252,35 +451,22 @@ Weigh bleeding risk independently: **active peptic ulcer disease, thrombocytopen
 <h3 id="hams-ch18">Ham's chapter 18: Anticoagulation</h3>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Warfarin</strong></p>
 <ul>
-<li>Older adults usually need a lower warfarin maintenance dose, typically <strong>2 to 5 mg</strong> daily. <span class="hams-cite">(Ham's p. 186)</span></li>
-<li>Differs from Hazzard p. 1520: Ham's gives a warfarin target INR of <strong>2 to 2.5</strong> as the recommended range for patients over <strong>65</strong> (AF context); Hazzard gives warfarin's therapeutic window as INR <strong>2.0–3.0</strong>. <span class="hams-cite">(Ham's p. 186)</span></li>
-<li>For major bleeding on warfarin, <strong>4-factor PCC</strong> is the immediate reversal; if 4F-PCC is unavailable, plasma can be given, at the cost of higher transfusion volume and possible transfusion reactions. <span class="hams-cite">(Ham's p. 184)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Heparins and HIT options</strong></p>
-<ul>
-<li>LMWH has a lower incidence of heparin-induced thrombocytopenia than UFH, but is not suitable in significant kidney disease because it is renally cleared. <span class="hams-cite">(Ham's p. 184)</span></li>
-<li>In suspected or proven HIT, Ham's calls <strong>fondaparinux</strong> (high anti-Xa specificity) effective and lists the IIa inhibitors (dabigatran, hirudin, bivalirudin, argatroban) as approved; argatroban is indicated for thrombosis in HIT, whereas dabigatran and fondaparinux are typically off-label for HIT. Hirudin commonly induces antibodies with anaphylaxis risk on re-exposure; <strong>argatroban is safe in severe renal impairment</strong>. <span class="hams-cite">(Ham's p. 184)</span></li>
-<li>Bleeding on a factor Xa inhibitor without andexanet alfa available: give PCC or recombinant factor VIIa. Andexanet alfa was withdrawn after regulatory review judged its thrombotic risks to outweigh its benefits (Current practice line on reversal, above). <span class="hams-cite">(Ham's p. 184)</span></li>
+<li>Older adults usually need lower warfarin maintenance doses, typically <strong>2 to 5 mg</strong> daily. <span class="hams-cite">(Ham's p. 186)</span></li>
+<li>Differs from Hazzard: Ham's recommends a warfarin target international normalized ratio of <strong>2.0 to 2.5</strong> for patients over <strong>65</strong> (atrial fibrillation context), versus Hazzard's <strong>2.0–3.0</strong>. <span class="hams-cite">(Ham's p. 186)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>VTE epidemiology and diagnosis</strong></p>
 <ul>
-<li>Differs from Hazzard p. 1515: Ham's gives VTE incidence as <strong>1–2 per 1000</strong> people in the general population; Hazzard gives an annual incidence of about <strong>2 to 3 in 1000</strong>. <span class="hams-cite">(Ham's p. 184)</span></li>
-<li>The Wells scores for DVT and PE were validated best in younger people without comorbidity or past VTE; interpret them with caution in older adults. <span class="hams-cite">(Ham's p. 185)</span></li>
-<li>A positive venous Doppler confirms DVT, but a negative one does not exclude DVT or PE; ultrasound sensitivity falls in asymptomatic patients and in calf DVT. <strong>Contrast venography</strong> is the definitive test to rule out DVT. <span class="hams-cite">(Ham's p. 185)</span></li>
-<li>Differs from Hazzard p. 1519: Ham's recommends CT angiography when noninvasive imaging is negative but suspicion is high, because indeterminate V/Q scans are common in older adults, contrast nephropathy is uncommon in them and CTA's risks are lower than missing PE or anticoagulating empirically; Hazzard keeps V/Q scanning for older patients with renal insufficiency or contrast allergy. <span class="hams-cite">(Ham's p. 185)</span></li>
+<li>Differs from Hazzard: Ham's cites general VTE incidence as <strong>1–2 per 1,000</strong>, versus Hazzard's <strong>2–3 per 1,000</strong>. <span class="hams-cite">(Ham's p. 184)</span></li>
+<li>Differs from Hazzard: Ham's favors computed tomographic angiography when noninvasive testing is negative with high suspicion, citing frequent indeterminate V/Q scans in older adults, versus Hazzard reserving V/Q for renal failure or contrast allergy. <span class="hams-cite">(Ham's p. 185)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>VTE treatment</strong></p>
 <ul>
-<li><strong>Isolated distal DVT</strong> with mild symptoms and no risk factors for extension: repeat imaging over <strong>2 weeks</strong> rather than anticoagulating. <span class="hams-cite">(Ham's p. 185)</span></li>
-<li>For proximal DVT or PE, DOACs (apixaban, dabigatran, edoxaban, rivaroxaban) are recommended over vitamin K antagonists; UFH and VKAs are not first-line because of their high bleeding risk. <span class="hams-cite">(Ham's p. 185)</span></li>
-<li>Differs from Hazzard p. 1521: after the <strong>3-month</strong> course Ham's considers extended-phase therapy not only for unprovoked VTE but also for VTE provoked by a <em>persistent</em> risk factor; Hazzard reserves extended therapy (beyond <strong>3 months</strong>) for unprovoked VTE. <span class="hams-cite">(Ham's p. 185)</span></li>
-<li>If an older adult with VTE cannot take anticoagulants because of bleeding risk, an <strong>IVC filter</strong> is an option to lower the risk of PE. <span class="hams-cite">(Ham's p. 185)</span></li>
+<li>For mild <strong>isolated distal DVT</strong> without extension risk factors, repeat imaging over <strong>2 weeks</strong> rather than anticoagulating. <span class="hams-cite">(Ham's p. 185)</span></li>
+<li>Differs from Hazzard: Beyond <strong>3 months</strong>, Ham's considers extended anticoagulation for VTE provoked by a <em>persistent</em> risk factor, whereas Hazzard limits extended therapy to unprovoked VTE. <span class="hams-cite">(Ham's p. 185)</span></li>
+<li>When bleeding risk precludes anticoagulation in VTE, an <strong>inferior vena cava filter</strong> can lower pulmonary embolism risk. <span class="hams-cite">(Ham's p. 185)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Perioperative anticoagulation</strong></p>
 <ul>
-<li>Most procedures can be done on low-dose aspirin; the exceptions are central nervous system and spinal procedures. <span class="hams-cite">(Ham's p. 187)</span></li>
-<li>Continue anticoagulation for low-risk procedures: colonoscopy, pacemaker implantation, dental extraction, cataract surgery, joint aspiration, dermatologic procedure, venography, AV node ablation, coronary angiogram. <span class="hams-cite">(Ham's p. 186)</span></li>
-<li>When interruption is needed: rivaroxaban, apixaban or edoxaban stop <strong>1 day</strong> before (low bleeding risk) or <strong>2 days</strong> (high). Dabigatran by CrCl: low risk, <strong>≥ 50</strong> mL/min 1 day and <strong>&lt; 50</strong> 2 days; high risk, ≥ 50 2 days and &lt; 50 <strong>4 days</strong>. Stop warfarin <strong>5 days</strong> before. <span class="hams-cite">(Ham's p. 186)</span></li>
-<li>Bridge only when needed (high stroke risk, recent DVT, high-risk mechanical valve): therapeutic LMWH <strong>1 mg/kg twice daily</strong> starting <strong>3 days</strong> before surgery, last dose <strong>24 h</strong> before, resumed <strong>49–72 h</strong> after (as printed); resume warfarin postoperatively. Ham's figure adds that a bolus dose may be considered, but warfarin prescribing information advises against routine loading doses (more bleeding, no faster protection against clotting). <span class="hams-cite">(Ham's p. 186)</span></li>
+<li>Most procedures can proceed on low-dose aspirin except <strong>central nervous system and spinal</strong> procedures. <span class="hams-cite">(Ham's p. 187)</span></li>
 </ul>
 </div>

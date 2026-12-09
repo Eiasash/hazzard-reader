@@ -6,97 +6,214 @@ Older adults are living longer with multiple chronic conditions, so most people 
 
 ## Rationale, communication gaps, and provider barriers
 
-Older adults are living longer with multiple chronic medical conditions, and noncancer illnesses—including congestive heart failure (CHF), COPD *(printed as "chronic obstructive pulmonary failure" [sic])*, and dementia—now account for most hospice diagnoses. Advance care planning (ACP) is best understood as an ongoing process of clarifying and sharing personal values, life goals, and care preferences across stages of health rather than a one-time legal form (Sudore et al., 2017 Delphi; Bernacki & Block, *JAMA Intern Med* 2014).
+Older adults are living longer with multiple chronic conditions. Noncancer illnesses now account for most hospice diagnoses. Examples include congestive heart failure (CHF), chronic obstructive pulmonary disease (COPD), and dementia.
 
-**The desire-versus-delivery gap.** In a systematic review, **61%–91%** of older adults wanted early, honest end-of-life (EOL) discussions initiated by their physicians—to ensure wishes are honored before cognitive or physical decline and to ease decisional burden on loved ones—yet across separate cohorts only an estimated **2%–29%** of frail older adults had discussed EOL plans with a clinician. Even when advance directive (AD) talks occur, clinicians dominate them: in a cited study of **60** recorded patient–internist discussions, physicians spoke **70%** of the time and explored patient values and goals in detail **`<33%`** of the time (the landmark primary study by Tulsky et al., *Ann Intern Med* 1998, recorded 56 visits averaging 5.6 minutes with physicians speaking two-thirds of the time).
+Advance care planning (ACP) is an ongoing process rather than a one-time legal form. It clarifies and shares personal values, life goals, and care preferences across stages of health.
 
-**Provider barriers and practical solutions.** Four recurring clinician barriers explain much of this gap:
-- **Time constraints:** Reserve dedicated (ideally longer) visits for goals-of-care (GOC) and ACP conversations, conduct them iteratively in small chunks rather than only in crisis, and use pre- and post-visit reflection tools (e.g., prepareforyourcare.org).
-- **Limited training:** Pursue structured communication training across medical school, residency, and continuing medical education (CME), such as VitalTalk (www.vitaltalk.org) or the Academy of Communication in Healthcare *(printed as American Academy of HealthCare Communication)*.
-- **Prognostic uncertainty:** Acknowledge uncertainty upfront, frame expectations using **best-case, worst-case, and most likely scenarios**, and supplement clinical judgment with prognostic indexes (e.g., ePrognosis at eprognosis.org / eprognosis.ucsf.edu; *prose on p. 1093 prints www.eprognosis.com [sic]*).
-- **Fear of offending or distressing patients:** Normalize GOC and ACP discussions as routine care for all older adults, and ask explicit permission to hold the conversation and gauge how much information the patient wants.
+### Communication gaps and provider barriers
 
-**Clinical outcomes.** Effective communication improves diagnostic accuracy, health outcomes, treatment adherence, and satisfaction, while skillful EOL communication has been associated with decreased near-death care intensity, increased quality of life (QoL), and improved quality of dying. Contrary to clinician fears, prospective data in advanced cancer (Wright et al., *JAMA* 2008; *n* = 332 dyads) confirm that EOL discussions do **not** increase depression or worry, and are associated with less mechanical ventilation (adjusted odds ratio [OR] **0.26**), cardiopulmonary resuscitation (CPR; OR **0.16**), and intensive care unit (ICU) admission (OR **0.35**), earlier hospice referral (OR **1.65**), better patient QoL, and lower major depression in bereaved caregivers. Accordingly, current oncology guidance recommends early interdisciplinary specialist palliative care alongside active disease-directed therapy and caregiver support (American Society of Clinical Oncology [ASCO] 2024).
+In a systematic review, **61%–91%** of older adults wanted physicians to start early, honest end-of-life (EOL) discussions. Yet across separate cohorts, only 2%–29% of frail older adults had discussed EOL plans with a clinician. Across 60 recorded advance directive (AD) visits, physicians spoke 70% of the time. They explored patient values in detail `<33%` of the time.
 
-*<a href="?chapter=71#p1089">p1089</a>–<a href="?chapter=71#p1090">1090</a>*
+Four recurring clinician barriers explain much of this gap. Each has a practical remedy:
+
+| Barrier | Practical solution |
+| --- | --- |
+| Time constraints | Reserve dedicated visits for goals-of-care (GOC) and ACP talks. Work iteratively in small chunks and use reflection tools such as prepareforyourcare.org. |
+| Limited training | Pursue structured communication training across medical school, residency, and continuing medical education (CME), such as VitalTalk or the Academy of Communication in Healthcare. |
+| Prognostic uncertainty | Acknowledge uncertainty upfront and frame expectations using best-case, worst-case, and most likely scenarios. Supplement clinical judgment with prognostic indexes such as ePrognosis. |
+| Fear of distressing patients | Normalize GOC and ACP talks as routine care for all older adults. Ask explicit permission and gauge how much information the patient wants. |
+
+### Impact of end-of-life discussions
+
+Effective communication improves diagnostic accuracy, health outcomes, treatment adherence, and satisfaction. Contrary to clinician fears, **EOL discussions do not increase patient depression or worry**. Instead, these talks improve quality of life (QoL) and quality of dying.
+
+In advanced cancer (332 dyads), EOL talks reshaped care near death. These conversations lowered major depression in bereaved caregivers and changed treatment rates:
+- Mechanical ventilation: adjusted odds ratio (OR) 0.26
+- Cardiopulmonary resuscitation (CPR): OR 0.16
+- Intensive care unit (ICU) admission: OR 0.35
+- Earlier hospice referral: OR 1.65
+
+Therefore, American Society of Clinical Oncology (ASCO) guidelines recommend early interdisciplinary specialist palliative care. Clinicians should provide it alongside active disease-directed therapy and caregiver support.
+
+<p class="section-sources">Sources: <a href="?chapter=71#p1089">Hazzard p. 1089–1090</a>; Sudore et al., 2017 Delphi; Bernacki &amp; Block, <em>JAMA Intern Med</em> 2014; Tulsky et al., <em>Ann Intern Med</em> 1998 (56 visits, 5.6 min); Wright et al., <em>JAMA</em> 2008; ASCO 2024; prepareforyourcare.org; www.vitaltalk.org; eprognosis.ucsf.edu.</p>
 
 ## Six-step approach to serious-illness communication
 
-Because priorities shift as illness evolves, clinicians can adapt one flexible six-step structure across GOC visits, prognostication, ACP, and transitions to comfort care or hospice:
+Priorities shift as serious illness evolves. Clinicians can adapt one flexible six-step structure across visits. It fits GOC talks, prognostication, ACP, and transitions to comfort care or hospice.
 
-1. **Prepare:** In clinic, secure protected time, encourage the patient to bring chosen family or caregivers, and clarify treatment options and prognosis with other clinicians beforehand. In the hospital, arrange a private seated room, invite patient-chosen supporters and interdisciplinary team members (consulting physicians [MDs], bedside nurses, chaplains), and hold a brief **provider premeeting** to align the agenda, prognosis, and proposed plan.
-2. **Clarify illness understanding and preferences:** Open with open-ended questions to learn how the patient (or surrogate, if incapacitated) sees the illness (*"Just so we're on the same page, could you tell me what you have heard about your medical condition?"*). Next, clarify **two separate preference questions**—because although most patients want detail and participation, a significant minority do not:
-   - *Information preference:* How much detail do they want, and should it be shared directly with them or with someone else?
-   - *Decision-making preference:* Do they prefer to decide independently, decide jointly with the clinician, or delegate decisions to the clinician?
-3. **Educate and explore values (ASK–TELL–ASK):** Deliver medical information iteratively using **ASK–TELL–ASK**: the first **ASK** elicits baseline understanding (Step 2); **TELL** provides straightforward, jargon-free facts in short digestible chunks; and the **second ASK** checks comprehension (*"To make sure I was explaining things clearly, can you summarize what I just said?"*), repeating the cycle as needed *(book misprint on p. 1091 prints `The second "TELL"` [sic] for this comprehension check)*. Before weighing interventions, explore three value domains—even when no immediate medical decision is needed: **psychosocial burden** (the hardest part of illness for patient and family), **what gives life meaning** (priorities ahead, enjoyment, how they balance quantity versus quality of life, and what quality of life specifically means to them), and **hopes and concerns** about getting very sick.
-4. **Respond to emotions (NURSE):** Address emotional cues **before** returning to clinical facts. Pair nonverbal empathy (eye contact, open body posture, leaning in, appropriate light touch) with verbal **NURSE** statements:
-   - **N — Name:** State the emotion tentatively (*"It sounds like this experience has been frustrating."*).
-   - **U — Understand:** Legitimize the feeling (*"I can understand why you're nervous."*).
-   - **R — Respect:** Praise strengths or caregiving (*"You've taken incredible care of your mother."* / *"I'm impressed by how thoughtfully you've approached this decision."*).
-   - **S — Support:** Commit to ongoing care (*"No matter what decision we make, I'll be here for you."*).
-   - **E — Explore:** Invite elaboration (*"Tell me more about how you're feeling."*).
-5. **Guide decision-making:** Present medical options aligned with what matters most to the patient—**clinicians do not need to offer every technically possible option, especially options inconsistent with the patient's expressed goals**. Avoid jargon, check comprehension with ASK–TELL–ASK, restate primary goals to confirm accuracy, and—guided by Step 2 preferences—**ask permission to offer a goal-concordant recommendation** (such as home hospice for symptom relief and care at home, or symptom control rather than life support or CPR if breathing worsens). Expect major transitions (hospice enrollment, nursing home placement) to require multiple conversations rather than a single visit.
-6. **Summarize and plan:** Review decisions made, invite questions, establish concrete follow-up, **reaffirm nonabandonment** regardless of the goals chosen, thank the patient for engaging, and frame planning as an ongoing partnership.
+| Step | Key clinical actions |
+| --- | --- |
+| 1. Prepare | In clinic, protect time, invite chosen caregivers, and align with other clinicians beforehand. In hospital, use a private seated room, include the interdisciplinary team (consulting physicians, nurses, chaplains), and hold a brief provider premeeting. |
+| 2. Clarify understanding and preferences | Ask what the patient or incapacitated patient's surrogate has heard about the illness. Separately clarify information preference (detail level and recipient) and decision-making preference (independent, shared, or clinician-led), as a significant minority decline full detail. |
+| 3. Educate and explore values | Deliver short, jargon-free chunks using ASK–TELL–ASK. Before weighing interventions, explore psychosocial burden, what gives life meaning (including quantity-versus-quality trade-offs), and hopes and concerns about worsening illness. |
+| 4. Respond to emotions | Address emotional cues before returning to clinical facts. Pair nonverbal empathy (eye contact, open posture, leaning in, appropriate light touch) with verbal NURSE statements. |
+| 5. Guide decision-making | Present goal-concordant options; clinicians need not offer every technically possible option. Confirm goals, ask permission before recommending (such as home hospice or symptom control over CPR), and expect major transitions (hospice, nursing home) to span multiple visits. |
+| 6. Summarize and plan | Review decisions, invite questions, and set concrete follow-up. Reaffirm nonabandonment regardless of chosen goals, thank the patient, and frame planning as an ongoing partnership. |
 
-*<a href="?chapter=71#p1090">p1090</a>–<a href="?chapter=71#p1092">1092</a>*
+Start Step 2 by checking what the patient understands. *"Just so we're on the same page, could you tell me what you have heard about your medical condition?"*
+
+In Step 3, **ASK–TELL–ASK** pairs that baseline check (first ASK) with brief, jargon-free facts (TELL). The second ASK verifies comprehension and repeats as needed. *"To make sure I was explaining things clearly, can you summarize what I just said?"*
+
+Emotional reactions require empathy before clinical problem-solving. Use **NURSE** statements alongside attentive nonverbal cues to validate feelings and sustain trust.
+
+| Element | Clinical example |
+| --- | --- |
+| N: Name | *"It sounds like this experience has been frustrating."* |
+| U: Understand | *"I can understand why you're nervous."* |
+| R: Respect | *"You've taken incredible care of your mother."* / *"I'm impressed by how thoughtfully you've approached this decision."* |
+| S: Support | *"No matter what decision we make, I'll be here for you."* |
+| E: Explore | *"Tell me more about how you're feeling."* |
+
+<p class="section-sources">Sources: <a href="?chapter=71#p1090">Hazzard p. 1090–1092</a>.</p>
 
 ## Age-specific communication barriers, supportive networks, and surrogate decision-making
 
-Communication with older adults is shaped by age-related sensory and cognitive changes (hearing and vision loss, working-memory decline, slower processing) alongside psychosocial stressors (loss of identity, diminished autonomy, separation from family and friends). Clinicians tend to spend less time and adopt a more paternalistic style with older patients, while older adults may withhold treatable symptoms such as pain as "normal for their age."
+### Sensory and cognitive barriers
 
-**Hearing loss and working-memory adaptations.** Hearing loss is the **third most common** chronic condition reported by older adults; extra cognitive effort spent listening reduces capacity to encode long-term memories, draw **inferences** *(book misprint: `interferences` [sic])*, and follow complex discussions. Speak slightly louder, slightly slower, and clearly; **never shout** (shouting raises vocal pitch and worsens speech comprehension in age-related high-frequency hearing loss); sit directly facing the patient with eye contact and lips at face level for lip-reading; minimize computer use; maximize quiet (close hallway doors, turn off TVs and background music); and use pocket-talkers and **hearing aids** *(book misprint: `hearing aides` [sic])*. Because declining **working memory** impairs processing of complex sentences with multiple embedded clauses, break information into **short, standalone sentences** (one idea per sentence) and verify comprehension with ASK–TELL–ASK.
+Age-related sensory loss, working-memory decline, and slower processing shape communication with older adults. Psychosocial stressors such as lost autonomy or identity also affect visits. Clinicians often spend less time and act more paternalistically. Older patients may dismiss treatable pain as normal aging.
 
-**Engaging the supportive network.** Inviting patient-identified caregivers and future surrogate decision-makers into GOC discussions ensures they understand the patient's wishes firsthand. However, caregivers often slip into "speaking for" a capable older adult. Keep caregiver input supplemental: **maintain direct eye contact with the patient, allow extra response time, avoid referring to the patient in the third person, and continually redirect the conversation back to the patient** whenever a caregiver talks over them.
+**Hearing loss is the third most common chronic condition** in older adults. Extra listening effort reduces capacity to encode long-term memories, draw inferences, and follow complex discussions. Speak slightly louder, slightly slower, and clearly, but never shout. Shouting raises vocal pitch and worsens speech comprehension in high-frequency hearing loss.
 
-**Surrogate decision-making in advanced dementia or incapacity.** When advanced dementia or acute incapacity (such as delirium) precludes independent decision-making, structured surrogate guidance is essential. In a prospective cohort of **323** health care proxies for nursing home residents with advanced dementia, **40%** (**38.1%** exact in Givens et al., *JAGS* 2009) recalled making at least one medical decision over 18 months—most often about **feeding (27%**; 27.2% exact) and **infections (21%**; 20.7% exact). Among residents in their **last 3 months of life**, proxy understanding of the poor prognosis and expected complications was associated with far lower odds of burdensome interventions (hospitalization, emergency department [ED] visit, parenteral therapy, or tube feeding; **adjusted OR 0.12**, 95% confidence interval [CI] 0.04–0.37 — observational cohort, Mitchell et al., *NEJM* 2009), supporting ongoing family education that foreshadows expected complications in advanced *(book typo p. 1093: `advance` [sic])* dementia. When guiding a surrogate, follow a three-step hierarchy:
-1. **Background and advance directive:** Review any written AD and prior patient–surrogate conversations; applicable AD preferences should be honored in most situations.
-2. **Substituted judgment:** When directives do not resolve the choice, bring the patient's "voice" into the decision (*"Tell us about your mother"*, *"What would she choose if she could tell us?"*)—which also eases surrogate guilt by framing the choice as the patient's own.
-3. **Best-interest standard:** Only when no reasonable basis exists to infer the patient's choice, promote their well-being within their relationships, values, religion/spirituality, and culture by weighing pain, suffering, degree and likelihood of benefit, and resulting impairments (*"What do you think is best for your mother?"*). Values-informed clinician recommendations are encouraged; escalate persistent ethical conflict over whether a surrogate is acting in the patient's best interest to institutional ethics or medical center administration.
+Optimize the room for lip-reading and clear audio. Use these practical steps during every visit:
+- Sit directly facing the patient with eye contact and lips at face level.
+- Minimize computer use, close hallway doors, and turn off televisions or background music.
+- Provide pocket-talkers or ensure hearing aids are in place.
 
-**Communicating prognostic uncertainty.** Multimorbidity makes survival harder to predict than in metastatic cancer and heightens clinician reluctance. Yet in a cohort of frail older adults (mean age **73**, life-limiting illness, ≥1 instrumental activity of daily living [IADL] need) with no prior prognosis discussion, **over half** wanted to discuss prognosis (Fried et al., *JAGS* 2003: **60%** wanted a discussion while **40%** did not—underscoring why permission must be asked first). Prognosis informs both medical decisions (chronic disease targets, cancer screening, dialysis, ACP) and personal life planning (finances, housing/long-term care, time with family). Combine clinical judgment with prognostic indexes (ePrognosis) and six practical strategies: (1) acknowledge openly that **100% accuracy is impossible** (weather-forecast analogy); (2) validate frustration around uncertainty with **NURSE** statements; (3) give **time ranges** (days to weeks, weeks to months, months to years) rather than single-date false precision; (4) anchor estimates to **similar patient populations** rather than predicting one individual's exact course; (5) ask open-ended questions about QoL, quantity-versus-quality trade-offs, and hopes; and (6) after addressing emotion, gently refocus on **what can be done now**.
+Declining working memory impairs processing of embedded clauses. Break information into short, standalone sentences and verify comprehension with ASK–TELL–ASK.
 
-*<a href="?chapter=71#p1092">p1092</a>–<a href="?chapter=71#p1094">1094</a>*
+### Caregivers and surrogate decision-making
+
+Inviting patient-identified caregivers and future surrogate decision-makers into GOC talks ensures they understand the patient's wishes firsthand. However, caregivers often slip into speaking for a capable older adult. **Keep caregiver input supplemental** by maintaining direct eye contact with the patient and allowing extra response time. Avoid third-person references and redirect the conversation back to the patient.
+
+When advanced dementia or acute delirium precludes independent choice, structured surrogate guidance is essential. Among 323 nursing home proxies followed for 18 months, 40% (38.1% exact) recalled making a medical decision. Those decisions most often involved feeding (27%; 27.2% exact) and infections (21%; 20.7% exact).
+
+In the last 3 months of life, **proxy prognostic understanding lowered burdensome interventions**. The adjusted OR was 0.12 (95% confidence interval [CI] 0.04–0.37). Avoided interventions included hospitalization, emergency department (ED) visits, parenteral therapy, and tube feeding.
+
+| Surrogate step | Guiding principle |
+| --- | --- |
+| 1. Background and advance directive | Review written ADs and prior patient–surrogate talks; honor applicable AD preferences in most situations. |
+| 2. Substituted judgment | When directives do not resolve the choice, bring the patient's voice in (*"Tell us about your mother"*, *"What would she choose if she could tell us?"*), easing surrogate guilt. |
+| 3. Best-interest standard | Only if no reasonable basis exists to infer wishes, weigh pain, suffering, benefit, and impairments within the patient's relationships, culture, and spirituality (*"What do you think is best?"*). Values-informed clinician recommendations are encouraged; escalate persistent ethical conflict to institutional ethics or medical center administration. |
+
+### Israeli legal framework for surrogate decisions
+
+In Israel, three statutes govern informed consent, surrogate authority, and end-of-life decision-making. Their rules and time limits shape how clinicians apply surrogate hierarchies in practice:
+
+| Israeli statute | Key thresholds | Clinical decision rules |
+| --- | --- | --- |
+| Patient's Rights Law (1996) | Temporary medical decision-maker valid **6 months** for urgent care (§14) | Informed consent requires disclosing diagnosis, prognosis, risks, benefits, and alternatives (§13); withholding info for serious harm needs ethics committee approval. |
+| Legal Capacity Law (1962, Ch. 2-1) | Enduring or medical power of attorney (POA; §32); unfiled medical POA valid **1 year** | Follows four-step ladder (prior directives, current wishes, prior worldview, best interest); does not authorize Dying Patient Law actions. |
+| Dying Patient Law (2005) | Dying patient **<=6 months** (§8(a)); final stage **<=2 weeks** (§8(b)); capacity age **17** (§6); AD/POA binding **5 years** (renewable, §§34, 39) | Bans active euthanasia, assisted suicide, and stopping continuous treatment; allows withholding or non-renewal of cyclic treatment (§§19–21). |
+
+### Discussing prognosis in multimorbidity
+
+Multimorbidity makes survival harder to predict than metastatic cancer. One study surveyed frail older adults (mean age 73, >=1 instrumental activity of daily living [IADL] need). None had a prior talk, yet **over 50% wanted to discuss prognosis** (60% agreed, 40% declined).
+
+Always ask permission before sharing prognostic estimates. Prognosis guides clinical decisions on chronic disease targets, cancer screening, dialysis, and ACP. It also supports personal planning for finances, housing or long-term care, and family time.
+
+Combine clinical judgment with prognostic indexes such as ePrognosis. Six practical strategies help frame prognostic uncertainty clearly:
+- Acknowledge openly that 100% accuracy is impossible (weather-forecast analogy).
+- Validate frustration around uncertainty with NURSE statements.
+- Give time ranges (days to weeks, weeks to months, months to years) rather than single-date false precision.
+- Anchor estimates to similar patient populations rather than predicting one individual's exact course.
+- Ask open-ended questions about QoL, quantity-versus-quality trade-offs, and hopes.
+- After addressing emotion, gently refocus on what can be done now.
+
+<p class="section-sources">Sources: <a href="?chapter=71#p1092">Hazzard p. 1092–1094</a>; Givens et al., <em>JAGS</em> 2009; Mitchell et al., <em>NEJM</em> 2009; Fried et al., <em>JAGS</em> 2003; Israel Patient's Rights Law (1996); Legal Capacity Law (1962, Ch. 2-1); Dying Patient Law (2005); eprognosis.ucsf.edu.</p>
 
 ## Special situations: difficult news, tube feeding in advanced dementia, and end-of-life preferences
 
 ### Delivering difficult news (SPIKES and GUIDE)
 
-**Difficult news** is any news that drastically and negatively alters a patient's view of their future—spanning diagnoses, prognosis, disease progression, poor outcomes, medical mistakes, and geriatric losses of independence such as **driving cessation** or leaving a longtime home. Across studies, **75%–90%** of patients want to know difficult news, though disclosure preferences and emotional reactions vary with culture, ethnicity, religion, personality, coping skills, social support, and prior illness experiences. Skillful delivery increases satisfaction and lowers patient anxiety and depression, whereas poor delivery worsens patient outcomes and causes clinician short-term anxiety and long-term regret, sense of failure, and burnout.
+Difficult news drastically and negatively alters a patient's view of their future. It includes new diagnoses, poor prognosis, disease progression, poor outcomes, and medical mistakes. In older adults, it also covers losing independence, such as stopping driving or leaving a longtime home.
 
-Follow the six-step **SPIKES** roadmap (Baile et al., *Oncologist* 2000; expanded as **P-SPIKES** in Harrison 22e Ch. 13 by adding explicit mental **P**reparation before Setting):
-- **S — Setup:** Arrange a private seated space, gather collateral clinical details beforehand, and check your own emotional state and worries.
-- **P — Perception:** Use ASK–TELL–ASK to assess baseline understanding and clarify misconceptions.
-- **I — Invitation:** Confirm how much detail the patient wants and whether they want the news shared with them or someone else.
-- **K — Knowledge:** Deliver the news plainly without jargon (e.g., computed tomography [CT] progression or unsafe vision for driving), then **pause silently for 10–15 seconds** so the information can register and emotion can emerge.
-- **E — Empathize:** Respond with **NURSE** statements, resist premature reassurance or trying to "make things better," and consider **"I wish" statements** (*"I wish I had better news"*).
-- **S — Summarize and Strategize:** Summarize clinical facts and next steps, reaffirm **nonabandonment**, and ask the patient to summarize in their own words.
+Across studies, **75%–90%** of patients want to know difficult news. However, preferences and reactions vary across individuals. Key influences include culture, ethnicity, religion, personality, coping skills, social support, and prior illness experiences.
 
-The VitalTalk **GUIDE** framework (**G**et ready, **U**nderstand, **I**nform, **D**emonstrate empathy, **E**quip for next steps) offers a concise alternative roadmap.
+Skillful delivery increases satisfaction and lowers patient anxiety and depression. Poor delivery worsens patient outcomes and harms clinicians. It causes short-term anxiety alongside long-term regret, sense of failure, and burnout.
+
+Follow the six-step SPIKES roadmap, expanded as P-SPIKES by adding mental preparation. Each step structures delivery from setup through follow-up:
+
+| Step | Clinical action |
+| --- | --- |
+| P: Prepare (P-SPIKES) | Prepare mentally before entering the room. |
+| S: Setup | Arrange a private seated space, gather collateral clinical details, and check your own emotional state. |
+| P: Perception | Use ASK–TELL–ASK to assess baseline understanding and clarify misconceptions. |
+| I: Invitation | Confirm how much detail the patient wants and whether they want news shared directly or with someone else. |
+| K: Knowledge | Deliver news plainly without jargon (such as computed tomography [CT] progression or unsafe vision for driving), then **pause silently for 10–15 seconds**. |
+| E: Empathize | Use NURSE statements, resist premature reassurance, and consider *"I wish"* statements (*"I wish I had better news"*). |
+| S: Summarize and Strategize | Summarize clinical facts and next steps, reaffirm nonabandonment, and ask the patient to summarize in their own words. |
+
+The VitalTalk GUIDE framework offers a concise alternative roadmap. GUIDE stands for Get ready, Understand, Inform, Demonstrate empathy, and Equip for next steps. Both tools prioritize plain language and explicit empathy.
 
 ### Tube feeding in advanced dementia
 
-In **advanced dementia** (bed-bound, nonambulatory, minimal or absent verbal speech, with food refusal, dysphagia, or recurrent aspiration), **careful hand feeding yields similar—and in some cases better—survival, aspiration pneumonia, functional status, and comfort outcomes than tube feeding**, whereas tube feeding carries higher risks of **hospitalization, ED visits, agitation, physical and chemical restraints, and pressure ulcers**. Updated evidence confirms no randomized controlled trials (RCTs) and, across 14 controlled non-randomized studies, **no evidence** that enteral tube feeding improves survival (4 percutaneous endoscopic gastrostomy [PEG] studies, *n* = 36,816, low-certainty evidence), QoL, pain, or nutrition, alongside **moderate-certainty evidence** (*n* = 4,421) that PEG increases pressure ulcers and a balance of evidence suggesting higher pneumonia risk (Cochrane 2021, CD013503). Consequently, the **American Geriatrics Society (AGS) Choosing Wisely** campaign and the **European Society for Clinical Nutrition and Metabolism (ESPEN) 2022 Geriatrics Guideline** advise against percutaneous feeding tubes in advanced dementia, recommending **oral assisted / comfort feeding** instead (ESPEN R31) and explicitly prohibiting pharmacological sedation or physical restraints to enable tube feeding (ESPEN R38, 100% consensus). *(For Israel's distinct statutory rules on artificial nutrition and PEG, see Israeli context below.)*
+Advanced dementia means bed-bound, nonambulatory status, minimal speech, and dysphagia or food refusal. Here, **careful hand feeding matches or beats tube feeding** for survival, aspiration pneumonia, function, and comfort. By contrast, tube feeding raises risks of hospitalization, ED visits, and agitation. It also increases physical or chemical restraints and pressure ulcers.
 
-Because food carries deep cultural, religious, and symbolic meaning and families are rarely educated about tube risks beforehand, begin feeding discussions **early** while cognition permits and document choices in the chart and AD. After ruling out reversible causes of poor intake, educate longitudinally with ASK–TELL–ASK that swallowing difficulty is an expected feature of progressive dementia *(p. 1094 prints `provided` [sic] for `provide`)*. Explore hopes and worries directly (*"What do you hope a feeding tube would do?"*, *"What worries do you have about feeding tubes?"*, *"Have you seen another person with severe dementia with a feeding tube—what was that experience like?"*), and frame careful hand feeding as active comfort-focused care rather than withholding food or abandonment.
+No randomized controlled trials (RCTs) exist on tube feeding in advanced dementia. Fourteen non-randomized studies showed no gain in QoL, pain, or nutrition. Four percutaneous endoscopic gastrostomy (PEG) studies (*n* = 36,816, low-certainty evidence) showed no survival benefit. Moderate-certainty evidence (*n* = 4,421) showed higher risks of pressure ulcers and pneumonia.
+
+### Feeding guidelines and family discussions
+
+The American Geriatrics Society (AGS) Choosing Wisely campaign advises against PEG tubes in advanced dementia. European Society for Clinical Nutrition and Metabolism (ESPEN) 2022 guidelines agree. Both recommend oral assisted comfort feeding instead. With 100% consensus, they prohibit pharmacological sedation or physical restraints to enable tube feeding.
+
+Begin feeding discussions early while cognition still permits. Food carries deep cultural, religious, and symbolic meaning for families. Moreover, relatives are rarely educated about feeding tube risks beforehand.
+
+First, rule out reversible causes of poor oral intake. Then use ASK–TELL–ASK to explain that dysphagia is an expected feature of progressive dementia. Explore the family's hopes and worries directly:
+- *"What do you hope a feeding tube would do?"*
+- *"What worries do you have?"*
+- *"Have you seen someone with severe dementia with a feeding tube?"*
+
+Frame careful hand feeding as active comfort-focused care. Clarify that it never means withholding food or abandoning the patient.
+
+### Israeli rules on nutrition and home hospice
+
+International guidance lets surrogates decline artificial nutrition via ADs. In contrast, **Israel's Dying Patient Law (§§16–17) mandates food and fluids** as accompanying treatment. This rule applies to non-final-stage dying patients, even against a prior AD. The Ministry of Health (MoH) National Panel (11.08.2016) prefers slow multidisciplinary oral feeding without automatic PEG obligation.
+
+Artificial feeding may be avoided when there is clear medical contraindication or harm. PEG placement is prohibited during acute illness or the <=2-week final stage. Meanwhile, MoH Circular 30/2009 covers 24/7 home palliative and hospice care in the health-fund basket. Eligible diagnoses include cancer and end-stage heart, lung, liver, kidney, stroke, and advanced neurodegenerative disease.
 
 ### End-of-life preferences beyond resuscitation
 
-Near the end of life, confirm and document preferences for **CPR and ICU care**, and—equally or more importantly—explore wishes regarding **hospitalization, what matters most near death, and preferred place of care or death**. Even where hospital deaths decline and home or hospice deaths become more common, acute-care transfers and ICU admissions during the final month of life remain frequent—making explicit discussions of hospitalization, ICU care, and comfort-focused alternatives indispensable. Revisit preferences as health evolves, include surrogate decision-makers so they understand **nuances** *(book misprint p. 1095: `nuisances` [sic])* uncaptured on forms, and in the last days of life designate a named lead clinician, document an individualized care plan (goals, preferred setting, symptom control), and reassess understanding regularly (National Institute for Health and Care Excellence [NICE] guideline NG31).
+Near the end of life, confirm preferences for CPR and ICU care. Also ask about hospitalization, what matters most near death, and preferred place of care or death. Acute-care transfers and ICU admissions remain frequent in the final month. Therefore, explicit talks about comfort-focused alternatives are essential.
 
-*<a href="?chapter=71#p1093">p1093</a>–<a href="?chapter=71#p1095">1095</a>*
+Revisit preferences as health evolves, and include surrogates so they grasp **nuances uncaptured on forms**. In the last days of life, designate a named lead clinician. Document an individualized care plan covering goals, preferred setting, and symptom control. Reassess patient and family understanding regularly.
+
+<p class="section-sources">Sources: <a href="?chapter=71#p1093">Hazzard p. 1093–1095</a>; Baile et al., <em>Oncologist</em> 2000; Harrison 22e Ch. 13; Cochrane 2021 (CD013503); AGS Choosing Wisely; ESPEN 2022 Geriatrics Guideline (R31, R38); National Institute for Health and Care Excellence (NICE) guideline NG31; Israel Dying Patient Law (2005, §§16–17) &amp; MoH National Panel (11.08.2016); MoH Circular 30/2009.</p>
+
+## Book quirks
+
+- p. 1089: Chronic obstructive pulmonary disease (COPD) is misprinted as "chronic obstructive pulmonary failure" [sic].
+- p. 1089–1090: The Academy of Communication in Healthcare is printed under its former name, "American Academy of HealthCare Communication."
+- p. 1091: In the ASK–TELL–ASK comprehension check, the second "ASK" is misprinted as 'The second "TELL"' [sic].
+- p. 1092: "Inferences" is misprinted as "interferences" [sic], and "hearing aids" is misprinted as "hearing aides" [sic].
+- p. 1093: The ePrognosis website is misprinted as "www.eprognosis.com" [sic] (correct: eprognosis.org), and "advanced dementia" is misprinted as "advance dementia" [sic].
+- p. 1094: "Provide" is misprinted as "provided" [sic] in the discussion of feeding in progressive dementia.
+- p. 1095: "Nuances" is misprinted as "nuisances" [sic] regarding surrogate understanding of end-of-life preferences.
 
 ## Key numbers
 
-**Chronic illness burden & communication gaps**
-- End-of-life (EOL) discussion gap: **61%–91%** of older adults want EOL talks vs **2%–29%** of frail older adults who have had one (unpaired cohorts) (<a href="?chapter=71#p1089">p1089</a>).
-- Clinician talk dominance: **70%** physician talk time and **`<33%`** detailed values exploration in **60** recorded advance directive (AD) visits (Tulsky et al., 1998: 56 visits, 5.6 min, two-thirds physician talk) (<a href="?chapter=71#p1089">p1089</a>).
+| Number | What it means | Asked? |
+| --- | --- | --- |
+| 10–15 seconds | Silent pause after delivering difficult news | — |
+| 6 steps | Serious-illness roadmap: Prepare, Clarify, Educate, Respond, Guide, Summarize | — |
+| 3 steps | Surrogate hierarchy: written AD, substituted judgment, best interest | — |
+| 61%–91% | Older adults wanting early, honest end-of-life (EOL) talks | — |
+| 2%–29% | Frail older adults who actually had an EOL talk | — |
+| 70% | Physician talk time during advance directive (AD) visits | — |
+| <33% | AD visits exploring patient values in detail | — |
+| 75%–90% | Patients wanting direct disclosure of bad news | — |
+| >50% | Frail older adults wanting prognosis (ask permission first) | — |
+| OR 0.16 / 0.26 / 0.35 | EOL talks reduce CPR, mechanical ventilation, and ICU admission | — |
+| 3 months | Proxy understanding in last 3 months lowers burdensome care (OR 0.12) | — |
+| 0 | Randomized trials showing survival gain from dementia tube feeding | — |
+| 3rd | Hearing loss rank among chronic conditions; speak slower, never shout | — |
+| 6 months | Temporary decision-maker validity (Patient's Rights Law §14) | — |
+| 1 year | Unfiled medical POA validity (Legal Capacity Law §32; 4-step ladder) | — |
+| <=6 months | Dying patient prognosis cutoff (Dying Patient Law, 2005) | — |
+| <=2 weeks | Final-stage cutoff; food/fluids mandatory unless <=2 weeks or contraindicated | — |
+| 17 years | Minimum age for medical capacity (Dying Patient Law, 2005) | — |
+| 5 years | Advance directive and POA validity (Dying Patient Law, 2005) | — |
+| 24/7 | Home hospice care basket (MoH Circular 30/2009) | — |
 
-**Sensory barriers, surrogates, prognosis & difficult news**
-- Hearing loss: **3rd most common** chronic condition in older adults (<a href="?chapter=71#p1092">p1092</a>).
-- Advanced dementia proxies (*n* = 323, 18 mo): **40%** (38.1% exact) recalled ≥1 decision—**feeding 27%** (27.2%) and **infections 21%** (20.7%) (<a href="?chapter=71#p1092">p1092</a>).
-- Proxy prognostic understanding (last **3 months** of life): burdensome interventions **adjusted OR 0.12** (95% CI 0.04–0.37) (<a href="?chapter=71#p1092">p1092</a>).
-- Desire for disclosure: **>50%** (Fried et al., 2003: **60%** wanted, **40%** declined) of frail elders (mean age **73**, ≥1 IADL need) wanted prognosis; **75%–90%** of patients want difficult news (<a href="?chapter=71#p1093">p1093</a>–<a href="?chapter=71#p1094">1094</a>).
-- SPIKES Knowledge pause: **10–15 seconds** of silence immediately after stating difficult news (<a href="?chapter=71#p1095">p1095</a>).
+<p class="section-sources">Sources: <a href="?chapter=71#p1089">Hazzard p. 1089–1095</a></p>
 
 ## Israeli context
 
@@ -118,34 +235,94 @@ Near the end of life, confirm and document preferences for **CPR and ICU care**,
 
 ## Test yourself
 
-<details class="study-self-check" data-check-key="71s:1"><summary>When should serious-illness and goals-of-care conversations begin, and how big is the desire-versus-delivery gap?</summary>Begin <strong>early while the patient can still participate</strong> and revisit iteratively as health evolves—not only during a crisis. Across studies, <strong>61%–91%</strong> of older adults want to discuss end-of-life care, yet only <strong>2%–29%</strong> of frail older adults have done so (<a href="?chapter=71#p1089">p1089</a>–<a href="?chapter=71#p1090">1090</a>).</details>
+<details class="study-self-check" data-check-key="71s:1"><summary>When should serious-illness and goals-of-care conversations begin, and how big is the desire-versus-delivery gap?</summary>
 
-<details class="study-self-check" data-check-key="71s:2"><summary>What belongs in Step 1 (Prepare) for outpatient versus inpatient goals-of-care meetings?</summary>Outpatient: reserve <strong>protected (and if possible longer) clinic time</strong>, invite patient-chosen family/caregivers, and clarify options and prognosis with other clinicians beforehand. Inpatient: arrange a <strong>private room</strong>, invite patient-chosen supporters and interdisciplinary staff (consulting physicians, nurses, chaplains), and hold a brief <strong>provider premeeting</strong> to align agenda and prognosis (<a href="?chapter=71#p1090">p1090</a>).</details>
+<strong>Begin early and revisit iteratively; 61%–91% of older adults desire vs 2%–29% frail completion</strong>, preserving participation before crises. (<a href="?chapter=71#p1089">p1089</a>)
 
-<details class="study-self-check" data-check-key="71s:3"><summary>Which two separate preference questions must be clarified in Step 2 before giving detailed medical or prognostic information?</summary>After eliciting baseline illness understanding, clarify separately: (1) <strong>how much information</strong> the patient wants (and whether directly or via someone else), and (2) <strong>how involved they want to be in medical decision-making</strong> (independent, shared, or clinician-guided) (<a href="?chapter=71#p1090">p1090</a>–<a href="?chapter=71#p1091">1091</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="71s:4"><summary>What are the three steps of ASK–TELL–ASK, and what misprint appears in Hazzard's text?</summary><strong>First ASK</strong> = elicit baseline understanding; <strong>TELL</strong> = deliver straightforward, jargon-free information in short digestible chunks; <strong>second ASK</strong> = check comprehension (e.g., ask the patient to summarize in their own words) and repeat as needed. Hazzard p. 1091 misprints this comprehension check as the "second TELL" (<a href="?chapter=71#p1090">p1090</a>–<a href="?chapter=71#p1091">1091</a>).</details>
+<details class="study-self-check" data-check-key="71s:2"><summary>What belongs in Step 1 (Prepare) for outpatient versus inpatient goals-of-care meetings?</summary>
 
-<details class="study-self-check" data-check-key="71s:5"><summary>Which three domains should clinicians explore to uncover a patient's hopes and values before recommending treatment?</summary>Explore: (1) <strong>psychosocial burden</strong> (most difficult part of the illness for patient and family), (2) <strong>what gives life meaning</strong> (priorities, enjoyment, balancing quantity vs quality of life, and what quality of life means to them), and (3) <strong>hopes and concerns</strong> about the future and getting very sick (<a href="?chapter=71#p1091">p1091</a>).</details>
+<strong>Outpatient: protected time; inpatient: private room and interdisciplinary staff; both: patient-chosen supporters and clinician premeeting</strong> to align prognosis and agenda. (<a href="?chapter=71#p1090">p1090</a>)
 
-<details class="study-self-check" data-check-key="71s:6"><summary>What does the NURSE mnemonic stand for, and what nonverbal behaviors accompany it?</summary><strong>N</strong>ame the emotion, <strong>U</strong>nderstand (legitimize), <strong>R</strong>espect (praise strengths/caregiving), <strong>S</strong>upport (nonabandonment), and <strong>E</strong>xplore (invite elaboration)—paired with nonverbal empathy: <strong>eye contact, open body posture, leaning in, and appropriate light touch</strong> (<a href="?chapter=71#p1091">p1091</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="71s:7"><summary>How should a clinician deliver a goal-concordant recommendation in Step 5?</summary>Offer only options consistent with the patient's expressed goals (no need to list goal-discordant options), <strong>restate and confirm the primary goals</strong>, <strong>ask permission</strong> to make a recommendation, explain how the proposed plan serves those goals without jargon, check understanding, and allow <strong>multiple discussions</strong> for major transitions like hospice or nursing home placement (<a href="?chapter=71#p1091">p1091</a>–<a href="?chapter=71#p1092">1092</a>).</details>
+<details class="study-self-check" data-check-key="71s:3"><summary>Which two separate preference questions must be clarified in Step 2 before giving detailed medical or prognostic information?</summary>
 
-<details class="study-self-check" data-check-key="71s:8"><summary>How should you adapt communication for an older adult with hearing loss, and why must you avoid shouting?</summary>Speak slightly louder, slightly slower, and clearly; sit directly facing the patient with <strong>lips at face level</strong> for lip-reading; minimize computer use; eliminate background noise (doors closed, TV/music off); and use <strong>pocket-talkers and hearing aids</strong>. <strong>Avoid shouting</strong> because speaking loudly raises voice pitch, making speech harder for patients with hearing impairment to understand (<a href="?chapter=71#p1092">p1092</a>).</details>
+<strong>Ask desired information amount (direct or surrogate) and decision-making role</strong> (independent, shared, or clinician-guided) after eliciting baseline understanding to tailor disclosure. (<a href="?chapter=71#p1090">p1090</a>)
 
-<details class="study-self-check" data-check-key="71s:9"><summary>How does age-related working-memory decline affect medical discussions, and how should you adapt?</summary>Working memory is needed to process complex sentences with multiple embedded clauses. Break information into <strong>short, standalone sentences</strong> (one idea per sentence) and confirm comprehension repeatedly with <strong>ASK–TELL–ASK</strong> (<a href="?chapter=71#p1092">p1092</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="71s:10"><summary>What is the three-step hierarchy for surrogate decision-making when a patient lacks capacity?</summary>First, review <strong>background information and any advance directive</strong> (honoring applicable directives in most situations); second, apply <strong>substituted judgment</strong> (inferring what the patient would choose if able to speak, bringing the patient's voice in to ease surrogate burden); third, apply the <strong>best-interest standard</strong> when no reasonable basis exists to infer the patient's wishes (<a href="?chapter=71#p1093">p1093</a>).</details>
+<details class="study-self-check" data-check-key="71s:4"><summary>What are the three steps of ASK–TELL–ASK, and what misprint appears in Hazzard's text?</summary>
 
-<details class="study-self-check" data-check-key="71s:11"><summary>When is the best-interest standard used, and how should a clinician handle a caregiver who speaks over a capable patient?</summary>Use <strong>best interests</strong> only when prior wishes and values give no reasonable basis for substituted judgment, weighing harms, suffering, benefits, and impairments within the patient's cultural/spiritual context (and consulting ethics/administration if conflict persists). When a caregiver talks over a <strong>capable</strong> patient, maintain direct eye contact with the patient, allow extra response time, avoid third-person talk, and continually redirect back to the patient (<a href="?chapter=71#p1093">p1093</a>).</details>
+<strong>Ask baseline understanding, Tell short jargon-free chunks, Ask patient summary</strong>; repeat as needed to confirm true comprehension. (<a href="?chapter=71#p1090">p1090</a>)
 
-<details class="study-self-check" data-check-key="71s:12"><summary>How should clinicians communicate an uncertain prognosis in a multimorbid older adult?</summary>Acknowledge upfront that <strong>100% accuracy is impossible</strong> (weather analogy), use <strong>NURSE</strong> for frustration, give <strong>time ranges</strong> (days–weeks, weeks–months, months–years) framed around <strong>similar patient populations</strong> and best/worst/most likely scenarios, ask open-ended quality-of-life questions, and refocus on actionable steps in the present (<a href="?chapter=71#p1090">p1090</a>, <a href="?chapter=71#p1093">p1093</a>–<a href="?chapter=71#p1094">1094</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="71s:13"><summary>What evidence should guide discussions about feeding tubes versus careful hand feeding in advanced dementia?</summary><strong>Careful hand feeding</strong> achieves similar or better survival, aspiration pneumonia, functional, and comfort outcomes, whereas tube feeding carries higher risks of <strong>hospitalization, emergency department visits, agitation, physical/chemical restraints, and pressure ulcers</strong> (confirmed by Cochrane 2021). The American Geriatrics Society Choosing Wisely campaign recommends <strong>oral assisted feeding</strong> rather than percutaneous feeding tubes; start conversations early, explore specific hopes and fears, and note Israel's distinct legal framework under the Dying Patient Law and 2016 Ministry of Health panel (<a href="?chapter=71#p1094">p1094</a>–<a href="?chapter=71#p1095">1095</a>).</details>
+<details class="study-self-check" data-check-key="71s:5"><summary>Which three domains should clinicians explore to uncover a patient's hopes and values before recommending treatment?</summary>
 
-<details class="study-self-check" data-check-key="71s:14"><summary>What are the six steps of SPIKES for delivering difficult news, and how long should you pause after giving the news?</summary><strong>S</strong>etup (private seated space, collateral info, emotional self-check), <strong>P</strong>erception (ASK–TELL–ASK), <strong>I</strong>nvitation (information preference), <strong>K</strong>nowledge (plain language followed by a <strong>10–15 second silent pause</strong>), <strong>E</strong>mpathize (NURSE + "I wish" statements, resist fixing), and <strong>S</strong>ummarize and <strong>S</strong>trategize (plan, nonabandonment, teach-back) (<a href="?chapter=71#p1094">p1094</a>–<a href="?chapter=71#p1095">1095</a>).</details>
+<strong>Psychosocial burden, life meaning, and future hopes or concerns</strong>—clarifying quantity-versus-quality priorities guides goal-concordant treatment. (<a href="?chapter=71#p1091">p1091</a>)
 
-<details class="study-self-check" data-check-key="71s:15"><summary>What belongs in closing a serious-illness conversation (Step 6) and in end-of-life preference discussions beyond resuscitation?</summary>Close by summarizing agreed decisions, inviting questions, arranging follow-up, <strong>reaffirming nonabandonment</strong>, thanking the patient, and framing planning as ongoing. Beyond CPR and ICU status, explore <strong>desire for hospitalization, what matters most near the end of life, and preferred place of death</strong>, revisiting as health changes with surrogates present so nuances are understood (<a href="?chapter=71#p1092">p1092</a>, <a href="?chapter=71#p1095">p1095</a>).</details>
+</details>
+
+<details class="study-self-check" data-check-key="71s:6"><summary>What does the NURSE mnemonic stand for, and what nonverbal behaviors accompany it?</summary>
+
+<strong>Name, Understand, Respect, Support (nonabandonment), Explore</strong>, plus eye contact, open posture, leaning in, and appropriate touch to convey empathy. (<a href="?chapter=71#p1091">p1091</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="71s:7"><summary>How should a clinician deliver a goal-concordant recommendation in Step 5?</summary>
+
+<strong>Confirm goals, ask permission, offer only goal-concordant options</strong>—explaining jargon-free how the plan fits and revisiting major transitions like hospice. (<a href="?chapter=71#p1091">p1091</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="71s:8"><summary>How should you adapt communication for an older adult with hearing loss, and why must you avoid shouting?</summary>
+
+<strong>Face patient, eliminate noise, use amplifiers, speak slightly louder and slower</strong>; never shout because shouting raises pitch, reducing comprehension. (<a href="?chapter=71#p1092">p1092</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="71s:9"><summary>How does age-related working-memory decline affect medical discussions, and how should you adapt?</summary>
+
+<strong>It impairs processing complex embedded sentences; use short standalone sentences</strong> (one idea each) and repeat ASK–TELL–ASK comprehension checks. (<a href="?chapter=71#p1092">p1092</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="71s:10"><summary>What is the three-step hierarchy for surrogate decision-making when a patient lacks capacity?</summary>
+
+<strong>1) Advance directives, 2) substituted judgment, 3) best-interest standard</strong>—prioritizing the patient's voice to honor autonomy and ease surrogate burden. (<a href="?chapter=71#p1093">p1093</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="71s:11"><summary>When is the best-interest standard used, and how should a clinician handle a caregiver who speaks over a capable patient?</summary>
+
+<strong>Use best interests only when no basis exists for substituted judgment; redirect caregivers</strong> via eye contact and extra time, centering the capable patient. (<a href="?chapter=71#p1093">p1093</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="71s:12"><summary>How should clinicians communicate an uncertain prognosis in a multimorbid older adult?</summary>
+
+<strong>State 100% accuracy is impossible; give time ranges and best, worst, most likely scenarios</strong>, validate with NURSE, and focus on present steps. (<a href="?chapter=71#p1090">p1090</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="71s:13"><summary>What evidence should guide discussions about feeding tubes versus careful hand feeding in advanced dementia?</summary>
+
+<strong>Prefer careful hand feeding over feeding tubes</strong>: Cochrane 2021 shows similar or better survival and comfort; tubes increase agitation, restraints, and pressure ulcers. (<a href="?chapter=71#p1094">p1094</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="71s:14"><summary>What are the six steps of SPIKES for delivering difficult news, and how long should you pause after giving the news?</summary>
+
+<strong>Setup, Perception, Invitation, Knowledge, Empathize, Summarize/Strategize; pause silently 10–15 seconds</strong> after giving news so patients absorb it before empathizing and planning. (<a href="?chapter=71#p1094">p1094</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="71s:15"><summary>What belongs in closing a serious-illness conversation (Step 6) and in end-of-life preference discussions beyond resuscitation?</summary>
+
+<strong>Summarize, invite questions, arrange follow-up, reaffirm nonabandonment; explore hospitalization, priorities, and preferred death place</strong> with surrogates so nuances are understood. (<a href="?chapter=71#p1092">p1092</a>)
+
+</details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
