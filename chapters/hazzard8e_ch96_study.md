@@ -337,16 +337,6 @@ Mechanical prophylaxis uses intermittent pneumatic compression (IPC) or graduate
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026:** Recurrent stroke with unexplained chronic thrombocytopenia suggests antiphospholipid syndrome (APS).
-- **2026:** Abrupt severe thrombocytopenia after trimethoprim–sulfamethoxazole reflects anamnestic immune platelet destruction.
-- **2025:** SSRIs (escitalopram) do not raise DVT risk; recent hospitalization is the top VTE risk factor.
-- **2023:** Isolated postprocedural bleeding (prostatectomy, dental extraction) without spontaneous bleeding suggests factor XI deficiency.
-- **2022:** In suspected HIT after cardiac surgery, a new DVT supports prothrombotic platelet activation.
-- **2021:** Highest PE probability combines recent hip-fracture surgery, tachycardia, and hemoptysis (Wells PE).
-- **2021:** Highest Padua VTE score occurs immediately after colon cancer surgery.
-
 | Number | What it means | Asked? |
 | :--- | :--- | :--- |
 | ~100 × 10⁹/L | Unexplained chronic thrombocytopenia raising APS suspicion | 2026 |

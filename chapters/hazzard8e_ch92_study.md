@@ -306,14 +306,6 @@ Pair every molecular result with physiological reserve and treatment goals. An a
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026:** Curative pelvic radiation for localized prostate cancer increases colorectal cancer risk in irradiated bowel.
-- **2025:** Older adults more often present with right-sided colon cancer and perforation or obstruction.
-- **2024:** In selected older HCC patients, transarterial chemoembolization matches younger survival and complication rates.
-- **2023:** For refractory pain from pancreatic carcinoma, celiac plexus block provides effective palliation.
-- **2021:** Esophageal adenocarcinoma arises from chronic reflux esophagitis via Barrett esophagus, unlike squamous carcinoma.
-
 | Number | What it means | Asked? |
 | :--- | :--- | :--- |
 | +70% | CRC risk increase in irradiated bowel after prostate radiation | 2026 |
@@ -332,6 +324,7 @@ Pair every molecular result with physiological reserve and treatment goals. An a
 | 7.1% vs 2.3% | Bevacizumab arterial thrombosis rate ≥65 years (17.9% if prior thrombosis) | — |
 | 16.5 vs 8.2 mo | Pembrolizumab vs chemo PFS in MSI-H CRC (22% vs 66% toxicity) | — |
 | 300 mg twice daily | Olaparib maintenance after ≥16 weeks platinum in BRCA-mutated pancreatic cancer | — |
+| Chronic reflux esophagitis | Drives esophageal adenocarcinoma via Barrett esophagus, unlike squamous carcinoma | 2021 |
 
 <p class="section-sources">Sources: <a href="?chapter=92#p1435">Hazzard pp. 1435–1452</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e43d0fa9a584161a9b6e8a68,mcq-f9ddad4ce7003ed68fcf7bd8,mcq-20e54ddaf7f4529fefdbae47,mcq-f9a24fcda06002dc5dd9baca,mcq-7edac86c45eaf0d742915980">Asked 5x · 2026, 2025, 2024, 2023, 2021</a></p>

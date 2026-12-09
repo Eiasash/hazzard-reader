@@ -380,14 +380,6 @@ Many transplant centers routinely offer transplantation to otherwise healthy old
 
 ## Key numbers
 
-### What the exam asked
-
-- **2025, 2024:** Muscle mass falls with GFR, keeping serum creatinine constant; any rise signals true filtration loss.
-- **2024, 2023, 2022, 2020:** Sustained proteinuria is never normal aging and warrants evaluation.
-- **2024, 2023:** Diuretic hypokalemia causes weakness, ileus, and polyuria (loop diuretics); ECG shows flat T waves, ST depression, and U waves (thiazides).
-- **2024:** Severe thrombocytosis (or leukocytosis, hemolysis, red-cell disorders) causes spurious hyperkalemia; check plasma potassium next.
-- **2023:** Aging brings glomerular basement membrane thickening and mesangial expansion; fractional potassium excretion shows a blunted rise, and hyperfiltration is unproved.
-
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
 | CKD duration & stages 1–3 | ≥3 months; stage 1: >90 (Table 82-1), 2: 60–89, 3A: 45–59, 3B: 30–44 mL/min/1.73 m² | [p. 1269](?chapter=82#p1269) · 2025 |

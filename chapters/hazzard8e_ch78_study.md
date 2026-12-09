@@ -285,15 +285,6 @@ Minimally invasive office ablation (sclerotherapy, chemical sealing, or thermal 
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026:** Chronic venous insufficiency: duplex ultrasonography is the diagnostic test of choice.
-- **2024:** PAD claudication: smoking cessation and supervised exercise beyond pain onset best improve walking.
-- **2023:** Frail patient with TIA and symptomatic carotid stenosis: maximal medical therapy is appropriate.
-- **2022:** Established PAD warrants statins regardless of age; primary prevention in older hypertensives is selective.
-- **2021:** Asymptomatic high-grade carotid stenosis in a fit older adult: perform carotid endarterectomy.
-- **2021:** Severe claudication from short focal occlusion: use catheter angioplasty if conservative care fails.
-
 | Number | What it means | Asked? |
 | :--- | :--- | :--- |
 | ≤10 min | Vascular claudication relief after standing still | 2024, 2021 |

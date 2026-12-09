@@ -472,17 +472,6 @@ no: Deliver comprehensive conservative kidney care with symptom relief and palli
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026, 2024:** Uremic pruritus on hemodialysis (HD): low-dose gabapentin, moisturizing, phosphate control; avoid antihistamines.
-- **2026, 2024:** Cirrhosis and malignant-hypertension heart failure are prerenal acute kidney injury (AKI); hemolytic-uremic syndrome and arteriolar injury are intrinsic.
-- **2026:** Older HD patients face more bone pain, fractures, and calcification despite similar hyperphosphatemia, osteodystrophy, and 1,25-dihydroxyvitamin D3.
-- **2025:** End-stage kidney disease (ESKD) risks malnutrition; track weight, diet intake, and albumin with a renal dietitian.
-- **2024, 2023:** Vitamin C converts to oxalate (calcium oxalate arthritis on dialysis); uremia causes burr cells (echinocytes) and hypoproliferative anemia.
-- **2023, 2022:** Before stopping dialysis, rule out depression and burdens and confirm capacity; NSAIDs, ACEIs, ARBs, and diuretics trigger AKI (escitalopram spares autoregulation).
-
-### Must-know thresholds and rules
-
 | Measure | Value | Page / Asked |
 | :--- | :--- | :--- |
 | Alendronate cutoff | Estimated glomerular filtration rate (eGFR) <35 mL/min | [Ch. 51, p. 774](?chapter=51#p774) · 2025 |

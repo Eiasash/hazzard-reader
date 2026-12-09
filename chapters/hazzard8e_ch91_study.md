@@ -337,10 +337,6 @@ The phase III ESOGIA trial (Elderly Selection on Geriatric Index Assessment) stu
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026:** SCLC Lambert–Eaton syndrome causes proximal weakness, hyporeflexia, and autonomic dysfunction (orthostasis, dry mouth).
-
 | Number | What it means | Asked? |
 | --- | --- | --- |
 | ~85% | P/Q-type calcium channel antibodies in LEMS (~100% if paraneoplastic) | 2026 |

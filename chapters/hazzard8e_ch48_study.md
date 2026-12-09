@@ -251,12 +251,6 @@ Over 50% of nursing aides report being hit by a resident in the past year. Assau
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026:** Co-residing guardian neglect warrants inpatient admission and mandatory reporting to police or social worker.
-- **2023:** Caregiver medication non-adherence in dementia constitutes neglect; report and withhold discharge until safe.
-- **2022:** Refusal to answer while caregiver is present signals psychological mistreatment; interview patient alone.
-
 | Number | What it means | Asked? |
 |---|---|---|
 | ≥ 24 h | Minimum inpatient admission for suspected elder neglect | 2026 |
@@ -273,6 +267,7 @@ Over 50% of nursing aides report being hit by a resident in the past year. Assau
 | MMSE ≥ 24 | Cognitive cutoff for EASI (sensitivity 0.47, specificity 0.75) | — |
 | > 50% | Long-term care nursing aides hit by a resident yearly | — |
 | 20.2% | Monthly resident-to-resident mistreatment in long-term care | — |
+| Caregiver-present silence | Refusal to answer while caregiver is present signals psychological mistreatment; interview patient alone | 2022 |
 
 <p class="section-sources">Sources: <a href="?chapter=48#p719">Hazzard pp. 719–726</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-632ba530eb4611e16d60adfe,mcq-e8ba38432f0a33923c977eb3,mcq-e3c3ec0e57070e39c010d2fe">Asked 3x · 2026, 2023, 2022</a></p>

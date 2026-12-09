@@ -353,13 +353,6 @@ The 2012 AGS Beers Criteria list both megestrol acetate and cyproheptadine to av
 
 ## Key numbers
 
-### What the exam asked
-
-- **2024:** Recorded weight history anchors screening; albumin aids assessment but drops with inflammation or illness.
-- **2023, 2020:** Early tube feeding triggers insulin-driven shifts: hypophosphatemia, hypokalemia, hypomagnesemia, hyperglycemia, and fluid retention.
-- **2022, 2020:** Anticonvulsants (levetiracetam) and other classes blunt appetite; Choosing Wisely advises stopping offending drugs first.
-- **2021:** Obesity raises urinary incontinence and morbidity despite an inconsistent mortality link in old age.
-
 | Number | What it means | Asked? |
 | --- | --- | --- |
 | **≥ 5% (3 mo); ≥ 10% (6 mo–3 yr)** | Unintentional weight loss requiring full nutritional workup | 2024 |
@@ -383,6 +376,7 @@ The 2012 AGS Beers Criteria list both megestrol acetate and cyproheptadine to av
 | Dextrose < 10%; fat ≤ 2.5 g/kg/day | Peripheral parenteral dextrose cap; daily lipid limit | — |
 | Glucose ≤ 200 mg/dL (≈ 11.1 mmol/L, calculated) | Target glycemic ceiling on parenteral nutrition | — |
 | > 60% oral/enteral intake | Stop parenteral nutrition once oral/enteral exceeds 60% | — |
+| Anticonvulsants (levetiracetam) | Blunt appetite; Choosing Wisely advises stopping offending drugs first | 2022, 2020 |
 
 <p class="section-sources">Sources: <a href="?chapter=30#p405">Hazzard pp. 405–435</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-7b26cdc007e22b5187d35b3b,mcq-9133456e88257f8d41edd4d4,mcq-5e8b2616064c7017b1a9e357,mcq-5a499e769081989f66f37ce2,mcq-5f5bd52885b3e44f366df72b,mcq-a7176a5f42d0f58dc5e4419b">Asked 6x · 2024, 2023, 2022, 2021, 2020</a></p>

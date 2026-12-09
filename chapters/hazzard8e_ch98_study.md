@@ -309,15 +309,6 @@ no: Perform ultrasound-guided FNA if nodule meets size and risk criteria -> if F
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026, 2024, 2021:** Amiodarone: early transient thyroid-stimulating hormone (TSH) rise needs observation only; destructive thyroiditis responds to corticosteroids, whereas iodine-driven synthesis needs methimazole (may start both plus a β-blocker initially; usually continue amiodarone).
-- **2026, 2020:** Nonthyroidal illness: lowers triiodothyronine (T3) first, then free thyroxine (T4), then TSH mildly (steroids or dopamine lower TSH further); withhold hormone and retest weeks post-recovery.
-- **2025, 2021:** Nodule malignancy risk: ultrasound microcalcifications, hypoechogenicity, irregular margins, taller-than-wide shape, and intranodular vascularity raise suspicion; nonpalpable or multiple nodules carry equal risk to solitary palpable ones; low TSH prompts a radionuclide scan, and hot nodules rarely harbor cancer and skip biopsy.
-- **2025, 2020:** Myxedema coma: hypothermia, altered mental status, bradycardia, and hypoventilation; draw cortisol and start intravenous (IV) hydrocortisone before or with levothyroxine (discourage T3, avoid sedatives).
-- **2025:** Diagnostic sequence and drugs: measure TSH first even on amiodarone; dopamine, glucocorticoids, octreotide, and bexarotene suppress pituitary TSH directly, whereas lithium acts on the gland.
-- **2024:** Rising TSH on stable levothyroxine: check adherence first, then gut blockers (calcium, iron, proton pump inhibitors), small-bowel disease, hepatic inducers (carbamazepine, rifampin), or elevated thyroxine-binding globulin (TBG).
-
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
 | Normal aging TSH upper limit (ages 20–29 vs ≥80) | 3.6 vs 7.5 mIU/L (free T4 and TBG unchanged; autoantibodies rise) | [p. 1554](?chapter=98#p1554), [p. 1546](?chapter=98#p1546) · 2026, 2024 |
@@ -340,7 +331,6 @@ no: Perform ultrasound-guided FNA if nodule meets size and risk criteria -> if F
 | Overt hypothyroidism prevalence & signs (≥70 vs ≤55 years) | 1%–2%; >50% older: fatigue 68%, weakness 53%; lower: cold 35% vs 65%, weight gain 24% vs 59%, paresthesia 18% vs 61%; disorientation 9% vs 0% | [p. 1551](?chapter=98#p1551) |
 | Levothyroxine overtreatment & missed-dose math | Up to 40% may have low TSH (atrial fibrillation, bone loss); missing 1 of 112 μg/day weekly = 96 μg/day | [p. 1552](?chapter=98#p1552) |
 | Subclinical hypothyroidism prevalence & repeat testing | 4% overall (~10% ≥65 years); repeat 1–3 months (TSH 4.5–14.9 mU/L) or 1–2 weeks (≥15.0 mU/L) | [p. 1553](?chapter=98#p1553), [p. 1554](?chapter=98#p1554) |
-
 
 <p class="section-sources">Sources: <a href="?chapter=98#p1545">Hazzard pp. 1545–1556</a>, <a href="?chapter=98#book-table-98-3">Table 98-3</a>, <a href="?chapter=98#book-table-98-5">Table 98-5</a>, <a href="?chapter=98#book-table-98-8">Table 98-8</a>, <a href="?chapter=98#book-figure-98-4">Figure 98-4</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-7400870fc10d03a49c2e9070,mcq-804b6ad2cccaa569c0b6acaf,mcq-614440aa6ac525d6d42ed6f2,mcq-cb89f90016ad0e9c97dcff99,mcq-b2542a05496f3c5c65789a5f,mcq-9bddccff96cb66a3829e208c,mcq-6593d3a8fd894eded1a95488,mcq-a9564119e3f03b2dcc342926,mcq-af57ecd77b2b3894df010e23,mcq-02bd4d5ac321fb03ca1d5e62,mcq-73208d3bcb5312abed0b44aa,mcq-7f4a3ed0b5c9a81e1780006a,mcq-453eb1451ecfa285a10933de,mcq-b9a15ea73b528886155ee992,mcq-efb2165a67b659aa508edeff,mcq-766aecb1c1359ae07b51af4b">Asked 16x · 2026, 2025, 2024, 2023, 2021, 2020</a></p>

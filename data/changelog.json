@@ -2,9 +2,18 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v590",
+      "date": "2026-12-09",
+      "changes": [
+        "Key numbers in every chapter now holds only the numbers tables, without long lists."
+      ]
+    },
+    {
       "version": "v589",
       "date": "2026-12-09",
-      "changes": ["Questions, tables, Notebook and the Reader guide are easier to navigate."]
+      "changes": [
+        "Questions, tables, Notebook and the Reader guide are easier to navigate."
+      ]
     },
     {
       "version": "v588",

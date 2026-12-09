@@ -352,11 +352,6 @@ Pseudocyst (amylase > 250 U/L, drain only if symptomatic) | 0% | p. 1350
 
 ## Key numbers
 
-### What the exam asked
-
-- **2022:** Aging pancreas develops fat, fibrosis, and reduced weight; CT volume and secretion decline.
-- **2021:** Unstable frail elders with acute cholecystitis unfit for anesthesia need percutaneous gallbladder drainage.
-
 | Number | What it means | Asked? |
 |---|---|---|
 | 20–60 yr | Pancreatic CT volume plateaus before declining afterward | 2022 |

@@ -376,16 +376,6 @@ Always type the amyloid deposit so transthyretin (ATTR) amyloidosis is not misse
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026:** Splenomegaly is not an MDS IPSS-R variable (uses cytogenetics, blasts, hemoglobin, platelets, ANC).
-- **2025:** Normal albumin, low total protein, negative SPEP suggest light-chain myeloma; measure free light chains.
-- **2024:** CLL raises Coombs-positive autoimmune hemolytic anemia risk; MDS IPSS-R scores severe neutropenia.
-- **2023:** Burkitt lymphoma carries `t(8;14)` (*MYC*); MGUS lacks CRAB organ damage and needs observation.
-- **2022:** Acute postoperative blood loss causes normocytic anemia via hemodilution before iron deficiency develops.
-- **2021:** IV bisphosphonates (pamidronate, zoledronic acid) prevent myeloma skeletal events despite normal serum calcium.
-- **2020:** Incidental lymphocytosis with smudge cells warrants outpatient CLL follow-up; inflammation anemia requires treating infection.
-
 | Number | What it means | Asked? |
 |---|---|---|
 | ~20% | Myeloma cases secreting light chains only (SPEP may miss) | 2025 |
@@ -413,6 +403,8 @@ Always type the amyloid deposit so transthyretin (ATTR) amyloidosis is not misse
 | >1 lesion ≥5 mm | Myeloma-defining biomarker: focal MRI bone lesions | — |
 | 4 mg | IV zoledronic acid dose for myeloma bone protection | — |
 | 120 mg | Denosumab dose for myeloma bone disease in renal impairment | — |
+| Acute blood loss | Postoperative normocytic anemia reflects hemodilution before iron deficiency develops | 2022 |
+| Inflammation anemia | Requires treating underlying infection rather than giving iron | 2020 |
 
 <p class="section-sources">Sources: <a href="?chapter=95#p1483">Hazzard pp. 1483–1506</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c0958b48b6b8fb43106b759b,mcq-39946414e0773be4fb99f910,mcq-d7ef5d7a467c8ade6436f4f5,mcq-834756aabc08598d8f45a7f5,mcq-356253b1a4c51ce96b4853a6,mcq-bd9893fe8c4027b4668a863e,mcq-e3641c7ad953ca3a3d403746,mcq-7f65ec8a88d55d3dce770791,mcq-bdd5fcf0889facd18a58bee9,mcq-e8b485ecde3675dc9786a734">Asked 10x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

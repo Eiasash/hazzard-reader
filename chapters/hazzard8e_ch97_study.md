@@ -479,17 +479,6 @@ Proximal tibia and humerus (approx.) | 30% | p. 1541
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026, 2022:** Chronic steroids suppress adrenal reserve; raise dose in fever (2026), and give immediate IV hydrocortisone for trauma-triggered adrenal crisis (2022).
-- **2025:** Iatrogenic steroids are the commonest cause of Cushing syndrome; active (or metastatic) prostate or breast cancer contraindicates testosterone.
-- **2024, 2023:** Hypercalcemia with renal failure: suppressed PTH points to multiple myeloma (2024); elevated PTH signals tertiary hyperparathyroidism (2023).
-- **2024:** Unexplained hyperkalemia with thrombocytosis is pseudohyperkalemia (check plasma potassium); primary hyperaldosteronism wastes potassium.
-- **2023:** Primary hyperparathyroidism may cause cognitive decline, proximal leg weakness, and constipation; risperidone and verapamil (unlike dihydropyridines) raise prolactin.
-- **2020:** Aging dehydration reflects low renin-aldosterone, reduced thirst, and may blunt renal ADH response despite higher ADH; primary adrenal insufficiency causes orthostasis, hyponatremia, hyperkalemia, and blunted ACTH response.
-
-### Thresholds, doses, and rules
-
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Chronic steroid sick-day/taper | Prednisone ≤10 mg/d (dexamethasone ≤1 mg/d) needs sick-day increase (>10 mg / >1 mg does not); taper therapy >1 mo over days–months | [p. 1532](?chapter=97#p1532) · 2026 |
@@ -515,7 +504,6 @@ Proximal tibia and humerus (approx.) | 30% | p. 1541
 | Testosterone PSA/DRE | Skip routine PSA/DRE if ≥70 y or <10 y survival; if <70 y stop if PSA >4.0 ng/mL, rise >1.4 ng/mL/12 mo, or IPSS >19 | [p. 1536](?chapter=97#p1536) |
 | Menopause bone & height | Rapid BMD loss first 3–5 y; query women ≥65 y for height loss ≥10 cm | [p. 1536](?chapter=97#p1536) |
 | Calcium fractions & ionized | 40% protein-bound, 15% anion, 45% free ionized; process ionized anaerobically ≤1 h | [p. 1536](?chapter=97#p1536) |
-
 
 <p class="section-sources">Sources: <a href="?chapter=97#p1525">Hazzard pp. 1525–1542</a>; <a href="?chapter=97#book-table-97-3">Table 97-3</a>; <a href="?chapter=97#book-table-97-7">Table 97-7</a>; <a href="?chapter=97#book-table-97-9">Table 97-9</a>; <a href="?chapter=97#book-table-97-10">Table 97-10</a>; <a href="?chapter=82#p1271">Ch. 82, p. 1271</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-0dd3353be9d7e981544cb1cf,mcq-474c586de9e8dcfbda4ad496,mcq-f4c9254576a742f22bfe7d34,mcq-755606bb446afd8eb85ee844,mcq-22e94436a9815853eed097a3,mcq-f37f1403dad31e7fe082843a,mcq-f7f1da57f641c281b8dd1d40,mcq-d0fbd7b7469793665d39657d,mcq-dda6ac411f9ab187b0ed6d34,mcq-cbefe6f6ea86d7a584e4cf49,mcq-d12eab8258f56c4efbb24244,mcq-76624b03e2c62f9093ab0142,mcq-d7379922f12176eafcb6759f,mcq-bbadbe9e5282d5e1d70af0eb,mcq-0f379d4cc1e8545a79a292fb">Asked 15x · 2026, 2025, 2024, 2023, 2022, 2020</a></p>

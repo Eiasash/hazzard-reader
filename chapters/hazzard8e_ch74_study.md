@@ -315,14 +315,6 @@ Inpatient palliative care use in acute MI rose from 0.2% (2002) to 3.0% (2016). 
 
 ## Key numbers
 
-### What the exam asked
-
-- **2024:** Acute MI for PCI pairs aspirin, parenteral heparin, and ticagrelor or clopidogrel (avoid prasugrel).
-- **2024:** Adding clopidogrel to aspirin after NSTEMI reduces recurrent cardiovascular complications.
-- **2024:** Suspected stable ischemia late after prior PCI requires stress imaging such as stress echocardiography.
-- **2023:** Independent older adults with exertional angina and normal resting ECG start with exercise ECG.
-- **2020:** Post-NSTEMI with hypertension and mildly reduced systolic function warrants an ACE inhibitor like ramipril.
-
 | Number | What it means | Asked? |
 | --- | --- | --- |
 | ≥75 yr | Avoid prasugrel in PCI; pair aspirin, heparin, ticagrelor or clopidogrel | 2024 |

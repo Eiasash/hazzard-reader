@@ -455,15 +455,6 @@ no: Match procedure to degenerative pain generator: consider lumbar ESI for radi
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026, 2023:** Choose **Colored Analog Scale** in cognitive decline if vision allows (avoid **Visual Analog Scale**); use **PAINAD** in severe dementia.
-- **2026:** **Angina**, osteoarthritis, and cellulitis are **nociceptive**; diabetic neuropathy, postherpetic neuralgia, and phantom limb pain are **neuropathic**.
-- **2026, 2024:** Check **blood pressure** on duloxetine (low back pain failing nonopioids/physiotherapy; avoid SSRIs); check **sodium**, levels, CBC, and liver/renal tests on carbamazepine.
-- **2025:** Suspect **opioid-induced hyperalgesia** if escalating potent opioids worsens pain (taper slowly). COPD warrants cautious opioids, not withholding.
-- **2025:** In advanced dementia, **tube feeding** increases pressure ulcers without survival or aspiration benefit (favor oral feeding); pneumonia **antibiotics** improve survival without comfort.
-- **2024, 2022, 2020:** **Bursitis** hurts on active motion, sparing passive range (**arthritis** limits both). Opioid nausea/drowsiness fade; **constipation** needs standing laxatives; taper **physical dependence**.
-
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Acetaminophen | 500–1,000 mg every 6 h; max **4,000 mg/day** all routes (**2,000–3,000 mg/day** liver/alcohol) | [p. 1062](?chapter=68#p1062) · 2025 |
@@ -493,7 +484,7 @@ no: Match procedure to degenerative pain generator: consider lumbar ESI for radi
 | Muscle relaxants | Baclofen 5–10 mg ≤3×/day; tizanidine 2–4 mg ≤4×/day; **avoid** cyclobenzaprine, methocarbamol, metaxalone | [p. 1064](?chapter=68#p1064) |
 | Topical lidocaine | 3%–5% cream, 2% mucosal, 1.8%–5% patch | [p. 1064](?chapter=68#p1064) |
 | Spine procedures | 80% facet or sacroiliac block relief supports denervation; height loss >66% contraindicates vertebroplasty/kyphoplasty | [p. 1066](?chapter=68#p1066) |
-
+| Opioids in COPD | COPD warrants cautious opioids, not withholding (monitor respiration/CO₂) | [p. 1062](?chapter=68#p1062) · 2025 |
 
 <p class="section-sources">Sources: <a href="?chapter=68#p1055">Hazzard pp. 1055–1068</a> · <a href="?chapter=67#p1048">Ch. 67, p. 1048</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-dd8d86a52ab0a199b770a4f2,mcq-1a35ec921b0a54fb337bf6ae,mcq-dd85189b9b4331793e4d5fdc,mcq-17e66840ae11bd49e4b668cf,mcq-8b2cfa55422f88f802142d29,mcq-372ee0c239b0866b869ae17a,mcq-caa086c8705cdeb3606c5536,mcq-899b765d3570c519f87c4cd6,mcq-c6d5d418c0657e5ffa7923f3,mcq-7e4990226f4077abd0308485,mcq-3e123a9bd8bb77dc77805cf5,mcq-34619531f641d311ae985624,mcq-d4597da4db93e15793da0f6a,mcq-795f2687afa4d5918ddb65de,mcq-77c63ac1cd72982a0e62f19f,mcq-d705e101701ec10430730317,mcq-e37ba64de1c10f62779e63e7">Asked 17x · 2026, 2025, 2024, 2023, 2022, 2020</a></p>

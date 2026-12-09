@@ -533,15 +533,6 @@ The Systolic Blood Pressure Intervention Trial (SPRINT) tested intensive systoli
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026, 2025, 2023:** Sodium-glucose cotransporter-2 (SGLT2) inhibitors cause genital/urinary infections, volume depletion, renal dysfunction, and rare ketoacidosis or amputation (not hypomagnesemia); mineralocorticoid receptor antagonists (MRAs) do not slow heart rate (HR); atenolol lacks heart failure (HF) hospitalization benefit.
-- **2025, 2020:** Refractory HF with reduced ejection fraction (HFrEF), narrow QRS, mild mitral regurgitation, and transplant ineligibility warrants a left ventricular assist device (LVAD) for survival and quality of life.
-- **2024:** Sacubitril/valsartan causes less creatinine and potassium rise than enalapril (more hypotension, angioedema); hydralazine plus nitrates replaces intolerant angiotensin-converting enzyme (ACE) inhibitors or angiotensin receptor blockers (ARBs); nonsteroidal anti-inflammatory drugs (NSAIDs) worsen HF (proton-pump inhibitors prevent ulcer bleeding).
-- **2024, 2022:** Thiamine deficiency causes high-output HF with anemia, hyperthyroidism, arteriovenous (AV) shunting, and obesity (helps diuretic users); carpal tunnel syndrome in HF with preserved ejection fraction (HFpEF) flags transthyretin (TTR) amyloidosis despite normal B-type natriuretic peptide (BNP).
-- **2023:** Influenza vaccine lowers mortality; BNP rises with renal failure, age (especially women), and anemia (falls with obesity); intravenous (IV) fluids trigger congestion in volume-sensitive HFpEF, treated with loop diuretics.
-- **2022, 2021, 2020:** Female sex favors survival (worse in men, ischemic disease); S4 gallop favors HFpEF (S3 in HFrEF); digoxin showed fewer HFpEF admissions in text without survival gain.
-
 | Measure | Value | Page / Asked |
 |---|---|---|
 | LVAD & transplant age | LVAD benefits selected 70s–early 80s; most centers exclude transplant >70–75 y | [p. 1189](?chapter=76#p1189), [p. 1190](?chapter=76#p1190) · 2025, 2020 |
@@ -566,7 +557,6 @@ The Systolic Blood Pressure Intervention Trial (SPRINT) tested intensive systoli
 | Beta blockers (HFrEF) | Carvedilol 3.125–6.25→25–50 mg 2×/d; metoprolol succinate 12.5–25→100–200, bisoprolol 1.25–2.5→10 mg/d; hold HR <50/min, systolic blood pressure (BP) <90–100 mm Hg, >1st° AV block | [p. 1179](?chapter=76#p1179) |
 | ACE inhibitors (HFrEF) | Captopril 6.25–12.5→50 mg 3×/d; enalapril 2.5–5→10–20 mg 2×/d; lisinopril 20–40, ramipril 10, fosinopril 40, trandolapril 4 mg/d, quinapril 40 mg 2×/d; stop creatinine +≥1 mg/dL, potassium >5.5 mEq/L (5%–10% cough) | [p. 1179](?chapter=76#p1179), [p. 1180](?chapter=76#p1180) |
 | ARBs (HFrEF) | Valsartan 20–40→160 mg 2×/d; candesartan 4–8→32, losartan 25–50→150 mg/d (−30% CV death/admission with candesartan); no ACE-inhibitor combo | [p. 1180](?chapter=76#p1180) |
-
 
 <p class="section-sources">Sources: <a href="?chapter=76#p1166">Hazzard pp. 1166–1191</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-538cb2dab0c6ea72540a81e9,mcq-777d91eb7840ca302219d066,mcq-78efef2ee60d19f031350bbc,mcq-65f1b2348078e99a77093d23,mcq-d6f42ab8d1be3a2ddc5790b8,mcq-3b316d09c1a5d91bc326475c,mcq-551b3101ea16a79edb40dc20,mcq-61c1dacfc6182349c975f40d,mcq-edd8a3bd4e1d30138e1e61de,mcq-38f357fdf35289d175b07a3e,mcq-6109da3d3d42107aafeb13c6,mcq-cb7d90148e8999fdf9097145,mcq-1464838102c98ff3a34184c7,mcq-d034cd9715f2f2dd845cca98,mcq-0081f896ab2a7645732697e6,mcq-e21515dd83a262fc0568e173,mcq-df621afa3901e0520fadaaf0,mcq-ad8f9b04acffdb6278c04c33,mcq-84d3d5742962924755e8f0b3,mcq-df5594e108f43358e8380f42,mcq-81577a261d274597c2f04b65,mcq-eb45fa8e6fd33a1b05b2b1d4,mcq-b2813530d13478a3f7078dae">Asked 23x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

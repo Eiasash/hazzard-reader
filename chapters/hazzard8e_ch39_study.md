@@ -280,14 +280,6 @@ Medication challenges unmask reduced cognitive, bladder, and motor reserve. Anti
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026:** Homeostenosis narrows physiological reserve with aging, increasing vulnerability to minor stressors.
-- **2025:** Hypovolemic hypernatremia with impaired thirst requires isotonic saline resuscitation before free water.
-- **2025:** Aging hypothermia stems mainly from impaired shivering thermogenesis, blunted cold sensing, and vasoconstriction.
-- **2025:** Aging blunts bladder fullness responses and detrusor contractility while prolonging stress hormone surges.
-- **2021:** Hyponatremia with suppressed urine osmolality signals excess water intake, not SIADH, even on SSRIs.
-
 | Number | What it means | Asked? |
 |---|---|---|
 | 1 L 0.9% NaCl | Initial fluid for hypovolemic hypernatremia before water | 2025 |

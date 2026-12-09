@@ -418,10 +418,6 @@ Pair CSF Aβ and tau with amyloid PET to track progression while remembering tot
 
 ## Key numbers
 
-### What the exam asked
-
-- **2020:** Physical exercise improves cardiovascular health, reduces brain volume loss, and stimulates neurogenesis.
-
 | Number | What it means | Asked? |
 | --- | --- | --- |
 | +2% | Anterior hippocampal volume gain with aerobic exercise | 2020 |
