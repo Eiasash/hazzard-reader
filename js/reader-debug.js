@@ -123,8 +123,7 @@
     if(!indexedDB.databases)return {unavailable:'Database enumeration unavailable'};
     const databases=[];
     for(const {name,version} of await indexedDB.databases()){
-      // Private question packs stay out of the report entirely (not even their counts).
-      if(!name?.startsWith('hazzard-')||name==='hazzard-private-packs-v1')continue;
+      if(name!=='hazzard-reader-snapshots-v1'&&name!=='hazzard-reader-diagnostics-v1')continue;
       const db=await new Promise((resolve,reject)=>{const r=indexedDB.open(name);r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error);r.onupgradeneeded=()=>r.transaction.abort()});
       try{
         const stores={};

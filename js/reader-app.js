@@ -30,7 +30,6 @@ if(launchParams.get('tab')==='notebook'&&window.HazzardEarlyFetch?.has('data/hom
 }
 try{
   if(launchParams.get('tab')==='notebook'){
-    await HazzardLoadScript('js/private-bank.js');
     [,cachedNotebookSummary]=await Promise.all([HazzardMCQ.loadAliases(),HazzardStudyHome.reviewContext().catch(()=>null)]);
   }else if(launchParams.get('home')==='1'){
     HazzardMCQ.loadAliases().catch(()=>{});
@@ -803,6 +802,7 @@ function displayPane(name,snap=null){
         template.content.querySelector('h1')?.remove();
         for(const link of template.content.querySelectorAll('a'))link.replaceWith(...link.childNodes);
         for(const line of template.content.querySelectorAll('h2,h3,p,li'))line.dir='auto';
+        for(const group of template.content.querySelectorAll('[dir=rtl] :is(ul,ol)'))group.dir='rtl';
         content.replaceChildren(template.content);content.dataset.loaded='1';
       }).catch(()=>{content.textContent='Required syllabus is not available in this release.';});
     }
@@ -1161,7 +1161,7 @@ document.addEventListener('click',e=>{
   if(plainClick&&reviewLink&&new URL(reviewLink.href).searchParams.get('today')==='1'){
     const here=new URL(location.href).searchParams;
     if(cid==='bank'&&here.get('review')==='1'&&here.get('today')==='1'){e.preventDefault();returnReading(()=>mcq?.show());return;}
-    const visit=savedTodayVisit();
+    const visit=reviewLink.dataset.continueBonus==='1'?tabVisits.bonus:savedTodayVisit();
     if(visit){e.preventDefault();openTabVisit(visit);return;}
   }
   const b=e.target.closest('button');if(!b)return;
@@ -2111,7 +2111,7 @@ function notebookQuestionBlock(record,group,onCountChange=()=>{}){
   const block=notebookElement('li','nb-question'),row=notebookElement('div','nb-question-row'),link=notebookElement('a','nb-question-open');
   block.dataset.notebookQuestion=id;block.dataset.notebookSaved=String(record.saved);link.href=HazzardEvidence.questionURL(id);
   const label=q?.kind==='past'&&q.t?HazzardEvidence.sittingLabel(q.t)+(q.examNumber?' · Q'+q.examNumber:''):'Practice';
-  const stemText=String((q?.q&&window.HazzardPrivateBank?HazzardPrivateBank.plain(q.q):q?.q)||'');
+  const stemText=String(q?.q||'');
   const stemSnippet=stemText.replace(/\s+/g,' ').trim().slice(0,36);
   const questionContext=label==='Practice'&&stemSnippet?'Practice — '+stemSnippet:label;
   link.append(notebookElement('small','nb-source',label));
@@ -2658,10 +2658,9 @@ function bankSearchIndex(){
     const rows=[];let slice=performance.now();
     for(const item of catalog){
       if(item.retired)continue;
-      // An imported (private pack) question has no row in search-options.json: its own options, decoded, stand in.
-      const choices=item.privatePack&&window.HazzardPrivateBank?item.o.map(HazzardPrivateBank.plain):options[item.id];
-      if(!Array.isArray(choices)||choices.length!==item.o.length)throw Error('Question search options unavailable');
-      const stem=window.HazzardPrivateBank?HazzardPrivateBank.plain(item.q):item.q;
+      const choices=options[item.id];
+      if(!choices)continue;
+      const stem=item.q;
       const chapter=chapters[item.id];
       rows.push({item:chapter?{...item,chapter:chapter[0],chapterTitle:chapter[1]}:item,
         fields:[stem,...choices,item.id].map(cleanSearchSnippet)});
@@ -3531,6 +3530,7 @@ async function addMarkCard(){
 }
 $('#markAddCard').onclick=()=>addMarkCard().catch(error=>flash(error.message,6000));
 function refreshCardMarks(){
+  if(!window.HazzardFlashcards)return;
   paintFlashcardMarks(copy);paintFlashcardMarks(document.querySelector('.mcq-explanation'));
   if(activeMark)syncCardButton(activeMark.kind,activeMark.id);
 }
@@ -5224,13 +5224,6 @@ addEventListener('storage',e=>{if(e.key===BOOKMARK_KEY||e.key===null){refreshSav
 addEventListener('pageshow',e=>{if(e.persisted)refreshSavedPlaces()});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshSavedPlaces()});
 // Home follows the last chapter actually read, across chapters.
-const resumeBonus=document.createElement('a');
-resumeBonus.id='resumeBonus';resumeBonus.href='?chapter=bank&review=1&today=1&bonus=1';resumeBonus.textContent='Resume bonus practice';resumeBonus.hidden=true;
-$('[data-review-link]').after(resumeBonus);
-resumeBonus.onclick=event=>{
-  if(event.button!==0||event.ctrlKey||event.metaKey||event.altKey||event.shiftKey)return;
-  event.preventDefault();openTabVisit(tabVisits.bonus);
-};
 let reviewRefresh=0;
 function savedTodayVisit(){
  const visit=tabVisits.lastSession;
@@ -5251,8 +5244,8 @@ async function refreshReview(){
    const label=left===null?'Questions could not load':left+(left===1?' question left':' questions left');
   const link=$('[data-review-link]');
    const taskURL='?chapter=bank&review=1&today=1';
-   const bonus=$('#resumeBonus'),visit=tabVisits.bonus,batch=visit?.state?.bonusBatch;
-   bonus.hidden=!(batch?.day===HazzardReview.day()&&batch.ids.some(id=>!batch.answers[id]?.checked));
+   const batch=tabVisits.bonus?.state?.bonusBatch;
+   link.dataset.continueBonus=done&&batch?.day===HazzardReview.day()&&batch.ids.some(id=>!batch.answers[id]?.checked)?'1':'0';
    link.href=taskURL;link.querySelector('[data-practice-due]').textContent=label;
   link.classList.toggle('nothing-due',done);
   const answered=$('#homeAnsweredToday');
@@ -5323,11 +5316,6 @@ $('#homeGuide').addEventListener('click',()=>{guideOpened=true;saveDisplay();});
 addEventListener('storage',refreshBackupStatus);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshBackupStatus()});
 function refreshMissedCount(){const n=$('#missedCount');if(n)n.textContent='';}
-function refreshPrivatePackLink(){
-  const row=$('#privatePackRow');if(!row)return;
-  window.HazzardPrivateBank?.summary?.().then(s=>{row.hidden=!(s&&s.packs>0);}).catch(()=>{row.hidden=true;});
-}
-refreshPrivatePackLink();addEventListener('pageshow',refreshPrivatePackLink);addEventListener('focus',refreshPrivatePackLink);
 // ---------- practice ----------
 
 {try{const st=HazzardMCQ.readPaper();if(st?.paper){$('#mockResume').hidden=false;$('#mockResume').textContent='Resume current paper ('+st.paper.ids.length+' questions)'}}catch{}}
@@ -5476,22 +5464,6 @@ function validDeviceFileValue(key,raw){
   }catch{}
   return false;
 }
-// Private-pack (pq-) question text stays on this phone: backup files drop highlights made on
-// pack explanations and the flashcards taken from them; the phone's own copy is untouched.
-function withoutPackText(storage){
-  const pack=id=>typeof id==='string'&&id.startsWith('pq-');
-  for(const key of Object.keys(storage)){
-    const base=/^(.+)-unreadable-[0-9-]+$/.exec(key)?.[1]??key,answers=base===HazzardAnswerHighlights.KEY;
-    if(!answers&&base!==HazzardFlashcardStore.KEY)continue;
-    // A damaged store cannot be redacted safely: stop the export rather than drop the reader's other records or ship pack text.
-    let value;try{value=JSON.parse(storage[key])}catch{if(String(storage[key]).includes('pq-'))throw Error('A damaged highlight or flashcard store holds private-pack text, so this backup was not made. Restore the damaged store first.');continue}
-    const list=answers?value?.items:value?.cards;
-    if(!isRecord(list))continue;
-    let dropped=false;
-    for(const [id,item] of Object.entries(list))if(pack(answers?item?.questionId:item?.passage?.questionId)){delete list[id];dropped=true}
-    if(dropped)storage[key]=JSON.stringify(value);
-  }
-}
 function downloadableNotebook(){
   const file=captureNotebook(true);
   for(const key of Object.keys(localStorage))if(isNotebookKey(key)||deviceFileKeys.has(key)||recoveryFileKey(key))file.storage[key]=localStorage.getItem(key);
@@ -5517,7 +5489,6 @@ function downloadableNotebook(){
     }
   }
   if(pendingNotes.length)file.pendingNotes=pendingNotes;
-  withoutPackText(file.storage);
   const unsaved=mcq?.hasUnsaved?mcq.unsavedData?.():null;
   const errorNotes=HazzardMCQ.failedErrorDrafts;
   if(Object.keys(errorNotes).length)file.unsaved={...unsaved,errorNotes};
@@ -5677,7 +5648,7 @@ confirmSent.onclick=()=>{
     for(const q of rows){
       const link=links.get(q.id);if(!link)continue;
       if(q.examNumber)link.textContent='Q'+q.examNumber+' · '+HazzardEvidence.sittingLabel(q.t);
-      else if(q.q){const stem=String(window.HazzardPrivateBank?HazzardPrivateBank.plain(q.q):q.q).replace(/\s+/g,' ').trim();link.textContent=stem.length>60?stem.slice(0,60)+'…':stem;}
+      else if(q.q){const stem=String(q.q).replace(/\s+/g,' ').trim();link.textContent=stem.length>60?stem.slice(0,60)+'…':stem;}
     }
   }).catch(()=>{});
 }
@@ -7203,7 +7174,7 @@ function leaveRoute(){
 }
 async function loadArticle(id,force,isCurrent,superseded){
   if(/^(?:\d+s?|laws?|articles)$/.test(id)){
-    await Promise.all(['marked.min','reader-markdown','study-page','reading-layout','memory-aids','flashcards'].map(name=>HazzardLoadScript('js/'+name+'.js')));
+    await loadReadingModules();
     if(!isCurrent())return;
   }
   const nextKey='stage-a-highlights-v1:'+id,raw=localStorage.getItem(nextKey);
@@ -7292,7 +7263,6 @@ async function loadArticle(id,force,isCurrent,superseded){
          const chEntry=orderedChapters.find(c=>String(c.number)===baseChapterId(cid));
          if(chEntry)HazzardChapterContent.presentChapter(copy,cid,chEntry.title,{hamsNotes:chEntry.hamsNotes===true});
           HazzardReading.finishSources(copy,cid,chEntry?.title);
-        if(/^\d+s$/.test(cid))window.HazzardPrivateBank?.decorateStudy(copy,cid);
         disableTextDrag(copy);
       }else if(id==='drugs'){await HazzardLoadScript('js/drug-index.js');if(stale())return;await HazzardDrugs.mount(copy);if(stale())return;}
     }
@@ -7348,6 +7318,9 @@ async function loadArticle(id,force,isCurrent,superseded){
   measureTables();
   $('#examPagesToggle')?.closest('li')?.remove();
 
+}
+function loadReadingModules(){
+  return Promise.all(['marked.min','reader-markdown','study-page','reading-layout','memory-aids','flashcards'].map(name=>HazzardLoadScript('js/'+name+'.js')));
 }
 // Display the chapter's own summary units in either view. Only a reader tap saves a preference.
 const HazzardRevisionFocus=window.HazzardRevisionFocus=(()=>{
@@ -7411,7 +7384,9 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
       }
     }
   }
-  if(params.get('tab')==='flashcards'&&['missed','mistakes'].includes(params.get('order')))params.delete('order');
+  if(params.get('tab')==='flashcards'&&['missed','mistakes'].includes(params.get('order'))){
+    params.set('order','due');params.delete('card');
+  }
   if(url.searchParams.get('panel')==='cram'){url.search='?tab=chapters';url.hash='';}
   const requestedTab=url.searchParams.get('tab'),requestedPanel=url.searchParams.get('panel');
   if(requestedTab==='home'||requestedTab==='practice'){url.searchParams.delete('tab');url.searchParams.set(requestedTab,'1');}
@@ -7438,9 +7413,14 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
   }
   delete document.documentElement.dataset.initialChapter;
   if(stats||hub||tab==='notebook'||tab==='chapters'){
-    await Promise.all(['question-data','private-bank'].map(name=>HazzardLoadScript('js/'+name+'.js')));
+    await HazzardLoadScript('js/question-data.js');
     if(!isCurrent())return;
   }
+  if(tab==='notebook'){
+    await loadReadingModules();
+    if(!isCurrent())return;
+  }
+  else if(tab==='chapters')loadReadingModules().catch(()=>{});
   if(!opensOnHome&&!stats){
     const sourceChanged=(routeChapter==='laws'||routeChapter==='articles')&&(url.searchParams.get('lawCard')||'')!==(copy.dataset.lawSource||'');
     const drugChanged=routeChapter==='drugs'&&mountedId==='drugs'&&copy.dataset.drugRoute!==HazzardDrugs.routeKey(url.searchParams);
@@ -7464,7 +7444,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
     if(showQuestions&&!copy.dataset.notLoaded){
       if(launchParams.get('simulation')==='1')await loadPastExams();
       else await HazzardLoadScript('js/mcq-view.js');
-      await Promise.all(['question-data','private-bank','marked.min','reader-markdown','study-page','reading-layout','flashcards'].map(name=>HazzardLoadScript('js/'+name+'.js')));
+      await Promise.all(['question-data','marked.min','reader-markdown','study-page','reading-layout','flashcards'].map(name=>HazzardLoadScript('js/'+name+'.js')));
       await Promise.all([
         HazzardLoadScript('js/question-search.js'),HazzardLoadScript('js/practice-directory.js'),HazzardLoadScript('js/mistake-cards.js'),HazzardLoadScript('js/image-dimensions.js'),
         HazzardAnswerHighlights.items().length?HazzardLoadScript('js/answer-passage-aliases.js').catch(()=>{}):null
