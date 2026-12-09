@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v560",
+      "date": "2026-12-09",
+      "changes": [
+        "Open chapters and search passages in one tap, keep Today separate from other practice, and review past-exam results by chapter."
+      ]
+    },
+    {
       "version": "v559",
       "date": "2026-12-09",
       "changes": [
