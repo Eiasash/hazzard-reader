@@ -132,6 +132,15 @@ Dependence in indoor mobility rises sharply with age, from 5% at ages 65–74 to
 
 Among community adults aged ≥65, roughly 5% need transfer help and 7.5% need indoor mobility help. In contrast, about 80% of institutionalized adults aged >65 have indoor mobility dependence. Higher-level limits, like walking 400–800 m or climbing stairs, also rise with age and affect women more often.
 
+```chart
+type: bar
+title: Indoor mobility dependence by age and care setting (%)
+Adults aged 65-74 | 5% | p. 745
+Community-dwelling adults aged ≥65 (approximately) | 7.5% | p. 745
+Adults aged ≥85 | 30% | p. 745
+Institutionalized adults aged >65 (approximately) | 80% | p. 746
+```
+
 Over the past decade, basic mobility disability declined in adults aged >85. Less disabling arthritis and heart disease likely drove this drop. Rates stayed stable at ages 65–84, offset by obesity and sedentary living.
 
 ### Prognosis and gait speed
@@ -234,6 +243,16 @@ Normal usual gait speed is **`≥1.0 m/s`**, matching a 4-m walk under 4 s. This
 | `1.1 m/s` | 400 m | `3.0 METs`: carrying groceries and light yard work |
 | `1.3 m/s` | 480 m | `3.5 METs`: climbing several flights of stairs |
 
+```chart
+type: line
+title: Usual gait speed across functional activity levels (m/s)
+Self-care (<2 METs, 240 m in 6 min) | 0.67 | p. 750
+Household activities (2.5 METs, 320 m in 6 min) | 0.89 | p. 750
+Usual normal threshold (2.7 METs, 360 m in 6 min) | 1.0 | p. 750
+Groceries and light yard work (3.0 METs, 400 m) | 1.1 | p. 750
+Climbing flights of stairs (3.5 METs, 480 m) | 1.3 | p. 750
+```
+
 An energy-based seven-level scale spans from vigorous function to total transfer dependence. **Level 1** requires sustained vigorous activity for ≥30 min (`>4 METs`). Level 4 covers walking 1 block, often with a cane (`2.0–2.5 METs`). Level 6 is indoor wheelchair use with independent transfers (`1.5 METs`), while Level 7 needs transfer help (`1 MET`).
 
 <p class="section-sources">Sources: <a href="?chapter=50#p747">Hazzard p. 747–750</a>.</p>
@@ -248,6 +267,15 @@ Start every encounter by sorting the patient into **nonambulatory, ambulatory, o
 2. **Ambulatory:** Observe gait. Flag abnormal for gait-aid use, speed `<1.0 m/s`, step length `<2×` foot length, or step asymmetry.
 3. **Normal gait:** Challenge fitness with a 30-s single-foot stand, tandem walk, or `>450–500 m` in 6 min. If unable, prescribe well-elder exercise or evaluate recent symptoms.
 4. **Nonambulatory or abnormal gait:** Assess barriers such as prolonged duration, irreversible impairment, severe dementia, or patient preferences. Severe barriers favor compensation via care level, caregiver training, equipment, and environmental adaptation. Absent severe barriers favor improvement through medical care, rehabilitation, and psychosocial support.
+
+**Algorithm — clinical mobility triage: improvement vs compensation (p. 751–752)**
+
+```flow
+Sort patient into nonambulatory, ambulatory, or vigorous mobility tier (p. 751) -> Screen standing or assisted walking if nonambulatory, or observe gait for aid use, speed <1.0 m/s, step length <2x foot length, or asymmetry (p. 751)
+Normal ambulatory gait without abnormalities (p. 751)?
+yes: Challenge reserve (30-s single-foot stand, tandem walk, or >450-500 m in 6 min), then offer well-elder exercise or evaluate recent decline (p. 751)
+no: Assess barriers (severe dementia, irreversible loss, prolonged course, goals) to choose compensation (caregiver training, equipment, home adaptation) vs improvement (organ-system screen and rehabilitation) (p. 751, p. 752)
+```
 
 A **primary-care quick screen** targets three organ systems. Refer to a multidisciplinary mobility team when causes are unclear or multifactorial.
 

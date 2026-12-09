@@ -101,6 +101,15 @@ Reassess any negative or inconclusive biopsy that fails to explain a suspicious 
 
 **Preoperative work-up.** Once carcinoma is confirmed, obtain a history, physical examination, complete blood count (CBC), chemistry profile, and chest radiograph. Also obtain bilateral mammography to check for other lesions, as unsuspected contralateral cancer occurs in up to 3%. Breast magnetic resonance imaging (MRI) helps in selected settings but is not routine.
 
+**Algorithm — evaluating a postmenopausal breast mass (p. 1397–1399)**
+
+```flow
+Postmenopausal breast mass or suspicious mammogram -> perform bilateral mammography and core needle biopsy (p. 1397–1398)
+Core needle biopsy confirms carcinoma (p. 1398)?
+yes: Test ER, PR, and HER2 receptors, then complete H&P, CBC, chemistry profile, and chest x-ray (p. 1398–1399)
+no: Cyst resolving after aspiration needs no further biopsy; otherwise repeat biopsy, preferably excision, including for atypical ductal hyperplasia (p. 1397–1398)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=89#p1397">Hazzard p. 1397–1398</a> (Figure 89-3); Harrison's Principles of Internal Medicine (22e), p. 634.</p>
 
 ## Receptor testing and staging
@@ -176,6 +185,16 @@ In clinical trials, 10-year local control was 98% versus 90% in women aged 70 an
 | Stage III | ~18% |
 | Stage IV | ~4% (~10% at 5 years) |
 
+```chart
+type: line
+title: Ten-year overall survival by breast cancer stage at age 67 and older (%)
+DCIS (approximately) | 67% | p. 1401
+Stage I (approximately) | 60% | p. 1401
+Stage II (approximately) | 42% | p. 1401
+Stage III (approximately) | 18% | p. 1401
+Stage IV (approximately) | 4% | p. 1401
+```
+
 **Estimate benefit and tolerance separately.** Base treatment on tumor biology, stage, overall health, and patient preference rather than chronological age. Adjuvant chemotherapy improves survival in fit older women. Trials show efficacy at ages 50–70 and good tolerance in healthy patients older than 70.
 
 Oncotype Dx estimates chemotherapy benefit in hormone receptor-positive tumors, while PREDICT models survival with and without chemotherapy. The ePrognosis calculator estimates competing noncancer mortality. ASCO and the International Society of Geriatric Oncology (SIOG) provide geriatric oncology guidelines. The Cancer and Aging Research Group (CARG) also offers geriatric decision resources.
@@ -240,6 +259,15 @@ Choose chemotherapy first for visceral crisis, endocrine-refractory disease, or 
 **Chemotherapy tolerance in older adults.** Fit older patients achieve response and toxicity rates similar to younger patients. Most cytotoxic drugs undergo hepatic clearance, so only major liver dysfunction alters metabolism. However, methotrexate, carboplatin, cisplatin, and cyclophosphamide require renal dose attention.
 
 Older adults experience more myelosuppression because of reduced marrow reserve. They have less nausea and vomiting than younger patients. They also demonstrate better psychosocial adjustment.
+
+**Algorithm — first-line systemic and supportive management of metastatic breast cancer (p. 1403–1404)**
+
+```flow
+Confirm metastatic recurrence, receptor status, and symptom burden -> add palliative radiation for symptomatic focal lesions and osteoclast inhibition for bone metastases (p. 1403–1404)
+Hormone receptor-positive without rapidly progressive or life-threatening visceral disease (p. 1403)?
+yes: Start initial endocrine therapy (such as an aromatase inhibitor plus a CDK4/6 inhibitor) and monitor for myelosuppression or diarrhea (p. 1403)
+no: Start systemic chemotherapy for visceral crisis, endocrine-refractory disease, or triple-negative tumors; sequential single agents match combinations with less toxicity (p. 1403–1404)
+```
 
 <p class="section-sources">Sources: <a href="?chapter=89#p1403">Hazzard p. 1403–1405</a>; Harrison's Principles of Internal Medicine (22e), pp. 562, 639–640; Denosumab (Xgeva) prescribing information, 2026.</p>
 

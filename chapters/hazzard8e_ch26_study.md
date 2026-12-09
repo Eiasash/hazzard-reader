@@ -81,6 +81,15 @@ A valid decision requires three elements: it must be voluntary, informed, and ma
 
 **Capacity belongs to one decision, at one time.** Judge capacity specifically rather than globally, recognizing that partial capacity with support is possible. Capacity fluctuates with time of day, acute illness, surroundings, people present, and medications. Hold discussions at the most lucid time, and defer non-urgent choices during reversible impairment like uremic confusion.
 
+**Algorithm — functional assessment of decisional capacity (pp. 365–366)**
+
+```flow
+Optimize lucidity by addressing fluctuating factors (time of day, acute illness, medications, setting) (p. 366) -> Assess 5 functional questions for the specific decision: choice, reasons, logic, personal appreciation, and practical grasp (p. 365)
+Patient demonstrates adequate decision-specific capacity alone or with support (p. 365)?
+yes: Conduct voluntary, informed shared decision-making directly with the patient and document the discussion (p. 364)
+no: Obtain informed consent from an authorized surrogate using substituted judgment while keeping the patient involved (p. 366)
+```
+
 **Israeli support and guardianship rules.** A court-appointed [Supported Decision-Making](?chapter=laws&lawCard=ima-2026-10#law-card-ima-2026-10) assistant helps an adult who can decide with support obtain and understand information. The assistant does not decide for an incapacitated person.
 
 An expert medical certificate follows [guardianship in long-term hospitalization (MoH circular 10/2006)](?chapter=laws&lawCard=ima-2026-06#law-card-ima-2026-06). Ministry of Health (MoH) rules allow specialists in geriatrics, psychiatry, neurology, family medicine, or internal medicine. See also [Patient's Rights Act §§13–14](?chapter=law#law-informed-consent), [urgent surrogate decision-maker (§§14א–14ב)](?chapter=laws&lawCard=ima-2026-09#law-card-ima-2026-09), and [Enduring Power of Attorney](?chapter=laws&lawCard=ima-2026-07#law-card-ima-2026-07).
@@ -94,6 +103,15 @@ An expert medical certificate follows [guardianship in long-term hospitalization
 **Substituted judgment guides surrogates.** Surrogates should apply substituted judgment rather than a generic best-interests standard. They must choose as the patient would based on the patient's known values. Still, even close relatives often fail to predict a patient's wishes accurately.
 
 Court guardianship is a last resort when no lawful surrogate exists or families irreconcilably disagree. Pursue guardianship only after exhausting mediation or institutional ethics consultation.
+
+**Workflow — surrogate decision-making hierarchy and guardianship escalation (pp. 366–367)**
+
+```flow
+Patient lacks capacity for a specific decision: check for existing proxy directive (DPAHC) and instruction directive (p. 366)
+Valid proxy directive or lawful family surrogate available without irreconcilable conflict (p. 366)?
+yes: Notify patient if springing proxy activates and apply substituted judgment guided by patient values and prior directives (p. 366)
+no: Exhaust mediation or institutional ethics consultation first, pursuing court guardianship only as a last resort (p. 366)
+```
 
 **Israeli surrogate decision-making instruments and activation rules**
 
@@ -121,6 +139,15 @@ Court guardianship is a last resort when no lawful surrogate exists or families 
 | 3. Danger to third parties | Severe sensory or cognitive impairment in an active driver; loaded firearms at home |
 | 4. Reporting statutes | Suspected elder mistreatment, domestic violence, infectious diseases, births, and deaths |
 | 5. Legal process | A judge's court order compels disclosure, unlike an administrative clerk subpoena |
+
+**Algorithm — evaluating disclosure of confidential patient information (pp. 367–368)**
+
+```flow
+Apply default fiduciary duty to safeguard all sensitive patient information in strict confidence (p. 367)
+Does a legal exception apply (care-team sharing, patient waiver, third-party danger, mandatory reporting statute, or judge's court order) (p. 367)?
+yes: Disclose pertinent information to the authorized recipient (a judge's court order compels release, unlike a clerk subpoena) (p. 368)
+no: Withhold disclosure to protect privacy and avoid civil liability or licensure sanctions (p. 367)
+```
 
 **Israeli statutory reporting duties.** Patient's Rights Law §20 defines the confidentiality exceptions. Penal Law §368D mandates reporting suspected harm to a helpless person. Follow the [elder-mistreatment procedure (MoH circular 22/2003)](?chapter=laws&lawCard=ima-2026-12#law-card-ima-2026-12).
 

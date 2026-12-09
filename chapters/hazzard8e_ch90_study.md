@@ -146,6 +146,15 @@ After biopsy confirmation, very-low- and low-risk patients choose active surveil
 
 Biochemical recurrence after local therapy may be cured with salvage radiation, with or without ADT. Incurable metastatic disease shifts the goal to sustained control and symptom relief.
 
+**Algorithm — risk-stratified management of localized prostate cancer (p. 1413)**
+
+```flow
+Biopsy confirms prostate cancer (p. 1412) -> Stratify risk by T stage, grade group, PSA, and positive cores; weigh life expectancy, comorbidities, and preferences (p. 1412)
+Very-low or low-risk localized disease (p. 1414)?
+yes: Active surveillance (scheduled PSA, DRE, and repeat biopsy for curative intent), watchful waiting, or local therapy (RP, EBRT, or brachytherapy if prostate <60 g) (p. 1414–1415)
+no: Intermediate- to very-high-risk disease, stage appropriately and treat with RP (life expectancy >10 y) or EBRT plus ADT (4 to 6 mo intermediate, 2 to 3 y high risk); consider watchful waiting in asymptomatic high-risk men only if life expectancy ≤5 y (p. 1414)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=90#p1412">Hazzard p. 1412–1416</a>; <a href="https://www.auanet.org/documents/Guidelines/PDF/Localized%20Prostate%20Cancer%20Guideline.pdf">AUA/ASTRO Localized Prostate Cancer Guideline, 2022</a>; Harrison 22e, pp. 698–699.</p>
 
 ## Observation: watchful waiting and active surveillance
@@ -227,6 +236,14 @@ After complete RP, PSA should become undetectable within about 6 weeks. A persis
 
 Surveillance intensity depends on recurrence risk and whether the patient would accept salvage therapy. After radical prostatectomy, 45% of recurrences appear within 2 years, 77% within 5 years, and 96% within 9 years. Any man with new symptoms, particularly bone pain, needs prompt blood work and imaging regardless of schedule.
 
+```chart
+type: line
+title: Cumulative share of recurrences after radical prostatectomy (%)
+Within 2 years | 45% | p. 1415
+Within 5 years | 77% | p. 1415
+Within 9 years | 96% | p. 1415
+```
+
 **Prostate cancer follow-up schedules and recurrence thresholds**
 
 | Clinical situation | Schedule or threshold | Clinical meaning |
@@ -256,6 +273,15 @@ Early salvage EBRT cures 20% to 25% of men with local recurrence after RP. Men w
 A normal neurologic examination must never delay definitive spinal imaging. Whole-spine MRI is preferred over CT myelography, because plain radiographs and bone scans cannot reliably show epidural tumor. Start corticosteroids on clinical suspicion, typically dexamethasone 10 mg intravenously before imaging, and continue until compression is ruled out.
 
 A positive bone scan with pain in a weight-bearing bone requires plain radiographs to evaluate an impending pathologic fracture. Keep the patient non-weight-bearing and obtain immediate orthopedic surgical and radiation oncology consultations. Begin analgesia promptly, recognizing that opioid pain relief does not make weight-bearing safe.
+
+**Algorithm — urgent bone emergencies in advanced prostate cancer (p. 1416)**
+
+```flow
+Man with prostate cancer and new severe back pain or painful weight-bearing bone metastasis (p. 1416)
+New-onset back pain raising suspicion of spinal cord compression (p. 1416)?
+yes: Start corticosteroids immediately and obtain urgent spine MRI or CT myelogram; never let a normal neurologic exam delay imaging (p. 1416)
+no: Painful weight-bearing bone scan lesion, obtain plain x-ray for impending pathologic fracture, enforce non-weight-bearing, and obtain urgent surgical and radiation consults (p. 1416)
+```
 
 <p class="section-sources">Sources: <a href="?chapter=90#p1416">Hazzard p. 1416</a>, <a href="?chapter=90#p1418">p. 1418–1419</a>; Harrison 22e, pp. 725, 3562.</p>
 

@@ -118,6 +118,16 @@ Appraising any supplement trial requires checking **four core details**. Separat
 - The comparator or placebo used
 - The clinical endpoint measured
 
+**Algorithm — evaluating an herbal or dietary supplement during CGA (p. 332)**
+
+```flow
+Incorporate an integrative health and dietary supplement history into the CGA (p. 331)
+Assess total medication count, drug-drug interactions, and drug-supplement interactions (p. 332)
+Does anticipated clinical benefit outweigh polypharmacy and variable product-quality risks (p. 332)?
+yes: Match preparation, dose, and trial duration to patient goals and monitor adverse effects (p. 332)
+no: Practice deprescribing or avoid adding low-value supplements to prevent harm (p. 332)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=24#p331">Hazzard p. 331–333, 334, 337</a>; Harrison 22e p3925–3927, 3929.</p>
 
 ## Nutritional and cardiovascular supplements
@@ -252,6 +262,17 @@ A 2011 trial (320 to 960 mg/day) and a 2012 Cochrane review (32 RCTs) showed no 
 
 Usual dosing is 160 mg twice daily, allowing **8 weeks to evaluate response**. Some studies note safe adjunctive use with conventional drugs, selenium, or lycopene. Mild dizziness, headache, and gastrointestinal upset are uncommon. Rare case reports describe viral-hepatitis-like liver enzyme elevations that resolve in 1 to 3 months.
 
+```chart
+type: bar
+title: Studied daily doses of selected dietary supplements in clinical trials (mg/day)
+Omega-3 fatty acids (VITAL primary prevention trial) | 840 | p. 334
+Chondroitin sulfate (hand osteoarthritis trial) | 800 | p. 335
+Saw palmetto Permixon (160 mg twice daily) | 320 | p. 337
+Coenzyme Q10 in HFrEF (Q-SYMBIO, 100 mg three times daily) | 300 | p. 334
+Ginkgo biloba EGb761 (dementia trials) | 240 | p. 334
+Black cohosh (Cochrane review median dose) | 40 | p. 337
+```
+
 <p class="section-sources">Sources: <a href="?chapter=24#p336">Hazzard p. 336–337</a>; Harrison 22e p3926–3927; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5263087/">American Academy of Sleep Medicine (AASM, 2017)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/41975142/">AASM combination guideline (2026)</a>; European Medicines Agency prolonged-release melatonin product information.</p>
 
 ## Mind-body practices
@@ -305,6 +326,16 @@ Clinical programs include **mindfulness-based stress reduction (MBSR)**, an 8-we
 Meta-analyses in hypertension show blood-pressure reductions of 7 mm Hg systolic and 4 mm Hg diastolic. These drops are striking over age 70. However, trials often have small samples and variable adherence.
 
 > Current practice (not the book): The World Health Organization (WHO) made no recommendation on MBSR for chronic primary low back pain. Benefits and harms were equivocal.
+
+**Algorithm — selecting a safe mind-body modality for an older adult (p. 338)**
+
+```flow
+Identify primary goal: fall prevention, chronic back pain, mood, or stress-related illness (p. 338)
+Is the patient frail, deconditioned, or at high fall risk (p. 339)?
+yes: Prioritize tai chi (twice weekly for 3-6 months, cuts falls 20%-45%) with a clinically experienced instructor (p. 339)
+no: Consider slower yoga (Iyengar, chair, or restorative) while avoiding inversions in hypertension or glaucoma and flexion in fracture risk (p. 338)
+Refer medically complex patients for 1-on-1 yoga therapy and consider 8-week MBSR meditation as a safe adjunct (p. 340)
+```
 
 <p class="section-sources">Sources: <a href="?chapter=24#p329">Hazzard p. 329, 337–340</a>; Harrison 22e p3927; <a href="https://rheumatology.org/osteoarthritis-guideline">ACR OA guideline (2026)</a>; <a href="https://www.who.int/publications/i/item/9789240081789">WHO (2023)</a>.</p>
 

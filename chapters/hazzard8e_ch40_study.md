@@ -161,6 +161,16 @@ Geroscience trials must adopt **geriatric-centric enrollment**. Trials should av
 
 Enrollment must balance futility or harm in severely impaired patients against low event rates in ultra-healthy cohorts. Trials should also apply standardized core outcome sets across all care settings.
 
+**Algorithm — designing a translational geroscience clinical trial (p. 599–601)**
+
+```flow
+Strong preclinical animal data or pleiotropic human single-disease data -> human pilot study for safety, dosing, and target engagement (p. 599)
+Target functional rebound after an acute physiologic stressor such as surgery, trauma, or myocardial infarction (p. 600)?
+yes: Resilience trial measuring short-term recovery, 30-day survival, or length of stay; watch for stressor heterogeneity and acute-illness harm (p. 600)
+no: Healthspan trial measuring time to new chronic diseases across diverse disease families, plus functional outcomes and aging biomarkers (p. 600)
+Enroll diverse geriatric-centric cohorts -> stratify by function, comorbidities, or biomarkers while avoiding severe futility or ultra-healthy low-event extremes (p. 600–601)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=40#p598">Hazzard pp. 598–601</a></p>
 
 ## Biomarkers of aging for clinical trials
@@ -188,6 +198,14 @@ Candidate biomarkers must climb **six progressive validation criteria** (<a href
 - Step 5: Association between biomarker change and change in outcome risk for clinical tracking.
 - Step 6: Evidence of mediation in effective interventions. This requires an accepted geroscience outcome and an intervention proven to modify it.
 
+**Pathway — progressive validation of an aging trial biomarker (p. 602)**
+
+```flow
+Demonstrate association with chronologic age -> confirm association with long-term mortality (p. 602)
+Confirm association with multiple age-related conditions and outcomes -> show longitudinal sensitivity to change (p. 602)
+Link biomarker change to change in clinical outcome risk -> prove mediation within an effective intervention using an accepted geroscience outcome (p. 602)
+```
+
 ### Candidate biomarker classes
 
 Four major classes of candidate aging biomarkers are currently under study. Each class captures different biological signals and carries distinct clinical limits:
@@ -212,6 +230,15 @@ Aging commands major commercial attention. Early geroscience candidates include 
 - Unregulated clinics are not controlled trials. Commercial anti-aging packages and testimonials lack randomization, comparators, and systematic safety monitoring.
 - Do not blindly reverse age-related changes. Some physiologic changes with aging may be adaptive or represent consequences rather than causes.
 - Protect older adults from disproportionate harm. Most investigational therapies fail. Older adults also face heightened risk of adverse drug reactions and misuse.
+
+**Algorithm — counseling older patients about anti-aging therapies (p. 593, 602–603)**
+
+```flow
+Patient asks about repurposed drugs, supplements, or commercial anti-aging clinic regimens (p. 593, 602)
+Supported by rigorous controlled human clinical trials and regulatory approval for clinical endpoints (p. 593, 602)?
+yes: Review clinically meaningful healthspan or disease benefits and individualized risks with the patient (p. 599, 602)
+no: Advise against unproven use; explain that mechanistic plausibility or animal survival is not proof, some age changes may be adaptive, and older adults face heightened harm (p. 593, 602–603)
+```
 
 ### Barriers to clinical translation
 

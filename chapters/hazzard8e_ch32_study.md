@@ -57,6 +57,14 @@ The periodontal ligament and alveolar bone anchor each tooth around central nonm
 | Dentin | Roughly 72% mineralized; lies beneath enamel |
 | Root cementum | Only about 50% mineralized; most vulnerable to decay |
 
+```chart
+type: bar
+title: Mineralization of tooth hard-tissue layers (%)
+Enamel (approximately) | 95% | p. 455
+Dentin (approximately) | 72% | p. 455
+Root cementum (approximately) | 50% | p. 455
+```
+
 ### Caries types, risk factors, and prevention
 
 **Coronal caries** affect crown enamel and dentin, including recurrent decay around existing fillings. Root caries develop when gum recession exposes vulnerable cementum. *Streptococcus mutans*, other oral streptococci, *Actinomyces*, and lactobacilli form plaque acid that demineralizes hard tissue. Hydrolytic enzymes then degrade the exposed root proteins.
@@ -151,6 +159,16 @@ Use both secretagogues cautiously in cardiovascular disease, chronic obstructive
 - Take frequent water sips and apply lip lubrication
 - Use topical fluoride, clean teeth at least twice daily, and remove dentures during sleep
 
+**Algorithm — evaluation and management of salivary hypofunction (p. 457–458)**
+
+```flow
+Palpate major glands, milk ducts for patency, and apply mild citric acid or lemon juice for gustatory output (p. 457–458) -> Stop, reduce, switch, or split doses of xerogenic medications (p. 458)
+Residual functional salivary gland tissue present (p. 458)?
+yes: Trial sugar-free gum or mints, or prescribe pilocarpine 5 mg TID and qhs or cevimeline 30 mg TID (p. 458)
+no: Provide saliva substitutes, rinses, moisturizing gels, and frequent sugar-free noncarbonated fluids (p. 458)
+Protect teeth and mucosa with topical fluoride, at least twice-daily hygiene, lip lubrication, and overnight denture removal (p. 458)
+```
+
 > Current practice (not the book): Pilocarpine treats radiation (5 mg three times daily) and Sjögren xerostomia (four times daily). Cevimeline treats Sjögren dry mouth only. Both are contraindicated in uncontrolled asthma, narrow-angle glaucoma, and acute iritis.
 
 <p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p457">pp. 457–458</a>; Harrison 22e, pp. 266–267, 2876–2879; Salagen and Evoxac prescribing information; American College of Rheumatology/European League Against Rheumatism (ACR/EULAR) 2016; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12013823/">British Society for Rheumatology Sjögren Guideline, 2025</a>.</p>
@@ -196,6 +214,15 @@ Erosive oral disorders fall into three clinical patterns. Distinguish them by on
 - Chronic multiple lesions: pemphigus vulgaris, mucous membrane pemphigoid, lupus, lichen planus, dysplasia, or carcinoma
 
 **Biopsy any oral lesion not fully healed within 2 to 3 weeks** after removing suspected causes. Include a perilesional specimen for direct immunofluorescence whenever an autoimmune blistering or connective tissue disease is suspected.
+
+**Algorithm — evaluation and biopsy of oral mucosal lesions (p. 459–461, 465)**
+
+```flow
+Remove all removable dentures and inspect all oral mucosa with bright light, mirror or blade, and dry gauze retraction (p. 459, 465) -> Eliminate suspected trauma such as ill-fitting dentures or culprit medications (p. 460–461)
+Lesion completely healed within 2 to 3 weeks (p. 460–461)?
+yes: Continue preventive hygiene and routine dental follow-up (p. 456, 466)
+no: Perform tissue biopsy to rule out oral squamous cell carcinoma, adding direct immunofluorescence if autoimmune disease is suspected (p. 460–461)
+```
 
 ### Bullous and mucous membrane pemphigoid
 

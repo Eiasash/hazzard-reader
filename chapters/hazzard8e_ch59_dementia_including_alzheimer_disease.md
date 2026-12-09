@@ -51,6 +51,8 @@ Age-related changes in molecular pathways involving insulin-like growth factor 1
 Late-onset AD is the most common form of the disorder, accounting for greater than 95% of all AD cases.
 
 <a id="p895"></a>**[p. 895]**
+![Table 59-1: NIA-AA core clinical diagnostic criteria for all-cause dementia and dementia due to alzheimer disease (p. 895)](hazzard8e_ch59_table59-1_p895.webp)
+
 **Table 59-1 — NIA-AA core clinical diagnostic criteria for all-cause dementia and dementia due to Alzheimer disease**
 
 **DEMENTIA**
@@ -121,6 +123,8 @@ Although some cases of younger-onset AD have strong links to the genes coding fo
 Midlife vascular risk factors, including hypercholesterolemia, hypertension, diabetes mellitus, metabolic
 
 <a id="p896"></a>**[p. 896]**
+![Table 59-2: NIA-AA core clinical diagnostic criteria for mild cognitive impairment (p. 896)](hazzard8e_ch59_table59-2_p896.webp)
+
 **Table 59-2 — NIA-AA core clinical diagnostic criteria for mild cognitive impairment**
 
 **MILD COGNITIVE IMPAIRMENT<sup>a</sup>**
@@ -244,6 +248,8 @@ The NIA-AA clinical diagnostic criteria for dementia, AD, and MCI (see **Tables 
 Identification of a cognitive concern is the first step in the evaluation. While early cognitive changes in some patients may be readily identified by the individuals themselves, their families, and/or their clinicians, such symptoms may not be as apparent in other patients due to a variety of factors, including poor insight, attribution of such changes to normal aging, cultural views of dementia, or lack of corroborative history from others. Whether all older adults should undergo routine screening for dementia remains controversial. The US Preventive Services Task Force recommends against routine screening for dementia in asymptomatic older adults based on insufficient evidence that such widespread screening impacts individual or societal outcomes *[sic — the USPSTF 2020 statement is an I statement: the evidence is insufficient to assess the balance of benefits and harms; it does not recommend against screening]*. However, the US Medicare Annual Wellness Visit requires that clinicians assess cognitive function by “direct observation,” although no cognitive screening tool is endorsed. In an effort to operationalize the Medicare Annual Wellness Visit requirements, the Alzheimer’s Association recommends using self-reported memory concerns, clinician observations, or concerns from a person who knows the patient well to trigger a formal memory assessment. Screening questions such as “Does your memory bother you?” or “Do you think your memory is worse than others of your age?” also may be used to determine which older patients need a formal evaluation of cognitive performance. Identifying memory concerns through self-report or screening questions may reduce the number of unnecessary formal cognitive screening tests administered to asymptomatic adults at low risk for dementia. However, individuals without a close informant may need structured cognitive tests to identify memory concerns. When a cognitive concern is identified, a separate clinic visit should be arranged to investigate the underlying cause (see **Figure 59-3** and **Table 59-3** ).
 
 <a id="p902"></a>**[p. 902]**
+![Table 59-3: Evaluation of the patient with cognitive concerns (p. 902)](hazzard8e_ch59_table59-3_p902.webp)
+
 **Table 59-3 — Evaluation of the patient with cognitive concerns**
 
 **History of cognitive changes**
@@ -303,6 +309,8 @@ Identification of a cognitive concern is the first step in the evaluation. While
 _(Continued)_
 
 <a id="p903"></a>**[p. 903]**
+![Table 59-3 (continued): Evaluation of the patient with cognitive concerns (p. 903)](hazzard8e_ch59_table59-3-continued_p903.webp)
+
 **Table 59-3 — Evaluation of the patient with cognitive concerns (continued)**
 
 **Screening cognitive tests (time to administer)**
@@ -402,6 +410,8 @@ If a patient does not meet the criteria for AD yet clinical suspicion remains, t
 Novel biomarkers are continually being investigated for use in the diagnosis of AD and other types of dementia, as well as in identifying predementia syndromes. Many of these tools are still used chiefly in research settings, but are being studied to evaluate their potential role in clinical practice. Current investigations are focusing on specific neuroimaging modalities and biomarkers (including blood and CSF) with strong relationships to clinically relevant outcomes that could be used not only for diagnosis of dementia, but also for identifying asymptomatic persons at risk for cognitive decline. Neuroimaging modalities have shown great promise in documenting not only the late effects of neuronal damage in AD (regional and global cerebral atrophy), but also in identifying preclinical pathology (such as in vivo amyloid and tau imaging on PET) and the functional consequences of such pathology (such as changes in activation patterns on functional MRI or glucose uptake on FDG-PET). CSF levels of Aβ and tau have been shown to predict risk for progression to AD in older adults and persons with MCI. With the recent advances in the safety and acceptability of lumbar punctures, CSF markers may eventually find their way into the widespread clinical diagnostic work-up of preclinical AD. Identification of reliable blood biomarkers is a rapidly expanding field with significant clinical applications. Future research is focusing on how novel biomarkers may be used in combination with cognitive tests to identify which individuals are at greatest risk for AD, who would benefit most from preventive therapies, and how effective
 
 <a id="p908"></a>**[p. 908]**
+![Table 59-5: Clinical features of common dementias (p. 908)](hazzard8e_ch59_table59-5_p908.webp)
+
 **Table 59-5 — Clinical features of common dementias**<span id="exam-mcq-4dff765078655193f686e847" data-exam-ids="mcq-4dff765078655193f686e847" data-exam-read-page="908" data-reader-metadata="exam"></span><span id="exam-mcq-e571d83442c0d0404eb7e495" data-exam-ids="mcq-e571d83442c0d0404eb7e495" data-exam-read-page="908" data-reader-metadata="exam"></span><span id="exam-mcq-5df16a1d0d61c7ad67f08df6" data-exam-ids="mcq-5df16a1d0d61c7ad67f08df6" data-reader-metadata="exam"></span>
 
 _Must first meet diagnostic criteria for dementia (see Table 59-1)._
@@ -423,6 +433,8 @@ The current clinical framework for diagnosing AD is based on symptoms reported b
 The 2018 updated research framework proposed a biomarker classification system called AT(N). The framework categorizes individuals based on the presence or absence of the following core AD pathological features: aggregated amyloid beta protein (A), aggregated tau protein (T), and neurodegeneration or neuronal injury (N). The biomarkers for amyloid and tau were selected for their high specificity to AD-related changes found in autopsy studies. In the AT(N) framework, AD is defined by the presence of both amyloid (A) and tau (T). Since neurodegeneration is not a feature used in the neuropathological diagnosis of AD<span id="exam-mcq-50913261c9d08f2875dc46ce" data-exam-ids="mcq-50913261c9d08f2875dc46ce" data-reader-metadata="exam"></span>
 
 <a id="p909"></a>**[p. 909]**
+
+![Table 59-6: CSF biomarkers of alzheimer disease (p. 909)](hazzard8e_ch59_table59-6_p909.webp)
 
 **Table 59-6 — CSF biomarkers of Alzheimer disease**
 

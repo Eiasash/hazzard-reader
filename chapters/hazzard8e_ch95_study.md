@@ -48,6 +48,16 @@ The original International Prognostic Scoring System (IPSS) stratified MDS into 
 | High | >4.5 to 6.0 | 1.6 years / 1.4 years |
 | Very high | >6.0 | 0.8 years / 0.7 years |
 
+```chart
+type: line
+title: Median overall survival by MDS IPSS-R risk group (years)
+Very low (<=1.5) | 8.8 | p. 1485
+Low (>1.5 to 3.0) | 5.3 | p. 1485
+Intermediate (>3.0 to 4.5) | 3.0 | p. 1485
+High (>4.5 to 6.0) | 1.6 | p. 1485
+Very high (>6.0) | 0.8 | p. 1485
+```
+
 Age predicts overall survival, most strongly in lower-risk disease, but does not predict AML progression. Ferritin, lactate dehydrogenase (LDH), and performance status refine survival estimates outside the core score. **Splenomegaly, B symptoms, age above 75 years, and LDH above 600** are not IPSS or IPSS-R variables. Higher comorbidity burden shortens survival regardless of age or disease risk.
 
 Functional measures add independent prognostic value beyond disease biology. Assistance with activities of daily living (ADLs) and high fatigue independently predicted shorter survival. Instrumental ADL (IADL) dependence, cognitive impairment, or mobility limitation predicted early treatment discontinuation. The **Clinical Frailty Scale** ([Figure 8-2, p124](?chapter=8#book-figure-8-2)) and 42-item or 15-item deficit accumulation frailty indices (DAFI) predict survival.
@@ -122,6 +132,15 @@ Acute promyelocytic leukemia (APL) is defined by `t(15;17)`, which fuses *PML* a
 Use ATRA plus arsenic trioxide (ATO) when the white blood cell (WBC) count is 10,000/µL or less. Use ATRA plus an anthracycline when WBC exceeds 10,000/µL. Curative induction achieves roughly **90% remission and disease-free survival**.
 
 Monitor closely for APL differentiation syndrome during the first 3 weeks and treat with glucocorticoids. Treat APL aggressively even in very old or frail adults, because non-chemotherapy regimens yield high cure rates.
+
+**Algorithm — emergent management of acute promyelocytic leukemia (p. 1489)**
+
+```flow
+Suspect APL when bleeding and DIC accompany acute myeloid leukemia (p. 1489) -> Start all-trans retinoic acid (ATRA) immediately before genetic confirmation of t(15;17) (p. 1489)
+Is the white blood cell (WBC) count >10,000/µL (p. 1489)?
+yes: Induce with ATRA plus an anthracycline, then consolidate with ATRA plus arsenic trioxide (ATO) for approximately 90% remission and disease-free survival (p. 1489)
+no: Induce and consolidate with non-chemotherapy ATRA plus arsenic trioxide (ATO), extending high cure rates even to frail older adults (p. 1489)
+```
 
 <div hidden data-study-aid="AML and APL management" data-reader-metadata="study-aid"></div>
 
@@ -290,6 +309,15 @@ Serum immunofixation (SIFE) confirms protein clonality and immunoglobulin class.
 - Bone lesions: at least 1 osteolytic lesion on skeletal imaging
 - SLiM marrow biomarker: ≥60% clonal marrow plasma cells (~90% progression within 2 years)
 - SLiM light-chain or MRI biomarkers: involved/uninvolved FLC ratio ≥100 (involved ≥100 mg/L), or >1 MRI focal lesion ≥5 mm
+
+**Algorithm — classifying a monoclonal protein into MGUS, smoldering, or multiple myeloma (p. 1502)**
+
+```flow
+Monoclonal protein found via SPEP, immunofixation, 24-h urine studies, or serum free light chains (p. 1501) -> Evaluate for attributable CRAB end-organ damage (CBC, metabolic panel, advanced bone imaging) and bone marrow plasma cells (p. 1503)
+Attributable CRAB damage OR >=60% clonal marrow plasma cells present (p. 1503)?
+yes: Active multiple myeloma requiring systemic therapy, bone protection, and infection prophylaxis (p. 1504)
+no: If serum M-protein <30 g/L and marrow <10% classify as MGUS (monitor every 6–12 mo), if >=30 g/L, urine >=500 mg/24 h, or marrow 10%–<60% classify as smoldering myeloma (monitor every 3–6 mo) (p. 1503)
+```
 
 > Current practice (not the book): In AQUILA, subcutaneous daratumumab reduced progression to active myeloma or death versus active monitoring in high-risk smoldering myeloma.
 

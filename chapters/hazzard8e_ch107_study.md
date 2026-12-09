@@ -84,6 +84,16 @@ Follow patients closely during the first months for safety, tolerability, and vi
 - Diabetes
 - Hepatic steatosis
 
+**Algorithm — HIV testing, immediate ART initiation, and longitudinal monitoring (p. 1720–1721)**
+
+```flow
+Screen adults and test unexplained cytopenias, zoster, neuropathy, weight loss, or cognitive change using fourth-generation HIV-1/2 antibody plus p24 antigen immunoassay (p. 1720)
+Recent exposure or acute viral syndrome suspected (p. 1720)?
+yes: Add HIV-1 RNA PCR because p24 antigen turns positive approximately 5 to 7 days after viral load becomes detectable (p. 1720)
+no: Confirm positive immunoassay with HIV-1/2 differentiation assay and link to HIV care immediately (p. 1720)
+Once HIV is confirmed -> start ART regardless of CD4+ count (typically INSTI plus 1 or 2 NRTIs) with an HIV specialist -> after 6 to 12 months with suppressed HIV-1 RNA and CD4+ >350 to 500 cells/µL, monitor viral load every 6 months and CD4+ annually or less (p. 1720–1721)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=107#p1720">Hazzard p. 1720–1721</a>; Harrison 22e, pp. 1616, 1621</p>
 
 ## Aging with HIV: accelerated and accentuated comorbidity
@@ -268,6 +278,15 @@ Acyclovir and valacyclovir undergo renal clearance, so excessive doses cause **n
 
 Ophthalmic zoster with ocular signs requires **urgent ophthalmology consultation**, systemic oral antivirals, and analgesia. Treat ophthalmic zoster even beyond 72 hours and even without new vesicles. Topical antivirals and observation alone fail. The ophthalmologist directs antibiotic ointment, topical corticosteroids, mydriatics for iritis, and intraocular pressure-lowering drops.
 
+**Algorithm — antiviral route, timing, and escalation in acute herpes zoster (p. 1725, 1727–1728)**
+
+```flow
+Diagnose typical unilateral dermatomal zoster clinically (or confirm atypical, HSV-mimicking, or visceral disease with vesicle-fluid PCR) (p. 1725, 1727)
+Severe immune compromise or disseminated zoster present (p. 1727)?
+yes: Start IV acyclovir 10 mg/kg every 8 hours for 7 to 10 days with renal adjustment (use IV foscarnet 40 mg/kg every 8 hours until healed if acyclovir-resistant) (p. 1727)
+no: Start oral acyclovir 800 mg five times daily, valacyclovir 1 g every 8 hours, or famciclovir 500 mg every 8 hours for 7 days (7 to 10 days in mild compromise) within 72 hours, or even beyond 72 hours for ophthalmic zoster or ongoing new vesicles; add urgent ophthalmology for ocular signs (p. 1727–1728)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=107#p1725">Hazzard p. 1725</a>, <a href="?chapter=107#p1727">1727–1728</a>; Harrison 22e, pp. 852, 1486, 1506–1507; IDSA skin and soft-tissue infection guideline, 2014; acyclovir and valacyclovir prescribing information</p>
 
 ## Pain: analgesics, corticosteroids and adjuvants
@@ -342,6 +361,17 @@ Trials of 100 to 1000 patients showed **immunogenicity without safety concerns**
 - Hematologic malignancies (efficacy 87%)
 - Immune-mediated diseases (efficacy 91%)
 - Kidney transplant, solid tumors on chemotherapy, and HIV
+
+```chart
+type: bar
+title: Recombinant zoster vaccine (RZV) efficacy across clinical populations (%)
+Immunocompetent ages 50–69 (ZOE-50) | 97% | p. 1728
+Immunocompetent age 70 or older (ZOE-50/70) | 91% | p. 1728
+Immune-mediated diseases (post-hoc) | 91% | p. 1730
+Frail older adults (frailty index ≥0.25) | 90% | p. 1729
+Hematologic malignancies (post-hoc) | 87% | p. 1730
+Hematopoietic stem cell transplant (prospective) | 68% | p. 1730
+```
 
 <p class="section-sources">Sources: <a href="?chapter=107#p1728">Hazzard p. 1728–1730</a>; Harrison 22e, p. 1507; Shingrix prescribing information, 2026; ZOE-LTFU final analysis, <em>EClinicalMedicine</em> 2025; <a href="https://www.gov.il/BlobFolder/policy/herpeszoster/he/files_publications_units_epidemiology_vaccine_guidelines_290_HerpesZoster.pdf#page=2">Israel Ministry of Health vaccine guidelines</a></p>
 

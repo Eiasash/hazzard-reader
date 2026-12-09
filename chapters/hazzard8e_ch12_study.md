@@ -52,6 +52,12 @@ Checking four boxes records activity but does not prove anyone adjusted treatmen
 
 The team stops sedating acute drugs and checks home walking paths. Clinicians also confirm caregiver support and flag attention changes needing urgent contact.
 
+**Workflow — integrating age-friendly care across every setting and handoff (p. 172–176)**
+
+```flow
+What Matters: elicit and document specific outcome goals, daily priorities, and advance care preferences (p. 172–173) -> Medication: review necessity, affordability, and Beers or STOPP/START alerts so drugs do not impair goals, mentation, or mobility (p. 173–175) -> Mentation: prevent, identify, and manage dementia, delirium, and depression across settings (p. 173, 175–176) -> Mobility: preserve safe daily movement through sensory exams, exercise, and avoiding sedatives (p. 173, 176) -> Handoffs: communicate progress across all 4Ms at every care transition (p. 172)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=12#p172">Hazzard p. 172–173</a> · <a href="?chapter=12#book-figure-12-2">Figure 12-2</a> · Harrison 22e p. 3876</p>
 
 ## What Matters
@@ -179,6 +185,15 @@ Clinicians should screen **annually or when symptoms arise** using a validated t
 
 A positive screen triggers fuller assessment and a follow-up treatment plan rather than an automatic prescription. Unaddressed low mood or fear of falling can also derail mobility plans.
 
+**Algorithm — Mentation assessment across delirium, dementia, and depression (p. 175–176)**
+
+```flow
+Establish baseline mood, cognition, and daily function with family or caregiver input (p. 175–176)
+Acute fluctuating disturbance in attention and awareness over hours to days (p. 176)?
+yes: Evaluate urgently for underlying medical illness or medication toxicity, and apply t-HELP mobilization, orientation, sensory, and hydration protocols (p. 176)
+no: Evaluate progressive ADL-limiting decline for person-centered dementia care, and screen annually or when symptomatic for depression with PHQ-2, PHQ-9, or GDS (p. 175–176)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=12#p175">Hazzard p. 175–176</a> · <a href="?chapter=12#book-table-12-2">Table 12-2</a> · <a href="https://www.psychiatry.org/psychiatrists/practice/clinical-practice-guidelines">APA Delirium Guideline, 2025</a></p>
 
 ## Mobility
@@ -218,6 +233,15 @@ Institutional data from July 2015 to June 2016 highlight the severe clinical tol
 | In-hospital mortality | 10% | Less than 1% |
 
 Observational gaps reflect differences in baseline frailty and illness severity rather than program effects alone. Separately, ADAPT implementation shortened stays among delirium patients from **16 to 10.6 days** and reduced delirium-attributable hospital days. The hospital later expanded this workflow to post-acute care, home care, and underserved primary care clinics.
+
+```chart
+type: bar
+title: Mean hospital length of stay by delirium status and ADAPT pathway (days)
+Without delirium | 4 | p. 177
+With delirium | 12 | p. 177
+Delirium before ADAPT | 16 | p. 177
+Delirium after ADAPT | 10.6 | p. 177
+```
 
 ### Primary care integration: the Providence example
 

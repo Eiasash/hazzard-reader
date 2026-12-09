@@ -67,6 +67,16 @@ Two bedside questions organize this continuum: medical intensity (**nonmedical**
 
 Palliative care, skilled home health, and transitional care bridge both longitudinal zones. HaH (highest acuity), rehabilitation at home, and community paramedicine sit in the acute-episodic zone. Model selection depends on clinical need, patient preferences, and caregiver capacity.
 
+**Algorithm — matching home-based care models across the continuum (pp. 240–243)**
+
+```flow
+Assess medical acuity, functional dependence, patient preferences, and informal caregiver capacity (p. 240) -> Classify care need as acute episodic (days to weeks) versus chronic longitudinal (months to years) (p. 243)
+Is the primary need acute or time-limited episodic care rather than ongoing longitudinal support (p. 243)?
+yes: Select Hospital at Home (acute hospital-level), Rehabilitation at Home (post-acute therapy), Transitional Care (30-day postdischarge), or Community Paramedicine (p. 243)
+no: Select longitudinal medical care (HBPC, co-management, integrated medical-social, or palliative/hospice) or nonmedical personal care and LTSS (p. 241)
+Reassess model fit as health, function, and caregiver support evolve across the continuum (p. 240)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=17#p237">Hazzard pp. 237–241</a>, <a href="?chapter=17#p243">p. 243</a>; Israeli State Comptroller Report, June 2026.</p>
 
 ## Who receives home- and community-based care
@@ -156,6 +166,15 @@ No practical targeting tool is yet validated because institutional placement is 
 - Toileting
 - Transferring
 - Eating
+
+**Workflow — targeting home-based services by frailty and late-loss ADLs (pp. 241–245)**
+
+```flow
+Evaluate baseline frailty, cognitive safety, and whether late-loss ADLs (bed mobility, toileting, transferring, eating) remain intact (p. 245)
+Is the older adult still robust or early-impaired without significant late-loss ADL dependence (p. 241)?
+yes: Target multidimensional preventive home visits (mortality benefit under age 77), CAPABLE (5-month OT-nurse-handyperson), or early LTSS to delay nursing-home placement (p. 244)
+no: Coordinate intensive interdisciplinary care (HBPC, integrated medical-social care, MIND at Home for cognitive disorders, or home palliative care) with caregiver support (p. 244)
+```
 
 Economic findings from single-payer systems do not translate directly to fragmented fee-for-service (FFS) systems. Multi-payer systems also face distinct cost-shifting pressures across clinical settings.
 

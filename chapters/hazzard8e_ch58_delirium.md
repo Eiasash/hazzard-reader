@@ -56,6 +56,8 @@ The fundamental pathophysiologic mechanisms of delirium remain unclear. Delirium
 
 Predisposing factors for delirium include preexisting cognitive impairment or dementia, a history of delirium, advanced age (> 70 years), severe underlying illness and multimorbidity, functional impairment, depression, alcohol abuse, a history of stroke, hypertension or transient ischemic attack, carotid artery disease and sensory impairments (vision or hearing) (Table 58-1). <span id="exam-mcq-b14f606286b7110d9c822ade" data-exam-ids="mcq-b14f606286b7110d9c822ade" data-exam-read-page="881" data-reader-metadata="exam"></span>Preexisting cognitive impairment, including dementia, is one of the most powerful and consistent risk factors for delirium demonstrated across multiple studies in various settings, with patients with dementia having a two- to fivefold increased risk for delirium. Up to two thirds of delirious patients have underlying dementia. Nearly any chronic medical condition can predispose a patient to delirium, ranging from <a id="p882"></a>**[p. 882]** ⟨2026: Q40 (880-882)⟩ diseases involving the central nervous system to diseases outside the central nervous system, including infectious, metabolic, cardiac, pulmonary, endocrine, or neoplastic etiologies. Predictive risk models that identify predisposing factors in populations, such as general medicine, intensive care, surgical patients (cardiac and noncardiac), cancer patients, and nursing home residents, can help identify patients at an increased risk of delirium.
 
+![Table 58-1: Predisposing and precipitating factors for delirium from validated predictive models (p. 882)](hazzard8e_ch58_table58-1.webp)
+
 **Table 58-1 — Predisposing and precipitating factors for delirium from validated predictive models**  *(printed 882)*
 
 *Predisposing factors*
@@ -96,6 +98,8 @@ Major precipitating factors identified in validated predictive models include me
 
 In 30% or more of delirium cases, use of one or more specific medications contributes to its development. While medications often incite delirium, they are also the most common remediable cause of delirium. The most common culprit medications have psychoactive effects, such as sedative hypnotics, anxiolytics, narcotics, and medications with anticholinergic activity (Table 58-2). In previous studies, use of any psychoactive medication was associated with a fourfold increased risk of delirium; use of two or more psychoactive medications was associated with a fivefold increased risk. Sedative-hypnotic drugs are associated with a 3- to 12-fold increased risk of delirium; narcotics with a threefold risk; and anticholinergic drugs with a 5- to 12-fold risk. The incidence of delirium, similar to other adverse drug events, increases in direct proportion to the number of medications prescribed because of the effects of the medications themselves and the increased risk of drug–drug and drug–disease interactions. Suboptimal medication management, ranging from inappropriate use to overuse of psychoactive medications, occurs commonly in older adults, suggesting that many <a id="p883"></a>**[p. 883]** cases of delirium and related adverse drug events may be preventable.
 
+![Table 58-2: Medications associated with inducing or worsening of delirium (american geriatrics society beers criteria, 2019) (p. 883)](hazzard8e_ch58_table58-2_p883.webp)
+
 **Table 58-2 — Medications associated with inducing or worsening of delirium (American Geriatrics Society Beers Criteria, 2019)**  *(printed 883)*
 
 - <span id="ch58-muscarinic-drugs" data-reader-metadata="exam"></span>Anticholinergics (including antihistamines, antiparkinsonian agents, skeletal muscle relaxants, tricyclic antidepressants and paroxetine, antimuscarinics, antispasmodics, antiemetics including prochlorperazine and promethazine)
@@ -124,6 +128,8 @@ Acute onset and inattention are the central features of delirium. Determining th
 <span id="ch58-motor-form" data-reader-metadata="exam"></span>The clinical presentation of delirium can take three main forms: hypoactive, hyperactive, or mixed. The hypoactive form of delirium is characterized by lethargy and reduced psychomotor functioning and is the more common form in older patients. Hypoactive delirium often goes unrecognized and carries an overall poorer prognosis. The reduced level of patient activity associated with hypoactive delirium, often attributed to low mood or fatigue, may contribute to its misdiagnosis or underrecognition. By contrast, the hyperactive form of delirium presents with symptoms of agitation, increased vigilance, and often concomitant hallucinations; its presentation rarely remains unnoticed by caregivers or clinicians. Patients can fluctuate between the hypoactive and hyperactive forms—the mixed type of delirium—presenting a challenge in distinguishing the presentation from other psychotic or mood disorders. Recognition of partial or subsyndromal forms of delirium has brought attention to the persistence of symptoms among older patients, particularly during the resolution stages of delirium. Partial forms of delirium also adversely influence long-term clinical outcomes.
 
 <a id="p884"></a>**[p. 884]**  ⟨2026: Q74⟩
+
+![Table 58-3: Selected delirium screening tests (p. 884)](hazzard8e_ch58_table58-3.webp)
 
 **Table 58-3 — Selected delirium screening tests**  *(printed 884)*
 
@@ -167,6 +173,8 @@ Distinguishing a long-standing confusional state (dementia) from delirium alone,
 
 The differential diagnosis of delirium can be extensive and includes other psychiatric conditions such as depression and nonorganic psychiatric disorders (Table 58-4). <a id="p886"></a>**[p. 886]** ⟨2026: Q14 - Table 58-4⟩ <span id="exam-mcq-dc0464bd4d984c0b0a739fe8" data-exam-ids="mcq-dc0464bd4d984c0b0a739fe8" data-exam-read-page="886" data-reader-metadata="exam"></span>Although perceptual disturbances, such as illusions and hallucinations, can occur with delirium in about 15% of cases, recognition of the key features of acute onset, inattention, altered level of consciousness, and global cognitive impairment will enhance the identification of delirium. Differentiating among diagnoses is critical because delirium carries a more serious prognosis without proper evaluation and management. Treatment for certain conditions such as depression or affective disorders may involve use of drugs with anticholinergic activity, which could exacerbate an unrecognized case of delirium. At times, working through the differential diagnosis can be challenging, and the diagnosis of delirium may remain uncertain. Because of the potentially life-threatening nature of delirium, however, it is prudent to manage the patient as having delirium and search for underlying precipitants until further information can be obtained.
 
+![Table 58-4: Differential diagnosis of altered mental status (p. 886)](hazzard8e_ch58_table58-4_p886.webp)
+
 **Table 58-4 — Differential diagnosis of altered mental status**  *(printed 886)*
 
 | Characteristic | Delirium | Dementia | Depression | Acute Psychosis |
@@ -206,6 +214,8 @@ The Hospital Elder Life Program (HELP; now AGS CoCare HELP at https://help.agsco
 At least 14 studies have examined primary prevention with nonpharmacologic multicomponent approaches to delirium in controlled trials with prospective sampling frameworks and validated delirium assessments. These studies applied multifactorial interventions or educational strategies targeted toward health care professionals, staff, and families, and demonstrated significant reductions in delirium rates, in-hospital falls, health care–associated costs, and/or duration of delirium. <span data-exam-ids="mcq-44875ac01536e75940855557" data-exam-read-page="887" data-reader-metadata="exam"></span><span id="ch58-consultation" data-reader-metadata="exam"></span>Proactive geriatric consultation has been demonstrated to reduce the risk of delirium post hip fracture by 40% in a randomized controlled trial. Another trial found that home rehabilitation after acute hospitalization of older adults was associated with lower risk of delirium and greater patient satisfaction, when compared with an institutional setting. In all, trials suggest that up to 50% of cases of delirium may be preventable and that prevention strategies should begin early during hospitalization.
 
 <a id="p888"></a>**[p. 888]**
+
+![Table 58-5: Delirium risk factors and tested preventative interventions (p. 888)](hazzard8e_ch58_table58-5_p888.webp)
 
 **Table 58-5 — Delirium risk factors and tested preventative interventions**  *(printed 888)*
 

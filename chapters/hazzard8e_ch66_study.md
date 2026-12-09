@@ -100,6 +100,16 @@ Before starting any antipsychotic in an older adult, **document informed or prox
 
 Attempt periodic incremental dose reductions or discontinuation. Off-label mood stabilizers, antidepressants, and sedative-hypnotics for dementia psychosis or agitation also lack approval and carry substantial harms.
 
+**Algorithm — evaluation and antipsychotic decision pathway in late-life psychosis (p. 1026–1029)**
+
+```flow
+Obtain patient and informant history plus medical, neurologic, lab, medication, and substance workup to exclude delirium (p. 1026–1027) -> Trial nonpharmacological behavioral strategies first-line for dementia psychosis or agitation (p. 1027, 1029)
+Severe refractory symptoms or imminent harm to self or others despite nonpharmacological care (p. 1027–1028)?
+yes: Document informed or proxy consent, start at 25%–50% of younger-adult dose, titrate slowly, use extreme caution in Lewy body disease, and monitor with PAS or CMAI (p. 1028)
+no: Continue structured psychosocial and behavioral care while avoiding off-label antipsychotics and sedative-hypnotics (p. 1027–1029)
+Monitor closely for extrapyramidal symptoms, falls, and metabolic effects, and attempt periodic incremental dose reduction (p. 1028)
+```
+
 ### Psychosocial interventions
 
 Psychosocial interventions improve function in older adults with schizophrenia or schizoaffective disorder. Three evidence-based programs have demonstrated benefit:
@@ -165,6 +175,14 @@ Prevention of Suicide in Primary Care Elderly: Collaborative Trial (PROSPECT) ad
 Anxiety disorders are the most common late-life psychiatric conditions. In Hazzard, they are twice as common as major neurocognitive disorders and five times as common as mood disorders. Full-criteria prevalence is **5% to 15%** with a 2:1 female predominance, and subthreshold anxiety is even more common.
 
 Generalized anxiety disorder (GAD) accounts for ~50% of cases, with half starting after age 65. Specific phobia accounts for ~40%, most often fear of falling (~60% with a fall history versus ~30% without). Posttraumatic stress disorder (PTSD), obsessive-compulsive disorder (OCD), and panic disorder (PD) comprise nearly all remaining 10%.
+
+```chart
+type: bar
+title: Distribution of late-life anxiety disorder diagnoses (%)
+Generalized anxiety disorder (approximately) | 50% | p. 1031
+Specific phobia, most often fear of falling (approximately) | 40% | p. 1031
+PTSD, OCD, and panic disorder combined (nearly remaining) | 10% | p. 1031
+```
 
 Older adults show greater somatic preoccupation and blunted autonomic panic symptoms. There is **no Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5) insight requirement** that anxiety is excessive.
 
@@ -244,6 +262,14 @@ Primary insomnia is a diagnosis of exclusion. Always evaluate secondary causes b
 - Nocturia and enuresis
 - Nocturnal confusion and cognitive deficits
 - Falls
+
+```chart
+type: line
+title: Sleep-disordered breathing (SDB) prevalence across older age groups (%)
+Ages 60–69 years | 32% | p. 1034
+Ages 70–79 years | 33% | p. 1034
+Ages 80–99 years | 36% | p. 1034
+```
 
 **Primary sleep disorders: diagnosis and initial management**
 

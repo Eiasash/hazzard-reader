@@ -55,6 +55,12 @@ Two structural defenses also decline in parallel. Exam questions often reverse t
 
 Together, these cellular shifts reduce stress resilience and drive abnormal, proinflammatory tissue repair. The aging lung therefore becomes substantially more susceptible to infection.
 
+**Pathway — cellular senescence and immune aging in the lung (p. 1230)**
+
+```flow
+Oxidative stress, telomere shortening, DNA damage, inflammation, and mitochondrial stress (p. 1230) -> Arrested proliferation with decreased apoptosis and persistent SASP (p. 1230) -> Memory T cells rise, naive T cells fall, ciliary movement slows, elastin shifts to rigid collagen (p. 1230) -> Chronic inflammation, abnormal fibrotic repair, and heightened infection susceptibility (p. 1230)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard p. 1229–1230</a>; <a href="?chapter=3#p50">Chapter 3, p. 50, 56–57</a>; <a href="?chapter=81#p1237">Chapter 81, p. 1237–1238</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/36857968/">Nambiar et al. 2023</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-b51ad3fe1826ffb8741047b1">Asked 1x · 2026</a></p>
 
@@ -85,6 +91,12 @@ Normal aging shifts static volumes in opposite directions. Air trapped behind ri
 | **Residual volume (RV)** | Rises | Loss of elastic recoil causes early small-airway closure and air trapping |
 | **Functional residual capacity (FRC)** | Rises | Weaker inward elastic recoil shifts resting end-expiratory volume upward |
 | **Total lung capacity (TLC)** | Relatively constant | Stiffer chest wall (vertebral height loss, calcified rib joints) offsets lower recoil |
+
+**Pathway — mechanical and gas-transfer shifts in normal lung aging (p. 1231)**
+
+```flow
+Bronchial thickening, diaphragmatic weakness, and loss of elastic recoil (p. 1231) -> FEV1 falls more than FVC, lowering FEV1/FVC while air trapping increases RV (p. 1231) -> Weaker inward recoil offsets smaller, stiffer chest wall so TLC stays relatively constant (p. 1231) -> Capillary destruction and V/Q mismatch lower DLCO (p. 1231)
+```
 
 ### Diffusing capacity and arterial gases
 
@@ -123,6 +135,14 @@ Antifibrotics carry **significant gastrointestinal adverse effects**, particular
 > Current practice (not the book): Nintedanib causes diarrhea in 61.5%–63.2% vs 18% placebo (11% dose cuts, 5% diarrhea stopping, 21% vs 15% total stopping). Pirfenidone causes photosensitivity (9% vs 1%) and 14.6% vs 9.6% stopping. Monitor weight and missed doses.
 
 Even with treatment, IPF progresses steadily, with 50% survival at 3 to 5 years. Triggers like infections or pulmonary clots cause **acute exacerbations** within 30 days, managed supportively. Evaluate eligible patients early for lung transplant, and provide supplemental oxygen when hypoxic.
+
+**Algorithm — idiopathic pulmonary fibrosis evaluation and management (p. 1231)**
+
+```flow
+Progressive exertional dyspnea, cough, and bibasilar crackles in patient >60 years (p. 1231) -> PFT shows reduced TLC and DLCO, chest CT confirms UIP pattern (reticulation, honeycombing, traction bronchiectasis) (p. 1231) -> Pulmonologist confirms IPF, candidate for individualized antifibrotic therapy (p. 1231)?
+yes: Start nintedanib or pirfenidone (avoid chronic steroids) to slow decline, monitor nausea and diarrhea, consider lung transplant evaluation (p. 1231)
+no: Tailor supportive care, give oxygen if hypoxic (p. 1229), manage flares, and evaluate suitable patients for lung transplant (p. 1231)
+```
 
 > Current practice (not the book): Guidelines suggest long-term oxygen >= 15 hours/day in ILD with severe chronic resting hypoxemia (very-low-certainty evidence).
 

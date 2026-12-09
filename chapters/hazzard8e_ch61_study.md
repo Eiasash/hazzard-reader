@@ -158,6 +158,8 @@ PD dementia (~50% develop within 10 yr) | 10 | p. 942
 
 ## Motor pharmacotherapy and surgical treatment
 
+![Table 61-5: Dopaminergic agents (p. 943)](hazzard8e_ch61_table61-5_p943.webp)
+
 ### Choosing initial dopaminergic therapy
 
 **Levodopa**, the immediate precursor of dopamine, crosses the blood-brain barrier as the most powerful oral PD therapy. Combining it with a peripheral decarboxylase inhibitor (carbidopa or benserazide) raises brain bioavailability and cuts gastrointestinal upset. Orally dissolving carbidopa/levodopa aids dysphagia, and domperidone prevents nausea where available. Immediate-release tablets give a faster, predictable on-state, while extended-release versions last longer with slower onset.

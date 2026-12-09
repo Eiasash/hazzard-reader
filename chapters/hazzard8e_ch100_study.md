@@ -42,6 +42,15 @@ Biopsy should target a mildly to moderately weak muscle, such as MRC grade 4 of 
 | EMG | Short, small, polyphasic MUAPs; fibrillations and positive sharp waves | Slightly prolonged MUAPs and polyphasia; never causes active denervation potentials |
 | Muscle biopsy | Inflammation, fiber necrosis, or disease-specific inclusions | >70 years: type II fiber atrophy, type II satellite-cell loss, neurogenic grouping, ragged red or cytochrome c oxidase (COX)-negative fibers with high succinate dehydrogenase (SDH) activity, necrosis, cytoplasmic bodies, ring-fibers, central nuclei |
 
+**Algorithm — evaluating muscle weakness in older adults (p. 1589–1591, 1595)**
+
+```flow
+Grade strength (MRC 0 to 5) and separate true weakness from pain-limited stiffness -> check electrolytes, CK, and aldolase to exclude metabolic causes and rhabdomyolysis (p. 1589–1591)
+Weakness is symmetric and proximal with a normal neurologic exam (p. 1590)?
+yes: Evaluate primary, endocrine, or drug-induced myopathy; EMG shows short, small, polyphasic MUAPs, and MRI guides biopsy of a mildly weak muscle not recently tested by EMG (p. 1590–1591)
+no: Suspect neuropathy (prolonged MUAPs), myasthenia gravis, or sporadic IBM (asymmetric finger and wrist flexors, quadriceps, tibialis anterior) (p. 1590, 1595)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=100#p1589">Hazzard p. 1589–1591</a>, <a href="?chapter=100#p1594">p. 1594</a></p>
 
 ## Idiopathic inflammatory myopathies
@@ -257,6 +266,17 @@ GCA causes ischemic, constitutional, and large-vessel symptoms. Large-vessel vas
 - **Other claudication and respiratory:** swallowing (8%), tongue (6%), or limb claudication (4%), plus cough or sore throat (4%).
 - **Constitutional and musculoskeletal:** weight loss or anorexia (50%), fever (45%), fatigue (40%), and nonerosive arthritis (25%).
 
+```chart
+type: bar
+title: Common symptom frequencies in giant cell arteritis (%)
+Headache (temporal or occipital) | 65% | p. 1603
+Weight loss or anorexia | 50% | p. 1603
+Jaw claudication | 45% | p. 1603
+Fatigue | 40% | p. 1603
+Visual disturbance | 30% | p. 1603
+Permanent visual loss (up to) | 15% | p. 1603–1604
+```
+
 **Anterior ischemic optic neuropathy (AION)** is the commonest ocular lesion. It produces a chalky white edematous optic disc acutely and disc cupping later. Warning signs are amaurosis fugax, postural visual changes, and diplopia; vision lost beyond a few hours rarely recovers.
 
 Physical examination is abnormal in up to two-thirds of patients. Decreased temporal pulse (46%) exceeded scalp tenderness (27%), while swollen or nodular arteries (20%) equaled large-artery bruits (20%).
@@ -303,6 +323,16 @@ Taper prednisone gradually over months; therapy averages 2 years. Relapses occur
 Combine ESR with symptoms when monitoring, as a persistent asymptomatic ESR rise can reflect silent aortitis or occult infection. Start **subcutaneous tocilizumab** (162 mg weekly or every other week) early for relapse, prolonged therapy, or high toxicity risk. Methotrexate offers modest steroid-sparing benefit, whereas infliximab is ineffective.
 
 Provide osteoporosis prophylaxis to all patients. Consider *Pneumocystis jirovecii* prophylaxis at prednisone 20 mg/day or higher. Monitor for aortic aneurysms, as life expectancy otherwise matches peers without severe aortitis.
+
+**Algorithm — urgent management, biopsy, and tapering in suspected giant cell arteritis (p. 1604–1606)**
+
+```flow
+Suspect GCA in an adult aged 50 years or older -> start glucocorticoids immediately without waiting for temporal artery biopsy (p. 1605)
+Active visual symptoms present (p. 1605)?
+yes: Give IV pulse methylprednisolone 15 mg/kg (such as 1,000 mg/day) urgently to prevent irreversible blindness (p. 1605)
+no: Give oral prednisone 1 mg/kg (40 to 60 mg/day) as a single morning dose for 4 to 8 weeks (p. 1605)
+Obtain temporal artery biopsy (minimum 1 cm, preferably >2 cm) ideally within 1 week; a negative biopsy (up to one-third) never excludes GCA -> taper slowly over an average of 2 years, add early tocilizumab for relapse or high toxicity risk, and start bone protection plus PJP prophylaxis at 20 mg/day or higher (p. 1604–1606)
+```
 
 > Current practice (not the book): The 2025 EULAR guidelines advise referral within 24 hours and immediate glucocorticoids. Selected GCA receives tocilizumab or upadacitinib 15 mg/day; interleukin-6 blockade normalizes CRP and ESR, masking flares.
 

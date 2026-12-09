@@ -35,6 +35,15 @@ A capacitated patient may refuse recommended care, including rehabilitation, sur
 
 Sometimes a capacitated patient chooses a riskier discharge home. Explore the reason behind that choice. Then arrange home supports such as nursing, therapy, meal delivery, or an alert system.
 
+**Algorithm — resolving refusal of care via CASES and decisional capacity (p. 1099)**
+
+```flow
+Clarify the value conflict and assemble medical facts, patient reasons, and institutional policy (p. 1098–1099) -> Assess decision-specific capacity for this choice at this time (p. 1099)
+Patient has decisional capacity for the refused care plan (p. 1099)?
+yes: Honor refusal of recommended care; explore underlying concerns and arrange home safety supports such as visiting nursing, therapy, meals, or an alert device (p. 1099)
+no: Involve the legal surrogate decision-maker using substituted judgment first, or best interest when prior wishes are unknown (p. 1099, 1102–1103)
+```
+
 ### Israeli legal capacity framework
 
 Under Israel's Legal Capacity and Guardianship Law (1962), adults age 18 years or older are presumed capable. Supported decision-making assists adults who can decide with help. **Guardianship is a last resort** when an enduring power of attorney or less restrictive option fails.
@@ -79,6 +88,13 @@ Clinicians and organizations can respond to moral distress with practical steps.
 ## Truthful disclosure and breaking bad news
 
 Modern care replaces paternalistic nondisclosure by offering patients their diagnosis. Clinicians still respect a patient's right to decline details or delegate disclosure to family. A systematic review of 23 articles included more than 9,000 participants. **91% of cognitively intact and 85% of cognitively impaired people** wanted to know a dementia diagnosis.
+
+```chart
+type: bar
+title: Share of adults wanting to know a dementia diagnosis in systematic review (%)
+Cognitively intact adults (n > 9,000 review) | 91% | p. 1101
+Cognitively impaired adults (n > 9,000 review) | 85% | p. 1101
+```
 
 A second study showed no increase in depression or anxiety after dementia disclosure. Still, group preferences never dictate an individual patient's wishes. Some cultural traditions (such as *familismo*) favor informing family first. Giving unwanted diagnostic information without permission is not ethically justifiable.
 
@@ -167,6 +183,15 @@ Severe, intolerable symptoms sometimes persist near the end of life despite skil
 - Limitation to symptom duration.
 
 Sedation for isolated existential or spiritual distress remains controversial. It requires mental health and spiritual care input. Clinicians with conscientious objections must not be compelled to participate.
+
+**Algorithm — evaluating proportional palliative sedation near the end of life (p. 1105)**
+
+```flow
+Terminally ill patient with comfort goals and intolerable distress (p. 1105) -> Perform interdisciplinary evaluation and trial non-sedating palliative measures (p. 1105)
+Refractory physical symptoms persist despite non-sedating therapy (p. 1105)?
+yes: Titrate sedatives to minimum depth for symptom duration (or respite trial) without intent to hasten death; respect clinician conscientious objection (p. 1105–1106)
+no: Continue non-sedating symptom relief; for isolated existential or spiritual distress, engage mental health and spiritual care specialists (p. 1105)
+```
 
 > Current practice (not the book): The 2024 European Association for Palliative Care (EAPC) framework uses titrated sedatives, not opioids. It uses midazolam, lorazepam, or propofol, sets no life-expectancy cutoff, and separates hydration decisions from sedation.
 

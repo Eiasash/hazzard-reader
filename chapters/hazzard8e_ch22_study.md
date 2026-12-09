@@ -180,6 +180,16 @@ A **six-step clinical process** unravels prescribing cascades at the bedside. Ap
 - Connect the condition to suspect drugs.
 - Reassess the original indication to substitute, lower the dose, or deprescribe.
 
+**Algorithm — unraveling a suspected prescribing cascade (pp. 302–306)**
+
+```flow
+New symptom in an older adult (p. 302) -> Verify full medication list including OTCs, herbals, and recent dose changes (p. 302)
+Could a current or recently started drug explain the new symptom (p. 306)?
+yes: Stop, lower the dose, or switch the culprit drug instead of adding another agent (p. 305)
+no: Evaluate as a new condition using the minimum effective dose if drug therapy is needed (p. 315)
+Repeat comprehensive medication review at follow-up and health transitions (p. 313)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=22#p304">Hazzard pp. 304–306</a> (Table 22-2, Figures 22-1 &amp; 22-2)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6e143cb30a2a136307230c2d,mcq-95f642a729895dc17239d748,mcq-9ede49a4be37835024268ced">Asked 3x · 2023, 2022</a></p>
 
@@ -233,6 +243,16 @@ A 9-month study across two academic LTC facilities in Ontario and Connecticut ex
 | --- | --- |
 | **Highest overall ADE risk** | Anticoagulants, atypical antipsychotics, diuretics, anti-infectives, anticonvulsants |
 | **Preventable ADE share** | Cardiovascular drugs (31%), anticoagulants (20%), antipsychotics (16%), sedatives/hypnotics (14%), antidepressants (13%) |
+
+```chart
+type: bar
+title: Share of preventable adverse drug events in long-term care by drug class (%, N = 318)
+Cardiovascular drugs | 31% | p. 309
+Anticoagulants | 20% | p. 309
+Atypical and typical antipsychotics | 16% | p. 309
+Sedatives/hypnotics | 14% | p. 309
+Antidepressants | 13% | p. 309
+```
 
 Errors occurred chiefly at ordering and monitoring rather than dispensing or administration. Ordering errors included wrong doses, wrong drugs, and known interactions. As Leape and colleagues concluded, fixing **underlying systems faults** outperforms targeting individual clinicians. Deploying computerized physician order entry (CPOE) and clinical decision support improves psychotropic and renal prescribing.
 
@@ -313,6 +333,16 @@ Eight geriatricians from six countries created the **DRUGS** guide. It embeds se
 | **U: Use tools** | Apply Beers, STOPP, **STOPPFrail** (end-of-life frailty), DBI, ARS, narrow-therapeutic-index checks, and three cascade questions | Women receive more psychoactive drugs and may need lower doses; men receive more aggressive secondary prevention |
 | **G: Geriatric approach** | Apply Steinman and Hanlon's condition-to-medication matching while weighing multimorbidity, frailty, cognition, and cost | Women face more multimorbidity, frailty, ADEs, and cost barriers; men adhere more often |
 | **S: Stop drugs** | Apply **Scott's five-step CEASE protocol** (ascertain drugs, assess harm risk, weigh benefit vs harm, prioritize lowest benefit/withdrawal risk, taper and monitor) or Good Palliative–Geriatric Practice | Women are more likely to initiate deprescribing discussions |
+
+**Workflow — DRUGS guide for optimizing medications (pp. 313–315)**
+
+```flow
+Discuss goals of care and what matters most to the patient (p. 313) -> Review all bottles, OTCs, herbals, and topical or ophthalmic products (p. 313)
+Use Beers, STOPP/START, anticholinergic scales, and a sex-gender lens (p. 313) -> Geriatric approach matching each drug to an active condition and care goals (p. 314)
+Do existing or potential harms outweigh benefits for any medication (p. 312)?
+yes: Stop or reduce dose using the CEASE deprescribing protocol (p. 315)
+no: Continue at the minimum effective dose (p. 315)
+```
 
 Always prescribe the **minimum effective dose** because many ADEs are dose-dependent. Examples include hip fractures from long half-life hypnotic-anxiolytics, antipsychotics, and TCAs. In type 2 diabetes, tight glycemic control raises hypoglycemia without proven benefit. AGS Choosing Wisely advises avoiding drugs to push hemoglobin A1c (HbA1c) <7.5% in most older adults.
 

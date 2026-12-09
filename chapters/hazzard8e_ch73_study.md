@@ -157,6 +157,15 @@ In the right ventricle, higher pulmonary vascular stiffness lowers mass and rela
 | Right ventricle | Lower mass and TAPSE, preserved EF | Right ventricular dilation or low EF |
 | Ectopy on testing | Benign APBs (88%) and exercise PVCs (>50%) | Sustained or ischemic arrhythmias |
 
+**Algorithm — separating normal cardiac aging from pathology on echo and stress testing (p. 1120–1124, 1127)**
+
+```flow
+Evaluate echocardiography, ECG, and exercise responses against age-expected norms (p. 1120–1124)
+Regional wall-motion abnormality, pseudonormal or restrictive filling, or thin hypermobile atrial septum present (p. 1120, 1123–1124)?
+yes: Treat as true pathology; evaluate for coronary disease, heart failure, or atrial septal aneurysm and PFO with agitated saline contrast (p. 1120, 1123–1124)
+no: Delayed relaxation, S4 past age 75, trivial-to-mild central regurgitation, benign APBs or isolated exercise PVCs, and flat (men) or mildly lower (women) exercise LVEF can reflect normal aging (p. 1120, 1122–1123, 1127)
+```
+
 ### Homeostenosis and clinical vulnerability
 
 Depleted reserve (**homeostenosis**) magnifies mortality after acute MI or hypertension. Baseline ventricular atrial natriuretic peptide (ANP) is already elevated and cannot upregulate under pressure overload. Ischemic preconditioning vanishes with age, though exercise or caloric restriction may restore lost mediators:
@@ -200,6 +209,14 @@ Stress testing for **coronary heart disease (CHD)** requires age-aware interpret
 | Peak ejection fraction | 78% | 71% |
 | Peak PCWP | 9 mm Hg | 8 mm Hg |
 | Resting to peak A-V O₂ extraction | 5.5 to 13.5 vol% | 6.7 to 13.4 vol% |
+
+```chart
+type: line
+title: Peak upright exercise cardiac index across healthy age groups (L/m²/min)
+Age <40 years (mean) | 9.3 | p. 1126
+Age 40–60 years (mean) | 8.2 | p. 1126
+Age >60 years (mean) | 5.8 | p. 1126
+```
 
 ![Figure 73-9: Exercise LV end-diastolic volume and stroke volume index fall steeply past age 60 (p. 1128)](hazzard8e_ch73_figure-73-9_p1128.webp)
 
@@ -248,6 +265,14 @@ Microvascular capillarity drops across skin, muscle, and brain, while angiogenes
 From age 20 to 80, **pulse-wave velocity (PWV) doubles** independently of blood pressure. Over the same span, augmentation index (AIx) quadruples. AIx equals augmentation pressure divided by central pulse pressure. In compliant young arteries, reflected waves return in diastole after aortic valve closure to support coronary perfusion.
 
 In stiff aged arteries, larger reflected waves arrive early in **late systole** before valve closure. This shift raises systolic BP, pulse pressure, LV afterload, and hypertrophy. It also lowers diastolic BP and coronary perfusion. Systolic BP climbs steeper after midlife and earlier in women, whereas diastolic BP plateaus or falls.
+
+**Pathway — large-artery stiffening to systolic hypertension and end-organ vulnerability (p. 1129–1131)**
+
+```flow
+Elastin fragmentation, cross-linked collagen, and medial calcification stiffen conduit arteries -> pulse-wave velocity doubles and augmentation index quadruples from age 20 to 80 (p. 1129–1131)
+Reflected waves arrive early in late systole before aortic valve closure -> systolic BP, pulse pressure, and LV afterload rise while diastolic BP and coronary perfusion fall (p. 1130–1131)
+Loss of proximal aortic buffering sends pulsatile stress to cerebral and renal microvessels -> predisposes to systolic hypertension, LV hypertrophy, HFpEF, stroke, renal disease, and frailty (p. 1131)
+```
 
 ### Systemic stiffness and clinical interventions
 

@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v564",
+      "date": "2026-12-09",
+      "changes": [
+        "Added 234 study diagrams (156 flowcharts/timelines and 78 comparison charts) across all 79 remaining chapters so every Study chapter (109/109) now renders interactive SVG diagrams.",
+        "Rendered the AGS Beers Criteria 2023 on Required articles as a 4-column table (74 merged drug rows, no redundant Avoid tags) alongside key exam exceptions and sources.",
+        "Added 41 newly cropped upright Hazzard 8e book tables (and placed 4 prior crops) across 11 high-yield chapters (Delirium 5/5, Dementia 7/7, Pressure injuries 2/2, Incontinence, BPSD, Parkinson, Heart failure 11/11, Rehabilitation 5/5, Frailty 4/4, Osteoarthritis 1/1, and Diabetes)."
+      ]
+    },
+    {
       "version": "v563",
       "date": "2026-12-09",
       "changes": [

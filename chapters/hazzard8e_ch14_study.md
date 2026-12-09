@@ -140,6 +140,15 @@ Three perioperative models target surgical older adults at complementary clinica
 | **Geriatric Surgery Verification (American College of Surgeons [ACS] GSV)** | Hospital-wide surgical episode standards | Aligns care with patient goals, vulnerability screening, drug optimization, ICU goal review, and transitions |
 | **Duke Perioperative Optimization of Senior Health (POSH)** | Interdisciplinary preoperative clinic for high-risk elective surgery | Median stay 4 vs. 6 days; 7-day readmissions 2.8% vs. 9.9%; 30-day 7.8% vs. 18.3%; complications 0.9 vs. 1.4; home self-care 62.3% vs. 51.1% |
 
+**Algorithm — selecting a hospital-based geriatric care model (p. 194, 197–200)**
+
+```flow
+Identify hospitalized older adults at risk for functional decline, delirium, or surgical complications (p. 194, 198, 200)
+Patient undergoing urgent hip fracture or high-risk elective surgery (p. 200)?
+yes: Use AGS CoCare: Ortho for hip fracture co-management, Duke POSH for elective preoperative optimization, and ACS GSV standards hospital-wide (p. 200)
+no: Use an ACE unit (or MACE, ACE Consult, or ACE Tracker across general wards) for medical deconditioning, HELP for delirium prevention at age 70 or older, NICHE for unit nursing, or inpatient STRIDE for walking within 24 hours (p. 194, 197–200)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=14#p194">Hazzard p. 194–195</a>, <a href="?chapter=14#p197">p. 197–200</a>; Fox et al. 2012; Hung et al. 2013; Inouye et al. 1999; Hshieh et al. 2018; Hastings et al. 2023; Grigoryan et al. 2014; McDonald et al. 2018.</p>
 
 ## Community-based models
@@ -220,6 +229,15 @@ Community and home care models all target high-risk older adults. Separate them 
 
 By contrast, Guided Care embeds one specialized nurse inside primary care practices. The nurse delivers eight chronic care services.
 
+**Algorithm — matching a community or home-based geriatric model (p. 200–203)**
+
+```flow
+Assess mobility, primary care continuity, and home-support needs in community-dwelling older adults (p. 200–203)
+Patient keeps established office primary care physician (p. 200–203)?
+yes: Choose GRACE (NP and social worker home CGA with 12 protocols), CAPABLE (OT, RN, and handyman for daily goals), UCLA ADC (dementia co-management), or STEADI for fall prevention (p. 200–203)
+no: Choose integrated day-center care (PACE) for nursing-home-eligible adults aged 55 or older, or HBPC and Independence at Home for frail homebound longitudinal care (p. 201–203)
+```
+
 ### Home-Based Primary Care and Independence at Home
 
 **Home-Based Primary Care (HBPC)** delivers longitudinal home visits for frail homebound adults. It improves quality of life without added cost. Eligible disabling conditions include:
@@ -299,6 +317,16 @@ Successful dissemination aligns spread with organizational mission. It engages e
 - Shared best practices to reduce disparities
 - Case-based learning
 - Web-based outcome tracking
+
+**Workflow — launching, sustaining, and disseminating a geriatric care model (p. 203–205)**
+
+```flow
+Define local care gap with a patient story and measure baseline performance -> obtain executive buy-in with business and communication plans (p. 203–204)
+Convert planning team to an advisory committee including a patient -> align yearly staff goals, track variable costs, and benchmark across sites (p. 204)
+Post-launch outcomes fall short of benchmark (p. 204)?
+yes: Audit measure reliability, stakeholder communication, staff training, and model fidelity before abandoning the model (p. 204)
+no: Disseminate to early adopters with explicit eligibility and outcomes using Project ECHO case-based learning and web tracking (p. 204–205)
+```
 
 <p class="section-sources">Sources: <a href="?chapter=14#p203">Hazzard p. 203–205</a>.</p>
 
