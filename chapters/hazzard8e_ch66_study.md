@@ -6,121 +6,363 @@ Late-life psychiatric disorders profoundly affect longevity, cognition, physical
 
 ## Global burden and psychosocial aging
 
-**Global psychiatric burden across the lifespan.** Globally, the share of total disability-adjusted life years (DALYs) attributable to Alzheimer disease (AD) and other dementias rises steeply in late life (exceeding **15%** of total DALYs at ages 90 years and older), whereas apparent declines in the proportional DALY share from other mental, substance use, and self-harm disorders may be confounded by underreporting and underdiagnosis and are worsened by stigma and reduced help-seeking.
+Global Alzheimer disease (AD) and other dementia disability-adjusted life years (DALYs) rise steeply in late life. They exceed **15%** of total DALYs at age 90 years and older. The proportional share from other mental, substance use, and self-harm disorders appears to decline. This apparent drop may reflect underreporting, underdiagnosis, and stigma.
 
-**Lifespan development and challenging ageism.** In Erikson's eighth developmental stage (ages **65 years and older**), the central task is **integrity versus despair**, with **wisdom** as its basic virtue. Adults of all ages—including the oldest old—benefit from psychotherapy whenever short-term memory is intact and motivation to change is present. **Depression and anxiety are not normal parts of aging**; on average, older adults can be emotionally healthy and may be emotionally healthier than younger adults. Ageism—including clinician sampling bias and internalized negative stereotypes—directly impairs care: for example, assuming older patients are sexually inactive causes missed counseling on sexually transmitted infection (STI) prevention (such as condom use), despite **no age limit to sexual responsiveness** and continued sexual activity among many older adults, including those with cognitive impairment.
+Erikson's eighth developmental stage covers ages 65 years and older. Its central task is **integrity versus despair**, with wisdom as its basic virtue. Older adults of all ages benefit from psychotherapy. They respond whenever short-term memory is intact and motivation to change is present.
 
-**Bereavement, grief, caregivers, loneliness, and pandemic resilience.** Later life brings major transitions including retirement, disability, and bereavement. In **normal grief**, self-worth is generally preserved and thoughts of death, when present, typically center on longing to reunite with the deceased; by contrast, **pervasive hopelessness, helplessness, guilt, worthlessness, diminished pleasure (anhedonia), and active suicidal ideation** point to a **major depressive episode (MDE)** requiring prompt suicide-risk screening and treatment *(Harrison 22e)*. Complicated (complex) grief affects **up to 7%** of geriatric patients overall (bereaved or not) and an estimated **9% to 25%** of bereaved older adults *(Hazzard Ch. 4)*; under current practice *(DSM-5-TR; APA 2026)*, **prolonged grief disorder (PGD)** is diagnosed when intense, disabling grief persists **at least 12 months** after a loss in adults (6 months in children and adolescents), distinct from yet often comorbid with major depressive disorder (MDD). Family caregivers (commonly spouses or adult children) experience substantial physical and mental morbidity and mortality and should be screened routinely for stressors, coping, and social support. Distinguish **subjective loneliness** (distress from an imbalance between desired and perceived social relationships) from objective living arrangements: living alone does not establish loneliness, nor does living with family exclude it. Loneliness rises in the late 80s compared with ages 60 to 80, is linked to substance misuse, poor nutrition, inactivity, functional decline, and mortality, predicts depression and anxiety, and across **nine longitudinal studies of nearly 41,000 older adults** predicted cognitive decline, mild cognitive impairment (MCI), and dementia (with increased amyloid-β and tau burden observed in cognitively normal lonely elders). During the coronavirus disease 2019 (COVID-19) pandemic, older adults suffered higher physical morbidity, mortality, and isolation, yet preliminary evidence showed greater mental health resilience with fewer negative mental health outcomes than younger age groups.
+Depression and anxiety are **not normal parts of aging**. Older adults are generally emotionally healthy and may surpass younger adults in emotional health. Clinician ageism and internalized stereotypes impair care, leading to missed sexually transmitted infection (STI) counseling. Sexual activity often continues in late life, and sexual responsiveness has no age limit.
 
-Hazzard 8e: <a href="?chapter=66#p1022">p1022</a>–<a href="?chapter=66#p1025">1025</a>; <a href="?chapter=4#p80">Ch 4 p80</a>
+In normal grief, self-worth stays intact and thoughts of death usually center on reuniting with the deceased. By contrast, specific red-flag symptoms indicate a **major depressive episode (MDE)** requiring prompt suicide-risk screening and treatment:
+- Pervasive hopelessness and helplessness
+- Guilt and worthlessness
+- Anhedonia
+- Active suicidal ideation
+
+| Grief syndrome | Key clinical distinction | Burden / Diagnostic threshold |
+| :--- | :--- | :--- |
+| Normal grief | Preserved self-worth; longing to reunite | Adaptive bereavement response |
+| Complicated (complex) grief | Persistent disabling grief | Up to **7%** of all older adults; **9%–25%** of bereaved older adults |
+| Prolonged grief disorder (PGD) | Intense grief distinct from yet often comorbid with major depressive disorder (MDD) | Persists **≥12 months** in adults (6 months in children and adolescents) |
+
+### Caregiving, loneliness, and pandemic resilience
+
+Family caregivers, commonly spouses or adult children, experience substantial physical and mental morbidity and mortality. They require routine screening for stressors and support. Subjective **loneliness** reflects an imbalance between desired and perceived social relationships rather than living alone.
+
+Loneliness rises in the late 80s compared with ages 60 to 80. Across nine longitudinal studies of nearly 41,000 older adults, loneliness predicted higher amyloid-β and tau burden. Loneliness also predicts these adverse outcomes:
+- Depression and anxiety
+- Substance misuse
+- Poor nutrition and functional decline
+- Increased mortality
+- Cognitive decline, mild cognitive impairment (MCI), and dementia
+
+During the coronavirus disease 2019 (COVID-19) pandemic, older adults faced greater physical morbidity, mortality, and isolation. Yet preliminary evidence showed **greater mental health resilience** and fewer negative mental health outcomes than younger age groups.
+
+<p class="section-sources">Sources: <a href="?chapter=66#p1022">Hazzard p. 1022–1025</a>; <a href="?chapter=4#p80">Ch 4 p. 80</a>; Harrison 22e (p. 3665); Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR).</p>
 
 ## Evaluation tools and recognizing delirium
 
-**Cognitive screening tiers and formal neuropsychological testing.** Choose cognitive tests according to clinical setting and purpose, interpreting scores alongside informant baseline history, education, language, hearing, mood, and acute illness:
-- **Very brief screens (high-prevalence settings, limited detail):** Mental Test Score (MTS) and 6-Item Cognitive Impairment Test (6 CIT; printed in the book as 6-Item Cognitive IT).
-- **Quick screens with higher selectivity for neurodegenerative disease:** Clock Drawing Test, General Practitioner Assessment of Cognition (GPCOG), Mini-Cog, and Memory Impairment Screen (MIS).
-- **Multi-domain tools (best for mild deficits and known memory complaints; longer except self-administered TYM):** Mini-Mental State Examination (MMSE), Montreal Cognitive Assessment (MoCA), St. Louis University Mental Status Examination (SLUMS), Addenbrooke's Cognitive Examination (ACE), and Test Your Memory (TYM).
-- **Gold standard for diagnosing dementia and characterizing deficits:** A specialist **neuropsychological battery** (**3 to 5 hours**), often paired with symptom-specific psychiatric screens—Geriatric Depression Scale (GDS), Geriatric Anxiety Inventory (GAI), Patient Health Questionnaire-9 (PHQ-9), Young Mania Rating Scale (YMRS), Generalized Anxiety Disorder-7 (GAD-7), Primary Care Posttraumatic Stress Disorder Screen (PC-PTSD), and Yale-Brown Obsessive Compulsive Scale (Y-BOCS).
+Select cognitive tests by clinical setting and purpose. A specialist **neuropsychological battery** (3 to 5 hours) is the gold standard for diagnosing dementia. It characterizes specific cognitive deficits, while test interpretation requires checking these factors:
+- Informant baseline history
+- Education and language
+- Hearing and mood
+- Acute illness
 
-**Neuroimaging and biomarkers.** Structural brain **computed tomography (CT)** or **magnetic resonance imaging (MRI)** helps exclude neurologic or general medical mimics and evaluates gray matter volume, cortical thickness, and vascular disease. **Fluorodeoxyglucose positron emission tomography (FDG-PET)** (measuring cerebral glucose metabolism) assists in distinguishing Alzheimer disease from frontotemporal dementia when diagnosis remains uncertain, alongside cerebrospinal fluid (CSF) amyloid and tau, volumetric MRI, and single-photon emission computed tomography (SPECT).
+| Assessment tier | Instruments | Clinical role |
+| :--- | :--- | :--- |
+| Very brief screens | Mental Test Score (MTS), 6-Item Cognitive Impairment Test (6-CIT) | High-prevalence settings; limited detail |
+| Quick selective screens | Clock Drawing Test, General Practitioner Assessment of Cognition (GPCOG), Mini-Cog, Memory Impairment Screen (MIS) | Higher selectivity for neurodegenerative disease |
+| Multi-domain tools | Mini-Mental State Examination (MMSE), Montreal Cognitive Assessment (MoCA), St. Louis University Mental Status Examination (SLUMS), Addenbrooke's Cognitive Examination (ACE), Test Your Memory (TYM) | Mild deficits and known memory complaints (longer, except self-administered TYM) |
+| Psychiatric symptom screens | Geriatric Depression Scale (GDS), Geriatric Anxiety Inventory (GAI), Patient Health Questionnaire-9 (PHQ-9), Young Mania Rating Scale (YMRS), Generalized Anxiety Disorder-7 (GAD-7), Primary Care Posttraumatic Stress Disorder Screen (PC-PTSD), Yale-Brown Obsessive Compulsive Scale (Y-BOCS) | Targeted mood, anxiety, trauma, and obsessive-compulsive screening |
 
-**Delirium and occult medical causes.** Always evaluate for **delirium** first in any acute or abrupt cognitive, behavioral, or psychiatric change. Its clinical hallmark is **fluctuating mental status—especially attention and alertness—with potential reversibility**; sustained-attention tasks (such as MoCA or SLUMS) aid detection, and baseline dementia must never be diagnosed during acute inattention. Cited studies suggest **undetected medical conditions may contribute to as many as 34%** of hospital admissions for behavioral symptoms in older adults, making physical and neurologic examination, laboratory testing, medication review, and substance or withdrawal assessment mandatory before labeling symptoms as primary psychiatric disease.
+Structural brain **computed tomography (CT)** or magnetic resonance imaging (MRI) helps exclude neurologic or medical mimics. These scans also assess gray matter volume, cortical thickness, and vascular disease. When diagnosis remains uncertain, fluorodeoxyglucose positron emission tomography (FDG-PET) helps distinguish Alzheimer disease from frontotemporal dementia. Additional tools include cerebrospinal fluid (CSF) amyloid and tau, volumetric MRI, and single-photon emission computed tomography (SPECT).
 
-Hazzard 8e: <a href="?chapter=66#p1025">p1025</a>–<a href="?chapter=66#p1027">1027</a>
+Always evaluate for **delirium** first in any acute or abrupt cognitive, behavioral, or psychiatric change. Its hallmark is fluctuating mental status, especially attention and alertness, with potential reversibility. Never diagnose baseline dementia during acute inattention.
+
+Sustained-attention tasks such as the MoCA or SLUMS aid detection. Undetected medical conditions contribute to **up to 34%** of behavioral hospital admissions in older adults. Before diagnosing primary psychiatric disease, always complete a core medical workup:
+- Physical and neurologic examination
+- Laboratory testing
+- Medication review
+- Substance or withdrawal assessment
+
+<p class="section-sources">Sources: <a href="?chapter=66#p1025">Hazzard p. 1025–1027</a>.</p>
 
 ## Psychosis in older patients and antipsychotic prescribing
 
-**Primary and neurocognitive psychotic syndromes.** Psychosis impairs reality testing and functioning through positive symptoms (delusions, hallucinations, disorganized speech or behavior) and negative symptoms (reduced social interaction, affect, speech, or activity). Begin with patient and reliable-informant history to define baseline function, time course, mood episodes, and medical or drug triggers:
-- **Schizophrenia:** Requires **at least two** characteristic symptoms (at least one of delusions, hallucinations, or disorganized speech) for 1 month with continuous signs for **at least 6 months** after ruling out delirium, mood disorders, and medical or substance causes *(Harrison 22e)*. Estimated prevalence is **0.6%** at ages 45 to 64 and **0.1% to 0.5%** in older adults. Only about **20%** have onset after age 40; **late-onset schizophrenia (LOS, onset ages 40 to 60 years)**—not a separate DSM-5 diagnosis—occurs overwhelmingly in women and features lower positive-symptom severity, better prognosis, and lower antipsychotic dose requirements.
-- **Delusional disorder:** Persistent delusions (for at least 1 month; *Harrison 22e*) without other primary schizophrenia symptoms, diagnosed by exclusion. Average onset is **40 to 49 years in men** and **60 to 69 years in women**, with DSM-5 lifetime prevalence **0.2%**. Based on a 2004 survey of 48 geriatric experts and observational data, antipsychotics are the primary recommended pharmacotherapy.
-- **Psychosis in neurocognitive disorders:** Chapter 66 estimates **41%** of patients with Alzheimer disease experience psychotic symptoms *(Chapter 60 cites 20% to 30% in AD and >50% in dementia with Lewy bodies [DLB] or Parkinson disease dementia)*. Delusions (caregiver misidentification, suspiciousness, theft) predominate over hallucinations in AD, whereas **visual hallucinations** are common in **Lewy body disease**, which carries marked sensitivity to severe antipsychotic reactions (parkinsonism, anticholinergic and hypotensive effects) reported **even with very low-potency agents such as quetiapine**.
+Psychosis impairs reality testing through positive and negative symptoms. Positive symptoms are delusions, hallucinations, and disorganized speech or behavior. Negative symptoms are reduced social interaction, affect, speech, or activity. Patient and informant history establishes baseline function, time course, mood episodes, and medical or drug triggers.
 
-**Age-related vulnerability, risks, and prescribing principles.** Aging lowers total body water and muscle mass while raising relative adipose tissue (larger volume of distribution and slower elimination), lowers hepatic protein synthesis (more free drug), increases blood-brain barrier permeability, and reduces dopamine synthesis, dopaminergic neurons, and D2 receptor density—amplifying **extrapyramidal symptoms (EPS)** and falls. Both typical and atypical antipsychotics carry a **boxed warning for increased mortality and cerebrovascular adverse events** in older adults with dementia-related psychosis. In a 2-year outpatient study of **332** adults >40 comparing aripiprazole, olanzapine, quetiapine, and risperidone, 1-year cumulative **metabolic syndrome** incidence was **36%**, nonserious adverse events occurred in **51%**, symptoms did not significantly improve, and **over half discontinued by 6 months** (**52%** side effects, **26%** lack of efficacy). While Hazzard states no drug from any class is approved for behavioral and psychological symptoms of dementia (BPSD) and cites no randomized-trial evidence, current practice notes that **brexpiprazole** was approved in 2023 for **agitation associated with dementia due to Alzheimer disease** (scheduled use only—not as needed and not for dementia psychosis without agitation) and **pimavanserin** is approved for **Parkinson disease psychosis**, with both retaining the antipsychotic mortality warning (prescribing information, 2026). Under the **2023 American Geriatrics Society (AGS) Beers Criteria** and **APA (2016) guideline**, nonpharmacological interventions remain first-line, and antipsychotics are avoided for dementia behavioral problems or delirium unless nonpharmacological measures fail and/or the patient threatens substantial harm to self or others. When prescribing an antipsychotic for any older-adult indication, **document informed consent** (or proxy consent), **start at 25% to 50% of the younger-adult dose and titrate slowly**, track symptoms with standardized scales (**Pittsburgh Agitation Scale [PAS]**, **Cohen-Mansfield Agitation Inventory [CMAI]**), and periodically attempt **incremental dose reductions** to reach the lowest effective dose or discontinue. Non-antipsychotic agents (mood stabilizers, antidepressants, sedative-hypnotics) used off-label for dementia psychosis or agitation also lack regulatory approval for those indications and carry significant harms.
+| Syndrome | Diagnostic features & onset | Key geriatric pattern |
+| :--- | :--- | :--- |
+| Schizophrenia | ≥2 characteristic symptoms (including delusions, hallucinations, or disorganized speech) for 1 month; continuous signs **≥6 months** after excluding delirium, mood, medical, and substance causes | Prevalence **0.6%** (ages 45–64) and **0.1%–0.5%** (older adults); ~20% onset >40 years; late-onset schizophrenia (LOS, ages 40–60; not a separate DSM-5 diagnosis) is predominantly female with milder positive symptoms, better prognosis, and lower dose needs |
+| Delusional disorder | Persistent delusions **≥1 month** without other primary schizophrenia symptoms (diagnosis of exclusion) | Lifetime prevalence **0.2%**; average onset 40–49 years in men and 60–69 years in women; antipsychotics are primary pharmacotherapy |
+| Neurocognitive psychosis | Occurs in **41%** of Alzheimer disease (AD) patients; visual hallucinations predominate in Lewy body disease | AD favors delusions (misidentification, suspiciousness, theft); Lewy body disease carries severe antipsychotic sensitivity even with very low-potency agents such as quetiapine |
 
-**Psychosocial interventions and outcomes.** Evidence-based programs for older adults with schizophrenia or schizoaffective disorder improve function and outcomes: **Cognitive Behavioral Social Skills Training (CBSST)** (**36 weekly sessions**), **Helping Older People Experience Success (HOPES)** (**1-year** social skills and preventive health program), and **Functional Adaptation and Skills Training (FAST)** (**24-week** course reducing emergency medical service utilization). Small studies of psychosocial interventions in dementia (one-to-one interaction, music or dance therapy, person-centered bathing, relaxation) show promise with high attention/placebo responses but limited large-trial evidence.
+### Pharmacokinetics, risks, and prescribing rules
 
-Hazzard 8e: <a href="?chapter=66#p1026">p1026</a>–<a href="?chapter=66#p1029">1029</a>; <a href="?chapter=60#p923">Ch 60 p923</a>
+Aging lowers total body water and muscle mass while raising adipose tissue. This shift expands volume of distribution and slows drug elimination. Aging also lowers hepatic protein synthesis, raising free drug levels, and increases blood-brain barrier permeability. Reduced dopamine synthesis and dopamine D2 receptor density heighten **extrapyramidal symptoms (EPS)** and falls.
+
+Typical and atypical antipsychotics carry a **boxed warning for increased mortality and cerebrovascular adverse events**. This warning applies to older adults with dementia-related psychosis.
+
+A 2-year outpatient study of 332 adults over age 40 compared aripiprazole, olanzapine, quetiapine, and risperidone. None showed significant symptom improvement. At 1 year, cumulative metabolic syndrome incidence reached 36% and nonserious adverse events reached 51%. Over half discontinued by 6 months, citing side effects (52%) or lack of efficacy (26%).
+
+> Current practice (not the book): In Israel, brexpiprazole is indicated as scheduled treatment for agitation due to Alzheimer dementia. It carries the same increased mortality risk in dementia-related psychosis.
+
+### Nonpharmacological care and dosing precautions
+
+The 2023 American Geriatrics Society (AGS) Beers Criteria and 2016 American Psychiatric Association (APA) guideline align. **Nonpharmacological interventions remain first-line** for behavioral and psychological symptoms of dementia (BPSD) and delirium. Avoid antipsychotics unless nonpharmacological measures fail or the patient threatens substantial harm to self or others.
+
+Before starting any antipsychotic in an older adult, **document informed or proxy consent**. Begin at 25% to 50% of the younger-adult dose and titrate slowly. Track symptoms with the Pittsburgh Agitation Scale (PAS) or Cohen-Mansfield Agitation Inventory (CMAI).
+
+Attempt periodic incremental dose reductions or discontinuation. Off-label mood stabilizers, antidepressants, and sedative-hypnotics for dementia psychosis or agitation also lack approval and carry substantial harms.
+
+### Psychosocial interventions
+
+Psychosocial interventions improve function in older adults with schizophrenia or schizoaffective disorder. Three evidence-based programs have demonstrated benefit:
+- **Cognitive Behavioral Social Skills Training (CBSST)**: 36 weekly sessions
+- Helping Older People Experience Success (HOPES): 1-year program
+- Functional Adaptation and Skills Training (FAST): 24-week course reducing emergency service use
+
+Small dementia trials evaluate several nonpharmacological approaches, though high placebo responses limit certainty. Promising options with limited large-trial evidence include:
+- One-to-one interaction
+- Music or dance therapy
+- Person-centered bathing
+- Relaxation techniques
+
+<p class="section-sources">Sources: <a href="?chapter=66#p1026">Hazzard p. 1026–1029</a>; Harrison 22e (p. 3672); AGS Beers Criteria (2023); APA Antipsychotic Guideline (2016); <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum02_6_600796726.pdf">Israeli Ministry of Health (MoH) brexpiprazole label</a>.</p>
 
 ## Mood disorders and late-life suicide
 
-**Risk factors and barriers to disclosure.** Older adults have the highest rate of completed suicide and typically use more lethal means. Most at-risk older adults visit primary care rather than psychiatry, yet self-reliance beliefs, stigma, fear of negative judgment or psychiatry referral, and doubts that primary care clinicians can treat depression impede disclosure. **Prior suicide attempt** is the strongest risk factor for future attempts (although most completed suicides have no prior unsuccessful attempt). Mood disorders confer the greatest psychiatric risk (compounded by active substance use), alongside cumulative physical illnesses, uncontrolled or chronic pain, male sex, social isolation, executive dysfunction in depressed elders, and the **week following psychiatric inpatient admission or discharge**. Protective factors reflecting positive future orientation include high perceived social support, close relationships, feeling useful, realistic optimism, spirituality or religiousness, marriage, children, and family responsibility.
+Older adults have the highest rate of completed suicide and typically use more lethal means. Most visit primary care rather than psychiatry, yet several barriers impede disclosure:
+- Self-reliance beliefs and stigma
+- Fear of psychiatric referral
+- Doubts that primary care clinicians treat depression
 
-**Direct interviewing and structured assessment tools.** Screen all patients with mood, substance use, or psychotic disorders. **Asking directly about suicidal ideation does NOT increase the likelihood of suicidal thoughts** *(Hazzard; Harrison 22e)*. Open empathetically with a normalizing preface, evaluate **present ideation** first, then probe **intent, specific plans, lethality** (such as firearms versus lower-lethality methods), **access to lethal means**, and **preparatory steps** (buying ammunition or rope, stockpiling drugs, updating wills, giving away belongings, reassigning dependent care). Structured instruments aid reliability:
-- **Scale for Suicide Ideation (SSI):** **19** clinician-rated items assessing the past **7 days** and worst lifetime point.
-- **Geriatric Suicide Ideation Scale (GSIS):** **31 items** across **4 factors** (Suicide Ideation, Death Ideation, Loss of Personal and Social Worth, Perceived Meaning in Life) *(book misprint: p. 1030 prints "66 items" [sic], the initial development pool in Heisel & Flett 2006 before reduction to the validated 31-item scale)*.
-- **SAFE-T (5 steps):** (1) modifiable risk factors, (2) protective factors, (3) current ideation, behaviors, plans, and intent, (4) overall risk level and interventions, and (5) documentation of risk, mitigation rationales, and follow-up.
+**Prior suicide attempt** is the strongest predictor of future attempts. However, most completed suicides occur without a prior unsuccessful attempt. Major psychiatric, medical, and demographic risk factors include:
+- Mood disorders, especially when compounded by substance use
+- Cumulative physical illness and chronic pain
+- Male sex and social isolation
+- Executive dysfunction
+- The week following psychiatric inpatient admission or discharge
 
-**Acute management, ongoing safety, and outcomes.** High acute risk mandates **emergent mental health evaluation** (using emergency psychiatric hospitalization procedures under local law when immediate services are unavailable). Initial care follows three steps: diagnose and treat the psychiatric disorder, assess intent and lethality for prevention, and create a tailored safety plan emphasizing **lethal-means removal** (enlisting family to remove firearms or other lethal means) and **limiting prescriptions to no more than a 1-week supply** (or less if combined drugs could be lethal in overdose). Prevention of Suicide in Primary Care Elderly: Collaborative Trial (PROSPECT) principles advise staying calm, attentive, and collaborative, using the word "suicide," exploring precipitating problems, reasons for and against suicide, and access to means, educating patient and family (depression, stopping alcohol/substances, safe home), meeting **at least weekly** while ideation persists, prescribing **no more than 1 week** until risk falls, and reassessing hopelessness, suicidal ideation, and substance use at every visit. While PROSPECT mentions managing escalation via "a formal contract," current practice replaces ineffective no-suicide contracts with the collaborative **Safety Planning Intervention (SPI)**—a prioritized written list of warning signs, coping skills, social/clinical contacts, and lethal-means restriction—which with follow-up was associated with **45% fewer suicidal behaviors** (odds ratio [OR] **0.56**) and doubled outpatient mental health engagement (OR **2.06**) *(Stanley & Brown, JAMA Psychiatry 2018)*. **Collaborative primary-care-based depression screening and management** has the strongest evidence for preventing late-life suicidal behavior.
+Protective factors reflect positive future orientation and interpersonal connection. Key protective features include:
+- Perceived social support and close relationships
+- Feeling useful, realistic optimism, and spirituality
+- Marriage, children, and family responsibility
 
-Hazzard 8e: <a href="?chapter=66#p1029">p1029</a>–<a href="?chapter=66#p1031">1031</a>, <a href="?chapter=66#book-table-66-1">Table 66-1</a>
+### Screening and risk assessment
+
+Screen all patients with mood, substance use, or psychotic disorders. **Asking directly about suicidal ideation does NOT increase suicidal thoughts**.
+
+Open empathetically with a normalizing preface and assess present ideation first. Then probe intent, plans, lethality, and access to lethal means. Also check for preparatory steps such as buying ammunition or rope, or stockpiling drugs. Ask about updating wills, giving away belongings, or reassigning dependent care.
+
+| Structured tool | Scope / Components | Key detail |
+| :--- | :--- | :--- |
+| Scale for Suicide Ideation (SSI) | **19** clinician-rated items | Assesses past **7 days** and worst lifetime point |
+| Geriatric Suicide Ideation Scale (GSIS) | **31 items** across **4 factors** | Suicide Ideation, Death Ideation, Loss of Worth, Perceived Meaning in Life |
+| SAFE-T | **5 steps** | Modifiable risks; protective factors; current ideation/plans/intent; overall risk/interventions; documentation |
+
+### Acute management and safety planning
+
+High acute risk mandates **emergent mental health evaluation**. Use emergency psychiatric hospitalization under local law when immediate services are unavailable. Initial management treats the underlying disorder, evaluates intent and lethality, and builds a tailored safety plan. Emphasize lethal-means removal with family help.
+
+Prevention of Suicide in Primary Care Elderly: Collaborative Trial (PROSPECT) advises staying calm and using the word "suicide." Educate patient and family on depression, substance cessation, and home safety. Meet **at least weekly** while ideation persists, and reassess hopelessness, ideation, and substance use at every visit. Limit prescriptions to at most a 1-week supply, or less if lethal in overdose.
+
+> Current practice (not the book): No-suicide contracts lack evidence of benefit. Replace them with the collaborative Safety Planning Intervention (SPI). It reduces suicidal behaviors by 45% (odds ratio 0.56) and doubles outpatient engagement.
+
+**Collaborative primary-care-based depression screening and management** carries the strongest evidence for preventing late-life suicidal behavior. Structured safety planning, lethal-means restriction, and frequent follow-up reinforce protection during acute crises.
+
+<p class="section-sources">Sources: <a href="?chapter=66#p1029">Hazzard p. 1029–1031</a>, <a href="?chapter=66#book-table-66-1">Table 66-1</a>; Harrison 22e (p. 3665); Stanley &amp; Brown, JAMA Psychiatry (2018).</p>
 
 ## Anxiety disorders
 
-**Epidemiology, mimics, and comorbidity.** Anxiety disorders are the most common late-life psychiatric disorders (twice as common as major neurocognitive disorders and five times as common as mood disorders in the chapter), with full-criteria prevalence estimated at **5% to 15%** (**2:1** female predominance) and even more prevalent subthreshold anxiety. **Generalized anxiety disorder (GAD)** accounts for about **50%** of late-life anxiety diagnoses (roughly half developing after age 65), **specific phobia** about **40%** (most commonly **fear of falling**, reported by ~**60%** with a fall history and ~**30%** without), and **posttraumatic stress disorder (PTSD)**, **obsessive-compulsive disorder (OCD)**, and **panic disorder (PD)** nearly all of the remaining **10%**. Older adults exhibit greater somatic preoccupation and blunted autonomic panic symptoms, and DSM-5 eliminated the requirement for insight that anxiety is excessive. Methodical evaluation first excludes **medical mimics** (delirium, chronic obstructive pulmonary disease [COPD], pulmonary embolism [PE], anemia, hypoglycemia, hyponatremia, hyperkalemia, angina, arrhythmias, seizures) and **substance or medication causes** (sympathomimetics, anticholinergics, corticosteroids, thyroid preparations, caffeine, stimulants, alcohol or benzodiazepine withdrawal), confirming timing relative to exposure. Anxiety and cognition interact bidirectionally (new late-life anxiety can be a dementia prodrome; Parkinson disease carries high anxiety and depression rates; PTSD is a dementia risk factor), and comorbidity with depression is high: ~**25%** of anxious elders have MDD, while nearly **50%** with MDD have an anxiety disorder.
+Anxiety disorders are the most common late-life psychiatric conditions. In Hazzard, they are twice as common as major neurocognitive disorders and five times as common as mood disorders. Full-criteria prevalence is **5% to 15%** with a 2:1 female predominance, and subthreshold anxiety is even more common.
 
-**Specific clinical syndromes.**
-- **GAD:** Excessive, hard-to-control worry on more days than not for **at least 6 months** with **≥3 of 6** symptoms (restlessness, fatigue, poor concentration, irritability, muscle tension, sleep disturbance; *Harrison 22e*), centered in elders on health, memory loss, death, finances, falls, and independence; GAD rarely remits spontaneously, and new-onset GAD warrants close screening for MDD.
-- **Panic disorder:** Rarely begins after age 65; new late-life panic attacks carry a high probability of underlying medical illness (Parkinson disease, COPD/asthma exacerbation, angina).
-- **Agoraphobia:** Distinct from PD in DSM-5; in late life often follows myocardial infarction, fall-related injury, or stroke.
-- **PTSD, OCD, social anxiety disorder (SAD), and illness anxiety disorder:** Late-life losses or chronic pain can trigger reemergence of quiescent PTSD ("delayed PTSD"); rare late-onset OCD is associated with **basal ganglia** lesions; SAD declines slightly with age; illness anxiety disorder affected ~**3%** of primary care visitors in one study.
+Generalized anxiety disorder (GAD) accounts for ~50% of cases, with half starting after age 65. Specific phobia accounts for ~40%, most often fear of falling (~60% with a fall history versus ~30% without). Posttraumatic stress disorder (PTSD), obsessive-compulsive disorder (OCD), and panic disorder (PD) comprise nearly all remaining 10%.
 
-**Psychotherapy, deprescribing, and pharmacotherapy.** Psychotherapy is largely side-effect-free and is the prominent mode for **agoraphobia, SAD, and illness anxiety disorder**. **Cognitive behavioral therapy (CBT)** is the most rigorously studied modality (consistently superior to no treatment), although older adults generally show lower response rates than younger adults and consistent superiority over supportive therapy has not been established. Treat **fear of falling** first with fall-risk assessment and precautions, vision optimization, weight-bearing exercise, and balance training such as **Tai chi**. Before prescribing an anxiolytic, **deprescribe aggravating medications** or polypharmacy provoking subclinical delirium or anxiety (for example, reducing **oxybutynin** in overactive bladder).
+Older adults show greater somatic preoccupation and blunted autonomic panic symptoms. There is **no Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5) insight requirement** that anxiety is excessive.
 
-**Selective serotonin reuptake inhibitors (SSRIs)** and **serotonin-norepinephrine reuptake inhibitors (SNRIs)** are the pharmacological cornerstone across late-life anxiety disorders, started at about **half the younger-adult starting dose** *(book misprint: p. 1034 prints maximal SSRI antianxiety effect at "6 to 12 months" [sic]; current practice based on acute late-life GAD trials such as Lenze et al., JAMA 2009 evaluates response over **12 weeks**, so review early response and tolerability within weeks)*. Respect geriatric ceilings in Israel: cap **citalopram at 20 mg once daily over age 65 in Israel** (and in hepatic impairment or CYP2C19 poor metabolizers) for dose-dependent corrected QT interval (QTc) prolongation and torsade de pointes (monitor potassium and magnesium; discontinue if persistent QTc >500 ms), and use **10 mg daily** as the recommended older-adult dose of **escitalopram**. Monitor serum sodium closely when starting or changing doses because **SSRIs, SNRIs, tricyclic antidepressants (TCAs), and mirtazapine** can cause or worsen syndrome of inappropriate antidiuretic hormone secretion (SIADH) and hyponatremia *(current practice, AGS Beers 2023 Table 4)*; SSRIs also raise gastrointestinal bleeding risk (especially with nonsteroidal anti-inflammatory drugs [NSAIDs]) and rarely cause parkinsonism or akathisia. In persistent anxiety with mild dementia unresponsive to initial psychotherapy, an SSRI (such as citalopram ≤20 mg/day) is first-line despite modest dementia trial evidence—whereas **donepezil** treats cognition in mild, moderate, and severe AD *(FDA Aricept label; Ch. 59 Table 59-7)* rather than primary anxiety and can worsen **insomnia**. **Buspirone** has some evidence in GAD, requiring **2 to 4 weeks** for maximal efficacy (not an acute rescue drug); limited late-life PTSD data support citalopram, mirtazapine, and prazosin (sleep symptoms only). **Gabapentin** and **pregabalin** offer off-label anxiolytic and analgesic benefit, but pregabalin carries abuse/dependence potential and combining opioids with gabapentinoids raises respiratory-depression and death risk *(current practice, Beers 2023 Table 5; FDA Lyrica label)*. **Avoid TCAs** (such as amitriptyline: cardiotoxicity/conduction delay, orthostatic hypotension, antimuscarinic confusion and sedation) and **avoid all benzodiazepines** (shorter-acting agents do not spare falls; infrequently >**6 weeks** in the book; narrow Beers exceptions include seizures, rapid eye movement sleep behavior disorder (RBD), alcohol/benzodiazepine withdrawal, severe GAD, and periprocedural anesthesia) because they impair cognition and driving, increase delirium, falls, and fractures, and cause physiological dependence *(Beers 2023 Table 2)*. [Israeli Cipramil label](https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum_19_392764221.pdf#page=4)
+### Medical mimics and comorbidity
 
-Hazzard 8e: <a href="?chapter=66#p1031">p1031</a>–<a href="?chapter=66#p1034">1034</a>; <a href="?chapter=59#p912">Ch 59 p912</a>, <a href="?chapter=60#p929">Ch 60 pp929–931</a> · Tested: [2020 Q48](?chapter=bank&q=mcq-a99db0fa2bd1efb781390683)
+First exclude medical mimics before diagnosing a primary anxiety disorder. Important medical causes of anxiety symptoms include:
+- Delirium, seizures, angina, and arrhythmias
+- Chronic obstructive pulmonary disease (COPD) and pulmonary embolism (PE)
+- Anemia, hypoglycemia, hyponatremia, and hyperkalemia
+
+Also rule out aggravating substances, medications, and withdrawal states. Common triggers include:
+- Sympathomimetics, anticholinergics, corticosteroids, and thyroid preparations
+- Caffeine, stimulants, and alcohol or benzodiazepine withdrawal
+
+Psychiatric comorbidity is strongly bidirectional in late life. About **25%** of anxious older adults have major depressive disorder (MDD), and nearly 50% with MDD have anxiety. New late-life anxiety can also represent a dementia prodrome.
+
+| Anxiety disorder | Key geriatric features |
+| :--- | :--- |
+| Generalized anxiety disorder (GAD) | Uncontrollable worry **≥6 months** with **≥3 of 6** symptoms (restlessness, fatigue, poor concentration, irritability, muscle tension, sleep disturbance); centers on health, memory, falls, death, finances, and independence; screen new-onset cases for MDD |
+| Panic disorder (PD) | Rarely begins after age 65; new late-life panic attacks strongly suggest medical illness (Parkinson disease, COPD/asthma flare, angina) |
+| Agoraphobia | Distinct from PD in DSM-5; often follows myocardial infarction, fall injury, or stroke |
+| PTSD, OCD, social anxiety disorder (SAD), illness anxiety | Losses or chronic pain can trigger quiescent PTSD ("delayed PTSD"); late-onset OCD links to **basal ganglia** lesions; SAD declines slightly with age; illness anxiety affected ~3% of primary care visitors in one study |
+
+### Nonpharmacological and first-line pharmacotherapy
+
+Psychotherapy is largely side-effect-free and is the prominent mode for agoraphobia, SAD, and illness anxiety disorder. **Cognitive behavioral therapy (CBT)** is the most studied modality. Older adults show lower response rates than younger adults, and consistent superiority over supportive therapy is unestablished.
+
+Treat fear of falling first with fall-risk assessment and vision optimization. Add weight-bearing exercise and balance training such as Tai chi. Before starting an anxiolytic, **deprescribe aggravating medications** provoking subclinical delirium or anxiety, such as oxybutynin.
+
+**Selective serotonin reuptake inhibitors (SSRIs)** and serotonin-norepinephrine reuptake inhibitors (SNRIs) are the pharmacological cornerstone for late-life anxiety. Start these agents at about half the younger-adult starting dose. Acute late-life GAD trials evaluate SSRI response over 12 weeks. Review early response and tolerability within weeks.
+
+> Current practice (not the book): In Israel, citalopram is capped at 20 mg daily after age 65. This prevents corrected QT interval (QTc) prolongation. Beers Criteria advise monitoring sodium when starting or changing serotonergic antidepressants.
+
+### Specific agents, safety monitoring, and drugs to avoid
+
+Apply the 20 mg citalopram ceiling in hepatic impairment or cytochrome P450 2C19 (CYP2C19) poor metabolizers. Monitor potassium and magnesium to prevent torsade de pointes, and stop if persistent QTc exceeds 500 ms. The recommended older-adult dose of **escitalopram** is 10 mg daily.
+
+SSRIs, SNRIs, tricyclic antidepressants (TCAs), and mirtazapine can cause syndrome of inappropriate antidiuretic hormone secretion (SIADH) and hyponatremia. SSRIs also increase gastrointestinal bleeding, especially with nonsteroidal anti-inflammatory drugs (NSAIDs). Rarely, SSRIs cause parkinsonism or akathisia.
+
+For persistent anxiety in mild dementia unresponsive to psychotherapy, an SSRI such as citalopram (≤20 mg/day) is first-line. Evidence from dementia trials remains modest. By contrast, **donepezil** treats cognition across mild, moderate, and severe AD rather than primary anxiety. Donepezil can also worsen insomnia.
+
+**Buspirone** requires 2 to 4 weeks for maximal GAD efficacy and is not an acute rescue drug. Limited late-life PTSD data support citalopram, mirtazapine, and prazosin for sleep symptoms only. Gabapentin and pregabalin offer off-label anxiolytic and analgesic benefit, though pregabalin carries abuse potential. Combining opioids with gabapentinoids raises respiratory-depression and death risk.
+
+### Medications to avoid
+
+Avoid **TCAs and all benzodiazepines** in older adults. Both impair cognition and driving, cause physiological dependence, and increase delirium, falls, and fractures. Short-acting benzodiazepines do not spare falls. TCAs add cardiotoxicity, orthostatic hypotension, and antimuscarinic confusion.
+
+Hazzard notes that benzodiazepine use infrequently exceeds 6 weeks. Beers Criteria restrict benzodiazepine exceptions to specific indications:
+- Seizures and periprocedural anesthesia
+- Rapid eye movement (REM) sleep behavior disorder (RBD)
+- Alcohol or benzodiazepine withdrawal
+- Severe GAD
+
+<p class="section-sources">Sources: <a href="?chapter=66#p1031">Hazzard p. 1031–1034</a>; <a href="?chapter=59#p912">Ch 59 p. 912</a> (Table 59-7); <a href="?chapter=60#p929">Ch 60 pp. 929–931</a>; Harrison 22e (p. 3661); Lenze et al., JAMA (2009); AGS Beers Criteria (2023, Tables 2, 4, 5); <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum02_5_504913526.pdf#page=4">Israeli MoH citalopram label</a>; <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum_19_392764221.pdf#page=4">Israeli Cipramil label</a>.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a99db0fa2bd1efb781390683">Asked 1x · 2020</a></p>
 
 ## Sleep disorders
 
-**Insomnia: criteria, evaluation, and management.** DSM-5 **insomnia** requires dissatisfaction with sleep quantity or quality (initiating, maintaining, or early awakening) causing distress or impairment **≥3 nights per week for ≥3 months**. In a survey of 9,000 adults >65 years, **>80%** reported a sleep problem and **>50%** nearly all the time. Normal aging causes fragmentation, more light stages 1 and 2, less slow-wave and rapid eye movement (REM) sleep, lower nocturnal melatonin, and circadian phase advance—yet **most sleep disturbances are NOT normal aging**. Evaluate pain, nocturia, gastroesophageal reflux disease (GERD), cardiopulmonary, neurodegenerative, and psychiatric conditions, medications, caffeine, alcohol, and substances, diagnosing **primary insomnia by exclusion**. **Cognitive behavioral therapy for insomnia (CBT-I)** *(book prints `CBI-I` [sic])* is **first-line therapy**—as effective as hypnotics short-term with **better long-term outcomes** *(current practice, AGS 2025 Alternatives: sleep hygiene alone is ineffective)*. Although Hazzard notes short-term Z-drug data and long-term labeling for eszopiclone and zolpidem MR, current practice *(AGS Beers 2023 Table 2)* advises **avoiding Z-drugs (zolpidem, eszopiclone, zaleplon)** in older adults due to delirium, falls, fractures, and minimal sleep gain; safer pharmacologic alternatives when needed include **low-dose doxepin (≤6 mg)**, **dual orexin receptor antagonists (DORAs)**, or **ramelteon** *(AGS 2025 Alternatives)*. Although CYP3A4 is a minor pathway for **ramelteon**, its major enzyme is **CYP1A2**—making **fluvoxamine contraindicated**—with high hepatic first-pass metabolism and increased exposure with **donepezil** *(current practice, FDA Rozerem label, 2026)*. Antihistamines, other antidepressants, antipsychotics, and anticonvulsants lack systematic evidence for primary insomnia.
+Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5) insomnia requires dissatisfaction with sleep quantity or quality. Symptoms must cause distress or impairment **≥3 nights per week for ≥3 months**. In a survey of 9,000 adults over age 65, >80% reported a sleep problem. More than 50% reported a problem nearly all the time.
 
-**Sleep-disordered breathing (SDB) and circadian phase advance.** Standard diagnostic criteria for **obstructive sleep apnea (OSA)** require an **apnea-hypopnea index (AHI) ≥5 events/h with symptoms** or **≥15 events/h without symptoms** *(Harrison 22e; book prints ">5 to 10" for SDB)*. SDB prevalence above age 60 is **32%** (60–69), **33%** (70–79), and **36%** (80–99); older adults **may not be obese** and may present atypically with nocturia, enuresis, nocturnal confusion, cognitive deficits, or falls. Confirm with **polysomnography (PSG)**; **continuous positive airway pressure (CPAP)** is gold standard alongside weight loss when appropriate and avoiding respiratory depressants. **Advanced sleep phase disorder** presents with early-evening sleepiness and early waking; evaluate with a **sleep diary** (actigraphy optional) and treat with **evening bright light exposure between 7:00 PM and 9:00 PM (19:00–21:00)** (light box in shorter daylight seasons) plus **morning sunglasses outdoors**.
+**Most sleep disturbances are NOT normal aging**, even though sleep architecture shifts with age. Normal aging causes sleep fragmentation, lower nocturnal melatonin, and circadian phase advance. It also increases light stages 1 and 2 while reducing slow-wave and rapid eye movement (REM) sleep.
 
-**PLMS, restless legs syndrome (RLS), and REM sleep behavior disorder (RBD).** **Periodic limb movements in sleep (PLMS)** (affecting **up to 45%** of adults >65 years) are repetitive leg movements occurring **during sleep** that trigger brief arousals and require **overnight PSG** for diagnosis (periodic limb movement disorder [PLMD] ≥15/h, *Hazzard Ch. 44; Harrison 22e* — correcting Hazzard p. 1035, which prints *"usually by preventing the patient from falling asleep"* [sic]). For **isolated PLMD**, current practice *(AASM 2025 guideline)* identifies insufficient contemporary evidence to recommend routine pharmacotherapy and advises only against triazolam and valproic acid—do not extrapolate RLS sedating-medication recommendations to isolated PLMD. **RLS** (**8.7% to 19%** of older adults, rising with age) causes an evening, rest-aggravated urge to move relieved by movement (or leg rubbing/motor restlessness in dementia), is diagnosed by **clinical history** (excluding neuropathy, akathisia, vascular insufficiency), and can be secondary to **anemia/iron deficiency (ferritin ≤75 ng/mL or transferrin saturation <20%)** or **end-stage renal disease (ESRD)**. While Hazzard names dopamine agonists (ropinirole, pramipexole) as preferred, current practice *(AASM 2025 guideline, specific to adults with **RLS**)* recommends **against standard use of pramipexole and ropinirole** due to **augmentation** (~25%) and strongly recommends **alpha-2-delta ligands** (gabapentin, gabapentin enacarbil, pregabalin) plus iron assessment and repletion. **RBD** involves intermittent loss of REM skeletal muscle atonia causing dream enactment (punching, kicking, yelling), mainly in older men, strongly linked to **α-synucleinopathies** (**Parkinson disease, Lewy body disease, multiple-system atrophy**; >50% within 12 years and >90% by 25 years, *Harrison 22e*). Screen with the **10-item RBD questionnaire** and **confirm with overnight PSG including simultaneous video recording**. Management prioritizes **bedroom injury precautions** (remove bedside weapons/sharp objects, pad furniture, bedside mat, separate beds); alongside Hazzard's discussion of **clonazepam** (sedation, falls, cognitive risks), current practice *(AASM 2023 RBD guideline; Harrison 22e)* supports **immediate-release melatonin** (often favored in older adults with dementia or fall risk) and stopping offending agents (such as antidepressants) when feasible.
+Primary insomnia is a diagnosis of exclusion. Always evaluate secondary causes before diagnosing primary insomnia:
+- Pain, nocturia, and gastroesophageal reflux disease (GERD)
+- Cardiopulmonary, neurodegenerative, and psychiatric disorders
+- Medications, caffeine, and other substances
 
-Hazzard 8e: <a href="?chapter=66#p1034">p1034</a>–<a href="?chapter=66#p1036">1036</a>; <a href="?chapter=44#p651">Ch 44 p651</a>
+**Cognitive behavioral therapy for insomnia (CBT-I)** is first-line therapy for chronic insomnia. It matches hypnotics short-term with better long-term outcomes, whereas sleep hygiene alone is ineffective. Antihistamines, other antidepressants, antipsychotics, and anticonvulsants lack systematic evidence for primary insomnia.
+
+> Current practice (not the book): Avoid Z-drugs (zolpidem, eszopiclone, zaleplon) due to delirium, falls, and fractures. Use CBT-I first-line, or low-dose doxepin (≤6 mg), dual orexin receptor antagonists (DORAs), or ramelteon.
+
+### Sleep-disordered breathing and primary sleep disorders
+
+**Sleep-disordered breathing (SDB)** is common after age 60. Prevalence rises from 32% (ages 60–69) and 33% (ages 70–79) to 36% (ages 80–99). Older adults may not be obese and often present with atypical symptoms:
+- Nocturia and enuresis
+- Nocturnal confusion and cognitive deficits
+- Falls
+
+| Primary sleep disorder | Diagnostic criteria & evaluation | First-line & key management |
+| :--- | :--- | :--- |
+| Obstructive sleep apnea (OSA) | Apnea-hypopnea index (AHI) **≥5/h with symptoms** or **≥15/h without symptoms**; confirm by polysomnography (PSG) | Continuous positive airway pressure (CPAP), weight loss if appropriate, avoid respiratory depressants |
+| Advanced sleep phase disorder | Early-evening sleepiness and early waking; evaluate with **sleep diary** (actigraphy optional) | Evening bright light **7:00–9:00 PM** plus morning outdoor sunglasses |
+| Periodic limb movements in sleep (PLMS) / Periodic limb movement disorder (PLMD) | Affects ≤45% >65 years; occurs **during sleep** causing brief arousals; overnight PSG (PLMD **≥15/h**) | Insufficient drug evidence for isolated PLMD; avoid triazolam and valproic acid |
+| Restless legs syndrome (RLS) | **8.7%–19%** (>65 years); evening rest-aggravated urge relieved by movement; clinical diagnosis (exclude neuropathy, akathisia, vascular disease); check **ferritin ≤75 ng/mL** or transferrin saturation **<20%**, and end-stage renal disease (ESRD) | Alpha-2-delta ligands (gabapentin, gabapentin enacarbil, pregabalin) plus iron repletion; avoid routine dopamine agonists (~25% augmentation) |
+| REM sleep behavior disorder (RBD) | Intermittent loss of REM atonia with dream enactment; strongly linked to α-synucleinopathies (Parkinson disease, Lewy body disease, multiple-system atrophy; >50% by 12 years, >90% by 25 years); screen with 10-item questionnaire, confirm by **video PSG** | Bedroom injury precautions (remove sharp objects, pad furniture, bedside mat, separate beds); immediate-release melatonin or clonazepam; stop offending antidepressants if feasible |
+
+> Current practice (not the book): Treat restless legs syndrome with alpha-2-delta ligands and iron rather than dopamine agonists. Avoid triazolam and valproic acid in isolated periodic limb movement disorder. Consider melatonin for REM sleep behavior disorder.
+
+<p class="section-sources">Sources: <a href="?chapter=66#p1034">Hazzard p. 1034–1036</a>; <a href="?chapter=44#p651">Ch 44 p. 651</a>; Harrison 22e (pp. 217–218, 2277); AGS Beers Criteria (2023, Table 2); AGS Alternatives (2025); American Academy of Sleep Medicine (AASM) RLS/PLMD Guideline (2025) &amp; RBD Guideline (2023).</p>
 
 ## Substance use disorders
 
-**Alcohol misuse: harm profile, screening, and withdrawal.** Alcohol is the most commonly misused substance across the lifespan, yet substance use disorders in older adults are frequently missed due to ageism. Older adults achieve higher blood alcohol concentrations per drink because of physiologic aging, comorbidities, and drug interactions, and alcohol is the **second most common psychiatric risk category for suicide**. Because safe alcohol intake declines substantially with age, current guidance advises **consuming less alcohol overall and avoiding alcohol completely** when taking interacting medications or with relevant medical conditions or alcohol use disorder (AUD) recovery—superseding the historical threshold of ≤3 drinks/day and ≤7 drinks/week cited in Chapter 66 *(Hazzard Ch. 23; general clinical guidance)*. Screen routinely with validated 10-item geriatric tools—**Short Michigan Alcohol Screening Test–Geriatric Version (SMAST-G)** or **Alcohol Use Disorders Identification Test (AUDIT)** (CAGE has variable accuracy)—supported by collateral history, physical findings (hepatomegaly, bilateral hand tremor, palmar erythema, rosacea), and labs: elevated mean corpuscular volume (MCV), γ-glutamyl transpeptidase (GGT), and aspartate aminotransferase (AST), and chronically elevated **carbohydrate-deficient transferrin (CDT)** *(book misprints "transferase" [sic]; Harrison 22e)*, elevated uric acid, and decreased albumin. For AUD relapse prevention, **naltrexone** (opioid antagonist) is best studied in older adults, **acamprosate** has limited elder data, and **disulfiram** is seldom used due to blood pressure/rhythm risks and inhibition of **warfarin, phenytoin, isoniazid, and diazepam** metabolism. **Alcohol withdrawal** carries high risk of seizures, delirium tremens, and irreversible brain injury: provide immediate supportive care (electrolytes, vitamins including thiamine, fall prevention, volume replacement when depleted) and use intermediate-acting glucuronidated benzodiazepines—**lorazepam, oxazepam, or temazepam** (**NOT chlordiazepoxide**; **70%–75%** urinary glucuronide excretion, usable even in severe hepatic dysfunction)—while monitoring closely for oversedation, falls, and respiratory depression.
+Alcohol is the most commonly misused substance across the lifespan. It is the **second most common psychiatric risk category for suicide**, yet ageism often hides late-life misuse. Older adults reach higher blood alcohol concentrations per drink from physiologic aging, comorbidities, and drug interactions.
 
-**Benzodiazepines, opioids, cannabis, and tobacco.** Benzodiazepines are often overprescribed for insomnia or anxiety without an end point, producing tolerance, cognitive impairment, delirium, falls, and dependence; **combining benzodiazepines with opioids** markedly increases overdose and respiratory-depression risk *(current practice, AGS Beers 2023 Table 5; FDA 2020 boxed warning)*, and withdrawal mirrors alcohol withdrawal, requiring identical acute management and supervised gradual tapering *(current practice, ASAM 2025 tapering guideline)*. Older adults are frequently prescribed long-term opioids despite no evidence of superior long-term outcomes; prevent misuse via tailored multimodal pain care (**acetaminophen** first-line; consider SNRIs, gabapentin, pregabalin while avoiding opioid+gabapentinoid co-prescribing; avoid NSAID gastropathy and TCAs), noting methadone, naltrexone, and buprenorphine are understudied specifically in older adults. **Cannabis** use is rising among aging cohorts, negatively impacts cognition, and lacks adequate evidence as treatment for dementia, depression, or anxiety—screen and counsel routinely. **Tobacco** cessation remains beneficial at every age (dispel myths that smoking aids pain, mood, or cognition) via behavioral support and nicotine replacement therapy (bupropion may worsen anxiety; elder-specific pharmacotherapy efficacy data remain limited). Updating Hazzard's warning about varenicline mood and suicide risks, the **EAGLES** randomized trial (*n* = 8,144; *Lancet* 2016) showed **no significant increase in neuropsychiatric adverse events** with varenicline or bupropion vs nicotine patch or placebo and superior abstinence with varenicline (OR **3.61** vs placebo), leading regulators to **remove varenicline's neuropsychiatric boxed warning** while retaining a monitoring precaution *(current practice, FDA label 2026)*.
+Safe alcohol thresholds decline substantially with age, superseding the historical limit of ≤3 drinks/day and ≤7 drinks/week. Current guidance advises **consuming less alcohol overall**. Abstinence is advised with interacting medications, relevant medical conditions, or alcohol use disorder (AUD) recovery.
 
-Hazzard 8e: <a href="?chapter=66#p1036">p1036</a>–<a href="?chapter=66#p1038">1038</a>; <a href="?chapter=23#p317">Ch 23 p317</a>
+> Current practice (not the book): Israel’s Ministry of Health advises older adults to avoid alcohol for fall prevention.
+
+Screen routinely with the validated 10-item **Short Michigan Alcohol Screening Test-Geriatric Version (SMAST-G)**. The Alcohol Use Disorders Identification Test (AUDIT) is another option, whereas CAGE accuracy varies. Pair screening with collateral history and physical findings such as hepatomegaly, bilateral hand tremor, palmar erythema, and rosacea.
+
+Routine laboratory clues support screening when alcohol misuse is suspected. Typical laboratory abnormalities include:
+- Elevated mean corpuscular volume (MCV) and γ-glutamyl transpeptidase (GGT)
+- Elevated aspartate aminotransferase (AST) and uric acid
+- Chronically elevated carbohydrate-deficient transferrin (CDT)
+- Decreased albumin
+
+| Alcohol management domain | Preferred / Studied options | Key clinical precautions |
+| :--- | :--- | :--- |
+| Relapse prevention | **Naltrexone** (opioid antagonist; best studied in older adults); acamprosate (limited elder data) | Disulfiram is seldom used due to blood pressure/rhythm risks and inhibition of warfarin, phenytoin, isoniazid, and diazepam metabolism |
+| Acute alcohol withdrawal | Supportive care (electrolytes, thiamine, hydration, fall prevention) plus **lorazepam, oxazepam, or temazepam** | Avoid chlordiazepoxide; intermediate-acting glucuronidated benzodiazepines have 70%–75% urinary excretion (safe in severe hepatic dysfunction); monitor for oversedation, falls, and respiratory depression |
+
+### Benzodiazepines, opioids, cannabis, and tobacco
+
+Benzodiazepines are often overprescribed without an end point. Long-term use causes tolerance, cognitive impairment, delirium, falls, and dependence. Combining benzodiazepines with opioids markedly increases **overdose and respiratory-depression risk**. Benzodiazepine withdrawal mirrors alcohol withdrawal and requires identical acute management plus supervised gradual tapering.
+
+Long-term opioids are frequently prescribed despite no evidence of superior long-term outcomes. Prevent misuse with **multimodal pain care**, starting with acetaminophen first-line. Other options include SNRIs, gabapentin, or pregabalin without opioid co-prescribing, while avoiding NSAID gastropathy and TCAs. Methadone, naltrexone, and buprenorphine remain understudied in older adults.
+
+**Cannabis** use is rising in older cohorts and impairs cognition. It lacks adequate evidence for treating dementia, depression, or anxiety. Encourage tobacco cessation at every age with behavioral support and nicotine replacement therapy. Bupropion may worsen anxiety, and elder-specific pharmacotherapy data remain limited.
+
+> Current practice (not the book): EAGLES studied varenicline and bupropion versus nicotine patch or placebo. Neither significantly raised moderate-to-severe neuropsychiatric adverse events. Varenicline achieved the highest abstinence rate (odds ratio 3.61 versus placebo).
+
+<p class="section-sources">Sources: <a href="?chapter=66#p1036">Hazzard p. 1036–1038</a>; <a href="?chapter=23#p317">Ch 23 p. 317</a>; Harrison 22e (pp. 3678–3679); AGS Beers Criteria (2023, Table 5); <a href="https://me.health.gov.il/older-adult/specialist-advice/fall-prevention/how-to-prevent-falls/tips/">Israeli MoH Fall Prevention Tips</a>; Anthenelli et al., Lancet 2016 (<a href="https://pubmed.ncbi.nlm.nih.gov/27116918/">EAGLES</a>).</p>
 
 ## Personality disorders
 
-**Aging trait shifts, clusters, and prevalence.** Global personality structure remains largely stable with age, though **neuroticism, extraversion, and openness** tend to decrease while **altruism and conscientiousness** increase (and neurologic/degenerative disease or brain injury can shift personality). DSM-5 groups personality disorders into **Cluster A** (paranoid, schizoid, schizotypal — odd/eccentric), **Cluster B** (antisocial, borderline, histrionic, narcissistic — impulsive/unstable), and **Cluster C** (avoidant, dependent, obsessive-compulsive — anxious/fearful). Prevalence of at least one personality disorder is **11% to 15%** in older adults (vs ~**12%** general adults), rising to **up to one-third** in geriatric MDD and dysthymia (mostly Cluster C), **5% to 33%** in psychiatric outpatients, and **7% to 80%** in geriatric psychiatric inpatients; **Clusters A and C** are more common than Cluster B in older adults.
+Global personality structure remains largely stable with age. Neuroticism, extraversion, and openness tend to decrease while **altruism and conscientiousness** increase. Neurologic or neurodegenerative disease and brain injury can also alter personality.
 
-**Diagnosis, borderline personality disorder, and management.** Confirm an enduring lifelong pattern (onset in adolescence/early adulthood) via multisource longitudinal history before diagnosing a personality disorder, and first identify and treat comorbid psychiatric and medical illnesses *(DSM-5-TR replaced "somatization disorder" with **somatic symptom disorder**)*. **Borderline personality disorder (BPD)** carries high comorbidity (chronic pain, fibromyalgia, migraines), worse comorbid psychiatric outcomes, **up to 80% suicidal behavior**, and **60% to 70% suicide attempts**, and criterion remission does not guarantee functional recovery. Evidence-based psychotherapies in older adults include **dialectical behavior therapy (DBT)** and **schema therapy** (other options: CBT, **interpersonal therapy [IPT]** *[book prints `ITP` sic]*, and **problem-solving therapy [PST]**; mainstays for BPD are DBT, transference-focused psychotherapy, and **mentalization-based therapy [MBT]**; efficacy is limited in significant neurocognitive impairment). Maintain consistent structure, clear boundaries, scheduled check-ins, unified team communication to prevent **splitting**, and collaborative **treatment agreements** (distinct from acute suicide-safety evaluation); avoid polypharmacy, using symptom-targeted second-generation antipsychotics (SGAs), mood stabilizers, or serotonergics, and naltrexone or clonidine for self-mutilation and impulsivity.
+At least one personality disorder affects **11% to 15%** of older adults, compared with ~12% of general adults. Prevalence rises to up to one-third in geriatric MDD and dysthymia, mostly Cluster C. Rates reach 5% to 33% in outpatients and 7% to 80% in geriatric psychiatric inpatients. Clusters A and C are more common than Cluster B in older adults.
 
-Hazzard 8e: <a href="?chapter=66#p1039">p1039</a>–<a href="?chapter=66#p1040">1040</a>
+| DSM-5 Cluster | Core traits | Disorders included |
+| :--- | :--- | :--- |
+| Cluster A | Odd / eccentric | Paranoid, schizoid, schizotypal |
+| Cluster B | Impulsive / unstable | Antisocial, borderline, histrionic, narcissistic |
+| Cluster C | Anxious / fearful | Avoidant, dependent, obsessive-compulsive |
+
+### Assessment and management
+
+Confirm an enduring lifelong pattern starting in adolescence or early adulthood using multisource longitudinal history. First treat comorbid psychiatric and medical illnesses, noting DSM-5-TR replaced "somatization disorder" with somatic symptom disorder.
+
+**Borderline personality disorder (BPD)** carries high medical comorbidity, including chronic pain, fibromyalgia, and migraines. BPD shows up to 80% suicidal behavior and 60% to 70% suicide attempts. Criterion remission does not guarantee functional recovery.
+
+Evidence-based psychotherapies in older adults include **dialectical behavior therapy (DBT)** and schema therapy. CBT, interpersonal therapy (IPT), and problem-solving therapy (PST) are also used. BPD mainstays are DBT, transference-focused psychotherapy, and mentalization-based therapy (MBT). However, efficacy is limited in significant neurocognitive impairment.
+
+Maintain consistent structure, clear boundaries, scheduled check-ins, and unified team communication to prevent **splitting**. Use collaborative treatment agreements distinct from acute suicide-safety evaluation. Avoid polypharmacy in personality disorders. Consider symptom-targeted second-generation antipsychotics (SGAs), mood stabilizers, or serotonergics, plus naltrexone or clonidine for self-mutilation and impulsivity.
+
+<p class="section-sources">Sources: <a href="?chapter=66#p1039">Hazzard p. 1039–1040</a>; DSM-5-TR.</p>
 
 ## Successful aging
 
-**Broadened model, neuroplasticity, wisdom, and recovery.** Rowe and Kahn's original model (**absence of disease and disability, high cognitive and physical functioning, active engagement with life**) has been broadened because many older adults with chronic medical or psychiatric illness subjectively rate themselves as aging successfully—reflecting the **paradox of aging**, wherein self-rated successful aging and psychosocial well-being improve even as physical health declines. Positive psychological traits (**resilience, optimism, social engagement**) predict self-rated successful aging more strongly than physical health, with survival associations rivaling or exceeding smoking, hypertension, obesity, and sedentary lifestyle. Optimal physical, cognitive, and social activity promotes **neuroplasticity** (new synapses, dendrites, blood vessels, and hippocampal dentate gyrus neurons in older animals and probably in humans). **Wisdom** integrates prosocial attitudes (compassion, empathy), social decision-making, insight, decisiveness, acknowledgment of uncertainty, emotional regulation, openness, spirituality, and humor. Middle-aged and older adults with **schizophrenia** often show better medication adherence and self-rated mental health and lower substance use and relapse (not primarily survivor bias), with sustained remission predicted by psychosocial support, early treatment, better premorbid functioning, and having been married. Promote exercise, smoking and substance cessation, nutritious antioxidant-rich foods, lifelong learning, stress optimization, and treatment of distressing psychiatric symptoms at any age (avoiding unmonitored calorie restriction in frail or undernourished elders): **it is never too early nor too late** to promote successful cognitive and emotional aging.
+Rowe and Kahn's original model required absence of disease and disability. It also required high cognitive and physical functioning plus active engagement with life. This model broadened because many adults with chronic medical or psychiatric illness report successful aging. This reflects the **paradox of aging**, where psychosocial well-being improves even as physical health declines.
 
-Hazzard 8e: <a href="?chapter=66#p1040">p1040</a>–<a href="?chapter=66#p1041">1041</a>
+Positive traits such as **resilience, optimism, and social engagement** predict self-rated successful aging more strongly than physical health. Their survival associations rival or exceed smoking, hypertension, obesity, and inactivity. Optimal physical, cognitive, and social activity promotes neuroplasticity in older animals and probably in humans. It generates new synapses, dendrites, blood vessels, and hippocampal dentate gyrus neurons.
+
+### Wisdom, late-life schizophrenia, and promotion
+
+**Wisdom** integrates multiple cognitive, emotional, and social capacities. Core components of wisdom include:
+- Prosocial attitudes (compassion and empathy) and social decision-making
+- Insight, decisiveness, and acknowledgment of uncertainty
+- Emotional regulation, openness, spirituality, and humor
+
+Middle-aged and older adults with schizophrenia often show better medication adherence and self-rated mental health. They also have lower substance use and relapse, which is not primarily survivor bias. Sustained remission is predicted by psychosocial support, early treatment, better premorbid functioning, and having been married.
+
+Healthy habits promote successful cognitive and emotional aging at any age. Key actionable recommendations include:
+- Exercise, lifelong learning, and stress optimization
+- Smoking and substance cessation, plus nutritious antioxidant-rich foods
+- Treating distressing psychiatric symptoms
+
+Avoid unmonitored calorie restriction in frail or undernourished older adults. **It is never too early nor too late** to promote successful cognitive and emotional aging.
+
+<p class="section-sources">Sources: <a href="?chapter=66#p1040">Hazzard p. 1040–1041</a>.</p>
+
+## Book quirks
+
+- p. 1025: Hazzard prints the 6-Item Cognitive Impairment Test (6-CIT) as "6-Item Cognitive IT."
+- p. 1030: Hazzard prints the Geriatric Suicide Ideation Scale (GSIS) as having 66 items (the initial development pool) rather than the validated 31-item, 4-factor scale.
+- p. 1034: Hazzard prints the time to maximal selective serotonin reuptake inhibitor (SSRI) antianxiety effect as "6 to 12 months" rather than weeks (acute late-life generalized anxiety disorder trials evaluate response over 12 weeks).
+- p. 1034: Hazzard prints cognitive behavioral therapy for insomnia (CBT-I) as "CBI-I."
+- p. 1035: Hazzard prints the sleep-disordered breathing threshold as ">5 to 10" instead of standard obstructive sleep apnea criteria (apnea-hypopnea index ≥5/h with symptoms or ≥15/h without symptoms).
+- p. 1035: Hazzard describes periodic limb movements in sleep (PLMS) as "usually by preventing the patient from falling asleep," whereas PLMS occur during sleep and cause brief arousals.
+- p. 1037: Hazzard misprints carbohydrate-deficient transferrin (CDT) as "carbohydrate-deficient transferase."
+- p. 1039: Hazzard misprints interpersonal therapy (IPT) as "ITP."
 
 ## Key numbers
 
-**Global burden, grief, and evaluation**
-- **Global dementia DALYs & grief:** Dementia DALY share exceeds **15%** at ages ≥90 y (<a href="?chapter=66#p1023">p1023</a>); complex grief **≤7%** of all elders vs **9%–25%** of bereaved elders (<a href="?chapter=4#p80">Ch 4 p80</a>, <a href="?chapter=66#p1024">p1024</a>); DSM-5-TR **PGD ≥12 mo** (adults); neuropsychological battery **3–5 h**; undetected medical illness **up to 34%** of behavioral hospital admissions (<a href="?chapter=66#p1025">p1025</a>, <a href="?chapter=66#p1027">p1027</a>).
+### What the exam asked
 
-**Psychosis & antipsychotics**
-- **Prevalence:** Schizophrenia **0.6%** (45–64 y), **0.1%–0.5%** (older adults), **~20%** onset >40 y; delusional disorder **0.2%** lifetime (onset 40–49 men, 60–69 women); AD psychosis **41%** in Ch. 66 (**20%–30%** in Ch. 60, **>50%** in DLB/PDD) (<a href="?chapter=66#p1026">p1026</a>, <a href="?chapter=60#p923">Ch 60 p923</a>).
-- **Prescribing & trials:** Start at **25%–50%** of younger-adult dose, titrate slowly; 332-patient study: **36%** 1-y metabolic syndrome, **51%** nonserious AEs, **>50%** stopped by 6 mo (**52%** side effects, **26%** lack of efficacy); **CBSST 36 wk**, **HOPES 1 y**, **FAST 24 wk** (<a href="?chapter=66#p1028">p1028</a>–<a href="?chapter=66#p1029">1029</a>).
+- **2020:** Refractory anxiety in mild dementia after psychotherapy warrants first-line SSRI pharmacotherapy (citalopram).
 
-**Suicide risk & management**
-- **Tools & safety:** SSI **19 items**; **GSIS 31 items** / 4 factors *(book prints 66 [sic])*; **SAFE-T 5 steps**; **≥weekly contact** while ideation persists; **≤1-wk Rx**; **SPI** **45%** fewer suicidal behaviors (OR 0.56, Stanley & Brown 2018) (<a href="?chapter=66#p1030">p1030</a>–<a href="?chapter=66#p1031">1031</a>).
+| Number | What it means | Asked? |
+| :--- | :--- | :--- |
+| ≤20 mg/day | Max citalopram dose over age 65 (stop if QTc >500 ms) | 2020 |
+| ≥12 months | Minimum bereavement duration for prolonged grief disorder in adults | — |
+| ≤1 week | Maximum reassessment interval and prescription supply during suicidal ideation | — |
+| 50% (half dose) | Starting SSRI or SNRI dose in late-life anxiety | — |
+| 10 mg/day | Escitalopram dose ceiling in older adults | — |
+| 2–4 weeks | Expected onset delay for buspirone in generalized anxiety | — |
+| 25%–50% | Starting antipsychotic dose in dementia vs younger-adult dose | — |
+| ≥3 nights/week, ≥3 months | DSM-5 frequency and duration cutoff for insomnia disorder | — |
+| 19:00–21:00 | Evening bright-light timing for advanced sleep phase | — |
+| AHI ≥5/h (or ≥15/h) | Obstructive sleep apnea cutoff: with symptoms (≥5) or without (≥15) | — |
+| ≥15/h | Periodic limb movement disorder diagnostic threshold | — |
+| Ferritin ≤75 ng/mL | Iron replacement threshold in restless legs syndrome (or TSAT <20%) | — |
+| Up to 34% | Behavioral hospital admissions from undetected medical illness (exclude delirium first) | — |
 
-**Anxiety disorders**
-- **Prevalence:** **5%–15%** full-criteria (**2:1** F); **~50% GAD** (≥6 mo, ≥3/6 symptoms), **~40% phobia** (fear of falling **~60%** with fall history vs **~30%** without), **~10%** PTSD/OCD/PD; **~25%** anxiety→MDD, **~50%** MDD→anxiety (<a href="?chapter=66#p1031">p1031</a>–<a href="?chapter=66#p1032">1032</a>).
-- **Dosing & limits:** Start SSRI/SNRI at **~half** younger-adult dose (*Asked 2020.*); acute late-life GAD trials **12 wk** *(book prints 6–12 mo [sic])*; **citalopram ≤20 mg/day over age 60 in the book** (stop if QTc >500 ms; *Asked 2020.*); **escitalopram 10 mg/day**; buspirone **2–4 wk**; benzodiazepines infrequently **>6 wk** (Beers 2023: avoid all; Beers Table 4: monitor sodium for SIADH on SSRIs, SNRIs, TCAs, mirtazapine) (<a href="?chapter=66#p1034">p1034</a>).
-
-**Sleep, substances, and personality disorders**
-- **Sleep:** Insomnia **≥3 nights/wk × ≥3 mo**; OSA **AHI ≥5/h + symptoms or ≥15/h asymptomatic** (book prints `>5 to 10`), SDB **32% / 33% / 36%** (60–69 / 70–79 / 80–99); PLMS **≤45%** (>65 y; PLMD ≥15/h during sleep — AASM 2025: insufficient drug evidence, avoid triazolam/valproic acid); RLS **8.7%–19%** (ferritin **≤75 ng/mL** or transferrin saturation **<20%**; AASM 2025: α2δ ligands, avoid routine dopamine agonists); RBD **video PSG** (>50% synucleinopathy by 12 y, >90% by 25 y); phase advance light **7:00–9:00 PM** (<a href="?chapter=66#p1034">p1034</a>–<a href="?chapter=66#p1036">1036</a>).
-- **Substances & personality:** **CDT = transferrin** *(book prints transferase [sic])*; **lorazepam/oxazepam/temazepam** (**70%–75%** urinary glucuronide) for withdrawal (<a href="?chapter=66#p1037">p1037</a>); personality disorders **11%–15%** older adults (Clusters A & C > B), **≤1/3** geriatric MDD/dysthymia, **5%–33%** outpatients, **7%–80%** inpatients; BPD **≤80%** suicidal behavior, **60%–70%** attempts (<a href="?chapter=66#p1039">p1039</a>–<a href="?chapter=66#p1040">1040</a>).
+<p class="section-sources">Sources: <a href="?chapter=66#p1022">Hazzard p. 1022–1041</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a99db0fa2bd1efb781390683">Asked 1x · 2020</a></p>
 
 ## Israeli context
 
@@ -132,35 +374,95 @@ Hazzard 8e: <a href="?chapter=66#p1040">p1040</a>–<a href="?chapter=66#p1041">
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-a99db0fa2bd1efb781390683"><span>2020 Q48</span> First-line pharmacotherapy for persistent late-life anxiety in mild dementia</a> <a class="study-source-link" href="?chapter=66#p1034" aria-label="8e teaching passage, p1034">p1034</a></p>
 
-<details class="study-self-check" data-check-key="66s:1"><summary>What should be established before labeling new psychosis as primary?</summary>Establish baseline function, time course, medical and drug exposures, substance use or withdrawal, mood state, and cognitive trajectory using collateral history when available—ruling out delirium first (<a href="?chapter=66#p1025">p1025</a>–<a href="?chapter=66#p1027">1027</a>).</details>
+<details class="study-self-check" data-check-key="66s:1"><summary>What should be established before labeling new psychosis as primary?</summary>
 
-<details class="study-self-check" data-check-key="66s:2"><summary>How does delusional disorder differ from schizophrenia?</summary><strong>Persistent delusions</strong> (at least 1 month) predominate without the broader pattern of disorganized speech or behavior, prominent hallucinations, or negative symptoms characteristic of schizophrenia (<a href="?chapter=66#p1026">p1026</a>).</details>
+<strong>Establish baseline, time course, medical/substance exposures, mood, and cognition</strong> via collateral history, because delirium and secondary causes must be excluded first. (<a href="?chapter=66#p1025">p1025</a>)
 
-<details class="study-self-check" data-check-key="66s:3"><summary>Why is an antipsychotic decision particularly consequential in dementia?</summary>Older adults have heightened pharmacokinetic and dopaminergic vulnerability to adverse effects, and both typical and atypical antipsychotics carry a <strong>boxed warning for increased mortality and cerebrovascular events</strong> in dementia-related psychosis (and severe sensitivity in Lewy body disease, even to quetiapine). Prioritize nonpharmacological strategies, document informed consent, start at <strong>25%–50%</strong> of the younger-adult dose, and taper periodically (<a href="?chapter=66#p1027">p1027</a>–<a href="?chapter=66#p1028">1028</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="66s:4"><summary>What should an interview cover when suicide risk is suspected?</summary>Ask <strong>directly</strong> (which does not increase suicidal ideation) about present thoughts, intent, specific plans, lethality, preparatory steps, access to lethal means, prior attempts, and protective supports (<a href="?chapter=66#p1029">p1029</a>–<a href="?chapter=66#p1031">1031</a>).</details>
+<details class="study-self-check" data-check-key="66s:2"><summary>How does delusional disorder differ from schizophrenia?</summary>
 
-<details class="study-self-check" data-check-key="66s:5"><summary>What response is appropriate to high acute suicide risk?</summary>Arrange <strong>emergent mental health evaluation</strong>, ensure immediate safety and supervision, remove lethal means (such as firearms), engage family/supports, and use collaborative safety planning rather than a no-suicide contract (<a href="?chapter=66#p1030">p1030</a>–<a href="?chapter=66#p1031">1031</a>).</details>
+<strong>Persistent delusions (≥1 month) predominate without broader psychotic features</strong>, lacking schizophrenia's prominent hallucinations, disorganized speech or behavior, or negative symptoms. (<a href="?chapter=66#p1026">p1026</a>)
 
-<details class="study-self-check" data-check-key="66s:6"><summary>What symptom distinguishes generalized anxiety from ordinary transient concern?</summary><strong>Persistent, excessive, difficult-to-control worry</strong> (for at least 6 months with at least 3 of 6 somatic/cognitive symptoms under DSM-5-TR) that interferes with daily functioning (<a href="?chapter=66#p1032">p1032</a>–<a href="?chapter=66#p1033">1033</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="66s:7"><summary>Why investigate physical causes of newly appearing panic symptoms in late life?</summary>Panic disorder rarely begins after age 65, so new late-life panic attacks carry a substantial probability of underlying cardiopulmonary or neurologic disease (such as Parkinson disease, COPD/asthma exacerbation, or angina) or medication/substance effects (<a href="?chapter=66#p1032">p1032</a>–<a href="?chapter=66#p1033">1033</a>).</details>
+<details class="study-self-check" data-check-key="66s:3"><summary>Why is an antipsychotic decision particularly consequential in dementia?</summary>
 
-<details class="study-self-check" data-check-key="66s:8"><summary>Which medication class is the cornerstone pharmacotherapy for persistent generalized anxiety in an older adult after limited psychotherapy benefit?</summary>A <strong>selective serotonin reuptake inhibitor (SSRI)</strong> (such as citalopram, capped at <strong>20 mg/day over age 65 in Israel</strong>) or a <strong>serotonin-norepinephrine reuptake inhibitor (SNRI)</strong>, alongside ongoing psychotherapy and after reviewing potentially aggravating medications (<a href="?chapter=66#p1033">p1033</a>–<a href="?chapter=66#p1034">1034</a>). <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum_19_392764221.pdf#page=4">Israeli Cipramil label</a></details>
+<strong>Antipsychotics carry boxed warnings for mortality and cerebrovascular events</strong> plus severe Lewy body sensitivity; prioritize nonpharmacologic care, start at 25%–50% dose, and taper. (<a href="?chapter=66#p1027">p1027</a>)
 
-<details class="study-self-check" data-check-key="66s:9"><summary>What medication review should precede a new anxiolytic?</summary>Identify and reduce unnecessary polypharmacy or aggravating drugs that provoke subclinical delirium or anxiety—such as reducing <strong>oxybutynin</strong> in overactive bladder (<a href="?chapter=66#p1034">p1034</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="66s:10"><summary>How does the chapter approach initial anxiolytic dosing in older adults?</summary>Start at about <strong>half the usual younger-adult starting dose</strong>, reassess early tolerability and response over weeks (monitoring serum sodium for SIADH with SSRIs, SNRIs, TCAs, and mirtazapine per Beers 2023 Table 4), and respect geriatric ceilings (<strong>citalopram ≤20 mg/day over age 65 in Israel</strong>; <strong>escitalopram 10 mg/day</strong>) (<a href="?chapter=66#p1034">p1034</a>). <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum_19_392764221.pdf#page=4">Israeli Cipramil label</a></details>
+<details class="study-self-check" data-check-key="66s:4"><summary>What should an interview cover when suicide risk is suspected?</summary>
 
-<details class="study-self-check" data-check-key="66s:11"><summary>Is buspirone an immediate rescue medicine in this discussion?</summary>No. Buspirone generally requires <strong>2 to 4 weeks</strong> to reach maximal efficacy in generalized anxiety disorder (<a href="?chapter=66#p1034">p1034</a>).</details>
+<strong>Ask directly about thoughts, intent, plans, preparation, means, prior attempts, and supports</strong>; direct inquiry clarifies risk without increasing suicidal ideation. (<a href="?chapter=66#p1029">p1029</a>)
 
-<details class="study-self-check" data-check-key="66s:12"><summary>Why be cautious with benzodiazepines in late-life anxiety?</summary>All benzodiazepines impair cognition and driving, increase delirium, falls, and fractures, cause physiological dependence with withdrawal risk, and increase overdose and respiratory-depression risk when combined with opioids (AGS Beers 2023 Tables 2 and 5) (<a href="?chapter=66#p1034">p1034</a>, <a href="?chapter=66#p1038">p1038</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="66s:13"><summary>Which approaches have a durable role in insomnia management?</summary>Investigate perpetuating medical, psychiatric, and medication causes, rule out primary sleep disorders (sleep-disordered breathing, RLS/PLMS, RBD, circadian advance), and use <strong>cognitive behavioral therapy for insomnia (CBT-I)</strong> as first-line treatment while avoiding Z-drugs (AGS Beers 2023 Table 2) (<a href="?chapter=66#p1034">p1034</a>–<a href="?chapter=66#p1036">1036</a>).</details>
+<details class="study-self-check" data-check-key="66s:5"><summary>What response is appropriate to high acute suicide risk?</summary>
 
-<details class="study-self-check" data-check-key="66s:14"><summary>How can a longstanding personality pattern be distinguished from a newly active illness?</summary>Establish lifelong interpersonal and coping patterns across settings from multiple informants (onset in adolescence/early adulthood) and first identify and treat newly active mood, anxiety, cognitive, or medical illness (<a href="?chapter=66#p1039">p1039</a>–<a href="?chapter=66#p1040">1040</a>).</details>
+<strong>Arrange emergent psychiatric evaluation, supervision, means removal, and collaborative safety planning</strong> (not no-suicide contracts), engaging supports to secure immediate safety. (<a href="?chapter=66#p1030">p1030</a>)
 
-<details class="study-self-check" data-check-key="66s:15"><summary>What can successful aging mean in someone with chronic psychiatric illness?</summary>Adaptation, resilience, optimism, meaningful social participation, and functional or symptomatic gains (including better adherence and occasional sustained remission in older schizophrenia) can coexist with an ongoing diagnosis (<a href="?chapter=66#p1040">p1040</a>–<a href="?chapter=66#p1041">1041</a>).</details>
+</details>
+
+<details class="study-self-check" data-check-key="66s:6"><summary>What symptom distinguishes generalized anxiety from ordinary transient concern?</summary>
+
+<strong>Persistent, excessive, uncontrollable worry for ≥6 months</strong> plus ≥3 of 6 somatic/cognitive symptoms, distinguishing generalized anxiety by impairing daily functioning. (<a href="?chapter=66#p1032">p1032</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="66s:7"><summary>Why investigate physical causes of newly appearing panic symptoms in late life?</summary>
+
+<strong>Panic disorder rarely begins after age 65</strong>, so new late-life panic attacks strongly suggest underlying cardiopulmonary, neurologic, or medication/substance causes. (<a href="?chapter=66#p1032">p1032</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="66s:8"><summary>Which medication class is the cornerstone pharmacotherapy for persistent generalized anxiety in an older adult after limited psychotherapy benefit?</summary>
+
+<strong>An SSRI or SNRI</strong> (e.g., citalopram ≤20 mg/day over age 65) alongside ongoing psychotherapy, offering better safety and tolerability after excluding aggravating drugs. (<a href="?chapter=66#p1033">p1033</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="66s:9"><summary>What medication review should precede a new anxiolytic?</summary>
+
+<strong>Identify and reduce unnecessary polypharmacy or aggravating drugs</strong> (such as oxybutynin), because they frequently provoke subclinical delirium or secondary anxiety. (<a href="?chapter=66#p1034">p1034</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="66s:10"><summary>How does the chapter approach initial anxiolytic dosing in older adults?</summary>
+
+<strong>Start at half the younger-adult dose</strong> (citalopram ≤20 mg/day >65; escitalopram 10 mg/day), monitoring sodium to avoid toxicity and SIADH. (<a href="?chapter=66#p1034">p1034</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="66s:11"><summary>Is buspirone an immediate rescue medicine in this discussion?</summary>
+
+<strong>No, buspirone is not a rescue drug</strong>, because it typically requires 2 to 4 weeks to reach maximal anxiolytic efficacy. (<a href="?chapter=66#p1034">p1034</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="66s:12"><summary>Why be cautious with benzodiazepines in late-life anxiety?</summary>
+
+<strong>Benzodiazepines impair cognition and driving and increase delirium, falls, and fractures</strong>, while causing dependence and respiratory-depression overdose risk with opioids. (<a href="?chapter=66#p1034">p1034</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="66s:13"><summary>Which approaches have a durable role in insomnia management?</summary>
+
+<strong>First-line CBT-I and addressing perpetuating medical/drug or primary sleep causes</strong>, avoiding Z-drugs because behavioral care gives durable sleep without sedative harms. (<a href="?chapter=66#p1034">p1034</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="66s:14"><summary>How can a longstanding personality pattern be distinguished from a newly active illness?</summary>
+
+<strong>Document lifelong onset (adolescence/early adulthood) via multiple informants</strong>, because newly active mood, anxiety, cognitive, or medical illness must be treated first. (<a href="?chapter=66#p1039">p1039</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="66s:15"><summary>What can successful aging mean in someone with chronic psychiatric illness?</summary>
+
+<strong>Resilience, adaptation, optimism, social participation, and functional or symptomatic gains</strong> can coexist with chronic diagnosis, reflecting better adherence and occasional sustained remission. (<a href="?chapter=66#p1040">p1040</a>)
+
+</details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
 
@@ -170,72 +472,27 @@ Hazzard 8e: <a href="?chapter=66#p1040">p1040</a>–<a href="?chapter=66#p1041">
 <h3 id="hams-ch19">Ham's chapter 19: Anxiety and Stress-Related Disorders</h3>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Prevalence, comorbidity and biology</strong></p>
 <ul>
-<li>Anxiety disorders affect about <strong>15%</strong> of older adults in the community and <strong>28%</strong> of inpatients; prevalence probably falls in late life but is likely underestimated. <span class="hams-cite">(Ham's p. 189)</span></li>
-<li>In depressed older adults, coexisting <strong>GAD symptoms</strong> carry a greater risk of <strong>suicide</strong> and cognitive impairment, slower antidepressant response and more treatment discontinuation. <span class="hams-cite">(Ham's p. 189)</span></li>
-<li>Late-life anxiety biology: abnormalities in <strong>limbic-cortical circuits</strong> and <strong>HPA-axis dysregulation</strong> with elevated cortisol tracking diagnosis and severity. <span class="hams-cite">(Ham's p. 189)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Anxiety and cognitive impairment</strong></p>
-<ul>
-<li>Anxiety precedes later cognitive impairment and probably dementia. In MCI, <strong>anxiety, agitation and irritability</strong> tracked abnormal AD CSF biomarkers (<strong>Aβ42</strong>, t-tau), while depression did not. <span class="hams-cite">(Ham's p. 189)</span></li>
-<li>About <strong>one in four</strong> patients with MCI have anxiety. In more than <strong>10,000</strong> long-term-care residents with dementia, anxiety was the <strong>fourth</strong> most prevalent NPI symptom (<strong>24.1%</strong>), after aberrant motor behavior, agitation/aggression and irritability. <span class="hams-cite">(Ham's p. 189)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Generalized anxiety disorder</strong></p>
-<ul>
-<li>DSM-5-TR GAD: excessive, hard-to-control worry on more days than not for <strong>at least 6 months</strong>, with <strong>three or more of six</strong> symptoms (restlessness, fatigability, poor concentration, irritability, muscle tension, sleep disturbance). <span class="hams-cite">(Ham's p. 190)</span></li>
-<li>GAD 12-month prevalence falls with age: <strong>3.73%</strong> at 55–64, <strong>2.28%</strong> at 65–74 and <strong>1.88%</strong> at 75 and older (NESARC); <strong>2.7%</strong> of primary-care patients aged <strong>70+</strong> met criteria over 6 months. <span class="hams-cite">(Ham's p. 190)</span></li>
-<li>GAD risk factors in late life: female sex, being widowed, separated or divorced, and lower income. Older adults worry about their own and others' health, being a burden, losing autonomy or memory, and dying, and have <strong>more sleep disturbance</strong> than younger patients. <span class="hams-cite">(Ham's p. 190)</span></li>
+<li>Coexisting generalized anxiety symptoms in depressed older adults predict <strong>higher suicide risk</strong>, cognitive impairment, slower antidepressant response, and more discontinuation. <span class="hams-cite">(Ham's p. 189)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Panic disorder and agoraphobia</strong></p>
 <ul>
-<li>Panic disorder needs recurrent unexpected attacks followed by <strong>at least 1 month</strong> of worry about further attacks or maladaptive avoidance. Since DSM-5, panic attacks are also a <strong>specifier</strong> for other anxiety and mood disorders, generally indicating a poorer prognosis. <span class="hams-cite">(Ham's p. 190)</span></li>
 <li><strong>Nocturnal panic attacks</strong> occur during sleep and must be distinguished from obstructive sleep apnea or heart-failure dyspnea. <span class="hams-cite">(Ham's p. 190)</span></li>
-<li>Panic disorder 12-month prevalence was <strong>3.8%</strong> in adults aged <strong>65–85</strong>. Alcohol use is associated with a rising rate of panic disorder with age. Concurrent panic disorder in coronary artery disease ranged <strong>0% to 21.9%</strong>. <span class="hams-cite">(Ham's p. 190–191)</span></li>
-<li>Agoraphobia no longer requires panic attacks. In older adults its 12-month prevalence is <strong>4.9%</strong> (women <strong>6.6%</strong>, men <strong>2.9%</strong>), lower at <strong>75+</strong> (<strong>3.2%</strong>). Late-onset cases (after <strong>65</strong>) involve panic less often and show no sex difference; actively assess for agoraphobia in a <strong>homebound</strong> older adult. <span class="hams-cite">(Ham's p. 191)</span></li>
-<li>DSM-5-TR agoraphobia needs fear of <strong>two or more of five</strong> situations for <strong>6 months</strong> or more; the criterion names <strong>fear of falling in the elderly</strong> as an example of the feared incapacitating symptom. <span class="hams-cite">(Ham's p. 192)</span></li>
+<li>Actively screen <strong>homebound</strong> older adults for agoraphobia; late-onset cases (&gt;65 years) involve panic less often and show no sex difference. <span class="hams-cite">(Ham's p. 191)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Specific phobia and fear of falling</strong></p>
 <ul>
-<li>Differs from Hazzard p. 1031: Ham's (NCS-R) gives <strong>specific phobia (4.7%)</strong> and <strong>social anxiety disorder (2.3%)</strong> as the highest-prevalence anxiety disorders in adults over <strong>65</strong>; Hazzard says <strong>GAD</strong> makes up about <strong>50%</strong> of late-life anxiety disorders and specific phobia about <strong>40%</strong>. <span class="hams-cite">(Ham's p. 192)</span></li>
-<li>The functional-impairment criterion causes underdiagnosis: about <strong>85%</strong> of older adults with subthreshold fear did not meet phobia criteria only because they reported no impact on functioning. <strong>Situational</strong> phobias (bridges, trains, elevators) were the most prevalent type in one study. <span class="hams-cite">(Ham's p. 192)</span></li>
-<li><strong>Fear of falling</strong> is a subtype of specific phobia; pooled global prevalence <strong>49.6%</strong> (range <strong>6.9% to 90.3%</strong>). It leads to activity restriction, <strong>sarcopenia, frailty</strong> and functional decline, and often develops <strong>without a prior fall</strong>. <span class="hams-cite">(Ham's p. 192–193)</span></li>
-<li>Risk factors for fear of falling: female sex, older age, falls (including in the past <strong>1 year</strong>), walking aid, IADL limitation, poor perceived health, <strong>abnormal Timed Up and Go</strong>, balance problems, chronic disease, musculoskeletal disease, pain, anxiety and depression. <span class="hams-cite">(Ham's p. 193)</span></li>
+<li><strong>Differs from Hazzard:</strong> Ham's ranks <strong>specific phobia (4.7%)</strong> and <strong>social anxiety disorder (2.3%)</strong> as the most prevalent anxiety disorders over age 65, whereas Hazzard estimates generalized anxiety disorder (~50%) ahead of specific phobia (~40%). <span class="hams-cite">(Ham's p. 192)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Obsessive-compulsive and hoarding disorders</strong></p>
 <ul>
-<li>OCD requires obsessions or compulsions that cause distress, impair function or take <strong>over 1 h daily</strong>. About <strong>1.8%</strong> of older adults are affected, and unlike other anxiety disorders prevalence was higher at <strong>80 and older</strong> than in younger older groups. <span class="hams-cite">(Ham's p. 193)</span></li>
-<li>Late-onset OCD (defined as <strong>≥40 years</strong>) shows female predominance, less family history and stronger precipitation by environmental stressors. Older adults have fewer sexual and aggressive obsessions but <strong>more compulsive collecting</strong>. <span class="hams-cite">(Ham's p. 193)</span></li>
-<li><strong>Hoarding disorder</strong> is a separate DSM-5 diagnosis: persistent difficulty discarding possessions with clutter compromising living space. Onset is usually before <strong>40</strong> and severity increases with age; prevalence <strong>2.12%</strong>, rising <strong>20%</strong> every <strong>5 years</strong> of age to more than <strong>6%</strong> after <strong>70</strong>. <span class="hams-cite">(Ham's p. 193–194)</span></li>
+<li><strong>Hoarding disorder</strong> is a distinct diagnosis whose prevalence rises 20% every 5 years from 2.12% overall to <strong>&gt;6% after age 70</strong>. <span class="hams-cite">(Ham's p. 193–194)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Trauma- and stressor-related disorders</strong></p>
 <ul>
-<li>PTSD needs symptoms for <strong>at least 1 month</strong>. DSM-5-TR specifies a <strong>dissociative</strong> subtype and a <strong>delayed-expression</strong> subtype (full criteria met more than <strong>6 months</strong> after the event). <span class="hams-cite">(Ham's p. 194)</span></li>
-<li>Differs from Hazzard p. 1033: Ham's uses <strong>delayed expression</strong> for PTSD whose full onset comes more than <strong>6 months</strong> after the trauma; Hazzard uses <strong>"delayed PTSD"</strong> for late-life reemergence of quiescent symptoms triggered by aging-related events. <span class="hams-cite">(Ham's p. 194)</span></li>
-<li>PTSD 12-month prevalence is <strong>2.6%</strong> at <strong>65+</strong> (highest, <strong>5.2%</strong>, in middle age); <strong>9.9%</strong> in a military cohort about <strong>3 decades</strong> after their worst trauma. PTSD is linked to cardiovascular disease, metabolic syndrome, chronic pain and later-life disability. <span class="hams-cite">(Ham's p. 194)</span></li>
-<li><strong>Adjustment disorder</strong>: excessive reaction beginning within <strong>3 months</strong> of a stressor, not persisting more than <strong>6 months</strong> after the stressor or its consequences end; in older adults loss of physical or cognitive ability can be the stressor. <span class="hams-cite">(Ham's p. 194–196)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Assessment</strong></p>
-<ul>
-<li>Older adults may describe anxiety as bodily sensations in the stomach (knots, butterflies). A tremulous, sweaty patient with a quiet voice who avoids eye contact suggests social anxiety; a flat, low voice with sad, restricted affect points to depression or <strong>Parkinson disease</strong>. <span class="hams-cite">(Ham's p. 196)</span></li>
-<li>Screening scales for late-life anxiety: <strong>Geriatric Anxiety Inventory (GAI-20 and GAI-Short Form)</strong>, <strong>GAD-7</strong> and <strong>HADS-A</strong>; any positive screen needs a full assessment. <span class="hams-cite">(Ham's p. 196)</span></li>
-<li>Consider <strong>TSH or adrenal biomarkers</strong> for medical contributors, and brain imaging if cerebrovascular or neurodegenerative disease is suspected. New acute chest pain needs acute coronary syndrome excluded before panic disorder is considered. <span class="hams-cite">(Ham's p. 196)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Psychotherapy and severity-based approach</strong></p>
-<ul>
-<li>Severity-based approach (Royal Australian and New Zealand College of Psychiatrists): <strong>mild</strong>, CBT; <strong>moderate</strong>, CBT or medication alone or combined; <strong>severe</strong>, both medication and CBT. <span class="hams-cite">(Ham's p. 196)</span></li>
-<li>CBT evidence in older adults is mixed: in primary care, limited CBT (<strong>6–8 sessions</strong>) and/or medication improved anxiety at <strong>12 months</strong> but not at <strong>18 months</strong>, without remission; one study found benefit sustained at <strong>10-year</strong> follow-up. Once started, older adults' dropout rates are similar to or lower than younger adults'. <span class="hams-cite">(Ham's p. 196–197)</span></li>
-<li>Yoga, music, mindfulness and <strong>aerobic exercise</strong> also benefit late-life anxiety. <span class="hams-cite">(Ham's p. 197)</span></li>
+<li><strong>Differs from Hazzard:</strong> Ham's defines <strong>delayed-expression posttraumatic stress disorder</strong> as full criteria met &gt;6 months after trauma, whereas Hazzard uses "delayed posttraumatic stress disorder (PTSD)" for late-life reemergence of quiescent symptoms. <span class="hams-cite">(Ham's p. 194)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>SSRIs and SNRIs</strong></p>
 <ul>
-<li>SSRIs are usually the preferred initial choice over SNRIs. An <strong>adequate trial</strong> is a sufficient dose for <strong>at least 4–6 weeks</strong> before switching; anxiety may transiently increase early in treatment; maximum doses are generally the same as in younger adults. <span class="hams-cite">(Ham's p. 197)</span></li>
-<li>A proposed algorithm prefers <strong>sertraline and escitalopram</strong> in older adults. <span class="hams-cite">(Ham's p. 197)</span></li>
-<li><strong>Venlafaxine and duloxetine</strong> are the approved SNRIs for GAD. In a meta-analysis of <strong>21</strong> studies in people over <strong>65</strong>, SNRIs caused more side effects than placebo and <strong>duloxetine increased falls</strong>. Venlafaxine XR can raise blood pressure and cause orthostatic hypotension, particularly above <strong>225 mg/day</strong>; venlafaxine ER up to <strong>225 mg/day</strong> was efficacious and tolerated in GAD. <span class="hams-cite">(Ham's p. 197)</span></li>
-<li><strong>Hyponatremia</strong> (SIADH): SNRIs carry more risk than SSRIs, and TCAs, <strong>mirtazapine</strong> and trazodone the least; in older adults mirtazapine had the lowest risk. Highest risk is in the first <strong>4 weeks</strong> after starting or a significant dose increase. The current AGS Beers list still names mirtazapine with the SSRIs, SNRIs and TCAs among drugs that can cause or worsen SIADH: check sodium when starting or changing any of them. <span class="hams-cite">(Ham's p. 197)</span></li>
-<li>Counsel about <strong>sexual side effects</strong> of serotonergic drugs: they are common and may increase with age, and <strong>76%</strong> of adults aged <strong>65–80</strong> said sex is important in their relationships. <span class="hams-cite">(Ham's p. 197)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Benzodiazepines and other agents</strong></p>
-<ul>
-<li>Benzodiazepine use reaches <strong>8.75%</strong> at ages <strong>65–80</strong> (more in women); about <strong>one-third</strong> of users take them regularly, mostly prescribed by primary care. Harms include falls, dependence, cognitive decline, <strong>dementia</strong> and higher all-cause mortality. <span class="hams-cite">(Ham's p. 197)</span></li>
-<li>AGS <strong>2023</strong>: avoid benzodiazepines in older adults generally, with a possible exception for <strong>severe GAD</strong>. <strong>Hydroxyzine</strong> should also be avoided because of its anticholinergic properties. <span class="hams-cite">(Ham's p. 197–198)</span></li>
+<li>In older adults, <strong>duloxetine increases falls</strong>, and venlafaxine extended-release causes hypertension or orthostatic hypotension, particularly above <strong>225 mg/day</strong>. <span class="hams-cite">(Ham's p. 197)</span></li>
 </ul>
 </div>

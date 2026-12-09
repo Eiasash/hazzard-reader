@@ -6,61 +6,150 @@ Study summary of Chapter 3; the book and the full chapter are the reference.
 
 ## What the exams asked
 
-- Which immune function declines with age? Neutrophil chemotaxis, phagocytosis and intracellular killing decline with age. Baseline inflammatory cytokines and the proportion of memory T cells follow different patterns (p50–52, p56). [December 2021 Q20](?chapter=3#asked-chapter).
+- Which immune function declines with age? Neutrophil chemotaxis, phagocytosis, and intracellular killing decline with age, whereas baseline inflammatory cytokines and memory T-cell proportions rise ([December 2021 Q20](?chapter=3#asked-chapter)).
+
+<p class="section-sources">Sources: <a href="?chapter=3#p50">Hazzard p. 50–52, 56</a></p>
 
 ## Neutrophil recruitment and clearance
 
 <span data-practice-ids="mcq-464ec512c4048c136965e84e"></span>
 
-**Chemotaxis** is directed movement toward a chemical signal. Older neutrophils follow this gradient less effectively, so fewer may reach a focus of infection or a healing wound promptly. Once a neutrophil reaches a bacterium, engulfing it by **phagocytosis** and killing it inside the cell are separate functions. Both also decline. [Neutrophil function, p50](?chapter=3#ch3-neutrophil-chemotaxis).
+Human neutrophils live **about 5 days** in vivo, and aging impairs four functional domains. Older neutrophils follow chemical gradients poorly during chemotaxis, so fewer cells reach infections or healing wounds promptly. Once they arrive, engulfing bacteria by phagocytosis and killing them inside the cell both decline.
 
-Resolution requires dying neutrophils to be cleared by macrophages. In the human skin model described in the chapter, clearance of apoptotic neutrophils was slower in older adults. Thus inflammation can persist at a site even when recruitment and bacterial killing are less effective. [Resolution of inflammation, p51](?chapter=3#ch3-neutrophil-clearance).
+| Impaired neutrophil domain | Functional consequence in older adults |
+| --- | --- |
+| Chemotaxis | Slower directed migration to infection or wound sites |
+| Phagocytosis and killing | Reduced bacterial engulfment and intracellular destruction |
+| Neutrophil extracellular trap (NET) formation | Weaker extracellular pathogen trapping |
+| Signal transduction | Blunted granulocyte-macrophage colony-stimulating factor (GM-CSF) survival signaling and triggering receptor expressed on myeloid cells-1 (TREM-1) cytokine and reactive oxygen species (ROS) signaling |
 
-**Other innate and adaptive compartments shift in the opposite direction.** Circulating inflammatory mediators such as IL-6 (interleukin-6) and TNF-α (tumor necrosis factor-α) tend to rise at rest. A dendritic cell may produce less additional cytokine in response to a new stimulus despite this higher baseline. In the adaptive compartment, the involuting thymus releases fewer naïve T cells and the proportion of antigen-experienced memory T cells rises. The ability to respond to a new antigen may therefore decline even while memory cells become more numerous (p47, p50–52, p55–57).
+Resolution of inflammation requires macrophages to clear dying neutrophils by efferocytosis. In a human skin model, apoptotic neutrophil clearance was slower in older adults. Local inflammation can therefore persist even when recruitment and bacterial killing are impaired.
+
+**Other immune compartments shift in the opposite direction.** Resting plasma interleukin-6 (IL-6) and tumor necrosis factor-α (TNF-α) rise with age. Meanwhile, dendritic cells (DCs) often produce less additional cytokine upon new stimulation.
+
+In adaptive immunity, thymic involution reduces naïve T-cell output with age. Antigen-experienced memory T cells therefore make up a larger proportion of the pool.
+
+<p class="section-sources">Sources: <a href="?chapter=3#ch3-neutrophil-chemotaxis">Hazzard p. 50 (Neutrophil function)</a>; <a href="?chapter=3#ch3-neutrophil-clearance">p. 51 (Resolution of inflammation)</a>; <a href="?chapter=3#p47">p. 47, 50–52, 55–57</a></p>
 
 ## Hematopoiesis and innate immune signaling
 
-- Stem-cell count and stem-cell performance measure different things. Hematopoietic stem cells can increase in number while their ability to repopulate blood cell lineages declines. Output shifts toward the myeloid lineage, leaving fewer lymphoid progenitors for T- and B-cell development. Transplantation experiments show the functional loss most clearly in mice (p47–48).
-- The first response to infection includes epithelial barriers, complement, phagocytes and natural killer cells. Antigen-presenting cells also connect this early response to specific T-cell immunity. Pattern recognition receptors detect conserved microbial structures or signals from damaged tissue. Toll-like receptors (TLRs) recognize microbial patterns such as gram-negative lipopolysaccharide (TLR4) or viral double-stranded RNA (TLR3, in endosomes). NLRP3 responds to microbial motifs and to damage signals by assembling the inflammasome, which activates caspase-1 to process IL-1β and IL-18 into their active forms (p49). Dendritic cells then provide both a peptide presented on MHC (major histocompatibility complex) and a costimulatory signal to the T cell (p48–50, Table 3-1).
-- Persistent infection, damaged cell components (such as mitochondria, ATP and urate crystals, which activate TLRs and the NLRP3 inflammasome) and inflammatory proteins released by senescent cells are possible contributors to inflammaging. Higher inflammatory markers are associated with weaker muscle and greater mortality in older cohorts. A raised marker by itself cannot identify which mechanism is active in an individual patient (p47, p50).
-- Innate responses vary by cell type and setting. Some monocytes and dendritic cells produce fewer cytokines after stimulation, yet particular inflammatory monocyte populations produce more. Although a greater fraction of natural killer cells has a cytotoxic phenotype in older adults, killing by each cell is less efficient (p51–52, Table 3-2).
+**Hematopoietic stem cell (HSC) count and function diverge with age.** Stem-cell numbers can rise even as repopulating capacity falls. Differentiation also shifts toward myeloid rather than lymphoid progenitors.
+
+Proposed mechanisms include intrinsic deoxyribonucleic acid (DNA) damage and telomere shortening. Increased bone marrow fat also alters local cytokines. Mouse transplantation experiments demonstrate this functional decline most clearly.
+
+### Innate barriers and antigen presentation
+
+Earliest host defense relies on physical barriers and rapid immune effectors. Key first-line components include:
+
+- Epithelial barriers and defensins
+- Complement and interferons
+- Granulocytes and phagocytes
+
+Natural killer (NK) cells destroy virus-infected and tumor cells, including via antibody-dependent cellular cytotoxicity (ADCC). Dendritic cells (DCs) and other antigen-presenting cells (APCs) link innate defense to T cells. They present major histocompatibility complex (MHC) peptides alongside costimulation.
+
+| Pattern recognition receptor | Key ligands | Downstream pathway and products |
+| --- | --- | --- |
+| Surface Toll-like receptors (TLRs): TLR4, TLR5, TLR1/2, TLR2/6 | Gram-negative lipopolysaccharide (LPS), flagellin, microbial lipopeptides | Intracellular adaptors activate nuclear factor kappa B (NF-κB) for IL-6, TNF-α, and costimulation |
+| Endosomal TLRs: TLR3, TLR7, TLR8, TLR9 | Viral double-stranded ribonucleic acid (dsRNA), single-stranded RNA (ssRNA), unmethylated CG-rich DNA | Interferon regulatory factors (IRF3, IRF7) drive type I interferon |
+| Cytosolic RNA sensors: RIG-I (retinoic acid-inducible gene-I) and MDA-5 (melanoma differentiation antigen-5) | Intracellular viral RNA | Mitochondrial antiviral signaling protein (MAVS) drives type I interferon |
+| Cytosolic DNA sensors: cyclic GMP-AMP synthase (cGAS) | Viral or damaged-cell DNA | Stimulator of interferon genes (STING) induces type I interferon |
+| NLRP3 inflammasome | Microbial motifs, silica, asbestos, uric acid, extracellular adenosine triphosphate (ATP), necrotic cells | Adaptor protein specks activate caspase-1 to cleave immature interleukin-1β (IL-1β) and interleukin-18 (IL-18) |
+
+### Inflammaging and innate cell shifts
+
+**Inflammaging describes higher resting IL-6, TNF-α, C-reactive protein (CRP), and clotting factors.** Multiple chronic stimuli sustain this low-grade inflammatory state. Proposed drivers include:
+
+- Pathogen-associated molecular patterns (PAMPs) from chronic herpesvirus or human immunodeficiency virus (HIV) infection
+- Defective autophagy
+- Endogenous damage-associated molecular patterns (DAMPs) such as mitochondria, ATP, and urate crystals activating TLRs and the NLRP3 inflammasome
+- Senescence-associated secretory phenotype (SASP) cells secreting IL-6 and interleukin-8 (IL-8)
+- Loss of estrogen and testosterone that normally suppress IL-6
+- Mitochondrial dysfunction that raises ROS
+
+Higher inflammatory markers associate with several adverse aging outcomes, though causality remains unproven. Linked conditions include:
+
+- Mortality and muscle weakness
+- Cardiovascular disease and diabetes
+- Alzheimer disease and osteoporosis
+
+| Innate cell type | Decreased with aging | Increased or preserved with aging |
+| --- | --- | --- |
+| Monocytes and macrophages | TLR1 expression, TLR1/2 cytokines, costimulation, RIG-I type I interferon, efferocytosis, in vivo skin TNF-α during purified protein derivative (PPD) testing | Interleukin-10 (IL-10) production; LPS-induced cytokines in inflammatory CD14+CD16+ monocytes |
+| Myeloid and plasmacytoid DCs | In vitro TLR-induced cytokines; plasmacytoid DC viral type I interferon | Resting basal cytokine release (blunting extra responses to new PAMPs or vaccines) |
+| NK cells | Per-cell cytotoxic killing efficiency | Fraction of cells with a cytotoxic phenotype |
+
+<p class="section-sources">Sources: <a href="?chapter=3#p47">Hazzard p. 47–52, Table 3-1, Table 3-2</a></p>
 
 ## How T cells and B cells acquire specificity and memory
 
-- Recombination gives each developing lymphocyte its own antigen receptor. A B cell recognizes antigen directly. A T cell recognizes a peptide bound to MHC and, for full activation, receives costimulation. Thymic selection preserves cells able to recognize host MHC and removes cells with dangerous affinity for self. CD4 cells recognize class II MHC and CD8 cells recognize class I (p52–56).
-- Less thymic output narrows the pool of naïve T cells available for a new challenge. Repeated stimulation, especially with latent cytomegalovirus, can expand a few memory clones at the expense of overall repertoire diversity. Many older CD8 cells have lost CD28, which normally supplies a costimulatory signal. Blood counts alone can therefore miss defects in diversity or activation (p55–58, Table 3-3).
-- Helper T-cell lineages support intracellular pathogen defense, antibody production in follicles and other specialized responses. Regulatory T cells restrain activation. Tissue-resident memory T cells can provide a rapid local response. Aging affects these populations differently, and peripheral blood findings need not describe their behavior in tissue (p58).
-- B cells mature in marrow. Class switching changes the antibody isotype while retaining its target specificity. Somatic hypermutation can improve affinity. Both require activation-induced cytidine deaminase. In older humans, marrow B-cell production is relatively preserved, but circulating B-cell numbers, class-switched memory cells and antibody-secreting plasmablast responses fall. Autoantibody titers can rise despite a weaker response to vaccination (p53–54, p58–59).
+Developing lymphocytes generate unique antigen receptors through somatic recombination. Immunoglobulin (Ig) heavy chains and T-cell receptor (TCR) β chains undergo variable, diversity, and joining (VDJ) recombination. In contrast, Ig light chains and TCR α chains undergo VJ recombination.
+
+Recombination-activating genes 1 and 2 (RAG1 and RAG2) cleave DNA. Nonhomologous end-joining (NHEJ) DNA repair proteins then rejoin the segments imprecisely.
+
+### Thymic selection
+
+B cells recognize antigen directly, whereas T cells require peptide bound to MHC plus costimulation. In the thymic cortex, CD4+CD8+ thymocytes undergo positive selection for host MHC recognition. CD4+ cells recognize class II MHC, whereas CD8+ cells recognize class I.
+
+Negative selection in the thymic medulla deletes high-affinity self-reactive clones. Regulatory T cells (Tregs) and γδ T cells also develop in the medulla.
+
+### Thymic involution and memory expansion
+
+Thymic involution narrows the naïve T-cell repertoire as adipose replaces FoxN1-regulated epithelium after puberty. Thymic T-cell generation falls to **about 10%** of infant capacity by young adulthood. Scant T-cell receptor excision circles (TRECs) confirm minimal thymic output in older adults. Peripheral division therefore maintains the T-cell pool.
+
+Repeated stimulation by latent cytomegalovirus (CMV) drives huge oligoclonal CD4+ and CD8+ memory expansions. In CMV-seronegative adults, Epstein-Barr virus (EBV), human herpesvirus 6 (HHV-6), or hepatitis C virus (HCV) may act similarly. Severe loss of TCR repertoire diversity is associated with shorter lifespan.
+
+| Adaptive compartment | Age-related change | Functional impact |
+| --- | --- | --- |
+| CD8+ T cells | Loss of costimulatory CD28; blunted TCR tyrosine kinase and mitogen-activated protein (MAP) kinase signaling | Impaired proliferation despite normal blood counts; worsened by phosphatases, ROS, and suppressor of cytokine signaling (SOCS) induced by TNF-α |
+| Helper, Treg, and tissue T cells | Variable shifts in follicular help, immune restraint, and tissue-resident memory | Blood counts fail to reflect local tissue immunity |
+| B cells | Preserved human marrow output; fewer circulating B cells, class-switched memory cells, and plasmablasts | Weaker vaccine responses despite rising autoantibodies; somatic hypermutation and class switching depend on activation-induced cytidine deaminase (AID) |
+
+<p class="section-sources">Sources: <a href="?chapter=3#p52">Hazzard p. 52–59, Table 3-3</a></p>
 
 ## Vaccine responses and investigational treatments
 
-- **Influenza.** Increasing the antigen dose or adding an adjuvant can improve responses in older adults. The high-dose vaccine had **24% relative efficacy for preventing influenza-like illness** compared with standard dose in the trial summarized on p60.
-  > Current practice (not the book): DíazGranados et al. specified **laboratory-confirmed influenza associated with protocol-defined influenza-like illness** as the primary outcome. [NEJM, 2014](https://doi.org/10.1056/NEJMoa1315727).
-- **Zoster.** Loss of cell-mediated control allows latent varicella zoster virus to reactivate. Protection with the older live vaccine fell markedly with age. In separate trials, the adjuvanted recombinant vaccine reduced shingles by 97% in adults aged 50 or older and by 90% in those aged 70 or older. The older cohort also had fewer cases of postherpetic neuralgia (p60–61).
-- **Pneumococcus.** Capsular polysaccharide triggers chiefly a direct B-cell response. Attaching it to a carrier protein recruits T-cell help and allows immune memory to form. CAPiTA found fewer cases of vaccine-type pneumonia and invasive disease with the 13-valent conjugate vaccine, in a population studied before widespread use of conjugate vaccine in Dutch children. Childhood vaccination can change older adults’ exposure to those serotypes (p61).
-- **COVID-19.** The chapter describes stronger inflammatory responses in severe illness and substantial variation across clinical studies. The original mRNA (messenger RNA) vaccine trials found protection in older participants, with neutralizing antibodies and T-cell responses. Their initial estimates covered the strains and follow-up periods studied (p61–62).
-- **Immune metabolism.** TORC1 (TOR complex 1) integrates nutrient signals that affect protein synthesis. In older volunteers, low-dose inhibition of this pathway improved the antibody response to influenza vaccination. Metformin activates AMP kinase and can inhibit TORC1. Senolytics aim to reduce the burden of senescent cells. The chapter presents these as experimental approaches to immune aging. Genome-wide, single-cell, metabolic and microbiome studies are exploring why older people with similar ages respond differently (p60, p62).
+High-dose and adjuvanted influenza vaccines improve immune responses in older adults. One trial summarized by Hazzard compared high-dose and standard-dose vaccines. The high-dose vaccine showed **24% relative efficacy** for preventing influenza-like illness.
+
+> Current practice (not the book): The underlying trial's primary outcome was laboratory-confirmed influenza with protocol-defined influenza-like illness. It was not influenza-like illness alone.
+
+| Vaccine or target | Immune mechanism and key trial finding |
+| --- | --- |
+| Varicella-zoster virus | Declining cell-mediated control allows reactivation; live-vaccine protection fell sharply with age. Adjuvanted recombinant vaccine cut shingles by 97% (age >= 50) and 90% (age >= 70), also reducing postherpetic neuralgia. |
+| Pneumococcus | Polysaccharide triggers direct B-cell responses; protein conjugation recruits T-cell help and memory. The Dutch Community-Acquired Pneumonia Immunization Trial in Adults (CAPiTA) showed fewer vaccine-type pneumonia and invasive cases with the 13-valent conjugate vaccine before routine childhood vaccination. |
+| Coronavirus disease 2019 (COVID-19) | Severe illness features stronger inflammatory responses, though clinical studies vary widely. Original messenger RNA (mRNA) vaccine trials demonstrated protection, neutralizing antibodies, and T-cell responses in older adults for the studied strains and follow-up periods. |
+
+**Experimental interventions target metabolic and senescent pathways.** Target of rapamycin complex 1 (TORC1) integrates nutrient signals for protein synthesis. Low-dose TORC1 inhibition improved influenza vaccine antibody responses in older volunteers.
+
+Metformin activates adenosine monophosphate (AMP) kinase to inhibit TORC1, while senolytics aim to reduce senescent cell burden. Genome-wide, single-cell, metabolic, and microbiome studies are investigating why immune aging differs across individuals of the same age.
+
+<p class="section-sources">Sources: <a href="?chapter=3#p60">Hazzard p. 60–62</a>; <a href="https://doi.org/10.1056/NEJMoa1315727">DíazGranados et al., NEJM 2014</a></p>
 
 ## Summary
 
 **Immune aging is not uniform suppression**
-- Immunosenescence combines low-grade baseline inflammation with impaired responses to acute stimuli; responses to new antigens are often more impaired than memory responses (p47).
-- Hematopoietic stem-cell numbers may increase while differentiation and repopulation deteriorate; output shifts toward myeloid cells at the expense of lymphoid progenitors (p47-48).
-- Innate cells recognize pathogens and activate antigen presentation. Aging alters neutrophil, monocyte, dendritic-cell and natural-killer-cell functions, with both impaired responses and persistent inflammation (p48-52).
-- Inflammaging involves raised inflammatory mediators and associations with mortality and age-related illness; associations do not prove that every mediator is a causal treatment target (p47, p50).
+
+- Immunosenescence combines low-grade resting inflammation with weaker responses to acute stimuli, especially new antigens rather than recall memory.
+- Hematopoietic stem-cell numbers can rise while differentiation deteriorates, shifting output toward myeloid lineages over lymphoid progenitors.
+- Aging alters neutrophils, monocytes, dendritic cells, and natural killer cells, impairing acute clearance while allowing persistent inflammation.
+- Inflammaging associates with mortality and age-related disease, though observational links do not prove causality for every mediator.
 
 **Adaptive immunity**
-- Antigen-receptor rearrangement creates diverse B-cell and T-cell repertoires, and antigen selection supports specificity and memory (p52–54, p58).
-- Thymic involution reduces new T-cell output. Fewer naive cells, repertoire contraction, and accumulated differentiated and memory cells impair responses to new challenges (p55–57).
-- Human marrow B-cell production appears generally preserved, unlike prominent mouse changes; circulating B-cell numbers, antibody responses and repertoire diversity decline (p58-59).
 
-**Vaccines and investigational approaches in the book**
-- High-dose and adjuvanted influenza vaccines can improve responses in older adults. The book reports **24% relative efficacy against influenza-like illness** for high-dose versus standard-dose vaccine (p60).
-- Recombinant zoster vaccine reduced shingles by **97%** in a trial of adults **50 or older**, and **90%** in another of adults **70 or older**; the latter also reduced postherpetic neuralgia (p61).
-- Pneumococcal polysaccharide vaccine is largely T-independent; conjugation enables T-cell help and memory. CAPiTA's Dutch results may not transfer directly to US settings with childhood conjugate vaccination (p61).
-- Coronavirus disease disproportionately affected older adults; inflammatory and immune-response changes are under investigation, with heterogeneous clinical studies (p61-62).
-- Hazzard reports that **low-dose rapamycin** enhanced older adults’ antibody response to influenza vaccination by **about 20%**. The mouse experiments on p60 measured lifespan, a different outcome.
-  > Current practice (not the book): the human vaccine trial used the mTOR (mechanistic target of rapamycin) inhibitor **everolimus (RAD001)**, a rapamycin derivative. It studied immune responses rather than human longevity. [Mannick et al., 2014](https://pubmed.ncbi.nlm.nih.gov/25540326/).
+- Antigen-receptor recombination builds diverse B-cell and T-cell repertoires, and antigen selection shapes specificity and memory.
+- Thymic involution cuts new T-cell output, leaving fewer naïve cells, repertoire contraction, and accumulated memory clones.
+- Human marrow B-cell production stays relatively preserved compared with mice, yet circulating B cells, repertoire diversity, and antibody responses decline.
+
+**Vaccines and investigational approaches**
+
+- High-dose and adjuvanted influenza vaccines boost older adults' responses; high-dose vaccine showed **24% relative efficacy** against influenza-like illness versus standard dose.
+- Recombinant zoster vaccine reduced shingles by 97% in adults aged 50 or older and by 90% in those aged 70 or older, also lowering postherpetic neuralgia.
+- Conjugating pneumococcal polysaccharide to protein enables T-cell help and memory; Dutch CAPiTA results precede widespread childhood conjugate vaccination, which reduces circulating vaccine serotypes where established.
+- Coronavirus disease 2019 disproportionately affected older adults, with heterogeneous clinical studies examining immune and inflammatory shifts.
+- Low-dose rapamycin enhanced older adults' influenza vaccine antibody response by **about 20%**, whereas the cited mouse experiments measured lifespan rather than vaccine response.
+
+> Current practice (not the book): The human vaccine trial used **everolimus (RAD001)**, a rapamycin derivative inhibiting mechanistic target of rapamycin (mTOR), and evaluated vaccine responses rather than longevity.
+
+<p class="section-sources">Sources: <a href="?chapter=3#p47">Hazzard p. 47–62</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/25540326/">Mannick et al., 2014</a></p>
 
 ## Exam questions
 
@@ -73,6 +162,27 @@ Past-paper questions linked to this chapter appear in the Exam questions tab.
 <p><strong>שלבקת חוגרת.</strong> שינגריקס ניתן בשתי מנות ומתאים גם למדוכאי חיסון. ההמלצה חלה מעל גיל 50. בסל הבריאות החיסון זמין בהשתתפות עצמית מגיל 65, וכן מגיל 18 למדוכאי חיסון בקבוצות הסיכון. אפשר להתחסן גם לאחר אירוע קודם, לאחר שהנגעים הגלידו. <a href="https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/shingles-vaccine/">משרד הבריאות, חיסון נגד שלבקת חוגרת, 19.11.2025, הסעיפים ״למה כדאי להתחסן״ ו״חיסון Shingrix נגד שלבקת חוגרת״</a>.</p>
 <p><strong>פנאומוקוקוס.</strong> החיסון המצומד המוצג בהנחיה מגן מפני 20 זנים. הוא מומלץ מגיל 65, וכן למבוגרים צעירים יותר עם גורמי סיכון כגון דיכוי חיסוני או מחלת ריאות כרונית. אפשר לקבלו בקופת החולים לאורך השנה ללא השתתפות עצמית. <a href="https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/pneumonia-vaccine/">משרד הבריאות, חיסון נגד דלקת ריאות, 19.11.2025, התקציר והסעיף ״למה כדאי להתחסן נגד פנאומוקוקוס״</a>.</p>
 </div>
+
+## Book quirks
+
+- Hazzard prints "increased mitochondrial function" on p. 50 when listing mitochondrial dysfunction as a contributor to inflammaging.
+
+## Key numbers
+
+### What the exam asked
+
+- **2021:** Neutrophil chemotaxis falls with age, while basal IL-6, TNF-α, and CRP rise (inflammaging).
+
+| Number | What it means | Asked? |
+| --- | --- | --- |
+| 24% | High-dose vs standard-dose influenza vaccine relative efficacy | — |
+| 97% (≥50 yr) | Recombinant zoster vaccine reduction in herpes zoster | — |
+| 90% (≥70 yr) | Recombinant zoster vaccine reduction in herpes zoster | — |
+| ~20% | Experimental low-dose rapamycin increase in flu antibody titer | — |
+| ~10% | Thymic T-cell output by young adulthood vs infancy | — |
+
+<p class="section-sources">Sources: <a href="?chapter=3#p47">Hazzard p. 47–62</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-464ec512c4048c136965e84e">Asked 1x · 2021</a></p>
 
 ## Test yourself
 

@@ -8,173 +8,282 @@ Value-based care aligns health system payment and clinical delivery around patie
 
 ### The value equation and fee-for-service incentives
 
-In health care, value is most commonly defined as **patient health outcomes achieved per unit of cost**, with value centered on the patient rather than the provider or payer (p263). In the **Porter model**, patient health outcomes form the **numerator** and the cost of providing those outcomes forms the **denominator**. Improving value can address either side, though in practice both usually must be tackled together (p263). Cost-containment efforts that ignore value may harm patient outcomes, whereas chasing quality metrics alone without regard to cost can become unsustainable or diverge from what patients actually want (p263).
+In health care, value means **patient health outcomes achieved per unit of cost**. Value centers on the patient rather than the provider or payer. In the Porter model, outcomes form the numerator and delivery costs form the denominator.
 
-Value-based care developed as a direct response to traditional **fee-for-service (FFS)** payment, in which clinicians and hospitals receive a fixed sum for each service delivered. Under FFS, providers bear no financial risk for poor outcomes and face a strong incentive to provide more care than necessary—leaving multimorbid older adults particularly exposed to overtesting, overtreatment, and avoidable complications (p263–264).
+Improving value can target either side, though both usually require attention together. Cost-containment ignoring outcomes harms patients. Chasing quality without cost becomes unsustainable or diverges from patient goals.
 
-Judging whether an intervention improves value depends on both the unit of analysis and the individual's goals. Discharging a patient early may lower an inpatient department's costs while shifting urgent care expenses onto families or triggering an emergency readmission, and a costlier therapy that restores independent walking can deliver greater value to an older adult than a cheaper improvement in an asymptomatic laboratory marker (p263–265). Because survival, comfort, cognition, continence, and living at home are not interchangeable, clinicians must ask which outcomes matter to the patient and over what time horizon before labeling care as high value (p263–264, p273–274).
+Value-based care arose in response to traditional **fee-for-service (FFS)** payment. Under FFS, clinicians and hospitals receive a fixed sum per service. Providers bear no financial risk for poor outcomes and face incentives for excess care. Multimorbid older adults face high risk of overtesting, overtreatment, and avoidable complications.
+
+### Unit of analysis and patient goals
+
+Judging value depends on the unit of analysis and the patient's goals. Early hospital discharge may lower inpatient costs while shifting urgent expenses onto families. It can also trigger an emergency readmission. Likewise, a costlier therapy that restores independent walking beats a cheaper improvement in an asymptomatic lab marker.
+
+Clinicians must clarify which outcomes matter and over what time horizon. Key patient goals are not interchangeable:
+
+- Survival
+- Comfort
+- Cognition and continence
+- Remaining at home
 
 ### High-value versus low-value care
 
-<a href="?chapter=19#book-figure-19-1">Figure 19-1</a> places cost on the horizontal axis (less expensive to more expensive) and benefit on patient outcomes on the vertical axis (less positive to more positive effect) (p264). **The upper-left quadrant represents high-value care—positive outcomes achieved at lower cost—while the lower-right quadrant represents low-value care—more expensive care with minimal or negative effect on outcomes** (p264). Between those poles lie harder trade-offs: a more expensive treatment can still be high value when it produces a substantial outcome gain, whereas a cheap service remains low value if it offers little benefit or causes harm (p263–264).
+<a href="?chapter=19#book-figure-19-1">Figure 19-1</a> plots cost horizontally against outcome benefit vertically. **The upper-left quadrant shows high-value care**, meaning positive outcomes at lower cost. The lower-right quadrant shows low-value care, meaning costlier care with minimal or negative effect.
 
-**Low-value care** refers to services that provide little or no benefit to patients, have potential to cause harm, incur unnecessary cost to patients, or waste limited health care resources; because substantial health spending goes toward low-value services, health systems must both expand high-value care and curtail low-value care (p264).
+Between these poles, cost alone does not define value. An expensive treatment can still be high value if it yields substantial gains. Conversely, a cheap service remains low value if it adds little benefit or causes harm.
+
+**Low-value care** offers little or no benefit and risks patient harm. It also creates unnecessary out-of-pocket costs or wastes limited health resources. Substantial health spending funds these low-value services. Health systems must simultaneously expand high-value care and curtail low-value care.
 
 ### Choosing Wisely and avoiding low-value care in older adults
 
-Choosing Wisely has brought together **over 90** medical societies to publish lists of low-value services clinicians should avoid (p264). Although some work indicates these lists are a useful first step, they are only one component of broader system interventions needed to improve value; the American Geriatrics Society (AGS) maintains its geriatric recommendations on the [AGS Choosing Wisely, current list](https://www.healthinaging.org/choosing-wisely) (p264).
+Choosing Wisely unites **over 90** medical societies to identify low-value practices clinicians should avoid. These lists are a useful first step, though broader system interventions are needed to improve value. The American Geriatrics Society (AGS) updates recommendations at [AGS Choosing Wisely, current list](https://www.healthinaging.org/choosing-wisely).
 
-<a href="?chapter=19#book-table-19-1">Table 19-1</a> presents **10** AGS recommendations for older adults, though a typesetting error in the printed book duplicates item 1 verbatim as item 2 (p264). Taken together with current guidance, the clinical practices to avoid are:
+<a href="?chapter=19#book-table-19-1">Table 19-1</a> outlines 10 geriatric practices to avoid. In advanced dementia, the 2014 AGS position statement favors careful oral assisted feeding over percutaneous tubes. Oral feeding matches tube feeding for survival, aspiration pneumonia, function, and comfort. It also avoids tube-related agitation, physical restraints, and pressure ulcers.
 
-- **Advanced dementia feeding:** Do not recommend percutaneous feeding tubes; instead offer **oral assisted feeding** (p264). In the 2014 AGS position statement, careful hand feeding matches tube feeding for survival, aspiration pneumonia, function, and comfort while avoiding tube-related agitation, restraints, complications, and pressure ulcers.
-- **Antipsychotics in dementia (current practice, genuine item 2):** Because printed item 2 repeats item 1, note that the actual second AGS recommendation advises **against using antipsychotics as first choice for behavioral and psychological symptoms of dementia** (Harrison 22e, p3878).
-- **Glycemic control:** Avoid using medications other than metformin to achieve a **hemoglobin A1c (HbA1c) below 7.5%** (58 mmol/mol) in most older adults; moderate control is generally better (p264). In current practice, the American Diabetes Association (ADA, 2026) sets reasonable HbA1c goals below **7.0% to 7.5%** (<53–58 mmol/mol) in healthy older adults, below **8.0%** (<64 mmol/mol) in complex or intermediate health, and avoids reliance on HbA1c—focusing on preventing hypoglycemia and symptomatic hyperglycemia—in very complex or poor health.
-- **Sedative-hypnotics:** Do not use benzodiazepines or other sedative-hypnotics as first choice for **insomnia, agitation, or delirium** (p264).
-- **Asymptomatic bacteriuria:** Do not treat **bacteriuria** with antimicrobials unless specific urinary tract symptoms are present (p264).
-- **Cholinesterase inhibitors:** Do not prescribe cholinesterase inhibitors for dementia without periodic reassessment for perceived cognitive benefit and **gastrointestinal adverse effects** (p264).
-- **Cancer screening:** Do not recommend screening for **breast, colorectal, prostate, or lung cancer** without weighing **life expectancy** and the risks of testing, overdiagnosis, and overtreatment (p264).
-- **Anorexia and cachexia:** Avoid prescription appetite stimulants or high-calorie supplements; instead optimize social supports, discontinue medications that interfere with eating, provide appealing food and feeding assistance, and clarify patient goals and expectations (p264).
-- **Medication review:** Do not prescribe a medication without conducting a **drug regimen review** (p264).
-- **Delirium and restraints:** Do not use **physical restraints** to manage behavioral symptoms of hospitalized older adults with delirium (p264).
+| Clinical area | Low-value practice to avoid | Preferred approach |
+| --- | --- | --- |
+| Advanced dementia feeding | Percutaneous feeding tubes | Offer oral assisted feeding. |
+| Dementia behavioral symptoms | Antipsychotics as first choice | Use nonpharmacologic and targeted strategies first. |
+| Glycemic control | Non-metformin drugs for hemoglobin A1c (HbA1c) below 7.5% (58 mmol/mol) | Aim for moderate control in most older adults. |
+| Insomnia, agitation, or delirium | Benzodiazepines or sedative-hypnotics as first choice | Evaluate causes and use nonpharmacologic measures. |
+| Asymptomatic bacteriuria | Antimicrobials without urinary tract symptoms | Withhold antibiotics unless specific urinary symptoms exist. |
+| Dementia pharmacotherapy | Unmonitored cholinesterase inhibitors | Reassess periodically for cognitive benefit and gastrointestinal side effects. |
+| Cancer screening | Routine breast, colorectal, prostate, or lung screening | Weigh life expectancy against overdiagnosis and testing risks. |
+| Anorexia and cachexia | Prescription appetite stimulants or high-calorie supplements | Optimize social support, stop interfering drugs, assist feeding, and clarify goals. |
+| Prescribing | Adding a medication without review | Conduct a drug regimen review before prescribing. |
+| Hospitalized delirium | Physical restraints for behavioral symptoms | Identify triggers and provide safe supportive care. |
 
-These items distinguish active reassessment from withholding care: a clinician still evaluates why an older adult is distressed, losing weight, or not sleeping and selects effective nonpharmacologic or targeted care (p264).
+For healthy older adults, 2026 American Diabetes Association (ADA) standards recommend **HbA1c below 7.0% to 7.5%** (<53–58 mmol/mol). For complex or intermediate health, the ADA target is HbA1c below 8.0% (<64 mmol/mol). In very complex or poor health, avoid HbA1c targets and prevent hypoglycemia and symptomatic hyperglycemia. Across all recommendations, avoiding low-value care requires active reassessment to address distress, weight loss, or poor sleep.
 
-<a href="?chapter=19#p263">pp263–264</a>
+<p class="section-sources">Sources: <a href="?chapter=19#p263">Hazzard pp. 263–264</a> (also p. 265, pp. 273–274); Harrison 22e, p. 3878; AGS 2014 position statement; ADA Standards of Care 2026.</p>
 
 ## Core elements of value-based care models
 
-Although models vary widely with no one-size-fits-all design, most share **four** core features: **financial risk sharing**, **quality measurement**, **care coordination**, and **population health management** (p264–266).
+Value-based care designs vary across settings. Most models share **four core features**:
+
+- Financial risk sharing
+- Quality measurement
+- Care coordination
+- Population health management
 
 ### Financial risk sharing across the payment spectrum
 
-Because older adults' care needs vary substantially, assuming greater financial risk makes a provider or organization more financially responsible for that variation (p264). <a href="?chapter=19#book-figure-19-2">Figure 19-2</a> arranges payment models from minimal risk to full risk (the printed diagram contains a typographical error, printing "Free-for-Service" for fee-for-service) (p265):
+Older adults have widely varying clinical needs. Assuming greater financial risk makes organizations more accountable for cost variation. <a href="?chapter=19#book-figure-19-2">Figure 19-2</a> arranges payment models from minimal to full provider risk.
 
-1. **Fee-for-service (minimal/no provider risk):** Providers are paid per service and bear no financial loss if a patient requires extra care or experiences poor outcomes (p264–265).
-2. **Upside (one-sided) risk:** Providers can earn financial rewards—through **pay-for-performance** quality bonuses or **one-sided shared savings** below a spending benchmark when quality standards are met—without owing repayments for losses. One-sided models carry the least uncertainty for providers, though potential financial upside is typically more limited (p265).
-3. **Downside and two-sided risk:** Providers who miss financial or quality benchmarks must refund losses or accept payment penalties; models combining both upside rewards and downside penalties are **two-sided risk** models and create a stronger financial incentive (p265). Under behavioral economics (prospect theory), people show **loss aversion** (a ratio of roughly **1.5 to 2.5**), making a penalty more behaviorally potent than an equivalently sized bonus, although penalties can also generate provider resentment (Harrison 22e, p44, p3916).
-4. **Episode-based (bundled) payment:** A provider or group receives a single lump sum covering all related services during a defined clinical episode, rewarding efficient care while making the organization absorb unnecessary complications or readmissions (p265).
-5. **Full capitation (highest risk):** A provider or health plan receives a fixed **risk-adjusted** payment per enrolled person ("per capita") for all covered needs over a defined period. Repeated hospitalizations cause substantial financial losses, while preventing avoidable illness and utilization yields the largest potential gain (p265).
+| Payment model | Provider risk | Mechanism and trade-offs |
+| --- | --- | --- |
+| Fee-for-service | Minimal or none | Paid per service; no financial loss for extra care or poor outcomes. |
+| Upside (one-sided) risk | Low uncertainty | Earns pay-for-performance bonuses or shared savings without owing repayments; upside is typically limited. |
+| Downside and two-sided risk | Moderate to high | Refunds losses or faces penalties for missed benchmarks; combining rewards and penalties creates stronger incentives. |
+| Episode-based (bundled) payment | Episode-bounded | Single lump sum for a defined clinical episode; organization absorbs complications and readmissions. |
+| Full capitation | Highest risk | Fixed risk-adjusted per-capita payment for all covered needs; preventing hospitalizations yields largest gains. |
 
-Payment design also determines which clinical investments have a financial return: medication reconciliation can prevent harm within a short episode or a longitudinal capitated plan, whereas preventive interventions whose payoff takes years fall outside a brief surgical episode yet remain relevant under longitudinal capitation (p264–266).
+Under behavioral economics (prospect theory), people show **loss aversion** at a ratio of roughly 1.5 to 2.5. Consequently, payment penalties motivate behavior more strongly than equal bonuses. However, penalties can also provoke provider resentment.
+
+Payment timelines also shape clinical priorities. Medication reconciliation pays off within both short bundles and longitudinal capitation. By contrast, long-term preventive interventions fit longitudinal capitation better than brief surgical episodes.
 
 ### Quality measurement as a safeguard against stinting
 
-Quality measurement is essential in value-based care for **two** primary reasons (p265). First, maximizing patient outcomes relative to cost requires measuring whether patients actually benefit (p265). Second, under risk sharing or capitation, **without quality thresholds providers would face a financial incentive to "stint" on care**—withholding or denying beneficial services to keep payments (p265).
+Quality measurement serves **two primary purposes** in value-based care. First, maximizing outcomes relative to cost requires verifying true patient benefit. Second, risk-bearing or capitated groups might otherwise face incentives to "stint" on care. Quality thresholds prevent them from withholding beneficial services to retain payments.
 
 ### Care coordination
 
-Care coordination is defined as the **"deliberate organizing of patient-care activities and sharing information among all of the participants concerned with a patient's care to achieve safer and more effective care,"** with broader definitions adding social and community-based services (p265). <a href="?chapter=19#book-table-19-2">Table 19-2</a> divides coordination into **broad approaches** (teamwork, care management, medication management, health information technology, and the patient-centered medical home) and **specific activities** (establishing accountability and agreeing on responsibility, communicating and sharing knowledge, helping with transitions of care, assessing patient needs and goals, creating a proactive care plan, monitoring and follow-up including responding to changing needs, supporting patients' self-management goals, linking to community resources, and aligning resources with patient and population needs) (p266).
+Care coordination means **deliberately organizing patient-care activities and sharing information** among participants for safer, more effective care. Broader definitions incorporate social and community-based services alongside clinical care. <a href="?chapter=19#book-table-19-2">Table 19-2</a> divides coordination into broad approaches and specific operational activities.
 
-Effective coordination improves both sides of the value equation (p265–266). On the **efficiency and cost** side, patient navigators or community health workers help vulnerable postdischarge patients reach follow-up appointments—reducing adverse events and preventable readmissions—while sharing results across providers via **electronic health records (EHRs)** prevents duplicative blood tests and imaging that generate false-positive or clinically insignificant findings and trigger cascades of repeat or invasive testing (p266). On the **patient outcomes** side, regular medication reviews and reconciliation counter inappropriate prescribing and poor adherence, and connecting older adults to community services such as meal delivery or transportation to specialty visits supports better health (p266). Simply transmitting a discharge summary is not coordination unless medication changes, pending tests, and follow-up responsibilities are actively reconciled (p265–266).
+| Domain | Components |
+| --- | --- |
+| Broad approaches | Teamwork, care management, medication management, health information technology, and the patient-centered medical home. |
+| Specific activities | Establishing accountability, sharing knowledge, supporting transitions, assessing goals, creating proactive care plans, monitoring follow-up, supporting self-management, linking community resources, and aligning population resources. |
+
+Effective coordination improves both efficiency and clinical outcomes. On the cost side, patient navigators or community health workers help vulnerable postdischarge patients reach follow-up visits. This support reduces adverse events and preventable readmissions. Sharing results through **electronic health records (EHRs)** also prevents duplicate tests that trigger incidental findings and invasive cascades.
+
+On the outcome side, regular medication reconciliation counters inappropriate prescribing and poor adherence. Connecting older adults to meal delivery or specialty-visit transportation further supports health. Sending a discharge summary alone is not coordination. Teams must actively reconcile medication changes, pending tests, and follow-up duties.
 
 ### Population health management and risk stratification
 
-**Population health** means the health outcomes of groups of individuals, including the distribution of outcomes within the group, recognizing that health is heavily shaped by community conditions (p266). Organizations held accountable for population outcomes gain reason to invest upfront in preventive and community services that reduce costly downstream hospitalizations (p266). Geriatric examples include nutritionists and smoking-cessation support for lifestyle risks (physical inactivity, unhealthy diet, smoking), in-home fall-prevention modifications (such as shower and hallway grab bars) and exercise programs for fall risk, friendly visitor programs for loneliness and depression, medication reviews for polypharmacy, and disease-management tools such as remote glucose monitors (p266).
+**Population health** examines health outcomes across a group, including how outcomes are distributed and shaped by community conditions. Organizations accountable for population outcomes have reason to fund upstream preventive and community services that avert costly hospitalizations.
 
-Because **a relatively small proportion of older adults can account for the majority of health care costs**, population health programs rely on **risk stratification**—predictive models for hospitalizations, readmissions, injurious falls, and other costly events—to target tailored outreach to the highest-risk individuals rather than waiting for crises (p266). Risk scores prioritize finite resources, but clinicians must still identify the modifiable driver (such as medication harm, lack of home support, or transportation barriers) to choose an effective intervention (p266).
+| Target risk or need | Population health intervention |
+| --- | --- |
+| Physical inactivity, poor diet, smoking | Nutritionists and smoking-cessation support. |
+| Fall risk | Home modifications (shower and hallway grab bars) and exercise programs. |
+| Loneliness and depression | Friendly visitor programs. |
+| Polypharmacy | Structured medication reviews. |
+| Chronic disease monitoring | Tools such as remote glucose monitors. |
 
-<a href="?chapter=19#p264">pp264–266</a>
+A small fraction of older adults accounts for most health care spending. Programs therefore use **risk stratification** to predict hospitalizations, readmissions, and injurious falls. Predictive scores direct tailored outreach to high-risk patients before crises occur. Even with scores, clinicians must identify modifiable drivers like medication harm, missing home support, or transport barriers.
+
+<p class="section-sources">Sources: <a href="?chapter=19#p264">Hazzard pp. 264–266</a>; Harrison 22e, pp. 44, 3916.</p>
 
 ## Care-delivery and payment model archetypes
 
-Real-world value-based models combine risk sharing, coordination, and quality metrics in distinct ways (<a href="?chapter=19#book-table-19-3">Table 19-3</a>, p268–269). Reading any contract starts with **three questions**: who is accountable, what time period and services are covered, and what happens when spending differs from the benchmark (p265, p271–272).
+Real-world value-based models combine risk sharing, coordination, and quality metrics differently (<a href="?chapter=19#book-table-19-3">Table 19-3</a>). Evaluating any contract begins with **three key questions**:
+
+- Who is accountable?
+- What time period and services are covered?
+- How are differences from the spending benchmark settled?
 
 ### Comprehensive capitation and palliative care models
 
-**Full-capitation health plans and integrated frail-elder models** receive a risk-adjusted per-person budget covering an enrolled population's defined health needs (p265, p267–268). Freed from visit-by-visit billing, capitated models can fund flexible preventive and supportive benefits—such as care coordinators, fitness programs, meal delivery, vision and hearing services, transportation, home safety modifications, adult day services, and caregiver respite—to help frail, nursing-home-eligible older adults remain safely in the community (p267–268, p270). Structured models for institutional or community-dwelling frail elders center on an interdisciplinary team delivering annual comprehensive evaluations, individualized care plans with advance care planning, care-transition management, closing quality gaps, and accurate clinical documentation (p267, p270).
+**Full-capitation plans and integrated frail-elder models** receive a risk-adjusted per-person budget covering defined health needs. Freed from visit-based billing, these plans help nursing-home-eligible older adults stay safely in the community by funding:
 
-Evidence in <a href="?chapter=19#book-table-19-3">Table 19-3</a> highlights key trade-offs of capitation (p268). General capitated plans may reduce hospital admissions, readmissions, and postacute care use and improve some screenings and patient-reported outcomes, **yet enrollees at the end of life report worse quality care, patients with complex care needs disenroll at higher rates, evidence of success in complex patients is mixed, and overall cost savings remain ambiguous** (p268). Specialized capitated models for nursing-home residents or nursing-home-eligible community elders show early or possible reductions in hospitalizations and readmissions and higher hospice use, though more long-term outcome evidence is needed (p268).
+- Care coordinators and fitness programs
+- Meal delivery and transportation
+- Vision and hearing care
+- Home safety modifications, adult day services, and caregiver respite
 
-**Hospice care** provides comprehensive comfort-focused end-of-life services—pain and symptom management, medical, nursing, and social services, pain medications, durable medical equipment, aide and homemaker support, and spiritual and grief counseling—scaled by location and symptom intensity rather than curative treatment (p268, p270). Hospice use is often associated with **reductions in spending at the end of life** (p268). High palliative care need is not identical to formal hospice enrollment: older adults not electing hospice still benefit from symptom control and advance care planning within other models (p270).
+Structured frail-elder models center on an interdisciplinary team. Core duties include annual comprehensive evaluations, individualized care plans with advance care planning, and transition management. Teams also ensure quality-gap closure and accurate documentation.
 
-### Patient-centered medical homes and accountable care organizations
+General capitated plans may reduce admissions, readmissions, and postacute care use while improving screenings and patient-reported outcomes. However, enrollees near the end of life report worse care quality, and complex patients disenroll more often. Overall cost savings in general capitated plans remain ambiguous. Specialized frail-elder models show possible drops in hospitalizations and higher hospice use, though long-term evidence remains limited.
 
-A **patient-centered medical home (PCMH)** organizes primary care around **five** core attributes: **comprehensive care** (an interprofessional team including mental health professionals, social workers, and nutritionists), **patient-centeredness** (involving patients and caregivers), **coordinated care** (smooth transitions across settings), **accessible services** (extended in-person hours and varied communication channels), and **quality and safety** (disease registries and pay-for-performance) (p271). PCMHs typically operate under upside/one-sided risk—receiving per-patient per-month care management fees and quality bonuses atop FFS billing—and have been linked to **modest improvements in cancer screening and reductions in unnecessary emergency department visits**, with ambiguous cost savings (p268, p271).
+**Hospice care** delivers comfort-focused end-of-life services scaled by location and symptom intensity rather than curative treatment. Hospice use lowers end-of-life spending. Non-hospice older adults still benefit from palliative symptom control and advance care planning in other models. Covered hospice supports include:
 
-An **accountable care organization (ACO)** unites physicians, hospitals, and other providers to coordinate care (often aided by a shared EHR) and share accountability for quality and spending across an **attributed population** (p271). Whereas a PCMH typically operates at the level of a single outpatient primary care clinic, an ACO spans a broader provider network, and a clinic can provide PCMH functions within an ACO (p271). **Most ACOs still bill individual services on a fee-for-service schedule** while taking on one-sided (most common) or two-sided shared savings contingent on meeting quality thresholds (p271).
+- Pain and symptom control, plus analgesics
+- Medical, nursing, and social services
+- Durable medical equipment, aide help, and homemaker support
+- Spiritual and grief counseling
 
-**Attribution** determines which patients belong to the ACO (p271): **prospective attribution** assigns patients before the year based on prior-year care, supporting advance planning (though patients may still see outside clinicians), whereas **retrospective attribution** assigns patients at year-end based on where they actually received most of their care (p271). In available evidence, ACOs are associated with **modest spending reductions**, **minimal effects on quality outcomes**, and **large reductions in postacute care use**, and **physician-organization ACOs tend to perform better than hospital-based ACOs** (p269).
+### Patient-centered medical homes
+
+A **patient-centered medical home (PCMH)** reimagines primary care delivery. It organizes clinics around five core attributes:
+
+- **Comprehensive care:** an interprofessional team including mental health professionals, social workers, and nutritionists.
+- **Patient-centeredness:** active involvement of patients and caregivers.
+- **Coordinated care:** smooth transitions across clinical settings.
+- **Accessible services:** extended in-person hours and varied communication channels.
+- **Quality and safety:** disease registries and pay-for-performance tracking.
+
+PCMHs typically use one-sided risk, receiving monthly per-patient management fees and quality bonuses atop fee-for-service billing. They show modest cancer screening gains and fewer unnecessary emergency department visits, though cost savings remain ambiguous.
+
+### Accountable care organizations
+
+An **accountable care organization (ACO)** unites physicians, hospitals, and other providers to share quality and spending accountability. These networks serve an attributed population and often share an electronic health record. Unlike a single-clinic PCMH, an ACO spans a broader network that may include PCMH clinics. Most ACOs bill fee-for-service with one-sided (most common) or two-sided shared savings tied to quality thresholds.
+
+Patient **attribution** determines which patients belong to an ACO. Prospective attribution assigns patients before the year using prior-year care. This supports advance planning even when patients visit outside clinicians. Retrospective attribution assigns patients at year-end based on where they received most care.
+
+ACOs show modest spending reductions and minimal changes in care quality. They also achieve large reductions in postacute care use. Overall, physician-led ACOs generally outperform hospital-based ACOs.
 
 ### Episode-based bundled payments and institutional pay-for-performance
 
-**Bundled payment models** expand single-admission **diagnosis-related group (DRG)** hospital payment into a single lump sum covering an index procedure plus typically **90 days** of postdischarge care, including postacute rehabilitation and avoidable readmissions (p265, p272). Because the accountable organization bears unnecessary postdischarge costs, bundles foster partnerships between hospitals and postacute providers (p272). Evidence shows **significant spending reductions for lower-extremity joint replacement without adverse impact on quality**—driven largely by reduced institutional postacute care and substitution with less costly postacute settings—whereas **evidence for other clinical conditions is mixed**, and voluntary programs tend to attract already high-performing providers (p269, p272).
+**Bundled payment models** expand single-admission diagnosis-related group (DRG) payment into a fixed lump sum. This lump sum covers an index procedure plus typically 90 days of postdischarge care. Because the accountable group absorbs postacute rehabilitation and avoidable readmission costs, bundles foster partnerships with postacute providers.
 
-**Hospital, outpatient, and postacute pay-for-performance and readmission penalty programs** layer two-sided bonuses or payment penalties atop underlying FFS billing based on metrics such as hospital-acquired infections, condition-specific mortality (acute myocardial infarction, heart failure, pneumonia), readmission rates, spending, patient experience, and EHR interoperability—without mandating built-in care-coordination or population-health infrastructure (p269, p271–272). Hospital programs have been linked to **reduced readmissions** and modest patient-experience gains, **but raise serious concerns of disproportionately penalizing safety-net hospitals and providers with complex patient panels, alongside ambiguous evidence that readmission penalties may be associated with increased mortality** (p269). Evidence remains limited that outpatient or nursing-facility readmission value-based purchasing programs improve patient outcomes or reduce spending (p269).
+Lower-extremity joint replacement bundles achieve significant spending reductions without harming quality. Savings come largely from shifting away from institutional postacute care. Evidence for other conditions remains mixed, and voluntary bundles tend to attract high-performing providers.
 
-<a href="?chapter=19#p267">pp267–272</a>
+**Pay-for-performance and readmission penalty programs** layer two-sided bonuses or penalties atop fee-for-service billing. These programs operate across hospitals, outpatient clinics, and postacute facilities without mandating coordination infrastructure. Tracked metrics include:
+
+- Hospital-acquired infections and readmissions
+- Mortality for acute myocardial infarction, heart failure, and pneumonia
+- Spending, patient experience, and electronic health record interoperability
+
+Hospital programs lower readmissions and modestly improve patient experience. However, they risk disproportionately penalizing safety-net hospitals and complex patient panels. Hospital programs also show mixed evidence of higher mortality. Evidence remains limited that outpatient or nursing-facility readmission programs improve outcomes or reduce spending.
+
+| Model archetype | Risk & payment design | Key evidence summary |
+| --- | --- | --- |
+| Full capitation (general) | Risk-adjusted per-capita budget | Fewer admissions and postacute visits; worse end-of-life ratings, higher complex-patient disenrollment, ambiguous savings. |
+| Frail-elder capitation | Risk-adjusted budget + team care | Possible drops in hospitalizations and higher hospice use; more long-term data needed. |
+| Hospice | Comfort-focused end-of-life benefit | Lower end-of-life spending; complements non-hospice palliative care. |
+| PCMH | Fee-for-service + monthly fee + upside bonus | Modest cancer screening gains and fewer emergency visits; ambiguous savings. |
+| ACO | Fee-for-service + one- or two-sided shared savings | Modest savings, minimal quality change, large drop in postacute care; physician ACOs outperform hospital ACOs. |
+| Bundled payment | DRG + ~90-day postdischarge lump sum | Clear savings in joint replacement without quality loss; mixed evidence in other conditions. |
+| Institutional pay-for-performance | Fee-for-service + two-sided metric bonuses/penalties | Lower hospital readmissions; risks penalizing safety-net hospitals, mixed mortality signal. |
+
+<p class="section-sources">Sources: <a href="?chapter=19#p267">Hazzard pp. 267–272</a> (also p. 265).</p>
 
 ## Quality measurement and implementation in geriatric care
 
 ### Donabedian's framework: structure, process, and outcomes
 
-**Donabedian** defines high-quality medical care as care expected to achieve **the best balance of health benefits and risks** (improving health or preventing decline), spanning both **interpersonal** and **technical** care (p272). Technical care is evaluated across **three domains** (p272–273):
+Donabedian defines high-quality medical care as care expected to achieve **the best balance of health benefits and risks**. This definition spans both interpersonal and technical care. Technical quality is evaluated across three domains: structure, process, and outcomes.
 
-1. **Structure** reflects relatively stable traits of providers, tools, physical environment, and organization—such as physician board certification, hospital or plan accreditation, EHRs and **computerized provider order entry (CPOE)**, or level 1 trauma center designation (requiring 24-hour in-house general surgery coverage, a minimum annual trauma volume, and a comprehensive quality assessment program). Structural measures are relatively easy to collect, but because structures change slowly they fit **periodic** rather than continuous quality improvement (p272).
-2. **Process** measures what clinicians do for patients—for example, prescribing **β-blockers after acute myocardial infarction (AMI)**, offering annual influenza vaccination, colorectal cancer screening via **fecal occult blood test (FOBT)** or colonoscopy, or yearly diabetic foot examinations. Process measures can be tracked in **real time** or over short periods to close care gaps, though many require chart abstraction or clinical registries rather than simple claims data (p272–273).
-3. **Outcomes** assess a person's health state and are often considered the **"gold standard"** because they directly measure health; however, because non-health-system factors and baseline illness shape outcomes, **outcome measures must be risk-adjusted** (p273).
+Structural and process measures are valid only when evidence links them to better outcomes. For example, beta-blockers after acute myocardial infarction (AMI) reduce recurrent infarction, sudden-death arrhythmias, and overall mortality. Even strong structure and process cannot guarantee a good outcome.
 
-Any structural or process measure is valid only when evidence links it to favorable outcomes (for instance, post-AMI β-blockers reduce recurrent myocardial infarction, arrhythmias including sudden death, and mortality), and even strong structure and process do not guarantee a good outcome (p272–273; Harrison 22e, p43).
+| Donabedian domain | What it evaluates | Examples and tracking cadence |
+| --- | --- | --- |
+| Structure | Stable traits of providers, tools, facilities, and organization | Board certification, accreditation, electronic health records, computerized provider order entry (CPOE), and level 1 trauma center standards (24-hour in-house general surgery, minimum trauma volume, quality program); suited to periodic review. |
+| Process | Clinical actions delivered to patients | Post-AMI beta-blockers, annual influenza vaccination, fecal occult blood test (FOBT) or colonoscopy screening, and yearly diabetic foot exams; tracked in real time, often requiring chart or registry review. |
+| Outcomes | Patient health state ("gold standard") | Direct clinical events or patient-reported health; must be risk-adjusted for baseline illness and non-health-system factors. |
 
-Outcomes split into **two categories** (p273): **patient health (patient-centered) outcomes** include clinician-ascertained events (myocardial infarction, stroke, death) and **patient-reported outcomes (PROs)** that patients feel or observe directly (**pain, function, urinary incontinence**); **indirect (intermediate or proxy) outcomes** include **clinical parameters** (**blood pressure, blood glucose, HbA1c, lipid levels**) and **utilization proxies** (**hospital admissions, 30-day readmissions, emergency room [ER] visits**) (p273). Elevated blood pressure is usually asymptomatic yet predicts stroke, myocardial infarction, and kidney failure, validating blood pressure control as an indirect outcome; similarly, an asthma ER visit or 30-day readmission acts as a proxy for worsened health, though utilization counts alone cannot reveal symptoms or separate an appropriate rescue admission from failed follow-up (p273). Operationalizing any quality measure requires defining **what** is measured, **who** is in the denominator (and exclusions), the **time frame**, and the **data source** (patient report, medical records, or administrative claims) (p273).
+Outcomes fall into **two distinct categories** that require careful interpretation. Operationalizing any quality measure requires specifying four details:
+
+- What is being measured
+- Who belongs in the denominator, including exclusions
+- The measurement time frame
+- The data source, such as patient reports, medical records, or administrative claims
+
+| Outcome category | Subtypes | Examples and limitations |
+| --- | --- | --- |
+| Patient-centered outcomes | Clinician-ascertained events and patient-reported outcomes (PROs) | Myocardial infarction, stroke, death; pain, function, and urinary incontinence. |
+| Indirect (proxy) outcomes | Clinical parameters and utilization proxies | Blood pressure, glucose, HbA1c, and lipids; hospital admissions, 30-day readmissions, and emergency room (ER) visits. |
+
+Blood pressure control is a valid indirect outcome because asymptomatic hypertension predicts stroke, myocardial infarction, and kidney failure. By contrast, utilization proxies like 30-day readmissions or asthma ER visits only reflect worsened health. They cannot reveal patient symptoms or distinguish a needed rescue admission from failed follow-up.
 
 ### Why quality measurement is harder in older adults
 
-Although conditions such as pneumonia, myocardial infarction, stroke, and diabetes share many measures across adult ages, geriatric quality measurement faces **three distinctive challenges** (p273–274):
+Standard measures apply across ages for pneumonia, myocardial infarction, stroke, and diabetes. However, geriatric quality measurement faces **three distinctive challenges**:
 
-- **Historically under-measured geriatric conditions:** Conditions far more common in older adults—**dementia, falls, urinary incontinence, hearing impairment, and end-of-life care**—historically had few or no established quality measures (p273).
-- **Differing time horizons:** The time needed to reap preventive benefit can outlast remaining life expectancy. Tight glucose control pays off only after many years: it may suit a **50-year-old** with **25 or more years** of life expectancy, but makes less sense at **age 75**, when fewer complications in **5 to 10 years** may be offset by **immediate risks of hypoglycemia** (p273)—a risk doubled for emergency visits at age 75 or older (Harrison 22e, p3882).
-- **Multimorbidity:** Multiple coexisting conditions are the rule in older adults. Applying single-disease guidelines for diabetes or heart failure alongside osteoporosis, osteoarthritis, ischemic heart disease, and mild cognitive impairment introduces **drug–disease interactions**, **drug–drug interactions**, and impractical overlapping nonpharmacologic demands (p273–274). An individualized, person-centered plan—aligned with the geriatric **5Ms** (mentation, medication, mobility, multicomplexity, and what matters most; Harrison 22e, p3876)—can deliver higher value than rigid adherence to a disease-specific target (p273–274).
+- **Historically under-measured conditions:** Common geriatric syndromes traditionally lacked established quality measures. Examples include dementia, falls, urinary incontinence, hearing impairment, and end-of-life care.
+- **Differing time horizons:** Tight glucose control takes years to yield benefit. This suits a 50-year-old with 25 or more years of life expectancy. At age 75, fewer complications over 5 to 10 years may be outweighed by immediate hypoglycemia. Emergency visits for hypoglycemia double at age 75 or older.
+- **Multimorbidity:** Patients often pair diabetes or heart failure with osteoporosis, osteoarthritis, ischemic heart disease, and mild cognitive impairment. Applying every single-disease guideline creates drug-disease interactions, drug-drug interactions, and impractical nonpharmacologic demands.
+
+Aligning care with the geriatric **5Ms** often delivers higher value than rigid single-disease targets. These 5Ms are mentation, medication, mobility, multicomplexity, and what matters most.
 
 ### Improving quality and safety: implementation science
 
-There is **no universal cookbook** for improving quality and safety: interventions are **context-sensitive** and depend on leadership support and local internal and external factors (p274). The **Consolidated Framework for Implementation Research (CFIR)** (<a href="?chapter=19#book-table-19-4">Table 19-4</a>, p274) organizes implementation into **five major domains**:
+Quality improvement has no universal cookbook because interventions are context-sensitive. Success relies on leadership support plus local internal and external factors. The **Consolidated Framework for Implementation Research (CFIR)** organizes these determinants into five domains. See <a href="?chapter=19#book-table-19-4">Table 19-4</a> for details.
 
-1. **Intervention characteristics:** intervention source, evidence strength and quality, relative advantage, adaptability, trialability, complexity, design quality and packaging, and cost (p274).
-2. **Outer setting:** patient needs and resources, cosmopolitanism (external networking), peer pressure, and external policies and incentives (p274).
-3. **Inner setting:** structural characteristics, networks and communications, organizational culture, and implementation climate (p274).
-4. **Characteristics of individuals:** knowledge and beliefs about the intervention, self-efficacy, individual stage of change, individual identification with the organization, and other personal attributes (p274).
-5. **Process:** planning, engaging, executing, and reflecting and evaluating (p274).
+| CFIR domain | Key elements |
+| --- | --- |
+| Intervention characteristics | Source, evidence strength and quality, relative advantage, adaptability, trialability, complexity, design quality, and cost. |
+| Outer setting | Patient needs and resources, external networking (cosmopolitanism), peer pressure, and external policies and incentives. |
+| Inner setting | Structural traits, networks and communications, organizational culture, and implementation climate. |
+| Characteristics of individuals | Knowledge and beliefs, self-efficacy, stage of change, organizational identification, and personal attributes. |
+| Process | Planning, engaging, executing, and reflecting and evaluating. |
 
-A care-coordination program requiring pharmacist medication review will fail if inner-setting staffing and workflows are unfunded even when electronic referrals work cleanly (p274). Quality improvement theory similarly favors raising aggregate system performance over punishing outliers, using rapid-cycle **Plan-Do-Check-Act (PDCA)** testing and multidisciplinary **Chronic Care Model** teams (where team changes and case managers yielded the strongest outpatient glycemic gains; Harrison 22e, p43–44).
+For example, a pharmacist medication-review program fails if inner-setting staffing remains unfunded, even with smooth electronic referrals. Quality improvement theory favors raising aggregate system performance over punishing outliers. Teams apply rapid-cycle **Plan-Do-Check-Act (PDCA)** testing and multidisciplinary Chronic Care Model workflows. In outpatient diabetes care, team changes and case managers produced the strongest glycemic gains.
 
-<a href="?chapter=19#p272">pp272–274</a>
+<p class="section-sources">Sources: <a href="?chapter=19#p272">Hazzard pp. 272–274</a>; Harrison 22e, pp. 43–44, 3876, 3882.</p>
 
 ## Current challenges: measurement burden and risk adjustment
 
 ### Measurement burden and counterproductive targets
 
-A single hospital or practice may answer simultaneously to value-based purchasing, an ACO, and bundled payments—each carrying different quality metrics, spending targets, and administrative workflows (p274). Meeting multiple overlapping reporting schemes consumes substantial clinician time and administrative resources, underscoring the need to harmonize metrics across programs so documentation does not crowd out direct patient care (p274). Shifting from error-prone administrative claims to validated **electronic clinical quality metrics (ECQMs)** extracted from EHRs can improve accuracy, though poorly designed incentives remain vulnerable to **gaming** and diverting attention away from unmeasured aspects of care (Harrison 22e, p45).
+A single hospital or practice may simultaneously answer to value-based purchasing, an accountable care organization, and bundled payments. Each program imposes separate metrics and workflows. Overlapping reporting demands consume clinician time and administrative resources. Therefore, **metric harmonization** is essential so documentation does not crowd out direct patient care.
 
-Rigid single-disease metrics can also actively harm multimorbid older adults and those with life-limiting illness: tightly controlling diabetes or hypertension in these patients is not evidence-based and can drive **hypoglycemia and its consequences, hypotension, near-syncope, and falls** (p274).
+Shifting from error-prone administrative claims to validated **electronic clinical quality metrics (ECQMs)** from health records improves accuracy. Even so, poorly designed incentives invite gaming and divert attention from unmeasured care. In multimorbid or seriously ill older adults, rigid single-disease diabetes or hypertension targets lack evidence. Such rigid targets can cause hypoglycemia, hypotension, near-syncope, and falls.
 
 ### Risk adjustment, coding specificity, and equity
 
-**Risk adjustment** is the statistical process that accounts for enrollees' underlying health status and expected spending when setting quality and spending benchmarks (p274). **Quality thresholds and risk adjustment solve distinct problems:** quality thresholds guard against withholding beneficial services (stinting), whereas **risk adjustment counters the incentive to "cherry-pick" healthier patients and avoid sicker, higher-cost patients** (p265, p274–275).
+**Risk adjustment** statistically accounts for baseline health status and expected spending when setting benchmarks. Quality thresholds and risk adjustment solve distinct problems. Quality thresholds guard against stinting on beneficial care. Risk adjustment counters the incentive to "cherry-pick" healthier patients and avoid sicker ones.
 
-Risk-adjustment algorithms typically account for age, sex, and documented chronic conditions and complications, assigning greater weight to more complex or complicated illness so organizations caring for sicker populations receive higher expected-spending or risk-adjusted benchmarks (p274–275). Documented clinical specificity therefore shapes payment and quality comparisons—making accurate coding consequential while also exposing systems to administrative distortions (p274–275).
+Risk-adjustment algorithms typically incorporate age, sex, and documented chronic conditions and complications. These models weight complex illness more heavily. Organizations serving sicker populations therefore receive higher expected-spending benchmarks. Documented clinical specificity directly affects both payment and performance scores.
 
-In practice, however, **risk adjustment is imperfect** and brings three major equity and integrity challenges (p275). First, even with risk adjustment, organizations caring for complex patients are still disproportionately penalized because diagnostic codes miss frailty, functional impairment, and postdischarge access barriers (p269, p275). Second, while traditional algorithms adjust for age, sex, and chronic conditions, growing evidence supports incorporating **social risk factors** such as **socioeconomic status**—while taking care not to adjust away remediable disparities without investigating them (p275). Third, linking payments and scores to coded severity creates a risk of **upcoding**, or administratively making patients appear sicker than they are to boost payments or quality scores (p275).
+| Risk-adjustment limitation | Equity and integrity consequence |
+| --- | --- |
+| Unmeasured clinical complexity | Diagnostic codes miss frailty, functional impairment, and postdischarge access barriers, still penalizing complex panels. |
+| Missing social risk factors | Growing evidence supports adjusting for factors such as socioeconomic status, provided remediable disparities are investigated rather than masked. |
+| Upcoding incentives | Tying payment and scores to coded severity tempts organizations to exaggerate illness on paper for higher pay or ratings. |
 
-<a href="?chapter=19#p274">pp274–275</a>
+<p class="section-sources">Sources: <a href="?chapter=19#p274">Hazzard pp. 274–275</a> (also pp. 265, 269); Harrison 22e, p. 45.</p>
+
+## Book quirks
+
+- Table 19-1 presents 10 American Geriatrics Society Choosing Wisely recommendations, but a typesetting error duplicates item 1 verbatim as item 2 (p264).
+- Figure 19-2 contains a typographical error, printing "Free-for-Service" instead of fee-for-service (p265).
 
 ## Key numbers
 
-**Value and low-value care**
+| Number | What it means | Asked? |
+| --- | --- | --- |
+| HbA1c <7.5% (58 mmol/mol) | AGS: avoid non-metformin drugs below this in most older adults | — |
+| HbA1c <7.0–7.5% / <8.0% | Targets for healthy vs complex/intermediate older adults; prioritize avoiding hypoglycemia | — |
+| Age ≥75 years | Emergency hypoglycemia visits double; tight glucose benefit takes 5–10 years | — |
+| 90 days | Typical postdischarge bundled-payment window expanding diagnosis-related group (DRG) payment | — |
+| 30 days | Standard hospital readmission outcome interval in Donabedian quality measurement | — |
+| 10 AGS items | Choosing Wisely: avoid dementia feeding tubes, antipsychotics, sedative-hypnotics, asymptomatic bacteriuria treatment | — |
+| 1.5–2.5 | Loss-aversion ratio: financial penalties motivate change more strongly than equal bonuses | — |
+| 3 / 5 domains | Donabedian (structure, process, outcomes) and CFIR (5 implementation framework domains) | — |
+| 4 core elements | Value-based payment: risk sharing, quality metrics, care coordination, population health | — |
 
-- Choosing Wisely: **over 90** medical societies; AGS list **10** recommendations (printed table duplicates item 1 at item 2) (p264).
-- Glycemic threshold (AGS): avoid non-metformin drugs for **HbA1c below 7.5%** (58 mmol/mol) in most older adults (p264); current practice (ADA, 2026): **below 7.0% to 7.5%** (<53–58 mmol/mol) healthy, **below 8.0%** (<64 mmol/mol) complex/intermediate, avoid HbA1c reliance in very complex/poor health.
-
-**Risk sharing and payment models**
-
-- Core features of value-based models: **4** (financial risk sharing, quality measurement, care coordination, population health management) (p264–266).
-- Typical episode-based bundle window (lower-extremity joint replacement): up to **90 days** postdischarge (p265, p272).
-- Behavioral economics loss-aversion ratio: **1.5 to 2.5** (Harrison 22e, p3916).
-
-**Quality measurement, implementation, and risk adjustment**
-
-- Donabedian technical domains: **3** (structure, process, outcomes); common utilization proxy: **30-day** readmission (p272–273).
-- Tight glucose time horizon: **age 50** (**25 or more years** life expectancy) versus **age 75** (**5 to 10 years** to benefit vs immediate hypoglycemia; **2×** emergency-visit hypoglycemia risk at age 75 or older) (p273; Harrison 22e, p3882).
-- CFIR implementation domains: **5** (p274).
+<p class="section-sources">Sources: <a href="?chapter=19#p263">Hazzard p. 263–275</a></p>
 
 ## Test yourself
 
@@ -182,91 +291,91 @@ No past-exam questions are currently linked to this chapter.
 
 <details class="study-self-check" data-check-key="19s:1"><summary>What two elements determine value in the chapter's framework?</summary>
 
-<strong>Patient health outcomes</strong> (the numerator in the Porter model) and the <strong>cost of achieving those outcomes</strong> (the denominator), centered on what matters to the patient (p263).
+<strong>Patient health outcomes and their cost</strong> determine value (outcomes divided by cost), focusing care delivery on what matters to the patient. (p263)
 
 </details>
 
 <details class="study-self-check" data-check-key="19s:2"><summary>Why does providing fewer services fail as a measure of value by itself?</summary>
 
-Providing fewer services can either eliminate low-value care or withhold effective, beneficial care; cost containment without attention to value can harm patient health outcomes, so <strong>outcomes and cost must be evaluated together</strong> (p263–265).
+<strong>Fewer services may withhold beneficial care</strong>, not just low-value care; cutting costs without evaluating patient outcomes can directly harm health. (p263–265)
 
 </details>
 
 <details class="study-self-check" data-check-key="19s:3"><summary>What distinguishes one-sided from two-sided financial risk?</summary>
 
-<strong>One-sided (upside) risk</strong> rewards providers financially for meeting quality and spending benchmarks without liability to repay losses. <strong>Two-sided risk</strong> combines upside rewards with <strong>downside risk</strong>, meaning the organization may owe refunds or face payment penalties if it misses its targets (p265).
+<strong>Two-sided risk adds downside repayment penalties</strong> to upside rewards; one-sided risk only rewards meeting benchmarks without liability for losses. (p265)
 
 </details>
 
 <details class="study-self-check" data-check-key="19s:4"><summary>What is the unit of payment in a bundled episode versus full capitation?</summary>
 
-A <strong>bundled (episode-based) payment</strong> pays a single lump sum for all related care during a defined clinical episode (typically including up to <strong>90 days</strong> postdischarge). <strong>Full capitation</strong> pays a fixed risk-adjusted amount per enrolled person ("per capita") to cover all defined care needs over a specified period (p265, p272).
+<strong>A clinical episode versus per enrolled person</strong>: bundles pay one sum (up to 90 days postdischarge); capitation pays fixed risk-adjusted per-capita amounts. (p265, p272)
 
 </details>
 
 <details class="study-self-check" data-check-key="19s:5"><summary>Why must savings and capitation contracts include quality thresholds?</summary>
 
-Without baseline quality thresholds, risk-bearing providers face a financial incentive to <strong>"stint" on care</strong>—cutting back or denying beneficial services to retain payments. Quality thresholds verify that patients achieve beneficial outcomes while guarding against under-provision (p265, p271).
+<strong>They prevent stinting on beneficial care</strong>; without quality thresholds, providers have financial incentives to withhold needed services to retain payments. (p265, p271)
 
 </details>
 
 <details class="study-self-check" data-check-key="19s:6"><summary>How does risk adjustment affect a spending or quality benchmark?</summary>
 
-It statistically accounts for enrollees' underlying illness burden and expected spending when setting benchmarks, raising payments or adjusting expected outcomes for sicker patients so organizations have less incentive to <strong>"cherry-pick"</strong> healthier patients and avoid complex ones (p274–275).
+<strong>It adjusts benchmarks for patient illness burden</strong>, raising expected spending or adjusting outcomes for sicker enrollees to discourage cherry-picking healthier patients. (p274–275)
 
 </details>
 
 <details class="study-self-check" data-check-key="19s:16"><summary>Which low-value practices in older adults are highlighted by the American Geriatrics Society Choosing Wisely list?</summary>
 
-Avoiding percutaneous feeding tubes in advanced dementia (offer <strong>oral assisted feeding</strong>); avoiding drugs other than metformin to push <strong>HbA1c below 7.5%</strong> (58 mmol/mol) in most older adults; avoiding benzodiazepines or other sedative-hypnotics as first choice for insomnia, agitation, or delirium; not treating asymptomatic bacteriuria; periodically reassessing cholinesterase inhibitors for cognitive benefit and gastrointestinal effects; weighing life expectancy, overdiagnosis, and overtreatment before cancer screening; avoiding prescription appetite stimulants or high-calorie supplements in anorexia or cachexia (instead optimizing social support, stopping interfering drugs, providing appealing food/assistance, and clarifying goals); reviewing the drug regimen before prescribing; and avoiding physical restraints for delirium (p264). In current practice (Harrison 22e, p3878), the genuine second AGS item—omitted by a printing duplication in the book—advises <strong>against antipsychotics as first choice for behavioral and psychological symptoms of dementia</strong>.
+<strong>Avoid feeding tubes, antipsychotics, benzodiazepines, restraints, and non-metformin HbA1c &lt;7.5%</strong> (58 mmol/mol), asymptomatic bacteriuria treatment, appetite stimulants, and unreviewed drugs, preventing harm. (p264)
 
 </details>
 
 <details class="study-self-check" data-check-key="19s:17"><summary>How do care coordination and population health risk stratification work together in value-based care?</summary>
 
-<strong>Care coordination</strong> reduces cost by preventing duplicative testing (and false-positive follow-up cascades) through shared electronic health records and aiding postdischarge follow-up via navigators or community health workers, while improving outcomes through medication reconciliation and linkage to meals or transportation (p265–266). Because a <strong>relatively small proportion of older adults can account for the majority of costs</strong>, <strong>population health risk stratification</strong> uses predictive models (for hospitalizations, readmissions, and injurious falls) to target those high-need patients with proactive, tailored interventions (p266).
+<strong>Risk stratification targets high-need patients</strong> so care coordination can deliver shared records, medication reconciliation, and postdischarge support, improving outcomes while curbing duplicative spending. (p265–266)
 
 </details>
 
 <details class="study-self-check" data-check-key="19s:18"><summary>Why can rigid single-disease targets harm multimorbid older adults, and what five domains govern quality-improvement implementation?</summary>
 
-Tight targets for diabetes or hypertension require years to yield benefit—making sense at <strong>age 50</strong> with 25 or more years' life expectancy, but less at <strong>age 75</strong>, where potential benefit in 5 to 10 years may be offset by immediate <strong>hypoglycemia, hypotension, near-syncope, and falls</strong>, compounded by drug–drug and drug–disease interactions (p273–274). Because improvement is context-sensitive with no universal cookbook, the <strong>Consolidated Framework for Implementation Research (CFIR)</strong> evaluates <strong>five domains</strong>: intervention characteristics, outer setting, inner setting, characteristics of individuals, and process (p274).
+<strong>Delayed 5–10-year benefits risk immediate hypoglycemia and falls</strong>; CFIR evaluates intervention, outer setting, inner setting, individuals, and process for context-sensitive change. (p273–274)
 
 </details>
 
 <details class="study-self-check" data-check-key="19s:10"><summary>What is the organizational difference between a patient-centered medical home and an accountable care organization?</summary>
 
-A <strong>patient-centered medical home (PCMH)</strong> organizes comprehensive, accessible, coordinated primary care, typically within a single outpatient clinic. An <strong>accountable care organization (ACO)</strong> brings together a broader network of physicians, hospitals, and other providers with shared responsibility for quality and spending across an attributed population (p271).
+<strong>PCMHs coordinate single-clinic primary care; ACOs link multi-provider networks</strong> of physicians and hospitals sharing responsibility for an attributed population's quality and spending. (p271)
 
 </details>
 
 <details class="study-self-check" data-check-key="19s:11"><summary>How does prospective attribution differ from retrospective attribution in an accountable care organization?</summary>
 
-<strong>Prospective attribution</strong> uses prior-year care utilization to assign patients before the performance year begins, allowing advance care planning (though patients may still seek care elsewhere). <strong>Retrospective attribution</strong> assigns patients at the end of the year based on which organization provided the majority of their care (p271).
+<strong>Prospective assigns patients before the year; retrospective assigns afterward</strong>, using prior utilization to enable advance planning versus end-of-year majority-care tracking. (p271)
 
 </details>
 
 <details class="study-self-check" data-check-key="19s:12"><summary>Can an accountable care organization that bills individual visits still share savings?</summary>
 
-<strong>Yes.</strong> Most ACOs continue to operate on an underlying <strong>fee-for-service</strong> billing schedule while taking on one-sided or two-sided risk to share savings if they meet spending and quality benchmarks for their attributed population (p271).
+<strong>Yes, most bill fee-for-service</strong> while assuming one-sided or two-sided risk to share savings when meeting spending and quality benchmarks. (p271)
 
 </details>
 
 <details class="study-self-check" data-check-key="19s:13"><summary>What three technical domains does Donabedian's quality framework evaluate, and how do they differ in measurement utility?</summary>
 
-<strong>Structure</strong> (stable provider, tool, and organizational traits such as accreditation or electronic health records—easy to measure but suited to <strong>periodic</strong> rather than continuous assessment), <strong>process</strong> (what clinicians do, such as post-infarction β-blockers or diabetic foot exams—usable in <strong>real time</strong> to close care gaps), and <strong>outcomes</strong> (the patient's health state—considered the gold standard, but requiring <strong>risk adjustment</strong>) (p272–273).
+<strong>Structure, process, and outcomes</strong>: structure suits periodic checks; process allows real-time gap closure; outcomes are the gold standard but require risk adjustment. (p272–273)
 
 </details>
 
 <details class="study-self-check" data-check-key="19s:14"><summary>Why is urinary incontinence a different kind of endpoint from blood pressure?</summary>
 
-Urinary incontinence—like pain or physical function—is a <strong>patient-reported outcome (PRO)</strong> that patients directly feel or observe. Blood pressure is an <strong>indirect (intermediate or proxy) clinical outcome</strong> that most patients cannot feel but that predicts later direct events such as stroke, myocardial infarction, and kidney failure (p273).
+<strong>Incontinence is a patient-reported outcome; blood pressure is a proxy</strong>: patients directly experience incontinence, whereas asymptomatic blood pressure predicts later stroke or infarction. (p273)
 
 </details>
 
 <details class="study-self-check" data-check-key="19s:15"><summary>Why might uniformly applied hospital penalties fall disproportionately on safety-net facilities?</summary>
 
-Patient health status, multimorbidity, frailty, and social context strongly influence outcomes such as readmissions. Because real-world <strong>risk adjustment is imperfect</strong> and often omits <strong>social risk factors</strong> (such as socioeconomic status), organizations caring for sicker or socially disadvantaged populations can be disproportionately penalized—and risk adjustment must also guard against <strong>upcoding</strong> (p269, p274–275).
+<strong>Imperfect risk adjustment omits social risk and frailty</strong>; facilities treating disadvantaged, multimorbid patients face higher readmissions and disproportionate penalties unless adjusted cleanly. (p269, p274–275)
 
 </details>
 

@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v558",
+      "date": "2026-12-09",
+      "changes": [
+        "Shorter reading-comfort study summaries with tables and book figures, 1,001 5-second memory hooks, concise flashcards, and tighter exam explanations."
+      ]
+    },
+    {
       "version": "v557",
       "date": "2026-12-09",
       "changes": [

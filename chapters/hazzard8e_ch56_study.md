@@ -8,260 +8,397 @@ Rising global life expectancy has made cognitive decline and dementia an urgent 
 
 ### Normal aging, mild cognitive impairment, and dementia
 
-Cognitive change across later life spans a spectrum from normal aging to **mild cognitive impairment (MCI)** and dementia (<a href="?chapter=56#book-figure-56-1">Figure 56-1</a>, p836). Normal age-related cognitive decline most typically affects **working memory** as well as **short-term and delayed memory recall**, while a smaller group also experiences reduced **information processing speed** and **spatial memory**. Most of this decline appears **after age 60**, with minimal or nonexistent changes between ages **20 and 60** (p836). Functional magnetic resonance imaging (fMRI) and positron emission tomography (PET) suggest that age-related cognitive decline might reflect progressive volume loss in specialized memory-forming and processing brain areas, and parallel declines in nonhuman primates, dogs, rats, and mice point to intrinsic aging processes (p836).
+Cognitive change spans normal aging, **mild cognitive impairment (MCI)**, and dementia (<a href="?chapter=56#book-figure-56-1">Figure 56-1</a>). Normal aging mainly affects working memory, short-term recall, and delayed memory recall. A smaller group also shows slower information processing speed and reduced spatial memory.
 
-Globally, dementia prevalence is expanding rapidly as more people survive into older age: an estimated **over 20 million** people lived with dementia in **2000**, projected to **exceed 100 million** by **2040** with **5 million** new cases annually. Because improving economic and social conditions are lengthening lifespans in lower-income regions, projected increases are **almost 100%** in developed countries and **over 300%** in developing countries (p836).
+Most normal decline appears **after age 60**, with minimal or nonexistent change between ages 20 and 60. Functional magnetic resonance imaging (fMRI) and positron emission tomography (PET) suggest progressive volume loss in memory-processing regions. Parallel deficits in nonhuman primates, dogs, rats, and mice point to intrinsic aging processes.
 
-Mild cognitive impairment (MCI) is a transitional stage marked by measurable cognitive deficits greater than expected for age and more evident structural brain changes. **At diagnosis, patients with MCI generally retain independence and function normally in society**, whereas dementia interferes with everyday functioning and increases mortality (p836). **Healthy aging itself produces gray-matter atrophy, so imaging alone never establishes disease; comprehensive clinical evaluation of cognition and daily function separates normal aging, MCI, and dementia** (p835–837). Patients with MCI face a high risk of progression to dementia—most typically **Alzheimer disease (AD)**—with an **annual conversion rate of 10% to 15%** (p836). Treat that figure as a group estimate rather than an individual timetable: follow cognition and independence over time while addressing modifiable lifestyle and medical risk factors (detailed below), which might help delay conversion (p836–837).
+Global dementia prevalence is expanding rapidly as more people reach older age. Cases are projected to climb from **over 20 million** in 2000 to over 100 million by 2040. About 5 million new cases arise each year. Projected increases are nearly 100% in developed countries versus over 300% in developing countries with lengthening lifespans.
+
+### Distinguishing MCI from normal aging and dementia
+
+Mild cognitive impairment causes measurable cognitive deficits beyond age expectations alongside clearer structural brain changes. Dementia disrupts daily function and increases mortality. In contrast, **patients with MCI generally retain independence and function normally in society** at diagnosis. Because healthy aging also causes gray-matter atrophy, clinical cognitive and functional assessment, never imaging alone, separates these states.
+
+Patients with MCI face an **annual conversion rate of 10% to 15%** to dementia, typically Alzheimer disease (AD). Treat that rate as a group estimate rather than an individual timetable. Follow cognition and independence over time while addressing modifiable risk factors that might delay progression.
 
 ### Synaptic plasticity: long-term potentiation and depression
 
-Learning and memory depend on **synaptic plasticity**—the brain's ability to reorganize, develop, and prune neural pathways—mediated by two complementary cellular processes (p836). In **long-term potentiation (LTP)**, a rapid influx of calcium into the neuron triggers intracellular signaling cascades that boost protein transcription, translation, and insertion of new membrane receptors, strengthening excitability. In **long-term depression (LTD)**, opposite signaling internalizes receptors back into the cell and weakens excitability (p836).
+Learning and memory depend on **synaptic plasticity**, the ability to reorganize, develop, and prune neural pathways. In long-term potentiation (LTP), rapid neuronal calcium influx boosts protein synthesis and inserts new membrane receptors, strengthening excitability. In long-term depression (LTD), opposite signaling internalizes membrane receptors and weakens excitability.
 
-With aging, this balance shifts against memory consolidation. Aged rodents show consistent deficits in inducing and maintaining LTP in **cornu ammonis area 1 (CA1)** and the **dentate gyrus** of the hippocampus, correlating with impaired hippocampal-dependent memory tasks (p836–837). Hippocampal LTP is lower in cognitively impaired aged rats than in unimpaired (*resilient*) aged rats, and aged impaired rats also have a **lower stimulus threshold for inducing LTD**, perhaps making it easier to erase memories. Mouse models of accelerated aging similarly show early deficits in both LTP and LTD that track behavioral memory impairment (p837).
+Aging shifts this balance against memory consolidation. Aged rodents show impaired LTP in **cornu ammonis area 1 (CA1)** and the dentate gyrus, tracking poor hippocampal memory. Impaired aged rats show lower LTP and lower LTD induction thresholds than resilient rats, perhaps easing memory erasure. Accelerated-aging mice similarly show early deficits in both LTP and LTD.
 
 ### Cognitive resistance and resilience
 
-Not every older brain with pathology fails clinically. A subset of older adults retains full cognition and independence despite harboring the same postmortem lesions found in impaired peers: **amyloid plaques, neurofibrillary tangles (NFTs), Lewy bodies, vascular changes, cortical atrophy, and hippocampal sclerosis can be equally present at autopsy in people who developed cognitive decline or dementia and in those who remained cognitively intact** (p837). Clinically, this means a neuropathologic lesion or scan finding is distinct from functional disability.
+Not every older brain with neuropathology fails clinically. At autopsy, cognitively intact and impaired older adults can harbor equal burdens of **neuropathologic lesions**. Clinically, a scan abnormality or tissue lesion is distinct from functional disability.
 
-*Hazzard 8e: p835–837.*
+- Amyloid plaques and neurofibrillary tangles (NFTs)
+- Lewy bodies and vascular lesions
+- Cortical atrophy and hippocampal sclerosis
+
+<p class="section-sources">Sources: <a href="?chapter=56#p835">Hazzard p. 835–837</a></p>
 
 ## Structural changes in the aging brain
 
 ### Volumetric and global changes
 
-Structural brain aging is diffuse and includes the **cerebellum** as well as the cerebral cortex (p837). <a href="?chapter=56#book-figure-56-2">Figure 56-2</a> illustrates this on T1-weighted magnetic resonance imaging (MRI): compared with a healthy **24-year-old** woman, a healthy nondemented **80-year-old** woman (**Mini-Mental State Examination [MMSE] score of 30**, apolipoprotein E [**APOE**] **ε3/ε3**) shows clear cortical and cerebellar atrophy, wider sulci, and larger, differently shaped ventricles despite intact cognition (p837). Across healthy volunteers in the figure's volumetric scatter plots, **total gray-matter volume declines linearly with age** (from roughly 0.85 L toward 0.5 L), whereas **white-matter volume (largely myelin) declines nonlinearly** (p837). Wide individual scatter means ventricular enlargement or atrophy on MRI cannot diagnose dementia or estimate neuron counts.
+Structural brain aging is diffuse and involves both the cerebellum and cerebral cortex (<a href="?chapter=56#book-figure-56-2">Figure 56-2</a>). Consider a nondemented 80-year-old woman with **Mini-Mental State Examination (MMSE) score 30** and apolipoprotein E (`APOE`) ε3/ε3 genotype. Compared with a healthy 24-year-old woman, she shows cortical and cerebellar atrophy, wider sulci, and enlarged ventricles.
 
-Microscopically, all major brain cell populations remodel with age—involving nerve cell death, dendritic retraction and expansion, synaptic loss and remodeling, and astrocyte and microglial reactivity—driven by cytoskeletal modifications, intracellular insoluble proteins (tau, α-synuclein), extracellular amyloid, and altered growth and motility signaling (<a href="?chapter=56#book-figure-56-3">Figure 56-3</a>, p838). <a href="?chapter=56#book-table-56-1">Table 56-1</a> consolidates the ten prominent structural hallmarks: parenchymal amyloid plaques (β-amyloid), increased activated astrocytes, increased activated microglia, altered mitochondrial morphology, intraneuronal NFTs (phospho-tau), neuronal loss, reduced dendritic branches and spines with overall unchanged cell bodies, reduced synapse number and altered morphology, increased atherosclerosis and arteriosclerosis, and reduced gray-matter volumes (p838).
+Total gray-matter volume declines linearly from roughly 0.85 L toward 0.5 L. White-matter volume, which is largely myelin, declines nonlinearly. Because individual scatter is wide, magnetic resonance imaging (MRI) atrophy cannot diagnose dementia or estimate neuron counts.
+
+Microscopically, all major brain cell populations remodel with age (<a href="?chapter=56#book-figure-56-3">Figure 56-3</a>). Cytoskeletal shifts, intracellular tau or α-synuclein, extracellular amyloid, and altered signaling drive **ten structural hallmarks** (<a href="?chapter=56#book-table-56-1">Table 56-1</a>).
+
+| Structural category | Hallmarks of the aging brain (Table 56-1) |
+| --- | --- |
+| Neurons & synapses | Neuronal loss; reduced dendritic branches and spines with unchanged cell bodies; fewer synapses and altered morphology |
+| Glia & organelles | Increased activated astrocytes; increased activated microglia; altered mitochondrial morphology |
+| Protein deposits | Parenchymal amyloid plaques (β-amyloid); intraneuronal NFTs (phosphorylated tau) |
+| Macroscopic & vascular | Reduced gray-matter volumes; increased atherosclerosis and arteriosclerosis |
 
 ### Functional connectivity
 
-Functional MRI identifies highly connected brain hubs—the **hippocampal formation, cingulate gyrus, cuneus, precuneus, and superior frontal and parietal regions**—with dense intra- and inter-connectivity (p838). In cross-sectional studies, older age is associated with **lower within-network connectivity and higher between-network connectivity**, correlating with reduced memory and executive performance. Older adults also recruit brain regions **bilaterally** during tasks that elicit preferential unilateral activation in younger adults. Greater between-network connectivity and bilateral activation may represent compensation for lower efficiency rather than superior performance, and **a major caveat is that nearly all studies are cross-sectional, whereas the few longitudinal studies so far are inconclusive** (p838).
+Functional MRI maps dense hubs in the hippocampal formation, cingulate gyrus, cuneus, precuneus, and superior frontoparietal cortex. Cross-sectional studies link older age to **lower within-network and higher between-network connectivity**, tracking worse memory and executive scores. Older adults also recruit bilateral regions during tasks that activate one hemisphere in younger adults. These shifts may compensate for lower efficiency, though limited longitudinal data remain inconclusive.
 
 ### Vascular changes
 
-Cerebral vessels develop age-related **atherosclerosis and arteriosclerosis**, creating risk for occlusion or rupture (stroke) while also causing hypoperfusion that may impair cognition even without overt stroke (p838). **Decreased cerebral blood flow** accompanies declines in the **cerebral metabolic rate for oxygen and glucose**, driven by atherosclerotic plaques, endothelial oxidative damage, and inflammatory responses in which macrophages may penetrate the **blood-brain barrier (BBB)**. Transport across BBB **endothelial cells and astrocytes** may also decline with age, and more severely in AD (p838). Cerebrovascular aging is tightly linked to heart disease, hypertension, and `APOE` polymorphisms—notably **`APOE4`**, which increases risk for both atherosclerosis and AD—indicating that vascular injury contributes importantly to AD neurodegeneration and responds to the same cardiovascular preventive approaches (p838).
+Cerebral vessels develop atherosclerosis and arteriosclerosis, raising stroke risk and causing hypoperfusion that can impair cognition without stroke. **Decreased cerebral blood flow** accompanies lower oxygen and glucose metabolic rates. Plaques, endothelial oxidative injury, and macrophage infiltration across the blood-brain barrier (BBB) drive these changes. Transport across BBB endothelial cells and astrocytes may decline with age and worsens in AD.
+
+Cerebrovascular aging links closely to heart disease, hypertension, and `APOE` polymorphisms. Notably, **`APOE4`** raises risk for both atherosclerosis and AD. Vascular injury therefore drives neurodegeneration and responds to cardiovascular prevention.
 
 ### Synaptic remodeling and excitotoxicity
 
-**Most studies using unbiased counting methods indicate that normal aging does not cause a substantial loss of total neurons in memory-forming and processing brain areas** (p838–839). Instead, connectivity erodes: neurogenesis declines in aging rodents and nonhuman primates (with the **greatest decline in middle-age groups**), and **hippocampal and cortical synapse loss**—affecting both presynaptic and postsynaptic terminals and postsynaptic dendritic spines—directly correlates with learning impairment (p839). On electron microscopy, memory-impaired aged female monkeys show **fewer multiple-synapse boutons and twice as many nonsynaptic boutons in the dentate gyrus** (p839).
+**Unbiased counting shows no substantial loss of total neurons** in memory-forming regions during normal aging. Instead, neurogenesis declines, steepest in middle age, while hippocampal and cortical synapse loss tracks learning impairment. On electron microscopy, memory-impaired aged female monkeys show fewer multiple-synapse dentate gyrus boutons. They also show twice as many nonsynaptic boutons in that region.
 
-In neurodegenerative disorders, synapse loss strongly tracks clinical symptoms, and localized synaptic **excitotoxicity** may initiate neuronal death in AD, Parkinson disease, Huntington disease, and stroke. Because **glutamate receptors** concentrate on postsynaptic dendritic spines (sites of massive calcium influx during normal signaling), age-related energy decline, oxidative stress, **amyloid β-peptide (Aβ)** accumulation, and trinucleotide expansions of huntingtin leave synapses vulnerable to excitotoxic injury (p839).
+In neurodegenerative disorders, synapse loss tracks symptoms closely. Localized **excitotoxicity** may initiate neuronal death in AD, Parkinson disease, Huntington disease, and stroke. Glutamate receptors cluster on postsynaptic dendritic spines, leaving synapses vulnerable to calcium overload. Energy decline, oxidative stress, amyloid β-peptide (Aβ) accumulation, or mutant huntingtin can trigger this overload.
 
 ### Cytoskeletal changes and tau
 
-The neuronal and glial cytoskeleton comprises three polymer classes: **actin microfilaments (6 nm diameter)**, **tubulin microtubules (25 nm diameter)**, and cell-specific **intermediate filaments (10 to 15 nm diameter)**—neurofilament proteins in neurons and **glial fibrillary acidic protein (GFAP)** in astrocytes (p839). **Microtubule-associated proteins (MAPs)** segregate strictly by compartment: **MAP-2** localizes to dendrites (not axons), whereas **tau** localizes to axons (not dendrites). Rather than dramatically lowering abundant cytoskeletal protein levels, normal aging alters cytoskeletal organization and **posttranslational modifications (PTMs)**: phosphorylated tau rises in memory areas (hippocampus, basal forebrain), calcium-mediated proteolysis of MAP-2 and **spectrin** (which links actin to membranes) increases, glycation and covalent binding of the lipid peroxidation product **4-hydroxynonenal** oxidize cytoskeletal proteins, and **GFAP consistently increases** as a marker of astrocyte activation (p839).
+The neuronal and glial cytoskeleton comprises three polymer classes that reorganize with age. These polymers undergo **posttranslational modifications (PTMs)** during normal aging:
 
-Encoded by the **microtubule-associated protein tau (`MAPT`)** gene, alternatively spliced tau isoforms bind and stabilize axonal microtubules, with binding inversely related to phosphorylation. **Hyperphosphorylated tau dissociates from microtubules and aggregates into cytosolic filaments forming NFTs**, the intraneuronal lesions of AD and frontotemporal **tauopathies**, increasing in number and distribution with age (p839). Species differences in tau splicing and phosphorylation likely explain why **only humans and nonhuman primates develop classical NFTs**. Abnormal tau causes memory loss in mice, and genetic tau disruption rescues cognitive deficits in AD mouse models; **`MAPT` mutations** cause hereditary frontotemporal dementias, while **`MAPT` polymorphisms** increase risk for sporadic **progressive supranuclear palsy (PSP)** and **corticobasal degeneration (CBD)** (p839). Other neurodegenerative diseases form distinct intraneuronal cytoskeletal aggregates: **Lewy bodies** in Parkinson disease contain **α-synuclein, ubiquitin, neurofilament protein, MAP-1b, and gelsolin**, whereas proximal lower-motor-neuron axons in **amyotrophic lateral sclerosis (ALS)** accumulate **superoxide dismutase 1 (SOD1), TAR DNA-binding protein 43 (TDP-43), and neurofilaments** (p839).
+- Phosphorylated tau rises in memory-forming regions.
+- Calcium-mediated proteolysis increases for microtubule-associated protein 2 (MAP-2) and spectrin.
+- Glycation and 4-hydroxynonenal oxidize cytoskeletal proteins.
+- Glial fibrillary acidic protein (GFAP) consistently increases.
+
+| Cytoskeletal component | Diameter & localization | Aging or disease feature |
+| --- | --- | --- |
+| Actin microfilaments | 6 nm; anchored by spectrin | Aging increases calcium-mediated spectrin proteolysis |
+| Tubulin microtubules | 25 nm; stabilized by MAPs | MAP-2 localizes to dendrites; tau localizes to axons |
+| Intermediate filaments | 10 to 15 nm; cell-specific | Neurofilaments in neurons; GFAP rises in aging astrocytes |
+
+Encoded by **microtubule-associated protein tau (`MAPT`)**, tau stabilizes axonal microtubules inversely to its phosphorylation state. Hyperphosphorylated tau detaches and forms NFTs, classical lesions limited to humans and nonhuman primates. Tau disruption rescues cognitive deficits in AD mice.
+
+`MAPT` mutations cause hereditary frontotemporal dementias. `MAPT` polymorphisms raise risk for sporadic progressive supranuclear palsy (PSP) and corticobasal degeneration (CBD). Distinct intraneuronal aggregates define other neurodegenerative disorders:
+
+- **Parkinson disease Lewy bodies:** α-synuclein, ubiquitin, neurofilament protein, microtubule-associated protein 1b (MAP-1b), and gelsolin.
+- **Amyotrophic lateral sclerosis (ALS) proximal lower-motor-neuron axons:** superoxide dismutase 1 (SOD1), TAR DNA-binding protein 43 (TDP-43), and neurofilaments.
 
 ### Amyloid accumulation
 
-**Amyloid β-peptide (Aβ)** is a **38- to 49-amino acid** peptide cleaved from **amyloid precursor protein (APP)**, a type I membrane protein inserted in the **endoplasmic reticulum (ER)** and processed along the secretory pathway or at the cell surface (p840). Its two dominant isoforms deposit differently: **Aβ40 preferentially accumulates in the vasculature, whereas Aβ42 preferentially accumulates in the brain parenchyma**. Small soluble **Aβ oligomers** are neurotoxic and sensitize neurons to metabolic, excitotoxic, and oxidative injury, and substantial evidence indicates that **intracellular Aβ aggregates are more pathogenic than extracellular plaques** and strongly associate with neuronal and synaptic loss. In extracellular **amyloid (senile) plaques**, Aβ assembles into **7 to 10 nm** fibrils mixed with nonfibrillary peptide, often surrounded by dystrophic neurites (p840).
+**Amyloid β-peptide (Aβ)** is a 38- to 49-amino acid peptide cleaved from amyloid precursor protein (APP). Cleavage occurs in the endoplasmic reticulum (ER), secretory pathway, or cell surface. Aβ40 accumulates preferentially in blood vessels, whereas Aβ42 deposits mainly in brain parenchyma. Soluble Aβ oligomers and intracellular aggregates are more neurotoxic than extracellular 7 to 10 nm fibril plaques.
 
-Because amyloid plaques also appear in the hippocampus and neocortex of cognitively normal older adults and accumulate with age, **plaque count and distribution do not immediately correlate with cognitive decline**—although a high plaque load is rarely seen without impairment. **Synaptic loss and NFT number and distribution predict memory deficits far better, and neuronal and synaptic loss in the hippocampal formation, entorhinal cortex, and entorhinal-hippocampal association system appears to be the only feature able to distinguish normal aging from MCI and early AD** (p840).
+Because amyloid plaques also appear in cognitively normal older adults, plaque counts do not closely track cognitive decline. However, high plaque load is rarely seen without impairment. **Synaptic loss and NFT burden predict memory deficits far better**. Entorhinal and hippocampal neuronal and synaptic loss best separates normal aging from MCI and early AD.
 
 ### Inflammatory microglia
 
-Unlike neurons and astrocytes, **microglia derive from the yolk sac** (not the neural tube) and invade the central nervous system alongside neuron formation, supporting neurogenesis, synapse pruning, and network modeling throughout life (p840). Soluble signals from healthy neurons keep microglia in a **quiescent ramified state**; neuronal damage triggers an immune-active **phagocytic ameboid-like state** that migrates to injury sites, releases acute proinflammatory cytokines, clears dystrophic neurites, cellular debris, and toxic protein aggregates, and supports repair and neurotrophism (p840).
+Unlike neurons and astrocytes, **microglia derive from the yolk sac** and invade the central nervous system during development. They support neurogenesis and synaptic pruning. Healthy neuronal signals keep microglia in a quiescent ramified state. Injury shifts them to a phagocytic ameboid-like state that releases cytokines and clears debris and toxic aggregates.
 
-With cellular aging, **senescent microglia** develop dystrophic morphology—process shortening, deramification, swelling, cytoplasmic fragmentation, and **cytorrhexis**—together with impaired motility and phagocytosis, ER stress, reduced autophagy, **iron accumulation**, and chronic proinflammatory secretion (p840). Their transcriptome differs markedly from that of normal activated microglia, defining a separate cellular state found clustered near amyloid plaques, NFTs, and Lewy bodies in AD, Parkinson disease, and tauopathies. Microglia-related genetic variants linked to sporadic late-onset disease include **`TREM2` and `CD33`** in AD, **`TLR2` and `LRRK2`** in Parkinson disease, and **`CSF1R`** in dementia with parkinsonism (p840). Because glia near lesions can be protective, harmful, or mixed depending on stage, histological microglial activation does not directly translate into a broad anti-inflammatory prescription.
+Aging creates **senescent microglia** that cluster near plaques, NFTs, and Lewy bodies. These transcriptomically distinct cells develop multiple dysfunctional features:
 
-*Hazzard 8e: p837–840.*
+- Shortened processes, swelling, and cytoplasmic fragmentation (cytorrhexis)
+- ER stress, reduced autophagy, and iron accumulation
+- Chronic proinflammatory secretion
+
+Several microglial gene variants associate with neurodegenerative disease. Each variant maps to a distinct clinical syndrome:
+
+- **AD:** `TREM2` and `CD33`
+- **Parkinson disease:** `TLR2` and `LRRK2`
+- **Dementia with parkinsonism:** `CSF1R`
+
+Glia near lesions can be protective or harmful depending on disease stage. Microglial activation therefore does not justify broad anti-inflammatory prescribing.
+
+<p class="section-sources">Sources: <a href="?chapter=56#p837">Hazzard p. 837–840</a></p>
 
 ## Energy metabolism and mitochondrial function
 
 ### Cerebral metabolism
 
-Neurons depend on continuous energy supply. During normal aging, declines in cerebral glucose utilization and metabolic enzymes may occur but are **not dramatic**—though aging rodents show lower glucose and ketone oxidation, oxygen consumption, local glucose use, fructose-1,6-diphosphate, and glucose incorporation into amino acids, and **older adults are much more vulnerable to metabolic encephalopathy than younger adults** (p841).
+Neurons require continuous energy. Normal aging causes only modest declines in cerebral glucose use and metabolic enzymes. Even so, aging rodents oxidize less glucose and ketones. **Older adults are far more vulnerable to metabolic encephalopathy** than younger adults.
 
-In contrast, AD brain tissue exhibits **severe reductions in three mitochondrial oxidative enzymes: pyruvate dehydrogenase complex, α-ketoglutarate dehydrogenase complex, and cytochrome c oxidase**, potentially caused by oxidative DNA damage and/or reduced enzyme activity (p841). Postmortem AD brains also have reduced neuronal membrane **glucose transporters**, and experimental exposure to Aβ and oxyradicals impairs glucose transport in cultured hippocampal neurons and synaptosomes—leading to **adenosine triphosphate (ATP) depletion** and heightened excitotoxic vulnerability (p841).
+By contrast, AD brains show **severe reductions in pyruvate dehydrogenase complex, α-ketoglutarate dehydrogenase complex, and cytochrome c oxidase**. These enzyme deficits may stem from oxidative DNA damage or reduced enzyme activity. AD brains also lose neuronal glucose transporters. Experimental Aβ and oxyradical exposure impairs glucose uptake, causing adenosine triphosphate (ATP) depletion and excitotoxicity.
 
 ### Mitochondrial function
 
-Age-related structural remodeling reduces synaptic mitochondrial **number** while increasing mitochondrial **size**. Overall mitochondrial protein synthesis stays unchanged in normal aging, although specific electron-transport-chain subunits decline in aged rodents. **Mitochondrial DNA damage accumulates progressively in somatic cells with age and is most pronounced in postmitotic cells such as neurons** (p841).
+Aging reduces synaptic mitochondrial number while increasing mitochondrial size. Overall mitochondrial protein synthesis remains stable, though specific electron-transport subunits decline in aged rodents. **Mitochondrial DNA damage accumulates progressively with age**, especially in postmitotic neurons.
 
-Different neurodegenerative diseases show characteristic mitochondrial enzyme deficits: **Parkinson disease** features marked declines in **complex I** and **α-ketoglutarate dehydrogenase** (experimental insults such as 1-methyl-4-phenyl-1,2,3,6-tetrahydropyridine [**MPTP**] and Fe²⁺ injure dopaminergic mitochondria), whereas **AD** features marked declines in **cytochrome c oxidase** and **α-ketoglutarate dehydrogenase** in vulnerable brain regions (p841). Notably, AD mitochondrial deficits extend to nonneuronal cells (**platelets and fibroblasts**), and transferring AD platelet mitochondria into cultured neuroblastoma cells raises oxidative stress; neuronal mitochondrial alterations also occur in mouse models of AD (`APP` and presenilin mutants), Parkinson disease (α-synuclein mutants), Huntington disease (huntingtin mutants), and stroke (middle cerebral artery occlusion) (p841).
+Neurodegenerative diseases display distinct mitochondrial enzyme defects that extend into peripheral cells in AD. Mitochondrial alterations also appear in middle cerebral artery occlusion stroke models. Genetic mouse models show similar defects in AD (`APP` and presenilin mutants) and Parkinson disease (α-synuclein mutants). Huntington disease huntingtin-mutant mice show mitochondrial alterations as well.
 
-*Hazzard 8e: p840–841.*
+| Condition | Characteristic mitochondrial deficits | Experimental & nonneuronal findings |
+| --- | --- | --- |
+| Alzheimer disease | Marked declines in **cytochrome c oxidase** and **α-ketoglutarate dehydrogenase** | Deficits also occur in platelets and fibroblasts; AD platelet mitochondria raise oxidative stress in neuroblastoma cells |
+| Parkinson disease | Marked declines in **complex I** and **α-ketoglutarate dehydrogenase** | 1-methyl-4-phenyl-1,2,3,6-tetrahydropyridine (MPTP) and Fe²⁺ injure dopaminergic mitochondria |
+
+<p class="section-sources">Sources: <a href="?chapter=56#p840">Hazzard p. 840–841</a></p>
 
 ## Neuronal ion homeostasis
 
-Neuronal excitability is governed by voltage-dependent sodium, potassium, and calcium channels plus ion-motive ATPases that reset gradients after firing. Calcium channels segregate by compartment: **L-type in the cell body, N-type in dendrites, and T-type in presynaptic terminals** (p841). Age-related electrophysiologic shifts documented in rodents—and in some cases humans—include higher action-potential thresholds in cranial nerves, prolonged hippocampal **after-hyperpolarizations (AHPs)**, impaired hippocampal LTP and LTD, and a generalized decrease in neuronal inhibition (p841).
+Voltage-dependent sodium, potassium, and calcium channels plus ion-motive ATPases reset neuronal gradients after firing. **Calcium channels segregate by compartment**: L-type in the cell body, N-type in dendrites, and T-type in presynaptic terminals. Aging raises cranial-nerve action-potential thresholds and prolongs hippocampal after-hyperpolarizations (AHPs). It also impairs LTP and LTD while reducing overall inhibition.
 
-Aging may reduce plasma membrane calcium ATPase activity and calcium-binding proteins while increasing voltage-dependent calcium influx and calcium-dependent protease activation (p841). In aged rodent hippocampal **CA1 pyramidal cells**, **increased L-type Ca²⁺ channel density and currents** prolong calcium-mediated action potentials; this influx activates a slower-closing calcium-mediated inward potassium current, amplifying **after-hyperpolarization** (observed in aged rodents and rabbits) so neurons fire **less frequently** during prolonged depolarization, impairing synaptic plasticity (p842). These rodent findings illuminate age-related cellular vulnerability rather than defining a clinical calcium threshold or calcium-targeted dementia therapy.
+Aging may lower plasma membrane calcium ATPase activity and calcium-binding proteins. Simultaneously, calcium influx and calcium-dependent protease activation increase. In aged rodent hippocampal CA1 pyramidal cells, **increased L-type Ca²⁺ channel density and currents** prolong calcium-mediated action potentials.
 
-*Hazzard 8e: p841–842.*
+These currents also amplify slow calcium-activated potassium AHPs. Neurons therefore fire less frequently during prolonged depolarization, impairing plasticity. These findings clarify cellular vulnerability rather than establishing a clinical threshold or calcium-targeted dementia therapy.
+
+<p class="section-sources">Sources: <a href="?chapter=56#p841">Hazzard p. 841–842</a></p>
 
 ## Neurotransmitter signaling
 
 ### Cholinergic and dopaminergic systems
 
-Basal forebrain cholinergic neurons innervating the neocortex and hippocampus are central to learning and memory (in AD, cortical acetylcholine, choline acetyltransferase, and nicotinic receptors fall as cholinergic neurons of the nucleus basalis of Meynert degenerate; Harrison 22e, p3479). Normal aging may impair choline transport, acetylcholine synthesis and release, and muscarinic receptor coupling to **guanosine triphosphate (GTP)**-binding effector proteins, whereas **AD causes much more severe, qualitatively different cholinergic deficits**—strikingly reducing muscarinic agonist activation of GTP-binding proteins in cortical neurons, with membrane lipid peroxidation (**Aβ, Fe²⁺, and 4-hydroxynonenal**) impairing coupling to **Gq11** (p842).
+Basal forebrain cholinergic neurons innervating the neocortex and hippocampus drive learning and memory. Normal aging may impair choline transport and acetylcholine synthesis and release. It also weakens muscarinic coupling to guanosine triphosphate (GTP)-binding proteins.
 
-**Striatal dopaminergic transmission declines prominently both presynaptically and postsynaptically during normal brain aging**: striatal dopamine, dopamine transporter levels, **D2 receptor-binding sites**, and receptor–GTP-binding protein coupling all fall (p842). Although oxidative stress is prominent in Parkinson disease, its role in normal dopaminergic aging is unestablished. Clinically, **these dopaminergic declines contribute to age-related motor deficits and explain older adults' heightened susceptibility to extrapyramidal adverse effects of dopamine receptor antagonists**, without equating normal aging to Parkinson disease (p842).
+**AD causes far more severe cholinergic loss** as nucleus basalis of Meynert neurons degenerate. Cortical acetylcholine, choline acetyltransferase, and nicotinic receptors all drop sharply. Membrane lipid peroxidation from Aβ, Fe²⁺, and 4-hydroxynonenal also disrupts muscarinic coupling to Gq11.
+
+**Striatal dopaminergic transmission declines prominently** both presynaptically and postsynaptically in normal aging. Striatal dopamine, dopamine transporters, and D2 receptor-binding sites fall alongside receptor coupling to GTP-binding proteins. The role of oxidative stress in normal dopaminergic aging remains unestablished.
+
+Clinically, these declines contribute to age-related motor slowing. They also heighten susceptibility to extrapyramidal adverse effects from dopamine receptor antagonists. Even so, normal aging does not equal Parkinson disease.
 
 ### Monoaminergic and amino acid systems
 
-Noradrenergic neurons of the **locus caeruleus** and serotonergic neurons of the **raphe nucleus** project broadly to the cerebral cortex (p842). With aging, **norepinephrine levels appear to increase in some brain regions** while cortical **α2-adrenergic receptors** may decrease, and **serotonin levels may decrease in the striatum, hippocampus, and cortex** alongside reduced evoked release and binding sites—changes that may contribute to affective disorders such as **depression** (p842).
+Noradrenergic locus caeruleus and serotonergic raphe neurons project broadly across the cortex. With aging, **norepinephrine appears to rise in some regions** while cortical α2-adrenergic receptors decline. Serotonin levels, evoked release, and binding sites also decline in the striatum, hippocampus, and cortex. These serotonergic changes may contribute to late-life depression.
 
-**Glutamate**, the major excitatory neurotransmitter, opens ionotropic channels fluxing Ca²⁺ and Na⁺; reported age-related declines in ionotropic glutamate receptors may simply reflect death of the neurons expressing them, and the effect of glutamatergic dysfunction without cell loss remains unknown (p842). **γ-Aminobutyric acid (GABA)** is the major inhibitory neurotransmitter; limited evidence suggests **glutamate decarboxylase** and **GABA-A binding sites** may decrease with age, whereas **GABAergic interneurons are typically spared in AD and other neurodegenerative disorders** (p842).
+**Glutamate**, the primary excitatory neurotransmitter, opens ionotropic channels fluxing Ca²⁺ and Na⁺. Declines in ionotropic glutamate receptors may simply reflect loss of neurons expressing them. The effect of glutamatergic dysfunction without cell loss remains unknown.
 
-*Hazzard 8e: p842.*
+Limited evidence suggests glutamate decarboxylase and γ-aminobutyric acid (GABA)-A binding sites decrease with age. In contrast, GABAergic interneurons, the primary inhibitory neurons, are typically spared in AD and other neurodegenerative disorders.
+
+<p class="section-sources">Sources: <a href="?chapter=56#p842">Hazzard p. 842</a>; Harrison 22e p. 3479</p>
 
 ## Neuroendocrine changes
 
-Aging disrupts diurnal glucocorticoid rhythms and raises mean circulating glucocorticoid levels, and **hypothalamic-pituitary-adrenal (HPA) axis** dysregulation further elevates plasma glucocorticoids in AD (p843). **Higher glucocorticoid exposure—including from physiologic or psychological stress—renders hippocampal neurons more vulnerable to ischemic and excitotoxic injury**, worsening outcomes in both acute neurologic disorders (such as stroke) and chronic neurodegenerative disease (such as AD) (p843).
+Aging disrupts diurnal glucocorticoid rhythms and raises mean circulating glucocorticoids. Hypothalamic-pituitary-adrenal (HPA) axis dysregulation elevates plasma glucocorticoids further in AD. **Higher glucocorticoid exposure sensitizes hippocampal neurons to ischemic and excitotoxic injury**. Both physiological and psychological stress can raise exposure, worsening outcomes in stroke and AD.
 
-For **estrogen (17β-estradiol)**, preclinical and observational findings diverge sharply from clinical evidence: epidemiologic studies associated postmenopausal estrogen replacement with lower AD risk and better cognitive performance, surgical ovariectomy in rodents altered neurotrophin signaling, promoted Aβ accumulation, and caused memory deficits reversed by exogenous estrogen, and cell/animal studies showed protection against glucose deprivation, Aβ, and presenilin mutations. **However, clinical findings have not provided convincing evidence that estrogen treatment prevents AD or related illnesses or enhances cognition** (p843).
+For **estrogen (17β-estradiol)**, preclinical and observational findings diverge sharply from clinical outcomes. Observational studies linked postmenopausal estrogen replacement to lower AD risk and better cognition. Surgical ovariectomy in rodents promoted Aβ buildup and memory deficits that estrogen reversed. However, clinical trials have not shown convincing evidence that estrogen prevents AD or enhances cognition.
 
-*Hazzard 8e: p843.*
+<p class="section-sources">Sources: <a href="?chapter=56#p843">Hazzard p. 843</a></p>
 
 ## Immunologic factors
 
-Even though the BBB restricts circulating lymphocytes, the brain is immunologically active through resident microglia, and some data suggest that declining peripheral immunity with aging triggers an autoimmune-like microglial activation (p843). Chronic neuroinflammation—activated microglia, local cytokine production, and complement cascade activation—contributes to AD and other neurodegenerative disorders (p843).
+Although the BBB restricts circulating lymphocytes, resident microglia maintain active brain immunity. Declining peripheral immunity may trigger autoimmune-like microglial activation. **Chronic neuroinflammation contributes to AD** and other neurodegenerative diseases through activated microglia, cytokines, and complement.
 
-A key blood-brain immune interface is the **choroid plexus**, the epithelial monolayer that produces **cerebrospinal fluid (CSF)**. With aging, inflammatory signals from both the brain parenchyma and the systemic circulation induce a **type I interferon** signature in the choroid plexus; **blocking type I interferon activity in aged mice restores "young" choroid plexus activity and improves memory functions**, showing how systemic and central immunity jointly shape cognitive aging (p843).
+The **choroid plexus** forms a key blood-brain immune interface as the epithelial monolayer producing cerebrospinal fluid (CSF). Aging induces a type I interferon signature there via central and systemic inflammatory signals. Blocking type I interferon in aged mice restores youthful choroid plexus activity and improves memory.
 
-*Hazzard 8e: p843.*
+<p class="section-sources">Sources: <a href="?chapter=56#p843">Hazzard p. 843</a></p>
 
 ## Neurotrophic factors
 
-**Neurotrophic factors (neurotrophins)**—including **nerve growth factor (NGF)**, **brain-derived neurotrophic factor (BDNF)**, **neurotrophin-3 (NT-3)**, **neurotrophin-4 (NT-4)**, **basic fibroblast growth factor (bFGF)**, and **insulin-like growth factor (IGF)**—promote neuronal survival and growth, may stimulate neural stem cells, and protect neurons against metabolic, oxidative, excitotoxic, and disease-model insults (for example, bFGF reduces rodent stroke damage, while BDNF protects dopaminergic neurons against MPTP and hippocampal neurons against Aβ) (p843). Crucially, their expression is **activity-dependent**: rodents reared in intellectually enriched environments expand dendritic arbors and increase hippocampal and cortical synapses (p843–844).
+### Neurotrophin survival signaling
 
-Neurotrophin outcomes depend on receptor dimerization between tyrosine-kinase receptors (**TrkA, TrkB, TrkC**) and the **p75 neurotrophin receptor (p75NTR)** (for instance, TrkA:p75NTR heterodimers bind NGF with higher affinity than TrkA:TrkA or p75NTR:p75NTR homodimers) (p844). **With aging, mature NGF levels remain unchanged while TrkA decreases and p75NTR increases**, shifting assembly from TrkA:TrkA homodimers toward TrkA:p75NTR heterodimers and p75NTR:p75NTR homodimers—a **TrkA-to-p75NTR switch** linked to cognitive decline and AD risk in rodents and also observed after surgical menopause in rodents (p844). Ligand competition compounds this shift: BDNF competes with NGF at TrkA:TrkA homodimers, while **pro-NGF** competes with NGF at p75NTR-containing dimers. **Pro-NGF increases with age even as mature NGF stays unchanged**; mice overexpressing pro-NGF develop an AD-like brain phenotype, and postmortem AD brains express higher pro-NGF than age-matched controls (p844).
+**Neurotrophic factors (neurotrophins)** promote neuronal survival and growth and may stimulate neural stem cells. Several major neurotrophins act across the nervous system:
 
-*Hazzard 8e: p843–844.*
+- Nerve growth factor (NGF), brain-derived neurotrophic factor (BDNF), neurotrophin-3 (NT-3), and neurotrophin-4 (NT-4)
+- Basic fibroblast growth factor (bFGF) and insulin-like growth factor (IGF)
+
+In experimental models, bFGF limits stroke damage. BDNF protects dopaminergic neurons from MPTP and hippocampal neurons from Aβ. Crucially, neurotrophin expression is activity-dependent. Enriched environments expand dendritic arbors and hippocampal and cortical synapses in rodents.
+
+### Receptor shift and pro-NGF competition
+
+Neurotrophin effects depend on dimerization between tyrosine-kinase receptors (TrkA, TrkB, TrkC) and the p75 neurotrophin receptor (p75NTR). TrkA:p75NTR heterodimers bind NGF more tightly than homodimers. **With aging, mature NGF stays unchanged while TrkA falls and p75NTR rises**. This TrkA-to-p75NTR switch links to cognitive decline and AD risk in rodents and surgical menopause models.
+
+Ligand competition worsens this receptor shift. BDNF competes with NGF at TrkA homodimers. Meanwhile, pro-NGF rises with age and competes at p75NTR dimers. Pro-NGF overexpression produces an AD-like phenotype in mice, and postmortem AD brains contain elevated pro-NGF.
+
+<p class="section-sources">Sources: <a href="?chapter=56#p843">Hazzard p. 843–844</a></p>
 
 ## Autophagy and proteostasis
 
-**Autophagy** is an evolutionarily conserved catabolic pathway that clears toxic intracellular protein aggregates and damaged organelles by enclosing cargo inside a double-membrane **autophagosome**, which then fuses with **lysosomes** for enzymatic digestion (p844). Regulated by **more than 40** "autophagy machinery" proteins and compartment-specific receptors—such as **reticulophagy (ER-phagy)**, **mitophagy**, and **nucleophagy**—reduced or malfunctioning autophagy is a hallmark of cellular aging (classified as disabled macroautophagy among the 12 hallmarks of aging in Harrison 22e, p3871) contributing to neurodegeneration, cancer, and inflammation (p844).
+**Autophagy** clears toxic intracellular protein aggregates and damaged organelles. Double-membrane autophagosomes enclose cargo and fuse with lysosomes for digestion. More than 40 machinery proteins and compartment-specific receptors regulate this pathway, including reticulophagy (ER-phagy), mitophagy, and nucleophagy. Disabled macroautophagy is a hallmark of aging contributing to neurodegeneration, cancer, and inflammation.
 
-Genetic or pharmacologic stimulation of autophagy in *Caenorhabditis elegans*, *Drosophila melanogaster*, and mammals improves proteostasis and metabolic health and **extends lifespan by 20% to 80%**, whereas blocking autophagy shortens lifespan and causes accelerated pathogenic aging (p844). The **ER acetylation machinery** illustrates compartment-specific proteostasis: the membrane transporter **AT-1** imports cytosolic acetyl-CoA into the ER lumen for acetyltransferases **ATase1 and ATase2** to acetylate resident and nascent glycoproteins. Overexpressing AT-1 (`AT-1 sTg` mice, paralleling human `AT-1` gene duplication) causes segmental progeria—alopecia, skin lesions, rectal prolapse, osteoporosis, cardiomegaly, muscle atrophy, cognitive impairment, systemic inflammation, and senescent cell accumulation (p844–845). Biochemical ATase inhibition restores ER proteostasis, rescues this progeria phenotype, and (genetically or biochemically) significantly delays AD progression in mice (p845). **Because autophagy operates selectively by organelle and compartment (ER/secretory pathway, cytosol, mitochondria), no single "one-approach" autophagy drug will fit all neurodegenerative diseases** (p845).
+Stimulating autophagy genetically or pharmacologically in *Caenorhabditis elegans*, *Drosophila melanogaster*, and mammals improves proteostasis. This intervention **extends lifespan by 20% to 80%**, whereas blocking autophagy accelerates aging. In ER proteostasis, the transporter AT-1 imports cytosolic acetyl coenzyme A (acetyl-CoA). Acetyltransferases ATase1 and ATase2 then use acetyl-CoA to acetylate glycoproteins.
 
-*Hazzard 8e: p844–845.*
+Overexpressing AT-1 (`AT-1 sTg` mice, paralleling human `AT-1` duplication) causes segmental progeria with multiorgan degeneration and cognitive impairment. Biochemical ATase inhibition rescues this phenotype and delays AD in mice. Autophagy operates selectively by organelle and compartment. Consequently, no single "one-approach" autophagy drug fits all neurodegenerative diseases.
+
+<p class="section-sources">Sources: <a href="?chapter=56#p844">Hazzard p. 844–845</a>; Harrison 22e p. 3871</p>
 
 ## Genetic factors and longevity pathways
 
 ### Brain gene expression in aging
 
-Microarray studies across mice, rats, nonhuman primates, and humans show that normal brain aging alters only **about 3% to 5%** of brain-expressed genes rather than causing genome-wide transcriptional collapse, and a similar profile in AD supports a continuum between normal aging and AD (p845). <a href="?chapter=56#book-table-56-2">Table 56-2</a> summarizes pathway directions: **overall up** are stress response (antioxidant, DNA repair, metal ion homeostasis), inflammatory molecules, microglia activation, and myelination (note that upregulated stress-response genes may reflect accumulating injury rather than better protection); **overall down** are fatty acid metabolism and transport, mitochondrial β-oxidation, protein turnover, vesicular and protein transport, neurogenesis, growth factors, synaptic turnover and activity, synaptic plasticity, Ca²⁺ homeostasis, and intraneuronal signaling (kinases, G proteins); and **mixed (some up, some down)** are glucose metabolism, protein synthesis and modification, and hormonal regulation (p845).
+Across rodents, nonhuman primates, and humans, normal brain aging alters **only 3% to 5%** of brain-expressed genes. Aging does not cause global transcriptional collapse. A similar expression profile in AD supports a continuum between normal aging and AD (<a href="?chapter=56#book-table-56-2">Table 56-2</a>).
+
+| Expression direction | Pathways altered in brain aging (Table 56-2) |
+| --- | --- |
+| Overall up | Stress response (antioxidant, DNA repair, metal ion homeostasis; may reflect accumulating injury), inflammatory molecules, microglial activation, myelination |
+| Overall down | Fatty acid metabolism and transport, mitochondrial β-oxidation, protein turnover, vesicular/protein transport, neurogenesis, growth factors, synaptic turnover and plasticity, Ca²⁺ homeostasis, intracellular signaling (kinases, G proteins) |
+| Mixed (up and down) | Glucose metabolism, protein synthesis and modification, hormonal regulation |
 
 ### Longevity genes
 
-- **Insulin-like growth factor 1 receptor (IGF-1R):** Reduced IGF-1R (or downstream target) signaling extends lifespan and delays aging across *C. elegans*, *D. melanogaster*, and mammals, is partially mimicked by caloric restriction, associates with human old-age survival and preserved cognition, and rescues AD in mouse models; increased IGF-1R activity has the opposite effect (p845).
-- **Delta40p53 (p44 or p47):** A short N-terminal truncated isoform of `TP53` (which encodes at least **12** proteins) lacking the first **39 amino acids** of full-length p53 while retaining the DNA-binding domain and one of two transactivation domains. Full-length p53-overexpressing ("Super p53") mice resist cancer with normal maximum lifespan, whereas Delta40p53-overexpressing (`p44+/+`) mice develop segmental progeria (early diabetes, osteoporosis, memory impairment, shortened lifespan) and accelerated AD neuropathology by regulating Aβ generation and tau phosphorylation; at least five additional altered-p53 mouse models show accelerated aging (p845–846).
-- **Klotho:** A cell-surface and circulating membrane protein with glycosidase-like activity whose levels and activity decline with age. Klotho-deficient mice develop progeria (atherosclerosis, skin atrophy, osteoporosis, reduced fertility, emphysema, memory defects, shortened lifespan), whereas klotho overexpression extends lifespan, enhances cognition, and rescues some AD deficits in mice (possibly linked to IGF-1R), and human variants raising circulating klotho associate with **greater cortical volumes** (p846).
-- **Cholesterol-related genes (`APOE` and `CETP`):** `APOE` carries circulating cholesterol in three isoforms (**E2, E3, E4**): **`APOE2`** links to longevity and lower AD incidence, whereas **`APOE4`** raises AD risk. **Cholesteryl ester transfer protein (`CETP`)** transfers cholesteryl esters and triglycerides between lipoproteins; certain variants raise **high-density lipoprotein (HDL)**, slow atherosclerosis, and link to longevity—both pathways likely acting partly via reduced vascular atherosclerosis (p846).
-- **Other candidates:** An isoform of angiotensin-converting enzyme (mechanistic links unclear) and the multigene major histocompatibility system (may sustain immune function) (p846).
+- **Insulin-like growth factor 1 receptor (IGF-1R):** Reduced IGF-1R signaling extends lifespan across worms, flies, and mammals. It also partly mimics caloric restriction. It associates with human longevity, preserved cognition, and rescue of AD mice. Increased signaling has the opposite effect.
+- **Delta40p53 (p44 or p47):** This truncated `TP53` isoform is one of at least 12 `TP53` proteins. It lacks the first 39 amino acids while keeping DNA-binding and one transactivation domain. Unlike cancer-resistant "Super p53" mice, `p44+/+` mice develop segmental progeria and accelerated AD pathology via Aβ and tau regulation.
+- **Klotho:** Circulating and membrane klotho declines with age, and deficiency causes progeria in mice. Overexpression extends lifespan and rescues AD deficits. Human variants raising klotho associate with greater cortical volumes.
+- **Cholesterol-related genes (`APOE` and `CETP`):** `APOE2` links to longevity and lower AD incidence, whereas `APOE4` increases AD risk. Cholesteryl ester transfer protein (`CETP`) variants raising high-density lipoprotein (HDL) slow atherosclerosis. These variants link to longevity, likely via reduced vascular disease.
+- **Other candidates:** An angiotensin-converting enzyme isoform associates with longevity through unclear mechanisms. The multigene major histocompatibility system also links to longevity, possibly by sustaining immune function.
 
 ### Segmental progeroid syndromes and Alzheimer genetics
 
-Progeroid syndromes are classified as *unimodal* (one tissue or organ) or *segmental* (multiple tissues and organs), with the term usually limited to segmental forms (<a href="?chapter=56#book-table-56-3">Table 56-3</a>, p846). Patients experience shortened lifespans and multiorgan disease—type 2 diabetes, osteoporosis, hair loss, skin atrophy, atherosclerosis, cardiomyopathy, heart failure, chronic obstructive pulmonary disease (COPD), renal insufficiency, and subtle neurologic deficits (bulbar, extrapyramidal, cerebellar, deafness, retinopathy, cognitive deficits, corticospinal signs, peripheral neuropathy) with diffuse white-matter and variable gray-matter pathology on imaging (p846). **Progeroid syndromes must be viewed as specific diseases rather than true replicas of normal aging** (p846–847).
+Progeroid syndromes are classified as unimodal (single organ) or segmental (multiorgan), with clinical focus on segmental forms (<a href="?chapter=56#book-table-56-3">Table 56-3</a>). **Progeroid syndromes are specific diseases rather than true replicas of normal aging**. They arise from defects in DNA transcription, repair, recombination, or nuclear lamin structure. Patients develop shortened lifespans alongside characteristic multiorgan findings:
 
-Mapped classical genes disrupt DNA transcription, repair, recombination, or nuclear lamin structure (Harrison 22e, p3870): **Werner syndrome** (`WRN`, autosomal recessive, mean lifespan about **45 to 50 years**), **Bloom syndrome** (`BLM`, autosomal recessive, unclear), **Rothmund–Thomson syndrome** (`RECQL4`, autosomal recessive, unclear), **Hutchinson–Gilford progeria syndrome** (`LMNA`, **autosomal dominant**, about **10 to 15 years**), and **Cockayne syndrome** (printed *Cokayne*; `ERCC8` and `ERCC6`, autosomal recessive, about **20 years**) (p846). Other tabulated segmental syndromes with cognitive changes are **Berardinelli–Seip syndrome** (autosomal recessive, about **40 years**), **trichothiodystrophy** (autosomal recessive, about **10 years**), **Down syndrome** (**trisomy 21**, about **60 years**; the extra `APP` gene dose on chromosome 21 causes AD neuropathology if survival exceeds age 40, Harrison 22e, p3479), and **ataxia-telangiectasia** (autosomal recessive, printed mean about **45 to 50 years**—in current practice, reported cohorts show median survival of **19 and 25 years** with wide classic-versus-variant variation, so the printed table figure should not be used for individual prognosis; [Crawford et al., 2006](https://pubmed.ncbi.nlm.nih.gov/16790721/) · [2016 clinical review](https://pmc.ncbi.nlm.nih.gov/articles/PMC5123280/)) (p846).
+- **Metabolic and endocrine:** diabetes and osteoporosis
+- **Skin and appendages:** skin atrophy and alopecia
+- **Cardiovascular and pulmonary:** atherosclerosis, cardiomyopathy, heart failure, and chronic obstructive pulmonary disease (COPD)
+- **Renal and neurologic:** renal insufficiency and subtle neurologic signs with diffuse white-matter changes
 
-In AD, disease-causing mutations in **`APP`, presenilin 1 (`PSEN1`), and presenilin 2 (`PSEN2`)** cause familial (early-onset) AD (accounting for only 1% to 2% of AD cases; Harrison 22e, p3478), whereas predisposition polymorphisms modify sporadic (late-onset) AD risk (p847; detailed in Chapter 59).
+| Segmental progeroid syndrome | Gene & inheritance | Mean lifespan (Hazzard) & clinical note |
+| --- | --- | --- |
+| Werner syndrome | `WRN`, autosomal recessive | ~45 to 50 years |
+| Bloom syndrome | `BLM`, autosomal recessive | Unclear |
+| Rothmund–Thomson syndrome | `RECQL4`, autosomal recessive | Unclear |
+| Hutchinson–Gilford progeria | `LMNA`, **autosomal dominant** | ~10 to 15 years |
+| Cockayne syndrome | `ERCC8`, `ERCC6`; autosomal recessive | ~20 years |
+| Berardinelli–Seip syndrome | Autosomal recessive | ~40 years |
+| Trichothiodystrophy | Autosomal recessive | ~10 years |
+| Down syndrome | Trisomy 21 | ~60 years; extra `APP` dose causes AD pathology after age 40 |
+| Ataxia-telangiectasia | Autosomal recessive | ~45 to 50 years printed (see note below) |
+
+> Current practice (not the book): Ataxia-telangiectasia cohorts show median survival of 19 to 25 years with wide classic-versus-variant variation. Do not use the textbook table figure for individual prognosis.
+
+In AD, disease-causing mutations in **`APP`, presenilin 1 (`PSEN1`), and presenilin 2 (`PSEN2`)** drive familial early-onset AD. These mutations account for 1% to 2% of all AD cases. Predisposition polymorphisms modify sporadic late-onset AD risk.
 
 ### The brain as a regulator of lifespan
 
-Animal models demonstrate that the nervous system can regulate organismal lifespan, not merely suffer from aging. Pituitary-deficient **Ames and Snell dwarf mice**—lacking **growth hormone (GH)**, prolactin, and **thyroid-stimulating hormone (TSH)**—achieve **40% to 60%** lifespan extension with delayed aging, primarily via the **GH–insulin-like growth factor 1 (IGF-1)** axis (pituitary GH triggers hepatic IGF-1 secretion, activating IGF-1R) (p847). Mice with isolated GH deficiency (**Little mice**) or lacking the GH receptor (growth hormone receptor knockout [**GHR-KO**] mice) gain **25% to 55%** lifespan extension, and reduced IGF-1, reduced IGF-1R, or brain-specific disruption of insulin receptor substrate 2 (**`IRS2`**, `bIrs-/+` and `bIrs-/-`) also significantly extends lifespan—confirmed across *C. elegans* and *D. melanogaster*, without implying that growth hormone should be suppressed or replaced in older humans (p847).
+Animal models show that the nervous system actively regulates organismal lifespan. Pituitary-deficient Ames and Snell dwarf mice lack growth hormone (GH), prolactin, and thyroid-stimulating hormone (TSH). They gain **40% to 60% lifespan extension** via the GH and insulin-like growth factor 1 (IGF-1) axis.
 
-*Hazzard 8e: p845–847.*
+Isolated GH deficiency (Little mice) or growth hormone receptor knockout (GHR-KO) adds 25% to 55% lifespan. Brain-specific insulin receptor substrate 2 (`IRS2`) disruption also extends lifespan. Neither finding supports GH manipulation in older humans.
+
+<p class="section-sources">Sources: <a href="?chapter=56#p845">Hazzard p. 845–847</a>; Harrison 22e p. 3478–3479, 3870; <a href="https://pubmed.ncbi.nlm.nih.gov/16790721/">Crawford et al., 2006</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5123280/">2016 clinical review</a></p>
 
 ## Emerging areas: epigenetics and the glymphatic system
 
 ### Epigenetics
 
-Epigenetic mechanisms regulate gene expression without altering the DNA sequence and likely contribute to age-related brain transcriptome shifts (downregulation of vesicular transport, synaptic turnover, and plasticity; upregulation of neuroinflammation and stress response) (p847):
+Epigenetic mechanisms alter gene expression without changing DNA sequence. They likely contribute to age-related shifts in brain transcription.
 
-- **DNA methylation** (cytosine rings at CpG and non-CpG sites, repressing transcription): animal reports of synapse-gene hypermethylation and neuroinflammatory-gene hypomethylation have not replicated consistently—possibly because CpG sites remain unchanged while non-CpG sites hypermethylate with age—so the book concludes that the effect of age on brain DNA methylation remains unclear (p847). In current practice, systemic DNA methylation "epigenetic clocks" (such as the Horvath clock, combining broad genomic hypomethylation with local CpG promoter hypermethylation) track biological age more reliably than p16 or telomere length, and *APP* promoter hypomethylation is reported in AD brains (Harrison 22e, pp3870, 3941).
-- **Histone PTMs** (acetylation, methylation, phosphorylation, ubiquitination, sumoylation): effects depend on modification type, extent, and tag location; no general brain-aging conclusions exist, and histone PTM profiles do not distinguish memory function or cognitively normal versus impaired older humans (p847).
-- **MicroRNAs (miRNAs):** small (**18- to 25-nucleotide**) noncoding RNAs that pair with coding messenger RNAs (mRNAs) to inhibit translation and can travel in single-membrane circulating **exosomes**. No consistent brain-aging miRNA changes have been replicated, and whether exosomes cross into the brain to deliver miRNA specifically remains unclear (p847).
+- **DNA methylation:** Methylation at cytosine-phosphate-guanine (CpG) and non-CpG sites represses transcription. Animal findings conflict, possibly because non-CpG sites hypermethylate while CpG sites remain unchanged. The overall age effect on brain DNA methylation remains unclear.
+- **Histone PTMs:** Acetylation, methylation, phosphorylation, ubiquitination, and sumoylation act by tag type and site. No general brain-aging rules exist. Histone profiles do not separate normal from impaired older humans.
+- **MicroRNAs (miRNAs):** These 18- to 25-nucleotide noncoding RNAs inhibit messenger RNA (mRNA) translation and travel in circulating exosomes. Consistent brain-aging miRNA shifts or exosomal brain entry remain unestablished.
+
+> Current practice (not the book): Epigenetic clocks like Horvath track biological age better than p16 or telomere length. Also, *APP* promoter hypomethylation occurs in Alzheimer disease brains.
 
 ### The glymphatic system
 
-The **glymphatic system** is a brain waste-drainage network connecting perivascular CSF flow to lymphatics along the meninges, cranial nerves, and large skull-exiting vessels (p847). Convective CSF flux through astrocyte end-processes toward perivenous spaces requires **aquaporin 4 (AQP4)** water channels (p847–848). Rodent studies show declining glymphatic efficiency with aging and in mouse models of **AD, stroke, and traumatic brain injury (TBI)**—the strongest AD risk factors—and both **Aβ and tau oligomers** partly clear via this route (`AQP4` knockout impairs Aβ removal in mice). **A major caveat is that the glymphatic system has been characterized almost entirely in rodents; whether an identical, functionally critical clearance system exists in humans remains unknown** (p848).
+The **glymphatic system** drains brain waste by linking perivascular CSF flow to meningeal, cranial-nerve, and skull-exiting lymphatics. Convective CSF flux across astrocyte end-processes into perivenous spaces depends on aquaporin 4 (AQP4) water channels. Glymphatic clearance removes both Aβ and tau oligomers. Clearance falls with age and in rodent models of AD, stroke, and traumatic brain injury (TBI).
 
-*Hazzard 8e: p847–848.*
+Deleting `AQP4` impairs Aβ clearance in mice, confirming this pathway experimentally. However, the glymphatic system has been characterized almost entirely in rodents. **Whether an identical, functionally critical system exists in humans remains unknown**.
+
+<p class="section-sources">Sources: <a href="?chapter=56#p847">Hazzard p. 847–848</a>; Harrison 22e p. 3870, 3941</p>
 
 ## Preventive lifestyle and dietary factors
 
 ### Core preventive measures
 
-Dietary and vascular risk factors for cardiovascular disease, cancer, and diabetes overlap closely with risk factors for AD, Parkinson disease, and stroke (p848). <a href="?chapter=56#book-table-56-4">Table 56-4</a> organizes five preventive measures to protect the aging brain:
+Risk factors for cardiovascular disease, cancer, and diabetes overlap closely with risks for AD, Parkinson disease, and stroke. <a href="?chapter=56#book-table-56-4">Table 56-4</a> summarizes five core preventive strategies to protect the aging brain.
 
-- **Physical exercise:** **improves cardiovascular functions, reduces brain volume loss, and stimulates neurogenesis** (p848). In a randomized controlled trial of **120 older adults**, aerobic exercise training enlarged anterior hippocampal volume by **2%**—reversing **1 to 2 years** of age-related volume loss—improved spatial memory, and correlated with higher serum BDNF, a mediator of dentate gyrus neurogenesis ([Erickson et al., *PNAS* 2011](https://pubmed.ncbi.nlm.nih.gov/21282661/)).
-- **Intellectual and outdoor activities:** **stimulate neurogenesis, stimulate synaptic plasticity, and increase brain capacity**—protecting brain structure and function directly rather than merely relieving loneliness (p848).
-- **Diet:** improved brain health is associated with a **modest decrease in total calories and high consumption of fruits and vegetables** (not a high-protein diet), with antiaging effects linked to **poly- and monounsaturated fatty acids, vitamins, phytochemicals, polyphenols, and antioxidants** (p848).
-- **Correction of existing medical conditions:** treating **hypercholesterolemia, dyslipidemias, diabetes, and hypertension** protects cerebrovascular and cognitive health alongside cardiovascular survival (p836, p848). In current practice, systolic blood pressure control may reduce brain white-matter changes tied to gait impairment and cognitive decline, secondary analysis of the Systolic Blood Pressure Intervention Trial (SPRINT) suggests intensive systolic blood pressure lowering might reduce MCI and dementia risk in higher-risk adults (Harrison 22e, p3880), and the 2024 *Lancet* Commission identifies **14 modifiable lifecourse risk factors**—adding high **low-density lipoprotein (LDL)** cholesterol and untreated vision loss alongside hypertension, diabetes, physical inactivity, obesity, smoking, excessive alcohol, depression, social isolation, lower education, hearing impairment, TBI, and air pollution—confirming risk remains modifiable even with higher genetic risk ([Livingston et al., *Lancet* 2024](https://pubmed.ncbi.nlm.nih.gov/39096926/)).
-- **Minimize environmental stressors:** disposition to stress is associated with poor brain health (p848).
+- **Physical exercise:** Exercise improves cardiovascular function, reduces brain volume loss, and stimulates neurogenesis. In a randomized trial of 120 older adults, aerobic training grew anterior hippocampal volume by 2%. That gain reversed 1 to 2 years of loss, improved spatial memory, and tracked higher serum BDNF.
+- **Intellectual and outdoor activities:** These activities stimulate neurogenesis and synaptic plasticity while increasing brain capacity. They protect brain structure directly rather than merely relieving loneliness.
+- **Diet:** Modest calorie reduction and high fruit and vegetable intake, not high-protein diets, support brain health. Benefits come from polyunsaturated and monounsaturated fatty acids, vitamins, phytochemicals, polyphenols, and antioxidants.
+- **Correction of existing medical conditions:** Treating hypercholesterolemia, dyslipidemias, diabetes, and hypertension protects cerebrovascular and cognitive health alongside cardiovascular survival.
+- **Minimize environmental stressors:** Proneness to chronic stress associates with poor brain health.
+
+> Current practice (not the book): Intensive systolic blood pressure control may cut cognitive decline. The 2024 *Lancet* Commission lists 14 modifiable risk factors, adding high low-density lipoprotein (LDL) cholesterol and untreated vision loss.
 
 ### Calorie intake
 
-Outside genetic manipulation, calorie restriction is the only intervention known to extend both mean and maximum lifespan in rodents and nonhuman primates, by **up to 40%** (p848). Overeating shortens average human lifespan, whereas whether caloric restriction increases human maximum lifespan remains undetermined. Epidemiologic studies associate lower calorie intake with lower AD and Parkinson disease risk, and dietary restriction protects rodents in models of AD, Parkinson disease, Huntington disease, and stroke (p848). In a **20-year** longitudinal study in **Rhesus macaques**, a **30% daily calorie reduction** lowered age-related mortality, diabetes, cancer, cardiovascular disease, gray-matter atrophy across motor and executive regions, and postmortem astrogliosis while preserving memory-area volumes and insulin sensitivity—likely via comprehensive metabolic reprogramming of nutrient-responsive pathways (p848). In current practice, the 2-year human Comprehensive Assessment of Long-Term Effects of Reducing Intake of Energy (CALERIE) trial in normal-weight adults aged 21 to 50 achieved moderate (~11.9%) caloric restriction with improved cardiometabolic and biological-aging markers, yet prolonged human restriction is arduous and risks osteoporosis, impaired wound healing, reduced infection defense, amenorrhea, and malnutrition—so animal dietary-restriction regimens are not blanket prescriptions for older adults at risk of weight or muscle loss (Harrison 22e, p3874).
+Outside genetics, calorie restriction uniquely extends mean and maximum lifespan in rodents and nonhuman primates by **up to 40%**. Overeating shortens average human lifespan, though whether restriction extends human maximum lifespan remains unknown. Epidemiologic studies link lower calorie intake to lower AD and Parkinson disease risk. Caloric restriction also protects rodents in models of AD, Parkinson disease, Huntington disease, and stroke.
+
+In a **20-year Rhesus macaque study**, a 30% daily calorie reduction lowered mortality, diabetes, cancer, and cardiovascular disease. It also reduced gray-matter atrophy and astrogliosis. Treated macaques preserved memory-area volumes and insulin sensitivity through broad metabolic reprogramming.
+
+> Current practice (not the book): Moderate caloric restriction (~11.9% over 2 years) improved cardiometabolic markers in younger adults. Prolonged restriction risks bone loss and malnutrition and is not advised for older adults.
 
 ### Folic acid and homocysteine
 
-Folic acid removes **homocysteine** (generated during methionine metabolism) via remethylation; low folate elevates homocysteine, linking epidemiologically to cardiovascular disease, stroke, AD, and Parkinson disease (p848). In `APP`-mutant (AD) and MPTP-treated (Parkinson disease) mice, folate-deficient diets increase neuronal degeneration, likely because elevated homocysteine inhibits DNA repair and triggers neuronal apoptosis under oxidative or metabolic stress. **Nevertheless, clinical studies to date have failed to provide convincing evidence that folic acid supplementation reduces the risk of dementia or vascular disease** (p848–849).
+Folic acid clears homocysteine, produced during methionine metabolism, via remethylation. Low folate elevates homocysteine and links epidemiologically to cardiovascular disease, stroke, AD, and Parkinson disease. Folate-deficient diets worsen neurodegeneration in `APP`-mutant and MPTP-treated mice by impairing DNA repair and promoting apoptosis. **Nevertheless, clinical studies show no convincing evidence that folic acid supplementation reduces dementia or vascular disease risk**.
 
 ### Stimulatory phytochemicals and antioxidants
 
-Regular fruit and vegetable intake links epidemiologically to lower neurodegenerative disease risk (p849). **Stimulatory phytochemicals**—**sulforaphane, curcumin, allicin, resveratrol, and other grape-derived polyphenols**—enhance neuronal plasticity and survival in animal models, likely less through direct antioxidation than by triggering **mild adaptive stress responses** that induce antioxidant enzymes, neurotrophic factors, and protective proteins. Dietary antioxidants from fruits and vegetables also show epidemiologic links to lower stroke (and possibly AD) risk, and supplements such as **vitamin E, creatine, and ginkgo biloba** yield positive effects in animal models, **but these effects are relatively subtle compared with dietary restriction** (p849).
+Regular fruit and vegetable consumption correlates with lower neurodegenerative disease risk. **Stimulatory phytochemicals** include sulforaphane, curcumin, allicin, resveratrol, and grape polyphenols. In animals, these compounds enhance plasticity via mild adaptive stress responses. This stress induces antioxidant enzymes and neurotrophic factors.
 
-*Hazzard 8e: p848–849 · Tested: [2020 Q53](?chapter=bank&q=mcq-ba2c6c8f21675ae60319c03f) (p848).*
+Dietary antioxidants link to lower stroke and possibly AD risk. In contrast, vitamin E, creatine, and ginkgo biloba yield only subtle benefits in animals compared with dietary restriction.
+
+<p class="section-sources">Sources: <a href="?chapter=56#p848">Hazzard p. 848–849</a> (also p. 836); Harrison 22e p. 3874, 3880; <a href="https://pubmed.ncbi.nlm.nih.gov/21282661/">Erickson et al., PNAS 2011</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/39096926/">Livingston et al., Lancet 2024</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-ba2c6c8f21675ae60319c03f">Asked 1x · 2020</a></p>
 
 ## Physical versus cognitive training
 
-Both physical and cognitive training reshape brain connectivity and improve cognitive performance in older adults across **executive functions** and **working, short-term, and long-term memory** (p849). Physical training likely acts via **angiogenesis and improved vascular functions, synaptogenesis, and neurotrophin-mediated signaling**. Although overall gains are broadly similar, **physical training induces more robust effects in the hippocampus and frontal regions** and **appears more effective for spatial and speed memory**, whereas **cognitive training appears more effective for problem solving and multitasking**. **Whether physical and cognitive training complement each other remains unclear**, though some studies report complementary improvements in structural and functional connectivity (p849). Support sustainable activities tailored to the patient's health without promising guaranteed dementia prevention.
+Both physical and cognitive training reshape brain connectivity and improve executive functions plus working, short-term, and long-term memory. Physical training likely acts through angiogenesis, improved vascular function, synaptogenesis, and neurotrophin signaling. Overall gains are similar, yet **physical training induces stronger hippocampal and frontal effects**.
 
-*Hazzard 8e: p849.*
+Physical training excels for spatial and speed memory, whereas cognitive training excels for problem solving and multitasking. Whether combining both yields additive benefit remains unclear, though some studies note complementary structural and functional connectivity gains. Recommend sustainable activities tailored to the patient's health without promising guaranteed dementia prevention.
+
+<p class="section-sources">Sources: <a href="?chapter=56#p849">Hazzard p. 849</a></p>
 
 ## Biomarkers of aging and Alzheimer disease
 
 ### General aging biomarkers and dynamic trajectories
 
-Candidate biological-aging biomarkers span **more than 40 variables** (<a href="?chapter=56#book-table-56-5">Table 56-5</a>, p849–850). Broad domains—cognitive performance, systemic inflammation, cardiovascular disease or failure, and metabolic imbalance—are strong predictors, yet every individual routine measure listed under age-associated vulnerability (body mass index [BMI], blood pressure, blood counts, total/HDL/LDL cholesterol, triglycerides, glucose, insulin, albumin, bilirubin, hemoglobin, glycosylated hemoglobin, osteocalcin, electrolytes, iron, zinc, blood urea nitrogen [BUN]-creatinine ratio, creatinine, vitamin D, alkaline phosphatase, ferritin, transferrin, α2-macroglobulin, ceruloplasmin, transaminases, testosterone, dehydroepiandrosterone [DHEA], cortisol, epinephrine/norepinephrine, C-reactive protein [CRP], interleukin-6 [IL-6], natriuretic peptide, homocysteine, uric acid, fibrinogen, amyloid A and P, pentraxin 3, adiponectin, malondialdehyde, carbonylated/nitrated proteins, nitric oxide products, and soluble receptor for advanced glycation end products [sRAGE]) has **low** individual predicting power (p850).
+Candidate biological-aging biomarkers span **more than 40 variables** (<a href="?chapter=56#book-table-56-5">Table 56-5</a>). Broad domains, including cognition, systemic inflammation, cardiovascular disease, and metabolic imbalance, predict outcomes strongly. By contrast, individual blood and anthropometric measures perform poorly alone:
 
-**Dynamic trajectories often beat static snapshots**: **visit-to-visit blood pressure variability** predicts cardiovascular risk and all-cause mortality in ages **70 to 75** more strongly than stable moderate hypertension, and **longitudinal changes** in CSF biomarkers, MRI, and cognitive scores are stronger predictors in AD, while genetics, socioeconomic status, and individual or race-based differences complicate interpretation (p849).
+- **Routine labs:** blood counts, lipids, and metabolic panels
+- **Hormones:** dehydroepiandrosterone (DHEA) and cortisol
+- **Inflammatory markers:** C-reactive protein (CRP), interleukin-6 (IL-6), and homocysteine
+- **Anthropometric and renal:** body mass index (BMI) and blood urea nitrogen (BUN)-creatinine ratio
+- **Glycation marker:** soluble receptor for advanced glycation end products (sRAGE)
+
+**Dynamic trajectories outperform static snapshots**. Visit-to-visit blood pressure variability in ages 70 to 75 predicts cardiovascular risk and all-cause mortality better than stable moderate hypertension. Longitudinal trajectories in CSF biomarkers, MRI, and cognitive scores also predict AD progression better. However, genetics, socioeconomic status, and population differences complicate interpretation.
 
 ### Alzheimer disease biomarkers
 
-Because clinical diagnostic criteria for AD have limited accuracy and weak autopsy correlation, biomarkers help distinguish AD from normal aging and other dementias (p849). In the book's comparison (<a href="?chapter=56#book-table-56-5">Table 56-5</a>, p850), **CSF biomarkers outperform blood markers**: **high** predicting power for PET amyloid imaging, CSF Aβ42, CSF Aβ42/Aβ40 ratio, CSF tau, and CSF phospho-tau; **moderate** for CSF **neurogranin** and CSF **neurofilament light chain** (cytosolic proteins marking neurodegeneration rather than early toxicity); **uncertain** for PET tau imaging; and **low** for blood Aβ42, blood Aβ42/Aβ40 ratio, blood tau, and blood neurofilament light chain (p850).
+Clinical diagnostic criteria for AD have limited accuracy and weak autopsy correlation. Biomarkers therefore help separate AD from normal aging and other dementias. In <a href="?chapter=56#book-table-56-5">Table 56-5</a>, **CSF and amyloid PET biomarkers outperform blood tests**.
 
-Each CSF analyte answers a distinct question (p850). Progressive reduction in **CSF Aβ42** distinguishes AD from cognitively stable adults and correlates with autopsy plaque load (the book notes no experimentally proven mechanism for this inverse link, though it is consistently observed), yet **low CSF Aβ42 also occurs in frontotemporal dementia and Lewy body dementia**. Measuring the **CSF Aβ42/Aβ40 ratio** resolves that nonspecificity, improves concordance with amyloid PET, and yields **85% to 90%** mean sensitivity and specificity (p850). **CSF total tau**—released into the extracellular space only upon neurodegeneration—correlates strongly with AD severity but **does not separate AD from other neurodegenerative diseases**, whereas **CSF phospho-tau is quite specific for AD**. Combining CSF Aβ and tau improves diagnosis even in **prodromal** AD, and pairing them with amyloid PET reliably tracks progression. Among **naturally secreted CSF neurotrophin biomarkers**, aging brings **decreased CSF BDNF and increased CSF pro-NGF** (p850).
+| Biomarker | Book predicting power | Clinical performance & specificity |
+| --- | --- | --- |
+| Amyloid PET | High | Pairs with CSF markers to track progression |
+| CSF Aβ42 | High | Falls with plaque load, but also low in frontotemporal and Lewy body dementias |
+| CSF Aβ42/Aβ40 ratio | High | Resolves Aβ42 nonspecificity; **85% to 90%** mean sensitivity and specificity |
+| CSF total tau | High | Tracks AD severity (released on neurodegeneration), but nonspecific |
+| CSF phosphorylated tau (phospho-tau) | High | Quite specific for AD; pairs with Aβ to detect prodromal AD |
+| CSF neurogranin & neurofilament light chain | Moderate | Cytosolic neurodegeneration markers rather than early toxicity |
+| Tau PET | Uncertain | See current practice update below |
+| Blood Aβ42, Aβ42/Aβ40, tau, neurofilament light chain | Low | Outperformed by CSF in the textbook table |
 
-In current practice, blood-based AD biomarkers and tau PET have advanced markedly since the book's table: ultrasensitive **plasma phosphorylated tau** (especially p-Tau217, p-Tau181, and p-Tau231) and **plasma Aβ42/Aβ40** assays now show high concordance with amyloid PET and AD neuropathology, with top assays approaching CSF accuracy—though comorbidities such as reduced creatinine clearance and elevated BMI can shift borderline values—and **tau PET** tracks Braak tangle staging, although sensitivity lags early Braak stages I to III and AD tau tracers have limited utility in non-AD tauopathies such as PSP or CBD (Harrison 22e, p3477). Validated clinical plasma p-Tau217 assays are entering specialized-care evaluation of symptomatic older adults to aid assessment of amyloid pathology, but are not used for asymptomatic screening or stand-alone diagnosis (Harrison 22e, p3477). Always interpret any biomarker alongside cognitive performance, everyday independence, and clinical context (p835–837, p850).
+Each CSF analyte answers a distinct question, and no mechanism explains why CSF Aβ42 falls with plaque burden. Combining CSF Aβ and tau improves diagnosis even in **prodromal AD**. Pairing those CSF markers with amyloid PET reliably tracks disease progression. Among naturally secreted CSF neurotrophins, aging brings decreased BDNF and increased pro-NGF.
 
-*Hazzard 8e: p849–850.*
+> Current practice (not the book): Plasma p-Tau217, p-Tau181, p-Tau231, and Aβ42/Aβ40 approach CSF accuracy. Low creatinine clearance or high BMI shifts levels. Plasma p-Tau217 aids symptomatic assessment, not screening; tau PET tracks Braak tangles.
+
+Always interpret biomarkers alongside cognitive performance, everyday independence, and the clinical picture. No biomarker replaces comprehensive clinical evaluation.
+
+<p class="section-sources">Sources: <a href="?chapter=56#p849">Hazzard p. 849–850</a> (also p. 835–837); Harrison 22e p. 3477</p>
+
+## Book quirks
+
+- Hazzard Table 56-3 misspells Cockayne syndrome as "Cokayne" (p. 846).
+- Hazzard Table 56-3 lists mean survival in ataxia-telangiectasia as ~45 to 50 years, whereas clinical cohorts report median survival of 19 to 25 years with wide classic-versus-variant variation (p. 846).
 
 ## Key numbers
 
-**Cognition, epidemiology, and structure**
+### What the exam asked
 
-- Neural gene expression: **~50 to 100 times** more genes than other tissues (p835).
-- Normal cognitive decline onset: mainly **after age 60** (minimal/none ages **20 to 60**) (p836).
-- Worldwide dementia: **>20 million** (2000) -> **>100 million** projected (2040), **5 million** new cases/year; projected rise **~100%** developed vs **>300%** developing countries (p836).
-- MCI annual conversion to dementia: **10% to 15%** (group estimate) (p836).
-- Healthy nondemented **80-year-old** MRI benchmark: **MMSE = 30**, **APOE ε3/ε3** despite cortical/cerebellar atrophy and enlarged ventricles (p837).
-- Memory-impaired aged female monkeys: **2×** nonsynaptic boutons in dentate gyrus (p839).
+- **2020:** Physical exercise improves cardiovascular health, reduces brain volume loss, and stimulates neurogenesis.
 
-**Cytoskeleton, amyloid, autophagy, and genetics**
+| Number | What it means | Asked? |
+| --- | --- | --- |
+| +2% | Anterior hippocampal volume gain with aerobic exercise | 2020 |
+| 1–2 yr | Age-related hippocampal loss reversed by aerobic exercise | 2020 |
+| >60 yr | Age when normal cognitive aging begins (20–60 yr stable) | — |
+| 10%–15%/yr | Annual conversion rate from mild cognitive impairment to dementia | — |
+| 85%–90% | CSF Aβ42/Aβ40 sensitivity and specificity for Alzheimer disease | — |
+| >40 yr | Age Alzheimer disease pathology develops in Down syndrome | — |
+| ~60 yr | Typical lifespan in Down syndrome (trisomy 21) | — |
+| MMSE 30 | Possible in healthy 80-year-old despite MRI cortical atrophy | — |
+| 5 million/yr | Global new dementia cases per year | — |
+| >100 million | Projected global dementia cases by 2040 (>20 million in 2000) | — |
+| ~10 yr | Trichothiodystrophy typical lifespan (autosomal recessive) | — |
+| ~10–15 yr | Hutchinson–Gilford progeria typical lifespan (LMNA, autosomal dominant) | — |
+| ~20 yr | Cockayne syndrome typical lifespan (ERCC8/ERCC6, autosomal recessive) | — |
+| ~40 yr | Berardinelli–Seip syndrome typical lifespan (autosomal recessive) | — |
+| ~45–50 yr | Werner syndrome typical lifespan (WRN, autosomal recessive) | — |
 
-- Cytoskeletal polymer diameters: actin **6 nm**, microtubules **25 nm**, intermediate filaments **10 to 15 nm** (p839).
-- Aβ length: **38 to 49 amino acids**; plaque fibrils **7 to 10 nm** (p840).
-- Autophagy: **>40** machinery proteins; stimulation extends lifespan **20% to 80%** in model organisms/mammals (p844).
-- Aging brain transcriptome: **~3% to 5%** of brain-expressed genes altered (p845).
-- `TP53` / Delta40p53: at least **12** `TP53` proteins; Delta40p53 lacks first **39 amino acids** (p845).
-- Segmental progeroid table mean lifespans: Hutchinson–Gilford (autosomal dominant) **~10 to 15 years**; trichothiodystrophy **~10 years**; Cockayne **~20 years**; Berardinelli–Seip **~40 years**; Werner **~45 to 50 years**; ataxia-telangiectasia **~45 to 50 years** in book (cohort medians **19 and 25 years**, Crawford et al. 2006); Down syndrome **~60 years** (p846).
-- Pituitary/GH–IGF-1 mouse lifespan gains: Ames/Snell **40% to 60%**; Little/GHR-KO **25% to 55%** (p847).
-- MicroRNAs: **18 to 25 nucleotides** (p847).
-
-**Prevention and biomarkers**
-
-- Caloric restriction: **up to 40%** mean/maximum lifespan gain in rodents/nonhuman primates; **20-year** Rhesus macaque study used **30%** daily reduction (p848).
-- Aerobic exercise randomized controlled trial (**120 older adults**): **+2%** anterior hippocampal volume, reversing **1 to 2 years** of age-related loss (Erickson et al., *PNAS* 2011; 2020 Q53).
-- Candidate aging biomarkers: **>40** variables; visit-to-visit blood pressure variability stronger predictor in ages **70 to 75** (p849).
-- CSF **Aβ42/Aβ40 ratio**: **85% to 90%** mean sensitivity and specificity for AD severity (p850).
+<p class="section-sources">Sources: <a href="?chapter=56#p835">Hazzard p. 835–850</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-ba2c6c8f21675ae60319c03f">Asked 1x · 2020</a></p>
 
 ## Test yourself
 
@@ -271,91 +408,91 @@ Past-exam questions linked to this chapter (1): [2020 Q53](?chapter=bank&q=mcq-b
 
 <details class="study-self-check" data-check-key="56s:1"><summary>What bedside distinction separates mild cognitive impairment from dementia?</summary>
 
-People with mild cognitive impairment (MCI) generally <strong>retain independence and function normally in society</strong> despite measurable cognitive deficits and structural brain changes, whereas dementia interferes with daily function and increases mortality (p835–836).
+<strong>MCI preserves daily independence</strong>, whereas dementia impairs daily function; both show measurable cognitive deficits, while dementia also increases mortality. (p835–836)
 
 </details>
 
 <details class="study-self-check" data-check-key="56s:2"><summary>What annual transition rate from mild cognitive impairment to dementia does the chapter describe?</summary>
 
-An annual conversion rate of <strong>10% to 15%</strong> (most typically to Alzheimer disease) in the evidence discussed; treat this as a group estimate rather than an individual timetable (p836).
+<strong>10% to 15% annually</strong>, most typically to Alzheimer disease, serving as a group estimate rather than an individual timetable. (p836)
 
 </details>
 
 <details class="study-self-check" data-check-key="56s:3"><summary>Why can similar autopsy findings accompany very different cognitive trajectories?</summary>
 
-Because <strong>resistance and resilience</strong> vary among older adults: amyloid plaques, neurofibrillary tangles, Lewy bodies, vascular changes, cortical atrophy, and hippocampal sclerosis can be equally present at autopsy in people with cognitive decline or dementia and in those who maintained intact cognition (p837).
+<strong>Resistance and resilience vary</strong> among older adults, so equal plaques, tangles, vascular, or Lewy pathology can accompany intact cognition or dementia. (p837)
 
 </details>
 
 <details class="study-self-check" data-check-key="56s:4"><summary>What structural and cellular changes can impair memory even when memory-processing regions retain most of their neurons?</summary>
 
-Unbiased counts show normal aging does not cause substantial total neuron loss in memory-forming areas, but <strong>synaptic loss and remodeling</strong> (fewer presynaptic and postsynaptic terminals and dendritic spines), reduced neurogenesis, altered dendrites, glial activation, and impaired functional circuitry can still impair cognition (p838–839).
+<strong>Synaptic loss, remodeling, and reduced neurogenesis</strong> impair memory; altered dendrites, glial activation, and disrupted circuitry weaken cognition without major neuron loss. (p838–839)
 
 </details>
 
 <details class="study-self-check" data-check-key="56s:5"><summary>What is synaptic plasticity, and what are its two main components?</summary>
 
-The brain's ability to reorganize, develop, and prune neural pathways. Its two cellular correlates of learning and memory are <strong>long-term potentiation (LTP)</strong> (rapid calcium influx enhancing excitability and membrane receptor insertion) and <strong>long-term depression (LTD)</strong> (receptor internalization decreasing excitability); aged rodents show impaired hippocampal CA1/dentate gyrus LTP and a lower LTD induction threshold (p836–837).
+<strong>Reorganizing pathways via long-term potentiation (LTP) and depression (LTD)</strong>; LTP inserts receptors to boost excitability while LTD internalizes them for memory. (p836–837)
 
 </details>
 
 <details class="study-self-check" data-check-key="56s:6"><summary>How do age-related changes in neuronal calcium handling impair plasticity in aged rodents?</summary>
 
-Aged rodent hippocampal CA1 pyramidal cells show <strong>increased L-type Ca²⁺ channel density and currents</strong>, prolonged calcium-mediated action potentials, and an amplified calcium-mediated potassium <strong>after-hyperpolarization</strong>, reducing action-potential firing frequency during prolonged depolarization and impairing synaptic plasticity (p841–842).
+<strong>Increased L-type Ca²⁺ currents</strong> amplify potassium after-hyperpolarization, reducing CA1 pyramidal cell firing frequency during prolonged depolarization and impairing synaptic plasticity. (p841–842)
 
 </details>
 
 <details class="study-self-check" data-check-key="56s:7"><summary>Which protein forms neurofibrillary tangles, and how do tangles compare with plaques in predicting memory loss?</summary>
 
-<strong>Hyperphosphorylated tau</strong> dissociates from axonal microtubules and aggregates into neurofibrillary tangles (NFTs). <strong>Synaptic loss and NFT number and distribution</strong> correlate with memory deficits better than amyloid plaque count, and neuronal/synaptic loss in the hippocampal formation and entorhinal cortex appears to be the only feature distinguishing normal aging from MCI and early Alzheimer disease (p839–840).
+<strong>Hyperphosphorylated tau</strong> forms tangles, predicting memory loss better than plaques because tangle burden and hippocampal synaptic loss closely track clinical decline. (p839–840)
 
 </details>
 
 <details class="study-self-check" data-check-key="56s:8"><summary>Why do soluble amyloid oligomers and intracellular amyloid matter despite weak plaque-cognition correlation?</summary>
 
-Small soluble <strong>Aβ oligomers</strong> are neurotoxic and sensitize neurons to metabolic, excitotoxic, and oxidative insults, and <strong>intracellular Aβ aggregates</strong> appear more pathogenic than extracellular plaques and strongly associate with neuronal and synaptic loss (p840).
+<strong>Soluble and intracellular Aβ are neurotoxic</strong>, sensitizing neurons to metabolic, excitotoxic, and oxidative injury and driving synaptic loss more than extracellular plaques. (p840)
 
 </details>
 
 <details class="study-self-check" data-check-key="56s:9"><summary>What cellular energy and mitochondrial problems increase neuronal vulnerability with age and neurodegeneration?</summary>
 
-Reduced glucose transport, declining synaptic mitochondrial numbers (with increased size), progressive mitochondrial DNA damage in postmitotic neurons, and oxidative stress predispose to <strong>ATP depletion and excitotoxicity</strong>. Alzheimer disease shows severe declines in <strong>pyruvate dehydrogenase complex, α-ketoglutarate dehydrogenase complex, and cytochrome c oxidase</strong>; Parkinson disease shows marked reductions in <strong>complex I and α-ketoglutarate dehydrogenase</strong> (p840–841).
+<strong>Reduced glucose transport, mitochondrial loss, mtDNA damage, and oxidative stress</strong> deplete ATP and trigger excitotoxicity; AD and PD also show respiratory enzyme declines. (p840–841)
 
 </details>
 
 <details class="study-self-check" data-check-key="56s:10"><summary>Which neurotransmitter changes explain cholinergic deficits in Alzheimer disease and susceptibility to extrapyramidal drug effects in older adults?</summary>
 
-Basal forebrain <strong>cholinergic</strong> deficits are much more severe and qualitatively different in Alzheimer disease (impaired muscarinic–G-protein coupling), whereas prominent pre- and postsynaptic striatal <strong>dopaminergic</strong> declines (dopamine, transporter, D2 binding sites, G-protein coupling) during normal aging explain older adults' susceptibility to extrapyramidal effects of dopamine receptor antagonists (p842).
+<strong>Basal forebrain cholinergic loss and striatal dopaminergic decline</strong>; impaired muscarinic coupling marks Alzheimer disease, whereas D2/dopamine loss heightens antagonist extrapyramidal risk. (p842)
 
 </details>
 
 <details class="study-self-check" data-check-key="56s:11"><summary>What does the chapter conclude about estrogen treatment for preventing Alzheimer disease or enhancing cognition?</summary>
 
-Despite favorable epidemiologic associations and animal/cell-culture protection by 17β-estradiol, <strong>clinical findings have not provided convincing evidence that estrogen treatment reduces risk for Alzheimer disease or related illnesses or enhances cognition</strong> (p843).
+<strong>No convincing clinical benefit</strong> for preventing Alzheimer disease or enhancing cognition, despite favorable epidemiologic associations and animal protection with 17β-estradiol. (p843)
 
 </details>
 
 <details class="study-self-check" data-check-key="56s:12"><summary>How does selective autophagy dispose of damaged organelles or protein aggregates, and what is the translational caveat?</summary>
 
-Unwanted cargo is sequestered inside a double-membrane <strong>autophagosome</strong> that fuses with a <strong>lysosome</strong> for enzymatic digestion, guided by more than 40 autophagy-machinery proteins and organelle-specific receptors (ER-phagy, mitophagy, nucleophagy). Because autophagy is highly compartment-specific, a <strong>one-approach strategy will not fit all neurodegenerative diseases</strong> (p844–845).
+<strong>Double-membrane autophagosomes fuse with lysosomes</strong> via >40 proteins, and compartment specificity means one strategy cannot fit all neurodegenerative diseases. (p844–845)
 
 </details>
 
 <details class="study-self-check" data-check-key="56s:13"><summary>Which brain-protective effects does the chapter attribute to physical exercise?</summary>
 
-<strong>Improved cardiovascular functions, reduced brain volume loss, and stimulation of neurogenesis</strong> (p848). In a randomized trial of 120 older adults, aerobic training increased anterior hippocampal volume by 2% (reversing 1 to 2 years of age-related loss) and improved spatial memory (Erickson et al., <em>PNAS</em> 2011).
+<strong>Improves cardiovascular function, reduces volume loss, and stimulates neurogenesis</strong>; aerobic training increased anterior hippocampal volume by 2% (reversing 1 to 2 years of loss). (p848)
 
 </details>
 
 <details class="study-self-check" data-check-key="56s:14"><summary>What brain-protective role does the chapter give intellectual and outdoor activities?</summary>
 
-They <strong>stimulate neurogenesis, stimulate synaptic plasticity, and increase brain capacity</strong>—supporting brain function directly rather than merely relieving loneliness (p848–849).
+<strong>They stimulate neurogenesis, synaptic plasticity, and brain capacity</strong>, supporting brain function directly rather than merely relieving loneliness. (p848–849)
 
 </details>
 
 <details class="study-self-check" data-check-key="56s:16"><summary>How do CSF Aβ42, the Aβ42/Aβ40 ratio, total tau, and phospho-tau differ in Alzheimer disease evaluation?</summary>
 
-Decreased CSF <strong>Aβ42</strong> correlates with plaque load but also occurs in frontotemporal and Lewy body dementia; the <strong>CSF Aβ42/Aβ40 ratio</strong> resolves this nonspecificity with <strong>85% to 90%</strong> sensitivity and specificity and higher amyloid PET concordance. CSF <strong>total tau</strong> reflects general neurodegeneration severity across diseases, whereas <strong>CSF phospho-tau</strong> is quite specific for Alzheimer disease. Interpret all biomarkers alongside clinical cognition and daily function (p849–850). Current practice: ultrasensitive plasma p-Tau217/181/231 and Aβ42/Aβ40 assays now approach CSF accuracy and aid amyloid assessment in symptomatic older adults evaluated in specialized care settings—not asymptomatic screening or stand-alone diagnosis (Harrison 22e, p3477).
+<strong>Aβ42/Aβ40 (85%–90% sensitivity/specificity) and phospho-tau</strong> are AD-specific; low Aβ42 lacks specificity and total tau marks general neurodegeneration; interpret with function. (p849–850)
 
 </details>
 
