@@ -822,7 +822,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <button class="quiet panel-back" data-panel="tools" id="panelBack" hidden aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">Back to settings</button>
 <p id="highlightStorageStatus" class="meta" role="status" hidden></p>
 <section data-pane="tools" data-title="Settings">
-   <small id="settingsVersion">Version v586</small>
+   <small id="settingsVersion">Version v588</small>
   <div class="settings-controls">
      <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-pressed="true">Small</button><button data-size="medium" aria-pressed="false">Medium</button><button data-size="large" aria-pressed="false">Large</button></div>
     <span class="settings-label" id="fontLabel">Font</span><div id="fontChoices" role="group" aria-labelledby="fontLabel"><button type="button" data-font="noto" aria-pressed="true">Noto Sans</button><button type="button" data-font="inter" aria-pressed="false">Inter</button></div>
@@ -2326,8 +2326,8 @@ function captureRouteSnapshot(explicitUrl){
     readerY:($('#reader').hidden||!readerHasScrolled)?0:readerScroll.scrollTop,
     topBarHidden,
     readingAnchor:readingReturnAnchor(),
-    openDetails:placeCapablePage()?captureOpenDisclosures(copy):[],
-    closedDetails:placeCapablePage()?captureClosedDisclosures(copy):[],
+    openDetails:placeCapablePage()?captureDisclosures(copy,true):[],
+    closedDetails:placeCapablePage()?captureDisclosures(copy,false):[],
     surfaceY:surface?.scrollTop||0,
     pane:paneName,
     panelExpanded:panel.open&&panel.dataset.expanded==='true',
@@ -5331,23 +5331,21 @@ function markDefaultDisclosures(root=copy){
     else delete d.dataset.defaultOpen;
   }
 }
-function captureOpenDisclosures(root=copy){
-  if(!root)return [];
-  const keys=disclosureKeyMap(root),out=[],seen=new Set();
-  for(const [d,k] of keys){
-    if(!d.open||d.dataset.defaultOpen==='1')continue;
-    if(!seen.has(k)){seen.add(k);out.push(k);}
+const revisionFoldChoices=new Map();
+const isRevisionFold=fold=>Boolean(fold.closest('[data-reading-quick-only]'));
+function restoreRevisionDisclosures(root,revision){
+  const choices=revision?revisionFoldChoices.get(root.dataset.chapterId):null;
+  for(const [fold,key] of disclosureKeyMap(root)){
+    if(isRevisionFold(fold))fold.open=choices?.get(key)??
+      (fold.dataset.defaultOpen==='1'||revision&&fold.hasAttribute('data-revision-default-open'));
   }
-  return out;
 }
-function captureClosedDisclosures(root=copy){
-  if(!root)return [];
-  const keys=disclosureKeyMap(root),out=[],seen=new Set();
-  for(const [d,k] of keys){
-    if(d.open||d.dataset.defaultOpen!=='1')continue;
-    if(!seen.has(k)){seen.add(k);out.push(k);}
-  }
-  return out;
+function captureDisclosures(root,open,legacy=[]){
+  // Carry old saved fold values forward without recording new Revision choices.
+  const prior=new Set(Array.isArray(legacy)?legacy:[]);
+  return [...disclosureKeyMap(root)].filter(([fold,key])=>isRevisionFold(fold)
+    ?prior.has(key)
+    :fold.open===open&&(fold.dataset.defaultOpen==='1')!==open).map(([,key])=>key);
 }
 function restoreOpenDisclosures(root=copy,openList=null,closedList=null){
   if(!root)return;
@@ -5357,6 +5355,7 @@ function restoreOpenDisclosures(root=copy,openList=null,closedList=null){
   restoringDisclosures=true;
   try{
     for(const d of root.querySelectorAll('details')){
+      if(isRevisionFold(d))continue;
       const k=keys.get(d);
       if(d.dataset.defaultOpen==='1'){d.open=!(k&&wantedClosed.has(k));continue;}
       d.open=Boolean(k&&wantedOpen.has(k));
@@ -5417,9 +5416,9 @@ function anchorUnit(){
   }
   return null;
 }
-function currentPlace(){
+function currentPlace(previous){
   const u=anchorUnit(),span=Math.max(1,readerScroll.scrollHeight-readerScroll.clientHeight);
-  const open=captureOpenDisclosures(copy),closed=captureClosedDisclosures(copy);
+  const open=captureDisclosures(copy,true,previous?.open),closed=captureDisclosures(copy,false,previous?.closed);
   const readingAnchor=readingReturnAnchor(),readingLayout=copy.dataset.summaryMode;
   return {chapter:cid,title:chapterTitle,unit:u?.id||null,snippet:u?highlightText(u).slice(0,100):'',
     ratio:Math.max(0,Math.min(1,readerScroll.scrollTop/span)),at:Date.now(),
@@ -5544,8 +5543,9 @@ function goToPlace(p,exact=false){
 }
 function rememberPlace(force=false){
   if((!userScrolled&&!placeDirty&&force!==true)||loadingRoute||copy._mounting||!placeCapablePage()||currentMode==='questions'||$('#statsViewport')||mcq?.active||$('#reader').hidden||panel.open||zoom.open)return true;
-  const place=currentPlace(),all=readJSON(PLACE_KEY,{});all.chapters||={};
+  const all=readJSON(PLACE_KEY,{});all.chapters||={};
   const previous=all.chapters[cid];
+  const place=currentPlace(previous);
   const sameLast=!readingPage||all.last?.chapter===cid;
   if(previous?.unit===place.unit&&previous.snippet===place.snippet&&previous.ratio===place.ratio&&previous.readerY===place.readerY&&previous.readingLayout===place.readingLayout&&previous.topBarHidden===place.topBarHidden&&sameStringList(previous.open,place.open)&&sameStringList(previous.closed,place.closed)&&sameLast){placeDirty=false;return true;}
   all.chapters[cid]={...place,...storedSheetFields(previous)};
@@ -5954,8 +5954,20 @@ readerScroll.addEventListener('scroll',()=>{
   if(now-lastPlaceWrite>=1000){rememberPlace();lastPlaceWrite=now;}
   clearTimeout(placeTimer);placeTimer=setTimeout(()=>{rememberPlace();syncBookmark();},1000);
 },{passive:true});
+readerScroll.addEventListener('click',event=>{
+  if(event.defaultPrevented||!event.isTrusted||copy.dataset.summaryMode!=='quick')return;
+  const summary=event.target.closest?.('summary'),fold=summary?.parentElement;
+  if(!fold?.matches('details')||!copy.contains(fold)||!isRevisionFold(fold))return;
+  if(event.target.closest('a,button,input,select,textarea,label'))return;
+  const key=disclosureKeyMap(copy).get(fold);
+  if(!key)return;
+  const chapter=copy.dataset.chapterId;
+  if(!revisionFoldChoices.has(chapter))revisionFoldChoices.set(chapter,new Map());
+  revisionFoldChoices.get(chapter).set(key,!fold.open);
+});
 readerScroll.addEventListener('toggle',event=>{
   if(event.target?.tagName!=='DETAILS'||!copy.contains(event.target))return;
+  if(isRevisionFold(event.target))return;
   if(loadingRoute||restoringDisclosures||copy._mounting||mcq?.active||currentMode==='questions'||!placeCapablePage()||panel.open||zoom.open)return;
   placeDirty=true;userScrolled=true;
   clearTimeout(placeTimer);placeTimer=setTimeout(()=>rememberPlace(),150);
@@ -8136,6 +8148,7 @@ const HazzardRevisionFocus=window.HazzardRevisionFocus=(()=>{
   function hides(node){return !!node?.closest?.(on()?'[data-reading-full-only]':'[data-reading-quick-only]');}
    function sync(want){
      const previous=copy?.dataset.summaryMode;
+     if(want||previous==='quick')restoreRevisionDisclosures(copy,want);
      HazzardReading.mode(copy,want);
      if(copy?.isConnected&&copy.dataset.summaryMode!==previous)bindChapterSections();
    }
