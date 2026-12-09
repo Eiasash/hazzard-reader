@@ -2,16 +2,16 @@
 window.HazzardChapterContent=(()=>{
 // Prose decorators create HTML controls. Vector graphics, formulas and their
 // source blocks own their own text and must never receive those controls.
-const nonProse='svg,math,pre,script,style,textarea,template';
+const nonProseSelector='svg,math,pre,script,style,textarea,template';
 function isProseNode(node){
   const el=node?.nodeType===1?node:node?.parentElement;
-  return el?.namespaceURI==='http://www.w3.org/1999/xhtml'&&!el.closest(nonProse);
+  return el?.namespaceURI==='http://www.w3.org/1999/xhtml'&&!el.closest(nonProseSelector);
 }
 function isProseRange(range){
   if(!isProseNode(range.startContainer)||!isProseNode(range.endContainer))return false;
   const ancestor=range.commonAncestorContainer;
   if(ancestor.nodeType!==1)return true;
-  return !Array.from(ancestor.querySelectorAll(nonProse)).some(el=>range.intersectsNode(el));
+  return !Array.from(ancestor.querySelectorAll(nonProseSelector)).some(el=>range.intersectsNode(el));
 }
 function proseWalker(root,filter){
   const eligible=root.nodeType===Node.DOCUMENT_FRAGMENT_NODE||root.nodeType===Node.DOCUMENT_NODE||isProseNode(root);
@@ -19,7 +19,7 @@ function proseWalker(root,filter){
     acceptNode(node){
       if(!eligible)return NodeFilter.FILTER_REJECT;
       if(node.nodeType===1){
-        return node.namespaceURI==='http://www.w3.org/1999/xhtml'&&!node.matches(nonProse)?NodeFilter.FILTER_SKIP:NodeFilter.FILTER_REJECT;
+        return node.namespaceURI==='http://www.w3.org/1999/xhtml'&&!node.matches(nonProseSelector)?NodeFilter.FILTER_SKIP:NodeFilter.FILTER_REJECT;
       }
       return filter?filter.acceptNode(node):NodeFilter.FILTER_ACCEPT;
     }
@@ -615,5 +615,5 @@ function wrapInlineCitations(root,opts={}){
     }
   }
 }
-return {isProseNode,isProseRange,proseWalker,formatHebrewReferences,renderMarkdown,smoothPageMarkers,searchText,searchBlocks,textKey,applyLayout,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations};
+return {nonProseSelector,isProseNode,isProseRange,proseWalker,formatHebrewReferences,renderMarkdown,smoothPageMarkers,searchText,searchBlocks,textKey,applyLayout,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations};
 })();

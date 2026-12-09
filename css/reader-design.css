@@ -432,3 +432,11 @@ body :is(#mcqViewport,#reader,#library,#flashcardView,#panel)
 #mcqViewport .practice-result-actions>button:not(.primary):enabled {
   border:1px solid var(--rule);border-radius:8px;padding:.4em .8em;color:var(--accent);background:var(--surface)
 }
+
+body #panel[open][data-current-pane=tools] [data-pane=tools]>.settings-exam-date.settings-active-section {
+  display:flex;flex-direction:column;align-items:stretch;gap:8px;
+}
+#panel .settings-exam-date.settings-active-section>#examDatePurpose {display:block;color:var(--muted);font:400 var(--type-small)/1.45 var(--ui)}
+body #panel [data-pane=tools] .settings-exam-date.settings-active-section>#examDateInput {width:100%;max-width:100%;min-height:44px}
+#panel .settings-exam-date.settings-active-section>#examDateNote:empty {display:none}
+#panel #examDateSave:not([hidden]) {min-height:44px;background:var(--primary-blue);color:var(--primary-text);border-color:var(--primary-blue);font-weight:600}
