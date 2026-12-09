@@ -141,7 +141,6 @@ body #panel [data-pane=whatsNew][hidden] {display:none}
  #imageZoom:not(.printed-table-viewer) :is(.zoom-in,.zoom-out) {display:none}
  #imageZoom .zoom-title {flex:1;min-inline-size:0;overflow-wrap:anywhere;font:600 var(--type-label)/1.35 var(--ui);text-align:start}
  #imageZoom.printed-table-viewer .zoom-bar {display:flex;flex-wrap:wrap;align-items:center;gap:4px}
- #imageZoom.printed-table-viewer .zoom-stage {inset-block-start:var(--printed-toolbar,100px)}
  #imageZoom.printed-table-viewer .zoom-caption {display:none}
  body #reader #copy table :is(td,th),body #tableViewer table :is(td,th) {
    font-size:max(13px,.9em); line-height:1.4; padding:4px 6px; height:auto;min-height:0;vertical-align:top;
@@ -191,9 +190,9 @@ body #tableViewer table.phone-records tr>:is(td,th) {
 body #tableViewer table.phone-records [data-field]::before {display:block;content:attr(data-field) ":";color:var(--muted);font:600 max(13px,var(--type-small))/1.35 var(--ui)}
 :is(#copy,#tableViewer) .key-number-cards .numbers-original-years {display:none!important}
 #tableViewer .reading-row-year {display:block;margin-block:3px;color:var(--muted)}
-#tableViewer table.phone-records.key-number-cards tr>[data-field]::before {content:none}
+#tableViewer table.phone-records.numbers-one-value tr>[data-field]::before {content:none}
 @media(width < 700px){
-  #copy table.phone-records.key-number-cards tr>[data-field]::before {content:none}
+  #copy table.phone-records.numbers-one-value tr>[data-field]::before {content:none}
 }
 body #mcqViewport .mcq-page .mcq-option-row {
   display:grid;grid-template-columns:minmax(0,1fr) 38px;gap:0;align-items:stretch;

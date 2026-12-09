@@ -492,7 +492,7 @@ window.HazzardSections = (() => {
       const level = heading.tagName === 'SUMMARY' ? (heading.parentElement.classList.contains('law-card') ? 3 : 2) : Number(heading.tagName.slice(1));
       return {heading, level, title: level===1?name.textContent.trim():HazzardChapterContent.headingLabel(name.textContent.trim(),chapter), ids: new Set(), counts: []};
     });
-    pane.dataset.title = 'Sections';
+     pane.dataset.title = 'Jump to section';
     const list = pane.querySelector('.rows');
     const existing = new Map();
     for (const button of list.querySelectorAll('button[data-jump]')) {

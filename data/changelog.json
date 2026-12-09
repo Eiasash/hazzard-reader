@@ -2,6 +2,11 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v589",
+      "date": "2026-12-09",
+      "changes": ["Questions, tables, Notebook and the Reader guide are easier to navigate."]
+    },
+    {
       "version": "v588",
       "date": "2026-12-09",
       "changes": [
