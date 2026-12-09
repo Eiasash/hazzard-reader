@@ -384,17 +384,6 @@ Caregivers are often older themselves. Nearly **40%** report comorbidities and f
 
 ## Key numbers
 
-### What the exam asked
-
-- **2025:** Give **mirtazapine** when cancer depression coexists with poor appetite and insomnia.
-- **2025:** Older AML carries poor prognosis from antecedent **MDS** and adverse karyotypes.
-- **2024:** Use **SSRIs** first-line for cancer depression (safe in IHD, BPH, glaucoma) after excluding mimics.
-- **2024:** Give **haloperidol** for non-obstructive cancer nausea refractory to ondansetron and metoclopramide.
-- **2022:** Counsel men starting **ADT** for metastatic prostate cancer about increased **dementia** risk.
-- **2022:** Offer cancer screening only when life expectancy exceeds the test's time to benefit.
-- **2021:** Esophageal adenocarcinoma arises from chronic reflux via **Barrett esophagus** (not alcohol/tobacco).
-- **2020:** Undisputed prostate cancer risk factors are older age, African-American race, and **family history**.
-
 | Number | What it means | Asked? |
 | --- | --- | --- |
 | 17%–25% | Cancer depression prevalence (highest in lung cancer, older age) | 2025, 2024 |
@@ -424,6 +413,7 @@ Caregivers are often older themselves. Nearly **40%** report comorbidities and f
 | 1 in 3 | Hospitalized older cancer patients dying in severe pain (HELP) | — |
 | 40%–90% / 19%–80% | Cancer fatigue prevalence: during treatment vs post-treatment | — |
 | Nearly 40% | Older cancer caregivers with comorbidities and fair/poor health | — |
+| Haloperidol (D₂) | Non-obstructive cancer nausea refractory to ondansetron and metoclopramide | 2024 |
 
 <p class="section-sources">Sources: <a href="?chapter=88#p1381">Hazzard pp. 1381–1393</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1d48795cfd7c82a0d2603459,mcq-68050a5cca6b5c86ca5a1754,mcq-3f018bbcbb31f1f29b15dfb4,mcq-765f7737231c2578f2a85a38,mcq-6ae30a391bf09c01f274cc21,mcq-ad6d7a87fc32ca548731a09f,mcq-7edac86c45eaf0d742915980,mcq-b6010174acb8db2434926ba0">Asked 8x · 2025, 2024, 2022, 2021, 2020</a></p>

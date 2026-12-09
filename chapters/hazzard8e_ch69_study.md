@@ -278,14 +278,6 @@ Clear goals guide both starting and stopping burdensome care. At follow-up, ask 
 
 ## Key numbers
 
-### What the exam asked
-
-- **2024:** Avoid CPAP in obtunded COPD comfort care; use fan, treat causes, give opioids.
-- **2024:** Measure dyspnea by self-report; without hypoxia, moving air relieves breathlessness like nasal oxygen.
-- **2022:** Long-term oxygen improves survival and quality of life in chronic hypoxemic COPD.
-- **2021:** Noninvasive ventilation relieves dyspnea despite preserved saturation; combine nonpharmacologic measures, reversible care, opioids.
-- **2021:** Assess bowel habits proactively in palliative care; start preventive laxatives with every opioid.
-
 | Number | What it means | Asked? |
 | --- | --- | --- |
 | Up to 70%–100% | Constipation prevalence in palliative care | 2021 |
@@ -298,6 +290,7 @@ Clear goals guide both starting and stopping burdensome care. At follow-up, ask 
 | 9 items (past 24 h) | Brief Fatigue Inventory severity and interference | — |
 | 10 symptoms | Brief Symptom Inventory scope | — |
 | 32 symptoms | Memorial Symptom Assessment Scale (MSAS) scope | — |
+| Noninvasive ventilation (NIV) | Relieves dyspnea despite preserved saturation; combine nonpharmacologic measures, reversible care, and opioids | 2021 |
 
 <p class="section-sources">Sources: <a href="?chapter=69#p1071">Hazzard pp. 1071–1075</a>; <a href="?chapter=81#p1261">Hazzard pp. 1261–1264</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5e5cd34f012ab932c14a4736,mcq-04041334b8bb59711f917744,mcq-d0c122ff80001a3a8a9c3490,mcq-07d5f0df11465a7265260599,mcq-436c68e83cfd3b4ab7732abc">Asked 5x · 2024, 2022, 2021</a></p>

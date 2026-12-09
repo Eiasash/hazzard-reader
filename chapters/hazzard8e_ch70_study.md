@@ -246,9 +246,6 @@ In Israel, end-of-life decisions follow the **Dying Patient Law (2005)**. The la
 
 ## Key numbers
 
-### What the exam asked
-- **2024:** Admission palliative triggers: uncontrolled symptoms (pain needing opioids), complex transitions, or failure to thrive.
-
 | Number | What it means | Asked? |
 | :--- | :--- | :--- |
 | Day 1 | Inpatient admission day for initial palliative screening triggers | 2024 |

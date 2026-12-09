@@ -424,15 +424,6 @@ Cognitive test gain at 5 years (under 10%) | 10% | p. 876
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026, 2024, 2020:** Normal aging preserves semantic memory, basic syntax, comprehension, and functional independence; speed, new learning, word finding, semantic fluency, and complex visuospatial tasks decline.
-- **2025:** Parkinson disease dementia (PDD) cognition uses cholinesterase inhibitors (avoid raising levodopa or dopamine agonists); corticobasal syndrome causes asymmetric rigidity, tremor, incoordination, myoclonus, alien limb, and unilateral apraxia.
-- **2025:** Syphilitic dementia presents with hallucinations, delusions, ataxia, strokes, and global decline; penicillin cognitive recovery evidence is limited (consider in unclear dementias).
-- **2024, 2023:** Sporadic Creutzfeldt–Jakob disease (CJD) advances rapidly from mood symptoms to hyperreflexia, incoordination, abnormal saccades, incontinence, and magnetic resonance imaging (MRI) hyperintensities; care centers on hospice.
-- **2024, 2023:** Early behavioral variant frontotemporal dementia (bvFTD) causes disinhibition and executive loss with often normal Mini-Mental State Examination (MMSE) and tau or transactive response DNA-binding protein 43 (TDP-43) pathology; progressive nonfluent/agrammatic aphasia (PNFA; tau) causes speech apraxia and loses complex comprehension.
-- **2020:** Mild cognitive impairment (MCI) preserves independence despite mild trouble with unfamiliar navigation or finances; normal pressure hydrocephalus (NPH) causes wide-based gait disturbance, incontinence, and late executive decline (shunt helps gait most).
-
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
 | Syphilitic dementia onset | Generally 5–25 years post-infection (advanced disease) | [p. 876](?chapter=57#p876) · 2025 |
@@ -459,7 +450,8 @@ Cognitive test gain at 5 years (under 10%) | 10% | p. 876
 | Probable DLB & MMSE clue | Dementia + ≥2 core features (or 1 + ≥1 biomarker); visual hallucinations + MMSE >20 suggests DLB | [p. 871](?chapter=57#p871) |
 | Vascular cognitive impairment (VCI) | ≥1 domain; vascular dementia (VaD) impairs daily activities; mixed AD+VaD in 20%–40% | [p. 872](?chapter=57#p872) |
 | FTLD rank, onset & AD overlap | 2nd under age 65 (onset late 50s–early 60s); up to 75% appear to meet probable AD criteria | [p. 873](?chapter=57#p873) |
-
+| Corticobasal syndrome (CBS) features | Asymmetric rigidity, tremor, incoordination, myoclonus, alien limb, and unilateral apraxia | [p. 874](?chapter=57#p874) · 2025 |
+| Progressive nonfluent/agrammatic aphasia (PNFA) | Tau pathology; speech apraxia and loss of complex comprehension | [p. 874](?chapter=57#p874) · 2024, 2023 |
 
 <p class="section-sources">Sources: <a href="?chapter=57#p853">Hazzard pp. 853–856</a>, <a href="?chapter=57#p856">pp. 856–862</a>, <a href="?chapter=57#p862">pp. 862–877</a> · <a href="?chapter=61#p948">Ch. 61, p. 948</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-8e48e83c0431ef1068a73da5,mcq-2a3ea14e94c9dbd28fcf1c08,mcq-d6cc2532e17ec18447c17651,mcq-10163f2b99f5abe875d7d917,mcq-2123175e42ed252688cfa361,mcq-2c222ff05e233d6a6fe09f61,mcq-fd46d1f8dfade18bbb3c4376,mcq-bdc90ebe3c1c31ceaf06284d,mcq-84574748534649bfe7575675,mcq-d916d6ad3dc4260447e9cfc6,mcq-6e959b7192d8e122edb0cdea,mcq-7b2b812163373e9d00543031,mcq-4f1b671f9d13f1ba7f55b9b9,mcq-de043ba5e122226b81f19afc">Asked 14x · 2026, 2025, 2024, 2023, 2020</a></p>

@@ -404,13 +404,6 @@ Systemic radioisotopes palliate widespread painful bone metastases refractory to
 
 ## Key numbers
 
-### What the exam asked
-
-- **2024:** Zoledronic acid outperforms other bisphosphonates for bone metastases; denosumab is noninferior for skeletal events.
-- **2023:** Metastatic bone disease starts immediately with ADT (LHRH agonist with flare cover, or orchiectomy).
-- **2021:** Inflammatory bowel disease and active collagen vascular disease are relative contraindications to EBRT.
-- **2020:** Undisputed risk factors are positive family history, older age, and African-American race.
-
 | Number | What it means | Asked? |
 | --- | --- | --- |
 | > 10–15 years | Minimum life expectancy for shared PSA screening decision | — |

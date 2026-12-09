@@ -361,15 +361,6 @@ Future priorities include drugs targeting vascular stiffness directly and clarif
 
 ## Key numbers
 
-### What the exam asked
-
-- **2025:** Persistent hypertension after lifestyle therapy requires initiating dual antihypertensive drug therapy.
-- **2023:** Non-diabetic mild hypertension begins with weight loss, exercise, and a low-salt diet.
-- **2023:** Abrupt, marked diastolic hypertension in older adults warrants renal artery duplex ultrasonography.
-- **2023:** Intensive lowering harms occur immediately, while cardiovascular event reduction accrues over years.
-- **2022:** Choose antihypertensives by compelling indication; prescribe ACE inhibitors after myocardial infarction.
-- **2020:** Fit older adults failing lifestyle therapy can start first-line amlodipine monotherapy.
-
 | Number | What it means | Asked? |
 | --- | --- | --- |
 | ≥140 / ≥90 mm Hg | Stage 2 hypertension; start two drugs at reduced doses | 2025 |

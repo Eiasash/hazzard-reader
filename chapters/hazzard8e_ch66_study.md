@@ -382,10 +382,6 @@ Avoid unmonitored calorie restriction in frail or undernourished older adults. *
 
 ## Key numbers
 
-### What the exam asked
-
-- **2020:** Refractory anxiety in mild dementia after psychotherapy warrants first-line SSRI pharmacotherapy (citalopram).
-
 | Number | What it means | Asked? |
 | :--- | :--- | :--- |
 | ≤20 mg/day | Max citalopram dose over age 65 (stop if QTc >500 ms) | 2020 |

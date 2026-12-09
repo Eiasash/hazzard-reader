@@ -229,13 +229,6 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 | 47% → 30% | Fearfulness declines from ages 18–29 to 70+ | — |
 | 24-hour | Continuous care or advanced technology threshold favoring skilled nursing | — |
 
-### Clinical rules
-
-- Screen cognition in late-life depression: it often coexists with dementia and carries higher chronicity, relapse, treatment resistance, and suicide risk.
-- Distinguish living alone from loneliness (perceived isolation), which increases cardiovascular disease, cognitive decline, Alzheimer disease, and mortality.
-- Assess caregiver strain early: chronic stress elevates cortisol, slows wound healing, impairs vaccine response and viral control, and raises mortality.
-- Consider skilled nursing facilities when 24-hour support or advanced medical technology makes home care less cost-effective.
-
 <p class="section-sources">Sources: <a href="?chapter=4#p65">Hazzard pp. 65–80</a></p>
 
 ## Test yourself

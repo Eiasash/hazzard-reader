@@ -354,17 +354,6 @@ Age alone should not bar an ICD, though octogenarian survival data remain limite
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026, 2024:** Atrial fibrillation (AF) rhythm control in reduced ejection fraction (EF) or heart failure (HF) uses **amiodarone** or **dofetilide** only; avoid dronedarone and Class Ic (also contraindicated in coronary disease).
-- **2026:** In nonvalvular AF, prefer **apixaban** over rivaroxaban for lower major and gastrointestinal (GI) bleeding (Beers Criteria).
-- **2025, 2020:** AF during acute illness like pneumonia reverting to sinus still needs anticoagulation by stroke risk; stop aspirin in stable coronary disease.
-- **2024:** Beta-blockers and nondihydropyridine calcium channel blockers (CCBs) slow atrioventricular (AV) conduction for AF rate control and may cause **conduction disturbances**; avoid CCBs in reduced EF.
-- **2024, 2023:** Only **moderate-to-severe mitral stenosis** or **mechanical valves** define valvular AF (**warfarin** despite low glomerular filtration rate); native aortic stenosis takes a direct oral anticoagulant (DOAC).
-- **2023:** Symptomatic **sinus node dysfunction (SND)** without reversible triggers warrants a **permanent pacemaker**.
-
-### Thresholds and clinical rules
-
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
 | CHA₂DS₂-VASc stroke risk (0–9) | 0: 0%, 1: 1.3%, 2: 2.2%, 3: 3.2%, **4: 4.0%/yr**, 5: 6.7%, 6: 9.8%, 7: 9.6%, 8: 6.7%, 9: 15.2% | [p. 1202](?chapter=77#p1202) · 2024 |
@@ -385,7 +374,6 @@ Age alone should not bar an ICD, though octogenarian survival data remain limite
 | AF rate & age caution | Resting HR goal 80–110 bpm; CCBs raise mortality if LVEF <40%; AFFIRM >70 yr had higher mortality on antiarrhythmics | [p. 1201](?chapter=77#p1201) |
 | AF cardioversion & ablation | Acute drug conversion 30%–75% vs cardioversion 75%–90%; CABANA 5-yr primary neutral (HF benefit <65 yr, not >75 yr) | [p. 1201](?chapter=77#p1201) |
 | AF stroke & renal checks | 5-fold stroke risk (<two-thirds octogenarians treated, almost 40% in DOAC trials ≥75 yr); check renal function ≥yearly (≥every 6 mo if impaired) | [p. 1202](?chapter=77#p1202) |
-
 
 <p class="section-sources">Sources: <a href="?chapter=77#p1193">Hazzard pp. 1193–1207</a> · <a href="?chapter=77#book-table-77-1">Tables 77-1</a>–<a href="?chapter=77#book-table-77-10">77-10</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2f108a771e027a49d0986f2e,mcq-102e4ab82b9fd8d644e4dbbb,mcq-9cf3a3d46c26e13809d224e1,mcq-0cd20cd280f46d0acf25449c,mcq-ef2bb73ec06eb89fbd6291e8,mcq-cdc9bd78706bb7538460a9ec,mcq-f2071d46927ab12d9f43632b,mcq-93e0cbe108de9a8412f0af06,mcq-52e0e246a50af6e23d65cdc9,mcq-80487577b314a49f9eb9ccb2,mcq-eea29e0984ea5088b834d159,mcq-85190c8c8b3e355b84d145cd">Asked 12x · 2026, 2025, 2024, 2023, 2020</a></p>

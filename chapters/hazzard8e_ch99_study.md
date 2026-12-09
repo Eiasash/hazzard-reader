@@ -514,11 +514,6 @@ If stopping insulin in Stage D, use daily urinalysis and give 6 units rapid-acti
 
 ## Key numbers
 
-### Exam essentials
-
-- **Aging, screening & complications (2026–2024):** Normal aging slightly raises fasting glucose and slows postload clearance. Screen complications at diagnosis (albuminuria predicts prognosis); diabetes impairs executive function, CN III palsy spares the pupil, autonomic neuropathy causes overflow incontinence and resting tachycardia.
-- **Drugs & crises (2026–2020):** SGLT-2i and GLP-1 agonists improve cardiorenal outcomes (DPP-4 neutral); SGLT-2 causes volume loss, genital/UTIs, postoperative ketoacidosis (not hypomagnesemia). Blunted autonomic/glucagon/GH responses and low renal clearance drive hypoglycemia. HHS = severe dehydration + AKI without ketoacidosis (fluids/sodium first); in dementia, symptomatic hyperglycemia warrants once-daily basal insulin (swap low-dose mealtime insulin for sitagliptin at goal).
-
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
 | Diagnosis & screening | Diabetes: A1C ≥6.5%, FPG ≥126, 2-h ≥200 mg/dL (prediabetes 5.7%–6.4%, 100–125, 140–199); screen >65 yr q2–3 yr (yearly if high risk) | [p. 1560](?chapter=99#p1560), [p. 1561](?chapter=99#p1561) · 2024, 2021 |
@@ -526,6 +521,7 @@ If stopping insulin in Stage D, use daily urinalysis and give 6 units rapid-acti
 | DPP & ADA exercise | DPP (>60 yr): 5%–7% weight loss cut 3-yr T2D >70%; ADA exercise ≥150 min/wk moderate aerobic ≥3 d (≤2 d off) + resistance ≥2×/wk | [p. 1565](?chapter=99#p1565), [p. 1574](?chapter=99#p1574) · 2026, 2025, 2024 |
 | BP, statins & renal cutoffs | BP <140/90 (<130/80 high risk; DBP <70 may ↑ mortality); statins benefit 1–2 yr; metformin contraindicated eGFR <30; SGLT-2 avoid <25–30 (<30 text; practice ≥20) | [p. 1571](?chapter=99#p1571), [p. 1577](?chapter=99#p1577), [p. 1580](?chapter=99#p1580) · 2026, 2024, 2023, 2020 |
 | Basal insulin & hospice | Start 0.1–0.2 U/kg/d (10–20 U/d), titrate 2–5 U q3–5d; ~2× dementia/depression (screen at diagnosis); retinopathy up to 7 yr pre-diagnosis; Stage B hospice 108–270 mg/dL | [p. 1563](?chapter=99#p1563), [p. 1568](?chapter=99#p1568), [p. 1581](?chapter=99#p1581), [p. 1586](?chapter=99#p1586) · 2026–2021 |
+| SGLT-2i ketoacidosis & prandial swap | SGLT-2i causes postoperative ketoacidosis (not hypomagnesemia); swap low-dose mealtime insulin for sitagliptin at goal | [p. 1578](?chapter=99#p1578), [p. 1581](?chapter=99#p1581) · 2026–2020 |
 
 <p class="section-sources">Sources: <a href="?chapter=99#p1560">Hazzard pp. 1560–1563</a> · <a href="?chapter=99#p1565">pp. 1565–1568</a> · <a href="?chapter=99#p1571">pp. 1571–1584</a> · <a href="?chapter=99#p1586">p. 1586</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-538cb2dab0c6ea72540a81e9,mcq-2d103bb25f66fd57f375f554,mcq-ab8aa14b6cb35dc299bb7f20,mcq-37b56e13ad45cb6e9d57eec9,mcq-2c6e1f31c4d665fa00c72e98,mcq-25bc482e2e15dfa244621080,mcq-05fcd2cc3d52e4ec75c5cf4b,mcq-00447e6d3dddf948ba023322,mcq-d3d6c26e0d495cd5b61653e7,mcq-803bd75b3c3a8ecbbb228d97,mcq-dfd19ed053a8fd2e83f6dd49,mcq-4521ba287fc28c4115f1d742,mcq-120672035ba2e91f922d8ff3,mcq-e8ffe5e4732e7d63293662ad,mcq-c2279ef45642c96c7994044f,mcq-f705217fdbb945bd5ee28a3c,mcq-fb7008659f533ecc9b813801,mcq-2d266bac558345e208370988,mcq-2816a676311ac49e2dafcfb5,mcq-f603c1f000f2b50035e3edce,mcq-2e8b0536cb4bfe34d45e5e24,mcq-404df6b6e3e250f64badb08a,mcq-8180581eed958ca16d78940c,mcq-e3682940da67f696841ee7d2,mcq-7df358e819f02b4a8d3dd0d7,mcq-56a18f5157de81e337b3769d,mcq-5e41e7a32048963dcee0a671,mcq-eab9b27c6d0193e1d23c6a83,mcq-90bbae3292be580263244c30,mcq-1b9947447ef263b529e44bd0,mcq-04182e576b08982e7e75a1af">Asked 31x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

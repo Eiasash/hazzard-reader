@@ -575,17 +575,6 @@ If preferences remain unclear, review infection severity and life expectancy wit
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026:** Positive urine culture in nonspecific decline without urinary or warning signs is asymptomatic bacteriuria (ASB); never treat or repeat culture.
-- **2025:** Complicated urinary tract infection (UTI) with fever, persistent vomiting, or instability warrants parenteral ceftriaxone or ertapenem; never give nitrofurantoin or fosfomycin.
-- **2024:** Catheter-associated UTI (CAUTI) requires urinary catheter exposure (not a Penrose drain) plus compatible signs (unexplained delirium, suprapubic tenderness); cloudy urine alone is colonization.
-- **2023, 2022, 2021:** Screen and treat ASB only before mucosal-trauma urologic procedures (biopsy cystoscopy, nephrostomy exchange); skip diabetes, long-term care (LTC), spinal cord injury, chronic catheters, routine catheter exchange, and test-of-cure cultures.
-- **2023 (Basic):** Most UTIs ascend, yet urinary *Staphylococcus aureus* (including methicillin-resistant *S. aureus*, MRSA) without a catheter may reflect hematogenous bacteremia; mixed skin flora suggest contamination.
-- **2021, 2020:** Avoid long-term nitrofurantoin suppression (pulmonary toxicity: insidious dyspnea, basal crackles). In febrile noncatheterized LTC residents, suspect UTI only with new localizing signs (gross hematuria, urgency, frequency, suprapubic or costovertebral tenderness).
-
-### Key thresholds and regimens
-
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
 | Nitrofurantoin renal cutoff | Avoid if creatinine clearance (CrCl) <30 mL/min, for suppression, or in complicated UTI | [p. 1709](?chapter=106#p1709) · 2025, 2020 |
@@ -610,7 +599,7 @@ If preferences remain unclear, review infection severity and life expectancy wit
 | Microbiology & LTC resistance | Ambulatory women: 75%–95% *E. coli* (>95% single organism); LTC/catheter: 10%–25% polymicrobial; LTC UTIs: 36% resistant (*E. coli* 50% fluoroquinolone-resistant) | [p. 1707](?chapter=106#p1707) |
 | Second-line cystitis (CrCl >60 mL/min) | Amoxicillin-clavulanate 500/125 mg or cefpodoxime 100 mg twice daily, or cefixime 400 mg, 5–7 days | [p. 1709](?chapter=106#p1709) |
 | Complicated UTI: ciprofloxacin | 500 mg twice daily, 5–7 days (avoid empiric without parenteral start if resistance >10%) | [p. 1709](?chapter=106#p1709), [p. 1711](?chapter=106#p1711) |
-
+| Nitrofurantoin pulmonary toxicity | Avoid long-term suppression (pulmonary toxicity: insidious dyspnea, basal crackles) | [p. 1709](?chapter=106#p1709) · 2021 |
 
 <p class="section-sources">Sources: <a href="?chapter=106#p1699">Hazzard pp. 1699–1717</a> · <a href="?chapter=106#book-table-106-1">Tables 106-1</a>–<a href="?chapter=106#book-table-106-7">106-7</a> · <a href="?chapter=106#book-figure-106-1">Figures 106-1</a>–<a href="?chapter=106#book-figure-106-2">106-2</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f7b82a0ad50cab63832650a2,mcq-60d358f39722f9df5a3990cc,mcq-81abf0ac32298245ce5a44eb,mcq-d4b7c6cbda3fa63a7b531e1f,mcq-526291ef04bcef123eab45db,mcq-3cb8fac0718a2905aacae94c,mcq-ae154a823b266b763176fd45,mcq-88049e9258702f86458e6b46,mcq-c2587af5add4e2fcc0bfd570,mcq-6cd2288bce5f4bc9856bf941">Asked 10x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

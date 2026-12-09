@@ -265,11 +265,6 @@ Post-traumatic seizure disorder develops in about **17%** of patients with brain
 
 ## Key numbers
 
-### What the exam asked
-
-- **2024:** DICE Investigate step screens dementia behavioral symptoms for reversible triggers (constipation, pain, medications).
-- **2024:** Any TBI severity raises dementia risk and counts as an Alzheimer disease risk factor.
-
 | Number | What it means | Asked? |
 | --- | --- | --- |
 | 63–96% | Increased all-cause dementia risk after mild-to-severe TBI | 2024 |
@@ -282,6 +277,7 @@ Post-traumatic seizure disorder develops in about **17%** of patients with brain
 | ≥ 1 lesion | Perivascular neuronal p-tau at sulcal depth required for CTE | — |
 | McKee I–II (< 5/10) | Mild CTE neuropathologic stage | — |
 | McKee III–IV (≥ 5/10) | Severe CTE stage; stage III adds medial temporal spread | — |
+| DICE Investigate step | Screens dementia behavioral symptoms for reversible triggers (constipation, pain, medications) | 2024 |
 
 <p class="section-sources">Sources: <a href="?chapter=64#p997">Hazzard pp. 997–1005</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-18490c5933b53a866c445587,mcq-f6a71ecfcb071e0bd0b70bca">Asked 2x · 2024</a></p>
