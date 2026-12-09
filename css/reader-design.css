@@ -39,8 +39,6 @@ body :is(#desk,#panel) a.daily-task .action-arrow{color:inherit;width:24px;heigh
 #desk .home-foot{margin-top:18px;color:var(--muted);font:400 var(--type-small)/1.45 var(--ui)}
 #desk .home-foot a{color:var(--accent)}
 #desk .home-foot [hidden]{display:none!important}
-body:has(#desk:not([hidden]):not([data-answered])) #headerNotebook,
-body:has(#desk:not([hidden])[data-answered="0"]) #headerNotebook{display:none!important}
 
 #library .library-search{display:block;padding:0;margin:0 0 16px;background:transparent;border:0}
 #library .chapter-search-label {display:block;margin-bottom:6px;color:var(--ink);font:600 var(--type-heading)/1.3 var(--ui)}

@@ -713,6 +713,13 @@ window.HazzardReading = (() => {
       if(!(node.compareDocumentPosition(opening)&Node.DOCUMENT_POSITION_FOLLOWING))continue;
       if(node.matches('.exam-count,.exam-links,.chapter-exams-reader,.front-practice-note'))opening.after(node);
     }
+    const references=[...copy.querySelectorAll(':scope>#asked-chapter,:scope>.hams-notes-link')];
+    if(opening&&references.length){
+      const fold=disclosure('Chapter sources','reading-sources');
+      fold.dataset.readerMetadata='chapter-sources';
+      fold.firstElementChild.insertAdjacentHTML('afterbegin',HazzardIcon('link'));
+      opening.after(fold);fold.append(...references);
+    }
     for(const block of copy.querySelectorAll(':scope>.note,:scope>blockquote')){
       if(!/^\s*current (?:practice|guidance|clinical distinction)/i.test(clean(block.textContent)))continue;
       const d=disclosure('Current practice','study-current-practice');block.before(d);d.append(block);
