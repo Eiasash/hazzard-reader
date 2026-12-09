@@ -52,7 +52,7 @@ Delayed initiation 3 months after diagnosis | 48% | p. 1047
 
 Evidence also supports palliative care in chronic noncancer illness. A meta-analysis of **28 trials** (13,664 adults, mean age 74 years) showed fewer emergency visits, hospitalizations, and symptoms. Cohorts included 10 heart failure, 11 multimorbidity, 4 dementia, and 3 chronic obstructive pulmonary disease (COPD) trials. Dementia trials were least promising, highlighting the need for dementia-tailored models.
 
-In **hospice**, outcomes improve when enrollment exceeds 30 days, helping patients die at home when desired. In nursing-home dementia and cancer, hospice during the last 30 days of life reduced hospital deaths. Among patients with dementia and pain, hospice enrollment also increased the likelihood of receiving an opioid.
+In **hospice**, the highest-quality outcomes tend to occur in patients enrolled for longer than 30 days, and hospice helps patients die in their own residence when desired. In nursing-home dementia and cancer, hospice during the last 30 days of life reduced hospital deaths. Among patients with dementia and pain, hospice enrollment also increased the likelihood of receiving an opioid.
 
 In **idiopathic pulmonary fibrosis (IPF)**, disease-directed drugs do not replace symptom relief. Antifibrotics (nintedanib and pirfenidone) slow lung-function decline without reversing scarring and may not promptly ease dyspnea. Prednisone plus azathioprine plus N-acetylcysteine (NAC) increased mortality (8 versus 1 deaths) and hospitalizations (23 versus 7). Palliative care from diagnosis addresses breathlessness, cough, distress, and caregiver needs at all IPF stages.
 
@@ -280,7 +280,7 @@ Pooled oropharyngeal secretions near death ("death rattle") do not cause choking
 | 0–10 (5 items) | PAINAD observational pain score for nonverbal severe dementia | 2023 |
 | SpO2 ≤88% | Resting hypoxemia cutoff for long-term O2 in COPD (≤89% cor pulmonale) | 2022 |
 | 70%–100% | Constipation prevalence in palliative care; screen daily on opioids | 2021 |
-| >30 days | Hospice enrollment duration yielding best patient and family outcomes | — |
+| >30 days | Hospice enrollment duration associated with the highest-quality outcomes (tend to occur in patients enrolled >30 days) | — |
 | 3–5x | Clinician survival overestimation factor; use validated prognostic indices | — |
 | 1 year | Surprise question horizon to trigger goals-of-care discussion | — |
 | 5 steps | Structured evaluation of dementia behavioral symptoms before antipsychotics | — |
@@ -356,7 +356,7 @@ Pooled oropharyngeal secretions near death ("death rattle") do not cause choking
 
 <details class="study-self-check" data-check-key="67s:recall-4"><summary>After what enrollment duration do the highest-quality hospice outcomes tend to occur, and what two benefits are reported in nursing-home residents with dementia?</summary>
 
-<strong>Enrollment longer than 30 days; fewer hospital deaths and more opioid pain treatment</strong>, allowing residents to die in their preferred residence. (<a href="?chapter=67#p1047">p. 1047</a>)
+<strong>Highest-quality outcomes tend to occur with enrollment longer than 30 days; fewer hospital deaths and more opioid pain treatment</strong> in nursing-home residents with dementia (hospice also helps patients die in their own residence when desired). (<a href="?chapter=67#p1047">p. 1047</a>)
 
 </details>
 
