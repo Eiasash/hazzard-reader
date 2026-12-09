@@ -460,3 +460,57 @@ Use <strong>MACE, ACE Consult Service, or ACE Tracker (with e-geriatrician)</str
 <strong>What Matters, Medication, Mentation, Mobility, plus fifth M Multicomplexity</strong>; together they provide a structured framework for whole-person geriatric care across settings. (<a href="?chapter=14#p192">p. 192</a>)
 
 </details>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+<h3 id="hams-ch09">Ham's chapter 9: Hospital Care</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch09_table-9-2_88025da9.webp" alt="Table 9.2"><figcaption>Table 9.2 (Ham's p. 76)</figcaption></figure>
+<figure><img src="hams8e_ch09_table-9-3_cabed360.webp" alt="Table 9.3"><figcaption>Table 9.3 (Ham's p. 77)</figcaption></figure>
+<figure><img src="hams8e_ch09_table-9-4_73fed43b.webp" alt="Table 9.4"><figcaption>Table 9.4 (Ham's p. 78)</figcaption></figure>
+<figure><img src="hams8e_ch09_box-9-3_7276974c.webp" alt="Box 9.3"><figcaption>Box 9.3 (Ham's p. 79)</figcaption></figure>
+<figure><img src="hams8e_ch09_box-9-2_2031b3b5.webp" alt="Box 9.2"><figcaption>Box 9.2 (Ham's p. 79)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Hazards of hospitalization · pp. 69–80</strong></p>
+<ul>
+<li>The risk of an older adult developing a new activity of daily living (ADL) disability during a hospitalization is estimated to be at least 30%, and about half of new disabilities occurring in older adults develop during a hospitalization.</li>
+<li>Unfortunately, 1 year after hospital discharge, less than half of older adults have returned to their prehospitalization level of functioning.</li>
+<li>For men and women older than age 60, 10 days of bed rest results in a similar loss of muscle mass as a decade of normal aging.</li>
+<li>Many hospitalized patients aged 70 and older leave the hospital with the loss of at least one ADL, with 35% experiencing a decline in ADL function between baseline and discharge.</li>
+<li>It is important to assess and document the patient’s ability to perform ADLs and IADLs on admission, as those with dependence in any of these categories are at increased risk of new hospital-associated disability and new dependence.</li>
+<li>Greater than 50% of older adults will experience at least one complication related to their hospitalization.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Admission review and alcohol · pp. 71–79</strong></p>
+<ul>
+<li>The prevalence of older adults with alcohol-related problems has been reported to be between 2% and 22%, depending on the definition used.</li>
+<li>Screening tools for younger adults usually focus on work or legal difficulties that arise from drinking, and these consequences are rarer in older adults with harmful drinking patterns.</li>
+<li>The Alcohol Use Disorders Identification Test (AUDIT) or the three-question AUDIT-C were both accurate for screening older adults for alcohol misuse (see Chapter 35).</li>
+<li>Symptom-triggered treatment is preferred compared to a fixed dose schedule, and while there is limited evidence of superiority of any specific benzodiazepine, longer-acting agents are more often prescribed to allow for a smoother course of withdrawal.</li>
+<li>Monitoring patients every 1–4 hours in the first 24 hours when moderate withdrawal is present is recommended. Once CIWA-Ar scores are &lt;10 for 24 hours, monitoring frequency can decrease (Box 9.2).</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Delirium and falls prevention programs · p. 75</strong></p>
+<ul>
+<li>As many as 2% of hospitalized adults fall during a hospital stay, with as many as 10% sustaining serious injury.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Skin, aspiration and infection · pp. 77–78</strong></p>
+<ul>
+<li>Since skin changes may be harder to assess in darker-pigmented persons, it is recommended to utilize palpation paired with visualization instead of just visualization alone when assessing for pressure injuries.</li>
+<li>These patients should be repositioned at least every 2 hours while awake and at least every 4 hours while sleeping to decrease the risk of pressure ulcers.</li>
+<li>To minimize risk for aspiration, encourage the patient to get up to a chair for meals, monitor for signs of oral motor dysfunction (cough, excessive throat-clearing, etc.), encourage mobility, and avoid psychoactive medications. Providing good oral care, avoiding unnecessary acid-blocking medications, and removing nasogastric tubes as soon as possible leads to decreased pulmonary complications.</li>
+<li>Per the Centers for Disease Control and Prevention (CDC) infection progress report of 2022, 1 out of every 31 hospitalized 9.4 Types of Isolation Precautions Precaution Type Transmission Example of Pathogens Contact Direct or indirect contact with patient or patient’s environment Droplet Respiratory route, droplet nuclei &gt;5 μm Respiratory viruses AdaptedfromBabadyNE.Hospital-associatedinfections.MicrobiolSpectr.2016;4(3).doi:10.1128/microbiolspec.DMIH2-0003-2015. patients contracts an iatrogenic illness each day, with a disproportionate amount of these affecting older patients.</li>
+<li>A 2017 Cochrane review concluded that moderate certainty evidence suggests that probiotics are effective for preventing C. difficile infection.</li>
+<li>It is important to remember that alcohol-based hand hygiene products are not as effective against the spores of C. difficile; therefore, the CDC recommends the use of soap and water with this patient population.</li>
+<li>MRSA, VRE, C. difficile, Noroviruses Airborne Respiratory route, droplet nuclei &lt; 5 μm Mycobacterium tuberculosis - complex species, Measles, SARS-CoV-2 (COVID-19) Alcohol withdrawal in the hospital is a potentially life-threatening problem.</li>
+<li>Of those admitted to hospitals with severe pneumococcal disease, 65% had been admitted in the preceding 3–5 years, but many did not yet have the vaccine. Vaccinating patients at increased risk before discharge, in offices, or in nursing homes is thus recommended.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Inpatient glycemic control · p. 80</strong></p>
+<ul>
+<li>The Endocrine Society clinical practice guidelines recommend therapy with insulin to maintain glucose targets in the range of 100 to 180 mg/dL for diabetic or hyperglycemic patients hospitalized for noncritical illness or for elective procedures, while the American Diabetes Association recommends a glucose target between 140 and 180 mg/dL. Generally, this involves a basalbolus approach to scheduled therapy, which combines basal insulin administered once or twice daily, along with prandial insulin in combination with correctional insulin.</li>
+<li>Tight glucose control in the hospital offers few, if any, benefits for older hospitalized adults, is based on limited evidence, and is associated with severe adverse effects.</li>
+<li>For patients with no prior history of diabetes and new hyperglycemia, or those with diet-controlled or non-insulin-treated diabetes before admission, it is often recommended to start with correctional insulin alone, with the opportunity to add scheduled insulin for persistent hyperglycemia &gt;180 mg/dL. In adults with insulin-treated diabetes who are hospitalized with noncritical illness and identified as high risk of hypoglycemia, it is recommended to utilize real-time continuous glucose monitoring (CGM) for adjustments in insulin dosing when resources and training are available.</li>
+<li>Patients over the age of 65 are considered higher risk for hypoglycemia.</li>
+<li>In general, oral hypoglycemic agents are often held, including metformin, secretagogues, and thiazolidinediones, due to increased risk of adverse effects in the hospital setting.</li>
+<li>Sodium-glucose cotransporter 2 (SGLT2) inhibitors have grown in hospital use for heart failure indications but are still not recommended for inpatient diabetic management alone. Dipeptidyl peptidase-4 inhibitors (DPP-4’s) could be appropriate in select patients with diabetes, and it may be reasonable to initiate other noninsulin medications in stable patients before discharge.</li>
+<li>Additionally, several studies and trials have found that hypoglycemia in older patients is associated with longer lengths of stay and increased hospital mortality.</li>
+</ul>
+</div>

@@ -453,3 +453,71 @@ In <strong>secular bioethics</strong>, withholding and withdrawing are <strong>e
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+<h3 id="hams-ch05">Ham's chapter 5: Ethics</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch05_figure-5-1_8b27f0fb.webp" alt="Figure 5.1"><figcaption>Figure 5.1 (Ham's p. 35)</figcaption></figure>
+<figure><img src="hams8e_ch05_box-5-1_5d71b261.webp" alt="Box 5.1"><figcaption>Box 5.1 (Ham's p. 37)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Frameworks for an ethical problem · pp. 32–34</strong></p>
+<ul>
+<li>Narrative ethics broadens the consideration of ethical issues beyond rights and obligations.</li>
+<li>A virtue ethics approach is particularly useful to explore moral distress experienced by clinicians who encounter barriers to acting according to the virtues of their profession.</li>
+<li>Ethics of care emphasizes relationships and responsibilities rather than rights and obligations.For example, the traditionally defined role of a surrogate decision-maker is to represent the patient’s values and preferences and minimize the influence of their own values and preferences.</li>
+<li>Casuistry is a method of justifying action in a particular case by comparing its key features to those of a paradigm case.</li>
+<li>Also closely related to autonomy, the principle of authenticity refers to the ability to choose a lifestyle consistent with one’s own values, beliefs, and habits.</li>
+<li>One example is the ‘four topics’ model devised by Jonsen et al.This is an approach that allows an organized review of the facts and issues in each case, according to four topics: medical indications, patient preferences, quality of life, and contextual features (Fig. 5.1).</li>
+<li>An ethical conflict may have more than one ethically justifiable solution.</li>
+<li>By performing a root cause analysis, the healthcare team might modify communication, protocols, procedures, the organizational structure, and other contributing factors, thereby giving healthcare personnel the tools to prevent and resolve similar ethical issues in the future.</li>
+<li>A 1979 survey reported that 97% of physicians would reveal a diagnosis of cancer to their patients.A relatively recent review of the literature revealed that most individuals, both with and without cognitive impairment, would want to be informed of a diagnosis of dementia.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Consent and decisional capacity · pp. 35–36</strong></p>
+<ul>
+<li>Informed consent requires information exchange, as well as voluntary and competent decision-making.</li>
+<li>Some states measure the adequacy of disclosure according to the standard determined by what a reasonable clinician would disclose, whereas others measure adequacy by what information a reasonable patient would need to make the decision.The ethical goal of the informed consent conversation is to share the information that the particular, individual patient needs to be able to make the decision consistent with their own values and preferences.</li>
+<li>Because older adults may be assumed to need or desire family involvement or assumed to have diminished capacity, it is a good idea to make a routine practice of ensuring that patients can speak with clinicians alone.</li>
+<li>The elements of decision-making capacity are the ability to: (1) understand the relevant information, (2) appreciate the information for one’s own circumstances, (3) reason with the information, and (4) express a choice (Box 5.1).</li>
+<li>The ability to express a choice is, by itself, inadequate to judge competency.</li>
+<li>Although cognitive impairment due to dementia or delirium raises questions about the patient’s decisional capacity, cognitive impairment does not necessarily preclude the ability to render all medical decisions, nor is an abnormal cognitive screen score, by itself, an indication of incapacity.</li>
+<li>Riskier or more complex decisions justify holding the patient to a higher standard of capacity.</li>
+<li>For example, a patient who, because of dementia, is incapable of participating in decision-making about a lower-extremity vascular procedure may nevertheless be able to clearly express a decision about appointing a healthcare agent.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Advance directives and surrogates · pp. 37–38</strong></p>
+<ul>
+<li>A proxy directive designates someone to make decisions on behalf of the patient, should the individual lose decision-making capacity.</li>
+<li>Therefore, living wills always need to be interpreted in light of the circumstances at hand.</li>
+<li>However, mounting evidence shows that treatment directives may not increase the likelihood of receiving care consistent with one’s goals.What is needed is a comprehensive, holistic approach to shared decision-making across the continuum of illness, both with patients and their surrogate decision-makers, who act on their behalf after loss of decision-making capacity.</li>
+<li>Surrogate decision-makers are charged with deciding according to the preferences and values of the patient, when known, and when unknown, deciding according to what is in the patient’s best interest.</li>
+<li>Many people who have served as a surrogate decision-maker report being unsure of their role and needing more guidance.Though information preferences vary among surrogate decision-makers, many want help to prepare for their role and to learn about the patient’s values and preferences,as well as clearer information about prognosis.</li>
+<li>Strategies to support surrogate decision-makers include providing guidance about the role, seeking to understand the surrogate’s experience, and providing support, as well as designating one member of the clinical team who is a skilled communicator to lead shared decision-making conversations and synthesize clinical information.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Potentially inappropriate treatment, DNAR and POLST · pp. 38–40</strong></p>
+<ul>
+<li>Potentially inappropriate treatment is one preferred alternate term.</li>
+<li>Interventions that cannot achieve the intended physiologic goal are termed physiologically futile.</li>
+<li>One standard is that futility can be presumed if a treatment has not worked in the past 100 cases and will ‘almost certainly’ not work if it is tried again.There is no consensus about this definition, however, and there is evidence that, as an expression of probability, futility means different things to different clinicians, and clinicians assign a wide variety of probabilities to define futile.</li>
+<li>Age alone rarely, if ever, provides a rationale for determining that an intervention is potentially inappropriate, although it may be factored into calculations of risk and longevity.</li>
+<li>Because resuscitative measures must be initiated as soon as possible to be effective, the default is to attempt resuscitation in the absence of a DNAR order.</li>
+<li>Though a DNAR order does not impact any other treatment decision, some patients (or their surrogate decision-maker) may be concerned that they won’t receive other interventions if they choose a DNAR order.</li>
+<li>An individualized estimate of the likelihood of the patient’s survival should account for the patient’s overall prognosis and the likely reasons for cardiac arrest.</li>
+<li>POLST orders are only appropriate for patients with serious or life-limiting illness.POLST orders may be consented to by the patient or by a surrogate decision-maker acting on behalf of a patient without capacity.</li>
+<li>Typically, the POLST form includes orders related to attempting resuscitation and provision of mechanical ventilation, antibiotics, fluids, and nutrition.</li>
+<li>It is advisable that a clinician with knowledge of the patient’s condition, prognosis, and the procedures in question complete the form, because it is a set of medical orders.</li>
+<li>Furthermore, because patients’ preferences and conditions may evolve, clinicians must review the POLST with the patient or surrogate periodically and when the patient’s condition changes.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Errors, aid in dying, nutrition and driving · pp. 40–41</strong></p>
+<ul>
+<li>In 1997, Oregon became the first state to legalize MAID.</li>
+<li>This is in contrast to the term euthanasia, which means the action of a party to actively end the life of a suffering patient.</li>
+<li>From a secular ethical perspective, withdrawal and withholding medical interventions, including food and fluids, are considered equivalent.Clinicians discussing the possibility of forgoing food and fluids with patients with serious illness should be sensitive to the emotional weight of providing nutrition and hydration and familiar with its expected outcomes.</li>
+<li>For instance, there is little evidence that enteral tube feeding in advanced dementia improves outcomes, such as aspiration pneumonia, survival, pressure sores, infections, or comfort.Both the American Geriatrics Society and the Post-Acute and Long-Term Care Medical Association have recommended that feeding tubes not be offered to patients with advanced dementia.</li>
+<li>At the end of life, patients may voluntarily choose to stop eating and drinking as a means of hastening death or because they no longer crave food or fluids.Some patients may opt for an advance directive, known as VSED by Advance Directive, that directs the clinical team to withhold nutrition and fluids under certain conditions, such as advanced dementia.A difficult ethical dilemma arises when a patient with such an advance directive who loses decisional capacity subsequently asks for food or water.</li>
+<li>Applying the sliding-scale notion of capacity, in which capacity is determined relative to the demands or risk of the decision, it could be argued that the threshold for establishing decisional capacity in this case requires only that the patient demonstrate willingness to eat and drink again, a low threshold.</li>
+<li>Self-report may be an unreliable indicator of driver safety, a result of both denial and impaired insight,thus throwing into question the patient’s capacity to exercise his autonomy.</li>
+<li>There is also evidence that although clinicians may be able to identify potentially hazardous drivers, the clinical assessment may be inadequate to accurately identify such drivers.</li>
+<li>The three main functions of an institutional ethics committee are: ethics consultation, education, and policy development and review.</li>
+<li>Ethics consultation may be accessed by anyone involved in the care of the patient.</li>
+</ul>
+</div>

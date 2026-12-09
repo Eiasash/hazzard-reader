@@ -677,7 +677,7 @@ If initial TST is <strong>&lt;10 mm, repeat at 2 weeks (positive: ≥10 mm and �
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
 <h3 id="hams-ch49">Ham's chapter 49: Infectious Diseases</h3>
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
@@ -694,4 +694,30 @@ Cough | 60% | Ham's 8e, p. 543
 Fever-cough-dyspnea triad | 56% | Ham's 8e, p. 543
 Absent crackles | 45% | Ham's 8e, p. 543
 Dyspnea | 40% | Ham's 8e, p. 543</code></pre>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch49_box-49-1_cef86fa2.webp" alt="Box 49.1"><figcaption>Box 49.1 (Ham's p. 542)</figcaption></figure>
+<figure><img src="hams8e_ch49_table-49-3_1b0b230a.webp" alt="Table 49.3"><figcaption>Table 49.3 (Ham's p. 543)</figcaption></figure>
+<figure><img src="hams8e_ch49_box-49-2_2fc0907a.webp" alt="Box 49.2"><figcaption>Box 49.2 (Ham's p. 544)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Pneumonia: presentation and severity · pp. 543–544</strong></p>
+<ul>
+<li>Presence of rales on physical examination is lacking in 45% of residents with pneumonia.</li>
+<li>Tachypnea with tachycardia was noted in 66% of older adults with pneumonia and may be one of the earliest clues that LRTI is present.</li>
+<li>A strong association between respiratory rates of 25 breaths per minute or faster and the presence of pneumonia has been made in the older adult population.</li>
+<li>This elevated respiratory rate coupled with a pulse oximetry &lt;90% is an accurate predictor of impending respiratory failure.</li>
+<li>Chest radiographs, regardless of quality, technical difficulties, or lack of prior films for comparison, are helpful to confirm LRTI in &gt;90% of nursing home residents.</li>
+<li>ModifiedfromMetlayJP,WatererGW,LongAC,etal.Diagnosisandtreatmentofadultswith community-acquiredpneumonia:anofficialclinicalpracticeguidelineoftheAmericanThoracicSocietyandInfectiousDiseasesSocietyofAmerica.AmJRespirCritCareMed.2019;200:e4567. ScottMM,LiangSY.InfectionsinOlderAdults.EmergMedClinNorthAm.2021;39:379394. https://doi.org/10.1016/j.emc.2021.01.004.PMID:33863466. indicate the need for hospitalization and would change diagnostic and treatment recommendations.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Pneumonia: treatment and prevention · pp. 545–546</strong></p>
+<ul>
+<li>ModifiedfromMetlayJP,WatererGW,LongACetal.Diagnosisandtreatmentofadultswithcommunity-acquiredpneumonia:anofficialclinicalpracticeguidelineoftheAmericanThoracicSocietyandInfectiousDiseasesSocietyofAmerica.AmJRespirCritCareMed.2019;200:e4567. 49.4 Common Etiologies of Community-Acquired Pneumonia Patient Type Etiology Treatment Outpatient Streptococcus pneumoniae Mycoplasma pneumoniae Haemophilus influenzae Chlamydophila (Chlamydia) pneumoniae Respiratory viruses No comorbidities Amoxicillin, doxycycline, or macrolides (If local macrolide resistance &lt;20%) With comorbidities a S. pneumoniae M. pneumoniae H. influenzae Legionella spp.</li>
+<li>Recent recommendations have been made to vaccinate all older adults with a single dose of one of the recent pneumococcal conjugate vaccines including PCV15, PCV20, or PCV21 regardless of prior receipt of any of the older vaccines.</li>
+<li>Older adults who have only received the PCV15 vaccine in their lifetime should be given pneumococcal polysaccharide 23-valent vaccine at least 1 year later.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tuberculosis · pp. 542–546</strong></p>
+<ul>
+<li>Most cases of TB disease occur in community-dwelling older adults, but almost 2% of cases were diagnosed in nursing home residents, who are at greatest risk for poor outcomes.</li>
+<li>In older patients with active TB infection, 25% of TSTs will be negative.</li>
+<li>Although reactivation disease seen in the upper lobes is most typical for TB, lower lobe infiltrates, adenopathy, and pleural effusions can occur.</li>
+<li>Screening for LTBI and its treatment should be considered for all older adults, and prophylaxis given with a combination of INH and a rifamycin weekly or INH and RIF daily for 3 months, RIF daily for 4 months, or, alternatively, INH alone for 6–9 months.</li>
+</ul>
 </div>

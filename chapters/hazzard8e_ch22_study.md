@@ -556,7 +556,7 @@ Past-exam questions linked to this chapter (14): [June 2026 Q10](?chapter=bank&q
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
 <h3 id="hams-ch02">Ham's chapter 2: Optimal Prescribing in Older Adults</h3>
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
@@ -564,4 +564,62 @@ Past-exam questions linked to this chapter (14): [June 2026 Q10](?chapter=bank&q
 <tr><td>STOPP/START criteria version</td><td>Version <strong>2</strong> (<strong>2015</strong>), with <strong>80</strong> STOPP criteria (p. 304)</td><td>Cites <strong>2023</strong> Screening Tool of Older Persons' Prescriptions (STOPP) and Screening Tool to Alert to Right Treatment (START) update: <strong>133</strong> STOPP and <strong>57</strong> START criteria (Ham's p. 15.e9)</td></tr>
 </tbody>
 </table>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch02_table-2-1_3679bbd8.webp" alt="Table 2.1"><figcaption>Table 2.1 (Ham's p. 15.e5)</figcaption></figure>
+<figure><img src="hams8e_ch02_figure-2-1_28c08528.webp" alt="Figure 2.1"><figcaption>Figure 2.1 (Ham's p. 15.e8)</figcaption></figure>
+<figure><img src="hams8e_ch02_figure-2-2_10894e10.webp" alt="Figure 2.2"><figcaption>Figure 2.2 (Ham's p. 15.e9)</figcaption></figure>
+<figure><img src="hams8e_ch02_box-2-1_24a38240.webp" alt="Box 2.1"><figcaption>Box 2.1 (Ham's p. 15.e10)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Pharmacokinetics with age · pp. 15.e5–15.e7</strong></p>
+<ul>
+<li>Medications that require an acidic environment for optimal absorption (e.g., calcium carbonate or ketoconazole) have reduced absorption in patients with hypochlorhydria (whether physiologic or acid suppressant induced).</li>
+<li>For medications that have a low bioavailability in average adults, such as propranolol or morphine, a small decrease in the initial first-pass effect may drastically impact drug serum concentrations.</li>
+<li>Examples of lipophilic medications include but are not limited to phenytoin, valproic acid, diazepam, olanzapine, amiodarone, and lidocaine.</li>
+<li>Loading doses of digoxin need to be reduced to accommodate these changes and avoid toxicities.</li>
+<li>Alterations to concentrations of these proteins are not caused by aging but rather by chronic conditions.</li>
+<li>For example, serum albumin decreases with prolonged illness, raising the free fraction of highly bound acidic drugs, such as naproxen, phenytoin, and warfarin.</li>
+<li>Total serum drug concentrations (bound and free fractions) should be monitored because the free fraction may be in a toxic range, while the bound level appears therapeutic.</li>
+<li>However, studies suggest a decrease in the elimination of substrates 1A2 and 2C19, a decrease or no change in the elimination of substrates 3A4 and 2C9, and no change in the elimination of substrates 2D6.</li>
+<li>Many medications, such as lorazepam and oxazepam, are metabolized only through the phase II reactions glucuronidation, acetylation, or sulfation, resulting in larger, more water-soluble, more easily eliminated metabolites.</li>
+<li>Evidence thus far suggests that phase II is unaffected by aging.</li>
+<li>Because of these uncertainties, reduced doses of those medications with high hepatic extraction ratios, such as lidocaine, morphine, labetalol, propranolol, verapamil, and imipramine, may be warranted.</li>
+<li>About two-thirds of all older adults experience a decline in creatinine clearance (CrCl).</li>
+<li>Equations estimating the glomerular filtration rate, namely the modification of diet in renal disease (MDRD) equation or the Chronic Kidney Disease Epidemiology Collaboration equation, automatically calculate the estimated glomerular filtration rate in many electronic medical records, and these results tend to overestimate the CrCl for older people.</li>
+<li>Creatinine Clearance (Cockcroft-Gault Equation) Calculator which is noted by: Creatinine clearance (CrCl) mL/min = (140 − age) × weight/ (72 × serum creatinine concentration), multiply by 0.85 for females This equation uses serum creatinine concentration, which decreases in older adults because of their decreased muscle mass.</li>
+<li>To correct for these possibilities, many clinicians round the serum creatinine concentration up to 1 mg/dL, which may in turn underestimate CrCl.</li>
+<li>It is also important to appreciate that drug dosages and recommended dose adjustments for patients with renal impairment are generally based on estimated CrCl rather than on the often-reported laboratory estimate of glomerular filtration using equations such as the MDRD.</li>
+<li>A small study found that older adults had a higher sensitivity index and a more profound CNS depressant effect, even when receiving a lower dose of midazolam.</li>
+<li>Some generalizations that can be made are that older adults will frequently have a greater responsiveness to the CNS depressant effects of benzodiazepines, to the analgesic effects of opioids, and to the anti-coagulant effects of warfarin and heparin.</li>
+<li>The opposite is found with beta-agonists/antagonists, where older adults tend to be less responsive to these agents.</li>
+<li>Amiodarone is metabolized to an active metabolite in the liver via the cytochrome P450 (CYP) system and also inhibits the activity of these enzymes, including CYP3A4, CYP2D6, CYP2C9, and CYP1A2.</li>
+<li>Amiodarone is a highly lipophilic medication with a large volume of distribution and a half-life of weeks to months.</li>
+<li>Amiodarone itself has some beta-blockade activity and, through its inhibition of the metabolism of metoprolol via CYP2D6, can cause bradycardia.</li>
+<li>In this patient, the dose of simvastatin should be reduced to no more than 20 mg daily due to the use of amlodipine and amiodarone to minimize the risk of myopathy.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Criteria, burden and deprescribing · pp. 15.e9–15.e10</strong></p>
+<ul>
+<li>STOPP, like the AGS Beers Criteria, consists of 133 medications that are potentially inappropriate for use in older adults.</li>
+<li>A meta-analysis of 33 studies using the AGS Beers Criteria or the STOPP list found a significant association between ADEs and the use of PIMs in patients aged &gt;60 years.</li>
+<li>This study found a similar association between hospitalizations and use of PIMs, but no association with mortality.</li>
+<li>The risk of adverse outcomes was increased for those on two or more PIMs.</li>
+<li>The combination of two or more medications with even subtle anticholinergic effects can cause significant adverse effects in older adults.</li>
+<li>A meta-analysis found that a higher DBI was associated with an increased risk of falls and decreased function and cognition.</li>
+<li>At least seven anticholinergic rating scales have been developed, generally ranking medications from no anticholinergic activity (0) to high/strong anticholinergic activity (3).</li>
+<li>There may be multiple PIMs identified, and it is generally best practice to discontinue one medication at a time to monitor for withdrawal symptoms or disease rebound.</li>
+<li>Communication with the patient’s pharmacy is also important to prevent discontinued medications from being automatically refilled and inadvertently restarted.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Adherence and the pharmacist · pp. 15.e7–15.e11</strong></p>
+<ul>
+<li>Medication nonadherence in adults aged ≥55 years has a significant 17% increase in all-cause hospitalization, while good adherence is associated with a 21% reduction in long-term mortality risk in comparison to medication nonadherence.</li>
+<li>Persistence refers only to the duration that a patient will continue with a medication treatment and does not address the issue that an estimated 17% of new prescriptions issued in primary care are never filled.</li>
+<li>The prevalence of primary nonadherence to new prescriptions was 17% overall but higher in those over age 65 years and those taking seven or more medications.</li>
+<li>In a large cohort of persons aged 50 years and older, adherence to therapy for chronic illnesses (e.g., atrial fibrillation, chronic obstructive pulmonary disease, diabetes, hyperlipidemia) ranged from 13% to 53%.</li>
+<li>For metered-dose inhalers, spacer devices (e.g., AeroChamber, also requiring a prescription) are available and recommended for all older adults.</li>
+<li>The pharmacist and the prescriber should ask patients if they need a non–child-resistant cap.</li>
+<li>It is critical to evaluate whether a patient has dysphagia and educate patients and caregivers about medications that cannot be crushed, such as many extended-release medications.</li>
+<li>A sodium-glucose cotransporter (SGLT2) inhibitor can be used for treatment of the patient’s diabetes with a lower risk of hypoglycemia and can also reduce the risk of hospitalization for heart failure, although SGLT2 inhibitors have reduced glycemic benefits when the eGFR is &lt;45 mL/min. Because the complexity of a regimen may affect adherence, efforts should be made to simplify it if possible.</li>
+<li>Also, there is better evidence for efficacy with succinate salt in patients with heart failure.</li>
+<li>Rivaroxaban is an alternative to apixaban that is dosed once daily instead of twice daily; however, rivaroxaban is associated with increased risk for ischemic and hemorrhagic events compared to apixaban.</li>
+<li>A meta-analysis examining interventions to reduce ADRs in older adults found that pharmacist-led interventions reduced ADRs by 35% compared to 21% with nonpharmacist-led interventions.</li>
+<li>Most importantly, patients should be encouraged to use only one pharmacy so that all of their medications are on one computer profile.</li>
+</ul>
 </div>

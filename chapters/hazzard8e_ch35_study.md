@@ -391,3 +391,32 @@ Phosphodiesterase (PDE) inhibitors lack proven benefit or geriatric safety in wo
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+<h3 id="hams-ch28">Ham's chapter 28: Genitourinary Disorders in Older Men and Sexual Health in Older Adults</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch28_table-28-3_863e5705.webp" alt="Table 28.3"><figcaption>Table 28.3 (Ham's p. 291)</figcaption></figure>
+<figure><img src="hams8e_ch28_table-28-4_b26c1b20.webp" alt="Table 28.4"><figcaption>Table 28.4 (Ham's p. 292)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Contributors · p. 290</strong></p>
+<ul>
+<li>In one cross-sectional study of over 2000 women, those with insulin-treated diabetes (n = 486) were twice as likely to report difficulty with lubrication and orgasm.</li>
+<li>Rheumatic diseases increase risk for sexual dysfunction with the highest rates in women with Sjogren syndrome (74%) and Type Management Comment Regional neuropathic Pelvic floor PT; see neuropathic pain treatment Distribution is along nerve pathways Lichen sclerosis Topical superpotency steroid d(see Ch 46, Dermatology) Lubricants care first-line for mild GSM and as a supplement to vaginal estrogen, dvaginal DHEA, dospemifene, c 28.3 Evaluation and Management of Dyspareunia.</li>
+<li>Those whose cancer treatment included chemotherapy or aromatase inhibitors (antiestrogen effect) are at particular risk.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>GSM and dyspareunia treatment · pp. 291–292</strong></p>
+<ul>
+<li>Vaginal gels or moisturizers are first-line therapy for mild symptoms of GSM, including superficial pain, as recommended by the North American Menopause Society.</li>
+<li>Vaginal lubricants are also a first-line treatment for women with hormone-sensitive cancers.</li>
+<li>When symptoms are not alleviated or in the presence of moderate to severe symptoms, the next step is topical vaginal estrogen.</li>
+<li>Typically, patients are instructed to apply a dime-size (1–2 g) amount to the lower 1/3 of the vagina daily for 2 weeks, then two to three times per week.</li>
+<li>Topical estrogens also reduce the risk of recurrent urinary tract infection.</li>
+<li>Estrogen therapy has little direct effect on libido or sexual satisfaction.</li>
+<li>Ospemifene, like tamoxifen, is a selective estrogen receptor modulator (SERM) and does not affect breast cancer risk.</li>
+<li>These are effective treatments for moderate to severe GSM (see Table 28.3) and are safe for use in breast cancer survivors.</li>
+<li>Vulvar dermatoses generally should be biopsied to distinguish malignant or premalignant lesions from benign conditions.</li>
+<li>The Global Consensus Position Statement on Testosterone for Women recommended against its use due to adverse effects (acne, increased hair growth, and weight gain).</li>
+<li>However, if testosterone is prescribed for hypoactive sexual desire disorder in postmenopausal women (and no FDA-approved product is available), a fractionated dose of an approved male product should be used (e.g., 1% cream 0.5–1 mL once daily).</li>
+</ul>
+</div>

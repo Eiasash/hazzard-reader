@@ -337,7 +337,7 @@ no: Eugonadal man, testosterone does NOT improve libido, activity, or ED, treat 
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
 <h3 id="hams-ch28">Ham's chapter 28: Genitourinary Disorders in Older Men and Sexual Health in Older Adults</h3>
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
@@ -345,4 +345,37 @@ no: Eugonadal man, testosterone does NOT improve libido, activity, or ED, treat 
 <tr><td>PDE-5 inhibitor efficacy</td><td>All four PDE-5 inhibitors have similar efficacy</td><td>Adequate rigidity in <strong>67%–89%</strong>; lower efficacy for avanafil than sildenafil or tadalafil (2021 meta-analysis); as-needed dosing suits most (Ham's p. 288)</td></tr>
 </tbody>
 </table>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch28_table-28-2_f40c0091.webp" alt="Table 28.2"><figcaption>Table 28.2 (Ham's p. 289)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Epidemiology and IIEF-5 · p. 287</strong></p>
+<ul>
+<li>Problems in erectile function increase 10-fold as men enter their sixties.</li>
+<li>The prevalence of ED increases with age, affecting 40%–60% of men by age 70 years in a convenience sample of male primary care patients, most of whom had never discussed the issue with their primary care provider.</li>
+<li>The severity of ED is often described as mild, moderate, or severe according to the five-item International Index of Erectile Function (IIEF-5) questionnaire, with a score of one to seven indicating severe ED, 8–11 moderate ED, 12–16 mild-moderate ED, 17–21 mild ED, and 22–25 no ED.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Causes · p. 287</strong></p>
+<ul>
+<li>Medication side effects may account for as many as 25% of all cases of erectile dysfunction.</li>
+<li>Almost all antihypertensive agents have been associated with ED; of these, clonidine and spironolactone have higher incidence rates, whereas angiotensin-converting enzyme (ACE) inhibitors and angiotensin-receptor blockers have lower incidence rates.</li>
+<li>Medications such as antidepressants (e.g., selective serotonin reuptake inhibitors), antipsychotics (both atypical and typical), lipid-lowering agents (fibrates and possibly statins), and acid-suppressing drugs (cimetidine and omeprazole) can cause ED by various mechanisms.</li>
+<li>Opioids reduce libido and orgasm related to reduced testosterone levels.</li>
+<li>However, less than 5% of ED is caused by endocrine abnormalities.</li>
+<li>Morning fasting total testosterone &lt;264 ng/dL that remains &lt;264 on one to two repeat tests is likely to represent hypogonadism, and a trial of testosterone therapy is warranted.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Evaluation · p. 288</strong></p>
+<ul>
+<li>A psychogenic cause is likely if there is a sudden onset but retention of sleep-associated erections or if erections with masturbation are intact.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Treatment · pp. 288–289</strong></p>
+<ul>
+<li>The data suggest, however, that men with diabetes and those who are postprostatectomy have more severe ED at baseline and respond less robustly to PDE5i.</li>
+<li>The higher cost of daily dosing and the rapid onset of as-needed dosing suggest that as-needed dosing would be preferable for most patients.</li>
+<li>Penile pain or burning, hypotension Vacuum device External &lt;5 min 30 min — Petechiae, bruising, and painful ejaculation Penile prosthesis Surgical Median 20 yrs — Infection, erosion, mechanical failure PDE5inhibitors:Contraindicatedinpatientstakingnitrates.Potentiatethehypotensiveeffectsofα-blockers.PotentCYP3A4inhibitorsreducethemetabolismofPDE5inhibitorsandincreasethe riskoftoxicity.CommonADRs:headache,flushing,rhinitis,dyspepsia.OtherADRs:priapism,low-backpain.OcularADRs:ocularsurfaceabnormalities,increasedIOPandglaucoma,uveitis,non-arteriticanteriorischemicopticneuropathy,chorioretinopathy,retinalocclusion,andvisualfieldchanges.LevelofEvidenceforEffectivenessforAll:A aTakeonanemptystomach. bOnlyalprostadilisFDA-approved;effectivecombinationsincludesomecombinationofalprostadil,papaverine,phentolamine,and/oratropine.</li>
+<li>Other level of Evidence for Effectiveness for All B Combination Alprostadil Intraurethral 10–15 min 60–80 min 250–1000 mcg Sex therapy Counseling weeks years Weekly Anxiety Testosterone supplementation can be considered in men with hypogonadism as it increases libido and can improve ED.</li>
+<li>Follow serum levels during replacement and dose testosterone to achieve a level in the midrange of normal, about 450 ng/dL. Possible adverse events associated with testosterone include polycythemia, prostate enlargement, and fluid retention.</li>
+<li>If prostate-specific antigen or hematocrit increases with testosterone therapy, it usually does so within the first 6 months. Therefore, these levels should be checked every 3 months during the first year of therapy.</li>
+<li>Three types of penile prostheses are in use: malleable (MPP), self-contained two-piece inflatable, and three-piece inflatable, with patient satisfaction ratings consistently 74% or more.</li>
+<li>The two-piece inflatable Ambicor (AMS/Boston Scientific) device appears to have greater patient satisfaction (90 vs. 74%) and more frequent use compared to the MPP.</li>
+<li>Multicomponent (3-piece) IPPs currently include the Coloplast Titan and Boston Scientific/AMS 700, which consist of a fluid reservoir, intrascrotal pump, and intracavernosal cylinders; overall patient satisfaction with these devices is reported as 90%–95%.</li>
+</ul>
 </div>

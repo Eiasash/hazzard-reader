@@ -442,7 +442,7 @@ Pooled oropharyngeal secretions near death ("death rattle") do not cause choking
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
 <h3 id="hams-ch14">Ham's chapter 14: Palliative Care</h3>
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
@@ -450,4 +450,67 @@ Pooled oropharyngeal secretions near death ("death rattle") do not cause choking
 <tr><td>Surprise question timeframe</td><td>Applies over <strong>the next year</strong> for goals-of-care discussions (p. 1052)</td><td>Applies over <strong>2 years</strong> to prompt portable treatment orders (Ham's p. 128)</td></tr>
 </tbody>
 </table>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch14_figure-14-2_02c631c9.webp" alt="Figure 14.2"><figcaption>Figure 14.2 (Ham's p. 127)</figcaption></figure>
+<figure><img src="hams8e_ch14_box-14-1_b0da75c9.webp" alt="Box 14.1"><figcaption>Box 14.1 (Ham's p. 128)</figcaption></figure>
+<figure><img src="hams8e_ch14_table-14-2_92ff4b19.webp" alt="Table 14.2"><figcaption>Table 14.2 (Ham's p. 132)</figcaption></figure>
+<figure><img src="hams8e_ch14_box-14-2_f59d855c.webp" alt="Box 14.2"><figcaption>Box 14.2 (Ham's p. 132)</figcaption></figure>
+<figure><img src="hams8e_ch14_box-14-3_5195188a.webp" alt="Box 14.3"><figcaption>Box 14.3 (Ham's p. 132)</figcaption></figure>
+<figure><img src="hams8e_ch14_box-14-4_ff103c42.webp" alt="Box 14.4"><figcaption>Box 14.4 (Ham's p. 133)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Serious illness conversations · p. 126</strong></p>
+<ul>
+<li>It is well demonstrated that an individual’s perspective on what makes ‘I’d like to talk about what is ahead with your illness and do some thinking in advance about what is important to you so that I can make sure we provide you with the care you want — is this okay? ’ SET UP ASSESS SHARE EXPLORE CLOSE ‘What is your understanding now of where you are your illness?’</li>
+<li>Uncertain: ‘It can be difficult to predict what will happen with your illness.</li>
+<li>OR Time: ‘I wish we were not in this situation, but I am worried that time may be as short as  (express as a range, e.g. days to weeks, weeks to months, months to a year).’</li>
+<li>OR Function: ‘I hope that this is not the case, but I’m worried that this may be as strong as you will feel, and things are likely to get more difficult.’</li>
+<li>Clinicians should begin their recommendation by summarizing the patient’s priorities and explicitly aligning those priorities with the recommended plan.</li>
+<li>For example, a nurse or social worker can elicit a patient’s understanding of illness and information preferences and then team up with a provider for the delivery of desired prognostic information.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Advance directives and the healthcare agent · p. 128</strong></p>
+<ul>
+<li>In that case, unless specified differently, both must agree on a decision before it can be implemented. • If at some point a patient becomes unable to make complex medical decisions, a healthcare provider formally ‘activates’ the DPOA-HC.</li>
+<li>Sometimes the activation is temporary because of a transient impairment, and the DPOA-HC is ‘deactivated’ at some later point.</li>
+<li>Individuals in their 60s who state that life without the ability to drive or live alone is intolerable may feel differently about this in their 80s, when this loss of independence seems less problematic.</li>
+<li>For this reason, it is suggested that these conversations or written statements be revisited intermittently throughout a person’s life, generally every 4 to 5 years, or at times of a major change in condition or function.</li>
+<li>In general, these forms identify the patient’s overall goals of treatment as either aggressive, limited, or comfort-focused.</li>
+<li>They further identify specific actions to be taken regarding the use of cardiopulmonary resuscitation (CPR), hospitalization, antibiotics, hydration, and nutrition.</li>
+<li>An affirmative answer to the ‘surprise’ question, ‘Would the provider be surprised if the patient died within 2 years?’ is often used to identify patients who would most benefit from a document of this kind.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Capacity, competency and guardianship · p. 128</strong></p>
+<ul>
+<li>Competency or incompetency is a determination adjudicated by the legal system when an individual’s ability, capacity, and/or authority to make decisions is in question.</li>
+<li>It requires a formal petition and hearing before a judge to be established or revoked, and can provide the surrogate with authority over finances, residency, property, as well as healthcare decisions.</li>
+<li>Capacity refers to a patient’s ability to make a specific decision or type of decision at a specific time.</li>
+<li>The task of establishing capacity falls to healthcare providers.</li>
+<li>A patient with early dementia may have the capacity to agree to a simple intervention, such as an x-ray, but may not have the capacity to make complex decisions, such as consenting to a major surgery or CPR.</li>
+<li>A patient with delirium may not have the capacity to make healthcare decisions for a period, but can regain that capacity at a later point.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Breaking bad news · pp. 131–132</strong></p>
+<ul>
+<li>Later in this chapter, we present a specific format, based on the work of Robert Buckman, MD, which describes the process in more detail.</li>
+<li>Arrange for an appropriate time and place that ensures privacy, is free from interruptions, has boxes of tissues available, and has the capacity for all attendees to sit down.</li>
+<li>Sentences such as ‘I’m afraid I have some bad news’ or ‘The results are not what we hoped’ help warn patients and families that difficult information is forthcoming.</li>
+<li>The medical information and prognosis should then be given directly using simple language free of medical jargon; consider leading with a succinct summary, such as ‘Your cancer is no longer curable,’ before delivering additional detail as desired by the patient.</li>
+<li>Often, clinicians seek to soften the impact of the information, which can lead to confusion and false hope: stating that ‘the biopsy shows cancer’ is preferable to ‘the biopsy suggests cancer’ or ‘the biopsy might be cancer.’</li>
+<li>It is also important to avoid phrases such as ‘there is nothing else we can do,’ which can suggest that the provider is uninterested, unwilling, or unable to treat the patient’s symptoms if the underlying disease is incurable.</li>
+<li>After providing bad news, clinicians are frequently and understandably tempted to immediately move the discussion toward developing an action plan. This is strongly discouraged.</li>
+<li>The NURSE mnemonic (Table 14.2) offers discrete skills for use in responding to and modulating patients’ or families’ emotions.Often, more than one statement or skill will be needed to help a patient or family member feel ready to move on with the conversation.</li>
+<li>Recommending one or two key next steps (e.g., a referral to a specialist, a follow-up test, or a new medication) is generally the best course. Most important is to establish a follow-up visit in the not-too-distant future.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Requests for hastened death · pp. 132–133</strong></p>
+<ul>
+<li>Empathize—Regardless of the affect or word choice, when a patient approaches a healthcare provider with thoughts about hastening death, the patient is certainly experiencing a deep sense of loss and suffering.</li>
+<li>Explore—Nothing conveys compassion more than curiosity and good listening.</li>
+<li>‘How long have you been thinking about this?’</li>
+<li>‘Do you have a specific plan?’ and ‘How can I be most helpful to you?’ should guide the early response. 3.</li>
+<li>Align—Many patients feel that these concerns are beyond the scope of the typical provider-patient relationship.</li>
+<li>Many times, this simple empathic response is all the patient is really seeking.</li>
+<li>Be alert for suicidality borne out of mental illness.</li>
+<li>Explore and address reversible causes wherever possible.</li>
+<li>Often, patients perceive themselves as a burden to family, when in fact the family feels privileged to be providing care.</li>
+<li>After the provider has determined that no immediate steps are required to ensure the patient’s safety and actions have been taken to reverse symptoms and misconceptions, the next step is to ensure that the patient’s desire for hastened death persists over time.</li>
+<li>Refer to hospice and/or palliative medicine.</li>
+<li>Reiterate the ability to change plans at any time.</li>
+<li>In most of these states, patients must have a terminal illness and a prognosis of less than 6 months to live, as well as meet other specific qualifications, such as making written or verbal requests for medication.</li>
+</ul>
 </div>

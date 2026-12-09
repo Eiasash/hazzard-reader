@@ -536,11 +536,20 @@ Past-exam questions linked to this chapter (9):
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
 <h3 id="hams-ch50">Ham's chapter 50: Chronic Kidney Disease in the Geriatric Population</h3>
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Age-related nephron and GFR loss timeline (From Ham's 8e, p. 555–556)</strong></p>
 <pre data-reader-metadata="hams-visual"><code class="language-flow">Age 30: renal volume and nephrons begin to fall (Ham's 8e, p. 555–556)
 Age 45–50: nephron loss accelerates (Ham's 8e, p. 555–556)
 Age 65–70: GFR loss may quicken (Ham's 8e, p. 555–556)
 Age 70: &gt;40 mL/min/1.73 m² lost; single-nephron GFR stays steady (Ham's 8e, p. 555–556)</code></pre>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Normal aging versus CKD · pp. 555–556</strong></p>
+<ul>
+<li>Kidney volume and nephron number start to decrease after 30 years of age, with acceleration after age 45–50.</li>
+<li>Of note, with the loss of muscle mass due to aging, the spot urine ACR can be slightly falsely elevated due to low urinary creatinine secretion due to sarcopenia.</li>
+<li>It is important to distinguish between the effects of normal aging (normal UA and general absence of albuminuria) and chronic kidney disease.</li>
+<li>Despite these risks, age-related declines in GFR do not typically increase the risk of ESKD or significantly impact life expectancy.</li>
+<li>For example, older adults with reduced kidney function are more susceptible to acute kidney injury and may require medication dose adjustments.</li>
+<li>Nephron endowment is related to term birth, and prematurity leads to low nephron endowment with an increased risk of lifetime CKD.The kidneys undergo structural changes as people age, including decreased nephron number, kidney cortical volume, nephrosclerosis, and the development of kidney cysts.</li>
+</ul>
 </div>

@@ -663,7 +663,7 @@ no: Deliver comprehensive conservative kidney care with symptom relief and palli
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
 <h3 id="hams-ch50">Ham's chapter 50: Chronic Kidney Disease in the Geriatric Population</h3>
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
@@ -676,4 +676,68 @@ no: Deliver comprehensive conservative kidney care with symptom relief and palli
 <pre data-reader-metadata="hams-visual"><code class="language-flow">CKD anemia: hemoglobin below 10 g/dL?
 yes: begin erythropoietin and keep between 10 and 12 g/dL (Ham's 8e, p. 560)
 no: do not start; stop above 12 g/dL for clot or stroke risk (Ham's 8e, p. 560)</code></pre>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Risk and differential diagnosis · pp. 555–556</strong></p>
+<ul>
+<li>For example, antineutrophil cytoplasmic antibodies (ANCA)-associated vasculitis is being seen with increased prevalence worldwide, and it is most common in people over age 65.</li>
+<li>Similarly, monoclonal gammopathies, such as multiple myeloma, increase in incidence with age, and they can cause kidney disease in myriad ways, even in the absence of systemic symptoms or a high burden of paraproteinemia.</li>
+<li>Obstructive nephropathy, most commonly secondary to prostate hyperplasia in men,should also always be considered with the decline in kidney function, and it can be assessed easily with a postvoid residual and/or renal ultrasound.</li>
+<li>Cardiovascular disease is common in patients with CKD, and these patients carry a significantly elevated risk of morbidity and mortality related to cardiovascular events such as heart failure, arrhythmias, and complications of coronary artery disease.The risk of these complications increases with a reduction in eGFR, with cardiovascular disease representing the most common cause of death in those with an eGFR less than 60 mL/min/1.73 m.</li>
+<li>Albuminuria is a hallmark of diabetic kidney disease (DKD), and patients should be screened with yearly urine albumin-to-creatinine ratio (ACR) tests, starting 5 years after diagnosis for type 1 diabetes and at the time of diagnosis for type 2 diabetes.</li>
+<li>However, because DKD can affect compartments other than the glomeruli, it may not always present with albuminuria.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Workup and hematuria · p. 557</strong></p>
+<ul>
+<li>Anemia of CKD workup Complete Blood Count (CBC), iron panel (iron), Total Iron Binding Capacity (TIBC), ferritin, Thyroid- Stimulating Hormone (TSH), Vitamin B12/folate levels, reticulocyte count, and peripheral smear Assessment of kidney Comprehensive metabolic panel, including estimated glomerular filtration rate (eGFR) using creatinine. eGFR using cystatin C is used in cases where eGFR creatinine would not be accurate (old age, loss of muscle mass, eGFR 60–90 mL/min/m).</li>
+<li>Proteinuria workup Screening for hepatitis B, hepatitis C, HIV, Antinuclear Antibody (ANA), C3, C4, hemoglobin A1C, rheumatoid factor, and serum protein electrophoresis/immunofixation/free light chain ratio Dysmorphic hematuria, presHepatitis B, hepatitis C, HIV, antinuclear ence of RBC casts, and proteinuria antibody (ANA), C3, C4, antineutrophil cytoplasmic antibody (ANCA), antiglomerular basement membrane (GBM) antibody, rheumatoid factor, and serum protein electrophoresis/ immunofixation/free light chain ratio Kidney biopsy The gold standard for the diagnosis of kidney diseases.</li>
+<li>The initial evaluation for these patients should include a computed tomography (CT) scan with IV contrast and cystoscopy to rule out stones, tumors, and hydronephrosis. Cystoscopy is particularly important in patients above 35, especially those with risk factors for urinary tract cancers.</li>
+<li>Long-standing smoking Prior heavy exposure to aromatic amines, benzenes, nonnarcotic analgesics, aristolochic acid, and cyclophosphamide Prior pelvic irradiation Prior gross macroscopic hematuria Prior urologic tract disease History of irritative voiding symptoms History of a chronic indwelling foreign body History of chronic urinary tract infection Gina Washington is a 78-year-old woman who moved out of state to be closer to her children.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Diabetes and blood pressure · pp. 558–559</strong></p>
+<ul>
+<li>The goal for HbA1c should be less than 7–7.5 and less than 8 for patients with significant cognitive and functional limitations, frailty, severe comorbidities, and a less favorable risk-to-benefit ratio of diabetes medications.In frail older patients with limited life expectancy or high risk of hypoglycemia, these goals may be modified based on clinical judgment and patient goals.</li>
+<li>As HbA1c indicates the average glycemic control over 3 months but does not consider the peaks and troughs, HbA1c is not a reliable indicator of glycemic control when the GFR falls below 30 mL/min. Management of proteinuria: Proteinuric kidney disease, particularly glomerular diseases, results in the loss of albumin in the urine.</li>
+<li>In advanced CKD, this clearance is diminished, increasing the half-life of long-acting insulin and the risk of hypoglycemia.</li>
+<li>It is important to note that this target is more restrictive than the 2017 ACC/AHA BP guideline target of less than 130/80 mm Hg for patients with CKD.</li>
+<li>Hypertension: Hypertension is present in approximately 80%–85% of patients with CKD.</li>
+<li>The evidence supporting a target SBP of less than 120 mm Hg is uncertain for specific subpopulations, including individuals with diabetes, advanced CKD (stages 4 and 5), significant proteinuria, baseline SBP of 120–129 mm Hg, individuals younger than 50 or older than 90 years of age, and those with ‘white-coat’ or severe hypertension.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Kidney-protective drugs · pp. 558–559</strong></p>
+<ul>
+<li>However, ACEi and ARBs should not be used together due to the risk of AKI, low blood pressure, and high potassium levels in the blood.</li>
+<li>Currently, SGLT2 inhibitors are recommended in patients with eGFR of at least 20 mL/min (although this may change).</li>
+<li>They should be continued until the start of kidney replacement therapy, kidney transplantation, or the development of recurrent side effects. Potential side effects include yeast vaginitis, UTIs, and the risk of developing euglycemic ketoacidosis.</li>
+<li>The net effect is a decrease in glomerular filtration rate (GFR) by 3–6 mL/min and an increase in serum creatinine in the initial weeks of therapy.</li>
+<li>Improved glycemic benefits Reduction of HbA1c levels by 0.5–1.</li>
+<li>Systolic blood pressure (SBP) decreases by 3–4 mm Hg, and diastolic blood pressure (DBP) decreases by 1–2 mm Hg.</li>
+<li>Weight loss Glycosuria results in calorie loss and can pressure lead to a weight reduction of 3–4 kg. Optimized kidney enReduced energy demands and more efficient ergy use and decreased tubular workload energy use can protect the kidneys from injury.</li>
+<li>MRAs reduce glomerular hyperfiltration, improve proteinuria, help with resistant hypertension, and decrease podocyte apoptosis and tubulointerstitial fibrosis.They do increase the risk of hyperkalemia when combined with RAAS blockers. Spironolactone has been mostly studied in observational studies in diabetic patients and nondiabetic CKDbut not in a randomized controlled trial (RCT) setting.</li>
+<li>RCT data support the use of finerenone in DKD (FIDELIO- DKD trial).</li>
+<li>In the 2024 FLOW trial, which randomized patients with diabetes and CKD, semaglutide was found to significantly decrease the risk of CKD progression when compared to placebo.</li>
+<li>A recent study published on August 20, 2024found that discontinuing SGLT2 inhibitor and GLP-1 RA medications for 180 days or longer was associated with an increased risk of death, heart failure hospitalizations, and other cardiovascular events in patients with CKD.</li>
+<li>The study included patients who were predominantly white, aged 70 or older, and had CKD stage 3a.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Complications · p. 560</strong></p>
+<ul>
+<li>To avoid transfusion if possible, CKD patients are often treated with oral or IV iron to maintain transferrin saturation at 30%–50% and ferritin levels closer to 500.</li>
+<li>The goal of EPO therapy is to alleviate anemia symptoms and prevent transfusions, but the potential risks of worsening hypertension, VTE, stroke, and MI should be carefully considered.EPO therapy can be appropriate for symptom management even in older patients with advanced CKD who choose to forgo dialysis.</li>
+<li>Treatment of metabolic acidosis with bicarbonate or citrate leads to decreased CKD progression.Most recent KDIGO practice guidelines recommend considering alkali therapy to target a serum bicarbonate level of 18 mmol/L.</li>
+<li>Sodium bicarbonate represents a large sodium load, so this therapy should be balanced with blood pressure and volume management.</li>
+<li>Older potassium binders such as SPS (Kayexalate) can lead to intestinal necrosis and should be avoided chronically.Novel potassium binders such as patiromeror sodium zirconium cyclosilicatecan be used chronically to manage hyperkalemia.These drugs also permit the continuation of RAAS blockers and MRA to decrease CKD progression.SGLT2 inhibitors can reduce the risk of hyperkalemia in patients also taking RAAS blockers.Low potassium diets can be considered in patients with chronic hyperkalemia, although potassium-rich foods tend to have numerous health benefits, and there is emerging evidence that potassium-rich diets may slow CKD and cardiovascular disease progression.</li>
+<li>Therefore, although sometimes necessary in the face of frequent or severe hyperkalemia, low potassium diets are not universally recommended for CKD patients.</li>
+<li>Monitoring: Regular monitoring of serum levels of calcium, phosphate, PTH, and vitamin D is crucial for patients with eGFR &lt;60 mL/min/1.73 m^2.</li>
+<li>Initial Treatment: The initial treatment approach involves addressing modifiable risk factors: Hyperphosphatemia: Dietary phosphate restriction is the first step, followed by phosphate binders if serum phosphate remains persistently elevated (&gt;5.5 mg/dL).</li>
+<li>In general, calcium-based phosphate binders (TUMS and calcium acetate) increase the risk of vascular calcification and coronary artery calcium score compared to non-calcium-based binders such as sevelamer,but this has not translated into mortality benefits from using non-calcium-based binders.</li>
+<li>The threshold for treatment is typically PTH &gt;2.3 to 3 times the upper limit of normal. Treatment should not be initiated based on a single elevated PTH value.</li>
+<li>The use of cinacalcet (a calcimimetic) is not recommended in nondialysis CKD patients due to the risk of hypocalcemia and other side effects.</li>
+<li>Adynamic bone disease is the most common CKD-related bone lesion among dialysis patients.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Prognosis, dialysis and conservative care · pp. 561–562</strong></p>
+<ul>
+<li>Uremic pericarditis Progressive uremic encephalopathy Uremic platelet dysfunction and bleeding Fluid overload refractory to diuretics Persistent hyperkalemia refractory to medical therapy Persistent metabolic acidosis refractory to medical therapy Other symptoms of uremia: Persistent nausea and vomiting, malnutrition, decreased attention, depression, persistent pruritus, or restless leg syndrome Gina returns to the clinic to follow up 6 months later.</li>
+<li>The 2-and 5-year risk of kidney failure can be estimated using the online Kidney Failure Risk Equation.</li>
+<li>Her eGFR is now 20 mL/min/1.73 m.</li>
+<li>For instance, if she has 2 g/mg of urine albumin/creatinine, her risk of kidney failure at 2 years would be around 30%, while it would be approximately 5% with minimal albuminuria.</li>
+<li>Survival after dialysis initiation is inversely correlated to age, with 30-day mortality approaching 30% in those initiating dialysis after age 85.A large 2024 study of the Veteran populationwith a mean age of 78 years found that the 3-year survival between those with advanced CKD initiating dialysis was similar to those in the CKM group (approximately 44% mortality for both groups, although 49% of those in the CKM group ultimately started dialysis).</li>
+<li>Choosing CKM does not rule out the option to switch to a dialysis pathway if a patient’s goals or desires for treatment change.</li>
+</ul>
 </div>

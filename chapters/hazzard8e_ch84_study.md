@@ -578,7 +578,7 @@ Past-exam questions linked to this chapter (2):
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
 <h3 id="hams-ch45">Ham's chapter 45: Geriatric Gastroenterology: A Case-Based Approach</h3>
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
@@ -588,4 +588,26 @@ Past-exam questions linked to this chapter (2):
 <tr><td>Refractory ulcerative colitis escalation</td><td>Recommends azathioprine or 6-mercaptopurine next when unresponsive to aminosalicylates (p. 1308)</td><td>Limits thiopurines and methotrexate to adjuncts; moves disease refractory to mesalamine and steroids to advanced therapies (Ham's p. 478)</td></tr>
 </tbody>
 </table>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Colorectal cancer screening and colonoscopy · p. 475</strong></p>
+<ul>
+<li>Both USPSTF and ACS recommend against CRC screening in patients over 85 years of age.The UCSF ePrognosis Colorectal Cancer Screening Tool provides a personalized risk assessment of all-cause 10-year mortality in communitydwelling adults aged 50 and older to help facilitate conversations around continued colon cancer screening and surveillance schedules.</li>
+<li>The tool uses factors such as age, body mass index, chronic diseases, and functional status to project mortality risk and guide decisions about colorectal cancer screening.However, what is not included in this tool is screening history, which should be a factor in continuing screening and surveillance versus stopping.</li>
+<li>In unique circumstances, CT colonography can be used to screen for large polyps and colon cancer, but with this modality, polypectomy cannot be performed.</li>
+<li>Complications from bowel preparation include dehydration, including electrolyte derangements, which could also precipitate arrhythmias, falls due to bowel urgency, and weakness.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Chronic diarrhea and microscopic colitis · pp. 477–478</strong></p>
+<ul>
+<li>The true incidence of fecal incontinence is not well established, but it should be asked about specifically as patients are unlikely to divulge this, even to their gastroenterologists, without being prompted.</li>
+<li>Diarrhea in older adults can result in severe dehydration, electrolyte imbalances, and exacerbation of other health conditions, making it a critical issue to address thoroughly in geriatric care.The need for rehydration should be assessed in primary care practice, being careful to avoid sugary drinks for rehydration.</li>
+<li>Stool markers of inflammation, such as calprotectin and lactoferrin, as well as stool electrolytes, can be considered depending on the differential diagnosis.</li>
+<li>Treatment for microscopic colitis is an enteral corticosteroid and, if possible, deprescribing the implicated medications, in this case NSAIDs and PPI.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Inflammatory bowel disease · p. 478</strong></p>
+<ul>
+<li>Approximately 25%–30% of new IBD cases are now diagnosed in individuals over the age of 60.</li>
+<li>Risk factors for IBD in older adults are likely to include a combination of age-related immune changes and environmental triggers, especially antibiotic use.</li>
+<li>While corticosteroids and antibiotics used to be a mainstay of treatment of IBD, they should no longer be a mainstay of an IBD treatment regimen.</li>
+<li>If there is not sufficient response, advanced therapies must be considered.</li>
+<li>Older immunomodulators such as thiopurines and methotrexate should only be used as adjunctive therapies for severe disease and not as the mainstay of the IBD treatment regimen.</li>
+</ul>
 </div>

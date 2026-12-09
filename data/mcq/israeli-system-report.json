@@ -647,25 +647,25 @@
       "topic": 22,
       "name": "Diabetes",
       "past": 32,
-      "practice": 36
+      "practice": 54
     },
     "104": {
       "topic": 27,
       "name": "Infections",
       "past": 83,
-      "practice": 66
+      "practice": 389
     },
     "105": {
       "topic": 27,
       "name": "Infections",
       "past": 83,
-      "practice": 66
+      "practice": 389
     },
     "108": {
       "topic": 27,
       "name": "Infections",
       "past": 83,
-      "practice": 66
+      "practice": 389
     }
   }
 }

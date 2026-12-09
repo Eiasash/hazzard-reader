@@ -293,7 +293,40 @@ Affects **30%–50%** of institutionalized older adults with frequent UI (consti
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+<h3 id="hams-ch20">Ham's chapter 20: Constipation and Fecal Incontinence</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch20_table-20-4_4523e61b.webp" alt="Table 20.4"><figcaption>Table 20.4 (Ham's p. 206)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Definition, prevalence and types · pp. 200–203</strong></p>
+<ul>
+<li>The International Continence Society provides a definition of FI that is the ‘involuntary loss of liquid or solid stool that is a social or hygienic problem.’Other bowel symptoms that may present with FI include rectal urgency, loss of stool with straining or Valsalva, seepage of stool after bowel movements, incomplete evacuation, and loss of stool without any sensory awareness.</li>
+<li>FI occurs in up to 15% of older women and men.</li>
+<li>Medications with associated time-limited diarrhea include metformin, high doses of protonpump inhibitors, acetylcholinesterase inhibitors, selective serotonin reuptake inhibitors, colchicine, and chemotherapeutic agents.</li>
+<li>Toxic levels of drugs, such as digoxin, can cause loose stool.</li>
+<li>Tube feedings may also be associated with loose stool.</li>
+<li>Two- or three-dimensional endoanal ultrasound evaluates structural defects in the external or internal anal sphincters.</li>
+<li>Endoanal ultrasound is done to evaluate patients with FI. 4.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Conservative and drug treatment · p. 206</strong></p>
+<ul>
+<li>Conservative therapies are often combined and improve mild FI by 50% to 95%, depending on the modality used.</li>
+<li>Dietary modifications should focus on avoiding triggers for loose stool, such as lactose-containing products.</li>
+<li>A small study comparing psyllium or gum arabic with a placebo improved rates of FI in individuals with diarrhea-predominant FI.</li>
+<li>Older adults with cognitive problems and adults with spinal cord injury may not be good candidates for biofeedback.</li>
+<li>Two randomized controlled clinical trials for FI comparing educational advice alone, loperamide with advice, biofeedback alone, and the combination of loperamide and biofeedback showed that loperamide and biofeedback were no better than advice alone in improving FI frequency.A few studies show no improvement in FI with a home electrical stimulation unit over a sham unit or office-based treatment.</li>
+<li>Given the anticholinergic properties of diphenoxylate plus atropine, this treatment should be avoided in older adults, and loperamide should be considered given similar efficacy.</li>
+<li>Occasionally, when antidiarrheal drugs are not effective for improving diarrhea-associated FI, a trial with cholestyramine is warranted.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Procedures and skin care · p. 207</strong></p>
+<ul>
+<li>An office-based procedure involves the perianal injection of dextranomer microspheres and hyaluronic acid. Initial data showed a reduction in FI episodes, and long-term data are needed.Studies involving other injectable agents into the perianal area have not shown improvement in FI episodes.</li>
+<li>Often, 12 weeks of treatment are needed to see improvement in symptoms.</li>
+<li>Data from adequately powered randomized controlled trials for PTNS treatment for FI did find improvements in FI symptoms, except among participants with more urge-predominant FI symptoms.</li>
+<li>After using PTNS or if PTNS is not an option, patients may consider a surgically implanted neuromodulation device.These devices stimulate the sacral nerves (at S3) and improve symptoms compared with conservative measures.</li>
+<li>Overlapping sphincteroplasty can be used to repair a torn anal sphincter, which most commonly results from an obstetric injury and can be an occult finding in older women.</li>
+<li>Use of an artificial bowel sphincter has significant associated morbidity, and colostomy is essentially used as a salvage procedure.</li>
+<li>Skin barrier cream is recommended to help prevent and occasionally treat erythema and maceration that can occur from FI.Several moisture barrier/skin protectant creams/pastes are available for OTC use and often include zinc oxide and dimethicone. not warranted unless alarm symptoms are present.</li>
+</ul>
 <h3 id="hams-ch37">Ham's chapter 37: Urinary Incontinence</h3>
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
@@ -306,4 +339,67 @@ Affects **30%–50%** of institutionalized older adults with frequent UI (consti
 <pre data-reader-metadata="hams-visual"><code class="language-flow">Start timed voiding every 2 hours and track dry days (Ham's 8e, p. 396)
 After 2 dry days: extend voiding gap by 30–60 minutes (Ham's 8e, p. 396)
 Continue step-ups toward a maximum 4-hour daytime voiding interval (Ham's 8e, p. 396)</code></pre>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch37_figure-37-1_0d0648fb.webp" alt="Figure 37.1"><figcaption>Figure 37.1 (Ham's p. 391)</figcaption></figure>
+<figure><img src="hams8e_ch37_table-37-1_10106fab.webp" alt="Table 37.1"><figcaption>Table 37.1 (Ham's p. 391)</figcaption></figure>
+<figure><img src="hams8e_ch37_table-37-2_251b486e.webp" alt="Table 37.2"><figcaption>Table 37.2 (Ham's p. 393)</figcaption></figure>
+<figure><img src="hams8e_ch37_box-37-1_f605df4f.webp" alt="Box 37.1"><figcaption>Box 37.1 (Ham's p. 394)</figcaption></figure>
+<figure><img src="hams8e_ch37_table-37-3_d144812d.webp" alt="Table 37.3"><figcaption>Table 37.3 (Ham's p. 395)</figcaption></figure>
+<figure><img src="hams8e_ch37_table-37-4_153170c5.webp" alt="Table 37.4"><figcaption>Table 37.4 (Ham's p. 396)</figcaption></figure>
+<figure><img src="hams8e_ch37_box-37-2_0795494b.webp" alt="Box 37.2"><figcaption>Box 37.2 (Ham's p. 397)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Prevalence and age-related changes · pp. 390–392</strong></p>
+<ul>
+<li>In nursing home settings, the prevalence can be as high as 70%, reflecting the compounded effects of aging, comorbid conditions, limited mobility, and functional impairment.</li>
+<li>Detrusor muscle maximum voiding contraction was on average 30% less powerful in older women and 12% less powerful in aged men.</li>
+<li>Aging has long been associated with an increase in involuntary detrusor contractions, while more recent data found that frailty (not age) was associated with detrusor overactivity.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Types and contributors · p. 392</strong></p>
+<ul>
+<li>Overflow Incontinence Overflow incontinence (from urinary retention) is defined as involuntary loss of urine when there is more than 300 mL of urine retained in the bladder after voluntary emptying.</li>
+<li>The problem can be either acute or chronic; chronic is defined as &gt;300 mL on at least two occasions over 6 months.</li>
+<li>Incontinence is more common when upright and minimal while resting supine.</li>
+<li>Functional Incontinence Functional incontinence is an older term not used in current guidelines.</li>
+<li>Functional impairment is now viewed as a common contributing factor and one that is seen in many older people with limited mobility or cognitive decline.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Evaluation · pp. 393–395</strong></p>
+<ul>
+<li>Please ring a number between 0 (not at all) and 10 (a great deal) 0 1 2 3 4 5 6 7 8 9 10 not at all a great deal Thank you very much for answering these questions.</li>
+<li>While there is no consensus on what constitutes an elevated PVR, greater than 300 mL is often used.</li>
+<li>Urodynamic Testing Urodynamic studies are not recommended for initial evaluation of UI but may be indicated in complex cases, when there is diagnostic uncertainty, when treatment fails, or before surgical intervention.</li>
+<li>Urodynamics distinguish between different types of incontinence by measuring bladder pressure, detrusor activity, and urinary flow rates; however, there is no consistent correlation between the results of urodynamic testing and the success of surgery for SUI.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Behavioral treatment · pp. 396–397</strong></p>
+<ul>
+<li>Bladder training (BT): This is the primary intervention for urge, stress, and mixed incontinence (level of evidence [LOE] = B), including postprostatectomy UI, but only shows sustained benefit when practiced routinely.</li>
+<li>The initial toileting frequency can be every 2 h or based on the smallest voiding interval on a bladder diary.</li>
+<li>After 2 days without UI, they should gradually increase the intervals between voids by 30–60 minutes until reaching 4 h between voids.</li>
+<li>A caregiver monitors the patient and encourages him or her to report any need to void, then prompts the patient to toilet on a regular schedule during the day (usually every 2–3 h), then leads the patient to the bathroom and gives the patient positive feedback when he or she voids.</li>
+<li>Patients most likely to improve with a 3-day trial have moderate voiding frequency (four or fewer during the day [12 h]) and are able to accept and follow the prompt to toilet at least 75% of the time.</li>
+<li>If there is no decrease in UI after a 3-day trial, staff should stop prompted voiding and do a check and change.</li>
+<li>Toileting routines without prompting, such as habit training (based on a patient’s usual voiding schedule) and scheduled voiding (using a set schedule), are not effective and should be avoided.</li>
+<li>Fluid management: Patients are advised to moderate their fluid intake (between 32 and 64 ounces/day), avoiding excessive consumption and ensuring intake is spread throughout the day.</li>
+<li>Experts recommend greatly limiting fluid intake after suppertime to reduce nocturia.</li>
+<li>Weight loss has been shown to reduce the number of incontinence episodes regardless of type (SUI, UUI, and mixed) and is the only evidence-based behavioral treatment (LOE = A).</li>
+<li>More recently, the association of smoking with UI has been seen across all UI types (SUI, UUI, and mixed).</li>
+<li>Commercially available pessary-like devices (Uresta and Impressa) have some evidence of effectiveness at reducing SUI. Uresta is a medical-grade plastic device that appears effective at reducing SUI during exercise for up to 12 months with a high degree of patient satisfaction.</li>
+<li>While evidence of effectiveness is limited, some experts recommend a trial.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Drugs · p. 397</strong></p>
+<ul>
+<li>Mirabegron: AE: hypertension Vibegron: No effect on blood pressure and are recommended with strong evidence.</li>
+<li>Trials should be for at least 3 months.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Procedures · pp. 397–398</strong></p>
+<ul>
+<li>The effect lasts for 6 to 12 months, and repeat injections are often required.</li>
+<li>The most frequent complication is UTI, and urinary retention can occur, requiring clean intermittent catheterization.</li>
+<li>Patients require lifelong surveillance to monitor for lead displacement, malfunction, and battery wear.</li>
+<li>Colposuspension, midurethral sling, and autologous sling are the surgical procedures of choice.</li>
+<li>Sling procedures are the most common surgical treatment for stress incontinence in women and are generally successful, with 83% of women reporting satisfaction due to improved UI symptoms after 5 years.</li>
+<li>Particular attention must be paid to patient selection in older patients as age was found to be an independent risk factor for surgical complications (mesh erosion and groin pain), and while still generally effective, older women were less likely to report symptom improvement and more likely to undergo retreatment.</li>
+<li>Obese women have lower success rates and those with MUI can expect that treating only the stress component of the MUI will be less successful than for women with isolated SUI.</li>
+<li>Urethral bulking agents are an option for women who request a low-risk procedure, understanding that efficacy is lower than with other surgical procedures, repeat injections are likely, and that the long-term durability and safety are not established, although recent data is promising.</li>
+<li>Urethral bulking agents are not recommended for men with postprostatectomy UI, with studies showing low rates of success and inconsistency between studies.</li>
+<li>For men with moderate or severe SUI (a general complication of prostatectomy), an artificial sphincter is an option.</li>
+</ul>
 </div>

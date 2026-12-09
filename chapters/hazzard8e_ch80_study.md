@@ -322,3 +322,69 @@ Past-exam questions linked to this chapter (8):
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+<h3 id="hams-ch55">Ham's chapter 55: Pulmonary Disease</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch55_table-55-1_0b94a5fc.webp" alt="Table 55.1"><figcaption>Table 55.1 (Ham's p. 600)</figcaption></figure>
+<figure><img src="hams8e_ch55_figure-55-1_c5ee06c7.webp" alt="Figure 55.1"><figcaption>Figure 55.1 (Ham's p. 601)</figcaption></figure>
+<figure><img src="hams8e_ch55_table-55-2_a985c3ad.webp" alt="Table 55.2"><figcaption>Table 55.2 (Ham's p. 601)</figcaption></figure>
+<figure><img src="hams8e_ch55_figure-55-3_4d0bd3a7.webp" alt="Figure 55.3"><figcaption>Figure 55.3 (Ham's p. 603)</figcaption></figure>
+<figure><img src="hams8e_ch55_box-55-1_56e84fbf.webp" alt="Box 55.1"><figcaption>Box 55.1 (Ham's p. 603)</figcaption></figure>
+<figure><img src="hams8e_ch55_table-55-4_79c0693e.webp" alt="Table 55.4"><figcaption>Table 55.4 (Ham's p. 606)</figcaption></figure>
+<figure><img src="hams8e_ch55_table-55-7_4e2c87b6.webp" alt="Table 55.7"><figcaption>Table 55.7 (Ham's p. 608)</figcaption></figure>
+<figure><img src="hams8e_ch55_table-55-7_5cb4f9e2.webp" alt="Table 55.7"><figcaption>Table 55.7 (Ham's p. 609)</figcaption></figure>
+<figure><img src="hams8e_ch55_box-55-2_c34db85b.webp" alt="Box 55.2"><figcaption>Box 55.2 (Ham's p. 610)</figcaption></figure>
+<figure><img src="hams8e_ch55_table-55-8_650d7690.webp" alt="Table 55.8"><figcaption>Table 55.8 (Ham's p. 613)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Symptoms and lung function testing · p. 601</strong></p>
+<ul>
+<li>Approximately one in four older adults report daytime- and sleep-related rhinitis and shortness of breath. More than 30% of older adults report cough symptoms.</li>
+<li>A valid study requires at least a 6-second exhalation.</li>
+<li>In most cases, PFT take between 15 and 30 minutes to complete.</li>
+<li>It is recommended that PFT be repeated at least annually for patients with chronic pulmonary conditions.</li>
+<li>Due to respiratory muscle weakness and decreased lung compliance with aging, chest X-rays in normal older adults without COPD or other airway disease are more likely to demonstrate increased lucency and diaphragmatic flattening.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Rhinosinusitis · pp. 603–604</strong></p>
+<ul>
+<li>Rhinosinusitis is defined as acute (&lt;4 weeks duration), sub-acute (4–12 weeks duration), and chronic (&gt;12 weeks duration).</li>
+<li>Chronic rhinosinusitis (CRS) affects 10% of the general population.</li>
+<li>CRS is defined by the presence of two or more of the following symptoms for &gt;12 weeks: nasal discharge, nasal FEV/VC No VC LLN Yes No TLC LLN Yes No Mixed defect DL, CO LLN Yes No ILD pneumonitis Emphysema • Fig.55.3Patientsmayormaynotpresentwiththeclassicpatterns,dependingontheirillnesses, severity,andlungfunctionbeforediseaseonset.Thedecisionsabouthowfartofollowthisdiagramare clinicalandwillvarydependingonthequestionsbeingaskedandtheclinicalinformationavailableatthe timeoftesting.Theforcedexpiratoryvolumeinsecond(FEV)/vitalcapacity(VC)ratioandVCshouldbe consideredfirst.Totallungcapacity(TLC)isnecessarytoconfirmorexcludethepresenceofarestrictive defectwhenVCisbelowthelowerlimitofnormal(LLN).Thealgorithmalsoincludesdiffusingcapacityfor carbonmonoxide(DLCO)measurementwiththepredictedvalueadjustedforhemoglobin.Inthemixed defectgroup,theDLCOpatternsarethesameasthoseforrestrictionandobstruction.CBchronic bronchitis;CWchestwall;ILDinterstitiallungdiseases;NMneuromuscular;PVpulmonaryvascular.</li>
+<li>Despite the highest prevalence of nasal polyps observed in persons age ≥60 years, older patients with CRS are more likely to report loss of smell and less rhinorrhea or nasal obstruction than young patients.</li>
+<li>In patients with clear nasal discharge when the etiology of rhinosinusitis is suspected to be viral, treatment should focus on pain relief with analgesics and relief of nasal obstruction with saline irrigation.</li>
+<li>Topical treatment with intranasal decongestants is effective, but it should be used with caution and for a short duration in older adults, especially those with hypertension or enlarged prostates.</li>
+<li>Antibiotics are usually only prescribed when symptoms are present for &gt;7 days or if they continue to worsen.</li>
+<li>Treatment of allergic rhinitis in older patients includes environmental control, intranasal glucocorticosteroids, and second-generation oral anti-histamine drugs as first-line therapy.</li>
+<li>Oral leukotriene receptor agonists should not be given as primary treatment.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Interstitial lung disease · pp. 609–610</strong></p>
+<ul>
+<li>The prevalence of ILD increases with age and is most commonly diagnosed in people aged 80–84 years.</li>
+<li>The most common diagnoses were IPF (&gt;30%), connective-tissue disease ILD (25%), and hypersensitivity pneumonitis (15%), with the remaining cases ascribed to drug-induced, postinfectious, and unclassifiable.</li>
+<li>Acute exacerbations of IPF are defined as acute deterioration in pulmonary function within the past 30 days associated with new ground-glass opacities on high-resolution CT and worsening dyspnea of unknown or known etiology.</li>
+<li>No treatments have been shown to be effective in the treatment of acute exacerbations and prognosis is very poor.</li>
+<li>Palliative care referral is strongly recommended for patients with IPF exacerbations, if they are not already engaged in the care of the patient living with IPF.</li>
+<li>For patients who meet criteria and are willing to consider lung transplant, an early referral should be made to a transplant center.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Pulmonary embolism · p. 610</strong></p>
+<ul>
+<li>However, D-dimer increases with age so that older patients often have false-positive test results, with lower specificity of the test in older patients.</li>
+<li>Age-adjusted Ddimer testing can be useful if PE is suspected, although it is less helpful in hospitalized patients or patients with cancer or prior VTE.</li>
+<li>Clinically suspected DVT—3 points Alternative diagnosis is less likely than PE—3 points Tachycardia (heart rate &gt;100 beats per minute)—1.5 points Immobilization ≥3 days OR surgery in previous 4 weeks—1.5 points History of DVT or PE—1.5 points Hemoptysis—1.0 point; malignancy treatment (within 6 months) or palliative—1.0 point Score &gt;6—High probability Score 2 to 6—Moderate probability Score &lt;2—Low probability DVTDeepveinthrombosis;PEpulmonaryembolism. clinical probability of PE.</li>
+<li>Outpatient therapy can be initiated in select patients with PE with a low risk of death as defined using the Pulmonary Embolism Severity Index (PESI) (class I or II) or a simplified PESI (sPESI) score of zero; parameters suggesting low mortality risk include normal blood pressure, no need for oxygen or pain control, absence of serious comorbidities (ischemic heart disease, chronic lung disease, liver or kidney failure, or cancer), normal mental status, and no history of recent bleeding or bleeding risk factors.</li>
+<li>Direct oral anticoagulants (apixaban, dabigatran, rivaroxaban) are recommended over warfarin for most patients with PEs, are usually prescribed as a fixed dose, and do not require routine laboratory monitoring.</li>
+<li>Caution should be used when prescribing these medications in patients with renal insufficiency and in patients at the extremes of weight.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Lung cancer · pp. 611–613</strong></p>
+<ul>
+<li>Two-thirds of new lung cancer diagnoses are in patients over the age of 65 years.</li>
+<li>Mortality from lung cancer exceeds that of other cancers, and 80% of deaths occur in those age ≥61 years.</li>
+<li>Several investigators have also found that older patients are less likely to be enrolled in clinical trials, referred to medical oncologists, receive chemotherapy or immunotherapy, or undergo surgery for lung cancer.</li>
+<li>For older patients with cancer, consensus guidelines from the National Comprehensive Cancer Network recommend the use of a Comprehensive Geriatric Assessment.</li>
+<li>However, the National Lung Cancer Screening Trial (NLST), published in 2011, was the first multicenter study to demonstrate an efficacious approach to reduce lung cancer mortality, with a relative mortality risk reduction of 20%.</li>
+<li>Although the false-positive rate for detecting nonmalignant nodules was 96%, the study has impacted clinical care and prioritized lung cancer screening for patients at risk based on age and smoking history.</li>
+<li>Based on these results and subsequent real-world studies following implementation, the US Preventive Services Task Force recommends screening for patients aged 50–80 years with a 20 pack-year smoking history within the past 15 years.</li>
+<li>Low-dose lung cancer screening is indicated for asymptomatic patients with at least a 20 pack-year smoking history who are current smokers or quit within the past 15 years and who have no known life-limiting condition. pulmonary guidelines that address issues specific to older adults are being developed.</li>
+</ul>
+</div>
