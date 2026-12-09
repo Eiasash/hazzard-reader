@@ -155,7 +155,7 @@ All lipid-lowering agents except bile acid sequestrants (resins) and plant stero
 Multiple host, drug, and genetic factors raise statin myopathy risk:
 - **Host and metabolic risks:** older age, female sex, renal or hepatic disease, hypothyroidism, biliary obstruction, and underlying muscle disease.
 - **Drug and dietary risks:** higher dose, lipophilicity, grapefruit juice, fibrates, and cytochrome P450 3A4 (CYP3A4) inhibitors. Key CYP3A4 inhibitors include amiodarone, cyclosporine, human immunodeficiency virus (HIV) protease inhibitors, erythromycin, and clarithromycin.
-- **Genetic risk:** *SLCO1B1* c.521T>C (`rs4149056`) reduces hepatic statin uptake. Systemic exposure rises (odds ratio 4.4 to 4.5 heterozygous, 16.9 to 17.4 homozygous).
+- **Genetic risk:** *SLCO1B1* c.521T>C (`rs4149056`) reduces hepatic statin uptake, raising systemic statin exposure and myopathy risk (myopathy odds ratio 4.4 to 4.5 heterozygous, 16.9 to 17.4 homozygous).
 
 Persistent weakness or hyperCKemia after stopping statins can occur even after 31 months to 7 years of prior exposure. This presentation signals another myopathy or HLA-DRB1*11:01-linked anti-HMGCR IMNM requiring prolonged immunosuppression.
 
