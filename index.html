@@ -6121,7 +6121,8 @@ function chapterNavigation(){
   $('#reader .chapter-nav.endcap')?.remove();
   const base=cid==='laws'?'law':cid==='articles'?'articles':cid.replace(/s$/,''),chapter=orderedChapters.find(c=>String(c.number)===base);
    const title=$('#chapterHeaderTitle');
-   const compact=chapter&&chapter.title.length>27&&phoneTables.matches?chapter.title.split(/\s+/).slice(0,2).join(' '):chapter?.title;
+   const compact=chapter&&chapter.title.length>27&&phoneTables.matches?
+     chapter.title.split(/\s+/).slice(0,2).join(' ').replace(/\s+(?:including|and|with|of|in)$/i,''):chapter?.title;
    title.textContent=copy.dataset.notLoaded?(copy.querySelector('h1')?.textContent||'Chapter unavailable'):chapter?(base==='law'?'Israeli law':(isSpecialChapter(base)?'':base+' · ')+compact):(cid==='home'?'Home':cid==='drugs'?'Medicines':cid==='bank'?(new URL(location.href).searchParams.get('review')==='1'?'Review':'Question bank'):new URL(location.href).searchParams.get('simulation')==='1'?'Exam simulation':'Mock builder');title.title=chapter?.title||title.textContent;
   const modes=chapterHeader.querySelector('.chapter-switch');modes.replaceChildren();
   const findLabel=mcq?.active?'Find questions':'Find on this page';

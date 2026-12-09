@@ -159,16 +159,16 @@ window.HazzardStats=(()=>{
   function weakMeasure(m,live,fixed,r){const list=fixed.filter(q=>live.has(q.id)),row={...r,list,...m.measure(list),total:fixed.length};row.frequency=row.total/8;row.risk=row.frequency*(1-(row.clean+1.95)/(row.answered+3));return row;}
   // A topic is ranked as a weak spot only from 20 answers (Eias, 06.12); from 10 it shows its percentage without being ranked.
   const MIN_WEAK=20;
-  function topicRows(data,m){const official=officialCoverage(m).available,live=new Set(m.questions.map(q=>q.id)),rows=[];
+  function topicRows(data,m,pool=officialCoverage(m).available){const live=new Set(m.questions.map(q=>q.id)),rows=[];
     const row=(fixed,r)=>rows.push(weakMeasure(m,live,fixed,r));
-    for(const[id,name]of Object.entries(data.topics))row(official.filter(q=>M().membership(q).map(String).includes(id)),{id,name:M().topicName(name)});
-    for(const[id,name,key]of [['law','Israeli law & ethics','israeliLawEthics'],['articles','Required articles','suppliedArticles']]){const ids=new Set((data.collections[key]?.ids||[]).map(M().currentId));row(official.filter(q=>ids.has(q.id)),{id,name,collection:true});}
+    for(const[id,name]of Object.entries(data.topics))row(pool.filter(q=>M().membership(q).map(String).includes(id)),{id,name:M().topicName(name)});
+    for(const[id,name,key]of [['law','Israeli law & ethics','israeliLawEthics'],['articles','Required articles','suppliedArticles']]){const ids=new Set((data.collections[key]?.ids||[]).map(M().currentId));row(pool.filter(q=>ids.has(q.id)),{id,name,collection:true});}
     return rows.sort((a,b)=>b.risk-a.risk||a.name.localeCompare(b.name));
   }
   async function missedTopics(){
     const data=await files(),m=model(data);
     if(!m.ready)throw Error('Topic results unavailable.');
-    return topicRows(data,m).map(row=>({...row,missed:row.list.filter(m.missedFirst).map(q=>q.id)}))
+    return topicRows(data,m,m.questions.filter(q=>!M().excluded(q.id))).map(row=>({...row,missed:row.list.filter(m.missedFirst).map(q=>q.id)}))
       .sort((a,b)=>b.missed.length-a.missed.length||a.name.localeCompare(b.name));
   }
   const rankedWeak=(data,m)=>topicRows(data,m).filter(r=>r.answered>=MIN_WEAK&&r.rate<.8);

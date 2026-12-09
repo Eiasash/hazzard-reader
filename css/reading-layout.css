@@ -163,10 +163,13 @@ body #reader .reading-end-actions .reading-toggle {margin:0;min-width:0;white-sp
 body #reader #copy[data-chapter-id^=law] :is(.section-sources,.reading-sources,.law-sources,.study-locator) a[href],
  body #reader #copy[data-chapter-id^=law] a:is(.cite-line,.pg-cite):not(.reading-source-former) {display:inline-flex!important;align-items:center;min-block-size:40px;max-inline-size:100%!important;white-space:normal!important;overflow-wrap:anywhere;vertical-align:middle;direction:rtl;unicode-bidi:isolate;font-size:max(13px,var(--type-label))}
  body #reader #copy[data-chapter-id=law] :is(.chapter-sources,.law-source-directory) a[href]:not(.reading-source-former) {
-   display:flex;align-items:center;min-block-size:44px;width:fit-content;max-inline-size:100%;white-space:normal;font-size:max(13px,var(--type-label))
+   display:flex!important;align-items:center;min-block-size:44px!important;width:fit-content;max-inline-size:100%;white-space:normal!important;font-size:max(13px,var(--type-label))!important
  }
  #copy .revision-exams {margin-block:8px}
- #copy .bidi-comparison {display:inline-block;max-inline-size:100%;unicode-bidi:isolate}
+ #copy .bidi-comparison,
+ #copy [dir=rtl] [data-bidi-edge=both]:has(.reading-abbr-first) {
+   display:inline-block;max-inline-size:100%;direction:ltr;unicode-bidi:isolate
+ }
 
 #copy .law-source-title :is(bdi[dir=ltr],[data-bidi-edge=both]){white-space:nowrap;unicode-bidi:isolate}
 
