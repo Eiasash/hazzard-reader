@@ -521,3 +521,46 @@ Age alone should not bar an ICD, though octogenarian survival data remain limite
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+<h3 id="hams-ch18">Ham's chapter 18: Anticoagulation</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>AF burden and the evidence for anticoagulation · p. 185</strong></p>
+<ul>
+<li>Nearly 10% of people 65 years and older have AF,with an exponential rise in the oldest adults. Having nonvalvular AF is associated with a fivefold increase in stroke,with approximately 15%–20% of strokes occurring in patients with underlying atrial fibrillation.AF is associated with functional loss and increased mortality.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Risk stratification · p. 185</strong></p>
+<ul>
+<li>Unfortunately, before the NIH’s Inclusion Across the Lifespan policy, fewer older adults were included in RCTs of anticoagulation; therefore, the data are limited regarding risks in this population.A cohort study done in 2018 examined the risks and benefits of anticoagulation in people ≥90 years of age. Fifteen out of 1000 strokes were averted with anticoagulation therapy (NNT = 67).</li>
+<li>Oral anticoagulants lowered the risk of ischemic stroke and were also associated with a lower risk of intracranial hemorrhage.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Falls, frailty and deprescribing · p. 187</strong></p>
+<ul>
+<li>One study of older adults with frequent falls found that patients taking an anticoagulant had a similar rate of bleeding as patients who did not. Still, the patients who did bleed had a higher rate of death if they were taking anticoagulants (number needed to harm [NNH] = 7) (https://www.sciencedirect.com/ topics/pharmacology-toxicology-and-pharmaceutical-science/ number-needed-to-harm).</li>
+<li>Therefore, knowing a patient’s tolerance of the medication regimen, fall risk, and what matters most to the patient is important in the development of the care plan. Deprescribing should be considered for severe frailty, limited life expectancy, and increased bleeding risk. and DOACs—with differing indications, mechanisms, advantages, and limitations.</li>
+</ul>
+<h3 id="hams-ch42">Ham's chapter 42: Coronary Artery Disease and Atrial Fibrillation</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch42_box-42-6_4bb746ef.webp" alt="Box 42.6"><figcaption>Box 42.6 (Ham's p. 447)</figcaption></figure>
+<figure><img src="hams8e_ch42_table-42-2_baaac5d2.webp" alt="Table 42.2"><figcaption>Table 42.2 (Ham's p. 447)</figcaption></figure>
+<figure><img src="hams8e_ch42_box-42-7_ce238155.webp" alt="Box 42.7"><figcaption>Box 42.7 (Ham's p. 447)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Atrial fibrillation · pp. 446–448</strong></p>
+<ul>
+<li>Approximately 12% of adults over age 75 have AF.</li>
+<li>Individuals with AF are twice as likely as age- and gender-matched controls to be hospitalized annually.</li>
+<li>In older adults, AF has been associated with cognitive decline, physical disability, and falls.</li>
+<li>Older patients may present with geriatric syndromes such as falls, delirium, or syncope.</li>
+<li>Anticoagulation is recommended in patients with an estimated annual stroke risk of at least 2% per year (e.g., CHA DS VASc score ≥2 in men, ≥3 in women), and warrants consideration in patients with annual risk of ≥1% but &lt;2% per year (e.g., CHA DS VASc score = 1 in men, = 2 in women) (LOE = A).</li>
+<li>Other independent risk factors not included in this score are higher AF burden, obesity, hypertrophic cardiomyopathy, cardiac amyloid, poorly controlled hypertension, and eGFR &lt;45.</li>
+<li>In practice, the risk of hemorrhage is often overstated in comparison to the relatively greater risk of ischemic stroke in patients with frailty or falls, leading to underprescription of anticoagulation to those who may be most likely to benefit.</li>
+<li>Apixaban has a US Food and Drug Administration (FDA)-approved dose adjustment for age, low body weight, and impaired renal function.</li>
+<li>However, in patients who have been stable on long-term warfarin with therapeutic international normalized ratio (INR) levels, there has not yet been a clinical benefit from routinely switching to DOAC therapy later in life.</li>
+<li>Aspirin alone or in combination with clopidogrel as an alternative to anti-coagulation is generally insufficient to reduce stroke risk (LOE = B).</li>
+<li>However, a recent trial suggests that there may be more room for individualized decisions regarding anticoagulation in older adults with only short periods (6 to 24 hours) of asymptomatic AF detected on implanted cardiac devices such as pacemakers and defibrillators.</li>
+<li>Anticoagulation was more effective for stroke prevention, but with an increased risk of bleeding.</li>
+<li>Calcium-channel blockers are contraindicated in patients with a LVEF less than 40% due to the risk of worsening heart failure.</li>
+<li>However, increasing data suggest that rhythm-control strategies may improve CV mortality and HF hospitalizations when utilized early in the disease course (within the first year of diagnosis).</li>
+<li>The role of AF ablation is less established in older patients.</li>
+</ul>
+</div>

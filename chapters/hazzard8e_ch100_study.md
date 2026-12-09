@@ -509,3 +509,22 @@ Obtain temporal artery biopsy (minimum 1 cm, preferably >2 cm) ideally within 1 
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+<h3 id="hams-ch40">Ham's chapter 40: Arthritis and Related Disorders</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Polymyalgia rheumatica and giant-cell arteritis · pp. 423–427</strong></p>
+<ul>
+<li>However, in both PMR and GCA, imaging techniques have become increasingly applied to secure a diagnosis, with bilateral subacromial-subdeltoid bursitis and bilateral biceps tenosynovitis being the most characteristic lesions of PMR detected by ultra-sound (US) and/or MRI.</li>
+<li>Similarly, while temporal artery biopsy was previously the gold standard diagnostic test for GCA, increasingly imaging techniques including US of the temporal and axillary arteries and cross-sectional imaging of large vessels are employed (Table 40.1).</li>
+<li>The initial dose for PMR is prednisone 15–20 mg daily (or equivalent).</li>
+<li>Higher risk of relapse has been associated with female sex, high ESR (&gt;40 mm/h), and peripheral inflammatory arthritis.</li>
+<li>A taper may take 12–18 months with initial dose reduction within 4–8 weeks, followed by a 1 mg/month taper thereafter.</li>
+<li>The first biologic agent, the IL-6 blocker sarilumab, has recently been approved for refractory disease.</li>
+<li>Typically, prednisone 1 mg/kg PO is given and maintained for 4–8 weeks or until symptomatic relief and normalization of the ESR and/or CRP.</li>
+<li>Intravenous glucocorticoids may be considered for initial treatment if a patient presents with transient or permanent vision loss, diplopia, transient ischemic attack, or stroke.</li>
+<li>In addition to osteoporosis prophylaxis, careful consideration for Pneumocystis pneumonia prophylaxis is recommended.</li>
+<li>However, the optimal duration of therapy with tocilizumab remains unknown especially in the setting of the long-term increased risk of aortic aneurysm formation, rupture, or dissection.</li>
+</ul>
+</div>

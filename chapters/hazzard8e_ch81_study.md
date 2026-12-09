@@ -664,10 +664,45 @@ Past-exam questions linked to this chapter (14):
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
 <h3 id="hams-ch55">Ham's chapter 55: Pulmonary Disease</h3>
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Home oxygen reassessment and nocturnal O2 timeline (From Ham's 8e, p. 611)</strong></p>
 <pre data-reader-metadata="hams-visual"><code class="language-flow">Home oxygen started during acute admission (rather than established chronic O2 or NIV) (Ham's 8e, p. 611)?
 yes: Reassess continuing oxygen need within 90 days (Ham's 8e, p. 611)
 no: Review chronic home oxygen or ventilation every 6–12 months; isolated nocturnal oxygen shows no 3-year survival or admission benefit (Ham's 8e, p. 611)</code></pre>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch55_table-55-3_c56a26be.webp" alt="Table 55.3"><figcaption>Table 55.3 (Ham's p. 602)</figcaption></figure>
+<figure><img src="hams8e_ch55_figure-55-2_8328f488.webp" alt="Figure 55.2"><figcaption>Figure 55.2 (Ham's p. 602)</figcaption></figure>
+<figure><img src="hams8e_ch55_figure-55-4_693bb9be.webp" alt="Figure 55.4"><figcaption>Figure 55.4 (Ham's p. 605)</figcaption></figure>
+<figure><img src="hams8e_ch55_table-55-5_680eec33.webp" alt="Table 55.5"><figcaption>Table 55.5 (Ham's p. 607)</figcaption></figure>
+<figure><img src="hams8e_ch55_table-55-6_a9afcbef.webp" alt="Table 55.6"><figcaption>Table 55.6 (Ham's p. 607)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Asthma in older adults · pp. 604–605</strong></p>
+<ul>
+<li>The prevalence of self-reported asthma in patients &gt;65 years is 7.2%, and the lifetime prevalence is estimated to be 13.5% in this population.</li>
+<li>Asthma is particularly challenging in older persons because they have the highest rates of asthma-related deaths, perhaps owing to increased airway hyperreactivity, decreased patient recognition of symptoms, decreased responsiveness to beta-agonist medication, improper inhaler technique, as well as underdiagnosis and misdiagnosis.</li>
+<li>There are two phenotypes of asthma in older persons: long-standing asthma, which begins in childhood and is frequently associated with atopy (approximately 60% of older adults with asthma), and late-onset asthma, which typically begins after age 40 and is more likely to be associated with obesity, tobacco use, and occupational/environmental exposures than atopy (approximately 40% of older adults with asthma).</li>
+<li>Between 10% and 20% of older patients are unable to appropriately perform spirometry because of poor physical or cognitive function.</li>
+<li>Assessment of AHR can be performed through a provocation test, such as a methacholine challenge; however, as airway hyperresponsiveness increases with age, this test may have decreased specificity in older adults.</li>
+<li>FE NOcan be used to monitor response to therapy as it is reduced with corticosteroid treatment but is unchanged with bronchodilator therapy.</li>
+<li>MDI inhalers combined with a spacer and DPI minimize the need for close coordination of breathing and inhaler activation.</li>
+<li>DPI require sufficient respiratory muscle strength to inhale the medication out of a chamber in the device, making this device a second choice to MDI with spacer for practical considerations when selecting a device for an older patient.</li>
+<li>All classes of inhaled medications can be delivered via a nebulizer but require assembly, disassembly, and cleaning between uses.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>COPD exacerbations, oxygen and ventilation · pp. 607–612</strong></p>
+<ul>
+<li>Patients not responding to outpatient treatment with an increase in respiratory Very severe FEV &lt;30% predicted or FEV1 &lt;50% predicted and chronic respiratory failure b FEVForcedexpiratoryvolumeinsec;FVCforcedvitalcapacity. aUsingthecriteriaFEV/FVC&lt;70%mayoverdiagnoseCOPDinolder,nonsmokingadults;someexpertsrecommendusingasthelowerlimitofnormalthefifthpercentileofthenormaldistributionoftheFEV/FVCratioforthereference(older)population. TheGlobalLungInitiativerecommendsusingthisfifthpercentilevalueasthecutoff. MostrecentGOLDrecommendationsforCOPD diagnosisandseverityassessmentaretouseacombinationofspirometricclassification,symptoms,andexacerbationhistory. bChronicrespiratoryfailureentailstheneedforchronicinvasiveornoninvasiveventilatorsupport. rate (≥25/min) and/or increased work of breathing and fatigue will need additional monitoring and treatment in the emergency room or as an inpatient.</li>
+<li>Acute exacerbations of COPD (AECOPD) are a common reason for hospitalization; further, AECOPD are associated with increased cardiovascular events up to 1 year following hospitalization.</li>
+<li>The Nocturnal Oxygen Therapy Trial, Medical Research Council Trial, and the Long-term Oxygen Therapy Trial studies established that the benefits of supplemental oxygen use are only seen in patients with COPD with desaturation at rest, and that benefits are only achieved with at least 15 hours/day of use.</li>
+<li>Treatment of isolated nocturnal desaturation with nocturnal oxygen therapy (NOT) does not improve 3-year survival, slow progression of disease, or decrease risk of hospitalization among individuals with hypoxia attributed to COPD.</li>
+<li>Prescription of supplemental oxygen therapy for patients with isolated exertional desaturation may increase physical activity and health-related quality of life but is not associated with improvement in mortality.</li>
+<li>For patients prescribed oxygen during a hospitalization, regardless of the indication, their ongoing need and desire to continue using oxygen should be reassessed within 90 days to ensure it is still needed and wanted by the patient.</li>
+<li>Compressed oxygen cylinders provide a reliable flow rate up to 6 liters per minute (lpm) but are heavy to transport and are depleted quickly above flow rates of 3 lpm.</li>
+<li>POCs are light but rely on limited-capacity batteries, deliver lower flow rates, and deliver differing flow rates that could confuse some patients (e.g., a setting of ‘1’ does not necessarily deliver 1 lpm of flow and could vary in flow delivered from device to device).</li>
+<li>Although this therapy is expensive and not widely available, it has been demonstrated to reduce risk of hospitalization and improve health-related quality of life among individuals with bronchiectasis and those with COPD and hypoxia, though the benefits are likely increased among patients with hypercapnia as well.</li>
+<li>Patients with chronic hypercarbic respiratory failure due to obesity hypoventilation syndrome, neuromuscular diseases, and COPD experience decreased risk of death and improved quality of life when treated with nocturnal noninvasive ventilation.</li>
+<li>Nicotine is highly addictive, and ‘cold turkey’ strategies for smoking cessation may be more efficacious than gradual reductions in nicotine use, but the 6-month abstinence rate is still only 22%.</li>
+<li>Multimodal strategies for smoking cessation are most successful but still are only successful for approximately one in every four patients who attempt to quit smoking.</li>
+<li>Pharmacologic treatments for smoking cessation include nicotine replacement therapies (NRTs), varenicline, or bupropion and are recommended for all patients who are trying to quit smoking, as long as there are no contraindications to the medication.</li>
+<li>Furthermore, reports of acute lung injury associated with use of these devices raise additional concerns over the safety of these devices and formulations and should not be recommended for clinical use.</li>
+</ul>
 </div>

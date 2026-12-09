@@ -507,3 +507,75 @@ Past-exam questions linked to this chapter (6):
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+<h3 id="hams-ch48">Ham's chapter 48: Hypertension</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch48_figure-48-1_d7f37f58.webp" alt="Figure 48.1"><figcaption>Figure 48.1 (Ham's p. 523)</figcaption></figure>
+<figure><img src="hams8e_ch48_table-48-1_120894c6.webp" alt="Table 48.1"><figcaption>Table 48.1 (Ham's p. 524)</figcaption></figure>
+<figure><img src="hams8e_ch48_figure-48-2_5db24954.webp" alt="Figure 48.2"><figcaption>Figure 48.2 (Ham's p. 525)</figcaption></figure>
+<figure><img src="hams8e_ch48_table-48-2_c5abda98.webp" alt="Table 48.2"><figcaption>Table 48.2 (Ham's p. 526)</figcaption></figure>
+<figure><img src="hams8e_ch48_table-48-3_4cdb199c.webp" alt="Table 48.3"><figcaption>Table 48.3 (Ham's p. 528)</figcaption></figure>
+<figure><img src="hams8e_ch48_table-48-4_decfa48b.webp" alt="Table 48.4"><figcaption>Table 48.4 (Ham's p. 528)</figcaption></figure>
+<figure><img src="hams8e_ch48_figure-48-3_1fae666c.webp" alt="Figure 48.3"><figcaption>Figure 48.3 (Ham's p. 530)</figcaption></figure>
+<figure><img src="hams8e_ch48_table-48-5_db555d99.webp" alt="Table 48.5"><figcaption>Table 48.5 (Ham's p. 531)</figcaption></figure>
+<figure><img src="hams8e_ch48_table-48-5_2525ee7e.webp" alt="Table 48.5"><figcaption>Table 48.5 (Ham's p. 532)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Burden and trial evidence · pp. 523–525</strong></p>
+<ul>
+<li>Among persons ≥60 years of age, 75% of those with hypertension are aware of it, and 71% are treated, yet only 36% actually have their high BP under control.</li>
+<li>Hypertension explains the ~50% increased stroke risk among Blacks compared to Whites.</li>
+<li>These trials firmly established the benefits for individuals between 60 and 80 years of age, but concern remained regarding treatment in individuals over age 80 until the Hypertension in the Very Elderly Trial (HYVET).</li>
+<li>In this older age group, treatment was associated with a 39% reduction in the rate of death by stroke, 23% reduction in the rate of death from cardiovascular disease, 64% reduction in the rate of heart failure, and 21% reduction in the rate of death from any cause. 85.6 77.8 80.0 70.8 66.464.9 ≥ Male Female Blood pressure treatment and control can lower the risk of cardiovascular events and mortality in all age groups, including older adults.</li>
+<li>Plasma renin activity declines with age, probably due to age-associated nephrosclerosis, and plays less of a role in hypertension than the previously described vascular changes.</li>
+<li>The decline in the aldosterone level leads to a greater risk of hyperkalemia in older individuals, especially when associated with the overall age-associated decline in renal function.</li>
+<li>These changes lead to a widening pulse pressure (the difference between systolic and diastolic BP) as people age, which is a better predictor of heart disease than either systolic or diastolic BP.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Measurement and special situations · pp. 526–533</strong></p>
+<ul>
+<li>Proper technique starts with an appropriately sized cuff, with the cuff inflatable bladder length at 75% to 100% of the upper arm circumference.</li>
+<li>The patient should be quietly seated for at least 5 minutes with no caffeine, smoking, or exercise in the preceding 30 min. The patient’s arm is supported or resting on a table at the level of the heart, and the cuff is inflated until the brachial artery is occluded and then slowly deflated at a rate of 2 mm Hg per second.</li>
+<li>Or the gap can be avoided by making sure the BP cuff is always inflated to about 30 mm Hg higher than that needed to occlude the brachial artery.</li>
+<li>Office measurement of BP may not accurately reflect a patient’s baseline BP, with differences between ambulatory and inoffice BP as much as 19/11 mm Hg, which is enough to affect treatment decisions and inaccurately estimate risk, as both ambulatory and home BP monitoring are stronger predictors of all-cause and cardiovascular mortality than BP measurements taken in the clinic.</li>
+<li>Renal artery stenosis due to atherosclerotic disease should be suspected if there is acute kidney injury (a rise in serum creatinine of greater than or equal to 0.5–1 mg/dL) after starting an angiotensin-converting enzyme inhibitor (ACEi) or angiotensin receptor blocker (ARB) or with severely worsening hypertension.</li>
+<li>The renal arteries can be evaluated with imaging; however, medical management is recommended for adults with atherosclerotic renal artery disease, as it is as effective as revascularization with similar rates of BP control and cardiovascular deaths and without the risks associated with surgery.</li>
+<li>Thus, diagnosing renal artery stenosis may be of little value in most older adults.</li>
+<li>The most common cause is nonadherence to the prescribed medications.</li>
+<li>It is a simple procedure, but it may not be reliable even in skilled clinicians.</li>
+<li>Markedly Elevated Blood Pressures Severe asymptomatic hypertension is defined as SBP ≥180 mm Hg or DBP ≥110 mm Hg without symptoms of acute target organ injury, though they may have symptoms such as headache, nausea, palpitations, and shortness of breath.</li>
+<li>These patients are at minimally increased risk in the short term and can be managed in the outpatient setting with adjustment of medications over weeks.</li>
+<li>Hypertensive emergencies have the same parameters but manifest with acute target organ damage such as aortic dissection, acute renal failure, acute coronary syndrome, pulmonary edema, or stroke, requiring parenteral drug treatment in a hospital.</li>
+<li>MAP should be reduced by no more than 25% in the first hour after presentation (other sources cite 10%–15%), after which a BP of ≤160/110 mm Hg should be reached within 6 hours (or an additional MAP reduction of 10%–15% if BP is still significantly above goal).</li>
+<li>For patients with aortic dissection, the target goals are SBP 100–120 mm Hg with a heart rate &lt;60 beats per minute.</li>
+<li>For hypertensive emergency in older adults, clevidipine, nicardipine, labetalol, esmolol, and fenoldopam are preferred choices due to efficacy, tolerability, and titratability, while nitroprusside, hydralazine, and nifedipine should be avoided given potential side effects and less predictable response.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Targets and lifestyle · pp. 527–528</strong></p>
+<ul>
+<li>While they advise that adults &lt;60 years of age start pharmacologic treatment at SBP ≥140 mm Hg or DBP ≥90 mm Hg, they were more permissive in their guidelines for adults ≥60 years of age, advising that treatment be initiated at SBP ≥150 mm Hg with the same threshold of ≥90 mm Hg for DBP.</li>
+<li>After the JNC 8 recommendation, the ACC and the AHA released a guideline that recommended treating adults ≥65 years of age with an average SBP of &gt;130 mm Hg to a goal of &lt;130 mm Hg.</li>
+<li>There are a few specific populations in patients aged 60 years or older in which the ACP/AAFP recommend a more intensive SBP target of less than 140 mm Hg: individuals with a history of stroke or TIA (weak recommendation and moderate quality evidence), or with increased cardiovascular risk (weak recommendation and low-quality evidence).</li>
+<li>In addition, specific to the older adult population, this trial did not include individuals who were non-community-dwelling (i.e., living in continuing care facilities, nursing homes) or individuals with dementia.</li>
+<li>In its last report, released in 2014 (JNC 8), treatment thresholds and goals took age into account.</li>
+<li>The evidence that being overweight increases BP is overwhelming at all ages, Level of Evidence Approximate Reduction in Systolic Blood Pressure Weight loss Maintain BMI &lt;25 kg/m A 5–20 mm Hg per 10 kg weight loss Physical activity At least 30 min per day A ~5 mm Hg A ~5 mm Hg A ~4 mm Hg Stop smoking A 1–6 mm Hg A ~4 mm Hg BMI, Body Mass Index; DASH, Dietary Approaches to Stop Hypertension.</li>
+<li>The diet is rich in potassium, phosphorus, and protein, so it is not recommended for persons with stage 3 or 4 chronic kidney disease.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Choosing drugs · pp. 529–534</strong></p>
+<ul>
+<li>For adults ≥60 years of age, thiazide diuretics and CCBs are more effective and should be selected as first-line pharmacotherapy.</li>
+<li>If the target BP is not reached within 1 month after initiating therapy, the dosage of the initial medication should be increased, or a second medication (preferably from either the thiazide diuretic or CCB class, whichever was not chosen first) should be added.</li>
+<li>Beta blockers are not recommended as first-line therapy for uncomplicated hypertension in adults ≥60 years of age, with evidence suggesting an increased risk of stroke compared with other antihypertensive agents in this older age group, particularly with atenolol.</li>
+<li>JNC 8 advises that thiazide diuretics are still an appropriate first choice, but for the general population &lt;60 years of age, angiotensin-converting enzyme inhibitors (ACEis), angiotensin II receptor blockers (ARBs), and calcium channel blockers (CCBs) are also appropriate choices for initial therapy (moderate recommendation—Grade B).</li>
+<li>Lowered DBP can impair coronary blood flow and predispose to myocardial ischemia, creating a bimodal relationship between DBP and cardiovascular risk in older adults, with DBP &lt;70 mm Hg and &gt;90 mm Hg associated with similar increased risk.</li>
+<li>No J-curve effect was seen regarding the incidence of stroke, which may be because the heart is perfused mostly during diastole and is therefore more susceptible to a reduction in DBP.</li>
+<li>With these precautions in mind, older adults with hypertension and stable angina and/or prior myocardial infarction should be treated with a beta blocker followed by an ACEi or ARB, especially if left ventricular function is compromised.</li>
+<li>Thiazide diuretics are more effective in reducing pulse pressure than ACEi or CCBs.</li>
+<li>The Antihypertensive and Lipid-Lowering Treatment to Prevent Heart Attack Trial (ALLHAT) showed doxazosin was associated with 25% excess cardiovascular events compared with the diuretic chlorthalidone.</li>
+<li>If an alpha-blocker must be utilized, silodosin, the most novel and prostate-selective alpha-blocker, is preferred; tamsulosin is the next best alternative if silodosin is not an option due to cost or other factors.</li>
+<li>Their use is associated with a reduction in the risk of hip fracture.</li>
+<li>Phosphodiesterase-5 inhibitors treat both erectile dysfunction and lower urinary tract symptoms and effectively lower BP.</li>
+<li>Intensive midlife BP control (SBP &lt;120 mm Hg) compared with standard BP control (SBP &lt;140 mm Hg) does not significantly reduce the risk of developing dementia.</li>
+<li>The HYVET, a double-blind, placebo-controlled trial of antihypertensive treatment in people ≥80 years of age, did not show a significant reduction in the onset of dementia in treated patients; however, it did suggest that patients with a wider pulse pressure may have an increased risk for dementia.</li>
+<li>The PROGRESS study showed that lowering BP reduced the rate of dementia and cognitive decline in patients with cerebrovascular disease.</li>
+</ul>
+</div>

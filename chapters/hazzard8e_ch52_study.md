@@ -413,7 +413,7 @@ Consider surgery when **significant pain and disability persist** despite maxima
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
 <h3 id="hams-ch40">Ham's chapter 40: Arthritis and Related Disorders</h3>
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
@@ -422,4 +422,40 @@ Consider surgery when **significant pain and disability persist** despite maxima
 <tr><td>Intra-articular corticosteroid injections</td><td>Pain relief typically lasts up to <strong>2 months</strong>; long-term cartilage effects controversial (p. 789).</td><td>Relieves knee pain for only <strong>1–2 weeks</strong>; injections every <strong>3 months</strong> for <strong>2 years</strong> caused slightly more cartilage loss than placebo, and they rarely help hand osteoarthritis (Ham's p. 425).</td></tr>
 </tbody>
 </table>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch40_table-40-1_d15d891f.webp" alt="Table 40.1"><figcaption>Table 40.1 (Ham's p. 421)</figcaption></figure>
+<figure><img src="hams8e_ch40_table-40-1_b1079e46.webp" alt="Table 40.1"><figcaption>Table 40.1 (Ham's p. 422)</figcaption></figure>
+<figure><img src="hams8e_ch40_table-40-2_7077b192.webp" alt="Table 40.2"><figcaption>Table 40.2 (Ham's p. 423)</figcaption></figure>
+<figure><img src="hams8e_ch40_table-40-3_eb6401e3.webp" alt="Table 40.3"><figcaption>Table 40.3 (Ham's p. 425)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Osteoarthritis: diagnosis and joint fluid · pp. 423–424</strong></p>
+<ul>
+<li>Two-thirds of patients aged ≥65 years and 90% of those aged ≥90 years have X-ray changes consistent with OA.</li>
+<li>There is poor correlation between joint symptoms and X-ray findings.</li>
+<li>Therefore, imaging is not necessary to establish the diagnosis in most cases.</li>
+<li>For instance, ordinarily, an 18- to 21-gauge needle can be used safely in the knee.</li>
+<li>If the patient is anticoagulated, a 22- or 25-gauge needle minimizes risk of bleeding. There is no need to stop anticoagulation if the procedure is properly done.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Osteoarthritis: drug and injection details · p. 425</strong></p>
+<ul>
+<li>Treatment method Evidence Recommendation level a Exercise Effective for pain and function, especially in supervised setting effect Brace/splinting May be effective Limited evidence Tai Chi, Yoga, Qi Gong Variable efficacy, safe, limited by access Limited evidence Acupuncture Variable efficacy, depends on individual offering the services Safe, limited by access Acetaminophen (APAP) (up to 4 g/day) Efficacy for symptom relief is small compared to oral NSAIDs but 40.3 Treatment of Osteoarthritis.</li>
+<li>If duration of use &gt;2 weeks suggest gastric mucosa protection. consensus, conditional Intra-articular steroids Moderate efficacy with improvement in pain and function in the short term LOE = D, High consensus, conditional Intra-articular viscosupplementation Efficacy is small and clinically not meaningful.</li>
+<li>Opioids, including tramadol, have not shown efficacy in symptom or functional improvement, and are best avoided because of adverse effects, including falls, mental status changes, constipation, respiratory depression, and sometimes death.</li>
+<li>IA steroids have shown moderate efficacy in improving pain in the short term (1–2 weeks) for knee OA, but sustained benefit beyond 1–2 weeks is not consistent.</li>
+<li>These steroids are generally considered safe although a recent randomized clinical trial showed slightly greater risk of cartilage loss compared with placebo when steroid injections were repeated every 3 months over 2 years.</li>
+<li>The efficacy of IA steroids in hand OA is not convincing.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Gout and calcium pyrophosphate disease · pp. 423–427</strong></p>
+<ul>
+<li>MSU crystals are found in the synovial fluid and are needle-shaped crystals that are bright yellow when parallel to the axis (negatively birefringent) on a polarizing microscope.</li>
+<li>CPP crystals are rod- or rhomboid-shaped and blue when parallel to the axis (positively birefringent) on a polarizing microscope.</li>
+<li>X-ray shows chondrocalcinosis primarily in the hands, wrists, pelvis, and knees.</li>
+<li>It is also a cause of acute neck pain with characteristic crown-like calcifications around the odontoid process (‘crowned dens’) on radiograph of the cervical spine accompanied by acute neck pain, stiffness, fevers, and elevated inflammatory markers.</li>
+<li>Uric acid lowering therapy is warranted if the patient has had two to three acute attacks, renal complications from hyperuricemia, or in the presence of tophi or erosive disease.</li>
+<li>Treatment with xanthine oxidase inhibitors is suggested to reduce the serum uric acid level to ≤6 mg/dL. Allopurinol is first-line uric acid lowering therapy and is well tolerated.</li>
+<li>Further, allopurinol can be safely titrated up despite renal insufficiency, which is especially important in older adults.</li>
+<li>Depending on comorbidities, prophylaxis can include colchicine (0.6 mg PO daily) or low-dose steroids.</li>
+<li>Uric acid lowering therapy should not be stopped during acute flares.</li>
+<li>Acute, abortive therapy includes IA steroid injection if one to two joints are involved. If more than two joints are involved, colchicine or a short course of steroids can be used.</li>
+<li>For severe gout flares where other drugs are contraindicated, an interleukin (IL)-1 inhibitor (Anakinra) can be used.</li>
+</ul>
 </div>

@@ -365,3 +365,23 @@ In Israel, end-of-life decisions follow the **Dying Patient Law (2005)**. The la
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+<h3 id="hams-ch14">Ham's chapter 14: Palliative Care</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch14_figure-14-1_8c5afe77.webp" alt="Figure 14.1"><figcaption>Figure 14.1 (Ham's p. 125)</figcaption></figure>
+<figure><img src="hams8e_ch14_box-14-5_115f110c.webp" alt="Box 14.5"><figcaption>Box 14.5 (Ham's p. 134)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>When to refer to specialty palliative care · p. 125</strong></p>
+<ul>
+<li>Rather than waiting until late in the disease course to refer, consideration should be given to early referrals.</li>
+<li>We recommend couching the referral in the context of the patient’s expressed needs.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Transition to hospice · p. 134</strong></p>
+<ul>
+<li>The hospice agency is responsible for providing any needed interventions to optimize patients’ comfort, including nursing care, medications, oxygen, and durable medical equipment such as hospital beds and commodes.</li>
+<li>It may be helpful to start the conversation by summarizing the needs and values identified by the patient, which align with a hospice plan of care, then explaining that ‘There’s a service that can help with what you have said is important to you—it’s called hospice.’</li>
+<li>This can be followed up by exploring if they have heard of hospice before and even explicitly naming the resistance that some patients have about it: ‘Some people worry that hospice is just for patients who are imminently dying.’</li>
+</ul>
+</div>
