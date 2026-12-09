@@ -395,15 +395,6 @@ Treat Ménière disease initially with salt restriction and diuretics, adding in
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026:** Aging reduces baroreflex sensitivity and beta-adrenergic signaling, blunting postural heart rate and vasoconstriction.
-- **2026, 2024:** Postprandial hypotension reflects splanchnic blood pooling with failed compensatory sympathetic vasoconstriction.
-- **2024:** First-line care for drug-related orthostatic hypotension and falls on rising is adjusting culprit medications.
-- **2023:** Post-event muscle soreness, cyanosis, and postictal confusion favor generalized seizure over syncope (rapid recovery, brief jerks).
-- **2022:** Syncope with NSAIDs, hypotension, tachycardia, and disproportionate BUN rise warrants rectal exam for GI bleed (orthostasis precedes hemoglobin drop).
-- **2021:** Amiodarone, fluoroquinolones (levofloxacin), macrolides, antipsychotics, tricyclic antidepressants, and high-dose citalopram/escitalopram prolong QT; rivaroxaban does not.
-
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
 | Postprandial hypotension (PPH) cutoff | ≥20 mm Hg systolic BP drop within 2 h of meal start | [p. 668](?chapter=45#p668) · 2026, 2024 |

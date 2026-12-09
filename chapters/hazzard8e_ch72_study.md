@@ -280,17 +280,6 @@ During COVID-19, the **Israel Ad Hoc COVID-19 Committee** issued crisis triage g
 
 ## Key numbers
 
-### What the exam asked
-
-- **2025:** Disabling an ICD is legally permitted for capacitated dying patients declining life prolongation.
-- **2024:** Decision-making capacity requires understanding, appreciation, reasoning, and expressing a choice.
-- **2024:** Breaking bad news follows SPIKES: Setting, Perception, Invitation, Knowledge, Emotions, Strategy.
-- **2023:** For incapacitated dying patients, follow directives, proxy, committee, or close person's affidavit.
-- **2023:** In hospital, the Dying Patient Act "responsible physician" is the department or unit director.
-- **2023:** Before stopping dialysis in a capacitated patient, verify the refusal is not depression.
-- **2022:** In final-stage dying patients, withholding emergency care (e.g. hyperkalemia) is allowed unless requested.
-- **2020:** Scarce-ventilator triage prioritizes premorbid function, comorbidities, and biological age over chronological age.
-
 | Number | What it means | Asked? |
 | --- | --- | --- |
 | ≤ 6 months | Dying Patient Act life-expectancy cutoff despite treatment | 2025, 2023, 2022 |

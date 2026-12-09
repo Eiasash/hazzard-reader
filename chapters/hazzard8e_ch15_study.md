@@ -308,14 +308,6 @@ Improving emergency care for older adults does not require building a dedicated 
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026, 2024, 2023:** AMT4 asks age, birth date, place, and year, never name or depression.
-- **2026:** Suspected caregiver neglect requires mandatory reporting to police or a welfare officer.
-- **2024:** CAM requires acute fluctuating course and inattention; disorientation alone cannot diagnose delirium.
-- **2023:** ED delirium is mostly hypoactive, often missed, and linked to post-discharge depression.
-- **2020:** Post-ED decline reflects prior dependence, recent hospitalization, memory/vision loss, and polypharmacy.
-
 | Number | What it means | Asked? |
 | --- | --- | --- |
 | ≥24 h | Minimum admission for suspected neglect needing inpatient care | 2026 |
@@ -340,6 +332,7 @@ Improving emergency care for older adults does not require building a dedicated 
 | 25% | Trauma admissions occurring in adults >65 | — |
 | 33% (>65); 50% (>80) | Annual fall incidence in older adults | — |
 | 36%–50% | 1-year recurrent fall, ED revisit, or death post-fall | — |
+| CAM (2 core + 1) | Requires acute fluctuating course and inattention; disorientation alone cannot diagnose delirium | 2024 |
 
 <p class="section-sources">Sources: <a href="?chapter=15#p207">Hazzard pp. 207–219</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-be0342d1614ce894a9a67d87,mcq-632ba530eb4611e16d60adfe,mcq-c67df43fb4f95364375f911d,mcq-e3a98b6ee3b58c73a12e6ed4,mcq-8c8695c6e0e9292f086c2501,mcq-b345342fb42d42167d25ca2b,mcq-c040b7a76725684cad927088,mcq-65c8bffe42c22e000a778db8">Asked 8x · 2026, 2024, 2023, 2020</a></p>

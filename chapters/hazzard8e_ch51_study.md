@@ -412,15 +412,6 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026:** Denosumab does not bind bone; missed doses cause rebound vertebral fractures.
-- **2025:** Hyperthyroidism is a reversible secondary cause (check thyroxine, TSH); female sex is primary risk.
-- **2023:** Wrist, vertebral, or hip fragility fractures mandate drug therapy regardless of T-score; supplements alone fail.
-- **2022:** Prior vertebral fractures predict refracture; fragility fractures exclude skull, face, fingers, and toes.
-
-### Key thresholds and drugs
-
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
 | Glucocorticoid sick-day rule | Chronic (>1 mo): fever ≥38.6 °C triples dose 3 d (>10 mg/d prednisone exempt); 100 mg IM if oral fails | [Ch. 97, p. 1532](?chapter=97#p1532) · 2026 |

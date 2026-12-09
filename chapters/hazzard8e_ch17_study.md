@@ -220,17 +220,6 @@ Social, cognitive, and functional risk factors drive substantial preventable hea
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026, 2025:** Mobile patients needing partial ADL help classify as Frail (*תשוש*), despite complex illness.
-- **2024:** Complex Nursing requires a permanent Nursing/Mentally Frail baseline plus tracheostomy or qualifying burden.
-- **2024:** Independent basic ADLs with psychiatric IADL needs indicate *נכה נפש* (*סל שיקום*), not Nursing.
-- **2023, 2022, 2021, 2020:** District geriatricians approve "Code"; pulmonology or ICU approves chronic ventilation.
-- **2023, 2022:** Health funds (*קופת חולים*) cover medications, tests, specialists, catheters, and hearing aids.
-- **2023:** Never assign permanent Nursing status during acute delirium or reversible decline.
-- **2022, 2020:** Mentally Frail (*תשוש נפש*) requires ambulation, full ADL help, and continuous supervision.
-- **2020:** Standard Nursing funding depends on both patient and adult children's income.
-
 | Number | What it means | Asked? |
 | --- | --- | --- |
 | Stage 3–4 | Pressure injury needing Complex Nursing (if Nursing baseline) | 2026, 2024 |

@@ -311,17 +311,6 @@ Cardiovascular aging lowers the threshold for overt disorders even when some fin
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026:** Diffuse interstitial myocardial fibrosis reflects normal aging; focal post-infarction scars are pathology. Largest hypertrophied cardiomyocytes are most stress-vulnerable.
-- **2025:** Left ventricular (LV) stiffness rises and diastolic relaxation slows. PR, QRS, and QT intervals prolong and aortic impedance rises; valvular stenosis is disease.
-- **2024:** Left atrial (LA) dilation, leftward electrocardiogram (ECG) axis shift, smaller LV cavity, shorter long axis, and rightward dilated aorta reflect aging; LV mass stays stable, atrial septum thickens.
-- **2023:** Senile cardiac amyloidosis and myocardial fibrosis impair diastolic filling, causing exertional dyspnea and leg edema.
-- **2022, 2021:** Trivial-to-mild central valvular regurgitation (including mitral) reflects annular dilation; pulse pressure widens.
-- **2020:** Coronary atheroma is always pathology; coronary dilation, Mönckeberg medial calcification, valve calcification/fat, and conduction fibrosis reflect aging.
-
-### Key thresholds and rules
-
 | Measure | Value | Page / Asked |
 | :--- | :--- | :--- |
 | Myocardial interstitial collagen | Approximately doubles on magnetic resonance imaging (MRI) (some studies mixed) | [p. 1117](?chapter=73#p1117) · 2026, 2023 |
@@ -348,7 +337,7 @@ Cardiovascular aging lowers the threshold for overt disorders even when some fin
 | Wall-motion abnormalities | Always abnormal (unexpected in 0.4% women, 0.5% men without coronary heart disease in CHS) | [p. 1124](?chapter=73#p1124) |
 | HF prevalence | >10% in older adults; HF with preserved ejection fraction (HFpEF) predominates | [p. 1125](?chapter=73#p1125) |
 | Maximal oxygen consumption (VO₂max) | Falls ~3%–8%/decade (3%–6% to age 40, >20% >70 years; ~40% ages 20–76) | [p. 1125](?chapter=73#p1125) |
-
+| Aortic impedance & pulse pressure | Aortic impedance rises and pulse pressure widens with arterial stiffening; PR, QRS, and QT prolong | [p. 1121](?chapter=73#p1121), [p. 1130](?chapter=73#p1130) · 2025, 2022, 2021 |
 
 <p class="section-sources">Sources: <a href="?chapter=73#p1116">Hazzard pp. 1116–1131</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9cd512aa5d4da9861ca5104a,mcq-f6a934085589d01c76d9730c,mcq-16df878cdfb1631a3395a00d,mcq-d852902c476364b525be2fb0,mcq-f121837cfb50e262575eef98,mcq-658204486ccbe771d799fa34,mcq-5eb797ed9d3cec22b634c30d">Asked 7x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

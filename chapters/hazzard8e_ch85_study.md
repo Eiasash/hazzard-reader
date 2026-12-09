@@ -551,13 +551,6 @@ For bleeding ulcers on low-dose aspirin, clarify the indication. The book resume
 
 ## Key numbers
 
-### What the exam asked
-
-- **2024:** Calcium channel blockers (amlodipine) lower LES pressure, sustaining GERD despite PPI therapy.
-- **2021:** Older GERD shifts from heartburn to nonspecific symptoms (vomiting, anemia, anorexia, dysphagia, weight loss).
-- **2021:** Long-term PPIs raise hip, wrist, and spine fracture risk without worsening Barrett neoplasia.
-- **2021:** Long-term PPIs (e.g. esomeprazole) increase *Clostridioides difficile* infection risk alongside antibiotics and hospitalization.
-
 | Number | What it means | Asked? |
 |---|---|---|
 | 76% → 24% | Heartburn drops young to very old in esophagitis | 2021 |

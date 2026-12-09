@@ -266,13 +266,6 @@ AABB transfusion cutoff in general population | 7 | p. 1480
 
 ## Key numbers
 
-### What the exam asked
-
-- **2024:** Treat active infection before starting erythropoietin in CKD; normal LDH excludes mechanical hemolysis.
-- **2022:** Post-hip-fracture normocytic anemia reflects acute blood loss and hemodilution, not immediate iron deficiency.
-- **2022:** Stable asymptomatic CKD anemia with replete iron stores needs monitoring only, not pharmacotherapy.
-- **2020:** Sepsis drives IL-6 and hepcidin, trapping iron; treat the infection rather than giving iron.
-
 | Number | What it means | Asked? |
 | --- | --- | --- |
 | eGFR <30 mL/min/1.73 m² | Renal EPO deficiency anemia almost always present below this threshold | 2024 |

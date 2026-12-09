@@ -157,15 +157,6 @@ Traffic Ordinance §12B requires reporting patients aged 16 or older to the Medi
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026:** Supported decision-maker receives medical info and aids capable adults, not incapacitated ones.
-- **2026:** Report chronic driving-impairing conditions (e.g. continuous oxygen) or sudden-incapacitation risks to *מרב״ד*.
-- **2026:** Enduring power of attorney requires filing an activation request and the attorney's signature.
-- **2025:** Medical power of attorney signs before clinician/social worker; enduring POA requires trained lawyer.
-- **2023:** Dementia with impaired judgment refusing driving cessation mandates *מרב״ד* reporting over confidentiality.
-- **2021:** Internal medicine specialists may complete guardianship medical certificates without geriatric consultation.
-
 | Number | What it means | Asked? |
 | --- | --- | --- |
 | ~3 business days | Typical Administrator General confirmation time to activate enduring POA | 2026 |
@@ -177,6 +168,8 @@ Traffic Ordinance §12B requires reporting patients aged 16 or older to the Medi
 | 3 physicians | Signatures allowing emergency treatment without patient or surrogate consent | — |
 | 5 exceptions | Confidentiality exceptions (third-party danger, mandatory reporting, court order) | — |
 | 8 proof sources | Sources establishing standard of care in malpractice claims | — |
+| Continuous oxygen | Chronic driving-impairing condition or sudden-incapacitation risk requiring Medical Institute for Road Safety report | 2026 |
+| Activation request | Enduring POA activation requires filing a request and the attorney-in-fact's signature | 2026 |
 
 <p class="section-sources">Sources: <a href="?chapter=26#p361">Hazzard pp. 361–368</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9976242ecf825d241593f4bd,mcq-b057a2ce63d661c48b469edf,mcq-ecd64ab60c729ac9474151bc,mcq-7425037b62dd263eb00a7790,mcq-892e75ca458f60b67b249129,mcq-2a733ae05cc2358d92d04f65">Asked 6x · 2026, 2025, 2023, 2021</a></p>
