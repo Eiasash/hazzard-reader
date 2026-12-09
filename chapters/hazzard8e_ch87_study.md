@@ -266,12 +266,12 @@ Never prescribe antidiarrheals for watery leakage in dementia until a **digital 
 **Ogilvie syndrome stepwise management**
 
 ```flow
-Post-op or acutely ill distension with cecum ≥10 cm -> suspect Ogilvie syndrome (p. 1362)
+Post-op or acutely ill distension with cecum ≥10 cm: suspect Ogilvie syndrome (p. 1362)
 Start NPO, rectal flatus tube, and replete potassium and magnesium (p. 1362)
 Dilatation persists without mechanical obstruction or cardiac contraindication? (p. 1362)
 yes: Give neostigmine -> endoscopic decompression if dilatation persists (p. 1362)
 no: Perform endoscopic decompression if dilatation persists (p. 1362)
-After initial resolution -> give PEG to reduce recurrence (p. 1362)
+After initial resolution: give PEG to reduce recurrence (p. 1362)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=87#p1356">Hazzard p. 1356</a>, <a href="?chapter=87#p1361">p. 1361–1363</a>, <a href="?chapter=87#p1365">p. 1365</a>, <a href="?chapter=87#p1376">p. 1376–1377</a>; <a href="?chapter=84#p1310">Ch. 84 p. 1310–1311</a>; <a href="?chapter=87#book-table-87-3">Table 87-3</a>; ASGE 2020; Harrison 22e p. 2590.</p>
@@ -501,7 +501,7 @@ Hazzard's treatment algorithm clears impaction first, stops culprit drugs, and o
 **Impaction and outlet-delay stepwise flow**
 
 ```flow
-Suspect fecal impaction or rectal outlet delay -> perform DRE first and exclude clinical or radiologic colonic obstruction (if obstructed, give daily arachis oil retention enemas before any oral laxative, p. 1378) (pp. 1364, 1378)
+Suspect fecal impaction or rectal outlet delay: perform DRE first and exclude clinical or radiologic colonic obstruction (if obstructed, give daily arachis oil retention enemas before any oral laxative, p. 1378) (pp. 1364, 1378)
 Without obstruction, does DRE show predominant rectal outlet delay without hard stool (rather than hard rectal or proximal colonic impaction) (pp. 1376–1379)?
 yes: Step from glycerin to bisacodyl suppositories 15–30 min after breakfast (pp. 1377, 1379)
 no: Hard impaction: clear firm rectal impaction manually plus tap-water enemas (never soapsuds), or clear proximal colonic impaction with oral PEG 0.5–2 L/day when toilet access is easy -> maintain with senna plus an osmotic laxative (pp. 1376, 1378)

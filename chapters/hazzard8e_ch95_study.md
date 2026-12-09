@@ -49,12 +49,12 @@ The original International Prognostic Scoring System (IPSS) stratified MDS into 
 | Very high | >6.0 | 0.8 years / 0.7 years |
 
 ```chart
-type: line
+type: bar
 title: Median overall survival by MDS IPSS-R risk group (years)
-Very low (<=1.5) | 8.8 | p. 1485
-Low (>1.5 to 3.0) | 5.3 | p. 1485
-Intermediate (>3.0 to 4.5) | 3.0 | p. 1485
-High (>4.5 to 6.0) | 1.6 | p. 1485
+Very low (≤1.5) | 8.8 | p. 1485
+Low (>1.5–3.0) | 5.3 | p. 1485
+Intermediate (>3.0–4.5) | 3.0 | p. 1485
+High (>4.5–6.0) | 1.6 | p. 1485
 Very high (>6.0) | 0.8 | p. 1485
 ```
 
@@ -313,10 +313,10 @@ Serum immunofixation (SIFE) confirms protein clonality and immunoglobulin class.
 **Algorithm — classifying a monoclonal protein into MGUS, smoldering, or multiple myeloma (p. 1502)**
 
 ```flow
-Monoclonal protein found via SPEP, immunofixation, 24-h urine studies, or serum free light chains (p. 1501) -> Evaluate for attributable CRAB end-organ damage (CBC, metabolic panel, advanced bone imaging) and bone marrow plasma cells (p. 1503)
-Attributable CRAB damage OR >=60% clonal marrow plasma cells present (p. 1503)?
+Monoclonal protein found (SPEP, immunofixation, 24-h urine, or serum free light chains): evaluate for attributable CRAB end-organ damage and bone marrow plasma cells (pp. 1501, 1503)
+Attributable CRAB damage OR ≥60% clonal marrow plasma cells present (p. 1503)?
 yes: Active multiple myeloma requiring systemic therapy, bone protection, and infection prophylaxis (p. 1504)
-no: If serum M-protein <30 g/L and marrow <10% classify as MGUS (monitor every 6–12 mo), if >=30 g/L, urine >=500 mg/24 h, or marrow 10%–<60% classify as smoldering myeloma (monitor every 3–6 mo) (p. 1503)
+no: If serum M-protein <30 g/L and marrow <10% classify as MGUS (monitor every 6–12 mo), if ≥30 g/L, urine ≥500 mg/24 h, or marrow 10%–<60% classify as smoldering myeloma (monitor every 3–6 mo) (p. 1503)
 ```
 
 > Current practice (not the book): In AQUILA, subcutaneous daratumumab reduced progression to active myeloma or death versus active monitoring in high-risk smoldering myeloma.

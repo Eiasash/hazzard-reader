@@ -105,7 +105,7 @@ Treat newly diagnosed ITP (`<3 months`) when platelets are `<30 × 10⁹/L` with
 **Algorithm — isolated thrombocytopenia and primary ITP workup (p. 1514)**
 
 ```flow
-Isolated thrombocytopenia (<100 x 10^9/L) (p. 1514) -> Review smear for EDTA clumping, redraw in citrate if present (p. 1515) -> Order CBC, reticulocytes, CMP, smear, HIV, HCV, and review drugs (p. 1514) -> Newly diagnosed primary ITP (<3 months) with platelets <30 x 10^9/L (p. 1514)?
+Isolated thrombocytopenia (<100 × 10⁹/L): review smear for EDTA clumping (redraw in citrate if present) (pp. 1514–1515) -> Order CBC, reticulocytes, CMP, smear, HIV, HCV, and review drugs (p. 1514) -> Newly diagnosed primary ITP (<3 months) with platelets <30 × 10⁹/L (p. 1514)?
 yes: Start prednisone 0.5 to 2.0 mg/kg/day or dexamethasone 40 mg/day for 4 days, monitor steroid toxicities (p. 1514)
 no: Manage secondary cause or monitor, reserve bone marrow exam for other unexplained cytopenias (p. 1514)
 ```
@@ -221,7 +221,7 @@ When DVT is **likely (`≥2`)**, perform CUS first. If CUS is negative, measure 
 **Algorithm — outpatient DVT evaluation using Wells score (p. 1517)**
 
 ```flow
-Suspected outpatient DVT (p. 1517) -> Calculate two-level Wells DVT score (p. 1517) -> Wells DVT likely (score >=2) (p. 1517)?
+Suspected outpatient DVT: calculate two-level Wells DVT score (p. 1517) -> Wells DVT likely (score ≥2) (p. 1517)?
 yes: Perform compression US first, if negative check D-dimer and repeat US in 1 week if positive (p. 1518)
 no: Measure D-dimer first, negative excludes DVT, positive requires compression US (p. 1517)
 ```

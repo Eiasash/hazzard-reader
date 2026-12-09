@@ -116,11 +116,11 @@ Chronic baseline factors modify rehabilitation goals rather than barring admissi
 **Pre-rehabilitation evaluation and candidacy flow**
 
 ```flow
-Identify disability cause and comorbidities -> separate dyspnea vs joint pain (p. 820)
+Identify disability cause and limiting comorbidities (e.g., separate dyspnea vs joint pain) (p. 820)
 Screen SPPB (5 chair stands, gait, balance) and 4-week Life-Space (p. 820)
 Assess MoCA, GDS, motivation, social support, and finances (p. 821)
 Delirium, hemodynamic instability, acute infection, or occult fracture? (p. 821)
-yes: May delay active rehab -> treat acute illness and reassess (p. 821)
+yes: Acute illness may delay active rehab: treat the precipitant first and reassess candidacy (p. 821)
 no: Adapt goals for cognitive decline or frequent short COPD walks (p. 821)
 Match inpatient center, nursing facility, or home care to needs (p. 822)
 ```

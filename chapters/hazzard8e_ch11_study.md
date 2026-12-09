@@ -100,7 +100,7 @@ Low-dose computed tomography (CT) lowered lung cancer mortality after **6 years*
 
 False positives and harms are common. In NLST, 39% of screened participants had a positive scan, and **96%** were false positives. Invasive-procedure complications reached 1 in 5 older adults. Overdiagnosis ranged from 3% to 9%.
 
-Hazzard advises annual low-dose CT for >=30-pack-year smokers or those who quit within **15 years**. Screening starts at age 55 and continues to ages 74 to 80, depending on the society. Stop after 15 smoke-free years, when comorbidities preclude curative treatment, or when life expectancy is under 10 years. Always discuss false-positive nodules, repeat scans, and invasive follow-up beforehand.
+Hazzard advises annual low-dose CT for ≥30-pack-year smokers or those who quit within **15 years**. Screening starts at age 55 and continues to ages 74 to 80, depending on the society. Stop after 15 smoke-free years, when comorbidities preclude curative treatment, or when life expectancy is under 10 years. Always discuss false-positive nodules, repeat scans, and invasive follow-up beforehand.
 
 > Current practice (not the book): Israel offers low-dose chest computed tomography at ages 60–74 with at least 20 pack-years. Eligible adults smoke or quit within 15 years, repeating negative scans every two years.
 
@@ -125,7 +125,7 @@ Lung low-dose CT (heavy smokers) | 6 | p. 163
 | Breast | ~11 years (9.5 years cost-effective) | Life expectancy <10 years | Biennial mammography ages 50–74 |
 | Colorectal | ~10 years | Age >85 or life expectancy <10 years | Annual FOBT ages 50–74 |
 | Cervical | 2–7 years (ages 30–59) | Age >65 with adequate negative history | Not listed |
-| Lung | 6 years | 15 smoke-free years or unfit for surgery | Low-dose CT ages 60–74 (>=20 pack-years) |
+| Lung | 6 years | 15 smoke-free years or unfit for surgery | Low-dose CT ages 60–74 (≥20 pack-years) |
 | Prostate | >10 years | Routine screening advised against | Routine PSA screening advised against |
 
 <p class="section-sources">Sources: <a href="?chapter=11#p160">Hazzard pp. 160–164</a>, <a href="?chapter=11#book-table-11-1">Table 11-1</a>, <a href="?chapter=11#book-figure-11-1">Figure 11-1</a>; <a href="?chapter=8#p119">pp. 119</a>, <a href="?chapter=89#p1395">1395–1396</a>, <a href="?chapter=99#p1561">1561</a>; <a href="https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/">Israel MoH (mammography)</a>; <a href="https://www.gov.il/BlobFolder/policy/mr12-2014/he/files_circulars_mr_mr12_2014.pdf#page=2">Israel MoH (colorectal)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40158525/">COLONPREV (Castells, Lancet 2025)</a>; <a href="https://www.gov.il/BlobFolder/policy/mtr01-2026/he/files_circulars_mtr_mtr01-2026.pdf#page=3">Israel MoH 1/2026 (lung)</a>; <a href="https://www.gov.il/BlobFolder/reports/prostate-cancer-2024/he/files_publications_units_ICDC_prostate-cancer-2024.pdf#page=3">Israel MoH (prostate)</a></p>
@@ -216,11 +216,11 @@ With RZV, any injection-site pain occurred in 78% and myalgia or fatigue in 45%,
 
 | Vaccine | Hazzard recommendation | Israeli Ministry of Health |
 | :--- | :--- | :--- |
-| Pneumococcal | PCV13 then PPSV23 after 6–12 months (minimum 8 weeks) | Single PCV20 at >=65 (>=18 with risk) |
-| Influenza | Annual >=6 months; high-dose **24.2%** more effective >=65 | Annual >=6 months; high-dose beneficial >=65 |
-| Tetanus / Pertussis | 1 Tdap >=65 if none since 19, then Td every 10 years | 1 Tdap anytime if unvaccinated, then Td/Tdap every 10 years |
-| Herpes zoster | 2 RZV doses (2–6 months apart); ZVL listed >=60 | 2 RZV doses >=50 (covered >=65) or >=18 high-risk |
-| RSV | Not in book | Shared decision >=60; eligible 18–59 if high-risk |
+| Pneumococcal | PCV13 then PPSV23 after 6–12 months (minimum 8 weeks) | Single PCV20 at ≥65 (≥18 with risk) |
+| Influenza | Annual ≥6 months; high-dose **24.2%** more effective ≥65 | Annual ≥6 months; high-dose beneficial ≥65 |
+| Tetanus / Pertussis | 1 Tdap ≥65 if none since 19, then Td every 10 years | 1 Tdap anytime if unvaccinated, then Td/Tdap every 10 years |
+| Herpes zoster | 2 RZV doses (2–6 months apart); ZVL listed ≥60 | 2 RZV doses ≥50 (covered ≥65) or ≥18 high-risk |
+| RSV | Not in book | Shared decision ≥60; eligible 18–59 if high-risk |
 | Meningococcal | Risk-based in adults (asplenia, complement, HIV, exposure) | Risk-based |
 
 <p class="section-sources">Sources: <a href="?chapter=11#p165">Hazzard p. 165</a>; <a href="?chapter=3#p60">pp. 60–61</a>, <a href="?chapter=81#p1255">1255–1256</a>, <a href="?chapter=105#p1690">1690</a>, <a href="?chapter=107#p1728">1728–1729</a>; Harrison 22e pp. 1004, 1118, 1594; DiazGranados, NEJM 2014; <a href="https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/pneumonia-vaccine/">Israel MoH (pneumococcal)</a>; <a href="https://www.gov.il/BlobFolder/policy/influenza/he/files_publications_units_epidemiology_vaccine_guidelines_360_Influenza.pdf">Israel MoH (influenza)</a>; <a href="https://www.gov.il/BlobFolder/policy/dtap/he/files_publications_units_epidemiology_vaccine_guidelines_200_DTaP.pdf#page=5">Israel MoH (Tdap)</a>; <a href="https://www.gov.il/BlobFolder/policy/herpeszoster/he/files_publications_units_epidemiology_vaccine_guidelines_290_HerpesZoster.pdf#page=3">Israel MoH (zoster)</a>; <a href="https://www.gov.il/BlobFolder/policy/rsv-vaccine/he/files_publications_units_epidemiology_vaccine_guidelines_380_RSV_vaccine.pdf#page=8">Israel MoH (RSV)</a></p>
@@ -259,8 +259,8 @@ Major depression affects 2% of adults older than 55, and 14% report depressive s
 
 | Domain | Screening / Tool (<a href="?chapter=11#book-table-11-3">Table 11-3</a>) | Action threshold / Target |
 | :--- | :--- | :--- |
-| Nutrition | Weight, MNA, MST, food-insecurity screen | Weight loss **>=5%** in 6–12 months; Mediterranean diet |
-| Physical activity | Readiness & barrier assessment | **>=150 min/week** moderate (or >=75 min vigorous) + strength/balance |
+| Nutrition | Weight, MNA, MST, food-insecurity screen | Weight loss **≥5%** in 6–12 months; Mediterranean diet |
+| Physical activity | Readiness & barrier assessment | **≥150 min/week** moderate (or ≥75 min vigorous) + strength/balance |
 | Social health | Abbreviated Berkman–Syme index; UCLA 3-item scale | Identify loneliness; address sensory or mobility barriers |
 | Depression | PHQ-2 or PHQ-9 | Positive screen triggers clinical evaluation and follow-up |
 
@@ -301,7 +301,7 @@ Antidepressants such as venlafaxine and mirtazapine require ongoing review of be
 | :--- | :--- | :--- |
 | Tobacco | Any smoking at any age | Advise quit attempt, counseling, and pharmacotherapy |
 | Alcohol | **>7 drinks/week** or binge drinking | Brief counseling; refer dependent users (consider naltrexone) |
-| Body mass index | BMI <19 carries higher mortality >70 than BMI >35; >=30 obesity | Avoid lean-mass loss; target function and obesity comorbidities |
+| Body mass index | BMI <19 carries higher mortality >70 than BMI >35; ≥30 obesity | Avoid lean-mass loss; target function and obesity comorbidities |
 | Benzodiazepines & opioids | AGS Beers avoid; perioperative opioid stop | Taper unneeded benzodiazepines; recognize tramadol withdrawal |
 
 <p class="section-sources">Sources: <a href="?chapter=11#p168">Hazzard pp. 168–169</a>; <a href="?chapter=23#p319">pp. 319</a>, <a href="?chapter=52#p788">788</a>; AGS Beers Criteria 2023, <a href="?chapter=articles#law-card-ima-article-beers-2023">Table 2, pp. 2059–2060</a></p>
@@ -340,19 +340,19 @@ Prevention in this setting shifts toward **immediate comfort** and function, inc
 | >9.5 years | Life expectancy for cost-effective biennial mammography | 2024 |
 | 40 dB | Pure-tone audioscope level for hearing screening | 2024 |
 | >10 years | Minimum life expectancy for colorectal/cancer screening benefit | 2024, 2022 |
-| >=65 years | Continue diabetes screening; routine pneumococcal and Tdap age cutoff | 2024, 2023 |
-| 6–12 months (min 8 wk) | Interval from single PCV13 to PPSV23 in COPD/age >=65 | 2023 |
+| ≥65 years | Continue diabetes screening; routine pneumococcal and Tdap age cutoff | 2024, 2023 |
+| 6–12 months (min 8 wk) | Interval from single PCV13 to PPSV23 in COPD/age ≥65 | 2023 |
 | 1 / 5 / 10 years | Colorectal screening: annual FOBT/FIT, sigmoidoscopy q5y, colonoscopy q10y | — |
 | Age 65 (3 neg / 10 yr) | Stop cervical screening after 3 cytology or 2 HPV tests | — |
-| >=30 pack-yr, <15 yr quit | Lung CT screening criteria; benefit appears at 6 years | — |
+| ≥30 pack-yr, <15 yr quit | Lung CT screening criteria; benefit appears at 6 years | — |
 | 1–5 years (1–3 intensive) | Time to benefit for antihypertensive therapy | — |
 | 2.5 years (<3 mo post-MI) | Time to benefit for statins (primary vs secondary) | — |
 | 8–15 years | Time to benefit for intensive glycemic control | — |
 | 6–8 weeks | Time to benefit for antidepressant therapy | — |
-| 2 doses, 2–6 months | RZV schedule (91% zoster, 89% PHN efficacy at >=70) | — |
-| 24.2% | Higher efficacy of high-dose influenza vaccine at age >=65 | — |
-| Every 10 years | Td booster interval after single Tdap at age >=65 | — |
-| >=5% in 6–12 months | Unintentional weight loss warranting clinical evaluation | — |
+| 2 doses, 2–6 months | RZV schedule (91% zoster, 89% PHN efficacy at ≥70) | — |
+| 24.2% | Higher efficacy of high-dose influenza vaccine at age ≥65 | — |
+| Every 10 years | Td booster interval after single Tdap at age ≥65 | — |
+| ≥5% in 6–12 months | Unintentional weight loss warranting clinical evaluation | — |
 | BMI <19 kg/m² | Carries higher mortality at age >70 than BMI >35 | — |
 | >7 drinks/week | Exceeds moderate alcohol intake in older adults | — |
 

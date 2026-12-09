@@ -75,7 +75,7 @@ Short focal stenoses respond well to angioplasty and stenting. Long occlusions d
 **Algorithm — peripheral arterial disease evaluation and management (p. 1210)**
 
 ```flow
-Suspected PAD (p. 1210) -> Measure resting ABI, check foot neuromotor function if severe ischemia (p. 1210) -> Smoking cessation, supervised exercise (30 min 3x/wk), antiplatelet, high-potency statin (p. 1211) -> Limiting claudication after exercise trial or rest pain/tissue loss (p. 1212)?
+Suspected PAD: measure resting ABI and check foot neuromotor function if severe ischemia (p. 1210) -> Smoking cessation, supervised exercise (30 min 3×/wk), antiplatelet, and high-potency statin (p. 1211) -> Limiting claudication after exercise trial or rest pain/tissue loss (p. 1212)?
 yes: Noninvasive imaging (DUS, CTA, MRA), endovascular first or open bypass (p. 1212)
 no: Continue medical and exercise therapy, consider cilostazol (p. 1211)
 ```
@@ -221,12 +221,12 @@ Medical therapy targets smoking cessation, blood pressure (**<130/<80 mm Hg**), 
 | ≥7.0 cm | 30% |
 
 ```chart
-type: line
+type: bar
 title: Upper-bound annual AAA rupture risk by diameter (%)
-<4 cm (0% to 0.5%) | 0.5% | p. 1215
-4.0 to 4.9 cm (0.5% to 1.5%) | 1.5% | p. 1215
-5.0 to 5.9 cm (1% to 11%) | 11% | p. 1215
-6.0 to 6.9 cm (11% to 22%) | 22% | p. 1215
+<4 cm | 0.5% | p. 1215
+4.0–4.9 cm | 1.5% | p. 1215
+5.0–5.9 cm | 11% | p. 1215
+6.0–6.9 cm | 22% | p. 1215
 >7 cm | 30% | p. 1215
 ```
 

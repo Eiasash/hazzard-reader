@@ -182,7 +182,7 @@ Address reversible triggers before escalating drugs. Follow these nonpharmacolog
 **RLS evaluation and management algorithm**
 
 ```flow
-Evening leg urge relieved by movement -> diagnose RLS clinically and check ferritin (p. 652)
+Evening leg urge relieved by movement: diagnose RLS clinically and check serum ferritin (p. 652)
 Serum ferritin <75 µg/L (or <300 µg/L with malabsorption)? (p. 652)
 yes: Start iron replacement (reserve IV iron for malabsorption) (p. 652)
 no: Consider α2δ ligand first-line or cautious dopamine agonist (p. 652)
@@ -375,7 +375,7 @@ Nearly half of older adults take **over-the-counter (OTC) first-generation antih
 **Insomnia evaluation and treatment flow**
 
 ```flow
-Insomnia complaint -> review alerting/sedating drugs and 1-2 week sleep diary (p. 658)
+Insomnia complaint: review alerting or sedating drugs and a 1–2 week sleep diary (p. 658)
 Comorbid sleep disorder such as OSA suspected? (p. 658)
 yes: Obtain polysomnography alongside insomnia management (p. 658)
 no: Start CBT-I (sleep hygiene, stimulus control, sleep restriction, cognitive therapy) (p. 661)

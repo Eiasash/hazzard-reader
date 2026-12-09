@@ -181,11 +181,11 @@ Suppressed ADH reflects water excess or low solute intake (<50–100 mmol/L), as
 **Algorithm — evaluating hyponatremia by tonicity and renal diluting capacity (p. 586)**
 
 ```flow
-Low serum sodium detected -> Exclude hyperglycemia (+1.5 mEq/L per 100 mg/dL glucose >100) and severe hyperlipidemia or hyperproteinemia (p. 586)
-Measure urine osmolality or specific gravity to assess renal diluting capacity (p. 587)
+Low serum sodium (<135 mEq/L): exclude hyperglycemic translocation (+1.5 mEq/L per 100 mg/dL glucose >100) and normal-osmolality hyperlipidemia or hyperproteinemia (p. 586)
+Measure urine osmolality or specific gravity and assess fluid volume status (p. 587)
 Is urine osmolality inappropriately elevated rather than dilute (p. 587)?
-yes: Excess ADH likely, treat by volume status (hypovolemic 0.9% saline, SIADH hypertonic saline +/- loop diuretic, hypervolemic loop diuretic plus water restriction) keeping rise <=8 mEq/L per 24 h (p. 587)
-no: Dilute urine reflects water excess or low solute intake, may self-correct with frequent serum sodium checks (p. 587)
+yes: Excess ADH likely — match severity and volume status: in mild asymptomatic cases (130–135 mEq/L), stopping offending drugs or mild fluid restriction has unclear benefit; in severe symptomatic emergency (keep rise ≤8 mEq/L in first 24 h), treat hypovolemia with 0.9% saline, concentrated-urine SIADH with hypertonic saline ± loop diuretic, and hypervolemia with high-dose loop diuretic plus water restriction, checking serum Na frequently (p. 587)
+no: Dilute urine reflects water excess or low solute intake and may self-correct without specific intervention; monitor serum sodium frequently in the first 24 h (p. 587)
 ```
 
 **Hyponatremia causes, clues, and management by volume status**
@@ -193,7 +193,7 @@ no: Dilute urine reflects water excess or low solute intake, may self-correct wi
 | Volume status | Causes and diagnostic clues | Book management |
 |---|---|---|
 | Hypovolemic | Gastrointestinal losses, sweating, thiazides, salt-losing nephropathy; orthostasis, weight loss, urine sodium **<20–40 mmol/L** | **0.9% saline** (avoid over-rapid rise once dilute urine resumes) |
-| Euvolemic | SIADH (lung, CNS, malignancy, drugs, postoperative hypotonic fluids), endocrine deficits; serum osmolality <275 mOsm/kg, urine osmolality >100 mOsm/kg, urine sodium >30 mmol/L (off diuretics 1–2 weeks) | Hypertonic saline with or without a loop diuretic for concentrated urine; self-correction if already excreting dilute urine |
+| Euvolemic | SIADH (lung, CNS, malignancy, drugs, postoperative hypotonic fluids), endocrine deficits; serum osmolality <275 mOsm/kg, urine osmolality >100 mOsm/kg, urine sodium >30 mmol/L (off diuretics 1–2 weeks) | Mild asymptomatic (130–135 mmol/L): stopping offending drugs or mild fluid restriction has unclear benefit; severe symptomatic with high urine osmolality: hypertonic saline ± loop diuretic (keep rise ≤8 mmol/L in 24 h); dilute urine may self-correct (p. 587) |
 | Hypervolemic | Heart failure, cirrhosis, nephrotic syndrome; hypertension, peripheral or pulmonary edema | High-dose loop diuretic plus water restriction |
 
 ### Emergency correction limits
@@ -235,11 +235,11 @@ In pneumonia with poor oral intake, shock, and marked hypernatremia, treat the *
 **Algorithm — circulatory stabilization and water replacement in hypernatremia (p. 588)**
 
 ```flow
-Hypernatremia confirmed -> Check urine output (<20 mL/h and >600 mOsm/kg = extrarenal loss, >50–100 mL/h or <=300 mOsm/kg = renal loss) (p. 588)
-Estimate water deficit as 0.45 x weight (kg) x (Na/140 - 1) and limit sodium fall to approximately 8–10 mEq/L per 24 h (p. 588)
+Hypernatremia confirmed: check urine output (<20 mL/h and >600 mOsm/kg = extrarenal loss; >50–100 mL/h or ≤300 mOsm/kg = renal loss) (p. 588)
+Estimate water deficit as 0.45 × weight (kg) × (Na/140 − 1) and limit sodium fall to approximately 8–10 mEq/L per 24 h (p. 588)
 Is cardiovascular status compromised with hypotension or shock (p. 588)?
-yes: Give 0.9% saline first to restore intravascular volume, switch to hypotonic fluid once stabilized (p. 588)
-no: Moderate depletion gets 5% dextrose in 0.45% saline, stable deficit <3 L with safe swallow gets oral water, deficit >=3 L or unsafe swallow gets IV D5W (p. 588)
+yes: Give 0.9% saline first to restore intravascular volume, switching to hypotonic fluid once stabilized (p. 588)
+no: Stable deficit <3 L with safe swallow gets oral water; deficit ≥3 L or unsafe swallow gets IV D5W; moderate volume depletion gets initial 5% dextrose in 0.45% saline (half the free water per liter vs D5W), with serial serum Na monitoring (p. 588)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=39#p587">Hazzard p. 587–588</a>; Harrison 22e, pp. 351, 3016, 2025.</p>

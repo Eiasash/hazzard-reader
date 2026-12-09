@@ -129,7 +129,7 @@ If maximally tolerated methotrexate fails, add a bDMARD or tsDMARD rather than o
 
 ```flow
 DMARD-naive moderate-to-high activity RA: start oral methotrexate monotherapy without glucocorticoids (p. 1616) -> Switch to subcutaneous methotrexate if not at target for better bioavailability (p. 1615) -> At remission or low disease activity on maximally tolerated methotrexate (p. 1616)?
-yes: Continue full DMARD doses for >=6 months at target, taper only gradually if reduced (p. 1616)
+yes: Continue full DMARD doses for ≥6 months at target, taper only gradually if reduced (p. 1616)
 no: Add bDMARD or tsDMARD over triple therapy, switch class if biologic fails, avoid anti-TNF in NYHA III-IV HF (p. 1616)
 ```
 

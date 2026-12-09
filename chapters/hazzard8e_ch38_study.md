@@ -46,11 +46,11 @@ Higher baseline PSA also predicts 4-year AUR or surgery risk. At PSA up to 1.3 n
 - Worsening symptoms or α-blocker failure
 
 ```chart
-type: line
+type: bar
 title: Four-year acute urinary retention or surgery risk by baseline PSA (%)
-PSA up to 1.3 ng/mL | 7.8% | p. 556
-PSA 1.4 to 3.2 ng/mL | 13% | p. 556
-PSA 3.3 to 12 ng/mL | 20% | p. 556
+≤1.3 ng/mL | 7.8% | p. 556
+1.4–3.2 ng/mL | 13% | p. 556
+3.3–12 ng/mL | 20% | p. 556
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=38#p555">Hazzard pp. 555–558</a>, <a href="?chapter=38#book-table-38-1">Table 38-1</a>, <a href="?chapter=38#book-figure-38-2">Figures 38-2–38-3</a>.</p>
@@ -140,7 +140,7 @@ Pressure-flow voiding studies separate high-pressure, low-flow obstruction from 
 **Algorithm — preoperative urodynamics in frail men or neurologic disease (p. 562)**
 
 ```flow
-Frail older man (especially with Parkinson disease or spinal cord injury) desires surgery or fails medical therapy (p. 562) -> Perform filling cystometry and pressure-flow voiding study (p. 562)
+Frail older man (especially with Parkinson disease or spinal cord injury) desiring surgery or failing medical therapy: perform filling cystometry and pressure-flow voiding study (p. 562)
 Does pressure-flow study show high bladder pressure with low flow (BOO) and preserved detrusor function (p. 562)?
 yes: Confirmed bladder outlet obstruction without detrusor underactivity predicts best symptomatic relief from surgery (p. 568)
 no: Impaired detrusor contractility (such as DHIC) contributes to urgency and retention, expect smaller surgical benefit and counsel accordingly (p. 562)

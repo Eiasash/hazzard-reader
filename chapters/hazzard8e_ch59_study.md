@@ -351,11 +351,11 @@ Treating **hypertension** to systolic ≤130 mm Hg from age 40 is the only trial
 **Alzheimer pharmacotherapy and behavioral safety flow**
 
 ```flow
-Diagnosed AD dementia (not MCI) -> start low-dose AChEI; food eases GI upset (p. 911)
+Diagnosed AD dementia (not MCI): start low-dose AChEI with food to ease GI upset (p. 911)
 Bradycardia, AV block, syncope, weight loss, or AChEI intolerance? (p. 911)
 yes: Deprescribe AChEI; memantine may be first-line in moderate-to-severe AD (p. 911)
 no: Titrate gradually; adding memantine not shown superior to monotherapy (p. 911)
-Unable to recognize emergency actions -> arrange 24-hour supervision (p. 916)
+If unable to recognize emergency actions: arrange 24-hour supervision (p. 916)
 Agitation threatens safety or living situation? (p. 915)
 yes: Consider pharmacologic therapy alongside safety precautions (p. 915)
 no: Explore nonpharmacologic therapies first, tailored to intact domains (p. 915)
@@ -427,10 +427,10 @@ For pneumonia, antimicrobials prolonged mean survival by 273 days across oral, i
 **Advanced dementia comfort and feeding care flow**
 
 ```flow
-Assess decisional capacity regularly -> activate advance care planning when lost (p. 916)
-Swallowing difficulty develops -> consider modified diets and one-on-one feeding (p. 916)
-Avoid feeding tubes -> no survival, comfort, ulcer, infection, or aspiration benefit (p. 916)
-Care needs exceed social network -> consider palliative care, nursing home, or hospice (p. 916)
+Assess decisional capacity regularly: activate advance care planning when lost (p. 916)
+When swallowing difficulty develops: consider modified diets and one-on-one feeding (p. 916)
+Avoid feeding tubes: no survival, comfort, ulcer, infection, or aspiration benefit (p. 916)
+When care needs exceed social network: consider palliative care, nursing home, or hospice (p. 916)
 Meaningful social interaction or self-care lost? (p. 916)
 yes: Consider stopping AChEIs and memantine; simplify meds for comfort (p. 916)
 no: Continue symptom therapy and caregiver respite support (p. 916)
@@ -700,7 +700,7 @@ no: Continue symptom therapy and caregiver respite support (p. 916)
 </tbody>
 </table>
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Staging dementia by Clinical Dementia Rating or MoCA (From Ham's 8e, p. 172)</strong></p>
-<pre data-reader-metadata="hams-visual"><code class="language-flow">Mild impairment -&gt; CDR below 1 (per text) or MoCA 18–25 (Ham's 8e, p. 172)
-Moderate impairment -&gt; CDR 2 or MoCA 10–17 (Ham's 8e, p. 172)
-Severe impairment -&gt; CDR 3 or MoCA below 10 (Ham's 8e, p. 172)</code></pre>
+<pre data-reader-metadata="hams-visual"><code class="language-flow">Mild impairment: CDR below 1 (per text) or MoCA 18–25 (Ham's 8e, p. 172)
+Moderate impairment: CDR 2 or MoCA 10–17 (Ham's 8e, p. 172)
+Severe impairment: CDR 3 or MoCA below 10 (Ham's 8e, p. 172)</code></pre>
 </div>

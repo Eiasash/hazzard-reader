@@ -44,12 +44,12 @@ Including mental health disorders alters prevalence estimates and care planning 
 - 4 physical conditions: 37%
 
 ```chart
-type: line
+type: bar
 title: Depression prevalence in adults aged 50 to 74 by physical condition count (%)
-1 physical chronic condition | 14% | p. 607
-2 physical chronic conditions | 21% | p. 607
-3 physical chronic conditions | 30% | p. 607
-4 physical chronic conditions | 37% | p. 607
+1 condition | 14% | p. 607
+2 conditions | 21% | p. 607
+3 conditions | 30% | p. 607
+4 conditions | 37% | p. 607
 ```
 
 In high-income countries, **socioeconomic status (SES)** strongly affects the age at which multimorbidity begins. In a 2012 Scottish study (<a href="?chapter=41#book-figure-41-3">Figure 41-3</a>), people in the poorest areas developed MCC earlier. Their onset occurred 10 to 15 years earlier on average than peers in the most affluent neighborhoods. Low SES in that study was particularly linked to mental health disorders co-occurring with MCC.

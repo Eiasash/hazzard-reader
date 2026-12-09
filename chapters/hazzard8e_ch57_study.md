@@ -118,12 +118,12 @@ Delirium presents abruptly with disorientation, inattention, reduced awareness, 
 **Delirium and reversible cognitive work-up flow**
 
 ```flow
-Rapid onset + altered consciousness -> suspect delirium first (p. 862)
+Rapid onset with altered consciousness: suspect delirium first (p. 862)
 Treat acute medical trigger in supportive setting; defer dementia label (p. 862)
 Review anticholinergic and blood-brain barrier-crossing drugs (p. 861)
 Screen depression (11–30%) and thyroid disease (<75 yr risk) (p. 861)
 Check B vitamins, diabetes, CKD, COPD, and sleep apnea (p. 860)
-Persistent functional decline after medical care -> evaluate for dementia (p. 862)
+Persistent functional decline after acute medical care: evaluate for dementia (p. 862)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=57#p856">Hazzard p. 856–862</a>; Lancet Commission (2024); SPRINT MIND (Harrison 22e p. 3489); <a href="https://www.nice.org.uk/guidance/ng97/chapter/Recommendations">NICE NG97 (2018)</a>.</p>
@@ -347,7 +347,7 @@ Limbic-predominant age-related TDP-43 encephalopathy (LATE) mimics amnestic AD. 
 **FTLD, PPA, and movement syndrome flow**
 
 ```flow
-Insidious behavioral, language, or atypical motor decline beginning around age 60 -> evaluate for frontotemporal lobar degeneration (FTLD) spectrum syndromes (p. 873)
+Insidious behavioral, language, or atypical motor decline around age 60: evaluate for frontotemporal lobar degeneration (FTLD) spectrum syndromes (p. 873)
 Is progressive behavioral/personality change the dominant early syndrome (rather than isolated primary progressive aphasia or an FTLD movement disorder) (pp. 873–874)?
 yes: Behavioral-variant FTD: disinhibition, apathy, lost empathy, compulsions, and hyperorality define possible bvFTD -> frontotemporal imaging atrophy or pathogenic mutation defines probable bvFTD (p. 873)
 no: Classify language or movement FTLD syndrome: isolated early language loss is PPA — labored agrammatic PNFA (tau), lost word meaning semantic dementia (TDP-43), or word-finding pauses + poor sentence repetition + intact single words logopenic PPA; early falls + vertical gaze palsy suggests PSP; asymmetric apraxia + alien limb suggests CBS (pp. 873–874)

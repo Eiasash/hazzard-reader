@@ -18,10 +18,10 @@ Older adults are the fastest-growing population group. Their numbers grow faster
 
 **Global older adult population growth and 2050 projections**
 
-| Region (ages 65–79 / 80+) | 2000 -> 2020 (millions) | 2050 projected (millions) |
+| Region (ages 65–79 / 80+) | 2000 → 2020 (millions) | 2050 projected (millions) |
 | --- | --- | --- |
-| Developed countries | 171 (134 / 37) -> 238 (173 / 65) | 327 (206 / 121) |
-| Developing countries | 249 (215 / 34) -> 476 (396 / 80) | 1,175 (870 / 305) |
+| Developed countries | 171 (134 / 37) → 238 (173 / 65) | 327 (206 / 121) |
+| Developing countries | 249 (215 / 34) → 476 (396 / 80) | 1,175 (870 / 305) |
 
 Planning depends on population scale and internal age structure. Between 2000 and 2050, the **80-or-older segment triples** in developed countries and grows nearly ninefold in developing ones. An older population of 1,175 million creates vastly different demands than the same share in a small nation. Still, population growth does not imply every older adult needs a geriatrician.
 

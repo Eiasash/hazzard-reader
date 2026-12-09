@@ -94,7 +94,7 @@ The physical phenotype also carries three clinical drawbacks. Its criteria omit 
 
 ```flow
 Assess unintentional weight loss (>4.5 kg/yr) and self-reported exhaustion (p. 620)
-Evaluate weekly activity (<383 men, <270 women kcal/wk) -> test strength and gait (p. 620)
+Evaluate weekly physical activity (<383 kcal/wk men, <270 kcal/wk women) (p. 620)
 Measure grip (lowest 20% by sex/BMI) and 4.6-m walk (slowest 20% by sex/height) (p. 620)
 Three or more of five criteria met? (p. 621)
 yes: Classify as frail; linked to disability even without an acute precipitant (p. 619)
@@ -339,7 +339,7 @@ Transcatheter aortic valve replacement and cardiac surgery carry higher mortalit
 
 ```flow
 Assess cognition in older adult with physical frailty (p. 627)
-Exclude Alzheimer disease, other dementias, and neurologic disease -> rate CDR (p. 627)
+Exclude Alzheimer disease, other dementias, and neurologic disease, and rate Clinical Dementia Rating (CDR) (p. 627)
 Physical frailty plus MCI (CDR 0.5) without dementia? (p. 627)
 yes: Classify cognitive frailty; physical frailty suggested to precede onset (p. 627)
 no: Dementia excludes label; frailty still heightens dementia risk (p. 627)

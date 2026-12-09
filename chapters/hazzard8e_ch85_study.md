@@ -64,24 +64,24 @@ Older patients with reflux esophagitis report fewer typical symptoms. One cohort
 
 **Declining frequency of reflux symptoms with advancing age**
 
-| Symptom | Mean age 37 -> 59 -> 77 -> 88 | p value |
+| Symptom | Mean age 37 → 59 → 77 → 88 | p value |
 |---|---|---|
-| Heartburn or acid reflux | 76% -> 65% -> 46% -> 24% | < 0.0001 |
-| Epigastric pain | 56% -> 48% -> 34% -> 28% | < 0.0001 |
-| Indigestion syndrome | 23% -> 29% -> 14% -> 7% | 0.0004 |
-| Vomiting | 4% -> 6% -> 19% -> 30% | < 0.0001 |
-| Anemia | 0% -> 2% -> 13% -> 21% | < 0.0001 |
-| Anorexia | 0% -> 2% -> 9% -> 15% | < 0.0001 |
-| Dysphagia | 0% -> 0% -> 5% -> 12% | < 0.0001 |
-| Weight loss | 1% -> 3% -> 8% -> 10% | < 0.007 |
+| Heartburn or acid reflux | 76% → 65% → 46% → 24% | < 0.0001 |
+| Epigastric pain | 56% → 48% → 34% → 28% | < 0.0001 |
+| Indigestion syndrome | 23% → 29% → 14% → 7% | 0.0004 |
+| Vomiting | 4% → 6% → 19% → 30% | < 0.0001 |
+| Anemia | 0% → 2% → 13% → 21% | < 0.0001 |
+| Anorexia | 0% → 2% → 9% → 15% | < 0.0001 |
+| Dysphagia | 0% → 0% → 5% → 12% | < 0.0001 |
+| Weight loss | 1% → 3% → 8% → 10% | < 0.007 |
 
 ```chart
-type: line
+type: bar
 title: Heartburn or acid reflux in reflux esophagitis by mean age (%)
-Young (mean age 37 yr) | 76% | p. 1317
-Adult (mean age 59 yr) | 65% | p. 1317
-Older (mean age 77 yr) | 46% | p. 1317
-Very old (mean age 88 yr) | 24% | p. 1317
+Mean 37 yr | 76% | p. 1317
+Mean 59 yr | 65% | p. 1317
+Mean 77 yr | 46% | p. 1317
+Mean 88 yr | 24% | p. 1317
 ```
 
 Nonspecific symptoms, rather than atypical extraesophageal ones, rise in prevalence with age. Reflux esophagitis in older adults can therefore be missed, and subclinical relapses are common. Reduced visceral pain sensitivity and lower acid chemosensitivity on pH monitoring explain why mild symptoms accompany severe mucosal injury.
@@ -463,7 +463,7 @@ Manage rebleeding after initial hemostasis with repeat endoscopic therapy. Persi
 **Algorithm — acute peptic ulcer bleeding management (p. 1333)**
 
 ```flow
-Assess hemodynamic status and resuscitate; transfuse if hemoglobin <= 8 g/dL or unstable/comorbid (p. 1333) -> Perform endoscopy within 24 to 48 hours once stabilized (p. 1333)
+Assess hemodynamic status and resuscitate; transfuse if hemoglobin ≤ 8 g/dL or unstable/comorbid (p. 1333) -> Perform endoscopy within 24 to 48 hours once stabilized (p. 1333)
 Active bleeding, nonbleeding visible vessel, or adherent clot on endoscopy (p. 1333)?
 yes: Endoscopic hemostasis plus 72-hour continuous IV PPI infusion (p. 1333)
 no: Standard medical therapy and risk-stratified observation (p. 1333)

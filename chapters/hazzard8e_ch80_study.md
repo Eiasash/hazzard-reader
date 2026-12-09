@@ -139,14 +139,14 @@ Even with treatment, IPF progresses steadily, with 50% survival at 3 to 5 years.
 **Algorithm — idiopathic pulmonary fibrosis evaluation and management (p. 1231)**
 
 ```flow
-Progressive exertional dyspnea, cough, and bibasilar crackles in patient >60 years (p. 1231) -> PFT shows reduced TLC and DLCO, chest CT confirms UIP pattern (reticulation, honeycombing, traction bronchiectasis) (p. 1231) -> Pulmonologist confirms IPF, candidate for individualized antifibrotic therapy (p. 1231)?
+Progressive exertional dyspnea, cough, and bibasilar crackles past age 60: obtain PFT (reduced TLC and DLCO) and chest CT (UIP reticulation, honeycombing, traction bronchiectasis) (p. 1231) -> Pulmonologist confirms IPF; candidate for individualized antifibrotic therapy (p. 1231)?
 yes: Start nintedanib or pirfenidone (avoid chronic steroids) to slow decline, monitor nausea and diarrhea, consider lung transplant evaluation (p. 1231)
 no: Tailor supportive care, give oxygen if hypoxic (p. 1229), manage flares, and evaluate suitable patients for lung transplant (p. 1231)
 ```
 
-> Current practice (not the book): Guidelines suggest long-term oxygen >= 15 hours/day in ILD with severe chronic resting hypoxemia (very-low-certainty evidence).
+> Current practice (not the book): Guidelines suggest long-term oxygen ≥ 15 hours/day in ILD with severe chronic resting hypoxemia (very-low-certainty evidence).
 
-> Current practice (not the book): Guidelines advise against antacids or antireflux surgery in IPF. Progressive pulmonary fibrosis warrants nintedanib. Criteria include 1-year FVC drop >= 5%, DLCO drop >= 10%, worse symptoms, or imaging progression.
+> Current practice (not the book): Guidelines advise against antacids or antireflux surgery in IPF. Progressive pulmonary fibrosis warrants nintedanib. Criteria include 1-year FVC drop ≥ 5%, DLCO drop ≥ 10%, worse symptoms, or imaging progression.
 
 > Current practice (not the book): Nerandomilast 18 mg twice daily slowed 52-week FVC loss (−114.7 vs −183.5 mL; label −106 vs −170 mL). Diarrhea rose (41.3% vs 16.0%), without cutting exacerbation, hospitalization, or death (~15 months; hazard ratio 0.99; death 0.66).
 
@@ -207,14 +207,14 @@ Although healthy lung function declines with age, targeted measures slow acceler
 | 90% SpO2 | Room-air hypoxemia in IPF presentation | 2021 |
 | 25–30 mL/year | Normal FEV1 decline from age 35–40 | — |
 | Up to 60 mL/year | Normal FEV1 decline after age 70 | — |
-| 100 to 89 mm Hg | Normal PaO2 fall from ages 18–24 to >= 65 | — |
-| >= 5% FVC or >= 10% DLCO | 1-year drop defining progressive pulmonary fibrosis | — |
-| >= 15 hours/day | Home oxygen target for hypoxic IPF | — |
+| 100 to 89 mm Hg | Normal PaO2 fall from ages 18–24 to ≥ 65 | — |
+| ≥ 5% FVC or ≥ 10% DLCO | 1-year drop defining progressive pulmonary fibrosis | — |
+| ≥ 15 hours/day | Home oxygen target for hypoxic IPF | — |
 | ~62% | Diarrhea rate with nintedanib | — |
 | 9% | Photosensitivity rate with pirfenidone | — |
 | 18 mg twice daily | Nerandomilast dose for IPF | — |
-| >= 65 years (>= 18 lung disease) | PCV20 vaccination age threshold | — |
-| >= 60 years (18–59 if COPD) | RSV vaccination discussion age threshold | — |
+| ≥ 65 years (≥ 18 lung disease) | PCV20 vaccination age threshold | — |
+| ≥ 60 years (18–59 if COPD) | RSV vaccination discussion age threshold | — |
 
 <p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard pp. 1229–1233</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d8222a690714331a4dd2ad76,mcq-b51ad3fe1826ffb8741047b1,mcq-86b262840f3c7de29023078e,mcq-e2505429368dfde81cea15ac,mcq-122d9fc74517c768b3d882c2,mcq-5687d58f50abb0a5affaee3d,mcq-72e3ae0b41e7da23ee8ad9df,mcq-91b98ca785a73e91ef64d8b4">Asked 8x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>

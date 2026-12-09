@@ -358,7 +358,7 @@ Patients failing medical therapy may undergo careful colonoscopic decompression 
 **Algorithm — acute colonic pseudo-obstruction (Ogilvie syndrome) management (p. 1310–1311)**
 
 ```flow
-Postoperative or severely ill older adult with marked abdominal distention and colonic dilation on radiograph (p. 1310) -> Exclude mechanical obstruction (volvulus, tumor, stricture, impaction; note rectal gas) and measure cecal diameter (≥12 cm defines megacolon) (p. 1310) -> Start conservative therapy: bowel rest, IV hydration, stop offending drugs, correct hypoxemia, hypovolemia, and electrolyte deficits (p. 1311)
+Postoperative or severely ill older adult with marked distention and colonic dilation: exclude mechanical obstruction (volvulus, tumor, stricture, impaction; note rectal gas) and measure cecal diameter (≥12 cm defines megacolon) (p. 1310) -> Start conservative therapy: bowel rest, IV hydration, stop offending drugs, and correct hypoxemia, hypovolemia, and electrolyte deficits (p. 1311)
 Colonic dilation persists despite conservative therapy (p. 1311)?
 yes: Give neostigmine 1-2 mg IV or SC if no absolute contraindications (repeat once if needed), then careful colonoscopic decompression or surgical cecostomy if still refractory (p. 1311)
 no: Continue conservative support and treat underlying illness (most recover, though overall in-hospital mortality approaches 30%) (p. 1311)

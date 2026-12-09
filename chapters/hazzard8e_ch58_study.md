@@ -347,12 +347,12 @@ Nonpharmacologic measures apply to every dying patient. Haloperidol is used firs
 **Delirium recovery and persistence timeline**
 
 ```flow
-Hours to days -> acute onset, 24-h fluctuation, and lucid intervals (p. 883)
-Postacute admission (prior studies) -> 16% full CAM, 50% subsyndromal (p. 890)
-Within 2 weeks -> clearing needed in rehab to regain baseline function (p. 890)
-At 1 month -> over 50% of delirious postacute admissions remain delirious (p. 890)
-At 6 months -> as few as 20% attain complete symptom resolution (p. 884)
-Up to 1 year -> cognitive function impacted; risk of dementia rises (p. 884)
+Hours to days: acute onset, 24-h fluctuation, and lucid intervals (p. 883)
+Postacute admission (prior studies): 16% full CAM, 50% subsyndromal delirium (p. 890)
+Within 2 weeks: clearing needed in rehab to regain baseline function (p. 890)
+At 1 month: over 50% of delirious postacute admissions remain delirious (p. 890)
+At 6 months: as few as 20% attain complete symptom resolution (p. 884)
+Up to 1 year: cognitive function remains impacted and dementia risk rises (p. 884)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=58#p880">Hazzard p. 880</a> · <a href="?chapter=58#p889">Hazzard p. 889–890</a> · <a href="https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2588810">Agar et al. 2017</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/">AGS Beers Criteria, 2023</a> · EAPC Palliative Sedation Framework, 2024</p>
