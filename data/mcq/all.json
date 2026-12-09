@@ -208882,7 +208882,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Vitamin C metabolizes to oxalate, raising calcium oxalate arthritis risk in dialysis patients.** Dialysis inadequately clears oxalate, so supplements promote periarticular and synovial crystal deposition. Dialysis programs therefore avoid ascorbic acid supplementation and high-oxalate foods.\n\n**A. Vitamin D.** Vitamin D treats low 25-hydroxyvitamin D in chronic kidney disease.\n**B. Sevelamer.** Sevelamer is an oral phosphate binder used to control hyperphosphatemia.\n**C. Lanthanum carbonate.** Lanthanum carbonate is an oral phosphate binder for hyperphosphatemia. Lanthanum does not generate oxalate or cause oxalate crystal arthritis.\n**D. Vitamin C.** Ascorbic acid converts to oxalate, which accumulates during kidney failure and dialysis (pp. 2867).",
+    "explanation": "**Vitamin C metabolizes to oxalate, raising calcium oxalate arthritis risk in dialysis patients.** Dialysis inadequately clears oxalate, so supplements promote periarticular and synovial crystal deposition. Dialysis programs therefore avoid ascorbic acid supplementation and high-oxalate foods.\n\n**A. Vitamin D.** Vitamin D treats low 25-hydroxyvitamin D in chronic kidney disease; it is not metabolized to oxalate and does not drive calcium oxalate crystal arthritis.\n**B. Sevelamer.** Sevelamer is an oral phosphate binder used to control hyperphosphatemia; it does not generate oxalate or cause calcium oxalate crystal arthritis.\n**C. Lanthanum carbonate.** Lanthanum carbonate is an oral phosphate binder for hyperphosphatemia. Lanthanum does not generate oxalate or cause oxalate crystal arthritis.\n**D. Vitamin C.** Ascorbic acid converts to oxalate, which accumulates during kidney failure and dialysis (pp. 2867).",
     "ref": "Harrison · ch. 372 · pp. 2867",
     "images": [],
     "topic": 24,
@@ -208906,14 +208906,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Vitamin D.** Vitamin D treats low 25-hydroxyvitamin D in chronic kidney disease."
+          "body": ". Vitamin D.** Vitamin D treats low 25-hydroxyvitamin D in chronic kidney disease; it is not metabolized to oxalate and does not drive calcium oxalate crystal arthritis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Sevelamer.** Sevelamer is an oral phosphate binder used to control hyperphosphatemia."
+          "body": ". Sevelamer.** Sevelamer is an oral phosphate binder used to control hyperphosphatemia; it does not generate oxalate or cause calcium oxalate crystal arthritis."
         }
       ],
       [

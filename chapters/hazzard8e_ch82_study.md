@@ -388,7 +388,7 @@ Many transplant centers routinely offer transplantation to otherwise healthy old
 
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
-| CKD duration & stages 1–3 | ≥3 months; stage 1: >90 (Table 82-1), 2: 60–89, 3A: 45–59, 3B: 30–44 mL/min/1.73 m² | [p. 1269](?chapter=82#p1269) · 2025 |
+| CKD duration & stages 1–3 | ≥3 months; stage 1: ≥90 (book Table 82-1 misprints >90) and stage 2: 60–89 — both require kidney damage (e.g., proteinuria); 3A: 45–59, 3B: 30–44 mL/min/1.73 m² | [p. 1269](?chapter=82#p1269) · 2025 |
 | Renal blood flow & resistance | Falls ~10%/decade (600→300 mL/min/1.73 m² by 9th decade); afferent and efferent resistance rise | [p. 1268](?chapter=82#p1268) · 2024, 2022, 2020 |
 | Kidney mass & cortex | Declines after 4th decade, chiefly cortex with relative medullary sparing | [p. 1271](?chapter=82#p1271) · 2024, 2022, 2020 |
 | Hypokalemia cutoff & rate | Serum K <3.5 mmol/L (mEq/L); up to 5% of older adults, 21% of inpatients | [p. 1270](?chapter=82#p1270) · 2024, 2023 |

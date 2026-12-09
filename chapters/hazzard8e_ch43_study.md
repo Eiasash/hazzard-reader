@@ -195,7 +195,7 @@ One post-discharge home-based program actually **increased falls by 43%**. Frail
 
 ### Visual interventions
 
-Correcting contrast and depth perception prevents falls when the intervention matches the mechanism. **Expedited first-eye cataract surgery** lowers fall rates by 34%. Second-eye surgery shows a similar nonsignificant trend. Keep postoperative spectacle power changes below ±0.75 diopters to avoid sudden depth distortion.
+Correcting contrast and depth perception prevents falls when the intervention matches the mechanism. **Expedited first-eye cataract surgery** lowers fall rates by 34%. Second-eye surgery shows a similar nonsignificant trend. Keep postoperative spectacle power updates of the operated eye cautious (a change of less than 0.75 diopter in either direction) to avoid sudden depth distortion.
 
 ![Figure 43-3: Floor-level edge contrast sensitivity test using 24 reducing-contrast plates (p. 640)](hazzard8e_ch43_figure43-3.webp)
 
@@ -241,7 +241,7 @@ Tailored **multifactorial interventions** combining medication review, exercise,
 | Intervention | Best-supported target group | Proven effect on falls | Key caveat or limitation |
 | --- | --- | --- | --- |
 | Challenging balance exercise | Community, subacute hospital, Parkinson, cognitive decline | 23% fewer community falls (52% rapid stepping) | Failed in long-term stroke, one post-discharge home trial +43% |
-| Expedited cataract surgery | Patients with first-eye cataract | 34% fewer falls after first eye | Second eye 32% (nonsignificant), keep lens change <±0.75 diopters |
+| Expedited cataract surgery | Patients with first-eye cataract | 34% fewer falls after first eye | Second eye 32% (nonsignificant); keep operated-eye lens change <0.75 diopter in either direction |
 | Single-lens distance glasses | Active outdoor multifocal wearers | 40% fewer falls in active subgroup | General vision updates showed no benefit or ~50% more falls |
 | Occupational therapy (OT) home safety | Community older adults, especially high-risk or severe visual loss | Can reduce falls 21% overall (39% high-risk, 41% severe visual loss) | Requires hazard follow-up and safe mobility behavior change |
 | Multifaceted podiatry | Community older adults | Can reduce falls 23% alone (27% multifactorial) | Care-home pilot benefit faded by 6 months |
@@ -286,7 +286,7 @@ Community exercise (64 RCTs) | 23% | p. 638
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
 | Timed Up and Go (TUG) | Rise, walk 3 m (usual aid), turn, return, sit (time and gait quality); limited community prediction, no cut-point (25 studies) | [p. 637](?chapter=43#p637) · 2026, 2023 |
-| Expedited cataract surgery | First eye: 34% fewer falls; second eye: 32% (nonsignificant); cautious lens change <±0.75 diopters | [p. 639](?chapter=43#p639) · 2025, 2021 |
+| Expedited cataract surgery | First eye: 34% fewer falls; second eye: 32% (nonsignificant); keep operated-eye lens change <0.75 diopter in either direction | [p. 639](?chapter=43#p639) · 2025, 2021 |
 | Single-lens glasses & vision updates | Single-lens distance glasses + counseling (regular outdoor multifocal users): 40% fewer falls; general vision updates: nonsignificant or ~50% rise in one trial | [p. 639](?chapter=43#p639) · 2025 |
 | Psychoactive medications | Benzodiazepines, antidepressants, antipsychotics: 2–3× falls, 2× hip fracture | [p. 634](?chapter=43#p634) · 2025, 2024, 2020 |
 | Occupational therapy (OT) home safety | Intensive OT home visits: 21% fewer falls overall, 39% fewer in high-risk groups | [p. 640](?chapter=43#p640) · 2024, 2022 |

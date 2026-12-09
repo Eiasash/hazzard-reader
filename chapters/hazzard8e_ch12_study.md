@@ -267,7 +267,7 @@ Participating clinics doubled fall-risk and cognitive screening, quadrupled fall
 | eGFR < 60 mL/min | Beers Criteria renal cutoff; avoid baclofen below threshold | — |
 | ≥ 10 medications | High-burden polypharmacy (~20% prevalence); raises delirium risk | — |
 | Hours–days | Typical acute onset of delirium (fluctuates daily) | — |
-| 3 times daily | Inpatient delirium screening frequency after initial screen | — |
+| 3 times daily (after initial screen) | Inpatient delirium rescreening schedule in Hartford Hospital's ADAPT program | — |
 | Annual | Depression screening interval (or when symptomatic; PHQ-2, PHQ-9, GDS) | — |
 | ≥ 2 years | Minimum symptom duration for persistent depressive disorder | — |
 | 10%–30% | Estimated prevalence of depression in older adults | — |
@@ -374,7 +374,7 @@ No past-exam questions are currently linked to this chapter.
 
 <details class="study-self-check" data-check-key="12s:15"><summary>How can routine primary care and hospital pathways operationalize the 4Ms, and what must be kept separate when citing the Hartford ADAPT clinical data?</summary>
 
-<strong>Preventive visits and 3x/day delirium pathways</strong>; separate delirium-vs-none (12 vs 4 days, 30% vs 70% home, 10% vs &lt;1% mortality) from ADAPT (16→10.6 days). (p. 177)
+<strong>Preventive visits and ADAPT's 3x/day delirium rescreening pathway (after initial screen)</strong>; separate delirium-vs-none (12 vs 4 days, 30% vs 70% home, 10% vs &lt;1% mortality) from ADAPT (16→10.6 days). (p. 177)
 
 </details>
 
