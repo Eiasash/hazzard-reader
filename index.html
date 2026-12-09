@@ -913,14 +913,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <script defer src="js/reader-whats-new.js"></script>
 <script defer src="js/changed-questions.js"></script>
 </template>
-<script>
-{
-  const modules=document.querySelector('#readerModules').content.querySelectorAll('script:not([data-on-demand])');
-  window.HazzardModulesReady=Promise.all(Array.from(modules,node=>HazzardLoadScript(node.getAttribute('src'))));
-  window.HazzardModulesReady.catch(()=>{}); // The boot error panel reports a failed script once the shell is parsed.
-}
-</script>
-<script type="module" src="js/reader-status.js"></script>
+<script async type="module" src="js/reader-status.js"></script>
 <script>{const bootReader=async()=>{const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const router=window.HazzardRouter;
 let launchParams=new URLSearchParams(location.search),mcq=null;
@@ -930,6 +923,7 @@ const manifestRequest=(window.HazzardEarlyFetch?.get('manifest.json')||fetch('ma
   return r.json();
 }).then(m=>({markUnitFiles:m.markUnitFiles===true,chapters:m.chapters,order:m.examYieldOrder||[],shareOrder:m.examShareOrder||m.examYieldOrder||[],examShares:m.examShares||{},loaded:true})).catch(()=>({chapters:[],order:[],shareOrder:[],examShares:{},loaded:false}));
 await HazzardStorage.ready;
+HazzardPlan.bindSettings();
 const PLACE_KEY='hazzard-place-v1',BOOKMARK_KEY='hazzard-bookmarks-v1',READING_KEY='hazzard-reading-progress-v1';
 const homeReadingKeys={reading:READING_KEY,place:PLACE_KEY,bookmarks:BOOKMARK_KEY};
 const manifestData=await manifestRequest;
@@ -7918,7 +7912,8 @@ const onBootError=error=>{
   if(!window.HazzardPrepareUpdate)window.HazzardPrepareUpdate=async()=>{await window.HazzardStorage?.flush();};
   if(!readyAnnounced){readyAnnounced=true;dispatchEvent(new Event('hazzard-reader-ready'));}
 };
-window.HazzardModulesReady.then(bootReader).catch(onBootError);
+const modules=document.querySelector('#readerModules').content.querySelectorAll('script:not([data-on-demand])');
+Promise.all(Array.from(modules,node=>HazzardLoadScript(node.getAttribute('src')))).then(bootReader).catch(onBootError);
 }</script>
 
 
