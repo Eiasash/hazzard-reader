@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v582",
+      "date": "2026-12-09",
+      "changes": [
+        "Chapter search finds book and summary passages with all the words you type, in any order, and clears Searching when the results are ready."
+      ]
+    },
+    {
       "version": "v581",
       "date": "2026-12-09",
       "changes": [
