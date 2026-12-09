@@ -2,7 +2,6 @@
 
 Each step is a real screenshot of this checkout at 412 px in both themes, with the control
 outlined in the screenshot. A refresh uses a restored profile and excludes personal free text.
-The release number is kept out of every picture (NO_VERSION), so a release does not make them stale.
 Run after a release changes a screen the guide shows, then run tools/generate_asset_list.py:
 
     python tools/build_guide.py --backup PATH
@@ -59,29 +58,6 @@ def metrics(page, targets):
     return boxes
 
 
-# The release number never shows in a guide picture, so a later release does not make the pictures stale:
-# the Settings header's version line is hidden, and the status line loses its leading "vNNN · " (also when the app rewrites it).
-NO_VERSION = """() => {
-    const style = document.createElement('style');
-    style.textContent = '#settingsVersion{display:none!important}';
-    document.head.append(style);
-    const homeRelease = document.getElementById('whatsNewButton');
-    if (homeRelease) {
-        const stripVersion = () => {
-            const text = homeRelease.textContent.replace(/\\s*·\\s*v\\d+$/, '');
-            if (text !== homeRelease.textContent) homeRelease.textContent = text;
-        };
-        stripVersion();
-        new MutationObserver(stripVersion).observe(homeRelease, {childList: true, subtree: true});
-    }
-    const line = document.getElementById('appearanceSummary');
-    if (!line) return;
-    const strip = () => { const text = line.textContent.replace(/^v\\d+ \\u00b7 /, ''); if (text !== line.textContent) line.textContent = text; };
-    strip();
-    new MutationObserver(strip).observe(line, {childList: true, characterData: true, subtree: true});
-}"""
-
-
 def restore(page, url, backup):
     page.goto(url+'?tab=settings&panel=backup', wait_until='domcontentloaded')
     page.locator('#restoreNotebook').wait_for()
@@ -92,7 +68,6 @@ def restore(page, url, backup):
 def steps(page, url):
     def go(route, ms=900):
         page.goto(url + route)
-        page.evaluate(NO_VERSION)
         settle(page, ms)
 
     go('?home=1')
@@ -166,7 +141,7 @@ def steps(page, url):
     marked = box(page,'#copy :is([data-marked],[data-range]):visible')
     editor = box(page, '#highlightEditor')
     yield ('Highlight a passage',
-           'Press a word, drag across the passage and lift your finger. Tap the highlight for Colours, Note or Remove; Colours also holds numbering.',
+           'Press a word, drag across the passage and lift your finger. Tap the highlight for Note or Remove, or tap More for colours, numbering and Flashcard.',
            420, [marked, editor], [])
 
     go('?tab=notebook', 1200)
@@ -229,6 +204,7 @@ def steps(page, url):
            'Open Medicines in Practice. Search by name or tap or drag along the letters on the right. Expand a medicine for Israeli brands, book passages and linked questions.',
            500, [box(page, '#drugSearch')], [])
     go('?chapter=drugs&via=practice')
+    page.locator('#drugSearch').fill('')
     page.locator('#drugLetters [data-letter="D"]').click()
     yield (None,'The A–Z rail',740,[box(page,'#drugLetters [data-letter="D"]')],[])
 
@@ -252,7 +228,7 @@ def steps(page, url):
     topic=page.locator('[data-weak-topic]').first
     topic.click()
     yield ('Review Weak spots',
-           'Open Weak spots from Practice. Tap a topic for its concepts, or practise its missed questions. Back steps through the questions to Weak spots. Resume practice returns you to the next question.',
+           'Open Weak spots from Practice. Tap a topic for its concepts, or practise its missed questions. Use Prev and Next between questions. Back steps through the questions to Weak spots. Resume practice returns you to the next question.',
            580, [box(page,'.weak-topic-practice')], [])
     page.locator('.weak-topic-concepts:visible a').first.click()
     page.locator('.mistake-card h1').wait_for()
@@ -266,17 +242,17 @@ def steps(page, url):
            640,[box(page,'#tableViewer .table-views'),box(page,'#tableViewer .table-close')],[])
 
     go('?chapter=59&chapterTop=1')
-    page.locator('#copy .open-table:visible').first.click()
+    page.locator('#copy img[alt^="Table"]:visible').first.click()
     page.locator('#imageZoom.printed-table-viewer[open]').wait_for()
     yield ('Read a printed table',
-           'Open a printed table to see the original page crop. Pan to read it, tap Fit for an overview or Actual size for the original scale. The bookmark and Close controls are at the top.',
+           'Tap the printed table to enlarge it. Pan to read it, tap Fit for an overview or Actual size for the original scale. The bookmark and Close controls are at the top.',
            440,[box(page,'#imageZoom .table-zoom-controls'),box(page,'#imageZoom .zoom-close')],[])
 
     go('?tab=chapters')
     page.locator('#chapterSearch').fill('FAST')
     page.locator('#chapterResults .search-source').first.wait_for()
     yield ('Search the reader',
-           'On Chapters, search by chapter or term. Choose where to search and how to sort the results. Search matches whole words by default; turn on Include partial words to match parts of words too.',
+           'On Chapters, enter a chapter or term. Use the chips to narrow the results. If no whole words match, partial matches appear automatically.',
            650,[box(page,'.library-search')],[])
 
 

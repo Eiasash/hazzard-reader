@@ -6,25 +6,25 @@ window.HazzardQuestionSearch = (() => {
   let instance=0;
   function mount({host,getItems,openQuestion,allowAll=true}) {
     const screen=document.createElement('section');screen.hidden=true;screen.className='question-search';screen.setAttribute('aria-labelledby','questionSearchTitle');
-    screen.innerHTML='<div class="question-search-heading"><h2 id="questionSearchTitle">Find questions</h2><button type="button" aria-label="Close question search">Back</button></div><input type="search" aria-label="Search question text" placeholder="Search question text" autocomplete="off" dir="auto"><label class="question-search-scope"><input type="checkbox"> All questions</label><p class="meta question-search-help"></p><p role="status"></p><div class="question-search-results"></div>';
+    screen.innerHTML='<div class="question-search-heading"><h2 id="questionSearchTitle">Find questions</h2></div><input type="search" aria-label="Search question text" placeholder="Search question text" autocomplete="off" dir="auto"><select aria-label="Search in" hidden></select><p class="meta question-search-help"></p><p role="status"></p><div class="question-search-results"></div>';
     const titleId='questionSearchTitle-'+(++instance);screen.querySelector('h2').id=titleId;screen.setAttribute('aria-labelledby',titleId);
     host.after(screen);
-    const input=screen.querySelector('input[type=search]'),all=screen.querySelector('input[type=checkbox]'),results=screen.querySelector('.question-search-results'),status=screen.querySelector('[role=status]');
-    screen.querySelector('label').hidden=!allowAll;
-    const kind=document.createElement('select');kind.setAttribute('aria-label','Question source');kind.hidden=!allowAll;
-    for(const [id,label] of [['all','All'],['past','Past exams'],['practice','Book questions']])kind.add(new Option(label,id));
-    screen.querySelector('.question-search-scope').after(kind);
-    screen.querySelector('.question-search-help').textContent=allowAll?'Stem, options and explanation · current filters unless All questions is selected.':'Current paper only · stems and options. No explanations or answer keys.';
+    const input=screen.querySelector('input[type=search]'),scope=screen.querySelector('select'),results=screen.querySelector('.question-search-results'),status=screen.querySelector('[role=status]');
+    for(const [id,label] of [['current','Current results'],['all','All questions'],['past','All past exams'],['practice','All book questions']])scope.add(new Option(label,id));
+    screen.querySelector('.question-search-help').textContent=allowAll?'Searches stems, options and explanations.':'Current paper only · stems and options. No explanations or answer keys.';
     const indexed=new Map();
     let serial=0,restoring=false,timer,groups={};
-    function remember(){if(!restoring&&history.state?.hazzardQuestionSearch)history.replaceState({...history.state,hazzardQuestionSearch:{query:input.value,all:all.checked,kind:kind.value,scroll:results.scrollTop,groups}},'');}
+    function remember(){if(!restoring&&history.state?.hazzardQuestionSearch)history.replaceState({...history.state,hazzardQuestionSearch:{query:input.value,scope:scope.value,scroll:results.scrollTop,groups}},'');}
     async function render(scroll=0){
       clearTimeout(timer);
       const turn=++serial,query=HazzardSearchTerms.compile(input.value);let matches=[];results.replaceChildren();status.textContent=query.text?'Searching…':'Enter words to search.';
+      scope.hidden=!allowAll||!query.text;
       if(!query.text)return;
       try{
         let sliceStart=performance.now();
-        const pool=await getItems(allowAll&&all.checked,query.chapter),items=allowAll&&kind.value!=='all'?pool.filter(q=>q.kind===kind.value):pool;if(turn!==serial||screen.hidden)return;
+        const selected=allowAll?scope.value:'current',pool=await getItems(selected!=='current',query.chapter);
+        const items=['past','practice'].includes(selected)?pool.filter(q=>q.kind===selected):pool;
+        if(turn!==serial||screen.hidden)return;
         if(performance.now()-sliceStart>=8){await yieldSlice();if(turn!==serial||screen.hidden)return;sliceStart=performance.now();}
         if(query.chapter)matches=items;
         else{
@@ -41,7 +41,7 @@ window.HazzardQuestionSearch = (() => {
         }
         status.textContent=matches.length+' matching questions';
         HazzardPracticeDirectory.renderGroups(results,matches,{state:groups,remember,renderRow:q=>HazzardPracticeDirectory.row({...q,q:formatSnippet(q.stem)},{
-          note:q.note,answer:q.answer,saved:q.saved,open:()=>{
+          grouped:true,note:q.note,answer:q.answer,saved:q.saved,open:()=>{
             remember();input.blur();
             openQuestion(q.id,()=>{const next={...history.state,hazzardQuestionSearch:null};if(window.HazzardRouter?.commitUI)HazzardRouter.commitUI(location.href,next,false);else history.pushState(next,'');hide();},input.value.trim());
           }
@@ -53,15 +53,17 @@ window.HazzardQuestionSearch = (() => {
     function restore(){
       const state=history.state?.hazzardQuestionSearch;
       if(!state){serial++;if(!screen.hidden)hide();return;}
-      restoring=true;input.value=state.query||'';kind.value=state.kind||'all';all.checked=allowAll&&!!state.all;
+      restoring=true;input.value=state.query||'';scope.value=state.scope||(state.all?state.kind||'all':'current');
       groups=structuredClone(state.groups||{});
       host.hidden=true;screen.hidden=false;const pending=render(state.scroll||0),turn=serial;pending.finally(()=>{if(turn===serial)restoring=false;});
     }
     function close(){if(history.state?.hazzardQuestionSearch)history.back();else hide();}
-    input.addEventListener('input',()=>{clearTimeout(timer);serial++;restoring=false;groups={};results.replaceChildren();remember();status.textContent=input.value.trim()?'Searching…':'Enter words to search.';timer=setTimeout(render,150);});for(const filter of [all,kind])filter.addEventListener('change',()=>{restoring=false;groups={};results.scrollTop=0;remember();render();});results.addEventListener('scroll',remember,{passive:true});
-    screen.querySelector('button').onclick=close;screen.addEventListener('keydown',event=>{if(event.key==='Escape'){event.preventDefault();close();}});
+    input.addEventListener('input',()=>{clearTimeout(timer);serial++;restoring=false;groups={};results.replaceChildren();scope.hidden=!allowAll||!input.value.trim();remember();status.textContent=input.value.trim()?'Searching…':'Enter words to search.';timer=setTimeout(render,150);});
+    scope.addEventListener('change',()=>{restoring=false;groups={};results.scrollTop=0;remember();render();});
+    results.addEventListener('scroll',remember,{passive:true});
+    screen.addEventListener('keydown',event=>{if(event.key==='Escape'){event.preventDefault();close();}});
     addEventListener('popstate',restore);addEventListener('pageshow',restore);
-    return {restore,dispose(){clearTimeout(timer);serial++;removeEventListener('popstate',restore);removeEventListener('pageshow',restore);screen.remove();},open(){if(!screen.hidden){close();return;}const next={...history.state,hazzardQuestionSearch:{query:input.value,all:all.checked,kind:kind.value,scroll:0}};if(window.HazzardRouter?.commitUI)HazzardRouter.commitUI(location.href,next,false);else history.pushState(next,'');restore();input.focus({preventScroll:true});}};
+    return {restore,dispose(){clearTimeout(timer);serial++;removeEventListener('popstate',restore);removeEventListener('pageshow',restore);screen.remove();},open(){if(!screen.hidden){close();return;}const next={...history.state,hazzardQuestionSearch:{query:input.value,scope:scope.value,scroll:0}};if(window.HazzardRouter?.commitUI)HazzardRouter.commitUI(location.href,next,false);else history.pushState(next,'');restore();input.focus({preventScroll:true});}};
   }
   function land(host,query){
     const terms=[query.toLowerCase(),...query.toLowerCase().split(/\s+/)].filter(Boolean);

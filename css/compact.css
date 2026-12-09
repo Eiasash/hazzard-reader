@@ -293,7 +293,6 @@ html body #copy#copy .revision-switch>[aria-current],html body.revision-focus #c
 #panel[open][data-primary="true"] [data-pane="tools"] .settings-group{padding-block:0}
 #panel[open][data-primary="true"] [data-pane="tools"] .settings-group>summary{min-block-size:36px!important;min-height:0}
 #panel .notebook-backup{display:grid;gap:2px;margin:0;padding:0 0 4px;border:0}
-#panel #appearanceStatus summary{min-height:var(--tap-min);padding-block:2px}
 #panel [data-pane="tools"] .settings-appearance>h2>.tip{margin-inline-start:auto}
 .settings-exam-date{grid-template-columns:auto minmax(0,1fr) auto auto;gap:2px 8px;padding:6px 12px}
 .settings-exam-date label{grid-column:1;font:600 var(--chrome-strong)/1.3 var(--ui)}
@@ -400,7 +399,7 @@ html body #copy#copy .revision-switch>[aria-current],html body.revision-focus #c
   .inline-cite-group,.study-source-cite,.memory-aid-source,.study-tested-line
 ) :is(a[href],.study-source-cite,.cite-token) {font-size:inherit}
 
-:root[data-theme=dark] :is(#library #chapterRows .chapter-p005-note,#panel .meta,#appearanceSummary,
+:root[data-theme=dark] :is(#library #chapterRows .chapter-p005-note,#panel .meta,
   #copy .read-editorial-notes,#mcqViewport #mcq-filter-panel>.meta,#panel .cram-rank) {
   font-weight:400!important;
 }

@@ -3,7 +3,8 @@
 .question-search[hidden]{display:none}
 .question-search-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}.question-search h2,.question-search p{margin:0}.question-search h2{font:600 var(--type-body) var(--ui)}
 .question-search button,.question-search input[type=search]{min-height:44px;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--control);border-radius:8px;padding:8px}
-.question-search-heading button{min-width:44px}.question-search input[type=search]{width:100%;box-sizing:border-box}.question-search-scope{display:flex;align-items:center;gap:8px;min-height:40px}.question-search-scope[hidden]{display:none}.question-search input[type=checkbox]{width:20px;height:20px}
+.question-search input[type=search]{width:100%;box-sizing:border-box}.question-search select{min-height:44px;background:var(--surface);color:var(--ink);border:1px solid var(--control);border-radius:8px}
+body:has(.question-search:not([hidden])) #chapterHeader #findToggle{display:none!important}
 .question-search-results{overflow:auto;overscroll-behavior:contain;min-height:0}.question-search-results button{display:block;width:100%;text-align:start;margin-bottom:6px}.question-search-results strong,.question-search-results span{display:block}.question-search-results span{margin-top:4px}.question-search-results .question-search-stem{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 #chapterHeaderTitle:disabled{opacity:1;cursor:default}
 .sim-entry{display:inline-flex;flex-direction:column;justify-content:center;min-height:44px;color:var(--accent)}
@@ -239,8 +240,7 @@ body.answer-mark-bar-open #readerViewport{inset-block-end:calc(var(--vv-bottom-g
 
 
 /* v298: phone controls and the question study preview. */
-.mcq-source-choices button,.mcq-missed-toggle,#chapterSort,.nb-remove,#cycleColour,#appearanceSummary,#panelBack{min-height:44px;min-block-size:44px;min-width:44px}
-#appearanceStatus summary{min-height:44px;line-height:1.35}
+.mcq-source-choices button,.mcq-missed-toggle,#chapterSort,.nb-remove,#cycleColour,#panelBack{min-height:44px;min-block-size:44px;min-width:44px}
 #panel[data-current-pane="tools"][data-expanded="true"]{max-height:calc(var(--vv-height,100dvh) - 24px);max-block-size:calc(var(--vv-height,100dvh) - 24px)}
 body.statistics-open :is(#headerModeSwitch,#markToggle,#findToggle,#headerPrevious,#headerNext,.study-view-tabs,.chapter-switch){display:none!important}
 body.statistics-open #readerViewport #statsViewport{padding-top:48px}

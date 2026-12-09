@@ -397,10 +397,10 @@ window.HazzardLawCards = (() => {
         const heading=i===0,hit=match(text,heading);
         return hit?[{text,hit,heading}]:[];
       });
-      const best=hits.find(row=>row.hit.exact)||hits[0];
+      const best=hits.find(row=>row.hit.exact)||hits.find(row=>!row.hit.partial)||hits[0];
       if(!best)return [];
       const url=new URL(card.href,location.href),{text,hit}=best,lo=Math.max(0,hit.at-65);
-      url.hash='search-'+encodeURIComponent(JSON.stringify({q:hit.term,excerpt:text.slice(lo,hit.at+hit.length+100),offset:hit.at-lo}));
+      url.hash='search-'+encodeURIComponent(JSON.stringify({q:hit.term,excerpt:text.slice(lo,hit.at+hit.length+100),offset:hit.at-lo,partial:hit.partial}));
       return [{...best,href:url.href}];
     });
   }

@@ -92,7 +92,7 @@ window.HazzardPracticeDirectory = (() => {
     }
     return key;
   }
-  function row(q,{href,open,answer,saved,changed,note,remove}={}){
+  function row(q,{href,open,answer,saved,changed,note,remove,grouped=false}={}){
     const li=element('li','question-list-entry'),control=element(href?'a':'button','directory-question');
     const stem=clean(q.q),script=HazzardMCQ.questionScript({q:stem});
     control.dir=script.dir;control.lang=script.lang;control.dataset.questionId=q.id;
@@ -103,7 +103,8 @@ window.HazzardPracticeDirectory = (() => {
     HazzardChapterContent.isolateMixedText(text);
     const meta=element('span','directory-meta');
     meta.dir='ltr';meta.lang='en';
-    const label=q.kind==='past'?sittingName(q.t)+(q.examNumber?' · Q'+q.examNumber:''):HazzardMCQ.sourceLabel(q);
+    const label=q.kind==='past'&&grouped&&q.examNumber?'Q'+q.examNumber:
+      q.kind==='past'?sittingName(q.t)+(q.examNumber?' · Q'+q.examNumber:''):HazzardMCQ.sourceLabel(q);
     const source=element('span','directory-source',label);source.title=label;meta.append(source);
     const status=changed?['page','Changed']:answer?.checked?q.accepted.includes(answer.selected)?['done','Correct']:['missed','Missed']:saved?['bookmark','Saved']:['question','Unanswered'];
     const mark=element('span','directory-mark directory-'+(status[0]==='question'?'unanswered':status[0]));
@@ -187,7 +188,7 @@ window.HazzardPracticeDirectory = (() => {
     // A chapter with no official questions opens on the questions it does have.
     if(!chosen&&chapter!=='bank'&&rows.length&&!rows.some(q=>q.kind==='past'))kind='all';
     let term=prior.term??params.get('term')??'',groups=structuredClone(prior.groups||{});
-    let track=prior.track||'',year=prior.year||'',topic=prior.topic||'',status=prior.status||'';
+    let track=prior.track||'',year=prior.year||'',topic=prior.topic||'',status=(prior.status||params.get('status'))==='unanswered'?'unanswered':'';
     let review={};
     if(chapter==='bank')try{review=HazzardReview.read().items;}catch{/* The directory still works if review history is unavailable. */}
     const page=element('div','mcq-page practice-directory'),list=element('div');
@@ -232,7 +233,7 @@ window.HazzardPracticeDirectory = (() => {
       const topicOptions=Object.entries(topics||{}).filter(([id,name])=>available.has(id)&&name)
         .map(([id,name])=>[id,HazzardMCQ.topicName(name)]).sort((a,b)=>a[1].localeCompare(b[1]));
       selectFilter('Topic',[['','All topics'],...topicOptions],topic,value=>{topic=value;});
-      selectFilter('Answer status',[['','Any status'],['unanswered','Unanswered'],['missed','Missed'],['unsure','Unsure'],['saved','Saved questions']],status,value=>{status=value;});
+      selectFilter('Answer status',[['','Any status'],['unanswered','Unanswered']],status,value=>{status=value;});
       controls.append(fields);
     }
     const sourceStatus=element('p','directory-source-status');
@@ -268,7 +269,8 @@ window.HazzardPracticeDirectory = (() => {
       }
       if(chapter!=='bank'){
         const previous=filtered.find(q=>q.id===resumeId),start=previous||filtered[0];
-        startLink.textContent=previous?'Resume':'Start';
+        startLink.hidden=!previous||previous===filtered[0];
+        startLink.textContent='Resume';
         if(start)startLink.href=questionURL(start);else startLink.removeAttribute('href');
         startLink.setAttribute('aria-disabled',String(!start));
       }
@@ -276,7 +278,7 @@ window.HazzardPracticeDirectory = (() => {
       count.textContent=filtered.length.toLocaleString('en-GB')+' '+(filtered.length===1?'question':'questions');
       renderGroups(list,filtered,{state:groups,remember,prepare:async batch=>{
         if(batch.some(q=>q.q==null)){addStems(rows,await startStems());await fullStems(batch);}
-      },renderRow:q=>row(q,{href:questionURL(q),answer:HazzardChanged.priorAnswer(q,answers.get(q.id)),saved:saved.questions[q.id]?.saved})});
+      },renderRow:q=>row(q,{href:questionURL(q),grouped:true,answer:HazzardChanged.priorAnswer(q,answers.get(q.id)),saved:saved.questions[q.id]?.saved})});
       if(!filtered.length)count.textContent=term.trim()?'No matches. Try clearing the search or changing Filters.':chapter!=='bank'&&!rows.length?'No questions for this chapter yet.':activeTrack||activeYear||topic||status?'No matches. Clear a filter or change the source.':'No questions in this source. Choose another source.';
     };
     let searchTimer=null;

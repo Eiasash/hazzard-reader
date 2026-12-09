@@ -1,6 +1,6 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v594', RELEASED = '09.12.2026';
+  const VERSION = 'v595', RELEASED = '09.12.2026';
   window.HazzardRelease = Object.freeze({version:VERSION});
   function isSlowNet() {
     const conn = navigator.connection;
@@ -70,6 +70,7 @@
     updateButton.id = 'readerUpdateButton'; updateButton.type = 'button'; updateButton.hidden = true;
     document.body.append(updateButton);
     const detail = document.getElementById('releaseStatus'), legacy = document.getElementById('offlineReady');
+    detail.dataset.released=RELEASED;
     const sw = navigator.serviceWorker;
     let registration, complete = false, progress = null, progressVersion = VERSION, newerController = false, applying = false, applyPhase = '', saveError = '', updateError = '';
     let starting = null, preparing = false, prepareError = '', offlineUnsupported = false;
@@ -111,7 +112,6 @@
       else { state = complete ? 'ready' : 'downloading'; text = (complete ? 'Available offline' : 'Preparing offline reading'); }
       if (complete) fallbackNotice = false;
       else if (fallbackNotice && !prepareError && !waiting() && !applying && navigator.onLine) text = FALLBACK_NOTICE;
-      const downloading = !waiting() && progress !== null && navigator.onLine;
       detail.dataset.readiness = waiting() || applying || preparing || registration?.installing ? 'pending' : complete ? 'ready' : 'incomplete';
       detail.dataset.status = state;
       updateButton.hidden = state !== 'waiting';
@@ -119,9 +119,6 @@
       updateButton.disabled = applying;
       const chapterUpdate = document.querySelector('[data-chapter-update]');
       if (chapterUpdate) { chapterUpdate.hidden = !waiting(); chapterUpdate.disabled = applying; chapterUpdate.onclick = applyUpdate; }
-      const at = window.HazzardStorage?.status.snapshotAt;
-      const time = at ? new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Jerusalem', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(at) : 'none yet';
-      detail.textContent = 'Version ' + VERSION + ' (released ' + RELEASED + ') - ' + (navigator.onLine ? 'Online' : 'Offline') + ' - Offline copy: ' + (downloading ? progressText : complete ? 'complete' : 'incomplete') + ' - Last snapshot: ' + time + ((saveError || updateError) ? ' - ' + (saveError || updateError) : '');
       const download=document.getElementById('downloadOffline'),status=document.getElementById('settingsOfflineStatus');
       const again=document.getElementById('redownloadOffline');
       if(download&&again&&status){
@@ -145,9 +142,6 @@
           download.setAttribute('aria-label',action==='Retry'?'Retry offline download':'Download for offline');
         }
       }
-      const summary = document.getElementById('appearanceSummary');
-      summary.textContent='Storage details';
-      summary.title = summary.textContent + ' — tap for details';
       // Home already observes this element; keep one status source for both views.
       if (legacy.textContent !== text) legacy.textContent = text;
       legacy.hidden = false;
