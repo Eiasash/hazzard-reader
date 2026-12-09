@@ -484,8 +484,10 @@ window.HazzardSections = (() => {
         break;
       }
       const selected=leading||previous,active=selected?selected.title:'In this chapter';
-      markActiveButtons(selected?.heading?.id || null);
-      edge.title='Sections · '+active;
+      const headingId=selected?.heading?.id||null;
+      if(headingId!==activeHeadingId)markActiveButtons(headingId);
+      const description='Sections · '+active;
+      if(edge.title!==description)edge.title=description;
     }
     function queue(){if(!frame)frame=requestAnimationFrame(update);}
     refreshHeading=invalidate;

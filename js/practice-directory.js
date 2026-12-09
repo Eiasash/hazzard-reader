@@ -278,7 +278,7 @@ window.HazzardPracticeDirectory = (() => {
       }
       for(const b of types.children)b.setAttribute('aria-pressed',String(b.dataset.kind===kind));
       count.textContent=filtered.length.toLocaleString('en-GB')+' '+(filtered.length===1?'question':'questions');
-      renderGroups(list,filtered,{state:groups,remember,prepare:async batch=>{
+       renderGroups(list,filtered,{state:groups,remember,practiceCount:filtered.some(q=>q.kind==='past'),prepare:async batch=>{
         if(batch.some(q=>q.q==null)){addStems(rows,await startStems());await fullStems(batch);}
       },renderRow:q=>row(q,{href:questionURL(q),grouped:true,answer:HazzardChanged.priorAnswer(q,answers.get(q.id)),saved:saved.questions[q.id]?.saved})});
       if(!filtered.length)count.textContent=chapter!=='bank'&&!rows.length?'No questions for this chapter yet.':term.trim()?'No matches. Try clearing the search.':activeTrack||activeYear||topic||status?'No matches. Clear a filter or change the source.':'No questions in this source. Choose another source.';
