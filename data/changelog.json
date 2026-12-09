@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v583",
+      "date": "2026-12-09",
+      "changes": [
+        "Shorter Summaries for Israeli law and chapters 42, 46, 47, 58, 59, 60, 61, 63 and 65; Key numbers now shows only the numbers."
+      ]
+    },
+    {
       "version": "v582",
       "date": "2026-12-09",
       "changes": [

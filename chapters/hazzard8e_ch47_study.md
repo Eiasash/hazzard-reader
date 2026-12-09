@@ -2,432 +2,125 @@
 
 # Incontinence
 
-First separate a **storage problem** from impaired emptying, and rule out reversible causes (drugs, polyuria, impaction, infection, delirium) and toileting barriers. Use history, exam, urinalysis, and postvoid residual to match care to goals.
+First separate a **storage problem** from impaired emptying, rule out reversible causes (drugs, polyuria, impaction, infection, delirium) and toileting barriers, and use history, exam, urinalysis, and postvoid residual to match care to goals.
 
 ## Epidemiology, micturition physiology, and aging
 
-### Prevalence and clinical recognition
+Community urinary incontinence (UI) affects ~**35% of women** (12% daily) and **22% of men** (5% daily), and approaches **60%** in nursing homes (1.3–2.0× higher in women). UI impairs quality of life and increases falls during toilet rushes; ask proactively because embarrassment hides it.
 
-Urinary incontinence (UI) is the complaint of any involuntary urine leakage. Prevalence rises with age and frailty and is 1.3 to 2.0 times higher in women. In community-dwelling older adults, any UI affects about **35% of women** and 22% of men. Daily UI affects 12% of women and 5% of men, and nursing home rates approach 60%.
+Continence requires low-pressure storage, fullness sensation, coordinated voiding, plus mobility, dexterity, cognition, and toilet access. The **cortex inhibits** voiding while the **brain stem facilitates** it: stroke, Parkinson disease, or frontal white-matter disease removes suprapontine inhibition (urgency UI); suprasacral spinal/brain-stem lesions cause **detrusor-sphincter dyssynergia**; sacral lesions impair detrusor contraction.
 
-Many older adults also experience lower urinary tract symptoms (LUTS), such as urgency, frequency, and nocturia, without leakage. Beyond skin irritation and caregiver burden, UI harms social well-being and increases falls during toilet rushes. Because embarrassment often prevents disclosure, ask patients periodically using open-ended questions. Specifically ask about holding urine, leakage frequency, and absorbent pad use.
+| Pathway | Level | Action |
+|---|---|---|
+| **Sympathetic** | T11–L2 | Relaxes dome (β) and closes neck/urethra (α) during storage |
+| **Somatic** | S2–S4 | Maintains pelvic floor and external sphincter tone |
+| **Parasympathetic** | S2–S4 | Contracts detrusor cholinergically to void |
 
-### Micturition physiology and neural control
-
-Effective continence requires intact lower urinary tract mechanics and adequate functional ability. Both bladder storage coordination and accessible toileting support must remain intact.
-
-- **Bladder and outlet:** low-pressure storage, fullness sensation, coordinated detrusor contraction with outlet relaxation, and no involuntary contractions.
-- **Functional requirements:** adequate mobility, manual dexterity, cognition, motivation, and an accessible toilet.
-
-The brain stem facilitates urination, whereas the cerebral cortex exerts an inhibitory influence. Stroke, Parkinson disease, or frontal white-matter disease removes suprapontine inhibition and causes urgency leakage. Frontal dysfunction reflects inadequate orbitofrontal activation and right inferior frontal hyperintensities.
-
-Brain stem or suprasacral spinal lesions uncouple bladder contraction from urethral relaxation. This uncoupling causes **detrusor-sphincter dyssynergia**, whereas sacral lesions impair detrusor contraction.
-
-**Bladder innervation pathways, spinal levels, and voiding actions**
-
-| Pathway | Spinal level | Bladder and outlet action |
-| --- | --- | --- |
-| Sympathetic | T11–L2 | Relaxes dome (beta-adrenergic) and closes neck and urethra (alpha-adrenergic) |
-| Somatic | S2–S4 | Keeps striated pelvic floor and external sphincter tone |
-| Parasympathetic | S2–S4 | Contracts detrusor cholinergically to void |
-
-![Figure 47-1: Central and peripheral nervous system pathways in micturition (p. 700)](hazzard8e_ch47_figure47-1.webp)
-
-Voluntary pelvic-floor contraction further inhibits parasympathetic activity during urine storage. Normally, filling pressure stays at **15 cm H₂O or less**. First urge occurs at 150 to 350 mL, and normal bladder capacity is 300 to 600 mL. Waking voids occur every 3 to 4 hours, with urine flow lasting under 2 minutes.
-
-### Aging changes and exam traps
-
-Age-related changes narrow physiologic reserve without making urinary leakage inevitable. Postvoid residual (PVR) increases with age while functional bladder capacity declines. Detrusor overactivity shows muscle protrusion junctions on biopsy and impaired cortical integration of afferent signals.
-
-Involuntary bladder contractions occur in **40% to 75%** of older incontinent adults. They also appear in 5% to 10% of continent older women. Up to one-third of older men with minimal symptoms also have involuntary contractions.
-
-**Age-related urinary incontinence factors in women and men**
-
-| Group | Age-related UI and LUTS factors |
-| --- | --- |
-| Women | Lower outlet resistance; risk rises with obesity, deconditioning, hysterectomy, and oral estrogen; prior childbirth matters less after age 65 |
-| Women (subtypes) | White women report higher stress UI rates; poor vaginal support correlates mainly with obstructive symptoms |
-| Men | Prostatic enlargement slows flow and promotes detrusor instability; higher nighttime urine output worsens nocturia |
-
-Many older adults develop **detrusor hyperactivity with impaired contractility (DHIC)**. Biopsy reveals widespread muscle degeneration, and involuntary contractions empty less than one-third of bladder volume. Because weak contractility mimics outlet obstruction on simple flow testing, evaluate frail men carefully. Consider filling cystometry and a pressure-flow study before prostatectomy in Parkinson disease or spinal cord injury.
-
-```chart
-type: bar
-title: Urinary incontinence prevalence in older adults (%)
-Community men, daily UI (approximately) | 5% | p. 699
-Community women, daily UI (approximately) | 12% | p. 699
-Community men, any UI (approximately) | 22% | p. 699
-Community women, any UI (approximately) | 35% | p. 699
-Nursing home residents (approaching) | 60% | p. 699
-```
+Normal filling pressure is **≤15 cm H₂O**, first urge 150–350 mL, capacity **300–600 mL**, voiding every 3–4 h (<2 min). With aging, PVR rises and capacity falls; involuntary detrusor contractions occur in **40%–75%** of older incontinent adults (5%–10% of continent women; up to 1/3 of minimally symptomatic men). In women, obesity, deconditioning, hysterectomy, and oral estrogen raise risk (prior childbirth matters less >65 yr). **Detrusor hyperactivity with impaired contractility (DHIC)** empties **<1/3** of bladder volume and mimics outlet obstruction—obtain cystometry/pressure-flow study before prostatectomy in frail men with Parkinson disease or spinal cord injury.
 
 <p class="section-sources">Sources: <a href="?chapter=47#p699">Hazzard p. 699–701</a> · <a href="?chapter=47#p703">p. 703</a> · <a href="?chapter=38#p562">Ch. 38 p. 562</a> · Harrison 22e p. 3890</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-44ea7b7d5de2b617e3e9bfed,mcq-30f0309dc8329f9569c19e59,mcq-e2d127b4b2b341b7154a9425,mcq-a77459f28aa5bea68b87e0b9,mcq-7fdc07afc2be6fd590641b66">Asked 5x · 2025, 2024, 2023, 2022</a></p>
 
 ## Reversible causes and medications worsening continence
 
-### Acute versus persistent triggers
-
-*Acute* (reversible) incontinence starts suddenly during acute illness or an iatrogenic event. It usually subsides once the underlying cause is treated. Hospital-acquired leakage can still persist for weeks after discharge and warrants reassessment. Reversible triggers also frequently worsen *persistent* incontinence.
-
-### Reversible urologic and local causes
-
-Symptomatic urinary tract infection (UTI) with frequency, urgency, or dysuria requires antimicrobial therapy. Do **not** treat asymptomatic bacteriuria, with or without pyuria, in clinically stable nursing home residents with chronic leakage. Antibiotics fail to improve continence in these residents and add harm. In noninstitutionalized patients, eradicating initial bacteriuria is reasonable to observe the clinical response.
-
-> Current practice (not the book): Do not screen for or treat asymptomatic bacteriuria outside pregnancy or high-risk urologic procedures.
-
-Atrophic vaginitis and urethritis belong to the genitourinary syndrome of menopause (GSM) and respond to topical estrogen. Exam shows patchy erythema, petechiae, friability, or an inflamed urethral caruncle. Postprostatectomy UI often resolves spontaneously during the first year. Recommend **pelvic floor muscle training (PFMT)** and avoid prostate surgery during year 1.
-
-> Current practice (not the book): Offer pelvic floor muscle training immediately after radical prostatectomy. Consider surgery at 6 months if severe stress incontinence persists, and offer it at 1 year.
-
-### Systemic, bowel, and functional triggers
-
-Constipation and **stool impaction** distend the rectum, compress the bladder outlet, impair emptying, and trigger reflex contractions. Hard impacted stool also leaks watery mucus and fluid around the mass, mimicking diarrhea. Treat impaction with disimpaction, laxatives, dietary fiber, fluids, and mobility. Never give loperamide for overflow liquid stool.
-
-Excess urine production can overwhelm a previously continent bladder. Check **postvoid residual (PVR)** in sudden-onset UI to rule out spinal cord compression or stroke.
-
-- **Metabolic polyuria:** hyperglycemia and hypercalcemia (not hypocalcemia).
-- **Fluid and cardiac overload:** excess fluids, caffeine, alcohol, volume overload, and heart failure.
-- **Venous insufficiency:** dependent edema (not peripheral arterial disease). Treat with compression stockings, leg elevation, sodium restriction, and diuretics when needed.
-- **Hospital barriers:** delirium, physical restraints, hospital lines, bed rails, and immobility.
-
-### Medications worsening continence
-
-Review every medication list carefully in patients with new or worsening incontinence. Stopping, switching, or retiming a single culprit drug may resolve UI completely.
+Screen acute/reversible causes (**DIAPERS**) in every sudden-onset or worsening UI (hospital-acquired UI can persist weeks after discharge):
+- **Infection:** Treat symptomatic UTI; **do NOT treat asymptomatic bacteriuria** (with or without pyuria) in stable nursing-home residents with chronic UI.
+- **Atrophic vaginitis/urethritis (GSM):** Patchy erythema, friability, or urethral caruncle → **topical vaginal estrogen**. Postprostatectomy UI often improves over year 1 → start **PFMT** and defer surgery in year 1 (current practice: consider at 6 mo if severe, offer at 1 yr).
+- **Fecal impaction:** Compresses outlet (retention) and leaks watery mucus around hard stool (mimicking diarrhea) → **disimpact**, give laxatives/fiber/fluids; **never give loperamide**.
+- **Polyuria & barriers:** Hyperglycemia, **hypercalcemia** (NOT hypocalcemia), excess fluids/caffeine/alcohol, heart failure, **venous insufficiency edema** (NOT peripheral arterial disease—use compression/elevation), delirium, restraints, lines, immobility. Check PVR in sudden-onset UI to exclude spinal cord compression or stroke.
 
 <div hidden data-study-aid="Drugs worsening continence" data-reader-metadata="study-aid"></div>
 
-**Medications and substances worsening urinary incontinence**
+| Culprit drug | Mechanism | Clinical clue & action |
+|---|---|---|
+| **ACE inhibitors** (e.g. enalapril) | Dry cough | Triggers stress leakage; switch class |
+| **Cholinesterase inhibitors** (e.g. donepezil) | Cholinergic detrusor contraction | Sudden urgency/frequency; weigh benefit |
+| **Anticholinergics, opioids** | Impaired emptying, constipation | High PVR, overflow, delirium; stop culprit |
+| **Diuretics, caffeine, alcohol** | Polyuria, irritation, sedation | Loop diuretics provoke urgency; retime/adjust |
+| **CCBs, gabapentin, pregabalin, glitazones** | Dependent edema (CCBs also aid retention) | Nocturnal polyuria; check legs & PVR |
+| **α-blockers / oral estrogen** | Urethral relaxation / tissue change | Avoid nonselective α-blockers and systemic estrogen in women |
+| **α/β-agonists; psychotropics** | Outlet constriction / sedation | Retention / impaired toilet access |
 
-| Drug or class | Mechanism | Clinical clue and action |
-| --- | --- | --- |
-| Diuretics, caffeine, alcohol | Polyuria, bladder irritation, sedation | Loop diuretics provoke urgency; adjust timing or dose |
-| Calcium channel blockers, gabapentin, pregabalin, glitazones | Dependent edema (calcium blockers also aid retention) | Nocturnal polyuria; inspect legs and check PVR |
-| Cholinesterase inhibitors (such as donepezil) | Cholinergic detrusor contraction | Sudden urgency and frequency; weigh cognitive benefit |
-| Angiotensin-converting enzyme (ACE) inhibitors (such as enalapril) | Dry cough | Cough triggers stress leakage; switch antihypertensive class |
-| Anticholinergics (such as oxybutynin), opioids | Impaired detrusor emptying, constipation | High PVR, overflow, delirium; stop culprit drug |
-| Alpha- and beta-adrenergic agonists | Outlet constriction or detrusor relaxation | Raises retention risk (beta agonists rarely) |
-| Alpha-adrenergic blockers | Urethral relaxation | Avoid nonselective agents in women (especially with loop diuretics) |
-| Antidepressants, antipsychotics, sedatives | Sedation, immobility, anticholinergic load | Impairs toilet access and urethral closure |
-| Oral or transdermal estrogen | Altered tissue and outlet tone | Worsens UI risk in older women |
+> Current practice (not the book): Do not screen for or treat asymptomatic bacteriuria outside pregnancy or high-risk urologic procedures.
 
-**Acute reversible UI and drug triage flow**
-
-```flow
-Sudden-onset UI: screen reversible causes with urinalysis, PVR when retention is suspected, fecal impaction check, medication review, and glucose/calcium or culture if indicated (pp. 701–705)
-Acute urinary retention (elevated PVR) or fecal impaction present (pp. 701–702)?
-yes: Relieve outflow obstruction first: disimpact stool and treat constipation, stop urinary-retaining drugs, and evaluate sudden high PVR for acute spinal or CNS lesion (pp. 701–702)
-no: Treat symptomatic UTI (frequency, urgency, dysuria) with antimicrobials — never asymptomatic bacteriuria in chronic nursing-home UI — consider topical estrogen for atrophic vaginitis, adjust culprit drugs (diuretic, ACE inhibitor, cholinesterase inhibitor), and evaluate further if hospital-acquired UI persists several weeks (pp. 701–703)
-```
-
-<p class="section-sources">Sources: <a href="?chapter=47#p701">Hazzard p. 701–703</a> · <a href="?chapter=47#p705">p. 705</a> · <a href="?chapter=47#p714">p. 714</a> · <a href="?chapter=47#p716">p. 716–717</a> · <a href="?chapter=36#p527">Ch. 36 p. 527</a> · <a href="?chapter=58#p879">Ch. 58 p. 879</a> · <a href="?chapter=87#p1353">Ch. 87 p. 1353</a> · Harrison 22e p. 1092 · American Urological Association (AUA) / Society of Genitourinary Reconstructive Surgeons (GURS) / Society of Urodynamics, Female Pelvic Medicine and Urogenital Reconstruction (SUFU) postprostatectomy guideline (2024) · <a href="https://doi.org/10.1111/jgs.18372">American Geriatrics Society (AGS) Beers Criteria (2023)</a></p>
+<p class="section-sources">Sources: <a href="?chapter=47#p701">Hazzard p. 701–703</a> · <a href="?chapter=47#p705">p. 705</a> · <a href="?chapter=47#p714">p. 714</a> · <a href="?chapter=47#p716">p. 716–717</a> · <a href="?chapter=36#p527">Ch. 36 p. 527</a> · <a href="?chapter=58#p879">Ch. 58 p. 879</a> · <a href="?chapter=87#p1353">Ch. 87 p. 1353</a> · Harrison 22e p. 1092 · AUA/GURS/SUFU 2024 · <a href="https://doi.org/10.1111/jgs.18372">AGS Beers Criteria 2023</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-ec5cbb9f7b28b3e7733522d9,mcq-c6b6b0376463f87b97f47931,mcq-9dcabfcf87a03b3d498fce3d,mcq-b0830837aa5b57c0f1e2f3e2,mcq-d3016371143763c986f9973c,mcq-2e7dd4430690d60bc89b80f4,mcq-c2ee36b048f810572296abfe,mcq-77e6ef73149271bca24a7601">Asked 8x · 2026, 2025, 2024, 2021</a></p>
 
 ## Types of persistent urinary incontinence
 
-![Table 47-5: Basic types and causes of persistent urinary incontinence (p. 704)](hazzard8e_ch47_table47-5_p704.webp)
-
-### Core mechanisms and patterns
-
-Persistent UI arises from failure to store urine, failure to empty, or both. These underlying mechanisms frequently overlap in older adults.
-
-**Differential comparison of persistent urinary incontinence types**
-
-| Type | Clinical features | Mechanisms and causes | Clues and primary treatment |
-| --- | --- | --- | --- |
-| Stress UI | Usually small leaks with cough, laugh, sneeze, or exercise (intrinsic weakness occasionally causes constant wetting) | Pelvic floor weakness and urethral hypermobility; intrinsic sphincter weakness (lower tract surgery; prostate surgery or radiation in men) | Simultaneous leak on standing cough test; pelvic floor (Kegel) exercises, behavioral therapy, injections, or surgery |
-| Urgency UI and overactive bladder (OAB) | Sudden strong urge; variable, often larger leaks; OAB adds urgency, sometimes frequency and nocturia ("wet" if leaking) | Detrusor hyperactivity (isolated, local genitourinary lesion, obstruction, stroke, dementia, parkinsonism, multiple sclerosis); poor compliance in some (irradiation, interstitial cystitis) | Delayed (>3 s) leak on cough test; bladder training, bladder relaxants, topical estrogen if atrophic, or alpha blockers in men |
-| High-PVR (overflow) UI | Usually small leaks (stress or urge pattern); chronic painless or acute painful palpable bladder; hesitancy, intermittent stream, or straining | Outflow obstruction (prostate, stricture, severe cystocele), acontractile bladder (diabetes, low spinal cord injury), dyssynergia (multiple sclerosis, suprasacral cord lesions), drugs | PVR >200 mL abnormal (abdominal exam misses moderate retention); relieve obstruction, intermittent or indwelling catheter, stop culprit drugs |
-| Functional UI | Leakage from inability to toilet; lower genitourinary disorders (often detrusor overactivity) may coexist | Severe dementia or neurologic disease, impaired mobility, psychological unwillingness (depression, hostility), environmental barriers | Assess cognition, mobility, and barriers; caregiver toileting (scheduled, habit, prompted), environmental fixes, and pads |
-| Mixed UI | Combined stress and urgency leakage (commonest overlap in older women; urge plus functional UI is common in nursing homes) | Combined stress and urgency mechanisms | Target whichever symptoms bother the patient most first |
-
-### Clinical nuances and exam traps
-
-Stress UI may need no specific treatment if it does not bother the patient. In men, stress UI is uncommon and mainly follows prostate procedures or pelvic radiation. Urinary urgency, sometimes with frequency and nocturia and with or without leakage, defines **overactive bladder (OAB)**, evaluated like urgency UI. The term "wet" OAB indicates that urine leakage also occurs.
-
-Distinguish **acute urinary retention** from chronic urinary retention on physical exam. Acute retention causes a painful, palpable bladder with inability to void. Chronic retention produces a painless bladder that remains palpable after voiding. Suprasacral spinal cord lesions such as multiple sclerosis may cause detrusor-sphincter dyssynergia, occasionally requiring sphincterotomy.
-
-In mixed UI, first target whichever symptoms bother the patient most. In **functional UI**, lower genitourinary pathology may coexist, most commonly detrusor overactivity. A therapeutic trial may be needed to identify the dominant cause.
+| Type | Features & mechanism | Primary care |
+|---|---|---|
+| **Stress UI** | Small leaks with cough/laugh/exercise; pelvic floor/sphincter weakness (in men, mainly post-prostate surgery/radiation) | **Simultaneous** leak on standing cough test; **Kegel (PFMT)** first-line, surgery if refractory |
+| **Urgency UI / OAB** | Sudden strong urge, often larger leaks ("wet" OAB = leaking); detrusor overactivity | **Delayed (>3 s)** leak on cough test; bladder training, bladder relaxants, topical estrogen, α-blocker in men |
+| **High-PVR (overflow)** | Small leaks + hesitancy/straining; painful palpable bladder (acute) vs painless (chronic); BPH/stricture, acontractile bladder, dyssynergia, drugs | **PVR >200 mL** abnormal; relieve obstruction, intermittent/indwelling cath, stop culprits |
+| **Functional UI** | Inability to reach toilet (dementia, immobility, barriers); detrusor overactivity often coexists | Caregiver toileting (scheduled/habit/prompted), environmental fixes, pads |
+| **Mixed UI** | Stress + urgency (commonest in older women; urge + functional in nursing homes) | Target whichever symptoms bother the patient most first |
 
 <p class="section-sources">Sources: <a href="?chapter=47#p703">Hazzard p. 703–704</a> · <a href="?chapter=47#p714">p. 714</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7c2dad0adf8d1917ff506524">Asked 1x · 2020</a></p>
 
 ## Clinical evaluation, postvoid residual, and referral
 
-### Initial workup and history
+Basic workup for every persistent UI: **focused history** (bladder diary, 3IQ, storage vs voiding, nocturia/meds), **targeted exam** (mobility, cognition, lumbosacral nerves, abdomen/rectal/pelvic), **clean urinalysis** (no routine catheterization; add glucose/calcium/culture if sudden onset), and **PVR** by ultrasound when retention risk exists (neuropathy, obstructive symptoms, prior retention, anticholinergics). Abdominal palpation detects only **≥500 mL**. **Standing cough stress test** (~200 mL fill): simultaneous leak = stress UI; delayed (>3 s) = detrusor overactivity.
 
-The initial evaluation identifies reversible contributors, detects referral indications, and aligns care with patient and caregiver goals. Every patient with persistent UI needs a focused history, targeted examination, and urinalysis. Measure **postvoid residual (PVR)** when retention risk exists, though routine testing in every older adult remains controversial.
+**PVR cutoffs:** **<100 mL** adequate; **100–200 mL** interpret clinically; **>200 mL** abnormal. Skip routine urodynamics initially; **refer to urology** for:
+- **PVR ≥200 mL** or difficulty passing a 14-Fr straight catheter.
+- Unexplained hematuria (**≥3 RBC/HPF** without infection) or **≥2 symptomatic UTIs/12 mo**.
+- Pelvic/lower-tract surgery or radiation within 6–12 mo, full-height cystocele, marked/suspicious prostate (induration/asymmetry), or refractory symptoms.
 
-In the **history**, characterize leakage timing, frequency, and volume, and check for sudden-onset triggers. A bladder diary and the validated 3 Incontinence Questions (3IQ) tool help classify UI and track response.
-
-- **Symptom pattern:** storage symptoms versus voiding symptoms, including hesitancy, intermittent stream, and straining.
-- **Contributing factors:** nocturia drivers (sleep issues and sedatives), active comorbidities, medications, and symptom bother.
-- **Sudden-onset UI labs:** consider urine culture, serum glucose, or serum calcium.
-
-### Targeted examination and urinalysis
-
-Abdominal palpation misses moderate retention yet detects **500 mL or more** as a firm, dull midline mass. Inspect women for pelvic prolapse and atrophic vaginitis, and collect a clean urinalysis without routine catheterization. Test urinalysis for infection, hematuria, and glucosuria, using a clean condom catheter in men unable to void.
-
-- **General and neurologic exam:** mobility, cognition, lumbosacral nerves, and signs of edema or heart failure.
-- **Regional exam:** abdominal, rectal, and genital findings.
-
-Perform a **standing cough stress test** at roughly half bladder capacity (~200 mL). Have the woman cough vigorously once, plus three times if initially negative. Simultaneous leakage confirms stress UI. Delayed leakage after 3 seconds or triggered voiding indicates a cough-induced detrusor contraction.
-
-![Figure 47-2: Assessment and initial management summary for geriatric urinary incontinence (p. 706)](hazzard8e_ch47_figure47-2.webp)
-
-### Postvoid residual and specialist referral
-
-History and physical examination frequently miss incomplete bladder emptying. Measure PVR by portable ultrasound minutes after voiding in patients at high retention risk.
-
-- **Neurologic conditions:** diabetic neuropathy or central and peripheral neurologic disease.
-- **Voiding risk:** obstructive voiding symptoms, prior retention, or heavy anticholinergic use.
-
-A PVR under 100 mL without straining reflects adequate bladder emptying. Values between 100 and 200 mL depend on symptoms, whereas **greater than 200 mL** is abnormal. Noninvasive flowmetry in men also helps detect outlet obstruction or weak detrusor contractility. Complex urodynamics are unnecessary initially, so refer to a specialist only when red flags appear.
-
-**Urology referral criteria and diagnostic thresholds for incontinence**
-
-| Referral indication | Specific threshold or finding |
-| --- | --- |
-| Elevated postvoid residual | 200 mL or higher |
-| Catheterization difficulty | Difficulty passing a 14-French straight catheter |
-| Unexplained hematuria | 3 or more red blood cells per high-power field (RBC/HPF) without infection |
-| Recurrent symptomatic infections | 2 or more episodes within 12 months |
-| Recent pelvic intervention | Pelvic or lower tract surgery or irradiation within 6 to 12 months |
-| Anatomic abnormality | Prominent cystocele descending full vaginal height, marked prostate enlargement, or suspected prostate cancer (induration or asymmetry) |
-| Refractory symptoms | Failure of adequate behavioral or pharmacologic trials |
-
-```chart
-type: bar
-title: Bladder volume and PVR clinical thresholds (mL)
-Adequate PVR without straining (below cutoff) | 100 | p. 707
-Standing cough test fill (approximately) | 200 | p. 705
-Abnormal PVR (above cutoff) | 200 | p. 707
-Palpable midline bladder distention (minimum) | 500 | p. 705
-Normal adult bladder capacity (upper limit) | 600 | p. 701
-```
-
-<p class="section-sources">Sources: <a href="?chapter=47#p704">Hazzard p. 704–708</a> · Harrison 22e p. 3891 · <a href="https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/OAB%202024%20Unabridgedv2.pdf">AUA/SUFU overactive bladder guideline (2024)</a></p>
+<p class="section-sources">Sources: <a href="?chapter=47#p704">Hazzard p. 704–708</a> · Harrison 22e p. 3891 · <a href="https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/OAB%202024%20Unabridgedv2.pdf">AUA/SUFU OAB guideline 2024</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7b5f1873a64c120ce3892039">Asked 1x · 2023</a></p>
 
 ## Behavioral, lifestyle, and environmental management
 
-![Table 47-9: Primary treatments for different types of geriatric urinary incontinence (p. 709)](hazzard8e_ch47_table47-9_p709.webp)
+Avoid hospital indwelling catheters unless tracking hourly hemodynamic output or end-of-life comfort. Core measures: **5%–10% weight loss** in women, limit evening fluids/caffeine/alcohol, treat constipation, optimize lighting and toilet aids (e.g., bedside commode after knee surgery), and use pads without skipping diagnosis. Patient-dependent behavioral care improves ~**75%** of motivated intact adults.
 
-![Table 47-12: Drugs commonly used to treat urinary incontinence (p. 712)](hazzard8e_ch47_table47-12_p712.webp)
-
-![Table 47-12 (continued): Drugs commonly used to treat urinary incontinence (p. 713)](hazzard8e_ch47_table47-12-continued_p713.webp)
-
-### General supportive and environmental care
-
-Match treatment to the UI mechanism, physical and cognitive capacity, and patient preferences. In hospitalized older adults, avoid indwelling catheters unless hourly output guides hemodynamic instability or end-of-life comfort. Rely instead on accessible toilet substitutes paired with scheduled toileting.
-
-In women, **modest weight loss (5% to 10%)** reduces urine leakage episodes. Absorbent pads contain urine and protect skin, but must never replace diagnostic evaluation. Core supportive measures apply across all UI types.
-
-- **Fluid habits:** moderate caffeine, alcohol, and evening fluid intake.
-- **Bowel and skin care:** treat constipation promptly and protect perineal skin.
-- **Bathroom access:** improve lighting and add toilet aids, such as a bedside commode after knee surgery.
-
-### Patient- and caregiver-dependent behavioral programs
-
-Patient-dependent behavioral therapies match drug efficacy in many trials. They improve symptoms in roughly **three-fourths** of motivated, cognitively intact patients. Caregiver-dependent programs rely on staff or family when cognition or mobility is impaired.
-
-**Behavioral urinary incontinence therapies, candidates, and protocols**
-
-| Intervention | Ideal candidate | Protocol and clinical notes |
-| --- | --- | --- |
-| Pelvic floor muscle (Kegel) exercises | Intact cognition (stress, urgency, mixed, postprostatectomy UI) | Squeeze without Valsalva (3 sets of 15 daily, 3–10 second holds). Contract once before coughing or rapidly to abort urgency |
-| Bladder training | Intact cognition (urgency or mixed UI) | Combines bladder diary, urge suppression, and pelvic floor exercises without biofeedback |
-| Bladder retraining | After temporary indwelling catheter | Remove catheter without clamping, treat infection, toilet every 2 hours by day and 4 hours at night |
-| Scheduled toileting | Impaired cognition or mobility | Assist to toilet every 2–3 hours during the day regardless of expressed urge |
-| Habit training | Impaired cognition or mobility | Tailor variable toileting schedule to recorded voiding and wetting pattern |
-| Prompted voiding | Impaired residents (25%–40% respond) | Ask wet or dry up to 3 times every 2 hours by day, praise dry checks, test with a 3-day trial |
-
-![Figure 47-3: Example of an ambulatory bladder record for tracking voids and leakage (p. 707)](hazzard8e_ch47_figure47-3.webp)
-
-Teach pelvic floor contractions verbally, in writing, or by squeezing an inserted vaginal or rectal finger. Add biofeedback if a patient bears down with a Valsalva maneuver. Vaginal or rectal electrical and magnetic stimulation can aid training, though equipment needs limit use. During nighttime prompted voiding, check every 1 to 2 hours and prompt only when awake to protect sleep.
-
-### Post-catheter bladder retraining and exam traps
-
-During retraining after catheter removal, track voids, leaks, fluid intake, and PVR. If retention develops or 8-hour output stays **240 mL or less**, check PVR every 6 to 8 hours. Continue checks until residuals drop to 200 mL or less. Reinsert a Foley catheter and retry voiding later if PVR exceeds 300 to 400 mL.
-
-Encourage voiding triggers and emptying aids during toileting attempts. Before extending intervals under 2 hours or adding a bladder relaxant, confirm a low PVR. Refer to urology if poor emptying persists for 1 to 2 weeks. Consider urodynamic testing if poor emptying continues at 3 to 4 weeks.
-
-- **Voiding triggers:** running water, inner-thigh stroking, and suprapubic tapping.
-- **Emptying aids:** leaning forward, suprapubic pressure, and double voiding.
-
-**Post-catheter bladder retraining flow and timeline**
-
-```flow
-Remove Foley without clamping -> treat UTI -> toilet every 2 h day, 4 h night (p. 711)
-Retention or 8-h output ≤ 240 mL despite adequate fluid intake? (p. 711)
-yes: Check PVR every 6–8 h until ≤ 200 mL -> reinsert Foley if > 300–400 mL (p. 711)
-no: If voiding more often than every 2 h: confirm low PVR, gradually delay voids, and consider a bladder relaxant (p. 711)
-Teach voiding triggers and emptying aids -> difficult voiding at 1–2 wk: consider urology (p. 711)
-If high residuals persist at 3–4 weeks: consider urodynamic evaluation (p. 711)
-```
+| Program | Candidate & protocol |
+|---|---|
+| **PFMT (Kegels)** | Intact cognition (stress, urgency, mixed, postprostatectomy): **3 sets of 15/day**, 3–10 s holds without Valsalva (add biofeedback if straining); squeeze before cough or rapidly to abort urge |
+| **Bladder training** | Intact cognition (urgency/mixed): diary + urge suppression + PFMT |
+| **Scheduled / habit / prompted voiding** | Impaired cognition/mobility: scheduled q2–3h; habit = tailored to diary; **prompted voiding** q2h day (ask wet/dry, praise dry; **25%–40%** NH respond; 3-day trial; prompt only when awake at night) |
+| **Post-catheter bladder retraining** | Remove Foley **without clamping**, treat UTI, toilet q2h day / q4h night; if retention or 8-h output **≤240 mL**, check PVR q6–8h until ≤200 mL and **reinsert if >300–400 mL**; urology at 1–2 wk, urodynamics at 3–4 wk |
 
 <p class="section-sources">Sources: <a href="?chapter=47#p706">Hazzard p. 706–711</a> · Harrison 22e p. 3891</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-08d1f5a8c0d9c28af969b1a0,mcq-93174381fd654b82b0cca672,mcq-16901cf73d684c18a48a5302,mcq-d332a08b6fe7baa4d221260c">Asked 4x · 2025, 2023, 2021, 2020</a></p>
 
 ## Pharmacotherapy, procedures, devices, and catheters
 
-### Urgency UI treatment principles and antimuscarinics
+Pair drugs with behavioral care (cuts urgency UI **60%–70%**; allow a **2–4 week** trial).
 
-Prescribe medications alongside behavioral therapy, since selected older adults respond similarly to younger patients. Most studies suggest drug therapy for urgency urinary incontinence (UI) cuts leakage frequency by **60% to 70%** in selected older adults. Allow a 2- to 4-week trial before judging efficacy or switching agents.
+| Drug / class | Dose & role | Key cautions & renal/hepatic caps |
+|---|---|---|
+| **Antimuscarinics** (oxybutynin IR 2.5–5 mg TID / 3.9 mg patch; tolterodine 4 mg ER; darifenacin 7.5–15 mg; solifenacin 5–10 mg; fesoterodine 4–8 mg; trospium 20 mg BID / 60 mg ER) | Urgency UI/OAB (trospium empty stomach >1 h pre-meal; 20 mg qhs if CrCl <30 or age >75) | Dry mouth, constipation, blurry vision, delirium, **~50% ↑ dementia odds** (worst with oxybutynin IR); caution glaucoma, severe GERD, retention |
+| **Beta-3 agonists** (**mirabegron** 25–50 mg/d; **vibegron** 75 mg/d) | Urgency UI/OAB **without anticholinergic harm** | Mirabegron raises BP/HR (avoid uncontrolled HTN ≥180/110), CYP2D6 inhibitor, max 25 mg if eGFR 15–29 or Child-Pugh B; vibegron avoids HTN/CYP2D6 warnings (avoid <15/Child-Pugh C; monitor digoxin) |
+| **Topical vaginal estrogen** | Cream 0.5–1 g nightly 1–2 wk then 2–3×/wk, or ring q3mo | Needs months; contraindicated in gynecologic cancer, relative in breast cancer (oral estrogen worsens UI) |
+| **α-blockers** (tamsulosin 0.4–0.8 mg, alfuzosin 10 mg, silodosin 4–8 mg; nonselective doxazosin/terazosin/prazosin) | First-line male OAB/BPH (combine with relaxant + PFMT if needed); silodosin 4 mg if CrCl 30–50 | Orthostasis (less with uroselective); avoid nonselective in women; **poor efficacy if PVR >200–300 mL** |
+| **Tadalafil** 5 mg/d (PDE5i) | Male BPH/OAB | Orthostasis; **contraindicated** with nitrates and nonselective α-blockers (label: avoid any BPH α-blocker) |
+| **5α-reductase inhibitors** (finasteride 5 mg type II; dutasteride 0.5 mg I–II) | Shrink prostate ≤30% over 6 mo | Sexual dysfunction, gynecomastia (finasteride), higher high-grade cancer risk, **suicidal ideation** warning; may fail if PVR >200–300 mL |
+| **Stress UI drugs** (pseudoephedrine 30–60 mg TID; duloxetine 30–60 mg/d) | Less effective than behavioral/surgery | Pseudoephedrine contraindicated in HTN/CVD; duloxetine second-line in some countries |
 
-**Comparison of urinary incontinence drug classes and roles**
+> Current practice (not the book): Avoid bladder antimuscarinics in delirium/dementia when possible (especially oxybutynin IR); counsel on dementia risk and finasteride suicidal ideation.
 
-| Drug class | Target UI and mechanism | Key cautions and limitations |
-| --- | --- | --- |
-| Antimuscarinics | Urgency UI / overactive bladder (OAB); increase bladder capacity and diminish involuntary contractions | Dry mouth, constipation, blurry vision, delirium; studies suggest ~50% higher dementia odds; caution in glaucoma, severe reflux; may rarely cause retention |
-| Beta-3 agonists | Urgency UI / OAB; inhibit detrusor contraction without anticholinergic effects | May raise blood pressure; avoid in uncontrolled hypertension (vibegron label omits hypertension warning); may rarely cause retention |
-| Topical vaginal estrogen | Urgency UI or irritative symptoms with atrophic vaginitis; strengthens periurethral tissues | Often needs several months for benefit; gynecologic cancer contraindicated, breast cancer relative contraindication (oral estrogen worsens UI) |
-| Alpha-adrenergic antagonists | OAB symptoms (with or without UI) in older men; relax urethral and prostatic smooth muscle | May be first-line in men (combine with bladder relaxant plus pelvic floor exercises if needed); orthostasis; poor efficacy if PVR >200–300 mL |
-| Phosphodiesterase type 5 (PDE5) inhibitor (tadalafil) | Male benign prostatic hyperplasia (BPH) and OAB symptoms; increases nitric oxide–activated cyclic guanosine monophosphate (cGMP) | Orthostatic hypotension, flushing, headache; contraindicated with nonselective alpha blockers (label: avoid with nitrates or any BPH alpha blocker) |
-| 5-Alpha-reductase inhibitors (finasteride, dutasteride) | Male BPH / OAB symptoms; block conversion of testosterone to dihydrotestosterone | Sexual dysfunction, gynecomastia (finasteride), lower overall but higher high-grade prostate cancer risk; may still need surgery if PVR >200–300 mL |
-| Stress UI drugs (pseudoephedrine, duloxetine) | Stress UI; increase urethral smooth-muscle contraction (less efficacious than urgency drugs) | Less efficacious than urgency drugs; pseudoephedrine contraindicated in hypertension and cardiovascular disease; duloxetine second-line in some countries |
+**Procedures:** Severe female stress UI → **synthetic mid-urethral sling** (best subjective outcome), collagen injections, fascial sling, or Burch; severe male postprostatectomy stress UI → artificial sphincter or sling. Men with spontaneous acute retention, recurrent UTIs, hydronephrosis, or BPH overflow with hesitancy → evaluate for **prostate resection** (obstructive symptoms respond better than irritative). Refractory urgency UI: **PTNS** (weekly 30 min ×12 wk; non-neurogenic), **sacral neuromodulation**, or **cystoscopic botulinum toxin A** (~6 mo; confirm PVR ≤200 mL and self-catheterization ability).
 
-Antimuscarinics increase bladder capacity and suppress involuntary contractions. Systemic adverse effects occur most commonly with immediate-release formulations. Use cautiously in glaucoma and severe gastroesophageal reflux disease, and monitor dementia patients for delirium. Epidemiologic studies suggest roughly a **50% relative increase** in dementia odds.
+**Catheters & devices:** **Clean intermittent straight catheterization** (2–4+/day, keep <300–400 mL) lowers UTI risk vs chronic indwelling catheters (preferred in paraplegia/neurogenic retention). Reserve condom catheters for dependent men without retention (higher UTI risk than pads); penile clamps must be released **every 2 hours**; pessaries help prolapse-linked UI. Reserve **chronic indwelling catheters** (closed system, smallest bore; no routine irrigation, povidone-iodine meatal care, prophylaxis, or fixed arbitrary changes) for uncorrectable retention, urine-soaked wounds, terminal comfort, or patient preference.
 
-- **Systemic anticholinergic effects:** dry mouth, constipation, blurred vision, elevated intraocular pressure, and delirium.
-- **Retention risk factors:** outlet obstruction, diabetes, or impaired detrusor contractility.
-
-> Current practice (not the book): Avoid bladder antimuscarinics in delirium or dementia when possible, especially immediate-release oxybutynin. Counsel patients on dementia risk.
-
-> Current practice (not the book): Take trospium on an empty stomach at least 1 hour before meals. At age 75 or older, the dose may be reduced to 20 mg daily based on tolerability.
-
-### Beta-3 agonists and vaginal estrogen
-
-Beta-3 agonists relax the detrusor during filling without anticholinergic harms. Mirabegron can raise blood pressure and heart rate, so avoid beta-3 agents in uncontrolled hypertension. Watch both agents for retention and angioedema, and check estimated glomerular filtration rate (eGFR) and Child-Pugh class. Mirabegron inhibits **cytochrome P450 2D6 (CYP2D6)**, whereas vibegron is also indicated for men taking BPH drugs.
-
-> Current practice (not the book): Cap mirabegron at 25 mg daily for eGFR 15–29 or Child-Pugh B. Avoid below 15, on dialysis, in Child-Pugh C, or at ≥180/110 mm Hg. Monitor blood pressure and CYP2D6 interactions.
-
-> Current practice (not the book): Vibegron needs no adjustment down to eGFR 15 or Child-Pugh B, with no hypertension or CYP2D6 warning. It may be crushed in applesauce; monitor serum digoxin levels.
-
-Topical vaginal estrogen strengthens periurethral tissues in atrophic vaginitis over several months. Gynecologic cancer is an absolute contraindication, and breast cancer is a relative contraindication.
-
-> Current practice (not the book): Contraindicated in active estrogen-dependent neoplasia. Selected breast-cancer survivors failing nonhormonal care may consider low-dose vaginal estrogen after risk-benefit discussion. Consult the oncologist if on an aromatase inhibitor.
-
-**Urgency urinary incontinence agents: class, dosing, and cautions**
-
-| Drug (class) | Standard dose | Key cautions and renal or hepatic rules |
-| --- | --- | --- |
-| Oxybutynin (antimuscarinic) | 2.5–5.0 mg 3×/day immediate-release (IR); 3.9 mg/day patch (twice weekly); 3% pump or 10% gel packet daily | Dry mouth, blurry vision, elevated intraocular pressure, delirium, constipation (less dry mouth with patch or gel); strongest cognitive-harm evidence (current practice) |
-| Tolterodine (antimuscarinic) | 1–2 mg 2×/day (IR) or 4 mg extended-release (ER) daily | Anticholinergic effects (less dry mouth with ER); lower dose for severe renal impairment or reduced hepatic function |
-| Darifenacin (antimuscarinic) | 7.5–15 mg daily | Anticholinergic effects; lower dose if reduced hepatic function |
-| Solifenacin (antimuscarinic) | 5–10 mg daily | Anticholinergic effects; lower dose for severe renal impairment or reduced hepatic function |
-| Fesoterodine (antimuscarinic) | 4–8 mg daily | Anticholinergic effects; use carefully in glaucoma and severe gastroesophageal reflux |
-| Trospium (antimuscarinic) | 20 mg 2×/day (IR) or 60 mg every morning (ER) on empty stomach >1 hour before meal | 20 mg at bedtime if creatinine clearance (CrCl) <30 mL/min or age >75 years; avoid ER in severe renal impairment or reduced hepatic function |
-| Mirabegron (beta-3 agonist) | 25–50 mg daily | May elevate blood pressure; tachycardia; avoid in uncontrolled hypertension; max 25 mg/day in reduced hepatic function (label: eGFR 15–29 mL/min/1.73 m² or Child-Pugh B; avoid <15, dialysis, or Child-Pugh C) |
-| Vibegron (beta-3 agonist) | 75 mg daily | Headache; avoid in severe renal or hepatic impairment (label: avoid eGFR <15 or Child-Pugh C; no hypertension warning; monitor digoxin) |
-| Topical vaginal estrogen (local estrogen) | Cream 0.5–1.0 g nightly 1–2 weeks then 2–3×/week, or ring every 3 months | Often takes several months for benefit; contraindicated with personal history of gynecologic cancer; relative contraindication with breast cancer |
-
-### Prostate and stress UI medications
-
-In older men with OAB, alpha-adrenergic antagonists may be preferred first-line when fall risk allows. They relax prostatic and urethral smooth muscle, and combining an alpha blocker, bladder relaxant, and behavioral therapy may be more effective. **Tadalafil** inhibits PDE5 to boost cGMP. It is contraindicated with nitrates and nonselective alpha blockers.
-
-> Current practice (not the book): Tadalafil is contraindicated with nitrates and guanylate cyclase stimulators. Avoid combining it with any alpha blocker for benign prostatic hyperplasia.
-
-**5-Alpha-reductase inhibitors** block testosterone conversion to 5-alpha-dihydrotestosterone (DHT). Finasteride inhibits type II, whereas dutasteride inhibits types I and II. Both shrink the prostate up to 30% over 6 months and lower overall prostate cancer. Both raise high-grade cancer risk and cause sexual dysfunction, and finasteride also lists gynecomastia.
-
-> Current practice (not the book): Suicidal ideation is a confirmed adverse effect of finasteride. Counsel patients to report depressed mood or suicidal thoughts, and exercise caution with dutasteride.
-
-Neither cholinergic agonists nor alpha blockers reliably fix chronic high-PVR retention. Oral prostate drugs may fail when obstruction keeps postvoid residual (PVR) above 200 to 300 mL.
-
-For stress UI, medications underperform behavioral and surgical care. Pseudoephedrine lacks regulatory approval for stress UI and is contraindicated in hypertension or cardiovascular disease. Duloxetine acts via spinal alpha-adrenergic pathways and is recommended in some countries only as second-line therapy for patients preferring drugs over surgery.
-
-**Male overactive bladder and stress incontinence agents comparison**
-
-| Drug (class) | Standard dose | Key cautions and renal rules |
-| --- | --- | --- |
-| Nonselective alpha blockers (doxazosin, terazosin, prazosin) | Doxazosin 1–8 mg at bedtime; terazosin 1–10 mg at bedtime; prazosin 1–2 mg 3×/day | Postural hypotension, dizziness, lowers blood pressure; avoid in women with UI (Beers) |
-| Uroselective alpha blockers (alfuzosin, silodosin, tamsulosin) | Alfuzosin 10 mg at bedtime; silodosin 4–8 mg daily; tamsulosin 0.4–0.8 mg daily | Less effect on blood pressure (greater at tamsulosin 0.8 mg); silodosin 4 mg daily if CrCl 30–50 mL/min |
-| Tadalafil (PDE5 inhibitor) | 5 mg daily | Orthostatic hypotension, flushing, headache; contraindicated with nonselective alpha blockers (label: avoid with nitrates or any BPH alpha blocker) |
-| Finasteride (type II 5-alpha-reductase inhibitor) | 5 mg daily | Sexual dysfunction, gynecomastia, lower overall but higher high-grade prostate cancer risk; suicidal ideation (label) |
-| Dutasteride (type I & II 5-alpha-reductase inhibitor) | 0.5 mg daily | Sexual dysfunction, lower overall but higher high-grade prostate cancer risk; precautionary mood warning (label) |
-| Pseudoephedrine (alpha-adrenergic agonist) | 30–60 mg 3×/day | Headache, tachycardia, elevated blood pressure; contraindicated in hypertension and cardiovascular disease |
-| Duloxetine (spinal alpha-adrenergic effect) | 30–60 mg daily | Nausea, dry mouth (xerostomia), headache; second-line option in some countries for patients preferring drugs over surgery |
-
-### Surgical and procedural options
-
-Surgery effectively treats severe or refractory stress UI. Urodynamics are optional in uncomplicated stress-predominant UI without voiding difficulty. Men with severe postprostatectomy stress UI can receive an artificial urinary sphincter or male sling.
-
-- **Synthetic mid-urethral slings:** outpatient female surgery with the strongest subjective outcomes.
-- **Other female options:** periurethral collagen injections, autologous pubovaginal fascial slings, and Burch colposuspension.
-
-Evaluate men for prostatic resection after acute retention needing drainage, especially spontaneous retention. Also evaluate men when residuals cause recurrent UTIs or hydronephrosis. Obstructive symptoms respond better to prostate surgery than irritative symptoms.
-
-Three minimally invasive procedures treat refractory urgency UI. Choice depends on neurogenic etiology, surgical fitness, and postvoid residual.
-
-**Minimally invasive procedures for refractory urgency incontinence**
-
-| Procedure | Protocol and effect | Key geriatric caveat |
-| --- | --- | --- |
-| Percutaneous tibial nerve stimulation (PTNS) | Weekly 30-minute outpatient sessions near medial malleolus for up to 12 weeks | Generally well tolerated; effective in adults without underlying neurogenic bladder |
-| Sacral neuromodulation | Two-stage operation under general anesthesia implanting hip generator and sacral leads | Can be safe, effective, and durable; lower cure rates in older and multimorbid adults |
-| Cystoscopic botulinum toxin A | Cystoscopic multi-site bladder injections; early trials suggest ~6-month duration | Equally effective in older and younger groups; measure PVR and confirm self-catheterization ability (label) |
-
-> Current practice (not the book): Fixed treatment steps are dropped. Before botulinum toxin, measure postvoid residual and confirm self-catheterization ability. Avoid in active infection or residual >200 mL without self-catheterization.
-
-### External and intermittent catheters
-
-Reserve external condom catheters for intractable UI in severely dependent or palliative men without retention. They carry higher symptomatic UTI rates than pads, and female external devices also exist.
-
-**Intermittent straight catheterization** with clean home technique lowers UTI risk compared with chronic indwelling catheters. Catheterize 2 to 4 or more times daily, keeping residuals below 300 to 400 mL. Nursing home use is limited by male anatomic abnormalities, resistant organisms, and sterile-tray costs.
-
-### Chronic indwelling catheters and mechanical devices
-
-Chronic indwelling catheters carry the highest risks, leading some experts to prefer suprapubic catheters. Maintain a closed sterile system using the smallest suitable catheter bore. Examine the abdomen and genitalia promptly if output falls, pericatheter leakage rises, or pain develops.
-
-- **Chronic catheter risks:** chronic bacteriuria, stones, periurethral abscesses, urethral or penile erosion, symptomatic UTIs, and bladder cancer.
-- **Valid chronic indications:** uncorrectable retention (overflow, UTIs, or renal injury), urine-soaked wounds, terminal comfort, or explicit patient preference.
-- **Avoid routine care harms:** skip routine irrigation, daily povidone-iodine meatal care, continuous prophylaxis, and arbitrary fixed changes.
-
-> Current practice (not the book): In acute-care hospitals, insert indwelling catheters using aseptic technique and sterile equipment. Prefer intermittent or external devices first, and avoid antimicrobial catheters or screening for asymptomatic bacteriuria.
-
-Men with postprostatectomy stress UI who decline surgery may use an **external penile clamp**. They must be able to remove the penile clamp every 2 hours. Women with UI and prolapse may benefit from an individually fitted rubber, plastic, or silicone vaginal pessary.
-
-<p class="section-sources">Sources: <a href="?chapter=47#p706">Hazzard p. 706</a> · <a href="?chapter=47#p709">p. 709</a> · <a href="?chapter=47#p711">p. 711–716</a> · <a href="?chapter=16#p232">Ch. 16 p. 232</a> · <a href="?chapter=37#p552">Ch. 37 p. 552</a> · Harrison 22e p. 3891 · <a href="https://www.nice.org.uk/guidance/ng123/chapter/Recommendations">National Institute for Health and Care Excellence (NICE) NG123 (2019)</a> · <a href="https://doi.org/10.1111/jgs.18372">AGS Beers Criteria (2023)</a> · <a href="https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/OAB%202024%20Unabridgedv2.pdf">AUA/SUFU overactive bladder guideline (2024)</a> · <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d5c837a4-d1c6-4615-b7ad-27f3162a03aa">Trospium label (2025)</a> · <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ba9e9e15-e666-4c56-9271-2e24739cfa2d">Mirabegron label (2024)</a> · <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=25f21d25-14f8-4fda-91f6-7aa8b68aa1c8">Vibegron label (2025)</a> · <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=110b9865-5a07-4d45-b560-e89947f12600">Estring label (2026)</a> · American College of Obstetricians and Gynecologists (ACOG, 2021) · <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bcd8f8ab-81a2-4891-83db-24a0b0e25895">Tadalafil label (2026)</a> · European Medicines Agency (EMA, 2025) · <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=33d066a9-34ff-4a1a-b38b-d10983df3300">OnabotulinumtoxinA label (2026)</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11287483/">Society for Healthcare Epidemiology of America / Infectious Diseases Society of America / Association for Professionals in Infection Control and Epidemiology (SHEA/IDSA/APIC) catheter update (2022)</a></p>
+<p class="section-sources">Sources: <a href="?chapter=47#p706">Hazzard p. 706</a> · <a href="?chapter=47#p709">p. 709</a> · <a href="?chapter=47#p711">p. 711–716</a> · <a href="?chapter=16#p232">Ch. 16 p. 232</a> · <a href="?chapter=37#p552">Ch. 37 p. 552</a> · Harrison 22e p. 3891 · NICE NG123 (2019) · AGS Beers 2023 · AUA/SUFU 2024 · SHEA/IDSA/APIC 2022 · FDA labels (trospium, mirabegron, vibegron, tadalafil, finasteride, onabotulinumtoxinA)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-911d970243b87dbe2fe1c675,mcq-3452f8f6cfd764cc9e8162f6,mcq-01cdc59c55369cf2a42ea5c5,mcq-f29bfd95e2f83369c82a4b34,mcq-c5345b7ff1fe72dfb2afcbb8,mcq-f9e01c5c473afd5df4957617">Asked 6x · 2025, 2024, 2022, 2021</a></p>
 
 ## Fecal incontinence
 
-### Prevalence, causes, and classification
-
-Fecal incontinence (FI) is uncommon in urine-continent older adults. However, **30% to 50%** of institutionalized older patients with frequent UI also have FI from shared mechanisms. Constipation is technically defined as fewer than 3 bowel movements weekly. Patients also commonly report hard stools or a sense of incomplete evacuation.
-
-Common FI triggers include **fecal impaction**, laxative abuse, hyperosmotic enteral feeds, neurologic disease, and colorectal disorders. Clinically classify FI into passive incontinence, urge incontinence, and fecal seepage. Perform a digital rectal examination to assess sphincter tone and the anal wink reflex. Order endoanal ultrasound or anorectal manometry when structural sphincter defects are suspected.
-
-**Fecal incontinence causes, examples, and targeted management**
-
-| Mechanism or trigger | Specific examples | Targeted evaluation or therapy |
-| --- | --- | --- |
-| Overflow from impaction | Hard stool blocking rectum | Rectal exam, disimpaction, laxatives; avoid antidiarrheals |
-| Enteral feed diarrhea | Hyperosmotic tube feeds | Dilute formula or use slow continuous infusion |
-| Neurologic disease | Dementia, stroke, spinal injury | Scheduled bowel program; post-meal toileting (gastrocolic reflex) |
-| Colorectal and metabolic | Diarrheal illness, diabetic neuropathy, sphincter injury | Anal wink exam, endoanal ultrasound, manometry, biofeedback |
-| Laxative abuse | Overuse of stimulant or osmotic agents | Review medication list and withdraw offending laxatives |
-
-### Management and exam traps
-
-Preventing and treating constipation stops fecal impaction and overflow FI. Diluting hyperosmotic tube feeds or using slow continuous infusion eases enteral diarrhea. Selected cognitively intact patients improve with pelvic biofeedback therapy. In end-stage dementia, alternate constipating agents when needed with regular osmotic laxatives or weekly enemas.
-
-**Toilet functionally dependent patients regularly after meals** to leverage the gastrocolic reflex. Reserve special absorbent undergarments as a last resort to protect skin. Hard impacted stool irritates the rectum, leaking mucus and fluid around the mass alongside urinary retention. Always perform a rectal examination for apparent diarrhea and treat impaction rather than giving antidiarrheal drugs.
+Affects **30%–50%** of institutionalized older adults with frequent UI (constipation = <3 stools/wk). Main causes: **fecal impaction** (overflow liquid stool), laxative abuse, hyperosmotic tube feeds (dilute or switch to slow continuous infusion), neurologic disease, and sphincter/colorectal injury (check DRE tone and anal wink; endoanal ultrasound/manometry if structural defect suspected). **Exam trap:** Always do a rectal exam for apparent diarrhea—disimpact overflow impaction rather than giving antidiarrheals. **Toilet dependent patients after meals** (gastrocolic reflex); offer biofeedback to intact patients, and in end-stage dementia pair scheduled osmotic laxatives or weekly enemas when constipating agents are used.
 
 <p class="section-sources">Sources: <a href="?chapter=47#p716">Hazzard p. 716–717</a> · <a href="?chapter=87#p1353">Ch. 87 p. 1353</a> · Harrison 22e p. 2583</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-ec5cbb9f7b28b3e7733522d9">Asked 1x · 2026</a></p>
 
 ## Book quirks
 
-- Mirabegron's renal threshold is printed as CrCl 15–20 mL/min instead of eGFR 15–29 mL/min/1.73 m² (p. 712).
-- The estradiol vaginal ring (Estring) is misprinted as "estradiol acetate" rather than estradiol (~7.5 µg/day over 90 days, p. 712).
+- Mirabegron's renal threshold is printed as CrCl 15–20 mL/min instead of eGFR 15–29 mL/min/1.73 m².
+- The estradiol vaginal ring (Estring) is misprinted as "estradiol acetate" rather than estradiol (~7.5 µg/day over 90 days).
 
 ## Key numbers
-
-### Exam essentials
-
-- **Reversible & drugs (2026–2021):** Disimpact fecal impaction (overflow diarrhea + retention); stop ACEi (cough stress UI), anticholinergics/opioids (retention), donepezil (urgency). DIAPERS includes venous edema, hyperglycemia, hypercalcemia (NOT arterial disease/hypocalcemia); observe asymptomatic bacteriuria.
-- **Persistent UI & BPH (2025–2020):** Basic workup = history, exam, urinalysis, PVR. Kegels first-line for stress UI; mirabegron for urgency UI; environmental/toileting care for functional UI; intermittent catheterization prevents paraplegic CAUTI. BPH wetness + hesitancy = overflow needing surgery; rule out DHIC before neurologic prostatectomy.
 
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
