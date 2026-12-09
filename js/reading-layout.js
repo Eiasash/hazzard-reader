@@ -588,7 +588,7 @@ window.HazzardReading = (() => {
           if(n.matches('.chapter-exam-membership,p,ul,ol')&&(!n.querySelector('details.study-self-check')||n.matches('.chapter-exam-membership')))n.classList.add('reading-past-list');
         }
       }
-      if(el.id==='hams-8e'||!he&&/^(?:israeli? context|in israel|הקשר ישראלי)/i.test(text)){
+      if(el.id==='hams-8e'||!he&&(HazzardStudyPage.israelHeading(el)||/^(?:israeli? context|in israel)/i.test(text))){
         const d=foldRun(el,'reading-extra');d.dataset.readingExtra=el.id==='hams-8e'?'hams':'israel';late.push(d);
         if(d.dataset.readingExtra==='hams'){
           const note=d.querySelector('.hams-notes-intro');

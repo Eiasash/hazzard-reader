@@ -5011,7 +5011,7 @@ function addTableControls(table,root,chapter,route,title,kind,counts){
    const captionText=captionSource?.querySelector('.reading-fold-label')?.textContent||tableText(captionSource);
    const context=/^(?:\d+|law|articles)$/.test(chapter)?notebookTitle(chapter):'';
    tableHeadings.set(table,{chapter:context,caption:privateTable?fallback:scan?[captionText,caption||fallback].filter(Boolean).join(' · '):title||captionText||caption||fallback});
-   if(!scan)phoneTableRows(table,chapter==='16'&&table.tHead?.rows[0]?.cells[1]?.textContent.trim()==='Representative NH problems');
+   if(!scan)phoneTableRows(table,Boolean(route.concept)||chapter==='16'&&table.tHead?.rows[0]?.cells[1]?.textContent.trim()==='Representative NH problems');
   if(wrap.matches('.table-wrap[aria-label="Table"]'))wrap.setAttribute('aria-label',record.title);
   const bar=document.createElement('div'),open=document.createElement('button');
   bar.className='table-actions';bar.dataset.readerMetadata='table';
@@ -7902,12 +7902,15 @@ function showChapterInfo(){
   }
   info.showModal();
 }
-function bindChapterTools(){
+ function bindChapterTools(){
   HazzardEvidence.syncCaseLabels(copy);
   const chapter=orderedChapters.find(c=>String(c.number)===baseChapterId(cid));
   if(readingPage&&chapter)HazzardChapterContent.presentChapter(copy,cid,chapter.title);
-  const info=document.getElementById('chapterInfoButton'),nodes=articleInfo.get(copy)||[];
-  info.hidden=!nodes.length;info.onclick=showChapterInfo;
+   const info=document.getElementById('chapterInfoButton'),nodes=articleInfo.get(copy)||[];
+   info.hidden=!nodes.length;info.onclick=showChapterInfo;
+   bindChapterSections();
+ }
+ function bindChapterSections(){
   const list=$('[data-pane="contents"] .rows');list.replaceChildren();
   HazzardSections.mount({copy,scroll:readerScroll,title:()=>chapterTitle,questions:()=>currentMode==='questions',landOnHeading:heading=>{
     revealReading(heading,{block:'nearest',inline:'nearest'});
@@ -8082,10 +8085,10 @@ async function loadArticle(id,force,isCurrent,superseded){
     if(reusable)chapterInfo().querySelector('.chapter-info-body').replaceChildren(...(articleInfo.get(copy)||[]));
     else if(reading)collectChapterInfo();
     else if(id==='drugs')syncLibraryHeader();
-    bindChapterTools();
+     if(copy.dataset.readingArranged)HazzardReading.mode(copy,HazzardRevisionFocus.requested(new URL(location.href),id));
+     bindChapterTools();
     const baseCompanion=baseChapterId(id),companionTarget=baseCompanion==='articles'?null:currentMode==='read'?(baseCompanion==='law'?'laws':baseCompanion+'s'):baseCompanion;
     document.body.classList.toggle('with-chapter-companion',!companionCollapsed&&wideReader.matches&&reading&&currentMode==='read'&&!panel.open&&Boolean(companionTarget)&&manifestChapters.some(c=>String(c.number)===companionTarget));
-    if(copy.dataset.readingArranged)HazzardReading.mode(copy,HazzardRevisionFocus.requested(new URL(location.href),id));
     pane.replaceChildren(copy);if(prevCopy!==copy)prevCopy.remove();mountedId=id;
     mounted=true;
   }finally{
@@ -8122,7 +8125,11 @@ async function loadArticle(id,force,isCurrent,superseded){
 const HazzardRevisionFocus=window.HazzardRevisionFocus=(()=>{
   function on(){return copy?.dataset.summaryMode==='quick';}
   function hides(node){return !!node?.closest?.(on()?'[data-reading-full-only]':'[data-reading-quick-only]');}
-  function sync(want){HazzardReading.mode(copy,want);}
+   function sync(want){
+     const previous=copy?.dataset.summaryMode;
+     HazzardReading.mode(copy,want);
+     if(copy?.isConnected&&copy.dataset.summaryMode!==previous)bindChapterSections();
+   }
    function requested(url,chapter){
      if(!/^(?:\d+s|laws)$/.test(chapter)||url.searchParams.get('view')==='questions')return false;
      if(String(copy?.dataset.chapterId)===chapter){
