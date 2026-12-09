@@ -2,19 +2,32 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v588",
+      "date": "2026-12-09",
+      "changes": [
+        "Dementia Key numbers now has the full FAST staging table (stages 1 to 7f), with 7c marked as the hospice threshold."
+      ]
+    },
+    {
       "version": "v587",
       "date": "2026-12-09",
-      "changes": ["Revision opens with Key numbers and Memory hooks ready to read."]
+      "changes": [
+        "Revision opens with Key numbers and Memory hooks ready to read."
+      ]
     },
     {
       "version": "v586",
       "date": "2026-12-09",
-      "changes": ["Revision focuses on extras, tables read as cards on phones, and Weak spots groups misses by topic."]
+      "changes": [
+        "Revision focuses on extras, tables read as cards on phones, and Weak spots groups misses by topic."
+      ]
     },
     {
       "version": "v585",
       "date": "2026-12-09",
-      "changes": ["Simpler study screens, questions grouped by exam, and source labels for Notebook saves."]
+      "changes": [
+        "Simpler study screens, questions grouped by exam, and source labels for Notebook saves."
+      ]
     },
     {
       "version": "v584",
