@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v559",
+      "date": "2026-12-09",
+      "changes": [
+        "Clarified SLCO1B1 statin-myopathy odds ratios (Ch 100) and methionine-restriction and CKD protein-monitoring flashcards (Ch 1, Ch 83)."
+      ]
+    },
+    {
       "version": "v558",
       "date": "2026-12-09",
       "changes": [
