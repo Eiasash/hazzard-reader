@@ -43,7 +43,7 @@ Unintentional misuse often stems from clinical and prescribing pitfalls. Key dri
 - Misdiagnosis of symptoms as depression or dementia
 - Accidental dosing errors
 - Mixing prescriptions with over-the-counter (OTC) products
-- Continued long-term benzodiazepine prescribing despite contraindications
+- Continued long-term benzodiazepine prescribing despite contraindications (estimated prevalence 13% among older adults, with up to one-third using them long term)
 
 <p class="section-sources">Sources: <a href="?chapter=23#p317">Hazzard p. 317–319</a>; <a href="https://www.realfood.gov/documents/DGA.pdf">Dietary Guidelines for Americans, 2025–2030</a>.</p>
 
@@ -231,6 +231,7 @@ Generally avoid disulfiram in older adults because acetaldehyde reactions endang
 Low-dose naloxone does not treat OUD, but it safely reverses fatal opioid overdose alongside ventilatory support. Monitor patients for **renarcotization** because naloxone wears off faster than most opioids. Intranasal nalmefene is a longer-acting reversal option.
 
 Provide naloxone and overdose education to patients, families, and caregivers when overdose risk is elevated. High-risk situations include:
+- Daily opioid doses ≥50 morphine milligram equivalents (MME)
 - Concurrent benzodiazepine use
 - Chronic obstructive pulmonary disease (COPD) or obstructive sleep apnea (OSA)
 - Other substance use disorders
