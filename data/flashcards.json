@@ -1168,7 +1168,7 @@
     "id": "ch1-methionine",
     "chapter": "1",
     "front": "Why do methionine-restricted rodents challenge the idea that fewer calories always explain longer survival?",
-    "back": "More calories per gram of lean mass still extended survival. Restricting one essential amino acid changed survival independently of a simple calorie deficit.",
+    "back": "Methionine-restricted rodents lived longer despite eating more calories per gram of lean mass; calorie-matched controls showed much less lifespan extension.",
     "page": 7,
     "anchor": "hl-u159",
     "questionIds": [
@@ -16183,7 +16183,7 @@
     "id": "ch83-study-recall-4",
     "chapter": "83",
     "front": "How does dietary protein restriction differ by CKD stage in Hazzard vs KDIGO 2024, and how is pre-dialysis hyperphosphatemia managed?",
-    "back": "Hazzard: 0.5–0.6 (0.3–0.4) g/kg/d only in stages 4–5 (KDIGO 2024: 0.8 in G3–G5) to avoid malnutrition; treat phosphate via diet, mealtime binders, careful calcitriol. (p1280)",
+    "back": "Hazzard: 0.5–0.6 (0.3–0.4) g/kg/d in stages 4–5 may reduce ESKD progression, requiring monitoring against malnutrition (KDIGO 2024: 0.8 in G3–G5); treat phosphate with diet, binders, calcitriol. (p1280)",
     "questionIds": [],
     "recallKeys": [
       "83s:recall-4"
