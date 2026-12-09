@@ -229,7 +229,7 @@ Routine progestogen is not indicated with low-dose vaginal estrogen. However, en
 **Algorithm — stepwise management of GSM and genitopelvic pain (p. 513, p. 521–523)**
 
 ```flow
-Persistent vaginal dryness, dyspareunia, or postcoital bleeding (p. 513) -> Perform skilled gynecologic exam to identify underlying gynecologic pathology and educate on anatomy (p. 521, p. 522) -> Initiate nonhormonal care: vaginal moisturizers, water- or silicone-based lubricants, pelvic physical therapy, or graded dilators (p. 522, p. 523)
+Persistent vaginal dryness, dyspareunia, or postcoital bleeding: perform skilled gynecologic exam to identify underlying gynecologic pathology and educate on anatomy (pp. 513, 521–522) -> Initiate nonhormonal care: vaginal moisturizers, water- or silicone-based lubricants, pelvic physical therapy, or graded dilators (pp. 522–523)
 Moderate-to-severe dyspareunia or VVA persists despite nonhormonal therapy (p. 522, p. 523)?
 yes: Consider local vaginal estrogen, conjugated equine estrogen, intravaginal prasterone, or oral ospemifene when medically appropriate (p. 513, p. 523)
 no: Continue nonhormonal therapy and regular sexual or pelvic-floor activity to help preserve vulvovaginal elasticity (p. 513, p. 522)

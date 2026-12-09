@@ -249,7 +249,7 @@ In acute hospitals, catheter replacement may be considered after 7 days. Never s
 **Catheter-associated UTI evaluation and management**
 
 ```flow
-Catheterized patient -> assess whether catheter remains indicated (p. 1714)
+Catheterized patient: assess whether the catheter remains indicated (p. 1714)
 Compatible CA-UTI signs (or catheter removed ≤48 h) without another infection source (pp. 1704, 1707)?
 yes: Remove unnecessary catheter (if indwelling >2 wk, replace before culturing) -> confirm culture ≥10³ cfu/mL (IDSA) and tailor antimicrobials to susceptibilities -> treat 7 days for prompt ≤72 h response, or 10–14 days for delayed response or bacteremia (pp. 1704, 1707, 1712)
 no: Do not screen or treat catheter-associated asymptomatic bacteriuria (CA-ASB) unless traumatic urologic procedure is planned (p. 1707)
@@ -384,10 +384,10 @@ In severe illness or high MDRO risk, continue intravenous therapy until suscepti
 **Complicated UTI initial therapy and step-down**
 
 ```flow
-Complicated UTI beyond bladder -> obtain urine culture and avoid nitrofurantoin or fosfomycin (p. 1711)
+Complicated UTI beyond bladder: obtain urine culture and avoid nitrofurantoin or fosfomycin (p. 1711)
 Persistent vomiting, sepsis, urinary obstruction, or severe frailty (p. 1711)?
 yes: Hospitalize, relieve obstruction, and start IV ceftriaxone or ertapenem -> narrow and step down to culture-directed oral therapy once clinically stable (p. 1711)
-no: Manage hemodynamically stable patient with support as outpatient: start oral fluoroquinolone for 5–7 days if local resistance <=10%, or give 1 long-acting parenteral dose before a non-fluoroquinolone oral drug (or when local resistance >10%) -> narrow to culture susceptibilities (pp. 1711–1712)
+no: Manage hemodynamically stable patient with support as outpatient: start oral fluoroquinolone for 5–7 days if local resistance ≤10%, or give 1 long-acting parenteral dose before a non-fluoroquinolone oral drug (or when local resistance >10%) -> narrow to culture susceptibilities (pp. 1711–1712)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=106#p1709">Hazzard p. 1709</a>, <a href="?chapter=106#p1711">pp. 1711–1712</a> · <a href="?chapter=106#book-table-106-6">Table 106-6</a> · Harrison 22e p. 1094 · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/">AGS Beers Criteria 2023</a> · <a href="https://www.idsociety.org/practice-guideline/complicated-urinary-tract-infections/">IDSA Complicated UTI 2025</a></p>

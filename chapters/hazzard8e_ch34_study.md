@@ -165,11 +165,11 @@ Results differed in a prespecified analysis of higher-risk participants. In that
 - Heritability is about 55%, interacting with noise, ototoxic drugs, smoking, diabetes, and vascular disease. Mixed pathology accounts for roughly 25% of cases.
 
 ```chart
-type: line
+type: bar
 title: Prevalence of significant age-related hearing loss by age (%)
-Ages 60 to 69 (approximately) | 44% | p. 490
-Ages 70 to 79 | 66% | p. 490
-After age 80 | 90% | p. 490
+60–69 (~) | 44% | p. 490
+70–79 | 66% | p. 490
+>80 | 90% | p. 490
 ```
 
 ### Assessment

@@ -50,9 +50,9 @@ Today, 5% or fewer deaths in most industrialized countries occur before age 50. 
 Cumulative survival steadily widens the female majority in very old age. In Sweden, surviving women outnumber men by 150 per 100 at age 80 and 200 per 100 at age 90. By age 100, the ratio reaches nearly 350 women per 100 men. According to the Gerontology Research Group, about 95% of validated supercentenarians aged 110 or older are women.
 
 ```chart
-type: line
+type: bar
 title: Surviving women per 100 men with advancing age in Sweden (ratio)
-Age 80 (roughly) | 150 | p. 84
+Age 80 (~) | 150 | p. 84
 Age 90 | 200 | p. 84
 Age 100 (nearly) | 350 | p. 84
 ```

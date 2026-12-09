@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v569",
+      "date": "2026-12-09",
+      "changes": [
+        "Updated the Chapter 39 hyponatremia flowchart and table to match printed pp. 586–587 (distinguishing mild asymptomatic hyponatremia from severe symptomatic emergency hypertonic saline ± loop diuretic therapy) and aligned treatment option ordering across six flowcharts.",
+        "Converted all 19 categorical line charts (age groups, PSA bands, condition counts, scores, stages, and cutoffs) to bar charts with short category labels while keeping the 5 longitudinal time-axis line charts.",
+        "Merged 135 non-step '->' reason/label boxes into single boxes across 49 Study chapters and replaced 330 plain-text ASCII symbols ('->', '<-', '+/-', '<=', '>=') with Unicode symbols across Study pages, diagrams, memory aids, and law/article cards."
+      ]
+    },
+    {
       "version": "v568",
       "date": "2026-12-09",
       "changes": [

@@ -198,7 +198,7 @@ In unexplained recurrent arterial stroke, persistent thrombocytopenia should pro
 **Algorithm — hyperacute stroke imaging and reperfusion triage (p. 964)**
 
 ```flow
-Acute focal neurologic deficit (p. 954) -> Establish last-known-well time and obtain urgent noncontrast head CT plus head and neck CTA (p. 964)
+Acute focal neurologic deficit: establish last-known-well time and obtain urgent noncontrast head CT plus head and neck CTA (pp. 954, 964)
 Intracranial hemorrhage excluded on noncontrast head CT (p. 964)?
 yes: Assess disabling deficit for IV alteplase (within 4.5 h, or selected DWI-FLAIR or perfusion mismatch) and CTA large-vessel occlusion for thrombectomy (0 to 8 h, or up to 16 to 24 h with salvageable penumbra) (p. 967–969)
 no: Admit to ICU for acute ICH; stop antithrombotics, reverse anticoagulation, lower SBP toward 140 to 160 mm Hg, and evaluate neurosurgical indications (p. 976–977)

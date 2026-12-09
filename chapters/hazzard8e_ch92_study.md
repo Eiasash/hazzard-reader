@@ -77,8 +77,8 @@ Distinguish asymptomatic screening from diagnostic workup. Screening imposes an 
 | Screening Test | Efficacy or Sensitivity | Key Risks and Limitations |
 | :--- | :--- | :--- |
 | **Colonoscopy** | **50%** lower CRC incidence (number needed to screen at 75–79: 126 men, 98 women) | Visualizes proximal colon; more perforation (**3–5** vs **0.2**/10,000) and bleeding (**16** vs **0.5**/10,000) than sigmoidoscopy |
-| **Flexible sigmoidoscopy** | **20%** lower CRC incidence and **35%** lower CRC death at >=70 | Fewer complications; misses proximal tumors more common in older adults |
-| **Computed tomography (CT) colonography** | **82%–92%** sensitivity for adenomas >=**1 cm** | Requires bowel prep and insufflation; needs colonoscopy for polyps >**0.6 cm** |
+| **Flexible sigmoidoscopy** | **20%** lower CRC incidence and **35%** lower CRC death at ≥70 | Fewer complications; misses proximal tumors more common in older adults |
+| **Computed tomography (CT) colonography** | **82%–92%** sensitivity for adenomas ≥**1 cm** | Requires bowel prep and insufflation; needs colonoscopy for polyps >**0.6 cm** |
 | **Fecal occult blood testing (FOBT)** | **15%–20%** lower colon-cancer death over 8–18 years (**11%–16%** CRC death drop) | **86%–98%** false-positive rate; smaller guaiac benefit at older ages (**10%–16%** vs **19%–23%**) |
 | **Fecal immunochemical test (FIT)** | **73.8%** cancer, **23.8%** advanced precancer sensitivity | Sensitivity does not vary by age; positive results require colonoscopy |
 | **Multitarget stool deoxyribonucleic acid (DNA)** | **92.3%** cancer, **42.4%** advanced precancer sensitivity | Not recommended at **85 or older** due to limited data |
@@ -146,12 +146,12 @@ Resecting an asymptomatic primary tumor with unresectable metastases does not im
 | Agent or Regimen | Older-Adult Efficacy | Key Toxicity and Notes |
 | :--- | :--- | :--- |
 | **5-FU + leucovorin** | Pooled survival **11.3 vs 10.8 months** (older vs younger); infusional beats bolus | Higher severe neutropenia (**40.4% vs 33.6%**) and stomatitis (**10% vs 4.6%**) |
-| **Capecitabine** | At >=70: **24%** response, **11 months** survival; **12%** adjuvant severe toxicity | Painful hand–foot toxicity can impair walking and pill handling |
-| **FOLFOX / CAPOX** | Preoperative FOLFOX for liver metastases: 2-year survival **84%** (vs **60%** 5-FU, **23%** none); CAPOX >=70: **41%** response, **8.5 months** progression-free, **14.4 months** survival | Adds peripheral neuropathy (**3%** with CAPOX); hand–foot toxicity **13%** |
+| **Capecitabine** | At ≥70: **24%** response, **11 months** survival; **12%** adjuvant severe toxicity | Painful hand–foot toxicity can impair walking and pill handling |
+| **FOLFOX / CAPOX** | Preoperative FOLFOX for liver metastases: 2-year survival **84%** (vs **60%** 5-FU, **23%** none); CAPOX ≥70: **41%** response, **8.5 months** progression-free, **14.4 months** survival | Adds peripheral neuropathy (**3%** with CAPOX); hand–foot toxicity **13%** |
 | **FOCUS2 (80% starting dose)** | In **459** frail or older adults: median survival **10–12 months**; oxaliplatin progression-free **5.8 vs 4.5 months** (nonsignificant) | Tests feasibility in frail patients, not a universal 80% starting-dose rule |
 | **Irinotecan** | Similar progression-free and overall survival across ages | Patients >**70** experience more severe neutropenia and diarrhea |
-| **Bevacizumab** | Improves progression-free and overall survival | Raises arterial thrombosis at >=65 (**7.1%** vs **2.3%**; **17.9%** if prior thrombosis) |
-| **Pembrolizumab (KEYNOTE-177)** | First-line high microsatellite instability (MSI-H) or mismatch-repair-deficient (dMMR) CRC: median progression-free **16.5 vs 8.2 months** (**48% vs 19%** at 2 years) | Fewer grade >=3 adverse events than chemotherapy (**22% vs 66%**) |
+| **Bevacizumab** | Improves progression-free and overall survival | Raises arterial thrombosis at ≥65 (**7.1%** vs **2.3%**; **17.9%** if prior thrombosis) |
+| **Pembrolizumab (KEYNOTE-177)** | First-line high microsatellite instability (MSI-H) or mismatch-repair-deficient (dMMR) CRC: median progression-free **16.5 vs 8.2 months** (**48% vs 19%** at 2 years) | Fewer grade ≥3 adverse events than chemotherapy (**22% vs 66%**) |
 
 Avoid anti-epidermal growth factor receptor (EGFR) antibodies (cetuximab or panitumumab) when *KRAS* codon 12 or 13 is mutated. In third-line human epidermal growth factor receptor 2 (HER2) 3+ tumors, trastuzumab deruxtecan reached a **45.3%** response rate. Regorafenib gave modest survival gains, so match each option to treatment goals and daily function.
 
@@ -186,7 +186,7 @@ POLO tested maintenance olaparib (**300 mg twice daily**) in germline *BRCA*-mut
 **Algorithm — workup and treatment pathway in pancreatic cancer (p. 1445)**
 
 ```flow
-Suspected pancreatic cancer -> Obtain pathologic tissue confirmation rather than assuming incurability (p. 1445)
+Suspected pancreatic cancer: obtain pathologic tissue confirmation rather than assuming incurability (p. 1445)
 Offer germline genetic testing regardless of age or family history, integrate early palliative care (p. 1445)
 Localized and resectable in a carefully selected older adult (p. 1445)?
 yes: Surgical resection for cure, followed by adjuvant gemcitabine plus capecitabine or modified FOLFIRINOX (p. 1445)
@@ -237,7 +237,7 @@ Selected adults aged **75 or older** achieve similar 5-year survival and complic
 
 ### Small lesions and systemic therapy
 
-For small HCC (<=3 cm and <=3 nodules), the randomized SURF trial compared surgery with radiofrequency ablation. Surgery was not superior: **5-year overall survival** was 74.6% versus 70.4% (hazard ratio 0.96, P = 0.84). Five-year recurrence-free survival was 42.9% versus 42.7%, with serious adverse events in 3.3% versus 0%.
+For small HCC (≤3 cm and ≤3 nodules), the randomized SURF trial compared surgery with radiofrequency ablation. Surgery was not superior: **5-year overall survival** was 74.6% versus 70.4% (hazard ratio 0.96, P = 0.84). Five-year recurrence-free survival was 42.9% versus 42.7%, with serious adverse events in 3.3% versus 0%.
 
 In inoperable HCC with Child–Pugh A cirrhosis, sorafenib prolonged median overall survival over placebo (**10.7 vs 7.9 months** in SHARP). Hand–foot syndrome is more common in older adults on sorafenib. Lenvatinib gave similar survival among the 43% of REFLECT participants aged 65 or older, with more hypertension. Second-line regorafenib (RESORCE) and cabozantinib showed age-consistent survival benefits.
 
@@ -317,21 +317,21 @@ Pair every molecular result with physiological reserve and treatment goals. An a
 | Number | What it means | Asked? |
 | :--- | :--- | :--- |
 | +70% | CRC risk increase in irradiated bowel after prostate radiation | 2026 |
-| >=80 years | Nearly one-third of all CRC cases diagnosed at this age | 2025 |
+| ≥80 years | Nearly one-third of all CRC cases diagnosed at this age | 2025 |
 | 68 / 72 years | Median age at CRC diagnosis in men (68) and women (72) | 2025 |
 | 70 years | Median age at pancreatic cancer presentation | 2023 |
 | 6% / 45% | Pancreatic resection mortality (6%) and major morbidity (45%) over age 70 | 2023 |
 | 0.4–0.5%/year | Annual progression rate from Barrett esophagus to esophageal adenocarcinoma | 2021 |
 | 5–10 years | Adenoma-to-carcinoma lag; skip CRC screening if life expectancy shorter | — |
 | 50–74 years | Average-risk annual FIT CRC screening range; colonoscopy if positive | — |
-| >=12 lymph nodes | Minimum nodes examined in colon resection to avoid understaging | — |
+| ≥12 lymph nodes | Minimum nodes examined in colon resection to avoid understaging | — |
 | 3 vs 6 months | Stage III colon adjuvant chemotherapy duration; weigh oxaliplatin neuropathy | — |
-| >=65 years | Women receiving anal chemoradiation face threefold pelvic fracture risk | — |
+| ≥65 years | Women receiving anal chemoradiation face threefold pelvic fracture risk | — |
 | ~10% | Pancreatic cancer patients carrying germline variant; offer genetic testing | — |
-| <=3 cm | Small HCC; resection and ablation match 5-year survival (74.6% vs 70.4%) | — |
-| 7.1% vs 2.3% | Bevacizumab arterial thrombosis rate >=65 years (17.9% if prior thrombosis) | — |
+| ≤3 cm | Small HCC; resection and ablation match 5-year survival (74.6% vs 70.4%) | — |
+| 7.1% vs 2.3% | Bevacizumab arterial thrombosis rate ≥65 years (17.9% if prior thrombosis) | — |
 | 16.5 vs 8.2 mo | Pembrolizumab vs chemo PFS in MSI-H CRC (22% vs 66% toxicity) | — |
-| 300 mg twice daily | Olaparib maintenance after >=16 weeks platinum in BRCA-mutated pancreatic cancer | — |
+| 300 mg twice daily | Olaparib maintenance after ≥16 weeks platinum in BRCA-mutated pancreatic cancer | — |
 
 <p class="section-sources">Sources: <a href="?chapter=92#p1435">Hazzard pp. 1435–1452</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e43d0fa9a584161a9b6e8a68,mcq-f9ddad4ce7003ed68fcf7bd8,mcq-20e54ddaf7f4529fefdbae47,mcq-f9a24fcda06002dc5dd9baca,mcq-7edac86c45eaf0d742915980">Asked 5x · 2026, 2025, 2024, 2023, 2021</a></p>

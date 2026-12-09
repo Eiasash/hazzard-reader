@@ -193,7 +193,7 @@ Patients taking higher maintenance doses (above 10 mg prednisone or 1 mg dexamet
 Maintenance therapy: hydrocortisone 15–20 mg/day split morning/lunch (add fludrocortisone in primary disease if hypotension or hyperkalemia persists), medical alert bracelet, and 100 mg IM emergency kit (pp. 1531–1532)
 Severe vomiting, unable to take oral pills, ICU illness, or major surgery (p. 1532)?
 yes: Give 100 mg IM hydrocortisone immediately for NPO/vomiting, or parenteral stress-dose steroids for ICU illness or major surgery (p. 1532)
-no: Oral sick-day rule: if fever >=38.6 °C on maintenance hydrocortisone or chronic prednisone <=10 mg/day, triple oral hydrocortisone (60 mg/day) for 3 days and seek care if unimproved; chronic prednisone >10 mg/day needs no sick-day increase (taper >1 mo courses slowly) (p. 1532)
+no: Oral sick-day rule: if fever ≥38.6 °C on maintenance hydrocortisone or chronic prednisone ≤10 mg/day, triple oral hydrocortisone (60 mg/day) for 3 days and seek care if unimproved; chronic prednisone >10 mg/day needs no sick-day increase (taper >1 mo courses slowly) (p. 1532)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=97#p1531">Hazzard p. 1531–1532</a>; <a href="?chapter=97#book-table-97-3">Table 97-3</a>; <a href="?chapter=51#p769">ch. 51 p. 769</a>; <a href="https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency">Endocrine Society, 2016</a>; <a href="https://doi.org/10.1210/clinem/dgae250">ESE/Endocrine Society, 2024</a>; Harrison 22e, pp. 3068–3070.</p>
@@ -347,7 +347,7 @@ Watch the inpatient exam trap in hypercalcemia with renal failure. When PTH is s
 | Skeletal | DXA T-score < −2.5 or vertebral fracture | Osteopenia (−2.1) alone does not qualify |
 | Renal | Creatinine clearance <60 mL/min, urine calcium >400 mg/24 h, or stones | Current cutoff >300 mg men or >250 mg women |
 
-> Current practice (not the book): Current surgical thresholds are 24-hour urine calcium >300 mg/day in men or >250 mg/day in women. They also set bone T-score <= −2.5 and add age under 50 years.
+> Current practice (not the book): Current surgical thresholds are 24-hour urine calcium >300 mg/day in men or >250 mg/day in women. They also set bone T-score ≤ −2.5 and add age under 50 years.
 
 Referral to an **experienced parathyroid surgeon** is the single most important determinant of surgical success. Cinacalcet lowers calcium, though tolerance is often poor. Neither cinacalcet nor bisphosphonates have proven fracture reduction here.
 
@@ -356,10 +356,10 @@ For nonsurgical candidates, maintain hydration and avoid thiazides and immobiliz
 **Hypercalcemia workup and parathyroidectomy flow**
 
 ```flow
-Hypercalcemia detected -> repeat albumin-corrected serum Ca and simultaneous intact PTH (p. 1538)
+Hypercalcemia detected: repeat albumin-corrected serum Ca and simultaneous intact PTH (p. 1538)
 Intact PTH elevated or inappropriately high-normal (p. 1538)?
 yes: PTH-dependent: check 24-h urine Ca/Cr and 25-OH vitamin D -> for confirmed PHPT, refer to surgeon if symptomatic or meeting any threshold (Ca >1 mg/dL above ULN, T < -2.5, CrCl <60 mL/min, stones, or urine Ca >400 mg/24 h); otherwise monitor Ca, Cr, and eGFR yearly plus DXA every 1–2 yr (pp. 1538–1539)
-no: Suppressed PTH (non-parathyroid hypercalcemia) -> evaluate for malignancy, multiple myeloma, vitamin D/calcitriol excess, or culprit drugs (p. 1538)
+no: Suppressed PTH (non-parathyroid hypercalcemia): evaluate for malignancy, multiple myeloma, vitamin D/calcitriol excess, or culprit drugs (p. 1538)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=97#p1536">Hazzard p. 1536–1539</a>; <a href="?chapter=97#book-figure-97-1">Figure 97-1</a>; <a href="?chapter=97#book-table-97-8">Table 97-8</a>; <a href="?chapter=97#book-table-97-9">Table 97-9</a>; <a href="?chapter=97#book-table-97-10">Table 97-10</a>; <a href="https://doi.org/10.1002/jbmr.4677">Fifth International Workshop, 2022</a>; Harrison 22e, pp. 364, 3268, 3278.</p>

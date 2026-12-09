@@ -145,8 +145,8 @@ Evaluate for Sjögren disease when dry eyes or mouth persist **longer than 3 mon
 | Xerogenic medications | Anticholinergics, antidepressants, antihistamines, antihypertensives, anti-Parkinson agents, anxiolytics, diuretics |
 | Oncology and local causes | Head-and-neck radiation, chemotherapy, sialoliths, infections, trauma, neoplasms |
 | Systemic diseases | Sjögren disease, Alzheimer disease, stroke, dehydration, diabetes, end-stage liver disease, lupus, thyroid disease, rheumatoid arthritis |
-| Sjögren objective dryness | Unstimulated saliva <= 0.1 mL/min, Schirmer test <= 5 mm/5 min, or ocular staining score >= 5 (van Bijsterveld >= 4) |
-| Sjögren confirmatory test | Anti-Ro/SSA antibodies or labial salivary biopsy focus score >= 1 per 4 mm² (after excluding radiation, hepatitis C, acquired immunodeficiency syndrome, sarcoidosis, amyloidosis, graft-versus-host disease, and immunoglobulin G4 disease) |
+| Sjögren objective dryness | Unstimulated saliva ≤ 0.1 mL/min, Schirmer test ≤ 5 mm/5 min, or ocular staining score ≥ 5 (van Bijsterveld ≥ 4) |
+| Sjögren confirmatory test | Anti-Ro/SSA antibodies or labial salivary biopsy focus score ≥ 1 per 4 mm² (after excluding radiation, hepatitis C, acquired immunodeficiency syndrome, sarcoidosis, amyloidosis, graft-versus-host disease, and immunoglobulin G4 disease) |
 
 ### Management of salivary hypofunction
 
@@ -164,7 +164,7 @@ Use both secretagogues cautiously in cardiovascular disease, chronic obstructive
 ```flow
 Palpate major glands, milk ducts for patency, and apply mild citric acid or lemon juice for gustatory output (p. 457–458) -> Stop, reduce, switch, or split doses of xerogenic medications (p. 458)
 Residual functional salivary gland tissue present (p. 458)?
-yes: Trial sugar-free gum or mints, or prescribe pilocarpine 5 mg TID and qhs or cevimeline 30 mg TID (p. 458)
+yes: Trial gustatory (sugar-free mints or candies) or masticatory (sugar-free gum) stimulation first, or prescribe a sialogogue (pilocarpine 5 mg TID and qhs or cevimeline 30 mg TID) (p. 458)
 no: Provide saliva substitutes, rinses, moisturizing gels, and frequent sugar-free noncarbonated fluids (p. 458)
 Protect teeth and mucosa with topical fluoride, at least twice-daily hygiene, lip lubrication, and overnight denture removal (p. 458)
 ```
@@ -350,9 +350,9 @@ Schedule routine dental follow-up every 3 to 6 months, or annually for edentulou
 | 2–3 weeks | Biopsy any unhealed oral mucosal lesion | — |
 | > 8 weeks | Exposed jawbone duration defining medication-related osteonecrosis | — |
 | < 40 mm | Painful incisor opening suggesting temporomandibular disorder | — |
-| <= 0.1 mL/min | Unstimulated saliva cutoff for Sjögren syndrome (symptoms > 3 months) | — |
+| ≤ 0.1 mL/min | Unstimulated saliva cutoff for Sjögren syndrome (symptoms > 3 months) | — |
 | 2 min, 2×/day | Recommended toothbrushing duration and frequency (plus daily flossing) | — |
-| >= 2×/day | Assisted long-term care mouth hygiene; remove dentures overnight | — |
+| ≥ 2×/day | Assisted long-term care mouth hygiene; remove dentures overnight | — |
 | 3–6 months | Routine dental visit interval (yearly if edentulous) | — |
 | 10 mg, 5×/day | Clotrimazole for mild oral candidiasis, 7–14 days (or miconazole 50 mg/day) | — |
 | 100–200 mg/day | Fluconazole for severe oral candidiasis (7–14 days) | — |

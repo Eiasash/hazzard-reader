@@ -261,9 +261,9 @@ Encourage voiding triggers and emptying aids during toileting attempts. Before e
 Remove Foley without clamping -> treat UTI -> toilet every 2 h day, 4 h night (p. 711)
 Retention or 8-h output ≤ 240 mL despite adequate fluid intake? (p. 711)
 yes: Check PVR every 6–8 h until ≤ 200 mL -> reinsert Foley if > 300–400 mL (p. 711)
-no: Voiding more often than every 2 h -> confirm low PVR, delay voids, consider relaxant (p. 711)
+no: If voiding more often than every 2 h: confirm low PVR, gradually delay voids, and consider a bladder relaxant (p. 711)
 Teach voiding triggers and emptying aids -> difficult voiding at 1–2 wk: consider urology (p. 711)
-High residuals persisting at 3–4 weeks -> consider urodynamic evaluation (p. 711)
+If high residuals persist at 3–4 weeks: consider urodynamic evaluation (p. 711)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=47#p706">Hazzard p. 706–711</a> · Harrison 22e p. 3891</p>
@@ -642,7 +642,7 @@ Preventing and treating constipation stops fecal impaction and overflow FI. Dilu
 </tbody>
 </table>
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Bladder training interval progression (From Ham's 8e, p. 396)</strong></p>
-<pre data-reader-metadata="hams-visual"><code class="language-flow">Start timed voiding every 2 hours -&gt; track dry days (Ham's 8e, p. 396)
-Reach 2 dry days -&gt; extend gap 30–60 minutes (Ham's 8e, p. 396)
-Continue step-ups -&gt; maximum 4-hour voiding interval (Ham's 8e, p. 396)</code></pre>
+<pre data-reader-metadata="hams-visual"><code class="language-flow">Start timed voiding every 2 hours and track dry days (Ham's 8e, p. 396)
+After 2 dry days: extend voiding gap by 30–60 minutes (Ham's 8e, p. 396)
+Continue step-ups toward a maximum 4-hour daytime voiding interval (Ham's 8e, p. 396)</code></pre>
 </div>

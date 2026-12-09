@@ -304,12 +304,12 @@ Pimavanserin is approved for Parkinson disease psychosis. In one nursing home AD
 **Antipsychotic initiation, selection, and tapering flow**
 
 ```flow
-Non-drug care first -> reserve antipsychotics if non-drug fails or psychosis or aggression risks harm (p. 925)
+Trial non-drug care first: reserve antipsychotics if non-drug care fails or psychosis or aggression risks harm (p. 925)
 Obtain consent on boxed mortality warning -> start low and titrate slowly (p. 926)
 Dementia with Lewy bodies or Parkinson disease present (p. 928)?
-yes: Extreme extrapyramidal risk -> avoid other antipsychotics; consider quetiapine or clozapine (p. 928)
+yes: Extreme extrapyramidal risk: avoid other antipsychotics and consider quetiapine or clozapine (p. 928)
 no: Prefer short-acting atypical (risperidone, olanzapine, aripiprazole) over haloperidol (p. 928)
-Reassess after 4 weeks -> taper and withdraw if no significant response (p. 927)
+Reassess after 4 weeks: taper and withdraw if no significant response (p. 927)
 Assess at least monthly during taper -> monitor at least 4 months after stopping (p. 927)
 ```
 

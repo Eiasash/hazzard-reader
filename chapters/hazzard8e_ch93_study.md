@@ -123,7 +123,7 @@ Several features signal high risk for recurrence or invasion in both BCC and SCC
 **Algorithm — keratinocyte carcinoma biopsy and local management (p. 1460)**
 
 ```flow
-Suspicious skin lesion (p. 1460) -> Mandatory biopsy to confirm BCC or SCC (p. 1460)
+Suspicious skin lesion: obtain mandatory biopsy to confirm BCC or SCC (p. 1460)
 High-risk clinical or histologic features (p. 1460)?
 yes: Mohs micrographic surgery or surgical excision with comprehensive margin control (p. 1460)
 no: Low-risk therapy, standard excision, ED&C, cryosurgery, topical 5-FU or imiquimod, PDT, or RT (p. 1460)
@@ -233,7 +233,7 @@ Radiolabeled colloid and blue dye locate the **sentinel lymph node (SLN)** durin
 **Algorithm — melanoma biopsy and sentinel lymph node staging (p. 1467)**
 
 ```flow
-Changing or atypical pigmented lesion (p. 1464) -> Full-thickness 2-mm excisional biopsy or deep saucerization, never superficial shave (p. 1467)
+Changing or atypical pigmented lesion: perform full-thickness 2-mm excisional biopsy or deep saucerization, never superficial shave (pp. 1464, 1467)
 Confirm Breslow depth on permanent sections (p. 1467) -> Wide local excision to deep fat or fascia (p. 1467)
 High-risk stage IB (>1 mm or 0.76 to 1.0 mm with high-risk features) or stage II melanoma (p. 1468)?
 yes: Perform concurrent sentinel lymph node biopsy with wide excision (p. 1468)

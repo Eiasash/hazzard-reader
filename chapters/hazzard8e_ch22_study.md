@@ -183,7 +183,7 @@ A **six-step clinical process** unravels prescribing cascades at the bedside. Ap
 **Algorithm — unraveling a suspected prescribing cascade (pp. 302–306)**
 
 ```flow
-New symptom in an older adult (p. 302) -> Verify full medication list including OTCs, herbals, and recent dose changes (p. 302)
+New symptom in an older adult: verify full medication list including OTCs, herbals, and recent dose changes (p. 302)
 Could a current or recently started drug explain the new symptom (p. 306)?
 yes: Stop, lower the dose, or switch the culprit drug instead of adding another agent (p. 305)
 no: Evaluate as a new condition using the minimum effective dose if drug therapy is needed (p. 315)

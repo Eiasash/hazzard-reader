@@ -78,11 +78,11 @@ ISB creates ethical tension between patient autonomy and preventing trauma to fa
 - **Inability to climax or resolution without ejaculation:** University of Chicago rates were ~16% at ages 57 to 64. Prevalence reached 33% at age 75 and older.
 
 ```chart
-type: line
+type: bar
 title: Erectile dysfunction prevalence by age group (Olmsted County cohort, %)
-Ages 50 to 59 | 6% | p. 550
-Ages 60 to 69 | 17% | p. 550
-Age 70 and older | 39% | p. 550
+50–59 | 6% | p. 550
+60–69 | 17% | p. 550
+70+ | 39% | p. 550
 ```
 
 ### Vascular disease and sentinel cardiovascular risk
@@ -145,7 +145,7 @@ Oral **phosphodiesterase type 5 (PDE-5) inhibitors** are first-line ED therapy (
 
 ```flow
 Screen for ED, take sexual/partner history, evaluate diabetes, occult CVD (<70 y), depression, and medications (p. 551) -> Address lifestyle, offending drugs, and reversible causes (p. 551) -> Is patient taking nitrates (p. 552)?
-yes: Oral PDE-5 inhibitors contraindicated, consider intracavernous PGE1, vacuum device (ring <=30 min), or penile implant (p. 552)
+yes: Oral PDE-5 inhibitors contraindicated: consider vacuum erection device (ring ≤30 min) or local PGE1 (intracavernous injection or intraurethral alprostadil), reserving surgical penile implant when nonsurgical options fail (p. 552)
 no: Offer first-line oral PDE-5 inhibitor (45% to 90% efficacy), caution with alpha-blockers, empty stomach for sildenafil/vardenafil (p. 552)
 ```
 
@@ -201,7 +201,7 @@ Check calculated or equilibrium-dialysis free testosterone when sex hormone-bind
 **Algorithm — hypogonadism diagnosis and testosterone therapy (p. 552)**
 
 ```flow
-Sexual symptoms or signs of testosterone deficiency (low libido, ED, lost spontaneous erections) (p. 552) -> Consistently low morning (preferably fasting) serum testosterone on >=2 occasions (p. 552)?
+Sexual symptoms or signs of testosterone deficiency (low libido, ED, lost spontaneous erections) (p. 552) -> Consistently low morning (preferably fasting) serum testosterone on ≥2 occasions (p. 552)?
 yes: Confirmed hypogonadism, testosterone therapy yields modest-to-moderate gains in libido, activity, and ED (p. 553)
 no: Eugonadal man, testosterone does NOT improve libido, activity, or ED, treat ED directly instead (p. 553)
 ```

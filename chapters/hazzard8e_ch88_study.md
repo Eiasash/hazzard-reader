@@ -165,11 +165,11 @@ CGA screens identify vulnerability, while separate **toxicity calculators** esti
 | **Chemotherapy Risk Assessment Scale for High-Age Patients (CRASH)** | Age ≥70 years; separate grade 4 hematologic vs grade 3–4 nonhematologic | Low: **7%** hematologic / **33%** nonhematologic; high: **100%** / **93%** |
 
 ```chart
-type: line
-title: Severe chemotherapy toxicity risk by CARG score stratum (%, age >= 65)
-Low risk (0-5 points) | 30% | p. 1388
-Intermediate risk (6-9 points) | 52% | p. 1388
-High risk (10-19 points) | 83% | p. 1388
+type: bar
+title: Severe chemotherapy toxicity risk by CARG score stratum (%, age ≥ 65)
+Low (0–5) | 30% | p. 1388
+Intermediate (6–9) | 52% | p. 1388
+High (10–19) | 83% | p. 1388
 ```
 
 The **CARG-BC** score sums 8 weighted predictors for severe toxicity. Each predictor adds points as follows:
@@ -187,7 +187,7 @@ Delivering raw CGA results without acting on deficits does not reduce toxicity. 
 **Workflow — geriatric oncology screening and CGA-guided management (pp. 1387–1391)**
 
 ```flow
-Do not rely on ECOG score alone (p. 1387) -> Apply a brief screen (G8 <= 14, GFI >= 4, VES-13 >= 3, SAOP2, or aCGA) before cancer therapy (p. 1389)
+Do not rely on ECOG score alone (p. 1387) -> Apply a brief screen (G8 ≤ 14, GFI ≥ 4, VES-13 ≥ 3, SAOP2, or aCGA) before cancer therapy (p. 1389)
 Is the geriatric screen positive or is systemic cancer therapy planned (p. 1387)?
 yes: Perform full multidomain CGA, estimate chemotherapy risk with CARG or CRASH, and implement tailored multidisciplinary interventions (cut toxicity 10% to 20% in RCTs) (p. 1388)
 no: Proceed with standard oncologic management while monitoring for emerging functional decline or geriatric syndromes (p. 1388)

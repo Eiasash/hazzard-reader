@@ -202,10 +202,10 @@ At age 65 or older, treat persistent TSH **≥10.0 mU/L** with 25 to 50 μg dail
 **Myxedema coma emergency management flow**
 
 ```flow
-Hypothermia, bradycardia, hypoventilation, or altered mental status -> suspect myxedema coma (p. 1552)
-Treat precipitants and support ventilation -> draw serum cortisol first (p. 1553)
-Start IV hydrocortisone before thyroid hormone -> prevents adrenal crisis (p. 1553)
-Give levothyroxine 200 to 400 μg load -> follow with 75 to 100 μg daily; avoid T3 and sedatives (p. 1553)
+Hypothermia, bradycardia, hypoventilation, or altered mental status: suspect myxedema coma (p. 1552)
+Treat precipitants, support ventilation, and draw baseline serum cortisol first (p. 1553)
+Start IV hydrocortisone before thyroid hormone to prevent adrenal crisis (p. 1553)
+Give IV levothyroxine 200–400 μg loading dose, then 75–100 μg daily (avoid T3 and sedatives) (p. 1553)
 Baseline serum cortisol adequate (p. 1553)?
 yes: stop hydrocortisone while continuing levothyroxine and supportive care (p. 1553)
 no: continue hydrocortisone alongside levothyroxine replacement (p. 1553)
@@ -287,7 +287,7 @@ Five-year survival stays high at 98% for ages 50 to 64 and 97% for ages 65 to 74
 **Thyroid nodule workup and benign surveillance**
 
 ```flow
-Palpable or incidental thyroid nodule -> check serum TSH and dedicated thyroid ultrasound (p. 1555)
+Palpable or incidental thyroid nodule: check serum TSH and dedicated thyroid ultrasound (p. 1555)
 Serum TSH low (p. 1555)?
 yes: Obtain radionuclide scan; hot nodules rarely harbor cancer and skip FNA (p. 1555)
 no: Perform ultrasound-guided FNA if nodule meets size and risk criteria -> if FNA is benign or nodule is below threshold, repeat ultrasound at 12–18 mo then every 2–5 yr, stopping repeat FNA after two benign aspirates without compressive mass effect (pp. 1555–1556)

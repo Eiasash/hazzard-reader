@@ -168,7 +168,7 @@ Strong preclinical animal data or pleiotropic human single-disease data -> human
 Target functional rebound after an acute physiologic stressor such as surgery, trauma, or myocardial infarction (p. 600)?
 yes: Resilience trial measuring short-term recovery, 30-day survival, or length of stay; watch for stressor heterogeneity and acute-illness harm (p. 600)
 no: Healthspan trial measuring time to new chronic diseases across diverse disease families, plus functional outcomes and aging biomarkers (p. 600)
-Enroll diverse geriatric-centric cohorts -> stratify by function, comorbidities, or biomarkers while avoiding severe futility or ultra-healthy low-event extremes (p. 600–601)
+Enroll diverse geriatric-centric cohorts, stratifying by function, comorbidities, or biomarkers while avoiding severe futility or ultra-healthy low-event extremes (pp. 600–601)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=40#p598">Hazzard pp. 598–601</a></p>
