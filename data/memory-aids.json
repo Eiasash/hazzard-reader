@@ -8395,6 +8395,30 @@
         "revisionGroup": "Deficit accumulation and clinical scales"
       },
       {
+        "title": "Clinical Frailty Scale (1–9)",
+        "mnemonic": "1–3 Fit/well, 4 Slowed/vulnerable, 5 IADLs, 6 Outside + bathing/dressing (ADLs), 7 Total care (stable), 8 End-of-life frailty, 9 Terminal (<6 mo).",
+        "page": "621–622, Ch. 8 p. 124",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Rate baseline function 2 weeks prior (never by age, living alone, or rollator use): 1–3 are very fit to managing well; 4 is vulnerable (v2.0: very mild frailty—symptoms limit activity, still independent).",
+              "Dependence climbs by tier: 5 (mild) needs help with higher-order IADLs; 6 (moderate) needs help with outside tasks, housekeeping, bathing, and minimal dressing; 7 (severe) is completely dependent for personal care yet stable.",
+              "Version 2.0 separates late stages: 8 is very severe frailty (cannot recover even from minor illness), whereas 9 is terminally ill (life expectancy <6 months) without otherwise severe frailty."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, Table 42-3, pp. 621–622; Ch. 8, Figure 8-2, p. 124; Rockwood & Theou 2020",
+        "tested": [
+          {
+            "sitting": "2026-Jun",
+            "number": 38,
+            "questionId": "mcq-9f480bcc831187d54db7aa64"
+          }
+        ],
+        "revisionGroup": "Deficit accumulation and clinical scales"
+      },
+      {
         "title": "Other frailty scales and tool choice",
         "mnemonic": "FRAIL interviews Five; Edmonton spans Nine hospital domains; Gill Walks 3 m and Stands.",
         "page": "621–623",
@@ -9140,15 +9164,15 @@
     "46s": [
       {
         "title": "Pressure injury staging",
-        "mnemonic": "1 Red, 2 Dermis-serum, 3 Fat, 4 Muscle-bone — Covered hides Unstageable, Maroon bruises Deep.",
+        "mnemonic": "1 Nonblanchable red (intact), 2 Dermis or serum blister, 3 Fat, 4 Fascia/muscle/bone — Slough hides Unstageable, Maroon or blood blister = DTPI.",
         "page": "679–691",
         "groups": [
           {
             "title": "",
             "items": [
-              "Sustained strain over 50% for 2 hours irreversibly damages muscle, deep tissue pressure injury almost always follows intense pressure by 48 to 72 hours, and prior full-thickness scars keep only 40% native tensile strength.",
-              "Stage 1 may take 1 to 3 weeks to resolve, Stage 2 should heal in 2 to 4 weeks (60 days maximum, with 75% healing by 60 days versus 17% in Stages 3 to 4), and mucous membrane injuries cannot be staged.",
-              "Stage by the deepest exposed layer (3 shows fat, 4 exposes fascia, muscle, tendon, or bone, and slough or eschar obscures Unstageable), never reverse-stage, review care if no healing appears in 2 weeks, and leave dry stable eschar intact on an ischemic limb or heel."
+              "Stage 1 is intact skin with nonblanchable erythema (resolves 1–3 weeks); Stage 2 is partial-thickness loss with exposed dermis or a serum-filled blister (heals 2–4 weeks; 75% heal by 60 days vs 17% in Stages 3–4).",
+              "Stage 3 is full-thickness loss with visible fat (no fascia, muscle, tendon, or bone); Stage 4 exposes or makes palpable fascia, muscle, tendon, ligament, cartilage, or bone (32% osteomyelitis risk).",
+              "Unstageable is full-thickness obscured by slough or eschar (debriding reveals Stage 3 or 4; leave dry stable heel or ischemic eschar intact); deep tissue pressure injury (DTPI) is deep red, maroon, or purple skin or a blood-filled blister appearing 48–72 hours after intense pressure. Never reverse-stage, and never stage mucous membranes."
             ]
           }
         ],
@@ -9482,6 +9506,30 @@
           }
         ],
         "revisionGroup": "Reversible causes and drugs"
+      },
+      {
+        "title": "Persistent incontinence types",
+        "mnemonic": "Stress leaks WITH cough (simultaneous), Urgency leaks AFTER (>3 s urge), Overflow drips FULL (PVR >200 mL), Functional blocks the WAY, Mixed combines.",
+        "page": "703–704, 707, 714",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Stress urinary incontinence (pelvic floor or sphincter weakness) causes small leaks simultaneous with cough, laugh, or exercise (first-line: Kegels/PFMT); urgency urinary incontinence (detrusor overactivity) causes sudden strong urge and delayed (>3 s) cough-test leak (bladder training, bladder relaxants).",
+              "High-PVR (overflow) UI causes small leaks with hesitancy or straining and PVR >200 mL from obstruction, acontractile bladder, dyssynergia, or drugs (relieve obstruction, stop culprits, catheterize).",
+              "Functional UI reflects inability to reach the toilet (dementia, immobility, barriers → caregiver toileting); mixed UI pairs stress and urgency (commonest in older women; urge plus functional predominates in nursing homes)."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, Table 47-5, pp. 703–704, 707, 714",
+        "tested": [
+          {
+            "sitting": "2020",
+            "number": 93,
+            "questionId": "mcq-7c2dad0adf8d1917ff506524"
+          }
+        ],
+        "revisionGroup": "Behavioral treatment"
       },
       {
         "title": "Persistent UI behavioral therapy",
@@ -12147,6 +12195,23 @@
         "revisionGroup": "Recognition and screening"
       },
       {
+        "title": "Delirium motor subtypes",
+        "mnemonic": "Hypoactive = Quiet, Commonest, Poorest prognosis (no drugs); Hyperactive = Agitated, Spotted; Mixed = Swings between both.",
+        "page": "883, 888",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Hypoactive delirium (lethargy, reduced psychomotor activity) is the most common subtype in older adults, often misattributed to depression or fatigue, and carries the poorest prognosis; never give antipsychotics.",
+              "Hyperactive delirium presents with agitation, increased vigilance, and often hallucinations—rarely missed; reserve antipsychotics strictly as last resort when severe agitation threatens safety or essential therapies.",
+              "Mixed delirium fluctuates between hypoactive and hyperactive forms (mimicking mood or psychotic disorders), while partial/subsyndromal delirium also worsens long-term outcomes."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, pp. 883, 888",
+        "revisionGroup": "Recognition and screening"
+      },
+      {
         "title": "Delirium pathophysiology",
         "mnemonic": "High dopamine, low acetylcholine, slow alpha waves: two-way link with dementia.",
         "page": "879–884, 889–890",
@@ -12624,6 +12689,29 @@
         "revisionGroup": "Assessment and differential diagnosis"
       },
       {
+        "title": "AA 2024 AD stages (0–6)",
+        "mnemonic": "0 Gene, 1 Biomarker only, 2 Transitional (normal tests), 3 MCI (impaired tests, independent), 4–6 Mild/Mod/Severe dementia.",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Stage 0 marks a deterministic Alzheimer mutation (APP, PSEN1, PSEN2, or Down syndrome); Stage 1 is biological Alzheimer disease (abnormal Core 1 biomarker: amyloid PET, CSF ratios, or plasma p-tau217) with normal cognition.",
+              "Stages 2 and 3 both preserve daily independence: Stage 2 shows transitional cognitive decline with expected/normal objective test scores, whereas Stage 3 is mild cognitive impairment (impaired objective testing, still independent).",
+              "Stages 4, 5, and 6 represent mild, moderate, and severe dementia with progressive loss of daily independence."
+            ]
+          }
+        ],
+        "source": "Not in Hazzard: Jack et al., Alzheimers Dement 2024 (PMID 38934362)",
+        "tested": [
+          {
+            "sitting": "2026-Jun",
+            "number": 73,
+            "questionId": "mcq-a1dae018a6c6f55cc5b317e8"
+          }
+        ],
+        "revisionGroup": "Assessment and differential diagnosis"
+      },
+      {
         "title": "AD drugs and antibodies",
         "mnemonic": "Food calms cholinesterase guts, slow pulse pulls the plug; antibodies slow slightly yet swell.",
         "page": "910–916",
@@ -12752,6 +12840,71 @@
             "sitting": "2021-Dec",
             "number": 68,
             "questionId": "mcq-afc59f4904977cff5ceae519"
+          },
+          {
+            "sitting": "2020",
+            "number": 16,
+            "questionId": "mcq-14495b2b993ed80a455dcf47"
+          }
+        ],
+        "revisionGroup": "Prognosis and advanced dementia"
+      },
+      {
+        "title": "FAST stages 1–5 (functional bands)",
+        "mnemonic": "1 Clear, 2 Subjective slips, 3 Work & new trips, 4 Complex IADLs, 5 Choosing clothes.",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Stages 1–2 stay independent: Stage 1 has no difficulty subjectively or objectively; Stage 2 has subjective complaints of forgetting object locations or word-finding difficulty.",
+              "Stage 3 (incipient AD) shows decreased job functioning noticed by co-workers, difficulty traveling to new locations, and decreased organizational capacity; Stage 4 (mild AD) loses complex tasks (planning dinner for guests, personal finances/paying bills, shopping).",
+              "Stage 5 (moderate AD) requires assistance choosing proper clothing for the day, season, or occasion—choosing clothes is Stage 5, while putting them on improperly starts Stage 6a."
+            ]
+          }
+        ],
+        "source": "Not in Hazzard: Reisberg 1988 (Psychopharmacol Bull; PMID 3249767)",
+        "revisionGroup": "Prognosis and advanced dementia"
+      },
+      {
+        "title": "FAST stages 6a–6e (basic ADL order)",
+        "mnemonic": "Stage 6 drops basic ADLs in order: 6a Dress, 6b Bathe, 6c Toilet mechanics, 6d Urine, 6e Stool.",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Self-care falls first: 6a improperly putting on clothes without assistance or prompting, 6b unable to bathe properly (e.g., adjusting bathwater temperature), 6c unable to handle toileting mechanics (forgetting to flush, improper wiping or tissue disposal).",
+              "Continence falls next in order: 6d urinary incontinence precedes 6e fecal incontinence (occasional or more frequent).",
+              "Key boundary: Stage 5 needs help selecting proper clothing, whereas Stage 6a is the physical act of dressing improperly."
+            ]
+          }
+        ],
+        "source": "Not in Hazzard: Reisberg 1988 (Psychopharmacol Bull; PMID 3249767)",
+        "revisionGroup": "Prognosis and advanced dementia"
+      },
+      {
+        "title": "FAST stages 7a–7f & retrogenesis",
+        "mnemonic": "Stage 7 unwinds development in reverse: 7a Six words, 7b One word, 7c Walk (hospice line), 7d Sit, 7e Smile, 7f Head.",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Speech shrinks first: 7a is limited to about a half-dozen intelligible words or fewer per day, and 7b to a single intelligible word per day.",
+              "Motor abilities then drop in reverse order of childhood acquisition (Reisberg's retrogenesis): 7c walking lost, 7d sitting without lateral armrests lost, 7e smiling lost, and 7f holding the head up independently lost.",
+              "Stage 7c (cannot walk without personal assistance) is the hospice line—requiring all prior 6a–7c losses in order plus ≥1 qualifying complication in the past 12 months."
+            ]
+          }
+        ],
+        "source": "Not in Hazzard: Reisberg 1988 (PMID 3249767); Reisberg et al. 1999 (Eur Arch Psychiatry Clin Neurosci; PMID 10654097); LCD L34538 (rev. 2026)",
+        "tested": [
+          {
+            "sitting": "2024-Sep",
+            "number": 57,
+            "questionId": "mcq-7f8661f001992e760b345025"
+          },
+          {
+            "sitting": "2024-May",
+            "number": 33,
+            "questionId": "mcq-99b3495842400fac1e566ca7"
           },
           {
             "sitting": "2020",
@@ -13034,6 +13187,23 @@
             "questionId": "mcq-66ccc4806be30db38956eb5f"
           }
         ],
+        "revisionGroup": "Definition, risk, and mechanism"
+      },
+      {
+        "title": "Braak Parkinson stages (1–6)",
+        "mnemonic": "1–2 Medulla & nose (premotor: anosmia, constipation, RBD) → 3–4 Nigra (motor PD) → 5–6 Cortex (dementia & psychosis).",
+        "page": "938–939",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Stages 1–2 (premotor): Lewy pathology begins in the olfactory bulb and medulla (dorsal motor nucleus of vagus), causing anosmia, constipation, and REM sleep behavior disorder years before motor onset.",
+              "Stages 3–4 (motor): ascending spread reaches the substantia nigra (stage 3) and locus coeruleus, producing classic motor parkinsonism after >60%–80% posterior-dorsal putamen terminal loss.",
+              "Stages 5–6 (cortical): neocortical Lewy body spread drives Parkinson disease dementia and psychosis."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, pp. 938–939",
         "revisionGroup": "Definition, risk, and mechanism"
       },
       {
@@ -17526,7 +17696,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, pp1235–1237; GOLD 2027 report, PDF p20; Harrison 22e, p2249",
+        "source": "Hazzard 8e, pp1235–1237; GOLD report 2023 onward, PDF p20; Harrison 22e, p2249",
         "tested": [],
         "revisionGroup": "Epidemiology & definitions"
       },
@@ -17621,6 +17791,23 @@
         "revisionGroup": "Diagnosis & spirometry"
       },
       {
+        "title": "GOLD COPD grades (1–4) & ABE",
+        "mnemonic": "GOLD FEV₁ steps 80–50–30: 1 ≥80%, 2 50–79%, 3 30–49%, 4 <30%; Group E = ≥1 moderate/severe flare last year (else A or B).",
+        "page": "1242–1244",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "After post-bronchodilator FEV₁/FVC <0.70, GOLD grades airflow severity by percent predicted FEV₁ at 80, 50, and 30: Grade 1 ≥80%, Grade 2 50%–79%, Grade 3 30%–49%, and Grade 4 <30%.",
+              "Geriatric pitfall: fixed <0.70 labels 37.7% of older adults obstructed; age-adjusted GLI Z-score flags obstruction below −1.64 and severe obstruction below −2.55.",
+              "GOLD (since the 2023 report) uses groups A, B, E instead of ABCD: ≥1 moderate or severe exacerbation last year assigns Group E (LABA+LAMA; consider triple if eosinophils ≥300/µL); otherwise assign A (LAMA) or B (LABA+LAMA)."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, Table 81-5, pp. 1242–1244; GOLD report 2023 onward",
+        "revisionGroup": "Diagnosis & spirometry"
+      },
+      {
         "title": "PRISm and COPD phenotypes",
         "mnemonic": "Normal ratio can still hide sick airways, and basilar emphysema by 45 screams alpha-one.",
         "page": "1243–1247",
@@ -17634,7 +17821,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Tables 81-4, 81-6, and 81-7, pp1243–1247; GOLD 2027 report, PDF pp25, 56–57, 79; Harrison 22e, p2257",
+        "source": "Hazzard 8e, Tables 81-4, 81-6, and 81-7, pp1243–1247; GOLD report 2023 onward, PDF pp25, 56–57, 79; Harrison 22e, p2257",
         "tested": [],
         "revisionGroup": "Diagnosis & spirometry"
       },
@@ -17681,7 +17868,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 81-10, p1247–1250, 1253–1254; GOLD 2027 report, PDF pp57, 79",
+        "source": "Hazzard 8e, Table 81-10, p1247–1250, 1253–1254; GOLD report 2023 onward, PDF pp57, 79",
         "tested": [],
         "revisionGroup": "Pharmacologic management (stable COPD)"
       },
@@ -17699,7 +17886,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Tables 81-7 and 81-10, p1246, 1251, 1253–1254; Harrison 22e, p2256; GOLD 2027 report, PDF p79",
+        "source": "Hazzard 8e, Tables 81-7 and 81-10, p1246, 1251, 1253–1254; Harrison 22e, p2256; GOLD report 2023 onward, PDF p79",
         "tested": [
           {
             "sitting": "2023-Jun",
@@ -17728,7 +17915,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 81-10, p1252, 1254–1255; GOLD 2027 report, PDF pp81, 182; Harrison 22e, pp2257–2258",
+        "source": "Hazzard 8e, Table 81-10, p1252, 1254–1255; GOLD report 2023 onward, PDF pp81, 182; Harrison 22e, pp2257–2258",
         "tested": [
           {
             "sitting": "2024-Sep",
@@ -17752,7 +17939,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, p165, pp1255–1256, p1690; GOLD 2027 report, PDF pp73–75; Israeli Ministry of Health pneumococcal guide, May 2025",
+        "source": "Hazzard 8e, p165, pp1255–1256, p1690; GOLD report 2023 onward, PDF pp73–75; Israeli Ministry of Health pneumococcal guide, May 2025",
         "tested": [
           {
             "sitting": "2023-Jun",
@@ -17776,7 +17963,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 81-11, p1256–1257; Harrison 22e, p2259; GOLD 2027 report, PDF pp98, 101",
+        "source": "Hazzard 8e, Table 81-11, p1256–1257; Harrison 22e, p2259; GOLD report 2023 onward, PDF pp98, 101",
         "tested": [
           {
             "sitting": "2023-Jun",
@@ -17829,7 +18016,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 81-12, pp1259–1261; GOLD 2027 report, PDF pp114–116; IDSA seasonal influenza guideline, 2019",
+        "source": "Hazzard 8e, Table 81-12, pp1259–1261; GOLD report 2023 onward, PDF pp114–116; IDSA seasonal influenza guideline, 2019",
         "tested": [
           {
             "sitting": "2025-Jun",
@@ -17853,7 +18040,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 81-13, p1236, pp1260–1261; Harrison 22e, p2259; GOLD 2027 report, PDF pp125–129",
+        "source": "Hazzard 8e, Table 81-13, p1236, pp1260–1261; Harrison 22e, p2259; GOLD report 2023 onward, PDF pp125–129",
         "tested": [
           {
             "sitting": "2024-Sep",
@@ -17877,7 +18064,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 81-14, pp1261–1264, chapter 88 p1391; Ekström et al. (BEAMS), JAMA 2022; GOLD 2027 report, PDF p103; Beers Criteria, 2023",
+        "source": "Hazzard 8e, Table 81-14, pp1261–1264, chapter 88 p1391; Ekström et al. (BEAMS), JAMA 2022; GOLD report 2023 onward, PDF p103; Beers Criteria, 2023",
         "tested": [
           {
             "sitting": "2024-Sep",
@@ -17993,6 +18180,23 @@
             "questionId": "mcq-379839aaebec0e3a1494bbd7"
           }
         ],
+        "revisionGroup": "CKD staging and kidney protection"
+      },
+      {
+        "title": "CKD KDIGO stages (G1–G5, A1–A3)",
+        "mnemonic": "Below 60, drop by 15s: G1 ≥90, G2 60–89 (both need damage), G3a 45–59, G3b 30–44, G4 15–29 (refer), G5 <15; A1 <30, A2 30–300, A3 >300.",
+        "page": "1269",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Persistence for ≥3 months defines CKD: Stage 1 (≥90; book Table 82-1 prints >90) and Stage 2 (60–89 mL/min/1.73 m²) require a kidney damage marker (chiefly proteinuria) to count as CKD.",
+              "Below 60, GFR categories step down by 15: Stage 3A is 45–59 (lower complication burden), Stage 3B is 30–44 (higher heterogeneity), Stage 4 is 15–29 (severe loss—refer to nephrology), and Stage 5 is <15 or dialysis (kidney failure).",
+              "KDIGO pairs GFR with spot first-morning urine ACR: A1 <30, A2 30–300, and A3 >300 mg/g."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, Chapter 82, Table 82-1, p. 1269; KDIGO CKD guideline 2024",
         "revisionGroup": "CKD staging and kidney protection"
       },
       {
@@ -18206,6 +18410,23 @@
             "questionId": "mcq-ed04f987b65bb44e392ebaeb"
           }
         ],
+        "revisionGroup": "CKD: definition and progression"
+      },
+      {
+        "title": "CKD KDIGO stages (G1–G5, A1–A3)",
+        "mnemonic": "Below 60, drop by 15s: G1 ≥90, G2 60–89 (both need damage), G3a 45–59, G3b 30–44, G4 15–29 (refer), G5 <15; A1 <30, A2 30–300, A3 >300.",
+        "page": "1278–1279",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "CKD requires >3 months of eGFR <60 mL/min/1.73 m² or kidney damage (ACR ≥30 mg/g, hematuria, casts, or imaging changes): G1 (≥90) and G2 (60–89) without damage are not CKD.",
+              "Below 60, GFR drops in 15-point bands: G3a 45–59, G3b 30–44, G4 15–29 (refer to nephrology <30; discuss dialysis around 20), and G5 <15 (kidney failure).",
+              "Albuminuria categories step at 30 and 300: A1 <30 mg/g, A2 30–300 mg/g, and A3 >300 mg/g."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, Figure 83-1, pp. 1278–1279; KDIGO CKD guideline 2024",
         "revisionGroup": "CKD: definition and progression"
       },
       {
@@ -22178,6 +22399,23 @@
         "revisionGroup": "Goals and vascular prevention"
       },
       {
+        "title": "Diabetes health tiers & A1C goals",
+        "mnemonic": "Good (0–2 illnesses, intact) <7.5%; Intermediate (≥3 illnesses, MCI, or ≥2 IADLs) <8.0%; Poor (end-stage, mod–severe dementia, ≥2 ADLs, LTC) <8.5%.",
+        "page": "1570–1571",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "Good health (0–2 non-diabetes illnesses, 0 ADL and ≤1 IADL impairments): Hazzard A1C <7.5% (floor ≥7.0% on insulin/sulfonylurea/glinide; fasting 90–130 or 90–150 mg/dL).",
+              "Intermediate health (≥3 chronic illnesses, MCI/early dementia, or ≥2 IADL impairments): A1C <8.0% (floor ≥7.5% on hypoglycemia-risk drugs; fasting 90–150 mg/dL).",
+              "Poor health (end-stage illness, moderate–severe dementia, ≥2 ADL impairments, or long-term nursing facility): Hazzard A1C <8.5% (floor ≥8.0% on hypoglycemia-risk drugs; ADA 2026 avoids A1C reliance, fasting 100–180 mg/dL)."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, Figure 99-7 & Table 99-6, pp. 1570–1571; ADA 2026 Section 13",
+        "revisionGroup": "Goals and vascular prevention"
+      },
+      {
         "title": "Cardiovascular and microvascular care",
         "mnemonic": "Fast Statins, Spared Pupil, Macula Shots for Sight",
         "page": "1570–1574",
@@ -23642,6 +23880,23 @@
             "questionId": "mcq-f3014e4124339403b1e47209"
           }
         ],
+        "revisionGroup": "Severity and site of care"
+      },
+      {
+        "title": "PSI classes (I–V) & CURB-65 tiers",
+        "mnemonic": "PSI climbs 50–70–90–130 (I–II home, III ≥71 admit/SSU, IV 91–130 ward, V >130 ICU); CURB-65: 0–1 home, 2 admit/SSU, 3–5 severe.",
+        "page": "1684–1686",
+        "groups": [
+          {
+            "title": "",
+            "items": [
+              "PSI 30-day mortality climbs by class: Class I (≤50 yr, no risks) 0.1%, Class II (≤70 pts) 0.6%, Class III (71–90) 2.8%, Class IV (91–130) 8.2%, and Class V (>130) 29.2%.",
+              "CURB-65 gives 1 point each for Confusion, Urea >44 mg/dL (BUN >20 mg/dL / >7 mmol/L), RR ≥30/min, SBP <90 or DBP ≤60 mm Hg, and age ≥65 yr (mortality: 0–1 is 0.7%–2.1%, 2 is 9.2%, 3 is 15%, 4–5 is >40%).",
+              "Admit at PSI Class III or higher or CURB-65 ≥2 (short-stay unit safe for PSI III or CURB-65 = 2); age ≥65 alone (CURB-65 = 1) does not require admission."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, Figure 105-2 & Tables 105-4 to 105-7, pp. 1684–1686",
         "revisionGroup": "Severity and site of care"
       },
       {
