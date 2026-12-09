@@ -2,6 +2,11 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v596",
+      "date": "2026-12-10",
+      "changes": ["Crossed-out answers, searches and enlarged tables reopen where you left them; chapter and flashcard lists show fewer redundant choices."]
+    },
+    {
       "version": "v595",
       "date": "2026-12-09",
       "changes": ["Chapters is simpler, and Today and questions linked from a chapter reopen where you left off."]

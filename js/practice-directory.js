@@ -85,13 +85,6 @@ window.HazzardPracticeDirectory = (() => {
     const label=HazzardEvidence.sittingLabel(sitting);
     return sitting.endsWith('-Subspec')?label+' · Subspecialty':label;
   }
-  function statusKey(){
-    const key=element('p','directory-status-key');
-    for(const [icon,label] of [['done','Correct'],['missed','Missed'],['question','Unanswered'],['bookmark','Saved'],['page','Changed']]){
-      const item=element('span');item.innerHTML=HazzardIcon(icon);item.append(label);key.append(item);
-    }
-    return key;
-  }
   function row(q,{href,open,answer,saved,changed,note,remove,grouped=false}={}){
     const li=element('li','question-list-entry'),control=element(href?'a':'button','directory-question');
     const stem=clean(q.q),script=HazzardMCQ.questionScript({q:stem});
@@ -125,7 +118,7 @@ window.HazzardPracticeDirectory = (() => {
     const date=key=>key==='practice'?0:HazzardEvidence.sittingDate(key);
     const groups=[...map].sort(([a],[b])=>date(b)-date(a)||b.localeCompare(a));
     host.classList.add('question-sittings');
-    host.replaceChildren(...(groups.length?[statusKey()]:[]),...groups.map(([key,items],index)=>{
+    host.replaceChildren(...groups.map(([key,items],index)=>{
       const details=element('details','question-sitting'),label=key==='practice'?'Practice':sittingName(key);
       const count=items.length+' '+(items.length===1?'question':'questions');
       const list=element('ul','directory-list'),more=element('button','directory-more');
@@ -179,14 +172,13 @@ window.HazzardPracticeDirectory = (() => {
   function mount(host, rows, {chapter, answers, saved, topics, signal, resumeId, resumeTest}) {
     const visitKey='hazzard-question-directory:'+location.pathname;
     let previous={};
-    if(chapter==='bank')try{previous=JSON.parse(sessionStorage.getItem(visitKey)||'{}')||{};}catch{}
+    if(chapter==='bank')try{previous=HazzardScreenResume.get('bank')||JSON.parse(sessionStorage.getItem(visitKey)||'{}')||{};}catch{}
     const prior=history.state?.hazzardDirectory || history.state?.hazzardSnapshot?.mcq?.directory || previous;
     const params=new URL(location.href).searchParams;
-    const chosen=prior.kind || params.get('kind') || (params.get('source')==='practice'?'practice':'');
-    let kind=chosen || 'past';
-    if(!kinds.some(([key])=>key===kind))kind='past';
-    // A chapter with no official questions opens on the questions it does have.
-    if(!chosen&&chapter!=='bank'&&rows.length&&!rows.some(q=>q.kind==='past'))kind='all';
+    const chosen=params.get('kind') || (params.get('source')==='practice'?'practice':'') || prior.kind;
+    const sources=chapter==='bank'?kinds:kinds.filter(([key])=>rows.some(q=>q.kind===key));
+    if(chapter!=='bank'&&sources.length===2)sources.push(kinds[2]);
+    let kind=sources.some(([key])=>key===chosen)?chosen:sources[0]?.[0]||'past';
     let term=prior.term??params.get('term')??'',groups=structuredClone(prior.groups||{});
     let track=prior.track||'',year=prior.year||'',topic=prior.topic||'',status=(prior.status||params.get('status'))==='unanswered'?'unanswered':'';
     let review={};
@@ -209,8 +201,8 @@ window.HazzardPracticeDirectory = (() => {
     filters.setAttribute('aria-controls',controls.id);
     controls.hidden=!(prior.filtersOpen??(params.has('filters')||chapter!=='bank'));
     filters.setAttribute('aria-expanded',String(!controls.hidden));
-    filters.onclick=()=>{controls.hidden=!controls.hidden;filters.setAttribute('aria-expanded',String(!controls.hidden));remember();};
-    links.append(filters);
+    filters.onclick=()=>{interacted=true;controls.hidden=!controls.hidden;sourceStatus.hidden=!sourceStatus.textContent||!controls.hidden;filters.setAttribute('aria-expanded',String(!controls.hidden));remember();};
+    if(chapter==='bank'||sources.length>1)links.append(filters);
     if(chapter==='bank'){
       const myLists=element('a','','My lists');myLists.href='?chapter=bank&lists=1#saved';links.append(myLists);
       if(resumeTest){
@@ -223,7 +215,7 @@ window.HazzardPracticeDirectory = (() => {
         const field=element('label','',label),select=element('select');
         for(const [key,text] of choices){const option=element('option','',text);option.value=key;select.append(option);}
         select.value=value;
-        select.onchange=()=>{update(select.value);groups={};draw();remember();};
+        select.onchange=()=>{interacted=true;update(select.value);groups={};draw();remember();};
         field.append(select);fields.append(field);return field;
       }
       selectFilter('Exam track',[['','All tracks'],['Subspec','Subspecialty'],['Basic','Basic track']],track,value=>{track=value;}).className='directory-exam-filter';
@@ -237,13 +229,22 @@ window.HazzardPracticeDirectory = (() => {
       controls.append(fields);
     }
     const sourceStatus=element('p','directory-source-status');
-    page.append(title,links,search,controls,sourceStatus,count,list);host.replaceChildren(page);
+    page.append(title);
+    if(chapter==='bank'||rows.length){
+      page.append(links,search);
+      if(chapter==='bank'||sources.length>1)page.append(controls);
+      if(chapter==='bank')page.append(sourceStatus);
+    }
+    page.append(count,list);host.replaceChildren(page);
+    let interacted=false;
+    for(const type of ['pointerdown','keydown','input','change'])
+      page.addEventListener(type,event=>{if(event.isTrusted)interacted=true;},true);
     const remember=()=>{
       if(signal.aborted)return;
       const scroll=host.scrollTop;
       const state={kind,term,groups,scroll,track,year,topic,status,filtersOpen:!controls.hidden};
       history.replaceState({...history.state,hazzardDirectory:state},'');
-      if(chapter==='bank')try{sessionStorage.setItem(visitKey,JSON.stringify(state));}catch{}
+      if(chapter==='bank'&&interacted)HazzardScreenResume.set('bank',state);
     };
     let drawTurn=0;
     const draw=async()=>{
@@ -259,8 +260,9 @@ window.HazzardPracticeDirectory = (() => {
       for(const field of controls.querySelectorAll('.directory-exam-filter'))field.hidden=!examFilters;
       const selection={kind,term:term.trim(),track:activeTrack,year:activeYear,topic,status};
       const filtered=selected(rows,selection,answers,saved,review);
-      sourceStatus.textContent=[kinds.find(([id])=>id===kind)?.[1],activeTrack==='Subspec'?'Subspecialty':activeTrack?'Basic track':'',activeYear,
+      sourceStatus.textContent=[activeTrack==='Subspec'?'Subspecialty':activeTrack?'Basic track':'',activeYear,
         topic&&HazzardMCQ.topicName(topics[topic]),status==='saved'?'Saved questions':status&&status[0].toUpperCase()+status.slice(1)].filter(Boolean).join(' · ');
+      sourceStatus.hidden=!sourceStatus.textContent||!controls.hidden;
       if(chapter==='bank'){
         startLink.textContent='Start practice';
         if(!filtered.length)startLink.removeAttribute('href');
@@ -279,13 +281,13 @@ window.HazzardPracticeDirectory = (() => {
       renderGroups(list,filtered,{state:groups,remember,prepare:async batch=>{
         if(batch.some(q=>q.q==null)){addStems(rows,await startStems());await fullStems(batch);}
       },renderRow:q=>row(q,{href:questionURL(q),grouped:true,answer:HazzardChanged.priorAnswer(q,answers.get(q.id)),saved:saved.questions[q.id]?.saved})});
-      if(!filtered.length)count.textContent=term.trim()?'No matches. Try clearing the search or changing Filters.':chapter!=='bank'&&!rows.length?'No questions for this chapter yet.':activeTrack||activeYear||topic||status?'No matches. Clear a filter or change the source.':'No questions in this source. Choose another source.';
+      if(!filtered.length)count.textContent=chapter!=='bank'&&!rows.length?'No questions for this chapter yet.':term.trim()?'No matches. Try clearing the search.':activeTrack||activeYear||topic||status?'No matches. Clear a filter or change the source.':'No questions in this source. Choose another source.';
     };
     let searchTimer=null;
     signal.addEventListener('abort',()=>clearTimeout(searchTimer));
-    for(const [key,label] of kinds){const b=element('button','',label);b.type='button';b.dataset.kind=key;b.onclick=()=>{clearTimeout(searchTimer);kind=key;groups={};draw();remember();};types.append(b);}
+    for(const [key,label] of sources){const b=element('button','',label);b.type='button';b.dataset.kind=key;b.onclick=()=>{interacted=true;clearTimeout(searchTimer);kind=key;groups={};draw();remember();};types.append(b);}
     search.oninput=()=>{
-      term=search.value;groups={};clearTimeout(searchTimer);
+      interacted=true;term=search.value;groups={};clearTimeout(searchTimer);remember();
       if(!term.trim()){draw();remember();return;}
       count.textContent='Searching…';
       searchTimer=setTimeout(()=>{draw();remember();},120);
