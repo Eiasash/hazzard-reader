@@ -130,13 +130,10 @@ body.finding.keyboard-open #reader {padding-top:104px}
 #library #chapterSearch {box-sizing:border-box;width:100%;min-inline-size:0;max-inline-size:100%;height:auto;min-height:48px;padding:10px 13px;margin:0;border:1px solid var(--control);border-radius:8px;background:var(--surface);font:600 var(--type-body)/1.35 var(--ui)}
 #library .chapter-sort-field {display:flex;align-items:center;gap:8px;margin:0;min-height:36px;min-inline-size:0;max-inline-size:100%;box-sizing:border-box;color:var(--muted);font:600 var(--type-label)/1.2 var(--ui)}
 #chapterSortSelect {flex:1 1 0;min-inline-size:0;max-inline-size:100%;box-sizing:border-box;overflow:hidden;text-overflow:ellipsis;min-height:44px;height:44px;border:1px solid var(--control);border-radius:8px;padding:3px 8px;background:var(--surface);color:var(--ink);font:600 var(--type-control)/1.2 var(--ui)}
-#library #libraryDrugs {display:inline-flex;min-height:44px;align-items:center;font:600 var(--type-control)/1.3 var(--ui);color:var(--accent);text-decoration:none}
-#library #libraryDrugMatches {margin-block:9px}
-#library #libraryDrugMatches h2,#library #bankSearchGroup h2 {font:600 var(--type-heading)/1.22 var(--ui);margin:.55em 0}
-#library #libraryDrugMatches a,#panel .notebook-saved-questions .rows a {
+#panel .notebook-saved-questions .rows a {
   display:flex;flex-direction:column;min-height:44px;gap:3px;padding:10px 0;color:var(--ink);text-decoration:none;
 }
-#library #libraryDrugMatches small,#panel .notebook-saved-questions .rows small {font:400 var(--type-label)/1.4 var(--ui);color:var(--muted)}
+#panel .notebook-saved-questions .rows small {font:400 var(--type-label)/1.4 var(--ui);color:var(--muted)}
 #library #chapterRows {padding:0;margin:8px 0 0}
 #chapterRows .library-row {
   display:block;margin:0;padding:7px 0;background:transparent;border:0;border-block-end:1px solid var(--rule);
@@ -227,8 +224,6 @@ body #panel[open][data-primary=true] > [data-pane=notebook]:not([hidden]) {paddi
 #panel[open][data-primary=true] [data-pane=tools].settings-subpage :is(.settings-section-path,.settings-active-section) {border:0;border-radius:0;background:transparent;padding:0;margin:0}
 #library .library-result-group {margin:7px 0;border:1px solid var(--rule);border-radius:8px;padding:0 10px;background:var(--surface)}
 #library .library-result-group>summary {min-height:44px;align-content:center;color:var(--accent);font:600 var(--type-control)/1.28 var(--ui);cursor:pointer}
-#library .library-result-group .rows button {padding:7px 2px}
-#library .library-result-group .rows small {display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.35}
 #copy .book-art-crop {display:block;position:relative;width:100%;overflow:hidden}
 #copy .book-art-crop>img {position:absolute;inset:0 auto auto 0;display:block;width:100%;height:auto;max-width:none}
 #copy figure:has(.book-art-crop)>figcaption[data-image-label-only]:not(:has([data-mark-key])) {display:none}
