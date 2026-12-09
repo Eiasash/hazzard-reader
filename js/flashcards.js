@@ -306,7 +306,14 @@ window.HazzardFlashcards = (() => {
     article.hidden = !card;
     completion.hidden = !!card;
     for(const button of element('flashcardOrder').children)button.setAttribute('aria-pressed',String(button.dataset.order===session.order));
-    pane.querySelector('.flash-mode>summary').textContent='Mode · '+({all:'All cards',due:'Due cards',missed:'Missed first',new:'Learning new'}[session.order]);
+     pane.querySelector('.flash-mode>summary').textContent='Mode · '+({all:'All cards',due:'Due cards',missed:'Missed first',mistakes:'Missed only',new:'Learning new'}[session.order]);
+     const missedLine=element('missedFlashcards');
+     missedLine.hidden=daily||!['missed','mistakes'].includes(session.order);
+     if(!missedLine.hidden){
+       const count=session.ids.filter(id=>session.missed?.[id]<3).length;
+       missedLine.textContent=count?(session.order==='mistakes'?count+' cards linked to misses':count+' cards linked to misses · rest of deck starts at '+(count+1)):'No cards linked to misses.';
+       if(count===session.ids.length&&count)missedLine.textContent=count+' cards linked to misses';
+     }
     element('flashcardError').hidden = true;
     const modeLabel = session.order === 'new' ? 'Learning new · ' : '';
     if (card) {
@@ -320,7 +327,7 @@ window.HazzardFlashcards = (() => {
       pane.querySelector('[data-flash-grade="know"]').textContent='Got it · '+(knowDays===0?'done today':knowDays===1?'tomorrow':knowDays+' days');
       pane.querySelector('[data-flash-grade="again"]').textContent='Again · '+(knowDays===0?'done today':'tomorrow');
       const rank = session.missed?.[card.id];
-      const priority = session.order === 'missed' && rank != null ? [' · Missed question', ' · Missed topic', ' · Missed chapter'][rank] || '' : '';
+       const priority = (session.order==='missed'||session.order==='mistakes') && rank != null ? [' · Missed question', ' · Missed topic', ' · Missed chapter'][rank] || ' · Rest of deck' : '';
       const elective = window.HazzardElectiveChapters?.has(String(card.chapter)) ? ' · Elective (outside P005)' : '';
        element('flashcardCount').textContent = modeLabel + chapterName(card.chapter) + elective + ' · ' + (session.position + 1) + '\u00a0of\u00a0' + session.ids.length + priority;
       question.textContent = card.front;
@@ -416,7 +423,7 @@ window.HazzardFlashcards = (() => {
     const legacyCardLink=cardId&&!order&&!dailyRoute();
     const urlDefault = {
       scope: params.get('scope') || 'all',
-      order: ['all','due','missed','new'].includes(order)?order:legacyCardLink?'all':'due',
+       order: ['all','due','missed','mistakes','new'].includes(order)?order:legacyCardLink?'all':'due',
       cardId
     };
     const next = requested || history.state?.hazzardFlashcards || urlDefault;
@@ -431,7 +438,7 @@ window.HazzardFlashcards = (() => {
     try {
       const [bundled, questions, yieldOrder] = await Promise.all([
         loadCards(),
-        next.order === 'missed' ? loadBank() : null,
+         ['missed','mistakes'].includes(next.order) ? loadBank() : null,
         loadYieldOrder(),
         HazzardStorage.ready
       ]);
@@ -455,8 +462,9 @@ window.HazzardFlashcards = (() => {
       const inDeck = new Set(deck.map(card => card.id));
       const ranks = questions ? missedRanks(deck, questions) : new Map();
       const gradeRank = id => grades[id]?.grade === 'again' ? 0 : grades[id]?.grade === 'know' ? 2 : 1;
-      let ids = next.ids ? next.ids.filter(id => inDeck.has(id)) : deck
-        .sort((a, b) => elective(a.chapter) - elective(b.chapter) || (ranks.get(a.id) || 0) - (ranks.get(b.id) || 0) || gradeRank(a.id) - gradeRank(b.id) || yieldRank(a.chapter) - yieldRank(b.chapter) || (cardOrder.get(a.id) ?? 0) - (cardOrder.get(b.id) ?? 0)).map(card => card.id);
+       let ids = next.ids ? next.ids.filter(id => inDeck.has(id)) : deck
+         .sort((a, b) => (ranks.get(a.id) || 0) - (ranks.get(b.id) || 0) || elective(a.chapter) - elective(b.chapter) || gradeRank(a.id) - gradeRank(b.id) || yieldRank(a.chapter) - yieldRank(b.chapter) || (cardOrder.get(a.id) ?? 0) - (cardOrder.get(b.id) ?? 0)).map(card => card.id);
+       if(next.order==='mistakes'&&!next.ids)ids=ids.filter(id=>ranks.get(id)<3);
       if(next.order==='new'&&!next.ids){
         ids=ids.filter(id=>!grades[id]||id===next.cardId);
         if(next.cardId&&inDeck.has(next.cardId))ids=[next.cardId,...ids.filter(id=>id!==next.cardId)];
@@ -643,7 +651,7 @@ window.HazzardFlashcards = (() => {
     pane.dataset.title = 'Flashcards';
     pane.dataset.readerMetadata = 'flashcards';
     pane.id='flashcardView';pane.setAttribute('aria-label','Flashcards');
-    pane.innerHTML = '<h1 class="flash-screen-title">Flashcards</h1><details class="flash-mode"><summary>Mode</summary><div id="flashcardOrder" class="choice-chips" role="group" aria-label="Card order"><button type="button" data-order="all">All cards</button><button type="button" data-order="due">Due</button><button type="button" data-order="missed">Missed first</button></div></details>' +
+     pane.innerHTML = '<h1 class="flash-screen-title">Flashcards</h1><details class="flash-mode"><summary>Mode</summary><div id="flashcardOrder" class="choice-chips" role="group" aria-label="Card order"><button type="button" data-order="all">All cards</button><button type="button" data-order="due">Due</button><button type="button" data-order="missed">Missed first</button><button type="button" data-order="mistakes">Missed only</button></div></details><p id="missedFlashcards" class="meta" hidden></p>' +
       '<p id="flashcardCount" class="meta" role="status"></p>' +
       '<div id="flashcardUndo" class="flashcard-undo" role="status" aria-live="polite" hidden><span id="flashcardUndoText"></span><button type="button" id="flashcardUndoBtn">Undo</button></div>' +
       '<article id="flashcardArticle" hidden><h2 id="flashcardFront" dir="auto" tabindex="-1"></h2><button type="button" id="flashcardReveal" aria-controls="flashcardAnswer" aria-expanded="false">Show answer</button><div id="flashcardAnswer" hidden>' +

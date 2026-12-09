@@ -71,10 +71,13 @@ body #mcqViewport .mock-builder .test-pool-row {min-height:var(--list-row-height
 body #mcqViewport .mock-builder .test-pool-list {border:0;background:transparent}
 body #mcqViewport .directory-tools {justify-content:start;gap:8px;margin-block:4px}
 body #mcqViewport .directory-tools :is(a,button) {
-  display:inline-flex;align-items:center;min-height:44px;padding:3px 12px;border:1px solid var(--control);border-radius:6px;
-  background:var(--surface);color:var(--accent);font:600 var(--type-label)/1.25 var(--ui);
+  display:inline-flex;align-items:center;min-height:44px;padding:3px 8px;border:0;
+  background:none;color:var(--accent);font:600 var(--type-label)/1.25 var(--ui);
 }
+body #mcqViewport .directory-tools .directory-start {padding-inline:12px;border-radius:6px;background:var(--primary-blue);color:var(--primary-text)}
 body #mcqViewport .directory-tools [aria-disabled=true] {color:var(--muted)}
+body #mcqViewport .directory-tools .directory-start[aria-disabled=true] {background:var(--soft)}
+.directory-exam-filter[hidden] {display:none}
 body #mcqViewport .sim-duration input[type=number] {display:inline-block;width:6ch;margin-inline-start:.4em}
 :is(#mcqViewport,#statsViewport) progress {accent-color:var(--accent)}
 #mcqViewport .question-position {flex:1;min-width:0;max-height:6px}
@@ -104,8 +107,10 @@ body #reader #copy details.chapter-sources>summary:not([hidden])::before {
   position:absolute;display:block;margin:0;transform:translateY(-50%) rotate(var(--fold-angle));
 }
 body #reader #copy details.memory-hook>summary:not([hidden])::before {
-  display:inline-block;position:static;margin-inline-end:7px;vertical-align:2px;transform:rotate(var(--fold-angle));
+  position:absolute;inset-inline-start:auto;inset-inline-end:10px;top:auto;inset-block-end:13px;
+  margin:0;transform:rotate(var(--fold-angle));
 }
+body #reader #copy details.memory-hook>summary:not([hidden]) {padding-inline-end:26px;min-block-size:44px}
 html body #reader #copy.reading-copy [class].reading-source-former:not(.reading-revealed-target),
 html body #tableViewer .reading-source-former:not(.reading-revealed-target) {display:none!important}
 body #reader #copy .reading-page-anchor::before {content:none}
@@ -275,12 +280,11 @@ body #panel [data-pane=notebook] .nb-stem {
 }
  body #panel [data-pane=notebook] .nb-quote[aria-expanded=false]>small {display:none}
 body #panel [data-pane=notebook] .nb-quote[aria-expanded=true] .nb-quote-text {white-space:normal}
- body #panel .nb-undo-toast:not([hidden]) {
-   flex:none;display:flex;justify-content:space-between;align-items:center;gap:8px;
-   margin-block:4px;padding-inline:10px 4px;border:1px solid var(--control);border-radius:8px;background:var(--surface);
- }
- body #panel[data-primary=true]:has(>.nb-undo-toast:not([hidden]))>[data-pane=notebook] {padding-block-end:12px}
- body #panel[data-primary=true]>.nb-undo-toast:not([hidden]) {margin-block-end:calc(var(--tabs-height,52px) + var(--update-gap,0px) + 4px)}
+  body #panel .nb-undo-toast:not([hidden]) {
+    position:static;inset:auto;transform:none;inline-size:auto;
+    display:flex;justify-content:space-between;align-items:center;gap:8px;
+    margin-block:4px;padding-inline:10px 4px;border:1px solid var(--control);border-radius:8px;background:var(--surface);
+  }
  body #panel .nb-undo-toast button {
   width:auto;min-height:44px;margin:0;padding:0 8px;border:0;background:none;color:var(--accent);font-weight:600;
 }
@@ -296,12 +300,13 @@ body #panel [data-pane=notebook] .nb-quote[aria-expanded=true] .nb-quote-text {w
 #weak-spots {scroll-margin-block-start:calc(var(--active-header-height,46px) + 8px)}
  #weak-spots .weak-card-list {list-style:none;padding:0}
  #weak-spots .weak-card-list>li {border-block-end:1px solid var(--rule)}
- #weak-spots .weak-topic-row {display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:4px;align-items:start}
- #weak-spots :is(.weak-topic-row>a,.weak-topic-concepts>a,.weak-nearest>li) {
+  #weak-spots .weak-topic-row {display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center}
+  #weak-spots :is(.weak-topic-row>button,.weak-topic-concepts>a,.weak-nearest>li) {
    display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;min-block-size:44px;padding-block:7px;text-decoration:none
  }
- #weak-spots .weak-topic-row button {inline-size:44px;min-block-size:44px}
- #weak-spots .weak-topic-row button[aria-expanded=true] {rotate:90deg}
+  #weak-spots .weak-topic-row button {border:0;background:transparent;text-align:start;color:var(--ink)}
+  #weak-spots .weak-topic-row button[aria-expanded=true]>span {rotate:90deg}
+  #weak-spots .weak-topic-practice,.stats-weak-spots>a {display:inline-flex;align-items:center;min-block-size:44px;font-size:var(--type-label)}
  #weak-spots .weak-card-list bdi {white-space:normal;overflow-wrap:anywhere}
  #weak-spots .weak-card-list small {color:var(--muted);white-space:nowrap}
  #weak-spots .weak-topic-concepts {padding-inline-start:16px}
@@ -329,7 +334,7 @@ body #mcqViewport .mistake-foot>a.mistake-redo-link {
 }
 #mcqViewport .mistake-sources li {margin:0}
 #mcqViewport .mistake-sources>summary {min-height:44px;align-content:center}
-body #mcqViewport .mistake-sources a[data-card-passage] {font:inherit}
+  body #mcqViewport .mistake-foot .mistake-sources a[href] {display:flex;min-block-size:44px!important;font:500 max(13px,var(--type-label))/1.4 var(--ui)}
  @media(width < 700px) {
    body:has(#mcqViewport:not([hidden]) .mistake-card) #fastScroll {display:none}
  }

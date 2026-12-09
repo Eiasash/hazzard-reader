@@ -320,7 +320,7 @@ window.HazzardSimulation = (() => {
       return '';
     }
     function chapterResults(s){
-      const groups=new Map(),titles=Object.fromEntries(tocChapters.map(c=>[c.chapter,c.title]));
+       const groups=new Map(),titles=Object.fromEntries(tocChapters.map(c=>[c.chapter,c.title])),blank=blankSubmission(s);
       for(const [i,q] of questions(s,all).entries()){
         const counts=scored(q,s.sitting);
         const target=reviewTargetFor(q),key=String(q.chapter||target.chapter||'other');
@@ -335,10 +335,10 @@ window.HazzardSimulation = (() => {
       const render=g=>{
         const entries=g.rows.map(({q,i,outcome,href})=>'<li data-result-id="'+q.id+'"><button type="button" data-result-slot="'+i+'">'+(outcome==='Correct'?'✓':outcome==='Missed'?'✕':'○')+' Q'+(i+1)+' · '+outcome+'</button>'+(href&&(outcome==='Missed'||outcome==='Unanswered')?'<a href="'+esc(href)+'">Read summary</a>':'')+'</li>').join('');
         const quick=/^\d+$/.test(g.key)||g.key==='law'?'?chapter='+g.key+'s&amp;focus=revision':g.key==='articles'?'?chapter=articles':'';
-        return '<details class="sim-result-chapter" data-chapter="'+esc(g.key)+'" data-correct="'+g.correct+'" data-total="'+g.total+'" data-missed="'+wrong(g)+'" data-skipped="'+g.skipped+'"><summary><span>'+esc(g.title)+'</span><span>'+(g.total?g.correct+' / '+g.total:'Not scored')+'</span>'+(g.total?'<progress max="'+g.total+'" value="'+g.correct+'" aria-label="Correct answers"></progress>':'')+'</summary>'+(quick?'<a href="'+quick+'">Quick revision</a>':'')+'<ul>'+entries+'</ul></details>';
+         return '<details class="sim-result-chapter" data-chapter="'+esc(g.key)+'" data-correct="'+g.correct+'" data-total="'+g.total+'" data-missed="'+wrong(g)+'" data-skipped="'+g.skipped+'"><summary><span>'+esc(g.title)+'</span><span>'+(blank?g.rows.length+' unanswered':g.total?g.correct+' / '+g.total:'Not scored')+'</span>'+(!blank&&g.total?'<progress max="'+g.total+'" value="'+g.correct+'" aria-label="Correct answers"></progress>':'')+'</summary>'+(quick?'<a href="'+quick+'">Quick revision</a>':'')+'<ul>'+entries+'</ul></details>';
       };
       const first=rows.filter(group=>group.total).slice(0,5),rest=rows.slice(first.length);
-      return '<section class="sim-result-breakdown"><h2>Score by chapter</h2>'+first.map(render).join('')+
+       return '<section class="sim-result-breakdown"><h2>'+(blank?'Questions by chapter':'Score by chapter')+'</h2>'+first.map(render).join('')+
         (rest.length?'<details class="sim-all-chapters"><summary>Show all ('+rows.length+')</summary>'+rest.map(render).join('')+'</details>':'')+'</section>';
     }
     function scoreHeading(r,session){

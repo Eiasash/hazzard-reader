@@ -295,15 +295,15 @@ window.HazzardStats=(()=>{
        if(location.hash==='#weak-spots'){
          host.innerHTML='<div class="mcq-page stats-page"><section id="weak-spots"></section></div>';
          await HazzardLoadScript('js/mistake-cards.js');
-         if(ticket===openTicket&&host.isConnected)await HazzardMistakeCards.renderList(host.querySelector('#weak-spots'));
+         if(ticket===openTicket&&host.isConnected)await HazzardMistakeCards.renderList(host.querySelector('#weak-spots'),{heading:''});
          if(snap)restoreState(snap);
          return;
        }
        host.innerHTML='<div class="mcq-page stats-page"><h1 class="stats-screen-title">Progress</h1>'+recovery()+section('overview','Exam progress'+HazzardTip('tipStatsCount','About these counts','Chapters count once marked read. Changed questions count again after you redo them.'),overview(m))+weak+'<section class="stats-weak-spots" id="weak-spots" tabindex="-1"></section></div>';
       const spots=host.querySelector('.stats-weak-spots');
-       HazzardLoadScript('js/mistake-cards.js').then(()=>HazzardMistakeCards.renderList(spots)).then(()=>{
-         if(location.hash==='#weak-spots'&&spots.isConnected&&!snap){spots.focus({preventScroll:true});spots.scrollIntoView({block:'start'});}
-       }).catch(()=>{spots.hidden=true;});
+        HazzardLoadScript('js/mistake-cards.js').then(()=>HazzardMistakeCards.weakSpots()).then(rows=>{
+          spots.innerHTML='<h2>Weak spots</h2><p>'+rows.length+' '+(rows.length===1?'topic':'topics')+' with 10 or more missed questions</p><a href="?stats=1#weak-spots">Open Weak spots</a>';
+        }).catch(()=>{spots.hidden=true;});
       groupFigures(host);host.onclick=null;if(snap)restoreState(snap);dispatchEvent(new Event('hazzard-saved-change'));}catch{if(ticket===openTicket&&host.isConnected)host.innerHTML='<div class="mcq-page"><h1 class="stats-screen-title">Progress</h1>'+recovery()+'<p>Progress could not be loaded.</p></div>';}
   }
   async function chapter(chapter,evidence){try{const lib=window.HazzardHomeSummary?await HazzardStudyHome.libraryStats():await files().then(stats=>({stats,law:stats.collections?.israeliLawEthics?.ids||null,articles:stats.collections?.suppliedArticles?.ids||null})),m=model(lib.stats);if(!m.ready)return 'record unavailable';const r=chapterMeasure(chapter,evidence,m,lib.law,lib.articles);return count(r,r.total);}catch{return 'record unavailable';}}

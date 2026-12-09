@@ -1276,6 +1276,8 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     return p===null||record(p)&&validTestLength(p.size)&&Array.isArray(p.ids)&&p.ids.length>0&&p.ids.length<=100&&new Set(p.ids).size===p.ids.length&&p.ids.every(id=>/^mcq-[a-f0-9]{24}$/.test(id))&&validStore({version:1,answers:p.answers})&&Object.entries(p.answers).every(([id,a])=>p.ids.includes(id)&&(a.unsure===undefined||typeof a.unsure==='boolean'))&&typeof p.finished==='boolean'&&typeof p.retry==='boolean'&&Number.isInteger(p.position)&&p.position>=0&&p.position<p.ids.length&&Number.isFinite(p.at);
   }
   function readPaper(){const value=HazzardStorage.readProtected(PAPER_KEY,()=>null);if(value===null)return null;if(!validPaper(value))throw Error('Unreadable saved MCQ paper');return {...value,settings:{...value.settings,topic:value.settings.topic||'all',year:choicesOf(value.settings.year),level:[...new Set(choicesOf(value.settings.level).filter(v=>v!=='unspecified').map(v=>v==='Basic'?'Subspec':v))],sources:[...new Set(value.settings.sources.map(normalizeSource))]}};}
+  const testAnswerCount=paper=>Object.values(paper.answers).filter(a=>a.selected!=null).length;
+  const hasTestAnswers=paper=>testAnswerCount(paper)>0;
   function mergePaperAnswers(a={},b={}){
     const out={...a};
     for(const [id,ans] of Object.entries(b)){
@@ -1354,7 +1356,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
         attempted.add(id);
         if(HazzardReview.day(entry[0]*60000)!==batch.day)continue;
         if(entry[3].startsWith('today:new:'))ownedNew.add(id);
-        else if(entry[3].startsWith('today:review:'))ownedDue.add(id);
+         else if(entry[3].startsWith('today:review:')||batch.extra&&entry[3].startsWith('today:bonus:'))ownedDue.add(id);
         else if(oldSession&&!entry[3].includes(':')&&oldNew.has(id)&&matchesMinute(oldSession.answers?.[rawId]||oldSession.answers?.[id],entry[0]))ownedNew.add(id);
         else if(oldSession&&!entry[3].includes(':')&&matchesMinute(batch.answers[id],entry[0]))ownedDue.add(id);
         else outside.add(id);
@@ -1375,7 +1377,8 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     return {byId,answers,available,candidates,quota:batch.extra?0:Math.max(0,10-ownedNew.size),ownedNew:batch.extra?new Set():ownedNew,ownedDue:completedDue,outside,answered,dueIds,pendingDue};
   }
   function todaySummary(items,session=history.state?.todaySession){
-    const batch=HazzardReview.todayBatch(items),daily=todayQuestions(items,batch,session);
+     const savedBatch=HazzardReview.todayBatch(items),batch=savedBatch.extra?{...savedBatch,ids:[],extra:false}:savedBatch;
+     const daily=todayQuestions(items,batch,session);
     const left=daily.pendingDue.length+Math.min(daily.quota,daily.candidates.length);
     const mistakeIds=HazzardReview.todaysMistakes(items);
     const missedPast=mistakeIds.filter(id=>daily.byId.get(currentId(id))?.kind==='past').length;
@@ -1388,13 +1391,12 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       const draft=failedNotes.get(q.id),note=draft||HazzardPlan.errorFor(q.id);
       const {dir,lang}=questionScript({q:q.explanation||q.q}),he=lang==='he';
       const label='Note',value=note?.rule||'';
-      if(requested||draft)editing=q.id;
+       if(requested&&!handledArrival.has(q.id)||draft&&editing===null)editing=q.id;
       const open=editing===q.id,id='question-note-'+q.id;
       return '<button type="button" data-question-note-toggle="'+q.id+'" aria-expanded="'+open+'" aria-controls="'+id+'" lang="'+lang+'"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 20 1-5 11-11 4 4L9 19zM14 6l4 4"/></svg>'+label+'</button>'+
          '<div class="question-note'+(open?' note-sheet-open':'')+'" id="'+id+'" data-error-log="'+q.id+'" dir="'+dir+'" lang="'+lang+'"'+(!open&&!value?' hidden':'')+'>'+
         '<p data-note-preview'+(open||!value?' hidden':'')+'><small>'+'My note'+'</small> <span dir="auto" data-note-text>'+escape(value)+'</span></p>'+
-         '<div data-note-editor role="group" aria-label="Question note"'+(!open?' hidden':'')+'><div class="note-sheet-title" dir="ltr"><strong>Question note</strong><button type="button" data-note-done>Done</button></div><textarea rows="2" maxlength="300" dir="auto" enterkeyhint="done" data-error-rule aria-label="'+label+'" placeholder="'+'Add a note'+'">'+escape(value)+'</textarea>'+
-        '<small class="mcq-error-saved" role="status">'+(draft?(he?'לא נשמר':'Not saved'):'')+'</small></div></div>';
+         '<div data-note-editor role="group" aria-label="Question note"'+(!open?' hidden':'')+'><div class="note-sheet-title" dir="ltr"><strong>Question note</strong><small class="mcq-error-saved" role="status">'+(draft?(he?'לא נשמר':'Not saved'):'')+'</small><button type="button" data-note-done>Done</button></div><textarea rows="2" maxlength="300" dir="auto" enterkeyhint="done" data-error-rule aria-label="'+label+'" placeholder="'+'Add a note'+'">'+escape(value)+'</textarea></div></div>';
     }
     function flush(){
       clearTimeout(timer);
@@ -1414,22 +1416,30 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
         return false;
       }
     }
-    function toggle(button,open){
+     const handledArrival=new Set();
+     function toggle(button,open){
       const box=host.querySelector('#'+CSS.escape(button.getAttribute('aria-controls')));if(!box)return;
       const input=box.querySelector('[data-error-rule]');
-      if(!open&&!flush())return;
-      editing=open?box.dataset.errorLog:null;button.setAttribute('aria-expanded',String(open));
+       if(!open&&!flush()){
+         box.classList.add('note-save-failed');
+         return false;
+       }
+       if(!open)handledArrival.add(box.dataset.errorLog);
+       editing=open?box.dataset.errorLog:null;button.setAttribute('aria-expanded',String(open));
+       box.classList.remove('note-save-failed');
       box.hidden=!open&&!input.value.trim();
       box.querySelector('[data-note-preview]').hidden=open||!input.value.trim();
       box.querySelector('[data-note-editor]').hidden=!open;
        box.classList.toggle('note-sheet-open',open);
-       if(open)input.focus({preventScroll:true});
-    }
-    listen(host,'click',event=>{
-       const done=event.target.closest('[data-note-done]');
-       const b=done?host.querySelector('[data-question-note-toggle]'):event.target.closest('[data-question-note-toggle]');if(!b)return;
-       event.stopPropagation();toggle(b,b.getAttribute('aria-expanded')!=='true');
-       if(done)b.focus({preventScroll:true});
+        if(open)input.focus({preventScroll:true});
+        return true;
+     }
+     listen(host,'pointerdown',event=>{if(event.target.closest('[data-note-done]'))event.preventDefault();});
+     listen(host,'click',event=>{
+        const done=event.target.closest('[data-note-done]');
+        const b=done?host.querySelector('[data-question-note-toggle]'):event.target.closest('[data-question-note-toggle]');if(!b)return;
+        event.stopPropagation();
+        if(toggle(b,!done&&b.getAttribute('aria-expanded')!=='true')&&done)b.focus({preventScroll:true});
     },{capture:true});
     listen(host,'input',event=>{
       const input=event.target.closest('[data-error-rule]');if(!input)return;
@@ -1439,7 +1449,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     listen(host,'keydown',event=>{
        if(!['Enter','Escape'].includes(event.key)||!event.target.matches('[data-error-rule]'))return;
       event.preventDefault();const b=host.querySelector('[data-question-note-toggle]');
-      if(b){toggle(b,false);b.focus({preventScroll:true});}
+       if(b&&toggle(b,false))b.focus({preventScroll:true});
     });
     return {html,flush,get dirty(){return dirty;},set dirty(input){dirty=input;}};
   }
@@ -1460,11 +1470,13 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     let items=[],topics=[],filter=['past','practice','all','law','articles','drill'].includes(initialSource)?initialSource:'all',year=[],level=[],topic='all',sort=bankMode?'shuffled':'source',seed=bankMode?newSeed():undefined,position=0,loaded=false,busy=false,paper=null,paperPending=false,storageError='',missedOnly=bankMode&&location.hash==='#missed',building=mockMode,settings=defaultSettings();
     // Track is session-only: reload retains the existing Subspecialty default.
     let track=activeTrack;
-    const params=new URL(location.href).searchParams;
+     const params=new URL(location.href).searchParams;
+     const directoryRun=bankMode&&params.has('startPractice')&&params.has('kind');
      let listTab=bankMode&&!params.has('statsFilter')&&!params.has('practiceResume')&&/^#(missed|saved|unsure|changed)$/.test(location.hash)?location.hash.slice(1):'';
     let preferredVariant=params.get('q');
-    const officialReview=reviewMode&&params.get('queue')==='official';
-    const todayMode=reviewMode&&params.get('today')==='1';
+     const officialReview=reviewMode&&params.get('queue')==='official';
+     const todayMode=reviewMode&&params.get('today')==='1';
+     const bonusMode=todayMode&&params.get('bonus')==='1';
     const conceptsMode=!mockMode&&!reviewMode&&!redoMode&&bankMode&&params.get('concepts')==='1';
     const conceptCardId=!mockMode&&!reviewMode&&!redoMode&&bankMode?(params.get('concept')||''):'';
     const changedList=redoMode&&!params.has('q')&&params.get('run')!=='1';
@@ -1492,12 +1504,23 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       reviewBatch.ids=daily.dueIds;
       reviewBatch.answers=Object.fromEntries(daily.dueIds.filter(id=>daily.ownedDue.has(id)).map(id=>[id,reviewBatch.answers[id]?.checked?reviewBatch.answers[id]:getAnswer(id)]).filter(([,answer])=>answer?.checked));
     }
-    const inReviewBatch=q=>!!reviewBatch?.ids?.some(id=>currentId(id)===q.id);
+     const inReviewBatch=q=>!!reviewBatch?.ids?.some(id=>currentId(id)===q.id);
+     function rememberReviewBatch(){
+       if(bonusMode){
+         history.replaceState({...history.state,bonusBatch:reviewBatch},'');
+       }else HazzardReview.rememberToday(reviewBatch);
+     }
     function persistTodaySession(){
       if(!todayMode)return;
       try{history.replaceState({...history.state,todaySession:{day:reviewBatch?.day||HazzardReview.day(),newIds:todayNewIds,answers:Object.fromEntries(todayNewAnswers),misses:Object.fromEntries(todayMisses)}},'');}catch{}
     }
-    let bankFiltersOpen=params.has('openFilters'),arrivalShown=false;
+     let bankFiltersOpen=params.has('openFilters'),arrivalShown=false,sourceFocusRestored=false;
+     listen(host,'click',event=>{
+       const link=event.target.closest('.answer-sources a[href]');
+       if(!link||link.origin!==location.origin||event.ctrlKey||event.metaKey||event.altKey||event.shiftKey)return;
+       const question=link.closest('[data-bank-id]');
+       if(question)history.replaceState({...history.state,answerSource:{id:question.dataset.bankId,href:link.href}},'');
+     },{capture:true});
     const freshCollection=bankMode&&(params.has('openFilters')||params.has('startPractice'))&&!params.has('practiceResume')&&!location.hash&&!history.state?.mcqView&&!history.state?.hazzardTabReturn;
     const arrivalId=bankMode&&params.get('answerHighlight');
     const directoryPick=!mockMode&&!reviewMode&&params.get('from')==='questions'&&params.has('q');
@@ -1515,7 +1538,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     const retrySession=sessionIds!==null&&params.get('retry')==='1';
     let quick=params.get('focus')==='weak'?'weak':['unanswered','missed','unsure'].includes(params.get('quick'))?params.get('quick'):'all',quickIds=null;
     const scoped=()=>!!sitting||sessionIds!==null||params.has('statsFilter')||savedOnly;
-    const specialScope=()=>scoped()||quick!=='all'||conceptsMode||!!conceptCardId;
+     const specialScope=()=>directoryRun||scoped()||quick!=='all'||conceptsMode||!!conceptCardId;
     function rebuildQuick(){
       if(quick==='all'){quickIds=null;return;}
       const review=HazzardReview.read().items;
@@ -1560,7 +1583,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       return position+1<list.length?position+1:-1;
     }
     let answeredIds=new Set();
-    const ordinaryShuffled=()=>bankMode&&!specialScope()&&sort==='shuffled'&&!missedOnly&&!savedOnly&&!savedView&&!flagsView&&!reviewMode&&!redoMode;
+     const ordinaryShuffled=()=>bankMode&&!specialScope()&&sort==='shuffled'&&!missedOnly&&!savedOnly&&!savedView&&!flagsView&&!reviewMode&&!redoMode;
     function rebuildAnswered(){if(ordinaryShuffled())answeredIds=new Set(items.filter(q=>stateFor(q).checked).map(q=>currentId(q.id)));}
     function answeredHidden(){return ordinaryShuffled()?visible(false,true).filter(q=>answeredIds.has(currentId(q.id))).length:0;}
     let evidence={questions:{},study:{}},chapterTitles={},bookChapters=[],viewTimer,restoringView=false,restoredViewUnchanged=false;
@@ -2097,11 +2120,11 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       return rows.sort((a,b)=>stamp(b)-stamp(a));
     }
      function revisionList(rows){
-       const tabs=[['saved','Saved questions'],['missed','Missed'],['unsure','Unsure'],['changed','Changed questions ('+changedIds.length+')']].map(([id,label])=>
+       const tabs=[['saved','Saved questions'],['missed','Missed'],['unsure','Unsure'],['changed','Changed questions']].map(([id,label])=>
          '<a href="?chapter=bank&amp;lists=1#'+id+'"'+(listTab===id?' aria-current="page"':'')+'>'+label+'</a>').join('');
       const nav='<header class="collection-head"><h1 class="practice-sr-title">My lists</h1><nav aria-label="My lists">'+tabs+'</nav></header>';
        if(listTab==='saved')return nav+savedList(rows);
-       if(listTab==='changed')return nav+(rows.length?'<p>'+rows.length+' to redo</p><a class="primary mcq-list-practice" href="?chapter=bank&amp;redo=1&amp;run=1">Practise changed questions</a><div data-collection-list="changed"></div>':'<p>No changed questions to redo.</p>')+
+       if(listTab==='changed')return nav+(rows.length?'<a class="primary mcq-list-practice" href="?chapter=bank&amp;redo=1&amp;run=1">Practise '+rows.length+' changed questions</a><div data-collection-list="changed"></div>':'<p>No changed questions to redo.</p>')+
          (optionalChangedIds.length?'<p><a href="?chapter=bank&amp;redo=optional">Optional wording updates ('+optionalChangedIds.length+')</a></p>':'');
       if(!rows.length)return nav+'<div class="practice-empty"><h2>'+(listTab==='missed'?'No missed questions yet':'No questions marked unsure yet')+'</h2><div class="practice-result-actions"><a href="?chapter=bank&amp;review=1&amp;today=1">Start today’s questions</a></div></div>';
        return nav+'<a class="mcq-list-practice" href="'+escape(sessionURL(rows.map(q=>q.id))+'&retry=1')+'">Practise '+rows.length+' questions</a>'+
@@ -2131,7 +2154,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
        if(!list)return;
        const type=list.dataset.collectionList,saved=readSaved().questions;
        const changed=type==='changed';
-       HazzardPracticeDirectory.renderGroups(list,rows,{state:collectionGroups,
+       HazzardPracticeDirectory.renderGroups(list,rows,{state:collectionGroups,practiceCount:!changed,
          prepare:HazzardPracticeDirectory.fullStems,renderRow:q=>{
            let remove;
            if(type==='saved'){
@@ -2174,7 +2197,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       return index<0?list.length:index;
     }
     function rememberReviewPosition(index){
-      reviewBatch.position=Math.max(0,index);HazzardReview.rememberToday(reviewBatch);
+       reviewBatch.position=Math.max(0,index);rememberReviewBatch();
     }
     listen(document,'keydown',e=>{
       if(e.key==='Escape'&&paperConfirm&&!host.hidden&&host.getClientRects().length&&!document.querySelector('dialog[open]')){
@@ -2276,37 +2299,38 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     }
     function collectionName(){
       if(conceptsMode||conceptCardId)return 'Weak spots';
-       if(todayMode)return reviewBatch?.extra?'Bonus practice':'Today';
+       if(todayMode)return bonusMode?'Bonus practice':'Today';
       if(listTab||savedView)return 'My lists';
       if(flagsView)return 'Questions I reported';
       if(missedOnly)return 'Missed questions';
       if(savedOnly)return 'Saved questions';
       if(retrySession&&params.get('from')==='tutor')return 'Tutor test';
       if(retrySession&&params.get('from')==='past-exam')return 'Past exam practice';
-       if(retrySession)return params.has('weakTopic')?'Weak spots practice':params.has('chapterMisses')?'Practice missed':'Today\u2019s mistakes';
+       if(retrySession)return params.has('weakTopic')||params.has('weakConcept')?'Weak spots practice':params.has('chapterMisses')?'Practice missed':'Today\u2019s mistakes';
       if(params.has('weakDrill'))return 'Weak-topic drill';
       if(redoMode)return 'Changed questions';
       return reviewMode?'Review':'Questions';
     }
     const storageAlertHTML=()=>storageError?'<p role="alert">'+escape(storageError)+'</p>'+((pending.size||paperPending)?'<button type="button" data-mcq="save">Save again</button>':''):'';
     const statusBanners=(reviewLink=true)=>(flagToast?'<div class="mcq-flag-toast" role="status"><span>'+escape(flagToast.message)+'</span>'+(flagToast.id?'<button data-undo-flag="'+flagToast.id+'">Undo</button>':'')+'</div>':'')+(notice?'<p class="meta" role="status">'+escape(notice)+(reviewLink?' <a href="?chapter=bank#flags">Questions I reported</a>':'')+'</p>':'');
-    function header(list){
-      if(listTab||flagsView||conceptsMode||conceptCardId)return storageAlertHTML()+statusBanners(false);
+     function header(list){
+       if(listTab||flagsView||conceptsMode||conceptCardId)return storageAlertHTML()+statusBanners(false);
+       if(directoryRun)return storageAlertHTML()+'<div class="mcq-session-controls"><strong>'+escape({past:'Past exams',practice:'Book questions',all:'All questions'}[params.get('kind')]||'Selected questions')+' · '+list.length+' questions</strong><a href="?chapter=bank&amp;browse=1">Browse questions</a></div>';
       if(redoMode)return storageAlertHTML()+statusBanners();
       if(mockMode&&paper){
         if(paper.finished){
           if(!reviewingPaper)return storageAlertHTML()+statusBanners();
           const answered=list.filter(q=>stateFor(q).checked).length,missing=paper.ids.length-list.length;
           return storageAlertHTML()+'<h1 class="practice-sr-title">Practice exam answers</h1><div class="paper-progress"><strong>'+(paper.retry?'Retry · ':'')+'Question '+(position+1)+' of '+list.length+'</strong><span>'+answered+' answered</span></div>'+
-            (missing?'<p class="meta">'+missing+' saved questions are unavailable.</p>':'')+
-            '<div class="mock-paper-tools" style="display:flex;flex-wrap:wrap;gap:8px;margin-block:4px"><button class="quiet" data-mcq="paper-score">Back to score</button><button class="quiet" data-mcq="builder">Paper settings</button></div>'+statusBanners();
+          (missing?'<p class="meta">'+missing+' saved questions are unavailable.</p>':'')+
+          '<div class="mock-paper-tools" style="display:flex;flex-wrap:wrap;gap:8px;margin-block:4px"><button class="quiet" data-mcq="paper-score">Back to result</button><button class="quiet" data-mcq="builder">Create another test</button></div>'+statusBanners();
         }
         const answered=list.filter(q=>stateFor(q).checked).length,missing=paper.ids.length-list.length;
         const timed=timedRun();if(!timed&&paperConfirm==='leave')paperConfirm=null;
         return storageAlertHTML()+'<h1 class="practice-sr-title">Practice exam</h1><div class="paper-progress"><strong>'+(paper.retry?'Retry · ':'')+'Question '+(position+1)+' of '+list.length+'</strong><span>'+answered+' answered</span>'+(timed?'<span class="mock-clock" data-mock-clock role="timer" aria-label="Time remaining">'+HazzardPlan.clock(timeLeft())+' left</span>':'')+'</div>'+
            (missing?'<p class="meta">'+missing+' saved questions are unavailable.</p>':'')+(timed?'<div class="mock-paper-tools"><button class="quiet" data-mcq="leave-ask" data-sim="exit" aria-expanded="'+(paperConfirm==='leave')+'">Pause and leave</button></div>':'')+
            '<button class="quiet" data-mcq="end-paper" aria-expanded="'+(paperConfirm==='end')+'">Submit test</button>'+
-           (paperConfirm?'<section class="sim-confirm" aria-label="'+(paperConfirm==='leave'?'Pause test':'Submit test')+'">'+(paperConfirm==='leave'?'<h2>Pause this test?</h2><p>Your answers and remaining time will be saved.</p><button data-mcq="leave-paper">Pause and leave</button> ':'<p>Submit the test now? '+(list.length-answered)+' unanswered.</p><button class="primary" data-mcq="finish-paper">Submit test</button> ')+'<button data-mcq="keep-paper">Continue test</button></section>':'')+statusBanners();
+            (paperConfirm?'<dialog class="sim-confirm sim-submit-sheet" aria-labelledby="test-confirm-title">'+(paperConfirm==='leave'?'<h2 id="test-confirm-title">Pause this test?</h2><p>Your answers and remaining time will be saved.</p><div class="sim-leave-actions"><button class="primary" data-mcq="leave-paper">Pause and leave</button>':'<h2 id="test-confirm-title">Submit test?</h2><p>'+ (list.length-answered)+' unanswered.</p><div class="sim-leave-actions"><button class="primary" data-mcq="finish-paper">Submit test</button>')+'<button data-mcq="keep-paper" autofocus>Continue test</button></div></dialog>':'')+statusBanners();
       }
       if(reviewMode){
         const done=list.filter(q=>stateFor(q).checked).length;
@@ -2330,7 +2354,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       const title=bankMode?collectionName():mockMode?'Practice exam'+(paper.retry?' · Retry missed':''):'Exam questions';
       let html=storageAlertHTML()+(collectionControls||'<div class="mcq-heading"><div><p class="eyebrow">'+(bankMode?(drill?'PRACTICE':'ALL BANK TOPICS'):mockMode?'PRACTICE':chapter==='law'?'ISRAELI LAW · STUDY':chapter==='articles'?'REQUIRED ARTICLES · STUDY':'CHAPTER '+chapter+' · STUDY')+'</p><h1>'+title+'</h1></div></div>');
       if(drill){
-        const topicsLine=params.get('weakTopics');
+          const topicsLine=params.get('weakTopics')||params.get('weakConcept');
         const toggleBtn=savedOnly&&list.length?' <button type="button" class="quiet" data-mcq="toggle-saved-answers" aria-pressed="'+maskSavedAnswers+'">'+(maskSavedAnswers?'Show my answers':'Hide my answers')+'</button>':'';
          if(topicsLine||toggleBtn)
            html+='<p class="meta mcq-drill-progress">'+(topicsLine?'<span>'+escape(topicsLine)+'</span>':'')+toggleBtn+'</p>';
@@ -2350,7 +2374,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
          html+='<div id="mcq-filter-panel"'+(bankFiltersOpen&&!drill?'':' hidden')+'>';
          if(!collection)html+='<div class="mcq-quick-filters mcq-bank-chips" role="group" aria-label="Question status">'+[['unanswered','Unanswered'],['missed','Missed'],['unsure','Unsure']].map(([id,label])=>chip(id,label,activeStatus===id)).join('')+(quick==='weak'?chip('weak','Weak',true):'')+'</div>';
         html+='<div class="mcq-bank-filters">'+selection('source',filter,[['all','All sources'],...sourceChoices()],'Source')+multiSelection('topic',topic,[['all','All topics'],...topicChoices()],'Topic')+multiSelection('year',year,[['all','All years'],...[...new Set(items.filter(q=>q.kind==='past').map(q=>q.t.slice(0,4)))].sort().reverse().map(y=>[y,y])],'Year')+(sourceHasPapers()?selection('track',track,trackChoices,'Track'):'')+(sitting?'':'<div class="mcq-sort">'+selection('sort',sort,[['source','Source'],['topic','Topic'],['shuffled','Shuffled']],'Sort by')+(sort==='shuffled'?'<button type="button" data-mcq="reshuffle">'+HazzardIcon('redo')+'Reshuffle</button>':'')+'</div>')+'<div class="mcq-filter-shortcuts">'+('<details class="mcq-jump"><summary aria-label="Jump to exam question">'+HazzardIcon('jump')+'Jump to question</summary><form data-jump-form><label>Sitting<select name="sitting">'+sittings.map(s=>'<option value="'+escape(s)+'">'+escape(s.endsWith('-Basic')?HazzardEvidence.sittingLabel(s):s.replace('-Subspec','').replace('-', ' '))+'</option>').join('')+'</select></label><label>Q<input name="number" type="number" min="1" max="150" inputmode="numeric" aria-label="Question number"></label><button type="submit">Go</button><span role="status" data-jump-status></span></form></details>')+'<button class="mcq-missed-toggle" type="button" role="switch" data-mcq="skip-answered" aria-checked="'+skipAnswered+'"><span class="mcq-switch-track" aria-hidden="true"></span>Skip answered</button></div></div>';
-        html+='<p class="meta">'+(savedOnly?'Saved questions only · ':'')+list.length+(list.length===1?' question':' questions')+(answeredHidden()?' · '+answeredHidden()+' answered hidden':'')+'</p></div>';
+         html+='<p class="meta">'+(savedOnly?'Saved questions only · ':'')+list.length+(list.length===1?' question':' questions')+(answeredHidden()?' · Shuffled order omits '+answeredHidden()+' answered':'')+'</p></div>';
       }else if(!mockMode&&!bankMode)html+='<nav class="mcq-filters" aria-label="Question type">'+[['all','All'],['past','Past exams'],['practice',chapter==='law'?'Book questions':PRACTICE_LABEL]].map(([id,label])=>'<button data-filter="'+id+'" aria-pressed="'+(filter===id)+'">'+label+'</button>').join('')+'</nav>'+selection('track',track,trackChoices,'Track');
       if(!bankMode&&!mockMode)html+='<div class="mcq-quick-filters" role="group" aria-label="Question progress">'+[['all','All'],['unanswered','Unanswered'],['missed','Missed']].map(([id,label])=>'<button data-quick="'+id+'" aria-pressed="'+(quick===id)+'">'+label+'</button>').join('')+'</div>';
       if(!bankMode&&!flagsView&&!savedView)html+='<p class="meta mcq-count">'+(list.length?(position+1)+' of '+list.length:'0 questions')+'</p>';
@@ -2381,7 +2405,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
         return '<li><span>'+escape(g.title)+' · '+g.right+'/'+g.total+'</span> '+(url?'<a href="'+url+'">Quick revision</a>':'')+'</li>';
       }).join('');
       const elapsed=paper.startedAt&&paper.finishedAt?'<p>Time taken · '+HazzardPlan.clock(Math.max(0,Math.round((paper.finishedAt-paper.startedAt)/1000)))+'</p>':'';
-      return '<section class="mcq-score practice-result"><h1 class="practice-sr-title">Practice exam score</h1><h2>Your score</h2><p class="mcq-score-value">'+correct+' / '+total+'</p><p>'+pct+'% correct · '+(answered-correct)+' incorrect · '+(total-answered)+' unanswered</p>'+elapsed+(unscored?'<p class="meta">'+unscored+' annulled official '+(unscored===1?'question was':'questions were')+' not scored and remain'+(unscored===1?'s':'')+' available in Review answers.</p>':'')+'<div class="practice-result-actions"><button class="primary" data-mcq="review">Review answers</button><button data-mcq="retry-missed" '+(missedCount===0?'disabled':'')+'>'+(answered===total?'Retry missed':'Retry missed or unanswered')+' ('+missedCount+')</button><button data-mcq="builder">Build another paper</button></div></section><section class="result-details"><h2>By chapter</h2><ul>'+chapters+'</ul><h2>Questions</h2><ol>'+questions+'</ol></section>';
+       return '<section class="mcq-score practice-result"><h1 class="practice-sr-title">Test result</h1><h2>Your score</h2><p class="mcq-score-value">'+correct+' / '+total+'</p><p>'+pct+'% correct · '+(answered-correct)+' incorrect · '+(total-answered)+' unanswered</p>'+elapsed+(unscored?'<p class="meta">'+unscored+' annulled official '+(unscored===1?'question was':'questions were')+' not scored and remain'+(unscored===1?'s':'')+' available in Review answers.</p>':'')+'<div class="practice-result-actions"><button class="primary" data-mcq="review">Review answers</button><button data-mcq="retry-missed" '+(missedCount===0?'disabled':'')+'>'+(answered===total?'Retry missed':'Retry missed or unanswered')+' ('+missedCount+')</button><button data-mcq="builder">Create another test</button></div></section><section class="result-details"><h2>By chapter</h2><ul>'+chapters+'</ul><h2>Questions</h2><ol>'+questions+'</ol></section>';
     }
 
     let bodyTurn=0,bankStemsLoaded=false,paperConfirm=null;
@@ -2468,7 +2492,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     }
     let mockStatus=['review','missed','unanswered'].includes(params.get('pool'))?params.get('pool'):'all';
     let builderStep=params.has('pool')?2:1, testTrack='Subspec',testOrder='shuffled',skipTestAnswered=false;
-     const poolNames={all:'All questions',review:'Saved questions',missed:'Missed',unanswered:'Unanswered',area:'One chapter or topic'};
+      const poolNames={all:'All questions',review:'Saved questions',missed:'Missed',unanswered:'Unanswered',area:'Choose chapters or topics'};
     const isScoredMockQuestion=q=>testEligible(q,paper?.track)&&!isAnnulledOfficial(q);
     function builderStatus(forPaper,status=mockStatus){
       if(forPaper)return ()=>true;
@@ -2560,9 +2584,14 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       if(mockMode&&building){syncCompanionMetadata(null);if(controller.active)onHeader?.('Create a test',false);renderBuilder();return;}
       const list=listTab||conceptsMode||conceptCardId?[]:visible();position=Math.min(position,reviewMode?list.length:Math.max(0,list.length-1));const q=list[position];
       const searchable=listTab||conceptsMode||conceptCardId?false:savedView?Object.values(readSaved().questions).some(record=>record.saved):flagsView?flagCount()>0:!!list.length;
-      if(controller.active)onHeader?.(bankMode?collectionName():mockMode?(paper?.finished?(reviewingPaper?'Practice exam answers':'Practice exam result'):timedRun()?'Timed test':'Tutor test'):null,loaded&&!reviewMode&&!redoMode&&!conceptsMode&&!conceptCardId&&!paper?.finished&&!timedRun()&&searchable);
+       if(controller.active)onHeader?.(bankMode?collectionName():mockMode?(paper?.finished?(reviewingPaper?'Test answers':'Test result'):timedRun()?'Timed test':'Tutor test'):null,loaded&&!reviewMode&&!redoMode&&!conceptsMode&&!conceptCardId&&!paper?.finished&&!timedRun()&&searchable);
       if(bodyOnly!==true){
-      host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page">'+header(list)+'<div class="mcq-question"></div></div>';
+       host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page">'+header(list)+'<div class="mcq-question"></div></div>';
+       const confirm=host.querySelector('dialog.sim-submit-sheet');
+       if(confirm){
+         confirm.addEventListener('cancel',event=>{event.preventDefault();confirm.querySelector('[data-mcq="keep-paper"]').click();});
+         confirm.showModal();
+       }
       filtersObserver.disconnect();const sticky=host.querySelector('nav.mcq-filters');if(sticky)filtersObserver.observe(sticky);
       }
       const content=host.querySelector('.mcq-question');
@@ -2667,7 +2696,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       const acceptedLabels=accepted.map(i=>letters[order.indexOf(i)]||String(order.indexOf(i)+1)).join(', ');
       const chosen=letters[order.indexOf(state.selected)];
       const resultMessage=(mockUnscored?'Not scored':!state.checked?'Unanswered':'You chose '+(chosen||'—'))+' · '+(accepted.length===1?'Correct answer: ':'Accepted answers: ')+acceptedLabels;
-      const fixedSession=mockMode||redoMode||sessionIds!==null||!!sitting||savedOnly||params.has('weakDrill');
+       const fixedSession=mockMode||redoMode||directoryRun||sessionIds!==null||!!sitting||savedOnly||params.has('weakDrill');
        const numerator=(position+1).toLocaleString('en-GB'),denominator=list.length.toLocaleString('en-GB');
        const navigatorLabel=fixedSession?numerator+' / '+denominator:'Question list';
        const navigatorName=fixedSession?'Question navigator, '+numerator+' of '+denominator:'Question list';
@@ -2691,8 +2720,16 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       for(const image of content.querySelectorAll('img'))image.onerror=()=>{image.parentElement.replaceWith(Object.assign(document.createElement('p'),{textContent:'Question image unavailable. Reconnect to finish downloading the reader.'}));for(const b of content.querySelectorAll('[data-option]'))b.disabled=true;};
       sourceLine(content,targets);
       if(shown||savedArrival||tableArrival){const section=content.querySelector('.mcq-explanation');answerOverview(section,q,order,accepted);summaryPassage(section,targets?.studyHref);}
-      if((state.checked||savedArrival)&&!mockMode)window.HazzardAnswerHighlights?.attach(content.querySelector('.mcq-explanation'),q,order);
-      window.HazzardTables?.question(content,q);
+       if((state.checked||savedArrival)&&!mockMode)window.HazzardAnswerHighlights?.attach(content.querySelector('.mcq-explanation'),q,order);
+       window.HazzardTables?.question(content,q);
+       const source=history.state?.answerSource;
+       if(source?.id===q.id){
+         const link=[...content.querySelectorAll('.answer-sources a[href]')].find(a=>a.href===source.href);
+         if(link){
+           link.closest('.answer-sources').open=true;
+           if(!sourceFocusRestored){sourceFocusRestored=true;requestAnimationFrame(()=>link.isConnected&&link.focus({preventScroll:true}));}
+         }
+       }
       const query=params.get('findText');
       if(!arrivalShown&&query&&currentId(params.get('q')||'')===q.id)arrivalShown=HazzardQuestionSearch.land(content,query);
       if(!arrivalShown&&atErrorNote(q)){
@@ -2703,7 +2740,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
         const mark=content.querySelector('[data-answer-highlight="'+CSS.escape(arrivalId)+'"]');
         if(mark){arrivalShown=true;requestAnimationFrame(()=>{
           if(!mark.isConnected)return;revealAnswerMark(mark);mark.scrollIntoView({block:'center'});mark.classList.add('notebook-arrival-fallback');
-          setTimeout(()=>mark.classList.remove('notebook-arrival-fallback'),1400);
+           host.addEventListener('pointerdown',()=>mark.classList.remove('notebook-arrival-fallback'),{once:true,signal:lifetime.signal});
         });}
       }
       if(shown){
@@ -2780,7 +2817,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       const chips=(label,attr,rows,active)=>'<div class="test-chips" role="group" aria-label="'+label+'">'+rows.map(([key,name])=>'<button type="button" '+attr+'="'+key+'" aria-pressed="'+(key===active)+'">'+name+'</button>').join('')+'</div>';
       const group=chapter?'chapters':'topics';
        const areas='<details data-test-areas'+(openGroup||!selected.length?' open':'')+'><summary>'+(!selected.length?'Choose '+group:selected.length+' '+group+' selected')+'</summary><div class="test-areas">'+choices.map(([id,name])=>'<label><input type="checkbox" data-select="mock-area" value="'+escape(id)+'" '+(selected.includes(id)?'checked':'')+'><span dir="auto">'+escape(name)+'</span></label>').join('')+'</div></details>';
-       const resume=paper?'<section class="previous-test"><h2>'+(paper.finished?'Previous test result':'Resume previous test')+'</h2><p>'+paper.ids.length+' questions · '+(HazzardPlan.timer?.(HazzardPlan.paperId(paper.ids))?'Timed':'Tutor')+' · '+Object.values(paper.answers).filter(a=>a.selected!=null).length+' answered</p><button type="button" class="test-outline" data-mcq="resume">'+(paper.finished?'View result':'Resume test')+'</button></section>':'';
+        const resume=paper?(paper.finished||hasTestAnswers(paper)?'<section class="previous-test"><h2>'+(paper.finished?'Previous test result':'Resume previous test')+'</h2><p>'+paper.ids.length+' questions · '+(HazzardPlan.timer?.(HazzardPlan.paperId(paper.ids))?'Timed':'Tutor')+' · '+testAnswerCount(paper)+' answered</p><button type="button" class="test-outline" data-mcq="resume">'+(paper.finished?'View result':'Resume test')+'</button></section>':'<p class="test-selection">Unstarted test <button type="button" class="quiet test-discard" data-mcq="discard-unstarted">Discard</button></p>'):'';
       if(builderStep===1){
         const eligible=builderPool(false,true,'all');
         const rows=Object.entries(poolNames).map(([key,label])=>{
@@ -2883,7 +2920,11 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
          }
         if(reviewMode){
           const previousDay=history.state?.hazzardDueQueue?.day;
-          reviewBatch=HazzardReview.todayBatch(items,officialReview);
+           reviewBatch=HazzardReview.todayBatch(items,officialReview);
+           if(bonusMode){
+             const saved=history.state?.bonusBatch;
+             reviewBatch=saved?.day===HazzardReview.day()?saved:{...(reviewBatch.extra?reviewBatch:HazzardReview.nextBatch(items,officialReview)),extra:true};
+           }else if(todayMode&&reviewBatch.extra)reviewBatch={...reviewBatch,ids:[],position:0,extra:false};
           if(!todayMode)HazzardReview.rememberToday(reviewBatch);
           if(reviewBatch.day!==previousDay)crossed.clear();
           if(todayMode){
@@ -2934,21 +2975,33 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
               persistTodaySession();
             }
           }
-          if(todayMode)HazzardReview.rememberToday(reviewBatch);
+           if(todayMode)rememberReviewBatch();
           position=reviewDisplayPosition();
         }
-        if(browsing||directoryPick){
+         if(browsing||directoryPick||directoryRun){
           const badFlags=badItems();
           const candidates=HazzardPracticeDirectory.ordered(items.filter(q=>!q.retired&&!excluded(q.id)&&!standoutHidden(q.id)&&!badFlags[q.id]?.bad&&!flagged(q,'chapter:'+chapter)));
           HazzardPracticeDirectory.addStems(candidates,chapterData?.directoryStems);
           if(lifetime.signal.aborted)return;
           if(browsing){
             loaded=true;host.classList.add('is-directory');onHeader?.(bankMode?'Questions':null,false);
-               directoryRemember=HazzardPracticeDirectory.mount(host,candidates,{chapter,answers,saved:readSaved(),topics,signal:lifetime.signal,resumeId:resumePlace?.id});
+               let resumeTest=false;
+               try{const attempt=readPaper()?.paper;resumeTest=!!attempt&&!attempt.finished&&hasTestAnswers(attempt);}catch{}
+               directoryRemember=HazzardPracticeDirectory.mount(host,candidates,{chapter,answers,saved:readSaved(),topics,signal:lifetime.signal,resumeId:candidates.some(q=>q.id===resumePlace?.id)?resumePlace.id:null,resumeTest});
             search.restore();return;
           }
           if(params.get('term'))await HazzardPracticeDirectory.prepareSearch(candidates,params.get('term'));
-          directoryRows=HazzardPracticeDirectory.matches(candidates,params.get('kind')||'past',params.get('term')||'');
+           if(directoryRun){
+             const prior=history.state?.directorySession;
+             if(prior){
+               const byId=new Map(candidates.map(q=>[q.id,q]));
+               directoryRows=prior.map(id=>byId.get(id)).filter(Boolean);
+             }else{
+               const selection=Object.fromEntries(params);
+               directoryRows=HazzardPracticeDirectory.selected(candidates,selection,answers,readSaved(),HazzardReview.read().items);
+               history.replaceState({...history.state,directorySession:directoryRows.map(q=>q.id)},'');
+             }
+           }else directoryRows=HazzardPracticeDirectory.matches(candidates,params.get('kind')||'past',params.get('term')||'');
         }
         lawIds=new Set(collections.israeliLawEthics.ids);articleIds=new Set(collections.suppliedArticles?.ids||[]);
         const n=params.get('n');
@@ -3173,12 +3226,12 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
         host.querySelector('[data-mcq="toggle-saved-answers"]')?.focus({preventScroll:true});
         return;
       }
-      if(action==='review-more'&&reviewMode){
-        flushErrorRule();pinnedQuestionId=null;crossed.clear();
-        if(todayMode){todayNewIds=[];todayNewAnswers.clear();todayMisses.clear();try{history.replaceState({...history.state,reviewView:null,todaySession:{day:HazzardReview.day(),newIds:[],answers:{}}},'');}catch{}}
-        reviewBatch=HazzardReview.nextBatch(items,officialReview);
-        if(todayMode)reviewBatch.extra=true;
-        HazzardReview.rememberToday(reviewBatch);
+       if(action==='review-more'&&reviewMode){
+         flushErrorRule();pinnedQuestionId=null;crossed.clear();
+         if(todayMode&&!bonusMode){HazzardRouter.go('?chapter=bank&review=1&today=1&bonus=1');return;}
+         reviewBatch=HazzardReview.nextBatch(items,officialReview);
+         if(bonusMode)reviewBatch.extra=true;
+         rememberReviewBatch();
         position=reviewDisplayPosition();
         render();host.scrollTop=0;
         return;
@@ -3231,7 +3284,13 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       }
       if(button.dataset.source){const id=button.dataset.source;settings.sources=settings.sources.includes(id)?settings.sources.filter(s=>s!==id):[...settings.sources,id];save();render();return;}
       if(action==='start'){const count=host.querySelector('#testQuestionCount');if(count&&!count.reportValidity())return;if(count)settings.length=count.valueAsNumber;newPaper();render();host.scrollTop=0;return;}
-      if(action==='builder'){flushErrorRule();building=true;reviewingPaper=false;paperConfirm=null;paperConfirmTrigger=null;const url=new URL(location.href);url.searchParams.delete('run');url.searchParams.delete('n');history.replaceState({...history.state,mcqReviewingPaper:false},'',url);render();host.scrollTop=0;return;}
+       if(action==='builder'){flushErrorRule();building=true;reviewingPaper=false;paperConfirm=null;paperConfirmTrigger=null;const url=new URL(location.href);url.searchParams.delete('run');url.searchParams.delete('n');history.replaceState({...history.state,mcqReviewingPaper:false},'',url);render();host.scrollTop=0;return;}
+       if(action==='discard-unstarted'){
+         const latest=readPaper()?.paper;
+         if(latest&&!latest.finished&&!hasTestAnswers(latest)&&latest.at===paper?.at){paper=null;paperPending=true;save();}
+         else sync();
+         render();return;
+       }
       if(action==='resume'){
         if(expiredTimedPaper())finishTimed(false);
         building=false;reviewingPaper=false;paperConfirm=null;paperConfirmTrigger=null;position=paper.position;
@@ -3272,7 +3331,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
         try{if(pending.get(q.id)?.at!==lastAnswer.at&&readStore().answers[q.id]?.at!==lastAnswer.at){lastAnswer=null;sync();return;}}catch{storageError='The answer could not be read safely.';render();return;}
         const undo=lastAnswer,at=Math.max(Date.now(),state.at+1);
         const restored={...(undo.previousAnswer||empty()),at};
-        try{HazzardReview.set(q.id,undo.previousReview);if(reviewMode){if(inReviewBatch(q)){reviewBatch.answers[q.id]={...(undo.previousBatchAnswer||empty()),at};HazzardReview.rememberToday(reviewBatch);}else if(todayMode){todayNewAnswers.set(q.id,restored);}}}catch{storageError='Review Undo could not be saved.';render();return;}
+         try{HazzardReview.set(q.id,undo.previousReview);if(reviewMode){if(inReviewBatch(q)){reviewBatch.answers[q.id]={...(undo.previousBatchAnswer||empty()),at};rememberReviewBatch();}else if(todayMode){todayNewAnswers.set(q.id,restored);}}}catch{storageError='Review Undo could not be saved.';render();return;}
         if(todayMode){todayMisses.delete(q.id);persistTodaySession();}
         pendingLogs.delete(q.id);if(undo.log)pendingUndos.set(q.id,undo.log);answers.set(q.id,restored);pending.set(q.id,restored);
         if(missedOnly||retrySession){if(undo.previousRetry)retryAnswers.set(q.id,undo.previousRetry);else retryAnswers.delete(q.id);}
@@ -3285,8 +3344,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       }
       if(action==='end-paper'){
         const next=paperConfirm==='end'?null:'end';
-        paperConfirm=next;paperConfirmTrigger=next?'end-paper':null;render();host.scrollTop=0;
-        host.querySelector(next?'.sim-confirm button':'[data-mcq="end-paper"]')?.focus({preventScroll:true});
+         paperConfirm=next;paperConfirmTrigger=next?'end-paper':null;render();
         return;
       }
       if(action==='keep-paper'){
@@ -3303,8 +3361,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       }
       if(action==='leave-ask'){
         const next=paperConfirm==='leave'?null:'leave';
-        paperConfirm=next;paperConfirmTrigger=next?'leave-ask':null;render();host.scrollTop=0;
-        host.querySelector(next?'.sim-confirm button':'[data-mcq="leave-ask"]')?.focus({preventScroll:true});
+         paperConfirm=next;paperConfirmTrigger=next?'leave-ask':null;render();
         return;
       }
       if(action==='leave-paper'){
@@ -3322,8 +3379,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
         if(action==='next'&&position===list.length-1&&mockMode){
           if(paper.finished&&reviewingPaper){reviewingPaper=false;try{history.replaceState({...history.state,mcqReviewingPaper:false},'');}catch{}render();host.scrollTop=0;return;}
           if(list.some(x=>!stateFor(x).checked)){
-            paperConfirm='end';paperConfirmTrigger='next';render();host.scrollTop=0;
-            host.querySelector('.sim-confirm button')?.focus({preventScroll:true});
+             paperConfirm='end';paperConfirmTrigger='next';render();
             return;
           }
           if(timedRun()||expiredTimedPaper()){finishTimed();return;}
@@ -3395,7 +3451,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
         const unsure=isCorrect&&(inBatch||HazzardReview.isDue(previousReview))?freshUnsure:!!previousReview?.unsure;
         const at=Math.max(Date.now(),(answers.get(q.id)?.at||0)+1,(previousAnswer?.at||0)+1,(localNew?.at||0)+1);
         const nextState={selected:chosenIndex,checked:true,at};
-        const eventId=(todayMode?'today:'+(inBatch?'review:':'new:'):'')+crypto.randomUUID();
+         const eventId=(todayMode?'today:'+(bonusMode?'bonus:':inBatch?'review:':'new:'):'')+crypto.randomUUID();
         const log=annulledMock?null:logAction(q,'answer',eventId,at);
         if(log)log.entry[1]=unsure?'u':isCorrect?'c':'w';
         const undo={id:q.id,previousReview,previousBatchAnswer:inBatch?reviewBatch?.answers[q.id]:todayMode?todayNewAnswers.get(q.id):reviewBatch?.answers[q.id],previousAnswer:previousAnswer?{...previousAnswer}:null,previousRetry:retryAnswers.get(q.id),paperId:mockMode?paperId(q):null,previousPaperAnswer:mockMode?paper.answers[paperId(q)]:null,position,finished:mockMode?paper.finished:false};
@@ -3430,7 +3486,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
         if(missedOnly||retrySession)retryAnswers.set(q.id,nextState);
         if(savedOnly&&maskSavedAnswers)savedRetryAnswers.set(q.id,nextState);
         if(reviewMode){
-          if(inBatch){reviewBatch.answers[q.id]=nextState;HazzardReview.rememberToday(reviewBatch);}
+           if(inBatch){reviewBatch.answers[q.id]=nextState;rememberReviewBatch();}
           else if(todayMode)todayNewAnswers.set(q.id,nextState);
           if(todayMode){
             if(isCorrect)todayMisses.delete(q.id);else todayMisses.set(q.id,at);
@@ -3568,7 +3624,7 @@ window.HazzardAnswerHighlights = (() => {
       const ix=match&&displayed.find(r=>r.option===match.option)?.ix;
       if(!ix){
         // Keep the original saved words visible when a release revises their sentence.
-        const host=(m.region==='option'&&current.root.querySelector('.mcq-option-explanation[data-option-index="'+m.optionIndex+'"] .mcq-option-reason'))||current.root.querySelector('.mcq-mixed')||current.root;
+         const host=current.root.querySelector('.mcq-mixed')||current.root;
          let archive=host.querySelector(':scope > [data-prior-excerpt]');
          if(!archive){
            archive=document.createElement('div');archive.dataset.priorExcerpt='';archive.dataset.readerMetadata='highlight';

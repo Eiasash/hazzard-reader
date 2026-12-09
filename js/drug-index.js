@@ -199,7 +199,10 @@ window.HazzardDrugs = (() => {
         paintList();
         group.append(list);
         if (canPreview) {
-          const moreLabel = () => { toggleBtn.textContent = expanded ? 'Fewer' : 'All ' + passages.length; toggleBtn.setAttribute('aria-label', expanded ? 'Show fewer book passages' : 'Show all ' + passages.length + ' book passages'); };
+          const moreLabel = () => {
+            const source=heading.toLowerCase();
+            toggleBtn.textContent=expanded?'Show fewer '+source:'Show all '+passages.length+' '+source;
+          };
           const toggleBtn = el('button', '', 'drug-more-passages');
           toggleBtn.type = 'button'; moreLabel();
           toggleBtn.setAttribute('aria-expanded', String(expanded));

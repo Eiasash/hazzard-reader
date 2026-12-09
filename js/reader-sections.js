@@ -662,7 +662,7 @@ window.HazzardSections = (() => {
         const description = available ? n + ' official exam question' + (n === 1 ? '' : 's') +
           (row.heading.tagName === 'H1' ? ' at the chapter heading' : ' in this section') : 'Official exam count unavailable';
         for (const badge of row.counts) {
-          badge.textContent = available && n ? n + (n === 1 ? ' question' : ' questions') : '';
+          badge.textContent = available && n ? 'Exam questions: '+n : '';
           badge.setAttribute('aria-label', description);
           badge.title = description;
         }

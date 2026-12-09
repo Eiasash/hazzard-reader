@@ -29,6 +29,10 @@
 #drugKind button {min-width:44px;min-inline-size:44px;min-height:44px;min-block-size:44px;box-sizing:border-box}
  .drug-directory-content {min-inline-size:0}
  #copy.drug-index .drug-letter-picker>summary {min-block-size:44px;align-content:center}
+ #copy.drug-index .drug-letter-picker {position:sticky;top:var(--reading-top-clearance,var(--active-header-height,48px));z-index:2;background:var(--page)}
+ #copy.drug-index .drug-letter-picker[hidden] {display:none}
+ body #reader #copy.drug-index .drug-body :is(.drug-brands,.drug-question-links) a[href] {display:block;min-block-size:44px!important;font:500 max(13px,var(--type-label))/1.4 var(--ui);align-content:center}
+ body #reader #copy.drug-index .drug-more-passages {display:block;width:100%;text-align:start;min-block-size:44px!important}
  #copy.drug-index #drugLetters {display:grid;grid-template-columns:repeat(auto-fit,minmax(44px,1fr));gap:4px;padding:4px 0}
  #copy.drug-index #drugLetters button {min-inline-size:44px;min-block-size:44px;padding:0;font:600 14px/1 var(--ui)}
  .drug-brand-match {color:var(--muted);font-size:var(--type-label)}
