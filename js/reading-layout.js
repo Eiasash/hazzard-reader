@@ -671,6 +671,13 @@ window.HazzardReading = (() => {
       const known=questionIds(copy.querySelector('.chapter-exam-membership')||document.createElement('div'));
       if(known.size)q.textContent+=' ('+known.size+')';
       else if(/^\d+$/.test(base))HazzardEvidence.forChapter(base).then(data=>{const size=new Set(HazzardEvidence.studyIds(data,base)).size;if(size&&q.isConnected)q.textContent+=' ('+size+')';}).catch(()=>{});
+      // The flashcard deck now holds the old recall prompts. Preserve their heading
+      // as a deep link to the actual chapter questions when the disclosure is empty.
+      if(box&&box.childElementCount===1&&box.firstElementChild.matches('summary')){
+        const heading=box.querySelector('summary [id]');
+        if(heading){q.id=heading.id;heading.removeAttribute('id');}
+        box.hidden=true;
+      }
       nav.append(q);
     }
     const actions=document.createElement('div');actions.className='reading-end-actions';

@@ -637,7 +637,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     let link=brief.querySelector('.answer-study-link');
     if(!link){
       link=document.createElement('a');link.className='answer-study-link';link.dataset.standaloneLink='1';
-      link.dir='auto';link.textContent=section.lang==='he'?'לקריאה בסיכום':'Read this in the summary';
+      link.dir=section.dir;link.lang=section.lang;link.textContent=section.lang==='he'?'לקריאה בסיכום':'Read this in the summary';
       if(brief.firstElementChild)brief.firstElementChild.after(link);else brief.append(link);
     }
     link.href=href;
@@ -3711,7 +3711,7 @@ window.HazzardAnswerHighlights = (() => {
         head.setAttribute('data-answer-heading','');
         if(!head.querySelector('[data-select-reader-text]')){
           const select=document.createElement('button');
-          select.type='button';select.dataset.selectReaderText='';select.dir='ltr';select.lang='en';select.textContent='Select text to copy';
+          select.type='button';select.dataset.selectReaderText='';select.dir=root.dir;select.lang=root.lang;select.textContent=root.lang==='he'?'בחירת טקסט להעתקה':'Select text to copy';
           head.append(select);
         }
       }
