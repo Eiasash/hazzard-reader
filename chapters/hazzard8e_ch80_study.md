@@ -191,15 +191,6 @@ Although healthy lung function declines with age, targeted measures slow acceler
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026:** Nintedanib slows lung-function decline in IPF; aging decreases lung elastin.
-- **2025:** IPF antifibrotics commonly cause gastrointestinal adverse effects, including diarrhea and nausea.
-- **2024:** Normal aging increases residual volume (RV) and lowers the FEV1/FVC ratio.
-- **2023:** Normal lung aging decreases FEV1.
-- **2022:** Normal lung aging increases functional residual capacity (FRC).
-- **2021:** Progressive dyspnea, bibasilar crackles, and hypoxemia indicate IPF; treat with nintedanib.
-
 | Number | What it means | Asked? |
 | --- | --- | --- |
 | > 60 years | Age when IPF becomes more common | 2026, 2025, 2021 |

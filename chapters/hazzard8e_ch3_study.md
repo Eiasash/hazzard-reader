@@ -205,10 +205,6 @@ Past-paper questions linked to this chapter appear in the Exam questions tab.
 
 ## Key numbers
 
-### What the exam asked
-
-- **2021:** Neutrophil chemotaxis falls with age, while basal IL-6, TNF-α, and CRP rise (inflammaging).
-
 | Number | What it means | Asked? |
 | --- | --- | --- |
 | 24% | High-dose vs standard-dose influenza vaccine relative efficacy | — |

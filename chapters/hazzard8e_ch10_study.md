@@ -251,15 +251,6 @@ An *adam karov* is a devoted relative or close friend with ongoing contact with 
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026:** Decision supporters gather info without signing; urgent surgery activates an enduring POA.
-- **2024:** Capacity needs Understanding, Appreciation, Reasoning, Expression; non-terminal surgery uses enduring POA over dying directives.
-- **2023:** Advanced dementia without directives or proxy requires Dying Patient status and an *adam karov* declaration.
-- **2022:** Acute non-terminal ICU sepsis needing tracheostomy uses enduring POA, not Dying Patient Act documents.
-- **2021:** Incapacity is decision-specific; delirium needing a new dialysis catheter activates a medical enduring POA.
-- **2020:** Delirium with sepsis activates medical POA; medical-only POA signs before clinician, social worker, or lawyer.
-
 | Number | What it means | Asked? |
 | :--- | :--- | :--- |
 | 3 business days | Routine Guardian General confirmation to activate enduring POA | 2026, 2024 |

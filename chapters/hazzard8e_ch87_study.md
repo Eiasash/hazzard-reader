@@ -531,15 +531,6 @@ no: Hard impaction: clear firm rectal impaction manually plus tap-water enemas (
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026:** Rectal outlet delay (straining and incomplete evacuation without urgency or soiling) reflects pelvic floor dyssynergia or may involve reduced sacral parasympathetic outflow.
-- **2025, 2024, 2023, 2022:** Ogilvie syndrome (post-hip or knee surgery dilatation without peritonism; **hypokalemia** predisposes) is treated stepwise: nothing by mouth, rectal flatus tube, potassium and magnesium repletion, **neostigmine** (not pyridostigmine/Mestinon), then endoscopic decompression.
-- **2025:** Taper antimuscarinic **quetiapine** rather than adding oral iron or potassium resins in bedbound fecal loading.
-- **2024:** Colonic aging includes fewer enteric **acetylcholine** and nitric-oxide neurons and increased left-colonic **collagen deposition**.
-- **2024, 2023, 2021:** **Senna** causes **melanosis coli**; **oral mineral oil** risks **lipoid pneumonia**; **lactulose** is a nonabsorbable disaccharide fermented into organic acids.
-- **2020:** Perform a **digital rectal examination** first for watery "diarrhea" in dementia to exclude overflow impaction.
-
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
 | Anticholinergic drug evidence | Sole Level 1 constipating medication class | [p. 1359](?chapter=87#p1359) · 2025 |
@@ -567,7 +558,6 @@ no: Hard impaction: clear firm rectal impaction manually plus tap-water enemas (
 | Osmotics (lactulose, sorbitol) | 15–30 mL 1–2×/d (24–48 h; lactulose +1.9 stools/wk); goal ≥3 stools/wk | [p. 1373](?chapter=87#p1373), [p. 1376](?chapter=87#p1376), [p. 1378](?chapter=87#p1378) |
 | PEG dosing & disimpaction | 0.5–2 sachets/d maintenance; 1 L (8 sachets)/d × 3 d = 89% disimpaction | [p. 1376](?chapter=87#p1376), [p. 1378](?chapter=87#p1378) |
 | Suppositories & enemas | Insert ~2.5 cm (5–45 min); tap water 500 mL; oil enema first in obstruction | [p. 1367](?chapter=87#p1367), [p. 1374](?chapter=87#p1374), [p. 1378](?chapter=87#p1378) |
-
 
 <p class="section-sources">Sources: <a href="?chapter=87#p1353">Hazzard pp. 1353–1380</a>; <a href="?chapter=84#p1310">Ch. 84, pp. 1310–1311</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a106c2e93b7ced5d12e16004,mcq-811bbe2e4f19b983c1f44c2d,mcq-c35e64bb9f1ba0dc91fc878d,mcq-98debcd301b2d91929e937da,mcq-6830feff40ac5bbc0903e834,mcq-4e388b7f6e0adb26bcb83894,mcq-da57058ee45d9336a52750e4,mcq-9ae66d685bd288df1e1dae42,mcq-0b3a1e91eb40ee076419243b,mcq-0b0784b75b4373eb612a632d,mcq-e4acb3e9acd387f3ab55774a,mcq-4aa2c99dfcccf398fd3aa8c9,mcq-a7ce378a3066d828eaecb394,mcq-9569f2b9b5070fcbd3eb7175">Asked 14x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

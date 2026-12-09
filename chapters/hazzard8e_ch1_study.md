@@ -335,11 +335,6 @@ Several past-exam questions filed under Chapter 1 come from organ-system chapter
 
 ## Key numbers
 
-### What the exam asked
-
-- **2022:** Human longevity associates with FOXO3A, APOE, and SIRT3 (not KITLG); APOE and FOXO3 replicate.
-- **2022:** Low-protein diets (relative to other macronutrients) yield the longest lifespan in animal studies.
-
 | Number | What it means | Asked? |
 |---|---|---|
 | 15%–20% | Human lifespan variation explained by genetics (only APOE replicates genome-wide) | — |

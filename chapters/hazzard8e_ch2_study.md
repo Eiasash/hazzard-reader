@@ -275,15 +275,6 @@ Racial and ethnic comparisons reflect lifelong exposures, migration histories, a
 
 ## Key numbers
 
-### What the exam asked
-- **2026:** Conditional life expectancy differs from birth; ED use and repeats rise sharply with age.
-- **2025:** Israel ranks high globally in life expectancy at birth, below top-ranked Monaco.
-- **2024:** Older adults consume hospital admissions far beyond their population share; income-supplement use fell.
-- **2023:** Women consistently outlive men at birth; severe walking difficulty climbs sharply with advancing age.
-- **2022:** Most oldest-old Israelis live in the community with LTC benefits rather than in institutions.
-- **2021:** Older adults are overrepresented in severe traffic casualties; income-supplement receipt fell as employment rose.
-- **2020:** Internal aging expands the oldest-old share; most older adults live with a spouse or alone.
-
 | Number | What it means | Asked? |
 | --- | --- | --- |
 | 22.0 yr (to age 87) | Remaining life expectancy, Israeli women at age 65 (men 19.4 yr) | 2026 |
@@ -306,6 +297,7 @@ Racial and ethnic comparisons reflect lifelong exposures, migration histories, a
 | ~20% reduction (2.6 yr) | Major mobility disability cut by structured exercise (LIFE trial) | — |
 | >30% M / >25% W (80+) | CHD prevalence; sensory loss doubles after age 80 | — |
 | 18 yr M / 21 yr W | Remaining life expectancy at 65 (5.9 M / 7 W at 85) | — |
+| 21.8% (rising) | Older-adult (65+) employment rose (21.8% in 2025) as income-supplement receipt fell | 2021 |
 
 <p class="section-sources">Sources: <a href="?chapter=2#p23">Hazzard pp. 23–44</a>; <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/02/shnaton-2024-internet.pdf">Brookdale 2024</a>; <a href="https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf">CBS 2026</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-180704b480f1812b1672abc2,mcq-c67df43fb4f95364375f911d,mcq-d2ff40cf73dadddd2214f235,mcq-e5e171a0f9f64094a50ab544,mcq-53129c84f608ac807da5bc14,mcq-6e0a38035542e644273558de,mcq-6bdf0a9ecbc4429ad722fe0c,mcq-6f21fad051c4bdf45e220b18,mcq-dc794bb08255721e56f05ae8,mcq-b43997ccbaf4ab24fb543218,mcq-265a3f4cda33cedc748cb1e7,mcq-c94fa29e4b2ba5f1c341cbc1,mcq-ba59a9ce44a01ad7c2566471">Asked 13x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

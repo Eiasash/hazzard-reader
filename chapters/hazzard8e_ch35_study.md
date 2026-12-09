@@ -261,9 +261,6 @@ Phosphodiesterase (PDE) inhibitors lack proven benefit or geriatric safety in wo
 
 ## Key numbers
 
-### What the exam asked
-- **2021:** Menopausal estrogen loss drives skin collagen decline by years since menopause, not chronological age.
-
 | Number | What it means | Asked? |
 |---|---|---|
 | ~1/3 in first 5 years | Rapid postmenopausal skin collagen loss | 2021 |

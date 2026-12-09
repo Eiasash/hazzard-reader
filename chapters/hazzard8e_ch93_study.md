@@ -292,11 +292,6 @@ Near the end of life, **active nonintervention** is appropriate for asymptomatic
 
 ## Key numbers
 
-### What the exam asked
-- **2025:** Melanoma warning signs follow ABCDE: Asymmetry, Border irregularity, Color variegation, Diameter, Evolution.
-- **2024:** Biopsy suspected keratinocyte carcinoma; nodular BCC forms a waxy, pearly head/neck papule.
-- **2023:** Vismodegib (Hedgehog inhibitor) treats locally advanced or metastatic BCC, including eyelid involvement.
-
 | Number | What it means | Asked? |
 | --- | --- | --- |
 | >6 mm | Melanoma ABCDE diameter warning cutoff | — |

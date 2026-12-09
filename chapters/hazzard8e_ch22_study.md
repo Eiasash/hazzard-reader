@@ -376,18 +376,6 @@ Individualized HbA1c targets reflect health status and life expectancy. The **20
 
 ## Key numbers
 
-### What the exam asked
-
-- **2026:** Reassess and taper chronic digoxin without heart failure; avoid clonidine and benzodiazepines per Beers.
-- **2025:** Avoid starting warfarin for nonvalvular atrial fibrillation or VTE; prefer DOACs unless unsuitable.
-- **2023:** Stop prescribing cascades: CCBs causing edema, antipsychotics causing parkinsonism, and rivastigmine causing urge incontinence.
-- **2022:** Recognize hydralazine-induced lupus, PPI harms (not COPD exacerbation), and donepezil-to-anticholinergic urinary prescribing cascades.
-- **2021:** Higher body fat slows lipophilic benzodiazepine elimination; monitor clozapine closely for agranulocytosis.
-- **2020:** Drug absorption stays largely unchanged with aging; antipsychotics remain permitted in bipolar disorder.
-- **2020:** Stop appetite-suppressing drugs for weight loss; prefer hand feeding over tubes in advanced dementia.
-
-### Key numbers
-
 | Number | What it means | Asked? |
 | --- | --- | --- |
 | >8 weeks | Scheduled PPI limit unless high-risk indication (Beers) | 2022 |
@@ -410,6 +398,7 @@ Individualized HbA1c targets reflect health status and life expectancy. The **20
 | 90 days | Antipsychotic window raising anti-Parkinson starts >5-fold | — |
 | <10 years | Life expectancy below which cancer screening is discouraged | — |
 | ≥9 medications/day | Daily drug burden in nearly half of LTC residents | — |
+| Weight loss | Stop appetite-suppressing drugs first; avoid megestrol and prefer hand feeding in advanced dementia | 2020 |
 
 <p class="section-sources">Sources: <a href="?chapter=22#p301">Hazzard pp. 301–315</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6394b74a1a69f2de3bcda7b2,mcq-1003c2e78dcf195a31c9d5a2,mcq-a542a3a627e208dabd1e6265,mcq-2d928ababba95770cc9cd5c7,mcq-6e143cb30a2a136307230c2d,mcq-95f642a729895dc17239d748,mcq-5148c45e20a14edc6b3c205b,mcq-55806966640834d88ff96fbd,mcq-13327a29535d18ffb684c32a,mcq-9ede49a4be37835024268ced,mcq-d9dad11b70ff02c71e9f53e4,mcq-89fe56c9f8817bf5df610ee7,mcq-5f5bd52885b3e44f366df72b,mcq-0763892c4fe5cc16609cece1,mcq-96e73d093ad671f5ad7ae40e,mcq-6dd18e86c2b0884c947a0130">Asked 16x · 2026, 2025, 2023, 2022, 2021, 2020</a></p>
