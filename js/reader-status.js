@@ -257,6 +257,7 @@
         // An intact earlier copy stays complete; the worker's own status reply decides.
         offlineUnsupported=!!error?.offlineUnsupported;prepareError=friendlyOffline(error);progress=null;
       }).finally(()=>{preparing=false;starting=null;requestStatus();});
+      render();
       return starting;
     }
     function watch(worker) {

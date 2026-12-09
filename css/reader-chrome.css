@@ -265,7 +265,7 @@ body #panel [data-pane=contents] .reading-bookmark {
 }
 body #panel [data-pane=contents] .reading-bookmark[hidden] {display:none}
 body #panel #notebookChapterList .nb-chapter-summary>.ic {display:none}
-body #panel #notebookChapterList details.nb-chapter {border-block-end:0}
+body #panel [data-pane=notebook] #notebookChapterList .nb-chapter {border-block-end:0}
 body #panel [data-pane=notebook] .nb-item[hidden] {display:none!important}
 body #panel [data-pane=notebook] .nb-quote-text {display:block;min-inline-size:0}
 body #panel [data-pane=notebook] .nb-quote[aria-expanded=false] .nb-quote-text,
