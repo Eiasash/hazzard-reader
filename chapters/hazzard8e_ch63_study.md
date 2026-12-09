@@ -524,6 +524,21 @@ Exam trap: Hazzard explicitly states that developing PCS **does NOT directly cor
 <p class="section-sources">Sources: <a href="?chapter=63#p981">Hazzard pp. 981–995</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-547eebb19117759411a47609,mcq-e5b559956f7d5143d12a8b45,mcq-220af0ce42a5a8e6b5aa8ccc,mcq-b6e0367710cf1836980a73db,mcq-67b7012b2c6b8397c06e1497,mcq-127a926990dd25ce35544cb7,mcq-300e85c3df241e45f364fa87,mcq-14a74b272deb47e84ad4ed44,mcq-bdc90ebe3c1c31ceaf06284d,mcq-8ebd24e88685391b550381e3,mcq-703cfc1d9afec925dcee40fd,mcq-4de2f99d12c0f96618a8056a,mcq-09dd973c12abe37ee635c2e7,mcq-9643bbe4c185d5b5e3955d8b,mcq-98b49863a810b2eb913c19a8,mcq-39daaaaa01ff78a8a4d73bcf,mcq-5bf331fde8ae2c6f9f86f24b,mcq-75f20a243f65f847ffef005f,mcq-7892555b8057c689d6d7f8d4,mcq-4856c7ff9699788b6989204c,mcq-1c14df9a7f211b844a328592,mcq-11cd4c7df5f06368806ea398">Asked 22x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
+## Israeli context
+
+**Israeli population-based epidemiology of ALS and PSP.** Two retrospective cohort studies from Maccabi Healthcare Services (Israel's second-largest health fund) provide real-world national benchmarks:
+- **Amyotrophic lateral sclerosis (ALS):** Across 1997–2013 (375 incident cases), average annual incidence was **1.8 per 100,000** and 2013 point prevalence was **8.1 per 100,000** (higher than global pooled prevalence estimates). Median survival from diagnosis to death was **3.5 years** (~**28%** surviving ≥10 years), and median tracheostomy-free survival was **2.5 years** ([Neuroepidemiology, 2016](https://pubmed.ncbi.nlm.nih.gov/27617889/)).
+- **Progressive supranuclear palsy (PSP):** Among members aged >40 years (2000–2018; 88 validated cases), 2018 prevalence was **5.3 per 100,000** and incidence **1.0 per 100,000**, with mean age at diagnosis **72 ± 8 years**. Median diagnostic delay from initial symptom was **4.2 years** (most commonly misdiagnosed as Parkinson disease, cognitive disorder, or depression), and median survival from diagnosis was **4.9 years** ([Brain Sci, 2022](https://pubmed.ncbi.nlm.nih.gov/36138862/)).
+
+| Condition (Maccabi cohort) | Prevalence & annual incidence | Median survival from diagnosis |
+|---|---|---|
+| ALS (1997–2013, PMID:27617889) | **8.1** / 100,000; incidence **1.8** / 100,000 | **3.5 yr** (tracheostomy-free **2.5 yr**) |
+| PSP, age >40 (2000–2018, PMID:36138862) | **5.3** / 100,000; incidence **1.0** / 100,000 | **4.9 yr** (diagnostic delay **4.2 yr**) |
+
+**חובת דיווח למרב״ד באפילפסיה ובמחלות נוירודגנרטיביות (פקודת התעבורה, סעיף 12ב; חוזר 6/2023).** רופא המאבחן אצל אדם מגיל **16 ומעלה** מחלה כרונית או קבועה העלולה לסכן נהיגה (כולל **אפילפסיה או פרכוס** עם ציון תאריך פרכוס אחרון ומצב טיפולי, **חוסר שיווי משקל או אובדן הכרה**, **פרקינסון קשה או עם ירידה קוגניטיבית**, או **דמנציה וליקוי שיפוט**) חייב בדיווח למכון הרפואי לבטיחות בדרכים (מרב״ד) — חובה הגוברת על סודיות רפואית. יש להזהיר את המטופל, להמליץ על הימנעות מנהיגה עד לבדיקה ולתעד ברשומה; עצם הדיווח אינו פוסל את הרישיון מיד אלא מוביל להערכת המרב״ד. אבחנה התחלתית ללא פגיעה תפקודית/קוגניטיבית או מצב חד זמני אינם מחייבים דיווח כשלעצמם. ראו [דיווח על כשירות לנהיגה](?chapter=laws&lawCard=ima-2026-13#law-card-ima-2026-13).
+
+<p class="section-sources">מקורות: <a href="https://pubmed.ncbi.nlm.nih.gov/27617889/">Neuroepidemiology 2016 (PMID:27617889)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/36138862/">Brain Sciences 2022 (PMID:36138862)</a> · <a href="?chapter=laws&lawCard=ima-2026-13#law-card-ima-2026-13">פקודת התעבורה סעיף 12ב וחוזר משרד הבריאות 6/2023 (עדכון 24.08.2023)</a></p>
+
 ## Test yourself
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-547eebb19117759411a47609"><span>June 2026 Q90</span> Dementia with abnormal saccadic eye movements pointing to PSP</a> <a class="study-source-link" href="?chapter=63#p992" aria-label="exam reference, p992">p992</a></p>

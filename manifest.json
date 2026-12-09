@@ -223,7 +223,8 @@
       "kind": "study",
       "description": "Separate Lewy body dementia, multiple system atrophy, frontotemporal dementia, tauopathies, ataxia, seizures, and traumatic brain injury by clinical hallmarks and course.",
       "markUnits": "data/mark-units/63s.json",
-      "drillCount": 15
+      "drillCount": 15,
+      "textLayout": "data/chapter-layout/63s.json"
     },
     {
       "number": "87s",
@@ -675,7 +676,8 @@
       "kind": "study",
       "description": "A reassuring serum creatinine can conceal low filtration in an older adult. Interpret it alongside muscle mass, reserve and the response to potassium loads.",
       "markUnits": "data/mark-units/82s.json",
-      "drillCount": 15
+      "drillCount": 15,
+      "textLayout": "data/chapter-layout/82s.json"
     },
     {
       "number": "53s",
@@ -723,7 +725,8 @@
       "kind": "study",
       "description": "Summary + Recall. Multiple-choice drill questions are in Practice.",
       "markUnits": "data/mark-units/106s.json",
-      "drillCount": 15
+      "drillCount": 15,
+      "textLayout": "data/chapter-layout/106s.json"
     },
     {
       "number": "50s",
@@ -1095,7 +1098,8 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions",
       "markUnits": "data/mark-units/84s.json",
-      "drillCount": 20
+      "drillCount": 20,
+      "textLayout": "data/chapter-layout/84s.json"
     },
     {
       "number": "30",
@@ -1169,7 +1173,8 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions",
       "markUnits": "data/mark-units/69s.json",
-      "drillCount": 15
+      "drillCount": 15,
+      "textLayout": "data/chapter-layout/69s.json"
     },
     {
       "number": "31",
@@ -1269,7 +1274,8 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions",
       "markUnits": "data/mark-units/64s.json",
-      "drillCount": 19
+      "drillCount": 19,
+      "textLayout": "data/chapter-layout/64s.json"
     },
     {
       "number": "70",
@@ -1762,7 +1768,8 @@
       "file": "hazzard8e_ch25_study.md",
       "kind": "study",
       "markUnits": "data/mark-units/25s.json",
-      "drillCount": 15
+      "drillCount": 15,
+      "textLayout": "data/chapter-layout/25s.json"
     },
     {
       "number": "17",
@@ -1827,7 +1834,8 @@
       "file": "hazzard8e_ch24_study.md",
       "kind": "study",
       "markUnits": "data/mark-units/24s.json",
-      "drillCount": 15
+      "drillCount": 15,
+      "textLayout": "data/chapter-layout/24s.json"
     },
     {
       "number": "19",
@@ -1842,7 +1850,8 @@
       "file": "hazzard8e_ch19_study.md",
       "kind": "study",
       "markUnits": "data/mark-units/19s.json",
-      "drillCount": 15
+      "drillCount": 15,
+      "textLayout": "data/chapter-layout/19s.json"
     },
     {
       "number": "20",
@@ -1857,7 +1866,8 @@
       "file": "hazzard8e_ch20_study.md",
       "kind": "study",
       "markUnits": "data/mark-units/20s.json",
-      "drillCount": 15
+      "drillCount": 15,
+      "textLayout": "data/chapter-layout/20s.json"
     },
     {
       "number": "21",

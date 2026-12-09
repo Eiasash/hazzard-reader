@@ -443,6 +443,17 @@ Equally important, integrative care meant **restraint and deprescribing** rather
 
 <p class="section-sources">Sources: <a href="?chapter=24#p331">Hazzard pp. 331–342</a></p>
 
+## Israeli context
+
+**חובת הכללת תוספי תזונה בבדיקת מכלול הטיפול התרופתי (חוזר מינהל רפואה 3/2013).** החוזר מגדיר את **״מכלול הטיפול התרופתי״** כסך כל התכשירים **ותוספי התזונה** שהמטופל נוטל (עמ׳ 2), ומחייב את רושם המרשם לבחון שימוש בתוספי תזונה, תכשירים ללא מרשם וצמחי מרפא בעת מתן מרשם חדש, חידוש מרשם כרוני וסמוך לשחרור מאשפוז (סעיפים ה׳2.2, 4.1, 4.3). בנוסף נדרשת הדרכת מטופלים כרוניים על חשיבות יידוע הרופא והרוקח לפני התחלת כל תוסף או תכשיר ללא מרשם (סעיף ו׳2).
+
+**Dietary and herbal supplement (DHS) use, interactions, and under-documentation in Israeli inpatients.** Three prospective cohort studies from a public academic medical center in Haifa highlight how common — and how rarely charted — DHS use is among older hospitalized Israelis:
+- **High daily use and charting gap (2020):** Among 267 internal-medicine inpatients, **50.6%** used DHS daily (**53.7%** took >1 product), with higher prevalence in older patients (`OR 1.02`, `p = 0.034`). Although **41.8%** of products were disclosed to physicians (usually at the patient's initiative, **82.1%**), only **11.9%** were documented in the medical record — and only **2.9%** for herbal supplements versus **17.7%** for vitamins and minerals ([Complement Ther Med, 2020](https://pubmed.ncbi.nlm.nih.gov/32444039/)).
+- **Potential drug–supplement interactions (2017):** Among 927 inpatients across 12 wards, **49%** reported DHS use; **47%** of users (215/458) had at least one potential DHS–drug interaction during hospitalization (**15%** potentially clinically significant), independently associated with older age (`p = 0.002`) and higher counts of drugs or supplements. Physicians documented only **16.5%** of interacting supplements ([Intern Emerg Med, 2017](https://pubmed.ncbi.nlm.nih.gov/27709322/)).
+- **Clinical adverse events (2017):** Across 947 inpatients in the same center, **3.7%** of DHS users (17/458 — roughly **1 in 55 hospitalizations**) experienced a probable or possible adverse event linked to DHS–drug or DHS–DHS interactions, occurring significantly more often in older patients (`p = 0.025`) ([Br J Clin Pharmacol, 2017](https://pubmed.ncbi.nlm.nih.gov/27759172/)).
+
+<p class="section-sources">מקורות: חוזר מינהל רפואה 3/2013 (״ניהול הטיפול התרופתי במטופל עם מחלות כרוניות״), סעיפים ה׳2.2, 4.1, 4.3, ו׳2 · <a href="https://pubmed.ncbi.nlm.nih.gov/32444039/">Complement Ther Med 2020 (PMID:32444039)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/27709322/">Intern Emerg Med 2017 (PMID:27709322)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/27759172/">Br J Clin Pharmacol 2017 (PMID:27759172)</a></p>
+
 ## Test yourself
 
 No past-exam questions are currently linked to this chapter.
