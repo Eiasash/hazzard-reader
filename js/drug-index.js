@@ -372,7 +372,6 @@ window.HazzardDrugs = (() => {
         drag.letter=button.dataset.letter;
         bubble.textContent=drag.letter;bubble.hidden=false;
         bubble.style.top=(y-rail.getBoundingClientRect().top)+'px';
-        jumpLetter(drag.letter);
       }
       if(lastScroll!==letters.scrollTop)letterFrame=requestAnimationFrame(followLetter);
     }
@@ -387,6 +386,10 @@ window.HazzardDrugs = (() => {
       if(drag?.id!==event.pointerId)return;
       drag.y=event.clientY;
       if(!letterFrame)followLetter();
+    });
+    letters.addEventListener('pointerup',event=>{
+      if(drag?.id!==event.pointerId)return;
+      if(drag.letter)jumpLetter(drag.letter);
     });
     letters.addEventListener('lostpointercapture',()=>{
       drag=null;bubble.hidden=true;cancelAnimationFrame(letterFrame);letterFrame=0;

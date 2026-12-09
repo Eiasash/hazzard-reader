@@ -199,7 +199,7 @@ body.statistics-open #mcqViewport,body.flashcards-open :is(#desk,#library,#reade
   #chapterRows .chapter-name {align-content:center}
 }
 
-body :is(#copy,#cramBody,#revisionCards,.mcq-explanation,.mcq-stem,#notebookChapterList,#flashcardAnswer,.cram-numbers) :is(p,li,td,th,dd,dt,blockquote,figcaption,.mcq-option-rationale,h2,h3,h4,.provenance-ref) a[href]:not(:is(nav,.rows,.clinical-sources,.exam-count-list,.study-question-row,.law-source-index,.drug-index,.reference-backlinks,.nb-topic,.nb-question,.nb-place,.memory-aid-source,.answer-sources,cite) a):not([data-standalone-link],[role=button],.study-abbr):not(:has(img)),
+body :is(#copy,#cramBody,#revisionCards,.mcq-explanation,.mcq-stem,#notebookChapterList,#flashcardAnswer,.cram-numbers) :is(p,li,td,th,dd,dt,blockquote,figcaption,.mcq-option-rationale,h2,h3,h4,.provenance-ref) a[href]:not(:is(nav,.rows,.clinical-sources,.exam-count-list,.study-question-row,.law-source-index,.drug-index,.reference-backlinks,.nb-topic,.nb-question,.nb-place,.memory-aid-source,.answer-sources,cite) a):not([data-standalone-link],[role=button],.study-abbr,.reading-asked):not(:has(img)),
 body :is(.mcq-explanation-text,#flashcardBack,#flashcardBack .study-current-practice) > a[href] {
   display:inline!important;vertical-align:baseline;line-height:inherit;font-size:inherit;
   padding-block:2px;padding-inline:0;margin:0;border:0;min-inline-size:0!important;min-block-size:0!important;white-space:normal;overflow-wrap:break-word;
@@ -365,7 +365,7 @@ body #copy a[data-standalone-link][data-split-link] {display:inline!important;li
 @media(max-width:999px),(pointer:coarse){
   html body #chapterHeader.study-header .chapter-switch button{min-block-size:38px!important;min-height:38px!important;height:38px!important}
   html body #copy .revision-switch>:is(a,span),html body.revision-focus #copy>.revision-focus-bar.revision-switch>:is(a,span){min-block-size:36px!important}
-  html body #chapterSortSelect,html body #chapterSearch{min-height:38px!important;min-block-size:38px!important;height:38px}
+  html body #chapterSearch{min-height:38px!important;min-block-size:38px!important;height:38px}
 }
 
 /* Underlines distinguish links inside prose from the surrounding text. */

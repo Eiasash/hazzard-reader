@@ -3,14 +3,30 @@
 window.HazzardMCQ = (() => {
   const {isProseNode,isProseRange,proseWalker}=HazzardChapterContent;
   // Pen marks live only in this page session, keyed by the original option index.
-  const crossedOptions=Object.create(null);
-  const crossed={
-    has:(id,index)=>!!crossedOptions[id]?.[index],
-    toggle(id,index){const options=crossedOptions[id]||(crossedOptions[id]=Object.create(null));return options[index]=!options[index];},
-    snapshot(ids){return Object.fromEntries(ids.filter(id=>crossedOptions[id]).map(id=>[id,{...crossedOptions[id]}]));},
-    restore(ids,saved){for(const id of ids)if(saved?.[id])crossedOptions[id]={...saved[id]};},
-    clear(){for(const id of Object.keys(crossedOptions))delete crossedOptions[id];}
-  };
+  function crossouts(scope){
+    const key='hazzard-attempt-crossouts-v1';
+    let active,options={};
+    function read(){try{return JSON.parse(localStorage.getItem(key))||{};}catch{return {};}}
+    function load(scopes=read()){
+      active=scope();
+      options=scopes[active]??{};
+    }
+    function write(scopes){
+      delete scopes[active];
+      scopes[active]=options;
+      localStorage.setItem(key,JSON.stringify(Object.fromEntries(Object.entries(scopes).slice(-40))));
+    }
+    return {
+      has(id,index){if(active!==scope())load();return !!options[id]?.[index];},
+      toggle(id,index){
+        const scopes=read();load(scopes);
+        options={...options,[id]:{...options[id],[index]:!options[id]?.[index]}};
+        write(scopes);
+        return options[id][index];
+      },
+      clear(){const scopes=read();load(scopes);if(!Object.keys(options).length)return;options={};try{write(scopes);}catch{}}
+    };
+  }
   const topicNames = new Map([
     ["Biology of Aging", "Biology of Aging and Longevity"],
     ["Demography", "Demography and Epidemiology"],
@@ -1489,6 +1505,26 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     // Track is session-only: reload retains the existing Subspecialty default.
     let track=activeTrack;
      const params=new URL(location.href).searchParams;
+     const attemptParams=new URLSearchParams(params);
+     for(const name of ['q','practiceResume','askedTitle','findText'])attemptParams.delete(name);
+     attemptParams.sort();
+     const attemptRoute=attemptParams.toString();
+     const crossed=mockMode?{
+       has:(id,index)=>!!paper?.crossed?.[id]?.[index],
+       toggle(id,index){
+         const stored=readPaper()?.paper;
+         if(!stored||stored.startedAt!==paper?.startedAt||stored.finished)throw Error('The active test changed');
+         const options={...stored.crossed?.[id]};
+         const marked=options[index]=!options[index];
+         paper={...stored,answers:mergePaperAnswers(stored.answers,paper.answers),
+           crossed:{...stored.crossed,[id]:options}};
+         paperPending=true;save();
+         if(paperPending)throw Error('Crossed-out option could not be saved');
+         return marked;
+       },
+       clear(){if(paper)delete paper.crossed;}
+     }:crossouts(()=>weakTopic?'weak:'+weakTopic+':'+(weakSession?.token||params.get('weakRun')||''):
+       attemptRoute+(reviewMode?':'+HazzardReview.day():'')+(missedOnly?':missed':''));
      const directoryRun=bankMode&&params.has('startPractice')&&params.has('kind');
      let listTab=bankMode&&!params.has('statsFilter')&&!params.has('practiceResume')&&/^#(missed|saved|unsure|changed)$/.test(location.hash)?location.hash.slice(1):'';
     let preferredVariant=params.get('q');
@@ -2677,7 +2713,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       requestAnimationFrame(savePracticePlace);
       // A running timed paper behaves like Exam simulation: exam chrome and the router's leave prompt.
       if(mockMode&&!building&&paper&&!paper.finished&&HazzardPlan.timer()?.pausedAt){
-        crossed.restore(paper.ids,paper.crossed);HazzardPlan.pauseTimer(HazzardPlan.paperId(paper.ids),false);
+        HazzardPlan.pauseTimer(HazzardPlan.paperId(paper.ids),false);
       }
       if(mockMode)host.toggleAttribute('data-timed-paper',!building&&timedRun());
       if(mockMode&&building){syncCompanionMetadata(null);if(controller.active)onHeader?.('Create a test',false);renderBuilder();return;}
@@ -2952,7 +2988,6 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       if(mockTiming!=='timed'&&['review','missed','unanswered'].includes(mockStatus)){
         HazzardRouter.go(sessionURL(chosen.map(q=>q.id))+'&retry=1&from=tutor');return;
       }
-      crossed.clear();
       reviewingPaper=false;paperConfirm=null;paperConfirmTrigger=null;
        paper={startedAt:Date.now(),track:testTrack,size:settings.length,ids:chosen.map(q=>q.id),answers:{},finished:false,retry:false,position:0,at:Date.now()};position=0;paperPending=true;save();
        if(paperPending){render();return;}
@@ -3021,14 +3056,12 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
            if(redoMode)redoIds=new Set(pending(params.get('redo')==='optional'));
          }
         if(reviewMode){
-          const previousDay=history.state?.hazzardDueQueue?.day;
            reviewBatch=HazzardReview.todayBatch(items,officialReview);
            if(bonusMode){
              const saved=history.state?.bonusBatch;
              reviewBatch=saved?.day===HazzardReview.day()?saved:{...(reviewBatch.extra?reviewBatch:HazzardReview.nextBatch(items,officialReview)),extra:true};
            }else if(todayMode&&reviewBatch.extra)reviewBatch={...reviewBatch,ids:[],position:0,extra:false};
           if(!todayMode)HazzardReview.rememberToday(reviewBatch);
-          if(reviewBatch.day!==previousDay)crossed.clear();
           if(todayMode){
             const today=HazzardReview.day();
              const entry=history.state?.todaySession;
@@ -3140,7 +3173,10 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
         }
         const explicitMissed=bankMode&&location.hash==='#missed'&&new URL(location.href).searchParams.get('practiceResume')!=='1';
         const samePlace=!reviewMode&&!specialScope()&&!freshCollection&&!explicitMissed&&!explicitBuilder&&!new URL(location.href).searchParams.has('statsFilter')&&!target&&resumePlace&&resumePlace.screen===practiceScreen();
-        if(!samePlace&&(redoMode||explicitMissed||freshCollection))crossed.clear();
+        if(history.state?.hazzardFreshAttempt&&!weakTopic){
+          crossed.clear();
+          history.replaceState({...history.state,hazzardFreshAttempt:false},'');
+        }
         if(samePlace){
           if(resumePlace.screen==='missed'){try{view=JSON.parse(localStorage.getItem(VIEW_KEY));}catch{view=null;}}
           if(resumePlace.screen==='bank'){
@@ -3346,7 +3382,9 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
         const row=button.closest('.mcq-option-row'),question=button.closest('[data-bank-id]');
         if(!row||!question||button.hidden||row.querySelector('[data-option]')?.disabled)return;
         crossHint(host);
-        const marked=crossed.toggle(question.dataset.bankId,Number(button.dataset.cross));
+        let marked;
+        try{marked=crossed.toggle(question.dataset.bankId,Number(button.dataset.cross));}
+        catch{notice='Crossed-out option could not be saved.';render();return;}
         row.classList.toggle('is-crossed',marked);button.setAttribute('aria-pressed',String(marked));{const note=row.querySelector('.mcq-option-note');if(note)note.textContent='Option '+row.querySelector('.mcq-letter').textContent+(marked?', crossed out':'');}
         button.setAttribute('aria-label',(marked?'Restore':'Cross out')+' option '+row.querySelector('.mcq-letter').textContent);
         return;
@@ -3500,7 +3538,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
         return;
       }
       if(action==='leave-paper'){
-        paper.crossed=crossed.snapshot(paper.ids);paperPending=true;save();
+        save();
         HazzardPlan.pauseTimer(HazzardPlan.paperId(paper.ids),true);
         paperConfirm=null;paperConfirmTrigger=null;delete host.dataset.timedPaper;
         HazzardRouter.go(host.dataset.exitTo||'?practice=1');return;
@@ -3671,7 +3709,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     sync();listen(window,'storage',event=>{if(event.key===KEY||event.key===LOG_KEY||event.key===PAPER_KEY||event.key===FLAGS_KEY||event.key===GENERATED_FLAGS_KEY||event.key===SAVED_KEY||event.key===SYSTEM_KEY||event.key===HazzardReview.KEY||event.key===null)sync()});listen(window,'pageshow',event=>{if(event.persisted)sync()});
     return controller;
   }
-  return {topicName,questionNotes,sourceLinkLabel,summaryPassage,chapterLabel,crossHint,answerOverview,todayLeft,todaySummary,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,track,sessionURL,openPreview,crossed,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,revisionButtons,revisionStatus,dockActions,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,excluded,standoutHidden,standoutCount,EXCLUDED_NOTE,rich,stemHTML,questionImageHTML,membership,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,loadIndex,preload,mount};
+  return {topicName,questionNotes,sourceLinkLabel,summaryPassage,chapterLabel,crossHint,answerOverview,todayLeft,todaySummary,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,track,sessionURL,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,revisionButtons,revisionStatus,dockActions,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,excluded,standoutHidden,standoutCount,EXCLUDED_NOTE,rich,stemHTML,questionImageHTML,membership,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,loadIndex,preload,mount};
 })();
 
 /* Answer-key anchors share the reader's range renderer and toolbar. Chapter
