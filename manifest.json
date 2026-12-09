@@ -341,7 +341,8 @@
       "kind": "chapter",
       "description": "Lane-reviewed 25 Sep. Infection presentation and antimicrobial selection in older adults",
       "markUnits": "data/mark-units/104.json",
-      "textLayout": "data/chapter-layout/104.json"
+      "textLayout": "data/chapter-layout/104.json",
+      "hamsNotes": true
     },
     {
       "number": "105",
@@ -521,7 +522,8 @@
       "file": "hazzard8e_ch77_cardiac_arrhythmias.md",
       "kind": "chapter",
       "description": "Lane-reviewed 25 Sep. Arrhythmia diagnosis and management in older adults",
-      "markUnits": "data/mark-units/77.json"
+      "markUnits": "data/mark-units/77.json",
+      "hamsNotes": true
     },
     {
       "number": "83",
@@ -537,7 +539,8 @@
       "title": "Cancer and Aging: General Principles",
       "file": "hazzard8e_ch88_cancer_and_aging_general_principles.md",
       "kind": "chapter",
-      "description": "Lane-reviewed 25 Sep. General principles of cancer and aging"
+      "description": "Lane-reviewed 25 Sep. General principles of cancer and aging",
+      "hamsNotes": true
     },
     {
       "number": "65s",
@@ -874,7 +877,8 @@
       "file": "hazzard8e_ch27_perioperative_care_evaluation_and_management.md",
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. Preoperative risk assessment, organ-system vulnerabilities, interdisciplinary planning and postoperative management",
-      "markUnits": "data/mark-units/27.json"
+      "markUnits": "data/mark-units/27.json",
+      "hamsNotes": true
     },
     {
       "number": "53",
@@ -891,7 +895,8 @@
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. Age-friendly emergency care, screening for delirium, dementia, abuse, falls and vulnerability, medication safety and care models",
       "markUnits": "data/mark-units/15.json",
-      "textLayout": "data/chapter-layout/15.json"
+      "textLayout": "data/chapter-layout/15.json",
+      "hamsNotes": true
     },
     {
       "number": "73",
@@ -942,7 +947,8 @@
       "file": "hazzard8e_ch80_respiratory_system_and_selected_pulmonary_disorders.md",
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. Cellular and mechanical lung aging, pulmonary function testing, IPF, COVID-19 and preventive pulmonary care",
-      "markUnits": "data/mark-units/80.json"
+      "markUnits": "data/mark-units/80.json",
+      "hamsNotes": true
     },
     {
       "number": "80s",
@@ -1158,7 +1164,8 @@
       "file": "hazzard8e_ch69_management_of_common_nonpain_symptoms.md",
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. Symptom burden, symptom assessment tools, fatigue and dyspnea evaluation and management, and symptom management in multimorbidity",
-      "markUnits": "data/mark-units/69.json"
+      "markUnits": "data/mark-units/69.json",
+      "hamsNotes": true
     },
     {
       "number": "69s",
@@ -1185,7 +1192,8 @@
       "file": "hazzard8e_ch16_institutional_long_term_and_post_acute_care.md",
       "kind": "chapter",
       "description": "Fast build from the marked book; not lane-reviewed.",
-      "markUnits": "data/mark-units/16.json"
+      "markUnits": "data/mark-units/16.json",
+      "hamsNotes": true
     },
     {
       "number": "85",
@@ -1193,7 +1201,8 @@
       "file": "hazzard8e_ch85_upper_gastrointestinal_disorders.md",
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. GERD, PPI safety and deprescribing, peptic ulcer and H pylori, upper GI bleeding and autoimmune atrophic gastritis",
-      "markUnits": "data/mark-units/85.json"
+      "markUnits": "data/mark-units/85.json",
+      "hamsNotes": true
     },
     {
       "number": "34",
@@ -1275,7 +1284,8 @@
       "file": "hazzard8e_ch70_palliative_care_across_care_settings.md",
       "kind": "chapter",
       "description": "Fast build from the marked book; not lane-reviewed.",
-      "markUnits": "data/mark-units/70.json"
+      "markUnits": "data/mark-units/70.json",
+      "hamsNotes": true
     },
     {
       "number": "70s",
@@ -1294,7 +1304,8 @@
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. CASES, moral distress, SPIKES disclosure, surrogate decisions, palliative sedation/VSED/PAD, driving/firearms, LTC sexual consent, and triage.",
       "markUnits": "data/mark-units/72.json",
-      "textLayout": "data/chapter-layout/72.json"
+      "textLayout": "data/chapter-layout/72.json",
+      "hamsNotes": true
     },
     {
       "number": "72s",
@@ -1313,7 +1324,8 @@
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. BP categories, measurement, targets, lifestyle and antihypertensive classes in older adults",
       "markUnits": "data/mark-units/79.json",
-      "textLayout": "data/chapter-layout/79.json"
+      "textLayout": "data/chapter-layout/79.json",
+      "hamsNotes": true
     },
     {
       "number": "79s",
@@ -1351,7 +1363,8 @@
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. Myopathies, polymyalgia rheumatica, and giant cell arteritis: all 18 printed pages (pp. 1589–1606) and all 6 crops verified; 9 dropped OCR line-break hyphens fixed in Read, 5 accuracy/citation refinements on Study, 5 practice items audited (1 reworded), and 4 Memory aids added.",
       "markUnits": "data/mark-units/100.json",
-      "textLayout": "data/chapter-layout/100.json"
+      "textLayout": "data/chapter-layout/100.json",
+      "hamsNotes": true
     },
     {
       "number": "100s",
@@ -1369,7 +1382,8 @@
       "file": "hazzard8e_ch86_hepatic_pancreatic_and_biliary_diseases.md",
       "kind": "chapter",
       "description": "Fast build from the marked book; not lane-reviewed.",
-      "markUnits": "data/mark-units/86.json"
+      "markUnits": "data/mark-units/86.json",
+      "hamsNotes": true
     },
     {
       "number": "86s",
@@ -1519,7 +1533,8 @@
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. Regulation, malpractice elements, informed consent, capacity, advance directives and confidentiality",
       "markUnits": "data/mark-units/26.json",
-      "textLayout": "data/chapter-layout/26.json"
+      "textLayout": "data/chapter-layout/26.json",
+      "hamsNotes": true
     },
     {
       "number": "26s",
@@ -1601,7 +1616,8 @@
       "title": "Sexuality, Sexual Function, and the Aging Woman",
       "file": "hazzard8e_ch35_sexuality_sexual_function_and_the_aging_woman.md",
       "kind": "chapter",
-      "markUnits": "data/mark-units/35.json"
+      "markUnits": "data/mark-units/35.json",
+      "hamsNotes": true
     },
     {
       "number": "35s",
@@ -1762,7 +1778,8 @@
       "file": "hazzard8e_ch17_community_based_long_term_services_and_support_and_home_based_medical_care.md",
       "kind": "chapter",
       "markUnits": "data/mark-units/17.json",
-      "textLayout": "data/chapter-layout/17.json"
+      "textLayout": "data/chapter-layout/17.json",
+      "hamsNotes": true
     },
     {
       "number": "17s",
@@ -1778,7 +1795,8 @@
       "title": "Models of Hospital and Outpatient Care",
       "file": "hazzard8e_ch14_models_of_hospital_and_outpatient_care.md",
       "kind": "chapter",
-      "markUnits": "data/mark-units/14.json"
+      "markUnits": "data/mark-units/14.json",
+      "hamsNotes": true
     },
     {
       "number": "14s",
@@ -1959,6 +1977,14 @@
       "kind": "study",
       "markUnits": "data/mark-units/6s.json",
       "drillCount": 15
+    },
+    {
+      "number": "syllabus",
+      "title": "Required syllabus - geriatrics subspecialty exam 2026",
+      "file": "required_syllabus.md",
+      "kind": "page",
+      "description": "IMA P005-2026 required literature list for the geriatrics subspecialty exam",
+      "textLayout": "data/chapter-layout/syllabus.json"
     }
   ],
   "examYieldOrder": [

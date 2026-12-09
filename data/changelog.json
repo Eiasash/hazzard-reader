@@ -2,9 +2,18 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v599",
+      "date": "2026-12-10",
+      "changes": [
+        "Harrison review questions and Ham's notes now part of the site; Required syllabus page"
+      ]
+    },
+    {
       "version": "v598",
       "date": "2026-12-10",
-      "changes": ["Crossed-out answers, searches and enlarged tables reopen where you left them; chapter and flashcard lists show fewer redundant choices."]
+      "changes": [
+        "Crossed-out answers, searches and enlarged tables reopen where you left them; chapter and flashcard lists show fewer redundant choices."
+      ]
     },
     {
       "version": "v597",

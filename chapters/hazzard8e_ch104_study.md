@@ -572,3 +572,75 @@ Classic: <strong>>38.3°C for ≥3 weeks</strong> (undiagnosed after 1 week); Ha
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+<h3 id="hams-ch49">Ham's chapter 49: Infectious Diseases</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch49_table-49-1_74f6d0bc.webp" alt="Table 49.1"><figcaption>Table 49.1 (Ham's p. 539)</figcaption></figure>
+<figure><img src="hams8e_ch49_table-49-5_17890e8f.webp" alt="Table 49.5"><figcaption>Table 49.5 (Ham's p. 551)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Recognising infection in an older adult · pp. 537–538</strong></p>
+<ul>
+<li>In one study, 48% of infected older adults were afebrile and 58% did not demonstrate significant leukocytosis.</li>
+<li>Consequently, older adults are more likely to die from their infections; their mortality is twofold to twentyfold higher than in young adults.</li>
+<li>Fever A temperature of 101°F or higher is a highly specific indication of infection, but many older adults will not achieve this definition for fever.</li>
+<li>It has been shown that a fever threshold of 100°F or higher detects 70% of infections in nursing home residents with a specificity of 90%.</li>
+<li>Other definitions of fever in older adults include a 2.4°F increase over baseline temperature or higher than 99°F orally or 99.5°F rectally.</li>
+<li>Changes in Functional Status An acute change in the ability to perform basic activities of daily living (ADLs) might be predictive of infection 77% of the time in nursing home residents.</li>
+<li>The presence of leukocytosis, neutrophilia, and a left shift may be useful if present when evaluating the older adult patient with suspected infection (neutrophilia is present with &gt;14,000 leukocytes/mm ; left shift is present with &gt;6% bands or ≥1500 bands/mm ).</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Starting, choosing and not starting antibiotics · pp. 538–539</strong></p>
+<ul>
+<li>Cystocele, cerebrovascular accident, and diabetic neuropathy may impair suprapubic pain, gross hematuria, CVA tenderness, urinary incontinence Fever or new or increasing redness, tenderness, warmth, or swelling at the affected site c Fever and one of the following: new-onset delirium or rigors COPDChronicobstructivepulmonarydisease;CVAcostovertebralangle. aFeverisdefinedasasingletemperatureof&gt;°F(&gt;37.9◦C)or&gt;2.4°F(&gt;1.5◦C)unlessotherwisestated. bDeliriumisdefinedbytheDiagnosticandStatisticalManualofMentalDisordersfourthedition. cDoesnotincludenonbacterialinfections(herpes),deeptissue,orboneinfection;noninfectiouscauses,suchasburns,thromboembolicdisease,andgout,canbemistakenforskin/softtissue infection.</li>
+<li>In general, treatment of asymptomatic colonization with these bacteria will not permanently eradicate the organism, prevent infections, or improve patient outcomes.</li>
+<li>Oral therapy can be considered for some severe infections if the medication is 100% bioavailable, the patient is clinically stable, and he or she has a functional GI tract.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Skin and soft tissue · pp. 546–549</strong></p>
+<ul>
+<li>SSTIs are the third most common infection seen in older adults.</li>
+<li>It has been estimated that ~20% of nursing home residents will develop a pressure ulcer within 2 years of their stay, and 6% will develop a secondary wound infection.</li>
+<li>Unfortunately, MRSA is no longer confined to hospitals and now accounts for &gt;50% of primary bacterial SSTIs seen in the community, and decisions regarding empiric treatment of less severe infections with oral agents are no longer simple.</li>
+<li>In that instance, a β-lactam antibiotic is recommended for cellulitis alone, and clindamycin or trimethoprim-sulfamethoxazole when abscesses or drainage are present.</li>
+<li>Still others note that the choice of antibiotic has little impact on CA-MRSA and surgical incision and drainage are most important.</li>
+<li>Increasing pain and worsening symptoms out of proportion with findings on skin examination must prompt urgent evaluation for deeper soft tissue infection.</li>
+<li>The diagnosis is frequently made when pruritus and more typical rash are seen in family members, visitors, or healthcare workers.</li>
+<li>The cream should be applied from the neck to toes and left in place for up to 12 hours, and nails should be trimmed.</li>
+<li>Oral ivermectin should be considered for patients with crusted scabies.</li>
+<li>Per the International Working Group on the Diabetic Foot (IWGDF) and IDSA Classification, antibiotics should not be given if there are no systemic or localized signs of diabetic foot infection on examination.</li>
+<li>For mild infection, at least two signs or symptoms of the following must be present: including swelling or induration, 0.5 to ≤2 cm of erythema, increasing localized pain or tenderness, increasing localized warmth, or purulent drainage without alternative explanation such as gout, fracture/trauma, thrombosis, venous stasis, or acute Charcot neuropathy.</li>
+<li>Moderate infection is defined by the classification presence of erythema ≥2 cm and/or involvement of structures deeper than skin and subcutaneous tissue.</li>
+<li>Severe infection includes the presence of fever and hemodynamic instability or osteomyelitis.</li>
+<li>If the wound is large, improving on therapy, or the patient has arterial disease, then treatment can be continued for up to 3–4 weeks.</li>
+<li>In the pressure ulcer, confirmation of osteomyelitis by histopathology on bone biopsy is the gold standard, but sampling error is an issue.</li>
+<li>The most sensitive and specific imaging study for the diagnosis of osteomyelitis is magnetic resonance imaging (MRI).</li>
+<li>In the patient with a pressure ulcer, radiography and radionuclide scintigraphy are not helpful because they cannot differentiate osteomyelitis from pressurerelated heterotopic bone formation.</li>
+<li>In contrast, CT is relatively insensitive to detect osteomyelitis; its use should be limited to evaluation of the soft tissues.</li>
+<li>Superficial swab culture of the exposed surface of the wound does not reflect the cause of infection.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Clostridioides difficile and other gut infections · pp. 549–551</strong></p>
+<ul>
+<li>More than one-third of nursing home residents will acquire C. difficile within 2 weeks of receiving antibiotic therapy, illustrating how pathogens that cause diarrhea easily spread in closed environments of group homes and chronic healthcare facilities.</li>
+<li>Clinically significant diarrhea is typically defined as more than three watery, loose, or unformed stools per day for 48 hours or more.</li>
+<li>A negative NAAT excludes the possibility that C. difficile is the cause of diarrhea.</li>
+<li>It is important to recognize that the antigen test is only 70%–80% sensitive to detect toxin, and some strains might be falsely negative, so the patient should be followed carefully to see if diarrhea persists and if a trial of treatment is warranted.</li>
+<li>Repeat use of the NAAT and antigen tests for ‘test-of-cure’ should not be done as the asymptomatic carrier state persists despite treatment.</li>
+<li>ModifiedfromJohnsonS,LavergneV,SkinnerAM,Gonzales-LunaAJ,GareyKW,KellyCP,WilcoxMH.ClinicalpracticeguidelinebytheInfectiousDiseasesSocietyofAmerica(IDSA)andSociety forHealthcareEpidemiologyofAmerica(SHEA):focusedupdateguidelinesonmanagementofClostridioidesdifficileinfectioninadults. ClinInfectDis.2021;73:755757. catheter-related, genitourinary, and GI tract infections.</li>
+<li>For Shiga toxin–producing strains of E. coli, antibiotic treatment is not recommended because of increased risk of development of hemolytic uremic syndrome.</li>
+<li>Avoid administering antimotility agents with bloody diarrhea and proven infection with Shiga toxin–producing E. coli.</li>
+<li>However, metastatic seeding to extraintestinal sites, such as vascular and musculoskeletal systems, has been re-ported following gastroenteritis with Salmonella spp. in older adults; many experts recommend treatment for this age group.</li>
+<li>Older adults with shigellosis are at greater risk of bacteremia and death.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Bloodstream infection and endocarditis · pp. 551–552</strong></p>
+<ul>
+<li>There are some BSIs without an obvious source (primary BSI) that are found predominantly in older adults; these include Listeria monocytogenes, miliary TB, and extraintestinal nontyphoidal salmonellosis.</li>
+<li>The poorest survival is found among older adult patients with pneumonia complicated by BSI.</li>
+<li>Older adults are almost fivefold more likely to acquire IE than younger patients.</li>
+<li>Common bacterial causes of IE in adults age ≥65 years include MRSA (36%), S. aureus (28%), enterococci (17%), coagulase-negative staphylococci (14%), viridans streptococci (14%), and Streptococcus bovis (8%).</li>
+<li>IE caused by enterococci and S. bovis are seen in the older adult population related to increased genitourinary and GI disorders, including neoplasms.</li>
+<li>Older adults are twice as likely to die from their infection as younger persons, with an overall infection-related mortality rate of 25%.</li>
+<li>Infection infrequently complicates the placement of 1%–2% of hip and knee arthroplasties caused by inoculation of the implantation site at the time of surgery or hematogenous seeding.</li>
+<li>In older adults, &gt;60% of prosthetic hip infections are caused by staphylococci.</li>
+<li>It is estimated that 8% of older adults die because of this infection.</li>
+</ul>
+</div>

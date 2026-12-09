@@ -471,7 +471,7 @@ Prevention in this setting shifts toward **immediate comfort** and function, inc
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
 <h3 id="hams-ch16">Ham's chapter 16: Wellness and Prevention</h3>
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
@@ -480,4 +480,74 @@ Prevention in this setting shifts toward **immediate comfort** and function, inc
 <tr><td>CAGE cutoff and cannabis</td><td>CAGE cutoff <strong>1</strong> for older adults and women (p. 323); cannabis specifics not stated</td><td>CAGE <strong>2</strong> or more positive answers; fat-soluble cannabis causes dizziness, sleepiness, and falls (use rose to <strong>7%</strong> after age 65; only <strong>40%</strong> disclose) (Ham's p. 153)</td></tr>
 </tbody>
 </table>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch16_table-16-1_fc85132e.webp" alt="Table 16.1"><figcaption>Table 16.1 (Ham's p. 152)</figcaption></figure>
+<figure><img src="hams8e_ch16_figure-16-1_b59d500c.webp" alt="Figure 16.1"><figcaption>Figure 16.1 (Ham's p. 152)</figcaption></figure>
+<figure><img src="hams8e_ch16_box-16-1_37cbc0c2.webp" alt="Box 16.1"><figcaption>Box 16.1 (Ham's p. 153)</figcaption></figure>
+<figure><img src="hams8e_ch16_box-16-2_90cfc4b0.webp" alt="Box 16.2"><figcaption>Box 16.2 (Ham's p. 154)</figcaption></figure>
+<figure><img src="hams8e_ch16_box-16-3_cff9dafe.webp" alt="Box 16.3"><figcaption>Box 16.3 (Ham's p. 156)</figcaption></figure>
+<figure><img src="hams8e_ch16_table-16-2_5bae1eea.webp" alt="Table 16.2"><figcaption>Table 16.2 (Ham's p. 156)</figcaption></figure>
+<figure><img src="hams8e_ch16_table-16-3_8e8e90df.webp" alt="Table 16.3"><figcaption>Table 16.3 (Ham's p. 159)</figcaption></figure>
+<figure><img src="hams8e_ch16_table-16-3_a149115c.webp" alt="Table 16.3"><figcaption>Table 16.3 (Ham's p. 160)</figcaption></figure>
+<figure><img src="hams8e_ch16_table-16-4_315a6a15.webp" alt="Table 16.4"><figcaption>Table 16.4 (Ham's p. 161)</figcaption></figure>
+<figure><img src="hams8e_ch16_box-16-4_9d3b5f24.webp" alt="Box 16.4"><figcaption>Box 16.4 (Ham's p. 162)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Vaccines · pp. 151–152</strong></p>
+<ul>
+<li>16.1 Immunizations Recommended for Older Adults Influenza Annually; high dose, recombinant, or adjuvanted types are preferred COVID-19 For mRNA vaccines, two doses in the primary series are given &gt;8 weeks apart; see the CDC website for updated guidance Tetanus, diphtheria, One dose after 65 years, then Td and pertussis (Tdap) every 10 years Herpes zoster Two doses given 2–6 months apart recombinant (Shingrix) Pneumococcal For unvaccinated individuals, give one-time dose of PCV-20 or PCV- 21; see Fig. 16.1 for more detailed recommendations.</li>
+<li>In 2024, PCV21 (Capvaxive) was approved.</li>
+<li>Vaccination for the respiratory syncytial virus (RSV) is recommended based on shared decision-making.</li>
+<li>A single dose should be effective for 3 years.</li>
+<li>In clinical trials, Shingrix was found to have nearly 90% efficacy in preventing both shingles and postherpetic neuralgia.</li>
+<li>The recombinant shingles vaccine should be administered even to patients who do not recall having had chicken pox.</li>
+<li>Of the patients hospitalized for COVID- 19 in 2023, fewer than 25% were up to date on their COVID-19 vaccinations.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Substance use · pp. 153–154</strong></p>
+<ul>
+<li>Alcohol Use/Misuse Nearly 50% of adults over the age of 65 report consuming alcohol in the past year, and approximately 12% of adults over age 65 admit to current binge drinking.</li>
+<li>Have you ever had a drink first thing in the morning to steady your nerves or to get rid of a hangover (eye-opener)? *Two or more ‘yes’ answers indicate a positive screening test and should be followed up by additional questioning/counseling.</li>
+<li>According to the National Survey of Drug Use and Health, 1.4% of adults more than 65 years old used cannabis in 2012, compared to 7% in 2021, representing more than a fivefold increase.</li>
+<li>Make referrals and adjust treatment plan as needed. increasing acceptance of cannabis use across the country, only about 40% of older adults admitted to using cannabis to their doctors.</li>
+<li>Common side effects include dizziness and sleepiness, which could increase the risk of falls.</li>
+<li>Problematic opioid use (use of opioids resulting in adverse social, medical, or psychological consequences but not meeting DSM-5 criteria for opioid use disorder) and prescription misuse is more common, with one study showing 35% of patients prescribed opioids for chronic pain admitting to taking prescription opioids in ways other than how they were prescribed.</li>
+<li>The Severity of Dependence Scale (SDS) has accuracy, reliability, and validity for detecting medication misuse and dependence in older adults.</li>
+<li>This five-item questionnaire is completed in about 1 minute, making it a reasonable tool for the outpatient setting (see Chapter 35).</li>
+<li>One meta-analysis showed that the mortality benefits of smoking cessation were demonstrable at all ages, including in subjects older than age 80.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Aspirin, nutrition and activity · pp. 155–157</strong></p>
+<ul>
+<li>Aspirin use for primary prevention was called into question in 2018 with the publication of the ASCEND, ARRIVE, and ASPREE trials, which showed that the risk of bleeding from aspirin use outweighed the potential for modest benefit in primary prevention of cardiovascular events.</li>
+<li>The U.S. Preventive Services Task Force (USPSTF) recommends against initiating aspirin for primary prevention in adults 60 years or older.</li>
+<li>For older adults with no history of cardiovascular events who are already taking aspirin, clinicians should consider stopping it, especially for those aged 75 and older.</li>
+<li>American College of Cardiology/American College of Gastroenterology/American Heart Association guidelines suggest proton pump inhibitor (PPI) use in all patients taking aspirin who have at least one additional risk factor for gastrointestinal bleeding, including concurrent steroid use, dyspepsia, or gastroesophageal reflux disease.</li>
+<li>Daily recommendations for protein intake vary from 1–1.6 g of protein per kilogram of body weight.</li>
+<li>Protein Consuming enough protein is important to prevent the age-related loss of lean muscle mass, but up to 50% of older women and 30% of older men fall short of recommended intake.</li>
+<li>Additionally, some research has shown that a slightly higher BMI (25 to 27) in older adults is protective against nutritional deficiencies and osteoporosis.</li>
+<li>One study showed higher mortality in patients with a BMI greater than 33 or less than 23.</li>
+<li>For women over the age of 60, between 1600 and 2000 calories are recommended for those with a sedentary lifestyle and an active lifestyle, respectively.</li>
+<li>Approximately 15% of older community-dwelling and up to half of hospitalized older adults experience involuntary weight loss.</li>
+<li>Activities to strengthen muscles, such as lifting weights or using resistance bands, are recommended at least 2 days per week.</li>
+<li>Tai Chi has also been demonstrated to reduce the risk of falls.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Bone, cognition and cancer screening · pp. 157–158</strong></p>
+<ul>
+<li>The USPSTF recommends BMD testing at least once in women over the age of 65 years, and in postmenopausal women younger than 65 years who are at higher risk for osteoporotic fractures (for example, patients with a history of fragility fracture, hyperparathyroidism, or prolonged steroid use).</li>
+<li>The National Osteoporosis Foundation and Endocrine Society recommend BMD screening for all men older than age 70, and in those aged 50 to 70 who have risk factors for osteoporosis.</li>
+<li>If treatment for osteoporosis or osteopenia is indicated, BMD testing is generally done every 2 to 3 years after initiation of treatment to confirm efficacy of treatment.</li>
+<li>The preferred site for BMD screening and FRAX score calculation is the femoral neck.</li>
+<li>In cases such as this, a DEXA scan is not necessary for the diagnosis of osteoporosis; however, it is often completed as a means of monitoring response to therapy.</li>
+<li>For bone health, a total calcium intake of 1200 to 1500 mg is recommended, including both dietary and supplemental sources.</li>
+<li>If supplementation is required, calcium citrate is absorbed better than calcium carbonate and does not need to be taken with food.</li>
+<li>Calcium citrate is also the preferred formulation for patients taking PPIs.</li>
+<li>Supplementation with 800 to 1000 international units (IU) of vitamin D is also recommended by the International Osteoporosis Foundation for optimal bone health (see Chapter 52).</li>
+<li>The USPSTF has concluded that there is insufficient evidence to recommend for or against cognitive screening for cognitive impairment in all older adults.</li>
+<li>A brief screening test, such as the Mini-Cog, can be completed in about 3 minutes and consists of a three-item recall and a clock drawing.</li>
+<li>The USPSTF recommends biennial screening mammography for women aged 40 to 74 years (strength of evidence grade B).</li>
+<li>In women older than age 75 years, there is insufficient evidence to demonstrate the balance of benefits and harms for screening mammography.</li>
+<li>The American Geriatrics Society suggests continued screening may be reasonable for individuals with a life expectancy longer than 10 years.</li>
+<li>The USPSTF recommends screening for colorectal cancer in people aged 50 to 74 years with one of the following tests: yearly fecal occult blood and fecal immunochemical testing (FIT); FIT-DNA testing every 1 to 3 years; flexible sigmoidoscopy or CT colonography every 5 years; or colonoscopy every 10 years.</li>
+<li>In adults aged 76 to 85 years, the decision to perform colon cancer screening should be individualized based on clinical judgment and patient preference.</li>
+<li>The USPSTF recommends against screening for cervical cancer in most women older than age 65 years who have had adequate prior screening.</li>
+<li>Women for whom previous screening history is unknown may require continued screening, and those who have never been screened require screening, as cervical cancer rates are increasing among older women.</li>
+<li>For men aged 70 years or older, the USPSTF does not recommend prostate cancer screening, even for higher-risk patients.</li>
+</ul>
 </div>

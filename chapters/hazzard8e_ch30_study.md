@@ -505,7 +505,7 @@ Peripheral veins tolerate <strong><10% dextrose; central TPN requires radiograph
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
 <h3 id="hams-ch31">Ham's chapter 31: Malnutrition and Feeding Problems</h3>
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
@@ -513,6 +513,66 @@ Peripheral veins tolerate <strong><10% dextrose; central TPN requires radiograph
 <tr><td>Daily energy and protein</td><td>Cites <strong>0.8 g/kg/day</strong> protein RDA (noting 1.0–1.25 g/kg/day is debated) (p. 415)</td><td>Sets daily targets at <strong>30 kcal/kg</strong> and <strong>1.0 g/kg</strong> protein for healthy older adults (Ham's p. 315)</td></tr>
 </tbody>
 </table>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch31_figure-31-1_e5e7e559.webp" alt="Figure 31.1"><figcaption>Figure 31.1 (Ham's p. 311)</figcaption></figure>
+<figure><img src="hams8e_ch31_table-31-1_3f559cc9.webp" alt="Table 31.1"><figcaption>Table 31.1 (Ham's p. 313)</figcaption></figure>
+<figure><img src="hams8e_ch31_box-31-1_938e9155.webp" alt="Box 31.1"><figcaption>Box 31.1 (Ham's p. 314)</figcaption></figure>
+<figure><img src="hams8e_ch31_figure-31-2_99e7e7bc.webp" alt="Figure 31.2"><figcaption>Figure 31.2 (Ham's p. 315)</figcaption></figure>
+<figure><img src="hams8e_ch31_table-31-2_6c3d2043.webp" alt="Table 31.2"><figcaption>Table 31.2 (Ham's p. 315)</figcaption></figure>
+<figure><img src="hams8e_ch31_table-31-2_f7327712.webp" alt="Table 31.2"><figcaption>Table 31.2 (Ham's p. 316)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Prevalence · p. 310</strong></p>
+<ul>
+<li>One study reported 56.3% of community-dwelling older adults were at risk for malnutrition, and 5.9% were malnourished.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Age-related and social risk factors · p. 312</strong></p>
+<ul>
+<li>Aging per se does not cause malnutrition, but age-related changes can impact the dietary quality and amount of food consumed, contributing to unintentional weight loss. Some 20% of older adults are edentulous. Alterations in oral health can impact the ability to lubricate, masticate, and/or swallow food, which can impact dietary intake.</li>
+<li>Xerostomia (dry mouth) can be caused by decreased saliva production, usually because of medications.</li>
+<li>Older adults are more likely to experience chemosensory changes (impaired sense of smell and taste),which can result in poor appetite. Changes to gastric muscular tone and decreased motility can slow gastric emptying, resulting in constipation and early satiety. After age 50 years, about 1%–2% of muscle mass is lost per year,and there is a redistribution of fat around the internal organs. Because lean body mass contains metabolically active tissue, it burns more calories.</li>
+<li>As lean body mass decreases, so does the number of calories required. Anthropometric measures may become altered because of shortening of the spine and changes in skin thickness, turgor, and elasticity.</li>
+<li>Approximately 15%–30% of older adults have anorexia of aging,a physiologic reduction in appetite and food intake seen with advancing age. Decrease in smell and taste perception, hormonal changes in gut mediators, and altered secretion pattern of ghrelin play a role in the early satiation and decreased appetite associated with anorexia of aging.</li>
+<li>Poverty and food insecurity increase the risk of malnutrition; 1 in 11 older adults struggles with food insecurity.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Screening tools · p. 313</strong></p>
+<ul>
+<li>An interdisciplinary approach to address the nutritional needs of older adults includes screening for nutrition risk, conducting a nutrition assessment, initiating nutrition interventions, monitoring and evaluating responses to interventions, and diagnosing malnutrition when appropriate. Nutrition screening is the first step in identifying an older adult who is malnourished or at risk for malnutrition to determine if a detailed nutrition assessment is indicated. There are 21 different nutrition screening and assessment tools for use with older adults; however, the reliability, validity, specificity, and sensitivity of many of these tools are not well established.</li>
+<li>Recheck nutritional score in 6 months 3–5: You are at moderate nutrition risk. Recheck in 3 months 6 or more: You are at high nutritional risk.</li>
+<li>Recheck in 3 months 6 or more: You are at high nutritional risk. Review with healthcare provider. self-administered.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Assessment · p. 314</strong></p>
+<ul>
+<li>Malnutrition can be diagnosed when two of six criteria are present: insufficient energy intake, weight loss, loss of muscle mass, loss of subcutaneous fat, localized or generalized fluid accumulation, and diminished functional status by handgrip strength. Biochemical indicators are no longer used to identify malnutrition.</li>
+<li>Experts recommend interpreting albumin levels based on CRP. If CRP is normal and albumin is low, then the low albumin may suggest low protein status.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Nutrition interventions · pp. 315–316</strong></p>
+<ul>
+<li>Requirements may differ depending on the degree of malnutrition and physiologic stress(LOE = C) Improve oral intake 1.</li>
+<li>Avoid restrictive diets in individuals 75 years of age and older(LOE = C) 2.</li>
+<li>Food fortification, such as adding eggs, oils, or creams to food; or protein powders and maltodextrin to increase protein/energy density of meal(LOE = C) 4.</li>
+<li>Supplements should not replace meals but should be provided between meals and not within the hour preceding a meal and at bedtime(LOE = D) 2.</li>
+<li>Monitor the intake of the prescribed supplement(LOE = C) Provide specialized nutritional support 1.</li>
+<li>Start specialized nutritional support (total parenteral nutrition or tube feeding) when a patient cannot, should not, or will not eat adequately and if the benefits of nutrition outweigh the associated risks (LOE = D) 2.</li>
+<li>Before initiation of specialized nutrition support, review advanced directives regarding the use of artificial nutrition and hydration(LOE = D) Monitor for refeeding syndrome 1.</li>
+<li>Carefully monitor and assess during the first week of aggressive nutritional repletion(LOE = D) 2.</li>
+<li>Assess and correct hypophosphatemia, hypokalemia, hypomagnesemia, hyperglycemia, and hypoglycemia(LOE = D) 3.</li>
+<li>Schedule older adults for tests or procedures early in the day to decrease the length of time they are not allowed to eat and drink(LOE = D) 2.</li>
+<li>If testing late in the day is inevitable, order an early breakfast(LOE = D) 3.</li>
+<li>Refer to the 2017 American Society of Anesthesiologists guideline recommending the length of time patients should be kept NPO for elective surgical procedures(LOE = C) 1.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Dry mouth · p. 315</strong></p>
+<ul>
+<li>Avoid caffeine, alcohol, tobacco, dry, bulky, spicy, salty, or highly acidic foods(LOE = D) 2.</li>
+<li>Sugarless hard candy or chewing gum to stimulate saliva if the individual does not have dementia or dysphagia(LOE = D) 3.</li>
+<li>Keep lips moist with petroleum jelly(LOE = D) 4.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Mealtimes in dementia · p. 316</strong></p>
+<ul>
+<li>Simplify meal presentation; serve one food at a time(LOE = C) 3.</li>
+<li>Use verbal cueing and prompting to encourage self-feeding(LOE = C) 4.</li>
+<li>Demonstrate eating motions so the person can imitate(LOE = C) 5.</li>
+<li>Reduce distractions during mealtimes (eliminate noise, plain tablecloth or placemat)(LOE = C) 8.</li>
+<li>Use finger foods when the individual is no longer able to use utensils(LOE = C) aModified in part from DiMaria-Ghalili, RA.</li>
+</ul>
 <h3 id="hams-ch45">Ham's chapter 45: Geriatric Gastroenterology: A Case-Based Approach</h3>
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
@@ -520,4 +580,21 @@ Peripheral veins tolerate <strong><10% dextrose; central TPN requires radiograph
 <tr><td>Significant weight loss</td><td>Uses <strong>5% or more over 6–12 months</strong> to prompt investigation (pp. 405, 424)</td><td>Defines significant unintentional weight loss as <strong>&gt; 5% over 6 months</strong> (Ham's p. 471)</td></tr>
 </tbody>
 </table>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch45_figure-45-1_b7bc19d1.webp" alt="Figure 45.1"><figcaption>Figure 45.1 (Ham's p. 472)</figcaption></figure>
+<figure><img src="hams8e_ch45_figure-45-2_5d8a3894.webp" alt="Figure 45.2"><figcaption>Figure 45.2 (Ham's p. 473)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Unintentional weight loss · pp. 471–472</strong></p>
+<ul>
+<li>About 15%–20% of the population greater than 65 years has unintentional weight loss. Almost 60% of the nursing home residents and 27% of the community-dwelling older adults are estimated to have unintentional weight loss.</li>
+<li>About 25%–33% of the unintentional weight loss is due to gastroenterological disorders.</li>
+<li>Psychiatric disorders, including depression and dementia, contribute to 20% of the unintentional weight loss.</li>
+<li>History taking should include three characteristics to consider, including degree of weight loss, how weight loss is assessed, and the time frame of weight loss. Oral examination to rule out dental and oral disorders is important in the physical examination. Screening for depression and cognitive impairment should be conducted.</li>
+<li>Unintentional weight loss with dyspepsia, dysphagia, melena, hematemesis, or blood per rectum warrants endoscopic evaluation (Fig. 45.2).</li>
+<li>In patients presenting with substantial weight loss, major organic diseases including malignancies are unlikely if the baseline evaluation is completely normal. Despite a normal evaluation and workup with undiagnosed etiology, regular follow-up consultations with a watchful waiting approach are recommended.</li>
+<li>Mirtazapine is an atypical antidepressant with antiemetic properties that can be used as an appetite stimulant if no treatable cause is identified.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>PEG complications · p. 473</strong></p>
+<ul>
+<li>The complications of PEG tubes include peritonitis, PEG site infection, bleeding, tumor seeding, esophageal perforation, leaks, buried bumper syndrome, and tube dislodgement.</li>
+</ul>
 </div>

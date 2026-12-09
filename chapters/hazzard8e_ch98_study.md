@@ -477,7 +477,7 @@ no: Perform ultrasound-guided FNA if nodule meets size and risk criteria -> if F
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
 <h3 id="hams-ch57">Ham's chapter 57: Thyroid Disorders</h3>
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
@@ -490,4 +490,52 @@ no: Perform ultrasound-guided FNA if nodule meets size and risk criteria -> if F
 <pre data-reader-metadata="hams-visual"><code class="language-flow">Untreated subclinical hypothyroidism (rather than overt chronic hypothyroidism) (Ham's 8e, p. 628)?
 yes: Recheck TSH first; most older adults normalize within 12 months (Ham's 8e, p. 628)
 no: In high coronary risk, consider stress testing before starting levothyroxine 12.5–25 mcg/day; maintenance rarely exceeds 75–125 mcg/day (Ham's 8e, p. 628)</code></pre>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch57_box-57-1_6c60ef17.webp" alt="Box 57.1"><figcaption>Box 57.1 (Ham's p. 627)</figcaption></figure>
+<figure><img src="hams8e_ch57_box-57-2_e0e19a55.webp" alt="Box 57.2"><figcaption>Box 57.2 (Ham's p. 627)</figcaption></figure>
+<figure><img src="hams8e_ch57_box-57-3_e31dd920.webp" alt="Box 57.3"><figcaption>Box 57.3 (Ham's p. 629)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Epidemiology and aging physiology · pp. 626–627</strong></p>
+<ul>
+<li>Production of T4 in the thyroid decreases with age; however, clearance is also reduced which typically results in unchanged T4 levels.</li>
+<li>Although the mechanism for and the biological relevance of it remains uncertain, some evidence suggests that TSH levels typically increase with age and mild elevations may not truly relate to thyroid dysfunction, but might be a function of normal aging.</li>
+<li>Lipid levels should be checked in all patients with thyroid hypofunction, and thyroid activity should be checked in all patients with elevated cholesterol levels. Hyperthyroidism is associated with cognitive decline, cardiac arrhythmias, congestive heart failure, weight loss, weakness, and increased fracture risk.</li>
+<li>Thyroid dysfunction must be sought when evaluating mental illness in the elderly.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Nodules and cancer · pp. 627–629</strong></p>
+<ul>
+<li>The prevalence of thyroid nodules increases with age, with at least half of individuals age 60 or older having at least one nodule and over 70% of individuals over age 100.The increasing use of imaging in medicine since the advent of computed tomography (CT) scans in the early 1970s has led to a dramatic increase in incidentally discovered thyroid nodules.</li>
+<li>The 5-year relative survival for individuals diagnosed with thyroid cancer is over 98%.Anaplastic thyroid cancer, in contrast to differentiated thyroid cancers such as papillary, follicular, and medullary types, has a poor prognosis and low 5-year survival rate.</li>
+<li>The USPSTF recommends against screening asymptomatic adults for thyroid cancer by either imaging or neck palpation given the concern about the overdiagnosis and treatment of clinically indolent cancers and the expense, distress, and potential complications associated with the diagnosis of asymptomatic thyroid cancer.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Hypothyroidism · pp. 627–628</strong></p>
+<ul>
+<li>In the older population, the prevalence of overt hypothyroidism has ranged between 0.2% and 5.7% and subclinical hypothyroidism between 1.5% and 12.5%.</li>
+<li>It is important to note that elderly patients typically have significantly fewer clinical symptoms with hypothyroidism than do their younger counterparts. The complaints are often subtle, vague, and, if present, are more likely to be misattributed to an age-biased view of normal aging or other comorbid conditions.A high index of suspicion for hypothyroidism is indicated in the evaluation of the geriatric patient.</li>
+<li>A 2023 study showed that a majority of older adults had normalization of TSH within 12 months of the discovery of subclinical hypothyroidism without hormone replacement therapy, so it is advisable to confirm with repeat testing. Persistent TSH levels above 10 mIU/mL in adults are associated with a significantly increased risk of coronary heart disease, and thyroid hormone replacement is indicated above this threshold and should be considered for individuals with TSH over 7 given evidence of increased cardiovascular event–related mortality in this group.</li>
+<li>Treatment is not recommended for patients with TSH below 7.0 mIU/L.</li>
+<li>It is rare to require doses greater than 75–125 mcg per day in an older person.</li>
+<li>There is no clear recommendation to support combined treatment with T4 (levothyroxine) + T3 (liothyronine) for elderly and frail patients. The treatment goal is to restore the TSH to the upper range of normal to avoid iatrogenic hyperthyroidism and its associated complications.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Hyperthyroidism · pp. 628–629</strong></p>
+<ul>
+<li>In contrast to younger adults, autonomous (toxic) nodules are a more common cause of hyperthyroidism in older adults than Graves’ disease; the latter disorder being an autoimmune disease characterized by excess stimulatory activity of anti-TSH receptor antibodies. Other etiologies include granulomatous or lymphocytic thyroiditis, in which there is leakage of stored T4 and T3 from thyroid follicles leading to a transient hyperthyroid state.</li>
+<li>Older adults are less likely than younger adults to present with classical symptoms of goiter, tremor, anxiety, heat intolerance, and hyperphagia but more likely to present with atrial fibrillation and weight loss (Box 57.2). The best first test is serum TSH which should be low in cases of hyperthyroidism due to negative feedback from excess T4 and T3.</li>
+<li>While less common in older adults as compared to younger patients, hospitalization for thyroid storm is associated with a higher rate of mortality in older adults.</li>
+<li>Treatment is indicated in all adults with TSH &lt;0.1 given evidence that there is a higher risk of cognitive disorders, atrial fibrillation, fracture, and increased overall mortality without treatment. It is important to note in adults over age 65 that, even with mildly low TSH values (0.1 to the lower limit of the reference range), these cardiovascular and overall mortality risks appear to remain elevated and treatment should strongly be considered for patients over age 65 even if the TSH is mildly low.</li>
+<li>In cases of excess thyroid hormone production such as Graves’ disease or toxic thyroid nodule(s), initiation of antithyroid medication such as methimazole is the preferred initial treatment.</li>
+<li>Prior to the restoration of a euthyroid state by antithyroid medications, beta blockers can be temporarily used to ameliorate hyperadrenergic symptoms, and propranolol in particular can also reduce the conversion of T4 to the more biologically active T3.</li>
+<li>After radioactive iodine treatment, the patient must be monitored for the appearance of hypothyroidism.</li>
+<li>For patients who cannot tolerate antithyroid medication, radioactive iodine, or who have large toxic thyroid nodules, surgical referral is appropriate.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Nonthyroidal illness, screening, surgery · pp. 629–630</strong></p>
+<ul>
+<li>Current evidence, however, suggests that critically ill individuals may undergo a transient state of alterations in thyroid hormone levels characterized principally by low TSH and T3 and low to low-normal serum T4 during periods of physiologic stress, as part of physiologic adaptations to severe illness. Thyroid function tests typically normalize within 4–6 weeks after recovery from severe illness.</li>
+<li>Many will have a low concentrations of T3 with normal-to-low concentrations of TSH and T4, an entity currently termed nonthyroidal illness syndrome.</li>
+<li>Repeating the laboratory test after resolution of his acute illness in 2–4 weeks will help determine if there is genuine thyroid deficiency.</li>
+<li>Expert panels have not reached a consensus on screening for thyroid dysfunction among the general population (see •BOX 57.3 Indications to Consider Thyroid Dysfunction Screening in Asymptomatic Older Adults Adrenal insufficiency History of autoimmune disease History of radiation therapy to the thyroid or neck History of psychiatric or cognitive disorders such as depression or dementia First-degree relative with autoimmune disease Use of amiodarone or lithium Dyslipidemia Prolonged QT interval on ECG Hypertension Congestive heart failure Cardiac arrhythmia Box 57.3).</li>
+<li>In patients with a prior history of thyroid disease, a preoperative TSH test should be done to help optimize treatment before surgery, because the presence of thyroid dysfunction may complicate surgical procedures and outcomes postoperatively.</li>
+<li>For patients with hypothyroidism, the optimal preparation period before elective surgery should range from 2 to 4 weeks.</li>
+<li>Postoperatively, if the patient is unable to take levothyroxine for more than 5 days, intravenous levothyroxine should be given at a dose between 60% and 80% of the oral dose.</li>
+<li>For those patients who are undergoing thyroidectomy, antithyroid treatment with thionamides should be discontinued.</li>
+</ul>
 </div>

@@ -462,7 +462,7 @@ Inpatient palliative care use in acute MI rose from 0.2% (2002) to 3.0% (2016). 
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
 <h3 id="hams-ch42">Ham's chapter 42: Coronary Artery Disease and Atrial Fibrillation</h3>
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
@@ -470,4 +470,55 @@ Inpatient palliative care use in acute MI rose from 0.2% (2002) to 3.0% (2016). 
 <tr><td>Pretest probability and LBBB</td><td>Pretest probability: low ≤20%, intermediate 20%–70%, high &gt;70% (p. 1137); nuclear perfusion or stress echocardiography for LBBB (p. 1138).</td><td>Pretest probability: very low under <strong>5%</strong>, low up to <strong>10%</strong>, medium up to <strong>80%</strong>, high beyond; nuclear perfusion suits LBBB better than echocardiography; normal stress test predicts <strong>1%–2%</strong> annual events (Ham's p. 441).</td></tr>
 </tbody>
 </table>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch42_box-42-1_e8953505.webp" alt="Box 42.1"><figcaption>Box 42.1 (Ham's p. 438)</figcaption></figure>
+<figure><img src="hams8e_ch42_box-42-2_2f9361c7.webp" alt="Box 42.2"><figcaption>Box 42.2 (Ham's p. 439)</figcaption></figure>
+<figure><img src="hams8e_ch42_box-42-3_a0bf8dbd.webp" alt="Box 42.3"><figcaption>Box 42.3 (Ham's p. 440)</figcaption></figure>
+<figure><img src="hams8e_ch42_table-42-1_a9e2fda3.webp" alt="Table 42.1"><figcaption>Table 42.1 (Ham's p. 441)</figcaption></figure>
+<figure><img src="hams8e_ch42_box-42-4_b45376ca.webp" alt="Box 42.4"><figcaption>Box 42.4 (Ham's p. 442)</figcaption></figure>
+<figure><img src="hams8e_ch42_box-42-5_5030061e.webp" alt="Box 42.5"><figcaption>Box 42.5 (Ham's p. 443)</figcaption></figure>
+<figure><img src="hams8e_ch42_figure-42-1_e5289b71.webp" alt="Figure 42.1"><figcaption>Figure 42.1 (Ham's p. 445)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Risk factors in older adults · pp. 437–439</strong></p>
+<ul>
+<li>Pooled studies have shown that smoking cessation has been associated with a 36% relative risk reduction of death, with health benefits during the first few years of smoking abstinence.</li>
+<li>Risk calculators use multivariable models to derive a risk estimate, though few of these incorporated older adults in the derivation cohort (Box 42.1).</li>
+<li>Secondary analysis of these data ascribes a similar to even greater treatment effect in older adults, who are often undertreated with lipid-lowering therapy as compared to younger patients.</li>
+<li>Older adults may also experience greater functional decline from statin-related side effects, including muscle weakness, musculoskeletal injuries and pain, arthropathies, and sleep difficulty.</li>
+<li>In older adults without decompensated HF or significant renal failure (estimated glomerular filtration rate &lt;45 mL/min), metformin is often initially prescribed in combination with lifestyle recommendations.</li>
+<li>In those patients with DM and CAD, the addition of novel agents, including sodium-glucose cotransporter (SGLT) inhibitors and glucagon-like peptide-1 receptor agonists (GLP-1RAs), have shown a reduction in adverse CV events and is recommended to be used in eligible patients.</li>
+<li>A note of caution regarding SGLT inhibitors is related to reports of euglycemic ketoacidosis when these medications are continued in the absence of adequate oral food intake, such as hospitalized patients undergoing medical procedures, older adults with concurrent acute medical illnesses, or postoperative patients.</li>
+<li>Symptoms may be subtle but could include anorexia, nausea, vomiting, or dyspnea.</li>
+<li>In a cohort of older adults with CAD undergoing PCI, one-fifth had depressive symptoms, and moderate/high depressive symptom severity was associated with nearly twofold increased risk of mortality (HR 1.90; 95% CI 1.02–3.53; P = .043).</li>
+<li>Psychosocial stressors may coexist with CV disease, and screening for depressive symptoms with the Patient Health Questionnaire in patients with CAD has been recommended.</li>
+<li>A stepwise strategy for smoking cessation using special programs and pharmacotherapy is recommended (LOE: B) Immunizations An annual influenza vaccine is recommended for patients with CAD (LOE: B) RecommendationsfortheBPtreatmentthresholdmaychangebasedonrecentliteratureshowing thebenefitsofintensiveBPcontrol.CADCoronaryarterydisease;LOElevelofevidence. asymptomatic, the treatment objective is to lower CV risk by aggressively treating risk factors.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Stable ischaemic heart disease · pp. 440–441</strong></p>
+<ul>
+<li>The categorization of other symptoms of symptomatic CAD, such as fatigue, dizziness, or nausea, as ‘atypical’ has been discouraged, as these symptoms may accompany more traditional descriptions, and may be more likely seen among women or older adults.</li>
+<li>Most stress imaging studies have good test operating characteristics, with sensitivity and specificity ranges of 75%– 85%, and the selection of test type depends more often on clinical factors than on the superiority of one technique over another.</li>
+<li>Although a negative (i.e., normal) stress test suggests a low event rate (1%–2%) in the subsequent year, certain populations, such as those with diabetes mellitus or multiple chronic conditions, may have higher event rates.</li>
+<li>Adenosine or dipyridamole should be used with caution in patients with reactive airways disease or preexisting atrioventricular block.</li>
+<li>Short-acting dihydropyridine CCBs may elicit re-flex tachycardia and exacerbate anginal symptoms.</li>
+<li>Long-acting nitrates are used when angina remains uncontrolled with BBs and/or CCBs.</li>
+<li>Ranolazine does not exert significant changes to heart rate or blood pressure.</li>
+<li>Mechanistically, it blocks the late sodium current and reduces cellular calcium overload.</li>
+<li>Caution with CCBs and simvastatin given CYP3A4 metabolism BBBeta-blocker;CCBcalciumchannelblocker;EFejectionfraction;LDLlow-densitylipoprotein;LOElevelofevidence;MImyocardialinfarction.</li>
+<li>The ISCHEMIA trial was a strategy study that compared initial OMT versus initial coronary revascularization in patients with SIHD and moderate or severe ischemia on functional testing and did not observe an advantage with initial revascularization with respect to ischemic events or survival when compared to medical therapy, similar to previous landmark studies on this topic.</li>
+<li>PCI would be favored for less complex disease where dual anti-platelet therapy (aspirin + P2Y12 inhibitor) can be tolerated.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Acute coronary syndromes · pp. 442–446</strong></p>
+<ul>
+<li>If the diagnosis is uncertain, hsTn testing at 6 hours postpresentation (time = 6 hours) is recommended.</li>
+<li>Supplemental oxygen is only necessary for hypoxic patients aAttentiontodosingofantithromboticmedicationsisessentialinolderadults,asdatasuggests excessdosingisoftenperformedandleadstoworseoutcomes. bOwingtohigherratesofbleeding,theP2Y12inhibitorprasugrelisnotrecommendedinolder adults≥yearsofage,patientswithpriorstrokeorTIA,orlowbodyweight(&lt;kg),andis notadministeredbeforecoronaryangiography. were even greater when the cohort of patients ≥75 years of age was studied, showing a 56% relative risk reduction in death or MI.</li>
+<li>A secondary analysis of older adults ≥65 years of age with UA/NSTEMI from the TACTICS- TIMI 18 trial comparing early invasive versus initial conservative strategies demonstrated a lower risk of death or MI at 6 months with the early invasive strategy (8.8% vs. 13.6%; P = .018), translating to nearly 40% relative risk reduction.</li>
+<li>In the APEX-AMI study, age was the strongest independent pre-dictor of 90-day mortality in STEMI patients referred for primary PCI (HR 2.07 per 10-year increase in age; 95% CI 1.84–2.33).</li>
+<li>Although there has been a gradual decrease in STEMI rates as compared to an increase in UA/NSTEMI, likely reflecting the demographic shift in CAD patients, STEMI still accounts for up to 1/3 of acute MI admissions and carries substantial morbidity and mortality.</li>
+<li>It may also be preferred in older adults who may carry a higher bleeding risk from fibrinolysis.</li>
+<li>The type of reperfusion delivered is less important than the goal of providing any form of reperfusion to all eligible STEMI patients.</li>
+<li>Despite previous data showing benefits in patients treated with IV glycoprotein IIb/IIIa inhibitors for NSTEMI, more recent studies showed a tendency for these agents to be excessively dosed in older adults, resulting in more bleeding, and less benefit when applied ‘upstream’ to PCI.</li>
+<li>Shorter durations of dual-antiplatelet therapy can be considered in older adults at higher bleeding risk, with early deescalation to single antiplatelet therapy to mitigate bleeding risk.</li>
+<li>Radial artery access, as compared to femoral artery access, has been associated with reduced risk of bleeding, fewer transfusions, and perhaps, because of this, better survival.</li>
+<li>Current practice guidelines recommend clopidogrel and aspirin for a minimum of 1 year after PCI for patients treated during an ACS.</li>
+<li>Low-dose aspirin would be recommended indefinitely in the post-PCI patient, unless they are also being treated with a chronic anticoagulant (vitamin K antagonist or direct oral anticoagulant), such as for atrial fibrillation, in which case the antiplatelet agent would be discontinued after 1 year, and the oral anticoagulant would be continued as a single agent.</li>
+</ul>
 </div>

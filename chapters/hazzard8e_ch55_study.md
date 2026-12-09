@@ -717,7 +717,7 @@ In sarcopenia, training at **60% to 80% of one-repetition maximum (1RM)**, 2 to 
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
 <h3 id="hams-ch15">Ham's chapter 15: Rehabilitation</h3>
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
@@ -730,4 +730,115 @@ In sarcopenia, training at **60% to 80% of one-repetition maximum (1RM)**, 2 to 
 Femoral-neck arthroplasty (rather than capsule-sparing intertrochanteric nail-screw) (Ham's 8e, p. 140–141)?
 yes: Hold hip precautions ~4–6 wk: abduction cushion, raised seat, dressing aids (Ham's 8e, p. 140–141)
 no: Joint capsule spared; skip hip dislocation precautions (Ham's 8e, p. 140–141)</code></pre>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch15_table-15-1_51d3e2fb.webp" alt="Table 15.1"><figcaption>Table 15.1 (Ham's p. 137)</figcaption></figure>
+<figure><img src="hams8e_ch15_table-15-2_f1cef5b6.webp" alt="Table 15.2"><figcaption>Table 15.2 (Ham's p. 139)</figcaption></figure>
+<figure><img src="hams8e_ch15_table-15-3_f4511c38.webp" alt="Table 15.3"><figcaption>Table 15.3 (Ham's p. 140)</figcaption></figure>
+<figure><img src="hams8e_ch15_table-15-4_3fa129e8.webp" alt="Table 15.4"><figcaption>Table 15.4 (Ham's p. 140)</figcaption></figure>
+<figure><img src="hams8e_ch15_figure-15-2_43f5fe55.webp" alt="Figure 15.2"><figcaption>Figure 15.2 (Ham's p. 141)</figcaption></figure>
+<figure><img src="hams8e_ch15_figure-15-1_a98b1cb2.webp" alt="Figure 15.1"><figcaption>Figure 15.1 (Ham's p. 141)</figcaption></figure>
+<figure><img src="hams8e_ch15_table-15-5_f6c92072.webp" alt="Table 15.5"><figcaption>Table 15.5 (Ham's p. 142)</figcaption></figure>
+<figure><img src="hams8e_ch15_table-15-6_b0fe9a52.webp" alt="Table 15.6"><figcaption>Table 15.6 (Ham's p. 142)</figcaption></figure>
+<figure><img src="hams8e_ch15_figure-15-5_68da744a.webp" alt="Figure 15.5"><figcaption>Figure 15.5 (Ham's p. 143)</figcaption></figure>
+<figure><img src="hams8e_ch15_figure-15-3_1a84ea34.webp" alt="Figure 15.3"><figcaption>Figure 15.3 (Ham's p. 143)</figcaption></figure>
+<figure><img src="hams8e_ch15_figure-15-4_cdb5b80b.webp" alt="Figure 15.4"><figcaption>Figure 15.4 (Ham's p. 143)</figcaption></figure>
+<figure><img src="hams8e_ch15_table-15-7_9a5ba69d.webp" alt="Table 15.7"><figcaption>Table 15.7 (Ham's p. 144)</figcaption></figure>
+<figure><img src="hams8e_ch15_figure-15-6_d4e40339.webp" alt="Figure 15.6"><figcaption>Figure 15.6 (Ham's p. 145)</figcaption></figure>
+<figure><img src="hams8e_ch15_figure-15-7_6376f784.webp" alt="Figure 15.7"><figcaption>Figure 15.7 (Ham's p. 146)</figcaption></figure>
+<figure><img src="hams8e_ch15_figure-15-8_21383a6d.webp" alt="Figure 15.8"><figcaption>Figure 15.8 (Ham's p. 147)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Functional assessment · pp. 138–139</strong></p>
+<ul>
+<li>It includes seven self-care and six mobility items, each scored for the patient’s level of need for assistance from 1 (dependent) to 6 (independent)—the total score thus ranges from 13 (dependent in all items) to 78 (independent in all items) (Table 15.2).</li>
+<li>The helper assists only before or following the activity The helper provides verbal cues and/or touching, steadying, or contact guard assistance as the patient completes the activity 3. Partial/moderate assistance The helper does less than half of the effort.</li>
+<li>Supervision or touching assistance 2. Substantial/maximal assistance The helper does more than half of the effort The total score ranges from 13 to 78.</li>
+<li>Helper lifts, holds, or supports trunk or limbs, but provides less than half of the effort 1. Dependent The helper does ALL of the effort.</li>
+<li>Or the assistance of two or more helpers is required for the patient to complete the activity patient’s motivation and functional goals may also influence the site of postacute rehabilitation.</li>
+<li>The The ability to move from lying on the back to sitting on the side of the bed with feet flat on the floor, and with no back support Sit to stand The ability to come to a standing position from sitting in a chair, wheelchair, or on the side of the bed Chair/bed-to-chair transfer The ability to safely transfer to and from a bed to a chair (or wheelchair) Walking Once standing, the ability to walk at least 10 feet. Additional measures for walking 50 feet with two turns and walking 150 feet 6.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Hip fracture · pp. 140–141</strong></p>
+<ul>
+<li>The primary blood supply for the head of the femur is through the femoral neck and can be compromised with a fracture through the neck region.</li>
+<li>Equipment—rolling walker for now—to be determined closer to discharge Lives alone, family out of state—will need to clarify the degree to which they can help and the patient’s ability to pay for home health aides if needed Rehabilitation goals Return to living independently, with modifications to home or relocation if necessary • Fig. 15.1 ‘Hip kit’: sock aid, dressing hook, sponge, and reacher. replacement of the femoral head and neck with a hemiarthroplasty, and if the acetabulum is degenerated, a total joint arthroplasty.</li>
+<li>Hemiarthroplasty or total joint arthroplasty requires opening the joint capsule, which can lead to hip dislocations.</li>
+<li>For the next 4–6 weeks, she has restrictions on her movements that could lead to a posterior hip dislocation.</li>
+<li>Hip fracture patients with hemiarthroplasty or total joint arthroplasty postrepair instructions include no flexion of the hip past 90 degrees, crossing of legs, and no leg internal rotation.</li>
+<li>Functionally, the patient will be unable to bend down to put on socks and shoes or stand up from a low bed or toilet seat because these actions will cause the hip flexion to be past 90 degrees.</li>
+<li>When in bed, she may need a triangular abduction pillow to prevent leg adduction.</li>
+<li>She may need an elevated toilet seat and handlebars to assist in maintaining precautions.</li>
+<li>Scheduling an analgesic approximately 30 minutes before therapy is frequently helpful.</li>
+<li>Anticoagulation using low-molecular-weight heparin, aspirin, or an oral anticoagulant such as apixaban or rivaroxaban can be used. For some low-risk patients, aspirin may be an acceptable option, with ongoing close monitoring for signs or symptoms of VTE. • Fig. 15.2 Rolling walkers.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Stroke rehabilitation · pp. 142–144</strong></p>
+<ul>
+<li>Blood pressure goals during acute hospitalization for ischemic stroke remain controversial ; however, systolic blood pressures &gt;200 mmHg may prevent the patient from participating in therapy, and cautious reduction is reasonable to facilitate rehabilitation.</li>
+<li>This often begins by using a fixed handrail, then progressing to a hemiwalker, which has a large base of support but is difficult to advance forward because of its size (Fig. 15.3).</li>
+<li>With training, she may be able to walk with a more maneuverable four-point or single-point cane (Fig. 15.4).</li>
+<li>Hypotonicity presents as lower extremity weakness with instability at the knee and foot drop because of difficulty Term Case Example Intervention Impairment Left MCA stroke with right hemiplegia, expressive aphasia, dysphagia Primary stroke treatments and secondary stroke prevention Physical, occupational, and speech therapy.</li>
+<li>They will also have difficulty initiating a step because of weakness in the hip flexors.</li>
+<li>The extension pattern presents as overexcitation of the extensor muscles, so the patient may have difficulty bending the knee when taking a step and foot drop because of strong plantar flexors.</li>
+<li>A flexion pattern presents oppositely, so the patient will have difficulty extending the knee to put weight on it and will have anterior hip tightness. • Fig.15.5Ankle-footorthoses.</li>
+<li>An AFO can help Mrs. Walker’s gait in two ways—it can assist in dorsiflexion of the foot to prevent the toe from contacting the ground during the swing phase and provide plantar flexion assistance during the stance phase, which provides a force that pushes the knee posteriorly to help prevent the knee from buckling. A KAFO can provide additional support around the knee to increase stability (Fig. 15.5).</li>
+<li>The decision as to the exact type of orthotic to prescribe is best done in a team approach with the rehabilitation physician, physical therapist, and orthotist.</li>
+<li>Symptoms of oral dysphagia include pocketing of food or liquid, reduced mastication, and difficulty with oral secretion management. Symptoms of pharyngeal dysphagia include coughing or clearing of the throat with swallowing, a change in respiration with swallowing, and a wet vocal quality.</li>
+<li>For high-risk patients, visual examination of swallowing mechanics using a modified barium swallow with fluoroscopy or fiberoptic endoscopic visualization of the swallowing structures in the throat can be sensitive tests to rule out aspiration and help guide safe food and liquid consistencies.</li>
+<li>Patients who are unable to swallow any food or liquid without aspiration may need to consider alternative means of nutrition, such as a gastrostomy tube.</li>
+<li>A speech-language pathologist can use various techniques, including melodic intonation therapy (which can use melody and rhythm to improve spoken language) and vision action therapy (which teaches the use of hand gestures for communication). Severe cases may need assistive devices, such as picture and symbol communication boards and specialized electronic devices, many of which are now available on mobile application-based technology.</li>
+<li>The rehabilitation physician would evaluate the patient to rule out urinary tract infection, detrusor instability, and urinary retention.</li>
+<li>Occupational therapy would focus on toilet transfers and toileting skills, whereas speech therapy may work on enhanced communication skills for the aphasic patient to indicate toileting needs.</li>
+<li>Intense interprofessional rehabilitation in an IRF maximized her neurologic gains, which mostly occur in the first 2 months after a stroke.</li>
+<li>Patients older than 85 years are more likely to become dependent for ADLs if they have premorbid dependence, hemiplegia, and cognitive impairments.</li>
+<li>Older patients with these less favorable prognostic factors may often be more appropriate for subacute rehabilitation in a SNF for prolonged but less intense therapy, with the potential that many will transition to long-term care.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Spasticity and hemiplegic shoulder · pp. 144–145</strong></p>
+<ul>
+<li>Spasticity is an upper motor neuron syndrome defined as a velocity-dependent increase in stretch reflexes that may lead to overactivity of a muscle.</li>
+<li>Consequences of untreated spasticity include pain, diminished function because of difficulties in 1 Slight increase in muscle tone, manifested by a catch and release at the end of range of motion (ROM) 1+ Slight increase in muscle tone, manifested by a catch, followed by minimal resistance throughout the remainder of the ROM • Fig.15.6GivMohrsling. positioning and movement, and the development of contractures and pressure ulcers.</li>
+<li>Other rehabilitation settings, such as skilled nursing facilities and home health therapy, provide multidisciplinary therapy but may be less coordinated than inpatient rehabilitation. 15.7 Modified Ashworth Scale (Spasticity Grading) Grade Definition 0 No increase in tone 2 More marked increase in tone, but affected limb is easily flexed 3 Considerable increase in tone; passive movement is difficult 4 Affected part rigid Mrs. Walker (Part 2) Mrs. Walker’s rehabilitation progress results in sufficient functional recovery so that she can return home for the next phase of her rehabilitation.</li>
+<li>The differential diagnostic possibilities for poststroke shoulder pain include shoulder subluxation, bursitis/tendinitis, adhesive capsulitis, and neurogenic pain or reflex sympathetic dystrophy.</li>
+<li>Therapeutic interventions may include ROM exercises, gentle mobilization, facilitation of agonist motions, massage, shoulder taping, and arm supports to prevent subluxation, such as a hemilap tray on the wheelchair and a GivMohr or similar supportive sling that supports the hemiplegic arm while avoiding shoulder internal rotation contractures (Fig. 15.6).</li>
+<li>Additional interventions may include topical and oral pain medications or corticosteroid injections.</li>
+<li>Spasticity may be helped by oral medications, such as baclofen, tizanidine, or diazepam; however, all of these medications can have central nervous system effects that can lead to sedation and falls.</li>
+<li>As an alternative, targeted neuromuscular blockade of selected spastic muscles using botulinum toxin injections has been shown to improve tone and upper extremity activity capacity after stroke; however, the effects only last 12 weeks, repeat injections are needed, and the treatment is expensive.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Cardiac and pulmonary rehabilitation · p. 145</strong></p>
+<ul>
+<li>Cardiac rehabilitation decreases cardiovascular mortality and hospital admissions and improves health-related quality of life.</li>
+<li>Cardiac rehabilitation usually involves three phases: Phase 1 includes graded exercises to improve basic mobility and self-care skills in the hospital to ensure the patient is stable and that it is appropriate to return home; Phase 2 consists of outpatient monitored exercise and risk factor reduction in a multidisciplinary structured program; and Phase 3 is the maintenance program.</li>
+<li>Lifestyle education includes a review of a patient’s dietary and physical activity habits, along with psychosocial counseling that evaluates issues such as depression, anxiety, social/family, and sexual function that may affect rehabilitation and well-being.</li>
+<li>The physical exercise training component of cardiac rehabilitation typically starts with a treadmill stress test to rule out ongoing ischemia and malignant dysrhythmias, and to establish a baseline level of cardiopulmonary fitness and maximum heart rate.</li>
+<li>Progressive cardiopulmonary exercise is central to pulmonary rehabilitation—although intrinsic lung function may not improve, pulmonary rehabilitation improves symptoms, exercise performance, and quality of life in persons with COPD.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Lower-extremity amputation · p. 146</strong></p>
+<ul>
+<li>A limb protector should be prescribed to protect the healing incision from inadvertent trauma in the event of a fall. Limb protectors can also be used in bed to promote knee extension, as knee flexion contractures can make fitting and walking with a prosthesis difficult.</li>
+<li>Phantom sensation and pain can often be tempered by massaging or tapping the residual limb, compression, or using neuropathic pain medications such as gabapentin or nortriptyline.</li>
+<li>For incisional pain, caution should be used with narcotics that can lead to delirium.</li>
+<li>Edema in the residual limb can be controlled with elastic wraps or shrinker socks because excess edema can impair wound healing and exacerbate pain.</li>
+<li>Proper teaching about the use of elastic wraps is important because these bandages can inadvertently ‘choke’ the limb if applied inappropriately. Shrinker socks can be worn continuously to help control edema and shape the residual limb to receive a prosthesis.</li>
+<li>The patient’s ability to stand on one leg, cardiopulmonary fitness to walk with an assistive device, and intact cognition are predictors of potential walking ability with a prosthesis.</li>
+<li>Compared with a non-amputee patient, a person with a BKA requires 40% more energy to walk, whereas a person with an AKA requires up to 100% more energy.</li>
+<li>Because of these energy costs, it is rare to see a very old or debilitated person walk with an AKA or bilateral lower limb amputation.</li>
+<li>Other options to consider in a wheelchair are elevating leg rests for knee contracture prevention and edema control, detachable armrests to facilitate slide-board transfers, a proper seat cushion to prevent pressure ulcers, a customizable seat back to compensate for postural deformities, and a lightweight frame and components to allow easier propulsion for the patient and caregivers.</li>
+<li>Patients who do not have the strength or endurance to propel a manual wheelchair may benefit from a power wheelchair, provided they have sufficient cognitive abilities and arm dexterity to use a joystick.</li>
+<li>Power scooters are a less expensive option that may be lighter and easier to transport and disassemble, but scooters have a larger turning radius, making them difficult to operate in tight spaces. Seating is usually less customizable, and transfers in and out of scooters are more difficult than wheelchairs (Fig. 15.8).</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Prevention and prehabilitation · p. 147</strong></p>
+<ul>
+<li>The Centers for Disease Control and Prevention has developed the Stopping Elderly Accidents, Deaths, and Injuries Initiative (STEADI) for use in primary care practices to help screen for falls and determine an appropriate course of care (see Web Resources).</li>
+<li>Otago is an evidence-based home exercise program provided by PTs for frail adults that has proven to significantly decrease fall risk.</li>
+<li>Community-based organizations, such as senior centers, YMCAs, and Park and Recreation programs, also offer evidence-based fall prevention programs, such as A Matter of Balance, Stepping On, Tai Ji Quan: Moving for Better Balance, YMCA Moving for Better Balance, and others (see Web Resources for the National Council on Aging National Falls Prevention Resource Center website) (also see Chapter 27).</li>
+<li>Patients planning elective hip or knee replacements can also benefit from rehabilitation therapy before the surgical procedure.</li>
+<li>ROM and strength are important predictors of post-operative outcomes for total hip and knee replacements.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Vestibular disorders and Parkinson disease · p. 148</strong></p>
+<ul>
+<li>Vestibular rehabilitation is most likely to be beneficial in the case of unilateral peripheral vestibular disorders, but at least anecdotally, it may have some benefit in bilateral peripheral disorders and central vestibular disorders as well.</li>
+<li>These programs use a variety of techniques, but typically promote activities that trigger vertigo in a safe environment to encourage central adaptation, train the person to use alternative visual-spatial clues, and encourage activity to combat the ‘fear of falling’ (see also Chapter 23).</li>
+<li>Moderate- to vigorous-intensity activity, including cardiovascular, progressive resistance, balance, and stretching exercises, early in diagnosis and continued as the disease progresses, is beneficial.</li>
+<li>Dual-task activities, facilitation techniques, and rhythmic activities such as Tai Chi and boxing may slow the progression of symptoms.</li>
+<li>It is therefore appropriate for rehabilitation therapy to be engaged with a patient with Parkinson disease multiple times over the course of the illness.</li>
+<li>LSVT LOUD focuses on improving speech volume, whereas LSVT BIG focuses on improving fine and large muscle movement. There is significant evidence supporting the effectiveness of these programs, and they are frequently prescribed by neurologists specializing in movement disorders.</li>
+<li>The LSVT programs may also be effective in some other disorders, including stroke and atypical Parkinsonian syndromes.</li>
+<li>The U Step Neuro Walker incorporates a laser line and a metronome into a rolling walker that can be used for physical therapy or home use.</li>
+</ul>
 </div>

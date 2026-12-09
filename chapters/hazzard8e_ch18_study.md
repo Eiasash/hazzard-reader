@@ -374,7 +374,7 @@ Burdensome transfers correlate with feeding tubes, ICU stays, and stage IV press
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
 <h3 id="hams-ch09">Ham's chapter 9: Hospital Care</h3>
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
@@ -383,4 +383,20 @@ Burdensome transfers correlate with feeding tubes, ICU stays, and stage IV press
 <tr><td>Transitional care coach role</td><td>Both Coleman's and Naylor's programs use posthospital home visits with a <strong>nurse practitioner</strong> (p. 258)</td><td>Coleman transition coach is <strong>usually a nurse, social worker, or community health worker</strong> (Ham's p. 81)</td></tr>
 </tbody>
 </table>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch09_table-9-1_3648f874.webp" alt="Table 9.1"><figcaption>Table 9.1 (Ham's p. 70)</figcaption></figure>
+<figure><img src="hams8e_ch09_table-9-5_dab6549c.webp" alt="Table 9.5"><figcaption>Table 9.5 (Ham's p. 82)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Readmissions · pp. 70–81</strong></p>
+<ul>
+<li>Among older adults readmitted within 30 days, age greater than 80 years, depression, and poor patient education on discharge are all linked to higher rates of unplanned readmission.</li>
+<li>Up to 25% of hospital readmissions are preventable with multidisciplinary, interprofessional communication, discussion with the patient and family members, assessment of a patient’s readiness for discharge, caregiver education, prompt follow-up arranged with a PCP, and accurate medication reconciliation as key opportunities for improvement.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Transitional care programs · p. 81</strong></p>
+<ul>
+<li>Project BOOST also includes utilization of the 8P Screening Tool to help identify patients at the highest risk for postdischarge adverse events.</li>
+<li>The PArTNER framework adds two supports: a community health worker acting as a patient navigator and a peer coach offering telephone support. Initial data did not show a clear benefit, but additional studies are ongoing.</li>
+<li>The Naylor Transitional Care Model involves interdisciplinary care coordination of master’s degree-equipped advanced practice nurses (APNs) working with discharging physicians to provide up to 12 weeks of discharge support to medically complex and high-cost patients.</li>
+<li>Similar to the Naylor Model, the Coleman Care Transitions Intervention seeks to empower patients through one hospital visit and one home visit by a ‘transition coach.’ An empowered patient is encouraged to have increased knowledge of medication management, follow-up plans, knowledge of disease-specific ‘red flags’ that suggest worsening conditions, and enhanced personal record-keeping.</li>
+<li>The designated transition coach, who is usually a nurse, social worker, or community health worker with added training, works with patients to prevent unplanned readmissions of medically complex older adults and improve care transitions.</li>
+</ul>
 </div>

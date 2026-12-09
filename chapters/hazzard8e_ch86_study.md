@@ -496,3 +496,33 @@ Past-exam questions linked to this chapter (2): [December 2021 Q39](?chapter=ban
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+<h3 id="hams-ch45">Ham's chapter 45: Geriatric Gastroenterology: A Case-Based Approach</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Drug-induced liver injury · p. 479</strong></p>
+<ul>
+<li>Studies indicate that DILI accounts for approximately 10%–20% of acute liver injury cases in the general population, and its incidence may be higher in older adults due to altered drug metabolism and comorbidities.</li>
+<li>Documenting the onset of symptoms relative to drug use is crucial for diagnosing DILI.DILI does not always have to immediately follow the use of an offending agent; there can be as much as a six-month lag between the offending agent and detection of liver injury. Furthermore, DILI is not always dose-dependent, and even one dose can cause a DILI.</li>
+<li>This case emphasizes that no antibiotic, even for a short course, is completely benign, and adverse effects should be considered even after a significant delay.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>MASLD · p. 480</strong></p>
+<ul>
+<li>MASLD affects about 25%–30% of the general population globally, with even higher rates in individuals aged 65 years and older.</li>
+<li>MASH is a more severe form of MASLD characterized by inflammation and fibrosis, and occurs in about 20%–30% of MASLD patients.</li>
+<li>Serum fibrosis markers like FIB-4, AST-to-Platelet Ratio Index (APRI), or enhanced liver fibrosis (ELF) scores can provide information on fibrosis severity.</li>
+<li>Ultrasound is the first-line imaging modality for detecting hepatic steatosis. Transient elastography provides a high-quality noninvasive estimate of liver stiffness and fibrosis severity.</li>
+<li>Even 5% weight loss focused on a decrease in visceral adiposity can reverse liver stress significantly.</li>
+<li>Therefore, in the modern era, pharmacologic options, such as glucagon-like peptide-1 (GLP-1) receptor agonists or pioglitazone, should be considered for patients with type 2 diabetes and evidence of liver inflammation.</li>
+<li>Monitoring of MASH should also involve assessment for progression, especially in older adults, where fibrosis progression may be accelerated, but monthly checks of LFTs are not necessary. For patients with advanced fibrosis, metabolic therapies like resmetirom may be used with increased frequency, but referral to a hepatologist would be advised for consideration.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Obstructive jaundice · p. 481</strong></p>
+<ul>
+<li>In this age group, malignancies such as cholangiocarcinoma and pancreatic cancer account for the majority of cases of obstructive jaundice.</li>
+<li>Gallstones are also a frequent cause, with studies indicating that up to 10%–15% of older adults with symptomatic gallstone disease may develop obstructive jaundice.</li>
+<li>Weight loss and anorexia may point toward malignancy, while intermittent jaundice is more characteristic of gallstones. Primary biliary cirrhosis is an autoimmune etiology that should be considered in an older woman with cholestasis; however, it often presents with fatigue and pruritus, and not obstructive jaundice.</li>
+<li>On physical examination, findings such as icterus, hepatomegaly, or a palpable gallbladder (Courvoisier’s sign) may suggest malignancy.</li>
+<li>In the case of suspected malignancy, tumor markers such as CA 19-9 (for pancreatic cancer) may be assessed.</li>
+</ul>
+</div>
