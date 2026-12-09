@@ -5359,7 +5359,7 @@ document.addEventListener('touchmove',event=>{
 },{capture:true,passive:true});
 function handleEdgeTap(clientY,target){
   if(!topBarHidden)return;
-  if(target?.closest?.('input,textarea,select,.mcq-docked-actions,#highlightEditor,#markBar,#fastScroll'))return;
+  if(target?.closest?.('button,a[href],summary,label,input,textarea,select,[role=button],[role=link],.mcq-docked-actions,#highlightEditor,#markBar,#fastScroll'))return;
   const now=performance.now();
   if(now-lastEdgeTapAt<40)return;
   const vvTop=visualViewport?.offsetTop||0;

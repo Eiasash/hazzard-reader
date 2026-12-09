@@ -139,6 +139,15 @@ window.HazzardSimulation = (() => {
     const host=document.createElement('section');host.id='mcqViewport';host.hidden=true;host.setAttribute('aria-label','Past exams');viewport.append(host);
     let all=[],loaded=false,busy=false,error='',setup=false,reviewing=!!history.state?.hazzardSimulationSearch,gridOpen=false,gridFilter='all',confirmSubmit=false,exitAttempt=null,selectedSitting='',duration='240',custom='240',examRefs=null,loadingRefs=false,tocChapters=[];
     const place=HazzardMCQ.readPracticePlace();let restoringPlace=true;
+    let resultPlace=null;
+    function rememberResults(){
+      resultPlace={session:read().session?.id,scroll:host.scrollTop,chapters:new Set([...host.querySelectorAll('.sim-result-chapter[open]')].map(group=>group.dataset.chapter))};
+    }
+    function restoreResults(){
+      if(!resultPlace||resultPlace.session!==read().session?.id)return;
+      for(const group of host.querySelectorAll('.sim-result-chapter'))group.open=resultPlace.chapters.has(group.dataset.chapter);
+      host.scrollTop=resultPlace.scroll;
+    }
     function remember(){if(!loaded||!controller.active||viewport.hidden||restoringPlace)return;const session=read().session;HazzardMCQ.rememberPractice('simulation',{id:session?.ids[session.position]||null,scroll:host.scrollTop,sessionId:session?.id||null,setup,reviewing,gridOpen});}
     listen(host,'scroll',remember,{passive:true});
     listen(host,'click',e=>{if(e.target.closest('a[href]'))remember();else if(!e.target.closest('[data-cross]'))queueMicrotask(remember);});
@@ -337,7 +346,7 @@ window.HazzardSimulation = (() => {
       }
       if(b.dataset.simGridFilter){gridFilter=b.dataset.simGridFilter;render();host.scrollTop=y;if(gridOpen)scrollGridToCurrent();return;}
       if(b.hasAttribute('data-result-slot')){
-        reviewing=true;edit(s=>{s.position=Number(b.dataset.resultSlot);},true);render();host.scrollTop=0;return;
+        rememberResults();reviewing=true;edit(s=>{s.position=Number(b.dataset.resultSlot);},true);render();host.scrollTop=0;return;
       }
       if(!action&&b.dataset.choice===undefined&&b.dataset.slot===undefined&&b.dataset.image===undefined)return;
       try{
@@ -346,8 +355,8 @@ window.HazzardSimulation = (() => {
         if(action==='confirm'||action==='retry'){busy=true;await submit();confirmSubmit=false;reviewing=false;}
         else if(action==='setup'){setup=true;selectedSitting='';}
         else if(action==='resume'){setup=false;reviewing=false;await check();}
-        else if(action==='practice-missed'){const ids=practiceIds(read().session);if(ids.length)HazzardRouter.go(HazzardMCQ.sessionURL(ids));return;}
-        else if(action==='review'){reviewing=true;edit(s=>{s.position=0;},true);}
+        else if(action==='practice-missed'){const ids=practiceIds(read().session);if(ids.length)HazzardRouter.go(HazzardMCQ.sessionURL(ids)+'&retry=1&from=past-exam');return;}
+        else if(action==='review'){rememberResults();reviewing=true;edit(s=>{s.position=0;},true);}
         else if(action==='result')reviewing=false;
         else if(action==='grid')gridOpen=!gridOpen;
         else if(action==='next-flagged'){const idx=nextFlaggedIndex(read().session);if(idx>=0){edit(s=>{s.position=idx;},true);gridOpen=false;}}
@@ -372,6 +381,7 @@ window.HazzardSimulation = (() => {
         else if(b.dataset.slot!==undefined){edit(s=>{s.position=Number(b.dataset.slot);},true);gridOpen=false;}
         else if(action==='next'||action==='prev')edit(s=>{s.position=Math.max(0,Math.min(s.ids.length-1,s.position+(action==='next'?1:-1)));},true);
         render();host.scrollTop=b.dataset.choice!==undefined||['flag','grid','submit','cancel'].includes(action)?y:0;
+        if(action==='result')restoreResults();
         if(action==='grid'&&gridOpen)scrollGridToCurrent();
         if(action==='submit'||action==='exit'){
           host.querySelector('.sim-confirm')?.scrollIntoView({block:'center'});
