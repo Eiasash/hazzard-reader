@@ -170,7 +170,7 @@ body.mark-bar-open .mcq-docked-actions {visibility:hidden;pointer-events:none}
 #chapterHeader.study-header .chapter-heading{flex:1;min-inline-size:0}
 #chapterHeader.study-header #chapterHeaderTitle{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;align-content:center;white-space:normal;text-wrap:balance;overflow:hidden;font:600 var(--type-control)/1.2 var(--ui)}
 #chapterHeader.study-header .chapter-switch:not([hidden]){flex:0 0 auto!important;width:auto;gap:0}
-body:has(dialog:modal,.question-search:not([hidden]),.mcq-question-menu:popover-open) #chapterHeader .chapter-switch{display:none}
+body:has(dialog:modal,.question-search:not([hidden])) #chapterHeader .chapter-switch{display:none}
 #chapterHeader.study-header .chapter-switch button{flex:none!important;min-width:44px;width:auto!important;padding:3px 2px}
 @media(max-width:375px){
   #chapterHeader.study-header:not([data-library=home]):not([data-library=chapters]):not([data-library=drugs]){padding-inline:0!important;gap:0}
@@ -500,7 +500,8 @@ body:has(#panel[open])>.reader-selection-hint,body>.reader-selection-hint[hidden
 .private-table-scroll table {border-collapse:collapse}
 .private-table-scroll :is(td,th) {border:1px solid var(--rule);padding:2px 6px;vertical-align:top}
 img[data-pack-img] {max-inline-size:100%;block-size:auto}
-:is(abbr,a).study-abbr {color:inherit;text-decoration:underline dotted var(--control);text-decoration-thickness:1px;text-underline-offset:.18em;cursor:pointer;-webkit-touch-callout:none;-webkit-user-drag:none}
+:is(abbr,a).study-abbr {color:inherit;text-decoration:none!important;cursor:pointer;-webkit-touch-callout:none;-webkit-user-drag:none}
+:is(abbr,a).study-abbr[data-abbr-section-first] {text-decoration:underline dotted color-mix(in srgb,var(--muted) 58%,transparent)!important;text-decoration-thickness:1px;text-underline-offset:.18em}
 body.marking :is(abbr,a).study-abbr {cursor:inherit}
 #abbrTip:not([hidden]) {position:fixed;z-index:95;max-inline-size:min(320px,calc(100vw - 16px));padding:6px 10px;border:1px solid var(--accent);border-radius:8px;background:var(--surface);color:var(--ink);font:400 var(--type-label)/1.35 var(--ui);box-shadow:0 3px 12px rgb(0 0 0 / .22);overflow-wrap:break-word}
 #abbrTip .abbr-tip-jump {color:var(--accent);font-weight:600;text-decoration:underline;white-space:nowrap;margin-inline-start:4px}

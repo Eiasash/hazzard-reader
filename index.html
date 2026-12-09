@@ -744,7 +744,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <link rel="stylesheet" href="css/reader-theme.css">
 <link rel="stylesheet" href="css/reader-design.css">
 <link rel="stylesheet" href="css/home-dashboard.css">
-<script>(()=>{const q=new URLSearchParams(location.search),c=q.get('chapter')||'',isReading=/^(?:\d+s?|laws?|articles)$/.test(c)&&q.get('view')!=='questions'&&!q.has('home')&&!q.has('tab')&&!q.has('practice')&&!q.has('stats')&&!q.has('panel');if(isReading)document.documentElement.dataset.initialChapter=c==='articles'?'articles':'1';const isMcq=['bank','mock'].includes(c)||q.get('view')==='questions'||q.get('tab')==='practice'||q.has('practice')||q.has('review')||q.has('simulation')||q.has('stats')||q.has('q');for(const [ok,href]of [[isMcq,'css/mcq.css'],[isReading||q.get('panel')==='contents','css/reader-sections.css'],[/^(?:laws?|articles)$/.test(c),'css/law-cards.css'],[/s$/.test(c)||q.get('panel')==='cram','css/memory-aids.css'],[q.get('tab')==='flashcards','css/flashcards.css'],[c==='drugs','css/drug-index.css'],[q.has('practice')||q.get('panel')==='cram'||['bank','mock'].includes(c)||['settings','notebook'].includes(q.get('tab')),'css/study-plan.css']])if(ok){const l=document.querySelector('link[href="'+href+'"]');if(l)l.media='all';}})();</script>
+<script>(()=>{const q=new URLSearchParams(location.search),c=q.get('chapter')||'',isReading=/^(?:\d+s?|laws?|articles)$/.test(c)&&q.get('view')!=='questions'&&!q.has('home')&&!q.has('tab')&&!q.has('practice')&&!q.has('stats')&&!q.has('panel');if(isReading&&!c.endsWith('s'))document.documentElement.dataset.initialChapter='1';const isMcq=['bank','mock'].includes(c)||q.get('view')==='questions'||q.get('tab')==='practice'||q.has('practice')||q.has('review')||q.has('simulation')||q.has('stats')||q.has('q');for(const [ok,href]of [[isMcq,'css/mcq.css'],[isReading||q.get('panel')==='contents','css/reader-sections.css'],[/^(?:laws?|articles)$/.test(c),'css/law-cards.css'],[/s$/.test(c)||q.get('panel')==='cram','css/memory-aids.css'],[q.get('tab')==='flashcards','css/flashcards.css'],[c==='drugs','css/drug-index.css'],[q.has('practice')||q.get('panel')==='cram'||['bank','mock'].includes(c)||['settings','notebook'].includes(q.get('tab')),'css/study-plan.css']])if(ok){const l=document.querySelector('link[href="'+href+'"]');if(l)l.media='all';}})();</script>
 <noscript><link rel="stylesheet" href="css/mcq.css"><link rel="stylesheet" href="css/reader-sections.css"><link rel="stylesheet" href="css/law-cards.css"><link rel="stylesheet" href="css/memory-aids.css"><link rel="stylesheet" href="css/flashcards.css"><link rel="stylesheet" href="css/drug-index.css"><link rel="stylesheet" href="css/study-plan.css"></noscript>
 <style>
 #panel #notebookChapterList .nb-highlight-remove,#panel #notebookChapterList .nb-remove{min-width:44px;min-height:44px}
@@ -785,7 +785,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
   <section id="homeStartChapters" hidden aria-labelledby="homeStartHeading"><h2 id="homeStartHeading">Start with a high-yield chapter</h2><ol></ol></section>
   <section id="homeRecent" hidden><h2>Recently read</h2><ul></ul></section>
   <nav class="home-shortcuts" aria-label="Find study material"><a id="homeChapters" href="?tab=chapters" aria-label="Browse chapters"><svg class="home-shortcut-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></svg><span>Chapters</span></a><a id="homeWeakest" href="?stats=1#stats-weak" data-home-experienced hidden aria-label="Weakest topics"><svg class="home-shortcut-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20h16"/><path d="M7 16v-5M12 16V8M17 16v-2"/></svg><span>Weakest</span></a><a href="?chapter=bank" data-home-experienced hidden><svg class="home-shortcut-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="3.5" width="16" height="17" rx="2"/><path d="M8 8.5h8M8 12h8M8 15.5h5"/></svg><span>Questions</span></a></nav>
-  <div class="home-progress-card"><a class="home-coverage" id="homeCoverage" hidden href="?stats=1"><span class="home-ring"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle class="stats-ring" cx="50" cy="50" r="40"/><circle class="stats-arc" id="homeArc" cx="50" cy="50" r="40" pathLength="100" stroke-dasharray="0 100" transform="rotate(-90 50 50)"/><text id="homeFirstTry" x="50" y="52" text-anchor="middle" dominant-baseline="middle">–</text></svg><span>Right first time</span></span><span class="home-bars"><span class="home-bars-title">Exam progress</span><span class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5.5c2.5-1 5.5-1 8 .5v13c-2.5-1.5-5.5-1.5-8-.5zM20 5.5c-2.5-1-5.5-1-8 .5v13c2.5-1.5 5.5-1.5 8-.5z"/></svg><span>Book chapters</span><span id="homeReadCount">…</span><span class="home-meter" id="homeRead" role="progressbar" aria-label="Book chapters read" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><i></i></span></span><span class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="3.5" width="14" height="17" rx="2"/><path d="M8.5 8.5h7M8.5 12h7M8.5 15.5h4"/></svg><span>Summaries</span><span id="homeStudiedCount">…</span><span class="home-meter" id="homeStudied" role="progressbar" aria-label="Summaries read" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><i></i></span></span><span id="homeCoverageLine" class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1 1-1.1 1.8M12 17v.01"/></svg><span>Past-exam questions</span><span id="homeAnsweredCount">…</span><span class="home-meter" id="homeAnswered" role="progressbar" aria-label="Official exam questions answered" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><i></i></span></span></span></a><span id="homeStatusLink" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v10M8 10.5l4 4 4-4M5 19h14"/></svg><span id="homeStatus" role="status"></span></span></div>
+  <div class="home-progress-card"><a class="home-coverage" id="homeCoverage" hidden href="?stats=1"><span class="home-ring"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle class="stats-ring" cx="50" cy="50" r="40"/><circle class="stats-arc" id="homeArc" cx="50" cy="50" r="40" pathLength="100" stroke-dasharray="0 100" transform="rotate(-90 50 50)"/><text id="homeFirstTry" x="50" y="52" text-anchor="middle" dominant-baseline="middle">–</text></svg><span>Right first time</span></span><span class="home-bars"><span class="home-bars-title">Exam progress</span><span class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5.5c2.5-1 5.5-1 8 .5v13c-2.5-1.5-5.5-1.5-8-.5zM20 5.5c-2.5-1-5.5-1-8 .5v13c2.5-1.5 5.5-1.5 8-.5z"/></svg><span>Book chapters</span><span id="homeReadCount">…</span><span class="home-meter" id="homeRead" role="progressbar" aria-label="Book chapters read" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><i></i></span></span><span class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="3.5" width="14" height="17" rx="2"/><path d="M8.5 8.5h7M8.5 12h7M8.5 15.5h4"/></svg><span>Summaries</span><span id="homeStudiedCount">…</span><span class="home-meter" id="homeStudied" role="progressbar" aria-label="Summaries read" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><i></i></span></span><span id="homeCoverageLine" class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1 1-1.1 1.8M12 17v.01"/></svg><span>Past-exam questions</span><span id="homeAnsweredCount">…</span><span class="home-meter" id="homeAnswered" role="progressbar" aria-label="Official exam questions answered" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><i></i></span></span></span></a></div>
   <p class="meta" id="homeExamPace" hidden></p>
   <a id="homeSetExamDate" href="?tab=settings&amp;panel=exam-date" hidden>Set an exam date for your countdown <span aria-hidden="true">›</span></a>
   <button type="button" id="homeRetry" hidden>Retry study progress</button>
@@ -5769,23 +5769,11 @@ function refreshResume(){
   }
   list.replaceChildren(...recent);$('#homeRecent').hidden=!recent.length;
   HazzardStudyHome.refresh(manifestChapters,homeReadingKeys);
-  refreshHomeStatus();
 }
 const homeStores=new Set([PLACE_KEY,BOOKMARK_KEY,READING_KEY,HazzardMCQ.KEY,HazzardMCQ.BAD_KEY,HazzardMCQ.LOG_KEY,HazzardMCQ.SETTINGS_KEY,HazzardReview.KEY,HazzardPlan.KEY]);
 addEventListener('storage',event=>{if(event.key===null||homeStores.has(event.key))refreshResume()});
 for(const name of ['hazzard-review-change','hazzard-bad-change','hazzard-practice-settings-change','hazzard-plan-change','focus'])addEventListener(name,refreshResume);
 $('#homeRetry').onclick=()=>{refreshReview();refreshResume();};
-// Home shows two words; the full status line is the link's name and opens in Settings.
-function refreshHomeStatus(){
-  const offline=$('#offlineReady'),full=(offline.hidden?'Preparing offline reading':offline.textContent)+' · '+$('#storageProtection').textContent.replace(/^Storage:\s*/,'');
-  const state=$('#releaseStatus').dataset.status,percent=/\d+%/.exec(offline.textContent)?.[0];
-  const showDownload=state==='downloading'&&!!percent;
-  $('#homeStatusLink').hidden=!showDownload;$('#homeStatusLink').style.setProperty('--download',percent||'0%');
-  $('#homeStatus').textContent=showDownload?'Downloading for offline use '+percent:'';
-  $('#homeStatusLink').title=full;$('#homeStatusLink').setAttribute('aria-label',$('#homeStatus').textContent+' · '+full);
-}
-new MutationObserver(refreshHomeStatus).observe($('#storageProtection'),{childList:true,subtree:true,characterData:true});
-new MutationObserver(refreshHomeStatus).observe($('#offlineReady'),{attributes:true,childList:true,subtree:true});
 const LAST_BACKUP_KEY='hazzard-last-backup-v1';
 const BACKUP_SENT_KEY='hazzard-backup-sent-v1';
 const REMIND_KEY='hazzard-backup-reminder-v1', WEEK=7*86400000;
@@ -6748,6 +6736,7 @@ document.getElementById('openStatistics').onclick=()=>openStatistics();
 // Updates use the existing synchronous saves and wait for their snapshot queue.
 async function prepareReaderUpdate(){
   flushPendingNote();
+  if(mcq?.flushErrorRule?.()===false)throw Error('The question note could not be saved. Back it up in Settings before updating.');
   await HazzardFlashcards.flush();
   mcq?.remember();
   mcq?.save();
@@ -6798,8 +6787,13 @@ desktopCompanion.id='chapterCompanion';desktopCompanion.setAttribute('aria-label
 desktopCompanion.innerHTML='<div class="companion-head"><h2 id="companionTitle"></h2><button type="button" class="companion-collapse" data-companion-toggle aria-label="Hide side passage" title="Hide side passage">Hide</button></div><p dir="auto"></p><ul class="companion-points" hidden></ul><a class="companion-open" href="?home=1"></a>';
 companionReopen.id='companionReopen';companionReopen.type='button';companionReopen.dataset.companionToggle='';companionReopen.hidden=true;companionReopen.textContent='Side passage';companionReopen.setAttribute('aria-label','Show side passage');
 document.querySelector('main').append(desktopCompanion,companionReopen);
+let requestedStudyPassage='';
 let companionCollapsed=false;try{companionCollapsed=sessionStorage.getItem('hazzard-companion-collapsed')==='1';}catch{}
 function toggleCompanionCollapsed(){
+  if(currentMode==='study'){
+    requestedStudyPassage=requestedStudyPassage===cid?'':cid;
+    relatedPassage();return;
+  }
   companionCollapsed=!companionCollapsed;
   try{if(companionCollapsed)sessionStorage.setItem('hazzard-companion-collapsed','1');else sessionStorage.removeItem('hazzard-companion-collapsed');}catch{}
   relatedPassage();
@@ -7175,71 +7169,27 @@ function ensureCompanionDoc(target,kind){
   }
   return p;
 }
-function collectStudyReadingItems(base){
-  const raw=[...copy.querySelectorAll('p,li,tr')].filter(el=>{
-    if(el.closest(STUDY_ITEM_SKIP_SEL))return false;
-    if(el.tagName==='LI'&&el.querySelector(':scope > ul > li,:scope > ol > li,:scope > p:not(.note p)'))return false;
-    return isVisibleReaderNode(el,copy);
-  });
-  const rawSet=new Set(raw);
-  const filtered=raw.filter(el=>{
-    if(el.tagName==='P'){
-      if(el.closest('details.study-current-practice')&&rawSet.has(el.closest('li')))return false;
-      if(el.closest('tr')&&rawSet.has(el.closest('tr')))return false;
+function studyCitationAtReadingLine(base,top){
+  const bottom=readerScroll.getBoundingClientRect().bottom;
+  for(const el of copy.querySelectorAll('p,li,tr')){
+    const r=el.getBoundingClientRect();
+    if(r.bottom<=top+4||r.top>=bottom||el.closest(STUDY_ITEM_SKIP_SEL)||!isVisibleReaderNode(el,copy))continue;
+    if(el.matches('li')&&el.querySelector(':scope>ul>li,:scope>ol>li,:scope>p:not(.note p)'))continue;
+    if(el.closest('.reading-sources,.section-sources'))return null;
+    const info=extractStudyLinksAndPages(el,base),queryText=info.cleanText;
+    const page=info.cites.find(c=>c.type==='page'),objects=info.cites.filter(c=>c.type==='object'),law=info.cites.find(c=>c.type==='law');
+    const objectLabels=objects.map(c=>c.label);
+    if(page)return {chapter:page.chapter,page:page.page,allPages:collectOrderedPages(info.pageLinks,page.chapter).expanded,objectLabels,queryText};
+    if(objects.length)return {chapter:objects[0].chapter,objectId:objects[0].objectId,objectLabels,queryText};
+    if(info.selfHePage){
+      const allPages=[info.selfHePage];
+      if(info.selfHeEnd-info.selfHePage<=35)for(let n=info.selfHePage+1;n<=info.selfHeEnd;n++)allPages.push(n);
+      return {chapter:base,page:info.selfHePage,allPages,queryText};
     }
-    return true;
-  });
-  const itemSet=new Set(filtered);
-  const annotated=new Map();
-  let curH2=null,curH3=null;
-  for(const node of copy.querySelectorAll('h2,h3,p,li,tr')){
-    if(node.tagName==='H2'){
-      if(!node.classList.contains('sr-only')&&!node.closest(STUDY_ITEM_SKIP_SEL)&&isVisibleReaderNode(node,copy)){curH2=node;curH3=null;}
-    }else if(node.tagName==='H3'){
-      if(!node.classList.contains('sr-only')&&!node.closest(STUDY_ITEM_SKIP_SEL)&&isVisibleReaderNode(node,copy))curH3=node;
-    }else if(itemSet.has(node)){
-      const info=extractStudyLinksAndPages(node,base);
-      const firstPageCite=info.cites.find(c=>c.type==='page');
-      const objCites=info.cites.filter(c=>c.type==='object');
-      const lawCite=info.cites.find(c=>c.type==='law');
-      let resolved=null;
-      if(firstPageCite){
-        const allPages=collectOrderedPages(info.pageLinks,firstPageCite.chapter).expanded;
-        resolved={chapter:firstPageCite.chapter,page:firstPageCite.page,allPages,objectLabels:objCites.map(o=>o.label),queryText:info.cleanText};
-      }else if(objCites.length){
-        resolved={chapter:objCites[0].chapter,page:0,allPages:[],objectId:objCites[0].objectId,objectLabels:objCites.map(o=>o.label),queryText:info.cleanText};
-      }else if(info.selfHePage){
-        const allPages=[info.selfHePage];
-        if(info.selfHeEnd>=info.selfHePage&&info.selfHeEnd-info.selfHePage<=35)for(let p=info.selfHePage+1;p<=info.selfHeEnd;p++)allPages.push(p);
-        resolved={chapter:base,page:info.selfHePage,allPages,objectLabels:[],queryText:info.cleanText};
-      }else if(info.examPage){
-        resolved={chapter:base,page:info.examPage,allPages:[info.examPage],objectLabels:[],queryText:info.cleanText};
-      }else if(lawCite){
-        resolved={chapter:'law',page:0,allPages:[],lawAnchor:lawCite.anchor,objectLabels:[],queryText:info.cleanText};
-      }
-      annotated.set(node,{el:node,h2:curH2,h3:curH3,sec:curH3||curH2,cite:resolved});
-    }
+    if(info.examPage)return {chapter:base,page:info.examPage,queryText};
+    if(law)return {chapter:'law',lawAnchor:law.anchor,queryText};
+    return null;
   }
-  return filtered.map(el=>annotated.get(el));
-}
-function resolveStudyCitationAtReadingLine(items,top){
-  if(!items.length)return null;
-  const activeIdx=items.findIndex(it=>it.el.getBoundingClientRect().bottom>top+4);
-  const idx=activeIdx>=0?activeIdx:items.length-1;
-  const cur=items[idx];
-  if(cur.cite)return cur.cite;
-  if(cur.sec){
-    for(let i=idx-1;i>=0&&items[i].sec===cur.sec;i--)if(items[i].cite)return items[i].cite;
-    if(cur.h3&&cur.h2){
-      for(let i=idx-1;i>=0&&items[i].h2===cur.h2;i--)if(items[i].cite)return items[i].cite;
-    }
-    for(let i=idx+1;i<items.length&&items[i].sec===cur.sec;i++)if(items[i].cite)return items[i].cite;
-    if(cur.h3&&cur.h2){
-      for(let i=idx+1;i<items.length&&items[i].h2===cur.h2;i++)if(items[i].cite)return items[i].cite;
-    }
-  }
-  for(let i=idx-1;i>=0;i--)if(items[i].cite)return items[i].cite;
-  for(let i=idx+1;i<items.length;i++)if(items[i].cite)return items[i].cite;
   return null;
 }
 function pickBestReadPassage(prep,page,queryText,objectLabels=[],anchorHint='',exactPage=false){
@@ -7424,7 +7374,7 @@ async function relatedPassage(){
     target=qChapter||(qHref?new URL(qHref,location.href).searchParams.get('chapter'):'')||base;
   }
   if(!manifestChapters.some(c=>String(c.number)===target)){hideAll();return;}
-  if(companionCollapsed){
+  if(companionCollapsed&&(questionActive||currentMode==='read')){
     renderCompanionState({hidden:true,reopenHidden:false,withBodyClass:false});return;
   }
   const top=readingTopEdge();
@@ -7434,6 +7384,7 @@ async function relatedPassage(){
     const key='study:'+target;
     let prep=companionPrepared.get(key);
     if(!prep){
+      hideAll();
       try{prep=await ensureCompanionDoc(target,'study');}catch{companionDocs.delete(key);return;}
       if(generation!==companionGeneration||selected!==cid||currentMode!=='read')return;
     }
@@ -7447,6 +7398,7 @@ async function relatedPassage(){
     const key='read:'+target;
     let prep=companionPrepared.get(key);
     if(!prep){
+      hideAll();
       try{prep=await ensureCompanionDoc(target,'read');}catch{companionDocs.delete(key);return;}
       if(generation!==companionGeneration||selected!==cid)return;
       if($('#mcqViewport:not([hidden])')?.dataset.currentReadHref!==qHref)return;
@@ -7470,13 +7422,14 @@ async function relatedPassage(){
     linkText=outPage?'Open page '+outPage:'Open book passage';
     linkHref='?chapter='+encodeURIComponent(target)+'&examBack=1'+(outAnchor?'#'+encodeURIComponent(outAnchor):'');
   }else{
-    const studyItems=collectStudyReadingItems(base);
-    const cited=resolveStudyCitationAtReadingLine(studyItems,top);
-    resolvedTarget=cited?.chapter||base;
+    const cited=studyCitationAtReadingLine(base,top);
+    if(!cited){hideAll();return;}
+    resolvedTarget=cited.chapter||base;
     if(!manifestChapters.some(c=>String(c.number)===resolvedTarget))resolvedTarget=base;
     const key='read:'+resolvedTarget;
     let prep=companionPrepared.get(key);
     if(!prep){
+      hideAll();
       try{prep=await ensureCompanionDoc(resolvedTarget,'read');}catch{companionDocs.delete(key);return;}
       if(generation!==companionGeneration||selected!==cid||currentMode!=='study')return;
     }
@@ -7490,8 +7443,12 @@ async function relatedPassage(){
       const alt=cited.allPages.find(hasPageContent);
       if(alt)pageNum=alt;
     }
-    const chosen=pickBestReadPassage(prep,pageNum,cited?.queryText||'',cited?.objectLabels||[],cited?.lawAnchor||'');
-    if(!chosen){hideAll();return;}
+    if(!pageNum&&!cited.lawAnchor){hideAll();return;}
+    if(cited.lawAnchor&&!prep.doc.getElementById(cited.lawAnchor)){hideAll();return;}
+    const chosen=pickBestReadPassage(prep,pageNum,cited.queryText||'',cited.objectLabels||[],cited.lawAnchor||'',true);
+    if(!chosen||(!cited.lawAnchor&&!scoreCompanionCandidate(chosen.item.text,chosen.item.tokens,extractCompanionTokens(cited.queryText,true),buildObjectLabelRegexes(cited.objectLabels||[])))){
+      hideAll();return;
+    }
     const outPage=pageNum||chosen.page||0;
     const outAnchor=outPage?'p'+outPage:(cited?.lawAnchor||chosen.item.anchor||'');
     title='Book passage';
@@ -7500,6 +7457,9 @@ async function relatedPassage(){
     linkHref='?chapter='+encodeURIComponent(resolvedTarget)+(outAnchor?'#'+encodeURIComponent(outAnchor):'');
   }
   if(!preview){hideAll();return;}
+  if(!questionActive&&currentMode==='study'&&requestedStudyPassage!==cid){
+    renderCompanionState({hidden:true,reopenHidden:false,withBodyClass:false});return;
+  }
   renderCompanionState({hidden:false,reopenHidden:true,withBodyClass:true,title,preview,linkText,linkHref});
 }
 function scheduleCompanion(){
@@ -7783,7 +7743,7 @@ async function loadArticle(id,force,isCurrent,superseded){
     else if(id==='drugs')syncLibraryHeader();
     bindChapterTools();
     const baseCompanion=baseChapterId(id),companionTarget=baseCompanion==='articles'?null:currentMode==='read'?(baseCompanion==='law'?'laws':baseCompanion+'s'):baseCompanion;
-    document.body.classList.toggle('with-chapter-companion',!companionCollapsed&&wideReader.matches&&reading&&currentMode!=='questions'&&!panel.open&&Boolean(companionTarget)&&manifestChapters.some(c=>String(c.number)===companionTarget));
+    document.body.classList.toggle('with-chapter-companion',!companionCollapsed&&wideReader.matches&&reading&&currentMode==='read'&&!panel.open&&Boolean(companionTarget)&&manifestChapters.some(c=>String(c.number)===companionTarget));
     if(copy.dataset.readingArranged)HazzardReading.mode(copy,HazzardRevisionFocus.requested(new URL(location.href),id));
     pane.replaceChildren(copy);if(prevCopy!==copy)prevCopy.remove();mountedId=id;
     mounted=true;
@@ -7879,9 +7839,9 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
   currentMode=launchParams.get('view')==='questions'?'questions':/^(?:\d+s|laws|articles)$/.test(routeChapter)?'study':'read';
   chapterHeader.classList.toggle('study-header',!opensOnHome&&!stats&&/^(?:\d+s?|laws?|articles)$/.test(routeChapter));
   if(wideReader.matches&&!opensOnHome&&!stats&&currentMode!=='questions'&&/^(?:\d+s?|laws?|articles)$/.test(routeChapter)){
-    document.body.classList.add('with-section-outline');
+    document.body.classList.toggle('with-section-outline',currentMode==='read');
     const baseC=routeChapter==='articles'?'articles':routeChapter.replace(/s$/,''),targetC=baseC==='articles'?null:currentMode==='read'?(baseC==='law'?'laws':baseC+'s'):baseC;
-    document.body.classList.toggle('with-chapter-companion',!companionCollapsed&&Boolean(targetC)&&manifestChapters.some(c=>String(c.number)===targetC));
+    document.body.classList.toggle('with-chapter-companion',currentMode==='read'&&!companionCollapsed&&Boolean(targetC)&&manifestChapters.some(c=>String(c.number)===targetC));
   }
   delete document.documentElement.dataset.initialChapter;
   if(!opensOnHome&&!stats){

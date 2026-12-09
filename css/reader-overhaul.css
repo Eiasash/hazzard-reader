@@ -339,6 +339,6 @@ body:has(#mcqViewport[data-timed-exam]:not([hidden])) #appTabs {display:none}
 #panel #notebookChapterList .nb-chapter-summary,#panel #notebookChapterList .nb-question-open {scroll-margin-block-start:64px}
 
 #appTabs .review-due-count:not([hidden]) {position:absolute;inset-block-start:0;inset-inline-start:calc(50% + 4px);border-radius:1em;background:var(--action-fill,var(--accent));color:var(--on-accent);padding:.1em .35em;font:600 var(--type-small)/1.1 var(--ui)}
-body:has(#mcqViewport[data-timed-exam]:not([hidden])) #chapterHeader :is(#headerNotebook,#navBack,#navForward){display:none!important}
+body:has(#mcqViewport[data-timed-exam]:not([hidden])) #chapterHeader :is(#headerNotebook,#navForward){display:none!important}
 .mcq-option-explanation .mcq-option-label,.mcq-option-explanation .mcq-option-lead,.mcq-option-explanation .mcq-option-rationale {display:block;text-align:start;unicode-bidi:plaintext;white-space:normal}
 .collection-head>.mcq-collection-filters {margin-block-start:.4em}

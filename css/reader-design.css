@@ -309,29 +309,31 @@ body #desk .home-daily a.home-start-today,
 body #panel [data-pane=practice] .practice-due[data-review-link] {
   background:var(--primary-blue)!important;border-color:var(--primary-blue)!important;color:var(--primary-text)!important
 }
+/* After grading, the choices are a list. Their letters and result symbols carry the feedback. */
+#mcqViewport.question-run .mcq-question:has(.mcq-explanation) .mcq-options .mcq-option:disabled {
+  padding-inline:0;border:0;border-radius:0;background:transparent;box-shadow:none;color:var(--ink)
+}
+#mcqViewport .mcq-option.selected:disabled .mcq-letter {background:var(--soft);border-color:var(--ink)}
+#mcqViewport .mcq-option.correct:disabled .mcq-answer-mark {color:var(--mcq-right)}
+#mcqViewport .mcq-option.wrong:disabled .mcq-answer-mark {color:var(--mcq-wrong)}
 #mcqViewport .question-topline {align-items:center}
 #mcqViewport.question-run :is(.question-topline,.review-session,.sim-tools) {
   position:sticky;inset-block-start:0;z-index:2;background:var(--page)
 }
-#mcqViewport details.mcq-error-log {padding:0;border:0;margin:.5em 0;color:var(--muted)}
-#mcqViewport details.mcq-error-log>summary {width:fit-content;cursor:pointer}
-#mcqViewport .mcq-error-rule-row {display:grid;gap:.25em;margin:.4em 0;font:400 var(--type-label)/1.4 var(--ui)}
-#mcqViewport .mcq-question-menu a[role=menuitem] {display:flex;align-items:center;min-height:44px;padding-inline:12px;color:var(--ink);text-decoration:none}
+#mcqViewport [data-question-note-toggle] {display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
+#mcqViewport [data-question-note-toggle] svg {width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.6}
+#mcqViewport .question-note:not([hidden]) {margin:.7em 0 1em}
+#mcqViewport .question-note textarea {width:100%;box-sizing:border-box;padding:8px 10px;border:1px solid var(--rule);border-radius:6px;background:var(--surface);color:var(--ink);font:inherit}
+#mcqViewport .question-note [data-note-preview] {margin:0;padding-inline-start:10px;border-inline-start:2px solid var(--rule)}
+#mcqViewport .question-note small {font:500 var(--type-small)/1.4 var(--ui);color:var(--muted)}
 @media(any-pointer:coarse){#readerViewport #mcqViewport .mcq-key-hints {display:none}}
 #mcqViewport .paper-progress:has(~ .mcq-question),#mcqViewport .paper-progress {display:none}
 #mcqViewport .mock-paper-tools:empty {display:none}
-#mcqViewport .mcq-error-rule-row {display:block}
-#mcqViewport .mcq-error-rule-row>summary {color:var(--accent);min-height:40px;align-content:center;cursor:pointer}
-#mcqViewport .miss-label {font:600 var(--type-small)/1.4 var(--ui);margin:.5em 0 .25em}
-#mcqViewport .mcq-question-menu button {white-space:normal}
 #mcqViewport.question-run .mcq-option-row:has(.mcq-cross):has(>.mcq-option.selected:not(.correct):not(.wrong)) {border:0;background:transparent;box-shadow:none}
 #mcqViewport.question-run .mcq-option-row:has(.mcq-cross)>.mcq-option.selected:not(.correct):not(.wrong) {border:1px solid var(--accent);box-shadow:inset 0 0 0 1px var(--accent);background:var(--accent-soft)}
 #mcqViewport.question-run .mcq-option-row>.mcq-option.selected:not(.correct):not(.wrong) .mcq-letter {background:var(--primary-blue);color:white;border-color:var(--primary-blue)}
 body #mcqViewport .sim-actions.mcq-docked-actions {display:flex;flex-flow:row nowrap;align-items:center}
 body #mcqViewport .sim-actions.mcq-docked-actions>[data-sim=flag] {flex:0 0 44px;width:44px;grid-column:auto;margin:0}
-.exam-actions-menu{position:relative;flex:0 0 44px}
-.exam-actions-menu>summary {list-style:none;display:grid;place-items:center;height:44px;color:var(--accent);cursor:pointer;font-weight:700}
-.exam-actions-menu>div {position:absolute;inset:auto 0 calc(100% + 6px) auto;display:grid;gap:5px;min-width:10rem;padding:8px;background:var(--surface);border:1px solid var(--rule);border-radius:8px;z-index:2}
 #mcqViewport .result-details ul,#mcqViewport .result-details ol {list-style:none;margin:0;padding:0}
 #mcqViewport .result-details li {padding:.35em 0;border-bottom:1px solid var(--rule)}
 #mcqViewport .result-details li button {width:100%;text-align:start;display:block;padding:.4em;border:0;background:none;color:var(--ink)}
@@ -370,6 +372,14 @@ body #chapterRows,body #panel [data-pane=whatsNew] .release-list {height:auto;ma
 #statsViewport .topic-performance-row>span{color:var(--ink);font-weight:600}
 #statsViewport .topic-performance-row progress{width:100%;height:5px;accent-color:var(--accent)}
 #statsViewport details.stats-more {max-height:none;overflow:visible}
+#statsViewport details.stats-more>summary {display:flex;align-items:center}
+#mcqViewport .test-areas input[type=checkbox] {flex:none;inline-size:18px;block-size:18px;min-block-size:0;padding:0;accent-color:var(--accent)}
+#mcqViewport .weak-concept-group {flex:1;min-width:0}
+#mcqViewport .sim-all-chapters>summary {display:flex;align-items:center;min-height:44px;cursor:pointer}
+#mcqViewport .weak-concept-group>summary {display:grid;gap:.1em;cursor:pointer;min-height:44px;align-content:center;padding:.3em 0;color:var(--ink);font:600 var(--type-control)/1.4 var(--ui)}
+#mcqViewport .weak-concept-group small {font:400 var(--type-small)/1.4 var(--ui);color:var(--muted);white-space:nowrap}
+#mcqViewport .weak-concept-group ul {list-style:none;margin:0;padding:0 0 0 1em}
+#mcqViewport .weak-concept-group li>a,#mcqViewport .weak-concept-detail {display:inline-flex;align-items:center;min-height:44px}
 @media(prefers-reduced-motion:reduce){#statsViewport .stats-arc{animation:none}}
 
 .mcq-terminal-phrase{display:inline-block;max-inline-size:100%;vertical-align:baseline;unicode-bidi:isolate;overflow-wrap:anywhere}
@@ -410,7 +420,7 @@ body #chapterHeader>#readerConnection:not([hidden]) {position:absolute;display:f
   details:where(.reading-extra,.study-numbers,.study-cram,.study-test,.study-current-practice,.memory-hook,
     .book-section-notes,.read-references,.read-editorial-notes,.library-options,.practice-group,.settings-group,
     .nb-chapter,.nb-group,.cram-card,.stats-more,.stats-disclosure,.answer-sources,.mock-extra,
-    .sim-result-chapter,.mcq-error-rule-row)>summary {
+    .sim-result-chapter,.sim-all-chapters,.weak-concept-group,.mcq-error-rule-row)>summary {
   position:relative;list-style:none;padding-inline-start:1.35em;
   &::-webkit-details-marker {display:none}
   &::marker {content:""}
@@ -448,3 +458,17 @@ body #panel[open][data-current-pane=tools] [data-pane=tools]>.settings-exam-date
 body #panel [data-pane=tools] .settings-exam-date.settings-active-section>#examDateInput {width:100%;max-width:100%;min-height:44px}
 #panel .settings-exam-date.settings-active-section>#examDateNote:empty {display:none}
 #panel #examDateSave:not([hidden]) {min-height:44px;background:var(--primary-blue);color:var(--primary-text);border-color:var(--primary-blue);font-weight:600}
+
+/* All four top-level tabs use the same centred desktop content area. */
+@media(min-width:1024px) {
+  :root {--tab-content-width:64rem}
+  body :is(#desk,#library).page,
+  body #panel[open]:is([data-current-pane=practice],[data-current-pane=tools])>[data-pane]:not([hidden]) {
+    width:min(100%,var(--tab-content-width))!important;max-width:var(--tab-content-width)!important;max-inline-size:var(--tab-content-width);
+    box-sizing:border-box;margin-inline:auto;padding-inline:24px!important
+  }
+  body #chapterHeader[data-tab-root] {
+    padding-inline:max(24px,calc((100% - var(--tab-content-width)) / 2 + 24px))!important
+  }
+  body #desk .dashboard-intro {max-width:none}
+}
