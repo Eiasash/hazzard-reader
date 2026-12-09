@@ -28,7 +28,7 @@ window.HazzardStudyPage = (() => {
   // fragment in its original mark unit, including the first piece of text.
   function practiceDisclosure(){
     const details=document.createElement('details'), summary=document.createElement('summary');
-    details.className='study-current-practice';details.open=true;
+    details.className='study-current-practice';
     summary.dataset.readerMetadata='study-heading';
     summary.textContent='Current practice';
     details.append(summary);
@@ -83,7 +83,7 @@ window.HazzardStudyPage = (() => {
         const title=firstP&&[...firstP.querySelectorAll(':scope > strong, :scope > span > strong')].find(s=>!s.closest(generated));
         if(title&&/^Current (?:practice|guidance|clinical distinction)(?:\s*\([^)]+\)|\s*[—–-]\s*[^:\n]+)?\s*[:.]/i.test(title.textContent.trim())){
           const details=practiceDisclosure();
-          details.firstElementChild.textContent=title.textContent.trim().replace(/[:.\s]+$/,'');
+          details.firstElementChild.textContent='Current practice';
           title.hidden=true;note.before(details);details.append(note);
           continue;
         }
@@ -158,6 +158,10 @@ window.HazzardStudyPage = (() => {
       question.open=true;
     }
     if (!el) return target;
+    if(window.HazzardRevisionFocus?.hides(el))window.HazzardRevisionFocus.sync(false);
+    for(let n=el;n;n=n.parentElement)if(n.matches('.reading-source-former,.reading-tested-former,.reading-past-list,.study-memory')){
+      n.classList.add('reading-revealed-target');n.style.removeProperty('display');
+    }
     for (let node = el; node; node = node.parentElement) {
       const repeat = repeats.get(node);
       if (repeat && repeat.shown !== node) {
@@ -772,6 +776,7 @@ window.HazzardStudyPage = (() => {
           node.replaceWith(frag);
         }
       }
+      window.HazzardReading?.expandFirst(root);
     }
     const CHAPTER_RANGES=[[3,22],[23,46],[47,64],[65,82],[83,94],[95,108],[109,116],[117,132],[133,150],[151,156],[157,170],[171,178],[179,190],[191,206],[207,220],[221,236],[237,248],[249,262],[263,276],[277,286],[287,300],[301,316],[317,328],[329,344],[345,360],[361,370],[371,382],[383,398],[399,404],[405,436],[437,452],[453,468],[469,488],[489,502],[503,526],[527,546],[547,554],[555,574],[575,592],[593,604],[605,614],[615,632],[633,642],[643,664],[665,678],[679,698],[699,718],[719,728],[729,740],[741,758],[759,778],[779,792],[793,804],[805,816],[817,834],[835,852],[853,878],[879,892],[893,918],[919,934],[935,952],[953,980],[981,996],[997,1006],[1007,1020],[1021,1044],[1045,1054],[1055,1070],[1071,1076],[1077,1088],[1089,1096],[1097,1114],[1115,1132],[1133,1148],[1149,1164],[1165,1192],[1193,1208],[1209,1218],[1219,1228],[1229,1234],[1235,1266],[1267,1276],[1277,1298],[1299,1314],[1315,1336],[1337,1352],[1353,1380],[1381,1394],[1395,1408],[1409,1420],[1421,1434],[1435,1454],[1455,1472],[1473,1482],[1483,1508],[1509,1524],[1525,1544],[1545,1558],[1559,1588],[1589,1606],[1607,1628],[1629,1642],[1643,1666],[1667,1678],[1679,1698],[1699,1718],[1719,1732],[1733,1740]];
     const EXT_SOURCE_RE=/\b(?:Harrison|NEJM|N\s+Engl\s+J\s+Med|Lancet|JAMA|BMJ|Blood|Haematologica|Beers\s+Criteria|Brookdale|VasCog|Circular|Procedure|Law|Act|FIM|ACHIEVE|REGAIN|SPORT|ASCO[\u2013-]SIO|Choosing\s+Wisely|Handbook|Yearbook|Infographic|AHA\/ASA|ADA|ESC|EACTS|Studenski|Swanson|Robinson|(?:20th|21st|22nd)\s+ed(?:ition|\.)?)\b|\u05d7\u05d5\u05d6\u05e8|\u05e0\u05d5\u05d4\u05dc|\u05d7\u05d5\u05e7/i;

@@ -11,16 +11,19 @@ window.HazzardQuestionSearch = (() => {
     host.after(screen);
     const input=screen.querySelector('input[type=search]'),all=screen.querySelector('input[type=checkbox]'),results=screen.querySelector('.question-search-results'),status=screen.querySelector('[role=status]');
     screen.querySelector('label').hidden=!allowAll;
+    const kind=document.createElement('select');kind.setAttribute('aria-label','Question source');kind.hidden=!allowAll;
+    for(const [id,label] of [['all','All'],['past','Past exams'],['practice','Book questions']])kind.add(new Option(label,id));
+    screen.querySelector('.question-search-scope').after(kind);
     screen.querySelector('.question-search-help').textContent=allowAll?'Stem, options and explanation · current filters unless All questions is selected.':'Current paper only · stems and options. No explanations or answer keys.';
     const indexed=new Map();
     const batchSize=30,more=document.createElement('button');more.type='button';more.textContent='Show more results';
     let serial=0,restoring=false,timer,matches=[],shown=0;
-    function remember(){if(!restoring&&history.state?.hazzardQuestionSearch)history.replaceState({...history.state,hazzardQuestionSearch:{query:input.value,all:all.checked,scroll:results.scrollTop,shown}},'');}
+    function remember(){if(!restoring&&history.state?.hazzardQuestionSearch)history.replaceState({...history.state,hazzardQuestionSearch:{query:input.value,all:all.checked,kind:kind.value,scroll:results.scrollTop,shown}},'');}
     function appendResults(limit){
       const frag=document.createDocumentFragment(),start=shown;
       for(const q of matches.slice(start,limit)){
         const button=document.createElement('button'),label=document.createElement('strong'),preview=document.createElement('span');button.type='button';
-        label.textContent=q.label;preview.textContent=formatSnippet(q.stem);preview.dir='auto';button.append(label,preview);if(q.note){const note=document.createElement('span');note.textContent=q.note;button.append(note);}
+        label.textContent=q.label;preview.textContent=formatSnippet(q.stem);preview.dir='auto';if(q.label)button.append(label);button.append(preview);if(q.note){const note=document.createElement('span');note.textContent=q.note;button.append(note);}
         button.onclick=()=>{remember();input.blur();openQuestion(q.id,()=>{const next={...history.state,hazzardQuestionSearch:null};if(window.HazzardRouter?.commitUI)HazzardRouter.commitUI(location.href,next,false);else history.pushState(next,'');hide();});};frag.append(button);
       }
       const first=frag.firstElementChild;shown=start+frag.childElementCount;
@@ -34,7 +37,7 @@ window.HazzardQuestionSearch = (() => {
       if(!query.text)return;
       try{
         let sliceStart=performance.now();
-        const items=await getItems(allowAll&&all.checked,query.chapter);if(turn!==serial||screen.hidden)return;
+        const pool=await getItems(allowAll&&all.checked,query.chapter),items=allowAll&&kind.value!=='all'?pool.filter(q=>q.kind===kind.value):pool;if(turn!==serial||screen.hidden)return;
         if(performance.now()-sliceStart>=8){await yieldSlice();if(turn!==serial||screen.hidden)return;sliceStart=performance.now();}
         if(query.chapter)matches=items;
         else{
@@ -60,14 +63,14 @@ window.HazzardQuestionSearch = (() => {
     function restore(){
       const state=history.state?.hazzardQuestionSearch;
       if(!state){serial++;if(!screen.hidden)hide();return;}
-      restoring=true;input.value=state.query||'';all.checked=allowAll&&!!state.all;
+      restoring=true;input.value=state.query||'';kind.value=state.kind||'all';all.checked=allowAll&&!!state.all;
       host.hidden=true;screen.hidden=false;const pending=render(state.scroll||0,state.shown||batchSize),turn=serial;pending.finally(()=>{if(turn===serial)restoring=false;});
     }
     function close(){if(history.state?.hazzardQuestionSearch)history.back();else hide();}
-    input.addEventListener('input',()=>{clearTimeout(timer);serial++;restoring=false;shown=0;results.replaceChildren();remember();status.textContent=input.value.trim()?'Searching…':'Enter words to search.';timer=setTimeout(render,150);});all.addEventListener('change',()=>{restoring=false;shown=0;results.scrollTop=0;remember();render();});results.addEventListener('scroll',remember,{passive:true});
+    input.addEventListener('input',()=>{clearTimeout(timer);serial++;restoring=false;shown=0;results.replaceChildren();remember();status.textContent=input.value.trim()?'Searching…':'Enter words to search.';timer=setTimeout(render,150);});all.addEventListener('change',()=>{restoring=false;shown=0;results.scrollTop=0;remember();render();});kind.addEventListener('change',()=>{shown=0;results.scrollTop=0;remember();render();});results.addEventListener('scroll',remember,{passive:true});
     screen.querySelector('button').onclick=close;screen.addEventListener('keydown',event=>{if(event.key==='Escape'){event.preventDefault();close();}});
     addEventListener('popstate',restore);addEventListener('pageshow',restore);
-    return {restore,dispose(){clearTimeout(timer);serial++;removeEventListener('popstate',restore);removeEventListener('pageshow',restore);screen.remove();},open(){if(!screen.hidden){close();return;}const next={...history.state,hazzardQuestionSearch:{query:input.value,all:all.checked,scroll:0}};if(window.HazzardRouter?.commitUI)HazzardRouter.commitUI(location.href,next,false);else history.pushState(next,'');restore();input.focus({preventScroll:true});}};
+    return {restore,dispose(){clearTimeout(timer);serial++;removeEventListener('popstate',restore);removeEventListener('pageshow',restore);screen.remove();},open(){if(!screen.hidden){close();return;}const next={...history.state,hazzardQuestionSearch:{query:input.value,all:all.checked,kind:kind.value,scroll:0}};if(window.HazzardRouter?.commitUI)HazzardRouter.commitUI(location.href,next,false);else history.pushState(next,'');restore();input.focus({preventScroll:true});}};
   }
   return {mount,normalize};
 })();

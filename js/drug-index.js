@@ -11,7 +11,7 @@ window.HazzardDrugs = (() => {
   };
   const drugQuery = value => normalize(value.trim()) === 'aredia' ? 'pamidronate' : value;
   function counts(passages,questions){
-    return passages+(passages===1?' indexed passage':' indexed passages')+' · '+questions+(questions===1?' linked question':' linked questions');
+    return 'Found on '+passages+(passages===1?' book page':' book pages')+' · '+questions+(questions===1?' question':' questions');
   }
   function load() {
     if(pending)return pending;
@@ -63,9 +63,9 @@ window.HazzardDrugs = (() => {
     const titleHeading = copy.querySelector(':scope > h1');
     if (titleHeading) titleHeading.hidden = true;
     const panel = el('section'); panel.dataset.readerMetadata = 'drugs';
-    panel.innerHTML = '<input id="drugSearch" hidden type="search" aria-label="Search drugs and classes" autocomplete="off" placeholder="Search drugs">' +
+    panel.innerHTML = '<input id="drugSearch" type="search" aria-label="Search drugs and classes" autocomplete="off" placeholder="Search medicines or classes">' +
       '<div id="drugKind" class="choice-chips" role="group" aria-label="Show entries"><button type="button" data-kind="all">All</button><button type="button" data-kind="drug">Drugs</button><button type="button" data-kind="class">Classes</button></div>' +
-      '<nav id="drugLetters" style="--drug-columns:14" aria-label="Jump to a letter">' + INITIAL_LETTERS + '</nav><p id="drugStatus" role="status" aria-live="polite">Loading drug index…</p><div id="drugResults"></div>';
+      '<p id="drugStatus" role="status" aria-live="polite">Loading medicines…</p><div class="drug-directory-layout"><div id="drugResults"></div><nav id="drugLetters" aria-label="Jump to a letter">' + INITIAL_LETTERS + '</nav></div>';
     copy.prepend(panel);
     const input = panel.querySelector('#drugSearch'), kind = panel.querySelector('#drugKind');
     const status = panel.querySelector('#drugStatus'), results = panel.querySelector('#drugResults');
@@ -146,6 +146,7 @@ window.HazzardDrugs = (() => {
       else if(!suppressRemember&&new URL(location.href).searchParams.get('drug')===id)remember('');
     },true);
     function detailsFor(entry, body, saved = null) {
+      body.append(el('p',counts(new Set(entry.passages.filter(p=>p.kind==='chapter'&&p.page).map(p=>p.chapter+':'+p.page)).size,entry.questions.length),'drug-totals'));
       body.append(el('p','This index links selected book and summary passages and questions that mention the drug, an alias or its class, including in explanations.','meta'));
       const chapterPassages = entry.passages.filter(p => p.kind === 'chapter');
       const studyPassages = entry.passages.filter(p => p.kind === 'study');
@@ -312,10 +313,7 @@ window.HazzardDrugs = (() => {
     function entryRow(entry,selected){
       const row = el('details', '', 'drug-entry'); row.id = 'drug-' + entry.id; row.dataset.drugId = entry.id;
       const summary = el('summary'), name = el('strong', entry.name), meta = el('span', entry.kind === 'class' ? 'Drug class' : entry.class || (entry.bankOnly?'Question bank only':''), 'drug-class');
-      const passages=entry.passages,questions=entry.questions;
-      const caption=el('span','','drug-row-caption');
-      const amount=el('small',counts(passages,questions));
-      caption.append(meta,amount);summary.append(name,caption);
+      name.dir='auto';meta.dir='auto';summary.append(name,meta);
       const body = el('div', '', 'drug-body'); row.append(summary, body);
       if (entry.id === selected || (entry.previousId && entry.previousId === selected)) { row.open = true; populateRow(row); }
       return row;
@@ -361,7 +359,7 @@ window.HazzardDrugs = (() => {
       const groups=new Map(),jumps=document.createDocumentFragment();
       let selected=null;
       for(const entry of matches){
-        const letter=initial(entry.name);if(!groups.has(letter))groups.set(letter,[]);
+        const letter=initial(/^\d+-valent\s/i.test(entry.name)?entry.name.replace(/^\d+-valent\s+/i,''):entry.name);if(!groups.has(letter))groups.set(letter,[]);
         groups.get(letter).push(entry);
       }
       const sortedLetters=[...groups.keys()].sort();

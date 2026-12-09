@@ -1,10 +1,10 @@
 /* Bank and chapter browsing share the canonical question directory. */
 window.HazzardPracticeDirectory = (() => {
   const PAGE = 16;
-  const kinds = [['past','Official'],['practice','Practice'],['all','All']];
+  const kinds = [['past','Past exams'],['practice','Book questions'],['all','All']];
   const clean = value => String((window.HazzardPrivateBank ? HazzardPrivateBank.plain(value) : value) || '').replace(/<[^>]*>/g, ' ').replace(/\(\.([א-ת])/gu, '($1').replace(/(^|[^א-ת])([בהוכלמש]{1,2})(\d+%|[A-Za-z]{3,})/gu, '$1$2 $3').replace(/\s+/g, ' ').trim();
   const yieldSlice = () => new Promise(resolve => setTimeout(resolve, 0));
-  const heading = (q) => q.kind === 'past' ? HazzardMCQ.sourceLabel(q) : q.sourceChecked ? 'Book-verified practice' : 'Practice';
+  const heading = (q) => q.kind === 'past' ? HazzardMCQ.sourceLabel(q) : 'Book question';
   let optionsRequest,optionText,prepSerial=0;
   const prepared=new Map(),memberships=new Map();
   function chapterIds(chapter){
@@ -142,13 +142,13 @@ window.HazzardPracticeDirectory = (() => {
         url.searchParams.delete('browse');url.searchParams.set('q',q.id);url.searchParams.set('from','questions');url.searchParams.set('kind',kind);
         if(term)url.searchParams.set('term',term);else url.searchParams.delete('term');url.hash='';
         a.href=url.href;a.dataset.questionId=q.id;
-        const labels=[heading(q)];if(chapter==='bank'&&/^\d+$/.test(q.chapter||''))labels.push('Ch '+q.chapter);
+        const labels=q.kind==='past'?[heading(q)]:[];if(chapter==='bank'&&/^\d+$/.test(q.chapter||''))labels.push('Ch '+q.chapter);
         // Saved, answered and missed show as icons after the sitting and chapter; their words stay for screen readers.
         const marks=[];if(saved.questions[q.id]?.saved)marks.push(['bookmark','Saved']);
         const answer=HazzardChanged.priorAnswer(q,answers.get(q.id));if(answer?.checked)marks.push(q.accepted.includes(answer.selected)?['done','Answered']:['missed','Missed']);
         meta.textContent=labels.join(' · ');
         for(const [icon,word] of marks)meta.insertAdjacentHTML('beforeend','<span class="directory-mark directory-'+icon+'" title="'+word+'">'+HazzardIcon(icon)+'<span class="sr-only"> '+word+'</span></span>');
-        a.append(text,meta);li.append(a);frag.append(li);
+        a.append(text);if(labels.length||marks.length)a.append(meta);li.append(a);frag.append(li);
       }
       list.replaceChildren(frag);more.hidden=filtered.length<=limit;
       if(!filtered.length)count.textContent=term?'No questions match this search.':chapter!=='bank'&&!rows.length?'No questions for this chapter yet.':'No questions in this source.';
