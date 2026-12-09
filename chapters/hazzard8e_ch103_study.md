@@ -41,6 +41,11 @@ In 2010, Wolfe and colleagues published criteria requiring no tender-point exami
 | Widespread pain index (WPI), 0–19 | Count 19 listed body areas with pain or tenderness over the past 7 days (jaws, shoulders, arms, hips/buttocks, legs, neck, back, chest, abdomen) | **WPI ≥7 with SS ≥5**, or WPI 3–6 with SS ≥9; symptoms at a similar level for ≥3 months with no other explanatory disorder |
 | Symptom severity (SS), 0–12 | Score fatigue, cognitive trouble, and waking unrefreshed (0–3 each, past 7 days), plus lower abdominal pain/cramps, depression, and headache (0–1 each, past 6 months) | Total score adds to 0–31; in the 2011 study, a total of ≥13 yielded 96.6% sensitivity and 91.8% specificity |
 
+**How to read fibromyalgia WPI / SS diagnostic criteria (Table 103-1)**
+
+- **Two qualifying score paths (symptoms ≥3 months):** **WPI ≥7 with SS ≥5**, OR **WPI 3–6 with SS ≥9** (revised to **WPI 4–6** in 2016; no tender-point exam required).
+- **2016 generalized-pain rule & exam trap:** 2016 requires pain in **4 of 5 regions** (excluding jaw, chest, and abdomen) and **dropped** the exclusion of other disorders, so fibromyalgia can coexist with rheumatic disease; the 2011 self-report survey (total ≥13/31) is for research, not individual diagnosis.
+
 ### The 2016 revision
 
 The 2016 revision requires a WPI of **7 or more** with an SSS of 5 or more (<a href="?chapter=103#book-table-103-1">Table 103-1</a>). Alternatively, it accepts a WPI of 4 to 6 with a symptom severity score (SSS) of 9 or more. It also requires generalized pain for at least 3 months in 4 of 5 regions. Those five regions are left upper, right upper, left lower, right lower, and axial.

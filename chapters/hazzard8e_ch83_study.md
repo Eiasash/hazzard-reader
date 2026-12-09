@@ -127,6 +127,11 @@ Acute kidney injury (AKI) is a rapid rise in serum creatinine over hours to days
 | Oliguric | 100 to below 400 mL/day | Intermediate severity |
 | Anuric | Below 100 mL/day | Severe injury or complete obstruction |
 
+**How to read AKI urine output categories and KDIGO rule**
+
+- **Prognostic ladder:** **nonoliguric (≥400 mL/day)** carries the best prognosis; **oliguric (100 to <400 mL/day)** signals intermediate severity; **anuric (<100 mL/day)** signals severe injury or complete obstruction.
+- **KDIGO diagnostic rule & trap:** AKI is defined by creatinine rising **≥0.3 mg/dL in 48 h**, **≥1.5× baseline in 7 d**, or urine **<0.5 mL/kg/h for 6 h** — serum creatinine lags behind early injury, and even a <50% rise increases long-term CKD risk.
+
 > Current practice (not the book): KDIGO defines AKI as creatinine rising ≥ 0.3 mg/dL (26.5 µmol/L) in 48 hours. Baseline rises ≥1.5x in 7 days or urine < 0.5 mL/kg/h for 6 hours also qualify.
 
 Most patients with AKI are **older than 65 years**. Preexisting CKD, polypharmacy, and blunted thirst drive this vulnerability. Even a creatinine rise under 50% raises long-term CKD risk.

@@ -30,12 +30,20 @@ About **one-third** of AD cases in Hazzard (and **45.3% / ~45%** across **14 mod
 
 ## Clinical features and mild cognitive impairment
 
+**Normal aging, MCI, and dementia diagnostic stages (Tables 59-1, 59-2)**
+
 | State | Objective cognition | Daily independence |
 |---|---|---|
 | Normal aging / SCD | Normal for age (SCD: perceived decline, normal tests) | Fully intact |
 | **MCI** | Impaired in **≥1 domain** (affects 15%–20%; converts **12%–15%/yr**; amnestic→AD) | **Preserved** (may take longer or use lists) |
 | **All-cause dementia** | NIA-AA: **≥2 of 5 domains** (DSM-5: ≥1 of 6; DSM-5 AD requires memory/learning) | **Lost** (interferes with usual activities; excludes delirium/psychiatric) |
 | **Probable AD** | Insidious months-to-years worsening, amnestic or nonamnestic | Interferes with activities; competing causes excluded |
+
+**How to read normal aging, MCI, and dementia stages**
+
+- **Normal / SCD vs MCI:** SCD has perceived decline with normal objective tests; **MCI** shows objective impairment in **≥1 domain** (12%–15%/yr dementia conversion) while **daily independence remains preserved**.
+- **MCI vs Dementia (decision line):** **lost daily independence** separates dementia from MCI — NIA-AA requires **≥2 of 5 domains** impairing usual activities (DSM-5 requires ≥1 of 6).
+- **Exam trap:** **never diagnose dementia during resolving delirium** — document baseline and retest after recovery, and remember *APOE* ε4 does not establish probable AD.
 
 **Exam traps:** Lost daily independence—not borderline test scores—separates dementia from MCI. MCI: approximately 12% to 15% progress each year to AD or other dementia. **Never diagnose dementia during resolving delirium** (document baseline and retest after recovery). Longitudinal decline or causal *APP/PSEN1/PSEN2* mutations raise certainty (unlike *APOE* ε4).
 
@@ -52,6 +60,8 @@ Screen reversible causes (anticholinergic/sedating drugs, depression, hearing lo
 - **Routine labs:** B12, folate, TSH, 25-OH vitamin D, CBC, metabolic panel, LFTs (add HIV, syphilis, thiamine selectively).
 - **Routine neuroimaging:** Noncontrast head CT or MRI for all documented impairment (MRI better shows lacunes; add MRA for bruits/sudden change, EEG for seizures/CJD).
 
+**Dementia subtype comparison (AD, VCID, DLB, FTD)**
+
 | Subtype | Course & leading domain | Key clues |
 |---|---|---|
 | **AD** | Insidious; recent memory (or language/visuospatial/executive) | Behavioral changes/sundowning later |
@@ -59,15 +69,29 @@ Screen reversible causes (anticholinergic/sedating drugs, depression, hearing lo
 | **DLB** | Progressive fluctuating attention/alertness; visuospatial/executive | Recurrent visual hallucinations, parkinsonism, RBD, falls/syncope, neuroleptic sensitivity |
 | **FTD** | Insidious early behavioral or language loss; memory/visuospatial spared | Disinhibition, apathy, empathy loss, perseveration, hyperorality |
 
+**How to read dementia subtypes**
+
+- **AD vs FTD:** AD starts insidiously with **recent memory** (or language/visuospatial/executive variants); FTD starts early with **behavior or language** changes (disinhibition, apathy, hyperorality) while sparing memory/visuospatial skills.
+- **DLB core clues:** fluctuating attention/alertness, recurrent visual hallucinations, parkinsonism, RBD, falls/syncope, and severe **neuroleptic sensitivity**.
+- **VCID (VasCog-2-WSO 2025) & mixed trap:** requires both clinical deficit (MCI 1–2 SD intact IADLs; VaD ≥2 SD lost independence) AND neuroimaging (≥2 non-brainstem lacunes, Fazekas 2–3, or infarcts/ICH); when vascular criteria coexist with positive AD biomarkers, diagnose **mixed dementia**.
+
 > Current practice (not the book): VasCog-2-WSO 2025 requires both clinical and imaging proof, drops gait/urinary symptoms as nonspecific, and no longer excludes major depression.
 
 **Exam trap:** When vascular criteria coexist with positive AD biomarkers (CSF/plasma p-tau181, p-tau217, Aβ42:40, amyloid PET, or AD mutation/*APOE* ε4 homozygosity—not a single ε4 allele), diagnose **mixed dementia**.
+
+**Alzheimer disease biomarker frameworks (AT(N), AA 2024, IWG 2024)**
 
 | Biomarker framework | Diagnostic rule | Cognitively normal + biomarkers |
 |---|---|---|
 | **2018 AT(N)** | Amyloid (**low CSF Aβ42** or amyloid PET) + Tau (**high p-tau**) | N markers (t-tau, NfL, atrophy) are nonspecific; FDG-PET separates AD from FTD/DLB |
 | **2024 AA** | Abnormal **Core 1** (amyloid PET, CSF ratios, or **plasma p-tau217**; Core 2 tau PET/MTBR-tau243 stages) | **Stage 1** biological AD; Stage 0 = deterministic mutation; **Stage 2** = transitional decline, normal tests; **Stage 3** = MCI (impaired tests, independent); Stages 4–6 = mild/mod/severe dementia |
 | **2024 IWG** | **Clinical phenotype + positive CSF/PET** required | **Asymptomatic at risk** (NOT AD), except **presymptomatic AD**: Down syndrome, *APP/PSEN1/PSEN2*, *APOE* ε4/ε4 + *SORL1*, or amyloid + neocortical tau PET |
+
+**How to read AD biomarker frameworks (AT(N), AA 2024, IWG 2024)**
+
+- **2018 AT(N) direction:** AD biomarkers move in opposite directions — **CSF Aβ42 falls** while **p-tau rises** (neurodegeneration markers like t-tau/NfL/atrophy are nonspecific).
+- **2024 AA biological staging (Stages 0–6):** abnormal **Core 1** biomarkers (amyloid PET, CSF ratios, or **plasma p-tau217**) define biological AD even without symptoms — **Stage 0** (deterministic gene), **Stage 1** (biomarker only), **Stage 2** (transitional decline, normal tests), **Stage 3** (MCI: impaired tests, independent), **Stages 4–6** (mild/mod/severe dementia).
+- **2024 IWG split & exam trap:** IWG requires **symptoms + biomarkers** and calls cognitively normal amyloid-positive adults **asymptomatic at risk** (not AD), reserving **presymptomatic AD** for Down syndrome, *APP/PSEN1/PSEN2*, *APOE* ε4/ε4 + *SORL1*, or amyloid + neocortical tau PET.
 
 2025 AA blood-test accuracy: triage ≥90% sens / ≥75% spec (confirm with PET/CSF); replacement ≥90% / ≥90%.
 

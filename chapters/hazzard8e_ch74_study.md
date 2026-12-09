@@ -70,6 +70,11 @@ By the Fourth Universal Definition, abnormal troponin is **above (>)** the 99th 
 | Type 1 (spontaneous) MI | Atherosclerotic plaque rupture or erosion | ST-segment elevation MI (STEMI) or non-ST-segment elevation MI (NSTEMI); antithrombotic therapy and catheterization |
 | Type 2 (secondary) MI | Oxygen supply–demand imbalance | Fixed coronary artery disease (CAD), spasm, anemia, hypotension, tachyarrhythmia, sepsis, chronic obstructive pulmonary disease (COPD), or congestive heart failure (CHF); ~30% have acute noncardiac illness; treat stressor |
 
+**How to read myocardial injury vs acute MI types**
+
+- **Injury vs MI (two-step check):** troponin **>99th percentile URL** without rise/fall = **chronic injury** (CKD, LVH); rise/fall **without** ischemia = **acute injury** (HF, myocarditis); rise/fall **plus** acute ischemia (symptoms, ECG, imaging, thrombus) = **acute MI**.
+- **Type 1 vs Type 2 MI:** **Type 1** is plaque rupture/erosion (treat with antithrombotics/catheterization); **Type 2** is supply–demand mismatch (sepsis, anemia, hypotension, tachyarrhythmia — ~30% have acute noncardiac illness, so treat the underlying stressor).
+
 <p class="section-sources">Sources: <a href="?chapter=74#p1133">Hazzard pp. 1133–1137</a>, <a href="?chapter=74#p1139">p. 1139</a>.</p>
 
 ## Clinical presentation

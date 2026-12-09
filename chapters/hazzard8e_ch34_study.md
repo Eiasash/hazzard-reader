@@ -136,6 +136,11 @@ The World Health Organization (WHO) grades hearing by the **four-frequency pure-
 | 80 to <95 dB | Profound | Conversational speech cannot be heard |
 | ≥95 dB | Complete | Complete loss of conversational speech |
 
+**How to read WHO PTA4 hearing loss grades**
+
+- **15-dB ladder (better ear):** **<20 dB** normal, **20–<35** mild (trouble in noise), **35–<50** moderate (trouble in quiet & noise), **50–<65** moderately severe (hears raised voices), **65–<80** severe (misses most speech), **80–<95** profound, **≥95 dB** complete.
+- **How PTA4 is calculated:** averages pure-tone thresholds across four frequencies (**500, 1000, 2000, and 4000 Hz**) in the **better ear**.
+
 ### Management by PTA4 range, hearing technologies, and ACHIEVE trial outcomes
 
 No therapy restores lost cochlear hair cells, and device uptake remains low. Fewer than 20% of eligible adults use hearing aids. Fewer than 5% receive cochlear implants. Barriers include stigma, cost, limited access, and incomplete peripheral sound restoration.
@@ -148,6 +153,12 @@ No therapy restores lost cochlear hair cells, and device uptake remains low. Few
 | Generally ≤60 dB (10–60 dB) | Over-the-counter (OTC) hearing aids | Covers 90%–95% of persons with loss; no clinician fitting required |
 | 20 to 90 dB | Prescription hearing aids | Higher output and custom programming via audiologist |
 | **≥60 dB** in one or both ears | Cochlear implant evaluation | Refer when well-fitted aids fail; ~2-hour outpatient surgery, 6–12 months acclimatization |
+
+**How to read hearing loss interventions by PTA4**
+
+- **≤60 dB (mild-to-moderate):** over-the-counter (OTC) hearing aids cover 90%–95% of adults with hearing loss without clinician fitting; communication strategies apply at any PTA4.
+- **20–90 dB:** prescription audiologist-fitted hearing aids offer higher output and custom programming.
+- **≥60 dB referral threshold:** refer for **cochlear implant evaluation** in either ear once well-fitted hearing aids fail.
 
 A Cochrane review found that hearing aids improve hearing-specific and health-related quality of life. The **ACHIEVE randomized controlled trial (RCT)** tested hearing intervention in adults aged 70–84 years. Across the full cohort, intervention did not reduce 3-year cognitive decline.
 

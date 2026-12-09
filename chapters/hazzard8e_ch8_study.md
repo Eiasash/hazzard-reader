@@ -107,6 +107,13 @@ no: Continue routine care and repeat fall screening annually (p. 120)
 | Short Physical Performance Battery (SPPB; 5–7 min) | Combines chair stands, standing balance, and gait speed | Scored 0 (worst) to 12 (best) |
 | Functional reach (2 min) | Measure forward reach distance | Adjusted odds of > 2 falls in 6 months: 8.1 if unable, 4.0 if ≤ 15 cm, 2.0 if 15 to < 25 cm |
 
+**How to read gait and balance fall-risk tests**
+
+- **Timed Up and Go (TUG):** ≥12 seconds flags fall risk, and >15 seconds gives 88% sensitivity and 94% specificity (Table 8-3).
+- **Gait speed:** taking >13 seconds over 10 meters (<0.8 m/s) doubles recurrent fall odds (LR 2.0).
+- **SPPB (0–12):** combines chair stands, balance stances, and gait speed from 0 (worst) to 12 (best).
+- **Functional reach:** inability to reach carries 8.1× adjusted odds of >2 falls in 6 months, ≤15 cm carries 4.0× odds, and 15 to <25 cm carries 2.0× odds.
+
 ```chart
 type: bar
 title: Functional reach adjusted odds ratio for >2 falls in 6 months
@@ -156,6 +163,12 @@ Unable to reach | 8.1 | p. 121
 | Montreal Cognitive Assessment (MoCA; 10–15 min) | Not listed | Designed for MCI; requires paid certification; bias with ≤ 12 years schooling |
 | Rowland Universal Dementia Assessment Scale (RUDAS; 10 min) | 89% / 98% | Easily translated for diverse groups; needs in-person testing and education adjustment for cube drawing |
 
+**How to read brief cognitive screens**
+
+- **Fastest low-bias screens (<5 min):** Mini-Cog (76%/89%) and MIS (87%/97%) minimize education bias; GPCOG (96%/62%) needs its informant part when indeterminate.
+- **Multidomain & diverse-language screens (7–15 min):** MoCA targets MCI (education bias at ≤12 school years), MMSE has age/education bias, and RUDAS (89%/98%) translates cleanly across languages.
+- **Decision rule & exam trap:** brief screens shift probability rather than diagnose dementia — follow any abnormal screen with full multidomain testing, and remember BAS is insensitive to MCI.
+
 **In hospital, evaluate mental status against baseline.** Older adults are highly vulnerable to delirium. Screen on admission and periodically during hospitalization. The Confusion Assessment Method (CAM), including an intensive care unit (ICU) version, assesses four core features:
 
 - Acute or fluctuating change
@@ -189,6 +202,12 @@ Unable to reach | 8.1 | p. 121
 | Instrumental activities of daily living (IADLs) | Shopping, transportation, telephone, meals, housework, home repair, laundry, medicines, finances | Independent community living |
 | Advanced activities of daily living (AADLs) | Occupational, recreational, and social roles | Early decline before overt disability |
 
+**How to read daily living activity levels (BADL / IADL / AADL)**
+
+- **AADLs (work, hobbies, social roles):** fall first and signal early decline before overt disability appears.
+- **IADLs (shopping, transport, finances, medicines, meals, housework):** define whether a person can live independently in the community.
+- **BADLs (bathing, dressing, toileting, continence, grooming, feeding, transferring):** track essential self-care and severe disability; always ask what the patient *can* do versus what others do for them.
+
 **Combine self-report with observed performance.** Quality-of-life tools like the Short-Form 36 (SF-36) and Short-Form 12 (SF-12) include BADL and IADL items. Open-ended questions suit healthier adults, while observed performance tests refine prognosis across settings. Pairing patient and family history with direct observation helps during acute illness recovery.
 
 <p class="section-sources">Sources: <a href="?chapter=8#p118">Hazzard p. 118, 123</a>.</p>
@@ -217,6 +236,13 @@ Unable to reach | 8.1 | p. 121
 | 8 | Very severe frailty | Completely dependent and approaching end of life; typically cannot recover even from minor illness |
 | 9 | Terminally ill | Expected survival under 6 months in someone not otherwise living with severe frailty |
 
+**How to read the Clinical Frailty Scale (CFS 1–9)**
+
+- **1–3 (fit to managing well) vs 4 (very mild frailty):** 1–3 are active or controlled; 4 is still independent for daily help but feels slowed up or symptom-limited.
+- **5 (mild) vs 6 (moderate):** 5 needs help with high-order IADLs (finances, transport, heavy housework); 6 needs help with all outside tasks, housekeeping, bathing, and minimal dressing (ADLs begin).
+- **7–9 (severe to terminal):** 7 is completely dependent for personal care yet stable (<6-month death not imminent), 8 cannot recover even from minor illness, and 9 has <6-month survival without severe frailty.
+- **Exam trap:** age alone never assigns a CFS score, living alone does not rule out dependence, and walking slowly with a walker can still be independent.
+
 **Frailty generally parallels dementia severity.** In mild dementia (roughly CFS 5), patients forget recent event details, repeat questions, and withdraw socially. Moderate dementia (CFS 6) impairs recent memory and requires prompting for personal care.
 
 **Advanced dementia corresponds to severe frailty.** Severe dementia (CFS 7) makes personal care impossible without help. Very severe dementia often leaves patients bedfast and nearly mute.
@@ -234,6 +260,12 @@ Unable to reach | 8.1 | p. 121
 | Exhaustion | Answer of 2 or 3 (3–4 days or most of week) to "everything was an effort" or "could not get going" |
 | Slowness (4.6-meter [15-foot] walk) | ≥ 7 seconds (men ≤ 173 cm, women ≤ 159 cm); ≥ 6 seconds (taller men and women) |
 | Low activity | Minnesota Leisure Time Activity < 383 kilocalories/week (men) or < 270 kilocalories/week (women) |
+
+**How to read the Fried frailty phenotype (0–5)**
+
+- **Score bands:** **0** = robust, **1–2** = prefrail, and **≥3** = frail across the 5 physical criteria.
+- **Objective vs self-report items:** weakness (grip strength by sex/BMI) and slowness (4.6-m walk ≥6 or ≥7 s by height/sex) require measurement; shrinking (>4.5 kg or 5%/yr, or BMI <19), exhaustion, and low kcal/wk capture weight, energy, and activity.
+- **Clinical trigger:** early weakness or slow gait prompts evaluation for underlying disease and intervention with strength, activity, and nutrition while the patient can still participate.
 
 **A Vulnerable Elders Survey-13 (VES-13) score of 3 or more signals vulnerability.** Scored up to 10 points, 3 or more carried 4.2 times the 2-year risk of death or decline.
 

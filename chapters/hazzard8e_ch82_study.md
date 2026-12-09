@@ -113,6 +113,12 @@ The 2002 National Kidney Foundation (NKF) guidelines define chronic kidney disea
 | Stage 4 | 15–29 | Severe loss, refer to nephrology |
 | Stage 5 | <15 or dialysis | Kidney failure |
 
+**How to read CKD GFR stages (G1–G5; Table 82-1)**
+
+- **Stages 1–2 (≥90 and 60–89):** require **documented kidney damage** (chiefly proteinuria) persisting **≥3 months** — GFR 60–89 alone without damage is not CKD.
+- **Below 60, drop by 15s:** **3A** = 45–59 (lower complication burden); **3B** = 30–44 (rising complications); **4** = 15–29 (**nephrology referral threshold**); **5** = **<15** or dialysis (kidney failure).
+- **Chronicity rule:** damage or reduced GFR must persist **≥3 months** to separate CKD from acute kidney injury.
+
 Declining GFR brings nine major complications shown in Table 82-2:
 
 - Hypertension

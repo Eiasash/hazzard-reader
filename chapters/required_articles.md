@@ -84,3 +84,9 @@ Apply in adults aged ≥65 across ambulatory, acute, and institutional care (exc
 | Colchicine (kidney) | Reduce dose and monitor if CrCl <30 mL/min | Increased gastrointestinal, neuromuscular, and bone marrow toxicity | Strong · moderate |
 | Dofetilide (kidney) | Reduce dose if CrCl 20–59 mL/min; avoid if CrCl <20 mL/min | QTc prolongation and torsades de pointes | Strong · moderate |
 | Apixaban (kidney) | Removed from Beers kidney-function table (2023) | Emerging evidence and clinical experience support safe use at lower renal function | Removed |
+
+**How to read the AGS Beers Criteria 2023 table**
+
+- **Scope & strength:** applies to adults **≥65** across ambulatory, acute, and institutional care (**excluding hospice/end-of-life**); each row pairs a recommendation (`Avoid`, `Use with caution`, `Reduce dose`, `Alternatives`, or `Removed`) with recommendation strength (`Strong`/`Weak`) and evidence quality.
+- **Five table sections inside this list:** general potentially inappropriate drugs (top rows), drug–disease/syndrome interactions (`Heart failure` through `Falls/fractures`), drugs to use with caution (`Dabigatran` to `TMP-SMX + RASi`), high-risk drug–drug interactions (`Opioids + benzodiazepines` to `Warfarin`), and kidney-function limits (`Nitrofurantoin` to `Apixaban`).
+- **Key 2023 exam shifts:** avoid starting **warfarin** and avoid long-term **rivaroxaban** (prefer apixaban); **apixaban** was **removed** from the kidney-function avoidance table; avoid **primary-prevention aspirin**, **all sulfonylureas**, **scheduled PPIs >8 wk**, **≥3 CNS-active drugs**, and **baclofen** at eGFR <60.

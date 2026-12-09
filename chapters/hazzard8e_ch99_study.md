@@ -33,6 +33,12 @@ Standard diagnostic cutoffs apply unchanged at every age because they predict mi
 | Fasting plasma glucose (FPG) | 100–125 mg/dL | ≥126 mg/dL |
 | 2-hour oral glucose tolerance test (OGTT) | 140–199 mg/dL | ≥200 mg/dL |
 
+**How to read diagnostic glycemic cutoffs (Table 99-1)**
+
+- **Diabetes cutoffs (unchanged with age):** **A1C ≥6.5%**, **FPG ≥126 mg/dL**, or **2-h OGTT ≥200 mg/dL** (or random glucose ≥200 mg/dL with classic symptoms); confirm with two abnormal results unless symptomatic.
+- **Prediabetes band:** A1C **5.7%–6.4%**, FPG **100–125 mg/dL**, or 2-h OGTT **140–199 mg/dL**.
+- **Geriatric exam trap:** **A1C identifies the fewest older adults** with diabetes and is falsely lowered by shortened RBC survival (hemolysis, transfusion, CKD/ESA) — use glucose testing directly when RBC turnover is altered.
+
 > Current practice (not the book): A random plasma glucose ≥200 mg/dL with classic hyperglycemic symptoms or crisis also establishes diabetes. Otherwise, confirm using two abnormal results from one or two tests.
 
 The three tests reflect distinct physiology and often disagree in late life. **A1C identifies the fewest older adults** with diabetes. Impaired fasting glucose (IFG) misses many people with impaired glucose tolerance (IGT) on an OGTT. It also misses isolated postchallenge hyperglycemia (IPH).
@@ -224,6 +230,12 @@ Comorbidities, cognition, and daily function determine the tier. **Poor health**
 | Intermediate health | ≥3 non-diabetes chronic illnesses, and/or mild cognitive impairment (MCI) or early dementia, or ≥2 IADL impairments |
 | Poor health | Any one: end-stage medical illness, moderate-to-severe dementia, ≥2 ADL impairments, or long-term nursing facility |
 
+**How to read older-adult diabetes health tiers (Table 99-6)**
+
+- **Good health:** **0–2** non-diabetes chronic illnesses, **0 ADL** impairments, and **≤1 IADL** impairment — age alone never downgrades a healthy 75+-year-old.
+- **Intermediate health:** **≥3** non-diabetes illnesses, **MCI/early dementia**, or **≥2 IADL** impairments.
+- **Poor health (any-one rule):** **any single** criterion — end-stage illness, moderate-to-severe dementia, **≥2 ADL** impairments, or long-term nursing facility — places the patient in Poor health.
+
 ![Table 99-6: Conceptual framework for glycemic targets by health status and hypoglycemia-risk drug use (p. 1571)](hazzard8e_ch99_table99-6_p1571.webp)
 
 **Hazzard glycemic targets by health tier and hypoglycemia-risk drugs**
@@ -233,6 +245,11 @@ Comorbidities, cognition, and daily function determine the tier. **Poor health**
 | Good | A1C <7.5%, fasting 90–130, bedtime 90–150 | A1C ≥7.0% to <7.5%, fasting 90–150, bedtime 100–180 |
 | Intermediate | A1C <8.0%, fasting 90–150, bedtime 100–180 | A1C ≥7.5% to <8.0%, fasting 100–150, bedtime 150–180 |
 | Poor | A1C <8.5%, fasting 100–180, bedtime 110–200 | A1C ≥8.0% to <8.5%, fasting 100–180, bedtime 150–250 |
+
+**How to read Hazzard glycemic targets by tier and drug class (Table 99-6)**
+
+- **Upper A1C ceilings (step by 0.5%):** Good **<7.5%**, Intermediate **<8.0%**, Poor **<8.5%** (~200 mg/dL average; looser risks glycosuria, dehydration, and poor wound healing).
+- **Lower A1C floor rule:** when taking **insulin, sulfonylurea, or glinide**, add a **0.5% lower floor** (**≥7.0%**, **≥7.5%**, **≥8.0%**) and raise bedtime targets to prevent hypoglycemia; no lower floor is needed on non-hypoglycemic drugs (e.g., metformin, SGLT2i).
 
 All glucose values in the table above are in mg/dL, and shared decision-making may move individualized goals lower or higher. An **A1C of 8.5%** averages roughly 200 mg/dL, and looser targets may cause glycosuria, dehydration, hyperglycemic crisis, and poor wound healing. An independent 71-year-old on basal insulin at A1C 7.4% fits Good Health without added mealtime insulin. A nursing-home resident on empagliflozin at A1C 8.1% meets Poor Health without hypoglycemia-risk drugs.
 
@@ -247,6 +264,11 @@ All glucose values in the table above are in mg/dL, and shared decision-making m
 | Group 1 (Healthy) | <7.0%–7.5% | 80–130 mg/dL | 80–180 mg/dL | <130/80 mm Hg | ≥70% (≤4% ≤70 mg/dL) |
 | Group 2 (Intermediate) | <8.0% | 90–150 mg/dL | 100–180 mg/dL | <130/80 mm Hg | ≥50% (<1% <70 mg/dL) |
 | Group 3 (Poor) | Avoid A1C reliance | 100–180 mg/dL | 110–200 mg/dL | <140/90 mm Hg | Prevent lows and symptoms |
+
+**How to read ADA 2026 older-adult diabetes goals**
+
+- **Group 1 (Healthy) vs Group 2 (Intermediate):** A1C **<7.0%–7.5%** (CGM TIR ≥70%, ≤4% ≤70 mg/dL) vs **<8.0%** (CGM TIR ≥50%, <1% <70 mg/dL); both target BP **<130/80 mm Hg** if safely achievable.
+- **Group 3 (Poor):** **avoid A1C reliance**, target glucose **100–180** fasting / **110–200** bedtime and BP **<140/90**, focusing on preventing lows and symptomatic hyperglycemia (note ADA 2020–2022 used <140/90 for older exam items).
 
 Exam editions: ADA 2020–2022 had A1C <7.5% and BP <140/90.
 
@@ -499,6 +521,11 @@ Near end of life, strict A1C, blood pressure, and lipid targets lose benefit, an
 | Stage B (months) | Simplify antiglycemic regimens, relax dietary restrictions |
 | Stage C (weeks) | Relax glucose targets with caregivers, avoid long-acting sulfonylureas |
 | Stage D (days) | Stop monitoring on diet or metformin, stop pills and GLP-1 agonists |
+
+**How to read end-of-life diabetes prognosis stages (A–D; Table 99-16)**
+
+- **Stage A (years) & Stage B (months):** review time-to-benefit of preventive drugs (A), then simplify antiglycemic regimens and relax diets (B) — **never stop all treatment at a months prognosis**.
+- **Stage C (weeks) & Stage D (days):** relax targets (108–270 mg/dL comfort range, avoiding **≥350 mg/dL** symptoms) and stop long-acting sulfonylureas (C); in final days (D), stop pills/GLP-1s and monitoring on diet/metformin, while **always continuing basal insulin in T1D**.
 
 If stopping insulin in Stage D, use daily urinalysis and give 6 units rapid-acting insulin above 360 mg/dL. Continuing insulin is mandatory in T1D. Cut prior dose 25% as morning glargine and adjust 10%–20% outside 144–360 mg/dL. Never stop all treatment at a **months prognosis** (Stage B); simplify drugs and relax diets.
 

@@ -174,6 +174,11 @@ Across all three disorders, symptoms must last **≥~6 months** and cause clinic
 | Female orgasmic disorder | Marked delay, infrequency, absence, or reduced intensity on ~75%–100% of occasions | Lifelong/acquired, generalized/situational, never had orgasm under any situation, severity |
 | Genito-pelvic pain/penetration disorder | ≥1 of 4 persistent difficulties (vaginal penetration, marked vulvovaginal/pelvic pain, anticipatory fear/anxiety of pain, or pelvic floor muscle tensing) | Lifelong/acquired, severity (no generalized/situational specifier) |
 
+**How to read DSM-5 female sexual disorder criteria**
+
+- **Shared mandatory gate:** all three disorders require symptoms lasting **≥~6 months** with **clinically significant personal distress** (not partner dissatisfaction or low frequency alone), after excluding medical, medication, and relationship causes.
+- **Disorder thresholds:** interest/arousal needs **≥3 of 6** symptoms; orgasmic disorder needs marked delay/absence on **~75%–100%** of occasions; genito-pelvic pain/penetration needs **≥1 of 4** persistent difficulties (and omits the generalized/situational specifier).
+
 ### Underlying causes and implicated medications
 
 Separate primary (lifelong) causes from secondary psychological, biological, and social or partner drivers. **Treating underlying illnesses** such as incontinence, vaginal atrophy, sleep dysfunction, and depression is an essential first step. Doing so can offset drug side effects, and implicated medication classes (with limited older-woman evidence) are listed below.

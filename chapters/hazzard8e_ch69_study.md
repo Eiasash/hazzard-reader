@@ -87,6 +87,11 @@ Match the instrument to the clinical task. A brief inventory uncovers neglected 
 | Memorial Symptom Assessment Scale (MSAS) | 32 symptoms | Measures occurrence, severity, and distress; length limits clinic use |
 | Edmonton Symptom Assessment Scale | 9 symptoms | Uses a 0 to 10 rating scale; borrowed from oncology for geriatric and palliative care |
 
+**How to read symptom assessment instruments**
+
+- **Brief intake vs full multidimensional:** **Brief Symptom Inventory** (10 items, validated in community elders) and **ESAS** (9 items, 0–10 rating) work cleanly at routine visits; **MSAS** (32 items) separates occurrence, severity, and distress but is too long for busy clinics.
+- **Follow-up rule:** keep the **same tool, recall window, and activity context** across visits so score shifts reflect true symptom change.
+
 <p class="section-sources">Sources: <a href="?chapter=69#p1072">Hazzard p. 1072</a>.</p>
 
 ## Evaluating fatigue
@@ -180,6 +185,11 @@ Dyspnea is expected in cancer, heart failure, advanced lung disease, and end-of-
 | Grade 3 | Walking slower than peers, or stopping after 1.6 km or 15 minutes |
 | Grade 4 | Stopping after about 91 m (100 yd) or a few minutes on level ground |
 | Grade 5 | Too breathless to leave the house or breathless when undressing |
+
+**How to read MRC (1–5) and mMRC (0–4) dyspnea grades (Table 69-1)**
+
+- **Grade ladder (1 → 5):** **1** = strenuous exercise only; **2** = hurrying/slight hill; **3** = slower than peers or stops after 1.6 km/15 min; **4** = stops after ~91 m (100 yd) or a few minutes on level ground; **5** = housebound or breathless undressing.
+- **Conversion & exam trap:** GOLD's **mMRC (0–4) = MRC minus 1**, with **mMRC ≥2** (= MRC ≥3) marking higher symptom burden; always ask which activities a sedentary patient avoids so you do not underestimate severity.
 
 > Current practice (not the book): Global Initiative for Chronic Obstructive Lung Disease (GOLD) uses the modified Medical Research Council (mMRC) scale. It runs 0 to 4 (MRC minus 1); mMRC 2 or higher marks higher burden.
 
