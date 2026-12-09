@@ -536,10 +536,10 @@ window.HazzardStudyPage = (() => {
       let origin=null,dragged=false;
       document.addEventListener('pointerdown',event=>{
         origin=event.target.closest?.(ABBR_SEL)?[event.clientX,event.clientY]:null;
-        dragged=false;if(!event.target.closest?.('#abbrTip'))hideAbbrTip();
+        dragged=false;if(!origin&&!event.target.closest?.('#abbrTip'))hideAbbrTip();
       },true);
       document.addEventListener('pointermove',event=>{
-        if(origin&&Math.hypot(event.clientX-origin[0],event.clientY-origin[1])>5)dragged=true;
+        if(!dragged&&origin&&Math.hypot(event.clientX-origin[0],event.clientY-origin[1])>5){dragged=true;hideAbbrTip();}
       },true);
       document.addEventListener('pointercancel',()=>{if(origin)dragged=true;origin=null;},true);
       document.addEventListener('pointerup',()=>{origin=null;},true);

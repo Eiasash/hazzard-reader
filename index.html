@@ -785,7 +785,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
   </div>
   <section id="homeRecent" hidden><h2>Recently read</h2><ul></ul></section>
   <nav class="home-shortcuts" aria-label="Find study material"><a id="homeChapters" href="?tab=chapters" aria-label="Browse chapters"><svg class="home-shortcut-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></svg><span>Chapters</span></a><a id="homeWeakest" href="?stats=1#stats-weak" data-home-experienced hidden aria-label="Weakest topics"><svg class="home-shortcut-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20h16"/><path d="M7 16v-5M12 16V8M17 16v-2"/></svg><span>Weakest</span></a><a href="?chapter=bank" data-home-experienced hidden><svg class="home-shortcut-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="3.5" width="16" height="17" rx="2"/><path d="M8 8.5h8M8 12h8M8 15.5h5"/></svg><span>Questions</span></a></nav>
-  <a class="home-coverage" id="homeCoverage" hidden href="?stats=1"><span class="home-ring"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle class="stats-ring" cx="50" cy="50" r="40"/><circle class="stats-arc" id="homeArc" cx="50" cy="50" r="40" pathLength="100" stroke-dasharray="0 100" transform="rotate(-90 50 50)"/><text id="homeFirstTry" x="50" y="52" text-anchor="middle" dominant-baseline="middle">–</text></svg><span>Right first time</span></span><span class="home-bars"><span class="home-bars-title">Exam progress</span><span class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5.5c2.5-1 5.5-1 8 .5v13c-2.5-1.5-5.5-1.5-8-.5zM20 5.5c-2.5-1-5.5-1-8 .5v13c2.5-1.5 5.5-1.5 8-.5z"/></svg><span>Book chapters</span><span id="homeReadCount">…</span><span class="home-meter" id="homeRead" role="progressbar" aria-label="Book chapters read" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><i></i></span></span><span class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="3.5" width="14" height="17" rx="2"/><path d="M8.5 8.5h7M8.5 12h7M8.5 15.5h4"/></svg><span>Summaries</span><span id="homeStudiedCount">…</span><span class="home-meter" id="homeStudied" role="progressbar" aria-label="Summaries read" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><i></i></span></span><span id="homeCoverageLine" class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1 1-1.1 1.8M12 17v.01"/></svg><span>Past-exam questions</span><span id="homeAnsweredCount">…</span><span class="home-meter" id="homeAnswered" role="progressbar" aria-label="Official exam questions answered" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><i></i></span></span><span id="homeStatusLink" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v10M8 10.5l4 4 4-4M5 19h14"/></svg><span id="homeStatus" role="status"></span></span></span></a>
+  <div class="home-progress-card"><a class="home-coverage" id="homeCoverage" hidden href="?stats=1"><span class="home-ring"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle class="stats-ring" cx="50" cy="50" r="40"/><circle class="stats-arc" id="homeArc" cx="50" cy="50" r="40" pathLength="100" stroke-dasharray="0 100" transform="rotate(-90 50 50)"/><text id="homeFirstTry" x="50" y="52" text-anchor="middle" dominant-baseline="middle">–</text></svg><span>Right first time</span></span><span class="home-bars"><span class="home-bars-title">Exam progress</span><span class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5.5c2.5-1 5.5-1 8 .5v13c-2.5-1.5-5.5-1.5-8-.5zM20 5.5c-2.5-1-5.5-1-8 .5v13c2.5-1.5 5.5-1.5 8-.5z"/></svg><span>Book chapters</span><span id="homeReadCount">…</span><span class="home-meter" id="homeRead" role="progressbar" aria-label="Book chapters read" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><i></i></span></span><span class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="3.5" width="14" height="17" rx="2"/><path d="M8.5 8.5h7M8.5 12h7M8.5 15.5h4"/></svg><span>Summaries</span><span id="homeStudiedCount">…</span><span class="home-meter" id="homeStudied" role="progressbar" aria-label="Summaries read" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><i></i></span></span><span id="homeCoverageLine" class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1 1-1.1 1.8M12 17v.01"/></svg><span>Past-exam questions</span><span id="homeAnsweredCount">…</span><span class="home-meter" id="homeAnswered" role="progressbar" aria-label="Official exam questions answered" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><i></i></span></span></span></a><span id="homeStatusLink" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v10M8 10.5l4 4 4-4M5 19h14"/></svg><span id="homeStatus" role="status"></span></span></div>
   <p class="meta" id="homeExamPace" hidden></p>
   <button type="button" id="homeRetry" hidden>Retry study progress</button>
   <p class="home-foot"><a id="homeBackup" hidden href="?tab=settings&amp;panel=backup"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="4" rx="1"/><path d="M6 9v9a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V9M10 13h4"/></svg><span id="homeBackupLabel">Backup</span></a></p>
@@ -2678,7 +2678,7 @@ async function fillNotebookHighlights(list,ch,items,onCountChange,ticket){
   setNotebookBusy(true);
   let sections;
   try{sections=await notebookSections(ch,items);}
-  catch{sections=[{heading:'Chapter unavailable · saved text',marks:items.map(m=>({...m,number:null})),unplaced:true}];}
+  catch{sections=[{heading:'Chapter unavailable · saved text',marks:items.map(m=>({...m,number:null,unplaced:true})),unplaced:true}];}
   finally{setNotebookBusy(false);}
   if(ticket!==notebookRenderTicket||!list.isConnected){list.style.minBlockSize='';return;}
   const result=document.createDocumentFragment();let index=0;
@@ -3140,24 +3140,30 @@ async function renderNotebook(snap=null){
   $('#notebookSavedDrill').setAttribute('aria-label','Review saved questions ('+drillableSaved.length+')');
 
   function rank(id){return /^\d+$/.test(id)?Number(id):id==='law'?1000:id==='articles'?1001:id==='unassigned'?3000:2000;}
-  const renderedNodes=new Map();
+  const renderedNodes=new Map();let defaultHighlightChapter=null;
   function buildGroupBox(g){
     const box=notebookElement('details','nb-group nb-chapter'),summary=notebookElement('summary','nb-chapter-summary'),title=notebookElement('strong','',g.title),counts=notebookElement('small','nb-counts');
     title.dir='auto';counts.dir='ltr';box.dataset.notebookChapter=g.id;summary.append(title,counts);box.append(summary);
+    const latestLink=notebookElement('a','nb-chapter-open','Open latest highlight');latestLink.hidden=true;box.append(latestLink);
+    const preview=notebookElement('small','nb-chapter-preview');preview.dir='auto';title.append(preview);
     const qWrap=notebookElement('div','nb-questions-slot');qWrap.hidden=true;box.append(qWrap);
     let placeCount=g.views.reduce((n,v)=>n+v.places.length,0),hydratingQuestions=false;
     function count(){
-      const marks=g.views.flatMap(v=>v.marks.filter(m=>{
-        if(notebookRemovedHighlights.has(notebookHighlightId(v.ch,m.kind,m.id)))return false;
-        const row=box.querySelector('[data-notebook-view="'+CSS.escape(v.ch)+'"] [data-notebook-mark="'+CSS.escape(m.id)+'"]');
-        return !row||!!row.querySelector('button.nb-quote:not(:disabled)');
-      }).map(m=>({at:m.at||0,href:'?chapter='+encodeURIComponent(v.ch)+'#hl-'+encodeURIComponent(m.id)})));
-      for(const q of g.questions.values())for(const m of q.marks)if(!m.unplaced&&!notebookRemovedAnswerHighlights.has(m.id))marks.push({at:m.at||0,href:HazzardEvidence.questionURL(q.id)+'&answerHighlight='+encodeURIComponent(m.id)});
-      title.textContent=g.title;
-      if(marks.length){
-        const latest=marks.reduce((a,b)=>a.at>=b.at?a:b),link=notebookElement('a','nb-chapter-open',g.title);
-        link.href=latest.href;link.setAttribute('aria-label','Open the latest highlight in '+g.title);title.replaceChildren(link);
+      const marks=[];
+      for(const v of g.views)for(const m of v.marks){
+        if(notebookRemovedHighlights.has(notebookHighlightId(v.ch,m.kind,m.id)))continue;
+        const row=box.open&&box.querySelector('[data-notebook-view="'+CSS.escape(v.ch)+'"] [data-notebook-mark="'+CSS.escape(m.id)+'"] button.nb-quote:not(:disabled)');
+        marks.push({at:m.at||0,text:m.text,href:row?'?chapter='+encodeURIComponent(v.ch)+'#hl-'+encodeURIComponent(m.id):null});
       }
+      for(const q of g.questions.values())for(const m of q.marks){
+        if(notebookRemovedAnswerHighlights.has(m.id))continue;
+        const placed=box.open&&g.hydrated&&m.unplaced===false;
+        marks.push({at:m.at||0,text:m.text,href:placed?HazzardEvidence.questionURL(q.id)+'&answerHighlight='+encodeURIComponent(m.id):null});
+      }
+      marks.sort((a,b)=>b.at-a.at);
+      preview.textContent=marks[0]?.text||'';
+      const latest=marks.find(m=>m.href);latestLink.hidden=!latest;
+      if(latest)latestLink.href=latest.href;else latestLink.removeAttribute('href');
       const reading=g.views.reduce((n,v)=>n+v.history.length+v.marks.filter(m=>!notebookRemovedHighlights.has(notebookHighlightId(v.ch,m.kind,m.id))).length,0);
       const answers=[...g.questions.values()].flatMap(q=>q.marks).filter(m=>!notebookRemovedAnswerHighlights.has(m.id)).length;
       const total=[...g.questions.values()].filter(q=>q.saved||q.unsure||Boolean(HazzardPlan.errorFor(q.id))||q.marks.some(m=>!notebookRemovedAnswerHighlights.has(m.id))).length;
@@ -3218,8 +3224,8 @@ async function renderNotebook(snap=null){
         for(const m of v.history){const el=notebookElement('p','nb-history-quote',[m.text,m.note].filter(Boolean).join(' — '));el.dir='auto';el.dataset.earlier=v.ch+':'+m.id+':'+m.at;sec.append(el);}
       }
     }
-    box.addEventListener('toggle',fillQuestions);
-    box.open=notebookOpenGroups.has(g.id)||!notebookClosedGroups.has(g.id)&&(g.views.some(v=>v.marks.length)||[...g.questions.values()].some(q=>q.marks.length));
+    box.addEventListener('toggle',()=>{count();fillQuestions();});
+    box.open=notebookOpenGroups.has(g.id)||(!notebookClosedGroups.has(g.id)&&g.id===defaultHighlightChapter);
     if(box.open&&g.questions.size)queueMicrotask(fillQuestions);
     renderedNodes.set(g.id,{box,count,renderQuestionsSlot,fillQuestions});
     return box;
@@ -3318,7 +3324,9 @@ async function renderNotebook(snap=null){
   const latest=g=>Math.max(0,...g.views.flatMap(v=>[...v.marks,...v.places,...v.history].map(m=>Number(m.at)||0)),...[...g.questions.values()].flatMap(q=>[q.at,...q.marks.map(m=>m.at||0)]));
   const compareGroups=(a,b)=>latest(b)-latest(a)||rank(a.id)-rank(b.id)||a.title.localeCompare(b.title);
   const initialFrag=document.createDocumentFragment();
-  for(const g of [...groups.values()].sort(compareGroups)){
+  const orderedGroups=[...groups.values()].sort(compareGroups);
+  defaultHighlightChapter=orderedGroups.find(g=>g.views.some(v=>v.marks.length)||[...g.questions.values()].some(q=>q.marks.length))?.id;
+  for(const g of orderedGroups){
     initialFrag.append(buildGroupBox(g));
   }
   const topicsBox=buildSavedTopicsBox();
@@ -3538,7 +3546,7 @@ async function searchChapters(){
   const drugSearch=q.length>=3&&!chapterNumber?HazzardLoadScript('js/drug-index.js').then(()=>HazzardDrugs.search(q)).then(async matches=>{
     if(ticket!==searchTicket)return;
     const exact=matches.find(m=>[m.name,...m.aliases].some(n=>n.toLowerCase()===q));
-    const detail=exact?await HazzardDrugs.detail(exact):null;
+    const detail=exact?await HazzardDrugs.detail(exact).catch(()=>null):null;
     if(ticket!==searchTicket)return false;
     for(const match of matches){
       const item=document.createElement('li'),link=document.createElement('a'),name=document.createElement('strong'),note=document.createElement('small');

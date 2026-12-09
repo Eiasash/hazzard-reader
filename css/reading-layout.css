@@ -174,3 +174,6 @@ body #reader #copy[data-chapter-id^=law] a:is(.cite-line,.pg-cite) {display:inli
 
 /* Nested mark and bidi spans inherit a single caption size instead of shrinking it again. */
 body #reader #copy :is(.section-sources,.reading-sources,.law-sources) :is(a,span,bdi,small,summary){font-size:var(--type-small)!important;line-height:1.5}
+
+#copy details.book-note-entry:not([open]){display:none!important}
+#copy details.book-note-entry[open]{margin:.45em 0;border:0}

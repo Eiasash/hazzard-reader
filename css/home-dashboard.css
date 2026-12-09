@@ -97,7 +97,10 @@ body #desk .dashboard-resume, body #desk a.home-coverage {padding-block:12px;mar
 #desk .home-help {margin-block-start:0}
 #desk .dashboard-resume {flex:.5 0 auto;align-content:center}
 #desk .home-daily {flex:1 0 auto;display:flex;flex-direction:column;justify-content:center}
-#desk #homeCoverage {flex:.7 0 auto}
+#desk .home-progress-card {flex:.7 0 auto;display:flex;flex-direction:column;justify-content:center;border:1px solid var(--rule);border-radius:10px;background:var(--surface)}
+#desk .home-progress-card:has(#homeCoverage[hidden]):has(#homeStatusLink[hidden]) {display:none}
+body #desk .home-progress-card #homeCoverage {border:0;background:transparent}
+#desk .home-progress-card #homeStatusLink:not([hidden]) {padding:4px 12px 8px}
 #desk .home-help a {min-height:44px}
 #desk #homeStatusLink:not([hidden]) {display:block;font:400 var(--type-small)/1.3 var(--ui);color:var(--muted)}
 #desk #homeStatusLink svg {display:none}

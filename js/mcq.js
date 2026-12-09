@@ -240,7 +240,7 @@ window.HazzardMCQ = (() => {
       bar.append(menu);
     }
     const save=page.querySelector('[data-revision="questions"]');
-    if(save){const saved=save.getAttribute('aria-pressed')==='true',paper=!!page.querySelector('.paper-progress');save.textContent=paper?(saved?'✓ Marked':'Mark'):(saved?'✓ Saved':'Save');save.setAttribute('aria-label',saved?'Remove saved question':'Save question');}
+    if(save){const saved=save.getAttribute('aria-pressed')==='true';save.textContent=saved?'✓ Saved':'Save';save.setAttribute('aria-label',saved?'Saved question · remove from Notebook':'Save question to Notebook');}
     if(page.querySelector('.mcq-options')&&!bar.querySelector('.mcq-key-hints')){
       const isSim=bar.classList.contains('sim-actions');
       const hasUnsure=!isSim&&!!page.querySelector('[data-mcq="unsure"]');
@@ -676,34 +676,9 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     const trap=paragraphs.find(p=>/^(?:Trap|מלכודת|נקודת בלבול)\s*[:·—]/iu.test(text(p)));
     if(trap)parts.push([he?'מלכודת':'Trap',text(trap).replace(/^[^:·—]+[:·—]\s*/,'')]);
     const brief=document.createElement('div');brief.className='answer-brief';brief.dataset.readerMetadata='answer-preview';
-    const words=value=>value.trim().split(/\s+/).filter(Boolean);
-    // Include labels and the full-explanation control in the visible 80-word allowance.
-    const outcome=section.parentElement?.querySelector(':scope > .mcq-result');
-    const outcomeWords=outcome?words(outcome.textContent).length:6+accepted.length;
-    const controls=section.parentElement?.querySelector(':scope > .mcq-error-log');
-    const feedbackWords=controls?[...controls.querySelectorAll('button,[role="status"]')].reduce((n,el)=>n+words(el.textContent).length,0):0;
-    const budget=75-outcomeWords-feedbackWords-words(title?.textContent||'').length-2-parts.reduce((n,[label])=>n+words(label).length,0);
-    // Keep a complete thought for each part before allocating extra words to the opening sentences.
-    const choices=parts.map(([,raw],i)=>i===0&&lead?[raw]:[raw,...raw.split(/(?<=[.!?])\s+(?=[^\d])|\s*;\s*/u)].filter(t=>words(t).length>=3));
-    const extracts=choices.map((options,i)=>options.reduce((best,t)=>words(t).length<words(best).length?t:best,parts[i][1]));
-    let used=extracts.reduce((sum,t)=>sum+words(t).length,0);
-    if(used>budget){
-      let left=budget;
-      if(lead)left-=words(lead).length;
-      const shortest=extracts.map((_,i)=>i).filter(i=>i!==0||!lead).sort((a,b)=>words(extracts[a]).length-words(extracts[b]).length);
-      for(const [position,i] of shortest.entries()){
-        const limit=Math.max(1,Math.floor(left/(shortest.length-position)));
-        if(words(extracts[i]).length>limit)extracts[i]=words(extracts[i]).slice(0,limit).join(' ')+'…';
-        left-=words(extracts[i]).length;
-      }
-    }else{
-      for(const [i,options] of choices.entries()){
-        const prior=words(extracts[i]).length,better=options.find(t=>used-prior+words(t).length<=budget);
-        if(better){extracts[i]=better;used+=words(better).length-prior;}
-      }
-    }
-    for(const [i,[label,,description]] of parts.entries()){
-      const excerpt=i===0&&lead?lead:extracts[i];
+    for(const [i,[label,raw,description]] of parts.entries()){
+      // Keep the key point complete. Other rows end at a sentence boundary, never inside a clinical qualification.
+      const excerpt=i===0&&lead?lead:raw.split(/(?<=[.!?])\s+(?=(?:[A-Z\u05d0-\u05ea]|["“]))/u)[0];
       const row=document.createElement('p'),caption=document.createElement('strong');
       row.dir=lang.dir;caption.textContent=label;
       if(description){row.className='answer-option-summary';row.setAttribute('aria-label',description);caption.dir='auto';}
@@ -1505,7 +1480,9 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     function saveErrorBox(box,tagOverride){
       if(!box)return false;
       const input=box.querySelector('[data-error-rule]');
-      const activeTag=tagOverride!==undefined?tagOverride:(box.querySelector('[data-error-tag][aria-pressed="true"]')?.dataset.errorTag||'');
+      const tagButton=box.querySelector('[data-error-tag][aria-pressed="true"]');
+      const retained=failedNotes.get(box.dataset.errorLog)||HazzardPlan.errorFor(box.dataset.errorLog);
+      const activeTag=tagOverride??(box.querySelector('[data-error-tag]')?(tagButton?.dataset.errorTag||''):(retained?.tag||''));
       const statuses=box.querySelectorAll('.mcq-error-saved');
       try{
         HazzardPlan.setError(box.dataset.errorLog,{tag:activeTag,rule:input?input.value:''});
