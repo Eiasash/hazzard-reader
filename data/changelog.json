@@ -2,9 +2,16 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v597",
+      "version": "v598",
       "date": "2026-12-10",
       "changes": ["Crossed-out answers, searches and enlarged tables reopen where you left them; chapter and flashcard lists show fewer redundant choices."]
+    },
+    {
+      "version": "v597",
+      "date": "2026-12-10",
+      "changes": [
+        "Book tables and figures: 68 highlighted images replaced with clean ones (including Table 59-1)."
+      ]
     },
     {
       "version": "v596",
