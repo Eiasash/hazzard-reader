@@ -79,7 +79,57 @@ function smoothPageMarkers(copy){
   }
 }
 
-const searchText=node=>node.textContent.replace(/\s+/g,' ').trim();
+ const searchText=node=>node.textContent.replace(/\s+/g,' ').trim();
+ const mixedRuns=/(?:\p{Script=Latin}[\p{Script=Latin}\p{M}\d]*|(?:[<>≤≥±≈][ \t]*)?\d+(?:[.,/]\d+)*[%‰+]?)(?:(?:[ \t]*[–—−:&/’'-][ \t]*|[ \t]+(?=\p{Script=Latin})|,[ \t]+(?=\p{Script=Latin}))[\p{Script=Latin}\d][\p{Script=Latin}\p{M}\d]*[%‰+]?)*/gu;
+ function isolateMixedText(root){
+   const walker=proseWalker(root),nodes=[];
+   while(walker.nextNode()){
+     const node=walker.currentNode;
+     if(node.parentElement.closest('bdi,[data-bidi-edge],code')||node.parentElement.closest('[dir]')?.dir==='ltr'
+         ||!node.parentElement.closest('[dir=rtl]'))continue;
+     nodes.push(node);
+   }
+   for(const node of nodes){
+     const fragment=document.createDocumentFragment();let at=0;
+     for(const match of node.data.matchAll(mixedRuns)){
+       const run=document.createElement('bdi');run.dir='ltr';run.textContent=match[0];
+       fragment.append(node.data.slice(at,match.index),run);at=match.index+match[0].length;
+     }
+     if(at){fragment.append(node.data.slice(at));node.replaceWith(fragment);}
+   }
+   // Treat a parenthesized comparison as one unit with the English name in
+   // front of it. The comparator itself still reads right to left.
+   const comparisons=/^(?:\s+)?\(\s*(?:[A-Za-z][A-Za-z\d -]*?)\s+(?:מעל|מתחת|עד)\s+\d+(?:[.,]\d+)?\s*\)/u;
+   for(const term of root.querySelectorAll('bdi[dir=ltr],[data-bidi-edge=both]')){
+     if(!term.closest('[dir=rtl]'))continue;
+     if(/^\d[\d.,/%‰+\s–—−-]*$/u.test(term.textContent)){
+       const prior=term.previousSibling;
+       const sign=prior?.nodeType===Node.TEXT_NODE&&prior.data.match(/[<>≤≥±≈][ \t]*$/u);
+       if(sign)term.prepend(prior.splitText(sign.index));
+       term.classList.add('bidi-number');
+     }
+     const next=term.nextSibling;
+     if(next?.nodeType!==Node.TEXT_NODE||!/^[ \t]*\(/.test(next.data)||!/[A-Za-z]/.test(term.textContent)||
+         term.closest('.bidi-comparison'))continue;
+     const siblings=[];
+     for(let n=next;n&&siblings.length<8;n=n.nextSibling){
+       if(n.nodeType!==Node.TEXT_NODE&&!n.matches('bdi,[data-bidi-edge]'))break;
+       siblings.push(n);
+     }
+     const comparison=siblings.map(n=>n.textContent).join('').match(comparisons)?.[0];
+     if(!comparison)continue;
+     let end=comparison.length;
+     for(const node of siblings){
+       if(end>node.textContent.length){end-=node.textContent.length;continue;}
+       const range=document.createRange();range.setStartBefore(term);
+       if(end===node.textContent.length)range.setEndAfter(node);
+       else if(node.nodeType===Node.TEXT_NODE)range.setEnd(node,end);
+       else break;
+       const group=document.createElement('bdi');group.dir='ltr';group.className='bidi-comparison';
+       group.append(range.extractContents());range.insertNode(group);break;
+     }
+   }
+ }
 function searchBlocks(root,allModes=false){return [...root.querySelectorAll('h1,h2,h3,h4,p,li,td,th,caption,figcaption,.book-caption,summary')].filter(n=>(allModes||!window.HazzardRevisionFocus?.hides(n))&&!n.closest('[data-reader-metadata]:not([data-reader-metadata="cram-panel"])')&&!n.querySelector('p,li,td,th,details,h1,h2,h3,h4')&&searchText(n))}
 // Only build-listed nodes are visited. Personal markup and user gestures never trigger a bidi scan.
 function textKey(value){
@@ -633,5 +683,5 @@ function wrapInlineCitations(root,opts={}){
     if(opts.studySources)sizeStudyCitations(block,inNested,skipBlock);
   }
 }
- return {nonProseSelector,isProseNode,isProseRange,proseWalker,formatHebrewReferences,renderMarkdown,smoothPageMarkers,searchText,searchBlocks,textKey,applyLayout,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations,isCitationAside,withoutCitationAsides};
+  return {nonProseSelector,isProseNode,isProseRange,proseWalker,formatHebrewReferences,isolateMixedText,renderMarkdown,smoothPageMarkers,searchText,searchBlocks,textKey,applyLayout,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations,isCitationAside,withoutCitationAsides};
 })();

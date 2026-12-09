@@ -247,8 +247,6 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 .stats-basic-line{margin:0 0 12px;padding-left:58px;font-size:var(--type-label)}
 .stats-basic-line a{display:inline-flex;align-items:center;min-height:44px}
 .nb-answer-list>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:8px}
-.nb-answer-list>summary:before{content:'\25b8';font-size:var(--type-control)}
-.nb-answer-list[open]>summary:before{content:'\25be'}
 .chapter-missed{display:block;color:var(--muted);font-size:var(--type-label)}
 .mcq-quick-filters,.mcq-session-controls{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
 .mcq-quick-filters button,.mcq-session-controls button{min-height:44px;min-width:44px;padding:8px 12px;font-size:var(--type-label)}

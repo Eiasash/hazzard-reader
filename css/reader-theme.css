@@ -41,4 +41,4 @@ body,input,select,textarea,button,table{font-family:var(--ui)}
 
 :root[data-font=inter] {--ui:Inter,Heebo,"Noto Sans","Noto Sans Hebrew",system-ui,sans-serif;--reading:var(--ui)}
 
-:root[data-text-size=medium]:has(.reader-links){--type-body:1.125rem;--type-control:var(--type-body)}
+:root[data-text-size=medium]:has(.reader-standalone){--type-body:1.125rem;--type-control:var(--type-body)}

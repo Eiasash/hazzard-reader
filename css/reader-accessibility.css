@@ -4,8 +4,8 @@
          summary,a[href],[role="button"],[role="tab"]) {min-block-size:var(--control-hit-height,44px)!important}
   /* Links and terms inside a sentence wrap with the sentence. Standalone controls keep their hit area. */
   :where(.reading-copy,.mcq-explanation,#tableViewer,#cramBody,#revisionCards) .study-abbr,
-  :where(.reading-copy,.mcq-explanation,#tableViewer,#cramBody,#revisionCards) :is(p,li,td,th,dd,blockquote,figcaption) a[href]:not([data-standalone-link],[role=button]),
-  :where(.reading-sources,.section-sources) :is(a[href],.reading-page-trigger,summary) {
+  :where(.reading-copy,.mcq-explanation,#tableViewer,#cramBody,#revisionCards) :is(p,li,td,th,dd,blockquote,figcaption) a[href]:not([data-standalone-link],[role=button],.reading-source-former),
+  :where(.reading-sources,.section-sources) :is(a[href],.reading-page-trigger,summary):not(.chapter-sources>summary) {
     display:inline!important;min-block-size:0!important;min-inline-size:0!important;
     padding:0!important;margin:0!important;vertical-align:baseline!important
   }
@@ -131,8 +131,8 @@ html:not([data-keyboard-navigation]) :focus-visible:not(input, textarea), [tabin
 /* Printed passages stay quiet until the reader requests their exam links. */
 body:not(.reading-exam-links) #readPane :is(.exam-links,.section-practice,.exam-missed,.exam-page-badge):not([data-exam-destination]),
 #studyPane :is(.exam-links,.section-practice,.exam-missed):not([data-exam-destination]) { display:none !important; }
-.exam-link-preference, .printed-mark-setting { display:flex; align-items:center; column-gap:10px; min-block-size:44px; cursor:pointer; }
-.exam-link-preference input, #panel input#showPrintedMarks { inline-size:20px; block-size:20px; min-height:0; min-width:0; flex:0 0 20px; margin:0; accent-color:var(--accent); }
+.exam-link-preference { display:flex; align-items:center; column-gap:10px; min-block-size:44px; cursor:pointer; }
+.exam-link-preference input { inline-size:20px; block-size:20px; min-height:0; min-width:0; flex:0 0 20px; margin:0; accent-color:var(--accent); }
 
 #reader.page { padding-inline: max(var(--gutter), 50px); }
 .mcq-explanation { padding-inline: max(var(--gutter), 50px); }

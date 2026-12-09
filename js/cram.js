@@ -125,16 +125,16 @@ window.HazzardCram = (() => {
     if (aids.length) {
       if (onStudyPage && !showNumbers) {
         const body = document.createElement('div'); body.className = 'memory-aids-body';
-        const sr = document.createElement('h2'); sr.className = 'sr-only'; sr.dataset.readerMetadata = 'cram-heading'; sr.textContent = chapter==='law'?'עזרי זיכרון':'Memory hooks';
+        const sr = document.createElement('h2'); sr.className = 'sr-only'; sr.dataset.readerMetadata = 'cram-heading'; sr.textContent = 'Memory hooks';
         body.append(sr, HazzardMemoryAids.render(chapter + 's', aids, onStudyPage));
         frag.append(body);
       } else {
         const box = document.createElement('details'); box.className = 'memory-aids';
         if (onStudyPage) box.id = 'memory-aids';
-        const summary = document.createElement('summary'); summary.textContent = (chapter==='law'?'עזרי זיכרון':'Memory hooks')+' · '+aids.length;
+        const summary = document.createElement('summary'); summary.textContent = 'Memory hooks · '+aids.length;
         const body = document.createElement('div'); body.className = 'memory-aids-body';
         if (onStudyPage) {
-          const sr = document.createElement('h2'); sr.className = 'sr-only'; sr.dataset.readerMetadata = 'cram-heading'; sr.textContent = chapter==='law'?'עזרי זיכרון':'Memory hooks';
+          const sr = document.createElement('h2'); sr.className = 'sr-only'; sr.dataset.readerMetadata = 'cram-heading'; sr.textContent = 'Memory hooks';
           body.append(sr);
         }
         body.append(HazzardMemoryAids.render(chapter + 's', aids, onStudyPage));
@@ -215,7 +215,7 @@ window.HazzardCram = (() => {
       body.replaceChildren(message, retry);
     }
     const title = copy.querySelector(':scope > h1') || copy.querySelector('h1');
-    summary.textContent=study==='laws'?'עזרי זיכרון':'Memory hooks';
+    summary.textContent='Memory hooks';
     if(title)title.after(panel);else copy.prepend(panel);
     if (location.hash === '#chapter-cram') panel.open = true;
     return panel;

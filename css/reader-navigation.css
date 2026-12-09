@@ -11,22 +11,18 @@ body #chapterHeader :is(.chapter-heading,.library-header,.nav-page-title,.flash-
   margin:0 auto; width:100%; min-width:0; text-align:center!important; color:var(--ink); opacity:1;
   overflow:hidden; white-space:nowrap; text-overflow:ellipsis; line-height:1.3;
 }
-body #chapterHeader #navBack,body #chapterHeader #navForward,
+body #chapterHeader #navBack,
 body #chapterHeader #headerNotebook,body #chapterHeader #findToggle {
   position:absolute; top:0; margin:0!important; height:var(--header-row)!important; border:0!important;
   border-radius:0!important; background:transparent!important; box-shadow:none!important;
 }
 body #chapterHeader #navBack {left:2px}
-body #chapterHeader #navForward {right:2px}
-html body #chapterHeader #headerNotebook {right:46px;left:auto;position:absolute!important;display:inline-flex!important}
-html body #chapterHeader #headerNotebook:has(+ #navForward[hidden]) {right:4px}
-html body #chapterHeader :is(#navBack,#navForward).nav-trail-btn:not([hidden]) {border:0!important;border-radius:0!important}
-body #chapterHeader #findToggle {left:auto;right:90px}
-body #chapterHeader:has(#navForward[hidden]) #findToggle {right:48px}
+html body #chapterHeader #headerNotebook {right:4px;left:auto;position:absolute!important;display:inline-flex!important}
+html body #chapterHeader #navBack.nav-trail-btn:not([hidden]) {border:0!important;border-radius:0!important}
+body #chapterHeader #findToggle {left:auto;right:48px}
 body #chapterHeader.study-header .chapter-heading {inset-inline:max(92px,var(--title-gutter))}
-body #chapterHeader:not([data-question-search=hidden]):has(#navForward:not([hidden])) .chapter-heading {inset-inline:136px}
 body:has(#mcqViewport[data-timed-exam]:not([hidden])) #chapterHeader .chapter-heading {inset-inline:48px}
-body #chapterHeader :is(#navBack,#navForward):disabled {opacity:.35}
+body #chapterHeader #navBack:disabled {opacity:.35}
 body:not(.nav-page-open):not(.flashcards-open):not(.statistics-open) #chapterHeader.study-header:not([data-library=home]):not([data-library=chapters]):not([data-library=drugs]):has(.chapter-switch:not([hidden])) {
   display:block!important; height:88px!important; padding:0!important;
 }
@@ -53,9 +49,6 @@ body #chapterHeader #chapterHeaderTitle {display:block;line-height:var(--header-
 #reader #copy #study-key-numbers h3:has(+ul:not(:has(>li))) {display:none}
 @media(max-width:380px){body #chapterHeader.study-header nav.chapter-switch:not([hidden]){gap:0}.chapter-switch .ic{width:.85em}}
 @media(max-width:600px){
-  body #chapterHeader.study-header:not([data-question-search=hidden]):has(#navForward:not([hidden])) .chapter-heading {
-    inset-inline:48px 136px;
-  }
   body #chapterHeader.study-header nav.chapter-switch:not([hidden]){
     display:grid!important;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);
     gap:2px;width:100%;overflow:visible;

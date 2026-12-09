@@ -81,7 +81,7 @@ window.HazzardPracticeDirectory = (() => {
     if(text)node.textContent=text;
     return node;
   }
-  function mount(host, rows, {chapter, chapterTitle, answers, saved, signal, resume}) {
+  function mount(host, rows, {chapter, chapterTitle, answers, saved, signal, resumeId}) {
     const prior=history.state?.hazzardDirectory || history.state?.hazzardSnapshot?.mcq?.directory || {};
     const params=new URL(location.href).searchParams;
     const chosen=prior.kind || params.get('kind') || (params.get('source')==='practice'?'practice':'');
@@ -96,19 +96,32 @@ window.HazzardPracticeDirectory = (() => {
     const types=element('div','directory-types'),count=element('p','directory-count'),more=element('button','directory-more','Show more questions');
     more.hidden=true;
     types.setAttribute('role','group');types.setAttribute('aria-label','Question source');count.setAttribute('role','status');
-    const links=element('div','directory-tools');const link=(label,href,icon,name)=>{const a=element('a','',label);a.insertAdjacentHTML('afterbegin',HazzardIcon(icon));a.setAttribute('aria-label',name);a.href=href;links.append(a);return a;};
-    let startLink=null,filtersLink=null;
+    const controls=element('div','directory-controls');controls.id='directory-filters';controls.append(search,types);
+    const links=element('div','directory-tools');
+    const startLink=element('a','','Start');links.append(startLink);
+    function questionURL(q){
+      const url=new URL(location.href);
+      url.searchParams.delete('browse');url.searchParams.set('q',q.id);url.searchParams.set('from','questions');url.searchParams.set('kind',kind);
+      if(term)url.searchParams.set('term',term);else url.searchParams.delete('term');url.hash='';
+      return url.href;
+    }
+    let filtersLink;
     const syncLinks=()=>{
       if(!filtersLink)return;
-      if(!resume)startLink.href='?chapter=bank&startPractice=1&source='+encodeURIComponent(kind);
-      filtersLink.href='?chapter=bank&openFilters=1&source='+encodeURIComponent(kind);
+      startLink.href=resumeId?HazzardMCQ.practiceURL():'?chapter=bank&view=questions&startPractice=1&source='+encodeURIComponent(kind);
+      filtersLink.href='?chapter=bank&view=questions&openFilters=1&source='+encodeURIComponent(kind);
     };
     if(chapter==='bank'){
-      startLink=link(resume?'Resume':'Start',resume?HazzardMCQ.practiceURL():'?chapter=bank&startPractice=1&source='+encodeURIComponent(kind),'play',resume?'Resume practice':'Start practice');
-      filtersLink=link('Filters','?chapter=bank&openFilters=1&source='+encodeURIComponent(kind),'filter','Practice filters');
+      if(resumeId)startLink.textContent='Resume';
+      filtersLink=element('a','','Filters');links.append(filtersLink);
       syncLinks();
+    }else{
+      const filters=element('button','','Filters');filters.type='button';
+      filters.setAttribute('aria-controls',controls.id);filters.setAttribute('aria-expanded','true');
+      filters.onclick=()=>{controls.hidden=!controls.hidden;filters.setAttribute('aria-expanded',String(!controls.hidden));};
+      links.append(filters);
     }
-    page.append(title,search,types);if(links.childElementCount)page.append(links);page.append(count,list,more);host.replaceChildren(page);
+    page.append(title,links,controls,count,list,more);host.replaceChildren(page);
     const remember=()=>{
       if(signal.aborted)return;
       const previous=history.state?.hazzardDirectory,scroll=host.scrollTop;
@@ -132,16 +145,20 @@ window.HazzardPracticeDirectory = (() => {
       if(ticket!==drawTurn||signal.aborted)return;
       more.textContent='Show more questions';
       const filtered=matches(rows,kind,term);
+      if(chapter!=='bank'){
+        const previous=filtered.find(q=>q.id===resumeId),start=previous||filtered[0];
+        startLink.textContent=previous?'Resume':'Start';
+        if(start)startLink.href=questionURL(start);else startLink.removeAttribute('href');
+        startLink.setAttribute('aria-disabled',String(!start));
+      }
       for(const b of types.children)b.setAttribute('aria-pressed',String(b.dataset.kind===kind));
-      count.textContent=filtered.length+' '+(filtered.length===1?'question':'questions');
+      count.textContent=filtered.length.toLocaleString('en-GB')+' '+(filtered.length===1?'question':'questions');
       const frag=document.createDocumentFragment();
       for(const q of filtered.slice(0,limit)){
         const li=element('li'),a=element('a','directory-question'),text=element('strong','directory-stem',clean(q.q)),meta=element('span','directory-meta');
         const script=HazzardMCQ.questionScript(q);text.dir=script.dir;text.lang=script.lang;
-        const url=new URL(location.href);
-        url.searchParams.delete('browse');url.searchParams.set('q',q.id);url.searchParams.set('from','questions');url.searchParams.set('kind',kind);
-        if(term)url.searchParams.set('term',term);else url.searchParams.delete('term');url.hash='';
-        a.href=url.href;a.dataset.questionId=q.id;
+        HazzardChapterContent.isolateMixedText(text);
+        a.href=questionURL(q);a.dataset.questionId=q.id;
         const labels=q.kind==='past'?[heading(q)]:[];if(chapter==='bank'&&chapterTitle(q))labels.push(chapterTitle(q));
         // Saved, answered and missed show as icons after the sitting and chapter; their words stay for screen readers.
         const marks=[];if(saved.questions[q.id]?.saved)marks.push(['bookmark','Saved']);

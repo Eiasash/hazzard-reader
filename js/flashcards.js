@@ -323,6 +323,7 @@ window.HazzardFlashcards = (() => {
     article.hidden = !card;
     completion.hidden = !!card;
     for(const button of element('flashcardOrder').children)button.setAttribute('aria-pressed',String(button.dataset.order===session.order));
+    pane.querySelector('.flash-mode>summary').textContent='Mode · '+({all:'Browse',due:'Due cards',missed:'Missed first',new:'Learning new'}[session.order]);
     element('flashcardError').hidden = true;
     const modeLabel = session.order === 'new' ? 'Learning new · ' : '';
     if (card) {
@@ -333,8 +334,8 @@ window.HazzardFlashcards = (() => {
       const rawKnowDue=HazzardReview.plus(todayStr,HazzardReview.STEPS[knownStep]);
       const cappedKnowDue=window.HazzardPlan?HazzardPlan.capDue(rawKnowDue,todayStr):rawKnowDue;
       const knowDays=window.HazzardPlan?Math.max(0,HazzardPlan.daysBetween(todayStr,cappedKnowDue)):HazzardReview.STEPS[knownStep];
-      pane.querySelector('[data-flash-grade="know"]').textContent='Remembered · '+(knowDays===0?'done for today':knowDays===1?'tomorrow':knowDays+' days');
-      pane.querySelector('[data-flash-grade="again"]').textContent=knowDays===0?'Study again · done for today':'Study again · tomorrow';
+      pane.querySelector('[data-flash-grade="know"]').textContent='Got it · '+(knowDays===0?'done today':knowDays===1?'tomorrow':knowDays+' days');
+      pane.querySelector('[data-flash-grade="again"]').textContent='Again · '+(knowDays===0?'done today':'tomorrow');
       const rank = session.missed?.[card.id];
       const priority = session.order === 'missed' && rank != null ? [' · Missed question', ' · Missed topic', ' · Missed chapter'][rank] || '' : '';
       const elective = window.HazzardElectiveChapters?.has(String(card.chapter)) ? ' · Elective (outside P005)' : '';
