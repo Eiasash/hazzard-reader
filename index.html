@@ -588,7 +588,7 @@ input[type="search"]:focus:not(:focus-visible){outline:none;border-color:var(--a
 #chapterHeader .chapter-switch button[aria-current]{box-shadow:inset 0 0 0 1px var(--accent)}
 :root[data-theme="dark"] #appTabs{background:var(--surface);border-top-color:var(--control)}
 :root[data-theme="dark"] #chapterHeader{border-bottom-color:var(--control);box-shadow:0 2px 6px #0006}
-:root[data-theme="dark"] :is(.reading-copy img,.reading-copy figure svg){filter:brightness(.85)}
+:root[data-theme="dark"] :is(.reading-copy img,.reading-copy figure:not(.study-diagram) svg,.mcq-image img,.mcq-mixed img){filter:brightness(.85)}
 :root[data-theme="dark"] #savedTick{color:var(--page)}
 .exam-note{padding:12px;border-left:4px solid var(--exam);border-inline-start-color:var(--exam);border-radius:0 8px 8px 0;background:var(--exam-soft)}
 .exam-note p:last-child{margin-bottom:0}
@@ -1264,12 +1264,14 @@ let contentsTargets=[],examPages=[];
 function identifySections(root=copy){
   const targets=[];
   for(const heading of root.querySelectorAll('h2,h3,h4')){
+  if(!HazzardChapterContent.isProseNode(heading))continue;
     if(heading.textContent.trim().toLowerCase()!=='key clinical points')continue;
     for(let block=heading.nextElementSibling;block&&!block.matches('h1,h2,h3,h4');block=block.nextElementSibling){
       if(block.matches('ol'))block.classList.add('clinical-point-list');
     }
   }
   for(const heading of root.querySelectorAll('h1,h2:not(.callout-heading),h3')){
+  if(!HazzardChapterContent.isProseNode(heading))continue;
     targets.push({heading,target:heading.id||'reader-section-'+targets.length});
   }
   if(root===copy)contentsTargets=targets;
@@ -1329,9 +1331,14 @@ function sentences(text){
   else{let start=0;for(let i=0;i<normalized.length;i++){if(!/[.!?]/.test(normalized[i])||!/\s|$/.test(normalized[i+1]||''))continue;if(/\b(?:Dr|Mr|Mrs|Ms|Prof|vs|etc|e\.g|i\.e)\.$/i.test(normalized.slice(start,i+1)))continue;let end=i+1;while(/\s/.test(normalized[end]||'x'))end++;cuts.push({start,end});start=end;i=end-1}if(start<normalized.length)cuts.push({start,end:normalized.length})}
   return cuts.map(s=>({start:offsets[s.start],end:offsets[s.end],text:text.slice(offsets[s.start],offsets[s.end])}));
 }
-function wrapRanges(block,ranges){
+function wrapRanges(block,ranges,reserved){
   const walker=document.createTreeWalker(block,NodeFilter.SHOW_TEXT),nodes=[];let n,offset=0;
-  while(n=walker.nextNode()){nodes.push({n,start:offset,end:offset+n.length});offset+=n.length}
+  while(n=walker.nextNode()){
+    // Published offsets count the original text, even where HTML cannot be inserted.
+    if(HazzardChapterContent.isProseNode(n))nodes.push({n,start:offset,end:offset+n.length});
+    else reserved.add(n);
+    offset+=n.length;
+  }
   for(const {n,start,end}of nodes){if(!n.data.trim()&&n.parentElement.matches('ul,ol,table,thead,tbody,tfoot,tr'))continue;const f=document.createDocumentFragment();let cursor=0;for(const r of ranges){const a=Math.max(start,r.start),b=Math.min(end,r.end);if(b<=a)continue;const from=a-start,to=b-start;if(from>cursor)f.append(document.createTextNode(n.data.slice(cursor,from)));const s=document.createElement('span');s.dataset.unit=r.unit.id;s.textContent=n.data.slice(from,to);r.unit.parts.push(s);f.append(s);cursor=to}if(cursor<n.length)f.append(document.createTextNode(n.data.slice(cursor)));n.replaceWith(f)}
 }
 async function registerUnits(copy,unitMap,retainedMarkIds,sectionTargets=contentsTargets,shouldYield=false){
@@ -1386,7 +1393,7 @@ function passageRanges(range){
   return ranges.flatMap(part=>part.text.trim().length<range.text.trim().length?passageRanges(part):[part]);
 }
 // Paragraphs split into sentences across inline emphasis. Other text blocks are whole units.
-let processed=0;
+let processed=0;const reserved=new WeakSet();
 const blocks=[...copy.querySelectorAll('h1,h2,h3,h4,h5,h6,li,td,th,caption,figcaption,dt,dd')];
 for(const block of blocks){
   if(block.closest('[data-unit],[data-grouped-units]'))continue;
@@ -1395,19 +1402,24 @@ for(const block of blocks){
   const ranges=passageRanges({start:0,end:text.length,text}).map(r=>({...r,unit:newUnit(r.text,[],unitScope(block))}));
   if(ranges.length===1)block.dataset.unit=ranges[0].unit.id;
   else block.dataset.groupedUnits='';
-  wrapRanges(block,ranges);
+  wrapRanges(block,ranges,reserved);
   if(shouldYield&&++processed%35===0)await macroYield();
 }
 const paragraphs=[...copy.querySelectorAll('p')];
 for(const p of paragraphs){
-  if(p.closest('[data-unit],[data-grouped-units]'))continue;const ranges=sentences(p.textContent).filter(s=>s.text.trim()).flatMap(passageRanges).map(s=>({...s,unit:newUnit(s.text,[],unitScope(p))}));wrapRanges(p,ranges);
+  if(p.closest('[data-unit],[data-grouped-units]'))continue;const ranges=sentences(p.textContent).filter(s=>s.text.trim()).flatMap(passageRanges).map(s=>({...s,unit:newUnit(s.text,[],unitScope(p))}));wrapRanges(p,ranges,reserved);
   if(shouldYield&&++processed%35===0)await macroYield();
 }
 for(const figure of copy.querySelectorAll('svg,img')){if(figure.closest('[data-unit]'))continue;const u=newUnit(figure.getAttribute('aria-label')||figure.getAttribute('alt')||'Figure',[figure],unitScope(figure));figure.dataset.unit=u.id}
 // Include loose labels such as the text introducing an exam pearl.
 const loose=[],walker=document.createTreeWalker(copy,NodeFilter.SHOW_TEXT);let textNode;
-while(textNode=walker.nextNode())if(textNode.textContent.trim()&&!textNode.parentElement.closest('[data-unit],[data-reader-metadata]'))loose.push(textNode);
-for(const n of loose){const u=newUnit(n.textContent,[],unitScope(n.parentElement)),s=document.createElement('span');s.dataset.unit=u.id;s.textContent=n.textContent;u.parts.push(s);n.replaceWith(s)}
+while(textNode=walker.nextNode())if(!reserved.has(textNode)&&textNode.textContent.trim()&&!textNode.parentElement.closest('[data-unit],[data-reader-metadata]'))loose.push(textNode);
+for(const n of loose){
+  const u=newUnit(n.textContent,[],unitScope(n.parentElement));
+  // Keep the original unit allocation for raw fences, without decorating their source.
+  if(!HazzardChapterContent.isProseNode(n))continue;
+  const s=document.createElement('span');s.dataset.unit=u.id;s.textContent=n.textContent;u.parts.push(s);n.replaceWith(s);
+}
 // Directional markup must not split the original text into different saved highlight units.
 
 
@@ -1419,6 +1431,7 @@ if(/^\d+s$/.test(String(copy.dataset.chapterId))){
   }
 }
 for(const note of copy.querySelectorAll('.note')){
+  if(!HazzardChapterContent.isProseNode(note))continue;
   const text=note.textContent.trim(),label=/^Note\s*[—–-]\s*table against text\b/i.test(text)?'Table against text':
     /^(?:Printed wording|Exam spelling|As printed|Left as printed)\b/i.test(text)||/\bLeft as printed\.\s*$/i.test(text)?'Printed wording':'';
   if(!label)continue;
@@ -1430,6 +1443,7 @@ for(const note of copy.querySelectorAll('.note')){
 for(const {heading,target} of sectionTargets)if(!heading.id)heading.id=target;
 // Keep callout appearance, Contents entries and saved unit identities unchanged.
 for(const old of copy.querySelectorAll('h4')){
+  if(!HazzardChapterContent.isProseNode(old))continue;
   if(!/^(Learning Objectives|Key Clinical Points)$/i.test(old.textContent.trim()))continue;
   const heading=document.createElement('h2');
   for(const attr of old.attributes)heading.setAttribute(attr.name,attr.value);
@@ -1447,7 +1461,7 @@ function evidencePageLabel(source){
 function renderBookObjects(){
   const registry=provenanceRegistry,data=registry.bookObjects;
   for(const placement of data.placements){
-    const target=copy.querySelector('[data-claim="'+placement.claim+'"]');if(!target)continue;
+    const target=copy.querySelector('[data-claim="'+placement.claim+'"]');if(!target||!HazzardChapterContent.isProseNode(target))continue;
     const object=data.objects[placement.label],caption=document.createElement('div');
     caption.className='book-caption';caption.dataset.bookObject=object.label;caption.dataset.objectMode=placement.mode;
     const title=document.createElement('strong');title.textContent=object.label+' — '+object.title;
@@ -1457,6 +1471,7 @@ function renderBookObjects(){
   // Reader-created comparisons are labelled as summaries, never as book objects.
   const woundTitles=['','Device-related and mucosal pressure injuries','Dressing choices by wound characteristics','Pressure injury mimics','Key clinical points'];
   for(const [i,table] of [...copy.querySelectorAll('.table-wrap')].entries()){
+    if(!HazzardChapterContent.isProseNode(table))continue;
     const claim=table.dataset.claim;
     if(table.dataset.md)continue;
     if(data.placements.some(p=>p.mode==='excerpt'&&(p.claim===claim||table.querySelector('[data-claim="'+p.claim+'"]'))))continue;
@@ -1936,7 +1951,7 @@ function visibleReadingAnchor(){
       if(!el?.closest('#copy [data-unit]')||el.closest('[data-reader-metadata]'))continue;
       const caret=document.caretPositionFromPoint?.(x,y),fallback=!caret&&document.caretRangeFromPoint?.(x,y);
       const node=caret?.offsetNode||fallback?.startContainer;
-      if(node?.nodeType!==Node.TEXT_NODE||!node.length||!el.contains(node))continue;
+      if(node?.nodeType!==Node.TEXT_NODE||!node.length||!el.contains(node)||!HazzardChapterContent.isProseNode(node))continue;
       const at=Math.min(caret?.offset??fallback.startOffset,node.length-1),range=document.createRange();
       range.setStart(node,at);range.setEnd(node,at+1);
       const rTop=range.getBoundingClientRect().top;
@@ -2134,7 +2149,7 @@ document.addEventListener('pointerdown',e=>{
     if(el===root||el.matches('span,a'))el.draggable=false;
   }
 },true);
-function disableTextDrag(root){root.draggable=false;for(const el of root.querySelectorAll('a'))el.draggable=false;}
+function disableTextDrag(root){root.draggable=false;for(const link of root.querySelectorAll('a'))if(HazzardChapterContent.isProseNode(link))link.draggable=false;}
 addEventListener('hazzard-answer-highlights-ready',()=>{syncMarkingUI();});
 addEventListener('hazzard-answer-highlight-tap',()=>syncMarkingUI());
 addEventListener('hazzard-answer-highlight-error',e=>flash(e.detail,6000));
@@ -2241,6 +2256,7 @@ function restoreReadingReturn(saved){
   const walk=document.createTreeWalker(part,NodeFilter.SHOW_TEXT);let offset=saved.offset,node;
   while((node=walk.nextNode())){
     if(offset>=node.length){offset-=node.length;continue;}
+    if(!HazzardChapterContent.isProseNode(node))return false;
     const range=document.createRange();range.setStart(node,offset);range.setEnd(node,offset+1);
     const top=readingTopEdge()+saved.y;
     holdReadingAnchor({range,top});scrollPositions.set(readerScroll,{y:readerScroll.scrollTop,from:readerScroll.scrollTop});
@@ -3702,9 +3718,16 @@ function wordStart(text,q,from=0){
   while((at=lower.indexOf(q,at))!==-1){if(at===0||!/[\p{L}\p{N}\p{M}_]/u.test(lower[at-1]))return at;at+=1}return -1;
 }
 function blockTextMap(block){
-  const walker=document.createTreeWalker(block,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('[data-reader-metadata]:not([data-reader-metadata="cram-panel"]),button')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
-  let text='',points=[],node,space=false;
-  while(node=walker.nextNode())for(let i=0;i<node.length;i++){const c=node.data[i],blank=/\s/.test(c);if(blank&&space)continue;text+=blank?' ':c;points.push({node,offset:i});space=blank}
+  const walker=document.createTreeWalker(block,NodeFilter.SHOW_TEXT);
+  let text='',points=[],node,space=false,barrier=false;
+  while(node=walker.nextNode()){
+    if(!HazzardChapterContent.isProseNode(node)){barrier=true;continue;}
+    if(node.parentElement.closest('[data-reader-metadata]:not([data-reader-metadata="cram-panel"]),button'))continue;
+    // A Find range cannot span a graphic between two otherwise adjacent prose runs.
+    if(barrier&&text){text+='\u0000';points.push(null);space=false;}
+    barrier=false;
+    for(let i=0;i<node.length;i++){const c=node.data[i],blank=/\s/.test(c);if(blank&&space)continue;text+=blank?' ':c;points.push({node,offset:i});space=blank}
+  }
   return {text,points};
 }
 function mappedRange(map,at,length){const a=map.points[at],z=map.points[at+length-1];if(!a||!z)return null;const range=document.createRange();range.setStart(a.node,a.offset);range.setEnd(z.node,z.offset+1);return range}
@@ -3827,6 +3850,7 @@ function clearTransientNotice(){transientNotice='';updateStorageNotice();}
 function flash(msg){if(/quota|setItem|storage.*(full|exceeded)/i.test(String(msg||'')))msg='Not saved: phone storage is full. Free storage, then try again.';transientNotice=msg;HazzardTransient.arm('#readerNotice,#notebookLoadNotice',clearTransientNotice);updateStorageNotice()}
 // ---------- free-range highlights (select exact words) ----------
 let rangeMarks=new Map(),unplacedRanges=[];
+// Keep the historical coordinate stream: quote offsets may span non-prose nodes.
 function textIndex(root=copy,accept=()=>true){
   const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('[data-reader-metadata]:not([data-reader-metadata="cram-panel"]),script,style')||!accept(n)?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
   let s='',nodes=[],offs=[],first=new Map(),n,prevSpace=true;
@@ -3842,7 +3866,7 @@ function wrapIndexRange(ix,start,end,id,colour,pieces=new Map()){
     const parts=pieces.get(original)||[{node:original,start:0,end:original.length}],after=[];
     for(const part of parts){
       const left=Math.max(lo,part.start),right=Math.min(hi,part.end);
-      if(part.wrapped||left>=right||part.node.parentElement?.closest('[data-marked]')){after.push(part);continue;}
+      if(part.wrapped||left>=right||!HazzardChapterContent.isProseNode(part.node)||part.node.parentElement?.closest('[data-marked]')){after.push(part);continue;}
       let node=part.node;
       if(left>part.start){after.push({node,start:part.start,end:left});node=node.splitText(left-part.start);}
       after.push({node,start:left,end:right,wrapped:true});
@@ -3911,9 +3935,11 @@ function placeRange(id,m,ix,pieces){
   if(!spans.length){
     const seen=new Set();
     for(let k=resolved.start;k<resolved.end;k++){
+      if(!HazzardChapterContent.isProseNode(ix.nodes[k]))continue;
       const el=ix.nodes[k]?.parentElement?.closest?.('[data-marked],[data-unit]')||ix.nodes[k]?.parentElement;
       if(el&&!seen.has(el))seen.add(el);
     }
+    if(!seen.size)return {placed:false,relocated:false};
     fallbackNodes=[...seen];
   }
   rangeMarks.set(id,{...m,spans,...(fallbackNodes?{fallbackNodes}:{})});
@@ -3947,7 +3973,7 @@ function bookOffsets(ix,range){
   return {start,end};
 }
 function rangeQuote(ix,start,end){
-  if(end<=start)return null;
+  if(end<=start||!HazzardChapterContent.isProseNode(ix.nodes[start])||!HazzardChapterContent.isProseNode(ix.nodes[end-1]))return null;
   return {bookText:true,text:ix.s.slice(start,end),prefix:ix.s.slice(Math.max(0,start-48),start),suffix:ix.s.slice(end,end+48)};
 }
 const editor=$('#highlightEditor'),noteField=$('#markNote');
@@ -4470,7 +4496,7 @@ $('#penNumbers').onclick=()=>{
 $('#markDelete').onclick=()=>modifyMark(null);
 function caretWord(x,y){
   const c=document.caretPositionFromPoint?.(x,y),f=!c&&document.caretRangeFromPoint?.(x,y),n=c?.offsetNode||f?.startContainer;
-  if(n?.nodeType!==3||n.parentElement.closest('[data-reader-metadata]:not([data-reader-metadata="cram-panel"]),button,a.pg,a[data-standalone-link],summary')||!n.length)return null;
+  if(n?.nodeType!==3||!HazzardChapterContent.isProseNode(n)||n.parentElement.closest('[data-reader-metadata]:not([data-reader-metadata="cram-panel"]),button,a.pg,a[data-standalone-link],summary')||!n.length)return null;
   let at=Math.min(c?.offset??f.startOffset,n.length-1),end=at;
   const word=ch=>ch&&/[\p{L}\p{M}\p{N}’'-]/u.test(ch);
   while(at>0&&word(n.data[at-1]))at--;while(end<n.length&&word(n.data[end]))end++;
@@ -4739,6 +4765,7 @@ document.addEventListener('keydown',ev=>{
 function installTableViewer(){
   const tables=copy.querySelectorAll('table');
   tables.forEach((table,index)=>{
+    if(!HazzardChapterContent.isProseNode(table))return;
     let wrap=table.parentElement;
     if(!wrap.matches('.table-wrap')){
       wrap=document.createElement('div');wrap.className='table-wrap';
@@ -5187,7 +5214,7 @@ function alignFirstReadingLine(){
     const walker=document.createTreeWalker(copy,NodeFilter.SHOW_ELEMENT|NodeFilter.SHOW_TEXT,{
       acceptNode(node){
         if(node.nodeType===Node.TEXT_NODE)return node.data.trim()?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT;
-        if(node.hidden)return NodeFilter.FILTER_REJECT;
+        if(node.hidden||!HazzardChapterContent.isProseNode(node))return NodeFilter.FILTER_REJECT;
         const r=node.getBoundingClientRect();
         return r.height&&(r.bottom<top-depth||r.top>top+4)?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_SKIP;
       }
@@ -6368,6 +6395,7 @@ if(/^\d+s?$/.test(cid))try{await HazzardEvidence.decorate(copy,cid);}catch(error
 if(/^\d+s?$/.test(cid)&&unitMap.size>250)await macroYield();
 // Evidence has finished resolving the original printed-page boundaries.
 for(const marker of copy.querySelectorAll('a.pg,.exam-page-badge')){
+  if(!HazzardChapterContent.isProseNode(marker))continue;
   const block=marker.closest('p,li,td,th,figcaption,h1,h2,h3,h4,h5,h6');
   if(!block)continue;
   let chip=marker;
@@ -6418,6 +6446,7 @@ function trimMediaNeighbor(element,id,sourceLinks){
   return element===body||element.children.length===1;
 }
 for(const figure of copy.querySelectorAll('figure:has(img)')){
+  if(!HazzardChapterContent.isProseNode(figure))continue;
   const caption=figure.querySelector('figcaption'),img=figure.querySelector('img');
   if(!img)continue;
   const printed=imageSizes[(img.dataset.src||img.getAttribute('src')||'').split('/').pop()]?.[2]===1;
@@ -6497,6 +6526,7 @@ if(/^(?:\d+s|laws|articles)$/.test(cid)){
 }
 // A link occupying the whole paragraph or cell is a standalone action; external links open outside standalone windows.
 for(const link of copy.querySelectorAll('a[href]:not(.study-abbr)')){
+  if(!HazzardChapterContent.isProseNode(link))continue;
   try{const u=new URL(link.getAttribute('href'),location.href);if(/^https?:$/i.test(u.protocol)&&u.origin!==location.origin){link.target='_blank';link.rel='noopener noreferrer';}}catch{}
   const block=link.closest('p,li,td,th,dd,blockquote,figcaption');
   if(block&&link.textContent.trim()&&block.textContent.trim()===link.textContent.trim()){
@@ -6507,6 +6537,7 @@ for(const link of copy.querySelectorAll('a[href]:not(.study-abbr)')){
 }
 // A whole-line link that the renderer split around a Hebrew locator keeps the size of its neighbours.
 for(const block of copy.querySelectorAll('li,p,td,th,dd')){
+  if(!HazzardChapterContent.isProseNode(block))continue;
   const parts=[...block.querySelectorAll('a[href]:not(.study-abbr)')];
   if(parts.length<2||block.querySelector('p,li')||parts.some(a=>a.hasAttribute('data-standalone-link')))continue;
   const href=parts[0].getAttribute('href');
@@ -7465,7 +7496,7 @@ function collectChapterInfo(){
   foldFrontEditorialNotes(copy,cid);
   function textRun(p){
     const result=[],walk=document.createTreeWalker(p,NodeFilter.SHOW_TEXT);
-    while(walk.nextNode())if(!walk.currentNode.parentElement.closest('[data-reader-metadata],.exam-links'))result.push(walk.currentNode);
+    while(walk.nextNode())if(HazzardChapterContent.isProseNode(walk.currentNode)&&!walk.currentNode.parentElement.closest('[data-reader-metadata],.exam-links'))result.push(walk.currentNode);
     return result;
   }
   function styleRange(run,start,end,className,hidden=false){
@@ -7490,7 +7521,7 @@ function collectChapterInfo(){
     }
   }
   for(const note of copy.querySelectorAll('.note')){
-    if(note.closest('.read-editorial-notes'))continue;
+    if(!HazzardChapterContent.isProseNode(note)||note.closest('.read-editorial-notes'))continue;
     const label=note.querySelector('p > strong')?.textContent.trim()||'';
     if(/^(?:Status(?:\b|\s*\()|Source and method|As printed, not corrected|Checked against the book|Fast build|Currency\s*[—–-]\s*declared gap|Build provenance)/i.test(label)){nodes.push(note);continue;}
     for(const p of note.querySelectorAll(':scope > p')){

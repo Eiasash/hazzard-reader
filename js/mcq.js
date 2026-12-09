@@ -1,6 +1,7 @@
 /* MCQs use only their own store. Existing notebook, drill and progress formats
    are unchanged. Content-derived IDs prevent answers moving to another item. */
 window.HazzardMCQ = (() => {
+  const {isProseNode,isProseRange,proseWalker}=HazzardChapterContent;
   // Pen marks live only in this page session, keyed by the original option index.
   const crossedOptions=Object.create(null);
   const crossed={
@@ -560,12 +561,13 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
         }
         if(!startNode||!endNode)continue;
         const range=document.createRange();range.setStart(startNode,startOffset);range.setEnd(endNode,endOffset);
+        if(!isProseRange(range))continue;
         const hidden=document.createElement('span');hidden.append(range.extractContents());range.insertNode(hidden);hide(hidden);
         const anchor=hidden.querySelector('a[href]');add(m[1],anchor?.getAttribute('href'));
       }
       // Also remove a page number from a clinical aside without dropping its diagnosis, threshold or qualifier.
       const plainPage=/(?<![\p{L}\d])(?:pp?\.|pages?\s+)\s*\d{1,4}(?:[–−—-]\s*\d{1,4})?(?:\s*,\s*\d{1,4}(?:[–−—-]\s*\d{1,4})?)*/giu;
-      const walk=document.createTreeWalker(p,NodeFilter.SHOW_TEXT),texts=[];
+      const walk=proseWalker(p),texts=[];
       while(walk.nextNode())if(!walk.currentNode.parentElement.closest('a,.answer-source-original,.study-abbr,[data-reader-metadata]'))texts.push(walk.currentNode);
       for(const node of texts)for(const hit of [...node.data.matchAll(plainPage)].reverse()){
         const value=hit[0],before=node.data.slice(0,hit.index),after=node.data.slice(hit.index+value.length);
@@ -829,7 +831,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
         if(remaining<=node.length){range.setEnd(node,remaining);break;}
         remaining-=node.length;
       }
-      if(node){const strong=document.createElement('strong');strong.style.fontWeight='700';strong.append(range.extractContents());range.insertNode(strong);}
+      if(node&&isProseRange(range)){const strong=document.createElement('strong');strong.style.fontWeight='700';strong.append(range.extractContents());range.insertNode(strong);}
       return finish();
     }
     // Complete marked option reasons already identify every accepted answer.
@@ -980,12 +982,12 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
         const cite=document.createElement('bdi');cite.dir='rtl';cite.className='mcq-quote-cite';
         cite.textContent=text.slice(quote.length).trim();block.replaceChildren(document.createTextNode(quote+' '),cite);
       } else if (block.dir === 'rtl' && /\bms\d+<[A-Za-z]{2,}\b/.test(text)) {
-        const tw = document.createTreeWalker(block, NodeFilter.SHOW_TEXT);
+        const tw = proseWalker(block);
         while (tw.nextNode()) tw.currentNode.data = tw.currentNode.data.replace(/\bms(\d+)<([A-Za-z]{2,})\b/g, '$2 > $1 ms');
       }
 
     }
-    const citationWalker=document.createTreeWalker(box,NodeFilter.SHOW_TEXT),citationNodes=[];
+    const citationWalker=proseWalker(box),citationNodes=[];
     while(citationWalker.nextNode())citationNodes.push(citationWalker.currentNode);
     for(const node of citationNodes){
       const fragment=document.createDocumentFragment();let end=0;
@@ -1009,7 +1011,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       }
       if(end){fragment.append(document.createTextNode(node.data.slice(end)));node.replaceWith(fragment);}
     }
-    const walker = document.createTreeWalker(box, NodeFilter.SHOW_TEXT), nodes = [];
+    const walker = proseWalker(box), nodes = [];
     while (walker.nextNode()) nodes.push(walker.currentNode);
     for (const node of nodes) {
       const block = node.parentElement.closest('[dir]');
@@ -1066,10 +1068,10 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     const blocks='p,li,h1,h2,h3,h4,h5,h6,blockquote,td,th';
     for(const block of box.querySelectorAll(blocks)){
       if(block.dir!=='rtl'||block.querySelector(blocks))continue;
-      for(const bdi of [...block.querySelectorAll('bdi')])if(!bdi.closest('.mcq-citation-run'))bdi.replaceWith(...bdi.childNodes);
+      for(const bdi of [...block.querySelectorAll('bdi')])if(isProseNode(bdi)&&!bdi.closest('.mcq-citation-run'))bdi.replaceWith(...bdi.childNodes);
       const segments=new Map();let text='';
       function collect(node){
-        const start=text.length,whole=node.nodeName==='BR'||node.classList?.contains('mcq-citation-run');
+        const start=text.length,whole=node.nodeName==='BR'||node.classList?.contains('mcq-citation-run')||node.nodeType===1&&!isProseNode(node);
         if(node.nodeType===3)text+=node.data;
         else if(whole)text+='\n';
         else for(const child of node.childNodes)collect(child);
@@ -1113,7 +1115,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
           if(/[\u05d0-\u05ea]/.test(text[runStart-1]||''))bdi.classList.add('mcq-gap-before');
           if(/[\u05d0-\u05ea]/.test(text[runEnd]||''))bdi.classList.add('mcq-gap-after');
           // Join internal hyphens without absorbing RTL trailing clause punctuation.
-          const tw=document.createTreeWalker(bdi,NodeFilter.SHOW_TEXT),nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
+          const tw=proseWalker(bdi),nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
           for(const node of nodes)node.data=node.data.replace(/[←→]/g,'→').replace(/([\p{Script=Latin}0-9])-(?=[\p{Script=Latin}0-9])/gu,'$1\u2060-\u2060');
           output.append(bdi);
         }
@@ -1122,7 +1124,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       output.append(slice(end,text.length));block.replaceChildren(output);
     }
     // Keep short English brackets whole; long titles keep their normal wrapping.
-    const bracketWalker=document.createTreeWalker(box,NodeFilter.SHOW_TEXT),bracketNodes=[];
+    const bracketWalker=proseWalker(box),bracketNodes=[];
     while(bracketWalker.nextNode())bracketNodes.push(bracketWalker.currentNode);
     for(const node of bracketNodes){
       const fragment=document.createDocumentFragment();let end=0;
@@ -1146,7 +1148,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       if(block.querySelector(blocks))continue;
       // A word joiner crosses the isolate boundary without splitting the Latin
       // phrase into independently reordered boxes. Its later words still wrap.
-      const tw=document.createTreeWalker(block,NodeFilter.SHOW_TEXT),chars=[];let n;
+      const tw=proseWalker(block),chars=[];let n;
       while(n=tw.nextNode())for(let i=0;i<n.length;i++)chars.push({node:n,offset:i,char:n.data[i]});
       for(const m of [...chars.map(c=>c.char).join('').matchAll(/[א-ת]+[-־](?=[~≈±<>≤≥]?[\p{Script=Latin}0-9])/gu)].reverse()){
         const last=chars[m.index+m[0].length-1],first=chars[m.index+m[0].length];
@@ -1154,6 +1156,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
         const bdi=first.node.parentElement.closest('bdi');if(bdi)bdi.classList.add('mcq-prefix-run');
       }
       if(block.dir==='rtl')for(const bdi of block.querySelectorAll('bdi')){
+        if(!isProseNode(bdi))continue;
         const next=bdi.nextSibling;
         if(next?.nodeType===3&&/^\s*[?!]\s*$/.test(next.data)&&bdi.classList.contains('mcq-latin-run')){
           const terminal=document.createElement('span');terminal.className='mcq-terminal-phrase';terminal.dir='rtl';
@@ -1170,10 +1173,10 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
           }
         }
       }
-      for(const bdi of block.querySelectorAll('bdi'))if(!bdi.textContent)bdi.remove();
+      for(const bdi of block.querySelectorAll('bdi'))if(isProseNode(bdi)&&!bdi.textContent)bdi.remove();
     }
     // Keep a journal citation's page range together without altering its text.
-    const rangeWalker=document.createTreeWalker(box,NodeFilter.SHOW_TEXT),rangeNodes=[];
+    const rangeWalker=proseWalker(box),rangeNodes=[];
     while(rangeWalker.nextNode())rangeNodes.push(rangeWalker.currentNode);
     for(const node of rangeNodes){
       const matches=[...node.data.matchAll(/\b\d{4};\d+(?:\(\d+\))?:(\d+[-\u2013]\d+)/g)];
@@ -1744,7 +1747,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       for(const a of line.querySelectorAll('a.mcq-ref-link,a.mcq-ref-page'))shown.add(a.href);
       const pages=[...(targets.readPage&&targets.readHref?[{page:targets.readPage,href:targets.readHref}]:[]),...(targets.extraReadLinks||[]).filter(l=>l.page)].filter(l=>!shown.has(same(l.href)));
       if(pages.length&&!whole){
-        const text=refPara||row.querySelector('.mcq-source-text'),walker=document.createTreeWalker(text,NodeFilter.SHOW_TEXT),nodes=[];
+        const text=refPara||row.querySelector('.mcq-source-text'),walker=proseWalker(text),nodes=[];
         while(walker.nextNode())if(!walker.currentNode.parentElement.closest('a'))nodes.push(walker.currentNode);
         for(const node of nodes){
           const spots=[];
@@ -1789,7 +1792,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     // A chapter-table or figure number in the source line ("Tables 60-2 and 60-4") never breaks at its hyphen; the text is unchanged.
     const OBJECT_LIST=/(?:\b(?:Tables?|Figures?|Fig\.|Box(?:es)?)|טבל(?:ה|אות)|איור(?:ים)?)\s+(\d{1,3}-\d{1,3}[a-z]?(?:(?:\s*,\s*|\s+(?:and|to)\s+|\s*[–—]\s*|\s*(?:ו|עד)[־-]?\s*)\d{1,3}-\d{1,3}[a-z]?)*)/giu;
     function keepObjectNumbers(line){
-      const walker=document.createTreeWalker(line,NodeFilter.SHOW_TEXT),nodes=[];
+      const walker=proseWalker(line),nodes=[];
       while(walker.nextNode())nodes.push(walker.currentNode);
       for(const node of nodes){
         const spots=[];
@@ -2448,7 +2451,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       const draft=failedNotes.get(q.id),e=draft||HazzardPlan.errorFor(q.id)||{tag:'',rule:''};
       const status=draft?'Not saved':e.tag||e.rule?'Saved':'';
       const tags=[[e.tag==='law'?'law':'fact','Fact or guideline'],['number','Number'],['misread','Misread']];
-      return '<section class="mcq-error-log" data-error-log="'+q.id+'">'+(correct?'':'<p class="miss-label">Why did you miss it?</p><div class="mcq-error-tags" role="group" aria-label="Why did you miss it?">'+tags.map(([id,label])=>'<button type="button" data-error-tag="'+id+'" aria-pressed="'+(e.tag===id)+'">'+label+'</button>').join('')+'</div>')+'<details class="mcq-error-rule-row"'+(draft||atErrorNote(q)?' open':'')+'><summary>'+(e.rule?'Edit note':'Add note')+'</summary><textarea rows="1" data-error-rule enterkeyhint="done" maxlength="300" dir="auto" aria-label="Rule to remember" placeholder="Add a note">'+escape(e.rule)+'</textarea><span class="mcq-error-saved" role="status">'+status+'</span></details></section>';
+      return '<section class="mcq-error-log" dir="ltr" lang="en" data-error-log="'+q.id+'">'+(correct?'':'<p class="miss-label">Why did you miss it?</p><div class="mcq-error-tags" role="group" aria-label="Why did you miss it?">'+tags.map(([id,label])=>'<button type="button" data-error-tag="'+id+'" aria-pressed="'+(e.tag===id)+'">'+label+'</button>').join('')+'</div>')+'<details class="mcq-error-rule-row"'+(draft||atErrorNote(q)?' open':'')+'><summary>'+(e.rule?'Edit note':'Add note')+'</summary><textarea rows="1" data-error-rule enterkeyhint="done" maxlength="300" dir="auto" aria-label="Rule to remember" placeholder="Add a note">'+escape(e.rule)+'</textarea><span class="mcq-error-saved" role="status">'+status+'</span></details></section>';
     }
     function attachUnavailableExplanation(q){
       if(!q?.explanation)return false;
