@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v568",
+      "date": "2026-12-09",
+      "changes": [
+        "Fixed Hebrew source locators on Israeli law cards (including removing the English word 'attached' from circular-20-2009) and reconciled accessible study-source-link labels with visible section numbers.",
+        "Rewrote the Chapter 53 Hip Fractures flowchart as a fracture-type decision from pp. 794–795 and swept all 239 study flowcharts, fixing 39 flowcharts across 22 chapters where alternatives were chained sequentially or branches reconverged falsely."
+      ]
+    },
+    {
       "version": "v567",
       "date": "2026-12-09",
       "changes": [

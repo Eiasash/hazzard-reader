@@ -210,12 +210,11 @@ Serum markers vary less than urine markers. Recheck resorption markers from 6 we
 **Fragility fracture and secondary work-up flow**
 
 ```flow
-Prior wrist, vertebral, or hip fragility fracture? (p. 768)
-yes: start drug therapy without waiting for DXA; baseline DXA aids monitoring (p. 768)
-no: screen women >65 yr, at-risk postmenopausal <65 yr, and at-risk men (p. 771)
-Acute compression fracture, Z-score <= -2.0, or male osteoporosis -> run secondary labs (p. 768)
-Prednisone >=7.5 mg/day for >3 months -> start Ca, vitamin D, and prevention (p. 769)
-Assess 5- or 10-yr risk (FRAX or Garvan with falls) and fall risk (p. 770)
+Assess clinical fracture history, fall risk, and glucocorticoid exposure (if prednisone >=7.5 mg/day for >3 months, start calcium, vitamin D, and preventive therapy, p. 769) (pp. 768–770)
+Prior wrist, vertebral, or hip fragility fracture present (p. 768)?
+yes: Start pharmacologic osteoporosis therapy without waiting for DXA; obtain baseline DXA to guide monitoring (p. 768)
+no: Screen women >65 yr, at-risk postmenopausal women <65 yr, and at-risk men with DXA, and calculate 5- or 10-yr fracture risk (FRAX or Garvan with falls) (pp. 770–771)
+When osteoporosis, acute compression fracture, Z-score <= -2.0, or male osteoporosis is found, run targeted secondary-cause laboratory tests (p. 768)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=51#p768">Hazzard pp. 768–772</a> (<a href="?chapter=51#book-table-51-3">Table 51-3</a>, <a href="?chapter=51#book-table-51-4">Table 51-4</a>, <a href="?chapter=51#book-figure-51-7">Figure 51-7</a>); <a href="?chapter=97#p1532">Hazzard Ch. 97 p. 1532</a>; Harrison 22e pp. 3293–3298, 3310–3311; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9546973/">BHOF Clinician's Guide (2022)</a>; <a href="https://doi.org/10.1002/acr.25240">ACR GIOP Guideline (2022)</a>; <a href="https://doi.org/10.1210/clinem/dgae250">ESE/Endocrine Society (2024)</a>; <a href="https://www.fraxplus.org/frax-plus">FRAXplus (2026)</a>; <a href="https://call.gov.il/product-page/100353">Israeli MoH Health Basket</a>; Malmstrom, 2016.</p>
@@ -370,12 +369,10 @@ Romosozumab then denosumab (24 mo) | 75% | p. 777
 **Drug sequencing, rebound, and holiday flow**
 
 ```flow
-T-score < -3.5, fracture < -2.5, or 2-yr bisphosphonate failure? (p. 776)
-yes: give teriparatide <=2 yr (or anabolic), then follow with antiresorptive (p. 776)
-no: start oral/IV bisphosphonate or subcutaneous denosumab every 6 months (p. 776)
-On denosumab -> avoid stopping without follow-on therapy (12-mo rebound risk) (p. 776)
-On bisphosphonate 3-5 yr -> low/moderate risk may holiday; high risk continues (p. 777)
-Thigh or groin pain -> femur X-ray (then bone scan or MRI) for AFF (p. 776)
+Very high fracture risk (T-score < -3.5, fracture with T-score < -2.5, or 2-yr bisphosphonate failure) (p. 776)?
+yes: Give teriparatide <=2 yr (or anabolic agent) -> follow immediately with antiresorptive therapy to preserve BMD gains (p. 776)
+no: Start antiresorptive therapy and follow agent-specific continuation rules: after 3–5 yr on oral/IV bisphosphonate, low/moderate-risk patients may take a drug holiday while high-risk patients continue; if on subcutaneous denosumab q6mo, never stop without follow-on antiresorptive therapy (12-mo rebound vertebral fracture risk) (pp. 776–777)
+On long-term bisphosphonate or denosumab: evaluate any thigh or groin pain with femur X-ray (then MRI or bone scan if negative) for atypical femoral fracture (p. 776)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=51#p773">Hazzard pp. 773–777</a> (<a href="?chapter=51#book-table-51-5">Table 51-5</a>); Harrison 22e pp. 3299–3309; <a href="https://pubmed.ncbi.nlm.nih.gov/17878149/">HORIZON Recurrent Fracture Trial</a>; <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=14e931fd-2c5f-4d90-b7db-5980706f4a56">Fosamax</a>, Reclast, <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=81589178-10c9-4806-91eb-54e638d35b8d">Alendronate</a>, <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=49e5afe9-a0c7-40c4-af9f-f287a80c5c88">Prolia</a>, <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=712143d9-e21e-4013-bb3b-3426a21060a8">Tymlos</a>, and <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=471baba2-7154-4488-9891-0db2f46791e7">Evenity</a> prescribing information (2026); <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_21_34206325.pdf#page=2">Israeli MoH Terrosa label</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9546973/">BHOF Clinician's Guide (2022)</a>.</p>

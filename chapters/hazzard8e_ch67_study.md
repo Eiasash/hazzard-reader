@@ -371,7 +371,7 @@ Pooled oropharyngeal secretions near death ("death rattle") do not cause choking
 
 </details>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-541d754d4b0be259fbc19247"><span>June 2022 Q10</span> Early palliative support in idiopathic pulmonary fibrosis</a> <a class="study-source-link" href="?chapter=80#p1231" aria-label="related teaching, Ch. 80 p1231">Ch. 80, p1231</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-541d754d4b0be259fbc19247"><span>June 2022 Q10</span> Early palliative support in idiopathic pulmonary fibrosis</a> <a class="study-source-link" href="?chapter=80#p1231" aria-label="related teaching, Ch. 80, p1231">Ch. 80, p1231</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-a7281baa9e47a1ae8a80819e"><span>December 2021 Q96</span> Symptom burden in advanced dementia</a> <a class="study-source-link" href="?chapter=67#p1047" aria-label="8e teaching passage, p1047">p1047</a></p>
 

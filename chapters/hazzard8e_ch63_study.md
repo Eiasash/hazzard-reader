@@ -271,13 +271,10 @@ No disease-modifying drugs exist for FTLD yet. Treatment targets symptoms and FT
 **FTLD subtype classification and therapy flow**
 
 ```flow
-Early personality shift without amnesia -> suspect FTD over AD (p. 982)
-Need 3/6 bvFTD signs -> disinhibition, apathy, empathy loss, repetitive acts, hyperorality, executive (p. 982)
-High MMSE despite disability -> test abstract reasoning and bilateral frontal FDG-PET (p. 989)
-Isolated early language decline (2+ years in Hazzard) -> separate nfvPPA, svPPA, and lvPPA (p. 987)
-nfvPPA (mostly tau) vs svPPA (TDP-43 C) -> AD-confirmed lvPPA may use cholinesterase inhibitors (p. 988)
-Treat bvFTD behavioral symptoms -> SSRIs may ease carbohydrate craving and compulsions (p. 991)
-Avoid cholinesterase inhibitors in FTD -> no theoretical basis and can aggravate agitation (p. 991)
+Early personality shift or isolated language loss without early amnesia -> suspect FTLD over AD; even when MMSE stays high, test abstract reasoning and order bilateral frontotemporal imaging or FDG-PET (pp. 982, 987–989)
+Is behavioral-variant FTD (>=3 of 6 signs: disinhibition, apathy, empathy loss, repetitive acts, hyperorality, executive deficit) the dominant syndrome rather than isolated primary progressive aphasia (2+ years) (pp. 982, 987)?
+yes: Manage bvFTD behaviorally and consider SSRIs for compulsions or carbohydrate craving; avoid cholinesterase inhibitors (no theoretical basis and can aggravate agitation) (p. 991)
+no: Separate PPA variants: nfvPPA (mostly tau) and svPPA (TDP-43 type C) avoid cholinesterase inhibitors, whereas AD-confirmed lvPPA may use cholinesterase inhibitors (pp. 987–988, 991)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=63#p982">Hazzard p. 982</a>, <a href="?chapter=63#p986">986–991</a>; Rascovsky et al. International bvFTD Criteria, 2011; Gorno-Tempini et al. International PPA Criteria, 2011</p>

@@ -67,13 +67,11 @@ Older adult T3 production | 20 | p. 1546
 **Nonthyroidal illness progression and recovery timeline**
 
 ```flow
-Acute severe illness -> T3 falls first while reverse T3 rises (p. 1548)
-Critical illness worsens -> free T4 drops, then TSH may fall mildly (p. 1548)
+Acute severe illness: T3 falls first while reverse T3 rises -> as critical illness worsens, free T4 drops and TSH may fall mildly (p. 1548)
 High-dose corticosteroids or dopamine given (p. 1548)?
-yes: TSH may be suppressed, mimicking central hypothyroidism (p. 1548)
-no: full low-T3, low-T4, and low-TSH pattern carries 80% mortality (p. 1548)
-Clinical picture supports nonthyroidal illness -> skip reverse T3 and withhold T4 or T3 (p. 1548)
-Patient improving clinically -> TSH rises during recovery; repeat outpatient tests instead of treating (p. 1548)
+yes: TSH may be pharmacologically suppressed, mimicking central hypothyroidism (p. 1548)
+no: Spontaneous full low-T3, low-T4, and low-TSH pattern carries ~80% mortality (p. 1548)
+When clinical picture supports nonthyroidal illness, skip reverse T3 and withhold T4 or T3 -> during recovery TSH transiently rises; repeat outpatient thyroid tests instead of treating (p. 1548)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=98#p1545">Hazzard p. 1545–1548</a>, <a href="?chapter=98#p1550">p. 1550</a>, <a href="?chapter=98#p1552">p. 1552</a>, <a href="?chapter=98#p1554">p. 1554</a>, <a href="?chapter=98#book-figure-98-1">Figure 98-1</a>, <a href="?chapter=98#book-figure-98-2">Figure 98-2</a>, <a href="?chapter=98#book-table-98-1">Table 98-1</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5869486/">European Thyroid Association (ETA) 2018 (recommendations 4, 8)</a>.</p>
@@ -289,12 +287,10 @@ Five-year survival stays high at 98% for ages 50 to 64 and 97% for ages 65 to 74
 **Thyroid nodule workup and benign surveillance**
 
 ```flow
-Palpable or incidental thyroid nodule -> check TSH and dedicated thyroid ultrasound (p. 1555)
+Palpable or incidental thyroid nodule -> check serum TSH and dedicated thyroid ultrasound (p. 1555)
 Serum TSH low (p. 1555)?
-yes: obtain radionuclide scan; hot nodules rarely harbor cancer and skip FNA (p. 1555)
-no: perform ultrasound-guided FNA if nodule meets size and risk criteria (p. 1555)
-FNA benign or below threshold -> repeat ultrasound at 12 to 18 months, then every 2 to 5 years (p. 1556)
-Two benign aspirates without compressive mass effect -> stop repeat FNA surveillance (p. 1556)
+yes: Obtain radionuclide scan; hot nodules rarely harbor cancer and skip FNA (p. 1555)
+no: Perform ultrasound-guided FNA if nodule meets size and risk criteria -> if FNA is benign or nodule is below threshold, repeat ultrasound at 12–18 mo then every 2–5 yr, stopping repeat FNA after two benign aspirates without compressive mass effect (pp. 1555–1556)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=98#p1554">Hazzard p. 1554–1556</a>, <a href="?chapter=98#book-table-98-8">Table 98-8</a>, <a href="?chapter=98#book-figure-98-5">Figure 98-5</a>; <a href="https://doi.org/10.1089/thy.2015.0020">American Thyroid Association (ATA) 2015 (recommendation 23)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40844370/">ATA 2025 guideline separation notice</a>; <a href="https://doi.org/10.1177/10507256251363120">ATA differentiated thyroid cancer guideline 2025 (recommendations 11, 15, 45, Table 9)</a>.</p>
@@ -496,7 +492,7 @@ Two benign aspirates without compressive mass effect -> stop repeat FNA surveill
 </tbody>
 </table>
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Subclinical and coronary-risk levothyroxine approach (From Ham's 8e, p. 628)</strong></p>
-<pre data-reader-metadata="hams-visual"><code class="language-flow">Untreated subclinical hypothyroidism -&gt; recheck TSH first; most normalize within 12 months (Ham's 8e, p. 628)
-Chronic hypothyroidism with high coronary risk -&gt; consider stress test before 12.5-25 mcg/day levothyroxine (Ham's 8e, p. 628)
-Maintenance levothyroxine -&gt; doses above 75-125 mcg/day are rarely needed (Ham's 8e, p. 628)</code></pre>
+<pre data-reader-metadata="hams-visual"><code class="language-flow">Untreated subclinical hypothyroidism (rather than overt chronic hypothyroidism) (Ham's 8e, p. 628)?
+yes: Recheck TSH first; most older adults normalize within 12 months (Ham's 8e, p. 628)
+no: In high coronary risk, consider stress testing before starting levothyroxine 12.5–25 mcg/day; maintenance rarely exceeds 75–125 mcg/day (Ham's 8e, p. 628)</code></pre>
 </div>
