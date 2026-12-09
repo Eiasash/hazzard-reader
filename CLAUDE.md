@@ -50,13 +50,13 @@ Eias's phone study site for Hazzard 8e (Stage A board exam). The book is canonic
   - Regenerate with `python tools/generate_search_index.py` (when `chapters/*.md` or `data/law-cards.json` changed) and `python tools/generate_asset_list.py` (which also runs `tools/generate_question_data.py`) and commit the generated search index, flashcards, asset list and packs.
   - Proof: the same question IDs in the same order in `data/mcq/all.json`; every field outside the release's scope byte-identical; existing mark IDs survive; changed views at 360, 412 and 1440 px in light and dark with Hebrew visible; no literal `**` on screen, no console errors, no sideways overflow.
   - Write files as UTF-8 from Python, never through PowerShell redirection, and grep the diff for U+FFFD. Personal or case data never goes into the repo, a prompt, a report or a file name.
-  - Codex: at the final push comment `@codex review` and wait for its review of that exact head; fix each finding as a class, reply on its thread and resolve it, push and ask again. READY needs a clean Codex review naming the head with every thread resolved; the coordinator merges only then.
+  - Reviews: request none (no `@codex review`, no Copilot); the coordinator vets the PR and merges.
   - Do not merge. The report's first line is `READY PR #<n> head <full 40-char sha>`, or `HOLD` with the reason. Before READY, delete your own scratch and remove your own worktrees (`git worktree remove`) yourself; anything usable later goes to `E:\backups\<date>_<what>` with a one-line NOTE.txt. Never write into `Downloads\_to_delete`: whatever is there may be deleted at any moment, so nothing a running job uses may sit there. Delete nothing but your own scratch.
   - The SW must only delete `hazzard-*` caches (the eiasash.github.io origin is shared with other apps).
 - After deployment, compare the live worker with main and check every file and pack URL. In a fresh browser profile on the public Pages site, wait for Offline ready, disconnect and reload a chapter. Check changed views at 412 and 1440 px in light and dark.
 
 ## Source
-- `C:\Users\eiasa\Downloads\hazzard marked .pdf` (1,824 pp; PDF page = printed + 34). Phone scan: highlighting baked into the image; OCR layer can be misaligned on rotated pages — crop from pixels. Per-chapter extracts: `Downloads\hazzard_review\chNN_p<first>-<last>.pdf`. Law sources: `Downloads\hazzard_review\law\`.
+- `C:\Users\eiasa\Downloads\hazzard marked .pdf` (1,824 pp; PDF page = printed + 34). Phone scan: highlighting baked into the image; OCR layer can be misaligned on rotated pages — crop from pixels. Per-chapter extracts: `Downloads\hazzard_review\chNN_p<first>-<last>.pdf`. Clean (unhighlighted) 8e chapter PDFs from AccessMedicine, cleared for the public site: `Downloads\hazzard_review\accessmedicine\` (all chapters but 2-6, 34, 62; web layout, so page anchors still come from the marked copy). Law sources: `Downloads\hazzard_review\law\`.
 - Repo clone: C:\Users\eiasa\repos\hazzard-reader.
 
 ## Tools
