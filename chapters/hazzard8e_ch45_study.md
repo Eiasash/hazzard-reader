@@ -570,7 +570,7 @@ Past-exam questions linked to this chapter (9):
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
 <h3 id="hams-ch23">Ham's chapter 23: Dizziness</h3>
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
@@ -588,4 +588,101 @@ Carotid sinus hypersensitivity | 20% | Ham's 8e, p. 379
 Reflex syncope | 20% | Ham's 8e, p. 379
 Cardiac causes (16%–20%) | 20% | Ham's 8e, p. 379
 Unexplained or multifactorial | 10% | Ham's 8e, p. 379</code></pre>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch23_figure-23-1_38733812.webp" alt="Figure 23.1"><figcaption>Figure 23.1 (Ham's p. 234)</figcaption></figure>
+<figure><img src="hams8e_ch23_table-23-1_19a64fc3.webp" alt="Table 23.1"><figcaption>Table 23.1 (Ham's p. 236)</figcaption></figure>
+<figure><img src="hams8e_ch23_table-23-2_65ff12a0.webp" alt="Table 23.2"><figcaption>Table 23.2 (Ham's p. 237)</figcaption></figure>
+<figure><img src="hams8e_ch23_table-23-3_a2451ab5.webp" alt="Table 23.3"><figcaption>Table 23.3 (Ham's p. 241)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Dizziness in older adults · pp. 234–237</strong></p>
+<ul>
+<li>Its prevalence increases with age, affecting 20% to 30% of adults over the age of 65 years at some time, more commonly women.</li>
+<li>The likelihood of reporting dizziness increases by 10% for every 5 years of increasing age.</li>
+<li>Its prevalence as a presenting complaint in primary care increases with age and is reported to be the most common presenting symptom of patients aged ≥85 years in primary care settings.</li>
+<li>Nearly 50% of patients with dizziness report a fear of falling.</li>
+<li>Most patients with dizziness have a benign condition; however, a small number (&lt;5%) harbor a serious and potentially life-threatening cause.</li>
+<li>Acute dizziness is defined by being present for 2 months or less, whereas chronic dizziness is defined by a time course longer than 2 months.</li>
+<li>The most common cause of acute dizziness in older persons is BPPV.</li>
+<li>Classify Dizziness Sensation Sensation Description Mechanism Vertigo Spinning, sense of rotation Presyncopal lightheadedness Feeling as if one may pass out Cerebral ischemia Approximately half of the dizziness in older adults cannot be clearly assigned to one type.</li>
+<li>Common causes of brief dizziness (seconds) include benign paroxysmal positional vertigo (BPPV) and orthostatic hypotension, both of which are typically provoked by changes in head and body position.</li>
+<li>Attacks of vestibular migraine and Meniere disease often last hours.</li>
+<li>When episodes are of intermediate duration (minutes), transient ischemic attacks of the posterior circulation should be considered, as well as migraine.</li>
+<li>Classical hearing loss patterns in dizziness are as follows: low-frequency, fluctuating hearing loss is typical of Meniere disease; low-frequency, unilateral, gradually decreasing hearing loss suggests an eighth nerve tumor.</li>
+<li>Polypharmacy increases the risk—one study suggested that patients taking more than five medications had at least a 25% increased risk of presenting with dizziness symptoms.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Vestibular causes · pp. 237–239</strong></p>
+<ul>
+<li>Benign Paroxysmal Positional Vertigo BPPV is the most common vestibular disorder in older persons, occurring in up to 40% of patients experiencing dizziness.</li>
+<li>The success rate for this treatment is about 90%.</li>
+<li>If symptom control is required before the patient can obtain this treatment, a patient may trial meclizine, Valium, or promethazine, but caution should be practiced in using these sedating drugs for older adults because they tend to cause dizziness between BPPV episodes and increase postural instability and falls risk.</li>
+<li>Except in the case of acute vestibulopathy (e. g., vestibular neuritis), if nystagmus is easily seen in the light (as opposed to darkness without the ability to focus, as during an ophthalmologic examination), the cause is usually a central neurologic process.</li>
+<li>When a lesion affects the cerebellar pathway, two characteristic forms of nystagmus typically develop—downbeat nystagmus, where nystagmus occurs vertically with a downward fast phase, and/or gaze-evoked nystagmus, where there is horizontal nystagmus that changes direction with gaze.</li>
+<li>Peripheral lesions typically cause unidirectional horizontal or rotational nystagmus, whereas vertical nystagmus is more often seen with central lesions.</li>
+<li>The Dix-Hallpike maneuver is performed with the patient starting in a sitting position with their head turned 30 degrees to the right or left.</li>
+<li>The examiner begins by holding the back of the patient’s head while lowering the patient into a supine position with their head extended backward by about 20 degrees while watching the patient’s eyes.</li>
+<li>Some 50% of patients have a viral upper respiratory infection before onset.</li>
+<li>The vertigo is typically severe for 1 to 5 days, with several weeks of gradual improvement in older adults.</li>
+<li>In severe cases, 5 to 10 days of systemic steroids could be useful.</li>
+<li>Vestibular exercises have proven effective in reducing long-term disability.</li>
+<li>Fluid transport is thought to play a role in this etiology because the disease typically responds to salt restriction and diuretics, which are especially helpful in preventing recurrences.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tests and treatment · pp. 240–242</strong></p>
+<ul>
+<li>No laboratory testing should be considered routine or mandatory in primary care patients with dizziness.</li>
+<li>MRI is superior to CT imaging, as small ischemic lesions may not be seen on a CT scan but can still be the clinical cause of the dizziness.</li>
+<li>The Dizziness Handicap Inventory is a 25-item self-assessment instrument that measures the magnitude of functional, emotional, and physical problems associated with vestibular impairment.</li>
+<li>Scoring is 0 for an answer of no, 2 for sometimes, and 4 for yes.</li>
+<li>Scores above 10 should be referred for further evaluation of balance and gait. 16–34 points (mild handicap), 36–52 points (moderate handicap), 54+ points (severe handicap).</li>
+<li>Long-term use of meclizine should be avoided because it suppresses central and vestibular adaptation and can thus eventually worsen or exacerbate dizziness.</li>
+<li>In fact, symptom relief is often provided by withdrawal of medications, rather than prescription of new ones.</li>
+<li>Recent evidence suggests that timely referral to physical therapy, including VRT, is associated with lower rates of injurious falls.</li>
+<li>Depending on the vestibular-related problem(s) identified, three principal methods of exercise can be prescribed: (1) habituation, (2) gaze stabilization, and/or (3) balance training.</li>
+<li>In severe Meniere disease or refractory BPPV, ablative (intratympanic gentamicin ablation) or nonablative (endolymphatic sac decompression and posterior canal occlusion) procedures may be considered.</li>
+<li>Hearing loss may occur in approximately 5% of patients who undergo these procedures.</li>
+</ul>
+<h3 id="hams-ch36">Ham's chapter 36: Syncope</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch36_table-36-1_e70282db.webp" alt="Table 36.1"><figcaption>Table 36.1 (Ham's p. 380)</figcaption></figure>
+<figure><img src="hams8e_ch36_table-36-2_383b161e.webp" alt="Table 36.2"><figcaption>Table 36.2 (Ham's p. 380)</figcaption></figure>
+<figure><img src="hams8e_ch36_table-36-3_9ceb4dcf.webp" alt="Table 36.3"><figcaption>Table 36.3 (Ham's p. 381)</figcaption></figure>
+<figure><img src="hams8e_ch36_table-36-4_49648984.webp" alt="Table 36.4"><figcaption>Table 36.4 (Ham's p. 382)</figcaption></figure>
+<figure><img src="hams8e_ch36_table-36-5_a5878533.webp" alt="Table 36.5"><figcaption>Table 36.5 (Ham's p. 382)</figcaption></figure>
+<figure><img src="hams8e_ch36_figure-36-1_bf96817a.webp" alt="Figure 36.1"><figcaption>Figure 36.1 (Ham's p. 385)</figcaption></figure>
+<figure><img src="hams8e_ch36_table-36-6_2aa8e53f.webp" alt="Table 36.6"><figcaption>Table 36.6 (Ham's p. 386)</figcaption></figure>
+<figure><img src="hams8e_ch36_table-36-7_7a8b074c.webp" alt="Table 36.7"><figcaption>Table 36.7 (Ham's p. 387)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Syncope in older adults · pp. 379–384</strong></p>
+<ul>
+<li>In the Framingham study, the 10-year cumulative incidence of syncope in adults 70–79 was 11%, and in adults &gt;80 was 17% and 19% for men and women, respectively.</li>
+<li>In older adults, up to a fourth of syncopal events may present as unexplained falls.</li>
+<li>In fact, up to two-thirds of older patients with syncope may not recall loss of consciousness.</li>
+<li>Multiple unwitnessed or unexplained falls in an older adult should therefore be worked up as syncope.</li>
+<li>Initial OH is a syndrome of exaggerated orthostasis defined by a drop of systolic blood pressure (SBP) of &gt;/ = 40 mm Hg or a drop in DBP &gt;/ = 20 mm Hg within 15 seconds of standing.</li>
+<li>Because it may resolve quickly, it can be missed on standard testing and may require continuous blood pressure monitoring for accurate diagnosis.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Risk stratification and tests · pp. 381–383</strong></p>
+<ul>
+<li>Those in the low- and very low-risk categories (score &lt;1) have a very low risk of adverse outcomes and can therefore likely be treated on an outpatient basis. Those with scores ≥1 have a higher risk of potentially fatal arrhythmias and adverse outcomes and therefore may warrant further evaluation or inpatient admission.</li>
+<li>Vascular and cardiopulmonary (pulmonary embolism, aortic dissection, and pulmonary hypertension) 36.5 Canadian Syncope Risk Score for Estimating Risk of Serious Outcomes Within 30 Days Category Points 36.4 Causes of Cardiogenic Syncope Electrical causes a.</li>
+<li>Tachyarrhythmia Predisposition to vasovagal symptoms −1 History of heart disease 1 Any systolic blood pressure measurements &lt;90 mm Hg or &gt;180 mm Hg 2 Elevated troponin level (&gt;99th percentile of the normal population) 2 Abnormal QRS axis (&lt;−30 degrees or &gt;100 degrees) 1 QRS duration &gt;130 ms 1 Corrected QT interval &gt;480 ms 2 Vasovagal syncope −2 Cardiac syncope 2 Risk Level Total Score Serious Outcomes (%) Very low &lt;−2 0.2 Low −1 to 0 0.7 Medium 1 to 3 8 High 4 to 5 19 Very high &gt;6 51 Note:Seriousoutcomesincludedeath,cardiacarrhythmia,structuralheartdisease,othercardiacevent,pulmonaryembolism,andgastrointestinalbleedingorotherhemorrhage.</li>
+<li>Low-Risk Syncope For patients with no structural heart disease and with a normal EKG, further work-up for a cardiac cause is low yield, as the chance of cardiac syncope is &lt;3%.</li>
+<li>A positive test for carotid sinus hypersensitivity occurs with reproduction of symptoms, and typically a sinus pause of &gt;3 seconds or a drop in systolic blood pressure of more than 50 mm Hg.</li>
+<li>Tilt-table testing is the gold standard test for diagnosis of reflex syncope, and is safe even for older, frail adults.</li>
+<li>In one study of patients requiring hospitalization for their first episode of syncope, 17.3% of patients were found to have a pulmonary embolism, including 12.7% of those with an alternative explanation for syncope and 25.4% of those without another explanation.</li>
+<li>For loss of consciousness lasting &gt;5 minutes, other causes should be considered, such as seizure or psychogenic syncope.</li>
+<li>Jerking movements that occur before loss of consciousness are more suggestive of seizure, whereas short-duration jerking movements after collapse can be seen in syncope.</li>
+<li>Persistence of fatigue, pallor, clamminess, and nausea after an event is more characteristic of reflex syncope.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Treatment · pp. 384–387</strong></p>
+<ul>
+<li>This includes sitting or lying and isometric counterpressure maneuvers (such as tensing the lower extremities or squeezing hands).</li>
+<li>Cardiac pacing may be considered in some patients with recurrent reflex syncope.</li>
+<li>The goal of treatment should be to alleviate symptoms, rather than specific blood pressure targets.</li>
+<li>In cases of supine hypertension, patients should be counseled to sleep with the head of the bed elevated to 30–45 degrees.</li>
+<li>Fludrocortisone should be avoided in those with heart failure and lower extremity edema.</li>
+<li>Drug Dose Approved for Orthostatic Hypotension Midodrine 2.5 to 10 mg up to 3 times daily.</li>
+<li>Droxidopa 100 to 600 mg up to 3 times daily.</li>
+<li>Not specifically approved for Orthostatic Hypotension Atomoxetine 10 to 18 mg 2 times daily.</li>
+<li>Short-term use: Supine hypertension, hypokalemia*, edema Pyridostigmine 30 to 60 mg 2 or 3 times daily.</li>
+<li>Fludrocortisone 0.05 to 0.2 mg once daily in the morning.</li>
+<li>Doses &gt;0.2 mg/day are not more effective and have greater adverse effects.</li>
+</ul>
 </div>

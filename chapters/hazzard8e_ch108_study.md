@@ -417,7 +417,7 @@ It predicted <strong>disease outcome (7-day mortality)</strong>; postacute and l
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
 <h3 id="hams-ch49">Ham's chapter 49: Infectious Diseases</h3>
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
@@ -425,4 +425,15 @@ It predicted <strong>disease outcome (7-day mortality)</strong>; postacute and l
 <tr><td>RSV vaccination</td><td>No licensed RSV vaccines listed; supportive care only (p. 1733).</td><td>Three respiratory syncytial virus (RSV) vaccines are approved as a single dose for all adults aged <strong>75</strong> or older and for adults aged <strong>60–74</strong> with severe RSV risk factors (including nursing-home residents) (Ham's p. 546).</td></tr>
 </tbody>
 </table>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch49_table-49-4_ce203813.webp" alt="Table 49.4"><figcaption>Table 49.4 (Ham's p. 545)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>COVID-19 and RSV · pp. 545–546</strong></p>
+<ul>
+<li>Nirmatrelvir/ritonavir (Paxlovid) has been shown to be effective at preventing hospitalizations and death in older adults; molnupiravir (Lagvrio) might only be effective at improving time to recovery.</li>
+<li>Both drugs must be given within 5 days of the onset of symptoms.</li>
+<li>The main barriers to the use of nirmatrelvir/ritonavir remain availability in pharmacies and drug-drug interactions due to the ritonavir component.</li>
+<li>Remdesivir (Veklury) has not been studied among outpatients due to limitations in use of this IV drug; it was effective if given in hospitalized patients over 3 days who had little to no oxygen requirement and if given within 7 days of diagnosis, so its use might be a consideration in nursing home residents.</li>
+<li>If COVID- 19 infection is diagnosed, then empiric antibacterial therapy can be stopped as it has been shown to offer little additional benefit, and antibiotic resistance has increased as a result of its use in this setting.</li>
+<li>Prophylaxis with a single IV dose of a monoclonal anti-body, such as pemivibart (Pemgarda), every 3 months, should be considered in patients with moderate to severe immunocompromising conditions.</li>
+</ul>
 </div>

@@ -724,7 +724,7 @@ Crossed signs localize to <strong>brainstem</strong> (CN VI lower pons; CN III m
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
 <h3 id="hams-ch56">Ham's chapter 56: Ischemic Stroke and Transient Ischemic Attack</h3>
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
@@ -735,4 +735,108 @@ Crossed signs localize to <strong>brainstem</strong> (CN VI lower pons; CN III m
 <tr><td>Post-stroke pain treatment</td><td>Prefers <strong>nortriptyline</strong> over amitriptyline in older adults (p. 978)</td><td>Onset 1–3 months; gabapentin, pregabalin, carbamazepine, lamotrigine, amitriptyline, venlafaxine, or duloxetine (Ham's p. 623)</td></tr>
 </tbody>
 </table>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch56_box-56-1_bc010f43.webp" alt="Box 56.1"><figcaption>Box 56.1 (Ham's p. 615)</figcaption></figure>
+<figure><img src="hams8e_ch56_box-56-2_bc8d3e5a.webp" alt="Box 56.2"><figcaption>Box 56.2 (Ham's p. 616)</figcaption></figure>
+<figure><img src="hams8e_ch56_table-56-1_c4332834.webp" alt="Table 56.1"><figcaption>Table 56.1 (Ham's p. 617)</figcaption></figure>
+<figure><img src="hams8e_ch56_table-56-2_da73c7fd.webp" alt="Table 56.2"><figcaption>Table 56.2 (Ham's p. 618)</figcaption></figure>
+<figure><img src="hams8e_ch56_table-56-3_3988328e.webp" alt="Table 56.3"><figcaption>Table 56.3 (Ham's p. 619)</figcaption></figure>
+<figure><img src="hams8e_ch56_box-56-3_74b01531.webp" alt="Box 56.3"><figcaption>Box 56.3 (Ham's p. 620)</figcaption></figure>
+<figure><img src="hams8e_ch56_box-56-4_873cb4ba.webp" alt="Box 56.4"><figcaption>Box 56.4 (Ham's p. 620)</figcaption></figure>
+<figure><img src="hams8e_ch56_box-56-5_29d4d5ff.webp" alt="Box 56.5"><figcaption>Box 56.5 (Ham's p. 623)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Classification and who has strokes · pp. 615–616</strong></p>
+<ul>
+<li>In Western nations, ischemic stroke accounts for approximately 80% to 85% of all strokes, hemorrhagic stroke 15% to 20%, and subarachnoid hemorrhage 0% to 5% of all strokes.</li>
+<li>ESUS represents approximately one-third of all cryptogenic stroke patients and is defined as a nonlacunar stroke (cortical) with the absence of a clear cardioembolic source (atrial fibrillation, endocarditis, etc.), large-artery atherosclerosis, and other embolic mechanisms (dissection, vasculitis, etc.).</li>
+<li>Each phenotype is graded from 0 to 3 depending on the level of causality and 9 if the workup has been insufficient to grade the disease.</li>
+<li>A major advantage of the ASCOD grading system over the TOAST classification is the very low proportion of ischemic strokes in which no ASCOD evidence grades of 1, 2, or 3 can be identified.</li>
+<li>Approximately 17% of all stroke patients are older adults (&gt;85 years).</li>
+<li>The incidence of stroke increases with age, with a doubling for each decade after 55 years of age.</li>
+<li>Over the period from 2010 to 2050, the number of incident strokes is expected to more than double, with the majority of the increase among older adults (aged ≥75 years) and minority groups.</li>
+<li>Atrial fibrillation is a major risk factor for stroke with a 5-fold risk increase.</li>
+<li>The percentage of strokes attributable to atrial fibrillation increases steeply from 1.5% at 50 to 59 years of age to 23.5% at 80 to 89 years of age.</li>
+<li>Patients with a prior diagnosis of obstructive sleep apnea have a 5-fold greater risk for worse functional outcomes and death within the first month after acute ischemic stroke.</li>
+<li>In a HERMES trial subanalysis of stroke patients aged &gt;85 years, treated patients had lower mortality and better functional outcomes at 3 months when compared to untreated peers.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Thrombolysis and thrombectomy in older patients · pp. 618–620</strong></p>
+<ul>
+<li>These microhemorrhages have a prevalence of 4.7% to 6.4% in healthy adults with an average age of 60.</li>
+<li>In hypertensive patients, the prevalence can be as high as 56%.</li>
+<li>Among older adults cerebral microhemorrhages are associated with CAA.</li>
+<li>Current guidelines require only a finger-stick glucose to be available before starting treatment with IV alteplase except for patients taking warfarin, who should have an INR available before considering treatment.</li>
+<li>Obtaining these laboratories should not delay treatment.</li>
+<li>Current acute ischemic stroke treatment guidelines recommend obtaining brain imaging within 20 minutes of arrival to the hospital.</li>
+<li>AdaptedfromPowersetal. 10% of the dose given as a bolus over 1 minute.</li>
+<li>Thrombolysis in patients older than 80 years has been found to be beneficial with similar complication rates and mortality.</li>
+<li>This trial showed favorable outcomes in patients treated between 3 and 4.5 hours from symptom onset.</li>
+<li>This trial excluded patients older than 80 years, patients with prior diabetes and stroke, and patients taking warfarin independent of current INR.</li>
+<li>Treatment of patients older than 80 years in the extended window can be considered in a case-by-case approach given the lack of specific evidence.</li>
+<li>However, observational data indicate that treatment of patients older than 80 years is not associated with an increased hemorrhagic risk or worse clinical outcomes when compared with similarly aged patients in the standard window and younger patients in the late window.</li>
+<li>TNK has a longer half-life, allowing administration as a bolus rather than an infusion.</li>
+<li>A formal meta-analysis of head-to-head trials in acute ischemic stroke patients demonstrated that TNK is noninferior when compared with alteplase.</li>
+<li>Different doses have been proposed for management of acute ischemic stroke including 0.1 mg/kg, 0.25 mg/kg, and 0.4 mg/kg. A meta-analysis of five randomized trials of alteplase versus TNK found that patients treated with TNK 0.25 mg/kg had better clinical outcomes with fewer symptomatic hemorrhages.</li>
+<li>A pooled analysis of patients older than 80 years with large vessel occlusion found that treatment with TNK 0.25 mg/kg was associated with improved 90-day mRS and lower mortality when compared to TNK 0.4 mg/kg and alteplase 0.9 mg/kg. Pearl: A meta-analysis of five randomized trials of alteplase versus tenecteplase found that patients 68atreated with TNK 0.25 mg/kg had better clinical outcomes with fewer symptomatic hemorrhages.</li>
+<li>The WAKE-UP trial showed improved functional outcomes in treated patients when compared to placebo (53.3% vs. 41.8%, odds ratio 1.61; P = .02).</li>
+<li>This evidence should be taken with caution as treated patients had higher hemorrhagic complications and their improvement was less than expected when compared with historical controls.</li>
+<li>Mechanical thrombectomy: Patients presenting with a large vessel occlusion (terminal internal carotid artery or M1 portion of the middle cerebral artery) treated with thrombolysis have low rates of recanalization (13% to 50%), therefore these patients should be treated with mechanical thrombectomy.</li>
+<li>This evidence led to the recommendation that all patients with normal premorbid function who present with a large vessel occlusion and could be treated within 6 hours of symptom onset should be treated with mechanical thrombectomy.</li>
+<li>Current guidelines recommend treating with mechanical thrombectomy all patients presenting between 6 and 16 hours from symptom onset with acute ischemic stroke and large vessel occlusion who meet either DAWN or DEFUSE 3 criteria and those who meet DAWN criteria between 16 and 24 hours.</li>
+<li>Clinical imaging mismatch: a. ≥80 y.o., NIHSS ≥10 + core &lt;21 mL b. &lt;80 y.o., NIHSS ≥10 + core &lt;31 mL c. &lt;80 y.o., NIHSS ≥20 + core &lt;51 mL not delay treatment; if these studies are needed, they should be obtained once treatment has been started.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Transient ischaemic attack · p. 621</strong></p>
+<ul>
+<li>Patients presenting with TIA symptoms should have neuroimaging within 24 hours of symptom onset.</li>
+<li>MRI including diffusion-weighted imaging is the preferred brain diagnostic imaging.</li>
+<li>Given concerns about the association of TIA with heart disease and occult atrial fibrillation, patients presenting with TIA symptoms should have a baseline ECG, and further cardiac testing, including echocardiography and long-term rhythm monitoring, should be considered in patients with an unclear origin after imaging.</li>
+<li>In a large study, 2.6% of TIA patients were admitted to the hospital with cardiovascular events within 3 months.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Secondary prevention · pp. 621–622</strong></p>
+<ul>
+<li>Current American Heart Association/American Stroke Association (AHA/ASA) guidelines recommend initiation of blood pressure treatment for those patients with stroke or TIA with systolic BP ≥130 mm Hg and diastolic ≥80 mm Hg.</li>
+<li>For patients with prior history of hypertension, treatment should be resumed a few days after stroke.</li>
+<li>A BP goal of systolic &lt;130 mm Hg and diastolic &lt;80 mm Hg is reasonable.</li>
+<li>While titrating medications toward a lower blood pressure in older patients, clinicians should carefully monitor for adverse events related to over-treatment of blood pressure, including orthostatic hypotension, falls, and kidney injury.</li>
+<li>Two trials (CHANCE and POINT) showed a risk reduction of 28%–33% of stroke recurrence when DAPT was started within 12 to 24 hours after stroke onset.</li>
+<li>The optimal duration of DAPT is not well defined but should not be extended for more than 3 months.</li>
+<li>The INSPIRES trial randomized patients to DAPT for 21 days versus aspirin alone for patients with stroke of atherosclerotic origin within 72 hours of symptom onset and was able to show that the benefit from DAPT is more pronounced in the first week after stroke and continues to a lesser degree in the following weeks.</li>
+<li>In the THALES trial, ticagrelor plus aspirin for 30 days was superior to aspirin monotherapy in preventing recurrent stroke or death at the end of the study period.</li>
+<li>In patients with intracranial atherosclerosis, treatment with aspirin 325 mg is recommended over warfarin.</li>
+<li>In patients with severe intracranial atherosclerosis (70%–99%), addition of clopidogrel 75 mg daily for 90 days is reasonable.</li>
+<li>The Stroke Prevention by Aggressive Reduction in Cholesterol Levels (SPARCL) showed that in patients with recent stroke or TIA and without coronary artery disease, addition of atorvastatin 80 mg daily was associated with recurrent stroke risk reduction.</li>
+<li>The Treat Stroke to Target Investigators showed that an LDL target of 70 mg/dL using statins and ezetimibe was associated with a lower risk of subsequent events when compared with patients with a 90–110 mg/dL target.</li>
+<li>For older individuals who were not started on a high-intensity statin, consideration can be given to uptitrate to high-intensity statin within 3 months if they have tolerated the moderate dose.</li>
+<li>In frail geriatric populations, shared decision making is important as the overall benefit from statin therapy in individuals with a limited life expectancy (less than 5 years) for stroke prevention is uncertain.</li>
+<li>Other lipid-lowering therapies like fibrates and diet have no significant impact on stroke incidence.</li>
+<li>Warfarin, dabigatran, apixaban, rivaroxaban, and edoxaban are all acceptable options, but for older patients with adequate renal function, nonvitamin K oral anticoagulants (DOACs) are preferred to warfarin.</li>
+<li>For patients unable to take oral anticoagulants, the American Heart Association/American Stroke Association guidelines recommend aspirin 325 mg daily. Adding clopidogrel to aspirin therapy might be a reasonable option.</li>
+<li>For example, the ACTIVE W trial (warfarin vs. aspirin + clopidogrel) was stopped early due to clear superiority of warfarin over aspirin and clopidogrel.</li>
+<li>Only the Watchman device (Boston Scientific) and Amplatzer Amulet (Abbott) have been approved by the FDA for stroke risk reduction in patients with nonvalvular atrial fibrillation (approved in 2015 and 2021, respectively).</li>
+<li>A meta-analysis of the PROTECT AF and PREVAIL trials showed similar benefit as warfarin in the prevention of stroke, systemic embolism, and cardiovascular death.</li>
+<li>In our practice, we carefully assess the relative benefits and risks of oral anticoagulation in patients at risk of falling, and in most cases, we recommend continuing anticoagulation.</li>
+<li>For patients with atrial fibrillation who require temporary interruption of oral anticoagulation and are at high risk for stroke (CHADS2 score of 5 or 6, stroke or TIA within 3 months, or rheumatic heart valve disease), bridging therapy with subcutaneous low-molecular-weight heparin is reasonable.</li>
+<li>No randomized controlled trials of smoking cessation for stroke prevention exist; however, observational studies demonstrate that stroke risk declines steadily after cessation and is equivalent to nonsmokers 5 years after quitting.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Complications after stroke · pp. 623–624</strong></p>
+<ul>
+<li>Hip fractures constitute almost half of all fractures after a stroke.</li>
+<li>This, and the inability to have a protective response like an outstretched arm, are the reasons why most fractures after stroke occur on the paretic side.</li>
+<li>Treatment interventions include modified diet, tube feeding/hydration, intensive oral hygiene, and compensatory maneuvers such as chin-tuck against resistance, Shaker exercises, and expiratory muscle strength training.</li>
+<li>Poststroke fatigue is often misdiagnosed as poststroke depression and is thought to be due to disturbances in cortical excitability and inflammatory changes.</li>
+<li>The Modafinil in Debilitating Fatigue After Stroke (MIDAS) trial demonstrated that patients treated with modafinil 200 mg daily, a nonamphetamine CNS stimulant, reported reduced fatigue and improved quality of life.</li>
+<li>Onset of pain can happen at any time, with most patients developing symptoms 1 to 3 months after the stroke, and can range from mild pain to debilitating limb pain and complex regional pain syndrome.</li>
+<li>Approximately 45% of those with epilepsy above 65 years of age have a history of stroke.</li>
+<li>Early seizures are those that occur within 2 weeks after stroke.</li>
+<li>Prophylaxis with antiepileptic drugs (AEDs) is not recommended.</li>
+<li>Poststroke seizures have a high risk of recurrence and must be treated with an AED.</li>
+<li>Approximately 53% of patients will have an apnea–hypopnea index (AHI) &gt;10/h one month after a stroke.</li>
+<li>Patients with OSA should be treated with CPAP once the diagnosis has been made.</li>
+<li>Treated patients have significant improvements in neurologic recovery, sleepiness, depression, and recurrent vascular events.</li>
+<li>Recent meta-analyses and systematic reviews report an incidence of depressive symptoms between 31% and 52% in the 5 years after stroke.</li>
+<li>Treatment with SSRIs (fluoxetine and citalopram) has been associated with improved motor recovery and enhanced cognitive performance.</li>
+<li>The decision to treat patients should be made with caution as antidepressant (SSRI) use has been associated with an increase in hemorrhagic complications and falls.</li>
+<li>A meta-analysis on the effects of acetylcholinesterase inhibitors for PSCID showed improvements in Mini-Mental State Examination (MMSE) scores at 4 weeks, but no significant differences were observed at 8, 12, 18, or 24 weeks, all with a reasonable side effect profile.</li>
+<li>Approximately one quarter of stroke survivors will develop spasticity within the first 6 weeks and it can appear at any time after stroke.</li>
+<li>Baclofen is the most common treatment used as a first-line agent.</li>
+<li>Patients with persistent symptoms despite treatment should be considered for treatment with botulinum toxin (BoNT).</li>
+</ul>
 </div>

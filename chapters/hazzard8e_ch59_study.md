@@ -384,7 +384,7 @@ Not the book: [Reisberg 1988](https://pubmed.ncbi.nlm.nih.gov/3249767/) (*Psycho
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
 <h3 id="hams-ch17">Ham's chapter 17: Alzheimer's Disease and Other Dementias</h3>
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
@@ -399,4 +399,94 @@ Not the book: [Reisberg 1988](https://pubmed.ncbi.nlm.nih.gov/3249767/) (*Psycho
 <pre data-reader-metadata="hams-visual"><code class="language-flow">Mild impairment: CDR below 1 (per text) or MoCA 18–25 (Ham's 8e, p. 172)
 Moderate impairment: CDR 2 or MoCA 10–17 (Ham's 8e, p. 172)
 Severe impairment: CDR 3 or MoCA below 10 (Ham's 8e, p. 172)</code></pre>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch17_figure-17-1_e2313d75.webp" alt="Figure 17.1"><figcaption>Figure 17.1 (Ham's p. 164)</figcaption></figure>
+<figure><img src="hams8e_ch17_figure-17-2_61784293.webp" alt="Figure 17.2"><figcaption>Figure 17.2 (Ham's p. 166)</figcaption></figure>
+<figure><img src="hams8e_ch17_table-17-1_a9370086.webp" alt="Table 17.1"><figcaption>Table 17.1 (Ham's p. 167)</figcaption></figure>
+<figure><img src="hams8e_ch17_box-17-1_816e03bb.webp" alt="Box 17.1"><figcaption>Box 17.1 (Ham's p. 168)</figcaption></figure>
+<figure><img src="hams8e_ch17_table-17-2_e9d08a93.webp" alt="Table 17.2"><figcaption>Table 17.2 (Ham's p. 169)</figcaption></figure>
+<figure><img src="hams8e_ch17_table-17-3_004cb313.webp" alt="Table 17.3"><figcaption>Table 17.3 (Ham's p. 170)</figcaption></figure>
+<figure><img src="hams8e_ch17_table-17-3_1bf43e65.webp" alt="Table 17.3"><figcaption>Table 17.3 (Ham's p. 171)</figcaption></figure>
+<figure><img src="hams8e_ch17_box-17-2_4bec64cd.webp" alt="Box 17.2"><figcaption>Box 17.2 (Ham's p. 172)</figcaption></figure>
+<figure><img src="hams8e_ch17_table-17-4_9c965b21.webp" alt="Table 17.4"><figcaption>Table 17.4 (Ham's p. 173)</figcaption></figure>
+<figure><img src="hams8e_ch17_table-17-5_11432679.webp" alt="Table 17.5"><figcaption>Table 17.5 (Ham's p. 175)</figcaption></figure>
+<figure><img src="hams8e_ch17_table-17-6_6481a233.webp" alt="Table 17.6"><figcaption>Table 17.6 (Ham's p. 176)</figcaption></figure>
+<figure><img src="hams8e_ch17_table-17-8_a7928ed5.webp" alt="Table 17.8"><figcaption>Table 17.8 (Ham's p. 180)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Cognitive aging and MCI · p. 164</strong></p>
+<ul>
+<li>Normal cognitive aging is characterized by stability or even improvement in some cognitive activities, such as vocabulary and general knowledge, and declines in other abilities, such as neural processing speed, selective attention, and prospective memory (e.g., remembering to perform intended actions, such as keeping appointments).</li>
+<li>Amnestic MCI is much more likely to progress to dementia; conversion rates are approximately 15% over 2 years.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Prevalence and dementia subtypes · pp. 165–170</strong></p>
+<ul>
+<li>Approximately 4% of adults over age 65 have a diagnosis of dementia, but the incidence sharply increases with age.</li>
+<li>Variable depending on Rapidly progressive dementias are rare and merit urgent referral to a neurologist.</li>
+<li>Limbic-predominant Age-related TDP-43 Encephalopathy (LATE) is a relatively newly Diagnosis (% of Dementias Attributable) History Physical Examination Findings Normal aging Delayed retrieval (forgetchanges (n/a) ting names, dates), slower processing (takes longer to learn new things).</li>
+<li>Late stage can see pyramidal and extrapyramidal motor symptoms or myoclonus. disease (60%) characterized etiology of dementia and may co-occur with other disorders. 29bLATE has a clinical presentation similar to AD but affected individuals would not have positive AD biomarkers, unless they have concurrent disease. LATE typically presents in those age 80 years and older and little is known about the prevalence or treatment of this disorder.</li>
+<li>Positivity on amyloid PET scan. sent with unusual variants based on atypical neuroanatomic pathology. e.g., fixed delusions or behavioral manifestations (dysexecutive variant), prominent visual symptoms (posterior cortical atrophy), or pre-dominant language difficulty (primary progressive aphasia, also associated with FTD).</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Genetic and family risk · p. 165</strong></p>
+<ul>
+<li>Patients have a 10% to 30% increased risk of developing AD if they have a first-degree relative with AD, although this risk is attenuated if the affected relative developed AD after the age of 85 years.</li>
+<li>APP is carried on chromosome 21, hence those born with trisomy 21 (Down syndrome) have a significantly elevated risk of AD; approximately half of all adults with trisomy 21 who live to age 60 years will develop AD.</li>
+<li>The APOE gene has three alleles: ε2, ε3, and ε4. ε2 is relatively rare in the general population (&lt;2% ε2 homozygotes) and is protective against the development of AD. ε3 does not confer an increased or decreased risk of AD, whereas ε4 significantly increases the risk of AD.</li>
+<li>Approximately 15%–25% of the population carries at least one ε4 allele, although there is substantial variation across different ethnicities.</li>
+<li>In fact, one study demonstrated that only half of ε4 homozygotes developed symptomatic AD by age 80, while at least one-third of patients who develop AD have no ε4 alleles.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Prevention · p. 167</strong></p>
+<ul>
+<li>Table 17.1 summarizes strategies for the prevention of dementia and the strength of supporting evidence, as outlined in the World Health Organization (WHO) 2019 guidelines.</li>
+<li>When patients complain of cognitive symptoms or exhibit warning signs of dementia, it is important to perform a thorough history, including determining the duration of cognitive Recommendation Quality of Evidence Engage in Physical Activitya High Treatment of Hypertension High Do Not Exceed the Daily Recommended Amount of Alcohol Intakeb Moderate Follow a Mediterranean Diet Moderate Treatment of Diabetes Moderate Treatment of Dyslipidemia Low Engage in Cognitively Stimulating Activities Low Maintain a Healthy Weight Low Tobacco Cessation Low BasedonWorldHealthOrganization(WHO)GuidelinesforRiskReductionofCognitiveImpairmentandDementia. WorldHealthOrganization. RiskReductionofCognitiveDeclineandDementia:WHOGuidelines. WorldHealthOrganization;2019. aTheauthorsupgradedthisfrommoderatetohigh-qualityevidencebasedonnewerstudiesreleasedsincetheWHOreport.(LivingstonG,HuntleyJ,SommerladAetal. Dementiaprevention, intervention,andcare:reportoftheLancetCommission. TheLancet.2020;396(10248):413446.doi:10.1016/S0140-6736(2030367-6)). bunitsofalcoholperweekformen,unitsofalcoholperweekforwomen.</li>
+<li>In addition, there is no high-quality evidence that demonstrates treatment of hearing loss affects cognitive trajectory.</li>
+<li>There is no high-quality evidence to show that treatment of depression ameliorates the risk of developing dementia; however, as with hearing loss, treatment of depression is likely to benefit overall quality of life.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Assessment · pp. 168–170</strong></p>
+<ul>
+<li>Patients with dementia are among the older adults at highest risk for elder abuse, with some studies estimating that half of all dementia patients will encounter abuse in their lifetime.</li>
+<li>In patients with dementia, providers should perform a thorough skin examination, note hygiene and grooming, and look for evidence of neglect or injury.</li>
+<li>Referral to a neuropsychologist may be appropriate if there is a large discrepancy between clinical presentation and performance on a brief cognitive screen (e.g., a patient with significant functional deficits or memory concerns but a high score on a brief cognitive screen, or vice versa).</li>
+<li>NPT is also appropriate if there is concern that a mood disorder is confounding performance on cognitive testing, to evaluate potentially rare etiologies of dementia, or in patients with very high or very low levels of education.</li>
+<li>Advanced structural MRI Sensitivity and Specificity Comments &lt;5 min Sensitivity: 73–97% Specificity: 17–90% Completed by informant. 10–15 min Sensitivity: 81% Specificity: 89% Significantly lower sensitivity/specificity to detect MCI; highly educated individuals may suffer from ceiling effect. &lt;5 min Sensitivity: 76–100% Specificity: 54–84% Participants complete the clockdraw and 3-item recall to create a dichotomous result rather than a numerical score. 10–20 min Sensitivity: 91% Specificity: 81% Available in &gt;50 languages, including a version for the visually impaired.</li>
+<li>The most sensitive tool for detecting MCI. 10–15 min Sensitivity: 84–100% Specificity: 87–100% Primarily validated in a population of male veterans. aAvailableatmocacognition.com;thereisnocostoftrainingforstudents,facultymembers,academicresearchers,andpubliclyoperatedhealthcareinstitutions. bAvailableathttps://www.slu.edu/medicine/internal-medicine/geriatric-medicine/aging-successfully/mental-status-exam.php.</li>
+<li>Patients with neurologic abnormalities on examination, a history of falls or trauma, patients on anticoagulants, and patients with atypical features (such as age &lt;65 years and/or rapidly progressive disease) should undergo imaging with either a brain computed tomography (CT) or magnetic resonance imaging (MRI).</li>
+<li>In contrast, patients without neurologic deficits who present with insidious and slowly progressive memory loss, without risk factors for intracranial hemorrhage, do not necessarily require brain imaging, particularly if they are not candidates for anti-amyloid therapy (see Pharmacotherapy later in this chapter).</li>
+<li>Data show that, on average, patients with dementia often do not receive a diagnosis until 2 or more years after initial presentation.</li>
+<li>In addition, clinicians who suspect dementia in their patients often do not disclose this diagnosis.</li>
+<li>When disclosing the diagnosis, a trusted family member or friend should be present, both to provide emotional support and because the patient’s limitations may impair their ability Possible Imaging Findings Comments Cortical and subcortical Can present in conjunction with infarcts and white matter disease.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Symptomatic drugs · pp. 174–176</strong></p>
+<ul>
+<li>According to a meta-analysis, comparing donepezil to placebo over 12 to 26 weeks of therapy, patients at all stages of illness showed small improvements in cognition, function, and global clinician rating scores, without significant improvement in behavioral symptoms, quality of life, or healthcare utilization.</li>
+<li>There was a small advantage of titrating therapy from 5 to 10 mg daily, though this was accompanied by an increased risk of side effects.</li>
+<li>A meta-analysis of memantine demonstrated small benefits in global clinical impression ratings, cognition, function, and behavioral symptoms for those with moderate to severe dementia.</li>
+<li>Neither medication class should be used in FTD because they may worsen symptoms.</li>
+<li>Acetylcholinesterase inhibitors are contraindicated in patients with baseline bradycardia or cardiac conduction disease and should be used with caution in patients taking medications that alter atrioventricular node function.</li>
+<li>Acetylcholinesterase inhibitors may cause gastrointestinal distress and weight loss, urinary urgency, bradycardia, syncope, and sleep disturbances (including vivid, troublesome dreams). If dreams are distressing, it is reasonable to try adjusting the timing of medication administration.</li>
+<li>Memantine has fewer side effects but is associated with dizziness, possibly hallucinations, and increased agitation.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Caregivers and safety · pp. 176–178</strong></p>
+<ul>
+<li>Caregiver burden is correlated with use of residential long-term care services, so it follows that a focus on caregiver well-being may support aging in place, though no specific intervention has been consistently correlated with delayed time to nursing home placement in the literature.</li>
+<li>The standardized assessment instrument ‘Medicog’ can help providers assess whether patients have the capacity to self-manage a pillbox.</li>
+<li>Another study estimated that approximately 60% of persons with dementia live in a house where a firearm is present. The primary safety risk for people living with dementia from firearms is suicide, but the presence of guns also carries a risk of harm to family or intruders.</li>
+<li>One framework recommends consideration of four factors to guide decision-making: prognosis, behavioral constraints, cognitive capacity, and goals of care.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Palliative care · p. 180</strong></p>
+<ul>
+<li>A 2019 systematic review assessed the evidence for palliative care involvement as a part of comprehensive dementia care.</li>
+<li>Authors found a trend toward benefit for palliative care around four key themes: eliciting goals of care and facilitating end-of-life conversations, symptom management (particularly pain and agitation), reducing emergency room visits, and pre-scribing behavior (particularly around deprescribing non-beneficial medications).</li>
+<li>Although it is not yet the standard of care to initiate palliative care at the time of dementia diagnosis, referrals earlier in the disease course are likely to confer greater benefit to both patients and caregivers.</li>
+</ul>
+<h3 id="hams-ch24">Ham's chapter 24: Driving</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch24_box-24-3_f594c841.webp" alt="Box 24.3"><figcaption>Box 24.3 (Ham's p. 247)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Driving with cognitive impairment · pp. 247–248</strong></p>
+<ul>
+<li>Memory loss has less impact on driving skill than one might think; in Alzheimer’s disease (AD), event memory is lost early, and procedural memory is reduced much later in the illness.</li>
+<li>As such, the MMSE does not consistently predict future crashes or traffic violations. The Porteus Maze, Snellgrove Maze Task, Clock Drawing, Trail-Making Test Parts A or B (TMT-A, B), UFOV, and Neuropsychological Assessment Battery tests do correlate significantly with on-road driving performance. Of these, the Clock Drawing test and TMT-B, as described in the AGS’s Clinician’s Guide, are easily administered in the office or emergency room settings and are sensitive, identifying 92% of those who failed the behind-the-wheel test, although specificity is low at 50%.The UFOV is commercially available.</li>
+<li>Each 1-point decrease in the MoCA score correlates with an increased likelihood of 1.36 of failing the road test.</li>
+<li>Also, a score of ≤18 may predict impaired driving safety.</li>
+<li>Pooled data from two longitudinal studies involving 134 drivers with dementia showed that 88% of drivers with very mild dementia (Clinical Dementia Rating [CDR] scale score = 0.5) and 69% of drivers with mild dementia (CDR = 1.0) were still able to pass a formal road test.</li>
+<li>The median time to discontinuance of driving for those with very mild dementia was 2 years after dementia diagnosis, and for those with mild dementia the mean discontinuance was 1 year. Even if the perceptual motor skills are unimpaired, such drivers can lack insight into their limitations or make poor judgments about their capacity to manage complex or challenging situations. It is therefore both desirable and reasonable to follow such patients every 6 months to reassess their ability to drive safely.</li>
+</ul>
 </div>

@@ -499,3 +499,51 @@ Improving emergency care for older adults does not require building a dedicated 
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+<h3 id="hams-ch29">Ham's chapter 29: Emergency Care</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch29_table-29-1_0b74981c.webp" alt="Table 29.1"><figcaption>Table 29.1 (Ham's p. 296)</figcaption></figure>
+<figure><img src="hams8e_ch29_table-29-2_f7832e75.webp" alt="Table 29.2"><figcaption>Table 29.2 (Ham's p. 298)</figcaption></figure>
+<figure><img src="hams8e_ch29_table-29-3_c610c6ad.webp" alt="Table 29.3"><figcaption>Table 29.3 (Ham's p. 300)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Older adults in the emergency department · pp. 295–297</strong></p>
+<ul>
+<li>Of older adults, 75% visit an ED in the last 6 months of life, with more than 50% visiting in the last month of life.</li>
+<li>Even though over 90% of EM physicians believe goals of care discussions are within the scope of their practice, 66% of providers report difficulty initiating these discussions, with insufficient time, lack of patient relationship, and patient expectations as commonly cited barriers.</li>
+<li>In fact, over 42% of patients 75 years of age and older arrive via ambulance.</li>
+<li>Older adults have 20% longer lengths of stay, up to 50% more diagnostic studies, and are 400% more likely to require social services than younger patients.</li>
+<li>Overnight boarding of older adults in the ED is associated with an increase in in-hospital mortality.</li>
+<li>Additionally, many EDs have policies mandating hospitalization for patients who are transfused.</li>
+<li>Patients sent to the ED for asymptomatic hypertension are unlikely to receive any acute interventions. hypertension Dental complaints Unfortunately, EMPs are generally no better positioned to without systemic infection care for routine dental concerns than a PCP’s office.</li>
+<li>In a patient protecting his/her airway without signs of systemic infection, most EDs simply provide analgesia and referral to dental services. and inappropriate ED referrals as well as identify ways to improve communication between the EMP and the PCP.</li>
+<li>A collaborative effort between professional societies in emergency medicine, geriatrics, and nursing led to the publication of Geriatric Emergency Department Guidelines in 2014.</li>
+<li>Of long-term care (LTC) residents, up to a quarter are transferred to the ED annually.</li>
+<li>Despite this high frequency of transfers of care, numerous studies have shown that vital information, including patient symptomatology, medication lists, baseline cognitive status, code statuses, and goals of care, is missing on transfer between the ED and nursing homes in up to 90% of patients.</li>
+<li>One study examining changes in medication regimens between acute and LTC facilities identified adverse drug events resulting 20% of the time.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>When to send a patient in · pp. 297–300</strong></p>
+<ul>
+<li>It is, however, likely most PCPs (and ED providers alike) will consider acute coronary syndrome (ACS) early in patients with chest pain, as over half of all myocardial infarctions occur in adults over the age of 65.</li>
+<li>Although atypical signs and symptoms of ACS in older adults such as weakness, general malaise, and back pain are more common than in younger adults, chest pain with radiation to both arms, pain similar to previous ischemic episodes, and changing patterns of chest pain over 24 h are very suggestive of an ischemic process.</li>
+<li>Depending on resource availability, patients with a score of three or less do not generally require urgent hospital-based testing.</li>
+<li>In fact, when pain has persisted for several hours, single-sample ruleout pathways are often used where one negative high-sensitivity troponin may be considered to likely exclude ACS.</li>
+<li>Although conventional teaching of obtaining a chest radiograph may be tempting, especially in the outpatient setting, nearly 40% of patients with acute aortic dissections do not have a classic ‘widened mediastinum,’ and over 12% have a completely normal film.</li>
+<li>Pneumonia is a common cause of shortness of breath in older adults, occurring at a rate four times that of the general population.</li>
+<li>Altered mental status or a change in mental status is strongly suggestive of hypoxia or hypercarbia and is a true medical emergency.</li>
+<li>Although obtaining an arterial blood gas in the clinic can be challenging, venous blood gas pH and carbon dioxide (CO ) measurements, which are easier to acquire, have shown excellent correlation with arterial values in patients with COPD exacerbations.</li>
+<li>Generally, age × 10 ug/L with a lower limit of 500 ug/L is what is reported in the literature.</li>
+<li>The PCP should have a fairly low threshold to refer older adults with undifferentiated abdominal pain to the ED for evaluation or to obtain advanced imaging.</li>
+<li>Many of the classic signs or symptoms of systemic disease, such as a fever response (blunted in 20%–30% of older adults) or an elevated white blood cell count, may not be seen.</li>
+<li>The triad of anorexia, fever, and right lower quadrant pain seen in appendicitis is present in just 20% of older adults.</li>
+<li>Abdominal pain with associated back pain, hypotension, and a pulsatile mass is generally seen in less than 50% of older adults with an AAA.</li>
+<li>Similarly, the Charcot triad of cholangitis, including fever, right upper quadrant pain, and jaundice, is present in as few as 30% of older adults with the disease.</li>
+<li>There is, however, considerable new data and work that suggests the risk of contrast-induced nephropathy (CIN) has been overestimated.</li>
+<li>Although both benign and serious intraabdominal pathology should be considered in older adults with acute abdominal pain, all providers should consider extra-abdominal causes of abdominal pain in these patients.</li>
+<li>Cardiac Angina or myocardial ischemia, pericarditis or myocarditis, CHF Metabolic Diabetic or alcoholic ketoacidosis, adrenal insufficiency, hypercalcemia, and uremia Infectious Herpes zoster, cellulitis, uterine or bladder prolapse, urinary retention Toxicologic Iron or heavy metal overdose, opioid withdrawal, and antibiotic side effects 29.3 Abdominal Pain Mimics.</li>
+<li>This, coupled with numerous biologic and physiologic changes of aging, accounts for why the risk of mortality from trauma in older adults is twice that of younger patients.</li>
+<li>In 2021, 39,000 older adults died from falls, which is more than double the number of older adults who died from motor vehicle collisions and gunshot wounds combined.</li>
+<li>With each additional rib fracture, mortality increases by 19% and the risk of pneumonia by 27% in older adults.</li>
+</ul>
+</div>
