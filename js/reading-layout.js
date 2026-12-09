@@ -914,6 +914,21 @@ window.HazzardReading = (() => {
     for(const footer of copy.querySelectorAll('.reading-section-footer')){
       if(!footer.querySelector('.reading-asked,[popover]'))footer.hidden=true;
     }
+    const chapterLink=copy.querySelector('.revision-exams > .reading-asked');
+    if(chapterLink)sittings().then(()=>{
+      // The chapter and section may list the same questions in a different order.
+      const session=link=>(new URL(link.href).searchParams.get('session')||'').split(',').sort().join(',');
+      const chapterSession=session(chapterLink);
+      if(!chapterSession)return;
+      for(const link of copy.querySelectorAll('[data-reading-quick-only] .reading-section-footer > a.reading-asked')){
+        if(session(link)===chapterSession)link.classList.add('reading-duplicate-asked');
+        else if(link.textContent===chapterLink.textContent&&!link.closest('.memory-hook')){
+          const label=link.closest('.study-numbers')?'Key numbers questions':link.closest('.study-cram')?'Memory hooks questions':'Section questions';
+          link.setAttribute('aria-label',label+' · '+link.textContent);
+          link.textContent=label;
+        }
+      }
+    }).catch(()=>{});
     // Some older table and question-list selectors set their links' display
     // with !important. Keep the original targets in the DOM for saved marks.
     for(const cite of copy.querySelectorAll('.reading-source-former:not(.reading-revealed-target)')){

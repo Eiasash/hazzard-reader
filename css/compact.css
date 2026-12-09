@@ -334,10 +334,6 @@ html body #copy#copy .revision-switch>[aria-current],html body.revision-focus #c
   #reader.page{padding-right:max(34px,var(--gutter),env(safe-area-inset-right,0px))}
 }
 /* My notes results: the whole row is the tap; no underlines, the matched word stays marked. */
-#myNoteResults a{gap:2px;padding:7px 0;text-decoration:none}
-#myNoteResults a small{font:400 var(--chrome)/1.35 var(--ui)}
-#myNoteResults a span{font:400 var(--type-body)/1.5 var(--reading)}
-#myNoteResults>p{margin:4px 0;color:var(--muted);font:var(--secondary-weight,400) var(--chrome)/1.4 var(--ui)}
 /* Drugs: fold-out sections are the one control; rows are the tap, without underlines or gaps. */
 #copy.drug-index details.drug-entry>summary{min-block-size:var(--tap-min)!important;min-height:0;padding-block:5px}
 #copy.drug-index .drug-entry>summary strong{font:600 var(--type-body)/1.3 var(--ui)}

@@ -60,7 +60,7 @@ def build(source, directory):
     pairs = defaultdict(lambda: array("I"))
     punctuation = defaultdict(lambda: array("I"))
     bounds = {}
-    for chapter, blocks in json.loads(source.read_text(encoding="utf-8")):
+    for chapter, blocks, *_ in json.loads(source.read_text(encoding="utf-8")):
         bounds[str(chapter)] = [len(rows), len(rows) + len(blocks)]
         for block, text in enumerate(blocks):
             doc = len(rows)
