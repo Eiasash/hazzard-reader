@@ -2886,14 +2886,15 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
           directoryRows=HazzardPracticeDirectory.matches(candidates,params.get('kind')||'past',params.get('term')||'');
         }
         lawIds=new Set(collections.israeliLawEthics.ids);articleIds=new Set(collections.suppliedArticles?.ids||[]);
+        const n=params.get('n');
+        const explicitBuilder=mockMode&&(n==='builder'||validTestLength(Number(n)));
         if(mockMode){
-          const url=new URL(location.href),n=url.searchParams.get('n');
           if(storageError)throw Error(storageError);
           if(n&&validTestLength(Number(n)))settings.length=Number(n);
-          building=n==='builder'||!paper||!(n==='resume'||url.searchParams.get('run')==='1');
+          building=explicitBuilder||!paper||!(n==='resume'||params.get('run')==='1');
           const available=new Set(items.map(q=>q.id));if(paper&&!paper.ids.every(id=>available.has(currentId(id)))){building=true;storageError='Some saved paper questions are unavailable in this release. Start a new paper.';}
         }
-        if(mockMode&&new URL(location.href).searchParams.get('n')!=='builder'&&history.state?.mcqMockView){building=history.state.mcqMockView.building;articleSelected=history.state.mcqMockView.articleSelected;}
+        if(mockMode&&!explicitBuilder&&history.state?.mcqMockView){building=history.state.mcqMockView.building;articleSelected=history.state.mcqMockView.articleSelected;}
         let view=history.state?.mcqView;
         const rawTarget=!mockMode&&!reviewMode?new URL(location.href).searchParams.get('q'):null;
         const snapMcq=history.state?.hazzardSnapshot?.mcq;
@@ -2916,7 +2917,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
           }
         }
         const explicitMissed=bankMode&&location.hash==='#missed'&&new URL(location.href).searchParams.get('practiceResume')!=='1';
-        const samePlace=!reviewMode&&!specialScope()&&!freshCollection&&!explicitMissed&&!(mockMode&&new URL(location.href).searchParams.get('n')==='builder')&&!new URL(location.href).searchParams.has('statsFilter')&&!target&&resumePlace&&resumePlace.screen===practiceScreen();
+        const samePlace=!reviewMode&&!specialScope()&&!freshCollection&&!explicitMissed&&!explicitBuilder&&!new URL(location.href).searchParams.has('statsFilter')&&!target&&resumePlace&&resumePlace.screen===practiceScreen();
         if(!samePlace&&(redoMode||explicitMissed||freshCollection))crossed.clear();
         if(samePlace){
           if(resumePlace.screen==='missed'){try{view=JSON.parse(localStorage.getItem(VIEW_KEY));}catch{view=null;}}
@@ -2975,7 +2976,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
           if(n>=0){position=n;lastAnswer=sessionViewState.lastAnswer||null;}
           if(retrySession&&Array.isArray(sessionViewState.retryAnswers))for(const [id,a] of sessionViewState.retryAnswers)retryAnswers.set(currentId(id),a);
         }
-        restoreTabView(tabVisit);
+        if(!explicitBuilder||tabVisit?.building)restoreTabView(tabVisit);
         if(directoryPick&&target&&!directoryRows.some(q=>q.id===currentId(target))){
           host.innerHTML='<div class="mcq-page"><p>This question no longer matches the list.</p><a data-directory-back href="'+escape(directoryURL())+'">Return to questions</a></div>';return;
         }
