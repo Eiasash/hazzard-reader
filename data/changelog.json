@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v581",
+      "date": "2026-12-09",
+      "changes": [
+        "Open Medicines index and Required articles directly from Practice, find Offline in Settings, and read clearer answer rows, table cards and Notebook excerpts. Past exams now has a numbered question list."
+      ]
+    },
+    {
       "version": "v580",
       "date": "2026-12-09",
       "changes": [
