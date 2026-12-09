@@ -144,7 +144,8 @@ body #panel [data-pane=whatsNew][hidden] {display:none}
    font-size:max(13px,.9em); line-height:1.4; padding:4px 6px; height:auto;min-height:0;vertical-align:top;
  }
  @media(width < 700px){
-   #imageZoom .zoom-title {flex-basis:100%}
+  #imageZoom .zoom-title {flex-basis:100%}
+  #tableViewer header>strong {flex-basis:100%}
    body :is(#reader,#mcqViewport,#tableViewer,#panel) table {max-inline-size:100%;min-inline-size:0;table-layout:fixed}
    body :is(#reader,#mcqViewport,#tableViewer,#panel) table :is(td,th) {min-inline-size:0;white-space:normal;overflow-wrap:anywhere;font-size:max(13px,.9em)}
    body #reader #copy .table-wrap>table:not(.phone-records) {table-layout:fixed;inline-size:100%;max-inline-size:100%;min-inline-size:0}

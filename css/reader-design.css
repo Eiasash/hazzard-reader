@@ -50,17 +50,17 @@ body :is(#desk,#panel) a.daily-task .action-arrow{color:inherit;width:24px;heigh
 #library #librarySearchSort [aria-pressed=true]{background:var(--action-fill);color:var(--on-accent)}
 #library .library-match-controls{display:flex;align-items:center;flex-wrap:wrap;gap:0 14px;min-inline-size:0}
 #library .library-partial{display:inline-flex;align-items:center;gap:5px;min-height:36px;color:var(--muted);font:500 var(--type-small)/1.25 var(--ui);cursor:pointer}
-#library .library-partial input{margin:0;accent-color:var(--accent)}
+#library .library-partial input{flex:none;width:16px;height:16px;min-inline-size:0;min-block-size:0;margin:0;accent-color:var(--accent)}
 #library[data-searching] #chapterSearchStatus{margin:4px 0 6px}
 #library .search-chapter{margin:0 0 6px}
 #library .search-chapter>summary span{margin-inline-end:8px}
 #library .search-chapter>summary small{font-size:var(--type-small);color:var(--muted)}
 #library .search-hits a{display:flex;align-items:baseline;min-height:44px;box-sizing:border-box;gap:8px;padding:9px 6px;color:var(--ink);text-decoration:none}
 #library .search-source{flex:none;color:var(--muted);font:600 var(--type-small)/1.35 var(--ui)}
-#library .search-snippet{display:flex;align-items:baseline;min-inline-size:0;white-space:nowrap;font:400 var(--type-control)/1.4 var(--ui)}
+#library .search-snippet{display:flex;flex:1;align-items:baseline;min-inline-size:0;white-space:nowrap;font:400 var(--type-control)/1.4 var(--ui)}
 #library .search-snippet span{min-inline-size:0;overflow:hidden;text-overflow:ellipsis;white-space:pre}
 #library .search-snippet .search-lead{max-inline-size:34%}
-#library .search-snippet mark{flex:0 1 auto;min-inline-size:0;overflow:hidden;text-overflow:ellipsis;color:var(--ink);background:var(--hl-yellow)}
+#library .search-snippet mark{flex:none;max-inline-size:60%;overflow:hidden;text-overflow:ellipsis;color:var(--hl-ink);background:var(--hl-yellow)}
 #library #chapterRows,#library #offSyllabusRows{padding:0;margin:0;list-style:none;background:transparent;border:0;box-shadow:none}
 #library :is(#chapterRows,#offSyllabusRows) .library-row{display:block;margin:0;padding:0;border:0;border-block-end:1px solid var(--rule);border-radius:0;background:transparent}
 #library :is(#chapterRows,#offSyllabusRows) .library-row[hidden]{display:none}

@@ -835,7 +835,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <button class="quiet panel-back" data-panel="tools" id="panelBack" hidden aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">Back to settings</button>
 <p id="highlightStorageStatus" class="meta" role="status" hidden></p>
 <section data-pane="tools" data-title="Settings">
-   <small id="settingsVersion">Version v590</small>
+    <small id="settingsVersion">Version v591</small>
   <div class="settings-controls">
      <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-pressed="true">Small</button><button data-size="medium" aria-pressed="false">Medium</button><button data-size="large" aria-pressed="false">Large</button></div>
     <span class="settings-label" id="fontLabel">Font</span><div id="fontChoices" role="group" aria-labelledby="fontLabel"><button type="button" data-font="noto" aria-pressed="true">Noto Sans</button><button type="button" data-font="inter" aria-pressed="false">Inter</button></div>
@@ -2324,7 +2324,7 @@ function captureRouteSnapshot(explicitUrl){
     cid,
     mode:currentMode,
     windowY:window.scrollY,
-    readerY:($('#reader').hidden||!readerHasScrolled)?0:readerScroll.scrollTop,
+    readerY:$('#reader').hidden?0:readerScroll.scrollTop,
     width:readerScroll.clientWidth,
     summaryMode:readingPage?copy.dataset.summaryMode:null,
     topBarHidden,
@@ -2763,12 +2763,18 @@ function restoreNotebookRow(){
   const place=history.state?.notebookRow;if(!place||!panel.open||panel.dataset.currentPane!=='notebook')return;
   const pane=$('[data-pane="notebook"]');
   const attr=({place:'data-bookmark-at',answer:'data-answer-highlight',question:'data-notebook-question'})[place.kind]||'data-notebook-mark';
+  const align=row=>{
+    const top=Math.max(pane.getBoundingClientRect().top,chapterHeader.getBoundingClientRect().bottom);
+    pane.scrollTop+=row.getBoundingClientRect().top-top-place.offset;
+    scrollPositions.set(pane,{y:pane.scrollTop,from:pane.scrollTop});
+    if(notebookRendering||notebookBusyDepth)return;
+    const {notebookRow,...rest}=history.state;history.replaceState(rest,'');
+  };
   if($('#notebookSearch')?.value.trim()&&!$('#notebookSearchResults').hidden){
     const searchRow=$('#notebookSearchResults').querySelector('['+attr+'="'+CSS.escape(place.key)+'"]');
     if(searchRow){
-      const top=Math.max(pane.getBoundingClientRect().top,chapterHeader.getBoundingClientRect().bottom);
-      pane.scrollTop+=searchRow.getBoundingClientRect().top-top-place.offset;scrollPositions.set(pane,{y:pane.scrollTop,from:pane.scrollTop});
-      const {notebookRow,...rest}=history.state;history.replaceState(rest,'');
+      for(let fold=searchRow.closest('details');fold&&pane.contains(fold);fold=fold.parentElement?.closest('details'))fold.open=true;
+      align(searchRow);
       return;
     }
   }
@@ -2776,11 +2782,7 @@ function restoreNotebookRow(){
   if(!group)return;group.open=true;
   const container=place.view?group.querySelector('[data-notebook-view="'+CSS.escape(place.view)+'"]'):group;
   const row=container?.querySelector('['+attr+'="'+CSS.escape(place.key)+'"]');if(!row)return;
-  const top=Math.max(pane.getBoundingClientRect().top,chapterHeader.getBoundingClientRect().bottom);
-  pane.scrollTop+=row.getBoundingClientRect().top-top-place.offset;scrollPositions.set(pane,{y:pane.scrollTop,from:pane.scrollTop});
-  // Highlight or question sections still loading above the row will move it; restore again when they land.
-  if(group.querySelector('[data-notebook-view]>.meta,.nb-questions-slot>.meta'))return;
-  const {notebookRow,...rest}=history.state;history.replaceState(rest,'');
+  align(row);
 }
 function cleanNotebookSnippet(text){
   return cleanSearchSnippet(String(text||'').replace(/[[\]]/g,''));
@@ -2900,6 +2902,7 @@ const notebookBusyChannel=typeof BroadcastChannel==='function'?new BroadcastChan
 function setNotebookBusy(busy){
   notebookBusyDepth=Math.max(0,notebookBusyDepth+(busy?1:-1));
   const active=notebookBusyDepth>0;
+  if(!active&&history.state?.notebookRow)requestAnimationFrame(restoreNotebookRow);
   try{notebookBusyChannel?.postMessage({type:'HAZZARD_USER_NAV_BUSY',busy:active});}catch{}
   try{navigator.serviceWorker?.controller?.postMessage({type:'HAZZARD_USER_NAV_BUSY',busy:active});}catch{}
 }
@@ -3011,8 +3014,17 @@ function notebookAnswerRow(item,chapter,q){
     const current=readJSON(BOOKMARK_KEY,[]).find(same);
     if(!current){notebookStatus('This bookmark is no longer saved.');return;}
     rememberNotebookRow(li,ch,String(current.at),'place');
-    if(isTable)router.go('?'+current.route+'&savedTable='+current.tableId,{state:{fromTableNotebook:true}});
-    else router.go(destination(current));
+     if(isTable&&/^(?:\d+s?|laws?|articles|bank)$/.test(new URLSearchParams(current.route).get('chapter'))){
+       const url=new URL('?'+current.route+'#table-at-'+current.tableId,location.href);
+       router.go(url.href).then(()=>{
+         if(location.href!==url.href)return;
+         const table=tableById(mcq?.active?$('#mcqViewport'):copy,current.tableId);
+         if(!table)return;
+         if(table.matches('img'))openZoom(table);
+         else showTable(table);
+       });
+     }else if(isTable)router.go(destination(current),{state:{fromTableNotebook:true}});
+     else router.go(destination(current));
    });
   del.onclick=()=>{
     const prior=readJSON(BOOKMARK_KEY,[]),present=prior.some(same),again={...bm,at:Date.now()},next=present?prior.filter(x=>!same(x)):[again,...prior];
@@ -3242,15 +3254,16 @@ function restoreNotebookSnapshot(snap){
   const pane=$('[data-pane="notebook"]');
   if(Array.isArray(snap.panelOpenDetails)&&snap.panelOpenDetails.length){
     for(const id of snap.panelOpenDetails){
-      const box=pane.querySelector('details[data-notebook-chapter="'+CSS.escape(id)+'"]');
+      const escaped=CSS.escape(id);
+      const box=pane.querySelector('details[data-notebook-chapter="'+escaped+'"],details#'+escaped);
       if(box)box.open=true;
     }
   }
   if(snap.notebookRow&&!history.state?.notebookRow){
     history.replaceState({...history.state,notebookRow:snap.notebookRow},'');
   }
-  restoreNotebookRow();
-  if(Number.isFinite(snap.surfaceY)&&!history.state?.notebookRow){
+  if(history.state?.notebookRow)restoreNotebookRow();
+  else if(Number.isFinite(snap.surfaceY)){
     pane.scrollTop=snap.surfaceY;
     requestAnimationFrame(()=>{if(pane.isConnected)pane.scrollTop=snap.surfaceY;});
   }
@@ -3712,9 +3725,10 @@ function renderLibraryHits(rows,host,groups){
           const item=notebookElement('li'),link=notebookElement('a');
           link.href=row.href;
           const tag=notebookElement('span','search-source',row.source);
+          if(row.title){link.title=row.title;tag.setAttribute('aria-label',row.source+' · '+row.title);}
           const snippet=notebookElement('span','search-snippet');snippet.dir=snippetDirection(row.text);
           const {at,length}=row.hit,text=row.text;
-          const start=Math.max(0,at-42),end=Math.min(text.length,at+length+110);
+          const start=Math.max(0,at-14),end=Math.min(text.length,at+length+110);
           snippet.append(notebookElement('span','search-lead',(start?'…':'')+text.slice(start,at)),
             notebookElement('mark','',text.slice(at,at+length)),
             notebookElement('span','',text.slice(at+length,end)+(end<text.length?'…':'')));
@@ -3739,7 +3753,7 @@ async function searchChapters(groups){
   const status=$('#chapterSearchStatus'),host=$('#chapterResults');
   const {sort,scopes,partial}=librarySearch,wants=scope=>!scopes.length||scopes.includes(scope);
   const chapterNumber=/^(?:ch(?:apter)?\.?\s*)?(\d{1,3})$/i.exec(query)?.[1];
-  const chapterOnly=chapterNumber&&!scopes.length;
+  const chapterOnly=chapterNumber&&!scopes.length&&orderedChapters.some(entry=>String(entry.number)===String(Number(chapterNumber)));
   host.replaceChildren();
   $('#library').toggleAttribute('data-searching',!!query);
   status.hidden=!query;status.textContent=query?'Searching…':'';
@@ -3811,7 +3825,7 @@ async function searchChapters(groups){
       if(!best)continue;
       const [chapter,label]=notebookQuestionGroup(item,new Set(),new Map());
       const exam=item.kind==='past';
-      add({...best,chapter,label,source:'Question',exam,
+      add({...best,chapter,label,source:'Question',exam,title:exam?HazzardMCQ.sourceLabel(item):'',
         href:HazzardEvidence.questionURL(item.id)+'&findText='+encodeURIComponent(best.hit.term)});
     }
   });
@@ -3836,7 +3850,7 @@ async function searchChapters(groups){
   await Promise.all(sources);
   if(ticket!==searchTicket)return;
   const bookOrder=(a,b)=>Number(!/^\d+$/.test(a))-Number(!/^\d+$/.test(b))||String(a).localeCompare(String(b),'en',{numeric:true});
-  const relevance=row=>row.hit.exact?0:row.heading?1:row.number?2:3;
+  const relevance=row=>row.hit.exact?(row.heading?0:1):row.heading?2:row.number?3:4;
   const examRank=id=>examYieldRank.get(String(id))??9999;
   rows.sort((a,b)=>{
     const rel=relevance(a)-relevance(b);
@@ -3874,10 +3888,11 @@ let landingUntil=0;
 function clearLanding(){CSS.highlights?.delete('page-find-current');if(findBar.hidden)CSS.highlights?.delete('page-find');}
 function landOnMatch(target,block){
   HazzardStudyPage.reveal(target);
-  const element=block||target;landingUntil=performance.now()+500;
+  const element=block||target,href=location.href;landingUntil=performance.now()+500;
   revealReading(element,{block:'nearest',inline:'nearest'});
   setHeaderHidden(false);
   const align=()=>{
+    if(location.href!==href||!(element instanceof Range?element.startContainer:element).isConnected)return;
     const v=readerScroll.getBoundingClientRect();
     const top=Math.max(readingTopEdge(),!examBar.hidden?examBar.getBoundingClientRect().bottom:0)+12;
     const bottom=Math.min(v.bottom,window.visualViewport?.height+(window.visualViewport?.offsetTop||0)||innerHeight);
@@ -3885,8 +3900,9 @@ function landOnMatch(target,block){
     const table=element.closest('.table-wrap');if(table){const box=table.getBoundingClientRect();if(r.left<box.left+8||r.right>box.right-8)table.scrollLeft+=r.left-box.left-12}
     readerScroll.scrollBy(0,r.top-(top+Math.min(32,Math.max(0,bottom-top)*.12)));
   };
-  align();requestAnimationFrame(()=>requestAnimationFrame(align));
+  align();
   if(target instanceof Range&&CSS.highlights)CSS.highlights.set('page-find-current',new Highlight(target));
+  return new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(()=>{align();resolve();})));
 }
 readerScroll.addEventListener('scroll',()=>{if(performance.now()>landingUntil)clearLanding()},{passive:true});
 readerScroll.addEventListener('wheel',clearLanding,{passive:true});readerScroll.addEventListener('touchmove',clearLanding,{passive:true});
@@ -3918,7 +3934,7 @@ async function revealSearch(payload,url){
   await root._abbrReady;
   if(copy!==root||!block.isConnected||location.href!==url.href)return true;
   const map=blockTextMap(block),range=mappedRange(map,at,query.length);
-  landOnMatch(range||block,block);
+  await landOnMatch(range||block,block);
   if(range)setTimeout(()=>{if(CSS.highlights?.get('page-find-current')?.has(range))CSS.highlights.delete('page-find-current');},3500);
   return true;
 }
@@ -4944,10 +4960,17 @@ function closeSavedTableRoute(){
   else router.go('?tab=notebook',{replace:true});
   return true;
 }
+function tableById(root,id){
+  return [...root.querySelectorAll('table,img')].find(node=>tableRecords.get(node)?.tableId===id);
+}
+function tableOpener(table){
+  return table.previousElementSibling?.querySelector('.open-table')||
+    table.parentElement.previousElementSibling?.querySelector('.open-table')||table;
+}
 function reopenSavedTable(root,route){
   const params=new URL(location.href).searchParams,id=params.get('savedTable');
   if(!id||!Object.entries(route).every(([key,value])=>(key==='q'?HazzardMCQ.currentId(params.get(key)):params.get(key))===value)||tableDialog?.open||zoom.open)return;
-  const item=[...root.querySelectorAll('table,img')].find(node=>tableRecords.get(node)?.tableId===id);
+  const item=tableById(root,id);
   if(item){
     if(item.matches('img'))openZoom(item);
     else showTable(item);
@@ -4985,8 +5008,9 @@ function addTableControls(table,root,chapter,route,title,kind,counts){
        nearbyCaption=node;break;
      }
    }
-   const captionSource=table.caption||wrap.closest('.study-numbers')?.querySelector(':scope > summary')||
-     nearbyCaption||(above?.matches('h2,h3,h4,h5,h6,caption')||boldCaption?above:nearest());
+    const captionSource=table.caption||nearbyCaption||(boldCaption?above:null)||
+      wrap.closest('.study-numbers')?.querySelector(':scope > summary')||
+      (above?.matches('h2,h3,h4,h5,h6,caption')?above:nearest());
    const plainCaption=captionSource?.cloneNode(true);
    plainCaption?.querySelectorAll('[data-reader-metadata],.exam-count,.reading-abbr-first').forEach(node=>node.remove());
     const captionText=captionSource?.querySelector('.reading-fold-label')?.textContent||tableText(plainCaption);
@@ -7019,6 +7043,13 @@ async function landAtRoute(url,state,back,snap=null){
   copy.querySelectorAll('[data-exam-destination]').forEach(n=>delete n.dataset.examDestination);
   if(done&&cid!=='drugs'){scrollReadingTo(0);landedScrollTop=0;}
   if(h.startsWith('search-')){done=await revealSearch(h.slice(7),url)}
+  else if(h.startsWith('table-at-')){
+    const table=tableById(copy,h.slice(9));
+    if(table){
+      if(HazzardRevisionFocus.hides(table))HazzardRevisionFocus.sync(!!table.closest('[data-reading-quick-only]'));
+      await landOnMatch(tableOpener(table));done=true;
+    }else flash('This saved table is no longer available here.');
+  }
   else if(h.startsWith('hl-')){
     const id=h.slice(3),savedParts=unitParts(id),rawParts=savedParts,cardId=url.searchParams.get('cardSource');
     if(savedParts.length||(!cardId&&rawParts.length)){setTimeout(()=>{if(location.href===url.href)showNotebookArrival(rawParts);},60);done=true;}
@@ -7086,7 +7117,7 @@ async function landAtRoute(url,state,back,snap=null){
           t.scrollIntoView({block:'center',behavior:'instant'});
           landedScrollTop=readerScroll.scrollTop;
         }
-        else if(!HazzardSections.jump(h)){if(/^book-/.test(h))landOnMatch(t);else{HazzardStudyPage.reveal(t);t.scrollIntoView();}}
+         else if(!HazzardSections.jump(h))landOnMatch(t);
         if(!back&&document.documentElement.hasAttribute('data-keyboard-navigation')){
           const target=t.matches('a.pg')?(t.closest('p,li,figure,h1,h2,h3')||t):t;
           if(!target.matches('a[href],button,input,select,textarea,summary,[tabindex]'))target.tabIndex=-1;
@@ -8301,6 +8332,13 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
       else if((back||state?.hazzardTabReturn)&&activeSnap?.mcq){
         mcq.restoreTabView?.(activeSnap.mcq);
       }
+       if(!back&&url.hash.startsWith('#table-at-')){
+         const table=tableById($('#mcqViewport'),url.hash.slice(10));
+         if(table){
+           for(let fold=table.closest('details');fold;fold=fold.parentElement?.closest('details'))fold.open=true;
+           tableOpener(table).scrollIntoView({block:'center',behavior:'instant'});
+         }else flash('This saved table is no longer available here.');
+       }
        if(closingZoomPlace?.url===url.href){
          restoreViewerPlace(closingZoomPlace);closingZoomPlace=null;
        }else if((back||state?.hazzardTabReturn)&&Number.isFinite(activeSnap?.mcq?.scrollTop)&&!activeSnap.mcq.browsing){
@@ -8350,7 +8388,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
     const current={...history.state};delete current.hazzardTabReturn;history.replaceState(current,'');
   }
   const restoreSurfaceY=Number.isFinite(activeSnap?.surfaceY)?activeSnap.surfaceY:state?.hazzardSurfaceY;
-  if(back&&Number.isFinite(restoreSurfaceY)){
+   if(back&&panelName!=='notebook'&&Number.isFinite(restoreSurfaceY)){
     const surface=tabSurface();if(surface&&surface!==readerScroll){
       surface.scrollTop=restoreSurfaceY;
       scrollPositions.set(surface,{y:surface.scrollTop,from:surface.scrollTop});
