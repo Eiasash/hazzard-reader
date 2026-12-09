@@ -2,182 +2,510 @@
 
 # Diabetes Mellitus
 
-Diabetes mellitus in older adults is defined by marked clinical heterogeneity: more than half of patients older than 75 years remain relatively healthy and benefit from preventive risk reduction, whereas frail, cognitively impaired, or institutionalized patients face disproportionate harm from hypoglycemia and overtreatment. Effective geriatric management follows a clear clinical sequence—accurate diagnosis and screening, understanding aging physiology and lifestyle prevention, comprehensive geriatric evaluation, health-status–stratified targets, cardiorenal-focused pharmacotherapy, and vigilant protection against hypoglycemia, hyperglycemic crises, and end-of-life treatment burden.
+More than half of adults older than 75 with diabetes remain healthy enough for preventive care. Frail, cognitively impaired, or institutionalized patients face disproportionate harm from hypoglycemia and overtreatment. Geriatric care matches **health-status glycemic targets**, cardiorenal therapy, and regimen simplicity to function and prognosis.
 
 ## Definition, diagnosis, and screening
 
-**What it is and how types differ.** Diabetes mellitus encompasses heterogeneous metabolic disorders united by hyperglycemia that also disturb lipid and protein metabolism. Approximately **90%** of older adults with diabetes have **type 2 diabetes (T2D)**, driven by a progressive insulin secretory defect alongside insulin resistance, with often asymptomatic hyperglycemia and without diabetic ketoacidosis (DKA) as part of the usual syndrome. **Type 1 diabetes (T1D)** reflects autoimmune (or idiopathic) pancreatic β-cell destruction causing absolute insulin deficiency; although new-onset T1D is uncommon in late life, longer survival means older adults with long-standing T1D are part of geriatric care. Less common specific types include autosomal-dominant maturity-onset diabetes of youth (MODY), genetic defects in insulin processing or action, exocrine pancreatic disease, endocrinopathies (acromegaly, Cushing syndrome, glucagonoma, pheochromocytoma, and aldosteronoma via hypokalemia-induced inhibition of insulin secretion), and **drugs that raise glucose**: diuretics, α-adrenergic agonists, β-adrenergic blockers, alcohol, calcium channel blockers, caffeine, clozapine, glucocorticoids, growth hormone, nicotine, nicotinic acid, nonsteroidal anti-inflammatory drugs (NSAIDs), estrogen/progesterone, pentamidine, and phenytoin. A history of **gestational diabetes mellitus (GDM)** is an important risk factor in older women: **5% to 10%** of affected women continue to have T2D postpartum, and **20% to 50%** develop diabetes within **5 to 10 years** *(Harrison 22e: lifelong screening at least every 3 years)*.
+### What diabetes is and how types differ
 
-**How it is diagnosed.** Standardized diagnostic cut points apply identically at every age because they predict microvascular complications such as diabetic retinopathy (a **hemoglobin A1C [A1C]** of **6.5% or higher** predicts retinopathy at roughly **10%**, similar to glucose criteria). Any one of three criteria establishes diabetes: **A1C ≥6.5%**, **fasting plasma glucose (FPG) ≥126 mg/dL (7.0 mmol/L)** after at least **8 hours** without caloric intake, or a **2-hour oral glucose tolerance test (OGTT) plasma glucose ≥200 mg/dL (11.1 mmol/L)**; **prediabetes** is defined as **A1C 5.7%–6.4%**, **FPG 100–125 mg/dL (5.6–6.9 mmol/L)** (impaired fasting glucose [IFG]), or **2-hour OGTT 140–199 mg/dL (7.8–11.0 mmol/L)** (impaired glucose tolerance [IGT]), while normal values are A1C below **5.7%**, FPG below **100 mg/dL (5.5 mmol/L)**, and 2-hour OGTT below **140 mg/dL (7.8 mmol/L)**. Hazzard specifies confirming any criterion on a separate day *(American Diabetes Association [ADA] 2026, Section 2, Recs 2.1a–b: a random plasma glucose ≥200 mg/dL [11.1 mmol/L] with classic hyperglycemic symptoms or a hyperglycemic crisis also establishes diabetes; without unequivocal hyperglycemia, confirm via two abnormal results from two different tests—which may be drawn together—or the same test repeated)*.
+Diabetes mellitus includes heterogeneous metabolic disorders defined by hyperglycemia that also disrupt lipid and protein metabolism. About 90% of older adults have **type 2 diabetes (T2D)** from progressive β-cell decline and insulin resistance. Hyperglycemia is often asymptomatic. Diabetic ketoacidosis (DKA) is not part of the usual T2D presentation.
 
-**Test discordance and A1C pitfalls.** Because the three tests capture different glycemic physiology, they often disagree in older adults. **Isolated postchallenge hyperglycemia (IPH)**—a 2-hour OGTT ≥200 mg/dL with FPG below 126 mg/dL—strongly predicts complications, and IFG misses many older adults who would meet IGT criteria on an OGTT. Overall, **A1C identifies the fewest individuals** with diabetes: in a study of adults aged **70 to 79 years** without known diabetes, **36%** met diabetes criteria by both A1C and FPG, **36%** by A1C only, and **28%** by FPG only. Unless clear hyperglycemic symptoms are present, verify with two diagnostic tests, and if results disagree, **repeat the test whose value exceeded the diagnostic threshold** (for instance, repeat an A1C ≥6.5% when FPG is below 126 mg/dL). Accordingly, an asymptomatic older adult with an A1C of 6.2% and a nonfasting glucose of 184 mg/dL meets prediabetes criteria rather than diabetes and needs further testing (FPG or 2-hour OGTT) to clarify diagnosis. Any condition shortening red blood cell survival—acute or chronic blood loss, hemoglobinopathies, hemolytic anemia, thalassemia, spherocytosis, and severe hepatic or renal disease—**falsely lowers A1C**, and A1C can also vary modestly across ethnic populations for the same actual glycemia.
+**Type 1 diabetes (T1D)** reflects autoimmune or idiopathic β-cell destruction causing absolute insulin deficiency. New onset in late life is uncommon, but longer survival brings longstanding T1D into geriatric care. Rare forms include autosomal-dominant maturity-onset diabetes of youth (MODY), genetic insulin defects, and exocrine pancreatic disease.
 
-**Whom and how often to screen.** Both the 2021 ADA Standards and the 2019 Endocrine Society Guideline recommend screening all adults **older than age 65** (age 65 does not end screening) with FPG, A1C, or both, repeating every **2 to 3 years** according to clinical context. Consider **annual** screening in high-risk older adults: overweight or obesity (body mass index [BMI] **≥25 kg/m²**), a first-degree relative with diabetes, high-risk ethnicity, history of cardiovascular disease (CVD), hypertension (**≥140/90 mm Hg** or on antihypertensive therapy), high-density lipoprotein (HDL) cholesterol **below 35 mg/dL (0.90 mmol/L)** and/or triglycerides **above 250 mg/dL (2.82 mmol/L)**, polycystic ovary syndrome (PCOS) or prior GDM, physical inactivity, insulin-resistance conditions (such as glucocorticoid therapy or acanthosis nigricans), prior prediabetes, or human immunodeficiency virus (HIV) on antiretroviral therapy. For older adults with prediabetes values, the Endocrine Society further suggests a **2-hour OGTT** to uncover IPH, especially in high-risk groups.
+Prior **gestational diabetes mellitus (GDM)** leaves 5% to 10% with persistent T2D postpartum. Another 20% to 50% develop diabetes within 5 to 10 years, requiring lifelong screening every 3 years. Several endocrinopathies and medications also raise blood glucose:
 
-Pages: <a href="?chapter=99#p1559">pp1559–1561</a> · Tested: [September 2024 Q92](?chapter=bank&q=mcq-e8ffe5e4732e7d63293662ad) · [December 2021 Q32](?chapter=bank&q=mcq-90bbae3292be580263244c30)
+- **Endocrine causes:** Cushing syndrome, acromegaly, glucagonoma, pheochromocytoma, and aldosteronoma via hypokalemia-induced insulin suppression.
+- **Cardiovascular drugs:** diuretics, β-adrenergic blockers, and calcium channel blockers.
+- **Hormones and neuropsychiatric drugs:** glucocorticoids, growth hormone, sex steroids, α-adrenergic agonists, clozapine, and phenytoin.
+- **Other glucose-raising agents:** nonsteroidal anti-inflammatory drugs (NSAIDs), nicotinic acid, pentamidine, nicotine, caffeine, and alcohol.
+
+### How to diagnose diabetes and resolve discordant tests
+
+Standard diagnostic cutoffs apply unchanged at every age because they predict microvascular injury equally well. A **hemoglobin A1C (A1C) ≥6.5%** predicts diabetic retinopathy at about 10%, matching glucose criteria. An 8-hour fast defines fasting plasma glucose (FPG), and a 75-g glucose load defines the 2-hour test. Intermediate values define prediabetes.
+
+![Table 99-1: Diagnostic cutoffs for diabetes, prediabetes, and normal glycemia across all adult ages (p. 1560)](hazzard8e_ch99_table99-1_p1560.webp)
+
+| Test | Prediabetes | Diabetes |
+| --- | --- | --- |
+| Hemoglobin A1C (A1C) | 5.7%–6.4% | ≥6.5% |
+| Fasting plasma glucose (FPG) | 100–125 mg/dL | ≥126 mg/dL |
+| 2-hour oral glucose tolerance test (OGTT) | 140–199 mg/dL | ≥200 mg/dL |
+
+> Current practice (not the book): A random plasma glucose ≥200 mg/dL with classic hyperglycemic symptoms or crisis also establishes diabetes. Otherwise, confirm using two abnormal results from one or two tests.
+
+The three tests reflect distinct physiology and often disagree in late life. **A1C identifies the fewest older adults** with diabetes. Impaired fasting glucose (IFG) misses many people with impaired glucose tolerance (IGT) on an OGTT. It also misses isolated postchallenge hyperglycemia (IPH).
+
+Conditions that shorten red blood cell survival falsely lower A1C. Check glucose directly when any of these conditions are present:
+
+- Acute or chronic blood loss and hemolysis
+- Hemoglobinopathies
+- Severe hepatic or renal disease
+
+### Who to screen and common exam traps
+
+Confirm asymptomatic diabetes with two abnormal tests. When results disagree, **repeat whichever test exceeded the cutoff**. An A1C of 6.2% plus nonfasting glucose 184 mg/dL indicates prediabetes, warranting an FPG or OGTT.
+
+Age 65 does **not** end diabetes screening. The American Diabetes Association (ADA) and Endocrine Society screen adults older than 65 every 2 to 3 years. They use FPG or A1C, adding a 2-hour OGTT in prediabetes to uncover IPH.
+
+| Risk group | Criteria for annual screening |
+| --- | --- |
+| Metabolic and vascular | BMI ≥25 kg/m², prior prediabetes, CVD, hypertension ≥140/90 mm Hg |
+| Lipids | HDL cholesterol <35 mg/dL or triglycerides >250 mg/dL |
+| History and therapy | Family history, prior GDM, PCOS, inactivity, glucocorticoids, HIV therapy |
+
+<p class="section-sources">Sources: <a href="?chapter=99#p1559">Hazzard pp. 1559–1561</a> (<a href="?chapter=99#book-table-99-1">Table 99-1</a>, <a href="?chapter=99#book-table-99-2">Table 99-2</a>, <a href="?chapter=99#book-table-99-3">Table 99-3</a>) · Harrison 22e · ADA Standards of Care 2026 (§2) · <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/diabetes-type-2/">Israeli Ministry of Health, Type 2 Diabetes (09.10.2024)</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e8ffe5e4732e7d63293662ad,mcq-90bbae3292be580263244c30">Asked 2x · 2024, 2021</a></p>
 
 ## Epidemiology and complication burden
 
-**Global burden and mortality.** Type 2 diabetes became the **10th** leading cause of death globally in 2017 *(Harrison 22e: global prevalence reached 537 million adults [10.5%] in 2021, with roughly 50% undiagnosed in low- and middle-income countries)* and is projected to keep rising as populations age and cardiovascular mortality declines. Overall risk of death among people with diabetes is roughly **twice** that of age-matched adults without diabetes.
+### Mortality and vascular amplification
 
-**Amplified absolute burden of vascular, kidney, eye, and nerve complications.** Because baseline rates of vascular, renal, retinal, and neurologic disease peak in late life, even a modest relative risk increase—roughly **twofold** for myocardial infarction (MI), stroke, and end-stage renal disease (ESRD)—creates a large absolute excess of events, while lower-extremity amputation risk rises approximately **10-fold** compared with older adults without diabetes. **Diabetic kidney disease (DKD)** is usually identified by an estimated glomerular filtration rate (eGFR) **below 60 mL/min/1.73 m²**, albuminuria **greater than 30 mg/g creatinine** *[sic — <a href="?chapter=99#p1567">p1567</a> defines normal as below 30 mg/g and microalbuminuria as 30–300 mg/g; Kidney Disease: Improving Global Outcomes (KDIGO) 2024 defines albuminuria as ≥30 mg/g]*, or both. DKD affects roughly **50%** of adults with diabetes older than age 65; combined albuminuria and impaired GFR is much more prevalent in older adults and strongly predicts future CVD, and **5-year survival** with ESRD is **below 40%**. **Diabetic retinopathy** may be the most common microvascular complication and can begin as early as **7 years before T2D diagnosis**. **Diabetic neuropathy** eventually develops in roughly **50%** of people with diabetes (**10%–100%** clinical and subclinical depending on criteria) and affects **50%–70%** of older patients.
+Diabetes roughly **doubles all-cause mortality** compared with age-matched adults without diabetes. Global prevalence continues rising as populations age and cardiovascular survival improves. Baseline vascular and organ disease peaks in late life, so modest relative rises create large absolute burdens.
 
-Pages: <a href="?chapter=99#p1561">pp1561–1563</a> · Tested: [June 2025 Basic Q107](?chapter=bank&q=mcq-d3d6c26e0d495cd5b61653e7)
+Risks of myocardial infarction (MI), stroke, and end-stage renal disease (ESRD) rise roughly twofold. The risk of **lower-extremity amputation** rises approximately 10-fold.
+
+![Figure 99-2: Incidence of major diabetes complications and hypoglycemia emergency visits rises sharply at age 75 and older (p. 1562)](hazzard8e_ch99_figure99-2.webp)
+
+### Microvascular target-organ damage
+
+**Diabetic kidney disease (DKD)** affects roughly 50% of adults with diabetes older than age 65. Diagnosis uses an estimated glomerular filtration rate (eGFR) below 60 mL/min/1.73 m² or albuminuria ≥30 mg/g creatinine. Combined albuminuria and reduced glomerular filtration rate (GFR) strongly predicts future CVD. Five-year survival once ESRD develops is below 40%.
+
+Diabetic retinopathy may be the **most common microvascular complication**. It can begin up to 7 years before T2D diagnosis. Diabetic neuropathy affects 50% of patients overall and 50% to 70% of older adults. Never assume kidney disease is commonest or that complications wait until diagnosis.
+
+| Complication | Older-adult burden | Key clinical rule |
+| --- | --- | --- |
+| MI, stroke, ESRD | ~2-fold higher risk | Large absolute excess from high baseline risk |
+| Lower-extremity amputation | ~10-fold higher risk | Screen feet and nerves at diagnosis and annually |
+| Diabetic kidney disease | ~50% over age 65 | 5-year ESRD survival is below 40% |
+| Diabetic retinopathy | Most common microvascular lesion | Can begin up to 7 years before T2D diagnosis |
+| Diabetic neuropathy | 50%–70% of older patients | Affects ~50% across all ages |
+
+<p class="section-sources">Sources: <a href="?chapter=99#p1561">Hazzard pp. 1561–1563</a> (<a href="?chapter=99#book-figure-99-2">Figure 99-2</a>, <a href="?chapter=99#book-figure-99-3">Figure 99-3</a>)</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-d3d6c26e0d495cd5b61653e7">Asked 1x · 2025</a></p>
 
 ## Pathophysiology and prevention
 
-**How aging alters glucose regulation.** Whereas T1D reflects immune-mediated β-cell destruction (islet cell and anti-insulin antibodies, human leukocyte antigen [HLA] associations) regardless of age at onset, T2D arises from interacting genetic, lifestyle, and aging factors. In **normal older adults without diabetes or IGT**, FPG rises only slightly with age, whereas the **return of glucose to normal after an oral glucose challenge slows much more dramatically**. Two primary defects underlie age-related glucose intolerance:
-- **Insulin resistance:** Sensitivity to insulin's metabolic effects declines with age via impaired intracellular insulin signaling that reduces glucose-transporter mobilization in muscle and fat (with little evidence for age-related impairment of insulin effects on protein or fat metabolism). The age-related increase in **body adiposity—particularly central adiposity**—accounts in large part for declining insulin sensitivity, alongside **diminished physical activity (PA)** (which exercise training reverses). Once body composition and PA are controlled, a residual effect of aging itself on insulin action has been difficult to demonstrate.
-- **Impaired β-cell secretion:** Although insulin resistance normally prompts compensatory hyperinsulinemia, basal and stimulated insulin levels in older adults resemble those of insulin-sensitive young adults—an inadequate adaptive response. When matched for glucose exposure and insulin sensitivity, older adults exhibit absolute declines in insulin secretion rate with normal aging, and the defect is greatest in older adults with IGT.
+### How normal aging alters glucose regulation
 
-**Vicious cycles, heritability, and tissue injury.** Chronic hyperglycemia directly worsens both insulin resistance and β-cell function (**glucotoxicity**). Hypertension, hyperlipidemia, and central obesity reinforce insulin resistance (metabolic syndrome), and any **acute illness** can precipitate hyperglycemia through stress-hormone–induced insulin resistance paired with **α-adrenergic catecholamine inhibition of insulin secretion**, setting off a downward spiral of disability. Type 2 diabetes has strong polygenic heritability: identical-twin concordance is **≥75%**, with approximately **70 susceptibility loci** affecting β-cell function, insulin action, or obesity risk. Chronic hyperglycemia injures tissues via **advanced glycosylation end (AGE) products** in slow-turnover proteins such as collagen, aldose reductase–driven **sorbitol** accumulation, interactions with comorbidities (hypertension, neurotoxins), and growth factors (vascular endothelial growth factor [VEGF], growth hormone, transforming growth factor β) in retinopathy.
+T1D reflects immune β-cell destruction with islet antibodies and human leukocyte antigen (HLA) links. By contrast, T2D combines polygenic risk, lifestyle, and aging, with identical-twin concordance ≥75%. In normal aging, fasting glucose rises slightly while **postchallenge glucose returns much more slowly**.
 
-**Preventing progression from prediabetes.** Dysglycemia can be detected **8 to 10 years** before clinical T2D diagnosis. In the multicenter **Diabetes Prevention Program (DPP)**, intensive lifestyle intervention (caloric restriction plus exercise) achieved only **5% to 7%** weight loss yet reduced progression to T2D by **more than 70%** over **3 years** in participants **older than age 60** compared with controls—a larger relative benefit than in younger adults—whereas **metformin** slowed progression in younger adults but had **somewhat less effect** after age 60. At **15-year** follow-up, older lifestyle participants retained lower diabetes incidence, nearly half maintained **more than 5%** weight loss, and diabetes onset was delayed by about **4 years** overall versus placebo *(DPP Outcomes Study [DPPOS] 21-year follow-up, Knowler et al., 2025: lifestyle retained long-term protection with hazard ratio [HR] **0.76** [95% confidence interval (CI) 0.68–0.85] and median diabetes-free delay **3.5 years** overall, whereas metformin showed no long-term benefit in those aged **≥60** at baseline, p-heterogeneity = **0.04**)*. Both the ADA and Endocrine Society guidelines recommend a **DPP-like lifestyle program** for adults aged **≥65 with prediabetes**.
+![Figure 99-4: Model for age-related hyperglycemia linking insulin resistance, impaired beta-cell adaptation, and glucotoxicity (p. 1564)](hazzard8e_ch99_figure99-4.webp)
 
-Pages: <a href="?chapter=99#p1563">pp1563–1566</a> · Tested: [June 2026 Q49](?chapter=bank&q=mcq-2c6e1f31c4d665fa00c72e98) · [September 2024 Q45](?chapter=bank&q=mcq-f705217fdbb945bd5ee28a3c) · [June 2025 Q44](?chapter=bank&q=mcq-4521ba287fc28c4115f1d742) · [May 2024 Q1](?chapter=bank&q=mcq-f603c1f000f2b50035e3edce)
+Two defects drive age-related glucose intolerance. First, **insulin resistance** rises because impaired signaling limits glucose-transporter mobilization in muscle and fat. Central body adiposity and lower physical activity explain most of this decline. Little residual aging effect remains after adjusting for body fat and activity.
+
+Second, **β-cells fail to compensate** for insulin resistance. Circulating insulin stays similar to young adults rather than rising. Secretion drops when matched for insulin sensitivity.
+
+### Glucotoxicity, acute illness, and tissue injury
+
+Chronic hyperglycemia worsens both insulin action and β-cell secretion through **glucotoxicity**. Acute illness adds stress-hormone resistance and α-adrenergic suppression of insulin release, often triggering functional decline. Hyperglycemia injures tissues through four main mechanisms:
+
+- Advanced glycosylation end (AGE) products in collagen
+- Sorbitol accumulation inside tissues
+- Synergy with hypertension
+- Growth factors including vascular endothelial growth factor (VEGF) and transforming growth factor beta
+
+### Preventing progression from prediabetes
+
+Abnormal glucose regulation appears 8 to 10 years before T2D diagnosis. In the Diabetes Prevention Program (DPP), caloric restriction and exercise achieved 5% to 7% weight loss. Lifestyle cut progression by **more than 70%** over 3 years in adults older than 60. Protection lasted 15 years, delaying diabetes onset by about 4 years.
+
+Metformin had somewhat less effect after age 60. Guidelines recommend a **DPP-like lifestyle program** for adults aged ≥65 with prediabetes.
+
+![Figure 99-6: Diabetes Prevention Program incidence rates by age showing superior lifestyle protection over age 60 (p. 1566)](hazzard8e_ch99_figure99-6.webp)
+
+| DPP arm (age >60) | 3-year progression cut | Long-term takeaway |
+| --- | --- | --- |
+| Lifestyle (diet and exercise) | >70% reduction (5%–7% weight loss) | ~4-year delay at 15 years, preferred ≥65 |
+| Metformin | Less effective after age 60 | No long-term benefit at 21 years |
+
+> Current practice (not the book): At 21-year follow-up, DPP lifestyle kept protection (hazard ratio 0.76, delay 3.5 years). Metformin showed no long-term benefit at age ≥60.
+
+### Key exam traps
+
+Never misread body-fat adjustment as unchanged insulin sensitivity in aging. Normal aging does **not** lower fasting glucose, lower insulin levels, or improve sensitivity. Its hallmark is slower postchallenge glucose clearance.
+
+<p class="section-sources">Sources: <a href="?chapter=99#p1563">Hazzard pp. 1563–1566</a> (<a href="?chapter=99#book-figure-99-4">Figure 99-4</a>, <a href="?chapter=99#book-figure-99-5">Figure 99-5</a>, <a href="?chapter=99#book-figure-99-6">Figure 99-6</a>) · <a href="https://pubmed.ncbi.nlm.nih.gov/40311647/">DPPOS 21-year follow-up (Knowler et al., 2025)</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2c6e1f31c4d665fa00c72e98,mcq-4521ba287fc28c4115f1d742,mcq-f705217fdbb945bd5ee28a3c,mcq-f603c1f000f2b50035e3edce">Asked 4x · 2026, 2025, 2024</a></p>
 
 ## Presentation and comprehensive evaluation
 
-**How diabetes presents in late life.** An elevated glucose on **routine laboratory testing** is the most common presentation of T2D in older adults. Classical symptoms (polydipsia, polyuria, polyphagia, weight loss) are relatively uncommon, and emergency department (ED) visits for severe hyperglycemia have declined. Instead, older patients frequently present with **atypical geriatric syndromes** (falls, urinary incontinence, fatigue, confusion) or with **existing complications** such as visual loss from retinopathy, proteinuria, or **symptomatic peripheral neuropathy**. New-onset T1D in older adults often follows an indolent course with prolonged dysglycemia before DKA develops.
+### How diabetes presents in older adults
 
-**Medical and complication evaluation at diagnosis and annually.** Because T2D onset is rarely known, search for complications immediately at diagnosis and annually thereafter within a comprehensive geriatric assessment *(ADA 2026, Recs 13.1–13.2, 13.4: organize care around the **4Ms** age-friendly framework—**Mentation, Medications, Mobility, What Matters Most**—and screen at least annually for geriatric syndromes [cognitive impairment, depression, urinary incontinence, falls, persistent pain, frailty], hypoglycemia, and polypharmacy)*:
-- **Retina:** Detailed dilated retinal examination by an **ophthalmologist** at diagnosis and annually, as early diabetic retinopathy is easily missed.
-- **Kidneys:** Annual **urine albumin** and **serum creatinine** (eGFR). **Albuminuria** is often the first clinical sign of DKD, predicts renal progression and CVD risk, and monitors response to therapy; confirm persistent elevation on **2 of 3 samples over 3 to 6 months**. Because risk rises continuously from normal levels below **30 mg/g creatinine**, practice is moving away from categorical microalbuminuria (30–300 mg/g) and macroalbuminuria (>300 mg/g) labels. By contrast, an **elevated serum creatinine** is a poor prognostic sign indicating substantial, irreversible kidney damage.
-- **Nerves and feet:** Screen at T2D diagnosis and at least annually thereafter using a careful history, **temperature or pinprick** sensation (small fibers), a **128-Hz tuning fork** (large fibers), annual **10-g monofilament** testing (protective sensation and ulcer/amputation risk), and a structural foot exam.
-- **Cardiovascular, autonomic, medication, and general evaluation:** Measure **both supine and upright blood pressure (BP)** (orthostatic hypotension signals autonomic neuropathy and often coexists with supine hypertension). Assess genitourinary bladder dysfunction (autonomic neuropathy raises urinary tract infection [UTI] and renal risk) and sexual dysfunction. Evaluate CVD, coronary heart disease (CHD), and peripheral vascular disease (PVD)—including electrocardiogram (ECG), lipid panel, and a low threshold for stress testing given frequent silent ischemia—alongside bone mineral density, abdominal aortic aneurysm (AAA) ultrasound, cancer screening, vision, hearing, tobacco/alcohol use, diabetes knowledge, medication review (hyperglycemic drugs and interactions), diet history, and oral health.
+An elevated glucose on **routine blood testing** is the commonest presentation of T2D in late life. Classic polydipsia, polyuria, polyphagia, and weight loss occur less often. New-onset T1D often progresses indolently before ketoacidosis appears.
 
-**Cognition, function, mood, and geriatric screening tools.** Diabetes and aging independently elevate cognitive risk: both **Alzheimer disease and vascular dementia** are roughly **twice as likely** in older adults with diabetes, and mild cognitive impairment (MCI) is common. Neuropsychological testing frequently reveals unrecognized deficits in psychomotor efficiency, global cognition, memory, and especially **frontal-lobe executive function** (attention, planning, organization, insight, reasoning, problem solving)—skills directly required to manage medications, meals, and lows. Cognitive impairment is associated with poorer glycemic control and **severe hypoglycemia**, and hypoglycemia in turn increases dementia risk *(ADA 2026 also highlights **diabetes-related dementia**—slower progression, absence of typical neuroimaging findings, advanced age, elevated A1C, long duration, frequent insulin use, frailty, sarcopenia, and dynapenia—and notes a meta-analysis linking glucagon-like peptide-1 [GLP-1] receptor agonists, alongside BP and statin control, with reduced dementia risk)*. Hazzard cites periodic cognitive screening **at diagnosis, then annually if initially borderline or every 2 to 3 years if normal**, followed by diagnostic workup after a positive screen (attributed to both guidelines in Hazzard, though this is the 2019 Endocrine Society Rec 3.2 interval; *ADA 2020, 2022, and 2026 Rec 13.3 screen adults ≥65 at the **initial visit, annually, and as appropriate**, including whenever dosing errors, skipped meals, or impaired hypoglycemia recognition arise*).
+Older adults frequently present with atypical geriatric syndromes or established target-organ complications. Screen carefully when patients show these patterns:
 
-Evaluate functional status across the five **basic activities of daily living (ADLs)** (bathing, dressing, eating, toileting, transferring), the five **instrumental activities of daily living (IADLs)** (preparing meals, shopping, managing money, using the telephone, managing medications), and **diabetes-specific tasks** (operating a glucose meter, injecting insulin, treating lows). **Depression** shares a bidirectional link with diabetes: depression is associated with up to a **60%** higher risk of incident T2D in one meta-analysis, people with diabetes have **twice** the rate of depression, and coexisting diabetes and depression increase mortality. *(ADA 2026 brief geriatric screening cutoffs: **Mini-Cog <3** for dementia, **4AT ≥4** for delirium, **Geriatric Depression Scale 5 [GDS-5] ≥2** for depression, **STEADI ≥1** "yes" for falls, **Clinical Frailty Scale [CFS] ≥5** for frailty, **Mini Nutritional Assessment Short Form [MNA-SF]** **8–11** at risk / **0–7** malnourished, **SARC-F ≥4** for sarcopenia, **Whisper test** unable to repeat **≥3 of 6**, **Snellen 20/40 or worse**, **Insomnia Severity Index 7 [ISI-7] ≥8**, **3 Incontinence Questions [3IQ]**, **Button and coin test** **0** significant / **1** mild-to-moderate dexterity loss, and **Trail Making Test B ≥180 seconds** for executive dysfunction.)*
+- **Atypical geriatric syndromes:** falls, urinary incontinence, fatigue, or confusion.
+- **Existing complications:** visual loss, proteinuria, or symptomatic neuropathy.
 
-Pages: <a href="?chapter=99#p1566">pp1566–1568</a> · Tested: [September 2024 Q71](?chapter=bank&q=mcq-c2279ef45642c96c7994044f) · [September 2024 Q29](?chapter=bank&q=mcq-fb7008659f533ecc9b813801) · [June 2026 Q25](?chapter=bank&q=mcq-05fcd2cc3d52e4ec75c5cf4b) · [December 2021 Q93](?chapter=bank&q=mcq-5e41e7a32048963dcee0a671)
+### Initial and annual complication screening
+
+T2D onset is rarely known, so screen for complications at diagnosis rather than waiting five years. **Albuminuria** is often the earliest kidney sign and predicts cardiovascular and renal prognosis. It also tracks treatment response when confirmed on 2 of 3 samples over 3 to 6 months. Elevated serum creatinine signals established, irreversible kidney damage.
+
+| System | Screening exam | Key clinical rule |
+| --- | --- | --- |
+| Retina | Dilated ophthalmologist exam | Perform at diagnosis and annually |
+| Kidneys | Urine albumin and serum creatinine | Confirm albuminuria in 2 of 3 samples |
+| Nerves and feet | Pinprick, 128-Hz tuning fork, 10-g monofilament | Test at diagnosis and annually |
+| Autonomic and vascular | Supine and upright BP, ECG, lipids | Screen bladder, sexual symptoms, silent ischemia |
+
+Keep a low threshold for stress testing because silent ischemia is frequent. Assess sexual function and autonomic bladder dysfunction, which raises urinary tract infection (UTI) risk. Complete evaluation also reviews vascular, preventive, and daily self-care domains:
+
+- **Vascular and cardiac:** supine and standing blood pressure (BP), electrocardiogram (ECG), lipids, and abdominal aortic aneurysm (AAA) ultrasound.
+- **Preventive health:** bone density and age-appropriate cancer screening.
+- **Self-care and support:** medications, vision, hearing, oral health, diet, and diabetes knowledge.
+
+> Current practice (not the book): Organize care around the 4Ms framework: Mentation, Medications, Mobility, and What Matters Most. Screen annually for geriatric syndromes, hypoglycemia, and polypharmacy.
+
+### Cognition, function, and mood
+
+Diabetes roughly doubles the risk of Alzheimer disease and vascular dementia, and mild cognitive impairment (MCI) is common. Testing often uncovers **frontal-lobe executive dysfunction**, impairing attention, planning, organization, reasoning, and problem solving. These deficits disrupt dosing and hypoglycemia treatment, raising severe lows and dementia risk. Hazzard cites cognitive screening at diagnosis, annually if borderline, and every 2 to 3 years if normal.
+
+> Current practice (not the book): Screen adults aged ≥65 for cognitive impairment at the initial visit and annually. Also screen whenever dosing errors, skipped meals, or missed hypoglycemia occur.
+
+Assess five **activities of daily living (ADLs)**, five instrumental ADLs (IADLs), and diabetes self-care tasks. Depression is twice as common in diabetes and worsens mortality. It raised T2D incidence up to 60% in one meta-analysis. Never skip cognitive screening merely because a patient seems independent.
+
+| Functional domain | Specific items to assess |
+| --- | --- |
+| Basic ADLs (5) | Bathing, dressing, eating, toileting, transferring |
+| Instrumental ADLs (5) | Meals, shopping, money, phone, medications |
+| Diabetes tasks | Glucose testing and insulin injections |
+
+<p class="section-sources">Sources: <a href="?chapter=99#p1566">Hazzard pp. 1566–1568</a> (<a href="?chapter=99#book-table-99-4">Table 99-4</a>) · <a href="https://doi.org/10.2337/dc26-s013">ADA Standards of Care 2026 (§13)</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-05fcd2cc3d52e4ec75c5cf4b,mcq-c2279ef45642c96c7994044f,mcq-fb7008659f533ecc9b813801,mcq-5e41e7a32048963dcee0a671">Asked 4x · 2026, 2024, 2021</a></p>
 
 ## Management approach and individualized glycemic goals
 
-**Team collaboration and education.** Geriatric diabetes care is multidisciplinary (physicians, nurses, dietitians, pharmacists, social workers, mental health professionals, patients, and caregivers). An endocrinologist collaborates with primary care to set individualized goals at diagnosis and, when feasible, assumes primary diabetes care in adults aged ≥65 who have **T1D**, need **complex hyperglycemia regimens**, experience **recurrent severe hypoglycemia**, have **multiple diabetes complications**, or require **inpatient hyperglycemia management**. **Diabetes self-management education and support (DSMES)** improves diabetes knowledge, self-care, quality of life, and A1C while lowering costs, and telemedicine can widen access. When cognitive, functional, or socioeconomic barriers limit adherence, enlist caregivers, simplify regimens, or loosen glycemic and BP targets to minimize hypoglycemia and hypotension.
+### Multidisciplinary care and patient education
 
-**Classify overall health before picking a target.** Chronological age alone poorly predicts complexity: **over 50%** of older adults older than 75 years with diabetes remain relatively healthy by comorbidity and functional criteria, and an otherwise healthy 75-year-old woman may have a remaining life expectancy of **15 years or more** *(ADA 2026 notes that a high score on the validated **Life Expectancy Estimator for Older Adults with Diabetes [LEAD]** strongly predicts a life expectancy of **less than 5 years**)*. Hazzard uses the **2019 Endocrine Society three-tier framework** (mirrored by ADA 2021), which adds a **0.5% lower A1C floor** whenever the patient takes a drug that can cause hypoglycemia (**insulin, a sulfonylurea, or a glinide**):
-- **Group 1 — Good health** (no comorbidities or **1–2** non-diabetes chronic illnesses [e.g., osteoarthritis, hypertension, chronic kidney disease (CKD) stages 1–3, stroke], **no ADL impairments**, and **≤1 IADL impairment**): *(ADA 2026 Healthy: **A1C <7.0%–7.5%** [<53–58 mmol/mol], continuous glucose monitoring [CGM] **time in range [TIR] 70–180 mg/dL ≥70%** and **time below range [TBR] ≤70 mg/dL ≤4%** [2019 Battelino consensus prints >70% and <4% at <70 mg/dL], fasting **80–130**, bedtime **80–180 mg/dL**, **BP <130/80 mm Hg**, statin unless contraindicated. Exam comparison: ADA 2022 had BP <140/90 and no CGM column; ADA 2020 had A1C <7.5%, fasting 90–130, bedtime 90–150, BP <140/90.)*
-- **Group 2 — Intermediate health** (**≥3** non-diabetes chronic illnesses and/or **MCI or early dementia**, or **≥2 IADL impairments**): *(ADA 2026 Complex/intermediate [≥3 chronic illnesses, ≥2 ADL impairments (2022 printed ≥2 IADL), or mild-to-moderate cognitive impairment]: **A1C <8.0%** [<64 mmol/mol], CGM **TIR ≥50%** and **TBR <70 mg/dL <1%** [2019 consensus >50%, <1%], fasting **90–150**, bedtime **100–180 mg/dL**, **BP <130/80 mm Hg**, statin unless contraindicated. Exam comparison: ADA 2022 had BP <140/90.)*
-- **Group 3 — Poor health** (any **one** of an **end-stage medical condition** [metastatic cancer, oxygen-dependent lung disease, ESRD on dialysis, advanced heart failure], **moderate-to-severe dementia**, **≥2 ADL impairments**, or **residence in a long-term nursing facility**): *(ADA 2026 Very complex/poor health [postacute/long-term care (PALTC), end-stage illness, moderate-to-severe cognitive impairment, or ≥2 ADL impairments]: **avoid reliance on A1C**, focus on preventing hypoglycemia and symptomatic hyperglycemia with fasting **100–180**, bedtime **110–200 mg/dL**, **BP <140/90 mm Hg**, and weigh likelihood of statin benefit. Exam comparison: ADA 2022 had BP <150/90; ADA 2020 had A1C <8.5% and BP <150/90.)*
+Geriatric diabetes care coordinates primary care, nurses, dietitians, pharmacists, social workers, mental health clinicians, and caregivers. **Diabetes self-management education and support (DSMES)** improves self-care, quality of life, and A1C, while telemedicine widens access. Endocrinology should lead care when adults aged ≥65 have these complex needs:
 
-| Health tier | No hypo-risk drug | Insulin, SU, or glinide |
-|---|---|---|
-| **Good** | A1C <7.5%; FPG 90–130; Bed 90–150 | A1C 7.0%–<7.5%; FPG 90–150; Bed 100–180 |
-| **Intermediate** | A1C <8.0%; FPG 90–150; Bed 100–180 | A1C 7.5%–<8.0%; FPG 100–150; Bed 150–180 |
-| **Poor** | A1C <8.5%; FPG 100–180; Bed 110–200 | A1C 8.0%–<8.5%; FPG 100–180; Bed 150–250 |
+- Type 1 diabetes or complex regimens
+- Recurrent severe hypoglycemia
+- Multiple complications or inpatient hyperglycemia
 
-All glucose ranges are in mg/dL (FPG = fasting plasma glucose; Bed = bedtime glucose; SU = sulfonylurea). The lower A1C floor reflects heightened hypoglycemia and mortality risk at low A1C (strongest with insulin) without lessening vigilance for lows. An A1C of **8.5%** equates to an average glucose of about **200 mg/dL**; looser targets risk glycosuria, dehydration, hyperglycemic crisis, and poor wound healing. Shared decision-making can move an individualized target lower or higher. Clinically, an independent 71-year-old on basal insulin with A1C 7.4% and no lows is already inside Good Health (**7.0%–<7.5%**) and needs cognitive screening rather than added prandial insulin; an 85-year-old nursing-home resident with moderate dementia and ADL dependence on empagliflozin (minimal hypoglycemia risk) with A1C 8.1% is already inside Poor Health (**<8.5%** without hypoglycemia-risk drugs), so continuing tolerated cardiorenal-protective therapy fits her priorities.
+### Stratifying glycemic targets by overall health
 
-Pages: <a href="?chapter=99#p1568">pp1568–1571</a> · Tested: [June 2026 Q25](?chapter=bank&q=mcq-05fcd2cc3d52e4ec75c5cf4b) · [June 2026 Q37](?chapter=bank&q=mcq-25bc482e2e15dfa244621080) · [June 2025 Q73](?chapter=bank&q=mcq-dfd19ed053a8fd2e83f6dd49) · [June 2022 Q28](?chapter=bank&q=mcq-56a18f5157de81e337b3769d) · [December 2021 Q93](?chapter=bank&q=mcq-5e41e7a32048963dcee0a671) · [2020 Q62](?chapter=bank&q=mcq-1b9947447ef263b529e44bd0)
+Chronological age poorly predicts benefit because over half of adults older than 75 remain relatively healthy. A healthy 75-year-old woman often has 15 or more years of remaining life expectancy. Hazzard uses a three-tier framework adding a **0.5% lower A1C floor** on insulin, sulfonylureas, or glinides.
+
+![Figure 99-7: More than half of adults older than 75 with diabetes remain relatively healthy (p. 1570)](hazzard8e_ch99_figure99-7.webp)
+
+Comorbidities, cognition, and daily function determine the tier. **Poor health** requires only one high-burden criterion.
+
+| Health tier | Defining criteria |
+| --- | --- |
+| Good health | 0–2 non-diabetes illnesses (osteoarthritis, HTN, CKD 1–3, stroke), 0 ADL loss, ≤1 IADL impairment |
+| Intermediate health | ≥3 chronic illnesses, MCI or early dementia, or ≥2 IADL impairments |
+| Poor health | Any one: end-stage illness, moderate-to-severe dementia, ≥2 ADL impairments, or nursing care |
+
+![Table 99-6: Conceptual framework for glycemic targets by health status and hypoglycemia-risk drug use (p. 1571)](hazzard8e_ch99_table99-6_p1571.webp)
+
+| Health tier (Hazzard) | No hypoglycemia-risk drug | Insulin, sulfonylurea, or glinide |
+| --- | --- | --- |
+| Good | A1C <7.5%, fasting 90–130, bedtime 90–150 | A1C 7.0%–<7.5%, fasting 90–150, bedtime 100–180 |
+| Intermediate | A1C <8.0%, fasting 90–150, bedtime 100–180 | A1C 7.5%–<8.0%, fasting 100–150, bedtime 150–180 |
+| Poor | A1C <8.5%, fasting 100–180, bedtime 110–200 | A1C 8.0%–<8.5%, fasting 100–180, bedtime 150–250 |
+
+All glucose values in the table above are in mg/dL. An **A1C of 8.5%** averages roughly 200 mg/dL, and looser targets risk dehydration, glycosuria, and poor healing. An independent 71-year-old on basal insulin at A1C 7.4% fits Good Health without added mealtime insulin. A nursing-home resident on empagliflozin at A1C 8.1% meets Poor Health without hypoglycemia-risk drugs.
+
+### ADA 2026 and exam-edition targets
+
+> Current practice (not the book): Lower blood pressure below 130/80 mm Hg for healthy and intermediate groups. Add CGM time-in-range goals (≥70% healthy, ≥50% intermediate) and drop A1C reliance in poor health.
+
+| Health status | A1C | Fasting | Bedtime | BP | CGM time in range |
+| --- | --- | --- | --- | --- | --- |
+| Group 1 (Healthy) | <7.0%–7.5% | 80–130 mg/dL | 80–180 mg/dL | <130/80 mm Hg | ≥70% (≤4% ≤70 mg/dL) |
+| Group 2 (Intermediate) | <8.0% | 90–150 mg/dL | 100–180 mg/dL | <130/80 mm Hg | ≥50% (<1% <70 mg/dL) |
+| Group 3 (Poor) | Avoid A1C reliance | 100–180 mg/dL | 110–200 mg/dL | <140/90 mm Hg | Prevent lows and symptoms |
+
+Exam editions: ADA 2020–2022 had A1C <7.5% and BP <140/90.
+
+> Current practice (not the book): The LEAD index predicts under 5-year survival (Life Expectancy Estimator for Older Adults with Diabetes). Postacute rehabilitation targets glucose 100–200 mg/dL rather than A1C.
+
+<p class="section-sources">Sources: <a href="?chapter=99#p1568">Hazzard pp. 1568–1571</a> (<a href="?chapter=99#book-table-99-5">Table 99-5</a>, <a href="?chapter=99#book-table-99-6">Table 99-6</a>, <a href="?chapter=99#book-figure-99-7">Figure 99-7</a>) · <a href="https://doi.org/10.2337/dc26-s013">ADA Standards of Care 2026 (§13)</a> · <a href="https://doi.org/10.2337/dci19-0028">International Consensus on Time in Range (2019)</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-25bc482e2e15dfa244621080,mcq-05fcd2cc3d52e4ec75c5cf4b,mcq-dfd19ed053a8fd2e83f6dd49,mcq-56a18f5157de81e337b3769d,mcq-5e41e7a32048963dcee0a671,mcq-1b9947447ef263b529e44bd0">Asked 6x · 2026, 2025, 2022, 2021, 2020</a></p>
 
 ## Cardiovascular risk reduction and microvascular complications
 
-**Cardiovascular risk factors and outcome trials.** Older adults with diabetes combine traditional CVD risks (hyperglycemia, dyslipidemia, hypertension, smoking, obesity, insulin resistance, autonomic dysfunction, inflammation) with age-related cardiovascular remodeling (slowed diastolic filling, left ventricular wall thickening, left atrial enlargement, reduced cardiovascular reserve, arrhythmia risk, arterial stiffening, and endothelial dysfunction). Early intensive glycemic trials yielded limited CVD benefit, and the **ACCORD** trial stopped early for **higher mortality** in the intensive arm. By contrast, regulatory **cardiovascular outcome trials (CVOTs)** enrolling high-risk adults (average age **>60 years**) established CVD safety for dipeptidyl peptidase-4 (DPP-4) inhibitors, GLP-1 receptor agonists, and **sodium-glucose cotransporter-2 (SGLT-2)** inhibitors, and demonstrated reductions in CVD death and events—including in older subcohorts—for three SGLT-2 inhibitors (**empagliflozin, canagliflozin, dapagliflozin**) and three GLP-1 receptor agonists (**liraglutide, semaglutide, dulaglutide**).
+### Cardiovascular outcome trials and macrovascular prevention
 
-**Dyslipidemia, hypertension, and aspirin.**
-- **Statins and triglycerides:** Because statin CVD prevention becomes apparent within **1 to 2 years** (especially after prior CVD; *ADA 2026 Rec 13.10: trial time frames 2–6 years, estimated statin time to benefit **2.5 years***), statins and an annual lipid profile may be indicated for **nearly all older adults with diabetes** except those with end-stage disease and very limited life expectancy; benefit at age **≥75 without atherosclerotic CVD (ASCVD)** is still being studied. If a statin alone misses the low-density lipoprotein cholesterol (LDL-C) goal, add **ezetimibe** or a **proprotein convertase subtilisin/kexin type 9 (PCSK9) inhibitor**. For fasting triglycerides **>500 mg/dL**, Hazzard recommends **fish oil and/or fenofibrate** to prevent pancreatitis *(ADA 2026, Section 10, Rec 10.29: at ≥500 mg/dL [≥5.7 mmol/L], evaluate secondary causes and consider a fibrate and/or fish oil with reduced fat intake)*.
-- **Hypertension:** Lowering very high systolic blood pressure (SBP) (e.g., 170 toward 150 mm Hg) lowers CVD risk. In **ACCORD-BP**, targeting SBP **<120 vs <140 mm Hg** did not reduce major CVD events (though it reduced stroke), and low diastolic blood pressure (DBP) (e.g., **<70 mm Hg**) may increase mortality. Both guidelines in Hazzard recommend **BP <140/90 mm Hg** for most older adults (higher SBP may suit poor health; **130/80 mm Hg** may be considered in high-risk patients such as prior stroke or progressing CKD while monitoring for orthostatic hypotension), with an **angiotensin-converting enzyme (ACE) inhibitor** or **angiotensin receptor blocker (ARB)** first-line when nephropathy is present. *(ADA 2026 Rec 13.9 lowers the on-treatment goal to **<130/80 mm Hg** for most older adults when safely achievable [Grade A], with a relaxed target such as **<140/90 mm Hg** in poor health or limited life expectancy [Grade E]; Rec 10.4 encourages **SBP <120 mm Hg** at high CV or kidney risk weighed against hypotension and syncope, supported by **BPROAD** [N Engl J Med 2025; 12,821 adults ≥50 years with T2D in China, mean age 63.8 years, median 4.2 years: SBP <120 vs <140 lowered major CV events, 1.65 vs 2.09/100 person-years, HR **0.79**, 95% CI 0.69–0.90, with more symptomatic hypotension and hyperkalemia].)*
-- **Aspirin:** Low-dose aspirin (**75–162 mg/day**) is recommended for **secondary CVD prevention** after assessing bleeding risk; **primary prevention** remains controversial because bleeding may outweigh benefit.
+Older adults combine metabolic risks with ventricular thickening, diastolic stiffness, and arterial stiffening. The **Action to Control Cardiovascular Risk in Diabetes (ACCORD)** trial stopped early due to higher mortality. Cardiovascular outcome trials (mean age >60) confirmed safety for DPP-4 inhibitors, GLP-1 agonists, and SGLT-2 inhibitors. Empagliflozin, canagliflozin, dapagliflozin, liraglutide, semaglutide, and dulaglutide all reduced cardiovascular events and death.
 
-**Microvascular complications and targeted treatments.**
-- **Diabetic kidney disease:** Screen annually with eGFR and urine albumin-to-creatinine ratio (UACR). Glucose lowering reduces albuminuria and microvascular complications regardless of age; ACE inhibitors or ARBs slow progression alongside BP control, and CVOTs of empagliflozin, canagliflozin (plus a dedicated renal trial), liraglutide, and semaglutide show lower nephropathy rates.
-- **Diabetic retinopathy:** Obtain an **annual comprehensive eye examination by an ophthalmologist**. **Nonproliferative retinopathy** shows microaneurysms, dilated/tortuous vessels, intraretinal hemorrhages, hard exudates, and cotton-wool spots. **Proliferative retinopathy** features retinal or optic-disc neovascularization risking vitreous hemorrhage and traction retinal detachment; laser photocoagulation and intravitreal **ranibizumab** appear equally effective for preventing visual loss in proliferative disease. **Macular edema** occurs at any stage—especially in older adults—and may cause rapid visual loss; intravitreal **anti-VEGF agents** (**bevacizumab, ranibizumab, aflibercept**) have largely replaced laser photocoagulation for center-involved diabetic macular edema.
-- **Diabetic neuropathy:** Affects **50%–70%** of older patients with diabetes, impairing balance and muscle strength and driving falls, foot ulcers, infections, and amputations; refer foot neuropathy to **podiatry** and screen regularly for falls (with physical therapy referral when positive). Clinical syndromes include **distal symmetric polyneuropathy**, **polyradiculopathies** (thoracic/lumbar roots), **mononeuropathy multiplex**, **focal mononeuropathies**—especially the **oculomotor nerve (cranial nerve III)** *(Harrison 22e p. 3226: diplopia, ptosis, and ophthalmoplegia with normal pupillary constriction to light)* and the **median nerve**—and **autonomic neuropathy** (gastroparesis, constipation, diarrhea, anhidrosis, bladder dysfunction and urinary incontinence, erectile dysfunction, exercise intolerance, resting tachycardia, orthostatic hypotension, silent myocardial ischemia, and sudden cardiac death). Management centers on glycemic control, fall prevention, foot care, and pain relief: Hazzard (2021 ADA) lists **pregabalin, gabapentin, and duloxetine** as initial pain agents, with **amitriptyline, venlafaxine, tramadol, and topical capsaicin** probably effective and **lidocaine patch** possibly effective *(ADA 2026, Section 12, Rec 12.22: **gabapentinoids, serotonin-norepinephrine reuptake inhibitors [SNRIs], tricyclic antidepressants [TCAs], and sodium channel blockers** are recommended as initial options [Grade A], **combinations** can provide additional relief [Grade A], and **opioids, including tramadol and tapentadol, should not be used** except in rare circumstances [Grade B])*.
+### Lipids, blood pressure, and aspirin
 
-Pages: <a href="?chapter=99#p1570">pp1570–1574</a> · Tested: [May 2024 Q6](?chapter=bank&q=mcq-2816a676311ac49e2dafcfb5) · [June 2026 Basic Q126](?chapter=bank&q=mcq-2d103bb25f66fd57f375f554) · [June 2025 Basic Q107](?chapter=bank&q=mcq-d3d6c26e0d495cd5b61653e7)
+**Statin benefit appears within 1 to 2 years**, suiting nearly all older adults except end-stage illness. Obtain annual lipid panels, though benefit at age ≥75 without atherosclerotic cardiovascular disease (ASCVD) remains under study. Add ezetimibe or a proprotein convertase subtilisin/kexin type 9 (PCSK9) inhibitor when LDL-C misses goal.
+
+Lowering very high systolic blood pressure (SBP) reduces cardiovascular risk. ACCORD-BP found no major benefit below 120 versus 140 mm Hg despite fewer strokes. Diastolic blood pressure (DBP) below 70 mm Hg may raise mortality. Target **BP below 140/90 mm Hg**, or 130/80 mm Hg at high risk while monitoring orthostasis.
+
+| Risk factor | Hazzard target or first-line therapy | Key prevention rule |
+| --- | --- | --- |
+| LDL-C | Statin (add ezetimibe or PCSK9 inhibitor) | Stop or skip in end-stage illness |
+| Triglycerides >500 mg/dL | Fish oil or fenofibrate | Prevents acute pancreatitis |
+| Hypertension | <140/90 mm Hg (<130/80 high risk) | First-line ACE inhibitor or ARB in nephropathy |
+| Secondary CVD | Aspirin 75–162 mg/day | Assess bleeding risk first |
+
+> Current practice (not the book): Target BP <130/80 mm Hg if tolerable (<140/90 in poor health). In BPROAD, SBP <120 vs <140 lowered major events (hazard ratio 0.79) with more hypotension and hyperkalemia.
+
+> Current practice (not the book): Estimated statin time to benefit is 2.5 years. For fasting triglycerides ≥500 mg/dL, evaluate secondary causes before considering a fibrate or fish oil.
+
+### Microvascular complications
+
+Screen kidney disease annually with eGFR and **urine albumin-to-creatinine ratio (UACR)**. Slow progression with glycemic control, ACE inhibitors or ARBs, and proven SGLT-2 inhibitors or GLP-1 agonists. Obtain an annual dilated eye exam from an ophthalmologist.
+
+Proliferative retinopathy features **neovascularization**, risking vitreous hemorrhage or retinal detachment. It responds equally to laser photocoagulation or intravitreal ranibizumab. Anti-VEGF injections (bevacizumab, ranibizumab, aflibercept) have largely replaced laser for center-involved macular edema.
+
+![Figure 99-8: Proliferative diabetic retinopathy with optic-disc neovascularization on fundus photo and schematic (p. 1573)](hazzard8e_ch99_figure99-8.webp)
+
+### Diabetic neuropathy and pain therapy
+
+Diabetic neuropathy affects 50% to 70% of older patients, requiring podiatry care and fall screening. Focal **cranial nerve (CN) III** palsy causes diplopia and ptosis with a spared pupil. Autonomic bladder dysfunction causes overflow urinary incontinence. Cardiac vagal loss causes resting tachycardia rather than bradycardia.
+
+Diabetic neuropathy involves both somatic and autonomic nerves. Watch closely for these manifestations:
+
+- **Somatic patterns:** distal symmetric polyneuropathy, polyradiculopathies, and mononeuropathy multiplex.
+- **Other autonomic features:** gastroparesis, alternating bowel habits, anhidrosis, erectile dysfunction, orthostasis, silent ischemia, and sudden death.
+
+Hazzard lists **pregabalin, gabapentin, and duloxetine** as initial pain therapy. Amitriptyline, venlafaxine, tramadol, and topical capsaicin are probably effective, while lidocaine patch is possibly effective.
+
+> Current practice (not the book): Initial pain options include gabapentinoids and serotonin-norepinephrine reuptake inhibitors. Tricyclic antidepressants and sodium channel blockers also work; avoid opioids and tramadol.
+
+<p class="section-sources">Sources: <a href="?chapter=99#p1570">Hazzard pp. 1570–1574</a> (<a href="?chapter=99#book-table-99-7">Table 99-7</a>, <a href="?chapter=99#book-table-99-8">Table 99-8</a>, <a href="?chapter=99#book-figure-99-8">Figure 99-8</a>) · Harrison 22e (p. 3226) · <a href="https://doi.org/10.2337/dc26-s013">ADA Standards of Care 2026 (§10, §12, §13)</a> · BPROAD (N Engl J Med 2025)</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2d103bb25f66fd57f375f554,mcq-d3d6c26e0d495cd5b61653e7,mcq-2816a676311ac49e2dafcfb5">Asked 3x · 2026, 2025, 2024</a></p>
 
 ## Monitoring, exercise, and nutrition
 
-**Glycemic monitoring and diabetes technology.** A1C and mortality follow a **U-shaped curve**, with lower risk between **6% and 9%** and higher risk below or above. Measure A1C at least **twice yearly** when at goal, and more often when goals are unmet or therapy changes. Periodic **self-monitoring of blood glucose (SMBG)** or **CGM** (beneficial in older adults >60 with T1D and in T2D) uncovers hypoglycemia and glycemic swings missed by A1C; routinely assess hand arthritis, impaired vision, and cognition that interfere with monitoring and treating lows. *(ADA 2026 Recs 13.5–13.6: recommend **CGM** for older adults with **T1D** [Grade A] and **T2D on insulin** [Grade B] to improve glycemia, reduce hypoglycemia, and lower burden; consider **automated insulin delivery [AID]** systems [Grade B—supported by **ORACL** (n=30), **AIDE T1D** (n=82, ≥65, 91% chose AID), and a T2D trial (+27% TIR over 12 weeks)] and connected insulin pens [Grade E] based on ability and caregiver support.)*
+### Monitoring glycemia and diabetes technology
 
-**Physical activity prescription.** The ADA recommends at least **150 minutes per week** of moderate-intensity aerobic physical activity spread over **≥3 days per week** with **no more than 2 consecutive days** without exercise, plus **resistance training ≥2 times weekly** and **flexibility and balance** exercises. Sedentary behavior is widespread (>60% of adults with T2D are physically inactive); clinicians should address barriers (poor health, lack of knowledge/support/facilities, weather, cultural factors) and harness motivators (pleasure, health, monitoring tools, social encouragement). Even lower-intensity activity (**below 50% of maximal oxygen uptake [VO₂max]**) performed longer or more frequently improves glucose tolerance and cardiovascular risk. Individualize around foot lesions, neuropathy, joint injury risk, unstable comorbidities, and hypoglycemia recognition. Because of silent CHD and autonomic neuropathy, Hazzard recommends medically supervised **stress testing** before challenging exercise programs *(ADA 2026, Section 5: routine coronary artery disease testing before exercise is not recommended in asymptomatic adults; take a careful history, assess cardiovascular risk factors and atypical symptoms, and start high-risk individuals with short periods of low-intensity activity)*.
+Mortality and A1C follow a **U-shaped curve**, with lowest risk between 6% and 9%. Measure A1C at least twice yearly when at target, and more often after changes. Periodic self-monitoring of blood glucose (SMBG) or CGM detects swings and hypoglycemia missed by A1C. Always screen hand arthritis, impaired vision, and cognition that hinder home testing or treating lows.
 
-**Obesity and medical nutrition therapy.** For healthier overweight (BMI **25–30 kg/m²**) or obese (BMI **>30 kg/m²**) older adults with T2D, ADA recommends **5% to 7%** weight loss (Hazzard sets a realistic goal of **≤5% to 10%**; *ADA 2026 Rec 13.12, Grade A: supported by **Look AHEAD** in adults aged 60–70 years*). Combining caloric restriction with exercise preserves lean muscle mass and bone mineral density and improves physical function better than calorie restriction alone. Avoid caloric restriction in normal-weight adults without central adiposity (use caution even with central adiposity, where lean mass is already low) and **never** restrict calories in **frail, catabolic, undernourished, or poor-health** older adults—for whom both guidelines recommend **protein- and energy-rich diets** coordinated with medications *(ADA 2026 Recs 13.11a–b: healthful eating with **≥0.8 g/kg body weight/day** of protein, and potentially higher individualized amounts to regain lean mass and function, paired with aerobic, weight-bearing, and resistance training as supported by **LIFE**)*. Screen geriatric nutrition barriers (mobility/food access, meal-preparation skills, finances, declining taste/smell, poor dentition and xerostomia, ingrained/cultural habits, cognition, depression). Follow general saturated and trans fat guidelines, increase long-chain omega-3 fatty acids, and keep meal carbohydrate timing consistent on insulin; no convincing evidence supports **dietary supplements** (vitamins C, E, or B complex, zinc, chromium) for glycemia or complications. Hazzard p1575 notes oral semaglutide was approved in 2021 for weight loss *[sic — the 2021 weight-loss approval was for once-weekly subcutaneous semaglutide 2.4 mg; Harrison 22e p. 3193]*.
+> Current practice (not the book): Offer CGM to older adults with T1D or insulin-treated T2D to reduce hypoglycemia. Consider automated insulin delivery (AID) or connected pens based on ability and support.
 
-Pages: <a href="?chapter=99#p1574">pp1574–1576</a> · Tested: [June 2026 Q6](?chapter=bank&q=mcq-00447e6d3dddf948ba023322)
+### Physical activity prescription
+
+The ADA advises at least **150 minutes per week** of moderate aerobic activity across ≥3 days. Allow ≤2 consecutive rest days, and add twice-weekly resistance plus flexibility and balance work. Low-intensity activity below 50% maximal oxygen uptake (VO₂max) improves glucose tolerance when done longer. Tailor exercise to neuropathy, foot lesions, joints, and hypoglycemia; check stress testing before vigorous programs.
+
+> Current practice (not the book): Routine coronary testing before exercise is not recommended for asymptomatic adults. Assess cardiovascular risk first, and start high-risk patients with brief low-intensity activity.
+
+### Obesity and geriatric nutrition
+
+For healthier overweight (BMI 25–30 kg/m²) or obese (>30 kg/m²) adults, target 5% to 7% weight loss. Keep weight loss within 5% to 10%, combining calorie limits with exercise to preserve muscle. **Never restrict calories** in frail, catabolic, undernourished, or poor-health adults, who need protein- and energy-rich diets. Also avoid calorie restriction in normal-weight adults without central adiposity.
+
+Keep **carbohydrate meal timing** consistent on insulin, add omega-3 fats, and limit saturated and trans fats. Supplements such as vitamins C, E, B complex, zinc, or chromium lack convincing benefit. Screen key eating barriers routinely:
+
+- **Social and practical barriers:** limited food access, poor cooking skills, and financial strain.
+- **Oral and sensory barriers:** taste loss, poor dentition, and xerostomia.
+- **Neuropsychiatric barriers:** cognitive decline and depression.
+
+| Lifestyle domain | Target or recommendation | Key geriatric rule |
+| --- | --- | --- |
+| A1C monitoring | ≥2 times/year at target | Lowest mortality sits between 6% and 9% |
+| Aerobic exercise | ≥150 min/week across ≥3 days | Unrestricted rest days (>2 consecutive) are wrong |
+| Resistance and balance | Resistance ≥2 times/week + balance | Adapt for neuropathy, foot ulcers, and joints |
+| Weight and nutrition | 5%–7% loss if healthier overweight/obese | Never restrict calories in frail or poor health |
+
+> Current practice (not the book): Eat ≥0.8 g/kg/day of protein, or higher to restore lean mass. Pair nutrition with aerobic, weight-bearing, and resistance training.
+
+<p class="section-sources">Sources: <a href="?chapter=99#p1574">Hazzard pp. 1574–1576</a> (<a href="?chapter=99#book-table-99-9">Table 99-9</a>, <a href="?chapter=99#book-table-99-10">Table 99-10</a>) · <a href="https://doi.org/10.2337/dc26-S013">ADA Standards of Care 2026 (§5, §13)</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-00447e6d3dddf948ba023322">Asked 1x · 2026</a></p>
 
 ## Glucose-lowering medications and insulin therapy
 
-**Selecting noninsulin agents.** Prefer low-hypoglycemia-risk drug classes in older adults *(ADA 2026 Recs 13.13–13.15: prioritize low hypoglycemia risk, deintensify burdensome/hypoglycemic drugs when harm exceeds benefit, assess affordability, and—**Rec 13.14d, Grade A**—in older adults with T2D and established or high risk of **ASCVD, heart failure [HF], and/or CKD**, include **SGLT2 inhibitors and/or GLP-1 receptor agonists irrespective of glycemia**; follow the four-step **4S** roadmap—assess difficulty/red flags, reevaluate goals, deintensify/simplify/modify, and reassess with an optional **2-week CGM trial**)*. Note a book-internal discrepancy: <a href="?chapter=99#p1576">p1576</a> states only insulin and sulfonylureas pose significant hypoglycemia risk, whereas <a href="?chapter=99#p1571">p1571</a> and <a href="?chapter=99#p1578">p1578</a> also include **glinides (meglitinides)**.
-- **Biguanide (metformin):** Widely recommended first-line oral agent in Hazzard (500–1,000 mg twice daily, max 2,500 mg/day; extended-release 500–2,000 mg once daily); suppresses hepatic glucose production with minimal hypoglycemia and no weight gain, while gastrointestinal (GI) discomfort (less with extended-release) is most common. **Contraindicated if eGFR <30 mL/min/1.73 m²** or in progressive liver, kidney, or cardiac failure; **avoid in unstable congestive heart failure (CHF) or acute hospitalization** risking tissue hypoperfusion because of very rare **lactic acidosis**. Monitor renal function and adjust dose in CKD *(ADA 2026: framed as "a good treatment option"; use lower doses at **eGFR 30–45**, check eGFR every 3–6 months if at risk, temporarily hold for iodinated contrast/hospitalization/acute renal or hepatic compromise, and monitor **vitamin B12 annually** after **>4 years** of use)*.
-- **SGLT-2 inhibitors (empagliflozin 10–25 mg, canagliflozin 100–300 mg, dapagliflozin 5–10 mg, ertugliflozin):** Oral once-daily agents blocking proximal tubular SGLT-2 (**90%** of renal glucose reabsorption; SGLT-1 in gut/other tissues handles ~10%). They modestly lower A1C, weight, and BP with minimal hypoglycemia, **reduce CVD events and HF outcomes**, and **slow CKD progression** including in older adults. Hazzard's renal cutoffs differ internally (<a href="?chapter=99#p1578">p1578</a> avoids eGFR <25–30; <a href="?chapter=99#p1580">p1580</a> calls contraindicated <30 and best avoided 30–60) *(ADA 2026 Section 11 & KDIGO 2024: in T2D with CKD, **start at eGFR ≥20 mL/min/1.73 m²** and continue below 20 until intolerance or kidney replacement therapy; consider **finerenone** for persistent albuminuria >30 mg/g on max renin-angiotensin system [RAS] inhibition with eGFR >25 and normal potassium)*. Watch for volume depletion/orthostasis, polyuria, genital yeast infections and UTIs, rare **DKA in T2D** (withhold 3–4 days before elective surgery or during acute illness/fasting), and canagliflozin fractures; **hypomagnesemia is not** characteristic, and Table 99-11 misprints hyperkalemia *[sic — SGLT2 inhibitors do not induce hyperkalemia and reduce serious hyperkalemia; KDIGO 2024]*. *(2023 American Geriatrics Society [AGS] Beers Criteria: use with caution, monitoring urogenital infection esp. in women in the first month and euglycemic DKA; ADA 2026: query **urinary incontinence** before/after initiation and note **infection** is the most common trigger of PALTC euglycemic DKA.)*
-- **GLP-1 receptor agonists (and dual GIP/GLP-1 agonist):** Potent glucose-dependent insulin secretagogues that suppress glucagon, slow gastric emptying, and lower weight and BP with minimal hypoglycemia and stronger A1C reduction than DPP-4 inhibitors. **Liraglutide, subcutaneous or oral semaglutide, and dulaglutide** reduce CVD events, may slow CKD progression, and need **no renal dose adjustment**; **avoid exenatide and lixisenatide if eGFR <30**. Fixed basal-insulin/GLP-1 combinations exist. Adverse effects include nausea, vomiting, increased heart rate, **weight loss** (potentially harmful in frail elders), possible pancreatitis, and rodent thyroid C-cell tumors. Hazzard p1580 states exenatide is derived from frog skin *[sic — originally identified in the Gila monster lizard, Heloderma suspectum]*. *(ADA 2026: GLP-1 RAs and dual glucose-dependent insulinotropic polypeptide [GIP]/GLP-1 RA **tirzepatide** are usable across reduced eGFR including dialysis, benefit ASCVD, CKD, **symptomatic obesity-related HF with preserved ejection fraction [HFpEF]**, obstructive sleep apnea [OSA], knee osteoarthritis, and metabolic dysfunction–associated steatohepatitis [MASH] with equal CV benefit above and below age 65; **not preferred** in unexplained weight loss, undernutrition, problematic constipation, significant gastroparesis, recurrent ileus, or bowel obstruction; pair with adequate protein and resistance training.)*
-- **DPP-4 inhibitors (sitagliptin 100 mg, saxagliptin, vildagliptin, linagliptin 5 mg, alogliptin):** Once-daily oral agents prolonging endogenous incretins; modest A1C lowering, minimal hypoglycemia, weight-neutral, usable in CKD (**linagliptin requires no renal dose adjustment**; adjust sitagliptin, saxagliptin, alogliptin), with **no CV or CKD benefit** *(ADA 2026)*; cautions include nasopharyngitis, headache, urticaria/angioedema, possible pancreatitis, and possible HF hospitalization. Table 99-11 misprints DPP-4 inhibitors as increasing glucagon *[sic — they suppress glucagon]*.
-- **Sulfonylureas:** Stimulate β-cell insulin secretion; **hypoglycemia** is the main hazard (plus weight gain and rash). **Glyburide is not recommended in older adults** (long half-life); **glipizide** (2.5–10 mg qd–BID) may be safer, but **avoid all sulfonylureas** if hypoglycemia is a concern, in **renal insufficiency**, or in **significant liver disease**, and watch for **hyponatremia** (avoid combining with thiazides). *(2023 AGS Beers Criteria: avoid all sulfonylureas as 1st/2nd-line unless substantial barriers preclude safer agents; if used, prefer short-acting glipizide over glyburide/glimepiride. ADA 2026: link sulfonylureas with **bone loss and fractures**, warn that **fluoroquinolones** and **trimethoprim-sulfamethoxazole** potentiate sulfonylureas [reduce or hold], and note a recent analysis showing highest major adverse cardiovascular event [MACE] risk with glipizide.)*
-- **Other noninsulin agents:** **Thiazolidinediones** (pioglitazone 15–45 mg/day, rosiglitazone) improve insulin sensitivity with minimal hypoglycemia but cause weight gain, fluid retention/edema, and **HF** (avoid in HF and renal impairment), bone fractures, and macular edema. **Meglitinides** (repaglinide 0.5–4 mg, nateglinide 60–120 mg immediately before meals) target postprandial glucose but cause **hypoglycemia, weight gain**, and *fractures (ADA 2026)*; **never combine repaglinide with gemfibrozil**. Hazzard p1580 states nateglinide is usable in renal insufficiency *[sic — Harrison 22e p. 3213 names repaglinide with caution, as nateglinide has renally cleared active metabolites]*. **α-Glucosidase inhibitors** (acarbose, miglitol) reduce A1C by ~**0.5%** with flatulence/abdominal discomfort and are **contraindicated in cirrhosis**. Colesevelam, immediate-release bromocriptine, and pramlintide are rarely used. Balance combination therapy against polypharmacy and cost.
+### Selecting noninsulin glucose-lowering drugs
 
-**Insulin action profiles, initiation, simplification, and follow-up.** Insulin is required in T1D and often needed in outpatient or inpatient T2D. It has virtually **no pharmacokinetic drug interactions or absolute contraindications** and works safely with dose adjustment in renal/hepatic failure, NPO states, and acute illness; hypoglycemia and injection burden are the main drawbacks (**inhaled human insulin [Afrezza]** is contraindicated in asthma or chronic obstructive pulmonary disease [COPD]).
-- **Profiles:** Long-acting basal analogs have no pronounced peak and lower nocturnal hypoglycemia than **human neutral protamine Hagedorn (NPH)** insulin (onset ~2 h, peak **4–12 h**, duration 18–28 h): **glargine U-100** (onset ~2 h, duration **20–>24 h**), **glargine U-300** (onset ~6 h, **28–36 h**), and **degludec** (onset ~2 h, **>40 h**); detemir peaks 3–9 h (6–24 h). **Rapid-acting analogs** (lispro, aspart, glulisine; lispro line: onset **5–15 min**, peak **45–75 min**, duration **2–4 h**) are given just before or **within 20 minutes after starting a meal** with less postmeal hypoglycemia than **human regular insulin** (onset ~30 min, peak 2–4 h, duration 5–8 h).
-- **Starting, titrating, and simplifying:** Typical total daily doses are **0.5–1.0 units/kg** (thin T1D) up to **1.0–2.0 units/kg** (insulin-resistant T2D, sometimes >100 units/day), but **start low at 0.1–0.2 units/kg/day** (e.g., glargine **10 units** or **10–20 units** once daily) and **titrate slowly by 2–5 units every 3–5 days (every 7 days for long-acting analogs)** after confirming injection and monitoring skills. As glucose falls, **resolving glucotoxicity restores insulin sensitivity** and can trigger hypoglycemia; weight gain is usually modest (a few kg) except restoring lean mass after catabolic weight loss. *(ADA 2026, Figure 13.3 & Table 13.3: long-acting basal analogs lower ED/hospitalization hypoglycemia vs NPH, and **insulin pens** are preferred to syringes when affordable; symptomatic severe hyperglycemia [e.g., polyuria, weight loss, A1C 11%] still requires treatment at any age, often with once-daily basal insulin. To **simplify** complex T2D regimens [distinct from **deintensification/deprescribing**, acting on severe/recurrent lows regardless of A1C]: move **basal insulin to morning** and titrate weekly to fasting **90–150 mg/dL** [+≥2 U if 50% exceed goal; −≥2 U if >2/week <80 mg/dL]; convert **premixed insulin** to **70%** of total daily dose as **morning basal only**; for **prandial insulin ≤10 units/dose**, **stop prandial insulin** and add a noninsulin agent [**metformin 500 mg daily**, titrated q2wk, if **eGFR ≥45**, else comorbidity-guided DPP-4i, SGLT2i, GLP-1 RA, or dual GIP/GLP-1 RA]; for **prandial >10 units/dose**, **halve the dose** while adding a noninsulin agent and taper off; reassess q2wk using pre-lunch/pre-dinner glucose **90–150 mg/dL** [decrease if >2/week <90]; **never use rapid- or short-acting insulin at bedtime**; a temporary simplified correction scale [**2 U >250 mg/dL**, **4 U >350 mg/dL**] stops once not needed daily.)*
-- **Follow-up:** Routine visits every **1–3 months** review home glucose/CGM data, hypoglycemia, interim health/psychosocial/functional changes, medication reconciliation, weight, BP, A1C, renal function/electrolytes, and lifestyle; note that population quality indicators often exclude adults >75 and overlook hypoglycemia or hypotension harm.
+Prioritize classes with **minimal hypoglycemia risk** while weighing renal function, cardiorenal benefit, and burden. Insulin, sulfonylureas, and meglitinides cause hypoglycemia, whereas metformin, SGLT-2 inhibitors, GLP-1 agonists, and DPP-4 inhibitors rarely do.
 
-Pages: <a href="?chapter=99#p1576">pp1576–1583</a> · Tested: [June 2026 Q59](?chapter=bank&q=mcq-37b56e13ad45cb6e9d57eec9) · [June 2026 Basic Q147](?chapter=bank&q=mcq-538cb2dab0c6ea72540a81e9) · [May 2024 Q91](?chapter=bank&q=mcq-2d266bac558345e208370988) · [June 2023 Q68](?chapter=bank&q=mcq-e3682940da67f696841ee7d2) · [June 2023 Q70](?chapter=bank&q=mcq-8180581eed958ca16d78940c) · [June 2023 Q24](?chapter=bank&q=mcq-7df358e819f02b4a8d3dd0d7) · [2020 Q58](?chapter=bank&q=mcq-04182e576b08982e7e75a1af)
+| Drug class | Hypoglycemia and outcome profile | Key geriatric and renal rules |
+| --- | --- | --- |
+| Biguanide (metformin) | Minimal lows, weight neutral or slight loss | Contraindicated below eGFR 30, hold in unstable HF or acute illness |
+| SGLT-2 inhibitors | Minimal lows, lowers CVD, heart failure, CKD | Avoid below eGFR 30, hold 3–4 days preoperatively, rare DKA |
+| GLP-1 agonists | Minimal lows, weight loss, lowers CVD | Avoid exenatide and lixisenatide below eGFR 30, caution if frail |
+| DPP-4 inhibitors | Minimal lows, weight neutral, CV neutral | Linagliptin needs no renal adjustment, rare pancreatitis or HF |
+| Sulfonylureas | High hypoglycemia risk, weight gain | Avoid glyburide and renal or liver failure, watch thiazide hyponatremia |
+| Thiazolidinediones | Minimal lows, fluid retention | Avoid in heart failure, renal impairment, fracture risk, or macular edema |
+| Meglitinides | Postmeal lows, weight gain | Take before meals, never combine repaglinide with gemfibrozil |
+| α-Glucosidase inhibitors | Minimal lows, ~0.5% A1C drop | Gastrointestinal flatulence and diarrhea, contraindicated in cirrhosis |
+
+Metformin suppresses hepatic glucose output and is first-line, with extended-release easing gastrointestinal (GI) upset. It is **contraindicated below eGFR 30 mL/min/1.73 m²** due to rare lactic acidosis, even with good A1C. Avoid it in unstable heart failure (HF), progressive organ failure, or acute hypoperfusion.
+
+SGLT-2 inhibitors block 90% of proximal tubular glucose reabsorption, improving CVD, HF, and CKD outcomes. Adverse effects include volume depletion, polyuria, genital yeast infections, UTIs, and canagliflozin fractures; **hypomagnesemia is not characteristic**. Hold them 3 to 4 days before surgery, fasting, or illness to prevent euglycemic DKA.
+
+### Incretins, sulfonylureas, and other oral agents
+
+The GLP-1 agonists **liraglutide, semaglutide, and dulaglutide** cut CVD events without renal dose adjustment. Avoid exenatide and lixisenatide below eGFR 30. Watch nausea, vomiting, tachycardia, possible pancreatitis, rodent thyroid C-cell tumors, and frail weight loss. DPP-4 inhibitors are weight- and cardiovascularly neutral, and linagliptin needs no renal adjustment.
+
+Avoid **glyburide** and all sulfonylureas in organ failure, watching thiazide hyponatremia. Never combine repaglinide with gemfibrozil, or thiazolidinediones with HF. Fixed insulin/GLP-1 combinations also exist. α-Glucosidase inhibitors (contraindicated in cirrhosis), colesevelam, bromocriptine, and pramlintide are rarely used.
+
+> Current practice (not the book): Include an SGLT-2 inhibitor or GLP-1 agonist in ASCVD, HF, or CKD regardless of A1C. Start SGLT-2 inhibitors down to eGFR ≥20 mL/min/1.73 m² and continue below 20.
+
+> Current practice (not the book): Consider finerenone for albuminuria >30 mg/g on max RAS blockade (eGFR >25, normal potassium). Avoid sulfonylureas early, and watch hypoglycemia with fluoroquinolones or trimethoprim-sulfamethoxazole.
+
+> Current practice (not the book): Metformin remains a good option at eGFR ≥30, using lower doses at 30–45. Check eGFR every 3–6 months if unstable and vitamin B12 yearly after 4 years.
+
+> Current practice (not the book): Tirzepatide, a dual GIP and GLP-1 agonist, is usable across reduced eGFR. It benefits obesity-related heart failure with preserved ejection fraction (HFpEF).
+
+### Insulin kinetics, initiation, and simplification
+
+Insulin has virtually no pharmacokinetic interactions and suits organ failure or fasting with dose adjustment. **Inhaled human insulin (Afrezza)** is contraindicated in asthma or chronic obstructive pulmonary disease (COPD). Long-acting basal analogs (glargine, detemir, degludec) cause less nocturnal hypoglycemia than neutral protamine Hagedorn (NPH) insulin. Rapid-acting analogs given before or within 20 minutes after starting meals beat regular insulin.
+
+| Insulin type | Onset | Peak | Duration |
+| --- | --- | --- | --- |
+| Glargine U-100 / U-300 | ~2 h / ~6 h | No peak | 20–>24 h / 28–36 h |
+| Degludec / Detemir | ~2 h / ~2 h | No peak / 3–9 h | >40 h / 6–24 h |
+| Human NPH | ~2 h | 4–12 h | 18–28 h |
+| Human regular | ~30 min | 2–4 h | 5–8 h |
+| Rapid analogs (lispro, aspart, glulisine) | 5–15 min | 45–75 min | 2–4 h |
+
+Total daily needs run 0.5–1.0 units/kg in thin T1D up to 1.0–2.0 units/kg in T2D. **Start low at 0.1 to 0.2 units/kg/day** (10–20 units daily). Increase by 2 to 5 units every 3 to 7 days, watching lows as resolving glucotoxicity restores sensitivity.
+
+Routine follow-up every 1 to 3 months checks logs, lows, cognition, function, weight, BP, A1C, and electrolytes. Never withhold therapy for **symptomatic hyperglycemia** (polydipsia, weight loss, A1C 11%) due to age or dementia. Starting once-daily basal insulin relieves symptoms safely without complex sliding scales.
+
+> Current practice (not the book): Move basal doses to morning (target 90–150 mg/dL) and convert premix to 70% morning basal. Stop prandial doses ≤10 units (halve >10) with noninsulin drugs, avoiding bedtime mealtime insulin.
+
+<p class="section-sources">Sources: <a href="?chapter=99#p1576">Hazzard pp. 1576–1583</a> (<a href="?chapter=99#book-table-99-11">Table 99-11</a>, <a href="?chapter=99#book-table-99-12">Table 99-12</a>, <a href="?chapter=99#book-table-99-13">Table 99-13</a>) · <a href="https://doi.org/10.2337/dc26-s013">ADA Standards of Care 2026 (§11, §13)</a> · <a href="https://doi.org/10.1111/jgs.18372">AGS Beers Criteria (2023)</a> · <a href="https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf">KDIGO CKD Guideline (2024)</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-538cb2dab0c6ea72540a81e9,mcq-37b56e13ad45cb6e9d57eec9,mcq-2d266bac558345e208370988,mcq-8180581eed958ca16d78940c,mcq-e3682940da67f696841ee7d2,mcq-7df358e819f02b4a8d3dd0d7,mcq-04182e576b08982e7e75a1af">Asked 7x · 2026, 2024, 2023, 2020</a></p>
 
 ## Hypoglycemia and hyperglycemic crises
 
-**Hypoglycemia: physiology, burden, and aging risk factors.** Brain cells use insulin-independent glucose transporters and depend heavily on circulating glucose, so neuroglycopenia swiftly causes confusion, lethargy, and coma. Every older adult taking insulin or a sulfonylurea should carry **glucose tablets or food**, and insulin users and caregivers should have a **glucagon emergency kit** and instruction. Normally, counterregulatory hormones (epinephrine, glucagon) activate before autonomic warning symptoms (tachycardia, nervousness, sweating, hunger) prompt intake. Because the threshold adapts to recent glycemia, chronic hyperglycemia produces symptoms at **80–100 mg/dL** (vs **50–60 mg/dL** in nondiabetics), whereas repeated lows shift the threshold downward into **hypoglycemia unawareness**, which generally responds to strict avoidance of lows *(ADA 2026, Section 6, Table 6.4: **Level 1** glucose <70 and ≥54 mg/dL [<3.9 and ≥3.0 mmol/L]; **Level 2** <54 mg/dL [<3.0 mmol/L]; **Level 3** severe event with altered mental/physical status requiring assistance regardless of glucose)*. Hypoglycemia raises **falls** and **dementia** and can be **fatal**: self-reported **severe hypoglycemia** predicts increased **5-year mortality**, and ED visit rates for hypoglycemia peak at **age ≥75**—**almost three times** the rate in ages 45–64. Risk factors combine:
-- **Therapeutic (primary iatrogenic risk):** **Insulin or sulfonylurea** therapy.
-- **Physiologic and organ-specific:** **Decreased β-adrenergic receptor function** and **impaired autonomic nervous system reflexes** (plus diabetic autonomic neuropathy), **reduced glucagon and growth-hormone responses** with normal aging that worsen further in T2D, **β-blockers** interfering with adrenergic counterregulation (avoid combining with insulin or a sulfonylurea when possible), **renal insufficiency** slowing clearance of insulin and sulfonylureas (**insulin is partly cleared by the kidney**, often requiring substantial dose reduction), **severe hepatic insufficiency** impairing counterregulatory hepatic glucose production, **cognitive disorder**, **sensory impairment (vision, hearing)**, and **functional impairment (mobility, hand dexterity)**.
-- **Behavioral and medication burden:** **Poor or irregular nutrition** (depleting glycogen stores), **alcohol or sedatives**, and **polypharmacy**.
+### Hypoglycemia burden and aging risk factors
 
-**Diabetic ketoacidosis versus hyperosmolar hyperglycemic state (HHS).** **DKA** is relatively uncommon in older adults (T1D or major illness disrupting self-care); severe insulin deficiency drives lipolysis and systemic ketoacidosis alongside hyperglycemia, hyperosmolarity, and volume depletion. Because hypoperfusion in older adults can produce **lactic acidosis** alongside hyperglycemia, **confirm significant ketonemia** before calling acidosis DKA (and consider postoperative/acute-illness SGLT-2 inhibitor–associated DKA). Treat DKA with immediate insulin, vigorous fluids and salt, and precipitant treatment while watching closely for heart failure. **Hyperosmolar coma (HHS)** occurs **primarily in older people** and features marked hyperglycemia, hyperosmolality, **severe volume depletion, and renal insufficiency**, while **metabolic acidosis is notably absent** (or lactic rather than ketotic), with high mortality from severe precipitating illness (e.g., pneumonia, cerebrovascular accident [CVA]). Hazzard p1585 refers to "severe insulin deficiency" in HHS *[sic — Harrison 22e p. 3219 specifies relative insulin deficiency and inadequate fluid intake]*. Alongside initial insulin, **focus primarily on volume and sodium replacement** and treating the precipitant, watching for precipitous glucose drops as volume and renal function recover. *(2024 ADA and European Association for the Study of Diabetes [EASD] Consensus Report, Fig. 2: **DKA** requires glucose **≥200 mg/dL [11.1 mmol/L]** or prior diabetes, **β-hydroxybutyrate ≥3.0 mmol/L** [or urine ketones ≥2+], and **pH <7.3 and/or bicarbonate <18 mmol/L**; **HHS** requires glucose **≥600 mg/dL [33.3 mmol/L]**, **effective serum osmolality >300 mOsm/kg** [or total >320], **β-hydroxybutyrate <3.0 mmol/L** [or urine <2+], and **pH ≥7.3 with bicarbonate ≥15 mmol/L**; over one-third of hyperglycemic crises show mixed DKA/HHS features.)*
+Brain cells use insulin-independent glucose transport, so neuroglycopenia swiftly causes confusion, lethargy, and coma. Anyone on insulin or sulfonylureas must carry glucose, and insulin users need a **glucagon emergency kit**. Repeated lows lower counterregulatory thresholds (80–100 mg/dL vs 50–60 mg/dL without diabetes) into hypoglycemia unawareness.
 
-Pages: <a href="?chapter=99#p1583">pp1583–1585</a> · Tested: [June 2025 Q18](?chapter=bank&q=mcq-120672035ba2e91f922d8ff3) · [December 2021 Q81](?chapter=bank&q=mcq-eab9b27c6d0193e1d23c6a83) · [June 2023 Basic Q134](?chapter=bank&q=mcq-2e8b0536cb4bfe34d45e5e24) · [June 2026 Basic Q104](?chapter=bank&q=mcq-ab8aa14b6cb35dc299bb7f20) · [June 2023 Basic Q114](?chapter=bank&q=mcq-404df6b6e3e250f64badb08a)
+Severe lows raise falls, dementia, and 5-year mortality; emergency visits peak at age ≥75 (nearly triple ages 45–64). Iatrogenic **insulin or sulfonylurea therapy** is the main trigger, worsened by weakened aging defenses. Aging blunts β-adrenergic receptors, autonomic reflexes, glucagon, and growth hormone, all worsening further in T2D. Avoid combining β-blockers with insulin or sulfonylureas when possible.
+
+Because **the kidney partly clears insulin** and sulfonylureas, renal insufficiency often demands major insulin reductions. Several organ, sensory, and behavioral barriers worsen risk:
+
+- **Organ failure:** impaired renal drug clearance and severe liver failure limiting glucose output.
+- **Sensory and physical barriers:** poor vision or hearing, cognitive decline, and reduced dexterity or mobility.
+- **Behavioral triggers:** poor nutrition, sedatives, alcohol, and polypharmacy.
+
+> Current practice (not the book): Classify hypoglycemia as Level 1 (54–69 mg/dL) and Level 2 (<54 mg/dL). Level 3 is a severe event requiring assistance regardless of glucose.
+
+### Diabetic ketoacidosis versus hyperosmolar hyperglycemic state
+
+Decompensated crises overlap in up to one-third of patients, yet require distinct urgent priorities. **Hyperosmolar hyperglycemic state (HHS)** strikes older adults from relative insulin deficiency and inadequate fluid intake. Pneumonia or stroke often precipitates HHS; always confirm ketonemia before DKA because hypoperfusion causes lactic acidosis.
+
+| Feature | Diabetic ketoacidosis (DKA) | Hyperosmolar hyperglycemic state (HHS) |
+| --- | --- | --- |
+| Typical patient | Uncommon in late life, T1D or missed insulin | Predominantly older adults with acute illness |
+| Acidosis and ketones | Lipolysis and systemic ketoacidosis | Absent ketoacidosis, possible lactic acidosis |
+| Dehydration and kidneys | Moderate volume loss | Severe dehydration and prerenal kidney injury |
+| Urgent priority | Immediate insulin, fluids, and electrolytes | Volume and sodium replacement first, plus insulin |
+
+In HHS, **intravenous fluid and sodium resuscitation** alongside precipitant treatment leads priority while starting insulin. Monitor closely as hydration and kidney function recover because falling glucose risks hypoglycemia and heart failure.
+
+> Current practice (not the book): DKA requires glucose ≥200 mg/dL, β-hydroxybutyrate ≥3.0 mmol/L, and pH <7.3 or bicarbonate <18 mmol/L. HHS requires ≥600 mg/dL, effective osmolality >300 mOsm/kg, ketones <3.0, and pH ≥7.3.
+
+<p class="section-sources">Sources: <a href="?chapter=99#p1583">Hazzard pp. 1583–1585</a> (<a href="?chapter=99#book-table-99-14">Table 99-14</a>, <a href="?chapter=99#book-table-99-15">Table 99-15</a>) · Harrison 22e (p. 3219) · ADA Standards of Care 2026 (§6) · ADA and European Association for the Study of Diabetes (EASD) Hyperglycemic Crises Consensus Report (2024)</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-ab8aa14b6cb35dc299bb7f20,mcq-120672035ba2e91f922d8ff3,mcq-2e8b0536cb4bfe34d45e5e24,mcq-404df6b6e3e250f64badb08a,mcq-eab9b27c6d0193e1d23c6a83">Asked 5x · 2026, 2025, 2023, 2021</a></p>
 
 ## Long-term care and end-of-life care
 
-**Long-term care and rehabilitation.** Diabetes is very common among nursing-home residents, who have greater disease burden, frailty, cognitive decline, **aspiration pneumonia**, **fecal incontinence**, and heightened **UTI risk from autonomic bladder dysfunction** (requiring intermittent catheterization as needed) than residents without diabetes. Observational studies show better survival at **A1C 8%–9%**, consistent with poor-health targets. Emphasize basic care over stringent A1C, BP, or lipid goals, accounting for non-nurse medication aides, low staffing ratios, and variable meal timing. For insulin-requiring residents with irregular oral intake, give insulin **immediately after eating** to match actual consumption (Hazzard writes short-acting; *ADA 2026 specifies **rapid-acting, not short-acting**, insulin*). Avoid restrictive diets (low-salt, low-cholesterol) that trigger weight loss and mortality; evaluate preventable causes of weight loss (depression, dysphagia, poor dentition, restrictive diets, occult infection), provide safely monitored aerobic and resistance exercise, and protect skin and feet. *(ADA 2026, Recs 13.16–13.17 & Table 13.3: in **T1D**, basal insulin remains life-preserving even without meals to prevent DKA—which can mimic sepsis—with CGM across delivery methods; for **short-term skilled nursing rehabilitation**, avoid A1C reliance and target glucose **100–200 mg/dL [5.6–11.1 mmol/L]** for wound healing; train PALTC staff in CGM/pumps/AID and 4Ms goals; use a standardized **PALTC alert protocol**—**call immediately** for glucose **<70 mg/dL** without delaying treatment, and **call as soon as possible** for **70–100 mg/dL**, **≥2 values >250 mg/dL in 24 hours with clinical change**, **consistently >250 mg/dL in 24 hours**, **consistently >300 mg/dL over 2 consecutive days**, meter-high readings, or acute illness [vomiting, fever, lethargy, poor intake].)*
+### Long-term care and rehabilitation
 
-**Palliative and end-of-life care.** Strict glucose, lipid, and BP targets no longer fit near the end of life (withdrawing statins may be reasonable; *ADA 2026 notes statin withdrawal improved quality of life in a multicenter palliative trial*), yet comfort still demands preventing hypoglycemia and severe symptomatic hyperglycemia (**≥350 mg/dL** causes thirst, dehydration, infections, urinary incontinence, and falls). The **Diabetes UK panel** (Table 99-16 cites the 2013 2nd ed., text notes November 2021 update) recommends a glucose target of **6–15 mmol/L (108–270 mg/dL)** across four prognostic stages *(ADA 2026 Recs 13.18–13.19 prioritize comfort, dignity, and preventing **<70** and **>250 mg/dL** across **3** categories: **stable** [continue plan, no A1C], **organ failure** [reduce hypoglycemic T2D drugs; reduce but do not stop T1D insulin], and **dying** [stopping all T2D drugs is reasonable; small basal insulin in T1D may prevent acute symptoms])*:
-- **Stage A (year-plus prognosis):** Review cardioprotective time to benefit (consider withdrawing/reducing ACE inhibitors/ARBs, aspirin, statins) and lower antiglycemic doses if intake or weight declines.
-- **Stage B (months prognosis):** **Simplify antiglycemic regimens** and **relax dietary restrictions**, especially with poor oral intake.
-- **Stage C (weeks prognosis):** Consider relaxing glucose targets with patients/caregivers and **avoid long-acting sulfonylureas**.
-- **Stage D (final days):** In diet- or metformin-treated T2D, **stop glucose monitoring**; in T2D on other oral agents, GLP-1 injections, or insulin, **stop pills and GLP-1 injections** and consider stopping insulin (if stopped: daily urinalysis → if >2+ glucose check capillary glucose → if >20 mmol/L [360 mg/dL] give 6 units rapid-acting insulin and recheck in 2 hours; if >2 rapid doses/day consider daily glargine). If insulin continues, give **once-daily morning glargine at 25% less than the prior total daily dose**, checking daily after an afternoon snack (↓10%–20% if <8 mmol/L [144 mg/dL]; ↑10%–20% if >20 mmol/L [360 mg/dL]). In **T1D**, continue reduced-dose insulin with the same monitoring.
+Nursing-home residents face higher frailty, cognitive decline, aspiration pneumonia, fecal incontinence, and **autonomic bladder UTIs**. Observational data show better survival at A1C 8% to 9%, favoring basic care over tight goals. Simplify regimens for variable intake and staffing, and give prandial insulin right after meals.
 
-Pages: <a href="?chapter=99#p1585">pp1585–1586</a> · Tested: [June 2025 Q85](?chapter=bank&q=mcq-803bd75b3c3a8ecbbb228d97)
+Avoid restrictive low-salt or low-cholesterol diets that drive weight loss and mortality. Provide safely monitored exercise alongside attentive skin and foot care. Evaluate unexplained weight loss for five reversible triggers:
+
+- Depression or poor oral intake
+- Dysphagia or poor dentition
+- Restrictive diets or occult infection
+
+> Current practice (not the book): Give rapid-acting (not short-acting) postmeal insulin in long-term care and keep T1D basal insulin. Target 100–200 mg/dL in postacute rehabilitation and call immediately for glucose <70 mg/dL.
+
+### Palliative and end-of-life care
+
+Near end of life, strict A1C, blood pressure, and lipid targets lose benefit, and stopping statins is reasonable. Comfort requires preventing hypoglycemia and symptomatic hyperglycemia (**≥350 mg/dL** triggers thirst, dehydration, infections, incontinence, and falls). The Diabetes UK panel sets a 108 to 270 mg/dL (6–15 mmol/L) target across four stages.
+
+| Stage and prognosis | Core management adjustment |
+| --- | --- |
+| Stage A (years) | Review cardioprotective time to benefit, reduce antiglycemics if intake falls |
+| Stage B (months) | Simplify antiglycemic regimens, relax dietary restrictions |
+| Stage C (weeks) | Relax glucose targets with caregivers, avoid long-acting sulfonylureas |
+| Stage D (days) | Stop monitoring on diet or metformin, stop pills and GLP-1 agonists |
+
+If stopping insulin in Stage D, use daily urinalysis and give 6 units rapid-acting insulin above 360 mg/dL. Continuing insulin is mandatory in T1D. Cut prior dose 25% as morning glargine and adjust 10%–20% outside 144–360 mg/dL. Never stop all treatment at a **months prognosis** (Stage B); simplify drugs and relax diets.
+
+> Current practice (not the book): Prioritize comfort and avoid <70 or >250 mg/dL. Stable: skip A1C. Organ failure: cut hypoglycemic T2D drugs. Dying: stop T2D drugs, keeping small T1D basal insulin.
+
+<p class="section-sources">Sources: <a href="?chapter=99#p1585">Hazzard pp. 1585–1586</a> (<a href="?chapter=99#book-table-99-16">Table 99-16</a>) · <a href="https://doi.org/10.2337/dc26-s013">ADA Standards of Care 2026 (§13)</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-803bd75b3c3a8ecbbb228d97">Asked 1x · 2025</a></p>
+
+## Book quirks
+
+- Hazzard defines diabetic kidney disease albuminuria as above 30 mg/g creatinine rather than 30 mg/g or higher (p. 1562).
+- Hazzard states that oral semaglutide was approved for weight loss in 2021, whereas the 2021 weight-management approval was for once-weekly subcutaneous semaglutide 2.4 mg (p. 1575).
+- Text states that only insulin and sulfonylureas pose significant hypoglycemia risk, whereas Tables 99-6 and 99-11 also include meglitinides (p. 1576).
+- Table 99-11 misprints dipeptidyl peptidase-4 inhibitors as increasing glucagon secretion, whereas they suppress glucagon secretion as noted in the text (p. 1577).
+- Table 99-11 lists hyperkalemia as a disadvantage of sodium-glucose cotransporter-2 inhibitors, although they do not induce hyperkalemia and lower serious hyperkalemia risk (p. 1578).
+- Table 99-11 advises avoiding sodium-glucose cotransporter-2 inhibitors below an estimated glomerular filtration rate of 25 to 30 mL/min/1.73 m², whereas the text sets a contraindication below 30 and cautions at 30 to 60 (p. 1580).
+- Hazzard states that exenatide is derived from frog skin, whereas it was originally identified in the Gila monster lizard, Heloderma suspectum (p. 1580).
+- Hazzard states that nateglinide can be used in renal insufficiency, whereas nateglinide has renally cleared active metabolites and repaglinide is preferred with caution (p. 1580).
+- Hazzard refers to severe insulin deficiency in hyperosmolar hyperglycemic state, whereas the underlying mechanism is relative insulin deficiency paired with inadequate fluid intake (p. 1585).
+- Table 99-16 cites the 2013 Diabetes UK guideline edition, whereas the accompanying text cites its November 2021 update (p. 1586).
 
 ## Key numbers
 
-**Diagnosis, screening, and epidemiology**
-- Diabetes criteria (no age adjustment; confirmed on a separate day): **A1C ≥6.5%**, **FPG ≥126 mg/dL (7.0 mmol/L)** after **≥8 h** fasting, or **2-h OGTT ≥200 mg/dL (11.1 mmol/L)**; prediabetes: **A1C 5.7%–6.4%**, **FPG 100–125 mg/dL**, or **2-h OGTT 140–199 mg/dL** (<a href="?chapter=99#p1560">p1560</a>). *Asked December 2021.*
-- Current practice (not the book): Random glucose **≥200 mg/dL** with classic symptoms or crisis also diagnoses diabetes; without unequivocal hyperglycemia, confirm with two abnormal results from two different tests (drawn together or separately) or the same test repeated (ADA 2026, Section 2).
-- Screen adults **older than 65** with FPG and/or A1C every **2–3 years**, or **annually** if high-risk (**BMI ≥25 kg/m²**, hypertension **≥140/90 mm Hg**, **HDL <35 mg/dL**, **triglycerides >250 mg/dL**, prior prediabetes) (<a href="?chapter=99#p1561">p1561</a>). *Asked September 2024.*
-- Roughly **90%** of older adults with diabetes have T2D; diabetes **doubles** age-matched mortality; DKD (eGFR **<60 mL/min/1.73 m²** and/or albuminuria **≥30 mg/g** [p1562 prints >30]) affects ~**50%** of diabetics >65, with **5-year** ESRD survival **<40%** (<a href="?chapter=99#p1560">p1560</a>, <a href="?chapter=99#p1562">pp1562</a>–<a href="?chapter=99#p1563">1563</a>).
-- Retinopathy may begin **7 years** before T2D diagnosis; neuropathy affects **50%–70%** of older diabetics; amputation risk is ~**10-fold** higher (<a href="?chapter=99#p1563">p1563</a>, <a href="?chapter=99#p1573">p1573</a>). *Asked June 2025 Basic.*
+### What the exam asked
 
-**Pathophysiology, prevention, and evaluation**
-- Normal aging causes a slight FPG rise but a **more dramatic slowing** of postchallenge glucose return to normal, driven largely by **central adiposity** and reduced PA (<a href="?chapter=99#p1563">pp1563</a>–<a href="?chapter=99#p1564">1564</a>). *Asked June 2026, September 2024.*
-- DPP in adults **>60**: intensive lifestyle (**5%–7%** weight loss) cut progression by **>70%** over **3 years** and delayed onset ~**4 years** over **15 years** (metformin had less effect >60); recommend DPP-like lifestyle for **≥65 with prediabetes** (<a href="?chapter=99#p1565">pp1565</a>–<a href="?chapter=99#p1566">1566</a>). *Asked May 2024, June 2025.*
-- Current practice (not the book): At **21-year** DPPOS follow-up, lifestyle retained benefit (HR **0.76**, median delay **3.5 years**), whereas metformin had no long-term benefit in age **≥60** (*p*-heterogeneity = 0.04; Knowler et al., 2025).
-- Confirm persistent **albuminuria** on **2 of 3 samples** over **3–6 months** (prognostic/response marker); screen neuropathy annually at diagnosis with **128-Hz tuning fork** and **10-g monofilament** (<a href="?chapter=99#p1567">p1567</a>). *Asked September 2024.*
-- Dementia (Alzheimer and vascular) is ~**2-fold** more likely with frontal **executive dysfunction**; screen cognition at diagnosis, **annually** if borderline, or **every 2–3 years** if normal (Endocrine Society interval) (<a href="?chapter=99#p1568">p1568</a>). *Asked September 2024, June 2026, December 2021.*
-- Current practice (not the book): ADA 2026 screens adults **≥65** for cognitive impairment at the **initial visit, annually, and as appropriate** (Rec 13.3); Mini-Cog **<3**, 4AT **≥4**, GDS-5 **≥2**, CFS **≥5**, SARC-F **≥4**, Trail Making B **≥180 s**.
+- **2026:** ADA exercise: ≥150 min/week moderate aerobic over ≥3 days (≤2 consecutive rest days).
+- **2026, 2021:** Healthy adults: A1C <7.5% (7.0%–<7.5% on insulin); screen cognition every 2–3 years (yearly per ADA).
+- **2026, 2025, 2022:** Poor health (nursing care, moderate-severe dementia, ≥2 ADL losses, end-stage): A1C <8.5%, fasting 100–180 mg/dL.
+- **2026:** Normal aging slightly raises fasting glucose and slows postchallenge return without lowering insulin or raising sensitivity.
+- **2026:** Stop metformin at eGFR <30 mL/min/1.73 m².
+- **2026, 2023:** HHS causes severe dehydration and renal injury without ketoacidosis; give fluids and sodium first.
+- **2026:** Autonomic neuropathy causes overflow incontinence and resting tachycardia, not bradycardia or lower-limb sweating.
+- **2026:** SGLT-2 inhibitors do not cause hypomagnesemia (cause volume loss, yeast/UTIs, renal shifts, ketoacidosis).
+- **2025, 2023, 2021:** Hypoglycemia risk rises with autonomic failure, lower glucagon/growth hormone, lower renal insulin clearance, and poor vision.
+- **2025, 2024:** Prediabetes >60–65: DPP lifestyle cut progression >70% over 3 years, beating metformin.
+- **2025:** End-of-life Stage B (months): relax diets and simplify regimens, targeting 108–270 mg/dL.
+- **2025:** Complications precede T2D diagnosis (retinopathy 7 years early, commonest lesion); CN III palsy spares the pupil.
+- **2024:** Screen all adults >65 every 2–3 years (yearly if high-risk).
+- **2024:** Screen T2D complications at diagnosis; albuminuria predicts prognosis and tracks treatment.
+- **2024:** Age-related insulin resistance stems mainly from central adiposity and inactivity.
+- **2024:** Diabetes doubles dementia and impairs frontal-lobe executive function.
+- **2024, 2023:** SGLT-2 inhibitors (start eGFR ≥20) and GLP-1 agonists improve cardiorenal prognosis; DPP-4 inhibitors are neutral.
+- **2024:** Statins benefit CVD within 1–2 years, suiting almost all except end-stage disease.
+- **2023:** Simplify regimens: stop mealtime insulin ≤10 units/dose and add a noninsulin drug like sitagliptin.
+- **2023:** Symptomatic hyperglycemia (weight loss, polyuria, A1C 11%) still warrants once-daily basal insulin in dementia.
+- **2021:** Asymptomatic A1C 6.2% plus nonfasting 184 mg/dL is prediabetes; order fasting glucose or OGTT.
+- **2020:** Healthy ADA 2020 goals: fasting 90–130 mg/dL (150 bedtime), BP <140/90 mm Hg, A1C <7.5%.
+- **2020:** SGLT-2 inhibitors trigger postoperative or fasting euglycemic ketoacidosis; hold 3–4 days preoperatively.
 
-**Goals, vascular prevention, and lifestyle**
-- Endocrine Society A1C ceilings (add **0.5% floor** on insulin, SU, or glinide): **Good <7.5%** (**7.0%–<7.5%**), **Intermediate <8.0%** (**7.5%–<8.0%**), **Poor <8.5%** (**8.0%–<8.5%**) (<a href="?chapter=99#p1571">p1571</a>). *Asked June 2026, June 2025.*
-- Current practice (not the book): ADA 2026 Older Adults: Healthy **A1C <7.0%–7.5%** (TIR **≥70%**, TBR ≤70 **≤4%**), **BP <130/80 mm Hg**; Complex **A1C <8.0%** (TIR **≥50%**, TBR <70 **<1%**), **BP <130/80 mm Hg**; Poor health **avoid A1C reliance** (fasting 100–180, bedtime 110–200 mg/dL), **BP <140/90 mm Hg** (Recs 13.7a–c, 13.9).
-- **Statin** CVD benefit appears in **1–2 years** (**2.5 years** time to benefit in ADA 2026); **aspirin 75–162 mg/day** for secondary prevention; fasting **triglycerides >500 mg/dL** → fish oil and/or fenofibrate (<a href="?chapter=99#p1571">pp1571</a>–<a href="?chapter=99#p1572">1572</a>). *Asked May 2024.*
-- Current practice (not the book): **BPROAD** (2025) SBP **<120 vs <140 mm Hg** cut major CV events (HR **0.79**, 95% CI 0.69–0.90) with more hypotension/hyperkalemia; ADA 2026 Rec 12.22 initial neuropathic pain options are **gabapentinoids, SNRIs, TCAs, and sodium channel blockers** (combinations allowed; **no opioids including tramadol/tapentadol**).
-- A1C–mortality curve is U-shaped (lower risk **6%–9%**); check A1C **≥2×/year** at goal; ADA exercise is **≥150 min/week** moderate aerobic over **≥3 days/week** with **≤2 consecutive rest days**, plus resistance **≥2×/week** (<a href="?chapter=99#p1574">p1574</a>). *Asked June 2026.*
-- Current practice (not the book): Adequate protein **≥0.8 g/kg/day** (ADA 2026 Rec 13.11a) and CGM for **T1D** and **insulin-treated T2D** (Rec 13.5).
+### Must-know thresholds and rules
 
-**Medications, hypoglycemia, crises, and end of life**
-- **Metformin** is contraindicated at **eGFR <30 mL/min/1.73 m²** (<a href="?chapter=99#p1576">p1576</a>). *Asked June 2026.*
-- **SGLT-2 inhibitors** block **90%** of proximal tubular glucose reabsorption, improve CVD/HF/CKD outcomes, and risk volume depletion, genital yeast/UTIs, rare DKA, and canagliflozin fractures (NOT hypomagnesemia or hyperkalemia; book avoids eGFR <25–30) (<a href="?chapter=99#p1578">p1578</a>, <a href="?chapter=99#p1580">p1580</a>). *Asked May 2024, June 2023, 2020, June 2026 Basic.*
-- Current practice (not the book): Start **SGLT2 inhibitor** in T2D+CKD at **eGFR ≥20** and continue <20 until intolerance/dialysis (ADA 2026 S11; KDIGO 2024); include **SGLT2 inhibitor and/or GLP-1 receptor agonist irrespective of glycemia** in ASCVD/HF/CKD (ADA 2026 Rec 13.14d); annual **vitamin B12** after >4 years on metformin; avoid sulfonylureas as 1st/2nd-line (AGS Beers 2023).
-- Start basal insulin at **0.1–0.2 units/kg/day** (glargine **10–20 units** daily) and titrate **2–5 units q3–5d (q7d long-acting)**; glargine U-100 lasts **20–>24 h**, U-300 **28–36 h**, degludec **>40 h** (<a href="?chapter=99#p1579">p1579</a>, <a href="?chapter=99#p1581">pp1581</a>–<a href="?chapter=99#p1582">1582</a>).
-- Current practice (not the book): ADA 2026 insulin simplification shifts basal to **morning** (fasting **90–150 mg/dL**), converts premix to **70% morning basal**, stops prandial **≤10 units/dose** (or halves **>10 units/dose**) plus a noninsulin agent (metformin if eGFR ≥45), and **never** uses rapid/short insulin at bedtime. *Asked June 2023.*
-- Hypoglycemia ED visits peak at **≥75 years** (~**3-fold** ages 45–64); **renal insufficiency** reduces insulin clearance (<a href="?chapter=99#p1584">p1584</a>). *Asked June 2025, December 2021, June 2023 Basic.*
-- **HHS** features severe volume depletion and renal insufficiency without ketoacidosis—prioritize **volume and sodium replacement** plus the precipitant alongside insulin (<a href="?chapter=99#p1585">p1585</a>). *Asked June 2026 Basic, June 2023 Basic.*
-- Current practice (not the book): 2024 consensus—**DKA**: glucose ≥200 mg/dL (or prior DM), β-hydroxybutyrate ≥3.0 mmol/L (urine ≥2+), pH <7.3 and/or HCO₃ <18; **HHS**: glucose ≥600 mg/dL, effective osmolality >300 (total >320) mOsm/kg, β-hydroxybutyrate <3.0 (urine <2+), pH ≥7.3 and HCO₃ ≥15.
-- Nursing-home observational survival is better at **A1C 8%–9%**; end-of-life glucose target is **6–15 mmol/L (108–270 mg/dL)**, and **Stage B (months)** simplifies regimens and **relaxes dietary restrictions** (<a href="?chapter=99#p1585">pp1585</a>–<a href="?chapter=99#p1586">1586</a>). *Asked June 2025.*
+Diagnostic cutoffs apply at all ages: A1C ≥6.5%, fasting ≥126, 2-hour ≥200, or random ≥200 mg/dL with symptoms. Prediabetes is A1C 5.7%–6.4%, fasting 100–125, or 2-hour 140–199 mg/dL. Confirm albuminuria on 2 of 3 samples over 3–6 months.
+
+| Brief ADA screen | Cutoff |
+| --- | --- |
+| Mini-Cog / 4AT / GDS-5 | <3 / ≥4 / ≥2 |
+| CFS / SARC-F / Trail Making B | ≥5 / ≥4 / ≥180 s |
+
+Current practice targets BP <130/80 mm Hg in healthy/complex adults (<140/90 in poor health). CGM time in range is ≥70% (healthy) or ≥50% (complex). Give ≥0.8 g/kg/day protein, check B12 yearly after >4 years metformin, and start SGLT-2 inhibitors at eGFR ≥20.
+
+| Parameter | Book cutoff | Current practice |
+| --- | --- | --- |
+| Bedtime (Good/Interm/Poor) | 90–150 / 100–180 / 110–200 | 80–180 / 100–180 / 110–200 mg/dL |
+| Bedtime on hypo drug | 100–180 / 150–180 / 150–250 | Drop A1C reliance in poor health |
+| CGM <70 mg/dL | Not in book | ≤4% (healthy) / <1% (complex) |
+| End-of-life target | 108–270 mg/dL (Stages A–D) | Prevent <70 or >250 mg/dL |
+| DKA vs HHS | Confirm ketones, rule out lactic | DKA pH <7.3, ketones ≥3.0; HHS ≥600, >300 mOsm/kg |
+
+| Agent | Dose or kinetics | Renal and safety rule |
+| --- | --- | --- |
+| Metformin | 500–1,000 mg BID (ER 500–2,000 daily, max 2,500) | Contraindicated eGFR <30, reduce 30–45 |
+| SGLT-2 & DPP-4 | Empagliflozin 10–25, dapagliflozin 5–10, canagliflozin 100–300, sitagliptin 100, linagliptin 5 mg | Linagliptin needs no renal change |
+| Sulfonylureas & others | Glipizide 2.5–10, pioglitazone 15–45, repaglinide 0.5–4, nateglinide 60–120 mg | Avoid glyburide, repaglinide + gemfibrozil |
+| Basal & rapid insulin | Glargine U-100 >24h, U-300 28–36h, degludec >40h, NPH peak 4–12h, rapid 5–15m | Start 0.1–0.2 U/kg/d, premix 70% morning basal |
+
+<p class="section-sources">Sources: <a href="?chapter=99#p1560">Hazzard p. 1560</a> · <a href="?chapter=99#p1563">p. 1563</a> · <a href="?chapter=99#p1567">p. 1567</a> · <a href="?chapter=99#p1571">p. 1571</a> · <a href="?chapter=99#p1574">p. 1574</a> · <a href="?chapter=99#p1577">pp. 1577–1582</a> · <a href="?chapter=99#p1584">pp. 1584–1586</a> · ADA Standards of Care 2026</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-538cb2dab0c6ea72540a81e9,mcq-2d103bb25f66fd57f375f554,mcq-ab8aa14b6cb35dc299bb7f20,mcq-37b56e13ad45cb6e9d57eec9,mcq-2c6e1f31c4d665fa00c72e98,mcq-25bc482e2e15dfa244621080,mcq-05fcd2cc3d52e4ec75c5cf4b,mcq-00447e6d3dddf948ba023322,mcq-d3d6c26e0d495cd5b61653e7,mcq-803bd75b3c3a8ecbbb228d97,mcq-dfd19ed053a8fd2e83f6dd49,mcq-4521ba287fc28c4115f1d742,mcq-120672035ba2e91f922d8ff3,mcq-e8ffe5e4732e7d63293662ad,mcq-c2279ef45642c96c7994044f,mcq-f705217fdbb945bd5ee28a3c,mcq-fb7008659f533ecc9b813801,mcq-2d266bac558345e208370988,mcq-2816a676311ac49e2dafcfb5,mcq-f603c1f000f2b50035e3edce,mcq-2e8b0536cb4bfe34d45e5e24,mcq-404df6b6e3e250f64badb08a,mcq-8180581eed958ca16d78940c,mcq-e3682940da67f696841ee7d2,mcq-7df358e819f02b4a8d3dd0d7,mcq-56a18f5157de81e337b3769d,mcq-5e41e7a32048963dcee0a671,mcq-eab9b27c6d0193e1d23c6a83,mcq-90bbae3292be580263244c30,mcq-1b9947447ef263b529e44bd0,mcq-04182e576b08982e7e75a1af">Asked 31x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
 
-**איך מתרגמים את המעקב לביקור בקהילה.** משרד הבריאות מתאר ארבע דרכים לאבחון סוכרת. הן כוללות HbA1c של 6.5% ומעלה, גלוקוז בצום של שמונה שעות מ־126 מ״ג/ד״ל, שעתיים אחרי העמסת 75 גרם מ־200, או גלוקוז אקראי מ־200 עם תסמינים אופייניים או משבר. בבדיקת הרגליים האחות בודקת את העור ואת התחושה ומדריכה לגבי טיפול בכפות הרגליים. רופא עיניים בודק את קרקעית העין, ודיאטנית מתאימה תפריט ופעילות. [משרד הבריאות, סוכרת סוג 2, 09.10.2024, סעיפי האבחון והמעקב](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/diabetes-type-2/)
+**איך מתרגמים את המעקב לביקור בקהילה.** משרד הבריאות מתאר ארבע דרכים לאבחון סוכרת. הן כוללות המוגלובין מסוכרר (HbA1c) של 6.5% ומעלה, גלוקוז בצום של שמונה שעות מ־126 מ״ג/ד״ל, שעתיים אחרי העמסת 75 גרם מ־200, או גלוקוז אקראי מ־200 עם תסמינים אופייניים או משבר. בבדיקת הרגליים האחות בודקת את העור ואת התחושה ומדריכה לגבי טיפול בכפות הרגליים. רופא עיניים בודק את קרקעית העין, ודיאטנית מתאימה תפריט ופעילות.
 
-**כשהתיאבון יורד או שהמטופל מחמיץ ארוחות.** מתאימים את זמני הארוחות ואת כמות הפחמימות לטיפול, בודקים ירידה לא רצויה במשקל וסיכון לאובדן שריר ומשלבים חלבון לאורך היום. כאשר הגלוקוז מתחת ל־70 מ״ג/ד״ל והאדם ער ויכול לבלוע בבטחה, ההנחיה היא בדרך כלל 15 גרם פחמימה מהירת ספיגה, בדיקה לאחר 15 דקות וחזרה על הטיפול אם הערך עדיין נמוך. בהפרעה בהכרה או בבליעה נמנעים ממתן דרך הפה ומזעיקים עזרה דחופה. אירועים חוזרים מצדיקים התאמה מחדש של התרופות והתזונה. [משרד הבריאות, תזונה וסוכרת בגיל המבוגר, 24.11.2026, סעיפי פחמימות, מסת השריר והיפוגליקמיה](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/nutrition-and-diabetes/)
+**כשהתיאבון יורד או שהמטופל מחמיץ ארוחות.** מתאימים את זמני הארוחות ואת כמות הפחמימות לטיפול, בודקים ירידה לא רצויה במשקל וסיכון לאובדן שריר ומשלבים חלבון לאורך היום. כאשר הגלוקוז מתחת ל־70 מ״ג/ד״ל והאדם ער ויכול לבלוע בבטחה, ההנחיה היא בדרך כלל 15 גרם פחמימה מהירת ספיגה, בדיקה לאחר 15 דקות וחזרה על הטיפול אם הערך עדיין נמוך. בהפרעה בהכרה או בבליעה נמנעים ממתן דרך הפה ומזעיקים עזרה דחופה. אירועים חוזרים מצדיקים התאמה מחדש של התרופות והתזונה.
+
+<p class="section-sources">מקורות: <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/diabetes-type-2/">משרד הבריאות, סוכרת סוג 2 (09.10.2024)</a> · <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/nutrition-and-diabetes/">משרד הבריאות, תזונה וסוכרת בגיל המבוגר (24.11.2026)</a></p>
 
 ## Test yourself
 
@@ -243,35 +571,95 @@ Pages: <a href="?chapter=99#p1585">pp1585–1586</a> · Tested: [June 2025 Q85](
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-1b9947447ef263b529e44bd0"><span>2020 Q62</span> ADA 2020 healthy-tier glycemic and blood pressure targets</a></p>
 
-<details class="study-self-check" data-check-key="99s:recall-16"><summary>What share of older adults with diabetes have type 2 diabetes, and how does diabetes affect mortality and amputation risk in late life?</summary>Approximately <strong>90%</strong> of older adults with diabetes have type 2 diabetes (<a href="?chapter=99#p1560">p1560</a>); diabetes roughly <strong>doubles</strong> age-matched all-cause mortality and raises lower-extremity amputation risk about <strong>10-fold</strong> compared with older adults without diabetes (<a href="?chapter=99#p1562">pp1562</a>–<a href="?chapter=99#p1563">1563</a>).</details>
+<details class="study-self-check" data-check-key="99s:recall-16"><summary>What share of older adults with diabetes have type 2 diabetes, and how does diabetes affect mortality and amputation risk in late life?</summary>
 
-<details class="study-self-check" data-check-key="99s:recall-2"><summary>What eGFR and albuminuria values usually define diabetic kidney disease, and how is persistent albuminuria confirmed?</summary>Diabetic kidney disease is usually defined by an eGFR <strong>below 60 mL/min/1.73 m²</strong>, albuminuria <strong>30 mg/g creatinine or more</strong> (p1562 prints above 30 mg/g; p1567 sets normal below 30 mg/g), or both; confirm persistent elevation on <strong>2 of 3 samples over 3 to 6 months</strong> (<a href="?chapter=99#p1562">p1562</a>, <a href="?chapter=99#p1567">p1567</a>).</details>
+<strong>About 90% have type 2 diabetes</strong>, doubling age-matched all-cause mortality and raising lower-extremity amputation risk ~10-fold due to vascular and neuropathic injury. (<a href="?chapter=99#p1560">p1560</a>)
 
-<details class="study-self-check" data-check-key="99s:recall-3"><summary>Which guideline provides Hazzard's Good, Intermediate, and Poor health glycemic framework, and what are the A1C ceilings and floors?</summary>The <strong>2019 Endocrine Society guideline</strong> (mirrored by ADA 2021): without hypoglycemia-risk drugs, A1C ceilings are <strong>below 7.5%</strong> (Good), <strong>below 8.0%</strong> (Intermediate), and <strong>below 8.5%</strong> (Poor); with insulin, a sulfonylurea, or a glinide, add a <strong>0.5% floor</strong> (<strong>7.0% to below 7.5%</strong>, <strong>7.5% to below 8.0%</strong>, <strong>8.0% to below 8.5%</strong>) (<a href="?chapter=99#p1570">pp1570</a>–<a href="?chapter=99#p1571">1571</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="99s:recall-4"><summary>Which sulfonylurea does Hazzard single out as not recommended in older adults, and what do the 2023 AGS Beers Criteria advise?</summary><strong>Glyburide</strong> is not recommended because of its long half-life and prolonged hypoglycemia risk (<a href="?chapter=99#p1579">p1579</a>); the 2023 AGS Beers Criteria advise avoiding <strong>all sulfonylureas</strong> as first- or second-line therapy unless substantial barriers preclude safer agents, preferring a short-acting agent such as glipizide over glyburide or glimepiride if one is needed.</details>
+<details class="study-self-check" data-check-key="99s:recall-2"><summary>What eGFR and albuminuria values usually define diabetic kidney disease, and how is persistent albuminuria confirmed?</summary>
 
-<details class="study-self-check" data-check-key="99s:recall-5"><summary>How should discordant diabetes diagnostic tests (for example, A1C 6.6% with FPG 114 mg/dL) be resolved in an asymptomatic older adult?</summary>Unless clear hyperglycemic symptoms are present, verify with two diagnostic tests and <strong>repeat the test whose result exceeded the diagnostic threshold</strong>—here, repeat the A1C, confirming diabetes if again <strong>6.5% or higher</strong> (<a href="?chapter=99#p1561">p1561</a>).</details>
+<strong>eGFR &lt;60 mL/min/1.73 m² or albuminuria ≥30 mg/g creatinine</strong>, confirmed on 2 of 3 samples over 3–6 months to exclude transient elevation. (<a href="?chapter=99#p1562">p1562</a>)
 
-<details class="study-self-check" data-check-key="99s:recall-6"><summary>How does normal aging alter fasting versus postchallenge plasma glucose, and what primarily drives age-related insulin resistance?</summary>Fasting plasma glucose rises only slightly with normal aging, whereas the <strong>return of glucose to normal after an oral glucose challenge slows much more dramatically</strong> (<a href="?chapter=99#p1563">p1563</a>); age-related insulin resistance is largely accounted for by <strong>increased central body adiposity</strong> and reduced physical activity (<a href="?chapter=99#p1564">p1564</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="99s:recall-7"><summary>In the Diabetes Prevention Program, how did intensive lifestyle intervention compare with metformin in participants older than 60 years?</summary>Intensive lifestyle intervention (with only <strong>5%–7%</strong> weight loss) reduced progression to type 2 diabetes by <strong>more than 70%</strong> over 3 years—more effective than in younger adults—and delayed onset by about <strong>4 years</strong> over 15 years, whereas <strong>metformin had somewhat less effect</strong> after age 60 (<a href="?chapter=99#p1565">pp1565</a>–<a href="?chapter=99#p1566">1566</a>).</details>
+<details class="study-self-check" data-check-key="99s:recall-3"><summary>Which guideline provides Hazzard's Good, Intermediate, and Poor health glycemic framework, and what are the A1C ceilings and floors?</summary>
 
-<details class="study-self-check" data-check-key="99s:recall-8"><summary>Which cognitive domain is prominently impaired in diabetes, and how do the Endocrine Society and ADA cognitive screening schedules differ?</summary>Diabetes roughly doubles dementia risk (Alzheimer and vascular) and frequently impairs <strong>frontal-lobe executive function</strong> (planning, organization, reasoning, problem solving); Hazzard cites screening at diagnosis, then <strong>annually if borderline or every 2–3 years if normal</strong> (2019 Endocrine Society interval), whereas ADA 2026 screens adults ≥65 at the <strong>initial visit, annually, and as appropriate</strong> (<a href="?chapter=99#p1568">p1568</a>).</details>
+<strong>2019 Endocrine Society</strong>: A1C &lt;7.5% (Good), &lt;8.0% (Intermediate), &lt;8.5% (Poor); add 0.5% floors (7.0%, 7.5%, 8.0%) on insulin, sulfonylureas, or glinides to prevent hypoglycemia. (<a href="?chapter=99#p1570">pp1570</a>)
 
-<details class="study-self-check" data-check-key="99s:recall-9"><summary>Why are statins recommended for most older adults with diabetes, and how has the blood pressure target shifted in ADA 2026?</summary>Statin cardiovascular benefit appears within <strong>1 to 2 years</strong> (estimated time to benefit 2.5 years in ADA 2026), justifying use except in end-stage disease with very limited life expectancy (<a href="?chapter=99#p1571">p1571</a>); Hazzard cites <strong>below 140/90 mm Hg</strong> for most older adults (<a href="?chapter=99#p1572">p1572</a>), whereas ADA 2026 sets <strong>below 130/80 mm Hg</strong> when safely achievable (relaxed, e.g., below 140/90 mm Hg, in poor health).</details>
+</details>
 
-<details class="study-self-check" data-check-key="99s:recall-10"><summary>Which diabetic neuropathic pain drug classes are recommended as initial therapy in Hazzard versus ADA 2026?</summary>Hazzard (2021 ADA) lists <strong>pregabalin, gabapentin, and duloxetine</strong> as initial therapy (<a href="?chapter=99#p1573">p1573</a>); ADA 2026 (Rec 12.22) recommends <strong>gabapentinoids, SNRIs, tricyclic antidepressants, and sodium channel blockers</strong> as initial options, allows <strong>combinations</strong> for added relief, and advises <strong>against opioids including tramadol and tapentadol</strong> except in rare circumstances.</details>
+<details class="study-self-check" data-check-key="99s:recall-4"><summary>Which sulfonylurea does Hazzard single out as not recommended in older adults, and what do the 2023 AGS Beers Criteria advise?</summary>
 
-<details class="study-self-check" data-check-key="99s:recall-11"><summary>What is the ADA weekly physical activity prescription for older adults with diabetes?</summary>At least <strong>150 minutes per week</strong> of moderate-intensity aerobic activity spread over <strong>at least 3 days per week</strong> with <strong>no more than 2 consecutive days</strong> without exercise, plus <strong>resistance training at least twice weekly</strong> and flexibility and balance exercises (<a href="?chapter=99#p1574">p1574</a>).</details>
+<strong>Avoid glyburide</strong>; 2023 AGS Beers avoids first/second-line sulfonylureas unless safer agents are precluded, preferring short-acting glipizide over glyburide/glimepiride to prevent prolonged hypoglycemia. (<a href="?chapter=99#p1579">p1579</a>)
 
-<details class="study-self-check" data-check-key="99s:recall-12"><summary>What is the eGFR contraindication for metformin, and how does current practice update SGLT-2 inhibitor eGFR cutoffs in CKD?</summary>Metformin is contraindicated when eGFR is <strong>below 30 mL/min/1.73 m²</strong> (<a href="?chapter=99#p1576">p1576</a>); Hazzard avoids SGLT-2 inhibitors below eGFR 25–30 (<a href="?chapter=99#p1578">p1578</a>, <a href="?chapter=99#p1580">p1580</a>), whereas ADA 2026 and KDIGO 2024 recommend initiating an SGLT2 inhibitor in T2D with CKD at <strong>eGFR ≥20 mL/min/1.73 m²</strong> and continuing it below 20 until intolerance or dialysis.</details>
+</details>
 
-<details class="study-self-check" data-check-key="99s:recall-13"><summary>How does the ADA 2026 insulin simplification algorithm handle morning basal insulin, premixed insulin, and prandial doses ≤10 units versus above 10 units?</summary>Move basal insulin to the <strong>morning</strong> (fasting target 90–150 mg/dL), convert premixed insulin to <strong>70% of total daily dose as morning basal</strong>, <strong>discontinue prandial doses ≤10 units</strong> while adding a noninsulin agent (metformin if eGFR ≥45, else comorbidity-guided), or <strong>halve prandial doses above 10 units</strong> and taper off—and never use rapid- or short-acting insulin at bedtime (compare Hazzard basal initiation on <a href="?chapter=99#p1581">p1581</a>).</details>
+<details class="study-self-check" data-check-key="99s:recall-5"><summary>How should discordant diabetes diagnostic tests (for example, A1C 6.6% with FPG 114 mg/dL) be resolved in an asymptomatic older adult?</summary>
 
-<details class="study-self-check" data-check-key="99s:recall-14"><summary>Which physiologic aging changes and organ impairments increase hypoglycemia risk in older adults with diabetes?</summary>Decreased <strong>β-adrenergic receptor function</strong> and autonomic impairment, reduced <strong>glucagon and growth-hormone</strong> responses (worsened in T2D), <strong>renal insufficiency</strong> reducing renal clearance of insulin and sulfonylureas, severe hepatic failure impairing glucose production, plus cognitive, sensory (vision, hearing), and functional impairments (<a href="?chapter=99#p1584">p1584</a>).</details>
+<strong>Repeat the test above threshold</strong> (here, A1C ≥6.5% confirms diabetes), because asymptomatic diagnosis requires two abnormal tests to avoid false positives. (<a href="?chapter=99#p1561">p1561</a>)
 
-<details class="study-self-check" data-check-key="99s:recall-15"><summary>What distinguishes HHS from DKA in older adults, and what is the management approach for end-of-life Stage B (months prognosis)?</summary><strong>HHS</strong> occurs primarily in older adults with severe volume depletion, hyperosmolality, and renal insufficiency <strong>without ketoacidosis</strong> (prioritize <strong>volume and sodium replacement</strong> and the precipitant alongside insulin; <a href="?chapter=99#p1585">p1585</a>); in end-of-life <strong>Stage B (months prognosis)</strong>, <strong>simplify antiglycemic regimens</strong> and <strong>relax dietary restrictions</strong>, targeting 108–270 mg/dL (<a href="?chapter=99#p1586">p1586</a>).</details>
+</details>
+
+<details class="study-self-check" data-check-key="99s:recall-6"><summary>How does normal aging alter fasting versus postchallenge plasma glucose, and what primarily drives age-related insulin resistance?</summary>
+
+<strong>Fasting glucose rises slightly while postchallenge clearance slows dramatically</strong>, driven mainly by increased central adiposity and reduced physical activity impairing peripheral insulin sensitivity. (<a href="?chapter=99#p1563">p1563</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="99s:recall-7"><summary>In the Diabetes Prevention Program, how did intensive lifestyle intervention compare with metformin in participants older than 60 years?</summary>
+
+<strong>Lifestyle outperformed metformin after 60</strong>: 5%–7% weight loss cut diabetes over 70% (3 years) and delayed onset ~4 years (15 years), boosting insulin sensitivity. (<a href="?chapter=99#p1565">pp1565</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="99s:recall-8"><summary>Which cognitive domain is prominently impaired in diabetes, and how do the Endocrine Society and ADA cognitive screening schedules differ?</summary>
+
+<strong>Frontal-lobe executive function</strong>; 2019 Endocrine Society screens at diagnosis (2–3 years normal, annually borderline), whereas ADA 2026 screens ≥65 initially and annually, safeguarding self-management. (<a href="?chapter=99#p1568">p1568</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="99s:recall-9"><summary>Why are statins recommended for most older adults with diabetes, and how has the blood pressure target shifted in ADA 2026?</summary>
+
+<strong>Statins benefit within 1–2 years</strong> (2.5y, ADA 2026) unless end-stage; BP target tightened from &lt;140/90 to &lt;130/80 mm Hg when safe, reducing vascular events. (<a href="?chapter=99#p1571">p1571</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="99s:recall-10"><summary>Which diabetic neuropathic pain drug classes are recommended as initial therapy in Hazzard versus ADA 2026?</summary>
+
+<strong>Hazzard: pregabalin, gabapentin, duloxetine</strong>; ADA 2026 recommends gabapentinoids, SNRIs, TCAs, or sodium channel blockers (combinations allowed), avoiding opioids/tramadol/tapentadol because toxicity and dependence outweigh benefit. (<a href="?chapter=99#p1573">p1573</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="99s:recall-11"><summary>What is the ADA weekly physical activity prescription for older adults with diabetes?</summary>
+
+<strong>≥150 min/week moderate aerobic</strong> over ≥3 days (≤2 consecutive days off), plus ≥2x/week resistance and flexibility/balance training, improving insulin sensitivity and preventing falls. (<a href="?chapter=99#p1574">p1574</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="99s:recall-12"><summary>What is the eGFR contraindication for metformin, and how does current practice update SGLT-2 inhibitor eGFR cutoffs in CKD?</summary>
+
+<strong>Metformin: contraindicated eGFR &lt;30</strong> mL/min/1.73 m²; ADA/KDIGO initiate SGLT2i at eGFR ≥20 (vs Hazzard 25–30) and continue below 20 until intolerance/dialysis for cardiorenal protection. (<a href="?chapter=99#p1576">p1576</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="99s:recall-13"><summary>How does the ADA 2026 insulin simplification algorithm handle morning basal insulin, premixed insulin, and prandial doses ≤10 units versus above 10 units?</summary>
+
+<strong>Morning basal (90–150 mg/dL)</strong>, premixed to 70% TDD; stop prandial ≤10 U (noninsulin; metformin if eGFR ≥45), halve/taper &gt;10 U, avoid bedtime, preventing hypoglycemia. (<a href="?chapter=99#p1581">p1581</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="99s:recall-14"><summary>Which physiologic aging changes and organ impairments increase hypoglycemia risk in older adults with diabetes?</summary>
+
+<strong>Blunted β-adrenergic/autonomic, glucagon, and growth-hormone responses</strong>, renal insufficiency (insulin/sulfonylurea clearance), severe hepatic failure (glucose production), and cognitive/sensory/functional deficits impair symptom recognition and recovery. (<a href="?chapter=99#p1584">p1584</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="99s:recall-15"><summary>What distinguishes HHS from DKA in older adults, and what is the management approach for end-of-life Stage B (months prognosis)?</summary>
+
+<strong>HHS: severe volume depletion, hyperosmolality, renal insufficiency without ketoacidosis</strong> (treat fluids/sodium, precipitant, insulin); Stage B simplifies regimens and relaxes diet (108–270 mg/dL) for comfort. (<a href="?chapter=99#p1585">p1585</a>)
+
+</details>
 
 Past-exam questions linked to this chapter (31): [June 2026 Q6](?chapter=bank&q=mcq-00447e6d3dddf948ba023322) · [June 2026 Q25](?chapter=bank&q=mcq-05fcd2cc3d52e4ec75c5cf4b) · [June 2026 Q37](?chapter=bank&q=mcq-25bc482e2e15dfa244621080) · [June 2026 Q49](?chapter=bank&q=mcq-2c6e1f31c4d665fa00c72e98) · [June 2026 Q59](?chapter=bank&q=mcq-37b56e13ad45cb6e9d57eec9) · [June 2026 Basic Q104](?chapter=bank&q=mcq-ab8aa14b6cb35dc299bb7f20) · [June 2026 Basic Q126](?chapter=bank&q=mcq-2d103bb25f66fd57f375f554) · [June 2026 Basic Q147](?chapter=bank&q=mcq-538cb2dab0c6ea72540a81e9) · [June 2025 Q18](?chapter=bank&q=mcq-120672035ba2e91f922d8ff3) · [June 2025 Q44](?chapter=bank&q=mcq-4521ba287fc28c4115f1d742) · [June 2025 Q73](?chapter=bank&q=mcq-dfd19ed053a8fd2e83f6dd49) · [June 2025 Q85](?chapter=bank&q=mcq-803bd75b3c3a8ecbbb228d97) · [June 2025 Basic Q107](?chapter=bank&q=mcq-d3d6c26e0d495cd5b61653e7) · [September 2024 Q29](?chapter=bank&q=mcq-fb7008659f533ecc9b813801) · [September 2024 Q45](?chapter=bank&q=mcq-f705217fdbb945bd5ee28a3c) · [September 2024 Q71](?chapter=bank&q=mcq-c2279ef45642c96c7994044f) · [September 2024 Q92](?chapter=bank&q=mcq-e8ffe5e4732e7d63293662ad) · [May 2024 Q1](?chapter=bank&q=mcq-f603c1f000f2b50035e3edce) · [May 2024 Q6](?chapter=bank&q=mcq-2816a676311ac49e2dafcfb5) · [May 2024 Q91](?chapter=bank&q=mcq-2d266bac558345e208370988) · [June 2023 Q24](?chapter=bank&q=mcq-7df358e819f02b4a8d3dd0d7) · [June 2023 Q68](?chapter=bank&q=mcq-e3682940da67f696841ee7d2) · [June 2023 Q70](?chapter=bank&q=mcq-8180581eed958ca16d78940c) · [June 2023 Basic Q114](?chapter=bank&q=mcq-404df6b6e3e250f64badb08a) · [June 2023 Basic Q134](?chapter=bank&q=mcq-2e8b0536cb4bfe34d45e5e24) · [June 2022 Q28](?chapter=bank&q=mcq-56a18f5157de81e337b3769d) · [December 2021 Q32](?chapter=bank&q=mcq-90bbae3292be580263244c30) · [December 2021 Q81](?chapter=bank&q=mcq-eab9b27c6d0193e1d23c6a83) · [December 2021 Q93](?chapter=bank&q=mcq-5e41e7a32048963dcee0a671) · [2020 Q58](?chapter=bank&q=mcq-04182e576b08982e7e75a1af) · [2020 Q62](?chapter=bank&q=mcq-1b9947447ef263b529e44bd0)
 
@@ -283,45 +671,21 @@ Past-exam questions linked to this chapter (31): [June 2026 Q6](?chapter=bank&q=
 <h3 id="hams-ch43">Ham's chapter 43: Diabetes Mellitus</h3>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>How diabetes looks in old age</strong></p>
 <ul>
-<li>Older-onset diabetes differs from the classic types: a thin or mildly viscerally obese habitus, an acute presentation that is often <strong>mixed or lactic acidosis</strong>, low glucose-induced insulin release, only mildly reduced insulin-mediated glucose disposal and <strong>normal fasting hepatic glucose output</strong>. <span class="hams-cite">(Ham's p. 451)</span></li>
-<li>Type 1 disease in an older adult may start slowly and show itself only as poor response to oral agents, with low or undetectable C-peptide; <strong>LADA</strong> carries type 1 antibodies (GAD, insulin, zinc transporter, islet cell) and is recognized mainly by an early need for insulin. <span class="hams-cite">(Ham's p. 451–452)</span></li>
-<li>Up to <strong>30%</strong> of undiagnosed older patients lack the classic polyuria, polydipsia and polyphagia: the renal threshold for glucose rises, thirst is blunted, and the picture may be dehydration, incontinence, dry eyes or mouth, confusion, weight loss or hyperosmolar coma. <span class="hams-cite">(Ham's p. 452)</span></li>
-<li>Differs from Hazzard p. 1561: Ham's screens older adults for diabetes <strong>yearly</strong>; Hazzard (ADA and Endocrine Society) repeats screening every <strong>2 to 3 years</strong> depending on the patient's situation. Up to <strong>30%</strong> of older people with diabetes have a fasting glucose <strong>&lt;126 mg/dL</strong> but a 2-h OGTT <strong>&gt;200 mg/dL</strong>, and most of them have an HbA1C <strong>&lt;7.0%</strong>. <span class="hams-cite">(Ham's p. 452)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Assessment</strong></p>
-<ul>
-<li>Measure blood pressure out of the office too: white-coat hypertension affects about <strong>25%</strong> of patients. <span class="hams-cite">(Ham's p. 452)</span></li>
-<li>About <strong>20%</strong> of older adults with diabetes have impaired autonomic regulation, so check orthostatic blood pressure and pulse <strong>at every visit</strong>; dizziness or falls within <strong>2 h</strong> of a meal call for screening for postprandial hypotension. <span class="hams-cite">(Ham's p. 453)</span></li>
-<li>Autonomic neuropathy can be shown by a fixed R–R interval during the Valsalva maneuver or by the squat test; combined with a prolonged QTc it markedly raises the risk of arrhythmia, syncope and sudden death, and may justify an event monitor or implantable loop recorder. <span class="hams-cite">(Ham's p. 458)</span></li>
-<li>Diabetes or hyperinsulinemia may account for up to <strong>39%</strong> of Alzheimer dementia risk; whether glucose control slows cognitive decline is unproven. <span class="hams-cite">(Ham's p. 459)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Targets by health status</strong></p>
-<ul>
-<li>Ham's table of targets: healthy (few chronic illnesses, intact cognition and function) HbA1C <strong>&lt;7.5%</strong>, fasting <strong>90–130 mg/dL</strong>, BP <strong>&lt;140/90</strong>; complex/intermediate (multiple illnesses, <strong>2+</strong> IADL impairments or mild-moderate cognitive impairment) <strong>&lt;8.0%</strong>, <strong>90–150</strong>, <strong>&lt;140/90</strong>; very complex or poor health (long-term care, end-stage illness, moderate-severe cognitive impairment or <strong>2+</strong> ADL dependencies) <strong>&lt;8.5%</strong> or higher, <strong>100–180</strong>, <strong>&lt;150/90</strong>. The glycemic tiers match Hazzard's framework table for patients not taking insulin, a sulfonylurea or a glinide (Hazzard adds a lower A1C limit for those drugs); the current ADA tiers, with a lower fasting floor and blood-pressure goal for healthy adults, are in the ADA section above. <span class="hams-cite">(Ham's p. 454)</span></li>
-<li>In long-term care the first goal is avoiding hypoglycemia, which is commonest with prandial insulin, sliding-scale-only regimens and sulfonylureas; the ADA target there is <strong>140–180 mg/dL</strong>, as in acute care. (Current ADA targets for long-term care residents are in the Current practice lines above.) <span class="hams-cite">(Ham's p. 459)</span></li>
+<li>Slow type 1 onset shows low C-peptide; <strong>LADA</strong> carries GAD, insulin, zinc-transporter, or islet antibodies and needs early insulin. <span class="hams-cite">(Ham's p. 451–452)</span></li>
+<li>Differs from Hazzard p. 1561: Ham's screens <strong>yearly</strong> rather than every <strong>2 to 3 years</strong>; up to <strong>30%</strong> have fasting glucose <strong>&lt;126 mg/dL</strong> with 2-h OGTT <strong>&gt;200 mg/dL</strong>, most with HbA1C <strong>&lt;7.0%</strong>. <span class="hams-cite">(Ham's p. 452)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Diet and exercise</strong></p>
 <ul>
-<li>Do not cut carbohydrate below <strong>130 g/day</strong>; carbohydrate should supply <strong>45%–65%</strong> of calories. Dietary weight loss in older people with diabetes has been linked to higher mortality, so pursue it cautiously. <span class="hams-cite">(Ham's p. 455)</span></li>
+<li>Keep carbohydrate <strong>≥130 g/day</strong> (<strong>45%–65%</strong> of calories); pursue weight loss cautiously given links to higher mortality. <span class="hams-cite">(Ham's p. 455)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Drug cautions</strong></p>
 <ul>
-<li>Hold metformin before iodinated contrast when eGFR is <strong>under 45</strong>; it is contraindicated below <strong>30</strong> and in states of hypoxemic stress (shock, respiratory failure, acute MI, sepsis) or liver impairment. Metformin prescribing information goes further: stop it at or before iodinated contrast over a wider eGFR band, from <strong>30</strong> to above <strong>45</strong>, and also with liver disease, alcoholism or heart failure or for intra-arterial contrast, rechecking eGFR before restarting. <span class="hams-cite">(Ham's p. 455)</span></li>
-<li>DPP-4 inhibitors: do not combine with GLP-1 receptor agonists; they can cause a severe rash and, with ACE inhibitors, <strong>angioedema</strong>; avoid <strong>saxagliptin</strong> (more heart failure in cardiovascular trials). <span class="hams-cite">(Ham's p. 455–456)</span></li>
-<li>SGLT-2 inhibitors need steady oral intake (euglycemic DKA with fasting or low carbohydrate) and should be <strong>stopped 3 days before surgery</strong> and during illness; they also cause orthostatic hypotension and genital and urinary infections. <span class="hams-cite">(Ham's p. 456–457)</span></li>
-<li>Thiazolidinediones and alpha-glucosidase inhibitors have fallen out of favor in older adults (TZDs: liver dysfunction, heart failure, bone loss and fractures; acarbose and miglitol: flatulence and diarrhea, not for CKD, contraindicated in cirrhosis). <span class="hams-cite">(Ham's p. 455)</span></li>
-<li>When switching from a sulfonylurea to insulin, plan the taper and stop of the sulfonylurea explicitly; watch for nocturnal hypoglycemia on larger basal doses, and if postprandial control is needed prefer a rapid-acting analog (aspart, lispro). <span class="hams-cite">(Ham's p. 457)</span></li>
+<li>Hold metformin before iodinated contrast at eGFR <strong>under 45</strong> (label spans <strong>30</strong> to above <strong>45</strong> or intra-arterial), rechecking eGFR first. <span class="hams-cite">(Ham's p. 455)</span></li>
+<li>Do not combine DPP-4 inhibitors with GLP-1 agonists; watch for <strong>angioedema</strong> with ACE inhibitors and avoid <strong>saxagliptin</strong>. <span class="hams-cite">(Ham's p. 455–456)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Blood pressure and complications</strong></p>
 <ul>
-<li>Lower blood pressure gradually: systolic down by <strong>no more than 20 mm Hg</strong> at first; offer drugs plus behavioral measures within <strong>1 month</strong> for BP <strong>&gt;160/100</strong>. Check creatinine and potassium <strong>1–2 weeks</strong> after starting an ACE inhibitor or ARB, yearly, and after dose increases. Beta-blockers need not be withheld for fear of masking hypoglycemia. <span class="hams-cite">(Ham's p. 457–458)</span></li>
-<li>Differs from Hazzard p. 1572: Ham's recommends a BP goal of <strong>&lt;140/80 mm Hg</strong> if tolerated (lower than 130/80 only for high 10-year cardiovascular risk); Hazzard cites ADA 2021 and Endocrine Society 2019 for <strong>&lt;140/90</strong> in most older people with diabetes. <span class="hams-cite">(Ham's p. 457)</span></li>
-<li>Differs from Hazzard p. 1573: Ham's repeats the dilated eye examination <strong>yearly</strong> at high risk (retinopathy symptoms, glaucoma or cataract, HbA1C <strong>&gt;8%</strong>, type 1 diabetes, BP <strong>&gt;140/80</strong>) and every <strong>2 years</strong> at lower risk, after one at diagnosis by an eye specialist; Hazzard (citing the ADA and the Endocrine Society) recommends an annual comprehensive eye examination by an ophthalmologist. Current ADA guidance also allows a longer interval after normal examinations with glucose at goal. <span class="hams-cite">(Ham's p. 458)</span></li>
-<li>Nephropathy affects <strong>20%–40%</strong> of people with diabetes; screen urine albumin at diagnosis and yearly. Painful neuropathy affects up to <strong>50%</strong> of older people with type 2 diabetes; gabapentin needs renal dose adjustment. <span class="hams-cite">(Ham's p. 458)</span></li>
-<li>Type 2 diabetes raises fracture risk although bone density is higher: the bone is more porous and fragile. <span class="hams-cite">(Ham's p. 458)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Heat and disasters</strong></p>
-<ul>
-<li>Diabetes impairs sweating (microvascular and sweat-gland nerve damage), so heat waves raise the risk of heat illness, dehydration-driven hyperglycemia and acute renal failure, worse with diuretics; give patients a disaster plan with a medication supply and safe storage for insulin and GLP-1 agonists. <span class="hams-cite">(Ham's p. 459)</span></li>
+<li>Lower systolic BP <strong>≤20 mm Hg</strong> initially, treat BP <strong>&gt;160/100</strong> within <strong>1 month</strong>, check creatinine and potassium at <strong>1–2 weeks</strong> on ACE inhibitor or ARB, and keep beta-blockers. <span class="hams-cite">(Ham's p. 457–458)</span></li>
+<li>Differs from Hazzard p. 1572: Ham's targets BP <strong>&lt;140/80 mm Hg</strong> if tolerated (versus <strong>&lt;140/90</strong>), reserving &lt;130/80 for high 10-year cardiovascular risk. <span class="hams-cite">(Ham's p. 457)</span></li>
 </ul>
 </div>

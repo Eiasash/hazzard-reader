@@ -6,94 +6,245 @@ Sexuality remains an important component of health, intimacy, and quality of lif
 
 ## Biopsychosocial framework, communication barriers, and care settings
 
-**What the model frames.** Moving beyond a narrow medical model that views late-life sexuality solely as a casualty of disease, the **interactive biopsychosocial model (IBM)** describes a **bidirectional link** between sexuality and health: illness, aging, surgery, and drugs can impair sexual function (and sex carries risks such as sexually transmitted infections [STIs] or victimization), while intimacy can promote health and aging itself can confer sexual advantages. Health is **jointly produced** across biological, psychological, and social domains by the focal woman and her spouse or intimate partner(s), who contribute assets or liabilities to a shared health endowment over time across **attitude/interest**, **capacity/function**, and **opportunity**.
+The **interactive biopsychosocial model (IBM)** moves beyond disease to frame a bidirectional link between sexuality and health. Illness, aging, surgery, and drugs can impair sexual function. Sexual activity also carries risks such as sexually transmitted infections (STIs) or victimization.
 
-**Why sexual concerns go unspoken.** Because women outlive men—reaching a female life expectancy of **85.9 years** vs **81.4 years** in men in Israel (2025 data; Central Bureau of Statistics [CBS] 344/2026), where only **48%** of women aged ≥65 are married compared with **76%** of men and **31%** of older women are widowed vs **9%** of men (end-2024; CBS 344/2026; at ≥85 years, ~**70%** of women are widowed)—older women far more often face aging, illness, and death without a partner, and healthier married women frequently assume a **caregiver role** that disrupts romantic dynamics. Among sexually inactive heterosexual couples, inactivity is most commonly attributed to the **male partner's health problems**. Older women recognize clear **benefits of aging on sexuality** (partners knowing each other better, less inhibition, more time, fewer distractions, knowing one's own body) and **benefits of sexuality on aging** (better circulation, exercise, endorphins and happiness, relief of arthritic pain, sense of youthfulness and security), alongside detriments (less intense physical response, poor body image, societal prejudice, secrecy, fear of infection or losing respected-elder status). Communication barriers operate on both sides: older women—including those without a partner—value sexual function and **expect physicians to initiate the conversation**, yet feel intimidated, uncomfortable with male or younger doctors, fearful of painful or embarrassing exams, or worried about sexual-orientation bias, while perceiving clinicians as assuming older adults are asexual, viewing them like parents, lacking time or training, or focusing only on disease.
+Conversely, intimacy promotes health, and aging itself confers sexual advantages. The woman and her partner(s) jointly produce health across biological, psychological, and social domains. This occurs through attitude, capacity, and opportunity.
 
-**Special care settings—cognition, long-term care, and palliative care.**
-- **Cognitive impairment:** Among community-dwelling adults with cognitive impairment or dementia, men are more often partnered than women, and **many partnered adults remain sexually active, including into their 80s**. Sexual problems are common, and some engage in obligatory sex or sex without arousal; very few discuss these issues with a clinician. Because **consent capacity waxes and wanes**, clinicians should discuss sexual effects early and include wishes for sexual activity in **advance directives**.
-- **Long-term care institutions:** Residents are less sexually active due to partner scarcity, lack of privacy, dysfunction, and negative staff attitudes. Older **lesbian, gay, bisexual, and transgender (LGBT)** residents face heightened stigma and discrimination where privacy is limited, and cognitive impairment increases vulnerability to exploitation. Human-rights-oriented facilities provide private rooms, train staff to support consensual intimacy, and sensitively address new relationships involving residents with dementia or community-dwelling spouses.
-- **Palliative care:** Serious illness does not remove the wish for closeness. When comfort and intimacy are the patient's primary goals, Hazzard notes that palliation for sexual function may include **offering sex hormone therapy even with a history of an estrogen-sensitive cancer**, as well as alleviating nonhormonal dyspareunia by **timing breakthrough pain medication before sexual activity**.
+Because women outlive men, older women more often face illness and aging without a partner. Healthier married women frequently become caregivers in ways that disrupt romantic intimacy. Among sexually inactive heterosexual couples, inactivity is most commonly attributed to the **male partner's health problems**.
 
-*<a href="?chapter=35#p503">p503</a>–<a href="?chapter=35#p507">p507</a>*
+| Israeli demographic indicator | Women aged ≥65 | Men aged ≥65 |
+|---|---|---|
+| Life expectancy (2025) | 85.9 years | 81.4 years |
+| Married (end-2024) | 48% | 76% |
+| Widowed (end-2024) | 31% (~70% at ≥85 years) | 9% |
+| Living alone (2025) | 32% | 14% |
+
+### Perceived effects and communication barriers
+
+Older women recognize both benefits and detriments of aging and sexuality. Communication barriers also operate on both sides.
+
+- Benefits of aging on sexuality: closer partner knowledge, less inhibition, more time, fewer distractions, and knowing one's own body.
+- Benefits of sexuality on aging: better circulation, exercise, endorphins, arthritic pain relief, and a sense of youthfulness and security.
+- Detriments include less intense physical response, poor body image, societal prejudice, secrecy, infection fear, or losing respected-elder status.
+
+Older women, including unpartnered women, value sexual function and **expect physicians to initiate the conversation**. Patients often feel uncomfortable with male or younger doctors, fear painful exams, or worry about orientation bias. They also perceive clinicians as assuming older adults are asexual or focusing solely on disease.
+
+### Special care settings
+
+Men with cognitive impairment are more often partnered than women. Many partnered adults remain sexually active into their 80s.
+
+Sexual problems are common, yet few patients discuss them with clinicians. Some engage in obligatory sex or sex without arousal. Because **consent capacity fluctuates**, address sexual effects early and include sexual wishes in advance directives.
+
+**Long-term care** residents are less active due to partner scarcity, lack of privacy, dysfunction, and negative staff attitudes. Older lesbian, gay, bisexual, and transgender (LGBT) residents face heightened stigma where privacy is limited. Cognitive impairment also raises exploitation risk. Rights-oriented facilities offer private rooms, train staff for consensual intimacy, and navigate relationships involving dementia or community spouses.
+
+Serious illness in **palliative care** does not end the wish for closeness. When comfort and intimacy are primary goals, clinicians may offer sex hormone therapy. This option applies even with a history of an estrogen-sensitive cancer. Time breakthrough pain medication before sexual activity to ease nonhormonal dyspareunia.
+
+<p class="section-sources">Sources: <a href="?chapter=35#p503">Hazzard p. 503</a>–<a href="?chapter=35#p507">507</a>; <a href="https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf">Central Bureau of Statistics (CBS) 2026</a></p>
 
 ## Sexual partnership, activity, problems, STIs, and violence
 
-**Normative epidemiology and life expectancy.** Partnership is the dominant determinant of late-life sexual activity and falls steeply with age (driven by earlier male mortality), so only a minority of all women in their 80s are sexually active. Always verify the denominator in population graphs: overall partnership rates include all women, whereas activity-among-partnered rates exclude unpartnered women. Among sexually active partnered women, frequency is comparable to younger adults, and masturbation persists regardless of partner status, showing persistent individual desire without a partner. Some married and unmarried partnered women believe their partner has concurrent partners. Same-sex partnership is likely underreported, and lesbian and bisexual older adults are less likely to be partnered or married than heterosexual peers. Sexually active life expectancy is longer for partnered women, and **good health is associated with additional years** of sexually active life.
+Partnership is the dominant determinant of late-life sexual activity. It falls steeply with age due to earlier male mortality. Only a minority of all women in their 80s are sexually active. Always check the denominator: overall rates include all women, whereas activity-among-partnered rates exclude unpartnered women.
 
-**Sexual problems versus bother.** Roughly **half** of sexually active older women report one bothersome sexual problem and nearly **one-third** report two. Far more women **experience** a problem than are **bothered** by it: some remain active for relational closeness despite discomfort, whereas others feel obligated or unable to refuse.
+Among sexually active partnered women, frequency matches younger adults. Masturbation persists regardless of partner status. Some partnered women also believe their partner has concurrent partners.
 
-**Sexually transmitted infections (STIs) and barrier protection.**
-- **Risk profile:** Bacterial STIs (`Chlamydia trachomatis`, `Neisseria gonorrhoeae` [printed *gonorrhea*], syphilis) are relatively uncommon overall in older women (hypoestrogenic cervical epithelium may lower susceptibility), though outbreaks can cluster in residential communities with dense sexually active older populations and cases are often missed because of under-testing. **Viral STIs predominate:** **herpes simplex virus 2 (HSV-2)** seropositivity is higher in older women than older men; persistent **high-risk human papillomavirus (HR-HPV)** leaves under-screened older women at clinically significant risk for cervical cancer and cervical-cancer mortality; and new **human immunodeficiency virus (HIV)** infections occur in older women—mainly via heterosexual transmission across **atrophic vaginal and rectal mucosa** prone to microtears—yet clinicians rarely offer HIV counseling or testing to older women.
-- **Screening, prevention, and treatment:** Few older adults use condoms, often assuming absence of pregnancy risk removes the need. Counsel women with new or multiple partners on single-use **male condoms**, **nitrile female condoms** (useful when an older male partner attains full erection only after coitus begins), and **dental dams** for oral sex, plus nonlatex options for allergy; pair latex condoms with foreplay and **water- or silicone-based lubricants** (never oil, which degrades latex), and **avoid spermicide-coated condoms** (unnecessary postmenopause, shorter shelf-life, urinary tract infection [UTI] risk in younger women). Per the **Centers for Disease Control and Prevention (CDC) 2021 STI guideline**, perform annual chlamydia and gonorrhea screening in older women with new, multiple, or concurrent partners; first-line adult regimens are **doxycycline 100 mg orally twice daily for 7 days** (chlamydia), **ceftriaxone 500 mg intramuscularly once** (`1 g` if weight `≥150 kg`, uncomplicated gonorrhea), **benzathine penicillin G 2.4 million units intramuscularly once** (primary/secondary syphilis; 3 weekly doses for late latent/tertiary with normal cerebrospinal fluid), and episodic or suppressive oral acyclovir, valacyclovir, or famciclovir for symptomatic HSV-2.
+Same-sex partnership is likely underreported. Lesbian and bisexual adults aged ≥50 are less likely to be partnered or married than heterosexual peers. Sexually active life expectancy is longer for partnered women, and **good health adds years** of sexually active life.
 
-**Sexual trauma, intimate partner violence (IPV), and elder sexual abuse.** Lifetime IPV affects **20%–26%** of older women (nearly **40%** severe in one study), and lifetime forced sex and later-life sexual coercion are reported by a minority of older women. **Lack of a partner, cognitive impairment, and institutionalization** heighten risk of later-life sexual abuse and rape. Trauma predisposes to **vaginismus, dyspareunia, anorgasmia, lack of pleasure, and disturbing fantasies**, which respond best to psychotherapy combined with medical care and/or pelvic physical therapy. Although the **Preventive Services Task Force (USPSTF 2025)** recommends IPV screening in reproductive-age women (Grade B) and finds current evidence **insufficient (I statement)** for universal screening of asymptomatic older or vulnerable adults for caregiver abuse, Hazzard advises routine private inquiry at new and annual visits—normalizing the topic, explaining confidentiality and local mandatory-reporting limits, and asking concrete questions on threats, physical harm (*"hit, slapped, kicked, bitten, pushed, shoved"* — *misprinted "licked" on p. 510*), forced sex, disability-specific interference (assistive devices, medicines, toileting), and Elder Abuse Suspicion Index items (access to food, clothes, glasses, hearing aids, care, or unwanted touch)—and maintaining high suspicion in acute care for unexplained injury, recurrent vague visits, acute mental status change, or an interfering companion.
+About **50%** of sexually active older women report one bothersome sexual problem, and nearly one-third report two. Far more women experience a problem than are bothered by it. Some remain active for relational closeness despite discomfort. Others feel obligated or unable to refuse.
 
-*<a href="?chapter=35#p507">p507</a>–<a href="?chapter=35#p510">p510</a>, <a href="?chapter=35#p520">p520</a>*
+### Sexually transmitted infections and protection
+
+Bacterial STIs (*Chlamydia trachomatis*, *Neisseria gonorrhoeae*, syphilis) are relatively uncommon overall in older women. Hypoestrogenic cervical epithelium may lower susceptibility. Still, outbreaks cluster in residential communities, and cases are often missed.
+
+**Viral STIs predominate.** Herpes simplex virus 2 (HSV-2) seropositivity is higher in older women than older men. Persistent high-risk human papillomavirus (HR-HPV) raises cervical cancer mortality risk in under-screened women. New human immunodeficiency virus (HIV) infections spread mainly heterosexually across atrophic vaginal and rectal mucosa prone to microtears.
+
+Few older adults use condoms because pregnancy risk is absent. Counsel women with new or multiple partners on **barrier protection** options. Pair latex condoms with foreplay and water- or silicone-based lubricants, never oil, which degrades latex.
+
+- Single-use male condoms, or nonlatex condoms for latex allergy
+- Nitrile female condoms, useful when full erection occurs only after penetration begins
+- Dental dams for oral sex
+- Avoid spermicide-coated condoms: unnecessary postmenopause, shorter shelf-life, and urinary tract infection (UTI) risk in younger women
+
+| Infection | Clinical screening and risk note | First-line adult regimen |
+|---|---|---|
+| *Chlamydia trachomatis* | Test women with new, multiple, or concurrent partners | Doxycycline 100 mg orally twice daily for 7 days |
+| *Neisseria gonorrhoeae* | Test women with new, multiple, or concurrent partners | Ceftriaxone 500 mg intramuscularly once (1 g if weight ≥150 kg) for uncomplicated disease |
+| Syphilis | Frequently missed due to under-testing | Benzathine penicillin G 2.4 million units intramuscularly once (primary/secondary); 3 weekly doses for late latent/tertiary with normal cerebrospinal fluid |
+| Symptomatic HSV-2 | Higher seropositivity in older women than older men | Episodic or suppressive oral acyclovir, valacyclovir, or famciclovir |
+
+### Intimate partner violence and abuse screening
+
+Lifetime intimate partner violence (IPV) affects **20%–26%** of older women, with severe abuse in nearly 40%. Lifetime forced sex and later-life coercion affect a minority. Lack of a partner, cognitive impairment, and institutionalization heighten abuse risk.
+
+Trauma predisposes to vaginismus, dyspareunia, anorgasmia, lack of pleasure, and disturbing fantasies. These sequelae respond best to psychotherapy combined with medical care or pelvic physical therapy.
+
+Screen privately at new and annual visits by normalizing the inquiry. State local mandatory-reporting limits, including **Israel Penal Law §368d** for helpless older adults or facility residents.
+
+- Ask about threats, forced sex, and physical harm (*"hit, slapped, kicked, bitten, pushed, shoved"*).
+- Ask about disability-specific interference involving assistive devices, medicines, or toileting.
+- Cover Elder Abuse Suspicion Index items: access to food, clothes, glasses, hearing aids, care, or unwanted touch.
+- In acute care, suspect abuse with unexplained injury, recurrent vague visits, acute mental status change, or an interfering companion.
+
+<p class="section-sources">Sources: <a href="?chapter=35#p507">Hazzard p. 507</a>–<a href="?chapter=35#p510">510</a>, <a href="?chapter=35#p520">520</a></p>
 
 ## Female sexual response models, menopause, and systemic physiology
 
-**Sexual response models and aging partner physiology.** The linear **Masters and Johnson model (1966; Kaplan 1979 added desire)** outlines **excitement, plateau, orgasm, and resolution**, showing three variable female patterns (single/multiple peaks, plateau undulations, gradual rise) versus a uniform single-peak male pattern with a **refractory period**; female orgasm usually requires direct clitoral/periclitoral (and often nipple-areolar) stimulation. Aging causes **"feminization of the male sexual response cycle"**—greater need for tactile foreplay, slower and less rigid erections, longer time to orgasm, and longer refractory periods—so educating couples helps reduce anxiety and shame and can facilitate **simultaneous orgasm**. **Basson's cyclical intimacy-based model (2000)** emphasizes overlapping phases in which **desire may follow rather than precede arousal**; Hazzard's geriatric adaptation adds **partner availability and capacity**, **ability to consent**, and both **sexual** (orgasm, pleasure, relaxation) and **nonsexual satisfaction** (closeness, pleasing partner, fulfilling obligation, exerting control).
+The linear Masters and Johnson model, expanded by Kaplan to include desire, outlines excitement, plateau, orgasm, and resolution. It contrasts three variable female patterns with a uniform single-peak male pattern and refractory period. Female patterns include single or multiple peaks, plateau undulations, and a gradual rise. Female orgasm usually requires direct clitoral or periclitoral stimulation, often paired with nipple-areolar stimulation.
 
-**Menopause, skin aging, neuroendocrine signaling, and genitourinary syndrome of menopause (GSM).** Natural menopause occurs at a median age of **~51 years**, so women commonly spend **more than one-third of life postmenopausal**; **~1 in 5** older women report **surgical menopause** (bilateral oophorectomy, chemotherapy, or pelvic radiation), and bilateral oophorectomy at any age causes an **abrupt, irreversible loss of ovarian androgen production**.
-- **Estrogen, skin collagen, and androgens:** Estrogen preserves skin, subcutaneous, mucosal (vaginal, bladder, rectal), and musculoskeletal integrity, vaginal pH/microflora, nitric oxide synthase-mediated genital blood flow, and sensation. In the skin, estrogen loss drives steep **dermal collagen decline**—**nearly one-third lost in the first 5 postmenopausal years** and ~**2.1%/year** across the 15 years following menopause, governed by postmenopausal duration rather than chronological age (Kamp et al. 2022; Brincat et al. 1987; reversible with estrogen; natural menopause also shifts toward relative androgen excess rather than hypoandrogenism). Endogenous testosterone and dehydroepiandrosterone (DHEA) support libido, arousal, genital sensation, and orgasm, but **serum androgen levels do not predict female sexual function** (and oral estrogen reduces bioavailable testosterone by raising sex hormone–binding globulin [SHBG]).
-- **Central and peripheral mediators:** Centrally, dopamine, norepinephrine, melanocortins, oxytocin, estrogen, and testosterone generally facilitate desire, subjective excitement, or orgasm, whereas **serotonin (5-hydroxytryptamine [5-HT])** and **prolactin** inhibit them; peripherally, **nitric oxide (NO)**, **vasoactive intestinal peptide (VIP)**, prostaglandin E, and cholinergic fibers promote genital vasocongestion while 5-HT inhibits it. *(Book physiology note: Hazzard p. 514 conflates the hypothalamic-pituitary-adrenal [HPA] stress axis with sex-hormone pacing and prints "hypothalamic-pituitary-ovarian access" [sic — axis]; cyclic gonadotropin-releasing hormone [GnRH] pulsatility, ovulation, and menopause are governed by the **hypothalamic-pituitary-ovarian [HPO] / gonadal axis**, whereas the HPA axis mediates stress and adrenal androgen output.)*
-- **GSM presentation and differential diagnosis:** Adopted in 2014, **GSM** encompasses estrogen-deficiency **anatomic changes** (narrowed/shortened vaginal barrel, reduced elasticity, mucosal atrophy, hypopigmentation/erythema, loss of vaginal folds, fragility/fissures/petechiae, thinning/loss of labia minora, reduced mons pubis fat pad, pelvic organ prolapse, urethral eversion/prolapse/atrophy), **physiologic changes** (decreased lubrication and vaginal blood flow, **lower epithelial glycogen and lactobacilli**, and **higher vaginal pH**, predisposing to bacterial vaginitis), and **symptoms** (dryness, burning, itching, dyspareunia, postcoital bleeding, reduced arousal/orgasm, dysuria, urgency/frequency, recurrent UTIs, and worsened urinary/fecal incontinence). Ongoing sexual activity helps preserve vulvovaginal elasticity and pelvic floor tone. **Always examine persistent symptoms or postcoital bleeding** to rule out **contact irritant dermatitis, vulvar dermatoses (e.g., lichen sclerosus), infections, and urogenital dysplasia or cancer**.
+Aging causes **"feminization of the male sexual response cycle"**. Men need greater tactile foreplay, develop slower and less rigid erections, and experience longer orgasm and refractory times. Educating couples eases anxiety and shame and can facilitate simultaneous orgasm.
 
-**Systemic disease and oncology contributors.**
-- **Neurovascular, diabetes, and cardiovascular disease:** Microvascular disease from smoking, hypercholesterolemia, or diabetes impairs clitoral sensation and orgasm; women with diabetes are less likely than men to discuss sex with a physician and more likely to cease sexual activity. Both treated and untreated hypertension lower sexual activity rates, **yet among sexually active older women sexual problem rates are similar across treated hypertensive, untreated hypertensive, and normotensive groups, and no single antihypertensive class consistently causes female sexual dysfunction**—counsel that treating hypertension likely improves overall sexual function and longevity. After **uncomplicated acute myocardial infarction (AMI)**, international cardiology guidelines state sexual activity can resume **within 1 week**; most previously active women resume within 1 year, and **physician counseling is the single most important predictor of resumption**.
-- **Musculoskeletal, gastrointestinal, and cancer survivorship:** Parity, childbirth injury, trauma, obesity (whose independent effect on sexual satisfaction is confounded by body image and chronic illness), and sedentariness weaken pelvic floor muscles; hip arthritis/fracture and osteoporotic vertebral fractures impede the supine "missionary" position (suggest **side-lying** or nonpenetrative sex; endorphin release may ease pain). **Screen all older women who stopped or wish to resume sex after a hiatus for anal (stool/flatus) and urinary incontinence**, as both are frequently overlooked; hemorrhoids bleed (especially with anal sex), meal timing helps borborygmi, and treating constipation (timing sex after bowel movements) relieves constipation-related dyspareunia. Before cancer treatment, counsel **all** women regardless of age or partner status, document **baseline sexual function**, and offer **vaginal dilation therapy** during/after pelvic radiation to preserve vaginal capacity for intimacy and exams; physician discussion significantly reduces sexual avoidance and complex morbidity.
+Basson's cyclical intimacy-based model highlights overlapping phases where desire may follow rather than precede arousal. Hazzard's geriatric adaptation adds partner availability, partner capacity, and consent capacity. It covers sexual satisfaction (orgasm, pleasure, relaxation) and nonsexual satisfaction (closeness, pleasing a partner, obligation, or control).
 
-*<a href="?chapter=35#p511">p511</a>–<a href="?chapter=35#p516">p516</a> · Tested: [December 2021 Q53](?chapter=bank&q=mcq-73968351b84a111fae178765)*
+Natural menopause occurs at a median age of **~51 years**, leaving more than one-third of life postmenopausal. About 1 in 5 older women report surgical menopause from bilateral oophorectomy, chemotherapy, or pelvic radiation. Bilateral oophorectomy at any age causes abrupt, irreversible loss of ovarian androgen production.
+
+### Endocrine and neurovascular physiology
+
+Estrogen preserves skin, vaginal, bladder, and rectal mucosa, musculoskeletal integrity, vaginal pH, microflora, genital blood flow, and sensation. After menopause, **skin collagen declines by nearly one-third in the first 5 years** and ~2.1% yearly over 15 years. Postmenopausal duration drives this loss rather than chronological age, and estrogen reverses it.
+
+Natural menopause shifts toward relative androgen excess rather than hypoandrogenism. Endogenous testosterone and dehydroepiandrosterone (DHEA) support libido, arousal, sensation, and orgasm. Yet serum androgen levels do not predict female sexual function. Oral estrogen lowers bioavailable testosterone by raising sex hormone-binding globulin (SHBG).
+
+Centrally, dopamine, norepinephrine, melanocortins, oxytocin, estrogen, and testosterone generally facilitate desire, excitement, or orgasm. In contrast, **serotonin (5-hydroxytryptamine, 5-HT)** and prolactin inhibit them. Peripherally, nitric oxide (NO), vasoactive intestinal peptide (VIP), prostaglandin E, and cholinergic fibers promote genital vasocongestion. Serotonin inhibits genital vasocongestion.
+
+The hypothalamic-pituitary-ovarian (HPO) axis governs cyclic gonadotropin-releasing hormone (GnRH) pulsatility, ovulation, and menopause. Meanwhile, the hypothalamic-pituitary-adrenal (HPA) axis mediates stress and adrenal androgen output.
+
+### Genitourinary syndrome of menopause and systemic illness
+
+Adopted in 2014, **genitourinary syndrome of menopause (GSM)** groups estrogen-deficiency anatomic, physiologic, and symptomatic changes. Ongoing sexual activity helps preserve vulvovaginal elasticity and pelvic floor tone. Always examine persistent symptoms or postcoital bleeding. Rule out contact irritant dermatitis, vulvar dermatoses such as lichen sclerosus, infections, and urogenital dysplasia or cancer.
+
+| GSM domain | Key features |
+|---|---|
+| Anatomic changes | Narrowed or shortened vaginal barrel, reduced elasticity, mucosal atrophy, loss of vaginal folds, erythema, petechiae, fissures, thinning of labia minora, reduced mons pubis fat, pelvic organ prolapse, urethral eversion or atrophy |
+| Physiologic changes | Reduced lubrication and vaginal blood flow, lower epithelial glycogen and lactobacilli, higher vaginal pH predisposing to bacterial vaginitis |
+| Symptoms | Dryness, burning, itching, dyspareunia, postcoital bleeding, reduced arousal or orgasm, dysuria, urgency or frequency, recurrent UTIs, worsened urinary or fecal incontinence |
+
+Microvascular disease from smoking, hypercholesterolemia, or diabetes impairs clitoral sensation and orgasm. Women with diabetes discuss sex with physicians less often than men and stop sexual activity more often. Both treated and untreated hypertension lower sexual activity rates. Yet active older women show similar problem rates across treated, untreated, and normotensive groups.
+
+No antihypertensive class consistently causes female sexual dysfunction, and treating hypertension likely improves sexual function and longevity. After uncomplicated **acute myocardial infarction (AMI)**, cardiology guidelines state sexual activity can resume within 1 week. Most previously active women resume within 1 year, and physician counseling is the single strongest predictor of resumption.
+
+Parity, childbirth injury, trauma, obesity (confounded by body image and chronic illness), and sedentariness weaken pelvic floor muscles. Hip arthritis, hip fracture, or osteoporotic vertebral fractures impede the supine position. Suggest side-lying or nonpenetrative sex, because endorphins may ease pain.
+
+Screen women stopping or resuming sex after a hiatus for overlooked anal (stool or flatus) and urinary incontinence. Hemorrhoids bleed, especially with anal sex, meal timing reduces borborygmi, and treating constipation relieves constipation-related dyspareunia. Before cancer treatment, counsel all women regardless of age or partner status and document baseline function. Offer vaginal dilation therapy during and after pelvic radiation.
+
+<p class="section-sources">Sources: <a href="?chapter=35#p511">Hazzard p. 511</a>–<a href="?chapter=35#p516">516</a>; Masters & Johnson 1966; Kaplan 1979; Basson 2000; Brincat et al. 1987; Kamp et al. 2022</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-73968351b84a111fae178765">Asked 1x · 2021</a></p>
 
 ## Sexual history-taking, counseling models, and DSM-5 diagnosis
 
-**Initiating the history and counseling frameworks.** Signal openness to sexual minorities with visible cues (nondiscrimination statement or rainbow flag) and add *"Do you have any sexual problems or concerns?"* to intake forms. In a **private** setting, transition naturally from home-safety questions, ask neutrally about partner number and gender (normalizing same-sex and nonmonogamous possibilities), last sexual activity and reasons for stopping, contact types (genital, anal, oral), satisfaction, partner health/problems, forced sex, and STI testing/barriers, and schedule a dedicated follow-up visit if competing issues arise. Structure counseling with **PLISSIT** (**P**ermission → **L**imited **I**nformation → **S**pecific **S**uggestions → **I**ntensive **T**herapy / specialist referral; **Ex-PLISSIT** embeds permission-giving at every stage) and the **Therapeutic Moment** framework (**E**mpathy, **V**alidation, **H**ealing, **E**xpectations, **H**ope).
+Signal openness to sexual minorities with visible cues like a nondiscrimination statement or rainbow flag. Include *"Do you have any sexual problems or concerns?"* on intake forms. In a private setting, transition from home-safety questions to partner number and gender, normalizing same-sex and nonmonogamous possibilities.
 
-**Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5) diagnostic criteria.** The Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5) merged dyspareunia and vaginismus into **genito-pelvic pain/penetration disorder**, and merged hypoactive sexual desire disorder (HSDD) and arousal disorder into **female sexual interest/arousal disorder**.
-- **Shared rules across all three disorders:** duration **`≥~6 months`**; **clinically significant personal distress** (**NOT partner dissatisfaction alone**, unlike pre-1990s criteria); and **not better explained** by a nonsexual mental disorder, severe relationship distress/partner violence, substance/medication, or another medical condition. **Low frequency of sex is NOT a diagnostic criterion.**
-- **Female sexual interest/arousal disorder:** **`≥3 of 6`** manifestations (reduced interest, erotic thoughts/fantasies, initiation/receptivity, excitement/pleasure in ~75%–100% of encounters, response to cues, or genital/nongenital sensations in ~75%–100% of encounters); specify **lifelong/acquired**, **generalized/situational**, and mild/moderate/severe distress.
-- **Female orgasmic disorder:** Marked delay/infrequency/absence or reduced intensity on **~75%–100%** of occasions; specify lifelong/acquired, generalized/situational, **never experienced an orgasm under any situation**, and severity.
-- **Genito-pelvic pain/penetration disorder:** **`≥1 of 4`** persistent/recurrent difficulties (vaginal penetration, marked vulvovaginal/pelvic pain, marked anticipatory fear/anxiety of pain, or marked pelvic floor muscle tensing); specify lifelong/acquired and severity (**NO generalized/situational specifier**).
+Ask about last sexual activity, stopping reasons, contact types (genital, anal, oral), and satisfaction. Also ask about partner health, forced sex, and STI testing. Schedule a dedicated follow-up visit if competing issues arise.
 
-**Distinguishing causes and implicated medications.** Separate primary (lifelong) from secondary psychological, biological, and social/partner drivers. **Treating underlying illnesses** (incontinence, vaginal atrophy, sleep dysfunction, depression) is an essential first step that can offset drug side effects. Drug classes on implicated lists—with limited evidence in older women—include antiepileptics (carbamazepine, phenobarbital, phenytoin, primidone), cardiovascular/antihypertensives (amiodarone, beta-blockers, calcium channel blockers, clonidine, digoxin, hydrochlorothiazide, lipid-lowering agents, methyldopa, prazosin, reserpine, spironolactone — *no class consistently linked in older women*), hormone-affecting drugs (aromatase inhibitors, tamoxifen, raloxifene, cimetidine, spironolactone), histamine type 2 (H2) blockers, exogenous hormones/GnRH agonists, ketoconazole, steroids, opioids, and psychoactive agents (selective serotonin reuptake inhibitors [SSRIs], serotonin-norepinephrine reuptake inhibitors [SNRIs], tricyclic antidepressants [TCAs], monoamine oxidase inhibitors [MAOIs], antipsychotics, benzodiazepines, barbiturates, lithium, amphetamines).
+### Counseling models and DSM-5 diagnosis
 
-*<a href="?chapter=35#p516">p516</a>–<a href="?chapter=35#p521">p521</a>*
+Structure counseling with **PLISSIT**: Permission, Limited Information, Specific Suggestions, and Intensive Therapy or specialist referral. Extended PLISSIT (Ex-PLISSIT) embeds permission-giving at every stage. Pair this with the Therapeutic Moment framework: Empathy, Validation, Healing, Expectations, and Hope.
+
+The Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5) updated female sexual diagnoses. It merged dyspareunia and vaginismus into genito-pelvic pain/penetration disorder. It also merged hypoactive sexual desire disorder (HSDD) and arousal disorder into female sexual interest/arousal disorder.
+
+Across all three disorders, symptoms must last **≥~6 months** and cause clinically significant personal distress, not partner dissatisfaction alone. Exclude nonsexual mental disorders, severe relationship distress, partner violence, substance or medication effects, and other medical conditions. Low sexual frequency alone is not a diagnostic criterion.
+
+| DSM-5 disorder | Diagnostic threshold | Required specifiers |
+|---|---|---|
+| Female sexual interest/arousal disorder | ≥3 of 6 symptoms (reduced interest, erotic thoughts, initiation/receptivity, excitement/pleasure in ~75%–100% of encounters, response to cues, or genital/nongenital sensations in ~75%–100% of encounters) | Lifelong/acquired, generalized/situational, severity |
+| Female orgasmic disorder | Marked delay, infrequency, absence, or reduced intensity on ~75%–100% of occasions | Lifelong/acquired, generalized/situational, never had orgasm under any situation, severity |
+| Genito-pelvic pain/penetration disorder | ≥1 of 4 persistent difficulties (vaginal penetration, marked vulvovaginal/pelvic pain, anticipatory fear/anxiety of pain, or pelvic floor muscle tensing) | Lifelong/acquired, severity (no generalized/situational specifier) |
+
+### Underlying causes and implicated medications
+
+Separate primary (lifelong) causes from secondary psychological, biological, and social or partner drivers. **Treating underlying illnesses** such as incontinence, vaginal atrophy, sleep dysfunction, and depression is an essential first step. Doing so can offset drug side effects, and implicated medication classes (with limited older-woman evidence) are listed below.
+
+| Drug class | Examples and clinical notes |
+|---|---|
+| Antiepileptics | Carbamazepine, phenobarbital, phenytoin, primidone |
+| Cardiovascular and antihypertensives | Amiodarone, beta-blockers, calcium channel blockers, clonidine, digoxin, hydrochlorothiazide, lipid-lowering agents, methyldopa, prazosin, reserpine, spironolactone (no class consistently linked in older women) |
+| Endocrine and gastrointestinal | Aromatase inhibitors, tamoxifen, raloxifene, exogenous hormones, GnRH agonists, cimetidine, histamine type 2 (H2) blockers, ketoconazole, steroids |
+| Analgesics and psychoactive agents | Opioids, selective serotonin reuptake inhibitors (SSRIs), serotonin-norepinephrine reuptake inhibitors (SNRIs), tricyclic antidepressants (TCAs), monoamine oxidase inhibitors (MAOIs), antipsychotics, benzodiazepines, barbiturates, lithium, amphetamines |
+
+<p class="section-sources">Sources: <a href="?chapter=35#p516">Hazzard p. 516</a>–<a href="?chapter=35#p521">521</a></p>
 
 ## Clinical evaluation and tailored management
 
-**Focused assessment and educational pelvic exam.** Gauge personal distress informally (*"How much does this problem bother you?": a lot, somewhat, not at all*) or with **Patient-Reported Outcomes Measurement Information System (PROMIS)** sexual function measures (the Derogatis Female Sexual Distress Scale is not validated in geriatric women). Interview the patient **alone first** (and her partner alone only with her consent) to clarify duration, erotic context, prior treatments, and mutual goals. Perform a skilled, consensual gynecologic exam: a **vulvar cotton-swab test** maps localized vulvar tenderness (specificity questioned), a **hand mirror or diagram** teaches genital anatomy and penetration depth, and **graded vaginal dilators** demonstrate capacity and help women resuming sex after a long hiatus or with post-radiation stenosis, extreme atrophy, or vaginismus.
+Gauge personal distress informally (*"How much does this problem bother you?": a lot, somewhat, not at all*). Alternatively, use **Patient-Reported Outcomes Measurement Information System (PROMIS)** sexual function measures. The Derogatis Female Sexual Distress Scale is not validated in geriatric women.
 
-**Nonhormonal, physical, device, and behavioral management.** Following the American College of Obstetricians and Gynecologists (ACOG) Practice Bulletin No. 213 *(misprinted "2013" on p. 522)* and the 2018 International Menopause Society (IMS) White Paper, combine medical care with **pelvic physical therapy** (effective for dyspareunia with pelvic, abdominal, or low-back components and vaginismus) and **psychotherapy** (cognitive-behavioral therapy [CBT], mindfulness, sensate focus, couples/sex therapy), keeping in mind that few trials enroll women aged ≥65.
-- **Lubricants and moisturizers:** **Lubricants** reduce friction during penetration: *water-based* (inexpensive, latex- and silicone-compatible, best for yeast-prone women, dries quickly/tacky, may contain glycerin/parabens), *silicone-based* (long-lasting, usable in water, latex-compatible, incompatible with silicone/rubber toys, avoid in yeast-prone women), and *oil-based* (long-lasting, suited to masturbation or non-condom sex). **Moisturizers** are applied routinely **2–3 times/week** to hydrate vaginal tissue for several days and are condom-compatible; both pair safely with hormone therapy.
-- A clitoral vacuum pump may improve sensation, lubrication and orgasm in women with microvascular disease. Vaginal lasers for vulvovaginal atrophy lack adequate placebo-controlled evidence and can cause burns, scarring and pain. (NAMS, 2020)
-- **Orgasmic disorder:** Acquired situational orgasmic disorder is most common (often tied to low desire or relational strain). First-line therapy is sensitive **masturbation / "sexual skills training"** (manual or vibrator—respecting limited or no prior masturbation experience in women aged ≥75), vulvar/clitoral anatomy education, psychotherapy, and screening for comorbid **arousal and sleep disorders**.
+Interview the patient alone first, and her partner alone only with her consent. Clarify duration, erotic context, prior treatments, and mutual goals.
 
-**Pharmacotherapy for GSM and breast cancer survivorship safety.**
-- **Local vaginal estrogens:** For moderate-to-severe GSM not relieved by over-the-counter options, **low-dose local vaginal estrogens** are recommended (NAMS 2020/2022) and—contrary to Hazzard p. 523 calling local creams, tablets, and rings "off-label"—**multiple low-dose estradiol products are approved for VVA/dyspareunia** (as detailed in Chapter 36 p. 536): **4 µg** or **10 µg** estradiol vaginal inserts/tablets daily × 2 weeks then twice weekly, **7.5 µg/day** estradiol vaginal ring (Estring, *not* systemic Femring) every **90 days**, or **0.5 g** conjugated equine estrogen (CEE) cream. Routine progestogen is not indicated with low-dose vaginal estrogen (NAMS 2020), though endometrial trials rarely exceed 1 year and any postmenopausal bleeding requires evaluation.
-- **Oral ospemifene and intravaginal prasterone (FDA label safety):** **Oral ospemifene (Osphena, 60 mg orally daily with food)** treats moderate-to-severe dyspareunia/dryness but carries an active **boxed warning for endometrial cancer and cardiovascular disorders (stroke, deep vein thrombosis [DVT])**, is **contraindicated in known or suspected estrogen-dependent neoplasia**, active/prior thromboembolism, and undiagnosed bleeding, **should not be used in known, suspected, or prior breast cancer**, and must not be combined with estrogens/selective estrogen receptor modulators (SERMs), fluconazole, or rifampin (FDA label, 2026). **Intravaginal prasterone / vaginal DHEA (Intrarosa, 6.5 mg daily at bedtime)** has no boxed warning, is **contraindicated in undiagnosed abnormal genital bleeding**, metabolizes to estrogen, and **has not been studied in women with a history of breast cancer** (FDA label, 2026).
-- **Non-palliative breast cancer survivors:** Start with **nonhormonal moisturizers and lubricants first-line** (ACOG 2021 / NAMS 2020); if severe GSM persists, low-dose vaginal estrogen requires individualized shared decision-making **in coordination with the patient's oncologist** (especially cautious on aromatase inhibitors).
+Perform a consensual gynecologic exam. A vulvar cotton-swab test maps localized tenderness, though its specificity is questioned. A hand mirror teaches anatomy and penetration depth. Graded vaginal dilators demonstrate capacity and treat stenosis, extreme atrophy, or vaginismus.
 
-**Pharmacotherapy for sexual interest/arousal disorder and medication-induced dysfunction.** Hormone therapies are not approved for interest/arousal disorder, though relieving painful VVA can secondarily restore desire.
-- **Central desire agents:** Hazzard notes neither flibanserin nor bremelanotide was approved postmenopause. Under updated product labeling, **flibanserin (Addyi, 100 mg orally at bedtime; discontinue after 8 weeks if no improvement)**—a 5-HT1A agonist / 5-HT2A antagonist—was expanded to **postmenopausal women aged `<65 years`** with acquired, generalized HSDD, **but remains explicitly NOT indicated in geriatric patients (aged ≥65 years)**, with a **boxed warning** for hypotension/syncope with **alcohol** (wait ≥2 hours after 1–2 drinks; skip after ≥3 drinks) and **contraindications** for **moderate/strong cytochrome P450 3A4 (CYP3A4) inhibitors** and **hepatic impairment** (FDA Addyi label, Dec 2025). **Bremelanotide (Vyleesi, 1.75 mg subcutaneously ≥45 min pre-sex; max 1 dose/24 h and ≤8 doses/month; stop at 8 weeks if no benefit)**—a melanocortin-4 receptor agonist—remains **premenopausal-only**, is **contraindicated in uncontrolled hypertension or known cardiovascular disease**, and causes transient blood pressure elevation, **nausea (~40%)**, and **focal hyperpigmentation (~1%)** (FDA Vyleesi label, 2026).
-- **Off-label and adjunctive options:** Systematic reviews show **no efficacy for systemic DHEA** in interest/arousal disorder (distinct from local prasterone for VVA). **Transdermal testosterone** improves postmenopausal HSDD modestly (~1 additional satisfying sexual event/month)—identified as its **only evidence-based indication in women** at physiologic premenopausal-range doses, avoiding compounded/injectable/pellet preparations and never diagnosing HSDD by blood testosterone level (2019 Global Consensus)—yet remains **off-label**, carries rare **irreversible virilization** (deepened voice, facial hair), and lacks established **long-term safety in older women**. **Phosphodiesterase (PDE) inhibitors** lack proven benefit or geriatric safety in women. For **SSRI-induced sexual dysfunction**, consider dose reduction/cessation, switching antidepressants, or adding **bupropion**; use **TCAs and anticonvulsants** for vulvovestibulitis cautiously in older women due to exaggerated central nervous system (CNS) adverse effects.
+### Nonpharmacologic care and lubricants
 
-*<a href="?chapter=35#p521">p521</a>–<a href="?chapter=35#p523">p523</a>; <a href="?chapter=36#p536">Ch 36 p536</a>*
+American College of Obstetricians and Gynecologists (ACOG) Practice Bulletin 213 and the International Menopause Society (IMS) White Paper guide care. Combine medical care with **pelvic physical therapy** for vaginismus or dyspareunia with pelvic, abdominal, or low-back components. Psychotherapy includes cognitive-behavioral therapy (CBT), mindfulness, sensate focus, couples therapy, and sex therapy. Note that few trials enroll women aged ≥65.
+
+A clitoral vacuum pump may improve sensation, lubrication, and orgasm in women with microvascular disease. Vaginal lasers for vulvovaginal atrophy (VVA) lack adequate placebo-controlled evidence and can cause burns, scarring, and pain.
+
+| Product type | Properties | Compatibility and cautions |
+|---|---|---|
+| Water-based lubricants | Inexpensive; best for yeast-prone women; dries quickly or feels tacky; may contain glycerin or parabens | Compatible with latex and silicone |
+| Silicone-based lubricants | Long-lasting; usable in water; avoid in yeast-prone women | Compatible with latex; incompatible with silicone or rubber toys |
+| Oil-based lubricants | Long-lasting; suited to masturbation or non-condom sex | Degrades latex condoms |
+| Vaginal moisturizers | Applied 2–3 times weekly to hydrate tissue for several days | Condom-compatible; safe alongside hormone therapy |
+
+### Orgasmic disorder and genitourinary syndrome of menopause
+
+Acquired situational **orgasmic disorder** is most common and often accompanies low desire or relational strain. First-line therapy relies on sensitive masturbation or manual or vibrator sexual skills training. Respect limited prior experience in women aged ≥75. Provide vulvar and clitoral anatomy education, psychotherapy, and screening for comorbid arousal and sleep disorders.
+
+For moderate-to-severe GSM unrelieved by over-the-counter options, **low-dose local vaginal estrogens** are recommended. Give 4 µg or 10 µg estradiol vaginal inserts or tablets daily for 2 weeks, then twice weekly. Another option is a 7.5 µg/day estradiol vaginal ring (Estring, not systemic Femring) every 90 days. A 0.5 g conjugated equine estrogen (CEE) cream is also effective.
+
+Routine progestogen is not indicated with low-dose vaginal estrogen. However, endometrial trials rarely exceed 1 year, and any postmenopausal bleeding requires evaluation. In non-palliative breast cancer survivors, start with nonhormonal moisturizers and lubricants. If severe GSM persists, vaginal estrogen requires shared decision-making with the oncologist, especially during aromatase inhibitor therapy.
+
+### Systemic and intravaginal GSM alternatives
+
+**Oral ospemifene** (60 mg orally daily with food) treats moderate-to-severe dyspareunia or dryness. It carries a boxed warning for endometrial cancer, stroke, and deep vein thrombosis (DVT). Contraindications include known, suspected, or prior breast cancer, estrogen-dependent neoplasia, active or prior thromboembolism, and undiagnosed bleeding. Never combine it with estrogens, selective estrogen receptor modulators (SERMs), fluconazole, or rifampin.
+
+**Intravaginal prasterone** (vaginal DHEA, 6.5 mg daily at bedtime) has no boxed warning. It is contraindicated in undiagnosed abnormal genital bleeding. Prasterone metabolizes to estrogen and has not been studied in women with prior breast cancer.
+
+### Interest, arousal, and off-label therapies
+
+Hormone therapies are not approved for interest/arousal disorder, though relieving painful VVA can secondarily restore desire. Neither **flibanserin** nor bremelanotide is approved for postmenopausal women.
+
+Flibanserin (100 mg orally at bedtime) is a serotonin 1A (5-HT1A) agonist and 5-HT2A antagonist. Stop it after 8 weeks without improvement; it is not indicated in patients aged ≥65 years. It is contraindicated in hepatic impairment or with moderate or strong cytochrome P450 3A4 (CYP3A4) inhibitors. A boxed warning covers alcohol hypotension and syncope: wait ≥2 hours after 1–2 drinks; skip after ≥3.
+
+**Bremelanotide** is a melanocortin-4 receptor agonist restricted to premenopausal women. Inject 1.75 mg subcutaneously ≥45 minutes pre-sex, maximum once per 24 hours and ≤8 doses monthly. Stop at 8 weeks without benefit; it is contraindicated in uncontrolled hypertension or cardiovascular disease. Adverse effects include transient blood pressure elevation, nausea (~40%), and focal hyperpigmentation (~1%).
+
+Systematic reviews show no efficacy for systemic DHEA in interest/arousal disorder. **Transdermal testosterone** modestly improves postmenopausal HSDD (~1 additional satisfying event monthly), its only evidence-based female indication. Use physiologic premenopausal doses, avoid compounded, injectable, or pellet products, and never diagnose HSDD by blood testosterone levels. It remains off-label, lacks established geriatric safety, and carries rare irreversible virilization like deepened voice or facial hair.
+
+### Unproven agents and antidepressant-related dysfunction
+
+Phosphodiesterase (PDE) inhibitors lack proven benefit or geriatric safety in women. For SSRI-induced sexual dysfunction, consider dose reduction, switching antidepressants, or adding bupropion. Use TCAs and anticonvulsants cautiously for vulvovestibulitis because of exaggerated central nervous system (CNS) adverse effects.
+
+<p class="section-sources">Sources: <a href="?chapter=35#p521">Hazzard p. 521</a>–<a href="?chapter=35#p523">523</a>; <a href="?chapter=36#p536">Ch 36 p. 536</a>; IMS White Paper 2018; North American Menopause Society (NAMS) 2020/2022; ACOG 2021; 2019 Global Consensus</p>
+
+## Book quirks
+
+- Hazzard prints Neisseria gonorrhoeae as "gonorrhea" (p. 508–510).
+- Hazzard misprints "kicked" as "licked" in the intimate partner violence screening question on p. 510.
+- Hazzard conflates the hypothalamic-pituitary-adrenal (HPA) stress axis with sex-hormone pacing and prints "hypothalamic-pituitary-ovarian access" for axis on p. 514.
+- Hazzard misprints ACOG Practice Bulletin No. 213 as "2013" on p. 522.
+- Hazzard describes local vaginal estrogen creams, tablets, and rings as "off-label" on p. 523, although multiple low-dose estradiol products are approved for vulvovaginal atrophy and dyspareunia.
 
 ## Key numbers
 
-**Partnership, activity, and cognition**
-- At end-2024, **31%** of Israeli women aged 65 or older were widowed, compared with **9%** of men. Bereavement and the absence of a partner may shape what an older patient wants to discuss. [CBS, 2026](https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf#page=1)
-- Sexually active life expectancy at age 55 (Lindau & Gavrilova, *BMJ* 2010): **~16 years** (partnered women) vs **~10.6 years** (all women overall); good health adds **3–6 years** (<a href="?chapter=35#p507">p507</a>).
+### What the exam asked
+- **2021:** Menopausal estrogen loss drives skin collagen decline by years since menopause, not chronological age.
 
-**Problems, STIs, and violence**
-- Violence/trauma: lifetime intimate partner violence (IPV) **20%–26%** (nearly **40%** severe); lifetime forced sex **9%** (nearly **40%** at age ≤19, **16%** after age 40); sexual coercion since age 55 (women ≥60) = **3%** (<a href="?chapter=35#p510">p510</a>).
+| Number | What it means | Asked? |
+|---|---|---|
+| ~1/3 in first 5 years | Rapid postmenopausal skin collagen loss | 2021 |
+| ~2.1%/year over 15 years | Ongoing postmenopausal skin collagen decline | 2021 |
+| ~51 years | Median age at natural menopause | — |
+| Within 1 week | Resuming sexual activity after uncomplicated AMI | — |
+| ≥6 months | Minimum symptom duration with distress for DSM-5 sexual dysfunction | — |
+| ≥3 of 6 symptoms | Threshold for female sexual interest/arousal disorder | — |
+| 75%–100% of occasions | Frequency needed for arousal or female orgasmic disorder | — |
+| ≥1 of 4 difficulties | Threshold for genito-pelvic pain/penetration disorder | — |
+| 2–3 times/week | First-line nonhormonal vaginal moisturizer schedule | — |
+| 4 µg or 10 µg | Vaginal estradiol daily × 2 weeks, then twice weekly (GSM) | — |
+| 7.5 µg/day every 90 days | Low-dose vaginal estradiol ring schedule | — |
+| 0.5 g vaginally | Conjugated equine estrogen cream dose | — |
+| 6.5 mg at bedtime | Intravaginal prasterone (DHEA); avoid in undiagnosed bleeding | — |
+| 60 mg daily with food | Oral ospemifene; boxed warning for DVT, stroke, endometrial cancer | — |
+| 100 mg at bedtime | Flibanserin; stop at 8 weeks if no benefit; avoid age ≥65 | — |
+| 1.75 mg SC ≥45 min pre-sex | Bremelanotide (max 1/24 h, ≤8/month); premenopausal only | — |
 
-**Menopause, cardiovascular, diagnostic cutoffs, and dosing**
-- Menopause & skin collagen: median natural menopause **~51 years**; **~1 in 5** surgical menopause (<a href="?chapter=35#p513">p513</a>); skin collagen drops **~1/3 in first 5 postmenopausal years** and **~2.1%/year** over 15 postmenopausal years (Kamp 2022) (<a href="?chapter=35#p513">p513</a>). *Asked December 2021.*
-- Uncomplicated acute myocardial infarction (AMI): resume sex **within 1 week** (<a href="?chapter=35#p515">p515</a>).
-- Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5) cutoffs: duration **`≥~6 months`** + personal distress; interest/arousal **`≥3 of 6`** (~75%–100% of encounters for excitement/sensation); orgasmic **~75%–100%** of occasions; genito-pelvic pain/penetration **`≥1 of 4`** (<a href="?chapter=35#p519">p519</a>–<a href="?chapter=35#p520">520</a>).
-- Treatment schedules: vaginal moisturizers **2–3×/week** (<a href="?chapter=35#p522">p522</a>); low-dose vaginal estradiol (**4 µg** or **10 µg**) daily × **2 weeks** then **2×/week**; estradiol ring (**7.5 µg/day**) every **90 days**; intravaginal prasterone **6.5 mg** daily qHS; oral ospemifene **60 mg** daily with food (<a href="?chapter=35#p523">p523</a>; <a href="?chapter=36#p536">Ch 36 p536</a>); flibanserin **100 mg** orally qHS (stop at **8 weeks** if no benefit; FDA label `<65 years` only); bremelanotide **1.75 mg** subcutaneously ≥45 min pre-sex (max **1/24 h**, **`≤8/month`**, premenopausal only) (<a href="?chapter=35#p523">p523</a>).
+<p class="section-sources">Sources: <a href="?chapter=35#p507">Hazzard p. 507–523</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-73968351b84a111fae178765">Asked 1x · 2021</a></p>
 
 ## Israeli context
 
@@ -107,35 +258,95 @@ Sexuality remains an important component of health, intimacy, and quality of lif
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-73968351b84a111fae178765"><span>December 2021 Q53</span> Postmenopausal skin aging and rapid dermal collagen loss in the first 5 years after menopause</a> <a class="study-source-link" href="?chapter=35#p513" aria-label="exam reference, p513">p513</a></p>
 
-<details class="study-self-check" data-check-key="35s:1"><summary>Who should be offered an opportunity to raise a sexual concern?</summary><strong>All older women</strong> regardless of age, partner status, sexual orientation, cognitive status, or illness. Invite discussion privately, normalize the topic, and allow the patient to set priorities (<a href="?chapter=35#p503">p503</a>–<a href="?chapter=35#p504">504</a>, <a href="?chapter=35#p516">p516</a>–<a href="?chapter=35#p517">517</a>).</details>
+<details class="study-self-check" data-check-key="35s:1"><summary>Who should be offered an opportunity to raise a sexual concern?</summary>
 
-<details class="study-self-check" data-check-key="35s:2"><summary>What distinguishes a sexual difficulty from a diagnosable female sexual interest/arousal disorder?</summary>DSM-5 criteria require <strong>at least 3 of 6</strong> specified manifestations persisting for a minimum of approximately <strong>6 months</strong>, causing <strong>clinically significant personal distress</strong> (not partner dissatisfaction alone), and not better explained by another mental disorder, severe relationship distress, medication/substance, or medical condition (<a href="?chapter=35#p519">p519</a>).</details>
+<strong>All older women</strong> regardless of age, partner, orientation, cognition, or illness; private normalized discussion lets patients set priorities. (<a href="?chapter=35#p503">p503</a>)
 
-<details class="study-self-check" data-check-key="35s:3"><summary>How do acquired and lifelong sexual symptoms differ?</summary><strong>Acquired</strong> symptoms begin after a period of relatively normal sexual function, whereas <strong>lifelong</strong> symptoms have been present since the individual first became sexually active (<a href="?chapter=35#p519">p519</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="35s:4"><summary>What distinguishes generalized from situational symptoms, and which DSM-5 disorder omits this specifier?</summary><strong>Generalized</strong> symptoms occur across all types of stimulation, situations, and partners, whereas <strong>situational</strong> symptoms occur only in specific contexts. <strong>Genito-pelvic pain/penetration disorder</strong> uses only lifelong/acquired and severity specifiers—not generalized/situational (<a href="?chapter=35#p519">p519</a>–<a href="?chapter=35#p520">520</a>).</details>
+<details class="study-self-check" data-check-key="35s:2"><summary>What distinguishes a sexual difficulty from a diagnosable female sexual interest/arousal disorder?</summary>
 
-<details class="study-self-check" data-check-key="35s:5"><summary>Which genital and urinary symptoms can accompany genitourinary syndrome of menopause (GSM)?</summary><strong>Genital:</strong> vulvovaginal dryness, irritation, burning, tenderness, itching, dyspareunia, postcoital bleeding, decreased arousal/libido, and orgasm difficulty. <strong>Urinary:</strong> dysuria, frequency, urgency, recurrent urinary tract infections (UTIs), and exacerbated incontinence (<a href="?chapter=35#p513">p513</a>).</details>
+<strong>At least 3 of 6 symptoms for ~6 months</strong> with personal distress (not partner dissatisfaction), excluding substances, relationship, medical, or mental causes. (<a href="?chapter=35#p519">p519</a>)
 
-<details class="study-self-check" data-check-key="35s:6"><summary>Which physiologic and tissue changes explain GSM symptoms after menopause?</summary>Estrogen depletion reduces <strong>vaginal lubrication and blood flow</strong>, lowers <strong>epithelial glycogen and lactobacilli</strong>, and <strong>raises vaginal pH</strong> (promoting bacterial vaginitis), alongside mucosal thinning, loss of vaginal folds, narrowing/shortening of the vaginal barrel, fragility/fissures, and labial thinning (<a href="?chapter=35#p513">p513</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="35s:7"><summary>What alternative diagnoses must be ruled out before attributing persistent genital symptoms or postcoital bleeding to GSM?</summary>Examine to exclude <strong>contact irritant dermatitis</strong>, <strong>vulvar dermatoses</strong> (e.g., lichen sclerosus, lichen planus), <strong>infections</strong>, and <strong>urogenital dysplasia or malignancy</strong> (<a href="?chapter=35#p513">p513</a>, <a href="?chapter=35#p521">p521</a>).</details>
+<details class="study-self-check" data-check-key="35s:3"><summary>How do acquired and lifelong sexual symptoms differ?</summary>
 
-<details class="study-self-check" data-check-key="35s:8"><summary>What are the four steps of PLISSIT, and what does Ex-PLISSIT add?</summary><strong>P</strong>ermission (legitimize concerns), <strong>L</strong>imited <strong>I</strong>nformation (normative/condition-specific education), <strong>S</strong>pecific <strong>S</strong>uggestions (tailored practical steps), and <strong>I</strong>ntensive <strong>T</strong>herapy (specialist referral). <strong>Ex-PLISSIT</strong> embeds permission-giving at every stage of interaction (<a href="?chapter=35#p518">p518</a>).</details>
+<strong>Acquired follows normal function; lifelong starts at first sexual activity</strong>, distinguishing new medical/relational precipitants from baseline dysfunction. (<a href="?chapter=35#p519">p519</a>)
 
-<details class="study-self-check" data-check-key="35s:9"><summary>What can a vulvar cotton-swab examination and hand mirror contribute to evaluating sexual pain?</summary>A <strong>cotton-swab test</strong> maps and quantifies localized vulvar tenderness (although its diagnostic specificity is questioned), while a <strong>hand mirror or diagram</strong> educates the patient on genital anatomy, physical findings, and penetration depth (<a href="?chapter=35#p521">p521</a>–<a href="?chapter=35#p522">522</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="35s:10"><summary>Which nonhormonal and prescription options treat GSM-related painful penetration, and what are the breast-cancer cautions?</summary><strong>Nonhormonal first-line:</strong> lubricants at intercourse, routine moisturizers (<strong>2–3×/week</strong>), pelvic physical therapy, and graded vaginal dilators. <strong>Prescription:</strong> low-dose vaginal estrogen, intravaginal prasterone (<strong>6.5 mg</strong> daily), or oral ospemifene (<strong>60 mg</strong> daily). After breast cancer, start nonhormonal; <strong>ospemifene is contraindicated</strong> in estrogen-dependent neoplasia and not used after breast cancer (boxed warning: endometrial cancer, stroke, DVT), and <strong>prasterone is unstudied</strong> after breast cancer (<a href="?chapter=35#p522">p522</a>–<a href="?chapter=35#p523">523</a>).</details>
+<details class="study-self-check" data-check-key="35s:4"><summary>What distinguishes generalized from situational symptoms, and which DSM-5 disorder omits this specifier?</summary>
 
-<details class="study-self-check" data-check-key="35s:11"><summary>What should be discussed when choosing a lubricant or condom for a postmenopausal woman?</summary>Use <strong>water- or silicone-based lubricants</strong> with latex condoms (<strong>oil-based lubricants degrade latex</strong>; water-based dries quickly and may raise friction unless reapplied; silicone is incompatible with silicone toys). Avoid <strong>spermicide-coated condoms</strong> (unnecessary postmenopause, shorter shelf-life, UTI risk); female condoms do not require a full erection (<a href="?chapter=35#p509">p509</a>, <a href="?chapter=35#p522">p522</a>).</details>
+<strong>Generalized spans all stimulation/partners; situational is selective; genito-pelvic pain/penetration omits it</strong>, retaining only lifelong/acquired and severity specifiers. (<a href="?chapter=35#p519">p519</a>)
 
-<details class="study-self-check" data-check-key="35s:12"><summary>How can treating vulvovaginal atrophy improve sexual desire, and how does local prasterone differ from systemic DHEA?</summary>Although hormone products are not approved for interest/arousal disorder, relieving <strong>VVA-related dyspareunia</strong> can secondarily restore desire and arousal by making sex comfortable. <strong>Intravaginal prasterone</strong> treats VVA dyspareunia locally, whereas systematic reviews show <strong>no efficacy for systemic DHEA</strong> in interest/arousal disorder (<a href="?chapter=35#p523">p523</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="35s:13"><summary>What cautions apply to testosterone therapy for low sexual desire in older women?</summary>Testosterone is <strong>off-label</strong> in women (only evidence-based indication is postmenopausal HSDD at physiologic premenopausal-range doses; <strong>serum testosterone does not diagnose HSDD</strong>), carries rare risk of <strong>irreversible virilization</strong> (deepened voice, facial hair), and lacks established <strong>long-term safety in older women</strong> (<a href="?chapter=35#p513">p513</a>, <a href="?chapter=35#p523">p523</a>).</details>
+<details class="study-self-check" data-check-key="35s:5"><summary>Which genital and urinary symptoms can accompany genitourinary syndrome of menopause (GSM)?</summary>
 
-<details class="study-self-check" data-check-key="35s:14"><summary>How should orgasmic difficulty be evaluated and managed in older women?</summary>Classify <strong>lifelong vs acquired</strong> and <strong>generalized vs situational</strong> (acquired situational is most common, often with low desire or relationship strain). Offer sensitive <strong>masturbation/sexual-skills training</strong> (noting women ≥75 often have less prior experience), clitoral/vulvar anatomy education, psychotherapy, and screening for concurrent <strong>arousal and sleep disorders</strong> (<a href="?chapter=35#p519">p519</a>, <a href="?chapter=35#p523">p523</a>).</details>
+<strong>Dryness, irritation, burning, tenderness, itching, dyspareunia, postcoital bleeding, low arousal/orgasm; dysuria, urgency, frequency, incontinence, recurrent UTIs</strong>, as hypoestrogenism affects urogenital tissues. (<a href="?chapter=35#p513">p513</a>)
 
-<details class="study-self-check" data-check-key="35s:15"><summary>Why and how should clinicians screen older women for intimate partner violence, trauma, or elder sexual abuse?</summary>Lifetime IPV affects <strong>20%–26%</strong> of older women and sexual trauma increases dyspareunia, vaginismus, and anorgasmia; lack of a partner, cognitive impairment, and institutionalization raise later-life abuse risk. Screen <strong>privately</strong>, normalize the topic, state local mandatory-reporting limits, and ask concrete questions on threats, injury, forced sex, and interference with assistive devices or basic care (<a href="?chapter=35#p509">p509</a>–<a href="?chapter=35#p510">510</a>).</details>
+</details>
+
+<details class="study-self-check" data-check-key="35s:6"><summary>Which physiologic and tissue changes explain GSM symptoms after menopause?</summary>
+
+<strong>Estrogen depletion lowers lubrication, blood flow, glycogen, and lactobacilli</strong>, raising pH (vaginitis) while thinning, shortening, narrowing, and fissuring fold-less vulvovaginal mucosa. (<a href="?chapter=35#p513">p513</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="35s:7"><summary>What alternative diagnoses must be ruled out before attributing persistent genital symptoms or postcoital bleeding to GSM?</summary>
+
+<strong>Exclude contact irritant dermatitis, vulvar dermatoses, infections, and urogenital malignancy</strong> (including lichen sclerosus/planus and dysplasia) because they mimic GSM yet require targeted therapy. (<a href="?chapter=35#p513">p513</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="35s:8"><summary>What are the four steps of PLISSIT, and what does Ex-PLISSIT add?</summary>
+
+<strong>Permission, Limited Information, Specific Suggestions, Intensive Therapy; Ex-PLISSIT embeds permission throughout</strong>, pacing education, tailored steps, and specialist referral to patient readiness. (<a href="?chapter=35#p518">p518</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="35s:9"><summary>What can a vulvar cotton-swab examination and hand mirror contribute to evaluating sexual pain?</summary>
+
+<strong>Cotton-swab maps/quantifies vulvar tenderness; mirror teaches anatomy and findings</strong>, despite questioned swab specificity, helping patients understand physical signs and penetration depth. (<a href="?chapter=35#p521">p521</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="35s:10"><summary>Which nonhormonal and prescription options treat GSM-related painful penetration, and what are the breast-cancer cautions?</summary>
+
+<strong>Lubricants, moisturizers 2–3×/week, PT, dilators; low-dose vaginal estrogen, prasterone 6.5 mg, ospemifene 60 mg daily</strong>; breast cancer: start nonhormonal (prasterone unstudied; ospemifene contraindicated, endometrial/stroke/DVT). (<a href="?chapter=35#p522">p522</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="35s:11"><summary>What should be discussed when choosing a lubricant or condom for a postmenopausal woman?</summary>
+
+<strong>Water/silicone lubricants fit latex; skip spermicides</strong> (oil degrades latex, water dries, silicone harms silicone toys, spermicides risk UTIs); female condoms need no full erection. (<a href="?chapter=35#p509">p509</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="35s:12"><summary>How can treating vulvovaginal atrophy improve sexual desire, and how does local prasterone differ from systemic DHEA?</summary>
+
+<strong>Relieving dyspareunia restores desire; local prasterone treats VVA while systemic DHEA lacks efficacy</strong>, because comfortable sex rebuilds arousal (unapproved for interest/arousal disorder). (<a href="?chapter=35#p523">p523</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="35s:13"><summary>What cautions apply to testosterone therapy for low sexual desire in older women?</summary>
+
+<strong>Off-label; evidence supports only postmenopausal HSDD at premenopausal doses</strong>, lacking long-term safety, diagnostic serum levels, and risking rare irreversible virilization (deepened voice, facial hair). (<a href="?chapter=35#p513">p513</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="35s:14"><summary>How should orgasmic difficulty be evaluated and managed in older women?</summary>
+
+<strong>Classify lifelong/acquired, generalized/situational; offer skills/masturbation training, clitoral education, psychotherapy, and arousal/sleep screening</strong>, noting acquired situational predominates and women ≥75 often have less prior experience. (<a href="?chapter=35#p519">p519</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="35s:15"><summary>Why and how should clinicians screen older women for intimate partner violence, trauma, or elder sexual abuse?</summary>
+
+<strong>Screen privately, normalize, note reporting limits, probe threats, forced sex, device/care interference</strong>, as 20%–26% face lifetime IPV (dyspareunia/vaginismus/anorgasmia), especially unpartnered, cognitively impaired, or institutionalized women. (<a href="?chapter=35#p509">p509</a>)
+
+</details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
 
@@ -145,14 +356,12 @@ Sexuality remains an important component of health, intimacy, and quality of lif
 <h3 id="hams-ch28">Ham's chapter 28: Genitourinary Disorders in Older Men and Sexual Health in Older Adults</h3>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Contributors</strong></p>
 <ul>
-<li>Women with insulin-treated diabetes were twice as likely to report lubrication and orgasm difficulty; sexual dysfunction is highest in Sjögren syndrome (<strong>74%</strong>) and systemic sclerosis (<strong>69%</strong>); breast cancer survivors on chemotherapy or aromatase inhibitors are at particular risk. <span class="hams-cite">(Ham's p. 290–291)</span></li>
+<li>Women with insulin-treated diabetes are twice as likely to report lubrication and orgasm difficulty. Sexual dysfunction is highest in Sjögren syndrome (<strong>74%</strong>) and systemic sclerosis (<strong>69%</strong>); breast cancer survivors on chemotherapy or aromatase inhibitors face particular risk. <span class="hams-cite">(Ham's p. 290–291)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>GSM and dyspareunia treatment</strong></p>
 <ul>
-<li>Stepwise GSM: vaginal gels or moisturizers first-line for mild symptoms (NAMS), lubricants first-line in hormone-sensitive cancers; then topical vaginal estrogen for moderate-severe or persistent symptoms: cream <strong>1–2 g</strong> to the lower third of the vagina daily for <strong>2 weeks</strong>, then two to three times weekly. <span class="hams-cite">(Ham's p. 292)</span></li>
-<li>Topical vaginal estrogen also reduces recurrent UTI risk, but has little direct effect on libido. <span class="hams-cite">(Ham's p. 292)</span></li>
-<li>Vaginal DHEA (prasterone) and ospemifene (an oral SERM that Ham's says does not affect breast cancer risk) treat moderate-severe GSM, and Ham's calls them safe in breast cancer survivors. Prescribing information disagrees: ospemifene is contraindicated in estrogen-dependent neoplasia, is not to be used with known, suspected or past breast cancer, and carries a boxed warning (endometrial cancer, stroke, deep vein thrombosis); the prasterone label notes it has not been studied after breast cancer and that estrogen, one of its metabolites, is contraindicated there. <span class="hams-cite">(Ham's p. 292)</span></li>
+<li>Stepwise genitourinary syndrome of menopause (GSM) care uses vaginal moisturizers first-line for mild symptoms and lubricants first-line in hormone-sensitive cancers. For moderate-to-severe symptoms, topical estrogen cream <strong>1–2 g</strong> is applied to the lower third of the vagina daily for <strong>2 weeks</strong>, then two to three times weekly. <span class="hams-cite">(Ham's p. 292)</span></li>
+<li>Ham's describes vaginal dehydroepiandrosterone (DHEA; prasterone) and ospemifene as safe in breast cancer survivors. Prescribing information disagrees: ospemifene is contraindicated in estrogen-dependent neoplasia or breast cancer and carries a boxed warning (endometrial cancer, stroke, deep vein thrombosis), while prasterone is unstudied after breast cancer and metabolizes to contraindicated estrogen. <span class="hams-cite">(Ham's p. 292)</span></li>
 <li>Vulvar dermatoses should generally be biopsied to exclude malignancy; lichen sclerosus and lichen planus are treated with superpotent topical steroids. <span class="hams-cite">(Ham's p. 291–292)</span></li>
-<li>Ham's notes that pharmacologic options for low desire in postmenopausal women are limited (flibanserin keeps an upper age limit: Current practice line above); testosterone is used off label (adverse effects: acne, hair growth, weight gain). If it is prescribed for hypoactive sexual desire disorder, use a fractionated dose of a male product, e.g., <strong>1% cream 0.5–1 mL</strong> once daily. <span class="hams-cite">(Ham's p. 292)</span></li>
 </ul>
 </div>

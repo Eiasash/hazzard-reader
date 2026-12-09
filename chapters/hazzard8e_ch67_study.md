@@ -6,119 +6,256 @@ Palliative care relieves symptoms, pain, and serious-illness distress at any sta
 
 ## Palliative care and hospice
 
-Palliative care aims to improve quality of life for both the patient with serious illness and the family by relieving the symptoms, pain, and stress of serious illness; it applies to any diagnosis at any stage and can be provided together with curative treatment (<a href="?chapter=67#p1045">p1045</a>; Harrison 22e, p75). In older adults, care balances four goals—life prolongation, functional status preservation and restoration, risk and harm mitigation, and symptom relief—through interprofessional collaboration and individualized goal setting. Geriatric palliative care is uniquely demanding because diminished physiologic reserve increases the risk of treatment harm, cognitive impairment can limit participation when difficult decisions arrive, and multimorbidity often reduces the benefit of interventions effective in single diseases (<a href="?chapter=67#p1045">p1045</a>).
+Palliative care relieves symptoms, pain, and stress in serious illness. It supports both patients and families at any stage, even alongside curative treatment. In older adults, interprofessional care balances four core goals:
 
-Need has grown as typical death in aging populations shifted from short acute infections to years of decline with chronic disease, multimorbidity, and functional dependency (<a href="?chapter=67#p1046">p1046</a>). Rising comorbidity increases disability, institutionalization, poor quality of life, treatment harm, and care fragmentation late in life; the coronavirus disease 2019 (COVID-19) pandemic further illustrated geriatric palliative care's role in balancing burdensome interventions against personal goals and post-infectious functional decline (<a href="?chapter=67#p1046">p1046</a>). In Israel, **95%** of care-dependent older adults receive care at home. Include caregiver support in palliative planning. [State Comptroller, 2026](https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-001-EN.pdf)
+- Life prolongation
+- Functional preservation and restoration
+- Harm mitigation
+- Symptom relief
 
-Every clinician can deliver *primary palliative care*: managing common symptoms, coordinating care, discussing goals of care and advance care planning (ACP), supporting caregivers, and referring to specialists when needs are complex or refractory. *Specialty palliative care* adds an interprofessional team—physicians, nurses, social workers, chaplains, and other palliative specialists—working alongside the patient's other clinicians (<a href="?chapter=67#p1045">p1045</a>). *Hospice* is a specialized form of palliative care for patients with limited life expectancy, delivered by an interdisciplinary team (physicians, nurses, aides, social workers, and spiritual care coordinators) providing medical, psychosocial, and spiritual support to the patient, family support through functional decline, and bereavement support after death without aiming to shorten or prolong life (<a href="?chapter=67#p1045">pp1045–1046</a>). In Israel, palliative and hospice services are included in the statutory health basket through the health maintenance organizations (HMOs), which provide 24-hour home hospice alongside hospital and nursing-home palliative care *(Israel Ministry of Health [MoH] Circular 30/2009)*, while end-of-life legal status is governed by the [Dying Patient Act (2005)](?chapter=laws&lawCard=ima-2026-04#law-card-ima-2026-04) and [Enduring Power of Attorney & urgent surrogate decision-maker](?chapter=laws&lawCard=ima-2026-07#law-card-ima-2026-07).
+Geriatric palliative care is uniquely demanding because diminished physiologic reserve raises the risk of treatment harm. Cognitive impairment can limit decision-making when crises arrive, while multimorbidity reduces the benefit of single-disease interventions.
 
-*Hazzard 8e <a href="?chapter=67#p1045">pp1045–1046</a>.*
+End-of-life trajectories have shifted from brief acute infections to chronic illness, multimorbidity, and functional dependency. This burden increases disability, institutionalization, poor quality of life, and care fragmentation. Coronavirus disease 2019 (COVID-19) further highlighted the risk of post-infectious decline. Clinicians must therefore weigh burdensome interventions against personal goals.
+
+In Israel, **95%** of care-dependent older adults receive care at home. Palliative planning must therefore include structured caregiver support.
+
+| Model | Team and scope | Core role |
+| --- | --- | --- |
+| **Primary palliative care** | Any clinician caring for older adults | Manages common symptoms, coordinates care, leads goals-of-care and advance care planning (ACP) talks, supports caregivers |
+| **Specialty palliative care** | Physicians, nurses, social workers, chaplains, and palliative specialists | Collaborates alongside primary clinicians when symptoms or decisions are complex or refractory |
+| **Hospice** | Interdisciplinary team (physicians, nurses, aides, social workers, spiritual coordinators) | Supports patients with limited life expectancy and families through decline and bereavement without shortening or prolonging life |
+
+In Israel, the statutory health basket funds palliative and hospice care through health maintenance organizations (HMOs). Coverage includes 24-hour home hospice alongside hospital and nursing-home services. Legal status follows the [Dying Patient Act (2005)](?chapter=laws&lawCard=ima-2026-04#law-card-ima-2026-04). Decision-making also uses [Enduring Power of Attorney & urgent surrogate decision-maker](?chapter=laws&lawCard=ima-2026-07#law-card-ima-2026-07).
+
+<p class="section-sources">Sources: <a href="?chapter=67#p1045">Hazzard pp1045–1046</a>; Harrison 22e, p75; <a href="https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-001-EN.pdf">Israel State Comptroller, 2026</a>; Israel Ministry of Health (MoH) Circular 30/2009.</p>
 
 ## Evidence for early palliative care and hospice
 
-Multiple randomized controlled trials show that specialist palliative care improves quality of life and satisfaction with care, reduces family distress, and increases hospice utilization (<a href="?chapter=67#p1045">p1045</a>, <a href="?chapter=67#p1047">p1047</a>). In the landmark [Temel trial](https://pubmed.ncbi.nlm.nih.gov/20818875/) of ambulatory patients with newly diagnosed **metastatic non-small-cell lung cancer (NSCLC)**, early palliative care delivered alongside standard oncology treatment was associated with better quality of life, less depression (**16% vs 38%**), less aggressive end-of-life care (**33% vs 54%**), and longer median survival of **11.6 versus 8.9 months** (Hazzard rounds the early-care median to **12 months** and prints "metastatic lung cell cancer"; <a href="?chapter=67#p1047">p1047</a>; Harrison 22e, p627) *(current practice, [American Society of Clinical Oncology (ASCO) 2024](https://pubmed.ncbi.nlm.nih.gov/38748941/): refer patients with advanced solid tumors and hematologic malignancies to specialist interdisciplinary palliative care early, alongside active cancer treatment)*. Early concurrent care accompanies chemotherapy and radiotherapy, though trial averages cannot predict an individual patient's survival gain or establish longer survival in every cancer type (<a href="?chapter=67#p1047">p1047</a>).
+Specialist palliative care improves quality of life and care satisfaction. It also lowers family distress and increases hospice use.
 
-Referral before a crisis matters because benefits take time to appear: in a larger cluster randomized trial across diverse advanced cancers with good performance status (Zimmermann, 2014), many quality-of-life outcomes did not reach statistical significance until **month 4** (<a href="?chapter=67#p1047">p1047</a>), and in a later trial in newly diagnosed incurable lung and gastrointestinal cancer *(not from Hazzard, Temel 2017)*, quality of life improved by **week 24** rather than **week 12**. In **ENABLE III** (advanced cancer across multiple tumor types), initiating concurrent palliative care at diagnosis rather than delaying by **3 months** increased **1-year survival from 48% to 63%** (<a href="?chapter=67#p1047">p1047</a>).
+The [Temel trial](https://pubmed.ncbi.nlm.nih.gov/20818875/) studied newly diagnosed **metastatic non-small-cell lung cancer (NSCLC)**. Early concurrent palliative care cut depression (16% versus 38%) and aggressive end-of-life care (33% versus 54%). Median survival rose from 8.9 to 11.6 months alongside chemotherapy and radiotherapy. However, trial averages cannot guarantee survival gains in every cancer type.
 
-Evidence also extends to chronic noncancer illness. A 2020 meta-analysis of **28 trials** (**13,664 adults with chronic noncancer illness**, mean age **74 years**—**10** heart failure, **11** multimorbidity/mixed disease, **4** dementia, and **3** chronic obstructive pulmonary disease [COPD]) associated palliative care with less emergency department use, less hospitalization, and lower symptom burden; trials in **dementia** have been least promising, underscoring the need to tailor care to dementia (<a href="?chapter=67#p1047">p1047</a>). In **hospice**, the highest-quality outcomes tend to occur when enrollment exceeds **30 days**, and a major benefit over usual care is enabling patients to die in their own residence when wished (<a href="?chapter=67#p1047">p1047</a>). Among **nursing-home residents with dementia and cancer**, hospice in the **last 30 days of life** reduced hospital deaths, and among **patients with dementia who have pain**, hospice enrollment increased the likelihood of receiving an opioid (<a href="?chapter=67#p1047">p1047</a>).
+> Current practice (not the book): Refer patients with advanced solid tumors and hematologic malignancies early. Provide specialist interdisciplinary palliative care alongside active cancer treatment.
 
-In **idiopathic pulmonary fibrosis (IPF)**, distinguish disease-modifying therapy from symptom relief: the antifibrotics **nintedanib** and **pirfenidone** slow lung-function decline without reversing scarring and may not immediately relieve symptoms (<a href="?chapter=80#p1231">Ch. 80, p1231</a>; Harrison 22e, pp2262–2263; *ASCEND 2014: pirfenidone slowed progression without changing dyspnea scores*), whereas immunosuppression increased harm (*mild-to-moderate IPF, not Ch. 67 (PANTHER-IPF) 2012, mild-to-moderate IPF: prednisone plus azathioprine plus N-acetylcysteine [NAC] caused **8 deaths vs 1** and **23 hospitalizations vs 7** vs placebo*, Harrison 22e, p2263). Accordingly, palliative care may be needed from diagnosis at all stages of IPF—assessing breathlessness, cough, distress, and caregiver needs early and involving specialist palliative services when needs exceed the usual team *(not from Hazzard, [National Institute for Health and Care Excellence (NICE) QS79, Statement 5](?chapter=67#ch67-ipf))*.
+Early referral before a crisis matters because benefits take months to emerge. In advanced cancers with good performance status, quality-of-life gains often reached significance at **month 4**. In lung and gastrointestinal cancers, benefits appeared at week 24 rather than week 12. In ENABLE III, starting care at diagnosis instead of delaying 3 months raised 1-year survival (63% vs 48%).
 
-*Hazzard 8e <a href="?chapter=67#p1047">p1047</a>; <a href="?chapter=80#p1231">Ch. 80, p1231</a> · Tested: <a href="?chapter=bank&amp;q=mcq-4ec2512c26a7775166980a4b">June 2026 Q62</a>, <a href="?chapter=bank&amp;q=mcq-541d754d4b0be259fbc19247">June 2022 Q10</a>.*
+### Noncancer illness and hospice
+
+Evidence also supports palliative care in chronic noncancer illness. A meta-analysis of **28 trials** (13,664 adults, mean age 74 years) showed fewer emergency visits, hospitalizations, and symptoms. Cohorts included 10 heart failure, 11 multimorbidity, 4 dementia, and 3 chronic obstructive pulmonary disease (COPD) trials. Dementia trials were least promising, highlighting the need for dementia-tailored models.
+
+In **hospice**, outcomes improve when enrollment exceeds 30 days, helping patients die at home when desired. In nursing-home dementia and cancer, hospice during the last 30 days of life reduced hospital deaths. Among patients with dementia and pain, hospice enrollment also increased the likelihood of receiving an opioid.
+
+In **idiopathic pulmonary fibrosis (IPF)**, disease-directed drugs do not replace symptom relief. Antifibrotics (nintedanib and pirfenidone) slow lung-function decline without reversing scarring and may not promptly ease dyspnea. Prednisone plus azathioprine plus N-acetylcysteine (NAC) increased mortality (8 versus 1 deaths) and hospitalizations (23 versus 7). Palliative care from diagnosis addresses breathlessness, cough, distress, and caregiver needs at all IPF stages.
+
+<p class="section-sources">Sources: <a href="?chapter=67#p1045">Hazzard p1045</a>, <a href="?chapter=67#p1047">p1047</a>; <a href="?chapter=80#p1231">Ch. 80, p1231</a>; Harrison 22e, pp627, 2262–2263 (ASCEND 2014; PANTHER-IPF 2012); Zimmermann 2014; Temel 2017; Quinn 2020; <a href="https://pubmed.ncbi.nlm.nih.gov/38748941/">American Society of Clinical Oncology (ASCO) 2024</a>; <a href="?chapter=67#ch67-ipf">National Institute for Health and Care Excellence (NICE) QS79, Statement 5</a>.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4ec2512c26a7775166980a4b,mcq-541d754d4b0be259fbc19247">Asked 2x · 2026, 2022</a></p>
 
 ## Dementia
 
-Dementia causes progressive, prolonged disability with predictable increases in symptom burden as it advances, making combined geriatric and palliative care especially valuable (<a href="?chapter=67#p1047">p1047</a>). In last-year-of-life survey data *(not from Hazzard, McCarthy 1997: 170 dementia vs 1,513 cancer decedents)*, people dying with dementia experienced symptoms and care needs comparable to cancer—confusion **83%**, urinary incontinence **72%**, pain **64%**, low mood **61%**, constipation **59%**, and loss of appetite **57%**—and in **nursing-home residents with advanced dementia** during their last weeks of life *(Mitchell, 2015)*, a quarter to a half had documented pain and roughly a third had dyspnea, agitation, or aspiration.
+Dementia causes progressive disability with physical symptoms comparable to advanced cancer. During final weeks in nursing homes, **25%–50%** have pain and roughly 33% have dyspnea, agitation, or aspiration. Common symptoms in the last year of life include:
 
-**Behavioral symptoms and pain.** Manage behavioral and psychological symptoms of dementia (Chapter 60) in **five steps**: (1) identify the specific behavior and severity, (2) identify potential triggers, (3) remove physiologic and environmental triggers when possible, (4) try nonpharmacologic measures, and (5) reserve targeted pharmacotherapy as a final resort when safety is at risk (<a href="?chapter=67#p1047">pp1047–1048</a>). Under the Choosing Wisely initiative, the American Geriatrics Society (AGS) recommends **against antipsychotics as first-line treatment** (<a href="?chapter=67#p1048">p1048</a>; Harrison 22e, p3878) *(current practice, AGS Beers Criteria 2023: avoid antipsychotics unless documented nonpharmacologic options fail and/or substantial harm to self or others threatens, with periodic deprescribing attempts)*. Because unrecognized pain often drives agitation, assess pain directly: self-report remains the gold standard whenever communication allows (<a href="?chapter=68#p1058">Ch. 68, pp1058–1059</a>), and family observations clarify baseline behavior without substituting a relative's number for the patient's rating. When severe dementia prevents reliable self-report (such as an agitated resident with a stage 4 pressure ulcer), score the observer-rated [Pain Assessment in Advanced Dementia (PAINAD)](https://aci.health.nsw.gov.au/__data/assets/pdf_file/0017/212921/Pain-assessment-advanced-dementia-scale.pdf) scale across five behaviors—**breathing, negative vocalization, facial expression, body language, and consolability** (**0 to 10**; Warden, 2003; <a href="?chapter=67#p1048">p1048</a>)—during care or movement and reassess after analgesia. In a cluster randomized trial of **nursing-home residents with moderate-to-severe dementia and behavioral disturbances**, an empiric stepwise pain protocol reduced behavioral symptoms (*agitation fell **17%** in Husebo, 2011*); most residents received **acetaminophen** at step 1, with **opioids** tried for nonresponders (<a href="?chapter=67#p1048">p1048</a>).
+- Confusion (83%) and low mood (61%)
+- Urinary incontinence (72%) and constipation (59%)
+- Pain (64%) and anorexia (57%)
 
-**Weight loss, dysphagia, and feeding tubes.** Weight loss and dysphagia are common in advanced dementia, predisposing to aspiration pneumonia. Check for decreased appetite, depression, oral ulcers or ill-fitting dentures, increased wandering, and medication effects, recognizing that a reversible cause is often absent and that nutritional supplements or appetite stimulants have **not** improved clinically important outcomes (<a href="?chapter=67#p1048">p1048</a>). Clinical guidelines recommend **against percutaneous feeding tubes** and **in favor of oral assisted feeding** in advanced dementia (<a href="?chapter=67#p1048">p1048</a>; Harrison 22e, p3878): tubes have **not** been shown to improve survival, quality of life, aspiration prevention (salivary secretions and refluxed gastric contents can still be aspirated; Harrison 22e, p296), nutritional markers (weight, albumin), or healing of existing pressure ulcers. Instead, tube feeding has been associated with **development of new pressure ulcers** and **pharmacologic and physical restraints**, with most tubes inserted during an acute hospitalization (<a href="?chapter=67#p1048">p1048</a>). (See **Israeli context** below for Israeli statutory requirements.)
+### Behavioral symptoms and pain
 
-**Infections near the end of life.** Among **nursing-home residents with advanced dementia**, suspected urinary tract infections (UTIs) rarely meet criteria for antibiotics yet most are treated, and a prospective cohort suggests treating them **does not prolong survival** (<a href="?chapter=67#p1048">p1048</a>). For **aspiration pneumonia in advanced dementia**, antibiotics were associated with **improved survival** (similar regardless of administration route) **without improved comfort**, whereas **intravenous (IV) therapy and hospitalization** carried the **greatest discomfort** (<a href="?chapter=67#p1048">p1048</a>). Apply minimal clinical criteria, align antibiotic choices with the patient's primary goal (life prolongation, comfort, or safety), and treat symptoms with **opioids, fans, and acetaminophen** regardless of the antibiotic decision (<a href="?chapter=67#p1048">p1048</a>).
+Manage behavioral symptoms of dementia in five steps. The American Geriatrics Society (AGS) recommends **against antipsychotics as first-line therapy**:
 
-**Advance care planning and prognosis.** Begin ACP early while the patient can participate, assessing understanding of diagnosis, prognosis, and trajectory; dementia-specific advance directives and online resources exist (<a href="?chapter=67#book-table-67-1">Table 67-1</a>, <a href="?chapter=67#p1048">p1048</a>). Continue ACP with surrogates as dementia advances: **nursing-home residents with advanced dementia** whose proxies understand the terminal prognosis are **less likely to receive burdensome interventions**, and hospice enrollment in end-stage dementia increases satisfaction with care (<a href="?chapter=67#p1048">p1048</a>). Although setting an individual 6-month prognosis is difficult, **irreversible weight loss, low body mass index (BMI), functional dependence, and advanced age** signal limited prognosis (<a href="?chapter=67#p1048">p1048</a>).
+- Define the behavior and its severity.
+- Identify triggers.
+- Remove physiologic or environmental triggers.
+- Try nonpharmacologic measures first.
+- Reserve targeted drugs as a last resort for safety.
 
-*Hazzard 8e <a href="?chapter=67#p1047">pp1047–1048</a>; <a href="?chapter=68#p1058">Ch. 68, pp1058–1059</a> · Tested: <a href="?chapter=bank&amp;q=mcq-a7281baa9e47a1ae8a80819e">December 2021 Q96</a>, <a href="?chapter=bank&amp;q=mcq-795f2687afa4d5918ddb65de">June 2023 Q23</a>, <a href="?chapter=bank&amp;q=mcq-caa086c8705cdeb3606c5536">June 2025 Q38</a>, <a href="?chapter=bank&amp;q=mcq-8b2cfa55422f88f802142d29">June 2025 Q63</a>.*
+> Current practice (not the book): Avoid antipsychotics unless documented nonpharmacologic care fails or serious harm threatens. Attempt periodic deprescribing if used.
+
+Unrecognized pain often drives agitation, so assess pain directly using self-report whenever communication permits. When self-report fails, score the [Pain Assessment in Advanced Dementia (PAINAD)](https://aci.health.nsw.gov.au/__data/assets/pdf_file/0017/212921/Pain-assessment-advanced-dementia-scale.pdf) scale (**0–10**) during care or movement. This observer-rated tool scores five behaviors: breathing, negative vocalization, facial expression, body language, and consolability. In nursing-home dementia, an empiric stepwise protocol (acetaminophen first, then opioids) reduced agitation by 17%.
+
+### Weight loss, dysphagia, and feeding tubes
+
+Assess weight loss and dysphagia for reversible causes, though they are often absent. Nutritional supplements and appetite stimulants have **not** improved clinically important outcomes. Common reversible contributors include:
+
+- Depression
+- Oral ulcers or ill-fitting dentures
+- Wandering and medication effects
+
+Guidelines recommend **against percutaneous feeding tubes** and favor oral assisted feeding in advanced dementia. Feeding tubes fail to improve survival, quality of life, nutritional markers, or ulcer healing. They also fail to prevent aspiration because saliva and reflux can still be aspirated. Tube feeding increases pressure ulcers and physical or pharmacologic restraints, with most placed during acute hospitalizations.
+
+### Israeli statutory rules on feeding and hydration in dementia
+
+Israel's Dying Patient Act and Ministry of Health National Committee guidelines require multidisciplinary feeding decisions. The team includes a physician, nurse, caregiver, speech-language pathologist, dietitian, occupational therapist, physiotherapist, and social worker. Adapted slow oral feeding with texture modification and small portions is always preferred first.
+
+| Legal status | Food and hydration rule | Clinical requirement |
+| --- | --- | --- |
+| **Dying patient (§16(b))** | Must receive food and fluids, even artificially | Prior competent refusal of ancillary care does not override §16(b)(2); withhold only for specific medical contraindication or significant suffering |
+| **Final-stage patient (§17, §23)** | May withhold food per determined wishes if incapacitated with significant suffering | Must continue fluids unless harmful or causing suffering; §23 mandates relieving pain and suffering even with reasonable risk to life (document rationale) |
+
+Alternative hydration or nutrition is indicated when oral intake fails for four reasons. Options include intravenous (IV) fluids, a temporary nasogastric (NG) tube, or percutaneous endoscopic gastrostomy (PEG):
+
+- Negligible oral intake
+- Recurrent aspiration despite careful feeding
+- Recurrent infections
+- Missed essential drugs
+
+**Never use an NG tube permanently.** Brief NG use is allowed pending a decision, while PEG is preferred for comfort. Brief PEG deferral is permitted if dehydration is prevented. Earlier elective PEG while stable need not end oral feeding.
+
+### Infections and advance care planning
+
+Suspected urinary tract infections (UTIs) in nursing-home advanced dementia rarely meet antibiotic criteria. Treating these infections does not prolong survival. Apply minimal clinical criteria and align antibiotic therapy with goals of care.
+
+For aspiration pneumonia, antibiotics improved survival regardless of route **without improving comfort**. Intravenous therapy and hospitalization caused the greatest discomfort. Always treat distress with opioids, fans, and acetaminophen.
+
+Begin ACP early while the patient can participate (<a href="?chapter=67#book-table-67-1">Table 67-1</a>) and continue with surrogates as disease progresses. When surrogates understand the terminal prognosis, residents receive fewer burdensome interventions. Hospice enrollment also increases family care satisfaction. Irreversible weight loss, low body mass index (BMI), functional dependence, and advanced age signal limited prognosis.
+
+<p class="section-sources">Sources: <a href="?chapter=67#p1047">Hazzard pp1047–1048</a>; <a href="?chapter=68#p1058">Ch. 68, pp1058–1059</a>; Harrison 22e, pp296, 3878; McCarthy 1997; Warden 2003; Husebo 2011; Mitchell 2015; AGS Beers Criteria 2023; Israel Ministry of Health National Committee Recommendations on PEG in Dying Patients with Dementia (2016); Dying Patient Act 2005, §§2, 8, 16–17, 23.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-8b2cfa55422f88f802142d29,mcq-caa086c8705cdeb3606c5536,mcq-795f2687afa4d5918ddb65de,mcq-a7281baa9e47a1ae8a80819e">Asked 4x · 2025, 2023, 2021</a></p>
 
 ## Frailty and multimorbidity
 
-Frail older adults are vulnerable to adverse outcomes and may respond poorly to intensive treatment; attempting intensive rehabilitation in the most severely frail may even cause harm (<a href="?chapter=67#p1048">pp1048–1049</a>). When reversibility is uncertain, a **therapeutic trial** aimed at improving performance status is always appropriate, prompting a renewed goals-and-prognosis discussion if improvement is not achieved (<a href="?chapter=67#p1049">p1049</a>). Clinical management follows three frailty stages (<a href="?chapter=67#book-table-67-2">Table 67-2</a>, <a href="?chapter=67#p1049">p1049</a>):
+Severely frail older adults are vulnerable to adverse outcomes and may be harmed by intensive rehabilitation. When reversibility is uncertain, offer a **therapeutic trial** aimed at improving function. Revisit goals and prognosis if performance does not improve.
 
-- **Latent / pre-frail (1–2 frailty criteria; not apparent without stressors)** — most responsive to **prevention**: minimize precipitants and immobility, maintain physical activity and muscle via resistance exercise (plus aerobic and balance training), prevent nutritional and vitamin D inadequacy, treat depression, and reduce polypharmacy (<a href="?chapter=67#p1049">p1049</a>).
-- **Early / frail (3 criteria; earliest signs weakness, slowed walking speed, and/or low physical activity)** — most responsive to **intervention**: continue prevention, add resistance/strengthening exercise (substantial evidence for muscle mass, strength, and walking speed; stretching, Tai chi, and aerobic exercise also help), add nutritional supplementation (appears effective **only when paired with resistance exercise**), and offer preoperative "prehabilitation" (<a href="?chapter=67#p1049">p1049</a>).
-- **End-stage / severe frailty (4–5 criteria with low cholesterol and low albumin)** — appears to be an **irreversible pre-death phase** in severely frail older adults with high **6- to 12-month** mortality and suggested poor treatment response: consider **palliative approaches**, optimizing abilities needed for personal goals and compensating for losses via home modification and caregiver support (<a href="?chapter=67#p1049">p1049</a>).
+| Stage | Clinical features (<a href="?chapter=67#book-table-67-2">Table 67-2</a>) | Management approach |
+| --- | --- | --- |
+| **Latent / pre-frail** | 1–2 criteria; unmasked only by stressors | Prevent decline: minimize immobility, promote resistance, aerobic, and balance exercise, ensure adequate nutrition and vitamin D, treat depression, reduce polypharmacy |
+| **Early / frail** | 3 criteria; early weakness, slow gait, or low activity | Intervene: continue prevention, add resistance training (strengthening, stretching, Tai chi, aerobics), pair nutritional supplements with resistance exercise, offer preoperative prehabilitation |
+| **End-stage / severe** | 4–5 criteria with low cholesterol and low albumin | Appears to be an irreversible pre-death phase with high 6- to 12-month mortality; palliate around personal goals with home modification and caregiver support |
 
-In severe frailty paired with multimorbidity, limited prognosis is judged from the severity and irreversibility of both conditions even without a single terminal diagnosis (<a href="?chapter=67#p1049">p1049</a>). Because multimorbidity raises health care utilization, institutionalization, disability, and mortality while lowering quality of life, the AGS stepwise framework integrates geriatric and palliative care across **five domains**: (1) **patient preferences**, (2) **interpreting evidence** (recognizing its limits in older adults), (3) **prognosis** framing management, (4) **treatment complexity and clinical feasibility**, and (5) **optimizing therapies and care plans** (<a href="?chapter=67#p1045">p1045</a>, <a href="?chapter=67#p1049">p1049</a>).
+When severe frailty coexists with multimorbidity, prognosis reflects the combined severity and irreversibility of both. Multimorbidity raises utilization, institutionalization, disability, and mortality while lowering quality of life. The AGS stepwise framework therefore integrates care across **five domains**:
 
-*Hazzard 8e <a href="?chapter=67#p1045">p1045</a>, <a href="?chapter=67#p1048">pp1048–1049</a>.*
+- Patient preferences
+- Evidence limits
+- Prognosis
+- Treatment feasibility
+- Care-plan optimization
+
+<p class="section-sources">Sources: <a href="?chapter=67#p1045">Hazzard p1045</a>, <a href="?chapter=67#p1048">pp1048–1049</a>; <a href="?chapter=42#p621">Ch. 42, p621</a>.</p>
 
 ## Disparities and inclusive care
 
-Racial, ethnic, socioeconomic, and linguistic inequities affect awareness of palliative care, hospice utilization, and intensity of end-of-life treatment (<a href="?chapter=67#p1049">pp1049–1050</a>; Harrison 22e, p76). Evidence reviewed in Hazzard shows that patients' attitudes and treatment preferences are **not** the primary source of disparities; rather, clinical-encounter factors (**bias or prejudice, stereotypes, and uncertainty about preferences**) and health-system factors (**cultural and linguistic barriers, care fragmentation, and misaligned incentives**) drive unequal care (<a href="?chapter=67#p1050">p1050</a>). When language differs from the care team's, use a **trained medical interpreter** (bedside or telephone) rather than family members, who risk withholding information or translating incompletely (<a href="?chapter=67#p1050">p1050</a>).
+Racial, ethnic, socioeconomic, and linguistic inequities shape palliative care awareness, hospice use, and end-of-life treatment intensity. Patients' own preferences are **not** the primary cause of disparities. Instead, clinician bias, stereotypes, and uncertainty interact with cultural barriers, care fragmentation, and misaligned system incentives.
 
-Lesbian, gay, bisexual, and transgender (LGBT) older adults may carry a history of stigma or discrimination (including in health care), present later in illness, hide their identity to enter long-term care (**"going back in the closet"**), or rely on close friends (**"lavender families"** or **"families of choice"**), who should be respected and included as family (<a href="?chapter=67#p1050">p1050</a>). Transgender adults needing assistance with bathing, dressing, or feeding face heightened vulnerability to abuse, and unacknowledged same-sex partners may suffer **"silent mourning"** without bereavement support (<a href="?chapter=67#p1050">p1050</a>). Because default statutory surrogacy rankings may neither reflect chosen family nor respect gender identity, encourage formal legal designation of a preferred health-care surrogate—explicitly authorizing chosen name, pronouns, and gender-concordant care—plus separate post-death authority over remains where proxy powers terminate at death (in Israel, see [Enduring Power of Attorney](?chapter=laws&lawCard=ima-2026-07#law-card-ima-2026-07) and [Patient's Rights Act §§13–14](?chapter=law#law-informed-consent)). Open-ended inclusive questions (<a href="?chapter=67#book-table-67-3">Table 67-3</a>, <a href="?chapter=67#p1051">p1051</a>) elicit preferred name and pronouns, support networks (family of origin or choice), meaningful communities, sources of strength, and formally named decision-makers (including whom to include or exclude).
+When a patient's language differs from the care team's, use a **trained medical interpreter** in person or by telephone. Avoid relying on family members, who may omit details or translate incompletely.
 
-*Hazzard 8e <a href="?chapter=67#p1049">pp1049–1051</a>.*
+### Inclusive communication and surrogate designation
+
+Lesbian, gay, bisexual, and transgender (LGBT) older adults may fear discrimination or present late. Some hide their identity in long-term care ("going back in the closet"). Clinicians should include **families of choice** ("lavender families") as true support networks.
+
+Transgender adults needing personal care face higher abuse risk. Unacknowledged same-sex partners may suffer "silent mourning" without bereavement support. Default statutory hierarchies may omit chosen family or disregard gender identity, because proxy powers end at death.
+
+Encourage formal **surrogate designation** specifying chosen name, pronouns, gender-concordant care, and authority over remains. In Israel, see [Enduring Power of Attorney](?chapter=laws&lawCard=ima-2026-07#law-card-ima-2026-07) and [Patient's Rights Act §§13–14](?chapter=law#law-informed-consent). Open-ended inclusive questions (<a href="?chapter=67#book-table-67-3">Table 67-3</a>) help elicit pronouns, support communities, and designated decision-makers.
+
+<p class="section-sources">Sources: <a href="?chapter=67#p1049">Hazzard pp1049–1051</a>; Harrison 22e, p76.</p>
 
 ## Prognostication
 
-Prognostication aligns goals with realistic expectations and prevents exposing frail older adults to preventive interventions—such as cancer screening or tight glycemic control—whose **time horizon to benefit** takes years, longer than their life expectancy, leaving only immediate harms (<a href="?chapter=67#p1050">p1050</a>). It proceeds in three steps:
+Prognostication aligns care goals with realistic expectations. It prevents exposing frail older adults to preventive measures like cancer screening or tight glycemic control. When the **time horizon to benefit** exceeds life expectancy, these measures leave only immediate harms.
 
-1. **Estimating:** Integrate interacting chronic diseases, clinical and laboratory data, and functional and cognitive status. Clinician judgment correlates with survival but is systematically optimistic, **overestimating survival by a factor of 3 to 5** (<a href="?chapter=67#p1051">p1051</a>; *Harrison 22e, p88: **5.3-fold** overestimate among providers referring patients to hospice*). Validated geriatric indices incorporating age, multimorbidity, and function (www.ePrognosis.org) can improve accuracy over judgment alone (<a href="?chapter=67#p1051">p1051</a>).
-2. **Communicating:** Most patients and families want prognostic information, and skilled communication helps them **without worsening anxiety, hopelessness, or depression** (<a href="?chapter=67#p1051">p1051</a>; Harrison 22e, p77). First explore their illness understanding and ask permission to share prognosis; acknowledge uncertainty with **time ranges** (days to weeks, weeks to months, months to years) or **best-case, worst-case, and most common scenarios**, and respond to emotion with **empathic naming** and **therapeutic silence** (<a href="?chapter=67#p1051">pp1051–1052</a>).
-3. **Interpreting:** Patients' and surrogates' own estimates are typically more optimistic, shaped by perceived strength, will to live, unique history, physical appearance, and the surrogate's presence, optimism, intuition, and faith. Explain the clinical factors driving your estimate and ask how it shaped their thinking (<a href="?chapter=67#p1052">p1052</a>).
+| Step | Key principles and tools |
+| --- | --- |
+| **1. Estimating** | Integrate chronic diseases, labs, function, and cognition; clinicians overestimate survival by **3- to 5-fold** (5.3-fold at hospice referral), so use validated indices (www.ePrognosis.org) |
+| **2. Communicating** | Skilled disclosure does not worsen anxiety or depression; explore understanding, ask permission, share **time ranges** (days to weeks, weeks to months, months to years) or best/worst/most common scenarios, and use empathic naming and therapeutic silence |
+| **3. Interpreting** | Families' estimates are often more optimistic due to faith, perceived strength, and appearance; explain the clinical factors behind your estimate and ask how it shaped their thinking |
 
-*Hazzard 8e <a href="?chapter=67#p1050">pp1050–1052</a>.*
+<p class="section-sources">Sources: <a href="?chapter=67#p1050">Hazzard pp1050–1052</a>; Harrison 22e, pp77, 88.</p>
 
 ## Advance care planning and goals of care
 
-Advance care planning (ACP) is an **ongoing conversation**—not a one-time form—supporting adults at any age or health stage in sharing values, goals, and future care preferences as priorities evolve. ACP increases patient and surrogate satisfaction, reduces surrogate distress, and **does not increase anxiety or cause loss of hope**, provided disparities and cultural differences are addressed (<a href="?chapter=67#p1052">p1052</a>). Especially consider initiating goals-of-care discussions when you answer **"no"** to the surprise question: **"Would you be surprised if this patient dies in the next year?"** (<a href="?chapter=67#p1052">p1052</a>; Harrison 22e, p88).
+Advance care planning (ACP) is an **ongoing conversation**, not a one-time form, for adults at any health stage. When culturally sensitive, ACP raises patient and surrogate satisfaction and lowers surrogate distress without increasing anxiety or hopelessness. Trigger goals-of-care talks when you answer "no" to the surprise question. Ask yourself whether death within 1 year would surprise you.
 
-Written ACP documentation serves three distinct conceptual functions (<a href="?chapter=67#book-table-67-4">Table 67-4</a>, <a href="?chapter=67#p1052">p1052</a>; Harrison 22e, p78): (1) **surrogate designation**, naming a trusted adult who decides if capacity is lost without itself specifying care wishes—crucial when estranged from family or naming someone outside default legal hierarchies; (2) **written future-care directives**, recording wishes for hypothetical loss of capacity though unable to anticipate every scenario; and (3) **portable standing clinician orders for current care** in progressive chronic illness, translating preferences on resuscitation, artificial nutrition, and life-sustaining interventions into actionable orders across home, hospital, and long-term care (<a href="?chapter=67#p1052">p1052</a>). In Israel, statutory instruments govern these roles: [Dying Patient Act (2005)](?chapter=laws&lawCard=ima-2026-04#law-card-ima-2026-04), [Patient's Rights Act §§13–14](?chapter=law#law-informed-consent), [urgent surrogate decision-maker (§§14א–14ב)](?chapter=laws&lawCard=ima-2026-09#law-card-ima-2026-09), and [Enduring Power of Attorney](?chapter=laws&lawCard=ima-2026-07#law-card-ima-2026-07).
+| Document function (<a href="?chapter=67#book-table-67-4">Table 67-4</a>) | Role and clinical limits |
+| --- | --- |
+| **Surrogate designation** | Names a trusted adult to decide if capacity is lost; vital when estranged from family or choosing outside default hierarchies |
+| **Future-care directives** | Records wishes for hypothetical loss of capacity, though it cannot anticipate every future clinical scenario |
+| **Portable clinician orders** | Translates preferences on resuscitation, artificial nutrition, and life support into actionable orders across home, hospital, and long-term care |
 
-Focus shifts by clinical stage: hypothetical goals and choosing a surrogate in *relatively healthy* adults; prognosis and long-term-impact treatments (tracheostomy, hemodialysis) in *predictable progressive illnesses* such as amyotrophic lateral sclerosis (ALS) or dementia; and concrete risks, benefits, alternatives, and **deactivation of implantable cardioverter-defibrillators (ICDs)** near death in *seriously ill* patients (<a href="?chapter=67#p1052">pp1052–1053</a>). For **telehealth ACP**, place the device at eye level with clear audio, invite desired participants, outline the visit, watch nonverbal and environmental cues, and consider sending an electronic summary afterward (<a href="?chapter=67#p1053">p1053</a>).
+In Israel, four statutory instruments govern these decision-making roles. Clinicians should know which legal tool applies to each clinical setting:
 
-*Hazzard 8e <a href="?chapter=67#p1052">pp1052–1053</a>.*
+- [Dying Patient Act (2005)](?chapter=laws&lawCard=ima-2026-04#law-card-ima-2026-04)
+- [Patient's Rights Act §§13–14](?chapter=law#law-informed-consent)
+- [Urgent surrogate decision-maker (§§14א–14ב)](?chapter=laws&lawCard=ima-2026-09#law-card-ima-2026-09)
+- [Enduring Power of Attorney](?chapter=laws&lawCard=ima-2026-07#law-card-ima-2026-07)
+
+Discussions shift from surrogate selection in healthy adults to prognosis and major interventions in serious illness. Examples include tracheostomy or hemodialysis in amyotrophic lateral sclerosis (ALS) or dementia. Review concrete risks, benefits, alternatives, and **deactivation of implantable cardioverter-defibrillators (ICDs)** near death.
+
+For telehealth ACP, position the camera at eye level with clear audio and invite desired family or surrogates. Outline the visit early, watch nonverbal and environmental cues, and consider sending an electronic summary afterward.
+
+<p class="section-sources">Sources: <a href="?chapter=67#p1052">Hazzard pp1052–1053</a>; Harrison 22e, pp78, 88.</p>
 
 ## Cardiopulmonary resuscitation discussions and spiritual care
 
-Anchor cardiopulmonary resuscitation (CPR) recommendations in whether CPR serves the patient's stated priorities (for instance, independence vs maximal life extension). Among **adults older than 65 years undergoing in-hospital CPR**, **17%** survive to hospital discharge and **7%** are discharged home, with worse outcomes in **metastatic cancer, sepsis, or multiple organ failure** (<a href="?chapter=67#p1053">p1053</a>). Structure code-status conversations with **ICARE** (<a href="?chapter=67#book-table-67-5">Table 67-5</a>, <a href="?chapter=67#p1053">p1053</a>): **I**ntroduction (orient and ask permission), **C**are goals (what matters most, what a good day looks like, unacceptable treatments), **A**lignment (reflect goals back), **R**ecommendation (ask permission and recommend natural death or CPR matching those goals), and **E**xploration (explore further if the decision conflicts with stated goals).
+Anchor cardiopulmonary resuscitation (CPR) recommendations in patient priorities, such as independence versus maximal life extension. Among adults older than 65 years undergoing in-hospital CPR, **17%** survive to hospital discharge and 7% return home. Outcomes are worse in metastatic cancer, sepsis, or multiple organ failure.
 
-Comprehensive palliative care also addresses **"Total Pain"**—coined by Dr. Cicely Saunders to encompass **physical, psychological, social, and spiritual** suffering (<a href="?chapter=67#p1053">p1053</a>). Spirituality reflects how people seek meaning, purpose, transcendence, and connection to self, others, community, nature, or the sacred. Although seriously ill patients want spiritual concerns addressed, most physicians report discomfort; routine screening enables referral to pastoral care or the patient's spiritual community using the validated **FICA Spiritual History Tool** (**F**aith, **I**mportance, **C**ommunity, **A**ddress in care) (<a href="?chapter=67#p1053">p1053</a>).
+| Step (<a href="?chapter=67#book-table-67-5">Table 67-5</a>) | Action |
+| --- | --- |
+| **I:** Introduction | Orient the conversation and ask permission to discuss resuscitation |
+| **C:** Care goals | Explore what matters most, what a good day looks like, and unacceptable treatments |
+| **A:** Alignment | Summarize and reflect the patient's goals back |
+| **R:** Recommendation | Ask permission, then recommend natural death or CPR matching those goals |
+| **E:** Exploration | Explore further if the patient's choice conflicts with stated goals |
 
-*Hazzard 8e <a href="?chapter=67#p1053">p1053</a>.*
+Comprehensive care also addresses **"Total Pain,"** defined by Dr. Cicely Saunders as physical, psychological, social, and spiritual suffering. Although seriously ill patients want spiritual concerns addressed, most clinicians report discomfort raising them. Screen routinely using the validated FICA Spiritual History Tool (Faith, Importance, Community, Address in care). Findings guide referral to pastoral care or the patient's spiritual community.
+
+<p class="section-sources">Sources: <a href="?chapter=67#p1053">Hazzard p1053</a>.</p>
 
 ## Breathlessness, constipation and noisy breathing near death
 
-Dyspnea does not reliably correlate with hypoxia, hypercarbia, or tachypnea, so patient self-report is the best measure and pulse oximetry or arterial blood gases rarely guide palliative treatment (<a href="?chapter=69#p1073">Ch. 69, p1073</a>; Harrison 22e, p83). Treat reversible causes when appropriate (a β-agonist in COPD; a diuretic such as furosemide in heart-failure pulmonary edema) while weighing intervention burden near the end of life (<a href="?chapter=69#p1074">Ch. 69, p1074</a>; Harrison 22e, p83). Pair pharmacotherapy with low-risk **first-line nonpharmacologic measures**: a **fan**, pursed-lip breathing, prolonged exhalation, posture modification, mindfulness/relaxation, anxiety management, and energy conservation (<a href="?chapter=69#p1074">Ch. 69, p1074</a>). For refractory dyspnea, opioids may help though trial evidence is mixed; many studies used morphine, whose active metabolite **morphine-3-glucuronide** accumulates in renal insufficiency and causes neurotoxicity (hyperalgesia, allodynia, myoclonus) (<a href="?chapter=69#p1074">Ch. 69, p1074</a>) *(Harrison 22e, p83: start a weak opioid in opioid-naive patients and morphine or another strong opioid in opioid-tolerant patients; trials do not support nebulized opioids)*.
+Dyspnea correlates poorly with hypoxia, hypercarbia, or tachypnea, so patient self-report guides treatment rather than oximetry or blood gases. Treat reversible causes when acceptable, like a β-agonist in COPD or furosemide in heart-failure pulmonary edema. Pair pharmacotherapy with low-risk **first-line nonpharmacologic measures**:
 
-In **COPD with chronic resting hypoxemia**, long-term oxygen improves quality of life and survival (<a href="?chapter=69#p1074">Ch. 69, p1074</a>) *(Harrison 22e, p2256: threshold resting oxygen saturation [SpO2] **≤88%**, or **≤89%** with pulmonary arterial hypertension, right heart failure, or erythrocytosis)*. Conversely, in **non-hypoxemic outpatients with life-limiting illness and refractory dyspnea**, nasal room air and oxygen relieved breathlessness equally *(Abernethy, Lancet 2010)*, so after a brief trial less burdensome measures are preferred (<a href="?chapter=69#p1074">Ch. 69, p1074</a>; Harrison 22e, p83). **Noninvasive ventilation (NIV)** improves quality of life and survival in selected COPD patients and, in **200 predominantly older adults with advanced solid-tumor cancer and acute respiratory failure** *(Nava, Lancet Oncology 2013)*, relieved dyspnea and lowered morphine requirements more than oxygen, though more discontinued it due to mask intolerance and anxiety (<a href="?chapter=69#p1074">Ch. 69, p1074</a>).
+- Handheld fan
+- Pursed-lip breathing and prolonged exhalation
+- Positioning and relaxation
+- Anxiety control and energy conservation
 
-Whenever prescribing an opioid, routinely start a preemptive bowel stimulant or laxative (<a href="?chapter=69#p1075">Ch. 69, p1075</a>); constipation affects up to **70% to 100%** of **patients requiring palliative care**, driven mainly by opioids, anticholinergics, inactivity, and poor diet *(not from Hazzard, Harrison 22e, p82)*. Near death, pooled oropharyngeal secretions (**noisy breathing / "death rattle"**) do not cause choking and rarely distress unconscious dying patients: reassure family, reposition for drainage, **do not suction**, and trial an antimuscarinic (scopolamine, glycopyrronium, or atropine) only if distressing to the patient, reviewing at least every **12 hours** for dry mouth, urinary retention, delirium, or sedation *(not from Hazzard, Harrison 22e, p91; NICE NG31, 2015)*.
+For refractory dyspnea, systemic opioids may help despite mixed trial data, whereas nebulized opioids lack trial support. Start a weak opioid in opioid-naive patients and a strong opioid in opioid-tolerant patients. Beware that **morphine-3-glucuronide** accumulates in renal insufficiency and causes neurotoxicity (hyperalgesia, allodynia, and myoclonus).
 
-*Hazzard 8e <a href="?chapter=69#p1073">Ch. 69, pp1073–1075</a> (cross-chapter) · Tested: <a href="?chapter=bank&amp;q=mcq-436c68e83cfd3b4ab7732abc">December 2021 Q46</a>, <a href="?chapter=bank&amp;q=mcq-07d5f0df11465a7265260599">December 2021 Q47</a>, <a href="?chapter=bank&amp;q=mcq-d0c122ff80001a3a8a9c3490">June 2022 Q76</a>.*
+| Intervention | Clinical setting | Evidence and role |
+| --- | --- | --- |
+| **Long-term oxygen** | COPD with chronic resting hypoxemia (oxygen saturation [SpO<sub>2</sub>] **≤88%**, or **≤89%** with pulmonary arterial hypertension, right heart failure, or erythrocytosis) | Improves quality of life and prolongs survival |
+| **Oxygen vs room air** | Non-hypoxemic refractory dyspnea | Nasal room air and oxygen relieve dyspnea equally; prefer less burdensome measures after a brief trial |
+| **Noninvasive ventilation (NIV)** | Selected COPD; advanced solid tumors with acute respiratory failure | Improves quality of life and survival in COPD; eased dyspnea and cut morphine use in cancer, though mask intolerance and anxiety increased dropout |
+
+Constipation affects up to **70% to 100%** of palliative-care patients, driven by opioids, anticholinergics, inactivity, and poor intake. Whenever prescribing an opioid, routinely start a preemptive stimulant or laxative and screen daily for constipation.
+
+Pooled oropharyngeal secretions near death ("death rattle") do not cause choking and rarely distress unconscious patients. Reassure the family, reposition the patient for drainage, and **do not suction**. Trial an antimuscarinic (scopolamine, glycopyrronium, or atropine) only if secretions distress the patient. Review every 12 hours or sooner for dry mouth, urinary retention, delirium, or sedation.
+
+<p class="section-sources">Sources: <a href="?chapter=69#p1073">Hazzard Ch. 69, pp1073–1075</a>; Harrison 22e, pp82–83, 91, 2256; Abernethy 2010; Nava 2013; National Institute for Health and Care Excellence (NICE) NG31, 2015.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d0c122ff80001a3a8a9c3490,mcq-07d5f0df11465a7265260599,mcq-436c68e83cfd3b4ab7732abc">Asked 3x · 2022, 2021</a></p>
+
+## Book quirks
+
+- On p1047, Hazzard prints "metastatic lung cell cancer" for metastatic non-small-cell lung cancer and rounds the Temel trial early-care median survival from 11.6 to 12 months.
 
 ## Key numbers
 
-**Clinical trial benchmarks**
+### What the exam asked
 
-- **Temel trial (ambulatory newly diagnosed metastatic NSCLC):** early concurrent palliative care median survival **11.6 vs 8.9 months** (Hazzard rounds to **12 months**), depression **16% vs 38%**, aggressive end-of-life care **33% vs 54%** (<a href="?chapter=67#p1047">p1047</a>).
-- **Early referral timing (advanced cancers):** Zimmermann cluster trial significance at **month 4**; ENABLE III 1-year survival **63% early vs 48% delayed by 3 months** (<a href="?chapter=67#p1047">p1047</a>); Temel 2017 (lung/gastrointestinal) quality-of-life gain at **week 24**, not week 12.
-- **Noncancer meta-analysis (Quinn 2020):** **28 trials**, **13,664 adults with chronic noncancer illness** (mean age **74**; 10 heart failure, 11 multimorbidity, 4 dementia, 3 COPD) (<a href="?chapter=67#p1047">p1047</a>).
-- **Hospice enrollment threshold:** highest-quality outcomes **>30 days**; fewer hospital deaths among nursing-home residents with dementia and cancer enrolled in **last 30 days** (<a href="?chapter=67#p1047">p1047</a>).
-- **PANTHER-IPF (mild-to-moderate IPF, not Ch. 67):** prednisone + azathioprine + NAC **8 vs 1 deaths** and **23 vs 7 hospitalizations** vs placebo (Harrison 22e, p2263).
+- **2026:** Early concurrent palliative care in metastatic NSCLC improves quality of life and survival.
+- **2025:** In advanced dementia, antibiotics improve pneumonia survival without comfort; tube feeding increases pressure ulcers.
+- **2023:** Assess pain in nonverbal severe dementia with agitation and pressure ulcers using PAINAD.
+- **2022:** Long-term oxygen in hypoxemic COPD prolongs survival; integrate palliative care early in IPF.
+- **2021:** Advanced dementia matches cancer symptom burden; NIV eases dyspnea despite normal saturation.
+- **2021:** Screen routinely for constipation in palliative heart failure once dialysis is declined.
+- **2020:** Under Israel's Dying Patient Act, continue oral comfort feeding and IV fluids if needed.
 
-**Dementia and frailty**
+| Number | What it means | Asked? |
+| --- | --- | --- |
+| 11.6 vs 8.9 mo | Median survival in metastatic NSCLC with early palliative vs usual care | 2026 |
+| 0–10 (5 items) | PAINAD observational pain score for nonverbal severe dementia | 2023 |
+| SpO2 ≤88% | Resting hypoxemia cutoff for long-term O2 in COPD (≤89% cor pulmonale) | 2022 |
+| 70%–100% | Constipation prevalence in palliative care; screen daily on opioids | 2021 |
+| >30 days | Hospice enrollment duration yielding best patient and family outcomes | — |
+| 3–5x | Clinician survival overestimation factor; use validated prognostic indices | — |
+| 1 year | Surprise question horizon to trigger goals-of-care discussion | — |
+| 5 steps | Structured evaluation of dementia behavioral symptoms before antipsychotics | — |
+| -17% | Dementia agitation reduction after stepwise analgesia (acetaminophen, then opioids) | — |
+| 1–2 / 3 / 4–5 | Frailty stages: pre-frail (prevent), frail (exercise), end-stage (palliate) | — |
+| 6–12 mo | High mortality window in stage 4–5 frailty with low albumin/cholesterol | — |
+| 17% / 7% | In-hospital CPR (>65 yr): survive to discharge / discharged home | — |
+| ≤12 hours | Reassessment interval for terminal secretions (death rattle) on treatment | — |
 
-- **Last year of life with dementia (McCarthy 1997, not Hazzard):** confusion **83%**, urinary incontinence **72%**, pain **64%**, low mood **61%**, constipation **59%**, poor appetite **57%**.
-- **PAINAD scale (severe dementia):** **5 behaviors**, total score **0–10** (<a href="?chapter=67#p1048">p1048</a>); stepwise pain protocol in nursing-home dementia reduced agitation **17%** (Husebo 2011; <a href="?chapter=67#p1048">p1048</a>).
-- **Frailty phenotype stages (<a href="?chapter=67#book-table-67-2">Table 67-2</a>):** **1–2 criteria** (pre-frail) = prevent; **3 criteria** (early frail) = intervene; **4–5 criteria + low cholesterol and low albumin** (severely frail older adults) = high **6- to 12-month** mortality, palliate (<a href="?chapter=67#p1049">p1049</a>).
-
-**Prognostication, CPR, and cross-chapter symptoms**
-
-- **Clinician survival overestimation:** **3- to 5-fold** (<a href="?chapter=67#p1051">p1051</a>); **5.3-fold** at hospice referral (Harrison 22e, p88).
-- **In-hospital CPR in adults older than 65 years:** **17%** survive to hospital discharge; **7%** discharged home (<a href="?chapter=67#p1053">p1053</a>).
-- **Cross-chapter oxygen & palliative constipation (not Ch. 67):** COPD chronic resting hypoxemia SpO2 **≤88%** (**≤89%** with pulmonary arterial hypertension, right heart failure, or erythrocytosis; Harrison 22e, p2256); constipation in up to **70%–100%** of palliative-care patients (Harrison 22e, p82); antimuscarinic review for death rattle every **≤12 hours** (NICE NG31).
+<p class="section-sources">Sources: <a href="?chapter=67#p1045">Hazzard p. 1045–1053</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4ec2512c26a7775166980a4b,mcq-8b2cfa55422f88f802142d29,mcq-caa086c8705cdeb3606c5536,mcq-795f2687afa4d5918ddb65de,mcq-d0c122ff80001a3a8a9c3490,mcq-541d754d4b0be259fbc19247,mcq-a7281baa9e47a1ae8a80819e,mcq-07d5f0df11465a7265260599,mcq-436c68e83cfd3b4ab7732abc,mcq-e30d5b23a9f65b0c495739e2">Asked 10x · 2026, 2025, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
 
@@ -163,13 +300,13 @@ Whenever prescribing an opioid, routinely start a preemptive bowel stimulant or 
 
 <details class="study-self-check" data-check-key="67s:recall-1"><summary>What four goals are commonly balanced in geriatric palliative care, and can palliative care be provided alongside curative treatment?</summary>
 
-Geriatric palliative care balances <strong>life prolongation</strong>, <strong>functional status preservation and restoration</strong>, <strong>risk and harm mitigation</strong>, and <strong>symptom relief</strong>. Yes — palliative care is appropriate for any diagnosis and any stage of serious illness and <strong>can be provided together with curative treatment</strong> (<a href="?chapter=67#p1045">p1045</a>).
+<strong>Yes, alongside curative treatment; balance life prolongation, functional preservation, harm mitigation, and symptom relief</strong>, appropriate at any serious-illness diagnosis or stage. (<a href="?chapter=67#p1045">p1045</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="67s:recall-2"><summary>What distinguishes primary from specialist palliative care?</summary>
 
-All clinicians can provide <strong>primary palliative care</strong> (core symptom management, coordination of care, goals-of-care and advance care planning discussions, caregiver support, and referral when needed); <strong>specialty palliative care</strong> adds an interprofessional team (physicians, nurses, social workers, chaplains, and others) with palliative medicine expertise working alongside the patient's other clinicians (<a href="?chapter=67#p1045">p1045</a>).
+<strong>Any clinician gives primary care (symptoms, goals, coordination); specialists add an interprofessional palliative team</strong> providing dedicated expertise alongside the patient's other clinicians. (<a href="?chapter=67#p1045">p1045</a>)
 
 </details>
 
@@ -177,19 +314,19 @@ All clinicians can provide <strong>primary palliative care</strong> (core sympto
 
 <details class="study-self-check" data-check-key="67s:recall-3"><summary>What outcomes were associated with early concurrent palliative care in metastatic non-small-cell lung cancer (Temel trial), and what did ENABLE III find for 1-year survival?</summary>
 
-In the Temel randomized trial of ambulatory patients with newly diagnosed metastatic non-small-cell lung cancer, early concurrent palliative care was associated with <strong>higher quality of life</strong>, <strong>less depression</strong> (16% vs 38%), and <strong>longer median survival</strong> of <strong>11.6 versus 8.9 months</strong> (Hazzard prints rounded <em>12 months</em>). In <strong>ENABLE III</strong> across multiple advanced cancer types, starting concurrent palliative care at diagnosis rather than delaying by 3 months improved <strong>1-year survival from 48% to 63%</strong> (<a href="?chapter=67#p1047">p1047</a>).
+<strong>Better QoL, less depression (16% vs 38%), survival 11.6 vs 8.9 months</strong>; ENABLE III raised 1-year survival (48% to 63%) without 3-month delay. (<a href="?chapter=67#p1047">p1047</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="67s:recall-4"><summary>After what enrollment duration do the highest-quality hospice outcomes tend to occur, and what two benefits are reported in nursing-home residents with dementia?</summary>
 
-The highest-quality hospice outcomes tend to occur with enrollment <strong>longer than 30 days</strong>, and a major benefit is letting patients die in their own place of residence when wished. Nursing-home residents with dementia and cancer who received hospice in the last 30 days were <strong>less likely to die in a hospital</strong>, and hospice enrollment increases the likelihood that a patient with dementia who has pain <strong>receives an opioid</strong> (<a href="?chapter=67#p1047">p1047</a>).
+<strong>Enrollment longer than 30 days; fewer hospital deaths and more opioid pain treatment</strong>, allowing residents to die in their preferred residence. (<a href="?chapter=67#p1047">p1047</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="67s:recall-5"><summary>What did the noncancer palliative-care meta-analysis associate with palliative care?</summary>
 
-Across 28 trials of adults with chronic noncancer illness (13,664 patients, mean age 74; heart failure, multimorbidity, dementia, and COPD), palliative care was associated with <strong>less emergency department use</strong>, <strong>less hospitalization</strong>, and <strong>lower symptom burden</strong>; trials to date had been <strong>least promising in dementia</strong> (<a href="?chapter=67#p1047">p1047</a>).
+<strong>Less ED use, fewer hospitalizations, and lower symptom burden</strong> (28 trials, 13,664 patients, mean age 74), though benefits were least promising in dementia. (<a href="?chapter=67#p1047">p1047</a>)
 
 </details>
 
@@ -199,7 +336,7 @@ Across 28 trials of adults with chronic noncancer illness (13,664 patients, mean
 
 <details class="study-self-check" data-check-key="67s:recall-6"><summary>What should precede medication for dementia-related behavioral symptoms?</summary>
 
-Follow four steps before drugs: (1) <strong>identify</strong> the specific problem behavior and its severity, (2) <strong>identify potential triggers</strong>, (3) <strong>remove</strong> underlying physiologic and environmental triggers whenever possible, and (4) attempt <strong>nonpharmacologic interventions</strong>. Targeted pharmacotherapy is a final resort when safety is at risk, and the American Geriatrics Society recommends against antipsychotics as first-line treatment (<a href="?chapter=67#p1047">pp1047–1048</a>).
+<strong>Define behavior severity, identify and remove triggers, and try nonpharmacologic measures</strong>; avoid first-line antipsychotics because drugs remain a last resort for safety. (<a href="?chapter=67#p1047">pp1047–1048</a>)
 
 </details>
 
@@ -207,7 +344,7 @@ Follow four steps before drugs: (1) <strong>identify</strong> the specific probl
 
 <details class="study-self-check" data-check-key="67s:recall-7"><summary>What pain-treatment approach reduced behavioral symptoms in a nursing-home trial?</summary>
 
-An <strong>empiric stepwise pain protocol</strong> in nursing-home residents with moderate-to-severe dementia and behavioral disturbances decreased behavioral symptoms (reducing agitation by 17% in Husebo, 2011); most patients were treated at step 1 with <strong>acetaminophen</strong>, <strong>opioids</strong> may be tried for nonresponders, and the <strong>Pain Assessment in Advanced Dementia (PAINAD)</strong> scale may help assess pain (<a href="?chapter=67#p1048">p1048</a>).
+<strong>An empiric stepwise pain protocol</strong> (step-1 acetaminophen, opioids for nonresponders; PAINAD assessment) reduced agitation by 17% because untreated pain drives behavioral symptoms. (<a href="?chapter=67#p1048">p1048</a>)
 
 </details>
 
@@ -217,7 +354,7 @@ An <strong>empiric stepwise pain protocol</strong> in nursing-home residents wit
 
 <details class="study-self-check" data-check-key="67s:recall-8"><summary>What five behaviors does PAINAD score, and how do percutaneous feeding tubes affect outcomes in advanced dementia (plus how does Israeli law compare)?</summary>
 
-<strong>PAINAD</strong> (0–10) scores <strong>breathing</strong>, <strong>negative vocalization</strong>, <strong>facial expression</strong>, <strong>body language</strong>, and <strong>consolability</strong>. In advanced dementia, guidelines favor <strong>oral assisted feeding</strong> because feeding tubes have <em>not</em> improved survival, quality of life, aspiration prevention, nutritional markers, or pressure-ulcer healing, and are associated with <strong>new pressure ulcers</strong> and <strong>restraints</strong> (<a href="?chapter=67#p1048">p1048</a>). Under Israeli law (Dying Patient Act §§16(b), 17 and the 2016 National Committee), adapted oral feeding is preferred first, nutrition and fluids remain mandatory for statutory dying patients unless medically contraindicated (fluids only in the final stage unless causing suffering or harm), and <strong>PEG must never be inserted during an acute illness or in the statutory final stage</strong>.
+<strong>Breathing, negative vocalization, facial expression, body language, consolability</strong>; tubes add ulcers without survival benefit; Israeli law prefers oral feeding, barring acute or final-stage PEG. (<a href="?chapter=67#p1048">p1048</a>)
 
 </details>
 
@@ -225,43 +362,43 @@ An <strong>empiric stepwise pain protocol</strong> in nursing-home residents wit
 
 <details class="study-self-check" data-check-key="67s:recall-9"><summary>How did aspiration-pneumonia antibiotics affect survival and comfort in advanced dementia?</summary>
 
-In advanced dementia, antibiotics for aspiration pneumonia were associated with <strong>improved survival</strong> but <strong>not improved comfort</strong>; survival benefit was similar across administration routes, while <strong>intravenous therapy and hospitalization</strong> carried the greatest discomfort. Opioids, fans, and acetaminophen can increase comfort, and suspected urinary tract infections in nursing-home residents with advanced dementia rarely meet criteria and treating them did not prolong survival (<a href="?chapter=67#p1048">p1048</a>).
+<strong>Improved survival but not comfort</strong>; survival was similar across routes, whereas IV therapy and hospitalization caused the greatest discomfort (use opioids, fans, acetaminophen). (<a href="?chapter=67#p1048">p1048</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="67s:recall-10"><summary>How are the three stages of frailty distinguished and managed?</summary>
 
-<strong>Latent/pre-frail</strong> (1–2 criteria, not apparent without stressors): most responsive to <strong>prevention</strong> (resistance + aerobic/balance exercise, nutrition/vitamin D, treat depression, reduce polypharmacy). <strong>Early/frail</strong> (3 criteria: weakness, slowed walking, low activity): most responsive to <strong>intervention</strong> (resistance exercise, Tai chi/stretching/aerobic, nutritional supplementation—effective only with resistance exercise—and preoperative prehabilitation). <strong>End-stage/severe frailty</strong> (4–5 criteria with low cholesterol and albumin): irreversible pre-death phase in severely frail older adults with high <strong>6- to 12-month</strong> mortality → consider <strong>palliative approaches</strong> (optimize goal-directed abilities, home modification, caregiver support) (<a href="?chapter=67#p1049">p1049</a>).
+<strong>Pre-frail (1–2 criteria): prevention/exercise; early (3): resistance exercise, nutrition, prehab; severe (4–5, low cholesterol/albumin): palliative care</strong> for high 6–12 month mortality. (<a href="?chapter=67#p1049">p1049</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="67s:recall-11"><summary>What domains structure care for multimorbidity?</summary>
 
-The American Geriatrics Society stepwise approach uses five domains: (1) <strong>patient preferences</strong>, (2) <strong>interpreting the evidence</strong> (recognizing limits in older adults), (3) <strong>prognosis</strong> framing management decisions, (4) <strong>treatment complexity and clinical feasibility</strong>, and (5) <strong>optimizing therapies and care plans</strong> (<a href="?chapter=67#p1045">p1045</a>, <a href="?chapter=67#p1049">p1049</a>).
+<strong>Patient preferences, interpreting evidence, prognosis, treatment complexity/feasibility, and optimizing therapies</strong>; this aligns care because trial evidence has limits in older adults. (<a href="?chapter=67#p1045">p1045</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="67s:recall-12"><summary>What drives disparities in palliative care, and why should trained medical interpreters be used?</summary>
 
-Patients' attitudes and preferences are <em>not</em> the major source of disparities; <strong>clinical-encounter factors</strong> (bias/prejudice, stereotypes, uncertainty about preferences) and <strong>health-system factors</strong> (cultural and linguistic barriers, fragmentation, misaligned incentives) drive unequal care. Using family members as interpreters risks withheld information or incomplete translation, so a <strong>trained medical interpreter</strong> (bedside or telephone) is recommended (<a href="?chapter=67#p1050">p1050</a>).
+<strong>Clinical-encounter bias/stereotypes and health-system barriers</strong> (not patient preferences) drive disparities; use trained interpreters because family members risk withheld or incomplete translation. (<a href="?chapter=67#p1050">p1050</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="67s:recall-13"><summary>By how much do clinicians tend to overestimate survival, and how does time to benefit guide preventive care?</summary>
 
-Clinicians tend to <strong>overestimate patient survival by a factor of 3 to 5</strong> (prognostic indices such as ePrognosis.org may improve accuracy; <a href="?chapter=67#p1051">p1051</a>). Interventions whose <strong>time horizon to benefit</strong> takes years (such as cancer screening or tight glycemic control) expose frail older adults with shorter life expectancy to immediate harms without the possibility of benefit (<a href="?chapter=67#p1050">p1050</a>).
+<strong>By a factor of 3 to 5</strong>; forgo interventions taking years to benefit when life expectancy is shorter, preventing immediate harms without benefit. (<a href="?chapter=67#p1051">p1051</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="67s:recall-14"><summary>How can a clinician express prognostic uncertainty?</summary>
 
-Give <strong>time ranges</strong> (days to weeks, weeks to months, months to years) or <strong>best-case, worst-case, and most common scenarios</strong>, and support emotional reactions with <strong>empathic statements (naming the emotion)</strong> and <strong>therapeutic silence</strong> (<a href="?chapter=67#p1052">p1052</a>).
+<strong>Give time ranges (days–weeks to months–years) or best-, worst-, and most-common scenarios</strong>, supporting emotional reactions via empathic emotion-naming and therapeutic silence. (<a href="?chapter=67#p1052">p1052</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="67s:recall-15"><summary>What are the reported in-hospital CPR outcomes in adults older than 65 years, and what do ICARE and FICA stand for?</summary>
 
-Among adults older than 65 years undergoing in-hospital cardiopulmonary resuscitation, <strong>17%</strong> survive to hospital discharge and <strong>7%</strong> are discharged home (worse with metastatic cancer, sepsis, or multiple organ failure). <strong>ICARE</strong> structures code-status discussions (<em>Introduction, Care goals, Alignment, Recommendation, Exploration</em>), and <strong>FICA</strong> screens spiritual history (<em>Faith, Importance, Community, Address in care</em>) (<a href="?chapter=67#p1053">p1053</a>).
+<strong>17% survive to discharge, 7% home</strong> (worse with cancer, sepsis, organ failure); ICARE: Introduction, Care goals, Alignment, Recommendation, Exploration; FICA: Faith, Importance, Community, Address. (<a href="?chapter=67#p1053">p1053</a>)
 
 </details>
 
@@ -271,43 +408,22 @@ Among adults older than 65 years undergoing in-hospital cardiopulmonary resuscit
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch14">Ham's chapter 14: Palliative Care</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Serious illness conversations</strong></p>
-<ul>
-<li>The <strong>Serious Illness Conversation Guide</strong> (Ariadne Labs) runs in five steps: <strong>Set up, Assess, Share, Explore, Close</strong>. Prognosis is shared in one of three frames: <em>uncertainty</em> (things could worsen suddenly), <em>time</em> (a range such as weeks to months) or <em>function</em> (the patient may now be as strong as they will get). <span class="hams-cite">(Ham's p. 126–127)</span></li>
-<li>Recommended times to explore a seriously ill patient's values and goals: <strong>at diagnosis</strong>, after major hospitalizations or significant complications, at the <strong>onset of long-term residential care</strong>, and <strong>every 5 years</strong>. <span class="hams-cite">(Ham's p. 126)</span></li>
-<li>After eliciting values, do not skip the <strong>recommendation</strong>: summarize the patient's priorities and explicitly align them with the proposed plan. A nurse or social worker can elicit understanding and information preferences, then team up with the clinician who delivers the prognosis. <span class="hams-cite">(Ham's p. 126)</span></li>
-</ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Advance directives and the healthcare agent</strong></p>
 <ul>
-<li>A good healthcare agent (DPOA-HC) knows what gives the patient's life meaning and what conditions the patient would find <strong>intolerable (worse than death)</strong>, can <strong>separate their own preferences from the patient's</strong>, can be contacted quickly and can attend visits. <span class="hams-cite">(Ham's p. 126)</span></li>
-<li>Rules for the DPOA-HC: while the patient still has capacity, the agent has <strong>no more authority than anyone else</strong>; if two agents are named, <strong>both must agree</strong> unless specified otherwise; a clinician formally <strong>"activates"</strong> the agent when capacity is lost (and can "deactivate" after a transient impairment); when family disagree or time is short, the agent has the <strong>final say</strong>. <span class="hams-cite">(Ham's p. 128)</span></li>
-<li>Values change with age (a person in their <strong>60s</strong> may accept in their <strong>80s</strong> the loss of driving or living alone), so value statements should be revisited about every <strong>4 to 5 years</strong>, or at a major change in condition or function. <span class="hams-cite">(Ham's p. 128)</span></li>
-<li>Differs from Hazzard p. 1052: Ham's applies the surprise question over <strong>2 years</strong> (would the clinician be surprised by death within that time?) to prompt portable treatment orders; Hazzard applies it over <strong>the next year</strong> to prompt goals-of-care talks. <span class="hams-cite">(Ham's p. 128)</span></li>
+<li>Differs from Hazzard p. 1052: Ham's applies the surprise question over <strong>2 years</strong> to prompt portable treatment orders, whereas Hazzard applies it over <strong>the next year</strong> for goals-of-care discussions. <span class="hams-cite">(Ham's p. 128)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Capacity, competency and guardianship</strong></p>
 <ul>
-<li><strong>Competency</strong> is a legal determination made by a court; a <strong>guardian</strong> is appointed by formal petition and hearing and can hold authority over finances, residence, property and healthcare. <strong>Capacity</strong> is a clinical judgment by healthcare providers, specific to one decision at one time. <span class="hams-cite">(Ham's p. 128)</span></li>
-<li>Capacity is decision- and time-specific: a patient with early dementia may consent to an x-ray but not to major surgery or CPR; a delirious patient can <strong>regain</strong> capacity. Refer to psychiatry when the determination is controversial or unclear. <span class="hams-cite">(Ham's p. 128)</span></li>
-<li>Capacity for a specific decision requires <strong>all</strong> of: explaining the condition and its risks; the risks and benefits of <strong>accepting</strong> the intervention; the risks and benefits of <strong>declining</strong> it; and making the <strong>same decision consistently over time</strong>. <span class="hams-cite">(Ham's p. 128)</span></li>
+<li><strong>Competency</strong> is a court-determined legal status (appointing a guardian), whereas <strong>capacity</strong> is a clinician's decision- and time-specific judgment. <span class="hams-cite">(Ham's p. 128)</span></li>
+<li>Capacity is specific to time and complexity: a patient with early dementia may consent to an x-ray but not major surgery, and delirious patients can <strong>regain</strong> capacity. <span class="hams-cite">(Ham's p. 128)</span></li>
+<li>Decision-specific capacity requires <strong>all four</strong>: understanding the condition and risks, risks and benefits of accepting, risks and benefits of declining, and a consistent choice over time. <span class="hams-cite">(Ham's p. 128)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Breaking bad news</strong></p>
 <ul>
-<li>Buckman-based sequence: <strong>plan the meeting</strong> (who attends, privacy, no interruptions, tissues, everyone seated) → <strong>explore what the patient already knows</strong> → <strong>establish what they want to know</strong> (and who should receive information) → <strong>give the news</strong> → <strong>pause and respond to emotion</strong> → <strong>make a plan</strong>. <span class="hams-cite">(Ham's p. 131–132)</span></li>
-<li>Prepare the patient with a short warning that the news is bad, give the main message plainly first (for example, that the cancer can no longer be cured), and state results definitely: say the biopsy <em>shows</em> cancer, not that it suggests it. Never tell the patient nothing more can be done. <span class="hams-cite">(Ham's p. 131)</span></li>
-<li>After the news, <strong>pause</strong>; moving straight to an action plan is strongly discouraged. The <strong>NURSE</strong> skills for responding to emotion: <strong>N</strong>aming, <strong>U</strong>nderstanding, <strong>R</strong>especting, <strong>S</strong>upporting, <strong>E</strong>xploring. <span class="hams-cite">(Ham's p. 131–132)</span></li>
-<li>When making the plan, recommend <strong>one or two key next steps</strong> rather than a vague or complex multistage plan, and book a <strong>follow-up visit</strong> soon; open it by briefly repeating the news. <span class="hams-cite">(Ham's p. 132)</span></li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Prognosis</strong></p>
-<ul>
-<li>How fast function has been falling so far is the best guide to how fast it will fall next. Formal tools: Palliative Performance Index, <strong>Karnofsky Performance Scale</strong>, Palliative Prognostic Index, ePrognosis and <strong>GO-FAR</strong> (likely outcome of attempted resuscitation). <span class="hams-cite">(Ham's p. 132)</span></li>
-<li>Fit the prognostic frame to the illness: <strong>best case / worst case / most likely</strong> for acute illness such as stroke; the risk of a sudden severe turn for exacerbating disease (COPD, heart failure); "this may be the strongest you will be" for slow decline (frailty, dementia). Frame outcomes with hope, worry and wish statements. <span class="hams-cite">(Ham's p. 132)</span></li>
+<li>When breaking bad news, pause after delivering it rather than jumping to a plan; respond to emotion using <strong>NURSE</strong> (<strong>N</strong>aming, <strong>U</strong>nderstanding, <strong>R</strong>especting, <strong>S</strong>upporting, <strong>E</strong>xploring). <span class="hams-cite">(Ham's p. 131–132)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Requests for hastened death</strong></p>
 <ul>
-<li>First response to a request for hastened death: <strong>Empathize</strong>; <strong>Explore</strong> (for how long they have thought about it, whether there is a concrete plan); <strong>Align</strong> (promise support whatever happens). An empathic reply is often all the patient wanted. <span class="hams-cite">(Ham's p. 132–133)</span></li>
-<li>Features suggesting the request comes from <strong>mental illness/suicidality</strong>: marked active psychiatric illness, inconsistency with previously known values, an <strong>impulsive or violent plan</strong>, no consideration of the impact on family, lack of family support, cognitive impairment, and a reasonable chance of clinical improvement. These call for an immediate psychiatric response (safety plan, possible hospitalization). <span class="hams-cite">(Ham's p. 133)</span></li>
-<li>Then: treat <strong>reversible causes</strong> (an uncontrolled symptom, the belief of being a burden, misunderstanding of prognosis or costs); <strong>slow it down</strong> and confirm the wish persists over time, at a later meeting with family; support family; refer to hospice/palliative care; and repeat that the patient can <strong>change plans at any time</strong>. <span class="hams-cite">(Ham's p. 133–134)</span></li>
-<li>Definitions: <strong>euthanasia</strong> = intentional killing at the person's voluntary, competent request, typically by giving drugs; <strong>physician-assisted death</strong> = the physician provides medication that the terminally ill patient <strong>self-administers</strong>; <strong>VSED</strong> = voluntary stopping of eating and drinking by a capacitated person to hasten death. <span class="hams-cite">(Ham's p. 133)</span></li>
-<li><strong>Palliative sedation</strong>: sedating drugs lower a dying patient's consciousness, if needed until death, to relieve otherwise intractable suffering; the <strong>aim is relief, not shortening life</strong>. <span class="hams-cite">(Ham's p. 133)</span></li>
+<li>In requests for hastened death, suspect <strong>suicidality</strong> (requiring immediate psychiatric safety planning) when marked psychiatric illness, an impulsive or violent plan, cognitive impairment, value inconsistency, or likely clinical improvement is present. <span class="hams-cite">(Ham's p. 133)</span></li>
 </ul>
 </div>
