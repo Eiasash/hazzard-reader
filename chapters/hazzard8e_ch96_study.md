@@ -371,7 +371,7 @@ Mechanical prophylaxis uses intermittent pneumatic compression (IPC) or graduate
 | 60 mg/d (after 5 d) | Edoxaban VTE (30 mg/d if CrCl 15–50; avoid <15 mL/min) | — |
 | 3 mo / >3 mo | Provoked VTE duration (3 mo); unprovoked (>3 mo; ~20% 2-y recurrence) | — |
 
-<p class="section-sources">Sources: <a href="?chapter=96#p1509">Hazzard p. 1509–1522</a></p>
+<p class="section-sources">Sources: <a href="?chapter=96#p1509">Hazzard pp. 1509–1522</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-08ad58cb588514eb5cb52bcb,mcq-3906ed2ba944bc31f884ba0c,mcq-531c47b20663cad65778d880,mcq-b80e76fc9d76538fb9789ac7,mcq-367e30a2ed9b80657da3ed48,mcq-d45a5cf2195ae867feb692a3,mcq-15cb6cf6f024d61f71bb1c94">Asked 7x · 2026, 2025, 2023, 2022, 2021</a></p>
 
 ## Israeli context
@@ -398,43 +398,43 @@ Mechanical prophylaxis uses intermittent pneumatic compression (IPC) or graduate
 
 <details class="study-self-check" data-check-key="96s:recall-1"><summary>How do isolated prolonged aPTT causes differ clinically, and what two coagulation-panel errors appear in the book?</summary>
 
-<strong>Heparin, lupus anticoagulant (thrombosis), acquired hemophilia A (&gt;20% mortality), vWD, or intrinsic deficiencies</strong>; PT excludes factor IX and heparin prolongs aPTT, not isolated PT. (<a href="?chapter=96#p1512">p1512</a>)
+<strong>Heparin, lupus anticoagulant (thrombosis), acquired hemophilia A (&gt;20% mortality), vWD, or intrinsic deficiencies</strong>; PT excludes factor IX and heparin prolongs aPTT, not isolated PT. (<a href="?chapter=96#p1512">p. 1512</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="96s:recall-2"><summary>How does time from drug initiation distinguish drug-induced thrombocytopenia mechanisms, and why is day-5 TMP–SMX thrombocytopenia not myelosuppression?</summary>
 
-<strong>&lt;24 h reflects preexisting antibodies, 3–10 days anamnestic immunity, &gt;2 weeks myelosuppression</strong>; 7–10 day platelet lifespan prevents myelosuppressive plunge by day 5. (<a href="?chapter=96#p1513">p1513</a>)
+<strong>&lt;24 h reflects preexisting antibodies, 3–10 days anamnestic immunity, &gt;2 weeks myelosuppression</strong>; 7–10 day platelet lifespan prevents myelosuppressive plunge by day 5. (<a href="?chapter=96#p1513">p. 1513</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="96s:recall-3"><summary>Why does thrombocytopenia accompany arterial or venous clotting in APS and HIT, and how is each confirmed and treated?</summary>
 
-<strong>Antibodies activate and consume platelets</strong>: HIT (4Ts, PF4 ELISA, SRA) needs non-heparin anticoagulation; APS (aPL ≥12 weeks apart) needs warfarin over DOACs. (<a href="?chapter=96#p1514">p1514</a>)
+<strong>Antibodies activate and consume platelets</strong>: HIT (4Ts, PF4 ELISA, SRA) needs non-heparin anticoagulation; APS (aPL ≥12 weeks apart) needs warfarin over DOACs. (<a href="?chapter=96#p1514">p. 1514</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="96s:recall-4"><summary>What exact cutoff equality distinguishes the two-level Wells DVT and Wells PE scores, and how does age-adjusted D-dimer work now?</summary>
 
-<strong>Wells DVT likely ≥2 versus PE &gt;4</strong>; in age ≥50, D-dimer cutoff is age × 10 µg/L, prospectively validated for both PE and DVT. (<a href="?chapter=96#p1517">p1517</a>)
+<strong>Wells DVT likely ≥2 versus PE &gt;4</strong>; in age ≥50, D-dimer cutoff is age × 10 µg/L, prospectively validated for both PE and DVT. (<a href="?chapter=96#p1517">p. 1517</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="96s:recall-5"><summary>Which DOACs need a parenteral lead-in for acute VTE, what are the key renal/weight limits, and why should warfarin loading doses be avoided?</summary>
 
-<strong>Dabigatran (&gt;30 mL/min) and edoxaban (15–50 or ≤60 kg halved) need 5–10 d lead-in</strong>; apixaban/rivaroxaban do not. Start maintenance warfarin during ≥5 d overlap. (<a href="?chapter=96#p1520">p1520</a>)
+<strong>Dabigatran (&gt;30 mL/min) and edoxaban (15–50 or ≤60 kg halved) need 5–10 d lead-in</strong>; apixaban/rivaroxaban do not. Start maintenance warfarin during ≥5 d overlap. (<a href="?chapter=96#p1520">p. 1520</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="96s:recall-6"><summary>How is life-threatening bleeding reversed for each anticoagulant class after the December 2025 withdrawal of andexanet alfa?</summary>
 
-<strong>Protamine (UFH), 4F-PCC plus IV vitamin K 5–10 mg (warfarin), idarucizumab (dabigatran), and 4F-PCC (apixaban, rivaroxaban)</strong>; andexanet alfa caused excess thrombosis (14.6% vs 6.9%). (<a href="?chapter=96#p1522">p1522</a>)
+<strong>Protamine (UFH), 4F-PCC plus IV vitamin K 5–10 mg (warfarin), idarucizumab (dabigatran), and 4F-PCC (apixaban, rivaroxaban)</strong>; andexanet alfa caused excess thrombosis (14.6% vs 6.9%). (<a href="?chapter=96#p1522">p. 1522</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="96s:recall-7"><summary>What Padua Prediction Score threshold defines high VTE risk in medical inpatients, and which bleeding factors favor mechanical prophylaxis alone?</summary>
 
-<strong>Padua ≥4 points defines high risk</strong> (32-fold higher VTE); active peptic ulcer, platelets &lt;50 × 10⁹/L, or age &gt;85 favor IPC or stockings alone. (<a href="?chapter=96#p1522">p1522</a>)
+<strong>Padua ≥4 points defines high risk</strong> (32-fold higher VTE); active peptic ulcer, platelets &lt;50 × 10⁹/L, or age &gt;85 favor IPC or stockings alone. (<a href="?chapter=96#p1522">p. 1522</a>)
 
 </details>
 
@@ -442,49 +442,49 @@ Mechanical prophylaxis uses intermittent pneumatic compression (IPC) or graduate
 
 <details class="study-self-check" data-check-key="96s:recall-8"><summary>How do fibrinogen, von Willebrand factor, and PAI-1 change with normal aging?</summary>
 
-<strong>All three increase</strong>: fibrinogen ~10 mg/dL per decade, VWF 10%–20% per decade, and PAI-1, shifting hemostasis toward a net prothrombotic state. (<a href="?chapter=96#p1510">pp1510–1511</a>)
+<strong>All three increase</strong>: fibrinogen ~10 mg/dL per decade, VWF 10%–20% per decade, and PAI-1, shifting hemostasis toward a net prothrombotic state. (<a href="?chapter=96#p1510">pp. 1510–1511</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="96s:recall-9"><summary>What is the first step when isolated thrombocytopenia appears unexpectedly on an automated CBC without bleeding?</summary>
 
-<strong>Review the peripheral smear for clumping and redraw in citrate</strong> to exclude EDTA-dependent pseudothrombocytopenia (~0.1% of adult samples). (<a href="?chapter=96#p1515">p1515</a>)
+<strong>Review the peripheral smear for clumping and redraw in citrate</strong> to exclude EDTA-dependent pseudothrombocytopenia (~0.1% of adult samples). (<a href="?chapter=96#p1515">p. 1515</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="96s:recall-10"><summary>What platelet threshold defines primary ITP, when is first-line steroid treatment started, and what regimens are used?</summary>
 
-<strong>Isolated platelets &lt;100 × 10⁹/L defines ITP; treat &lt;30 × 10⁹/L</strong> (&lt;3 mo) with prednisone 0.5–2.0 mg/kg/day or dexamethasone 40 mg/day × 4 days. (<a href="?chapter=96#p1514">p1514</a>)
+<strong>Isolated platelets &lt;100 × 10⁹/L defines ITP; treat &lt;30 × 10⁹/L</strong> (&lt;3 mo) with prednisone 0.5–2.0 mg/kg/day or dexamethasone 40 mg/day × 4 days. (<a href="?chapter=96#p1514">p. 1514</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="96s:recall-11"><summary>What is the single most common risk factor for a first VTE in older adults, and do SSRIs raise VTE risk?</summary>
 
-<strong>Recent hospitalization is #1; SSRIs do not raise VTE risk</strong> because SSRIs impair platelet aggregation, increasing bleeding rather than thrombosis. (<a href="?chapter=96#p1515">p1515</a>)
+<strong>Recent hospitalization is #1; SSRIs do not raise VTE risk</strong> because SSRIs impair platelet aggregation, increasing bleeding rather than thrombosis. (<a href="?chapter=96#p1515">p. 1515</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="96s:recall-12"><summary>Which inherited thrombophilias are most common, and what malignancy-linked mutation predisposes to splanchnic venous thrombosis?</summary>
 
-<strong>Factor V Leiden (5%, 3–5× VTE) and prothrombin G20210A (~2%, 3×); JAK2 V617F</strong> myeloproliferative neoplasms predispose to arterial, venous, and splanchnic thrombosis. (<a href="?chapter=96#p1516">p1516</a>)
+<strong>Factor V Leiden (5%, 3–5× VTE) and prothrombin G20210A (~2%, 3×); JAK2 V617F</strong> myeloproliferative neoplasms predispose to arterial, venous, and splanchnic thrombosis. (<a href="?chapter=96#p1516">p. 1516</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="96s:recall-13"><summary>How common are post-thrombotic syndrome (PTS) after DVT and CTEPH after PE?</summary>
 
-<strong>PTS occurs in 20%–50% and CTEPH in 0.4%–6.2%</strong>; 5%–10% of DVT patients develop severe PTS with venous ulcers at 1–2 years. (<a href="?chapter=96#p1517">p1517</a>)
+<strong>PTS occurs in 20%–50% and CTEPH in 0.4%–6.2%</strong>; 5%–10% of DVT patients develop severe PTS with venous ulcers at 1–2 years. (<a href="?chapter=96#p1517">p. 1517</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="96s:recall-14"><summary>What is the standard IV unfractionated heparin dosing protocol, and when is UFH preferred over DOACs/LMWH?</summary>
 
-<strong>80 U/kg IV bolus then 18 U/kg/h infusion</strong> (q6h; anti-Xa 0.35–0.7 or 1.5–2.5× aPTT), preferred in severe renal insufficiency or high bleeding risk. (<a href="?chapter=96#p1520">p1520</a>)
+<strong>80 U/kg IV bolus then 18 U/kg/h infusion</strong> (q6h; anti-Xa 0.35–0.7 or 1.5–2.5× aPTT), preferred in severe renal insufficiency or high bleeding risk. (<a href="?chapter=96#p1520">p. 1520</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="96s:recall-15"><summary>What hemodynamic criterion justifies systemic thrombolysis in acute PE, and what is the minimum anticoagulation duration for transiently provoked VTE?</summary>
 
-<strong>Massive PE with SBP &lt;90 mm Hg (or ≥40 drop); 3 months for provoked VTE</strong> (age &gt;75 is a relative thrombolysis contraindication). (<a href="?chapter=96#p1520">pp1520–1521</a>)
+<strong>Massive PE with SBP &lt;90 mm Hg (or ≥40 drop); 3 months for provoked VTE</strong> (age &gt;75 is a relative thrombolysis contraindication). (<a href="?chapter=96#p1520">pp. 1520–1521</a>)
 
 </details>
 

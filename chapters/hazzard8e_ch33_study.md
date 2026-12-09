@@ -371,7 +371,7 @@ For the **Human Guide** technique, ask the patient's preferred side first. Touch
 | Up to 50% | Long-term care residents visually impaired (only 25% referred) | — |
 | 1–2 years | Device-use persistence window predicted best by caregiver support | — |
 
-<p class="section-sources">Sources: <a href="?chapter=33#p469">Hazzard p. 469–485</a></p>
+<p class="section-sources">Sources: <a href="?chapter=33#p469">Hazzard pp. 469–485</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-e1d465c64af524a488a79aac">Asked 1x · 2020</a></p>
 
 ## Israeli context
@@ -384,91 +384,91 @@ For the **Human Guide** technique, ask the patient's preferred side first. Touch
 
 <details class="study-self-check" data-check-key="33s:1"><summary>Which everyday visual changes commonly accompany healthy aging?</summary>
 
-<strong>Presbyopia (~age 45), glare, low-contrast/color loss, slow adaptation, narrowed field, and one-third slower accurate reading</strong> reflect normal lens and neural aging. (<a href="?chapter=33#p471">p471</a>)
+<strong>Presbyopia (~age 45), glare, low-contrast/color loss, slow adaptation, narrowed field, and one-third slower accurate reading</strong> reflect normal lens and neural aging. (<a href="?chapter=33#p471">p. 471</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="33s:2"><summary>How does visual acuity change in healthy aging compared with ocular disease?</summary>
 
-<strong>Corrected high-contrast acuity declines modestly in healthy aging</strong>; clear drops signal eye disease, whereas dim light, low contrast, or glare cause drastic loss. (<a href="?chapter=33#p471">p471</a>)
+<strong>Corrected high-contrast acuity declines modestly in healthy aging</strong>; clear drops signal eye disease, whereas dim light, low contrast, or glare cause drastic loss. (<a href="?chapter=33#p471">p. 471</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="33s:3"><summary>How did lighting and contrast change measured acuity in the age-82 sample?</summary>
 
-<strong>Median acuity (n=900) fell from 6/9 (20/30) to 6/48 (20/160)</strong> under low contrast (~6/16.5 [20/55] bright, 6/36 [20/120] dim, 6/48 glare), showing optical degradation. (<a href="?chapter=33#p471">p471</a>)
+<strong>Median acuity (n=900) fell from 6/9 (20/30) to 6/48 (20/160)</strong> under low contrast (~6/16.5 [20/55] bright, 6/36 [20/120] dim, 6/48 glare), showing optical degradation. (<a href="?chapter=33#p471">p. 471</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="33s:4"><summary>What explains slow reading and poor face recognition with macular disease?</summary>
 
-<strong>A central scotoma removes detailed foveal vision</strong> and impairs contrast/color perception, forcing bilateral patients to use an eccentric preferred retinal locus (PRL). (<a href="?chapter=33#p473">p473</a>)
+<strong>A central scotoma removes detailed foveal vision</strong> and impairs contrast/color perception, forcing bilateral patients to use an eccentric preferred retinal locus (PRL). (<a href="?chapter=33#p473">p. 473</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="33s:5"><summary>Which pattern of visual loss can diabetic retinopathy produce?</summary>
 
-<strong>Foveal blur, scattered scotomas, large field loss, fluctuating vision, and sudden smoky/veil/string shadows</strong> result from macular edema, hemorrhages, laser, or retinal detachment. (<a href="?chapter=33#p473">p473</a>)
+<strong>Foveal blur, scattered scotomas, large field loss, fluctuating vision, and sudden smoky/veil/string shadows</strong> result from macular edema, hemorrhages, laser, or retinal detachment. (<a href="?chapter=33#p473">p. 473</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="33s:6"><summary>Why may someone with preserved central acuity still miss a doorway or obstacle?</summary>
 
-<strong>Peripheral visual field loss</strong> (glaucoma, postchiasmatic brain injury) prevents detecting objects outside central fixation, causing collisions and a "jack-in-the-box" startle effect. (<a href="?chapter=33#p473">p473</a>)
+<strong>Peripheral visual field loss</strong> (glaucoma, postchiasmatic brain injury) prevents detecting objects outside central fixation, causing collisions and a "jack-in-the-box" startle effect. (<a href="?chapter=33#p473">p. 473</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="33s:7"><summary>Which chart does the chapter recommend for contrast sensitivity testing?</summary>
 
-<strong>The Pelli-Robson chart</strong> is recommended alongside a logarithmic visual acuity chart because it is easy to use and reliable. (<a href="?chapter=33#p474">p474</a>)
+<strong>The Pelli-Robson chart</strong> is recommended alongside a logarithmic visual acuity chart because it is easy to use and reliable. (<a href="?chapter=33#p474">p. 474</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="33s:8"><summary>Which findings justify referral for low-vision rehabilitation?</summary>
 
-<strong>Better-eye acuity below 6/15 (20/50) (worse than 6/12 [20/40]), field loss, low contrast, glare/adaptation issues, TBI, or cataract surgery with maculopathy</strong> threaten independence. (<a href="?chapter=33#p475">p475</a>)
+<strong>Better-eye acuity below 6/15 (20/50) (worse than 6/12 [20/40]), field loss, low contrast, glare/adaptation issues, TBI, or cataract surgery with maculopathy</strong> threaten independence. (<a href="?chapter=33#p475">p. 475</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="33s:9"><summary>What should the initial functional interview and assessment establish?</summary>
 
-<strong>Priority daily tasks</strong> (medications, meals, walking) plus target size, distance, lighting, and visual/nonvisual skills in their daily environment to tailor rehabilitation. (<a href="?chapter=33#p475">p475</a>)
+<strong>Priority daily tasks</strong> (medications, meals, walking) plus target size, distance, lighting, and visual/nonvisual skills in their daily environment to tailor rehabilitation. (<a href="?chapter=33#p475">p. 475</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="33s:10"><summary>What does eccentric viewing train?</summary>
 
-<strong>Deliberate fixation using an undamaged preferred retinal locus (PRL)</strong> outside a central scotoma, coordinated with magnification to maximize visual field and acuity. (<a href="?chapter=33#p482">p482</a>)
+<strong>Deliberate fixation using an undamaged preferred retinal locus (PRL)</strong> outside a central scotoma, coordinated with magnification to maximize visual field and acuity. (<a href="?chapter=33#p482">p. 482</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="33s:11"><summary>Why can near-normal comprehension coexist with very slow reading in macular loss?</summary>
 
-<strong>Macular atrophy shrinks visual span</strong> (characters seen at once), slowing word acquisition according to atrophy size while sparing word-identification accuracy and comprehension. (<a href="?chapter=33#p482">p482</a>)
+<strong>Macular atrophy shrinks visual span</strong> (characters seen at once), slowing word acquisition according to atrophy size while sparing word-identification accuracy and comprehension. (<a href="?chapter=33#p482">p. 482</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="33s:12"><summary>How can kitchen controls and pantry items be made easier and safer to use?</summary>
 
-<strong>Add bright tactile dial dots, colored can bands, fixed placement, high contrast, and stove flame-tamer plates</strong> to prevent errors without fine vision. (<a href="?chapter=33#p483">p483</a>)
+<strong>Add bright tactile dial dots, colored can bands, fixed placement, high contrast, and stove flame-tamer plates</strong> to prevent errors without fine vision. (<a href="?chapter=33#p483">p. 483</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="33s:13"><summary>What lighting conditions make mobility harder for older adults with low vision?</summary>
 
-<strong>Reflected glare, curb shadows, dim corridors, and abrupt light-dark transitions</strong> overwhelm slowed adaptation and obscure hazards, especially with peripheral field loss. (<a href="?chapter=33#p472">p472</a>)
+<strong>Reflected glare, curb shadows, dim corridors, and abrupt light-dark transitions</strong> overwhelm slowed adaptation and obscure hazards, especially with peripheral field loss. (<a href="?chapter=33#p472">p. 472</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="33s:14"><summary>What can family members learn from a low-vision evaluation, and why does their involvement matter?</summary>
 
-<strong>How lighting, glare, and field loss explain behaviors, plus leaving items unmoved</strong>; family support is the strongest predictor of device use at 1–2 years. (<a href="?chapter=33#p479">p479</a>)
+<strong>How lighting, glare, and field loss explain behaviors, plus leaving items unmoved</strong>; family support is the strongest predictor of device use at 1–2 years. (<a href="?chapter=33#p479">p. 479</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="33s:15"><summary>How can staff preserve autonomy when caring for visually impaired older adults in palliative or long-term care?</summary>
 
-<strong>Knock, introduce yourself, speak directly, narrate touch/exit, keep aids/bell fixed nearby, clock-orient trays, and use Human Guide</strong> to maintain safety and orientation. (<a href="?chapter=33#p486">p486</a>)
+<strong>Knock, introduce yourself, speak directly, narrate touch/exit, keep aids/bell fixed nearby, clock-orient trays, and use Human Guide</strong> to maintain safety and orientation. (<a href="?chapter=33#p486">p. 486</a>)
 
 </details>
 

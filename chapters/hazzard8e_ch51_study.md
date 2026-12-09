@@ -426,7 +426,7 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
-| Glucocorticoid sick-day rule | Chronic (>1 mo): fever ≥38.6 °C triples dose 3 d (>10 mg/d prednisone exempt); 100 mg IM if oral fails | [Ch. 97 p. 1532](?chapter=97#p1532) · 2026 |
+| Glucocorticoid sick-day rule | Chronic (>1 mo): fever ≥38.6 °C triples dose 3 d (>10 mg/d prednisone exempt); 100 mg IM if oral fails | [Ch. 97, p. 1532](?chapter=97#p1532) · 2026 |
 | Atypical femoral fracture (AFF) | 3.2–50/100,000 person-yr (long-term may exceed 100); >5 yr use, falls post-stop; image thigh pain | [p. 774](?chapter=51#p774), [p. 777](?chapter=51#p777) · 2026 |
 | Denosumab (60 mg SC q6mo) | 68% vertebral, 40% hip, 20% nonvertebral (3 yr); effect lost by 12 mo; rare ONJ | [p. 774](?chapter=51#p774), [p. 776](?chapter=51#p776) · 2026, 2022 |
 | Glucocorticoid osteoporosis (GIOP) | ~30% prevalence; loss first 6 mo, usually ≥7.5 mg/d >3 mo | [p. 769](?chapter=51#p769) · 2026, 2025 |
@@ -452,7 +452,7 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 | Abaloparatide (80 mcg SC/d) | 86% vertebral (table ~57%), 43% nonvertebral (18 mo); max 2 yr; antiresorptive next | [p. 774](?chapter=51#p774), [p. 777](?chapter=51#p777) |
 | Romosozumab (210 mg SC/mo) | Max 12 mo (cardiovascular/cancer); then denosumab 75% vertebral; vs alendronate 48% vertebral, 38% hip, 19% nonvertebral | [p. 777](?chapter=51#p777) |
 
-<p class="section-sources">Sources: <a href="?chapter=51#p759">Hazzard pp. 759–778</a> (<a href="?chapter=51#book-table-51-1">Tables 51-1</a>–<a href="?chapter=51#book-table-51-5">51-5</a>); <a href="?chapter=97#p1532">Ch. 97 p. 1532</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=51#p759">Hazzard pp. 759–778</a> (<a href="?chapter=51#book-table-51-1">Tables 51-1</a>–<a href="?chapter=51#book-table-51-5">51-5</a>); <a href="?chapter=97#p1532">Ch. 97, p. 1532</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-50371b2acb85b22aca082547,mcq-b9e9379a1932f5609365e505,mcq-0dd3353be9d7e981544cb1cf,mcq-4b4661426332a286351b76b3,mcq-8d483913bdc5a9afe5b428bb,mcq-3bde7ff46a9992e97fc59c24,mcq-54dfe84830860d7279d79548,mcq-f61f4503b91e103bbd6d96d0,mcq-4f755479112a3e00ce0716a7,mcq-d445375f0e6d51ddd11cf38f">Asked 10x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
@@ -469,19 +469,19 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 
 <details class="study-self-check" data-check-key="51s:recall-1"><summary>How does the WHO classify DXA T-scores, why is the T-score (not Z-score) used in older adults, and what share of hip fractures occur above the osteoporosis threshold?</summary>
 
-<strong>Normal ≥−1.0, osteopenia &lt;−1.0 to &gt;−2.5, osteoporosis ≤−2.5</strong> (severe adds fragility fracture); young-adult T-scores expose age-related loss, yet &gt;50% of hip fractures occur &gt;−2.5. (<a href="?chapter=51#p759">pp759</a>)
+<strong>Normal ≥−1.0, osteopenia &lt;−1.0 to &gt;−2.5, osteoporosis ≤−2.5</strong> (severe adds fragility fracture); young-adult T-scores expose age-related loss, yet &gt;50% of hip fractures occur &gt;−2.5. (<a href="?chapter=51#p759">p. 759</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="51s:recall-2"><summary>How long do cortical and trabecular resorption and a full bone remodeling cycle last, and how do RANKL, osteoprotegerin, and sclerostin regulate bone cells?</summary>
 
-<strong>~30 days cortical, 43 trabecular resorption; 6–9 months remodeling;</strong> RANKL drives osteoclasts (blocked by OPG decoy), while sclerostin inhibits Wnt osteoblast formation. (<a href="?chapter=51#p762">pp762</a>)
+<strong>~30 days cortical, 43 trabecular resorption; 6–9 months remodeling;</strong> RANKL drives osteoclasts (blocked by OPG decoy), while sclerostin inhibits Wnt osteoblast formation. (<a href="?chapter=51#p762">p. 762</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="51s:recall-3"><summary>What proportion of women and men will suffer a hip fracture by age 90, and what is the lifetime vertebral fracture risk?</summary>
 
-<strong>1/3 of women, 1/6 of men</strong> suffer hip fracture by age 90 (~12% lifetime vertebral risk, both sexes); menopause and longevity heighten risk. (<a href="?chapter=51#p760">p760</a>)
+<strong>1/3 of women, 1/6 of men</strong> suffer hip fracture by age 90 (~12% lifetime vertebral risk, both sexes); menopause and longevity heighten risk. (<a href="?chapter=51#p760">p. 760</a>)
 
 </details>
 
@@ -491,31 +491,31 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 
 <details class="study-self-check" data-check-key="51s:recall-4"><summary>What is a major limitation of the FRAX tool, and which tool addresses it?</summary>
 
-<strong>FRAX omits falls; Garvan includes prior falls</strong> (5- and 10-year risk; FRAXplus also adjusts), because omitting falls underestimates risk in frequent fallers. (<a href="?chapter=51#p770">p770</a>)
+<strong>FRAX omits falls; Garvan includes prior falls</strong> (5- and 10-year risk; FRAXplus also adjusts), because omitting falls underestimates risk in frequent fallers. (<a href="?chapter=51#p770">p. 770</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="51s:recall-5"><summary>Which fragility fractures trigger osteoporosis pharmacotherapy without requiring a DXA scan first, and what is the first-year repeat fracture risk?</summary>
 
-<strong>Hip, vertebral, or wrist fragility fractures warrant therapy without DXA</strong> (or osteopenic pelvis, proximal humerus) because first-year repeat fracture risk is 20%. (<a href="?chapter=51#p768">p768</a>)
+<strong>Hip, vertebral, or wrist fragility fractures warrant therapy without DXA</strong> (or osteopenic pelvis, proximal humerus) because first-year repeat fracture risk is 20%. (<a href="?chapter=51#p768">p. 768</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="51s:recall-6"><summary>When should secondary causes of osteoporosis be investigated, and what are the diagnostic tests for hyperthyroidism, primary hyperparathyroidism, multiple myeloma, and male hypogonadism?</summary>
 
-<strong>Evaluate acute compression fracture, Z-score ≤−2.0, or men</strong> to catch reversible loss: T4/TSH (hyperthyroidism), ionized Ca/PTH (hyperparathyroidism), CBC/SPEP/UPEP (myeloma), bioavailable testosterone/prolactin (hypogonadism). (<a href="?chapter=51#p768">p768</a>)
+<strong>Evaluate acute compression fracture, Z-score ≤−2.0, or men</strong> to catch reversible loss: T4/TSH (hyperthyroidism), ionized Ca/PTH (hyperparathyroidism), CBC/SPEP/UPEP (myeloma), bioavailable testosterone/prolactin (hypogonadism). (<a href="?chapter=51#p768">p. 768</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="51s:recall-7"><summary>At what glucocorticoid exposure does bone loss typically occur, how is glucocorticoid-induced osteoporosis prevented, and what is the sick-day rule for chronic steroid users?</summary>
 
-<strong>Loss peaks in 6 months at ≥7.5 mg/day (&gt;3 months; assess ≥2.5);</strong> start bisphosphonate/denosumab/PTH, Ca/D; fever ≥38.6°C triples replacement 3 days (exempt &gt;10 mg/day). (<a href="?chapter=51#p769">p769</a>)
+<strong>Loss peaks in 6 months at ≥7.5 mg/day (&gt;3 months; assess ≥2.5);</strong> start bisphosphonate/denosumab/PTH, Ca/D; fever ≥38.6°C triples replacement 3 days (exempt &gt;10 mg/day). (<a href="?chapter=51#p769">p. 769</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="51s:recall-8"><summary>Which office performance cut-offs flag high fall risk, and what SARC-F score predicts clinically important sarcopenia?</summary>
 
-<strong>Semi-tandem &lt;10s, gait &lt;0.8 m/s, TUG &gt;14s, one-leg &lt;5s, POMA &lt;19;</strong> SARC-F ≥4/10 predicts sarcopenia (~95% specificity) reflecting impaired strength and balance. (<a href="?chapter=51#p771">p771</a>)
+<strong>Semi-tandem &lt;10s, gait &lt;0.8 m/s, TUG &gt;14s, one-leg &lt;5s, POMA &lt;19;</strong> SARC-F ≥4/10 predicts sarcopenia (~95% specificity) reflecting impaired strength and balance. (<a href="?chapter=51#p771">p. 771</a>)
 
 </details>
 
@@ -525,13 +525,13 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 
 <details class="study-self-check" data-check-key="51s:recall-9"><summary>What are Hazzard's vs current calcium and vitamin D targets, why are supplements alone inadequate for osteoporosis, and why are bolus vitamin D regimens avoided?</summary>
 
-<strong>Calcium 1,200–1,500 mg/day (now 1,000–1,200), vitamin D ≥800–1,000 IU/day</strong> are drug adjuncts only; bolus dosing (500,000 IU/year, 60,000 IU/month) increases falls and fractures. (<a href="?chapter=51#p772">p772</a>)
+<strong>Calcium 1,200–1,500 mg/day (now 1,000–1,200), vitamin D ≥800–1,000 IU/day</strong> are drug adjuncts only; bolus dosing (500,000 IU/year, 60,000 IU/month) increases falls and fractures. (<a href="?chapter=51#p772">p. 772</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="51s:recall-10"><summary>What is the renal contraindication for alendronate and zoledronic acid, what is alendronate's time to benefit at age 70 or older, and what mortality benefit did zoledronic acid show after hip fracture?</summary>
 
-<strong>Avoid below eGFR/CrCl 35 mL/min or AKI</strong> (nephrotoxicity); alendronate needs 8 months (≥70), and yearly zoledronate 5 mg cuts post-hip mortality (9.6% vs 13%). (<a href="?chapter=51#p774">p774</a>)
+<strong>Avoid below eGFR/CrCl 35 mL/min or AKI</strong> (nephrotoxicity); alendronate needs 8 months (≥70), and yearly zoledronate 5 mg cuts post-hip mortality (9.6% vs 13%). (<a href="?chapter=51#p774">p. 774</a>)
 
 </details>
 
@@ -539,7 +539,7 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 
 <details class="study-self-check" data-check-key="51s:recall-11"><summary>Why do missed denosumab doses trigger rapid bone loss and multiple vertebral fractures, and what does the 2024 boxed warning add for advanced CKD?</summary>
 
-<strong>Not bone-bound, stopping triggers rebound resorption</strong> and vertebral fractures in 12 months; eGFR &lt;30 risks severe/fatal hypocalcemia (weeks 2–5), requiring CKD-MBD correction and monitoring. (<a href="?chapter=51#p774">pp774</a>)
+<strong>Not bone-bound, stopping triggers rebound resorption</strong> and vertebral fractures in 12 months; eGFR &lt;30 risks severe/fatal hypocalcemia (weeks 2–5), requiring CKD-MBD correction and monitoring. (<a href="?chapter=51#p774">p. 774</a>)
 
 </details>
 
@@ -551,13 +551,13 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 
 <details class="study-self-check" data-check-key="51s:recall-12"><summary>What are Hazzard's indications for teriparatide, why was it limited to 2 years, and what must follow an anabolic course?</summary>
 
-<strong>T-score &lt;−3.5, fracture &lt;−2.5, 2-year bisphosphonate failure, very high risk;</strong> 2-year limit (3 max) from rat osteosarcoma; follow with antiresorptive to keep BMD gains. (<a href="?chapter=51#p776">pp776</a>)
+<strong>T-score &lt;−3.5, fracture &lt;−2.5, 2-year bisphosphonate failure, very high risk;</strong> 2-year limit (3 max) from rat osteosarcoma; follow with antiresorptive to keep BMD gains. (<a href="?chapter=51#p776">p. 776</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="51s:recall-13"><summary>How does romosozumab act on bone, why is it limited to 12 monthly doses, and what is its boxed warning?</summary>
 
-<strong>Anti-sclerostin antibody increases formation, lowers resorption</strong> (210 mg monthly); 12-dose limit as anabolism wanes; boxed warning: MI, stroke, CV death (avoid &lt;1 yr post-MI/stroke). (<a href="?chapter=51#p777">p777</a>)
+<strong>Anti-sclerostin antibody increases formation, lowers resorption</strong> (210 mg monthly); 12-dose limit as anabolism wanes; boxed warning: MI, stroke, CV death (avoid &lt;1 yr post-MI/stroke). (<a href="?chapter=51#p777">p. 777</a>)
 
 </details>
 
@@ -565,13 +565,13 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 
 <details class="study-self-check" data-check-key="51s:recall-14"><summary>How is osteonecrosis of the jaw defined, and how do you recognize and evaluate a suspected atypical femoral fracture?</summary>
 
-<strong>ONJ: exposed necrotic jawbone unhealed ≥8 weeks; AFF: lateral transverse subtrochanteric/diaphyseal stress fracture</strong> (cortical thickening); evaluate thigh/groin pain with bilateral femur X-rays (then MRI). (<a href="?chapter=51#p776">pp776</a>)
+<strong>ONJ: exposed necrotic jawbone unhealed ≥8 weeks; AFF: lateral transverse subtrochanteric/diaphyseal stress fracture</strong> (cortical thickening); evaluate thigh/groin pain with bilateral femur X-rays (then MRI). (<a href="?chapter=51#p776">p. 776</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="51s:recall-15"><summary>When is a bisphosphonate drug holiday considered, and what are Hazzard's vitamin D repletion thresholds and first-line drugs in nursing homes?</summary>
 
-<strong>Holiday at 3–5 yr (low/moderate risk);</strong> nursing homes: ≥800 IU D, 1,200 mg Ca (≤50 nmol/L→2,000; ≤30→50,000 load, 3,000–4,000), bisphosphonates first-line (IV aids adherence). (<a href="?chapter=51#p777">p777</a>)
+<strong>Holiday at 3–5 yr (low/moderate risk);</strong> nursing homes: ≥800 IU D, 1,200 mg Ca (≤50 nmol/L→2,000; ≤30→50,000 load, 3,000–4,000), bisphosphonates first-line (IV aids adherence). (<a href="?chapter=51#p777">p. 777</a>)
 
 </details>
 

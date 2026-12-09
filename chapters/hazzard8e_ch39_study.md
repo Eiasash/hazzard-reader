@@ -312,7 +312,7 @@ Medication challenges unmask reduced cognitive, bladder, and motor reserve. Anti
 | 0.1 mg daily | Fludrocortisone dose for isolated mineralocorticoid deficiency | — |
 | 5%/week; 40% at 6 weeks | Bed-rest muscle mass loss and strength decline | — |
 
-<p class="section-sources">Sources: <a href="?chapter=39#p575">Hazzard p. 575–590</a></p>
+<p class="section-sources">Sources: <a href="?chapter=39#p575">Hazzard pp. 575–590</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4c7f1796411e5742b15b4aea,mcq-8d25a66a3df7ec66e248a685,mcq-28f16301f638acf0121222dd,mcq-e3d703443b76b9de6cb9b9b3,mcq-a607490c61c3576b8a25b473">Asked 5x · 2026, 2025, 2021</a></p>
 
 ## Test yourself
@@ -329,90 +329,90 @@ Medication challenges unmask reduced cognitive, bladder, and motor reserve. Anti
 
 <details class="study-self-check" data-check-key="39s:1"><summary>How can an older patient appear normal at rest despite poor physiological reserve?</summary>
 
-<strong>Homeostenosis</strong> preserves baseline function while narrowing reserve; acute stress then unmasks deficits hidden at rest. (p575–576, p580)
+<strong>Homeostenosis</strong> preserves baseline function while narrowing reserve; acute stress then unmasks deficits hidden at rest. (pp. 575–576, 580)
 
 </details>
 
 <details class="study-self-check" data-check-key="39s:2"><summary>Which responses to cold decline with aging?</summary>
 
-<strong>Cold perception, shivering intensity, thermogenesis, and peripheral vasoconstriction</strong> can all decline, impairing cold detection and heat conservation. (p581–582)
+<strong>Cold perception, shivering intensity, thermogenesis, and peripheral vasoconstriction</strong> can all decline, impairing cold detection and heat conservation. (pp. 581–582)
 
 </details>
 
 <details class="study-self-check" data-check-key="39s:3"><summary>How does the book define hypothermia for clinical purposes?</summary>
 
-<strong>Core temperature below 35°C</strong>, measured with a suitable tympanic, rectal, or esophageal probe for accurate low-range detection. (p582)
+<strong>Core temperature below 35°C</strong>, measured with a suitable tympanic, rectal, or esophageal probe for accurate low-range detection. (p. 582)
 
 </details>
 
 <details class="study-self-check" data-check-key="39s:4"><summary>Why can indoor settings still pose a hypothermia risk?</summary>
 
-<strong>Immobile or frail patients</strong> may fail to notice cold or generate enough heat, even inside air-conditioned facilities. (p582–583)
+<strong>Immobile or frail patients</strong> may fail to notice cold or generate enough heat, even inside air-conditioned facilities. (pp. 582–583)
 
 </details>
 
 <details class="study-self-check" data-check-key="39s:5"><summary>Which reversible causes should be considered in unexplained hypothermia?</summary>
 
-<strong>Infection, hypoglycemia, hypothyroidism, malnutrition, sedating drugs, and prolonged immobility</strong>; each impairs heat generation or thermoregulation and needs prompt treatment. (p583)
+<strong>Infection, hypoglycemia, hypothyroidism, malnutrition, sedating drugs, and prolonged immobility</strong>; each impairs heat generation or thermoregulation and needs prompt treatment. (p. 583)
 
 </details>
 
 <details class="study-self-check" data-check-key="39s:6"><summary>Which electrocardiogram (ECG) feature can support hypothermia?</summary>
 
-<strong>J or Osborn waves</strong> after the QRS are relatively specific and can resolve as core temperature normalizes. (p583)
+<strong>J or Osborn waves</strong> after the QRS are relatively specific and can resolve as core temperature normalizes. (p. 583)
 
 </details>
 
 <details class="study-self-check" data-check-key="39s:7"><summary>What makes severe hypothermia a cardiac emergency?</summary>
 
-<strong>Bradycardia and ventricular dysrhythmias</strong> can occur, and even minor stimulation may precipitate arrhythmia, making cardiac monitoring essential. (p583)
+<strong>Bradycardia and ventricular dysrhythmias</strong> can occur, and even minor stimulation may precipitate arrhythmia, making cardiac monitoring essential. (p. 583)
 
 </details>
 
 <details class="study-self-check" data-check-key="39s:8"><summary>Which responses to heat may be impaired?</summary>
 
-<strong>Sweating, cutaneous vasodilatation, and raising cardiac output</strong> can diminish, limiting the body's ability to dissipate heat. (p581, p584–585)
+<strong>Sweating, cutaneous vasodilatation, and raising cardiac output</strong> can diminish, limiting the body's ability to dissipate heat. (pp. 581, 584–585)
 
 </details>
 
 <details class="study-self-check" data-check-key="39s:9"><summary>Why does an absence of thirst fail to exclude significant dehydration?</summary>
 
-<strong>Thirst perception diminishes with age</strong>, and the kidney may conserve water and sodium less effectively during depletion. (p581, p586)
+<strong>Thirst perception diminishes with age</strong>, and the kidney may conserve water and sodium less effectively during depletion. (pp. 581, 586)
 
 </details>
 
 <details class="study-self-check" data-check-key="39s:10"><summary>How does vasopressin respond to osmotic versus volume stress?</summary>
 
-<strong>Hyperosmotic response can increase, whereas hypovolemic response may be impaired</strong>, weakening volume-loss compensation. (p581, p586)
+<strong>Hyperosmotic response can increase, whereas hypovolemic response may be impaired</strong>, weakening volume-loss compensation. (pp. 581, 586)
 
 </details>
 
 <details class="study-self-check" data-check-key="39s:11"><summary>What determines how symptomatic hyponatremia appears?</summary>
 
-<strong>Both the magnitude and speed of sodium fall</strong> determine symptoms; always interpret mental-status changes against usual cognition. (p586)
+<strong>Both the magnitude and speed of sodium fall</strong> determine symptoms; always interpret mental-status changes against usual cognition. (p. 586)
 
 </details>
 
 <details class="study-self-check" data-check-key="39s:12"><summary>Which fluid does the book use first for hypernatremia with shock?</summary>
 
-<strong>Start 0.9% saline</strong> to restore effective circulation first, then address the water deficit with more hypotonic fluid. (p588)
+<strong>Start 0.9% saline</strong> to restore effective circulation first, then address the water deficit with more hypotonic fluid. (p. 588)
 
 </details>
 
 <details class="study-self-check" data-check-key="39s:13"><summary>Why can a high BUN-to-creatinine ratio mislead?</summary>
 
-<strong>Low muscle mass can lower creatinine</strong>, raising the ratio; conversely, low protein intake can obscure the expected BUN rise. (p589)
+<strong>Low muscle mass can lower creatinine</strong>, raising the ratio; conversely, low protein intake can obscure the expected BUN rise. (p. 589)
 
 </details>
 
 <details class="study-self-check" data-check-key="39s:14"><summary>What endocrine disorder can present as repeated saline-responsive hypotension?</summary>
 
-<strong>Adrenal or isolated mineralocorticoid deficiency</strong> impairs volume conservation, and absence of frank hyperkalemia does not exclude it. (p589)
+<strong>Adrenal or isolated mineralocorticoid deficiency</strong> impairs volume conservation, and absence of frank hyperkalemia does not exclude it. (p. 589)
 
 </details>
 
 <details class="study-self-check" data-check-key="39s:15"><summary>Why can medication for urgency precipitate urinary retention?</summary>
 
-<strong>Aging or obstruction may reduce detrusor contractile reserve</strong>, allowing an anticholinergic to push an underactive bladder into retention. (p589–590)
+<strong>Aging or obstruction may reduce detrusor contractile reserve</strong>, allowing an anticholinergic to push an underactive bladder into retention. (pp. 589–590)
 
 </details>

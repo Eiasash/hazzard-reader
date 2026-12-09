@@ -307,7 +307,7 @@ Physical activity, a low-meat, vegetable-rich diet, and managing obesity and dia
 | 40%–60% (≥ 6 months) | 5-ARI PSA reduction; rebaseline PSA after ≥ 6 months | — |
 | 5 mg/day | Tadalafil daily dose (avoid nitrates; hypotension with α-blockers) | — |
 
-<p class="section-sources">Sources: <a href="?chapter=38#p555">Hazzard p. 555–570</a></p>
+<p class="section-sources">Sources: <a href="?chapter=38#p555">Hazzard pp. 555–570</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e2d127b4b2b341b7154a9425,mcq-c5345b7ff1fe72dfb2afcbb8,mcq-7c2dad0adf8d1917ff506524">Asked 3x · 2024, 2022, 2020</a></p>
 
 ## Israeli context
@@ -328,91 +328,91 @@ Physical activity, a low-meat, vegetable-rich diet, and managing obesity and dia
 
 <details class="study-self-check" data-check-key="38s:1"><summary>How are International Prostate Symptom Score (IPSS) totals graded for severity?</summary>
 
-<strong>0–7 mild, 8–19 moderate, 20–35 severe</strong> (0–35 scale); the extra quality-of-life question is excluded. (<a href="?chapter=38#p559">p559</a>)
+<strong>0–7 mild, 8–19 moderate, 20–35 severe</strong> (0–35 scale); the extra quality-of-life question is excluded. (<a href="?chapter=38#p559">p. 559</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="38s:2"><summary>Which laboratory test is needed in the routine assessment of lower urinary tract symptoms (LUTS) in men, and why?</summary>
 
-<strong>Only urinalysis</strong> is needed routinely, primarily to detect microscopic hematuria; PSA testing should follow prostate cancer screening guidance. (<a href="?chapter=38#p561">p561</a>)
+<strong>Only urinalysis</strong> is needed routinely, primarily to detect microscopic hematuria; PSA testing should follow prostate cancer screening guidance. (<a href="?chapter=38#p561">p. 561</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="38s:3"><summary>In which men with lower urinary tract symptoms should a postvoiding residual (PVR) be considered?</summary>
 
-<strong>Neurologic disease, new unexplained renal impairment, detrusor-inhibiting drugs, or failed empiric therapy</strong> (not routine); includes Parkinson, spinal cord injury, anticholinergics, opiates, calcium channel blockers. (<a href="?chapter=38#p562">p562</a>)
+<strong>Neurologic disease, new unexplained renal impairment, detrusor-inhibiting drugs, or failed empiric therapy</strong> (not routine); includes Parkinson, spinal cord injury, anticholinergics, opiates, calcium channel blockers. (<a href="?chapter=38#p562">p. 562</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="38s:4"><summary>When may urodynamic studies be considered in an older man with lower urinary tract symptoms?</summary>
 
-<strong>Frail older men desiring surgery</strong> (especially with Parkinson disease or spinal cord injury), to exclude detrusor hyperactivity with impaired contractility; not required initially. (<a href="?chapter=38#p562">p562</a>)
+<strong>Frail older men desiring surgery</strong> (especially with Parkinson disease or spinal cord injury), to exclude detrusor hyperactivity with impaired contractility; not required initially. (<a href="?chapter=38#p562">p. 562</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="38s:5"><summary>What are the absolute indications for prompt urologic referral in benign prostate disease?</summary>
 
-<strong>Urinary retention >250–300 mL, recurrent urinary tract infections, bladder stones, and hematuria</strong>; includes acute or chronic retention and gross or microscopic hematuria. (<a href="?chapter=38#p565">p565</a>)
+<strong>Urinary retention >250–300 mL, recurrent urinary tract infections, bladder stones, and hematuria</strong>; includes acute or chronic retention and gross or microscopic hematuria. (<a href="?chapter=38#p565">p. 565</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="38s:6"><summary>Do alpha-blockers prevent urinary retention or help nocturia in benign prostatic hyperplasia?</summary>
 
-<strong>No.</strong> Alpha-blockers do not prevent retention or effectively reduce nocturia, though they remain the mainstay of medical symptom treatment. (<a href="?chapter=38#p566">p566</a>)
+<strong>No.</strong> Alpha-blockers do not prevent retention or effectively reduce nocturia, though they remain the mainstay of medical symptom treatment. (<a href="?chapter=38#p566">p. 566</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="38s:7"><summary>Which over-the-counter medicines should men on watchful waiting for benign prostatic hyperplasia be counseled to avoid?</summary>
 
-<strong>Cold tablets containing alpha-agonists and antihistamines</strong>, because they can precipitate urinary retention; patients should also learn retention symptoms. (<a href="?chapter=38#p566">p566</a>)
+<strong>Cold tablets containing alpha-agonists and antihistamines</strong>, because they can precipitate urinary retention; patients should also learn retention symptoms. (<a href="?chapter=38#p566">p. 566</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="38s:8"><summary>How quickly do 5-alpha-reductase inhibitors work, and how much do they shrink the prostate?</summary>
 
-<strong>They shrink prostates ≤30% over 6 months; symptom relief takes 6–10 months</strong>; slow onset excludes rapid relief or short life expectancy. (<a href="?chapter=38#p566">p566</a>)
+<strong>They shrink prostates ≤30% over 6 months; symptom relief takes 6–10 months</strong>; slow onset excludes rapid relief or short life expectancy. (<a href="?chapter=38#p566">p. 566</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="38s:9"><summary>How much more sexual dysfunction occurred with finasteride than placebo, and how do 5-alpha-reductase inhibitors affect prostate-specific antigen (PSA)?</summary>
 
-<strong>8% greater sexual dysfunction (absolute); PSA drops 40%–60% in year 1</strong>; these drugs can cause decreased libido and impotence. (<a href="?chapter=38#p567">p567</a>)
+<strong>8% greater sexual dysfunction (absolute); PSA drops 40%–60% in year 1</strong>; these drugs can cause decreased libido and impotence. (<a href="?chapter=38#p567">p. 567</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="38s:10"><summary>When should surgery be considered for benign prostatic hyperplasia?</summary>
 
-<strong>Moderate-to-severe symptoms (IPSS ≥8) after failed medical therapy</strong> or preferring to avoid daily drugs; TURP remains the gold standard. (<a href="?chapter=38#p568">p568</a>)
+<strong>Moderate-to-severe symptoms (IPSS ≥8) after failed medical therapy</strong> or preferring to avoid daily drugs; TURP remains the gold standard. (<a href="?chapter=38#p568">p. 568</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="38s:11"><summary>Where in the prostate does BPH arise versus prostate cancer, and does BPH cause prostate cancer?</summary>
 
-<strong>BPH: periurethral transition zone; cancer: peripheral zone; no.</strong> They are genetically distinct, and neither is a risk factor for the other. (<a href="?chapter=38#p557">p557</a>)
+<strong>BPH: periurethral transition zone; cancer: peripheral zone; no.</strong> They are genetically distinct, and neither is a risk factor for the other. (<a href="?chapter=38#p557">p. 557</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="38s:12"><summary>What peak urinary flow rate excludes bladder outlet obstruction, and why can digital rectal examination mislead on prostate size?</summary>
 
-<strong>Peak flow >12 mL/s (voided ≥150 mL); DRE misses anterior or median lobes</strong>, making prostate volume estimation inaccurate. (<a href="?chapter=38#p561">pp561–562</a>)
+<strong>Peak flow >12 mL/s (voided ≥150 mL); DRE misses anterior or median lobes</strong>, making prostate volume estimation inaccurate. (<a href="?chapter=38#p561">pp. 561–562</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="38s:13"><summary>How is nocturnal polyuria defined in older adults, and what non-prostate causes must be evaluated before escalating BPH therapy?</summary>
 
-<strong>≥33% (EAU >33%) of 24-hour urine during sleep</strong> (including first morning void); check late fluids, edema/edema drugs, uncontrolled diabetes, sleep-disrupting disorders, OSA. (<a href="?chapter=38#p561">pp561–563</a>)
+<strong>≥33% (EAU >33%) of 24-hour urine during sleep</strong> (including first morning void); check late fluids, edema/edema drugs, uncontrolled diabetes, sleep-disrupting disorders, OSA. (<a href="?chapter=38#p561">pp. 561–563</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="38s:14"><summary>Why must cataract surgeons be alerted to current or prior tamsulosin exposure?</summary>
 
-<strong>Tamsulosin (and alpha-1 blockers) can cause intraoperative floppy iris syndrome</strong>; stopping the drug before surgery does not reliably eliminate risk. (<a href="?chapter=38#p564">p564</a>)
+<strong>Tamsulosin (and alpha-1 blockers) can cause intraoperative floppy iris syndrome</strong>; stopping the drug before surgery does not reliably eliminate risk. (<a href="?chapter=38#p564">p. 564</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="38s:15"><summary>What is the daily dose of tadalafil for male LUTS, and what hazard occurs when combining PDE-5 inhibitors with alpha-blockers?</summary>
 
-<strong>Tadalafil 5 mg daily</strong>; combining PDE-5 inhibitors with alpha-blockers can cause dangerous hypotension. (<a href="?chapter=38#p566">pp566–567</a>)
+<strong>Tadalafil 5 mg daily</strong>; combining PDE-5 inhibitors with alpha-blockers can cause dangerous hypotension. (<a href="?chapter=38#p566">pp. 566–567</a>)
 
 </details>
 

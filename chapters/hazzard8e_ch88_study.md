@@ -425,7 +425,7 @@ Caregivers are often older themselves. Nearly **40%** report comorbidities and f
 | 40%–90% / 19%–80% | Cancer fatigue prevalence: during treatment vs post-treatment | — |
 | Nearly 40% | Older cancer caregivers with comorbidities and fair/poor health | — |
 
-<p class="section-sources">Sources: <a href="?chapter=88#p1381">Hazzard p. 1381–1393</a></p>
+<p class="section-sources">Sources: <a href="?chapter=88#p1381">Hazzard pp. 1381–1393</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1d48795cfd7c82a0d2603459,mcq-68050a5cca6b5c86ca5a1754,mcq-3f018bbcbb31f1f29b15dfb4,mcq-765f7737231c2578f2a85a38,mcq-6ae30a391bf09c01f274cc21,mcq-ad6d7a87fc32ca548731a09f,mcq-7edac86c45eaf0d742915980,mcq-b6010174acb8db2434926ba0">Asked 8x · 2025, 2024, 2022, 2021, 2020</a></p>
 
 ## Israeli context
@@ -455,91 +455,91 @@ Related organ-specific oncology past-exam questions:
 
 <details class="study-self-check" data-check-key="88s:recall-1"><summary>How do age-specific cancer incidence, mortality, and 5-year survival change in the oldest adults, and what factors explain lower survival with advancing age?</summary>
 
-<strong>Incidence dips ≥85 (vs 80–84), mortality rises, 5-year survival falls</strong> because comorbidities, reduced reserve, altered biology, undertreatment, and access barriers worsen outcomes. (<a href="?chapter=88#p1381">pp1381–1382</a>)
+<strong>Incidence dips ≥85 (vs 80–84), mortality rises, 5-year survival falls</strong> because comorbidities, reduced reserve, altered biology, undertreatment, and access barriers worsen outcomes. (<a href="?chapter=88#p1381">pp. 1381–1382</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="88s:recall-2"><summary>How can loss of telomere function promote malignancy, and when does telomere shortening actually begin?</summary>
 
-<strong>Telomere loss drives instability and begins at birth</strong> (15–20 kb; >1 kb/year early), as unprotected ends cause oncogenic or tumor-suppressor mutations. (<a href="?chapter=88#p1383">p1383</a>)
+<strong>Telomere loss drives instability and begins at birth</strong> (15–20 kb; >1 kb/year early), as unprotected ends cause oncogenic or tumor-suppressor mutations. (<a href="?chapter=88#p1383">p. 1383</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="88s:recall-3"><summary>Why is cellular senescence called "antagonistically pleiotropic," and what life-expectancy and time-to-benefit thresholds guide cancer screening?</summary>
 
-<strong>Senescence halts early tumors yet SASP fuels late cancer;</strong> screen only if life expectancy exceeds time to benefit (~10 yr mammography/CRC, >10 yr PSA). (<a href="?chapter=88#p1383">p1383</a>)
+<strong>Senescence halts early tumors yet SASP fuels late cancer;</strong> screen only if life expectancy exceeds time to benefit (~10 yr mammography/CRC, >10 yr PSA). (<a href="?chapter=88#p1383">p. 1383</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="88s:recall-4"><summary>In the New Mexico study of 800 patients over 65, what fraction were asymptomatic at detection and what fraction delayed care for at least 1 year?</summary>
 
-<strong>29% were asymptomatic at detection and 7.4% delayed ≥1 year,</strong> because most presented symptomatically (48% within 2 months; 19% delayed ≥12 weeks). (<a href="?chapter=88#p1385">p1385</a>)
+<strong>29% were asymptomatic at detection and 7.4% delayed ≥1 year,</strong> because most presented symptomatically (48% within 2 months; 19% delayed ≥12 weeks). (<a href="?chapter=88#p1385">p. 1385</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="88s:recall-5"><summary>How does stage at presentation in older adults differ between malignant melanoma and lung cancer?</summary>
 
-<strong>Melanoma presents more advanced locally; lung cancer presents more localized,</strong> as melanoma shows deeper local penetration and worse survival even when localized. (<a href="?chapter=88#p1385">p1385</a>)
+<strong>Melanoma presents more advanced locally; lung cancer presents more localized,</strong> as melanoma shows deeper local penetration and worse survival even when localized. (<a href="?chapter=88#p1385">p. 1385</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="88s:recall-6"><summary>Why does breast cancer appear biologically more indolent in older women, and does this translate into better survival?</summary>
 
-<strong>More ER-positive tumors and longer doubling times, yet worse survival:</strong> overall cancer-related survival remains lower in older women despite indolent tumor biology. (<a href="?chapter=88#p1385">p1385</a>)
+<strong>More ER-positive tumors and longer doubling times, yet worse survival:</strong> overall cancer-related survival remains lower in older women despite indolent tumor biology. (<a href="?chapter=88#p1385">p. 1385</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="88s:recall-7"><summary>Which biological features drive the poorer prognosis of acute myelogenous leukemia (AML) in older adults?</summary>
 
-<strong>Poor karyotypes (5q−, 7q−), prior MDS, MDR1, and ras/src/TNF activation</strong> cause intrinsic chemoresistance, reduced cytarabine/daunorubicin blast apoptosis, and poor induction tolerance. (<a href="?chapter=88#p1385">p1385</a>)
+<strong>Poor karyotypes (5q−, 7q−), prior MDS, MDR1, and ras/src/TNF activation</strong> cause intrinsic chemoresistance, reduced cytarabine/daunorubicin blast apoptosis, and poor induction tolerance. (<a href="?chapter=88#p1385">p. 1385</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="88s:recall-8"><summary>On the CARG chemotherapy-toxicity model, what grade 3 to 5 toxicity rates correspond to the low, intermediate, and high risk-point tiers?</summary>
 
-<strong>Low (0–5 points): 30%; intermediate (6–9): 52%; high (10–19): 83%</strong> grade 3–5 toxicity, guiding chemotherapy dosing and supportive care. (<a href="?chapter=88#p1388">p1388</a>)
+<strong>Low (0–5 points): 30%; intermediate (6–9): 52%; high (10–19): 83%</strong> grade 3–5 toxicity, guiding chemotherapy dosing and supportive care. (<a href="?chapter=88#p1388">p. 1388</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="88s:recall-9"><summary>On the CRASH score, what hematologic and nonhematologic toxicity rates were seen in high-risk versus low-risk patients?</summary>
 
-<strong>High-risk: 100% hematologic, 93% nonhematologic; low-risk: 7% hematologic, 33% nonhematologic</strong> toxicity, stratifying patients for severe regimen-specific chemotherapy harm. (<a href="?chapter=88#p1388">p1388</a>)
+<strong>High-risk: 100% hematologic, 93% nonhematologic; low-risk: 7% hematologic, 33% nonhematologic</strong> toxicity, stratifying patients for severe regimen-specific chemotherapy harm. (<a href="?chapter=88#p1388">p. 1388</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="88s:recall-10"><summary>What cut-offs define a positive brief CGA screen on G8, GFI, and VES-13, and what did GAP70+ and GAIN prove about acting on CGA results?</summary>
 
-<strong>G8 ≤14/17, GFI ≥4/15, VES-13 ≥3/10; acting cuts toxicity:</strong> GAP70+ (51% vs 71%) and GAIN (50.5% vs 60.6%) cut grade ≥3 harm. (<a href="?chapter=88#p1389">p1389</a>)
+<strong>G8 ≤14/17, GFI ≥4/15, VES-13 ≥3/10; acting cuts toxicity:</strong> GAP70+ (51% vs 71%) and GAIN (50.5% vs 60.6%) cut grade ≥3 harm. (<a href="?chapter=88#p1389">p. 1389</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="88s:recall-11"><summary>How should renally cleared cytotoxics be dosed in older adults, how much may radiation affect normal tissue, and what cognitive counseling is required before prostate ADT?</summary>
 
-<strong>Dose by CrCl, +10%–15% radiation effect, record baseline ADT cognition,</strong> because declining lean mass skews creatinine and ADT causes memory decline. (<a href="?chapter=88#p1390">p1390</a>)
+<strong>Dose by CrCl, +10%–15% radiation effect, record baseline ADT cognition,</strong> because declining lean mass skews creatinine and ADT causes memory decline. (<a href="?chapter=88#p1390">p. 1390</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="88s:recall-12"><summary>What thresholds trigger bone-directed therapy in an older woman taking an aromatase inhibitor?</summary>
 
-<strong>T-score &lt;−2.0, &lt;−1.5 with 1 risk, or ≥2 without BMD</strong> triggers bone therapy, because aromatase inhibitors accelerate bone loss and fractures. (<a href="?chapter=88#p1390">p1390</a>)
+<strong>T-score &lt;−2.0, &lt;−1.5 with 1 risk, or ≥2 without BMD</strong> triggers bone therapy, because aromatase inhibitors accelerate bone loss and fractures. (<a href="?chapter=88#p1390">p. 1390</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="88s:recall-13"><summary>Which drugs are preferred for refractory advanced-cancer nausea, cancer depression with cardiac disease/BPH/glaucoma, and depressed versus non-depressed cancer anorexia?</summary>
 
-<strong>Haloperidol (nausea), sertraline/citalopram (depression), mirtazapine (depressed), olanzapine 2.5 mg nightly (non-depressed anorexia),</strong> avoiding paroxetine and anticholinergic cardiac/BPH/glaucoma harm. (<a href="?chapter=88#p1391">p1391</a>)
+<strong>Haloperidol (nausea), sertraline/citalopram (depression), mirtazapine (depressed), olanzapine 2.5 mg nightly (non-depressed anorexia),</strong> avoiding paroxetine and anticholinergic cardiac/BPH/glaucoma harm. (<a href="?chapter=88#p1391">p. 1391</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="88s:recall-14"><summary>What proportion of allogeneic HSCT recipients develop delirium, and how did historical age limits differ for allogeneic versus autologous transplantation?</summary>
 
-<strong>Up to 50% develop delirium; allogeneic &lt;50 vs autologous &gt;70 years</strong> historically, as reduced-intensity conditioning lowers transplant-related mortality and removes age barriers. (<a href="?chapter=88#p1391">p1391</a>)
+<strong>Up to 50% develop delirium; allogeneic &lt;50 vs autologous &gt;70 years</strong> historically, as reduced-intensity conditioning lowers transplant-related mortality and removes age barriers. (<a href="?chapter=88#p1391">p. 1391</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="88s:recall-15"><summary>What accelerated-aging outcomes affect older cancer survivors, and how does caregiver burden impact patients and caregivers?</summary>
 
-<strong>Frailty, MI/CHF, disability, second cancers, poorer QoL; caregiver burden raises patient mortality,</strong> hospitalizations, and caregiver comorbidities (nearly 40%) and depression. (<a href="?chapter=88#p1393">p1393</a>)
+<strong>Frailty, MI/CHF, disability, second cancers, poorer QoL; caregiver burden raises patient mortality,</strong> hospitalizations, and caregiver comorbidities (nearly 40%) and depression. (<a href="?chapter=88#p1393">p. 1393</a>)
 
 </details>
 

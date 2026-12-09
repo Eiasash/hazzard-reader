@@ -315,7 +315,7 @@ Near the end of life, **active nonintervention** is appropriate for asymptomatic
 | Stage IIB–III | Melanoma stages eligible for adjuvant PD-1 immunotherapy | — |
 | ≤2 cm | Stage I Merkel cell carcinoma tumor diameter cutoff | — |
 
-<p class="section-sources">Sources: <a href="?chapter=93#p1455">Hazzard p. 1455–1471</a></p>
+<p class="section-sources">Sources: <a href="?chapter=93#p1455">Hazzard pp. 1455–1471</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-02207f011b9ce911fa8d7efa,mcq-03212a29c6c5136df49162da,mcq-18c32735090147ca21409515">Asked 3x · 2025, 2024, 2023</a></p>
 
 ## Israeli context
@@ -334,43 +334,43 @@ Near the end of life, **active nonintervention** is appropriate for asymptomatic
 
 <details class="study-self-check" data-check-key="93s:recall-1"><summary>When does a presumed actinic keratosis require biopsy, and what mechanisms distinguish cryotherapy, 5-fluorouracil, imiquimod, and photodynamic therapy?</summary>
 
-<strong>Biopsy thick, indurated, hypertrophic, or unresponsive lesions</strong> to exclude SCC; −196°C cryotherapy freezes, 5-FU blocks thymidylate synthetase, imiquimod activates TLR-7, PDT photoactivates ALA-porphyrins. (<a href="?chapter=93#p1457">p1457</a>)
+<strong>Biopsy thick, indurated, hypertrophic, or unresponsive lesions</strong> to exclude SCC; −196°C cryotherapy freezes, 5-FU blocks thymidylate synthetase, imiquimod activates TLR-7, PDT photoactivates ALA-porphyrins. (<a href="?chapter=93#p1457">p. 1457</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="93s:recall-2"><summary>Which anatomic sites and lesion sizes place basal or squamous cell carcinoma into the high-risk category, and what is the gold-standard local treatment?</summary>
 
-<strong>Mohs surgery</strong> treats mask/genital/acral (>5 mm), cheek/forehead/scalp/neck (>9 mm), and trunk/limb (>19 mm) tumors, achieving 1% BCC recurrence and up to 96% SCC cure. (<a href="?chapter=93#p1460">p1460</a>)
+<strong>Mohs surgery</strong> treats mask/genital/acral (>5 mm), cheek/forehead/scalp/neck (>9 mm), and trunk/limb (>19 mm) tumors, achieving 1% BCC recurrence and up to 96% SCC cure. (<a href="?chapter=93#p1460">p. 1460</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="93s:recall-3"><summary>How do systemic therapy indications, monitoring, and drug interactions compare across vismodegib, sonidegib, and cemiplimab for keratinocyte carcinoma?</summary>
 
-<strong>Vismodegib covers mBCC/laBCC</strong> (pH/macrolide interactions), sonidegib covers laBCC (monitor CK; avoid CYP3A), and cemiplimab treats cSCC (47%; HR 0.32) or post-Hh BCC (31%). (<a href="?chapter=93#p1462">p1462</a>)
+<strong>Vismodegib covers mBCC/laBCC</strong> (pH/macrolide interactions), sonidegib covers laBCC (monitor CK; avoid CYP3A), and cemiplimab treats cSCC (47%; HR 0.32) or post-Hh BCC (31%). (<a href="?chapter=93#p1462">p. 1462</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="93s:recall-4"><summary>What is the preferred initial biopsy technique for suspected melanoma, and why is a superficial shave biopsy avoided?</summary>
 
-<strong>Full-thickness excisional biopsy with 2-mm margins</strong> (or deep saucerization) is preferred; avoid superficial shave biopsy because transecting the base prevents accurate Breslow thickness measurement. (<a href="?chapter=93#p1467">p1467</a>)
+<strong>Full-thickness excisional biopsy with 2-mm margins</strong> (or deep saucerization) is preferred; avoid superficial shave biopsy because transecting the base prevents accurate Breslow thickness measurement. (<a href="?chapter=93#p1467">p. 1467</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="93s:recall-5"><summary>How did AJCC 8th edition and MSLT-II change melanoma sentinel lymph node biopsy thresholds and completion lymph node dissection?</summary>
 
-<strong>Discuss SLNB for T1b (≥0.8 mm/ulcerated), recommend >1.0 mm, use ultrasound over CLND</strong>; MSLT-II showed 86% vs 86% survival and 24.1% vs 6.3% lymphedema. (<a href="?chapter=93#p1468">p1468</a>)
+<strong>Discuss SLNB for T1b (≥0.8 mm/ulcerated), recommend >1.0 mm, use ultrasound over CLND</strong>; MSLT-II showed 86% vs 86% survival and 24.1% vs 6.3% lymphedema. (<a href="?chapter=93#p1468">p. 1468</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="93s:recall-6"><summary>What key drug interaction and geriatric toxicities apply to dabrafenib plus trametinib, and how has stage III–IV melanoma systemic care evolved?</summary>
 
-<strong>Dabrafenib lowers warfarin (monitor INR); trametinib adds edema (26% vs 12%) and anorexia (21% vs 9%)</strong>; stage III–IV favors upfront/neoadjuvant ICI before BRAF+MEK. (<a href="?chapter=93#p1468">p1468</a>)
+<strong>Dabrafenib lowers warfarin (monitor INR); trametinib adds edema (26% vs 12%) and anorexia (21% vs 9%)</strong>; stage III–IV favors upfront/neoadjuvant ICI before BRAF+MEK. (<a href="?chapter=93#p1468">p. 1468</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="93s:recall-7"><summary>Which features distinguish Merkel cell carcinoma from low-risk basal cell carcinoma, and when is active nonintervention versus palliative surgery appropriate near the end of life?</summary>
 
-<strong>MCC is a rapid (3-month) red-purple MCPyV nodule</strong> (≥15%–20% nodal spread; 51% vs 14% 5-yr OS); at end-of-life, observe asymptomatic BCC, excise painful/bleeding/malodorous lesions. (<a href="?chapter=93#p1469">p1469</a>)
+<strong>MCC is a rapid (3-month) red-purple MCPyV nodule</strong> (≥15%–20% nodal spread; 51% vs 14% 5-yr OS); at end-of-life, observe asymptomatic BCC, excise painful/bleeding/malodorous lesions. (<a href="?chapter=93#p1469">p. 1469</a>)
 
 </details>
 
@@ -378,49 +378,49 @@ Near the end of life, **active nonintervention** is appropriate for asymptomatic
 
 <details class="study-self-check" data-check-key="93s:recall-8"><summary>What is the relative distribution of BCC, SCC, and melanoma, and which accounts for nearly half of global skin cancer deaths?</summary>
 
-<strong>BCC 79%, SCC 14%, and melanoma 5%</strong>; despite its small incidence share, melanoma accounts for nearly half of global skin cancer deaths. (<a href="?chapter=93#p1455">p1455</a>)
+<strong>BCC 79%, SCC 14%, and melanoma 5%</strong>; despite its small incidence share, melanoma accounts for nearly half of global skin cancer deaths. (<a href="?chapter=93#p1455">p. 1455</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="93s:recall-9"><summary>How do UVB and UVA wavelengths differ in skin damage, and what risk increase was reported for ≥5 blistering sunburns in youth in fair-skinned (Caucasian) women?</summary>
 
-<strong>UVB (290–320 nm) drives sunburn/DNA damage; deeper UVA (320–400 nm) drives photoaging</strong>; ≥5 blistering sunburns (ages 15–20) raised keratinocyte cancer 68% and melanoma 80%. (<a href="?chapter=93#p1455">pp1455–1456</a>)
+<strong>UVB (290–320 nm) drives sunburn/DNA damage; deeper UVA (320–400 nm) drives photoaging</strong>; ≥5 blistering sunburns (ages 15–20) raised keratinocyte cancer 68% and melanoma 80%. (<a href="?chapter=93#p1455">pp. 1455–1456</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="93s:recall-10"><summary>Which signaling pathway is abnormal in &gt;90% of basal cell carcinomas, and when do most BCC recurrences occur?</summary>
 
-<strong>Abnormal Hedgehog (PTCH/SMO) signaling</strong> drives >90% of BCCs, and 56% of recurrences appear ≥5 years post-treatment, requiring prolonged follow-up. (<a href="?chapter=93#p1457">pp1457–1458</a>)
+<strong>Abnormal Hedgehog (PTCH/SMO) signaling</strong> drives >90% of BCCs, and 56% of recurrences appear ≥5 years post-treatment, requiring prolonged follow-up. (<a href="?chapter=93#p1457">pp. 1457–1458</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="93s:recall-11"><summary>How sharply does solid-organ transplantation increase cutaneous SCC risk, and where do most metastatic SCCs spread first?</summary>
 
-<strong>Transplant recipients carry a 65- to 250-fold higher SCC risk</strong>, and ~85%–90% of metastases involve regional lymph nodes first (distant ~10%–15%). (<a href="?chapter=93#p1459">pp1459–1460</a>)
+<strong>Transplant recipients carry a 65- to 250-fold higher SCC risk</strong>, and ~85%–90% of metastases involve regional lymph nodes first (distant ~10%–15%). (<a href="?chapter=93#p1459">pp. 1459–1460</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="93s:recall-12"><summary>Compare the local cure rates of ED&amp;C, radiotherapy, standard excision, and Mohs surgery for a high-risk 6-mm ulcerated lower-nose BCC.</summary>
 
-<strong>ED&C <50%, radiotherapy 90%, one-stage excision >95%, Mohs 98%</strong> because complete histologic margin control eliminates subclinical high-risk BCC extension. (<a href="?chapter=93#p1470">p1470</a>)
+<strong>ED&C <50%, radiotherapy 90%, one-stage excision >95%, Mohs 98%</strong> because complete histologic margin control eliminates subclinical high-risk BCC extension. (<a href="?chapter=93#p1470">p. 1470</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="93s:recall-13"><summary>What proportion of patients with keratinocyte carcinoma develop another primary skin cancer within 5 years, and when is SCC recurrence highest?</summary>
 
-<strong>30%–50% develop another primary within 5 years</strong>, and SCC recurrence peaks during the first 2 years, warranting close early surveillance. (<a href="?chapter=93#p1463">p1463</a>)
+<strong>30%–50% develop another primary within 5 years</strong>, and SCC recurrence peaks during the first 2 years, warranting close early surveillance. (<a href="?chapter=93#p1463">p. 1463</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="93s:recall-14"><summary>What proportion of melanomas arise de novo versus from preexisting nevi, and what are the standard wide-excision margins by Breslow depth?</summary>
 
-<strong>~Two-thirds arise de novo, one-third from nevi</strong>; margins: 0.5–1.0 cm (in situ), 1 cm (≤1.0 mm), 1–2 cm (>1.0–2.0 mm), 2 cm (>2.0 mm). (<a href="?chapter=93#p1464">p1464</a>)
+<strong>~Two-thirds arise de novo, one-third from nevi</strong>; margins: 0.5–1.0 cm (in situ), 1 cm (≤1.0 mm), 1–2 cm (>1.0–2.0 mm), 2 cm (>2.0 mm). (<a href="?chapter=93#p1464">p. 1464</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="93s:recall-15"><summary>What virus is found in 80% of Merkel cell carcinomas, and how common is occult nodal metastasis even in small primary lesions?</summary>
 
-<strong>Merkel cell polyomavirus (MCPyV)</strong> occurs in 8 of 10 cases; even small primaries carry ≥15%–20% occult regional nodal spread (25% SLN positivity), warranting SLNB. (<a href="?chapter=93#p1469">p1469</a>)
+<strong>Merkel cell polyomavirus (MCPyV)</strong> occurs in 8 of 10 cases; even small primaries carry ≥15%–20% occult regional nodal spread (25% SLN positivity), warranting SLNB. (<a href="?chapter=93#p1469">p. 1469</a>)
 
 </details>
 

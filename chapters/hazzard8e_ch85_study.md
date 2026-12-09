@@ -587,7 +587,7 @@ For bleeding ulcers on low-dose aspirin, clarify the indication. The book resume
 | < 0.33 / > 0.66 | Multidimensional Prognostic Index (0–1): low < 0.33, high > 0.66 | — |
 | Every 3 years | Endoscopic surveillance for autoimmune atrophic gastritis (lifelong parenteral B12) | — |
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard p. 1315–1335</a></p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard pp. 1315–1335</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-b9c4a66523aee26652ec01e3,mcq-0cd4f4f46a752c02ded1a842,mcq-dd84ab2a8a962111bd9b32b2,mcq-df7467a91c55e65d07e6d730">Asked 4x · 2024, 2021</a></p>
 
 ## Test yourself
@@ -602,127 +602,127 @@ Past-exam questions linked to this chapter (4):
 
 <details class="study-self-check" data-check-key="85s:1"><summary>Which antihypertensive drug class promotes GERD by reducing LES pressure?</summary>
 
-<strong>Calcium channel blockers</strong> (e.g. amlodipine) reduce LES pressure; PPIs suppress acid without restoring sphincter tone. (p1316)
+<strong>Calcium channel blockers</strong> (e.g. amlodipine) reduce LES pressure; PPIs suppress acid without restoring sphincter tone. (p. 1316)
 
 </details>
 
 <details class="study-self-check" data-check-key="85s:2"><summary>Where do aspirin, NSAIDs and corticosteroids appear among the drugs that worsen GERD?</summary>
 
-They cause <strong>direct esophageal mucosal injury</strong> (alongside potassium salts, ferrous sulfate, and alendronate) rather than reducing LES pressure. (p1316)
+They cause <strong>direct esophageal mucosal injury</strong> (alongside potassium salts, ferrous sulfate, and alendronate) rather than reducing LES pressure. (p. 1316)
 
 </details>
 
 <details class="study-self-check" data-check-key="85s:3"><summary>Which other drugs can promote reflux by reducing LES pressure?</summary>
 
-<strong>Nitrates, theophylline, benzodiazepines, dopaminergic drugs, tricyclic antidepressants, and anticholinergics</strong> all relax the lower esophageal sphincter. (p1316)
+<strong>Nitrates, theophylline, benzodiazepines, dopaminergic drugs, tricyclic antidepressants, and anticholinergics</strong> all relax the lower esophageal sphincter. (p. 1316)
 
 </details>
 
 <details class="study-self-check" data-check-key="85s:4"><summary>Which symptoms can overshadow heartburn in older people with esophagitis?</summary>
 
-<strong>Vomiting, anemia, anorexia, dysphagia, and weight loss</strong> rise with age as heartburn falls (76% young vs 24% very old); symptoms underestimate mucosal injury. (p1316–1318)
+<strong>Vomiting, anemia, anorexia, dysphagia, and weight loss</strong> rise with age as heartburn falls (76% young vs 24% very old); symptoms underestimate mucosal injury. (pp. 1316–1318)
 
 </details>
 
 <details class="study-self-check" data-check-key="85s:5"><summary>What can endoscopy show that a symptomatic response to a PPI cannot?</summary>
 
-<strong>Esophagitis grade, hiatus hernia</strong> (prognostic if over 3 cm), stricture, Barrett esophagus, gastroduodenal ulcers, and H. pylori, which PPI response misses. (p1317)
+<strong>Esophagitis grade, hiatus hernia</strong> (prognostic if over 3 cm), stricture, Barrett esophagus, gastroduodenal ulcers, and H. pylori, which PPI response misses. (p. 1317)
 
 </details>
 
 <details class="study-self-check" data-check-key="85s:6"><summary>When does a barium examination add information?</summary>
 
-In <strong>every older patient with dysphagia</strong> (with endoscopy) for hernia, dysmotility, strictures, rings, or webs; add videofluoroscopy for Zenker diverticulum or cricopharyngeal dysfunction. (p1317)
+In <strong>every older patient with dysphagia</strong> (with endoscopy) for hernia, dysmotility, strictures, rings, or webs; add videofluoroscopy for Zenker diverticulum or cricopharyngeal dysfunction. (p. 1317)
 
 </details>
 
 <details class="study-self-check" data-check-key="85s:7"><summary>What practical advice reduces pill contact with the esophageal mucosa?</summary>
 
-<strong>Take pills upright with a full glass of water</strong> and deprescribe unnecessary offenders, preventing prolonged mucosal contact and pill esophagitis. (p1318)
+<strong>Take pills upright with a full glass of water</strong> and deprescribe unnecessary offenders, preventing prolonged mucosal contact and pill esophagitis. (p. 1318)
 
 </details>
 
 <details class="study-self-check" data-check-key="85s:8"><summary>Which agents were most effective at healing erosive esophagitis in the trials summarized?</summary>
 
-<strong>PPIs</strong> beat H2RAs (prokinetics equaled placebo): omeprazole 20, lansoprazole 30, pantoprazole 40, rabeprazole 20 mg daily equally; current PCABs (vonoprazan) heal better. (p1319–1320)
+<strong>PPIs</strong> beat H2RAs (prokinetics equaled placebo): omeprazole 20, lansoprazole 30, pantoprazole 40, rabeprazole 20 mg daily equally; current PCABs (vonoprazan) heal better. (pp. 1319–1320)
 
 </details>
 
 <details class="study-self-check" data-check-key="85s:9"><summary>Which factors can conceal H. pylori during testing?</summary>
 
-<strong>Recent PPIs, antibiotics, bismuth, acute bleeding, and atrophic gastritis</strong>; antisecretory drugs shift colonization proximally, so biopsy both antrum and body. (p1327–1328)
+<strong>Recent PPIs, antibiotics, bismuth, acute bleeding, and atrophic gastritis</strong>; antisecretory drugs shift colonization proximally, so biopsy both antrum and body. (pp. 1327–1328)
 
 </details>
 
 <details class="study-self-check" data-check-key="85s:10"><summary>Why choose a breath or stool antigen test over antibody testing to check eradication?</summary>
 
-<strong>They detect active infection</strong>, unlike serology; wait at least 4 weeks after therapy, bismuth, or antibiotics, and stop PPIs 2 weeks beforehand. (p1327–1328)
+<strong>They detect active infection</strong>, unlike serology; wait at least 4 weeks after therapy, bismuth, or antibiotics, and stop PPIs 2 weeks beforehand. (pp. 1327–1328)
 
 </details>
 
 <details class="study-self-check" data-check-key="85s:11"><summary>How may upper GI bleeding present without obvious hematemesis?</summary>
 
-<strong>Melena, brisk hematochezia, occult blood loss, or anemia</strong>; older adults may present atypically with syncope, postural hypotension, angina, stroke-like deficits, or delirium. (p1331–1332)
+<strong>Melena, brisk hematochezia, occult blood loss, or anemia</strong>; older adults may present atypically with syncope, postural hypotension, angina, stroke-like deficits, or delirium. (pp. 1331–1332)
 
 </details>
 
 <details class="study-self-check" data-check-key="85s:12"><summary>What is assessed immediately when bleeding is suspected?</summary>
 
-<strong>Hemodynamic status</strong> first for resuscitation before endoscopy, then bleeding/surgery history, NSAIDs, aspirin, anticoagulants, blood count, electrolytes, liver tests, and coagulation. (p1332–1333)
+<strong>Hemodynamic status</strong> first for resuscitation before endoscopy, then bleeding/surgery history, NSAIDs, aspirin, anticoagulants, blood count, electrolytes, liver tests, and coagulation. (pp. 1332–1333)
 
 </details>
 
 <details class="study-self-check" data-check-key="85s:13"><summary>Does a history of cirrhosis establish variceal bleeding?</summary>
 
-<strong>No</strong>; more than half of upper GI bleeds in cirrhosis arise from nonvariceal sources. (p1332)
+<strong>No</strong>; more than half of upper GI bleeds in cirrhosis arise from nonvariceal sources. (p. 1332)
 
 </details>
 
 <details class="study-self-check" data-check-key="85s:14"><summary>What benefit does the book attribute to high-dose IV PPI before endoscopy?</summary>
 
-It may <strong>reduce the need for endoscopic hemostasis</strong>, although it does not improve final clinical outcomes. (p1333; Harrison 22e, p. 319)
+It may <strong>reduce the need for endoscopic hemostasis</strong>, although it does not improve final clinical outcomes. (p. 1333; Harrison 22e, p. 319)
 
 </details>
 
 <details class="study-self-check" data-check-key="85s:15"><summary>What links autoimmune atrophic gastritis to pernicious anemia?</summary>
 
-<strong>Autoantibodies against parietal cells and intrinsic factor</strong> cause achlorhydria and pernicious anemia, diagnosed by corpus and fundus atrophy on biopsy. (p1335)
+<strong>Autoantibodies against parietal cells and intrinsic factor</strong> cause achlorhydria and pernicious anemia, diagnosed by corpus and fundus atrophy on biopsy. (p. 1335)
 
 </details>
 
 <details class="study-self-check" data-check-key="85s:16"><summary>At what hemoglobin does the book transfuse in upper GI bleeding, and what is the current threshold?</summary>
 
-<strong>Book: ≤8 g/dL (80 g/L); current: below 7 g/dL (70 g/L)</strong>; restrictive transfusion cuts rebleeding and death (higher with volume depletion or severe comorbidity). (p1333)
+<strong>Book: ≤8 g/dL (80 g/L); current: below 7 g/dL (70 g/L)</strong>; restrictive transfusion cuts rebleeding and death (higher with volume depletion or severe comorbidity). (p. 1333)
 
 </details>
 
 <details class="study-self-check" data-check-key="85s:17"><summary>Which Glasgow-Blatchford score allows outpatient management?</summary>
 
-<strong>Book: 0 (above 0 high risk); current: 0–1</strong> identifies very-low-risk patients safe for outpatient discharge with follow-up. (p1334)
+<strong>Book: 0 (above 0 high risk); current: 0–1</strong> identifies very-low-risk patients safe for outpatient discharge with follow-up. (p. 1334)
 
 </details>
 
 <details class="study-self-check" data-check-key="85s:18"><summary>How is variceal rebleeding prevented?</summary>
 
-<strong>Current: nonselective beta-blocker (propranolol, nadolol, carvedilol) plus band ligation</strong> (TIPS if rebleeding recurs); book used banding alone (beta-blockers unestablished). (p1334–1335)
+<strong>Current: nonselective beta-blocker (propranolol, nadolol, carvedilol) plus band ligation</strong> (TIPS if rebleeding recurs); book used banding alone (beta-blockers unestablished). (pp. 1334–1335)
 
 </details>
 
 <details class="study-self-check" data-check-key="85s:19"><summary>When should secondary-prevention aspirin restart after a bleeding ulcer?</summary>
 
-<strong>Do not hold, or restart on day of endoscopic hemostasis</strong> (book: 1–3 days, up to 7 days, with long-term PPI); usually stop primary-prevention aspirin. (p1334)
+<strong>Do not hold, or restart on day of endoscopic hemostasis</strong> (book: 1–3 days, up to 7 days, with long-term PPI); usually stop primary-prevention aspirin. (p. 1334)
 
 </details>
 
 <details class="study-self-check" data-check-key="85s:20"><summary>What is the current first-line H. pylori regimen when susceptibility is unknown?</summary>
 
-<strong>14-day bismuth quadruple therapy</strong> (alternatives: 14-day rifabutin triple or vonoprazan dual), replacing the book's outdated 7-day PPI–clarithromycin–amoxicillin triple therapy. (p1328)
+<strong>14-day bismuth quadruple therapy</strong> (alternatives: 14-day rifabutin triple or vonoprazan dual), replacing the book's outdated 7-day PPI–clarithromycin–amoxicillin triple therapy. (p. 1328)
 
 </details>
 
 <details class="study-self-check" data-check-key="85s:21"><summary>Which drug combinations need gastroprotection, and which single drugs do not?</summary>
 
-<strong>Steroid plus NSAID or anticoagulant plus antiplatelet</strong> need PPIs; steroids or anticoagulants alone do not (at-risk users start standard or half-dose PPI immediately). (Figure 85-19B, p1331)
+<strong>Steroid plus NSAID or anticoagulant plus antiplatelet</strong> need PPIs; steroids or anticoagulants alone do not (at-risk users start standard or half-dose PPI immediately). (Figure 85-19B, p. 1331)
 
 </details>
 

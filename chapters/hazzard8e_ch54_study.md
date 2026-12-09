@@ -269,7 +269,7 @@ Prevent injury and recidivism -> use warm-ups, slow progression, flexible time-b
 | 1%–3% (up to 5%) | Bone mineral density gain from targeted exercise in osteoporosis | — |
 | 30% | Sudden cardiac death risk in active vs sedentary men | — |
 
-<p class="section-sources">Sources: <a href="?chapter=54#p805">Hazzard p. 805–814</a></p>
+<p class="section-sources">Sources: <a href="?chapter=54#p805">Hazzard pp. 805–814</a></p>
 
 ## Israeli context
 
@@ -280,90 +280,90 @@ Prevent injury and recidivism -> use warm-ups, slow progression, flexible time-b
 
 <details class="study-self-check" data-check-key="54s:1"><summary>Why may a small increase in strength noticeably change independence?</summary>
 
-<strong>The fitness–function curve is nonlinear with a threshold effect</strong>: near daily demands (5 km/h walking, 3.2 METs), small gains restore independence. (p807)
+<strong>The fitness–function curve is nonlinear with a threshold effect</strong>: near daily demands (5 km/h walking, 3.2 METs), small gains restore independence. (p. 807)
 
 </details>
 
 <details class="study-self-check" data-check-key="54s:2"><summary>What forms of exercise address different limitations?</summary>
 
-<strong>Aerobic, resistance, power, flexibility, and balance training</strong> target distinct deficits: endurance, muscle force/rapidity, range of motion, and stability/falls. (p805–p808, p813–p814)
+<strong>Aerobic, resistance, power, flexibility, and balance training</strong> target distinct deficits: endurance, muscle force/rapidity, range of motion, and stability/falls. (pp. 805–808, 813–814)
 
 </details>
 
 <details class="study-self-check" data-check-key="54s:3"><summary>Which group in LIFE showed the larger reduction in mobility disability?</summary>
 
-<strong>Participants with lower baseline function (SPPB &lt;8)</strong> had HR 0.75 vs 0.95 (SPPB 8–9); overall HR 0.82 (P=0.03), interaction nonsignificant (P=0.19). (p807)
+<strong>Participants with lower baseline function (SPPB &lt;8)</strong> had HR 0.75 vs 0.95 (SPPB 8–9); overall HR 0.82 (P=0.03), interaction nonsignificant (P=0.19). (p. 807)
 
 </details>
 
 <details class="study-self-check" data-check-key="54s:4"><summary>Which walking program does the chapter describe for peripheral arterial disease?</summary>
 
-<strong>A supervised walking program</strong> advancing speed and distance is first-line therapy extending absolute claudication distance, guided by mild-to-maximal claudication pain. (p808)
+<strong>A supervised walking program</strong> advancing speed and distance is first-line therapy extending absolute claudication distance, guided by mild-to-maximal claudication pain. (p. 808)
 
 </details>
 
 <details class="study-self-check" data-check-key="54s:5"><summary>What blood-pressure changes were described in stage 1 hypertension?</summary>
 
-<strong>BP falls 4–10 mm Hg systolic and 3–8 diastolic</strong> with moderate aerobic training regardless of age/sex (~5 alone; ~6.5–7 combined resistance). (p809)
+<strong>BP falls 4–10 mm Hg systolic and 3–8 diastolic</strong> with moderate aerobic training regardless of age/sex (~5 alone; ~6.5–7 combined resistance). (p. 809)
 
 </details>
 
 <details class="study-self-check" data-check-key="54s:6"><summary>Which cardiac conditions should prompt reassessment before prescribing exercise?</summary>
 
-<strong>Unstable angina, uncontrolled hypertension/arrhythmias, recent MI, severe AS/valvular disease, acute pericarditis, decompensated HF</strong>; refer stabilized ACS to rehab, avoid testing symptomatic Stage D1 AS. (p809)
+<strong>Unstable angina, uncontrolled hypertension/arrhythmias, recent MI, severe AS/valvular disease, acute pericarditis, decompensated HF</strong>; refer stabilized ACS to rehab, avoid testing symptomatic Stage D1 AS. (p. 809)
 
 </details>
 
 <details class="study-self-check" data-check-key="54s:7"><summary>Why include exercise during weight loss in older adults?</summary>
 
-<strong>To attenuate fat-free mass and BMD loss</strong> caused by dieting alone; aerobic plus resistance training maximizes physical/metabolic gains without fully reversing loss. (p810)
+<strong>To attenuate fat-free mass and BMD loss</strong> caused by dieting alone; aerobic plus resistance training maximizes physical/metabolic gains without fully reversing loss. (p. 810)
 
 </details>
 
 <details class="study-self-check" data-check-key="54s:8"><summary>What characterizes loading that stimulates bone formation?</summary>
 
-<strong>Dynamic (not static), site-specific, high-magnitude, fast-strain loading</strong> with few repetitions and rest intervals so bone cells recover sensitivity. (p810)
+<strong>Dynamic (not static), site-specific, high-magnitude, fast-strain loading</strong> with few repetitions and rest intervals so bone cells recover sensitivity. (p. 810)
 
 </details>
 
 <details class="study-self-check" data-check-key="54s:9"><summary>Why does a change in bone density leave uncertainty about fractures?</summary>
 
-<strong>Exercise BMD gains are modest (1%–3%, up to 5%)</strong>, fracture trials are underpowered with publication bias, and falls/balance/alignment independently drive fractures. (p810–p811)
+<strong>Exercise BMD gains are modest (1%–3%, up to 5%)</strong>, fracture trials are underpowered with publication bias, and falls/balance/alignment independently drive fractures. (pp. 810–811)
 
 </details>
 
 <details class="study-self-check" data-check-key="54s:10"><summary>What is known about cognition and exercise in dementia?</summary>
 
-<strong>A 16-trial meta-analysis showed significant cognitive gains</strong> (greatest in executive control, mixed training), though heterogeneity warrants caution and optimal duration/intensity remain uncertain. (p812)
+<strong>A 16-trial meta-analysis showed significant cognitive gains</strong> (greatest in executive control, mixed training), though heterogeneity warrants caution and optimal duration/intensity remain uncertain. (p. 812)
 
 </details>
 
 <details class="study-self-check" data-check-key="54s:11"><summary>What is the usual adult activity target cited here?</summary>
 
-<strong>150–300 min/wk moderate or 75–150 vigorous activity</strong>, plus ≥2 d/wk strength (≥3 d/wk balance/strength; no 10-min minimum), or as active as conditions allow. (p805, p813–p814)
+<strong>150–300 min/wk moderate or 75–150 vigorous activity</strong>, plus ≥2 d/wk strength (≥3 d/wk balance/strength; no 10-min minimum), or as active as conditions allow. (pp. 805, 813–814)
 
 </details>
 
 <details class="study-self-check" data-check-key="54s:12"><summary>How should exercise intensity be judged in an older adult with low reserve?</summary>
 
-<strong>Relative to fitness, reserve, and symptoms</strong>, starting low; use Borg RPE 6–20 or talk test when beta-blockers, arrhythmias, or pacemakers blunt heart rate. (p814)
+<strong>Relative to fitness, reserve, and symptoms</strong>, starting low; use Borg RPE 6–20 or talk test when beta-blockers, arrhythmias, or pacemakers blunt heart rate. (p. 814)
 
 </details>
 
 <details class="study-self-check" data-check-key="54s:13"><summary>Which exercise injuries are most common?</summary>
 
-<strong>Soft-tissue overuse injuries</strong> (rising with age and eccentric exercise); prevent them with careful warm-up, cool-down, stretching, and gradual progression. (p813–p814)
+<strong>Soft-tissue overuse injuries</strong> (rising with age and eccentric exercise); prevent them with careful warm-up, cool-down, stretching, and gradual progression. (pp. 813–814)
 
 </details>
 
 <details class="study-self-check" data-check-key="54s:14"><summary>Why can low blood glucose occur well after vigorous activity?</summary>
 
-<strong>Insulin sensitivity persists 24–48 h</strong> (risk: insulin/secretagogues); delay if &gt;14 mmol/L (250 mg/dL) plus ketones; carbs if &lt;5.0 (90); avoid Valsalva in proliferative retinopathy. (p813)
+<strong>Insulin sensitivity persists 24–48 h</strong> (risk: insulin/secretagogues); delay if &gt;14 mmol/L (250 mg/dL) plus ketones; carbs if &lt;5.0 (90); avoid Valsalva in proliferative retinopathy. (p. 813)
 
 </details>
 
 <details class="study-self-check" data-check-key="54s:15"><summary>Does an asymptomatic person planning moderate exercise require routine pre-exercise screening?</summary>
 
-<strong>No routine screening or stress test is needed</strong> without symptoms or CV/metabolic/renal disease; clear symptomatic or inactive affected patients and review medications. (p813–p814)
+<strong>No routine screening or stress test is needed</strong> without symptoms or CV/metabolic/renal disease; clear symptomatic or inactive affected patients and review medications. (pp. 813–814)
 
 </details>

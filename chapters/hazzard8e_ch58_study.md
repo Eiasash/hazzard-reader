@@ -379,7 +379,7 @@ Up to 1 year -> cognitive function impacted; risk of dementia rises (p. 884)
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| 4 A's Test (4AT) score (0–12) | ≥4 possible delirium (1–3 cognitive impairment, 0 unlikely; 2 min); alertness 0 or 4, 4-Item Abbreviated Mental Test (AMT4) 0–2, months backward 0–2, acute change 0 or 4 | [p. 884](?chapter=58#p884), [Ch. 15 p. 211](?chapter=15#p211) · 2026, 2024 |
+| 4 A's Test (4AT) score (0–12) | ≥4 possible delirium (1–3 cognitive impairment, 0 unlikely; 2 min); alertness 0 or 4, 4-Item Abbreviated Mental Test (AMT4) 0–2, months backward 0–2, acute change 0 or 4 | [p. 884](?chapter=58#p884), [Ch. 15, p. 211](?chapter=15#p211) · 2026, 2024 |
 | Ultra-Brief CAM (UB-CAM) | 1-min, 2-step screen: Ultra-Brief 2-Item (UB-2: weekday, months backward from December); ≥1 error triggers 3-Minute Diagnostic CAM (3D-CAM) | [p. 884](?chapter=58#p884) · 2024 |
 | Haloperidol load and taper | Start 0.25 mg oral (PO), intramuscular (IM), or IV every 30 min after vitals (IV monitored); most naive ≤2.5 mg load, half/24 h, taper 48 h | [p. 889](?chapter=58#p889) · 2026 |
 | End-of-life rate and lorazepam | Affects >80% (up to 83%) at end of life; lorazepam 0.5–1.0 mg PO, IV, or subcutaneous (SQ) start for severe refractory agitation | [p. 890](?chapter=58#p890), [p. 880](?chapter=58#p880) · 2026, 2025 |
@@ -397,7 +397,7 @@ Up to 1 year -> cognitive function impacted; risk of dementia rises (p. 884)
 | Prevention and sleep trials | Hospital Elder Life Program (HELP) and hip-fracture consult trial each cut risk 40% (≥14 studies); sleep protocol cut sleeping meds 54% to 31% | [p. 886](?chapter=58#p886), [p. 887](?chapter=58#p887), [p. 889](?chapter=58#p889) |
 
 
-<p class="section-sources">Sources: <a href="?chapter=58#p879">Hazzard p. 879–881</a> · <a href="?chapter=58#p882">p. 882–886</a> · <a href="?chapter=58#p887">p. 887–890</a> · <a href="?chapter=15#p211">Ch. 15 p. 211</a> · <a href="?chapter=60#p928">Ch. 60 p. 928</a> · <a href="?chapter=laws#law-card-moh-physical-restraint-15-2009">Israel Ministry of Health Circular 15/2009</a></p>
+<p class="section-sources">Sources: <a href="?chapter=58#p879">Hazzard pp. 879–881</a> · <a href="?chapter=58#p882">pp. 882–886</a> · <a href="?chapter=58#p887">pp. 887–890</a> · <a href="?chapter=15#p211">Ch. 15, p. 211</a> · <a href="?chapter=60#p928">Ch. 60, p. 928</a> · <a href="?chapter=laws#law-card-moh-physical-restraint-15-2009">Israel Ministry of Health Circular 15/2009</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-36c1dda6663cb9192906f6ae,mcq-eccca84830066af8dba63fda,mcq-b14f606286b7110d9c822ade,mcq-951c823a478f4026c20d4bad,mcq-535b7272267f485ef68e8cac,mcq-dfc6865b46f8f70ea32d00cb,mcq-72a9aa156cbc5b8eae1840a9,mcq-6b6488b782c2b2fe03cb2ac8,mcq-dbb934b7ace8c448489dcf01,mcq-e0b0fade0816cdb5edd41071,mcq-6b8ad9219ef01f065f26f949,mcq-dc0464bd4d984c0b0a739fe8,mcq-db4fae1b49abb4c1cb9d0127,mcq-729fbafd5c19ea7d160566e7,mcq-5f192d8d33ffd433758e1fc3,mcq-8c8695c6e0e9292f086c2501,mcq-f50f078f4e52cacdf4dd1730,mcq-274382e2c38144a8f8c22a15,mcq-af7e2902ab0c68c1979a7e51,mcq-44875ac01536e75940855557,mcq-2300745d4729a76c5c6eaf36,mcq-194c7693fedb20234ecb92da,mcq-ac5dbf93b93126b7b23d4967,mcq-d764e07a9fdb51c47a768144,mcq-48b3e914fdc09c76a0914ec8,mcq-392a084da2a4b39dd0a1eaed,mcq-816b58388ce467ec350c72c3,mcq-04351e8011b5f96dae499b8d,mcq-179fc62f1a0fa33f6358d88b,mcq-598f048abb98dabbd6c59fd5,mcq-13dba157a8b968526f8555b0,mcq-ce0328117dbe2b4d9dd6b779,mcq-1ad50c81f4e5e743efca813b,mcq-64427e17545bbfb4d2df9118,mcq-ac16b91fc581bb67ba82ac50">Asked 35x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
@@ -426,13 +426,13 @@ Up to 1 year -> cognitive function impacted; risk of dementia rises (p. 884)
 
 <details class="study-self-check" data-check-key="58s:recall-1"><summary>What are the characteristic EEG finding and neurotransmitter changes in delirium?</summary>
 
-<strong>Generalized slowing of cortical background (alpha) activity</strong> with elevated dopamine, reduced acetylcholine (or imbalance), and increased or decreased serotonin from global functional derangement. (<a href="?chapter=58#p880">p880</a>)
+<strong>Generalized slowing of cortical background (alpha) activity</strong> with elevated dopamine, reduced acetylcholine (or imbalance), and increased or decreased serotonin from global functional derangement. (<a href="?chapter=58#p880">p. 880</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="58s:recall-2"><summary>What mortality multipliers are associated with delirium in the ICU and emergency department, and what fraction of cases do clinicians miss?</summary>
 
-<strong>ICU: 4-fold in-hospital and 6-fold 6-month mortality; ED: 7-fold 6-month</strong>. Clinicians miss up to 70%–85% across settings, making structured screening essential. (<a href="?chapter=58#p880">p880</a>)
+<strong>ICU: 4-fold in-hospital and 6-fold 6-month mortality; ED: 7-fold 6-month</strong>. Clinicians miss up to 70%–85% across settings, making structured screening essential. (<a href="?chapter=58#p880">p. 880</a>)
 
 </details>
 
@@ -446,19 +446,19 @@ Up to 1 year -> cognitive function impacted; risk of dementia rises (p. 884)
 
 <details class="study-self-check" data-check-key="58s:recall-3"><summary>What are the CAM (Confusion Assessment Method)&#x27;s sensitivity and specificity?</summary>
 
-<strong>Sensitivity is 94%–100% and specificity is 90%–95%</strong>, making the Confusion Assessment Method highly accurate for bedside delirium detection. (<a href="?chapter=58#p880">p880</a>)
+<strong>Sensitivity is 94%–100% and specificity is 90%–95%</strong>, making the Confusion Assessment Method highly accurate for bedside delirium detection. (<a href="?chapter=58#p880">p. 880</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="58s:recall-4"><summary>What are the five validated in-hospital precipitating factors for delirium, and what risk does each confer?</summary>
 
-<strong>Physical restraints, malnutrition, >3 medications added previous day (>70% psychoactive), indwelling bladder catheter, and any iatrogenic event</strong>; each confers 2–4-fold independent cumulative risk. (<a href="?chapter=58#p882">p882</a>)
+<strong>Physical restraints, malnutrition, >3 medications added previous day (>70% psychoactive), indwelling bladder catheter, and any iatrogenic event</strong>; each confers 2–4-fold independent cumulative risk. (<a href="?chapter=58#p882">p. 882</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="58s:recall-5"><summary>In what share of delirium cases do medications contribute, and what are the risk multipliers by drug class?</summary>
 
-<strong>≥30% of cases</strong>: any psychoactive 4-fold, ≥2 psychoactives 5-fold, sedative-hypnotics 3–12-fold, narcotics 3-fold, anticholinergics 5–12-fold, making medication review essential. (<a href="?chapter=58#p882">p882</a>)
+<strong>≥30% of cases</strong>: any psychoactive 4-fold, ≥2 psychoactives 5-fold, sedative-hypnotics 3–12-fold, narcotics 3-fold, anticholinergics 5–12-fold, making medication review essential. (<a href="?chapter=58#p882">p. 882</a>)
 
 </details>
 
@@ -478,19 +478,19 @@ Up to 1 year -> cognitive function impacted; risk of dementia rises (p. 884)
 
 <details class="study-self-check" data-check-key="58s:recall-6"><summary>Which medication classes appear on the 2019 AGS Beers delirium list in Hazzard, and how did the 2023 Beers update modify opioids?</summary>
 
-<strong>Anticholinergics, antipsychotics, benzodiazepines, corticosteroids, H2-receptor antagonists, meperidine, nonbenzodiazepine hypnotics, tricyclic antidepressants</strong>; 2023 expands meperidine to opioids (balanced multimodal analgesia) and removes ranitidine. (<a href="?chapter=58#p883">p883</a>)
+<strong>Anticholinergics, antipsychotics, benzodiazepines, corticosteroids, H2-receptor antagonists, meperidine, nonbenzodiazepine hypnotics, tricyclic antidepressants</strong>; 2023 expands meperidine to opioids (balanced multimodal analgesia) and removes ranitidine. (<a href="?chapter=58#p883">p. 883</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="58s:recall-7"><summary>How strongly does dementia predispose to delirium, and what are the 6-month resolution and 1-year cognitive outcomes after delirium?</summary>
 
-<strong>2–5-fold risk (~2/3 have dementia)</strong>; symptoms last ≥1 month, as few as 20% resolve at 6 months, impairing cognition ≤1 year (incident dementia risk). (<a href="?chapter=58#p881">p881</a>)
+<strong>2–5-fold risk (~2/3 have dementia)</strong>; symptoms last ≥1 month, as few as 20% resolve at 6 months, impairing cognition ≤1 year (incident dementia risk). (<a href="?chapter=58#p881">p. 881</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="58s:recall-8"><summary>Which motor subtype of delirium is most common in older adults and carries the poorer prognosis?</summary>
 
-<strong>Hypoactive delirium</strong> (lethargy, reduced psychomotor function) predominates in older adults and carries poorer prognosis because it is misattributed to low mood or fatigue. (<a href="?chapter=58#p883">p883</a>)
+<strong>Hypoactive delirium</strong> (lethargy, reduced psychomotor function) predominates in older adults and carries poorer prognosis because it is misattributed to low mood or fatigue. (<a href="?chapter=58#p883">p. 883</a>)
 
 </details>
 
@@ -510,19 +510,19 @@ Up to 1 year -> cognitive function impacted; risk of dementia rises (p. 884)
 
 <details class="study-self-check" data-check-key="58s:recall-9"><summary>What are the two questions of the UB-2 screen, and what score on the 4AT suggests possible delirium?</summary>
 
-<strong>Day of week and months backward from December (UB-2)</strong>; ≥1 wrong triggers 3D-CAM. A 4AT score ≥4 (0–12 scale) suggests possible delirium. (<a href="?chapter=58#p884">p884</a>)
+<strong>Day of week and months backward from December (UB-2)</strong>; ≥1 wrong triggers 3D-CAM. A 4AT score ≥4 (0–12 scale) suggests possible delirium. (<a href="?chapter=58#p884">p. 884</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="58s:recall-10"><summary>What digit-span results indicate inattention, and when are lumbar puncture, brain imaging, and EEG indicated in delirium?</summary>
 
-<strong>Cannot repeat 5 forward or 3 backward digits</strong>. Used <5%–10%: LP (febrile/meningitis), CT/MRI (focal signs, trauma, unexplained), EEG (17% FN/22% FP; subclinical seizures, psychiatric). (<a href="?chapter=58#p885">p885</a>)
+<strong>Cannot repeat 5 forward or 3 backward digits</strong>. Used <5%–10%: LP (febrile/meningitis), CT/MRI (focal signs, trauma, unexplained), EEG (17% FN/22% FP; subclinical seizures, psychiatric). (<a href="?chapter=58#p885">p. 885</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="58s:recall-11"><summary>Which clinical feature best separates delirium from acute psychosis, and how do hallucinations differ between them?</summary>
 
-<strong>Level of consciousness</strong> (altered vs normal; attention overlaps) separates them; hallucinations are usually visual in delirium (~15% perceptual disturbances) versus complex auditory in psychosis. (<a href="?chapter=58#p886">p886</a>)
+<strong>Level of consciousness</strong> (altered vs normal; attention overlaps) separates them; hallucinations are usually visual in delirium (~15% perceptual disturbances) versus complex auditory in psychosis. (<a href="?chapter=58#p886">p. 886</a>)
 
 </details>
 
@@ -540,13 +540,13 @@ Up to 1 year -> cognitive function impacted; risk of dementia rises (p. 884)
 
 <details class="study-self-check" data-check-key="58s:recall-12"><summary>What are the three components of Hazzard&#x27;s nonpharmacologic sleep protocol, and how much did it reduce hospital sleeping-medication use?</summary>
 
-<strong>Warm milk or herbal tea, relaxation music/tapes, and back massage</strong> reduced hospital sleeping-medication use from 54% to 31%, avoiding sedative exposure. (<a href="?chapter=58#p889">p889</a>)
+<strong>Warm milk or herbal tea, relaxation music/tapes, and back massage</strong> reduced hospital sleeping-medication use from 54% to 31%, avoiding sedative exposure. (<a href="?chapter=58#p889">p. 889</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="58s:recall-13"><summary>What are Hazzard&#x27;s haloperidol loading, maintenance, and taper rules and the 24-hour maximums for quetiapine, olanzapine, and risperidone?</summary>
 
-<strong>Haloperidol 0.25 mg PO/IM/IV q30m</strong> (IV monitored; usually ≤2.5 mg), ½ load/24h, 48h taper. Start/24h max (mg): quetiapine 12.5/25, olanzapine 2.5/10, risperidone 0.25–0.5/1.5. (<a href="?chapter=58#p889">p889</a>)
+<strong>Haloperidol 0.25 mg PO/IM/IV q30m</strong> (IV monitored; usually ≤2.5 mg), ½ load/24h, 48h taper. Start/24h max (mg): quetiapine 12.5/25, olanzapine 2.5/10, risperidone 0.25–0.5/1.5. (<a href="?chapter=58#p889">p. 889</a>)
 
 </details>
 
@@ -564,13 +564,13 @@ Up to 1 year -> cognitive function impacted; risk of dementia rises (p. 884)
 
 <details class="study-self-check" data-check-key="58s:recall-14"><summary>In prior studies of postacute care admissions, what fraction of patients met full CAM criteria for delirium at admission, and what fraction of those admitted with delirium were still delirious a month later?</summary>
 
-<strong>16% met full CAM criteria at admission</strong> (another 50% subsyndromal), and >50% of delirious admissions remained delirious at 1 month, reflecting protracted postacute delirium. (<a href="?chapter=58#p890">p890</a>)
+<strong>16% met full CAM criteria at admission</strong> (another 50% subsyndromal), and >50% of delirious admissions remained delirious at 1 month, reflecting protracted postacute delirium. (<a href="?chapter=58#p890">p. 890</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="58s:recall-15"><summary>When are benzodiazepines the treatment of choice in delirium, and what dose of lorazepam does Hazzard recommend for severe agitated delirium at the end of life?</summary>
 
-<strong>Seizures or alcohol/medication withdrawal</strong>; at end of life (>80%, up to 83%), add short-acting lorazepam 0.5–1.0 mg PO/IV/SQ for severe agitated delirium. (<a href="?chapter=58#p889">p889</a>)
+<strong>Seizures or alcohol/medication withdrawal</strong>; at end of life (>80%, up to 83%), add short-acting lorazepam 0.5–1.0 mg PO/IV/SQ for severe agitated delirium. (<a href="?chapter=58#p889">p. 889</a>)
 
 </details>
 

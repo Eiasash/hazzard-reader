@@ -375,7 +375,7 @@ Monitor progress via CGA team or primary care (p. 130) -> Reevaluate and revise 
 | CFS 9: < 6 mo | Terminally ill life expectancy without severe frailty | — |
 | RR 1.06; RR 0.80 | Inpatient CGA raises home living (1.06), cuts nursing home (0.80) | — |
 
-<p class="section-sources">Sources: <a href="?chapter=8#p117">Hazzard p. 117–131</a></p>
+<p class="section-sources">Sources: <a href="?chapter=8#p117">Hazzard pp. 117–131</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9f480bcc831187d54db7aa64,mcq-e8ffe5e4732e7d63293662ad,mcq-04264ad2870fe33fb2ff62e0,mcq-d197b64bdd5cccc4cb77d9b4">Asked 4x · 2026, 2024, 2023, 2022</a></p>
 
 ## Israeli context
@@ -402,19 +402,19 @@ Monitor progress via CGA team or primary care (p. 130) -> Reevaluate and revise 
 
 <details class="study-self-check" data-check-key="8s:1"><summary>How is office vision screening performed with a Snellen chart, and what defines failure?</summary>
 
-<strong>At 6 m in own glasses, missing any 20/40 letter fails</strong>, detecting correctable refractive error or ocular disease. (<a href="?chapter=8#p119">p119</a>)
+<strong>At 6 m in own glasses, missing any 20/40 letter fails</strong>, detecting correctable refractive error or ocular disease. (<a href="?chapter=8#p119">p. 119</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="8s:2"><summary>What are the AudioScope 3 tone settings and referral criteria for formal audiometry?</summary>
 
-<strong>40 dB (60 dB pretone) at 500, 1,000, 2,000, 4,000 Hz; refer if 1,000 or 2,000 Hz fail bilaterally or both unilaterally</strong> (speech frequencies). (<a href="?chapter=8#p119">p119</a>)
+<strong>40 dB (60 dB pretone) at 500, 1,000, 2,000, 4,000 Hz; refer if 1,000 or 2,000 Hz fail bilaterally or both unilaterally</strong> (speech frequencies). (<a href="?chapter=8#p119">p. 119</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="8s:3"><summary>How is the bedside whispered voice test performed and scored?</summary>
 
-<strong>Stand behind, occlude opposite ear, whisper 3–6 items at 15–61 cm; &lt;half repeated fails</strong> (LR+ 5.1, LR− 0.03; 25 or &gt;30 dB loss). (<a href="?chapter=8#p119">p119</a>)
+<strong>Stand behind, occlude opposite ear, whisper 3–6 items at 15–61 cm; &lt;half repeated fails</strong> (LR+ 5.1, LR− 0.03; 25 or &gt;30 dB loss). (<a href="?chapter=8#p119">p. 119</a>)
 
 </details>
 
@@ -438,55 +438,55 @@ Monitor progress via CGA team or primary care (p. 130) -> Reevaluate and revise 
 
 <details class="study-self-check" data-check-key="8s:7"><summary>What is the Timed Up and Go (TUG) protocol and cutoff flagging fall risk?</summary>
 
-<strong>Rise from armchair, walk 3 m, turn, walk back, sit; &gt;12 s (≥12 s) flags fall risk</strong>, prompting multifactorial evaluation. (<a href="?chapter=8#p121">p121</a>)
+<strong>Rise from armchair, walk 3 m, turn, walk back, sit; &gt;12 s (≥12 s) flags fall risk</strong>, prompting multifactorial evaluation. (<a href="?chapter=8#p121">p. 121</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="8s:8"><summary>What gait-speed threshold on a 10-m walk predicts recurrent falls, and what are the three components of the SPPB?</summary>
 
-<strong>&gt;13 s per 10 m (&lt;~0.8 m/s; LR 2.0) predicts recurrent falls;</strong> SPPB (0–12) assesses standing balance, chair stands, and gait speed. (<a href="?chapter=8#p121">p121</a>)
+<strong>&gt;13 s per 10 m (&lt;~0.8 m/s; LR 2.0) predicts recurrent falls;</strong> SPPB (0–12) assesses standing balance, chair stands, and gait speed. (<a href="?chapter=8#p121">p. 121</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="8s:9"><summary>What is a prescribing cascade, and what clinical action should every new symptom prompt?</summary>
 
-<strong>Starting a drug for another drug's side effect;</strong> every new symptom prompts medication review and considering culprit withdrawal to prevent polypharmacy. (<a href="?chapter=8#p121">p121</a>)
+<strong>Starting a drug for another drug's side effect;</strong> every new symptom prompts medication review and considering culprit withdrawal to prevent polypharmacy. (<a href="?chapter=8#p121">p. 121</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="8s:10"><summary>How do Mini-Cog, MMSE, and MoCA compare in administration time and sensitivity/specificity?</summary>
 
-<strong>Mini-Cog takes 2–4 min (76%/89% sens/spec), MMSE 7–10 min (88%/94%), and MoCA 10–15 min (94%/94%)</strong>, trading brief speed for sensitivity. (<a href="?chapter=8#p122">p122</a>)
+<strong>Mini-Cog takes 2–4 min (76%/89% sens/spec), MMSE 7–10 min (88%/94%), and MoCA 10–15 min (94%/94%)</strong>, trading brief speed for sensitivity. (<a href="?chapter=8#p122">p. 122</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="8s:11"><summary>Which four features comprise the Confusion Assessment Method (CAM) for delirium?</summary>
 
-<strong>Acute onset or fluctuating course, inattention, disorganized thinking, and altered level of consciousness</strong> rapidly detect delirium at bedside. (<a href="?chapter=8#p123">p123</a>)
+<strong>Acute onset or fluctuating course, inattention, disorganized thinking, and altered level of consciousness</strong> rapidly detect delirium at bedside. (<a href="?chapter=8#p123">p. 123</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="8s:12"><summary>How is the physical frailty phenotype scored, and what distinguishes Clinical Frailty Scale levels 6, 7, and 9?</summary>
 
-<strong>Phenotype (5): 0 robust, 1–2 prefrail, ≥3 frail;</strong> CFS 6 needs outside/housekeeping/bathing help; 7 care-dependent, stable; 9 terminal (&lt;6 mo, not severely frail). (<a href="?chapter=8#p125">p125</a>)
+<strong>Phenotype (5): 0 robust, 1–2 prefrail, ≥3 frail;</strong> CFS 6 needs outside/housekeeping/bathing help; 7 care-dependent, stable; 9 terminal (&lt;6 mo, not severely frail). (<a href="?chapter=8#p125">p. 125</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="8s:13"><summary>What score on the Vulnerable Elders Survey-13 (VES-13) identifies a vulnerable older adult?</summary>
 
-<strong>A score ≥3 of 10 points identifies vulnerability</strong> across age, self-rated health, physical tasks, and function, predicting higher mortality and functional decline. (<a href="?chapter=8#p126">p126</a>)
+<strong>A score ≥3 of 10 points identifies vulnerability</strong> across age, self-rated health, physical tasks, and function, predicting higher mortality and functional decline. (<a href="?chapter=8#p126">p. 126</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="8s:14"><summary>What are the three essential steps and four dimensions of Comprehensive Geriatric Assessment (CGA)?</summary>
 
-<strong>Steps: targeting, assessment with recommendations, and implementation/adherence; dimensions: physical health, function, psychological health, socioenvironmental factors</strong>, guiding multidisciplinary care. (<a href="?chapter=8#p128">p128</a>)
+<strong>Steps: targeting, assessment with recommendations, and implementation/adherence; dimensions: physical health, function, psychological health, socioenvironmental factors</strong>, guiding multidisciplinary care. (<a href="?chapter=8#p128">p. 128</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="8s:15"><summary>In which two settings is the evidence for Comprehensive Geriatric Assessment (CGA) strongest?</summary>
 
-<strong>Inpatient geriatric units and preventive home assessments</strong> (units: home RR 1.06, nursing-home RR 0.80, 3–12 mo; low-risk exams cut decline, mortality ages 73–78). (<a href="?chapter=8#p117">p117</a>)
+<strong>Inpatient geriatric units and preventive home assessments</strong> (units: home RR 1.06, nursing-home RR 0.80, 3–12 mo; low-risk exams cut decline, mortality ages 73–78). (<a href="?chapter=8#p117">p. 117</a>)
 
 </details>
 

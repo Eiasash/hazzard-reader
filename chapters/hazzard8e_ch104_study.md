@@ -467,43 +467,43 @@ Older travelers face elevated risks from live vaccines, prophylaxis toxicity, an
 
 <details class="study-self-check" data-check-key="104s:recall-1"><summary>What is the single most important risk factor for infection with age, when do vaccine responses and vaccine-preventable DALYs change, and what albumin level marks reduced outpatient vaccine response in Hazzard?</summary>
 
-<strong>Comorbid disease accumulation</strong> leads; vaccine responses wane by the 3rd–4th decade, DALYs surge near 70, albumin 3.0–3.5 g/dL reflects T-cell senescence or malnutrition. (<a href="?chapter=104#p1667">p1667</a>)
+<strong>Comorbid disease accumulation</strong> leads; vaccine responses wane by the 3rd–4th decade, DALYs surge near 70, albumin 3.0–3.5 g/dL reflects T-cell senescence or malnutrition. (<a href="?chapter=104#p1667">p. 1667</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="104s:recall-2"><summary>In what fraction of older adults with serious infection is fever absent, and when can lower temperatures indicate fever in a nursing-home resident?</summary>
 
-<strong>Up to one-third</strong> lack fever (blunted pyrogenesis); LTC criteria: single oral >37.8°C, repeated >37.2°C (rectal >37.5°C), or >1.1°C rise over baseline. (<a href="?chapter=104#p1669">p1669</a>)
+<strong>Up to one-third</strong> lack fever (blunted pyrogenesis); LTC criteria: single oral >37.8°C, repeated >37.2°C (rectal >37.5°C), or >1.1°C rise over baseline. (<a href="?chapter=104#p1669">p. 1669</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="104s:recall-3"><summary>What two culture practices should almost always be avoided in older adults, and why?</summary>
 
-Avoid <strong>skin surface swabs and routine indwelling-catheter urine cultures</strong>; colonization makes them misleading unless symptomatic CAUTI is suspected. (<a href="?chapter=104#p1668">p1668</a>)
+Avoid <strong>skin surface swabs and routine indwelling-catheter urine cultures</strong>; colonization makes them misleading unless symptomatic CAUTI is suspected. (<a href="?chapter=104#p1668">p. 1668</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="104s:recall-4"><summary>Why does "start low, go slow" NOT apply to initial antibiotics in serious infection, what dosing frequency cuts adherence, and how does facility-level antibiotic use affect untreated LTC residents?</summary>
 
-<strong>Give full initial doses</strong>; time to therapeutic levels drives outcomes, >2×/day cuts adherence, and high-use LTC facilities raise untreated 2-year CDI/MDRO risk. (<a href="?chapter=104#p1667">p1667</a>)
+<strong>Give full initial doses</strong>; time to therapeutic levels drives outcomes, >2×/day cuts adherence, and high-use LTC facilities raise untreated 2-year CDI/MDRO risk. (<a href="?chapter=104#p1667">p. 1667</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="104s:recall-6"><summary>Compare fever and leukocytosis rates in infective endocarditis for older versus younger adults, and state how much TEE improves diagnostic yield over TTE in older adults.</summary>
 
-Adults ≥65 show <strong>55% fever, 25% leukocytosis</strong> (vs 80%, 60% younger); TEE raises yield 45% over TTE because older inflammatory signs are blunted. (<a href="?chapter=104#p1671">p1671</a>)
+Adults ≥65 show <strong>55% fever, 25% leukocytosis</strong> (vs 80%, 60% younger); TEE raises yield 45% over TTE because older inflammatory signs are blunted. (<a href="?chapter=104#p1671">p. 1671</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="104s:recall-7"><summary>What organisms predominate in early (&lt;60 day) versus late (&gt;60 day) prosthetic device infections?</summary>
 
-<strong>Skin flora (CoNS, S. aureus, diphtheroids)</strong> dominate <60 days; >60 days still favor staphylococci plus GI/GU organisms from hematogenous seeding of the implant. (<a href="?chapter=104#p1671">p1671</a>)
+<strong>Skin flora (CoNS, S. aureus, diphtheroids)</strong> dominate <60 days; >60 days still favor staphylococci plus GI/GU organisms from hematogenous seeding of the implant. (<a href="?chapter=104#p1671">p. 1671</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="104s:recall-8"><summary>What defines a "high risk" prosthetic joint in Hazzard's historical discussion of dental prophylaxis, and how does current guidance differ?</summary>
 
-<strong>Joint <2 years, immunosuppression (diabetes, RA, malnutrition), or prior infection</strong>; current guidance advises against routine dental prophylaxis for joints or vascular grafts. (<a href="?chapter=104#p1674">pp1674–1675</a>)
+<strong>Joint <2 years, immunosuppression (diabetes, RA, malnutrition), or prior infection</strong>; current guidance advises against routine dental prophylaxis for joints or vascular grafts. (<a href="?chapter=104#p1674">pp. 1674–1675</a>)
 
 </details>
 
@@ -511,7 +511,7 @@ Adults ≥65 show <strong>55% fever, 25% leukocytosis</strong> (vs 80%, 60% youn
 
 <details class="study-self-check" data-check-key="104s:recall-5"><summary>What is the empiric regimen for acute bacterial meningitis in older adults, how do IV and oral vancomycin differ in severe post-hospitalization pneumonia, and what principle drives prosthetic joint infection management?</summary>
 
-Meningitis: <strong>ampicillin, ceftriaxone, vancomycin</strong> (+dexamethasone); IV vancomycin covers lungs, oral stays colonic (zero lung activity); PJI: culture first, function (not age) guides therapy. (<a href="?chapter=104#p1672">p1672</a>)
+Meningitis: <strong>ampicillin, ceftriaxone, vancomycin</strong> (+dexamethasone); IV vancomycin covers lungs, oral stays colonic (zero lung activity); PJI: culture first, function (not age) guides therapy. (<a href="?chapter=104#p1672">p. 1672</a>)
 
 </details>
 
@@ -525,13 +525,13 @@ Meningitis: <strong>ampicillin, ceftriaxone, vancomycin</strong> (+dexamethasone
 
 <details class="study-self-check" data-check-key="104s:recall-9"><summary>What are the asymptomatic <em>C. difficile</em> carriage rates in the community, outpatient-exposed community, and hospital or long-term care settings?</summary>
 
-Carriage is <strong>2% (community), 10% (outpatient-exposed), and 20%–50% (hospital/LTC)</strong> because cumulative healthcare contact and antibiotic exposure promote gut colonization. (<a href="?chapter=104#p1675">p1675</a>)
+Carriage is <strong>2% (community), 10% (outpatient-exposed), and 20%–50% (hospital/LTC)</strong> because cumulative healthcare contact and antibiotic exposure promote gut colonization. (<a href="?chapter=104#p1675">p. 1675</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="104s:recall-10"><summary>What proportion of asymptomatic <em>C. difficile</em> carriers develop symptomatic CDI after antibiotics, and what is the success rate of fecal microbiota transplantation for refractory relapse?</summary>
 
-<strong>About 15% develop CDI after antibiotics; FMT cures 80%–90%</strong> of refractory relapses by restoring protective commensal colonic microbiota. (<a href="?chapter=104#p1675">p1675</a>)
+<strong>About 15% develop CDI after antibiotics; FMT cures 80%–90%</strong> of refractory relapses by restoring protective commensal colonic microbiota. (<a href="?chapter=104#p1675">p. 1675</a>)
 
 </details>
 
@@ -539,7 +539,7 @@ Carriage is <strong>2% (community), 10% (outpatient-exposed), and 20%–50% (hos
 
 <details class="study-self-check" data-check-key="104s:recall-11"><summary>Which test for TB infection is preferred after BCG vaccination, and what is the limit of a positive result?</summary>
 
-<strong>IGRA</strong> is preferred (unaffected by BCG, single draw); neither IGRA nor skin test separates latent from active TB, so rule out active disease first. (<a href="?chapter=104#p1675">p1675</a>)
+<strong>IGRA</strong> is preferred (unaffected by BCG, single draw); neither IGRA nor skin test separates latent from active TB, so rule out active disease first. (<a href="?chapter=104#p1675">p. 1675</a>)
 
 </details>
 
@@ -551,19 +551,19 @@ Carriage is <strong>2% (community), 10% (outpatient-exposed), and 20%–50% (hos
 
 <details class="study-self-check" data-check-key="104s:recall-12"><summary>What is the classic definition of fever of unknown origin (FUO), and how does Harrison 22e refine the temperature threshold?</summary>
 
-Classic: <strong>>38.3°C for ≥3 weeks</strong> (undiagnosed after 1 week); Harrison requires ≥38.3°C on ≥2 occasions over ≥3 weeks in immunocompetent patients after baseline workup. (<a href="?chapter=104#p1675">p1675</a>)
+Classic: <strong>>38.3°C for ≥3 weeks</strong> (undiagnosed after 1 week); Harrison requires ≥38.3°C on ≥2 occasions over ≥3 weeks in immunocompetent patients after baseline workup. (<a href="?chapter=104#p1675">p. 1675</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="104s:recall-13"><summary>In older adults, what fraction of FUO is ultimately autoimmune, and which two conditions replace systemic lupus erythematosus (SLE) as the leading autoimmune causes?</summary>
 
-<strong>Nearly 1 in 4 (>60); GCA and PAN</strong> replace SLE because GCA causes ~1 in 6 FUOs ≥60 (absent <50) while SLE disappears. (<a href="?chapter=104#p1668">p1668</a>)
+<strong>Nearly 1 in 4 (>60); GCA and PAN</strong> replace SLE because GCA causes ~1 in 6 FUOs ≥60 (absent <50) while SLE disappears. (<a href="?chapter=104#p1668">p. 1668</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="104s:recall-14"><summary>What percentage of FUO cases in older patients falls into each of the five major etiologic categories in pooled older-adult data?</summary>
 
-<strong>Infections 35%, inflammatory 28%, malignancy 19%, other 5%, undiagnosed 13%</strong>; mainly abscess (12%), endocarditis (10%), GCA/PMR (19%), and PE/drug fever. (<a href="?chapter=104#p1675">p1675</a>)
+<strong>Infections 35%, inflammatory 28%, malignancy 19%, other 5%, undiagnosed 13%</strong>; mainly abscess (12%), endocarditis (10%), GCA/PMR (19%), and PE/drug fever. (<a href="?chapter=104#p1675">p. 1675</a>)
 
 </details>
 
@@ -571,7 +571,7 @@ Classic: <strong>>38.3°C for ≥3 weeks</strong> (undiagnosed after 1 week); Ha
 
 <details class="study-self-check" data-check-key="104s:recall-15"><summary>Which three vaccine examples illustrate protective immune responses in older adults in this chapter, and which newer adult vaccines have been added to current schedules?</summary>
 
-<strong>High-dose influenza, adjuvanted recombinant zoster, mRNA SARS-CoV-2</strong> overcome immunosenescence; added schedules include PCV20 (≥65; ≥18 at-risk) and RSV (≥60; 18–59 at-risk). (<a href="?chapter=104#p1668">p1668</a>)
+<strong>High-dose influenza, adjuvanted recombinant zoster, mRNA SARS-CoV-2</strong> overcome immunosenescence; added schedules include PCV20 (≥65; ≥18 at-risk) and RSV (≥60; 18–59 at-risk). (<a href="?chapter=104#p1668">p. 1668</a>)
 
 </details>
 

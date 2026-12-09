@@ -270,7 +270,7 @@ Never assume group identity predicts individual wishes. Provide literacy- and la
 | 95% / 93% | Contrast-enhanced MRA sensitivity / specificity (+LR 13, −LR 0.06) | — |
 | 77% / 95% | Carotid CTA sensitivity / specificity (+LR 15, −LR 0.24) | — |
 
-<p class="section-sources">Sources: <a href="?chapter=7#p109">Hazzard p. 109–115</a></p>
+<p class="section-sources">Sources: <a href="?chapter=7#p109">Hazzard pp. 109–115</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-8ceb825522dee040d6bc0a79,mcq-7fbd59a824fc038d8fdb2a37,mcq-347194b95c71c6d4fcbb34f4,mcq-a5af01dd00d786e51c85ce5b,mcq-e72e8a76b8db84bd613defc5,mcq-ece2bd90f12d03c630b999f9,mcq-2420c29631c2ef60e0dcfac5,mcq-558754bdd0a7904a5c8cdd50,mcq-34851c7f12c60ea021445215,mcq-09467962fb342d44fd6b55fc,mcq-4f69e7c2f0d4c3517a8f1e6b,mcq-30ca809d5327e7a3f40fa96f,mcq-1491a19270cfe5e385a4c663,mcq-46770db589a259ce0b35d4b0,mcq-5ad0bdc999886ea23dd577f8,mcq-25977eff884454c1df2ec0a8,mcq-9356163afe4cd0cf36ad01a6">Asked 17x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
@@ -358,79 +358,79 @@ Tested: [2020 Q21](?chapter=bank&q=mcq-9356163afe4cd0cf36ad01a6) · [2020 Q61](?
 
 <details class="study-self-check" data-check-key="7s:3"><summary>Of older adults who need treatment decisions in their final days, what proportion lack decision-making capacity?</summary>
 
-<strong>Up to ~70% (70.3%)</strong> lack capacity among the 42.5% of adults ≥60 needing final-days decisions, making early advance care planning essential. (<a href="?chapter=7#p111">p111</a>)
+<strong>Up to ~70% (70.3%)</strong> lack capacity among the 42.5% of adults ≥60 needing final-days decisions, making early advance care planning essential. (<a href="?chapter=7#p111">p. 111</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="7s:4"><summary>Which four criteria best determine the value of a diagnostic test?</summary>
 
-<strong>Accurate test, dangerous untreated disorder, acceptable risks, and effective treatment</strong>; otherwise testing adds risk without changing clinical management. (<a href="?chapter=7#p112">p112</a>)
+<strong>Accurate test, dangerous untreated disorder, acceptable risks, and effective treatment</strong>; otherwise testing adds risk without changing clinical management. (<a href="?chapter=7#p112">p. 112</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="7s:5"><summary>An 80-year-old with a transient ischemic attack has more than 70% carotid stenosis on Doppler; what question should come before ordering magnetic resonance angiography?</summary>
 
-<strong>Ask if the patient would consider carotid endarterectomy</strong>; if not, or given advanced dementia or poor function, further imaging is unwarranted. (<a href="?chapter=7#p112">p112</a>)
+<strong>Ask if the patient would consider carotid endarterectomy</strong>; if not, or given advanced dementia or poor function, further imaging is unwarranted. (<a href="?chapter=7#p112">p. 112</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="7s:6"><summary>For 70% to 99% symptomatic carotid stenosis, what were the sensitivity and specificity of Doppler ultrasonography, and what is the consequence of low specificity with noncontrast magnetic resonance angiography?</summary>
 
-<strong>Doppler: 89% sensitivity, 84% specificity</strong>; noncontrast MRA (84% specificity) risks inappropriate surgery in up to 1 in 7 patients, requiring corroboration. (<a href="?chapter=7#p112">p112</a>)
+<strong>Doppler: 89% sensitivity, 84% specificity</strong>; noncontrast MRA (84% specificity) risks inappropriate surgery in up to 1 in 7 patients, requiring corroboration. (<a href="?chapter=7#p112">p. 112</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="7s:7"><summary>Which four competing health outcome domains should patients be asked to prioritize?</summary>
 
-<strong>Longevity, comfort (symptom relief), cognitive functioning, and physical functioning</strong>; prioritizing these guides management better than choosing among isolated interventions. (<a href="?chapter=7#p111">p111</a>)
+<strong>Longevity, comfort (symptom relief), cognitive functioning, and physical functioning</strong>; prioritizing these guides management better than choosing among isolated interventions. (<a href="?chapter=7#p111">p. 111</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="7s:8"><summary>What does the chapter call putting a smorgasbord of options in front of a patient and telling them to choose?</summary>
 
-<strong>Patient abandonment</strong>; decisions should instead be shared between two experts, combining the clinician's medical knowledge with the patient's self-expertise. (<a href="?chapter=7#p113">p113</a>)
+<strong>Patient abandonment</strong>; decisions should instead be shared between two experts, combining the clinician's medical knowledge with the patient's self-expertise. (<a href="?chapter=7#p113">p. 113</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="7s:9"><summary>How long can each advance care planning concept often take to discuss?</summary>
 
-<strong>5 minutes or less</strong> per concept (readiness, surrogate, values, documentation), allowing advance care planning to unfold gradually over longitudinal visits. (<a href="?chapter=7#p114">p114</a>)
+<strong>5 minutes or less</strong> per concept (readiness, surrogate, values, documentation), allowing advance care planning to unfold gradually over longitudinal visits. (<a href="?chapter=7#p114">p. 114</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="7s:10"><summary>Around which clinical events does advance care planning often occur in older adults?</summary>
 
-<strong>Medical changes, new diagnoses, functional/cognitive shifts, or care transitions</strong> (hospitalization, residential care), though ongoing outpatient planning is ideal. (<a href="?chapter=7#p114">p114</a>)
+<strong>Medical changes, new diagnoses, functional/cognitive shifts, or care transitions</strong> (hospitalization, residential care), though ongoing outpatient planning is ideal. (<a href="?chapter=7#p114">p. 114</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="7s:11"><summary>What communication adaptations and six multiethnic barriers affect shared decision making and advance care planning in older adults?</summary>
 
-<strong>Quiet, well-lit, unhurried multiple visits; six barriers: financial, doctor behavior, communication chasm, family beliefs, health system, cultural/religious</strong>; never assume group identity predicts wishes. (<a href="?chapter=7#p113">p113</a>)
+<strong>Quiet, well-lit, unhurried multiple visits; six barriers: financial, doctor behavior, communication chasm, family beliefs, health system, cultural/religious</strong>; never assume group identity predicts wishes. (<a href="?chapter=7#p113">p. 113</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="7s:12"><summary>Under Israel's Dying Patient Act (2005), what two thresholds activate advance directives or a dying-patient proxy, and who removes the presumption of competence?</summary>
 
-<strong>Incurable ≤6-month prognosis plus incapacity</strong>; competence (from 17) ends only via responsible physician's reasoned, documented post-consultation decision, safeguarding autonomy. (<a href="?chapter=7#p111">p111</a>)
+<strong>Incurable ≤6-month prognosis plus incapacity</strong>; competence (from 17) ends only via responsible physician's reasoned, documented post-consultation decision, safeguarding autonomy. (<a href="?chapter=7#p111">p. 111</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="7s:13"><summary>Under Israel's Dying Patient Act (2005), how do rules on food and fluids differ between an incapacitated dying patient and an incapacitated final-stage patient?</summary>
 
-<strong>Dying (≤6 months): never withhold food/fluids; final-stage (≤2 weeks, organ failure, suffering): withhold artificial nutrition per wish</strong>, continuing fluids unless harmful. (<a href="?chapter=7#p113">p113</a>)
+<strong>Dying (≤6 months): never withhold food/fluids; final-stage (≤2 weeks, organ failure, suffering): withhold artificial nutrition per wish</strong>, continuing fluids unless harmful. (<a href="?chapter=7#p113">p. 113</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="7s:14"><summary>Under Israel's Dying Patient Act (2005), how does the law distinguish continuous versus cyclic treatment, and what two criteria define a close person?</summary>
 
-<strong>Stopping continuous treatment is prohibited; not renewing cyclic treatment (dialysis) is permitted.</strong> Close person: family/emotional devotion plus continuous familiarity (guardians excluded). (<a href="?chapter=7#p111">p111</a>)
+<strong>Stopping continuous treatment is prohibited; not renewing cyclic treatment (dialysis) is permitted.</strong> Close person: family/emotional devotion plus continuous familiarity (guardians excluded). (<a href="?chapter=7#p111">p. 111</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="7s:15"><summary>In Israel, when does a medical enduring power of attorney apply instead of the Dying Patient Act, who may witness a medical-only form, and what is the urgent hospital activation pathway?</summary>
 
-<strong>Non-terminal incapacity</strong>; witnessed by lawyer, physician, RN, social worker, or psychologist. Urgent: physicians confirm incapacity, urgency, alignment; all proxies consent; 5-day filing. (<a href="?chapter=7#p113">p113</a>)
+<strong>Non-terminal incapacity</strong>; witnessed by lawyer, physician, RN, social worker, or psychologist. Urgent: physicians confirm incapacity, urgency, alignment; all proxies consent; 5-day filing. (<a href="?chapter=7#p113">p. 113</a>)
 
 </details>
 

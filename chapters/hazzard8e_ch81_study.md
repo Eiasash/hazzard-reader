@@ -567,91 +567,91 @@ Past-exam questions linked to this chapter (14):
 
 <details class="study-self-check" data-check-key="81s:recall-1"><summary>What are the two fundamental age-related flaws in the GOLD spirometric criteria for COPD?</summary>
 
-<strong>Fixed FEV₁/FVC below 0.70 and FEV₁ % predicted</strong> misclassify aging; older never-smokers fall below 0.70, and variability grows ≥50% (age 80 vs 40). (<a href="?chapter=81#p1236">p1236</a>)
+<strong>Fixed FEV₁/FVC below 0.70 and FEV₁ % predicted</strong> misclassify aging; older never-smokers fall below 0.70, and variability grows ≥50% (age 80 vs 40). (<a href="?chapter=81#p1236">p. 1236</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="81s:recall-2"><summary>At what GLI Z-score threshold is airflow obstruction defined, and what does a Z-score of −2.55 signify?</summary>
 
-<strong>FEV₁/FVC below −1.64 (5th percentile) defines obstruction; FEV₁ below −2.55</strong> (0.5th) defines severe obstruction, flagging resistant pathogens and uncontrolled symptoms. (<a href="?chapter=81#p1236">p1236</a>)
+<strong>FEV₁/FVC below −1.64 (5th percentile) defines obstruction; FEV₁ below −2.55</strong> (0.5th) defines severe obstruction, flagging resistant pathogens and uncontrolled symptoms. (<a href="?chapter=81#p1236">p. 1236</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="81s:recall-3"><summary>What proportion of people with chronic-bronchitis symptoms, and what proportion with physician-diagnosed emphysema or COPD, have normal spirometry?</summary>
 
-<strong>Two-thirds with chronic-bronchitis symptoms and half with physician-diagnosed emphysema/COPD</strong> have normal spirometry, yet remain at risk for poor outcomes. (<a href="?chapter=81#p1235">p1235</a>)
+<strong>Two-thirds with chronic-bronchitis symptoms and half with physician-diagnosed emphysema/COPD</strong> have normal spirometry, yet remain at risk for poor outcomes. (<a href="?chapter=81#p1235">p. 1235</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="81s:recall-4"><summary>What average number of chronic conditions and filled prescriptions per year characterizes a patient with COPD?</summary>
 
-<strong>An average of 3.7 chronic conditions and 35 filled prescriptions</strong> per year, reflecting high multimorbidity and polypharmacy that complicate COPD care. (<a href="?chapter=81#p1247">p1247</a>)
+<strong>An average of 3.7 chronic conditions and 35 filled prescriptions</strong> per year, reflecting high multimorbidity and polypharmacy that complicate COPD care. (<a href="?chapter=81#p1247">p. 1247</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="81s:recall-5"><summary>What blood eosinophil thresholds guide adding or withdrawing an inhaled corticosteroid, and what level raises pneumonia risk?</summary>
 
-<strong>Add ICS at ≥300 cells/µL (frequent exacerbations); withdraw below 300, especially below 100 cells/µL</strong>, where pneumonia risk rises with minimal ICS benefit. (<a href="?chapter=81#p1253">pp1253</a>)
+<strong>Add ICS at ≥300 cells/µL (frequent exacerbations); withdraw below 300, especially below 100 cells/µL</strong>, where pneumonia risk rises with minimal ICS benefit. (<a href="?chapter=81#p1253">p. 1253</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="81s:recall-7"><summary>What peak inspiratory flow does a dry powder inhaler require, and which handheld device offers an advantage when flow is low?</summary>
 
-<strong>DPIs require PIF above 45 L/min; soft-mist inhalers</strong> suit low flow or poor coordination, achieving 40%–60% lung deposition versus 10%–40% for DPIs. (<a href="?chapter=81#p1255">p1255</a>)
+<strong>DPIs require PIF above 45 L/min; soft-mist inhalers</strong> suit low flow or poor coordination, achieving 40%–60% lung deposition versus 10%–40% for DPIs. (<a href="?chapter=81#p1255">p. 1255</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="81s:recall-8"><summary>Which cognitive screening cutoffs predict impaired ability to learn inhaler technique?</summary>
 
-<strong>MMSE below 24, EXIT-25 ≥15, or failed intersecting pentagons</strong> impairs inhaler learning, so confirm technique through observed demonstration and teach-back. (<a href="?chapter=81#p1248">p1248</a>)
+<strong>MMSE below 24, EXIT-25 ≥15, or failed intersecting pentagons</strong> impairs inhaler learning, so confirm technique through observed demonstration and teach-back. (<a href="?chapter=81#p1248">p. 1248</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="81s:recall-9"><summary>At what prednisone-equivalent dose does delirium risk rise during a COPD exacerbation, and what shorter course matched a 7–14 day taper?</summary>
 
-<strong>Delirium rises above 60 mg/day; 5-day oral prednisone 40 mg/day</strong> was noninferior to a 7–14 day taper and shortened hospital stay. (<a href="?chapter=81#p1236">p1236</a>)
+<strong>Delirium rises above 60 mg/day; 5-day oral prednisone 40 mg/day</strong> was noninferior to a 7–14 day taper and shortened hospital stay. (<a href="?chapter=81#p1236">p. 1236</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="81s:recall-10"><summary>What are the three most common bacterial pathogens in acute COPD exacerbations?</summary>
 
-<strong>Haemophilus influenzae, Moraxella catarrhalis, and Streptococcus pneumoniae</strong> predominate, guiding empiric antibiotic selection during bacterial COPD exacerbations. (<a href="?chapter=81#p1259">p1259</a>)
+<strong>Haemophilus influenzae, Moraxella catarrhalis, and Streptococcus pneumoniae</strong> predominate, guiding empiric antibiotic selection during bacterial COPD exacerbations. (<a href="?chapter=81#p1259">p. 1259</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="81s:recall-11"><summary>What PaO₂ and SpO₂ thresholds indicate daily long-term oxygen therapy, and how many hours per day are required for survival benefit?</summary>
 
-<strong>PaO₂ ≤55 mm Hg (SpO₂ ≤88%), or ≤59 (≤89%)</strong> with cor pulmonale, pulmonary hypertension, or hematocrit above 55%; give ≥15–16 hours/day for survival. (<a href="?chapter=81#p1256">p1256</a>)
+<strong>PaO₂ ≤55 mm Hg (SpO₂ ≤88%), or ≤59 (≤89%)</strong> with cor pulmonale, pulmonary hypertension, or hematocrit above 55%; give ≥15–16 hours/day for survival. (<a href="?chapter=81#p1256">p. 1256</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="81s:recall-12"><summary>Which lung-function and emphysema-distribution findings identify patients at high mortality risk from surgical lung volume reduction?</summary>
 
-<strong>FEV₁ ≤20% predicted plus homogeneous emphysema or DLCO ≤20% predicted</strong> contraindicates volume-reduction surgery due to high early mortality (16% at 30 days). (<a href="?chapter=81#p1258">p1258</a>)
+<strong>FEV₁ ≤20% predicted plus homogeneous emphysema or DLCO ≤20% predicted</strong> contraindicates volume-reduction surgery due to high early mortality (16% at 30 days). (<a href="?chapter=81#p1258">p. 1258</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="81s:recall-13"><summary>Which BODE Index score and FEV₁/DLCO thresholds trigger lung transplantation referral consideration?</summary>
 
-<strong>BODE above 5 and FEV₁/DLCO both below 25% predicted</strong> warrant referral alongside PaCO₂ above 50, PaO₂ below 60 mm Hg, or refractory progression. (<a href="?chapter=81#p1258">p1258</a>)
+<strong>BODE above 5 and FEV₁/DLCO both below 25% predicted</strong> warrant referral alongside PaCO₂ above 50, PaO₂ below 60 mm Hg, or refractory progression. (<a href="?chapter=81#p1258">p. 1258</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="81s:recall-14"><summary>How does average life expectancy from diagnosis compare between COPD and heart disease?</summary>
 
-<strong>14 years for COPD versus 21 years for heart disease</strong> from diagnosis, reflecting substantial COPD mortality and the need for proactive prognosis discussions. (<a href="?chapter=81#p1262">p1262</a>)
+<strong>14 years for COPD versus 21 years for heart disease</strong> from diagnosis, reflecting substantial COPD mortality and the need for proactive prognosis discussions. (<a href="?chapter=81#p1262">p. 1262</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="81s:recall-15"><summary>What PaCO₂ thresholds guide acute bilevel ventilation, post-exacerbation home ventilation, and chronic nocturnal noninvasive ventilation in COPD?</summary>
 
-<strong>Acute: PaCO₂ above 45 (pH ≤7.35); post-exacerbation: above 53; chronic: ≥50 mm Hg</strong>; noninvasive ventilation cuts readmissions and 12-month mortality. (<a href="?chapter=81#p1257">p1257</a>)
+<strong>Acute: PaCO₂ above 45 (pH ≤7.35); post-exacerbation: above 53; chronic: ≥50 mm Hg</strong>; noninvasive ventilation cuts readmissions and 12-month mortality. (<a href="?chapter=81#p1257">p. 1257</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="81s:recall-16"><summary>Which local and systemic adverse effects are linked to long-term inhaled corticosteroids, and how do falls and upper gastrointestinal bleeding fit?</summary>
 
-<strong>Local: dysphonia, candidiasis; systemic: pneumonia (1.2–1.6-fold), bruising, cataracts, bone loss (above 1000 µg/day fluticasone-equivalent)</strong>; falls rise indirectly (bone/vision); upper GI bleeding is unrelated. (<a href="?chapter=81#p1251">pp1251</a>)
+<strong>Local: dysphonia, candidiasis; systemic: pneumonia (1.2–1.6-fold), bruising, cataracts, bone loss (above 1000 µg/day fluticasone-equivalent)</strong>; falls rise indirectly (bone/vision); upper GI bleeding is unrelated. (<a href="?chapter=81#p1251">p. 1251</a>)
 
 </details>
 

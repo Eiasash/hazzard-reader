@@ -557,7 +557,7 @@ no: Finish 6-month total course (positive culture at 4-5 months = failure) (p. 1
 
 <details class="study-self-check" data-check-key="105s:recall-1"><summary>Which host and medication factors increase microaspiration risk in older adults, and which drug class is protective?</summary>
 
-<strong>Male sex, dementia, COPD, antipsychotics, and PPIs</strong> increase microaspiration; ACE inhibitors protect by stimulating the cough reflex. (<a href="?chapter=105#p1680">p1680</a>)
+<strong>Male sex, dementia, COPD, antipsychotics, and PPIs</strong> increase microaspiration; ACE inhibitors protect by stimulating the cough reflex. (<a href="?chapter=105#p1680">p. 1680</a>)
 
 </details>
 
@@ -565,7 +565,7 @@ no: Finish 6-month total course (positive culture at 4-5 months = failure) (p. 1
 
 <details class="study-self-check" data-check-key="105s:recall-2"><summary>What four items make up the Shorr multidrug-resistant organism (MDRO) risk score, and what does a score of zero mean?</summary>
 
-<strong>Recent hospitalization (4 pts), long-term care (3), hemodialysis (2), critical illness (1)</strong>; score 0 gives 84% NPV, making MDROs unlikely. (<a href="?chapter=105#p1682">p1682</a>)
+<strong>Recent hospitalization (4 pts), long-term care (3), hemodialysis (2), critical illness (1)</strong>; score 0 gives 84% NPV, making MDROs unlikely. (<a href="?chapter=105#p1682">p. 1682</a>)
 
 </details>
 
@@ -575,25 +575,25 @@ no: Finish 6-month total course (positive culture at 4-5 months = failure) (p. 1
 
 <details class="study-self-check" data-check-key="105s:recall-3"><summary>Which patient risk factors predict extended-spectrum β-lactamase (ESBL)–producing <em>Enterobacteriaceae</em> in pneumonia, and what ESBL rate was found in European <em>Klebsiella</em> surveillance?</summary>
 
-<strong>Prior antibiotics, hemodialysis, long-term indwelling urinary catheter, long-stay residence, recent hospitalization, diabetes, recurrent UTIs</strong>; 35% of European Klebsiella isolates produce ESBL. (<a href="?chapter=105#p1682">p1682</a>)
+<strong>Prior antibiotics, hemodialysis, long-term indwelling urinary catheter, long-stay residence, recent hospitalization, diabetes, recurrent UTIs</strong>; 35% of European Klebsiella isolates produce ESBL. (<a href="?chapter=105#p1682">p. 1682</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="105s:recall-5"><summary>When should <em>Pseudomonas aeruginosa</em> be suspected in an older adult with pneumonia, and what COPD airflow threshold does Hazzard print?</summary>
 
-Suspect with <strong>severe COPD (FEV₁ &lt;35% predicted), &gt;4 antibiotic courses/year, bronchiectasis, nasogastric feeding, ICU admission, or prior colonization</strong>; overall incidence is 1%–2%. (<a href="?chapter=105#p1682">p1682</a>)
+Suspect with <strong>severe COPD (FEV₁ &lt;35% predicted), &gt;4 antibiotic courses/year, bronchiectasis, nasogastric feeding, ICU admission, or prior colonization</strong>; overall incidence is 1%–2%. (<a href="?chapter=105#p1682">p. 1682</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="105s:recall-4"><summary>In what fraction of cases can the initial chest radiograph be falsely negative, and what should be done if suspicion for pneumonia remains?</summary>
 
-<strong>Up to 30%; repeat the radiograph in 24–48 hours</strong> because dehydration or neutropenia can mask early pulmonary infiltrates. (<a href="?chapter=105#p1684">p1684</a>)
+<strong>Up to 30%; repeat the radiograph in 24–48 hours</strong> because dehydration or neutropenia can mask early pulmonary infiltrates. (<a href="?chapter=105#p1684">p. 1684</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="105s:recall-6"><summary>What are the sensitivity and specificity of the pneumococcal urinary antigen test, and what limits its use in relapse or treatment-response assessment?</summary>
 
-<strong>Sensitivity &gt;60% and specificity &gt;90%</strong> (unaffected by prior antibiotics/vaccination); positivity persists up to 3 months post-resolution, preventing relapse monitoring. (<a href="?chapter=105#p1685">p1685</a>)
+<strong>Sensitivity &gt;60% and specificity &gt;90%</strong> (unaffected by prior antibiotics/vaccination); positivity persists up to 3 months post-resolution, preventing relapse monitoring. (<a href="?chapter=105#p1685">p. 1685</a>)
 
 </details>
 
@@ -611,7 +611,7 @@ Suspect with <strong>severe COPD (FEV₁ &lt;35% predicted), &gt;4 antibiotic co
 
 <details class="study-self-check" data-check-key="105s:recall-7"><summary>What Pneumonia Severity Index (PSI) and CURB-65 thresholds define criteria for hospital admission?</summary>
 
-Admit at <strong>PSI class ≥III or CURB-65 ≥2</strong> (short-stay unit safe at cutoff), because 30-day mortality rises from 0.7%–2.1% to ≥9.2%. (<a href="?chapter=105#p1687">p1687</a>)
+Admit at <strong>PSI class ≥III or CURB-65 ≥2</strong> (short-stay unit safe at cutoff), because 30-day mortality rises from 0.7%–2.1% to ≥9.2%. (<a href="?chapter=105#p1687">p. 1687</a>)
 
 </details>
 
@@ -623,19 +623,19 @@ Admit at <strong>PSI class ≥III or CURB-65 ≥2</strong> (short-stay unit safe
 
 <details class="study-self-check" data-check-key="105s:recall-8"><summary>What vital-sign and clinical criteria define readiness for hospital discharge, and by what day do most patients stabilize?</summary>
 
-<strong>HR &lt;100, RR &lt;24, axillary T &lt;37.2°C, SBP &gt;90, SpO₂ &gt;90%, baseline awareness, oral intake</strong>; most stabilize by day 3–4 (7 if frail). (<a href="?chapter=105#p1687">p1687</a>)
+<strong>HR &lt;100, RR &lt;24, axillary T &lt;37.2°C, SBP &gt;90, SpO₂ &gt;90%, baseline awareness, oral intake</strong>; most stabilize by day 3–4 (7 if frail). (<a href="?chapter=105#p1687">p. 1687</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="105s:recall-9"><summary>How is antibiotic treatment failure defined, and what mortality risk does it carry?</summary>
 
-<strong>No stability at 3–4 days, or deterioration, respiratory failure, or shock within 72 hours</strong>; raises mortality fivefold (severe comorbidities can delay stability). (<a href="?chapter=105#p1690">p1690</a>)
+<strong>No stability at 3–4 days, or deterioration, respiratory failure, or shock within 72 hours</strong>; raises mortality fivefold (severe comorbidities can delay stability). (<a href="?chapter=105#p1690">p. 1690</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="105s:recall-10"><summary>What duration of antibiotic therapy is sufficient for most older adults with pneumonia, and when should it be extended?</summary>
 
-<strong>5–7 days</strong> suffices (&lt;5, min 3 if stable); extend for Legionella, resistant gram-negatives, MRSA, fever &gt;72 h, &gtstability, inadequate coverage, or complications. (<a href="?chapter=105#p1690">p1690</a>)
+<strong>5–7 days</strong> suffices (&lt;5, min 3 if stable); extend for Legionella, resistant gram-negatives, MRSA, fever &gt;72 h, &gtstability, inadequate coverage, or complications. (<a href="?chapter=105#p1690">p. 1690</a>)
 
 </details>
 
@@ -645,13 +645,13 @@ Admit at <strong>PSI class ≥III or CURB-65 ≥2</strong> (short-stay unit safe
 
 <details class="study-self-check" data-check-key="105s:recall-11"><summary>What pneumococcal vaccine sequence does Hazzard give for adults aged 65 and older, what oral/medication measures reduce aspiration risk, and why are fluoroquinolones avoided if tuberculosis is suspected?</summary>
 
-<strong>PCV13 then PPSV23 ≥8 weeks</strong> (or PCV20); daily oral care, avoid antipsychotics/sedatives, justify PPIs, consider ACE inhibitors; tuberculostatic fluoroquinolones delay TB diagnosis. (<a href="?chapter=105#p1690">p1690</a>)
+<strong>PCV13 then PPSV23 ≥8 weeks</strong> (or PCV20); daily oral care, avoid antipsychotics/sedatives, justify PPIs, consider ACE inhibitors; tuberculostatic fluoroquinolones delay TB diagnosis. (<a href="?chapter=105#p1690">p. 1690</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="105s:recall-12"><summary>Roughly what fraction of the world's population is estimated to be infected with <em>Mycobacterium tuberculosis</em>, and what is the bimodal age pattern of tuberculosis incidence?</summary>
 
-<strong>About 25% (&gt;1.7 billion); peaks at 15–35 and &gt;65 years</strong>, reflecting young-adult transmission and older-adult reactivation from waning immunity. (<a href="?chapter=105#p1691">p1691</a>)
+<strong>About 25% (&gt;1.7 billion); peaks at 15–35 and &gt;65 years</strong>, reflecting young-adult transmission and older-adult reactivation from waning immunity. (<a href="?chapter=105#p1691">p. 1691</a>)
 
 </details>
 
@@ -659,19 +659,19 @@ Admit at <strong>PSI class ≥III or CURB-65 ≥2</strong> (short-stay unit safe
 
 <details class="study-self-check" data-check-key="105s:recall-13"><summary>What is the two-step tuberculin skin test (TST) protocol in older adults, and why is it used?</summary>
 
-If initial TST is <strong>&lt;10 mm, repeat at 2 weeks (positive: ≥10 mm and ≥6 mm increase)</strong> to overcome older-adult cutaneous anergy. (<a href="?chapter=105#p1693">p1693</a>)
+If initial TST is <strong>&lt;10 mm, repeat at 2 weeks (positive: ≥10 mm and ≥6 mm increase)</strong> to overcome older-adult cutaneous anergy. (<a href="?chapter=105#p1693">p. 1693</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="105s:recall-14"><summary>What isoniazid hepatotoxicity rate is seen in patients older than 65 years compared with those younger than 65 years?</summary>
 
-<strong>Up to 4%–5% (&gt;65 years) versus &lt;1% (&lt;65 years)</strong>, requiring closer liver monitoring because aging increases isoniazid-induced hepatotoxicity risk. (<a href="?chapter=105#p1694">p1694</a>)
+<strong>Up to 4%–5% (&gt;65 years) versus &lt;1% (&lt;65 years)</strong>, requiring closer liver monitoring because aging increases isoniazid-induced hepatotoxicity risk. (<a href="?chapter=105#p1694">p. 1694</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="105s:recall-15"><summary>At what serum bilirubin or transaminase thresholds should hepatotoxic tuberculosis drugs be stopped?</summary>
 
-<strong>Bilirubin ≥3 mg/dL, or transaminases &gt;5× ULN (&gt;3× with hepatitis symptoms)</strong>; stop all hepatotoxic TB drugs to prevent severe liver injury. (<a href="?chapter=105#p1696">p1696</a>)
+<strong>Bilirubin ≥3 mg/dL, or transaminases &gt;5× ULN (&gt;3× with hepatitis symptoms)</strong>; stop all hepatotoxic TB drugs to prevent severe liver injury. (<a href="?chapter=105#p1696">p. 1696</a>)
 
 </details>
 

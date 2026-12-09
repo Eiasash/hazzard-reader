@@ -393,7 +393,7 @@ Future priorities include drugs targeting vascular stiffness directly and clarif
 | SBP <120 vs <140 mm Hg | SPRINT (age ≥75): cut CV events 34%, death 33% | — |
 | >3 years / <1 year | Life expectancy: >3 yr favors intensive therapy; <1 yr caution | — |
 
-<p class="section-sources">Sources: <a href="?chapter=79#p1219">Hazzard p. 1219–1227</a></p>
+<p class="section-sources">Sources: <a href="?chapter=79#p1219">Hazzard pp. 1219–1227</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-ba95508abaa2e8c6c5b63ba6,mcq-7559bbef5d36d19293f61fdb,mcq-5c4353506d173329433ddcfd,mcq-7faf3ea2990c59570295210c,mcq-58097bd742d304c155cd4494,mcq-dac12cb3fa30972172b47803">Asked 6x · 2025, 2023, 2022, 2020</a></p>
 
 ## Israeli context
@@ -416,91 +416,91 @@ Past-exam questions linked to this chapter (6):
 
 <details class="study-self-check" data-check-key="79s:1"><summary>On what number of readings should the diagnosis of hypertension in an older person be based?</summary>
 
-<strong>Average of ≥9 readings across 3 office visits</strong>, or 24-hour ambulatory or home monitoring; never use one reading because BP fluctuates. (<a href="?chapter=79#p1219">p1219</a>)
+<strong>Average of ≥9 readings across 3 office visits</strong>, or 24-hour ambulatory or home monitoring; never use one reading because BP fluctuates. (<a href="?chapter=79#p1219">p. 1219</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="79s:2"><summary>In the blood pressure categories, what readings define stage 1 and stage 2 hypertension?</summary>
 
-<strong>Stage 1: SBP 130–139 or DBP 80–89; stage 2: ≥140 or ≥90 mm Hg</strong>; discordant values take the higher category for risk. (<a href="?chapter=79#p1221">p1221</a>)
+<strong>Stage 1: SBP 130–139 or DBP 80–89; stage 2: ≥140 or ≥90 mm Hg</strong>; discordant values take the higher category for risk. (<a href="?chapter=79#p1221">p. 1221</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="79s:3"><summary>How is orthostatic (postural) hypotension defined, and how does the chapter's definition differ?</summary>
 
-<strong>Sustained fall ≥20 mm Hg SBP or ≥10 DBP within 3 minutes standing</strong>; the chapter uses ≥20 SBP alone within several minutes. (<a href="?chapter=79#p1222">p1222</a>)
+<strong>Sustained fall ≥20 mm Hg SBP or ≥10 DBP within 3 minutes standing</strong>; the chapter uses ≥20 SBP alone within several minutes. (<a href="?chapter=79#p1222">p. 1222</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="79s:4"><summary>Which older hypertensive patients merit careful evaluation for a renovascular cause?</summary>
 
-<strong>Patients with predominantly diastolic hypertension, especially abrupt-onset</strong>; over 90% of older adults have essential systolic hypertension, making diastolic predominance atypical. (<a href="?chapter=79#p1222">p1222</a>)
+<strong>Patients with predominantly diastolic hypertension, especially abrupt-onset</strong>; over 90% of older adults have essential systolic hypertension, making diastolic predominance atypical. (<a href="?chapter=79#p1222">p. 1222</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="79s:5"><summary>In SPRINT participants aged 75 and older, what did intensive systolic treatment (below 120 mm Hg) achieve compared with standard treatment (below 140 mm Hg)?</summary>
 
-<strong>34% fewer CV events and 33% lower mortality</strong> (NNT 27 and 41) at 3.14 years, persisting in frailty without excess serious adverse events. (<a href="?chapter=79#p1223">p1223</a>)
+<strong>34% fewer CV events and 33% lower mortality</strong> (NNT 27 and 41) at 3.14 years, persisting in frailty without excess serious adverse events. (<a href="?chapter=79#p1223">p. 1223</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="79s:6"><summary>In SPRINT-MIND, did intensive blood pressure treatment significantly reduce probable dementia or mild cognitive impairment?</summary>
 
-<strong>No for probable dementia (17%, NS); yes for MCI (19%, P=0.01)</strong> and composite (15%, P=0.02); CRHCP cut dementia 15% with 22 mm Hg drop. (<a href="?chapter=79#p1223">p1223</a>)
+<strong>No for probable dementia (17%, NS); yes for MCI (19%, P=0.01)</strong> and composite (15%, P=0.02); CRHCP cut dementia 15% with 22 mm Hg drop. (<a href="?chapter=79#p1223">p. 1223</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="79s:7"><summary>What should you do if a patient's seated systolic pressure cannot be lowered below 130 mm Hg without causing postural hypotension?</summary>
 
-<strong>Target the patient's standing blood pressure instead</strong>; postural hypotension is the commonest antihypertensive side effect and may present as weakness or fatigue. (<a href="?chapter=79#p1223">p1223</a>)
+<strong>Target the patient's standing blood pressure instead</strong>; postural hypotension is the commonest antihypertensive side effect and may present as weakness or fatigue. (<a href="?chapter=79#p1223">p. 1223</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="79s:8"><summary>What is the recommended first step for stage 1 hypertension in a patient without diabetes, and which drug is most commonly recommended if it fails?</summary>
 
-<strong>6-month lifestyle trial, then half-dose thiazide (chlorthalidone)</strong> if SBP ≥130 mm Hg; start drugs immediately if CVD, CKD, or PREVENT ≥7.5%. (<a href="?chapter=79#p1224">pp1224</a>)
+<strong>6-month lifestyle trial, then half-dose thiazide (chlorthalidone)</strong> if SBP ≥130 mm Hg; start drugs immediately if CVD, CKD, or PREVENT ≥7.5%. (<a href="?chapter=79#p1224">p. 1224</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="79s:9"><summary>How should drug treatment be started in stage 2 hypertension?</summary>
 
-<strong>Start two reduced-dose drugs</strong> (thiazide plus ACEi, ideally single-pill) because one rarely suffices; consider monotherapy if ≥85, frail, or orthostatic. (<a href="?chapter=79#p1225">p1225</a>)
+<strong>Start two reduced-dose drugs</strong> (thiazide plus ACEi, ideally single-pill) because one rarely suffices; consider monotherapy if ≥85, frail, or orthostatic. (<a href="?chapter=79#p1225">p. 1225</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="79s:10"><summary>When are beta-blockers appropriate for an older patient with hypertension?</summary>
 
-<strong>Only for compelling indications</strong> (post-MI, CAD, systolic dysfunction), not uncomplicated HTN at ≥60; reassess post-MI after 1 year because LVEF ≥50% lacks benefit. (<a href="?chapter=79#p1225">pp1225</a>)
+<strong>Only for compelling indications</strong> (post-MI, CAD, systolic dysfunction), not uncomplicated HTN at ≥60; reassess post-MI after 1 year because LVEF ≥50% lacks benefit. (<a href="?chapter=79#p1225">p. 1225</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="79s:11"><summary>Did switching from hydrochlorothiazide to chlorthalidone improve outcomes in older veterans?</summary>
 
-<strong>No; major CV events were unchanged (HR 1.04)</strong> among 13,523 veterans ≥65, with more hypokalemia (6.0% vs 4.4%, P<0.001) despite higher potency. (<a href="?chapter=79#p1225">p1225</a>)
+<strong>No; major CV events were unchanged (HR 1.04)</strong> among 13,523 veterans ≥65, with more hypokalemia (6.0% vs 4.4%, P<0.001) despite higher potency. (<a href="?chapter=79#p1225">p. 1225</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="79s:12"><summary>What bone-related advantage do thiazide-type diuretics have, and which conditions argue against their use or need monitoring?</summary>
 
-<strong>They lower urinary calcium and improve bone density</strong> (safe in osteoporosis); avoid or monitor in hyponatremia and gout, watching hypokalemia and urinary frequency. (<a href="?chapter=79#p1226">p1226</a>)
+<strong>They lower urinary calcium and improve bone density</strong> (safe in osteoporosis); avoid or monitor in hyponatremia and gout, watching hypokalemia and urinary frequency. (<a href="?chapter=79#p1226">p. 1226</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="79s:13"><summary>What event reductions are associated with a 10 mm Hg systolic and 5 mm Hg diastolic fall at age 65, and what share of older hypertensive adults are salt-sensitive?</summary>
 
-<strong>Up to 25% fewer MIs, 40% fewer strokes, 50% less HF, 10–20% lower mortality</strong>; up to two-thirds are salt-sensitive (MAP ≥5 mm Hg rise). (<a href="?chapter=79#p1219">p1219</a>)
+<strong>Up to 25% fewer MIs, 40% fewer strokes, 50% less HF, 10–20% lower mortality</strong>; up to two-thirds are salt-sensitive (MAP ≥5 mm Hg rise). (<a href="?chapter=79#p1219">p. 1219</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="79s:14"><summary>In Chen et al. (2022, corrected), how long does intensive blood pressure lowering take to prevent 1 major cardiovascular event per 200 and per 100 older adults?</summary>
 
-<strong>19.1 months (1 per 200) and 34.4 months (1 per 100)</strong>, so target intensively if life expectancy >3 years, cautiously if <1 year. (<a href="?chapter=79#p1223">p1223</a>)
+<strong>19.1 months (1 per 200) and 34.4 months (1 per 100)</strong>, so target intensively if life expectancy >3 years, cautiously if <1 year. (<a href="?chapter=79#p1223">p. 1223</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="79s:15"><summary>Why are alpha-1 blockers avoided as routine monotherapy, and which class-level adverse effects are lumped imprecisely in the book's drug comparison?</summary>
 
-<strong>Doxazosin doubled HF hospitalization (RR 2.04) and orthostasis</strong>; cough is ACEi-only, edema (~10%) is dihydropyridine CCB, and bradycardia, heart block, constipation are verapamil/diltiazem. (<a href="?chapter=79#p1226">p1226</a>)
+<strong>Doxazosin doubled HF hospitalization (RR 2.04) and orthostasis</strong>; cough is ACEi-only, edema (~10%) is dihydropyridine CCB, and bradycardia, heart block, constipation are verapamil/diltiazem. (<a href="?chapter=79#p1226">p. 1226</a>)
 
 </details>
 

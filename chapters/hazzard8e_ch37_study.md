@@ -229,13 +229,13 @@ no: Eugonadal man, testosterone does NOT improve libido, activity, or ED, treat 
 | < 1%–16% | Penile prosthesis infection rate (low 5-year failure) | — |
 | ≥ 2 morning samples | Low fasting testosterone levels needed before diagnosing hypogonadism | — |
 | < 10.5 nmol/L | EMAS total testosterone threshold for incident hypogonadism | — |
-| ≤ 10.4 nmol/L (≤ 300 ng/dL) | Hypogonadal trial cutoff (treat ≥ 12 weeks) | — |
-| < 9.5 nmol/L (< 275 ng/dL) | Testosterone Trials entry total testosterone threshold | — |
-| < 6.9 nmol/L (< 200 ng/dL) | Slight drop in sexual function on suppression | — |
-| < 3.5 nmol/L (< 100 ng/dL) | Significant loss of sexual function on suppression | — |
+| ≤ 300 ng/dL (≈ ≤ 10.4 nmol/L, calculated) | Hypogonadal trial cutoff (treat ≥ 12 weeks) | — |
+| < 275 ng/dL (≈ < 9.5 nmol/L, calculated) | Testosterone Trials entry total testosterone threshold | — |
+| < 200 ng/dL (≈ < 6.9 nmol/L, calculated) | Slight drop in sexual function on suppression | — |
+| < 100 ng/dL (≈ < 3.5 nmol/L, calculated) | Significant loss of sexual function on suppression | — |
 | HR 1.43 | TRAVERSE fracture risk (MACE 7.0% vs 7.3%; higher AF/AKI/PE) | — |
 
-<p class="section-sources">Sources: <a href="?chapter=37#p547">Hazzard p. 547–553</a></p>
+<p class="section-sources">Sources: <a href="?chapter=37#p547">Hazzard pp. 547–553</a></p>
 
 ## Israeli context
 
@@ -247,91 +247,91 @@ no: Eugonadal man, testosterone does NOT improve libido, activity, or ED, treat 
 
 <details class="study-self-check" data-check-key="37s:1"><summary>Which changes in the male sexual response cycle with age may be somewhat affected by testosterone levels?</summary>
 
-<strong>Decreased penile rigidity, less-defined impending orgasm, shorter ejaculation/orgasm, and resolution without ejaculation</strong>; these aging changes are partially testosterone-sensitive. (p549)
+<strong>Decreased penile rigidity, less-defined impending orgasm, shorter ejaculation/orgasm, and resolution without ejaculation</strong>; these aging changes are partially testosterone-sensitive. (p. 549)
 
 </details>
 
 <details class="study-self-check" data-check-key="37s:2"><summary>Who can give surrogate consent for sexual relations in a nursing home resident with dementia?</summary>
 
-<strong>No one; surrogates cannot consent to sexual relations.</strong> Consent requires individual assessment of knowledge, capacity, and voluntariness. (p549)
+<strong>No one; surrogates cannot consent to sexual relations.</strong> Consent requires individual assessment of knowledge, capacity, and voluntariness. (p. 549)
 
 </details>
 
 <details class="study-self-check" data-check-key="37s:3"><summary>What systemic evaluations are recommended in a man under age 70 presenting with newly diagnosed erectile dysfunction?</summary>
 
-<strong>Screen for occult cardiovascular disease and diabetes mellitus</strong>; ED under age 70 is a vascular sentinel and diabetes is the leading single cause. (p550)
+<strong>Screen for occult cardiovascular disease and diabetes mellitus</strong>; ED under age 70 is a vascular sentinel and diabetes is the leading single cause. (p. 550)
 
 </details>
 
 <details class="study-self-check" data-check-key="37s:4"><summary>How do end-stage renal disease and hypoxemic chronic obstructive pulmonary disease (COPD) differ in response to systemic therapy for erectile dysfunction?</summary>
 
-<strong>Oxygen may improve ED in some hypoxemic COPD; hemodialysis and testosterone fail in renal failure</strong>, as low PaO2 lowers cavernosal nitric oxide. (p551)
+<strong>Oxygen may improve ED in some hypoxemic COPD; hemodialysis and testosterone fail in renal failure</strong>, as low PaO2 lowers cavernosal nitric oxide. (p. 551)
 
 </details>
 
 <details class="study-self-check" data-check-key="37s:5"><summary>Which oral phosphodiesterase-5 (PDE-5) inhibitors does Hazzard direct on an empty stomach, which cause a "blue haze," and what is the maximum constriction-ring time for a vacuum erection device?</summary>
 
-<strong>Sildenafil and vardenafil (both); ring max 30 minutes.</strong> Fat/alcohol delays absorption, PDE-6 cross-reaction causes haze, and nitrates or sGC stimulators are contraindicated. (p552)
+<strong>Sildenafil and vardenafil (both); ring max 30 minutes.</strong> Fat/alcohol delays absorption, PDE-6 cross-reaction causes haze, and nitrates or sGC stimulators are contraindicated. (p. 552)
 
 </details>
 
 <details class="study-self-check" data-check-key="37s:6"><summary>What is required to diagnose male hypogonadism before prescribing testosterone, and how does testosterone affect sexual function in eugonadal versus hypogonadal men?</summary>
 
-<strong>Symptoms/signs plus ≥2 low morning testosterone levels; helps hypogonadal, not eugonadal men.</strong> Preferably fasting; improves desire/activity more reliably than erections. (p552–553)
+<strong>Symptoms/signs plus ≥2 low morning testosterone levels; helps hypogonadal, not eugonadal men.</strong> Preferably fasting; improves desire/activity more reliably than erections. (pp. 552–553)
 
 </details>
 
 <details class="study-self-check" data-check-key="37s:7"><summary>What proportion of adults consider sexual matters appropriate for clinicians to discuss versus how often they appear in primary-care charts?</summary>
 
-<strong>70% consider discussion appropriate, yet under 2% of primary-care charts document it</strong>, reflecting missed routine screening despite patient receptiveness. (<a href="?chapter=37#p547">p547</a>)
+<strong>70% consider discussion appropriate, yet under 2% of primary-care charts document it</strong>, reflecting missed routine screening despite patient receptiveness. (<a href="?chapter=37#p547">p. 547</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="37s:8"><summary>How common is partnered sexual activity in older men, and how common is inappropriate sexual behavior (ISB) in dementia?</summary>
 
-<strong>Nearly 40% (ages 75–80; >40% partnered, 80–91, dementia screen); ISB 7%–25%</strong>; sexual activity often persists despite cognitive decline. (<a href="?chapter=37#p547">p547</a>)
+<strong>Nearly 40% (ages 75–80; >40% partnered, 80–91, dementia screen); ISB 7%–25%</strong>; sexual activity often persists despite cognitive decline. (<a href="?chapter=37#p547">p. 547</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="37s:9"><summary>How common is inability to climax/ejaculate with aging, and what proportion of men with multiple sclerosis present initially with erectile dysfunction?</summary>
 
-<strong>~16% (ages 57–64) to 33% (≥75) cannot climax; ~50% with MS</strong> present initially with ED from neurogenic dysfunction. (<a href="?chapter=37#p550">pp550–551</a>)
+<strong>~16% (ages 57–64) to 33% (≥75) cannot climax; ~50% with MS</strong> present initially with ED from neurogenic dysfunction. (<a href="?chapter=37#p550">pp. 550–551</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="37s:10"><summary>How long can erectile and ejaculatory dysfunction take to normalize after achieving a euthyroid state?</summary>
 
-<strong>Up to 6 months</strong> after restoring euthyroidism, so avoid premature invasive ED treatment before thyroid hormone stabilization. (<a href="?chapter=37#p551">p551</a>)
+<strong>Up to 6 months</strong> after restoring euthyroidism, so avoid premature invasive ED treatment before thyroid hormone stabilization. (<a href="?chapter=37#p551">p. 551</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="37s:11"><summary>What rates of erectile dysfunction follow prostate cancer surgery and pelvic radiation, and what alcohol intake defines heavy use?</summary>
 
-<strong>~60% after surgery, up to 36% after radiation; heavy use >3 drinks/day</strong>; neurovascular injury and alcohol toxicity impair erectile function. (<a href="?chapter=37#p551">p551</a>)
+<strong>~60% after surgery, up to 36% after radiation; heavy use >3 drinks/day</strong>; neurovascular injury and alcohol toxicity impair erectile function. (<a href="?chapter=37#p551">p. 551</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="37s:12"><summary>How do efficacy rates compare across oral PDE-5 inhibitors, intracavernous injections, and oral alpha-blockers for ED?</summary>
 
-<strong>PDE-5 inhibitors 45%–90%, intracavernous injections 65%–90%, oral alpha-blockers 10%–20%</strong>; injections carry 10%–15% mild local pain while alpha-blockers are weak. (<a href="?chapter=37#p551">pp551–552</a>)
+<strong>PDE-5 inhibitors 45%–90%, intracavernous injections 65%–90%, oral alpha-blockers 10%–20%</strong>; injections carry 10%–15% mild local pain while alpha-blockers are weak. (<a href="?chapter=37#p551">pp. 551–552</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="37s:13"><summary>What erection efficacy and satisfaction rates do vacuum erection devices achieve, and what is the infection range for penile prostheses?</summary>
 
-<strong>Vacuum devices: 75%–90% erections (65%–70% satisfaction); prosthesis infection <1%–16%</strong>, balancing high noninvasive efficacy against surgical infection risk. (<a href="?chapter=37#p552">p552</a>)
+<strong>Vacuum devices: 75%–90% erections (65%–70% satisfaction); prosthesis infection <1%–16%</strong>, balancing high noninvasive efficacy against surgical infection risk. (<a href="?chapter=37#p552">p. 552</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="37s:14"><summary>What serum testosterone thresholds define hypogonadism in EMAS and experimental suppression of sexual function?</summary>
 
-<strong>EMAS <10.5 nmol/L; suppression drops slightly <6.9 nmol/L (<200 ng/dL) and significantly <3.5 nmol/L (<100 ng/dL)</strong>, showing graded androgen thresholds. (<a href="?chapter=37#p551">p551</a>)
+<strong>EMAS <10.5 nmol/L; suppression drops slightly <6.9 nmol/L (<200 ng/dL) and significantly <3.5 nmol/L (<100 ng/dL)</strong>, showing graded androgen thresholds. (<a href="?chapter=37#p551">p. 551</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="37s:15"><summary>What diagnostic confirmation and baseline contraindication screening are needed before starting testosterone therapy in older men?</summary>
 
-<strong>Symptoms, ≥2 low morning testosterone, LH/FSH; exclude breast/prostate cancer, nodule, PSA >4.0 ng/mL, Hct >48%, severe OSA/LUTS, uncontrolled HF, MI/stroke <6 mo, thrombophilia.</strong> (<a href="?chapter=37#p552">p552</a>)
+<strong>Symptoms, ≥2 low morning testosterone, LH/FSH; exclude breast/prostate cancer, nodule, PSA >4.0 ng/mL, Hct >48%, severe OSA/LUTS, uncontrolled HF, MI/stroke <6 mo, thrombophilia.</strong> (<a href="?chapter=37#p552">p. 552</a>)
 
 </details>
 

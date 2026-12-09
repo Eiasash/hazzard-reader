@@ -457,15 +457,15 @@ Chronologic age never defines operative risk alone. Disease burden, baseline fun
 | Left ventricular ejection fraction (LVEF) | **<40%** raises death risk, while preserved-LVEF heart failure (2/3 of cases) also raises MACE | [p. 375](?chapter=27#p375) · 2023 |
 | Clopidogrel hold | Stop **5–7 days** (or continue monotherapy), never substitute enoxaparin, keep aspirin unless catastrophic bleeding | [p. 382](?chapter=27#p382) · 2022 |
 | Stress-testing cutoff | **<4 metabolic equivalents (METs)** or unknown + elevated risk: pharmacologic imaging only if altering care (<1% MACE or ≥4 METs proceeds) | [p. 382](?chapter=27#p382) · 2022 |
-| Revised Cardiac Risk Index (RCRI) | Creatinine **>2.0 mg/dL** (177 µmol/L) = 1 of 6 points, prediabetes and isolated right bundle-branch block = 0 | [p. 382](?chapter=27#p382) · 2021 |
+| Revised Cardiac Risk Index (RCRI) | Creatinine **>2.0 mg/dL** (≈ 177 µmol/L, calculated) = 1 of 6 points, prediabetes and isolated right bundle-branch block = 0 | [p. 382](?chapter=27#p382) · 2021 |
 | Padua venous thromboembolism (VTE) score | **≥4** = high risk (32-fold VTE): cancer, prior VTE, immobility ≥3 d, thrombophilia (**3**), trauma or surgery ≤1 mo (**2**), age ≥70, cardiorespiratory failure, myocardial infarction or stroke, infection or rheumatologic, body mass index ≥30 (printed >30), hormones (**1**) | [p. 1522](?chapter=96#p1522) · 2021 |
 | Cardiac deaths | Estimated **25%–30%** of perioperative deaths | [p. 375](?chapter=27#p375) · 2020 |
 | Adverse-event timing | Half occur within **3 weeks** of surgery | [p. 376](?chapter=27#p376) · 2020 |
 | Age >80 y mortality | **26%** 30-day noncardiac mortality with complication vs 4% without | [p. 372](?chapter=27#p372) |
-| Fried frailty | **≥3 of 5** criteria (1–2 prefrail), weight loss >4.5 kg/yr | [p. 372](?chapter=27#p372), [p. 619](?chapter=42#p619)–[620](?chapter=42#p620) |
+| Fried frailty | **≥3 of 5** criteria (1–2 prefrail), weight loss >4.5 kg/yr (≈ 4.5 kg, calculated) | [p. 372](?chapter=27#p372), [pp. 619](?chapter=42#p619)–[620](?chapter=42#p620) |
 | Frailty scales | Edmonton max **17**, Clinical Frailty Scale 9-pt, Risk Analysis 14-item (1 yr), Frailty Index ≥30 items | [p. 373](?chapter=27#p373) |
 | Malnutrition & weight loss | **>10%** (6 mo) or >5% (1 mo) prompts Mini Nutritional Assessment (~1/3 community, 86% inpatient) | [p. 373](?chapter=27#p373) |
-| Functional dependency | **1 basic activity of daily living (ADL)** raises death odds 75%, 4-item Short Simple Screening Test | [p. 373](?chapter=27#p373)–[374](?chapter=27#p374) |
+| Functional dependency | **1 basic activity of daily living (ADL)** raises death odds 75%, 4-item Short Simple Screening Test | [pp. 373](?chapter=27#p373)–[374](?chapter=27#p374) |
 | Preoperative fall | **≥1 fall** in 6 mo (colorectal or cardiac) raises complications, 30-day readmission, facility discharge | [p. 374](?chapter=27#p374) |
 | Mini-Cog dementia | Predicts complications, longer stay, facility discharge, mortality **up to 4.5 yr** | [p. 374](?chapter=27#p374) |
 | Stroke age risk | Age **>65 years** independently predicts perioperative stroke | [p. 375](?chapter=27#p375) |
@@ -478,7 +478,7 @@ Chronologic age never defines operative risk alone. Disease burden, baseline fun
 | Cognitive decline | **26%** (>60 y) at 1 wk (abdominal/orthopedic), off-pump bypass seems lower early (21% vs 29%) but similar at 6 mo (31% vs 38%) | [p. 380](?chapter=27#p380) |
 | Warfarin hold & reversal | Goal INR 2.0–3.0: hold **4 doses** to INR <1.5, vitamin K **1 mg** intravenous or 2.5 mg oral (24 h), urgent fresh frozen plasma or four-factor prothrombin complex concentrate | [p. 380](?chapter=27#p380), [p. 1522](?chapter=96#p1522) |
 
-<p class="section-sources">Sources: <a href="?chapter=27#p372">Hazzard p. 372</a>–<a href="?chapter=27#p376">376</a>, <a href="?chapter=27#p379">379</a>–<a href="?chapter=27#p380">380</a>, <a href="?chapter=27#p382">382</a> · <a href="?chapter=42#p619">pp. 619–620</a> · <a href="?chapter=86#p1346">p. 1346</a> · <a href="?chapter=96#p1522">p. 1522</a> · Harrison 22e, pp. 2974–2975, 3905–3908</p>
+<p class="section-sources">Sources: <a href="?chapter=27#p372">Hazzard pp. 372</a>–<a href="?chapter=27#p376">376</a>, <a href="?chapter=27#p379">379</a>–<a href="?chapter=27#p380">380</a>, <a href="?chapter=27#p382">382</a> · <a href="?chapter=42#p619">pp. 619–620</a> · <a href="?chapter=86#p1346">p. 1346</a> · <a href="?chapter=96#p1522">p. 1522</a> · Harrison 22e, pp. 2974–2975, 3905–3908</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f065ded45c3214b7bc02b061,mcq-10f0de0773043fed8129feaf,mcq-18b0ad7f9e472a626caf7cbe,mcq-db66212cedd8f17c624ba1ed,mcq-14024c36301bd94117cfdcb6,mcq-368d1c6ff706583ac2c3f156,mcq-0bc3f87851eec6c1dbe14f6a,mcq-7b6cc300fca7b2feb736490d,mcq-79233eb27b6824ea7b609f8d,mcq-77f06f1660813e299868c240,mcq-15cb6cf6f024d61f71bb1c94,mcq-c69b8e39936a3e480b518b24">Asked 12x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
@@ -497,19 +497,19 @@ Chronologic age never defines operative risk alone. Disease burden, baseline fun
 
 <details class="study-self-check" data-check-key="27s:recall-1"><summary>How should age over 80 years and frailty scales be interpreted before surgery?</summary>
 
-<strong>Never exclude by age alone</strong>; Frailty phenotype predicts delirium, Edmonton (17) predicts complications, and 9-point CFS predicts mortality (26% vs 4% with >80y complications). (<a href="?chapter=27#p372">p372</a>)
+<strong>Never exclude by age alone</strong>; Frailty phenotype predicts delirium, Edmonton (17) predicts complications, and 9-point CFS predicts mortality (26% vs 4% with >80y complications). (<a href="?chapter=27#p372">p. 372</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="27s:recall-2"><summary>What weight-loss thresholds prompt further nutritional evaluation?</summary>
 
-<strong>>10% over 6 months or >5% over 1 month</strong>; screen every older surgical patient, including those with obesity, because obesity can mask malnutrition. (<a href="?chapter=27#p373">p373</a>)
+<strong>>10% over 6 months or >5% over 1 month</strong>; screen every older surgical patient, including those with obesity, because obesity can mask malnutrition. (<a href="?chapter=27#p373">p. 373</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="27s:recall-3"><summary>How strongly do a single basic ADL dependency and a single recent fall predict surgical risk, and what are the four functional screening questions?</summary>
 
-<strong>One ADL dependency raises death odds 75%</strong>; one fall in 6 months raises complications, 30-day readmissions, institutionalization. Screen unassisted transfers, dressing/bathing, meals, shopping. (<a href="?chapter=27#p373">p373</a>)
+<strong>One ADL dependency raises death odds 75%</strong>; one fall in 6 months raises complications, 30-day readmissions, institutionalization. Screen unassisted transfers, dressing/bathing, meals, shopping. (<a href="?chapter=27#p373">p. 373</a>)
 
 </details>
 
@@ -521,13 +521,13 @@ Chronologic age never defines operative risk alone. Disease burden, baseline fun
 
 <details class="study-self-check" data-check-key="27s:recall-4"><summary>What are Hazzard's key cardiac predictors of perioperative death, MACE, and stroke?</summary>
 
-<strong>Cardiac events cause 25%–30% of perioperative deaths</strong>; LVEF <40% (death), preserved-EF HF (two-thirds of HF), and prior stroke predict MACE; age >65 predicts stroke. (<a href="?chapter=27#p375">p375</a>)
+<strong>Cardiac events cause 25%–30% of perioperative deaths</strong>; LVEF <40% (death), preserved-EF HF (two-thirds of HF), and prior stroke predict MACE; age >65 predicts stroke. (<a href="?chapter=27#p375">p. 375</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="27s:recall-5"><summary>Which renal cut-off scores on the Revised Cardiac Risk Index, and when should pharmacologic stress testing be ordered before noncardiac surgery?</summary>
 
-<strong>Creatinine >2.0 mg/dL (177 µmol/L) scores 1 RCRI point</strong>; stress test only if elevated risk, <4 METs or unknown capacity, and results alter management. (<a href="?chapter=27#p377">p377</a>)
+<strong>Creatinine >2.0 mg/dL (177 µmol/L) scores 1 RCRI point</strong>; stress test only if elevated risk, <4 METs or unknown capacity, and results alter management. (<a href="?chapter=27#p377">p. 377</a>)
 
 </details>
 
@@ -537,7 +537,7 @@ Chronologic age never defines operative risk alone. Disease burden, baseline fun
 
 <details class="study-self-check" data-check-key="27s:recall-6"><summary>How do skin, pulmonary, hepatic, and renal aging affect perioperative care, and what two printed errata appear in the physiologic-aging summary?</summary>
 
-<strong>Aging slows healing, risks respiratory failure, and prolongs drugs</strong> due to fewer dermal vessels, V/Q mismatch, reduced hepatic/renal clearance, and conduction-system atrioventricular blocks. (<a href="?chapter=27#p375">p375</a>)
+<strong>Aging slows healing, risks respiratory failure, and prolongs drugs</strong> due to fewer dermal vessels, V/Q mismatch, reduced hepatic/renal clearance, and conduction-system atrioventricular blocks. (<a href="?chapter=27#p375">p. 375</a>)
 
 </details>
 
@@ -547,19 +547,19 @@ Chronologic age never defines operative risk alone. Disease burden, baseline fun
 
 <details class="study-self-check" data-check-key="27s:recall-7"><summary>How common are postoperative pulmonary complications and pneumonia mortality, and which patient factors drive perioperative aspiration?</summary>
 
-<strong>Pulmonary complications affect 14% (15%–20% pneumonia mortality)</strong>; aspiration reflects neurologic dysphagia and GI aging: weak peristalsis, low sphincter tone, hiatal hernia, delayed emptying, reflux. (<a href="?chapter=27#p375">p375</a>)
+<strong>Pulmonary complications affect 14% (15%–20% pneumonia mortality)</strong>; aspiration reflects neurologic dysphagia and GI aging: weak peristalsis, low sphincter tone, hiatal hernia, delayed emptying, reflux. (<a href="?chapter=27#p375">p. 375</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="27s:recall-8"><summary>Why can a normal serum creatinine mislead before surgery, what is the leading cause of postoperative renal dysfunction, and what is the hazard of prolonged preoperative optimization?</summary>
 
-<strong>Lower muscle mass hides reduced filtration</strong>; acute tubular necrosis (hypovolemia, hypotension) leads postoperative renal dysfunction, while overlong optimization risks converting elective into emergency surgery. (<a href="?chapter=27#p376">p376</a>)
+<strong>Lower muscle mass hides reduced filtration</strong>; acute tubular necrosis (hypovolemia, hypotension) leads postoperative renal dysfunction, while overlong optimization risks converting elective into emergency surgery. (<a href="?chapter=27#p376">p. 376</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="27s:recall-9"><summary>When do most postoperative adverse events occur, and what best predicts 7-day mortality?</summary>
 
-<strong>Risk peaks immediately (half within 3 weeks)</strong>; preoperative factors best predict 7-day mortality, outweighing anesthesia duration, provider experience, or spinal versus general anesthesia. (<a href="?chapter=27#p376">p376</a>)
+<strong>Risk peaks immediately (half within 3 weeks)</strong>; preoperative factors best predict 7-day mortality, outweighing anesthesia duration, provider experience, or spinal versus general anesthesia. (<a href="?chapter=27#p376">p. 376</a>)
 
 </details>
 
@@ -569,25 +569,25 @@ Chronologic age never defines operative risk alone. Disease burden, baseline fun
 
 <details class="study-self-check" data-check-key="27s:recall-10"><summary>What are the rules for postoperative pain dosing, mobilization, and urinary catheter removal?</summary>
 
-<strong>Schedule analgesics, mobilize early, and remove catheters next morning</strong> (≤48 h unless unmanageable retention) to prevent deconditioning; never give prophylactic antimicrobials for chronic catheters. (<a href="?chapter=27#p379">p379</a>)
+<strong>Schedule analgesics, mobilize early, and remove catheters next morning</strong> (≤48 h unless unmanageable retention) to prevent deconditioning; never give prophylactic antimicrobials for chronic catheters. (<a href="?chapter=27#p379">p. 379</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="27s:recall-11"><summary>How frequent is postoperative delirium by surgical type, and what is the first-line and pharmacologic management?</summary>
 
-<strong>Delirium affects 10%–15% general, 30% cardiac, ≤50% hip fracture</strong>; start nonpharmacologic care, reserving lowest-dose antipsychotics for dangerous agitation (avoid low-potency; benzodiazepines only for withdrawal). (<a href="?chapter=27#p379">p379</a>)
+<strong>Delirium affects 10%–15% general, 30% cardiac, ≤50% hip fracture</strong>; start nonpharmacologic care, reserving lowest-dose antipsychotics for dangerous agitation (avoid low-potency; benzodiazepines only for withdrawal). (<a href="?chapter=27#p379">p. 379</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="27s:recall-12"><summary>Does off-pump bypass eliminate later cognitive decline?</summary>
 
-<strong>No; 6-month decline is similar (31% vs 38%)</strong> despite early difference (21% vs 29%), and 26% (>60y) decline 1 week post-noncardiac, guiding dementia decisions. (<a href="?chapter=27#p380">p380</a>)
+<strong>No; 6-month decline is similar (31% vs 38%)</strong> despite early difference (21% vs 29%), and 26% (>60y) decline 1 week post-noncardiac, guiding dementia decisions. (<a href="?chapter=27#p380">p. 380</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="27s:recall-13"><summary>How common is postoperative atrial fibrillation, and what hemoglobin thresholds trigger red-cell transfusion?</summary>
 
-<strong>Postoperative AF affects ~25%</strong> (no routine prophylaxis); transfuse for symptoms or Hb <7 g/dL (70 g/L), 7.5 (75) cardiac, and 8 (80) orthopedic/CVD. (<a href="?chapter=27#p380">p380</a>)
+<strong>Postoperative AF affects ~25%</strong> (no routine prophylaxis); transfuse for symptoms or Hb <7 g/dL (70 g/L), 7.5 (75) cardiac, and 8 (80) orthopedic/CVD. (<a href="?chapter=27#p380">p. 380</a>)
 
 </details>
 
@@ -595,13 +595,13 @@ Chronologic age never defines operative risk alone. Disease burden, baseline fun
 
 <details class="study-self-check" data-check-key="27s:recall-14"><summary>After DVT/PE, how long should elective surgery ideally wait, and when does the discussed warfarin bridging pathway apply?</summary>
 
-<strong>Wait ≥3 months after DVT/PE</strong>; reserve LMWH bridging (INR <2.0; stop 24 h preop, consider 24–48 h postop) for high thrombotic risk, omitting AF. (<a href="?chapter=27#p380">p380</a>)
+<strong>Wait ≥3 months after DVT/PE</strong>; reserve LMWH bridging (INR <2.0; stop 24 h preop, consider 24–48 h postop) for high thrombotic risk, omitting AF. (<a href="?chapter=27#p380">p. 380</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="27s:recall-15"><summary>How are warfarin, DOACs, clopidogrel, and SGLT2 inhibitors held before elective surgery?</summary>
 
-<strong>Hold warfarin 4 doses (INR <1.5), DOACs 1–2d (or 1–4d), clopidogrel 5–7d, SGLT2i ≥3–4d</strong>; never bridge DOACs, keep stent aspirin, reverse with vitamin K/4F-PCC. (<a href="?chapter=27#p380">p380</a>)
+<strong>Hold warfarin 4 doses (INR <1.5), DOACs 1–2d (or 1–4d), clopidogrel 5–7d, SGLT2i ≥3–4d</strong>; never bridge DOACs, keep stent aspirin, reverse with vitamin K/4F-PCC. (<a href="?chapter=27#p380">p. 380</a>)
 
 </details>
 

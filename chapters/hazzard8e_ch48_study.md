@@ -274,7 +274,7 @@ Over 50% of nursing aides report being hit by a resident in the past year. Assau
 | > 50% | Long-term care nursing aides hit by a resident yearly | — |
 | 20.2% | Monthly resident-to-resident mistreatment in long-term care | — |
 
-<p class="section-sources">Sources: <a href="?chapter=48#p719">Hazzard p. 719–726</a></p>
+<p class="section-sources">Sources: <a href="?chapter=48#p719">Hazzard pp. 719–726</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-632ba530eb4611e16d60adfe,mcq-e8ba38432f0a33923c977eb3,mcq-e3c3ec0e57070e39c010d2fe">Asked 3x · 2026, 2023, 2022</a></p>
 
 ## Israeli context
@@ -336,91 +336,91 @@ Over 50% of nursing aides report being hit by a resident in the past year. Assau
 
 <details class="study-self-check" data-check-key="48s:1"><summary>According to recent prevalence studies, what proportion of community-dwelling older adults suffer abuse, neglect or exploitation each year, and how does this compare with people with dementia?</summary>
 
-<strong>As many as 10%</strong> of community-dwelling older adults annually, versus nearly 50% of people with dementia mistreated by caregivers. (<a href="?chapter=48#p720">p720</a>)
+<strong>As many as 10%</strong> of community-dwelling older adults annually, versus nearly 50% of people with dementia mistreated by caregivers. (<a href="?chapter=48#p720">p. 720</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="48s:2"><summary>Which types of elder mistreatment are most commonly reported, and which are reported less frequently?</summary>
 
-<strong>Psychological/emotional (4.6%–13%), neglect (5.1%–5.4%), and financial mistreatment (3.5%–6.6%)</strong> are commonest; physical (0.2%–2.1%) and sexual abuse (0.3%–0.6%) occur less often. (<a href="?chapter=48#p720">p720</a>)
+<strong>Psychological/emotional (4.6%–13%), neglect (5.1%–5.4%), and financial mistreatment (3.5%–6.6%)</strong> are commonest; physical (0.2%–2.1%) and sexual abuse (0.3%–0.6%) occur less often. (<a href="?chapter=48#p720">p. 720</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="48s:3"><summary>What fraction of elder mistreatment cases does research suggest are identified by the authorities?</summary>
 
-<strong>As few as 1 in 24 cases</strong> is identified by authorities, meaning the vast majority of mistreatment remains undetected. (<a href="?chapter=48#p720">p720</a>)
+<strong>As few as 1 in 24 cases</strong> is identified by authorities, meaning the vast majority of mistreatment remains undetected. (<a href="?chapter=48#p720">p. 720</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="48s:4"><summary>Who are the most common perpetrators of elder mistreatment, and when adult children are the abusers, are sons or daughters more often implicated?</summary>
 
-<strong>Spouses and adult children</strong> are commonest; sons and daughters are often equally implicated, though at least one study found daughters more common. (<a href="?chapter=48#p720">p720</a>)
+<strong>Spouses and adult children</strong> are commonest; sons and daughters are often equally implicated, though at least one study found daughters more common. (<a href="?chapter=48#p720">p. 720</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="48s:5"><summary>Regarding dependency, what is a more consistent finding in the literature than victim dependency on the caregiver?</summary>
 
-<strong>Perpetrator dependency on the victim</strong> for financial support and housing is more consistent, characteristically an adult child unable to achieve independence. (<a href="?chapter=48#p721">p721</a>)
+<strong>Perpetrator dependency on the victim</strong> for financial support and housing is more consistent, characteristically an adult child unable to achieve independence. (<a href="?chapter=48#p721">p. 721</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="48s:6"><summary>In one study, how did the bruises of physical abuse victims differ from those of other older adults, and which injuries distinguish abuse from a fall?</summary>
 
-<strong>Bruises over 5 cm</strong> more often involve face, lateral right arm, or posterior torso; left cheek/zygoma, neck, or ear injuries distinguish abuse from falls. (<a href="?chapter=48#p722">p722</a>)
+<strong>Bruises over 5 cm</strong> more often involve face, lateral right arm, or posterior torso; left cheek/zygoma, neck, or ear injuries distinguish abuse from falls. (<a href="?chapter=48#p722">p. 722</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="48s:7"><summary>How is the Elder Abuse Suspicion Index (EASI) structured, and what response pattern should prompt concern for abuse or neglect?</summary>
 
-<strong>Five patient questions plus one physician question</strong>; yes on any of questions 2–6 prompts concern (question 1 assesses daily-activity reliance). (<a href="?chapter=48#p723">p723</a>)
+<strong>Five patient questions plus one physician question</strong>; yes on any of questions 2–6 prompts concern (question 1 assesses daily-activity reliance). (<a href="?chapter=48#p723">p. 723</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="48s:8"><summary>What are the sensitivity and specificity of the Elder Abuse Suspicion Index (EASI), and in which population was it validated?</summary>
 
-<strong>Sensitivity 0.47 and specificity 0.75</strong>; validated specifically for cognitively intact patients in a primary care setting. (<a href="?chapter=48#p722">p722</a>)
+<strong>Sensitivity 0.47 and specificity 0.75</strong>; validated specifically for cognitively intact patients in a primary care setting. (<a href="?chapter=48#p722">p. 722</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="48s:9"><summary>How much does elder mistreatment raise the risk of death compared with nonabused controls?</summary>
 
-<strong>Threefold risk of death</strong> compared with nonabused controls, alongside significantly higher ED use, hospitalization, dementia, depression, and nursing home placement. (<a href="?chapter=48#p723">p723</a>)
+<strong>Threefold risk of death</strong> compared with nonabused controls, alongside significantly higher ED use, hospitalization, dementia, depression, and nursing home placement. (<a href="?chapter=48#p723">p. 723</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="48s:10"><summary>What should the clinician do for a patient who retains decision-making capacity but insists on remaining in an abusive environment?</summary>
 
-<strong>Review a safety plan and remain an available resource</strong> if services are refused, educating the patient that family violence tends to escalate. (<a href="?chapter=48#p725">p725</a>)
+<strong>Review a safety plan and remain an available resource</strong> if services are refused, educating the patient that family violence tends to escalate. (<a href="?chapter=48#p725">p. 725</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="48s:11"><summary>What proportion of elder mistreatment victims are women in the cited studies?</summary>
 
-<strong>Two-thirds of elder mistreatment victims</strong> are women in the cited studies. (<a href="?chapter=48#p721">p721</a>)
+<strong>Two-thirds of elder mistreatment victims</strong> are women in the cited studies. (<a href="?chapter=48#p721">p. 721</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="48s:12"><summary>How should the patient and suspected abuser be interviewed, and what caregiver behaviors are clinical warning signs?</summary>
 
-<strong>Interview both separately and alone</strong>; warning signs include a caregiver who insists on providing the history or infantilizes the patient. (<a href="?chapter=48#p722">p722</a>)
+<strong>Interview both separately and alone</strong>; warning signs include a caregiver who insists on providing the history or infantilizes the patient. (<a href="?chapter=48#p722">p. 722</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="48s:13"><summary>What evidence base exists from randomized trials for elder mistreatment interventions?</summary>
 
-<strong>No reasonable-quality randomized controlled trials</strong> currently establish the effectiveness of specific elder mistreatment interventions. (<a href="?chapter=48#p723">p723</a>)
+<strong>No reasonable-quality randomized controlled trials</strong> currently establish the effectiveness of specific elder mistreatment interventions. (<a href="?chapter=48#p723">p. 723</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="48s:14"><summary>How common is resident-on-staff aggression against nursing aides in long-term care?</summary>
 
-<strong>More than 50%</strong> of long-term care nursing aides report being hit by a resident within the previous year. (<a href="?chapter=48#p726">p726</a>)
+<strong>More than 50%</strong> of long-term care nursing aides report being hit by a resident within the previous year. (<a href="?chapter=48#p726">p. 726</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="48s:15"><summary>What categories of elder mistreatment are defined in Chapter 48?</summary>
 
-<strong>Physical, sexual, and psychological abuse, neglect, abandonment, financial exploitation</strong>, and violation of a trusting relationship; multiple types frequently coexist. (<a href="?chapter=48#p719">pp719–720</a>)
+<strong>Physical, sexual, and psychological abuse, neglect, abandonment, financial exploitation</strong>, and violation of a trusting relationship; multiple types frequently coexist. (<a href="?chapter=48#p719">pp. 719–720</a>)
 
 </details>
 

@@ -594,91 +594,91 @@ no: Continue symptom therapy and caregiver respite support (p. 916)
 
 <details class="study-self-check" data-check-key="59s:recall-1"><summary>What global dementia prevalence, late-onset Alzheimer disease share, and median survival does Hazzard report?</summary>
 
-<strong>5%–9% (&gt;60y), &gt;95% late-onset (&gt;65y), 7–10-year median survival</strong>; cases double every 20 years with global aging. (<a href="?chapter=59#p893">pp893–894</a>)
+<strong>5%–9% (&gt;60y), &gt;95% late-onset (&gt;65y), 7–10-year median survival</strong>; cases double every 20 years with global aging. (<a href="?chapter=59#p893">pp. 893–894</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="59s:recall-2"><summary>Which three genes cause autosomal dominant familial Alzheimer disease, on which chromosomes do they lie, and what share of cases does each explain?</summary>
 
-<strong>PSEN1 (chr14, 78%), APP (chr21, ~18%), PSEN2 (chr1, ~4%)</strong>; together &gt;250 mutations explain ~40% of familial and 0.5% of all AD cases. (<a href="?chapter=59#p897">p897</a>)
+<strong>PSEN1 (chr14, 78%), APP (chr21, ~18%), PSEN2 (chr1, ~4%)</strong>; together &gt;250 mutations explain ~40% of familial and 0.5% of all AD cases. (<a href="?chapter=59#p897">p. 897</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="59s:recall-3"><summary>How strongly does the APOE (apolipoprotein E) ε4 allele increase Alzheimer disease risk, and is it necessary or sufficient for diagnosis?</summary>
 
-<strong>~Fourfold (≥1 copy), 12-fold (2); neither necessary nor sufficient</strong>; it modifies risk dose-dependently, whereas ε2 is protective. (<a href="?chapter=59#p895">p895</a>)
+<strong>~Fourfold (≥1 copy), 12-fold (2); neither necessary nor sufficient</strong>; it modifies risk dose-dependently, whereas ε2 is protective. (<a href="?chapter=59#p895">p. 895</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="59s:recall-4"><summary>How much does Apolipoprotein E (APOE) ε4 raise Alzheimer disease risk in Hazzard, and when is genetic testing recommended?</summary>
 
-<strong>~4-fold (≥1 copy), ~12-fold (2); avoid routine testing</strong>; use APOE ε4 for anti-amyloid counseling and specialist PSEN1/PSEN2/APP for familial disease. (<a href="?chapter=59#p895">p895</a>)
+<strong>~4-fold (≥1 copy), ~12-fold (2); avoid routine testing</strong>; use APOE ε4 for anti-amyloid counseling and specialist PSEN1/PSEN2/APP for familial disease. (<a href="?chapter=59#p895">p. 895</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="59s:recall-5"><summary>What Alzheimer disease risk estimates does Hazzard report for midlife obesity, physical inactivity, traumatic brain injury, late-life depression, and low education?</summary>
 
-<strong>RR 1.60 midlife obesity, 1.82 inactivity, 1.80 low education; OR 1.65 late-life depression; 2-fold moderate, 4-fold severe TBI (LOC)</strong>; all heighten AD vulnerability. (<a href="?chapter=59#p896">p896</a>)
+<strong>RR 1.60 midlife obesity, 1.82 inactivity, 1.80 low education; OR 1.65 late-life depression; 2-fold moderate, 4-fold severe TBI (LOC)</strong>; all heighten AD vulnerability. (<a href="?chapter=59#p896">p. 896</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="59s:recall-6"><summary>What are the three components of the 2012 NIA-AA neuropathologic ABC score, and how often does sporadic cerebral amyloid angiopathy co-occur with Alzheimer disease?</summary>
 
-<strong>Amyloid (Thal), Braak tangles, CERAD neuritic plaques; 80%–90% sporadic CAA</strong>; ABC grades autopsy AD change (none–high) and reports CAA separately. (<a href="?chapter=59#p899">p899</a>)
+<strong>Amyloid (Thal), Braak tangles, CERAD neuritic plaques; 80%–90% sporadic CAA</strong>; ABC grades autopsy AD change (none–high) and reports CAA separately. (<a href="?chapter=59#p899">p. 899</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="59s:recall-7"><summary>What distinguishes subjective cognitive decline, mild cognitive impairment, and all-cause dementia in the NIA-AA clinical criteria?</summary>
 
-<strong>Objective deficits and functional loss distinguish them</strong>: SCD (normal tests/function), MCI (≥1 domain, independent), dementia (≥2/5 domains, impairs function, not delirium/psychiatric). (<a href="?chapter=59#p907">p907</a>)
+<strong>Objective deficits and functional loss distinguish them</strong>: SCD (normal tests/function), MCI (≥1 domain, independent), dementia (≥2/5 domains, impairs function, not delirium/psychiatric). (<a href="?chapter=59#p907">p. 907</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="59s:recall-8"><summary>How common is mild cognitive impairment in older adults, what is its annual progression rate to dementia, and how does subtype affect trajectory?</summary>
 
-<strong>Up to 15%–20% prevalence, ~12%–15%/year progression</strong>; amnestic MCI usually progresses to AD, whereas nonamnestic precedes FTD, DLB, or vascular dementia. (<a href="?chapter=59#p907">p907</a>)
+<strong>Up to 15%–20% prevalence, ~12%–15%/year progression</strong>; amnestic MCI usually progresses to AD, whereas nonamnestic precedes FTD, DLB, or vascular dementia. (<a href="?chapter=59#p907">p. 907</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="59s:recall-9"><summary>Which clinical features distinguish frontotemporal dementia and dementia with Lewy bodies from Alzheimer disease?</summary>
 
-<strong>FTD causes early behavior/language/executive deficits (sparing memory); DLB causes fluctuations, hallucinations, parkinsonism</strong>, visuospatial loss, syncope, REM disorder, neuroleptic sensitivity; unlike early amnestic AD. (<a href="?chapter=59#p908">p908</a>)
+<strong>FTD causes early behavior/language/executive deficits (sparing memory); DLB causes fluctuations, hallucinations, parkinsonism</strong>, visuospatial loss, syncope, REM disorder, neuroleptic sensitivity; unlike early amnestic AD. (<a href="?chapter=59#p908">p. 908</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="59s:recall-10"><summary>Which routine laboratory tests and brain imaging does Hazzard recommend for a patient with documented cognitive impairment?</summary>
 
-<strong>B12, folate, TSH, 25-OH-D, CBC, BMP, LFTs, and brain CT/MRI</strong>; add HIV/syphilis if atypical/at-risk and thiamine for heavy alcohol to exclude reversible causes. (<a href="?chapter=59#p903">p903</a>)
+<strong>B12, folate, TSH, 25-OH-D, CBC, BMP, LFTs, and brain CT/MRI</strong>; add HIV/syphilis if atypical/at-risk and thiamine for heavy alcohol to exclude reversible causes. (<a href="?chapter=59#p903">p. 903</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="59s:recall-11"><summary>What ARIA (amyloid-related imaging abnormality) rate was seen with high-dose aducanumab, and what fraction of those cases were symptomatic?</summary>
 
-<strong>34%–36% developed ARIA, and ~20% of those were symptomatic</strong> because ~80% of ARIA cases on high-dose aducanumab remained clinically asymptomatic. (<a href="?chapter=59#p911">p911</a>)
+<strong>34%–36% developed ARIA, and ~20% of those were symptomatic</strong> because ~80% of ARIA cases on high-dose aducanumab remained clinically asymptomatic. (<a href="?chapter=59#p911">p. 911</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="59s:recall-12"><summary>What response should families expect from cholinesterase inhibitors, how can gastrointestinal effects be eased, and which adverse effects trigger deprescribing?</summary>
 
-<strong>Expect slowed decline (18%–48% improve); take with food</strong> for nausea/diarrhea; deprescribe for serious bradycardia, AV block, syncope, or unintentional weight loss. (<a href="?chapter=59#p911">p911</a>)
+<strong>Expect slowed decline (18%–48% improve); take with food</strong> for nausea/diarrhea; deprescribe for serious bradycardia, AV block, syncope, or unintentional weight loss. (<a href="?chapter=59#p911">p. 911</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="59s:recall-13"><summary>What are the renal dosing limits for galantamine and memantine, and how is oral rivastigmine converted to the transdermal patch?</summary>
 
-<strong>Galantamine ≤16 mg/d (CrCl 9–59 mL/min, avoid &lt;9); memantine 5 mg BID or 14 mg/d ER (CrCl 5–29)</strong>; rivastigmine &lt;6→4.6, 6–12→9.5 mg/24h patch. (<a href="?chapter=59#p912">p912</a>)
+<strong>Galantamine ≤16 mg/d (CrCl 9–59 mL/min, avoid &lt;9); memantine 5 mg BID or 14 mg/d ER (CrCl 5–29)</strong>; rivastigmine &lt;6→4.6, 6–12→9.5 mg/24h patch. (<a href="?chapter=59#p912">p. 912</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="59s:recall-14"><summary>For which stage of Alzheimer disease is memantine approved, what does Hazzard say about combining it with a cholinesterase inhibitor, and when may it be used first-line?</summary>
 
-<strong>Moderate-to-severe AD; combination not superior; first-line if ChEI-intolerant</strong> (GI upset or bradycardia); NMDA antagonism avoids cholinergic toxicity. (<a href="?chapter=59#p911">p911</a>)
+<strong>Moderate-to-severe AD; combination not superior; first-line if ChEI-intolerant</strong> (GI upset or bradycardia); NMDA antagonism avoids cholinergic toxicity. (<a href="?chapter=59#p911">p. 911</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="59s:recall-15"><summary>What did SPRINT-MIND show for intensive blood pressure control, and what are Hazzard's triggers for 24-hour supervision, stopping dementia drugs, and avoiding feeding tubes?</summary>
 
-<strong>SBP &lt;120 vs &lt;140 cut MCI 19%; 24h care if unsafe in emergencies; stop drugs without social/self-care</strong>; avoid feeding tubes (no survival/comfort/infection/aspiration benefit). (<a href="?chapter=59#p915">p915</a>)
+<strong>SBP &lt;120 vs &lt;140 cut MCI 19%; 24h care if unsafe in emergencies; stop drugs without social/self-care</strong>; avoid feeding tubes (no survival/comfort/infection/aspiration benefit). (<a href="?chapter=59#p915">p. 915</a>)
 
 </details>
 

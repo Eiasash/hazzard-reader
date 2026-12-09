@@ -346,7 +346,7 @@ Two benign aspirates without compressive mass effect -> stop repeat FNA surveill
 | Subclinical hypothyroidism prevalence & repeat testing | 4% overall (~10% ≥65 years); repeat 1–3 months (TSH 4.5–14.9 mU/L) or 1–2 weeks (≥15.0 mU/L) | [p. 1553](?chapter=98#p1553), [p. 1554](?chapter=98#p1554) |
 
 
-<p class="section-sources">Sources: <a href="?chapter=98#p1545">Hazzard p. 1545–1556</a>, <a href="?chapter=98#book-table-98-3">Table 98-3</a>, <a href="?chapter=98#book-table-98-5">Table 98-5</a>, <a href="?chapter=98#book-table-98-8">Table 98-8</a>, <a href="?chapter=98#book-figure-98-4">Figure 98-4</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=98#p1545">Hazzard pp. 1545–1556</a>, <a href="?chapter=98#book-table-98-3">Table 98-3</a>, <a href="?chapter=98#book-table-98-5">Table 98-5</a>, <a href="?chapter=98#book-table-98-8">Table 98-8</a>, <a href="?chapter=98#book-figure-98-4">Figure 98-4</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-7400870fc10d03a49c2e9070,mcq-804b6ad2cccaa569c0b6acaf,mcq-614440aa6ac525d6d42ed6f2,mcq-cb89f90016ad0e9c97dcff99,mcq-b2542a05496f3c5c65789a5f,mcq-9bddccff96cb66a3829e208c,mcq-6593d3a8fd894eded1a95488,mcq-a9564119e3f03b2dcc342926,mcq-af57ecd77b2b3894df010e23,mcq-02bd4d5ac321fb03ca1d5e62,mcq-73208d3bcb5312abed0b44aa,mcq-7f4a3ed0b5c9a81e1780006a,mcq-453eb1451ecfa285a10933de,mcq-b9a15ea73b528886155ee992,mcq-efb2165a67b659aa508edeff,mcq-766aecb1c1359ae07b51af4b">Asked 16x · 2026, 2025, 2024, 2023, 2021, 2020</a></p>
 
 ## Israeli context
@@ -393,91 +393,91 @@ Two benign aspirates without compressive mass effect -> stop repeat FNA surveill
 
 <details class="study-self-check" data-check-key="98s:recall-1"><summary>By roughly what factor does T4 secretion exceed T3 secretion from the thyroid, and what fraction of each circulates free?</summary>
 
-<strong>T4 secretion is ~11× T3; 0.04% (T4) and 0.4% (T3) free</strong>, representing the biologically active pool while most stays protein-bound. (<a href="?chapter=98#p1545">p1545</a>)
+<strong>T4 secretion is ~11× T3; 0.04% (T4) and 0.4% (T3) free</strong>, representing the biologically active pool while most stays protein-bound. (<a href="?chapter=98#p1545">p. 1545</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="98s:recall-2"><summary>How do T4 and T3 production, T4 half-life, TBG, and TSH change with normal aging?</summary>
 
-<strong>Production falls (T4 80→60, T3 30→20 μg/day), half-life 7→9 days (80+), TBG unchanged, TSH rises, free T4 stable</strong> as clearance slows. (<a href="?chapter=98#p1546">p1546</a>)
+<strong>Production falls (T4 80→60, T3 30→20 μg/day), half-life 7→9 days (80+), TBG unchanged, TSH rises, free T4 stable</strong> as clearance slows. (<a href="?chapter=98#p1546">p. 1546</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="98s:recall-3"><summary>How does the reference upper limit for normal TSH differ between a 25-year-old and an 85-year-old?</summary>
 
-<strong>About 3.6 mIU/L (ages 20–29) versus 7.5 mIU/L (age ≥80)</strong>, reflecting a normal upward TSH shift in healthy aging without thyroid disease. (<a href="?chapter=98#p1554">p1554</a>)
+<strong>About 3.6 mIU/L (ages 20–29) versus 7.5 mIU/L (age ≥80)</strong>, reflecting a normal upward TSH shift in healthy aging without thyroid disease. (<a href="?chapter=98#p1554">p. 1554</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="98s:recall-4"><summary>What are the two distinct mechanisms by which amiodarone can cause thyrotoxicosis, and how are they treated differently?</summary>
 
-<strong>Hormone overproduction (methimazole) versus destructive thyroiditis (corticosteroids)</strong>; both are often given initially because distinguishing them is difficult, and amiodarone usually continues. (<a href="?chapter=98#p1547">p1547</a>)
+<strong>Hormone overproduction (methimazole) versus destructive thyroiditis (corticosteroids)</strong>; both are often given initially because distinguishing them is difficult, and amiodarone usually continues. (<a href="?chapter=98#p1547">p. 1547</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="98s:recall-5"><summary>What is the mortality rate with the full constellation of nonthyroidal illness syndrome, should it be treated with thyroid hormone, and how should a rising TSH during recovery be handled?</summary>
 
-<strong>About 80% mortality; do not treat; repeat outpatient TSH</strong>, as T4/T3 lacks benefit and recovery TSH rises naturally without hypothyroidism. (<a href="?chapter=98#p1548">p1548</a>)
+<strong>About 80% mortality; do not treat; repeat outpatient TSH</strong>, as T4/T3 lacks benefit and recovery TSH rises naturally without hypothyroidism. (<a href="?chapter=98#p1548">p. 1548</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="98s:recall-6"><summary>In older patients with overt hyperthyroidism, which three signs reach at least 50% prevalence, and how does presentation differ from younger patients?</summary>
 
-<strong>Tachycardia (71%), fatigue (56%), and weight loss (50%)</strong>; adrenergic signs are rarer while apathy, anorexia, confusion, and constipation predominate (apathetic hyperthyroidism). (<a href="?chapter=98#p1549">p1549</a>)
+<strong>Tachycardia (71%), fatigue (56%), and weight loss (50%)</strong>; adrenergic signs are rarer while apathy, anorexia, confusion, and constipation predominate (apathetic hyperthyroidism). (<a href="?chapter=98#p1549">p. 1549</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="98s:recall-7"><summary>Why is methimazole preferred over propylthiouracil (PTU) for Graves disease, and what are their shared adverse-effect and recurrence rates?</summary>
 
-<strong>Longer half-life, fewer adverse effects (PTU risks fulminant hepatic failure)</strong>; both cause 4%–6% skin reactions, 0.1%–0.5% agranulocytosis, and >60% recurrence. (<a href="?chapter=98#p1550">p1550</a>)
+<strong>Longer half-life, fewer adverse effects (PTU risks fulminant hepatic failure)</strong>; both cause 4%–6% skin reactions, 0.1%–0.5% agranulocytosis, and >60% recurrence. (<a href="?chapter=98#p1550">p. 1550</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="98s:recall-8"><summary>In older patients with overt hypothyroidism, which two signs exceed 50% prevalence?</summary>
 
-<strong>Fatigue (68%) and weakness (53%)</strong> were the only two of 24 studied signs exceeding 50% prevalence in older patients. (<a href="?chapter=98#p1551">p1551</a>)
+<strong>Fatigue (68%) and weakness (53%)</strong> were the only two of 24 studied signs exceeding 50% prevalence in older patients. (<a href="?chapter=98#p1551">p. 1551</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="98s:recall-9"><summary>What levothyroxine dosing approach is recommended for a 70-year-old with cardiac disease starting hypothyroidism treatment, when should TSH be rechecked, and what is the target after age 80?</summary>
 
-<strong>Start low (25–50 μg, or 12.5–25 μg in CAD); recheck 6–8 weeks; target 4–6 mU/L (>80)</strong> to reach steady state safely. (<a href="?chapter=98#p1552">p1552</a>)
+<strong>Start low (25–50 μg, or 12.5–25 μg in CAD); recheck 6–8 weeks; target 4–6 mU/L (>80)</strong> to reach steady state safely. (<a href="?chapter=98#p1552">p. 1552</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="98s:recall-10"><summary>When previously stable TSH rises on levothyroxine, what should you check first, and which drug classes lower absorption versus increase metabolism?</summary>
 
-<strong>Check adherence first</strong> (missed doses cut exposure); GI binders (iron, calcium, sucralfate, cholestyramine) and PPIs lower absorption; phenytoin, carbamazepine, phenobarbital, rifampin increase metabolism. (<a href="?chapter=98#p1552">p1552</a>)
+<strong>Check adherence first</strong> (missed doses cut exposure); GI binders (iron, calcium, sucralfate, cholestyramine) and PPIs lower absorption; phenytoin, carbamazepine, phenobarbital, rifampin increase metabolism. (<a href="?chapter=98#p1552">p. 1552</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="98s:recall-11"><summary>What proportion of older adults taking thyroid hormone replacement have a low TSH from overreplacement, and what are the major risks?</summary>
 
-<strong>Up to 40% have low TSH</strong>, risking atrial fibrillation and bone loss because exogenous overreplacement mirrors the harms of endogenous hyperthyroidism. (<a href="?chapter=98#p1552">p1552</a>)
+<strong>Up to 40% have low TSH</strong>, risking atrial fibrillation and bone loss because exogenous overreplacement mirrors the harms of endogenous hyperthyroidism. (<a href="?chapter=98#p1552">p. 1552</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="98s:recall-12"><summary>At what persistent TSH thresholds is treatment of subclinical hypothyroidism recommended or considered in adults aged 65 or older?</summary>
 
-<strong>Treat at ≥10.0 mU/L (25–50 μg/day); consider at 7.0–9.9; observe annually <7.0 mU/L</strong>, confirming persistence first (1–3 months; 1–2 weeks if ≥15.0). (<a href="?chapter=98#p1553">p1553</a>)
+<strong>Treat at ≥10.0 mU/L (25–50 μg/day); consider at 7.0–9.9; observe annually <7.0 mU/L</strong>, confirming persistence first (1–3 months; 1–2 weeks if ≥15.0). (<a href="?chapter=98#p1553">p. 1553</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="98s:recall-13"><summary>What is the critical sequence of emergency treatment in myxedema coma, and what levothyroxine dose does Hazzard give?</summary>
 
-<strong>Draw cortisol, give IV hydrocortisone before levothyroxine (200–400 μg load, then 75–100 μg/day)</strong> to prevent adrenal crisis; avoid T3 and sedatives. (<a href="?chapter=98#p1553">p1553</a>)
+<strong>Draw cortisol, give IV hydrocortisone before levothyroxine (200–400 μg load, then 75–100 μg/day)</strong> to prevent adrenal crisis; avoid T3 and sedatives. (<a href="?chapter=98#p1553">p. 1553</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="98s:recall-14"><summary>Which thyroid nodule characteristics indicate fine-needle aspiration (FNA) is required versus not required?</summary>
 
-<strong>FNA abnormal nodes, hypoechoic solid ≥1 cm, iso/hyperechoic ≥1.5 cm</strong> (≥2 cm mixed/spongiform); skip cystic, <1 cm, or hot nodules (benign). (<a href="?chapter=98#p1555">p1555</a>)
+<strong>FNA abnormal nodes, hypoechoic solid ≥1 cm, iso/hyperechoic ≥1.5 cm</strong> (≥2 cm mixed/spongiform); skip cystic, <1 cm, or hot nodules (benign). (<a href="?chapter=98#p1555">p. 1555</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="98s:recall-15"><summary>What is the median survival for anaplastic thyroid carcinoma, why does radioactive iodine fail in medullary thyroid carcinoma, and how is thyroid lymphoma diagnosed and treated?</summary>
 
-<strong>Anaplastic: ~5 months; medullary: C-cells lack sodium-iodide symporter; lymphoma: large-needle or surgical biopsy, radiation plus chemotherapy</strong> (avoid thyroidectomy). (<a href="?chapter=98#p1556">p1556</a>)
+<strong>Anaplastic: ~5 months; medullary: C-cells lack sodium-iodide symporter; lymphoma: large-needle or surgical biopsy, radiation plus chemotherapy</strong> (avoid thyroidectomy). (<a href="?chapter=98#p1556">p. 1556</a>)
 
 </details>
 

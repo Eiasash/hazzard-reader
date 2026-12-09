@@ -281,90 +281,90 @@ Geriatricians must build **geroscience fluency** today to counsel patients accur
 
 <details class="study-self-check" data-check-key="40s:1"><summary>What is the central geroscience hypothesis?</summary>
 
-<strong>Fundamental aging mechanisms</strong> drive multiple chronic diseases and geriatric syndromes; targeting shared pathways could delay several conditions simultaneously and extend healthy life. (p593–p595)
+<strong>Fundamental aging mechanisms</strong> drive multiple chronic diseases and geriatric syndromes; targeting shared pathways could delay several conditions simultaneously and extend healthy life. (pp. 593–595)
 
 </details>
 
 <details class="study-self-check" data-check-key="40s:2"><summary>How do healthspan and lifespan differ as endpoints?</summary>
 
-<strong>Healthspan is healthy life before functional dependence</strong>, whereas lifespan measures total survival (typically median) and can include years with disability. (p594, p599–p600)
+<strong>Healthspan is healthy life before functional dependence</strong>, whereas lifespan measures total survival (typically median) and can include years with disability. (pp. 594, 599–600)
 
 </details>
 
 <details class="study-self-check" data-check-key="40s:3"><summary>Why might one intervention influence several geriatric syndromes?</summary>
 
-<strong>Geriatric syndromes share upstream hallmarks and predisposing factors</strong> (slow chair stands, weak arms, sensory loss, anxiety/depression), though each has distinct precipitants. (p595–p597)
+<strong>Geriatric syndromes share upstream hallmarks and predisposing factors</strong> (slow chair stands, weak arms, sensory loss, anxiety/depression), though each has distinct precipitants. (pp. 595–597)
 
 </details>
 
 <details class="study-self-check" data-check-key="40s:4"><summary>Which processes are included among the interacting hallmarks?</summary>
 
-<strong>Eight interacting pillars</strong>: macromolecular damage, altered metabolism, proteostasis, inflammation, stress adaptation, epigenetics, cellular senescence, and stem cells and regeneration (2023 framework: 12). (p593–p594)
+<strong>Eight interacting pillars</strong>: macromolecular damage, altered metabolism, proteostasis, inflammation, stress adaptation, epigenetics, cellular senescence, and stem cells and regeneration (2023 framework: 12). (pp. 593–594)
 
 </details>
 
 <details class="study-self-check" data-check-key="40s:5"><summary>What did the mouse rapamycin studies establish in their model?</summary>
 
-<strong>Low-dose rapamycin extended lifespan and healthspan</strong> in genetically heterogeneous mice by inhibiting mechanistic target of rapamycin (mTOR). (p597–p598)
+<strong>Low-dose rapamycin extended lifespan and healthspan</strong> in genetically heterogeneous mice by inhibiting mechanistic target of rapamycin (mTOR). (pp. 597–598)
 
 </details>
 
 <details class="study-self-check" data-check-key="40s:6"><summary>What did early human studies of a rapamycin analogue measure?</summary>
 
-<strong>Phase 2a trials measured influenza vaccine, antiviral, and infection outcomes</strong> (not lifespan) in older adults; phase 3 RTB101 missed its primary respiratory endpoint. (p599)
+<strong>Phase 2a trials measured influenza vaccine, antiviral, and infection outcomes</strong> (not lifespan) in older adults; phase 3 RTB101 missed its primary respiratory endpoint. (p. 599)
 
 </details>
 
 <details class="study-self-check" data-check-key="40s:7"><summary>In which population was the early dasatinib–quercetin pilot conducted?</summary>
 
-<strong>Patients with idiopathic pulmonary fibrosis</strong>, a fatal senescence-driven lung disease, joined an open-label intermittent pilot testing safety and feasibility, not routine efficacy. (p599)
+<strong>Patients with idiopathic pulmonary fibrosis</strong>, a fatal senescence-driven lung disease, joined an open-label intermittent pilot testing safety and feasibility, not routine efficacy. (p. 599)
 
 </details>
 
 <details class="study-self-check" data-check-key="40s:8"><summary>What was the dietary intervention studied in CALERIE?</summary>
 
-<strong>2-year randomized 25% calorie restriction</strong> (~12% achieved) in nonobese adults aged 21–51, evaluating cardiometabolic and aging biomarkers rather than survival. (p599, p602)
+<strong>2-year randomized 25% calorie restriction</strong> (~12% achieved) in nonobese adults aged 21–51, evaluating cardiometabolic and aging biomarkers rather than survival. (pp. 599, 602)
 
 </details>
 
 <details class="study-self-check" data-check-key="40s:9"><summary>Which trial design suits recovery after myocardial infarction or surgery?</summary>
 
-<strong>A resilience trial</strong> measures functional rebound and short-term outcomes (30-day survival or length of stay) after a defined acute physiological stressor. (p599–p600)
+<strong>A resilience trial</strong> measures functional rebound and short-term outcomes (30-day survival or length of stay) after a defined acute physiological stressor. (pp. 599–600)
 
 </details>
 
 <details class="study-self-check" data-check-key="40s:10"><summary>Which design suits a goal of postponing several chronic conditions?</summary>
 
-<strong>A healthspan trial</strong> tracks diverse chronic disease accumulation, disability-free survival, and functional outcomes such as gait speed, cognition, and activities of daily living. (p599–p600)
+<strong>A healthspan trial</strong> tracks diverse chronic disease accumulation, disability-free survival, and functional outcomes such as gait speed, cognition, and activities of daily living. (pp. 599–600)
 
 </details>
 
 <details class="study-self-check" data-check-key="40s:11"><summary>Why pay attention to life expectancy and baseline impairment at enrollment?</summary>
 
-<strong>Profound impairment and limited life expectancy risk futility or harm</strong>, whereas ultra-healthy adults yield too few incident events to detect benefit. (p600–p601)
+<strong>Profound impairment and limited life expectancy risk futility or harm</strong>, whereas ultra-healthy adults yield too few incident events to detect benefit. (pp. 600–601)
 
 </details>
 
 <details class="study-self-check" data-check-key="40s:12"><summary>What is a useful role for biomarkers in a geroscience trial?</summary>
 
-<strong>Screening candidates and demonstrating target engagement</strong> over shorter intervals as secondary or tertiary outcomes; proving surrogacy requires mediation evidence within an effective clinical trial. (p600–p602)
+<strong>Screening candidates and demonstrating target engagement</strong> over shorter intervals as secondary or tertiary outcomes; proving surrogacy requires mediation evidence within an effective clinical trial. (pp. 600–602)
 
 </details>
 
 <details class="study-self-check" data-check-key="40s:13"><summary>Why is leukocyte telomere length limited as a clinical measure of aging?</summary>
 
-<strong>Substantial inter-individual and longitudinal variability</strong> limits individual clinical interpretation, despite telomere erosion governing the in vitro Hayflick limit and showing modest population associations. (p602)
+<strong>Substantial inter-individual and longitudinal variability</strong> limits individual clinical interpretation, despite telomere erosion governing the in vitro Hayflick limit and showing modest population associations. (p. 602)
 
 </details>
 
 <details class="study-self-check" data-check-key="40s:14"><summary>What does a methylation clock estimate?</summary>
 
-<strong>Biological age and aging-related risk</strong>, using DNA methylation patterns calibrated to age, phenotypes, or biomarkers; intervention-induced shifts still require clinical outcome validation. (p602)
+<strong>Biological age and aging-related risk</strong>, using DNA methylation patterns calibrated to age, phenotypes, or biomarkers; intervention-induced shifts still require clinical outcome validation. (p. 602)
 
 </details>
 
 <details class="study-self-check" data-check-key="40s:15"><summary>Why might modifying an age-associated pathway have unexpected effects?</summary>
 
-<strong>Hallmarks interact and some changes are adaptive</strong> or consequences, so reversing them without controlled human trials risks net harm in vulnerable older adults. (p602–p603)
+<strong>Hallmarks interact and some changes are adaptive</strong> or consequences, so reversing them without controlled human trials risks net harm in vulnerable older adults. (pp. 602–603)
 
 </details>

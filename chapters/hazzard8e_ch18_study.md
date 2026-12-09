@@ -257,7 +257,7 @@ Burdensome transfers correlate with feeding tubes, ICU stays, and stage IV press
 | >80% | Older adults having ≥1 transition in last 6 months | — |
 | ~1/3 | Older adults having ≥4 transitions in last 6 months | — |
 
-<p class="section-sources">Sources: <a href="?chapter=18#p249">Hazzard p. 249–261</a></p>
+<p class="section-sources">Sources: <a href="?chapter=18#p249">Hazzard pp. 249–261</a></p>
 
 ## Israeli context
 
@@ -276,91 +276,91 @@ Burdensome transfers correlate with feeding tubes, ICU stays, and stage IV press
 
 <details class="study-self-check" data-check-key="18s:1"><summary>What defines transitional care, and what changes hands during a care transition?</summary>
 
-<strong>Actions ensuring continuity across locations or levels transfer clinical responsibility</strong> and care plans across teams, creating high safety risk if broken. (<a href="?chapter=18#p249">p249</a>)
+<strong>Actions ensuring continuity across locations or levels transfer clinical responsibility</strong> and care plans across teams, creating high safety risk if broken. (<a href="?chapter=18#p249">p. 249</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="18s:2"><summary>How frequent are posthospital medication discrepancies, uncommunicated pending labs, and postdischarge adverse events?</summary>
 
-<strong>30%–50% have medication discrepancies, ~1/3 uncommunicated labs (≥10% actionable), and 19% adverse events</strong> within 3 weeks; >50% of avoidable events reflect poor communication. (<a href="?chapter=18#p250">p250</a>)
+<strong>30%–50% have medication discrepancies, ~1/3 uncommunicated labs (≥10% actionable), and 19% adverse events</strong> within 3 weeks; >50% of avoidable events reflect poor communication. (<a href="?chapter=18#p250">p. 250</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="18s:3"><summary>How can poorly matched post-acute placement raise rehospitalization risk in both directions?</summary>
 
-<strong>Under-resourced settings risk deterioration or lost confidence; overly intensive settings trigger rapid step-downs</strong>, occupying scarce beds and adding hazardous handoffs. (<a href="?chapter=18#p251">p251</a>)
+<strong>Under-resourced settings risk deterioration or lost confidence; overly intensive settings trigger rapid step-downs</strong>, occupying scarce beds and adding hazardous handoffs. (<a href="?chapter=18#p251">p. 251</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="18s:4"><summary>Why are last-minute discharge order changes especially hazardous when transferring to a post-acute nursing facility?</summary>
 
-<strong>Facilities may lack on-site pharmacies or supplies and hold conflicting summaries</strong>, causing long delays unless late changes are phoned before transport. (<a href="?chapter=18#p256">p256</a>)
+<strong>Facilities may lack on-site pharmacies or supplies and hold conflicting summaries</strong>, causing long delays unless late changes are phoned before transport. (<a href="?chapter=18#p256">p. 256</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="18s:5"><summary>Which four domains must patient and caregiver empowerment cover before and after discharge?</summary>
 
-<strong>Medication management, follow-up care, worsening red flags, and whom to contact</strong>—reinforced via repeated early postdischarge contacts so patients can act safely. (<a href="?chapter=18#p256">p256</a>)
+<strong>Medication management, follow-up care, worsening red flags, and whom to contact</strong>—reinforced via repeated early postdischarge contacts so patients can act safely. (<a href="?chapter=18#p256">p. 256</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="18s:6"><summary>What distinguishes high-quality discharge education from less-optimal typical care?</summary>
 
-<strong>Tailored, longitudinal teaching with caregiver engagement and observed task performance</strong>, ensuring comprehension unlike overwhelming discharge-day binders or generic satisfaction calls. (<a href="?chapter=18#p256">p256</a>)
+<strong>Tailored, longitudinal teaching with caregiver engagement and observed task performance</strong>, ensuring comprehension unlike overwhelming discharge-day binders or generic satisfaction calls. (<a href="?chapter=18#p256">p. 256</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="18s:7"><summary>What must accompany a pending laboratory test or held chronic medication on a safe discharge summary?</summary>
 
-<strong>Pending test or change rationale, start/stop dates, last dose, responsible reviewer, and contact</strong>—preventing missed results or dropped chronic therapy. (<a href="?chapter=18#p250">p250</a>)
+<strong>Pending test or change rationale, start/stop dates, last dose, responsible reviewer, and contact</strong>—preventing missed results or dropped chronic therapy. (<a href="?chapter=18#p250">p. 250</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="18s:8"><summary>Which three sources and commonly missed product types belong in a preadmission medication history?</summary>
 
-<strong>Patient/caregiver interview, past records, and pharmacy/provider records</strong>; capture nonoral drugs (drops, patches, inhalers, creams, suppositories), OTCs, herbals, vitamins, and supplements to prevent omissions. (<a href="?chapter=18#p257">p257</a>)
+<strong>Patient/caregiver interview, past records, and pharmacy/provider records</strong>; capture nonoral drugs (drops, patches, inhalers, creams, suppositories), OTCs, herbals, vitamins, and supplements to prevent omissions. (<a href="?chapter=18#p257">p. 257</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="18s:9"><summary>What are the five steps of formal medication reconciliation?</summary>
 
-<strong>List current drugs, list prescribed drugs, compare, resolve discrepancies, and communicate/document</strong> the unified list to patient, caregivers, and next team to prevent errors. (<a href="?chapter=18#p257">p257</a>)
+<strong>List current drugs, list prescribed drugs, compare, resolve discrepancies, and communicate/document</strong> the unified list to patient, caregivers, and next team to prevent errors. (<a href="?chapter=18#p257">p. 257</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="18s:10"><summary>What do Coleman's CTI and Naylor's TCM share, and how do their delivery clinicians differ?</summary>
 
-<strong>Both combine prep, home visits, and coaching, cutting rehospitalizations ~1/3</strong>; TCM uses advanced practice nurses; CTI uses nurses, social workers, or community health workers. (<a href="?chapter=18#p258">p258</a>)
+<strong>Both combine prep, home visits, and coaching, cutting rehospitalizations ~1/3</strong>; TCM uses advanced practice nurses; CTI uses nurses, social workers, or community health workers. (<a href="?chapter=18#p258">p. 258</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="18s:11"><summary>How long did rehospitalization reductions persist in CTI and TCM, and what limits their reach?</summary>
 
-<strong>Reductions (~1/3) lasted 180 days (52 weeks in TCM)</strong> via durable self-management despite brief contact, but both require home-visit acceptance and geographic proximity. (<a href="?chapter=18#p258">p258</a>)
+<strong>Reductions (~1/3) lasted 180 days (52 weeks in TCM)</strong> via durable self-management despite brief contact, but both require home-visit acceptance and geographic proximity. (<a href="?chapter=18#p258">p. 258</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="18s:12"><summary>How does C-TraC differ from home-visit transitional care models, and whom does it reach?</summary>
 
-<strong>Low-cost nurse-led phone follow-up replaces home visits, reaching remote, visit-refusing, and cognitively impaired patients</strong> (spaced retrieval), preliminarily cutting 30-day rehospitalizations ~1/3. (<a href="?chapter=18#p258">p258</a>)
+<strong>Low-cost nurse-led phone follow-up replaces home visits, reaching remote, visit-refusing, and cognitively impaired patients</strong> (spaced retrieval), preliminarily cutting 30-day rehospitalizations ~1/3. (<a href="?chapter=18#p258">p. 258</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="18s:13"><summary>What outcomes and study population limit extrapolating Project RED to frail older adults?</summary>
 
-<strong>It reduced 30-day ED and combined utilization, not standalone rehospitalizations, in younger patients (mean age 50)</strong> with limited posthospital support for frail elders. (<a href="?chapter=18#p258">p258</a>)
+<strong>It reduced 30-day ED and combined utilization, not standalone rehospitalizations, in younger patients (mean age 50)</strong> with limited posthospital support for frail elders. (<a href="?chapter=18#p258">p. 258</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="18s:14"><summary>What are the four tools of INTERACT, and what does randomized trial evidence show about implementation?</summary>
 
-<strong>SBAR communication, early warning, transfer review, and transfer form</strong>; RCT training alone did not cut hospitalizations, unlike engaged facilities with embedded NPs (30% drop). (<a href="?chapter=18#p259">p259</a>)
+<strong>SBAR communication, early warning, transfer review, and transfer form</strong>; RCT training alone did not cut hospitalizations, unlike engaged facilities with embedded NPs (30% drop). (<a href="?chapter=18#p259">p. 259</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="18s:15"><summary>What must be addressed during transitions for patients with dementia or nearing the end of life?</summary>
 
-<strong>Relay baseline cognition, triggers, calming strategies; keep familiar cues/caregivers; include mild-moderate patients; counsel bereavement</strong>; spaced retrieval and advance planning may reduce burdensome transitions. (<a href="?chapter=18#p253">p253</a>)
+<strong>Relay baseline cognition, triggers, calming strategies; keep familiar cues/caregivers; include mild-moderate patients; counsel bereavement</strong>; spaced retrieval and advance planning may reduce burdensome transitions. (<a href="?chapter=18#p253">p. 253</a>)
 
 </details>
 

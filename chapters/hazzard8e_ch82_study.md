@@ -402,7 +402,7 @@ Many transplant centers routinely offer transplantation to otherwise healthy old
 | GFR & renal plasma flow trajectory | ~30% stable; bulk (~2/3 on 2022 exam) lose ~10%/decade after 4th decade; 5%–10% accelerated | [p. 1268](?chapter=82#p1268) · 2022 |
 | Creatinine–clearance curve | Hyperbolic (Figure 82-1): steepest <1.5 mg/dL (2020 case: 0.8→1.5 mg/dL drops GFR most) | [p. 1268](?chapter=82#p1268) · 2020 |
 | CKD stages 4–5 & referral | Stage 4: 15–29 mL/min/1.73 m² (refer to nephrology, discuss KRT); Stage 5: <15 or dialysis | [p. 1269](?chapter=82#p1269) |
-| Cockcroft–Gault & Figure 82-1 | [(140 − age) × kg] ÷ (72 × creatinine mg/dL), ×0.85 women (probably overestimates if frail); 70-kg man at 1.0: ~102 (35 y), ~73 (65 y), ~53 mL/min (85 y) | [p. 1268](?chapter=82#p1268) |
+| Cockcroft–Gault & Figure 82-1 | [(140 − age) × kg] ÷ (72 × creatinine mg/dL), ×0.85 women (probably overestimates if frail); 70-kg man at 1.0 (calculated): ≈ 102 (35 y), ≈ 73 (65 y), ≈ 53 mL/min (85 y) | [p. 1268](?chapter=82#p1268) |
 | GFR estimation caveats | MDRD (1999) derived in ages 18–70 (unvalidated if very old/frail; CKD-EPI 2009 more accurate); 24-h CrCl overestimates GFR (tubular secretion) yet more reliable if frail; cystatin C avoids muscle bias | [p. 1268](?chapter=82#p1268), [p. 1269](?chapter=82#p1269) |
 | Hypokalemia workup & dosing | Urine K >40 mmol/L (mEq/L) = renal loss; oral safest; IV 10–20 mmol (mEq), avoid dextrose; give before refeeding, insulin, or bicarbonate | [p. 1270](?chapter=82#p1270) |
 | Hyperkalemia cutoff & alerts | Usually >5.3 mmol/L (mEq/L); up to 10% of inpatients; normal ECG never excludes danger; risk with TMP-SMX + spironolactone, dual RAAS, NSAIDs, diabetes | [p. 1271](?chapter=82#p1271) |
@@ -432,91 +432,91 @@ Past-exam questions linked to this chapter (9):
 
 <details class="study-self-check" data-check-key="82s:recall-1"><summary>How do human kidneys differ from rat kidneys in mass changes with age, and which anatomic region loses the most volume?</summary>
 
-<strong>Human kidneys lose cortical mass after the fourth decade; rat kidneys grow lifelong</strong>, because volume loss relatively spares the medulla. (<a href="?chapter=82#p1267">p1267</a>)
+<strong>Human kidneys lose cortical mass after the fourth decade; rat kidneys grow lifelong</strong>, because volume loss relatively spares the medulla. (<a href="?chapter=82#p1267">p. 1267</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="82s:recall-2"><summary>How do renal blood flow, arteriolar resistance, and GFR change across the older population with normal aging?</summary>
 
-<strong>RBF (600→300 mL/min/1.73 m²) and GFR fall ~10%/decade with rising afferent-efferent resistance</strong>; 30% stay stable and 5–10% decline faster without comorbidity. (<a href="?chapter=82#p1268">p1268</a>)
+<strong>RBF (600→300 mL/min/1.73 m²) and GFR fall ~10%/decade with rising afferent-efferent resistance</strong>; 30% stay stable and 5–10% decline faster without comorbidity. (<a href="?chapter=82#p1268">p. 1268</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="82s:recall-3"><summary>Why should serum creatinine remain constant with normal aging, and what does the shape of the creatinine–clearance curve imply clinically?</summary>
 
-<strong>Creatinine stays stable because muscle loss matches falling GFR</strong>; its steep hyperbolic curve means small early rises (0.8→1.5 mg/dL) signal large clearance drops. (<a href="?chapter=82#p1268">p1268</a>)
+<strong>Creatinine stays stable because muscle loss matches falling GFR</strong>; its steep hyperbolic curve means small early rises (0.8→1.5 mg/dL) signal large clearance drops. (<a href="?chapter=82#p1268">p. 1268</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="82s:recall-4"><summary>What is the main geriatric limitation of the original MDRD formula, and how does current guidance estimate GFR in frail or sarcopenic older adults?</summary>
 
-<strong>Original MDRD (ages 18–70) excluded frail older adults; use eGFRcr-cys</strong> or measured GFR in sarcopenia because creatinine-only eGFR is inaccurate for dosing. (<a href="?chapter=82#p1268">pp1268–1269</a>)
+<strong>Original MDRD (ages 18–70) excluded frail older adults; use eGFRcr-cys</strong> or measured GFR in sarcopenia because creatinine-only eGFR is inaccurate for dosing. (<a href="?chapter=82#p1268">pp. 1268–1269</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="82s:recall-5"><summary>What are the book&#x27;s CKD duration requirement and stage subdivisions for moderately reduced GFR?</summary>
 
-<strong>CKD requires ≥3 months; stage 3A is 45–59 and 3B is 30–44</strong> (total 30–59 mL/min/1.73 m²), separating chronic kidney damage from acute injury. (<a href="?chapter=82#p1269">p1269</a>)
+<strong>CKD requires ≥3 months; stage 3A is 45–59 and 3B is 30–44</strong> (total 30–59 mL/min/1.73 m²), separating chronic kidney damage from acute injury. (<a href="?chapter=82#p1269">p. 1269</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="82s:recall-6"><summary>Why does measured creatinine clearance overestimate GFR, and what marker avoids reduced creatinine production?</summary>
 
-<strong>Proximal tubules actively secrete creatinine; cystatin C avoids falling production</strong> because it does not depend on muscle mass, preventing GFR overestimation. (<a href="?chapter=82#p1269">p1269</a>)
+<strong>Proximal tubules actively secrete creatinine; cystatin C avoids falling production</strong> because it does not depend on muscle mass, preventing GFR overestimation. (<a href="?chapter=82#p1269">p. 1269</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="82s:recall-7"><summary>Is proteinuria a normal feature of human kidney aging, when should a patient be referred to nephrology, and what benign exceptions exist?</summary>
 
-<strong>No; refer at stage 4 CKD (15–29 mL/min/1.73 m²); transient (<1 g/24 h) or orthostatic is benign</strong>; sustained proteinuria warrants workup and dialysis planning. (<a href="?chapter=82#p1269">p1269</a>)
+<strong>No; refer at stage 4 CKD (15–29 mL/min/1.73 m²); transient (<1 g/24 h) or orthostatic is benign</strong>; sustained proteinuria warrants workup and dialysis planning. (<a href="?chapter=82#p1269">p. 1269</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="82s:recall-8"><summary>What tubular changes predispose older adults to acute kidney injury and electrolyte challenges, and how does fractional potassium excretion change as GFR falls?</summary>
 
-<strong>Impaired medullary oxygenation, concentration, and acidification occur; fractional potassium excretion rises less</strong>, because nephron loss and reduced aldosterone response blunt ischemic and electrolyte compensation. (<a href="?chapter=82#p1269">pp1269–1270</a>)
+<strong>Impaired medullary oxygenation, concentration, and acidification occur; fractional potassium excretion rises less</strong>, because nephron loss and reduced aldosterone response blunt ischemic and electrolyte compensation. (<a href="?chapter=82#p1269">pp. 1269–1270</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="82s:recall-9"><summary>What defines hypokalemia, what clinical and ECG findings does it produce, and what spot urine potassium suggests renal wasting?</summary>
 
-<strong>K <3.5 mEq/L; weakness, ileus, arrhythmias, flat T, ST depression, U waves, urine K >40 mEq/L</strong>; replete magnesium because hypomagnesemia prevents correction. (<a href="?chapter=82#p1270">p1270</a>)
+<strong>K <3.5 mEq/L; weakness, ileus, arrhythmias, flat T, ST depression, U waves, urine K >40 mEq/L</strong>; replete magnesium because hypomagnesemia prevents correction. (<a href="?chapter=82#p1270">p. 1270</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="82s:recall-10"><summary>Which therapies can abruptly drop potassium in severely malnourished patients, why avoid dextrose IV fluids in severe hypokalemia, and what is the safest replacement approach?</summary>
 
-<strong>Refeeding, insulin, and bicarbonate drop potassium; avoid dextrose; oral is safest</strong> (or 10–20 mEq IV with rechecks), as dextrose stimulates insulin-driven cellular K shift. (<a href="?chapter=82#p1270">p1270</a>)
+<strong>Refeeding, insulin, and bicarbonate drop potassium; avoid dextrose; oral is safest</strong> (or 10–20 mEq IV with rechecks), as dextrose stimulates insulin-driven cellular K shift. (<a href="?chapter=82#p1270">p. 1270</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="82s:recall-11"><summary>What causes spurious hyperkalemia, why is a normal ECG unreliable in hyperkalemia, and which drug combinations and endocrine disorder deserve special attention?</summary>
 
-<strong>Hemolysis, thrombocytosis, or leukocytosis causes spurious hyperkalemia; watch TMP-SMX plus spironolactone, dual RAAS, and adrenal insufficiency</strong>; normal ECGs mislead because classic changes rarely appear. (<a href="?chapter=82#p1271">p1271</a>)
+<strong>Hemolysis, thrombocytosis, or leukocytosis causes spurious hyperkalemia; watch TMP-SMX plus spironolactone, dual RAAS, and adrenal insufficiency</strong>; normal ECGs mislead because classic changes rarely appear. (<a href="?chapter=82#p1271">p. 1271</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="82s:recall-12"><summary>What does calcium accomplish in severe hyperkalemia, and which treatment removes potassium rather than merely shifting it?</summary>
 
-<strong>Calcium stabilizes myocardium transiently without lowering K; loop diuretics, patiromer, SZC, and dialysis remove it</strong>, whereas insulin and β-agonists only shift potassium intracellularly. (<a href="?chapter=82#p1271">p1271</a>)
+<strong>Calcium stabilizes myocardium transiently without lowering K; loop diuretics, patiromer, SZC, and dialysis remove it</strong>, whereas insulin and β-agonists only shift potassium intracellularly. (<a href="?chapter=82#p1271">p. 1271</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="82s:recall-13"><summary>What drives age-related glomerulosclerosis microscopically, how do tubules and arterioles adapt, and why are older kidneys prone to emboli?</summary>
 
-<strong>Nondividing podocytes detach, causing glomerulosclerosis; tubules hypertrophy with diverticula, shunts preserve medullary flow</strong>, and one-fifth of cardiac output brings high embolic exposure. (<a href="?chapter=82#p1272">p1272</a>)
+<strong>Nondividing podocytes detach, causing glomerulosclerosis; tubules hypertrophy with diverticula, shunts preserve medullary flow</strong>, and one-fifth of cardiac output brings high embolic exposure. (<a href="?chapter=82#p1272">p. 1272</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="82s:recall-14"><summary>What genetic and dietary findings distinguish disease progression from normal renal aging, and what do long-term kidney-donor data show about hyperfiltration?</summary>
 
-<strong>APOL1 drives progression, protein restriction (0.8 g/kg/day) treats uremia not aging, and donors (>20 years) stay stable</strong>, refuting hyperfiltration-driven kidney aging. (<a href="?chapter=82#p1273">p1273</a>)
+<strong>APOL1 drives progression, protein restriction (0.8 g/kg/day) treats uremia not aging, and donors (>20 years) stay stable</strong>, refuting hyperfiltration-driven kidney aging. (<a href="?chapter=82#p1273">p. 1273</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="82s:recall-15"><summary>What mortality and cardiovascular risks accompany dialysis, what are the key pillars of kidney protection, and how do older-donor kidneys compare with staying on dialysis?</summary>
 
-<strong>Dialysis carries 4–5× mortality, 10× CV risk; use SBP <120 mm Hg, RAAS, SGLT2i, finerenone</strong> to preserve function; older-donor transplants beat dialysis. (<a href="?chapter=82#p1275">p1275</a>)
+<strong>Dialysis carries 4–5× mortality, 10× CV risk; use SBP <120 mm Hg, RAAS, SGLT2i, finerenone</strong> to preserve function; older-donor transplants beat dialysis. (<a href="?chapter=82#p1275">p. 1275</a>)
 
 </details>
 

@@ -274,7 +274,7 @@ Older adults vary widely in health status and priorities, making surgical qualit
 | RR 1.8 / 3.0 | Delirium plus major complication: facility discharge and readmission relative risks | — |
 | >98% / ≤14 days/yr | 5-year cancer surgery home time (years 1–4); 50% >14 year 5 | — |
 
-<p class="section-sources">Sources: <a href="?chapter=29#p399">Hazzard p. 399–404</a></p>
+<p class="section-sources">Sources: <a href="?chapter=29#p399">Hazzard pp. 399–404</a></p>
 
 ## Israeli context
 
@@ -291,91 +291,91 @@ No past-exam questions are currently linked to this chapter.
 
 <details class="study-self-check" data-check-key="29s:1"><summary>What should be established before telling an older patient that an operation is likely to be a success?</summary>
 
-<strong>Establish what matters most to the patient</strong> (survival, independence, function, palliation, or forgoing surgery), because success depends on individual goals. (p399, p404)
+<strong>Establish what matters most to the patient</strong> (survival, independence, function, palliation, or forgoing surgery), because success depends on individual goals. (pp. 399, 404)
 
 </details>
 
 <details class="study-self-check" data-check-key="29s:2"><summary>Which traditional surgical outcomes can miss an older patient's main concern?</summary>
 
-<strong>Short stay, few complications, and avoiding 30-day readmission</strong> overlook lasting functional decline, lost independence, and poor quality of life for ≥1 year. (p399)
+<strong>Short stay, few complications, and avoiding 30-day readmission</strong> overlook lasting functional decline, lost independence, and poor quality of life for ≥1 year. (p. 399)
 
 </details>
 
 <details class="study-self-check" data-check-key="29s:3"><summary>An older surgical candidate has an acceptable anesthetic physical-status score. Which domain still requires explicit preoperative assessment?</summary>
 
-<strong>Frailty</strong> still requires assessment because it reflects vulnerability to stressors and predicts morbidity, mortality, prolonged stay, and institutionalization better than age alone. (p399)
+<strong>Frailty</strong> still requires assessment because it reflects vulnerability to stressors and predicts morbidity, mortality, prolonged stay, and institutionalization better than age alone. (p. 399)
 
 </details>
 
 <details class="study-self-check" data-check-key="29s:4"><summary>How should advanced chronological age influence consideration of a high-risk operation?</summary>
 
-<strong>Age alone should not deny surgery</strong>; assess frailty and goals because well-selected older adults benefit even from very high-risk operations. (p399)
+<strong>Age alone should not deny surgery</strong>; assess frailty and goals because well-selected older adults benefit even from very high-risk operations. (p. 399)
 
 </details>
 
 <details class="study-self-check" data-check-key="29s:5"><summary>Which five perioperative geriatric events should a surgical team anticipate in hospitalized older adults?</summary>
 
-<strong>Delirium, dehydration, falls or fractures, failure to thrive, and pressure ulcers</strong>, because risk rises with advancing age and surgical intensity. (p399)
+<strong>Delirium, dehydration, falls or fractures, failure to thrive, and pressure ulcers</strong>, because risk rises with advancing age and surgical intensity. (p. 399)
 
 </details>
 
 <details class="study-self-check" data-check-key="29s:6"><summary>Which outcomes have been associated with geriatric co-management in surgical patients?</summary>
 
-<strong>Shorter stay, fewer complications, and lower mortality</strong>; in >1800 elective cancer surgeries (age ≥75), 90-day mortality fell (4.3% vs 8.9%) despite similar events. (p401)
+<strong>Shorter stay, fewer complications, and lower mortality</strong>; in >1800 elective cancer surgeries (age ≥75), 90-day mortality fell (4.3% vs 8.9%) despite similar events. (p. 401)
 
 </details>
 
 <details class="study-self-check" data-check-key="29s:7"><summary>What changes define loss of independence (LOI) at hospital discharge?</summary>
 
-<strong>ADL decline, mobility drop needing a new aid, or higher care needs</strong> (new home support or nonhome discharge) define overlapping post-hospital functional loss. (p401)
+<strong>ADL decline, mobility drop needing a new aid, or higher care needs</strong> (new home support or nonhome discharge) define overlapping post-hospital functional loss. (p. 401)
 
 </details>
 
 <details class="study-self-check" data-check-key="29s:8"><summary>What proportion of older surgical patients experienced loss of independence at discharge in the geriatric surgery pilot cohort, and how did it vary with age?</summary>
 
-<strong>Common at discharge and rises steeply with age</strong>; overlapping categories mean the composite is neither the sum of components nor permanent nursing-home placement. (p402)
+<strong>Common at discharge and rises steeply with age</strong>; overlapping categories mean the composite is neither the sum of components nor permanent nursing-home placement. (p. 402)
 
 </details>
 
 <details class="study-self-check" data-check-key="29s:9"><summary>How did hospital readmissions unrelated to the index operation affect functional recovery in the SAGES study?</summary>
 
-<strong>Progressively delayed functional recovery over 18 months</strong> (36% had 345 unrelated readmissions), likely via repeated delirium, immobilization, sleep deprivation, malnutrition, and stress. (p401)
+<strong>Progressively delayed functional recovery over 18 months</strong> (36% had 345 unrelated readmissions), likely via repeated delirium, immobilization, sleep deprivation, malnutrition, and stress. (p. 401)
 
 </details>
 
 <details class="study-self-check" data-check-key="29s:10"><summary>In the large inpatient and outpatient frailty cohort, what adverse outcome did increasing frailty predict after outpatient surgery?</summary>
 
-<strong>Unplanned hospital admission</strong>, reflecting vulnerability to surgical stress (whereas inpatient frailty predicted major morbidity, readmission, mortality, and facility discharge). (p400)
+<strong>Unplanned hospital admission</strong>, reflecting vulnerability to surgical stress (whereas inpatient frailty predicted major morbidity, readmission, mortality, and facility discharge). (p. 400)
 
 </details>
 
 <details class="study-self-check" data-check-key="29s:11"><summary>Which common postoperative cognitive complication is substantially preventable with perioperative care adjustments, and by how much?</summary>
 
-<strong>Postoperative delirium, preventable in up to 40% of patients</strong>; it affects up to 50% of older adults yet responds to simple perioperative care adjustments. (p402)
+<strong>Postoperative delirium, preventable in up to 40% of patients</strong>; it affects up to 50% of older adults yet responds to simple perioperative care adjustments. (p. 402)
 
 </details>
 
 <details class="study-self-check" data-check-key="29s:12"><summary>What is the relationship between postoperative delirium and longer-term postoperative cognitive dysfunction (POCD)?</summary>
 
-<strong>Shared risks and co-occurrence, unclear longitudinal link</strong>; delirium predicted 1-month POCD, not 2 or 6 months (neurocognitive disorders: ≤30 days vs ≤12 months). (p402)
+<strong>Shared risks and co-occurrence, unclear longitudinal link</strong>; delirium predicted 1-month POCD, not 2 or 6 months (neurocognitive disorders: ≤30 days vs ≤12 months). (p. 402)
 
 </details>
 
 <details class="study-self-check" data-check-key="29s:13"><summary>Can an older adult report improved quality of life after surgery even after functional decline or a complication?</summary>
 
-<strong>Yes, quality of life can equal or exceed baseline</strong>; after ≥75 cancer surgery, it recovered by 3–6 months despite 24% 1-month ADL decline. (p402)
+<strong>Yes, quality of life can equal or exceed baseline</strong>; after ≥75 cancer surgery, it recovered by 3–6 months despite 24% 1-month ADL decline. (p. 402)
 
 </details>
 
 <details class="study-self-check" data-check-key="29s:14"><summary>What patient-centered information does time at home add to a survival estimate after cancer surgery?</summary>
 
-<strong>Shows survival spent outside institutions</strong>; in >80,000 patients, >98% of 5 years was home, though half had >14 institution days/year by year 5. (p402)
+<strong>Shows survival spent outside institutions</strong>; in >80,000 patients, >98% of 5 years was home, though half had >14 institution days/year by year 5. (p. 402)
 
 </details>
 
 <details class="study-self-check" data-check-key="29s:15"><summary>Which six geriatric preoperative risk factors predict postoperative geriatric outcomes, and which four outcomes do they predict?</summary>
 
-<strong>Predictors: living situation, fall history, mobility aid, cognitive impairment, surrogate consent, palliative care</strong>; outcomes: pressure ulcer, delirium, new mobility aid, and functional decline. (p403)
+<strong>Predictors: living situation, fall history, mobility aid, cognitive impairment, surrogate consent, palliative care</strong>; outcomes: pressure ulcer, delirium, new mobility aid, and functional decline. (p. 403)
 
 </details>
 

@@ -371,7 +371,7 @@ AGS Choosing Wisely Recommendation 8 advises against prescription appetite stimu
 | ~30% (up to 1/3) | Silent aspiration rate in poststroke dysphagia | 2020 |
 | ~1/3 | Advanced dementia patients developing swallowing disorders | 2020 |
 | ≤24 hours | Validated dysphagia screen poststroke before oral intake | — |
-| 90 mL | Bedside water swallow screening test volume | — |
+| ≈ 90 mL (calculated) | Bedside water swallow screening test volume | — |
 | ≤2 seconds | Normal swallow duration | — |
 | >65 years | Age when senescent swallow timing delays appear | — |
 | ≥70 years | Dysphagia age threshold predicting pneumonia readmission | — |
@@ -389,7 +389,7 @@ AGS Choosing Wisely Recommendation 8 advises against prescription appetite stimu
 | 10%–15% | Thymoma prevalence in myasthenia gravis | — |
 | ~2/3 for ≥6 months | Achalasia dysphagia response to botulinum toxin | — |
 
-<p class="section-sources">Sources: <a href="?chapter=31#p437">Hazzard p. 437–451</a></p>
+<p class="section-sources">Sources: <a href="?chapter=31#p437">Hazzard pp. 437–451</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f065ded45c3214b7bc02b061,mcq-f2448541fe026f7c28b9ebe5,mcq-4c3fda6b97055d09bfccf60c,mcq-caa086c8705cdeb3606c5536,mcq-5ca3f594502cdce2347b4070,mcq-1fc7887b9f88109afaaaf18b,mcq-0763892c4fe5cc16609cece1,mcq-bcae0dab35a2e9279066d221">Asked 8x · 2026, 2025, 2023, 2020</a></p>
 
 ## Israeli context
@@ -410,61 +410,61 @@ Past-exam questions linked to this chapter (2):
 
 <details class="study-self-check" data-check-key="31s:1"><summary>What is the prevalence of dysphagia in community-dwelling older adults compared with those in institutions?</summary>
 
-<strong>Near 15% community-dwelling versus over 40% institutionalized</strong>, including assisted living and nursing homes, because residents are less independent. (<a href="?chapter=31#p437">p437</a>)
+<strong>Near 15% community-dwelling versus over 40% institutionalized</strong>, including assisted living and nursing homes, because residents are less independent. (<a href="?chapter=31#p437">p. 437</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="31s:2"><summary>How does the chapter define aspiration and silent aspiration?</summary>
 
-<strong>Aspiration is airway entry below true vocal folds</strong>; silent aspiration lacks overt symptoms because coughing and throat clearing are absent. (<a href="?chapter=31#p438">p438</a>)
+<strong>Aspiration is airway entry below true vocal folds</strong>; silent aspiration lacks overt symptoms because coughing and throat clearing are absent. (<a href="?chapter=31#p438">p. 438</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="31s:3"><summary>Which of the three levels of sphincteric airway closure is the last line of defense against aspiration?</summary>
 
-<strong>Closure of the true vocal folds</strong>, the lowest of three sphincteric levels (after aryepiglottic and false vocal folds). (<a href="?chapter=31#p440">p440</a>)
+<strong>Closure of the true vocal folds</strong>, the lowest of three sphincteric levels (after aryepiglottic and false vocal folds). (<a href="?chapter=31#p440">p. 440</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="31s:4"><summary>Which four criteria must be met for the upper esophageal sphincter to open normally?</summary>
 
-<strong>Muscle relaxation, compliant tissue, hyolaryngeal excursion traction, and bolus pulsion</strong>, opening the sphincter before hypopharyngeal bolus arrival. (<a href="?chapter=31#p441">p441</a>)
+<strong>Muscle relaxation, compliant tissue, hyolaryngeal excursion traction, and bolus pulsion</strong>, opening the sphincter before hypopharyngeal bolus arrival. (<a href="?chapter=31#p441">p. 441</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="31s:5"><summary>Which factors are important risks for aspiration?</summary>
 
-<strong>Altered attention (delirium), impaired oropharyngeal sensation, feeding problems, mechanical ventilation, feeding tubes</strong>, and gastroesophageal/intraesophageal reflux, risking micro- or macroaspiration. (<a href="?chapter=31#p444">p444</a>)
+<strong>Altered attention (delirium), impaired oropharyngeal sensation, feeding problems, mechanical ventilation, feeding tubes</strong>, and gastroesophageal/intraesophageal reflux, risking micro- or macroaspiration. (<a href="?chapter=31#p444">p. 444</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="31s:6"><summary>By which four mechanisms do medications contribute to dysphagia?</summary>
 
-<strong>Xerostomia, reduced peristalsis, delayed neuromuscular responses, and esophageal injury</strong> (e.g. from anticholinergics, calcium channel blockers, nitrates, antipsychotics, or large pills). (<a href="?chapter=31#p446">p446</a>)
+<strong>Xerostomia, reduced peristalsis, delayed neuromuscular responses, and esophageal injury</strong> (e.g. from anticholinergics, calcium channel blockers, nitrates, antipsychotics, or large pills). (<a href="?chapter=31#p446">p. 446</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="31s:7"><summary>How do food consistency and timing distinguish mechanical from neuromuscular esophageal dysphagia, and which antibody test comes first when fatigable chewing and diplopia are present?</summary>
 
-<strong>Solids only suggest mechanical; solids and liquids, neuromuscular; order AChR antibodies first</strong> (intermittent ring, progressive stricture/carcinoma; positive in 85% generalized, 50% ocular MG). (<a href="?chapter=31#p446">p446</a>)
+<strong>Solids only suggest mechanical; solids and liquids, neuromuscular; order AChR antibodies first</strong> (intermittent ring, progressive stricture/carcinoma; positive in 85% generalized, 50% ocular MG). (<a href="?chapter=31#p446">p. 446</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="31s:8"><summary>Why can a bedside (noninstrumental) swallow assessment not rule out aspiration in an older patient?</summary>
 
-<strong>Silent aspiration causes no coughing or throat clearing</strong> due to decreased cognition or sensation; videofluoroscopy or FEES is needed to exclude it. (<a href="?chapter=31#p448">p448</a>)
+<strong>Silent aspiration causes no coughing or throat clearing</strong> due to decreased cognition or sensation; videofluoroscopy or FEES is needed to exclude it. (<a href="?chapter=31#p448">p. 448</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="31s:9"><summary>What is the main visual limitation of fiberoptic endoscopic evaluation of swallowing (FEES), and what are its advantages?</summary>
 
-<strong>The pharyngeal swallow is whited out</strong> by anatomic constriction; advantages are portability, repeatability, real food and fluid, and biofeedback. (<a href="?chapter=31#p449">p449</a>)
+<strong>The pharyngeal swallow is whited out</strong> by anatomic constriction; advantages are portability, repeatability, real food and fluid, and biofeedback. (<a href="?chapter=31#p449">p. 449</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="31s:10"><summary>Which head posture helps a patient with hemiparesis, and what does a 45-degree chin tuck do?</summary>
 
-<strong>Turn head to hemiparetic side; 45-degree chin tuck slows boluses</strong>, routing food through the stronger channel so airway protection precedes arrival. (<a href="?chapter=31#p449">p449</a>)
+<strong>Turn head to hemiparetic side; 45-degree chin tuck slows boluses</strong>, routing food through the stronger channel so airway protection precedes arrival. (<a href="?chapter=31#p449">p. 449</a>)
 
 </details>
 
@@ -488,13 +488,13 @@ Past-exam questions linked to this chapter (2):
 
 <details class="study-self-check" data-check-key="31s:14"><summary>Why does oral hygiene matter in a patient with dysphagia, and what does the chapter advise?</summary>
 
-<strong>Poor oral hygiene increases pneumonia risk</strong> from aspirated saliva even with tubes; advise hygiene several times daily, dental exams, saliva substitutes, alcohol-free products. (<a href="?chapter=31#p451">p451</a>)
+<strong>Poor oral hygiene increases pneumonia risk</strong> from aspirated saliva even with tubes; advise hygiene several times daily, dental exams, saliva substitutes, alcohol-free products. (<a href="?chapter=31#p451">p. 451</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="31s:15"><summary>What risks do nasogastric and gastrostomy tubes carry, and what does the evidence show in advanced dementia?</summary>
 
-<strong>NG risks agitation, nasal/sinus infection; gastrostomy, cellulitis/fasciitis/bacteremia; neither prolongs dementia survival</strong>; both worsen diarrhea and ulcers without stopping aspiration; use careful hand feeding. (<a href="?chapter=31#p444">p444</a>)
+<strong>NG risks agitation, nasal/sinus infection; gastrostomy, cellulitis/fasciitis/bacteremia; neither prolongs dementia survival</strong>; both worsen diarrhea and ulcers without stopping aspiration; use careful hand feeding. (<a href="?chapter=31#p444">p. 444</a>)
 
 </details>
 

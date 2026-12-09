@@ -322,7 +322,7 @@ In Israel, 91.6% of older adults are satisfied with their home and 88.6% with th
 | 5.7% | Older adults forgoing medications due to cost (Israel) | — |
 | 26.6% | Feel lonely occasionally or often (32.2% women vs 19.9% men) | — |
 
-<p class="section-sources">Sources: <a href="?chapter=21#p287">Hazzard p. 287–300</a></p>
+<p class="section-sources">Sources: <a href="?chapter=21#p287">Hazzard pp. 287–300</a></p>
 
 ## Israeli context
 
@@ -348,91 +348,91 @@ No past-exam questions are currently linked to this chapter.
 
 <details class="study-self-check" data-check-key="21s:1"><summary>What four methodological details must a clinician check before applying a patient-survey result?</summary>
 
-<strong>Check eligible population, exact wording, time window, and denominator</strong>, because surveys prompt clinical questions rather than proving diagnoses or drug efficacy. (p287–288, p291–294)
+<strong>Check eligible population, exact wording, time window, and denominator</strong>, because surveys prompt clinical questions rather than proving diagnoses or drug efficacy. (pp. 287–288, 291–294)
 
 </details>
 
 <details class="study-self-check" data-check-key="21s:2"><summary>What clinical mismatch occurs around dementia worry, and what evidence-based prevention advice should replace memory supplements?</summary>
 
-<strong>Worried adults take unproven supplements without discussing prevention</strong>; advise exercise, smoking cessation, and diabetes, hypertension, and hearing care since supplements lack efficacy. (p287–288)
+<strong>Worried adults take unproven supplements without discussing prevention</strong>; advise exercise, smoking cessation, and diabetes, hypertension, and hearing care since supplements lack efficacy. (pp. 287–288)
 
 </details>
 
 <details class="study-self-check" data-check-key="21s:3"><summary>How can care from several prescribers or pharmacies affect medication review?</summary>
 
-<strong>No single list captures the full regimen</strong>, so reconstruct actual intake, supplements, and cost barriers via a pharmacist-led comprehensive medication review. (p288)
+<strong>No single list captures the full regimen</strong>, so reconstruct actual intake, supplements, and cost barriers via a pharmacist-led comprehensive medication review. (p. 288)
 
 </details>
 
 <details class="study-self-check" data-check-key="21s:4"><summary>Why should clinicians ask about leftover antibiotics?</summary>
 
-<strong>Patients often keep leftover pills to reuse or share</strong>, risking interactions, side effects, and antimicrobial resistance; prescribe appropriate quantities and safe disposal. (p288–289)
+<strong>Patients often keep leftover pills to reuse or share</strong>, risking interactions, side effects, and antimicrobial resistance; prescribe appropriate quantities and safe disposal. (pp. 288–289)
 
 </details>
 
 <details class="study-self-check" data-check-key="21s:5"><summary>Which opioid safety topics are often missed compared with dosing frequency?</summary>
 
-<strong>Side effects, dose reduction, addiction, overdose, and storage and disposal</strong>; specify disposal plans clearly because opioids are not first-line for most pain. (p289–290)
+<strong>Side effects, dose reduction, addiction, overdose, and storage and disposal</strong>; specify disposal plans clearly because opioids are not first-line for most pain. (pp. 289–290)
 
 </details>
 
 <details class="study-self-check" data-check-key="21s:6"><summary>What should a clinician distinguish when older patients raise medical cannabis for pain?</summary>
 
-<strong>Distinguish patient beliefs and interest from proven efficacy or safety</strong>, because geriatric safety data remain limited; screen neutrally for specific products and symptoms. (p290)
+<strong>Distinguish patient beliefs and interest from proven efficacy or safety</strong>, because geriatric safety data remain limited; screen neutrally for specific products and symptoms. (p. 290)
 
 </details>
 
 <details class="study-self-check" data-check-key="21s:7"><summary>Why do urinary-leakage survey figures require checking the denominator, and how should clinicians assess severity?</summary>
 
-<strong>Total prevalence denominator differs from symptomatic frequency or bother</strong>; assess practical impact, avoided activities, and goals because frequency alone misses severity. (p291–292)
+<strong>Total prevalence denominator differs from symptomatic frequency or bother</strong>; assess practical impact, avoided activities, and goals because frequency alone misses severity. (pp. 291–292)
 
 </details>
 
 <details class="study-self-check" data-check-key="21s:8"><summary>What commonly keeps older women from raising urinary leakage with a clinician?</summary>
 
-<strong>Mildness, priorities, aging myths, clinician silence, embarrassment, and pessimism</strong> block disclosure; normalize asking because leakage is not inevitable aging. (p291–292)
+<strong>Mildness, priorities, aging myths, clinician silence, embarrassment, and pessimism</strong> block disclosure; normalize asking because leakage is not inevitable aging. (pp. 291–292)
 
 </details>
 
 <details class="study-self-check" data-check-key="21s:9"><summary>What misconception about low-value testing and treatment should clinicians avoid?</summary>
 
-<strong>Do not assume patient demand drives low-value overuse</strong>, as most older adults reject "more is better"; clarify fears and whether results change management. (p292)
+<strong>Do not assume patient demand drives low-value overuse</strong>, as most older adults reject "more is better"; clarify fears and whether results change management. (p. 292)
 
 </details>
 
 <details class="study-self-check" data-check-key="21s:10"><summary>Why distinguish telehealth availability from clinical suitability and digital equity?</summary>
 
-<strong>Availability does not guarantee appropriate virtual care</strong> because of exam, sensory, and privacy limits (internet: 73.7% aged 65+, 64.7% aged 75+); preserve phone access. (p293–294, p300)
+<strong>Availability does not guarantee appropriate virtual care</strong> because of exam, sensory, and privacy limits (internet: 73.7% aged 65+, 64.7% aged 75+); preserve phone access. (pp. 293–294, 300)
 
 </details>
 
 <details class="study-self-check" data-check-key="21s:12"><summary>What are the three categories of everyday ageism, and how many specific forms do they span?</summary>
 
-<strong>Ageist messages, interpersonal interactions, and internalized ageism span 9 forms (2, 5, 2)</strong>; challenge stereotypes so evaluable symptoms are not dismissed as aging. (p294–296)
+<strong>Ageist messages, interpersonal interactions, and internalized ageism span 9 forms (2, 5, 2)</strong>; challenge stereotypes so evaluable symptoms are not dismissed as aging. (pp. 294–296)
 
 </details>
 
 <details class="study-self-check" data-check-key="21s:13"><summary>How is food insecurity defined, and what clinical misconception should clinicians avoid?</summary>
 
-<strong>Financial difficulty accessing food (severe cuts quality or quantity)</strong>; do not assume adequate body weight excludes insecurity, so screen and link meal resources. (p296)
+<strong>Financial difficulty accessing food (severe cuts quality or quantity)</strong>; do not assume adequate body weight excludes insecurity, so screen and link meal resources. (p. 296)
 
 </details>
 
 <details class="study-self-check" data-check-key="21s:14"><summary>Which emergency-preparedness question is critical for electrically powered medical equipment, alongside standard supply planning?</summary>
 
-<strong>Ask if the patient has an alternative power source</strong>, because outages disable vital devices, alongside 7-day supplies, emergency alerts, and an evacuation plan. (p296–297)
+<strong>Ask if the patient has an alternative power source</strong>, because outages disable vital devices, alongside 7-day supplies, emergency alerts, and an evacuation plan. (pp. 296–297)
 
 </details>
 
 <details class="study-self-check" data-check-key="21s:15"><summary>Why must clinicians separate subjective loneliness from living alone or raw contact frequency?</summary>
 
-<strong>Cohabitation or frequent contact does not prevent subjective loneliness</strong> (26.6% aged 65+); ask if relationships feel meaningful and address hearing or mobility barriers. (p298–300)
+<strong>Cohabitation or frequent contact does not prevent subjective loneliness</strong> (26.6% aged 65+); ask if relationships feel meaningful and address hearing or mobility barriers. (pp. 298–300)
 
 </details>
 
 <details class="study-self-check" data-check-key="21s:16"><summary>How do informal advance care planning conversations differ from completed legal documents?</summary>
 
-<strong>Informal talks share preferences; legal documents formalize directives and surrogates</strong>, so facilitate both because barriers stall completion and surrogates must locate documents. (p294–295)
+<strong>Informal talks share preferences; legal documents formalize directives and surrogates</strong>, so facilitate both because barriers stall completion and surrogates must locate documents. (pp. 294–295)
 
 </details>
 

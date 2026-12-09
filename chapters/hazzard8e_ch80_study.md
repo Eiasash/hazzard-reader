@@ -216,7 +216,7 @@ Although healthy lung function declines with age, targeted measures slow acceler
 | >= 65 years (>= 18 lung disease) | PCV20 vaccination age threshold | — |
 | >= 60 years (18–59 if COPD) | RSV vaccination discussion age threshold | — |
 
-<p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard p. 1229–1233</a></p>
+<p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard pp. 1229–1233</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d8222a690714331a4dd2ad76,mcq-b51ad3fe1826ffb8741047b1,mcq-86b262840f3c7de29023078e,mcq-e2505429368dfde81cea15ac,mcq-122d9fc74517c768b3d882c2,mcq-5687d58f50abb0a5affaee3d,mcq-72e3ae0b41e7da23ee8ad9df,mcq-91b98ca785a73e91ef64d8b4">Asked 8x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>
 
 ## Israeli context
@@ -242,91 +242,91 @@ Past-exam questions linked to this chapter (8):
 
 <details class="study-self-check" data-check-key="80s:1"><summary>How does the extracellular matrix of the lung change with aging, and what is the consequence?</summary>
 
-<strong>Elastin falls and rigid collagen rises, reducing elastic recoil</strong> because stiffer lung tissue resists returning to its natural shape. (<a href="?chapter=80#p1230">p1230</a>)
+<strong>Elastin falls and rigid collagen rises, reducing elastic recoil</strong> because stiffer lung tissue resists returning to its natural shape. (<a href="?chapter=80#p1230">p. 1230</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="80s:2"><summary>What happens to airway cilia as the lungs age?</summary>
 
-<strong>Ciliary movement decreases</strong>, reducing clearance of mucus, debris, and pathogens along the conducting airways. (<a href="?chapter=80#p1230">p1230</a>)
+<strong>Ciliary movement decreases</strong>, reducing clearance of mucus, debris, and pathogens along the conducting airways. (<a href="?chapter=80#p1230">p. 1230</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="80s:3"><summary>How do T-cell populations change with aging, and what does this mean for the response to a new infection?</summary>
 
-<strong>Memory T cells rise and naive T cells fall</strong>, impairing new-antigen clearance while increasing innate inflammation and oxidative stress. (<a href="?chapter=80#p1230">p1230</a>)
+<strong>Memory T cells rise and naive T cells fall</strong>, impairing new-antigen clearance while increasing innate inflammation and oxidative stress. (<a href="?chapter=80#p1230">p. 1230</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="80s:4"><summary>What does a persistent senescence-associated secretory phenotype (SASP) do in the aging lung?</summary>
 
-<strong>Persistent SASP drives chronic inflammation and profibrotic processes</strong> from apoptosis-resistant senescent cells, unlike initial wound-healing immunosuppression. (<a href="?chapter=80#p1229">p1229</a>)
+<strong>Persistent SASP drives chronic inflammation and profibrotic processes</strong> from apoptosis-resistant senescent cells, unlike initial wound-healing immunosuppression. (<a href="?chapter=80#p1229">p. 1229</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="80s:5"><summary>What happens to forced expiratory volume in 1 second (FEV1), forced vital capacity (FVC), and their ratio with aging?</summary>
 
-<strong>FEV1, FVC, and FEV1/FVC all decline</strong> because FEV1 drops more from bronchial thickening, smooth-muscle tone, and diaphragm weakness, causing airflow obstruction. (<a href="?chapter=80#p1231">p1231</a>)
+<strong>FEV1, FVC, and FEV1/FVC all decline</strong> because FEV1 drops more from bronchial thickening, smooth-muscle tone, and diaphragm weakness, causing airflow obstruction. (<a href="?chapter=80#p1231">p. 1231</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="80s:6"><summary>Why is forced vital capacity (FVC) reduced in the aging lung, apart from diaphragm weakness?</summary>
 
-<strong>Lost lung elasticity causes premature small-airway closure</strong>, trapping air at maximal exhalation (higher residual volume) and shrinking vital capacity. (<a href="?chapter=80#p1231">p1231</a>)
+<strong>Lost lung elasticity causes premature small-airway closure</strong>, trapping air at maximal exhalation (higher residual volume) and shrinking vital capacity. (<a href="?chapter=80#p1231">p. 1231</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="80s:7"><summary>What happens to total lung capacity (TLC) with aging, and why?</summary>
 
-<strong>TLC remains relatively constant</strong> because weaker inward lung recoil offsets a stiffer, smaller chest wall (vertebral height loss and calcified rib joints). (<a href="?chapter=81#p1237">Chapter 81, p1237–1238</a>)
+<strong>TLC remains relatively constant</strong> because weaker inward lung recoil offsets a stiffer, smaller chest wall (vertebral height loss and calcified rib joints). (<a href="?chapter=81#p1237">Chapter 81, pp. 1237–1238</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="80s:8"><summary>What happens to diffusing capacity for carbon monoxide (DLCO) with aging, and what are the two mechanisms?</summary>
 
-<strong>DLCO declines from capillary destruction and ventilation–perfusion mismatch</strong> as fewer vessels limit uptake and apical stretch shifts air above basal perfusion. (<a href="?chapter=80#p1231">p1231</a>)
+<strong>DLCO declines from capillary destruction and ventilation–perfusion mismatch</strong> as fewer vessels limit uptake and apical stretch shifts air above basal perfusion. (<a href="?chapter=80#p1231">p. 1231</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="80s:9"><summary>How does idiopathic pulmonary fibrosis (IPF) typically present, and what do pulmonary function tests and computed tomography (CT) show?</summary>
 
-<strong>Insidious exertional dyspnea, cough, and bibasal crackles</strong> with reduced TLC/DLCO and usual interstitial pneumonia CT findings (subpleural basal reticulation, honeycombing, traction bronchiectasis). (<a href="?chapter=80#p1231">p1231</a>)
+<strong>Insidious exertional dyspnea, cough, and bibasal crackles</strong> with reduced TLC/DLCO and usual interstitial pneumonia CT findings (subpleural basal reticulation, honeycombing, traction bronchiectasis). (<a href="?chapter=80#p1231">p. 1231</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="80s:10"><summary>What is the mainstay of drug treatment for idiopathic pulmonary fibrosis (IPF), and what does it achieve?</summary>
 
-<strong>Antifibrotics (nintedanib or pirfenidone), not steroids</strong>, slow lung-function restriction progression without reversing existing fibrosis or immediately improving symptoms. (<a href="?chapter=80#p1231">p1231</a>)
+<strong>Antifibrotics (nintedanib or pirfenidone), not steroids</strong>, slow lung-function restriction progression without reversing existing fibrosis or immediately improving symptoms. (<a href="?chapter=80#p1231">p. 1231</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="80s:11"><summary>What are the main side effects of antifibrotic drugs for idiopathic pulmonary fibrosis?</summary>
 
-<strong>Nintedanib diarrhea and pirfenidone nausea/photosensitivity rash</strong> frequently cause gastrointestinal intolerance and discontinuation, requiring individualized antifibrotic therapy. (<a href="?chapter=80#p1231">p1231</a>)
+<strong>Nintedanib diarrhea and pirfenidone nausea/photosensitivity rash</strong> frequently cause gastrointestinal intolerance and discontinuation, requiring individualized antifibrotic therapy. (<a href="?chapter=80#p1231">p. 1231</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="80s:12"><summary>Which pneumococcal vaccines does the chapter name for older patients, and what replaced them in current practice?</summary>
 
-<strong>13-valent and 23-valent vaccines, replaced by PCV20</strong> (one dose at age 65+, or 18+ with risk conditions including chronic lung disease). (<a href="?chapter=80#p1232">p1232</a>)
+<strong>13-valent and 23-valent vaccines, replaced by PCV20</strong> (one dose at age 65+, or 18+ with risk conditions including chronic lung disease). (<a href="?chapter=80#p1232">p. 1232</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="80s:13"><summary>Which two lung-function trajectories can cross the threshold for symptoms in older adults?</summary>
 
-<strong>A reduced early-adult peak or an accelerated decline</strong> from impaired childhood development or accumulated lung insults causes dyspnea, exercise limitation, and death. (<a href="?chapter=80#p1229">p1229</a>)
+<strong>A reduced early-adult peak or an accelerated decline</strong> from impaired childhood development or accumulated lung insults causes dyspnea, exercise limitation, and death. (<a href="?chapter=80#p1229">p. 1229</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="80s:14"><summary>Why are older adults with COVID-19 particularly vulnerable to respiratory failure, disseminated intravascular coagulation, and multiorgan failure?</summary>
 
-<strong>Weak adaptive viral clearance plus excessive innate inflammation</strong> (fewer T/B cells and poor antigen-specific responses) drives diffuse alveolar damage and ARDS. (<a href="?chapter=80#p1231">p1231</a>)
+<strong>Weak adaptive viral clearance plus excessive innate inflammation</strong> (fewer T/B cells and poor antigen-specific responses) drives diffuse alveolar damage and ARDS. (<a href="?chapter=80#p1231">p. 1231</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="80s:15"><summary>Which non-pharmacologic measures and rehabilitation steps protect the aging lung?</summary>
 
-<strong>Avoid tobacco/pollution, maintain weight, treat heart disease/osteoporosis</strong>, give oxygen if hypoxic, and add cardiopulmonary rehabilitation after illness to protect thorax and diaphragm. (<a href="?chapter=80#p1229">p1229</a>)
+<strong>Avoid tobacco/pollution, maintain weight, treat heart disease/osteoporosis</strong>, give oxygen if hypoxic, and add cardiopulmonary rehabilitation after illness to protect thorax and diaphragm. (<a href="?chapter=80#p1229">p. 1229</a>)
 
 </details>
 
