@@ -137,7 +137,7 @@ def steps(page, url):
     settle(page, 300)
     page.locator('.answer-brief').scroll_into_view_if_needed()
     yield ('Check an answer',
-           'Choose an answer in Questions. The result shows the correct choice and the key point. Open Full explanation to read more.',
+           'Choose an answer in Questions. Read the key point, then the explanation for each option.',
            HEIGHT, [box(page, '.answer-brief')], [])
 
     go('?chapter=bank&concepts=1', 1500)

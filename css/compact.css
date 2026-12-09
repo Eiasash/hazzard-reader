@@ -54,8 +54,6 @@ button.tip:active{background:var(--tint)}
 #mcqViewport .mcq-explanation,.sim-page .mcq-explanation{margin:8px 0 0;padding:8px 12px 10px;border:0;border-radius:10px}
 #mcqViewport .mcq-explanation>.mcq-explanation-head{margin-block-end:2px}
 #mcqViewport .mcq-explanation .mcq-explanation-head h2,.sim-page .mcq-explanation .mcq-explanation-head h2{color:var(--muted);font:600 var(--chrome)/1.4 var(--ui)}
-#mcqViewport .mcq-explanation .mcq-option-explanation{margin-block:8px;padding:6px 10px}
-#mcqViewport .mcq-explanation .mcq-option-lead{font-weight:600}
 :is(#mcqViewport,.sim-page) :is(.mcq-ref-bar,.mcq-citations){color:var(--muted);font:var(--secondary-weight,400) var(--chrome)/1.7 var(--ui);overflow-wrap:anywhere}
 #mcqViewport .mcq-explanation p.mcq-ref-bar{margin:8px 0 0;padding-block-start:4px;border-block-start:1px solid var(--rule)}
 #mcqViewport .mcq-citations{margin:0;padding:0 12px;border:0}
@@ -65,7 +63,6 @@ button.tip:active{background:var(--tint)}
 #mcqViewport :is(.mcq-ref-bar,.mcq-citations) a[href]{display:inline!important;min-inline-size:0!important;min-block-size:0!important;padding:10px 1px;margin:0;border:0;background:none;color:var(--accent);font:inherit;text-decoration:none;vertical-align:baseline}
 #mcqViewport :is(.mcq-ref-bar,.mcq-citations) a.mcq-ref-study{font-weight:600}
 #mcqViewport .mcq-ref-links{white-space:normal}
-#mcqViewport .mcq-source-sitting{color:inherit;font:inherit;white-space:nowrap}
 #mcqViewport .mcq-citations .law-question-links{display:flex;flex-wrap:wrap;gap:0 12px;margin:0;font:inherit}
 #mcqViewport .mcq-citations .law-question-links a{border:0;background:none}
 /* Why did you miss it? stays folded and small; chips without boxes, one slim line for the rule. */

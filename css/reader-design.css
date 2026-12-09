@@ -310,6 +310,14 @@ body #panel [data-pane=practice] .practice-due[data-review-link] {
   background:var(--primary-blue)!important;border-color:var(--primary-blue)!important;color:var(--primary-text)!important
 }
 #mcqViewport .question-topline {align-items:center}
+#mcqViewport.question-run :is(.question-topline,.review-session,.sim-tools) {
+  position:sticky;inset-block-start:0;z-index:2;background:var(--page)
+}
+#mcqViewport details.mcq-error-log {padding:0;border:0;margin:.5em 0;color:var(--muted)}
+#mcqViewport details.mcq-error-log>summary {width:fit-content;cursor:pointer}
+#mcqViewport .mcq-error-rule-row {display:grid;gap:.25em;margin:.4em 0;font:400 var(--type-label)/1.4 var(--ui)}
+#mcqViewport .mcq-question-menu a[role=menuitem] {display:flex;align-items:center;min-height:44px;padding-inline:12px;color:var(--ink);text-decoration:none}
+@media(any-pointer:coarse){#readerViewport #mcqViewport .mcq-key-hints {display:none}}
 #mcqViewport .paper-progress:has(~ .mcq-question),#mcqViewport .paper-progress {display:none}
 #mcqViewport .mock-paper-tools:empty {display:none}
 #mcqViewport .mcq-error-rule-row {display:block}
@@ -387,7 +395,6 @@ body #reader .reading-copy .reading-finished [aria-pressed=true],body #reader .r
 
 body #reader .reading-finished button[data-read-toggle] {display:inline-flex!important;flex-direction:row;align-items:center;gap:4px}
 body #flashcardView :is(#flashcardLearnNew,#flashcardReveal[aria-expanded=false],[data-flash-grade=know]:enabled){background:var(--primary-blue)!important;color:var(--primary-text)!important;border-color:var(--primary-blue)}
-body #mcqViewport .mcq-explanation .mcq-option-rationale{margin-inline-start:.25em}
 
 #panel #notebookChapterList .nb-chapter-open:not([hidden]){display:inline-flex;align-items:center;min-height:40px;color:var(--accent);font:600 var(--type-small)/1.4 var(--ui)}
 #panel #notebookChapterList .nb-chapter-preview{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:3px;color:var(--muted);font:400 var(--type-small)/1.4 var(--ui)}
@@ -402,7 +409,7 @@ body #chapterHeader>#readerConnection:not([hidden]) {position:absolute;display:f
 :is(#reader #copy,#panel #notebookChapterList,#panel,#library,#mcqViewport,#statsViewport)
   details:where(.reading-extra,.study-numbers,.study-cram,.study-test,.study-current-practice,.memory-hook,
     .book-section-notes,.read-references,.read-editorial-notes,.library-options,.practice-group,.settings-group,
-    .nb-chapter,.nb-group,.cram-card,.stats-more,.stats-disclosure,.answer-full,.answer-sources,.mock-extra,
+    .nb-chapter,.nb-group,.cram-card,.stats-more,.stats-disclosure,.answer-sources,.mock-extra,
     .sim-result-chapter,.mcq-error-rule-row)>summary {
   position:relative;list-style:none;padding-inline-start:1.35em;
   &::-webkit-details-marker {display:none}

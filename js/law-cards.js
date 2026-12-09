@@ -102,13 +102,14 @@ window.HazzardLawCards = (() => {
       const data = await read();
       if (host.dataset.bankId !== id || !host.querySelector('.mcq-result')) return;
       const citations = host.querySelector('.mcq-citations') || host.querySelector('details.answer-sources');
+      const he = host.querySelector('.mcq-explanation')?.lang === 'he';
       const harrisonCards = data.cards.filter(card => teaches(card) && isHarrisonCard(card) && (card.id === question?.chapter || card.questions.some(q => q.id === id)));
       if (citations) for (const card of harrisonCards.filter(card => !harrisonCards.some(other => other.id === card.id + '-cited-pages'))) {
         if (citations.querySelector('[data-harrison-card="' + card.id + '"]')) continue;
         const line = document.createElement('p'); line.className = 'meta mcq-harrison-study'; line.dataset.harrisonCard = card.id;
         const link = document.createElement('a');
         link.href = sourceURL(card.id, true, true);
-        link.textContent = 'Study: ' + card.title;
+        link.textContent = (he ? 'לקריאה: ' : 'Study: ') + card.title;
         line.append(link); citations.append(line);
       }
       if (studyOnly || host.querySelector('.law-question-links,.mcq-source-text a[data-law-source]')) return;
@@ -119,8 +120,8 @@ window.HazzardLawCards = (() => {
         const isArticle = !!card.articleItem || articleSet.has(card);
         link.href = isArticle ? '?chapter=articles&examBack=1#law-card-' + encodeURIComponent(card.id) : '?chapter=laws&examBack=1#law-card-' + encodeURIComponent(card.id);
         const label=document.createElement('bdi'),title=document.createElement('bdi');
-        label.dir='ltr';label.textContent=card.id.startsWith('valve-')?'Study':card.articleItem?'IMA article '+card.articleItem:card.imaItem?'IMA '+card.imaItem:'Cited source';
-        title.dir='auto';title.textContent=card.title;link.dir='ltr';link.append(label,' · ',title);
+        label.dir=he?'rtl':'ltr';label.textContent=card.id.startsWith('valve-')?(he?'לקריאה':'Study'):card.articleItem?(he?'מאמר הר״י ':'IMA article ')+card.articleItem:card.imaItem?(he?'הר״י ':'IMA ')+card.imaItem:(he?'מקור מצוטט':'Cited source');
+        title.dir='auto';title.textContent=card.title;link.dir=label.dir;link.lang=he?'he':'en';link.append(label,' · ',title);
 
         const base=citations?.querySelector('.mcq-source-text');
         if(base&&!card.articleItem&&!card.imaItem&&!card.id.startsWith('valve-')&&!base.querySelector('a')){
