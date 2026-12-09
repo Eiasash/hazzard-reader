@@ -715,9 +715,9 @@ window.HazzardReading = (() => {
     }
     const references=[...copy.querySelectorAll(':scope>#asked-chapter,:scope>.hams-notes-link')];
     if(opening&&references.length){
-      const fold=disclosure('Chapter sources','reading-sources');
+      const fold=copy.querySelector('details[data-reader-metadata="chapter-sources"]')||disclosure('Chapter sources','reading-sources');
       fold.dataset.readerMetadata='chapter-sources';
-      fold.firstElementChild.insertAdjacentHTML('afterbegin',HazzardIcon('link'));
+      if(!fold.firstElementChild.querySelector('.ic'))fold.firstElementChild.insertAdjacentHTML('afterbegin',HazzardIcon('link'));
       opening.after(fold);fold.append(...references);
     }
     for(const block of copy.querySelectorAll(':scope>.note,:scope>blockquote')){
