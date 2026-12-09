@@ -830,7 +830,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <button class="quiet panel-back" data-panel="tools" id="panelBack" hidden aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">Back to settings</button>
 <p id="highlightStorageStatus" class="meta" role="status" hidden></p>
 <section data-pane="tools" data-title="Settings">
-  <small id="settingsVersion">Version v581</small>
+  <small id="settingsVersion">Version v582</small>
   <div class="settings-controls">
     <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-label="Small" title="Small" aria-pressed="true">A</button><button data-size="medium" aria-label="Medium" title="Medium" aria-pressed="false">A</button><button data-size="large" aria-label="Large" title="Large" aria-pressed="false">A</button></div>
     <span class="settings-label" id="fontLabel">Font</span><div id="fontChoices" role="group" aria-labelledby="fontLabel"><button type="button" data-font="noto" aria-pressed="true">Noto Sans</button><button type="button" data-font="inter" aria-pressed="false">Inter</button></div>
@@ -3693,13 +3693,14 @@ async function searchChapters(){
   const ticket=++searchTicket,rawQuery=$('#chapterSearch').value.trim().toLowerCase(),status=$('#chapterSearchStatus'),results=$('#chapterResults');
   if($('#library').hasAttribute('data-my-notes'))return searchMyNotes(rawQuery,ticket);
   const q=clinicalAliases[HazzardSearchTerms.normalize(rawQuery)] || rawQuery;
+  const words=q.split(/\s+/);
   const lessons=$('#harrisonResults');
   lessons.hidden=true;lessons.open=false;lessons.lastElementChild.replaceChildren();
   const match=HazzardSearchTerms.compile(rawQuery),chapterNumber=match.chapter||(/^\d+$/.test(q)?String(Number(q)):null);
   const passageGroup=$('#chapterPassageGroup'),questionGroup=$('#bankSearchGroup');
   passageGroup.querySelector('.more-passage-results')?.remove();
   results.classList.remove('search-preview');
-  results.replaceChildren();results.hidden=!q;status.hidden=!q;$('#bankSearchResults').replaceChildren();
+  results.replaceChildren();results.hidden=!q;status.hidden=true;status.textContent='';$('#bankSearchResults').replaceChildren();
   passageGroup.open=false;questionGroup.open=false;passageGroup.hidden=questionGroup.hidden=true;questionGroup.ontoggle=null;
   $('#libraryDrugs').href='?chapter=drugs'+(q?'&drugSearch='+encodeURIComponent(q):'');
   const drugMatches=$('#libraryDrugMatches');drugMatches.hidden=true;drugMatches.lastElementChild.replaceChildren();
@@ -3730,7 +3731,7 @@ async function searchChapters(){
   if(q)drugMatches.before(chapterRows);else questionGroup.after(chapterRows);
   $('#noChapters').hidden=true;
   if(!q||chapterNumber){status.hidden=true;if(chapterNumber)$('#noChapters').hidden=titles>0;return;}
-  status.textContent='Searching…';
+  status.textContent='Searching…';status.hidden=false;
   const loadBank=()=>bankSearchIndex().then(rows=>{
     if(ticket!==searchTicket)return {count:0};
     const words=HazzardQuestionSearch.normalize(rawQuery).split(' ');
@@ -3752,10 +3753,13 @@ async function searchChapters(){
     questionGroup.ontoggle=()=>{if(questionGroup.open&&!count)showMatches();};
     return {count:hits.length};
   }).catch(()=>({count:0,failed:true}));
+  const bankSearch=loadBank();
+  const harrisonSearch=HazzardLoadScript('js/law-cards.js').then(()=>HazzardLawCards.searchHarrison(q)).catch(()=>null);
   const ranks=new Map($$('#chapterRows [data-chapter-row]').map((row,i)=>[row.dataset.chapterRow,i]));
   const isStudyId=id=>/^(?:\d+|law)s$/.test(String(id));
   const rank=entry=>ranks.get(baseChapterId(entry.number))??Infinity;
-  const testSections=await readingJSON('data/search-sections.json').catch(()=>({}));
+  const testSections=await readingJSON('data/search-sections.json').catch(()=>null)||{};
+  if(ticket!==searchTicket)return;
   let matched=0;
   function addChapter({entry,blocks,firstBlock=0}){
     if(ticket!==searchTicket)return;
@@ -3763,22 +3767,28 @@ async function searchChapters(){
     const next=[...results.children].find(li=>Number(li.dataset.order)>order)||null;
     let chapterHits=0;
     for(const [i,text] of blocks.entries()){
-      const at=wordStart(text,q);if(at<0)continue;
+      let term=q,at=wordStart(text,q);
+      if(at<0&&words.length>1){
+        const positions=words.map(word=>wordStart(text,word));
+        if(positions.some(pos=>pos<0))continue;
+        at=Math.min(...positions);term=words[positions.indexOf(at)];
+      }
+      if(at<0)continue;
       matched++;if(chapterHits>=3)continue;
-      const lo=Math.max(0,at-65),hi=Math.min(text.length,at+q.length+100),excerpt=text.slice(lo,hi);
+      const lo=Math.max(0,at-65),hi=Math.min(text.length,at+term.length+100),excerpt=text.slice(lo,hi);
       const labelType=(testSections[String(entry.number)]||[]).some(([from,to])=>i+firstBlock>=from&&i+firstBlock<=to)?'Test yourself':isStudyId(entry.number)?'Summary':'Book';
-      const visibleText=cleanSearchSnippet(text),visibleAt=wordStart(visibleText,q);
+      const visibleText=cleanSearchSnippet(text),visibleAt=wordStart(visibleText,term);
       const preview=visibleAt<0?text:visibleText,pos=visibleAt<0?at:visibleAt;
-      const start=Math.max(0,pos-65),end=Math.min(preview.length,pos+q.length+100);
+      const start=Math.max(0,pos-65),end=Math.min(preview.length,pos+term.length+100);
       const li=document.createElement('li'),b=document.createElement('button'),label=document.createElement('strong'),snippet=document.createElement('small');
       label.textContent=labelType+' · '+searchLabel(entry);snippet.dir=snippetDirection(excerpt);
-      snippet.append((start?'…':'')+preview.slice(start,pos));const mark=document.createElement('mark');mark.textContent=preview.slice(pos,pos+q.length);snippet.append(mark,preview.slice(pos+q.length,end)+(end<preview.length?'…':''));
-      b.append(label,snippet);b.onclick=()=>openChapter(entry.number,{hash:'search-'+encodeURIComponent(JSON.stringify({q,excerpt,offset:at-lo}))});li.dataset.order=order;li.append(b);results.insertBefore(li,next);
+      snippet.append((start?'…':'')+preview.slice(start,pos));const mark=document.createElement('mark');mark.textContent=preview.slice(pos,pos+term.length);snippet.append(mark,preview.slice(pos+term.length,end)+(end<preview.length?'…':''));
+      b.append(label,snippet);b.onclick=()=>openChapter(entry.number,{hash:'search-'+encodeURIComponent(JSON.stringify({q:term,excerpt,offset:at-lo}))});li.dataset.order=order;li.append(b);results.insertBefore(li,next);
       chapterHits++;
     }
   }
   let total=null,failed=false;
-  if(window.HazzardBookSearch&&navigator.onLine){
+  if(window.HazzardBookSearch&&navigator.onLine&&(words.length===1||words.every(word=>/^[\p{L}\p{N}\p{M}_]+$/u.test(word)))){
     const ordered=manifestChapters.slice().sort((a,b)=>(rank(a)-rank(b))||(Number(isStudyId(a.number))-Number(isStudyId(b.number))));
     const order=ordered.map(entry=>String(entry.number)),entries=new Map(ordered.map(entry=>[String(entry.number),entry]));
     async function renderPage(offset){
@@ -3811,8 +3821,10 @@ async function searchChapters(){
     chapterArrived=null;failed=!!loaded.failed?.length;
   }
   passageGroup.hidden=!(total??matched);passageGroup.querySelector('summary').textContent='In book and summary text ('+(total??matched)+')';
-  const [,bankResult,harrison] = await Promise.all([drugSearch,loadBank(),HazzardLoadScript('js/law-cards.js').then(()=>HazzardLawCards.searchHarrison(q)).catch(()=>null)]);
+  const bankResult=await bankSearch;
   if(ticket!==searchTicket)return;
+  const problems=[failed?'Some book passages could not be searched.':'',bankResult.failed?'Question search unavailable.':''].filter(Boolean);
+  status.textContent=problems.join(' ');status.hidden=!status.textContent;
   passageGroup.open=!passageGroup.hidden;
   questionGroup.open=!questionGroup.hidden;
   if(results.childElementCount>3){
@@ -3821,6 +3833,8 @@ async function searchChapters(){
     more.onclick=()=>{results.classList.remove('search-preview');more.remove();};
     passageGroup.append(more);
   }
+  const [,harrison]=await Promise.all([drugSearch,harrisonSearch]);
+  if(ticket!==searchTicket)return;
   for(const hit of harrison || []){
     const row=document.createElement('li'),link=document.createElement('a'),label=document.createElement('strong'),snippet=document.createElement('small');
     link.href=hit.href;label.textContent=hit.title;snippet.textContent=hit.text;
@@ -3828,7 +3842,10 @@ async function searchChapters(){
   }
   lessons.hidden=!harrison?.length;
   lessons.firstElementChild.textContent='Harrison lessons ('+(harrison?.length || 0)+')';
-  status.textContent=[failed?'Some book passages could not be searched.':'',bankResult.failed?'Question search unavailable.':'',harrison===null?'Harrison search unavailable.':''].filter(Boolean).join(' ');status.hidden=!status.textContent;
+  if(harrison===null){
+    problems.push('Harrison search unavailable.');
+    status.textContent=problems.join(' ');status.hidden=false;
+  }
   $('#noChapters').hidden=(total??matched)>0||titles>0||bankResult.count>0||!drugMatches.hidden||!lessons.hidden;
 }
 $('#chapterSearch').addEventListener('focus',()=>{
