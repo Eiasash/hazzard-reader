@@ -152,7 +152,7 @@ body #panel[open] [data-pane=tools]:not([hidden]){display:flex;flex-direction:co
 #panel [data-pane=tools]>:is(.settings-appearance,.settings-exam-date,#settingsBackup){
   display:block;margin:0;padding:14px 16px;border:1px solid var(--panel-edge);border-radius:var(--radius);background:var(--surface);color:var(--ink);font:400 var(--type-body)/1.5 var(--ui)
 }
-#panel [data-pane=tools] :is(.settings-label,.settings-exam-date>label){color:var(--ink);font:600 var(--type-body)/1.5 var(--ui)}
+#panel [data-pane=tools] :is(.settings-label,.settings-exam-date>label){color:var(--ink);font:600 var(--type-body)/1.5 var(--ui);white-space:nowrap}
 #panel [data-pane=tools] :is(h2,#settingsBackup>summary){color:var(--ink);font:600 var(--type-heading)/1.4 var(--ui)}
 #panel #settingsBackup:not([open])>:not(summary){display:none!important}
 #panel [data-pane=tools] :is(.settings-controls,.settings-exam-date) :is(small,p[role=status],.meta){font:400 var(--type-small)/1.5 var(--ui)}
