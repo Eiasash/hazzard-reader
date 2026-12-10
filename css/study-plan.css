@@ -36,8 +36,6 @@
 .cram-section{margin:0 0 16px}
 .cram-section h2{font-size:var(--type-body);margin:0 0 6px}
 .cram-section a.primary{display:inline-block;padding:8px 12px;border-radius:var(--radius,8px);text-decoration:none}
-.cram-card{border-block-end:1px solid var(--rule)}
-.cram-card>summary{display:flex;align-items:center;gap:.45em;text-align:start;list-style:none;min-height:44px;min-block-size:44px;cursor:pointer;padding:8px 0;font-family:var(--ui);font-weight:400;overflow-wrap:anywhere;unicode-bidi:plaintext}
 .cram-card[data-cram-chapter]>summary{direction:ltr}
 .cram-card[dir="rtl"]>summary{direction:rtl;text-align:right}
 .cram-card>summary>bdi{min-width:0;text-align:start;unicode-bidi:plaintext}

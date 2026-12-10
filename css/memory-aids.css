@@ -1,7 +1,4 @@
-.memory-aids{direction:ltr;text-align:start;margin:20px 0;border:1px solid var(--rule);border-radius:8px;font:400 var(--type-label)/1.45 var(--ui);overflow-wrap:anywhere}
-.memory-aids>summary{min-height:48px;box-sizing:border-box;padding:12px;font-weight:600;cursor:pointer}
 .memory-aids-body{padding:0 12px 12px}
-.memory-aid{padding:12px 0;border-top:1px solid var(--rule)}
 :is(.reading-copy,.cram-section) .memory-aid h3{font:600 var(--type-control)/1.4 var(--ui);margin:0 0 6px}
 :is(.reading-copy,.cram-section) .memory-aid p{margin:6px 0}
 :is(.reading-copy,.cram-section) .memory-aid-cue{color:var(--ink)}
@@ -10,8 +7,6 @@
 :is(.reading-copy,.cram-section) .memory-aid li{margin:3px 0}
 :is(.reading-copy,.cram-section) .memory-aid-note{font:400 var(--type-label)/1.45 var(--ui)}
 .memory-aids button{min-height:44px}
-.study-cram{direction:ltr;text-align:start;margin:12px 0 16px;border:1px solid var(--rule);border-radius:8px;overflow-wrap:anywhere}
-.study-cram>summary{min-height:44px;box-sizing:border-box;padding:10px 12px;font:600 var(--type-label)/1.45 var(--ui);cursor:pointer}
 .study-cram-body{padding:0 12px 12px}
 .study-cram .cram-numbers{overflow-wrap:anywhere}
 .study-cram .cram-numbers table{display:block;max-width:100%;overflow-x:auto}

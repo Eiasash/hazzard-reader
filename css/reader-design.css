@@ -296,10 +296,6 @@ body #panel [data-pane=practice] .practice-due[data-review-link] {
 body #reader .reading-finished {display:grid;gap:8px;grid-template-columns:1fr}
 body #reader .reading-finished .reading-end-actions {display:flex;gap:12px;justify-content:space-between;align-items:center;width:100%}
 body #reader .reading-finished [data-read-toggle] {justify-self:start;color:var(--muted);min-height:36px}
-body #copy details:is(.reading-extra,.study-cram,.study-numbers,.study-test){padding:0;margin:0;border:0;border-top:1px solid var(--rule);border-radius:0}
-body #copy details:is(.reading-extra,.study-cram,.study-numbers,.study-test)>summary {display:flex;align-items:center;gap:8px;min-height:52px;padding:6px 0;list-style:none}
-body #copy details:is(.reading-extra,.study-cram,.study-numbers,.study-test)>summary::after {content:none}
-body :is(#cramBody,#revisionCards,#dailyMemoryHook) .memory-hook>summary {display:grid!important;gap:2px;list-style:none}
 #copy .hams-notes-link a {display:inline-block;background:var(--soft);border-radius:12px;padding:5px 10px;font:500 var(--type-small)/1.4 var(--ui)}
 body #bottomSlot #appTabs button {position:relative}
 body #bottomSlot #appTabs button .review-due-count {position:absolute;top:0;left:calc(50% + 8px);right:auto;transform:none;margin:0;background:var(--primary-blue)!important;color:white!important;line-height:1.1}
@@ -334,8 +330,6 @@ body #chapterRows,body #panel [data-pane=whatsNew] .release-list {height:auto;ma
 #reader #copy .drug-entry>summary,#reader #copy .drug-links>summary{display:flex;width:100%;max-width:none;align-items:center;min-height:44px;list-style:none;border-block-start:1px solid var(--rule)}
 #reader #copy .drug-entry>summary::after,#reader #copy .drug-links>summary::after{content:none}
 
-body #reader #copy details:is(.reading-extra,.study-numbers,.study-cram)>summary {box-sizing:border-box;margin:0;min-height:52px!important;align-content:center}
-body #reader #copy details:is(.reading-extra,.study-numbers,.study-cram)>summary h2 {margin:0!important;padding:0!important;font:inherit!important}
 body #reader #copy[data-chapter-id=laws] details[data-reading-extra]>summary{direction:rtl;text-align:right}
 
 body #reader .reading-copy .reading-finished [aria-pressed=true],body #reader .reading-finished .reading-toggle {font-size:var(--type-small)}
@@ -379,10 +373,7 @@ body #chapterHeader>#readerConnection:not([hidden]) {position:absolute;display:f
 #copy.drug-index details.drug-entry>summary {padding-inline-start:1.35em;padding-inline-end:0}
 #statsViewport .stats-category>summary {grid-template-columns:minmax(0,1fr) auto auto}
 #mcqViewport .sim-duration>summary,#whatsNewList details>summary {align-content:center;cursor:pointer}
-body #reader #copy details.memory-hook>summary {display:block;padding-inline:8px;list-style:none}
-body #reader #copy .memory-hook .memory-aid-label:not([hidden]) {display:inline}
-body #reader #copy .memory-hook .memory-aid-label:not([hidden])+strong {display:block}
-body #reader #copy details:is(.memory-hook,.reading-sources)>summary::before {
+body #reader #copy details.reading-sources>summary::before {
   display:inline-block;position:static;margin-inline-end:.5em;vertical-align:.18em;
   transform:rotate(var(--fold-angle,-45deg));
 }

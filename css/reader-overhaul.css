@@ -19,12 +19,6 @@
 #copy>h2,#copy.study-v2>h2 {margin:1.45em 0 .58em;padding-top:.78em;border-block-start:1px solid var(--rule);font-weight:600}
 #copy h3 {margin-block:1em .45em;font-weight:600}
 #copy li::marker {color:var(--accent)}
-#copy :is(.reader-guidance,.study-current-practice) {
-  margin-block:1.05em;padding:10px 14px;background:var(--note-bg);color:var(--ink);
-  border:0;border-inline-start:3px solid var(--note-edge);border-radius:0 8px 8px 0;font-style:normal;
-}
-#copy :is(.reader-guidance,.study-current-practice) :is(p,li) {margin-block:.4em}
-#copy .study-current-practice>summary {font-weight:600;color:var(--ink)}
 #copy .study-current-practice .note {border:0;background:transparent;padding:0}
 #copy .clinical-sources>summary,#copy .read-references>summary {min-block-size:44px;cursor:pointer;align-content:center;color:var(--accent)}
 #copy .read-references {border-block:1px solid var(--rule);margin-block:1.5em .8em}
@@ -115,7 +109,6 @@ body.keyboard-open #findBar #findText {flex:1 1 64px;min-width:0;height:44px;pad
 body.keyboard-open #findBar #findClose,body.keyboard-open #findBar #findPrevious,body.keyboard-open #findBar #findNext {flex:0 0 44px;padding:0}
 body.keyboard-open #findBar .find-actions {flex:0 0 auto;display:inline-flex;align-items:center;gap:2px}
 body.keyboard-open #findBar #findCount {flex:none;padding:0 2px;font-size:var(--type-small);white-space:nowrap}
-body.keyboard-open #findBar #findAll {flex:none;padding:2px 4px;font-size:var(--type-small);white-space:nowrap}
 body.finding.keyboard-open #reader {padding-top:104px}
 #readerSectionOutline .reader-section-link {padding:9px 5px;font:600 var(--type-control)/1.4 var(--ui)}
 #readerSectionOutline .reader-section-link bdi,.section-picker-list .reader-section-link bdi {min-width:0;overflow-wrap:break-word}

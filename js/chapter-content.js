@@ -410,7 +410,7 @@ function presentHeadingCase(copy,chapter){
 function findFirstBookProse(copy){
   const firstPage=copy.querySelector('a.pg[data-page]');
   for(const el of copy.children){
-    if(el.matches('h1,[data-reader-metadata],.read-highlight-tip,.read-editorial-notes,.front-practice-note,.note,.read-opening-page-source,.printed-mark-legend'))continue;
+    if(el.matches('h1,[data-reader-metadata],.read-editorial-notes,.front-practice-note,.note,.read-opening-page-source,.printed-mark-legend'))continue;
     if(el.matches('h2,h3'))return el;
     if(!el.matches('p'))continue;
     if(firstPage&&(el.compareDocumentPosition(firstPage)&Node.DOCUMENT_POSITION_FOLLOWING))continue;

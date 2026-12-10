@@ -205,7 +205,7 @@ body.flashcards-open #chapterHeader .flash-header{display:flex!important;align-i
 #flashcardView #flashcardAnswer summary{min-height:44px;align-content:center;cursor:pointer}
 .study-page{display:flex;flex-direction:column}
 .study-group[data-study-continuation]>summary{display:none}
-.study-group>summary,.study-current-practice>summary,.study-practice-reference{min-height:44px;align-content:center;cursor:pointer;color:var(--accent);font:600 var(--type-control)/1.3 var(--ui)}
+.study-practice-reference{min-height:44px;align-content:center;cursor:pointer;color:var(--accent);font:600 var(--type-control)/1.3 var(--ui)}
 
 #copy.study-page>.eyebrow:not(:has([data-marked])){display:none}
 #copy.study-page>h1{margin-block:0 .35em}
@@ -299,7 +299,6 @@ body.nav-page-open #readerViewport,body.nav-page-open #library,body.nav-page-ope
 #copy.study-v2>h3{font-size:var(--type-body);margin:.8em 0 .2em}
 #copy.study-v2>p{margin:.25em 0 .6em}
 .study-v2 .study-memory{border-inline-start:2px solid var(--accent);padding-inline-start:.65em}
-.study-v2 .study-current-practice{margin:0 0 .6em}
 .study-numbers{margin:1em 0 .2em;padding:.1em .9em;background:var(--surface);border-inline-start:3px solid var(--accent)}
 .study-numbers[open]{padding-block-end:.6em}
 .study-numbers h2,.study-test h2{font-size:var(--type-heading);line-height:1.25;margin:0}
@@ -471,8 +470,6 @@ body:has(#mcqViewport .mcq-docked-actions:not([hidden])) #fastScroll { bottom: c
 #panel .nb-result-chapter { display: block; margin: 4px 1px 0; color: var(--accent); font: 600 var(--type-label)/1.3 var(--ui); }
 
 /* Keep front-of-chapter opening compact so first book paragraph appears on arrival. */
-#copy .read-highlight-tip { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-block:2px 6px; padding:4px 8px; border:1px solid var(--rule); border-radius:8px; background:var(--surface); font:400 var(--type-label)/1.3 var(--ui); color:var(--muted); }
-#copy .read-highlight-tip button { min-height:44px; padding:2px 6px; margin-block:-4px; }
 #copy h1.chapter-canonical-title { margin-block-end: .4em; }
 #copy .chapter-byline { margin-block: 0 4px; font-size: var(--type-label); color: var(--muted); }
 
