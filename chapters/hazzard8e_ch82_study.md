@@ -392,16 +392,16 @@ Many transplant centers routinely offer transplantation to otherwise healthy old
 | Renal blood flow & resistance | Falls ~10%/decade (600→300 mL/min/1.73 m² by 9th decade); afferent and efferent resistance rise | [p. 1268](?chapter=82#p1268) · 2024, 2022, 2020 |
 | Kidney mass & cortex | Declines after 4th decade, chiefly cortex with relative medullary sparing | [p. 1271](?chapter=82#p1271) · 2024, 2022, 2020 |
 | Hypokalemia cutoff & rate | Serum K <3.5 mmol/L (mEq/L); up to 5% of older adults, 21% of inpatients | [p. 1270](?chapter=82#p1270) · 2024, 2023 |
-| Glomerulosclerosis by age | Starts 4th decade; present in all autopsies without known renal disease by age 50 | [p. 1272](?chapter=82#p1272) · 2023 |
-| Living donor follow-up | >20 years without accelerated GFR decline (refutes hyperfiltration as aging) | [p. 1274](?chapter=82#p1274) · 2023 |
+| Glomerulosclerosis by age | Typically starts 4th decade; present in all examined autopsies without known renal disease by age 50 | [p. 1272](?chapter=82#p1272) · 2023 |
+| Living donor follow-up | >20 years without accelerated renal function decline despite hypertrophy (challenges hyperfiltration hypothesis) | [p. 1274](?chapter=82#p1274) · 2023 |
 | GFR & renal plasma flow trajectory | ~30% stable; bulk (~2/3 on 2022 exam) lose ~10%/decade after 4th decade; 5%–10% accelerated | [p. 1268](?chapter=82#p1268) · 2022 |
 | Creatinine–clearance curve | Hyperbolic (Figure 82-1): steepest <1.5 mg/dL (2020 case: 0.8→1.5 mg/dL drops GFR most) | [p. 1268](?chapter=82#p1268) · 2020 |
 | CKD stages 4–5 & referral | Stage 4: 15–29 mL/min/1.73 m² (refer to nephrology, discuss KRT); Stage 5: <15 or dialysis | [p. 1269](?chapter=82#p1269) |
 | Cockcroft–Gault & Figure 82-1 | [(140 − age) × kg] ÷ (72 × creatinine mg/dL), ×0.85 women (probably overestimates if frail); 70-kg man at 1.0 (calculated): ≈ 102 (35 y), ≈ 73 (65 y), ≈ 53 mL/min (85 y) | [p. 1268](?chapter=82#p1268) |
 | GFR estimation caveats | MDRD (1999) derived in ages 18–70 (unvalidated if very old/frail; CKD-EPI 2009 more accurate); 24-h CrCl overestimates GFR (tubular secretion) yet more reliable if frail; cystatin C avoids muscle bias | [p. 1268](?chapter=82#p1268), [p. 1269](?chapter=82#p1269) |
-| Hypokalemia workup & dosing | Urine K >40 mmol/L (mEq/L) = renal loss; oral safest; IV 10–20 mmol (mEq), avoid dextrose; give before refeeding, insulin, or bicarbonate | [p. 1270](?chapter=82#p1270) |
+| Hypokalemia workup & dosing | Isolated urine K >40 mmol/L (mEq/L) suggests renal loss; oral safest; IV 10–20 mmol (mEq), consider avoiding dextrose in severe hypokalemia; start when refeeding, aggressive insulin, or aggressive bicarbonate is anticipated | [p. 1270](?chapter=82#p1270) |
 | Hyperkalemia cutoff & alerts | Usually >5.3 mmol/L (mEq/L); up to 10% of inpatients; normal ECG never excludes danger; risk with TMP-SMX + spironolactone, dual RAAS, NSAIDs, diabetes | [p. 1271](?chapter=82#p1271) |
-| Hyperkalemia 3-step therapy | 1) IV calcium gluconate (immediate, no K drop); 2) IV insulin (fastest, <15 min), beta-agonists, bicarbonate if acidotic; 3) Loop diuretics, sodium polystyrene sulfonate, or dialysis | [p. 1271](?chapter=82#p1271) |
+| Hyperkalemia 3-step therapy | 1) IV calcium gluconate (immediate, no K drop); 2) IV insulin (fastest, within 15 min), inhaled beta-agonists, IV bicarbonate if metabolic acidosis; 3) Loop diuretics, sodium polystyrene sulfonate, or dialysis | [p. 1271](?chapter=82#p1271) |
 | Baseline nephrons | ~1 million per young kidney; no postnatal nephrogenesis | [p. 1271](?chapter=82#p1271) |
 | Renal blood share & emboli | One-fifth of circulating volume/min; suspect emboli with vascular disease and rapid decline | [p. 1273](?chapter=82#p1273) |
 | APOL1 & family KRT risk | 9× risk in recent African ancestry with hypertension, diabetes, or lupus plus first-degree relative on KRT | [p. 1273](?chapter=82#p1273) |

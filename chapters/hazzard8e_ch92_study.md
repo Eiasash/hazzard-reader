@@ -312,18 +312,18 @@ Pair every molecular result with physiological reserve and treatment goals. An a
 | ≥80 years | Nearly one-third of all CRC cases diagnosed at this age | 2025 |
 | 68 / 72 years | Median age at CRC diagnosis in men (68) and women (72) | 2025 |
 | 70 years | Median age at pancreatic cancer presentation | 2023 |
-| 6% / 45% | Pancreatic resection mortality (6%) and major morbidity (45%) over age 70 | 2023 |
+| 6% / 45% | Pancreatic resection mortality (6%) and major complications (45%) in one selected >70 series | 2023 |
 | 0.4–0.5%/year | Annual progression rate from Barrett esophagus to esophageal adenocarcinoma | 2021 |
-| 5–10 years | Adenoma-to-carcinoma lag; skip CRC screening if life expectancy shorter | — |
+| 5–10 years | Adenoma-to-carcinoma lag; consider stopping CRC screening if life expectancy shorter | — |
 | 50–74 years | Average-risk annual FIT CRC screening range; colonoscopy if positive | — |
 | ≥12 lymph nodes | Minimum nodes examined in colon resection to avoid understaging | — |
 | 3 vs 6 months | Stage III colon adjuvant chemotherapy duration; weigh oxaliplatin neuropathy | — |
-| ≥65 years | Women receiving anal chemoradiation face threefold pelvic fracture risk | — |
+| ≥65 years | Women receiving anal chemoradiation can face threefold pelvic fracture risk | — |
 | ~10% | Pancreatic cancer patients carrying germline variant; offer genetic testing | — |
-| ≤3 cm | Small HCC; resection and ablation match 5-year survival (74.6% vs 70.4%) | — |
+| ≤3 cm | Small HCC (≤3 nodules, <80 y in SURF); resection and ablation match 5-y OS (74.6% vs 70.4%) | — |
 | 7.1% vs 2.3% | Bevacizumab arterial thrombosis rate ≥65 years (17.9% if prior thrombosis) | — |
 | 16.5 vs 8.2 mo | Pembrolizumab vs chemo PFS in MSI-H CRC (22% vs 66% toxicity) | — |
-| 300 mg twice daily | Olaparib maintenance after ≥16 weeks platinum in BRCA-mutated pancreatic cancer | — |
+| 300 mg twice daily | Olaparib maintenance after ≥16 weeks platinum in germline BRCA-mutated metastatic pancreatic cancer | — |
 | Chronic reflux esophagitis | Drives esophageal adenocarcinoma via Barrett esophagus, unlike squamous carcinoma | 2021 |
 
 <p class="section-sources">Sources: <a href="?chapter=92#p1435">Hazzard pp. 1435–1452</a></p>

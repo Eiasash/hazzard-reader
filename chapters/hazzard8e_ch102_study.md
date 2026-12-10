@@ -350,14 +350,14 @@ no: For lumbar spinal stenosis or mechanical back pain, continue PT, cautious an
 
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
-| Neurogenic vs vascular claudication | Neurogenic: variable distance, eases 15 min to over hours (worse treadmill, eases bicycle); vascular: fixed distance, ≤10 min standing still (persists both) | [p. 1632](?chapter=102#p1632), [p. 1636](?chapter=102#p1636), Chapter 78 [p. 1209](?chapter=78#p1209), [p. 1210](?chapter=78#p1210) · 2026 |
+| Neurogenic vs vascular claudication | Neurogenic: variable distance, often eases 15 min to over hours (worse treadmill, eases bicycle); vascular: fixed distance, ≤10 min standing still (persists both) | [p. 1632](?chapter=102#p1632), [p. 1636](?chapter=102#p1636), Chapter 78 [p. 1209](?chapter=78#p1209), [p. 1210](?chapter=78#p1210) · 2026 |
 | American College of Radiology (ACR) red-flag duration | >6 wk (2 wk of isolated pain alone is not a red flag) | [p. 1636](?chapter=102#p1636) · 2024 |
 | Symptomatic vertebral compression fractures (VCFs) | Only ~30%–40% symptomatic (slow mid/upper thoracic often asymptomatic) | [p. 1631](?chapter=102#p1631) · 2024 |
 | Asymptomatic lumbar MRI (>60 yr) | One study: 93% degenerative disc disease, 36% herniated nucleus pulposus, 21% spinal stenosis | [p. 1636](?chapter=102#p1636) · 2021 |
 | Asymptomatic lumbar MRI (all adults) | One study: 36% normal (52% bulge ≥1 level, 27% protrusion); another: 56% annular tears | [p. 1636](?chapter=102#p1636) · 2021 |
 | Low back pain (LBP) prevalence | 27%–86% across studies; Israeli study: 44% (age 70), 58% (age 77) | [p. 1629](?chapter=102#p1629) |
 | LBP duration classes | Acute <4 wk; subacute 4–12 wk; chronic >3 mo (some >6 mo); episodic | [p. 1630](?chapter=102#p1630) |
-| Spinal tumor pain | >4 wk, progressive, nonpositional, usually nocturnal, constitutional signs | [p. 1631](?chapter=102#p1631) |
+| Spinal tumor pain | >4 wk, usually progressive and nocturnal, often nonpositional, constitutional symptoms | [p. 1630](?chapter=102#p1630), [p. 1631](?chapter=102#p1631) |
 | Spinal infection MRI | Contrast and noncontrast MRI of entire neural axis; rest-unrelieved pain | [p. 1631](?chapter=102#p1631) |
 | VCF recovery and refracture | Resolves in 4–6 wk; studies suggest >20% refracture within 5 yr | [p. 1631](?chapter=102#p1631) |
 | Sacral insufficiency fracture | Usually resolves in 4–6 wk; ~50% fall history; MRI or computed tomography (CT) if films negative | [p. 1631](?chapter=102#p1631) |
@@ -368,11 +368,11 @@ no: For lumbar spinal stenosis or mechanical back pain, continue PT, cautious an
 | Normal supine passive hip motion | Abduction 40°, flexion >100°, external rotation 50°–60°, internal rotation 20° | [p. 1634](?chapter=102#p1634) |
 | Retropulsed bone emergency | Abrupt pain + new focal deficits (sensory loss, weakness, clonus) warrants urgent MRI or CT | [p. 1635](?chapter=102#p1635) |
 | Other ACR systemic red flags | Age >70 yr; significant or mild (>50 yr) trauma; fever, weight loss, cancer, immunosuppression (diabetes), progressive deficits, intravenous drug use | [p. 1636](?chapter=102#p1636) |
-| Asymptomatic lumbar MRI (>65 yr) | 100% disc degeneration and desiccation, 83% bulge, 38% facet degeneration | [p. 1636](?chapter=102#p1636) |
+| Asymptomatic lumbar MRI (>65 yr) | One study: 100% disc degeneration and desiccation, 83% bulge, 38% facet degeneration | [p. 1636](?chapter=102#p1636) |
 | Nonpharmacologic trial duration | Nearly all trials <6 mo (long-term efficacy inadequately defined) | [p. 1637](?chapter=102#p1637) |
-| Spinal manipulation exclusions | Stenosis, grade ≥2 spondylolisthesis, scoliosis >20°, osteoporosis, prior fracture, systemic or cognitive illness | [p. 1637](?chapter=102#p1637), [p. 1638](?chapter=102#p1638) |
+| Spinal manipulation trial exclusions | Studies often exclude stenosis, grade ≥2 spondylolisthesis, scoliosis >20°, osteoporosis, prior vertebral fracture, systemic, psychiatric, or cognitive illness | [p. 1637](?chapter=102#p1637), [p. 1638](?chapter=102#p1638) |
 | Acute VCF calcitonin and vertebroplasty | Calcitonin 2–4 wk may add acute analgesia; nonrandomized vertebroplasty: no 6-wk or 6–12-mo gain | [p. 1638](?chapter=102#p1638) |
-| Epidural steroid injection (stenosis) | Used >50 yr; 400-adult trial: minimal or no short-term gain vs lidocaine alone | [p. 1639](?chapter=102#p1639) |
+| Epidural steroid injection (stenosis) | Used >50 yr (for sciatica); 400-older-adult trial: minimal or no short-term gain vs lidocaine alone | [p. 1639](?chapter=102#p1639) |
 | Stenosis surgery outcomes | Spine Patient Outcomes Research Trial (SPORT): better 3 mo–2 yr, 52% crossover by 8 yr; Maine study: no gain >10 yr | [p. 1639](?chapter=102#p1639) |
 | Decompression complications | 1.8%–18% rate; best outcomes with good baseline health, low cardiovascular comorbidity | [p. 1639](?chapter=102#p1639) |
 

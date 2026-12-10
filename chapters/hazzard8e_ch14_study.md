@@ -351,11 +351,8 @@ no: Disseminate to early adopters with explicit eligibility and outcomes using P
 | ≥70 years | Outpatient STRIDE fall-injury trial (negative primary outcome: HR 0.92) | — |
 | ≥65 years | GRACE low-income home care and Gerofit group exercise eligibility | — |
 | 12 protocols; ≤30 days | GRACE standardized care protocols; 85% team review within 30 days | — |
-| ≥55 years | Integrated capitated day-center eligibility (nursing-home level; ~50% dementia) | — |
-| ≥2 chronic; ≥2 ADLs | Independence at Home eligibility plus prior 12-month admission and rehab | — |
-| 24–72 hours | Independence at Home first post-discharge home visit window | — |
-| 7% vs. 23% | Hospital at Home 30-day readmissions (daily visits; 38% lower cost) | — |
-| 10 visits / 5 months | CAPABLE 3-member home team cap; 30% ADL reduction (RR 0.70) | — |
+| 7% vs. 23% | Hospital at Home 30-day readmissions in 1 small RCT (n = 91; 38% lower acute cost) | — |
+| ≤10 visits / 5 months | CAPABLE 3-member home team cap; 30% ADL disability reduction (RR 0.70) | — |
 | ≥1 call / 4 months | UCLA dementia care NP contact; benefit 58% patients, 63% caregivers | — |
 | 6 practices | Long-term program sustainability steps (include patient on advisory committee) | — |
 | 4 pillars | Project ECHO dissemination: technology, best practices, case learning, outcome tracking | — |

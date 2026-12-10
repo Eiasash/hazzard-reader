@@ -170,7 +170,7 @@ Traffic Ordinance §12B requires reporting patients aged 16 or older to the Medi
 | 5 specialties | Guardianship certificate: geriatrics, psychiatry, neurology, family, internal medicine | 2021 |
 | 4 elements | Malpractice proof (preponderance): duty, breach, damage, causation | — |
 | 5 questions | Functional capacity assessment domains (decision- and time-specific) | — |
-| 3 physicians | Signatures allowing emergency treatment without patient or surrogate consent | — |
+| 3 physicians | Approval for First Schedule emergency treatment without consent, unless urgency prevents it (Patient's Rights Law §15(3)) | — |
 | 5 exceptions | Confidentiality exceptions (third-party danger, mandatory reporting, court order) | — |
 | 8 proof sources | Sources establishing standard of care in malpractice claims | — |
 | Continuous oxygen | Chronic driving-impairing condition or sudden-incapacitation risk requiring Medical Institute for Road Safety report | 2026 |

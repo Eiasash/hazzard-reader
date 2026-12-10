@@ -422,21 +422,21 @@ Equally important, integrative care meant **restraint and deprescribing** rather
 | 1.8 g/day × 2 yr | OMEMI fish oil post-MI trial; no event reduction | — |
 | 840 mg/day × 5 yr | VITAL omega-3 trial; no primary CV or cancer benefit | — |
 | 100–600 mg/day (30 d–3 mo) | CoQ10 range easing statin muscle symptoms in trials | — |
-| 100 mg TID × 2 yr | Q-SYMBIO CoQ10 adjunct cutting MACE in HFrEF (not HFpEF) | — |
+| 100 mg TID × 2 yr | Q-SYMBIO CoQ10 adjunct cutting MACE in moderate-to-severe HFrEF | — |
 | 240 mg/day × 22–24+ wk | *Ginkgo* EGb761 (24% flavonoids, 6% terpenes); bleeding caution | — |
 | < 2% | Mild skin, GI, or headache events with *Ginkgo* | — |
-| 800 IU/day | Vitamin E α-tocopherol for biopsy-proven nondiabetic NASH only | — |
+| 800 IU/day | Vitamin E α-tocopherol recommended for biopsy-proven nondiabetic NASH | — |
 | 800 mg/day | Chondroitin hand-OA trial dose (2019 conditional exception only) | — |
 | 200–1,600 mg/day divided | SAM-e on empty stomach; screen for bipolar mania | — |
 | 0.3–2 mg IR (max 9–10 mg) | Melatonin 1 h pre-bed (endogenous peak 2–4 am) | — |
-| 300–900 mg (0.8% valerenic) | Valerian 30 min–2 h pre-bed; needs weeks; liver caution | — |
+| 300–900 mg (0.8% valerenic) | Valerian 30 min–2 h pre-bed; needs weeks; caution in severe liver disease | — |
 | 20 mg (1 mg 27-deoxyactein) | Black cohosh Remifemin 1–2×/day; unknown safety > 6 mo | — |
-| 160 mg BID × 8 wk | Saw palmetto trial (Permixon 320 mg/day); no PSA effect | — |
+| 160 mg BID × 8 wk | Saw palmetto trial (Permixon 320 mg/day); likely no PSA effect | — |
 | 1–3×/wk × 8–24 wk | Yoga trials; avoid inversions in HTN/glaucoma (flexion fracture risk) | — |
-| 27% | Yoga adverse-event rate (more orthostasis above age 70 yr) | — |
-| 20%–45% (58% vs stretching) | Tai chi fall reduction; community classes 2×/wk × 3–6 mo | — |
-| 8 wk; −7 / −4 mm Hg | MBSR program; BP reduction notable above age 70 yr | — |
-| ≥ 6 mo | Duration of cancer-anxiety relief with meditation-based interventions | — |
+| 27% | Yoga adverse-event rate in 1 study (fewer events overall, more orthostasis > 70 yr) | — |
+| 20%–45% (58% vs stretching) | Tai chi fall reduction (58% in 1 high-risk 24-wk study); community classes 2×/wk × 3–6 mo | — |
+| 8 wk; −7 / −4 mm Hg | MBSR duration; meditation BP reduction in hypertension (striking > 70 yr) | — |
+| ≥ 6 mo | Post-intervention cancer-anxiety reduction associated with mindfulness-based interventions (1 meta-analysis) | — |
 | 12 wk (vs 36 wk) | SMT + exercise eases neck pain; 36 wk adds no disability gain | — |
 | 12–15 sessions / 6–8 wk | Acupuncture course for chronic musculoskeletal, headache, and OA pain | — |
 | ~25% lead; ~50% mercury | Tested Ayurvedic supplements with high heavy-metal contamination | — |

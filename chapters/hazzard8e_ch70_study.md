@@ -255,11 +255,11 @@ In Israel, end-of-life decisions follow the **Dying Patient Law (2005)**. The la
 | ≤6 months | Hospice prognosis eligibility (and Dying Patient Law cutoff) | — |
 | ≤2 weeks | Final-stage prognosis cutoff (Israeli Dying Patient Law) | — |
 | 5 years | Advance directives validity period (Israeli Dying Patient Law) | — |
-| 6 disciplines, 24/7 | Home-based palliative team and round-the-clock access | — |
+| 6 disciplines, 24/7 | Ideal home-based palliative team and round-the-clock access | — |
 | 18 days | Median hospice stay (>50% enrolled ≤30d; 28% die ≤7d) | — |
 | ~40% | Two-year mortality in completely homebound older adults | — |
 | ~5% | Sickest older adults targeted by palliative and geriatric care | — |
-| ≥80 years | Age group facing missed goals talks and dementia-only referrals | — |
+| ≥80 years | More likely referred for dementia and less often included in goals talks (impaired capacity) | — |
 
 <p class="section-sources">Sources: <a href="?chapter=70#p1077">Hazzard pp. 1077–1086</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a4591cf08e389264496b6571">Asked 1x · 2024</a></p>

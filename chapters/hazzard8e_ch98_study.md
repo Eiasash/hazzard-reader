@@ -320,7 +320,7 @@ no: Perform ultrasound-guided FNA if nodule meets size and risk criteria -> if F
 | Normal aging TSH upper limit (ages 20–29 vs ≥80) | 3.6 vs 7.5 mIU/L (free T4 and TBG unchanged; autoantibodies rise) | [p. 1554](?chapter=98#p1554), [p. 1546](?chapter=98#p1546) · 2026, 2024 |
 | Myxedema coma levothyroxine dose | 200–400 μg initial load, then 75–100 μg/day (after IV hydrocortisone) | [p. 1553](?chapter=98#p1553) · 2025, 2020 |
 | Overt hypothyroidism TSH target (age >80) | Toward upper normal limit, up to 4–6 mU/L | [p. 1552](?chapter=98#p1552) · 2025 |
-| Levothyroxine starting & titration dose (≥65 years / cardiac) | 25–50 μg/day start; ≤25 μg steps (12 μg >75–100 μg); full <1.6 μg/kg/day (IV 75%) | [p. 1552](?chapter=98#p1552) · 2025 |
+| Levothyroxine starting & titration dose (≥65 years / cardiac) | 25–50 μg/day start; ≤25 μg steps (12 μg >75–100 μg); usual full <1.6 μg/kg/day (IV 75%) | [p. 1552](?chapter=98#p1552) · 2025 |
 | Levothyroxine TSH recheck interval | 6 weeks (older adults may need 7–8 weeks); yearly once stable | [p. 1552](?chapter=98#p1552) · 2025 |
 | Hyperthyroidism ≥50% & apathetic signs (≥70 vs ≤50 years) | Tachycardia 71% vs 96%, fatigue 56%, weight loss 50%; higher: apathy 41% vs 25%, anorexia 32% vs 4%, confusion 16% vs 0%, constipation 15% vs 0% | [p. 1549](?chapter=98#p1549) · 2023 |
 | Hyperthyroidism blunted signs (≥70 vs ≤50 years) | Sweating 24% vs 95%, heat intolerance 15% vs 92%, diarrhea 18% vs 43% | [p. 1549](?chapter=98#p1549) · 2023 |

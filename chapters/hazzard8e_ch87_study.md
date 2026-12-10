@@ -50,7 +50,7 @@ Female excess equalizes after age 80. In long-term care, 50% to 74% of residents
 
 ### Clinical focus and exam trap
 
-**Weekly stool frequency does not change with normal aging.** Only 1% to 7% of community adults pass two or fewer stools weekly, suggesting slow-transit constipation. Among older adults reporting constipation, over half go daily and under 10% pass two or fewer stools weekly.
+**Weekly stool frequency does not change with normal aging.** Only 1% to 7% of community adults pass two or fewer stools weekly, suggesting slow-transit constipation. Among community-dwelling older adults reporting constipation, over half go daily and under 10% pass two or fewer stools weekly.
 
 Asking only about frequency misses most cases because difficult evacuation dominates complaints. Always ask directly about straining, stool consistency, and rectal outlet delay. Review daily laxative users objectively.
 
@@ -537,27 +537,27 @@ no: Hard impaction: clear firm rectal impaction manually plus tap-water enemas (
 | Neostigmine (Ogilvie syndrome) | 1–2 mg intravenous or subcutaneous after excluding obstruction | [Ch. 84, p. 1311](?chapter=84#p1311) · 2025, 2022 |
 | Polyethylene glycol (PEG) evidence | Level 1 in adults (lactulose, psyllium Level 2; senna, bisacodyl poor) | [p. 1372](?chapter=87#p1372) · 2024 |
 | Black coffee motility effect | Rises in rectosigmoid within 4 min in young healthy volunteers | [p. 1360](?chapter=87#p1360) · 2024 |
-| Ogilvie cecal diameter | ≥10 cm with rectal air (mortality approaching 30%, 3% perforation) | [p. 1362](?chapter=87#p1362), [Ch. 84, p. 1311](?chapter=84#p1311) · 2024 |
+| Ogilvie cecal diameter | ≥10 cm with rectal air (in-hospital mortality approaching 30%, 3% perforation in one series) | [p. 1362](?chapter=87#p1362), [Ch. 84, p. 1310](?chapter=84#p1310), [Ch. 84, p. 1311](?chapter=84#p1311) · 2024 |
 | Constipation criteria (Table 87-1) | ≥2 of 6 features (>25% occasions, ≥12 wk/12 mo); Bristol types 1–2 | [p. 1354](?chapter=87#p1354) |
-| Community prevalence | 26% women, 16% men ≥65 yr (34%, 26% ≥84 yr; equalizes >80 yr) | [p. 1354](?chapter=87#p1354), [p. 1355](?chapter=87#p1355) |
-| Weekly bowel frequency | Unchanged with aging; 1%–7% pass ≤2/wk (<10% of constipated elders) | [p. 1355](?chapter=87#p1355) |
+| Community prevalence | Self-reported: 26% women, 16% men ≥65 yr in one study (34%, 26% ≥84 yr; tends to equalize >80 yr) | [p. 1354](?chapter=87#p1354), [p. 1355](?chapter=87#p1355) |
+| Weekly bowel frequency | Unchanged with aging; 1%–7% community adults pass ≤2/wk (<10% of community constipated elders) | [p. 1355](?chapter=87#p1355) |
 | Care-home use & screening | 50%–74% daily laxatives (76% inpatients); ask ≥65 yr, screen ≥8th decade, care homes every 1–3 mo | [p. 1355](?chapter=87#p1355), [p. 1372](?chapter=87#p1372) |
-| Total gut transit & stool water | Normal <72 h vs 4–9 d (6 to >14 d bedbound); normal stool water 75% | [p. 1356](?chapter=87#p1356) |
-| Anorectal dysfunction cut-offs | Dysmotility 14% contractions (one study); dyssynergia <20% relaxation; descent <4 cm | [p. 1357](?chapter=87#p1357), [p. 1358](?chapter=87#p1358), [p. 1365](?chapter=87#p1365) |
+| Total gut transit & stool water | Normal <72 h vs 4–9 d constipated (6 to >14 d institutionalized/bedbound); normal stool water 75% | [p. 1356](?chapter=87#p1356) |
+| Anorectal dysfunction cut-offs | Dysmotility 14% contractions (one study); dyssynergia <20% relaxation; normal perineal descent <4 cm | [p. 1357](?chapter=87#p1357), [p. 1358](?chapter=87#p1358), [p. 1365](?chapter=87#p1365) |
 | Expulsion & transit tests | Balloon normal 1–5 min; Hinton ≤5/24 markers day 5; scintigraphy 48 h | [p. 1368](?chapter=87#p1368) |
 | Radiograph diameters | Chronic megacolon >6.5 cm, rectum >4 cm; mechanical megacolon ≥12 cm | [p. 1365](?chapter=87#p1365), [Ch. 84, p. 1310](?chapter=84#p1310) |
 | Colonoscopy yield (≥80 yr) | Not indicated alone; 2% without bleeding vs 12% with bleeding (400 exams) | [p. 1368](?chapter=87#p1368) |
-| Drug & iron limits | ≥5 drugs; oral iron >325 mg/d adds toxicity; metoclopramide ≤12 wk continuously | [p. 1359](?chapter=87#p1359), [p. 1361](?chapter=87#p1361) |
-| Secondary disease rates | Parkinson disease 59% (60% dyssynergia), stroke rehab 60%, type 2 diabetes 56%, hemodialysis 63% | [p. 1360](?chapter=87#p1360), [p. 1361](?chapter=87#p1361) |
+| Drug & iron limits | ≥5 drugs; oral iron sulfate >325 mg/d may add GI toxicity; metoclopramide ≤12 wk continuously | [p. 1359](?chapter=87#p1359), [p. 1361](?chapter=87#p1361) |
+| Secondary disease rates | Parkinson clinic 59% (60% dyssynergia), stroke rehab 60%, type 2 diabetes outpatients 56%, hemodialysis 63% (single studies) | [p. 1360](?chapter=87#p1360), [p. 1361](?chapter=87#p1361) |
 | Overflow fecal incontinence | 52% of chronic care-home incontinence in one study (94% resolved if adherent) | [p. 1361](?chapter=87#p1361) |
-| Urinary retention (women ≥65 yr) | 4-fold risk (ultrasound postvoid residual >100 mL; 4-mo therapy 85 to 30 mL) | [p. 1362](?chapter=87#p1362) |
+| Urinary retention (hospitalized women ≥65 yr) | 4-fold risk in one study (ultrasound postvoid residual >100 mL; 4-mo cohort therapy: mean 85 to 30 mL) | [p. 1362](?chapter=87#p1362) |
 | Fiber & fluid targets | Fiber 20–35 g/d (start 3–4 g/d); fluids 1.5–2 L/d (+2 × 240 mL helped care homes) | [p. 1370](?chapter=87#p1370) |
 | Biofeedback (dyssynergia) | 80% vs 22% laxatives (70% vs 23% diazepam; 4.6 vs 2.8 complete/wk); not feasible in significant cognitive impairment | [p. 1371](?chapter=87#p1371) |
 | Bulk laxatives (psyllium) | 5 mL up to 3×/d (polycarbophil 2–4 tablets/d); +1.4 stools/wk (impaction if dry) | [p. 1373](?chapter=87#p1373), [p. 1375](?chapter=87#p1375) |
 | Stimulants (senna, bisacodyl) | Senna 20 mg/d safe >80 yr (8–12 h); bisacodyl 5–10 mg oral ≤3×/wk | [p. 1372](?chapter=87#p1372), [p. 1373](?chapter=87#p1373) |
 | Osmotics (lactulose, sorbitol) | 15–30 mL 1–2×/d (24–48 h; lactulose +1.9 stools/wk); goal ≥3 stools/wk | [p. 1373](?chapter=87#p1373), [p. 1376](?chapter=87#p1376), [p. 1378](?chapter=87#p1378) |
 | PEG dosing & disimpaction | 0.5–2 sachets/d maintenance; 1 L (8 sachets)/d × 3 d = 89% disimpaction | [p. 1376](?chapter=87#p1376), [p. 1378](?chapter=87#p1378) |
-| Suppositories & enemas | Insert ~2.5 cm (5–45 min); tap water 500 mL; oil enema first in obstruction | [p. 1367](?chapter=87#p1367), [p. 1374](?chapter=87#p1374), [p. 1378](?chapter=87#p1378) |
+| Suppositories & enemas | Insert ~2.5 cm (5–45 min); tap water 500 mL; oil enema first in obstruction | [p. 1367](?chapter=87#p1367), [p. 1374](?chapter=87#p1374), [p. 1377](?chapter=87#p1377), [p. 1378](?chapter=87#p1378) |
 
 <p class="section-sources">Sources: <a href="?chapter=87#p1353">Hazzard pp. 1353–1380</a>; <a href="?chapter=84#p1310">Ch. 84, pp. 1310–1311</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a106c2e93b7ced5d12e16004,mcq-811bbe2e4f19b983c1f44c2d,mcq-c35e64bb9f1ba0dc91fc878d,mcq-98debcd301b2d91929e937da,mcq-6830feff40ac5bbc0903e834,mcq-4e388b7f6e0adb26bcb83894,mcq-da57058ee45d9336a52750e4,mcq-9ae66d685bd288df1e1dae42,mcq-0b3a1e91eb40ee076419243b,mcq-0b0784b75b4373eb612a632d,mcq-e4acb3e9acd387f3ab55774a,mcq-4aa2c99dfcccf398fd3aa8c9,mcq-a7ce378a3066d828eaecb394,mcq-9569f2b9b5070fcbd3eb7175">Asked 14x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

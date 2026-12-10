@@ -272,11 +272,11 @@ AABB transfusion cutoff in general population | 7 | p. 1480
 | Ferritin <100 ng/mL; TSAT <40% | Iron threshold in nondialysis CKD after excluding B12 and folate | 2022 |
 | Hb <13 g/dL (men); <12 g/dL (women) | WHO anemia cutoff; normal aging alone does not lower hemoglobin | — |
 | Ferritin <45 ng/mL | Iron deficiency (<100 ng/mL or TSAT <20% in inflammation); bidirectional endoscopy | — |
-| 30–80 mg/day | Elemental oral iron; alternate days (hepcidin rises 24 h) | — |
+| 30–80 mg/day | Elemental oral iron; alternate days (hepcidin rises up to 24 h) | — |
 | Hb <7 g/dL; <8 g/dL | Red-cell transfusion threshold: general vs ischemia; avoid asymptomatic hemolysis | — |
 | 34%–44% | Older-adult anemia classified as unexplained anemia of elderly (UAE) | — |
 | VAF ≥2% | CHIP threshold (≥4% X-linked males); 10-fold myeloid malignancy risk | — |
-| 15% (70s); 20% (90s) | CHIP prevalence by decade; baseline lymphopenia affects 25% of elderly | — |
+| 15% (70s); 20% (90s) | CHIP prevalence by decade; baseline lymphopenia affects ~25% of elderly | — |
 
 <p class="section-sources">Sources: <a href="?chapter=94#p1473">Hazzard pp. 1473–1480</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5967f5970f29d909cde6fe19,mcq-e3641c7ad953ca3a3d403746,mcq-b64b2a93425c5569d9a155e6,mcq-e8b485ecde3675dc9786a734">Asked 4x · 2024, 2022, 2020</a></p>

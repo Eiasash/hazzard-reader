@@ -199,19 +199,16 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| 3–4 years | Irreducible biological floor of female survival advantage | — |
+| ~3–4 years | Likely irreducible biological floor of female survival advantage | — |
 | Age 10; age 35 | Mortality nadir at 10; log-linear Gompertz climb from 35 | — |
 | ~8 years | Mortality doubling interval from age 50 in both sexes | — |
-| ~8 years later | Later first myocardial infarction in women; worsens post-infarct survival | — |
+| ~8 years later | Average later first myocardial infarction in women; lower post-infarct survival (probably due to older age) | — |
 | ≤5% | Industrialized-population deaths occurring before age 50 | — |
-| 150 / 200 / 350 | Women per 100 men surviving to ages 80, 90, 100 | — |
-| 95% | Validated supercentenarians (age ≥110 years) who are women | — |
-| 2.0 / 1.6 / 1.4 / 1.0 | Male-to-female death ratios: accidents, heart disease, cancer, stroke | — |
-| 209 vs 130 per 100,000 | Male vs female heart-disease rates masked by 24% vs 22% share | — |
+| ~150 / 200 / ~350 | Women per 100 men surviving to ages 80, 90, 100 (Sweden example; nearly 350 at 100) | — |
+| ~95% | Validated supercentenarians (age ≥110 years) who are women | — |
 | 3.5 vs ~12 years | Sweden vs Russia longevity sex gap (behavior and alcohol effect) | — |
-| 7.5 years | Stabilized Japan sex gap; widest male excess at ages 60–80 | — |
-| Age >80 | Age when Alzheimer disease mortality diverges between sexes | — |
-| 0.8 to 1.6 | Diabetes male-to-female death ratio shift (diagnostic/attribution change) | — |
+| ~7.5 years | Stabilized Japan sex gap; widest male excess at ages 60–80 | — |
+| Age >80 | Age when Alzheimer disease prevalence diverges between sexes (European studies) | — |
 
 <p class="section-sources">Sources: <a href="?chapter=5#p83">Hazzard pp. 83–93</a></p>
 

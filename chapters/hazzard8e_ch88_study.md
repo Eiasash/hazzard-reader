@@ -404,9 +404,9 @@ Caregivers are often older themselves. Nearly **40%** report comorbidities and f
 | 60%–70% / >50% | ADT PSA normalization (60–70%) and measurable regression (>50%) | 2022 |
 | **~10 y / >10 y** | Screening time to benefit: breast/CRC (~10 y), PSA (>10 y) | 2022 |
 | 0.4%–0.5%/year | Annual progression of Barrett esophagus to esophageal adenocarcinoma | 2021 |
-| 2.5-fold (<65 y) | Prostate cancer risk with 1 first-degree relative (more if <65 y) | 2020 |
+| 2.5-fold | Prostate cancer risk with 1 first-degree relative (greatest if relative <65 y) | 2020 |
 | ~10% | Hereditary prostate cancers (BRCA1/2, HOXB13, ATM) | 2020 |
-| <5 years | Life expectancy where routine cancer screening causes net harm | — |
+| <5 years | Life expectancy where routine cancer screening is unlikely to benefit and may cause net harm | — |
 | G8 ≤14 / 17 | Positive brief screen needing full CGA (2–3 min) | — |
 | GFI ≥4 / 15 | Groningen Frailty Indicator positive screen needing full CGA | — |
 | VES-13 ≥3 / 10 | Vulnerable Elders Survey positive screen needing full CGA | — |
@@ -422,7 +422,7 @@ Caregivers are often older themselves. Nearly **40%** report comorbidities and f
 | Up to 50% | Delirium incidence in allogeneic HSCT recipients | — |
 | ~5 months (book: "upwards of 5 months") | Reported overall survival improvement that routine early symptom assessment and intervention can achieve in cancer care without changing anticancer therapy | — |
 | 50%–90% / 60%–70% | Cancer pain prevalence: advanced disease vs active treatment | — |
-| 1 in 3 | Hospitalized older cancer patients dying in severe pain (HELP) | — |
+| 1 in 3 | Hospitalized older patients dying in severe pain (HELP study) | — |
 | 40%–90% / 19%–80% | Cancer fatigue prevalence: during treatment vs post-treatment | — |
 | Nearly 40% | Older cancer caregivers with comorbidities and fair/poor health | — |
 | Haloperidol (D₂) | Non-obstructive cancer nausea refractory to ondansetron and metoclopramide | 2024 |

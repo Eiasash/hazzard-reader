@@ -321,7 +321,7 @@ Cardiovascular aging lowers the threshold for overt disorders even when some fin
 | Senile cardiac amyloid | >90% of hearts >90 years (uncommon <60 years); heavy infiltration causes heart failure (HF) | [p. 1117](?chapter=73#p1117) · 2023 |
 | Physiologic valvular regurgitation | 90% of apparently healthy adults by age 80 (aortic earliest, greatest); trivial or mild, central, age-normal leaflets | [p. 1120](?chapter=73#p1120) · 2022, 2021 |
 | Myocyte lipofuscin | Up to 10% of very old myocyte volume | [p. 1116](?chapter=73#p1116) |
-| Body and epicardial fat | Total fat peaks ages 60–75; right ventricular (RV)/AV-groove fat mimics pericardial effusion | [p. 1117](?chapter=73#p1117), [p. 1118](?chapter=73#p1118) |
+| Body and epicardial fat | Total fat typically peaks ages 60–75; right ventricular (RV)/AV-groove fat superficially mimics pericardial effusion | [p. 1117](?chapter=73#p1117), [p. 1118](?chapter=73#p1118) |
 | Sigmoid basal septum | May reflect hypertension; confounds hypertrophic cardiomyopathy | [p. 1119](?chapter=73#p1119) |
 | Aortic valve sclerosis | 26% in Cardiovascular Health Study (CHS); 1.5-fold cardiovascular mortality (no significant obstruction) | [p. 1119](?chapter=73#p1119) |
 | Calcific aortic stenosis and severe aortic regurgitation (AR) | Statins do not slow stenosis; age is strongest risk for isolated severe AR (both disease) | [p. 1119](?chapter=73#p1119), [p. 1120](?chapter=73#p1120) |
@@ -331,13 +331,13 @@ Cardiovascular aging lowers the threshold for overt disorders even when some fin
 | Resting heart rate (HR) and LV ejection fraction (LVEF) | Unchanged in health; flat (men) or mildly lower (women) exercise LVEF can be normal | [p. 1121](?chapter=73#p1121), [p. 1123](?chapter=73#p1123), [p. 1127](?chapter=73#p1127) |
 | Max and intrinsic HR | Max HR 208 − (0.7 × age) beats/min; intrinsic falls 5–6 beats/min/decade (nears resting by age 80) | [p. 1121](?chapter=73#p1121) |
 | Sympathomimetic HR surge | +25 beats/min in young males vs ≤10 beats/min older | [p. 1122](?chapter=73#p1122) |
-| Benign ectopy (screened healthy) | Atrial premature beats up to 88% (24 hours, no 10-year risk); exercise ventricular ectopy >50% (>80 years) | [p. 1122](?chapter=73#p1122) |
+| Benign ectopy (screened healthy) | Atrial premature beats up to 88% (24 hours, no 10-year risk); isolated exercise ventricular ectopy >50% (>80 years) | [p. 1122](?chapter=73#p1122) |
 | Diastolic filling and fourth heart sound (S4) | Delayed relaxation and S4 (>75 years) can be normal; pseudonormal or restrictive is disease | [p. 1123](?chapter=73#p1123) |
-| Diastolic lifestyle modification | Caloric restriction (5 years) aids diastole; weight loss cuts filling pressure ~20%; ≤2 years training aids middle-aged stiffness | [p. 1123](?chapter=73#p1123) |
+| Diastolic lifestyle modification | Caloric restriction (5 years) aids diastole; intentional weight loss cuts filling pressure ~20%; ≤2 years training aids middle-aged stiffness | [p. 1123](?chapter=73#p1123) |
 | Wall-motion abnormalities | Always abnormal (unexpected in 0.4% women, 0.5% men without coronary heart disease in CHS) | [p. 1124](?chapter=73#p1124) |
 | HF prevalence | >10% in older adults; HF with preserved ejection fraction (HFpEF) predominates | [p. 1125](?chapter=73#p1125) |
 | Maximal oxygen consumption (VO₂max) | Falls ~3%–8%/decade (3%–6% to age 40, >20% >70 years; ~40% ages 20–76) | [p. 1125](?chapter=73#p1125) |
-| Aortic impedance & pulse pressure | Aortic impedance rises and pulse pressure widens with arterial stiffening; PR, QRS, and QT prolong | [p. 1121](?chapter=73#p1121), [p. 1130](?chapter=73#p1130) · 2025, 2022, 2021 |
+| Aortic impedance & pulse pressure | Aortic impedance rises and pulse pressure widens with arterial stiffening; PR, QRS, and QT prolong | [p. 1121](?chapter=73#p1121), [p. 1131](?chapter=73#p1131) · 2025, 2022, 2021 |
 
 <p class="section-sources">Sources: <a href="?chapter=73#p1116">Hazzard pp. 1116–1131</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9cd512aa5d4da9861ca5104a,mcq-f6a934085589d01c76d9730c,mcq-16df878cdfb1631a3395a00d,mcq-d852902c476364b525be2fb0,mcq-f121837cfb50e262575eef98,mcq-658204486ccbe771d799fa34,mcq-5eb797ed9d3cec22b634c30d">Asked 7x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

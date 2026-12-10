@@ -310,11 +310,11 @@ Near the end of life, **active nonintervention** is appropriate for asymptomatic
 | 5% BID × 2–6 wk | Topical 5-FU regimen for AKs and low-risk superficial BCC | — |
 | 2×/wk × 16 wk; 5×/wk × 6 wk | Imiquimod 5% regimen for AKs; superficial BCC ≤2.0 cm | — |
 | 4–10 mm / 1–3 mm | Standard KC excision margin / Mohs surgery stage width | — |
-| >15 yr | Avoid KC radiation therapy if life expectancy exceeds this | — |
+| >15 yr | KC radiation therapy not ideal if life expectancy exceeds this | — |
 | 150 mg daily | Vismodegib dose for locally advanced or metastatic BCC | — |
 | 200 mg fasting daily | Sonidegib dose for locally advanced BCC (monitor creatine kinase) | — |
 | Years 1–2; 5 yr | Peak SCC recurrence window; horizon for 30%–50% second KC | — |
-| 2 mm | Narrow full-thickness biopsy margin for suspected melanoma (no shave) | — |
+| 2 mm | Narrow full-thickness biopsy margin for suspected melanoma (no superficial shave) | — |
 | 0.5–1.0 / 1 / 1–2 / 2 cm | Melanoma wide excision: in situ; ≤1.0; >1.0–2.0; >2.0 mm thick | — |
 | 0.8–1.0 / >1.0 mm | Melanoma SLNB threshold (also <0.8 mm if ulcerated) | — |
 | Stage IIB–III | Melanoma stages eligible for adjuvant PD-1 immunotherapy | — |

@@ -288,16 +288,16 @@ Hazzard describes early vaccine candidates showing **>90% effectiveness**. Messe
 
 | Number | What it means | Asked? |
 | :--- | :--- | :--- |
-| ≥65 y | High-risk influenza threshold; treat promptly regardless of duration | — |
+| ≥65 y | High-risk influenza threshold; treat promptly (hospitalized/severe regardless of duration) | — |
 | >95% vs 20% | RT-PCR sensitivity vs rapid antigen floor (negative never excludes) | — |
 | 1–4 d; 1 d pre; 5–6 d | Influenza incubation; contagious pre-symptom; shedding duration | — |
 | 3–5 d; 3–6 d | RSV incubation and adult viral shedding duration | — |
 | ~5 d (~7 d elderly) | SARS-CoV-2 incubation; upper-airway shedding peaks at onset | — |
-| 7 d | Clinical Frailty Scale (CFS) predicts 7-day COVID-19 mortality | — |
+| 7 d | Clinical Frailty Scale (CFS) predicted 7-day mortality in hospitalized COVID-19 (one study) | — |
 | ≤48 h; 7 d | Ideal oseltamivir treatment window; post-exposure prophylaxis duration | — |
 | 75 mg BID × 5 d / OD × 7 d | Oseltamivir adult dose: treatment vs prophylaxis | — |
 | CrCl >30–60; >10–30 mL/min | Oseltamivir treat: 30 mg BID (>30–60) or OD (>10–30) | — |
-| 40 mg (<80 kg) / 80 mg (≥80 kg) | Single oral baloxavir dose for influenza (≤48 h, age ≥5 y) | — |
+| 40 mg (20–<80 kg) / 80 mg (≥80 kg) | Single oral baloxavir dose for influenza (≤48 h, age ≥5 y) | — |
 | ≤5 d; 300/100 mg BID × 5 d | Nirmatrelvir–ritonavir COVID-19 dose (strong CYP3A inhibitor) | — |
 | eGFR 30–<60; <30 mL/min | Nirmatrelvir–ritonavir: 150/100 mg BID; 300/100 d1 then 150/100 OD | — |
 | ≤7 d; 200 mg d1, 100 mg/d | Remdesivir IV COVID-19 (3 d outpatient; no renal adjustment) | — |

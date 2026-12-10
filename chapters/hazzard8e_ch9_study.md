@@ -158,7 +158,7 @@ Fluent aphasias show normal or excessive output, preserved melody, low informati
 
 - **Step 1 — Check repetition:** impaired repetition maps to perisylvian lesions (**Broca, Wernicke, conduction, global**); intact repetition maps to **transcortical**, **pure anomia**, or **thalamic** aphasias.
 - **Step 2 — Split by fluency and comprehension:** nonfluent + good comprehension = Broca (or transcortical motor if repetition is intact); fluent + poor comprehension = Wernicke (or transcortical sensory if repetition is intact); fluent + good comprehension + poor repetition = conduction.
-- **Exam trap:** a nonfluent patient who repeats sentences accurately has **transcortical motor** aphasia (watershed/SMA), not Broca aphasia.
+- **Exam trap:** a nonfluent patient with good comprehension who repeats sentences accurately has **transcortical motor** aphasia (watershed/SMA), not Broca aphasia.
 
 **Algorithm — bedside localization of major aphasia syndromes (p. 138)**
 
@@ -546,7 +546,7 @@ Nearly one-third of delirium cases are medication-related, most often from antic
 | 0/5 | No muscle contraction (1 flicker, 2 no-gravity, 4 resistance, 5 normal) | 2025 |
 | ≥2 / 8 (AD8) | Informant screen abnormal; prompts formal cognitive evaluation (0–1 normal) | — |
 | <5 / <3 digits | Abnormal digit span (normal: 7 forward, 5 backward) | — |
-| <5 words (3 min) | Abnormal 10-word recall (normal ≥5; cues aid retrieval, not storage) | — |
+| <5 words (3 min) | Abnormal 10-word recall (normal ≥5; cues may aid retrieval, not storage) | — |
 | <14 animals / 1 min | Abnormal animal fluency (~18/min normal; sensitive, nonspecific) | — |
 | >1 hour off | Abnormal time orientation (within 1 hour is normal) | — |
 | ≤1 mm | Physiologic pupil size difference (normal anisocoria limit) | — |

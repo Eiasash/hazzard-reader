@@ -377,19 +377,19 @@ Obtain temporal artery biopsy (minimum 1 cm, preferably >2 cm) ideally within 1 
 | 75%–90% vs 50%–70% | PMR shoulder-girdle pain vs hip-girdle pain (1/3 nonerosive arthritis) | 2023, 2020 |
 | ~15% (>40 yr) | Adult dermatomyositis malignancy risk; anti-TIF1-γ in 40%–75% of cancer-DM | 2023 |
 | ≥3 of 5 | 1990 ACR GCA criteria: age ≥50, ESR ≥50 mm/h (50% giant cells) | 2022 |
-| 80%–90% | PMR with ESR >40 mm/h or raised CRP; 2/3 normocytic anemia | 2021 |
+| ≥80%–90% | PMR with ESR >40 mm/h or raised CRP; 2/3 normocytic anemia | 2021 |
 | 2:1 | PMR female-to-male ratio | 2020 |
 | 5%–10% / ~1% / ~0.1% | Statin myalgia (normal CK) / myositis (high CK) / rhabdomyolysis | 2020 |
 | 6 mo (up to 4 yr) | Median statin myopathy onset; resolves 2–3 mo after stopping | 2020 |
 | >10× ULN | Creatine kinase cutoff to discontinue statin immediately | — |
 | >6% (<6% normal) | 24-hour urine creatinuria confirming corticosteroid myopathy (normal CK) | — |
-| ≤12× ULN (~20% normal) | CK in sporadic IBM (most common IIM >50 yr; men 2–3×) | — |
+| ≤12× ULN (~20% normal) | CK in most sporadic IBM (most common IIM >50 yr; men 2–3×) | — |
 | 32% | Immune checkpoint inhibitor myositis with concomitant myocarditis | — |
 | 6%–10% (90% statin >50 yr) | Anti-HMGCR IMNM; screen anti-HMGCR and seronegative IMNM for cancer | — |
 | 5%–10% | Anti-SRP IMNM (high CK, dysphagia); screen all for myocarditis | — |
-| 12.5–25 mg/day | Initial PMR prednisone; response 2–4 wk, taper 12–18 mo | — |
+| 12.5–25 mg/day | Initial PMR prednisone; response 2–4 wk, taper ≥12–18 mo | — |
 | 15%–20% / 40%–60% | GCA occurs in PMR / PMR occurs in GCA (presenting 25%) | — |
-| ≥20 mg/day | Prednisone threshold for *Pneumocystis jirovecii* prophylaxis in GCA | — |
+| ≥20 mg/day | Prednisone threshold to consider *Pneumocystis jirovecii* prophylaxis in GCA | — |
 
 <p class="section-sources">Sources: <a href="?chapter=100#p1589">Hazzard pp. 1589–1606</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6a914458cacf7c8f2fe7390b,mcq-0aa5f686e3b59340f14db1f7,mcq-1fcd40e8291a57c865060963,mcq-b278a02fd7eb7f2e75f74912,mcq-186034b9ada01a15d0310a5d,mcq-d9237aba5608ead24fbab02e,mcq-775eea0fe2be25460871ab1d,mcq-12c69c59f425d3c5e2eb601a">Asked 8x · 2026, 2025, 2023, 2022, 2021, 2020</a></p>

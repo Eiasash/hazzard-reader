@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v608",
+      "date": "2026-12-10",
+      "changes": [
+        "Key numbers and memory aids checked against the book: 1,356 corrections"
+      ]
+    },
+    {
       "version": "v607",
       "date": "2026-12-10",
       "changes": [

@@ -237,19 +237,19 @@ Revisit preferences as health evolves, and include surrogates so they grasp **nu
 | 6 steps | Serious-illness roadmap: Prepare, Clarify, Educate, Respond, Guide, Summarize | — |
 | 3 steps | Surrogate hierarchy: written AD, substituted judgment, best interest | — |
 | 61%–91% | Older adults wanting early, honest end-of-life (EOL) talks | — |
-| 2%–29% | Frail older adults who actually had an EOL talk | — |
-| 70% | Physician talk time during advance directive (AD) visits | — |
-| <33% | AD visits exploring patient values in detail | — |
+| 2%–29% | Estimated frail older adults who have discussed EOL plans with a clinician | — |
+| 70% | Physician talk time during advance directive (AD) visits (in one study) | — |
+| <33% | AD visits exploring patient values in detail (in one study) | — |
 | 75%–90% | Patients wanting direct disclosure of bad news | — |
-| >50% | Frail older adults wanting prognosis (ask permission first) | — |
-| OR 0.16 / 0.26 / 0.35 | EOL talks reduce CPR, mechanical ventilation, and ICU admission | — |
-| 3 months | Proxy understanding in last 3 months lowers burdensome care (OR 0.12) | — |
+| >50% | Frail older adults without prior talk wanting prognosis (in one study; ask permission first) | — |
+| OR 0.16 / 0.26 / 0.35 | EOL talks associated with lower CPR, mechanical ventilation, and ICU admission in advanced cancer | — |
+| 3 months | Proxy understanding in last 3 months of advanced dementia associated with less burdensome care (OR 0.12) | — |
 | 0 | Randomized trials showing survival gain from dementia tube feeding | — |
-| 3rd | Hearing loss rank among chronic conditions; speak slower, never shout | — |
+| 3rd | Hearing loss rank among chronic conditions in older adults; speak slower, avoid shouting | — |
 | 6 months | Temporary decision-maker validity (Patient's Rights Law §14) | — |
 | 1 year | Unfiled medical POA validity (Legal Capacity Law §32; 4-step ladder) | — |
 | ≤6 months | Dying patient prognosis cutoff (Dying Patient Law, 2005) | — |
-| ≤2 weeks | Final-stage cutoff; food/fluids mandatory unless ≤2 weeks or contraindicated | — |
+| ≤2 weeks | Final-stage cutoff; food may be withheld at ≤2 weeks, while fluids remain mandatory unless causing suffering/harm | — |
 | 17 years | Minimum age for medical capacity (Dying Patient Law, 2005) | — |
 | 5 years | Advance directive and POA validity (Dying Patient Law, 2005) | — |
 | 24/7 | Home hospice care basket (MoH Circular 30/2009) | — |
