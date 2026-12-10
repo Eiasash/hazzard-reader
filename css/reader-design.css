@@ -435,3 +435,4 @@ body #reader.page:has(>#copy.drug-index) {padding-block-start:0}
 body #reader #copy h1.chapter-canonical-title .law-title-subtitle {display:block;margin-block:4px;font:400 var(--type-label)/1.45 var(--ui)!important;color:var(--muted)}
 body #reader #copy[data-chapter-id=law] a[href*="peg-dementia"] {font:inherit!important}
 #panel #resumeBonus:not([hidden]) {display:flex;align-items:center;min-height:44px;color:var(--accent)}
+#chapterHeader .chapter-heading #chapterHeaderTitle {display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden;overflow-wrap:anywhere}
