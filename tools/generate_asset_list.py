@@ -1,4 +1,6 @@
 """Run after release edits: python tools/generate_asset_list.py. No site build needed."""
+import base64
+import hashlib
 import json
 from collections import Counter
 from pathlib import Path
@@ -14,9 +16,12 @@ build_drug_index()
 version = re.search(r"CACHE_VERSION = '([^']+)'", (ROOT / 'sw.js').read_text(encoding='utf-8')).group(1)
 syllabus_path = 'chapters/required_syllabus.md'
 has_syllabus = (ROOT / syllabus_path).is_file()
+boot_bytes = (ROOT / 'js/reader-app.js').read_bytes().replace(b'\r\n', b'\n')
+boot_hash = base64.b64encode(hashlib.sha256(boot_bytes).digest()).decode('ascii')
 for name, pattern, replacement in [
     ('js/reader-status.js', r"const VERSION = '[^']+'", f"const VERSION = '{version}'"),
     ('index.html', r'(<small id="settingsVersion">Version )v\d+', rf'\g<1>{version}'),
+    ('index.html', r'(src="js/reader-app\.js\?release=)v\d+" integrity="sha256-[^"]+"', rf'\g<1>{version}" integrity="sha256-{boot_hash}"'),
     ('index.html', r'(<a id="practiceSyllabus")(?: hidden)?', r'\g<1>' if has_syllabus else r'\g<1> hidden'),
 ]:
     path = ROOT / name
@@ -145,6 +150,7 @@ if manifest_text != manifest_path.read_text(encoding='utf-8'):
     manifest_path.write_text(manifest_text, encoding='utf-8', newline='\n')
 html = (ROOT / 'index.html').read_text(encoding='utf-8')
 paths.update(re.findall(r'<script\b[^>]*\bsrc="(js/[^"?#]+\.js)"', html, re.I))
+paths.add('js/reader-app.js')
 paths.update(re.findall(r'<link\b[^>]*\bhref="(css/[^"?#]+\.css)"', html, re.I))
 paths.update(re.findall(r'(?:src|data-src)="(chapters/[^"?#]+\.(?:png|jpe?g|gif|svg|webp))"', html, re.I))
 from offline_packs import build as build_offline_packs, remove_replaced, replace_generated

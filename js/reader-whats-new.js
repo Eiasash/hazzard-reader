@@ -36,7 +36,10 @@
       const fragment = document.createDocumentFragment();
       const earlier=document.createElement('details'),summary=document.createElement('summary');
       summary.textContent='Earlier releases';earlier.append(summary);
-      for (const release of data.releases) {
+      const lastSeenIndex = data.releases.findIndex(release => release.version === seen);
+      const releaseNumber = value => Number(/^v(\d+)(?:-r\d+)?$/.exec(value)?.[1]);
+      const lastSeen = releaseNumber(seen);
+      for (const [index, release] of data.releases.entries()) {
         if (typeof release.version !== 'string' || typeof release.date !== 'string' || !Array.isArray(release.changes) || !release.changes.every(c => typeof c === 'string')) throw Error('Release notes unavailable');
         const section = document.createElement('section'), heading = document.createElement('h2'), ul = document.createElement('ul');
         section.className = 'release-entry';
@@ -45,9 +48,11 @@
         for (const change of release.changes) { const li = document.createElement('li'); li.textContent = change.replace(/\b(?:Official sittings|Mock builder|Study today|Start today|Daily review|Question bank|Updated questions|Last-week cram|Statistics|Memory aids|Full chapter|Book text)\b/gi, old => ({
             'official sittings':'Past exams','mock builder':'Create a test','study today':'Today','start today':'Today','daily review':'Today','question bank':'Questions','updated questions':'Changed questions','last-week cram':'Key numbers','statistics':'Progress','memory aids':'Memory hooks','full chapter':'Book','book text':'Book'
           })[old.toLowerCase()]); ul.append(li); }
-        (release===data.releases[0]?fragment:earlier).append(section);
+        const isNew = lastSeenIndex>=0 ? index<lastSeenIndex : releaseNumber(release.version)>lastSeen;
+        (index===0||isNew ? fragment : earlier).append(section);
       }
-      list.replaceChildren(fragment,earlier); releases = data.releases; renderedVersion = releases[0].version; markVisible();
+      if(earlier.childElementCount>1)fragment.append(earlier);
+      list.replaceChildren(fragment); releases = data.releases; renderedVersion = releases[0].version; markVisible();
     } catch {
       list.textContent = 'Release notes could not be loaded. ';
       const retry = document.createElement('button'); retry.textContent = 'Try again'; retry.onclick = show; list.append(retry);

@@ -35,7 +35,7 @@ window.HazzardStudyHome = (() => {
     if (!readingSource) return null;
     const [chapters, keys] = readingSource(), finished = completedChapters(keys);
     const entries = chapters.filter(c => /^(?:\d+|law)$/.test(c.number)).map(c => String(c.number));
-    return [['Book chapters read', ''], ['Summaries read', 's']].map(([label, suffix]) => ({
+    return [['Hazzard and Israeli law chapters read', ''], ['Hazzard and Israeli law summaries read', 's']].map(([label, suffix]) => ({
       label, read: finished ? entries.filter(id => finished.has(id + suffix)).length : null, total: entries.length
     }));
   }

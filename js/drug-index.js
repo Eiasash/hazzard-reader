@@ -62,7 +62,7 @@ window.HazzardDrugs = (() => {
     if (titleHeading) titleHeading.hidden = true;
     const panel = el('section', '', 'drug-directory-layout'); panel.dataset.readerMetadata = 'drugs';
     panel.innerHTML = '<div class="drug-directory-content"><input id="drugSearch" type="search" aria-label="Search medicines and classes" autocomplete="off" placeholder="Search medicines or classes">' +
-      '<div id="drugKind" class="choice-chips" role="group" aria-label="Show entries"><button type="button" data-kind="all">All</button><button type="button" data-kind="drug">Medicines</button><button type="button" data-kind="class">Classes</button></div>' +
+      '<div id="drugKind" class="choice-chips" role="group" aria-label="Show entries"><button type="button" data-kind="drug">Medicines</button><button type="button" data-kind="class">Classes</button></div>' +
       '<p id="drugStatus" role="status" aria-live="polite">Loading medicines…</p><div id="drugResults"></div></div>'+
       '<div class="drug-letter-rail" hidden><nav id="drugLetters" aria-label="Medicines A–Z"></nav><output class="drug-letter-bubble" aria-hidden="true" hidden></output></div>';
     copy.prepend(panel);
@@ -369,11 +369,9 @@ window.HazzardDrugs = (() => {
       if(drag.y<rect.top)letters.scrollTop-=12;
       if(drag.y>=rect.bottom)letters.scrollTop+=12;
       const y=Math.max(rect.top+1,Math.min(rect.bottom-1,drag.y));
-      const button=[...letters.children].find(node=>{
-        const bounds=node.getBoundingClientRect();
-        return y>=bounds.top&&y<bounds.bottom;
-      });
-      if(button&&letters.contains(button)&&button.dataset.letter!==drag.letter){
+      const rowHeight=letters.firstElementChild?.offsetHeight;
+      const button=rowHeight&&letters.children[Math.floor((y-rect.top+letters.scrollTop)/rowHeight)];
+      if(button&&button.dataset.letter!==drag.letter){
         drag.letter=button.dataset.letter;
         bubble.textContent=drag.letter;bubble.hidden=false;
         bubble.style.top=(y-rail.getBoundingClientRect().top)+'px';
@@ -496,7 +494,7 @@ window.HazzardDrugs = (() => {
       }
     }
     function paintFilter(){for(const chip of kind.querySelectorAll('[data-kind]'))chip.setAttribute('aria-pressed',String(chip.dataset.kind===selectedKind));}
-    kind.onclick=event=>{const chip=event.target.closest('[data-kind]');if(!chip||chip.dataset.kind===selectedKind)return;clearTimeout(searchTimer);searchTimer=0;selectedKind=chip.dataset.kind;paintFilter();remember('');render();};
+    kind.onclick=event=>{const chip=event.target.closest('[data-kind]');if(!chip)return;clearTimeout(searchTimer);searchTimer=0;selectedKind=selectedKind===chip.dataset.kind?'all':chip.dataset.kind;paintFilter();remember('');render();};
     input.oninput=()=>{clearTimeout(searchTimer);searchTimer=setTimeout(()=>{searchTimer=0;remember('');render();},120);};
     input.addEventListener('keydown',event=>{if(event.key==='Enter')flushSearch();});
     paintFilter();

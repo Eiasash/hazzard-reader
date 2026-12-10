@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v608';
+const CACHE_VERSION = 'v609';
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';
@@ -507,6 +507,8 @@ self.addEventListener('fetch', event => {
   if(lookup.pathname===new URL('manifest.json',self.registration.scope).pathname&&lookup.searchParams.get('check-newer')==='1')return;
   if (req.method !== 'GET' || !req.url.startsWith(self.registration.scope)) return;
   const appPath=new URL(self.registration.scope).pathname;
+  const bootRelease=lookup.pathname===appPath+'js/reader-app.js'&&lookup.searchParams.get('release');
+  if(bootRelease&&bootRelease!==CACHE_VERSION)return;
   // The picture guide and the private question packs page are pages of their own, served from the offline copy like any listed file.
   const guidePage=lookup.pathname===appPath+'guide.html';
   if(req.mode==='navigate'&&!guidePage&&lookup.pathname!==appPath&&lookup.pathname!==appPath+'index.html')return;
@@ -517,7 +519,7 @@ self.addEventListener('fetch', event => {
     const cacheKey = req.mode === 'navigate' && !guidePage ? SHELL_URL : lookup.origin + lookup.pathname;
     const cached = await cache.match(cacheKey);
     if (cached) return cached;
-    if (req.mode !== 'navigate') { const older = await olderCopy(cache, cacheKey); if (older) return older; }
+    if (req.mode !== 'navigate'&&!bootRelease) { const older = await olderCopy(cache, cacheKey); if (older) return older; }
     let resp;
     try{resp=await fetch(req)}catch(e){
       await workerError('worker fetch',downloadError('Network request failed',req.url,0));

@@ -379,7 +379,7 @@ window.HazzardSections = (() => {
     pane.querySelector('.sections-recent')?.remove();
     pane.querySelector('.sections-all-chapters')?.remove();
     const chapter = copy.dataset.chapterId;
-    if (!/^(?:\d+s?|laws?|articles)$/.test(chapter) || copy.dataset.notLoaded) return;
+    if (!/^(?:\d+s?|H\d+s|laws?|articles)$/.test(chapter) || copy.dataset.notLoaded || copy.hasAttribute('data-citation-lesson')) return;
     rememberOpenedChapter(chapter);
     const nodes = sectionNodes(copy);
     if (!nodes.length) return;
@@ -524,19 +524,24 @@ window.HazzardSections = (() => {
     }
     release=()=>{for(const dispose of disposers)dispose();};
     {
-      const outline = document.createElement('nav'), label = document.createElement('h2'), links = document.createElement('ul');
-      outline.id = 'readerSectionOutline';
-      label.id = 'readerSectionOutlineTitle';
-      label.textContent = 'Sections';
-      outline.setAttribute('aria-labelledby', label.id);
-      links.append(makeList(rows, new Map(), copy.lang));
-      applyGroups(links); // saved open groups show from the first outline paint
-      links.addEventListener('click', toggleGroup);
-      const hide=document.createElement('button');hide.type='button';hide.textContent='Hide';hide.className='outline-hide';
-      const head=document.createElement('header');head.append(label,hide);
-      outline.append(head,links);
-      addPanelHandle(outline,'sections');
-      hide.onclick=()=>{setPanelPreference('sectionsHidden',true);layout();};
+      let outline;
+      function mountOutline(){
+        outline=document.createElement('nav');
+        const label=document.createElement('h2'),links=document.createElement('ul');
+        outline.id='readerSectionOutline';
+        label.id='readerSectionOutlineTitle';
+        label.textContent='Sections';
+        outline.setAttribute('aria-labelledby',label.id);
+        links.append(makeList(rows,new Map(),copy.lang));
+        applyGroups(links);
+        links.addEventListener('click',toggleGroup);
+        const hide=document.createElement('button');hide.type='button';hide.textContent='Hide';hide.className='outline-hide';
+        const head=document.createElement('header');head.append(label,hide);
+        outline.append(head,links);
+        addPanelHandle(outline,'sections');
+        hide.onclick=()=>{setPanelPreference('sectionsHidden',true);layout();};
+        document.getElementById('readerViewport').before(outline);
+      }
       edge.onclick=event=>{
         if(!desktop.matches)return;
         event.stopPropagation();setPanelPreference('sectionsHidden',false);layout();
@@ -544,14 +549,13 @@ window.HazzardSections = (() => {
       let startY=0;
       edge.addEventListener('touchstart',e=>{startY=e.touches[0].clientY;},{passive:true});
       edge.addEventListener('touchend',e=>{if(startY-e.changedTouches[0].clientY>32)edge.click();},{passive:true});
-      const rv = document.getElementById('readerViewport');
-      if (rv) rv.before(outline); else document.querySelector('main').prepend(outline);
       const desktop = matchMedia('(min-width: 1200px)');
       function layout() {
         const reading=!reader.hidden&&!scroll.inert&&!questions?.();
         const visible=reading&&desktop.matches&&!panelPreference('sectionsHidden');
         edge.hidden=!reading||visible;
-        outline.hidden = !visible;
+        if(visible&&!outline)mountOutline();
+        if(outline)outline.hidden=!visible;
         document.body.classList.toggle('with-section-outline', visible);
         if(visible)queue();
       }

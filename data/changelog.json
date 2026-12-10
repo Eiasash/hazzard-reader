@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v609",
+      "date": "2026-12-10",
+      "changes": [
+        "Reader updates and reloads keep your place; required Harrison lessons, Sources, and search controls are easier to use."
+      ]
+    },
+    {
       "version": "v608",
       "date": "2026-12-10",
       "changes": [
