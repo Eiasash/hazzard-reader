@@ -164,7 +164,7 @@ window.HazzardDiagrams=(()=>{
   const pendingFolds=new WeakSet(),layouts=new WeakMap();
   function mount(root){
     const style=getComputedStyle(document.documentElement);
-    const scale=parseFloat(style.getPropertyValue('--fs'))||1,width=352/scale;
+    const width=352;
     const family=style.getPropertyValue('--ui').trim()||'sans-serif';
     const layout=width+' '+family;
     measure.font='16px '+family;
