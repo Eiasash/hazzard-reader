@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v628",
+      "date": "2026-12-11",
+      "changes": [
+        "The blue Today card is back at the top of Practice."
+      ]
+    },
+    {
       "version": "v627",
       "date": "2026-12-11",
       "changes": [

@@ -147,6 +147,7 @@ body #panel[open][data-primary=true]>[data-pane=practice]:not([hidden]){
 #panel [data-pane=practice] .practice-due {
   display:grid!important;grid-template-columns:minmax(0,1fr) auto;align-content:center;align-items:center;gap:2px 8px;
   height:auto;block-size:auto;min-height:48px!important;margin:0 0 4px;padding:5px 12px!important;border:1px solid var(--rule);border-radius:8px;background:var(--surface);color:var(--ink)
+#panel [data-pane=practice] .practice-due[data-review-link]{background:var(--action-fill);border-color:var(--action-fill);color:var(--on-accent)}
 }
 #panel [data-pane=practice] .practice-due strong{grid-column:1;grid-row:1;font:600 var(--type-body)/1.3 var(--ui)}
 #panel [data-pane=practice] .practice-due strong>.ic{width:16px;height:16px;margin-inline-end:8px;color:inherit}
@@ -209,7 +210,8 @@ body #chapterHeader.study-header .chapter-heading #chapterHeaderTitle {
 #panel [data-pane=tools] #settingsBackup {padding-block:3px}
 
 /* Action hierarchy across the reader, question bank and exam modes. */
-body #mcqViewport :is(button.primary,[data-sim-start] button[type=submit]:not(.sitting-row),[data-mcq=next],[data-sim=next]):not(:disabled) {
+body #mcqViewport :is(button.primary,[data-sim-start] button[type=submit]:not(.sitting-row),[data-mcq=next],[data-sim=next]):not(:disabled),
+body #panel [data-pane=practice] .practice-due[data-review-link] {
   background:var(--primary-blue)!important;border-color:var(--primary-blue)!important;color:var(--primary-text)!important
 }
 /* After grading, the choices are a list. Their letters and result symbols carry the feedback. */
