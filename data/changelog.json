@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v611",
+      "date": "2026-12-10",
+      "changes": [
+        "Home shows reading progress first, and the reader divides chapter and highlight work into smaller steps"
+      ]
+    },
+    {
       "version": "v610",
       "date": "2026-12-10",
       "changes": [

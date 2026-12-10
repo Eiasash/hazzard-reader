@@ -667,7 +667,7 @@ window.HazzardStudyPage = (() => {
         usedDefIds.add(id);
         return id;
       };
-      const classifyToken = (node, m, blockInfo, nodeStart) => {
+      const classifyToken = (node, m) => {
         const rawTok = m[1], exactAb = normAbbr(rawTok);
         let ab = exactAb, exp = defs.get(exactAb), isPlural = false;
         if (!exp && rawTok.length >= 3 && rawTok.endsWith('s')) {
@@ -676,6 +676,8 @@ window.HazzardStudyPage = (() => {
           if (singExp) { ab = singAb; exp = singExp; isPlural = true; }
         }
         if (!exp) return null;
+        const blockInfo = getBlockContext(node);
+        const nodeStart = blockInfo.offsets.get(node) ?? 0;
         const absStart = nodeStart + m.index;
         const absEnd = absStart + m[0].length;
         const beforeBlock = blockInfo.full.slice(0, absStart);
@@ -700,53 +702,48 @@ window.HazzardStudyPage = (() => {
             }
           }
         }
-        return { rawTok, ab, exp, isExpansion: followedByExpansion || insideParenAfterExpansion };
+        return { rawTok, ab, exp, index: m.index, isExpansion: followedByExpansion || insideParenAfterExpansion };
       };
-      // Pass 1: locate the first inline expansion per abbreviation without mutating the DOM.
+      // Classify each token once. Resolve the first inline definition before making any links.
       const definedAnchors = new Map();
       const firstExpansion = new Map();
+      const matches = new Map();
       for (const node of textNodes) {
         const text = node.data;
         if (!/[A-Z]/.test(text)) continue;
-        const blockInfo = getBlockContext(node);
-        const nodeStart = blockInfo.offsets.get(node) ?? 0;
         tokenRe.lastIndex = 0;
         let m;
         while ((m = tokenRe.exec(text))) {
-          const hit = classifyToken(node, m, blockInfo, nodeStart);
-          if (!hit || !hit.isExpansion || definedAnchors.has(hit.ab)) continue;
+          const hit = classifyToken(node, m);
+          if (!hit) continue;
+          if (!matches.has(node)) matches.set(node, []);
+          matches.get(node).push(hit);
+          if (!hit.isExpansion || definedAnchors.has(hit.ab)) continue;
           const id = makeDefId(hit.ab);
           definedAnchors.set(hit.ab, id);
           firstExpansion.set(hit.ab, { node, index: m.index, id });
         }
       }
       // Pass 2: anchor first inline expansions and link subsequent uses (preserving exact textContent).
-      for (const node of textNodes) {
+      for (const [node,hits] of matches) {
         const text = node.data;
-        if (!/[A-Z]/.test(text)) continue;
-        const blockInfo = getBlockContext(node);
-        const nodeStart = blockInfo.offsets.get(node) ?? 0;
         let last = 0, frag = null;
-        tokenRe.lastIndex = 0;
-        let m;
-        while ((m = tokenRe.exec(text))) {
-          const hit = classifyToken(node, m, blockInfo, nodeStart);
-          if (!hit) continue;
+        for (const hit of hits) {
           const first = firstExpansion.get(hit.ab);
-          if (first && first.node === node && first.index === m.index) {
+          if (first && first.node === node && first.index === hit.index) {
             frag ||= document.createDocumentFragment();
-            if (m.index > last) frag.append(text.slice(last, m.index));
+            if (hit.index > last) frag.append(text.slice(last, hit.index));
             const span = document.createElement('span');
             span.className = 'abbr-def';
             span.id = first.id;
             span.textContent = hit.rawTok;
             frag.append(span);
-            last = m.index + m[0].length;
+            last = hit.index + hit.rawTok.length;
             continue;
           }
           if (hit.isExpansion) continue;
           frag ||= document.createDocumentFragment();
-          if (m.index > last) frag.append(text.slice(last, m.index));
+          if (hit.index > last) frag.append(text.slice(last, hit.index));
           const defId = definedAnchors.get(hit.ab);
           let el;
           if (defId) {
@@ -763,7 +760,7 @@ window.HazzardStudyPage = (() => {
           el.dataset.abbr = hit.exp;
           el.textContent = hit.rawTok;
           frag.append(el);
-          last = m.index + m[0].length;
+          last = hit.index + hit.rawTok.length;
         }
         if (frag) {
           if (last < text.length) frag.append(text.slice(last));
