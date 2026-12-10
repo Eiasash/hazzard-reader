@@ -22,8 +22,18 @@
 :where(.practice-directory,.mcq-page,.stats-page) h1,#flashcardView .flash-screen-title,.mcq-heading h1 {font:600 var(--type-title)/1.13 var(--ui);letter-spacing:-.025em;color:var(--ink);margin:0 0 .6em}
 #mcqViewport .practice-directory {padding-block-start:.65em}
 .directory-search {display:block;width:100%;min-height:var(--row-min);padding:var(--row-pad-block) var(--row-pad-inline);color:var(--ink);background:var(--surface);border:1px solid var(--control);border-radius:8px;font:400 var(--type-control)/1.4 var(--ui)}
-.directory-types {display:flex;flex-wrap:wrap;align-items:stretch;gap:.3em;margin:.6em 0}
-.directory-types button {flex:1 1 0;min-width:0}
+body :is(#mcqViewport,#statsViewport) .directory-types {
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s1);margin-block:var(--s2);
+}
+body :is(#mcqViewport,#statsViewport) .directory-types button {
+  box-sizing:border-box;min-inline-size:0;min-block-size:var(--tap-min);padding:.4em .5em;
+  border:1px solid var(--control);border-radius:8px;background:var(--surface);color:var(--accent);
+  font:600 var(--type-control)/1.3 var(--ui);white-space:normal;overflow-wrap:normal;word-break:normal;
+}
+body :is(#mcqViewport,#statsViewport) .directory-types button[aria-pressed=true] {
+  background:var(--accent-soft);color:var(--ink);box-shadow:inset 0 -3px var(--accent);
+}
+body :is(#mcqViewport,#statsViewport) .directory-types button:disabled {opacity:.55}
 .directory-count,.practice-question-nav>span {font:400 var(--type-label)/1.45 var(--ui);color:var(--muted)}
 .directory-count {margin:1em 0 .4em}
 .directory-list {list-style:none;margin:0;padding:0;border-block-start:1px solid var(--rule)}
@@ -136,11 +146,22 @@ body:has(#mcqViewport:not([hidden]) .review-session) #findToggle {display:none!i
 #flashcardView .flashcard-actions {
   display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s2);margin:var(--s2) 0 var(--s3);
 }
-#panel [data-pane=practice] .practice-questions>a {
-  display:flex;align-items:center;gap:var(--s2);align-self:stretch;
-  color:var(--ink);font-weight:600;text-decoration:none;
+/* The Practice destinations and their detail pages use the same cards. */
+.practice-card, #statsViewport #stats-weak.practice-card {
+  padding:.75em;border:1px solid var(--rule);border-radius:8px;background:var(--surface);color:var(--ink);
 }
-#panel [data-pane=practice] .practice-questions>a+a {color:var(--accent);padding-inline-start:var(--s3);border-inline-start:1px solid var(--rule)}
+#statsViewport #stats-weak.practice-card {margin-block:var(--s2)}
+#mcqViewport .test-config {display:grid;gap:var(--s1);margin-block-end:var(--s2)}
+#mcqViewport .test-config [data-pool-status]:empty {display:none}
+#mcqViewport .test-config .test-length {justify-content:space-between}
+#mcqViewport .test-config .mock-builder-actions button {width:100%}
+#mcqViewport .test-config-link {
+  display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:.55em;
+  min-block-size:var(--tap-min);color:var(--accent);font:600 var(--type-control)/1.3 var(--ui);text-decoration:none;
+}
+#mcqViewport .test-config-link .ic {width:1.15em;height:1.15em}
+#statsViewport .weak-empty p {margin:0}
+#statsViewport .weak-empty a {display:flex;align-items:center;min-block-size:var(--tap-min);color:var(--accent)}
 @media (width < 900px) {
   /* Give question navigation its own strip outside the scrollport. */
   #mcqViewport:has(:is(.mcq-actions,.sim-actions)) {

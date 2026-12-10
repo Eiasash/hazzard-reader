@@ -1,6 +1,7 @@
 /* Bank and chapter browsing share the canonical question directory. */
 window.HazzardPracticeDirectory = (() => {
   const PAGE = 20;
+  const NO_TOPICS = 'none';
   const kinds = [['past','Past exams'],['practice','Practice questions']];
   const clean = value => String(value || '').replace(/<[^>]*>/g, ' ').replace(/\(\.([א-ת])/gu, '($1').replace(/(^|[^א-ת])([בהוכלמש]{1,2})(\d+%|[A-Za-z]{3,})/gu, '$1$2 $3').replace(/\s+/g, ' ').trim();
   const yieldSlice = () => new Promise(resolve => setTimeout(resolve, 0));
@@ -173,6 +174,7 @@ window.HazzardPracticeDirectory = (() => {
     };
   }
   function selected(rows,{kind='all',term='',sitting='',topics=[]},chapterMembers){
+    if(topics.includes(NO_TOPICS))return [];
     const scopes=topics.map(id=>id.startsWith('ch:')?chapterMembers?.get(id.slice(3)):Number(id));
     return matches(rows,kind,term).filter(q=>
       (!sitting||q.kind!=='past'||(/^\d{4}$/.test(sitting)?q.t.startsWith(sitting+'-'):q.t.replace(/-Basic$/,'-Subspec')===sitting))&&
@@ -187,16 +189,14 @@ window.HazzardPracticeDirectory = (() => {
     }
     return map;
   }
-  function topicOptions(rows,toc=[],names=[],members){
-    const ids=new Set(rows.map(q=>q.id)),tags=new Set(rows.flatMap(HazzardMCQ.membership).map(String));
-    const chapters=[...toc.map(c=>[String(c.chapter),'Chapter '+c.chapter+' · '+c.title]),['law','Israeli law'],['articles','Required articles']];
+  function topicOptions(rows,toc,members){
+    const ids=new Set(rows.map(q=>q.id));
     return [
-      ...chapters.filter(([id])=>[...(members?.get(id)||[])].some(q=>ids.has(q))).map(([id,label])=>['ch:'+id,label]),
-      ...Object.entries(names).filter(([id])=>tags.has(id)).map(([id,name])=>[id,HazzardMCQ.topicName(name)]).sort((a,b)=>a[1].localeCompare(b[1]))
-    ];
+      ...toc.map(c=>[String(c.chapter),'Chapter '+c.chapter+' · '+c.title]),
+      ['law','Israeli law'],['articles','Required articles']
+    ].map(([id,name])=>['ch:'+id,name,[...(members?.get(id)||[])].filter(q=>ids.has(q)).length]);
   }
-  function controls(rows,state,{topics=[],onChange,search=false,sittings=false}){
-    const form=element('div','question-filters');
+  function sourceToggle(rows,state,onChange){
     const types=element('div','directory-types');
     types.setAttribute('role','group');types.setAttribute('aria-label','Question source');
     for(const [key,label] of kinds){
@@ -204,55 +204,103 @@ window.HazzardPracticeDirectory = (() => {
       button.disabled=!rows.some(q=>q.kind===key);
       button.dataset.kind=key;
       button.onclick=()=>{
-        const other=[...types.children].find(item=>item!==button);
-        if(other.disabled)return;
-        if(state.kind==='all')state.kind=other.dataset.kind;
-        else if(state.kind!==key)state.kind='all';
+        state.kind=state.kind===key?'all':key;
         refresh();onChange();
       };
       types.append(button);
     }
-    form.append(types);
-    const fields=element('div','directory-filter-fields');
-    const picker=element('fieldset','directory-topics'),summary=element('legend','directory-topic-summary','Topics');
-    const choices=element('div','directory-topic-choices');
-    const findTopic=element('input','directory-search');
-    findTopic.type='search';findTopic.placeholder='Find a topic or chapter';
-    findTopic.setAttribute('aria-label',findTopic.placeholder);
-    findTopic.oninput=()=>{
-      const term=findTopic.value.trim().toLocaleLowerCase();
-      for(const label of choices.querySelectorAll('label')){
-        label.hidden=Boolean(term)&&!label.textContent.toLocaleLowerCase().includes(term);
+    function refresh(){
+      for(const button of types.children){
+        button.setAttribute('aria-pressed',String(!button.disabled&&(state.kind==='all'||state.kind===button.dataset.kind)));
       }
-      choices.scrollLeft=0;
-    };
-    const available=element('button','','All topics');available.type='button';
-    available.onclick=()=>{state.topics=[];refresh();onChange();};
-    choices.append(available);
-    const orderedTopics=[...topics].sort(([a],[b])=>Number(state.topics.includes(b))-Number(state.topics.includes(a)));
-    for(const [id,name] of orderedTopics){
+    }
+    refresh();
+    return types;
+  }
+  function topicPicker(topics,state,onChange){
+    const picker=element('div','directory-topics');
+    const trigger=element('button','directory-topic-line','Topics');trigger.type='button';
+    trigger.setAttribute('aria-haspopup','dialog');
+    const selection=element('span','directory-topic-selection');
+    trigger.append(selection);
+    const sheet=element('dialog','directory-topic-sheet');
+    sheet.setAttribute('aria-label','Topics');
+    const header=element('div','directory-topic-header');
+    const find=element('input','directory-search');
+    find.type='search';find.placeholder='Find a chapter';find.autocomplete='off';
+    find.setAttribute('aria-label',find.placeholder);
+    const actions=element('div','directory-topic-actions');
+    const all=element('button','','All'),none=element('button','','None'),done=element('button','','Done');
+    for(const button of [all,none,done])button.type='button';
+    actions.append(all,none,done);header.append(find,actions);
+    const list=element('div','directory-topic-list');
+    const empty=element('p','directory-topic-empty','No matching topics.');empty.hidden=true;
+    const choices=topics.map(([id,name,count])=>{
       const label=element('label'),checkbox=element('input'),text=element('bdi','',name);
       checkbox.type='checkbox';checkbox.value=id;text.dir='auto';
+      label.append(checkbox,text,element('small','',String(count)));
+      list.append(label);
       checkbox.onchange=()=>{
-        state.topics=checkbox.checked?[...state.topics,id]:state.topics.filter(key=>key!==id);
-        refresh();onChange();
+        const selected=state.topics.length?state.topics:topics.map(([key])=>key);
+        const next=checkbox.checked?[...selected.filter(key=>key!==NO_TOPICS),id]:selected.filter(key=>key!==id);
+        change(next);
       };
-      label.append(checkbox,text);choices.append(label);
+      return {label,checkbox,id,name};
+    });
+    function refresh(){
+      const allSelected=!state.topics.length;
+      const count=state.topics.length;
+      const only=topics.find(([id])=>count===1&&id===state.topics[0]);
+      const chapters=state.topics.every(id=>/^ch:\d+$/.test(id));
+      selection.textContent=allSelected?'All topics':state.topics.includes(NO_TOPICS)?'No topics':
+        only&&chapters?'Chapter '+only[0].slice(3):only?only[1]:
+        count+(chapters?' chapters':count===1?' topic':' topics');
+      for(const {checkbox,id} of choices)checkbox.checked=allSelected||state.topics.includes(id);
     }
-    picker.append(summary);
-    if(topics.length>6)picker.append(findTopic);
-    picker.append(choices);
-    if(topics.length)fields.append(picker);
-    const exam=element('label','directory-sitting','Exam sitting'),select=element('select');
-    const exams=[...new Set(rows.filter(q=>q.kind==='past').map(q=>q.t.replace(/-Basic$/,'-Subspec')))];
-    exams.sort((a,b)=>HazzardEvidence.sittingDate(b)-HazzardEvidence.sittingDate(a));
-    select.add(new Option('All sittings',''));
-    for(const year of new Set(exams.map(key=>key.slice(0,4))))select.add(new Option(year,year));
-    for(const sitting of exams)select.add(new Option(sittingName(sitting),sitting));
-    select.value=state.sitting;
-    select.onchange=()=>{state.sitting=select.value;onChange();};
-    if(sittings&&exams.length){exam.append(select);fields.append(exam);}
-    form.append(fields);
+    function change(next){
+      state.topics=next.length===topics.length&&topics.every(([id])=>next.includes(id))?[]:next.length?next:[NO_TOPICS];
+      refresh();onChange();
+    }
+    function findTopics(){
+      const term=find.value.trim().toLocaleLowerCase();
+      let matches=0;
+      for(const {label,name} of choices){
+        label.hidden=Boolean(term)&&!name.toLocaleLowerCase().includes(term);
+        if(!label.hidden)matches++;
+      }
+      empty.hidden=matches>0;list.scrollTop=0;
+    }
+    find.oninput=findTopics;
+    all.onclick=()=>{state.topics=[];refresh();onChange();};
+    none.onclick=()=>change([]);
+    done.onclick=()=>sheet.close();
+    trigger.onclick=()=>{
+      find.value='';findTopics();sheet.showModal();done.focus({preventScroll:true});
+    };
+    sheet.addEventListener('click',event=>{if(event.target===sheet)sheet.close();});
+    list.append(empty);sheet.append(header,list);picker.append(trigger,sheet);
+    refresh();
+    return picker;
+  }
+  function controls(rows,state,{topics=[],onChange,search=false,sittings=false}){
+    const form=element('div','question-filters');
+    form.append(sourceToggle(rows,state,()=>{
+      if(sittings)select.disabled=state.kind==='practice';
+      onChange();
+    }));
+    if(topics.length)form.append(topicPicker(topics,state,onChange));
+    const select=element('select','directory-control');
+    if(sittings){
+      const exam=element('label','directory-sitting','Exam sitting');
+      const exams=[...new Set(rows.filter(q=>q.kind==='past').map(q=>q.t.replace(/-Basic$/,'-Subspec')))];
+      exams.sort((a,b)=>HazzardEvidence.sittingDate(b)-HazzardEvidence.sittingDate(a));
+      select.add(new Option('All sittings',''));
+      for(const year of new Set(exams.map(key=>key.slice(0,4))))select.add(new Option(year,year));
+      for(const sitting of exams)select.add(new Option(sittingName(sitting),sitting));
+      select.value=state.sitting;select.disabled=state.kind==='practice';
+      select.onchange=()=>{state.sitting=select.value;onChange();};
+      if(exams.length){exam.append(select);form.append(exam);}
+    }
     const input=element('input','directory-search');
     if(search){
       input.type='search';input.autocomplete='off';input.placeholder='Search questions';
@@ -260,15 +308,6 @@ window.HazzardPracticeDirectory = (() => {
       input.oninput=()=>{state.term=input.value;onChange();};
       form.append(input);
     }
-    function refresh(){
-      for(const button of types.children)button.setAttribute('aria-pressed',String(state.kind==='all'?!button.disabled:state.kind===button.dataset.kind));
-      const only=topics.find(([id])=>state.topics.length===1&&state.topics[0]===id);
-      summary.textContent=only?'Topics · '+only[1]:state.topics.length?'Topics · '+state.topics.length+' selected':'Topics';
-      available.setAttribute('aria-pressed',String(!state.topics.length));
-      for(const checkbox of choices.querySelectorAll('input'))checkbox.checked=state.topics.includes(checkbox.value);
-      select.disabled=state.kind==='practice';
-    }
-    refresh();
     return {form,input};
   }
   function list(host,questions,{renderRow,prepare,limit=PAGE,current=()=>true}){
@@ -293,7 +332,9 @@ window.HazzardPracticeDirectory = (() => {
     append();
   }
   function restoreFilters(chapter,params,prior){
-    return filterState(params,prior||{},{topics:chapter==='bank'?[]:['ch:'+chapter]});
+    const state=filterState(params,prior||{});
+    if(chapter!=='bank')state.topics=['ch:'+chapter];
+    return state;
   }
   function writeFilters(url,{kind,topics,sitting,term}){
     for(const key of ['kind','topics','examSitting','term','topic','year','source'])url.searchParams.delete(key);
@@ -312,13 +353,15 @@ window.HazzardPracticeDirectory = (() => {
     const status=element('p','directory-count');status.setAttribute('role','status');
     const tools=element('div','directory-tools'),start=element('a','directory-start','Start questions');
     const time=element('a','directory-time','Time this set');
-    tools.append(start,time);
-    const filters=controls(rows,selection,{topics,search:true,sittings:true,onChange:()=>{
+    tools.append(start);
+    if(chapter==='bank')tools.append(time);
+    const filters=controls(rows,selection,{topics,search:true,sittings:chapter==='bank',onChange:()=>{
       interacted=true;clearTimeout(searchTimer);remember();drawTurn++;
       start.hidden=time.hidden=true;results.replaceChildren();
       searchTimer=setTimeout(draw,selection.term.trim()?120:0);
     }});
     filters.input.dataset.chapterQuestionSearch='';
+    filters.input.hidden=chapter!=='bank'&&!selection.term;
     page.append(tools,filters.form,status,results);host.replaceChildren(page);
     function remember(){
       if(signal.aborted||!interacted)return;
@@ -345,7 +388,7 @@ window.HazzardPracticeDirectory = (() => {
         start.href=questionURL(filtered.find(q=>!HazzardChanged.priorAnswer(q,answers.get(q.id))?.checked)||filtered[0]);
         start.hidden=false;
         time.href=writeFilters(new URL('?chapter=mock&n=20',location.href),selection).href;
-        time.hidden=!filtered.some(canTime);
+        time.hidden=chapter!=='bank'||!filtered.some(canTime);
       }
       status.textContent=filtered.length?filtered.length+' questions':rows.length?'No questions match these filters.':'No questions available.';
       list(results,filtered,{current:()=>ticket===drawTurn&&!signal.aborted,prepare:async batch=>{
@@ -365,5 +408,5 @@ window.HazzardPracticeDirectory = (() => {
     });
     return remember;
   }
-  return {ordered,matches,selected,mount,row,list,controls,restoreFilters,filterState,writeFilters,chapterMembership,topicOptions,renderGroups,addStems,fullStems,prepareSearch,chapterIds};
+  return {ordered,matches,selected,mount,row,list,sourceToggle,restoreFilters,filterState,writeFilters,chapterMembership,topicOptions,renderGroups,addStems,fullStems,prepareSearch,chapterIds};
 })();

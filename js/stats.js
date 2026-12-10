@@ -227,9 +227,9 @@ window.HazzardStats=(()=>{
         (qualifiesA&&qualifiesB?a.rate-b.rate:0)||a.name.localeCompare(b.name);
     });
     const hasWeakTopics=performance.some(r=>r.answered>=MIN_WEAK&&r.rate<.8);
-    const first=performance.filter(r=>r.answered>=5).slice(0,10);
+    const first=performance.filter(r=>r.answered>0).slice(0,10);
     const remaining=performance.filter(r=>!first.includes(r));
-    return '<details class="stats-more" id="stats-weak"><summary>By topic</summary>'+
+    return '<details class="stats-more practice-card" id="stats-weak"'+(first.length?' open':'')+'><summary>By topic</summary>'+
       first.map(row).join('')+'<details class="stats-more"><summary>Show all topics</summary>'+
       (hasWeakTopics?'<a class="quiet" href="#" data-weak-drill>Practise a mix of weak topics</a>':'')+remaining.map(row).join('')+'</details></details>';
   }

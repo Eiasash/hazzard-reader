@@ -92,7 +92,7 @@ window.HazzardMistakeCards = (() => {
     const topic=params.get('weakTopic');
     const saved=readPractice()[topic];
     const run=params.get('weakRun');
-    if(run||!params.has('weakRestart')&&saved?.ids.length&&!saved.finished)return saved;
+    if(run||saved?.ids.length&&!saved.finished)return saved;
     const session={token:crypto.randomUUID(),ids,answers:{},cleared:saved?.cleared||{},resume:0,finished:false};
     writePractice(topic,session);
     return session;
@@ -123,14 +123,12 @@ window.HazzardMistakeCards = (() => {
       for(const id of prior.opened||[])opened.add(id);
       const selection=directory.filterState(new URLSearchParams(),prior);
       const results=document.createElement('div');
-      const filters=directory.controls(weak.flatMap(missedQuestions),selection,{
-        topics:weak.map(topic=>[topic.id,topic.name]),onChange:draw
-      });
+      const toggle=directory.sourceToggle(weak.flatMap(missedQuestions),selection,draw);
       const practice=(topic,key,ids)=>HazzardMCQ.sessionURL(ids)+'&retry=1&weakTopic='+encodeURIComponent(key)+'&weakTopics='+encodeURIComponent(topic.name);
       function remember(){HazzardScreenResume.set('weak-spots',{...selection,opened:[...opened]});}
       function draw(){
         remember();
-        const rows=weak.filter(topic=>!selection.topics.length||selection.topics.includes(topic.id)).map(topic=>{
+        const rows=weak.map(topic=>{
           const ids=missedQuestions(topic).filter(q=>selection.kind==='all'||q.kind===selection.kind).map(q=>q.id);
           const key=selection.kind==='all'?topic.id:topic.id+':'+selection.kind;
           const pending=sessions[key]?.ids.length&&!sessions[key].finished;
@@ -161,10 +159,10 @@ window.HazzardMistakeCards = (() => {
           return topic?'<li class="question-list-entry"><a class="directory-question" href="'+escape(practice(topic,key,session.ids))+'"><bdi>'+escape(topic.name)+'</bdi><small>Resume</small></a></li>':'';
         }).filter(Boolean);
         results.innerHTML=(rows.length?'<ul class="directory-list weak-topics">'+rows.join('')+'</ul>':
-          '<p>'+(weak.length?'No weak topics match these filters.':'No topic has 10 misses yet.')+'</p>')+
+          '<section class="practice-card weak-empty"><p>'+(weak.length?'No weak topics for this question source.':'No topic has 10 misses yet.')+'</p><a href="?chapter=bank&amp;browse=1">Browse questions</a></section>')+
           (continuing.length?'<h2>Practice in progress</h2><ul class="directory-list">'+continuing.join('')+'</ul>':'');
       }
-      host.replaceChildren(filters.form,results);
+      host.replaceChildren(toggle,results);
       results.onclick=event=>{
         const button=event.target.closest('[data-weak-topic]');
         if(!button)return;
