@@ -30,7 +30,6 @@ body #chapterHeader.study-header .chapter-switch,#reader #copy .reading-switch {
 body :is(#reader #copy,#tableViewer) a.reading-row-asked {margin-inline-start:.35em;vertical-align:middle}
 body #reader #copy[data-reading-book] :is(.exam-page-badge,.exam-missed) {display:none!important}
 body #reader #copy p:has(>.reading-source-former:only-child):not(:has(.reading-revealed-target)) {display:none}
-#copy details.study-cram#chapter-cram:not([open]) {display:block!important}
 .reading-extra-intro,.reading-byline {color:var(--muted);font:400 var(--type-small)/1.45 var(--ui)}
 #copy .reading-byline {margin:0 0 .85em}
 #copy .reading-byline>p {display:inline;font:inherit;margin:0}
