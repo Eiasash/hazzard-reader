@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v609",
+      "date": "2026-12-10",
+      "changes": [
+        "Audit fixes: law and delirium wording, 63 new book-checked practice questions, dead links replaced"
+      ]
+    },
+    {
       "version": "v608",
       "date": "2026-12-10",
       "changes": [

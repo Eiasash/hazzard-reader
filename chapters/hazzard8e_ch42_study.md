@@ -29,9 +29,7 @@ The **Fried physical phenotype** scores **5 criteria (0–5)**: **≥3 = frail**
 
 - **Score bands:** **0** = robust, **1–2** = prefrail, and **≥3** = frail (there is **no "very frail"** Fried tier).
 - **Clinical order:** **exhaustion** usually appears earliest; **weight loss is not mandatory** if 3 other criteria are met.
-- **Exam trap:** age, BMI alone, falls, walker use, dementia/MMSE/MoCA, depression, and ADL/IADL disability score **0 Fried points** — Fried omits cognition and may miss sarcopenic obesity.
-
-**High-yield exam trap — NOT Fried criteria:** age, BMI alone, falls, fear of falling, cane/walker use, unsteady gait, dementia/MMSE/MoCA, depression, ejection fraction, hospitalizations, and IADL/ADL disability do **not** score Fried points. Key limitations: misses **cognition**, requires in-person dynamometry/walk testing, and can miss **sarcopenic obesity**.
+- **Exam trap (NOT Fried criteria):** age, BMI alone, falls, fear of falling, cane/walker use, unsteady gait, dementia/MMSE/MoCA, depression, ejection fraction, hospitalizations, and IADL/ADL disability score **0 Fried points** — Fried omits **cognition**, requires in-person dynamometry/walk testing, and can miss **sarcopenic obesity**.
 
 <div hidden data-study-aid="Fried physical phenotype" data-reader-metadata="study-aid"></div>
 

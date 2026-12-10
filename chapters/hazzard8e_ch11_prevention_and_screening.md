@@ -322,7 +322,7 @@ burdensome to patients already managing multiple medical conditions. Moreover, i
 
 ## FURTHER READING
 
-- Advisory Committee on Immunization Practices. Vaccine recommendations of the ACIP. http://www.cdc.gov/vaccines/hcp/acip-recs/index.html. Accessed Feb 15, 2021.
+- Advisory Committee on Immunization Practices. Vaccine recommendations of the ACIP. [http://www.cdc.gov/vaccines/hcp/acip-recs/index.html](<https://www.cdc.gov/acip-recs/hcp/vaccine-specific/index.html>). Accessed Feb 15, 2021.
 
 - American Cancer Society. Guidelines for the early detection of cancer. https://www.cancer.org/healthy/find-cancer-early/cancer-screening-guidelines/american-cancer-society-guidelines-for-the-early-detection-of-cancer.html. Accessed Feb 15, 2021.
 
