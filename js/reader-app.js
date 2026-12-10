@@ -6472,6 +6472,17 @@ HazzardSections.addPanelHandle(desktopCompanion,'companion');
 if(HazzardSections.panelPreference('companionHidden')!==null)companionCollapsed=!!HazzardSections.panelPreference('companionHidden');
 desktopCompanion.querySelector('[data-companion-toggle]').onclick=toggleCompanionCollapsed;
 companionReopen.onclick=toggleCompanionCollapsed;
+desktopCompanion.addEventListener('wheel',scrollFromReadingGutter,{passive:false});
+companionReopen.addEventListener('wheel',scrollFromReadingGutter,{passive:false});
+function scrollFromReadingGutter(event){
+  if(event.defaultPrevented||event.ctrlKey||event.shiftKey||readerScroll.hidden||readerScroll.inert||panel.open||zoom.open)return;
+  const mode=event.deltaMode,delta=event.deltaY;
+  if(!delta||Math.abs(event.deltaX)>Math.abs(delta))return;
+  const unit=mode===1?(parseFloat(getComputedStyle(readerScroll).lineHeight)||16):mode===2?readerScroll.clientHeight:1;
+  event.preventDefault();
+  clearLanding();
+  readerScroll.scrollBy({top:delta*unit,behavior:'instant'});
+}
 const wideReader=matchMedia('(min-width:1200px)'),companionDocs=new Map(),companionPrepared=new Map();
 let companionGeneration=0,companionRaf=0,companionPending=false;
 const COMPANION_CACHE_LIMIT=12;
@@ -7244,7 +7255,7 @@ function showChapterInfo(){
  }
  function bindChapterSections(){
   const list=$('[data-pane="contents"] .rows');list.replaceChildren();
-  HazzardSections.mount({copy,scroll:readerScroll,title:()=>chapterTitle,questions:()=>currentMode==='questions',landOnHeading:heading=>{
+  HazzardSections.mount({copy,scroll:readerScroll,scrollFromReadingGutter,title:()=>chapterTitle,questions:()=>currentMode==='questions',landOnHeading:heading=>{
     revealReading(heading,{block:'nearest',inline:'nearest'});
     const align=()=>{if(heading.isConnected&&!readerScroll.inert)readerScroll.scrollTop+=heading.getBoundingClientRect().top-(readingTopEdge()+8);};
     align();requestAnimationFrame(()=>requestAnimationFrame(align));
@@ -7608,9 +7619,10 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
   if(!panelName&&!opensOnHome&&!stats&&currentMode==='study'&&/^\d+s$/.test(routeChapter)){
     const book=manifestChapters.find(ch=>String(ch.number)===baseChapterId(routeChapter));
     if(book){
-      const low={priority:'low'};
-      loadChapterText(book,low).catch(()=>{});
-      if(book.markUnits)readingJSON(book.markUnits,low).catch(()=>{});
+       const low={priority:'low'};
+       loadChapterText(book,low).catch(()=>{});
+       if(book.textLayout)readingJSON(book.textLayout,low).catch(()=>{});
+       if(book.markUnits)readingJSON(book.markUnits,low).catch(()=>{});
     }
   }
   if(!stats&&currentMode!=='questions'&&!['bank','mock'].includes(routeChapter)||opensOnHome)disposeQuestions();
