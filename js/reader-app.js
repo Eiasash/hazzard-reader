@@ -4152,19 +4152,26 @@ const tableText=node=>node?.textContent.replace(/\s+/g,' ').trim()||'';
      rows.find(row=>row.cells.length>1&&[...row.cells].every(cell=>cell.tagName==='TH'&&cell.scope!=='row'));
    const fields=heading?[...heading.cells].flatMap(cell=>Array(cell.colSpan).fill(tableText(cell))):[];
    const spans=[];
+   let group=null;
     table.classList.add('phone-records');
     if(columns===2)table.classList.add('card-single-field');
    for(const row of rows){
-     if(row===heading||row.parentElement===table.tHead){row.classList.add('phone-record-head');continue;}
-     let column=0;
+     if(row===heading||row.parentElement===table.tHead){row.classList.add('phone-record-head');group=null;continue;}
+     let column=0,first=null;
      for(const cell of row.cells){
        while(spans[column]>0){spans[column]--;column++;}
+       if(column===0&&cell.colSpan===1&&cell.rowSpan===1&&row.cells.length>1)first=cell;
        if(column)cell.dataset.field=fields[column]||(table.closest('[dir]')?.dir==='rtl'?'\u05e2\u05de\u05d5\u05d3\u05d4 ':'Column ')+(column+1);
        if(!tableText(cell)&&!cell.querySelector('img,svg,math'))cell.classList.add('phone-record-empty');
        for(let i=0;i<cell.colSpan;i++)spans[column+i]=cell.rowSpan>1?cell.rowSpan-1:0;
        column+=cell.colSpan;
      }
      while(column<spans.length){if(spans[column]>0)spans[column]--;column++;}
+     const label=first&&!first.querySelector('a,button,input,select,textarea,summary,img,svg,math,[tabindex]')?tableText(first):'';
+     if(label&&group?.label===label&&group.section===row.parentElement){
+       group.first.classList.add('phone-record-group-title');
+       first.classList.add('phone-record-group-repeat');
+     }else group=label?{label,first,section:row.parentElement}:null;
    }
  }
 function paintTableBookmarks(root=document){
@@ -4952,7 +4959,7 @@ let touchActive=false,nativeScrollTouch=false,nativeScrollTimer=0,touchStartY=0,
 let lastTouchEndTime=0,flingUpUntil=0,postTouchUpTravel=0,lastEdgeTapAt=0,pointerDownInfo=null;
 const desktopPersistentBars=matchMedia('(min-width: 900px) and (hover: hover) and (pointer: fine)');
 function setHeaderHidden(topHidden){
-  if(desktopPersistentBars.matches)topHidden=false;
+  if(desktopPersistentBars.matches||questionScreenOpen())topHidden=false;
   if(currentView==='library'||currentView==='desk'||panel.open||(currentView==='reader'&&cid==='drugs'))topHidden=false;
   if(topHidden&&(document.querySelector('dialog:modal,#panel[open][data-primary="false"],#panel[open][data-current-pane="tools"],#highlightEditor:not([hidden])')||!undoToast.hidden||!markBar.hidden||!findBar.hidden)){
     topHidden=false;
@@ -5052,6 +5059,7 @@ function followScroll(scroller,root=false){
   }
   if(delta>0&&!root&&now>scrollIntentUntil&&!touchActive&&!nativeScrollTouch&&(scroller!==readerScroll||now<landingUntil))return;
   if(activeMark&&now<=scrollIntentUntil)dismissMarkBar();
+  if(scroller.id==='mcqViewport'&&questionScreenOpen())return;
   if(y<=2){setHeaderHidden(false);postTouchUpTravel=0;return;}
   if(maxY>40&&y>=maxY-2)return;
   if(delta>0){
