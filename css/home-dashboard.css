@@ -56,8 +56,10 @@ body #desk.page:not([hidden]) {
   padding-block-end:14px;
 }
 @media (min-width:900px) {
-  body #desk.page:not([hidden]) {justify-content:flex-start;gap:var(--s3);min-block-size:0}
+  body #desk.page:not([hidden]) {gap:var(--s3)}
 }
+/* Even spacing between the cards: an empty row (no backup line) takes no share of the gap. */
+body #desk.page:not([hidden])>:is(.home-foot:not(:has(:not([hidden]))),[hidden]) {display:none}
 #desk .home-priorities {display:contents}
 body #desk .dashboard-resume, body #desk a.home-coverage {padding-block:12px;margin:0}
 #desk .home-foot,#desk .dashboard-intro {margin:0}
