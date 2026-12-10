@@ -149,10 +149,6 @@ body:has(#mcqViewport.question-run:not([hidden])) #chapterHeader {transition:non
 body:has(#chapterHeader.is-collapsed):not(:has(#readerUpdateButton:not([hidden]),#highlightEditor:not([hidden]),#markBar:not([hidden]),#readerActions #edgeSections:not([hidden]))) #bottomSlot {
   visibility:hidden;
 }
-body:has(#chapterHeader.is-collapsed):not(:has(#readerUpdateButton:not([hidden]),#highlightEditor:not([hidden]),#markBar:not([hidden]))) #readerViewport:has(>#mcqViewport.question-run:not([hidden])) {
-  --question-top:0px;
-  --reader-bottom:var(--vv-bottom-gap,0px);
-}
 #findBar.bars-hidden {visibility:hidden;pointer-events:none}
 
 #bottomSlot #appTabs{block-size:calc(52px + env(safe-area-inset-bottom,0px));min-block-size:0;max-block-size:calc(52px + env(safe-area-inset-bottom,0px));align-items:stretch;box-sizing:border-box}
