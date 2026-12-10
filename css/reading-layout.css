@@ -115,10 +115,6 @@ body #reader #copy .reading-sources .reading-page-trigger,#panel .reading-source
  .table-wide tr>:first-child {position:sticky;inset-inline-start:0;z-index:1;background:var(--surface);box-shadow:1px 0 var(--rule)}
 .reading-copy figure {margin-inline:0}
 .reading-copy figure>img,.reading-copy .reader-plate img {display:block;max-inline-size:100%;height:auto;margin-inline:auto;cursor:zoom-in}
-#copy[data-reading-book] > :is(figure,.table-wrap) {
-  content-visibility:auto;
-  contain-intrinsic-block-size:auto 260px;
-}
 
 body #reader .reading-end-actions {display:flex;align-items:center;justify-content:space-between;gap:12px;flex-basis:100%;min-width:0}
 body #reader .reading-end-actions .reading-toggle {margin:0;min-width:0;white-space:normal;text-align:end}
