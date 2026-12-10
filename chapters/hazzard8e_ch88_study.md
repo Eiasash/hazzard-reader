@@ -549,44 +549,51 @@ Related organ-specific oncology past-exam questions:
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
+
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-<h3 id="hams-ch41">Ham's chapter 41: Geriatric Oncology</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
-<figure><img src="hams8e_ch41_figure-41-1_943d9664.webp" alt="Figure 41.1"><figcaption>Figure 41.1 (Ham's p. 431)</figcaption></figure>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Frailty and outcomes · p. 430</strong></p>
-<ul>
-<li>A systematic review and metaanalysis analyzed more than 70 studies, which demonstrated that frail patients are considered three times more likely on average to die within 30 days following surgery, and twice as likely to be discharged to facilities other than their homes, have prolonged hospital stays, and have complications postoperatively. The GA, as described previously, has shown to have a direct correlation with surgical outcomes in the literature.</li>
-<li>A systematic review of seven studies concluded that impairments in basic and instrumental activities of daily living, as well as cognitive impairment, are associated with complications postoperatively. An additional study showed that the GA is associated with favorable 6 month postoperative mortality.</li>
-<li>A previously conducted systematic review showed that frail patients are almost five times more likely to experience intolerance to treatment in comparison to fit patients undergoing cancer treatment.A study of women aged 65 and older with breast cancer showed that women evaluated as fit were more likely to be offered and receive hormonal treatment and three times less likely to experience mortality due to breast cancer.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Performance status and triage · p. 430</strong></p>
-<ul>
-<li>The performance scale is on a scale of 0–5, with a score less than 2 equaling good performance. The score is based on activity level and the ability to carry out work or self-care.</li>
-<li>In comparison, the KPS scale is between 0 and100, with equal to or greater than 80 regarded as good performance. Zero in this scale is defined as death, and 100 is normal activity.</li>
-<li>These scales also do not fully encompass the complete GA, taking into account other • Fig. 41.1A decision tree for staging the aging.</li>
-<li>VES-13 Gait cognition syndromes Negative: Positive: refer for CGA no CGA Negative: treatment limited Healthy: usual care by comorbidities comorbidities in older adults or cognitive impairments (see Fig. 41.1).</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Cancer screening · p. 431</strong></p>
-<ul>
-<li>It has been estimated that 40%–60% of screening detected prostate cancers were cases of overdiagnosis.</li>
-<li>ACS recommends women over 55 to have biennial screening if their life expectancy is more than 10 years without an age cutoff to discontinue screening.USPSTF recommends biennial for women aged 55–74, and suggests that there is not sufficient evidence to support screening women &gt;75 years old and that current evidence is insufficient regarding screening.</li>
-<li>Screening with mammography has shown potential benefit in older women in some observational studies, particularly in the detection of earlier-stage breast cancer and reduced breast cancer mortality. However, this can be subject to lead time or length time bias rather than being a benefit of cancer screening.</li>
-<li>The ACS for colorectal cancer (CRC) screening recommends routine screening starting at age 45, with screening continuing until age 75 for individuals with &gt;10-year life expectancy. For adults aged 76–85, clinicians discourage screening for individuals older than 85 years.</li>
-<li>Studies have shown that CRC screening has the greatest potential for benefit in older adults who have never undergone screening, considered fit to undergo treatment of CRC, and/or have at least a 10-year life expectancy.</li>
-<li>In these patients, prior to performing a fecal occult blood test (FOBT) or fecal immunohistochemical test (FIT), it is important to discuss risks of false positives and if they are willing to undergo colonoscopy if the result is positive. Undergoing a colonoscopy can pose challenges for older adults including the burden of bowel prep, undergoing sedation with anesthesia in the presence of more comorbid conditions, and the need for transportation.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Comorbidity and polypharmacy · pp. 432–433</strong></p>
-<ul>
-<li>For example, patients with diabetes have been observed to have higher rates of overall mortality and cancer recurrence. Similarly, cardiovascular comorbidities can increase the risk of mortality in patients undergoing certain cancer treatments, such as neoadjuvant hormonal therapy for prostate cancer.</li>
-<li>A pilot study demonstrated that using a combination of the Beers Criteria, Screening Tool to Alert doctors to Right Treatment/Screening Tool of Older Persons’ Prescriptions (STOPP/START), and the Medication Appropriateness Index can identify and de-prescribe potentially inappropriate medications, leading to symptom reduction and cost savings.</li>
-<li>This approach has been shown to reduce clinically significant drug-related problems and is cost-effective.</li>
-<li>This approach includes evaluating vulnerabilities such as polypharmacy and providing tailored management recommendations, which have been shown to reduce serious chemotherapy-related toxic effects and falls.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Supportive care and decisions · pp. 432–434</strong></p>
-<ul>
-<li>If a patients’ predicted life span is shorter than the timing of cancer recurrence, utilizing adjuvant treatment will have limited benefit. This is one example of careful decisionmaking, which is necessary in every aspect of cancer treatment in older adults.</li>
-<li>Integrative approaches, such as relaxation techniques, yoga, and psychoeducation, can also be beneficial in managing anxiety and depression associated with cancer. It is important to routinely screen for psychosocial risk factors and provide appropriate mental health services, especially during critical treatment and diagnostic junctures.</li>
-<li>It is crucial to address the unique risks faced by elderly cancer patients, such as untreated pain, depression, and a higher likelihood of suicide compared to younger patients.CGA is essential to evaluate baseline cognition, nutritional status, and physical function, which can guide discussions about goals of care and end-of-life planning.</li>
-<li>The ASCO recommends discussing prognosis, documenting a surrogate decision maker, and encouraging the completion of advance directives early, as many patients with advanced cancer may experience altered mental status that limits their decision-making capacity. It is also important to explore patient goals and values, recognizing that these may change over time due to disease progression and treatment-related factors.</li>
-</ul>
+
+### Epidemiology and biology of aging and cancer
+
+- **Global projections and tumor distribution:** Worldwide cancer cases in older adults (**6.7 million** in 2012, representing **47.5%** of all diagnoses) are projected to reach **14 million by 2035**, rising by roughly **144%** in developing regions (especially the Middle East and Northern Africa) versus **54%** in developed countries. Two-thirds of older adults diagnosed globally have **prostate, breast, lung, liver, colorectal, or stomach cancer** (prostate leads in men outside Asia, where lung cancer leads; breast leads in older women).
+- **Financial and practical burden:** Older adults with cancer incur nearly **4× higher** annual healthcare expenditures than peers without cancer, compounded by non-medical burdens such as transportation and help with daily activities.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 429–430</p>
+
+### Cancer screening, presentation, and tumor biology
+
+- **Prostate screening harms:** In the **PLCO trial** (annual PSA for 6 years in men aged 55–74), screening produced **no reduction in prostate cancer mortality** even at **15 years**. PSA testing has a **30%–40%** false-positive rate (prompting anxiety and unnecessary biopsies), and an estimated **40%–60%** of screen-detected prostate cancers represent **overdiagnosis**.
+- **Guideline nuances across breast, colorectal, and lung screening:**
+  - **Breast:** ACS advises biennial mammography past age 55 while life expectancy exceeds **10 years** (no upper age limit), whereas USPSTF advises biennial screening at ages 55–74 and finds insufficient evidence above age 75; observational mortality gains past age 75 may reflect **lead-time or length-time bias**.
+  - **Colorectal:** ACS recommends screening at ages 45–75 (>10-year life expectancy) and discourages it above age 85 (or if life expectancy is <10 years). Benefit is highest in older adults who have **never been screened**, are fit for treatment, and have ≥10-year life expectancy. Before ordering **FOBT/FIT**, discuss false-positive risk and confirm willingness to undergo colonoscopy (including bowel-prep burden, anesthesia sedation with comorbidities, and transportation).
+  - **Lung:** Ham's cites annual low-dose CT for ages 55–74 (up to 80 in USPSTF) with a **30-pack-year** history (current smoker or quit within 15 years), excluding adults with <10-year life expectancy or comorbidities precluding surgery/treatment.
+- **Primary prevention in later life:** **Smoking cessation** is the single most effective preventive behavior, reducing functional decline and improving health outcomes within **2 years**. Physical activity improves mental health, functional status, and treatment tolerance (outweighing exercise risks compared with sedentary frailty), and a high-fiber diet rich in fruits and vegetables may aid primary colon cancer prevention.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 431–432</p>
+
+### Geriatric assessment, toxicity prediction, and interventions
+
+- **Frailty models and performance status cutoffs:** Ham's contrasts the **phenotype model** (Fried frailty index: involuntary loss of ≥10 lb in 6 months, reduced grip strength, difficulty initiating movement, slow walking speed, and fatigue; 0 = fit, 1–2 = prefrail, high count = frail) with the **cumulative aging impairment model** (accumulating deficits linked to mortality, chemotherapy toxicity, and institutionalization). Good performance status is defined as **ECOG <2** (0–5 scale) or **KPS ≥80** (0–100 scale, where 0 = death and 100 = normal activity), though both are subjective and omit cognition and comorbidities; a full clinician-performed GA can take up to **60 minutes**.
+- **Quantified impact of frailty on cancer outcomes:**
+  - **Oncologic surgery:** A meta-analysis of **>70 studies** showed frail patients are **3× more likely** on average to die within 30 days postoperatively and **2× more likely** to be discharged to a facility, have prolonged hospital stays, or develop complications. A 7-study review specifically linked ADL/IADL and cognitive impairments to postoperative complications, and GA correlates with 6-month postoperative mortality.
+  - **Medical oncology:** A systematic review found frail patients are **nearly 5× more likely** to experience treatment intolerance than fit peers. Among women ≥65 with breast cancer, fit women were more likely to receive hormonal therapy and **3× less likely** to die from breast cancer.
+
+<figure><img src="hams8e_ch41_figure-41-1_943d9664.webp" alt="Figure 41.1"><figcaption>Decision tree for staging the aging using VES-13 and comprehensive geriatric assessment (Ham's 8e, Fig. 41.1, p. 431)</figcaption></figure>
+
+- **Comorbidity impact, deprescribing, and care coordination:** Diabetes associates with higher overall mortality and cancer recurrence, and cardiovascular disease raises mortality during treatments such as **neoadjuvant hormonal therapy for prostate cancer**; quantify comorbidity severity with the **Charlson Comorbidity Index (CCI)** or **Cumulative Illness Rating Scale (CIRS)**. In a pilot study, pharmacist-led reviews combining **Beers Criteria, STOPP/START, and the Medication Appropriateness Index** reduced symptoms and costs, and thorough admission/discharge medication reconciliation cost-effectively lowers clinically significant drug-related problems. In a cluster-randomized trial, supplying oncologists with a GA summary and tailored recommendations increased aging-focused discussions and patient satisfaction with communication.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 430–434</p>
+
+### Cancer treatment modalities
+
+- **Quality vs quantity of life and adjuvant-therapy timing:** Older adults—especially with poorer performance status—more often prioritize **quality over quantity of life** (valuing shared meals, social activities, shopping, and exercise, while limited mainly by fatigue, pain, gait imbalance, and dyspnea). Weigh treatment intensity and **time away from home** (infusion visits, postoperative hospitalization) against benefit: when a patient's **predicted life expectancy is shorter than the expected time to cancer recurrence**, adjuvant therapy offers limited benefit.
+
+<p class="section-sources">Sources: Ham's 8e, p. 432</p>
+
+### Palliative care, survivorship, and caregivers
+
+- **Psychosocial and integrative support:** Evidence-based psychosocial interventions that improve mood, distress, and quality of life include **cognitive-behavioral therapy (CBT)**, **meaning-centered psychotherapy**, and **supportive-expressive group therapy**, complemented by integrative modalities (**relaxation techniques, yoga, and psychoeducation**). Screen routinely for psychosocial risk factors at key diagnostic and treatment milestones.
+- **Suicide risk, advance care planning, and hospice:** Older adults with cancer face a **higher risk of suicide** than younger patients in addition to untreated pain and depression. ASCO recommends early discussions of prognosis, **surrogate decision-maker documentation**, and advance directives before altered mental status compromises capacity, revisiting goals as illness progresses. NCCN emphasizes periodic reassessment and escalation of palliative interventions, and timely **hospice care** improves symptom control and reduces caregiver burden.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 433–434</p>
+
 </div>

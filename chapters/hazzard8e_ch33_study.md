@@ -473,104 +473,140 @@ For the **Human Guide** technique, ask the patient's preferred side first. Touch
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
+
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-<h3 id="hams-ch38">Ham's chapter 38: Visual Impairment and Eye Problems</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Presbyopia onset</td><td>Onset around age <strong>45</strong></td><td>Onset in the <strong>fourth decade</strong> (Ham's p. 402)</td></tr>
-<tr><td>Glaucoma definition</td><td>Defined by raised pressure</td><td><strong>Optic neuropathy</strong>: damage can occur &lt;21 mm Hg; pressure &gt;21 mm Hg may spare nerve (Ham's p. 409)</td></tr>
-</tbody>
-</table>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
-<figure><img src="hams8e_ch38_figure-38-2_6704d41a.webp" alt="Figure 38.2"><figcaption>Figure 38.2 (Ham's p. 402)</figcaption></figure>
-<figure><img src="hams8e_ch38_figure-38-1_05c615ea.webp" alt="Figure 38.1"><figcaption>Figure 38.1 (Ham's p. 402)</figcaption></figure>
-<figure><img src="hams8e_ch38_figure-38-3_634dd252.webp" alt="Figure 38.3"><figcaption>Figure 38.3 (Ham's p. 403)</figcaption></figure>
-<figure><img src="hams8e_ch38_figure-38-4_97805b25.webp" alt="Figure 38.4"><figcaption>Figure 38.4 (Ham's p. 404)</figcaption></figure>
-<figure><img src="hams8e_ch38_table-38-1_233eb6e9.webp" alt="Table 38.1"><figcaption>Table 38.1 (Ham's p. 405)</figcaption></figure>
-<figure><img src="hams8e_ch38_box-38-1_b36e92ab.webp" alt="Box 38.1"><figcaption>Box 38.1 (Ham's p. 406)</figcaption></figure>
-<figure><img src="hams8e_ch38_box-38-2_5218e585.webp" alt="Box 38.2"><figcaption>Box 38.2 (Ham's p. 406)</figcaption></figure>
-<figure><img src="hams8e_ch38_table-38-2_14abe99c.webp" alt="Table 38.2"><figcaption>Table 38.2 (Ham's p. 407)</figcaption></figure>
-<figure><img src="hams8e_ch38_table-38-3_318f02a7.webp" alt="Table 38.3"><figcaption>Table 38.3 (Ham's p. 407)</figcaption></figure>
-<figure><img src="hams8e_ch38_table-38-4_9255d043.webp" alt="Table 38.4"><figcaption>Table 38.4 (Ham's p. 408)</figcaption></figure>
-<figure><img src="hams8e_ch38_table-38-5_98b27f04.webp" alt="Table 38.5"><figcaption>Table 38.5 (Ham's p. 410)</figcaption></figure>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>The aging eye · p. 402</strong></p>
-<ul>
-<li>Presbyopia becomes clinically apparent in a person’s fourth decade and is corrected by bifocal lenses.</li>
-<li>This leads to less light reaching the retina, and over sclera Lateral canthus by the age of 60 years the retina receives two-thirds less light than at age 20 years.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>The red eye · pp. 403–407</strong></p>
-<ul>
-<li>Patients who cannot effectively communicate should be assumed to have eye pain when assessing a red eye.</li>
-<li>If no improvement after 4–8 weeks, refer to an ophthalmologist.</li>
-<li>Stye—warm compresses or oral antibiotics, watch for signs of preseptal or orbital cellulitis (severe pain, worsening swelling, conjunctival congestion, any change in vision or pupil examination, and pain on eye movements), which necessitates emergency room referral.</li>
-<li>Viral profuse tearing, minimal exudate; bacterial moderate tearing, profuse exudate. Topical antibiotics if bacterial.</li>
-<li>Viral—highly contagious, hand hygiene, avoid touching eyes or sharing towels, avoid communal activities, as long as discharge is present.</li>
-<li>Lasts for longer than a week. Supportive treatment includes cool compresses and artificial tears, topical antihistamines (e.g., ketotifen), NSAIDs (ketorolac), mast cell stabilizers (e.g., nedocromil and cromolyn); eye care provider referral.</li>
-<li>Condition Signs and Symptoms Retinal detachment Flashes, floaters, decreased vision, and ‘curtain over vision’ Ischemic optic neuropathy Sudden painless loss of vision (complete or partial) in one eye Central or branch artery occlusion; giant cell arteritis Central or branch retinal vein occlusion, loss is either superior or inferior occlusion Scleritis Eye redness, severe pain and/or tenderness, and decreased vision Anterior uveitis Photophobia, eye redness, and decreased vision Posterior uveitis Floaters and decreased vision Corneal ulcers Eye redness, pain, decreased vision, and corneal infiltrate Warm compresses (tap water on clean washcloth) for 3–5 min BID.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Dry eye disease · pp. 403–405</strong></p>
-<ul>
-<li>Quality of life scores associated with moderate and severe dry eyes are similar to angina or hip fracture.</li>
-<li>The most important treatment for dry eye is identifying exacerbating factors and minimizing contributing medications.</li>
-<li>When diagnosing DED, look for any anatomic changes (e.g., ectropion and lagophthalmos), which may require surgery, and for other causative factors.</li>
-<li>Consider possible Sj€ ogren’s syndrome by asking about dry mouth and examining parotid glands for enlargement.</li>
-<li>It is reasonable to start treatment with artificial tears (preferably preservative free) 2–4 times a day. If symptoms do not improve in a week or two, an ophthalmology visit will be appropriate.</li>
-<li>They are fairly well tolerated and reduce the patient’s dependence on artificial tears.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Vision loss: definitions, screening, acute loss · pp. 405–406</strong></p>
-<ul>
-<li>In 2021, a report from the National Health and Aging Trends Study found that 28% of persons at age 71 years were visually impaired.</li>
-<li>The common causes of vision loss in those aged &gt;65 years are uncorrected refractive error, cataracts, age-related macular degeneration (AMD), diabetic retinopathy (DR), and glaucoma.</li>
-<li>A comprehensive eye evaluation for a person aged ≥65 years should occur every 1–2 years.</li>
-<li>Most with diabetes need annual eye examinations and those at risk for glaucoma should have a comprehensive eye evaluation every 1–2 years.</li>
-<li>A patient with unilateral or bilateral painless sudden vision loss needs immediate neuroimaging to detect stroke within the treatment window for thrombolytics.</li>
-<li>AdaptedFromAllenRC,HarperRA,eds. BasicOphthalmology:EssentialsforMedicalStudents.10th ed. SanFrancisco,CA:AmericanAcademyofOphthalmology;2016. painless sudden vision loss to include central retinal vein occlusion or retinal detachment. Painful vision loss needs urgent referral to rule out infectious or other causes.</li>
-<li>Vision loss or impairment, also termed ‘low vision,’ is defined as a BCVA of 20/40 or worse. Blindness is defined as a BCVA of 20/400 or worse.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Age-related macular degeneration · pp. 406–408</strong></p>
-<ul>
-<li>Non-neovascular AMD (dry) causes 80% of cases, whereas neovascular (wet) AMD causes almost 90% of severe vision loss in AMD.</li>
-<li>A primary modifiable risk factor for progression to late AMD is smoking.</li>
-<li>The pathognomonic sign of AMD is drusen (yellow deposits on the macula from death of retinal cells).</li>
-<li>Outcome is strongly associated with the acuity at the start of treatment, making early detection important.</li>
-<li>Progression from early or intermediate AMD to late AMD can occur in a matter of days, causes loss of far and near vision, sudden visual distortion (e.g., straight lines or edges appear wavy), central vision loss, and changes in color vision.</li>
-<li>Patients should be encouraged to do home monitoring with an Amsler grid and to immediately alert their eye care provider of changes.</li>
-<li>According to the 2024 American Academy of Ophthalmology Preferred Practice Pattern for AMD, ‘antioxidant vitamin and mineral supplementation as per the Age-Related Eye Disease Study (AREDS2) should be considered in patients with inter-mediate or advanced AMD.’</li>
-<li>The AREDS2 supplements contain vitamins C and E, lutein, zeaxanthin, zinc oxide, and cupric oxide. There is no evidence supporting use of supplements for patients with less than intermediate AMD and no evidence of value for family members without signs of AMD (level of evidence [LOE] = A).</li>
-<li>First-line treatment for wet AMD is intravitreal injection with anti-VEGF agents (aflibercept, bevacizumab, ranibizumab, brolucizumab, and pegaptanib) (LOE = A).</li>
-<li>Aflibercept and brolucizumab are longer acting and appear to be effective when dosed every 1–2 months.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Cataract · p. 408</strong></p>
-<ul>
-<li>No medications prevent or abolish cataracts. The criterion for surgery is functional visual impairment and not a specific VA or maturity.</li>
-<li>Patients may describe blurring and reduced vision, or ‘second sight’ when cataracts create a denser nucleus, and patients no longer need glasses.</li>
-<li>According to Shekhawat et al., ‘second eye cataract surgery improves visual function and quality of life well beyond levels achieved after first eye cataract surgery alone.’</li>
-<li>Visually impairing cataracts are associated with falls, and first-eye cataract surgery appears to reduce falls.</li>
-<li>Depth perception is affected with changes in the power of eyeglasses after the surgery, and falls may increase.</li>
-<li>Cataract surgery is associated with improved cognition and mood; however, reduction in visual hallucinations is unlikely.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Glaucoma · pp. 409–410</strong></p>
-<ul>
-<li>Glaucoma is an optic neuropathy that leads to peripheral vision loss.</li>
-<li>IOP is relative; some patients have low-pressure glaucoma and optic nerve damage at pressures &lt;21 mm Hg, and others have ocular hypertension with no nerve damage at pressures &gt;21 mm Hg.</li>
-<li>Half of patients with glaucoma are undiagnosed.</li>
-<li>Risk factors for POAG include older age, Black race or Latino/Hispanic ethnicity, elevated IOP, lower ocular perfusion pressure, type 2 diabetes mellitus (DM), family history, high myopia, and male sex.</li>
-<li>A high level of adherence to topical drops is essential to controlling the disease, yet studies show that adherence is poor for topical therapy and declines with the greater number of agents.</li>
-<li>Patients and caregivers using eye drops should know to gently occlude the lower lacrimal duct or to close the eyes after instilling the drops to reduce systemic absorption.</li>
-<li>Occasional (4%) upper respiratory infection/cold/flu; in postmarketing reports exacerbation of asthma, dyspnea, dizziness, and headache Bradycardia, hypotension, decreased libido, bronchospasm, heart failure, heart block, and mask symptoms of hypoglycemia More common in patients with impaired renal function: metabolic acidosis and possibly progression of underlying renal disease Hypotension, fatigue, somnolence, and dry mouth and nose patients Rare, very low systemic absorption most common cause of preventable blindness in working-aged adults and is associated with increased risk for the macrovascular complications of DM, such as heart attack and stroke.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Diabetic retinopathy · p. 410</strong></p>
-<ul>
-<li>The primary cause of moderate vision loss in patients with DR is macular edema that occurs at any stage of DR. Symptoms include visual distortion and decreased VA.</li>
-<li>Management of microvascular complications using anti-VEGF intravitreal therapy is first-line therapy for diabetic macular edema; treatment is for 6 months then as needed.</li>
-<li>Treatment of proliferative retinopathy with VEGF inhibitors requires injections every 2–4 weeks, which reduces adherence.</li>
-<li>Panretinal photocoagulation is indicated for persons with high-risk proliferative (and sometimes severe nonproliferative) retinopathy.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Low-vision rehabilitation and end of life · p. 411</strong></p>
-<ul>
-<li>Consider patients with corrected VA &lt;20/40, contrast sensitivity loss, scotoma, or visual field loss for low-vision rehabilitation.</li>
-<li>When patients have advanced dementia or are at the end of life, consider the burden of glaucoma drops or intraocular injections; burdens may outweigh benefits. Patients with dementia may have distress and agitation when eye drops are instilled.</li>
-<li>Also consider corneal donation at end of life.</li>
-</ul>
+
+### Epidemiology and functional impact
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Low-vision definition and referral cutoff** | Recommends low-vision rehabilitation when better-eye acuity is **<20/50 (<6/15)** | Defines vision impairment ("low vision") as BCVA **20/40 or worse** (blindness **20/400 or worse**) and considers rehabilitation for corrected VA **<20/40** (or contrast loss, scotoma, or field loss) |
+| **Newspaper-print acuity target** | Requires **~20/40 (~6/12)** or better | Lists **20/50** for newspaper print |
+
+- **Prevalence and socioeconomic risk:** A 2021 cohort report found **28%** of adults aged 71 had visual impairment; older age, less education, and lower income associated with all types of visual impairment, while near-VA and contrast-sensitivity losses were more common in non-White and Hispanic older adults.
+- **Uncorrected refractive error:** Financial, transportation, cognitive, and communication barriers leave many older adults with uncorrected refractive error. In a study of **613** residential-care older adults with refractive errors or cataracts, treatment improved mobility, activity limitations, visual symptoms, and psychosocial function.
+
+**Visual acuities required for common daily tasks**
+
+| Visual acuity | Functional benchmark / daily task |
+| --- | --- |
+| **20/20** | Physiologic vision |
+| **20/30–20/100** | Driver's license (varies by jurisdiction) |
+| **20/50** | Newspaper print |
+| **20/70** | Large-print magazines |
+| **20/100** | Check writing |
+| **20/200** | Legal blindness |
+| **20/400** | Paper currency |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 405–406, 408, 411</p>
+
+### Normal age-related visual changes and spectacles
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Presbyopia onset** | Begins around age **45** | Becomes clinically apparent in the **fourth decade** (30s) |
+
+- **Retinal illumination decline:** Combined miosis, blunted pupillary light adjustment, and lens opacification reduce retinal illumination by **two-thirds by age 60** compared with age 20.
+- **Common age-related structural lid and ocular changes:** Beyond optical aging, Ham's highlights **brow ptosis** and **eyelid ptosis** (levator aponeurosis stretching, potentially blocking peripheral vision), **entropion** (inward-turned lower lid causing lash-cornea rubbing or **trichiasis**), **ectropion** (outward-turned lid predisposing to dry eye), **epiphora** (lacrimal pump dysfunction), **lagophthalmos** (incomplete lid closure from CN VII palsy, proptosis, or ectropion), **anterior-chamber crowding** from lifelong lens growth (predisposing hyperopic eyes to angle closure), **slowed trabecular outflow**, and **posterior vitreous detachment (PVD)** from vitreous liquefaction (which can cause retinal traction, tears, or detachment).
+
+<figure><img src="hams8e_ch38_figure-38-1_05c615ea.webp" alt="Figure 38.1"><figcaption>External eye anatomy (Ham's 8e, Fig. 38.1, p. 402)</figcaption></figure>
+
+<figure><img src="hams8e_ch38_figure-38-2_6704d41a.webp" alt="Figure 38.2"><figcaption>Anatomy of the lacrimal apparatus (Ham's 8e, Fig. 38.2, p. 402)</figcaption></figure>
+
+<figure><img src="hams8e_ch38_figure-38-3_634dd252.webp" alt="Figure 38.3"><figcaption>Cross-sectional eye anatomy (Ham's 8e, Fig. 38.3, p. 403)</figcaption></figure>
+
+<figure><img src="hams8e_ch38_figure-38-4_97805b25.webp" alt="Figure 38.4"><figcaption>Retinal and anterior-chamber anatomy (Ham's 8e, Fig. 38.4, p. 404)</figcaption></figure>
+
+<p class="section-sources">Sources: Ham's 8e, pp. 402–404, 402.e1–402.e3</p>
+
+### Prevalent age-related causes of visual impairment
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Glaucoma definition** | Prints glaucoma as "an increase in intraocular pressure" | Defines glaucoma as an **optic neuropathy**; IOP is relative—low-pressure glaucoma damages the optic nerve at **<21 mm Hg**, whereas ocular hypertension may spare the nerve at **>21 mm Hg** |
+
+- **Age-related macular degeneration (AMD):** **Dry (non-neovascular) AMD** accounts for **80%** of cases, whereas **wet (neovascular) AMD** causes nearly **90%** of severe AMD vision loss. **Smoking** is the primary modifiable risk factor for late progression, and **drusen** (yellow macular deposits) are pathognomonic. Progression from early/intermediate to late AMD can happen **within days**, and visual prognosis tracks baseline acuity—encourage home **Amsler grid** monitoring with immediate reporting of sudden distortion. Per the 2024 AAO guideline, **AREDS2** supplements (vitamins C and E, lutein, zeaxanthin, zinc oxide, cupric oxide) are recommended for **intermediate or advanced AMD** only (no evidence in early AMD or unaffected relatives; LOE A). First-line wet AMD therapy is intravitreal **anti-VEGF** (aflibercept, bevacizumab, ranibizumab, brolucizumab, pegaptanib; LOE A), with **aflibercept** and **brolucizumab** effective every **1–2 months**.
+- **Cataracts:** Risk factors include age, trauma, inflammation, metabolic/nutritional defects, smoking, alcohol, UV radiation, and **steroid use**. Nuclear sclerosis can temporarily produce **"second sight"** (patients no longer need reading glasses), starbursts around lights, impaired night driving, and yellow-brown hue shifts. **Second-eye cataract surgery** improves visual function and quality of life well beyond first-eye surgery alone. First-eye surgery appears to reduce falls, but **new eyeglass prescriptions after surgery alter depth perception and may temporarily increase falls** during adaptation. Cataract surgery is associated with improved **cognition and mood**, though reduction in visual hallucinations is unlikely.
+- **Glaucoma (POAG):** Roughly **50%** of glaucoma cases are undiagnosed. POAG affects ~**3%** of adults aged 40–80 worldwide; risk factors include older age, Black race or Latino/Hispanic ethnicity, elevated IOP, lower ocular perfusion pressure, type 2 diabetes, family history, high myopia, and male sex. Because IOP measurement has low sensitivity, **direct visualization of the optic nerve head and retinal nerve fiber layer** is the most reliable detection method (visual fields are most sensitive later). Drop adherence is poor and falls as regimens grow; instruct patients and caregivers to **gently occlude the lower lacrimal duct or close the eyes** after instilling drops to limit systemic absorption.
+
+**Medications used for treating glaucoma and systemic side effects**
+
+| Topical drug class | Examples | Systemic side effects |
+| --- | --- | --- |
+| **Prostaglandin analogs (first-line)** | Latanoprost, bimatoprost, travoprost, latanoprostene | Occasional (4%) URI/cold/flu symptoms; postmarketing reports of asthma exacerbation, dyspnea, dizziness, headache |
+| **β-adrenergic blockers (second-line)** | Timolol, betaxolol, carteolol, levobunolol, metipranolol | Bradycardia, hypotension, decreased libido, bronchospasm, heart failure, heart block, masking of hypoglycemia |
+| **Carbonic anhydrase inhibitors** | Dorzolamide, brinzolamide | More common in renal impairment: metabolic acidosis and possible progression of underlying renal disease |
+| **α-adrenergic agonists** | Brimonidine, apraclonidine | Hypotension, fatigue, somnolence, dry mouth and nose |
+| **Miotics** | Pilocarpine | Rare; sweating and GI side effects in sensitive patients |
+| **ρ-kinase inhibitors** | Netarsudil, ripasudil | Rare; very low systemic absorption |
+
+- **Diabetic retinopathy (DR):** Affects up to **one-third** of patients with diabetes (one-third of whom have vision-threatening disease) and correlates with macrovascular events (MI, stroke). Risk factors include hyperglycemia severity/duration, hypertension, dyslipidemia, smoking, cataract surgery, and Black, Hispanic, or South Asian ancestry. **Macular edema** is the primary cause of moderate vision loss at any stage; first-line therapy is intravitreal **anti-VEGF** (6 months, then as needed). Proliferative DR treated with anti-VEGF needs injections every **2–4 weeks** (limiting adherence), whereas **panretinal photocoagulation** is indicated for high-risk proliferative (and sometimes severe nonproliferative) DR.
+- **Dry eye disease (DED):** Moderate-to-severe DED impairs quality of life comparably to **angina or hip fracture** and has a bidirectional link with poor sleep, depression, and anxiety. Most important treatment is removing exacerbators (especially **anticholinergics** such as oxybutynin—consider switching to a β3-agonist—poorly fitting CPAP masks, dry air, and sleep loss) and checking for **ectropion, lagophthalmos, blepharitis, or Sjögren syndrome** (dry mouth, parotid enlargement). Start **preservative-free artificial tears 2–4×/day** (preserved tears >3–4×/day and OTC vasoconstrictor "antiredness" drops >3–4 days worsen DED); refer if unimproved in **1–2 weeks**. Specialist options include topical **cyclosporine**, **lifitegrast**, **varenicline nasal spray** (raises tear volume, not quality), and **punctal plugs**.
+- **Geriatric red eye assessment and red flags:** Assume noncommunicative patients have **eye pain**. Assess seven elements (Ham's Box 38.2): (1) visual acuity with glasses; (2) conjunctival discharge type and volume; (3) eyelids, extraocular movements, proptosis; (4) corneal opacities; (5) pupil symmetry, shape, reactivity; (6) fluorescein staining under blue light; (7) tonometry if skilled. Refer to ophthalmology **same day** for any **red flag** (Ham's Box 38.1): decreased VA (not clearing with blinking), pain, photophobia, colored halos, ciliary flush, corneal opacification, fluorescein uptake, pupil abnormality (fixed pupil), elevated IOP (**emergent if >40 mm Hg**), or proptosis.
+
+**Common causes of red eye manageable in primary care**
+
+| Condition | Signs and symptoms | Primary-care management |
+| --- | --- | --- |
+| **Blepharitis** | Red eye, no red flags, flaky lash deposits, worse on waking | Warm compresses (clean washcloth, tap water) 3–5 min BID; lid scrubs (2 drops baby shampoo in 2 oz water) BID if oily; preservative-free lubricating drops BID–TID |
+| **Subconjunctival hemorrhage** | Very localized redness, completely asymptomatic | No treatment necessary; monitor for change or worsening |
+| **Stye (hordeolum)** | Painful, red, indurated eyelid lump | Warm compresses or oral antibiotics; emergency referral for preseptal/orbital cellulitis signs (severe pain, worsening swelling, conjunctival congestion, vision/pupil change, pain on eye movements) |
+| **Chalazion** | Painless, freely mobile, solid eyelid lump | Warm compresses BID–QID; refer to ophthalmology if no improvement after **4–8 weeks** |
+| **Viral or bacterial conjunctivitis** | Conjunctival congestion, discharge, foreign-body sensation, no red flags | Swab discharge; viral = profuse tearing, minimal exudate (highly contagious: hand hygiene, no shared towels or communal activities while discharge persists); bacterial = moderate tearing, profuse exudate (topical antibiotics); cool compresses and artificial tears |
+| **Allergic conjunctivitis** | Conjunctival congestion, discharge, foreign-body sensation, no red flags (>1 week) | Cool compresses, artificial tears, topical antihistamines (ketotifen), NSAIDs (ketorolac), mast-cell stabilizers (nedocromil, cromolyn); eye care provider referral |
+
+- **Acute vision loss:** **Sudden painless unilateral or bilateral vision loss** requires **immediate neuroimaging** to evaluate for stroke within the thrombolytic window, plus urgent ophthalmology evaluation (central retinal vein occlusion, retinal detachment). Painful vision loss requires urgent referral to exclude infectious or inflammatory causes.
+
+**Eye conditions requiring immediate referral to an ophthalmologist**
+
+| Condition | Key signs and symptoms |
+| --- | --- |
+| **Retinal detachment** | Flashes, floaters, decreased vision, "curtain over vision" |
+| **Acute angle-closure glaucoma** | Eye pain or headache, ocular hyperemia, dilated pupil, decreased vision, nausea, vomiting |
+| **Ischemic optic neuropathy** | Sudden painless complete or partial vision loss in one eye |
+| **Central or branch retinal artery occlusion; giant cell arteritis** | Sudden painless monocular or hemifield vision loss; probe for jaw claudication, headache, transient diplopia; artery occlusion requires **stroke protocol evaluation within 2 weeks** |
+| **Central or branch retinal vein occlusion** | Sudden painless blurring or vision loss (diffuse in central; superior or inferior in branch) |
+| **Scleritis** | Eye redness, severe pain and/or tenderness, decreased vision |
+| **Anterior uveitis** | Photophobia, eye redness, decreased vision |
+| **Posterior uveitis** | Floaters and decreased vision |
+| **Corneal ulcers** | Eye redness, pain, decreased vision, corneal infiltrate |
+| **Herpes zoster ophthalmicus** | Eye redness, pain, burning, rash, decreased vision, light sensitivity |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 403–411</p>
+
+### Geriatrician's role, referral criteria, and assessments
+
+- **Exam cadence and bedside screening:** Adults aged **≥65** (and those at glaucoma risk) need a comprehensive eye exam every **1–2 years**, and most patients with diabetes need **annual** exams. Use the **pinhole test** as a rapid bedside screen to detect uncorrected refractive error.
+
+**Common ophthalmologic abbreviations**
+
+| Abbreviation | Definition |
+| --- | --- |
+| **VA, DVA, NVA** | Visual acuity; distance VA; near VA |
+| **Sc** | *Sine-correctum*: uncorrected |
+| **cc** | *Cum-correctum*: with correction (glasses or contacts) |
+| **ph** | Pinhole |
+| **OD** | *Oculus dexter* = right eye |
+| **OS** | *Oculus sinister* = left eye (printed as "right eye" in Ham's) |
+| **OU** | *Oculus uterque* = both eyes |
+| **DFE** | Dilated ocular fundus examination |
+| **IOP** | Intraocular pressure |
+| **NPC** | Near point of convergence |
+| **NRA; PRA** | Negative relative accommodation; positive relative accommodation |
+| **MRx** | Manifest refraction (first number = sphere; second = cylinder and axis) |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 402, 405–406, 411</p>
+
+### Psychosocial adaptation and palliative care
+
+- **Advanced dementia and end-of-life care:** Reassess the burden versus benefit of **glaucoma eye drops** or **intravitreal injections** in advanced dementia or near the end of life, because instilling drops can provoke distress and agitation. Consider discussing **corneal donation** at end of life.
+
+<p class="section-sources">Sources: Ham's 8e, p. 411</p>
+
 </div>

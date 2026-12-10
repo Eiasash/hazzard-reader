@@ -497,47 +497,69 @@ Mechanical prophylaxis uses intermittent pneumatic compression (IPC) or graduate
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
+
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-<h3 id="hams-ch18">Ham's chapter 18: Anticoagulation</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Warfarin target INR</td><td>Target INR <strong>2.0–3.0</strong></td><td>Target INR <strong>2.0 to 2.5</strong> for patients over <strong>65</strong> (atrial fibrillation context) (Ham's p. 186)</td></tr>
-<tr><td>General VTE incidence</td><td><strong>2–3 per 1,000</strong></td><td><strong>1–2 per 1,000</strong> (Ham's p. 184)</td></tr>
-<tr><td>Diagnostic imaging for VTE</td><td>Reserves V/Q scan for renal failure or contrast allergy</td><td>Favors computed tomographic angiography when noninvasive testing is negative with high suspicion; cites frequent indeterminate V/Q scans in older adults (Ham's p. 185)</td></tr>
-<tr><td>Extended VTE anticoagulation</td><td>Limits extended therapy to unprovoked VTE</td><td>Beyond <strong>3 months</strong>, considers extended anticoagulation for VTE provoked by a <em>persistent</em> risk factor (Ham's p. 185)</td></tr>
-</tbody>
-</table>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
-<figure><img src="hams8e_ch18_figure-18-1_bb08e2b2.webp" alt="Figure 18.1"><figcaption>Figure 18.1 (Ham's p. 186)</figcaption></figure>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Warfarin · pp. 184–186</strong></p>
-<ul>
-<li>For emergencies and major hemorrhage, 4-factor prothrombin complex concentrate (4F-PCC) provides immediate remediation of coagulopathy by administering the vitamin K-dependent factors. When 4F-PCC is unavailable, plasma can be administered with the caveat of higher transfusion volume and potential transfusion reactions.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Heparins and HIT options · p. 184</strong></p>
-<ul>
-<li>Low-molecular-weight heparin (LMWH) has lower binding to plasma proteins, which produces more predictable dose-response relationships and obviates the need for coagulation monitoring. For this reason, LMWH has a lower incidence of heparin-induced thrombocytopenia, a rare immune-complex-mediated prothrombotic complication.LMWH includes enoxaparin, dalteparin, and tinzaparin.</li>
-<li>LMWH is not suitable for patients with significant kidney disease, as it undergoes renal clearance.</li>
-<li>This makes fondaparinux an effective anticoagulant for patients with suspected or proven HIT.</li>
-<li>All are approved for use during HIT, though hirudin commonly produces antibodies that may result in anaphylaxis on subsequent exposures. Neither bivalirudin nor argatroban poses this immunogenicity risk, and argatroban is safe in severe renal impairment.</li>
-<li>Andexanet alfa is an inactive form of factor Xa and acts as a reversal agent by binding factor Xa inhibitor molecules. When andexanet is not available, PCC and recombinant factor VIIa can be used.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>VTE epidemiology and diagnosis · pp. 184–185</strong></p>
-<ul>
-<li>The Wells prediction rules for DVT and PE perform better in younger patients without comorbidities or a history of VTE and should therefore be used cautiously in older adults.</li>
-<li>Similarly, D-dimer has a low specificity in older adults and may not be sufficient to rule out VTE.Noninvasive testing for DVT, such as upper and lower extremity venous Doppler ultrasound, can confirm the diagnosis when positive; a negative result does not exclude DVT or PE.</li>
-<li>Additionally, the sensitivity of ultrasound decreases in patients who are asymptomatic or who have DVT in the calf.</li>
-<li>The definitive imaging test to rule out the diagnosis is contrast venography.</li>
-<li>In older adults, indeterminate V/Q scans are common, so CT angiography is recommended in patients with negative noninvasive imaging in whom clinical suspicion is high. Older adults undergoing CT angiography have a low rate of contrastinduced nephropathy, and it is generally well tolerated. Additionally, the risks of CT angiography are lower than those of not anticoagulating patients with PE and empirically anticoagulating patients without PE.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>VTE treatment · p. 185</strong></p>
-<ul>
-<li>For example, in patients with isolated distal DVT without severe symptoms or risks for extension, serial imaging for 2 weeks is recommended over anticoagulation.</li>
-<li>For patients with proximal DVT or PE, treatment with DOACs such as apixaban, dabigatran, edoxaban, or rivaroxaban is recommended over vitamin K antagonists.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Perioperative anticoagulation · pp. 186–187</strong></p>
-<ul>
-<li>This is secondary to the risk of perioperative bleeding and the balance against the risk of thrombotic events. Most procedures can be performed while continuing low-dose aspirin. (Central nervous system and spinal procedures are an exception.)</li>
-<li>Dose adjustments are indicated to a lower dose based on age, body weight, and/or renal function. • Fig. 18.1Anticoagulation management in the perioperative time period.</li>
-</ul>
+
+### Heparin-induced thrombocytopenia (HIT)
+
+- **Why LMWH lowers HIT risk:** Unlike unfractionated heparin (which binds antithrombin to inactivate factors IIa, Xa, IXa, XIa, and XIIa and also binds off-target plasma proteins and cells), **LMWH** (enoxaparin, dalteparin, tinzaparin) has lower off-target protein binding, giving a predictable dose-response without routine monitoring and a lower incidence of HIT. LMWH inhibits factor Xa more strongly than thrombin and requires renal clearance.
+- **Fondaparinux and direct thrombin (IIa) inhibitors:** **Fondaparinux** was developed for high anti-Xa specificity, making it effective in suspected or proven HIT. Among direct IIa inhibitors approved for HIT, **hirudin** commonly induces antibodies that may trigger **anaphylaxis** on subsequent exposure, whereas **bivalirudin** and **argatroban** lack this immunogenicity risk. **Dabigatran** is the only oral direct IIa inhibitor and the only IIa inhibitor with a specific reversal agent (idarucizumab).
+
+<p class="section-sources">Sources: Ham's 8e, p. 184</p>
+
+### Epidemiology, risk factors, and thrombophilias
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **General VTE incidence** | **2–3 per 1,000** overall (climbing to 7 per 1,000 over age 70) | **1–2 per 1,000** in the general population |
+
+- **Additional risk and severity notes:** Ham's lists having a **first-degree relative with VTE** among core risk factors and emphasizes that older adults suffer a higher proportion of **severe and fatal VTE** events than younger adults alongside elevated anticoagulant bleeding risk.
+
+<p class="section-sources">Sources: Ham's 8e, p. 184</p>
+
+### Diagnosis of deep vein thrombosis
+
+- **Wells and D-dimer caveats in older adults:** Ham's cautions that the Wells prediction rules for DVT and PE perform better in younger patients without comorbidities or prior VTE and should be applied cautiously in older adults; similarly, D-dimer has low specificity in older adults and may not be sufficient to rule out VTE.
+- **Ultrasound sensitivity limits and gold standard:** Venous Doppler ultrasound confirms DVT when positive, but sensitivity falls in **asymptomatic patients** and **calf (distal) DVT**, so a negative ultrasound does not exclude DVT or PE. **Contrast venography** remains the definitive imaging test to rule out DVT.
+
+<p class="section-sources">Sources: Ham's 8e, p. 185</p>
+
+### Diagnosis of pulmonary embolism
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Imaging for suspected PE** | Uses CTPA as primary imaging and reserves V/Q scanning for severe renal insufficiency or contrast allergy | Recommends **CT angiography** when noninvasive testing is negative with high clinical suspicion, noting frequent indeterminate V/Q scans and low contrast-induced nephropathy risk in older adults |
+
+- **Presentation and diagnostic risk balance:** Ham's notes **60%–70%** of patients with PE are asymptomatic (while symptomatic cases present with new or worsening dyspnea and chest pain without an alternative cause). Older adults tolerate CT angiography well with low rates of contrast-induced nephropathy, and its risks are lower than either leaving PE untreated or empirically anticoagulating patients without PE.
+
+<p class="section-sources">Sources: Ham's 8e, p. 185</p>
+
+### Treatment of venous thromboembolism
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Warfarin target INR** | Target INR **2.0–3.0** for VTE | Recommends target INR **2.0–2.5** for patients **>65 years** (cited in atrial fibrillation maintenance, typically **2–5 mg/day**) |
+| **Extended VTE anticoagulation** | Considers extended therapy (`>3 months`) for unprovoked VTE | Considers extended-phase anticoagulation beyond **3 months** for unprovoked VTE **or** VTE provoked by a **persistent risk factor** |
+
+- **Isolated distal DVT:** For isolated distal DVT without severe symptoms or risk factors for extension, Ham's recommends **serial imaging for 2 weeks** rather than immediate anticoagulation.
+- **Agent selection and IVC filters:** For proximal DVT or PE, DOACs are preferred over VKAs (Ham's also lists **betrixaban** among oral factor Xa inhibitors), and UFH and VKAs are discouraged as first-line VTE therapy because of bleeding complications. Warfarin remains the only approved anticoagulant for atrial fibrillation with moderate-to-severe rheumatic mitral stenosis or mechanical heart valves. For older adults at high bleeding risk who cannot tolerate anticoagulation, an **inferior vena cava (IVC) filter** may be considered to lower PE risk.
+- **Perioperative anticoagulation:** Most procedures can proceed while continuing **low-dose aspirin**, except **central nervous system and spinal procedures**. Interrupting oral anticoagulants balances procedural bleeding risk against thrombotic risk using drug half-life, renal clearance, and procedure risk (Figure 18.1). Note that Figure 18.1 cites Chest 2022/2023 timing (stopping apixaban, rivaroxaban, or edoxaban 1 day before low-risk or 2 days before high-risk surgery; dabigatran 1–4 days before by CrCl `<50` vs `≥50 mL/min` and bleeding risk; warfarin 5 days before; LMWH bridging reserved for high thrombotic risk such as high stroke risk, recent DVT, or high-risk mechanical valve) and mentions considering a postoperative warfarin bolus dose, whereas current practice above advises against routine warfarin loading/bolus doses.
+
+<figure><img src="hams8e_ch18_figure-18-1_bb08e2b2.webp" alt="Figure 18.1"><figcaption>Anticoagulation management in the perioperative period (Ham's 8e, Fig. 18.1, p. 186)</figcaption></figure>
+
+<p class="section-sources">Sources: Ham's 8e, pp. 184–187</p>
+
+### Bleeding risk assessment and anticoagulant reversal
+
+- **Reversal caveats:** For emergency warfarin bleeding, **plasma** is an option when 4F-PCC is unavailable, but carries higher transfusion volume and transfusion-reaction risk. Monitor **aPTT** to assess response after reversing heparin with protamine sulfate. When andexanet alfa is unavailable for factor Xa inhibitor bleeding, Ham's notes **PCC and recombinant factor VIIa** can be used.
+- **Bleeding risk, falls, and deprescribing in older adults:** HAS-BLED has limited predictive power; combining dual antiplatelet therapy with anticoagulation in coronary heart disease raises bleeding risk. In a 2018 cohort of adults **≥90 years** (atrial fibrillation context), anticoagulation averted **15 strokes per 1,000** (**NNT = 67**), and oral anticoagulants lowered both ischemic stroke and intracranial hemorrhage. Conversely, in one study of older adults with **frequent falls**, overall bleeding rates did not differ by anticoagulant use, but among patients who **did bleed**, mortality was higher on anticoagulants (**NNH = 7**). Consider **deprescribing** anticoagulants in severe frailty, limited life expectancy, and elevated bleeding risk through shared decision-making.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 184–187</p>
+
 </div>

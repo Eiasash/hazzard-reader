@@ -505,96 +505,157 @@ Peripheral veins tolerate <strong><10% dextrose; central TPN requires radiograph
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
+
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-<h3 id="hams-ch31">Ham's chapter 31: Malnutrition and Feeding Problems</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Daily energy and protein</td><td>Cites <strong>0.8 g/kg/day</strong> protein RDA (noting 1.0–1.25 g/kg/day is debated) (p. 415)</td><td>Sets daily targets at <strong>30 kcal/kg</strong> and <strong>1.0 g/kg</strong> protein for healthy older adults (Ham's p. 315)</td></tr>
-</tbody>
-</table>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
-<figure><img src="hams8e_ch31_figure-31-1_e5e7e559.webp" alt="Figure 31.1"><figcaption>Figure 31.1 (Ham's p. 311)</figcaption></figure>
-<figure><img src="hams8e_ch31_table-31-1_3f559cc9.webp" alt="Table 31.1"><figcaption>Table 31.1 (Ham's p. 313)</figcaption></figure>
-<figure><img src="hams8e_ch31_box-31-1_938e9155.webp" alt="Box 31.1"><figcaption>Box 31.1 (Ham's p. 314)</figcaption></figure>
-<figure><img src="hams8e_ch31_figure-31-2_99e7e7bc.webp" alt="Figure 31.2"><figcaption>Figure 31.2 (Ham's p. 315)</figcaption></figure>
-<figure><img src="hams8e_ch31_table-31-2_6c3d2043.webp" alt="Table 31.2"><figcaption>Table 31.2 (Ham's p. 315)</figcaption></figure>
-<figure><img src="hams8e_ch31_table-31-2_f7327712.webp" alt="Table 31.2"><figcaption>Table 31.2 (Ham's p. 316)</figcaption></figure>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Prevalence · p. 310</strong></p>
-<ul>
-<li>One study reported 56.3% of community-dwelling older adults were at risk for malnutrition, and 5.9% were malnourished.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Age-related and social risk factors · p. 312</strong></p>
-<ul>
-<li>Aging per se does not cause malnutrition, but age-related changes can impact the dietary quality and amount of food consumed, contributing to unintentional weight loss. Some 20% of older adults are edentulous. Alterations in oral health can impact the ability to lubricate, masticate, and/or swallow food, which can impact dietary intake.</li>
-<li>Xerostomia (dry mouth) can be caused by decreased saliva production, usually because of medications.</li>
-<li>Older adults are more likely to experience chemosensory changes (impaired sense of smell and taste),which can result in poor appetite. Changes to gastric muscular tone and decreased motility can slow gastric emptying, resulting in constipation and early satiety. After age 50 years, about 1%–2% of muscle mass is lost per year,and there is a redistribution of fat around the internal organs. Because lean body mass contains metabolically active tissue, it burns more calories.</li>
-<li>As lean body mass decreases, so does the number of calories required. Anthropometric measures may become altered because of shortening of the spine and changes in skin thickness, turgor, and elasticity.</li>
-<li>Approximately 15%–30% of older adults have anorexia of aging,a physiologic reduction in appetite and food intake seen with advancing age. Decrease in smell and taste perception, hormonal changes in gut mediators, and altered secretion pattern of ghrelin play a role in the early satiation and decreased appetite associated with anorexia of aging.</li>
-<li>Poverty and food insecurity increase the risk of malnutrition; 1 in 11 older adults struggles with food insecurity.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Screening tools · p. 313</strong></p>
-<ul>
-<li>An interdisciplinary approach to address the nutritional needs of older adults includes screening for nutrition risk, conducting a nutrition assessment, initiating nutrition interventions, monitoring and evaluating responses to interventions, and diagnosing malnutrition when appropriate. Nutrition screening is the first step in identifying an older adult who is malnourished or at risk for malnutrition to determine if a detailed nutrition assessment is indicated. There are 21 different nutrition screening and assessment tools for use with older adults; however, the reliability, validity, specificity, and sensitivity of many of these tools are not well established.</li>
-<li>Recheck nutritional score in 6 months 3–5: You are at moderate nutrition risk. Recheck in 3 months 6 or more: You are at high nutritional risk.</li>
-<li>Recheck in 3 months 6 or more: You are at high nutritional risk. Review with healthcare provider. self-administered.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Assessment · p. 314</strong></p>
-<ul>
-<li>Malnutrition can be diagnosed when two of six criteria are present: insufficient energy intake, weight loss, loss of muscle mass, loss of subcutaneous fat, localized or generalized fluid accumulation, and diminished functional status by handgrip strength. Biochemical indicators are no longer used to identify malnutrition.</li>
-<li>Experts recommend interpreting albumin levels based on CRP. If CRP is normal and albumin is low, then the low albumin may suggest low protein status.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Nutrition interventions · pp. 315–316</strong></p>
-<ul>
-<li>Requirements may differ depending on the degree of malnutrition and physiologic stress(LOE = C) Improve oral intake 1.</li>
-<li>Avoid restrictive diets in individuals 75 years of age and older(LOE = C) 2.</li>
-<li>Food fortification, such as adding eggs, oils, or creams to food; or protein powders and maltodextrin to increase protein/energy density of meal(LOE = C) 4.</li>
-<li>Supplements should not replace meals but should be provided between meals and not within the hour preceding a meal and at bedtime(LOE = D) 2.</li>
-<li>Monitor the intake of the prescribed supplement(LOE = C) Provide specialized nutritional support 1.</li>
-<li>Start specialized nutritional support (total parenteral nutrition or tube feeding) when a patient cannot, should not, or will not eat adequately and if the benefits of nutrition outweigh the associated risks (LOE = D) 2.</li>
-<li>Before initiation of specialized nutrition support, review advanced directives regarding the use of artificial nutrition and hydration(LOE = D) Monitor for refeeding syndrome 1.</li>
-<li>Carefully monitor and assess during the first week of aggressive nutritional repletion(LOE = D) 2.</li>
-<li>Assess and correct hypophosphatemia, hypokalemia, hypomagnesemia, hyperglycemia, and hypoglycemia(LOE = D) 3.</li>
-<li>Schedule older adults for tests or procedures early in the day to decrease the length of time they are not allowed to eat and drink(LOE = D) 2.</li>
-<li>If testing late in the day is inevitable, order an early breakfast(LOE = D) 3.</li>
-<li>Refer to the 2017 American Society of Anesthesiologists guideline recommending the length of time patients should be kept NPO for elective surgical procedures(LOE = C) 1.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Dry mouth · p. 315</strong></p>
-<ul>
-<li>Avoid caffeine, alcohol, tobacco, dry, bulky, spicy, salty, or highly acidic foods(LOE = D) 2.</li>
-<li>Sugarless hard candy or chewing gum to stimulate saliva if the individual does not have dementia or dysphagia(LOE = D) 3.</li>
-<li>Keep lips moist with petroleum jelly(LOE = D) 4.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Mealtimes in dementia · p. 316</strong></p>
-<ul>
-<li>Simplify meal presentation; serve one food at a time(LOE = C) 3.</li>
-<li>Use verbal cueing and prompting to encourage self-feeding(LOE = C) 4.</li>
-<li>Demonstrate eating motions so the person can imitate(LOE = C) 5.</li>
-<li>Reduce distractions during mealtimes (eliminate noise, plain tablecloth or placemat)(LOE = C) 8.</li>
-<li>Use finger foods when the individual is no longer able to use utensils(LOE = C) aModified in part from DiMaria-Ghalili, RA.</li>
-</ul>
-<h3 id="hams-ch45">Ham's chapter 45: Geriatric Gastroenterology: A Case-Based Approach</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Significant weight loss</td><td>Uses <strong>5% or more over 6–12 months</strong> to prompt investigation (pp. 405, 424)</td><td>Defines significant unintentional weight loss as <strong>&gt; 5% over 6 months</strong> (Ham's p. 471)</td></tr>
-</tbody>
-</table>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
-<figure><img src="hams8e_ch45_figure-45-1_b7bc19d1.webp" alt="Figure 45.1"><figcaption>Figure 45.1 (Ham's p. 472)</figcaption></figure>
-<figure><img src="hams8e_ch45_figure-45-2_5d8a3894.webp" alt="Figure 45.2"><figcaption>Figure 45.2 (Ham's p. 473)</figcaption></figure>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Unintentional weight loss · pp. 471–472</strong></p>
-<ul>
-<li>About 15%–20% of the population greater than 65 years has unintentional weight loss. Almost 60% of the nursing home residents and 27% of the community-dwelling older adults are estimated to have unintentional weight loss.</li>
-<li>About 25%–33% of the unintentional weight loss is due to gastroenterological disorders.</li>
-<li>Psychiatric disorders, including depression and dementia, contribute to 20% of the unintentional weight loss.</li>
-<li>History taking should include three characteristics to consider, including degree of weight loss, how weight loss is assessed, and the time frame of weight loss. Oral examination to rule out dental and oral disorders is important in the physical examination. Screening for depression and cognitive impairment should be conducted.</li>
-<li>Unintentional weight loss with dyspepsia, dysphagia, melena, hematemesis, or blood per rectum warrants endoscopic evaluation (Fig. 45.2).</li>
-<li>In patients presenting with substantial weight loss, major organic diseases including malignancies are unlikely if the baseline evaluation is completely normal. Despite a normal evaluation and workup with undiagnosed etiology, regular follow-up consultations with a watchful waiting approach are recommended.</li>
-<li>Mirtazapine is an atypical antidepressant with antiemetic properties that can be used as an appetite stimulant if no treatable cause is identified.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>PEG complications · p. 473</strong></p>
-<ul>
-<li>The complications of PEG tubes include peritonitis, PEG site infection, bleeding, tumor seeding, esophageal perforation, leaks, buried bumper syndrome, and tube dislodgement.</li>
-</ul>
+
+### Aging body composition and risks to intake
+
+- **Muscle decline and anorexia of aging:** After age 50, skeletal muscle falls by roughly **1%–2% per year** (sarcopenia affects ~**7%** of men and **11%** of women over age 80; frailty affects ~**25%** over age 85). Roughly **15%–30%** of older adults experience **anorexia of aging**, driven by blunted smell and taste, gut hormone shifts, and altered **ghrelin** secretion causing early satiation.
+- **Oral health, dysphagia, and GI physiology:** About **20%** of older adults are edentulous, and **xerostomia** (most often medication-induced) impairs chewing and swallowing. **Dysphagia** affects **7%–13%** of adults over 65 (and nearly **90%** of patients with Parkinson disease); clinical clues include coughing or choking, food pocketing, wet or hoarse voice, persistent throat clearing, and altered breathing. Screen with the **Sydney Swallow Questionnaire** or the **10-item Eating Assessment Tool (EAT-10)**. Slower gastric emptying (linked to enteric neuron loss) promotes early satiety and constipation, while lower total body water raises concentrations of water-soluble drugs and prolongs half-lives of fat-soluble drugs.
+- **Anthropometry and environmental access:** Spinal shortening and changes in skin thickness, turgor, and elasticity distort standard anthropometric measures. Living alone, poverty, food insecurity, lack of elevators or ramps, and limited public transit restrict grocery access and lead to fewer, less nutritious meals.
+
+<figure><img src="hams8e_ch31_figure-31-1_e5e7e559.webp" alt="Figure 31.1"><figcaption>Risk factors for undernutrition illustrated by clinical approach (Ham's 8e, Fig. 31.1, p. 311)</figcaption></figure>
+
+<figure><img src="hams8e_ch45_figure-45-1_b7bc19d1.webp" alt="Figure 45.1"><figcaption>Physiological changes in the gastrointestinal system in older adults (Ham's 8e, Fig. 45.1, p. 472)</figcaption></figure>
+
+<p class="section-sources">Sources: Ham's 8e, pp. 311–312, 471–472, 474</p>
+
+### Dietary requirements and prevention
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Daily energy and protein** | Cites **0.8 g/kg/day** protein RDA (noting 1.0–1.25 g/kg/day is advised by many experts) and 25–30 kcal/kg/day maintenance | Sets healthy older-adult targets at **30 kcal/kg** energy and **1.0 g/kg** protein daily (LOE C), adjusted for malnutrition and physiologic stress |
+
+- **Micronutrient monitoring:** Alongside macronutrient repletion, Ham's notes monitoring for absorption-related deficiencies and supplementing **vitamin B12, calcium, and iron** when indicated.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 314–315</p>
+
+### Weight loss, BMI and serum proteins
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Significant unintentional weight loss** | Prompts investigation at **≥5% over 6–12 months** (screening high risk ≥5% in 3 months) | Ch. 31 uses **5% in 6–12 months**, whereas Ch. 45 defines significant unintentional weight loss as **>5% over 6 months** |
+
+- **Prevalence and etiologic share:** One study found **56.3%** of community-dwelling older adults at risk for malnutrition and **5.9%** malnourished (nursing-home rates span **1.5%–67%**). Ham's Ch. 45 reports unintentional weight loss in **15%–20%** of adults over 65 (**27%** community-dwelling, nearly **60%** nursing-home residents), with **gastroenterological disorders** causing **25%–33%** and **psychiatric disorders** (depression, dementia) **20%**.
+- **Etiology-based malnutrition framework:** Divides adult malnutrition into **starvation-related** (pure energy deficit without inflammation), **chronic disease-related** (mild-to-moderate inflammation lasting **≥3 months**), and **acute disease/injury-related** (severe inflammation such as sepsis or trauma).
+- **Screening tools:** Of 21 tools for older adults, Ham's highlights **MNA-SF** (6 questions on intake, weight loss, mobility, acute stress/disease, dementia/depression, and BMI or **calf circumference**; **89% sensitivity, 82% specificity**; available as clinician or Self-MNA) and the self-administered **DETERMINE** checklist (best suited to community primary care; note a high positive screen rate).
+
+**DETERMINE Your Nutritional Health checklist (Ham's 8e, Table 31.1)**
+
+| Question | Yes points |
+| --- | --- |
+| I have an illness or condition that made me change the kind and/or amount of food I eat | 2 |
+| I eat fewer than two meals a day | 3 |
+| I eat few fruits or vegetables or milk products | 2 |
+| I have three or more drinks of beer, liquor, or wine almost every day | 2 |
+| I have tooth or mouth problems that make it hard for me to eat | 2 |
+| I don't always have enough money to buy the food I need | 4 |
+| I eat alone most of the time | 1 |
+| I take three or more different prescribed or over-the-counter drugs a day | 1 |
+| Without wanting to, I have lost or gained 10 pounds in the last 6 months | 2 |
+| I am not always physically able to shop, cook, and/or feed myself | 2 |
+
+- **DETERMINE score interpretation:** **0–2** = good (recheck in 6 months); **3–5** = moderate nutrition risk (recheck in 3 months); **≥6** = high nutritional risk (review with healthcare clinician).
+- **Clinical assessment and CRP-guided albumin:** Measure height and weight directly (self-report is unreliable); use **knee-height** or **demi-span** if the patient cannot stand erect. Examine for subcutaneous fat loss (orbital, triceps, rib cage), muscle wasting (temples, clavicles, shoulders, interosseous muscles, scapula, calf), fluid accumulation (extremities, vulvar/scrotal edema, ascites), and signs of inflammation (fever, tachycardia, hyperglycemia). Biochemical markers no longer diagnose malnutrition alone; interpret **albumin with CRP**—low albumin with a **normal CRP** may suggest low protein status.
+
+**Components of a nutrition assessment (Ham's 8e, Box 31.1)**
+
+| Domain | Assessment components |
+| --- | --- |
+| **Anthropometric measurements** | Body mass index, usual adult weight, recent weight changes, skinfold measurements |
+| **Biochemical analysis** | Complete blood count, protein status, C-reactive protein, lipid profile, electrolytes, blood urea nitrogen/creatinine |
+| **Clinical evaluation** | Physical examination, chronic conditions, current health status, oral health and dentition, medication use and polypharmacy |
+| **Dietary history and current intake** | Food preferences/habits, cultural or religious habits, meal frequency, control over food choices, fluid and alcohol intake, special diets, vitamin/mineral/botanical supplements, intake vs. needs, chewing/swallowing problems, functional/cognitive/physiologic barriers to eating |
+
+- **Workup, endoscopy triggers, and watchful waiting:** Characterize weight loss by **degree, assessment method, and timeframe**, plus oral examination and depression/cognition screening. Initial lab evaluation includes CBC, CMP (electrolytes and LFTs), CRP/ESR, ferritin/iron panel, vitamin D, vitamin B12, folate, TSH, HbA1c, HIV screen, lipid panel, and urinalysis. Perform **endoscopy** when unintentional weight loss accompanies **dyspepsia, dysphagia, melena, hematemesis, or rectal bleeding**. If baseline evaluation is completely normal, major organic disease including malignancy is unlikely—follow with **regular watchful waiting** rather than extensive undirected testing.
+
+<figure><img src="hams8e_ch31_figure-31-2_99e7e7bc.webp" alt="Figure 31.2"><figcaption>Weight loss evaluation algorithm (Ham's 8e, Fig. 31.2, p. 315)</figcaption></figure>
+
+<figure><img src="hams8e_ch45_figure-45-2_5d8a3894.webp" alt="Figure 45.2"><figcaption>Stepwise workup of unintentional weight loss in older adults (Ham's 8e, Fig. 45.2, p. 473)</figcaption></figure>
+
+<p class="section-sources">Sources: Ham's 8e, pp. 310, 312–315, 471–473</p>
+
+### Appetite, medicines and eating with others
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Mirtazapine for appetite** | Notes mirtazapine lacks strong evidence for weight gain outside depression | Ch. 31 states appetite stimulants lack adequate evidence for routine use, whereas Ch. 45 notes **mirtazapine** (antidepressant with antiemetic effects) may be used as an appetite stimulant if no treatable cause is found |
+
+- **Practical nutrition strategies:** Ham's Table 31.2 integrates interdisciplinary interventions across oral care, fortification, dysphagia diets, supplement timing (between meals, **not within 1 hour before a meal**, and at bedtime), minimizing NPO fasting (early-day scheduling or early breakfast, citing the 2017 ASA fasting guideline), and dementia mealtime adaptations.
+
+**Multidisciplinary nutrition interventions (Ham's 8e, Table 31.2)**
+
+| Intervention domain | Strategy | LOE |
+| --- | --- | --- |
+| **Interprofessional collaboration** | Collaborate with nursing to assess/monitor risk factors, implement nutrition plans, and detect feeding issues | D |
+| **Interprofessional collaboration** | Collaborate with a dietitian for comprehensive nutrition assessment and interventions | D |
+| **Interprofessional collaboration** | Consult pharmacy to review medications for drug-nutrient interactions | D |
+| **Interprofessional collaboration** | Consult social work for community meal programs, food delivery, and financial assistance | D |
+| **Interprofessional collaboration** | Consult occupational therapy for adaptive eating equipment, positioning devices, and environmental modifications | D |
+| **Interprofessional collaboration** | Consult speech therapy when dysphagia is suspected | C |
+| **Interprofessional collaboration** | Consult physical therapy for exercise to preserve physical function and muscle mass | C |
+| **Interprofessional collaboration** | Consult a dental professional for oral health problems impairing eating | C |
+| **Alleviate dry mouth** | Avoid caffeine, alcohol, tobacco, and dry, bulky, spicy, salty, or highly acidic foods | D |
+| **Alleviate dry mouth** | Offer sugarless hard candy or chewing gum to stimulate saliva if no dementia or dysphagia | D |
+| **Alleviate dry mouth** | Keep lips moist with petroleum jelly | D |
+| **Alleviate dry mouth** | Encourage frequent sips of water | D |
+| **Maintain adequate intake** | Target 30 kcal/kg/day energy and 1.0 g/kg/day protein in healthy older adults | C |
+| **Maintain adequate intake** | Adjust requirements for degree of malnutrition and physiologic stress | C |
+| **Improve oral intake** | Avoid restrictive diets in adults aged ≥75 years | C |
+| **Improve oral intake** | Assess eating ability and provide feeding assistance | D |
+| **Improve oral intake** | Fortify foods (e.g., eggs, oils, creams, protein powders, maltodextrin) to raise protein/energy density | C |
+| **Improve oral intake** | Conduct mealtime rounds to monitor food consumed and assistance needs | D |
+| **Improve oral intake** | Encourage family visits at mealtimes | D |
+| **Improve oral intake** | Invite family to bring favorite foods from home when appropriate | D |
+| **Improve oral intake** | Honor patient food preferences | D |
+| **Improve oral intake** | Offer small, frequent nutrient-dense meals to maintain or regain weight | D |
+| **Improve oral intake** | Provide nutritious snacks | C |
+| **Improve oral intake** | Perform mouth care and place dentures before serving food | D |
+| **Texture-modified diets** | Match diet texture to the degree of chewing or swallowing impairment | C |
+| **Texture-modified diets** | Use soft/bite-sized, minced and moist, pureed, or liquidized textures as indicated | D |
+| **Texture-modified diets** | Serve pureed or chopped foods in a visually appealing manner | C |
+| **Texture-modified diets** | Use commercially thickened liquids when indicated for dysphagia | D |
+| **Texture-modified diets** | Consult speech therapy for safe-swallow strategies (chin tuck, effortful swallow, pacing, bolus size) | D |
+| **Oral supplements** | Give supplements between meals (not within 1 hour before a meal) and at bedtime rather than replacing meals | D |
+| **Oral supplements** | Monitor actual consumption of prescribed supplements | C |
+| **Specialized nutritional support** | Start enteral or parenteral support when oral intake is inadequate and benefits outweigh risks | D |
+| **Specialized nutritional support** | Review advance directives on artificial nutrition and hydration before initiating support | D |
+| **Refeeding syndrome monitoring** | Monitor closely throughout the first week of aggressive nutritional repletion | D |
+| **Refeeding syndrome monitoring** | Assess and correct hypophosphatemia, hypokalemia, hypomagnesemia, hyperglycemia, and hypoglycemia | D |
+| **Refeeding syndrome monitoring** | Track fluid status with daily weights and strict intake and output | D |
+| **Refeeding syndrome monitoring** | Assess for congestive heart failure in patients with cardiac or respiratory disease | D |
+| **NPO orders** | Schedule tests or procedures early in the day to limit fasting duration | D |
+| **NPO orders** | Order an early breakfast if late-day testing is unavoidable | D |
+| **NPO orders** | Follow the 2017 ASA fasting guideline for elective surgical procedures | C |
+| **Dementia mealtime care** | Arrange the plate to facilitate self-feeding | C |
+| **Dementia mealtime care** | Simplify presentation by serving one food item at a time | C |
+| **Dementia mealtime care** | Use verbal cueing and prompting to encourage self-feeding | C |
+| **Dementia mealtime care** | Demonstrate eating motions so the person can imitate | C |
+| **Dementia mealtime care** | Watch for cues of feeling rushed or having swallowing difficulty | C |
+| **Dementia mealtime care** | Check for pocketing of food in the mouth | C |
+| **Dementia mealtime care** | Reduce distractions (eliminate noise; use a plain tablecloth or placemat) | C |
+| **Dementia mealtime care** | Consult occupational therapy for adaptive eating equipment | C |
+| **Dementia mealtime care** | Offer finger foods once utensils can no longer be used | C |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 314–316, 472</p>
+
+### Choosing and monitoring nutritional support
+
+- **Additional PEG complications:** Beyond infection, bleeding, and peritonitis, Ham's Ch. 45 lists **tumor seeding, esophageal perforation, leaks, buried bumper syndrome, and tube dislodgement**.
+- **Gastroparesis feeding route and motility drugs:** A standard gastrostomy (PEG) does **not** bypass the stomach—direct enteral nutrition in severe **gastroparesis** requires **jejunal feeding** (direct jejunostomy or PEG-J). First-line therapy is small, frequent **low-fat, low-fiber** meals (reserving liquid diets for refractory symptoms); **prucalopride** (5-HT4 agonist) and short-course **erythromycin** may aid emptying, whereas **metoclopramide** should not be first-line in older adults because of higher **tardive dyskinesia** risk.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 473–474</p>
+
+### Refeeding after prolonged poor intake
+
+- **Extended monitoring targets:** Ham's advises close monitoring across the **first week** of aggressive repletion, explicitly watching for **hypoglycemia** in addition to hyperglycemia, hypophosphatemia, hypokalemia, and hypomagnesemia, alongside strict intake/output and screening for **congestive heart failure** in patients with cardiopulmonary disease.
+
+<p class="section-sources">Sources: Ham's 8e, p. 316</p>
+
 </div>

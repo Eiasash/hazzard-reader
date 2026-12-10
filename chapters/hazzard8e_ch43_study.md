@@ -447,70 +447,133 @@ Community exercise (64 RCTs) | 23% | p. 638
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
+
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-<h3 id="hams-ch27">Ham's chapter 27: Gait, Balance, and Falls</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Fall incidence and mortality</td><td>Prospective community incidence <strong>32% to 40%</strong> at age <strong>65+</strong> (p. 633)</td><td>About <strong>25%</strong> yearly falls, one-third with mobility problems, and up to <strong>20%–25%</strong> mortality after injurious falls like hip fracture (Ham's p. 269)</td></tr>
-<tr><td>TUG and gait speed</td><td>TUG predictive value limited; no cut-point recommended (p. 637)</td><td>High risk at Timed Up and Go over <strong>12 s</strong> or gait speed below <strong>0.6 m/s</strong> over <strong>4 m</strong> (Ham's p. 272)</td></tr>
-</tbody>
-</table>
+
+### Epidemiology and injury burden
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Community fall rate** | Prospective community studies report falls in **32%–40%** of adults ≥65 years (no stated time frame) | About **25%** report a fall in the past year and **one-third** report mobility problems; serious injurious falls such as hip fracture carry mortality rates up to **20%–25%** |
+
+- **Leading cause of impaired mobility:** **Pain—especially arthritic pain**—is the single most common cause of reduced mobility and abnormal gait in older adults.
+- **Why falls go unreported:** Older adults often omit falls during visits out of embarrassment, fear of nursing-home placement, or the belief that falling is simply part of aging.
+
+<p class="section-sources">Sources: Ham's 8e, p. 269</p>
+
+### Risk factors for falls
+
+- **Neuromuscular balance pathways:** Upright posture integrates three sensory inputs (proprioception via fast Ia/Ib dorsal-column fibers to the cerebellum, vestibular input via cranial nerve VIII, and vision), central processing (frontal cortex planning, basal ganglia initiation/suppression, cerebellar error correction, brainstem posture), and corticospinal/vestibulospinal motor output.
+- **Additional drug and metabolic culprits:** Review **anticonvulsants**, **opioids**, **over-the-counter older antihistamines**, and orthostasis-provoking agents (**alpha-blockers**, **nitrates**, **diuretics**). In diabetic patients taking **metformin**, remember **vitamin B12 deficiency** as a reversible cause of peripheral neuropathy.
+- **Footwear hazards:** Open-heeled shoes (flip-flops, open-heeled slippers) demand more coordination and increase falls, and worn-down soles increase slipping; recommend well-fitting, supportive (laced or Velcroed) shoes with good traction.
+- **Acute rise in falls as an atypical illness clue:** A sudden increase in fall frequency can signal an unrelated acute condition (such as acute appendicitis or a subdural hematoma), often accompanied by delirium—warranting a broad, delirium-style workup.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 269–270, 272, 274</p>
+
+### Fall-risk screening and mobility assessment
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **TUG and gait speed cutoffs** | TUG has limited community predictive value with **no recommended cut-point** (25-study review); World Falls Guidelines use gait speed <0.8 m/s or TUG >15 s | High fall risk is flagged by **TUG >12 s** (stand, walk 10 feet at comfortable pace, turn, return, sit) or usual **gait speed <0.6 m/s** over 4 m |
+
+- **Annual three-question screen:** Ask every older adult yearly (or after any fall): (1) *Have you fallen in the last year?*, (2) *Do you worry about falling?*, and (3) *Do you feel unsteady when standing or walking?* A "yes" to any item triggers multifactorial risk assessment (Fig. 27.1).
+- **Mandatory screens even without reported symptoms:** Measure **orthostatic BP** in every faller regardless of dizziness (asymptomatic orthostasis still precipitates falls) and administer a brief standardized **cognitive test** (MMSE, Mini-Cog, or MoCA) even when no memory loss is reported, so caregivers can be engaged for history and follow-through.
+- **Focused neurological and visual exam pearls:** **Tandem gait** is frequently abnormal in Parkinsonism, vestibular disorders, and peripheral neuropathy—not only cerebellar disease. On the **pull test** (shoulders pulled firmly backward from a comfortable stance with a spotter behind), multiple backward steps or falling signals Parkinsonian postural instability. **Visual field confrontation** is insensitive; refer to ophthalmology for suspected field defects or corrected visual acuity **worse than 20/40**.
+- **Targeted ancillary testing and specialist referrals:**
+  - *Peripheral neuropathy:* Check vitamin B12, fasting glucose or HbA1c, and SPEP with serum free light chains or UPEP (plus thiamine if suspected).
+  - *Neuroimaging and syncope workup:* Image the brain for acute/subacute gait change, vascular Parkinsonism, or suspected **normal-pressure hydrocephalus (NPH)**—noting NPH often presents without the full classic triad, with gait impairment as the most common feature (confirm with pre-/post-lumbar puncture gait assessment). Order spinal imaging for suspected cervical myelopathy (lower-extremity spasticity plus bowel/bladder, sensory, or upper-limb deficits), ECG/ambulatory monitoring/echocardiography for syncope, EEG for suspected seizures, and tilt-table testing or monitored carotid sinus massage for unclear reflex syncope.
+  - *Referrals:* Refer to **neurology/movement disorders** for Parkinsonism—especially "Parkinson plus" signs (early severe postural instability, autonomic failure, or ataxia suggesting **multiple system atrophy**; impaired vertical gaze initiation suggesting **progressive supranuclear palsy**)—or significant Parkinsonism with cognitive impairment (except late-stage Alzheimer disease). Refer to **ENT** for persistent vertigo/nystagmus, **orthopedics** for severe joint deformity, and **podiatry** for foot deformities or footwear issues.
+
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Fall-timing clues and bedside screens (From Ham's 8e, p. 270)</strong></p>
-<pre data-reader-metadata="hams-visual"><code class="language-flow">All fallers: screen postural BP and cognition (Ham's 8e, p. 270)
-Falls on standing or syncope (Ham's 8e, p. 270)?
-yes: Evaluate orthostasis, arrhythmia, and autonomic failure (Ham's 8e, p. 270)
-no: Nocturnal: urgency or B12 neuropathy; new gait/cognition decline: subdural or NPH (Ham's 8e, p. 270)</code></pre>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
-<figure><img src="hams8e_ch27_table-27-1_9e6c6999.webp" alt="Table 27.1"><figcaption>Table 27.1 (Ham's p. 270)</figcaption></figure>
-<figure><img src="hams8e_ch27_table-27-2_52a57d39.webp" alt="Table 27.2"><figcaption>Table 27.2 (Ham's p. 271)</figcaption></figure>
-<figure><img src="hams8e_ch27_figure-27-1_4b1dabd2.webp" alt="Figure 27.1"><figcaption>Figure 27.1 (Ham's p. 275)</figcaption></figure>
-<figure><img src="hams8e_ch27_box-27-1_3c30b882.webp" alt="Box 27.1"><figcaption>Box 27.1 (Ham's p. 276)</figcaption></figure>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Burden and screening · p. 269</strong></p>
-<ul>
-<li>Older adults commonly experience difficulty ambulating, with about 25% reporting a fall in the past year and one-third admitting to mobility problems.</li>
-<li>Pain, especially arthritic pain, is the most common cause of reduced mobility and abnormal gait in older adults.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>History and examination · pp. 270–272</strong></p>
-<ul>
-<li>Regardless of symptoms, orthostatic blood pressure should be obtained in a patient with falls because this can contribute to falls even in the absence of clear patient-reported symptoms.</li>
-<li>The TUG involves having the patient stand up, walk 10 feet at a comfortable pace, turn around, and return to the chair. If this takes longer than 12 s, the person is considered at high fall risk.</li>
-<li>A gait speed of less than 0.6 m/s while walking at normal gait speed over 4 m is also considered a sign of higher risk.</li>
-<li>Excessive sway or stumbling that only occurs with eyes closed indicates a deficit in either the proprioceptive or vestibular mechanisms of postural/balance maintenance.</li>
-<li>Although tandem gait is classically used as an assessment for cerebellar dysfunction, it is also often abnormal in Parkinsonism, vestibular disorders, and peripheral neuropathy.</li>
-<li>Significant unsteadiness (multiple steps backward, falling) is a sign of postural instability seen in patients with Parkinsonism.</li>
-<li>Lower extremity spasticity, especially if combined with bowel or bladder difficulties, sensory abnormalities, or motor or sensory problems in the upper extremities, may suggest cervical myelopathy.</li>
-<li>Footwear with open heels (such as flip-flops or open-heeled slippers) requires more coordination and is associated with falls.</li>
-<li>Patients at risk of falls should have well-fitting and supportive (i. e., laced or Velcroed) shoes with good traction.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Interventions · pp. 273–274</strong></p>
-<ul>
-<li>Fludrocortisone can cause hypokalemia, lower extremity edema, and potentially worsened heart failure.</li>
-<li>Droxidopa is a norepinephrine prodrug that appears to have few side effects other than increasing supine blood pressure, which is a side effect shared with midodrine and fludrocortisone.</li>
-<li>Importantly, although compression stockings and medications may improve symptoms and quality of life, none of these interventions has been shown to decrease falls, although midodrine has been shown to reduce episodes of vasovagal syncope.</li>
-<li>Canes and walkers typically should have their handles set to the height of the break of the patient’s wrist.</li>
-<li>A front-wheeled walker is the most commonly used type in the geriatric population.</li>
-<li>Four-wheeled walkers are more helpful for those with generalized weakness or easy fatigability who may need a seat upon which to rest, or who need to carry an oxygen tank with them.</li>
-<li>However, because this type of four-wheeled walker easily rolls, and its brakes add complexity to use, they are less appropriate for those who are very unstable, and patients with dementia can have difficulty mastering the use of the brakes.</li>
-<li>Deprescribing is a powerful tool for fall risk reduction.</li>
-<li>In particular, benzodiazepines have shown a strong link to falls in observational studies.</li>
-<li>Opiates and tramadol appear to have little to no benefit in comparison to nonopioid therapy and placebo, respectively, in terms of pain or pain-related function.</li>
-<li>Visual acuity worse than 20/40 with correction should prompt an ophthalmology consultation.</li>
-<li>On the other hand, the use of bifocals for vision correction may increase fall risk because the short focal distance of the lower half of the lens obscures the patient’s view of the floor.</li>
-<li>For patients living in facilities, requesting staff to prompt the patient to the toilet at 2- to 3-hour intervals during the day is recommended.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Guidelines and settings · pp. 275–276</strong></p>
-<ul>
-<li>The US Preventive Services Task Force currently recommends exercise interventions in community-dwelling adults at elevated fall risk and multifactorial interventions that seek to identify and address several patient-specific contributing factors to falls—essentially what is described earlier—in selected patients.</li>
-<li>Despite earlier observational data, vitamin D supplementation should not be given for fall prevention in community-dwelling older adults, based on negative results in later randomized trials, although it seems to have a role in the long-term care population and, of course, in vitamin Ddeficient patients.</li>
-<li>Vitamin D supplementation does appear to reduce fall rates in nursing home (NH) residents, who have high baseline rates of deficiency.</li>
-<li>A recent study of multifactorial fall risk reduction measures in the outpatient setting did not show a significant reduction in fall injuries.</li>
-<li>The Cochrane review did not find evidence of effects of almost all interventions in NH settings or hospitals, including bed alarms, medication review, and physiotherapy, mostly because the quality of the available evidence was low.</li>
-<li>The most promising intervention was multifactorial, targeted interventions.</li>
-<li>Of note, a multifaceted, multidisciplinary program with the main goal of decreasing inpatient delirium may also significantly decrease fall rates, as may specialized inpatient geriatric units, which also have a strong emphasis on delirium pre-vention.</li>
-<li>More importantly, limiting mobility in the hospital leads to serious, long-term consequences, including decreased mobility after discharge.</li>
-<li>Neurologic checks (hourly × 4, then q4h × 24h) History 1.</li>
-<li>Is the patient on anticoagulant, NSAID, aspirin, antiplatelet therapy, or known coagulopathy? a 7.</li>
-<li>Any acute change in behaviors, increasing confusion, lethargy, vomiting, or headache? a Notification/Verification 1.</li>
-</ul>
+<pre data-reader-metadata="hams-visual"><code class="language-flow">All fallers: screen orthostatic BP and cognition even without reported symptoms
+Falls shortly after standing or with syncope/presyncope?
+yes: Evaluate orthostatic hypotension, arrhythmia, autonomic insufficiency, or seizures
+no: Nighttime falls -&gt; check urgency, neuropathy, lighting; new unsteadiness or cognitive change -&gt; rule out subdural hematoma or NPH</code></pre>
+
+**Fall-risk contributors suggested by clinical history**
+
+| History domain | Clinical clue | Potential contributing factors |
+| --- | --- | --- |
+| **Timing / location** | Falls occurring shortly after standing up | Orthostatic hypotension |
+| **Timing / location** | Falls at night | Urinary symptoms (urgency, frequency), peripheral neuropathy, poor lighting |
+| **Timing / location** | Falls in the home | Environmental hazards (clutter, rugs, uneven surfaces) |
+| **Associated symptoms** | Syncope or presyncope | Arrhythmia, autonomic insufficiency, seizures |
+| **Associated symptoms** | Unsteadiness or changes in gait | Peripheral neuropathy, subdural hematoma, normal-pressure hydrocephalus |
+| **Associated symptoms** | Cognitive changes | Subdural hematoma, normal-pressure hydrocephalus |
+
+**Fall-risk contributors suggested by physical examination**
+
+| Exam domain | Abnormal finding | Potential contributors |
+| --- | --- | --- |
+| **General** | Orthostatic hypotension | Autonomic insufficiency, dehydration, medications |
+| **General** | Abnormal visual acuity | Refractive error, glaucoma, macular degeneration |
+| **General** | Abnormal visual fields | Stroke, pituitary tumor, glaucoma, macular degeneration |
+| **Cognitive** | Abnormal cognitive testing | Contributing cognitive impairment, normal-pressure hydrocephalus, subdural hematoma |
+| **Cardiovascular** | Heart murmur or irregular rhythm | Structural heart disease, syncope |
+| **Performance / MSK** | Timed Up and Go >12 s | High fall risk |
+| **Performance / MSK** | Gait speed <0.6 m/s | High fall risk |
+| **Performance / MSK** | Crepitus, restricted lower-extremity joint ROM, and pain | Osteoarthritis, previous trauma |
+| **Performance / MSK** | Joint effusions, synovitis, pain | Inflammatory rheumatologic disease, osteoarthritis in some cases |
+| **Neurological** | Dysmetria or dysdiadochokinesia (finger-to-nose, rapid alternating movements) | Cerebellar dysfunction/ataxia, medications, vitamin deficiency (e.g., vitamin B12) |
+| **Neurological** | Rigidity, tremor | Parkinsonism (drug-induced, vascular, or primary) |
+| **Neurological** | Spasticity, hyperreflexia, increased tone, weakness | Stroke, spinal myelopathy |
+| **Neurological** | Impaired sensory testing (pinprick, light touch, vibration, position sense) | Peripheral polyneuropathy, nerve entrapment, radiculopathy, focal cord or brain lesions |
+| **Neurological** | Focal weakness (e.g., foot drop, Trendelenburg) without spasticity | Radiculopathy, anterior horn disease, mononeuropathy, nerve entrapment, focal cord or brain lesions |
+| **Neurological** | Unsteadiness on the pull test | Postural instability in Parkinsonism |
+| **Neurological** | Unsteady tandem gait | Parkinsonism, vestibular disorders, peripheral neuropathy |
+| **Neurological** | Unstable Romberg | Vestibular disorders, proprioceptive disorders |
+| **Gait** | Shuffling, en bloc turn, festination, bradykinesia | Parkinsonism (primary, vascular, drug-induced, or "Parkinson plus" disorder) |
+| **Gait** | Wide-based, cautious, "magnetic" gait with toes pointed outward | Frontal dysfunction mimicking Parkinsonian gait, normal-pressure hydrocephalus, cerebrovascular disease, vitamin B12 deficiency |
+| **Gait** | Steppage gait | Foot drop from peripheral neuropathy, radiculopathy, or stroke |
+| **Gait** | Trendelenburg gait | Contralateral hip abductor weakness from nerve entrapment, radiculopathy, or CNS lesion |
+| **Gait** | Circumduction | Stiff knee, spastic knee extensors from a CNS lesion |
+| **Gait** | Antalgic gait | Painful lower extremity |
+
+<figure><img src="hams8e_ch27_figure-27-1_4b1dabd2.webp" alt="Figure 27.1"><figcaption>Algorithm for fall-risk screening, assessment, and intervention in community-dwelling older adults (Ham's 8e, Fig. 27.1, p. 275)</figcaption></figure>
+
+**Systematic postfall assessment checklist (nursing home or hospital)**
+
+| Phase | Required action or check |
+| --- | --- |
+| **Immediate** | Call for help |
+| **Immediate** | Basic life support: danger, responsiveness, airway, breathing, CPR, defibrillation if indicated (DR ABCD) |
+| **Rapid assessment** | Assess for pain (grimacing, bracing, restlessness) |
+| **Rapid assessment** | Assess for bleeding, skin bruising, or edema |
+| **Rapid assessment** | Assess for injury (leg deformity, inability to move) |
+| **Rapid assessment** | Immobilize cervical spine before moving if any head injury is suspected |
+| **Secondary assessment** | Measure vital signs: sitting and standing BP, pulse, respirations, pulse oximetry, temperature, pain scale |
+| **Secondary assessment** | Check blood glucose |
+| **Secondary assessment** | Perform neurologic checks hourly × 4, then every 4 hours × 24 hours |
+| **History** | Assess communication and obtain the patient's description of the fall |
+| **History** | Obtain witnesses' reports and describe the area where the patient was found |
+| **History** | Check whether an assistive device or human assistance was being used |
+| **History** | Review all prescription and OTC medications taken in the past 24 hours and any recent illnesses |
+| **History (CT indicated)** | Check for anticoagulant, NSAID, aspirin, antiplatelet use, or known coagulopathy (head CT recommended) |
+| **History (CT indicated)** | Check for acute behavioral change, increasing confusion, lethargy, vomiting, or headache (head CT recommended) |
+| **Notification / verification** | Notify healthcare proxy if patient desires or lacks decision-making capacity |
+| **Notification / verification** | Verify advance directive: act per expressed wishes if present; otherwise transfer to ED, evaluate in clinic, or observe per provider recommendation |
+| **Documentation** | Complete fall report, review incident with clinical leadership, and implement prevention changes |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 269–276</p>
+
+### Preventing falls
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Hospital and care-home evidence** | Multifactorial institutional programs (exercise, education, medication review, vitamin D, environment, aids, hip protectors) reduce falls in care homes and hospitals | Notes a Cochrane review found low-quality/inconclusive evidence for most single nursing-home and hospital interventions (bed alarms, medication review, physiotherapy); highlights targeted multifactorial care, vitamin D in deficient nursing-home residents, and **delirium-prevention programs** (including specialized inpatient geriatric units) for inpatient falls |
+
+- **Orthostatic hypotension therapy and fall evidence:** Discontinue or switch offending drugs and use smaller, frequent meals for postprandial hypotension; compression stockings may modestly ease symptoms. Pressor options—**fludrocortisone** (risks hypokalemia, lower-extremity edema, worsened HF), **midodrine** (α1-agonist; risks urinary retention in men; reduces vasovagal syncope), and **droxidopa** (norepinephrine prodrug)—all share the adverse effect of **supine hypertension**. Although compression stockings and drugs improve symptoms and quality of life, **none has been proven to decrease falls**.
+- **Assistive devices and orthotics:** Inspect fit, wear, and hand placement (borrowed devices are often mis-sized); set cane and walker handles to the **height of the break of the wrist**. A **cane** adds proprioceptive ground feedback (helpful in neuropathy) and offloads a weak or painful limb. **Front-wheeled walkers** are most common in geriatrics; **four-wheeled walkers** suit easily fatigued patients needing a seat or oxygen transport, but roll easily and require brake mastery—making them less appropriate for very unstable patients or dementia. Use an **ankle-foot orthosis (AFO)** for foot drop (maintains dorsiflexion) and shoe inserts/orthotic shoes for plantar fasciitis or foot deformity.
+- **Osteoarthritis pain and deprescribing:** For OA-related gait impairment, use PT-directed or aquatic exercise, weight loss, **topical NSAIDs** (fewer systemic risks than oral NSAIDs), or short-term corticosteroid/hyaluronic acid injections; scheduled acetaminophen has questioned efficacy for knee/hip OA, and **opioids and tramadol** offer little to no benefit over nonopioid therapy or placebo for pain or function.
+- **Toileting, osteoporosis, and wearable alerts:** In facilities, prompt residents to the toilet every **2–3 hours** during the day and consider absorbent briefs to reduce anxious rushing. Use elevated fall risk as a trigger to screen and treat **osteoporosis**, and consider wearable **emergency response / accelerometer fall-detection systems** for patients living alone.
+- **Avoid routine hospital mobility restriction:** Bed rest and mobility restriction intended to prevent inpatient falls cause muscle atrophy and lasting **post-discharge mobility loss**; any restriction must be well justified and monitored for early discontinuation.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 273–276</p>
+
 </div>

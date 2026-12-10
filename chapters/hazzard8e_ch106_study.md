@@ -741,45 +741,110 @@ Simple cystitis is <strong>confined to the bladder</strong>, whereas complicated
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
+
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-<h3 id="hams-ch49">Ham's chapter 49: Infectious Diseases</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Pyuria cutoff and predictive value</td><td>Measures white cells per high-power field (p. 1700)</td><td>Sets pyuria at <strong>≥10</strong> white cells per low-power field; <strong>30%</strong> of asymptomatic older adults have persistent pyuria; absent pyuria is <strong>99%</strong> predictive of no UTI (Ham's p. 539)</td></tr>
-<tr><td>Nitrofurantoin renal clearance cutoff</td><td>Good option at creatinine clearance ≥<strong>30 mL/min</strong> (p. 1709)</td><td>Avoids nitrofurantoin below creatinine clearance <strong>40 mL/min</strong>; doses UTI table for ≥<strong>40 mL/min</strong> (Ham's p. 540)</td></tr>
-</tbody>
-</table>
+
+### Definitions
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Pyuria cutoff and predictive value** | Defines pyuria as **≥10 WBCs per high-power field (hpf)**; notes poor specificity in older women | Sets pyuria at **≥10 WBCs per low-power field (lpf)**; **30%** of asymptomatic older adults have persistent pyuria, while a **negative urinalysis for pyuria is 99% predictive** that bacteriuria and UTI are absent |
+
+- **Non-UTI causes of pyuria:** Pyuria can also result from **nephrolithiasis** or adjacent bowel inflammation (**diverticulitis**, **inflammatory bowel disease**, or **intraabdominal abscess**).
+
+<p class="section-sources">Sources: Ham's 8e, p. 539</p>
+
+### Asymptomatic bacteriuria: whom to screen and treat
+
+- **Very low bacteremia risk in isolated mental-status change:** In a large multicenter cohort of nearly **12,000** hospitalized patients with bacteriuria, bacteremia occurred in only **0.7%** of those with altered mental status and no physical signs of infection. Even with the strongest urinary bacteremia predictors (hemodynamic instability or leukocytosis), bacteremia rates did **not exceed 2%**, supporting withholding antibiotics when systemic and localizing signs are absent.
+
+<p class="section-sources">Sources: Ham's 8e, p. 540</p>
+
+### Postacute and long-term care residents: recognizing UTI
+
+- **Physical exam clues in cognitively impaired residents:** Reproducible tenderness over the **external genitalia (men)**, **bladder**, or **flanks** with bacteriuria and pyuria provides presumptive evidence of UTI—especially when tenderness resolves with therapy. In men lacking pyelonephritis signs, fever, hemodynamic instability, **perineal pain**, and a **tender prostate** on digital exam point to acute prostatitis.
+- **Urinary source of fever by catheter status:** Only **10%** of isolated febrile episodes in nursing-home residents stem from a urinary source (warranting evaluation for alternative infections), whereas **50%** of febrile patients with **urinary catheters** have secondary bacteremia with the same urinary organism.
+
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Urinary fever and bacteremia rates (%) (From Ham's 8e, p. 540)</strong></p>
 <pre data-reader-metadata="hams-visual"><code class="language-chart">type: bar
 title: Urinary fever and bacteremia rates (%) (From Ham's 8e, p. 540)
-Isolated mental change bacteremia | 0.7% | Ham's 8e, p. 540
-Mental change + leukocytosis/instability (≤) | 2% | Ham's 8e, p. 540
-Nursing-home fevers with urinary source | 10% | Ham's 8e, p. 540
-Febrile catheterized patients with bacteremia | 50% | Ham's 8e, p. 540</code></pre>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
-<figure><img src="hams8e_ch49_table-49-2_f4b9b992.webp" alt="Table 49.2"><figcaption>Table 49.2 (Ham's p. 541)</figcaption></figure>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Bacteriuria, pyuria and fever · pp. 539–540</strong></p>
-<ul>
-<li>A negative urinalysis for pyuria is 99% predictive that bacteriuria, and hence UTI, is not present.</li>
-<li>While isolated fever in nursing home residents is a concern, only 10% of febrile episodes are associated with a urinary source, so alternative causes of infection should also be sought.</li>
-<li>A large multicenter cohort study recently compared rates of bacteremia in almost 12,000 hospitalized patients with bacteriuria who received antibiotics versus those that did not.</li>
-<li>Of those that had altered mental status but no physical signs of infection, bacteremia occurred in 0.7% of patients.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Treating urinary infection · pp. 540–541</strong></p>
-<ul>
-<li>In men with acute bacterial prostatitis, 2–4 weeks of oral Pyelonephritis/Uncomplicated UTI (Women) Febrile Cystitis (Men) Complicated UTI Obtain a urine culture Check renal function • Hospitalize if unable to take oral medications Ciprofloxacin 500 mg BID × 7 days Levofloxacin 750 mg QD × 7 days TMP/SMZ DS BID × 14 days β-lactam 10–14 days (less efficacious) + ceftriaxone IV or IM as first dose bAvoidifearlypyelonephritissuspected.</li>
-<li>For patients with short-term catheters in whom the catheter is removed and there are no upper tract symptoms, 3 days of antibiotic treatment may be sufficient.</li>
-<li>Some recommend 5–7 days if the patient is not severely ill and the clinical response is prompt.</li>
-<li>Longer duration of therapy from 10 to 14 days is recommended for a delayed response (Box 49.1).</li>
-<li>Use of antimicrobial agents that penetrate prostatic tissue (quinolones, trimethoprimsulfamethoxazole, and fosfomycin) is recommended.</li>
-<li>For a patient with frequent and transient episodes of mental status changes that do not meet criteria for delirium, a trial of IV fluids to treat dehydration and promote urinary tract flushing could be considered.</li>
-<li>Alternatively, a trial of empiric antibiotics could be started, but stopped at 72 hours if the urine culture is negative, the patient does not improve on empiric therapy, or another diagnosis becomes evident.</li>
-<li>Empiric treatment of bacteriuria related to chronic indwelling urinary catheters should be started if fever or hemodynamic instability are present without another focus evident.</li>
-<li>A randomized trial found that nursing homes that used this algorithm had similar outcomes and reduced antibiotic use compared with nursing homes that were randomized to usual care.</li>
-<li>Second-line treatment oral options (women only) Quinolones IVIntravenous;TMP/SMZDStrimethoprim-sulfamethoxazoledouble-strength. aDosingisbasedoncreatinineclearancegreaterthanorequaltocc/min. and if institutional antibiogram data or recent urine culture results are available within the past 6–14 months.</li>
-<li>In two-thirds of instances where urine cultures were obtained, most patients had relapse with the same organism and resistance pattern.</li>
-<li>In addition, ultrasound or computerized tomography (CT) should be considered if fever or bacteriuria fails to improve on appropriate therapy or if the patient has recurrent UTI to rule out the presence of obstruction or abscess.</li>
-<li>Routine catheter changes or irrigation with antimicrobial agents are not effective in preventing infection.</li>
-</ul>
+Isolated mental change bacteremia | 0.7% | Ham's 8e (p. 540)
+Mental change + leukocytosis/instability (≤) | 2% | Ham's 8e (p. 540)
+Nursing-home fevers with urinary source | 10% | Ham's 8e (p. 540)
+Febrile catheterized patients with bacteremia | 50% | Ham's 8e (p. 540)</code></pre>
+
+<p class="section-sources">Sources: Ham's 8e, pp. 539–540</p>
+
+### Indwelling urinary catheters
+
+- **Diagnosis of exclusion and treatment duration:** In a patient with a chronic indwelling catheter, UTI is a **diagnosis of exclusion**—start empiric therapy for fever or hemodynamic instability without another focus, whereas stable patients should await culture results once CAUTI criteria are met. When a **short-term catheter** is removed and no upper-tract symptoms are present, **3 days** of antibiotics may suffice; some clinicians use **5–7 days** for non-severe illness with prompt response (**7 days** in Box 49.1), and **10–14 days** for delayed response.
+- **Additional catheter care points (Box 49.1):** **Enhanced meatal care** is explicitly **not recommended** (alongside routine catheter changes, routine irrigation, and routine antimicrobial prophylaxis). **Intermittent urethral catheterization** may cause fewer infections. Although suppressive antibiotics can reduce recurrent UTIs in spinal-cord-injury patients with chronic catheters, resistance emerges rapidly.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 540–542</p>
+
+### Microbiology
+
+- **Sex- and setting-specific pathogens:** In healthy older **men** with symptomatic bacteriuria, *Proteus mirabilis* and enterococci commonly accompany *E. coli*. In healthcare-associated complicated UTI, *Pseudomonas aeruginosa* and *Candida albicans* occur more frequently; **chronic indwelling catheters** specifically associate with ***Providencia stuartii*** and **coagulase-negative staphylococci**. True polymicrobial UTI can occur in institutionalized older adults even **without** an indwelling catheter.
+
+<p class="section-sources">Sources: Ham's 8e, p. 540</p>
+
+### Treating acute simple cystitis
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Nitrofurantoin renal cutoff** | Avoids nitrofurantoin below **CrCl 30 mL/min** | Avoids nitrofurantoin below **CrCl 40 mL/min** and bases all UTI table regimens on **CrCl ≥40 mL/min** |
+| **Culture before uncomplicated female cystitis** | Advises urine culture before treating older adults for acute simple cystitis | Healthy older women with uncomplicated cystitis (no diabetes, immunosuppression, tract abnormality, catheter, or nosocomial acquisition) do **not necessarily require pre-treatment culture** unless pyelonephritis, recurrence, or local resistance is a concern |
+| **Fosfomycin prostate penetration** | States neither nitrofurantoin nor fosfomycin penetrates the prostate | Lists **fosfomycin** alongside quinolones and TMP-SMX as agents that penetrate prostatic tissue in bacterial prostatitis |
+
+- **Bacterial prostatitis duration:** Following initial IV therapy for acute bacterial prostatitis, give **2–4 weeks** of oral therapy; relapsing symptomatic bacteriuria may require **~4 weeks** to eradicate a chronic prostatic focus.
+
+**Oral antibiotic regimens for urinary tract infection (CrCl ≥40 mL/min, Table 49.2)**
+
+| Syndrome and patient group | Oral regimen | Duration | Key caveats |
+| --- | --- | --- | --- |
+| **Simple cystitis — women (first-line)** | Nitrofurantoin 100 mg BID | 5 days | Avoid if early pyelonephritis suspected |
+| **Simple cystitis — women (first-line)** | TMP-SMX DS BID | 3 days | Avoid if prior UTI within 3 months or ≥20% local sulfa resistance |
+| **Simple cystitis — women (first-line)** | Fosfomycin 3 g | Single dose | Lower efficacy; avoid if early pyelonephritis suspected |
+| **Simple cystitis — women (first-line)** | Pivmecillinam 400 mg BID | 5 days | Lower efficacy; avoid if early pyelonephritis suspected |
+| **Simple cystitis — women (second-line)** | Fluoroquinolones | Per agent | Reserve as second-line option in women |
+| **Simple cystitis — men (first-line)** | Nitrofurantoin 100 mg BID | 7 days | Afebrile bladder-confined cystitis only |
+| **Simple cystitis — men (first-line)** | TMP-SMX 160/800 mg BID | 7 days | First-line option in afebrile men |
+| **Simple cystitis — men (first-line)** | Fluoroquinolones | 5–7 days | Listed among first-line male cystitis options |
+| **Simple cystitis — men (first-line)** | β-lactams (amoxicillin-clavulanate, cefaclor, or cefpodoxime) | 7 days | Listed among first-line male cystitis options |
+| **Pyelonephritis / febrile male cystitis / complicated UTI** | Ciprofloxacin 500 mg BID | 7 days | Obtain urine culture and check renal function; hospitalize if unable to take oral drugs |
+| **Pyelonephritis / febrile male cystitis / complicated UTI** | Levofloxacin 750 mg daily | 7 days | Obtain urine culture and check renal function; hospitalize if unable to take oral drugs |
+| **Pyelonephritis / febrile male cystitis / complicated UTI** | TMP-SMX DS BID | 14 days | Obtain urine culture and check renal function; hospitalize if unable to take oral drugs |
+| **Pyelonephritis / febrile male cystitis / complicated UTI** | β-lactam + initial IV or IM ceftriaxone dose | 10–14 days | Less efficacious than fluoroquinolones or TMP-SMX |
+
+*Simple cystitis prerequisites: able to tolerate oral medication and absence of pyelonephritis symptoms, fever, flank pain, or drug allergy.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 540–541</p>
+
+### Treating complicated UTI
+
+- **Prior culture window and relapse predictability:** Guide empiric therapy by institutional antibiograms or prior urine cultures from the past **6–14 months**; in **two-thirds** of cases with prior cultures, relapse involves the same organism and resistance pattern.
+- **Follow-up cultures and imaging:** Repeat urine cultures **only** when symptoms persist or recur (to detect a new resistant organism). Consider **ultrasound or CT** if fever or bacteriuria fails to improve on appropriate therapy or in recurrent UTI to exclude **obstruction or abscess**; relapsing UTI with the **same organism** warrants evaluating for remediable anatomic defects.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 540–542</p>
+
+### Postacute and long-term care residents: treatment
+
+- **Transient non-delirium mental changes and 72-hour antibiotic stop rule:** For frequent, transient mental-status changes not meeting delirium criteria, Ham's notes considering a trial of **IV fluids** (to correct dehydration and promote urinary flushing). If an empiric antibiotic trial is started instead, **stop at 72 hours** if the urine culture is negative, the resident does not improve, or another diagnosis emerges (UTI can also be excluded if the resident improves despite isolating an organism resistant to the empiric drug). In a randomized trial, nursing homes using this structured algorithm lowered antibiotic use with similar clinical outcomes compared with usual care.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 541–542</p>
+
+### Preventing recurrent UTI
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Prophylaxis in uncomplicated recurrent UTI** | Advises against routine suppressive antibiotics; insufficient evidence for methenamine hippurate | Notes **postcoital or once-daily low-dose** TMP-SMX, quinolones, nitrofurantoin, or **methenamine hippurate** may be considered in older women with uncomplicated recurrent symptomatic UTI, alongside topical estrogen and cranberry juice |
+
+<p class="section-sources">Sources: Ham's 8e, p. 540</p>
+
 </div>

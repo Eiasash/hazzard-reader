@@ -735,28 +735,47 @@ It may <strong>reduce the need for endoscopic hemostasis</strong>, although it d
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
+
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-<h3 id="hams-ch45">Ham's chapter 45: Geriatric Gastroenterology: A Case-Based Approach</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Gastroparesis · p. 474</strong></p>
-<ul>
-<li>Gastroparesis most often presents with nausea, vomiting, and abdominal pain, often postprandial. Gastroparesis in older adults can also commonly present with early satiety and bloating.</li>
-<li>A thorough review of medications with a focus on identifying those that can delay gastric emptying is critical: calcium channel blockers, anticholinergics, or opioids, to name leading offenders. Gastroparesis may be associated with Parkinson’s disease, diabetes, hypothyroidism, or connective tissue diseases.</li>
-<li>Small, frequent meals with a low-fat low-fiber diet are the first-line recommendation.</li>
-<li>A liquid diet should be considered a last-resort nutritional intervention for those with refractory symptoms.</li>
-<li>Prucalopride, a third generation 5-HT4 agonist, has been shown in prospective studies to improve symptoms and quality of life in patients with gastroparesis as well as enhance gastric emptying. Erythromycin can be considered in short courses.</li>
-<li>Metoclopramide can be prescribed to be used between meals, but the risk of tardive dyskinesia is higher in older adults, and this should not be considered a first-line treatment option, especially in older adults. It is important to remember that a percutaneous gastrostomy tube will not bypass the stomach and, therefore, if direct enteral nutrition is required for severe gastroparesis, feeding through a jejunostomy will be required.</li>
-<li>In some centers, a gastric peroral endoscopic myotomy (G- POEM) of the pyloric sphincter may be offered for patients with severe refractory gastroparesis.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Celiac disease · pp. 475–476</strong></p>
-<ul>
-<li>A. Ulcerative colitis B. Microscopic colitis C. Celiac disease D. Ischemic colitis Celiac disease is an autoimmune reaction triggered by gluten exposure. The global prevalence of celiac disease is estimated to be 1.4%.</li>
-<li>People with other autoimmune disorders (e.g., thyroiditis or type 1 diabetes) are at increased risk for developing celiac disease.</li>
-<li>Rarely, people with celiac disease can experience a predominance of constipation. Celiac disease should also be considered in the differential diagnosis in patients with iron deficiency anemia.</li>
-<li>Testing for antitissue transglutaminase (tTG) IgA antibodies is the first-line screening tool for celiac disease.</li>
-<li>In order to ensure that testing is accurate, a serum IgA level should be checked as well. If IgA deficiency is present, IgG-based tests (such as deamidated gliadin peptide [DGP] IgG) should be used for diagnosis.</li>
-<li>The gold standard for confirming the diagnosis is small intestine biopsy via upper endoscopy. It reveals villous atrophy, crypt hyperplasia, and increased intraepithelial lymphocytes, typical of celiac disease.</li>
-<li>Genetic testing for HLA-DQ2 and HLA-DQ8 can help exclude celiac disease if negative, as these alleles are necessary for the disease to occur, though their presence alone does not confirm the disease.</li>
-<li>The mainstay of treatment for celiac disease is a gluten-free diet.</li>
-<li>Beyond treating the disease itself, older adults with celiac disease should be monitored closely for osteopenia and osteoporosis.</li>
-</ul>
+
+### Evaluating suspected reflux
+
+- **Unintentional weight loss and alarm features:** Defined as loss of **>5%** of body weight over the prior **6 months** (gastrointestinal disorders account for **25%–33%** of cases). Pair unintentional weight loss with dyspepsia, dysphagia, melena, hematemesis, or blood per rectum as an indication for endoscopic evaluation.
+- **Dysphagia screening and neuromuscular risk:** Edentulous older adults frequently develop dysphagia because impaired tongue–tooth interaction weakens tongue propulsion, prolongs submental muscle response, and delays laryngeal vestibule closure and upper esophageal sphincter opening. Swallowing impairment affects almost **90%** of patients with Parkinson disease and closely tracks frailty and sarcopenia. Screen proactively using the **Sydney Swallow Questionnaire**, the **10-item Eating Assessment Tool (EAT-10)**, or direct questioning.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 471–474</p>
+
+### Long-term PPI safety
+
+- **Microscopic colitis and chronic diarrhea:** New-onset, urgent watery diarrhea in an older adult taking NSAIDs and a PPI should raise suspicion for **microscopic colitis**, which requires gastroenterology referral and endoscopic biopsy for histologic diagnosis. Do not reflexively discontinue a PPI prescribed for gastroprotection before excluding other etiologies; once confirmed, treat with an enteral corticosteroid and deprescribe implicated NSAIDs and PPIs if feasible.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 477–478</p>
+
+### Gastroparesis
+
+*Topic added by Ham's (not covered in Hazzard Ch. 85).*
+
+- **Epidemiology and presentation:** Delayed gastric emptying without mechanical obstruction affects **0.16%–0.24%** of the general population and increases substantially with age (more common in women and patients with diabetes), possibly due to enteric neuron degeneration. Beyond postprandial nausea, vomiting, and abdominal pain, older adults commonly present with **early satiety** and **bloating**, worsening after large or fatty meals.
+- **Contributors and workup:** Review medications that slow gastric emptying—especially **calcium channel blockers**, **anticholinergics**, and **opioids**—and assess for diabetes, Parkinson disease, hypothyroidism, connective tissue disease, prior abdominal surgery, alcohol, and tobacco. Initial testing includes a comprehensive metabolic panel with calcium and electrolytes, **TSH**, and **HbA1c**; perform **upper endoscopy** to rule out mechanical obstruction and a **gastric emptying study** to confirm the diagnosis.
+- **Stepwise management:**
+  - **Diet (first-line):** Small, frequent, low-fat, low-fiber meals (ideally with dietitian guidance); reserve a **liquid diet** as a last resort for refractory symptoms.
+  - **Prokinetic therapy:** **Prucalopride** (a third-generation 5-HT4 agonist) improved symptoms, quality of life, and gastric emptying in prospective studies. Short courses of **erythromycin** may be considered. **Metoclopramide** (taken between meals) should **not** be first-line in older adults because of heightened tardive dyskinesia risk.
+  - **Refractory disease:** A percutaneous gastrostomy (PEG) tube does **not** bypass the stomach; severe refractory gastroparesis requiring enteral nutrition needs **jejunostomy** feeding (direct or via gastrostomy). Selected centers may offer **gastric peroral endoscopic myotomy (G-POEM)** of the pyloric sphincter.
+
+<p class="section-sources">Sources: Ham's 8e, p. 474</p>
+
+### Celiac disease
+
+*Topic added by Ham's (not covered in Hazzard Ch. 85).*
+
+- **Epidemiology and late-onset presentation:** An autoimmune small-intestinal response to gluten with an estimated global prevalence of **1.4%** and rising late-onset incidence. Risk is higher in patients with other autoimmune diseases (such as thyroiditis or type 1 diabetes). Beyond diarrhea, bloating, and malabsorption, consider celiac disease in older adults with unexplained **iron-deficiency anemia**, fatigue, anxiety, depression, or (rarely) constipation-predominant symptoms.
+- **Diagnostic testing:**
+  - Check **folate, vitamin B12, and vitamin D** alongside a complete blood count to detect malabsorptive deficiencies.
+  - **First-line screen:** **Antitissue transglutaminase (tTG) IgA** paired with a **total serum IgA** level; if IgA deficiency is present, use IgG-based testing such as **deamidated gliadin peptide (DGP) IgG**.
+  - **Confirmation (gold standard):** Small-intestine biopsy via upper endoscopy showing villous atrophy, crypt hyperplasia, and increased intraepithelial lymphocytes.
+  - **Genetic testing:** **HLA-DQ2** and **HLA-DQ8** are necessary for disease; a negative result helps exclude celiac disease, whereas positivity alone does not confirm it.
+- **Management:** A strict **gluten-free diet** with nutritionist support to identify hidden gluten sources, replacement of micronutrient deficiencies, and close monitoring for **osteopenia and osteoporosis**. Refractory disease may be treated with enteral corticosteroids such as **budesonide**.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 475–476</p>
+
 </div>
