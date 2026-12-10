@@ -40,7 +40,6 @@ body #reader #copy p:has(>.reading-source-former:only-child):not(:has(.reading-r
 #reader #copy :is(.memory-aid,.memory-hook,.study-cram) {margin-inline:0}
 body #reader .chapter-nav.reading-finished {display:flex;flex-wrap:wrap;align-items:center;gap:7px 14px;margin:1.5em 0 .7em;padding:1em 0 .3em;border-block-start:1px solid var(--rule);direction:inherit}
 .reading-finished .reading-end-heading {flex-basis:100%;font:600 var(--type-heading)/1.35 var(--ui);margin:0}
-body #reader .reading-finished :is(.reading-end-link,.reading-toggle) {display:inline-flex;align-items:center;min-height:36px;padding:3px 0;border:0;background:none;color:var(--accent);font:600 var(--type-control)/1.35 var(--ui);text-decoration:none;flex:0 0 auto}
 body #reader .reading-finished .reading-toggle {color:var(--muted);font-weight:400}
 #copy .reading-end-test:not([open]) {display:none}
 #copy .reading-end-test[open]>summary {color:var(--ink);font-weight:600}
@@ -56,12 +55,14 @@ html body :is(#copy,#cramBody,#revisionCards,.mcq-explanation) :is(p,li,td,dd,bl
 
 #copy.reading-copy .reading-attribution {font:inherit}
 
-/* The scroll controls take a row outside the reading viewport after a quick swipe. */
-body #readerActions>.reading-scroll-tools {position:static;inset:auto;display:none;height:auto;width:auto;flex:none;gap:6px;flex-direction:row;justify-content:flex-end;align-items:center;margin:0;padding:0;background:transparent}
-body #readerActions>.reading-scroll-tools.is-visible:not([hidden]) {display:flex;opacity:1}
-body #readerActions>.reading-scroll-tools #fastScrollTrack {display:none}
-body #readerActions>.reading-scroll-tools :is(#fastScrollTop,#fastScrollBottom) {min-width:44px!important;min-height:40px!important;width:44px;height:40px;padding:0;text-align:center;font:600 var(--type-control)/1 var(--ui);background:var(--surface);border:1px solid var(--control);border-radius:6px}
-body #readerActions>.reading-scroll-tools :is(#fastScrollTop,#fastScrollBottom)::before {content:none}
+/* The fixed jump buttons leave the reader viewport at the same size during a swipe. */
+body #fastScroll.reading-scroll-tools {
+  inset:auto 16px calc(var(--vv-bottom-gap,0px) + var(--tabs-height) + var(--update-gap,0px) + 8px) auto;
+  width:auto;height:auto;gap:6px;flex-direction:row;margin:0;padding:0;background:transparent;
+}
+.reading-scroll-tools #fastScrollTrack {display:none}
+body #fastScroll.reading-scroll-tools :is(#fastScrollTop,#fastScrollBottom) {min-width:44px!important;min-height:40px!important;width:44px;height:40px;padding:0;text-align:center;font:600 var(--type-control)/1 var(--ui);background:var(--surface);border:1px solid var(--control);border-radius:6px}
+body #fastScroll.reading-scroll-tools :is(#fastScrollTop,#fastScrollBottom)::before {content:none}
 @media(max-width:899px) {
   body #reader.page {padding-inline:16px}
 }
@@ -104,6 +105,7 @@ body #reader .reading-end-actions .reading-toggle {margin:0;min-width:0;white-sp
 /* Allow room for outside list markers at every Hebrew reading size. */
 #copy [dir=rtl] > :is(ul,ol) {padding-inline-start:1.5em}
 
+#copy pre:has(>code:is(.language-flow,.language-chart)) {max-inline-size:100%;overflow-x:auto}
 .study-diagram {padding:.6em;border:1px solid var(--rule);border-radius:8px;background:var(--surface)}
 .study-diagram svg {display:block;width:100%;max-width:35rem;margin:auto;cursor:zoom-in;touch-action:manipulation}
 .study-diagram small {display:block;color:var(--muted);font:400 var(--type-small)/1.4 var(--ui)}
@@ -150,3 +152,4 @@ html body :is(#reader #copy,#revisionCards,#cramBody,#tableViewer) :is(.inline-c
 
 #copy details.book-note-entry:not([open]){display:none!important}
 #copy details.book-note-entry[open]{margin:.45em 0;border:0}
+#readerScroll[data-pending-layout] > #reader {content-visibility:hidden}

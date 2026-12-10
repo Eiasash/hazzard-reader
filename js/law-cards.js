@@ -270,7 +270,7 @@ window.HazzardLawCards = (() => {
     const he=primaryDir(card.studyTitle||card.title)==='rtl';
     const isValveGuideline=['valve-esc-eacts-2025','valve-acc-aha-2020'].includes(card.id);
     if(isValveGuideline&&card.id==='valve-acc-aha-2020'){
-      HazzardStudyHome.libraryStats().then(({evidence})=>{
+      window.HazzardStudyHome?.libraryStats().then(({evidence})=>{
         const valveChapter=new Set(evidence.currentChapters['75']);
         const ids=card.questions.filter(q=>q.sitting!=='Practice'&&valveChapter.has(q.id)).map(q=>q.id);
         if(!ids.length)return;

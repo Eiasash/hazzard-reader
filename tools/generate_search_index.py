@@ -108,6 +108,7 @@ def generate():
             page.add_script_tag(path=str(ROOT / "js/chapter-content.js"))
             page.add_script_tag(path=str(ROOT / "js/exam-evidence.js"))
             page.add_script_tag(path=str(ROOT / "js/law-cards.js"))
+            page.add_script_tag(path=str(ROOT / "js/flashcard-store.js"))
             page.add_script_tag(path=str(ROOT / "js/flashcards.js"))
             rows = page.evaluate(javascript, [entries, law_cards, law_layout])
         finally:

@@ -82,12 +82,6 @@ body:has(#mcqViewport.asked-practice:not([hidden])) #chapterHeader .chapter-head
   display:list-item; width:fit-content; cursor:pointer; color:var(--accent); padding-block:.3em;
 }
 #readerActions {display:none}
-#readerActions:has(.reading-scroll-tools.is-visible:not([hidden])) {
-  display:flex;justify-content:flex-end;align-items:center;flex:none;
-  padding:0 16px;margin-block-end:var(--tabs-height);background:var(--surface);
-  border-block-start:1px solid var(--rule);min-block-size:44px;
-}
-body:has(#readerUpdateButton:not([hidden])) #readerActions {margin-block-end:0}
 #edgeSections {position:fixed;right:3px;bottom:calc(var(--tabs-height) + 92px);z-index:5;display:flex;
   align-items:center;gap:3px;background:var(--surface);color:var(--accent);border:1px solid var(--rule);
   border-radius:8px;padding:5px;font:600 var(--type-small)/1.2 var(--ui)}
@@ -104,7 +98,6 @@ body:has(#readerUpdateButton:not([hidden])) #readerActions {margin-block-end:0}
 @media(max-width:1199px) {
   body.reader-section-mode #readerViewport:has(#edgeSections:not([hidden]))>#readerScroll {padding-block-end:0}
 }
-#readerViewport:has(#readerActions .reading-scroll-tools.is-visible:not([hidden]))>#readerScroll {padding-block-end:0}
 #readerSectionOutline header {display:flex;align-items:center;justify-content:space-between}
 #readerSectionOutline .reader-section-link bdi {flex:1 1 auto;min-width:0}
 #readerSectionOutline button.is-active {background:var(--accent-soft);color:var(--accent)}
