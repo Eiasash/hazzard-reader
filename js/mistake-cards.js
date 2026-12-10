@@ -111,7 +111,7 @@ window.HazzardMistakeCards = (() => {
   async function renderList(host){
     host.innerHTML='<p role="status">Loading…</p>';
     try{
-      const [data,topics]=await Promise.all([load(),HazzardStats.missedTopics()]);
+      const [data,topics,{all}]=await Promise.all([load(),HazzardStats.missedTopics(),HazzardStats.files()]);
       if(!host.isConnected)return;
       const directory=HazzardPracticeDirectory,sessions=savedPractice();
       const weak=topics.filter(topic=>topic.missed.length>=10);
@@ -123,7 +123,7 @@ window.HazzardMistakeCards = (() => {
       for(const id of prior.opened||[])opened.add(id);
       const selection=directory.filterState(new URLSearchParams(),prior);
       const results=document.createElement('div');
-      const toggle=directory.sourceToggle(weak.flatMap(missedQuestions),selection,draw);
+      const toggle=directory.sourceToggle(all,selection,draw);
       const practice=(topic,key,ids)=>HazzardMCQ.sessionURL(ids)+'&retry=1&weakTopic='+encodeURIComponent(key)+'&weakTopics='+encodeURIComponent(topic.name);
       function remember(){HazzardScreenResume.set('weak-spots',{...selection,opened:[...opened]});}
       function draw(){
