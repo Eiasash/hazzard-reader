@@ -64,8 +64,8 @@ body #desk .dashboard-resume, body #desk a.home-coverage {padding-block:12px;mar
   text-decoration:none;font:600 var(--type-small)/1.3 var(--ui)}
 #desk .home-help a:focus-visible {outline:2px solid var(--accent);outline-offset:2px}
 
-#desk #homeRecent {padding:6px 0}
-#desk #homeRecent h2 {font:600 var(--type-small)/1.4 var(--ui);margin:4px var(--row-pad-inline) 3px}
+#desk #homeRecent {padding:10px 14px}
+#desk #homeRecent h2 {font:600 var(--type-small)/1.4 var(--ui);margin:0 0 3px}
 #desk #homeRecent ul {list-style:none;padding:0;margin:0}
 #desk #homeRecent a {display:block;padding:5px 0;min-block-size:clamp(44px,6.7dvh,64px);font:500 var(--type-body)/1.35 var(--ui);color:var(--accent);text-decoration:none}
 @media (min-width:900px) {

@@ -104,6 +104,8 @@ body.keyboard-open #highlightEditor {max-block-size:calc(var(--vv-height,100dvh)
 body.keyboard-open #highlightEditor:has(#markNote:not([hidden])) .mark-more {display:none}
 body.keyboard-open #highlightEditor #markNote {height:44px;min-height:36px;max-height:52px;padding:4px 8px;margin-top:2px}
 /* Keyboard viewport sizing stays independent of floating #markBar. */
+.mcq-page>.mcq-docked-actions {position:static}
+.mcq-page:has(>.mcq-docked-actions) .mcq-citations {padding-block-end:var(--s2)}
 body.mark-bar-open #mcqViewport {padding-bottom:0}
 
 :is(#copy,.mcq-explanation),:is(#copy,.mcq-explanation) * {user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;-webkit-user-drag:none}
@@ -135,6 +137,7 @@ body.mark-bar-open #mcqViewport {padding-bottom:0}
 body:not(.answer-mark-bar-open):not(:has(#mcqViewport:not([hidden]),#readerUpdateButton:not([hidden]))) #readerViewport {inset-block-end:var(--vv-bottom-gap,0px)}
 #mcqViewport.bars-hidden {inset-block-start:0}
 #findBar.bars-hidden {visibility:hidden;pointer-events:none}
+body.mark-bar-open .mcq-docked-actions {visibility:hidden;pointer-events:none}
 
 #bottomSlot #appTabs{block-size:calc(52px + env(safe-area-inset-bottom,0px));min-block-size:0;max-block-size:calc(52px + env(safe-area-inset-bottom,0px));align-items:stretch;box-sizing:border-box}
 #bottomSlot #appTabs button{height:auto;min-block-size:44px;align-self:stretch}
@@ -334,6 +337,10 @@ body.nav-page-open #readerViewport,body.nav-page-open #library,body.nav-page-ope
 }
 #fastScroll.bars-hidden:not(.reading-scroll-tools) {top:calc(var(--vv-top,0px) + 8px)}
 body.mark-bar-open #fastScroll, body:has(#highlightEditor:not([hidden])) #fastScroll { display: none; }
+body:has(#mcqViewport .mcq-docked-actions:not([hidden])) #fastScroll { bottom: calc(var(--vv-bottom-gap, 0px) + var(--tabs-height, 52px) + var(--update-gap, 0px) + 58px); }
+@media(min-width:900px){
+  body:has(#mcqViewport .mcq-docked-actions:not([hidden])) #fastScroll { bottom: calc(var(--vv-bottom-gap, 0px) + var(--tabs-height, 52px) + var(--update-gap, 0px) + 8px); }
+}
 #fastScroll.is-visible {
   opacity: 1;
   pointer-events: auto;
@@ -514,3 +521,4 @@ body #panel[open][data-primary="true"] > #highlightStorageStatus:not([hidden]) ~
 .backup-kept pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:var(--type-small);max-block-size:40vh;overflow:auto}
 
 :is(#markUndoToast,#savedTick,#readerNotice,#notebookLoadNotice,.mcq-revision-status,.mcq-bad-status,.mcq-flag-toast,[data-generated-status],#flashcardUndo){touch-action:pan-y pinch-zoom}
+body:has(#mcqViewport:not([hidden]) .mcq-docked-actions)>:is(#savedTick,#markUndoToast):not([hidden]){top:calc(var(--vv-top,0px) + var(--active-header-height,48px) + 4px);bottom:auto}

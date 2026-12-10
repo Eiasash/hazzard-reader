@@ -149,7 +149,32 @@ window.HazzardMCQ = (() => {
     const emptied=page.querySelector('.mcq-confidence');
     if(emptied&&!emptied.childElementCount)emptied.remove();
   }
-  function mountQuestionControls(host){
+  function sizeActionBar(bar){
+    const host=bar.closest('#mcqViewport');if(!host?.isConnected||host.hidden)return;
+    const zoom=parseFloat(getComputedStyle(document.documentElement).zoom)||1;
+    const viewport=host.parentElement.getBoundingClientRect(),page=bar.parentElement;
+    const rect=page.getBoundingClientRect(),style=getComputedStyle(page);
+    const left=parseFloat(style.paddingLeft),right=parseFloat(style.paddingRight);
+    host.style.setProperty('--actions-left',(rect.left/zoom+left)+'px');
+    host.style.setProperty('--actions-width',Math.max(0,rect.width/zoom-left-right)+'px');
+    host.style.setProperty('--actions-bottom',Math.max(0,(document.documentElement.clientHeight-viewport.bottom)/zoom)+'px');
+    host.style.setProperty('--dock-height',Math.ceil(bar.getBoundingClientRect().height/zoom)+'px');
+  }
+  addEventListener('resize',()=>{const bar=document.querySelector('#mcqViewport:not([hidden]) .mcq-docked-actions');if(bar)sizeActionBar(bar);});
+  const dockSizes=new ResizeObserver(entries=>{
+    for(const {target} of entries){
+      const bar=target.matches('.mcq-docked-actions')?target:target.querySelector('#mcqViewport:not([hidden]) .mcq-docked-actions');
+      if(bar)sizeActionBar(bar);
+    }
+  });
+  function positionActionBar(page,bar){
+    const host=page.closest('#mcqViewport');
+    bar.classList.add('mcq-docked-actions');
+    page.append(bar);
+    dockSizes.disconnect();dockSizes.observe(host.parentElement);dockSizes.observe(bar);
+    sizeActionBar(bar);
+  }
+  function dockActions(host){
     const page=host.querySelector('.mcq-page'),bar=page?.querySelector('.mcq-actions,.sim-actions');
     host.classList.toggle('question-run',!!bar&&!!page?.querySelector('.mcq-stem'));
     document.dispatchEvent(new Event('reader-question-navigation'));
@@ -176,7 +201,7 @@ window.HazzardMCQ = (() => {
         }
       }
     }
-     if(bar.matches('.sim-actions'))page.querySelector('.mcq-options')?.after(bar);
+     positionActionBar(page,bar);
   }
   const CURSORS_KEY='hazzard-question-cursors-v1';
   function readCursors(){
@@ -1459,7 +1484,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     EXCLUDED_NOTE,FLAGS_KEY,GENERATED_FLAGS_KEY,KEY,LOG_KEY,PAPER_KEY,PLACE_KEY,SAVED_KEY,
     SYSTEM_KEY,VIEW_KEY,answerOverview,appendLog,bad,badItems,badStatus,changeSetting,
     chapterLabel,choicesOf,clearFailedErrorNote,crossHint,crossouts,currentAnswers,currentId,defaultSettings,
-    mountQuestionControls,drillTier,emptyLog,escape,excluded,explanationHTML,explanationReviewHTML,failedNotes,
+    dockActions,drillTier,emptyLog,escape,excluded,explanationHTML,explanationReviewHTML,failedNotes,
     generated,generatedFlags,includeStandout,isAnnulledOfficial,isSaved,json,loadAliases,logAction,
     matchesLevel,matchesYear,membership,mergeLog,mergePaperAnswers,mergeStore,migrateSaved,newSeed,
     normalizeSource,onePerDecision,openPreview,optionOrder,persistedAnswer,plainText,practiceURL,preload,
@@ -1472,7 +1497,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     get activeTrack(){return activeTrack;},set activeTrack(value){activeTrack=value;},
     get initialReloadURL(){return initialReloadURL;},set initialReloadURL(value){initialReloadURL=value;}
   };
-  return {topicName,questionNotes,sourceLinkLabel,summaryPassage,chapterLabel,crossHint,answerOverview,todayLeft,todaySummary,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,track,sessionURL,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,revisionButtons,revisionStatus,mountQuestionControls,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,excluded,standoutHidden,standoutCount,EXCLUDED_NOTE,rich,stemHTML,questionImageHTML,membership,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,loadIndex,preload,mount};
+  return {topicName,questionNotes,sourceLinkLabel,summaryPassage,chapterLabel,crossHint,answerOverview,todayLeft,todaySummary,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,track,sessionURL,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,revisionButtons,revisionStatus,dockActions,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,excluded,standoutHidden,standoutCount,EXCLUDED_NOTE,rich,stemHTML,questionImageHTML,membership,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,loadIndex,preload,mount};
 })();
 
 /* Answer-key anchors share the reader's range renderer and toolbar. Chapter
