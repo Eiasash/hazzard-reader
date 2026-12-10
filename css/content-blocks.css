@@ -150,7 +150,7 @@ body #panel[open][data-primary=true][data-current-pane=tools] [data-pane=tools]
 #panel .settings-controls :is(#sizeChoices,#themeChoices,#fontChoices) {
   display:flex;flex-wrap:wrap;align-items:center;gap:4px;
 }
-body :is(#mcqViewport,#reader,#library,#flashcardView,#panel)
+body :is(#mcqViewport,#statsViewport,#reader,#library,#flashcardView,#panel)
   :is(.choice-chips,.test-chips,.directory-types,.mcq-filters,.mcq-source-choices,.sim-nav-filters,.mcq-quick-filters,
       .collection-head nav,#sizeChoices,#fontChoices,#themeChoices) :is(button,a) {
   box-sizing:border-box;flex:0 0 auto;inline-size:auto;max-inline-size:100%;min-inline-size:44px;
@@ -158,7 +158,7 @@ body :is(#mcqViewport,#reader,#library,#flashcardView,#panel)
   background:transparent;color:var(--accent);font:600 var(--type-control)/1.2 var(--ui);
   white-space:normal;overflow-wrap:normal;word-break:normal;
 }
-body :is(#mcqViewport,#reader,#library,#flashcardView,#panel)
+body :is(#mcqViewport,#statsViewport,#reader,#library,#flashcardView,#panel)
   :is(.choice-chips,.test-chips,.directory-types,.mcq-filters,.mcq-source-choices,.sim-nav-filters,.mcq-quick-filters,
       .collection-head nav,#sizeChoices,#fontChoices,#themeChoices) :is(button,a):is([aria-pressed=true],[aria-current=page],[aria-expanded=true]) {
   background:var(--accent-soft)!important;color:var(--ink)!important;box-shadow:inset 0 -3px var(--accent)!important;

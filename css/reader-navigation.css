@@ -234,8 +234,9 @@ body #mcqViewport .mcq-option-row:has(.wrong) {background:color-mix(in srgb,#d95
  .directory-topic-choices>* {flex:none;max-inline-size:min(90%,26em)}
  .directory-topic-choices label {
    padding:var(--s1) var(--s2);border:1px solid var(--rule);
-   border-radius:var(--radius);background:var(--surface);cursor:pointer;
+   border-radius:var(--radius);background:var(--surface);cursor:pointer;white-space:nowrap;
  }
+ .directory-topic-choices label>bdi {min-inline-size:0;overflow:hidden;text-overflow:ellipsis}
  .directory-topic-choices label:has(:checked) {border-color:var(--accent);background:var(--accent-soft)}
  .directory-topic-choices input[type=checkbox] {inline-size:1.25em;min-inline-size:1.25em;block-size:1.25em;min-block-size:0;margin:0}
  .directory-sitting select {min-inline-size:0;max-inline-size:100%;font:inherit}

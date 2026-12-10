@@ -297,9 +297,11 @@ body #panel [data-pane=notebook] .nb-quote[aria-expanded=true] .nb-quote-text {w
 
 #weak-spots {scroll-margin-block-start:calc(var(--active-header-height,46px) + 8px)}
  .weak-topic+.weak-topic {border-block-start:1px solid var(--rule)}
+ .weak-topic>.question-list-entry {border-block-end:0}
  .weak-topic-practice {display:grid;place-items:center;min-block-size:var(--tap-min);padding-inline:var(--s2);font-size:var(--type-label)}
- body .question-list-entry>.weak-topic-toggle {grid-template-columns:auto minmax(0,1fr) auto}
- .weak-topic-toggle::before {content:"";inline-size:.45em;block-size:.45em;border:solid var(--accent);border-width:0 2px 2px 0;rotate:-45deg}
+ body .question-list-entry>:is(.weak-topic-toggle,.weak-topic-label) {grid-template-columns:auto minmax(0,1fr) auto}
+ :is(.weak-topic-toggle,.weak-topic-label)::before {content:"";inline-size:.45em;block-size:.45em;border:solid var(--accent);border-width:0 2px 2px 0;rotate:-45deg}
+ .weak-topic-label::before {border-color:transparent}
  .weak-topic-toggle[aria-expanded=true]::before {rotate:45deg}
  .weak-concepts {padding-inline-start:var(--s3)}
  .weak-topic small {white-space:nowrap}
