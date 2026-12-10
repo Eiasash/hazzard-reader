@@ -135,7 +135,7 @@ for chapter in manifest['chapters']:
             chapter['drillCount'] = count
         else:
             chapter.pop('drillCount', None)
-    for image in re.findall(r'!\[[^\]]*\]\(([^)\s]+\.(?:png|jpe?g|gif|svg|webp))\)', text, re.I):
+    for image in re.findall(r'!\[[^\]]*\]\(([^)\s]+\.(?:png|jpe?g|gif|svg|webp))\)', text, re.I) + re.findall(r'<img\b[^>]*\bsrc="([^"?#]+\.(?:png|jpe?g|gif|svg|webp))"', text, re.I):
         image_path = 'chapters/' + image.rsplit('/', 1)[-1]
         paths.add(image_path)
         pack_chapters.setdefault(image_path, base_chapter)

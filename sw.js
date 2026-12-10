@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v600';
+const CACHE_VERSION = 'v601';
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';
