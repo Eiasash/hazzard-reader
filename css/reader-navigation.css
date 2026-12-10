@@ -359,7 +359,6 @@ body #mcqViewport .mock-builder .test-outline {color:var(--accent)}
 #mcqViewport .mock-builder .test-skip input {width:18px;height:18px;margin:0;flex:none;accent-color:var(--accent)}
 #mcqViewport .mock-builder .mock-extra > .mcq-multi {margin-block-start:12px}
 
-#mcqViewport .mcq-page:has(.today-complete) {display:grid;align-content:safe center;min-block-size:100%}
 #mcqViewport .today-complete {margin-block:0;padding:12px}
 #mcqViewport .today-complete h2 {margin-block:0 8px}
 body #mcqViewport .today-complete .practice-result-actions > :is(a,button) {

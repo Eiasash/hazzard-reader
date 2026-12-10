@@ -194,7 +194,7 @@ window.HazzardMCQ = (() => {
     return saved?.day===day?saved:entry?.day===day?entry:null;
   }
   function resetReviewBatch(session){
-    return {scope:'today',day:session.day,ids:session.dueIds,position:0,answers:{}};
+    return {scope:'today',day:session.day,ids:session.reviewIds??session.dueIds,position:0,answers:{}};
   }
   function dailyReviewBatch(items,session=todaySession(null)){
     const batch=session?.run?resetReviewBatch(session):HazzardReview.todayBatch(items,false,false);
@@ -1328,6 +1328,30 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     let state=seed>>>0;
     return ()=>{state=(state+0x6D2B79F5)>>>0;let n=state;n=Math.imul(n^(n>>>15),n|1);n^=n+Math.imul(n^(n>>>7),n|61);return ((n^(n>>>14))>>>0)/4294967296;};
   }
+  function todaySeed(day,run){
+    let seed=2166136261;
+    for(const c of day+':'+(run||'daily'))seed=Math.imul(seed^c.charCodeAt(0),16777619);
+    return seed;
+  }
+  function drawTodayReviews(questions,day,run,previous=[]){
+    const random=seededRandom(todaySeed(day,run)),pool=[...questions];
+    for(let i=pool.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[pool[i],pool[j]]=[pool[j],pool[i]];}
+    const groups=new Map();
+    for(const q of pool){
+      const group=groups.get(q.topic)||[];
+      group.push(q);groups.set(q.topic,group);
+    }
+    const ids=[];
+    let lastTopic;
+    while(groups.size){
+      const ranked=[...groups].sort((a,b)=>b[1].length-a[1].length);
+      const [topic,group]=ranked.find(([topic])=>topic!==lastTopic)||ranked[0];
+      ids.push(currentId(group.pop().id));
+      if(!group.length)groups.delete(topic);
+      lastTopic=topic;
+    }
+    return ids.length>1&&ids.every((id,i)=>id===previous[i])?ids.reverse():ids;
+  }
   function shuffledBank(list,seed,law){
     const random=seededRandom(seed);
     const tier=q=>Number(generated(q))*2+(law&&q.kind!=='past'?1:0),result=[];
@@ -1349,8 +1373,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     return result;
   }
   function drawTodayNew(candidates,count,day,run,{answered,weakIds},weakSlots=Math.round(count/2)){
-    let seed=2166136261;
-    for(const c of day+':'+(run||'daily'))seed=Math.imul(seed^c.charCodeAt(0),16777619);
+    const seed=todaySeed(day,run);
     const random=seededRandom(seed),selected=[],picked=new Map();
     const take=(pool,n)=>{
       const groups=new Map();
@@ -1410,10 +1433,12 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     }
     const answered=new Set([...outside,...ownedNew,...ownedDue]).size;
     // An extra batch has its own progress. Earlier Today answers still count on Home.
+    const fixedReviews=!batch.extra&&Array.isArray(oldSession?.reviewIds)?oldSession.reviewIds:null;
     const completedDue=batch.extra?new Set(batch.ids.map(currentId).filter(id=>ownedDue.has(id))):ownedDue;
-    const dueOrder=[...new Set([...batch.ids,...completedDue,...fullDue].map(currentId))].filter(id=>available(byId.get(id)));
+    const dueOrder=[...new Set((fixedReviews??[...batch.ids,...completedDue,...fullDue]).map(currentId))].filter(id=>available(byId.get(id)));
     const dueCount=batch.extra?batch.ids.length:oldSession?.dueLimit??HazzardReview.dailySize();
-    const pendingDue=dueOrder.filter(id=>alreadyDue.has(id)&&!ownedDue.has(id)).slice(0,Math.max(0,dueCount-completedDue.size));
+    const pendingDue=fixedReviews?dueOrder.filter(id=>!ownedDue.has(id)):
+      dueOrder.filter(id=>alreadyDue.has(id)&&!ownedDue.has(id)).slice(0,Math.max(0,dueCount-completedDue.size));
     const include=new Set([...completedDue,...pendingDue]);
     const dueIds=dueOrder.filter(id=>include.has(id));
     const candidates=items.filter(q=>{
@@ -1534,7 +1559,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     readFlags,readPaper,readPracticePlace,readSaved,readSettings,readStore,readSystem,rememberPractice,
     removeLog,retired,revealAnswerMark,revisionButtons,revisionStatus,rich,rollbackAnswer,savedContent,
     sessionURL,shuffle,shuffledBank,sourceLabel,sourceLinkLabel,sourceTitle,standoutHidden,stemHTML,
-    summaryPassage,testAnswerCount,testEligible,CURSORS_KEY,todaySession,resetReviewBatch,dailyReviewBatch,todayQuestions,drawTodayNew,publishTodayProgress,topicChoicesOf,topicName,validLog,validTestLength,
+    summaryPassage,testAnswerCount,testEligible,CURSORS_KEY,todaySession,resetReviewBatch,dailyReviewBatch,todayQuestions,drawTodayNew,drawTodayReviews,publishTodayProgress,topicChoicesOf,topicName,validLog,validTestLength,
     validView,writeCursor,
     get activeTrack(){return activeTrack;},set activeTrack(value){activeTrack=value;},
     get initialReloadURL(){return initialReloadURL;},set initialReloadURL(value){initialReloadURL=value;}
