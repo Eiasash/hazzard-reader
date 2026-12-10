@@ -363,7 +363,7 @@ window.HazzardPracticeDirectory = (() => {
     }});
     filters.input.dataset.chapterQuestionSearch='';
     filters.input.hidden=chapter!=='bank'&&!selection.term;
-    page.append(tools,filters.form,status,results);host.replaceChildren(page);
+    page.append(filters.form,status,results,tools);host.replaceChildren(page);
     function remember(){
       if(signal.aborted||!interacted)return;
       const state={...selection,scroll:host.scrollTop};

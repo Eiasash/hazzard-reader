@@ -164,6 +164,8 @@ window.HazzardStats=(()=>{
     return rows.sort((a,b)=>b.risk-a.risk||a.name.localeCompare(b.name));
   }
   const MIN_TOPIC_MISSES=10;
+  // The one weak-spot rule (Eias): a topic with at least 20 answers and at least 10 first-try misses still open.
+  const isWeak=row=>row.answered>=MIN_WEAK&&row.missed.length>=MIN_TOPIC_MISSES;
   function missedTopicRows(data,m){
     if(!m.ready)throw Error('Topic results unavailable.');
     const cleared=new Map();
@@ -183,14 +185,12 @@ window.HazzardStats=(()=>{
     const answered=Object.fromEntries(rows.map(row=>[row.id,row.answered]));
     const weak=new Set();
     if(m.ready){
-      for(const row of missedTopicRows(data,m))if(row.missed.length>=MIN_TOPIC_MISSES)weak.add(row.id);
-      const rated=rows.filter(row=>firstTry(row).enough).sort((a,b)=>a.rate-b.rate||b.answered-a.answered||a.id.localeCompare(b.id,'en',{numeric:true}));
-      for(const row of rated.slice(0,Math.ceil(rated.length/4)))weak.add(row.id);
+      for(const row of missedTopicRows(data,m))if(isWeak(row))weak.add(row.id);
     }
     const weakIds=new Set(rows.filter(row=>weak.has(row.id)).flatMap(row=>row.list.map(q=>q.id)));
     return {answered,weakIds,weakTopics:[...weak]};
   }
-  const rankedWeak=(data,m)=>topicRows(data,m).filter(r=>r.answered>=MIN_WEAK&&r.rate<.8);
+  const rankedWeak=(data,m)=>m.ready?missedTopicRows(data,m).filter(isWeak):[];
   const untriedTopics=(data,m)=>topicRows(data,m).filter(r=>r.answered<MIN_WEAK);
   // One rule across Weakest chapters and Cram: off-syllabus chapters last; chapters with enough answers
   // first by expected exam share lost (65% Bayesian prior); the others follow strictly
@@ -231,7 +231,7 @@ window.HazzardStats=(()=>{
     const rows=topicRows(data,m);
     const row=r=>{
       const rate=firstTry(r);
-      return '<a class="topic-performance-row'+(r.answered?'':' topic-unanswered')+'" href="?chapter=bank&amp;statsFilter='+encodeURIComponent(r.id)+'"><span dir="auto">'+esc(r.name)+'</span><small>Topic past exams · '+ratio(r.answered,r.total)+' answered'+(rate.enough?' · '+rate.label:'')+'</small>'+
+      return '<a class="topic-performance-row'+(r.answered?'':' topic-unanswered')+'" href="?chapter=bank&amp;statsFilter='+encodeURIComponent(r.id)+'"><span dir="auto">'+esc(r.name)+'</span><small>'+ratio(r.answered,r.total)+' answered'+(rate.enough?' · '+rate.label:'')+'</small>'+
         (rate.enough?'<progress value="'+r.clean+'" max="'+r.answered+'" aria-label="Right first time"></progress>':'')+'</a>';
     };
     const performance=rows.sort((a,b)=>{
@@ -242,7 +242,7 @@ window.HazzardStats=(()=>{
     const hasWeakTopics=performance.some(r=>r.answered>=MIN_WEAK&&r.rate<.8);
     const first=performance.filter(r=>r.answered>0).slice(0,10);
     const remaining=performance.filter(r=>!first.includes(r));
-    return '<details class="stats-more practice-card" id="stats-weak"'+(first.length?' open':'')+'><summary>By topic</summary>'+
+    return '<details class="stats-more practice-card" id="stats-weak"'+(first.length?' open':'')+'><summary>Past exams by topic</summary>'+
       first.map(row).join('')+'<details class="stats-more"><summary>Show all topics</summary>'+
       (hasWeakTopics?'<a class="quiet" href="#" data-weak-drill>Practice a mix of weak topics</a>':'')+remaining.map(row).join('')+'</details></details>';
   }
@@ -316,5 +316,5 @@ window.HazzardStats=(()=>{
   }
   async function chapter(chapter,evidence){try{const lib=window.HazzardHomeSummary?await HazzardStudyHome.libraryStats():await files().then(stats=>({stats,law:stats.collections?.israeliLawEthics?.ids||null,articles:stats.collections?.suppliedArticles?.ids||null})),m=model(lib.stats);if(!m.ready)return 'record unavailable';const r=chapterMeasure(chapter,evidence,m,lib.law,lib.articles);return count(r,r.total);}catch{return 'record unavailable';}}
   addEventListener('hazzard-saved-change',()=>{const host=document.getElementById('statsViewport');if(!active||!host)return;try{const saved=M().readSaved();for(const b of host.querySelectorAll('[data-revision="topics"]')){const on=!!saved.topics[b.dataset.revisionIds]?.saved;b.textContent=on?'\u2605':'\u2606';b.setAttribute('aria-label',on?'Topic saved':'Save topic');b.title=on?'Topic saved':'Save topic';b.setAttribute('aria-pressed',String(on));}}catch{}});
-  return {get active(){return active;},open,close,captureState,restoreState,chapter,firstTry,MIN_FIRST_TRY,MIN_TOPIC_MISSES,chapterMeasure,flaggedInChapter,files,snapshot,model,officialCoverage,officialMissedIds,week,weakDrillURL,missedTopics,todayDrawTopics,rankChapters,cramOrder,headline};
+  return {get active(){return active;},open,close,captureState,restoreState,chapter,firstTry,MIN_FIRST_TRY,MIN_TOPIC_MISSES,isWeak,chapterMeasure,flaggedInChapter,files,snapshot,model,officialCoverage,officialMissedIds,week,weakDrillURL,missedTopics,todayDrawTopics,rankChapters,cramOrder,headline};
 })();

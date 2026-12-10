@@ -155,7 +155,8 @@ body:has(#mcqViewport:not([hidden]) .review-session) #findToggle {display:none!i
 .practice-result>h2 {margin:0 0 .35em;font:600 var(--type-body)/1.4 var(--ui)}
 .practice-result .mcq-score-value {margin:.2em 0;font-variant-numeric:tabular-nums}
 .practice-result-actions {display:flex;flex-direction:column;align-items:stretch;gap:5px;margin-top:.7em}
-.practice-missed-list {list-style:none;margin:.7em 0 0;padding:0}
+.practice-missed-heading {margin:1em 0 .2em;font:600 var(--type-control)/1.3 var(--ui);color:var(--ink)}
+.practice-missed-list {list-style:none;margin:0;padding:0}
 .practice-missed-list li {border-block-start:1px solid var(--rule)}
 .practice-missed-list button {display:grid;gap:.15em;inline-size:100%;min-block-size:44px;padding:.5em 4px;border:0;background:none;text-align:start;color:var(--accent)}
 .practice-missed-list button>span {font:600 var(--type-small)/1.35 var(--ui)}
