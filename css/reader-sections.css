@@ -223,7 +223,8 @@ html[data-reading-companion] body #chapterHeader > .companion-sections {
   min-block-size: 44px;
   padding: 0;
   border: 0;
-  border-inline-end: 1px solid var(--rule);
+  border-radius: 0;
+  box-shadow: none;
   background: transparent;
   color: var(--muted);
   cursor: pointer;
@@ -247,7 +248,7 @@ html[data-reading-companion] body #chapterHeader > .companion-sections {
 .section-group-children { list-style: none; margin: 0; padding: 0; }
 .section-group-children[hidden] { display: none; }
 .section-picker-list .section-group-children > li { border-block-start: 1px solid var(--rule); border-block-end: 0; }
-.section-picker-list > li:not(.section-group,.section-nested) > .reader-section-link { padding-inline-start:42px; }
+.section-picker-list > li:not(.section-group,.section-nested) > .reader-section-link { padding-inline-start:50px; }
 @media (min-width: 1200px) {
   #readerSectionOutline .section-group-children { overflow: visible; padding: 0; min-height: auto; }
   #readerSectionOutline .section-group-toggle { inline-size: 44px; padding: 0; }

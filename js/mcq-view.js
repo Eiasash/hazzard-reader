@@ -737,8 +737,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     function savedList(rows){
       const title='<h1 class="practice-sr-title">Saved questions</h1>';
       return title+revisionStatus()+(rows.length
-        ? '<div class="mcq-saved-actions"><button type="button" class="primary" data-mcq="practice-saved">Practise saved questions ('+rows.length+')</button></div><div data-collection-list></div>'
-        : '<div class="practice-empty"><h2>No saved questions yet</h2><p class="meta">Save a question while practising to find it here.</p></div>');
+        ? '<div class="mcq-saved-actions"><button type="button" class="primary" data-mcq="practice-saved">Practice saved questions ('+rows.length+')</button></div><div data-collection-list></div>'
+        : '<div class="practice-empty"><h2>No saved questions yet</h2><p class="meta">Save a question while practicing to find it here.</p></div>');
     }
     function renderCollectionRows(content,rows){
       const list=content.querySelector('[data-collection-list]');
@@ -761,7 +761,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       const byId=new Map(items.map(q=>[q.id,q])),entries=activeFlags().sort((a,b)=>b[1].at-a[1].at);
       const intro='<h1 class="practice-sr-title">Questions I reported</h1>';
       const body=badList(byId)+(entries.length?'<h2>Topic flags</h2>'+entries.map(([id,f])=>{const q=byId.get(id);return '<section class="mcq-flag-row"><div class="mcq-mixed" dir="auto">'+rich(q?q.q:'Question no longer in the current bank')+'</div><p class="meta">'+escape(f.scopes.map(scopeLabel).join(' · '))+'</p><button class="quiet" data-undo-flag="'+id+'">Undo flag</button></section>';}).join(''):'')+answerFlagsList(byId);
-      return intro+(body||'<div class="practice-empty"><h2>No reported questions yet</h2><p class="meta">Questions you report while practising appear here.</p><div class="practice-result-actions"><a href="?chapter=mock&amp;simulation=1">Browse past exams</a></div></div>');
+      return intro+(body||'<div class="practice-empty"><h2>No reported questions yet</h2><p class="meta">Questions you report while practicing appear here.</p><div class="practice-result-actions"><a href="?chapter=mock&amp;simulation=1">Browse past exams</a></div></div>');
     }
     function paperId(q){return paper.ids.filter(id=>currentId(id)===q.id).sort((a,b)=>(paper.answers[b]?.at??-1)-(paper.answers[a]?.at??-1))[0]||q.id;}
     function badList(byId){try{const entries=Object.entries(readBad().items).filter(([id,r])=>r.bad&&!retired(id)).sort((a,b)=>b[1].at-a[1].at);if(!entries.length)return badStatus();return '<h2>Bad question ('+entries.length+')</h2>'+entries.map(([id,r])=>{const q=byId.get(id);return '<section class="mcq-flag-row"><p dir="auto">'+escape(q?preview(plainText(q.q).replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim()):id)+'</p><p class="meta">'+escape(q?sourceLabel(q):'Unavailable question')+' \u00b7 '+new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Jerusalem',dateStyle:'short'}).format(r.at)+'</p><a href="?chapter=bank&amp;q='+id+'">Open</a> <button data-bad="'+id+'">Unflag</button></section>';}).join('')+badStatus();}catch{return '<h2>Bad question</h2><p>unavailable</p>';}}

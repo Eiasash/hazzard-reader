@@ -94,7 +94,7 @@ window.HazzardPracticeDirectory = (() => {
     if(open)control.onclick=open;
     const text=element('strong','directory-stem',stem||'Open question');
     text.dir=script.dir;text.lang=script.lang;
-    HazzardChapterContent.isolateMixedText(text);
+    HazzardChapterContent.isolateMixedText(text,{stem:true});
     const meta=element('span','directory-meta');
     meta.dir='ltr';meta.lang='en';
     const label=q.kind==='past'&&grouped&&q.examNumber?'Q'+q.examNumber:
@@ -200,7 +200,10 @@ window.HazzardPracticeDirectory = (() => {
     const types=element('div','directory-types');
     types.setAttribute('role','group');types.setAttribute('aria-label','Question source');
     for(const [key,label] of kinds){
-      const button=element('button','',label);button.type='button';
+      const button=element('button','');button.type='button';
+      const check=element('span','directory-source-check','\u2713');
+      check.setAttribute('aria-hidden','true');
+      button.append(check,document.createTextNode(label));
       button.disabled=!rows.some(q=>q.kind===key);
       button.dataset.kind=key;
       button.onclick=()=>{
