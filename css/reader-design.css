@@ -90,7 +90,6 @@ body.mark-bar-open #readerScroll{scroll-padding-block-end:calc(var(--tabs-height
 #copy.drug-index .drug-entry>summary {min-height:50px;align-content:center;padding-block:8px}
 #copy.drug-index .drug-entry .drug-class {color:var(--muted);font:400 var(--type-small)/1.35 var(--ui)}
 #mcqViewport :is(.mcq-option,.sim-page .mcq-option){min-block-size:48px!important;font-size:var(--type-body)}
-#mcqViewport .mcq-docked-actions>button{min-height:48px!important;min-block-size:48px!important;font-weight:600}
 @media(min-width:900px) {
   #desk.page,#library.page{padding-block-start:calc(var(--active-header-height,52px) + 28px)}
   #desk >.daily-task{min-height:116px!important;padding-inline:24px!important}
@@ -335,7 +334,6 @@ body #reader .reading-copy .reading-finished [aria-pressed=true],body #reader .r
 
 #library,[data-pane=whatsNew]{scrollbar-width:thin}
 #library::-webkit-scrollbar-button,[data-pane=whatsNew]::-webkit-scrollbar-button{display:none;height:0;width:0}
-@media(min-width:900px){body #mcqViewport .sim-actions.mcq-docked-actions .mcq-key-hints{display:none}}
 
 body #flashcardView :is(#flashcardLearnNew,#flashcardReveal[aria-expanded=false],[data-flash-grade=know]:enabled){background:var(--primary-blue)!important;color:var(--primary-text)!important;border-color:var(--primary-blue)}
 
@@ -365,19 +363,24 @@ body #panel [data-pane=tools] .settings-exam-date.settings-active-section>#examD
 #panel .settings-exam-date.settings-active-section>#examDateNote:empty {display:none}
 #panel #examDateSave:not([hidden]) {min-height:44px;background:var(--primary-blue);color:var(--primary-text);border-color:var(--primary-blue);font-weight:600}
 
-/* The tab roots share one desktop column. Chapter reading keeps its side panels. */
+/* The desktop content column is independent of the width of its scroll surface. */
 @media(min-width:900px) {
-  :root {--tab-content-width:56rem}
+  :root {--app-column:calc(48rem * var(--fs,1));--app-gutter:24px}
   body #panel[open][data-primary=true] {padding-inline:0!important;align-items:center}
   body :is(#desk,#library).page:not([hidden]),
   body #panel[open][data-primary=true][data-current-pane]>[data-pane]:not([hidden]),
+  body #readerViewport #readerScroll>#reader.page,
   body #readerViewport :is(#mcqViewport,#statsViewport)>.mcq-page {
-    width:min(100%,var(--tab-content-width))!important;max-width:none!important;max-inline-size:none!important;
-    box-sizing:border-box;margin-inline:auto!important;padding-inline:24px!important;
+    width:min(100%,var(--app-column))!important;max-inline-size:none!important;
+    box-sizing:border-box;margin-inline:auto!important;padding-inline:var(--app-gutter)!important;
   }
-  body #flashcardView:not([hidden]) {padding-inline:max(24px,calc((100% - var(--tab-content-width)) / 2 + 24px))}
+  body #panel[open][data-primary=true][data-current-pane=syllabus]>[data-pane=syllabus]:not([hidden]),
+  body #flashcardView:not([hidden]) {
+    width:100%!important;box-sizing:border-box;
+    padding-inline:max(var(--app-gutter),calc((100% - var(--app-column)) / 2 + var(--app-gutter)))!important;
+  }
   body #chapterHeader[data-tab-root] {
-    padding-inline:max(24px,calc((100% - var(--tab-content-width)) / 2 + 24px))!important
+    padding-inline:max(var(--app-gutter),calc((100% - var(--app-column)) / 2 + var(--app-gutter)))!important
   }
   body #desk .dashboard-intro {max-width:none}
 }
