@@ -16,7 +16,7 @@
 /* Printed captions, diagram captions, and citations have the same reading size. */
 body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#mcqViewport .mcq-explanation,#syllabusContent,.guide-content)
   :is(figcaption,.continuous-caption,.section-sources,.reading-sources,.answer-sources,.hams-cite,.memory-aid-source,.mcq-source-row,
-      .harrison-source-line,.reading-sources :is(a,span,summary,button,p,bdi),.answer-sources :is(a,span,button,p,bdi)) {
+      .reading-sources :is(a,span,summary,button,p,bdi),.answer-sources :is(a,span,button,p,bdi)) {
   font:var(--content-caption)!important;
   color:var(--muted);
   overflow-wrap:anywhere;
@@ -88,7 +88,7 @@ body #mcqViewport .mistake-trap p {margin:0;font:inherit}
 body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#tableViewer)
   :is(a.reading-asked,a.reading-related-exams,.exam-evidence>.exam-count-toggle) {
   display:inline-flex;align-items:center;background:none;color:var(--muted)!important;border:0;
-  padding-inline:4px;min-inline-size:40px!important;min-block-size:40px!important;
+  padding-inline:4px;min-inline-size:44px!important;min-block-size:44px!important;
   font:500 var(--type-small)/1.4 var(--ui)!important;text-decoration:underline;text-underline-offset:.16em;
 }
 body :is(#reader #copy,#mcqViewport,#tableViewer) :is(h1,h2,h3,h4,h5,h6,th,td) .study-abbr {font:inherit!important}
@@ -140,5 +140,3 @@ body #reader .reading-finished .reading-end-link {
   inline-size:22px;block-size:22px;fill:none;stroke:currentColor;stroke-width:1.7;
   stroke-linecap:round;stroke-linejoin:round;vertical-align:middle;
 }
-.harrison-source-line {display:block;margin-block-start:.2em}
-.harrison-source-item+.harrison-source-item::before {content:" · "}

@@ -151,7 +151,7 @@ window.HazzardTip = (id, label, text) => '<button type="button" class="tip" popo
   }
   if(window.HazzardEarlyFetch)return;
   const urls=['manifest.json','data/mcq/id-aliases.json'];
-  if(query.get('tab')==='chapters'||query.get('tab')==='notebook'||query.has('stats')||query.get('review')==='1'||id==='bank'||query.get('view')==='questions')urls.push('data/home-question-summary.json');
+  if(isHome||query.get('tab')==='chapters'||query.get('tab')==='notebook'||query.has('stats')||query.get('review')==='1'||id==='bank'||query.get('view')==='questions')urls.push('data/home-question-summary.json');
   if((id==='bank'&&!query.has('practiceResume')&&!query.has('review')&&!query.has('redo')&&!query.has('q')&&!query.has('concepts')&&!query.has('concept'))||query.get('view')==='questions')urls.push('data/mcq/directory-start.json');
   if(query.get('panel')==='revision'||query.get('panel')==='cram'){
     urls.push('data/cram-key-numbers.json');
@@ -780,7 +780,47 @@ for(const script of document.querySelector('#readerModules').content.querySelect
   document.head.append(preload);
 }
 </script>
-<script defer src="js/reader-app.js"></script>
+<script>
+window.HazzardBootFailure=error=>{
+  document.addEventListener('DOMContentLoaded',show,{once:true});
+  if(document.readyState!=='loading')show();
+  function show(){
+    if(document.getElementById('bootFailure'))return;
+    delete document.documentElement.dataset.resolvingRoot;
+    try{window.HazzardHealth?.error('boot',error);}catch{}
+    const box=document.createElement('div');box.id='bootFailure';box.setAttribute('role','alert');
+    box.style.cssText='position:fixed;inset:auto 12px 50% 12px;transform:translateY(50%);z-index:2147483000;max-width:520px;margin:0 auto;padding:16px;border:1px solid #768779;border-radius:12px;background:#fffefa;color:#101419;font:16px/1.45 var(--ui);box-shadow:0 4px 18px rgba(0,0,0,.18)';
+    const message=document.createElement('p');message.style.margin='0 0 12px';
+    message.textContent=navigator.onLine?'Part of the reader could not load. Tap Retry to reload it. Your notebook is safe.':'The reader could not open offline. Reconnect, then tap Retry. Your notebook is safe.';
+    const retry=document.createElement('button');retry.type='button';retry.textContent='Retry';
+    retry.style.cssText='min-height:44px;padding:0 20px;border:0;border-radius:8px;background:#08699c;color:#fff;font:600 16px var(--ui)';
+    retry.onclick=()=>{
+      if(!navigator.onLine){location.reload();return;}
+      const url=new URL(location.href);url.searchParams.set('readerRetry',Date.now());
+      location.replace(url);
+    };
+    box.append(message,retry);document.body.append(box);
+    // Update can still flush any snapshot queue even when the reader failed to boot.
+    window.HazzardPrepareUpdate||=(async()=>{await window.HazzardStorage?.flush();});
+    dispatchEvent(new Event('hazzard-reader-ready'));
+  }
+};
+</script>
+<template id="readerBoot"><script src="js/reader-app.js?release=v610" integrity="sha256-JtCaKHwctmFCc0fJlEaSaM5mjYOXieus2BHE4PLxxr0="></script></template>
+<script>
+{
+  const spec=document.querySelector('#readerBoot').content.firstElementChild;
+  const script=document.createElement('script'),pageURL=new URL(location.href),scriptURL=new URL(spec.getAttribute('src'),pageURL);
+  if(pageURL.searchParams.has('readerRetry')){
+    scriptURL.searchParams.set('retry',pageURL.searchParams.get('readerRetry'));
+    pageURL.searchParams.delete('readerRetry');
+    history.replaceState(history.state,'',pageURL);
+  }
+  script.src=scriptURL;script.integrity=spec.integrity;script.fetchPriority='high';
+  script.onerror=()=>HazzardBootFailure(Error('Reader script unavailable or release mismatch'));
+  document.head.append(script);
+}
+</script>
 </head>
 <body>
 <main>
@@ -805,7 +845,7 @@ for(const script of document.querySelector('#readerModules').content.querySelect
   </div>
 
   <section id="homeRecent" hidden><h2>Recently read</h2><ul></ul></section>
-  <div class="home-progress-card"><a class="home-coverage" id="homeCoverage" hidden href="?stats=1"><span class="home-ring"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle class="stats-ring" cx="50" cy="50" r="40"/><circle class="stats-arc" id="homeArc" cx="50" cy="50" r="40" pathLength="100" stroke-dasharray="0 100" transform="rotate(-90 50 50)"/><text id="homeFirstTry" x="50" y="52" text-anchor="middle" dominant-baseline="middle">–</text></svg><span>Right first time</span></span><span class="home-bars"><span class="home-bars-title">Exam progress</span><span class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5.5c2.5-1 5.5-1 8 .5v13c-2.5-1.5-5.5-1.5-8-.5zM20 5.5c-2.5-1-5.5-1-8 .5v13c2.5-1.5 5.5-1.5 8-.5z"/></svg><span>Book chapters</span><span id="homeReadCount">…</span><span class="home-meter" id="homeRead" role="progressbar" aria-label="Book chapters read" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><i></i></span></span><span class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="3.5" width="14" height="17" rx="2"/><path d="M8.5 8.5h7M8.5 12h7M8.5 15.5h4"/></svg><span>Summaries</span><span id="homeStudiedCount">…</span><span class="home-meter" id="homeStudied" role="progressbar" aria-label="Summaries read" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><i></i></span></span><span id="homeCoverageLine" class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1 1-1.1 1.8M12 17v.01"/></svg><span>Past-exam questions</span><span id="homeAnsweredCount">…</span><span class="home-meter" id="homeAnswered" role="progressbar" aria-label="Official exam questions answered" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><i></i></span></span><small id="homeAnsweredToday" class="meta" hidden></small></span></a></div>
+  <div class="home-progress-card"><a class="home-coverage" id="homeCoverage" hidden href="?stats=1"><span class="home-ring"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle class="stats-ring" cx="50" cy="50" r="40"/><circle class="stats-arc" id="homeArc" cx="50" cy="50" r="40" pathLength="100" stroke-dasharray="0 100" transform="rotate(-90 50 50)"/><text id="homeFirstTry" x="50" y="52" text-anchor="middle" dominant-baseline="middle">–</text></svg><span>Right first time</span></span><span class="home-bars"><span class="home-bars-title">Hazzard &amp; Israeli law reading</span><span class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5.5c2.5-1 5.5-1 8 .5v13c-2.5-1.5-5.5-1.5-8-.5zM20 5.5c-2.5-1-5.5-1-8 .5v13c2.5-1.5 5.5-1.5 8-.5z"/></svg><span>Book chapters</span><span id="homeReadCount">…</span><span class="home-meter" id="homeRead" role="progressbar" aria-label="Hazzard and Israeli law chapters read" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><i></i></span></span><span class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="3.5" width="14" height="17" rx="2"/><path d="M8.5 8.5h7M8.5 12h7M8.5 15.5h4"/></svg><span>Summaries</span><span id="homeStudiedCount">…</span><span class="home-meter" id="homeStudied" role="progressbar" aria-label="Hazzard and Israeli law summaries read" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><i></i></span></span><span class="home-bars-title">Exam practice</span><span id="homeCoverageLine" class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1 1-1.1 1.8M12 17v.01"/></svg><span>Past-exam questions</span><span id="homeAnsweredCount">…</span><span class="home-meter" id="homeAnswered" role="progressbar" aria-label="Official exam questions answered" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><i></i></span></span><small id="homeAnsweredToday" class="meta" hidden></small></span></a></div>
   <p class="meta" id="homeExamPace" hidden></p>
 
   <button type="button" id="homeRetry" hidden>Retry study progress</button>
@@ -819,7 +859,6 @@ for(const script of document.querySelector('#readerModules').content.querySelect
     <label class="chapter-search-label" for="chapterSearch">Search the reader</label>
     <input id="chapterSearch" type="search" placeholder="Chapter or term" autocomplete="off" dir="auto">
     <div class="choice-chips" id="librarySearchScope" role="group" aria-label="Search in">
-      <button type="button" data-search-in="all" aria-pressed="true">All</button>
       <button type="button" data-search-in="summary" aria-pressed="false">Summaries</button>
       <button type="button" data-search-in="book" aria-pressed="false">Book</button>
       <button type="button" data-search-in="question" aria-pressed="false">Questions</button>
@@ -873,7 +912,7 @@ for(const script of document.querySelector('#readerModules').content.querySelect
   <form class="settings-exam-date" novalidate><label for="examDateInput">Exam date</label><small id="examDatePurpose" class="exam-date-purpose">Sets your daily study pace.</small><input id="examDateInput" type="text" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="DD/MM/YYYY" aria-describedby="examDateNote examDatePurpose"><button type="button" id="examDateClear" class="quiet" hidden>Clear</button><p class="meta" id="examDateNote"></p><button type="submit" id="examDateSave" class="primary" hidden>Save</button></form>
 
 
-<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v609</small></section>
+<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v610</small></section>
 
 <p id="offlineReady" class="meta" role="status" hidden></p>
 

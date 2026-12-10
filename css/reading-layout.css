@@ -26,7 +26,7 @@ body #chapterHeader.study-header .chapter-switch,#reader #copy .reading-switch {
 :is(#copy,#cramBody,#revisionCards) .reading-section-footer {display:flex;flex-wrap:wrap;align-items:center;gap:.3em 1em;margin:.5em 0 1em;max-width:72ch}
 :is(#copy,#cramBody,#revisionCards) .reading-sources {display:inline;margin:0;color:var(--muted);font:400 var(--type-small)/1.6 var(--ui);overflow-wrap:anywhere}
 :is(#copy,#cramBody,#revisionCards) .reading-sources :is(a,span) {display:inline;font:inherit;vertical-align:baseline}
-:is(#copy,#cramBody,#revisionCards) .reading-sources a.source-item {color:var(--accent);text-decoration:underline;text-underline-offset:.15em;min-height:0!important;min-width:0!important;padding:2px 0}
+:is(#copy,#cramBody,#revisionCards) .reading-sources a.source-item {color:var(--accent);text-decoration:underline;text-underline-offset:.15em}
 body :is(#reader #copy,#tableViewer) a.reading-row-asked {margin-inline-start:.35em;vertical-align:middle}
 body #reader #copy[data-reading-book] :is(.exam-page-badge,.exam-missed) {display:none!important}
 body #reader #copy p:has(>.reading-source-former:only-child):not(:has(.reading-revealed-target)) {display:none}
@@ -83,13 +83,12 @@ body #reader #copy h1.chapter-canonical-title,body #reader #copy h1.chapter-cano
 @media(max-width:480px){:root[data-text-size=large] #copy :is(p,li,td){letter-spacing:-.012em}}
 
 body #reader #copy .reading-sources .reading-page-trigger,#panel .reading-sources .reading-page-trigger {
-  display:inline!important;vertical-align:baseline;min-width:0!important;min-height:0!important;min-block-size:0!important;
-  min-inline-size:0!important;padding:0;margin:0;background:none;border:0;color:var(--accent);text-decoration:underline;text-underline-offset:.15em;box-shadow:none;cursor:pointer
+  vertical-align:middle;padding:0 5px;margin:0;background:none;border:0;color:var(--accent);text-decoration:underline;text-underline-offset:.15em;box-shadow:none;cursor:pointer
 }
 .reading-page-choice[popover] {max-width:min(310px,88vw);max-height:70dvh;overflow:auto;margin:auto;padding:12px 16px;border:1px solid var(--rule);border-radius:8px;color:var(--ink);background:var(--surface);font:400 var(--type-control)/1.5 var(--reading)}
 .reading-page-choice[popover]::backdrop {background:rgb(0 0 0 / .32)}
 .reading-page-choice .reading-page-choice-title {margin:0 0 .4em;font-weight:600}
-.reading-page-choice :is(.source-page-choice,.reading-page-close) {display:inline-flex!important;min-height:44px!important;min-width:44px!important;align-items:center;justify-content:center;padding:3px 6px;color:var(--accent);background:none;border:0;text-decoration:none}
+.reading-page-choice :is(.source-page-choice,.reading-page-close) {padding:3px 6px;color:var(--accent);background:none;border:0;text-decoration:none}
 .reading-page-choice .reading-page-choices{display:grid;list-style:none;padding:0;margin:0}
 .reading-page-choice .reading-page-choices>li{border-block-end:1px solid var(--rule)}
 

@@ -74,8 +74,8 @@ window.HazzardReading = (() => {
           if(i)book.append(', ');
           const first=run[0],last=run.at(-1);
           if(run.length<=2){
-            book.append(makeLink(String(first.page),first.href,'source-item'));
-            if(run.length===2)book.append('–',makeLink(String(last.page),last.href,'source-item'));
+            book.append(makeLink(String(first.page),first.href,'source-item reading-page-trigger'));
+            if(run.length===2)book.append('–',makeLink(String(last.page),last.href,'source-item reading-page-trigger'));
           }else{
             const button=meta('button','source-item reading-page-trigger',first.page+'–'+last.page);
             const popup=meta('div','reading-page-choice');popup.popover='auto';popup.id='reading-page-choice-'+(++nextSourcePopup);
@@ -664,7 +664,16 @@ window.HazzardReading = (() => {
     const summaryExtras=[hams,...late.filter(el=>['israel','quirks'].includes(el.dataset.readingExtra))];
     const quickExtras=late.filter(el=>el.dataset.readingExtra==='exam-topics');
     for(const e of [numbers,hooks,...quickExtras,...summaryExtras,test].filter(Boolean))copy.append(e);
-    for(const box of copy.querySelectorAll('details.study-current-practice'))box.open=false;
+    for(const box of copy.querySelectorAll('details.study-current-practice')){
+      if(box._combinedPracticeFold)continue;
+      box.open=false;
+      for(let duplicate=box.nextElementSibling;duplicate?.matches('details.study-current-practice');duplicate=duplicate.nextElementSibling){
+        // Retain the hidden key slot so saved fold choices still refer to the same passages.
+        box.append(...Array.from(duplicate.childNodes).filter(node=>!node.matches?.('summary')));
+        duplicate.hidden=true;
+        duplicate._combinedPracticeFold=box;
+      }
+    }
     for(const group of copy.querySelectorAll('.chapter-exam-membership'))group.classList.add('reading-past-list');
     for(const group of copy.querySelectorAll('details.study-group[data-study-group="exams"]'))group.classList.add('reading-past-list');
     const syllabus=window.HazzardElectiveChapters?.has(ch.slice(0,-1))&&
@@ -841,12 +850,30 @@ window.HazzardReading = (() => {
     legalSources(copy,register);
   }
   function finishSources(copy,ch,chapterTitle){
-    if(!/^(?:\d+s?|laws?|articles)$/.test(ch))return;
+    const harrison=/^H\d+s$/.test(ch);
+    if(!harrison&&!/^(?:\d+s?|laws?|articles)$/.test(ch))return;
+    const pages=new Map();
+    if(harrison){
+      HazzardChapterContent.wrapInlineCitations(copy,{plain:'p,li'});
+      for(const cite of copy.querySelectorAll('.inline-cite-group')){
+        if(!HazzardChapterContent.isCitationAside(cite.textContent))continue;
+        collectSourceLine(cite,pages);cite.classList.add('reading-source-former');
+      }
+      for(const link of copy.querySelectorAll('a.exam-chip')){
+        link.classList.replace('exam-chip','reading-asked');
+        const params=new URL(link.href).searchParams;
+        const ids=params.get('q')?[params.get('q')]:(params.get('session')||'').split(',');
+        sittings().then(byId=>{
+          const exams=new Set(ids.map(id=>byId.get(id)).filter(Boolean)).size;
+          if(exams)link.textContent=HazzardEvidence.askedLabel(exams);
+        }).catch(()=>{});
+      }
+      cleanSourceGaps(copy);
+    }
     sourceSections(copy);
     for(const part of copy.querySelectorAll('.law-lesson,details:not(.reading-sources,.law-sources,.clinical-sources,.read-references)')){
       if(!part.closest('.reading-sources,.law-sources,.clinical-sources,.read-references'))sourceSections(part);
     }
-    const pages=new Map();
     for(const cite of copy.querySelectorAll('.study-source-cite,cite.study-locator,.hams-cite,.pg-cite,.cite-line,.study-source-link')){
       if(!cite.closest('[hidden],.reading-source-former,.reading-sources,.law-sources,.clinical-sources,.read-references'))collectSources(cite,pages);
     }
@@ -882,6 +909,7 @@ window.HazzardReading = (() => {
     let index=0;
     for(const node of copy.querySelectorAll('a.reading-asked')){
       const url=new URL(node.href);
+      if(harrison)continue;
       url.searchParams.set('asked',ch+':'+(++index));
       if(title)url.searchParams.set('askedTitle',title.slice(0,120));
       node.href=url;

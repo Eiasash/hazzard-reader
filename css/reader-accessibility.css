@@ -4,10 +4,14 @@
          summary,a[href],[role="button"],[role="tab"]) {min-block-size:var(--control-hit-height,44px)!important}
   /* Links and terms inside a sentence wrap with the sentence. Standalone controls keep their hit area. */
   :where(.reading-copy,.mcq-explanation,#tableViewer,#cramBody,#revisionCards) .study-abbr,
-  :where(.reading-copy,.mcq-explanation,#tableViewer,#cramBody,#revisionCards) :is(p,li,td,th,dd,blockquote,figcaption) a[href]:not([data-standalone-link],[role=button],.reading-source-former,.answer-sources a,.reading-asked),
-  :where(.reading-sources,.section-sources) :is(a[href],.reading-page-trigger,summary):not(.chapter-sources>summary) {
+  :where(.reading-copy,.mcq-explanation,#tableViewer,#cramBody,#revisionCards) :is(p,li,td,th,dd,blockquote,figcaption) a[href]:not([data-standalone-link],[role=button],.reading-source-former,.answer-sources a,.reading-asked,.source-page-choice),
+  :where(.reading-sources,.section-sources) :is(a[href],summary):not(.chapter-sources>summary,.reading-page-trigger,.source-page-choice) {
     display:inline!important;min-block-size:0!important;min-inline-size:0!important;
     padding:0!important;margin:0!important;vertical-align:baseline!important
+  }
+  :is(.reading-page-trigger,.source-page-choice,.reading-page-close) {
+    display:inline-flex!important;align-items:center;justify-content:center;
+    min-inline-size:44px!important;min-block-size:44px!important;box-sizing:border-box;
   }
   #abbrTip a {display:inline-block!important;min-block-size:var(--control-hit-height,44px)!important;vertical-align:middle;align-content:center;max-inline-size:100%}
   #tableViewer :is(button,[role="button"],a[href]) {min-inline-size:var(--control-hit-height,44px)!important}
