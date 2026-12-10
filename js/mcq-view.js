@@ -1,5 +1,5 @@
 /* Question directories, daily practice and test interaction. */
-window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,onHeader,openImage,readOnlyChapter=false},dependencies){
+window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,onHeader,openImage,resumeTodayBonus,readOnlyChapter=false},dependencies){
   const {
     EXCLUDED_NOTE,FLAGS_KEY,GENERATED_FLAGS_KEY,KEY,LOG_KEY,PAPER_KEY,PLACE_KEY,SAVED_KEY,
     SYSTEM_KEY,VIEW_KEY,answerOverview,appendLog,bad,badItems,badStatus,changeSetting,
@@ -12,7 +12,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     readFlags,readPaper,readPracticePlace,readSaved,readSettings,readStore,readSystem,rememberPractice,
     removeLog,retired,revealAnswerMark,revisionButtons,revisionStatus,rich,rollbackAnswer,savedContent,
     sessionURL,shuffle,shuffledBank,sourceLabel,sourceLinkLabel,sourceTitle,standoutHidden,stemHTML,
-    summaryPassage,testAnswerCount,testEligible,CURSORS_KEY,todaySession,resetReviewBatch,dailyReviewBatch,todayQuestions,drawTodayNew,publishTodayProgress,topicChoicesOf,topicName,validLog,validTestLength,
+    summaryPassage,testAnswerCount,testEligible,CURSORS_KEY,todaySession,resetReviewBatch,dailyReviewBatch,todayQuestions,drawTodayNew,drawTodayReviews,publishTodayProgress,topicChoicesOf,topicName,validLog,validTestLength,
     validView,writeCursor
   }=dependencies;
     // The outgoing reader already saved its position. Layout and focus during a reload
@@ -89,7 +89,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         const saved=getAnswer(id),local=todayNewAnswers.get(id);
         if(saved&&(!local||saved.at>=local.at))todayNewAnswers.set(id,saved);
       }
-      reviewBatch.ids=daily.dueIds;
+      reviewBatch.ids=bonusMode||Array.isArray(todaySession()?.reviewIds)?daily.dueIds:
+        drawTodayReviews(daily.dueIds.map(id=>daily.byId.get(id)),reviewBatch.day,todayRun?.run);
       reviewBatch.answers=Object.fromEntries(daily.dueIds.filter(id=>daily.ownedDue.has(id)).map(id=>[id,reviewBatch.answers[id]?.checked?reviewBatch.answers[id]:getAnswer(id)]).filter(([,answer])=>answer?.checked));
     }
      const inReviewBatch=q=>!!reviewBatch?.ids?.some(id=>currentId(id)===q.id);
@@ -97,14 +98,19 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
        if(todayRun)return;
        if(bonusMode){
          history.replaceState({...history.state,bonusBatch:reviewBatch},'');
+       }else if(todayMode){
+         // The shuffled order belongs to the device cursor. Keep the scheduled order in the review record.
+         const scheduled=dailyReviewBatch(items,null),included=new Set(reviewBatch.ids);
+         const ids=[...new Set([...scheduled.ids,...reviewBatch.ids])].filter(id=>included.has(id));
+         HazzardReview.rememberToday({...reviewBatch,ids,position:scheduled.position});
        }else HazzardReview.rememberToday(reviewBatch);
      }
      function persistTodaySession(){
        if(!todayMode)return;
        const session={day:reviewBatch?.day||HazzardReview.day(),activeId:todayActive,newIds:todayNewIds,
          answers:Object.fromEntries(todayNewAnswers),misses:Object.fromEntries(todayMisses),
-         ...(!bonusMode?{drawnIds:[...todayDrawn]}:null),
-         ...(todayRun?{...todayRun,dueIds:reviewBatch.ids}:null)};
+         ...(!bonusMode?{drawnIds:[...todayDrawn],reviewIds:reviewBatch.ids}:null),
+         ...todayRun};
        try{history.replaceState({...history.state,todaySession:session},'');}catch{}
        if(!bonusMode&&loaded&&todaySession()?.run===todayRun?.run)writeCursor('today',session);
     }
@@ -138,14 +144,13 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       const former=visible(),saved=todaySession();
       const run=crypto.randomUUID(),day=HazzardReview.day();
       const earlierNewIds=[...new Set([...(saved?.earlierNewIds||[]),...(saved?.drawnIds||saved?.newIds||[]),...todayDrawn].map(currentId))];
-      const dueIds=[...new Set([...reviewBatch.ids,...HazzardReview.nextBatch(items).ids])];
-      const draw=todayQuestions(items,resetReviewBatch({day,dueIds}),{day,run,size:10,earlierNewIds});
-      const pendingDue=draw.pendingDue;
-      // Fill a vacated review slot with an unseen question when fewer reviews are now due.
-      const newIds=drawTodayNew(draw.candidates,Math.max(10,former.length-pendingDue.length),day,run,HazzardStats.todayDrawTopics(todayTopicData));
-      const activeId=pendingDue[0]||newIds[0];
+      const previous=reviewBatch.ids;
+      const draw=todayQuestions(items,resetReviewBatch({day,reviewIds:previous}),{day,run,size:former.length,earlierNewIds,reviewIds:previous});
+      const reviewIds=drawTodayReviews(draw.dueIds.map(id=>draw.byId.get(id)),day,run,previous);
+      const newIds=drawTodayNew(draw.candidates,Math.max(10,former.length-reviewIds.length),day,run,HazzardStats.todayDrawTopics(todayTopicData));
+      const activeId=reviewIds[0]||newIds[0];
       if(!activeId)throw Error('There are no questions available for a fresh set today.');
-      const session={day,activeId,newIds,answers:{},misses:{},drawnIds:newIds,run,size:pendingDue.length+newIds.length,dueLimit:pendingDue.length,earlierNewIds,dueIds:pendingDue};
+      const session={day,activeId,newIds,answers:{},misses:{},drawnIds:newIds,reviewIds,run,size:reviewIds.length+newIds.length,dueLimit:reviewIds.length,earlierNewIds};
       if(!writeCursor('today',session))throw Error('The new set could not be saved. Try again.');
       restoreTodayRun(session);
       position=0;
@@ -843,6 +848,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       return index<0?list.length:index;
     }
     function rememberReviewPosition(index){
+       if(todayMode&&!bonusMode)return;
        reviewBatch.position=Math.max(0,index);rememberReviewBatch();
     }
     listen(document,'keydown',e=>{
@@ -1518,7 +1524,9 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
             }
           }
            if(todayMode)rememberReviewBatch();
-          position=reviewDisplayPosition();
+          const list=visible();
+          position=todayMode&&!bonusMode&&!history.state?.reviewView&&list.every(q=>stateFor(q).checked)
+            ?list.length:reviewDisplayPosition();
         }
          if(browsing||directoryPick||directoryRun){
           const badFlags=badItems();
@@ -1803,7 +1811,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       }
        if(action==='review-more'&&reviewMode){
          flushErrorRule();pinnedQuestionId=null;crossed.clear();
-         if(todayMode&&!bonusMode){HazzardRouter.go('?chapter=bank&review=1&today=1&bonus=1');return;}
+         if(todayMode&&!bonusMode){if(!resumeTodayBonus?.())HazzardRouter.go('?chapter=bank&review=1&today=1&bonus=1');return;}
          reviewBatch=HazzardReview.nextBatch(items,officialReview);
          if(bonusMode)reviewBatch.extra=true;
          rememberReviewBatch();
