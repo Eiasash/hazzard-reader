@@ -165,16 +165,20 @@ def steps(page, url):
            'Tap the crossed-circle icon to cross out or restore an option. Choose an answer, then scroll down for the result and explanation.',
            420, [result_box], [])
 
-    go('?chapter=bank&lists=1#saved')
-    page.get_by_role('link',name='Unsure',exact=True).wait_for()
-    yield ('Find saved or unsure questions',
-           'Tap Save on a question. From Questions, open My lists to find Saved questions, Missed, Unsure and Changed questions.',
-           500, [page.get_by_role('link', name='Saved questions', exact=True)], [])
-    go('?chapter=mock&n=builder', 1500)
-    pools = page.locator('.test-pool-row')
-    pools.first.wait_for()
-    yield (None, 'The separate Saved questions pool in Create a test',
-           550, [box(page, '[data-mock-status="review"]')], [])
+    save = page.locator('[data-review-later]').first
+    if save.get_attribute('aria-pressed') != 'true':
+        save.click()
+    go('?tab=notebook')
+    saved = page.get_by_role('link', name='Saved questions', exact=True)
+    saved.wait_for()
+    yield ('Find saved questions',
+           'Tap Save on a question. Open Saved questions from Notebook. Tap the same Save button on the question to remove it.',
+           330, [saved], [])
+    go('?chapter=bank#saved')
+    practise = page.locator('[data-mcq=practice-saved]')
+    practise.wait_for()
+    yield (None, 'Practise from Saved questions',
+           420, [practise], [])
 
     go('?chapter=58s&focus=revision', 1500)
     first_numbers = '#study-key-numbers > summary'
@@ -191,7 +195,7 @@ def steps(page, url):
     create_test = box(page, '[data-pane="practice"] a[href*="chapter=mock"][href*="&n="]')
     past_exam = box(page, '[data-pane="practice"] a[href*="simulation=1"]')
     yield ('Create a test or sit a past exam',
-           'In Practice, choose Create a test to select topics, length and mode. In Past exams, choose a sitting and check its details before tapping Start exam.',
+           'In Practice, choose Create a test. Find questions with search or Filters, then choose the length and mode. In Past exams, choose a sitting before tapping Start exam.',
            400, [create_test, past_exam], [])
     go('?chapter=mock&simulation=1')
     page.locator('[data-exam-sitting]').first.click()
@@ -301,7 +305,6 @@ h2{margin:0 0 8px;font:600 var(--type-heading)/1.3 var(--ui)}
 figure{position:relative;margin:0 0 8px;border:1px solid var(--rule);border-radius:10px;overflow:hidden;background:var(--surface)}
 img{display:block;width:100%;height:auto}
  :root[data-theme=dark] .guide-light,:root:not([data-theme=dark]) .guide-dark{display:none}
- section p{margin:0 0 8px}
  section[id] {scroll-margin-block-start:76px}
  #guideSections {position:fixed;inset:auto 0 0;margin:0 auto;width:min(100%,500px);max-width:none;
    max-height:min(70dvh,560px);padding:0 12px 12px;background:var(--surface);color:var(--ink);border:1px solid var(--rule);
@@ -317,10 +320,11 @@ img{display:block;width:100%;height:auto}
 <link rel="stylesheet" href="css/reader-theme.css">
 <link rel="stylesheet" href="css/reader-chrome.css">
 <link rel="stylesheet" href="css/reader-sections.css">
+<link rel="stylesheet" href="css/content-blocks.css">
 <script src="js/standalone-display.js"></script>
 </head><body class="reader-standalone">
 <header id="chapterHeader"><a id="navBack" href="./?home=1" aria-label="Back to Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 4-8 8 8 8"/></svg></a><div class="nav-page-title"><h1>Reader guide</h1></div><button type="button" id="guideSectionsButton" aria-haspopup="dialog" aria-controls="guideSections">Sections</button></header>
-<main>%(steps)s</main>
+<main class="guide-content">%(steps)s</main>
 <dialog id="guideSections" aria-labelledby="guideSectionsTitle"><header><h2 id="guideSectionsTitle">Sections</h2><form method="dialog"><button>Close</button></form></header><ol class="section-picker-list">%(contents)s</ol></dialog>
 <div id="bottomSlot"><nav id="appTabs" aria-label="Main navigation">
 <a href="./?home=1" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v12h14V9M10 21v-7h4v7"/></svg><span>Home</span></a>

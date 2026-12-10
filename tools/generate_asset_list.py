@@ -12,9 +12,12 @@ from build_drug_index import build as build_drug_index
 build_drug_index()
 # CACHE_VERSION is the release source; refresh release labels before hashing.
 version = re.search(r"CACHE_VERSION = '([^']+)'", (ROOT / 'sw.js').read_text(encoding='utf-8')).group(1)
+syllabus_path = 'chapters/required_syllabus.md'
+has_syllabus = (ROOT / syllabus_path).is_file()
 for name, pattern, replacement in [
     ('js/reader-status.js', r"const VERSION = '[^']+'", f"const VERSION = '{version}'"),
     ('index.html', r'(<small id="settingsVersion">Version )v\d+', rf'\g<1>{version}'),
+    ('index.html', r'(<a id="practiceSyllabus")(?: hidden)?', r'\g<1>' if has_syllabus else r'\g<1> hidden'),
 ]:
     path = ROOT / name
     with path.open(encoding='utf-8', newline='') as source:
@@ -58,6 +61,8 @@ manifest['examShareOrder'] = exam_share_order
 manifest['examYieldOrder'] = exam_yield_order
 paths = {'js/reader-input.js', 'js/chapter-content.js', 'js/reader-debug.js', 'js/reader-whats-new.js', 'css/reader-tools.css', 'data/changelog.json', 'index.html', 'manifest.json', 'js/marked.min.js', 'js/reader-markdown.js', 'js/mcq.js', 'js/mistake-cards.js', 'js/question-search.js', 'js/mcq-review.js', 'js/exam-simulation.js', 'js/reader-storage.js', 'js/reader-status.js', 'css/mcq.css', 'data/mcq/index.json', 'data/mcq/topics.json', 'data/mcq/collections.json', 'data/mcq/id-aliases.json', 'data/mcq/exam-references.json', 'data/mcq/hazzard8e-toc.json', 'js/exam-evidence.js', 'js/law-cards.js', 'css/law-cards.css', 'data/law-cards.json', 'js/memory-aids.js', 'css/memory-aids.css', 'data/memory-aids.json', 'js/drug-index.js', 'css/drug-index.css'}
 paths.add(dimensions_path)
+if has_syllabus:
+    paths.add(syllabus_path)
 from generate_law_layout import generate as generate_law_layout
 paths.add(generate_law_layout())
 paths.update({'css/reader-accessibility.css', 'css/reader-theme.css', 'css/reader-design.css', 'css/home-dashboard.css', 'css/reading-layout.css', 'js/reading-layout.js'})
@@ -68,8 +73,6 @@ paths.update({'app.webmanifest','icons/hazzard-192.png','icons/hazzard-512.png',
 # The picture guide (tools/build_guide.py): a static page and its screenshots.
 paths.update({'guide.html', 'js/standalone-display.js'})
 paths.update(path.relative_to(ROOT).as_posix() for path in (ROOT / 'guide').glob('*.webp'))
-# The private question packs page: code only. Pack files are imported on the device and never listed.
-paths.update({'private-pack.html', 'js/private-pack.js', 'css/private-pack.css'})
 from build_chapter_layout import build as build_chapter_layout
 paths.update(build_chapter_layout(manifest))
 paths.update(question_files)

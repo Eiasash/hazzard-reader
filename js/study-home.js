@@ -73,11 +73,7 @@ window.HazzardStudyHome = (() => {
       for(const [ch,row] of Object.entries(data.studyPassages||{})){
         studyPassages[ch]={q:new Set(ids(row.q||[])),p:new Set(row.p||[]),o:new Set(row.o||[])};
       }
-      // A private pack imported on this device adds its questions (and any topics the bank lacks); none otherwise.
-      const extra=window.HazzardPrivateBank?await HazzardPrivateBank.questions().catch(()=>[]):[];
-      if(extra.length){const known=new Set(catalog.map(q=>q.id));for(const q of extra)if(!known.has(q.id))catalog.push(q);}
-      const topicList=extra.length?await HazzardPrivateBank.topics(data.topics):data.topics;
-      const review={catalog,toc:{chapters:data.toc},topics:topicList,collections:{israeliLawEthics:{ids:ids(data.law)},suppliedArticles:{enabled:data.articleFilterEnabled,ids:ids(data.articles||[])},topicFallbacks:data.topicFallbacks||{}},
+      const review={catalog,toc:{chapters:data.toc},topics:data.topics,collections:{israeliLawEthics:{ids:ids(data.law)},suppliedArticles:{enabled:data.articleFilterEnabled,ids:ids(data.articles||[])},topicFallbacks:data.topicFallbacks||{}},
         evidence:{questions:{},study:Object.fromEntries((data.studyIds||[]).map(ch=>[ch,true])),studyPassages}};
       return {catalog,review,changes:[...changes,...HazzardChanged.legacy()],evidence:{currentChapters,study:{},questions},law:ids(data.law),articles:ids(data.articles||[]),examShares:data.examShares||{},examShareOrder:data.examShareOrder||[]};
     }).catch(error=>{window.HazzardEarlyFetch?.delete(window.HazzardHomeSummary);homeSummary=null;throw error;});
@@ -92,6 +88,9 @@ window.HazzardStudyHome = (() => {
     return {stats,evidence,law:meta[3].israeliLawEthics.ids,articles:meta[3].suppliedArticles?.ids||[]};
   }
   async function refresh(chapters, keys) {
+    if(!element('desk').dataset.firstActivity&&document.documentElement.hasAttribute('data-initial-home')){
+      await new Promise(resolve=>requestAnimationFrame(()=>setTimeout(resolve,0)));
+    }
     const ticket = ++generation;
     const reading = readingCounts();
 

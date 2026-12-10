@@ -83,7 +83,6 @@ body #readerActions>.reading-scroll-tools :is(#fastScrollTop,#fastScrollBottom):
 @media(max-width:899px) {
   body #reader.page {padding-inline:16px}
 }
-#reader #copy :is(p,li,td),#cramBody :is(p,li,td),.law-lesson :is(p,li,td) {line-height:1.5}
 #reader #copy p:not([data-reader-metadata],.meta,.reading-sources,.study-tested-line,.eyebrow),#cramBody p:not(.meta,.reading-sources) {margin-block:0 .9em}
 #reader #copy :is(h3,h4):not(summary *) {margin-block-start:1.5em}
 body #reader #copy :is(p,li) :is(strong,b).reading-plain {font-weight:400}
@@ -96,10 +95,6 @@ body #panel :is(#cramBody,#revisionCards) .reading-source-former:not(.reading-re
 body #mcqViewport .mcq-explanation .reading-source-former:not(.reading-revealed-target) {display:none!important}
 body #reader #copy h1.chapter-canonical-title,body #reader #copy h1.chapter-canonical-title * {font-size:var(--type-title)!important}
 
-/* Source entries are one caption size, including anchors wrapped by the Hebrew renderer. */
-:is(#reader #copy,#panel #cramBody,#panel #revisionCards,#mcqViewport .mcq-explanation)
-  .reading-sources, :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#mcqViewport .mcq-explanation)
-  .reading-sources :is(a,span,summary,button,p,bdi) {font:400 max(13px,var(--type-small))/1.5 var(--reading)!important}
 #reader #copy .reading-number-table th {color:var(--muted);font-weight:600}
 
 @media(max-width:480px){:root[data-text-size=large] #copy :is(p,li,td){letter-spacing:-.012em}}
@@ -116,14 +111,10 @@ body #reader #copy .reading-sources .reading-page-trigger,#panel .reading-source
 .reading-page-choice .reading-page-choices>li{border-block-end:1px solid var(--rule)}
 
 /* Shared reading tables and book crops, including study summaries and feedback. */
-:is(.reading-copy,.mcq-explanation,#tableViewer) table {border-collapse:separate;border-spacing:0}
-:is(.reading-copy,.mcq-explanation,#tableViewer) :is(td,th) {border-block-end:1px solid var(--rule);vertical-align:top;text-align:start}
 :is(#copy[data-summary-mode],#tableViewer) tbody tr>:first-child {font-weight:600}
-:is(.reading-copy,.mcq-explanation,#tableViewer) tbody tr:nth-child(even)>* {background-color:var(--soft)}
  .table-wide tr>:first-child {position:sticky;inset-inline-start:0;z-index:1;background:var(--surface);box-shadow:1px 0 var(--rule)}
 .reading-copy figure {margin-inline:0}
 .reading-copy figure>img,.reading-copy .reader-plate img {display:block;max-inline-size:100%;height:auto;margin-inline:auto;cursor:zoom-in}
-.reading-copy figure figcaption {margin-block-start:.4em;font:400 var(--small)/1.45 var(--ui);color:var(--muted)}
 
 body #reader .reading-end-actions {display:flex;align-items:center;justify-content:space-between;gap:12px;flex-basis:100%;min-width:0}
 body #reader .reading-end-actions .reading-toggle {margin:0;min-width:0;white-space:normal;text-align:end}
@@ -133,7 +124,6 @@ body #reader .reading-end-actions .reading-toggle {margin:0;min-width:0;white-sp
 
 .study-diagram {padding:.6em;border:1px solid var(--rule);border-radius:8px;background:var(--surface)}
 .study-diagram svg {display:block;width:100%;max-width:35rem;margin:auto;cursor:zoom-in;touch-action:manipulation}
-.study-diagram figcaption {font:600 var(--type-body)/1.4 var(--ui);margin-bottom:.4em}
 .study-diagram small {display:block;color:var(--muted);font:400 var(--type-small)/1.4 var(--ui)}
 :is(.study-diagram,#imageZoom) svg text {fill:var(--ink);font:16px var(--ui)}
 :is(.study-diagram,#imageZoom) .diagram-box{fill:var(--soft);stroke:var(--rule)}

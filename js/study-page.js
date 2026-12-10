@@ -250,8 +250,7 @@ window.HazzardStudyPage = (() => {
       box.append(current);
     }
     for(const cp of [...box.querySelectorAll('.study-current-practice')])box.after(cp);
-    // Key numbers sit closed right under the overview. Highlight units were registered
-    // before this move, so saved marks keep their ids; reveal() opens the box for a mark.
+    // Keep the existing highlight unit IDs while the reading layout moves the fold.
     const first=[...copy.children].find(el=>el!==box&&el.matches('h2,details.study-group'));
     if(first&&(box.compareDocumentPosition(first)&Node.DOCUMENT_POSITION_PRECEDING))first.before(box);
     return box;

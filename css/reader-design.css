@@ -7,7 +7,6 @@ body {background:var(--page);color:var(--ink)}
 #bottomSlot #appTabs{background:var(--surface);border-top:1px solid var(--rule)}
 #bottomSlot #appTabs button {color:var(--muted);font:400 var(--type-small)/1.1 var(--ui)}
 #bottomSlot #appTabs [aria-current=page]{color:var(--accent);font-weight:600;background:transparent;box-shadow:inset 0 3px var(--accent)}
-#bottomSlot .review-due-count{font:600 var(--type-small)/1.1 var(--ui)}
 #desk.page,#library.page,body #panel[open][data-primary=true]>[data-pane]:not([hidden]) {box-sizing:border-box;width:100%;max-inline-size:52rem;margin-inline:auto}
 #desk.page,#library.page{padding-inline:var(--gutter);padding-block-start:calc(var(--active-header-height,52px) + var(--vv-top,0px) + 18px)}
 #desk .dashboard-intro {margin:0 0 18px;color:var(--muted);font:400 var(--type-body)/1.5 var(--ui)}
@@ -134,9 +133,8 @@ body:has(#library:not([hidden])) #findToggle,body:has(#copy.drug-index) #findTog
 #mcqViewport .mcq-option.correct span,#mcqViewport .mcq-option.wrong span,#mcqViewport .mcq-option.selected span{color:var(--ink)}
 #desk .daily-task,#panel [data-pane=practice] a.daily-task {background:var(--action-fill)!important;color:var(--on-accent)!important}
 #desk .progress-card progress {accent-color:var(--feature-ink)}
-body #bottomSlot #appTabs :is(button,button>span:not(.review-due-count)){font-size:var(--type-small)!important}
+body #bottomSlot #appTabs :is(button,button>span){font-size:var(--type-small)!important}
 #chapterHeader :is(.chapter-heading #chapterHeaderTitle,.library-header:is(div)>h1,.library-header>strong,.nav-page-title>h1) {font:600 var(--type-heading)/1.3 var(--ui)}
-body .review-due-count {background:var(--action-fill)!important;color:var(--on-accent)!important}
 #readerViewport #mcqViewport .mcq-option-row:is(:has(.correct),:has(.wrong)) .mcq-option {color:var(--ink)}
 #reader #copy :is(h1,h2,h3,a,strong,span,small,p,li,summary) {font-synthesis:weight}
 #reader #copy :is(strong,b),#mcqViewport :is(strong,b),#panel :is(strong,b),#library :is(strong,b),#desk :is(strong,b),#statsViewport :is(strong,b){font-weight:600}
@@ -362,7 +360,7 @@ body #chapterHeader>#readerConnection:not([hidden]) {position:absolute;display:f
    keeps it out of the score, count and title columns, including in RTL. */
 :is(#reader #copy,#panel #notebookChapterList,#panel,#library,#mcqViewport,#statsViewport,#flashcardView)
   details:where(.reading-extra,.study-numbers,.study-cram,.study-test,.study-current-practice,.memory-hook,
-     .book-section-notes,.read-references,.read-editorial-notes,.settings-group,.review-intervals,
+     .book-section-notes,.read-references,.read-editorial-notes,.settings-group,
     .nb-chapter,.nb-group,.cram-card,.stats-more,.stats-disclosure,.answer-sources,.mock-extra,
      .sim-result-chapter,.sim-all-chapters,.weak-concept-group,.mcq-error-rule-row,.flash-mode,.sim-duration,
      .library-result-group,.reading-sources,.law-sources,.drug-links,.drug-entry,.study-group,
@@ -437,3 +435,4 @@ body #reader.page:has(>#copy.drug-index) {padding-block-start:0}
 body #reader #copy h1.chapter-canonical-title .law-title-subtitle {display:block;margin-block:4px;font:400 var(--type-label)/1.45 var(--ui)!important;color:var(--muted)}
 body #reader #copy[data-chapter-id=law] a[href*="peg-dementia"] {font:inherit!important}
 #panel #resumeBonus:not([hidden]) {display:flex;align-items:center;min-height:44px;color:var(--accent)}
+#chapterHeader .chapter-heading #chapterHeaderTitle {display:-webkit-box!important;height:auto!important;max-height:none!important;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden;overflow-wrap:anywhere}

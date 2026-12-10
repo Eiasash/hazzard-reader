@@ -18,7 +18,7 @@
 #panel [data-pane="practice"] .practice-stats {margin-top:1em}
 #panel [data-pane="practice"] .practice-due+.practice-due {margin-top:.5em}
 .practice-preferences {margin-top:1em;border-top:1px solid var(--rule)}
-.mock-extra>summary,.review-intervals>summary,.stats-disclosure>summary {padding:.5em .1em;min-height:44px;align-content:center;color:var(--accent);cursor:pointer;font:600 var(--type-control)/1.4 var(--ui)}
+.mock-extra>summary,.stats-disclosure>summary {padding:.5em .1em;min-height:44px;align-content:center;color:var(--accent);cursor:pointer;font:600 var(--type-control)/1.4 var(--ui)}
 :where(.practice-directory,.mcq-page,.stats-page) h1,#flashcardView .flash-screen-title,.mcq-heading h1 {font:600 var(--type-title)/1.13 var(--ui);letter-spacing:-.025em;color:var(--ink);margin:0 0 .6em}
 #mcqViewport .practice-directory {padding-block-start:.65em}
 .directory-search {display:block;width:100%;min-height:var(--row-min);padding:var(--row-pad-block) var(--row-pad-inline);color:var(--ink);background:var(--surface);border:1px solid var(--control);border-radius:8px;font:400 var(--type-control)/1.4 var(--ui)}
@@ -33,9 +33,8 @@
 .directory-question::after {content:"›";position:absolute;inset-inline-end:.08em;top:50%;transform:translateY(-50%);color:var(--accent)}
 .directory-stem {display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font:600 var(--type-control)/1.45 var(--ui);text-align:start;unicode-bidi:plaintext}
 .directory-question:focus-visible,.directory-question:hover {background:var(--accent-soft)}
-.directory-tools,.practice-question-nav {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.35em .75em}
-.directory-tools {margin:1em 0;padding-top:.35em;border-top:1px solid var(--rule)}
-.directory-tools a,.practice-question-nav a,.practice-empty a,.directory-more {display:inline-flex;align-items:center;min-height:44px;color:var(--accent);font:600 var(--type-control)/1.35 var(--ui)}
+.practice-question-nav {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.35em .75em}
+.practice-question-nav a,.practice-empty a,.directory-more {display:inline-flex;align-items:center;min-height:44px;color:var(--accent);font:600 var(--type-control)/1.35 var(--ui)}
 .directory-more {width:100%;justify-content:center;margin:.6em 0;background:var(--surface);border:1px solid var(--control);border-radius:8px}
 .practice-question-nav {margin-block:0 .65em;border-bottom:1px solid var(--rule)}
 #mcqViewport .mcq-stem,.sim-page .mcq-stem {font:600 var(--type-body)/1.6 var(--ui);color:var(--ink);margin:.6em 0}
@@ -47,9 +46,7 @@
 .review-progress {display:flex;gap:.65em;align-items:center;margin:.35em 0 .2em;font:400 var(--type-label)/1.35 var(--ui)}
 .review-progress span {flex:none;font-variant-numeric:tabular-nums;color:var(--ink)}
 .review-progress progress {flex:1;min-width:0;height:.45em;accent-color:var(--accent)}
-.review-intervals {margin:.4em 0}
 .review-session-tools {display:grid;grid-template-columns:minmax(0,1fr);justify-items:start;gap:calc(6px * var(--fs,1));margin:calc(4px * var(--fs,1)) 0}
-.review-session-tools>.review-intervals {margin:0}
 .review-session-tools>.review-mistakes-btn {grid-row:2}
 .review-mistakes-btn {min-height:44px;padding:calc(6px * var(--fs,1)) calc(12px * var(--fs,1));border:1px solid var(--accent);border-radius:calc(12px * var(--fs,1));background:var(--accent-soft);color:var(--accent);font:600 var(--type-label)/1.3 var(--ui);white-space:normal;text-align:center}
 .practice-empty {margin:1em 0;padding:1em;background:var(--surface);border:1px solid var(--rule);border-radius:12px}
