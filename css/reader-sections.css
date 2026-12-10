@@ -170,7 +170,7 @@
     border-inline-end: 1px solid var(--rule);
     background: var(--surface);
   }
-  body.top-bar-hidden #readerSectionOutline:not([hidden]) {
+  #readerSectionOutline.bars-hidden:not([hidden]) {
     inset-block-start: var(--vv-top, 0px);
   }
 

@@ -36,7 +36,7 @@ window.HazzardReading = (() => {
   }
   function asked(map,years,keepAll=false){
     const ids=[...map.keys()],href=items=>HazzardMCQ.sessionURL(items);
-    const a=makeLink(years?'Asked':'Exam questions',href(ids),'reading-asked');a.dir='ltr';a.lang='en';
+    const a=makeLink('Exam questions',href(ids),'reading-asked');a.dir='ltr';a.lang='en';
     sittings().then(byId=>{
       const matched=ids.filter(id=>byId.has(id)&&(!years?.size||years.has(byId.get(id).slice(0,4))));
       const exams=new Set(matched.map(id=>byId.get(id))).size;
@@ -47,8 +47,8 @@ window.HazzardReading = (() => {
         url.searchParams.set('session',matched.join(','));
         a.href=url;
       }
-      if(!years)a.textContent=label;
-      else a.setAttribute('aria-label',label+' · questions from this section');
+      a.textContent=label;
+      a.setAttribute('aria-label',label+' · questions from this section');
     }).catch(()=>{});
     return a;
   }
@@ -358,9 +358,11 @@ window.HazzardReading = (() => {
     const sources=new Map(),exams=new Map(),folds=[];
     const lesson=container.matches('.law-lesson');
     const article=lesson&&container.closest('[data-chapter-id=articles]');
+    const insideHook=container.matches('.memory-hook-body');
     for(const node of nodes){
       for(const block of [node,...node.querySelectorAll('li,p')]){
         if(!proseOnly(block)||block.closest('.law-sources,.clinical-sources,.reading-sources'))continue;
+        if(!insideHook&&block.closest('.memory-hook-body'))continue;
         const text=clean(block.textContent);
         if(block.matches('p,li')){
           if(block.classList.contains('section-sources')||sourceLine.test(text)){
