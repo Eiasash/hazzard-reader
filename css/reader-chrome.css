@@ -51,7 +51,7 @@ body #chapterHeader #findToggle {right:48px}
 :where(#desk,#panel,#reader,#mcqViewport,#statsViewport) {
   --list-row-height:44px;--list-row-pad:6px;--list-row-gap:8px;
 }
-body :is(#desk #homeRecent,#mcqViewport .test-pool-list) {
+body #mcqViewport .test-pool-list {
   border:0;border-radius:0;background:transparent;padding:0;
 }
 body :is(#desk #homeRecent a,#mcqViewport .test-pool-row,#mcqViewport .sim-page .sitting-row,
@@ -60,7 +60,7 @@ body :is(#desk #homeRecent a,#mcqViewport .test-pool-row,#mcqViewport .sim-page 
   box-sizing:border-box;gap:var(--list-row-gap,8px);
   min-block-size:var(--list-row-height,44px);padding-block:var(--list-row-pad,6px);
 }
-body #desk #homeRecent a {align-content:center}
+body #desk #homeRecent a {align-content:center;padding-inline:var(--row-pad-inline)}
 body #desk #homeRecent ul>li+li {border-block-start:1px solid var(--rule)}
 body #mcqViewport .sim-page .sitting-row {
   border:0;border-radius:0;margin:0;padding-inline:0;background:transparent;

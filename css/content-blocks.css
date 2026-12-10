@@ -8,7 +8,7 @@
   line-height:1.5;
 }
 :is(#syllabusContent,.guide-content) :is(p,li) {font:var(--content-text);margin-block:0 .55em}
-#syllabusContent {max-inline-size:72ch;margin-inline:auto;padding-block:16px}
+#syllabusContent {padding-block:8px 16px}
 #syllabusContent :is(h2,h3) {font:600 var(--type-heading)/1.3 var(--ui);margin-block:1em .45em}
 #syllabusContent :is(ul,ol) {margin-inline:0;padding-inline:0;list-style-position:inside}
 #syllabusContent li {padding-inline:0;text-align:start}
@@ -71,7 +71,7 @@ body #reader #copy details>summary :is(h2,h3) {
 }
 .memory-hook .memory-aid-label {display:block;color:var(--muted);font:400 max(13px,var(--type-small))/1.5 var(--reading)}
 .memory-hook .memory-aid-label[hidden] {display:none}
-.memory-hook-body {padding-block:.4em}
+.memory-hook-body {padding-block:.4em;padding-inline-start:1.35em}
 body :is(#reader #copy,#mcqViewport) :is(.content-note,.reader-guidance:not(details),.mistake-trap,[data-content-block="how-to-read"],
     .study-group[data-study-group="traps"] > p) {
   background:var(--note-bg);color:var(--ink);border:0;
@@ -86,17 +86,19 @@ body #reader #copy :is([data-content-block="how-to-read"] + :is(ul,ol),.study-gr
 body #mcqViewport .mistake-trap p {margin:0;font:inherit}
 .content-note {margin-inline:0}
 body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#tableViewer)
-  :is(a.reading-related-exams,.exam-evidence>.exam-count-toggle) {
+  a.reading-related-exams {
   display:inline-flex;align-items:center;background:none;color:var(--muted)!important;border:0;
   padding-inline:4px;min-inline-size:44px!important;min-block-size:44px!important;
   font:500 var(--type-small)/1.4 var(--ui)!important;text-decoration:underline;text-underline-offset:.16em;
 }
-body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#tableViewer) a.reading-asked {
-  display:inline-block;vertical-align:baseline;min-inline-size:0!important;min-block-size:0!important;
-  margin-inline-start:.35em;padding:0 .45em;border-radius:999px;background:var(--soft);
+body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#tableViewer)
+  :is(a.reading-asked,.exam-evidence>button.exam-count-toggle) {
+  display:inline-block;vertical-align:baseline;min-inline-size:0!important;min-block-size:0!important;min-height:0;
+  width:auto;height:auto;margin:0;margin-inline-start:.35em;padding:0 .45em;border:0;border-radius:999px;background:var(--soft);
   color:var(--muted);font:500 var(--type-small)/1.35 var(--ui)!important;text-decoration:none;white-space:nowrap;
 }
-body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#tableViewer) a.reading-asked:is(:hover,:focus-visible) {
+body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#tableViewer)
+  :is(a.reading-asked,.exam-evidence>button.exam-count-toggle):is(:hover,:focus-visible) {
   text-decoration:underline;text-underline-offset:.16em;
 }
 body :is(#reader #copy,#mcqViewport,#tableViewer) :is(h1,h2,h3,h4,h5,h6,th,td) .study-abbr {font:inherit!important}
@@ -114,6 +116,22 @@ body #reader #copy [data-repeated-table-title]:not(:has([data-mark-key])) {displ
 }
 :is(.reading-copy,.mcq-explanation,#tableViewer,#cramBody,#revisionCards,.guide-content) tbody tr:nth-child(even)>* {
   background-color:var(--soft);
+}
+body #reader #copy[data-summary-mode] .table-wrap:not(.table-wide) table {
+  width:auto;max-inline-size:100%;table-layout:auto;
+}
+body #reader #copy[data-summary-mode] .table-wrap :is(th,td) {
+  font-size:var(--type-body);line-height:1.45;
+}
+
+/* Settings uses the same card padding and control type through its subpages. */
+body #panel[open][data-primary=true][data-current-pane=tools] [data-pane=tools]
+  > :is(.settings-appearance,.settings-exam-date,.settings-group):not(.settings-active-section) {
+  margin:0;padding:8px var(--row-pad-inline);border:1px solid var(--rule);
+  border-radius:var(--radius);background:var(--surface);
+}
+body #panel [data-pane=tools] :is(.settings-group>summary,.settings-group p,.settings-row,#settingsVersion,#settingsOfflineStatus) {
+  font-size:var(--type-control);
 }
 
 .settings-row {
