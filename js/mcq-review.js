@@ -3,11 +3,12 @@ window.HazzardReview = (() => {
   const KEY='hazzard-mcq-review-v1',STEPS=[1,3,7,16,35,60];
   const record=v=>v!==null&&typeof v==='object'&&!Array.isArray(v);
   const idOK=id=>/^(?:mcq-[a-f0-9]{24}|pq-[a-f0-9]{16})$/.test(id),stamp=n=>Number.isFinite(n)&&n>=0;
+  // The study day is the Israeli date (the exam and the ward run on Israel time), whatever zone the device is set to.
+  const israel=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Jerusalem',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'});
+  const israelParts=at=>Object.fromEntries(israel.formatToParts(new Date(at)).map(p=>[p.type,p.value]));
   function day(at=Date.now()){
-    const date=new Date(at);
-    const month=String(date.getMonth()+1).padStart(2,'0');
-    const number=String(date.getDate()).padStart(2,'0');
-    return `${date.getFullYear()}-${month}-${number}`;
+    const p=israelParts(at);
+    return `${p.year}-${p.month}-${p.day}`;
   }
   let currentDay=day(),dayTimer;
   function checkDay(){
@@ -17,8 +18,8 @@ window.HazzardReview = (() => {
       currentDay=today;
       dispatchEvent(new Event('hazzard-review-day'));
     }
-    const midnight=new Date(now.getFullYear(),now.getMonth(),now.getDate()+1);
-    dayTimer=setTimeout(checkDay,midnight-now);
+    const p=israelParts(now),left=((24-Number(p.hour))*3600-Number(p.minute)*60-Number(p.second))*1000;
+    dayTimer=setTimeout(checkDay,Math.max(1000,left-now.getMilliseconds()));
   }
   checkDay();
   for(const event of ['pageshow','focus'])addEventListener(event,checkDay);
