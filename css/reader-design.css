@@ -351,7 +351,7 @@ body #panel [data-pane=tools] .settings-exam-date.settings-active-section>#examD
 #panel #examDateSave:not([hidden]) {min-height:44px;background:var(--primary-blue);color:var(--primary-text);border-color:var(--primary-blue);font-weight:600}
 
 /* Content has one measure. The enclosing scroll surface includes both gutters. */
-:root {--app-column:100%;--app-gutter:16px}
+:root {--app-column:100%;--app-gutter:var(--s4)}
 @media(min-width:900px) {
   :root {--app-gutter:24px}
   body #desk .dashboard-intro {max-width:none}

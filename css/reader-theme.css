@@ -7,8 +7,9 @@
   --accent:#08669c; --accent-soft:#dcebf5; --action-fill:#7990a0; --on-accent:var(--ink); --rule:#7c8892; --control:#667580;
   --panel-edge:#7c8892; --feature:#85919b; --feature-ink:var(--ink); --feature-muted:var(--ink);
   --exam-chip:#efdc97; --exam-chip-ink:#302919; --secondary-weight:400;
-  --type-small:max(13px,calc(.8125rem * var(--fs,1))); --type-label:var(--type-small);
-  --scaled-body:calc(1rem * var(--fs,1)); --type-body:var(--scaled-body); --type-control:var(--type-body);
+  --fs:1;
+  --type-small:calc(.8125rem * var(--fs)); --type-label:var(--type-small);
+  --type-body:calc(1rem * var(--fs)); --type-control:var(--type-body);
   --type-heading:calc(1.1875rem * var(--fs,1)); --type-subhead:var(--type-heading);
   --type-title:calc(1.5rem * var(--fs,1)); --chrome:var(--type-small); --chrome-strong:var(--type-body);
   --radius:12px; --row-min:48px; --tap-min:44px; --gutter:clamp(16px,4vw,24px);
@@ -31,14 +32,13 @@
   }
 }
 
-:root[data-text-size="large"]{--type-body:1.125rem;--type-control:var(--type-body)}
-:root[data-text-size="large"] :is(#desk, #copy.reading-copy:not(.drug-index)) {
-  --type-body:var(--scaled-body);
-  --body:var(--type-body);
-  --type-control:var(--type-body);
+:root[data-text-size=medium]{--fs:1.125}
+:root[data-text-size=large]{--fs:1.25}
+@media (width < 700px) {
+  :root {--fs:.875}
+  :root[data-text-size=medium]{--fs:.96875}
+  :root[data-text-size=large]{--fs:1.0625}
 }
 body,input,select,textarea,button,table{font-family:var(--ui)}
 
 :root[data-font=inter] {--ui:Inter,Heebo,"Noto Sans","Noto Sans Hebrew",system-ui,sans-serif;--reading:var(--ui)}
-
-:root[data-text-size=medium]:has(.reader-standalone){--type-body:1.125rem;--type-control:var(--type-body)}

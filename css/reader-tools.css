@@ -21,7 +21,7 @@
 :root[data-theme="dark"] #readerUpdateButton{border-color:#78baff}
 /* Reserve the update action's row, including when a sheet is open. */
 body:has(#readerUpdateButton:not([hidden])){--update-gap:60px}
-body:has(#readerUpdateButton:not([hidden])) #readerViewport{inset-block-end:calc(var(--vv-bottom-gap,0px) + var(--tabs-height) + var(--update-gap))}
+body:has(#readerUpdateButton:not([hidden])) #readerViewport{--reader-bottom:calc(var(--vv-bottom-gap,0px) + var(--tabs-height) + var(--update-gap))}
 /* Floating #markBar sits above or below the active word without shrinking #readerViewport. */
 #panel[open]:not([data-primary="true"]){translate:0 calc(-1 * var(--update-gap,0px))}
 /* One handle for every pane; title/debug taps and Back retain their handlers. */
@@ -132,7 +132,7 @@ body.mark-bar-open #mcqViewport {padding-bottom:0}
 .edition-note>.note {margin:0 0 8px;padding:4px;border:0}
 
 #chapterHeader.is-collapsed {visibility:hidden;pointer-events:none}
-body:not(.answer-mark-bar-open):not(:has(#mcqViewport:not([hidden]),#readerUpdateButton:not([hidden]))) #readerViewport {inset-block-end:var(--vv-bottom-gap,0px)}
+body:not(.answer-mark-bar-open):not(:has(#mcqViewport:not([hidden]),#readerUpdateButton:not([hidden]))) #readerViewport {--reader-bottom:var(--vv-bottom-gap,0px)}
 #readerViewport:has(>#mcqViewport.question-run:not([hidden])) {
   --question-top:var(--active-header-height,48px);
 }
@@ -142,7 +142,7 @@ body:has(#chapterHeader.is-collapsed):not(:has(#readerUpdateButton:not([hidden])
 }
 body:has(#chapterHeader.is-collapsed):not(:has(#readerUpdateButton:not([hidden]),#highlightEditor:not([hidden]),#markBar:not([hidden]))) #readerViewport:has(>#mcqViewport.question-run:not([hidden])) {
   --question-top:0px;
-  inset-block-end:var(--vv-bottom-gap,0px);
+  --reader-bottom:var(--vv-bottom-gap,0px);
 }
 #findBar.bars-hidden {visibility:hidden;pointer-events:none}
 

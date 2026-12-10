@@ -3,8 +3,26 @@ window.HazzardReview = (() => {
   const KEY='hazzard-mcq-review-v1',STEPS=[1,3,7,16,35,60];
   const record=v=>v!==null&&typeof v==='object'&&!Array.isArray(v);
   const idOK=id=>/^(?:mcq-[a-f0-9]{24}|pq-[a-f0-9]{16})$/.test(id),stamp=n=>Number.isFinite(n)&&n>=0;
-  const jerusalemDate=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Jerusalem',year:'numeric',month:'2-digit',day:'2-digit'});
-  const day=(at=Date.now())=>jerusalemDate.format(at);
+  function day(at=Date.now()){
+    const date=new Date(at);
+    const month=String(date.getMonth()+1).padStart(2,'0');
+    const number=String(date.getDate()).padStart(2,'0');
+    return `${date.getFullYear()}-${month}-${number}`;
+  }
+  let currentDay=day(),dayTimer;
+  function checkDay(){
+    clearTimeout(dayTimer);
+    const now=new Date(),today=day(now);
+    if(today!==currentDay){
+      currentDay=today;
+      dispatchEvent(new Event('hazzard-review-day'));
+    }
+    const midnight=new Date(now.getFullYear(),now.getMonth(),now.getDate()+1);
+    dayTimer=setTimeout(checkDay,midnight-now);
+  }
+  checkDay();
+  for(const event of ['pageshow','focus'])addEventListener(event,checkDay);
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkDay();});
   const dateOK=s=>typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&Number.isFinite(Date.parse(s))&&new Date(s).toISOString().slice(0,10)===s;
   const plus=(date,n)=>new Date(Date.parse(date+'T12:00:00Z')+n*86400000).toISOString().slice(0,10);
   const blank=()=>({active:false,unsure:false,step:0,due:null,at:0});

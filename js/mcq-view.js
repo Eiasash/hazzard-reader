@@ -1038,7 +1038,6 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       year:params.get('year')??previousDraft.year??'',
       topic:params.get('topic')??previousDraft.topic??'',
       filters:params.has('filters')||!!previousDraft.filters,
-      topicsOpen:!!previousDraft.topicsOpen,
       timing:previousDraft.timing||'untimed',
       length:previousDraft.length||20,
       scroll:previousDraft.scroll||0
@@ -1371,22 +1370,20 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       const chips=(label,key,rows)=>'<div class="test-chips" role="group" aria-label="'+label+'">'+rows.map(([value,name])=>
         '<button type="button" data-pool-filter="'+key+'" value="'+escape(value)+'" aria-pressed="'+(value===draft[key])+'"><span dir="auto">'+escape(name)+'</span></button>').join('')+'</div>';
       const yearOptions=years.map(year=>[year,year]);
-      const topics=topicChoices().map(([id,label])=>[String(id),label]);
-      const harrison=topics.filter(([,label])=>label.startsWith('Harrison:'));
-      const general=topics.filter(([,label])=>!label.startsWith('Harrison:'));
-      const harrisonChips=harrison.length?'<h3>Harrison</h3>'+chips('Harrison topics','topic',
-        harrison.map(([id,label])=>[id,label.slice('Harrison:'.length).trim()])):'';
       const resume=paper?'<section class="previous-test"><h2>'+(paper.finished?'Previous test result':'Previous test')+'</h2><p>'+paper.ids.length+' questions · '+testAnswerCount(paper)+' answered</p><button type="button" class="test-outline" data-mcq="resume">'+(paper.finished?'View result':'Resume test')+'</button></section>':'';
       host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page mock-builder">'+
         '<input class="directory-search" type="search" id="testPoolSearch" placeholder="Search questions" aria-label="Search questions" dir="auto" autocomplete="off" value="'+escape(draft.term)+'">'+
-        '<details class="mock-extra test-filters"'+(draft.filters?' open':'')+'><summary>Filters</summary>'+
-        chips('Source','kind',[['past','Past exams'],['practice','Book questions']])+
-        (draft.kind==='practice'?'':chips('Year','year',yearOptions))+
-        '<details data-pool-topics'+(draft.topicsOpen?' open':'')+'><summary>Topic'+(draft.topic?' · '+escape(topics.find(([id])=>id===draft.topic)?.[1]||''):'')+'</summary>'+chips('Topic','topic',general)+harrisonChips+'</details></details>'+
+        chips('Source','kind',[['all','All questions'],['past','Past exams'],['practice','Book questions']])+
+        '<div data-test-topic></div>'+
+        (draft.kind==='practice'?'':'<details class="mock-extra test-filters"'+(draft.filters?' open':'')+'><summary>Exam year'+(draft.year?' · '+escape(draft.year):'')+'</summary>'+chips('Year','year',yearOptions)+'</details>')+
         '<p role="status" data-pool-status></p>'+
         '<h2><label for="testQuestionCount">Number of questions</label></h2><input id="testQuestionCount" type="number" inputmode="numeric" min="1" max="100" required value="'+draft.length+'">'+
         '<h2>Mode</h2>'+chips('Test mode','timing',[['untimed','Tutor'],['timed','Timed']])+
         storageAlertHTML()+'<div class="mock-builder-actions"><button data-mcq="start" class="primary" disabled>Start test</button></div>'+resume+'</div>';
+      const topic=HazzardPracticeDirectory.topicControl(items,topicChoices(),draft.topic,value=>{
+        draft.topic=value;rememberBuilder();updateBuilderCount();
+      });
+      host.querySelector('[data-test-topic]').replaceWith(topic.label);
       if(poolTerm!==draft.term.trim())updatePoolSearch();else updateBuilderCount();
     }
     function newPaper(){
@@ -1523,7 +1520,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           if(lifetime.signal.aborted)return;
           if(browsing){
             loaded=true;host.classList.add('is-directory');onHeader?.(bankMode?'Questions':null,candidates.length>0);
-               directoryRemember=HazzardPracticeDirectory.mount(host,candidates,{chapter,title:chapterTitles[chapter]||document.getElementById('chapterHeaderTitle')?.textContent,answers,saved:readSaved(),signal:lifetime.signal});
+                directoryRemember=HazzardPracticeDirectory.mount(host,candidates,{chapter,title:bankMode?'Questions by topic':chapterTitles[chapter]||document.getElementById('chapterHeaderTitle')?.textContent,topics:topicChoices().map(([id,name])=>[id,topicName(name)]),answers,saved:readSaved(),signal:lifetime.signal});
             search.restore();return;
           }
           if(params.get('term'))await HazzardPracticeDirectory.prepareSearch(candidates,params.get('term'));
@@ -1537,7 +1534,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
                directoryRows=HazzardPracticeDirectory.selected(candidates,selection,answers,readSaved(),HazzardReview.read().items);
                history.replaceState({...history.state,directorySession:directoryRows.map(q=>q.id)},'');
              }
-           }else directoryRows=HazzardPracticeDirectory.matches(candidates,params.get('kind')||'past',params.get('term')||'');
+            }else directoryRows=HazzardPracticeDirectory.selected(candidates,{kind:params.get('kind')||'past',term:params.get('term')||'',topic:params.get('topic')});
         }
         lawIds=new Set(collections.israeliLawEthics.ids);articleIds=new Set(collections.suppliedArticles?.ids||[]);
         const n=params.get('n');
@@ -1647,7 +1644,11 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           if(n>=0){position=n;lastAnswer=sessionViewState.lastAnswer||null;}
           if(retrySession&&Array.isArray(sessionViewState.retryAnswers))for(const [id,a] of sessionViewState.retryAnswers)retryAnswers.set(currentId(id),a);
          }
-         if(askedKey&&!sessionViewState?.id){
+          if(directoryRun&&!sessionViewState?.id){
+            const firstUnanswered=visible().findIndex(q=>!stateFor(q).checked);
+            if(firstUnanswered>=0)position=firstUnanswered;
+          }
+          if(askedKey&&!sessionViewState?.id){
            const id=readCursors()[askedKey];
            const n=id?visible().findIndex(q=>q.id===currentId(id)):-1;
            if(n>=0)position=n;
@@ -1695,7 +1696,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
      listen(host,'change',()=>queueMicrotask(saveView));
      listen(host,'toggle',event=>{
        if(!event.target.isConnected)return;
-       const field=event.target.matches('.test-filters')?'filters':event.target.matches('[data-pool-topics]')?'topicsOpen':'';
+       const field=event.target.matches('.test-filters')?'filters':'';
        if(!field||!!draft[field]===event.target.open)return;
        draft[field]=event.target.open;rememberBuilder();
      },{capture:true});
@@ -2067,6 +2068,11 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     listen(window,'hazzard-standout-change',()=>{if(hiddenTarget&&!standoutHidden(hiddenTarget)&&loaded){const id=hiddenTarget;hiddenTarget=null;notice='';jump(id);}else{position=0;sync();}});
     listen(window,'hazzard-bad-change',()=>{if(loaded){hiddenTarget=null;render();}});
     listen(window,'hazzard-saved-change',()=>{if(loaded){const y=host.scrollTop;render();host.scrollTop=y;}});
+    listen(window,'hazzard-review-day',()=>{
+      if(!reviewMode||!controller.active||!loaded||reviewBatch?.day===HazzardReview.day())return;
+      if(todayMode)HazzardRouter.go('?chapter=bank&review=1&today=1',{replace:true,force:true});
+      else sync();
+    });
     sync();listen(window,'storage',event=>{if(event.key===KEY||event.key===LOG_KEY||event.key===PAPER_KEY||event.key===FLAGS_KEY||event.key===GENERATED_FLAGS_KEY||event.key===SAVED_KEY||event.key===SYSTEM_KEY||event.key===HazzardReview.KEY||event.key===null)sync()});listen(window,'pageshow',event=>{if(event.persisted)sync()});
     return controller;
   };
