@@ -117,7 +117,7 @@ def steps(page, url):
 
     go('?chapter=50s', 1500)
     yield ('Read a chapter',
-           'Open a chapter for Revision. Tap Summary for more detail, Book for the original text or Questions to practise.',
+           'Open a chapter for Revision. Tap Summary for more detail, Book for the original text or Questions to practice.',
            440, [box(page, '#chapterHeader .chapter-switch')], [])
     go('?chapter=59s&focus=revision')
     yield (None, 'Key numbers in Revision', 560, [box(page, '#study-key-numbers > summary')], [])
@@ -177,10 +177,10 @@ def steps(page, url):
            'Tap Save on a question. Open Saved questions from Notebook. Tap the same Save button on the question to remove it.',
            330, [saved], [])
     go('?chapter=bank#saved')
-    practise = page.locator('[data-mcq=practice-saved]')
-    practise.wait_for()
-    yield (None, 'Practise from Saved questions',
-           420, [practise], [])
+    practice_saved = page.locator('[data-mcq=practice-saved]')
+    practice_saved.wait_for()
+    yield (None, 'Practice from Saved questions',
+           420, [practice_saved], [])
 
     go('?chapter=58s&focus=revision', 1500)
     first_numbers = '#study-key-numbers > summary'
@@ -240,7 +240,7 @@ def steps(page, url):
     else:
         target=box(page,'.weak-empty')
     yield ('Review Weak spots',
-           'Open Weak spots from Practice. Topics appear at 10 misses. Expand a topic for concepts missed more than once, or tap Practise to work through its questions.',
+           'Open Weak spots from Practice. Topics appear at 10 misses. Expand a topic for concepts missed more than once, or tap Practice to work through its questions.',
            580, [target], [])
     if topic.count():
         page.locator('.weak-concepts:visible a').first.click()

@@ -92,7 +92,7 @@ window.HazzardStats=(()=>{
     };
     return {s,all,questions,changes,ready,eligible,answered,clean,measure,missedFirst};
   }
-  // One rule for every first-try percentage: shown only when it rests on at least 10 answers (Eias, 06.12).
+  // First-try accuracy is shown from ten answers on every screen.
   const MIN_FIRST_TRY=10;
   function firstTry(r){
     const answered=r?.answered||0;
@@ -217,12 +217,12 @@ window.HazzardStats=(()=>{
     if(!m.ready)return '<p>Topic results unavailable.</p>';
     const rows=topicRows(data,m);
     const row=r=>{
-      const rate=r.answered>=5?{enough:true,label:Math.round(r.rate*100)+'% right first time'}:firstTry(r);
-      return '<a class="topic-performance-row'+(r.answered?'':' topic-unanswered')+'" href="?chapter=bank&amp;statsFilter='+encodeURIComponent(r.id)+'"><span dir="auto">'+esc(r.name)+'</span><small>'+ratio(r.answered,r.total)+' answered'+(rate.enough?' · '+rate.label:'')+'</small>'+
+      const rate=firstTry(r);
+      return '<a class="topic-performance-row'+(r.answered?'':' topic-unanswered')+'" href="?chapter=bank&amp;statsFilter='+encodeURIComponent(r.id)+'"><span dir="auto">'+esc(r.name)+'</span><small>Topic past exams · '+ratio(r.answered,r.total)+' answered'+(rate.enough?' · '+rate.label:'')+'</small>'+
         (rate.enough?'<progress value="'+r.clean+'" max="'+r.answered+'" aria-label="Right first time"></progress>':'')+'</a>';
     };
     const performance=rows.sort((a,b)=>{
-      const qualifiesA=a.answered>=5,qualifiesB=b.answered>=5;
+      const qualifiesA=a.answered>=MIN_FIRST_TRY,qualifiesB=b.answered>=MIN_FIRST_TRY;
       return Number(qualifiesB)-Number(qualifiesA)||Number(Boolean(b.answered))-Number(Boolean(a.answered))||
         (qualifiesA&&qualifiesB?a.rate-b.rate:0)||a.name.localeCompare(b.name);
     });
@@ -231,7 +231,7 @@ window.HazzardStats=(()=>{
     const remaining=performance.filter(r=>!first.includes(r));
     return '<details class="stats-more practice-card" id="stats-weak"'+(first.length?' open':'')+'><summary>By topic</summary>'+
       first.map(row).join('')+'<details class="stats-more"><summary>Show all topics</summary>'+
-      (hasWeakTopics?'<a class="quiet" href="#" data-weak-drill>Practise a mix of weak topics</a>':'')+remaining.map(row).join('')+'</details></details>';
+      (hasWeakTopics?'<a class="quiet" href="#" data-weak-drill>Practice a mix of weak topics</a>':'')+remaining.map(row).join('')+'</details></details>';
   }
   // Home and Progress use the same past-exam pool.
   async function headline(){
