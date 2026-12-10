@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v613",
+      "date": "2026-12-10",
+      "changes": [
+        "Desktop figures and tables fit the page, scrolling works over the side rails, Home cards sit together, and exam links are compact Asked chips."
+      ]
+    },
+    {
       "version": "v612",
       "date": "2026-12-10",
       "changes": [

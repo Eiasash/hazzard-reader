@@ -44,11 +44,14 @@ body #desk a.home-coverage {display:flex;align-items:center;gap:12px;margin:6px 
   #desk .home-ring .stats-arc,#desk .home-meter i {animation:none;transition:none}
 }
 
-/* Share the available viewport between the study actions and the two help links. */
+/* Keep the study actions together on desktop; use the available height on phones. */
 body #desk.page:not([hidden]) {
   display:flex;flex-direction:column;justify-content:space-between;gap:clamp(10px,1.8dvh,18px);
   min-block-size:calc(var(--vv-height,100dvh) - var(--tabs-height,52px) - var(--update-gap,0px));
   padding-block-end:14px;
+}
+@media (min-width:900px) {
+  body #desk.page:not([hidden]) {justify-content:flex-start;gap:var(--s3);min-block-size:0}
 }
 #desk .home-priorities {display:contents}
 body #desk .dashboard-resume, body #desk a.home-coverage {padding-block:12px;margin:0}
@@ -65,6 +68,10 @@ body #desk .dashboard-resume, body #desk a.home-coverage {padding-block:12px;mar
 #desk #homeRecent h2 {font:600 var(--type-small)/1.4 var(--ui);margin:0 0 3px}
 #desk #homeRecent ul {list-style:none;padding:0;margin:0}
 #desk #homeRecent a {display:block;padding:5px 0;min-block-size:clamp(44px,6.7dvh,64px);font:500 var(--type-body)/1.35 var(--ui);color:var(--accent);text-decoration:none}
+@media (min-width:900px) {
+  #desk .home-bars {gap:var(--s1)}
+  #desk #homeRecent a {min-block-size:44px}
+}
 #desk #homeExamPace {margin:0;padding:8px 12px;background:var(--accent-soft);border-radius:8px}
 #desk .dashboard-resume {flex:none}
 #desk .home-progress-card {flex:none;display:flex;flex-direction:column}
