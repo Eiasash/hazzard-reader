@@ -222,7 +222,7 @@ a.stats-sitting{color:inherit;text-decoration:none;min-height:44px}a.stats-sitti
 .mcq-explanation .hl-range[data-marked]{background:var(--mark-colour);color:var(--hl-ink);border-radius:0;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .mcq-explanation .hl-range[data-answer-highlight]{cursor:pointer}
 /* Floating #markBar never alters #mcqViewport geometry. */
-body.answer-mark-bar-open #readerViewport{inset-block-end:calc(var(--vv-bottom-gap,0px) + var(--tabs-height) + var(--answer-mark-bar-height,100px))}
+body.answer-mark-bar-open #readerViewport{--reader-bottom:calc(var(--vv-bottom-gap,0px) + var(--tabs-height) + var(--answer-mark-bar-height,100px))}
 
 /* The live action row occupies flow space and follows the question viewport. */
 

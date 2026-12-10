@@ -156,13 +156,13 @@ body #panel [data-pane=whatsNew][hidden] {display:none}
    body :is(#reader,#mcqViewport,#tableViewer,#panel) table.phone-records :is(thead,.phone-record-head,.phone-record-empty,colgroup),
    body :is(#reader,#mcqViewport,#tableViewer,#panel) table.phone-records tr:not(:has(> :is(td,th):not(.phone-record-empty))) {display:none!important}
    body :is(#reader,#mcqViewport,#tableViewer,#panel) table.phone-records tr:not(.phone-record-head) {
-     margin:0 0 8px;padding:8px 10px;border:1px solid var(--rule);border-radius:8px;background:var(--surface);
+     margin:0;padding:var(--s2) 0;border:0;border-block-start:1px solid var(--rule);
    }
    body :is(#reader,#mcqViewport,#tableViewer,#panel) table.phone-records tr>:is(td,th) {
-     position:static!important;white-space:normal!important;overflow-wrap:anywhere;box-shadow:none;
-     border:0;padding:2px 0;color:var(--ink);background:transparent;
+      position:static!important;white-space:normal!important;overflow-wrap:normal;box-shadow:none;
+      border:0;padding:1px 0;color:var(--ink);background:transparent;
    }
-   table.phone-records tr>[data-field]::before {display:block;content:attr(data-field) ":";color:var(--muted);font:600 max(13px,var(--type-small))/1.35 var(--ui)}
+    table.phone-records tr>[data-field]::before {content:attr(data-field) ": ";color:var(--muted);font-weight:600}
    table.phone-records tr>:first-child:not([data-field]) {font-weight:650;margin-block-end:3px}
    body :is(#reader,#mcqViewport,#tableViewer,#panel) table :is(td,th) :is(a,small,cite,.study-locator,.inline-cite-group) {
      font-size:max(13px,.85em)!important;white-space:normal!important;overflow-wrap:anywhere;
@@ -345,7 +345,7 @@ body #chapterHeader.study-header .chapter-heading #chapterHeaderTitle {
   white-space:normal;line-height:1.2;overflow-wrap:anywhere;
 }
 body:has(#mcqViewport.is-directory:not([hidden])) #chapterHeader.study-header .chapter-heading {
-  inset-inline:52px;
+  inset-inline:max(92px,var(--title-gutter));
 }
 body:has(#mcqViewport.is-directory:not([hidden])) #chapterHeader.study-header .chapter-heading #chapterHeaderTitle {
   font-size:min(15px,var(--type-control));

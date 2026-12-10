@@ -428,7 +428,7 @@ function openChapter(chapter,opts={}){
 const readerScroll=$('#readerScroll');
 const readerActions=document.createElement('div');
 readerActions.id='readerActions';readerScroll.after(readerActions);
-const sizes={small:1,medium:1.125,large:1.25};
+const sizes=['small','medium','large'];
 const markColours=HazzardStorage.colours;
 
 let colour='yellow',erasing=false,size='small',anchor=null;
@@ -1197,7 +1197,6 @@ function updateDisplay(){
   document.documentElement.dataset.textSize=size;
   document.documentElement.dataset.font=fontChoice;
   for(const b of $$('#fontChoices [data-font]'))b.setAttribute('aria-pressed',String(b.dataset.font===fontChoice));
-  document.documentElement.style.setProperty('--fs',sizes[size]);document.body.style.fontSize='var(--body)';
   for(const b of $$('[data-size]'))b.setAttribute('aria-pressed',String(b.dataset.size===size));
   for(const b of $$('[data-theme-choice]'))b.setAttribute('aria-pressed',String(b.dataset.themeChoice===HazzardTheme.choice));
   syncMarkingUI();
@@ -1205,7 +1204,7 @@ function updateDisplay(){
 }
 let fontChoice='noto',guideOpened=false;
  function saveDisplay(){try{const raw=localStorage.getItem('stage-a-display-v4');if(raw!==null){try{HazzardStorage.validate('stage-a-display-v4',JSON.parse(raw))}catch{HazzardStorage.preserveUnreadable('stage-a-display-v4',raw)}}let old=null;try{old=JSON.parse(raw||'null');}catch{old=null;}const keep=k=>old&&typeof old==='object'&&Object.hasOwn(old,k)?{[k]:old[k]}:{};HazzardStorage.setItem('stage-a-display-v4',JSON.stringify({size,colour,theme:HazzardTheme.choice,...(fontChoice==='inter'||old?.font?{font:fontChoice}:{}),...keep('showPrintedMarks'),...keep('showExamLinks'),...(guideOpened?{guideOpened:true}:keep('guideOpened')),...keep('highlightHintSeen')}));displaySaveFailed=false}catch{displaySaveFailed=true}updateStorageNotice()}
- function readDisplay(){try{const p=JSON.parse(localStorage.getItem('stage-a-display-v4')||'null');examLinksToggle.checked=true;showExamLinks();if(p){if(Object.hasOwn(sizes,p.size))size=p.size;if(markColours.includes(p.colour))colour=p.colour;}fontChoice=p?.font==='inter'?'inter':'noto';HazzardTheme.select(p?.theme)}catch{}}
+ function readDisplay(){try{const p=JSON.parse(localStorage.getItem('stage-a-display-v4')||'null');examLinksToggle.checked=true;showExamLinks();if(p){if(sizes.includes(p.size))size=p.size;if(markColours.includes(p.colour))colour=p.colour;}fontChoice=p?.font==='inter'?'inter':'noto';HazzardTheme.select(p?.theme)}catch{}}
 readDisplay();
 addEventListener('storage',event=>{if(event.key===null||event.key==='stage-a-display-v4'){readDisplay();applyDisplay();}});
 document.addEventListener('focusin',viewport);document.addEventListener('focusout',()=>setTimeout(viewport,0));
@@ -5418,7 +5417,7 @@ async function refreshReview(){
   answered.textContent=answered.hidden?'':'Today: '+daily.answered+' answered';
 
 }
-for(const eventName of ['hazzard-reader-ready','focus','pageshow','hazzard-practice-settings-change','hazzard-review-change','hazzard-bad-change','hazzard-plan-change'])addEventListener(eventName,refreshReview);
+for(const eventName of ['hazzard-reader-ready','focus','pageshow','hazzard-review-day','hazzard-practice-settings-change','hazzard-review-change','hazzard-bad-change','hazzard-plan-change'])addEventListener(eventName,refreshReview);
 addEventListener('storage',event=>{if(!event.key||[HazzardReview.KEY,HazzardMCQ.KEY,HazzardMCQ.LOG_KEY,HazzardMCQ.BAD_KEY,HazzardMCQ.SETTINGS_KEY].includes(event.key))refreshReview();});
 
 function refreshResume(){
@@ -5457,7 +5456,7 @@ function refreshResume(){
 }
 const homeStores=new Set([PLACE_KEY,BOOKMARK_KEY,READING_KEY,HazzardMCQ.KEY,HazzardMCQ.BAD_KEY,HazzardMCQ.LOG_KEY,HazzardMCQ.SETTINGS_KEY,HazzardReview.KEY,HazzardPlan.KEY]);
 addEventListener('storage',event=>{if(event.key===null||homeStores.has(event.key))refreshResume()});
-for(const name of ['hazzard-review-change','hazzard-bad-change','hazzard-practice-settings-change','hazzard-plan-change','focus'])addEventListener(name,refreshResume);
+for(const name of ['hazzard-review-day','hazzard-review-change','hazzard-bad-change','hazzard-practice-settings-change','hazzard-plan-change','focus'])addEventListener(name,refreshResume);
 $('#homeRetry').onclick=refreshResume;
 const LAST_BACKUP_KEY='hazzard-last-backup-v1';
 const BACKUP_SENT_KEY='hazzard-backup-sent-v1';
@@ -7593,7 +7592,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
       if(params.has('lists'))url.hash=url.hash==='#missed'?'#missed':'#saved';
       if(params.has('concepts')||url.hash==='#missed'){url.search='?stats=1';url.hash='weak-spots';}
       else if(url.hash==='#flags'){url.search='?practice=1';url.hash='';}
-      else if(!url.hash&&!['review','saved','practiceResume','sitting','concept','weakDrill'].some(key=>params.has(key))){
+      else if(!url.hash&&!['review','saved','practiceResume','sitting','concept','weakDrill','startPractice','browse'].some(key=>params.has(key))){
         const selection=new URLSearchParams({chapter:'mock',n:'20'});
         for(const key of ['kind','year','topic','term','filters'])if(params.has(key))selection.set(key,params.get(key));
         url.search=selection;

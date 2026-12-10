@@ -164,7 +164,18 @@ window.HazzardPracticeDirectory = (() => {
       (!year||q.kind!=='past'||q.t.startsWith(year+'-'))&&
       (!topic||HazzardMCQ.membership(q).map(String).includes(topic)));
   }
-  function mount(host, rows, {chapter, title:chapterTitle, answers, saved, signal}) {
+  function topicControl(rows,names,value,change){
+    const present=new Set(rows.flatMap(HazzardMCQ.membership).map(String));
+    const options=names.filter(([id])=>present.has(id));
+    const label=element('label','directory-topic-field','Topic'),select=element('select');
+    select.add(new Option('All topics',''));
+    for(const [id,name] of options)select.add(new Option(name,id));
+    select.value=options.some(([id])=>id===value)?value:'';
+    select.onchange=()=>change(select.value);
+    label.append(select);
+    return {label,select};
+  }
+  function mount(host, rows, {chapter, title:chapterTitle, topics, answers, saved, signal}) {
     const routeKey='questions:'+chapter,params=new URL(location.href).searchParams;
     const prior=HazzardScreenResume.get(routeKey)||history.state?.hazzardDirectory||history.state?.hazzardSnapshot?.mcq?.directory||{};
     const sources=kinds.filter(([key])=>rows.some(q=>q.kind===key));
@@ -181,32 +192,43 @@ window.HazzardPracticeDirectory = (() => {
     search.setAttribute('aria-label','Search questions');search.dir='auto';search.value=term;
     const types=element('div','directory-types'),status=element('p','directory-count');
     types.setAttribute('role','group');types.setAttribute('aria-label','Question source');status.setAttribute('role','status');
+    const tools=element('div','directory-tools'),start=element('a','directory-start','Start questions');
+    const topic=topicControl(rows,topics,params.get('topic')??prior.topic??'',()=>{
+      interacted=true;groups={};draw();remember();
+    });
+    tools.append(start);
     page.append(title);
-    if(rows.length)page.append(search,types);
+    if(rows.length)page.append(types,topic.label,tools,search);
     page.append(status,list);host.replaceChildren(page);
     function remember(){
       if(signal.aborted||!interacted)return;
-      const state={kind,term,groups,scroll:host.scrollTop};
+      const state={kind,term,topic:topic.select.value,groups,scroll:host.scrollTop};
       HazzardScreenResume.set(routeKey,state);
     }
     function questionURL(q){
       const url=new URL(location.href);
       url.searchParams.delete('browse');url.searchParams.set('q',q.id);url.searchParams.set('from','questions');url.searchParams.set('kind',kind);
       if(term)url.searchParams.set('term',term);else url.searchParams.delete('term');
+      if(topic.select.value)url.searchParams.set('topic',topic.select.value);else url.searchParams.delete('topic');
       url.hash='';return url.href;
     }
     let drawTurn=0,searchTimer;
     async function draw(){
       const ticket=++drawTurn;
       list.replaceChildren();
+      start.hidden=true;
       for(const button of types.children)button.setAttribute('aria-pressed',String(button.dataset.kind===kind));
       status.hidden=false;status.textContent='Searching…';
       try{if(term.trim())await prepareSearch(rows,term);}
       catch{if(ticket===drawTurn&&!signal.aborted)status.textContent='Question text could not load. Try your search again.';return;}
       if(ticket!==drawTurn||signal.aborted)return;
-      const filtered=matches(rows,kind,term);
+      const filtered=selected(rows,{kind,term,topic:topic.select.value});
+      if(filtered.length){
+        start.href=questionURL(filtered.find(q=>!HazzardChanged.priorAnswer(q,answers.get(q.id))?.checked)||filtered[0]);
+        start.hidden=false;
+      }
       status.hidden=filtered.length>0;
-      if(!filtered.length)status.textContent=rows.length?'No matches. Try clearing the search.':'No questions for this chapter yet.';
+      if(!filtered.length)status.textContent=rows.length?'No matches. Try another topic or source.':'No questions for this chapter yet.';
       renderGroups(list,filtered,{state:groups,remember,plainPractice:true,prepare:async batch=>{
         if(batch.some(q=>q.q==null)){addStems(rows,await startStems());await fullStems(batch);}
       },renderRow:q=>row(q,{chapter:true,href:questionURL(q),grouped:true,answer:HazzardChanged.priorAnswer(q,answers.get(q.id)),saved:saved.questions[q.id]?.saved})});
@@ -223,9 +245,9 @@ window.HazzardPracticeDirectory = (() => {
       interacted=true;term=search.value;groups={};clearTimeout(searchTimer);remember();
       searchTimer=setTimeout(draw,term.trim()?120:0);
     };
-    list.onclick=event=>{
+    page.onclick=event=>{
       const link=event.target.closest('a');
-      if(!link||event.defaultPrevented||event.button!==0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+      if(!link?.matches('.directory-start,.directory-question')||event.defaultPrevented||event.button!==0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
       event.preventDefault();remember();HazzardRouter.go(link.href,{state:{hazzardDirectoryBack:true}});
     };
     draw().then(()=>{
@@ -233,5 +255,5 @@ window.HazzardPracticeDirectory = (() => {
     });
     return remember;
   }
-  return {ordered,matches,selected,mount,row,renderGroups,addStems,fullStems,prepareSearch,chapterIds};
+  return {ordered,matches,selected,mount,row,renderGroups,addStems,fullStems,prepareSearch,chapterIds,topicControl};
 })();

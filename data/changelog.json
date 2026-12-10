@@ -5,7 +5,7 @@
       "version": "v617",
       "date": "2026-12-10",
       "changes": [
-        "Pages share a desktop reading column; phone controls fit without covering questions, and Asked chips count the questions they open."
+        "A shared reading layout, three distinct phone text sizes, one-tap question starts, and Prev/Next that stay below the question on phones. Today refreshes at local midnight."
       ]
     },
     {

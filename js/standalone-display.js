@@ -9,7 +9,6 @@
     root.dataset.textSize = size;
     root.dataset.font = pref?.font === 'inter' ? 'inter' : 'noto';
     root.dataset.theme = pref?.theme === 'dark' || (pref?.theme !== 'light' && system.matches) ? 'dark' : 'light';
-    root.style.setProperty('--fs', String({small: 1, medium: 1.125, large: 1.25}[size]));
     const meta = document.querySelector('meta[name="theme-color"]');
     if (meta) meta.content = getComputedStyle(root).getPropertyValue('--page').trim();
   }
