@@ -172,6 +172,7 @@ window.HazzardPlan = (() => {
     syncSettings();
   }
   addEventListener('hazzard-plan-change', syncSettings);
+  addEventListener('hazzard-review-day', syncSettings);
   addEventListener('hazzard-storage-status', syncSettings);
   addEventListener('storage', event => { if (event.key === KEY || event.key === null) dispatchEvent(new Event('hazzard-plan-change')); });
   const clock = seconds => { const s = Math.max(0, Math.round(seconds)); const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), r = s % 60; return (h ? h + ':' + String(m).padStart(2, '0') : m) + ':' + String(r).padStart(2, '0'); };
