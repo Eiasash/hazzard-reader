@@ -426,53 +426,169 @@ Over 50% of nursing aides report being hit by a resident in the past year. Assau
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
+
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-<h3 id="hams-ch25">Ham's chapter 25: Elder Mistreatment</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Community mistreatment prevalence</td><td>Up to <strong>10%</strong> yearly in community-dwelling older adults (p. 720)</td><td><strong>5%–15%</strong> yearly in community (higher in facilities) (Ham's p. 253)</td></tr>
-</tbody>
-</table>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
-<figure><img src="hams8e_ch25_table-25-1_2d4301cf.webp" alt="Table 25.1"><figcaption>Table 25.1 (Ham's p. 253)</figcaption></figure>
-<figure><img src="hams8e_ch25_table-25-3_c608ea63.webp" alt="Table 25.3"><figcaption>Table 25.3 (Ham's p. 254)</figcaption></figure>
-<figure><img src="hams8e_ch25_table-25-2_cb6d2da2.webp" alt="Table 25.2"><figcaption>Table 25.2 (Ham's p. 254)</figcaption></figure>
-<figure><img src="hams8e_ch25_table-25-5_ef732ad7.webp" alt="Table 25.5"><figcaption>Table 25.5 (Ham's p. 255)</figcaption></figure>
-<figure><img src="hams8e_ch25_table-25-4_9a563ef7.webp" alt="Table 25.4"><figcaption>Table 25.4 (Ham's p. 255)</figcaption></figure>
-<figure><img src="hams8e_ch25_table-25-6_8b1977bd.webp" alt="Table 25.6"><figcaption>Table 25.6 (Ham's p. 256)</figcaption></figure>
-<figure><img src="hams8e_ch25_table-25-7_e97af63c.webp" alt="Table 25.7"><figcaption>Table 25.7 (Ham's p. 257)</figcaption></figure>
-<figure><img src="hams8e_ch25_table-25-8_1589fd95.webp" alt="Table 25.8"><figcaption>Table 25.8 (Ham's p. 258)</figcaption></figure>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Frequency and risk · p. 253</strong></p>
-<ul>
-<li>Only as few as 1 in 24 cases are identified and reported to authorities, and most EM goes unnoticed and unaddressed.</li>
-<li>Among older adults living in facilities, the risk of EM perpetrated by staff or by other residents is increased by dementia-related behavioral disturbances.</li>
-<li>Likewise, older adults often do not report EM to providers for reasons that include, among others, fear of retaliation by the perpetrator or hurting the relationship, especially when the patient depends on the perpetrator for their needs; guilt or self-blame for the perpetrator’s actions; hopelessness; or lack of confidence in healthcare providers.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Finding it in primary care · pp. 254–257</strong></p>
-<ul>
-<li>Financial exploitation may be a cause of not filling medications, and medication diversion may present as frequent requests for early refills of medications with resale value (e.g., opioids, benzodiazepines).</li>
-<li>Older adults should be interviewed alone when possible.</li>
-<li>If conducting a virtual visit, extra caution should be taken to ensure there is no one in earshot of the conversation who is off camera, and the patient feels safe to speak openly.</li>
-<li>Such universal education approaches have been trialed in younger populations and found to be more effective and acceptable to patients than traditional screening.</li>
-<li>Contrary to what many may believe, caregivers are often willing to acknowledge and disclose stressors and problematic behavior.</li>
-<li>Given the time pressure present in most primary care clinics, clinicians should focus on a full skin examination, including back/buttocks and feet/toenails, as well as an intraoral examination.</li>
-<li>New genitourinary symptoms, particularly in a patient with dementia and/or living in a facility or institutional setting, should always prompt consideration of potential sexual abuse.</li>
-<li>When there is concern for sexual abuse, particularly if evidence of trauma or vaginal bleeding is found on genitourinary examination, clinicians should consider sending the patient to the ED for a comprehensive sexual assault evaluation, which may include evidence collection by a forensic examiner trained in sexual assault.</li>
-<li>Unlike child abuse pediatrics, there are no known fractures or injury patterns that can be diagnostic of EM or neglect.</li>
-<li>Extreme hypernatremia, often reaching levels above 165, is highly suggestive of caregiver neglect.</li>
-<li>New sexually transmitted diseases (STIs) in older adults who are otherwise vulnerable or cognitively impaired and not known to be sexually active should raise substantial concern, but are not diagnostic of sexual abuse.</li>
-<li>Unprescribed sedating substances found on toxicology screens should raise concerns.</li>
-<li>Drug diversion in EM is common, and this may present as an older adult in acute pain without any evidence of prescribed opioids in their system.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Acting on it · pp. 257–258</strong></p>
-<ul>
-<li>The PCP should first assess the patient’s perspective about the EM, its impact on their well-being, and their readiness to address it.</li>
-<li>Add a lock to your bedroom door by next month.</li>
-<li>Schedule a follow-up visit in the next 3 months, inviting another trusted family member to attend.</li>
-<li>Do not respond the next time the abuser yells. *Besttoscheduletheactivitywiththepatientwithinaspecifictimeline.</li>
-<li>If a patient’s immediate safety is threatened, even in the absence of an acute medical concern, a PCP should consider whether an ED evaluation and hospital admission may be helpful to ameliorate the situation.</li>
-<li>The physical findings that should be documented whenever possible include each injury’s size, location, stage of healing, and whether it is consistent with the reported mechanism.</li>
-<li>The provider should attempt to include the older adult’s words in quotations and avoid using terms such as ‘alleges.’</li>
-</ul>
+
+### How common it is and who is at risk
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Annual community mistreatment prevalence** | Up to **10%** yearly in community-dwelling older adults | **5%–15%** yearly in community-dwelling older adults (higher in care facilities) |
+| **Victim disability as a risk factor** | Victim functional disability relates **inconsistently** to mistreatment | **Cognitive and functional impairment** are particularly strong victim risk factors |
+
+- **Additional barriers to reporting and detection:** Beyond fear of retaliation or institutionalization, patients may withhold disclosure to avoid harming a relationship they depend on, out of self-blame for the perpetrator's actions, hopelessness, or distrust of clinicians. Clinician barriers include limited training or comfort addressing social needs, insufficient time and private space, and reluctance to involve legal systems.
+
+**Risk factors for elder mistreatment**
+
+| Role | Risk factor |
+| --- | --- |
+| **Victim** | Functional dependence or disability |
+| **Victim** | Poor physical health |
+| **Victim** | Cognitive impairment or dementia |
+| **Victim** | Poor mental health |
+| **Victim** | Low income or socioeconomic status |
+| **Victim** | Social isolation or low social support |
+| **Victim** | Previous history of family violence |
+| **Victim** | Previous traumatic event exposure |
+| **Victim** | Substance abuse |
+| **Perpetrator** | Mental illness |
+| **Perpetrator** | Substance abuse |
+| **Perpetrator** | Caregiver stress |
+| **Perpetrator** | Previous history of family violence |
+| **Perpetrator** | Financial dependence on the older adult |
+
+<p class="section-sources">Sources: Ham's 8e, p. 253</p>
+
+### Recognizing mistreatment
+
+- **Utilization patterns and medication diversion:** Older adults experiencing mistreatment often show **increased ED visits, hospitalizations, and primary care visits** before diagnosis. Failing to fill prescriptions may signal **financial exploitation**, whereas frequent early refill requests for medications with resale value (e.g., **opioids, benzodiazepines**) can indicate **medication diversion**.
+- **Dyad observations and history indicators:** Approach concerning caregiver–patient interactions with open-minded curiosity, as behaviors can have benign explanations (for example, a patient with cognitive impairment preferring a spouse to give details) or reflect control and verbal abuse.
+
+**Observations from older adult and caregiver interaction raising concern**
+
+| Observed interaction | Primary signal |
+| --- | --- |
+| Older adult and caregiver give conflicting accounts of events | Inconsistent narrative |
+| Caregiver interrupts or answers for the older adult | Controlling behavior |
+| Older adult appears silenced in the caregiver's presence | Apprehension or intimidation |
+| Older adult seems fearful of or hostile toward the caregiver | Relationship threat or conflict |
+| Caregiver appears unengaged or inattentive to the older adult's care | Potential neglect |
+| Caregiver appears frustrated, tired, angry, or burdened | Caregiver strain or hostility |
+| Caregiver appears overwhelmed by caregiving responsibilities | Caregiver burnout |
+| Caregiver appears to lack knowledge of the patient's care needs | Training gap or neglect risk |
+
+**Medical history indicators of possible elder mistreatment or neglect**
+
+| Medical history indicator |
+| --- |
+| Frequent no-shows to scheduled appointments |
+| Noncompliance with medications, treatment plans, or clinician directions |
+| Using multiple physicians and emergency departments rather than one primary care provider ("doctor hopping" or "doctor shopping") |
+| Delay between illness or injury onset and seeking medical attention |
+| Unexplained injuries |
+| History of frequent injuries |
+| Recurrent visits for similar injuries or conditions (e.g., dehydration, pressure sores, unexplained weight loss) |
+
+- **Virtual visits, trauma-informed care, and caregiver interviews:** During **telemedicine visits**, verify that no one is off-camera within earshot and that the patient feels safe speaking openly. Extend trauma-informed principles (plain language, explaining sensitive exam steps beforehand, cultural sensitivity to age and gender norms) to **care partners** as well. Contrary to common assumptions, caregivers interviewed privately without shame are often willing to acknowledge stressors, physical inability to turn or transfer patients, or gaps in dementia-care training; also watch for **cognitive impairment in aging spousal caregivers**.
+- **Universal education versus screening:** Asking a single question ("do you feel safe at home?") is insensitive because patients may misinterpret it or fear institutionalization, and the **U.S. Preventive Services Task Force** finds insufficient evidence to recommend universal healthcare screening. A **universal education** approach—briefly normalizing healthy relationships and explaining health risks of mistreatment for all patients (as in the "Aging with Respect" resource card)—was more effective and acceptable than traditional screening in younger populations and has been adapted for older adults.
+
+**Questions and phrases for discussing safe and healthy relationships**
+
+| Discussion focus | Example clinician prompt |
+| --- | --- |
+| **Normalize healthy relationships** | "Healthy relationships are important for your health and well-being. In healthy relationships, people are kind to you, respect your choices, and encourage you to be independent." |
+| **Harm or fear** | "Are there times when people you trust or love hurt or harm you, or make you feel afraid?" |
+| **Financial exploitation** | "Are there times when people you trust or love use your things or money without your permission?" |
+| **Sexual coercion** | "Are there times when people you trust or love make you do sexual things you don't want to do?" |
+| **Isolation and neglect** | "Are there times when people you trust or love keep you from seeing your doctors, friends, or practicing your spiritual beliefs?" |
+| **Link to health** | "When someone in your life threatens, hurts, or harms you, it can lead to feeling sad or anxious, not talking to or seeing your friends and family, and developing health problems." |
+| **Safe-space reassurance** | "You are not alone. If you are experiencing any of these things, this is a safe place to discuss them, or you can discuss them with someone else you trust." |
+
+- **Focused primary care exam and sexual assault pathway:** Under clinic time constraints, prioritize a **full skin examination** (including **back/buttocks** and **feet/toenails**) and an **intraoral examination**. New genitourinary symptoms in a patient with dementia or in a facility should always prompt consideration of **sexual abuse**; when trauma or vaginal bleeding is found, consider ED referral for a forensic sexual assault evaluation (obtain consent from capable patients; incapacitated patients may under some circumstances assent to a passive exam with guardian consent).
+
+**Physical signs suspicious for potential elder mistreatment**
+
+| Mistreatment type | Suspicious physical sign |
+| --- | --- |
+| **Physical abuse** | Bruising in atypical locations (not over bony prominences; lateral arms, back, face, ears, or neck) |
+| **Physical abuse** | Patterned injuries (bite marks; shapes of belt buckles, fingertips, or other objects) |
+| **Physical abuse** | Wrist or ankle lesions or scars suggesting inappropriate restraint |
+| **Physical abuse** | Burns, particularly stocking/glove forced-immersion or cigarette patterns |
+| **Physical abuse** | Multiple fractures or bruises of different ages |
+| **Physical abuse** | Traumatic alopecia or scalp hematomas |
+| **Physical abuse** | Subconjunctival, vitreous, or retinal ophthalmic hemorrhages |
+| **Physical abuse** | Intraoral soft-tissue injuries |
+| **Sexual abuse** | Genital, rectal, or oral trauma (erythema, bruising, lacerations) |
+| **Sexual abuse** | Evidence of a sexually transmitted disease |
+| **Neglect** | Cachexia or malnutrition |
+| **Neglect** | Dehydration |
+| **Neglect** | Pressure sores / decubitus ulcers |
+| **Neglect** | Poor body hygiene or an unchanged diaper |
+| **Neglect** | Dirty, severely worn clothing |
+| **Neglect** | Elongated toenails |
+| **Neglect** | Poor oral hygiene |
+
+- **Home environment clues:** Home visits, reports from visiting nurses or therapists, and **video telemedicine** can reveal mistreatment or neglect; unhygienic conditions or shut-off utilities may reflect financial exploitation or caregiver neglect rather than self-neglect. Probe sensitively to avoid shaming the patient, and follow up telemedicine concerns in person when possible.
+
+**Home environment indicators raising concern for elder mistreatment**
+
+| Home environment indicator |
+| --- |
+| Utilities not working properly (heating, cooling, water, or electricity) |
+| Fecal or urine odor |
+| Empty refrigerator or no evidence of available food |
+| Vermin infestation |
+| Extreme clutter or hoarding |
+| Absence of a smoke detector |
+| Presence of a fire hazard |
+| Expired or unmarked medication bottles, or multiple bottles of a single medication |
+| Broken windows |
+
+- **Imaging and laboratory clues:** Unlike pediatric abuse, **no fracture or injury pattern is diagnostic** of elder mistreatment. However, fractures unlikely from ground-level falls or in bones unaffected by osteoporosis—such as **upper rib, skull, or sternal fractures**—warrant calling the reading **radiologist** to evaluate force mechanism and rule out pathologic fracture. **Extreme hypernatremia (often >165 mEq/L)** strongly suggests caregiver neglect (after excluding causes like diabetes insipidus). **New STIs** in vulnerable or cognitively impaired older adults not known to be sexually active raise substantial concern but are **not diagnostic** (older adults are rarely screened routinely, so infections may be longstanding). On **toxicology**, watch both for **unprescribed sedating substances** (chemical restraint) and for **absence of prescribed opioids** in a patient with acute pain (**drug diversion**).
+
+<p class="section-sources">Sources: Ham's 8e, pp. 254–257</p>
+
+### Management: safety, capacity and support
+
+- **Immediate safety transfer and collaborative goal-setting:** When immediate safety is threatened—even **without an acute medical problem**—consider ED evaluation and hospital admission to stabilize safety, communicating concerns directly to EMS and ED staff. In non-emergent situations, assess the patient's view of the mistreatment, its impact on well-being, and readiness to act, then set **concrete, time-bound collaborative goals** (scheduled within a specific timeline).
+
+**Examples of collaborative time-bound goals set with a patient**
+
+| Goal area | Example action with timeline |
+| --- | --- |
+| **Legal protection** | Revise a health care proxy to name a trusted agent before the next visit |
+| **Trigger recognition** | Identify one of the abuser's trigger signs next time the abuser gets upset |
+| **Escape planning** | Identify a safe place to go when trigger signs appear within the next week |
+| **Home security** | Add a lock to the bedroom door by next month |
+| **De-escalation** | Do not respond the next time the abuser yells |
+| **Clinical follow-up** | Schedule a follow-up visit within 3 months and invite another trusted family member |
+| **Nutrition support** | Sign up for meal deliveries at a set day and time |
+| **Housing transition** | Print and complete a new housing application at the library next week |
+| **Social connection** | Attend one local community program before the end of the year |
+| **Social work link** | Ask a trusted relative tomorrow to help schedule a social worker visit |
+| **Peer support** | Call a support group facilitator by next week to identify a group to attend |
+
+**Multidisciplinary referrals to consider for elder mistreatment**
+
+| Referral domain | Services to consider |
+| --- | --- |
+| **Basic needs and community life** | Food, clothing, housing, and transportation assistance; senior centers; local libraries; faith-based services |
+| **Care coordination and home support** | Local aging services and case management; home care agencies; dementia care support |
+| **Medical and mental health** | Mental health supports; specialty clinics (memory care, pain, substance use, neurology); medical insurance assistance |
+| **Financial and fraud protection** | Bill payment assistance or financial advisors; consumer fraud intervention services |
+| **Legal and conflict resolution** | Elder law attorneys; advance directive assistance; guardianship services; family mediation; local government officials or prosecutors |
+
+- **Forensic-quality medical documentation:** Document thoroughly with potential legal proceedings in mind: record each injury's **size, location, stage of healing**, and whether it is **consistent with the reported mechanism** (a body diagram helps); photograph significant findings with patient consent; describe hygiene, lab interpretation, functional status, living situation, and concerning caregiver interactions; **quote the patient's own words** and **avoid terms such as "alleges."**
+- **Managing the impaired caregiver:** Caregiver neglect increasingly arises from aging spouses or relatives who have cognitive, physical, psychiatric, or substance-use impairments and lack insight into their limitations. Because the caregiver is usually not your patient, uncover deficits through **teach-back** and **show-me** demonstrations (e.g., observing a wound dressing change) and noticing forgotten instructions across visits. Hold a multidisciplinary **family meeting** (in clinic or during an acute hospitalization), encourage the caregiver's own medical evaluation, split care tasks across multiple supporters, and augment the home with equipment (e.g., **Hoyer lifts**), medical transportation, adult day programs, expanded home care, care coordination, and **blister-packed medications**.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 257–259</p>
+
+### Mistreatment in long-term care
+
+- **Behavioral trigger in facilities:** Among older adults living in long-term care facilities, **dementia-related behavioral disturbances** increase the risk of mistreatment perpetrated by both **staff and other residents**.
+
+<p class="section-sources">Sources: Ham's 8e, p. 253</p>
+
 </div>

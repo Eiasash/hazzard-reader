@@ -512,19 +512,39 @@ Obtain temporal artery biopsy (minimum 1 cm, preferably >2 cm) ideally within 1 
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
+
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-<h3 id="hams-ch40">Ham's chapter 40: Arthritis and Related Disorders</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Polymyalgia rheumatica and giant-cell arteritis · pp. 423–427</strong></p>
-<ul>
-<li>However, in both PMR and GCA, imaging techniques have become increasingly applied to secure a diagnosis, with bilateral subacromial-subdeltoid bursitis and bilateral biceps tenosynovitis being the most characteristic lesions of PMR detected by ultra-sound (US) and/or MRI.</li>
-<li>Similarly, while temporal artery biopsy was previously the gold standard diagnostic test for GCA, increasingly imaging techniques including US of the temporal and axillary arteries and cross-sectional imaging of large vessels are employed (Table 40.1).</li>
-<li>The initial dose for PMR is prednisone 15–20 mg daily (or equivalent).</li>
-<li>Higher risk of relapse has been associated with female sex, high ESR (&gt;40 mm/h), and peripheral inflammatory arthritis.</li>
-<li>A taper may take 12–18 months with initial dose reduction within 4–8 weeks, followed by a 1 mg/month taper thereafter.</li>
-<li>The first biologic agent, the IL-6 blocker sarilumab, has recently been approved for refractory disease.</li>
-<li>Typically, prednisone 1 mg/kg PO is given and maintained for 4–8 weeks or until symptomatic relief and normalization of the ESR and/or CRP.</li>
-<li>Intravenous glucocorticoids may be considered for initial treatment if a patient presents with transient or permanent vision loss, diplopia, transient ischemic attack, or stroke.</li>
-<li>In addition to osteoporosis prophylaxis, careful consideration for Pneumocystis pneumonia prophylaxis is recommended.</li>
-<li>However, the optimal duration of therapy with tocilizumab remains unknown especially in the setting of the long-term increased risk of aortic aneurysm formation, rupture, or dissection.</li>
-</ul>
+
+### Polymyalgia rheumatica
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Initial prednisone dose** | **12.5–25 mg/day** (lowest effective dose) | **15–20 mg/day** (or equivalent), tailored to relapse risk and comorbidities |
+| **Taper monitoring** | Guide by clinical symptoms rather than ESR alone | Individualize taper using symptoms, **ESR/CRP levels**, and steroid adverse effects |
+| **Biologic steroid-sparing therapy** | Not in Hazzard textbook text (added in current practice note) | **Sarilumab** (IL-6 blocker) approved for relapsing/refractory PMR or patients unsuitable for steroids |
+
+- **Imaging confirmation and prognosis:** Plain radiographs are normal in PMR, but **ultrasound and/or MRI** are increasingly used to support the diagnosis, most characteristically demonstrating **bilateral subacromial-subdeltoid bursitis** and **bilateral biceps tenosynovitis**. Overall life expectancy in PMR is essentially identical to the general population.
+- **Relapse predictors:** Higher relapse risk is associated with **female sex**, **elevated ESR (>40 mm/h)**, and **peripheral inflammatory arthritis**.
+- **Bone protection and steroid-sparing options:** Consider osteoporosis prophylaxis whenever prednisone is expected to be **≥7.5 mg/day for ≥3 months**. Before **sarilumab** was approved for refractory or relapsing PMR, **methotrexate** was the main steroid-sparing option, though efficacy data are heterogeneous.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 422–425, 427</p>
+
+### Giant cell arteritis
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Primary diagnostic test** | **Temporal artery biopsy (TAB)** is the gold standard | Increasing use of **temporal and axillary artery ultrasound** ("halo sign", compression sign) and large-vessel **CT/MRA** or **FDG-PET-CT** alongside or in place of TAB |
+| **IV glucocorticoid indications** | Active visual symptoms | Consider for **transient or permanent vision loss, diplopia, TIA, or stroke** |
+| **Tocilizumab timing** | Early for relapse, prolonged therapy, or high steroid-toxicity risk | Recommended with oral glucocorticoids in **newly diagnosed GCA** to lower cumulative steroid dose and relapse risk |
+| **Glucocorticoid duration** | Averages **~2 years** | Typically **1–3 years** (initial 1 mg/kg PO maintained for 4–8 weeks or until symptom relief and ESR/CRP normalization) |
+
+- **Phenotypic subtypes:** Ham's distinguishes **cranial GCA (c-GCA)** (involving cranial arteries, where ophthalmic artery ischemia causes sudden painless vision loss) from **large-vessel GCA (LV-GCA)** (involving the aorta and its major branches).
+- **Biologic therapy cautions and preventive care:** The **optimal duration of tocilizumab** remains unknown, especially given the long-term risk of **aortic aneurysm formation, rupture, or dissection**; **methotrexate** is also used to reduce cumulative steroid exposure. Before initiating any biologic (such as tocilizumab: 162 mg SC weekly or every other week, or 4–8 mg/kg IV every 4 weeks; adverse effects include infection, myelosuppression, hepatotoxicity, and hyperlipidemia), screen for **tuberculosis, hepatitis B, and hepatitis C**, and update **pneumococcal, influenza, and varicella** vaccinations (holding methotrexate for **2 weeks** after seasonal influenza vaccination improved immunogenicity in a randomized trial). Pair glucocorticoid therapy with osteoporosis prophylaxis, *Pneumocystis* pneumonia prophylaxis consideration, and active **cardiovascular risk management**, as older adults with inflammatory rheumatic diseases more often die from cardiovascular events than from their rheumatic condition.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 420, 422–424, 426–427</p>
+
 </div>

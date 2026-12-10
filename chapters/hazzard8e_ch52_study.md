@@ -413,49 +413,106 @@ Consider surgery when **significant pain and disability persist** despite maxima
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
+
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-<h3 id="hams-ch40">Ham's chapter 40: Arthritis and Related Disorders</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Paracetamol, NSAIDs, and opioids</td><td>Paracetamol ceiling <strong>3 g</strong> daily (p. 787).</td><td>Paracetamol up to <strong>4 g</strong> daily (cumulatively under <strong>3–4 g</strong>) alongside topical NSAIDs first-line; add gastric protection if oral NSAIDs exceed <strong>2 weeks</strong>; opioids, including tramadol, do not improve symptoms or function (Ham's p. 425).</td></tr>
-<tr><td>Intra-articular corticosteroid injections</td><td>Pain relief typically lasts up to <strong>2 months</strong>; long-term cartilage effects controversial (p. 789).</td><td>Relieves knee pain for only <strong>1–2 weeks</strong>; injections every <strong>3 months</strong> for <strong>2 years</strong> caused slightly more cartilage loss than placebo, and they rarely help hand osteoarthritis (Ham's p. 425).</td></tr>
-</tbody>
-</table>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
-<figure><img src="hams8e_ch40_table-40-1_d15d891f.webp" alt="Table 40.1"><figcaption>Table 40.1 (Ham's p. 421)</figcaption></figure>
-<figure><img src="hams8e_ch40_table-40-1_b1079e46.webp" alt="Table 40.1"><figcaption>Table 40.1 (Ham's p. 422)</figcaption></figure>
-<figure><img src="hams8e_ch40_table-40-2_7077b192.webp" alt="Table 40.2"><figcaption>Table 40.2 (Ham's p. 423)</figcaption></figure>
-<figure><img src="hams8e_ch40_table-40-3_eb6401e3.webp" alt="Table 40.3"><figcaption>Table 40.3 (Ham's p. 425)</figcaption></figure>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Osteoarthritis: diagnosis and joint fluid · pp. 423–424</strong></p>
-<ul>
-<li>Two-thirds of patients aged ≥65 years and 90% of those aged ≥90 years have X-ray changes consistent with OA.</li>
-<li>There is poor correlation between joint symptoms and X-ray findings.</li>
-<li>Therefore, imaging is not necessary to establish the diagnosis in most cases.</li>
-<li>For instance, ordinarily, an 18- to 21-gauge needle can be used safely in the knee.</li>
-<li>If the patient is anticoagulated, a 22- or 25-gauge needle minimizes risk of bleeding. There is no need to stop anticoagulation if the procedure is properly done.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Osteoarthritis: drug and injection details · p. 425</strong></p>
-<ul>
-<li>Treatment method Evidence Recommendation level a Exercise Effective for pain and function, especially in supervised setting effect Brace/splinting May be effective Limited evidence Tai Chi, Yoga, Qi Gong Variable efficacy, safe, limited by access Limited evidence Acupuncture Variable efficacy, depends on individual offering the services Safe, limited by access Acetaminophen (APAP) (up to 4 g/day) Efficacy for symptom relief is small compared to oral NSAIDs but 40.3 Treatment of Osteoarthritis.</li>
-<li>If duration of use &gt;2 weeks suggest gastric mucosa protection. consensus, conditional Intra-articular steroids Moderate efficacy with improvement in pain and function in the short term LOE = D, High consensus, conditional Intra-articular viscosupplementation Efficacy is small and clinically not meaningful.</li>
-<li>Opioids, including tramadol, have not shown efficacy in symptom or functional improvement, and are best avoided because of adverse effects, including falls, mental status changes, constipation, respiratory depression, and sometimes death.</li>
-<li>IA steroids have shown moderate efficacy in improving pain in the short term (1–2 weeks) for knee OA, but sustained benefit beyond 1–2 weeks is not consistent.</li>
-<li>These steroids are generally considered safe although a recent randomized clinical trial showed slightly greater risk of cartilage loss compared with placebo when steroid injections were repeated every 3 months over 2 years.</li>
-<li>The efficacy of IA steroids in hand OA is not convincing.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Gout and calcium pyrophosphate disease · pp. 423–427</strong></p>
-<ul>
-<li>MSU crystals are found in the synovial fluid and are needle-shaped crystals that are bright yellow when parallel to the axis (negatively birefringent) on a polarizing microscope.</li>
-<li>CPP crystals are rod- or rhomboid-shaped and blue when parallel to the axis (positively birefringent) on a polarizing microscope.</li>
-<li>X-ray shows chondrocalcinosis primarily in the hands, wrists, pelvis, and knees.</li>
-<li>It is also a cause of acute neck pain with characteristic crown-like calcifications around the odontoid process (‘crowned dens’) on radiograph of the cervical spine accompanied by acute neck pain, stiffness, fevers, and elevated inflammatory markers.</li>
-<li>Uric acid lowering therapy is warranted if the patient has had two to three acute attacks, renal complications from hyperuricemia, or in the presence of tophi or erosive disease.</li>
-<li>Treatment with xanthine oxidase inhibitors is suggested to reduce the serum uric acid level to ≤6 mg/dL. Allopurinol is first-line uric acid lowering therapy and is well tolerated.</li>
-<li>Further, allopurinol can be safely titrated up despite renal insufficiency, which is especially important in older adults.</li>
-<li>Depending on comorbidities, prophylaxis can include colchicine (0.6 mg PO daily) or low-dose steroids.</li>
-<li>Uric acid lowering therapy should not be stopped during acute flares.</li>
-<li>Acute, abortive therapy includes IA steroid injection if one to two joints are involved. If more than two joints are involved, colchicine or a short course of steroids can be used.</li>
-<li>For severe gout flares where other drugs are contraindicated, an interleukin (IL)-1 inhibitor (Anakinra) can be used.</li>
-</ul>
+
+### Epidemiology, causes, and predisposing factors
+
+- **Radiographic prevalence by age:** Two-thirds of adults aged **≥65 years** and **90%** of those aged **≥90 years** have radiographic changes consistent with OA.
+- **Cardiovascular comorbidity and surveillance:** Coronary artery disease (CAD) prevalence in patients with OA is **27%**. Overall, older adults with rheumatic disorders are more likely to die from cardiovascular events than from their musculoskeletal disease, warranting active cardiovascular risk management and regular bone density surveillance.
+- **Additional risk factor:** Poor proprioception is highlighted alongside joint injury/instability and quadriceps weakness.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 421, 423–424</p>
+
+### Clinical presentation
+
+- **Node evolution:** Heberden (DIP) and Bouchard (PIP) nodes develop over several years; they may be painful and **soft initially**, then later **harden and calcify** as pain subsides.
+
+**Musculoskeletal manifestations of typical non-arthritic diseases**
+
+| Presenting symptom | Underlying conditions to consider |
+| --- | --- |
+| **Shoulder pain** | Acute myocardial infarction, pneumonia, costochondral pain, intraabdominal bleeding, or perforation |
+| **TMJ pain** | Acute myocardial infarction, joint pain |
+| **Hip pain** | Pancreatitis, psoas muscle abscess or hematoma, hip fracture, hernia |
+| **Back pain** | Bone metastasis, osteomyelitis, tumor, or deep venous thrombosis |
+| **Myalgias** | Rhabdomyolysis |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 420, 423</p>
+
+### Evaluation
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **OA synovial fluid WBC cutoff** | Typical OA synovial fluid has **<2,000 WBC/mm³** | Noninflammatory / OA fluid has **≤1,000 WBC/mm³** (total nucleated cells); inflammatory fluids tend to have **≥2,000 WBC/mm³**, and **≥100,000 WBC/mm³** indicates septic arthritis until proven otherwise |
+
+- **Arthrocentesis technique and anticoagulation:** Ordinarily, an **18- to 21-gauge** needle can be used safely in the knee. In **anticoagulated** patients, a **22- or 25-gauge** needle minimizes bleeding risk, and **anticoagulation does not need to be stopped** when the procedure is properly performed. Obtain clean, blood-free fluid and drain as much as possible with one needle stick to relieve discomfort.
+- **Laboratory and MRI nuances:** C-reactive protein (**CRP**) may be mildly elevated in OA. Nonspecific low-titer **ANA** is found in **36%** of healthy older adults. On **MRI**, bone marrow lesions correlate with meniscal derangement in symptomatic knees.
+
+**Differential diagnosis of prevalent rheumatic disorders in older adults**
+
+| Disorder | Epidemiology and mortality | Pathophysiology and risk factors | Clinical features | Laboratory | Imaging | Management |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Osteoarthritis (OA)** | Most common joint disease in older adults; CAD prevalence **27%** | Age, obesity, female sex, genetics, quadriceps weakness, joint injury/instability, poor proprioception, heavy physical activity | Insidious and chronic in DIPs, PIPs, CMCs, hips, knees, back, and neck; Heberden (DIP) and Bouchard (PIP) nodes common | ANA (−), RF (−); normal ESR and CRP (CRP may be mildly elevated) | Osteophytes, loss of articular space, subchondral sclerosis | Nonpharmacologic core plus symptom-directed analgesia (see OA treatment table below) |
+| **Late-onset rheumatoid arthritis (>60 years)** | **726.91 per 100,000** in 2021 (up from **635.51** in 1990); mortality data lacking | HLA-DR4 present in RF (+) and less likely in RF (−) patients | More acute, infectious-like symptoms; greater proximal joint involvement; worse outcome | ANA (±), RF (+) in **32%–89%**; higher ESR at onset | Similar to young-onset RA (joint-space loss, erosions, juxta-articular osteopenia) | DMARDs, biologics, low-dose steroids |
+| **Gout in older people** | Midlife onset mostly men; late-onset (>60 years) sex ratio **1:1**; after age **80**, almost all women; hyperuricemia may produce hypertension | Diuretic use and renal disease; classical risks (obesity, hypertension, heavy alcohol use—less common); inflammation to MSU crystals | Acute but more polyarticular; more likely to involve small joints and form tophi more rapidly and in unusual locations | ANA (−), RF (−), high serum uric acid; negatively birefringent MSU crystals in synovial fluid | Overhanging-edge erosions, mainly first MTP, also common in hands | NSAIDs, colchicine, allopurinol, oral or intra-articular steroids; diet low in red meats and seafood |
+| **Pseudogout (CPPD) in older people** | Age 65–75: **10,000–15,000 per 100,000**; age >80: **40,000 per 100,000**; mortality impact unknown | Inflammation to CPPD crystals with intra-articular chondrocalcinosis | Mainly older adults; most commonly the knee with concomitant OA | Positively birefringent crystals in synovial fluid | Chondrocalcinosis mainly in hands, pelvis, and knees | NSAIDs, intra-articular steroids |
+| **Late-onset SLE (>50 years)** | Female-to-male **6.9:1**; more common in White persons vs younger-onset; 5-year survival comparable to younger-onset SLE | Genetic, nongenetic, environmental, and lifestyle factors | Milder: weight loss, myalgias, cognitive/affective disturbances, hand/wrist arthritis or arthralgias, rash, Raynaud phenomenon, vague CNS symptoms | Weakly (+) ANA (**36%** of healthy older adults have nonspecific low-titer ANA), anti-dsDNA, anti-Sm, anti-Ro/SSA (+), low C3/C4, high ESR/CRP | Same as younger-onset SLE | Same as younger-onset SLE; monitor closely for side effects |
+| **Polymyalgia rheumatica (PMR)** | **600 per 100,000**; **90%** are >60 years, mostly White persons; life expectancy essentially identical to general population | Unknown; advancing chronological age is the strongest risk factor | ≥1 month of aching and morning stiffness in ≥2 of 3 areas: shoulders/upper arms, hips/thighs, neck/torso | High ESR/CRP; RF (−), anti-CCP (−) | Plain radiograph negative; US/MRI shows bilateral subacromial-subdeltoid bursitis and bilateral biceps tenosynovitis | Steroids; IL-6 blocker **sarilumab** for relapsing disease or if unsuitable for steroids |
+| **Giant-cell arteritis (GCA, temporal arteritis)** | **15%–20%** with PMR also have GCA; **15%** with GCA develop visual loss | Related to PMR | Headache, jaw claudication, vision change, scalp tenderness, fever, weight loss, fatigue | High ESR/CRP; positive temporal artery biopsy (may be negative due to skip lesions) | US of temporal/axillary arteries ("halo sign", compression sign); large-vessel vasculitis on CT/MRA and FDG-PET-CT | Steroids and IL-6 blocker **tocilizumab** |
+| **Idiopathic inflammatory myopathy (IIM: PM, DM, S-IBM)** | Unknown prevalence; **S-IBM** most common after age 50; onset >50 linked to higher mortality; malignancy frequency in PM/DM rises with age | Exclude hypo-/hyperthyroidism, osteomalacia, amyloid myopathy, and drug causes (corticosteroids, alcohol, colchicine, lipid-lowering agents) | Progressive limb-girdle and anterior neck flexor weakness over weeks to months | High ESR/CRP, CK, aldolase, AST/ALT, LDH; anti-Jo (+) in PM/DM; EMG/NCS often positive; muscle biopsy gold standard | None | Steroids/DMARDs; S-IBM often unresponsive; older PM/DM response < younger adults |
+
+- **Crystal arthritis mimics (gout and CPPD):**
+  - **Synovial crystal microscopy:** Monosodium urate (MSU) crystals are needle-shaped and bright yellow parallel to the axis (**negatively birefringent**), often inside neutrophils during active gout; calcium pyrophosphate (CPP) crystals are rod- or rhomboid-shaped and blue parallel to the axis (**positively birefringent**).
+  - **CPPD and "crowned dens" syndrome:** Pseudogout frequently coexists with OA and shows radiographic chondrocalcinosis in the hands, wrists, pelvis, and knees; it can also present with acute neck pain, stiffness, fever, elevated inflammatory markers, and crown-like calcifications around the odontoid process (**crowned dens**) on cervical spine imaging.
+  - **Gout treatment pearls:** Start urate-lowering therapy (target serum uric acid **≤6 mg/dL**) after 2–3 acute attacks, renal complications, tophi, or erosive disease. **Allopurinol** is first-line and can be safely titrated up despite renal insufficiency (febuxostat second-line); continue urate-lowering therapy during acute flares and give flare prophylaxis (**colchicine 0.6 mg PO daily** or low-dose steroids) during initiation (>3–6 months). Treat acute flares with intra-articular steroids (1–2 joints) or colchicine/short-course steroids (>2 joints); **indomethacin** is not recommended in older adults, and the IL-1 inhibitor **anakinra** can be used for severe flares when other drugs are contraindicated.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 421–424, 427</p>
+
+### Management: physical, psychosocial, and mind-body approaches
+
+- **Goals and behavioral modalities:** First-line management for all arthritis begins with education, counseling, and realistic shared goals prioritizing basic and instrumental ADL independence over complete pain elimination. Alongside CBT for chronic pain, Ham's notes **acceptance and commitment therapy (ACT)**. Because land-based exercise benefits depend on sustainability, transition from supervised physical therapy to a **home exercise program** addressing fall prevention, balance training, and graduated activity safety.
+- **Interprofessional team roles:** Social workers connect older adults to transportation (clinic/PT visits) and home-based care, while pharmacists assist with medication reconciliation, drug interactions, and medication cost reduction.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 424–425</p>
+
+### Management: topical, oral, and intra-articular therapies
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Acetaminophen ceiling and NSAID gastroprotection** | Acetaminophen ceiling **3 g/day**; add PPI or use celecoxib for GI risk | First-line pharmacotherapy combines topical NSAIDs and acetaminophen up to **4 g/day** (daily cumulative dose **<3–4 g**); add gastric mucosal protection if oral NSAID duration exceeds **2 weeks** |
+| **Opioids including tramadol** | Reserves **tramadol** if NSAIDs fail; stronger opioids as last resort | Opioids, **including tramadol**, have not shown efficacy for symptoms or function and are best avoided due to falls, mental status changes, constipation, respiratory depression, and sometimes death |
+| **Intra-articular corticosteroids** | Pain relief typically lasts up to **2 months** | Moderate short-term knee pain relief lasts **1–2 weeks** (sustained benefit beyond 1–2 weeks is inconsistent); injections every **3 months** over **2 years** caused slightly greater cartilage loss than placebo in an RCT; efficacy in **hand OA** is not convincing |
+
+- **Additional pharmacologic nuances:** Non-NSAID topicals including **menthol** and **lidocaine** creams/gels (alongside capsaicin) have few adverse events due to limited systemic absorption, though efficacy is questionable. Evidence is also insufficient for **fish oil / omega-3 fatty acids**. Intra-articular **viscosupplementation** offers small, clinically non-meaningful benefit and carries a risk of **post-injection reactions (usually effusion)** leading to ED visits. In anticoagulated patients (e.g., on warfarin), oral NSAIDs are contraindicated while topical NSAIDs remain a safe, moderately effective alternative.
+
+**Treatment of osteoarthritis (based on 2019 OARSI non-surgical guideline)**
+
+| Treatment method | Evidence | Recommendation level |
+| --- | --- | --- |
+| **Weight loss (if overweight or obese)** | Effective and safe | LOE = D, expert opinion |
+| **Exercise** | Effective for pain and function, especially in a supervised setting; sustainability of land-based programs is key, so home exercise programs after PT are suggested; discuss fall prevention, balance training, and safety with graduated physical activity | Core part of treatment |
+| **Brace / splinting** | May be effective | Limited evidence |
+| **Tai chi, yoga, qi gong** | Variable efficacy, safe, limited by access | Limited evidence |
+| **Acupuncture** | Variable efficacy (depends on practitioner), safe, limited by access | Limited evidence |
+| **Acetaminophen (APAP, up to 4 g/day)** | Small symptom relief compared with oral NSAIDs but better safety profile; daily cumulative dose <3–4 g | Limited evidence |
+| **Nonaspirin NSAIDs (hand, knee, and hip OA)** | Smaller efficacy for topical than oral, but topical NSAIDs are preferred because of oral GI, renal, and cardiovascular adverse effects; use lowest effective dose for shortest duration; suggest gastric mucosal protection if duration >2 weeks | LOE = D, high consensus, conditional |
+| **Intra-articular steroids** | Moderate short-term efficacy improving pain and function | LOE = D, high consensus, conditional |
+| **Intra-articular viscosupplementation** | Small, clinically non-meaningful efficacy; potential for post-injection reactions (usually effusion) leading to ED visits | LOE = D, low consensus, conditional |
+| **Glucosamine** | Safe but not effective | LOE = D, low consensus |
+| **Topical analgesics (capsaicin, lidocaine)** | Safe but questionable efficacy | LOE = D, low consensus |
+| **Opioids, including tramadol** | Not effective and several adverse effects | LOE = D, low consensus |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 424–425, 428</p>
+
+### Surgical interventions and prevention
+
+- **Timing of joint replacement:** Total knee arthroplasty and total hip replacement are effective in appropriately selected candidates based on comorbidities and functional status, and are **best performed before severe functional impairment** develops.
+
+<p class="section-sources">Sources: Ham's 8e, p. 425</p>
+
 </div>

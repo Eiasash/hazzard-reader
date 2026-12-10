@@ -442,75 +442,110 @@ Pooled oropharyngeal secretions near death ("death rattle") do not cause choking
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
+
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-<h3 id="hams-ch14">Ham's chapter 14: Palliative Care</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Surprise question timeframe</td><td>Applies over <strong>the next year</strong> for goals-of-care discussions (p. 1052)</td><td>Applies over <strong>2 years</strong> to prompt portable treatment orders (Ham's p. 128)</td></tr>
-</tbody>
-</table>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
-<figure><img src="hams8e_ch14_figure-14-2_02c631c9.webp" alt="Figure 14.2"><figcaption>Figure 14.2 (Ham's p. 127)</figcaption></figure>
-<figure><img src="hams8e_ch14_box-14-1_b0da75c9.webp" alt="Box 14.1"><figcaption>Box 14.1 (Ham's p. 128)</figcaption></figure>
-<figure><img src="hams8e_ch14_table-14-2_92ff4b19.webp" alt="Table 14.2"><figcaption>Table 14.2 (Ham's p. 132)</figcaption></figure>
-<figure><img src="hams8e_ch14_box-14-2_f59d855c.webp" alt="Box 14.2"><figcaption>Box 14.2 (Ham's p. 132)</figcaption></figure>
-<figure><img src="hams8e_ch14_box-14-3_5195188a.webp" alt="Box 14.3"><figcaption>Box 14.3 (Ham's p. 132)</figcaption></figure>
-<figure><img src="hams8e_ch14_box-14-4_ff103c42.webp" alt="Box 14.4"><figcaption>Box 14.4 (Ham's p. 133)</figcaption></figure>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Serious illness conversations · p. 126</strong></p>
-<ul>
-<li>It is well demonstrated that an individual’s perspective on what makes ‘I’d like to talk about what is ahead with your illness and do some thinking in advance about what is important to you so that I can make sure we provide you with the care you want — is this okay? ’ SET UP ASSESS SHARE EXPLORE CLOSE ‘What is your understanding now of where you are your illness?’</li>
-<li>Uncertain: ‘It can be difficult to predict what will happen with your illness.</li>
-<li>OR Time: ‘I wish we were not in this situation, but I am worried that time may be as short as  (express as a range, e.g. days to weeks, weeks to months, months to a year).’</li>
-<li>OR Function: ‘I hope that this is not the case, but I’m worried that this may be as strong as you will feel, and things are likely to get more difficult.’</li>
-<li>Clinicians should begin their recommendation by summarizing the patient’s priorities and explicitly aligning those priorities with the recommended plan.</li>
-<li>For example, a nurse or social worker can elicit a patient’s understanding of illness and information preferences and then team up with a provider for the delivery of desired prognostic information.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Advance directives and the healthcare agent · p. 128</strong></p>
-<ul>
-<li>In that case, unless specified differently, both must agree on a decision before it can be implemented. • If at some point a patient becomes unable to make complex medical decisions, a healthcare provider formally ‘activates’ the DPOA-HC.</li>
-<li>Sometimes the activation is temporary because of a transient impairment, and the DPOA-HC is ‘deactivated’ at some later point.</li>
-<li>Individuals in their 60s who state that life without the ability to drive or live alone is intolerable may feel differently about this in their 80s, when this loss of independence seems less problematic.</li>
-<li>For this reason, it is suggested that these conversations or written statements be revisited intermittently throughout a person’s life, generally every 4 to 5 years, or at times of a major change in condition or function.</li>
-<li>In general, these forms identify the patient’s overall goals of treatment as either aggressive, limited, or comfort-focused.</li>
-<li>They further identify specific actions to be taken regarding the use of cardiopulmonary resuscitation (CPR), hospitalization, antibiotics, hydration, and nutrition.</li>
-<li>An affirmative answer to the ‘surprise’ question, ‘Would the provider be surprised if the patient died within 2 years?’ is often used to identify patients who would most benefit from a document of this kind.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Capacity, competency and guardianship · p. 128</strong></p>
-<ul>
-<li>Competency or incompetency is a determination adjudicated by the legal system when an individual’s ability, capacity, and/or authority to make decisions is in question.</li>
-<li>It requires a formal petition and hearing before a judge to be established or revoked, and can provide the surrogate with authority over finances, residency, property, as well as healthcare decisions.</li>
-<li>Capacity refers to a patient’s ability to make a specific decision or type of decision at a specific time.</li>
-<li>The task of establishing capacity falls to healthcare providers.</li>
-<li>A patient with early dementia may have the capacity to agree to a simple intervention, such as an x-ray, but may not have the capacity to make complex decisions, such as consenting to a major surgery or CPR.</li>
-<li>A patient with delirium may not have the capacity to make healthcare decisions for a period, but can regain that capacity at a later point.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Breaking bad news · pp. 131–132</strong></p>
-<ul>
-<li>Later in this chapter, we present a specific format, based on the work of Robert Buckman, MD, which describes the process in more detail.</li>
-<li>Arrange for an appropriate time and place that ensures privacy, is free from interruptions, has boxes of tissues available, and has the capacity for all attendees to sit down.</li>
-<li>Sentences such as ‘I’m afraid I have some bad news’ or ‘The results are not what we hoped’ help warn patients and families that difficult information is forthcoming.</li>
-<li>The medical information and prognosis should then be given directly using simple language free of medical jargon; consider leading with a succinct summary, such as ‘Your cancer is no longer curable,’ before delivering additional detail as desired by the patient.</li>
-<li>Often, clinicians seek to soften the impact of the information, which can lead to confusion and false hope: stating that ‘the biopsy shows cancer’ is preferable to ‘the biopsy suggests cancer’ or ‘the biopsy might be cancer.’</li>
-<li>It is also important to avoid phrases such as ‘there is nothing else we can do,’ which can suggest that the provider is uninterested, unwilling, or unable to treat the patient’s symptoms if the underlying disease is incurable.</li>
-<li>After providing bad news, clinicians are frequently and understandably tempted to immediately move the discussion toward developing an action plan. This is strongly discouraged.</li>
-<li>The NURSE mnemonic (Table 14.2) offers discrete skills for use in responding to and modulating patients’ or families’ emotions. Often, more than one statement or skill will be needed to help a patient or family member feel ready to move on with the conversation.</li>
-<li>Recommending one or two key next steps (e.g., a referral to a specialist, a follow-up test, or a new medication) is generally the best course. Most important is to establish a follow-up visit in the not-too-distant future.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Requests for hastened death · pp. 132–133</strong></p>
-<ul>
-<li>Empathize—Regardless of the affect or word choice, when a patient approaches a healthcare provider with thoughts about hastening death, the patient is certainly experiencing a deep sense of loss and suffering.</li>
-<li>Explore—Nothing conveys compassion more than curiosity and good listening.</li>
-<li>‘How long have you been thinking about this?’</li>
-<li>‘Do you have a specific plan?’ and ‘How can I be most helpful to you?’ should guide the early response. 3.</li>
-<li>Align—Many patients feel that these concerns are beyond the scope of the typical provider-patient relationship.</li>
-<li>Many times, this simple empathic response is all the patient is really seeking.</li>
-<li>Be alert for suicidality borne out of mental illness.</li>
-<li>Explore and address reversible causes wherever possible.</li>
-<li>Often, patients perceive themselves as a burden to family, when in fact the family feels privileged to be providing care.</li>
-<li>After the provider has determined that no immediate steps are required to ensure the patient’s safety and actions have been taken to reverse symptoms and misconceptions, the next step is to ensure that the patient’s desire for hastened death persists over time.</li>
-<li>Refer to hospice and/or palliative medicine.</li>
-<li>Reiterate the ability to change plans at any time.</li>
-<li>In most of these states, patients must have a terminal illness and a prognosis of less than 6 months to live, as well as meet other specific qualifications, such as making written or verbal requests for medication.</li>
-</ul>
+
+### Palliative care and hospice
+
+- **Expanded triggers for specialty palliative care referral:** Beyond refractory symptoms and complex decisions, Ham's lists **clinician moral distress or burnout**, **maladaptive coping** (pessimism, high regret, passivity, blame), **marital or family conflict**, **severe psychiatric illness** in patient or family, **limited family/community support**, **death anxiety**, **spiritual distress** (e.g., feeling punished), and **lack of trust in clinicians**.
+- **Framing palliative care and hospice referrals:** Because patients often equate palliative care with "giving up" or confuse it with hospice, tie the referral directly to the patient's expressed stressors and proactively normalize and correct misconceptions. When recommending hospice, summarize the patient's stated values and needs first, then introduce hospice as a service aligned with those priorities and explicitly explore fears that it is only for imminent death.
+- **Clinical checklist when transitioning to hospice (Ham's 8e, Box 14.5):**
+  - Consider stopping routine labs, vital signs, and weights, and discontinue procedures or tests that do not add comfort.
+  - Simplify the medication regimen and consider stopping life-prolonging and preventive drugs.
+  - Discontinue unnecessary follow-up visits and limit the number of involved clinicians.
+  - Order **as-needed (PRN) crisis medications** anticipating loss of the oral route, plus comfort equipment (such as a hospital bed or PRN Foley catheter).
+  - Consider social work or spiritual care referral and anticipate bereavement challenges.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 124–125, 134</p>
+
+### Prognostication
+
+- **Estimating prognosis (Ham's 8e, Box 14.2):** The **rate of functional decline to date** frequently predicts the pace of future decline. Alongside `ePrognosis`, Ham's cites the **Palliative Performance Index**, **Karnofsky Performance Scale**, **Palliative Prognostic Index**, and **GO-FAR** (Good Outcome Following Attempted Resuscitation).
+- **Tailoring prognostic framing (Ham's 8e, Box 14.3):** Match framing to disease trajectory, pair **"I hope"** with **"I worry"** (or **"I wish"** to soften hard news), and acknowledge imprecision openly—prognosis helps patients and families prepare rather than predict an exact date.
+
+**Tailoring prognostic language to clinical trajectory (Ham's 8e, Box 14.3)**
+
+| Framing type | Clinical context and example language |
+| --- | --- |
+| **Time-based** | Use ranges such as "months to a few years," "weeks to months," "days to weeks," or "hours to days" |
+| **Uncertainty (acute illness)** | "Best case / worst case / most likely" for acute events such as stroke |
+| **Uncertainty (exacerbation-prone illness)** | "You could get very sick, very quickly" for illnesses such as COPD or heart failure |
+| **Functional** | "This is as strong as you will feel" for slowly progressive illness such as frailty or dementia |
+
+- **Breaking bad news (Buckman framework):**
+  - **Plan and assess:** Arrange a private, interruption-free setting with seating for all and tissues, and decide who should attend (family, specialists, chaplain, social worker). Ask what the patient already knows and **how much they want to know** (some older adults prefer a family member to hold details, and cognitive impairment may limit processing).
+  - **Deliver clearly:** Use a brief warning shot ("I'm afraid I have some bad news"), give a succinct jargon-free headline ("Your cancer is no longer curable"), and avoid hedging ("the biopsy shows cancer" rather than "suggests" or "might be"). Avoid **"there is nothing else we can do,"** which implies abandonment of symptom care.
+  - **Pause before planning:** Do **not** jump immediately to an action plan while patients are in shock; pause and address emotions using the **NURSE** skills below (often needing more than one empathic response).
+  - **Make a focused next step:** Avoid both vague watch-and-wait and overwhelming multistage plans—propose **one or two concrete next steps** and arrange an early follow-up visit, opening that visit by briefly restating the news and inviting questions.
+
+**NURSE skills for responding to emotion (Ham's 8e, Table 14.2)**
+
+| Skill | Example phrase |
+| --- | --- |
+| **Naming** | "I can see how sad this makes you." |
+| **Understanding** | "Of course, this is devastating news." |
+| **Respecting** | "I can see how much you love your family." |
+| **Supporting** | "I'm going to be with you through all of this." |
+| **Exploring** | "Can you give me a sense of what you're thinking?" |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 131–132</p>
+
+### Advance care planning and goals of care
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Surprise question timeframe** | Uses **within 1 year** to trigger goals-of-care discussions | Uses **within 2 years** to identify patients who most benefit from portable life-sustaining treatment orders |
+
+- **Revisit cadence and team workflow:** Explore goals at **diagnosis**, after **major hospitalizations or complications**, at **long-term care entry**, and every **4–5 years**, because views on acceptable independence evolve (adults in their 60s who deem losing driving or solo living intolerable may feel differently in their 80s). Interprofessional teammates (e.g., nurse or social worker) can elicit illness understanding and information preferences before teaming with a clinician to share prognosis. Begin recommendations by summarizing the patient's priorities and explicitly aligning the proposed plan with them.
+
+**Serious Illness Conversation Guide—patient-tested language (Ham's 8e, Fig. 14.2)**
+
+| Stage | Patient-tested prompt |
+| --- | --- |
+| **Set up** | "I'd like to talk about what is ahead with your illness and do some thinking in advance about what is important to you so that I can make sure we provide you with the care you want—is this okay?" |
+| **Assess** | "What is your understanding now of where you are with your illness?" |
+| **Assess** | "How much information about what is likely to be ahead with your illness would you like from me?" |
+| **Share (opening)** | "I want to share with you my understanding of where things are with your illness..." |
+| **Share (uncertain)** | "It can be difficult to predict what will happen with your illness. I hope you will continue to live well for a long time, but I'm worried that you could get sick quickly, and I think it is important to prepare for that possibility." |
+| **Share (time)** | "I wish we were not in this situation, but I am worried that time may be as short as ___ (express as a range, e.g., days to weeks, weeks to months, months to a year)." |
+| **Share (function)** | "I hope that this is not the case, but I'm worried that this may be as strong as you will feel, and things are likely to get more difficult." |
+| **Explore (goals)** | "What are your most important goals if your health situation worsens?" |
+| **Explore (fears)** | "What are your biggest fears and worries about the future with your health?" |
+| **Explore (strength)** | "What gives you strength as you think about the future with your illness?" |
+| **Explore (critical abilities)** | "What abilities are so critical to your life that you can't imagine living without them?" |
+| **Explore (trade-offs)** | "If you become sicker, how much are you willing to go through for the possibility of gaining more time?" |
+| **Explore (family)** | "How much does your family know about your priorities and wishes?" |
+| **Close (recommend)** | "I've heard you say that ___ is really important to you. Keeping that in mind, and what we know about your illness, I recommend that we ___. This will help us make sure that your treatment plans reflect what's important to you." |
+| **Close (check)** | "How does this plan seem to you?" |
+| **Close (affirm)** | "I will do everything I can to help you through this." |
+
+- **Choosing and activating a healthcare proxy (Ham's 8e, Box 14.1):** A strong proxy has intimate day-to-day awareness of the patient, knows what gives life meaning and what states feel **worse than death**, can separate their own preferences from the patient's, and is easily reached and able to attend visits. While the patient retains capacity, the proxy holds no extra access or authority. Naming a **primary and alternate** agent avoids impasse—if **two or more co-agents** are named without other instructions, both must agree before acting. Activation is reversible: a clinician activates the proxy when capacity is lost (e.g., delirium) and **deactivates** it if capacity returns. Other family may join discussions, but the proxy holds final decision authority when consensus fails.
+- **Portable treatment order scope:** Portable clinician-signed order forms categorize overall goals as **aggressive, limited, or comfort-focused** and direct specific actions on CPR, hospitalization, antibiotics, hydration, and nutrition.
+- **Capacity vs. competency and guardianship:** **Competency** is a formal **legal determination** adjudicated by a judge (requiring a petition and hearing, typically via guardianship when needs are complex or family disagrees) covering finances, residency, property, and healthcare. **Capacity** is a **clinical determination** made by healthcare providers for a **specific decision at a specific time** (refer to psychiatry if unclear): a patient with early dementia may have capacity to consent to an x-ray but not major surgery or CPR, and delirium may temporarily remove capacity. Capacity requires all **four elements**: accurately explaining (1) the condition and its risks, (2) risks and benefits of accepting the intervention, (3) risks and benefits of declining it, and (4) expressing the **same choice consistently over time**.
+- **Responding to requests for hastened death:**
+  - **Initial response:** **Empathize** (acknowledge deep loss and suffering), **Explore** (ask what drives the request, how long they have felt this way, whom they have told, whether there is a specific plan, and how to help), and **Align** (commit to supporting the patient and relieving suffering regardless of outcome). Often empathic exploration reveals fear and a need for reassurance rather than a concrete plan.
+  - **Structured safeguards:** (1) Screen for **psychiatric suicidality** (red flags: active psychiatric illness, inconsistency with prior values, impulsive/violent plan, disregard for family impact, lack of support, cognitive impairment, or reasonable chance of improvement—requiring urgent psychiatric safety care); (2) treat **reversible physical symptoms** and clarify **misconceptions** (patients often feel like a burden when family feels privileged to care for them, or misunderstand prognosis or costs); (3) **slow down** with follow-up (often including family) to confirm persistence over time; (4) **support family** early with social work or chaplaincy (a patient-recorded statement of reasoning can help loved ones distinguish rational reflection from depressive suicide); (5) engage **palliative care/hospice**; and (6) repeatedly affirm the patient can **change plans at any time**.
+
+**Hastened death—clinical definitions and terminology (Ham's 8e, Box 14.4)**
+
+| Term | Definition |
+| --- | --- |
+| **Euthanasia** | Intentional ending of a person's life at their voluntary, competent request, typically by administering drugs for reasons of mercy |
+| **Physician-assisted suicide / physician-assisted death** | Provision of medication by a physician at a terminally ill, competent patient's voluntary request for self-administration to end life |
+| **Withdrawal of life-prolonging treatment** | Discontinuation of life-prolonging interventions at the voluntary, competent request of a patient or surrogate |
+| **Voluntary stopping of eating and drinking (VSED)** | Voluntary, deliberate refusal of food and fluids by a competent, capacitated person with the primary intention of hastening death |
+| **Palliative sedation** | Lowering a terminally ill patient's consciousness with sedatives, if needed until death, intending not to hasten death but to relieve otherwise intractable, intolerable suffering |
+
+- **Jurisdictional note:** Legal permissibility of these practices varies widely by jurisdiction; Israeli statutory rules on withdrawing treatment, nutrition/hydration, and symptom relief are detailed in the Israeli context section above.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 126–129, 132–134</p>
+
+### Breathlessness, constipation and noisy breathing near death
+
+- **Oral morphine starting dose and supportive measures for dyspnea:** In an opioid-naive patient with distressing dyspnea, Ham's notes small oral doses of **morphine (2–4 mg PO)** can provide effective relief, and adds **lowering room temperature** and **introducing humidity** alongside a bedside fan and repositioning as low-risk comfort measures. Use opioids and benzodiazepines cautiously to avoid oversedation and apnea.
+
+<p class="section-sources">Sources: Ham's 8e, p. 131</p>
+
 </div>

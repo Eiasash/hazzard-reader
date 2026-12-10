@@ -417,23 +417,35 @@ It predicted <strong>disease outcome (7-day mortality)</strong>; postacute and l
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
+
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-<h3 id="hams-ch49">Ham's chapter 49: Infectious Diseases</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>RSV vaccination</td><td>No licensed RSV vaccines listed; supportive care only (p. 1733).</td><td>Three respiratory syncytial virus (RSV) vaccines are approved as a single dose for all adults aged <strong>75</strong> or older and for adults aged <strong>60–74</strong> with severe RSV risk factors (including nursing-home residents) (Ham's p. 546).</td></tr>
-</tbody>
-</table>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
-<figure><img src="hams8e_ch49_table-49-4_ce203813.webp" alt="Table 49.4"><figcaption>Table 49.4 (Ham's p. 545)</figcaption></figure>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>COVID-19 and RSV · pp. 545–546</strong></p>
-<ul>
-<li>Nirmatrelvir/ritonavir (Paxlovid) has been shown to be effective at preventing hospitalizations and death in older adults; molnupiravir (Lagvrio) might only be effective at improving time to recovery.</li>
-<li>Both drugs must be given within 5 days of the onset of symptoms.</li>
-<li>The main barriers to the use of nirmatrelvir/ritonavir remain availability in pharmacies and drug-drug interactions due to the ritonavir component.</li>
-<li>Remdesivir (Veklury) has not been studied among outpatients due to limitations in use of this IV drug; it was effective if given in hospitalized patients over 3 days who had little to no oxygen requirement and if given within 7 days of diagnosis, so its use might be a consideration in nursing home residents.</li>
-<li>If COVID- 19 infection is diagnosed, then empiric antibacterial therapy can be stopped as it has been shown to offer little additional benefit, and antibiotic resistance has increased as a result of its use in this setting.</li>
-<li>Prophylaxis with a single IV dose of a monoclonal anti-body, such as pemivibart (Pemgarda), every 3 months, should be considered in patients with moderate to severe immunocompromising conditions.</li>
-</ul>
+
+### Influenza
+
+- **Recognizing viral outbreaks vs typical bacterial pneumonia:** Suspect an atypical or viral outbreak when residents living in close proximity develop new-onset fever and respiratory symptoms within days of exposure; by contrast, typical bacterial pneumonia arises from the patient's endogenous flora without a common source.
+- **Coexisting influenza and pneumonia:** When rapid testing detects influenza in an older adult who has pneumonia, give a neuraminidase inhibitor such as **oseltamivir** *in addition to* the empiric antibacterial regimen.
+
+<p class="section-sources">Sources: Ham's 8e, p. 545</p>
+
+### Respiratory syncytial virus
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **RSV vaccination** | No licensed RSV vaccines listed; prevention relies on isolation and hand hygiene | Three RSV vaccines are approved as a single dose for all adults aged **≥75 years** and for adults aged **60–74 years** with risk factors for severe RSV (including nursing-home residents) |
+
+<p class="section-sources">Sources: Ham's 8e, p. 546</p>
+
+### SARS-CoV-2 and COVID-19
+
+- **Year-round vigilance and serial testing:** COVID-19 remains a year-round consideration that can still progress rapidly to pneumonia in older adults. Repeat rapid antigen or molecular testing **48 hours apart** confirms most symptomatic infections.
+- **Outpatient antivirals and barriers:** Within **5 days** of symptom onset, **nirmatrelvir/ritonavir** reduces hospitalization and death in older adults (making it preferred for mild-to-moderate illness), whereas **molnupiravir** may only shorten time to recovery. Pharmacy availability and ritonavir-mediated drug-drug interactions remain the main practical barriers.
+- **Remdesivir in nursing-home settings:** Because IV administration limits typical outpatient trials, Ham's highlights that a **3-day course** given within **7 days** of diagnosis benefited hospitalized patients requiring little or no supplemental oxygen—making it a consideration for **nursing-home residents**.
+- **Antibiotic stewardship:** Once COVID-19 is diagnosed, **discontinue empiric antibacterial therapy**, as routine antibiotics offer little added benefit and have driven increased antimicrobial resistance.
+- **Immunocompromised prophylaxis:** For older adults with **moderate-to-severe immunocompromising conditions**, consider pre-exposure prophylaxis with a single IV monoclonal antibody dose (such as **pemivibart**) every **3 months**.
+- **Vaccines and waning protection:** Two mRNA vaccines and one adjuvanted protein vaccine (**Novavax**) protect against hospitalization and death, but protection wanes with viral antigenic drift and **immunosenescence**, warranting updated booster doses for older adults and nursing-home residents.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 545–546</p>
+
 </div>

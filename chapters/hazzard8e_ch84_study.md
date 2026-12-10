@@ -578,36 +578,42 @@ Past-exam questions linked to this chapter (2):
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
+
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-<h3 id="hams-ch45">Ham's chapter 45: Geriatric Gastroenterology: A Case-Based Approach</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Late-onset IBD proportion</td><td>Late-onset disease accounts for ~<strong>12%</strong> of ulcerative colitis and <strong>16%</strong> of Crohn disease (p. 1306)</td><td><strong>25%–30%</strong> of new inflammatory bowel disease (IBD) diagnoses occur after age 60 (Ham's p. 478)</td></tr>
-<tr><td>Crohn disease first-line therapy</td><td>Lists aminosalicylates (sulfasalazine, mesalamine), corticosteroids, metronidazole, and ciprofloxacin as core therapies (p. 1307)</td><td>Recommends <strong>biologics</strong> first-line; advises against mesalamine, chronic corticosteroids, and routine antibiotics (Ham's p. 478)</td></tr>
-<tr><td>Refractory ulcerative colitis escalation</td><td>Recommends azathioprine or 6-mercaptopurine next when unresponsive to aminosalicylates (p. 1308)</td><td>Limits thiopurines and methotrexate to adjuncts; moves disease refractory to mesalamine and steroids to advanced therapies (Ham's p. 478)</td></tr>
-</tbody>
-</table>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Colorectal cancer screening and colonoscopy · p. 475</strong></p>
-<ul>
-<li>Both USPSTF and ACS recommend against CRC screening in patients over 85 years of age. The UCSF ePrognosis Colorectal Cancer Screening Tool provides a personalized risk assessment of all-cause 10-year mortality in communitydwelling adults aged 50 and older to help facilitate conversations around continued colon cancer screening and surveillance schedules.</li>
-<li>The tool uses factors such as age, body mass index, chronic diseases, and functional status to project mortality risk and guide decisions about colorectal cancer screening. However, what is not included in this tool is screening history, which should be a factor in continuing screening and surveillance versus stopping.</li>
-<li>In unique circumstances, CT colonography can be used to screen for large polyps and colon cancer, but with this modality, polypectomy cannot be performed.</li>
-<li>Complications from bowel preparation include dehydration, including electrolyte derangements, which could also precipitate arrhythmias, falls due to bowel urgency, and weakness.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Chronic diarrhea and microscopic colitis · pp. 477–478</strong></p>
-<ul>
-<li>The true incidence of fecal incontinence is not well established, but it should be asked about specifically as patients are unlikely to divulge this, even to their gastroenterologists, without being prompted.</li>
-<li>Diarrhea in older adults can result in severe dehydration, electrolyte imbalances, and exacerbation of other health conditions, making it a critical issue to address thoroughly in geriatric care. The need for rehydration should be assessed in primary care practice, being careful to avoid sugary drinks for rehydration.</li>
-<li>Stool markers of inflammation, such as calprotectin and lactoferrin, as well as stool electrolytes, can be considered depending on the differential diagnosis.</li>
-<li>Treatment for microscopic colitis is an enteral corticosteroid and, if possible, deprescribing the implicated medications, in this case NSAIDs and PPI.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Inflammatory bowel disease · p. 478</strong></p>
-<ul>
-<li>Approximately 25%–30% of new IBD cases are now diagnosed in individuals over the age of 60.</li>
-<li>Risk factors for IBD in older adults are likely to include a combination of age-related immune changes and environmental triggers, especially antibiotic use.</li>
-<li>While corticosteroids and antibiotics used to be a mainstay of treatment of IBD, they should no longer be a mainstay of an IBD treatment regimen.</li>
-<li>If there is not sufficient response, advanced therapies must be considered.</li>
-<li>Older immunomodulators such as thiopurines and methotrexate should only be used as adjunctive therapies for severe disease and not as the mainstay of the IBD treatment regimen.</li>
-</ul>
+
+### Investigating lower GI symptoms in older adults
+
+- **Individualizing colorectal cancer screening and surveillance:** Multisociety guidelines recommend individualizing colorectal cancer screening between ages **75 and 85**, while USPSTF and ACS advise against screening over age **85**. The **UCSF ePrognosis Colorectal Cancer Screening Tool** estimates all-cause 10-year mortality in community-dwelling adults aged ≥50 using age, BMI, chronic illnesses, and functional status—but it does **not** incorporate prior screening or polyp history, which clinicians must factor in separately (for example, continuing surveillance colonoscopy in a healthy older adult with prior tubulovillous and multiple tubular adenomas).
+- **Non-colonoscopic modality limits:** **Barium enema** is unacceptable for colorectal cancer screening. **Stool-based DNA testing** is reasonable for average-risk screening, but its role in polyp surveillance is not well established. **CT colonography** still requires full bowel preparation and does not permit polypectomy.
+- **Bowel-preparation complications to review upfront:** Beyond electrolyte and renal risks from osmotic agents, shared decision-making should address practical prep hazards in older adults—specifically **dehydration**, **electrolyte derangements** that can precipitate **arrhythmias**, **weakness**, and **falls** triggered by bowel urgency.
+
+<p class="section-sources">Sources: Ham's 8e, p. 475</p>
+
+### Diarrhea
+
+- **Epidemiology and unprompted fecal incontinence:** Diarrhea affects **5%–15%** of community-dwelling older adults and up to **30%–50%** of residents in nursing homes or other institutional settings. Ask directly about **fecal incontinence**, because patients rarely volunteer it—even to gastroenterologists—unless specifically prompted.
+- **Workup and rehydration:** Alongside infectious stool testing, consider stool inflammatory markers (**fecal calprotectin**, **lactoferrin**) and **stool electrolytes** according to the differential diagnosis, plus plain abdominal radiography when evaluating colonic stool burden or obstruction. Assess rehydration needs early in primary care, **avoid sugary drinks for rehydration**, and avoid **empiric antibiotics** as first-line therapy for chronic diarrhea.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 477–478</p>
+
+### Microscopic colitis
+
+- **Diagnostic trigger and PPI-deprescribing sequence:** New, sudden **explosive** watery diarrhea in an older adult should raise concern for microscopic colitis and prompt **gastroenterology referral for colonoscopy with biopsy** rather than empiric antibiotics or antidiarrheals. When an implicated **PPI** was started for gastroprotection (such as alongside NSAID use), avoid simply stopping the PPI without ruling out other causes first; once confirmed histologically, treat with an **enteral corticosteroid** and deprescribe implicated NSAIDs and PPIs if feasible.
+
+<p class="section-sources">Sources: Ham's 8e, p. 478</p>
+
+### Inflammatory bowel disease late in life
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Late-onset IBD proportion** | Late-onset disease accounts for ~**12%** of ulcerative colitis and **16%** of Crohn disease | **25%–30%** of new IBD diagnoses occur in adults over age **60** |
+| **Crohn disease first-line therapy** | Lists aminosalicylates (sulfasalazine, mesalamine), corticosteroids, metronidazole, and ciprofloxacin as core therapies | Recommends **biologics** first-line; notes mesalamine is inadequate for Crohn disease, and corticosteroids and antibiotics should no longer be mainstays |
+| **Refractory ulcerative colitis escalation** | Lists azathioprine or 6-mercaptopurine when unresponsive to aminosalicylates | Uses mesalamine first-line for mild-to-moderate UC (adding short-term systemic or enteral corticosteroids for induction if needed), escalates inadequate responders to **advanced therapies**, and limits **thiopurines and methotrexate** to adjunctive roles in severe disease |
+
+- **Epidemiology, triggers, and diagnostic markers:** Older-adult IBD prevalence estimates reach **10%–15%** in Western countries (lower elsewhere), driven by age-related immune changes plus environmental triggers—notably prior **antibiotic use**. Initial laboratory evaluation includes CBC (leukocytosis, anemia, **thrombocytosis**), liver function tests (screening for coexisting liver inflammation), **CRP and ESR**, and **fecal calprotectin** to gauge intestinal inflammation; formal diagnosis requires endoscopic histology showing features of **chronicity**.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 478–479</p>
+
 </div>

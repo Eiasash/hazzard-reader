@@ -395,60 +395,111 @@ Avoid intravenous iron <strong>during active infection</strong>, as exogenous ir
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
+
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-<h3 id="hams-ch39">Ham's chapter 39: Anemia in Older Adults</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Hemoglobin aging and folate</td><td>Mean hemoglobin remains unchanged with age (p. 1479); initial work-up includes RBC folate (p. 1480)</td><td>Average hemoglobin drops roughly <strong>1 g/dL</strong> per <strong>15 years</strong>; investigate a sustained drop of <strong>1 g/dL</strong> in <strong>5 years</strong> or <strong>2 g/dL</strong> in <strong>10 years</strong>; check folate only with specific risk (Ham's p. 415)</td></tr>
-</tbody>
-</table>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
-<figure><img src="hams8e_ch39_table-39-1_0f26dc02.webp" alt="Table 39.1"><figcaption>Table 39.1 (Ham's p. 413)</figcaption></figure>
-<figure><img src="hams8e_ch39_table-39-2_60fe2203.webp" alt="Table 39.2"><figcaption>Table 39.2 (Ham's p. 414)</figcaption></figure>
-<figure><img src="hams8e_ch39_box-39-1_2f164c51.webp" alt="Box 39.1"><figcaption>Box 39.1 (Ham's p. 415)</figcaption></figure>
-<figure><img src="hams8e_ch39_figure-39-1_fb1aa52e.webp" alt="Figure 39.1"><figcaption>Figure 39.1 (Ham's p. 417)</figcaption></figure>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Thresholds and how common · pp. 412–413</strong></p>
-<ul>
-<li>Anemia in older and younger adults has been historically diagnosed using a general criterion defined by the World Health Organization (WHO) of an Hb threshold of &lt;13 g/dL for men and &lt;12 g/dL for women, but adjusted diagnostic Hb thresholds are appropriate for older adults.</li>
-<li>The WHO Hb threshold criteria were established in 1968 by a panel reporting on nutritional anemias and were never intended to be universal standard criteria for defining anemia across all patient populations. Laboratories also may define a lower limit of normal for Hb that is not evidence based for anemia diagnosis in older adults.</li>
-<li>Using data from the large National Health and Nutrition Examination Survey IIIand Scripps Kaiser databases,thresholds for anemia were determined by identifying the lower limit (fifth percentile) of normal Hb based on age, race, and gender, after excluding patients with inflammation, kidney disease, or iron deficiency. These refined Hb thresholds define anemia in adults aged ≥60 years as an Hb of &lt;12.7 g/dL for Black men, 13.2 g/dL for White men, 11.5 g/dL for Black women, and 12.2 g/dL for White women (Table 39.1).</li>
-<li>Anemia is common in older adults and the prevalence increases with age. In community-dwelling adults aged ≥65 years, the estimated prevalence of anemia is 17%,but for those aged ≥85 years the estimated prevalence increases to &gt;25%.</li>
-<li>The prevalence is even higher in hospitalized adults and those living in a nursing home, estimated to be 40% and 50%, respectively. In addition to age, the prevalence of anemia is also influenced by race and ethnicity, with the rate of anemia among non-Hispanic Black adults (men and women) estimated to be three times that of non-Hispanic White adults. Although precise estimates of anemia prevalence in older adults can vary across studies, the data from these studies consistently demonstrate that the prevalence of anemia increases with age and varies by sex, race, and ethnicity.</li>
-<li>This clinical and scientific question is not yet answered because although the association between anemia and increased morbidity and mortality has been demonstrated repeatedly in large well-done epidemiologic studies, observational studies cannot answer the fundamental question of whether the associations are indeed causal.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Causes · pp. 414–415</strong></p>
-<ul>
-<li>Iron deficiency anemia (IDA) is by far the most common micronutrient deficiency anemia in older adults and is often the result of gastrointestinal (GI) tract bleeding. Bleeding from the GI tract resulting in IDA is common in older adults given the high percentage of individuals using blood-thinning, antiplatelet, and anticoagulant medications (i.e., aspirin, warfarin, and direct oral anticoagulants).</li>
-<li>Even when upper and lower endoscopies are unrevealing in older patients, small bowel interrogation often implicates small bowel angiodysplasia as the source of bleeding and IDA.Although not typically caused by poor nutrition alone, low iron intake predisposes and exacerbates IDA.</li>
-<li>IDA should always be considered in the differential diagnosis of an older adult presenting with anemia even in the absence of microcytosis given that it is relatively common, the underlying pathophysiologies can be catastrophic, and it is correctable with iron replacement and/or treatment of the underlying processes.</li>
-<li>However, early and correct diagnosis remains important because both Band folate deficiency are easily treatable with supplementation and/or medication, justifying at least one screening test for Bwith or without folate levels during the anemia workup.</li>
-<li>Last, it is worth noting that anemia develops from moderate-to-severe Bor folate deficiency, whereas the nonhematologic manifestations, such as cognitive/neurologic dysfunction, emerge with mild Bor folate deficiency and therefore Band folate testing may be indicated even without anemia.</li>
-<li>Anemia resulting from chronic inflammation, or anemia of chronic inflammation (ACI), is the most common cause of anemia in chronically ill or hospitalized older adults. There are numerous immune system activating chronic conditions that can drive three different pathophysiologic mechanisms, which contribute to and result in ACI.</li>
-<li>The overall result of increased hepcidin is a relative iron-deficient erythropoiesis, often described as functional iron deficiency with low serum iron but adequate iron stores.</li>
-<li>More common chronic conditions, such as diabetes, congestive heart failure, and obesity, may, however, be implicated in less profound inflammation and predispose patients to ACI.</li>
-<li>Evidence for the association of anemia and CKD is strongest at a GFR of &lt;30 mL/min, although data also suggest a hemoglobin decrement and/or reduced serum erythropoietin at a GFR in the range of 30–60 mL/min if not higher in older adults. Similar to patients with ACI, patients with anemia caused by CKD also are at risk of anemia from other etiologies, most notably IDA.</li>
-<li>Approximately one-third of anemia in older adults will be categorized as unexplained anemia of the elderly (UAE), in which the etiology of their anemia is not attributable to micronutrient deficiencies, chronic inflammation, renal disease, or other established causes (hematologic malignancies, alcohol, medications, hemolysis, etc.), despite a thorough evaluation and workup.</li>
-<li>Typically, UAE is mild (Hb 10–12 g/dL), normocytic, and hypoproliferative (low reticulocyte count).</li>
-<li>Patients with anemia or any low blood count without a hematologic malignancy but in the presence of a mutation are labeled clonal cytopenias of unknown significance (CCUS), whereas finding no mutation will be classified as idiopathic cytopenia of unknown significance (ICUS).</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Workup · pp. 415–416</strong></p>
-<ul>
-<li>In older adults, the average Hb declines about 1 g/dL over 15 years, so a consistent decline of 1 g/ dL in &lt;5 years or 2 g/dL over 10 years should be considered significant and warrant a complete evaluation.</li>
-<li>Moreover, a stable Hb concentration over years is unlikely to be attributable to a sinister etiology.</li>
-<li>Additionally, no validated diagnostic criteria to either distinguish IDA or ACI from each other or the presence of both exist. The value of novel markers to distinguish IDA in the presence of ACI, such as serum transferrin receptor or hepcidin, has yet to be clinically established nor are they routinely available. Thus, in the presence of significant inflammation known by medical history (e.g., advanced cancer and autoimmune disorders) or a high Creactive protein (e.g., &gt;10 mg/L), and a ferritin (&lt;30–50 ng/mL), it is reasonable to treat the patient for IDA.</li>
-<li>In patients with intermediate iron stores, a gray zone exists with respect to whether to treat for IDA, but it is reasonable to treat empirically for IDA in the presence of significant ACI if the ferritin is below 100 ng/mL and/or the transferrin saturation is &lt;20%.</li>
-<li>When the workup of anemia has revealed no clear etiology and the Hb level is 2 g/dL below age- and race-adjusted normal values, but the Hb trajectory is stable over 6 months, a CBC every 6 months is recommended to monitor for progression of anemia and any underlying pathophysiology, including occult myelodysplastic syndrome.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Treatment · pp. 416–418</strong></p>
-<ul>
-<li>Oral iron therapy with around 50 mg of elemental iron daily (e.g., iron sulfate 325 mg has 65 mg of elemental iron) or every other day is recommended as first-line therapy for most patients.</li>
-<li>Paradoxically, less frequent dosing enhances iron absorption and improves tolerance relative to historical recommendations of three-times-daily dosing. However, in older adults who may have severe anemia, reduced GI uptake, difficulty with compliance of oral medications, or are hospitalized, IV formulations of iron are also available and safe. Additionally, in older adults with ACI, IV iron is preferred because gastrointestinal absorption of oral iron in the duodenum is impaired by increased hepcidin.</li>
-<li>As a result, the most meaningful marker of correction of iron deficiency is an increase in reticulocyte Hb level, which is a sign that Hb synthesis has been enhanced in newly generated RBCs.</li>
-<li>Oral therapy at 1000 mcg daily is generally recommended.</li>
-<li>Typically, the goal Hb in patients with CKD is ≥10 g/dL, and patients with iron deficiency benefit from iron (oral or often IV) before giving an ESA because a significant portion of CKD patients have been shown to respond to iron with an increase in Hb.</li>
-<li>In the presence of CKD, it is recommended that patients with a transferrin saturation &lt;30% and a serum ferritin &lt;500 ng/mL be treated with iron. Ensuring that a patient is iron replete before starting ESAs is necessary to ensure that once an ESA is started there will be an appropriate bone marrow response.</li>
-<li>However, in the Myocardial Ischemia and Transfusion (MINT) Trial adults with acute coronary syndrome (ACS) managed with a restrictive transfusion strategy (7–8 g/dL) had an increased risk of myocardial infarction or death compared to a liberal transfusion strategy (&lt;10 g/dL). Results from MINT and accumulating evidence that a liberal (vs. restrictive) Anemia is a common condition among older adults and is associated with significant adverse consequences.</li>
-<li>Lancet Haematol. 2017;4(11):e524–e533. https://doi.org/10.1016/ S2352-3026(17)30182-5. transfusion strategy lowers the risk of ACS and death in adults with cardiovascular disease (CVD), suggest that older adults with CVD be managed with a liberal transfusion strategy when hospitalized. Moreover, in addition to Hb level, it is important that transfusion decisions also account for a patient’s clinical status and context, and that anemia and the decision to transfuse a patient or not may affect their QoL.Although there is a body of observational data suggesting that lower transfusion thresholds in hospitalized patients may have deleterious effects on patients’ QoL.</li>
-</ul>
+
+### Burden and hemoglobin stability with normal aging
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Hemoglobin trajectory and cutoffs** | Mean hemoglobin remains unchanged with healthy aging; uses WHO cutoffs (**<13 g/dL** men, **<12 g/dL** women) | Average hemoglobin drops roughly **1 g/dL** per **15 years**; favors age-, sex-, and race-adjusted thresholds for adults ≥60 years, though clinical significance of the difference from WHO cutoffs is unclear |
+| **Community anemia prevalence** | Over **10%** at age ≥65 and over **20%** at age ≥85 | Estimated **17%** at age ≥65 and **>25%** at age ≥85 (**40%** hospitalized, **50%** nursing home) |
+
+**Definition of anemia in adults over 60 years of age**
+
+| Group (age >60 years) | WHO hemoglobin threshold | Age-, race-, and sex-adjusted threshold |
+| --- | --- | --- |
+| **Females — Black** | <12.0 g/dL | <11.5 g/dL |
+| **Females — White** | <12.0 g/dL | <12.2 g/dL |
+| **Males — Black** | <13.0 g/dL | <12.7 g/dL |
+| **Males — White** | <13.0 g/dL | <13.2 g/dL |
+
+- **Additional comorbidities and causality:** Beyond falls, cognitive decline, hospitalization, and mortality, Ham's notes associations with **heart failure**, **insomnia**, and **depression**. Because observational studies cannot establish causality, it remains unanswered whether anemia directly causes morbidity and mortality or is a marker of underlying pathology such as inflammation.
+- **Demographic variation:** Anemia prevalence varies by sex and race/ethnicity, with rates among non-Hispanic Black older adults estimated at roughly **three times** those of non-Hispanic White older adults.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 412–413, 415</p>
+
+### Causes and unexplained anemia of the elderly
+
+**Etiologies and prevalence of anemia across observational cohorts**
+
+| Etiology | Prevalence range across Ham's cohorts | Clinical note |
+| --- | --- | --- |
+| **Unexplained anemia of the elderly (UAE)** | 34%–44% | Diagnosis of exclusion; typically mild (Hb 10–12 g/dL), normocytic, low reticulocytes |
+| **Iron deficiency anemia (IDA)** | 12%–25% | Most common micronutrient cause; frequently due to GI bleeding |
+| **Anemia of chronic inflammation (ACI)** | 6%–20% | Most common cause in chronically ill or hospitalized older adults |
+| **Anemia of chronic kidney disease (CKD)** | 3%–8% | Strongest at GFR <30 mL/min, though Hb/EPO drop may begin at GFR 30–60 mL/min |
+| **Hematologic malignancy** | 6%–7.5% (where reported) | Consider occult MDS or other myeloid neoplasm when cytopenias or macrocytosis coexist |
+| **Vitamin B12 and/or folate deficiency** | <1%–2% | Less common than IDA, but easily treatable and linked to neurologic deficits |
+
+- **Iron deficiency nuances:** Ham's prefers **"micronutrient deficiency"** over "nutritional deficiency," because acquired pathology—especially GI bleeding worsened by **aspirin, warfarin, and DOACs**, plus GI cancer, diverticulitis, and gastritis—usually drives IDA rather than low intake alone, and diet modification rarely corrects it. When upper and lower endoscopies are negative, small-bowel evaluation often identifies **small-bowel angiodysplasia**. Always consider IDA even without microcytosis.
+- **Vitamin B12 and folate nuances:** B12 deficiency may be rising with widespread **PPI** use and *Helicobacter pylori* infection, whereas classic pernicious anemia from atrophic gastritis is relatively rare. Folate deficiency is linked mainly to alcohol-related malnutrition, malabsorption (e.g., gastric bypass), and drugs (**methotrexate**, **anticonvulsants**). **Cognitive and neurologic deficits appear in mild B12 or folate deficiency**, whereas anemia develops only in moderate-to-severe deficiency—so testing may be warranted even without anemia.
+- **Anemia of chronic inflammation (ACI):** In addition to blunted EPO and hepcidin-driven functional iron deficiency, chronic inflammation accelerates **erythrophagocytosis** by splenic and hepatic macrophages, shortening RBC survival. Beyond classic causes (advanced cancer, infection, autoimmune disease), milder inflammation in **diabetes, heart failure, and obesity** can predispose to ACI. Anemia severity does not necessarily track disease severity, and **coexisting ACI and IDA** is more common than previously thought.
+- **CKD overlap:** Progression of anemia—or rising ESA dose requirements—in stable CKD warrants evaluation for concomitant causes, especially IDA.
+- **UAE mechanisms and clonal classification:** Contributing aging factors likely include declining **testosterone**, subclinical renal/EPO decline, low-grade occult inflammation, occult myelodysplasia, and shortened RBC survival. Blood or marrow myeloid-mutation testing reclassifies unexplained cytopenia with a mutation as **clonal cytopenia of unknown significance (CCUS)** and without a mutation as **idiopathic cytopenia of unknown significance (ICUS)**.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 413–415</p>
+
+### Diagnostic evaluation
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Folate testing** | Includes **RBC folate** in the Tier 1 initial workup | Order serum or RBC folate **only when specific risk factors** are present (poor diet, malabsorption/gastric bypass, methotrexate, anticonvulsants) |
+| **Initial laboratory panel** | Tier 1 includes liver tests; places **CRP** in Tier 2 | Routine initial panel includes **CRP** upfront and omits routine liver tests |
+
+- **Hemoglobin trajectory:** Because average Hb falls roughly **1 g/dL over 15 years**, a sustained decline of **1 g/dL in <5 years** or **2 g/dL over 10 years** warrants a full evaluation; conversely, a stable Hb over years is unlikely to reflect a sinister cause.
+- **Targeted history clues:** Probe for **pica** (strongly suggests IDA), prior RBC transfusions, prior chemotherapy or radiation (therapy-related MDS), family history of anemia (e.g., thalassemia), and Hb drops coinciding with surgery or hospitalization.
+
+**Routine initial anemia laboratory panel and diagnostic cutoffs**
+
+| Test (Ham's Box 39.1) | Key Ham's diagnostic threshold / clinical use |
+| --- | --- |
+| **CBC, WBC differential, RBC indices** | Evaluate severity, MCV, and other cytopenias; request pathologist smear review for abnormal differential, unexplained MCV >100 fL, severe anemia, or WBC/platelet changes |
+| **Reticulocyte count** | Distinguishes hypoproliferative causes (e.g., UAE, ACI, CKD) from bleeding or hemolysis |
+| **Iron studies (ferritin, iron, TIBC, TSAT)** | IDA: ferritin **<30–50 ng/mL**; in significant ACI (e.g., CRP **>10 mg/L**), ferritin **>300 ng/mL** makes IDA unlikely, whereas empiric IDA treatment is reasonable if ferritin **<100 ng/mL** and/or TSAT **<20%** |
+| **Serum creatinine (eGFR)** | Screen for CKD-associated anemia (eGFR **<60 mL/min/1.73 m²**) |
+| **Thyroid-stimulating hormone (TSH)** | Exclude thyroid-related anemia |
+| **Vitamin B12** | Deficiency: B12 **<200 pg/mL** with methylmalonic acid **>0.4 µmol/L** |
+| **C-reactive protein (CRP)** | Identifies subacute/chronic inflammation (e.g., **>10 mg/L**) to interpret ferritin |
+| **RBC or serum folate** | Only with specific risk factors; deficiency: serum folate **<4.0 ng/mL** or RBC folate **<316 ng/mL** |
+
+- **Distinguishing IDA from ACI:** No validated criteria reliably separate IDA from ACI or detect both together, and novel markers (soluble transferrin receptor, hepcidin) are not routinely established.
+- **Hematology referral triggers for bone marrow exam:** Refer if anemia is accompanied by **thrombocytopenia `<120 × 10⁹/L`**, **neutropenia `<1.0 × 10⁹/L`** (printed as `<1000 × 10⁹/L`), an abnormal peripheral smear, **unexplained macrocytosis (`MCV >100 fL`)**, or unexplained RBC transfusion need.
+- **Surveillance of unexplained anemia:** When workup is unrevealing and Hb sits **2 g/dL below** age- and race-adjusted normal values with a stable 6-month trajectory, repeat a **CBC every 6 months** to watch for progression or occult MDS.
+
+<figure><img src="hams8e_ch39_figure-39-1_fb1aa52e.webp" alt="Figure 39.1"><figcaption>Workup of older adults presenting with anemia (Ham's 8e, Fig. 39.1, p. 417)</figcaption></figure>
+
+<p class="section-sources">Sources: Ham's 8e, pp. 415–417</p>
+
+### Management
+
+- **Oral vs IV iron:** First-line oral therapy is approximately **50 mg elemental iron** once daily (e.g., ferrous sulfate 325 mg supplies 65 mg elemental iron) or every other day, which improves absorption and tolerance compared with traditional three-times-daily dosing. Use **IV iron** for severe anemia, impaired GI uptake, adherence barriers, or hospitalized patients, and prefer **IV iron in ACI** because high hepcidin blocks duodenal absorption.
+- **Confirming iron repletion and trial length:** Serum iron and TSAT rise rapidly after oral or IV iron without confirming clinical repletion; an increase in **reticulocyte hemoglobin** is the most meaningful marker of improved Hb synthesis in new RBCs. Run an iron or vitamin replacement trial for **3 months** and stop if ineffective despite adherence; low-dose maintenance iron may be needed for intermittent bleeding or poor absorption.
+- **Vitamin B12 replacement:** Oral **1,000 µg daily** is generally recommended; intranasal, IM, and SC formulations are also effective.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 416–417</p>
+
+### Erythropoiesis-stimulating agents and renal anemia
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **CKD iron-repletion thresholds** | Nondialysis CKD: ferritin **<100 ng/mL** with TSAT **<40%**, or ferritin **100 to <300 ng/mL** with TSAT **<25%** | Treat CKD patients with iron when **TSAT <30%** and **serum ferritin <500 ng/mL** before starting an ESA |
+
+- **CKD targets and nephrology referral:** Typical Hb target in CKD is **≥10 g/dL**; refer to a nephrologist when CKD anemia has **Hb <10 g/dL**. Repleting iron (oral or often IV) before initiating an ESA ensures an adequate marrow response and often raises Hb without needing an ESA.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 417–418</p>
+
+### Red-cell transfusion
+
+- **Cardiovascular disease and hospitalized patients:** While inpatient guidelines generally favor restrictive thresholds (`<7–8 g/dL`), the **MINT trial** found a higher risk of MI or death with restrictive (`7–8 g/dL`) than liberal (`<10 g/dL`) transfusion in acute coronary syndrome. Ham's suggests a **liberal transfusion strategy** for hospitalized older adults with cardiovascular disease, alongside clinical status and quality-of-life impact.
+- **Outpatient transfusion:** No formal Hb criteria govern outpatient RBC transfusion, though observational studies and small randomized trials suggest transfusion for symptomatic anemia may improve quality of life.
+
+<p class="section-sources">Sources: Ham's 8e, p. 418</p>
+
 </div>

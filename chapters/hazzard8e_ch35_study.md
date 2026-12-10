@@ -394,29 +394,57 @@ Phosphodiesterase (PDE) inhibitors lack proven benefit or geriatric safety in wo
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
+
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-<h3 id="hams-ch28">Ham's chapter 28: Genitourinary Disorders in Older Men and Sexual Health in Older Adults</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
-<figure><img src="hams8e_ch28_table-28-3_863e5705.webp" alt="Table 28.3"><figcaption>Table 28.3 (Ham's p. 291)</figcaption></figure>
-<figure><img src="hams8e_ch28_table-28-4_b26c1b20.webp" alt="Table 28.4"><figcaption>Table 28.4 (Ham's p. 292)</figcaption></figure>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Contributors · p. 290</strong></p>
-<ul>
-<li>In one cross-sectional study of over 2000 women, those with insulin-treated diabetes (n = 486) were twice as likely to report difficulty with lubrication and orgasm.</li>
-<li>Rheumatic diseases increase risk for sexual dysfunction with the highest rates in women with Sjogren syndrome (74%) and Type Management Comment Regional neuropathic Pelvic floor PT; see neuropathic pain treatment Distribution is along nerve pathways Lichen sclerosis Topical superpotency steroid d(see Ch 46, Dermatology) Lubricants care first-line for mild GSM and as a supplement to vaginal estrogen, dvaginal DHEA, dospemifene, c 28.3 Evaluation and Management of Dyspareunia.</li>
-<li>Those whose cancer treatment included chemotherapy or aromatase inhibitors (antiestrogen effect) are at particular risk.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>GSM and dyspareunia treatment · pp. 291–292</strong></p>
-<ul>
-<li>Vaginal gels or moisturizers are first-line therapy for mild symptoms of GSM, including superficial pain, as recommended by the North American Menopause Society.</li>
-<li>Vaginal lubricants are also a first-line treatment for women with hormone-sensitive cancers.</li>
-<li>When symptoms are not alleviated or in the presence of moderate to severe symptoms, the next step is topical vaginal estrogen.</li>
-<li>Typically, patients are instructed to apply a dime-size (1–2 g) amount to the lower 1/3 of the vagina daily for 2 weeks, then two to three times per week.</li>
-<li>Topical estrogens also reduce the risk of recurrent urinary tract infection.</li>
-<li>Estrogen therapy has little direct effect on libido or sexual satisfaction.</li>
-<li>Ospemifene, like tamoxifen, is a selective estrogen receptor modulator (SERM) and does not affect breast cancer risk.</li>
-<li>These are effective treatments for moderate to severe GSM (see Table 28.3) and are safe for use in breast cancer survivors.</li>
-<li>Vulvar dermatoses generally should be biopsied to distinguish malignant or premalignant lesions from benign conditions.</li>
-<li>The Global Consensus Position Statement on Testosterone for Women recommended against its use due to adverse effects (acne, increased hair growth, and weight gain).</li>
-<li>However, if testosterone is prescribed for hypoactive sexual desire disorder in postmenopausal women (and no FDA-approved product is available), a fractionated dose of an approved male product should be used (e.g., 1% cream 0.5–1 mL once daily).</li>
-</ul>
+
+### Sexual partnership, activity, problems, STIs, and violence
+
+- **Symptom prevalence and distress:** Approximately **40%** of women (including older women) report some sexual dissatisfaction, with nearly **15%** experiencing personal or interpersonal distress. In the English Longitudinal Study of Aging (ELSA; >6,200 adults aged 50–90), sexually active women reported difficulty with arousal (**32%**) and orgasm (**27%**), and unlike men were less likely to be concerned about sexual health as they aged. Postmenopausal urogenital problem rates cited include lubrication difficulty (**44%**), inability to climax (**38%**), lack of pleasure (**25%**), and dyspareunia (**12%**).
+- **Psychosocial predictors:** Among sexually active women aged 40–73, relationship satisfaction, emotional support, self-esteem, optimism, and life satisfaction each significantly predicted overall sexual functioning across arousal, contentment, orgasm, and pain (`P < 0.029`).
+
+<p class="section-sources">Sources: Ham's 8e, pp. 286, 290–291</p>
+
+### Female sexual response models, menopause, and systemic physiology
+
+- **Medical comorbidity burdens:**
+  - **Insulin-treated diabetes:** In a cross-sectional study of >2,000 women, those with insulin-treated diabetes (`n = 486`) were **twice as likely** to report difficulty with lubrication and orgasm.
+  - **Rheumatic diseases:** Increase sexual dysfunction risk, with the highest rates in **Sjögren syndrome (74%)** and **systemic sclerosis (69%)**.
+  - **Breast cancer survivors:** Reported dysfunction rates include decreased libido (**23%–64%**), arousal or lubrication concerns (**20%–48%**), orgasmic concerns (**16%–36%**), and dyspareunia (**35%–38%**), with highest risk after chemotherapy or aromatase inhibitors.
+- **Pain–arousal cycle in GSM:** Repeated painful intercourse triggers anticipatory pain, further blunting arousal and lubrication; persistent arousal or pain problems typically require restoring the premenopausal vaginal hormonal milieu.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 290–291</p>
+
+### Clinical evaluation and tailored management
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Ospemifene and vaginal DHEA in breast cancer survivors** | Lists known, suspected, or prior breast cancer as a **contraindication** to ospemifene; notes prasterone (vaginal DHEA) is unstudied in prior breast cancer | States ospemifene does not affect breast cancer risk and describes both vaginal DHEA and ospemifene as **safe in breast cancer survivors** (lubricants remain first-line) |
+| **Testosterone for postmenopausal HSDD** | Cites the 2019 Global Consensus as supporting transdermal testosterone (physiologic premenopausal doses; avoid compounded products) for postmenopausal HSDD | States the Global Consensus recommended **against** testosterone due to adverse effects (acne, increased hair growth, weight gain); if prescribed off-label, advises a fractionated approved male product (e.g., **1% cream 0.5–1 mL once daily**) |
+| **Vaginal estrogen cream dosing** | Lists **0.5 g** conjugated equine estrogen cream (plus 4 µg or 10 µg estradiol inserts) | Describes applying a **dime-size (1–2 g)** cream dose to the lower one-third of the vagina daily for **2 weeks**, then **2–3×/week** |
+
+- **Focused dyspareunia exam and biopsy rule:** Distinguish **superficial (introital)** from **deep (pelvic)** dyspareunia by gently testing pressure from the inner thighs across the external genitalia and vulvar vestibule, then assessing pelvic floor muscle tenderness, vaginal elasticity, and pelvic organs. **Biopsy vulvar dermatoses** generally to distinguish benign lesions from premalignant or malignant disease.
+
+**Evaluation and management of dyspareunia**
+
+| Pain depth | Etiology | Management (LOE) | Clinical note |
+| --- | --- | --- | --- |
+| **Superficial (introital)** | **Localized vulvar** (provoked vestibular pain) | Estrogen (LOE C) or estrogen + testosterone creams; topical precoital lidocaine; pelvic floor PT | Testosterone is off-label (also improves desire, arousal, and orgasm in most studies) |
+| **Superficial (introital)** | **Regional neuropathic** | Pelvic floor PT; neuropathic pain therapy | Pain follows nerve pathways |
+| **Superficial (introital)** | **Contact dermatitis** (vulvar dermatosis) | Printed as "topical antifungal" in Ham's | Verify diagnosis; biopsy suspicious dermatoses |
+| **Superficial (introital)** | **Lichen sclerosus** (vulvar dermatosis) | Topical superpotency steroid (LOE A) | Premalignant potential; biopsy to confirm |
+| **Superficial (introital)** | **Lichen planus** (vulvar dermatosis) | Topical superpotency steroid (LOE A) | Biopsy to confirm |
+| **Superficial (introital)** | **Psoriasis** (vulvar dermatosis) | Various topical therapies | Manage per dermatology |
+| **Superficial (introital)** | **Vulvovaginal infection** | Antifungals, antibiotics, or antivirals | Targeted to pathogen |
+| **Superficial (introital)** | **Genitourinary syndrome of menopause (GSM)** | Lubricants first-line for mild GSM (LOE B) and as supplement to vaginal estrogen (LOE A), vaginal DHEA (LOE A), ospemifene (LOE B), or topical precoital lidocaine | Longer foreplay aids lubrication |
+| **Deep (pelvic)** | **Myofascial pain** (muscle spasm, trigger points) | Pelvic floor PT (LOE A) | Refer to specialist pelvic floor PT |
+| **Deep (pelvic)** | **Chronic pelvic pain disorders** (bladder-filling pain, IBS) | Urology or gastroenterology evaluation | Address visceral driver |
+| **Deep (pelvic)** | **Chronic systemic pain disorders** | Systemic analgesics, CBT-pain | Pain clinic referral |
+
+- **Local estrogen nuances:** The 90-day low-dose estradiol ring produces **lower systemic absorption and lower adverse-event risk** than conjugated estrogen cream and may be easier to use. Topical vaginal estrogens also **reduce recurrent UTIs**—counsel patients that full benefit for dyspareunia and UTI prevention can take **a few months**—but have **little direct effect on libido or sexual satisfaction**.
+- **Medication contributors and unproven agents:** Overactive bladder antimuscarinics (e.g., **solifenacin**) can worsen vaginal dryness (consider switching to a β3-agonist if bothersome), and Ham's also flags **fibrates** and **some statins** among drugs affecting sexual function. **Herbal supplements**, like PDE5 inhibitors, have no proven benefit for arousal disorders in older women.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 290–293</p>
+
 </div>

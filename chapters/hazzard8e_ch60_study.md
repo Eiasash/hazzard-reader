@@ -229,36 +229,69 @@ Used in <strong>8.5%–20% of AD patients</strong>; prefer short-acting agents (
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
+
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-<h3 id="hams-ch17">Ham's chapter 17: Alzheimer's Disease and Other Dementias</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Quetiapine and aripiprazole dosing</td><td>Quetiapine <strong>12.5–150 mg</strong>; aripiprazole <strong>5–10 mg</strong> (p. 928).</td><td>Quetiapine <strong>12.5–25 mg</strong> (max <strong>200 mg/day</strong>); aripiprazole starts at <strong>2 mg</strong> (max <strong>10 mg/day</strong>) (Ham's p. 179).</td></tr>
-</tbody>
-</table>
+
+### Burden, domains and brain mechanisms
+
+- **Stage-based behavioral trajectory:** In **mild AD** (CDR <1, MoCA 18–25), patients frequently exhibit **anosognosia** (lack of insight causing defensiveness or indifference), irritation when unable to execute goals, anhedonia, or apathy. **Hallucinations, delusions, paranoia, angry outbursts, impulsivity, wandering, and sleep changes** characteristically emerge in **moderate dementia** (CDR 2, MoCA 10–17).
+- **Major depression prevalence by dementia type:** Prevalence studies estimate **>10%** of patients with Alzheimer's disease and up to **50%** of those with vascular dementia meet criteria for major depression.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 172–173, 178</p>
+
+### Assessment, delirium and psychiatric differentials
+
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Depression tools and care by severity (From Ham's 8e, p. 178)</strong></p>
-<pre data-reader-metadata="hams-visual"><code class="language-flow">Screen via PHQ-9 or GDS early -&gt; Cornell scale later (Ham's 8e, p. 178)
-Moderate-to-severe distressing depression (Ham's 8e, p. 178)?
-yes: Start SSRI, avoiding paroxetine (Ham's 8e, p. 178)
-no: Try CBT, talk therapy, or activity in mild dementia (Ham's 8e, p. 178)</code></pre>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
-<figure><img src="hams8e_ch17_table-17-7_f73db2ff.webp" alt="Table 17.7"><figcaption>Table 17.7 (Ham's p. 179)</figcaption></figure>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Depression in dementia · p. 178</strong></p>
-<ul>
-<li>Prevalence studies estimate that &gt;10% of patients with AD and as many as half of patients with vascular dementia meet criteria for major depression.</li>
-<li>In mild dementia, providers can continue to use validated tools for screening for depression in older adults, such as the Personal Health Questionnaire (PHQ- 9), Geriatric Depression Scale, or the Koenig Depression Scale.</li>
-<li>The Cornell Scale for Depression in Dementia incorporates information provided by the patient and the caregiver and has been validated for use in older adults with or without cognitive impairment, though it performs better in older adults with dementia.</li>
-<li>Cognitive behavioral therapy and counseling may be effective for patients with mild dementia who can still meaningfully participate.</li>
-<li>Exercise is effective for treating depressive symptoms.</li>
-<li>Pharmacologic treatment should be pursued in patients with moderate-to-severe symptoms that are causing distress; selective serotonin reuptake inhibitors are considered first-line therapy, excluding paroxetine due to its anticholinergic properties.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Assessing agitation · p. 178</strong></p>
-<ul>
-<li>One study of nursing home residents with moderate to severe dementia demonstrated improvement in agitation with systematic treatment of pain, suggesting that pain management may have an important role in the management of agitation in dementia.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Antipsychotic dosing · p. 178</strong></p>
-<ul>
-<li>If an antipsychotic medication is started for this purpose, atypical antipsychotics are preferred over typical; medications should be started at low doses, titrated slowly, and regularly monitored for side effects as well as whether symptom control or benefit has been achieved.</li>
-</ul>
+<pre data-reader-metadata="hams-visual"><code class="language-flow">Screen via PHQ-9, GDS, or Koenig scale in mild dementia -&gt; Cornell scale as dementia advances
+Moderate-to-severe distressing depression?
+yes: Start SSRI, avoiding paroxetine
+no: Try CBT, counseling, or exercise in mild dementia</code></pre>
+
+- **Stage-adjusted depression screening:** Standard validated scales—**PHQ-9**, **Geriatric Depression Scale (GDS)**, or **Koenig Depression Scale**—remain usable in mild dementia. As language and insight decline, rely on caregiver-reported signs (anhedonia, crying spells, apathy, sleep or appetite shifts) and the **Cornell Scale for Depression in Dementia**, which is validated with or without cognitive impairment and performs better in dementia.
+- **Observational pain assessment and setting:** Because patients with moderate-to-severe dementia often cannot answer standard pain scales, use observational instruments such as **PAINAD** (Pain Assessment in Advanced Dementia). Whenever feasible, assess acute behavioral changes in the patient's residence rather than transporting them to clinic, as transport can worsen agitation.
+- **Delirium prognostic impact:** Beyond mimicking BPSD (with no specific pharmacotherapy other than reversing precipitants), an episode of delirium in a patient with dementia is often followed by an **accelerated rate of cognitive decline**.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 178, 181</p>
+
+### Non-drug care, DICE and caregiver support
+
+- **Systematic pain treatment for agitation:** In one study of nursing-home residents with moderate-to-severe dementia, **systematic pain management** reduced agitation—supporting empiric evaluation and scheduled analgesia (e.g., scheduled acetaminophen plus heat, ice, or cushioning) when occult pain is suspected.
+- **Anticipating needs and sensory strategies:** Frame BPSD as an effort to communicate an unmet physical or psychosocial need, aiming to **anticipate needs before triggers arise** alongside distraction and redirection. In advanced dementia, **personalized music** and **tactile stimulation** (which may be preferred over auditory or visual input) can promote calm and well-being.
+- **Nonpharmacologic depression care:** **CBT and counseling** may benefit patients with mild dementia who can still participate meaningfully, and **exercise** helps reduce depressive symptoms.
+- **Caregiver burden screening and support:** Screen caregiver strain using the **Zarit Burden Interview** (or its short forms). Evidence-based caregiver supports center on four pillars: disease and symptom education, in-person or virtual support groups, care-challenge consultation, and **respite care (particularly adult day care)**. In-home primary care reduces caregiver burden and improves quality of life for both patient and caregiver, although no single intervention has consistently delayed nursing-home placement.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 173, 176, 178–180</p>
+
+### Antipsychotics and prescribing rules
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Quetiapine and aripiprazole dosing** | Quetiapine **12.5–150 mg/day**; aripiprazole **5–10 mg/day** | Quetiapine starts at **12.5–25 mg/day** (max **200 mg/day**); aripiprazole starts at **2 mg/day** (max **10 mg/day**) |
+
+- **Class preference and brexpiprazole:** When nonpharmacologic care fails and behavior poses genuine risk to the patient or caregivers (after excluding delirium and counseling on all-cause and stroke-related mortality), **atypical antipsychotics are preferred over typical agents**. **Brexpiprazole** is FDA-approved for agitation in Alzheimer's dementia (**0.5 mg/day** start, **2 mg/day** target, max **3 mg/day**; taper and stop if inadequate response at **4 weeks**).
+
+**Antipsychotics for treatment of BPSD and considerations for use**
+
+| Medication | Initial, target, and maximum dose | Adverse effects | Medication considerations |
+| --- | --- | --- | --- |
+| **Brexpiprazole** (FDA-approved for AD agitation) | 0.5 mg daily; target 2 mg daily; max 3 mg/day | Sedation, weight gain, EPS | Taper/discontinue if inadequate response after 4 weeks; caution in PD and related dementias; caution in renal impairment; risk of NMS |
+| **Aripiprazole** | 2 mg daily; no target dose; max 10 mg/day | Sedation, orthostatic hypotension, anticholinergic effects, EPS, QT prolongation | Caution in PD and related dementias; risk of NMS |
+| **Olanzapine** | 2.5 mg daily; no target dose; max 10 mg/day | Sedation, weight gain, orthostatic hypotension, anticholinergic effects, EPS, QT prolongation | Caution in PD and related dementias; risk of NMS |
+| **Risperidone** | 0.25–0.5 mg daily; no target dose; max 1 mg/day | Sedation, weight gain, orthostatic hypotension, EPS, QT prolongation | Caution in PD and related dementias; caution in renal and hepatic disease; risk of NMS |
+| **Quetiapine** | 12.5–25 mg daily; no target dose; max 200 mg/day | Sedation, weight gain, orthostatic hypotension, anticholinergic effects, lower risk for EPS, QT prolongation | Risk of NMS |
+| **Pimavanserin** (FDA-approved for PD psychosis) | 34 mg daily; target 34 mg daily; max 34 mg/day | Peripheral edema, confusion, hallucinations, nausea, constipation, QT prolongation | — |
+
+*Note: Maximum doses reflect general expert opinion; higher doses may be appropriate in selected situations with specialist consultation.*
+
+<p class="section-sources">Sources: Ham's 8e, pp. 178–179</p>
+
+### Antidepressants and other psychoactive drugs
+
+- **Depression treatment threshold:** Reserve SSRIs (excluding paroxetine) for **moderate-to-severe depressive symptoms causing distress** in dementia.
+- **Cognitive enhancers and behavioral nuances:** Meta-analyses show **donepezil** yields small cognitive and functional gains across AD stages **without significant improvement in behavioral symptoms** (and 23 mg/day increases side effects without added benefit over 10 mg/day), whereas **memantine** produces small improvements in **behavioral symptoms** in moderate-to-severe dementia—though memantine can occasionally cause **dizziness, hallucinations, or increased agitation**. Adjust cholinesterase inhibitor dosing time if **vivid, distressing dreams** occur, avoid both drug classes in **frontotemporal dementia** (may worsen symptoms), and consider **deprescribing** them in late-stage dementia when benefit is minimal.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 174–176, 178, 180</p>
+
 </div>

@@ -520,126 +520,76 @@ Avoid unmonitored calorie restriction in frail or undernourished older adults. *
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
+
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-<h3 id="hams-ch19">Ham's chapter 19: Anxiety and Stress-Related Disorders</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Most prevalent anxiety disorders</td><td>Estimates generalized anxiety disorder (~50%) ahead of specific phobia (~40%) (p. 1031)</td><td>Ranks <strong>specific phobia (4.7%)</strong> and <strong>social anxiety disorder (2.3%)</strong> as most prevalent anxiety disorders over age 65 (Ham's p. 192)</td></tr>
-<tr><td>Delayed-expression PTSD definition</td><td>Uses "delayed posttraumatic stress disorder (PTSD)" for late-life reemergence of quiescent symptoms (p. 1033)</td><td>Defines <strong>delayed-expression posttraumatic stress disorder</strong> as full criteria met &gt;6 months after trauma (Ham's p. 194)</td></tr>
-</tbody>
-</table>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
-<figure><img src="hams8e_ch19_box-19-1_55076d37.webp" alt="Box 19.1"><figcaption>Box 19.1 (Ham's p. 189)</figcaption></figure>
-<figure><img src="hams8e_ch19_box-19-2_8818af4e.webp" alt="Box 19.2"><figcaption>Box 19.2 (Ham's p. 190)</figcaption></figure>
-<figure><img src="hams8e_ch19_box-19-3_1e80acd2.webp" alt="Box 19.3"><figcaption>Box 19.3 (Ham's p. 191)</figcaption></figure>
-<figure><img src="hams8e_ch19_box-19-5_bb0e48b4.webp" alt="Box 19.5"><figcaption>Box 19.5 (Ham's p. 192)</figcaption></figure>
-<figure><img src="hams8e_ch19_box-19-4_e9e9e906.webp" alt="Box 19.4"><figcaption>Box 19.4 (Ham's p. 192)</figcaption></figure>
-<figure><img src="hams8e_ch19_box-19-6_e8d054c8.webp" alt="Box 19.6"><figcaption>Box 19.6 (Ham's p. 193)</figcaption></figure>
-<figure><img src="hams8e_ch19_box-19-7_e9053fb7.webp" alt="Box 19.7"><figcaption>Box 19.7 (Ham's p. 193)</figcaption></figure>
-<figure><img src="hams8e_ch19_box-19-8_7fe43edb.webp" alt="Box 19.8"><figcaption>Box 19.8 (Ham's p. 194)</figcaption></figure>
-<figure><img src="hams8e_ch19_box-19-9_a0a13dd4.webp" alt="Box 19.9"><figcaption>Box 19.9 (Ham's p. 195)</figcaption></figure>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Prevalence, comorbidity and biology · p. 189</strong></p>
-<ul>
-<li>The prevalence of anxiety disorders in older adults has been reported to be 15% in the community and 28% in an inpatient setting, and these rates vary across cultural groups.</li>
-<li>Although there is general agreement that the prevalence of anxiety disorders decreases in late life, there is likely an underestimation due to challenges in assessing and diagnosing anxiety in this population.</li>
-<li>Furthermore, the presence of GAD symptoms in depressed older adults is associated with a greater risk of suicide and cognitive impairment.</li>
-<li>Additionally, older adults with both disorders typically require more time to respond to antidepressants and are more likely to discontinue treatment.</li>
-<li>Neuroimaging studies, for instance, have revealed structural and functional abnormalities in limbic-cortical circuits involved in worry and emotion regulation.</li>
-<li>Additionally, neuroendocrine findings primarily point toward hypothalamic-pituitary-adrenal (HPA) axis dysregulation, indicated by elevated cortisol levels associated with anxiety diagnosis and severity.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Anxiety and cognitive impairment · p. 189</strong></p>
-<ul>
-<li>A meta-analysis found that anxiety is associated with the subsequent development of cognitive impairment and probably dementia.</li>
-<li>Furthermore, potentially linking anxiety to underlying Alzheimer disease (AD) pathology, assessing neuropsychiatric symptoms (NPS) in patients with mild cognitive impairment (MCI) found that symptoms of anxiety, agitation, and irritability (but not depression) were associated with abnormal AD cerebrospinal fluid (CSF) biomarkers (i.e., Aβ42 and t-tau).</li>
-<li>One review highlighted that approximately one in four patients with MCI experience anxiety. Focusing specifically on dementia, a large study of more than 10,000 patients with dementia in long-term care found anxiety to be a significant and common symptom based on assessment using the Neuropsychiatric Inventory (NPI).</li>
-<li>They found that anxiety was the fourth most prevalent NPS (24.1%) after aberrant motor behavior, agitation/aggression, and irritability. Additionally, some research indicates that certain NPS, including motor tension and irritability, may represent an expression of anxiety.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Generalized anxiety disorder · p. 190</strong></p>
-<ul>
-<li>Risk factors for GAD in older adults appear largely consistent with those in younger individuals, including being female, • BOX 19.2 DSM-5-TR Diagnostic Criteria for Generalized Anxiety Disorder A. Excessive anxiety and worry (apprehensive expectation), occurring more days than not for at least 6 months, about a number of events or activities (such as work or school performance).</li>
-<li>C. The anxiety and worry are associated with three (or more) of the following six symptoms (with at least some symptoms having been present for more days than not for the past 6 months):Note: Only one item is required in children.</li>
-<li>Specifically, the 12-month prevalence was 3.73% for those aged 55–64 years, dropping to 2.28% for 65–74 years, and 1.88% for those 75 years and older.</li>
-<li>Finally, prevalence in primary care settings seems to be close to NESARC data based on a study in Canada conducted on more than 1000 seniors (age 70+), which determined that 2.7% met the criteria for GAD within the preceding 6 months.</li>
-<li>In contrast, older adults worry more frequently about their own health and the health of others, being a burden to others, losing autonomy or memory, and dying. Another difference in presentation for older adults includes more sleep disturbance symptoms compared to younger individuals with GAD.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Panic disorder and agoraphobia · pp. 190–192</strong></p>
-<ul>
-<li>These attacks are followed by at least 1 month of either persistent worry about having more attacks or about their consequences (e.g., losing control) or significant maladaptive changes in behavior aimed at avoiding future panic attacks.</li>
-<li>Unexpected attacks are perceived as more severe. Beginning with the DSM-5 edition, panic attacks were reconceptualized—unlike in prior editions—as a diagnostic specifier applicable to various anxiety and mood disorders, recognizing their significance across conditions.</li>
-<li>This specifier generally indicates a poorer prognosis than those without panic attacks. Panic attacks can even occur during sleep—a phenomenon known as a nocturnal panic attack.</li>
-<li>Distinguishing these is important, as they can mimic other conditions with similar presentations, such as obstructive sleep apnea or respiratory distress linked to heart failure.</li>
-<li>However, the picture is complicated by associated factors; notably, in contrast to this general trend, alcohol use has been associated with an increasing risk or rate of PD related to aging, with unclear causality (cause vs. effect). Despite the general trend toward lower prevalence with age, it is crucial to recognize that panic attacks and PD cause significant impairment when they occur.</li>
-<li>A systematic review found that the prevalence of concurrent PD in patients with CAD ranged from 0% to 21.9%.The link between PD and medical disease is not yet fully understood, but some reports suggest a possible bidirectional relationship.</li>
-<li>DSM-5 established agoraphobia as a distinct diagnostic entity, separate from panic disorder. Currently, agoraphobia and PD are recognized as separate conditions, each possessing unique diagnostic criteria.A key implication of this change is that the presence or experience of panic attacks is no longer a required criterion for an agoraphobia diagnosis.</li>
-<li>A study done in older adults found the overall 12-month prevalence of 4.9%, notably higher in women (6.6%) compared to men (2.9%).</li>
-<li>Older age groups were found to have a lower rate (3.2% for age 75+) compared to younger seniors (6%– 6.1% for ages 65–74). While less common, late-onset agoraphobia (after age 65) can occur, and research indicates these cases are less likely to involve panic attacks and show no significant difference in prevalence between genders. This is particularly relevant as older adults are often homebound due to mobility issues or other factors, meaning agoraphobia can be easily overlooked.</li>
-<li>Therefore, health practitioners must avoid assuming the cause and should actively assess for agoraphobia when an older adult is homebound.</li>
-<li>Marked fear or anxiety about two (or more) of the following five situations: 1.</li>
-<li>F. The fear, anxiety, or avoidance is persistent, typically lasting for 6 months or more.</li>
-<li>B. The individual fears or avoids these situations because of thoughts that escape might be difficult or help might not be available in the event of developing panic-like symptoms or other incapacitating or embarrassing symptoms (e.g., fear of falling in the elderly; fear of incontinence).</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Specific phobia and fear of falling · p. 192</strong></p>
-<ul>
-<li>Around 85% of the group with subthreshold fear (over 200 individuals) did not meet full phobia criteria due to the lack of reported impact on functioning, even though 40% experienced notable fear or avoidance symptoms.</li>
-<li>A study identified situational phobias (e.g., bridges, trains, elevators) as the most prevalent among older adult participants, followed by phobias related to natural environments (e.g., storms or lightning), animals, and blood or injection. Another study found that natural environments were the most common phobia, followed by animals, with the latter being significantly more prevalent among women.</li>
-<li>Fear of falling is a prevalent and significant concern for older adults and is considered a subtype of specific phobia. Global prevalence estimates vary markedly; a meta-analysis documented a worldwide range from 6.9% to 90.3% and a pooled prevalence of 49.6%.Fear of falling is clinically relevant due to its association with numerous adverse health consequences, including activity restriction, sarcopenia, frailty, decreased functionality, and negative impacts on mental health.</li>
-<li>A history of falls is an established risk factor, among others (see Box 19.7),and it underpins the traditional model where falls initiate the avoidancedeconditioning cycle. Nevertheless, it often develops even without prior falls,leading to different models that also consider indirect experiences (e.g., observing falls), mood/ temperament (e.g., neuroticism), and cognitive factors like processing speed contributing to fear of falling.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Obsessive-compulsive and hoarding disorders · p. 193</strong></p>
-<ul>
-<li>In the US, about 2.3%–2.7% of adults have it in their lifetime, which is similar to the worldwide rate of 2.4%.OCD tends to be less common in older adults, with about 1.8% affected, but unlike other anxiety disorders, prevalence rates were higher in those aged 80 and older compared to younger age groups (0.4% for ages 65–69, 0.9% for 70–74, and 0.5% for 75–79).</li>
-<li>Early, or juvenile-onset OCD, typically emerging around age 10, is recognized and may present with unique clinical characteristics compared to adult-onset forms. Conversely, late-onset OCD (defined as ≥40 years) is also identified, with one clinic-based study reporting a prevalence of 5.2% for this subgroup. This late-onset form has been associated with specific correlates, including female predominance, reduced rates of family history of OCD, and stronger links to precipitation by environmental stressors compared to earlier-onset presentations.</li>
-<li>Correspondingly, frequent compulsions involve washing or cleaning rituals, counting, checking, ordering and arranging behaviors, and sometimes hoarding. Older adults have fewer sexual and aggressive obsessions, pathological doubts, and repetitive compulsions compared to younger adults, but they exhibit more compulsive collecting than younger adults.</li>
-<li>All Rights Reserved. inclusion as a separate diagnosis, HD, in DSM-5.HD is defined by persistent difficulty discarding possessions—stemming from distress associated with discarding and a perceived need to save items—which results in clutter that compromises living spaces.</li>
-<li>Symptom onset for HD usually occurs before age 40, and severity tends to increase with age. Further, an epidemiological study on participants between 15–97 years old from the Netherlands Twin Register found the overall prevalence of HD to be 2.12%, with a 20% increase every 5 years of age, reaching more than 6% after the age of 70.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Trauma- and stressor-related disorders · p. 194</strong></p>
-<ul>
-<li>For diagnosis, these symptoms must cause significant functional disturbance or distress, persist for at least 1 month, and not be attributable to substance use or other medical conditions.</li>
-<li>DSM-5-TR specifies two subtypes: one involving dissociative symptoms (where derealization or depersonalization is present) and another involving delayed expression (where full symptom onset occurs more than 6 months after the traumatic event) (see Box 19.9 for full DSM Criterion in the online version PCG Eighth Edition).</li>
-<li>However, community-based prevalence patterns show variation across the lifespan; one large study found the highest 12-month prevalence not in young adults (4.3% for ages 20–34) but in middle-aged adults (5.2% for ages 35–64), with lower rates in older adults (2.6% for ages 65+).A study done in military cohorts found a higher rate of 9.9%, with the reported average time since their worst trauma being about 3 decades earlier, which might suggest the possibility of late-onset PTSD or significant exacerbation of symptoms in later life among veterans.</li>
-<li>Research indicates significant associations between PTSD and multiple medical conditions, including cardiovascular disease, metabolic syndromes, and chronic pain. Furthermore, PTSD has also been associated with an increased risk for disability later in life. These substantial links between PTSD and negative long-term physical health and functioning underscore the critical importance of screening for and treating this disorder.</li>
-<li>Adjustment disorder is diagnosed when a person starts showing an excessive, extreme reaction within 3 months of a stressful life event such as the death of a loved one, a job loss, or a divorce.</li>
-<li>This should lead to major difficulties in important parts of daily life, like social interactions or job performance, and should not persist after 6 months of the stressor or its consequences are terminated. Older adults experience many of these events at a • BOX 19.9 DSM-5-TR Diagnostic Criteria for Posttraumatic Stress Disorder (PTSD) in Individuals Older Than 6 Years Note: The following criteria apply to adults, adolescents, and children older than 6 years.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Assessment · p. 196</strong></p>
-<ul>
-<li>Clinicians should be aware that some older adults may omit or minimize psychological symptoms or potentially attribute them to physical disease. Furthermore, anxiety expression can differ in this population; older adults may describe their anxiety symptoms as ‘knots’ or ‘butterflies in the stomach’ or present with unique worries, like fear of memory loss or concerns about being a burden on their family.</li>
-<li>For instance, a patient appearing tremulous and sweaty with a soft tone and poor eye contact might suggest social anxiety disorder, whereas low vocal tone alongside restricted or sad affect could signal potential depression or Parkinson’s disease, warranting further targeted history-taking and examination.</li>
-<li>Psychometric scales serve as useful screening tools for anxiety in older adults, such as the Geriatric Anxiety Inventory (GAI-20 and GAI-Short Form), GAD 7-item scale (GAD-7), and Hospital Anxiety and Depression Scale (HADS-A), although any positive screen necessitates a comprehensive follow-up assessment.</li>
-<li>Basic laboratory tests, such as thyroid-stimulating hormone (TSH) or adrenal biomarkers, can be considered to rule out relevant medical contributors to anxiety symptoms.</li>
-<li>Furthermore, brain imaging may be warranted if cerebrovascular or neurodegenerative diseases are suspected during clinical assessment.</li>
-<li>Particularly in older adults, the initial evaluation of acute-onset chest pain necessitates a thorough medical workup to rule out acute coronary syndrome.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Psychotherapy and severity-based approach · pp. 196–197</strong></p>
-<ul>
-<li>While universal guidelines for treating anxiety in older adults are absent, the Royal Australian &amp; New Zealand College of Psychiatrists proposes a practical, severity-based approach. They recommend cognitive behavioral therapy (CBT) for mild cases, CBT or medication (alone or combined) for moderate severity, and both medication and CBT for severe cases.</li>
-<li>For example, a study done in primary care with different interventions, including psychotropics alone, limited CBT (6–8 sessions) alone, or both interventions compared to usual care, showed that older adults had a lower response across these interventions compared to younger individuals. In that study, while anxiety symptoms improved over usual care at 12 months, the effect was not sustained at 18 months, and remission was absent.</li>
-<li>A Cochrane review confirmed CBT’s effectiveness in reducing anxiety and worry across various anxiety disorders, especially GAD, though its long-term sustainability remained uncertain, and the authors concluded there might be little to no difference compared to usual care. More positive studies, including a large German multicenter study, found outpatient CBT beneficial for depression and anxiety across the lifespan, including adults over 75.Another study found sustained benefits of CBT at 10-year follow-up. Overall, while CBT shows definite benefits, questions persist regarding the consistency and long-term sustainability of these effects.</li>
-<li>Beyond primary psychotherapies, other nonpharmacological interventions also show positive results for treating anxiety in later life, including relaxation and behavioral techniques like yoga, music interventions, mindfulness practices, and aerobic exercise, demonstrating benefits.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>SSRIs and SNRIs · p. 197</strong></p>
-<ul>
-<li>Selective Serotonin Reuptake Inhibitors (SSRIs) and Serotonin Norepinephrine Reuptake Inhibitors (SNRIs) While both SSRIs and SNRIs are usually considered first-line options for anxiety disorders, including GAD, due to their efficacy and relatively safer side effect profiles, SSRIs are frequently the preferred initial choice.</li>
-<li>An adequate trial involves treatment with a sufficient dose for at least 4–6 weeks. The role of starting low and going slow applies in prescribing psychotropics, including antidepressants, for older adults.</li>
-<li>Additionally, some controversial findings suggest a potential temporary increase in anxiety during the early stages of treatment. Generally, the maximum dose for most antidepressants is the same for younger individuals, aside from specific exceptions noted below.</li>
-<li>There is generally no clear evidence of one agent being better than others, although a recent proposed algorithm suggested sertraline and escitalopram as the preferred choices in older adults. Citalopram is considered chemically related to escitalopram but possesses different potencies and side effect profiles.</li>
-<li>This prompted the FDA to issue a safety report in 2011 recommending the maximum dose be lowered from 40 to 20 mg in those 60 years and older. However, some subsequent studies did not find citalopram to increase QT prolongation in patients taking more than 20 mg. Paroxetine may have mild anticholinergic properties compared to other SSRIs and SNRIs, but less than tricyclic antidepressants (TCAs). Studies in adults, including those over 65 years, found paroxetine to be generally well tolerated.</li>
-<li>Venlafaxine and duloxetine are the two SNRIs currently approved by the FDA for treating GAD.</li>
-<li>However, a meta-analysis of 21 studies found that SNRIs cause significantly more side effects than placebo when used for initial depression treatment in people over 65.</li>
-<li>Furthermore, when considering both SSRI and SNRI antidepressants, the analysis identified duloxetine as increasing the risk of falls. Specific concerns have been raised regarding venlafaxine.</li>
-<li>Data primarily from depression studies suggest that venlafaxine XR may be associated with increased blood pressure and orthostatic hypotension in older adults, an effect noted particularly with doses above 225 mg/day. However, a pooled analysis of randomized studies using venlafaxine ER (max dose of 225 mg/day) in treating GAD found it to be efficacious and well tolerated.</li>
-<li>The findings showed that SNRIs generally carry a higher risk of causing hyponatremia compared to SSRIs, while TCAs, mirtazapine, and trazodone demonstrated the lowest risk.</li>
-<li>Interestingly, although this distinction between SSRI and SNRI risk was not observed in a subgroup analysis of older adults, mirtazapine still had the lowest risk in this population. This adverse effect is most likely related to Syndrome of Inappropriate Secretion of Antidiuretic Hormone (SIADH), with the period of highest risk being the first 4 weeks after medication initiation or a significant dose increase.</li>
-<li>Counseling older patients about this potential risk is important because these side effects are common, and their likelihood may increase with age.</li>
-<li>Highlighting the relevance of this counseling, a 2017 survey of older adults aged 65–80 reported that 76% of respondents agreed that sex is an important part of their romantic relationships at any age.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Benzodiazepines and other agents · p. 197</strong></p>
-<ul>
-<li>Prevalence is considerably higher in women compared to men and tends to increase with advancing age, reaching 8.75% among those between 65 and 80 years.</li>
-<li>Furthermore, among those who are treated with benzodiazepines, approximately one-third (33%) report regular use, and the majority of prescriptions originate from primary care physicians or other nonpsychiatrist providers. The primary reasons cited for these prescriptions are typically insomnia and anxiety. Reflecting the potential harms, the American Geriatrics Society’s 2023 recommendations advise generally avoiding benzodiazepine use in older adults.</li>
-<li>Benzodiazepines and Other Agents Benzodiazepine use in older adults is associated with multiple serious harms, including falls, dependence, cognitive decline, dementia, and increased all-cause mortality. Despite these risks, benzodiazepine use remains widespread among older adults.</li>
-<li>An exception may potentially be considered for severe GAD, where their use may be appropriate. Hydroxyzine is another agent that should be avoided in older adults, given its anticholinergic properties.</li>
-</ul>
+
+### Anxiety disorders
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Most prevalent late-life anxiety disorders** | Estimates **GAD (~50%)** ahead of **specific phobia (~40%)**, with PTSD, OCD, and panic disorder making up nearly the remaining 10% | Cites survey data ranking **specific phobia (4.7%)** and **social anxiety disorder (2.3%)** as the highest-prevalence anxiety disorders over age 65 |
+| **Delayed-expression PTSD** | Uses "delayed PTSD" for late-life reemergence of quiescent symptoms after losses or pain | Defines DSM-5-TR **delayed-expression PTSD** as full diagnostic criteria met **>6 months** after the trauma |
+
+- **Community vs inpatient prevalence and age gradient:** Anxiety disorders are reported in **15%** of community-dwelling older adults and **28%** of inpatients (varying across cultures), likely underestimated due to atypical presentation. GAD 12-month prevalence declines across age bands (**3.73%** at 55–64, **2.28%** at 65–74, **1.88%** at ≥75), with **2.7%** 6-month prevalence in a Canadian primary-care study of >1,000 adults aged ≥70. Agoraphobia 12-month prevalence was **4.9%** overall (**6.6%** women vs **2.9%** men; **6%–6.1%** at 65–74 vs **3.2%** at ≥75).
+
+**DSM-5-TR diagnostic criteria and geriatric patterns for anxiety, OCD, and PTSD**
+
+| Disorder | Core symptom threshold | Duration / frequency | Geriatric clinical nuances |
+| --- | --- | --- | --- |
+| **Generalized anxiety disorder (GAD)** | Excessive, hard-to-control worry across multiple domains + **≥3 of 6** symptoms (restlessness, fatigue, poor concentration, irritability, muscle tension, sleep disturbance) | More days than not for **≥6 months** | Older adults worry more about health (self and others), burdening family, losing autonomy/memory, and dying, and report more sleep disturbance |
+| **Panic disorder (PD)** | Recurrent unexpected surges peaking within minutes with **≥4 of 13** physical, fear, or dissociative symptoms (palpitations, sweating, trembling, dyspnea, choking, chest pain, nausea, dizziness, chills/heat, paresthesias, derealization/depersonalization, fear of losing control or dying) | **≥1 month** of persistent worry about attacks/consequences or maladaptive avoidance | Panic attacks are also a DSM-5 cross-disorder specifier signaling poorer prognosis; **nocturnal panic attacks** can mimic OSA or heart failure; alcohol use associates with higher late-life PD |
+| **Agoraphobia** | Marked fear/avoidance of **≥2 of 5** situations (public transport, open spaces, enclosed places, lines/crowds, outside home alone) fearing difficult escape or unavailable help (e.g., falling, incontinence) | Persistent, typically **≥6 months** | Separate from PD (panic attacks not required); late-onset (>65) has fewer panic attacks and no sex difference—actively screen **homebound** older adults |
+| **Specific phobia** | Marked, out-of-proportion immediate fear/avoidance of a circumscribed object or situation (situational, natural environment, animals, blood-injection) | Persistent, typically **≥6 months** | Subthreshold fear is common (8.7% vs 2% full criteria in one study; ~85% missed full criteria because they did not report functional impact despite notable avoidance) |
+| **Social anxiety disorder (SAD)** | Marked fear/avoidance of **≥1** social situation involving possible scrutiny or negative evaluation ("performance only" specifier if restricted to public speaking/performing) | Persistent, typically **≥6 months** | Fear must exceed that attributable to comorbid illness (e.g., Parkinson disease tremor); exam clues include tremulousness, sweating, soft voice, and poor eye contact |
+| **Obsessive-compulsive disorder (OCD)** | Recurrent intrusive thoughts/urges/images (obsessions) and/or repetitive behaviors or mental acts (compulsions) aimed at neutralizing distress | Time-consuming (**>1 hour/day**) or clinically significant distress/impairment | Affects ~**1.8%** of older adults (higher at ≥80 than 65–79); late-onset (≥40 yr) shows female predominance, less family history, and environmental stressors; older adults have fewer sexual/aggressive obsessions and more compulsive collecting |
+| **Posttraumatic stress disorder (PTSD)** | Exposure to actual/threatened death, serious injury, or sexual violence + **≥1** intrusion, **≥1** avoidance, **≥2** negative cognition/mood, and **≥2** arousal/reactivity symptoms | **>1 month** | Subtypes: **dissociative** and **delayed expression** (>6 months post-trauma); 12-month community prevalence **2.6%** at ≥65 (**9.9%** in military cohorts ~3 decades post-trauma); linked to CVD, metabolic syndrome, chronic pain, and late-life disability |
+
+- **Fear of falling (specific phobia subtype):** A global meta-analysis found a pooled prevalence of **49.6%** (range 6.9%–90.3%), driving activity restriction, sarcopenia, frailty, and poor mental health. It can arise even without prior falls (via indirect observation, neuroticism, or slowed processing speed). Risk factors (Ham's Box 19.7) include female sex, older age, history of falls or past-year fall, walking-aid use, IADL limitations, poor perceived health, abnormal TUG, balance impairment, chronic illness (diabetes, hearing or vision loss), musculoskeletal disorders (arthritis, chronic back pain, osteoporosis), body pain, anxiety, and depression.
+- **Hoarding disorder (HD):** Classified separately from OCD in DSM-5; defined by persistent difficulty discarding possessions due to distress and perceived need to save, producing clutter that compromises living spaces. Onset is usually before age 40, but severity rises with age—in the Netherlands Twin Register (ages 15–97), prevalence was **2.12%** overall, increasing **20% every 5 years** to **>6% after age 70**.
+- **Adjustment disorder:** Excessive reaction beginning **within 3 months** of a stressor (bereavement, retirement, physical or cognitive decline) causing major daily impairment, and resolving **within 6 months** after the stressor or its consequences end.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 188–195</p>
+
+### Medical mimics and comorbidity
+
+- **Depression and substance-use comorbidity:** Coexisting GAD in depressed older adults increases **suicide risk** and **cognitive impairment**, slows antidepressant response, and raises treatment discontinuation. Comorbid substance use disorder (including prescribed opioids and benzodiazepines) worsens prognosis and raises fall and cognitive risks.
+- **Bidirectional link with cognition and AD biomarkers:** A meta-analysis linked anxiety to subsequent cognitive impairment and probable dementia. In mild cognitive impairment (MCI), **anxiety, agitation, and irritability—but not depression—associated with abnormal AD CSF biomarkers (Aβ42 and t-tau)**. Conversely, roughly **1 in 4** patients with MCI experience anxiety, and in a study of >10,000 long-term care residents with dementia, anxiety was the fourth most common neuropsychiatric symptom (**24.1%**) on the Neuropsychiatric Inventory (motor tension and irritability may also express underlying anxiety).
+- **Neurobiology:** Neuroimaging shows structural and functional abnormalities in **limbic–cortical circuits** governing worry and emotion regulation, while neuroendocrine data point to **HPA axis dysregulation** (elevated cortisol tracking diagnosis and severity).
+- **Assessment and medical overlap:** Concurrent panic disorder occurs in **0%–21.9%** of coronary artery disease patients; acute chest pain in an older adult always requires ruling out **acute coronary syndrome** before attributing symptoms to panic. Older adults may describe anxiety somatically ("knots" or "butterflies in the stomach") or minimize psychological distress; on mental state exam, distinguish social anxiety (tremulous, sweaty, soft tone, poor eye contact) from depression or Parkinson disease (low vocal tone with restricted/sad affect). Useful anxiety screens include **GAI-20**, **GAI-Short Form**, **GAD-7**, and **HADS-A**; consider **TSH**, adrenal biomarkers, and brain imaging when clinically indicated.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 189, 191, 196</p>
+
+### Nonpharmacological and first-line pharmacotherapy
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Antidepressant trial length** | Acute late-life GAD trials evaluate SSRI response over **12 weeks** | Defines an adequate antidepressant trial as a sufficient dose for at least **4–6 weeks** before switching |
+
+- **Severity-based stepped approach:** In the absence of universal late-life anxiety guidelines, Ham's highlights the Royal Australian & New Zealand College of Psychiatrists framework: **CBT alone** for mild cases, **CBT or medication (alone or combined)** for moderate cases, and **both medication and CBT** for severe cases.
+- **CBT evidence, persistence, and adjunctive modalities:** Primary-care studies show lower short-term response in older than younger adults (improvement at 12 months was not sustained at 18 months in one trial), and a Cochrane review confirmed worry reduction with uncertain long-term durability; however, a large German multicenter study showed outpatient CBT benefit even over age 75, and another study showed sustained benefit at **10 years**. Once older adults begin psychotherapy, dropout rates are **similar to or lower than** younger adults. Supportive nonpharmacological modalities with positive data include **yoga, music interventions, mindfulness, and aerobic exercise**. Beware **telehealth-only visits** inadvertently reinforcing agoraphobic avoidance.
+- **Initial SSRI/SNRI prescribing:** SSRIs are generally preferred first-line over SNRIs; a recent algorithm favors **sertraline** and **escitalopram**. Generally, maximum antidepressant doses match younger adults (aside from specific exceptions), though some controversial data suggest a transient early increase in anxiety after starting therapy.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 196–198</p>
+
+### Specific agents, safety monitoring, and drugs to avoid
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Citalopram dose cap** | Caps citalopram at **20 mg/day over age 65** (stop if QTc >500 ms) | Notes the 2011 regulatory warning capping citalopram at **20 mg/day at age ≥60**, while noting several subsequent studies did not find increased QT prolongation above 20 mg |
+
+- **SSRI and SNRI safety nuances:**
+  - **Paroxetine:** Has mild anticholinergic properties compared with other SSRIs/SNRIs (less than TCAs), though studies including adults >65 found it generally well tolerated.
+  - **Venlafaxine and duloxetine:** In a meta-analysis of 21 depression trials in adults >65, SNRIs caused significantly more adverse effects than placebo, and **duloxetine** specifically increased **fall risk**. **Venlafaxine XR** can raise blood pressure and cause orthostatic hypotension particularly at **>225 mg/day**, whereas pooled GAD trials up to 225 mg/day showed efficacy and good tolerability.
+  - **SIADH / hyponatremia risk window:** Highest risk occurs during the **first 4 weeks** after starting or substantially increasing an antidepressant. Across adults, SNRIs carried higher hyponatremia risk than SSRIs (difference not seen in the older-adult subgroup), while **mirtazapine** consistently had the **lowest risk** in older adults.
+  - **Sexual side effects:** Common and may increase with age; proactively counsel patients (in one 2017 survey of adults aged 65–80, **76%** agreed sex remains an important part of romantic relationships at any age).
+- **Benzodiazepines and hydroxyzine:** Benzodiazepine use is more common in older women and rises with age (**8.75%** among ages 65–80), with **~33%** of treated users taking them regularly—mostly prescribed by primary care or nonpsychiatrists for insomnia and anxiety—and is linked to falls, dependence, cognitive decline, dementia, and **increased all-cause mortality**. Also avoid **hydroxyzine** in older adults due to anticholinergic effects.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 197–198</p>
+
 </div>

@@ -496,25 +496,41 @@ Past-exam questions linked to this chapter (2):
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
+
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-<h3 id="hams-ch31">Ham's chapter 31: Malnutrition and Feeding Problems</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Dysphagia prevalence</td><td>Near <strong>15%</strong> in independent community-dwelling older adults; above <strong>40%</strong> in institutions</td><td>Affects <strong>7%–13%</strong> of people over <strong>65</strong> (Ham's p. 312)</td></tr>
-</tbody>
-</table>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Texture-modified diets · p. 316</strong></p>
-<ul>
-<li>The type of diet depends on the extent of impairment of chewing and swallowing(LOE = C) 2.</li>
-<li>Texture-modified diets include foods that are soft and bite-sized, minced and moist, pureed, or liquidized(LOE = D) 3.</li>
-<li>Serve pureed or chopped foods in a visually appealing way(LOE = C) 4.</li>
-<li>Dysphagia diets may also include drinks that are thickened with commercial thickeners(LOE = D) 5.</li>
-</ul>
-<h3 id="hams-ch45">Ham's chapter 45: Geriatric Gastroenterology: A Case-Based Approach</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Dysphagia · pp. 473–474</strong></p>
-<ul>
-<li>It affects almost 90% of the patients with Parkinson’s disease. This increases the risk of aspiration. Frailty and sarcopenia are also closely associated with the onset of dysphagia.</li>
-<li>Edentulous older • Fig. 45.2Algorithm for workup of weight loss. adults often experience dysphagia as well due to the interaction of the tongue and teeth to initiate the swallow response. This can present as reduced tongue propulsive forces, prolonged response time of submental muscles, delayed closure of the laryngeal vestibule, and delayed opening of the upper esophageal sphincter.</li>
-</ul>
+
+### Dysphagia, presbyphagia, and aspiration
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Dysphagia prevalence** | Near **15%** in independent community-dwelling older adults; above **40%** in institutions | Affects **7%–13%** of adults over age **65** |
+
+<p class="section-sources">Sources: Ham's 8e, p. 312</p>
+
+### Etiologies, neuromuscular mimics, and dysphagia-inducing medications
+
+- **Parkinson disease:** Impaired swallowing affects **almost 90%** of patients with Parkinson disease, substantially increasing aspiration risk.
+- **Edentulism and swallow initiation:** Roughly **20%** of older adults are edentulous. Because interaction between the tongue and teeth helps trigger the swallow response, tooth loss can produce reduced tongue propulsive force, prolonged submental muscle response time, delayed laryngeal vestibule closure, and delayed opening of the upper esophageal sphincter.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 312, 473–474</p>
+
+### Treatment: compensation, diet modification, and rehabilitation
+
+- **Texture-modified diets and safe-swallow strategies (LOE C–D):** Match diet texture (soft and bite-sized, minced and moist, pureed, or liquidized; LOE D) and commercially thickened drinks (LOE D) to the degree of chewing and swallowing impairment (LOE C). Present pureed or chopped foods in a **visually appealing** way (LOE C) to encourage intake, and consult a speech therapist for targeted strategies including **effortful swallow**, chin tuck, pacing, and controlled bolus size (LOE D).
+- **Managing dry mouth (LOE D):** Avoid caffeine, alcohol, tobacco, and dry, bulky, spicy, salty, or highly acidic foods; keep lips moist with petroleum jelly and take frequent sips of water. Sugarless hard candy or chewing gum can stimulate saliva **only** in patients without **dementia or dysphagia**.
+- **Mealtime strategies in dementia (LOE C):** Simplify meal presentation by serving **one food at a time**, arrange plates for self-feeding, reduce noise and visual clutter (plain tablecloth or placemat), use verbal cueing and **demonstrate eating motions** for imitation, watch for signs of rushing or swallowing difficulty, check for food pocketing, and offer **finger foods** once utensils can no longer be used.
+- **Baseline nutrition targets and mealtime support (LOE C–D):** Healthy older adults generally need **30 kcal/kg/day** and **1.0 g/kg/day** of protein (adjusted for malnutrition or stress; LOE C). Avoid restrictive diets in adults aged **≥75** (LOE C), fortify foods (eggs, oils, creams, protein powders, maltodextrin; LOE C), perform mouth care and place dentures **before** serving meals (LOE D), and give oral nutrition supplements **between meals** (not within 1 hour before a meal) or at bedtime so they do not displace meals (LOE D).
+
+<p class="section-sources">Sources: Ham's 8e, pp. 315–316</p>
+
+### Oral versus nonoral intake and feeding tubes in advanced dementia
+
+- **PEG tube complications and gastroparesis caveat:** Beyond local infection and bacteremia, PEG complications include **peritonitis**, bleeding, **tumor seeding**, esophageal perforation, leaks, **buried bumper syndrome**, and tube dislodgement. Because a gastric PEG tube does not bypass the stomach, severe refractory gastroparesis requiring direct enteral feeding needs **jejunal access** (direct jejunostomy or PEG-J).
+- **Refeeding syndrome monitoring (LOE D):** During the **first week** of aggressive enteral or parenteral nutritional repletion, monitor closely for **hypophosphatemia, hypokalemia, hypomagnesemia**, hyperglycemia or hypoglycemia, fluid overload (daily weights and strict intake/output), and heart failure.
+- **Minimizing NPO duration (LOE C–D):** Schedule procedures and diagnostic tests **early in the day** to limit fasting time; if late-day testing is unavoidable, order an early breakfast.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 316, 473–474</p>
+
 </div>

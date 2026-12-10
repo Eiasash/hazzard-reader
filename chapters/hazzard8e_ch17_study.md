@@ -441,35 +441,40 @@ Past-exam questions linked to this chapter (16): [2020 Q27](?chapter=bank&q=mcq-
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
+
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-<h3 id="hams-ch08">Ham's chapter 8: Care at Home</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
-<figure><img src="hams8e_ch08_figure-8-1_9356839e.webp" alt="Figure 8.1"><figcaption>Figure 8.1 (Ham's p. 63)</figcaption></figure>
-<figure><img src="hams8e_ch08_table-8-1_ca70093b.webp" alt="Table 8.1"><figcaption>Table 8.1 (Ham's p. 63)</figcaption></figure>
-<figure><img src="hams8e_ch08_table-8-2_d2d4280d.webp" alt="Table 8.2"><figcaption>Table 8.2 (Ham's p. 64)</figcaption></figure>
-<figure><img src="hams8e_ch08_table-8-3_c4a95155.webp" alt="Table 8.3"><figcaption>Table 8.3 (Ham's p. 66)</figcaption></figure>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Skilled home health: who qualifies · p. 63</strong></p>
-<ul>
-<li>These patients generally have medical or functional conditions that are likely to improve with treatment over a short period (1–2 months), and have difficulty leaving their homes to access office-based treatment for these conditions.</li>
-<li>Examples of such skilled needs include nursing care of wounds (surgical, venous stasis, or pressure), physical and occupational therapy after hip fracture, speech therapy after a stroke, or monitoring of blood pressure and renal function during adjustment of medications for uncontrolled medical conditions (diabetes, hypertension, and heart failure).</li>
-<li>Nursing visits solely for the purpose of drawing blood are not considered a skilled need; blood draws must be obtained during a visit requiring another skill.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>House calls and home-based primary care · p. 65</strong></p>
-<ul>
-<li>In fact, one study comparing office-based medical and psychiatric evaluations with in-home assessments showed that a substantial minority of patients had important problems that were discovered only on the home visit, and almost all patients had problems identified at home that increased the risk of morbidity or significant functional decline.</li>
-<li>The project ran from 2012 to 2023, including 3 years of the COVID-19 pandemic.</li>
-<li>However, IAH practices made several organizational changes to care delivery that resulted in lower costs in the last 3 months of life, and patients with the highest frequency of primary care visits had the lowest expenditures for both the last 3 and 6 months of life, through reduced emergency department visits and avoiding hospital admissions.</li>
-<li>A systematic review of the HBPC literature (2010–2020) revealed findings consistent with the IAH demonstration, as well as additional considerations for future HBPC models and research.</li>
-<li>Over this decade, studies have shown that HBPC can reduce hospital admissions, ED visits, hospital length of stay, and admissions to long-term care, with these outcomes reducing the overall cost of care for these populations of patients.</li>
-<li>Additionally, studies showed a decrease in caregiver burden and improved quality of life and satisfaction with care.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Dementia care at home: GUIDE · p. 65</strong></p>
-<ul>
-<li>The model focuses on comprehensive, coordinated dementia care that includes caregiver education, support, and respite services. This is the beginning of an 8-year study of interventions to improve the quality of life for both patients and their caregivers.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Hospital at Home · p. 66</strong></p>
-<ul>
-<li>In the early programs, conditions that were demonstrated to be appropriate for Hospital at Home treatment include communityacquired pneumonia, exacerbations of chronic obstructive pulmonary disease or congestive heart failure, cellulitis, deep venous thrombosis, pulmonary embolism, volume depletion, dehydration, urinary tract infection, and urosepsis.</li>
-<li>Home Visit, Established Patient Domiciliary Care, Established Patient Typical Time for Code (min) expensive than usual acute inpatient care. In addition, there was a remarkable 38% reduction in the risk of death at 6 months for Hospital at Home patients compared with controls at 6 months.</li>
-</ul>
+
+### Scope and spectrum of home- and community-based care
+
+**Types of care at home**
+
+| Care category | Included services |
+| --- | --- |
+| **Skilled home health** | Nursing; physical, occupational, and speech therapy; medical social work |
+| **Medical and other house calls** | Primary care home visits, podiatry, dentistry, optometry, Hospital at Home, home hospice |
+| **Personal care** | Bathing, dressing, feeding, toileting |
+
+<figure><img src="hams8e_ch08_figure-8-1_9356839e.webp" alt="Figure 8.1"><figcaption>Types of medical home care showing overlap among primary care, skilled care, medical house calls, Hospital at Home, and acute care (Ham's 8e, Fig. 8.1, p. 63)</figcaption></figure>
+
+- **Targeted house calls beyond homebound patients:** Even for medically complex or treatment-refractory patients who do not meet strict homebound criteria, a targeted house call by a physician or nurse practitioner to evaluate adherence, functional barriers, and caregiver–patient dynamics provides crucial clinical context. In one study comparing office-based medical and psychiatric evaluations with in-home assessments, a substantial minority had important problems identified only at home, and nearly all had home-discovered risks for morbidity or significant functional decline.
+- **Hospital at Home qualifying acute diagnoses:** Early Hospital at Home programs demonstrated safe, effective home-based inpatient-level management for uncomplicated acute illnesses including community-acquired pneumonia, COPD or heart failure exacerbations, cellulitis, deep venous thrombosis, pulmonary embolism, volume depletion or dehydration, urinary tract infection, and urosepsis.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 62–63, 65–66</p>
+
+### Who receives home- and community-based care
+
+- **Skilled home health clinical profile and boundaries:** Intermittent skilled home health generally targets homebound patients whose medical or functional conditions are expected to improve over a short horizon (**1–2 months**) and who have difficulty reaching an office. Typical skilled needs include wound care (surgical, venous stasis, or pressure), physical and occupational therapy after hip fracture, speech therapy after stroke, or blood pressure and renal function monitoring during medication titration for uncontrolled diabetes, hypertension, or heart failure.
+- **What does not qualify as a standalone skilled visit:** A service that patients or nonmedical caregivers can perform safely without nursing or therapist supervision is not skilled care; likewise, nursing visits solely for **venipuncture** do not qualify as a skilled need and must be paired with a visit requiring another clinical skill.
+- **Longer-term exceptions to short-term skilled care:** Three clinical situations warrant ongoing skilled care rather than brief recovery-focused episodes: **chronic urinary catheter** management, **vitamin B12 injections** for pernicious anemia, and **maintenance therapy** designed to preserve current function or prevent clinical deterioration.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 63–64</p>
+
+### Effectiveness of home-based care models
+
+- **Updated home-based primary care (HBPC) synthesis:** A **2010–2020 systematic review** of HBPC confirmed reductions in hospital admissions, emergency department visits, hospital length of stay, and long-term care admissions (lowering overall costs), while also demonstrating **reduced caregiver burden** alongside better quality of life and care satisfaction.
+- **Visit intensity near the end of life:** In a longitudinal HBPC demonstration study (Independence at Home, pre-pandemic evaluation through 2019), total spending did not drop significantly overall compared with controls, but organizational delivery changes reduced costs in the **last 3 months of life**, and patients receiving the **highest frequency of primary care home visits** had the lowest expenditures in both the **last 3 and 6 months of life** through avoided emergency visits and hospitalizations.
+- **Hospital at Home mortality and satisfaction:** In a **2009 meta-analysis** cited by Ham's, Hospital at Home lowered **6-month mortality risk by 38%** compared with usual inpatient care while improving patient satisfaction and reducing costs.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 65–66</p>
+
 </div>

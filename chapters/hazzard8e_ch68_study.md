@@ -639,116 +639,153 @@ no: Match procedure to degenerative pain generator: consider lumbar ESI for radi
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
+
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-<h3 id="hams-ch32">Ham's chapter 32: Persistent Pain</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Ibuprofen and naproxen dosing</td><td>Lower ibuprofen maximum (p. 1063)</td><td>Ibuprofen <strong>400–800 mg</strong> every 6–8 hours up to <strong>3200 mg/day</strong>; naproxen <strong>220–500 mg</strong> twice daily (Ham's p. 322)</td></tr>
-<tr><td>Acetaminophen daily maximum</td><td>Allows <strong>4000 mg/day</strong>; <strong>2000 to 3000 mg</strong> in liver or alcohol risk (p. 1062)</td><td>Caps at <strong>3000 mg/day</strong> in older adults (Ham's p. 323)</td></tr>
-</tbody>
-</table>
-<p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Opioid safety and switching rules (From Ham's 8e, p. 323–325)</strong></p>
-<pre data-reader-metadata="hams-visual"><code class="language-flow">GFR &lt;50? (Ham's 8e, p. 323–324)
-yes: Avoid morphine; prefer hydromorphone (Ham's 8e, p. 323–324)
-no: Avoid meperidine; taper agonists before buprenorphine (Ham's 8e, p. 323–325)
-With all opioids: prescribe a stimulant or osmotic laxative and skip docusate (Ham's 8e, p. 325)</code></pre>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
-<figure><img src="hams8e_ch32_table-32-1_f775e48e.webp" alt="Table 32.1"><figcaption>Table 32.1 (Ham's p. 319)</figcaption></figure>
-<figure><img src="hams8e_ch32_figure-32-1_ebdb22f4.webp" alt="Figure 32.1"><figcaption>Figure 32.1 (Ham's p. 320)</figcaption></figure>
-<figure><img src="hams8e_ch32_table-32-2_3adf23fa.webp" alt="Table 32.2"><figcaption>Table 32.2 (Ham's p. 321)</figcaption></figure>
-<figure><img src="hams8e_ch32_table-32-3_9b213b9a.webp" alt="Table 32.3"><figcaption>Table 32.3 (Ham's p. 322)</figcaption></figure>
-<figure><img src="hams8e_ch32_table-32-3_a66cd4d9.webp" alt="Table 32.3"><figcaption>Table 32.3 (Ham's p. 323)</figcaption></figure>
-<figure><img src="hams8e_ch32_box-32-1_8a89868e.webp" alt="Box 32.1"><figcaption>Box 32.1 (Ham's p. 324)</figcaption></figure>
-<figure><img src="hams8e_ch32_table-32-4_7a2198ff.webp" alt="Table 32.4"><figcaption>Table 32.4 (Ham's p. 326)</figcaption></figure>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Burden and pain types · pp. 318–319</strong></p>
-<ul>
-<li>Individuals with persistent pain are five times more likely to have ongoing depression or anxiety.</li>
-<li>In individuals with dementia, persistent pain has been associated with acceleration in functional limitations and an increase in neuropsychiatric symptoms, including anxiety, aggression, and depression.</li>
-<li>Nociplastic pain (a more recent classification) is ‘pain that arises from altered nociception despite no clear evidence of actual or threatened tissue damage causing the activation of peripheral nociceptors or evidence for disease or lesion of the somatosensory system causing the pain.’</li>
-<li>It may be widespread, with nociceptive or neuropathic components, and associated with fatigue, mood changes, cognitive changes, and altered sleep.</li>
-<li>Examples of nociplastic pain include fibromyalgia, chronic regional pain syndrome, and irritable bowel syndrome.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Assessment · p. 320</strong></p>
-<ul>
-<li>For adults who can participate in a pain assessment, the Onset, Provocation, and Palliation; Quality; Region and Radiation; Severity; and Time (OPQRST) method (Table 32.2) is an easily conducted pain assessment method.</li>
-<li>This is best done with the adult using their own words rather than the clinician asking if it is sharp, stabbing, gnawing, etc. Region and Where is the pain?</li>
-<li>Understanding Assess the pain’s impact on quality of life, function, and activities of daily living.</li>
-<li>Assessment recommendations include regular observation of patient behavioral and activity changes and minimizing the reliance on objective signs such as vital signs.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>NSAIDs, corticosteroids and acetaminophen · pp. 321–323</strong></p>
-<ul>
-<li>Nonselective NSAIDs are on the Beers Criteria that recommend against scheduled short-term use if the patient is on a corticosteroid, antiplatelet, or anticoagulant.</li>
-<li>Dexamethasone is the preferred steroid in pain management and cancer-related pain secondary to its low mineralocorticoid effect and longer half-life.</li>
-<li>The suggested maximum daily dosing is 3000 mg, but may need further dose reductions in severe liver disease or in individuals with active alcohol misuse.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Topical agents · p. 322</strong></p>
-<ul>
-<li>Although systemic absorption of lidocaine could be dangerous, very little (less than 5%) is absorbed through topical agents.</li>
-<li>In a meta-analysis, topical lidocaine was the preferred agent for PHN.</li>
-<li>Meperidine(Demerol)Donotuseduetoincreasedriskofneuroexcitatorytoxicity(delirium,seizures) CodeineIncreasedconstipationandsedationcomparedtootheropioids.8%10%oftheCaucasianpopulationisunabletometabolizetomorphineforefficacy AdaptedfromInstituteforClinicalSystemsImprovement. Pain:Assessment,nonopioidtreatmentapproaches,andopioidmanagement. August2017.AccessedOctober2024.https://www. icsi.org/guideline/pain/;MarcumZA,DuncanNA,MakrisUE.Pharmacotherapiesingeriatricchronicpainmanagement. ClinGeriatrMed.2016;32(4):705724. common, but topical lidocaine gel (5%) may be more costeffective.</li>
-<li>Although widely used, there is limited evidence of its efficacy in other painful conditions.</li>
-<li>Through repeated applications or in high concentrations, TRPV1 is desensitized, resulting in decreased nociceptor function and, thus, decreased neuropathic pain.</li>
-<li>A high-strength formulation (8% capsaicin patch) approved for PHN is applied by a clinician, producing analgesic effects for up to 3 months.</li>
-<li>Topical NSAIDs (diclofenac and salicylate) are helpful for localized nociceptive pain, such as hand and knee osteoarthritis.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Before starting an opioid · p. 324</strong></p>
-<ul>
-<li>The Opioid Risk Tool-Revised is one easily implemented option.</li>
-<li>A coprescription for naloxone is recommended, especially in any individual with a current or history of substance use disorder, on high-dose opioids (typically greater than 50 mg oral morphine equivalence), at increased risk of overdose (such as frail older adults or those with organ dysfunction), or with safety risks in the home (presence of young children or family members with substance use in the home).</li>
-<li>Lipophilic medications, such as fentanyl, codeine, and methadone, can have an increased volume of distribution, leading to decreased plasma concentrations and longer medication half-life. In contrast, hydrophilic opioids such as morphine, oxycodone, and hydromorphone may have a reduced volume of distribution, leading to higher plasma concentrations.</li>
-<li>Given the pharmacokinetic changes that can affect a drug’s onset of action or its rate of elimination, clinicians should initiate opioid therapy with an immediate-release opioid at the lowest effective dose and closely monitor for adverse effects.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Choosing an opioid · pp. 322–325</strong></p>
-<ul>
-<li>Hydromorphone 2 mg q2-6h Potent opioid (4× more potent than morphine).</li>
-<li>While morphine is one of the most studied and cost-effective opioids, its renal excretion produces two primary metabolites, morphine-3-glucuronide and morphine-6-glucuronide, that can quickly accumulate, leading to toxicity in those with impaired renal function.</li>
-<li>Should only be prescribed with the collaboration of a pain management or palliative care specialist readily available; lowest dose in a pill formulation is 15 mg, although often a 7.5 mg dose is utilized when patients are opioid naive; avoid in renal insufficiency or failure; no universal agreement on a GFR or creatinine clearance cutoff, but most use caution when prescribing morphine to patients with a GFR of less than 50 acetaminophen, extended release, or solution seizure threshold; may interact with other serotonergic drugs to cause serotonin syndrome.</li>
-<li>Hydromorphone, a semisynthetic opioid that is more lipophilic and potent than morphine, is a preferred opioid option in patients with renal or liver impairment.</li>
-<li>Available in extended-release form for daily use and in combination with acetaminophen; max 400 mg per day, 300 mg in older adults Opioidsarecontrolledsubstances;usethelowestdosepossibleinolderadults. Sideeffectsforallopioidsincludeconstipation,drowsiness,confusion,nausea,pruritus,respiratorydepression, abuse,andlong-termdependency;opioidriskassessmentandmanagementarerecommended.</li>
-<li>Unlike most opioids, it is a prodrug and requires additional metabolism to produce analgesia. Tramadol has many drug interactions (metabolism through CYP2D6) and blocks serotonin and norepinephrine, thus increasing the risk of serotonin syndrome.</li>
-<li>Persistent pain, especially cancer pain, should generally be treated with extended-release or long-acting formulations after an initial trial of an immediate-release opioid.</li>
-<li>Most extended-release opioids should only be prescribed to patients who are opioid tolerant (utilizing at least 60 mg of oral morphine daily, 30 mg of oral oxycodone daily, or 8 mg of hydromorphone daily).</li>
-<li>Buprenorphine is a unique opioid primarily utilized for the treatment of opioid use disorder, but it is recommended as a first-line analgesic.</li>
-<li>Buprenorphine has a ceiling effect on respiratory depression compared to other full-agonist opioids.</li>
-<li>Additional advantages include its relative safety profile in renal failure and mild to moderate hepatic impairment.</li>
-<li>Because its pharmacokinetics are not impacted by age, it does not require dose adjustments in older adults like most other opioids.</li>
-<li>They can be safely utilized starting at low doses in older adults who are opioid naive or on oral morphine equivalent daily doses not exceeding 80 and 160 mg, respectively.</li>
-<li>Partial agonist—decreased risk for respiratory depression Changed every 3 days; cannot be used in opioid-naive patients (taking less than 60 mg morphine equivalent) Hydrocodone 5 mg q6h Often combined with nonopioid analgesics, which limits the total dose per day.</li>
-<li>Fentanyl is a semisynthetic opioid that is up to 100 times more potent than morphine.</li>
-<li>It is available as a transdermal patch that can provide adequate long-term analgesia for up to 72 hours.</li>
-<li>Because the transdermal patch requires adequate adipose tissue to distribute the drug, it should be used cautiously in cachectic older adults due to the unpredictable absorption.</li>
-<li>Heat exposure should also be avoided near the patch, and thus, individuals should be cautioned not to utilize heating pads or warm compresses over the patch.</li>
-<li>Fentanyl patches are not appropriate for individuals who are opioid naive, in acute pain, or experiencing pain that is rapidly changing. It can lead to serotonin syndrome, particularly if combined with selective serotonin reuptake inhibitors (SSRIs), serotonin-norepinephrine reuptake inhibitors (SNRIs), or tricyclic antidepressants (TCAs).</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Opioid adverse effects · p. 325</strong></p>
-<ul>
-<li>Individuals never develop tolerance to an opioid’s impact on bowel function, requiring ongoing assessment.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Adjuvant analgesics · pp. 322–326</strong></p>
-<ul>
-<li>Pregabalin has a much higher bioavailability (&gt;90%) compared to gabapentin (30%–60%).</li>
-<li>Because pregabalin is more potent than gabapentin, clinicians should use a 1:6 conversion when rotating a patient from gabapentin to pre-gabalin.</li>
-<li>An adequate trial at a therapeutic dose is approximately 4 weeks.</li>
-<li>Pregabalin 50–75 mg two to three times daily to start. Up to 200 mg three times daily Drowsiness, dizziness, fatigue, nausea, sedation, edema, weight gain; renally excreted, so reduce dose in renal failure.</li>
-<li>Serotonergic properties in dosages below 150 mg per day; mixed serotonergic and noradrenergic properties in dosages above 150 mg per day.</li>
-<li>Caution serotonin syndrome if concurrent use of an SSRI SSRIs have not demonstrated efficacy in pain management.</li>
-<li>Antidepressants SNRIs, including duloxetine and venlafaxine, represent additional neuropathic agents with the most robust evidence for duloxetine.</li>
-<li>It may be helpful to recommend dosing at bedtime to minimize the risk of sedation. Time to efficacy may be 4 to 6 weeks.</li>
-<li>While cyclobenzaprine is a commonly used agent, it has anticholinergic properties and is a tricyclic agent, so it should be avoided in older adults.</li>
-<li>The preferred long-term agents for muscle spasms are baclofen and tizanidine, but they should still be used cautiously in older adults.</li>
-<li>Baclofen can cause withdrawal symptoms if tapered too rapidly. Tizanidine tends to be better tolerated but can cause orthostatic hypotension.</li>
-<li>Thus, clinicians cannot prescribe and monitor responses.</li>
-<li>It has demonstrated mixed results on efficacy in relieving persistent pain in older adults, although it has minimal psychoactive effects that would otherwise limit its use.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Nonpharmacologic and interventional treatment · pp. 326–327</strong></p>
-<ul>
-<li>Psychological methods such as cognitive behavioral therapy were associated with reduced pain, catastrophizing beliefs, and improved self-efficacy for managing pain in a systematic review of more than 2600 older adults.</li>
-<li>Although the result was inconclusive, there were some potential benefits when the intervention was clinician-led (rather than by audio/video) for at least 5 minutes.</li>
-<li>Aquatic therapy has long-term benefits, particularly for those with persistent low back pain.</li>
-<li>Epidural steroid injection for lumbosacral radicular pain is a frequently performed intervention that may have short-term efficacy and may delay surgery, but lacks long-term efficacy.</li>
-<li>For example, visceral pain may be treated with sympathetic nerve blocks to the celiac plexus, lumbar sympathetic, superior hypogastric, and stellate ganglion areas.</li>
-<li>Epidural and intrathecal drug delivery systems are additional therapies to consider for persistent pain, including in difficult-to-control noncancer pain.</li>
-<li>These joint or trigger point injections may be performed in the primary care setting.</li>
-</ul>
+
+### Epidemiology, classification, and mechanisms of pain
+
+- **Psychiatric and dementia burden:** Older adults with persistent pain are **five times** more likely to have ongoing depression or anxiety. In people with dementia, persistent pain is associated with accelerated functional decline and increased neuropsychiatric symptoms (anxiety, aggression, and depression).
+- **Somatic vs visceral nociceptive pain:** **Somatic** pain (bone, joints, skin, muscle, connective tissue) is typically well localized and described as aching or throbbing. **Visceral** pain (liver, pancreas, GI tract) is usually poorly localized—except when tied to tumor burden—and described as cramping.
+- **Nociplastic pain (third mechanistic category):** Newer IASP terminology defines **nociplastic pain** as pain arising from altered nociception despite no clear evidence of tissue damage activating peripheral nociceptors or a somatosensory system lesion. It may be widespread, overlap with nociceptive or neuropathic features, and accompany fatigue, mood or cognitive changes, and sleep disturbance; examples include **fibromyalgia**, **complex regional pain syndrome**, and **irritable bowel syndrome**.
+
+**Classification of persistent pain**
+
+| Classification | Common examples | Clinical descriptors and findings | Treatment options |
+| --- | --- | --- | --- |
+| **Nociceptive: musculoskeletal** | Low back pain, degenerative joint disease, fibromyalgia | Descriptors: soreness, stiffness, aching, dull pain, worse with movement. Findings: tenderness, pain to palpation, occasional joint deformity or weakness | Acetaminophen, NSAIDs, SNRIs, topical agents; muscle relaxants or opioids if unresponsive and benefits outweigh risks |
+| **Nociceptive: inflammatory** | Infection, tendinitis, temporomandibular joint disorder, rheumatoid arthritis | Descriptors: sharp, progressive pain. Findings: erythema, edema, localized pain | Treat underlying disease; acetaminophen, NSAIDs, corticosteroids, topical agents |
+| **Nociceptive: visceral** | Irritable bowel syndrome, endometriosis, chronic pancreatitis, chronic angina | Descriptors: often difficult to localize. Findings: depend on site and underlying pathology | Treat underlying pathology; etiology-directed analgesics; may need combined nociceptive and neuropathic agents |
+| **Neuropathic** | Diabetic neuropathy, sciatica, postherpetic neuralgia, phantom limb pain, spinal cord injury, multiple sclerosis, post-stroke pain | Descriptors: burning, stinging, pins and needles, numbness. Findings: allodynia, hyperalgesia, nerve-root distribution pain or weakness | Anticonvulsants (pregabalin, gabapentin), antidepressants (SNRIs, TCAs), topical anesthetics, methadone (if an opioid is necessary) |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 318–319</p>
+
+### Pain assessment, examination, and rating scales
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Visual Analog Scale (VAS)** | Advises **avoiding** the 100-mm VAS in older adults due to high failure rates and poor reliability | Notes that **VAS** and **Wong-Baker FACES** remain widely used for ease of administration, while cautioning that unidimensional tools measure only pain severity |
+
+- **Nonverbal and dementia assessment:** Emphasize regular observation of behavioral and activity changes rather than relying on objective physiologic markers such as **vital signs**, and pair tools like PAINAD with care-partner and staff reports.
+- **OPQRSTU structured history:** For communicative older adults, Ham's adds the **OPQRSTU** framework, emphasizing open-ended quality questions in the patient's own words instead of suggesting descriptors like "sharp" or "stabbing."
+
+**OPQRSTU pain assessment framework**
+
+| Characteristic | Assessment prompts and clinical notes |
+| --- | --- |
+| **Onset** | Differentiate acute vs persistent pain; ask whether it followed a sudden injury or event |
+| **Provoking and palliating** | Ask what brings on the pain, makes it worse, or relieves it |
+| **Quality** | Ask the patient to describe the pain in their own words rather than prompting terms (sharp, stabbing, gnawing) |
+| **Region and radiation** | Identify where the pain sits, whether it radiates, and whether its location changes |
+| **Severity** | Rate with a pain scale now, yesterday, over the past week, and after medication |
+| **Timing** | Determine whether pain is constant, intermittent, or persistent and when it intensifies |
+| **Understanding** | Assess impact on quality of life, function, and activities of daily living |
+
+<figure><img src="hams8e_ch32_figure-32-1_ebdb22f4.webp" alt="Figure 32.1"><figcaption>Pain intensity scales used in older patients: faces scale and visual analog scales (Ham's 8e, Fig. 32.1, p. 320)</figcaption></figure>
+
+<p class="section-sources">Sources: Ham's 8e, pp. 320–321</p>
+
+### Aging pharmacokinetics, opioids, and perioperative pain
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Opioid daily MME thresholds** | Weigh risks above **50 MME/day** and avoid exceeding **90 MME/day** | Highlights the updated **2022 CDC guideline**, which removed rigid dose and duration limits in favor of individualized pain and function goals (still advising naloxone above **50 MME/day**) |
+| **Buprenorphine role** | Lists buprenorphine among strong opioids without naming it first-line | Recommends **buprenorphine** as a **first-line analgesic**; low-dose transdermal patch and transmucosal film can start safely in opioid-naive older adults (or up to **80** and **160 mg/day** oral morphine equivalents, respectively) |
+| **Codeine** | Lists codeine 15–60 mg q4h as a weak opioid | Advises **avoiding codeine** due to excess constipation and sedation, non-metabolism in up to **10%** (CYP2D6 deficiency), and toxicity in rapid metabolizers |
+
+- **Lipophilic vs hydrophilic opioid distribution:** Higher body fat expands the volume of distribution of **lipophilic opioids** (**fentanyl, codeine, methadone**), lowering plasma levels but prolonging half-life. Lower lean mass and total body water reduce the volume of distribution of **hydrophilic opioids** (**morphine, oxycodone, hydromorphone**), raising plasma concentrations.
+- **Universal precautions before starting opioids:** Complete a comprehensive pain assessment, screen misuse risk (e.g., **Opioid Risk Tool-Revised**), obtain informed consent with a documented treatment agreement and functional goals, review the prescription monitoring program, obtain a urine drug screen, educate the patient and coprescribe **naloxone**, and continually reassess analgesic benefit vs harm. Coprescribe **naloxone** especially with current or prior substance use disorder, doses **>50 MME/day**, frailty or organ dysfunction, or household overdose risks (young children or family members with substance use).
+
+<p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Opioid selection and safety rules (From Ham's 8e, pp. 323–325)</strong></p>
+<pre data-reader-metadata="hams-visual"><code class="language-flow">Check renal function before choosing an opioid: GFR &lt;50 mL/min?
+yes: Avoid morphine (active M3G/M6G metabolite accumulation); prefer hydromorphone or buprenorphine
+no: Avoid meperidine and codeine; initiate lowest-dose immediate-release opioid or low-dose buprenorphine patch/film
+With all opioids: start a daily stimulant or osmotic laxative (skip docusate) and coprescribe naloxone if &gt;50 MME/day or high overdose risk</code></pre>
+
+- **Opioid selection nuances:**
+  - **Morphine:** Active renally cleared metabolites (**morphine-3-glucuronide** and **morphine-6-glucuronide**) accumulate rapidly in renal impairment; avoid or use caution below **GFR <50 mL/min** (lowest pill is 15 mg, often split to 7.5 mg in opioid-naive adults).
+  - **Hydromorphone:** Roughly **4×** more potent than morphine, more lipophilic, and a preferred option in **renal or hepatic impairment**.
+  - **Oxycodone and tramadol:** Oxycodone may be poorly tolerated in renal impairment and warrants caution when misuse risk is high. **Tramadol** is a **CYP2D6** prodrug with substantial drug interactions and serotonin/norepinephrine reuptake inhibition (serotonin syndrome risk). **Avoid meperidine** outright because of neuroexcitatory delirium and seizures.
+  - **Methadone:** Acts as an **NMDA antagonist** and serotonin-norepinephrine reuptake inhibitor (useful in neuropathic pain) and is usable in renal impairment, but its variable half-life (**12–190 hours**) requires titrating no faster than every **5 days**, dosing **q6–12h** for analgesia (vs 24 h for craving), obtaining a baseline **ECG** (QT prolongation / torsades de pointes), adjusting in severe hepatic impairment, and collaborating with a pain or palliative specialist.
+  - **Buprenorphine:** High-affinity partial μ-agonist with a **ceiling effect on respiratory depression** (without an analgesic ceiling), less constipation, fatigue, and tolerance, κ-receptor inverse agonism (may help depression without serotonin syndrome), safety in renal failure and mild-to-moderate hepatic impairment, and age-independent pharmacokinetics requiring no routine age adjustment. Transdermal, buccal, and off-label sublingual options (for opioid-tolerant adults) help patients with dysphagia; patches may occasionally need changing **q5d** for end-of-dose failure.
+  - **Transdermal fentanyl:** Up to **100×** more potent than morphine; requires adequate adipose tissue (unpredictable absorption in **cachectic** older adults), must never be exposed to **heating pads or warm compresses**, may need changing **q48h** for end-of-dose failure, is inappropriate for acute or rapidly changing pain, and can precipitate **serotonin syndrome** with SSRIs, SNRIs, or TCAs.
+- **Opioid-induced constipation:** Patients **never develop tolerance** to opioid bowel effects. Always start a standing **stimulant** (e.g., senna 8.6 mg daily, titrated up to 8 tablets/day) and/or **osmotic laxative**; **docusate sodium is ineffective** for opioid-induced constipation.
+
+**Opioid side effects, duration, and management**
+
+| Opioid side effect | Typical duration | Management |
+| --- | --- | --- |
+| **Nausea** | 3–7 days | Adequate fluids, physical activity, D2 antagonists (haloperidol, prochlorperazine, chlorpromazine) or 5-HT3 antagonists (ondansetron) |
+| **Constipation** | Indefinite | Daily stimulant laxatives (senna, bisacodyl) and/or osmotic laxatives (PEG, lactulose, milk of magnesia, magnesium citrate) |
+| **Pruritus** | 7–10 days | Opioid rotation if persistent |
+| **Confusion / delirium** | Metabolic changes | Evaluate for underlying pathology |
+| **Drowsiness / sedation** | 2–3 days | Opioid rotation and/or dose reduction |
+| **Opioid-induced respiratory depression** | Can occur after initiation, dose increase, or due to comorbidities | Severe adverse event (not a side effect): naloxone nasal spray and immediate medical attention |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 322–326</p>
+
+### Nonopioid analgesics and coanalgesic adjuvants
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Acetaminophen daily ceiling** | Allows **4,000 mg/day** (**2,000–3,000 mg/day** in hepatic impairment or alcohol use) | Suggests **3,000 mg/day** maximum in older adults (lower in severe liver disease or active alcohol misuse); Table 32.3 still lists up to 1,000 mg q6h |
+| **Ibuprofen daily maximum** | Caps ibuprofen at **≤2,400 mg/day** | Table 32.3 lists ibuprofen **400–800 mg q6–8h**, max **3,200 mg/day** (with caution in older adults) |
+| **Pregabalin dosing** | Lists **25 mg** at bedtime up to **75 mg 3×/day** | Table 32.3 lists **50–75 mg 2–3×/day** to start, up to **200 mg 3×/day** |
+
+- **NSAIDs and corticosteroids:** In a cardiovascular safety network meta-analysis, **naproxen** was the least harmful NSAID; **celecoxib** is preferred when an oral NSAID is needed because of lower GI toxicity. Per Beers Criteria, avoid scheduled short-term nonselective NSAIDs with corticosteroids, antiplatelets, or anticoagulants, and never combine systemic NSAIDs with corticosteroids. **Dexamethasone** is the preferred corticosteroid for pain and cancer-related pain (minimal mineralocorticoid effect, long half-life); keep courses short in frail older adults unless palliative goals outweigh steroid harms.
+- **Topical agents:**
+  - **Lidocaine:** Less than **5%** is absorbed systemically. A network meta-analysis ranked topical lidocaine the preferred topical therapy for **postherpetic neuralgia (PHN)** (up to **3** 5% patches simultaneously, **12 h on / 12 h off**; 5% gel may be more cost-effective; 4% patch OTC), though evidence in other pain syndromes is limited.
+  - **Capsaicin:** Low-strength gel (0.025% or 0.075%, 3–4×/day) takes **4–6 weeks** of regular use to desensitize TRPV1; a clinician-applied **8% capsaicin patch** approved for PHN relieves pain for up to **3 months** and may help chemotherapy-induced peripheral neuropathy.
+  - **Topical NSAIDs:** Diclofenac (1%/3% gel, 5% solution) and topical salicylate help localized hand/knee OA and acute strains/sprains, though partial absorption still warrants caution in severe renal insufficiency.
+- **Gabapentinoids, SNRIs, muscle relaxants, and cannabinoids:**
+  - **Pregabalin vs gabapentin:** Pregabalin has much higher bioavailability (**>90%** vs **30%–60%** for gabapentin); use a **1:6** dose conversion when rotating from gabapentin to pregabalin, and allow **~4 weeks** at a therapeutic dose for an adequate trial.
+  - **SNRIs:** **Duloxetine** has the strongest neuropathic pain evidence (take with food to curb nausea; watch for hyponatremia). **Venlafaxine** is primarily serotonergic below **150 mg/day** and adds noradrenergic activity above **150 mg/day** (max **225 mg/day**). Bedtime dosing may reduce daytime sedation; allow **4–6 weeks** for efficacy.
+  - **Muscle relaxants:** Distinguish **spasticity** (upper motor neuron disorders such as stroke, MS, TBI) from **muscle spasms** (fibromyalgia, sciatica, spinal stenosis). If a long-term agent is needed, **baclofen** (taper slowly to avoid withdrawal) and **tizanidine** (often better tolerated, but risks orthostatic hypotension) are preferred cautiously over cyclobenzaprine (anticholinergic tricyclic—avoid).
+  - **Cannabis and CBD:** Evidence for cannabis in persistent pain remains uncertain and limited to neuropathic pain, with wide variability in THC content across products. **Cannabidiol (CBD)** oil has minimal psychoactive effects but mixed evidence in older adults.
+
+**Commonly used analgesics in older adults**
+
+| Class | Medication | Dosage | Key considerations |
+| --- | --- | --- | --- |
+| **NSAID** | **Ibuprofen** | 400–800 mg PO q6–8h; max 3,200 mg/day | GI, renal, and cardiac adverse effects; use cautiously in older adults |
+| **NSAID** | **Naproxen** | 220–500 mg twice daily | GI, renal, and cardiac adverse effects; use cautiously in older adults |
+| **NSAID (COX-2)** | **Celecoxib** | 100–200 mg daily to twice daily | Preferred oral NSAID in older adults requiring one (less GI toxicity) |
+| **Nonopioid** | **Acetaminophen** | 1,000 mg 3×/day, up to 1,000 mg q6h | First choice for mild-to-moderate musculoskeletal pain; caution in hepatic dysfunction (text suggests 3,000 mg/day max) |
+| **Topical** | **Diclofenac (1%, 3% gel; 5% solution)** | Apply gel up to 4×/day | Safer than oral NSAIDs but still absorbed; caution in severe renal insufficiency (1% OTC) |
+| **Topical** | **Lidocaine 5% patch** | Up to 3 patches to intact skin simultaneously, 12 h on / 12 h off | Indicated for PHN; used daily or PRN in other neuropathic pain (4% patch OTC) |
+| **Topical** | **Capsaicin** | 0.025% or 0.075% gel to intact skin 3–4×/day | Burning of skin/eyes/airway; needs 4–6 weeks of regular use, then daily maintenance (OTC) |
+| **Anticonvulsant** | **Gabapentin** | 100–300 mg at bedtime; increase by 100–300 mg q3d up to 1,800–3,600 mg/day in 3 divided doses | Drowsiness, dizziness, fatigue, nausea, edema, weight gain; renally cleared (reduce in renal failure) |
+| **Anticonvulsant** | **Pregabalin** | 50–75 mg 2–3×/day to start; up to 200 mg 3×/day | Drowsiness, dizziness, fatigue, nausea, sedation, edema, weight gain; renally cleared (reduce in renal failure) |
+| **Antidepressant (SNRI)** | **Duloxetine** | Start 20–30 mg/day; increase to 60 mg/day with food if tolerated | Nausea (take with food), dry mouth, constipation, dizziness, insomnia, hyponatremia; serotonin syndrome caution with SSRIs |
+| **Antidepressant (SNRI)** | **Venlafaxine** | Start 37.5 mg/day; increase weekly to max 225 mg/day | Headache, nausea, sweating, sedation, hypertension, seizures; serotonergic <150 mg/day, mixed >150 mg/day; serotonin syndrome caution with SSRIs |
+| **Opioid** | **Buprenorphine patch** | 5 mcg/h q7d (may need q5d for end-of-dose failure) | Partial agonist; reduced risk of respiratory depression |
+| **Opioid** | **Fentanyl patch** | 12.5–25 mcg/h q3d (may need q48h for end-of-dose failure) | Cannot use in opioid-naive patients (<60 mg/day oral morphine equivalent) |
+| **Opioid** | **Hydrocodone** | 5 mg q6h | Often combined with nonopioids, limiting total daily dose |
+| **Opioid** | **Hydromorphone** | 2 mg q2–6h | Potent opioid (4× morphine); good option in renal dysfunction |
+| **Opioid** | **Methadone** | 2.5 mg q6–12h | Highly variable half-life (toxicity risk); may help neuropathic pain; prescribe only with pain or palliative specialist |
+| **Opioid** | **Morphine** | 7.5 mg q2–6h | Lowest pill is 15 mg (7.5 mg often used if opioid-naive); avoid in renal insufficiency/failure (caution if GFR <50) |
+| **Opioid** | **Oxycodone** | 5 mg q4–6h | Available as short-acting single agent, acetaminophen combination, ER, or oral solution |
+| **Opioid** | **Tramadol** | 50 mg q4–6h; max 400 mg/day (300 mg/day in older adults) | Weak opioid plus serotonergic/noradrenergic activity; lowers seizure threshold; serotonin syndrome risk; available ER and with acetaminophen |
+| **Opioid (avoid)** | **Meperidine** | Do not use | High risk of neuroexcitatory toxicity (delirium, seizures) |
+| **Opioid (avoid)** | **Codeine** | Not recommended | Excess constipation and sedation; 8%–10% of Caucasian adults cannot metabolize it to morphine |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 321–326</p>
+
+### Interventional procedures and behavioral therapies
+
+- **Psychological and movement therapies:** A systematic review of **>2,600 older adults** linked psychological therapies such as **CBT** to lower pain, less catastrophizing, and improved self-efficacy, though frequent clinician visits limit primary-care availability. A review of brief **30-minute mindfulness-based interventions** in primary care was inconclusive overall, with possible benefit when **clinician-led for ≥5 minutes** (rather than audio/video). **Aquatic therapy** offers long-term benefit specifically in **persistent low back pain**.
+- **Complementary therapies:** Evidence for acupuncture, homeopathy, and naturopathy in controlled studies is mixed or limited; avoid disparaging them when patients report relief, but confirm safety and ensure evidence-based care is not abandoned.
+- **Interventional options:**
+  - **Epidural steroid injection** for lumbosacral radicular pain may provide short-term relief and **delay surgery**, but lacks long-term efficacy.
+  - **Sympathetic nerve blocks** (**celiac plexus, lumbar sympathetic, superior hypogastric, stellate ganglion**) can treat refractory visceral pain, while **somatic blocks** (**brachial plexus, paravertebral**) target focal pain.
+  - **Epidural and intrathecal drug delivery systems** are options for difficult-to-control chronic pain, including refractory **noncancer pain**.
+  - **Joint and trigger point injections** (local anesthetic or corticosteroid) for localized nociceptive pain can be performed directly in primary care.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 326–327</p>
+
 </div>

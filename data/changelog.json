@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v606",
+      "date": "2026-12-10",
+      "changes": [
+        "Ham's notes rewritten as study notes with clean tables"
+      ]
+    },
+    {
       "version": "v605",
       "date": "2026-12-10",
       "changes": [
