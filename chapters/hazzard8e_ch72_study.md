@@ -50,7 +50,7 @@ Under Israel's Legal Capacity and Guardianship Law (1962), adults age 18 years o
 
 A medical-only power of attorney not deposited with the Administrator General stays valid for 1 year. It remains active if invoked within that year. For urgent hospital care, clinicians may temporarily rely on the document and proxy commitment. Formal confirmation usually takes 3 to 5 business days.
 
-<p class="section-sources">Sources: <a href="?chapter=72#p1097">Hazzard p. 1097–1099</a>; <a href="?chapter=10#p151">Ch. 10 p. 151–153</a>; Harrison 22e, p. 70–71; Legal Capacity and Guardianship Law (1962) &amp; Ministry of Health/Administrator General Joint Directive (2023)</p>
+<p class="section-sources">Sources: <a href="?chapter=72#p1097">Hazzard p. 1097–1099</a>; <a href="?chapter=10#p151">Ch. 10 p. 151–153</a></p>
 
 ## Moral distress and moral residue
 
@@ -121,7 +121,7 @@ Structured communication improves difficult conversations. The six-step **SPIKES
 
 <div hidden data-study-aid="SPIKES bad news protocol" data-reader-metadata="study-aid"></div>
 
-<p class="section-sources">Sources: <a href="?chapter=72#p1101">Hazzard p. 1101–1102</a>; <a href="?chapter=10#p152">Ch. 10 p. 152</a>; <a href="?chapter=81#p1264">Ch. 81 p. 1264</a>; Harrison 22e, p. 77</p>
+<p class="section-sources">Sources: <a href="?chapter=72#p1101">Hazzard p. 1101–1102</a>; <a href="?chapter=10#p152">Ch. 10 p. 152</a>; <a href="?chapter=81#p1264">Ch. 81 p. 1264</a></p>
 
 ## Decision-making in chronic and advanced illness
 
@@ -158,7 +158,7 @@ Even when competent patients decline life prolongation, clinicians reasonably ur
 
 <div hidden data-study-aid="CASES framework and surrogacy" data-reader-metadata="study-aid"></div>
 
-<p class="section-sources">Sources: <a href="?chapter=72#p1098">Hazzard p. 1098, 1102–1103</a>; <a href="?chapter=59#p916">Ch. 59 p. 916</a>; <a href="?chapter=83#p1294">Ch. 83 p. 1294, 1296–1297</a>; Harrison 22e, p. 88–89; Israeli Dying Patient Act (2005) &amp; Israel Medical Association guidance on ICD deactivation (2020)</p>
+<p class="section-sources">Sources: <a href="?chapter=72#p1098">Hazzard p. 1098, 1102–1103</a>; <a href="?chapter=59#p916">Ch. 59 p. 916</a>; <a href="?chapter=83#p1294">Ch. 83 p. 1294, 1296–1297</a></p>
 
 ## Managing refractory suffering near the end of life
 
@@ -207,7 +207,7 @@ A patient asking about PAD invites exploring unbearable suffering and fears of d
 
 <div hidden data-study-aid="Palliative sedation and VSED" data-reader-metadata="study-aid"></div>
 
-<p class="section-sources">Sources: <a href="?chapter=72#p1098">Hazzard p. 1098, 1104–1106</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10865771/">EAPC Palliative Sedation Framework, Palliat Med 2024</a>; <a href="https://me.health.gov.il/older-adult/services-rights/before-saying-goodbye/euthanasia/">Israeli Ministry of Health</a>; Harrison 22e, Table 13-8, p. 89–90</p>
+<p class="section-sources">Sources: <a href="?chapter=72#p1098">Hazzard p. 1098, 1104–1106</a></p>
 
 ## Balancing autonomy with safety: driving, firearms, and long-term care
 
@@ -245,7 +245,7 @@ Facilities must also evaluate the proposed partner's cognition, awareness of wis
 
 <div hidden data-study-aid="Safety consent and triage" data-reader-metadata="study-aid"></div>
 
-<p class="section-sources">Sources: <a href="?chapter=72#p1106">Hazzard p. 1106–1109</a>; <a href="?chapter=37#p549">Ch. 37 p. 549</a>; Traffic Ordinance section 12B &amp; Israeli Ministry of Health Circular 6/2023</p>
+<p class="section-sources">Sources: <a href="?chapter=72#p1106">Hazzard p. 1106–1109</a>; <a href="?chapter=37#p549">Ch. 37 p. 549</a></p>
 
 ## Resource allocation and ageism
 
@@ -272,7 +272,7 @@ During COVID-19, the **Israel Ad Hoc COVID-19 Committee** issued crisis triage g
 | **Priority order** | Prioritize severely ill patients likely to survive only if ventilated, followed by those whose survival rises substantially with treatment; withhold ICU/ventilation when prognosis is poor even if treated (providing active palliative care) |
 | **Upstream preparation** | Encourage advance directives or enduring power of attorney in advance; if home pulse oximetry is unavailable for dyspnea, a respiratory rate over 20 breaths/min suggests worsening |
 
-<p class="section-sources">Sources: <a href="?chapter=72#p1098">Hazzard p. 1098, 1109–1110</a>; Harrison 22e, p. 72; Clarfield et al. J Am Geriatr Soc 2020;68:1370–1375</p>
+<p class="section-sources">Sources: <a href="?chapter=72#p1098">Hazzard p. 1098, 1109–1110</a></p>
 
 ## Book quirks
 
@@ -299,8 +299,6 @@ During COVID-19, the **Israel Ad Hoc COVID-19 Committee** issued crisis triage g
 ## Israeli context
 
 ### Israel Ad Hoc COVID-19 Committee Guidelines for Older Persons (2020) — not from Hazzard
-
-*Not from Hazzard — Source: Clarfield AM, Dwolatzky T, Brill S, Press Y, Glick S, Shvartzman P, Doron I. Israel Ad Hoc COVID-19 Committee: Guidelines for Care of Older Persons During a Pandemic. J Am Geriatr Soc. 2020;68(7):1370–1375.*
 
 Convene triage protocols **only** during an overwhelming crisis when intensive care unit (ICU) and mechanical ventilator demand far exceeds supply; otherwise usual care applies (Clarfield et al. 2020, pp. 1371–1372). Upstream, support quarantined older adults' basic needs, urge adults with non-COVID emergencies (chest pain, stroke) to call an ambulance, monitor home dyspnea (if pulse oximetry is unavailable, a **respiratory rate greater than 20 breaths per minute** suggests worsening), and encourage advance directives or continuing powers of attorney under Israeli law, accompanying transfers (pp. 1371–1373).
 
@@ -407,8 +405,6 @@ In <strong>secular bioethics</strong>, withholding and withdrawing are <strong>e
 <strong>An interdisciplinary triage committee removed from bedside care</strong> decides (with retrospective review); under scarcity, justice outweighs autonomy, while advance care planning preserves autonomy. (<a href="?chapter=72#p1109">pp. 1109–1110</a>)
 
 </details>
-
-
 
 <details class="study-self-check" data-check-key="72s:recall-9"><summary>What are the four elements of decision-specific capacity, and can a single cognitive cutoff score establish incapacity?</summary>
 

@@ -70,8 +70,6 @@ homeostenosis, in the form of diminished capacity to respond to varied challenge
 
 ![Figure 39-1](hazzard8e_ch39_figure-39-1_p577.webp)
 
-*Figure 39-1, printed p. 577.*
-
 <a id="p578"></a>**[p. 578]**
 
 mediators of SNS function (eg, norepinephrine), stress (eg, cortisol), and inflammation (eg, interleukin [IL]-6) are elevated with healthy aging and even more so in the context of frailty, multiple morbidity, and disability. Moreover, poststimulation increases in these mediators tend to be higher and remain for a longer period of time in older adults.
@@ -148,8 +146,6 @@ As discussed earlier, under normal basal conditions, many older adults are able 
 
 ![Table 39-1](hazzard8e_ch39_table-39-1_p581.webp)
 
-*Table 39-1, printed p. 581.*
-
 to effectively respond to specific homeostatic challenges in terms of the most relevant biomarkers or physiologic measurements. However, it must also be noted that aging may influence some of these measurements under basal conditions. Note that some of these topics are discussed in greater detail in chapters addressing specific organ systems (see Table 39-1). Finally, when evaluating the information provided in Table 39-1 and Figure 39-1, several overarching principles must be kept in mind. First, while animal studies largely support results of human research, occasional species-specific differences have been noted. Thus, all summary findings in Table 39-1 are based on human research. Second, most of the changes reported in Table 39-1 can be attributed to normal or “usual” aging, with common geriatric illnesses often enhancing such vulnerabilities. In many cases, it remains unknown whether individuals who age particularly well or successfully also exhibit some or all of these changes.
 
 ### “Fight or Flight Response”
@@ -178,8 +174,6 @@ A large number of potentially reversible factors also need to be considered (Tab
 
 ![Table 39-2](hazzard8e_ch39_table-39-2_p583.webp)
 
-*Table 39-2, printed p. 583.*
-
 become hypothermic even without exposure to extremely cold temperatures. Thus, a high index of suspicion is essential, as is a thermometer capable of recording very low temperatures. Clinical features vary with the severity of hypothermia and are summarized in Table 39-3. Challenging the diagnosis is the nonspecific nature of these symptoms and signs, combined with the finding that some hypothermic older patients may not complain of feeling cold and may not shiver. Individuals who have survived early cardiovascular complications of severe hypothermia are at risk for pneumonia, aspiration, pulmonary edema, pancreatitis, gastrointestinal hemorrhage, acute renal failure, and intravascular thrombosis. Common electrocardiogram (ECG) changes with hypothermia are listed in Table 39-4. Abnormal J (Osborne) *[sic — the eponym is Osborn (J or Osborn wave), Harrison 22e, p. 3770]* waves are relatively specific to hypothermia and disappear as temperature returns to normal. Finally, individuals who present with hypothermia may have underlying severe hypothyroidism (myxedema coma, see Chapter 98) as a cause of the hypothermia, so thyroid stimulating hormone (TSH) measurement is mandatory. A history of previous thyroid disease or a surgical scar in the thyroid region may provide the only clues.
 
 **Management**
@@ -188,13 +182,9 @@ become hypothermic even without exposure to extremely cold temperatures. Thus, a
 
 ![Table 39-3](hazzard8e_ch39_table-39-3_p583.webp)
 
-*Table 39-3, printed p. 583.*
-
 Procedures such as chest compression or pacemaker placement should be avoided as long as a heartbeat is detectable and the patient is breathing spontaneously. However, cardiopulmonary resuscitation may be required. Since a cold heart is relatively unresponsive to drugs or electrical stimulation, such efforts must be pursued aggressively and need to include warmed
 
 ![Table 39-4](hazzard8e_ch39_table-39-4_p583.webp)
-
-*Table 39-4, printed p. 583.*
 
 <a id="p584"></a>**[p. 584]**
 
@@ -226,8 +216,6 @@ illness may keep some older adults from seeking assistance and from taking sensi
 
 ![Table 39-5](hazzard8e_ch39_table-39-5_p585.webp)
 
-*Table 39-5, printed p. 585.*
-
 Immediate on-site management must include removal of clothing, cooling the patient’s skin with cold water or ice packs, and transfer to a cooler setting. Cool intravenous fluids should be considered, as oral hydration may lead to aspiration. Other effective cooling techniques include ice water baths, cold water gastrointestinal lavage, or the administration of cool water followed by warm air to promote evaporation. Irrespective of the technique chosen, speed is of the essence with careful continuous monitoring in order to prevent hypothermic overshoot. Careful fluid balance management and cardiovascular monitoring are also essential. However, given the high prevalence and mortality associated with heatstroke, preventive measures are extremely important. Above all, vulnerable older adults, as well as their families and neighbors, must be educated regarding both the seriousness of this problem and commonsense strategies, which can help reduce its toll.
 
 > Current practice (not the book): cool classic heatstroke by spraying cool water on the skin with fans and ice packs to neck, axillae and groin; ice-water immersion is best established for young exertional heatstroke, cold IV fluids and lavage are rarely indicated, and active cooling stops at about 38–39°C — Harrison 22e, p. 3775, 2025.
@@ -237,8 +225,6 @@ Immediate on-site management must include removal of clothing, cooling the patie
 An ability to appropriately respond to the challenge of assuming the upright posture is absolutely critical to remaining independent. Under normal conditions, significant or symptomatic orthostatic hypotension is rare among healthy older adults. However, aging does blunt the ability of older individuals to defend against more major hemodynamic challenges, especially among frail individuals, in the presence of significant comorbidity and following exposure to multiple provocative factors (Table 39-6). For example, while meal ingestion induces only negligible and asymptomatic blood pressure changes in most healthy older adults, frail older people may develop symptomatic postprandial hypotension, which may even contribute to altered mental status and syncope.
 
 ![Table 39-6](hazzard8e_ch39_table-39-6_p585.webp)
-
-*Table 39-6, printed p. 585.*
 
 <a id="p586"></a>**[p. 586]**
 
@@ -287,8 +273,6 @@ Most instances of hyponatremia are mild and asymptomatic with serum sodium rangi
 **Pathophysiology** This hyperosmolar condition generally results from a loss of water through renal or extrarenal mechanisms and/or inability to sense or respond to thirst by increasing fluid intake. Older individuals with reduced thirst sensation have lost a critical mechanism to prevent the development of hypernatremia. Moreover, such
 
 ![Table 39-7](hazzard8e_ch39_table-39-7_p587.webp)
-
-*Table 39-7, printed p. 587.*
 
 > *[sic — Table 39-7 lists primary adrenal insufficiency under euvolemic hyponatremia; the book's own p. 589 describes it as volume depletion with hypotension that responds to saline. Primary adrenal insufficiency (aldosterone deficiency) causes hypovolemic hyponatremia; secondary (pituitary) adrenal insufficiency causes euvolemic hyponatremia — Harrison 22e, pp. 348, 350.]*
 

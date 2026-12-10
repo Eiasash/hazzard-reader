@@ -61,7 +61,7 @@ Almost 50% of adults over 65 years and nearly 25% over 85 years drink alcohol. *
 
 **Abstinence from alcohol** is the cornerstone of ALD therapy, yet formal addiction treatment is rarely offered. Sustained abstinence yields marked hepatic recovery, even after ascites or variceal hemorrhage. Brief corticosteroids offer modest short-term benefit in severe AH. Overall, ALD remains the leading indication for liver transplantation in North America and Europe.
 
-<p class="section-sources">Sources: <a href="?chapter=86#p1337">Hazzard p. 1337–1340</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10653297/">Multisociety Delphi consensus, 2023</a>; Harrison 22e, pp. 2701–2702, 2707</p>
+<p class="section-sources">Sources: <a href="?chapter=86#p1337">Hazzard p. 1337–1340</a></p>
 
 ## Viral hepatitis
 
@@ -100,7 +100,7 @@ Diagnosis uses anti-HCV antibody, with HCV RNA testing when suspicion stays high
 
 **Hepatitis D virus (HDV)** infects only alongside HBV. Diagnosis uses HDV antigen, antibodies, and RNA, while HBV vaccination prevents infection. Hepatitis E virus (HEV) spreads fecal–orally and is most reliably detected by HEV RNA. Both HDV and chronic HEV use pegylated interferon-alpha (PEG-IFN-α), adding ribavirin for chronic HEV.
 
-<p class="section-sources">Sources: <a href="?chapter=86#p1340">Hazzard p. 1340–1341</a>; <a href="https://doi.org/10.1053/j.gastro.2024.11.008">American Gastroenterological Association (AGA), 2025</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12651630/">HBV reactivation review, 2025</a>; American Association for the Study of Liver Diseases–Infectious Diseases Society of America (AASLD–IDSA) guidance; Harrison 22e, pp. 2678–2681</p>
+<p class="section-sources">Sources: <a href="?chapter=86#p1340">Hazzard p. 1340–1341</a></p>
 
 ## Drug-induced liver injury
 
@@ -123,7 +123,7 @@ Presentation is typically nonspecific or subclinical, showing only abnormal live
 | Phenytoin | Granulomas, cholestasis, multifocal necrosis | Sinusoidal lymphocyte beading mimics infectious mononucleosis |
 | Nitrofurantoin | Mixed injury with eosinophils (1/3) | **8:1** female predominance in chronic hepatitis; **20%** chronic vs **5%–10%** acute mortality |
 
-<p class="section-sources">Sources: <a href="?chapter=86#p1337">Hazzard p. 1337</a>, <a href="?chapter=86#p1339">p. 1339–1340</a>, <a href="?chapter=86#p1342">p. 1342</a>; LiverTox (<code>livertox.nih.gov</code>)</p>
+<p class="section-sources">Sources: <a href="?chapter=86#p1337">Hazzard p. 1337</a>, <a href="?chapter=86#p1339">p. 1339–1340</a>, <a href="?chapter=86#p1342">p. 1342</a></p>
 
 ## Immune-mediated and cholestatic liver diseases
 
@@ -179,7 +179,7 @@ Hepatic encephalopathy fluctuates unpredictably, complicating dementia evaluatio
 
 Frail patients with recurrent ascites or HE may eventually require skilled nursing support. **Age alone never contraindicates liver transplantation**, though comorbidities make most patients over 70 unsuitable. Consult a transplant center when uncertain. Prioritize early palliative care across advanced cirrhosis to maximize symptom relief and quality of life.
 
-<p class="section-sources">Sources: <a href="?chapter=86#p1337">Hazzard p. 1337</a>, <a href="?chapter=86#p1343">p. 1343–1344</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9134787/">American Association for the Study of Liver Diseases (AASLD) malnutrition/frailty guidance, 2021</a>; British Society of Gastroenterology (BSG) ascites guidance, 2021</p>
+<p class="section-sources">Sources: <a href="?chapter=86#p1337">Hazzard p. 1337</a>, <a href="?chapter=86#p1343">p. 1343–1344</a></p>
 
 ## Hepatobiliary cancer
 
@@ -197,7 +197,7 @@ Cholangiocarcinoma arises de novo or in PSC, presenting on surveillance or with 
 
 Gallbladder cancer occurs mainly in older adults, presents late, and carries a poor prognosis, especially with distant spread. Roughly **80%** of patients have cholelithiasis, yet benign gallstones alone are too common to serve as a cancer marker. Prophylactic cholecystectomy may be considered for porcelain gallbladder, polyps 1 cm or larger, or pancreatobiliary duct junction anomalies.
 
-<p class="section-sources">Sources: <a href="?chapter=86#p1344">Hazzard p. 1344</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10663390/">AASLD HCC guidance, 2023</a>; Harrison 22e, pp. 661–666</p>
+<p class="section-sources">Sources: <a href="?chapter=86#p1344">Hazzard p. 1344</a></p>
 
 ## Biliary disease
 
@@ -249,7 +249,7 @@ yes: Perform early same-admission laparoscopic cholecystectomy (p. 1346)
 no: Perform percutaneous cholecystostomy drainage as a bridge or definitive source control, including in acalculous cholecystitis (p. 1346)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=86#p1338">Hazzard p. 1338</a>, <a href="?chapter=86#p1344">p. 1344–1346</a>; Harrison 22e, p. 2733</p>
+<p class="section-sources">Sources: <a href="?chapter=86#p1338">Hazzard p. 1338</a>, <a href="?chapter=86#p1344">p. 1344–1346</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-79233eb27b6824ea7b609f8d">Asked 1x · 2021</a></p>
 
 ## Pancreatic anatomy, physiology and aging
@@ -268,7 +268,7 @@ Maximal secretin- and CCK-stimulated juice volume rises until the fifth decade a
 
 Alcoholic pancreatitis occurs mainly in middle age. In contrast, gallstone pancreatitis, pancreatic adenocarcinoma, and incidental pancreatic lesions rise sharply with age.
 
-<p class="section-sources">Sources: <a href="?chapter=86#p1347">Hazzard p. 1347–1348</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/17879305/">Saisho et al. 2007</a></p>
+<p class="section-sources">Sources: <a href="?chapter=86#p1347">Hazzard p. 1347–1348</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7d142f5429d687f80e6f9eef">Asked 1x · 2022</a></p>
 
 ## Acute and chronic pancreatitis
@@ -309,7 +309,7 @@ Roughly 85% experience postprandial epigastric pain, while amylase and lipase of
 
 Manage the classic triad of **pain, malabsorption, and diabetes** with pancreatic enzyme replacement, glycemic control, and analgesics. Puestow decompression treats dilated ducts.
 
-<p class="section-sources">Sources: <a href="?chapter=86#p1338">Hazzard p. 1338</a>, <a href="?chapter=86#p1348">p. 1348–1349</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/36103415/">WATERFALL trial, 2022</a>; <a href="https://webfiles.gi.org/links/journals/AJG-Clinical-Guidelines-Highlights-Acute-Pancreatitis-2024-FINAL.pdf">American College of Gastroenterology (ACG), 2024</a>; Harrison 22e, pp. 2747–2749</p>
+<p class="section-sources">Sources: <a href="?chapter=86#p1338">Hazzard p. 1338</a>, <a href="?chapter=86#p1348">p. 1348–1349</a></p>
 
 ## Pancreatic cancer and pancreatic cysts
 
@@ -343,7 +343,7 @@ Branch-duct IPMN (CEA > 192 ng/mL, resect or monitor) | 10% | p. 1350
 Pseudocyst (amylase > 250 U/L, drain only if symptomatic) | 0% | p. 1350
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=86#p1349">Hazzard p. 1349–1350</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7295005/">International Cancer of the Pancreas Screening (CAPS) Consortium, 2020</a>; Harrison 22e, pp. 671–672</p>
+<p class="section-sources">Sources: <a href="?chapter=86#p1349">Hazzard p. 1349–1350</a></p>
 
 ## Book quirks
 

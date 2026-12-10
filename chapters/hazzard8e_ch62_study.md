@@ -92,7 +92,7 @@ Cryptogenic stroke warrants cervical and intracranial vessel imaging plus at lea
 - Heart rhythm monitoring
 - Selected echocardiography
 
-<p class="section-sources">Sources: <a href="?chapter=62#p953">Hazzard pp. 953–966</a>; <a href="https://doi.org/10.1016/S0140-6736(07)60150-0">Johnston et al. 2007</a>; <a href="https://www.nice.org.uk/guidance/ng128/chapter/Recommendations">NICE NG128, 1.1.6</a></p>
+<p class="section-sources">Sources: <a href="?chapter=62#p953">Hazzard pp. 953–966</a></p>
 
 ## Localizing a stroke
 
@@ -275,7 +275,7 @@ DEFUSE 3 6 to 16 h mismatch (medical control) | 15% | p. 969
 
 In large hemispheric or cerebellar infarcts, cerebral edema can threaten life. For nondominant malignant MCA infarction, hemicraniectomy prevents severe dependency or death under age **60 years**. At age 61 or older, surgery increases survival without severe disability, though most survivors need bodily assistance. Decompressive posterior fossa craniectomy treats cerebellar infarcts >2 to 3 cm causing deterioration, brainstem compression, or hydrocephalus.
 
-<p class="section-sources">Sources: <a href="?chapter=62#p953">Hazzard pp. 953–955</a>, <a href="?chapter=62#p962">962–974</a>, <a href="?chapter=62#p976">976–979</a>; <a href="?chapter=96#p1513">Ch. 96 p. 1513</a>; <a href="https://doi.org/10.1161/STR.0000000000000513">AHA/ASA acute ischemic stroke guideline, 2026</a>; <a href="https://doi.org/10.1161/STR.0000000000000530">Correction, Stroke 2026;57:e461–e467</a>; <a href="https://professional.heart.org/en/science-news/2026-guideline-for-the-early-management-of-patients-with-acute-ischemic-stroke/top-things-to-know">AHA/ASA 2026 Top Things to Know</a></p>
+<p class="section-sources">Sources: <a href="?chapter=62#p953">Hazzard pp. 953–955</a>, <a href="?chapter=62#p962">962–974</a>, <a href="?chapter=62#p976">976–979</a>; <a href="?chapter=96#p1513">Ch. 96 p. 1513</a></p>
 
 ## Preventing another stroke
 
@@ -331,7 +331,7 @@ Hypertension control is the single most important modifiable target for stroke p
 | **Smoking / physical activity** | Quit >12 months / ≥150 min/wk moderate or ≥75 min/wk vigorous |
 | **Healthy diet** | >1,080 mL/day fruits & vegetables, >2 fish/wk, >3 whole grains/day, ≤1,065 mL/wk sugary drinks, 1,500 mg/day sodium |
 
-<p class="section-sources">Sources: <a href="?chapter=62#p970">Hazzard pp. 970–975</a>; CREST-2 Trial Investigators, <em>New England Journal of Medicine</em>, 2025</p>
+<p class="section-sources">Sources: <a href="?chapter=62#p970">Hazzard pp. 970–975</a></p>
 
 ## Intracranial hemorrhage and complications
 
@@ -384,7 +384,7 @@ In normal pressure hydrocephalus, patients present with gait or balance disturba
 
 > Current practice (not the book): For persistent or progressive chronic hydrocephalus, NICE advises considering CSF drainage or diversion. Use a temporary drainage trial first if permanent benefit is uncertain.
 
-<p class="section-sources">Sources: <a href="?chapter=62#p954">Hazzard p. 954</a>, <a href="?chapter=62#p975">pp. 975–978</a>; <a href="?chapter=57#p876">Ch. 57 p. 876</a>; <a href="?chapter=62#ch62-seizure">Harrison 21e p. 3310</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5316476/">Szaflarski et al. Table 2</a>; <a href="https://doi.org/10.1161/STR.0000000000000407">AHA/ASA spontaneous ICH guideline, section 5.2.1, 2022</a>; <a href="https://www.nice.org.uk/guidance/ng228/chapter/Recommendations">NICE NG228, recommendations 1.1.11–1.1.14, 1.3.3–1.3.5</a></p>
+<p class="section-sources">Sources: <a href="?chapter=62#p954">Hazzard p. 954</a>, <a href="?chapter=62#p975">pp. 975–978</a>; <a href="?chapter=57#p876">Ch. 57 p. 876</a>; <a href="?chapter=62#ch62-seizure">Harrison 21e p. 3310</a></p>
 
 ## Recovery and goals of care
 
@@ -547,7 +547,7 @@ AD biomarkers include CSF or plasma amyloid-beta 42:40 (Aβ42:40) ratio, phospho
 
 **Probable VCID** pairs clinical criteria with neuroimaging or genetic cerebrovascular disease (such as CADASIL or COL4A1-related disorders). Possible VCID lacks imaging or genetic confirmation. Preclinical or At-Risk VCID captures covert Criterion B lesions without cognitive concern, MCI, or dementia to guide prevention.
 
-<p class="section-sources">Sources: <a href="?chapter=62#p970">Hazzard p. 970</a>, <a href="?chapter=62#p974">pp. 974–979</a>; <a href="https://doi.org/10.1161/STR.0000000000000513">AHA/ASA acute ischemic stroke guideline, 2026</a>; Teasell et al. <em>Stroke Rehabilitation Clinician Handbook</em> (2020), Ch. 2–7 (www.ebrsr.com); Sachdev et al. VasCog-2-WSO Criteria, <em>JAMA Neurology</em> 2025;82(11):1103–1112</p>
+<p class="section-sources">Sources: <a href="?chapter=62#p970">Hazzard p. 970</a>, <a href="?chapter=62#p974">pp. 974–979</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a27bfbe9359d6d1da40dbdc6,mcq-5df16a1d0d61c7ad67f08df6,mcq-2bf17228f99344b4887b156b,mcq-f8e2b002ef51e8ed9620074a,mcq-de35ec8f8613614fad033467,mcq-ce5e6c2fec8b48bc7e0444b6,mcq-87d97d9a7a60602c31a10797,mcq-04094d640ab7256b38fe0c81,mcq-1c216c76c7ca78a420618afe,mcq-76c3fe4d0034388d48825975">Asked 10x · 2026, 2025, 2024, 2023, 2022</a></p>
 
 ## Book quirks
@@ -627,8 +627,6 @@ An <strong>acute diffusion-weighted lesion</strong> establishes infarction under
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-e093e5a4b6fbeef11a52e246"><span>May 2024 Q18</span> Seizures after stroke</a> <a class="study-source-link" href="?chapter=62#ch62-seizure" aria-label="Harrison 21e, p3310, Table 425-4 and adjacent stroke text. Harrison p3310">Harrison p3310</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-452a5972839367e2dbab3541"><span>June 2023 Q17</span> Delayed hydrocephalus after SAH</a> <a class="study-source-link" href="?chapter=62#p978" aria-label="exam reference, p978">p978</a></p>
-
-
 
 <template data-study-prior="vessel-img">Obtain urgent brain and vascular imaging. Noncontrast CT rapidly excludes hemorrhage; a negative early CT does not exclude infarction (<a href="?chapter=62#p953">p953</a>–<a href="?chapter=62#p954">954</a>). MRI diffusion imaging is more sensitive for acute infarction; CTA/MRA identifies major arterial disease and large-vessel occlusion (<a href="?chapter=62#p953">p953</a>, <a href="?chapter=62#p965">p965</a>). CT can identify a large established infarct. Perfusion imaging can distinguish irreversibly injured core from salvageable penumbra in selected late or unknown-onset presentations. Establish the last-known-well time, remaining disability, baseline function, anticoagulant exposure and bleeding risk. Advanced age alone does not exclude an otherwise eligible patient from reperfusion (<a href="?chapter=62#p953">pp953</a>–<a href="?chapter=62#p955">955</a>, <a href="?chapter=62#p964">964</a>–<a href="?chapter=62#p969">969</a>).</template>
 

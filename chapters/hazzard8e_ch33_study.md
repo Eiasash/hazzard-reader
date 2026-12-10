@@ -41,7 +41,7 @@ Most visually impaired older adults still retain **useful vision**. Early detect
 
 > **Current practice (not the book):** The 2024 *Lancet* Commission added uncorrected visual impairment as a modifiable dementia risk (attributable fraction 2%, relative risk 1.47). Cataract extraction lowers dementia risk (hazard ratio 0.71).
 
-<p class="section-sources">Sources: <a href="?chapter=33#p469">Hazzard p. 469–470</a> · <a href="https://doi.org/10.1016/S0140-6736(24)01296-0">Lancet Commission on Dementia, 2024</a></p>
+<p class="section-sources">Sources: <a href="?chapter=33#p469">Hazzard p. 469–470</a></p>
 
 ## Normal age-related visual changes and spectacles
 
@@ -89,7 +89,7 @@ Multifocal wearers are **twice as likely** to fall as single-focus wearers (adju
 
 > **Current practice (not the book):** In VISIBLE (*n*=606), single-vision distance glasses cut falls by 40% in outdoor walkers. The incidence rate ratio was 0.60, but outdoor falls rose in frail indoor wearers.
 
-<p class="section-sources">Sources: <a href="?chapter=33#p470">Hazzard p. 470–472</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/12410892/">Lord et al. 2002</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/20501583/">Haran et al. BMJ 2010</a></p>
+<p class="section-sources">Sources: <a href="?chapter=33#p470">Hazzard p. 470–472</a></p>
 
 ## Prevalent age-related causes of visual impairment
 
@@ -140,7 +140,7 @@ Undetected visual deficits often make patients fail visual cognitive or motor te
 
 > **Current practice (not the book):** Age-Related Eye Disease Study 2 (AREDS2) uses lutein/zeaxanthin over beta-carotene for dry AMD. Faricimab and aflibercept 8 mg allow 12–16 week wet AMD dosing. Complement inhibitors slow geographic atrophy without visual gain.
 
-<p class="section-sources">Sources: <a href="?chapter=33#p470">Hazzard p. 470</a>, <a href="?chapter=33#p473">473–474</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/35653117/">AREDS2 Report 28, 2022</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/35085502/">TENAYA/LUCERNE, 2022</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/38461841/">PULSAR, 2024</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/37865470/">OAKS/DERBY, 2023</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/37696275/">GATHER2, 2023</a></p>
+<p class="section-sources">Sources: <a href="?chapter=33#p470">Hazzard p. 470</a>, <a href="?chapter=33#p473">473–474</a></p>
 
 ## Geriatrician's role, referral criteria, and assessments
 
@@ -201,7 +201,7 @@ A comprehensive functional assessment evaluates real-world vision. It spans eigh
 
 Specialists also teach nonvisual strategies whenever vision becomes unsafe or inefficient. Examples include voice-over software, Braille tags, and a long white cane at night.
 
-<p class="section-sources">Sources: <a href="?chapter=33#p474">Hazzard p. 474–478</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/36543605/">AAO Vision Rehabilitation PPP, 2022</a> · <a href="https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/">Israeli Ministry of Health</a></p>
+<p class="section-sources">Sources: <a href="?chapter=33#p474">Hazzard p. 474–478</a></p>
 
 ## Vision rehabilitation, low-vision devices, and reading training
 

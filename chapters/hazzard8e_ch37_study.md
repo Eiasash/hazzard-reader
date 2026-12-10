@@ -64,7 +64,7 @@ ISB creates ethical tension between patient autonomy and preventing trauma to fa
 
 > Current practice (not the book): A 2025 review (74 studies, 1 small randomized trial) confirmed scarce controlled evidence. Use person-centered nonpharmacologic care first, reserving drugs for refractory, unsafe, or distressing behaviors.
 
-<p class="section-sources">Sources: <a href="?chapter=37#p549">Hazzard p. 549</a> (<a href="?chapter=37#book-figure-37-1">Figure 37-1B</a>); Lane et al. <em>J Am Geriatr Soc</em>, 2025 (PMID 40292929)</p>
+<p class="section-sources">Sources: <a href="?chapter=37#p549">Hazzard p. 549</a> (<a href="?chapter=37#book-figure-37-1">Figure 37-1B</a>)</p>
 
 ## Categories and etiologies of erectile dysfunction
 
@@ -114,7 +114,7 @@ ED requires high arterial flow and shares key risk factors with cardiovascular d
 
 > Current practice (not the book): A small uncontrolled hemodialysis series reported higher International Index of Erectile Function-5 (IIEF-5) scores on intramuscular testosterone. Without a randomized placebo group, benefit remains unproven.
 
-<p class="section-sources">Sources: <a href="?chapter=37#p549">Hazzard p. 549–551</a> (<a href="?chapter=37#book-figure-37-2">Figure 37-2</a>; <a href="?chapter=37#book-table-37-2">Table 37-2</a>); EAU Guidelines on Sexual and Reproductive Health, 2026; Skiba et al. <em>Nutrients</em>, 2022 (PMID 36014950)</p>
+<p class="section-sources">Sources: <a href="?chapter=37#p549">Hazzard p. 549–551</a> (<a href="?chapter=37#book-figure-37-2">Figure 37-2</a>; <a href="?chapter=37#book-table-37-2">Table 37-2</a>)</p>
 
 ## Evaluation and treatments for erectile dysfunction
 
@@ -161,7 +161,7 @@ no: Offer first-line oral PDE-5 inhibitor (45% to 90% efficacy), caution with al
 
 > Current practice (not the book): Alprostadil urethral suppositories (MUSE) were discontinued in June 2024 with no generic. Intracavernous alprostadil injection remains available, as does topical intraurethral cream in Europe.
 
-<p class="section-sources">Sources: <a href="?chapter=37#p551">Hazzard p. 551–552</a> (<a href="?chapter=37#book-table-37-3">Table 37-3</a>); ASHP Drug Shortage Bulletin, 2024; EAU Guidelines, 2026</p>
+<p class="section-sources">Sources: <a href="?chapter=37#p551">Hazzard p. 551–552</a> (<a href="?chapter=37#book-table-37-3">Table 37-3</a>)</p>
 
 ## Testosterone, hypogonadism, and male sexual function
 
@@ -208,7 +208,7 @@ no: Eugonadal man, testosterone does NOT improve libido, activity, or ED, treat 
 
 > Current practice (not the book): In TRAVERSE, testosterone was noninferior for major cardiovascular events (**7.0% vs 7.3%**). It increased atrial fibrillation, acute kidney injury, pulmonary embolism, and fractures (hazard ratio 1.43). Desire and activity improved, not erectile function.
 
-<p class="section-sources">Sources: <a href="?chapter=37#p551">Hazzard p. 551–553</a>; <a href="?chapter=44#p647">Ch. 44 p. 647</a>; <a href="?chapter=97#p1534">Ch. 97 p. 1534</a>; Endocrine Society Clinical Practice Guideline, 2018 (Rec 2.2); <a href="https://www.nejm.org/doi/10.1056/NEJMoa2215025">TRAVERSE, 2023</a>; Pencina et al. <em>JCEM</em> 2024</p>
+<p class="section-sources">Sources: <a href="?chapter=37#p551">Hazzard p. 551–553</a>; <a href="?chapter=44#p647">Ch. 44 p. 647</a>; <a href="?chapter=97#p1534">Ch. 97 p. 1534</a></p>
 
 ## Book quirks
 

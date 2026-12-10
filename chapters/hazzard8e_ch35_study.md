@@ -51,7 +51,7 @@ Women engaging in obligatory or unaroused sex | 14% | p. 505
 
 Serious illness in **palliative care** does not end the wish for closeness. When comfort and intimacy are primary goals, clinicians may offer sex hormone therapy. This option applies even with a history of an estrogen-sensitive cancer. Time breakthrough pain medication before sexual activity to ease nonhormonal dyspareunia.
 
-<p class="section-sources">Sources: <a href="?chapter=35#p503">Hazzard p. 503</a>–<a href="?chapter=35#p507">507</a>; <a href="https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf">Central Bureau of Statistics (CBS) 2026</a></p>
+<p class="section-sources">Sources: <a href="?chapter=35#p503">Hazzard p. 503</a>–<a href="?chapter=35#p507">507</a></p>
 
 ## Sexual partnership, activity, problems, STIs, and violence
 
@@ -140,7 +140,7 @@ Parity, childbirth injury, trauma, obesity (confounded by body image and chronic
 
 Screen women stopping or resuming sex after a hiatus for overlooked anal (stool or flatus) and urinary incontinence. Hemorrhoids bleed, especially with anal sex, meal timing reduces borborygmi, and treating constipation relieves constipation-related dyspareunia. Before cancer treatment, counsel all women regardless of age or partner status and document baseline function. Offer vaginal dilation therapy during and after pelvic radiation.
 
-<p class="section-sources">Sources: <a href="?chapter=35#p511">Hazzard p. 511</a>–<a href="?chapter=35#p516">516</a>; Masters & Johnson 1966; Kaplan 1979; Basson 2000; Brincat et al. 1987; Kamp et al. 2022</p>
+<p class="section-sources">Sources: <a href="?chapter=35#p511">Hazzard p. 511</a>–<a href="?chapter=35#p516">516</a>; Masters & Johnson 1966; Basson 2000</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-73968351b84a111fae178765">Asked 1x · 2021</a></p>
 
 ## Sexual history-taking, counseling models, and DSM-5 diagnosis
@@ -254,7 +254,7 @@ Systematic reviews show no efficacy for systemic DHEA in interest/arousal disord
 
 Phosphodiesterase (PDE) inhibitors lack proven benefit or geriatric safety in women. For SSRI-induced sexual dysfunction, consider dose reduction, switching antidepressants, or adding bupropion. Use TCAs and anticonvulsants cautiously for vulvovestibulitis because of exaggerated central nervous system (CNS) adverse effects.
 
-<p class="section-sources">Sources: <a href="?chapter=35#p521">Hazzard p. 521</a>–<a href="?chapter=35#p523">523</a>; <a href="?chapter=36#p536">Ch 36 p. 536</a>; IMS White Paper 2018; North American Menopause Society (NAMS) 2020/2022; ACOG 2021; 2019 Global Consensus</p>
+<p class="section-sources">Sources: <a href="?chapter=35#p521">Hazzard p. 521</a>–<a href="?chapter=35#p523">523</a>; <a href="?chapter=36#p536">Ch 36 p. 536</a>; ACOG 2021</p>
 
 ## Book quirks
 

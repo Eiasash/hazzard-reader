@@ -35,7 +35,7 @@ Poor sleep lowers quality of life and increases medication and health-care use. 
 
 In humans, acute sleep deprivation raises Aβ, and daytime sleepiness tracks amyloid positivity. This suggests a bidirectional link with neurodegeneration. Sleep duration shows a **U- or J-shaped relationship** with mortality. Declining N3 parallels lower growth hormone in older men, while short sleep links to obesity and diabetes.
 
-<p class="section-sources">Sources: <a href="?chapter=44#p643">Hazzard pp. 643–644</a>; <a href="?chapter=44#book-figure-44-1">Figure 44-1</a>; Harrison 22e, p. 210.</p>
+<p class="section-sources">Sources: <a href="?chapter=44#p643">Hazzard pp. 643–644</a>; <a href="?chapter=44#book-figure-44-1">Figure 44-1</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-722507b469ee330def4732a6,mcq-c6818d990da1a7ac4b1db4da">Asked 2x · 2026, 2023</a></p>
 
 ## Sleep-disordered breathing
@@ -121,7 +121,7 @@ Large randomized trials have not shown fewer cardiovascular events with CPAP. Lo
 
 ![Mild (AHI 5–14) and moderate-to-severe (AHI ≥15) OSA prevalence rise with age and plateau near age 70 (p. 646)](hazzard8e_ch44_figure44-4.webp)
 
-<p class="section-sources">Sources: <a href="?chapter=44#p644">Hazzard pp. 644–651</a>; <a href="?chapter=44#book-table-44-1">Table 44-1</a>; Harrison 22e, pp. 2277–2282; <a href="https://pubmed.ncbi.nlm.nih.gov/26323938/">SERVE-HF, 2015</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40820608/">AASM CSA guideline, 2025</a>; <a href="https://professionals.inspiresleep.com/en-us/indications-and-contraindications/">Inspire device indications</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/38912654/">Malhotra et al. NEJM 2024</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=44#p644">Hazzard pp. 644–651</a>; <a href="?chapter=44#book-table-44-1">Table 44-1</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-9263ca029323c02206b33370">Asked 1x · 2021</a></p>
 
 ## Restless legs syndrome and periodic limb movement disorder
@@ -191,7 +191,7 @@ yes: Switch medication class (preferred) and switch SSRI/SNRI to bupropion (p. 6
 no: Continue lowest effective dose plus exercise and trigger avoidance (p. 653)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=44#p651">Hazzard pp. 651–653</a>; <a href="?chapter=44#book-table-44-2">Table 44-2</a>; Harrison 22e, pp. 217, 449, 764; <a href="https://pubmed.ncbi.nlm.nih.gov/28643901/">Trenkwalder et al. 2017</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11701286/">AASM RLS/PLMD guideline, 2025</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=44#p651">Hazzard pp. 651–653</a>; <a href="?chapter=44#book-table-44-2">Table 44-2</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-b279e83e228404a30ed965fe">Asked 1x · 2024</a></p>
 
 ## REM sleep behavior disorder and other parasomnias
@@ -244,7 +244,7 @@ In older adults, the main concern is **drug-induced complex sleep behaviors** su
 | Arousal and dream recall | Easy to wake, vivid matching dream | Hard to wake, no dream memory |
 | Usual older-adult cause | Alpha-synucleinopathy or SSRI/SNRI trigger | Z-drug complex sleep behavior |
 
-<p class="section-sources">Sources: <a href="?chapter=44#p653">Hazzard pp. 653–655</a>; <a href="?chapter=44#book-figure-44-8">Figure 44-8</a>; Harrison 22e, p. 218; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10071384/">AASM RBD guideline, 2023</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/31674060/">Gilat et al. 2020</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=44#p653">Hazzard pp. 653–655</a>; <a href="?chapter=44#book-figure-44-8">Figure 44-8</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-0e047bf953f0e6f426a35fb0,mcq-4c92bbd3cca86626e195a256,mcq-eebcff8ec2efad1443c4bb06">Asked 3x · 2025, 2024</a></p>
 
 ## Circadian rhythm disorders
@@ -282,7 +282,7 @@ Irregular rhythms improve with strong daytime light, alerting activities, and da
 
 > Current practice (not the book): Tasimelteon also treats nighttime sleep disturbances in Smith-Magenis syndrome. Use capsules from age 16 years and oral suspension at ages 3–15 years.
 
-<p class="section-sources">Sources: <a href="?chapter=44#p655">Hazzard pp. 655–657</a>; <a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/205677Orig1s013lbl.pdf">Hetlioz prescribing information, 2026</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=44#p655">Hazzard pp. 655–657</a></p>
 
 ## Insomnia
 
@@ -395,7 +395,7 @@ Temazepam | 8.8 | p. 660
 Suvorexant | 12 | p. 660
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=44#p657">Hazzard pp. 657–662</a>; <a href="?chapter=44#book-table-44-3">Table 44-3</a>; <a href="?chapter=44#book-table-44-5">Table 44-5</a>; <a href="?chapter=44#book-table-44-6">Table 44-6</a>; <a href="?chapter=44#book-table-44-7">Table 44-7</a>; <a href="?chapter=44#book-table-44-8">Table 44-8</a>; Harrison 22e, p. 216; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5263087/">AASM pharmacologic guideline, 2017</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/">AGS Beers Criteria, 2023</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12448428/">AGS Alternatives, 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40526204/">Joint benzodiazepine tapering guideline, 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/41975142/">AASM combination guideline, 2026</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/31944580/">Herring et al. 2020</a>; <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e5b72731-1acb-45b7-9c13-290ad12d3951">Belsomra prescribing information, 2025</a>; Ambien CR prescribing information, 2025.</p>
+<p class="section-sources">Sources: <a href="?chapter=44#p657">Hazzard pp. 657–662</a>; <a href="?chapter=44#book-table-44-3">Table 44-3</a>; <a href="?chapter=44#book-table-44-5">Table 44-5</a>; <a href="?chapter=44#book-table-44-6">Table 44-6</a>; <a href="?chapter=44#book-table-44-7">Table 44-7</a>; <a href="?chapter=44#book-table-44-8">Table 44-8</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-bec9f7bc700b6732cb9a08cd,mcq-b7bab775e701c6dacdbdbbcc,mcq-940e1a2218bb564522f838ea">Asked 3x · 2022, 2020</a></p>
 
 ## Sleep in residential care

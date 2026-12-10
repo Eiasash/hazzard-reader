@@ -21,7 +21,7 @@ Screen with **PHQ-2** (**≥3** positive → complete **PHQ-9**), **GDS-15** (no
 - **PHQ-9 diagnostic rules (shaded columns):** items 1–8 score positive at **≥2**, item 9 (self-harm) at **≥1**, plus item 10 functional impairment → **≥5 symptoms** (including item 1 or 2) = **major depression**; **2–4 symptoms** = **minor depression** (no proven antidepressant benefit); **3–4 symptoms including depressed mood ≥2 years** = **dysthymia**.
 - **Differentials & traps:** Rule out **delirium** (acute, fluctuating inattention) and medical causes (hypothyroidism, B12, malignancy, drugs) first. **Pseudodementia** (post-loss cognitive slowing, "I don't know" answers) **responds to antidepressants** but still warrants longitudinal cognitive follow-up (higher future dementia risk). **Acute grief** (first ~2 weeks, waves of longing, **preserved self-worth**) differs from major depression (pervasive worthlessness/suicidality) and **prolonged grief disorder** (≥12 months; 9%–25% of bereaved).
 
-<p class="section-sources">Sources: <a href="?chapter=65#p1008">Hazzard p. 1008</a>, <a href="?chapter=65#p1009">pp. 1009–1012</a>, <a href="?chapter=65#p1014">pp. 1014–1015</a>; <a href="?chapter=8#p123">Hazzard Ch 8 p. 123</a>; <a href="?chapter=60#p923">Ch 60 p. 923</a>; <a href="?chapter=66#p1024">Ch 66 p. 1024</a>; Harrison 22e pp. 3664–3665; American Psychiatric Association (APA) DSM-5-TR, 2022/2026</p>
+<p class="section-sources">Sources: <a href="?chapter=65#p1008">Hazzard p. 1008</a>, <a href="?chapter=65#p1009">pp. 1009–1012</a>, <a href="?chapter=65#p1014">pp. 1014–1015</a>; <a href="?chapter=8#p123">Hazzard Ch 8 p. 123</a>; <a href="?chapter=60#p923">Ch 60 p. 923</a>; <a href="?chapter=66#p1024">Ch 66 p. 1024</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2375b0f8bb50a6874cdcb40d,mcq-8d11851067332e73d676c0a9,mcq-92a6c079601ca0714a4342c5,mcq-5b7cd8474f47b3387f03b012,mcq-4b2eecbd346cf984c3b9e3ed,mcq-d999fc66e84432d68688a775">Asked 6x · 2026, 2025, 2024, 2022, 2020</a></p>
 
 ## Treatment selection, nonpharmacologic care, electroconvulsive therapy, and pharmacotherapy principles
@@ -32,7 +32,7 @@ Only **~10%** receive adequate depression treatment in routine primary care; **c
 
 **Six antidepressant prescribing principles:** (1) expect **6–8 weeks** for full response; (2) placebo effects are large (drug advantage rises with severity and may vanish in mild depression); (3) **do not prescribe for minor depression or routinely in uncomplicated dementia** (questionable efficacy in dementia generally; if tried for comorbid major depression, continue only with measurable benefit); (4) start low, titrate to therapeutic dose; (5) **verify adherence before switching**; (6) proactively ask about sexual and adverse effects. For treatment-resistant late-life depression, **OPTIMUM** showed **aripiprazole augmentation** outperformed switching to bupropion.
 
-<p class="section-sources">Sources: <a href="?chapter=65#p1007">Hazzard pp. 1007–1008</a>, <a href="?chapter=65#p1012">p. 1012</a>, <a href="?chapter=65#p1014">pp. 1014–1015</a>; <a href="?chapter=60#p929">Hazzard Ch 60 p. 929</a>; American Psychiatric Association (APA), 2026; Royal College of Psychiatrists (RCPsych), 2026; <a href="https://www.nice.org.uk/guidance/ng222/chapter/Recommendations">NICE NG222, Tables 1 and 2, 2022</a>; Lenze et al. N Engl J Med 2023 (OPTIMUM trial)</p>
+<p class="section-sources">Sources: <a href="?chapter=65#p1007">Hazzard pp. 1007–1008</a>, <a href="?chapter=65#p1012">p. 1012</a>, <a href="?chapter=65#p1014">pp. 1014–1015</a>; <a href="?chapter=60#p929">Hazzard Ch 60 p. 929</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d06be14df3b5c357b755243d,mcq-80f153dd89506d38a83cdd6b,mcq-e7a9b86ecadd6d67e6f524b1,mcq-853f055b351088b453cad3a1,mcq-c58814aafe2a948f65c12bd7,mcq-efa1a6064be7ba2a539f8ad4,mcq-a699e7fd3c5f532783da5870">Asked 7x · 2026, 2025, 2024, 2022, 2020</a></p>
 
 ## Adverse effects, treatment duration, overuse, and discontinuation
@@ -47,7 +47,7 @@ Roughly **half** of nursing-home residents receive antidepressants (frequent ove
 
 <div hidden data-study-aid="Antidepressant discontinuation symptoms" data-reader-metadata="study-aid"></div>
 
-<p class="section-sources">Sources: <a href="?chapter=65#p1008">Hazzard p. 1008</a>, <a href="?chapter=65#p1012">p. 1012</a>, <a href="?chapter=65#p1015">pp. 1015–1016</a>; <a href="?chapter=60#p929">Hazzard Ch 60 p. 929</a>; <a href="?chapter=68#p1061">Ch 68 p. 1061</a>; American Geriatrics Society (AGS) Beers Criteria, 2023; <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum_19_392764221.pdf#page=4">Israeli Cipramil label</a>; Medicines and Healthcare products Regulatory Agency (MHRA), 2011; Harrison 22e pp. 3666–3667; <a href="https://www.nice.org.uk/guidance/ng222/chapter/Recommendations#stopping-antidepressant-medication">NICE NG222, 2022</a></p>
+<p class="section-sources">Sources: <a href="?chapter=65#p1008">Hazzard p. 1008</a>, <a href="?chapter=65#p1012">p. 1012</a>, <a href="?chapter=65#p1015">pp. 1015–1016</a>; <a href="?chapter=60#p929">Hazzard Ch 60 p. 929</a>; <a href="?chapter=68#p1061">Ch 68 p. 1061</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4641bad3c4f4169ea022ed51,mcq-50ec9e1a09b76ec99af22266,mcq-241d17b10ca8797e300714dc,mcq-77b00818873a0ab6f67a6a08,mcq-05456f388b60d0b72b35923e">Asked 5x · 2024, 2022, 2020</a></p>
 
 ## Approach to the patient, suicide risk, long-term care, and specialty referral
@@ -56,7 +56,7 @@ Roughly **half** of nursing-home residents receive antidepressants (frequent ove
 
 In long-term care, prioritize daylight, purposeful activity, noise reduction, and pain/sensory care over reflexive prescribing. Refer to **psychiatry/geriatric psychiatry** for active suicidality, psychotic or bipolar depression, refractory depression, ECT evaluation, or complex multimorbidity.
 
-<p class="section-sources">Sources: <a href="?chapter=65#p1008">Hazzard p. 1008</a>, <a href="?chapter=65#p1013">p. 1013</a>, <a href="?chapter=65#p1016">pp. 1016–1019</a>; Harrison 22e p. 3665</p>
+<p class="section-sources">Sources: <a href="?chapter=65#p1008">Hazzard p. 1008</a>, <a href="?chapter=65#p1013">p. 1013</a>, <a href="?chapter=65#p1016">pp. 1016–1019</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-8ba7d7954ed6189c4c1f69cc">Asked 1x · 2023</a></p>
 
 ## Book quirks
@@ -73,7 +73,7 @@ In long-term care, prioritize daylight, purposeful activity, noise reduction, an
 | Tapering & grief/cancer | Taper most SSRIs/SNRIs/mirtazapine 2–4 wk, TCAs several mo, fluoxetine none (single 20 mg rescue); prolonged grief ≥12 mo (9%–25% bereaved); cancer depression 17%–25% | [p. 1016](?chapter=65#p1016), [Ch. 4, p. 80](?chapter=4#p80), [Ch. 88, p. 1392](?chapter=88#p1392) · 2024–2021 |
 | Suicide triggers & Cornell | Safety checklist: PHQ-9 item 9 ≥1, MADRS item 10 ≥3, QIDS-SR item 12 ≥1; Cornell (dementia) ≥6 (93% sens, 97% spec); major depression ~5% | [p. 1007](?chapter=65#p1007), [p. 1013](?chapter=65#p1013), [Ch. 8, p. 123](?chapter=8#p123) · 2023 |
 
-<p class="section-sources">Sources: <a href="?chapter=65#p1007">Hazzard pp. 1007–1019</a>; <a href="?chapter=4#p80">Ch. 4, p. 80</a>; <a href="?chapter=8#p123">Ch. 8, p. 123</a>; <a href="?chapter=60#p929">Ch. 60, pp. 929–930</a>; <a href="?chapter=66#p1024">Ch. 66, p. 1024</a>; <a href="?chapter=68#p1061">Ch. 68, p. 1061</a>; <a href="?chapter=88#p1392">Ch. 88, p. 1392</a>; <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum_19_392764221.pdf#page=4">Israeli Cipramil label</a>; Harrison 22e pp. 3665–3667; American Psychiatric Association (APA) Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR), 2022/2026</p>
+<p class="section-sources">Sources: <a href="?chapter=65#p1007">Hazzard pp. 1007–1019</a>; <a href="?chapter=4#p80">Ch. 4, p. 80</a>; <a href="?chapter=8#p123">Ch. 8, p. 123</a>; <a href="?chapter=60#p929">Ch. 60, pp. 929–930</a>; <a href="?chapter=66#p1024">Ch. 66, p. 1024</a>; <a href="?chapter=68#p1061">Ch. 68, p. 1061</a>; <a href="?chapter=88#p1392">Ch. 88, p. 1392</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d06be14df3b5c357b755243d,mcq-2375b0f8bb50a6874cdcb40d,mcq-80f153dd89506d38a83cdd6b,mcq-8d11851067332e73d676c0a9,mcq-e7a9b86ecadd6d67e6f524b1,mcq-4641bad3c4f4169ea022ed51,mcq-50ec9e1a09b76ec99af22266,mcq-853f055b351088b453cad3a1,mcq-c58814aafe2a948f65c12bd7,mcq-92a6c079601ca0714a4342c5,mcq-8ba7d7954ed6189c4c1f69cc,mcq-241d17b10ca8797e300714dc,mcq-efa1a6064be7ba2a539f8ad4,mcq-5b7cd8474f47b3387f03b012,mcq-77b00818873a0ab6f67a6a08,mcq-4b2eecbd346cf984c3b9e3ed,mcq-6592a4a2447a4a4222a125e5,mcq-a699e7fd3c5f532783da5870,mcq-05456f388b60d0b72b35923e,mcq-d999fc66e84432d68688a775">Asked 20x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
@@ -215,7 +215,6 @@ In long-term care, prioritize daylight, purposeful activity, noise reduction, an
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">

@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v615",
+      "date": "2026-12-10",
+      "changes": [
+        "Removed publisher credit lines, duplicate captions, added page-citation lines, and non-reference study source links."
+      ]
+    },
+    {
       "version": "v614",
       "date": "2026-12-10",
       "changes": [

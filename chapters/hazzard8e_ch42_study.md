@@ -8,7 +8,7 @@ Frailty is a **multisystem loss of physiologic reserve and stress resilience** t
 
 **Primary frailty** arises from intrinsic multisystem aging without a single explanatory disease, whereas **secondary frailty** reflects severe illness (cancer, heart failure, CKD, HIV). **Exam boundary:** frailty overlaps with but is **neither defined by sarcopenia nor by multimorbidity or disability**. The 2012 consensus recommends screening adults **≥70 years** (ICFSR **≥65**), especially with >5% weight loss or chronic illness; multicomponent exercise and nutrition help, but **no RCT proves reversal of established frailty**.
 
-<p class="section-sources">Sources: <a href="?chapter=42#p615">Hazzard p. 615–617</a>, <a href="?chapter=42#p619">p. 619–620</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6800406/">International Conference of Frailty and Sarcopenia Research (ICFSR) clinical practice guideline (Dent et al. 2019)</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=42#p615">Hazzard p. 615–617</a>, <a href="?chapter=42#p619">p. 619–620</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-bbf366bf4045abbb79de704d">Asked 1x · 2026</a></p>
 
 ## Measuring the physical phenotype
@@ -59,7 +59,7 @@ The **Fried physical phenotype** scores **5 criteria (0–5)**: **≥3 = frail**
 - **No-equipment self-report screens:** **FRAIL ≥3/5** works by interview/phone; **VES-13 ≥3/10** screens community/oncology vulnerability.
 - **Performance & multidomain clinic screens:** **Edmonton (0–17)** includes clock draw and TUG; **Gill** flags 3-m walk >10 s or chair stand.
 
-<p class="section-sources">Sources: <a href="?chapter=42#p620">Hazzard p. 620–623</a>, <a href="?chapter=42#book-table-42-3">Table 42-3</a>; <a href="?chapter=8#p124">Ch. 8 p. 124</a>, <a href="?chapter=8#book-figure-8-2">Figure 8-2</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7458601/">Rockwood and Theou (2020)</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4084863/">Morley et al. (2013)</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4515112/">Morley et al. (2012)</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=42#p620">Hazzard p. 620–623</a>, <a href="?chapter=42#book-table-42-3">Table 42-3</a>; <a href="?chapter=8#p124">Ch. 8 p. 124</a>, <a href="?chapter=8#book-figure-8-2">Figure 8-2</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4084863/">Morley et al. (2013)</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9f480bcc831187d54db7aa64,mcq-427dd5d1617e80e5e1500067,mcq-2f9b0a4a271f750ea9bfb769">Asked 3x · 2026, 2025, 2024</a></p>
 
 ## Biology, energetics and epidemiology
@@ -220,7 +220,6 @@ Three complementary models explain frailty: **deficit accumulation**, the **Frie
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">

@@ -54,13 +54,9 @@ thereafter. Care should be taken when reading the literature to keep in mind tha
 
 ![Figure 82-1](hazzard8e_ch82_figure-82-1_p1268.webp)
 
-*Figure 82-1, printed p. 1268.*
-
 seriously and not dismissed as normal aging. As can be seen in Figure 82-1, serum creatinine at the upper limit of the “normal range” in an older individual represent significant decline in renal function, and thought should be given to renal dosing of medications. These curves were calculated using the Cockcroft-Gault equation for a 70-kg man:
 
 ![Cockcroft-Gault equation](hazzard8e_ch82_cockcroft-gault-equation_p1268.webp)
-
-*Cockcroft-Gault equation, printed p. 1268.*
 
 Results for women should be multiplied by 0.85, which shift the curves downward. In frail older women with very little residual muscle mass, this equation probably overestimates GFRs. This steady decline in renal function with age manifests itself clinically as impaired ability to excrete a salt or water load. Extra care should be taken when replacing fluids in an older individual to prevent extracellular fluid overload and its consequences.
 
@@ -76,13 +72,9 @@ advanced age and at both extremes of the weight spectrum. These limitations shou
 
 ![Table 82-1](hazzard8e_ch82_table-82-1_p1269.webp)
 
-*Table 82-1, printed p. 1269.*
-
 > *[sic — Table 82-1 gives stage 1 as GFR > 90; the current KDIGO GFR categories (2024, Table 2) set G1 at 90 or more, so a GFR of exactly 90 is G1, and G2 (60–89) counts as CKD only with a marker of kidney damage.]*
 
 ![Table 82-2](hazzard8e_ch82_table-82-2_p1269.webp)
-
-*Table 82-2, printed p. 1269.*
 
 of patients and there was significant heterogeneity in complications that develop within this group. Early recognition of impaired kidney function allows the physician to screen for and manage these complications and thus prevent comorbidities and declines in quality of life. National Kidney Foundation guidelines recommend referral to a nephrologist when a patient reaches stage 4 CKD for management of the complications of impaired function such as acidosis, phosphorus retention, and anemia. An informed discussion regarding kidney replacement therapy should also begin during stage 4.
 
@@ -148,8 +140,6 @@ hypothesis, no causal relationship has been proved. There is a steady decline in
 
 ![Figure 82-2](hazzard8e_ch82_figure-82-2_p1272.webp)
 
-*Figure 82-2, printed p. 1272.*
-
 to be replaced are the sentinel events that trigger sclerosis. A transgenic rat model that expresses the diphtheria toxin receptor on the podocyte has been developed to deplete podocytes in a dose-dependent manner. This model has shown that the loss of podocytes precedes the appearance of sclerosis, and podocytes markers can be detected in the urine prior to the development of global sclerosis.
 
 Models of induced glomerular injury, of course, do not exist in humans. However, research has shown selective loss of podocytes in the kidneys of people with type 1 diabetes as diabetic nephropathy progresses. Podocyte number per glomerulus is the best predictor of progression of diabetic nephropathy in Pima Indians with type 2 diabetes. Studies of the aging process in rat kidneys noted that a decline in podocyte counts is accompanied by the appearance of glomerulosclerosis. Studies to address this in aging humans are currently being conducted.
@@ -199,8 +189,6 @@ observational study that included individuals up to 80 years of age compared hea
 <a id="p1275"></a>**[p. 1275]**
 
 ![Table 82-3](hazzard8e_ch82_table-82-3_p1275.webp)
-
-*Table 82-3, printed p. 1275.*
 
 benefits so clearly seen with caloric restriction in laboratory animals.
 

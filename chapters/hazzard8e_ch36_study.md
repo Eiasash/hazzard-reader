@@ -185,7 +185,7 @@ First exclude infection, dermatitis, genitourinary syndrome, and postherpetic ne
 
 Vaginal pain without intercourse is rare unless sexually active. **Presumed atrophic vaginitis unresponsive to estrogen frequently masks an unrecognized vulvar disorder.** Persistent vaginal pain without intercourse should prompt evaluation of the pelvic floor muscles, urinary tract, and gastrointestinal tract.
 
-<p class="section-sources">Sources: <a href="?chapter=36#p531">Hazzard pp. 531–534</a>; Harrison 22e, p. 386; <a href="https://pubmed.ncbi.nlm.nih.gov/38822598/">EuroGuiDerm guideline, 2024</a>; <a href="https://vulvapoli.nl/wp-content/uploads/2023/11/Vulval-conditons-2022-JEADV.pdf">European vulval guideline, 2021</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/26942352/">ISSVD terminology, 2015</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=36#p531">Hazzard pp. 531–534</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/26942352/">ISSVD terminology, 2015</a>.</p>
 
 ## Vaginal disorders
 
@@ -252,7 +252,7 @@ SCC is the predominant primary type, preceded by vaginal intraepithelial neoplas
 
 Two-thirds of lesions arise in the upper vagina and are initially asymptomatic, though induration may be palpable. Presenting symptoms include bleeding, discharge, pain, or urinary and rectal complaints. Survival drops sharply beyond stage II.
 
-<p class="section-sources">Sources: <a href="?chapter=36#p533">Hazzard pp. 533–536</a>; Harrison 22e, pp. 3145, 3149, 3161; <a href="https://www.pfizermedical.com/estring/description">Estring prescribing information</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/35797481/">NAMS position statement, 2022</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=36#p533">Hazzard pp. 533–536</a></p>
 
 ## The cervix
 
@@ -303,7 +303,7 @@ no: Continue screening until criteria met, for at least 25 years after CIN 2+, o
 
 > Current practice (not the book): Israel's health basket covers cervical screening for women aged 25–65. Women 65 or older without screening in the past 10 years qualify for one test.
 
-<p class="section-sources">Sources: <a href="?chapter=36#p535">Hazzard pp. 535–537, 539</a>; Harrison 22e, p. 713; <a href="https://www.who.int/news-room/fact-sheets/detail/cervical-cancer">World Health Organization (WHO) fact sheet, 2026</a>; <a href="https://www.gov.il/BlobFolder/policy/mk01-2023/he/files_circulars_mk_mk01_2023.pdf#page=16">Israel Ministry of Health Circular 1/2023</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=36#p535">Hazzard pp. 535–537, 539</a></p>
 
 ## The uterus and postmenopausal bleeding
 
@@ -356,7 +356,7 @@ Office biopsy sensitivity exceeds 99% for some devices. Hazzard favors biopsy ov
 
 No formal guidelines govern frail, impaired older women, yet understanding the diagnosis improves palliative care. **Endometrial evaluation including biopsy can always be offered, guided by clinical judgment and patient wishes.**
 
-<p class="section-sources">Sources: <a href="?chapter=36#p537">Hazzard pp. 537–539</a>; Harrison 22e, p. 714; <a href="https://pubmed.ncbi.nlm.nih.gov/37337978/">FIGO endometrial cancer staging, 2023</a>; <a href="https://doi.org/10.1097/AOG.0000000000006275">ACOG Clinical Practice Update, 2026</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=36#p537">Hazzard pp. 537–539</a></p>
 
 ## Adnexal masses and ovarian cancer
 
@@ -399,7 +399,7 @@ Most women with ovarian cancer warrant surgery, even at advanced age, for stagin
 
 > Current practice (not the book): Germline *BRCA1/2* testing is recommended for all epithelial ovarian cancers. Maintenance oral poly-ADP ribose polymerase (PARP) inhibitors (niraparib, olaparib, rucaparib) after platinum chemotherapy improve survival.
 
-<p class="section-sources">Sources: <a href="?chapter=36#p539">Hazzard pp. 527, 539–540</a>; Harrison 22e, pp. 710, 712; <a href="https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/ovarian-cysts-in-postmenopausal-women-green-top-guideline-no-34/">RCOG Green-top Guideline 34, 2025</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=36#p539">Hazzard pp. 527, 539–540</a></p>
 
 ## Menopause and hormone therapy
 
@@ -450,7 +450,7 @@ New vasomotor symptoms years after menopause warrant a detailed history of timin
 
 When a hormonal cause remains uncertain, try **transdermal** estrogen for 1 to 3 months. Bypassing hepatic first-pass metabolism minimizes vascular risk.
 
-<p class="section-sources">Sources: <a href="?chapter=36#p540">Hazzard p. 540</a>; Harrison 22e, pp. 3143–3145; <a href="https://pubmed.ncbi.nlm.nih.gov/35797481/">NAMS position statement, 2022</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=36#p540">Hazzard p. 540</a></p>
 
 ## Urethral and bladder disorders
 
@@ -541,7 +541,7 @@ Surgery is tailored to the prolapsing compartment and sexual goals. Reconstructi
 
 Treat rectal prolapse surgically by reduction, fixation, or excision. Prescribe bowel regimens to prevent constipation and straining after every POP repair. Counsel patients that reducing prolapse can unmask stress urinary incontinence.
 
-<p class="section-sources">Sources: <a href="?chapter=36#p541">Hazzard pp. 527, 541–545</a>; <a href="https://www.nice.org.uk/guidance/ng123/chapter/Recommendations">NICE guideline NG123, 2019</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=36#p541">Hazzard pp. 527, 541–545</a></p>
 
 ## Book quirks
 

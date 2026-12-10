@@ -59,7 +59,7 @@ Long-term care (LTC) facilities amplify infections through close contact among f
 - **Sites amplified:** Respiratory, genitourinary, gastrointestinal, and skin infections.
 - **Outbreak pathogens:** Influenza, respiratory syncytial virus (RSV), *Streptococcus pyogenes*, *C. difficile*, and coronavirus disease 2019 (COVID-19).
 
-<p class="section-sources">Sources: <a href="?chapter=104#p1667">Hazzard pp. 1667–1669</a> · <a href="?chapter=104#book-figure-104-1">Figure 104-1</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/8554224/">Fata et al. 1996</a> · American Society for Parenteral and Enteral Nutrition (ASPEN)</p>
+<p class="section-sources">Sources: <a href="?chapter=104#p1667">Hazzard pp. 1667–1669</a> · <a href="?chapter=104#book-figure-104-1">Figure 104-1</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-80b1b47e42e14b119b805b9f">Asked 1x · 2021</a></p>
 
 ## Clinical presentation and diagnostic evaluation
@@ -89,7 +89,7 @@ Practice **culture stewardship** by almost universally avoiding surface wound sw
 
 > Current practice (not the book): Culture suspected symptomatic catheter-associated urinary tract infection (CAUTI) even without sepsis. Observe isolated delirium or falls lacking urinary or systemic signs.
 
-<p class="section-sources">Sources: <a href="?chapter=104#p1668">Hazzard pp. 1668–1669</a>, <a href="?chapter=104#p1671">p. 1671</a> · <a href="https://www.idsociety.org/practice-guideline/fever-and-infection-in-long-term-care-facilities/">Infectious Diseases Society of America (IDSA) long-term care guideline</a> · <a href="https://academic.oup.com/cid/article/50/5/625/324341">IDSA CAUTI guideline</a></p>
+<p class="section-sources">Sources: <a href="?chapter=104#p1668">Hazzard pp. 1668–1669</a>, <a href="?chapter=104#p1671">p. 1671</a></p>
 
 ## Antimicrobial pharmacology, dosing, adherence, and stewardship
 
@@ -237,7 +237,7 @@ Avoid antibiotics in Shiga-toxin diarrhea. Antibiotics risk triggering hemolytic
 
 > Current practice (not the book): Avoid nitrofurantoin if creatinine clearance is <30 mL/min. Adjust TMP-SMX at 15 to 29 mL/min (avoid <15 mL/min). Fosfomycin and pivmecillinam treat cystitis but never pyelonephritis.
 
-<p class="section-sources">Sources: <a href="?chapter=104#p1668">Hazzard p. 1668</a>, <a href="?chapter=104#p1671">pp. 1671–1675</a> · <a href="?chapter=104#book-table-104-1">Table 104-1</a> · <a href="?chapter=104#book-figure-104-3">Figure 104-3</a> · Surviving Sepsis Campaign (SSC) 2026 · Harrison 22e · American Heart Association (AHA) 2026 · American Dental Association (ADA) 2026 · American Thoracic Society (ATS) 2025 · American Geriatrics Society (AGS) Beers Criteria 2023</p>
+<p class="section-sources">Sources: <a href="?chapter=104#p1668">Hazzard p. 1668</a>, <a href="?chapter=104#p1671">pp. 1671–1675</a> · <a href="?chapter=104#book-table-104-1">Table 104-1</a> · <a href="?chapter=104#book-figure-104-3">Figure 104-3</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-f487d5826d3f57bd7350d653">Asked 1x · 2023</a></p>
 
 ## Gastrointestinal infections and Clostridioides difficile infection
@@ -290,7 +290,7 @@ Some high-risk patients with recent CDI need subsequent systemic antibiotics wit
 
 > Current practice (not the book): Guidelines advise against routine vancomycin or probiotic prophylaxis during antibiotics. Offer microbiota therapy after two recurrences. Bezlotoxumab targeted active infection and is now withdrawn.
 
-<p class="section-sources">Sources: <a href="?chapter=104#p1672">Hazzard pp. 1672–1673</a>, <a href="?chapter=104#p1675">p. 1675</a> · <a href="?chapter=104#book-table-104-1">Table 104-1</a> · IDSA / Society for Healthcare Epidemiology of America (SHEA) 2021 · American Gastroenterological Association (AGA) 2026 · Harrison 22e · <a href="https://soroka.dag.anova.co.il/2018/05/02/gastrointestinal-infections/">Soroka Medical Center antibiotic guidelines (22.11.2023)</a></p>
+<p class="section-sources">Sources: <a href="?chapter=104#p1672">Hazzard pp. 1672–1673</a>, <a href="?chapter=104#p1675">p. 1675</a> · <a href="?chapter=104#book-table-104-1">Table 104-1</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1eb064d03b4a7940c7ca9ab5,mcq-9314de1137fde9d2d0386670,mcq-f487d5826d3f57bd7350d653,mcq-a7798f290b31f35764fbf6d8,mcq-2f8468da786ef8f8b77c15fe">Asked 5x · 2026, 2025, 2023, 2022, 2020</a></p>
 
 ## Tuberculosis testing and atypical presentation
@@ -372,7 +372,7 @@ yes: Consider temporal artery biopsy (even without cranial signs) or early 18F-F
 no: Obtain chest, abdominal, and pelvic CT, or consider 18F-FDG-PET/CT to detect occult infection, vasculitis, or neoplasm (p. 1676)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=104#p1668">Hazzard p. 1668</a>, <a href="?chapter=104#p1675">pp. 1675–1676</a> · <a href="?chapter=104#book-table-104-2">Table 104-2</a> · Harrison 22e · European League Against Rheumatism (EULAR) 2023</p>
+<p class="section-sources">Sources: <a href="?chapter=104#p1668">Hazzard p. 1668</a>, <a href="?chapter=104#p1675">pp. 1675–1676</a> · <a href="?chapter=104#book-table-104-2">Table 104-2</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c8b02247f79a908e51cd5f6b,mcq-69627e46d0dee853a8d53e0e,mcq-863336ec5faa197f470aa3e6">Asked 3x · 2026, 2024, 2021</a></p>
 
 ## Immunizations, cocooning, and travel medicine
@@ -404,7 +404,7 @@ Older travelers face elevated risks from live vaccines, prophylaxis toxicity, an
 
 > Current practice (not the book): Routine 10-year yellow fever boosters ended in 2016. Azithromycin (500 mg daily for 3 days or 1000 mg once) replaces fluoroquinolones for severe travelers' diarrhea.
 
-<p class="section-sources">Sources: <a href="?chapter=104#p1668">Hazzard p. 1668</a>, <a href="?chapter=104#p1676">p. 1676</a> · <a href="https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/pneumonia-vaccine/">Israeli Ministry of Health (MoH) pneumococcal guidance</a> · <a href="https://www.gov.il/BlobFolder/policy/pneumo/he/files_publications_units_epidemiology_vaccine_guidelines_epi-08700425.pdf">MoH Epidemiology Guideline 08700425</a> · <a href="https://www.gov.il/BlobFolder/policy/mr09-2026/he/files_circulars_mr_mr09-2026.pdf#page=10">MoH Circular 09/2026</a> · World Health Organization (WHO) 2016 · Harrison 22e</p>
+<p class="section-sources">Sources: <a href="?chapter=104#p1668">Hazzard p. 1668</a>, <a href="?chapter=104#p1676">p. 1676</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-4022e7f03af5b3eaeb7ba769">Asked 1x · 2020</a></p>
 
 ## Book quirks

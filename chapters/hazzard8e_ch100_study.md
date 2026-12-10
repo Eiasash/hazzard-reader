@@ -129,7 +129,7 @@ Serum CK is normal in about 20% and at or below 12 times the upper limit of norm
 
 Standard immunosuppression does not halt progression, accelerates type II fiber atrophy, and may worsen walking decline. Consider immunosuppression only in narrow subgroups with rapid progression and CK above 15 times upper normal or autoimmune overlap. **Rehabilitation is the mainstay**, using prescribed strength training (which does not raise CK) and knee or foot-drop bracing. Dysphagia therapy includes IVIG, esophageal dilation, botulinum toxin, or cricopharyngeal myotomy.
 
-<p class="section-sources">Sources: <a href="?chapter=100#p1589">Hazzard p. 1589</a>, <a href="?chapter=100#p1592">p. 1592–1596</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/36198179/">ProDERM Trial, NEJM 2022</a>; Harrison's Principles of Internal Medicine, 22nd ed. pp. 2910–2916</p>
+<p class="section-sources">Sources: <a href="?chapter=100#p1589">Hazzard p. 1589</a>, <a href="?chapter=100#p1592">p. 1592–1596</a></p>
 
 ## Endocrine, metabolic, and infiltrative myopathies
 
@@ -195,7 +195,7 @@ Persistent weakness or hyperCKemia after stopping statins can occur even after 3
 
 Long-term **hydroxychloroquine (HCQ)** use (6 months to 21 years; median age 66 years in one study) causes myopathy. This lysosomal disorder produces proximal and axial weakness with dysphagia. Cardiac toxicity includes heart failure and QT interval prolongation, and respiratory failure occurs rarely. Biopsy shows rimmed vacuoles, marked acid phosphatase reactivity, and curvilinear bodies on electron microscopy; stopping HCQ is mainstay treatment.
 
-<p class="section-sources">Sources: <a href="?chapter=100#p1597">Hazzard p. 1597–1599</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/25694464/">EAS Consensus Statement, Eur Heart J 2015</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/35152405/">CPIC SLCO1B1 Guideline, 2022</a></p>
+<p class="section-sources">Sources: <a href="?chapter=100#p1597">Hazzard p. 1597–1599</a></p>
 
 ## Late-onset muscular dystrophies, mitochondrial, and paraspinal myopathies
 
@@ -261,7 +261,7 @@ About 75% stop glucocorticoids by 2 years, while 25% relapse and 10% to 30% requ
 
 > Current practice (not the book): The 2025 EULAR guidelines advise specialist referral, delaying glucocorticoids until confirmation, and 15–25 mg/day induction. Add interleukin-6 (IL-6) inhibitors (sarilumab or tocilizumab) or methotrexate in selected patients; avoid nonsteroidal anti-inflammatory drugs.
 
-<p class="section-sources">Sources: <a href="?chapter=100#p1600">Hazzard p. 1600–1602</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/42481270/">2025 EULAR PMR/LVV Recommendations</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/37792612/">SAPHYR Trial, NEJM 2023</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/36125471/">SEMAPHORE Trial, JAMA 2022</a></p>
+<p class="section-sources">Sources: <a href="?chapter=100#p1600">Hazzard p. 1600–1602</a></p>
 
 ## Giant cell arteritis
 
@@ -349,7 +349,7 @@ Obtain temporal artery biopsy (minimum 1 cm, preferably >2 cm) ideally within 1 
 
 > Current practice (not the book): Hazzard recommends routine low-dose aspirin. However, the 2021 ACR/Vasculitis Foundation guideline conditionally recommends aspirin only for critical or flow-limiting vertebral or carotid stenosis.
 
-<p class="section-sources">Sources: <a href="?chapter=100#p1603">Hazzard p. 1603–1606</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/37550004/">2023 EULAR Imaging Update</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/36351706/">2022 ACR/EULAR GCA Criteria</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/42481270/">2025 EULAR PMR/LVV Recommendations</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40174237/">SELECT-GCA Trial, NEJM 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/42521523/">SELECT-GCA 2-Year Extension, 2026</a>; <a href="https://doi.org/10.1002/art.41774">ACR/Vasculitis Foundation 2021 GCA Guideline</a></p>
+<p class="section-sources">Sources: <a href="?chapter=100#p1603">Hazzard p. 1603–1606</a></p>
 
 ## Book quirks
 
@@ -439,8 +439,6 @@ Obtain temporal artery biopsy (minimum 1 cm, preferably >2 cm) ideally within 1 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-0aa5f686e3b59340f14db1f7"><span>June 2025 Basic Q141</span> Early adjunctive tocilizumab in giant cell arteritis</a> <a class="study-source-link" href="?chapter=100#p1605" aria-label="exam reference, p1605">p1605</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-6a914458cacf7c8f2fe7390b"><span>June 2026 Basic Q116</span> Giant cell arteritis with acute vision loss and a negative biopsy</a> <a class="study-source-link" href="?chapter=100#p1605" aria-label="exam reference, p1605">p1605</a></p>
-
-
 
 <details class="study-self-check" data-check-key="100s:recall-5"><summary>How do EMG motor unit action potentials (MUAPs) differ between myopathy and neuropathy, and do normal aging or cool limbs cause fibrillations?</summary>
 

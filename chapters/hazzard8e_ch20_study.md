@@ -181,7 +181,7 @@ Early involvement matters because family caregivers face major financial and wor
 
 Both current and bereaved caregivers carry elevated mortality. Helping families settle relationships and say goodbye reduces the risk of a difficult grief process.
 
-<p class="section-sources">Sources: <a href="?chapter=20#p279">Hazzard p. 279–281</a>; Harrison 22e, pp. 86–87</p>
+<p class="section-sources">Sources: <a href="?chapter=20#p279">Hazzard p. 279–281</a></p>
 
 ## Vulnerable populations and barriers to care
 
@@ -232,7 +232,7 @@ Older adults encounter human immunodeficiency virus and acquired immunodeficienc
 
 Although older adults visit physicians frequently, they are **less likely to discuss sexual behavior** with clinicians. Never assume an older patient lacks sexual health needs or that family members know an HIV diagnosis. Social workers protect confidentiality, educate patients, and strengthen medical and informal care. They also coordinate respite, home health, hospice, counseling, and financial aid.
 
-<p class="section-sources">Sources: <a href="?chapter=20#p281">Hazzard p. 281–283</a>; Harrison 22e, pp. 66–69</p>
+<p class="section-sources">Sources: <a href="?chapter=20#p281">Hazzard p. 281–283</a></p>
 
 ## Abuse, neglect, cognitive impairment, mental health, and substance misuse
 
@@ -334,7 +334,7 @@ Medication interactions pose major risks in older adults. Three pharmacologic ha
 
 Social workers identify concrete exposures and harms. They explore the pain, isolation, or grief driving use so the underlying symptom is not dismissed. They also coordinate treatment with the medical team. For older adults unaware that drinking or medication use is hazardous, they deliver **educational interventions**.
 
-<p class="section-sources">Sources: <a href="?chapter=20#p283">Hazzard p. 283–285</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/28104184/">Yon et al. Lancet Global Health, 2017</a>; Harrison 22e, p. 3895</p>
+<p class="section-sources">Sources: <a href="?chapter=20#p283">Hazzard p. 283–285</a></p>
 
 ## Evolving team-based care models
 

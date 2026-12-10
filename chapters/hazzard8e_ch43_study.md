@@ -112,7 +112,7 @@ Walking is not fully automated in older age, linking **executive and attention d
 
 Extrinsic factors contribute to **35% to 45%** of injurious falls, and home hazards affect frail adults most. Risk reflects physical ability, exposure, and environment. Capable adults fall on icy paths, whereas frail people fall in safe homes. One-quarter to one-half of falls occur away from home, and stair falls double injury risk.
 
-<p class="section-sources">Sources: <a href="?chapter=43#p633">Hazzard p. 633–637</a>, <a href="?chapter=43#p641">p. 641</a> (<a href="?chapter=43#book-figure-43-1">Figure 43-1</a>, <a href="?chapter=43#book-table-43-1">Table 43-1</a>); <a href="?chapter=45#p670">Ch. 45 p. 670</a>; <a href="?chapter=74#p1147">Ch. 74 p. 1147</a>; <a href="?chapter=articles#law-card-ima-article-beers-2023">American Geriatrics Society (AGS) Beers 2023 required-article card (Table 3, p. 2066)</a>; Harrison 22e pp. 130, 178–180; Swanson & Robinson, Med Clin North Am 2020, p. 333.</p>
+<p class="section-sources">Sources: <a href="?chapter=43#p633">Hazzard p. 633–637</a>, <a href="?chapter=43#p641">p. 641</a> (<a href="?chapter=43#book-figure-43-1">Figure 43-1</a>, <a href="?chapter=43#book-table-43-1">Table 43-1</a>); <a href="?chapter=45#p670">Ch. 45 p. 670</a>; <a href="?chapter=74#p1147">Ch. 74 p. 1147</a>; <a href="?chapter=articles#law-card-ima-article-beers-2023">American Geriatrics Society (AGS) Beers 2023 required-article card (Table 3, p. 2066)</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-3929e741ee0d01c333a58865,mcq-172d42c25d100b9c49976bb4,mcq-1075f6c0fed2b86a8c672639,mcq-ea5d2390c7896a41cfa7e3a6,mcq-8bb3225a8c4eb0919527c5c1,mcq-7a1406b4b7eebfa0139f33f4,mcq-4cd9324a98a56ce5a20d1d9d,mcq-5324b8a6225029bff2dabcee">Asked 8x · 2025, 2024, 2023, 2021, 2020</a></p>
 
 ## Fall-risk screening and mobility assessment
@@ -174,7 +174,7 @@ no: Ask community adult about falls in past 12 months and test balance/mobility 
 Build individualized fall-prevention plan addressing vision, strength, coordination, balance, gait, medications, and environment (p. 637)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=43#p637">Hazzard p. 637–638</a> (<a href="?chapter=43#book-table-43-2">Table 43-2</a>), <a href="?chapter=9#p147">Ch. 9 p. 147</a>, <a href="?chapter=45#p673">Ch. 45 p. 673</a>, <a href="?chapter=55#p820">Ch. 55 p. 820</a> (<a href="?chapter=55#book-table-55-1">Table 55-1</a>); Tiedemann et al. Age Ageing 2008; World Falls Guidelines, 2022; <a href="https://www.nice.org.uk/guidance/ng249/chapter/Recommendations">NICE NG249, 2025</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=43#p637">Hazzard p. 637–638</a> (<a href="?chapter=43#book-table-43-2">Table 43-2</a>), <a href="?chapter=9#p147">Ch. 9 p. 147</a>, <a href="?chapter=45#p673">Ch. 45 p. 673</a>, <a href="?chapter=55#p820">Ch. 55 p. 820</a> (<a href="?chapter=55#book-table-55-1">Table 55-1</a>); Tiedemann et al. Age Ageing 2008.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2fdd846e83242323d98210d5,mcq-a95e9c5ca09aca36f108c948,mcq-041747d2188be93271d452d3">Asked 3x · 2026, 2024, 2023</a></p>
 
 ## Preventing falls
@@ -272,7 +272,7 @@ Expedited 1st-eye cataract surgery | 34% | p. 639
 Community exercise (64 RCTs) | 23% | p. 638
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=43#p633">Hazzard p. 633</a>, <a href="?chapter=43#p638">p. 638–641</a> (<a href="?chapter=43#book-table-43-3">Table 43-3</a>, <a href="?chapter=43#book-figure-43-2">Figures 43-2</a>–<a href="?chapter=43#book-figure-43-4">43-4</a>); <a href="?chapter=45#p669">Ch. 45 p. 669</a>, <a href="?chapter=45#p675">p. 675</a>; Swanson & Robinson, Med Clin North Am 2020, p. 327; World Falls Guidelines, 2022; <a href="https://www.nice.org.uk/guidance/ng249/chapter/Recommendations">NICE NG249, 2025</a>; Cochrane reviews (Clemson et al. 2023; Swarnalatha et al. 2026); <a href="https://doi.org/10.1056/NEJMoa2001500">PreFIT</a>; <a href="https://doi.org/10.1056/NEJMoa2002183">STRIDE</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=43#p633">Hazzard p. 633</a>, <a href="?chapter=43#p638">p. 638–641</a> (<a href="?chapter=43#book-table-43-3">Table 43-3</a>, <a href="?chapter=43#book-figure-43-2">Figures 43-2</a>–<a href="?chapter=43#book-figure-43-4">43-4</a>); <a href="?chapter=45#p669">Ch. 45 p. 669</a>, <a href="?chapter=45#p675">p. 675</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-ebb48fc2c1941aee8ce92d21,mcq-ff953c4f5cde2966a8ac98cc,mcq-e71329f82512960352dd33a0,mcq-c24f583e2f83fe771a93990b,mcq-57c4cc79fa07a7e570f0a73b">Asked 5x · 2025, 2024, 2023, 2022, 2021</a></p>
 
 ## Book quirks

@@ -111,8 +111,6 @@ In 30% or more of delirium cases, use of one or more specific medications contri
 - <span id="exam-mcq-af7e2902ab0c68c1979a7e51" data-exam-ids="mcq-af7e2902ab0c68c1979a7e51" data-exam-read-page="883" data-reader-metadata="exam"></span>Nonbenzodiazepine benzodiazepine receptor agonist hypnotics, including zolpidem, eszopiclone, and zaleplon
 - Tricyclic antidepressants
 
-<sub>Data from 2019 American Geriatrics Society Beers Criteria® Update Expert Panel. American Geriatrics Society 2019 Updated AGS Beers Criteria® for Potentially Inappropriate Medication Use in Older Adults, J Am Geriatr Soc. 2019;67(4):674–694.</sub>
-
 ### Relationship Between Delirium and Dementia
 
 Delirium and dementia frequently coexist, with dementia being a leading risk factor for delirium and delirium resulting in worsened cognitive functioning. The contribution of delirium to permanent cognitive impairment or dementia is an area of active research, given the fact that after delirium, some patients never recover to their baseline level of cognitive function. Delirium and dementia may represent two ends along a spectrum of cognitive impairment with “chronic delirium” and “reversible dementia” falling along a continuum. Dementia is the leading risk factor for delirium, and fully two-thirds of cases of delirium occur in patients with dementia. Studies have shown that delirium and dementia are both associated with decreased cerebral metabolism, cholinergic deficiency, inflammation and abnormal glucose metabolism, reflecting their overlapping clinical, metabolic, and cellular mechanisms. Delirium can alter the course of underlying dementia, with dramatic worsening of the trajectory of cognitive decline, resulting in more rapid progression of functional losses and worsened long-term outcomes including hospitalization and mortality. Additionally, postoperative cognitive decline is accelerated among patients with delirium.
@@ -213,8 +211,6 @@ At least 14 studies have examined primary prevention with nonpharmacologic multi
 | Vision impairment | • Provision of vision aids (eg, magnifiers, special lighting)<br>• Provision of adaptive equipment (eg, illuminated phone dials, large-print books) |
 | Hearing impairment | • Provision of amplifying devices; repair hearing aids<br>• Instruct staff in communication methods |
 | Dehydration | • Early recognition and volume repletion |
-
-<sub>Data from Inouye SK, Bogardus ST Jr, Charpentier PA, et al. A multicomponent intervention to prevent delirium in hospitalized older patients. N Engl J Med. 1999;340(9): 669–676.</sub>
 
 Preventive efforts for delirium will require system-wide changes and large-scale shifts in local and national policies and approaches to care. Recommended changes include routine cognitive and functional assessments on admission of all older patients, beginning in the emergency department setting; monitoring mental status as a “vital sign”; education of physicians and nurses to improve recognition and heighten awareness of the clinical implications; enhanced geriatric physician and nursing expertise; incentives to change practice patterns that lead to delirium (eg, immobilization, use of deliriogenic medications, bladder catheters, and physical restraints); and creation of systems that enhance high-quality geriatric care (eg, geriatric expertise, medication review, family involvement, case management, clinical pathways, and quality monitoring for delirium).
 

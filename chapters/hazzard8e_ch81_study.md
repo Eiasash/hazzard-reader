@@ -38,7 +38,7 @@ Non-tobacco exposures and impaired early lung growth cause substantial disease. 
 - **Impaired early lung growth:** Prematurity, low birth weight, bronchopulmonary dysplasia, and poor nutrition blunt peak lung function.
 - **Childhood and genetic risks:** Childhood asthma, smoke exposure, and alpha-1-antitrypsin (AAT) deficiency limit peak lung function.
 
-<p class="section-sources">Sources: <a href="?chapter=81#p1235">Hazzard pp. 1235–1237</a>, <a href="?chapter=81#p1242">p. 1242</a>; GOLD 2027 report (PDF p. 20); Harrison 22e (p. 2249).</p>
+<p class="section-sources">Sources: <a href="?chapter=81#p1235">Hazzard pp. 1235–1237</a>, <a href="?chapter=81#p1242">p. 1242</a></p>
 
 ## Aging physiology, histopathology, and pathogenesis
 
@@ -194,7 +194,7 @@ Pulmonary thromboembolism | 21% | p. 1247
 Respiratory failure | 14% | p. 1247
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=81#p1235">Hazzard pp. 1235–1236</a>, <a href="?chapter=81#p1242">pp. 1242–1247</a>, <a href="?chapter=81#book-table-81-4">Tables 81-4</a>–<a href="?chapter=81#book-table-81-8">81-8</a>; Stanojevic et al. Eur Respir J 2022; GOLD 2027 report (PDF pp. 25–26, 56–57, 79); Harrison 22e (pp. 2207, 2254–2257, Table 303-1).</p>
+<p class="section-sources">Sources: <a href="?chapter=81#p1235">Hazzard pp. 1235–1236</a>, <a href="?chapter=81#p1242">pp. 1242–1247</a>, <a href="?chapter=81#book-table-81-4">Tables 81-4</a>–<a href="?chapter=81#book-table-81-8">81-8</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-e53fe32921107e7f9d4490f5">Asked 1x · 2026</a></p>
 
 ## Stable COPD: inhaler selection and pharmacotherapy
@@ -265,7 +265,7 @@ Heart failure, cirrhosis, hypothyroidism, and cimetidine also raise theophylline
 
 > Current practice (not the book): For triple-therapy flares at eosinophils ≥300/µL, add dupilumab (chronic bronchitis) or mepolizumab. Ensifentrine eases dyspnea, and N-acetylcysteine or carbocysteine helps patients off ICS.
 
-<p class="section-sources">Sources: <a href="?chapter=81#p1247">Hazzard pp. 1247–1255</a>, <a href="?chapter=81#book-table-81-9">Tables 81-9</a>–<a href="?chapter=81#book-table-81-10">81-10</a>, <a href="?chapter=81#book-figure-81-2">Figure 81-2</a>; GOLD 2027 report (PDF pp. 79–82, 102, 182–183); Harrison 22e (pp. 2256–2258).</p>
+<p class="section-sources">Sources: <a href="?chapter=81#p1247">Hazzard pp. 1247–1255</a>, <a href="?chapter=81#book-table-81-9">Tables 81-9</a>–<a href="?chapter=81#book-table-81-10">81-10</a>, <a href="?chapter=81#book-figure-81-2">Figure 81-2</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d70f2a703a025f91d3f9a0c2,mcq-8a61d27740b818d564cb66db,mcq-0a8fce186272773039f15df2,mcq-18741c7ea62219890efeda8a,mcq-9e6331f91eab9337062372ca">Asked 5x · 2024, 2023, 2020</a></p>
 
 ## Vaccination, smoking cessation, oxygen, and ventilation
@@ -334,7 +334,7 @@ yes: Start acute noninvasive BPAP ventilation promptly to avoid intubation (p. 1
 no: Evaluate chronic home NIV indications: add home NIV if PaCO2 persists >53 mm Hg within 4 weeks post-flare (cuts readmission and death), or consider nocturnal NPPV for stable daytime PaCO2 ≥50 mm Hg or sleep hypoventilation >5 min on ≥2 L/min O2 (p. 1257)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=81#p1255">Hazzard pp. 1255–1257</a>, <a href="?chapter=81#book-table-81-11">Table 81-11</a>; GOLD 2027 report (PDF pp. 73–75, 98–101); Harrison 22e (p. 2259); <a href="https://www.gov.il/BlobFolder/policy/influenza/he/files_publications_units_epidemiology_vaccine_guidelines_360_Influenza.pdf">Israel MoH Influenza</a>; <a href="https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/pneumonia-vaccine/">Israel MoH PCV20</a>; <a href="https://www.gov.il/BlobFolder/policy/mr09-2026/he/files_circulars_mr_mr09-2026.pdf#page=10">Israel MoH Adult Vaccines</a>; <a href="https://www.gov.il/BlobFolder/policy/rsv-vaccine/he/files_publications_units_epidemiology_vaccine_guidelines_380_RSV_vaccine.pdf#page=8">Israel MoH RSV</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=81#p1255">Hazzard pp. 1255–1257</a>, <a href="?chapter=81#book-table-81-11">Table 81-11</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f94957c688e051f74a5dd7d3,mcq-6a3a4989b7a53b19593f44a7,mcq-26e8f15baa3a145e21c8d533">Asked 3x · 2024, 2023</a></p>
 
 ## Pulmonary rehabilitation, lung volume reduction, and transplantation
@@ -363,7 +363,7 @@ Selected severe emphysema patients may receive lung volume reduction surgery (LV
 
 > Current practice (not the book): In the National Emphysema Treatment Trial (NETT), high-risk criteria were FEV₁ ≤20% predicted. Patients also needed homogeneous emphysema or DLCO ≤20% predicted (30-day surgical mortality 16% versus 0% medical).
 
-<p class="section-sources">Sources: <a href="?chapter=81#p1257">Hazzard pp. 1257–1259</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/11596586/">NETT Research Group, N Engl J Med 2001</a>; Harrison 22e (p. 2258).</p>
+<p class="section-sources">Sources: <a href="?chapter=81#p1257">Hazzard pp. 1257–1259</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-1d7675d40164e88332093c6a">Asked 1x · 2020</a></p>
 
 ## Acute COPD exacerbations
@@ -444,7 +444,7 @@ Titrate O2 to SaO2 >88%; use NPPV for impending respiratory failure unless contr
 Before discharge: refer to pulmonary rehabilitation, reconcile medications, assess O2/NIV, and review care goals (p. 1261)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=81#p1236">Hazzard p. 1236</a>, <a href="?chapter=81#p1259">pp. 1259–1262</a>, <a href="?chapter=81#book-table-81-12">Table 81-12</a>, <a href="?chapter=81#book-table-81-13">Table 81-13</a>; IDSA seasonal influenza guideline 2019; GOLD 2027 report (PDF pp. 114–116, 125–129); Harrison 22e (p. 2259).</p>
+<p class="section-sources">Sources: <a href="?chapter=81#p1236">Hazzard p. 1236</a>, <a href="?chapter=81#p1259">pp. 1259–1262</a>, <a href="?chapter=81#book-table-81-12">Table 81-12</a>, <a href="?chapter=81#book-table-81-13">Table 81-13</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1f85de60d97070cafa120390,mcq-5db8763148c6144657ed06fc">Asked 2x · 2025, 2024</a></p>
 
 ## Palliative care and symptom management
@@ -496,7 +496,7 @@ Constipation | 44% | p. 1263
 Sleep disturbances | 40% | p. 1263
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=81#p1262">Hazzard pp. 1262–1264</a>, <a href="?chapter=81#book-table-81-14">Table 81-14</a>, <a href="?chapter=88#p1391">Ch. 88 p. 1391</a>; Ekström et al. JAMA 2022 (BEAMS); GOLD 2027 report (PDF p. 103); AGS Beers Criteria 2023.</p>
+<p class="section-sources">Sources: <a href="?chapter=81#p1262">Hazzard pp. 1262–1264</a>, <a href="?chapter=81#book-table-81-14">Table 81-14</a>, <a href="?chapter=88#p1391">Ch. 88 p. 1391</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-765f7737231c2578f2a85a38">Asked 1x · 2024</a></p>
 
 ## Book quirks

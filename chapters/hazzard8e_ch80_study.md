@@ -24,7 +24,7 @@ Evaluating an older adult's lungs requires weighing childhood development, cumul
 - Keeping vaccinations current
 - Providing supplemental oxygen when hypoxic
 
-<p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard p. 1229–1230</a>; <a href="?chapter=81#p1237">Chapter 81, p. 1237</a>; Harrison 22e, p. 2253.</p>
+<p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard p. 1229–1230</a>; <a href="?chapter=81#p1237">Chapter 81, p. 1237</a></p>
 
 ## Cellular aging: senescence, immune defense, cilia and extracellular matrix
 
@@ -61,7 +61,7 @@ Together, these cellular shifts reduce stress resilience and drive abnormal, pro
 Oxidative stress, telomere shortening, DNA damage, inflammation, and mitochondrial stress (p. 1230) -> Arrested proliferation with decreased apoptosis and persistent SASP (p. 1230) -> Memory T cells rise, naive T cells fall, ciliary movement slows, elastin shifts to rigid collagen (p. 1230) -> Chronic inflammation, abnormal fibrotic repair, and heightened infection susceptibility (p. 1230)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard p. 1229–1230</a>; <a href="?chapter=3#p50">Chapter 3, p. 50, 56–57</a>; <a href="?chapter=81#p1237">Chapter 81, p. 1237–1238</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/36857968/">Nambiar et al. 2023</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard p. 1229–1230</a>; <a href="?chapter=3#p50">Chapter 3, p. 50, 56–57</a>; <a href="?chapter=81#p1237">Chapter 81, p. 1237–1238</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-b51ad3fe1826ffb8741047b1">Asked 1x · 2026</a></p>
 
 ## Pulmonary function tests, airflow, lung volumes and gas transfer
@@ -104,7 +104,7 @@ Bronchial thickening, diaphragmatic weakness, and loss of elastic recoil (p. 123
 
 Consequently, mean arterial oxygen tension (PaO2) falls from **100 mm Hg** (13.3 kPa) at ages 18–24. It drops to 89 mm Hg (11.9 kPa) at age 65 or older. Arterial carbon dioxide tension (PaCO2) remains normal. Low TLC with low DLCO and progressive exertional dyspnea indicates parenchymal disease beyond normal aging.
 
-<p class="section-sources">Sources: <a href="?chapter=80#p1230">Hazzard p. 1230–1231</a>; <a href="?chapter=81#p1237">Chapter 81, p. 1237–1238</a>; <a href="?chapter=27#p375">Chapter 27, p. 375</a>; Harrison 22e, p. 2202, 2206–2207; Sharma &amp; Goodwin, 2006; <a href="https://doi.org/10.1183/13993003.01499-2021">European Respiratory Society (ERS)/American Thoracic Society (ATS) lung function standard, 2022</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=80#p1230">Hazzard p. 1230–1231</a>; <a href="?chapter=81#p1237">Chapter 81, p. 1237–1238</a>; <a href="?chapter=27#p375">Chapter 27, p. 375</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-b51ad3fe1826ffb8741047b1,mcq-e2505429368dfde81cea15ac,mcq-122d9fc74517c768b3d882c2,mcq-5687d58f50abb0a5affaee3d,mcq-72e3ae0b41e7da23ee8ad9df">Asked 5x · 2026, 2024, 2023, 2022</a></p>
 
 ## Idiopathic pulmonary fibrosis
@@ -150,7 +150,7 @@ no: Tailor supportive care, give oxygen if hypoxic (p. 1229), manage flares, and
 
 > Current practice (not the book): Nerandomilast 18 mg twice daily slowed 52-week FVC loss (−114.7 vs −183.5 mL; label −106 vs −170 mL). Diarrhea rose (41.3% vs 16.0%), without cutting exacerbation, hospitalization, or death (~15 months; hazard ratio 0.99; death 0.66).
 
-<p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard p. 1229, 1231–1232</a>; Harrison 22e, p. 2262–2263, 2265; National Institute for Health and Care Excellence (NICE) QS79; <a href="https://pubmed.ncbi.nlm.nih.gov/24836310/">INPULSIS, 2014</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/24836312/">ASCEND, 2014</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/22607134/">PANTHER-IPF, 2012</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/33974018/">CleanUP-IPF, 2021</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/33289822/">EME-TIPAC, 2020</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7667898/">ATS home oxygen guideline, 2020</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9851481/">ATS/ERS/Japanese Respiratory Society (JRS)/Latin American Thoracic Association (ALAT) guideline, 2022</a>; Thoracic Society of Australia and New Zealand (TSANZ), 2024; FIBRONEER-IPF, 2025–2026; nintedanib and nerandomilast prescribing information, 2025–2026.</p>
+<p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard p. 1229, 1231–1232</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d8222a690714331a4dd2ad76,mcq-86b262840f3c7de29023078e,mcq-91b98ca785a73e91ef64d8b4">Asked 3x · 2026, 2025, 2021</a></p>
 
 ## COVID-19 in the aging lung
@@ -159,7 +159,7 @@ The chapter uses coronavirus disease 2019 (COVID-19) to illustrate immune senesc
 
 Older adults develop respiratory failure within a **highly proinflammatory state**. This state activates disseminated intravascular coagulation (DIC) and multiorgan failure. Fewer T and B cells and impaired antigen-specific responses weaken adaptive viral clearance. An excessive innate response then drives cytokine release, IL-6 overproduction, and overwhelming lung injury.
 
-<p class="section-sources">Sources: <a href="?chapter=80#p1231">Hazzard p. 1231–1232</a>; Harrison 22e, p. 2793.</p>
+<p class="section-sources">Sources: <a href="?chapter=80#p1231">Hazzard p. 1231–1232</a></p>
 
 ## Protecting the aging lung
 
@@ -179,7 +179,7 @@ Although healthy lung function declines with age, targeted measures slow acceler
 
 > Current practice (not the book): In Israel, pulmonary rehabilitation is in the national health basket, funded by the health maintenance organization (HMO), with specialist or family-physician referral and ambulatory hospital-based options.
 
-<p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard p. 1229, 1232–1233</a>; Harrison 22e, p. 2205, 2258, 3684; <a href="https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/pneumonia-vaccine/">Israel Ministry of Health (MoH) pneumococcal guidance</a>; <a href="https://www.gov.il/BlobFolder/policy/rsv-vaccine/he/files_publications_units_epidemiology_vaccine_guidelines_380_RSV_vaccine.pdf#page=8">Israel MoH RSV guidance</a>; <a href="https://www.gov.il/BlobFolder/policy/mr09-2026/he/files_circulars_mr_mr09-2026.pdf#page=10">Israel MoH circular MR09-2026</a>; Israel MoH pulmonary rehabilitation rights page and Tel Aviv Sourasky Medical Center, 2026.</p>
+<p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard p. 1229, 1232–1233</a></p>
 
 ## Book quirks
 

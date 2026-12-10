@@ -20,7 +20,7 @@ An older-adult untreated metastatic colon cancer trial tested oxaliplatin with 5
 
 > Current practice (not the book): perform geriatric assessment before chemotherapy at age 65 or older. Cover function, comorbidity, falls, depression, cognition, nutrition, and CARG or Chemotherapy Risk Assessment Scale for High-Age Patients (CRASH) scoring.
 
-<p class="section-sources">Sources: <a href="?chapter=92#p1435">Hazzard pp. 1435–1436</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/29782209/">American Society of Clinical Oncology (ASCO) geriatric oncology guideline, 2018</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=92#p1435">Hazzard pp. 1435–1436</a></p>
 
 ## Reading the incidence and survival figures
 
@@ -64,7 +64,7 @@ Regular aspirin lowers CRC risk with a relative risk of **0.56–0.68**. Among 5
 
 Postmenopausal estrogen reduced CRC risk by 30% in cohorts but carries cardiovascular and breast risks. Statins used for at least **5 years** halved relative CRC risk in observational studies.
 
-<p class="section-sources">Sources: <a href="?chapter=92#p1437">Hazzard pp. 1437–1438</a>; Harrison 22e, pp. 653, 655–656.</p>
+<p class="section-sources">Sources: <a href="?chapter=92#p1437">Hazzard pp. 1437–1438</a></p>
 
 ## Colorectal cancer: screening and when to stop
 
@@ -99,7 +99,7 @@ no: Individualize screening modality, note sigmoidoscopy misses proximal tumors 
 
 > Current practice (not the book): Israel’s national screening program offers average-risk adults annual fecal immunochemical testing (FIT) at ages 50–74. A positive test requires colonoscopy.
 
-<p class="section-sources">Sources: <a href="?chapter=92#p1437">Hazzard p. 1437</a>, <a href="?chapter=92#p1439">pp. 1439–1440</a>; Harrison 22e, p. 653; <a href="https://www.gov.il/BlobFolder/policy/mr12-2014/he/files_circulars_mr_mr12_2014.pdf#page=2">Israel Ministry of Health (MoH) screening circular</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=92#p1437">Hazzard p. 1437</a>, <a href="?chapter=92#p1439">pp. 1439–1440</a></p>
 
 ## Colorectal cancer: resection and adjuvant therapy
 
@@ -129,7 +129,7 @@ Rectal cancer carries higher pelvic recurrence risk, which perioperative chemora
 
 After curative resection, lifetime risk is 3%–5% for another bowel cancer and over 15% for adenomas. Surveillance includes colonoscopy at **1 year** and usually every 3 years, plus carcinoembryonic antigen (CEA) testing. Add CT every 6 to 12 months for 3 years, though older adults less often receive timely endoscopy.
 
-<p class="section-sources">Sources: <a href="?chapter=92#p1440">Hazzard pp. 1440–1443</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/33271092/">André et al. Lancet Oncol 2020</a>; Harrison 22e, pp. 656–658.</p>
+<p class="section-sources">Sources: <a href="?chapter=92#p1440">Hazzard pp. 1440–1443</a></p>
 
 ## Metastatic colorectal cancer: resectability, fitness and molecular selection
 
@@ -165,7 +165,7 @@ Chemotherapy plus bevacizumab with prior thrombosis | 17.9% | p. 1444
 
 > Current practice (not the book): test metastatic CRC for RAS, BRAF V600E, and mismatch-repair status. Anti-EGFR therapy fits only left-sided RAS/RAF-wild-type tumors, and encorafenib–cetuximab treats BRAF V600E disease. Later options include trifluridine–tipiracil, regorafenib, and fruquintinib.
 
-<p class="section-sources">Sources: <a href="?chapter=92#p1441">Hazzard pp. 1441–1445</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/33264544/">André et al. 2020</a>; <a href="https://ascopubs.org/doi/10.1200/JCO.22.01690">ASCO metastatic colorectal cancer guideline, 2022</a>; Harrison 22e, p. 658.</p>
+<p class="section-sources">Sources: <a href="?chapter=92#p1441">Hazzard pp. 1441–1445</a></p>
 
 ## Pancreatic cancer: diagnosis, curative therapy and palliation
 
@@ -203,7 +203,7 @@ Match supportive interventions directly to symptoms without delaying for systemi
 - pancreatic enzymes for malabsorption
 - celiac plexus neurolysis for refractory pain
 
-<p class="section-sources">Sources: <a href="?chapter=92#p1445">Hazzard pp. 1445–1446</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/35834777/">Kindler et al. 2022</a>; Harrison 22e, pp. 671, 674, 676.</p>
+<p class="section-sources">Sources: <a href="?chapter=92#p1445">Hazzard pp. 1445–1446</a></p>
 
 ## Gastric cancer: surgery, perioperative therapy and advanced disease
 
@@ -221,7 +221,7 @@ In HER2-positive disease, adding **trastuzumab** to chemotherapy improved median
 
 > Current practice (not the book): preoperative FLOT (fluorouracil, leucovorin, oxaliplatin, docetaxel) treats fit localized gastric cancer. Advanced HER2-negative disease adds nivolumab (especially if programmed death-ligand 1 [PD-L1] score >5). HER2-positive disease adds trastuzumab with or without pembrolizumab.
 
-<p class="section-sources">Sources: <a href="?chapter=92#p1446">Hazzard pp. 1446–1448</a>; Harrison 22e, p. 649.</p>
+<p class="section-sources">Sources: <a href="?chapter=92#p1446">Hazzard pp. 1446–1448</a></p>
 
 ## Hepatocellular carcinoma: local and systemic therapy
 
@@ -243,7 +243,7 @@ In inoperable HCC with Child–Pugh A cirrhosis, sorafenib prolonged median over
 
 > Current practice (not the book): use atezolizumab–bevacizumab (after endoscopic variceal screening and band ligation) or durvalumab–tremelimumab first-line. Updated IMbrave050 data do not support adjuvant atezolizumab–bevacizumab.
 
-<p class="section-sources">Sources: <a href="?chapter=92#p1448">Hazzard pp. 1448–1449</a>; Harrison 22e, pp. 663–664; <a href="https://pubmed.ncbi.nlm.nih.gov/40554738/">SURF-RCT final analysis, 2025</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10663390/">American Association for the Study of Liver Diseases (AASLD) HCC guidance, 2023</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/41580093/">Yopp et al. 2026</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=92#p1448">Hazzard pp. 1448–1449</a></p>
 
 ## Esophageal, biliary tract and anal cancers
 
@@ -277,7 +277,7 @@ Sphincter-sparing fluorouracil, mitomycin, and radiation yields 60%–73% recurr
 
 > Current practice (not the book): metastatic anal cancer may respond well to carboplatin and paclitaxel. PD-1 checkpoint inhibitors have limited activity.
 
-<p class="section-sources">Sources: <a href="?chapter=92#p1449">Hazzard pp. 1449–1451</a>; Harrison 22e, pp. 644, 659, 668; <a href="https://pubmed.ncbi.nlm.nih.gov/37075781/">Kelley et al. Lancet 2023</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=92#p1449">Hazzard pp. 1449–1451</a></p>
 
 ## What sequencing can change
 

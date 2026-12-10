@@ -200,7 +200,7 @@ Education, income, neighborhood safety, and social networks strongly shape healt
 
 Racial and ethnic comparisons reflect lifelong exposures, migration histories, and healthcare barriers rather than group identity. In clinical care, ask what concrete obstacle limits participation. In population research, define exposures and denominators clearly. That separates social barriers from age structure and survival bias.
 
-<p class="section-sources">Sources: <a href="?chapter=2#p23">Hazzard p. 23–44</a> (Fries 1980; Verbrugge & Jette 1994; Buettner 2005; Freedman et al.; Precipitating Events Project; LIFE trial 2014)</p>
+<p class="section-sources">Sources: <a href="?chapter=2#p23">Hazzard p. 23–44</a> (Verbrugge & Jette 1994)</p>
 
 ## Common pitfalls
 
@@ -295,7 +295,7 @@ Racial and ethnic comparisons reflect lifelong exposures, migration histories, a
 | ~20% reduction (2.6 yr) | Major mobility disability risk cut by structured exercise in at-risk older adults (LIFE trial) | — |
 | 21.8% (rising) | Older-adult (65+) employment rose (21.8% in 2025) as income-supplement receipt fell | 2021 |
 
-<p class="section-sources">Sources: <a href="?chapter=2#p23">Hazzard pp. 23–44</a>; <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/02/shnaton-2024-internet.pdf">Brookdale 2024</a>; <a href="https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf">CBS 2026</a></p>
+<p class="section-sources">Sources: <a href="?chapter=2#p23">Hazzard pp. 23–44</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-180704b480f1812b1672abc2,mcq-c67df43fb4f95364375f911d,mcq-d2ff40cf73dadddd2214f235,mcq-e5e171a0f9f64094a50ab544,mcq-53129c84f608ac807da5bc14,mcq-6e0a38035542e644273558de,mcq-6bdf0a9ecbc4429ad722fe0c,mcq-6f21fad051c4bdf45e220b18,mcq-dc794bb08255721e56f05ae8,mcq-b43997ccbaf4ab24fb543218,mcq-265a3f4cda33cedc748cb1e7,mcq-c94fa29e4b2ba5f1c341cbc1,mcq-ba59a9ce44a01ad7c2566471">Asked 13x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Test yourself

@@ -46,7 +46,7 @@ Germline testing is recommended for breast cancer diagnosed at age 65 or younger
 - Multiple breast cancers or triple-negative disease
 - A close relative with early-onset, male, ovarian, pancreatic, or metastatic prostate cancer
 
-<p class="section-sources">Sources: <a href="?chapter=89#p1395">Hazzard p. 1395–1396</a>; Harrison's Principles of Internal Medicine (22e), pp. 633–634; National Cancer Institute, reproductive history fact sheet, 2016.</p>
+<p class="section-sources">Sources: <a href="?chapter=89#p1395">Hazzard p. 1395–1396</a></p>
 
 ## Histology and tumor biology in older women
 
@@ -78,7 +78,7 @@ Detecting a cancer is immediate, yet preventing one breast cancer death per 1,00
 
 In women over 70, a yearly clinical breast exam finds about 15% of cancers missed by mammography. It helps most when mammography is declined or unlikely to benefit. Monthly breast self-examination has uncertain value and no proven survival benefit. Still, many breast cancers are first noticed by patients themselves.
 
-<p class="section-sources">Sources: <a href="?chapter=89#p1396">Hazzard p. 1396–1398</a> (Table 89-1); <a href="?chapter=11#p161">Hazzard ch. 11, p. 161</a>; Harrison's Principles of Internal Medicine (22e), p. 634; Lee et al. BMJ 2013; Walter and Schonberg, JAMA 2014; <a href="https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/">Israel Ministry of Health</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=89#p1396">Hazzard p. 1396–1398</a> (Table 89-1); <a href="?chapter=11#p161">Hazzard ch. 11, p. 161</a>; Walter and Schonberg, JAMA 2014.</p>
 
 ## Presentation and diagnosis
 
@@ -110,7 +110,7 @@ yes: Test ER, PR, and HER2 receptors, then complete H&P, CBC, chemistry profile,
 no: Cyst resolving after aspiration needs no further biopsy; otherwise repeat biopsy, preferably excision, including for atypical ductal hyperplasia (p. 1397–1398)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=89#p1397">Hazzard p. 1397–1398</a> (Figure 89-3); Harrison's Principles of Internal Medicine (22e), p. 634.</p>
+<p class="section-sources">Sources: <a href="?chapter=89#p1397">Hazzard p. 1397–1398</a> (Figure 89-3).</p>
 
 ## Receptor testing and staging
 
@@ -132,7 +132,7 @@ Axillary dissection or sentinel lymph node biopsy (SLNB) finds metastases in und
 
 Classic LCIS is commoner before menopause and usually found incidentally on biopsy. It is nonpalpable, mammographically occult, and bilateral in 25% to 35% of cases. LCIS signals bilateral risk, as 20% to 40% later develop invasive cancer in either breast. Prefer close observation over aggressive surgery, considering tamoxifen case by case to markedly lower invasive risk.
 
-<p class="section-sources">Sources: <a href="?chapter=89#p1399">Hazzard p. 1399</a>; Harrison's Principles of Internal Medicine (22e), p. 636.</p>
+<p class="section-sources">Sources: <a href="?chapter=89#p1399">Hazzard p. 1399</a></p>
 
 ## Surgery and the axilla
 
@@ -155,7 +155,7 @@ If adjuvant chemotherapy will not be given, axillary dissection is not worth its
 
 > Current practice (not the book): For breast conservation at age ≥50, ASCO omits routine SLNB if axillary ultrasound is negative. Tumors must be ≤2 cm, grade 1–2, hormone receptor-positive, and HER2-negative.
 
-<p class="section-sources">Sources: <a href="?chapter=89#p1399">Hazzard p. 1399–1400</a>; ASCO sentinel lymph node biopsy guideline update, 2025.</p>
+<p class="section-sources">Sources: <a href="?chapter=89#p1399">Hazzard p. 1399–1400</a></p>
 
 ## Adjuvant radiation
 
@@ -167,7 +167,7 @@ Selected older women taking adjuvant endocrine therapy may omit radiation after 
 
 In clinical trials, 10-year local control was 98% versus 90% in women aged 70 and older. In women aged 65 and older, local recurrence was 0.9% versus 9.5%. Partial-breast techniques such as brachytherapy take days to weeks and may match whole-breast radiation.
 
-<p class="section-sources">Sources: <a href="?chapter=89#p1400">Hazzard p. 1400</a>; Hughes et al. CALGB 9343 (J Clin Oncol 2013); Kunkler et al. PRIME II (N Engl J Med 2023).</p>
+<p class="section-sources">Sources: <a href="?chapter=89#p1400">Hazzard p. 1400</a>; Hughes et al. CALGB 9343 (J Clin Oncol 2013).</p>
 
 ## Deciding on adjuvant systemic therapy
 
@@ -233,7 +233,7 @@ The Cancer and Aging Research Group–Breast Cancer (CARG-BC) score predicts gra
 
 Total scores classify toxicity risk as low (0–5), intermediate (6–11), or high (12 or more). This score outperforms general toxicity models and physician-rated performance status.
 
-<p class="section-sources">Sources: <a href="?chapter=89#p1395">Hazzard p. 1395</a>, <a href="?chapter=89#p1401">1401–1403</a> (Figure 89-5, Tables 89-2 and 89-3); ASCO geriatric oncology guideline update (Dale et al.), 2023; Magnuson et al. J Clin Oncol 2021.</p>
+<p class="section-sources">Sources: <a href="?chapter=89#p1395">Hazzard p. 1395</a>, <a href="?chapter=89#p1401">1401–1403</a> (Figure 89-5, Tables 89-2 and 89-3); Magnuson et al. J Clin Oncol 2021.</p>
 
 ## Adjuvant and primary endocrine therapy
 
@@ -245,7 +245,7 @@ Total scores classify toxicity risk as low (0–5), intermediate (6–11), or hi
 
 Long-term survival appears similar when surgery is deferred until progression, yet complete regression is uncommon. Salvage radiation often gives only partial control for masses over 3 cm or skin involvement. Reassess response periodically and favor primary surgery unless severe frailty or short life expectancy precludes it.
 
-<p class="section-sources">Sources: <a href="?chapter=89#p1402">Hazzard p. 1402–1403</a>; Harrison's Principles of Internal Medicine (22e), p. 638.</p>
+<p class="section-sources">Sources: <a href="?chapter=89#p1402">Hazzard p. 1402–1403</a></p>
 
 ## Metastatic breast cancer
 
@@ -280,7 +280,7 @@ yes: Start initial endocrine therapy (such as an aromatase inhibitor plus a CDK4
 no: Start systemic chemotherapy for visceral crisis, endocrine-refractory disease, or triple-negative tumors; sequential single agents match combinations with less toxicity (p. 1403–1404)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=89#p1403">Hazzard p. 1403–1405</a>; Harrison's Principles of Internal Medicine (22e), pp. 562, 639–640; Denosumab (Xgeva) prescribing information, 2026.</p>
+<p class="section-sources">Sources: <a href="?chapter=89#p1403">Hazzard p. 1403–1405</a></p>
 
 ## Treatment toxicities that distinguish the drugs
 
@@ -331,7 +331,7 @@ Fulvestrant causes injection-site pain, hot flashes, malaise, and nausea. Megest
 
 [June 2026 Basic Q145](?chapter=bank&q=mcq-550fdfd2885a7718c788d9b9)
 
-<p class="section-sources">Sources: <a href="?chapter=89#p1404">Hazzard p. 1404</a> (Table 89-4); Harrison's Principles of Internal Medicine (22e), pp. 84, 508, 558, 562–563, 593, 638, 757; Trastuzumab (Herceptin) prescribing information, 2026; Hadji et al. aromatase-inhibitor bone loss position statement, 2017.</p>
+<p class="section-sources">Sources: <a href="?chapter=89#p1404">Hazzard p. 1404</a> (Table 89-4).</p>
 
 ## Prevention
 
@@ -357,7 +357,7 @@ Hazzard reserves preventive medication for select high-risk older women with at 
 
 Symptoms should direct any further testing. Routine distant imaging, tumor markers, and laboratory panels do not improve survival in asymptomatic survivors.
 
-<p class="section-sources">Sources: <a href="?chapter=89#p1405">Hazzard p. 1405</a> (Table 89-5); Harrison's Principles of Internal Medicine (22e), p. 638.</p>
+<p class="section-sources">Sources: <a href="?chapter=89#p1405">Hazzard p. 1405</a> (Table 89-5).</p>
 
 ## Breast cancer in men
 
@@ -369,7 +369,7 @@ Most tumors are infiltrating ductal carcinomas, and 70% to 80% express ER. Stage
 
 > Current practice (not the book): Give adjuvant tamoxifen for 5 years, or 10 years if high-risk and tolerated. If contraindicated, combine an aromatase inhibitor with a gonadotropin-releasing hormone (GnRH) agonist or antagonist for gonadal suppression.
 
-<p class="section-sources">Sources: <a href="?chapter=89#p1405">Hazzard p. 1405–1406</a>; Harrison's Principles of Internal Medicine (22e), p. 639; ASCO male breast cancer guideline (Hassett et al.), 2020; ASCO sentinel lymph node biopsy guideline update, 2025.</p>
+<p class="section-sources">Sources: <a href="?chapter=89#p1405">Hazzard p. 1405–1406</a></p>
 
 ## Palliative care, disparities and access
 
@@ -377,7 +377,7 @@ Most tumors are infiltrating ductal carcinomas, and 70% to 80% express ER. Stage
 
 **Palliative care is not limited to end-of-life care.** Integrating palliative care alongside active anticancer therapy, including chemotherapy, improves quality of life and sometimes survival. Start palliative care at diagnosis of metastatic disease and early for symptomatic curable cancer. Early involvement eases symptom relief, family support, and transitions to hospice when needed.
 
-<p class="section-sources">Sources: <a href="?chapter=89#p1406">Hazzard p. 1406</a>; Harrison's Principles of Internal Medicine (22e), p. 66; ASCO palliative care guideline update, 2024.</p>
+<p class="section-sources">Sources: <a href="?chapter=89#p1406">Hazzard p. 1406</a></p>
 
 ## Book quirks
 

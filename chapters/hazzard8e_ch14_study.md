@@ -45,7 +45,7 @@ Geriatrics models, quality improvement (QI) projects, and clinical research serv
 
 Payment structure strongly determines whether effective programs survive (<a href="?chapter=14#book-table-14-3">Table 14-3</a>). **Fee-for-service reimbursement** rewards clinic visits and hospital stays. It rarely funds team conferences, caregiver counseling, or preventive home visits. By contrast, episode-based, value-based, and capitated financing reward preventing emergency visits, readmissions, and institutional care.
 
-<p class="section-sources">Sources: <a href="?chapter=14#p191">Hazzard p. 191–194</a>; Hazzard Ch. 12, p. 172; Harrison's 22e, Ch. 489, pp. 3876, 3896.</p>
+<p class="section-sources">Sources: <a href="?chapter=14#p191">Hazzard p. 191–194</a>; Hazzard Ch. 12, p. 172.</p>
 
 ## Hospital-based models
 
@@ -149,7 +149,7 @@ yes: Use AGS CoCare: Ortho for hip fracture co-management, Duke POSH for electiv
 no: Use an ACE unit (or MACE, ACE Consult, or ACE Tracker across general wards) for medical deconditioning, HELP for delirium prevention at age 70 or older, NICHE for unit nursing, or inpatient STRIDE for walking within 24 hours (p. 194, 197–200)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=14#p194">Hazzard p. 194–195</a>, <a href="?chapter=14#p197">p. 197–200</a>; Fox et al. 2012; Hung et al. 2013; Inouye et al. 1999; Hshieh et al. 2018; Hastings et al. 2023; Grigoryan et al. 2014; McDonald et al. 2018.</p>
+<p class="section-sources">Sources: <a href="?chapter=14#p194">Hazzard p. 194–195</a>, <a href="?chapter=14#p197">p. 197–200</a>; Hung et al. 2013; McDonald et al. 2018.</p>
 
 ## Community-based models
 
@@ -208,7 +208,7 @@ Pooled capitated funding covers all medical and long-term care, allowing flexibl
 
 In a cluster-RCT of 5,451 adults aged 70 years and older, the primary outcome was negative. First adjudicated serious fall injury did not fall (4.9 versus 5.3 per 100 person-years). The hazard ratio (HR) was 0.92 (95% confidence interval [CI] 0.80–1.06, P = 0.25). Self-reported fall injuries were modestly lower (HR 0.90).
 
-<p class="section-sources">Sources: <a href="?chapter=14#p196">Hazzard p. 196</a>, <a href="?chapter=14#p200">p. 200–202</a>; Harrison's 22e, Ch. 28, p. 181; Counsell et al. 2007; Bhasin et al. 2020.</p>
+<p class="section-sources">Sources: <a href="?chapter=14#p196">Hazzard p. 196</a>, <a href="?chapter=14#p200">p. 200–202</a>; Bhasin et al. 2020.</p>
 
 ## Home care and specialized outpatient models
 
@@ -292,7 +292,7 @@ Teams provide at least **one phone contact every 4 months**. One-year outcomes s
 - Unstable cardiac disease
 - Moderate-to-severe cognitive impairment
 
-<p class="section-sources">Sources: <a href="?chapter=14#p193">Hazzard p. 193</a>, <a href="?chapter=14#p196">p. 196</a>, <a href="?chapter=14#p200">p. 200–203</a>, <a href="?chapter=14#p205">p. 205</a>; Hazzard Ch. 17, pp. 238, 243; Boult et al. 2011; De Jonge et al. 2014; Levine et al. 2020; Edgar et al. 2024; Szanton et al. 2019; Reuben et al. 2019; Morey et al. 2018.</p>
+<p class="section-sources">Sources: <a href="?chapter=14#p193">Hazzard p. 193</a>, <a href="?chapter=14#p196">p. 196</a>, <a href="?chapter=14#p200">p. 200–203</a>, <a href="?chapter=14#p205">p. 205</a>; Hazzard Ch. 17, pp. 238, 243; De Jonge et al. 2014; Reuben et al. 2019; Morey et al. 2018.</p>
 
 ## Implementation, sustainability, and dissemination
 

@@ -67,7 +67,7 @@ Cardiogenic syncope stems from arrhythmias, low cardiac output, or outflow obstr
 - Exertional or supine onset
 - Few prior episodes and family history of sudden cardiac death (SCD)
 
-<p class="section-sources">Sources: <a href="?chapter=77#p1193">Hazzard p. 1193–1195</a> · <a href="?chapter=77#book-table-77-1">Table 77-1</a> · <a href="?chapter=77#book-table-77-2">Table 77-2</a> · Harrison 22e p. 158 · 2017 ACC/AHA/HRS &amp; 2018 ESC syncope guidelines</p>
+<p class="section-sources">Sources: <a href="?chapter=77#p1193">Hazzard p. 1193–1195</a> · <a href="?chapter=77#book-table-77-1">Table 77-1</a> · <a href="?chapter=77#book-table-77-2">Table 77-2</a></p>
 
 ## Bradyarrhythmias and cardiac pacing
 
@@ -163,7 +163,7 @@ Discuss device preferences before implantation and encourage early advance direc
 
 The 2010 Heart Rhythm Society (HRS) consensus requires a written request plus a do-not-resuscitate (DNR) order. See the Israeli context below for local guidance separating shock deactivation from stopping continuous pacing.
 
-<p class="section-sources">Sources: <a href="?chapter=77#p1193">Hazzard p. 1193–1200</a> · <a href="?chapter=77#book-table-77-3">Table 77-3</a> · <a href="?chapter=77#book-table-77-4">Table 77-4</a> · <a href="?chapter=77#book-table-77-5">Table 77-5</a> · <a href="?chapter=77#book-figure-77-1a">Figs. 77-1A</a>, <a href="?chapter=77#book-figure-77-1b">77-1B</a>, <a href="?chapter=77#book-figure-77-1c">77-1C</a>, <a href="?chapter=77#book-figure-77-1d">77-1D</a>, <a href="?chapter=77#book-figure-77-2a">77-2A</a>, <a href="?chapter=77#book-figure-77-3a">77-3A</a>, <a href="?chapter=77#book-figure-77-4a">77-4A</a>, <a href="?chapter=77#book-figure-77-4b">77-4B</a>, <a href="?chapter=77#book-figure-77-4c">77-4C</a>, <a href="?chapter=77#book-figure-77-4d">77-4D</a>, <a href="?chapter=77#book-figure-77-4e">77-4E</a>, <a href="?chapter=77#book-figure-77-4f">77-4F</a>, <a href="?chapter=77#book-figure-77-5a">77-5A</a> · 2018 ACC/AHA/HRS bradycardia guideline (Harrison 22e p. 1930) · 2025 European Society of Cardiology / European Heart Rhythm Association (ESC/EHRA) conduction system pacing consensus · 2010 HRS consensus</p>
+<p class="section-sources">Sources: <a href="?chapter=77#p1193">Hazzard p. 1193–1200</a> · <a href="?chapter=77#book-table-77-3">Table 77-3</a> · <a href="?chapter=77#book-table-77-4">Table 77-4</a> · <a href="?chapter=77#book-table-77-5">Table 77-5</a> · <a href="?chapter=77#book-figure-77-1a">Figs. 77-1A</a>, <a href="?chapter=77#book-figure-77-1b">77-1B</a>, <a href="?chapter=77#book-figure-77-1c">77-1C</a>, <a href="?chapter=77#book-figure-77-1d">77-1D</a>, <a href="?chapter=77#book-figure-77-2a">77-2A</a>, <a href="?chapter=77#book-figure-77-3a">77-3A</a>, <a href="?chapter=77#book-figure-77-4a">77-4A</a>, <a href="?chapter=77#book-figure-77-4b">77-4B</a>, <a href="?chapter=77#book-figure-77-4c">77-4C</a>, <a href="?chapter=77#book-figure-77-4d">77-4D</a>, <a href="?chapter=77#book-figure-77-4e">77-4E</a>, <a href="?chapter=77#book-figure-77-4f">77-4F</a>, <a href="?chapter=77#book-figure-77-5a">77-5A</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-80487577b314a49f9eb9ccb2">Asked 1x · 2023</a></p>
 
 ## Atrial fibrillation: rate, rhythm, and ablation
@@ -218,7 +218,7 @@ HFrEF meta-analyses show lower mortality with ablation. In CABANA, however, hear
 
 > Current practice (not the book): Catheter ablation is first-line in selected younger, low-comorbidity patients with symptomatic paroxysmal AF. It also benefits suitable HFrEF patients on guideline-directed medical therapy (GDMT).
 
-<p class="section-sources">Sources: <a href="?chapter=77#p1194">Hazzard p. 1194</a>, <a href="?chapter=77#p1200">1200–1202</a> · <a href="?chapter=77#book-table-77-6">Table 77-6</a> · 2023 ACC/AHA/American College of Chest Physicians (ACCP)/HRS AF guideline · 2024 ESC AF guideline · 2023 American Geriatrics Society (AGS) Beers Criteria &amp; 2025 AGS Alternatives · Harrison 22e pp. 1949–1952</p>
+<p class="section-sources">Sources: <a href="?chapter=77#p1194">Hazzard p. 1194</a>, <a href="?chapter=77#p1200">1200–1202</a> · <a href="?chapter=77#book-table-77-6">Table 77-6</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2f108a771e027a49d0986f2e,mcq-cdc9bd78706bb7538460a9ec,mcq-f2071d46927ab12d9f43632b">Asked 3x · 2026, 2024</a></p>
 
 ## Atrial fibrillation: stroke prevention and anticoagulation
@@ -313,7 +313,7 @@ In cryptogenic stroke, or embolic stroke of undetermined source (ESUS), ~30% of 
 
 > Current practice (not the book): In subclinical AF of 6 min to 24 h, apixaban reduces stroke or systemic embolism. However, it increases major bleeding versus aspirin.
 
-<p class="section-sources">Sources: <a href="?chapter=77#p1194">Hazzard p. 1194</a>, <a href="?chapter=77#p1202">1202–1205</a> · <a href="?chapter=77#book-table-77-7">Table 77-7</a> · <a href="?chapter=77#book-table-77-8">Table 77-8</a> · <a href="?chapter=77#book-table-77-9">Table 77-9</a> · <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_2_303937322.pdf#page=3">Israeli Ministry of Health (MoH) dabigatran label</a> · 2023 ACC/AHA/ACCP/HRS AF guideline · 2024 ESC AF guideline · 2023 AGS Beers Criteria &amp; 2025 Alternatives · 2025 Society for Cardiovascular Angiography and Interventions (SCAI)/HRS LAAO guideline · Harrison 22e pp. 1947, 1950–1951</p>
+<p class="section-sources">Sources: <a href="?chapter=77#p1194">Hazzard p. 1194</a>, <a href="?chapter=77#p1202">1202–1205</a> · <a href="?chapter=77#book-table-77-7">Table 77-7</a> · <a href="?chapter=77#book-table-77-8">Table 77-8</a> · <a href="?chapter=77#book-table-77-9">Table 77-9</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-102e4ab82b9fd8d644e4dbbb,mcq-9cf3a3d46c26e13809d224e1,mcq-0cd20cd280f46d0acf25449c,mcq-ef2bb73ec06eb89fbd6291e8,mcq-93e0cbe108de9a8412f0af06,mcq-52e0e246a50af6e23d65cdc9,mcq-85190c8c8b3e355b84d145cd">Asked 7x · 2026, 2025, 2024, 2023, 2020</a></p>
 
 ## Atrial flutter, supraventricular tachyarrhythmias, and ventricular arrhythmias
@@ -354,7 +354,7 @@ An **implantable cardioverter-defibrillator (ICD)** placed just 2 weeks after MI
 
 Age alone should not bar an ICD, though octogenarian survival data remain limited. Individualize by function, cognition, and comorbidities. Discuss shock burdens at implantation and the option to deactivate shocks near death (see Israeli context below).
 
-<p class="section-sources">Sources: <a href="?chapter=77#p1194">Hazzard p. 1194</a>, <a href="?chapter=77#p1206">1206–1207</a> · <a href="?chapter=77#book-table-77-10">Table 77-10</a> · 2015 ACC/AHA/HRS SVT guideline · 2017 AHA/ACC/HRS ventricular arrhythmias and sudden cardiac death guideline · Harrison 22e pp. 1943, 1952, 1999</p>
+<p class="section-sources">Sources: <a href="?chapter=77#p1194">Hazzard p. 1194</a>, <a href="?chapter=77#p1206">1206–1207</a> · <a href="?chapter=77#book-table-77-10">Table 77-10</a> · 2015 ACC/AHA/HRS SVT guideline · 2017 AHA/ACC/HRS ventricular arrhythmias and sudden cardiac death guideline</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-eea29e0984ea5088b834d159">Asked 1x · 2023</a></p>
 
 ## Book quirks

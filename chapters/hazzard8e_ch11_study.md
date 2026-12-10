@@ -36,7 +36,7 @@ no: Avoid if shorter than time-to-benefit; let patient values guide close calls 
 
 **Pitfall.** Detecting more asymptomatic disease does not guarantee net benefit during a patient's lifetime. Weigh immediate harms against delayed benefits alongside life expectancy and patient values.
 
-<p class="section-sources">Sources: <a href="?chapter=11#p157">Hazzard pp. 157–160</a>, <a href="?chapter=11#p164">164</a>; <a href="?chapter=11#book-figure-11-1">Figures 11-1</a> and <a href="?chapter=11#book-figure-11-2">11-2</a>; ePrognosis (eprognosis.ucsf.edu)</p>
+<p class="section-sources">Sources: <a href="?chapter=11#p157">Hazzard pp. 157–160</a>, <a href="?chapter=11#p164">164</a>; <a href="?chapter=11#book-figure-11-1">Figures 11-1</a> and <a href="?chapter=11#book-figure-11-2">11-2</a></p>
 
 ## Cancer screening
 
@@ -128,7 +128,7 @@ Lung low-dose CT (heavy smokers) | 6 | p. 163
 | Lung | 6 years | 15 smoke-free years or unfit for surgery | Low-dose CT ages 60–74 (≥20 pack-years) |
 | Prostate | >10 years | Routine screening advised against | Routine PSA screening advised against |
 
-<p class="section-sources">Sources: <a href="?chapter=11#p160">Hazzard pp. 160–164</a>, <a href="?chapter=11#book-table-11-1">Table 11-1</a>, <a href="?chapter=11#book-figure-11-1">Figure 11-1</a>; <a href="?chapter=8#p119">pp. 119</a>, <a href="?chapter=89#p1395">1395–1396</a>, <a href="?chapter=99#p1561">1561</a>; <a href="https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/">Israel MoH (mammography)</a>; <a href="https://www.gov.il/BlobFolder/policy/mr12-2014/he/files_circulars_mr_mr12_2014.pdf#page=2">Israel MoH (colorectal)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40158525/">COLONPREV (Castells, Lancet 2025)</a>; <a href="https://www.gov.il/BlobFolder/policy/mtr01-2026/he/files_circulars_mtr_mtr01-2026.pdf#page=3">Israel MoH 1/2026 (lung)</a>; <a href="https://www.gov.il/BlobFolder/reports/prostate-cancer-2024/he/files_publications_units_ICDC_prostate-cancer-2024.pdf#page=3">Israel MoH (prostate)</a></p>
+<p class="section-sources">Sources: <a href="?chapter=11#p160">Hazzard pp. 160–164</a>, <a href="?chapter=11#book-table-11-1">Table 11-1</a>, <a href="?chapter=11#book-figure-11-1">Figure 11-1</a>; <a href="?chapter=8#p119">pp. 119</a>, <a href="?chapter=89#p1395">1395–1396</a>, <a href="?chapter=99#p1561">1561</a></p>
 
 ## Treating asymptomatic chronic conditions
 
@@ -159,7 +159,7 @@ Stopping statins may be reasonable with frailty, multimorbidity, functional decl
 | Intensive glycemic control | **8–15 years** | Immediate serious hypoglycemia |
 | Depression | **6–8 weeks** (stimulants: days) | Worthwhile even with months to live |
 
-<p class="section-sources">Sources: <a href="?chapter=11#p161">Hazzard pp. 161</a>, <a href="?chapter=11#p163">163</a>, <a href="?chapter=11#p164">164–165</a>, <a href="?chapter=11#book-table-11-2">Table 11-2</a>; <a href="?chapter=65#p1014">pp. 1014</a>, <a href="?chapter=74#p1141">1141</a>; Chen, JAMA Intern Med 2022; Yourman, JAMA Intern Med 2021; <a href="https://www.ias.org.il/dislipidemia2021.pdf#page=38">Israeli dyslipidemia guideline (2021)</a></p>
+<p class="section-sources">Sources: <a href="?chapter=11#p161">Hazzard pp. 161</a>, <a href="?chapter=11#p163">163</a>, <a href="?chapter=11#p164">164–165</a>, <a href="?chapter=11#book-table-11-2">Table 11-2</a>; <a href="?chapter=65#p1014">pp. 1014</a>, <a href="?chapter=74#p1141">1141</a></p>
 
 ## Immunization
 
@@ -223,7 +223,7 @@ With RZV, any injection-site pain occurred in 78% and myalgia or fatigue in 45%,
 | RSV | Not in book | Shared decision ≥60; eligible 18–59 if high-risk |
 | Meningococcal | Risk-based in adults (asplenia, complement, HIV, exposure) | Risk-based |
 
-<p class="section-sources">Sources: <a href="?chapter=11#p165">Hazzard p. 165</a>; <a href="?chapter=3#p60">pp. 60–61</a>, <a href="?chapter=81#p1255">1255–1256</a>, <a href="?chapter=105#p1690">1690</a>, <a href="?chapter=107#p1728">1728–1729</a>; Harrison 22e pp. 1004, 1118, 1594; DiazGranados, NEJM 2014; <a href="https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/pneumonia-vaccine/">Israel MoH (pneumococcal)</a>; <a href="https://www.gov.il/BlobFolder/policy/influenza/he/files_publications_units_epidemiology_vaccine_guidelines_360_Influenza.pdf">Israel MoH (influenza)</a>; <a href="https://www.gov.il/BlobFolder/policy/dtap/he/files_publications_units_epidemiology_vaccine_guidelines_200_DTaP.pdf#page=5">Israel MoH (Tdap)</a>; <a href="https://www.gov.il/BlobFolder/policy/herpeszoster/he/files_publications_units_epidemiology_vaccine_guidelines_290_HerpesZoster.pdf#page=3">Israel MoH (zoster)</a>; <a href="https://www.gov.il/BlobFolder/policy/rsv-vaccine/he/files_publications_units_epidemiology_vaccine_guidelines_380_RSV_vaccine.pdf#page=8">Israel MoH (RSV)</a></p>
+<p class="section-sources">Sources: <a href="?chapter=11#p165">Hazzard p. 165</a>; <a href="?chapter=3#p60">pp. 60–61</a>, <a href="?chapter=81#p1255">1255–1256</a>, <a href="?chapter=105#p1690">1690</a>, <a href="?chapter=107#p1728">1728–1729</a></p>
 
 ## Activity, nutrition and social health
 
@@ -264,7 +264,7 @@ Major depression affects 2% of adults older than 55, and 14% report depressive s
 | Social health | Abbreviated Berkman–Syme index; UCLA 3-item scale | Identify loneliness; address sensory or mobility barriers |
 | Depression | PHQ-2 or PHQ-9 | Positive screen triggers clinical evaluation and follow-up |
 
-<p class="section-sources">Sources: <a href="?chapter=11#p165">Hazzard pp. 165–168</a>, <a href="?chapter=11#book-table-11-3">Table 11-3</a>; <a href="?chapter=30#p406">pp. 406</a>, <a href="?chapter=54#p807">807</a>; <a href="https://me.health.gov.il/older-adult/keep-me-healthy/healthy-lifestyle/physical-exercise/physical-activity/">Israel MoH (physical activity)</a></p>
+<p class="section-sources">Sources: <a href="?chapter=11#p165">Hazzard pp. 165–168</a>, <a href="?chapter=11#book-table-11-3">Table 11-3</a>; <a href="?chapter=30#p406">pp. 406</a>, <a href="?chapter=54#p807">807</a></p>
 
 ## Tobacco, alcohol, obesity and drug use
 
@@ -374,8 +374,6 @@ Prevention in this setting shifts toward **immediate comfort** and function, inc
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-6a3a4989b7a53b19593f44a7"><span>June 2023 Q85</span> Pneumococcal vaccination in COPD</a> <a class="study-source-link" href="?chapter=11#p165" aria-label="exam reference, p165">p165</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-a542a3a627e208dabd1e6265"><span>June 2026 Q10</span> Prioritizing deprescribing</a> <a class="study-source-link" href="?chapter=11#p169" aria-label="exam reference, p169">p169</a></p>
-
-
 
 <details class="study-self-check" data-check-key="11s:1"><summary>What estimated life expectancy guides cancer screening decisions, and when do the authors advise against colorectal cancer screening?</summary>
 

@@ -50,13 +50,13 @@ In estimating life expectancy, it is useful to have a general idea of the distri
 
 ![Figure 11-1](hazzard8e_ch11_figure-11-1_p158.webp)
 
-*Figure 11-1. Algorithm for decisions on preventive medical interventions in older adults. Printed p. 158.*
+*Figure 11-1. Algorithm for decisions on preventive medical interventions in older adults.*
 
 <a id="p159"></a>**[p. 159]**
 
 ![Figure 11-2](hazzard8e_ch11_figure-11-2_p159.webp)
 
-*Figure 11-2. Upper, middle, and lower quartiles of life expectancy for men (A) and women (B) at selected ages. Printed p. 159.*
+*Figure 11-2. Upper, middle, and lower quartiles of life expectancy for men (A) and women (B) at selected ages.*
 
 various ages. For example, when estimating the life expectancy of an 80-year-old woman, it is useful to know that approximately 25% of 80-year-old women will live more than 13 years, 50% will live at least 9 years, and 25% will live 5 years or less. Figure 11-2 presents the upper, middle, and lower quartiles of life expectancy for the US population according to age and sex, and illustrates the substantial variability in life expectancy that exists at each age. Although it is impossible for clinicians to predict the exact life expectancy of an individual person, it is possible to use clinical judgment to make reasonable estimates of whether a person is likely to live substantially longer or shorter than an average person in his/her age cohort. Such estimates, while not perfect, would allow for better estimations of potential benefits and harms of screening than focusing on age alone.
 
@@ -118,8 +118,6 @@ Harms of colorectal cancer screening Approximately 1 of 10 older adults who subm
 
 ![Table 11-1](hazzard8e_ch11_table-11-1_p162.webp)
 
-*Table 11-1. Guideline recommendations for cancer screening in older adults. Printed p. 162.*
-
 <a id="p163"></a>**[p. 163]**
 
 Recommendations The USPSTF recommends colorectal cancer screening for all older adults age 45 to 75 and that screening decisions should be selectively offered to persons 76 to 85 years based on overall health and prior screening history. The American Cancer Society recommends screening begin at age 45, continue until age 75 for individuals with greater than a 10-year life expectancy, individualized decisions for adults age 76 to 85, and screening be discouraged if older than 85. Most guidelines recommend annual screening fecal occult blood testing or fecal immunochemical testing and/or flexible sigmoidoscopy every 5 years or colonoscopy every 10 years for average risk (see Table 11-1). There is no evidence available to determine which screening method is preferable or when screening should stop. However, prior to FOBT or FIT testing, it is important to discuss the risk of false positives and whether individuals would be willing to undergo a colonoscopy if the test returns positive. In addition, individuals should receive information on procedural risks of colonoscopies, sedation, and the need to arrange transportation. The authors recommend against screening for colorectal cancer if a person has an estimated life expectancy of less than 10 years. For persons with life expectancies around 10 years, the decision to screen is a close call, and patient preferences should play a major role in the decision to screen. Notably, colorectal screening may have a larger benefit among older adults if they have never been screened before. For healthy older people who have a life expectancy greater than 10 years, colorectal cancer screening regardless of age, is a reasonable recommendation based on available data. The ePrognosis Cancer Screening guide ([http://cancerscreening.eprognosis.org/](<https://eprognosis.ucsf.edu/cancer/>)) compares a patient’s life expectancy with the time-to-benefit for colorectal cancer screening to help clinicians determine whether colorectal cancer screening is likely to help a patient.
@@ -169,8 +167,6 @@ Treatment of asymptomatic chronic conditions such as hypertension and diabetes a
 Unfortunately, there is tremendous uncertainty surrounding the time-to-benefit for various interventions. Long-term follow up studies of more intensive glycemic control suggests that it take 8 to 15 years for the clinical benefits to be seen (Table 11-2). Studies of more intensive blood pressure control suggests that it take 1 to 3 years for clinical benefits to be seen. For HMG-CoA Reductase inhibitors (“statins”), the time-to-benefit appears to be dependent on clinical situation, with nearly immediate (< 3 months) benefit in patients with recent myocardial infarction and increasing to several years for primary prevention of major adverse cardiovascular events (see Table 11-2).
 
 ![Table 11-2](hazzard8e_ch11_table-11-2_p164.webp)
-
-*Table 11-2. Estimated times to benefit for the treatment of common chronic conditions. Printed p. 164.*
 
 <a id="p165"></a>**[p. 165]**
 
@@ -223,8 +219,6 @@ A healthy diet can contribute to an increase in life expectancy, better health, 
 <a id="p166"></a>**[p. 166]**
 
 ![Table 11-3](hazzard8e_ch11_table-11-3_p166.webp)
-
-*Table 11-3. Health behavior screening and interventions in older adults. Printed p. 166.*
 
 Nutrition Examination Survey (NHANES) III data show potentially important decreases with age in median protein and zinc intakes as well as intakes of calcium, vitamin E, and other nutrients. Malnutrition can often be undetected and subclinical nutrient deficiencies can adversely affect health and physical functioning. Screening for nutritional status should therefore occur routinely and include measuring body weight, weight loss, and considering screening tools such as the Mini Nutritional Assessment (MNA) or Malnutrition Screening Tool (MST).
 

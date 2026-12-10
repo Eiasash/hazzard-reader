@@ -76,8 +76,6 @@ A summary of the various screening recommendations is provided in Table 90-1. Th
 
 ![Table 90-1](hazzard8e_ch90_table-90-1_p1411.webp)
 
-*Table 90-1. PSA screening recommendations in older adults. Printed p. 1411.*
-
 > Current practice (not the book): Israel’s Ministry of Health advises against routine population PSA screening. A man and his physician can decide about testing in light of his personal and family history. <span class="inline-cite-group">(<a href="https://www.gov.il/BlobFolder/reports/prostate-cancer-2024/he/files_publications_units_ICDC_prostate-cancer-2024.pdf#page=3">MoH</a>)</span>
 
 <a id="p1412"></a>**[p. 1412]**
@@ -108,13 +106,11 @@ After an initial diagnosis of prostate cancer, treatment decisions should take i
 
 ![Table 90-2](hazzard8e_ch90_table-90-2_p1413.webp)
 
-*Table 90-2. Guidelines for staging imaging evaluation. Printed p. 1413.*
-
 *[sic — Table 90-2 prints the very-low-risk PSA density as "< 0.15 ng/mL"; PSA density is serum PSA (ng/mL) divided by prostate volume (cc), so the threshold is below 0.15 ng/mL/cc (AUA/ASTRO localized prostate cancer guideline, 2022)]*
 
 ![Figure 90-1](hazzard8e_ch90_figure-90-1_p1413.webp)
 
-*Figure 90-1. Prostate cancer evaluation and management flowchart. ADT, androgen deprivation therapy; PSA, prostate-specific antigen; RP, radical prostatectomy; RT, radiation therapy. Printed p. 1413.*
+*Figure 90-1. Prostate cancer evaluation and management flowchart. ADT, androgen deprivation therapy; PSA, prostate-specific antigen; RP, radical prostatectomy; RT, radiation therapy.*
 
 <a id="p1414"></a>**[p. 1414]**
 
@@ -165,8 +161,6 @@ Patients with a rising PSA and no clinical, symptomatic, or radiographic evidenc
 <a id="p1416"></a>**[p. 1416]**
 
 ![Table 90-3](hazzard8e_ch90_table-90-3_p1416.webp)
-
-*Table 90-3. Commonly used hormonal therapy options. Printed p. 1416.*
 
 *[sic — the table says LHRH agonists/antagonists stop the pulsatile secretion of LHRH "from the pituitary"; the book's own p1533 places gonadotropin-releasing hormone secretion in the hypothalamus, and Harrison 22e, p701, gives the drugs acting on pituitary receptors. The table's examples (Zoladex, Lupron, Trelstar) are all agonists]*
 

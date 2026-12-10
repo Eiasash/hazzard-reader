@@ -25,7 +25,7 @@ Muscle is more metabolically active than skin, so deep necrosis occurs under int
 
 **Skin & nutrition:** Inspect daily; **never massage reddened skin**. Manage incontinence with prompted voiding, gentle cleansing, and barrier ointments. Dry winter itchy fissured shins = **asteatotic eczema** (stop harsh soaps, thick emollients, brief mild topical hydrocortisone). Malnutrition carries **4×** risk; oral supplements may cut incidence ~25% when intake is low; **never diagnose malnutrition from albumin/prealbumin alone** (reflect inflammation).
 
-<p class="section-sources">Sources: <a href="?chapter=46#p682">Hazzard p. 682–685</a>; <a href="https://www.internationalguideline.com/repositioning">IPIG 4th ed. 2026</a>; Harrison 22e Ch. 60 p. 385; <a href="https://dermnetnz.org/topics/asteatotic-eczema">DermNet: Asteatotic Eczema</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=46#p682">Hazzard p. 682–685</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-dc7ff82449b55e43a32f82c6,mcq-fd9d0f637d71d1ae1ad4cae6,mcq-afc82d0e912ff00e3c80ab3e,mcq-985fc997b31032490b29395b">Asked 4x · 2024, 2022, 2020</a></p>
 
 ## Diagnosis, early detection, and staging
@@ -54,7 +54,7 @@ Stage by the deepest visible layer (**NPIAP 2016**); **never reverse-stage** a h
 
 **Mucous membrane pressure injuries** (ET/NG tubes, catheters) cannot be staged; terminal sacral skin failure occurs near death.
 
-<p class="section-sources">Sources: <a href="?chapter=46#p685">Hazzard p. 685–688</a>, <a href="?chapter=46#p680">p. 680</a>; NPIAP 2016; IPIG 2026.</p>
+<p class="section-sources">Sources: <a href="?chapter=46#p685">Hazzard p. 685–688</a>, <a href="?chapter=46#p680">p. 680</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-fb612354b8ab97a21a687655,mcq-fd5c824187f1c0a2dd0dfcf3">Asked 2x · 2022, 2020</a></p>
 
 ## Wound assessment, offloading, and nutrition in treatment
@@ -63,7 +63,7 @@ Track wounds weekly (PUSH Tool 3.0 scores 0–17; BWAT 13–65). **Reconsider th
 
 **Healing nutrition:** **30–35 kcal/kg/day** and **1.3–1.5 g/kg/day protein** orally (current practice: ~25–30 kcal/kg and 1.2–1.5 g/kg protein). Combined oral formulas (arginine, zinc, antioxidants, micronutrients) for **>4 weeks** aid healing; isolated vitamins A/E/C/iron lack benefit without deficiency. **Exam traps:** Megestrol fails and adds steroid harms; **enteral tube feeding (PEG/NG) has not consistently improved pressure-injury healing** and often increases aspiration, diarrhea, tube problems, and mortality.
 
-<p class="section-sources">Sources: <a href="?chapter=46#p688">Hazzard p. 688–692</a>, <a href="?chapter=46#p680">p. 680</a>, <a href="?chapter=46#p698">p. 698</a>; WHS 2023; IPIG 2026; ESPEN 2020.</p>
+<p class="section-sources">Sources: <a href="?chapter=46#p688">Hazzard p. 688–692</a>, <a href="?chapter=46#p680">p. 680</a>, <a href="?chapter=46#p698">p. 698</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-57e9758f76f4b86d937420c0,mcq-62e56f371adcced9c24300a2,mcq-bda874582d05d3ff86418724,mcq-06bc1c4a093014e7bcb4f943,mcq-45749d681803996f9d8c2392,mcq-4b4070c930367032e194dba4">Asked 6x · 2025, 2024, 2022, 2020</a></p>
 
 ## Local wound care: cleansing and moisture-retentive dressings
@@ -80,7 +80,7 @@ Cleanse clean granulating beds with **0.9% normal saline** (low-pressure lavage 
 | Mod–heavy | Foams & fillers | Nonadherent absorption (polymeric membrane foam has cleanser/glycerin) |
 | Heavy & infected | Silver alginate / hydrofiber | Absorbs cavity drainage and lowers bioburden |
 
-<p class="section-sources">Sources: <a href="?chapter=46#p692">Hazzard p. 692–694</a>, <a href="?chapter=46#p697">p. 697</a>; WHS 2023; Flaminal FAQ; PolyMem IFU.</p>
+<p class="section-sources">Sources: <a href="?chapter=46#p692">Hazzard p. 692–694</a>, <a href="?chapter=46#p697">p. 697</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c42934955cd7ee9c0f7b5a69,mcq-90d840a5077cb2840fbdba04,mcq-38a0f8377b35636e2cfe5319,mcq-86d32add6a699a7f5fa6ff43,mcq-d62027de720f4bc81315d771,mcq-c2f3239eca775e444df39c25,mcq-f0cf190da9e686f97d19c9b9">Asked 7x · 2025, 2024, 2023, 2022, 2021</a></p>
 
 ## Biofilm, wound infection, and osteomyelitis
@@ -89,7 +89,7 @@ Chronic wounds commonly harbor ≥10⁵ organisms/mL without infection; **biofil
 
 **Osteomyelitis** complicates **32%** of stage 4 wounds (polymicrobial: *S. aureus*, Enterobacteriaceae, anaerobes); palpable/visible bone is the strongest clue (check MRI + **bone biopsy** even without fever if new pain, warmth, or high CRP; treat with surgical debridement + culture-guided antibiotics). Start **systemic antibiotics** ONLY for: **sepsis**, **spreading cellulitis** (even afebrile), **osteomyelitis**, or endocarditis prophylaxis during debridement in valvular disease. Oral MSSA/strep: cephalexin/cefadroxil/dicloxacillin/clindamycin; oral MRSA: clindamycin or doxycycline/TMP-SMX + β-lactam (amoxicillin alone misses MRSA); severe/SIRS: vancomycin; necrotizing: vancomycin/linezolid + piperacillin-tazobactam/carbapenem + urgent surgery.
 
-<p class="section-sources">Sources: <a href="?chapter=46#p693">Hazzard p. 693–695</a>, <a href="?chapter=46#p697">p. 697</a>; WHS 2023; IDSA SSTI Guideline 2014.</p>
+<p class="section-sources">Sources: <a href="?chapter=46#p693">Hazzard p. 693–695</a>, <a href="?chapter=46#p697">p. 697</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-3e85381471c86c4427c12e34,mcq-eb47440c5f32121d9311f418,mcq-f43f24aa5483c1c8750901a0">Asked 3x · 2024, 2021, 2020</a></p>
 
 ## Debridement, advanced therapies, and surgical reconstruction
@@ -108,7 +108,7 @@ Chronic wounds commonly harbor ≥10⁵ organisms/mL without infection; **biofil
 
 Advanced adjuncts require a clean, uninfected bed and good nutrition: **electrical stimulation** (strongest RCT data for stage 2–4; conditional in 2026 IPIG), **NCLFUS** (evolving DTPI only), and **NPWT** (only after full debridement). Flap reconstruction heals **70%–80%** at discharge but carries ≤50% complications, 30%–70% recurrence, 30% new sites, and 50%–68% long-term mortality in older adults.
 
-<p class="section-sources">Sources: <a href="?chapter=46#p695">Hazzard p. 695–697</a>, <a href="?chapter=46#p688">p. 688–689</a>; NPIAP 2016; Collagenase PI; IPIG 2026.</p>
+<p class="section-sources">Sources: <a href="?chapter=46#p695">Hazzard p. 695–697</a>, <a href="?chapter=46#p688">p. 688–689</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4bd44c1b63181235607f0841,mcq-ea02383bbc4243f1efda6af0,mcq-92095288eae48f2eb7420b46,mcq-5e44f7b9b75a76f17420c999,mcq-db33e5272b5446975d8f55e1">Asked 5x · 2026, 2024, 2023</a></p>
 
 ## Pain management and palliative pressure injury care
@@ -131,7 +131,7 @@ Prevent dressing pain with moist nonadherent dressings (cooling **hydrogels**, f
 | Osteomyelitis & healing | 32% of stage 4 have osteomyelitis; DTPI appears 48–72 h post-pressure; reassess at 2 wk; 60-d healing 75% stage 2 vs 17% stage 3–4; scar 40% tensile strength | [p. 682](?chapter=46#p682), [p. 685](?chapter=46#p685), [p. 689](?chapter=46#p689), [p. 695](?chapter=46#p695) · 2024 |
 | Moist care, pain & sepsis | Moist wound healing re-epithelializes up to 40% faster than open air (moist dressings preferred over dry gauze; change hydrocolloids/foams q3–5d); analgesia 30 min pre-procedure; bacteremia mortality 48%; NH 6-mo mortality 64% unhealed vs 11% healed | [p. 680](?chapter=46#p680), [p. 693](?chapter=46#p693), [p. 697](?chapter=46#p697) |
 
-<p class="section-sources">Sources: <a href="?chapter=46#p679">Hazzard pp. 679–698</a>; NPIAP 2016; <a href="?chapter=laws#law-card-placement">Israel MoH Circular 4/2010 &amp; Procedure 0.2.1</a>; MoH Circular 153/2019.</p>
+<p class="section-sources">Sources: <a href="?chapter=46#p679">Hazzard pp. 679–698</a>; <a href="?chapter=laws#law-card-placement">Israel MoH Circular 4/2010 &amp; Procedure 0.2.1</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f2767b550997768d287f7738,mcq-4bd44c1b63181235607f0841,mcq-57e9758f76f4b86d937420c0,mcq-62e56f371adcced9c24300a2,mcq-c42934955cd7ee9c0f7b5a69,mcq-bda874582d05d3ff86418724,mcq-ea02383bbc4243f1efda6af0,mcq-90d840a5077cb2840fbdba04,mcq-38a0f8377b35636e2cfe5319,mcq-dc7ff82449b55e43a32f82c6,mcq-92095288eae48f2eb7420b46,mcq-5e44f7b9b75a76f17420c999,mcq-06bc1c4a093014e7bcb4f943,mcq-beb6eeb9a6b97998b481179e,mcq-86d32add6a699a7f5fa6ff43,mcq-3e85381471c86c4427c12e34,mcq-db33e5272b5446975d8f55e1,mcq-d62027de720f4bc81315d771,mcq-fb612354b8ab97a21a687655,mcq-fd9d0f637d71d1ae1ad4cae6,mcq-45749d681803996f9d8c2392,mcq-c2f3239eca775e444df39c25,mcq-afc82d0e912ff00e3c80ab3e,mcq-eb47440c5f32121d9311f418,mcq-f0cf190da9e686f97d19c9b9,mcq-985fc997b31032490b29395b,mcq-4b4070c930367032e194dba4,mcq-fd5c824187f1c0a2dd0dfcf3,mcq-f43f24aa5483c1c8750901a0">Asked 29x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context

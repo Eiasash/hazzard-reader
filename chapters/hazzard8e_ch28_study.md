@@ -91,7 +91,7 @@ Pancuronium is a long-acting nondepolarizer excreted **30% to 70%** unchanged in
 
 Rocuronium and vecuronium are intermediate-acting steroidal nondepolarizers reversed by neostigmine or sugammadex. Sugammadex reverses steroidal agents, not benzylisoquinoliniums. Succinylcholine is a short-acting depolarizer given IV or intramuscularly. Use it for rapid sequence induction, ECT, and breaking laryngospasm.
 
-<p class="section-sources">Sources: <a href="?chapter=28#p385">Hazzard 8e p385–387</a> (<a href="?chapter=28#book-table-28-1">Table 28-1</a>); <a href="https://pubmed.ncbi.nlm.nih.gov/36520073/">Thilen et al. Anesthesiology 2023</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=28#p385">Hazzard 8e p385–387</a> (<a href="?chapter=28#book-table-28-1">Table 28-1</a>).</p>
 
 ## Regional anesthesia, anticoagulation, and monitored sedation
 
@@ -117,7 +117,7 @@ Minor procedures include colonoscopy, transesophageal echocardiography (TEE), an
 
 Match airway management to procedure length and patient tolerance. Prefer GA when patients cannot cooperate, prefer not to stay awake, or require lengthy procedures.
 
-<p class="section-sources">Sources: <a href="?chapter=28#p384">Hazzard 8e p384</a>, <a href="?chapter=28#p388">p388–389</a>; Neuman et al. JAMA Surg 2014; Neuman et al. N Engl J Med 2021; Vail et al. Anesthesiology 2024; Li et al. JAMA 2022; ASA Geriatric Practice Advisory 2025; <a href="https://doi.org/10.1136/rapm-2024-105766">Kopp et al. Reg Anesth Pain Med 2026</a> (ASRA 5th ed.); Harrison 22e: p98, p1951.</p>
+<p class="section-sources">Sources: <a href="?chapter=28#p384">Hazzard 8e p384</a>, <a href="?chapter=28#p388">p388–389</a></p>
 
 ## Perioperative neurocognitive disorders, delirium, and cognitive dysfunction
 
@@ -224,7 +224,7 @@ No drug prevents POD across the **four major guidelines**. These panels are the 
 
 > Current practice (not the book): Table 28-4 omits a route for haloperidol. Intravenous or high doses raise corrected QT (QTc) prolongation and torsades de pointes risk, so monitor ECG continuously.
 
-<p class="section-sources">Sources: <a href="?chapter=28#p389">Hazzard 8e p389–392</a> (<a href="?chapter=28#book-table-28-2">Table 28-2</a>, <a href="?chapter=28#book-table-28-3">Table 28-3</a>, <a href="?chapter=28#book-table-28-4">Table 28-4</a>); Evered et al. Br J Anaesth 2018; <a href="https://pubmed.ncbi.nlm.nih.gov/30721296/">Wildes et al. JAMA 2019</a>; Inouye et al. 2016; AGS Beers Criteria 2023; Harrison 22e: p98, p182, p488.</p>
+<p class="section-sources">Sources: <a href="?chapter=28#p389">Hazzard 8e p389–392</a> (<a href="?chapter=28#book-table-28-2">Table 28-2</a>, <a href="?chapter=28#book-table-28-3">Table 28-3</a>, <a href="?chapter=28#book-table-28-4">Table 28-4</a>); Evered et al. Br J Anaesth 2018; <a href="https://pubmed.ncbi.nlm.nih.gov/30721296/">Wildes et al. JAMA 2019</a></p>
 
 ## Cardiac procedures common to older adults
 
@@ -267,7 +267,7 @@ Atrial fibrillation (AF) has a **75-year** median age and causes >20% of strokes
 
 Left atrial appendage (LAA) occluders target the site where **90%** of left atrial thrombi arise. They require similar GA, TEE, and arterial monitoring. Cardiac implantable electrical devices (CIEDs) are commonly placed for sinus node dysfunction. Use sedation if patients lie still, or GA for anxiety, obstructive sleep apnea, pain, or dyspnea.
 
-<p class="section-sources">Sources: <a href="?chapter=28#p384">Hazzard 8e p384</a>, <a href="?chapter=28#p392">p392–395</a>; Harrison 22e: p1917, p1947, p2035, p2039–2041, p2054–2055, Table 275-2 (2020 American Heart Association / American College of Cardiology [AHA/ACC] Valvular Heart Disease Guideline).</p>
+<p class="section-sources">Sources: <a href="?chapter=28#p384">Hazzard 8e p384</a>, <a href="?chapter=28#p392">p392–395</a></p>
 
 ## Allow Natural Death orders, ethical tenets, and cardiac rhythm devices
 
@@ -293,7 +293,7 @@ During surgery, protect cardiac rhythm devices with strict precautions. Follow t
 - Place electrosurgical return pads away from the generator and leads
 - Use bipolar cautery
 
-<p class="section-sources">Sources: <a href="?chapter=28#p384">Hazzard 8e p384</a>, <a href="?chapter=28#p395">p395–396</a>; Harrison 22e: p71.</p>
+<p class="section-sources">Sources: <a href="?chapter=28#p384">Hazzard 8e p384</a>, <a href="?chapter=28#p395">p395–396</a></p>
 
 ## Book quirks
 

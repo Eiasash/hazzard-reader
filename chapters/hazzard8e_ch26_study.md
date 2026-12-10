@@ -63,7 +63,7 @@ A valid decision requires three elements: it must be voluntary, informed, and ma
 
 **Emergencies and refusal in Israel.** In a medical emergency under §15(3), First-Schedule care without consent requires three physicians unless urgency prevents that. When a refusing patient faces severe danger, an Ethics Committee may authorize care under §15(2). This requires expecting substantial clinical improvement and probable retroactive consent.
 
-<p class="section-sources">Sources: <a href="?chapter=26#p364">Hazzard p. 364–365</a> (Table 26-3); Israeli Patient's Rights Law (1996), §§13–16 & First Schedule</p>
+<p class="section-sources">Sources: <a href="?chapter=26#p364">Hazzard p. 364–365</a> (Table 26-3)</p>
 
 ## Decisional capacity
 
@@ -99,7 +99,7 @@ no: Obtain informed consent from an authorized surrogate using substituted judgm
 
 An expert medical certificate follows [guardianship in long-term hospitalization (MoH circular 10/2006)](?chapter=laws&lawCard=ima-2026-06#law-card-ima-2026-06). Ministry of Health (MoH) rules allow specialists in geriatrics, psychiatry, neurology, family medicine, or internal medicine. See also [Patient's Rights Act §§13–14](?chapter=law#law-informed-consent), [urgent surrogate decision-maker (§§14א–14ב)](?chapter=laws&lawCard=ima-2026-09#law-card-ima-2026-09), and [Enduring Power of Attorney](?chapter=laws&lawCard=ima-2026-07#law-card-ima-2026-07).
 
-<p class="section-sources">Sources: <a href="?chapter=26#p365">Hazzard p. 365–366</a> (Table 26-4), <a href="?chapter=10#p152">p. 152</a>; Harrison 22e, p. 71, 3877; MoH Circular 10/2006</p>
+<p class="section-sources">Sources: <a href="?chapter=26#p365">Hazzard p. 365–366</a> (Table 26-4), <a href="?chapter=10#p152">p. 152</a></p>
 
 ## Advance planning, surrogates and guardianship
 
@@ -158,7 +158,7 @@ no: Withhold disclosure to protect privacy and avoid civil liability or licensur
 
 Traffic Ordinance §12B requires reporting patients aged 16 or older to the Medical Institute for Road Safety (*מרב״ד*). Report whenever a condition impairs driving or risks sudden loss of control. See the [driver health-reporting obligation (MoH circular 6/2023)](?chapter=laws&lawCard=ima-2026-13#law-card-ima-2026-13).
 
-<p class="section-sources">Sources: <a href="?chapter=26#p367">Hazzard p. 367–368</a> (Table 26-5); Israeli Patient's Rights Law §20; Penal Law §368D; Traffic Ordinance §12B</p>
+<p class="section-sources">Sources: <a href="?chapter=26#p367">Hazzard p. 367–368</a> (Table 26-5)</p>
 
 ## Key numbers
 
@@ -403,8 +403,6 @@ All six past questions test Israeli statutes and Ministry of Health instructions
 <strong>No to both</strong>: capacity is clinical and decision-specific (competence is judicial), and cognitive screening tests correlate poorly with consent capacity. (<a href="?chapter=10#p152">p. 152</a>)
 
 </details>
-
-
 
 <details class="study-self-check" data-check-key="26s:recall-13"><summary>What distinguishes implied consent from express consent, and is implied consent an exception to informed consent?</summary>
 

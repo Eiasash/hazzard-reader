@@ -28,7 +28,7 @@ BP and hypertension prevalence rise with age, and women surpass men after menopa
 
 Prevalence exceeds **77%** above age 70 globally. In Israel, prevalence above age 65 is 60% in women and 50% in men.
 
-<p class="section-sources">Sources: <a href="?chapter=79#p1219">Hazzard pp. 1219–1220</a>; Harrison 22e, p. 2135; Israeli Society of Hypertension and Israeli Geriatrics Society position paper, 2026, p. 3.</p>
+<p class="section-sources">Sources: <a href="?chapter=79#p1219">Hazzard pp. 1219–1220</a></p>
 
 ## Blood pressure categories and systolic primacy
 
@@ -52,7 +52,7 @@ The 2017 American College of Cardiology (ACC) and American Heart Association (AH
 
 Systolic pressure predicts cardiovascular risk more strongly than diastolic blood pressure (DBP), especially after age 50. Isolated diastolic hypertension is rare in older adults, so geriatric hypertension is almost always classified by SBP alone. **Pulse pressure** (SBP minus DBP) and SBP reflect arterial stiffness and carry the greatest cardiovascular and cognitive risk.
 
-<p class="section-sources">Sources: <a href="?chapter=79#p1220">Hazzard pp. 1219–1222</a> (Table 79-1); Harrison 22e, p. 2135; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13550040/">Giacona and Vongpatanasin, 2026</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12356496/">Azizi and Juraschek, 2025</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=79#p1220">Hazzard pp. 1219–1222</a> (Table 79-1).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7559bbef5d36d19293f61fdb">Asked 1x · 2023</a></p>
 
 ## Age-related pathophysiology
@@ -73,7 +73,7 @@ Salt sensitivity is defined by comparing high versus low sodium intake. It means
 
 At rest, older adults generally maintain BP and cerebral perfusion well. Yet standing, meals, or vasodilating drugs can overwhelm blunted compensation. These triggers can cause **abrupt BP falls**.
 
-<p class="section-sources">Sources: <a href="?chapter=79#p1221">Hazzard pp. 1221–1222</a> (Table 79-2); Harrison 22e, pp. 2147–2148.</p>
+<p class="section-sources">Sources: <a href="?chapter=79#p1221">Hazzard pp. 1221–1222</a> (Table 79-2).</p>
 
 ## Measurement and diagnosis
 
@@ -106,7 +106,7 @@ yes: Evaluate targeted secondary causes (especially renovascular disease), revie
 no: Essential systolic hypertension (>90% of older adults); assess target-organ damage and cardiovascular risk factors (p. 1222)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=79#p1219">Hazzard p. 1219</a>, <a href="?chapter=79#p1222">p. 1222</a>; Harrison 22e, pp. 159, 2134–2135, 3880; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11067441/">AHA scientific statement, 2024</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13550040/">Giacona and Vongpatanasin, 2026</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4988796/">Williamson et al. JAMA 2016</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=79#p1219">Hazzard p. 1219</a>, <a href="?chapter=79#p1222">p. 1222</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4988796/">Williamson et al. JAMA 2016</a>.</p>
 
 ## Evaluation and secondary causes
 
@@ -129,7 +129,7 @@ Assess target-organ damage, recognizing that normal aging changes can confound t
 
 Document lifestyle habits, including smoking, alcohol, diet, and physical activity. Also record key comorbidities such as dementia, CKD, chronic obstructive pulmonary disease (COPD), and frailty.
 
-<p class="section-sources">Sources: <a href="?chapter=79#p1222">Hazzard pp. 1222–1223</a>; Harrison 22e, pp. 2136–2138, 3011, 3074; <a href="https://pubmed.ncbi.nlm.nih.gov/40658480/">Adler et al. 2025</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13550040/">Giacona and Vongpatanasin, 2026</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=79#p1222">Hazzard pp. 1222–1223</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-5c4353506d173329433ddcfd">Asked 1x · 2023</a></p>
 
 ## Treatment effectiveness, trials and time to benefit
@@ -192,7 +192,7 @@ Targeting below 140 versus below 150/160 mm Hg showed no significant reduction (
 
 Intensive lowering suits adults aged 60 or older with **life expectancy exceeding 3 years**. Harms likely outweigh benefits when life expectancy falls below 1 year. Study limitations include underrepresentation above age 80 and missing patient-level covariates in reconstructed curves. Time to harm was unmodeled, and SPRINT serious adverse events emerged 9 months before MACE reduction.
 
-<p class="section-sources">Sources: <a href="?chapter=79#p1223">Hazzard pp. 1223–1224</a> (Figure 79-2), <a href="?chapter=79#p1227">p. 1227</a>; Harrison 22e, pp. 2143, 3880; <a href="https://pubmed.ncbi.nlm.nih.gov/18378519/">Beckett et al. NEJM 2008</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/27195814/">Williamson et al. JAMA 2016</a>; Jaeger et al. 2022; <a href="https://pubmed.ncbi.nlm.nih.gov/39555827/">BPROAD, 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/39819096/">Reboussin et al. 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40258956/">He et al. 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/34491661/">Zhang et al. 2021</a>; <a href="https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2791680">Chen et al. JAMA Intern Med 2022</a> (erratum July 5, 2022).</p>
+<p class="section-sources">Sources: <a href="?chapter=79#p1223">Hazzard pp. 1223–1224</a> (Figure 79-2), <a href="?chapter=79#p1227">p. 1227</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/18378519/">Beckett et al. NEJM 2008</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/27195814/">Williamson et al. JAMA 2016</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/34491661/">Zhang et al. 2021</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-7faf3ea2990c59570295210c,mcq-dac12cb3fa30972172b47803">Asked 2x · 2023, 2020</a></p>
 
 ## Treatment goals and follow-up
@@ -239,7 +239,7 @@ For **hypertensive encephalopathy**, titrate IV labetalol or nicardipine careful
 
 Reassess stable patients periodically for **step-down** therapy, especially after lifestyle success. The OPTIMISE trial (Optimising Treatment for Mild Systolic Hypertension in the Elderly) studied 569 adults aged 80 or older. Withdrawing one drug from ≥2 agents (SBP <150 mm Hg) was noninferior at 12 weeks (86.4% versus 87.7%). Control remained sustained in 66.3% of patients, with mean SBP 3.4 mm Hg higher.
 
-<p class="section-sources">Sources: <a href="?chapter=79#p1220">Hazzard p. 1220</a>, <a href="?chapter=79#p1223">pp. 1223–1224</a>; Harrison 22e, pp. 2146, 2148; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13550040/">Giacona and Vongpatanasin, 2026</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12356496/">Azizi and Juraschek, 2025</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10539169/">British and Irish Hypertension Society, 2023</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/32453368/">Sheppard et al. JAMA 2020</a>; Israeli Society of Hypertension and Israeli Geriatrics Society position paper, 2026, pp. 3–5, 8.</p>
+<p class="section-sources">Sources: <a href="?chapter=79#p1220">Hazzard p. 1220</a>, <a href="?chapter=79#p1223">pp. 1223–1224</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-ba95508abaa2e8c6c5b63ba6">Asked 1x · 2025</a></p>
 
 ## Lifestyle modification
@@ -260,7 +260,7 @@ In a meta-analysis of 105 trials, four lifestyle steps each lowered SBP by an av
 
 The Trial of Nonpharmacologic Intervention in the Elderly (TONE) tested sodium and weight reduction. Cutting sodium by 40 mmol/day and weight by 4 kg lowered drug restarts by **30%**. The hazard ratio was 0.69 for sodium reduction and 0.70 for weight loss.
 
-<p class="section-sources">Sources: <a href="?chapter=79#p1224">Hazzard pp. 1224–1225</a> (Table 79-3); Harrison 22e, p. 2142; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13550040/">Giacona and Vongpatanasin, 2026</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/9515998/">Whelton et al. JAMA 1998</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=79#p1224">Hazzard pp. 1224–1225</a> (Table 79-3); <a href="https://pubmed.ncbi.nlm.nih.gov/9515998/">Whelton et al. JAMA 1998</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7559bbef5d36d19293f61fdb">Asked 1x · 2023</a></p>
 
 ## Starting drug treatment and antihypertensive classes
@@ -342,7 +342,7 @@ Dihydropyridines cause **peripheral edema** (roughly 10%) and are not recommende
 
 **α1-Blockers** (such as doxazosin) cause postural hypotension. In ALLHAT, doxazosin monotherapy doubled heart-failure hospitalization (relative risk 2.04, 95% CI 1.79–2.32) and stopped early. Restrict monotherapy to men needing relief of benign prostatic hypertrophy (BPH) symptoms, or combine with another agent. Use α1-blockers with caution in patients with LV dysfunction.
 
-<p class="section-sources">Sources: <a href="?chapter=79#p1143">Hazzard p. 1143</a>, <a href="?chapter=79#p1224">pp. 1224–1226</a> (Tables 79-3, 79-4); Harrison 22e, pp. 2122, 2143–2146, 3299 (Table 288-4); <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13550040/">Giacona and Vongpatanasin, 2026</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12356496/">Azizi and Juraschek, 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/36516076/">Ishani et al. NEJM 2022</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12782132/">Gornik et al. 2024</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11103637/">Khorsandi et al. 2024</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/38587241/">Yndigegn et al. NEJM 2024</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40897190/">Rossello et al. Lancet 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/10789664/">ALLHAT, JAMA 2000</a>; Israeli Society of Hypertension and Israeli Geriatrics Society position paper, 2026.</p>
+<p class="section-sources">Sources: <a href="?chapter=79#p1143">Hazzard p. 1143</a>, <a href="?chapter=79#p1224">pp. 1224–1226</a> (Tables 79-3, 79-4).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-ba95508abaa2e8c6c5b63ba6,mcq-58097bd742d304c155cd4494,mcq-dac12cb3fa30972172b47803">Asked 3x · 2025, 2022, 2020</a></p>
 
 ## Barriers to blood pressure control
@@ -357,7 +357,7 @@ Control remains poor because of system barriers such as limited access, short vi
 
 Future priorities include drugs targeting vascular stiffness directly and clarifying cognitive mechanisms. Clinicians also need better ways to balance treatment benefit against falls in the very frail.
 
-<p class="section-sources">Sources: <a href="?chapter=79#p1226">Hazzard pp. 1226–1227</a>; Harrison 22e, p. 2148.</p>
+<p class="section-sources">Sources: <a href="?chapter=79#p1226">Hazzard pp. 1226–1227</a></p>
 
 ## Book quirks
 

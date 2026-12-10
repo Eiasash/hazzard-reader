@@ -41,8 +41,6 @@ Continence requires effective functioning of the lower urinary tract, adequate c
     - “How often do you lose urine when you don’t want to?”
     - “How often do you wear a pad or other protective device to prevent urinary accidents?”
 
-<sub>Adapted with permission from Fantyl JA, Newman DK, Colling J, et al. Urinary Incontinence in Adults: Acute and Chronic Management. Clinical Practice Guideline No. 2, 1996 Update. Rockville, MD: U.S. Dept of Health and Human Services, Public Health Service, Agency for Health Care Policy and Research; 1996. AHCPR publication 96–0682.</sub>
-
 **Table 47-2 — Requirements for continence**  *(printed 700)*
 
 - Effective lower urinary tract function
@@ -111,8 +109,6 @@ Inflammation of the lower urinary tract may precipitate or exacerbate incontinen
 | Chronic illness, injury, or restraint that interferes with mobility | Regular toileting<br>Use of toilet substitutes<br>Environmental alterations (eg, bedside commode, urinal) |
 | Psychological | Remove restraints if possible<br>Appropriate pharmacologic and/or nonpharmacologic treatment |
 
-<sub>Reproduced with permission from Kane RL, Ouslander JG, Resnick B, et al. Essentials of Clinical Geriatrics, 8th ed. New York, NY: McGraw Hill; 2018.</sub>
-
 Diuretics (especially rapid-acting loop diuretics) and conditions that cause polyuria, including hyperglycemia and hypercalcemia, can precipitate acute incontinence. Patients with volume-expanded states, such as those with congestive heart failure and lower extremity venous insufficiency, may have polyuria at night, which can contribute to nocturia and nocturnal incontinence. As is the case in many other conditions in geriatric patients, a wide variety of medications can play a role in the development of incontinence in older adults (see Table 47-4). When feasible, stopping the medication, switching to an alternative, or modifying the dosage schedule can be beneficial and may be the only necessary treatment for incontinence. In addition <a id="p703"></a>**[p. 703]** ⟨2026: Q17 (Table 47-4), Q44 (Table 47-4)⟩ to medications, drinking multiple caffeinated or alcoholic beverages can cause urinary frequency and urgency, which may precipitate incontinence.
 
 ### Persistent Incontinence
@@ -150,8 +146,6 @@ Table 47-5 lists the clinical definitions and common causes of persistent urinar
 | Alcohol | Polyuria, frequency, urgency, sedation, delirium, immobility |
 | Caffeine | Polyuria, bladder irritation |
 
-<sub>Reproduced with permission from Kane RL, Ouslander JG, Resnick B, et al. Essentials of Clinical Geriatrics. 8th ed. New York, NY: McGraw Hill; 2018.</sub>
-
 The use of the term “overflow incontinence” has come in and out of favor, but related terms such as *acute* or *chronic urinary retention* and (either stress or urge) *incontinence with a high PVR* are also common. *Acute retention of urine* is “a painful, palpable or percussable bladder, when the patient is unable to pass any urine”; and *chronic retention of urine* is where the patient has a “non-painful bladder, which remains palpable or percussable after the patient has passed urine... (and) the patient may be incontinent.” <span id="ch47-retained-urine"></span>A high PVR can result from anatomic or neurogenic obstruction to urinary outflow, a hypotonic or acontractile bladder, or both. Prostatic enlargement, diabetic neuropathic bladder, and urethral stricture commonly cause urinary symptoms and may occasionally cause incontinence. Low spinal cord injury and anatomic obstruction in women (caused by pelvic prolapse and urethral distortion) are less common causes of overflow incontinence in older patients. Several types of drugs also can contribute to this type of persistent incontinence (see Table 47-4). Some patients with lesions <a id="p704"></a>**[p. 704]** ⟨2026: Q44 (Table 47-5)⟩ rostral to the lumbosacral spinal cord lesions (such as multiple sclerosis) develop detrusor–sphincter dyssynergia and consequent urinary retention, which must be treated similarly to overflow incontinence; in some instances, a sphincterotomy is necessary.
 
 *Functional incontinence* results when an older person is unable to reach a toilet on time due to impaired cognitive function and/or mobility. Recognizing and removing barriers to continence, such as inaccessible toilets and psychological disorders, is critical. These factors also exacerbate other types of persistent incontinence. Patients with functional factors contributing to incontinence also may have abnormalities of the lower genitourinary tract, most commonly detrusor overactivity. In some patients, it can be very difficult to determine whether the functional factors or the genitourinary factors predominate without a trial of specific types of treatment.
@@ -183,8 +177,6 @@ The objectives of the basic evaluation are threefold:
 | Mixed (stress and urgency) | Combination of above |  |
 | Functional | Urinary accidents associated with inability to toilet because of impairment of cognitive and/or physical functioning, psychological unwillingness, or environmental barriers | Severe dementia and other neurological disorders<br>Psychological factors such as depression and hostility |
 | High postvoid residual (formerly referred to as “overflow”) | Leakage of urine (usually small amounts) resulting from either mechanical forces on an overdistended bladder resulting in stress leakage or from other effects of urinary retention on bladder and sphincter function contributing to urge leakage | Anatomic obstruction by prostate, urethral stricture, severe cystocele<br>Acontractile bladder associated with diabetes mellitus or spinal cord injury<br>Neurogenic (detrusor–sphincter dyssynergy), associated with multiple sclerosis and other suprasacral spinal cord lesions<br>Medication effect (see **Table 47-4**) |
-
-<sub>Reproduced with permission from Kane RL, Ouslander JG, Resnick B, et al. Essentials of Clinical Geriatrics. 8th ed. New York, NY: McGraw Hill; 2018.</sub>
 
 In patients with recent or sudden onset of incontinence (especially when following an acute medical <a id="p705"></a>**[p. 705]** condition and/or hospitalization), the potentially reversible causes of acute incontinence (see Table 47-3) should be ruled out by a brief history, a physical examination, and basic laboratory studies including urinalysis, culture, and tests for serum glucose or calcium, if indicated.
 
@@ -338,8 +330,6 @@ Many types of behavioral interventions are available for the management of urina
 - Intermittent
 - Indwelling
 
-<sub>Adapted with permission from Kane RL, Ouslander JG, Resnick B, et al. Essentials of Clinical Geriatrics. 8th ed. New York, NY: McGraw Hill; 2018.</sub>
-
 ![Table 47-9: Primary treatments for different types of geriatric urinary incontinence (p. 709)](hazzard8e_ch47_table47-9_p709.webp)
 
 **Table 47-9 — Primary treatments for different types of geriatric urinary incontinence**  *(printed 709)*
@@ -350,8 +340,6 @@ Many types of behavioral interventions are available for the management of urina
 | Urgency | Bladder training<br>Bladder relaxants<br>Topical estrogen (if atrophic vaginitis present)<br>In men: Alpha antagonists |
 | Functional | Behavioral interventions (caregiver dependent)<br>Environmental manipulations<br>Incontinence undergarments and pads |
 | High postvoid residual | Surgical removal of obstruction<br>Intermittent catheterization (if practical)<br>Indwelling catheterization |
-
-<sub>Reproduced with permission from Kane RL, Ouslander JG, Resnick B, et al. Essentials of Clinical Geriatrics. 8th ed. New York, NY: McGraw Hill; 2018.</sub>
 
 To be successful, patient-dependent interventions require a functional, motivated patient capable of learning and practice. These interventions also require a skilled, enthusiastic trainer and frequent patient contact, though positive results can be achieved by motivated patients who are self-directing their behavioral treatment following brief consultation with a provider or through assistance of a pamphlet or book. Pelvic floor muscle (Kegel) exercises are effective in men and women for the treatment of urge, stress, mixed stress–urge incontinence, and incontinence following prostatectomy. <span id="ch47-pelvic-exercises"></span>These exercises consist of repetitive contractions of the pelvic floor muscles. These exercises can be taught by brief verbal or written instructions, or instruction provided by having a patient squeeze the examiner’s inserted finger during a vaginal or rectal examination (without doing a Valsalva maneuver, which is opposite of the intended effect). Once learned, the exercises should be practiced many times throughout the day (eg, three sets daily of 15 contractions building up from 3 seconds to 10 seconds in duration). Computer-assisted or manual biofeedback can be especially helpful for teaching patients who bear down (increasing intra-abdominal pressure) when attempting to contract pelvic floor muscles. <a id="p710"></a>**[p. 710]** Biofeedback involves the use of bladder, rectal, or vaginal pressure or electrical activity recordings, or the examiner’s finger in the vagina or rectum with a hand placed on the abdomen, to train patients to contract pelvic floor muscles while leaving the abdominal muscles relaxed. Electrical stimulation, introduced either vaginally or rectally, and magnetic stimulation have also been used to help identify and train muscles in the management of stress incontinence and inhibit involuntary bladder contractions in patients with urgency incontinence. The applicability of pelvic floor electrical or magnetic stimulation is limited because of equipment needs and that it may not be acceptable to many older patients in the United States.
 
@@ -559,8 +547,6 @@ Defecation, like urination, is a physiologic process that involves smooth and st
   - Use smallest suitable bore catheter
   - Do not change catheters at arbitrary fixed intervals
 
-<sub>Data from Gould CV, Umscheid CA, Agarwal RK, et al. Guideline for prevention of catheter-associated urinary tract infections 2009. Infect Control Hosp Epidemiol. 2010;31(4):319–326.</sub>
-
 > Current practice (not the book): in acute-care hospitals, insert indwelling catheters with aseptic technique and sterile equipment (clean technique belongs to intermittent catheterization at home, p715); consider intermittent catheterization or external male or female collection devices first; do not routinely use antimicrobial-coated catheters, screen catheterized patients for asymptomatic bacteriuria, irrigate, give systemic prophylaxis or change catheters routinely. [SHEA/IDSA/APIC CAUTI prevention update, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC11287483/).
 
 ![Table 47-15: Causes of fecal incontinence (p. 716)](hazzard8e_ch47_table47-15_p716.webp)
@@ -579,8 +565,6 @@ Defecation, like urination, is a physiologic process that involves smooth and st
     - Diarrheal illnesses
     - Diabetic autonomic neuropathy
     - Rectal sphincter damage
-
-<sub>Reproduced with permission from Kane RL, Ouslander JG, Resnick B, et al. Essentials of Clinical Geriatrics. 8th ed. New York, NY: McGraw Hill; 2018.</sub>
 
 The most common causes of fecal incontinence are problems with constipation and laxative use, neurologic disorders, and colorectal disorders (Table 47-15). In patients who are fed by enteral tubes, hyperosmotic feedings can precipitate diarrhea and fecal incontinence. Diluting the feedings or using slow continuous infusion is sometimes helpful. Constipation is extremely common in older persons and, when chronic, can lead to fecal impaction and incontinence. Hard stool in a fecal impaction irritates the rectum and results in the production of mucus and fluid. <a id="p717"></a>**[p. 717]** This fluid leaks around the mass of impacted stool and precipitates incontinence. Constipation is difficult to define; technically, it indicates fewer than three bowel movements per week, although many patients use the term to describe difficult passage of hard stools or a feeling of incomplete evacuation. Poor dietary and toilet habits, immobility, and chronic laxative abuse are the most common causes of constipation in older persons. Appropriate management of constipation prevents fecal impaction and resulting fecal incontinence. The management of constipation is discussed thoroughly in Chapter 87.
 

@@ -38,8 +38,6 @@ Virtually all experts, clinicians, and reasonable laypersons will agree that egr
 
 *TABLE 48-1 ■ REPRESENTATIVE DEFINITIONS OF ELDER MISTREATMENT*
 
-Data from Aravanis SC, Adelman RD, Breckman R, et al. Diagnostic and treatment guidelines on elder abuse and neglect. Arch Fam Med. 1993;2(4):371–388.
-
 Who exactly is the responsible caretaker, especially when multiple adult children are available to assume that role, but only one has “stepped up” because of birth order or some other arbitrary circumstance? And is it fair to label that adult child an “elder neglector” when caregiving becomes physically or psychologically impossible?
 
 These difficult questions also highlight the fact that clinicians caring for elder abuse victims often find themselves working closely with alleged perpetrators of abuse and neglect, as these individuals are often the primary caregivers.
@@ -59,8 +57,6 @@ Much research has focused on identifying risk factors for elder mistreatment per
 ![Table 48-2](hazzard8e_ch48_table-48-2_p721.webp)
 
 *TABLE 48-2 ■ POSSIBLE RISK FACTORS FOR ELDER MISTREATMENT*
-
-Reproduced with permission from Lachs MS, Pillemer K. Abuse and neglect of elderly persons. N Engl J Med. 1995;332(7):437–443.
 
 facto or designated care providers to frail older adults and are, therefore, more “at risk” for being accused of mistreatment should caregiving fall short of any arbitrary standard.
 
@@ -128,8 +124,6 @@ The first step in confronting any confirmed case of family violence is ensuring 
 ![Table 48-3](hazzard8e_ch48_table-48-3_p724.webp)
 
 *TABLE 48-3 ■ CLINICAL MANIFESTATIONS OF POTENTIAL MISTREATMENT WITH RECOMMENDED ASSESSMENT*
-
-Reproduced with permission from Lachs MS, Pillemer K. Abuse and neglect of elderly persons. N Engl J Med. 1995;332(7):437–443.
 
 <span id="ch48-aps" data-reader-metadata="exam"></span>violence (Table 48-4). What are the specific steps the victim should take if the perpetrator of mistreatment becomes acutely violent? Options include calling the local police department, accessing shelters, emergency department use/hospital admission, or respite care in some evolved systems of long-term care. Additionally, in most states, cases of elder abuse must be reported to adult protective services agencies. This typically results in a home visit to adjudicate the veracity of such a report. State protective service agencies vary widely with respect to their caseloads and available resources; ideally a coordinated approach that brings to bear their expertise and resources in collaboration with the physician and multidisciplinary team produces the best response.
 

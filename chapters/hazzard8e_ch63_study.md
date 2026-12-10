@@ -36,7 +36,7 @@ Examine **saccades in all four directions** (vertical slowing/palsy = PSP; horiz
 
 **Multiple system atrophy (MSA):** Sporadic adult-onset (mean ~54 yr) α-synucleinopathy with glial cytoplasmic inclusions. **MSA-P** (80%, parkinsonism) and **MSA-C** (20%, cerebellar ataxia, dysarthria, dysphagia) share **early severe autonomic failure** (orthostatic hypotension: ≥30 mm Hg SBP criterion / ≥20 SBP or ≥10 DBP in practice with blunted HR; urinary incontinence/retention, erectile dysfunction), **RBD (≤60%)**, pyramidal signs/brisk reflexes, inspiratory **nocturnal stridor**, and **relatively spared early cognition**. MRI shows pontine **"hot cross bun"** sign and putaminal slit. Only **~1/3** show transient early levodopa benefit; treat orthostasis with salt/fluids, compression, **midodrine**, or **fludrocortisone**. Median survival **6–10 years**.
 
-<p class="section-sources">Sources: <a href="?chapter=63#p983">Hazzard p. 983–986</a>; McKeith et al. DLB Consortium fourth consensus report, 2017; Wenning et al. MDS MSA criteria, 2022</p>
+<p class="section-sources">Sources: <a href="?chapter=63#p983">Hazzard p. 983–986</a>; McKeith et al. DLB Consortium fourth consensus report, 2017</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e5b559956f7d5143d12a8b45,mcq-220af0ce42a5a8e6b5aa8ccc,mcq-b6e0367710cf1836980a73db,mcq-127a926990dd25ce35544cb7,mcq-300e85c3df241e45f364fa87,mcq-8ebd24e88685391b550381e3,mcq-703cfc1d9afec925dcee40fd,mcq-4de2f99d12c0f96618a8056a,mcq-09dd973c12abe37ee635c2e7,mcq-9643bbe4c185d5b5e3955d8b,mcq-98b49863a810b2eb913c19a8,mcq-5bf331fde8ae2c6f9f86f24b,mcq-75f20a243f65f847ffef005f,mcq-4856c7ff9699788b6989204c,mcq-11cd4c7df5f06368806ea398">Asked 15x · 2025, 2024, 2023, 2022, 2020</a></p>
 
 ## Neurodegenerative disorders associated with tau, TDP-43, or FUS pathology
@@ -50,14 +50,14 @@ Frontotemporal lobar degeneration (FTLD) produces **knife-edge frontotemporal at
   - **lvPPA (logopenic):** impaired word retrieval and sentence repetition without agrammatism (usually **AD pathology**).
 - **Management:** **SSRIs** (or trazodone) reduce disinhibition, compulsions, and hyperorality; **avoid cholinesterase inhibitors** (worsen agitation in FTLD — use AChEIs **only** in AD-biomarker–confirmed lvPPA). Memantine is ineffective.
 
-<p class="section-sources">Sources: <a href="?chapter=63#p982">Hazzard p. 982</a>, <a href="?chapter=63#p986">986–991</a>; Rascovsky et al. International bvFTD Criteria, 2011; Gorno-Tempini et al. International PPA Criteria, 2011</p>
+<p class="section-sources">Sources: <a href="?chapter=63#p982">Hazzard p. 982</a>, <a href="?chapter=63#p986">986–991</a>; Rascovsky et al. International bvFTD Criteria, 2011</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-bdc90ebe3c1c31ceaf06284d,mcq-4de2f99d12c0f96618a8056a,mcq-39daaaaa01ff78a8a4d73bcf,mcq-7892555b8057c689d6d7f8d4,mcq-1c14df9a7f211b844a328592">Asked 5x · 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Amyotrophic lateral sclerosis
 
 ALS combines progressive **upper and lower motor neuron** loss (weakness, atrophy, fasciculations + spasticity, hyperreflexia, Babinski) sparing sensation, sphincters, and extraocular muscles; **~25%** present with bulbar dysarthria/dysphagia. Most sporadic cases have **TDP-43** inclusions; familial causes (~10%) are led by ***C9orf72*** and ***SOD1***. Up to **50%** have FTLD cognitive/behavioral overlap and **~45%** develop **pseudobulbar affect** (treat with dextromethorphan-quinidine or SSRIs). **Riluzole** modestly prolongs survival; multidisciplinary respiratory/NIV and nutritional support improve outcomes. **50% survive 3 years** (respiratory failure is the usual cause of death).
 
-<p class="section-sources">Sources: <a href="?chapter=63#p991">Hazzard p. 991</a>; Shefner et al. Gold Coast ALS Criteria, 2020; Qalsody prescribing information</p>
+<p class="section-sources">Sources: <a href="?chapter=63#p991">Hazzard p. 991</a></p>
 
 ## Corticobasal degeneration
 
@@ -84,7 +84,7 @@ Incidence rises sharply after age 60; **stroke** (especially **acute hemorrhagic
 
 Choose non-enzyme-inducing, well-tolerated agents: **lamotrigine** (slow titration for rash), **levetiracetam** (renal dosing; watch irritability), **lacosamide**, or **oxcarbazepine** (monitor **hyponatremia/SIADH**). Avoid phenytoin, phenobarbital, and carbamazepine (enzyme induction, osteoporosis, ataxia, drug interactions).
 
-<p class="section-sources">Sources: <a href="?chapter=63#p993">Hazzard p. 993–994</a>; AGS Beers Criteria 2023, Table 4</p>
+<p class="section-sources">Sources: <a href="?chapter=63#p993">Hazzard p. 993–994</a></p>
 
 ## Acute traumatic brain injury
 

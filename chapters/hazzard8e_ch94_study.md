@@ -54,7 +54,7 @@ Concurrently, lymphoid precursors decline and cause lymphopenia. B cells and na�
 
 These shifts blunt vaccine responses. They also raise risks of new infections, autoimmunity, and latent viral reactivation. **About 25% of older adults have baseline lymphopenia**, which independently predicts mortality.
 
-<p class="section-sources">Sources: <a href="?chapter=94#p1473">Hazzard p. 1473</a>–<a href="?chapter=94#p1476">1476</a>; Bernitz et al. 2016; <a href="https://pubmed.ncbi.nlm.nih.gov/35732831/">WHO 2022 Myeloid Classification</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=94#p1473">Hazzard p. 1473</a>–<a href="?chapter=94#p1476">1476</a></p>
 
 ## Intrinsic mechanisms of hematopoietic stem cell aging
 
@@ -256,7 +256,7 @@ AABB transfusion cutoff in general population | 7 | p. 1480
 
 > **Current practice (not the book):** AABB 2023 recommends <7 g/dL generally. Cutoffs are <7.5 g/dL for cardiac surgery and <8 g/dL for orthopedic surgery or CVD. AABB 2025 conditionally suggests <10 g/dL in acute myocardial infarction (AMI).
 
-<p class="section-sources">Sources: <a href="?chapter=94#p1474">Hazzard p. 1474</a>, <a href="?chapter=94#p1479">1479</a>–<a href="?chapter=94#p1480">1480</a>; Harrison 22e, pp. 450, 765–769, 788–789, 807; Halm et al. 2004; Stoffel et al. 2017, 2023; WHO 2024; <a href="https://pubmed.ncbi.nlm.nih.gov/32810434/">American Gastroenterological Association (AGA) 2020 IDA Guideline</a>; IMA 2025; <a href="https://kdigo.org/guidelines/anemia-in-ckd/">Kidney Disease: Improving Global Outcomes (KDIGO) 2026 Anemia in CKD</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/37311468/">COMMANDS, Lancet 2023</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/37824153/">AABB 2023</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40825204/">AABB 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/37952133/">Myocardial Ischemia and Transfusion (MINT) Trial, NEJM 2023</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=94#p1474">Hazzard p. 1474</a>, <a href="?chapter=94#p1479">1479</a>–<a href="?chapter=94#p1480">1480</a></p>
 
 ## Book quirks
 
@@ -340,8 +340,6 @@ AABB transfusion cutoff in general population | 7 | p. 1480
 <strong>Thresholds are <7 g/dL generally</strong> (<7.5 cardiac surgery, <8 ischemia/orthopedic/CVD, <10 acute MI); do not raise stable chronic hemolytic baselines (6–7 g/dL) needlessly. (<a href="?chapter=94#p1480">p. 1480</a>)
 
 </details>
-
-
 
 <details class="study-self-check" data-check-key="94s:recall-8"><summary>How many self-renewal divisions does a hematopoietic stem cell undergo before losing regenerative potential, and what cells supply daily blood?</summary>
 

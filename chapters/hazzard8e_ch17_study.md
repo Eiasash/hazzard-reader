@@ -77,7 +77,7 @@ no: Select longitudinal medical care (HBPC, co-management, integrated medical-so
 Reassess model fit as health, function, and caregiver support evolve across the continuum (p. 240)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=17#p237">Hazzard pp. 237–241</a>, <a href="?chapter=17#p243">p. 243</a>; Israeli State Comptroller Report, June 2026.</p>
+<p class="section-sources">Sources: <a href="?chapter=17#p237">Hazzard pp. 237–241</a>, <a href="?chapter=17#p243">p. 243</a></p>
 
 ## Who receives home- and community-based care
 
@@ -103,7 +103,7 @@ Israeli long-term placement classifies older adults strictly by **permanent func
 
 Chronic hemodialysis or venous leg ulcers alone never qualify a mobile, oriented Frail patient for Complex Nursing. A Mini-Mental State Examination (MMSE) score alone never defines Mentally Frail placement, and independent ambulation is required. Assigning **chronic mechanical ventilation** (*מונשם כרוני*) requires a pulmonology or respiratory intensive care unit (ICU) specialist, not a geriatrician. Inside nursing wards, the health fund still covers medications, labs, imaging, specialist visits, catheter supplies, and hearing aids.
 
-<p class="section-sources">Sources: <a href="?chapter=17#p241">Hazzard p. 241</a>; Israeli Ministry of Health Procedures 0.2.1 (2019) &amp; 2.3.13 (2019), Circulars 4/2009, 4/2010 &amp; 26/2010.</p>
+<p class="section-sources">Sources: <a href="?chapter=17#p241">Hazzard p. 241</a></p>
 
 ## Caregivers, interdisciplinary teams, and care delivery
 
@@ -178,7 +178,7 @@ no: Coordinate intensive interdisciplinary care (HBPC, integrated medical-social
 
 Economic findings from single-payer systems do not translate directly to fragmented fee-for-service (FFS) systems. Multi-payer systems also face distinct cost-shifting pressures across clinical settings.
 
-<p class="section-sources">Sources: <a href="?chapter=17#p243">Hazzard pp. 243–245</a>, <a href="?chapter=17#p247">p. 247</a> (Stall 2014; Valluru 2019; Gomes 2013; Caplan 2012; Shepperd 2016; Le Berre 2017; Gregg 2019; Augustine et al. 2020; Huss 2008; Szanton 2018; Samus 2014; Wysocki 2015); <a href="https://pubmed.ncbi.nlm.nih.gov/38438116/">Edgar et al. Cochrane Database Syst Rev, 2024</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=17#p243">Hazzard pp. 243–245</a>, <a href="?chapter=17#p247">p. 247</a> (Stall 2014; Valluru 2019; Gomes 2013; Caplan 2012; Shepperd 2016; Le Berre 2017; Gregg 2019; Augustine et al. 2020; Huss 2008; Szanton 2018; Samus 2014; Wysocki 2015).</p>
 
 ## Telehealth, remote monitoring, and emerging delivery trends
 

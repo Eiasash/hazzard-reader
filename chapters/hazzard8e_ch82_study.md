@@ -93,7 +93,7 @@ yes: Treat as real filtration loss and adjust renal drug doses; when low muscle 
 no: Continue routine renal monitoring and nephrotoxin avoidance, remembering normal serum creatinine does not exclude age-related GFR decline (p. 1268)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=82#p1268">Hazzard pp. 1268–1269</a>, <a href="?chapter=82#p1273">p. 1273</a>; <a href="?chapter=82#book-figure-82-1">Figure 82-1</a>; Kidney Disease: Improving Global Outcomes (KDIGO) 2024 guideline; Harrison 22e, pp. 337, 2387.</p>
+<p class="section-sources">Sources: <a href="?chapter=82#p1268">Hazzard pp. 1268–1269</a>, <a href="?chapter=82#p1273">p. 1273</a>; <a href="?chapter=82#book-figure-82-1">Figure 82-1</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-379839aaebec0e3a1494bbd7,mcq-9d2304f27d614fa4907fbfd2,mcq-644ec3dbed6cc9d59591d245,mcq-ed04f987b65bb44e392ebaeb,mcq-3000a3b52a1c7be7af13bd6b">Asked 5x · 2025, 2024, 2022, 2020</a></p>
 
 ## Chronic kidney disease staging, proteinuria, and tubular function
@@ -155,7 +155,7 @@ Declining glucose and amino acid transport parallels nephron loss rather than in
 
 > Current practice (not the book): Intravenous (IV) iodinated contrast AKI risk was historically overstated. Give prophylactic IV normal saline for AKI or eGFR <30 mL/min/1.73 m² not on dialysis. Consider saline at eGFR 30–44 in high-risk patients.
 
-<p class="section-sources">Sources: <a href="?chapter=82#p1269">Hazzard pp. 1269–1270</a>; <a href="?chapter=82#book-table-82-1">Tables 82-1</a> and <a href="?chapter=82#book-table-82-2">82-2</a>; KDIGO 2024 CKD guideline; Harrison 22e, pp. 342, 2387–2388, 2414; Davenport et al. Radiology 2020.</p>
+<p class="section-sources">Sources: <a href="?chapter=82#p1269">Hazzard pp. 1269–1270</a>; <a href="?chapter=82#book-table-82-1">Tables 82-1</a> and <a href="?chapter=82#book-table-82-2">82-2</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-379839aaebec0e3a1494bbd7,mcq-9d2304f27d614fa4907fbfd2,mcq-03e515ea1394f1b7d0176064,mcq-644ec3dbed6cc9d59591d245,mcq-ed04f987b65bb44e392ebaeb">Asked 5x · 2025, 2024, 2023, 2022, 2020</a></p>
 
 ## Potassium homeostasis: hypokalemia and hyperkalemia
@@ -277,7 +277,7 @@ Hyperkalemia in hospitalized patients (up to) | 10% | p. 1271
 Hypokalemia in hospitalized patients | 21% | p. 1270
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=82#p1270">Hazzard pp. 1270–1271</a>; Harrison 22e, pp. 354–361, 366, 372, 1874–1875; KDIGO 2024 CKD guideline; UK Kidney Association 2026.</p>
+<p class="section-sources">Sources: <a href="?chapter=82#p1270">Hazzard pp. 1270–1271</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a1aa8dc766d2c3afb2e30713,mcq-f7f1da57f641c281b8dd1d40,mcq-8af38ea7cc6ef7cd16c20dde,mcq-03e515ea1394f1b7d0176064">Asked 4x · 2024, 2023</a></p>
 
 ## Structural, genetic, and environmental mechanisms of kidney aging
@@ -331,7 +331,7 @@ By age 50: GBM thickening and some glomerulosclerosis appear in all examined aut
 With nephron loss: remaining proximal tubules hypertrophy, distal tubules form diverticula, and arteriovenous shunts preserve medullary flow (p. 1272)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=82#p1271">Hazzard pp. 1271–1275</a>; <a href="?chapter=82#book-figure-82-2">Figure 82-2</a>; KDIGO 2024 CKD guideline.</p>
+<p class="section-sources">Sources: <a href="?chapter=82#p1271">Hazzard pp. 1271–1275</a>; <a href="?chapter=82#book-figure-82-2">Figure 82-2</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9d2304f27d614fa4907fbfd2,mcq-03e515ea1394f1b7d0176064,mcq-ed04f987b65bb44e392ebaeb">Asked 3x · 2024, 2023, 2020</a></p>
 
 ## Consequences of impaired kidney function, kidney protection, and transplantation
@@ -377,7 +377,7 @@ Many transplant centers routinely offer transplantation to otherwise healthy old
 
 > Current practice (not the book): Most centers set no upper age limit for kidney transplantation. Survival benefits over chronic dialysis emerge within months. Chronic illness limiting predicted survival below 2 years is an absolute contraindication.
 
-<p class="section-sources">Sources: <a href="?chapter=82#p1275">Hazzard pp. 1275–1276</a>; <a href="?chapter=82#book-table-82-3">Table 82-3</a>; KDIGO 2024 CKD guideline; Harrison 22e, pp. 2405–2406; Davenport et al. Radiology 2020.</p>
+<p class="section-sources">Sources: <a href="?chapter=82#p1275">Hazzard pp. 1275–1276</a>; <a href="?chapter=82#book-table-82-3">Table 82-3</a></p>
 
 ## Book quirks
 
@@ -408,7 +408,7 @@ Many transplant centers routinely offer transplantation to otherwise healthy old
 | Dialysis risk & CKD care | 4–5× mortality, 10× cardiovascular risk on dialysis; systolic BP <120 mm Hg with ACE inhibitor or ARB; SGLT2 inhibitor in diabetic CKD; avoid aminoglycosides, NSAIDs, contrast | [p. 1275](?chapter=82#p1275) |
 | Transplant in older adults | Older-donor grafts outperform dialysis on average; routinely offered in late 60s–early 70s if healthy | [p. 1275](?chapter=82#p1275), [p. 1276](?chapter=82#p1276) |
 
-<p class="section-sources">Sources: <a href="?chapter=82#p1267">Hazzard pp. 1267–1276</a>; <a href="?chapter=82#book-figure-82-1">Figures 82-1</a> and <a href="?chapter=82#book-figure-82-2">82-2</a>; <a href="?chapter=82#book-table-82-1">Tables 82-1</a>, <a href="?chapter=82#book-table-82-2">82-2</a>, and <a href="?chapter=82#book-table-82-3">82-3</a>; Harrison 22e.</p>
+<p class="section-sources">Sources: <a href="?chapter=82#p1267">Hazzard pp. 1267–1276</a>; <a href="?chapter=82#book-figure-82-1">Figures 82-1</a> and <a href="?chapter=82#book-figure-82-2">82-2</a>; <a href="?chapter=82#book-table-82-1">Tables 82-1</a>, <a href="?chapter=82#book-table-82-2">82-2</a>, and <a href="?chapter=82#book-table-82-3">82-3</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-379839aaebec0e3a1494bbd7,mcq-a1aa8dc766d2c3afb2e30713,mcq-9d2304f27d614fa4907fbfd2,mcq-f7f1da57f641c281b8dd1d40,mcq-8af38ea7cc6ef7cd16c20dde,mcq-03e515ea1394f1b7d0176064,mcq-644ec3dbed6cc9d59591d245,mcq-ed04f987b65bb44e392ebaeb,mcq-3000a3b52a1c7be7af13bd6b">Asked 9x · 2025, 2024, 2023, 2022, 2020</a></p>
 
 ## Israeli context

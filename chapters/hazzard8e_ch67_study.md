@@ -29,7 +29,7 @@ In Israel, **95%** of care-dependent older adults receive care at home. Palliati
 
 In Israel, the statutory health basket funds palliative and hospice care through health maintenance organizations (HMOs). Coverage includes 24-hour home hospice alongside hospital and nursing-home services. Legal status follows the [Dying Patient Act (2005)](?chapter=laws&lawCard=ima-2026-04#law-card-ima-2026-04). Decision-making also uses [Enduring Power of Attorney & urgent surrogate decision-maker](?chapter=laws&lawCard=ima-2026-07#law-card-ima-2026-07).
 
-<p class="section-sources">Sources: <a href="?chapter=67#p1045">Hazzard pp1045–1046</a>; Harrison 22e, p75; <a href="https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-001-EN.pdf">Israel State Comptroller, 2026</a>; Israel Ministry of Health (MoH) Circular 30/2009.</p>
+<p class="section-sources">Sources: <a href="?chapter=67#p1045">Hazzard pp1045–1046</a></p>
 
 ## Evidence for early palliative care and hospice
 
@@ -56,7 +56,7 @@ In **hospice**, the highest-quality outcomes tend to occur in patients enrolled 
 
 In **idiopathic pulmonary fibrosis (IPF)**, disease-directed drugs do not replace symptom relief. Antifibrotics (nintedanib and pirfenidone) slow lung-function decline without reversing scarring and may not promptly ease dyspnea. Prednisone plus azathioprine plus N-acetylcysteine (NAC) increased mortality (8 versus 1 deaths) and hospitalizations (23 versus 7). Palliative care from diagnosis addresses breathlessness, cough, distress, and caregiver needs at all IPF stages.
 
-<p class="section-sources">Sources: <a href="?chapter=67#p1045">Hazzard p1045</a>, <a href="?chapter=67#p1047">p1047</a>; <a href="?chapter=80#p1231">Ch. 80, p1231</a>; Harrison 22e, pp627, 2262–2263 (ASCEND 2014; PANTHER-IPF 2012); Zimmermann 2014; Temel 2017; Quinn 2020; <a href="https://pubmed.ncbi.nlm.nih.gov/38748941/">American Society of Clinical Oncology (ASCO) 2024</a>; <a href="?chapter=67#ch67-ipf">National Institute for Health and Care Excellence (NICE) QS79, Statement 5</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=67#p1045">Hazzard p1045</a>, <a href="?chapter=67#p1047">p1047</a>; <a href="?chapter=80#p1231">Ch. 80, p1231</a>; Zimmermann 2014; Quinn 2020; <a href="?chapter=67#ch67-ipf">National Institute for Health and Care Excellence (NICE) QS79, Statement 5</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4ec2512c26a7775166980a4b,mcq-541d754d4b0be259fbc19247">Asked 2x · 2026, 2022</a></p>
 
 ## Dementia
@@ -129,7 +129,7 @@ For aspiration pneumonia, antibiotics improved survival regardless of route **wi
 
 Begin ACP early while the patient can participate (<a href="?chapter=67#book-table-67-1">Table 67-1</a>) and continue with surrogates as disease progresses. When surrogates understand the terminal prognosis, residents receive fewer burdensome interventions. Hospice enrollment also increases family care satisfaction. Irreversible weight loss, low body mass index (BMI), functional dependence, and advanced age signal limited prognosis.
 
-<p class="section-sources">Sources: <a href="?chapter=67#p1047">Hazzard pp1047–1048</a>; <a href="?chapter=68#p1058">Ch. 68, pp1058–1059</a>; Harrison 22e, pp296, 3878; McCarthy 1997; Warden 2003; Husebo 2011; Mitchell 2015; AGS Beers Criteria 2023; Israel Ministry of Health National Committee Recommendations on PEG in Dying Patients with Dementia (2016); Dying Patient Act 2005, §§2, 8, 16–17, 23.</p>
+<p class="section-sources">Sources: <a href="?chapter=67#p1047">Hazzard pp1047–1048</a>; <a href="?chapter=68#p1058">Ch. 68, pp1058–1059</a>; Husebo 2011.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-8b2cfa55422f88f802142d29,mcq-caa086c8705cdeb3606c5536,mcq-795f2687afa4d5918ddb65de,mcq-a7281baa9e47a1ae8a80819e">Asked 4x · 2025, 2023, 2021</a></p>
 
 ## Frailty and multimorbidity
@@ -173,7 +173,7 @@ Transgender adults needing personal care face higher abuse risk. Unacknowledged 
 
 Encourage formal **surrogate designation** specifying chosen name, pronouns, gender-concordant care, and authority over remains. In Israel, see [Enduring Power of Attorney](?chapter=laws&lawCard=ima-2026-07#law-card-ima-2026-07) and [Patient's Rights Act §§13–14](?chapter=law#law-informed-consent). Open-ended inclusive questions (<a href="?chapter=67#book-table-67-3">Table 67-3</a>) help elicit pronouns, support communities, and designated decision-makers.
 
-<p class="section-sources">Sources: <a href="?chapter=67#p1049">Hazzard pp1049–1051</a>; Harrison 22e, p76.</p>
+<p class="section-sources">Sources: <a href="?chapter=67#p1049">Hazzard pp1049–1051</a></p>
 
 ## Prognostication
 
@@ -197,7 +197,7 @@ yes: Avoid preventive measures such as cancer screening or tight glycemic contro
 no: Align disease-directed and palliative care plans with realistic patient goals (p. 1050)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=67#p1050">Hazzard pp1050–1052</a>; Harrison 22e, pp77, 88.</p>
+<p class="section-sources">Sources: <a href="?chapter=67#p1050">Hazzard pp1050–1052</a></p>
 
 ## Advance care planning and goals of care
 
@@ -222,7 +222,7 @@ Discussions shift from surrogate selection in healthy adults to prognosis and ma
 
 For telehealth ACP, position the camera at eye level with clear audio and invite desired family or surrogates. Outline the visit early, watch nonverbal and environmental cues, and consider sending an electronic summary afterward.
 
-<p class="section-sources">Sources: <a href="?chapter=67#p1052">Hazzard pp1052–1053</a>; Harrison 22e, pp78, 88.</p>
+<p class="section-sources">Sources: <a href="?chapter=67#p1052">Hazzard pp1052–1053</a></p>
 
 ## Cardiopulmonary resuscitation discussions and spiritual care
 
@@ -265,7 +265,7 @@ Constipation affects up to **70% to 100%** of palliative-care patients, driven b
 
 Pooled oropharyngeal secretions near death ("death rattle") do not cause choking and rarely distress unconscious patients. Reassure the family, reposition the patient for drainage, and **do not suction**. Trial an antimuscarinic (scopolamine, glycopyrronium, or atropine) only if secretions distress the patient. Review every 12 hours or sooner for dry mouth, urinary retention, delirium, or sedation.
 
-<p class="section-sources">Sources: <a href="?chapter=69#p1073">Hazzard Ch. 69, pp1073–1075</a>; Harrison 22e, pp82–83, 91, 2256; Abernethy 2010; Nava 2013; National Institute for Health and Care Excellence (NICE) NG31, 2015.</p>
+<p class="section-sources">Sources: <a href="?chapter=69#p1073">Hazzard Ch. 69, pp1073–1075</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d0c122ff80001a3a8a9c3490,mcq-07d5f0df11465a7265260599,mcq-436c68e83cfd3b4ab7732abc">Asked 3x · 2022, 2021</a></p>
 
 ## Book quirks

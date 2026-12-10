@@ -25,7 +25,7 @@ Late presentation prolongs unsuppressed HIV-1 RNA and heightens transmission ris
 
 **Pre-exposure prophylaxis (PrEP)** prevents HIV in people at risk, though uptake is lower in older adults. Efficacy is presumed similar to younger adults, but older adults were rarely studied. Older patients may also face higher toxicity. Assess kidney function, concurrent medicines, and pill burden alongside barrier protection and viral suppression.
 
-<p class="section-sources">Sources: <a href="?chapter=107#p1719">Hazzard p. 1719–1721</a>; Harrison 22e, p. 1563</p>
+<p class="section-sources">Sources: <a href="?chapter=107#p1719">Hazzard p. 1719–1721</a></p>
 
 ## Screening and testing for HIV
 
@@ -56,7 +56,7 @@ A **fourth-generation HIV-1/2 immunoassay** detects both antibodies and HIV p24 
 
 If acute infection is suspected, add an **HIV-1 RNA polymerase chain reaction (PCR)** test. HIV p24 antigen turns positive 5 to 7 days after RNA. Rapid antibody-only tests also miss early acute cases.
 
-<p class="section-sources">Sources: <a href="?chapter=107#p1719">Hazzard p. 1719–1720</a>; Harrison 22e, pp. 39, 1589, 1605</p>
+<p class="section-sources">Sources: <a href="?chapter=107#p1719">Hazzard p. 1719–1720</a></p>
 
 ## Starting and monitoring antiretroviral therapy
 
@@ -93,7 +93,7 @@ yes: Link immediately to an HIV specialist and start ART regardless of CD4+ coun
 no: HIV excluded; address underlying cause of presenting signs and repeat testing if ongoing exposure risk exists (p. 1720)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=107#p1720">Hazzard p. 1720–1721</a>; Harrison 22e, pp. 1616, 1621</p>
+<p class="section-sources">Sources: <a href="?chapter=107#p1720">Hazzard p. 1720–1721</a></p>
 
 ## Aging with HIV: accelerated and accentuated comorbidity
 
@@ -151,7 +151,7 @@ Addressing **modifiable drivers** often resolves the biggest barriers to daily i
 - Food insecurity (up to six times more common) and loneliness (nearly 60%)
 - Consistent ART adherence and physical activity
 
-<p class="section-sources">Sources: <a href="?chapter=107#p1722">Hazzard p. 1722–1723</a>; Harrison 22e, pp. 1585, 1602; Grinspoon et al. <em>N Engl J Med</em> 2023 (REPRIEVE); Palefsky et al. <em>N Engl J Med</em> 2022 (ANCHOR); <a href="https://www.hiv-druginteractions.org/">HIV-druginteractions.org</a></p>
+<p class="section-sources">Sources: <a href="?chapter=107#p1722">Hazzard p. 1722–1723</a></p>
 
 ## Herpes zoster: what it is and who gets it
 
@@ -171,7 +171,7 @@ In North America and Europe, incidence above age 65 is **10 to 14 cases per 1000
 
 Female sex (relative risk 1.31), White race, psychological stress, and physical trauma also raise risk. Still, clinical diagnosis always rests on the **rash and pain**.
 
-<p class="section-sources">Sources: <a href="?chapter=107#p1724">Hazzard p. 1724–1726</a>; Harrison 22e, p. 1506; Kawai and Yawn, <em>Mayo Clin Proc</em> 2017; Shingrix prescribing information, 2026</p>
+<p class="section-sources">Sources: <a href="?chapter=107#p1724">Hazzard p. 1724–1726</a></p>
 
 ## Presentation: prodrome, rash and pain
 
@@ -199,7 +199,7 @@ Both symptoms severely impair sleep, bathing, and dressing. Ask specifically whe
 - Fatigue
 - Depression and social isolation
 
-<p class="section-sources">Sources: <a href="?chapter=107#p1726">Hazzard p. 1726</a>; Harrison 22e, pp. 1505–1506</p>
+<p class="section-sources">Sources: <a href="?chapter=107#p1726">Hazzard p. 1726</a></p>
 
 ## Complications outside the skin
 
@@ -218,7 +218,7 @@ Third-division trigeminal (V3) zoster affects the mandible and mouth. Cranial ne
 
 Painful Bell palsy in an older adult strongly suggests zoster. Anterior horn or motor root damage causes **contiguous motor weakness**. Myelitis or visceral spread requires urgent evaluation even when skin rashes are small.
 
-<p class="section-sources">Sources: <a href="?chapter=107#p1726">Hazzard p. 1726–1727</a>; Harrison 22e, p. 1506</p>
+<p class="section-sources">Sources: <a href="?chapter=107#p1726">Hazzard p. 1726–1727</a></p>
 
 ## Diagnosis
 
@@ -228,7 +228,7 @@ HSV is favored by **younger age, same-site recurrences**, and oral, genital, or 
 
 Order laboratory testing to separate zoster from HSV or evaluate suspected organ involvement. Testing also confirms atypical rashes in immunocompromised hosts. **Polymerase chain reaction (PCR)** is the preferred rapid, sensitive, and specific assay. Vesicle fluid is the best specimen, while scrapings, crusts, tissue biopsy, or cerebrospinal fluid (CSF) are alternatives.
 
-<p class="section-sources">Sources: <a href="?chapter=107#p1725">Hazzard p. 1725</a>, <a href="?chapter=107#p1727">1727</a>; Harrison 22e, p. 1507</p>
+<p class="section-sources">Sources: <a href="?chapter=107#p1725">Hazzard p. 1725</a>, <a href="?chapter=107#p1727">1727</a></p>
 
 ## Antiviral treatment
 
@@ -286,7 +286,7 @@ yes: Start IV acyclovir 10 mg/kg every 8 hours for 7 to 10 days with renal adjus
 no: Start oral acyclovir 800 mg five times daily, valacyclovir 1 g every 8 hours, or famciclovir 500 mg every 8 hours for 7 days (7 to 10 days in mild compromise) within 72 hours, or even beyond 72 hours for ophthalmic zoster or ongoing new vesicles; add urgent ophthalmology for ocular signs (p. 1727–1728)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=107#p1725">Hazzard p. 1725</a>, <a href="?chapter=107#p1727">1727–1728</a>; Harrison 22e, pp. 852, 1486, 1506–1507; IDSA skin and soft-tissue infection guideline, 2014; acyclovir and valacyclovir prescribing information</p>
+<p class="section-sources">Sources: <a href="?chapter=107#p1725">Hazzard p. 1725</a>, <a href="?chapter=107#p1727">1727–1728</a></p>
 
 ## Pain: analgesics, corticosteroids and adjuvants
 
@@ -298,7 +298,7 @@ If antivirals, analgesics, and corticosteroids fail, consider **gabapentin or pr
 
 > Current practice (not the book): Lidocaine patches, gabapentin, and pregabalin may help acute neuritis and PHN. The American Geriatrics Society Beers Criteria strongly advise avoiding amitriptyline and strongly anticholinergic antidepressants.
 
-<p class="section-sources">Sources: <a href="?chapter=107#p1727">Hazzard p. 1727–1728</a>; Harrison 22e, p. 1507; American Geriatrics Society Beers Criteria, 2023</p>
+<p class="section-sources">Sources: <a href="?chapter=107#p1727">Hazzard p. 1727–1728</a></p>
 
 ## Recombinant zoster vaccine
 
@@ -372,7 +372,7 @@ Hematologic malignancies (post-hoc) | 87% | p. 1730
 Hematopoietic stem cell transplant (prospective) | 68% | p. 1730
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=107#p1728">Hazzard p. 1728–1730</a>; Harrison 22e, p. 1507; Shingrix prescribing information, 2026; ZOE-LTFU final analysis, <em>EClinicalMedicine</em> 2025; <a href="https://www.gov.il/BlobFolder/policy/herpeszoster/he/files_publications_units_epidemiology_vaccine_guidelines_290_HerpesZoster.pdf#page=2">Israel Ministry of Health vaccine guidelines</a></p>
+<p class="section-sources">Sources: <a href="?chapter=107#p1728">Hazzard p. 1728–1730</a></p>
 
 ## Book quirks
 

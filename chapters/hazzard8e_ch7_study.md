@@ -147,7 +147,7 @@ Noncontrast MRA | 5.5 | p. 112
 
 > Current practice (not the book): Evaluate carotid stenosis with duplex ultrasound, CTA, or MRA. Before endarterectomy, confirm duplex results with CTA, MRA, or second-operator duplex; reserve digital subtraction angiography (DSA) for major discrepancies.
 
-<p class="section-sources">Sources: <a href="?chapter=7#p111">Hazzard pp. 111–113</a> (Tables 7-1, 7-2); <a href="https://doi.org/10.1016/j.ejvs.2022.04.011">European Society for Vascular Surgery (ESVS) 2023</a> (Recommendations 1, 2, 5)</p>
+<p class="section-sources">Sources: <a href="?chapter=7#p111">Hazzard pp. 111–113</a> (Tables 7-1, 7-2)</p>
 
 ## Shared decision making and matching care to patient goals
 

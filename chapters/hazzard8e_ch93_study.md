@@ -45,7 +45,7 @@ Clinical risk screening targets modifiable UV exposure and host susceptibility. 
 - Solid-organ transplantation or immunosuppression (SCC risk)
 - Family history (melanoma risk)
 
-<p class="section-sources">Sources: <a href="?chapter=93#p1455">Hazzard p. 1455–1456</a>; Harrison 22e p. 429.</p>
+<p class="section-sources">Sources: <a href="?chapter=93#p1455">Hazzard p. 1455–1456</a></p>
 
 ## Nonmelanoma skin cancer (keratinocyte carcinoma)
 
@@ -170,7 +170,7 @@ Before checkpoint immunotherapy, screen carefully for autoimmune disease and sol
 
 Regular clinician skin exams, sun protection, and monthly self-checks are essential. For SCC, follow-up prioritizes regional lymph nodes during the first 2 years. For **low-risk BCC in low-risk sites** with limited life expectancy, active surveillance avoids unnecessary morbidity.
 
-<p class="section-sources">Sources: <a href="?chapter=93#p1456">Hazzard p. 1456–1463</a>; Harrison 22e pp. 606–609; <a href="https://pubmed.ncbi.nlm.nih.gov/33820677/">AAD AK Guidelines, 2021</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/35439607/">AAD Tirbanibulin Update, 2022</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/29863979/">EMPOWER-CSCC-1, 2018</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/34000246/">EMPOWER-BCC-1, 2021</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40454639/">C-POST, 2025</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=93#p1456">Hazzard p. 1456–1463</a></p>
 
 ## Melanoma
 
@@ -264,7 +264,7 @@ Asymptomatic **stage I melanoma** requires no routine lab screening. Also skip r
 
 Imaging in asymptomatic stage III is discretionary. Stage IV requires tissue confirmation when feasible, full staging imaging, and serum lactate dehydrogenase (LDH).
 
-<p class="section-sources">Sources: <a href="?chapter=93#p1463">Hazzard p. 1463–1469</a>; Harrison 22e pp. 601–606; <a href="https://pubmed.ncbi.nlm.nih.gov/29028110/">AJCC 8th Ed, 2017</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/28591523/">MSLT-II, 2017</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/39550033/">ESMO Melanoma Guideline, 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/35367007/">KEYNOTE-716, 2022</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/36856617/">SWOG S1801, 2023</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/38828984/">NADINA, 2024</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=93#p1463">Hazzard p. 1463–1469</a></p>
 
 ## Merkel cell carcinoma
 
@@ -278,7 +278,7 @@ Even small primaries carry ≥15%–20% risk of occult nodal spread. Localized c
 
 > Current practice (not the book): Checkpoint inhibitors (avelumab, pembrolizumab, retifanlimab) replace chemotherapy first-line in advanced MCC. Sentinel node biopsy is standard for node-negative tumors. Polyomavirus antibody titers help monitor relapse.
 
-<p class="section-sources">Sources: <a href="?chapter=93#p1469">Hazzard p. 1469–1470</a>; Harms et al. 2016; Harrison 22e pp. 606–609; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11145756/">ESMO-EURACAN MCC Guideline, 2024</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/27592805/">JAVELIN Merkel 200, 2016</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=93#p1469">Hazzard p. 1469–1470</a></p>
 
 ## Nuances in treatment and geriatric principles
 
@@ -378,8 +378,6 @@ Near the end of life, **active nonintervention** is appropriate for asymptomatic
 <strong>MCC is a rapid (3-month) red-purple MCPyV nodule</strong> (≥15%–20% nodal spread; 51% vs 14% 5-yr OS); at end-of-life, observe asymptomatic BCC, excise painful/bleeding/malodorous lesions. (<a href="?chapter=93#p1469">p. 1469</a>)
 
 </details>
-
-
 
 <details class="study-self-check" data-check-key="93s:recall-8"><summary>What is the relative distribution of BCC, SCC, and melanoma, and which accounts for nearly half of global skin cancer deaths?</summary>
 
