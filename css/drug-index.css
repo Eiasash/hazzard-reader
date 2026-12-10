@@ -11,8 +11,6 @@
 .drug-index summary{font:inherit;cursor:pointer;min-height:44px;box-sizing:border-box;padding:12px 0;overflow-wrap:anywhere}
 .drug-entry>summary{display:grid;grid-template-columns:1fr auto;gap:2px 8px;position:relative;padding:12px 20px 12px 0;list-style:none}
 .drug-entry>summary::-webkit-details-marker{display:none}
-.drug-entry>summary::after{content:'+';position:absolute;right:0;top:12px}
-.drug-entry[open]>summary::after{content:'−'}
 .drug-entry>summary strong{font-size:var(--type-control);grid-column:1/-1;font-weight:600}
 .drug-entry>summary .drug-class{font-size:var(--type-label);grid-column:1/-1;color:var(--muted)}
 .drug-entry>summary small{font-size:var(--type-small);grid-column:1/-1;color:var(--muted)}
@@ -47,7 +45,7 @@
  }
  #copy.drug-index #drugLetters button {
     width:100%;min-width:0;min-inline-size:0;height:24px;min-height:24px;min-block-size:24px;flex:none;padding:0;border:0;background:transparent;
-    color:var(--muted);font:500 11px/1 var(--ui);touch-action:none
+    color:var(--muted);font:500 var(--type-small)/1 var(--ui);touch-action:none
  }
  #copy.drug-index .drug-letter-bubble {
     position:absolute;right:48px;translate:0 -50%;min-width:44px;padding:8px;text-align:center;
@@ -57,7 +55,6 @@
 .drug-index .drug-letter-heading {font:600 var(--type-control)/1.35 var(--ui);color:var(--muted);margin:1em 0 .15em;scroll-margin-block-start:calc(var(--reading-top-clearance,var(--active-header-height,48px)) + 8px)}
 #copy.drug-index details.drug-entry {padding:0;scroll-margin-block-start:calc(var(--reading-top-clearance,var(--active-header-height,48px)) + 8px)}
 #copy.drug-index details.drug-entry>summary {display:grid;grid-template-columns:minmax(0,1fr);gap:1px;align-content:center;padding:.3em 1.35em .3em 0;min-height:44px}
-.drug-entry>summary::after {top:50%;transform:translateY(-50%)}
 .drug-row-caption {display:flex;flex-wrap:wrap;align-items:baseline;column-gap:.45em;color:var(--muted);font-size:var(--type-small)}
 .drug-row-caption .drug-class,.drug-row-caption small {font-size:inherit;color:inherit}
 .drug-row-caption small {white-space:nowrap}

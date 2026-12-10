@@ -28,7 +28,6 @@ button.tip:active{background:var(--tint)}
 #mcqViewport .mcq-topic-label{display:flex;flex-wrap:nowrap;align-items:center;gap:6px;min-block-size:var(--tap-min);margin:0;color:var(--muted);font:var(--secondary-weight,400) var(--chrome)/1.35 var(--ui)}
 #mcqViewport .mcq-topic-text{flex:1 1 auto;min-inline-size:0;overflow:visible;white-space:normal;text-overflow:clip}
 #mcqViewport .mcq-topic-label :is(.exam-badge,.mcq-practice-tag){display:inline;margin:0;padding:0;border:0;border-radius:0;background:none;color:inherit;font:600 1em/inherit var(--ui)}
-#mcqViewport .mcq-topic-label .mcq-pace{flex:none;font-size:1em}
 #mcqViewport .mcq-question-tools{display:inline-flex;flex:none;align-items:center;gap:2px;margin-inline-start:auto}
 #mcqViewport .mcq-question-tools>button{inline-size:auto;block-size:var(--tap-min);min-block-size:var(--tap-min)!important;min-inline-size:var(--tap-min)!important;padding:0 7px;border:0;border-radius:6px;background:transparent;color:var(--accent);font:600 var(--chrome)/1 var(--ui);white-space:nowrap}
 #mcqViewport .mcq-question-tools>button[aria-pressed="true"]{background:var(--tint);color:var(--accent)}
@@ -68,7 +67,7 @@ button.tip:active{background:var(--tint)}
 /* ---------- Question bank list ---------- */
 #mcqViewport .practice-directory{padding-block-start:6px}
 /* Official / Practice / All: one slim segmented control. */
-:is(#mcqViewport,#statsViewport) .directory-types{gap:2px;margin:6px 0 2px}
+
 #mcqViewport .directory-tools{margin:0;padding:0;border:0}
 #mcqViewport :is(.directory-tools a,.directory-more,.practice-question-nav a,.practice-empty a){min-block-size:var(--tap-min)!important;font:600 var(--chrome-strong)/1.3 var(--ui);text-decoration:none}
 #mcqViewport .directory-more{margin:2px 0;border:0;background:transparent;color:var(--accent)}
@@ -77,40 +76,10 @@ button.tip:active{background:var(--tint)}
 #statsViewport::-webkit-scrollbar,#mcqViewport.is-directory::-webkit-scrollbar{display:none}
 
 /* ---------- Practice filters: one compact panel ---------- */
-#mcqViewport .mcq-view-links{gap:2px 14px;padding-block-start:0}
-#mcqViewport .mcq-view-links button{min-block-size:var(--tap-min)!important;min-height:0;min-inline-size:0!important;padding:0;border:0;background:transparent;color:var(--accent);font:600 var(--chrome)/1.2 var(--ui)}
-#mcqViewport .mcq-view-links button[aria-pressed="true"]{background:transparent;color:var(--ink)}
-#mcqViewport .mcq-filter-toggle{min-block-size:var(--tap-min)!important;min-height:0;margin:2px 0 0;padding:4px 10px;border-color:var(--rule);font:400 var(--chrome)/1.4 var(--ui)}
-#mcqViewport .mcq-filter-toggle[aria-expanded="true"]{border-end-start-radius:0;border-end-end-radius:0;border-block-end-color:transparent}
 #mcqViewport #mcq-filter-panel{margin:0 0 6px;padding:2px 10px 6px;border:1px solid var(--rule);border-block-start:0;border-radius:0 0 8px 8px;background:var(--surface)}
 #mcqViewport #mcq-filter-panel>.meta{margin:2px 0 0;font:400 var(--chrome)/1.4 var(--ui)}
-#mcqViewport .mcq-bank-chips{gap:0 4px;margin:0}
-#mcqViewport .mcq-bank-chips>button{min-block-size:var(--tap-min)!important;min-height:0;min-inline-size:0!important;padding:0}
-#mcqViewport .mcq-bank-chips>button>span{min-block-size:26px;padding:2px 9px;border:0;border-radius:6px;background:transparent;color:var(--accent);font:400 var(--chrome)/1.2 var(--ui)}
-#mcqViewport .mcq-bank-chips>[aria-pressed="true"]>span{background:var(--tint)}
-#mcqViewport .mcq-bank-filters{gap:4px 8px;margin:2px 0 0}
-#mcqViewport .mcq-bank-filters :is(label,.mcq-multi){font:400 var(--chrome)/1.3 var(--ui)}
-#mcqViewport .mcq-bank-filters :is(select,.mcq-multi summary){min-block-size:var(--tap-min)!important;min-height:0;block-size:var(--tap-min);padding:0 6px;border-color:var(--rule);font:400 var(--chrome-strong)/1.2 var(--ui)}
-#mcqViewport .mcq-multi summary{display:flex;align-items:center;border:0}
-#mcqViewport .mcq-multi details{border-color:var(--rule)}
-#mcqViewport .mcq-multi-options>details{border:0;border-block-end:1px solid var(--rule);border-radius:0;background:transparent}
-#mcqViewport .mcq-multi-options>details:last-child{border-block-end:0}
-#mcqViewport .mcq-jump>summary{border:0;background:transparent;padding:0}
 /* An open Topic or Year list takes the panel's width and grows with it: no box scrolling inside the page. */
-#mcqViewport .mcq-bank-filters>.mcq-multi:has(>details[open]){grid-column:1 / -1}
-#mcqViewport [data-multi="topic"] .mcq-multi-options{max-block-size:none;overflow:visible}
-#mcqViewport .mcq-multi-options label{min-block-size:var(--tap-min);font:400 var(--chrome-strong)/1.3 var(--ui)}
-#mcqViewport .mcq-multi-options input{inline-size:18px;block-size:18px;min-block-size:0!important;min-inline-size:0!important}
 #mcqViewport [data-topic-category]>summary{min-block-size:var(--tap-min)!important;min-height:0;font:600 var(--chrome-strong)/1.3 var(--ui)}
-#mcqViewport .mcq-multi-options>details[open]{display:grid;grid-template-columns:1fr 1fr;column-gap:8px;padding-block-end:4px}
-#mcqViewport .mcq-multi-options>details[open]>:is(summary,label:first-of-type){grid-column:1 / -1}
-#mcqViewport .mcq-sort button,#mcqViewport .mcq-jump :is(select,input,button){min-block-size:var(--tap-min)!important;min-height:0;font:400 var(--chrome-strong)/1.2 var(--ui)}
-#mcqViewport .mcq-sort button{padding:0 8px;border:0;background:transparent;color:var(--accent)}
-#mcqViewport .mcq-jump{margin:0}
-#mcqViewport .mcq-jump summary{min-block-size:var(--tap-min)!important;min-height:0;font:600 var(--chrome)/1.2 var(--ui)}
-#mcqViewport .mcq-missed-toggle{min-block-size:var(--tap-min)!important;min-height:0;padding:0 4px;border:0;background:transparent;font:400 var(--chrome)/1.2 var(--ui)}
-#mcqViewport .mcq-missed-toggle[aria-checked="true"]{background:transparent}
-#mcqViewport .mcq-session-controls{margin:2px 0;font:400 var(--chrome)/1.4 var(--ui)}
 
 /* ---------- Home: continue, daily review, one row of shortcuts, one coverage line ---------- */
 #desk.page{padding-block-start:calc(var(--active-header-height,40px) + 10px)}
@@ -134,12 +103,8 @@ button.tip:active{background:var(--tint)}
 #desk .home-bar progress::-moz-progress-bar{background:var(--accent)}
 #desk #homeExamPace{display:flex;align-items:center;gap:6px;margin:4px 12px 0;color:var(--muted);font:var(--secondary-weight,400) var(--chrome)/1.4 var(--ui)}
 /* The guide: a card above everything until it has been opened once (then it is a link in the foot row). */
-#desk a.home-guide{box-sizing:border-box;display:flex;align-items:center;gap:8px;min-block-size:36px!important;margin:0 0 8px;padding:4px 12px;border:1px solid var(--rule);border-radius:10px;background:var(--surface);color:var(--accent);font:600 var(--chrome-strong)/1.3 var(--ui);text-decoration:none}
-#desk a.home-guide .ic{inline-size:20px;block-size:20px}
 /* Offline state, last backup, its reminder and the guide: one row of small icons with one or two words each. */
 #desk .home-foot{display:flex;flex-wrap:wrap;align-items:center;gap:0 16px;margin:8px 2px 0;color:var(--muted);font:var(--secondary-weight,400) var(--chrome)/1.3 var(--ui)}
-#desk #homeBackupReminder:not([hidden]){display:contents}
-#desk #homeBackupReminder button{color:var(--accent)}
 #desk .resume-actions a{gap:5px}
 
 /* ---------- Chapters list (all sort orders, Weakest chapters included) ---------- */
@@ -152,16 +117,9 @@ button.tip:active{background:var(--tint)}
 /* One compact row: number and title on a line, then one small grey line (Asked, Mark read, the first-try record). */
 #chapterRows .library-row{display:flex;flex-wrap:wrap;align-items:center;gap:0 12px;min-block-size:0;min-height:0;padding:3px 0 4px}
 #chapterRows .library-row>.chapter-name{flex:1 0 100%;min-block-size:var(--tap-min)!important}
-#library #chapterRows .chapter-p005-note{margin-inline-start:.5em;font:400 var(--chrome)/1.3 var(--ui)}
-#library #chapterRows .chapter-actions{display:inline-flex;flex:0 0 auto;flex-wrap:nowrap;align-items:center;gap:0 12px;min-block-size:0;min-height:0;margin:0}
-#library #chapterRows .library-exams{display:inline-flex;margin:0}
-#library #chapterRows .chapter-actions :is(.reading-toggle,.exam-count-toggle),#chapterRows .weak-actions{inline-size:auto;block-size:auto;min-block-size:var(--tap-min)!important;min-inline-size:0!important;margin:0;padding:0;border:0!important;background:none!important;color:var(--accent);font:400 var(--chrome)/1.2 var(--ui);text-decoration:none;white-space:nowrap}
-#library #chapterRows .chapter-actions .reading-toggle[aria-pressed="true"]{color:var(--muted)}
 #chapterRows .library-row>.library-status{flex:1 1 auto;display:block;margin:0;color:var(--muted);font:var(--secondary-weight,400) var(--chrome)/1.3 var(--ui)}
 #chapterRows .library-row>.exam-count-list{flex:1 0 100%}
 #chapterRows .chapter-name :is(.chapter-row-context,.chapter-row-title){display:inline!important}
-#chapterRows .library-status>.weak-actions{display:inline!important;padding-block:9px}
-#chapterRows .library-status>.weak-actions::before{content:"\00b7\00a0";color:var(--muted);font-weight:400}
 #library #chapterRows .exam-count-toggle{text-decoration:none}
 
 /* ---------- Chapter pages: head and end scaled to the reading text (the text itself is not styled here) ---------- */
@@ -170,16 +128,11 @@ button.tip:active{background:var(--tint)}
 /* Flashcards: a small link. */
 #copy>button.study-flashcards{display:inline-flex;align-items:center;inline-size:auto;min-block-size:var(--tap-min)!important;margin:0;padding:0;border:0;background:none;color:var(--accent);font:600 var(--chrome-strong)/1.2 var(--ui);text-align:start}
 /* Quick revision | Full summary: a slim switch. */
-html body #copy#copy .revision-switch,html body.revision-focus #copy#copy>.revision-focus-bar.revision-switch{gap:2px;max-inline-size:300px;margin:2px 0 8px;padding:0;border:0;background:var(--soft)}
-html[data-text-size] body #copy#copy .revision-switch>:is(a,span),html[data-text-size] body.revision-focus #copy#copy>p.revision-focus-bar.revision-switch>:is(a,span){min-block-size:var(--tap-min)!important;min-height:0!important;block-size:var(--tap-min)!important;padding:0 8px!important;border-radius:6px;font:600 var(--chrome)/1.2 var(--ui)!important}
-html body #copy#copy .revision-switch>[aria-current],html body.revision-focus #copy#copy>.revision-focus-bar.revision-switch>[aria-current]{background:var(--surface)!important;color:var(--ink)!important;box-shadow:inset 0 0 0 1px var(--rule)!important}
 /* End of a chapter: Mark as read and the neighbouring chapters as compact rows. */
 #reader .chapter-nav.endcap{grid-template-columns:minmax(0,1fr);gap:0;margin-block:16px 8px;padding-block-start:4px}
 #reader .chapter-nav.endcap>button{display:flex;align-items:baseline;gap:8px;grid-column:1;min-block-size:var(--tap-min)!important;min-height:0;padding:6px 0;border:0;border-block-end:1px solid var(--rule);border-radius:0;background:none;text-align:start}
 #reader .chapter-nav.endcap>button:last-child{border-block-end:0}
 #reader .chapter-nav.endcap>.reading-toggle{color:var(--accent);font:600 var(--chrome-strong)/1.3 var(--ui)}
-#reader .chapter-nav .chapter-neighbor-number{flex:none;color:var(--muted);font:var(--secondary-weight,400) var(--chrome)/1.3 var(--ui)}
-#reader .chapter-nav .chapter-neighbor-title{display:block;-webkit-line-clamp:unset;color:var(--accent);font:600 var(--chrome-strong)/1.3 var(--ui)}
 
 /* ---------- Statistics ---------- */
 #statsViewport .stats-page>.stats-section{margin:8px 0;padding:8px 12px;border-radius:10px}
@@ -207,10 +160,7 @@ html body #copy#copy .revision-switch>[aria-current],html body.revision-focus #c
 #desk .home-foot :is(a,button){display:inline-flex!important;align-items:center;gap:4px;min-block-size:var(--tap-min)!important;min-inline-size:0!important;margin:0;padding:0;border:0;background:none;color:var(--muted);font:inherit;text-decoration:none}
 
 /* ---------- Notebook ---------- */
-#panel #notebookSavedDrill{display:inline-flex;align-items:center;min-block-size:var(--tap-min)!important;padding:0;border:0;background:none;color:var(--accent);font:600 var(--chrome-strong)/1.2 var(--ui);text-decoration:none}
-#panel .nb-drill{margin:0}
-#panel .nb-by-chapter-heading{margin:8px 0 2px;color:var(--muted);font:600 var(--chrome)/1.3 var(--ui)}
-#panel .nb-drill a>.ic,.notebook-empty :is(h2,a)>.ic{margin-inline-end:6px}
+#panel .nb-by-chapter-heading{margin:8px 0 2px;color:var(--muted);font:600 var(--chrome)/1.3 var(--ui)}.notebook-empty :is(h2,a)>.ic{margin-inline-end:6px}
 #panel .nb-chapter-summary .nb-counts{display:flex;gap:12px}
 #panel .nb-chapter-summary .nb-counts .ic{inline-size:13px;block-size:13px;margin-inline-end:3px;vertical-align:-2px}
 .notebook-empty{padding:10px 14px}
@@ -221,15 +171,12 @@ html body #copy#copy .revision-switch>[aria-current],html body.revision-focus #c
 #panel .nb-chapter-summary strong{font:600 var(--type-body)/1.3 var(--ui)}
 #panel .nb-chapter-summary .nb-counts{color:var(--muted);font:var(--secondary-weight,400) var(--chrome)/1.3 var(--ui)}
 /* Saved explanation excerpts: one label and one remove per question, the excerpts a plain list. */
-#panel .nb-excerpt-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-inline-start:12px}
-#panel .nb-excerpt-head .meta{margin:0;color:var(--muted);font:var(--secondary-weight,400) var(--chrome)/1.3 var(--ui)}
 #panel .nb-answer-highlight:not(.nb-removed)>.nb-highlight-remove{display:none}
 #panel .nb-answer-rows>li{border:0}
 #panel .nb-answer-rows .nb-quote{min-block-size:var(--tap-min)!important;padding:3px 0}
 #panel .nb-answer-rows .nb-answer-text{font:400 var(--type-body)/1.5 var(--reading)}
 
 /* ---------- Buttons, site-wide: one filled main action per screen; the rest are plain links or borderless chips ---------- */
-.collection-head nav{gap:2px;padding-block:0;border:0}
 /* Practice: Daily review is the main action; Flashcards and Weakest chapters are plain rows like the tools under them. */
 #panel [data-pane="practice"] .practice-due{min-block-size:36px!important;padding:5px 12px}
 #panel [data-pane="practice"] .practice-due:not([data-review-link]){background:var(--surface);color:var(--ink);border:1px solid var(--rule)}
@@ -239,12 +186,10 @@ html body #copy#copy .revision-switch>[aria-current],html body.revision-focus #c
 #panel [data-pane="practice"] .practice-due :is([data-practice-due],[data-flash-due]){font:400 var(--chrome)/1.3 var(--ui)}
 #panel [data-pane="practice"] .practice-due strong>.ic{margin-inline-end:8px;color:var(--muted)}
 #panel [data-pane="practice"] .practice-due[data-review-link]:not(.nothing-due) strong>.ic{color:inherit}
-.practice-hidden-line{display:flex;align-items:center;gap:4px;margin:0}
 /* Secondary actions as plain coloured text. */
-:is(.notebook-backup,#backupRecovery,[data-pane="tools"],[data-pane="diagnostics"],[data-pane="revision"],[data-pane="mock"]) button:not(.primary,.settings-row):not([aria-pressed]):not([role="switch"]),
-.review-mistakes-btn,#copy .open-table,.mcq-saved-row :is(a,button),.mcq-flag-row button,.practice-result-actions button:not(.primary),.mock-builder-actions button:not(.primary),.mock-paper-tools button{min-block-size:var(--tap-min)!important;min-height:0;padding:0 2px;border:0;border-radius:6px;background:transparent;color:var(--accent);font:600 var(--chrome-strong)/1.3 var(--ui);text-align:start}
+:is(.notebook-backup,#backupRecovery,[data-pane="tools"],[data-pane="diagnostics"],[data-pane="revision"],[data-pane="mock"]) button:not(.primary,.settings-row):not([aria-pressed]):not([role="switch"]),#copy .open-table,.mcq-flag-row button,.practice-result-actions button:not(.primary),.mock-builder-actions button:not(.primary),.mock-paper-tools button{min-block-size:var(--tap-min)!important;min-height:0;padding:0 2px;border:0;border-radius:6px;background:transparent;color:var(--accent);font:600 var(--chrome-strong)/1.3 var(--ui);text-align:start}
 /* ---------- Question bank list and filters (v488) ---------- */
-.directory-tools a>.ic,.mcq-sort button>.ic,.mcq-jump>summary>.ic{margin-inline-end:5px}
+.directory-tools a>.ic{margin-inline-end:5px}
 /* ---------- Highlight menu (v488): one row of colour swatches and icons; the rare options open from the dots ---------- */
 #highlightEditor .mark-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between}
 #highlightEditor #inkStyle{display:flex;align-items:center}
@@ -277,7 +222,6 @@ html body #copy#copy .revision-switch>[aria-current],html body.revision-focus #c
 .card-actions{display:flex;flex-wrap:wrap;align-items:flex-start;gap:2px 18px}
 .card-actions button{display:inline-flex!important;flex-wrap:wrap;align-items:center;gap:5px;inline-size:auto!important;margin:0!important}
 .card-actions button[hidden]{display:none!important}
-.card-actions a.card-link{display:inline-flex;align-items:center;gap:5px;min-block-size:var(--tap-min);font:400 var(--type-label)/1.3 var(--ui);color:var(--accent);text-decoration:none}
 .card-actions button[data-unavailable]::after{flex:0 0 100%}
 /* The filled main action is slimmer too. */
 .mcq-page [data-mcq="start"],.practice-result-actions .primary,button.primary.full{min-block-size:36px!important;font:600 var(--chrome-strong)/1.2 var(--ui)}
@@ -288,14 +232,14 @@ html body #copy#copy .revision-switch>[aria-current],html body.revision-focus #c
 /* Top / bottom scroll buttons: small, translucent, drawn inside the page margin so they never sit on the text;
    they are hidden while the page moves (index.html showFastScroll). The tap area stays 32 px. */
 @media (max-width:899px){
-  #fastScroll{inline-size:32px;right:env(safe-area-inset-right,0px);gap:2px}
+  #fastScroll{inline-size:44px;right:env(safe-area-inset-right,0px);gap:2px}
   #fastScroll.is-visible{opacity:.6}
   #fastScroll.is-visible:has(:active){opacity:1}
-  #fastScrollTop,#fastScrollBottom,:root[data-theme="dark"] #fastScrollTop,:root[data-theme="dark"] #fastScrollBottom{position:relative;inline-size:32px;block-size:32px;min-inline-size:32px!important;min-block-size:32px!important;padding:0 2px 0 0;border:0;background:none;box-shadow:none;color:var(--ink);font:600 var(--type-small)/1 var(--ui);text-align:end;isolation:isolate}
+  #fastScrollTop,#fastScrollBottom,:root[data-theme="dark"] #fastScrollTop,:root[data-theme="dark"] #fastScrollBottom{position:relative;inline-size:44px;block-size:44px;min-inline-size:44px!important;min-block-size:44px!important;padding:0 2px 0 0;border:0;background:none;box-shadow:none;color:var(--ink);font:600 var(--type-small)/1 var(--ui);text-align:end;isolation:isolate}
   #fastScrollTop::before,#fastScrollBottom::before{content:"";position:absolute;z-index:-1;inset:6px 0 6px auto;inline-size:14px;border:1px solid var(--control);border-radius:7px;background:var(--surface)}
-  #fastScrollTrack{inline-size:32px}
+  #fastScrollTrack{inline-size:44px}
   #fastScrollTrack::before{right:5px;inline-size:3px}
-  #fastScrollThumb{inline-size:32px}
+  #fastScrollThumb{inline-size:44px}
   #fastScrollThumb::after{right:3px;inline-size:7px}
 }
 @media (max-width:480px){
@@ -320,34 +264,19 @@ html body #copy#copy .revision-switch>[aria-current],html body.revision-focus #c
 
 /* ---------- Weak concepts, Mistake cards & Start today ---------- */
 #mcqViewport .weak-concepts-page{display:grid;gap:8px;min-inline-size:0}
-#mcqViewport .weak-chapter-group{border-block-end:1px solid var(--rule);padding-block-end:4px}
-#mcqViewport .weak-chapter-group:last-child{border-block-end:0}
-#mcqViewport .weak-chapter-title{margin:4px 0 2px;color:var(--muted);font:600 var(--chrome)/1.3 var(--ui);overflow-wrap:anywhere}
-#mcqViewport .weak-card-list{list-style:none;margin:0;padding:0}
-#mcqViewport .weak-card-row{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 10px;padding-block:3px;border-block-start:1px solid color-mix(in srgb,var(--rule) 55%,transparent)}
-#mcqViewport .weak-card-row:first-child{border-block-start:0}
-#mcqViewport .weak-card-open{flex:1 1 12rem;display:inline-flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;min-inline-size:0!important;min-block-size:var(--tap-min)!important;padding:4px 0;border:0;color:var(--ink);font:600 var(--chrome-strong)/1.35 var(--ui);text-decoration:none;text-align:start;overflow-wrap:anywhere}
-#mcqViewport .weak-card-open:hover,#mcqViewport .weak-card-open:focus-visible{color:var(--accent)}
-#mcqViewport .weak-card-count{color:var(--muted);font:var(--secondary-weight,400) var(--chrome)/1.3 var(--ui);white-space:nowrap}
-#mcqViewport .weak-card-redo{flex:none;display:inline-flex;align-items:center;min-inline-size:0!important;min-block-size:var(--tap-min)!important;padding:4px 0;border:0;background:none;color:var(--accent);font:600 var(--chrome)/1.3 var(--ui);text-decoration:none;white-space:nowrap}
 #mcqViewport .mistake-card{box-sizing:border-box;min-inline-size:0;max-inline-size:100%;padding:10px 12px;border:1px solid var(--rule);border-radius:10px;background:var(--surface);color:var(--ink);text-align:start}
 #mcqViewport .mistake-title{margin:0 0 4px;font:600 var(--type-body)/1.3 var(--ui);color:var(--ink);overflow-wrap:anywhere}
 #mcqViewport .mistake-concept{margin:0 0 8px;font:400 var(--chrome-strong)/1.45 var(--reading);color:var(--ink);overflow-wrap:anywhere}
 #mcqViewport .mistake-rule{margin:8px 0 0;padding-block-start:7px;border-block-start:1px solid var(--rule)}
 #mcqViewport .mistake-rule{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:6px}
 #mcqViewport .mistake-rule > :is(ul,.table-content-scroll){grid-column:1/-1}
-#mcqViewport .mistake-label{margin:0 0 4px;color:var(--muted);font:600 var(--chrome)/1.3 var(--ui)}
 #mcqViewport .mistake-rule ul{margin:0;padding-inline-start:1.25em;font:400 var(--chrome-strong)/1.45 var(--reading)}
 #mcqViewport .mistake-rule li+li{margin-block-start:2px}
 #mcqViewport .mistake-card table{width:100%;inline-size:100%;table-layout:fixed;border-collapse:collapse;font:400 var(--chrome)/1.4 var(--ui)}
 #mcqViewport .mistake-card :is(th,td){padding:4px 6px;border-block-end:1px solid var(--rule);text-align:start;vertical-align:top;overflow-wrap:anywhere;word-break:normal;min-inline-size:0;font:inherit}
 #mcqViewport .mistake-card th{background:var(--soft);font-weight:600;color:var(--ink)}
-#mcqViewport .mistake-foot{margin:8px 0 0;padding-block-start:7px;border-block-start:1px solid var(--rule);display:grid;gap:2px;font:var(--secondary-weight,400) var(--chrome)/1.35 var(--ui);color:var(--muted)}
-#mcqViewport .mistake-foot-passages,#mcqViewport .mistake-foot-questions,#mcqViewport .mistake-redo-row{margin:0}
+#mcqViewport .mistake-foot{margin:8px 0 0;padding-block-start:7px;border-block-start:1px solid var(--rule);display:grid;gap:2px;font:var(--secondary-weight,400) var(--chrome)/1.35 var(--ui);color:var(--muted)}#mcqViewport .mistake-foot-questions{margin:0}
 #mcqViewport .mistake-foot a{--control-hit-height:44px;display:inline-flex;align-items:center;min-block-size:44px!important;min-height:44px;padding:2px 0;border:0;color:var(--accent);font:400 max(13px,var(--chrome))/1.35 var(--ui);text-decoration:none;overflow-wrap:anywhere}
-#mcqViewport .mistake-redo-row a.mistake-redo-link{font:600 var(--chrome-strong)/1.3 var(--ui)}
-#mcqViewport .today-mistake-line{margin:8px 0 0;color:var(--muted);font:var(--secondary-weight,400) var(--chrome-strong)/1.4 var(--ui)}
-#mcqViewport .today-mistake-line a{display:inline-flex;align-items:center;min-inline-size:0!important;min-block-size:var(--tap-min)!important;color:var(--accent);font-weight:600;text-decoration:none}
 
 /* Dark phone settings need readable captions even at the smallest text size. */
 :root[data-theme=dark] {

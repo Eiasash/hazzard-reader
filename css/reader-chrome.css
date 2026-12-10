@@ -51,9 +51,6 @@ body #chapterHeader #findToggle {right:48px}
 :where(#desk,#panel,#reader,#mcqViewport,#statsViewport) {
   --list-row-height:44px;--list-row-pad:6px;--list-row-gap:8px;
 }
-body #mcqViewport .test-pool-list {
-  border:0;border-radius:0;background:transparent;padding:0;
-}
 body :is(#desk #homeRecent a,#mcqViewport .test-pool-row,#mcqViewport .sim-page .sitting-row,
   #panel .weak-card-list a,#statsViewport .weak-card-list a,#reader #drugResults summary,
   #panel .settings-group>summary,#panel #notebookChapterList .nb-chapter-summary,.section-picker-list .reader-section-link) {
@@ -67,8 +64,6 @@ body #mcqViewport .sim-page .sitting-row {
 }
 body #mcqViewport .sim-page .sitting-row ~ .sitting-row {border-block-start:1px solid var(--rule)}
 body #mcqViewport .sim-page .sitting-row:hover {background:var(--accent-soft)}
-body #mcqViewport .mock-builder .test-pool-row {min-height:var(--list-row-height);padding-inline:0;background:transparent}
-body #mcqViewport .mock-builder .test-pool-list {border:0;background:transparent}
 body #mcqViewport .directory-tools {justify-content:start;gap:8px;margin-block:4px}
 body #mcqViewport .directory-tools :is(a,button) {
   display:inline-flex;align-items:center;min-height:44px;padding:3px 8px;border:0;
@@ -91,9 +86,10 @@ body :is(#reader #copy,#panel,#library,#mcqViewport,#statsViewport,#flashcardVie
   position:relative;list-style:none;padding-inline-start:max(20px,1.35em);
   &::-webkit-details-marker {display:none}
   &::marker {content:""}
+  &::after {content:none}
   &::before {
     content:"";display:block;position:absolute;inset-inline-start:5px;top:50%;box-sizing:border-box;
-    width:7px;height:7px;margin:0;border:solid var(--accent);border-width:0 2px 2px 0;
+    width:max(7px,.45em);height:max(7px,.45em);margin:0;border:solid var(--accent);border-width:0 2px 2px 0;
     transform:translateY(-50%) rotate(var(--fold-angle));pointer-events:none;
   }
 }
@@ -247,14 +243,6 @@ body #reader #copy[data-summary-mode=full] h2:has(+h3) {margin-block-end:.25em}
 body #reader #copy[data-summary-mode=full] h2+h3 {margin-block-start:0;padding-block-start:0;border-block-start:0}
 body #reader #copy.drug-index {padding-block-start:0}
 body #reader #copy.drug-index #drugSearch {margin-block:4px 6px}
-
-body #panel [data-pane=notebook] #notebookCurrentPlace:not([hidden]) {
-  display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:6px;align-items:center;
-  min-height:44px;margin:0 0 6px;padding:0;border:0;border-bottom:1px solid var(--rule);
-  border-radius:0;background:transparent;text-decoration:none;color:var(--accent);
-}
-#notebookCurrentPlaceLabel {overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-#notebookCurrentView {color:var(--muted);font:400 var(--type-small)/1.3 var(--ui)}
 body #panel .notebook-actions {display:flex;gap:6px;margin-block-end:8px}
 body #panel .notebook-actions > :is(button,a[href]):not([hidden]) {
   display:flex;flex:1;align-items:center;justify-content:center;gap:5px;

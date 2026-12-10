@@ -9,30 +9,12 @@ body {background:var(--page);color:var(--ink)}
 #bottomSlot #appTabs [aria-current=page]{color:var(--accent);font-weight:600;background:transparent;box-shadow:inset 0 3px var(--accent)}
 #desk.page,#library.page{padding-inline:var(--gutter);padding-block-start:calc(var(--active-header-height,52px) + var(--vv-top,0px) + 18px)}
 #desk .dashboard-intro {margin:0 0 18px;color:var(--muted);font:400 var(--type-body)/1.5 var(--ui)}
-#desk[data-answered="0"] .home-foot:has(> :not([hidden])){margin-top:12px}
-#desk .daily-task,#panel [data-pane=practice] a.daily-task {
-  display:flex!important;align-items:center;justify-content:space-between;gap:16px;
-  padding:18px 20px!important;margin:0 0 16px;min-height:88px!important;
-  border:1px solid var(--accent);border-radius:var(--radius);background:var(--action-fill,var(--accent))!important;color:var(--on-accent)!important;
-  text-align:start;text-decoration:none;font:400 var(--type-body)/1.4 var(--ui);
-}
-.daily-task .daily-task-content {display:grid;gap:2px}
-body #desk .daily-task strong,body #panel .daily-task strong{color:inherit;font:600 var(--type-title)/1.2 var(--ui)}
-body :is(#desk,#panel) a.daily-task .daily-task-content>span{color:inherit;font:400 var(--type-body)/1.4 var(--ui)}
-body :is(#desk,#panel) a.daily-task small{color:inherit;font:400 var(--type-small)/1.4 var(--ui)}
-body :is(#desk,#panel) a.daily-task .action-arrow{color:inherit;width:24px;height:24px;font:600 var(--type-heading)/1 var(--ui)}
-.daily-task[hidden],.daily-task-content [hidden]{display:none!important}
-#desk .destination-row,#desk .dashboard-resume,#desk .progress-card{box-sizing:border-box;display:flex;align-items:center;gap:14px;
+#desk[data-answered="0"] .home-foot:has(> :not([hidden])){margin-top:12px}#desk .dashboard-resume{box-sizing:border-box;display:flex;align-items:center;gap:14px;
   min-height:56px;padding:14px 16px;margin:12px 0;border:1px solid var(--panel-edge);border-radius:var(--radius);
   background:var(--surface);color:var(--ink);text-decoration:none;font:600 var(--type-body)/1.4 var(--ui)}
-#desk .destination-row{justify-content:space-between;color:var(--accent)}
 #desk .dashboard-resume{display:grid;gap:2px;color:var(--ink);border-inline-start:1px solid var(--panel-edge)}
 #desk .dashboard-resume h2{margin:0;color:var(--muted);font:400 var(--type-small)/1.4 var(--ui)}
 #desk .dashboard-resume a{color:var(--accent);text-decoration:none;font:600 var(--type-body)/1.4 var(--ui)}
-#desk .progress-card {display:grid;gap:7px;background:var(--feature);color:var(--feature-ink);border-color:var(--feature);text-decoration:none}
-#desk .progress-card strong{font:600 var(--type-heading)/1.3 var(--ui)}
-#desk .progress-card span{font:400 var(--type-body)/1.4 var(--ui);color:var(--feature-muted)}
-#desk .progress-card progress{width:100%;height:5px;accent-color:var(--feature-ink)}
 #desk [hidden]{display:none!important}
 #panel #sendNotebook[hidden]{display:none!important}
 #desk .home-foot{margin-top:18px;color:var(--muted);font:400 var(--type-small)/1.45 var(--ui)}
@@ -44,7 +26,6 @@ body :is(#desk,#panel) a.daily-task .action-arrow{color:inherit;width:24px;heigh
 #library #chapterSearch,#copy #drugSearch {box-sizing:border-box;width:100%;height:48px;min-height:48px;padding:8px 12px;
   border:1px solid var(--control);border-radius:9px;background:var(--surface);color:var(--ink);font:400 var(--type-body)/1.4 var(--ui)}
 #library #librarySearchScope{display:flex;flex-wrap:nowrap;gap:2px;min-inline-size:0;margin:0;padding-block:2px}
-#library #librarySearchScope button{flex:0 1 auto;min-inline-size:0;min-height:36px;padding:3px 5px!important;font-size:.75rem;white-space:nowrap}
 #library:not([data-searching]) #librarySearchScope{display:none}
 #library[data-searching] #chapterSearchStatus{margin:4px 0 6px}
 #library .search-chapter{margin:0 0 6px}
@@ -70,9 +51,6 @@ body :is(#desk,#panel) a.daily-task .action-arrow{color:inherit;width:24px;heigh
 #library #offSyllabusGroup{display:block;list-style:none}
 #library #offSyllabusGroup[hidden]{display:none}
 #library #offSyllabusGroup>details>summary{min-height:48px;align-content:center;color:var(--muted);font:600 var(--type-small)/1.4 var(--ui)}
-#panel .primary-routes{margin:0;padding:0;border:0;background:transparent;box-shadow:none}
-#panel .practice-preferences {margin:8px 0}
-#panel .destination-row {display:flex;align-items:center;min-height:48px;color:var(--accent);font:600 var(--type-body)/1.35 var(--ui)}
 #panel #settingsAdvanced > :is(details,section) {margin-block:4px}
 #panel [data-theme-choice]{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;width:auto!important;min-width:64px!important;min-height:48px!important;font:600 var(--type-small)/1.3 var(--ui)}
 #panel [data-pane=notebook] #notebookChapterList .nb-group{border:0;border-bottom:1px solid var(--rule);border-radius:0;background:transparent}
@@ -91,29 +69,21 @@ body.mark-bar-open #readerScroll{scroll-padding-block-end:calc(var(--tabs-height
 #mcqViewport :is(.mcq-option,.sim-page .mcq-option){min-block-size:48px!important;font-size:var(--type-body)}
 @media(min-width:900px) {
   #desk.page,#library.page{padding-block-start:calc(var(--active-header-height,52px) + 28px)}
-  #desk >.daily-task{min-height:116px!important;padding-inline:24px!important}
   #library #chapterRows .chapter-name{min-height:68px!important}
 }
 
-
 body #panel[open][data-primary=true]>[data-pane]:not([hidden]){padding-inline:var(--gutter);padding-block-start:calc(var(--active-header-height,52px) + var(--vv-top,0px) + 12px)}
-#panel .primary-routes a::after,#panel .primary-routes button::after{content:none!important}
 #library #chapterRows .library-row .chapter-row-context{float:none;position:static}
 #fastScroll :is(#fastScrollTop,#fastScrollBottom):disabled{visibility:hidden}
 body #chapterHeader button.nav-trail-btn[hidden]{display:none!important}
 #copy.drug-index #drugResults .drug-entry>summary{display:grid!important;grid-template-columns:minmax(0,1fr) auto;gap:1px 12px;padding-block:10px}
 #copy.drug-index #drugResults .drug-entry>summary>strong{grid-column:1;font:600 var(--type-body)/1.3 var(--ui)}
 #copy.drug-index #drugResults .drug-entry>summary>.drug-class{grid-column:1;font:400 var(--type-small)/1.3 var(--ui)}
-#copy.drug-index #drugResults .drug-entry>summary::after{grid-column:2;grid-row:1/3}
 #copy.drug-index #drugSearch{margin-block:8px}
 body #panel .settings-exam-date>.exam-date-purpose{display:block;grid-column:1/-1;color:var(--muted)}
 body #panel .backup-explainer{color:var(--muted);font:400 var(--type-small)/1.5 var(--ui)}
 
 /* The same labels, row heights and interactive shape on the dashboard, chapters and tests. */
-#panel[open][data-primary=true] [data-pane=practice] .primary-routes>li>:is(a,button){min-block-size:54px!important;height:auto!important;padding:12px!important;font:600 var(--type-body)/1.4 var(--ui)}
-#panel [data-pane=practice] .primary-routes>li:last-child{border-bottom:0}
-#panel [data-pane=practice] .primary-routes>li>:is(a,button)::after{content:none}
-#panel [data-pane=practice] .primary-routes>li>button::after{content:'›';color:var(--accent);margin-inline-start:auto}
 #library #chapterRows .library-row>.chapter-name{grid-template-columns:38px minmax(0,1fr)!important}
 #library #chapterRows .library-row .chapter-row-context{display:grid!important;place-items:center;margin:0;width:32px;height:32px;border-radius:7px;background:var(--soft);color:var(--ink);font:600 var(--type-small)/1 var(--ui)}
 #library #chapterRows .library-row>.chapter-name::before,#library #chapterRows .library-row>.chapter-name::after{content:none!important}
@@ -122,27 +92,19 @@ body #panel .backup-explainer{color:var(--muted);font:400 var(--type-small)/1.5 
 body:has(#library:not([hidden])) #findToggle,body:has(#copy.drug-index) #findToggle{display:none!important}
 #fastScrollBottom:disabled,#fastScrollTop:disabled{visibility:hidden!important}
 #desk .dashboard-intro{max-width:36rem;margin-bottom:20px}
-#desk #homeChapters .browse-caption{display:block;margin-top:4px;color:var(--muted);font:400 var(--type-small)/1.4 var(--ui)}
-#desk .progress-card {background:var(--feature);color:var(--feature-ink)}
 #desk .dashboard-resume{grid-template-columns:1fr;gap:3px}
 #desk .dashboard-resume>a {justify-self:start}
 #desk .home-foot{margin-top:16px}
 #mcqViewport .mcq-option.correct span,#mcqViewport .mcq-option.wrong span,#mcqViewport .mcq-option.selected span{color:var(--ink)}
-#desk .daily-task,#panel [data-pane=practice] a.daily-task {background:var(--action-fill)!important;color:var(--on-accent)!important}
-#desk .progress-card progress {accent-color:var(--feature-ink)}
 body #bottomSlot #appTabs :is(button,button>span){font-size:var(--type-small)!important}
 #chapterHeader :is(.chapter-heading #chapterHeaderTitle,.library-header:is(div)>h1,.library-header>strong,.nav-page-title>h1) {font:600 var(--type-heading)/1.3 var(--ui)}
 #readerViewport #mcqViewport .mcq-option-row:is(:has(.correct),:has(.wrong)) .mcq-option {color:var(--ink)}
 #reader #copy :is(h1,h2,h3,a,strong,span,small,p,li,summary) {font-synthesis:weight}
 #reader #copy :is(strong,b),#mcqViewport :is(strong,b),#panel :is(strong,b),#library :is(strong,b),#desk :is(strong,b),#statsViewport :is(strong,b){font-weight:600}
 
-
 #chapterHeader:has(.nav-trail-btn:not([hidden])){min-block-size:50px!important;height:auto!important}
-#chapterHeader[data-library=chapters] #findToggle,#chapterHeader[data-library=drugs] #findToggle{display:none!important}
-#quick-view,#copy .study-cite,#copy .study-abbr{scroll-margin-top:var(--active-header-height,52px)}
+#chapterHeader[data-library=chapters] #findToggle,#chapterHeader[data-library=drugs] #findToggle{display:none!important}#copy .study-abbr{scroll-margin-top:var(--active-header-height,52px)}
 #library .chapter-name[aria-current=page]{border-color:var(--control)}
-
-body #panel details:not([open])>.practice-preferences {display:none!important}
 body #reader #copy h1,body #reader #copy h1 [data-unit] {font-size:var(--type-title)!important;font-weight:600}
 body #panel .settings-exam-date small.exam-date-purpose {font-size:var(--type-small)!important;font-weight:400}
 body #mcqViewport :is(.mcq-result.correct,.mcq-result.wrong,.answer-preview .result-banner){color:var(--ink)!important}
@@ -160,21 +122,15 @@ body #panel[open] [data-pane=tools]:not([hidden]){display:flex;flex-direction:co
 #panel [data-pane=tools] .settings-exam-date>label{display:block;margin-bottom:6px}
 #panel [data-pane=tools] :is(.exam-date-purpose,.backup-explainer){font:400 var(--type-small)/1.5 var(--ui)!important}
 
-/* Each boxed action has a visible edge. Keep the reading surface itself flat. */
-#desk .progress-card,#desk .destination-row,#desk .dashboard-resume {border-color:var(--panel-edge)}
-#desk .dashboard-resume,#desk #homeChapters {background:var(--surface);border-inline-start:4px solid var(--panel-edge)}
-#panel [data-pane=practice] .primary-routes {border:1px solid var(--panel-edge);border-radius:var(--radius)}
+/* Each boxed action has a visible edge. Keep the reading surface itself flat. */#desk .dashboard-resume{border-color:var(--panel-edge)}
+#desk .dashboard-resume{background:var(--surface);border-inline-start:4px solid var(--panel-edge)}
 #readerViewport .reading-sources,#cramBody .reading-sources {font-family:var(--reading)}
 #reader #copy th,#cramBody th{color:var(--muted);font-weight:600}
 #panel #settingsBackup>summary{padding:0;min-height:36px;align-content:center;font-weight:600}
 
-.daily-task-content [data-today-extras]:empty{display:none}
-
 body #chapterHeader[data-tab-root]{padding-inline:16px!important}
 body #chapterHeader[data-tab-root] :is(.library-header,.nav-page-title){padding-inline:0!important;margin-inline:0}
 body #chapterHeader[data-tab-root] :is(.library-header,.nav-page-title)>:is(h1,strong){margin-inline:0!important;padding-inline:0!important}
-body :is(#desk,#panel) a.daily-task .daily-task-content>.daily-task-title{display:block;color:inherit;font:400 var(--type-body)/1.5 var(--ui)}
-body :is(#desk,#panel) .daily-task-title .task-separator{color:inherit;font:inherit}
 
 /* Preserve the v556 Practice and Settings surfaces and spacing. The shared font and accessibility roles still apply. */
 body:has(#panel[open]:is([data-current-pane=practice],[data-current-pane=tools])) {
@@ -203,7 +159,6 @@ body #panel[open][data-primary=true]>[data-pane=practice]:not([hidden]){
   border-width:2px 2px 0 0;transform:rotate(45deg);
 }
 #panel [data-pane=practice] .practice-due:has(>small:not([hidden]),>[data-flash-due]:not([hidden]))>span:last-child {grid-row:1 / span 2}
-.mini-progress{width:18px;height:18px;flex:none}
 .mini-track,.mini-value{fill:none;stroke-width:2}
 .mini-track{stroke:var(--control);opacity:.55}
 .mini-value{stroke:var(--accent);stroke-linecap:round;transform:rotate(-90deg);transform-origin:center}
@@ -239,9 +194,6 @@ body #panel[open][data-current-pane=tools] [data-pane=tools]>.settings-exam-date
 body #panel[open][data-current-pane=tools] [data-pane=tools]>.settings-exam-date #examDateInput{grid-column:2}
 body #panel[open][data-current-pane=tools] [data-pane=tools]>.settings-exam-date #examDateClear{grid-column:3;grid-row:1}
 
-#panel #fontChoices {display:inline-flex;justify-self:start;gap:2px;padding:2px;border-radius:8px;background:var(--soft)}
-#panel #fontChoices button {border:0;min-height:40px;padding:4px 10px;color:var(--muted);background:transparent;font:600 var(--type-small)/1.3 var(--ui)}
-#panel #fontChoices button[aria-pressed=true] {background:var(--action-fill);color:var(--on-accent);border-radius:6px}
 #panel [data-pane=practice] .practice-due {
   block-size:clamp(44px,calc((100dvh - var(--active-header-height,48px) - var(--tabs-height,48px) - 58px) / 8),64px);
   margin-block:0 6px;
@@ -275,7 +227,7 @@ body #panel [data-pane=practice] .practice-due[data-review-link] {
 #mcqViewport .question-note textarea {width:100%;box-sizing:border-box;padding:8px 10px;border:1px solid var(--rule);border-radius:6px;background:var(--surface);color:var(--ink);font:inherit}
 #mcqViewport .question-note [data-note-preview] {margin:0;padding-inline-start:10px;border-inline-start:2px solid var(--rule)}
 #mcqViewport .question-note small {font:500 var(--type-small)/1.4 var(--ui);color:var(--muted)}
-@media(any-pointer:coarse){#readerViewport #mcqViewport .mcq-key-hints {display:none}}
+@media(any-pointer:coarse){}
 #mcqViewport .paper-progress:has(~ .mcq-question),#mcqViewport .paper-progress {display:none}
 #mcqViewport .mock-paper-tools:empty {display:none}
 #mcqViewport.question-run .mcq-option-row:has(.mcq-cross):has(>.mcq-option.selected:not(.correct):not(.wrong)) {border:0;background:transparent;box-shadow:none}
@@ -286,11 +238,9 @@ body #panel [data-pane=practice] .practice-due[data-review-link] {
 #mcqViewport .result-details li button {width:100%;text-align:start;display:block;padding:.4em;border:0;background:none;color:var(--ink)}
 .result-details li small {display:block;color:var(--muted)}
 body #reader .reading-finished {display:grid;gap:8px;grid-template-columns:1fr}
-body #reader .reading-finished .reading-end-actions {display:flex;gap:12px;justify-content:space-between;align-items:center;width:100%}
 body #reader .reading-finished [data-read-toggle] {justify-self:start;color:var(--muted);min-height:36px}
 #copy .hams-notes-link a {display:inline-block;background:var(--soft);border-radius:12px;padding:5px 10px;font:500 var(--type-small)/1.4 var(--ui)}
 body #bottomSlot #appTabs button {position:relative}
-body #bottomSlot #appTabs button .review-due-count {position:absolute;top:0;left:calc(50% + 8px);right:auto;transform:none;margin:0;background:var(--primary-blue)!important;color:white!important;line-height:1.1}
 body #markBar #markMoreList:not([hidden]) {display:flex;align-items:stretch;flex-wrap:wrap;gap:5px}
 body #markBar #markMoreList>button:not([hidden]) {flex:0 0 auto;display:grid;grid-auto-flow:row;justify-items:center;align-content:center;min-width:52px;white-space:nowrap}
 body #markBar #markMoreList #pointChip{order:-2}body #markBar #markMoreList #markNoteToggle{order:-1}
@@ -299,7 +249,7 @@ body #reader #copy :is(ul,ol):is(:dir(rtl),:has(>li[dir=rtl]:first-child)){paddi
 
 body>#markUndoToast:not([hidden]){top:calc(var(--vv-top,0px) + var(--active-header-height,52px) + 6px);bottom:auto}
 body #notebookChapterList .nb-quote {text-decoration:none}
-body #chapterRows,body #panel [data-pane=whatsNew] .release-list {height:auto;max-height:none;overflow:visible}
+body #chapterRows{height:auto;max-height:none;overflow:visible}
 
 #statsViewport .stats-donut-small {margin:.2em 0}
 #statsViewport .stats-donut-small svg{width:74px;height:74px}
@@ -309,13 +259,7 @@ body #chapterRows,body #panel [data-pane=whatsNew] .release-list {height:auto;ma
 #statsViewport .topic-performance-row progress{width:100%;height:5px;accent-color:var(--accent)}
 #statsViewport details.stats-more {max-height:none;overflow:visible}
 #statsViewport details.stats-more>summary {display:flex;align-items:center}
-#mcqViewport .test-areas input[type=checkbox] {flex:none;inline-size:18px;block-size:18px;min-block-size:0;padding:0;accent-color:var(--accent)}
-#mcqViewport .weak-concept-group {flex:1;min-width:0}
 #mcqViewport .sim-all-chapters>summary {display:flex;align-items:center;min-height:44px;cursor:pointer}
-#mcqViewport .weak-concept-group>summary {display:grid;gap:.1em;cursor:pointer;min-height:44px;align-content:center;padding:.3em 0;color:var(--ink);font:600 var(--type-control)/1.4 var(--ui)}
-#mcqViewport .weak-concept-group small {font:400 var(--type-small)/1.4 var(--ui);color:var(--muted);white-space:nowrap}
-#mcqViewport .weak-concept-group ul {list-style:none;margin:0;padding:0 0 0 1em}
-#mcqViewport .weak-concept-group li>a,#mcqViewport .weak-concept-detail {display:inline-flex;align-items:center;min-height:44px}
 @media(prefers-reduced-motion:reduce){#statsViewport .stats-arc{animation:none}}
 
 .mcq-terminal-phrase{display:inline-block;max-inline-size:100%;vertical-align:baseline;unicode-bidi:isolate;overflow-wrap:anywhere}
@@ -330,13 +274,8 @@ body #reader .reading-copy .reading-finished [aria-pressed=true],body #reader .r
 
 body #flashcardView :is(#flashcardLearnNew,#flashcardReveal[aria-expanded=false],[data-flash-grade=know]:enabled){background:var(--primary-blue)!important;color:var(--primary-text)!important;border-color:var(--primary-blue)}
 
-#panel #notebookChapterList .nb-chapter-open:not([hidden]){display:inline-flex;align-items:center;min-height:40px;color:var(--accent);font:600 var(--type-small)/1.4 var(--ui)}
-#panel #notebookChapterList .nb-chapter-preview{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:3px;color:var(--muted);font:400 var(--type-small)/1.4 var(--ui)}
-#panel #notebookChapterList .nb-chapter[open]>summary .nb-chapter-preview,#panel #notebookChapterList .nb-chapter-preview:empty{display:none}
-
 :root:has(#readerConnection:not([hidden])) {--reader-offline-band:22px}
 body #chapterHeader>#readerConnection:not([hidden]) {position:absolute;display:flex!important;align-items:center;justify-content:center;inset-inline:0;top:100%;height:var(--reader-offline-band);box-sizing:border-box;border-bottom:1px solid var(--rule);background:var(--surface);color:var(--muted);font:500 var(--type-small)/1.25 var(--ui);white-space:nowrap}
-
 
 #statsViewport .stats-category>summary {grid-template-columns:minmax(0,1fr) auto auto}
 #mcqViewport :is(a.mcq-list-practice,.practice-empty .practice-result-actions>a:only-child) {
@@ -393,4 +332,3 @@ body:has(#fastScroll.notebook-scroll-tools.is-visible:not([hidden])) #panel[open
 body #reader.page:has(>#copy.drug-index) {padding-block-start:0}
 body #reader #copy h1.chapter-canonical-title .law-title-subtitle {display:block;margin-block:4px;font:400 var(--type-label)/1.45 var(--ui)!important;color:var(--muted)}
 body #reader #copy[data-chapter-id=law] a[href*="peg-dementia"] {font:inherit!important}
-#panel #resumeBonus:not([hidden]) {display:flex;align-items:center;min-height:44px;color:var(--accent)}

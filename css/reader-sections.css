@@ -48,28 +48,6 @@
   padding: 6px 0 8px;
   border-bottom: 1px solid var(--rule);
 }
-.sections-view-pill {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 44px;
-  min-block-size: 44px;
-  min-width: 44px;
-  padding: 0 12px;
-  border: 1px solid var(--control);
-  border-radius: 999px;
-  background: var(--surface);
-  color: var(--ink);
-  font: 600 var(--type-label)/1.2 var(--ui);
-  text-decoration: none;
-  box-sizing: border-box;
-}
-.sections-view-pill:hover { background: var(--soft); }
-.sections-view-pill[aria-current="page"] {
-  background: var(--accent-soft);
-  border-color: var(--accent);
-  color: var(--accent);
-}
 .section-picker-list :is(li,.section-group-head):has(> .reader-section-link.is-active),
 #readerSectionOutline .reader-section-link.is-active {
   background: var(--accent-soft);
@@ -90,46 +68,8 @@
   text-transform: uppercase;
   letter-spacing: .04em;
 }
-.sections-recent-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-#panel .sections-recent-link,
-.sections-recent-link {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  width: 100%;
-  box-sizing: border-box;
-  min-height: 44px;
-  min-block-size: 44px;
-  padding: 6px 0;
-  border-bottom: 1px solid var(--rule);
-  color: var(--ink);
-  font: 400 var(--type-label)/1.3 var(--ui);
-  text-decoration: none;
-}
-.sections-recent-link bdi { min-width: 0; overflow-wrap: anywhere; }
-.sections-recent-badge {
-  flex: none;
-  color: var(--muted);
-  font: 600 var(--type-small)/1.2 var(--ui);
-}
 .sections-all-chapters {
   padding: 6px 0 4px;
-}
-.sections-all-chapters-btn {
-  width: 100%;
-  min-height: 44px;
-  min-block-size: 44px;
-  text-align: start;
-  border: 0;
-  background: transparent;
-  color: var(--accent);
-  font: 600 var(--type-control)/1.3 var(--ui);
-  padding: 8px 0;
 }
 #copy .front-practice-note {
   margin-block: 4px 8px;
@@ -173,11 +113,6 @@
   #readerSectionOutline.bars-hidden:not([hidden]) {
     block-size:calc(var(--vv-height,100dvh) - var(--tabs-height) - var(--update-gap,0px));
   }
-
-  #readerSectionOutline .outline-info-btn:not([hidden]) {
-    flex: none; margin-block-start: auto; border-top: 1px solid var(--rule);
-    text-align: start; color: var(--accent); font: 600 var(--type-label)/1.3 var(--ui); padding: 8px 6px;
-  }
   #readerSectionOutline h2 {
     margin: 0;
     font:600 var(--type-subhead)/1.35 var(--reading);
@@ -207,13 +142,6 @@
   #readerSectionOutline button:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
 }
 /* The side-by-side Study document keeps its own picker, without a second rail. */
-html[data-reading-companion] body #chapterHeader > .companion-sections {
-  display: block !important;
-  order: 1;
-  flex: none;
-  padding-inline: 6px;
-  color: var(--accent);
-}
 /* Sections sheet groups: a parent row with a chevron; its sub-sections or Cram card titles fold under it. */
 .section-group-head { display: flex; align-items: stretch; min-width: 0; }
 .section-group-head > .reader-section-link { flex: 1 1 auto; }
