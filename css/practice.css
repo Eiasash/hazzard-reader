@@ -27,12 +27,15 @@ body :is(#mcqViewport,#statsViewport) .directory-types {
 }
 body :is(#mcqViewport,#statsViewport) .directory-types button {
   box-sizing:border-box;min-inline-size:0;min-block-size:var(--tap-min);padding:.4em .5em;
-  border:1px solid var(--control);border-radius:8px;background:var(--surface);color:var(--accent);
-  font:600 var(--type-control)/1.3 var(--ui);white-space:normal;overflow-wrap:normal;word-break:normal;
+  display:flex;align-items:center;justify-content:center;gap:.38em;
+  border:0;border-radius:0;background:transparent;color:var(--ink);
+  font:400 var(--type-control)/1.3 var(--ui);white-space:normal;overflow-wrap:normal;word-break:normal;
 }
 body :is(#mcqViewport,#statsViewport) .directory-types button[aria-pressed=true] {
-  background:var(--accent-soft);color:var(--ink);box-shadow:inset 0 -3px var(--accent);
+  font-weight:700;
 }
+.directory-source-check {display:none}
+.directory-types button[aria-pressed=true] .directory-source-check {display:inline}
 body :is(#mcqViewport,#statsViewport) .directory-types button:disabled {opacity:.55}
 .directory-count,.practice-question-nav>span {font:400 var(--type-label)/1.45 var(--ui);color:var(--muted)}
 .directory-count {margin:1em 0 .4em}
@@ -160,6 +163,7 @@ body:has(#mcqViewport:not([hidden]) .review-session) #findToggle {display:none!i
   min-block-size:var(--tap-min);color:var(--accent);font:600 var(--type-control)/1.3 var(--ui);text-decoration:none;
 }
 #mcqViewport .test-config-link .ic {width:1.15em;height:1.15em}
+#statsViewport .stats-page:has(>#weak-spots) {display:grid;align-content:safe center;min-block-size:100%}
 #statsViewport .weak-empty p {margin:0}
 #statsViewport .weak-empty a {display:flex;align-items:center;min-block-size:var(--tap-min);color:var(--accent)}
 @media (width < 900px) {

@@ -55,14 +55,28 @@ html body :is(#copy,#cramBody,#revisionCards,.mcq-explanation) :is(p,li,td,dd,bl
 
 #copy.reading-copy .reading-attribution {font:inherit}
 
-/* The fixed jump buttons leave the reader viewport at the same size during a swipe. */
+/* Jump controls occupy the right side of the Sections strip on phones,
+   and the scroller's reserved right gutter on the large layout. */
 body #fastScroll.reading-scroll-tools {
-  inset:auto 16px calc(var(--vv-bottom-gap,0px) + var(--tabs-height) + var(--update-gap,0px) + 8px) auto;
-  width:auto;height:auto;gap:6px;flex-direction:row;margin:0;padding:0;background:transparent;
+  right:max(8px,env(safe-area-inset-right,0px));width:44px;gap:4px;
 }
 .reading-scroll-tools #fastScrollTrack {display:none}
-body #fastScroll.reading-scroll-tools :is(#fastScrollTop,#fastScrollBottom) {min-width:44px!important;min-height:40px!important;width:44px;height:40px;padding:0;text-align:center;font:600 var(--type-control)/1 var(--ui);background:var(--surface);border:1px solid var(--control);border-radius:6px}
-body #fastScroll.reading-scroll-tools :is(#fastScrollTop,#fastScrollBottom)::before {content:none}
+body #fastScroll:is(.reading-scroll-tools,.notebook-scroll-tools) :is(#fastScrollTop,#fastScrollBottom) {
+  min-width:44px!important;min-height:40px!important;width:44px;height:40px;padding:0;text-align:center;
+  font:600 var(--type-control)/1 var(--ui);background:var(--surface);border:1px solid var(--control);border-radius:6px;
+}
+body #fastScroll:is(.reading-scroll-tools,.notebook-scroll-tools) :is(#fastScrollTop,#fastScrollBottom)::before {content:none}
+body #fastScroll.notebook-scroll-tools {right:max(4px,env(safe-area-inset-right,0px));width:44px}
+@media(max-width:1199px) {
+  body #fastScroll.reading-scroll-tools {
+    top:auto;bottom:calc(var(--vv-bottom-gap,0px) + var(--tabs-height) + var(--update-gap,0px) + 1px);
+    width:auto;flex-direction:row;
+  }
+  body:not(:has(#readerActions #edgeSections:not([hidden]))) #fastScroll.reading-scroll-tools {display:none}
+}
+@media(min-width:1200px) {
+  body.reader-section-mode #readerViewport>#readerScroll {margin-right:52px}
+}
 @media(max-width:899px) {
   body #reader.page {padding-inline:16px}
 }

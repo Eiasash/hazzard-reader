@@ -147,7 +147,7 @@ window.HazzardMistakeCards = (() => {
           const name='<bdi dir="auto">'+escape(topic.name)+'</bdi><small>'+topic.missed.length+' missed</small>';
           const label=concepts.length?'<button type="button" class="directory-question weak-topic-toggle" data-weak-topic="'+id+'" aria-expanded="'+open+'" aria-controls="'+target+'">'+name+'</button>':'<div class="directory-question weak-topic-label">'+name+'</div>';
           return '<li class="weak-topic"><div class="question-list-entry">'+label+
-            '<a class="weak-topic-practice" href="'+escape(practice(topic,key,pending?sessions[key].ids:ids))+'">Practise</a></div>'+
+            '<a class="weak-topic-practice" href="'+escape(practice(topic,key,pending?sessions[key].ids:ids))+'">Practice</a></div>'+
             (concepts.length?'<ul class="directory-list weak-concepts" id="'+target+'"'+(open?'':' hidden')+'>'+
               concepts.map(({card,ids})=>'<li class="question-list-entry"><a class="directory-question" href="?chapter=bank&amp;concept='+encodeURIComponent(card.id)+'"><bdi dir="auto" lang="'+escape(card.lang)+'">'+escape(card.title)+'</bdi><small>'+ids.size+' missed</small></a></li>').join('')+'</ul>':'')+'</li>';
         }).filter(Boolean);
@@ -229,7 +229,7 @@ window.HazzardMistakeCards = (() => {
       : '';
 
     const redoRow = redoHref
-      ? '<a class="mistake-redo-link primary" href="' + escape(redoHref) + '">Practise '+questionCountLabel(card.questions.length)+'</a>'
+      ? '<a class="mistake-redo-link primary" href="' + escape(redoHref) + '">Practice '+questionCountLabel(card.questions.length)+'</a>'
       : '';
 
     host.innerHTML = '<div class="weak-concepts-page">' +

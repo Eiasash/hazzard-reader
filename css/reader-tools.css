@@ -28,7 +28,16 @@ body:has(#readerUpdateButton:not([hidden])) #readerViewport{--reader-bottom:calc
 #panel[open] .dialog-head{display:grid;grid-template-columns:minmax(0,1fr) 44px minmax(0,1fr);align-items:center;gap:0;flex:none;height:auto;min-height:44px}
 #panel[open] #panelTitle{grid-column:1;min-width:0;overflow-wrap:anywhere}
 #panel[open] #closePanel{grid-column:3;justify-self:end}
+#panel[open][data-current-pane=contents] .dialog-head {
+  grid-template-columns:44px minmax(0,1fr) 44px;grid-template-rows:24px 44px;
+}
+#panel[open][data-current-pane=contents] #panelTitle {grid-area:2 / 2;text-align:center}
+#panel[open][data-current-pane=contents] #closePanel {grid-row:2}
+#panel[open][data-current-pane=contents] .mark-state {display:none}
 #panel[open] #panelExpand{grid-column:2;grid-row:1;display:grid;place-items:center;width:44px;height:44px;min-width:44px;min-height:44px;min-block-size:44px;padding:0;border:0;background:transparent;cursor:pointer}
+#panel[open][data-current-pane=contents] #panelExpand {
+  grid-area:1 / 2;justify-self:center;width:100%;
+}
 #panelExpand span{width:24px;height:4px;border-radius:2px;background:var(--muted);pointer-events:none}
 #panel[open] [data-pane]{overscroll-behavior:contain}
 #panel[open][data-expanded="true"]{height:min(calc(var(--vv-height) * .75),calc(var(--vv-height) - var(--tabs-height) - var(--update-gap,0px) - env(safe-area-inset-top,0px) - 8px));max-block-size:min(calc(var(--vv-height) * .75),calc(var(--vv-height) - var(--tabs-height) - var(--update-gap,0px) - env(safe-area-inset-top,0px) - 8px));overflow:hidden}
@@ -137,7 +146,7 @@ body:not(.answer-mark-bar-open):not(:has(#mcqViewport:not([hidden]),#readerUpdat
   --question-top:var(--active-header-height,48px);
 }
 body:has(#mcqViewport.question-run:not([hidden])) #chapterHeader {transition:none}
-body:has(#chapterHeader.is-collapsed):not(:has(#readerUpdateButton:not([hidden]),#highlightEditor:not([hidden]),#markBar:not([hidden]))) #bottomSlot {
+body:has(#chapterHeader.is-collapsed):not(:has(#readerUpdateButton:not([hidden]),#highlightEditor:not([hidden]),#markBar:not([hidden]),#readerActions #edgeSections:not([hidden]))) #bottomSlot {
   visibility:hidden;
 }
 body:has(#chapterHeader.is-collapsed):not(:has(#readerUpdateButton:not([hidden]),#highlightEditor:not([hidden]),#markBar:not([hidden]))) #readerViewport:has(>#mcqViewport.question-run:not([hidden])) {
