@@ -38,7 +38,7 @@ body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#mcqViewport .mcq-
 .guide-content figcaption {padding-inline:8px;padding-block-end:6px}
 
 /* Shared disclosures across reading, explanations, medicines and revision cards. */
-body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#dailyMemoryHook,#mcqViewport,.guide-content,#syllabusContent)
+body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#dailyMemoryHook,#mcqViewport,#flashcardView,.guide-content,#syllabusContent)
   details:is(.study-group,.study-numbers,.study-test,.study-cram,.memory-aids,.memory-hook,.reading-extra,
     .study-current-practice,.front-practice-note,.book-section-notes,.reading-sources,.clinical-sources,
     .read-references,.law-sources,.answer-sources,.drug-entry,.drug-links,.cram-card,.study-self-check) {
@@ -83,7 +83,7 @@ body #reader #copy details>summary :is(h2,h3) {
 .memory-hook .memory-aid-label {display:block;color:var(--muted);font:400 max(13px,var(--type-small))/1.5 var(--reading)}
 .memory-hook .memory-aid-label[hidden] {display:none}
 .memory-hook-body {padding-block:.4em;padding-inline-start:1.35em}
-body :is(#reader #copy,#mcqViewport) :is(.content-note,.reader-guidance:not(details),.mistake-trap,[data-content-block="how-to-read"],
+body :is(#reader #copy,#mcqViewport,#flashcardView,#panel #cramBody,#panel #revisionCards) :is(.content-note,.reader-guidance:not(details),.mistake-trap,[data-content-block="how-to-read"],
     .study-group[data-study-group="traps"] > p) {
   background:var(--note-bg);color:var(--ink);border:0;
   border-inline-start:3px solid var(--note-edge);padding:.55em .8em;

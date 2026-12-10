@@ -73,7 +73,7 @@ window.HazzardCram = (() => {
     for (const c of cards) {
       const details = document.createElement('details'); details.className = 'cram-card';
       const summary = document.createElement('summary');
-      const heTitle = (String(c.title || '').match(/[א-ת]/g) || []).length > (String(c.title || '').match(/[A-Za-z]/g) || []).length;
+      const heTitle = HazzardChapterContent.textDir(c.title) === 'rtl';
       if (heTitle) { details.dir = 'rtl'; summary.dir = 'rtl'; summary.lang = 'he'; }
       const titleBdi = document.createElement('bdi'); titleBdi.dir = heTitle ? 'rtl' : 'auto';
       titleBdi.textContent = c.title;
@@ -107,8 +107,7 @@ window.HazzardCram = (() => {
     host.replaceChildren(frag);
   }
   function parseNumbersMarkdown(md) {
-    const prepared = String(md || '').replace(/(?<![\\*])\*\*(?![\s*])([^*\n]*?\S)(?<![\\*])\*\*(?!\*)/g, '<strong>$1</strong>');
-    return window.marked.parse(prepared);
+    return window.marked.parse(HazzardChapterContent.prepareMarkdown(md));
   }
   // One chapter body for Cram and the Study page panel: Key numbers, then memory aids collapsed.
   function renderChapterBody(host, chapter, row, aids, onStudyPage, includeNumbers = true) {

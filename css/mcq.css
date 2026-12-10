@@ -443,7 +443,6 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 
 #mcqViewport .mcq-explanation details.answer-sources{display:block;margin-block:1em;padding:0;border-block-start:1px solid var(--rule)}
 #mcqViewport .answer-sources summary{min-block-size:44px;align-content:center;cursor:pointer}
-#mcqViewport .mcq-explanation>.answer-study-link{display:block;width:fit-content;font:600 var(--type-label)/1.4 var(--ui);color:var(--accent)}
 
 #mcqViewport .practice-result .mcq-score-value{font-family:var(--ui)}
 .sim-result-chapter{border-block-end:1px solid var(--rule)}
