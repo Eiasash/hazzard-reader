@@ -167,8 +167,13 @@ window.HazzardTip = (id, label, text) => '<button type="button" class="tip" popo
     const job=fetch(url,{priority:secondary?'low':'auto'});job.catch(()=>{});early.set(url,job);
   }
   urls.forEach(start);
+  window.HazzardManifest=early.get('manifest.json').then(response=>{
+    if(!response.ok)throw Error('Chapter list unavailable');
+    return response.json();
+  });
+  window.HazzardManifest.catch(()=>{});
   if(readingRoute){
-    early.get('manifest.json').then(response=>response.json()).then(manifest=>{
+    window.HazzardManifest.then(manifest=>{
       const chapter=manifest.chapters.find(row=>String(row.number)===id);
       if(!chapter)return;
       if(/^\d+s$/.test(id))start('data/memory-aids/'+id+'.json');
@@ -189,7 +194,7 @@ window.HazzardTip = (id, label, text) => '<button type="button" class="tip" popo
 <!-- Portable reading specimen. Inline CSS and script; no runtime dependencies. -->
 <!-- The reading font is fetched with the page: when it arrived after the text, paragraphs re-wrapped and the page jumped. -->
 <link rel="preload" href="fonts/noto-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/noto-sans-hebrew-hebrew-400.woff2" as="font" type="font/woff2" crossorigin>
+<script defer src="js/study-home.js"></script>
 <link rel="stylesheet" href="css/reader-fonts.css">
 
 <link rel="stylesheet" href="css/mcq.css" media="print" onload="this.media='all'">
@@ -307,7 +312,7 @@ dialog button{min-block-size:var(--tap)}
 #readerScroll{flex:1;min-block-size:0;overflow:auto;overscroll-behavior-y:contain;scrollbar-width:none}
 #readerRecovery:not([hidden]){flex:none;max-block-size:45%;overflow:auto;margin-block-start:48px;padding:var(--s2) var(--gutter);background:var(--surface);border-bottom:1px solid var(--rule)}
 #readerNotice:has(+ #readerRecovery:not([hidden])){display:none}
-#reader{padding-block-end:max(var(--s8),calc(var(--reader-end-clearance,0px) + var(--s2)))}
+#reader{padding-block-end:max(var(--s8),var(--s2))}
 #readerNotice{flex:none;max-inline-size:calc(640px * var(--fs,1));inline-size:100%;margin:0 auto;padding:var(--s1) var(--gutter);font:400 var(--small)/1.4 var(--ui);color:var(--ink);background:var(--surface);border-bottom:1px solid var(--rule);display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
 #readerNotice .notice-text{flex:1 1 12em;min-inline-size:0}
 #readerNotice .notice-actions{display:inline-flex;align-items:center;gap:4px;flex:none}
@@ -451,7 +456,6 @@ body{padding-block-end:var(--tabs-height)}
 #markToggle .pencil-icon{font-size:var(--type-heading);line-height:22px}
 #chapterHeader #markToggle.is-marking{background:var(--current-mark);box-shadow:inset 0 0 0 1px var(--accent);color:var(--hl-ink)}
 /* Physical right edge deliberately remains right in Hebrew. */
-#appTabs{background:color-mix(in srgb,var(--surface) 85%,transparent);backdrop-filter:blur(8px)}
 .library-progress{display:block;color:var(--muted);font:400 var(--type-small)/1.5 var(--ui);margin-top:4px}
 [data-has-flashcard]::after{content:"▣";font:var(--type-small)/1 var(--ui);vertical-align:super;margin-inline-start:.12em}
 .notebook-backup{margin-top:24px;padding-top:16px;border-top:1px solid var(--rule)}
@@ -758,7 +762,6 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <script data-on-demand src="js/mcq-view.js"></script>
 <script data-on-demand src="js/mistake-cards.js"></script>
 <script defer src="js/stats.js"></script>
-<script defer src="js/study-home.js"></script>
 <script defer src="js/mcq-review.js"></script>
 <script defer src="js/study-plan.js"></script>
 <script data-on-demand src="js/cram.js"></script>
@@ -806,7 +809,7 @@ window.HazzardBootFailure=error=>{
   }
 };
 </script>
-<template id="readerBoot"><script src="js/reader-app.js?release=v610" integrity="sha256-JtCaKHwctmFCc0fJlEaSaM5mjYOXieus2BHE4PLxxr0="></script></template>
+<template id="readerBoot"><script src="js/reader-app.js?release=v611" integrity="sha256-aW2uyzmpB8GHZF83aUqv4hHvzyewuhJRL3FTy4fJCgU="></script></template>
 <script>
 {
   const spec=document.querySelector('#readerBoot').content.firstElementChild;
@@ -912,7 +915,7 @@ window.HazzardBootFailure=error=>{
   <form class="settings-exam-date" novalidate><label for="examDateInput">Exam date</label><small id="examDatePurpose" class="exam-date-purpose">Sets your daily study pace.</small><input id="examDateInput" type="text" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="DD/MM/YYYY" aria-describedby="examDateNote examDatePurpose"><button type="button" id="examDateClear" class="quiet" hidden>Clear</button><p class="meta" id="examDateNote"></p><button type="submit" id="examDateSave" class="primary" hidden>Save</button></form>
 
 
-<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v610</small></section>
+<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v611</small></section>
 
 <p id="offlineReady" class="meta" role="status" hidden></p>
 

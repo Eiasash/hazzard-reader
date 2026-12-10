@@ -31,9 +31,9 @@ window.HazzardStudyHome = (() => {
   }
 
   let readingSource = null;
-  function readingCounts() {
-    if (!readingSource) return null;
-    const [chapters, keys] = readingSource(), finished = completedChapters(keys);
+  function readingCounts(source=readingSource?.()) {
+    if (!source) return null;
+    const [chapters, keys] = source, finished = completedChapters(keys);
     const entries = chapters.filter(c => /^(?:\d+|law)$/.test(c.number)).map(c => String(c.number));
     return [['Hazzard and Israeli law chapters read', ''], ['Hazzard and Israeli law summaries read', 's']].map(([label, suffix]) => ({
       label, read: finished ? entries.filter(id => finished.has(id + suffix)).length : null, total: entries.length
@@ -87,12 +87,36 @@ window.HazzardStudyHome = (() => {
     const [stats,evidence,meta]=await Promise.all([HazzardStats.files(),HazzardEvidence.load(),HazzardMCQ.preload()]);
     return {stats,evidence,law:meta[3].israeliLawEthics.ids,articles:meta[3].suppliedArticles?.ids||[]};
   }
-  async function refresh(chapters, keys) {
-    if(!element('desk').dataset.firstActivity&&document.documentElement.hasAttribute('data-initial-home')){
-      await new Promise(resolve=>requestAnimationFrame(()=>setTimeout(resolve,0)));
+  function showReading(reading){
+    const card=element('homeCoverage');
+    const completed=(reading||[]).filter(row=>Number.isInteger(row.read)&&row.total>0)
+      .map(row=>row.read+' of '+row.total+' '+row.label.toLowerCase());
+    meter('homeRead',reading?.[0].read,reading?.[0].total);
+    meter('homeStudied',reading?.[1].read,reading?.[1].total);
+    if(card.hidden&&completed.length){
+      // The reading meters are ready without downloading the question catalog.
+      meter('homeAnswered',null,0);
+      card.querySelector('#homeCoverageLine').previousElementSibling.hidden=true;
+      card.querySelector('.home-ring').hidden=true;
+      card.setAttribute('aria-label',['Reading progress',...completed].join(', '));
+      card.hidden=false;
     }
+    return completed;
+  }
+  // On a fresh install the HTML already shows Home. Its genuine reading counts
+  // can paint with the manifest; returning notebooks wait for local recovery.
+  if(document.documentElement.hasAttribute('data-initial-home')&&window.indexedDB?.databases){
+    const key='hazzard-reading-progress-v1';
+    Promise.all([indexedDB.databases(),window.HazzardManifest])
+      .then(([databases,manifest])=>{
+        if(!manifest||!document.documentElement.hasAttribute('data-initial-home')||
+           databases.some(db=>db.name==='hazzard-reader-snapshots-v1')||localStorage.getItem(key)!==null)return;
+        showReading(readingCounts([manifest.chapters,{reading:key}]));
+      }).catch(()=>{ /* The regular Home refresh handles startup and recovery. */ });
+  }
+  async function refresh(chapters, keys) {
     const ticket = ++generation;
-    const reading = readingCounts();
+    const reading=readingCounts(),card=element('homeCoverage'),completed=showReading(reading);
 
     const [catalog, changes, aliases] = await Promise.allSettled([
       window.HazzardStudyHome.catalog(), window.HazzardHomeSummary?summary().then(x=>x.changes):HazzardChanged.load(),
@@ -114,13 +138,12 @@ window.HazzardStudyHome = (() => {
       element('desk').dataset.firstActivity=String(Number.isFinite(earliest)?earliest:0);
       element('desk').dataset.answered=String(tried);
       window.dispatchEvent(new Event('hazzard-home-counted'));
-      const card=element('homeCoverage');
       for(const button of element('desk').querySelectorAll('[data-home-experienced]'))button.hidden=tried===0;
       const measure=model.measure(coverage.current),accuracy=HazzardStats.firstTry(measure);
-      card.hidden=!total;
-      if(!card.hidden){
-        meter('homeRead',reading?.[0].read,reading?.[0].total);
-        meter('homeStudied',reading?.[1].read,reading?.[1].total);
+      if(total){
+        card.hidden=false;
+        card.querySelector('#homeCoverageLine').previousElementSibling.hidden=false;
+        card.querySelector('.home-ring').hidden=false;
         meter('homeAnswered',answered,total);
         const accuracyLabel=element('homeFirstTry');
         accuracyLabel.textContent=accuracy.enough?accuracy.percent+'%':'–';
@@ -132,13 +155,17 @@ window.HazzardStudyHome = (() => {
           caption.append(count);
         }
         element('homeArc').setAttribute('stroke-dasharray',(accuracy.enough?accuracy.percent:0)+' 100');
-        const completed=(reading||[]).filter(row=>Number.isInteger(row.read)&&row.total>0)
-          .map(row=>row.read+' of '+row.total+' '+row.label.toLowerCase());
         card.setAttribute('aria-label',['Progress: '+answered+' of '+total.toLocaleString('en-GB')+' exam questions',
           ...(accuracy.enough?[accuracy.percent+'% right first time']:[]),...completed].join(', '));
       }
     }
-    if(answered===null)element('homeCoverage').hidden=true;
+    if(!total){
+      meter('homeAnswered',null,0);
+      card.querySelector('#homeCoverageLine').previousElementSibling.hidden=true;
+      card.querySelector('.home-ring').hidden=true;
+      card.hidden=!completed.length;
+      card.setAttribute('aria-label',['Reading progress',...completed].join(', '));
+    }
     element('homeRetry').hidden = stores.review.ok && stores.log.ok && answered != null && !!reading;
     watchDay(today, chapters, keys);
   }
