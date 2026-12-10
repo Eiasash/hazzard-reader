@@ -12,7 +12,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     readFlags,readPaper,readPracticePlace,readSaved,readSettings,readStore,readSystem,rememberPractice,
     removeLog,retired,revealAnswerMark,revisionButtons,revisionStatus,rich,rollbackAnswer,savedContent,
     sessionURL,shuffle,shuffledBank,sourceLabel,sourceLinkLabel,sourceTitle,standoutHidden,stemHTML,
-    summaryPassage,testAnswerCount,testEligible,CURSORS_KEY,todaySession,resetReviewBatch,todayQuestions,topicChoicesOf,topicName,validLog,validTestLength,
+    summaryPassage,testAnswerCount,testEligible,CURSORS_KEY,todaySession,resetReviewBatch,dailyReviewBatch,todayQuestions,drawTodayNew,publishTodayProgress,topicChoicesOf,topicName,validLog,validTestLength,
     validView,writeCursor
   }=dependencies;
     // The outgoing reader already saved its position. Layout and focus during a reload
@@ -63,6 +63,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     const conceptsMode=!mockMode&&!reviewMode&&bankMode&&params.get('concepts')==='1';
     const conceptCardId=!mockMode&&!reviewMode&&bankMode?(params.get('concept')||''):'';
     let todayNewIds=[];
+    let todayTopicData;
+    const todayDrawn=new Set();
     const todayNewAnswers=new Map();
     // Shared grades determine what can still be answered. Only attempts made in this session recommend a card.
     const todayMisses=new Map();
@@ -71,13 +73,17 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       const pending=todayNewIds.filter(id=>allowed.has(id)&&!daily.ownedNew.has(id)).slice(0,daily.quota);
       const seen=new Set([...daily.ownedNew,...pending]);
       if(pending.length<daily.quota){
-        for(const q of daily.candidates){
-          const id=currentId(q.id);if(seen.has(id))continue;
-          pending.push(id);seen.add(id);if(pending.length===daily.quota)break;
+        const topics=HazzardStats.todayDrawTopics(todayTopicData);
+        const weakAlready=[...seen].filter(id=>topics.weakIds.has(id)).length;
+        const weakSlots=Math.max(0,Math.round((daily.quota+daily.ownedNew.size)/2)-weakAlready);
+        const candidates=daily.candidates.filter(q=>!seen.has(currentId(q.id)));
+        for(const id of drawTodayNew(candidates,daily.quota-pending.length,reviewBatch.day,todayRun?.run,topics,weakSlots)){
+          pending.push(id);seen.add(id);
         }
       }
       const ids=[...new Set([...todayNewIds,...daily.ownedNew,...pending])].filter(id=>seen.has(id)&&daily.available(daily.byId.get(id)));
       todayNewIds=ids;
+      for(const id of ids)todayDrawn.add(id);
       for(const id of ids){
         if(!daily.ownedNew.has(id)){todayNewAnswers.delete(id);continue;}
         const saved=getAnswer(id),local=todayNewAnswers.get(id);
@@ -97,33 +103,49 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
        if(!todayMode)return;
        const session={day:reviewBatch?.day||HazzardReview.day(),activeId:todayActive,newIds:todayNewIds,
          answers:Object.fromEntries(todayNewAnswers),misses:Object.fromEntries(todayMisses),
+         ...(!bonusMode?{drawnIds:[...todayDrawn]}:null),
          ...(todayRun?{...todayRun,dueIds:reviewBatch.ids}:null)};
        try{history.replaceState({...history.state,todaySession:session},'');}catch{}
        if(!bonusMode&&loaded&&todaySession()?.run===todayRun?.run)writeCursor('today',session);
     }
     function restoreTodayRun(session){
-      const {run,size,dueLimit}=session;
-      todayRun={run,size,dueLimit};
+      const {run,size,dueLimit,earlierNewIds=[]}=session;
+      todayRun={run,size,dueLimit,earlierNewIds};
       reviewBatch=resetReviewBatch(session);
       todayActive=session.activeId;
       todayNewIds=session.newIds.map(currentId);
+      todayDrawn.clear();
+      for(const id of session.drawnIds||session.newIds)todayDrawn.add(currentId(id));
       todayNewAnswers.clear();todayMisses.clear();
       for(const [id,at] of Object.entries(session.misses||{}))todayMisses.set(currentId(id),at);
       lastAnswer=null;
     }
     const todayResetLink='<span class="today-reset"><button type="button" data-mcq="today-reset">Start today again</button></span>';
     const showTodayReset=()=>todayMode&&!bonusMode&&loaded;
+    const questionListLabel=(done,total)=>'Question list · '+done+' of '+total+' done';
+    const questionListName=(done,total)=>'Question list, '+done+' answered of '+total;
+    if(todayMode&&!bonusMode)listen(window,'hazzard-today-progress',({detail:{done,total}})=>{
+      // Midnight and another tab can publish before the visible question finishes updating.
+      const meter=host.querySelector('.review-progress progress'),button=host.querySelector('.review-progress .question-counter');
+      if(!meter||!button)return;
+      button.hidden=meter.hidden=total===0;
+      if(!total)return;
+      meter.max=total;meter.value=done;
+      const label=questionListLabel(done,total);
+      if(button.textContent!==label){button.textContent=label;button.setAttribute('aria-label',questionListName(done,total));}
+    });
     function resetToday(){
-      const former=visible(),formerIds=new Set(former.map(q=>currentId(q.id)));
+      const former=visible(),saved=todaySession();
       const run=crypto.randomUUID(),day=HazzardReview.day();
-      const draw=todayQuestions(items,resetReviewBatch({day,dueIds:[]}),{day,run,size:10});
-      const oldDue=shuffle(draw.pendingDue);
+      const earlierNewIds=[...new Set([...(saved?.earlierNewIds||[]),...(saved?.drawnIds||saved?.newIds||[]),...todayDrawn].map(currentId))];
+      const dueIds=[...new Set([...reviewBatch.ids,...HazzardReview.nextBatch(items).ids])];
+      const draw=todayQuestions(items,resetReviewBatch({day,dueIds}),{day,run,size:10,earlierNewIds});
+      const pendingDue=draw.pendingDue;
       // Fill a vacated review slot with an unseen question when fewer reviews are now due.
-      const candidates=shuffle(draw.candidates).sort((a,b)=>Number(formerIds.has(a.id))-Number(formerIds.has(b.id)));
-      const newIds=candidates.slice(0,Math.max(10,former.length-oldDue.length)).map(q=>currentId(q.id));
-      const activeId=oldDue[0]||newIds[0];
+      const newIds=drawTodayNew(draw.candidates,Math.max(10,former.length-pendingDue.length),day,run,HazzardStats.todayDrawTopics(todayTopicData));
+      const activeId=pendingDue[0]||newIds[0];
       if(!activeId)throw Error('There are no questions available for a fresh set today.');
-      const session={day,activeId,newIds,answers:{},misses:{},run,size:oldDue.length+newIds.length,dueLimit:oldDue.length,dueIds:oldDue};
+      const session={day,activeId,newIds,answers:{},misses:{},drawnIds:newIds,run,size:pendingDue.length+newIds.length,dueLimit:pendingDue.length,earlierNewIds,dueIds:pendingDue};
       if(!writeCursor('today',session))throw Error('The new set could not be saved. Try again.');
       restoreTodayRun(session);
       position=0;
@@ -608,7 +630,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       const savedRun=todayMode&&!bonusMode?todaySession():null;
       const restarted=savedRun?.run&&savedRun.run!==todayRun?.run;
       if(restarted)restoreTodayRun(savedRun);
-      if(reviewMode&&items.length&&!todayRun){try{reviewBatch=HazzardReview.todayBatch(items,officialReview);}catch{storageError='Review queue could not be read.';}}
+      if(reviewMode&&items.length&&!todayRun){try{reviewBatch=todayMode&&!bonusMode?dailyReviewBatch(items):HazzardReview.todayBatch(items,officialReview);}catch{storageError='Review queue could not be read.';}}
       let flagsError='';try{personal=readFlags();systemPrefs=readSystem();}catch{flagsError='Personal topic flags or source choices could not be read. Existing data has not been overwritten.';}
       try{const saved=mockMode?readPaper():readStore();if(mockMode){if(saved&&!paperPending){const wasLoaded=loaded&&!!paper;paper=saved.paper;settings=saved.settings;if(paper&&!wasLoaded)position=paper.position;}else if(paper&&!loaded)position=paper.position;if(settings.timing||timedRun())mockTiming=settings.timing==='timed'||!settings.timing&&timedRun()?'timed':'untimed';}else{answers.clear();for(const [id,a]of Object.entries(saved.answers))answers.set(id,a)}storageError='';}
       catch{storageError='Saved answers could not be read. Existing data has not been overwritten.';}
@@ -945,13 +967,13 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
             (paperConfirm?'<dialog class="sim-confirm sim-submit-sheet" aria-labelledby="test-confirm-title">'+(paperConfirm==='leave'?'<h2 id="test-confirm-title">Pause this test?</h2><p>Your answers and remaining time will be saved.</p><div class="sim-leave-actions"><button class="primary" data-mcq="leave-paper">Pause and leave</button>':'<h2 id="test-confirm-title">Submit test?</h2><p>'+ (list.length-answered)+' unanswered.</p><div class="sim-leave-actions"><button class="primary" data-mcq="finish-paper">Submit test</button>')+'<button data-mcq="keep-paper" autofocus>Continue test</button></div></dialog>':'')+statusBanners();
       }
       if(reviewMode){
-        const done=list.filter(q=>stateFor(q).checked).length;
+        const progress=todayMode&&!bonusMode&&loaded?publishTodayProgress(items):{done:list.filter(q=>stateFor(q).checked).length,total:list.length};
+        const {done,total}=progress;
         const reset=showTodayReset()&&!todayResetConfirm&&position>=list.length?todayResetLink:'';
         const confirm=showTodayReset()&&todayResetConfirm
           ? '<div class="today-reset"><span id="today-reset-note">Draw a new set? Answers stay saved.</span> <button type="button" data-mcq="today-reset-confirm" aria-describedby="today-reset-note">Start again</button> <button type="button" data-mcq="today-reset-cancel">Cancel</button></div>' : '';
          return storageAlertHTML()+'<div class="review-session"><h1 class="practice-sr-title">'+collectionName()+'</h1>'+
-           (todayMode&&reviewBatch?.extra?'<p class="meta">Today questions complete · Bonus practice</p>':'')+
-           (list.length?'<div class="review-progress"><progress max="'+list.length+'" value="'+done+'" aria-label="Questions answered"></progress><button type="button" class="question-counter" data-mcq="navigate" aria-label="Question list, '+done+' answered of '+list.length+'">Question list · '+done+' of '+list.length+' done</button>'+reset+'</div>':reset)+confirm+'</div>'+
+           (total?'<div class="review-progress"><progress max="'+total+'" value="'+done+'" aria-label="Questions answered"></progress><button type="button" class="question-counter" data-mcq="navigate" aria-label="'+questionListName(done,total)+'">'+questionListLabel(done,total)+'</button>'+reset+'</div>':reset)+confirm+'</div>'+
           statusBanners(false);
       }
       if((directoryPick||bankMode&&params.has('q'))&&!flagsView&&!savedView&&!missedOnly&&!specialScope()){
@@ -1226,7 +1248,6 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           mistakesBtn='<button type="button"'+(todayMode?'':' class="primary"')+' data-mcq="review-todays-mistakes">Review mistakes ('+todaysMistakeIds.length+')</button> ';
         }
          const emptyHeading=todayMode?(reviewBatch?.extra?'Bonus practice complete':'Today questions complete'):(!list.length?'Nothing due today':'Review complete');
-         if(todayMode&&reviewBatch?.extra)nextNote='<p class="meta">Today questions complete.</p>'+nextNote;
            content.innerHTML='<div class="practice-empty'+(todayMode?' today-complete':'')+'"><h2>'+emptyHeading+'</h2>'+nextNote+'<div class="practice-result-actions">'+moreBtn+mistakesBtn+'</div></div>';
         if(todayMode){
           const next=document.createElement('a');next.className='primary';next.href='?tab=flashcards&order=due&daily=1';next.textContent='Continue today';
@@ -1417,14 +1438,14 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         }
          if(weakTopic)await loadAliases();else await migrateSaved();
         if(lifetime.signal.aborted)return;
-         let toc,context,fullRefs=null;
+         let toc,context;
          const lawChapter=chapter==='law',articleChapter=chapter==='articles';
          const crossChapter=bankMode&&(browsing||directoryPick&&params.has('topics'));
         const chapterData=/^\d+$/.test(chapter)&&window.HazzardHomeSummary?await HazzardEvidence.forChapter(chapter):null;
         const compactBank=(bankMode||lawChapter||articleChapter)&&window.HazzardHomeSummary;
         const chapterIds=chapterData?.currentChapters?.[chapter];
         if(chapterIds||compactBank){
-           [context,,fullRefs]=await Promise.all([HazzardStudyHome.reviewContext(),(lawChapter||articleChapter)?loadAliases():null,todayMode?HazzardEvidence.references():null]);
+           [context]=await Promise.all([HazzardStudyHome.reviewContext(),(lawChapter||articleChapter)?loadAliases():null]);
            ({toc,topics,collections}=context);
            if(crossChapter)items=context.catalog;
            else if(lawChapter){
@@ -1441,7 +1462,6 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           evidence={study:context.evidence.study,studyPassages:context.evidence.studyPassages||{},questions:{...chapterData?.questions}};
         }else if(reviewMode){
           [toc,topics,collections,items,evidence]=await Promise.all([json('data/mcq/hazzard8e-toc.json'),json('data/mcq/topics.json'),json('data/mcq/collections.json'),HazzardStudyHome.catalog(),HazzardEvidence.preload(),loadAliases()]);
-          if(todayMode)fullRefs=await HazzardEvidence.references();
            if(window.HazzardHomeSummary)try{context=await HazzardStudyHome.reviewContext();if(context?.evidence?.studyPassages)evidence.studyPassages=context.evidence.studyPassages;}catch{}
         }else{
           [,toc,topics,collections]=await preload();
@@ -1459,13 +1479,14 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           items=[...new Map([...all.filter(q=>ids.has(q.id)||drillTier(q)&&String(q.chapter)===chapter),...items.filter(q=>q.kind==='practice'&&(!q.sourceChecked||String(q.chapter)===chapter))].map(q=>[q.id,q])).values()];
         }
         if(reviewMode){
-           reviewBatch=HazzardReview.todayBatch(items,officialReview);
+           reviewBatch=todayMode&&!bonusMode?dailyReviewBatch(items):HazzardReview.todayBatch(items,officialReview);
            if(bonusMode){
              const saved=history.state?.bonusBatch;
              reviewBatch=saved?.day===HazzardReview.day()?saved:{...(reviewBatch.extra?reviewBatch:HazzardReview.nextBatch(items,officialReview)),extra:true};
-           }else if(todayMode&&reviewBatch.extra)reviewBatch={...reviewBatch,ids:[],position:0,extra:false};
+           }
           if(!todayMode)HazzardReview.rememberToday(reviewBatch);
           if(todayMode){
+            if(!bonusMode){await HazzardLoadScript('js/stats.js');todayTopicData=await HazzardStats.files();}
             const today=HazzardReview.day();
              const entry=history.state?.todaySession;
              const savedToday=bonusMode?(entry?.day===today?entry:null):todaySession(entry,today);
@@ -1477,6 +1498,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
              }else if(savedToday?.day===today&&Array.isArray(savedToday.newIds)){
                todayActive=savedToday.activeId===undefined?history.state?.reviewView?.id:savedToday.activeId;
               todayNewIds=savedToday.newIds.map(currentId);
+              for(const id of savedToday.drawnIds||savedToday.newIds)todayDrawn.add(currentId(id));
               for(const [id,at] of Object.entries(savedToday.misses||{})){
                 if(Number.isFinite(at))todayMisses.set(currentId(id),at);
               }
@@ -1490,33 +1512,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
               reconcileTodayAnswers(id=>shared[id]);
               persistTodaySession();
             }else{
-              const {byId,candidates:pool,quota}=todayQuestions(items,reviewBatch);
-              const yieldCount=Object.create(null);
-              for(const [qid,entry] of Object.entries(fullRefs?.questions||{})){
-                if(Number(String(entry.sitting||'').slice(0,4))>=2023){
-                  const qObj=byId.get(currentId(qid));
-                  const chs=entry.chapters?.length?entry.chapters.map(String):entry.bankChapter?[String(entry.bankChapter)]:(qObj?.chapter!=null?[String(qObj.chapter)]:[]);
-                  for(const ch of new Set(chs))yieldCount[ch]=(yieldCount[ch]||0)+1;
-                }
-              }
-              const months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-              const chNum=ch=>/^\d+$/.test(ch)?Number(ch):9999;
-              const candidates=pool.map(q=>{
-                const entry=fullRefs?.questions?.[q.id]||fullRefs?.questions?.[currentId(q.id)];
-                const chs=entry?.chapters?.length?entry.chapters.map(String):entry.bankChapter?[String(entry.bankChapter)]:(q.chapter!=null?[String(q.chapter)]:['']);
-                let bestCh=chs[0]??'',bestYield=yieldCount[bestCh]||0;
-                for(const ch of chs){
-                  const y=yieldCount[ch]||0;
-                  if(y>bestYield||(y===bestYield&&(chNum(ch)<chNum(bestCh)||(chNum(ch)===chNum(bestCh)&&ch.localeCompare(bestCh)<0)))){bestCh=ch;bestYield=y;}
-                }
-                const sit=entry?.sitting||String(q.t||'').replace(/-Subspec$/,'');
-                const [yr,mo]=sit.split('-');
-                const sitScore=(Number(yr)||0)*100+(months.indexOf(mo)+1);
-                const isBasic=Number(String(q.t||'').endsWith('-Basic'));
-                return {q,bestCh,yield:bestYield,sitScore,isBasic,examNumber:q.examNumber||0};
-              }).sort((a,b)=>(b.yield-a.yield)||(chNum(a.bestCh)-chNum(b.bestCh))||a.bestCh.localeCompare(b.bestCh)||(b.sitScore-a.sitScore)||(a.isBasic-b.isBasic)||(a.examNumber-b.examNumber));
-              todayNewIds=candidates.slice(0,quota).map(x=>currentId(x.q.id));
-              reconcileTodayAnswers(id=>readStore().answers[id]);
+              const shared=readStore().answers;
+              reconcileTodayAnswers(id=>shared[id]);
               persistTodaySession();
             }
           }

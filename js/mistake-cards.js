@@ -105,7 +105,7 @@ window.HazzardMistakeCards = (() => {
     return saved;
   }
   async function weakSpots(){
-    return (await HazzardStats.missedTopics()).filter(topic=>topic.missed.length>=10);
+    return (await HazzardStats.missedTopics()).filter(topic=>topic.missed.length>=HazzardStats.MIN_TOPIC_MISSES);
   }
 
   async function renderList(host){
@@ -114,7 +114,7 @@ window.HazzardMistakeCards = (() => {
       const [data,topics,{all}]=await Promise.all([load(),HazzardStats.missedTopics(),HazzardStats.files()]);
       if(!host.isConnected)return;
       const directory=HazzardPracticeDirectory,sessions=savedPractice();
-      const weak=topics.filter(topic=>topic.missed.length>=10);
+      const weak=topics.filter(topic=>topic.missed.length>=HazzardStats.MIN_TOPIC_MISSES);
       const missedQuestions=topic=>{
         const missed=new Set(topic.missed);
         return topic.list.filter(q=>missed.has(q.id));
@@ -159,7 +159,7 @@ window.HazzardMistakeCards = (() => {
           return topic?'<li class="question-list-entry"><a class="directory-question" href="'+escape(practice(topic,key,session.ids))+'"><bdi>'+escape(topic.name)+'</bdi><small>Resume</small></a></li>':'';
         }).filter(Boolean);
         results.innerHTML=(rows.length?'<ul class="directory-list weak-topics">'+rows.join('')+'</ul>':
-          '<section class="practice-card weak-empty"><p>'+(weak.length?'No weak topics for this question source.':'No topic has 10 misses yet.')+'</p><a href="?chapter=bank&amp;browse=1">Browse questions</a></section>')+
+          '<section class="practice-card weak-empty"><p>'+(weak.length?'No weak topics for this question source.':'No topic has '+HazzardStats.MIN_TOPIC_MISSES+' misses yet.')+'</p><a href="?chapter=bank&amp;browse=1">Browse questions</a></section>')+
           (continuing.length?'<h2>Practice in progress</h2><ul class="directory-list">'+continuing.join('')+'</ul>':'');
       }
       host.replaceChildren(toggle,results);
