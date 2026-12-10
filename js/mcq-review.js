@@ -157,7 +157,7 @@ window.HazzardReview = (() => {
     const ids=priority.concat(dueIds.filter(id=>!selected.has(id))).slice(0,size);
     return {scope,day:today,ids,totalDue:dueIds.length,position:0,answers:{}};
   }
-  function todayBatch(all, official=false){
+  function todayBatch(all, official=false, includeHistory=true){
     const today=day(),dueIds=official?officialDue(all):catalogDue(all),scope=official?'official':'today';
     const pastSet=official?new Set(all.filter(q=>q.kind==='past').map(q=>HazzardMCQ.currentId(q.id))):null;
     let stored=null;
@@ -176,7 +176,7 @@ window.HazzardReview = (() => {
         }
       }
     }catch{}
-    const hist=history.state?.hazzardDueQueue;
+    const hist=includeHistory?history.state?.hazzardDueQueue:null;
     const validHist=hist?.scope===scope&&hist?.day===today&&Array.isArray(hist.ids)&&hist.ids.length>0&&hist.ids.every(idOK)?hist:null;
     const saved=stored||validHist;
     if(!saved)return nextBatch(all,official);

@@ -5400,37 +5400,41 @@ addEventListener('storage',e=>{if(e.key===BOOKMARK_KEY||e.key===null){refreshSav
 addEventListener('pageshow',e=>{if(e.persisted)refreshSavedPlaces()});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshSavedPlaces()});
 // Home follows the last chapter actually read, across chapters.
-let reviewRefresh=0;
 function savedTodayVisit(){
  const visit=tabVisits.lastSession;
  if(visit?.state?.todaySession?.day!==HazzardReview.day()||!visit.href||visit.state.bonusBatch)return null;
   return new URL(visit.href,location.href).searchParams.get('today')==='1'?visit:null;
 }
-async function refreshReview(){
-  if($('#desk').hidden&&(!panel.open||panel.dataset.currentPane!=='practice'))return;
-  const generation=++reviewRefresh;
-  let left=null,daily=null;
-  try{
-    const [items]=await Promise.all([HazzardStudyHome.catalog(),HazzardMCQ.loadAliases()]);
-    if(generation!==reviewRefresh)return;
-     const session=(!history.state?.bonusBatch&&history.state?.todaySession)||savedTodayVisit()?.state.todaySession;
-    daily=HazzardMCQ.todaySummary(items,session);left=daily.left;
-  }catch{if(generation!==reviewRefresh)return;}
+function paintTodayProgress(daily){
+   const left=daily?.left??null;
    const done=left===0;
    const label=left===null?'Questions could not load':left+(left===1?' question left':' questions left');
   const batch=tabVisits.bonus?.state?.bonusBatch;
   const continueBonus=done&&batch?.day===HazzardReview.day()&&batch.ids.some(id=>!batch.answers[id]?.checked);
   for(const link of $$('[data-review-link]')){
-    link.dataset.continueBonus=continueBonus?'1':'0';
-    link.querySelector('[data-practice-due]').textContent=label;
+    const bonus=continueBonus?'1':'0';
+    if(link.dataset.continueBonus!==bonus)link.dataset.continueBonus=bonus;
+    const count=link.querySelector('[data-practice-due]');
+    if(count.textContent!==label)count.textContent=label;
     link.classList.toggle('nothing-due',done);
   }
   const answered=$('#homeAnsweredToday');
   answered.hidden=!daily?.answered;
-  answered.textContent=answered.hidden?'':'Today: '+daily.answered+' answered';
-
+  const dayLabel=answered.hidden?'':'All practice today · '+daily.answered+' answered';
+  if(answered.textContent!==dayLabel)answered.textContent=dayLabel;
 }
-for(const eventName of ['hazzard-reader-ready','focus','pageshow','hazzard-review-day','hazzard-practice-settings-change','hazzard-review-change','hazzard-bad-change','hazzard-plan-change'])addEventListener(eventName,refreshReview);
+addEventListener('hazzard-today-progress',event=>paintTodayProgress(event.detail));
+let todayProgressLoad;
+function refreshReview(){
+  try{
+    if(HazzardMCQ.publishTodayProgress())return;
+    if($('#desk').hidden&&(!panel.open||panel.dataset.currentPane!=='practice'))return;
+    todayProgressLoad??=Promise.all([HazzardStudyHome.catalog(),HazzardMCQ.loadAliases()])
+      .then(([items])=>HazzardMCQ.publishTodayProgress(items))
+      .catch(()=>paintTodayProgress(null)).finally(()=>{todayProgressLoad=null;});
+  }catch{paintTodayProgress(null);}
+}
+for(const eventName of ['hazzard-reader-ready','focus','pageshow','hazzard-review-day','hazzard-practice-settings-change','hazzard-review-change','hazzard-bad-change','hazzard-plan-change'])addEventListener(eventName,()=>queueMicrotask(refreshReview));
 addEventListener('storage',event=>{if(!event.key||[HazzardReview.KEY,HazzardMCQ.KEY,HazzardMCQ.LOG_KEY,HazzardMCQ.BAD_KEY,HazzardMCQ.SETTINGS_KEY,HazzardMCQ.CURSORS_KEY].includes(event.key))refreshReview();});
 
 function refreshResume(){
@@ -7755,7 +7759,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
         }
       }
     }
-  }else if(hub||screen[0]==='desk'){refreshReview().catch(error=>flash(error.message,6000));}
+  }else if(hub||screen[0]==='desk'){refreshReview();}
   if(launchParams.has('savedTable')){
     if(currentMode!=='questions'&&/^(?:\d+s?|laws?|articles)$/.test(routeChapter))reopenSavedTable(copy,{chapter:routeChapter});
    }else if(launchParams.has('printedTable')){

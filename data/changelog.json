@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v621",
+      "date": "2026-12-10",
+      "changes": [
+        "Today shares one count and draws toward weak topics. Notebook uses the full width when arrows are hidden."
+      ]
+    },
+    {
       "version": "v620",
       "date": "2026-12-10",
       "changes": [

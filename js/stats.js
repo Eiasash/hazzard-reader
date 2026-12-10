@@ -163,8 +163,8 @@ window.HazzardStats=(()=>{
     for(const[id,name,key]of [['law','Israeli law','israeliLawEthics'],['articles','Required articles','suppliedArticles']]){const ids=new Set((data.collections[key]?.ids||[]).map(M().currentId));row(pool.filter(q=>ids.has(q.id)),{id,name,collection:true});}
     return rows.sort((a,b)=>b.risk-a.risk||a.name.localeCompare(b.name));
   }
-  async function missedTopics(){
-    const data=await files(),m=model(data);
+  const MIN_TOPIC_MISSES=10;
+  function missedTopicRows(data,m){
     if(!m.ready)throw Error('Topic results unavailable.');
     const cleared=new Map();
     for(const session of Object.values(window.HazzardMistakeCards?.savedPractice()||{})){
@@ -176,6 +176,19 @@ window.HazzardStats=(()=>{
     const stillMissed=q=>m.missedFirst(q)&&!(cleared.get(q.id)>=Math.max(m.changes.get(q.id)||0,m.s.answers.value[q.id]?.at||0));
     return topicRows(data,m,m.questions.filter(q=>!M().excluded(q.id))).map(row=>({...row,missed:row.list.filter(stillMissed).map(q=>q.id)}))
       .sort((a,b)=>b.missed.length-a.missed.length||a.name.localeCompare(b.name));
+  }
+  async function missedTopics(){const data=await files();return missedTopicRows(data,model(data));}
+  function todayDrawTopics(data){
+    const m=model(data),rows=topicRows(data,m);
+    const answered=Object.fromEntries(rows.map(row=>[row.id,row.answered]));
+    const weak=new Set();
+    if(m.ready){
+      for(const row of missedTopicRows(data,m))if(row.missed.length>=MIN_TOPIC_MISSES)weak.add(row.id);
+      const rated=rows.filter(row=>firstTry(row).enough).sort((a,b)=>a.rate-b.rate||b.answered-a.answered||a.id.localeCompare(b.id,'en',{numeric:true}));
+      for(const row of rated.slice(0,Math.ceil(rated.length/4)))weak.add(row.id);
+    }
+    const weakIds=new Set(rows.filter(row=>weak.has(row.id)).flatMap(row=>row.list.map(q=>q.id)));
+    return {answered,weakIds,weakTopics:[...weak]};
   }
   const rankedWeak=(data,m)=>topicRows(data,m).filter(r=>r.answered>=MIN_WEAK&&r.rate<.8);
   const untriedTopics=(data,m)=>topicRows(data,m).filter(r=>r.answered<MIN_WEAK);
@@ -303,5 +316,5 @@ window.HazzardStats=(()=>{
   }
   async function chapter(chapter,evidence){try{const lib=window.HazzardHomeSummary?await HazzardStudyHome.libraryStats():await files().then(stats=>({stats,law:stats.collections?.israeliLawEthics?.ids||null,articles:stats.collections?.suppliedArticles?.ids||null})),m=model(lib.stats);if(!m.ready)return 'record unavailable';const r=chapterMeasure(chapter,evidence,m,lib.law,lib.articles);return count(r,r.total);}catch{return 'record unavailable';}}
   addEventListener('hazzard-saved-change',()=>{const host=document.getElementById('statsViewport');if(!active||!host)return;try{const saved=M().readSaved();for(const b of host.querySelectorAll('[data-revision="topics"]')){const on=!!saved.topics[b.dataset.revisionIds]?.saved;b.textContent=on?'\u2605':'\u2606';b.setAttribute('aria-label',on?'Topic saved':'Save topic');b.title=on?'Topic saved':'Save topic';b.setAttribute('aria-pressed',String(on));}}catch{}});
-  return {get active(){return active;},open,close,captureState,restoreState,chapter,firstTry,MIN_FIRST_TRY,chapterMeasure,flaggedInChapter,files,snapshot,model,officialCoverage,officialMissedIds,week,weakDrillURL,missedTopics,rankChapters,cramOrder,headline};
+  return {get active(){return active;},open,close,captureState,restoreState,chapter,firstTry,MIN_FIRST_TRY,MIN_TOPIC_MISSES,chapterMeasure,flaggedInChapter,files,snapshot,model,officialCoverage,officialMissedIds,week,weakDrillURL,missedTopics,todayDrawTopics,rankChapters,cramOrder,headline};
 })();
