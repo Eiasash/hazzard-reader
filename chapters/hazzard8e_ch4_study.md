@@ -222,12 +222,12 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 | **GDS > 13** | High depressive symptoms cutoff (tracks disability more than age) | — |
 | 65 years | Traditional pension age; WHAS I cohort minimum | — |
 | 40–50 years | Global nadir of life satisfaction and peak depressed mood | — |
-| 13% → 16% → 29% | Depression (GDS > 13) rises from moderate IADL to ADL-assisted disability | — |
-| 19% → 17% → 14% | Depression (GDS > 13) in disabled women ages 65–74, 75–84, 85+ | — |
-| 76% | Sense of life purpose preserved despite severe disability | — |
+| 13% → 16% → 29% | High depressive symptoms (GDS > 13) in disabled older women (WHAS-I): moderate IADL → ADL no help → ADL help | — |
+| 19% → 17% → 14% | High depressive symptoms (GDS > 13) in disabled women (WHAS-I) ages 65–74, 75–84, 85+ | — |
+| 76% (72% with ADL help) | Satisfaction with life meaning and purpose in disabled older women (WHAS-I) across age groups | — |
 | 71% → 47% | Feeling overjoyed declines from ages 18–29 to 70+ | — |
 | 47% → 30% | Fearfulness declines from ages 18–29 to 70+ | — |
-| 24-hour | Continuous care or advanced technology threshold favoring skilled nursing | — |
+| 24-hour | Continuous care or advanced medical technology level where skilled nursing may be cost-effective vs home care | — |
 
 <p class="section-sources">Sources: <a href="?chapter=4#p65">Hazzard pp. 65–80</a></p>
 

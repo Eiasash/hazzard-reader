@@ -281,9 +281,9 @@ Post-traumatic seizure disorder develops in about **17%** of patients with brain
 | GCS 13–15 | Mild TBI severity cutoff (also grade by LOC and amnesia) | — |
 | GCS 9–12 | Moderate TBI severity cutoff | — |
 | GCS 3–8 | Severe TBI severity cutoff | — |
-| LOC ≤ 1 h | TBI associated with cortical Lewy bodies | — |
-| LOC > 1 h | TBI associated with microinfarcts and Parkinson disease | — |
-| > 8 years | Contact-sport exposure best predicting neocortical Lewy body disease | — |
+| LOC ≤ 1 h | TBI associated with cortical Lewy bodies (in one pooled cohort; Hazzard prints < 1 h) | — |
+| LOC > 1 h | TBI associated with microinfarcts (ROSMAP/ACT pooled study) and, in the ACT cohort, Parkinson disease | — |
+| > 8 years | Contact-sport exposure threshold best predicting neocortical Lewy body disease (pooled analysis) | — |
 | ≥ 1 lesion | Perivascular neuronal p-tau at sulcal depth required for CTE | — |
 | McKee I–II (< 5/10) | Mild CTE neuropathologic stage | — |
 | McKee III–IV (≥ 5/10) | Severe CTE stage; stage III adds medial temporal spread | — |

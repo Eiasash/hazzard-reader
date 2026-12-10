@@ -312,15 +312,15 @@ In Israel, 91.6% of older adults are satisfied with their home and 88.6% with th
 | Number | What it means | Asked? |
 | :--- | :--- | :--- |
 | 7-day supply | Emergency medications, health supplies, food, water; verify electric backup power | — |
-| ≤1 time/week | Social contact outside home; distinguish subjective loneliness from living alone | — |
+| ≤1 time/week | Infrequent social contact outside home; distinguish subjective loneliness from living alone | — |
 | 5 strategies | Cognitive protection: exercise, diabetes control, smoking cessation, hypertension, hearing | — |
 | 4 checks | Appraise surveys: eligible population, exact wording, time window, denominator | — |
 | 3 categories, 9 forms | Everyday ageism scope; never dismiss new symptoms as normal aging | — |
 | 25%–50% | Estimated undiagnosed dementia rate in developed countries | — |
 | 95% | Care-dependent older adults receiving care at home (Israel) | — |
-| 2.5x | ED visits per 1,000 aged 85+ vs 65–74 (1,046.8 vs 419) | — |
-| 5.7% | Older adults forgoing medications due to cost (Israel) | — |
-| 26.6% | Feel lonely occasionally or often (32.2% women vs 19.9% men) | — |
+| ~2.5x | ED visits per 1,000 aged 85+ vs 65–74 (1,046.8 vs 419.0; Israel) | — |
+| 5.7% | Adults 65+ needing medications who forwent them due to cost in past year (Israel) | — |
+| 26.6% | Adults 65+ feeling lonely occasionally or often (32.2% women vs 19.9% men; Israel) | — |
 
 <p class="section-sources">Sources: <a href="?chapter=21#p287">Hazzard pp. 287–300</a></p>
 

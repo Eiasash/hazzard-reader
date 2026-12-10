@@ -258,13 +258,13 @@ Over 50% of nursing aides report being hit by a resident in the past year. Assau
 
 | Number | What it means | Asked? |
 |---|---|---|
-| ≥ 24 h | Minimum inpatient admission for suspected elder neglect | 2026 |
+| ≥ 24 h | Minimum inpatient admission for suspected elder mistreatment needing hospitalization (or immediate alternative protection) | 2026 |
 | ≥ 18 years | Minimum age defining adult family or co-resident responsible person | 2026, 2023 |
 | Up to 10% | Yearly elder mistreatment prevalence in community older adults | — |
-| ~50% | Mistreatment prevalence among older adults with dementia | — |
-| 1 in 24 | Estimated proportion of mistreatment cases reaching authorities | — |
+| Nearly 50% | Caregiver mistreatment prevalence in dementia (multiple smaller studies) | — |
+| As few as 1 in 24 | Estimated proportion of mistreatment cases identified by authorities | — |
 | 3× | Mortality risk multiplier associated with elder mistreatment | — |
-| > 5 cm | Typical abuse bruise size (face, lateral right arm, posterior torso) | — |
+| > 5 cm | Bruises more often large (> 5 cm) in physical abuse (face, lateral right arm, posterior torso; one study) | — |
 | 22% vs 3% | Left cheek or zygoma injury: abuse versus accidental fall | — |
 | 15% vs 0% | Neck injury frequency: abuse versus accidental fall | — |
 | 6% vs 0% | Ear injury frequency: abuse versus accidental fall | — |

@@ -352,17 +352,17 @@ Effective follow-up across every setting tests one practical outcome. Clinicians
 | 24 hours | Hospice nursing access in LTC (not 1:1 bedside care) | — |
 | >75 years | Age when poverty risk rises (women, rural, marginalized groups) | — |
 | >60 years | Migration age adding work-history, institutional, and language barriers | — |
-| ~75% | Family caregivers who are women | — |
-| 40% | Family caregivers feeling forced to quit work | — |
+| ~75% | Family caregivers of terminally ill patients who are women | — |
+| ~40% | Primary caregivers in end-stage cancer feeling forced to quit work | — |
 | 15.7% (age 60+) | Past-year community elder abuse prevalence (~1 in 6) | — |
 | 11.6% / 6.8% | Elder abuse subtypes: psychological (11.6%) and financial (6.8%) | — |
 | 4.2% / 2.6% / 0.9% | Elder abuse: neglect (4.2%), physical (2.6%), sexual (0.9%) | — |
 | ~7% (>65 years) | Dementia prevalence; high cognitive reserve can mask decline | — |
-| 5% (up to 44%) | Depression overall (5%); homebound or isolated older adults (44%) | — |
+| 5% (up to 44%) | Depression overall (5%); up to 44% in some homebound or socially isolated older adults | — |
 | ~5% | Anxiety prevalence; high comorbidity with depression | — |
 | ~4% | Substance use disorders; rising alcohol and prescription misuse | — |
-| ~1% (>40 years) | Schizophrenia prevalence; rarely newly diagnosed after age 40 | — |
-| <1% | Bipolar I/II prevalence; high suicide risk in untreated older men | — |
+| ~1% / >40 years | Schizophrenia prevalence (~1%); initial diagnosis is rare after age 40 | — |
+| <1% | Bipolar I/II prevalence; high suicide risk in older men, especially if untreated | — |
 
 <p class="section-sources">Sources: <a href="?chapter=20#p281">Hazzard pp. 281–285</a></p>
 

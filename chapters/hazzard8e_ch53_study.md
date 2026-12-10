@@ -410,7 +410,7 @@ FIM outperforms the Barthel and Katz indices in responsiveness and shows high in
 
 - **No helper (6–7):** **7** = complete timely independence; **6** = modified independence (assistive device, extra time, or safety concern).
 - **Helper needed (1–5):** **5** = supervision/setup only (or independent household walk 15 m / 4–8 stairs); **4** = ≥75% effort (minimal contact); **3** = 50%–74% (moderate); **2** = 25%–49% (maximal); **1** = <25% (total).
-- **Exam traps:** FIM records the **lowest performance across shifts** — mandatory night fall supervision caps an independent walker at **5**, walking **<46 m or <12 stairs** caps locomotion at **2**, and one nighttime spill drops bladder to **1**.
+- **Exam traps:** FIM records the **lowest performance across shifts** — mandatory night fall supervision caps an independent walker at **5**, needing assistance for **<46 m or <12 stairs** caps locomotion at **2** (independent household mobility scores **5**), and one nighttime spill requiring total staff cleanup drops bladder to **1** (one spill alone scores **5**).
 
 FIM records the lowest performance across shifts, creating important scoring traps. Mandatory nighttime supervision under fall-reduction policies artificially caps independent walkers at level 5.
 
@@ -432,14 +432,14 @@ Advancing past level 2 requires walking 46 m or climbing 12 to 14 stairs. Level 
 | Venous thromboembolism prophylaxis | 21–31 d, counted from surgery date | [p. 801](?chapter=53#p801) · 2024 |
 | Domain recovery sequence | ~4 mo mood, upper-limb activities of daily living (ADL), cognition; ~9 mo gait/balance; ~1 yr lower-limb ADL, instrumental ADL (IADL), social | [p. 800](?chapter=53#p800) · 2024 |
 | Postfracture depression | May persist up to 6 mo; often resolves ≤2 mo | [p. 799](?chapter=53#p799), [p. 801](?chapter=53#p801) · 2024, 2022 |
-| Operative timing | Target ≤48 h (walker users remain candidates); ≤24 h linked to lower death (observational) | [p. 795](?chapter=53#p795) (Bhandari) · 2022, 2020 |
-| FIM scoring | 18 items (13 motor 13–91, 5 cognitive 5–35); 1–7/item (18–126); care burden | [p. 800](?chapter=53#p800) (Cournan) · 2021 |
+| Operative timing | Target ≤48 h (walker users remain candidates); ≤24 h linked to lower death (observational) | [p. 795](?chapter=53#p795), [p. 797](?chapter=53#p797) (Bhandari) · 2022, 2020 |
+| FIM scoring | 18 items (13 motor 13–91, 5 cognitive 5–35); 1–7/item (18–126); care burden | Cournan 2011 · 2021 |
 | Mobilization & catheter | Mobilize day 0 or by postoperative day 1; remove urinary catheter morning after | [p. 797](?chapter=53#p797) · 2020 |
 | 1-yr mortality by sex | ~18% women vs 36% men (peaks first few months) | [p. 793](?chapter=53#p793) · 2020 |
 | Subtrochanteric zone | ≤5 cm below lesser trochanter; fix with intramedullary nail | [p. 794](?chapter=53#p794) · 2020 |
 | Epidemiology | Mean age 82 yr; 25%–30% men | [p. 793](?chapter=53#p793) |
 | Lifetime fracture risk | Age 85 yr: ~19% women, ~12% men; 90 yr: 30% women, 20% men | [p. 793](?chapter=53#p793) |
-| Excess & cause-specific death | 9 extra deaths/100 women (4 yr); ~4× cardiac, ~3× stroke and chronic obstructive pulmonary disease; men higher sepsis/pneumonia (2 yr) | [p. 794](?chapter=53#p794) |
+| Excess & cause-specific death | 9 extra deaths/100 women (4 yr); ~4× cardiac, ~3× stroke and chronic obstructive pulmonary disease; men higher sepsis/pneumonia (2 yr, one study) | [p. 794](?chapter=53#p794) |
 | Occult fracture rule | Walking never excludes nondisplaced fracture (may progress); magnetic resonance imaging if radiographs negative (more sensitive than computed tomography) | [p. 794](?chapter=53#p794) |
 | Fracture site split | ~50% femoral neck (intracapsular), ~50% intertrochanteric (extracapsular) | [p. 794](?chapter=53#p794) |
 | Delirium & consult | Up to 60% post-repair; proactive consult cuts overall 1/3 (severe 1/2 in one study) | [p. 795](?chapter=53#p795) |
@@ -452,7 +452,7 @@ Advancing past level 2 requires walking 46 m or climbing 12 to 14 stairs. Level 
 | 1-yr mobility & plateau | Up to 50% (previously independent) need cane/walker; 10× nursing-facility risk; plateau 6 mo in most | [p. 801](?chapter=53#p801) |
 | Comorbidities & age >85 yr | >75% have ≥4 chronic illnesses; >85 yr: longer stay, worse lower-limb recovery, more pain/long-term care | [p. 801](?chapter=53#p801) |
 | Stage II+ pressure ulcers | ~5% within 21 d | [p. 801](?chapter=53#p801) |
-| FIM locomotion cutoffs | >2 needs ≈46 m (150 ft) or 12–14 stairs; level 5 household ≥15 m (50 ft) or 6–8 steps | [p. 800](?chapter=53#p800) (Cournan) |
+| FIM locomotion cutoffs | >2 (with helper) needs ≈46 m (150 ft) or 12–14 stairs; level 5 household ≥15 m (50 ft) or 4–6 stairs | Cournan 2011 / FIM manual |
 | Inpatient orthopedic rehab | ≥14 d minimum (shortening needs functional rationale; non–weight bearing qualifies) | MoH 4/2009 |
 
 <p class="section-sources">Sources: <a href="?chapter=53#p793">Hazzard p. 793</a> · <a href="?chapter=53#p794">p. 794</a> · <a href="?chapter=53#p795">p. 795</a> · <a href="?chapter=53#p796">p. 796</a> · <a href="?chapter=53#p797">p. 797</a> · <a href="?chapter=53#p798">p. 798</a> · <a href="?chapter=53#p799">p. 799</a> · <a href="?chapter=53#p800">p. 800</a> · <a href="?chapter=53#p801">p. 801</a> · Bhandari 2017 · American Society of Regional Anesthesia and Pain Medicine (ASRA) 2018/2026 · Cournan 2011 · Israeli Ministry of Health (MoH) 4/2009</p>

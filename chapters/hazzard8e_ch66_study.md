@@ -402,16 +402,16 @@ Avoid unmonitored calorie restriction in frail or undernourished older adults. *
 | ≤20 mg/day | Max citalopram dose over age 65 (stop if QTc >500 ms) | 2020 |
 | ≥12 months | Minimum bereavement duration for prolonged grief disorder in adults | — |
 | ≤1 week | Maximum reassessment interval and prescription supply during suicidal ideation | — |
-| 50% (half dose) | Starting SSRI or SNRI dose in late-life anxiety | — |
+| 50% (half dose) | General starting SSRI or SNRI dose in late-life anxiety vs younger-adult dose | — |
 | 10 mg/day | Escitalopram dose ceiling in older adults | — |
-| 2–4 weeks | Expected onset delay for buspirone in generalized anxiety | — |
-| 25%–50% | Starting antipsychotic dose in dementia vs younger-adult dose | — |
+| 2–4 weeks | Time buspirone generally requires for maximal efficacy in generalized anxiety | — |
+| 25%–50% | Starting antipsychotic dose in older adults (any condition) vs younger-adult dose | — |
 | ≥3 nights/week, ≥3 months | DSM-5 frequency and duration cutoff for insomnia disorder | — |
 | 19:00–21:00 | Evening bright-light timing for advanced sleep phase | — |
 | AHI ≥5/h (or ≥15/h) | Obstructive sleep apnea cutoff: with symptoms (≥5) or without (≥15) | — |
 | ≥15/h | Periodic limb movement disorder diagnostic threshold | — |
 | Ferritin ≤75 ng/mL | Iron replacement threshold in restless legs syndrome (or TSAT <20%) | — |
-| Up to 34% | Behavioral hospital admissions from undetected medical illness (exclude delirium first) | — |
+| Up to 34% | Behavioral hospital admissions to which undetected medical illness may contribute (exclude delirium first) | — |
 
 <p class="section-sources">Sources: <a href="?chapter=66#p1022">Hazzard pp. 1022–1041</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a99db0fa2bd1efb781390683">Asked 1x · 2020</a></p>

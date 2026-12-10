@@ -240,7 +240,7 @@ Match the drug to pain severity, prior opioid exposure, and organ function. Star
 
 ![Table 68-6: Commonly prescribed oral opioid pain medications and starting doses (p. 1061)](hazzard8e_ch68_table68-6_p1061.webp)
 
-**Exam trap:** avoid fixed acetaminophen combinations or transdermal fentanyl in opioid-naive adults. If a patient already takes acetaminophen, add single-agent immediate-release oxycodone for severe pain. Fentanyl patches require 1 week of established tolerance to prevent fatal hypoventilation. Tolerance means at least 60 mg/day oral morphine, 30 mg/day oral oxycodone, or 8 mg/day oral hydromorphone.
+**Exam trap:** avoid transdermal fentanyl (and extended-release opioids) in opioid-naive adults, and avoid fixed acetaminophen combinations when already taking acetaminophen. If a patient already takes acetaminophen, add single-agent immediate-release oxycodone for severe pain. Fentanyl patches require 1 week of established tolerance to prevent fatal hypoventilation. Tolerance means at least 60 mg/day oral morphine, 30 mg/day oral oxycodone, or 8 mg/day oral hydromorphone.
 
 > Current practice (not the book): Below creatinine clearance 30 mL/min, extend immediate-release tramadol to every 12 hours. Maximum is 200 mg/day. Avoid extended-release tramadol and monitor sodium for hyponatremia.
 
@@ -477,7 +477,7 @@ no: Match procedure to degenerative pain generator: consider lumbar ESI for radi
 | Carbamazepine, oxcarbazepine | 200–400 mg 2×/day (max 1,200); 150–300 mg 2×/day (max 2,400 mg/day) | [p. 1063](?chapter=68#p1063) · 2024 |
 | Gabapentin, pregabalin | Gabapentin 100 mg bedtime, up to 900 mg 3×/day; pregabalin 25 mg bedtime, up to 75 mg 3×/day; renal contraindication printed; avoid concurrent opioids | [p. 1063](?chapter=68#p1063) · 2020 |
 | Capsaicin 0.075% cream | Thin film up to 4×/day | [p. 1064](?chapter=68#p1064) · 2020 |
-| Pain duration | Acute approx. ≤3 mo; chronic >3 mo; high-impact: 6 mo daily limitation | [p. 1055](?chapter=68#p1055) |
+| Pain duration | Acute approx. ≤3 mo; chronic >3 mo; high-impact: 6 mo most/every-day limitation | [p. 1055](?chapter=68#p1055) |
 | Chronic pain burden | Estimated 25%–75% (higher in care homes); 60%–70% multisite; >60% multiple types | [p. 1055](?chapter=68#p1055) |
 | Neuropathic & OA burden | Neuropathic 7%–10% overall; arthritis/chronic joint pain 60% (≥65 yr) | [p. 1056](?chapter=68#p1056), [p. 1066](?chapter=68#p1066) |
 | Vertebral fractures | Estimated 40%–50% (>80 yr); 5× repeat risk; 25% from falls; T12–L3 | [p. 1066](?chapter=68#p1066) |
@@ -485,12 +485,12 @@ no: Match procedure to degenerative pain generator: consider lumbar ESI for radi
 | Opioid follow-up, MME | Reassess 1–4 wk, then every 3 mo; weigh >50, avoid >90 MME/day | [p. 1060](?chapter=68#p1060) |
 | Codeine, tramadol | Codeine 15–60 mg every 4 h (max 360 mg/day); tramadol 25–50 mg every 4–6 h (max 300 mg/day) | [p. 1061](?chapter=68#p1061) |
 | Strong IR/ER opioids | Morphine IR 10 mg, tapentadol 50 mg (every 4–6 h); hydromorphone IR 1–2 mg (every 3–4 h); methadone 2.5–10 mg/day; avoid ER if naive | [p. 1061](?chapter=68#p1061) |
-| Buprenorphine | 75–150 mcg buccal 2×/day (max 900 mcg); 5 mcg/h patch every 7 d (max 20 mcg/h); 0.3 mg IV/IM every 6 h | [p. 1061](?chapter=68#p1061) |
+| Buprenorphine | 75–150 mcg buccal 2×/day (max 900 mcg 2×/day); 5 mcg/h patch every 7 d (max 20 mcg/h); 0.3 mg IV/IM every 6 h | [p. 1061](?chapter=68#p1061) |
 | Post-op CO₂ monitoring | First 24 h in high-risk opioid patients (O₂ may mask hypoventilation) | [p. 1062](?chapter=68#p1062) |
 | Oral NSAIDs | Ibuprofen ≤2,400, naproxen ≤1,000, diclofenac ≤150–200 mg/day; meloxicam 7.5–15 mg/day; nabumetone 1,000 mg 1–2×/day; celecoxib 100–200 mg 2×/day | [p. 1063](?chapter=68#p1063) |
 | Topical & avoided NSAIDs | Topical diclofenac 1% gel 2–4 g ≤4×/day; **avoid** indomethacin and ketorolac | [p. 1063](?chapter=68#p1063) |
 | Venlafaxine | 37.5–75 mg/day; 4-wk taper; avoid after falls/fractures | [p. 1063](?chapter=68#p1063) |
-| Benzodiazepines | Clonazepam 0.5 mg bedtime; diazepam 2–2.5 mg ≤2×/day; >30 d may cause dependence; avoid concurrent opioids | [p. 1064](?chapter=68#p1064), [p. 1065](?chapter=68#p1065) |
+| Benzodiazepines | Clonazepam 0.5 mg bedtime; diazepam 2–2.5 mg ≤2×/day; >30 d daily may cause dependence; avoid concurrent opioids | [p. 1064](?chapter=68#p1064), [p. 1065](?chapter=68#p1065) |
 | Muscle relaxants | Baclofen 5–10 mg ≤3×/day; tizanidine 2–4 mg ≤4×/day; **avoid** cyclobenzaprine, methocarbamol, metaxalone | [p. 1064](?chapter=68#p1064) |
 | Topical lidocaine | 3%–5% cream, 2% mucosal, 1.8%–5% patch | [p. 1064](?chapter=68#p1064) |
 | Spine procedures | 80% facet or sacroiliac block relief supports denervation; height loss >66% contraindicates vertebroplasty/kyphoplasty | [p. 1066](?chapter=68#p1066) |

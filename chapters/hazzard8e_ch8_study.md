@@ -377,15 +377,15 @@ Monitor progress via CGA team or primary care (p. 130) -> Reevaluate and revise 
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| CFS grade 6 | Moderate frailty: outside, housekeeping, bathing, minimal dressing help | 2026 |
-| > 9.5 yr | Biennial mammography cost-effective life expectancy threshold | 2024 |
+| CFS grade 6 | Moderate frailty: all outside, housekeeping, bathing; may need minimal dressing help | 2026 |
+| ≥ 9.5 yr | Biennial mammography cost-effective life expectancy threshold (modeling studies) | 2024 |
 | < 10 / > 10 yr | Breast/colorectal screening: avoid < 10 yr, offer > 10 yr | 2024 |
-| > 65 yr | Cancer age cutoff requiring geriatric assessment after staging | 2022 |
-| 6 m; 20/40 | Snellen vision screen at 6 m; fail at 20/40 | — |
+| > 65 yr | Cancer age cutoff recommended for geriatric assessment after staging | 2022 |
+| 6 m; 20/40 | Snellen vision screen at 6 m (with glasses); fail if unable to read all 20/40 letters | — |
 | 40 dB (1, 2 kHz) | AudioScope 3 hearing screen fail; refer for audiometry | — |
 | > 4% in 1 yr | Weight loss threshold requiring evaluation | — |
-| 5% / 30 d; 10% / 180 d | Nursing-home weight change requiring evaluation | — |
-| ≥ 6 d/yr | Urinary leakage frequency screening positive for continence | — |
+| ≥ 5% / 30 d; ≥ 10% / 180 d | Nursing-home weight loss or gain triggering malnutrition evaluation | — |
+| ≥ 6 d/yr | Urinary leakage frequency screening positive for incontinence | — |
 | ≥ 2 falls/yr | Annual fall count best predicting future injury | — |
 | ≥ 12 sec | Timed Up and Go fall-risk cutoff (World Falls: > 15 sec) | — |
 | < 0.8 m/s | Gait speed (> 13 s per 10 m) raising fall risk | — |

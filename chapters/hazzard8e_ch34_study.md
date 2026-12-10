@@ -319,8 +319,8 @@ Improved hearing supports immediate communication, safety, and participation reg
 | ≥80 dB PTA4 | WHO profound or complete hearing loss (better ear) | — |
 | PTA4 ≥60 dB; <60% sentence | Cochlear implant candidacy (or poorer-ear sentence score) | — |
 | 500–750 Hz | Vowel frequencies, preserved longer than high-frequency consonants | — |
-| 85 dB (8 h); 100 dB (15 min); 140 dB (<1 s) | Safe noise limits (conversation is 50–60 dB) | — |
-| 44% (60s); 66% (70s); 90% (>80 yr) | Presbycusis prevalence by age; ~25% have mixed pathology | — |
+| 85 dB (8 h); 100 dB (≤15 min); 140 dB (<1 s) | Safe noise limits (85, 100 dB); hearing deficit at 140 dB (conversation 50–60 dB) | — |
+| ~44% (60s); 66% (70s); 90% (>80 yr) | Significant hearing loss prevalence by age; ~25% may have mixed pathology | — |
 | 10%–30% | Eligible older adults who continue wearing hearing aids | — |
 
 <p class="section-sources">Sources: <a href="?chapter=34#p489">Hazzard pp. 489–501</a></p>

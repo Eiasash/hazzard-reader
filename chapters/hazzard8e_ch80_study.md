@@ -195,17 +195,17 @@ Although healthy lung function declines with age, targeted measures slow acceler
 | --- | --- | --- |
 | > 60 years | Age when IPF becomes more common | 2026, 2025, 2021 |
 | 50% at 3–5 years | Estimated IPF survival from diagnosis | 2026 |
-| 90% SpO2 | Room-air hypoxemia in IPF presentation | 2021 |
+| 90% SpO2 | Example room-air hypoxemia in advanced IPF presentation | 2021 |
 | 25–30 mL/year | Normal FEV1 decline from age 35–40 | — |
 | Up to 60 mL/year | Normal FEV1 decline after age 70 | — |
-| 100 to 89 mm Hg | Normal PaO2 fall from ages 18–24 to ≥ 65 | — |
-| ≥ 5% FVC or ≥ 10% DLCO | 1-year drop defining progressive pulmonary fibrosis | — |
-| ≥ 15 hours/day | Home oxygen target for hypoxic IPF | — |
+| 100 to 89 mm Hg | Mean normal PaO2 fall from ages 18–24 to ≥ 65 | — |
+| ≥ 5% FVC or ≥ 10% DLCO | 1-year absolute % predicted drop (physiological criterion; ≥ 2 of 3 criteria define non-IPF PPF) | — |
+| ≥ 15 hours/day | Home oxygen target for ILD/IPF with severe chronic resting hypoxemia | — |
 | ~62% | Diarrhea rate with nintedanib | — |
 | 9% | Photosensitivity rate with pirfenidone | — |
 | 18 mg twice daily | Nerandomilast dose for IPF | — |
-| ≥ 65 years (≥ 18 lung disease) | PCV20 vaccination age threshold | — |
-| ≥ 60 years (18–59 if COPD) | RSV vaccination discussion age threshold | — |
+| ≥ 65 years (≥ 18 lung disease) | PCV20 vaccination age threshold (Israel) | — |
+| ≥ 60 years (18–59 if COPD) | RSV vaccination discussion age threshold (Israel) | — |
 
 <p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard pp. 1229–1233</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d8222a690714331a4dd2ad76,mcq-b51ad3fe1826ffb8741047b1,mcq-86b262840f3c7de29023078e,mcq-e2505429368dfde81cea15ac,mcq-122d9fc74517c768b3d882c2,mcq-5687d58f50abb0a5affaee3d,mcq-72e3ae0b41e7da23ee8ad9df,mcq-91b98ca785a73e91ef64d8b4">Asked 8x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>

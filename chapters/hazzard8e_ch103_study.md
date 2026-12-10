@@ -411,22 +411,22 @@ Conversely, if widespread pain settles while one movement stays restricted, retu
 | Number | What it means | Asked? |
 | :--- | :--- | :--- |
 | ≥30% | Target pain reduction alongside improved 20-item FIQ function score | — |
-| 20 min, 2–3×/wk | Aerobic exercise regimen; only strongly recommended therapy | — |
+| 20 min, 2–3×/wk | Aerobic exercise regimen; exercise is only "strong for" therapy (EULAR) | — |
 | ≥3 mo | Minimum widespread pain duration required across diagnostic criteria | — |
 | ≥11/18 | ACR 1990 tender-point cutoff (sensitivity 88.4%, specificity 81.1%) | — |
 | WPI ≥7 + SS ≥5 | 2016 diagnostic cutoff (or WPI 4–6 + SS ≥9; ≥4/5 regions) | — |
 | Total ≥13 | 2010/2011 WPI+SS cutoff (96.6% sensitivity, 91.8% specificity) | — |
 | ≥6/9 regions | AAPT 2019 pain-site cutoff plus moderate-to-severe sleep/fatigue | — |
-| ≥30 mg/day | Prednisone equivalent threshold causing steroid myopathy (must exclude) | — |
+| ≥30 mg/day | High-dose prednisone equivalent linked to toxic steroid myopathy (exclude) | — |
 | 20–60 mg/day | Duloxetine dose (start 30 mg × 1 wk; avoid CrCl <30 mL/min) | — |
 | ≤50% q1–2 wk | Recommended duloxetine taper rate when discontinuing | — |
-| 100–200 mg/day | Milnacipran target (12.5→50 mg BID); halve at CrCl 5–29 mL/min | — |
+| 100–200 mg/day | Milnacipran target (12.5 mg/day→50 mg BID); halve at CrCl 5–29 mL/min | — |
 | 75–100 mg/day | Venlafaxine dose (reduce 25%–50% at CrCl 30–89 mL/min) | — |
-| ≤20 mg/day | Citalopram maximum dose above age 65 yr (QT risk) | — |
+| ≤20 mg/day | Citalopram maximum dose above age 60 yr (QT risk) | — |
 | 150–300 mg/day | Pregabalin target (max 450 mg/day; reduce at CrCl <60 mL/min) | — |
 | 100–600 mg/day | Gabapentin dose (max 1800 mg/day; reduce at CrCl <60 mL/min) | — |
-| 300 mg BID | Gabapentin dose for neuropathic MPS with cervical spondylosis | — |
-| 50–100 mg q6h | Tramadol PRN; max 300 mg/day (>75 yr), 200 mg/day (CrCl <30) | — |
+| 300 mg BID | Example low-dose gabapentin (anecdotal) for cervical-spondylosis neuropathic MPS | — |
+| 50–100 mg q6h | Tramadol IR PRN; max 300 mg/day (>75 yr), q12h max 200 mg/day (CrCl <30 mL/min) | — |
 | 10–50 mg nightly | TCA (e.g. nortriptyline) dose; avoid in older adults (Beers) | — |
 | QTc >500 ms | TCA toxicity threshold (or rise ≥60 ms; alert >10–20 ms) | — |
 | ~4 kg | Firm palpation force over piriformis, TFL, paralumbar trigger points | — |

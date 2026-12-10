@@ -524,7 +524,7 @@ Sleep disturbances | 40% | p. 1263
 | ICS pneumonia risk | 1.2–1.6-fold higher risk (highest with frailty, low BMI, high dose) | [p. 1254](?chapter=81#p1254) · 2024 |
 | Daily LTOT (complicated) | PaO₂ ≤59 mm Hg or SpO₂ ≤89% with heart failure, cor pulmonale, pulmonary hypertension, or hematocrit >55% | [p. 1256](?chapter=81#p1256) · 2023 |
 | ICS bone loss & deposition | Accelerated bone loss/fracture >1000 µg/day fluticasone-equivalent; 60%–90% oropharyngeal | [p. 1253](?chapter=81#p1253) · 2023 |
-| Textbook pneumococcal schedule | PCV13 (>65 yr or high-risk) + PPSV23 once (never every 5 yr) | [p. 1256](?chapter=81#p1256) · 2023 |
+| Textbook pneumococcal schedule | PCV13 (>65 yr or high-risk) + PPSV23 (all COPD or current smokers) | [p. 1256](?chapter=81#p1256) · 2023 |
 | Cognitive screen & nebulizer | MMSE <24, failed pentagons, or EXIT-25 ≥15; command failure + caregiver → nebulizer | [p. 1248](?chapter=81#p1248) · 2023, 2020 |
 | DPI flow & deposition | PIF >45 L/min (10%–40% lung, up to 80% oropharyngeal) | [p. 1255](?chapter=81#p1255) · 2023 |
 | Pulmonary rehab post-flare | ≤90 d post-hospitalization links to survival gain; >70 yr benefit equally | [p. 1258](?chapter=81#p1258) · 2020 |
@@ -538,7 +538,7 @@ Sleep disturbances | 40% | p. 1263
 | Phenotype & AAT cutoffs | Flares ≥2/yr; overlap ≥10 pack-yr; eosinophils >200–300/µL; suspect AAT ≤45 yr, treat <11 µmol/L (≥18 yr) | [p. 1246](?chapter=81#p1246) |
 | Inhaler adherence & delivery | Nonadherence 50%–60%; lung delivery: SMI 40%–60%, DPI 10%–40%, pMDI 10%–20% | [p. 1255](?chapter=81#p1255) |
 | ICS add-on & LABA/LAMA watch | Add ICS ≥300/µL (nearly 40% eosinophilic; >2 flares/yr survival benefit); cardiac watch 30 d | [p. 1253](?chapter=81#p1253) |
-| ICS stop & roflumilast criteria | Consider stopping ICS <300 (<100/µL) or >1 yr flare-free; roflumilast if FEV₁ <50% + bronchitis | [p. 1254](?chapter=81#p1254) |
+| ICS stop & roflumilast criteria | Consider stopping ICS <300 (<100/µL) or >1 yr flare-free; roflumilast if FEV₁ <50% + bronchitis + prior flares | [p. 1254](?chapter=81#p1254) |
 
 <p class="section-sources">Sources: <a href="?chapter=81#p1235">Hazzard pp. 1235–1264</a>, <a href="?chapter=81#book-table-81-5">Tables 81-5</a>, <a href="?chapter=81#book-table-81-7">81-7</a>, <a href="?chapter=81#book-table-81-10">81-10</a>, <a href="?chapter=81#book-table-81-11">81-11</a>, <a href="?chapter=81#book-table-81-13">81-13</a>, <a href="?chapter=81#book-table-81-14">81-14</a>, <a href="?chapter=81#book-figure-81-2">Figure 81-2</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e53fe32921107e7f9d4490f5,mcq-1f85de60d97070cafa120390,mcq-5db8763148c6144657ed06fc,mcq-d70f2a703a025f91d3f9a0c2,mcq-f94957c688e051f74a5dd7d3,mcq-765f7737231c2578f2a85a38,mcq-8a61d27740b818d564cb66db,mcq-6a3a4989b7a53b19593f44a7,mcq-0a8fce186272773039f15df2,mcq-18741c7ea62219890efeda8a,mcq-26e8f15baa3a145e21c8d533,mcq-ad9a121e09ed2474df94ccb9,mcq-9e6331f91eab9337062372ca,mcq-1d7675d40164e88332093c6a">Asked 14x · 2026, 2025, 2024, 2023, 2021, 2020</a></p>

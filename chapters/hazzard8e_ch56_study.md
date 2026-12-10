@@ -422,13 +422,13 @@ Pair CSF Aβ and tau with amyloid PET to track progression while remembering tot
 | --- | --- | --- |
 | +2% | Anterior hippocampal volume gain with aerobic exercise | 2020 |
 | 1–2 yr | Age-related hippocampal loss reversed by aerobic exercise | 2020 |
-| >60 yr | Age when normal cognitive aging begins (20–60 yr stable) | — |
+| >60 yr | Age when most normal cognitive decline appears to occur (minimal/none at 20–60 yr) | — |
 | 10%–15%/yr | Annual conversion rate from mild cognitive impairment to dementia | — |
-| 85%–90% | CSF Aβ42/Aβ40 sensitivity and specificity for Alzheimer disease | — |
+| ~85%–90% | Mean CSF Aβ42/Aβ40 sensitivity and specificity for Alzheimer disease | — |
 | >40 yr | Age Alzheimer disease pathology develops in Down syndrome | — |
 | ~60 yr | Typical lifespan in Down syndrome (trisomy 21) | — |
 | MMSE 30 | Possible in healthy 80-year-old despite MRI cortical atrophy | — |
-| 5 million/yr | Global new dementia cases per year | — |
+| 5 million/yr | Average global new dementia cases per year | — |
 | >100 million | Projected global dementia cases by 2040 (>20 million in 2000) | — |
 | ~10 yr | Trichothiodystrophy typical lifespan (autosomal recessive) | — |
 | ~10–15 yr | Hutchinson–Gilford progeria typical lifespan (LMNA, autosomal dominant) | — |

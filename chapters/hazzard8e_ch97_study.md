@@ -505,17 +505,17 @@ Proximal tibia and humerus (approx.) | 30% | p. 1541
 | Parathyroidectomy (urine/stones) | 24-h urine calcium >400 mg/24 h or radiographic nephrolithiasis/nephrocalcinosis | [p. 1539](?chapter=97#p1539) · 2025, 2024 |
 | Parathyroidectomy (bone/Ca/renal) | DXA T-score < −2.5 (not −2.1), vertebral fracture, total Ca >1 mg/dL above upper limit, symptoms/preference, or CrCl <60 mL/min | [p. 1539](?chapter=97#p1539) · 2024 |
 | Paget bone pain | Develops in 40% (constant aching worse with weight-bearing and at night; most asymptomatic) | [p. 1541](?chapter=97#p1541) · 2024 |
-| Adrenal sick-day / IM kit | Fever ≥38.6 °C: triple daily hydrocortisone (60 mg/d) for 3 d (seek care if >3 d); 100 mg IM if vomiting/unable orally (annual kit) | [p. 1532](?chapter=97#p1532) · 2023 |
+| Adrenal sick-day / IM kit | Fever ≥38.6 °C: triple daily hydrocortisone (60 mg/d) for 3 d (seek care if >3 d); 100 mg IM if vomiting/unable orally (annual kit) | [p. 1531](?chapter=97#p1531), [p. 1532](?chapter=97#p1532) · 2023 |
 | Adrenal replacement dose | Oral hydrocortisone 15–20 mg/d (20 mg AM, or 15 mg AM + 5 mg lunch; avoid evening) | [p. 1531](?chapter=97#p1531) · 2023 |
 | ACTH stimulation peak | Normal cortisol >18 µg/dL (~500 nmol/L) at 30–60 min (book misprints 18 mg/dL) | [p. 1531](?chapter=97#p1531) · 2023, 2020 |
-| Upper TSH (≥80 y) | Rises to 7–8 mIU/L | [p. 1526](?chapter=97#p1526) |
+| Upper TSH (≥80 y) | Higher (e.g., 7–8 mIU/L) | [p. 1526](?chapter=97#p1526) |
 | Hyperprolactinemia cutoffs | Mild 20–50 ng/mL (repeat 15 min sitting, check TSH/drugs); modest 50–250 (refer); >250 (virtually all large prolactinoma) | [p. 1528](?chapter=97#p1528) |
-| Pituitary incidentaloma / deficit | 10%–20% incidental; ≥1 cm macro: test axes, MRI 1–2 y; hypopituitarism = ≥2 hormones (<0.5/100,000/y) | [p. 1529](?chapter=97#p1529) |
+| Pituitary incidentaloma / deficit | ~10%–20% incidental; ≥1 cm macro: test axes, MRI 1–2 y; hypopituitarism = ≥2 hormones (<0.5/100,000/y) | [p. 1528](?chapter=97#p1528), [p. 1529](?chapter=97#p1529) |
 | SIADH hyponatremia | Usually mild (as low as 130 mmol/L); associated with falls, fractures, cognitive decline, mortality | [p. 1530](?chapter=97#p1530) |
 | Cortisol output & Cushing | Daily output ~10–12 mg/m² (~15–20 mg hydrocortisone); striae >1 cm; fractures with DXA Z-score < −2.0 | [p. 1530](?chapter=97#p1530) |
 | Adrenal insufficiency rate | ~100/100,000 at age ≥65 y (may be higher ≥85 y) | [p. 1531](?chapter=97#p1531) |
 | Adrenal incidentaloma | ~4% of abdominal CT; <10 HU excludes malignancy/pheochromocytoma; >4 cm higher risk; no ≥5 mm growth in ≤12 mo unlikely malignant | [p. 1532](?chapter=97#p1532) |
-| Primary aldosteronism | 5%–10% of hypertension (suspect if ≥3 drugs/hypokalemia); upright ≥2 h, stop spironolactone 4 wk; aldosterone generally >10 ng/dL, renin <1 ng/mL/h (>20 + hypokalemia → surgery consult) | [p. 1533](?chapter=97#p1533) |
+| Primary aldosteronism | 5%–10% of hypertension (suspect if ≥3 drugs/spontaneous hypokalemia); upright ≥2 h, stop spironolactone 4 wk; aldosterone generally >10 ng/dL, renin <1 ng/mL/h (>20 + severe HTN/spontaneous hypokalemia → consider endocrinology consult for possible surgery) | [p. 1532](?chapter=97#p1532), [p. 1533](?chapter=97#p1533) |
 | Pheochromocytoma rate | <5/million/y (appears more common after age 50 y) | [p. 1533](?chapter=97#p1533) |
 | Male hypogonadism diagnosis | Symptoms + low morning testosterone on ≥2 occasions (preferably fasting) | [p. 1533](?chapter=97#p1533) |
 | Testosterone cautions & target | Caution: PSA >4.0 ng/mL, hematocrit >50%, IPSS >19, MI/stroke ≤6 mo; Testosterone Trials <275 → 500–800 ng/dL (1 y) | [p. 1534](?chapter=97#p1534) |

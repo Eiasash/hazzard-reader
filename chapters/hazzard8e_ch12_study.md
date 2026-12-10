@@ -263,9 +263,9 @@ Participating clinics doubled fall-risk and cognitive screening, quadrupled fall
 | Number | What it means | Asked? |
 | :--- | :--- | :--- |
 | 4 elements | Age-Friendly 4Ms: What Matters, Medication, Mentation, Mobility | — |
-| ≥ 65 years | Beers Criteria target age (outside hospice care) | — |
-| eGFR < 60 mL/min | Beers Criteria renal cutoff; avoid baclofen below threshold | — |
-| ≥ 10 medications | High-burden polypharmacy (~20% prevalence); raises delirium risk | — |
+| ≥ 65 years | 2023 Beers Criteria target age (outside hospice and end-of-life care) | — |
+| eGFR < 60 mL/min | 2023 Beers Criteria renal cutoff for baclofen (avoid below threshold) | — |
+| ≥ 10 medications | High-burden polypharmacy (~20% of older adults); polypharmacy is a risk factor for delirium after emergency admission | — |
 | Hours–days | Typical acute onset of delirium (fluctuates daily) | — |
 | 3 times daily (after initial screen) | Inpatient delirium rescreening schedule in Hartford Hospital's ADAPT program | — |
 | Annual | Depression screening interval (or when symptomatic; PHQ-2, PHQ-9, GDS) | — |

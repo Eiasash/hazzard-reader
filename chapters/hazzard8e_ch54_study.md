@@ -250,24 +250,24 @@ Prevent injury and recidivism: use warm-ups, slow progression, flexible time-bas
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| 150–300 min/week | Moderate aerobic target (or 75–150 vigorous); cuts mortality 28% (>60 yr) | — |
+| 150–300 min/week | Moderate aerobic target (or 75–150 vigorous); ≥150 min/wk MVPA associated with 28% lower all-cause mortality (>60 yr) | — |
 | 8–10 exercises, 8–12 reps, ≥2 d/wk | Resistance training target; add balance/strength ≥3 d/wk for age ≥65 | — |
 | ≥2 days/week | Sustained static stretching target; add balance training if mobility-limited | — |
 | RPE 12–14; 15–18 | Borg (6–20) aerobic / resistance targets when HR is blunted | — |
 | ≤1.5 METs | Sedentary behavior threshold (1 MET = 3.5 mL O₂/kg/min) | — |
 | >14 mmol/L (250 mg/dL) | Delay exercise in diabetes if hyperglycemia occurs with ketones | — |
 | <5.0 mmol/L (90 mg/dL) | Give pre-exercise carbohydrate in diabetes to prevent hypoglycemia | — |
-| 24–48 hours | Post-exercise heightened insulin sensitivity; monitor for delayed hypoglycemia | — |
-| SPPB <8 | Mobility-limited cutoff; structured exercise cuts major mobility disability (HR 0.82) | — |
+| 24–48 hours | Sustained insulin sensitivity after vigorous exercise; monitor for delayed hypoglycemia in diabetes | — |
+| SPPB <8 | Lower baseline function in LIFE trial (HR 0.75 vs 0.95 for SPPB 8–9; overall mobility disability HR 0.82, interaction P = 0.19) | — |
 | >20% per decade | Decline in VO₂peak from age 70 onward | — |
-| 30%–40% of peak | Remaining muscle strength by age 80; power declines faster | — |
-| 6%–30% in 3 weeks | VO₂max gain possible in previously sedentary older adults | — |
-| 4–10 mm Hg | Systolic BP reduction from aerobic exercise (resistance adds 1.5–2 mm Hg) | — |
-| 15%–25%; −28% readmissions | Heart failure VO₂max gain and readmission drop (mortality −35%) | — |
-| 1–50 min/week | Resistance exercise dose achieving cardiovascular mortality nadir | — |
-| 7% weight loss | Obesity target; combine diet with exercise to spare lean/bone mass | — |
-| 1%–3% (up to 5%) | Bone mineral density gain from targeted exercise in osteoporosis | — |
-| 30% | Sudden cardiac death risk in active vs sedentary men | — |
+| ~30%–40% of peak | Approximate remaining muscle strength by age 80; power appears to decline even faster | — |
+| 6%–30% (onset ≥3 wk) | Reported VO₂max gain in previously sedentary healthy older adults; significant gains observed in as little as 3 weeks | — |
+| 4–10 mm Hg | Systolic BP reduction from moderate aerobic exercise in stage 1 hypertension (dynamic resistance adds ~1.5–2 mm Hg) | — |
+| 15%–25%; −28% readmissions | CVD VO₂max gain; supervised aerobic training in chronic HF associated with 28% fewer readmissions and 35% lower mortality | — |
+| 1–50 min/week | Resistance exercise dose associated with lowest CVD mortality risk (relationship may be J-shaped) | — |
+| 7% weight loss | Modest DPP weight-loss target with exercise (ages 60–85); combine diet and exercise to attenuate (not fully reverse) lean/bone loss | — |
+| 1%–3% (up to 5%) | Average (and max) BMD gain exercise may achieve in postmenopausal women vs no-exercise controls | — |
+| 30% of sedentary | Overall sudden death risk in active men is only 30% of that in sedentary men | — |
 
 <p class="section-sources">Sources: <a href="?chapter=54#p805">Hazzard pp. 805–814</a></p>
 

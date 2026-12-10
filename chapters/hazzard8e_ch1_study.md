@@ -338,12 +338,12 @@ Several past-exam questions filed under Chapter 1 come from organ-system chapter
 | Number | What it means | Asked? |
 |---|---|---|
 | 15%–20% | Human lifespan variation explained by genetics (only APOE replicates genome-wide) | — |
-| 50–60 years | Delay of major late-life diseases from human longevity alleles | — |
+| ~50–60 years | Delay of major late-life diseases by evolved human genome alleles | — |
 | 11.9% | Calorie restriction in human CALERIE trial; improved cardiometabolic risk | — |
-| 5–10 years | Typical trial duration needed for human anti-aging interventions | — |
-| ~10-fold (age 50) | Survival gain from slowing aging versus curing cancer | — |
+| 5–10 years | Possible follow-up for agents active in already-old adults (disease/marker endpoints; lifespan trials take decades) | — |
+| ~10-fold (age 50) | Projected mean remaining life expectancy gain from rodent-scale aging delay vs eliminating cancer or MI | — |
 | ~100-fold | Increased mesenchymal tumor risk in Werner syndrome | — |
-| 60% intake (~40% gain) | Rodent dietary or methionine restriction lifespan extension; human effect unknown | — |
+| 60% intake (up to ~40% gain) | Rodent caloric/dietary restriction lifespan extension (MR rats also live ~40% longer without calorie cut); human effect unknown | — |
 | ~90% | Cancers with active telomerase | — |
 
 <p class="section-sources">Sources: <a href="?chapter=1#p3">Hazzard pp. 3–21</a></p>

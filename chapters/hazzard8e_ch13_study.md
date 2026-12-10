@@ -295,9 +295,9 @@ Across reforms, passing laws, funding programs, assigning teams, and achieving p
 | ~9× (34 to 305 million) | Adults aged ≥80 in developing countries (2000 to 2050) | — |
 | 1–4 years | Geriatrics training after IM or FM residency | — |
 | 4–5 years | Combined IM and geriatrics training after medical school | — |
-| 2 per 100,000 ≥75 | Royal College of Physicians target geriatrician density | — |
-| 0 of 28 | Low-income countries with geriatrics specialty (63-country survey) | — |
-| 87% (55/63) | Surveyed countries offering certified geriatrics training | — |
+| 2 per 100,000 ≥75 | Proposed consultative geriatrician density criterion cited by Hazzard from RCP (actual RCP 2013 report: 1 WTE per 50,000 total population, ~25 per 100,000 >75) | — |
+| 0 of 28 | Low-income countries represented among respondents (63-country survey) | — |
+| 87% (55/63) | Surveyed countries requiring certified geriatrics training | — |
 | 62% | Surveyed countries requiring a standardized geriatrics exam | — |
 | <1 per 100,000 ≥65 | Geriatrician density in 14 of 63 surveyed countries | — |
 | >100 per 100,000 ≥65 | Geriatrician density in Israel, Argentina, Belgium, Portugal | — |
@@ -308,8 +308,8 @@ Across reforms, passing laws, funding programs, assigning teams, and achieving p
 | 87% / 69% / 55% / 29% | Outpatient clinics: general / dementia / falls / incontinence | — |
 | 98% / 53% | Geriatrician payment: salaried / fee-for-service | — |
 | Age ≥70 years | Germany mandatory geriatrician cutoff for hip fracture | — |
-| Age ≥60 years | Nicaragua Todos con Vos rehabilitation eligibility cutoff | — |
-| Age ≥90 years | Israel home-service care eligibility cutoff | — |
+| Age ≥60 years | Nicaragua Todos con Vos program age cutoff | — |
+| Age ≥90 years | Israel cutoff for paid geriatrician assessment of home-service eligibility (with functional impairment) | — |
 
 <p class="section-sources">Sources: <a href="?chapter=13#p179">Hazzard pp. 179–189</a></p>
 

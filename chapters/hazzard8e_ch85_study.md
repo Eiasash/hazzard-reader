@@ -567,7 +567,7 @@ For bleeding ulcers on low-dose aspirin, clarify the indication. The book resume
 |---|---|---|
 | 76% → 24% | Heartburn drops young to very old in esophagitis | 2021 |
 | 4% → 30% | Vomiting rises with age (anemia 0%–21%, dysphagia 0%–12%) | 2021 |
-| ≥ 1 year | PPI duration raising fracture risk (higher with multiple daily doses) | 2021 |
+| ≥ 1 year | PPI duration associated with increased fracture risk (higher with multiple daily doses) | 2021 |
 | ~2× | *Clostridioides difficile* infection risk with PPI use | 2021 |
 | > 3 cm | Hiatus hernia predicting need for long-term GERD maintenance | — |
 | 78% / 54% | Empiric PPI trial sensitivity/specificity; do endoscopy first in older adults | — |
@@ -577,7 +577,7 @@ For bleeding ulcers on low-dose aspirin, clarify the indication. The book resume
 | 95% vs 33% | 12-month remission continuing vs stopping maintenance PPI at 6 months | — |
 | ≥ 60 yr | Rapid urease sensitivity drops; only 1/3 have typical ulcer pain | — |
 | ≥ 1 month | Minimum wait post-therapy before confirming *H. pylori* eradication | — |
-| ≥ 7 days | Hazzard triple therapy: PPI + clarithromycin 250–500 mg + amoxicillin 1 g | — |
+| ≥ 7 days | Hazzard triple therapy: PPI + clarithromycin 250–500 mg BID + amoxicillin 1 g BID | — |
 | < 15% / < 40% | Local resistance limits: clarithromycin < 15%, metronidazole < 40% | — |
 | NNT = 3 | PPI ulcer prevention with NSAID/aspirin (acute 51%→14%, chronic 37%→2.3%) | — |
 | > 50% | Upper GI bleeding in cirrhosis from nonvariceal sources | — |
