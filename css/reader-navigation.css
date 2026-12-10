@@ -355,7 +355,6 @@ body #mcqViewport .today-complete .practice-result-actions > .primary {
   border-color:var(--primary-blue);background:var(--primary-blue);color:var(--primary-text);
 }
 body #reader #copy .reading-sources>summary {font-weight:600!important}
-body #reader #copy .study-current-practice:not([open]) {margin-block:.3em}
 @media(min-width:900px){
   #readerViewport #readerScroll>#reader.page {width:min(100%,max(62.5vw,800px));max-inline-size:none;margin-inline:auto}
   #readerViewport #reader #copy {width:100%;max-width:none;max-inline-size:none}

@@ -127,10 +127,11 @@ window.HazzardSimulation = (() => {
       if(reviewing)host.scrollTop=0;else restoreResults();
     });
     function rememberResults(){
-      resultPlace={session:read().session?.id,entry:history.state?.hazzardTrail,scroll:host.scrollTop,showAll:!!host.querySelector('.sim-all-chapters[open]'),chapters:[...host.querySelectorAll('.sim-result-chapter[open]')].map(group=>group.dataset.chapter)};
+      resultPlace={session:read().session?.id,entry:history.state?.hazzardTrail,surface:HazzardScreenResume.captureSurface(host)};
     }
     function restoreResults(){
       if(!resultPlace||resultPlace.session!==read().session?.id)return;
+      if(resultPlace.surface){HazzardScreenResume.restoreSurface(host,resultPlace.surface);return;}
       const allChapters=host.querySelector('.sim-all-chapters');
       if(allChapters)allChapters.open=!!resultPlace.showAll;
       for(const group of host.querySelectorAll('.sim-result-chapter'))group.open=resultPlace.chapters.includes(group.dataset.chapter);

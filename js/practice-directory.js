@@ -164,7 +164,7 @@ window.HazzardPracticeDirectory = (() => {
       (!year||q.kind!=='past'||q.t.startsWith(year+'-'))&&
       (!topic||HazzardMCQ.membership(q).map(String).includes(topic)));
   }
-  function mount(host, rows, {chapter, answers, saved, signal}) {
+  function mount(host, rows, {chapter, title:chapterTitle, answers, saved, signal}) {
     const routeKey='questions:'+chapter,params=new URL(location.href).searchParams;
     const prior=HazzardScreenResume.get(routeKey)||history.state?.hazzardDirectory||history.state?.hazzardSnapshot?.mcq?.directory||{};
     const sources=kinds.filter(([key])=>rows.some(q=>q.kind===key));
@@ -172,8 +172,11 @@ window.HazzardPracticeDirectory = (() => {
     let kind=sources.some(([key])=>key===chosen)?chosen:sources[0]?.[0]||'past';
     let term=params.get('term')??prior.term??'',groups=structuredClone(prior.groups||{}),interacted=false;
     const page=element('div','mcq-page practice-directory'),list=element('div');
-    const title=element('h1','practice-sr-title','Chapter questions');
+    const title=element('h1','chapter-content-title',chapterTitle||'Chapter questions');
+    title.dir='auto';
     const search=element('input','directory-search');
+    search.dataset.chapterQuestionSearch='';
+    search.hidden=!term;
     search.type='search';search.autocomplete='off';search.placeholder='Search questions';
     search.setAttribute('aria-label','Search questions');search.dir='auto';search.value=term;
     const types=element('div','directory-types'),status=element('p','directory-count');

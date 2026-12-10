@@ -34,10 +34,10 @@ window.HazzardStudyHome = (() => {
   function readingCounts() {
     if (!readingSource) return null;
     const [chapters, keys] = readingSource(), finished = completedChapters(keys);
-    return [['Book chapters read', /^(?:\d+|law)$/], ['Summaries and articles read', /^(?:\d+s|laws|articles)$/]].map(([label, pattern]) => {
-      const entries = chapters.filter(c => pattern.test(c.number));
-      return {label, read: finished ? entries.filter(c => finished.has(String(c.number))).length : null, total: entries.length};
-    });
+    const entries = chapters.filter(c => /^(?:\d+|law)$/.test(c.number)).map(c => String(c.number));
+    return [['Book chapters read', ''], ['Summaries read', 's']].map(([label, suffix]) => ({
+      label, read: finished ? entries.filter(id => finished.has(id + suffix)).length : null, total: entries.length
+    }));
   }
 
   function watchDay(today, chapters, keys) {
@@ -118,17 +118,20 @@ window.HazzardStudyHome = (() => {
       for(const button of element('desk').querySelectorAll('[data-home-experienced]'))button.hidden=tried===0;
       const measure=model.measure(coverage.current),accuracy=HazzardStats.firstTry(measure);
       card.hidden=!total;
-      card.querySelector('.home-ring').hidden=!accuracy.enough;
       if(!card.hidden){
         meter('homeRead',reading?.[0].read,reading?.[0].total);
         meter('homeStudied',reading?.[1].read,reading?.[1].total);
         meter('homeAnswered',answered,total);
         const accuracyLabel=element('homeFirstTry');
-        accuracyLabel.textContent=accuracy.percent+'%';
+        accuracyLabel.textContent=accuracy.enough?accuracy.percent+'%':'–';
         const caption=card.querySelector('.home-ring>span');
-        caption.replaceChildren('Right first time',document.createElement('small'));
-        caption.lastElementChild.textContent=measure.clean+' of '+measure.answered+' answered';
-        element('homeArc').setAttribute('stroke-dasharray',accuracy.percent+' 100');
+        caption.textContent='Right first time';
+        if(accuracy.enough){
+          const count=document.createElement('small');
+          count.textContent=measure.clean+' of '+measure.answered+' answered';
+          caption.append(count);
+        }
+        element('homeArc').setAttribute('stroke-dasharray',(accuracy.enough?accuracy.percent:0)+' 100');
         const completed=(reading||[]).filter(row=>Number.isInteger(row.read)&&row.total>0)
           .map(row=>row.read+' of '+row.total+' '+row.label.toLowerCase());
         card.setAttribute('aria-label',['Progress: '+answered+' of '+total.toLocaleString('en-GB')+' exam questions',

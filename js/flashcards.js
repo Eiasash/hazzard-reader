@@ -183,7 +183,7 @@ window.HazzardFlashcards = (() => {
   function saveSession() {
     if (!session) return;
     const cardId = session.ids[session.position] || null;
-    const snapshot = {...session, cardId, scrollTop: pane?.scrollTop || 0};
+    const snapshot = {...session, cardId, ...HazzardScreenResume.captureSurface(pane,{scrollOnly:true})};
     if(!dailyRoute())rememberDeck(snapshot);
     const url = new URL(location.href);
     if (url.searchParams.get('tab') === 'flashcards') {
@@ -444,7 +444,9 @@ window.HazzardFlashcards = (() => {
         position, revealed: !!next.revealed};
       saveSession();
       render(true);
-      if (Number.isFinite(next.scrollTop)) requestAnimationFrame(() => { if (pane && isShowing()) pane.scrollTop = next.scrollTop; });
+      if (Number.isFinite(next.scrollTop)) requestAnimationFrame(() => {
+        if (isShowing()) HazzardScreenResume.restoreSurface(pane,next);
+      });
     } catch (error) {
       if (request !== currentRequest || !isShowing()) return;
       element('flashcardCount').textContent = '';

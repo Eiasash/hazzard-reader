@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v602",
+      "date": "2026-12-10",
+      "changes": [
+        "Chapters show one full title and put Ham's notes, Israeli context and Book quirks in Summary."
+      ]
+    },
+    {
       "version": "v601",
       "date": "2026-12-10",
       "changes": [

@@ -1532,8 +1532,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           HazzardPracticeDirectory.addStems(candidates,chapterData?.directoryStems);
           if(lifetime.signal.aborted)return;
           if(browsing){
-            loaded=true;host.classList.add('is-directory');onHeader?.(bankMode?'Questions':null,false);
-               directoryRemember=HazzardPracticeDirectory.mount(host,candidates,{chapter,answers,saved:readSaved(),signal:lifetime.signal});
+            loaded=true;host.classList.add('is-directory');onHeader?.(bankMode?'Questions':null,candidates.length>0);
+               directoryRemember=HazzardPracticeDirectory.mount(host,candidates,{chapter,title:chapterTitles[chapter]||document.getElementById('chapterHeaderTitle')?.textContent,answers,saved:readSaved(),signal:lifetime.signal});
             search.restore();return;
           }
           if(params.get('term'))await HazzardPracticeDirectory.prepareSearch(candidates,params.get('term'));
