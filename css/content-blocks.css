@@ -84,6 +84,7 @@ body #reader #copy :is([data-content-block="how-to-read"] + :is(ul,ol),.study-gr
   padding:.1em .8em .6em;padding-inline-start:2em;
 }
 body #mcqViewport .mistake-trap p {margin:0;font:inherit}
+.content-note {margin-inline:0}
 body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#tableViewer)
   :is(a.reading-asked,a.reading-related-exams,.exam-evidence>.exam-count-toggle) {
   display:inline-flex;align-items:center;background:none;color:var(--muted)!important;border:0;

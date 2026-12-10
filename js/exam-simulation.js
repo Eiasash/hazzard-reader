@@ -242,7 +242,12 @@ window.HazzardSimulation = (() => {
         if(resultPlace&&resultPlace.session===v.session?.id){reviewing=history.state?.hazzardExamReview===resultPlace.session;setup=false;}
         render();search.restore();
         await Promise.all([...host.querySelectorAll('img')].map(img=>img.decode().catch(()=>{})));
-        requestAnimationFrame(()=>{if(resume&&!linkedResult)host.scrollTop=place.scroll;restoringPlace=false;remember();});
+        requestAnimationFrame(()=>{
+          if(lifetime.signal.aborted)return;
+          if(renderedResult&&!reviewing&&resultPlace?.session===renderedResult.simulationResult)restoreResults();
+          else if(resume&&!linkedResult)host.scrollTop=place.scroll;
+          restoringPlace=false;remember();
+        });
       }catch(e){error=HazzardHealth.plain(e,'The exam simulation could not be opened. Reload the reader and try again.');host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page"><p role="alert">'+esc(error)+'</p><button data-sim="load">Try again</button></div>';}
     }
     const search=HazzardQuestionSearch.mount({host,allowAll:false,
@@ -257,7 +262,16 @@ window.HazzardSimulation = (() => {
       const log=HazzardMCQ.rawValue(HazzardMCQ.LOG_KEY,HazzardMCQ.validLog,HazzardMCQ.emptyLog);
       for(const [id,events] of Object.entries(log.items))if(events.some(e=>e[4]==='answer'&&!e[5]))add(id);
       return [...new Set(all.filter(q=>q.kind==='past'&&sittingOK(q.t)).map(q=>q.t))].map(sitting=>{const ids=basicIds(sitting);return {sitting,count:all.filter(q=>(ids?ids.includes(q.id):q.t===sitting)&&answered.has(q.id)).length};}).sort((a,b)=>a.count-b.count||b.sitting.localeCompare(a.sitting));}
-    function historyHTML(v){const entries=orderedResults(v.history);return entries.length?'<details class="sim-history"><summary>Result history ('+entries.length+')</summary><ul>'+entries.map(([id,r])=>'<li><strong>'+esc(label(r.sitting))+'</strong><br>'+esc(date(r.at))+' · '+resultLabel(r,v.session?.id===id?v.session:null)+' · '+elapsed(r.timeMs)+'</li>').join('')+'</ul></details>':'';}
+    function historyHTML(v){
+      const entries=orderedResults(v.history);
+      if(!entries.length)return '';
+      const title='Result history ('+entries.length+')';
+      const open=renderedResult&&!reviewing&&resultPlace?.session===renderedResult.simulationResult&&
+        resultPlace.surface?.details?.[title]===true;
+      return '<details class="sim-history"'+(open?' open':'')+'><summary>'+title+'</summary><ul>'+
+        entries.map(([id,r])=>'<li><strong>'+esc(label(r.sitting))+'</strong><br>'+esc(date(r.at))+' · '+
+          resultLabel(r,v.session?.id===id?v.session:null)+' · '+elapsed(r.timeMs)+'</li>').join('')+'</ul></details>';
+    }
     function setupHTML(v){
       if(selectedSitting){
         return '<form class="exam-start-card" data-sim-start><h2>'+esc(label(selectedSitting))+'</h2>'+

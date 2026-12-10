@@ -120,7 +120,6 @@ async function buildChapterElement(chapter,yieldSteps=false,readerPage=false){
   if(!entry)throw Error('Chapter unavailable');
   const [text,layout]=await Promise.all([loadChapterText(entry),entry.textLayout?readingJSON(entry.textLayout):null,
     HazzardLoadScript('js/image-dimensions.js')]);
-  if(/^~~~(?:flow|chart)\b|^```(?:flow|chart)\b/m.test(text))HazzardLoadScript('js/study-diagrams.js').catch(()=>{});
   let html=HazzardChapterContent.renderMarkdown(text,id,window.HazzardChapterImages);
   // The browser's lazy-load lookahead can fetch an entire Ham's gallery before
   // the reader sees it. Only start its plates when they enter the actual viewport.
@@ -5377,7 +5376,7 @@ function chapterNavigation(){
   const findLabel=mcq?.active?'Find questions':'Find on this page';
   $('#findToggle').setAttribute('aria-label',findLabel);$('#findToggle').title=findLabel;
   title.disabled=!chapter||!!copy.dataset.notLoaded;
-   if(!chapter){delete title.dataset.panel;title.setAttribute('aria-label',title.title);return;}
+   if(!chapter||harrison){delete title.dataset.panel;title.setAttribute('aria-label',title.title);return;}
    delete title.dataset.panel;title.disabled=true;title.setAttribute('aria-label',title.title);
   const study=base==='law'?'laws':base==='articles'?'articles':base+'s',isStudy=cid==='articles'||cid!==base;
   const viaPractice=base==='articles'&&new URLSearchParams(location.search).get('via')==='practice';
@@ -6143,9 +6142,6 @@ if(unplacedRanges.length||highlightHistory.length){
   unplacedRanges=unplacedRanges.filter(item=>!recover(item,'ranges'));
   highlightHistory=highlightHistory.filter(item=>!recover(item,'marks'));
   updateStorageNotice();
-}
-if(copy.querySelector('pre>code:is(.language-flow,.language-chart)')){
-  await HazzardLoadScript('js/study-diagrams.js');HazzardDiagrams.mount(copy);
 }
 installTableViewer();
 if(copy.querySelector('[data-point]'))syncPointBadges(copy);
@@ -7198,6 +7194,10 @@ async function loadArticle(id,force,isCurrent,superseded){
   if(cached&&!reusable)evictCachedArticle(id);
   const readingRoute=/^(?:\d+s?|laws?|articles)$/.test(id)&&(!manifestLoaded||manifestChapters.some(c=>String(c.number)===id||String(c.number)===id.replace(/s$/,'')));
   let articleRequest=reusable?cached.copy:null;
+  const harrisonPage=/^H\d+s$/.test(id)&&manifestChapters.some(ch=>String(ch.number)===id);
+  if(!articleRequest&&harrisonPage){
+    articleRequest=loadReadingModules().then(()=>chapterArticle(id,true));
+  }
   if(!articleRequest&&readingRoute){
     const entry=manifestChapters.find(chapter=>String(chapter.number)===id);
     if(entry){
@@ -7351,6 +7351,21 @@ async function loadArticle(id,force,isCurrent,superseded){
 }
 function loadReadingModules(){
   return Promise.all(['marked.min','reader-markdown','study-page','reading-layout','memory-aids','flashcards'].map(name=>HazzardLoadScript('js/'+name+'.js')));
+}
+const nearbyDiagrams=new IntersectionObserver(entries=>{
+  for(const {target,isIntersecting} of entries){
+    if(!isIntersecting)continue;
+    nearbyDiagrams.unobserve(target);
+    HazzardLoadScript('js/study-diagrams.js').then(()=>{
+      if(copy.contains(target))HazzardDiagrams.mount(target);
+    }).catch(()=>{/* The original text remains available if the diagram cannot be drawn. */});
+  }
+},{root:readerScroll,rootMargin:'800px 0px'});
+function watchChapterDiagrams(){
+  nearbyDiagrams.disconnect();
+  for(const code of copy.querySelectorAll('pre>code:is(.language-flow,.language-chart)')){
+    if(!code.closest('.study-diagram'))nearbyDiagrams.observe(code.parentElement);
+  }
 }
 // Display the chapter's own summary units in either view. Only a reader tap saves a preference.
 const HazzardRevisionFocus=window.HazzardRevisionFocus=(()=>{
@@ -7553,6 +7568,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
   if(queuedOpen){const next=queuedOpen;queuedOpen=null;openPanel(next.name,next.trigger);}
   if(!isCurrent())return;
   activeURL=url.href;HazzardEvidence.backControl($('#readerViewport'));syncTabs();syncMarkingUI();viewport();
+  if(!opensOnHome&&!stats&&currentMode!=='questions')watchChapterDiagrams();
   if(state?.hazzardTabReturn){
     restoreTabViewport(state.hazzardTabReturn);
     const current={...history.state};delete current.hazzardTabReturn;history.replaceState(current,'');
