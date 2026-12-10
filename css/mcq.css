@@ -354,6 +354,9 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 
 /* Questions share one reading column and keep a 48px action target in both themes. */
 #mcqViewport.question-run :is(.mcq-options .mcq-option,.mcq-actions>button,.sim-actions>button){min-block-size:48px!important}
+@media (hover:hover) and (pointer:fine) {
+  #mcqViewport.question-run :is(.mcq-option,.mcq-actions>button,.sim-actions>button):disabled {pointer-events:none}
+}
 #mcqViewport.question-run .mcq-option-row:has(>.mcq-cross:not([hidden])){gap:8px;border:0;border-radius:0;background:none;box-shadow:none}
 #mcqViewport.question-run .mcq-option-row:has(>.mcq-cross:not([hidden]))>.mcq-option{border:1px solid var(--control);border-radius:8px;background:var(--surface)}
 #mcqViewport.question-run .mcq-option-row>.mcq-cross:not([hidden]){display:grid;place-items:center;flex:0 0 44px;inline-size:44px;min-inline-size:44px!important;block-size:48px;min-block-size:48px!important;align-self:center;border:0;border-radius:8px;color:var(--muted);background:transparent}
