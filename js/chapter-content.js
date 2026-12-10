@@ -830,7 +830,7 @@ function markTraps(root){
     if(el.querySelector('p,li')||el.closest('summary,.mistake-trap,.mcq-option-explanation,'+generatedSelector))continue;
     if(blockLead(el.textContent)?.kind!=='trap')continue;
     const box=el.parentElement?.matches('blockquote,.note')&&el.parentElement.childElementCount===1?el.parentElement:el;
-    // A trap inside a note box is already set apart.
+    // A trap inside a note box is already set apart (a How-to-read list: css/content-blocks.css).
     if(box.parentElement?.closest('.note,blockquote,.reader-guidance,.mistake-trap,[data-content-block="how-to-read"],[data-study-group="traps"]'))continue;
     box.classList.add('mistake-trap');
     if(!box.hasAttribute('dir'))box.dir=textDir(el.textContent);

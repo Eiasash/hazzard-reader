@@ -75,8 +75,8 @@ body:has(#mcqViewport.asked-practice:not([hidden])) #chapterHeader .chapter-head
   }
   #chapterHeader .chapter-switch .ic {flex:none;margin:0}
 }
- #reader #copy .study-flashcards,#reader #copy .reading-switch,#readerSectionStrip,
-#reader #copy #chapter-notes,#panel [data-pane=contents]>.rows {display:none!important}
+ #reader #copy .study-flashcards,
+#reader #copy #chapter-notes,#panel [data-pane=contents]>.rows{display:none!important}
 #reader .reading-byline:empty {display:none}
 #reader #copy details.reading-sources {display:block}
 :is(#reader,#panel) details.reading-sources>summary,.flash-mode>summary {
@@ -113,7 +113,6 @@ body #panel[open][data-primary=true] .settings-controls {
   body #panel[open][data-primary=true] .settings-controls {grid-template-columns:minmax(0,1fr);gap:3px}
   #panel .settings-controls .settings-label:not(:first-child) {margin-block-start:4px}
 }
-body #panel #notebookChapterList .nb-chapter-preview,body #panel #notebookChapterList .nb-chapter-open {display:none}
 body #panel #notebookChapterList .nb-chapter-summary {display:flex;gap:10px;align-items:center}
 body #panel #notebookChapterList .nb-chapter-summary .nb-counts {margin-inline-start:auto;text-align:end}
 .nb-chapter-summary>strong {flex:1}
@@ -317,11 +316,10 @@ body #mcqViewport :is(.question-topline,.review-session:has(.review-progress)) {
 body #mcqViewport .review-progress {margin:0;align-items:center}
 body #mcqViewport .mcq-question-tools button {display:inline-flex;gap:4px;align-items:center}
 body #mcqViewport .mcq-option-explanation :is(h3,h4,strong) {text-indent:0}
- .sitting-row,.test-pool-row {display:flex;align-items:center;gap:10px;width:100%;
+ .sitting-row{display:flex;align-items:center;gap:10px;width:100%;
   min-height:48px;padding:9px;text-align:start;color:var(--ink);background:var(--surface);border:0;border-bottom:1px solid var(--rule)}
- .sitting-row small,.test-pool-row small {margin-inline-start:auto;color:var(--muted)}
- .test-pool-row:hover,.sitting-row:hover{background:var(--accent-soft)}
-.sitting-row .ic,.test-pool-row .ic {color:var(--accent)}
+ .sitting-row small{margin-inline-start:auto;color:var(--muted)}.sitting-row:hover{background:var(--accent-soft)}
+.sitting-row .ic{color:var(--accent)}
 #mcqViewport .sitting-row {
   box-sizing:border-box;min-height:44px;gap:8px;margin-block:0 6px;padding:6px 10px;
   border:1px solid var(--rule);border-radius:8px;
@@ -348,24 +346,12 @@ body #mcqViewport .mcq-option-explanation :is(h3,h4,strong) {text-indent:0}
   position:sticky;top:-1rem;z-index:1;background:var(--surface);padding-block:4px;
 }
 #mcqViewport .sim-duration summary {border:0;box-shadow:none}
-#mcqViewport .mock-builder .test-pool-list {
-  margin-block:8px 12px;border:1px solid var(--rule);border-radius:12px;background:var(--surface);overflow:hidden;
-}
-#mcqViewport .mock-builder .test-pool-row {
-  min-height:52px;padding:8px 12px;border:0;border-radius:0;background:transparent;
-}
-#mcqViewport .mock-builder .test-pool-row+.test-pool-row {border-block-start:1px solid var(--rule)}
-#mcqViewport .mock-builder .test-pool-row:hover {background:var(--accent-soft)}
 body #mcqViewport .mock-builder :is(.test-chips button,.test-outline) {
   display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;
   padding:6px 12px;border:1px solid var(--control);border-radius:6px;
   background:var(--surface);color:var(--ink);font:600 var(--type-label)/1.3 var(--ui);text-align:center;
 }
-body #mcqViewport .mock-builder .test-chips button[aria-pressed=true] {border-color:var(--accent)}
 body #mcqViewport .mock-builder .test-outline {color:var(--accent)}
-#mcqViewport .mock-builder .test-skip {display:flex;align-items:center;gap:10px;min-height:44px;cursor:pointer}
-#mcqViewport .mock-builder .test-skip input {width:18px;height:18px;margin:0;flex:none;accent-color:var(--accent)}
-#mcqViewport .mock-builder .mock-extra > .mcq-multi {margin-block-start:12px}
 
 #mcqViewport .today-complete {margin-block:0;padding:12px}
 #mcqViewport .today-complete h2 {margin-block:0 8px}

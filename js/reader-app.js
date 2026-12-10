@@ -7772,8 +7772,6 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
           HazzardDrugs.flush(copy);
           scrollReadingTo(activeSnap.drugs.scrollTop);
           requestAnimationFrame(()=>scrollReadingTo(activeSnap.drugs.scrollTop));
-        }else if(!launchParams.get('drug')&&!panelName&&readerScroll.scrollTop===0){
-          $('#drugSearch')?.focus({preventScroll:true});
         }
       }
     }
