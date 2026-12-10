@@ -191,11 +191,14 @@ window.HazzardMCQ = (() => {
   }
   function todaySession(entry=history.state?.todaySession,day=HazzardReview.day()){
     const saved=readCursors().today;
-    if(saved?.day===day&&saved.run)return saved;
-    return entry?.day===day?entry:saved?.day===day?saved:null;
+    return saved?.day===day?saved:entry?.day===day?entry:null;
   }
   function resetReviewBatch(session){
     return {scope:'today',day:session.day,ids:session.dueIds,position:0,answers:{}};
+  }
+  function dailyReviewBatch(items,session=todaySession(null)){
+    const batch=session?.run?resetReviewBatch(session):HazzardReview.todayBatch(items,false,false);
+    return batch.extra?{...batch,ids:[],position:0,extra:false}:batch;
   }
   function revisionMessage(message){
     revisionNotice=message;
@@ -1321,9 +1324,12 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       return chosen.get(group) === q.id;
     });
   }
-  function shuffledBank(list,seed,law){
+  function seededRandom(seed){
     let state=seed>>>0;
-    const random=()=>{state=(state+0x6D2B79F5)>>>0;let n=state;n=Math.imul(n^(n>>>15),n|1);n^=n+Math.imul(n^(n>>>7),n|61);return ((n^(n>>>14))>>>0)/4294967296;};
+    return ()=>{state=(state+0x6D2B79F5)>>>0;let n=state;n=Math.imul(n^(n>>>15),n|1);n^=n+Math.imul(n^(n>>>7),n|61);return ((n^(n>>>14))>>>0)/4294967296;};
+  }
+  function shuffledBank(list,seed,law){
+    const random=seededRandom(seed);
     const tier=q=>Number(generated(q))*2+(law&&q.kind!=='past'?1:0),result=[];
     for(const group of [0,1,2,3]){
       const pool=list.filter(q=>tier(q)===group);
@@ -1342,6 +1348,34 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     }
     return result;
   }
+  function drawTodayNew(candidates,count,day,run,{answered,weakIds},weakSlots=Math.round(count/2)){
+    let seed=2166136261;
+    for(const c of day+':'+(run||'daily'))seed=Math.imul(seed^c.charCodeAt(0),16777619);
+    const random=seededRandom(seed),selected=[],picked=new Map();
+    const take=(pool,n)=>{
+      const groups=new Map();
+      for(const q of pool){
+        const group=groups.get(q.topic)||[];
+        group.push(q);groups.set(q.topic,group);
+      }
+      while(n>0&&groups.size){
+        const weights=[...groups.keys()].map(topic=>({topic,weight:1/(1+(answered[topic]||0)+2*(picked.get(topic)||0))}));
+        let ticket=random()*weights.reduce((sum,row)=>sum+row.weight,0);
+        const {topic}=weights.find(row=>(ticket-=row.weight)<0)||weights.at(-1);
+        const group=groups.get(topic);
+        selected.push(group.splice(Math.floor(random()*group.length),1)[0]);
+        picked.set(topic,(picked.get(topic)||0)+1);
+        if(!group.length)groups.delete(topic);
+        n--;
+      }
+    };
+    const weak=candidates.filter(q=>weakIds.has(currentId(q.id)));
+    take(weak,Math.min(weakSlots,count));
+    take(candidates.filter(q=>!weakIds.has(currentId(q.id))),count-selected.length);
+    const chosen=new Set(selected);
+    take(weak.filter(q=>!chosen.has(q)),count-selected.length);
+    return shuffledBank(selected,seed,false).map(q=>currentId(q.id));
+  }
   let initialReloadURL=performance.getEntriesByType('navigation')[0]?.type==='reload'?location.href:null;
     function todayQuestions(items,batch,session=history.state?.todaySession){
     const byId=new Map(items.map(q=>[currentId(q.id),q]));
@@ -1356,13 +1390,16 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     const newAttempt='today:new:'+(run?run+':':'');
     const reviewAttempt='today:review:'+(run?run+':':'');
     const oldNew=new Set((oldSession?.newIds||[]).map(currentId));
+    const earlier=new Set((oldSession?.earlierNewIds||[]).map(currentId));
     const matchesMinute=(answer,minute)=>answer?.checked&&Math.floor(answer.at/60000)===minute;
     const log=rawValue(LOG_KEY,validLog,emptyLog);
     for(const [rawId,entries] of Object.entries(log.items)){
       const id=currentId(rawId);
       for(const entry of entries){
-        if(entry[5]||entry[4]!=='answer')continue;
+        if(entry[4]!=='answer')continue;
+        if(entry[5]&&oldNew.has(id))continue; // An undone answer can stay in its current set.
         attempted.add(id);
+        if(entry[5])continue;
         if(HazzardReview.day(entry[0]*60000)!==batch.day)continue;
         if(entry[3].startsWith(newAttempt))ownedNew.add(id);
         else if(entry[3].startsWith(reviewAttempt)||batch.extra&&entry[3].startsWith('today:bonus:'))ownedDue.add(id);
@@ -1381,21 +1418,32 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     const dueIds=dueOrder.filter(id=>include.has(id));
     const candidates=items.filter(q=>{
       const id=currentId(q.id);
-      return q.kind==='past'&&available(q)&&!alreadyDue.has(id)&&!include.has(id)&&!attempted.has(id)&&!HazzardChanged.priorAnswer(q,answers[id])?.checked;
+      return q.kind==='past'&&available(q)&&!alreadyDue.has(id)&&!include.has(id)&&!earlier.has(id)&&!attempted.has(id)&&!answers[id]?.checked;
     });
     const newCount=run?oldSession.size-dueIds.length:10;
     return {byId,answers,available,candidates,quota:batch.extra?0:Math.max(0,newCount-ownedNew.size),ownedNew:batch.extra?new Set():ownedNew,ownedDue:completedDue,outside,answered,dueIds,pendingDue};
   }
-  function todaySummary(items,entry=history.state?.todaySession){
-     const session=todaySession(entry);
-     const savedBatch=session?.run?resetReviewBatch(session):HazzardReview.todayBatch(items),batch=savedBatch.extra?{...savedBatch,ids:[],extra:false}:savedBatch;
-     const daily=todayQuestions(items,batch,session);
-    const left=daily.pendingDue.length+Math.min(daily.quota,daily.candidates.length);
-    const mistakeIds=HazzardReview.todaysMistakes(items);
-    const missedPast=mistakeIds.filter(id=>daily.byId.get(currentId(id))?.kind==='past').length;
-    return {left,answered:daily.answered,outsideAnswered:daily.outside.size,mistakeIds,missedPast,missedBook:mistakeIds.length-missedPast};
+  let todayCatalog,todayProgressStamp,todayProgressValue;
+  function publishTodayProgress(items=todayCatalog){
+    if(!items)return null;
+    const keys=[CURSORS_KEY,KEY,LOG_KEY,BAD_KEY,SETTINGS_KEY,HazzardReview.KEY];
+    const stamp=[HazzardReview.day(),...keys.map(key=>localStorage.getItem(key))];
+    if(items!==todayCatalog||!todayProgressStamp||stamp.some((value,i)=>value!==todayProgressStamp[i])){
+      // Every surface uses the device's run and the current grades, independent of its history entry.
+      const session=todaySession(null,stamp[0]),batch=dailyReviewBatch(items,session);
+      const daily=todayQuestions(items,batch,session);
+      const due=new Set(daily.dueIds);
+      const ownedNew=[...daily.ownedNew].filter(id=>!due.has(id)&&daily.available(daily.byId.get(id)));
+      const checked=(id,answer)=>HazzardChanged.priorAnswer(daily.byId.get(id),answer)?.checked===true;
+      const done=ownedNew.filter(id=>checked(id,daily.answers[id])).length+
+        daily.dueIds.filter(id=>daily.ownedDue.has(id)&&checked(id,batch.answers[id]?.checked?batch.answers[id]:daily.answers[id])).length;
+      const total=due.size+ownedNew.length+Math.min(daily.quota,daily.candidates.length);
+      todayProgressValue={day:stamp[0],done,total,left:total-done,answered:daily.answered};
+      todayCatalog=items;todayProgressStamp=stamp;
+    }
+    dispatchEvent(new CustomEvent('hazzard-today-progress',{detail:todayProgressValue}));
+    return todayProgressValue;
   }
-  function todayLeft(items,session){return todaySummary(items,session).left;}
   function questionNotes(host,listen){
     let dirty=null,timer,editing=null;
     function html(q,requested=false){
@@ -1486,12 +1534,12 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     readFlags,readPaper,readPracticePlace,readSaved,readSettings,readStore,readSystem,rememberPractice,
     removeLog,retired,revealAnswerMark,revisionButtons,revisionStatus,rich,rollbackAnswer,savedContent,
     sessionURL,shuffle,shuffledBank,sourceLabel,sourceLinkLabel,sourceTitle,standoutHidden,stemHTML,
-    summaryPassage,testAnswerCount,testEligible,CURSORS_KEY,todaySession,resetReviewBatch,todayQuestions,topicChoicesOf,topicName,validLog,validTestLength,
+    summaryPassage,testAnswerCount,testEligible,CURSORS_KEY,todaySession,resetReviewBatch,dailyReviewBatch,todayQuestions,drawTodayNew,publishTodayProgress,topicChoicesOf,topicName,validLog,validTestLength,
     validView,writeCursor,
     get activeTrack(){return activeTrack;},set activeTrack(value){activeTrack=value;},
     get initialReloadURL(){return initialReloadURL;},set initialReloadURL(value){initialReloadURL=value;}
   };
-  return {topicName,questionNotes,sourceLinkLabel,summaryPassage,chapterLabel,crossHint,answerOverview,todayLeft,todaySummary,CURSORS_KEY,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,track,sessionURL,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,revisionButtons,revisionStatus,mountQuestionControls,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,excluded,standoutHidden,standoutCount,EXCLUDED_NOTE,rich,stemHTML,questionImageHTML,membership,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,loadIndex,preload,mount};
+  return {topicName,questionNotes,sourceLinkLabel,summaryPassage,chapterLabel,crossHint,answerOverview,publishTodayProgress,CURSORS_KEY,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,track,sessionURL,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,revisionButtons,revisionStatus,mountQuestionControls,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,excluded,standoutHidden,standoutCount,EXCLUDED_NOTE,rich,stemHTML,questionImageHTML,membership,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,loadIndex,preload,mount};
 })();
 
 /* Answer-key anchors share the reader's range renderer and toolbar. Chapter
