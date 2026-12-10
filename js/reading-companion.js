@@ -254,7 +254,7 @@ window.HazzardScreenResume = (() => {
     if(value!==null)state[name]=value;
     localStorage.setItem(store,JSON.stringify(Object.fromEntries(Object.entries(state).slice(-limit))));
   }
-  const detailKey=detail=>detail.id||detail.dataset.notebookChapter||detail.dataset.cramChapter||
+  const detailKey=detail=>detail.id||detail.dataset.notebookChapter||detail.dataset.cramChapter||detail.dataset.chapter||
     detail.querySelector(':scope > summary')?.textContent.trim().slice(0,48);
   return {
     get(name,store){return read(store)[name];},
@@ -264,17 +264,19 @@ window.HazzardScreenResume = (() => {
       write(store,name,value,limit);
       return value;
     },
-    captureSurface(host){
+    captureSurface(host,{scrollOnly=false}={}){
       if(!host)return null;
-      return {scrollTop:host.scrollTop,details:Object.fromEntries(
+      const scrollTop=host.scrollTop;
+      if(scrollOnly)return {scrollTop};
+      return {scrollTop,details:Object.fromEntries(
         [...host.querySelectorAll('details')].map(detail=>[detailKey(detail),detail.open]).filter(([id])=>id)
       )};
     },
     restoreSurface(host,snapshot){
       if(!host||!snapshot)return;
-      for(const detail of host.querySelectorAll('details')){
+      if(snapshot.details)for(const detail of host.querySelectorAll('details')){
         const id=detailKey(detail);
-        if(Object.hasOwn(snapshot.details||{},id))detail.open=snapshot.details[id];
+        if(Object.hasOwn(snapshot.details,id))detail.open=snapshot.details[id];
       }
       if(Number.isFinite(snapshot.scrollTop))host.scrollTop=snapshot.scrollTop;
     }

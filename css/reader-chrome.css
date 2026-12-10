@@ -106,11 +106,6 @@ body #reader #copy .chapter-sources>summary {padding-inline-start:20px}
 body #reader #copy details.chapter-sources>summary:not([hidden])::before {
   position:absolute;display:block;margin:0;transform:translateY(-50%) rotate(var(--fold-angle));
 }
-body #reader #copy details.memory-hook>summary:not([hidden])::before {
-  position:absolute;inset-inline-start:auto;inset-inline-end:10px;top:auto;inset-block-end:13px;
-  margin:0;transform:rotate(var(--fold-angle));
-}
-body #reader #copy details.memory-hook>summary:not([hidden]) {padding-inline-end:26px;min-block-size:44px}
 html body #reader #copy.reading-copy [class].reading-source-former:not(.reading-revealed-target),
 html body #tableViewer .reading-source-former:not(.reading-revealed-target) {display:none!important}
 body #reader #copy .reading-page-anchor::before {content:none}
@@ -335,9 +330,6 @@ body:has(#statsViewport:not([hidden])) #fastScroll {display:none}
   position:absolute;inset:0;width:100%;height:100%;border:0;background:none;cursor:zoom-in;
 }
 #mcqViewport .mistake-rule>.open-table:focus-visible {outline:2px solid var(--accent);outline-offset:2px}
-#mcqViewport .mistake-trap {border-block-start:0;border-inline-start:2px solid var(--rule);padding-block:2px}
-#mcqViewport .mistake-trap p {font:400 var(--type-body)/1.45 var(--reading)}
-#mcqViewport .mistake-trap bdi {font-weight:600;color:var(--muted)}
 #mcqViewport .mistake-foot {gap:6px}
 body #mcqViewport .mistake-foot>a.mistake-redo-link {
   justify-self:start;min-block-size:44px!important;padding:4px 10px;border-radius:6px;

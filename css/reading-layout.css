@@ -27,33 +27,18 @@ body #chapterHeader.study-header .chapter-switch,#reader #copy .reading-switch {
 :is(#copy,#cramBody,#revisionCards) .reading-sources {display:inline;margin:0;color:var(--muted);font:400 var(--type-small)/1.6 var(--ui);overflow-wrap:anywhere}
 :is(#copy,#cramBody,#revisionCards) .reading-sources :is(a,span) {display:inline;font:inherit;vertical-align:baseline}
 :is(#copy,#cramBody,#revisionCards) .reading-sources a.source-item {color:var(--accent);text-decoration:underline;text-underline-offset:.15em;min-height:0!important;min-width:0!important;padding:2px 0}
-body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#tableViewer) :is(a.reading-asked,a.reading-related-exams,.exam-evidence>.exam-count-toggle) {
-  display:inline-flex;align-items:center;background:none;color:var(--muted)!important;border:0;
-  padding-inline:4px;min-inline-size:40px!important;min-block-size:40px!important;font:500 var(--type-small)/1.4 var(--ui)!important;
-  text-decoration:underline;text-underline-offset:.16em;
-}
 body :is(#reader #copy,#tableViewer) a.reading-row-asked {margin-inline-start:.35em;vertical-align:middle}
 body #reader #copy[data-reading-book] :is(.exam-page-badge,.exam-missed) {display:none!important}
 body #reader #copy p:has(>.reading-source-former:only-child):not(:has(.reading-revealed-target)) {display:none}
-#copy details:is(.reading-extra,.study-numbers,.study-cram,.study-current-practice),#cramBody details.memory-aids {border:0;border-top:1px solid var(--rule);background:transparent;border-radius:0;margin:1em 0;padding:.3em 0}
 #copy details.study-cram#chapter-cram:not([open]) {display:block!important}
-#copy details.study-current-practice {margin:.4em 0;border:0}
-#copy details.study-current-practice>summary {display:list-item;width:fit-content;min-height:32px!important;background:var(--soft);color:var(--muted);padding:4px 10px;border-radius:8px;font:600 var(--type-small)/1.6 var(--ui)}
-#copy details:is(.reading-extra,.study-cram,.study-numbers)>summary {cursor:pointer;min-height:38px;color:var(--ink);font:600 var(--type-control)/1.5 var(--ui);padding:.25em 0}
-#copy details.reading-extra>summary>h2,#copy details.study-numbers>summary>h2 {display:inline;font:inherit}
 .reading-extra-intro,.reading-byline {color:var(--muted);font:400 var(--type-small)/1.45 var(--ui)}
 #copy .reading-byline {margin:0 0 .85em}
 #copy .reading-byline>p {display:inline;font:inherit;margin:0}
 #copy .reading-number-table,#cramBody .reading-number-table {width:100%;table-layout:auto;border-collapse:collapse;margin:.55em 0;font:400 var(--type-body)/1.45 var(--ui)}
 .reading-number-table th,.reading-number-table td {text-align:start;vertical-align:top;border-bottom:1px solid var(--rule);padding:8px 6px;overflow-wrap:anywhere}
 .reading-number-table th {width:34%;font-weight:600}
-:is(#copy,#cramBody,#revisionCards) .memory-aid {margin:.45em 0;padding:0;border:1px solid var(--rule);border-radius:8px;background:var(--surface);overflow:hidden}
-:is(#copy,#cramBody,#revisionCards) .memory-aid>summary {display:list-item;cursor:pointer;padding:8px 12px;font:600 var(--type-body)/1.4 var(--ui);color:var(--ink)}
-.memory-aid-label {display:block;color:var(--muted);font:400 var(--type-small)/1.4 var(--ui)}
-.memory-hook-body {padding:0 8px 8px}
 #reader #copy :is(.memory-aids-body,.study-cram-body) {padding-inline:0}
 #reader #copy :is(.memory-aid,.memory-hook,.study-cram) {margin-inline:0}
-.memory-hook-body ul {margin:.4em 0;padding-inline-start:1.4em}
 body #reader .chapter-nav.reading-finished {display:flex;flex-wrap:wrap;align-items:center;gap:7px 14px;margin:1.5em 0 .7em;padding:1em 0 .3em;border-block-start:1px solid var(--rule);direction:inherit}
 .reading-finished .reading-end-heading {flex-basis:100%;font:600 var(--type-heading)/1.35 var(--ui);margin:0}
 body #reader .reading-finished :is(.reading-end-link,.reading-toggle) {display:inline-flex;align-items:center;min-height:36px;padding:3px 0;border:0;background:none;color:var(--accent);font:600 var(--type-control)/1.35 var(--ui);text-decoration:none;flex:0 0 auto}
@@ -61,7 +46,6 @@ body #reader .reading-finished .reading-toggle {color:var(--muted);font-weight:4
 #copy .reading-end-test:not([open]) {display:none}
 #copy .reading-end-test[open]>summary {color:var(--ink);font-weight:600}
 #cramBody .cram-primary-list {display:grid;gap:.4em}
-#cramBody .cram-card[open] {background:var(--surface)}
 
 html body :is(#copy,#cramBody,#revisionCards,.mcq-explanation) :is(p,li,td,dd,blockquote) a[href]:not([data-standalone-link],.reading-asked,.primary,[role=button],.reading-mode-link) {
   display:inline!important;min-width:0!important;min-height:0!important;min-inline-size:0!important;min-block-size:0!important;padding:0;margin:0
@@ -70,7 +54,6 @@ html body :is(#copy,#cramBody,#revisionCards,.mcq-explanation) :is(p,li,td,dd,bl
 #panel .sections-recent {clear:both;margin:1em 0 0;padding:.75em 0 0;border-block-start:1px solid var(--rule);font:400 var(--type-small)/1.4 var(--ui)}
 #panel .sections-recent-list {display:flex;flex-wrap:wrap;gap:0 .7em}
 #panel .sections-recent-link {padding:.2em 0;min-height:32px}
-:is(#copy,#cramBody,#revisionCards) .memory-aid>.memory-hook>summary {display:list-item;cursor:pointer;margin:0;padding:8px 12px;font:600 var(--type-body)/1.45 var(--ui)}
 
 #copy.reading-copy .reading-attribution {font:inherit}
 
