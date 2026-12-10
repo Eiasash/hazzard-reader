@@ -12,7 +12,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     readFlags,readPaper,readPracticePlace,readSaved,readSettings,readStore,readSystem,rememberPractice,
     removeLog,retired,revealAnswerMark,revisionButtons,revisionStatus,rich,rollbackAnswer,savedContent,
     sessionURL,shuffle,shuffledBank,sourceLabel,sourceLinkLabel,sourceTitle,standoutHidden,stemHTML,
-    summaryPassage,testAnswerCount,testEligible,todayQuestions,topicChoicesOf,topicName,validLog,validTestLength,
+    summaryPassage,testAnswerCount,testEligible,CURSORS_KEY,todaySession,resetReviewBatch,todayQuestions,topicChoicesOf,topicName,validLog,validTestLength,
     validView,writeCursor
   }=dependencies;
     // The outgoing reader already saved its position. Layout and focus during a reload
@@ -59,13 +59,14 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
      const todayMode=reviewMode&&params.get('today')==='1';
      const bonusMode=todayMode&&params.get('bonus')==='1';
      let todayActive=null;
+    let todayRun=null,todayResetConfirm=false;
     const conceptsMode=!mockMode&&!reviewMode&&bankMode&&params.get('concepts')==='1';
     const conceptCardId=!mockMode&&!reviewMode&&bankMode?(params.get('concept')||''):'';
     let todayNewIds=[];
     const todayNewAnswers=new Map();
     // Shared grades determine what can still be answered. Only attempts made in this session recommend a card.
     const todayMisses=new Map();
-    function reconcileTodayAnswers(getAnswer,daily=todayQuestions(items,reviewBatch)){
+    function reconcileTodayAnswers(getAnswer,daily=todayQuestions(items,reviewBatch,bonusMode?null:todaySession())){
       const allowed=new Set(daily.candidates.map(q=>currentId(q.id)));
       const pending=todayNewIds.filter(id=>allowed.has(id)&&!daily.ownedNew.has(id)).slice(0,daily.quota);
       const seen=new Set([...daily.ownedNew,...pending]);
@@ -87,6 +88,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     }
      const inReviewBatch=q=>!!reviewBatch?.ids?.some(id=>currentId(id)===q.id);
      function rememberReviewBatch(){
+       if(todayRun)return;
        if(bonusMode){
          history.replaceState({...history.state,bonusBatch:reviewBatch},'');
        }else HazzardReview.rememberToday(reviewBatch);
@@ -94,9 +96,38 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
      function persistTodaySession(){
        if(!todayMode)return;
        const session={day:reviewBatch?.day||HazzardReview.day(),activeId:todayActive,newIds:todayNewIds,
-         answers:Object.fromEntries(todayNewAnswers),misses:Object.fromEntries(todayMisses)};
+         answers:Object.fromEntries(todayNewAnswers),misses:Object.fromEntries(todayMisses),
+         ...(todayRun?{...todayRun,dueIds:reviewBatch.ids}:null)};
        try{history.replaceState({...history.state,todaySession:session},'');}catch{}
-       if(!bonusMode&&loaded)writeCursor('today',session);
+       if(!bonusMode&&loaded&&todaySession()?.run===todayRun?.run)writeCursor('today',session);
+    }
+    function restoreTodayRun(session){
+      const {run,size,dueLimit}=session;
+      todayRun={run,size,dueLimit};
+      reviewBatch=resetReviewBatch(session);
+      todayActive=session.activeId;
+      todayNewIds=session.newIds.map(currentId);
+      todayNewAnswers.clear();todayMisses.clear();
+      for(const [id,at] of Object.entries(session.misses||{}))todayMisses.set(currentId(id),at);
+      lastAnswer=null;
+    }
+    const todayResetLink='<span class="today-reset"><button type="button" data-mcq="today-reset">Start today again</button></span>';
+    const showTodayReset=()=>todayMode&&!bonusMode&&loaded;
+    function resetToday(){
+      const former=visible(),formerIds=new Set(former.map(q=>currentId(q.id)));
+      const run=crypto.randomUUID(),day=HazzardReview.day();
+      const draw=todayQuestions(items,resetReviewBatch({day,dueIds:[]}),{day,run,size:10});
+      const oldDue=shuffle(draw.pendingDue);
+      // Fill a vacated review slot with an unseen question when fewer reviews are now due.
+      const candidates=shuffle(draw.candidates).sort((a,b)=>Number(formerIds.has(a.id))-Number(formerIds.has(b.id)));
+      const newIds=candidates.slice(0,Math.max(10,former.length-oldDue.length)).map(q=>currentId(q.id));
+      const activeId=oldDue[0]||newIds[0];
+      if(!activeId)throw Error('There are no questions available for a fresh set today.');
+      const session={day,activeId,newIds,answers:{},misses:{},run,size:oldDue.length+newIds.length,dueLimit:oldDue.length,dueIds:oldDue};
+      if(!writeCursor('today',session))throw Error('The new set could not be saved. Try again.');
+      restoreTodayRun(session);
+      position=0;
+      persistTodaySession();
     }
      let bankFiltersOpen=params.has('openFilters'),arrivalShown=false,sourceFocusRestored=false;
      listen(host,'click',event=>{
@@ -231,7 +262,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
        if(reviewMode){
          const id=visible()[position]?.id;
          if(todayMode){todayActive=id||null;persistTodaySession();}
-         try{history.replaceState({...history.state,reviewView:{id,scroll:host.scrollTop,lastAnswer}},'');}catch{storageError='Review position could not be saved.';}
+         try{history.replaceState({...history.state,reviewView:{id,scroll:host.scrollTop,lastAnswer,run:todayRun?.run}},'');}catch{storageError='Review position could not be saved.';}
          return;
        }
       const view=viewState();if(!view)return;
@@ -574,7 +605,10 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       const focusedSnap=focusedInput?{value:focusedInput.value,start:focusedInput.selectionStart,end:focusedInput.selectionEnd}:null;
       const prevScroll=host.scrollTop;
       if(loaded)flushErrorRule();
-      if(reviewMode&&items.length){try{reviewBatch=HazzardReview.todayBatch(items,officialReview);}catch{storageError='Review queue could not be read.';}}
+      const savedRun=todayMode&&!bonusMode?todaySession():null;
+      const restarted=savedRun?.run&&savedRun.run!==todayRun?.run;
+      if(restarted)restoreTodayRun(savedRun);
+      if(reviewMode&&items.length&&!todayRun){try{reviewBatch=HazzardReview.todayBatch(items,officialReview);}catch{storageError='Review queue could not be read.';}}
       let flagsError='';try{personal=readFlags();systemPrefs=readSystem();}catch{flagsError='Personal topic flags or source choices could not be read. Existing data has not been overwritten.';}
       try{const saved=mockMode?readPaper():readStore();if(mockMode){if(saved&&!paperPending){const wasLoaded=loaded&&!!paper;paper=saved.paper;settings=saved.settings;if(paper&&!wasLoaded)position=paper.position;}else if(paper&&!loaded)position=paper.position;if(settings.timing||timedRun())mockTiming=settings.timing==='timed'||!settings.timing&&timedRun()?'timed':'untimed';}else{answers.clear();for(const [id,a]of Object.entries(saved.answers))answers.set(id,a)}storageError='';}
       catch{storageError='Saved answers could not be read. Existing data has not been overwritten.';}
@@ -598,7 +632,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       if(flagsError)storageError=flagsError;
       if(loaded){
         render();
-        if(activeId&&host.querySelector('[data-bank-id]')?.dataset.bankId===activeId){
+        if(!restarted&&activeId&&host.querySelector('[data-bank-id]')?.dataset.bankId===activeId){
           host.scrollTop=prevScroll;
           if(focusedSnap){
             const nextInput=host.querySelector('[data-error-rule]');
@@ -912,9 +946,12 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       }
       if(reviewMode){
         const done=list.filter(q=>stateFor(q).checked).length;
+        const reset=showTodayReset()&&!todayResetConfirm&&position>=list.length?todayResetLink:'';
+        const confirm=showTodayReset()&&todayResetConfirm
+          ? '<div class="today-reset"><span id="today-reset-note">Draw a new set? Answers stay saved.</span> <button type="button" data-mcq="today-reset-confirm" aria-describedby="today-reset-note">Start again</button> <button type="button" data-mcq="today-reset-cancel">Cancel</button></div>' : '';
          return storageAlertHTML()+'<div class="review-session"><h1 class="practice-sr-title">'+collectionName()+'</h1>'+
            (todayMode&&reviewBatch?.extra?'<p class="meta">Today questions complete · Bonus practice</p>':'')+
-           (list.length?'<div class="review-progress"><progress max="'+list.length+'" value="'+done+'" aria-label="Questions answered"></progress><button type="button" class="question-counter" data-mcq="navigate" aria-label="Question list, '+done+' answered of '+list.length+'">Question list · '+done+' of '+list.length+' done</button></div>':'')+'</div>'+
+           (list.length?'<div class="review-progress"><progress max="'+list.length+'" value="'+done+'" aria-label="Questions answered"></progress><button type="button" class="question-counter" data-mcq="navigate" aria-label="Question list, '+done+' answered of '+list.length+'">Question list · '+done+' of '+list.length+' done</button>'+reset+'</div>':reset)+confirm+'</div>'+
           statusBanners(false);
       }
       if((directoryPick||bankMode&&params.has('q'))&&!flagsView&&!savedView&&!missedOnly&&!specialScope()){
@@ -1244,6 +1281,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           '<div class="mcq-actions"><button class="mcq-pill" data-mcq="prev" '+(position===0?'disabled':'')+'>Prev</button><button class="mcq-pill" data-mcq="next" '+((reviewMode&&!state.checked||!weakTopic&&!mockMode&&!reviewMode&&nextPosition(list)<0||weakTopic&&position===list.length-1&&!state.checked)?'disabled':'')+'>'+((mockMode||weakTopic)&&position===list.length-1?(paperReview?'Back to score':'Finish'):'Next')+'</button></div>'+
           (state.checked&&!host.classList.contains('mcq-bank')&&!mockMode&&!reviewMode?'<button class="mcq-pill" data-mcq="next-unanswered" '+(!list.some((other,i)=>i!==position&&!stateFor(other).checked)?'disabled':'')+'>Next unanswered</button>':'')+
         (shown?'<p class="mcq-result'+(resultClass?' '+resultClass:'')+'" dir="ltr" lang="en" role="status">'+resultMessage+'</p>'+(q.kind==='past'&&order.some((n,i)=>n!==i)?'<p class="mcq-source-note mcq-official-order" dir="auto">'+(questionScript({q:q.explanation}).lang==='he'?'האפשרויות עורבבו. התשובה לפי הסדר המקורי: ':'Options shuffled. Official paper order: answer ')+accepted.map(i=>letters[i]).join(', ')+'</p>':'')+(q.label&&q.kind!=='past'?'<p class="mcq-source-note" data-answer-citation role="note">'+sourceHTML(sourceTitle(q.label),questionScript({q:q.explanation}).lang==='he')+'</p>':''):state.checked?'<p class="meta mcq-result-saved" role="status">Answer saved. You can change it until the paper ends.</p>':'')+((shown||savedArrival||tableArrival)?'<section class="mcq-explanation" dir="auto" lang="'+questionScript({q:q.explanation}).lang+'"><div class="mcq-mixed" dir="auto">'+explanationHTML(q,order)+'</div>'+explanationReviewHTML(q)+'</section>':'')+(shown||savedArrival||tableArrival?citationHTML(q):'')+(!timedRun()?notes.html(q,atErrorNote(q)):'');
+      if(showTodayReset()&&!todayResetConfirm)content.querySelector('.mcq-topic-label').insertAdjacentHTML('beforeend',todayResetLink);
       if(controller.active&&!host.hidden){
         displayedQuestionId=q.id;
         if(previousQuestionId===q.id&&failedEditor?.dataset.errorLog===q.id){
@@ -1430,8 +1468,13 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           if(todayMode){
             const today=HazzardReview.day();
              const entry=history.state?.todaySession;
-             const savedToday=entry?.day===today?entry:bonusMode?null:readCursors().today;
-             if(savedToday?.day===today&&Array.isArray(savedToday.newIds)){
+             const savedToday=bonusMode?(entry?.day===today?entry:null):todaySession(entry,today);
+             if(savedToday?.run){
+               restoreTodayRun(savedToday);
+               const shared=readStore().answers;
+               reconcileTodayAnswers(id=>shared[id],todayQuestions(items,reviewBatch,savedToday));
+               persistTodaySession();
+             }else if(savedToday?.day===today&&Array.isArray(savedToday.newIds)){
                todayActive=savedToday.activeId===undefined?history.state?.reviewView?.id:savedToday.activeId;
               todayNewIds=savedToday.newIds.map(currentId);
               for(const [id,at] of Object.entries(savedToday.misses||{})){
@@ -1641,7 +1684,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         else{
           const rv=reviewMode?history.state?.reviewView:null;
           const hasSnapScroll=snapMcq&&!snapMcq.browsing&&snapMatchesTarget&&Number.isFinite(snapMcq.scrollTop);
-          if(rv&&visible()[position]?.id===rv.id){lastAnswer=rv.lastAnswer||null;restoringView=true;}
+          if(rv&&rv.run===todayRun?.run&&visible()[position]?.id===rv.id){lastAnswer=rv.lastAnswer||null;restoringView=true;}
           if(sessionViewState&&Number.isFinite(sessionViewState.scroll))restoringView=true;
           if(savedDrillState&&Number.isFinite(savedDrillState.scroll))restoringView=true;
           if(samePlace||hasSnapScroll)restoringView=true;
@@ -1726,6 +1769,16 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       }
       const button=event.target.closest('button');if(!button||!host.contains(button)||button.disabled)return;
       const action=button.dataset.mcq;
+      if(action==='today-reset'||action==='today-reset-cancel'||action==='today-reset-confirm'){
+        todayResetConfirm=action==='today-reset';notice='';
+        if(action==='today-reset-confirm'){
+          try{resetToday();host.scrollTop=0;}
+          catch(error){notice=error.message;}
+        }
+        render();saveView();
+        host.querySelector(todayResetConfirm?'[data-mcq="today-reset-confirm"]':action==='today-reset-confirm'&&!notice?'.mcq-stem':'[data-mcq="today-reset"]')?.focus({preventScroll:true});
+        return;
+      }
       if(action==='navigate'){showNavigator(visible());return;}
       if(button.dataset.cross!==undefined){
 
@@ -1951,6 +2004,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       const accepted=q.accepted||[q.c],annulledMock=mockMode&&!isScoredMockQuestion(q),isCorrect=!annulledMock&&accepted.includes(chosenIndex);
       function gradeChoice(){
         if(lifetime.signal.aborted)return;
+        if(todayMode&&!bonusMode&&todaySession()?.run!==todayRun?.run){sync();return;}
         let baseStore,previousAnswer,previousReview;
         const rawStore=localStorage.getItem(KEY),rawReview=localStorage.getItem(HazzardReview.KEY),rawPaper=mockMode?localStorage.getItem(PAPER_KEY):null;
         try{
@@ -1965,7 +2019,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         const unsure=!!previousReview?.unsure;
         const at=Math.max(Date.now(),(answers.get(q.id)?.at||0)+1,(previousAnswer?.at||0)+1,(localNew?.at||0)+1);
         const nextState={selected:chosenIndex,checked:true,at};
-         const eventId=(todayMode?'today:'+(bonusMode?'bonus:':inBatch?'review:':'new:'):'')+crypto.randomUUID();
+         const eventId=(todayMode?'today:'+(bonusMode?'bonus:':inBatch?'review:':'new:')+(todayRun?todayRun.run+':':''):'')+crypto.randomUUID();
         const log=annulledMock?null:logAction(q,'answer',eventId,at);
         if(log)log.entry[1]=isCorrect?'c':'w';
         const undo={id:q.id,previousReview,previousBatchAnswer:inBatch?reviewBatch?.answers[q.id]:todayMode?todayNewAnswers.get(q.id):reviewBatch?.answers[q.id],previousAnswer:previousAnswer?{...previousAnswer}:null,previousRetry:retryAnswers.get(q.id),paperId:mockMode?paperId(q):null,previousPaperAnswer:mockMode?paper.answers[paperId(q)]:null,position,finished:mockMode?paper.finished:false};
@@ -2025,6 +2079,10 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       if(todayMode)HazzardRouter.go('?chapter=bank&review=1&today=1',{replace:true,force:true});
       else sync();
     });
-    sync();listen(window,'storage',event=>{if(event.key===KEY||event.key===LOG_KEY||event.key===PAPER_KEY||event.key===FLAGS_KEY||event.key===GENERATED_FLAGS_KEY||event.key===SAVED_KEY||event.key===SYSTEM_KEY||event.key===HazzardReview.KEY||event.key===null)sync()});listen(window,'pageshow',event=>{if(event.persisted)sync()});
+    sync();listen(window,'storage',event=>{
+      const resetElsewhere=event.key===CURSORS_KEY&&todayMode&&!bonusMode&&todaySession()?.run!==todayRun?.run;
+      if(resetElsewhere||
+        event.key===KEY||event.key===LOG_KEY||event.key===PAPER_KEY||event.key===FLAGS_KEY||event.key===GENERATED_FLAGS_KEY||event.key===SAVED_KEY||event.key===SYSTEM_KEY||event.key===HazzardReview.KEY||event.key===null)sync();
+    });listen(window,'pageshow',event=>{if(event.persisted)sync()});
     return controller;
   };

@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v620",
+      "date": "2026-12-10",
+      "changes": [
+        "Restart Today with a fresh set, and see consistent Weakest chapter counts and clearer Weak spots filters."
+      ]
+    },
+    {
       "version": "v619",
       "date": "2026-12-10",
       "changes": [
