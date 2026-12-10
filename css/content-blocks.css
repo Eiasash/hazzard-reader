@@ -8,15 +8,15 @@
   line-height:1.5;
 }
 :is(#syllabusContent,.guide-content) :is(p,li) {font:var(--content-text);margin-block:0 .55em}
-#syllabusContent {max-inline-size:72ch;margin-inline:auto;padding:16px}
+#syllabusContent {max-inline-size:72ch;margin-inline:auto;padding-block:16px}
 #syllabusContent :is(h2,h3) {font:600 var(--type-heading)/1.3 var(--ui);margin-block:1em .45em}
-#syllabusContent :is(ul,ol) {padding-inline-start:1.5em}
-#syllabusContent [dir=rtl] {text-align:start}
+#syllabusContent :is(ul,ol) {margin-inline:0;padding-inline:0;list-style-position:inside}
+#syllabusContent li {padding-inline:0;text-align:start}
 
 /* Printed captions, diagram captions, and citations have the same reading size. */
 body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#mcqViewport .mcq-explanation,#syllabusContent,.guide-content)
-  :is(figcaption,.continuous-caption,.reading-sources,.answer-sources,.hams-cite,.memory-aid-source,.mcq-source-row,
-      .reading-sources :is(a,span,summary,button,p,bdi),.answer-sources :is(a,span,button,p,bdi)) {
+  :is(figcaption,.continuous-caption,.section-sources,.reading-sources,.answer-sources,.hams-cite,.memory-aid-source,.mcq-source-row,
+      .harrison-source-line,.reading-sources :is(a,span,summary,button,p,bdi),.answer-sources :is(a,span,button,p,bdi)) {
   font:var(--content-caption)!important;
   color:var(--muted);
   overflow-wrap:anywhere;
@@ -44,23 +44,35 @@ body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#dailyMemoryHook,#
     list-style:none;background:transparent;color:var(--ink);
     font:600 var(--type-control)/1.35 var(--ui)!important;cursor:pointer;overflow-wrap:anywhere;
   }
-  & > summary::-webkit-details-marker {display:none}
-  & > summary::marker {content:""}
-  & > summary::after {content:none}
-  & > summary::before {
-    content:"";display:block;position:absolute;inset-inline-start:.32em;top:50%;
-    box-sizing:border-box;width:.45em;height:.45em;margin:0;
-    border:solid var(--accent);border-width:0 2px 2px 0;
+}
+/* One marker shape and placement for all content folds and utility folds. */
+:is(#reader #copy,#panel #notebookChapterList,#panel,#library,#mcqViewport,#statsViewport,#flashcardView,.guide-content,#dailyMemoryHook)
+  details:where(.study-group,.study-numbers,.study-test,.study-cram,.memory-aids,.memory-hook,.reading-extra,
+     .study-current-practice,.front-practice-note,.book-section-notes,.reading-sources,.clinical-sources,
+     .read-references,.law-sources,.answer-sources,.drug-entry,.drug-links,.cram-card,.study-self-check,
+     .read-editorial-notes,.settings-group,.nb-chapter,.nb-group,.stats-more,.stats-disclosure,.mock-extra,
+     .sim-result-chapter,.sim-all-chapters,.weak-concept-group,.mcq-error-rule-row,.flash-mode,.sim-duration,
+     .library-result-group,.chapter-exam-membership,.stats-category,.sim-history)>summary,
+#library #offSyllabusGroup>details>summary,#whatsNewList details>summary {
+  position:relative;list-style:none;padding-inline-start:1.35em;align-content:center;cursor:pointer;
+  &::-webkit-details-marker {display:none}
+  &::marker {content:""}
+  &::after {content:none}
+  &::before {
+    content:"";display:block;position:absolute;inset-inline-start:.32em;top:50%;box-sizing:border-box;
+    width:.45em;height:.45em;margin:0;border:solid var(--accent);border-width:0 2px 2px 0;
     transform:translateY(-50%) rotate(var(--fold-angle,-45deg));pointer-events:none;
   }
 }
+details:dir(rtl)>summary {--fold-angle:135deg}
+details[open]>summary {--fold-angle:45deg}
 body #reader #copy details>summary :is(h2,h3) {
   display:inline;margin:0;padding:0;border:0;font:inherit!important;
 }
 .memory-hook .memory-aid-label {display:block;color:var(--muted);font:400 max(13px,var(--type-small))/1.5 var(--reading)}
 .memory-hook .memory-aid-label[hidden] {display:none}
 .memory-hook-body {padding-block:.4em}
-body :is(#reader #copy,#mcqViewport) :is(.reader-guidance:not(details),.mistake-trap,[data-content-block="how-to-read"],
+body :is(#reader #copy,#mcqViewport) :is(.content-note,.reader-guidance:not(details),.mistake-trap,[data-content-block="how-to-read"],
     .study-group[data-study-group="traps"] > p) {
   background:var(--note-bg);color:var(--ink);border:0;
   border-inline-start:3px solid var(--note-edge);padding:.55em .8em;
@@ -72,6 +84,7 @@ body #reader #copy :is([data-content-block="how-to-read"] + :is(ul,ol),.study-gr
   padding:.1em .8em .6em;padding-inline-start:2em;
 }
 body #mcqViewport .mistake-trap p {margin:0;font:inherit}
+.content-note {margin-inline:0}
 body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#tableViewer)
   :is(a.reading-asked,a.reading-related-exams,.exam-evidence>.exam-count-toggle) {
   display:inline-flex;align-items:center;background:none;color:var(--muted)!important;border:0;
@@ -101,3 +114,31 @@ body #reader #copy [data-repeated-table-title]:not(:has([data-mark-key])) {displ
   min-block-size:44px;
   color:var(--accent);
 }
+.choice-chips {display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+body :is(#mcqViewport,#reader,#library,#flashcardView,#panel)
+  :is(.choice-chips,.test-chips,.directory-types,.mcq-filters,.mcq-source-choices,.sim-nav-filters,.mcq-quick-filters,
+      .collection-head nav,#sizeChoices,#fontChoices,#themeChoices) :is(button,a) {
+  min-block-size:var(--tap-min,44px)!important;min-height:0;padding:0 10px;border:0;border-radius:6px;
+  background:transparent;color:var(--accent);font:600 var(--type-control)/1.2 var(--ui);
+}
+body :is(#mcqViewport,#reader,#library,#flashcardView,#panel)
+  :is(.choice-chips,.test-chips,.directory-types,.mcq-filters,.mcq-source-choices,.sim-nav-filters,.mcq-quick-filters,
+      .collection-head nav,#sizeChoices,#fontChoices,#themeChoices) :is(button,a):is([aria-pressed=true],[aria-current=page],[aria-expanded=true]) {
+  background:var(--accent-soft)!important;color:var(--ink)!important;box-shadow:inset 0 -3px var(--accent)!important;
+}
+body #desk :is(#homeRecent,#homeStartChapters,.home-progress-card,.home-help) {
+  border:1px solid var(--rule);border-radius:10px;background:var(--surface);
+}
+body #panel .settings-row:is(a,button),
+body #reader .reading-finished .reading-end-link {
+  display:flex;align-items:center;min-block-size:44px;margin:0;padding:0;
+  border:0;border-radius:0;background:none;box-shadow:none;color:var(--accent);
+  font:500 var(--type-control)/1.35 var(--ui);text-align:start;text-decoration:underline;
+  text-underline-offset:.16em;
+}
+#guideSectionsButton .ic {
+  inline-size:22px;block-size:22px;fill:none;stroke:currentColor;stroke-width:1.7;
+  stroke-linecap:round;stroke-linejoin:round;vertical-align:middle;
+}
+.harrison-source-line {display:block;margin-block-start:.2em}
+.harrison-source-item+.harrison-source-item::before {content:" · "}

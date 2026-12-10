@@ -323,7 +323,7 @@ img{display:block;width:100%;height:auto}
 <link rel="stylesheet" href="css/content-blocks.css">
 <script src="js/standalone-display.js"></script>
 </head><body class="reader-standalone">
-<header id="chapterHeader"><a id="navBack" href="./?home=1" aria-label="Back to Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 4-8 8 8 8"/></svg></a><div class="nav-page-title"><h1>Reader guide</h1></div><button type="button" id="guideSectionsButton" aria-haspopup="dialog" aria-controls="guideSections">Sections</button></header>
+<header id="chapterHeader"><a id="navBack" href="./?home=1" aria-label="Back to Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 4-8 8 8 8"/></svg></a><div class="nav-page-title"><h1>Reader guide</h1></div><button type="button" id="guideSectionsButton" aria-label="Sections" title="Sections" aria-haspopup="dialog" aria-controls="guideSections"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg></button></header>
 <main class="guide-content">%(steps)s</main>
 <dialog id="guideSections" aria-labelledby="guideSectionsTitle"><header><h2 id="guideSectionsTitle">Sections</h2><form method="dialog"><button>Close</button></form></header><ol class="section-picker-list">%(contents)s</ol></dialog>
 <div id="bottomSlot"><nav id="appTabs" aria-label="Main navigation">

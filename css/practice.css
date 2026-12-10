@@ -23,8 +23,7 @@
 #mcqViewport .practice-directory {padding-block-start:.65em}
 .directory-search {display:block;width:100%;min-height:var(--row-min);padding:var(--row-pad-block) var(--row-pad-inline);color:var(--ink);background:var(--surface);border:1px solid var(--control);border-radius:8px;font:400 var(--type-control)/1.4 var(--ui)}
 .directory-types {display:flex;flex-wrap:wrap;align-items:stretch;gap:.3em;margin:.6em 0}
-.directory-types button {flex:1 1 0;min-width:0;min-height:44px;padding:.4em .45em;border-radius:8px;border:1px solid var(--control);color:var(--ink);background:var(--surface);font:600 var(--type-control)/1.25 var(--ui)}
-.directory-types button[aria-pressed=true] {color:var(--accent);background:var(--accent-soft);border-color:var(--accent)}
+.directory-types button {flex:1 1 0;min-width:0}
 .directory-count,.directory-meta,.practice-question-nav>span {font:400 var(--type-label)/1.45 var(--ui);color:var(--muted)}
 .directory-count {margin:1em 0 .4em}
 .directory-list {list-style:none;margin:0;padding:0;border-block-start:1px solid var(--rule)}
@@ -187,7 +186,7 @@ body.statistics-open #mcqViewport,body.flashcards-open :is(#desk,#library,#reade
 
 /* Keep the visual treatment compact, while allocating a complete touch cell. */
 @media(max-width:999px),(pointer:coarse){
-  html body :is(button,select,summary,textarea,a[href]:not(.study-abbr),input:not([type=hidden],[type=checkbox],[type=radio]),[role=button]:not([data-mark-key])):not([hidden]) {min-inline-size:36px!important;min-block-size:36px!important;box-sizing:border-box}
+  html body :is(button,select,summary,textarea,a[href]:not(.study-abbr),input:not([type=hidden],[type=checkbox],[type=radio]),[role=button]:not([data-mark-key])):not([hidden]) {min-inline-size:var(--control-hit-width,36px)!important;min-block-size:var(--control-hit-height,36px)!important;box-sizing:border-box}
   html body :is(label:has(input[type=checkbox]),label:has(input[type=radio])) {min-block-size:44px;min-inline-size:44px;align-content:center;box-sizing:border-box}
   #copy:not(.drug-index) a[href]:not(.study-abbr),#panel a[href]:not([hidden]):not(.practice-due):not(.sim-entry):not(.sections-recent-link):not(.sections-view-pill):not(.study-abbr),#flashcardView a[href]:not(.study-abbr),.mcq-page a[href]:not(.study-abbr) {display:inline-block;align-content:center;vertical-align:middle;max-inline-size:100%;overflow-wrap:anywhere}
   #panel [data-pane="practice"] a.practice-due {display:grid}
