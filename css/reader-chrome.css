@@ -139,16 +139,15 @@ body #reader .chapter-nav.reading-finished {
    display:flex;align-items:center;flex-wrap:wrap;gap:5px;
   margin-block:14px 8px;padding-block:8px 2px;
 }
-body #reader .chapter-nav.reading-finished > :is(.reading-end-link,.reading-toggle) {
+body #reader .chapter-nav.reading-finished > .reading-toggle {
   display:inline-flex;align-items:center;justify-content:center;gap:5px;width:auto;min-height:44px;
    min-width:0;flex:0 0 auto;margin:0;padding:4px 6px;border-radius:6px;font:600 var(--type-small)/1.25 var(--ui);white-space:nowrap;
 }
 @media(max-width:380px) {
-  body #reader .chapter-nav.reading-finished > :is(.reading-end-link,.reading-toggle) {
+  body #reader .chapter-nav.reading-finished > .reading-toggle {
     font-size:13px;padding-inline:5px;
   }
 }
-body #reader .chapter-nav.reading-finished .reading-end-link {border:1px solid var(--control)}
 body #reader .chapter-nav.reading-finished .reading-toggle {color:var(--muted);cursor:pointer;padding-inline:2px}
 body #reader .reading-finished .reading-toggle input {flex:none;margin:0;width:16px;height:16px;accent-color:var(--accent)}
  body #flashcardView [data-flash-grade] {white-space:nowrap;font-size:var(--type-label)}
@@ -304,7 +303,7 @@ body #panel [data-pane=notebook] .nb-quote[aria-expanded=true] .nb-quote-text {w
  #weak-spots .weak-card-list {list-style:none;padding:0}
  #weak-spots .weak-card-list>li {border-block-end:1px solid var(--rule)}
   #weak-spots .weak-topic-row {display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center}
-  #weak-spots :is(.weak-topic-row>button,.weak-topic-concepts>a,.weak-nearest>li) {
+  #weak-spots :is(.weak-topic-row>button,.weak-topic-concepts>a) {
    display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;min-block-size:44px;padding-block:7px;text-decoration:none
  }
   #weak-spots .weak-topic-row button {border:0;background:transparent;text-align:start;color:var(--ink)}
