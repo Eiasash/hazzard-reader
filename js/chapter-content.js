@@ -701,6 +701,7 @@ function wrapInlineCitations(root,opts={}){
         lines.set(block,line);
       }
       // Keep the source coordinates for Search. Only the rendered reading line moves.
+      group.classList.add('reading-source-former');
       group.hidden=true;
       const item=document.createElement('span');item.className='harrison-source-item';
       item.textContent=group.textContent.slice(1,-1);

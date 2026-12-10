@@ -153,7 +153,10 @@ async function chapterArticle(id,yieldSteps=false){
       const edition=document.createElement('p');edition.className='eyebrow';edition.hidden=true;
       edition.textContent=/^laws?$/.test(id)?'PRIMARY LAW':id==='articles'?'REQUIRED ARTICLES':'CHAPTER '+id.replace(/s$/,'')+' / HAZZARD';built.prepend(edition);
        if(!built.querySelector('h1'))throw Error('Missing chapter title');
-       if(/^H\d+s$/.test(id))HazzardChapterContent.moveParagraphCitations(built);
+       if(/^H\d+s$/.test(id)){
+         HazzardChapterContent.moveParagraphCitations(built);
+         HazzardReading.cleanSourceGaps(built);
+       }
       return built;
     }catch(error){
       fetchFailed=!navigator.onLine||HazzardHealth.isNetwork(error);
