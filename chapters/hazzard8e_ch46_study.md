@@ -292,131 +292,196 @@ Prevent dressing pain with moist nonadherent dressings (cooling **hydrogels**, f
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
+
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-<h3 id="hams-ch33">Ham's chapter 33: Pressure Injury and Other Skin Ulcers</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Annual mortality</td><td><strong>114,000</strong> annual deaths</td><td><strong>60,000</strong> annual deaths (Ham's p. 341)</td></tr>
-<tr><td>Scar tensile strength</td><td><strong>40%</strong> tensile strength</td><td><strong>80%</strong> tensile strength (Ham's p. 332)</td></tr>
-<tr><td>Stage 1 recovery</td><td><strong>1 to 3 weeks</strong></td><td>Recovers within hours (Ham's p. 339)</td></tr>
-<tr><td>Vitamin and zinc supplements</td><td>No benefit without deficiency</td><td>Recommends <strong>vitamins A, E, C, and zinc</strong> (Ham's p. 339–341)</td></tr>
-</tbody>
-</table>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
-<figure><img src="hams8e_ch33_table-33-1_30d9847d.webp" alt="Table 33.1"><figcaption>Table 33.1 (Ham's p. 333)</figcaption></figure>
-<figure><img src="hams8e_ch33_table-33-1_10d32175.webp" alt="Table 33.1"><figcaption>Table 33.1 (Ham's p. 334)</figcaption></figure>
-<figure><img src="hams8e_ch33_table-33-1_aee25d52.webp" alt="Table 33.1"><figcaption>Table 33.1 (Ham's p. 335)</figcaption></figure>
-<figure><img src="hams8e_ch33_figure-33-1_a2fe92f7.webp" alt="Figure 33.1"><figcaption>Figure 33.1 (Ham's p. 336)</figcaption></figure>
-<figure><img src="hams8e_ch33_box-33-1_30936324.webp" alt="Box 33.1"><figcaption>Box 33.1 (Ham's p. 336)</figcaption></figure>
-<figure><img src="hams8e_ch33_figure-33-2_5ca94ff6.webp" alt="Figure 33.2"><figcaption>Figure 33.2 (Ham's p. 337)</figcaption></figure>
-<figure><img src="hams8e_ch33_table-33-2_7fa31c4e.webp" alt="Table 33.2"><figcaption>Table 33.2 (Ham's p. 339)</figcaption></figure>
-<figure><img src="hams8e_ch33_table-33-3_ee5cc4d4.webp" alt="Table 33.3"><figcaption>Table 33.3 (Ham's p. 340)</figcaption></figure>
-<figure><img src="hams8e_ch33_table-33-4_6b0f3845.webp" alt="Table 33.4"><figcaption>Table 33.4 (Ham's p. 341)</figcaption></figure>
-<figure><img src="hams8e_ch33_table-33-5_c41d1c4a.webp" alt="Table 33.5"><figcaption>Table 33.5 (Ham's p. 342)</figcaption></figure>
-<figure><img src="hams8e_ch33_table-33-5_742b0d22.webp" alt="Table 33.5"><figcaption>Table 33.5 (Ham's p. 343)</figcaption></figure>
-<figure><img src="hams8e_ch33_figure-33-3_37f5614f.webp" alt="Figure 33.3"><figcaption>Figure 33.3 (Ham's p. 343)</figcaption></figure>
-<figure><img src="hams8e_ch33_figure-33-4_68d64615.webp" alt="Figure 33.4"><figcaption>Figure 33.4 (Ham's p. 344)</figcaption></figure>
-<figure><img src="hams8e_ch33_table-33-6_5591b715.webp" alt="Table 33.6"><figcaption>Table 33.6 (Ham's p. 344)</figcaption></figure>
-<figure><img src="hams8e_ch33_figure-33-8_2ed77315.webp" alt="Figure 33.8"><figcaption>Figure 33.8 (Ham's p. 348)</figcaption></figure>
-<figure><img src="hams8e_ch33_table-33-7_723ef867.webp" alt="Table 33.7"><figcaption>Table 33.7 (Ham's p. 350)</figcaption></figure>
-<figure><img src="hams8e_ch33_figure-33-9_7b606a28.webp" alt="Figure 33.9"><figcaption>Figure 33.9 (Ham's p. 351)</figcaption></figure>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Epidemiology and prognosis · pp. 330–341</strong></p>
-<ul>
-<li>Data from 2018 to 2019 found that 8.97% of hospitalized patients had at least one PI, and the rate of hospital-acquired PI was 2.58%.</li>
-<li>A meta-analysis of 30 studies reported that the pooled PI prevalence for any stage was 11.6%. Nursing home-acquired PI incidence rate was reported in six studies with 79,998 older people, and the pooled estimate was 8.5%.</li>
-<li>The median survival of advanced dementia patients with pressure ulcers was significantly shorter, compared with those without pressure ulcers (96 vs. 863 days).</li>
-<li>For many years, the death rate from PI has been stated as 60,000 deaths per year.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Pathophysiology and risk · pp. 331–332</strong></p>
-<ul>
-<li>Approximately 1 week after the initial injury, the area will evolve into a full-thickness wound covered with eschar.</li>
-<li>A score of 23 indicates low to no risk, a score of 6 is the lowest score, and the highest risk.</li>
-<li>However, the Braden Scale does not capture all areas of risk; clinical judgment is an important aspect of care planning.</li>
-<li>Cytotoxic antineoplastic and immunosuppressive agents, corticosteroids, nonsteroidal antiinflammatory drugs (NSAIDs), and anticoagulants are the major concerns.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Staging and presentation · pp. 332–339</strong></p>
-<ul>
-<li>Oxygen delivery devices are the most common medical device-related pressure injury (MDRPI).</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Treatment: pressure, surfaces and nutrition · pp. 337–339</strong></p>
-<ul>
-<li>The legs are (1) to reduce pressure, (2) to optimize nutrition, and (3) to provide local wound care to promote healing and prevent infection in the wound.</li>
-<li>Reduce Pressure The patient should not be positioned on the PI.</li>
-<li>It is very difficult to eat in a sidelying position, so patients are allowed to sit up in a chair or be positioned on their back to eat for 1 h 3 times a day.</li>
-<li>Nutritional support for patients with deep tissue PI, stage 3 and 4 PI, and unstageable PI is provided with consultation by a nutritionist.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Topical care and dressings · pp. 338–340</strong></p>
-<ul>
-<li>Dressings that can remain in place for 3–5 days are ideal for clean wound beds.</li>
-<li>Dressings for wounds with slough should have an antimicrobial property because slough is a by-product of inflammation. Inflamed wounds also have high amounts of drainage, so highly absorptive dressings are preferred.</li>
-<li>Do not use on wounds without drainage or on bleeding wounds.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Debridement · pp. 338–341</strong></p>
-<ul>
-<li>Least Invasive Type Mechanism of Action Indications Autolytic The use of occlusive dressings to keep the wound bed moist and facilitate the natural response to necrotic tissue Osmotic Hyperosmotic dressings (honey, gels) help soften the necrotic tissue Enzymatic Application of endogenous proteolytic or fibrinolytic enzymes Biological Use of sterile larvae from the green bottle fly; larvae release proteolytic enzymes containing secretions and excretions that dissolve necrotic tissue.</li>
-<li>Can be used in heavily colonized wounds with slough Can be used on slough and takes about 3 weeks to fully remove slough.</li>
-<li>Technical High-powered water knife, ultrasonic waves, or negative pressure with instillation of hypochlorous acid or antiseptics.</li>
-<li>Can be used on all wound types, including infected wounds, and in patients who cannot tolerate surgical debridement.</li>
-<li>Studies have shown that free-range maggots can debride a wound at least twice as fast as bagged maggots; 14 days for free-range compared to 28 days when in the bag.</li>
-<li>When the patient has poor arterial flow to the legs, debridement is not done, and it is treated daily with topical povidone iodine.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Surgical closure · pp. 338–339</strong></p>
-<ul>
-<li>If malnutrition is the primary cause of nonhealing, surgery should be delayed until the patient has achieved positive nitrogen balance.</li>
-<li>Because there is a finite number of available flaps, all efforts must be directed to prevent recurrent ulcers, especially through education of the patient and confirmation of an effective social support network.</li>
-<li>The vasoconstrictive nature of nicotine leads to loss of the flap.</li>
-<li>Finally, the patient has to agree to be bedridden for 2–4 weeks to allow the flap to heal.</li>
-<li>These flaps are typically named after the muscle, as in the case of the tensor fascia lata flap, which is used to close a trochanteric PI.</li>
-<li>A study by Lee and colleagues cited an overall complication rate of 58.7%, with wound dehiscence the most common complication (31.2%), and the pressure ulcer recurrence rate was 28.6%.</li>
-<li>The study also found that PI recurrence was higher in patients with a high body mass index, those patients still actively smoking, and patients with ischial pressure ulcers.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Palliative wound care · p. 339</strong></p>
-<ul>
-<li>Generally, a year is required to heal a full-thickness PI of the sacrum.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Diabetic foot ulcers · pp. 343–344</strong></p>
-<ul>
-<li>33.5 Comparison of Types of Leg Wounds.–cont'd Wound Description DFUs occur in approximately 15% of people with diabetes. In 14%–24% of patients, these ulcers will lead to amputation of the ulcerated foot due to osteomyelitis or other ulcer-related complications.</li>
-<li>The strongest predictor of developing a DFU is a prior DFU; recurrence rates can reach 44%.</li>
-<li>Neuropathy confers the greatest risk of foot ulceration, with microvascular disease and suboptimal glycemic control contributing to nonhealing.</li>
-<li>If a Charcot foot is neglected, ulceration may occur at pressure points, particularly the medial aspect of the navicular bone and the inferior aspect of the cuboid bone.</li>
-<li>Clinical Manifestations DFUs start as thick calluses on the sole used for ambulation (see Fig. 33.4).</li>
-<li>Notably, they are not found on the posterior heel. Posterior heel wounds are more often caused by pressure, rather than diabetes and impaired gait.</li>
-<li>Prevention is educating the patient on self-screening, the use of a mirror to inspect the bottom of the feet daily, healthcare screenings, the use of podiatric medicine for shoe inserts, and optimizing ambulation safety.</li>
-<li>A good practice is to have the patient’s foot traced on paper while standing. Then trace the shoe on top of the paper outline to show the patient how the shoes are often at least one size too small.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Incontinence-associated dermatitis · p. 347</strong></p>
-<ul>
-<li>For the patient to be diagnosed with incontinence-associated dermatitis, the patient must have incontinence (see Fig. 33.5).</li>
-<li>The frequency for cleansing is at least daily, and with every episode of incontinence.</li>
-<li>This is no longer a recommended practice due to the alkalinity of soap, friction, and infection associated with washcloths.</li>
-<li>The recommendation is a skin cleanser that has been tested to remove soilage and is close to skin pH (between 4.0 and 6.8 pH) to prevent damage to the stratum corneum.</li>
-<li>It is recommended to use a no-rinse skin cleanser to reduce drying damage to the skin.</li>
-<li>When both aspects of IAD are managed, there should be improvement in skin condition and reduction in pain in 1–2 days and full resolution within 1–2 weeks.</li>
-<li>C. albicans can be treated with an antifungal cream, but further evaluation should take place if the infection is not improving with the antifungal treatment. Topical antibiotics or antifungals are not routinely recommended in the treatment of IAD.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Intertriginous dermatitis · p. 348</strong></p>
-<ul>
-<li>The presentation of ITD is often inflammation on both sides of a skin fold—a mirrored appearance. When Candida species are suspected, satellite papules and pustules are pathognomonic (see Fig. 33.8).</li>
-<li>The presence of ‘fiery’ red lesions, exudate, and foul odor often suggests bacterial rather than fungal infection.</li>
-<li>A bluish-green tint can indicate infection with Pseudomonas.</li>
-<li>In ambulatory patients, intertriginous skin should be cleansed daily with a mild pH-balanced cleanser followed by drying of the affected area with a hair dryer on a cool setting.</li>
-<li>Moisture-wicking textiles specifically designed for skin-fold management are now recommended for the prevention of intertrigo in high-risk patients (InterDry by Coloplast).</li>
-<li>Nurses often place bed linen in the skin fold.</li>
-<li>Topical miconazole is a first-line treatment for overgrowth with Candida albicans because it has some gram-positive bacteriostatic action. Reserve topical corticosteroid therapy for patients with marked pruritus due to the risk of skin atrophy associated with long-term topical corticosteroid use in intertriginous areas.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Skin tears · p. 349</strong></p>
-<ul>
-<li>Common methods to control bleeding, pressure, and elevation usually need to be in place for up to 10 minutes.</li>
-<li>To realign the skin flaps, use a moist cotton swab.</li>
-<li>Do not secure the skin flap with adhesive strips of tape; they are too difficult to remove. Skin sealants can be used.</li>
-<li>Mark the dressing with an arrow to indicate the direction in which the dressing should be pulled off for removal. Avoid films and hydrocolloid dressings due to their adhesive properties.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>End-of-life skin changes · p. 349</strong></p>
-<ul>
-<li>It was initially described by Kennedy as a skin change that developed quickly, was shaped like a pear, butterfly, or horseshoe (the bony structure of the pelvis and sacrum), appeared like an abrasion, blister, or dark area, and rapidly became a full-thickness wound.</li>
-<li>However, there is a well-recognized change in the skin that precedes death by around 48 h (see Fig. 33.9).</li>
-<li>These skin changes have been examined by thermography, and the skin color changes are not ischemic or inflammatory.</li>
-</ul>
+
+### Definition, epidemiology, morbidity, and pathophysiology
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Scar tensile strength** | Healed full-thickness scar retains **40%** of native tissue tensile strength | Healed full-thickness scar retains **80%** of native tissue tensile strength |
+
+- **Updated prevalence and incidence:** International survey data (2018–2019) showed **8.97%** overall hospital PI prevalence and **2.58%** hospital-acquired PI (HAPI) incidence. A 30-study meta-analysis found **11.6%** pooled nursing-home PI prevalence and **8.5%** pooled nursing-home-acquired incidence (6 studies; n = 79,998). In a geriatric skilled-nursing department cohort, **61.5%** had a PI on admission, whereas outpatient prevalence (n = 75,168) was **1.61%**, rising to **4.2%** over age 85.
+- **Critical illness and prone positioning:** Critically ill patients with COVID-19 had **3×** higher PI risk, and **~77%** of patients placed prone developed PIs on the face, shoulders, knees, and shins (age was the strongest predictor).
+- **Advanced dementia survival:** In a retrospective study of advanced dementia, median survival was **96 days** with pressure injuries versus **863 days** without.
+- **Pathophysiology nuances:** Superficial PIs arise mainly from high surface shear on moisture-macerated skin ("top-down"), whereas deeper PIs stem from combined high pressure and shear over bony prominences. Deep tissue PI behaves as localized **rhabdomyolysis** (sarcolemmal fracture releasing myoglobin and creatine phosphokinase): muscle necroses beneath intact skin over **48 hours**, vertical perforators fail turning the skin maroon-purple, epidermolysis follows, and by **~1 week** it evolves into an eschar-covered full-thickness wound.
+- **Acute skin failure (ASF) vs immobility:** In critically ill patients, circulatory-failure exposures (≥2 vasopressors/inotropes, ECMO, or temporary mechanical circulatory support) showed a larger effect on skin breakdown (**NNH 4–10**) than prolonged mechanical ventilation (>72 h) or operating room time (>6 h) (**NNH 12–17**).
+
+<figure><img src="hams8e_ch33_figure-33-1_a2fe92f7.webp" alt="Figure 33.1"><figcaption>Common pressure-injury and shear sites by recumbent posture (Ham's 8e, Fig. 33.1, p. 336)</figcaption></figure>
+
+<p class="section-sources">Sources: Ham's 8e, pp. 330–332, 336, 338, 351</p>
+
+### Risk assessment and prevention
+
+- **Additional risk factors and drugs slowing healing:** Joint **contractures** and **spasticity** expose the **elbow, posterior knee, and palm** to repeated shear and pressure. In **obesity**, excess adipose creates skin-fold pressure rather than padding, lift-team dependence reduces turning frequency, and narrow chairs or bed rails cause device-related injury. Key medications that delay wound healing include **cytotoxic antineoplastics, immunosuppressants, corticosteroids, NSAIDs, and anticoagulants**.
+- **Risk tools and AI:** The Braden Scale (6 highest risk to 23 lowest) does not capture every clinical risk domain and must be paired with clinical judgment. Machine-learning risk models currently lack sufficient specificity for definitive risk prediction.
+- **Prevention additions:** Baseline high-specification foam mattresses are typically **5 inches** thick. Begin range-of-motion mobilization in critically ill patients while still on bed rest. **Never place an indwelling urinary catheter** simply to keep skin dry (high CAUTI risk); use external collection devices, or intermittent self-catheterization every **4–6 hours** in neurogenic bladder (spinal cord injury or multiple sclerosis). Prophylactic multilayered foam dressings are now used in the **emergency department, operating room, and prolonged cardiac catheterization** procedures in addition to the ICU. About **25%** of older adults have protein-calorie malnutrition; formal dietitian screening is recommended.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 331–332, 336–337</p>
+
+### Diagnosis, early detection, and staging
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Stage 1 recovery time** | Typically resolves in **1–3 weeks** | Should recover **within hours** |
+
+- **Examination and staging pearls:** Cleanse the wound bed before staging; if the historical stage of a healing PI is unknown, stage it as it currently appears. In **darkly pigmented skin (Fitzpatrick types 5–6)**, subtle early color changes are easily missed, leading to later detection at higher stages. When multiple PIs are present, probe for **interconnecting tracts** with overlying skin bridging, and consider **premedication** before a thorough skin exam. **Oxygen delivery devices** (endotracheal tubes, nasal cannulas, CPAP/BiPAP masks, oxygen tubing, oximetry sensors, tracheostomy plates) are the commonest cause of medical device-related pressure injuries (MDRPIs).
+
+**Pressure injury staging details (NPIAP categories)**
+
+| Stage | Key features and staging nuances |
+| --- | --- |
+| **Stage 1** | Intact skin with localized nonblanchable erythema; in dark skin tones, blanchable erythema or changes in sensation, temperature, or firmness may precede visible color change (excludes maroon/purple DTPI) |
+| **Stage 2** | Partial-thickness dermis exposure or intact/ruptured serum-filled blister without fat, granulation tissue, slough, or eschar; commonly caused by adverse microclimate and shear over the pelvis or shear at the heel |
+| **Stage 3** | Full-thickness loss with visible adipose, granulation tissue, and often epibole (rolled edges); depth varies by anatomical adiposity; undermining/tunneling may occur; no exposed fascia, muscle, tendon, ligament, cartilage, or bone |
+| **Stage 4** | Full-thickness loss with exposed or directly palpable fascia, muscle, tendon, ligament, cartilage, or bone; epibole, undermining, and tunneling are common; slough/eschar obscuring depth makes it unstageable |
+| **Unstageable** | Full-thickness loss whose depth is obscured by slough or eschar (removing it reveals Stage 3 or 4); stable eschar (dry, adherent, intact without erythema or fluctuance) on an ischemic limb or heel must not be softened or removed |
+| **Deep tissue pressure injury** | Intact or nonintact skin with persistent nonblanchable deep red, maroon, or purple discoloration, dark wound bed, or blood-filled blister from intense/prolonged pressure and shear at the bone–muscle interface; pain and temperature changes often precede color change |
+
+**Differential diagnosis of pressure injury**
+
+| Presentation pattern | Conditions to consider |
+| --- | --- |
+| **Open ulcers** | Venous leg ulcers, diabetic foot ulcers, arterial/ischemic ulcers, Marjolin ulcer, squamous cell carcinoma |
+| **Superficial blistering ulcers** | Friction injuries, scald burns |
+| **Inflammatory skin changes** | Incontinence-associated dermatitis, intertriginous dermatitis, venous engorgement, cellulitis |
+| **Traumatic skin loss / injury** | Skin tears, bruises, hematoma, animal or insect bites |
+| **Rapidly developing necrotic tissue** | Pyoderma gangrenosum, necrotizing fasciitis |
+
+**Comparison of common lower-leg ulcers**
+
+| Ulcer type | Typical location and appearance | Key diagnostic clues and management anchors |
+| --- | --- | --- |
+| **Venous leg ulcer (VLU)** | Distal third of the lower leg (mid-calf to just below ankle); irregular shape with well-defined borders, blistering edema, venous dermatitis, corona phlebectatica, atrophie blanche, lipodermatosclerosis, or inverted champagne-bottle leg | Evaluate with distal pulses, **ABI**, and color-flow **duplex ultrasound**; treat with lifelong **compression** at the highest tolerated pressure (light 14–17, moderate 18–24, high 23–35, extra-high up to 60 mm Hg; commonly contraindicated at **ABI <0.8**, or **<0.9** in many RCTs) plus hypochlorous acid cleansing and dressings (a Cochrane review found **sucralfate** and **silver dressings** improved healing probability) |
+| **Arterial ulcer** | Toes, dorsum, and anterior/lateral sides of the foot; "punched-out" circular, well-demarcated borders with pale, non-granulating or necrotic base, dry gangrene, cool hairless shiny skin, and thickened/lost toenails | **ABI 1.0–1.4** normal, **<0.9** suggests PAD, **>1.4** indicates stiff arteries (in diabetes, use **toe-brachial index <0.70**); 5-year mortality reaches **55%**; **prompt revascularization** is the only curative therapy, and **any debridement is contraindicated** without arterial inflow |
+| **Diabetic foot ulcer (DFU)** | Plantar weight-bearing surfaces starting as thick calluses (rarely posterior heel, which favors pressure); circular ulcer on deformed or **Charcot foot** (especially **medial navicular** and **inferior cuboid**) | Affects **~15%** of people with diabetes (**14%–24%** require amputation); strongest predictor is a **prior DFU** (recurrence up to **44%**); prevent with daily mirror foot checks (or family inspection if retinopathy limits vision), podiatric nail care, and tracing the standing foot under the shoe outline (shoes are often ≥1 size too small) |
+
+**Wagner classification of diabetic foot ulcers**
+
+| Grade | Characteristic |
+| --- | --- |
+| **Wagner grade 1** | Partial- or full-thickness ulcer (superficial) |
+| **Wagner grade 2** | Deep ulcer extending to ligament, tendon, joint capsule, bone, or deep fascia without abscess or osteomyelitis |
+| **Wagner grade 3** | Deep abscess, osteomyelitis, or joint sepsis |
+| **Wagner grade 4** | Partial foot gangrene |
+
+<figure><img src="hams8e_ch33_figure-33-3_37f5614f.webp" alt="Figure 33.3"><figcaption>Charcot foot deformity predisposing to plantar neuropathic ulceration (Ham's 8e, Fig. 33.3, p. 343)</figcaption></figure>
+
+<figure><img src="hams8e_ch33_figure-33-4_68d64615.webp" alt="Figure 33.4"><figcaption>Plantar diabetic foot ulcer developing within a thick callus (Ham's 8e, Fig. 33.4, p. 344)</figcaption></figure>
+
+- **Incontinence-associated dermatitis (IAD):** Requires urinary and/or fecal incontinence (published prevalence **4.3%–50%**) and increases sacral PI risk by making boggy skin stick to linens and shear. Appears red/denuded in lighter skin or pale/darker in dark skin across brief-covered zones. Cleanse daily and after every incontinence episode with a **no-rinse, pH-balanced cleanser (pH 4.0–6.8)**—avoid alkaline soap and washcloths—and apply a compatible barrier product. Expect pain and skin improvement within **1–2 days** and full resolution in **1–2 weeks**; avoid routine topical antibiotics or antifungals unless *Candida albicans* infection is present.
+- **Intertriginous dermatitis (ITD):** Mirrored skin-fold inflammation (neck, axillae, submammary, groin, abdominal folds). **Satellite papules and pustules** are pathognomonic for *Candida*, whereas fiery red exudative malodorous lesions suggest bacterial infection and a **bluish-green tint** suggests *Pseudomonas*. Cleanse daily (prefer showering over tub bathing), dry with a **cool hair dryer**, place **moisture-wicking silver-impregnated textiles** in high-risk folds (stop placing damp bed linen in skin folds), and treat *Candida* first-line with **topical miconazole** (which also adds gram-positive bacteriostatic activity); reserve topical corticosteroids for marked pruritus due to atrophy risk.
+
+<figure><img src="hams8e_ch33_figure-33-8_2ed77315.webp" alt="Figure 33.8"><figcaption>Intertriginous dermatitis with pathognomonic candidal satellite lesions (Ham's 8e, Fig. 33.8, p. 348)</figcaption></figure>
+
+- **Skin tears:** Control bleeding (often profuse on anticoagulants) with pressure and elevation for up to **10 minutes**, flush clots gently with normal saline, realign viable flaps with a **moist cotton swab**, and use skin sealants rather than adhesive tape strips. Cover with a moist nonadhesive dressing (avoid transparent films and hydrocolloids) and **draw an arrow on the dressing** indicating the safe direction of removal.
+
+**ISTAP classification of skin tears**
+
+| Type | Description |
+| --- | --- |
+| **Type 1** | No skin loss; the skin flap can be repositioned to cover the wound bed |
+| **Type 2** | Partial skin loss; the skin flap cannot be repositioned to cover the entire wound bed |
+| **Type 3** | Total skin flap loss, exposing the entire wound bed |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 332–336, 339, 342–350</p>
+
+### Wound assessment, offloading, and nutrition in treatment
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Micronutrient supplements** | Isolated vitamins (A, E, C, iron) lack benefit without deficiency; favors combined arginine/zinc/antioxidant formula >4 wk | Recommends high-calorie, high-protein oral supplements containing **vitamins A, E, C, and zinc** |
+| **Enteral tube feeding** | Does **not** heal pressure injuries and increases aspiration, diarrhea, tube problems, and mortality | May be considered (or parenteral nutrition in critical illness) when oral intake is inadequate, guided by advance directives |
+
+- **Offloading and mealtime balance:** Standard back–left–back–right turning schedules leave a patient supine for half of each 24-hour day; for a sacral or buttock PI, turn strictly side-to-side, allowing the patient to sit in a chair or lie supine **for 1 hour, 3 times daily to eat**. For agitated patients who kick off calf pillows, secure **heel-offloading boots** are more reliable.
+- **Nutrition workflow:** Request formal **dietitian consultation** for deep tissue PI, Stage 3–4, and unstageable injuries, and consider **liberalizing restrictive diets** (with clinical judgment) to improve actual intake.
+
+**Support surfaces for pressure redistribution**
+
+| Support surface | Function | Usual patient |
+| --- | --- | --- |
+| **High-specification foam** | Patient immerses slightly into the foam | Prevention when the patient can move independently or be turned in bed |
+| **Reactive air support surface (or overlay)** | Powered mattress of air cells allowing the body to immerse | Prevention in patients at moderate PI risk with movement limitations |
+| **Alternating air support surface** | Powered surface that cyclically inflates and deflates air cells to relieve tissue load | Prevention in moderate-risk patients with limited movement; treatment of full-thickness PI or PIs on 2 body areas leaving only one lying position |
+| **Microclimate management (low-air-loss) surface** | Powered surface with air-filled cushions that leaks air through tiny cover holes to keep skin dry | Prevention in moderate-risk patients with limited movement; treatment of full-thickness PI or PIs on 2 body areas leaving only one lying position |
+| **Air-fluidized bed** | Powered mattress filled with silicone beads fluidized by pumped air | Treatment of full-thickness PI or PIs on 2 body areas leaving only one lying position; postoperative care of surgical flaps |
+
+<figure><img src="hams8e_ch33_figure-33-2_5ca94ff6.webp" alt="Figure 33.2"><figcaption>Decision-making flowchart for a new or deteriorating wound (Ham's 8e, Fig. 33.2, p. 337)</figcaption></figure>
+
+<p class="section-sources">Sources: Ham's 8e, pp. 337, 339, 341</p>
+
+### Local wound care: cleansing and moisture-retentive dressings
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Calcium alginate on bleeding wounds** | Used to pack cavities and bleeding wounds | Advises **against** using calcium alginate on non-draining or **bleeding wounds** |
+
+- **Cleansing and dressing selection principles:** Cleanse open PIs at each dressing change, commonly using **hypochlorous acid** or a **surfactant wound cleanser**. Because **slough** is a by-product of inflammation accompanied by heavy drainage, select **antimicrobial, highly absorptive** dressings; for clean wound beds, dressings that stay in place for **3–5 days** are ideal. Superficial Stage 1–2 injuries are often managed with moisturizing creams, foam dressings, and zinc oxide/barrier ointments.
+
+**Dressings for topical treatment of pressure injury**
+
+| Dressing category | Composition and key properties | Uses | Cautions and comments |
+| --- | --- | --- | --- |
+| **Calcium alginate** | Loose fibers derived from brown seaweed; forms a gel on contact with wound fluid | Stage 2–4 PI, especially deep wounds with undermining or tunneling | Absorbs 15–20× its weight in exudate; may remain 5–7 days unless saturated; Ham's advises against use on non-draining or bleeding wounds |
+| **Calcium alginate with silver** | Biodegradable brown-seaweed alginate fleece with silver | Stage 2–4 PI, especially deep wounds with undermining or tunneling | Silver reduces biofilm and infection; inspect infected wounds daily; inactivates enzymatic debriding agents |
+| **Collagen** | Bovine, avian, or porcine collagen; reduces inflammation and forms a protective barrier | Stage 3–4 PI | Avoid on heavily exudating wounds; check religious acceptability of animal-derived products |
+| **Transparent film** | Polyurethane/polymer membrane with porous adhesive permitting oxygen and moisture-vapor exchange | At-risk skin (heels, under medical devices); Stage 1 PI | Nonabsorptive; removal can injure fragile skin |
+| **Foam (multilayer)** | Hydrophilic polyurethane outer layer, absorptive foam core, adhesive inner layer; stays up to 5 days | Stage 2–4 PI; deep tissue pressure injury | Highly absorptive; can be lifted to inspect the wound |
+| **Foam (multilayer) with silver** | Multilayer absorptive foam incorporating silver | Autolytic debridement; Stage 2, 3, and shallow Stage 4 PI; biofilm and superficial infection | Highly absorptive; silver reduces biofilm and infection; inactivates enzymatic debriding agents |
+| **Hydrocolloid** | Gelatin, pectin, and carboxymethyl-cellulose wafer; impermeable to bacteria and body fluids; stays up to 1 week | Stage 2 PI; at-risk skin or under devices; periwound border to prevent tape injury | Limited absorption; removal can damage fragile skin; avoid on heavily draining or potentially infected wounds |
+| **Hydrogel** | Hydrated polymer containing 80%–90% water and glycerin | Autolytic debridement; Stage 2, 3, and shallow Stage 4 PI | Nonadherent; keeps wound bed moist; avoid on heavily draining wounds; tears easily and can macerate surrounding skin |
+| **Hydrogel with silver** | Hydrated polymer (80%–90% water/glycerin) with silver-coated fibers | Autolytic debridement; Stage 2, 3, and shallow Stage 4 PI; biofilm and superficial infection | Nonadherent; silver reduces biofilm and infection; avoid on heavily draining wounds; inactivates enzymatic debriding agents |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 338–340</p>
+
+### Biofilm, wound infection, and osteomyelitis
+
+- **Colonization and biofilm biology:** Open wounds are first colonized by **planktonic bacteria** from three sources—the environment (airborne microbes), surrounding skin microflora, and endogenous mucous membranes (primarily the GI tract)—before forming a polymicrobial **biofilm** shielded by a protective proteinaceous matrix that blocks systemic antibiotics, topical antiseptics, antibodies, complement, and phagocytosis while sustaining destructive, nonhealing inflammation. **Curettes and scalpels** are the most effective methods for physically disrupting biofilm.
+- **Severe infection and fecal diversion:** Open PIs can progress to sepsis or **necrotizing fasciitis**. For large pelvic wounds with relentless stool contamination, a **diverting colostomy** may be considered.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 338–339, 341</p>
+
+### Debridement, advanced therapies, and surgical reconstruction
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Stable ischemic heel eschar** | Leave dry and intact as biological cover without softening or debriding; monitor for infection | Also avoids debridement in poor arterial flow, but applies **daily topical povidone-iodine** and trims lifting edges over months |
+
+**Methods of wound debridement (least to most invasive)**
+
+| Type | Mechanism of action | Indications and clinical notes |
+| --- | --- | --- |
+| **Autolytic** | Occlusive dressings retain moisture to support endogenous breakdown of necrotic tissue | Clean wound bed; slow but acceptable when patients cannot tolerate pain or surgery; contraindicated in infected wounds |
+| **Osmotic** | Hyperosmotic dressings (honey, gels) soften necrotic tissue | Usable in heavily colonized wounds with slough |
+| **Enzymatic** | Topical proteolytic or fibrinolytic enzymes dissolve slough | Takes **~3 weeks** to clear slough fully; Ham's states cannot be used on infected wounds |
+| **Biological** | Sterile green-bottle fly larvae secrete proteolytic enzymes dissolving necrotic tissue (bagged or free-range) | Painless debridement of large wounds; free-range larvae debride at least twice as fast as bagged (**14 vs 28 days**) |
+| **Mechanical** | Wet-to-damp dressings pull off slough nonselectively (also removing viable tissue); gauze pads and silicone brushes scrub the bed | Removes loose slough, but staff-intensive and painful for the patient |
+| **Technical** | High-powered water knife, ultrasonic waves, or negative-pressure therapy with hypochlorous acid or antiseptic instillation | Usable on all wound types, including infected wounds and patients unable to tolerate surgical debridement |
+| **Selective sharp** | Scalpel, scissors, or curette under local anesthesia, largely sparing viable tissue | Usable on all wound types, including necrotic tissue, suspected biofilm, or delayed healing |
+| **Surgical** | Scalpel, scissors, or curette in the operating room (requires anesthesia clearance) | Extensive necrotic tissue, septic wounds or septic patients, or failure of other debridement methods |
+
+- **Surgical flap reconstruction requirements and outcomes:** Musculocutaneous flaps (such as the **tensor fascia lata flap** for trochanteric PIs) fill deep cavities with vascularized tissue, but available flaps are finite. Preoperative prerequisites include achieving **positive nitrogen balance** when malnutrition drives nonhealing, controlling UTIs/infections and spinal cord **spasticity**, **complete smoking cessation** (nicotine vasoconstriction causes flap necrosis/failure), strong social support, and patient agreement to **2–4 weeks of postoperative bed rest**. Postoperative care uses air-fluidized or low-air-loss beds, strict avoidance of suture-line tension, and occasionally a low-residue/constipating regimen or diverting colostomy for fecal incontinence. In one series (Lee et al.), overall complications were **58.7%** (wound dehiscence commonest at **31.2%**), and PI recurrence was **28.6%**—highest with **high BMI, active smoking, or ischial PIs**.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 338–339, 341</p>
+
+### Pain management and palliative pressure injury care
+
+- **Healing timeline and catheter cascade:** A full-thickness sacral PI generally takes **~1 year** to heal. Placing an **indwelling urinary catheter** to keep sacral dressings dry frequently triggers CAUTI, antibiotic-induced diarrhea, and heavier fecal contamination of the wound.
+- **Palliative care shift:** When healing is unrealistic, explicitly reframe goals with the patient and family—skip debridement except to remove malodorous necrotic tissue, extend dressing changes to every **3–5 days**, support eating as desired/tolerated, and explain that wound infection is likely without aggressive treatment.
+- **End-of-life skin changes (Kennedy terminal ulcer):** Rapidly evolving sacral skin changes—shaped like a pear, butterfly, or horseshoe and presenting as an abrasion, blister, or dark discoloration—often precede death by **~48 hours**. Thermography shows these pre-death color changes are **neither ischemic nor inflammatory**, and their pathophysiology remains unknown.
+
+<figure><img src="hams8e_ch33_figure-33-9_7b606a28.webp" alt="Figure 33.9"><figcaption>Sacral skin change occurring about 48 hours before death (Ham's 8e, Fig. 33.9, p. 351)</figcaption></figure>
+
+<p class="section-sources">Sources: Ham's 8e, pp. 339, 349, 351</p>
+
 </div>

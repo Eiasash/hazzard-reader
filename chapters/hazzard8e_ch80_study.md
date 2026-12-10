@@ -325,66 +325,161 @@ Past-exam questions linked to this chapter (8):
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
+
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-<h3 id="hams-ch55">Ham's chapter 55: Pulmonary Disease</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
-<figure><img src="hams8e_ch55_table-55-1_0b94a5fc.webp" alt="Table 55.1"><figcaption>Table 55.1 (Ham's p. 600)</figcaption></figure>
-<figure><img src="hams8e_ch55_figure-55-1_c5ee06c7.webp" alt="Figure 55.1"><figcaption>Figure 55.1 (Ham's p. 601)</figcaption></figure>
-<figure><img src="hams8e_ch55_table-55-2_a985c3ad.webp" alt="Table 55.2"><figcaption>Table 55.2 (Ham's p. 601)</figcaption></figure>
-<figure><img src="hams8e_ch55_figure-55-3_4d0bd3a7.webp" alt="Figure 55.3"><figcaption>Figure 55.3 (Ham's p. 603)</figcaption></figure>
-<figure><img src="hams8e_ch55_box-55-1_56e84fbf.webp" alt="Box 55.1"><figcaption>Box 55.1 (Ham's p. 603)</figcaption></figure>
-<figure><img src="hams8e_ch55_table-55-4_79c0693e.webp" alt="Table 55.4"><figcaption>Table 55.4 (Ham's p. 606)</figcaption></figure>
-<figure><img src="hams8e_ch55_table-55-7_4e2c87b6.webp" alt="Table 55.7"><figcaption>Table 55.7 (Ham's p. 608)</figcaption></figure>
-<figure><img src="hams8e_ch55_table-55-7_5cb4f9e2.webp" alt="Table 55.7"><figcaption>Table 55.7 (Ham's p. 609)</figcaption></figure>
-<figure><img src="hams8e_ch55_box-55-2_c34db85b.webp" alt="Box 55.2"><figcaption>Box 55.2 (Ham's p. 610)</figcaption></figure>
-<figure><img src="hams8e_ch55_table-55-8_650d7690.webp" alt="Table 55.8"><figcaption>Table 55.8 (Ham's p. 613)</figcaption></figure>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Symptoms and lung function testing · p. 601</strong></p>
-<ul>
-<li>Approximately one in four older adults report daytime- and sleep-related rhinitis and shortness of breath. More than 30% of older adults report cough symptoms.</li>
-<li>A valid study requires at least a 6-second exhalation.</li>
-<li>In most cases, PFT take between 15 and 30 minutes to complete.</li>
-<li>It is recommended that PFT be repeated at least annually for patients with chronic pulmonary conditions.</li>
-<li>Due to respiratory muscle weakness and decreased lung compliance with aging, chest X-rays in normal older adults without COPD or other airway disease are more likely to demonstrate increased lucency and diaphragmatic flattening.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Rhinosinusitis · pp. 603–604</strong></p>
-<ul>
-<li>Rhinosinusitis is defined as acute (&lt;4 weeks duration), sub-acute (4–12 weeks duration), and chronic (&gt;12 weeks duration).</li>
-<li>Chronic rhinosinusitis (CRS) affects 10% of the general population.</li>
-<li>CRS is defined by the presence of two or more of the following symptoms for &gt;12 weeks: nasal discharge, nasal FEV/VC No VC LLN Yes No TLC LLN Yes No Mixed defect DL, CO LLN Yes No ILD pneumonitis Emphysema • Fig.55.3Patientsmayormaynotpresentwiththeclassicpatterns,dependingontheirillnesses, severity,andlungfunctionbeforediseaseonset. Thedecisionsabouthowfartofollowthisdiagramare clinicalandwillvarydependingonthequestionsbeingaskedandtheclinicalinformationavailableatthe timeoftesting. Theforcedexpiratoryvolumeinsecond(FEV)/vitalcapacity(VC)ratioandVCshouldbe consideredfirst. Totallungcapacity(TLC)isnecessarytoconfirmorexcludethepresenceofarestrictive defectwhenVCisbelowthelowerlimitofnormal(LLN). Thealgorithmalsoincludesdiffusingcapacityfor carbonmonoxide(DLCO)measurementwiththepredictedvalueadjustedforhemoglobin. Inthemixed defectgroup,theDLCOpatternsarethesameasthoseforrestrictionandobstruction.CBchronic bronchitis;CWchestwall;ILDinterstitiallungdiseases;NMneuromuscular;PVpulmonaryvascular.</li>
-<li>Despite the highest prevalence of nasal polyps observed in persons age ≥60 years, older patients with CRS are more likely to report loss of smell and less rhinorrhea or nasal obstruction than young patients.</li>
-<li>In patients with clear nasal discharge when the etiology of rhinosinusitis is suspected to be viral, treatment should focus on pain relief with analgesics and relief of nasal obstruction with saline irrigation.</li>
-<li>Topical treatment with intranasal decongestants is effective, but it should be used with caution and for a short duration in older adults, especially those with hypertension or enlarged prostates.</li>
-<li>Antibiotics are usually only prescribed when symptoms are present for &gt;7 days or if they continue to worsen.</li>
-<li>Treatment of allergic rhinitis in older patients includes environmental control, intranasal glucocorticosteroids, and second-generation oral anti-histamine drugs as first-line therapy.</li>
-<li>Oral leukotriene receptor agonists should not be given as primary treatment.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Interstitial lung disease · pp. 609–610</strong></p>
-<ul>
-<li>The prevalence of ILD increases with age and is most commonly diagnosed in people aged 80–84 years.</li>
-<li>The most common diagnoses were IPF (&gt;30%), connective-tissue disease ILD (25%), and hypersensitivity pneumonitis (15%), with the remaining cases ascribed to drug-induced, postinfectious, and unclassifiable.</li>
-<li>Acute exacerbations of IPF are defined as acute deterioration in pulmonary function within the past 30 days associated with new ground-glass opacities on high-resolution CT and worsening dyspnea of unknown or known etiology.</li>
-<li>No treatments have been shown to be effective in the treatment of acute exacerbations and prognosis is very poor.</li>
-<li>Palliative care referral is strongly recommended for patients with IPF exacerbations, if they are not already engaged in the care of the patient living with IPF.</li>
-<li>For patients who meet criteria and are willing to consider lung transplant, an early referral should be made to a transplant center.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Pulmonary embolism · p. 610</strong></p>
-<ul>
-<li>However, D-dimer increases with age so that older patients often have false-positive test results, with lower specificity of the test in older patients.</li>
-<li>Age-adjusted Ddimer testing can be useful if PE is suspected, although it is less helpful in hospitalized patients or patients with cancer or prior VTE.</li>
-<li>Clinically suspected DVT—3 points Alternative diagnosis is less likely than PE—3 points Tachycardia (heart rate &gt;100 beats per minute)—1.5 points Immobilization ≥3 days OR surgery in previous 4 weeks—1.5 points History of DVT or PE—1.5 points Hemoptysis—1.0 point; malignancy treatment (within 6 months) or palliative—1.0 point Score &gt;6—High probability Score 2 to 6—Moderate probability Score &lt;2—Low probability DVTDeepveinthrombosis;PEpulmonaryembolism. clinical probability of PE.</li>
-<li>Outpatient therapy can be initiated in select patients with PE with a low risk of death as defined using the Pulmonary Embolism Severity Index (PESI) (class I or II) or a simplified PESI (sPESI) score of zero; parameters suggesting low mortality risk include normal blood pressure, no need for oxygen or pain control, absence of serious comorbidities (ischemic heart disease, chronic lung disease, liver or kidney failure, or cancer), normal mental status, and no history of recent bleeding or bleeding risk factors.</li>
-<li>Direct oral anticoagulants (apixaban, dabigatran, rivaroxaban) are recommended over warfarin for most patients with PEs, are usually prescribed as a fixed dose, and do not require routine laboratory monitoring.</li>
-<li>Caution should be used when prescribing these medications in patients with renal insufficiency and in patients at the extremes of weight.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Lung cancer · pp. 611–613</strong></p>
-<ul>
-<li>Two-thirds of new lung cancer diagnoses are in patients over the age of 65 years.</li>
-<li>Mortality from lung cancer exceeds that of other cancers, and 80% of deaths occur in those age ≥61 years.</li>
-<li>Several investigators have also found that older patients are less likely to be enrolled in clinical trials, referred to medical oncologists, receive chemotherapy or immunotherapy, or undergo surgery for lung cancer.</li>
-<li>For older patients with cancer, consensus guidelines from the National Comprehensive Cancer Network recommend the use of a Comprehensive Geriatric Assessment.</li>
-<li>However, the National Lung Cancer Screening Trial (NLST), published in 2011, was the first multicenter study to demonstrate an efficacious approach to reduce lung cancer mortality, with a relative mortality risk reduction of 20%.</li>
-<li>Although the false-positive rate for detecting nonmalignant nodules was 96%, the study has impacted clinical care and prioritized lung cancer screening for patients at risk based on age and smoking history.</li>
-<li>Based on these results and subsequent real-world studies following implementation, the US Preventive Services Task Force recommends screening for patients aged 50–80 years with a 20 pack-year smoking history within the past 15 years.</li>
-<li>Low-dose lung cancer screening is indicated for asymptomatic patients with at least a 20 pack-year smoking history who are current smokers or quit within the past 15 years and who have no known life-limiting condition. pulmonary guidelines that address issues specific to older adults are being developed.</li>
-</ul>
+
+### Lung development and the aging trajectory
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Rate of age-related lung function decline** | FEV₁ falls **25–30 mL/year** from ages 35–40 (accelerating up to **60 mL/year** after age 70) | Alveolar lung function declines from the fourth decade at roughly **35–50 mL/year** |
+
+- **Blunted hypercapnic response and symptom burden:** Aging alters airway reactivity and reduces sensitivity to hypercapnia, impairing exercise tolerance and delaying recognition of obstructive exacerbations. Roughly **1 in 4** older adults report daytime- and sleep-related rhinitis and dyspnea, and **>30%** report cough overall.
+
+**Physiologic changes in the respiratory system associated with aging**
+
+| Anatomic area | Change with aging | Associated symptoms / signs |
+| --- | --- | --- |
+| **Nasal passages** | Narrowed, decreased collagen | Chronic rhinosinus drainage, postnasal drip |
+| **Sinuses** | Decreased effective ciliary clearance, changes in microbiome | — |
+| **Pharynx and larynx** | Narrowed, thickened cartilage | Voice changes |
+| **Trachea** | More collapsible, especially with expiration | Dyspnea (especially with hyperventilation), tracheomalacia |
+| **Bronchioles** | Decreased collagen and impaired airway clearance | Dyspnea on exertion, positional dyspnea, hypoventilation / chronic hypercapnic respiratory failure |
+| **Alveoli** | Destruction, reduced numbers | — |
+| **Diaphragm** | Decreased contractility | — |
+| **Skeletal muscle** | Sarcopenia | — |
+| **Rib cage and spine** | Reduced expansion, kyphosis, disadvantaged mechanics of diaphragm | — |
+
+**Pulmonary symptom prevalence and differential diagnosis in older adults**
+
+| Symptom | Prevalence (%) | At-risk groups | Differential diagnosis |
+| --- | --- | --- | --- |
+| **Rhinitis** | 24.7 | Women, younger age, snoring, GERD | Allergy |
+| **Cough** | 9.0 | Women, smoking status, obesity, snoring, GERD | Asthma, ILD, postnasal drip, cancer, OSA, GERD, chronic bronchitis, chronic aspiration, bronchiectasis (non-CF and CF-related) |
+| **Dyspnea** | 25.0 | Chronic lung disease, multimorbidity, current smokers, obesity | Asthma, COPD, central airway obstruction/cancer, cardiac etiologies, deconditioning |
+| **Wheezing / chest tightness** | 12.0–18.6 | Women, obesity, occupational exposures | Asthma, COPD, cardiac etiologies |
+
+- **Geriatric rhinitis and rhinosinusitis:** Age-related nasal cartilage changes lengthen the nose and droop the tip, narrowing nasal airflow ("geriatric rhinitis"); total IgE falls with age, though atopic disease still occurs. Rhinosinusitis is classified as **acute (<4 weeks)**, **subacute (4–12 weeks)**, and **chronic (>12 weeks)**. **Chronic rhinosinusitis (CRS)** affects **10%** of the general population and requires **≥2** symptoms for >12 weeks (nasal discharge, congestion/obstruction, facial pain/pressure, or reduced/lost smell). Although nasal polyps peak at age **≥60 years**, older CRS patients more often report **loss of smell** and less rhinorrhea or obstruction; **60%** of CRS-with-polyps patients also have asthma (closely linked to severe eosinophilic late-onset asthma), nasal mucosal *Staphylococcus aureus* colonization reaches **73.2%**, otitis media is significantly linked to CRS in adults >50, and 2-year post-resection polyp recurrence is lower in older than younger adults (**11.6% vs 28.2%**).
+- **Common causes of rhinitis in older adults (Ham's Box 55.1):** Allergic, vasomotor, gustatory, nonallergic with eosinophilia, sleep apnea–treatment related, atrophic, systemic diseases (e.g., hypothyroidism), and medication-related (nasal decongestant cessation, aspirin especially with nasal polyps, erectile dysfunction drugs, antidepressants, antihypertensives).
+- **Rhinosinusitis and allergic rhinitis management:** Suspected viral rhinosinusitis (clear discharge) is managed with analgesics and **saline irrigation** (safe and effective vs placebo); reserve antibiotics for symptoms lasting **>7 days** or worsening. Topical intranasal decongestants should be used cautiously and only briefly in older adults (especially with hypertension or BPH). For CRS, use saline irrigation and topical nasal steroids (more effective than saline, but risk epistaxis). First-line allergic rhinitis therapy combines environmental control, intranasal glucocorticoids, and judicious **second-generation oral antihistamines** (watch anticholinergic effects; intranasal antihistamines may be combined with intranasal steroids); do **not** use oral leukotriene receptor antagonists as primary therapy.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 599–601, 603–604</p>
+
+### Cellular aging: senescence, immune defense, cilia and extracellular matrix
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Apoptosis in aging lung epithelium** | Senescent lung cells show **decreased apoptosis** alongside arrested proliferation and persistent SASP | Figure 55.1 depicts aging epithelium with **increased apoptosis** alongside senescence markers, larger average airspace size, decreased elasticity, higher end-expiratory volume, and increased soluble and cellular inflammation |
+
+<figure><img src="hams8e_ch55_figure-55-1_c5ee06c7.webp" alt="Figure 55.1"><figcaption>Representative structural, cellular, and inflammatory lung changes observed with aging (Ham's 8e, Fig. 55.1, p. 601)</figcaption></figure>
+
+<p class="section-sources">Sources: Ham's 8e, pp. 600–601</p>
+
+### Pulmonary function tests, airflow, lung volumes and gas transfer
+
+- **PFT feasibility, timing, and interpretation:** Valid spirometry requires a tight mouthpiece seal and at least a **6-second** forced exhalation; **10%–20%** of older adults cannot complete valid maneuvers due to cognitive or physical limits. Standard PFTs take **15–30 minutes**, and Ham's recommends repeating them at least **annually** in chronic pulmonary disease (though cost-effectiveness data are lacking). Interpret results using **age-specific z-scores** rather than fixed percentage cutoffs; a significant bronchodilator response is defined as a **≥10%** post-bronchodilator increase in FEV₁ or FVC. Respiratory muscle strength can be assessed via **maximal voluntary ventilation (MVV)**, **maximal inspiratory pressure (MIP)**, and **maximal expiratory pressure (MEP)**.
+- **6-minute walk test (6MWT) and aging chest radiograph:** Use a measured straight corridor (comfortable shoes; walk—not run—as far as possible in 6 minutes while continuously monitoring heart rate and SpO₂, plus end-test SpO₂, dyspnea, fatigue, and distance) to evaluate treatment response and exertional oxygen needs. Because of respiratory muscle weakness and lower lung compliance, chest radiographs in normal older adults without COPD commonly show **increased lucency and diaphragmatic flattening**.
+
+<figure><img src="hams8e_ch55_figure-55-3_4d0bd3a7.webp" alt="Figure 55.3"><figcaption>Pulmonary function test interpretation algorithm using lower limits of normal (LLN; each decision box tests whether the index exceeds LLN) and hemoglobin-adjusted DLCO (Ham's 8e, Fig. 55.3, p. 603)</figcaption></figure>
+
+- **Pulmonary embolism (PE) evaluation and treatment (pulmonary vascular correlate):** D-dimer rises with age, lowering specificity in older adults; **age-adjusted D-dimer** improves utility in suspected PE, though it is less helpful in hospitalized patients or those with cancer or prior VTE. Assess pretest probability first with **Wells criteria** or the Geneva score; **CT pulmonary angiography (CTPA)** has largely replaced V/Q scanning (false positives occur in low pretest probability and false negatives in high pretest probability). Select low-mortality-risk PE patients (**PESI class I–II** or **sPESI = 0**, with normal BP, no oxygen/pain-control need, no serious cardiopulmonary/hepatic/renal/cancer comorbidity, normal mental status, and no bleeding risk) can initiate **outpatient therapy**. Fixed-dose **DOACs** (apixaban, dabigatran, rivaroxaban) are preferred over warfarin for most patients (use caution in renal impairment and weight extremes), whereas **low-molecular-weight heparin** is recommended for cancer-associated PE.
+
+**Wells clinical prediction score for pulmonary embolism**
+
+| History or examination finding | Points |
+| --- | --- |
+| **Clinically suspected DVT** | 3.0 |
+| **Alternative diagnosis is less likely than PE** | 3.0 |
+| **Tachycardia (heart rate >100 bpm)** | 1.5 |
+| **Immobilization ≥3 days or surgery in previous 4 weeks** | 1.5 |
+| **History of DVT or PE** | 1.5 |
+| **Hemoptysis** | 1.0 |
+| **Malignancy treatment (within 6 months) or palliative** | 1.0 |
+
+- **Wells PE probability bands:** **<2** = low probability; **2–6** = moderate probability; **>6** = high probability.
+
+**Medications for asthma treatment in older adults**
+
+| Therapy | Use | Effectiveness | Side effects | Examples |
+| --- | --- | --- | --- | --- |
+| **Short-acting β-adrenergic agonist (SABA)** | Rescue medication | Bronchodilator; effect may be reduced in older adults | Tachycardia, hypokalemia | Albuterol |
+| **Inhaled corticosteroid (ICS)** | Maintenance / controller cornerstone | Reduces hospitalizations and mortality; may not be effective in neutrophilic-driven asthma | Candidiasis, hoarseness; osteoporosis and cataracts after many years of use | Beclometasone, budesonide, ciclesonide, fluticasone, mometasone, triamcinolone |
+| **Long-acting β-adrenergic agonist (LABA)** | Long-acting bronchodilator; should not be used alone without ICS | — | Tachycardia, muscle tremors; usually well tolerated | Formoterol, olodaterol |
+| **Long-acting muscarinic antagonist (LAMA)** | Add-on therapy to ICS/LABA | Effective bronchodilator useful in asthma–COPD overlap syndrome | Well tolerated in older adults | Tiotropium |
+| **Leukotriene receptor antagonist (LRA)** | Controller medication; not as effective as ICS | Improves symptoms, though less than in younger patients | Safe agent | Montelukast |
+| **Anti-IgE** | Atopic asthma unresponsive to ICS/LABA and/or LAMA | Reduces exacerbations and ED visits; may be effective at advanced age | Adrenal insufficiency, increased risk of parasitic infections | Omalizumab |
+| **Biologics (anti-IL-5/5R, anti-IL-4R)** | Refractory asthma in selected patients | May be effective in select older atopic patients | Weigh risks and benefits | Mepolizumab, dupilumab |
+| **Systemic corticosteroids** | Acute exacerbations uncontrolled with ICS | — | Diabetes, weight gain, osteoporosis, glaucoma, myopathy | — |
+
+**Medications used in patients with chronic obstructive pulmonary disease**
+
+| Class | Medication | Inhaler / formulation | Duration of action | Common side effects |
+| --- | --- | --- | --- | --- |
+| **SABA** | Fenoterol | MDI | 4–6 hours | Tremors, tachycardia, arrhythmia, hypokalemia |
+| **SABA** | Levalbuterol | MDI | 6–8 hours | Tremors, tachycardia, arrhythmia, hypokalemia |
+| **SABA** | Salbutamol (albuterol) | MDI / DPI | 4–6 hours (12 hours extended) | Tremors, tachycardia, arrhythmia, hypokalemia |
+| **SABA** | Terbutaline | DPI | 4–6 hours | Tremors, tachycardia, arrhythmia, hypokalemia |
+| **LABA** | Arformoterol | Nebulizer | 12 hours | Tremors, tachycardia, arrhythmia, hypokalemia |
+| **LABA** | Formoterol | DPI | 12 hours | Tremors, tachycardia, arrhythmia, hypokalemia |
+| **LABA** | Indacaterol | DPI | 24 hours | Tremors, tachycardia, arrhythmia, hypokalemia |
+| **LABA** | Olodaterol | SMI | 24 hours | Tremors, tachycardia, arrhythmia, hypokalemia |
+| **LABA** | Salmeterol | MDI / DPI | 12 hours | Tremors, tachycardia, arrhythmia, hypokalemia |
+| **SAMA** | Ipratropium bromide | MDI | 6–8 hours | Urinary retention, tachycardia, dry mouth, blurry vision, constipation |
+| **SAMA** | Oxitropium bromide | MDI | 7–9 hours | Urinary retention, tachycardia, dry mouth, blurry vision, constipation |
+| **LAMA** | Aclidinium bromide | DPI / MDI | 12 hours | Urinary retention, tachycardia, dry mouth, blurry vision, constipation |
+| **LAMA** | Glycopyrronium bromide | DPI | 12–24 hours | Urinary retention, tachycardia, dry mouth, blurry vision, constipation |
+| **LAMA** | Tiotropium | DPI / SMI | 24 hours | Urinary retention, tachycardia, dry mouth, blurry vision, constipation |
+| **LAMA** | Umeclidinium | DPI | 24 hours | Urinary retention, tachycardia, dry mouth, blurry vision, constipation |
+| **SABA / SAMA** | Fenoterol / ipratropium | SMI | 6–8 hours | SABA and SAMA class adverse effects |
+| **SABA / SAMA** | Salbutamol / ipratropium | SMI / MDI | 6–8 hours | SABA and SAMA class adverse effects |
+| **LABA / LAMA** | Formoterol / aclidinium | DPI | 12 hours | LABA and LAMA class adverse effects |
+| **LABA / LAMA** | Formoterol / glycopyrronium | MDI | 12 hours | LABA and LAMA class adverse effects |
+| **LABA / LAMA** | Indacaterol / glycopyrronium | DPI | 12–24 hours | LABA and LAMA class adverse effects |
+| **LABA / LAMA** | Vilanterol / umeclidinium | DPI | 24 hours | LABA and LAMA class adverse effects |
+| **LABA / LAMA** | Olodaterol / tiotropium | SMI | 24 hours | LABA and LAMA class adverse effects |
+| **Methylxanthine** | Aminophylline | Solution | 24 hours | Multiple drug interactions; arrhythmias, seizures, hypercalcemia, headache, insomnia |
+| **Methylxanthine** | Theophylline | Pill | 24 hours | Multiple drug interactions; arrhythmias, seizures, hypercalcemia, headache, insomnia |
+| **LABA / ICS** | Formoterol / beclomethasone | MDI | — | LABA class effects plus pneumonia |
+| **LABA / ICS** | Formoterol / budesonide | MDI / DPI | — | LABA class effects plus pneumonia |
+| **LABA / ICS** | Formoterol / mometasone | MDI | — | LABA class effects plus pneumonia |
+| **LABA / ICS** | Salmeterol / fluticasone | MDI / DPI | — | LABA class effects plus pneumonia |
+| **LABA / ICS** | Vilanterol / fluticasone | DPI | — | LABA class effects plus pneumonia |
+| **Triple (LABA / LAMA / ICS)** | Fluticasone / umeclidinium / vilanterol | DPI | — | Component class effects plus pneumonia |
+| **Triple (LABA / LAMA / ICS)** | Beclometasone / formoterol / glycopyrronium | MDI | — | Component class effects plus pneumonia |
+| **PDE-4 inhibitor** | Roflumilast | Oral | Daily | Diarrhea, nausea, anorexia, weight loss, sleep disturbance, headache |
+| **Mucolytic** | Erdosteine | Oral | — | — |
+| **Mucolytic** | Carbocysteine | Oral | — | — |
+| **Mucolytic** | N-acetylcysteine | Oral | — | — |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 600, 602–604, 606, 608–610</p>
+
+### Idiopathic pulmonary fibrosis
+
+- **Older-adult ILD epidemiology:** ILD prevalence rises with age and is most commonly diagnosed at ages **80–84 years**. In a cohort aged **≥70 years**, the most frequent diagnoses were **IPF (>30%)**, **connective-tissue disease ILD (25%)**, and **hypersensitivity pneumonitis (15%)**, with the remainder drug-induced, postinfectious, or unclassifiable.
+- **Clubbing, COPD overlap, and biopsy threshold:** Digital **clubbing** is a prominent exam finding in **45%–75%** of IPF patients (unlike emphysema, which rarely causes clubbing). Coexisting COPD and ILD can **pseudonormalize** PFT lung volumes as hyperinflation masks restriction, making chest imaging essential. Definite UIP on HRCT often avoids biopsy, whereas probable or indeterminate UIP or suspected alternative diagnoses may warrant bronchoscopy or surgical lung biopsy after multidisciplinary discussion.
+- **Acute exacerbations, GERD, and palliative care:** Acute IPF exacerbations are defined as acute pulmonary deterioration within **30 days** accompanied by **new ground-glass opacities on HRCT** and worsening dyspnea. No treatment has proven effective and prognosis is very poor (hospitalized patients receive supportive oxygen/ventilation per goals plus antibiotics and steroids); **palliative care referral is strongly recommended** for IPF exacerbations if not already engaged. Antacids may be considered when GERD coexists with IPF, but are not recommended in asymptomatic patients.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 609–610</p>
+
+### Protecting the aging lung
+
+- **Aspiration prevention and oral care:** Oropharyngeal dysphagia increases with age (especially with neurologic disease, sedating drugs, or feeding tubes); poor oral care increases **gram-negative aspiration pneumonia** risk, and recurrent aspiration can remodel airways into **bronchiectasis**.
+- **Smoking cessation and vaping:** Use the **three-step model** (Ask, Advise with pharmacotherapy [NRT, varenicline, or bupropion] and behavioral support, Connect to post-visit support). Quitting "cold turkey" may outperform gradual reduction, yet 6-month abstinence is only **22%**; even multimodal strategies succeed in roughly **1 in 4** attempts, making repeated offers essential. Do **not** recommend **vaping** for cessation in older adults due to limited trial data and reports of acute lung injury.
+- **Vaccination updates:** Annual influenza vaccination lowers influenza infection by roughly **50%**. **RSV** vaccination is recommended for all adults **≥75 years** and high-risk adults aged **60–74 years** (may not require annual repeats). **Two COVID-19 doses** separated by roughly **4 months** are recommended for adults **≥65 years**. For pneumococcal vaccination, Ham's notes **PCV20 or PCV15** (and PPSV23 1 year later if immunocompetent, or **8 weeks** later if immunocompromised).
+- **Lung cancer care and screening:** Two-thirds of new lung cancer diagnoses occur in adults **>65 years**, and **80%** of lung cancer deaths occur at age **≥61 years**, yet older adults are less likely to be enrolled in trials or receive oncology referral, chemotherapy/immunotherapy, or surgery. Because ECOG and Karnofsky scores miss cognitive impairment and IADL loss, NCCN recommends a **Comprehensive Geriatric Assessment (CGA)** in older patients with cancer. In **NLST** (~50,000 asymptomatic smokers aged 55–74 with ≥30 pack-years who quit ≤15 years prior), low-dose CT achieved a **20%** relative mortality reduction despite a **96%** false-positive rate for nonmalignant nodules. Based on subsequent data, **USPSTF** recommends annual low-dose CT screening for asymptomatic adults aged **50–80 years** with **≥20 pack-years** who currently smoke or quit within **15 years** and have no life-limiting comorbidity (note: Ham's printed Table 55.8 retains the earlier 55–77 year / ≥30 pack-year cutoffs).
+
+**Lung cancer screening criteria (Ham's Table 55.8)**
+
+| Patient group | Smoking history | Quit interval | Low-dose CT recommendation |
+| --- | --- | --- | --- |
+| **Asymptomatic patients aged 55–77 years** *(text updates to 50–80 years per USPSTF)* | ≥30 pack-years *(text updates to ≥20 pack-years)* | Current smoker or quit ≤15 years | Annual screening with low-dose CT |
+| **Asymptomatic patients aged >77 years** | ≤30 pack-years | Quit smoking >15 years ago | Low-dose CT screening should not be performed |
+| **Patients with comorbidities limiting early-stage treatment tolerance or life expectancy** | Any | Any | Low-dose CT screening should not be performed |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 611–613</p>
+
 </div>

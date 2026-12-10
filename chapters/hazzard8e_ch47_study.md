@@ -293,113 +293,175 @@ Affects **30%–50%** of institutionalized older adults with frequent UI (consti
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
+
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-<h3 id="hams-ch20">Ham's chapter 20: Constipation and Fecal Incontinence</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
-<figure><img src="hams8e_ch20_table-20-4_4523e61b.webp" alt="Table 20.4"><figcaption>Table 20.4 (Ham's p. 206)</figcaption></figure>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Definition, prevalence and types · pp. 200–203</strong></p>
-<ul>
-<li>The International Continence Society provides a definition of FI that is the ‘involuntary loss of liquid or solid stool that is a social or hygienic problem.’ Other bowel symptoms that may present with FI include rectal urgency, loss of stool with straining or Valsalva, seepage of stool after bowel movements, incomplete evacuation, and loss of stool without any sensory awareness.</li>
-<li>FI occurs in up to 15% of older women and men.</li>
-<li>Medications with associated time-limited diarrhea include metformin, high doses of protonpump inhibitors, acetylcholinesterase inhibitors, selective serotonin reuptake inhibitors, colchicine, and chemotherapeutic agents.</li>
-<li>Toxic levels of drugs, such as digoxin, can cause loose stool.</li>
-<li>Tube feedings may also be associated with loose stool.</li>
-<li>Two- or three-dimensional endoanal ultrasound evaluates structural defects in the external or internal anal sphincters.</li>
-<li>Endoanal ultrasound is done to evaluate patients with FI. 4.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Conservative and drug treatment · p. 206</strong></p>
-<ul>
-<li>Conservative therapies are often combined and improve mild FI by 50% to 95%, depending on the modality used.</li>
-<li>Dietary modifications should focus on avoiding triggers for loose stool, such as lactose-containing products.</li>
-<li>A small study comparing psyllium or gum arabic with a placebo improved rates of FI in individuals with diarrhea-predominant FI.</li>
-<li>Older adults with cognitive problems and adults with spinal cord injury may not be good candidates for biofeedback.</li>
-<li>Two randomized controlled clinical trials for FI comparing educational advice alone, loperamide with advice, biofeedback alone, and the combination of loperamide and biofeedback showed that loperamide and biofeedback were no better than advice alone in improving FI frequency.A few studies show no improvement in FI with a home electrical stimulation unit over a sham unit or office-based treatment.</li>
-<li>Given the anticholinergic properties of diphenoxylate plus atropine, this treatment should be avoided in older adults, and loperamide should be considered given similar efficacy.</li>
-<li>Occasionally, when antidiarrheal drugs are not effective for improving diarrhea-associated FI, a trial with cholestyramine is warranted.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Procedures and skin care · p. 207</strong></p>
-<ul>
-<li>An office-based procedure involves the perianal injection of dextranomer microspheres and hyaluronic acid. Initial data showed a reduction in FI episodes, and long-term data are needed. Studies involving other injectable agents into the perianal area have not shown improvement in FI episodes.</li>
-<li>Often, 12 weeks of treatment are needed to see improvement in symptoms.</li>
-<li>Data from adequately powered randomized controlled trials for PTNS treatment for FI did find improvements in FI symptoms, except among participants with more urge-predominant FI symptoms.</li>
-<li>After using PTNS or if PTNS is not an option, patients may consider a surgically implanted neuromodulation device. These devices stimulate the sacral nerves (at S3) and improve symptoms compared with conservative measures.</li>
-<li>Overlapping sphincteroplasty can be used to repair a torn anal sphincter, which most commonly results from an obstetric injury and can be an occult finding in older women.</li>
-<li>Use of an artificial bowel sphincter has significant associated morbidity, and colostomy is essentially used as a salvage procedure.</li>
-<li>Skin barrier cream is recommended to help prevent and occasionally treat erythema and maceration that can occur from FI.Several moisture barrier/skin protectant creams/pastes are available for OTC use and often include zinc oxide and dimethicone. not warranted unless alarm symptoms are present.</li>
-</ul>
-<h3 id="hams-ch37">Ham's chapter 37: Urinary Incontinence</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Urinary incontinence prevalence</td><td>Community: approximately <strong>35%</strong> women, <strong>22%</strong> men; nursing homes approaching <strong>60%</strong> (p. 699).</td><td>Community adults over <strong>65</strong>: <strong>15% to 30%</strong>; nursing homes up to <strong>70%</strong> (Ham's p. 390).</td></tr>
-<tr><td>PVR measurement and imaging</td><td>Portable ultrasound within a few minutes of voiding (p. 707).</td><td>Measure PVR by ultrasound within <strong>10–15 minutes</strong>; confirm high values with repeat scan; skip upper-tract imaging for isolated urinary symptoms (Ham's p. 395).</td></tr>
-</tbody>
-</table>
+
+### Epidemiology, micturition physiology, and aging
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Urinary incontinence prevalence** | Community: approximately **35%** women, **22%** men; nursing homes approaching **60%** | Community adults over **65**: **15%–30%** (up to **50%** of older women); nursing homes up to **70%** |
+
+- **Age-related bladder changes:** Maximum detrusor voiding contraction averages **30%** weaker in older women and **12%** weaker in older men. In women, bladder capacity declines when detrusor overactivity is present, but not in its absence. More recent data link detrusor overactivity to **frailty** rather than chronological age alone.
+
+<figure><img src="hams8e_ch37_figure-37-1_0d0648fb.webp" alt="Figure 37.1"><figcaption>Physiology of micturition (Ham's 8e, Fig. 37.1, p. 391)</figcaption></figure>
+
+<p class="section-sources">Sources: Ham's 8e, pp. 390–392</p>
+
+### Reversible causes and medications worsening continence
+
+- **Additional comorbid contributors:** **Vitamin B12 deficiency** can impair bladder sensation and cause detrusor underactivity via peripheral neuropathy. **Asthma and COPD** trigger stress UI through chronic cough, and **sleep apnea** causes nocturia and occasionally UI.
+
+**Medications commonly associated with urinary incontinence**
+
+| Medication / class | Adverse effects / comments |
+| --- | --- |
+| **ACEIs** | Cough (stress UI) or cough-induced urge UI |
+| **Alcohol** | Frequency, urgency, sedation, immobility |
+| **α-adrenergic agonists** | Outlet obstruction (men) |
+| **α-adrenergic blockers** (Avoid, Beers) | Stress leakage (women) |
+| **Anticholinergics** (Avoid, Beers) | Impaired emptying, delirium, fecal impaction |
+| **Cholinesterase inhibitors** | Increased uninhibited contractions and urgency |
+| **CCBs** | Impaired detrusor contraction, edema with nocturnal diuresis |
+| **Estrogen** (oral, transdermal; Beers) | Stress and mixed UI (women); avoid systemic estrogens in women with UI |
+| **GABA-ergics** (gabapentin, pregabalin) | Edema, nocturnal diuresis |
+| **Loop diuretics** | Polyuria, frequency, urgency |
+| **NSAIDs** | Edema, nocturnal diuresis |
+| **Thiazolidinediones** | Edema, nocturnal diuresis |
+| **Sedative-hypnotics** | Sedation, delirium, immobility |
+| **SGLT2i agents** | Diuresis, polyuria |
+| **Opioid analgesics** | Constipation, sedation, delirium |
+| **TCAs** (Avoid, Beers) | Anticholinergic effects, sedation, immobility |
+| **Antipsychotics** (Avoid, Beers) | Anticholinergic effects, sedation, immobility |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 392–393</p>
+
+### Types of persistent urinary incontinence
+
+- **Stress UI subtypes:** Distinguish **pelvic floor weakness** (urethral descent with coughing or sneezing) from **intrinsic sphincter deficiency (ISD)** (loss of mucosal/muscular closure from aging, pelvic surgery, or radiation, causing severe leakage on minimal exertion or even at rest).
+- **Overflow UI:** Defined by Ham's as involuntary leakage with **>300 mL** retained after voluntary voiding (**chronic** if **>300 mL** on at least two occasions over 6 months; differs from Hazzard's >200 mL abnormal PVR cutoff). Leakage is worse upright and minimal when supine.
+- **Functional UI:** Current guidelines no longer use "functional incontinence" as a standalone subtype; impaired mobility or cognition is framed as a contributing factor to address alongside lower urinary tract mechanisms.
+
+**Differences in incontinence types by clinical symptoms, examination, and management**
+
+| Type of UI | Clinical symptoms | Exam / findings | Management |
+| --- | --- | --- | --- |
+| **Stress UI** | Leakage with increased intraabdominal pressure (coughing, sneezing, exercise) | Women: ± atrophic changes; men: history of prostatectomy; normal PVR | Behavioral/lifestyle: PFMT, weight loss; urethral bulking or topical estrogen in women; duloxetine; surgery |
+| **Urge UI** | Sudden, intense urge to urinate followed by involuntary leakage | Women: ± atrophic changes; normal PVR | Behavioral/lifestyle: bladder training, PFMT; antimuscarinic or beta-3 agonists; botulinum toxin; neuromodulation |
+| **Mixed UI** | Combination of stress and urge incontinence; classify predominant type | Findings consistent with both stress and urge incontinence | Prioritize predominant type (SUI or UUI first); often necessary to address both components |
+| **Overflow UI** | Frequent or constant dribbling while standing; sensation of incomplete emptying | PVR ≥300 mL, usually higher; urologic evaluation to differentiate anatomic, neurologic, and other causes | Double voiding, clean intermittent catheterization, treatment of underlying cause |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 391–392</p>
+
+### Clinical evaluation, postvoid residual, and referral
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **PVR measurement and imaging** | Portable ultrasound within a few minutes of voiding; **>200 mL** abnormal | Measure PVR by ultrasound within **10–15 minutes**; confirm high values with a repeat scan; **>300 mL** often used as elevated (no strict consensus); skip upper-tract imaging for isolated lower urinary tract symptoms |
+
+- **Exam and testing nuances:** In men, digital rectal exam detects nodules, masses, and impaction, but does **not** reliably judge prostate size or outlet obstruction (such as median lobe hypertrophy). Persistent asymptomatic bacteriuria after treating a symptomatic UTI should not delay UI evaluation or treatment.
+- **Bladder diaries and questionnaires:** Tracking fluid types (caffeinated and carbonated beverages, late-evening fluids), voided volumes, and leaks over a few days guides behavioral adjustments—and in one study of postprostatectomy UI, keeping a voiding diary itself had a therapeutic benefit.
+- **Urodynamics:** Not recommended for initial evaluation; reserve for complex cases, diagnostic uncertainty, failed therapy, or pre-surgery, noting no consistent correlation between urodynamic results and stress UI surgical success.
+
+<figure><img src="hams8e_ch37_box-37-1_f605df4f.webp" alt="Box 37.1"><figcaption>ICIQ-UI Short Form questionnaire (printed as Box 37.1, UDI-6, in Ham's 8e, p. 394)</figcaption></figure>
+
+**Example of a bladder diary**
+
+| Time of day | Fluid intake (mL) | Voiding time | Volume voided (mL) | Leakage episodes | Activity at time of leakage |
+| --- | --- | --- | --- | --- | --- |
+| 7:00 a.m. | 250 (coffee) | 7:15 a.m. | 150 | None | — |
+| 8:00 a.m. | 150 (water) | 9:15 a.m. | 200 | Small leakage during cough | Coughing while sitting |
+| 9:00 a.m. | 200 (water) | 12:30 p.m. | 250 | None | — |
+| 12:00 p.m. | 300 (water) | 3:30 p.m. | 275 | Urgency-associated leakage | Trying to reach the bathroom |
+| 3:00 p.m. | 200 (water) | 6:15 p.m. | 225 | None | — |
+| 6:00 p.m. | 250 (juice) | 9:30 p.m. | 300 | None | — |
+| 9:00 p.m. | 100 (water) | — | — | Small leakage during transfer to bed | Transferring to bed |
+| 2:00 a.m. | — | 2:15 a.m. | 200 | None | — |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 393–395</p>
+
+### Behavioral, lifestyle, and environmental management
+
+**Urinary incontinence stepwise treatments**
+
+| Intervention | Target type of incontinence |
+| --- | --- |
+| **Lifestyle** | All types |
+| **Behavioral** | Urge, stress, mixed |
+| **Medications** | Urge, urge-predominant mixed |
+| **Devices** | Stress |
+| **Minimally invasive** | Refractory urge, stress |
+| **Surgery** | Stress |
+
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Bladder training interval progression (From Ham's 8e, p. 396)</strong></p>
-<pre data-reader-metadata="hams-visual"><code class="language-flow">Start timed voiding every 2 hours and track dry days (Ham's 8e, p. 396)
-After 2 dry days: extend voiding gap by 30–60 minutes (Ham's 8e, p. 396)
-Continue step-ups toward a maximum 4-hour daytime voiding interval (Ham's 8e, p. 396)</code></pre>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
-<figure><img src="hams8e_ch37_figure-37-1_0d0648fb.webp" alt="Figure 37.1"><figcaption>Figure 37.1 (Ham's p. 391)</figcaption></figure>
-<figure><img src="hams8e_ch37_table-37-1_10106fab.webp" alt="Table 37.1"><figcaption>Table 37.1 (Ham's p. 391)</figcaption></figure>
-<figure><img src="hams8e_ch37_table-37-2_251b486e.webp" alt="Table 37.2"><figcaption>Table 37.2 (Ham's p. 393)</figcaption></figure>
-<figure><img src="hams8e_ch37_box-37-1_f605df4f.webp" alt="Box 37.1"><figcaption>Box 37.1 (Ham's p. 394)</figcaption></figure>
-<figure><img src="hams8e_ch37_table-37-3_d144812d.webp" alt="Table 37.3"><figcaption>Table 37.3 (Ham's p. 395)</figcaption></figure>
-<figure><img src="hams8e_ch37_table-37-4_153170c5.webp" alt="Table 37.4"><figcaption>Table 37.4 (Ham's p. 396)</figcaption></figure>
-<figure><img src="hams8e_ch37_box-37-2_0795494b.webp" alt="Box 37.2"><figcaption>Box 37.2 (Ham's p. 397)</figcaption></figure>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Prevalence and age-related changes · pp. 390–392</strong></p>
-<ul>
-<li>In nursing home settings, the prevalence can be as high as 70%, reflecting the compounded effects of aging, comorbid conditions, limited mobility, and functional impairment.</li>
-<li>Detrusor muscle maximum voiding contraction was on average 30% less powerful in older women and 12% less powerful in aged men.</li>
-<li>Aging has long been associated with an increase in involuntary detrusor contractions, while more recent data found that frailty (not age) was associated with detrusor overactivity.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Types and contributors · p. 392</strong></p>
-<ul>
-<li>Overflow Incontinence Overflow incontinence (from urinary retention) is defined as involuntary loss of urine when there is more than 300 mL of urine retained in the bladder after voluntary emptying.</li>
-<li>The problem can be either acute or chronic; chronic is defined as &gt;300 mL on at least two occasions over 6 months.</li>
-<li>Incontinence is more common when upright and minimal while resting supine.</li>
-<li>Functional Incontinence Functional incontinence is an older term not used in current guidelines.</li>
-<li>Functional impairment is now viewed as a common contributing factor and one that is seen in many older people with limited mobility or cognitive decline.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Evaluation · pp. 393–395</strong></p>
-<ul>
-<li>Please ring a number between 0 (not at all) and 10 (a great deal) 0 1 2 3 4 5 6 7 8 9 10 not at all a great deal Thank you very much for answering these questions.</li>
-<li>While there is no consensus on what constitutes an elevated PVR, greater than 300 mL is often used.</li>
-<li>Urodynamic Testing Urodynamic studies are not recommended for initial evaluation of UI but may be indicated in complex cases, when there is diagnostic uncertainty, when treatment fails, or before surgical intervention.</li>
-<li>Urodynamics distinguish between different types of incontinence by measuring bladder pressure, detrusor activity, and urinary flow rates; however, there is no consistent correlation between the results of urodynamic testing and the success of surgery for SUI.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Behavioral treatment · pp. 396–397</strong></p>
-<ul>
-<li>Bladder training (BT): This is the primary intervention for urge, stress, and mixed incontinence (level of evidence [LOE] = B), including postprostatectomy UI, but only shows sustained benefit when practiced routinely.</li>
-<li>The initial toileting frequency can be every 2 h or based on the smallest voiding interval on a bladder diary.</li>
-<li>After 2 days without UI, they should gradually increase the intervals between voids by 30–60 minutes until reaching 4 h between voids.</li>
-<li>A caregiver monitors the patient and encourages him or her to report any need to void, then prompts the patient to toilet on a regular schedule during the day (usually every 2–3 h), then leads the patient to the bathroom and gives the patient positive feedback when he or she voids.</li>
-<li>Patients most likely to improve with a 3-day trial have moderate voiding frequency (four or fewer during the day [12 h]) and are able to accept and follow the prompt to toilet at least 75% of the time.</li>
-<li>If there is no decrease in UI after a 3-day trial, staff should stop prompted voiding and do a check and change.</li>
-<li>Toileting routines without prompting, such as habit training (based on a patient’s usual voiding schedule) and scheduled voiding (using a set schedule), are not effective and should be avoided.</li>
-<li>Fluid management: Patients are advised to moderate their fluid intake (between 32 and 64 ounces/day), avoiding excessive consumption and ensuring intake is spread throughout the day.</li>
-<li>Experts recommend greatly limiting fluid intake after suppertime to reduce nocturia.</li>
-<li>Weight loss has been shown to reduce the number of incontinence episodes regardless of type (SUI, UUI, and mixed) and is the only evidence-based behavioral treatment (LOE = A).</li>
-<li>More recently, the association of smoking with UI has been seen across all UI types (SUI, UUI, and mixed).</li>
-<li>Commercially available pessary-like devices (Uresta and Impressa) have some evidence of effectiveness at reducing SUI. Uresta is a medical-grade plastic device that appears effective at reducing SUI during exercise for up to 12 months with a high degree of patient satisfaction.</li>
-<li>While evidence of effectiveness is limited, some experts recommend a trial.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Drugs · p. 397</strong></p>
-<ul>
-<li>Mirabegron: AE: hypertension Vibegron: No effect on blood pressure and are recommended with strong evidence.</li>
-<li>Trials should be for at least 3 months.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Procedures · pp. 397–398</strong></p>
-<ul>
-<li>The effect lasts for 6 to 12 months, and repeat injections are often required.</li>
-<li>The most frequent complication is UTI, and urinary retention can occur, requiring clean intermittent catheterization.</li>
-<li>Patients require lifelong surveillance to monitor for lead displacement, malfunction, and battery wear.</li>
-<li>Colposuspension, midurethral sling, and autologous sling are the surgical procedures of choice.</li>
-<li>Sling procedures are the most common surgical treatment for stress incontinence in women and are generally successful, with 83% of women reporting satisfaction due to improved UI symptoms after 5 years.</li>
-<li>Particular attention must be paid to patient selection in older patients as age was found to be an independent risk factor for surgical complications (mesh erosion and groin pain), and while still generally effective, older women were less likely to report symptom improvement and more likely to undergo retreatment.</li>
-<li>Obese women have lower success rates and those with MUI can expect that treating only the stress component of the MUI will be less successful than for women with isolated SUI.</li>
-<li>Urethral bulking agents are an option for women who request a low-risk procedure, understanding that efficacy is lower than with other surgical procedures, repeat injections are likely, and that the long-term durability and safety are not established, although recent data is promising.</li>
-<li>Urethral bulking agents are not recommended for men with postprostatectomy UI, with studies showing low rates of success and inconsistency between studies.</li>
-<li>For men with moderate or severe SUI (a general complication of prostatectomy), an artificial sphincter is an option.</li>
-</ul>
+<pre data-reader-metadata="hams-visual"><code class="language-flow">Start timed voiding every 2 hours (or shortest diary interval)
+After 2 dry days: extend voiding gap by 30–60 minutes
+Continue step-ups toward a maximum 4-hour daytime voiding interval</code></pre>
+
+- **Bladder training (LOE B):** First-line for urge, stress, and mixed UI (including postprostatectomy UI), but sustained benefit requires routine practice. When urge hits, stand still or sit, perform pelvic floor contractions, and breathe slowly until the wave subsides before walking to void.
+- **PFMT protocol:** Ham's details isolated **6–8 s** holds (no buttock/abdomen/thigh contraction), **8–12** reps/set, **3 sets** starting **3–4×/week** for at least **15–20 weeks**, progressing across sitting, standing, and walking and alternating fast and slow squeezes.
+- **Prompted voiding (dementia / LTC):** Best 3-day trial responders void **≤4 times** per 12-hour day and follow prompts **≥75%** of the time; if leakage does not drop after 3 days, stop and switch to check-and-change. *Differs from Hazzard:* Ham's states non-prompted habit training and scheduled voiding are ineffective and should be avoided.
+- **Lifestyle targets:** Moderate total fluid intake to **32–64 oz/day** spread across the day and sharply limit fluids after supper for nocturia. **Weight loss** reduces all UI types (SUI, UUI, mixed) and is the only **LOE A** behavioral intervention. **Smoking** (notably >20 cigarettes/day) is now linked to all UI types, not only SUI.
+- **Frail older adults and LTC:** Mobility exercise reduces UI; pair absorbent products with routine skin inspection, prompt changing, and barrier creams to prevent incontinence-associated dermatitis (IAD).
+
+<p class="section-sources">Sources: Ham's 8e, pp. 396–398</p>
+
+### Pharmacotherapy, procedures, devices, and catheters
+
+- **UUI / OAB prescribing principles:** Prefer long-acting antimuscarinics (fewer AEs than immediate-release), review total anticholinergic burden first, reassess efficacy and side effects early, and monitor PVR when a drug may impair emptying or when combining a β3-agonist with an antimuscarinic. If an antimuscarinic fails, escalate dose, switch agent, switch to a β3-agonist, or combine an antimuscarinic with a β3-agonist.
+- **Topical vaginal estrogen:** Improves urethral mucosal tone and vascularity in women with GSM-related LUTS or SUI/mixed UI; allow at least a **3-month** trial.
+- **Beta-3 agonist class AEs:** Headache, dizziness, nasopharyngitis, nausea, diarrhea, and constipation.
+
+**Medications for OAB, UUI, and urge-predominant mixed UI**
+
+| Class | Agent | Formulation, dosing, and key cautions |
+| --- | --- | --- |
+| **Antimuscarinic** | **Oxybutynin** | Immediate- and extended-release, topical gel, and patch (class AEs: dry mouth, blurry vision, dry eyes, delirium/confusion/dementia) |
+| **Antimuscarinic** | **Tolterodine** | Immediate- and long-acting; CYP450 interactions |
+| **Antimuscarinic** | **Trospium** | Caution in liver dysfunction; dose 1×/day if age >75 or CrCl <30 |
+| **Antimuscarinic** | **Darifenacin** | Gastric retention; not recommended in severe liver impairment |
+| **Antimuscarinic** | **Solifenacin** | Gastric retention; not recommended in severe liver impairment; max 5 mg if CrCl <30 |
+| **Antimuscarinic** | **Fesoterodine** | Max 4 mg if CrCl <30 |
+| **Beta-3 agonist** | **Mirabegron** | AE: hypertension; monitor PVR if combined with antimuscarinic |
+| **Beta-3 agonist** | **Vibegron** | No effect on blood pressure; monitor PVR if combined with antimuscarinic |
+
+- **Continence devices:** Over-the-counter pessary-like SUI devices (**Uresta**, **Impressa**) have some evidence of benefit—Uresta reduced exercise-related SUI for up to **12 months** with high satisfaction; conventional pessaries have limited evidence, though some experts still recommend a trial.
+- **Refractory UUI / OAB procedures:**
+  - **Intradetrusor botulinum toxin A** (strong recommendation): lasts **6–12 months** (repeat injections often needed); most common complication is **UTI**, and urinary retention may require clean intermittent catheterization.
+  - **Sacral neuromodulation:** requires **lifelong surveillance** for lead displacement, malfunction, and battery wear.
+  - **PTNS:** minimal adverse effects; requires a trial period before any permanent implant.
+- **Stress and mixed UI procedures:**
+  - **Midurethral sling, colposuspension, and autologous fascial sling** are the surgical options of choice in women; slings are most common (**83%** satisfied at 5 years). Age is an independent risk factor for surgical complications (**mesh erosion**, **groin pain**), and older women report lower improvement and higher retreatment; obesity and treating only the stress component of mixed UI also lower success.
+  - **Urethral bulking agents:** low-risk option for women accepting lower efficacy, likely repeat injections, and unestablished long-term durability/safety (though recent data are promising). **Not recommended** for male postprostatectomy UI (low, inconsistent success).
+  - **Artificial urinary sphincter** (moderate-to-severe male postprostatectomy SUI): can cure UI, but carries high rates of complications, mechanical failure, and explantation.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 397–398</p>
+
+### Fecal incontinence
+
+- **Definition and prevalence:** The International Continence Society defines FI as involuntary loss of liquid or solid stool that is a social or hygienic problem (may accompany urgency, straining/Valsalva leakage, post-defecation seepage, incomplete evacuation, or passive loss without awareness). FI affects up to **15%** of older women and men; in long-term care, up to **81%** of residents in one report had symptoms of constipation and FI.
+- **Subtypes and loose-stool triggers:** Primary FI divides into **urgency FI** (strong urge, often loose stool), **passive FI** (leakage without sensation or post-bowel-movement seepage), and **overflow FI** (seepage around impaction in frail/LTC residents). Loose-stool drug triggers include time-limited diarrhea from **metformin**, high-dose **PPIs**, **cholinesterase inhibitors**, **SSRIs**, **colchicine**, and **chemotherapy**; flora shifts from **antibiotics**; toxic drug levels (e.g., **digoxin**); OTC laxatives/NSAIDs; and **tube feedings**.
+- **Evaluation:** Ask using patient-friendly terms ("accidental bowel leakage") and the **Bristol Stool Form Scale**. Colonoscopy or endoscopy is not warranted unless alarm symptoms are present (hematochezia, positive FOBT, obstructive symptoms, weight loss ≥10 lb, stool caliber change, new iron-deficiency anemia, family history of colon cancer/IBD). **2D/3D endoanal ultrasound** identifies internal or external anal sphincter defects, scarring, or thinning.
+
+**The Bristol Stool Form Scale**
+
+| Type | Description |
+| --- | --- |
+| **1** | Separate hard lumps like nuts (difficult to pass) |
+| **2** | Sausage shaped but lumpy |
+| **3** | Like a sausage but with cracks on surface |
+| **4** | Like a sausage or snake, smooth and soft |
+| **5** | Soft blobs with clear-cut edges (passes easily) |
+| **6** | Fluffy pieces with ragged edges, a mushy stool |
+| **7** | Watery, no solid pieces, entirely liquid |
+
+- **Conservative and drug therapy:** Combined conservative care improves mild FI by **50%–95%** depending on modality. Avoid loose-stool triggers (e.g., lactose); in a small study, **psyllium** or **gum arabic** reduced diarrhea-predominant FI vs placebo. **Biofeedback** requires symptom awareness and active participation—older adults with cognitive impairment or spinal cord injury may not be good candidates; two RCTs found loperamide and biofeedback were no better than educational advice alone for FI frequency, and a few studies found home electrical stimulation no better than sham or office therapy. For diarrhea-associated FI, prefer **loperamide** and **avoid diphenoxylate-atropine** (anticholinergic burden with similar efficacy); if antidiarrheals fail, consider a trial of **cholestyramine** (limited data in older adults).
+- **Procedures and skin care:** Perianal **dextranomer microspheres with hyaluronic acid** reduced FI episodes in initial data (long-term data needed; other injectables showed no benefit). **PTNS** often requires **12 weeks** to show benefit and improved FI in RCTs except among more urge-predominant FI; surgically implanted **S3 sacral neuromodulation** improves symptoms over conservative care. **Overlapping sphincteroplasty** repairs torn sphincters (often occult obstetric injury; limited data in older women), artificial bowel sphincters carry major morbidity, and colostomy is a salvage option. OTC barrier creams/pastes with **zinc oxide** or **dimethicone** help prevent and occasionally treat FI-related erythema and maceration.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 200–203, 206–207</p>
+
 </div>

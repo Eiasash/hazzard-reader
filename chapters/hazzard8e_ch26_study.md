@@ -428,35 +428,52 @@ All six past questions test Israeli statutes and Ministry of Health instructions
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
+
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-<h3 id="hams-ch24">Ham's chapter 24: Driving</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
-<figure><img src="hams8e_ch24_box-24-1_8e4bdf46.webp" alt="Box 24.1"><figcaption>Box 24.1 (Ham's p. 245)</figcaption></figure>
-<figure><img src="hams8e_ch24_box-24-2_f7c307e6.webp" alt="Box 24.2"><figcaption>Box 24.2 (Ham's p. 246)</figcaption></figure>
-<figure><img src="hams8e_ch24_figure-24-1_c6ebfeb8.webp" alt="Figure 24.1"><figcaption>Figure 24.1 (Ham's p. 249)</figcaption></figure>
-<figure><img src="hams8e_ch24_box-24-4_35e9bd1f.webp" alt="Box 24.4"><figcaption>Box 24.4 (Ham's p. 250)</figcaption></figure>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Assessing the older driver · pp. 244–246</strong></p>
-<ul>
-<li>In 2021, nearly 7500 people aged 65 and older were killed in traffic crashes, which was a 14% increase from the year before.</li>
-<li>It is important to note, however, that when you further stratify by age, drivers aged 65–74 had a lower fatality rate than drivers aged &lt;65.</li>
-<li>Furthermore, older adults involved in traffic crashes are less likely to have a blood alcohol concentration above the legal limit or to be speeding. Younger drivers are more frequently involved in crashes related to behaviors such as these, whereas crashes involving older drivers more often result from a decline in cognitive processing, such as inattention or slowed visual speed, or from medical conditions, such as hypoglycemia, seizures, or syncope.</li>
-<li>Ideally, driving should be asked about at every visit with an older adult.</li>
-<li>Fortunately, there is evidence that just having this conversation can be associated with fewer road crashes. Additionally, older adult drivers already self-regulate their driving, so this regulation can be used as part of the conversation.</li>
-<li>Age alone is not to be considered a red flag, but increasing age does carry a higher rate of associated risk factors that we need to consider.</li>
-<li>Visual field loss may be present in 18%–30% of adults greater than age 70 as a result of these conditions. This visual field loss has been found to have more of an impact on driving ability than visual acuity alone.</li>
-<li>A more pronounced reduction in contrast sensitivity can occur with the development of cataracts, and there is evidence that removal of cataracts is associated with a lower incidence of crashes.</li>
-<li>However, impaired range of motion (ROM) (especially of the neck) and inability to walk 10 feet and back in &lt;9 seconds did correlate with impaired driving skills.</li>
-<li>Part of this assessment, as recommended in the American Geriatrics Society publication Clinician’s Guide to Assessing and Counseling Older Drivers, includes the Rapid Pace Walk, the Get Up and Go test, and an assessment of range of motion. Motor strength testing was not found to correlate with behind-thewheel testing, most likely because of the availability of power controls and adaptive equipment in recent years.</li>
-<li>We review the National Highway Traffic Safety Administration fact sheets, which advise a 3-month hiatus from driving for any episodes of hypoglycemia requiring outside intervention.</li>
-<li>This is especially true for events such as acute myocardial infarction, stroke, traumatic brain injury, syncope, hypoglycemia, and delirium.</li>
-<li>Hospitalized patients and patients treated in the emergency room should routinely be advised about driving (or not) before discharge, especially when they are taking newly prescribed sedative or narcotic medications.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Stopping driving and reporting · pp. 248–250</strong></p>
-<ul>
-<li>Driving cessation is an expected but highly stressful transition, and it has been associated with several adverse health outcomes for older adults, including cognitive decline and depressive symptoms,as well as a higher rate of entry into long-term care following this transition. This is not surprising as, for many people, driving is a symbol of freedom and independence, and in many parts of the country, driving is the only way to access needed resources.</li>
-<li>With the former—as with all drivers—it is first important to understand their reasons.</li>
-<li>For example, if they are a caregiver for someone who relies on them for transportation, the recommendation to stop driving will be better received and more successful by connecting them with the proper resources ahead of time.</li>
-<li>If there is no acceptable caregiver or surrogate decision-maker, guardianship may have to be obtained as a last resort.</li>
-<li>In Canada, about 75% of physicians surveyed feel that reporting a patient as an unsafe driver places them in a conflict of interest and negatively impacts both the patient and the physician–patient relationship, yet 72.4% agreed that physicians should be legally responsible for reporting unsafe drivers.</li>
-</ul>
+
+### Confidentiality and its exceptions
+
+- **Routine driving screening and crash profile:** Ask about driving at every older-adult visit—simply initiating the discussion is associated with fewer road crashes, and many older drivers already self-regulate (avoiding night, poor weather, and heavy traffic). Age alone is not a red flag (drivers aged **65–74** have a lower fatality rate than drivers <65), and older-driver crashes are less often linked to speeding or alcohol; instead, they more often stem from cognitive processing decline (inattention, slowed visual speed) or medical events such as **hypoglycemia, seizures, or syncope**.
+- **Vision and physical screening cut-offs:** **Visual field loss** affects **18%–30%** of adults >70 and impairs driving more than acuity alone; reduced **contrast sensitivity** also increases crash risk, and cataract removal is associated with lower crash incidence. **Impaired range of motion** (especially of the neck) and inability to complete the **Rapid Pace Walk** (walk 10 feet and back in **<9 seconds**) correlate with impaired driving skills, whereas isolated motor strength testing does not correlate with behind-the-wheel performance (likely because of power controls and adaptive equipment).
+- **Medical conditions, acute discharge counseling, and medications:** Weigh four clinical dimensions when evaluating driving fitness: condition severity, functional limitation, likelihood of progression, and risk of **sudden incapacitation**. Routinely counsel patients about driving before **hospital or ED discharge**, especially after acute MI, stroke, traumatic brain injury, syncope, hypoglycemia, delirium, or newly prescribed sedatives or opioids. Consensus guidance recommends a **3-month driving hiatus** after a seizure or an episode of **hypoglycemia requiring outside assistance** (subject to local law). Medication risk is cumulative: multiple medications or unsafe substances raise crash risk **1.43×**, **≥3** potentially driving-impairing medications raise risk **1.87×**, and in a trauma cohort **≥2 CNS-active medications** carried **7.99×** risk. High-risk classes to avoid or minimize include anticholinergics, anticonvulsants, antidepressants, antiemetics, antihistamines, antiparkinsonians, antipsychotics, benzodiazepines/nonbenzodiazepine hypnotics, muscle relaxants, opioids, and agents causing hypotension or hypoglycemia.
+
+**Driving risk assessment areas**
+
+| Assessment domain | Key tools and clinical elements |
+| --- | --- |
+| **Driving and medical history** | Questionnaire on driving habits and incidents plus traditional medical history |
+| **Visual screen** | Visual acuity, visual fields, contrast sensitivity, and visual processing speed |
+| **Cognitive screen** | MoCA (best), SLUMS, or MMSE plus visuospatial and executive function tests (clock drawing, mazes, complex drawing, TMT-A or TMT-B) |
+| **Psychological screen** | Depression scale (e.g., Geriatric Depression Scale) |
+| **Functional assessment** | ADLs, IADLs, and advanced ADLs (AADLs) |
+| **Musculoskeletal screen** | Timed walk (Rapid Pace Walk, Get Up and Go) and range of motion of neck, shoulders, and legs |
+| **Sleep history** | Sleep habits and Epworth Sleepiness Scale |
+| **Alcohol and drug use** | CAGE questionnaire, urine toxicology testing, and substance history |
+| **Medication review** | All prescribed and over-the-counter medications that could impair driving |
+
+**Conditions with an increased relative crash risk**
+
+| Relative crash risk | Associated medical conditions |
+| --- | --- |
+| **Slight to moderate (OR 1.2–2.0)** | Cardiovascular disease, cerebrovascular disease, traumatic brain injury, depression, diabetes mellitus, musculoskeletal disorders, vision disorders |
+| **Moderately high (OR 2–5 or higher)** | Alcohol abuse and dependence, dementia, epilepsy, schizophrenia, obstructive sleep apnea |
+
+- **Cognitive testing and dementia trajectories:** Interpret neuropsychological scores **without age adjustment**, because road hazards do not adjust for age. In Alzheimer disease, event memory declines early while procedural memory is preserved longer, so the **MMSE** alone does not consistently predict crashes. **Clock Drawing + Trail-Making Test Part B (TMT-B)** identify **92%** of drivers who fail a behind-the-wheel test (sensitivity 92%, specificity **50%**). The **MoCA** outperforms MMSE for early impairment: each **1-point drop** increases road-test failure odds by **1.36×**, and a score **≤18** may predict impaired driving safety. While moderately severe dementia precludes driving, pooled longitudinal data showed **88%** of drivers with very mild dementia (**CDR 0.5**; median time to cessation **2 years**) and **69%** with mild dementia (**CDR 1.0**; mean time to cessation **1 year**) still passed a formal road test; reassess mild-dementia drivers at least **every 6 months**.
+
+<figure><img src="hams8e_ch24_figure-24-1_c6ebfeb8.webp" alt="Figure 24.1"><figcaption>Plan for Older Driver Safety (PODS) four-step clinical assessment and management algorithm (Ham's 8e, Fig. 24.1, p. 249)</figcaption></figure>
+
+- **Driving cessation, capacity, and physician reporting conflict:** Driving cessation is associated with **cognitive decline**, **depressive symptoms**, and higher **long-term care entry**. Start discussions early, understand the patient's practical reasons for driving (e.g., transporting a dependent spouse), and connect patients with alternative transportation beforehand. When an unsafe driver lacks decision-making capacity and refuses to stop, engage caregivers (up to removing keys or the vehicle), reserving **guardianship as a last resort** if no acceptable surrogate exists. In a Canadian physician survey, roughly **75%** felt reporting an unsafe driver created a conflict of interest and strained the physician–patient relationship, yet **72.4%** agreed physicians should carry a legal responsibility to report unsafe drivers.
+
+**Risk reduction and counseling strategies for the older driver**
+
+| Strategy area | Specific clinical and practical actions |
+| --- | --- |
+| **Medical and drug optimization** | Treat reversible conditions and functional deficits; eliminate or minimize driving-impairing medications; never drive after alcohol, when impairing drug effects persist, or when sleep-deprived or acutely ill |
+| **In-car safety and focus** | Ensure proper safety belt use; eliminate distractions (radio/music, cell phone, eating/drinking); limit passengers to at most one quiet adult with no unrestrained children or uncaged animals |
+| **Timing and route planning** | Minimize night driving; avoid severe weather, high-speed roads, and long high-mileage trips (or use a codriver); plan routes to avoid unprotected turns, overtaking, and school-bus hours |
+| **Rehabilitation and transport alternatives** | Recommend driving refresher courses; refer to occupational therapy or a driver rehabilitation specialist for formal evaluation and post-illness recovery; transition to safer alternative transport (buses, trains, planes for long trips) |
+| **Cessation and legal escalation** | Follow local mandatory reporting laws; provide a written "do not drive" prescription; if unsafe driving persists, enlist caregivers to confiscate or alter keys, park the car out of sight, cancel insurance, disable or sell the vehicle, or report to the licensing authority |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 244–250</p>
+
 </div>

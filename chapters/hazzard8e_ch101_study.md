@@ -604,28 +604,78 @@ Continue **hydroxychloroquine** uninterrupted around vaccination. Hold acetamino
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
+
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-<h3 id="hams-ch40">Ham's chapter 40: Arthritis and Related Disorders</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>DMARD dosing, hydroxychloroquine &amp; monitoring</td><td>Caps hydroxychloroquine at <strong>5 mg/kg</strong> (current ophthalmology guidance) (p. 1614); daily folic acid (p. 1614); titration, lab interval, and TPMT not specified</td><td>Caps hydroxychloroquine at <strong>6.5 mg/kg</strong> actual body weight. Methotrexate <strong>7.5–25 mg</strong> once weekly, raised by <strong>5 mg</strong> every <strong>1–2 months</strong> with daily folic acid; check labs every <strong>8–12 weeks</strong> for methotrexate, sulfasalazine, and leflunomide; check thiopurine methyltransferase (TPMT) before azathioprine (Ham's p. 426).</td></tr>
-<tr><td>Biologic screening &amp; JAK risk</td><td>TB and hepatitis B screening</td><td>Before biologics, also screen for <strong>hepatitis C</strong> alongside tuberculosis and hepatitis B, and confirm varicella vaccination; Janus kinase (JAK) inhibitor cardiovascular, thrombosis, infection, and mortality risk rises from age <strong>65</strong>, in smokers, or with family heart disease (Ham's p. 427).</td></tr>
-</tbody>
-</table>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
-<figure><img src="hams8e_ch40_table-40-4_a828b5df.webp" alt="Table 40.4"><figcaption>Table 40.4 (Ham's p. 426)</figcaption></figure>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Treating rheumatoid arthritis in older adults · pp. 425–427</strong></p>
-<ul>
-<li>If a patient is on steroids (e. g., prednisone ≥7.5 mg orally daily) for ≥3 months, the patient should be considered for osteoporosis prophylaxis.</li>
-<li>First-line therapy is a DMARD, usually methotrexate under care of a rheumatologist.</li>
-<li>If adequate response is not achieved within 3 months of use, additional agents can be added.</li>
-<li>For example, hydroxychloroquine should be avoided in older adults with macular degeneration.</li>
-<li>Before initiating biologic DMARDs, it is essential to evaluate for tuberculosis, hepatitis B, and hepatitis C because biologics can reactivate these infections.</li>
-<li>Also, before DMARDs, other vaccinations (pneumococcal, influenza, and varicella vaccinations) should be up to date.</li>
-<li>Of note, there is recent evidence that influenza vaccine has improved immunogenicity (and may be more effective) if methotrexate is held 2 weeks following administration of the vaccination.</li>
-<li>Although efficacious, safety concerns exist for their use in patients with risk factors for CVD such as those &gt;65 years of age, smokers, or those with a family history of CVD.</li>
-<li>Older adults with RA should be evaluated for extra-articular manifestations that suggest more aggressive disease and worse prognosis; these include presence of rheumatoid nodules, inter-stitial lung disease, rheumatoid vasculitis, deformities, or erosions on imaging.</li>
-<li>Importantly, lower disease activity in RA is also associated with a decrease in cardiovascular events.</li>
-</ul>
+
+### Rheumatoid arthritis: epidemiology, pathophysiology, and diagnosis
+
+- **Bimodal onset and exam clues:** Ham's describes a bimodal age distribution for RA with peaks in the **30s and 70s**. On hand exam, soft **fusiform swelling of PIP joints** signals inflammatory synovitis, distinguishing RA from the hard bony enlargement of Heberden and Bouchard nodes in osteoarthritis.
+- **Arthrocentesis cutoffs and anticoagulation:** Synovial fluid with **≤1,000 WBC/mm³** is noninflammatory, **≥2,000 WBC/mm³** is inflammatory, and **≥100,000 WBC/mm³** indicates septic arthritis until proven otherwise. Use an **18- to 21-gauge** needle for standard knee aspiration, or a **22- to 25-gauge** needle in anticoagulated patients—stopping anticoagulation is not required when performed properly; drain as much fluid as possible in a single stick to relieve discomfort.
+- **Symptom–radiograph mismatch:** Radiographic severity correlates poorly with joint pain or functional impairment, so radiographs confirm clinical suspicion rather than establish the diagnosis alone.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 420, 424, 428</p>
+
+### Late-onset rheumatoid arthritis and RS3PE
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **LORA seropositivity and course** | Newer studies did **not** confirm lower RF rates in LORA; whether seropositive LORA fares worse than YORA remains unclear | LORA has **less frequent RF positivity** (range **32%–89%**; HLA-DR4 more likely in RF-positive than RF-negative cases) and a **more aggressive course / worse outcome** |
+
+- **Rising global burden:** Global LORA (>60 years) prevalence increased from **635.51 per 100,000** in 1990 to **726.91 per 100,000** in 2021.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 421, 423</p>
+
+### Rheumatoid arthritis management, biologic safety, and immunizations
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Hydroxychloroquine maximum dose** | Caps at **5 mg/kg/day** | **200–400 mg/day** in two divided doses, not to exceed **6.5 mg/kg** actual body weight |
+| **Pre-biologic screening and vaccines** | Latent TB and **hepatitis B** screening before anti-TNF or rituximab | Screen for **hepatitis C** alongside TB and hepatitis B before any biologic; update pneumococcal, influenza, and **varicella** vaccinations before DMARDs |
+| **Steroid osteoporosis prophylaxis** | Assess fracture risk at **≥2.5 mg/day** for >3 months | Consider osteoporosis prophylaxis at prednisone **≥7.5 mg/day** for **≥3 months** |
+| **Oral triple therapy** | Methotrexate + hydroxychloroquine + sulfasalazine | Methotrexate **(or leflunomide)** + hydroxychloroquine + sulfasalazine |
+
+- **Titration, escalation, and toxicity labs:** Start methotrexate low and increase by **5 mg every 1–2 months** (up to 7.5–25 mg once weekly) with daily folic acid; escalate or add agents if adequate response is not achieved within **3 months**. Check toxicity labs every **8–12 weeks** for methotrexate, sulfasalazine, and leflunomide, and check **TPMT** before starting azathioprine.
+- **JAK inhibitor cardiovascular risk:** Because JAK inhibitors raise major adverse cardiovascular events (MACE), venous thromboembolism (VTE), infections, and overall mortality, use shared decision-making in patients with CVD risk factors—specifically **age >65 years**, **smokers**, or those with a **family history of CVD**.
+- **Disease control and cardiovascular benefit:** Beyond treating traditional cardiovascular risk factors, achieving **lower RA disease activity** is itself associated with fewer cardiovascular events.
+
+**Disease-modifying drugs and biologics for rheumatoid arthritis**
+
+| Drug | Class | Usual dose | Side effects and cautions |
+| --- | --- | --- | --- |
+| **Methotrexate** | csDMARD | 7.5–25 mg once weekly PO or SC (start low, increase by 5 mg every 1–2 months) | Myelosuppression, hepatotoxicity, hepatic fibrosis/cirrhosis, pulmonary infiltrates/fibrosis, mouth sores (daily folic acid helps prevent), nausea, hair loss |
+| **Sulfasalazine** | csDMARD | 500–3,000 mg/day PO in 2–4 divided doses | Myelosuppression, hepatotoxicity, nausea |
+| **Hydroxychloroquine sulfate** | csDMARD | 200–400 mg/day PO in 2 divided doses (max 6.5 mg/kg actual body weight) | Retinal toxicity, rash |
+| **Leflunomide** | csDMARD | 10–20 mg/day PO as a single dose | Myelosuppression, hepatotoxicity, cirrhosis, diarrhea, hair loss |
+| **Azathioprine** | csDMARD | 50–150 mg/day PO in 1–3 divided doses | Myelosuppression, hepatotoxicity, lymphoproliferative disorders, nausea, hair loss; check TPMT before initiation |
+| **Adalimumab** | TNF blocker | 40 mg SC once weekly or every 2 weeks | Infections (TB, histoplasmosis, others), injection-site or infusion reaction, congestive heart failure |
+| **Etanercept** | TNF blocker | 25 mg SC twice weekly or 50 mg SC once weekly | Infections (TB, histoplasmosis, others), injection-site or infusion reaction, congestive heart failure |
+| **Infliximab** | TNF blocker | 3–10 mg/kg IV at weeks 0, 2, 6, then every 8 weeks (usually with methotrexate) | Infections (TB, histoplasmosis, others), injection-site or infusion reaction, congestive heart failure |
+| **Golimumab** | TNF blocker | 50 mg SC once monthly | Infections (TB, histoplasmosis, others), injection-site or infusion reaction, congestive heart failure |
+| **Certolizumab** | TNF blocker | 400 mg SC loading at weeks 0, 2, 4, then 200 mg every 2 weeks or 400 mg every 4 weeks | Infections (TB, histoplasmosis, others), injection-site or infusion reaction, congestive heart failure |
+| **Abatacept** | T-cell costimulation blocker | 500–1,000 mg IV at weeks 0, 2, 4, then every 4 weeks; or single IV load then 125 mg SC weekly | Increased infection risk, injection-site or infusion reaction, COPD exacerbation |
+| **Tocilizumab** | IL-6 blocker | 4–8 mg/kg IV every 4 weeks; or 162 mg SC every other week or weekly | Increased infection risk, myelosuppression, hepatotoxicity, hyperlipidemia |
+| **Rituximab** | B-cell depletion | 1,000 mg IV at weeks 0 and 2, repeated when arthritis becomes active (average every 6 months) | Increased infection risk, progressive multifocal leukoencephalopathy (PML), tumor lysis syndrome |
+| **Tofacitinib** | JAK inhibitor | 11 mg PO daily | Increased risk of MACE, VTE, infections, and overall mortality |
+| **Baricitinib** | JAK inhibitor | 2 mg PO daily | Increased risk of MACE, VTE, infections, and overall mortality |
+| **Upadacitinib** | JAK inhibitor | 15 mg PO once daily | Increased risk of MACE, VTE, infections, and overall mortality |
+| **Anakinra** | IL-1 blocker | 100 mg SC daily (100 mg SC every other day in severe kidney disease) | Increased infection risk, injection-site reaction |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 425–427</p>
+
+### Systemic lupus erythematosus and late-onset lupus
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Late-onset SLE age cutoff and sex ratio** | Onset **>55 years**; female-to-male ratio roughly **4:1** | Onset **>50 years**; female-to-male ratio **6.9:1** |
+
+- **Presentation and prognosis:** Compared with younger-onset SLE, late-onset SLE is more common in White patients and tends to present more mildly (weight loss, myalgias, hand/wrist arthritis or arthralgias, rash, Raynaud phenomenon, and cognitive, affective, or vague CNS symptoms). **5-year survival** is comparable to younger-onset SLE, and **36%** of healthy older adults carry nonspecific low-titer ANA.
+
+<p class="section-sources">Sources: Ham's 8e, p. 421</p>
+
 </div>

@@ -462,63 +462,135 @@ Inpatient palliative care use in acute MI rose from 0.2% (2002) to 3.0% (2016). 
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
+
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-<h3 id="hams-ch42">Ham's chapter 42: Coronary Artery Disease and Atrial Fibrillation</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Pretest probability and LBBB</td><td>Pretest probability: low ≤20%, intermediate 20%–70%, high &gt;70% (p. 1137); nuclear perfusion or stress echocardiography for LBBB (p. 1138).</td><td>Pretest probability: very low under <strong>5%</strong>, low up to <strong>10%</strong>, medium up to <strong>80%</strong>, high beyond; nuclear perfusion suits LBBB better than echocardiography; normal stress test predicts <strong>1%–2%</strong> annual events (Ham's p. 441).</td></tr>
-</tbody>
-</table>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
-<figure><img src="hams8e_ch42_box-42-1_e8953505.webp" alt="Box 42.1"><figcaption>Box 42.1 (Ham's p. 438)</figcaption></figure>
-<figure><img src="hams8e_ch42_box-42-2_2f9361c7.webp" alt="Box 42.2"><figcaption>Box 42.2 (Ham's p. 439)</figcaption></figure>
-<figure><img src="hams8e_ch42_box-42-3_a0bf8dbd.webp" alt="Box 42.3"><figcaption>Box 42.3 (Ham's p. 440)</figcaption></figure>
-<figure><img src="hams8e_ch42_table-42-1_a9e2fda3.webp" alt="Table 42.1"><figcaption>Table 42.1 (Ham's p. 441)</figcaption></figure>
-<figure><img src="hams8e_ch42_box-42-4_b45376ca.webp" alt="Box 42.4"><figcaption>Box 42.4 (Ham's p. 442)</figcaption></figure>
-<figure><img src="hams8e_ch42_box-42-5_5030061e.webp" alt="Box 42.5"><figcaption>Box 42.5 (Ham's p. 443)</figcaption></figure>
-<figure><img src="hams8e_ch42_figure-42-1_e5289b71.webp" alt="Figure 42.1"><figcaption>Figure 42.1 (Ham's p. 445)</figcaption></figure>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Risk factors in older adults · pp. 437–439</strong></p>
-<ul>
-<li>Pooled studies have shown that smoking cessation has been associated with a 36% relative risk reduction of death, with health benefits during the first few years of smoking abstinence.</li>
-<li>Risk calculators use multivariable models to derive a risk estimate, though few of these incorporated older adults in the derivation cohort (Box 42.1).</li>
-<li>Secondary analysis of these data ascribes a similar to even greater treatment effect in older adults, who are often undertreated with lipid-lowering therapy as compared to younger patients.</li>
-<li>Older adults may also experience greater functional decline from statin-related side effects, including muscle weakness, musculoskeletal injuries and pain, arthropathies, and sleep difficulty.</li>
-<li>In older adults without decompensated HF or significant renal failure (estimated glomerular filtration rate &lt;45 mL/min), metformin is often initially prescribed in combination with lifestyle recommendations.</li>
-<li>In those patients with DM and CAD, the addition of novel agents, including sodium-glucose cotransporter (SGLT) inhibitors and glucagon-like peptide-1 receptor agonists (GLP-1RAs), have shown a reduction in adverse CV events and is recommended to be used in eligible patients.</li>
-<li>A note of caution regarding SGLT inhibitors is related to reports of euglycemic ketoacidosis when these medications are continued in the absence of adequate oral food intake, such as hospitalized patients undergoing medical procedures, older adults with concurrent acute medical illnesses, or postoperative patients.</li>
-<li>Symptoms may be subtle but could include anorexia, nausea, vomiting, or dyspnea.</li>
-<li>In a cohort of older adults with CAD undergoing PCI, one-fifth had depressive symptoms, and moderate/high depressive symptom severity was associated with nearly twofold increased risk of mortality (HR 1.90; 95% CI 1.02–3.53; P = .043).</li>
-<li>Psychosocial stressors may coexist with CV disease, and screening for depressive symptoms with the Patient Health Questionnaire in patients with CAD has been recommended.</li>
-<li>A stepwise strategy for smoking cessation using special programs and pharmacotherapy is recommended (LOE: B) Immunizations An annual influenza vaccine is recommended for patients with CAD (LOE: B) RecommendationsfortheBPtreatmentthresholdmaychangebasedonrecentliteratureshowing thebenefitsofintensiveBPcontrol.CADCoronaryarterydisease;LOElevelofevidence. asymptomatic, the treatment objective is to lower CV risk by aggressively treating risk factors.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Stable ischaemic heart disease · pp. 440–441</strong></p>
-<ul>
-<li>The categorization of other symptoms of symptomatic CAD, such as fatigue, dizziness, or nausea, as ‘atypical’ has been discouraged, as these symptoms may accompany more traditional descriptions, and may be more likely seen among women or older adults.</li>
-<li>Most stress imaging studies have good test operating characteristics, with sensitivity and specificity ranges of 75%– 85%, and the selection of test type depends more often on clinical factors than on the superiority of one technique over another.</li>
-<li>Although a negative (i.e., normal) stress test suggests a low event rate (1%–2%) in the subsequent year, certain populations, such as those with diabetes mellitus or multiple chronic conditions, may have higher event rates.</li>
-<li>Adenosine or dipyridamole should be used with caution in patients with reactive airways disease or preexisting atrioventricular block.</li>
-<li>Short-acting dihydropyridine CCBs may elicit re-flex tachycardia and exacerbate anginal symptoms.</li>
-<li>Long-acting nitrates are used when angina remains uncontrolled with BBs and/or CCBs.</li>
-<li>Ranolazine does not exert significant changes to heart rate or blood pressure.</li>
-<li>Mechanistically, it blocks the late sodium current and reduces cellular calcium overload.</li>
-<li>Caution with CCBs and simvastatin given CYP3A4 metabolism BBBeta-blocker;CCBcalciumchannelblocker;EFejectionfraction;LDLlow-densitylipoprotein;LOElevelofevidence;MImyocardialinfarction.</li>
-<li>The ISCHEMIA trial was a strategy study that compared initial OMT versus initial coronary revascularization in patients with SIHD and moderate or severe ischemia on functional testing and did not observe an advantage with initial revascularization with respect to ischemic events or survival when compared to medical therapy, similar to previous landmark studies on this topic.</li>
-<li>PCI would be favored for less complex disease where dual anti-platelet therapy (aspirin + P2Y12 inhibitor) can be tolerated.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Acute coronary syndromes · pp. 442–446</strong></p>
-<ul>
-<li>If the diagnosis is uncertain, hsTn testing at 6 hours postpresentation (time = 6 hours) is recommended.</li>
-<li>Supplemental oxygen is only necessary for hypoxic patients aAttentiontodosingofantithromboticmedicationsisessentialinolderadults,asdatasuggests excessdosingisoftenperformedandleadstoworseoutcomes. bOwingtohigherratesofbleeding,theP2Y12inhibitorprasugrelisnotrecommendedinolder adults≥yearsofage,patientswithpriorstrokeorTIA,orlowbodyweight(&lt;kg),andis notadministeredbeforecoronaryangiography. were even greater when the cohort of patients ≥75 years of age was studied, showing a 56% relative risk reduction in death or MI.</li>
-<li>A secondary analysis of older adults ≥65 years of age with UA/NSTEMI from the TACTICS- TIMI 18 trial comparing early invasive versus initial conservative strategies demonstrated a lower risk of death or MI at 6 months with the early invasive strategy (8.8% vs. 13.6%; P = .018), translating to nearly 40% relative risk reduction.</li>
-<li>In the APEX-AMI study, age was the strongest independent pre-dictor of 90-day mortality in STEMI patients referred for primary PCI (HR 2.07 per 10-year increase in age; 95% CI 1.84–2.33).</li>
-<li>Although there has been a gradual decrease in STEMI rates as compared to an increase in UA/NSTEMI, likely reflecting the demographic shift in CAD patients, STEMI still accounts for up to 1/3 of acute MI admissions and carries substantial morbidity and mortality.</li>
-<li>It may also be preferred in older adults who may carry a higher bleeding risk from fibrinolysis.</li>
-<li>The type of reperfusion delivered is less important than the goal of providing any form of reperfusion to all eligible STEMI patients.</li>
-<li>Despite previous data showing benefits in patients treated with IV glycoprotein IIb/IIIa inhibitors for NSTEMI, more recent studies showed a tendency for these agents to be excessively dosed in older adults, resulting in more bleeding, and less benefit when applied ‘upstream’ to PCI.</li>
-<li>Shorter durations of dual-antiplatelet therapy can be considered in older adults at higher bleeding risk, with early deescalation to single antiplatelet therapy to mitigate bleeding risk.</li>
-<li>Radial artery access, as compared to femoral artery access, has been associated with reduced risk of bleeding, fewer transfusions, and perhaps, because of this, better survival.</li>
-<li>Current practice guidelines recommend clopidogrel and aspirin for a minimum of 1 year after PCI for patients treated during an ACS.</li>
-<li>Low-dose aspirin would be recommended indefinitely in the post-PCI patient, unless they are also being treated with a chronic anticoagulant (vitamin K antagonist or direct oral anticoagulant), such as for atrial fibrillation, in which case the antiplatelet agent would be discontinued after 1 year, and the oral anticoagulant would be continued as a single agent.</li>
-</ul>
+
+### Epidemiology and aging pathophysiology
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **CAD prevalence at age ≥80** | **31.0%** of men and **25.4%** of women | Estimated **37%** of men and **23%** of women |
+
+- **Primary-prevention risk estimators:** Few multivariable cardiovascular risk calculators included older adults in their derivation cohorts, and some omit diabetes because it is treated as a CAD risk equivalent.
+
+**Risk estimators for CV events in patients without known CAD (Box 42.1)**
+
+| Clinical risk estimator | Purpose | Limitations | Web/mobile app |
+| --- | --- | --- | --- |
+| **ASCVD risk estimator** | 10-year risk of ASCVD event (CV death, MI, stroke) | Not validated for patients ≥80 years old; excludes family history | Yes |
+| **Framingham risk score** | Estimates risk for CV death, MI, stable and unstable angina | Excludes family history | Yes |
+| **MESA risk score** | 10-year risk for CV death, MI, cardiac arrest, and coronary revascularization | Excludes family history | Yes |
+| **Reynolds CVD risk score** | Estimates risk for CV death, MI, stroke, and revascularization | Does not account for treatment of hypertension | Yes |
+| **Adult Treatment Panel (ATP) III** | Estimates risk for death or MI | Excludes diabetes mellitus and family history | Yes |
+
+- **Depression and psychosocial stressors in CAD:** In a cohort of older adults undergoing PCI, **one-fifth** had depressive symptoms, and moderate-to-high severity nearly doubled mortality (**HR 1.90**, 95% CI 1.02–3.53; P = 0.043). Screen CAD patients for depression with the **Patient Health Questionnaire (PHQ)**; the **Seattle Angina Questionnaire** measures how angina and depression impair functional status. Caregiver stress can also worsen chronic disease self-management and outcomes.
+- **Non-ACS causes of elevated troponin:** Both cardiac and noncardiac conditions produce nonischemic myocardial injury that must be separated from acute coronary syndrome.
+
+**Differential diagnosis of elevated troponin other than ACS (Box 42.4)**
+
+| Category | Non-ACS causes of elevated troponin |
+| --- | --- |
+| **Non-cardiac** | Renal failure, pulmonary hypertension, pulmonary embolus, adverse drug reactions/toxicity, burns |
+| **Sepsis and critical illness** | Sepsis, respiratory distress/failure, neurologic injury (CNS bleed, stroke), hypoxia, severe hypertension, severe hypotension (shock), acute pancreatitis |
+| **Cardiac-related** | Heart failure, myocarditis, pericarditis, cardiomyopathies (hypertrophic, peripartum, stress, chemotherapy-related), acute aortic syndromes (aortic dissection, intramural hematomas, penetrating ulcers), arrhythmias, stimulants (methamphetamines, cocaine), physiologic stress with known CAD, post-PCI or postcardiac surgery |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 436–439, 442, 445</p>
+
+### Clinical presentation
+
+- **Naming non-classic ischemic symptoms:** Labeling symptoms such as fatigue, dizziness, or nausea as "atypical" is discouraged because they often accompany chest heaviness or dyspnea and occur more frequently in women and older adults; symptoms unlikely to reflect ischemia are categorized as unlikely to be of cardiac origin.
+- **Serial ECGs and hsTn timing in suspected ACS:** Because ECG changes in UA/NSTEMI are dynamic and an initial tracing may be normal, obtain **serial ECGs**. Use 5th-generation **high-sensitivity troponin (hsTn)** at **0 and 2 hours**, adding a **6-hour** assay if the diagnosis remains uncertain.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 440, 442</p>
+
+### Evaluation of stable coronary heart disease
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Pretest probability thresholds** | Low **≤20%**, intermediate **>20%–70%**, high **>70%** | Very low **<5%**, low **5%–10%**, medium **10%–80%**, high **>80%** |
+| **Stress imaging with LBBB** | Nuclear perfusion or stress echocardiography | **Nuclear perfusion imaging** is more diagnostically useful than stress echocardiography in LBBB, preexisting regional wall-motion abnormalities, or systolic dysfunction |
+
+- **Stress imaging performance and modality choice:** Stress imaging studies typically have **75%–85%** sensitivity and specificity. A normal stress test predicts a low (**1%–2%**) event rate in the next year, though patients with diabetes or multimorbidity may have higher rates. **Stress echocardiography** is preferred when evaluating concomitant **valvular disease** or exercise **filling pressures**.
+- **Pharmacologic stress cautions:** **Dobutamine** can exacerbate **atrial fibrillation with rapid ventricular response**, while **adenosine** and **dipyridamole** should be used cautiously in **reactive airways disease** or preexisting **atrioventricular block**.
+
+**Simplified Bayesian approach to estimating pretest probability of CAD (Table 42.1)**
+
+| Step | Assessment |
+| --- | --- |
+| **1. Symptom features** | Ask whether chest pressure, shortness of breath, or arm/neck/jaw symptoms relate to physical exertion and are relieved by rest or sublingual nitroglycerin |
+| **2. Features raising pretest likelihood** | History of CAD, traditional CV risk factors (DM, PAD, stroke/TIA, hyperlipidemia, hypertension), abnormal resting ECG |
+| **3. Features lowering pretest likelihood** | Reproducible chest symptoms on exam (costochondritis, osteoarthritis), abnormal lung exam (consolidation, COPD), more likely alternative diagnosis |
+| **4. Assign pretest prevalence band** | Very low (<5%), low (5%–10%), medium (10%–80%), or high (>80%) |
+| **5. Clinical utility check** | Determine whether diagnostic testing will meaningfully change posttest probability or patient management |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 440–441</p>
+
+### Medical management
+
+- **Smoking cessation and diet:** Pooled studies associate smoking cessation with a **36% relative risk reduction in death**, with benefits appearing within the first few years; continued smoking post-MI increases **stent thrombosis** risk. A **Mediterranean diet** reduces CV events in high-risk primary-prevention patients without overt CAD.
+- **Diabetes with CAD:** In older adults without decompensated HF or **eGFR <45 mL/min**, **metformin** is often initial therapy alongside lifestyle changes. In patients with both DM and CAD, adding **SGLT2 inhibitors** (dapagliflozin, empagliflozin, or the SGLT2/1 inhibitor sotagliflozin) or **GLP-1 receptor agonists** (such as liraglutide) reduces adverse CV events. Monitor SGLT inhibitor users for **euglycemic ketoacidosis**—presenting subtly with anorexia, nausea, vomiting, or dyspnea when oral intake drops during acute illness, hospitalization, or procedures—and genitourinary infections; GLP-1RAs may cause transient nausea and vomiting.
+- **Statin tolerance and cognition nuance:** Statin-associated muscle weakness, musculoskeletal pain/injuries, arthropathies, and sleep disturbance can contribute to functional decline in older adults, and myopathy to one statin is often dose-dependent and does not automatically preclude trying another. Although Ham's notes concerns about cognitive dysfunction and a signal of increased all-cause mortality in primary prevention >75 years, short-term statin therapy is unlikely to impair cognition significantly and stroke reduction may favorably affect vascular cognitive impairment.
+
+**Class I guideline recommendations for cardiovascular risk reduction in CAD (Box 42.2)**
+
+| Risk domain | Class I recommendation and level of evidence |
+| --- | --- |
+| **Hyperlipidemia — lifestyle** | Physical activity, weight management, and diet reducing saturated fats, trans fats, and total cholesterol (LOE B) |
+| **Hyperlipidemia — statin** | Moderate- to high-dose statin therapy in addition to lifestyle modification if no contraindications or documented adverse effects (LOE A) |
+| **Hypertension — lifestyle** | Weight management, dietary changes, aerobic physical activity, and sodium reduction (LOE B) |
+| **Hypertension — pharmacotherapy** | Start antihypertensive therapy at BP ≥140/90 mm Hg (LOE A; threshold subject to intensive-BP trial updates); tailor agent to patient characteristics (LOE B) |
+| **Physical activity** | Encourage **30–60 minutes** of moderate-intensity aerobic activity (e.g., brisk walking) at least **5 days/week** plus daily routine activity (LOE B); assess risk via activity history or exercise test (LOE B); cardiac rehabilitation for high-risk patients (LOE A) |
+| **Weight management** | Assess BMI and/or waist circumference at every visit (LOE B); initial weight-loss goal **5%–10%** of baseline body weight (LOE C) |
+| **Smoking cessation** | Encourage cessation and avoidance of secondhand smoke using a stepwise strategy with specialized programs and pharmacotherapy (LOE B) |
+| **Immunizations** | **Annual influenza vaccine** for all patients with CAD (LOE B) |
+
+- **Asymptomatic vs symptomatic SIHD pharmacotherapy:** Asymptomatic SIHD patients need aggressive risk-factor therapy (low-dose aspirin and statin) with **no role for antianginals**; symptomatic SIHD adds antianginal therapy to relieve ischemia and improve quality of life.
+
+**Pharmacotherapy for asymptomatic or symptomatic stable ischemic heart disease (Box 42.3)**
+
+| Setting / drug class | Class / LOE | Clinical notes and geriatric cautions |
+| --- | --- | --- |
+| **Asymptomatic SIHD — Aspirin** | Class I, LOE A | Low-dose **81 mg** once daily; substitute **clopidogrel 75 mg** once daily if aspirin-allergic or intolerant (Class I, LOE B) |
+| **Asymptomatic SIHD — Statin** | Class I, LOE A | Lower LDL proportional to CV risk; myopathy is often dose-dependent and intolerance to one statin may not apply to another |
+| **Symptomatic SIHD — Beta-blocker** | Class I, LOE A | Effective antianginal with additive benefit alongside oral nitrates; improves outcomes post-MI or with low EF; caution in bradyarrhythmia, advanced AV block, or unpaced sick sinus syndrome; may worsen fatigue or mask hypoglycemia |
+| **Symptomatic SIHD — ACEi or ARB** | Class I, LOE A | Indicated with hypertension, DM, low EF, or CKD; strongest event reduction in post-MI, DM, or low-EF heart failure |
+| **Symptomatic SIHD — Calcium channel blockers** | Class I, LOE B | For angina uncontrolled on or intolerant of beta-blockers; **avoid short-acting dihydropyridine CCBs** (reflex tachycardia worsens angina); AEs include edema, palpitations, constipation; CYP3A4 metabolism |
+| **Symptomatic SIHD — Long-acting nitrates** | Class I, LOE B | Add when angina persists despite beta-blockers and/or CCBs; lower ventricular filling pressure and wall tension and augment collateral flow; AEs include headache, hypotension, reflex tachycardia |
+| **Symptomatic SIHD — Ranolazine** | Class IIa, LOE A | Add to beta-blockers/long-acting nitrates or use if beta-blocker intolerant; blocks late sodium current without significantly changing **heart rate or blood pressure**; CYP3A4 caution with **CCBs and simvastatin** |
+
+**Initial medical therapy in UA/NSTEMI (Box 42.5)**
+
+| Component | Initial acute management and geriatric cautions |
+| --- | --- |
+| **Antithrombotics** | Aspirin, UFH or LMWH, and a P2Y12 inhibitor (**clopidogrel or ticagrelor**); **discontinue any NSAIDs**. Avoid excess dosing in older adults; do **not** use prasugrel at age ≥75, prior stroke/TIA, weight <60 kg, or before coronary angiography |
+| **Nitrates** | Sublingual nitroglycerin, or IV nitroglycerin for recurrent ischemic pain or significant hypertension |
+| **Beta-blockers** | Start oral beta-blocker for angina relief if no contraindication (acute heart failure, bradycardia, hypotension) |
+| **Statin** | Initiate **early (in-hospital)** at presentation (associated with improved outcomes) |
+| **ACE inhibitor** | Improves outcomes in the absence of renal failure; consider especially in hypertensive patients |
+| **Oxygen** | Supplemental oxygen is necessary **only for hypoxic patients** |
+
+- **Post-PCI antiplatelet duration and chronic anticoagulation:** Current guidelines recommend **aspirin plus clopidogrel for at least 1 year** after ACS PCI, though **shorter DAPT with early de-escalation** to single antiplatelet therapy can be considered in older adults at high bleeding risk. Continue low-dose aspirin indefinitely after PCI *unless* the patient requires chronic oral anticoagulation (e.g., for atrial fibrillation), in which case **stop the antiplatelet after 1 year** and continue the oral anticoagulant alone.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 437–440, 443, 445–446</p>
+
+### Catheterization and revascularization
+
+- **UA/NSTEMI invasive vs conservative crossover:** High-risk features warranting an early invasive strategy include hemodynamic instability, ventricular arrhythmias, shock, or heart failure. In TACTICS-TIMI 18 (≥65 y), early invasive care reduced **6-month** death or MI (**8.8% vs 13.6%**, P = 0.018; ~40% relative reduction), and registry data show benefit even in **nonagenarians**. If an initial conservative strategy achieves rapid stability, a **predischarge stress test** guides ongoing care; cross over to angiography for **postinfarct angina, dynamic ST changes, HF, electrical instability, or high-risk stress findings**. Avoid routine "upstream" IV **glycoprotein IIb/IIIa inhibitors** before PCI in older NSTEMI patients because of frequent overdosing, excess bleeding, and lower benefit.
+- **STEMI epidemiology and reperfusion delays:** Although UA/NSTEMI has risen relative to STEMI, STEMI still accounts for up to **one-third** of acute MI admissions. In **APEX-AMI**, age was the strongest independent predictor of 90-day mortality after primary PCI (**HR 2.07 per 10-year increase**, 95% CI 1.84–2.33). Delivering **any timely reperfusion** to eligible STEMI patients takes priority over modality when rapid PCI is unavailable; cognitive and communication impairments can delay consent and reperfusion in older adults.
+- **Transradial access:** Beyond reducing bleeding and transfusions (and potentially improving survival), radial access requires less sedation/analgesia and allows **earlier ambulation** than femoral access.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 442–446</p>
+
+### Special considerations
+
+- **Risk-treatment paradox, pharmacy review, and deprescribing:** Despite greater absolute benefit from evidence-based CAD therapy, older adults face therapeutic inertia (lower statin, aspirin, ACEi, and catheterization rates). Simultaneously, polypharmacy drives adverse drug reactions post-MI; consider **predischarge pharmacist intervention** (especially when coadministering anticoagulants or antiarrhythmics) and proactive **deprescribing** aligned with functional status, care goals, and life expectancy.
+
+<figure><img src="hams8e_ch42_figure-42-1_e5289b71.webp" alt="Figure 42.1"><figcaption>Risk factors, clinical influences, and treatment considerations in older patients with coronary artery disease (Ham's 8e, Fig. 42.1, p. 445)</figcaption></figure>
+
+<p class="section-sources">Sources: Ham's 8e, pp. 444–446</p>
+
 </div>

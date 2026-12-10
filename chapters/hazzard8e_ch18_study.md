@@ -374,29 +374,87 @@ Burdensome transfers correlate with feeding tubes, ICU stays, and stage IV press
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
+
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-<h3 id="hams-ch09">Ham's chapter 9: Hospital Care</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Preventable hospital readmissions</td><td><strong>Nearly half</strong> of early rehospitalizations could be avoided with better transitional care (p. 250)</td><td><strong>Up to 25%</strong> of hospital readmissions are preventable (Ham's p. 70)</td></tr>
-<tr><td>Transitional care coach role</td><td>Both Coleman's and Naylor's programs use posthospital home visits with a <strong>nurse practitioner</strong> (p. 258)</td><td>Coleman transition coach is <strong>usually a nurse, social worker, or community health worker</strong> (Ham's p. 81)</td></tr>
-</tbody>
-</table>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
-<figure><img src="hams8e_ch09_table-9-1_3648f874.webp" alt="Table 9.1"><figcaption>Table 9.1 (Ham's p. 70)</figcaption></figure>
-<figure><img src="hams8e_ch09_table-9-5_dab6549c.webp" alt="Table 9.5"><figcaption>Table 9.5 (Ham's p. 82)</figcaption></figure>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Readmissions · pp. 70–81</strong></p>
-<ul>
-<li>Among older adults readmitted within 30 days, age greater than 80 years, depression, and poor patient education on discharge are all linked to higher rates of unplanned readmission.</li>
-<li>Up to 25% of hospital readmissions are preventable with multidisciplinary, interprofessional communication, discussion with the patient and family members, assessment of a patient’s readiness for discharge, caregiver education, prompt follow-up arranged with a PCP, and accurate medication reconciliation as key opportunities for improvement.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Transitional care programs · p. 81</strong></p>
-<ul>
-<li>Project BOOST also includes utilization of the 8P Screening Tool to help identify patients at the highest risk for postdischarge adverse events.</li>
-<li>The PArTNER framework adds two supports: a community health worker acting as a patient navigator and a peer coach offering telephone support. Initial data did not show a clear benefit, but additional studies are ongoing.</li>
-<li>The Naylor Transitional Care Model involves interdisciplinary care coordination of master’s degree-equipped advanced practice nurses (APNs) working with discharging physicians to provide up to 12 weeks of discharge support to medically complex and high-cost patients.</li>
-<li>Similar to the Naylor Model, the Coleman Care Transitions Intervention seeks to empower patients through one hospital visit and one home visit by a ‘transition coach.’ An empowered patient is encouraged to have increased knowledge of medication management, follow-up plans, knowledge of disease-specific ‘red flags’ that suggest worsening conditions, and enhanced personal record-keeping.</li>
-<li>The designated transition coach, who is usually a nurse, social worker, or community health worker with added training, works with patients to prevent unplanned readmissions of medically complex older adults and improve care transitions.</li>
-</ul>
+
+### System fragmentation, adverse outcomes, and rehospitalization risk
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Preventable hospital readmissions** | Nearly **half** of early rehospitalizations could be avoided with better transitional care | **Up to 25%** of hospital readmissions are preventable |
+
+- **Additional 30-day readmission risk factors and mortality:** Among older adults readmitted within 30 days, **age >80 years**, multimorbidity, longer initial length of stay, depression, and poor discharge education are linked to higher unplanned readmission rates. In a cohort of community-dwelling older adults, 30-day readmission was associated with markedly higher **1-year mortality (39% vs. 12%)**.
+- **Hospital-acquired disability framing discharge risk:** At least **30%** of hospitalized older adults develop a new ADL disability during admission (accounting for roughly half of all new late-life disabilities), and **fewer than half** recover to prehospital function by 1 year—making accurate functional handoff and postdischarge support essential.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 69–70, 81</p>
+
+### Drivers of care gaps and the patient-caregiver perspective
+
+- **Social determinants of health (SDOH) at discharge:** By some estimates, SDOH account for **30%–55%** of health outcomes. Standardized discharge workflows alone are insufficient if social barriers go unaddressed: **food insecurity** and **unstable housing** directly impair postdischarge medication adherence, and higher SDOH burden increases postoperative complications and mortality.
+- **Bidirectional communication from long-term care:** When older adults are admitted from nursing facilities, bedside nurses and nursing assistants often hold the clearest history of early symptom changes and should be contacted directly alongside the facility physician.
+
+**Social factors that impact discharge planning and teaching**
+
+| SDOH domain | Social factors to assess |
+| --- | --- |
+| **Economic stability** | Employment status, food insecurity, occupational hazards, poverty, transportation |
+| **Education** | Educational attainment, illiteracy, language barriers |
+| **Social and community context** | Discrimination, health disparities, implicit bias, racism |
+| **Health and healthcare** | Adherence to follow-up appointments, health insurance status, health literacy, lifestyle choices, medication regimen, weathering secondary to chronic oppression |
+| **Neighborhood and built environment** | Crime, inadequate social or physical infrastructure, inappropriate or lack of transitional care |
+
+<p class="section-sources">Sources: Ham's 8e, p. 70</p>
+
+### High-quality transitional care and discharge communication
+
+- **Operational discharge thresholds (SHM ideal discharge):** Beyond general handoff domains, Ham's adds specific discharge targets: write patient instructions at a **6th-grade reading level**, include a **24/7 call-back number**, obtain a **clinical pharmacist consultation** when cognitive impairment or **>3 medication changes** are present, and arrange follow-up within **≤2 weeks** (or sooner) for fragile patients or **hazardous medications** (warfarin, diuretics, corticosteroids, hypoglycemics, narcotics, and cardiovascular medications).
+
+**Ideal discharge checklist for the hospitalized older adult**
+
+| Discharge element | Specific checklist item |
+| --- | --- |
+| **Patient-centered medication education** | Written schedule distinguishing new, modified, unchanged, and discontinued medications |
+| **Patient-centered medication education** | Purpose and cautions for all medications |
+| **Patient-centered medication education** | Clinical pharmacist consultation if cognitive impairment or >3 medication changes |
+| **Patient-centered medication education** | Close follow-up plan for hazardous medications (warfarin, diuretics, corticosteroids, hypoglycemics, narcotics, cardiovascular drugs) |
+| **Cognition** | Explicit description of mentation (lucid, forgetful, significant dementia) |
+| **Patient instructions** | Written at a 6th-grade reading level |
+| **Patient instructions** | 24/7 call-back phone number |
+| **Patient instructions** | Teach-back to confirm patient understanding |
+| **Provider identification** | Identify both referring and receiving providers |
+| **Provider identification** | Communicate immediate follow-up issues |
+| **Follow-up plan** | Follow-up within 2 weeks or sooner for hazardous medications or fragile clinical condition |
+| **Follow-up plan** | Scheduled testing and provider appointments |
+| **Code status** | Code status and pertinent end-of-life stipulations |
+| **Discharge summary** | Presenting problem |
+| **Discharge summary** | Primary and secondary diagnoses |
+| **Discharge summary** | Key findings and test results |
+| **Discharge summary** | Brief hospital course |
+| **Discharge summary** | Discharge medication reconciliation |
+| **Discharge summary** | Condition at discharge, including functional and cognitive status |
+| **Discharge summary** | Discharge destination and rationale |
+| **Discharge summary** | Anticipated problems and suggested interventions |
+| **Discharge summary** | Follow-up appointments |
+| **Discharge summary** | Pending laboratory testing |
+| **Discharge summary** | Recommendations of subspecialty consultants |
+| **Discharge summary** | Documentation of patient education and confirmed patient/caregiver understanding |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 81–82</p>
+
+### Evidence-based transitional care models
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Coleman CTI transition coach** | Prose states both Coleman's and Naylor's programs use **nurse practitioner** home visits | Transition coach is usually a **nurse, social worker, or community health worker** with added training |
+
+- **Naylor Transitional Care Model (TCM):** Master's-prepared advanced practice nurses collaborate with discharging physicians to provide up to **12 weeks** of discharge support (in-hospital visits, comprehensive discharge planning, **weekly home visits**, and frequent phone follow-up), improving physical function and quality of life while reducing rehospitalizations.
+- **Coleman Care Transitions Intervention (CTI):** Structured around **one hospital visit and one home visit** by a transition coach to strengthen four self-management pillars: medication management, follow-up plans, disease-specific red flags, and **personal record-keeping**.
+- **PArTNER (Project BOOST extension):** Adds two community-facing roles—a **community health worker** acting as a patient navigator and a **peer coach** providing telephone support. Initial data did not show a clear benefit, and additional studies are ongoing.
+
+<p class="section-sources">Sources: Ham's 8e, p. 81</p>
+
 </div>

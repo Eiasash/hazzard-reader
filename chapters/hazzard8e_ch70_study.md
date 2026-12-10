@@ -368,20 +368,39 @@ In Israel, end-of-life decisions follow the **Dying Patient Law (2005)**. The la
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
+
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-<h3 id="hams-ch14">Ham's chapter 14: Palliative Care</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
-<figure><img src="hams8e_ch14_figure-14-1_8c5afe77.webp" alt="Figure 14.1"><figcaption>Figure 14.1 (Ham's p. 125)</figcaption></figure>
-<figure><img src="hams8e_ch14_box-14-5_115f110c.webp" alt="Box 14.5"><figcaption>Box 14.5 (Ham's p. 134)</figcaption></figure>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>When to refer to specialty palliative care · p. 125</strong></p>
-<ul>
-<li>Rather than waiting until late in the disease course to refer, consideration should be given to early referrals.</li>
-<li>We recommend couching the referral in the context of the patient’s expressed needs.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Transition to hospice · p. 134</strong></p>
-<ul>
-<li>The hospice agency is responsible for providing any needed interventions to optimize patients’ comfort, including nursing care, medications, oxygen, and durable medical equipment such as hospital beds and commodes.</li>
-<li>It may be helpful to start the conversation by summarizing the needs and values identified by the patient, which align with a hospice plan of care, then explaining that ‘There’s a service that can help with what you have said is important to you—it’s called hospice.’</li>
-<li>This can be followed up by exploring if they have heard of hospice before and even explicitly naming the resistance that some patients have about it: ‘Some people worry that hospice is just for patients who are imminently dying.’</li>
-</ul>
+
+### Geriatrics and palliative care integration
+
+<figure><img src="hams8e_ch14_figure-14-1_8c5afe77.webp" alt="Figure 14.1"><figcaption>Domains of specialty palliative care across care settings (Ham's 8e, Fig. 14.1, p. 125)</figcaption></figure>
+
+- **Cross-setting specialty referral triggers:** Beyond hospital-based admission screens, Ham's lists broader triggers for specialty palliative care consultation when existing team resources fall short: refractory symptoms, difficult medical decision-making, patient or family distress, **healthcare team moral distress or burnout**, maladaptive coping (pessimism, high regret, passivity, blaming), family or marital conflict affecting care, severe psychiatric illness in patient or family, limited social supports, death anxiety, spiritual distress (e.g., *"God is punishing me"*), and lack of trust in clinicians.
+- **Framing an early palliative referral:** Introduce specialty palliative care early so it is viewed as an *addition* to the care team rather than "giving up." Anchor the referral to the patient's expressed needs in four steps: (1) name their specific challenges and align the referral as extra support; (2) anticipate and address resistance upfront (*"Some people worry palliative care is only for the end of life or is the same as hospice..."*); (3) clarify its purpose (comfort, stress reduction, quality of life); and (4) outline concrete services (symptom control, psychosocial/spiritual support, decision-making, care coordination).
+- **Scheduled goal reviews and prognostic tools across settings:** Revisit serious-illness values, priorities, and written statements at four key trajectory points—**at diagnosis**, **after major hospitalizations or significant complications**, **at transition to long-term residential care**, and **every 4–5 years**—because what patients consider acceptable independence shifts with age. When selecting vulnerable patients for portable life-sustaining treatment orders (POLST/MOLST), Ham's cites a **2-year** surprise-question horizon (vs. Hazzard's 12-month inpatient trigger). Pair the speed of prior functional decline with formal tools when estimating prognosis (**Palliative Performance Index**, **Karnofsky Performance Scale**, **Palliative Prognostic Index**, **ePrognosis**, **GO-FAR**).
+
+<p class="section-sources">Sources: Ham's 8e, pp. 124–126, 128, 132</p>
+
+### Long-term care facilities and hospice
+
+- **Hospice settings, comfort supplies, and escalation to general inpatient (GIP) care:** Hospice can be delivered wherever the patient resides (home, assisted living, nursing home, or inpatient hospice) and supplies needed comfort interventions, including nursing care, medications, oxygen, and durable medical equipment (hospital beds, commodes). If comfort cannot be achieved in the patient's residence (for example, severe refractory pain with loss of oral medication route and caregiver exhaustion), hospice provides escalation to **general inpatient (GIP)** care in a hospital, nursing facility, or inpatient hospice for **intravenous medications and continuous nursing care**.
+- **Introducing a hospice recommendation:** Begin by summarizing the patient's own stated needs and values that fit a comfort-focused plan, then name the service explicitly (*"There's a service that can help with what you have said is important to you—it's called hospice"*). Ask what they have heard about hospice, proactively name common resistance (*"Some people worry that hospice is just for patients who are imminently dying"*), and correct misconceptions.
+
+**Hospice referral checklist (Box 14.5)**
+
+| Care domain | Recommended transition action |
+| --- | --- |
+| **Routine monitoring** | Consider stopping routine laboratory tests, vital signs, and weights |
+| **Medication complexity** | Simplify the overall medical regimen |
+| **Life-prolonging drugs** | Consider discontinuing life-prolonging medications |
+| **Preventive drugs** | Consider discontinuing preventive medications |
+| **Clinic visits & clinicians** | Discontinue unnecessary follow-up appointments and limit the number of involved clinicians |
+| **Tests & procedures** | Discontinue procedures or diagnostic tests that will not increase patient comfort |
+| **Crisis symptom plan** | Start PRN crisis medications, anticipating potential loss of the oral route |
+| **Comfort equipment** | Order a Foley catheter and hospital bed PRN |
+| **Psychosocial & spiritual care** | Consider spiritual care and/or social work referral |
+| **Family support** | Anticipate bereavement challenges |
+
+<p class="section-sources">Sources: Ham's 8e, p. 134</p>
+
 </div>

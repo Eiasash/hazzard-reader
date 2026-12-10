@@ -398,64 +398,166 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
+
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-<h3 id="hams-ch35">Ham's chapter 35: Substance Use in Older Adults</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>AUDIT-C positive cutoff</td><td>Single cutoff of <strong>3</strong> or more (p. 322).</td><td>Positive at <strong>4</strong> or more in men and <strong>3</strong> or more in women on a <strong>0–12</strong> scale (Ham's p. 374).</td></tr>
-</tbody>
-</table>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
-<figure><img src="hams8e_ch35_figure-35-1_192746c9.webp" alt="Figure 35.1"><figcaption>Figure 35.1 (Ham's p. 372)</figcaption></figure>
-<figure><img src="hams8e_ch35_table-35-1_55af4a77.webp" alt="Table 35.1"><figcaption>Table 35.1 (Ham's p. 373)</figcaption></figure>
-<figure><img src="hams8e_ch35_table-35-2_555e328d.webp" alt="Table 35.2"><figcaption>Table 35.2 (Ham's p. 374)</figcaption></figure>
-<figure><img src="hams8e_ch35_table-35-3_0dfd7081.webp" alt="Table 35.3"><figcaption>Table 35.3 (Ham's p. 375)</figcaption></figure>
-<figure><img src="hams8e_ch35_table-35-4_34392257.webp" alt="Table 35.4"><figcaption>Table 35.4 (Ham's p. 375)</figcaption></figure>
-<figure><img src="hams8e_ch35_table-35-5_f2cef2ce.webp" alt="Table 35.5"><figcaption>Table 35.5 (Ham's p. 376)</figcaption></figure>
-<figure><img src="hams8e_ch35_table-35-6_9a1f614d.webp" alt="Table 35.6"><figcaption>Table 35.6 (Ham's p. 376)</figcaption></figure>
-<figure><img src="hams8e_ch35_table-35-7_d9fdce53.webp" alt="Table 35.7"><figcaption>Table 35.7 (Ham's p. 376)</figcaption></figure>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Scale of the problem · pp. 371–372</strong></p>
-<ul>
-<li>Aging leads to decreased hepatic metabolism, which can alter drug metabolism and affect the pharmacokinetics of alcohol and other substances.</li>
-<li>Sarcopenia is more common among older adults, and reduced muscle mass may increase sensitivity to the effects of different drugs.</li>
-<li>Approximately 1 million older adults have an OUD.</li>
-<li>When surveyed, 12.8% of older adults reported engaging in binge drinking in the past month.</li>
-<li>There was a nearly 50% increase in cannabis use in older adults between 2016 and 2018.</li>
-<li>One analysis of cannabis-related emergency department (ED) visits revealed a 1804% relative increase in the number of visits for adults 65 years and older.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Screening and diagnosis · pp. 372–374</strong></p>
-<ul>
-<li>The United States Preventive Services Task Force (USPSTF) recommends screening all adults for alcohol and unhealthy drug use and found that numerous brief screening instruments can detect unhealthy use with acceptable sensitivity and specificity in the primary care setting.</li>
-<li>The SASQ consists of the question, ‘How many times in the past year have you had (4 for women, or 5 for men) or more drinks in a day?’</li>
-<li>A response of one or more warrants follow-up and the Alcohol Symptom Checklist can be used (see Table 35.3).</li>
-<li>Heavy weekly drinking is defined as 8 or more drinks for women and 15 or more for men.</li>
-<li>The CAGE questionnaire is sensitive for detecting AUD, but it is not sensitive in detecting binge drinking in patients who are not daily drinkers (binge drinking is defined as consuming 4 or more drinks on the same occasion for females, and 5 or more drinks on the same occasion for males, on at least 1 day in the past 30 days).</li>
-<li>Answer Points Never 0 Less than monthly 1 Monthly 2 Weekly 3 Daily or almost daily 4 The AUDIT-C is scored on a scale of 0–12 (scores of 0 reflect no alcohol use).</li>
-<li>A problematic pattern of use leading to clinically significant impairment or distress is manifested by 2 or more of the following in 12 months: 3.</li>
-<li>Though abstinence is associated with better outcomes for patients with AUD, a reduction in the number of drinks or fewer episodes of problematic drinking are reasonable goals for those who do not want to stop.</li>
-<li>For those with mild alcohol use disorder, brief motivational counseling plus a mutual help group can be effective.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Treatment · pp. 373–377</strong></p>
-<ul>
-<li>Naltrexone is generally considered first-line therapy for patients with AUD due to its effectiveness and ease of use.</li>
-<li>The treatment dose is 50 mg by mouth daily.</li>
-<li>Patients who take opioids should avoid naltrexone because it acts as an opioid receptor antagonist.</li>
-<li>Though hospitalization itself presents risks to older adults, older adults experiencing alcohol withdrawal may be best treated in an inpatient setting.</li>
-<li>Alcohol misuse can increase the risk of dementia, and light-to-moderate drinking can increase the risk of mild cognitive impairment.</li>
-<li>For example, a higher dose of nicotine replacement via transdermal patch for patients who smoke more than 10 cigarettes per day (e.g., 21 mg/day to start) may be needed.</li>
-<li>Individuals who continue to smoke on the 21 mg/day dose can increase the dose to 35 mg/day (21 mg/day + 14 mg/day patches) or to 42 mg/day (two 21 mg/day patches).</li>
-<li>Varenicline is first-line therapy and is initiated at 0.5 mg by mouth once daily for 3 days, followed by 0.5 mg by mouth twice daily for days 4–7, followed by 1 mg by mouth twice daily thereafter for at least the next 11 weeks.</li>
-<li>You and Mr. Johnson determine a realistic quit date and discuss if a fixed quit date (e.g., day 7 of varenicline) is more realistic compared to a gradual reduction with a flexible quit date (e.g., reduce smoking by 50% by week 4, and an additional 50% by week 8, and continue reducing until complete abstinence by week 12).</li>
-<li>In a study by Yang et al. (2020), 15% of older adults surveyed used cannabis in the past 3 years, with half of the users having used regularly and mostly for medical purposes.</li>
-<li>THC and CBD act on cytochrome P450 isoenzymes and can affect the metabolism of certain drugs, including warfarin.</li>
-<li>Buprenorphine is a partial opioid agonist, whereas methadone is a full opioid agonist.</li>
-<li>Patients must be abstinent from all opioids for 7+ days before initiating this medication. 35.7 Long-Term Recovery Support: List of Mutual Support Groups for AUD (Alcohol Use Disorder) Most frequently used mutual help group; there are meetings in most communities and online.</li>
-<li>Memory Reduces insomnia, restlessness, and anxiety associated with alcohol cessation Produces palpitations, stomach pains, and headaches when alcohol is consumed Must be prescribed by a provider at an opioid treatment program (OTP) or methadone clinic.</li>
-<li>Approximately 9% of adults 65–80 years old use benzodiazepines, and the rate of benzodiazepine use is higher in older adults compared to younger adults.</li>
-<li>In one report, benzodiazepine use increased the risk of hip fractures in older adults by at least 50%.</li>
-<li>A slower taper of benzodiazepine therapy is recommended, with a reduction by about 25%– 30% if the dose is supratherapeutic, then further reduced by 5% to 10% daily, weekly, or monthly based on withdrawal symptoms during the taper.</li>
-<li>While there are no FDA-approved medications for the treatment of cocaine use disorder, contingency management is an evidencebased psychosocial treatment for stimulant use disorders.</li>
-<li>Cash-based reinforcement therapy (CBRT) is equally effective. problematic use patterns.</li>
-</ul>
+
+### Spectrum of unhealthy substance use and epidemiology
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Heavy weekly drinking** | Prior older-adult limit **≤7 drinks/week**; current guidance advises less alcohol overall without fixed targets | Defines heavy weekly drinking as **≥8 drinks/week** for women and **≥15 drinks/week** for men (adult thresholds; test questions still cite ≤7/week and ≤3/day for older adults) |
+| **Benzodiazepine use prevalence** | Estimated **13%** among older adults (up to one-third long term) | Approximately **9%** of adults aged **65–80** use benzodiazepines (higher than in younger adults) |
+
+- **Alcohol and binge drinking:** **10%–15%** of adults over age 65 report problematic drinking behaviors, and in survey data **12.8%** of older adults reported binge drinking (≥4 drinks on one occasion for women or ≥5 for men on ≥1 day) in the past 30 days.
+- **Cannabis trends and motives:** Reported older-adult cannabis use rose nearly **50%** between 2016 and 2018, and one analysis found a **1,804%** relative increase in cannabis-related ED visits among adults aged ≥65. In one survey (Yang et al., 2020), **15%** of older adults used cannabis in the past 3 years—half regularly and mostly for medical purposes (pain control, anxiety or depression, and insomnia), with many starting for the first time after age 60.
+
+<figure><img src="hams8e_ch35_figure-35-1_192746c9.webp" alt="Figure 35.1"><figcaption>Continuum of substance use, misuse, and substance use disorder (Ham's 8e, Fig. 35.1, p. 372)</figcaption></figure>
+
+<p class="section-sources">Sources: Ham's 8e, pp. 371–372, 374, 376–377</p>
+
+### Risk factors, age-related vulnerability, and clinical presentation
+
+- **Social isolation and protective ties:** Social isolation and loneliness are closely linked to SUDs (both rose alongside alcohol consumption during the COVID-19 pandemic), whereas improved socialization protects against substance-related adverse health outcomes.
+- **Alcohol, frailty, and cognition:** Heavy alcohol intake is a risk factor for **frailty** and **cancer**. Alcohol misuse increases the risk of **dementia** and worsens existing dementia symptoms, and even **light-to-moderate drinking** can increase the risk of **mild cognitive impairment**.
+- **Cannabis pharmacokinetics and CYP450 interactions:** Because THC is lipid-soluble, older adults with **sarcopenia** (higher relative adipose content) may experience more sustained effects. Both **THC and CBD** act on **CYP450** isoenzymes and can alter the metabolism of medications including **warfarin**; adverse effects include memory impairment, reduced attention, and impaired driving capacity.
+- **Tobacco and frailty:** Smoking is associated with **frailty**, osteoporosis, eye diseases, vascular disease, and diabetes in addition to cancer, heart, and lung disease; quitting improves health at any age.
+- **Benzodiazepines and hip fracture:** In one report, benzodiazepine use increased the risk of **hip fracture** in older adults by **at least 50%**.
+- **Cocaine and brain aging:** Evidence suggests cocaine use disorder in youth may accelerate age-related **temporal lobe gray matter** loss (associated with dementia), increasing vulnerability to adverse effects in later life.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 371, 373–374, 376–377</p>
+
+### Nonstigmatizing communication, screening, and diagnosis
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **AUDIT-C positive cutoff** | Single cutoff of **≥3** | **≥4** in men and **≥3** in women on a **0–12** scale (0 reflects no alcohol use) |
+
+- **Communication and cognitive impairment:** Older adults rarely view their alcohol use as problematic or raise it unprompted. Ask **permission** before discussing tobacco use, and approach substance use with open-ended, curious, nonjudgmental questions. In patients with **dementia**, collaborate with the healthcare proxy, next of kin, or caregiver, and obtain collateral history with the patient's permission.
+- **Brief alcohol screens:** Both the **Single Alcohol Screening Question (SASQ)** and **AUDIT-C** take ≤1 minute. A response of **≥1** on the SASQ prompts follow-up with the 11-item **Alcohol Symptom Checklist**; ask average drinking days per week and drinks per drinking day to clarify weekly intake. The **AUDIT-C** is the only alcohol screen specifically designed for international use; follow positive scores with the 10-item AUDIT, DSM-5-TR criteria, or the Alcohol Symptom Checklist.
+
+**AUDIT-C (Alcohol Use Disorders Identification Test–Consumption)**
+
+| Question | Response | Points |
+| --- | --- | --- |
+| **Q1: How often did you have a drink containing alcohol in the past year?** | Never | 0 |
+| **Q1** | Monthly or less | 1 |
+| **Q1** | Two to four times a month | 2 |
+| **Q1** | Four or more times a week | 4 |
+| **Q2: How many drinks did you have on a typical day when drinking in the past year?** | None, I do not drink | 0 |
+| **Q2** | 1 or 2 | 0 |
+| **Q2** | 3 or 4 | 1 |
+| **Q2** | 5 or 6 | 2 |
+| **Q2** | 7 to 9 | 3 |
+| **Q2** | 10 or more | 4 |
+| **Q3: How often did you have six or more drinks on one occasion in the past year?** | Never | 0 |
+| **Q3** | Less than monthly | 1 |
+| **Q3** | Monthly | 2 |
+| **Q3** | Weekly | 3 |
+| **Q3** | Daily or almost daily | 4 |
+
+- *Note on Table 35.2:* Scored **0–12** (positive **≥4** men, **≥3** women); Ham's Q1 omits the 3-point "2–3 times a week" option as printed.
+
+**Single Alcohol Screening Question (SASQ) and Alcohol Symptom Checklist**
+
+- *SASQ prompt:* "How many times in the past year have you had (4 for women, or 5 for men) or more drinks in a day?" A response of **≥1** warrants the checklist below (each answered **Yes** or **No**).
+
+| Item | Alcohol Symptom Checklist question |
+| --- | --- |
+| **1** | Drinking the same amount has less effect than before, or needing more alcohol to get intoxicated |
+| **2** | Sweating, nervousness, upset stomach, or shaky hands when cutting down or stopping, or using alcohol/other substances to avoid these symptoms |
+| **3** | Drinking more or for longer than planned |
+| **4** | Wanting or trying to cut back or stop drinking but being unable to do so |
+| **5** | Spending a lot of time obtaining, drinking, or recovering from alcohol |
+| **6** | Continuing to drink despite knowing or suspecting it creates or worsens mental or physical problems |
+| **7** | Drinking interfering with responsibilities at work, school, or home |
+| **8** | Being intoxicated more than once in dangerous situations (e.g., driving or operating machinery) |
+| **9** | Continuing to drink despite knowing or suspecting it caused problems with family or others |
+| **10** | Experiencing strong desires or cravings to drink alcohol |
+| **11** | Spending less time working, enjoying hobbies, or being with others because of drinking |
+
+**NIDA Quick Screen V1.0**
+
+- *Past-year frequency scale:* **Never**, **Once or Twice**, **Monthly**, **Weekly**, or **Daily or Almost Daily**. If "No" to all four categories, reinforce abstinence and complete screening.
+
+| Past-year substance category | Action if positive |
+| --- | --- |
+| **Alcohol (≥5 drinks/day men; ≥4 drinks/day women)** | ≥1 heavy-drinking day flags an at-risk drinker; proceed to brief clinical alcohol intervention |
+| **Tobacco products** | Any current use places the patient at risk; advise all tobacco users to quit |
+| **Prescription drugs for non-medical reasons** | Proceed to NIDA-Modified ASSIST |
+| **Illegal drugs** | Proceed to NIDA-Modified ASSIST |
+
+**DSM-5-TR diagnostic criteria for substance use disorder**
+
+- *Threshold:* **≥2** of 11 criteria within **12 months** causing clinically significant impairment or distress (**Mild:** 2–3; **Moderate:** 4–5; **Severe:** ≥6).
+
+| # | Criterion |
+| --- | --- |
+| **1** | Often taken in larger amounts or over a longer period than intended |
+| **2** | Persistent desire or unsuccessful efforts to cut down or control use |
+| **3** | Great deal of time spent obtaining, using, or recovering from effects |
+| **4** | Craving or a strong desire or urge to use the substance |
+| **5** | Recurrent use failing to fulfill major role obligations at work, school, or home |
+| **6** | Continued use despite persistent or recurrent social or interpersonal problems caused or exacerbated by effects |
+| **7** | Important social, occupational, or recreational activities given up or reduced because of use |
+| **8** | Recurrent use in physically hazardous situations |
+| **9** | Continued use despite knowledge of a persistent or recurrent physical or psychological problem likely caused or exacerbated by the substance |
+| **10** | Tolerance |
+| **11** | Withdrawal |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 372–375</p>
+
+### Psychosocial interventions, withdrawal care, and pharmacotherapy
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Benzodiazepine taper schedule** | 2025 ASAM note: taper **5%–10%** every 2–4 weeks (**≤25%** every 2 weeks) | Reduce by **25%–30%** initially if dose is supratherapeutic, then by **5%–10%** daily, weekly, or monthly guided by withdrawal symptoms (while substituting options such as an SSRI and psychotherapy) |
+
+- **Treatment goals and severity-matched AUD care:** Although abstinence is associated with better outcomes in AUD, reducing drink quantity or problematic drinking episodes is a reasonable goal for patients unwilling to stop completely. For **mild AUD**, brief motivational counseling plus a mutual help group can be effective; for **moderate-to-severe AUD**, initiate pharmacotherapy alongside CBT or mutual help.
+- **AUD pharmacotherapy nuances:** **Naltrexone** suits patients aiming either for complete abstinence or for reducing heavy drinking. **Acamprosate** modulates GABA and glutamate signaling to ease post-cessation insomnia, restlessness, and anxiety.
+
+**Medications for alcohol use disorder**
+
+| Medication | Mechanism of action | Physiologic effect |
+| --- | --- | --- |
+| **Naltrexone** | Opioid receptor antagonist | Decreases cravings for alcohol |
+| **Acamprosate** | Exact mechanism unknown; impacts GABA and glutamate signaling | Reduces insomnia, restlessness, and anxiety associated with alcohol cessation |
+| **Disulfiram** | Inhibits aldehyde dehydrogenase (increases acetaldehyde) | Produces palpitations, stomach pains, and headaches when alcohol is consumed |
+
+- **OUD pharmacotherapy and precipitated withdrawal:** Because **buprenorphine** has high μ-opioid receptor affinity as a partial agonist, starting it while full agonists occupy receptors precipitates uncomfortable withdrawal and lowers adherence; taper the prior opioid and wait for withdrawal symptoms before induction.
+
+**Medications for opioid use disorder**
+
+| Medication | Mechanism of action | Key utilization barriers |
+| --- | --- | --- |
+| **Methadone** | Full opioid agonist | Must be prescribed through an opioid treatment program (OTP) or methadone clinic; higher drug–drug interaction and adverse-effect risks in multimorbid older adults |
+| **Buprenorphine** | Partial opioid agonist | Historically limited by specialized training and licensing requirements (barriers removed since 2023); available in primary care |
+| **Naltrexone** | Opioid antagonist | Requires abstinence from all opioids for **≥7 days** before initiation |
+
+- **Smoking cessation dosing and quit schedules:** Reported NRT failure often reflects inadequate dosing—patients smoking **>10 cigarettes/day** may start at a **21 mg/day** transdermal patch and, if still smoking, escalate to **35 mg/day** (21 + 14 mg patches) or **42 mg/day** (two 21 mg patches). Adding NRT to **varenicline** or **bupropion** can further reduce cravings. With varenicline, offer either a **fixed quit date** (e.g., day 7) or **gradual reduction with a flexible quit date** (cut smoking **50%** by week 4, an additional **50%** by week 8, and reach complete abstinence by week 12).
+- **Stimulant / cocaine use disorder:** No approved pharmacotherapies exist; **contingency management**—including **voucher-based reinforcement therapy (VBRT)** (escalating vouchers redeemed for goods/services on meeting goals) and equally effective **cash-based reinforcement therapy (CBRT)**—is an evidence-based psychosocial treatment.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 373–374, 376–377</p>
+
+### Follow-up and long-term outcomes
+
+- **Long-term mutual recovery support:** Offering secular, skills-based, or gender-specific mutual support groups alongside 12-step programs helps match long-term recovery support to older adults' preferences.
+
+**Mutual support groups for alcohol use disorder**
+
+| Support group | Structure and focus |
+| --- | --- |
+| **Alcoholics Anonymous (AA)** | Most widely used mutual help group (in-person and online); 12-step model with a spiritual component; sponsorship is central but optional |
+| **LifeRing** | Secular peer support network focused on abstinence from alcohol and other drugs |
+| **Secular Organizations for Sobriety** | Local and online secular network supporting sobriety |
+| **SMART Recovery** | Research-based group building four skills: motivation to abstain, coping with urges, problem-solving, and lifestyle balance |
+| **Women for Sobriety** | Self-help program by and for women emphasizing emotional and spiritual growth |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 373, 376</p>
+
 </div>

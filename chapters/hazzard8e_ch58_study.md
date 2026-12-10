@@ -317,112 +317,179 @@ Reserve drugs **strictly as last resort** for severe agitation threatening safet
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
+
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-<h3 id="hams-ch09">Ham's chapter 9: Hospital Care</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Hospital delirium &amp; prevention</td><td>Up to half (age ≥65); up to <strong>50%</strong> preventable (p. 879)</td><td><strong>8% to 30%</strong> over age <strong>65</strong>; <strong>30% to 40%</strong> preventable (Ham's p. 75)</td></tr>
-</tbody>
-</table>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Delirium frequency and prevention · p. 75</strong></p>
-<ul>
-<li>Thirty to forty percent of hospital delirium is preventable.</li>
-</ul>
-<h3 id="hams-ch21">Ham's chapter 21: Delirium</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Nursing home &amp; ED rates</td><td>Nursing homes up to <strong>48%</strong>; ED <strong>8%–27%</strong> (p. 880)</td><td>Nursing homes <strong>4.3%–38%</strong> (DSM-5 up to <strong>60%</strong>); ED <strong>10%–30%</strong> (Ham's p. 210)</td></tr>
-<tr><td>CAM diagnostic accuracy</td><td>Sensitivity <strong>94%–100%</strong>, specificity <strong>90%–95%</strong> (p. 880)</td><td>Sensitivity <strong>94%</strong>, specificity <strong>89%</strong> (Ham's p. 212)</td></tr>
-<tr><td>Quetiapine dosing</td><td>Max <strong>25 mg/24 h</strong> (p. 889)</td><td><strong>Quetiapine 12.5–25.0 mg q12h</strong> PRN (Ham's p. 215)</td></tr>
-</tbody>
-</table>
+
+### Definition, epidemiology, and mechanisms
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Hospital delirium prevalence and prevention** | Up to **50%** of hospitalized adults ≥65 years; up to **50%** preventable | **8%–30%** of hospitalized patients >65 years; **30%–40%** preventable |
+| **Nursing home and ED prevalence** | Nursing homes up to **48%**; ED **8%–27%** | Nursing homes **4.3%–38%** (DSM-5 cites up to **60%** in nursing home/postacute settings); ED **10%–30%** |
+
+- **Network disconnect and neuroimaging:** Functional brain studies in delirium show a disconnect between the **dorsolateral prefrontal cortex** (executive function) and the **posterior cingulate gyrus** (limbic regulation of emotion and behavior), while **FDG-PET** demonstrates both cortical and subcortical hypometabolism. Aging-related cholinergic and noradrenergic changes, glial proinflammatory responses, vascular changes, and thinning of the blood-brain barrier also heighten vulnerability.
+- **Inflammatory biomarkers (investigational):** **CRP**, **IL-6**, and **TNF-α** show some promise for predicting delirium risk, though more study is needed before clinical adoption.
+- **Early signal of neurodegeneration:** When an apparently healthy, resilient brain develops delirium, consider evaluating for early **MCI or dementia** after acute recovery—delirium is not diagnostic on its own, but can serve as an early warning sign.
+- **Outpatient memory clinic prevalence:** One study of outpatients referred to a memory clinic (with and without dementia) found a **3.64%** delirium prevalence, most often **hyperactive**.
+- **Surgical, respiratory, and dementia-superimposed outcomes:** Postoperative delirium increases odds of mortality, postoperative complications, unplanned ICU admission, longer hospital stay, and nonhome discharge. In non-ICU patients with acute respiratory failure, delirium increases mortality, stay, and **intubation rates** regardless of respiratory disease severity. **Delirium superimposed on dementia (DSD)** carries longer hospitalization, worse cognitive and functional outcomes, and higher institutionalization and mortality than hospitalization with dementia alone.
+- **Psychological impact on survivors and ICU caregivers:** Many patients recall anxiety, fear, abandonment, or helplessness—some later experience ongoing fear of recurrence or avoid triggering situations, occasionally leading them to avoid medical care. In the ICU, caregiver-detected delirium correlates with caregiver depression and anxiety symptoms, with higher scores tied to greater anxiety severity.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 75, 209–210</p>
+
+### Causes, culprit drugs, and the dementia interface
+
+- **Risk factor breadth and prediction:** A systematic review identified **33 predisposing** and **112 precipitating** delirium risk factors across settings; a single isolated cause is rare. The **AWOL** score (**A**ge, **W**ORLD spelled backward, **O**rientation, i**L**lness severity) predicts inpatient delirium with acceptable discrimination (**AUROC 0.73** in follow-up validation after excluding patients already delirious on admission), while electronic medical record risk models remain under active development.
+
+**Predisposing and precipitating risk factors for delirium among older adults**
+
+| Predisposing risk factor | Precipitating risk factor |
+| --- | --- |
+| Advanced age | Exposure to any iatrogenic event |
+| Brain disease (history of dementia, stroke, Parkinson disease) | Malnutrition |
+| Depression | Metabolic derangements |
+| Functional dependence | Pain (e.g., untreated postoperative pain) |
+| Hearing loss | Pharmacologic insults (>3 medications during hospitalization, anticholinergic use, inappropriate dosing, or medication withdrawal) |
+| Vision loss | Use of physical restraints |
+
+- **Anticholinergic burden scales and long-term risk:** Cumulative anticholinergic exposure is estimated from in vitro muscarinic receptor affinity, expert consensus, or **serum anticholinergic activity (SAA)**, scoring drugs from 1 (mild) to 3 (high). Recent evidence links each definite anticholinergic drug to a **46%** higher risk of cognitive impairment over 6 years, and each **1-point** increase in anticholinergic burden score to a **0.33-point MMSE decline** over 2 years and a **26%** higher mortality risk.
+
+**Medications with central anticholinergic activity (score 1 = mild, 2 = moderate, 3 = high)**
+
+| Drug class | High (3) | Moderate (2) | Mild (1) |
+| --- | --- | --- | --- |
+| **Antihistamines** | Brompheniramine, chlorpheniramine, cyproheptadine, diphenhydramine, doxylamine, hydroxyzine, meclizine, promethazine | — | — |
+| **Antidepressants** | Amitriptyline, amoxapine, clomipramine, desipramine, doxepin (>6 mg/day), imipramine, nortriptyline, paroxetine, venlafaxine | — | — |
+| **Antipsychotics** | Chlorpromazine, clozapine, olanzapine, quetiapine | Loxapine | Aripiprazole, haloperidol, risperidone |
+| **Antispasmodics** | Atropine, dicyclomine, hyoscyamine, methscopolamine, scopolamine | Belladonna alkaloids | — |
+| **Muscle relaxants** | Methocarbamol, orphenadrine | Cyclobenzaprine | — |
+| **Urinary agents** | Darifenacin, fesoterodine, oxybutynin, solifenacin, tolterodine, trospium | — | — |
+| **Antiparkinson** | Benztropine, trihexyphenidyl | — | — |
+| **Antiepileptic** | — | Carbamazepine, oxcarbazepine | — |
+| **Others** | — | Meperidine | Prochlorperazine |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 210–212</p>
+
+### Clinical presentation, bedside screening, and evaluation
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **CAM diagnostic accuracy** | Sensitivity **94%–100%**, specificity **90%–95%** | Overall sensitivity **94%**, specificity **89%** |
+
+- **Clinician recognition gaps:** In one survey, only **65.6%** of physicians and **33.3%** of nurse practitioners and registered nurses felt extremely confident identifying delirium, and **75.6%** incorrectly named the **MMSE** as the best diagnostic test. Inpatient psychiatric consult reviews found **8.1%** of referrals were actually delirium.
+- **Screening and severity instruments:** In a systematic review of 75 non-ICU studies (30 tools), four instruments met at least two of three quality criteria (≥200 citations, strong original validation, DSM-5 alignment): **CAM**, **Delirium Observation Screening Scale (DOSS)**, **Delirium Rating Scale Revised-98 (DRS-R-98)**, and **Memorial Delirium Assessment Scale (MDAS)**. High-quality severity scales include **CAM-Severity (CAM-S)**, Confusional State Examination, Delirium-O-Meter, DOSS, DRS, and MDAS. For **delirium superimposed on dementia (DSD)**, **CAM** and **CAM-ICU** currently have the most support, though further research is needed to define an ideal tool.
+
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>4AT and CAM-ICU accuracy (%) (From Ham's 8e, p. 212)</strong></p>
 <pre data-reader-metadata="hams-visual"><code class="language-chart">type: bar
 title: 4AT and CAM-ICU accuracy (%) (From Ham's 8e, p. 212)
-4AT sensitivity (pooled) | 86% | Ham's 8e, p. 212
-4AT specificity (pooled) | 89% | Ham's 8e, p. 212
-CAM-ICU sensitivity | 80% | Ham's 8e, p. 212
-CAM-ICU specificity | 95.9% | Ham's 8e, p. 212</code></pre>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
-<figure><img src="hams8e_ch21_table-21-1_76bc3e2c.webp" alt="Table 21.1"><figcaption>Table 21.1 (Ham's p. 211)</figcaption></figure>
-<figure><img src="hams8e_ch21_table-21-2_403eba82.webp" alt="Table 21.2"><figcaption>Table 21.2 (Ham's p. 211)</figcaption></figure>
-<figure><img src="hams8e_ch21_table-21-3_d3b6aa51.webp" alt="Table 21.3"><figcaption>Table 21.3 (Ham's p. 212)</figcaption></figure>
-<figure><img src="hams8e_ch21_table-21-4_71294d3a.webp" alt="Table 21.4"><figcaption>Table 21.4 (Ham's p. 213)</figcaption></figure>
-<figure><img src="hams8e_ch21_table-21-5_b97edbbb.webp" alt="Table 21.5"><figcaption>Table 21.5 (Ham's p. 214)</figcaption></figure>
-<figure><img src="hams8e_ch21_table-21-6_7110e9aa.webp" alt="Table 21.6"><figcaption>Table 21.6 (Ham's p. 214)</figcaption></figure>
-<figure><img src="hams8e_ch21_table-21-7_9e8b9c00.webp" alt="Table 21.7"><figcaption>Table 21.7 (Ham's p. 215)</figcaption></figure>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Pathogenesis and biomarkers · pp. 209–210</strong></p>
-<ul>
-<li>Studies of brain function in patients with delirium indicate a disconnect between the dorsolateral prefrontal cortex, which is involved in executive function, and the posterior cingulate gyrus, a component of the limbic system that regulates emotions and behaviors.</li>
-<li>Studies using fluorodeoxyglucose positron emission tomography (FDG-PET) scans show hypometabolism in both cortical and subcortical regions.</li>
-<li>In fact, when a healthy, resilient brain succumbs to delirium, one may consider evaluating for potential early neurodegenerative disorders, such as mild cognitive impairment or dementia, once the patient has recovered from the acute episode of delirium.</li>
-<li>The delirium could be the canary in the coal mine, indicating the presence of early changes.</li>
-<li>There seems to be some promise for inflammatory markers such as C-reactive protein (CRP), interleukin-6 (IL-6), or tumor necrosis factor-alpha (TNFalpha) in the prediction of delirium risk; however, more studies need to be done before specific recommendations on how to incorporate these into clinical practice can be given.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Prevalence by setting · p. 210</strong></p>
-<ul>
-<li>One study of outpatients referred to a memory clinic found a prevalence of delirium of 3.64%, with hyperactive being the most common form.</li>
-<li>The prevalence is much higher in hospice patients, where the estimated prevalence was 36.8% for those in an inpatient setting and 25.2% for those in an outpatient setting.</li>
-<li>Nursing home estimates range from 4.3% to 38%, which demonstrates how variable diagnosis and reporting can be even across similar clinical settings.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Impact on patients and families · p. 210</strong></p>
-<ul>
-<li>When considering those hospitalized with dementia, delirium superimposed on dementia (DSD) has been associated with longer length of hospitalization, worse cognitive and functional outcomes, and a higher risk of institutionalization and death compared to those hospitalized with dementia alone.</li>
-<li>When considering the surgical period, postoperative delirium has been associated with higher odds of mortality, postoperative complications, unplanned intensive care unit admissions, longer length of hospital stay, and nonhome discharge.</li>
-<li>One qualitative study reported 70% of family members expressed some level of distress in seeing their loved one delirious.</li>
-<li>In patients with terminal cancer nearing the end of life, caregivers were 12 times more likely to have generalized anxiety when they self-identified delirium in their loved ones.</li>
-<li>Some reported fear and anxiety about recurrent episodes, while others displayed avoidant behavior of the antecedent events that triggered the episodes, which sometimes resulted in avoiding medical care.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Risk factors and prediction · p. 211</strong></p>
-<ul>
-<li>Neither list in the table is by any means exhaustive, as risk factors are numerous; a recent systematic review identified 33 predisposing risk factors and 112 precipitating risk factors across all clinical settings.</li>
-<li>Finding a single factor responsible for the development of delirium is rare.</li>
-<li>The Age, WORLD spelled backwards, Orientation and iLlness severity (AWOL) score has been proposed to predict the risk of delirium for patients admitted to the hospital.</li>
-<li>One follow-up study noted the tool performed with an area under the receiver operating characteristic curve score of 0.73 after removing patients who had delirium present on admission, making it an acceptable, but not excellent or outstanding, tool for use.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Anticholinergic burden · pp. 211–212</strong></p>
-<ul>
-<li>These include a drug’s in vitro affinity to the muscarinic receptor, clinical expert opinion, and the serum anticholinergic activity (SAA) measurement.</li>
-<li>The most common anticholinergic medications that are used in older adults are summarized in Table 21.2, along with the relative anti-cholinergic activity with scores of 1 to 3, which indicate mild, moderate, or high anticholinergic activity.</li>
-<li>Based on recent Antihistamines Antidepressants Antipsychotics Amitriptyline (3) Amoxapine (3) Clomipramine (3) Desipramine (3) Doxepin (&gt;6 mg/day) (3) Imipramine (3) Nortriptyline (3) Paroxetine (3) Venlafaxine (3) Aripiprazole (1) Chlorpromazine (3) Clozapine (3) Haloperidol (1) Loxapine (2) Olanzapine (3) Quetiapine (3) Risperidone (1) Antispasmodics Muscle Relaxants Urinary Agents Cyclobenzaprine (2) Methocarbamol (3) Orphenadrine (3) Darifenacin (3) Fesoterodine (3) Oxybutynin (3) Solifenacin (3) Tolterodine (3) Trospium (3) Antiparkinson Antiepileptic Others Prochlorperazine (1) Meperidine (2) evidence, each definite anticholinergic drug increases the risk of cognitive impairment by 46% over 6 years.</li>
-<li>In addition, with each 1-point increase in the anticholinergic burden score, there is a decline in Mini-Mental State Examination (MMSE) of 0.33 points over 2 years and a 26% increase in the risk of death.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Detection and missed diagnosis · pp. 210–212</strong></p>
-<ul>
-<li>The same study reported 75.6% of participants incorrectly identified the Mini- Mental State Examination as the best way to diagnose delirium.</li>
-<li>A systematic review of available tools suggests that more research and data are needed to determine the ideal tool for detecting delirium in this patient population, but the CAM and CAM-ICU have the most support for use at this time.</li>
-<li>In one systematic review, 75 studies in non-ICU settings were reviewed, with 30 different screening tools identified for detecting delirium; of the screening tools identified, four screening tools (the Confusion Assessment Method [CAM], Delirium Observation Screening Scale, Delirium Rating Scale Revised-98, and the Memorial Delirium Assessment Scale) were identified as having at least two of the following three criteria: citation count of 200 or more, strong validation methodology in the original publication, and fulfillment of DSM-5 criteria.</li>
-<li>Another systematic review assessed various delirium severity tools and concluded that the 21.3 The Confusion Assessment Method Diagnostic Instrument Diagnostic Feature Characteristics Acute onset and fluctuating course Altered level of consciousness Confusion Assessment Method-Severity Score, Confusional State Examination, Delirium-O-Meter, Delirium Observation Scale, Delirium Rating Scale, and Memorial Delirium Assessment Scale were high-quality instruments that could be used to assess delirium severity.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Bedside work-up · p. 213</strong></p>
-<ul>
-<li>For example, in a study of 1653 inpatients with delirium, about a third had cerebral CT imaging completed, and only 11% (57 patients) of those had positive findings.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Prevention · p. 213</strong></p>
-<ul>
-<li>A meta-analysis of these studies, which contained studies of non-ICU hospitalized patients, found strong evidence that multicomponent interventions can prevent delirium in medical and surgical settings.</li>
-<li>The meta-analysis found less evidence that multicomponent interventions influence the severity of delirium and inconclusive evidence about their effect on delirium duration.</li>
-<li>Interventions central to HELP include a daily visitor program, therapeutic activities, early mobilization, sleep enhancement, and feeding assistance.</li>
-<li>A recent randomized controlled trial of quetiapine versus placebo in older adults admitted to internal medicine services found no significant difference in incidence or duration of delirium.</li>
-<li>Additionally, a meta-analysis evaluating the use of prophylactic haloperidol in hospitalized patients across various levels of care found no significant difference in incidence of delirium or hospital length of stay.</li>
-<li>In critically ill patients, haloperidol has also failed to demonstrate improvement in 28-day survival or development of delirium.</li>
-<li>Due to the lack of evidence in this area, the use of antipsychotics for the prevention of delirium in hospitalized patients is not recommended.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Drug treatment of hyperactive delirium · p. 215</strong></p>
-<ul>
-<li>From our current Sedating, high metabolic side effects Increased mortality in older adults with long-term use Increased adverse events in Lewy body dementia Avoid IV use—respiratory depression with dementia-related psychosis Sedating, hypotension Cardiac toxicity (risk of arrhythmia, heart failure), agranulocytosis High EPS incidence, prolonged QT Increased mortality in older adults with dementia-related psychosis interval Avoid in Parkinson disease May worsen delirium Avoid benzodiazepines, if possible understanding, the best way to manage delirium is to identify patients at risk, take early action to minimize precipitating risk factors and prevent a patient from becoming delirious.</li>
-<li>Finally, unless associated with alcohol withdrawal, benzodiazepines are not indicated for use in the treatment of delirium and can actually worsen symptoms, with administration sometimes resulting in paradoxical agitation.</li>
-<li>If antipsychotics are used judiciously for the management of hyperactive delirium in the hospital setting, all efforts should be made to remove these medications as quickly as possible to reduce long-term side effects.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Hypoactive delirium and deprescribing · pp. 215–216</strong></p>
-<ul>
-<li>In contrast, hypoactive delirium treatment focuses on frequent reorientation, correction of sensory impairments, skin protection, mobilization, and minimization of sedative medications.</li>
-<li>To determine the appropriate taper plan, a clinician must consider the dosage and duration of therapy, the medication’s half-life, potential for withdrawal symptoms, and the care setting.</li>
-<li>Because of this, you recommend that Ms. Smith’s daughter stop the as-needed quetiapine, as the episodes do not sound as if Ms. Smith is at risk of harming herself or others.</li>
-<li>Because she is sleeping well at night, you recommend tapering off the scheduled evening quetiapine; a reasonable taper would be decreasing at a weekly rate of 25% of the total dose until she is completely off the medication.</li>
-<li>In this clinical scenario, constipation is a likely precipitant of the delirium, but opioid use and untreated pain can also contribute to the development of delirium, so it is imperative to come up with a management plan that addresses all potential precipitants.</li>
-<li>You also schedule acetaminophen and a 5% lidocaine patch in an effort to provide nonopioid analgesia and decrease regular use of the oxycodone, as able.</li>
-</ul>
+4AT sensitivity (pooled) | 86% | Ham's 8e (p. 212)
+4AT specificity (pooled) | 89% | Ham's 8e (p. 212)
+CAM-ICU sensitivity | 80% | Ham's 8e (p. 212)
+CAM-ICU specificity | 95.9% | Ham's 8e (p. 212)</code></pre>
+
+**The Confusion Assessment Method (CAM) diagnostic instrument**
+
+| Diagnostic feature | Operational criteria |
+| --- | --- |
+| **Acute onset and fluctuating course** | Positive response to ≥1 question: evidence of an acute change in mental status from baseline, or abnormal behavior fluctuating during the day (coming and going, or waxing and waning in severity) |
+| **Inattention** | Difficulty focusing attention (e.g., easily distractible or struggling to keep track of what is being said) |
+| **Disorganized thinking** | Disorganized or incoherent thinking (e.g., rambling or irrelevant conversation, unclear or illogical flow of ideas, or unpredictable topic switching) |
+| **Altered level of consciousness** | Any rating other than "alert" (normal): vigilant (hyperalert), lethargic (drowsy, easily aroused), stupor (difficult to arouse), or coma (unarousable) |
+
+- **Low yield of routine neuroimaging:** In a study of 1,653 delirious inpatients, roughly one-third underwent head CT, and only **11%** (57 patients) had positive findings—reinforcing that CT/MRI, EEG, and LP should be guided by clinical history or exam rather than ordered routinely.
+
+**Approach for the assessment of delirium**
+
+| Assessment category | Specific focus |
+| --- | --- |
+| **Vital signs** | Ensure hemodynamic stability first |
+| **Vital signs** | Review temperature trend (consider infection, neuroleptic malignant syndrome, or serotonin syndrome if febrile) |
+| **Vital signs** | Review heart rate (tachycardia: dehydration or arrhythmia; bradycardia: heart block or drug effects; also consider thyroid disease) |
+| **Vital signs** | Review blood pressure (elevated: hypertensive emergency; hypotensive: sepsis or dehydration) |
+| **In-person interview** | Screen for delirium (inattention, disorganized thinking, level of consciousness) |
+| **In-person interview** | Obtain collateral from family, caregivers, and nursing staff for baseline cognition and acute changes |
+| **In-person interview** | Ask about infection symptoms, pain, appetite changes, and bowel or bladder changes |
+| **In-person interview** | Confirm home medications; assess recreational drug or alcohol use and withdrawal risk |
+| **Physical examination** | Complete neurologic exam for focal deficits |
+| **Physical examination** | Search for infection sources, including a full skin exam for wounds |
+| **Physical examination** | Palpate suprapubic area for urinary retention and abdomen for stool mass or tenderness |
+| **Chart review** | Review vital sign trends, outpatient and inpatient weight trends, and intake/output |
+| **Chart review** | Review labs for leukocytosis, anemia, electrolyte abnormalities, and organ dysfunction |
+| **Chart review** | Review head imaging and incidental findings missed on comprehensive trauma scans (e.g., stool burden, distended bladder) |
+| **Chart review** | Review medication administration record for newly started drugs or stopped home drugs (possible withdrawal) |
+
+**Delirium causes, evaluation, and interventions**
+
+| Category | Common conditions | Possible tests | Interventions |
+| --- | --- | --- | --- |
+| **Cardiovascular** | Heart attack, heart failure | Troponin, ECG, echocardiogram | Treat underlying condition; consider cardiology consult |
+| **Drugs** | Anticholinergic medications, recreational drugs, alcohol, withdrawal from centrally acting drugs | Anticholinergic chart, urine drug screen, blood alcohol level | Pharmacy consult; monitor for and treat withdrawal |
+| **Environment** | Lack of sleep, hearing impairment, vision impairment | Whisper test, Snellen eye chart | Ensure hearing and vision aids, Pocket Talker, magnifying lights |
+| **Infection** | UTI, pneumonia, meningitis, osteomyelitis, cellulitis, wound infection, line infection | Urinalysis (if symptomatic), chest x-ray, lumbar puncture | Treat underlying condition |
+| **Input / output** | Constipation, urinary retention | Bladder scan, abdominal x-ray, intake/output review | Proper bowel regimen; treat cause of urinary retention |
+| **Intracranial** | Head trauma, brain bleed, stroke, seizure | EEG, head CT or brain MRI | Treat underlying condition |
+| **Metabolic** | Uncontrolled diabetes, hypo- or hyperthyroidism, hypercalcemia, hypo- or hypernatremia, uremia | Thyroid hormone, metabolic panel, glucose levels | Treat underlying causes |
+| **Oxygen** | Pneumonia, COPD, pulmonary embolism, empty oxygen tank | Oxygen saturation, chest x-ray, chest CT angiogram | Supplemental oxygen; treat underlying cause |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 210, 212–214</p>
+
+### Prevention and nonpharmacologic care
+
+- **Multicomponent prevention evidence:** A meta-analysis of non-ICU hospitalized patients found strong evidence that multicomponent interventions prevent delirium in medical and surgical settings, but less evidence for reducing delirium **severity** and inconclusive evidence for shortening **duration**.
+- **HELP staffing and outcomes:** Used in **>250 hospitals** worldwide, **HELP** (also termed AGS CoCare: HELP) pairs a geriatrician, elder life specialist, geriatric nurses, and trained volunteers to deliver a daily visitor program, therapeutic activities, early mobilization, sleep enhancement, and feeding assistance—reducing delirium, falls, cognitive and functional decline, length of stay, nursing home placement, unplanned readmissions, and professional sitter use. Family visitors can reinforce cognitive stimulation (reorientation, reminiscence) and bring glasses, hearing aids, and dentures.
+- **ICU delirium prevention:** The **ABCDEF bundle** structures evidence-based multicomponent care for intubated ICU patients to lower delirium and prolonged-hospitalization weakness.
+
+**ABCDEF bundle for ICU delirium prevention**
+
+| Component | Assessment or intervention |
+| --- | --- |
+| **A** | Assessing, preventing, and managing pain |
+| **B** | Both spontaneous awakening and breathing trials on ventilation |
+| **C** | Choice of analgesia and sedation |
+| **D** | Assessing, preventing, and managing delirium |
+| **E** | Early mobility and exercise |
+| **F** | Family engagement and empowerment |
+
+- **Prophylactic antipsychotics ineffective:** Neither prophylactic **quetiapine** (internal medicine RCT) nor prophylactic **haloperidol** (hospital meta-analysis and ICU trials) reduced delirium incidence, duration, length of stay, or 28-day survival; prophylactic antipsychotics are not recommended in inpatient or outpatient care.
+- **Hypoactive care and pain/constipation balance:** Hypoactive delirium management centers on frequent reorientation, sensory correction, **skin protection**, mobilization, and minimizing sedatives. When opioid therapy contributes to constipation and delirium, pair a scheduled bowel regimen with nonopioid analgesia (such as scheduled acetaminophen and a **5% lidocaine patch**) to reduce regular opioid exposure while keeping pain controlled.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 75, 213–216</p>
+
+### Pharmacologic treatment
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **First-line antipsychotic choice** | **Haloperidol** is primary (0.25 mg PO/IM/IV q30min; most naive ≤2.5 mg total load) | Lists second-generation agents (**olanzapine, quetiapine, risperidone, ziprasidone**) as first-line and **haloperidol** (0.25–0.5 mg PO/IV/IM q4h PRN) as second-line |
+| **Atypical antipsychotic dosing** | Quetiapine 12.5 mg (max **25 mg/24 h**); olanzapine 2.5 mg (max **10 mg/24 h**); risperidone 0.25–0.5 mg (max **1.5 mg/24 h**) | Quetiapine **12.5–25.0 mg q12h PRN**; olanzapine **2.5–5.0 mg PO/IM q4h PRN**; risperidone **0.5 mg q12h PRN**; adds **ziprasidone** 5.0–10.0 mg IM (max 20.0 mg/24 h) |
+
+- **Short-term, long-term, and benzodiazepine harms:** Acute antipsychotic risks include excessive sedation, EPS, and **QTc prolongation**; long-term exposure carries metabolic syndrome, tardive dyskinesia, and increased all-cause mortality. Benzodiazepines can worsen delirium and provoke **paradoxical agitation**, and should be avoided outside alcohol withdrawal.
+
+**Pharmacologic agents for hyperactive delirium**
+
+| Tier | Drug | Dosing | Benefits | Risks and warnings |
+| --- | --- | --- | --- | --- |
+| **First-line** | **Olanzapine** | 2.5–5.0 mg PO or IM q4h PRN | Lower EPS incidence | Sedating, high metabolic side effects with long-term use, increased adverse events in Lewy body dementia, avoid IV use (respiratory depression); boxed warning: increased mortality in older adults with dementia-related psychosis |
+| **First-line** | **Quetiapine** | 12.5–25.0 mg q12h PRN | Lower EPS incidence | Sedating, hypotension; boxed warning: increased mortality in older adults with dementia-related psychosis |
+| **First-line** | **Risperidone** | 0.5 mg q12h PRN | Nonsedating | EPS, cardiac toxicity; boxed warning: increased mortality in older adults with dementia-related psychosis |
+| **First-line** | **Ziprasidone** | 5.0–10.0 mg IM (max 20.0 mg/24 h) | Moderate sedation, lower EPS incidence | Cardiac toxicity (arrhythmia, heart failure), agranulocytosis; boxed warning: increased mortality in older adults with dementia-related psychosis |
+| **Second-line** | **Haloperidol** | 0.25–0.5 mg PO, IV, or IM q4h PRN | Fast-acting, most studied agent | High EPS incidence, prolonged QT interval, avoid in Parkinson disease; boxed warning: increased mortality in older adults with dementia-related psychosis |
+| **Second-line** | **Lorazepam** | 0.5–1 mg PO q4h PRN | Can be used in alcohol withdrawal | May worsen delirium; avoid benzodiazepines if possible |
+
+- **Deprescribing and tapering:** Discontinue hospital-started antipsychotics as quickly as safely possible once severe agitation resolves. Stop PRN doses when confusion is mild and easily redirectable without harm risk; tailor tapers by dose, duration, half-life, withdrawal potential, and care setting (for example, reducing a scheduled evening antipsychotic by **25% of total dose weekly** until off), and consider pharmacist consultation for complex regimens.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 214–216</p>
+
+### Special settings, capacity, and end-of-life care
+
+- **Hospice and palliative settings:** Estimated delirium prevalence in hospice is **36.8%** among inpatients and **25.2%** among outpatients, and one review found **61%** of palliative care consults had delirium missed by the primary referring team.
+- **Caregiver distress near end of life:** In qualitative palliative data, **70%** of family members expressed distress seeing a loved one delirious; caregivers of terminal cancer patients nearing end of life were **12 times** more likely to have generalized anxiety when they self-identified delirium.
+- **Transitional care counseling:** After hospital delirium, counsel patients and families on expected recovery timelines and the possibility that pre-episode cognitive baseline may not fully return, while reviewing and tapering medications started during hospitalization.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 210, 212, 216</p>
+
 </div>
