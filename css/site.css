@@ -75,7 +75,7 @@ body.nav-page-open #chapterHeader .nav-page-title {min-inline-size:0}
 #library .chapter-search-label{display:block;grid-column:1/-1;width:100%;color:var(--ink);font-weight:600}
 .chapter-revision-link,#revisionBack,#redownloadOffline{box-sizing:border-box;min-block-size:44px;min-inline-size:44px}
 .chapter-revision-link{display:inline-flex;align-items:center;padding:0 14px;margin-block:6px 12px;border:1px solid var(--rule);border-radius:8px;color:var(--accent);font:600 var(--type-control)/1.3 var(--ui)}
-#copy #chapter-cram:not([open]),#copy a.chapter-revision-link:has(+ #chapter-cram[open]){display:none!important}
+#copy a.chapter-revision-link:has(+ #chapter-cram[open]){display:none!important}
 /* Quick revision: the Summary page showing only the exam list, the key points and the memory aids. */
 body.revision-focus #copy{display:flex;flex-direction:column}
 body.revision-focus #copy>*{display:none!important}

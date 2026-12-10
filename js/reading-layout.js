@@ -613,6 +613,9 @@ window.HazzardReading = (() => {
       else if(!e.matches('h2')){const d=disclosure(he?'הערות לספר':'Book quirks','reading-extra');e.before(d);d.append(e);d.dataset.readingExtra='quirks';late.push(d);}
     }
     for(const el of originals){
+      if(!he&&el.parentElement===copy&&el.matches('details.study-group[data-study-group="israel"]')){
+        el.dataset.readingExtra='israel';late.push(el);continue;
+      }
       if(el.parentElement!==copy||!el.matches('h2'))continue;
       const text=clean(el.textContent);
       if(/^(past[- ](?:exam|paper) questions?|exam questions|מה (?:נשאל|שאלו))/i.test(text)){
