@@ -146,7 +146,7 @@ Avoid routine repeat stress testing without symptom change within **2 years of P
 
 > Current practice (not the book): AHA/ACC and ESC guidelines favor CCTA or stress imaging over exercise ECG. Calcification limits CCTA; 10-year PROMISE mortality matched.
 
-<p class="section-sources">Sources: <a href="?chapter=74#p1137">Hazzard pp. 1137–1139</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40864459/">PROMISE 10-year follow-up, 2025</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=74#p1137">Hazzard pp. 1137–1139</a></p>
 
 ## Medical management
 
@@ -221,7 +221,7 @@ Older CHD patients carry higher baseline risk. Therefore, absolute prevention be
 
 > Current practice (not the book): In Israel, physicians refer patients to approved institutes for intake, stress testing, and exercise or telerehabilitation. Teams give biweekly feedback and monitor blood pressure, glucose, and lipids.
 
-<p class="section-sources">Sources: <a href="?chapter=74#p1139">Hazzard pp. 1139–1143</a>, <a href="?chapter=74#p1147">p. 1147</a>; Harrison's Principles of Internal Medicine, 22nd ed. pp. 2110, 3250–3251; <a href="https://www.ima.org.il/MedicineQuality/ViewContent.aspx?rId=51">Israel Medical Association</a>; Israeli Ministry of Health — Cardiac Rehabilitation guidelines; <a href="https://pubmed.ncbi.nlm.nih.gov/32334703/">POPular AGE, Lancet 2020</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11103637/">2023 AHA/ACC CCD Guideline</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/31475793/">AFIRE, NEJM 2019</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/38587241/">REDUCE-AMI, 2024</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40897190/">Rossello et al. Lancet 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/36876740/">CLEAR Outcomes, 2023</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/41824590/">2026 ACC/AHA Dyslipidemia Guideline</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40878289/">2025 ESC/EAS Focused Update</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/42670961/">STAREE, 2026</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=74#p1139">Hazzard pp. 1139–1143</a>, <a href="?chapter=74#p1147">p. 1147</a></p>
 
 ## Catheterization and revascularization
 
@@ -275,7 +275,7 @@ When timely PCI is unavailable, fibrinolysis still saves lives. The Fibrinolytic
 
 > Current practice (not the book): 2025 ACC/AHA ACS guidelines favor radial access, complete multivessel PCI, and complex-PCI intravascular imaging. They advise nonstatins if LDL-C ≥70 mg/dL, ticagrelor monotherapy ≥1 month, and Impella CP in shock.
 
-<p class="section-sources">Sources: <a href="?chapter=74#p1138">Hazzard p. 1138</a>, <a href="?chapter=74#p1143">pp. 1143–1146</a>; Harrison's Principles of Internal Medicine, 22nd ed. p. 2130; <a href="https://pubmed.ncbi.nlm.nih.gov/39225274/">SENIOR-RITA, 2024</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/42998244/">ISCHEMIA-EXTEND, JAMA 2026</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40014670/">2025 ACC/AHA ACS Guideline</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=74#p1138">Hazzard p. 1138</a>, <a href="?chapter=74#p1143">pp. 1143–1146</a></p>
 
 ## Special considerations
 
@@ -401,8 +401,6 @@ Inpatient palliative care use in acute MI rose from 0.2% (2002) to 3.0% (2016). 
 <strong>Low muscle mass makes creatinine misleading; CrCl guides renal dosing</strong> (enoxaparin daily if &lt;30 mL/min). GRACE: every 10-mL/min drop equaled +10y age for mortality. (<a href="?chapter=74#p1140">p. 1140</a>)
 
 </details>
-
-
 
 <details class="study-self-check" data-check-key="74s:recall-7"><summary>What proportion of coronary heart disease deaths occur over age 65, and how does in-hospital MI mortality rise by age decade?</summary>
 

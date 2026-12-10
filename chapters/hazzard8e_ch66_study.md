@@ -44,7 +44,7 @@ Loneliness rises in the late 80s compared with ages 60 to 80. Across nine longit
 
 During the coronavirus disease 2019 (COVID-19) pandemic, older adults faced greater physical morbidity, mortality, and isolation. Yet preliminary evidence showed **greater mental health resilience** and fewer negative mental health outcomes than younger age groups.
 
-<p class="section-sources">Sources: <a href="?chapter=66#p1022">Hazzard p. 1022–1025</a>; <a href="?chapter=4#p80">Ch 4 p. 80</a>; Harrison 22e (p. 3665); Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR).</p>
+<p class="section-sources">Sources: <a href="?chapter=66#p1022">Hazzard p. 1022–1025</a>; <a href="?chapter=4#p80">Ch 4 p. 80</a></p>
 
 ## Evaluation tools and recognizing delirium
 
@@ -132,7 +132,7 @@ Small dementia trials evaluate several nonpharmacological approaches, though hig
 - Person-centered bathing
 - Relaxation techniques
 
-<p class="section-sources">Sources: <a href="?chapter=66#p1026">Hazzard p. 1026–1029</a>; Harrison 22e (p. 3672); AGS Beers Criteria (2023); APA Antipsychotic Guideline (2016); <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum02_6_600796726.pdf">Israeli Ministry of Health (MoH) brexpiprazole label</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=66#p1026">Hazzard p. 1026–1029</a></p>
 
 ## Mood disorders and late-life suicide
 
@@ -177,7 +177,7 @@ Prevention of Suicide in Primary Care Elderly: Collaborative Trial (PROSPECT) ad
 
 **Collaborative primary-care-based depression screening and management** carries the strongest evidence for preventing late-life suicidal behavior. Structured safety planning, lethal-means restriction, and frequent follow-up reinforce protection during acute crises.
 
-<p class="section-sources">Sources: <a href="?chapter=66#p1029">Hazzard p. 1029–1031</a>, <a href="?chapter=66#book-table-66-1">Table 66-1</a>; Harrison 22e (p. 3665); Stanley &amp; Brown, JAMA Psychiatry (2018).</p>
+<p class="section-sources">Sources: <a href="?chapter=66#p1029">Hazzard p. 1029–1031</a>, <a href="?chapter=66#book-table-66-1">Table 66-1</a></p>
 
 ## Anxiety disorders
 
@@ -247,7 +247,7 @@ Hazzard notes that benzodiazepine use infrequently exceeds 6 weeks. Beers Criter
 - Alcohol or benzodiazepine withdrawal
 - Severe GAD
 
-<p class="section-sources">Sources: <a href="?chapter=66#p1031">Hazzard p. 1031–1034</a>; <a href="?chapter=59#p912">Ch 59 p. 912</a> (Table 59-7); <a href="?chapter=60#p929">Ch 60 pp. 929–931</a>; Harrison 22e (p. 3661); Lenze et al. JAMA (2009); AGS Beers Criteria (2023, Tables 2, 4, 5); <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum02_5_504913526.pdf#page=4">Israeli MoH citalopram label</a>; <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum_19_392764221.pdf#page=4">Israeli Cipramil label</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=66#p1031">Hazzard p. 1031–1034</a>; <a href="?chapter=59#p912">Ch 59 p. 912</a> (Table 59-7); <a href="?chapter=60#p929">Ch 60 pp. 929–931</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a99db0fa2bd1efb781390683">Asked 1x · 2020</a></p>
 
 ## Sleep disorders
@@ -292,7 +292,7 @@ title: Sleep-disordered breathing (SDB) prevalence across older age groups (%)
 
 > Current practice (not the book): Treat restless legs syndrome with alpha-2-delta ligands and iron rather than dopamine agonists. Avoid triazolam and valproic acid in isolated periodic limb movement disorder. Consider melatonin for REM sleep behavior disorder.
 
-<p class="section-sources">Sources: <a href="?chapter=66#p1034">Hazzard p. 1034–1036</a>; <a href="?chapter=44#p651">Ch 44 p. 651</a>; Harrison 22e (pp. 217–218, 2277); AGS Beers Criteria (2023, Table 2); AGS Alternatives (2025); American Academy of Sleep Medicine (AASM) RLS/PLMD Guideline (2025) &amp; RBD Guideline (2023).</p>
+<p class="section-sources">Sources: <a href="?chapter=66#p1034">Hazzard p. 1034–1036</a>; <a href="?chapter=44#p651">Ch 44 p. 651</a></p>
 
 ## Substance use disorders
 
@@ -327,7 +327,7 @@ Long-term opioids are frequently prescribed despite no evidence of superior long
 
 > Current practice (not the book): EAGLES studied varenicline and bupropion versus nicotine patch or placebo. Neither significantly raised moderate-to-severe neuropsychiatric adverse events. Varenicline achieved the highest abstinence rate (odds ratio 3.61 versus placebo).
 
-<p class="section-sources">Sources: <a href="?chapter=66#p1036">Hazzard p. 1036–1038</a>; <a href="?chapter=23#p317">Ch 23 p. 317</a>; Harrison 22e (pp. 3678–3679); AGS Beers Criteria (2023, Table 5); <a href="https://me.health.gov.il/older-adult/specialist-advice/fall-prevention/how-to-prevent-falls/tips/">Israeli MoH Fall Prevention Tips</a>; Anthenelli et al. Lancet 2016 (<a href="https://pubmed.ncbi.nlm.nih.gov/27116918/">EAGLES</a>).</p>
+<p class="section-sources">Sources: <a href="?chapter=66#p1036">Hazzard p. 1036–1038</a>; <a href="?chapter=23#p317">Ch 23 p. 317</a></p>
 
 ## Personality disorders
 
@@ -358,7 +358,7 @@ Evidence-based psychotherapies in older adults include **dialectical behavior th
 
 Maintain consistent structure, clear boundaries, scheduled check-ins, and unified team communication to prevent **splitting**. Use collaborative treatment agreements distinct from acute suicide-safety evaluation. Avoid polypharmacy in personality disorders. Consider symptom-targeted second-generation antipsychotics (SGAs), mood stabilizers, or serotonergics, plus naltrexone or clonidine for self-mutilation and impulsivity.
 
-<p class="section-sources">Sources: <a href="?chapter=66#p1039">Hazzard p. 1039–1040</a>; DSM-5-TR.</p>
+<p class="section-sources">Sources: <a href="?chapter=66#p1039">Hazzard p. 1039–1040</a></p>
 
 ## Successful aging
 

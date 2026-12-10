@@ -80,7 +80,7 @@ yes: Noninvasive imaging (DUS, CTA, MRA), endovascular first or open bypass (p. 
 no: Continue medical and exercise therapy, consider cilostazol (p. 1211)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=78#p1209">Hazzard pp. 1209–1212</a>; Harrison's 22e pp. 2172, 2174, 3228; Nadeau et al. (2013); <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12782132/">2024 ACC/AHA PAD Guideline</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/41824590/">2026 ACC/AHA Dyslipidemia Guideline</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=78#p1209">Hazzard pp. 1209–1212</a></p>
 
 ## Carotid artery stenosis
 
@@ -172,7 +172,7 @@ Continue antiplatelet therapy perioperatively across carotid procedures. Accepte
 
 > Current practice (not the book): For recently symptomatic 50%–99% stenosis, revascularize promptly, preferably within 14 days. Endarterectomy is preferred over transfemoral stenting within 14 days and at age ≥70 years.
 
-<p class="section-sources">Sources: <a href="?chapter=78#p1212">Hazzard pp. 1212–1214</a>; Harrison's 22e pp. 3428–3429, 3451; <a href="https://doi.org/10.1016/j.ejvs.2022.04.011">ESVS 2023 Carotid Guideline (Rec 40–45)</a>; <a href="https://doi.org/10.1056/NEJMoa2508800">CREST-2 (Table 2)</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=78#p1212">Hazzard pp. 1212–1214</a></p>
 
 ## Abdominal aortic aneurysm
 
@@ -254,7 +254,7 @@ title: Upper-bound annual AAA rupture risk by diameter (%)
 
 > Current practice (not the book): Surveillance becomes 6-monthly at ≥4.5 cm in women and ≥5.0 cm in men. Repair uses inclusive cutoffs (≥5.5 cm men, ≥5.0 cm women, ≥0.5 cm/6 months). Post-EVAR, obtain 1-month CT then annual duplex.
 
-<p class="section-sources">Sources: <a href="?chapter=78#p1214">Hazzard pp. 1214–1216</a>; Harrison's 22e pp. 2168–2169; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9876736/">2022 ACC/AHA Aortic Disease Guideline</a>; Israeli Society for Vascular Surgery (IMA) &amp; Maccabi Health Services.</p>
+<p class="section-sources">Sources: <a href="?chapter=78#p1214">Hazzard pp. 1214–1216</a></p>
 
 ## Chronic venous insufficiency
 
@@ -286,7 +286,7 @@ Minimally invasive office ablation (sclerotherapy, chemical sealing, or thermal 
 | Healing rate at 24 weeks | 85.6% vs 76.3% |
 | Ulcer-free time at 1 year | 306 vs 278 days |
 
-<p class="section-sources">Sources: <a href="?chapter=78#p1210">Hazzard pp. 1210, 1216–1217</a>; Harrison's 22e pp. 2173, 2181; <a href="https://pubmed.ncbi.nlm.nih.gov/29688123/">EVRA Trial (NEJM 2018)</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=78#p1210">Hazzard pp. 1210, 1216–1217</a></p>
 
 ## Book quirks
 
@@ -381,8 +381,6 @@ Minimally invasive office ablation (sclerotherapy, chemical sealing, or thermal 
 <strong>Reflux ≥0.5 s is significant; confirm arterial perfusion, apply 30–40 mm Hg compression, elevation, and early endovenous ablation</strong>, speeding healing and extending ulcer-free time. (<a href="?chapter=78#p1217">p. 1217</a>)
 
 </details>
-
-
 
 <details class="study-self-check" data-check-key="78s:recall-6"><summary>What are the 5-year limb outcomes versus cardiovascular outcomes of intermittent claudication?</summary>
 

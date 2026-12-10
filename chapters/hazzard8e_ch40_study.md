@@ -45,7 +45,7 @@ Model-organism studies prove that biological aging is malleable across diverse s
 
 Restricting food intake in laboratory rodents without malnutrition was first reported in the 1930s. This dietary restriction extended rodent lifespan by **up to 40%**. Nutrient-sensing pathways such as mechanistic target of rapamycin (mTOR) signaling mediate this effect. Pharmacologic agents can also modulate these pathways.
 
-<p class="section-sources">Sources: <a href="?chapter=40#p593">Hazzard pp. 593–595</a>; López-Otín et al. <em>Cell</em> 2023; Harrison 22e, pp. 3870–3872</p>
+<p class="section-sources">Sources: <a href="?chapter=40#p593">Hazzard pp. 593–595</a></p>
 
 ## Multifactorial geriatric syndromes and upstream targeting
 
@@ -124,7 +124,7 @@ Senescent cells resist programmed cell death by upregulating **senescent cell an
 
 > Current practice (not the book): Phase 3 RTB101 (n = 1,024; 26% vs. 25%) missed its primary endpoint. Phase 2 D+Q in osteoporosis (n = 60) also failed. TAME remains unlaunched, and no anti-aging drug is approved.
 
-<p class="section-sources">Sources: <a href="?chapter=40#p597">Hazzard pp. 597–599</a>, <a href="?chapter=40#p602">p. 602</a>; Harrison 22e, pp. 3874–3875; Pignolo et al. <em>Trends Mol Med</em> 2020; Miller et al. <em>JCI Insight</em> 2020; Mannick et al. <em>Lancet Healthy Longev</em> 2021; Ravussin et al. <em>J Gerontol A</em> 2015; Nambiar et al. <em>EBioMedicine</em> 2023; Gonzales et al. <em>Nat Med</em> 2023; Harrison et al. <em>GeroScience</em> 2024; Farr et al. <em>Nat Med</em> 2024</p>
+<p class="section-sources">Sources: <a href="?chapter=40#p597">Hazzard pp. 597–599</a>, <a href="?chapter=40#p602">p. 602</a>; Pignolo et al. <em>Trends Mol Med</em> 2020</p>
 
 ## Translational geroscience and clinical trial design
 
@@ -219,7 +219,7 @@ Four major classes of candidate aging biomarkers are currently under study. Each
 | Telomere length | Progressive erosion caps human fibroblast replication at the Hayflick limit (~50 divisions) | Wide inter-individual and temporal variability in peripheral white blood cell telomere length limits clinical use |
 | Epigenetic clocks | Calibrate DNA methylation patterns to chronologic age, phenotypes, or biomarkers | Predict disease and mortality; in a 2023 CALERIE analysis, calorie restriction slowed DunedinPACE without changing PhenoAge or GrimAge |
 
-<p class="section-sources">Sources: <a href="?chapter=40#p601">Hazzard pp. 601–602</a>; Waziry et al. <em>Nat Aging</em> 2023</p>
+<p class="section-sources">Sources: <a href="?chapter=40#p601">Hazzard pp. 601–602</a></p>
 
 ## Counseling patients on anti-aging therapies and field barriers
 

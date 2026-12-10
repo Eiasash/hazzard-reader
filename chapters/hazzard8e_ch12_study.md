@@ -58,7 +58,7 @@ The team stops sedating acute drugs and checks home walking paths. Clinicians al
 What Matters: elicit and document specific outcome goals, daily priorities, and advance care preferences (p. 172–173) -> Medication: review necessity, affordability, and Beers or STOPP/START alerts so drugs do not impair goals, mentation, or mobility (p. 173–175) -> Mentation: prevent, identify, and manage dementia, delirium, and depression across settings (p. 173, 175–176) -> Mobility: preserve safe daily movement through sensory exams, exercise, and avoiding sedatives (p. 173, 176) -> Handoffs: communicate progress across all 4Ms at every care transition (p. 172)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=12#p172">Hazzard p. 172–173</a> · <a href="?chapter=12#book-figure-12-2">Figure 12-2</a> · Harrison 22e p. 3876</p>
+<p class="section-sources">Sources: <a href="?chapter=12#p172">Hazzard p. 172–173</a> · <a href="?chapter=12#book-figure-12-2">Figure 12-2</a></p>
 
 ## What Matters
 
@@ -134,7 +134,7 @@ Primary care physicians report **four barriers to deprescribing**. Empowering th
 
 In the D-PRESCRIBE trial, educating patients and prescribers stopped target drugs in almost half of intervention cases. Agreeing on supervised tapering and follow-up makes deprescribing safer and more durable.
 
-<p class="section-sources">Sources: <a href="?chapter=12#p174">Hazzard p. 174–175</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/">AGS Beers Criteria, 2023</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10447584/">STOPP/START version 3, 2023</a></p>
+<p class="section-sources">Sources: <a href="?chapter=12#p174">Hazzard p. 174–175</a></p>
 
 ## Mentation
 
@@ -194,7 +194,7 @@ yes: Evaluate urgently for underlying medical illness or medication toxicity, an
 no: Evaluate progressive ADL-limiting decline for person-centered dementia care, and screen annually or when symptomatic for depression with PHQ-2, PHQ-9, or GDS (p. 175–176)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=12#p175">Hazzard p. 175–176</a> · <a href="?chapter=12#book-table-12-2">Table 12-2</a> · <a href="https://www.psychiatry.org/psychiatrists/practice/clinical-practice-guidelines">APA Delirium Guideline, 2025</a></p>
+<p class="section-sources">Sources: <a href="?chapter=12#p175">Hazzard p. 175–176</a> · <a href="?chapter=12#book-table-12-2">Table 12-2</a></p>
 
 ## Mobility
 

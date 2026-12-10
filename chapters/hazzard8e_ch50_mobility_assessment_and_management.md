@@ -42,8 +42,6 @@ Mobility disability is best defined within a conceptual framework such as that o
 
 ![Table 50-1](hazzard8e_ch50_table-50-1_p742.webp)
 
-*Table 50-1, printed p. 742.*
-
 in life roles, such as shopping for family members. Mobility disability is often defined by functional limitations in walking, transferring, or climbing stairs, which are caused by problems with strength, endurance, coordination, balance, and range of motion. Impaired dual-task capacity, such as attending to cognitive tasks while walking, is another clinical manifestation of mobility disability. These functional limitations can be caused by numerous pathologic processes at the body structure level. Mobility disability can precipitate a cycle of negative consequences because it often leads to decreased activity, which in turn worsens functional limitations and causes organ system deconditioning, including muscle weakness, loss of joint range of motion, and poor cardiovascular endurance. Whether or not an individual is classified as having mobility disability can be modified by psychological, social, and environmental factors.
 
 ### Classification Methods for Mobility
@@ -60,15 +58,11 @@ Professional observation measures reflect the opinion of an experienced assessor
 
 ![Table 50-2](hazzard8e_ch50_table-50-2_p743.webp)
 
-*Table 50-2, printed p. 743.*
-
 > *[sic — Table 50-2 notes: (1) The table omits a "Professional Observation Measures" subheading and places the long-term care survey, Barthel mobility items, FIM, and MDS under "Performance-Based Measures," although the text on pp. 742 and 745 distinguishes professional observation from performance-based testing. (2) FIM scoring is misprinted as "0 (unable to perform) to 7"; standard FIM scores 18 items from 1 (total assistance, <25% effort) to 7 (complete independence) for a total of 18–126, with 0 reserved as an administrative code when an activity did not occur (CMS IRF-PAI Training Manual, p. III-9). (3) MDS scoring is printed as "0 to 6"; modern CMS MDS 3.0 Section GG scores 1 (dependent) to 6 (independent), with separate codes when an activity is not attempted.]*
 
 <a id="p744"></a>**[p. 744]**
 
 ![Table 50-2 continued](hazzard8e_ch50_table-50-2-continued_p744.webp)
-
-*Table 50-2 continued, printed p. 744.*
 
 > Current practice (not the book): For fall-risk stratification, the World Falls Guidelines (2022) recommend usual gait speed `<0.8 m/s` (Grade 1A), with Timed Up and Go (TUG) `>15 s` as an alternative (Grade 1B; mixed predictive accuracy in high-functioning community older adults — Schoene et al., *J Am Geriatr Soc* 2013). Under EWGSOP2 (2019), gait speed `≤0.8 m/s`, SPPB `≤8`, TUG `≥20 s`, or 400-m walk non-completion / `≥6 min` defines low physical performance, which classifies sarcopenia as severe only when low muscle strength and low muscle quantity/quality are also present.
 
@@ -91,8 +85,6 @@ Mobility disability increases dramatically with age; dependence in getting aroun
 Basic mobility problems include tasks such as getting around inside the house and transferring from bed or chair. Examples of higher-level mobility problems are getting around outside the house, ability to walk one-quarter or one-half mile (400 or 800 m), and ability to climb stairs. Basic mobility problems are uncommon in community-dwelling older persons but are very frequent in institutionalized older people. Among community-dwelling persons aged 65 and older, approximately 5% are dependent in getting in and out of a chair or bed and 7.5% are dependent in getting around inside. Among institutionalized persons older than
 
 ![Table 50-3](hazzard8e_ch50_table-50-3_p745.webp)
-
-*Table 50-3, printed p. 745.*
 
 > *[sic — Table 50-3 describes the Modified Gait Efficacy Scale (mGES) as a "seven-item scale"; Newell, VanSwearingen, Hile, & Brach (Phys Ther 2012;92:318–328) validated the mGES as a 10-item scale rated 1–10 (total 10–100).]*
 
@@ -130,8 +122,6 @@ Age affects the biomechanics of walking. Normal gait can be defined in terms of 
 
 ![Figure 50-1](hazzard8e_ch50_figure-50-1_p747.webp)
 
-*Figure 50-1, printed p. 747.*
-
 stance and swing (Figure 50-1). A normal cycle begins with a push off from the forefoot, then a swing through and heel strike, timed tightly to be followed by the push off of the other leg; normal gait initiates at the ankle, not the hip. Normal gait has highly characteristic patterns of foot, ankle, knee, hip, pelvis, trunk, and arm motion. Gait biomechanics can also be viewed from the perspective of the pattern of steps (footprints) (Figure 50-2). Step length is the forward distance between two foot falls. Stride length is the distance covered by one foot until it falls again. Stride length is, therefore, twice the step length, assuming the step lengths are the same on both sides. Step width is the lateral distance between two foot falls. With age, gait speed slows, step length decreases, and the proportion of the gait cycle when both feet are in contact with the ground (double support time) increases. During gait, older people compared to young adults tend to have more thoracic kyphosis, more posterior pelvic tilt, decreased hip extension, and greater external rotation of the foot. Older people tend to generate less power from the ankle and use hip flexion to compensate more than young adults. Normal gait has a very regular spatial and temporal pattern. An irregular gait can be either regularly irregular, like a limp, or irregularly irregular, with no pattern at all (Figure 50-3). Irregularly irregular gait, often called gait variability, predicts falls and mobility disability.
 
 Normal walking maximizes energy efficiency. When walking changes owing to biomechanical alterations caused by disease or aging, walking becomes more energy demanding. Normal walking also requires excellent control of balance and timing. When problems develop with balance and timing, the priority for safe walking may be to increase stability and support at the expense of losses of energy efficiency. Thus, many changes with aging increase the energy cost of walking and decrease gait efficiency.
@@ -142,15 +132,11 @@ A biomechanical perspective can be applied broadly to mobility and balance, base
 
 ![Figure 50-2](hazzard8e_ch50_figure-50-2_p748.webp)
 
-*Figure 50-2, printed p. 748.*
-
 > *[sic — The lower caption in Figure 50-2 reads "Step length = 1 step length between right and left steps (light-colored footprint)"; as explained in the prose on p. 750, the light-colored footprint inserted between steps represents 1 foot length (an imaginary shoe between consecutive steps, giving a total heel-to-heel step length of roughly 2 foot lengths).]*
 
 for identifying causes of, and solutions to, mobility problems. Specific abnormalities can be addressed by targeting rehabilitative programs or the type of assistive devices. Limitations to the biomechanical framework include lack of consideration of how various physiologic or external factors impact mobility problems.
 
 ![Figure 50-3](hazzard8e_ch50_figure-50-3_p748.webp)
-
-*Figure 50-3, printed p. 748.*
 
 ### Biomedical Perspective: Using Organ System Impairment to Link Function and Disease
 
@@ -184,8 +170,6 @@ As a general rule, there are links among walking speed, energy expenditure, and 
 
 ![Table 50-4](hazzard8e_ch50_table-50-4_p750.webp)
 
-*Table 50-4, printed p. 750.*
-
 ## EVALUATION
 
 ### Strategy for the Clinical Encounter
@@ -193,8 +177,6 @@ As a general rule, there are links among walking speed, energy expenditure, and 
 There are no established standards for the overall evaluation and treatment of mobility problems in older adults. Currently, the most common approach is similar to the ones used for other geriatric syndromes. These approaches are all based on a biopsychosocial model that incorporates
 
 ![Table 50-5](hazzard8e_ch50_table-50-5_p750.webp)
-
-*Table 50-5, printed p. 750.*
 
 <a id="p751"></a>**[p. 751]**
 
@@ -204,13 +186,9 @@ Further assessment of the nonambulatory or for those with abnormal gait depends 
 
 ![Figure 50-4](hazzard8e_ch50_figure-50-4_p751.webp)
 
-*Figure 50-4, printed p. 751.*
-
 <a id="p752"></a>**[p. 752]**
 
 ![Table 50-6](hazzard8e_ch50_table-50-6_p752.webp)
-
-*Table 50-6, printed p. 752.*
 
 Table 50-6 gives examples of a quick system of assessment for symptoms and clinical findings based on the three main involved organ systems. The primary provider can identify and treat overt clinical impairments that can be detected quickly in the clinic, like weight-bearing pain caused by osteoarthritis, or dyspnea caused by congestive heart failure. When the cause of the mobility problem is less obvious, a referral to multidisciplinary team for comprehensive mobility assessment should be considered. Since the potential causes range across many organ systems, this strategy might be more efficient than referral to several organ system–based specialists. Research into mobility problems is an active and high-priority area in aging; in the future, efficient clinical practice and referral may be better informed by evidence.
 
@@ -230,8 +208,6 @@ A clinical schema for the comprehensive evaluation of mobility that is derived f
 
 ![Table 50-7](hazzard8e_ch50_table-50-7_p753.webp)
 
-*Table 50-7, printed p. 753.*
-
 systems are amenable to clinical evaluation. Some impairments are hard to detect in the clinic and require further testing. Vestibular testing may be helpful when there is unsteadiness that is not well explained by other impairments or when specific vestibular symptoms are present. Electrodiagnostic testing of nerve conduction velocity or abnormal muscle activity may be indicated when neurologic findings are suspicious. Exertional chest pain or dyspnea requires appropriate cardiac and pulmonary testing and a screen for anemia. Leg pain on exertion suggests testing for peripheral vascular disease or lumbar stenosis.
 
 ### Psychosocial and Environmental Assessment
@@ -244,15 +220,11 @@ In recent years, mobile health technologies, such as wearable devices and smartp
 
 ![Table 50-8](hazzard8e_ch50_table-50-8_p754.webp)
 
-*Table 50-8, printed p. 754.*
-
 > *[sic — Table 50-8 notes: (1) "Eppley maneuver" is misspelled for the Epley maneuver, and classic benign paroxysmal positional vertigo (BPPV) episodes typically last seconds (<1 minute) rather than 1–2 minutes (Harrison 22e, p. 162). (2) "CNS disorders diseases" contains a duplicated word. (3) Table 50-8 lists "Trial of anti-Parkinson medications" under Central/Brain Postural reflexes, which conflicts with p. 755 prose stating that while slowed gait in Parkinson disease responds to medication, the balance disorder does not and requires coordinated rehabilitation to prevent fall injuries.]*
 
 <a id="p755"></a>**[p. 755]**
 
 ![Table 50-9](hazzard8e_ch50_table-50-9_p755.webp)
-
-*Table 50-9, printed p. 755.*
 
 ## MANAGEMENT
 

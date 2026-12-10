@@ -75,7 +75,7 @@ Repeated stress increases **allostatic load** across metabolic, cardiovascular, 
 - Catecholamines
 - Dehydroepiandrosterone sulfate (DHEA-S)
 
-<p class="section-sources">Sources: <a href="?chapter=39#p575">Hazzard p. 575, 579–580</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7076167/">Billman, Front Physiol, 2020</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=39#p575">Hazzard p. 575, 579–580</a></p>
 
 ## Reading age-related physiological changes by stimulus, baseline and response
 
@@ -150,7 +150,7 @@ Below **32°C**, Hazzard describes empiric antibiotics and hydrocortisone plus t
 
 > Current practice (not the book): Use active rewarming below 32°C and for older age or instability. Apply trunk forced-air blankets, avoid limb heat, and transfer unstable patients for extracorporeal life support.
 
-<p class="section-sources">Sources: <a href="?chapter=39#p581">Hazzard p. 581–584</a> (Tables 39-2, 39-3, 39-4); Harrison 22e, p. 3770, 2025; <a href="https://www.erc.edu/media/wwufbysp/gl2025-06-spec-circ-e.pdf">European Resuscitation Council, 2025, Figure 5</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=39#p581">Hazzard p. 581–584</a> (Tables 39-2, 39-3, 39-4).</p>
 
 ## Heat stress and a drop in pressure after standing or eating
 
@@ -168,7 +168,7 @@ Significant **orthostatic hypotension** is uncommon in healthy aging and warrant
 
 > Current practice (not the book): Cool classic heatstroke with water spray, fans, and ice packs to neck, axillae, and groin. Stop at 38–39°C; ice-water immersion suits young exertional heatstroke.
 
-<p class="section-sources">Sources: <a href="?chapter=39#p581">Hazzard p. 581, 584–585</a> (Tables 39-5, 39-6); Harrison 22e, pp. 3546, 3774–3775, 2025.</p>
+<p class="section-sources">Sources: <a href="?chapter=39#p581">Hazzard p. 581, 584–585</a> (Tables 39-5, 39-6).</p>
 
 ## Low sodium: measure tonicity, then assess the kidney's response
 
@@ -208,7 +208,7 @@ Severe symptomatic hyponatremia (seizures, coma, or obtundation) is an emergency
 
 > Current practice (not the book): Treat severe symptoms with a 3% saline bolus (100–150 mL) for a 4–6 mmol/L rise. Manage non-severe chronic SIADH with fluid restriction, then urea or loop diuretic plus salt.
 
-<p class="section-sources">Sources: <a href="?chapter=39#p586">Hazzard p. 586–587, 589</a> (Table 39-7); Harrison 22e, pp. 347–351, 2025; European hyponatraemia guideline, 2014; <a href="https://www.endocrinology.org/media/xhrhxhxm/emergency-management-of-severe-and-moderately-severely-symptomatic-hyponatraemia-in-adult-patients-2022.pdf">Society for Endocrinology, emergency guidance, 2022</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=39#p586">Hazzard p. 586–587, 589</a> (Table 39-7).</p>
 
 ## Hypernatremia: separate restoration of circulation from replacement of water
 
@@ -248,7 +248,7 @@ yes: Give 0.9% saline first to restore intravascular volume, switching to hypoto
 no: Stable deficit <3 L with safe swallow gets oral water; deficit ≥3 L or unsafe swallow gets IV D5W; moderate volume depletion gets initial 5% dextrose in 0.45% saline (half the free water per liter vs D5W), with serial serum Na monitoring (p. 588)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=39#p587">Hazzard p. 587–588</a>; Harrison 22e, pp. 351, 3016, 2025.</p>
+<p class="section-sources">Sources: <a href="?chapter=39#p587">Hazzard p. 587–588</a></p>
 
 ## Volume, mobility and medication stress outside the sodium number
 

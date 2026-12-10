@@ -74,7 +74,7 @@ no: Spontaneous full low-T3, low-T4, and low-TSH pattern carries ~80% mortality 
 When clinical picture supports nonthyroidal illness, skip reverse T3 and withhold T4 or T3 -> during recovery TSH transiently rises; repeat outpatient thyroid tests instead of treating (p. 1548)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=98#p1545">Hazzard p. 1545–1548</a>, <a href="?chapter=98#p1550">p. 1550</a>, <a href="?chapter=98#p1552">p. 1552</a>, <a href="?chapter=98#p1554">p. 1554</a>, <a href="?chapter=98#book-figure-98-1">Figure 98-1</a>, <a href="?chapter=98#book-figure-98-2">Figure 98-2</a>, <a href="?chapter=98#book-table-98-1">Table 98-1</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5869486/">European Thyroid Association (ETA) 2018 (recommendations 4, 8)</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=98#p1545">Hazzard p. 1545–1548</a>, <a href="?chapter=98#p1550">p. 1550</a>, <a href="?chapter=98#p1552">p. 1552</a>, <a href="?chapter=98#p1554">p. 1554</a>, <a href="?chapter=98#book-figure-98-1">Figure 98-1</a>, <a href="?chapter=98#book-figure-98-2">Figure 98-2</a>, <a href="?chapter=98#book-table-98-1">Table 98-1</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-7400870fc10d03a49c2e9070,mcq-804b6ad2cccaa569c0b6acaf,mcq-614440aa6ac525d6d42ed6f2,mcq-cb89f90016ad0e9c97dcff99,mcq-9bddccff96cb66a3829e208c,mcq-af57ecd77b2b3894df010e23,mcq-02bd4d5ac321fb03ca1d5e62,mcq-b9a15ea73b528886155ee992,mcq-efb2165a67b659aa508edeff">Asked 9x · 2026, 2025, 2024, 2021, 2020</a></p>
 
 ## Thyroid dysfunction
@@ -211,7 +211,7 @@ yes: stop hydrocortisone while continuing levothyroxine and supportive care (p. 
 no: continue hydrocortisone alongside levothyroxine replacement (p. 1553)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=98#p1545">Hazzard p. 1545</a>, <a href="?chapter=98#p1548">p. 1548–1554</a>, <a href="?chapter=98#book-figure-98-3">Figure 98-3</a>, <a href="?chapter=98#book-figure-98-4">Figure 98-4</a>, <a href="?chapter=98#book-table-98-2">Table 98-2</a>, <a href="?chapter=98#book-table-98-3">Table 98-3</a>, <a href="?chapter=98#book-table-98-4">Table 98-4</a>, <a href="?chapter=98#book-table-98-5">Table 98-5</a>, <a href="?chapter=98#book-table-98-6">Table 98-6</a>, <a href="?chapter=98#book-table-98-7">Table 98-7</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4637513/">European Thyroid Association (ETA) 2015 (recommendations 11, 12)</a>; <a href="https://doi.org/10.1089/thy.2014.0028">American Thyroid Association (ATA) 2014 (section 4b, recommendations 21a, 21c)</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=98#p1545">Hazzard p. 1545</a>, <a href="?chapter=98#p1548">p. 1548–1554</a>, <a href="?chapter=98#book-figure-98-3">Figure 98-3</a>, <a href="?chapter=98#book-figure-98-4">Figure 98-4</a>, <a href="?chapter=98#book-table-98-2">Table 98-2</a>, <a href="?chapter=98#book-table-98-3">Table 98-3</a>, <a href="?chapter=98#book-table-98-4">Table 98-4</a>, <a href="?chapter=98#book-table-98-5">Table 98-5</a>, <a href="?chapter=98#book-table-98-6">Table 98-6</a>, <a href="?chapter=98#book-table-98-7">Table 98-7</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-b2542a05496f3c5c65789a5f,mcq-a9564119e3f03b2dcc342926,mcq-73208d3bcb5312abed0b44aa,mcq-7f4a3ed0b5c9a81e1780006a,mcq-766aecb1c1359ae07b51af4b">Asked 5x · 2025, 2024, 2023, 2020</a></p>
 
 ## Nodular thyroid disease and thyroid cancer
@@ -299,7 +299,7 @@ yes: Obtain radionuclide scan; hot nodules rarely harbor cancer and skip FNA (p.
 no: Perform ultrasound-guided FNA if nodule meets size and risk criteria -> if FNA is benign or nodule is below threshold, repeat ultrasound at 12–18 mo then every 2–5 yr, stopping repeat FNA after two benign aspirates without compressive mass effect (pp. 1555–1556)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=98#p1554">Hazzard p. 1554–1556</a>, <a href="?chapter=98#book-table-98-8">Table 98-8</a>, <a href="?chapter=98#book-figure-98-5">Figure 98-5</a>; <a href="https://doi.org/10.1089/thy.2015.0020">American Thyroid Association (ATA) 2015 (recommendation 23)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40844370/">ATA 2025 guideline separation notice</a>; <a href="https://doi.org/10.1177/10507256251363120">ATA differentiated thyroid cancer guideline 2025 (recommendations 11, 15, 45, Table 9)</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=98#p1554">Hazzard p. 1554–1556</a>, <a href="?chapter=98#book-table-98-8">Table 98-8</a>, <a href="?chapter=98#book-figure-98-5">Figure 98-5</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6593d3a8fd894eded1a95488,mcq-453eb1451ecfa285a10933de">Asked 2x · 2025, 2021</a></p>
 
 ## Book quirks

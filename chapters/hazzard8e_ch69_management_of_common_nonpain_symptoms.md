@@ -36,7 +36,7 @@ Multiple symptoms occur frequently in chronically ill older adults. Because many
 
 ![Figure 69-1](hazzard8e_ch69_figure-69-1_p1072.webp)
 
-*Figure 69-1. Pain and nonpain symptoms in common chronic conditions. Top three most common (in rank order) symptoms by condition. AIDS, acquired immunodeficiency syndrome; CHF, congestive heart failure; CKD, chronic kidney disease; COPD, chronic obstructive pulmonary disease. Printed p. 1072.*
+*Figure 69-1. Pain and nonpain symptoms in common chronic conditions. Top three most common (in rank order) symptoms by condition. AIDS, acquired immunodeficiency syndrome; CHF, congestive heart failure; CKD, chronic kidney disease; COPD, chronic obstructive pulmonary disease.*
 
 ## OVERALL EVALUATION OF SYMPTOMS
 
@@ -54,7 +54,7 @@ The prevalence of generalized fatigue in older adults varies from 5% to almost 7
 
 ![Figure 69-2](hazzard8e_ch69_figure-69-2_p1073.webp)
 
-*Figure 69-2. Biopsychosocial model. Printed p. 1073.*
+*Figure 69-2. Biopsychosocial model.*
 
 A more comprehensive assessment of fatigue should address (1) when the fatigue began, whether the onset was sudden or more gradual; (2) the pattern of fatigue over the course of a day; (3) what exacerbates or improves the fatigue; and (4) the impact that fatigue has on daily function and relationships. Sleep characteristics and medications should be reviewed. Because psychological factors are often associated with fatigue, systematic assessment for depression is warranted.
 
@@ -77,7 +77,6 @@ Physiologic mechanisms of dyspnea often fall under three categories: increased r
 
 ![Table 69-1](hazzard8e_ch69_table-69-1_p1074.webp)
 
-*Table 69-1. Medical Research Council breathlessness scale. Printed p. 1074.*
 > Current practice (not the book): The modified Medical Research Council (mMRC) scale used in COPD guidelines numbers the same grades 0 to 4 (grade 4 here = mMRC 3, "100 m"). — Harrison 22e, p. 268, Table 39-1, 2025.
 
 One of the most common assessment tools is the Medical Research Council (MRC) breathlessness scale. First published in the 1950s, the MRC scale characterizes, through five statements, a range of disability caused by level of breathlessness (Table 69-1). It correlates well with other dyspnea scales and with other direct measures of function, such as walking speed.

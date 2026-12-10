@@ -120,13 +120,9 @@ In the following section, cognitive symptoms associated with common diseases aff
 
 ![Table 57-2](hazzard8e_ch57_table57-2_p857.webp)
 
-> *Table 57-2 (first half — coronary artery disease, cardiac surgery, hypertension, type 2 diabetes mellitus) (p. 857).*
-
 <a id="p858"></a>**[p. 858]**
 
 ![Table 57-2](hazzard8e_ch57_table57-2_p858.webp)
-
-> *Table 57-2 (p. 858).*
 
 <a id="p859"></a>**[p. 859]**
 
@@ -220,13 +216,9 @@ The NIA/AA criteria for AD dementia require (1) that the patient meets criteria 
 
 ![Table 57-3](hazzard8e_ch57_table57-3_p863.webp)
 
-> *Table 57-3 (p. 863).*
-
 <a id="p864"></a>**[p. 864]**
 
 ![Table 57-3](hazzard8e_ch57_table57-3_p864.webp)
-
-> *Table 57-3 (p. 864).*
 
 *[sic — the table prints bvFTD progression as "Steady, rapid"; the book's own text, p873 ("As with AD, FTLD patients show insidious onset of symptoms with a gradual progression"), and Table 59-5, p908, give insidious onset and gradual progression.]*
 
@@ -234,13 +226,9 @@ The NIA/AA criteria for AD dementia require (1) that the patient meets criteria 
 
 ![Table 57-3](hazzard8e_ch57_table57-3_p865.webp)
 
-> *Table 57-3 (p. 865).*
-
 <a id="p866"></a>**[p. 866]**
 
 ![Table 57-3](hazzard8e_ch57_table57-3_p866.webp)
-
-> *Table 57-3 (p. 866).*
 
 > *Table 57-3 footnote (p. 866): DLB, dementia with Lewy bodies; PD, Parkinson disease; PDD, Parkinson disease with dementia.*
 

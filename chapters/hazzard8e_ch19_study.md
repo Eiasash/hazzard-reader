@@ -65,7 +65,7 @@ yes: Deliver evidence-based care while monitoring perceived benefits and adverse
 no: Avoid low-value practices (dementia feeding tubes, first-line benzodiazepines, antibiotics for asymptomatic bacteriuria, physical restraints) and use targeted alternatives (p. 264)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=19#p263">Hazzard pp. 263–264</a> (also p. 265, pp. 273–274); Harrison 22e, p. 3878; AGS 2014 position statement; ADA Standards of Care 2026.</p>
+<p class="section-sources">Sources: <a href="?chapter=19#p263">Hazzard pp. 263–264</a> (also p. 265, pp. 273–274).</p>
 
 ## Core elements of value-based care models
 
@@ -139,7 +139,7 @@ yes: Combine care coordination, medication reconciliation, and population risk s
 no: Financial incentive to stint on beneficial care and withhold needed services (p. 265)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=19#p264">Hazzard pp. 264–266</a>; Harrison 22e, pp. 44, 3916.</p>
+<p class="section-sources">Sources: <a href="?chapter=19#p264">Hazzard pp. 264–266</a></p>
 
 ## Care-delivery and payment model archetypes
 
@@ -286,7 +286,7 @@ no: Apply standard evidence-based targets while risk-adjusting outcome benchmark
 Implement locally across five CFIR domains: intervention, outer setting, inner setting, individuals, and process (p. 274)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=19#p272">Hazzard pp. 272–274</a>; Harrison 22e, pp. 43–44, 3876, 3882.</p>
+<p class="section-sources">Sources: <a href="?chapter=19#p272">Hazzard pp. 272–274</a></p>
 
 ## Current challenges: measurement burden and risk adjustment
 
@@ -310,7 +310,7 @@ Risk-adjustment algorithms typically incorporate age, sex, and documented chroni
 | Missing social risk factors | Growing evidence supports adjusting for factors such as socioeconomic status, provided remediable disparities are investigated rather than masked. |
 | Upcoding incentives | Tying payment and scores to coded severity tempts organizations to exaggerate illness on paper for higher pay or ratings. |
 
-<p class="section-sources">Sources: <a href="?chapter=19#p274">Hazzard pp. 274–275</a> (also pp. 265, 269); Harrison 22e, p. 45.</p>
+<p class="section-sources">Sources: <a href="?chapter=19#p274">Hazzard pp. 274–275</a> (also pp. 265, 269).</p>
 
 ## Book quirks
 

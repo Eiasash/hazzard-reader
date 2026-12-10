@@ -54,8 +54,6 @@ The loss of myocytes with age is greater than the ability to repopulate the hear
 
 ![Table 73-1](hazzard8e_ch73_table-73-1_p1116.webp)
 
-*Table 73-1, printed p. 1116.*
-
 <a id="p1117"></a>**[p. 1117]**
 
 uncertain since there are approximately 1000 mitochondria per myocyte, and there is evidence of active mitochondrial quality control mechanisms, which may also be altered with age.
@@ -98,8 +96,6 @@ Left ventricular wall thickness and geometry In the large autopsy study describe
 
 ![Figure 73-1](hazzard8e_ch73_figure-73-1_p1119.webp)
 
-*Figure 73-1, printed p. 1119.*
-
 ventricular septal thickness increased with age for both men and women, as shown in Figure 73-1. Wall thickness measurements at autopsy may not correlate well with those made in living individuals when measurements can be made in systole and diastole. However, most echocardiographic studies of healthy subjects confirmed autopsy-based findings showing mild age-related increases in ventricular septal and LV free wall thickness in women and men.
 
 A frequent finding at autopsy and on echocardiograms of persons without apparent heart disease is the mild disproportionate thickening of the basal ventricular septum. This has been called sigmoid ventricular septum and senile septum and can confound to some degree the diagnosis of hypertrophic cardiomyopathy in older patients. The septal thickening may reflect hypertension rather than biological aging.
@@ -119,8 +115,6 @@ The circumferences of all four cardiac valves, measured at autopsy, increase wit
 <a id="p1120"></a>**[p. 1120]**
 
 ![Figure 73-2](hazzard8e_ch73_figure-73-2_p1120.webp)
-
-*Figure 73-2, printed p. 1120.*
 
 women (Figure 73-2) and men and are associated with collagen degeneration and lipid accumulation in the valve annuli. This is most notable for the semilunar (aortic and pulmonary) valves than the AV (mitral and tricuspid) valves. In the case of the aortic annulus, this normal age-related dilatation has been confirmed in living subjects with echocardiography.
 
@@ -148,11 +142,7 @@ Since there are significant changes in the anatomy of the cardiovascular system,
 
 ![Figure 73-3](hazzard8e_ch73_figure-73-3_p1121.webp)
 
-*Figure 73-3, printed p. 1121.*
-
 ![Table 73-2](hazzard8e_ch73_table-73-2_p1121.webp)
-
-*Table 73-2, printed p. 1121.*
 
 changes have already been discussed briefly earlier, including changes in valvular function and the potential anatomic substrates for impaired diastolic function. While the effect of age on cardiac function has long been a research topic, only recently have studies been performed using adequately robust techniques combined with appropriately screened reference populations. However, it is still true that little information is available regarding how these changes in function impact the epidemiology, presentation, diagnosis, prognosis, and therapy of CVD. Changes with age in cardiovascular function are summarized in Table 73-2.
 
@@ -166,7 +156,7 @@ The age-related change in maximum heart rate is perhaps the most substantial cha
 
 ![Figure 73-4](hazzard8e_ch73_figure-73-4_p1122.webp)
 
-*Figure 73-4, printed p. 1122. [sic — the book's printed plots show peak-exercise values matching Table 73-3 (p 1126), swapped with Figure 73-8 (p 1128)]*
+*[sic — the book's printed plots show peak-exercise values matching Table 73-3 (p 1126), swapped with Figure 73-8 (p 1128)]*
 
 nervous system is minimally slowing the heart. As would be expected, the increase in heart rate after atropine is less in older adults than the young.
 
@@ -212,8 +202,6 @@ Aging is associated with a decline in resting oxygen uptake driven by decreases 
 
 ![Figure 73-5](hazzard8e_ch73_figure-73-5_p1124.webp)
 
-*Figure 73-5, printed p. 1124.*
-
 <a id="p1125"></a>**[p. 1125]**
 
 Aging decreases one’s ability to tolerate challenges to homeostasis. This is most evident in the cardiovascular system. For example, the mortality and probability of developing HF after a myocardial infarction increase dramatically with age. While clearly, the pathogenesis of atherosclerosis and the myocardial infarction itself is not normal aging, the response to the systemic challenges produced by the infarction may well be impaired because of the aging process. Consistent with this, there is an age-related increase in mortality after experimental infarction in mice and rats. We suggest that homeostenosis, the depletion of reserves, may be the cost of invoking compensatory mechanisms to maintain homeostasis.
@@ -236,8 +224,6 @@ Initial studies from the BLSA in the 1980s had suggested a relatively small (~3%
 
 ![Figure 73-6](hazzard8e_ch73_figure-73-6_p1126.webp)
 
-*Figure 73-6, printed p. 1126.*
-
 By the Fick principle for oxygen, only a limited number of factors could be responsible for a decline in VO2max. The following equations are pertinent to this discussion:
 
 VO2 = cardiac output × arteriovenous oxygen (A-VO2 diff) difference
@@ -256,13 +242,11 @@ Although reduced maximal heart rate is the primary mechanism for reduced exercis
 
 ![Table 73-3](hazzard8e_ch73_table-73-3_p1126.webp)
 
-*Table 73-3, printed p. 1126. [sic — submaximal 40–60 Y heart rate is printed as 100 (1) from Pandey et al. 2020 Table 3 (likely a dropped SD digit vs 102 (16) and 99 (18)); arteriovenous O2 difference units are vol% (mL O2/dL), printed as (%)]*
+*[sic — submaximal 40–60 Y heart rate is printed as 100 (1) from Pandey et al. 2020 Table 3 (likely a dropped SD digit vs 102 (16) and 99 (18)); arteriovenous O2 difference units are vol% (mL O2/dL), printed as (%)]*
 
 <a id="p1127"></a>**[p. 1127]**
 
 ![Figure 73-7](hazzard8e_ch73_figure-73-7_p1127.webp)
-
-*Figure 73-7, printed p. 1127.*
 
 consumption in older subjects, younger subjects in whom exercise heart rate is limited, either by congenital complete heart block or by a β-adrenergic blockade, stroke volume is increased and partially compensates for the reduced heart rate via the Frank-Starling response (increased end-diastolic volume). The effect of aging on the Frank-Starling mechanism and maximal stroke volume response to exercise depends on the age range examined. Specifically, studies limited to younger and middle-aged individuals (< 50 years) have failed to appreciate a significant decline in maximal exercise stroke volume with aging. The most recent and largest study of aging effects studied invasively in 104 well-screened, health healthy *[sic — healthy]* men and women reported by Kitzman and colleagues; there was a modest continuous decline in Frank-Starling from age 30 to age 80 (the oldest age studied), demonstrated by lower invasively measured end-diastolic and stroke volumes, lower LV ejection fraction, a trend toward higher pulmonary capillary wedge pressure during exhaustive upright exercise in the old (Figure 73-8).
 
@@ -276,11 +260,9 @@ There has been less information regarding peripheral cardiovascular function wit
 
 ![Figure 73-8](hazzard8e_ch73_figure-73-8_p1128.webp)
 
-*Figure 73-8, printed p. 1128. [sic — the book's printed plots show resting values matching Table 73-3 (p 1126), swapped with Figure 73-4 (p 1122)]*
+*[sic — the book's printed plots show resting values matching Table 73-3 (p 1126), swapped with Figure 73-4 (p 1122)]*
 
 ![Figure 73-9](hazzard8e_ch73_figure-73-9_p1128.webp)
-
-*Figure 73-9, printed p. 1128.*
 
 <a id="p1129"></a>**[p. 1129]**
 
@@ -298,7 +280,7 @@ Irregularities in size and shape of endothelial cells are seen at areas of turbu
 
 ![Table 73-4](hazzard8e_ch73_table-73-4_p1129.webp)
 
-*Table 73-4, printed p. 1129. [sic — three table print errors: Endothelium Dynamic prints "Sheer stress" for shear stress; footnote expands TGF-β as "transcription growth factor beta" instead of transforming growth factor beta; and Endothelium Molecular groups mTOR under ↓, whereas mTOR signaling is classically upregulated/hyperactive with aging (Harrison 22e, pp. 3873–3875)]*
+*[sic — three table print errors: Endothelium Dynamic prints "Sheer stress" for shear stress; footnote expands TGF-β as "transcription growth factor beta" instead of transforming growth factor beta; and Endothelium Molecular groups mTOR under ↓, whereas mTOR signaling is classically upregulated/hyperactive with aging (Harrison 22e, pp. 3873–3875)]*
 
 <a id="p1130"></a>**[p. 1130]**
 

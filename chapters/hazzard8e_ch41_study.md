@@ -102,7 +102,7 @@ Not all chronic conditions impair quality of life and disability equally. A 2014
 | Worse disability in women | Anxiety and angina |
 | Worse disability in men | Edentulism and asthma |
 
-<p class="section-sources">Sources: <a href="?chapter=41#p607">Hazzard p. 607–609</a>; <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter3_2025-1.pdf">Brookdale 2025, table 3.24</a></p>
+<p class="section-sources">Sources: <a href="?chapter=41#p607">Hazzard p. 607–609</a></p>
 
 ## Clinical challenges and potential solutions
 
@@ -201,7 +201,7 @@ Follow three practical steps to partner effectively with caregivers:
 2. **Assess caregiver needs** and capacity.
 3. **Support identified needs** through health system and community referrals while safeguarding patient autonomy and privacy.
 
-<p class="section-sources">Sources: <a href="?chapter=41#p609">Hazzard p. 609–612</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/37139824/">AGS Beers Criteria, 2023</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40697073/">AGS Beers Alternatives, 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/37256475/">O'Mahony et al. 2023</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/25798731/">Scott et al. 2015</a></p>
+<p class="section-sources">Sources: <a href="?chapter=41#p609">Hazzard p. 609–612</a></p>
 
 ## Stepwise clinical approach to the patient
 

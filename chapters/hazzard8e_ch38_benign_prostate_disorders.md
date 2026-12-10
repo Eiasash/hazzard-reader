@@ -44,13 +44,9 @@ Progression of benign prostate disease is defined as worsening LUTS, acute urina
 
 ![Figure 38-1](hazzard8e_ch38_figure-38-1_p556.webp)
 
-*Figure 38-1, printed p. 556.*
-
 cohort of men with moderate LUTS, by 1 year, symptoms had improved in 16% and worsened in only 24%, and at 4 years, symptoms were only mild in 13%, unchanged in 46%, and worse in 41%. The worsening of LUTS and the
 
 ![Figure 38-2](hazzard8e_ch38_figure-38-2_p556.webp)
-
-*Figure 38-2, printed p. 556.*
 
 need for medication and surgery differ by age, with the proportion developing severe LUTS and treatment increasing with age (Figure 38-4). The incidence of AUR in men with LUTS and benign prostate disease is low; in a meta-analysis including 6100 moderately symptomatic men, the incidence of AUR was 13.7 per 1000 patient-years in all men, and considerably higher in men aged 70 or older or taking anticholinergic agents (34.7 per 1000 patient-years). Higher baseline prostate-specific antigen (PSA) levels are associated with greater risk of AUR and surgery; 7.8% of men with PSA levels up to 1.3 ng/mL develop AUR and/or require surgery by the fourth year, compared with 13% of men with PSA levels 1.4 to 3.2 ng/mL, and 20% with PSA levels 3.3 to 12 ng/mL. Change in PSA over time (PSA velocity), however, is not associated with AUR or surgery. As PSA is strongly correlated with prostate volume, it is not surprising that higher volumes (> 30–40 mL by ultrasound) are associated with worsening LUTS and AUR. Other factors that increase AUR risk include previous episode(s) of retention, baseline postvoiding residual volume (PVR) greater than 100 mL, worsening LUTS, and failure to respond to α-blocker treatment. It is important to remember that not all men with BPE will have LUTS.
 
@@ -59,8 +55,6 @@ LUTS are strongly related to poorer health and decreased quality of life. Bother
 <a id="p557"></a>**[p. 557]**
 
 ![Figure 38-3](hazzard8e_ch38_figure-38-3_p557.webp)
-
-*Figure 38-3, printed p. 557.*
 
 of daily living [IADLs]) are strongly associated with older age. Over half of men with severe LUTS report they would feel unsatisfied, unhappy, or terrible if they were to spend the rest of their life with their urinary condition.
 
@@ -75,8 +69,6 @@ BPH occurs predominantly in the prostatic periurethral transitional zone, unlike
 The development of stromal and epithelial hyperplasia in BPH is androgen- and aging-dependent, and involves numerous paracrine and autocrine factors. The trophic androgen for prostate growth is dihydrotestosterone, produced from testosterone within the prostate by the enzyme 5α-reductase (thus the utility of 5α-reductase inhibitors
 
 ![Figure 38-4](hazzard8e_ch38_figure-38-4_p557.webp)
-
-*Figure 38-4, printed p. 557.*
 
 <a id="p558"></a>**[p. 558]**
 
@@ -98,13 +90,9 @@ The evaluation of older men with LUTS closely parallels that of older persons wi
 
 ![Table 38-1](hazzard8e_ch38_table-38-1_p558.webp)
 
-*Table 38-1, printed p. 558.*
-
 <a id="p559"></a>**[p. 559]**
 
 ![Figure 38-5](hazzard8e_ch38_figure-38-5_p559.webp)
-
-*Figure 38-5, printed p. 559.*
 
 or physiologic measures. Older men always should be evaluated for causes of LUTS other than prostate disease. The history and review of systems should question patients about hematuria, dysuria, and pelvic pain (rare in benign prostate disease, more suggestive of infection, bladder stone, prostate or bladder cancers); episodes of urinary retention; cardiac symptoms (regarding possible congestive heart failure in patients with nocturia); bowel and sexual function; type and amount of fluid intake (in relationship to frequency and nocturia symptoms); and sleep disturbance. All medications (including nonprescription drugs) must be reviewed, with a focus on drugs that can decrease detrusor contractility (anticholinergics, calcium channel blockers), diuretics, drugs that can cause pedal edema and contribute to nocturia, and α-adrenergic agents.
 
@@ -118,8 +106,6 @@ The Benign Prostatic Hyperplasia Impact Index (BII) measures the impact of BPH-a
 
 ![Table 38-2](hazzard8e_ch38_table-38-2_p560.webp)
 
-*Table 38-2, printed p. 560.*
-
 ## OTHER MEASURES OF LUTS AND QUALITY OF LIFE
 
 There is a variety of other measures of LUTS and their impact. Some of the more widely used are the International Consultation on Incontinence Questionnaire (ICIQ) male module (ICIQ-MLUTS). To assess sexual function, the Derogatis Interview for Sexual Functioning Self-Report and the International Index of Erectile Function can be used. Depending on the patient’s symptoms, other potentially useful scales are the Incontinence Impact Questionnaire and ICIQ Urinary Incontinence Short Form, and UI-specific and general quality-of-life measures; for example, ICIQ-LUTSqol, Urogenital Distress Inventory, Urge Impact Scale, and the SF-12.
@@ -129,8 +115,6 @@ The impact of LUTS on quality of life is critical to evaluate because it is the 
 <a id="p561"></a>**[p. 561]**
 
 ![Table 38-3](hazzard8e_ch38_table-38-3_p561.webp)
-
-*Table 38-3, printed p. 561.*
 
 many prostate-specific treatments are not very effective for it.
 
@@ -156,7 +140,7 @@ Only urinalysis is needed in routine assessment, primarily to check for microsco
 
 ![Table 38-4](hazzard8e_ch38_table-38-4_p562.webp)
 
-*<span id="ch38-edema-table"></span>Table 38-4, printed p. 562.* *[sic — nifedipine is a dihydropyridine calcium channel blocker (Harrison 22e, Table 284-6, p. 2101); Table 38-4 prints "Pyridine calcium blockers"]*
+<span id="ch38-edema-table"></span>*[sic — nifedipine is a dihydropyridine calcium channel blocker (Harrison 22e, Table 284-6, p. 2101); Table 38-4 prints "Pyridine calcium blockers"]*
 
 required because of the extremely low prevalence of renal insufficiency in men with LUTS. Vitamin B12 level may be considered in men with a high PVR or urinary retention.
 
@@ -182,7 +166,7 @@ Frequency-volume charts are very helpful to determine if polyuria contributes to
 
 ![Table 38-5](hazzard8e_ch38_table-38-5_p563.webp)
 
-*Table 38-5, printed p. 563.* *[sic — the table's own rows give the night share as 1020/(1020 + 965) ≈ 51%; 965 is the daytime output]*
+*[sic — the table's own rows give the night share as 1020/(1020 + 965) ≈ 51%; 965 is the daytime output]*
 
 in this group, hydronephrosis is usually only found in men who also have PVR greater than 150 mL.
 
@@ -200,13 +184,11 @@ Treatment decisions must be patient-centered because benign prostate disease has
 
 ![Table 38-6](hazzard8e_ch38_table-38-6_p564.webp)
 
-*Table 38-6, printed p. 564.* *[sic — PSA > 1.5 ng/mL (the book's own pp. 556 and 567 give PSA in ng/mL); "orthostatic hypertension" should read orthostatic hypotension (p. 566 names hypotension); the delayed onset of 5αRI relief is 6 to 10 months on p. 566, not "up to 6 mo"]*
+*[sic — PSA > 1.5 ng/mL (the book's own pp. 556 and 567 give PSA in ng/mL); "orthostatic hypertension" should read orthostatic hypotension (p. 566 names hypotension); the delayed onset of 5αRI relief is 6 to 10 months on p. 566, not "up to 6 mo"]*
 
 <a id="p565"></a>**[p. 565]**
 
 ![Table 38-6 continued](hazzard8e_ch38_table-38-6-continued_p565.webp)
-
-*Table 38-6 continued, printed p. 565.*
 
 > Current practice (not the book): where the 2021 AUA statements in Table 38-6 differ from current guidance — the EAU uses prostate volume above 40 mL for a 5α-reductase inhibitor; allows an α1-blocker plus a PDE5 inhibitor (weak recommendation, modest effect) when better erectile function is wanted, although the tadalafil label calls the combination not recommended for BPH; advises not starting an α1-blocker before scheduled cataract surgery; recommends a β3-agonist alone for men with moderate-to-severe storage LUTS; and avoids antimuscarinics when the PVR is above 150 mL — EAU male LUTS guideline, 2026; Cialis label, 2026.
 
@@ -250,7 +232,7 @@ Time to onset of action for all α-blockers is 2 to 4 weeks. Randomized controll
 
 ![Table 38-7](hazzard8e_ch38_table-38-7_p566.webp)
 
-*Table 38-7, printed p. 566.* *[sic — mirabegron; the book's own p. 567 text spells it mirabegron]*
+*[sic — mirabegron; the book's own p. 567 text spells it mirabegron]*
 
 agents. Efficacy is greater in men with more severe LUTS, and appears durable, although most long-term data are from open-label trials. α-Blockers do not prevent urinary retention and are not very effective in reducing nocturia.
 

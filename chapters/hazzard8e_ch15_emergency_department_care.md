@@ -44,13 +44,9 @@ The concept of an ED specializing in older adult processes and outcomes of care 
 
 ![Figure 15-1](hazzard8e_ch15_figure-15-1_p208.webp)
 
-*Figure 15-1, printed p. 208.*
-
 <a id="p209"></a>**[p. 209]**
 
 ![Figure 15-1 continued](hazzard8e_ch15_figure-15-1-continued_p209.webp)
-
-*Figure 15-1 continued, printed p. 209.*
 
 ## DELIRIUM
 
@@ -60,29 +56,23 @@ A range of 6% to 38% of ED adults over age 65 present with (prevalent delirium) 
 
 ![Table 15-1](hazzard8e_ch15_table-15-1_p209.webp)
 
-*Table 15-1, printed p. 209.*
-
 ED nurse or physician judgment alone is inadequate to identify delirium accurately, so over 20 delirium screening instruments have been evaluated in this setting. Although the Confusion Assessment Method has been studied more frequently, the brief Confusion Assessment Method (bCAM), Richmond Agitation Sedation Scale, and the 4AT more favorably balance brevity, accuracy, and emergency provider acceptability (Figure 15-2). Since delirium is a symptom of an underlying physiological stressor, geriatric emergency care should try to identify the precipitant(s) of delirium (Table 15-3).
 
 ![Table 15-2](hazzard8e_ch15_table-15-2_p209.webp)
-
-*Table 15-2, printed p. 209.*
 
 <a id="p210"></a>**[p. 210]**
 
 ![Table 15-3](hazzard8e_ch15_table-15-3_p210.webp)
 
-*Table 15-3, printed p. 210.* *[sic — under Physiological Stressors, Table 15-3 prints 'Systematic' for 'Systemic' (infection, oligoanalgesia, hypo- or hyperthermia)]*
+*[sic — under Physiological Stressors, Table 15-3 prints 'Systematic' for 'Systemic' (infection, oligoanalgesia, hypo- or hyperthermia)]*
 
 ![Figure 15-2](hazzard8e_ch15_figure-15-2_p210.webp)
 
-*Figure 15-2, printed p. 210.* *[sic — Figure 15-2's bCAM diagram contains printing errors: Step II adds 'spell "lunch" backward' (the Delirium Triage Screen item) and an 'or If Patient Agitated/Sedated' shortcut, whereas the validated bCAM (Han et al., Ann Emerg Med 2013; bCAM Training Manual v1.0) evaluates inattention independently of arousal via months backward December to July (>1 error or unable to perform; 0–1 errors makes bCAM negative regardless of RASS); Step III's side arrow reads 'If 0 → No Delirium', whereas RASS ≠ 0 after acute/fluctuating AMS and inattention establishes Delirium Present and RASS = 0 proceeds to Step IV (Disorganized Thinking, where ≥1 error = Delirium Present and 0 errors = No Delirium); Box IV also duplicates the 'months backward' line from Step II and reverses two yes/no logic items ('sink in water', '2 pounds > 1 pound') relative to original CAM-ICU/bCAM wording ('float on water', 'one pound > two pounds')]*
+*[sic — Figure 15-2's bCAM diagram contains printing errors: Step II adds 'spell "lunch" backward' (the Delirium Triage Screen item) and an 'or If Patient Agitated/Sedated' shortcut, whereas the validated bCAM (Han et al., Ann Emerg Med 2013; bCAM Training Manual v1.0) evaluates inattention independently of arousal via months backward December to July (>1 error or unable to perform; 0–1 errors makes bCAM negative regardless of RASS); Step III's side arrow reads 'If 0 → No Delirium', whereas RASS ≠ 0 after acute/fluctuating AMS and inattention establishes Delirium Present and RASS = 0 proceeds to Step IV (Disorganized Thinking, where ≥1 error = Delirium Present and 0 errors = No Delirium); Box IV also duplicates the 'months backward' line from Step II and reverses two yes/no logic items ('sink in water', '2 pounds > 1 pound') relative to original CAM-ICU/bCAM wording ('float on water', 'one pound > two pounds')]*
 
 <a id="p211"></a>**[p. 211]**
 
 ![Figure 15-2 continued](hazzard8e_ch15_figure-15-2-continued_p211.webp)
-
-*Figure 15-2 continued, printed p. 211.*
 
 > The RASS panel prints "Score other than 0 = Delirium" *[sic — RASS rates the level of consciousness: the same figure's bCAM (p210) scores it only as step III, after an acute or fluctuating change and inattention, and in older ED patients a RASS other than 0 was 84% sensitive and 88% specific for delirium (Han et al., Acad Emerg Med 2015), so a nonzero score flags possible delirium for a delirium assessment such as the bCAM, CAM-ICU or 4AT rather than establishing it]*. In addition, the 4AT panel prints '4 Assessment Test' (official 4AT v1.2 title: '4AT — Assessment test for delirium & cognitive impairment', and score 0 reads 'delirium or severe cognitive impairment unlikely'), and the RASS panel omits '+4 Combative' (full scale +4 to −5) and prints '> 10 seconds' for −1 versus '< 10 seconds' for −2 *[sic — Sessler et al., AJRCCM 2002 defines −1 Drowsy as sustained eye opening/contact ≥ 10 seconds and −2 Light sedation as < 10 seconds, with no gap at 10 seconds]*.
 
@@ -101,8 +91,6 @@ Delirium and dementia frequently overlap in older adults in ED settings. When de
 While eight dementia screening instruments have been evaluated in ED settings, those that balance brevity and accuracy are favored by clinicians, including the Abbreviated Mental Test (AMT-4), Ottawa 3DY (O3DY), and caregiver-administered Alzheimer’s Disease-8 (cAD8) summarized in Figure 15-3. The cAD8 has the advantage of not relying upon an available, communicative, or cooperative patient in the ED where patients are often undergoing various tests and consultant evaluations.
 
 ![Figure 15-3](hazzard8e_ch15_figure-15-3_p212.webp)
-
-*Figure 15-3, printed p. 212.*
 
 <a id="p213"></a>**[p. 213]**
 
@@ -130,7 +118,7 @@ Individuals over age 65 comprise one-fourth of trauma admissions with ground-lev
 
 ![Figure 15-4](hazzard8e_ch15_figure-15-4_p214.webp)
 
-*Figure 15-4, printed p. 214.* *[sic — the 'Suspect elder abuse?' box prints 'and day observations you have made' as a typesetting misprint for 'and any observations you have made']*
+*[sic — the 'Suspect elder abuse?' box prints 'and day observations you have made' as a typesetting misprint for 'and any observations you have made']*
 
 However, another academic ED protocol that incorporated physical therapy and pharmacy to formulate a brief and individualized intervention during a visit for a fall reduced both overall and fall-related revisits at 6 months. Feasible approaches for ED initiated secondary falls prevention undoubtedly require a local champion, transdisciplinary coordination, and accessible resources to promote patient cooperation (Figure 15-6).
 
@@ -144,23 +132,19 @@ As the proportion of older adults presenting to EDs increases in coming decades,
 
 ![Figure 15-5](hazzard8e_ch15_figure-15-5_p215.webp)
 
-*Figure 15-5, printed p. 215.* *[sic — Figure 15-5C's caption prints '(B) spinal cord stenosis and cervical spine degenerative disc disease = spinal cord contusion (anterior cord syndrome)'; hyperextension injury in preexisting degenerative cervical canal stenosis classically produces central cord syndrome (disproportionate upper > lower extremity weakness; Harrison 22e, p. 3564), not anterior cord syndrome; in Figure 15-5A's caption, label (Q) (wall lamp/lighting in the drawing) was also skipped]*
+*[sic — Figure 15-5C's caption prints '(B) spinal cord stenosis and cervical spine degenerative disc disease = spinal cord contusion (anterior cord syndrome)'; hyperextension injury in preexisting degenerative cervical canal stenosis classically produces central cord syndrome (disproportionate upper > lower extremity weakness; Harrison 22e, p. 3564), not anterior cord syndrome; in Figure 15-5A's caption, label (Q) (wall lamp/lighting in the drawing) was also skipped]*
 
 <a id="p216"></a>**[p. 216]**
 
 ![Figure 15-5 continued](hazzard8e_ch15_figure-15-5-continued_p216.webp)
 
-*Figure 15-5 continued, printed p. 216.*
-
 ![Figure 15-6](hazzard8e_ch15_figure-15-6_p216.webp)
-
-*Figure 15-6, printed p. 216.*
 
 <a id="p217"></a>**[p. 217]**
 
 ![Table 15-4](hazzard8e_ch15_table-15-4_p217.webp)
 
-*Table 15-4, printed p. 217.* *[sic — Table 15-4 lists Clinical Frailty Scale as 'Year Derived: 2020'; the CFS was originally derived by Rockwood et al. in 2005 (CMAJ; 7-point, later 9-point, updated to CFS 2.0 in 2020), while '2020' and 'English, German' reflect the Swiss ED validation study by Kaeppeli et al., Ann Emerg Med 2020 (N = 2,393; frailty ≥ 5; AUC 0.81 for 30-day mortality, 0.72 for hospitalization, 0.69 for ICU admission)]*
+*[sic — Table 15-4 lists Clinical Frailty Scale as 'Year Derived: 2020'; the CFS was originally derived by Rockwood et al. in 2005 (CMAJ; 7-point, later 9-point, updated to CFS 2.0 in 2020), while '2020' and 'English, German' reflect the Swiss ED validation study by Kaeppeli et al., Ann Emerg Med 2020 (N = 2,393; frailty ≥ 5; AUC 0.81 for 30-day mortality, 0.72 for hospitalization, 0.69 for ICU admission)]*
 
 Frailty is an increased vulnerability to incomplete homeostasis after a physiological stressor. While early constructs of frailty failed to identify ED older adults at increased risk of preventable short-term adverse outcomes to the same extent as the instruments described in Table 15-4, the Clinical Frailty Scale appears to be a feasible, accurate, and reliable instrument to predict 30-day mortality. Whether the Clinical Frailty Scale can stratify older adults into higher or lower risk of return visits or functional decline, or if such identification can be linked to interventions that alter that trajectory, remains to be determined.
 
@@ -173,8 +157,6 @@ The ACEP Geriatric Emergency Department Guidelines and emergency medicine reside
 <a id="p218"></a>**[p. 218]**
 
 ![Figure 15-7](hazzard8e_ch15_figure-15-7_p218.webp)
-
-*Figure 15-7, printed p. 218.*
 
 Nonetheless, Beers Criteria are frequently used in research and guidelines as one component of inappropriate medication prescribing for older adults. <span id="ch15-equipped" data-reader-metadata="exam"></span>The Enhancing Quality of Provider Practices for Older Adults in the Emergency Department (EQUiPPED) protocol combines education with personal provider feedback and electronic clinical decision support to improve medication safety. Across four Veteran’s Affairs hospitals, EQUiPPED demonstrated a significant and sustained reduction of potentially inappropriate medication prescribing at 1 year. EQUiPPED implementation kits for accelerated uptake of this medication safety initiative have also been developed in non-Veterans Affairs EDs.
 

@@ -77,7 +77,7 @@ Diabetes and obesity worsen myocardial triglyceride accumulation. This accumulat
 | Interstitial matrix | Diffuse collagen roughly doubles | Left ventricular stiffness, arrhythmias |
 | Epicardial fat | RV and AV groove stripes | Mimics effusion, links to AF and HFpEF |
 
-<p class="section-sources">Sources: <a href="?chapter=73#p1116">Hazzard pp. 1116–1118</a>, <a href="?chapter=73#p1131">1131</a>; Harrison 22e pp. 2020–2026; <a href="https://pubmed.ncbi.nlm.nih.gov/36697326/">ACC Cardiac Amyloidosis Consensus (2023)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/30145929/">ATTR-ACT (2018)</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=73#p1116">Hazzard pp. 1116–1118</a>, <a href="?chapter=73#p1131">1131</a></p>
 
 ## Changes in cardiac structure
 
@@ -116,7 +116,7 @@ Lipomatous hypertrophy of the atrial septum creates a benign, dumbbell-shaped ps
 
 Epicardial coronary arteries grow dilated and tortuous with aging. **Coronary atherosclerosis** (atheroma formation) is always pathology, whereas Mönckeberg medial calcification likely reflects aging. Meanwhile, the senile calcification triad affects the aortic cusps, mitral annulus, and coronary arteries. This triad lowers coronary calcium-score specificity after age 75.
 
-<p class="section-sources">Sources: <a href="?chapter=73#p1116">Hazzard p. 1116</a>, <a href="?chapter=73#p1118">pp. 1118–1121</a>, <a href="?chapter=73#p1131">1131</a>; Harrison 22e pp. 2002, 2038–2039.</p>
+<p class="section-sources">Sources: <a href="?chapter=73#p1116">Hazzard p. 1116</a>, <a href="?chapter=73#p1118">pp. 1118–1121</a>, <a href="?chapter=73#p1131">1131</a></p>
 
 ## Resting cardiac function and clinical implications
 
@@ -176,7 +176,7 @@ Depleted reserve (**homeostenosis**) magnifies mortality after acute MI or hyper
 
 Older adults require higher doses of atropine, dobutamine, and β-adrenergic agonists. Conversely, conduction degeneration heightens vulnerability to drug-induced bradycardia and AV block. Combined myocardial and arterial stiffness drives >10% heart failure prevalence in older adults. Heart failure with preserved ejection fraction (HFpEF) is the predominant phenotype.
 
-<p class="section-sources">Sources: <a href="?chapter=73#p1121">Hazzard pp. 1121–1125</a>; <a href="?chapter=27#p375">Hazzard Ch. 27 p. 375</a>; Harrison 22e pp. 1882, 1918–1919; <a href="https://pubmed.ncbi.nlm.nih.gov/40617625/">Nagueh et al. ASE 2025 Update</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=73#p1121">Hazzard pp. 1121–1125</a>; <a href="?chapter=27#p375">Hazzard Ch. 27 p. 375</a></p>
 
 ## Cardiovascular response during exercise
 
@@ -300,7 +300,7 @@ Cardiovascular aging lowers the threshold for overt disorders even when some fin
 | Simulates pathology | Aortic sclerosis, sigmoid septum, flat exercise LVEF in older men |
 | True disease process | Coronary atheroma, calcific aortic stenosis, severe aortic regurgitation, gross MAC, cardiac amyloid, regional wall-motion or restrictive abnormalities |
 
-<p class="section-sources">Sources: <a href="?chapter=73#p1129">Hazzard pp. 1129–1132</a>; Harrison 22e pp. 3873–3875; <a href="https://pubmed.ncbi.nlm.nih.gov/21669961/">Hartog et al. BENEFICIAL Trial (2011)</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=73#p1129">Hazzard pp. 1129–1132</a></p>
 
 ## Book quirks
 
@@ -405,8 +405,6 @@ Cardiovascular aging lowers the threshold for overt disorders even when some fin
 <strong>Reflected waves return in systole</strong>, widening pulse pressure (SBP rises post-midlife, DBP plateaus or falls); aerobic training raises VO₂max ≥15% and may lower stiffness. (<a href="?chapter=73#p1130">pp. 1130–1131</a>)
 
 </details>
-
-
 
 <details class="study-self-check" data-check-key="73s:recall-8"><summary>How do cardiomyocyte number, stem-cell repopulation, cell size, and lipofuscin change across the lifespan?</summary>
 

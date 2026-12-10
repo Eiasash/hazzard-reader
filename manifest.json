@@ -279,7 +279,8 @@
       "title": "Cognitive Changes in Normal and Pathologic Aging",
       "file": "hazzard8e_ch57_cognitive_changes_in_aging.md",
       "kind": "chapter",
-      "description": "Lane-reviewed 25 Sep. Normal cognitive aging vs MCI and dementia"
+      "description": "Lane-reviewed 25 Sep. Normal cognitive aging vs MCI and dementia",
+      "markUnits": "data/mark-units/57.json"
     },
     {
       "number": "68",
@@ -324,7 +325,8 @@
       "file": "hazzard8e_ch101_ra_autoimmune.md",
       "kind": "chapter",
       "description": "Lane-reviewed 25 Sep. RA and other autoimmune disease in older adults",
-      "hamsNotes": true
+      "hamsNotes": true,
+      "markUnits": "data/mark-units/101.json"
     },
     {
       "number": "102",
@@ -505,7 +507,8 @@
       "title": "Valvular Heart Disease",
       "file": "hazzard8e_ch75_valvular_heart_disease.md",
       "kind": "chapter",
-      "description": "Lane-reviewed 25 Sep. Aortic and mitral valve disease in older adults"
+      "description": "Lane-reviewed 25 Sep. Aortic and mitral valve disease in older adults",
+      "markUnits": "data/mark-units/75.json"
     },
     {
       "number": "76",
@@ -540,7 +543,8 @@
       "file": "hazzard8e_ch88_cancer_and_aging_general_principles.md",
       "kind": "chapter",
       "description": "Lane-reviewed 25 Sep. General principles of cancer and aging",
-      "hamsNotes": true
+      "hamsNotes": true,
+      "markUnits": "data/mark-units/88.json"
     },
     {
       "number": "65s",

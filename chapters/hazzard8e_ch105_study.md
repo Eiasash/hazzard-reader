@@ -138,7 +138,7 @@ Six clinical and baseline risk factors define the Ewig and Brito–Niederman cri
 
 Two exam traps appear often in resistant-pathogen questions. First, chronic hemodialysis within 30 days qualifies for Hazzard’s HCAP criteria without recent hospitalization. Second, severe COPD with **FEV₁ below 35%** predicted signals *Pseudomonas aeruginosa* risk, not mild COPD alone.
 
-<p class="section-sources">Sources: <a href="?chapter=105#p1681">Hazzard pp. 1681–1684</a> · <a href="?chapter=105#book-table-105-1">Table 105-1</a> · <a href="?chapter=105#book-table-105-2">Table 105-2</a> · <a href="?chapter=105#book-table-105-3">Table 105-3</a> · <a href="?chapter=105#book-figure-105-1">Figure 105-1</a> · <a href="https://www.idsociety.org/practice-guideline/hap_vap/">IDSA/ATS HAP/VAP 2016</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a></p>
+<p class="section-sources">Sources: <a href="?chapter=105#p1681">Hazzard pp. 1681–1684</a> · <a href="?chapter=105#book-table-105-1">Table 105-1</a> · <a href="?chapter=105#book-table-105-2">Table 105-2</a> · <a href="?chapter=105#book-table-105-3">Table 105-3</a> · <a href="?chapter=105#book-figure-105-1">Figure 105-1</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-58ac2b29058e672521531e55,mcq-3877d8bf6c827ba155cc74d5,mcq-5d2910508d3a03b9779ece99">Asked 3x · 2024, 2021</a></p>
 
 ## Clinical presentation, microbiologic diagnosis, and severity stratification
@@ -241,7 +241,7 @@ Class IV (91-130 pts) | 8.2% | p. 1686
 Class V (>130 pts) | 29.2% | p. 1686
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=105#p1683">Hazzard pp. 1683–1687</a> · <a href="?chapter=105#book-table-105-4">Table 105-4</a> · <a href="?chapter=105#book-table-105-5">Table 105-5</a> · <a href="?chapter=105#book-table-105-6">Table 105-6</a> · <a href="?chapter=105#book-table-105-7">Table 105-7</a> · <a href="?chapter=105#book-figure-105-2">Figure 105-2</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/40679934/">ATS 2025</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a></p>
+<p class="section-sources">Sources: <a href="?chapter=105#p1683">Hazzard pp. 1683–1687</a> · <a href="?chapter=105#book-table-105-4">Table 105-4</a> · <a href="?chapter=105#book-table-105-5">Table 105-5</a> · <a href="?chapter=105#book-table-105-6">Table 105-6</a> · <a href="?chapter=105#book-table-105-7">Table 105-7</a> · <a href="?chapter=105#book-figure-105-2">Figure 105-2</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-227a6daa38612e9f01223419,mcq-d9bbf859bdecffecf6be2702,mcq-a755639ae8845f1d1ee36a9e,mcq-2248e492e6c2e7ba57331629,mcq-ffcc81375b777601f194e52e,mcq-c982624ebb3a0cc1c5b9af74">Asked 6x · 2026, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Antimicrobial management, duration, treatment failure, and discharge readiness
@@ -330,7 +330,7 @@ yes: Switch IV to oral and treat 5-7 days (extend if Legionella, MRSA, resistant
 no: Treatment failure (5× mortality): broaden therapy, re-image, and check comorbidities, PE, or TB (p. 1690)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=105#p1687">Hazzard pp. 1687–1690</a> · <a href="?chapter=105#book-table-105-8">Table 105-8</a> · <a href="?chapter=105#book-table-105-9">Table 105-9</a> · <a href="?chapter=105#book-table-105-10">Table 105-10</a> · <a href="?chapter=105#book-table-105-11">Table 105-11</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/40679934/">ATS 2025</a> · <a href="https://www.idsociety.org/practice-guideline/amr-guidance/">IDSA AMR 2026</a> · <a href="https://www.idsociety.org/practice-guideline/hap_vap/">IDSA/ATS HAP/VAP 2016</a></p>
+<p class="section-sources">Sources: <a href="?chapter=105#p1687">Hazzard pp. 1687–1690</a> · <a href="?chapter=105#book-table-105-8">Table 105-8</a> · <a href="?chapter=105#book-table-105-9">Table 105-9</a> · <a href="?chapter=105#book-table-105-10">Table 105-10</a> · <a href="?chapter=105#book-table-105-11">Table 105-11</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-dd3ca4e7f3e974c9a3ac3e3f,mcq-f3014e4124339403b1e47209,mcq-f547478edb34790220a0c2ec">Asked 3x · 2026, 2022</a></p>
 
 ## Prevention of pneumonia and aspiration
@@ -362,7 +362,7 @@ Optimize diabetes, heart failure, and overall nutrition. Consider ACE inhibitors
 
 Watch two classic aspiration-prevention traps on exams. Maintaining **oral care** helps prevent aspiration pneumonia, whereas starting omeprazole increases risk. In addition, 2-hour post-meal head elevation lacks randomized trial proof despite common clinical use.
 
-<p class="section-sources">Sources: <a href="?chapter=105#p1690">Hazzard pp. 1690–1691</a> · <a href="https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/pneumonia-vaccine/">Israel MoH Pneumococcal Vaccine</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/25520333/">Juthani-Mehta et al. 2015</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/36383760/">Cao et al. 2022 Cochrane</a></p>
+<p class="section-sources">Sources: <a href="?chapter=105#p1690">Hazzard pp. 1690–1691</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4c3fda6b97055d09bfccf60c,mcq-1fc7887b9f88109afaaaf18b">Asked 2x · 2025, 2020</a></p>
 
 ## Tuberculosis epidemiology and pathophysiology
@@ -489,7 +489,7 @@ yes: Extend continuation to 7 months for 9 months total therapy (p. 1694)
 no: Finish 6-month total course (positive culture at 4-5 months = failure) (p. 1695)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=105#p1692">Hazzard pp. 1692–1696</a> · <a href="?chapter=105#book-table-105-12">Table 105-12</a> · <a href="https://www.gov.il/BlobFolder/policy/epid-495640526/he/files_regulation_epidemiology_epid-495640526.pdf#page=4">Israel MoH TB Policy</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11755361/">ATS/ERS/IDSA TB 2025</a> · <a href="https://www.idsociety.org/practice-guideline/treatment-of-drug-susceptible-tb/treatment-of-drug-resistant-and-drug-susceptible-tb-2025-update/">ATS/ERS/IDSA DR-TB 2025</a></p>
+<p class="section-sources">Sources: <a href="?chapter=105#p1692">Hazzard pp. 1692–1696</a> · <a href="?chapter=105#book-table-105-12">Table 105-12</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-cb2418301a941a2746f83dca">Asked 1x · 2025</a></p>
 
 ## Book quirks

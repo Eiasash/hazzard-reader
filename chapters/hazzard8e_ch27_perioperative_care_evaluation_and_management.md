@@ -40,8 +40,6 @@ Nearly 40% of all surgical procedures are performed on older adults. Major surge
 
 ![Table 27-1](hazzard8e_ch27_table-27-1_p372.webp)
 
-*Table 27-1, printed p. 372.*
-
 More importantly the deconditioning and decreased mobility from degenerative musculoskeletal disorders and potentially inappropriate medications to treat symptoms are directly related to increased risk of poor postsurgical outcomes, increased postoperative complications, and prolonged recovery after surgery.
 
 ## ASSESSING SURGICAL RISK IN COMPLEX OLDER PATIENTS
@@ -58,7 +56,7 @@ nursing or assisted-living facility. Because of the many available frailty scale
 
 ![Table 27-2](hazzard8e_ch27_table-27-2_p373.webp)
 
-*Table 27-2, printed p. 373.  Note: Printed table lists the Edmonton Frail Scale as “17 deficits” [sic — the scale's own publication (Rolfson et al., 2006, Age Ageing 35:526) gives 10 domains scored on 11 items to a maximum score of 17].*
+*Note: Printed table lists the Edmonton Frail Scale as “17 deficits” [sic — the scale's own publication (Rolfson et al., 2006, Age Ageing 35:526) gives 10 domains scored on 11 items to a maximum score of 17].*
 
 See Chapter 42 for more discussion of frailty.
 
@@ -105,7 +103,7 @@ Postoperative pulmonary complications are another important cause of postoperati
 
 ![Table 27-3](hazzard8e_ch27_table-27-3_p375.webp)
 
-*Table 27-3, printed p. 375. Note: Printed table misprints “arteriovenous blocks” [sic — prose on p. 375 says atrioventricular blocks] and “↓ Half-life of drugs cleared by the kidney” [sic — reduced clearance prolongs drug half-life; prose on p. 376 notes greater perioperative drug-toxicity risk].*
+*Note: Printed table misprints “arteriovenous blocks” [sic — prose on p. 375 says atrioventricular blocks] and “↓ Half-life of drugs cleared by the kidney” [sic — reduced clearance prolongs drug half-life; prose on p. 376 notes greater perioperative drug-toxicity risk].*
 
 Postoperative pneumonia in older patients is associated with a 15% to 20% mortality rate. A detailed pulmonary and occupational exposure history prior to surgery can help predict impaired respiratory function. Because neurologic events that may impair airway protection are occasionally subtle, obtaining a history of swallowing difficulties or prior aspiration may prompt postoperative interventions aimed at reducing aspiration risk.
 
@@ -159,13 +157,9 @@ ACS NSQIP<sup>©</sup>/AGS Best Practice Guidelines: The American College of Sur
 
 ![Table 27-4](hazzard8e_ch27_table-27-4_p377.webp)
 
-*Table 27-4, printed p. 377.*
-
 <a id="p378"></a>**[p. 378]**
 
 ![Table 27-4 continued](hazzard8e_ch27_table-27-4-continued_p378.webp)
-
-*Table 27-4 continued, printed p. 378.*
 
 Structured perioperative care around evidence-based best practices improves the quality of care, reduces unnecessary hospital admissions, reduces hospital acquired complications, while providing a patient-centered approach by eliciting individual goals and preferences for each patient. If the decision is to pursue surgery, this approach creates the opportunity for collaboration across different settings of health care delivery during the entire continuum of surgical need, until full recovery.
 

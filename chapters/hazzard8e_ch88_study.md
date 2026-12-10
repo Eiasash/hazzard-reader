@@ -42,7 +42,7 @@ Neoplasia unfolds through **initiation** (the first genetic hit) and promotion (
 
 Senescence is **antagonistically pleiotropic**. It suppresses cancer through reproductive years yet promotes tumors later in life, making senolytic drugs an active study area. Overall cancer susceptibility reflects cumulative insults crossing a declining host-resistance threshold. These insults include free radicals, viruses, and apoptosis-gene loss.
 
-<p class="section-sources">Sources: <a href="?chapter=88#p1381">Hazzard pp1381–1384</a>; Israeli MoH (2026); Harrison 22e, p. 531; Frenck et al. PNAS 1998 (PMID 9576930).</p>
+<p class="section-sources">Sources: <a href="?chapter=88#p1381">Hazzard pp1381–1384</a></p>
 
 ## Cancer screening, presentation, and tumor biology
 
@@ -92,7 +92,7 @@ Stage at presentation shows no uniform direction across malignancies. Likewise, 
 
 Animal models reflect this heterogeneous biology. Aged hosts can sometimes slow tumor growth. One proposed mechanism is reduced secretion of tumor-enhancing angiogenesis factor by aged immune cells.
 
-<p class="section-sources">Sources: <a href="?chapter=88#p1384">Hazzard pp1384–1386</a>; <a href="?chapter=11#p158">Ch. 11 pp158–164</a>; <a href="?chapter=90#p1409">Ch. 90 p1409</a>; <a href="?chapter=92#p1449">Ch. 92 p1449</a>; <a href="?chapter=95#p1488">Ch. 95 p1488</a>; Harrison 22e, pp. 827–828; <a href="https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/">Israel MoH Mammography</a>; <a href="https://www.gov.il/BlobFolder/policy/mr12-2014/he/files_circulars_mr_mr12_2014.pdf#page=2">Israel MoH FOBT</a>; <a href="https://www.gov.il/BlobFolder/policy/mtr01-2026/he/files_circulars_mtr_mtr01-2026.pdf#page=3">Israel MoH LDCT</a>; <a href="https://www.gov.il/BlobFolder/reports/prostate-cancer-2024/he/files_publications_units_ICDC_prostate-cancer-2024.pdf#page=3">Israel MoH PSA</a>; <a href="https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf">CBS 344/2026</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=88#p1384">Hazzard pp1384–1386</a>; <a href="?chapter=11#p158">Ch. 11 pp158–164</a>; <a href="?chapter=90#p1409">Ch. 90 p1409</a>; <a href="?chapter=92#p1449">Ch. 92 p1449</a>; <a href="?chapter=95#p1488">Ch. 95 p1488</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-68050a5cca6b5c86ca5a1754,mcq-ad6d7a87fc32ca548731a09f,mcq-7edac86c45eaf0d742915980,mcq-b6010174acb8db2434926ba0">Asked 4x · 2025, 2022, 2021, 2020</a></p>
 
 ## Geriatric assessment, toxicity prediction, and interventions
@@ -212,7 +212,7 @@ Despite proven benefit, CGA uptake faces practical obstacles. Key implementation
 - Lack of time and limited staffing.
 - Insufficient training or tool familiarity.
 
-<p class="section-sources">Sources: <a href="?chapter=88#p1386">Hazzard pp1386–1389</a>; <a href="?chapter=89#p1402">Ch. 89 pp1402–1403</a>; Hurria et al. J Clin Oncol 2011; Bellera et al. 2012; Extermann et al. Cancer 2012; Magnuson et al. J Clin Oncol 2021; <a href="https://pubmed.ncbi.nlm.nih.gov/34741815/">Mohile et al. Lancet 2021 (GAP70+)</a>; Li et al. JAMA Oncol 2021 (GAIN); Dale et al. J Clin Oncol 2023 (PMID 37459573); Israeli MoH Geriatric Consultation Guidance (18.12.2023); Ichilov Oncogeriatric Clinic (01.10.2024).</p>
+<p class="section-sources">Sources: <a href="?chapter=88#p1386">Hazzard pp1386–1389</a>; <a href="?chapter=89#p1402">Ch. 89 pp1402–1403</a>; Hurria et al. J Clin Oncol 2011; Extermann et al. Cancer 2012.</p>
 
 ## Cancer treatment modalities
 
@@ -291,7 +291,7 @@ Allogeneic **hematopoietic stem cell transplantation (HSCT)** was historically r
 
 **Reduced-intensity conditioning (RIC)** lowers transplant-related mortality and removes rigid age barriers. CGA and comorbidity scores guide eligibility. Older human leukocyte antigen (HLA)-matched sibling donors yield slightly fewer stem cells. Delirium occurs in up to 50% of allogeneic HSCT recipients.
 
-<p class="section-sources">Sources: <a href="?chapter=88#p1388">Hazzard pp1388–1391</a>; <a href="?chapter=90#p1416">Ch. 90 pp1416–1417</a>; Harrison 22e, pp. 560, 578, 702; Shahrokni et al. JAMA Netw Open 2020; Hadji et al. J Bone Oncol 2017; Jayadevappa et al. JAMA Netw Open 2019; <a href="https://pubmed.ncbi.nlm.nih.gov/33627226/">Johns et al. J Geriatr Oncol 2021</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=88#p1388">Hazzard pp1388–1391</a>; <a href="?chapter=90#p1416">Ch. 90 pp1416–1417</a>; Shahrokni et al. JAMA Netw Open 2020.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-6ae30a391bf09c01f274cc21">Asked 1x · 2022</a></p>
 
 ## Palliative care, survivorship, and caregivers
@@ -379,7 +379,7 @@ Older patients depend heavily on informal family caregivers. Across the Organisa
 
 Caregivers are often older themselves. Nearly **40%** report comorbidities and fair or poor health, plus worse anxiety, depression, and health behaviors. Crucially, caregiver burden raises patient all-cause mortality, hospitalizations, and inappropriate end-of-life care.
 
-<p class="section-sources">Sources: <a href="?chapter=88#p1391">Hazzard pp1391–1393</a>; <a href="?chapter=60#p930">Ch. 60 p930</a>; <a href="?chapter=81#p1263">Ch. 81 p1263</a>; Harrison 22e, pp. 85, 91, 506, 508–509; Basch et al. JAMA 2017; Temel et al. NEJM 2010; Sanders et al. ASCO 2024; MASCC 2021; Bower et al. J Clin Oncol 2024 (PMID 38754041); <a href="https://doi.org/10.1111/jgs.18372">AGS Beers Criteria 2023, Table 2</a>; Hunter et al. J Pain Symptom Manage 2021 (PMID 34051293); Israel State Comptroller (June 2026).</p>
+<p class="section-sources">Sources: <a href="?chapter=88#p1391">Hazzard pp1391–1393</a>; <a href="?chapter=60#p930">Ch. 60 p930</a>; <a href="?chapter=81#p1263">Ch. 81 p1263</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1d48795cfd7c82a0d2603459,mcq-3f018bbcbb31f1f29b15dfb4,mcq-765f7737231c2578f2a85a38">Asked 3x · 2025, 2024</a></p>
 
 ## Book quirks

@@ -158,7 +158,7 @@ Recombinant adjuvanted vaccine, age 70 or older | 90% | p. 61
 
 Metformin activates adenosine monophosphate (AMP) kinase to inhibit TORC1, while senolytics aim to reduce senescent cell burden. Genome-wide, single-cell, metabolic, and microbiome studies are investigating why immune aging differs across individuals of the same age.
 
-<p class="section-sources">Sources: <a href="?chapter=3#p60">Hazzard p. 60–62</a>; <a href="https://doi.org/10.1056/NEJMoa1315727">DíazGranados et al. NEJM 2014</a></p>
+<p class="section-sources">Sources: <a href="?chapter=3#p60">Hazzard p. 60–62</a></p>
 
 ## Summary
 
@@ -185,7 +185,7 @@ Metformin activates adenosine monophosphate (AMP) kinase to inhibit TORC1, while
 
 > Current practice (not the book): The human vaccine trial used **everolimus (RAD001)**, a rapamycin derivative inhibiting mechanistic target of rapamycin (mTOR), and evaluated vaccine responses rather than longevity.
 
-<p class="section-sources">Sources: <a href="?chapter=3#p47">Hazzard p. 47–62</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/25540326/">Mannick et al. 2014</a></p>
+<p class="section-sources">Sources: <a href="?chapter=3#p47">Hazzard p. 47–62</a></p>
 
 ## Exam questions
 

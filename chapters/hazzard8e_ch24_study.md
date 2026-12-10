@@ -78,7 +78,7 @@ On CGA, her **Timed Up and Go (TUG) is 15 seconds**. This exceeds the 12-second 
 
 Her Montreal Cognitive Assessment (MoCA) is 24/30. Her Patient Health Questionnaire-9 (PHQ-9) score is 7, indicating mild depression. Overall, she has mild frailty. Her interdisciplinary care plan is synthesized at the chapter's end.
 
-<p class="section-sources">Sources: <a href="?chapter=24#p329">Hazzard p. 329–331, 342–343</a>; Harrison 22e p3924–3925.</p>
+<p class="section-sources">Sources: <a href="?chapter=24#p329">Hazzard p. 329–331, 342–343</a></p>
 
 ## Dietary supplements: oversight, polypharmacy, and safety
 
@@ -128,7 +128,7 @@ yes: Match preparation, dose, and trial duration to patient goals and monitor ad
 no: Practice deprescribing or avoid adding low-value supplements to prevent harm (p. 332)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=24#p331">Hazzard p. 331–333, 334, 337</a>; Harrison 22e p3925–3927, 3929.</p>
+<p class="section-sources">Sources: <a href="?chapter=24#p331">Hazzard p. 331–333, 334, 337</a></p>
 
 ## Nutritional and cardiovascular supplements
 
@@ -178,7 +178,7 @@ The 2014 Q-SYMBIO RCT studied moderate-to-severe **heart failure with reduced ej
 
 CoQ10 has also been studied in hypertension, diabetes, obesity, migraine, Parkinson disease, and kidney disease. Available data across these conditions remain limited and heterogeneous.
 
-<p class="section-sources">Sources: <a href="?chapter=24#p332">Hazzard p. 332, 334</a>; Harrison 22e p3926, 3934; <a href="https://www.endocrine.org/clinical-practice-guidelines/vitamin-d-for-prevention-of-disease">Endocrine Society (2024)</a>; <a href="https://www.ema.europa.eu/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-25-28-september-2023">European Medicines Agency Pharmacovigilance Risk Assessment Committee (2023)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/43033966/">VITAL overview (2026)</a>; <a href="https://rheumatology.org/osteoarthritis-guideline">American College of Rheumatology (ACR) OA guideline (2026)</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=24#p332">Hazzard p. 332, 334</a></p>
 
 ## Memory, joint, and mood supplements
 
@@ -214,7 +214,7 @@ Glucosamine and chondroitin are naturally occurring proteoglycan substrates with
 
 Dosing is 200 to 1,600 mg/day in divided doses. Take on an empty stomach (30 to 60 minutes pre-meal or 2 hours post-meal) for best absorption. Oral 1,600 mg/day is bioavailable and nontoxic. Because SAM-e can **precipitate mania**, always screen for unrecognized bipolar disorder before recommending it for depression.
 
-<p class="section-sources">Sources: <a href="?chapter=24#p334">Hazzard p. 334–336</a>; <a href="https://rheumatology.org/osteoarthritis-guideline">ACR OA guideline (2026)</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=24#p334">Hazzard p. 334–336</a></p>
 
 ## Sleep, menopause, and urinary supplements
 
@@ -273,7 +273,7 @@ Ginkgo biloba EGb761 (dementia trials) | 240 | p. 334
 Black cohosh (Cochrane review median dose) | 40 | p. 337
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=24#p336">Hazzard p. 336–337</a>; Harrison 22e p3926–3927; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5263087/">American Academy of Sleep Medicine (AASM, 2017)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/41975142/">AASM combination guideline (2026)</a>; European Medicines Agency prolonged-release melatonin product information.</p>
+<p class="section-sources">Sources: <a href="?chapter=24#p336">Hazzard p. 336–337</a></p>
 
 ## Mind-body practices
 
@@ -337,7 +337,7 @@ no: Consider slower yoga (Iyengar, chair, or restorative) while avoiding inversi
 Refer medically complex patients for 1-on-1 yoga therapy and consider 8-week MBSR meditation as a safe adjunct (p. 340)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=24#p329">Hazzard p. 329, 337–340</a>; Harrison 22e p3927; <a href="https://rheumatology.org/osteoarthritis-guideline">ACR OA guideline (2026)</a>; <a href="https://www.who.int/publications/i/item/9789240081789">WHO (2023)</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=24#p329">Hazzard p. 329, 337–340</a></p>
 
 ## Manual therapies
 
@@ -361,7 +361,7 @@ Non-pain trials face sham-control challenges. Still, adding acupuncture to **str
 
 > Current practice (not the book): For chronic low back pain, WHO conditionally recommends acupuncture, SMT, massage, exercise, and CBT. Avoid opioids, traction, transcutaneous electrical nerve stimulation, braces. ACR recommends acupuncture and massage for OA.
 
-<p class="section-sources">Sources: <a href="?chapter=24#p340">Hazzard p. 340–341</a>; Harrison 22e p3927; <a href="https://www.who.int/publications/i/item/9789240081789">WHO (2023)</a>; <a href="https://rheumatology.org/osteoarthritis-guideline">ACR OA guideline (2026)</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=24#p340">Hazzard p. 340–341</a></p>
 
 ## Traditional medicine systems
 
@@ -381,7 +381,7 @@ Safety vigilance is critical because TCM products can be adulterated or mislabel
 
 *Aristolochia* (birthwort) contains aristolochic acid, a potent nephrotoxin and human carcinogen. It causes chronic kidney disease via interstitial nephritis. Exposure is also associated with bladder and genitourinary cancer.
 
-<p class="section-sources">Sources: <a href="?chapter=24#p342">Hazzard p. 342</a>; Harrison 22e p3926.</p>
+<p class="section-sources">Sources: <a href="?chapter=24#p342">Hazzard p. 342</a></p>
 
 ## Integrating care around what matters
 

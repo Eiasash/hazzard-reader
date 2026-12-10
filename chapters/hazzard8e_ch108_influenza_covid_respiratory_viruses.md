@@ -63,8 +63,6 @@ The traditional method to detect influenza has been viral culture, which is limi
 
 ![Table 108-1](hazzard8e_ch108_table108-1_p1735.webp)
 
-> *Table 108-1 (p. 1735).*
-
 +/–, available but poor sensitivity; +, fair sensitivity; ++, good sensitivity; +++, optimal sensitivity.
 
 <sup>a</sup>Interpretation complicated by vaccination.

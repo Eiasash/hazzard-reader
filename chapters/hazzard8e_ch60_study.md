@@ -21,7 +21,7 @@ Gather an informant history (exact trigger, time of day, context, safety risk), 
 - **Depression & anxiety:** occur in **≤50%** of dementia patients (higher in vascular/DLB); screen with Cornell Scale for Depression in Dementia.
 - **Psychosis:** **20%–30%** in AD (paranoid/theft delusions) vs **>50%** in **DLB/PDD** (well-formed visual hallucinations + fluctuations + falls → start **donepezil**, avoid dopamine blockers).
 
-<p class="section-sources">Sources: <a href="?chapter=60#p920">Hazzard p. 920</a>, <a href="?chapter=60#p922">pp. 922–924</a>, <a href="?chapter=60#p928">p. 928</a>; <a href="?chapter=60#book-table-60-2">Table 60-2</a>; <a href="?chapter=60#book-table-60-3">Table 60-3</a>; <a href="?chapter=60#book-table-60-8">Table 60-8</a>; <a href="https://www.idsociety.org/practice-guideline/asymptomatic-bacteriuria/">IDSA Asymptomatic Bacteriuria Guideline (2019)</a>; IPA Agitation Consensus Algorithm (2023); AGS Beers Criteria (2023); AGS Safer Alternatives (2025); Haloperidol injection prescribing information.</p>
+<p class="section-sources">Sources: <a href="?chapter=60#p920">Hazzard p. 920</a>, <a href="?chapter=60#p922">pp. 922–924</a>, <a href="?chapter=60#p928">p. 928</a>; <a href="?chapter=60#book-table-60-2">Table 60-2</a>; <a href="?chapter=60#book-table-60-3">Table 60-3</a>; <a href="?chapter=60#book-table-60-8">Table 60-8</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-b6e0367710cf1836980a73db,mcq-9fd00abfaa6396324e34c1d1,mcq-57825e4b2e4819d0b41d9393">Asked 3x · 2025, 2024</a></p>
 
 ## Non-drug care, DICE and caregiver support
@@ -34,7 +34,7 @@ Nonpharmacologic care is **first-line** for almost all BPSD via **DICE**: **Desc
 
 <div hidden data-study-aid="Early psychotropic exceptions" data-reader-metadata="study-aid"></div>
 
-<p class="section-sources">Sources: <a href="?chapter=60#p924">Hazzard pp. 924–927</a>; <a href="?chapter=60#book-table-60-4">Table 60-4</a>; <a href="?chapter=60#book-table-60-5">Table 60-5</a>; <a href="?chapter=60#book-table-60-6">Table 60-6</a>; <a href="https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-001-EN.pdf">Israel State Comptroller (2026)</a>; IPA Agitation Consensus Algorithm (2023).</p>
+<p class="section-sources">Sources: <a href="?chapter=60#p924">Hazzard pp. 924–927</a>; <a href="?chapter=60#book-table-60-4">Table 60-4</a>; <a href="?chapter=60#book-table-60-5">Table 60-5</a>; <a href="?chapter=60#book-table-60-6">Table 60-6</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9fd9a6436651576bca84dab2,mcq-18490c5933b53a866c445587,mcq-c6a327d1e984cf14664a4c22,mcq-c0cc138e1a6ccfd5eaa9fa9d">Asked 4x · 2025, 2024, 2023, 2022</a></p>
 
 ## Antipsychotics and prescribing rules
@@ -53,7 +53,7 @@ Start low, go slow, target one measurable symptom, and document shared decision-
 
 In **DLB or PD psychosis**, avoid haloperidol, risperidone, and olanzapine — use **quetiapine**, **pimavanserin 34 mg/d**, or **clozapine** (weekly CBC for 6 months for agranulocytosis).
 
-<p class="section-sources">Sources: <a href="?chapter=60#p919">Hazzard p. 919</a>, <a href="?chapter=60#p925">pp. 925–928</a>, <a href="?chapter=60#p932">p. 932</a>; <a href="?chapter=60#book-table-60-7">Table 60-7</a>; <a href="?chapter=60#book-table-60-8">Table 60-8</a>; APA (2016); NICE NG97; AGS Beers Criteria (2023); AGS Safer Alternatives (2025); IPA (2023); Fourth DLB Consortium (2017); Brexpiprazole prescribing information.</p>
+<p class="section-sources">Sources: <a href="?chapter=60#p919">Hazzard p. 919</a>, <a href="?chapter=60#p925">pp. 925–928</a>, <a href="?chapter=60#p932">p. 932</a>; <a href="?chapter=60#book-table-60-7">Table 60-7</a>; <a href="?chapter=60#book-table-60-8">Table 60-8</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2da4c054f7061a52e843c385,mcq-eb1d5bba9a6717079d54d5d1,mcq-4ea0e38022bf9d5645f8e014,mcq-663fcbfa80f7875e874f04c2,mcq-87f221efa3f09f65bf3d1d7a,mcq-96e73d093ad671f5ad7ae40e">Asked 6x · 2026, 2024, 2022, 2021, 2020</a></p>
 
 ## Antidepressants and other psychoactive drugs
@@ -64,7 +64,7 @@ In **DLB or PD psychosis**, avoid haloperidol, risperidone, and olanzapine — u
 - **Cognitive enhancers & apathy:** Donepezil/rivastigmine/galantamine (and memantine) offer modest NPS stabilization (especially DLB/PDD hallucinations); **methylphenidate** can improve refractory **apathy** in AD (monitor BP/weight/agitation).
 - **Benzodiazepines & sleep:** Used in **8.5%–20%** of older adults despite falls, fractures, delirium, and cognitive decline — **deprescribe first**. If truly unavoidable (short-term severe anxiety/catatonic withdrawal), prefer glucuronidated short/intermediate agents (**lorazepam, oxazepam, temazepam**). For insomnia, use **CBT-I and sleep hygiene first**; avoid Z-drugs and antihistamines; avoid **CNS polypharmacy (≥3 CNS-active drugs)**.
 
-<p class="section-sources">Sources: <a href="?chapter=60#p928">Hazzard pp. 928–932</a>; <a href="?chapter=60#book-table-60-9">Table 60-9</a>; <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum_19_392764221.pdf#page=4">Israeli Cipramil Label</a>; NICE NG97; AGS Beers Criteria (2023); AGS Safer Alternatives (2025); IPA (2023); CitAD (2014); S-CitAD (2025); SYMBAD (Lancet, 2021); Lit-AD (2022); Donepezil, rivastigmine, galantamine, and memantine prescribing information.</p>
+<p class="section-sources">Sources: <a href="?chapter=60#p928">Hazzard pp. 928–932</a>; <a href="?chapter=60#book-table-60-9">Table 60-9</a>; CitAD (2014).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-3c902dfe8cf32cf96518b8b1,mcq-a542a3a627e208dabd1e6265,mcq-aa5c10df9c19aad52cd3cfa8,mcq-6655a23a9c4d6fc4c36f3cf9,mcq-4641bad3c4f4169ea022ed51,mcq-63bf3798074f1dec36283b45,mcq-45b29368078d5d087a1a0b91,mcq-e912594a9fb26110b2414061,mcq-a783600c347387919b4a077a,mcq-b7bab775e701c6dacdbdbbcc">Asked 10x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Book quirks
@@ -225,7 +225,6 @@ Used in <strong>8.5%–20% of AD patients</strong>; prefer short-acting agents (
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">

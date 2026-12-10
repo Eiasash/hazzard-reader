@@ -119,7 +119,7 @@ Ask the patient to log voiding times and volumes over three full days. Count the
 
 For example, passing 1,020 mL overnight equals 51% of a 1,985 mL daily total. With a 400 mL maximum void, that requires nearly three voids at full capacity. Address fluid redistribution and sleep disorders before escalating prostate therapy for nocturia.
 
-<p class="section-sources">Sources: <a href="?chapter=38#p561">Hazzard pp. 561–563</a>, <a href="?chapter=38#book-table-38-4">Tables 38-4–38-5</a>; EAU male LUTS guideline, 2026.</p>
+<p class="section-sources">Sources: <a href="?chapter=38#p561">Hazzard pp. 561–563</a>, <a href="?chapter=38#book-table-38-4">Tables 38-4–38-5</a></p>
 
 ## Before prostate surgery in a man with neurologic disease
 
@@ -183,7 +183,7 @@ Frail men can still benefit from treatment when aligned with goals. Some need po
 
 > Current practice (not the book): National Institute for Health and Care Excellence (NICE) guidelines advise immediate catheterization for acute urinary retention. Catheterize chronic retention with renal impairment or hydronephrosis.
 
-<p class="section-sources">Sources: <a href="?chapter=38#p562">Hazzard pp. 562–566</a>; <a href="?chapter=47#p703">Hazzard Ch. 47, pp. 703–704</a>; AGS Beers Criteria, 2023; <a href="https://www.nice.org.uk/guidance/cg97/chapter/recommendations#treating-urinary-retention">NICE CG97, 2010</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=38#p562">Hazzard pp. 562–566</a>; <a href="?chapter=47#p703">Hazzard Ch. 47, pp. 703–704</a></p>
 
 ## Choosing medication by the patient's aim
 
@@ -238,7 +238,7 @@ Trials of saw palmetto show no consistent advantage over placebo for moderate-to
 
 > Current practice (not the book): Hexane-extracted *Serenoa repens* (saw palmetto) may be offered with modest benefit to men avoiding sexual side effects. Intraprostatic injections are not offered.
 
-<p class="section-sources">Sources: <a href="?chapter=38#p564">Hazzard pp. 564–568</a>, <a href="?chapter=38#book-table-38-6">Table 38-6</a>; EAU male LUTS guideline, 2026; EMA finasteride and dutasteride review, 2025.</p>
+<p class="section-sources">Sources: <a href="?chapter=38#p564">Hazzard pp. 564–568</a>, <a href="?chapter=38#book-table-38-6">Table 38-6</a></p>
 
 ## Surgical options and their trade-offs
 
@@ -267,7 +267,7 @@ Physical activity, a low-meat, vegetable-rich diet, and managing obesity and dia
 
 > Current practice (not the book): Newer minimally invasive options include water vapor thermal therapy, Aquablation, prostatic artery embolization, and temporary implanted devices. Current guidelines dropped needle ablation and microwave thermotherapy.
 
-<p class="section-sources">Sources: <a href="?chapter=38#p565">Hazzard p. 565</a>, <a href="?chapter=38#p568">pp. 568–570</a>; American Urological Association (AUA) BPH guideline amendment, 2023; EAU male LUTS guideline, 2026.</p>
+<p class="section-sources">Sources: <a href="?chapter=38#p565">Hazzard p. 565</a>, <a href="?chapter=38#p568">pp. 568–570</a></p>
 
 ## Book quirks
 

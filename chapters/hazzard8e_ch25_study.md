@@ -89,7 +89,7 @@ Ambulatory geriatric practice shares all of these whole-patient, team-based prin
 
 Over the past 15 years, effective programs have blended behavioral theory with system redesign. Evidence suggests **self-management support works better inside a care delivery system** than in purely community programs. For example, home blood pressure monitoring helps only when patients know contact thresholds and teams respond between visits.
 
-<p class="section-sources">Sources: <a href="?chapter=25#p347">Hazzard p. 347–349</a>; Prochaska and DiClemente, 1982; Bodenheimer, 2014</p>
+<p class="section-sources">Sources: <a href="?chapter=25#p347">Hazzard p. 347–349</a>; Bodenheimer, 2014</p>
 
 ## Heterogeneity of older adults and the limits of single-disease guidelines
 
@@ -126,7 +126,7 @@ yes: Prioritize short-term quality of life, urgent symptom control, advance care
 no: If multimorbidity, functional impairment, or high treatment burden is present, shift to goal-directed Patient Priorities Care to weigh trade-offs (p. 350); otherwise apply single-disease clinical practice guidelines with structured self-management support (p. 349)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=25#p349">Hazzard p. 349–350</a>; Harrison 22e, p29, p3876</p>
+<p class="section-sources">Sources: <a href="?chapter=25#p349">Hazzard p. 349–350</a></p>
 
 ## Disease-specific self-management support
 
@@ -386,7 +386,7 @@ Guided by a **whole health coach**, patients build a personalized plan beyond co
 
 Both PPC and Whole Health rest on one unifying rule. **Adherence to evidence and guidelines matters only to achieve patient priorities**, not as the primary quality measure. Remaining challenges include engaging care partners, spreading multimorbidity approaches across specialties, aligning incentives, and improving EHR–mobile interoperability.
 
-<p class="section-sources">Sources: <a href="?chapter=25#p355">Hazzard p. 355–359</a>; <a href="https://doi.org/10.1111/jgs.18372">AGS Beers Criteria, 2023, Table 2</a>; <a href="https://doi.org/10.2337/dc26-S013">ADA Standards of Care, 2026, Section 13</a>; Harrison 22e, p3882</p>
+<p class="section-sources">Sources: <a href="?chapter=25#p355">Hazzard p. 355–359</a></p>
 
 ## Book quirks
 

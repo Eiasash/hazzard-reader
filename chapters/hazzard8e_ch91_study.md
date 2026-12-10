@@ -39,7 +39,7 @@ Only 25% of NLST participants were aged 65–74 years, and <1% were aged ≥75 y
 
 > Current practice (not the book): In Israel, LDCT screening targets adults aged 60–74 with ≥20 pack-years (current or quit within 15 years). Repeat every two years after a negative Lung-RADS 1 scan.
 
-<p class="section-sources">Sources: <a href="?chapter=91#p1421">Hazzard pp. 1421–1422</a>; Harrison 22e p. 618; <a href="https://www.gov.il/BlobFolder/policy/mtr01-2026/he/files_circulars_mtr_mtr01-2026.pdf#page=3">Israel MoH 1/2026</a></p>
+<p class="section-sources">Sources: <a href="?chapter=91#p1421">Hazzard pp. 1421–1422</a></p>
 
 ## Pathology, clinical presentation, and paraneoplastic syndromes
 
@@ -83,7 +83,7 @@ SCLC classically causes **syndrome of inappropriate antidiuretic hormone secreti
 
 Squamous cell carcinoma causes humoral hypercalcemia via **parathyroid hormone–related peptide (PTHrP)**. Hypertrophic pulmonary osteoarthropathy causes periostitis and clubbing in 1%–10%, predominantly with adenocarcinoma. Hypercoagulability also commonly causes venous thromboembolism (VTE) in advanced lung cancer.
 
-<p class="section-sources">Sources: <a href="?chapter=91#p1422">Hazzard pp. 1422–1424</a>, <a href="?chapter=91#p1431">1431</a>; Harrison 22e pp. 616, 619, 3627–3628</p>
+<p class="section-sources">Sources: <a href="?chapter=91#p1422">Hazzard pp. 1422–1424</a>, <a href="?chapter=91#p1431">1431</a></p>
 
 ## Diagnostic evaluation, staging, and molecular markers
 
@@ -140,7 +140,7 @@ Standard multigene **next-generation sequencing (NGS)** guides advanced NSCLC th
 
 > Current practice (not the book): Comprehensive NGS guides approved therapies for *KRAS* G12C, *ERBB2* (*HER2*), and *EGFR* exon 20 insertions. *EGFR*, *ALK*, and PD-L1 testing is also essential in stage IB–III disease.
 
-<p class="section-sources">Sources: <a href="?chapter=91#p1423">Hazzard pp. 1423</a>–<a href="?chapter=91#p1425">1425</a>; Harrison 22e pp. 620–622, 624; <a href="https://www.nice.org.uk/guidance/ng122/chapter/Diagnosis-and-staging">NICE NG122</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/36764316/">CodeBreaK 200</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40783289/">KRYSTAL-12</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/37694347/">DESTINY-Lung02</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/37870976/">PAPILLON</a></p>
+<p class="section-sources">Sources: <a href="?chapter=91#p1423">Hazzard pp. 1423</a>–<a href="?chapter=91#p1425">1425</a></p>
 
 ## Non–small-cell lung cancer: early-stage and stage III management
 
@@ -185,7 +185,7 @@ In **PACIFIC** (*n* = 713), consolidation durvalumab (10 mg/kg every 2 weeks × 
 
 > Current practice (not the book): Five-year PACIFIC OS with durvalumab is 47.5 vs 29.1 months (42.9% vs 33.4%). In unresectable *EGFR*-mutated stage III disease, consolidation osimertinib prolongs PFS (LAURA: 39.1 vs 5.6 months, HR 0.16).
 
-<p class="section-sources">Sources: <a href="?chapter=91#p1425">Hazzard pp. 1425–1427</a>; Harrison 22e pp. 623–624; <a href="https://pubmed.ncbi.nlm.nih.gov/34919827/">Lung ART</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/36780674/">CALGB 140503</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40454642/">CheckMate 816</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/39288781/">KEYNOTE-671</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/37272535/">ADAURA</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/38598794/">ALINA</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/35108059/">PACIFIC 5-year</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/38828946/">LAURA</a></p>
+<p class="section-sources">Sources: <a href="?chapter=91#p1425">Hazzard pp. 1425–1427</a></p>
 
 ## Metastatic non–small-cell lung cancer: targeted therapy, immunotherapy, and chemotherapy
 
@@ -251,7 +251,7 @@ Age alone is not a contraindication to systemic therapy. Fit older adults benefi
 
 Maintenance pemetrexed (PARAMOUNT, 17% `>70` years) reduced progression in older adults (HR 0.35) without an OS gain. Second-line **ramucirumab** blocks vascular endothelial growth factor receptor 2 (VEGFR-2). Adding ramucirumab to docetaxel showed no OS benefit at age `≥70` years (HR 0.96 vs 0.74 in `<70`). Second-line nivolumab, pembrolizumab, or atezolizumab all outperform docetaxel when no first-line ICI was given.
 
-<p class="section-sources">Sources: <a href="?chapter=91#p1427">Hazzard pp. 1427–1431</a>; Harrison 22e pp. 628–629; <a href="https://pubmed.ncbi.nlm.nih.gov/41104938/">FLAURA2</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40923797/">MARIPOSA</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/37870976/">PAPILLON</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/36764316/">CodeBreaK 200</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40783289/">KRYSTAL-12</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/37694347/">DESTINY-Lung02</a></p>
+<p class="section-sources">Sources: <a href="?chapter=91#p1427">Hazzard pp. 1427–1431</a></p>
 
 ## Small-cell lung cancer
 
@@ -281,7 +281,7 @@ Sensitive relapse (`>3 months`) retains good responsiveness to **platinum plus e
 
 > Current practice (not the book): After platinum progression, the DLL3-directed T-cell engager tarlatamab prolongs OS over chemotherapy (DeLLphi-304: 13.6 vs 8.3 months, HR 0.60). It causes fewer grade ≥3 AEs, requiring cycle-1 cytokine-release syndrome monitoring.
 
-<p class="section-sources">Sources: <a href="?chapter=91#p1423">Hazzard pp. 1423</a>, <a href="?chapter=91#p1431">1431–1432</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/39268857/">ADRIATIC</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40454646/">DeLLphi-304</a></p>
+<p class="section-sources">Sources: <a href="?chapter=91#p1423">Hazzard pp. 1423</a>, <a href="?chapter=91#p1431">1431–1432</a></p>
 
 ## Palliative care, supportive care, and geriatric assessment
 
@@ -324,7 +324,7 @@ The phase III ESOGIA trial (Elderly Selection on Geriatric Index Assessment) stu
 
 > Current practice (not the book): American Society of Clinical Oncology (ASCO) advises CGA-guided management for adults aged ≥65 years starting systemic therapy. ASCO also recommends early interdisciplinary palliative care for advanced malignancies.
 
-<p class="section-sources">Sources: <a href="?chapter=91#p1432">Hazzard pp. 1432–1433</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/37459573/">ASCO Geriatric Assessment 2023</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/38748941/">ASCO Palliative Care 2024</a></p>
+<p class="section-sources">Sources: <a href="?chapter=91#p1432">Hazzard pp. 1432–1433</a></p>
 
 ## Book quirks
 

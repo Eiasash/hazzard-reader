@@ -17,7 +17,7 @@ DSM-5 requires three elements: disturbed **attention and awareness**, **acute on
 
 Highest rates: ICU, surgical wards, nursing homes, postacute rehab, and end of life. Delirium is functional acute brain failure: **EEG shows generalized alpha slowing** without a diagnostic structural lesion on CT/MRI; mechanism features **high dopamine and low acetylcholine** (variable serotonin) plus neuroinflammation and HPA hypercortisolism.
 
-<p class="section-sources">Sources: <a href="?chapter=58#p879">Hazzard p. 879–881</a> · <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter2_2025.pdf">Brookdale Statistical Abstract, 2025, p. 134</a></p>
+<p class="section-sources">Sources: <a href="?chapter=58#p879">Hazzard p. 879–881</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-951c823a478f4026c20d4bad,mcq-6b6488b782c2b2fe03cb2ac8,mcq-729fbafd5c19ea7d160566e7,mcq-5f192d8d33ffd433758e1fc3,mcq-d764e07a9fdb51c47a768144">Asked 5x · 2026, 2025, 2024, 2022</a></p>
 
 ## Causes, culprit drugs, and the dementia interface
@@ -82,7 +82,7 @@ Simultaneously confirm delirium, hunt life-threatening triggers, and ensure safe
 - **Delirium vs acute psychosis:** both can start acutely, but **altered level of consciousness** and **visual** hallucinations point to delirium, whereas **normal consciousness** and complex **auditory** hallucinations point to acute psychosis.
 - **Exam trap:** when uncertain between delirium and depression/psychosis, manage as **delirium first** — giving anticholinergic antidepressants worsens delirium.
 
-<p class="section-sources">Sources: <a href="?chapter=58#p880">Hazzard p. 880</a> · <a href="?chapter=58#p883">Hazzard p. 883–887</a> · <a href="?chapter=58#book-table-58-3">Table 58-3</a> · <a href="?chapter=58#book-table-58-4">Table 58-4</a> · <a href="?chapter=58#book-figure-58-2">Figure 58-2</a> · <a href="?chapter=15#p211">Ch. 15 p. 211</a> · <a href="?chapter=articles#law-card-ima-article-beers-2023">AGS Beers Criteria, 2023, Table 3</a> · <a href="https://www.nice.org.uk/guidance/cg103/chapter/Recommendations#assessment-and-diagnosis">NICE CG103, 2023</a></p>
+<p class="section-sources">Sources: <a href="?chapter=58#p880">Hazzard p. 880</a> · <a href="?chapter=58#p883">Hazzard p. 883–887</a> · <a href="?chapter=58#book-table-58-3">Table 58-3</a> · <a href="?chapter=58#book-table-58-4">Table 58-4</a> · <a href="?chapter=58#book-figure-58-2">Figure 58-2</a> · <a href="?chapter=15#p211">Ch. 15 p. 211</a> · <a href="?chapter=articles#law-card-ima-article-beers-2023">AGS Beers Criteria, 2023, Table 3</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-36c1dda6663cb9192906f6ae,mcq-dfc6865b46f8f70ea32d00cb,mcq-dbb934b7ace8c448489dcf01,mcq-e0b0fade0816cdb5edd41071,mcq-dc0464bd4d984c0b0a739fe8,mcq-db4fae1b49abb4c1cb9d0127,mcq-8c8695c6e0e9292f086c2501,mcq-179fc62f1a0fa33f6358d88b,mcq-598f048abb98dabbd6c59fd5,mcq-13dba157a8b968526f8555b0,mcq-ce0328117dbe2b4d9dd6b779,mcq-64427e17545bbfb4d2df9118">Asked 12x · 2026, 2025, 2024, 2021, 2020</a></p>
 
 ## Prevention and nonpharmacologic care
@@ -109,7 +109,7 @@ Reserve drugs **strictly as last resort** for severe agitation threatening safet
 
 > Current practice (not the book): APA limits antipsychotics to severe distress/harm and advises against melatonin/ramelteon; SCCM suggests dexmedetomidine over propofol for light ICU sedation.
 
-<p class="section-sources">Sources: <a href="?chapter=58#p887">Hazzard p. 887–889</a> · <a href="?chapter=58#book-figure-58-2">Figure 58-2</a> · <a href="?chapter=60#p928">Ch. 60 p. 928</a> · <a href="?chapter=60#book-table-60-8">Table 60-8</a> · APA Delirium Guideline, 2025 · SCCM PADIS Update, 2025</p>
+<p class="section-sources">Sources: <a href="?chapter=58#p887">Hazzard p. 887–889</a> · <a href="?chapter=58#book-figure-58-2">Figure 58-2</a> · <a href="?chapter=60#p928">Ch. 60 p. 928</a> · <a href="?chapter=60#book-table-60-8">Table 60-8</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-535b7272267f485ef68e8cac,mcq-6b8ad9219ef01f065f26f949,mcq-f50f078f4e52cacdf4dd1730,mcq-274382e2c38144a8f8c22a15">Asked 4x · 2026, 2024</a></p>
 
 ## Special settings, capacity, and end-of-life care
@@ -121,7 +121,7 @@ Reserve drugs **strictly as last resort** for severe agitation threatening safet
 
 > Current practice (not the book): A palliative trial favored placebo over haloperidol (mortality HR 1.73) and risperidone; EAPC prefers midazolam first-line (halve starting dose >60 yr).
 
-<p class="section-sources">Sources: <a href="?chapter=58#p880">Hazzard p. 880</a> · <a href="?chapter=58#p889">Hazzard p. 889–890</a> · <a href="https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2588810">Agar et al. 2017</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/">AGS Beers Criteria, 2023</a> · EAPC Palliative Sedation Framework, 2024</p>
+<p class="section-sources">Sources: <a href="?chapter=58#p880">Hazzard p. 880</a> · <a href="?chapter=58#p889">Hazzard p. 889–890</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-eccca84830066af8dba63fda,mcq-72a9aa156cbc5b8eae1840a9,mcq-48b3e914fdc09c76a0914ec8">Asked 3x · 2026, 2025, 2022</a></p>
 
 ## Book quirks

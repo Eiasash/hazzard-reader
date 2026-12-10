@@ -40,8 +40,6 @@ High-impact chronic pain is defined as chronic pain that limits life or work act
 
 ![Table 68-1](hazzard8e_ch68_table68-1_p1056.webp)
 
-> *Table 68-1 — Complexities of pain and aging (printed p. 1056).*
-
 prevalence among older adults (11% for 65 to 84-year-old adults and 16% for ≥85-year-old adults).
 
 ## Pathophysiology Of Chronic Pain
@@ -49,8 +47,6 @@ prevalence among older adults (11% for 65 to 84-year-old adults and 16% for ≥8
 In a normal response to tissue injury with a noxious stimulus, the body will respond by activating immune cells, such as macrophages, leukocytes, and mast cells, that release proinflammatory mediators. These proinflammatory mediators include bradykinin, histamine, tumor necrosis factor, interleukin-1β, and interleukin-6, all of which promote the release of substance P and calcitonin gene-related peptide from nerve endings to ultimately activate spinal pathways that cause pain. These pain signals occur in response to the initial inflammation to help “teach” a person to avoid further injuring the damaged tissue during the healing process. In acute pain, healing occurs over the ensuing days to weeks, leading to resolution of inflammation and pain signals in the body. Contrarily, in patients with chronic pain, the nervous system will continue to send signals for pain even after the initial injury has subsided. The pathophysiology of chronic pain revolves around this concept of central plasticity of the brain (“neuroplasticity”) in which neural connections are rewired and sensitivity to stimuli changes in response to an initial injury.
 
 ![Table 68-2](hazzard8e_ch68_table68-2_p1056.webp)
-
-> *Table 68-2 — Updated chronic pain classifications (printed p. 1056).*
 
 Neurological changes associated with chronic pain include hyperalgesia, allodynia, and the spread of pain. Hyperalgesia is defined as an increased sensitivity to painful stimuli, such as an exaggerated pain response to a gentle pinprick, scratch, or heat. Hyperalgesia occurs when the threshold of local nociceptors in the tissue is lowered, which increases the excitability of nociceptor neurons and pain pathways. Similarly, the receptive field of activation of these nociceptors can spread, leading to the spread of pain to adjacent, noninjured areas. Hyperalgesia and spread of pain is caused by a process known as peripheral sensitization, in which inflammation causes release of chemical mediators like histamine and bradykinin that influence the threshold and field of activation of nociceptors in the peripheral tissues. Central sensitization refers to the maladaptive plasticity within the central nervous system. This maladaptivity leads to an increase in the synaptic strength of pain pathways, with a reduction in pain inhibitory pathways, which ultimately lead to increased pain processing in the brain. Subsequently, allodynia may ensue: nonpainful touch stimuli activate mechanoreceptor neurons that have been rewired to stimulate pain pathways. Patients may also report their pain being triggered by a cool breeze against the painful area or the weight of their clothing or bedsheets brushing against the area.
 
@@ -108,8 +104,6 @@ Age-related organ dysfunction poses significant challenges for nonopioid and opi
 
 ![Table 68-3](hazzard8e_ch68_table68-3_p1059.webp)
 
-> *Table 68-3 (p. 1059).*
-
 and intestinal motility lead to altered absorption of certain medications. Aging is also associated with increased body fat and decreased lean body mass, total body water, and serum albumin—all of which affect the distribution of drugs throughout the body. Circulating albumin and other proteins bind analgesic medications, such as nonsteroidal anti-inflammatory drugs (NSAIDs) and tricyclic antidepressants (TCAs). More unbound drug can lead to increased toxicity and drug–drug interactions.
 
 In addition, alterations in hepatic and renal function in older adults can affect drug metabolism and elimination. Hepatic blood volume and blood flow decrease with age. Similarly, increasing age is associated with decreased renal blood flow and glomerular filtration rate, which may lead to increased serum concentrations of renally cleared medications and their metabolites. The resultant decline in hepatic and renal function may lead to increased risk for adverse medication events and drug–drug interactions secondary to elevated serum parent drug and metabolite concentrations.
@@ -118,15 +112,11 @@ Lastly, changes in the pulmonary systems such as decreased elasticity of the lun
 
 ![Table 68-4](hazzard8e_ch68_table68-4_p1059.webp)
 
-> *Table 68-4 — Multidimensional pain scales for pain measurement (printed p. 1059).*
-
 > Current practice (not the book): The [Brief Pain Inventory short form](https://www.mdanderson.org/research/departments-labs-institutes/departments-divisions/symptom-research/symptom-assessment-tools/brief-pain-inventory.html) rates pain intensity from 0 to 10 ([Reed et al., J Pain, 2024](https://pubmed.ncbi.nlm.nih.gov/37544394/)). [WOMAC 3.1](https://womac.com/womac/) asks 24 questions about pain, stiffness and physical function.
 
 <a id="p1060"></a>**[p. 1060]**
 
 ![Table 68-5](hazzard8e_ch68_table68-5_p1060.webp)
-
-> *Table 68-5 — Physiological changes associated with aging (printed p. 1060).*
 
 rigidity may lead to an increase in respiratory complications such as respiratory depression, which is of paramount importance when prescribing and dosing opioid medications.
 
@@ -151,8 +141,6 @@ Despite the number of different opioid medications, they generally possess simil
 ![Table 68-6](hazzard8e_ch68_table68-6_p1061.webp)
 
 > *[sic — Table 68-6 prints “May act as an antidepressant at the kappa receptor”; the buprenorphine label describes an antagonist at the kappa-opioid receptors.]* [Butrans prescribing information, section 12.1](https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=butrans).
-
-> *Table 68-6 (p. 1061).*
 
 A consideration in the use of opioids in managing chronic pain is the risk for development of opioid-induced hyperalgesia. Opioid-induced hyperalgesia refers to a state of nociceptive sensitization in which patients taking opioids for the treatment of pain develop hyperalgesia, or increased sensitivity to painful stimuli. The mechanism of opioid-induced hyperalgesia is not entirely clear, but is thought to be due to neuroplastic changes in the peripheral and central nervous system that lead to sensitization of pronociceptive pathways. While all patients receiving opioids are at risk for opioid-induced hyperalgesia, groups with increased risk include patients with a history of opioid use disorder, chronic pain patients receiving opioids, and patients on high doses of potent opioids. Clinical signs of opioid-induced hyperalgesia include lack of effectiveness of opioids in the absence of disease progression, which may be difficult to distinguish from opioid tolerance. However, in contrast to patients with opioid tolerance, patients with opioid-induced hyperalgesia will often show increased levels of pain with increased doses of opioids. Patients may also report symptoms such as diffuse allodynia beyond the region of the original pain. Management of patients with opioid-induced hyperalgesia includes attempting to gradually reduce or eliminate the opioid and evaluate symptoms. Combination therapy with nonopioid analgesics, opioids with unique properties such as buprenorphine, or NMDA receptor antagonists may prove to be more effective in patients with opioid-induced hyperalgesia.
 
@@ -192,8 +180,6 @@ In addition to opioids analgesics, a number of other medications may be helpful 
 
 > *[sic — Table 68-7's ketorolac doses are the under-65 injection maximum (120 mg/day) and an oral 60 mg/day; the US labels limit oral ketorolac to 40 mg/day, injection to 60 mg/day at age 65 or older, and combined use to 5 days.]* [Ketorolac tromethamine prescribing information](https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=ketorolac+tromethamine).
 
-> *Table 68-7 (p. 1063).*
-
 <span id="ch68-renal-neuropathy" data-reader-metadata="exam"></span>
 
 ![Table 68-8](hazzard8e_ch68_table68-8_p1063.webp)
@@ -202,13 +188,9 @@ In addition to opioids analgesics, a number of other medications may be helpful 
 
 > Current practice (not the book): the 2023 AGS Beers Criteria advise avoiding baclofen when eGFR is below 60 mL/min because of encephalopathy requiring hospitalization (Table 6). [AGS Beers Criteria, 2023](https://doi.org/10.1111/jgs.18372).
 
-> *Table 68-8 (p. 1063).*
-
 <a id="p1064"></a>**[p. 1064]**
 
 ![Table 68-8](hazzard8e_ch68_table68-8_p1064.webp)
-
-> *Table 68-8 (p. 1064).*
 
 management of chronic pain. These medications are often categorized as being “adjuvant” or “co-analgesics,” as their initial indication was for conditions other than pain, such as depression or seizures; however, many of these medications can be used as a first-line treatment option for specific chronic pain conditions.
 

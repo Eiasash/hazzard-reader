@@ -34,7 +34,7 @@ Spontaneous "tip-of-the-tongue" word finding and semantic (category) fluency dec
 
 Age-related dopamine loss and periventricular white matter changes slow reaction time and **psychomotor speed**. This slowing affects real-world tasks such as driving. Unlike dementia, age-related word-finding pauses improve markedly with cues. Impaired syntax or pronounced attentional failure is never normal aging.
 
-<p class="section-sources">Sources: <a href="?chapter=57#p853">Hazzard p. 853–856</a>, <a href="?chapter=57#p867">p. 867</a>; Harrison 22e p. 194.</p>
+<p class="section-sources">Sources: <a href="?chapter=57#p853">Hazzard p. 853–856</a>, <a href="?chapter=57#p867">p. 867</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-8e48e83c0431ef1068a73da5,mcq-2c222ff05e233d6a6fe09f61,mcq-de043ba5e122226b81f19afc">Asked 3x · 2026, 2024, 2020</a></p>
 
 ## Common medical conditions, mood, medications, and delirium
@@ -126,7 +126,7 @@ Check B vitamins, diabetes, CKD, COPD, and sleep apnea (p. 860)
 Persistent functional decline after acute medical care: evaluate for dementia (p. 862)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=57#p856">Hazzard p. 856–862</a>; Lancet Commission (2024); SPRINT MIND (Harrison 22e p. 3489); <a href="https://www.nice.org.uk/guidance/ng97/chapter/Recommendations">NICE NG97 (2018)</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=57#p856">Hazzard p. 856–862</a></p>
 
 ## Alzheimer disease and mild cognitive impairment
 
@@ -206,7 +206,7 @@ Annual MCI conversion to AD (up to) | 15% | p. 869
 General population annual conversion (up to) | 2% | p. 869
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=57#p862">Hazzard p. 862–870</a>; <a href="?chapter=59#p906">Ch. 59 p. 906</a>; Harrison 22e p. 195, 3475–3481; Alzheimer's Association Workgroup (Jack et al. 2024); <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_28_53152626.pdf">Israel Ministry of Health (MoH) donanemab label</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=57#p862">Hazzard p. 862–870</a>; <a href="?chapter=59#p906">Ch. 59 p. 906</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7b2b812163373e9d00543031">Asked 1x · 2020</a></p>
 
 ## Parkinson disease dementia and dementia with Lewy bodies
@@ -260,7 +260,7 @@ Palliative care remains underused in advanced Lewy body dementias. Comprehensive
 - Occupational therapy
 - Caregiver education
 
-<p class="section-sources">Sources: <a href="?chapter=57#p863">Hazzard p. 863</a>, <a href="?chapter=57#p870">p. 870–872</a>; <a href="?chapter=61#p948">Ch. 61 p. 948</a>; DLB Consortium Fourth Consensus Report (McKeith et al. 2017); Harrison 22e p. 3491, 3506.</p>
+<p class="section-sources">Sources: <a href="?chapter=57#p863">Hazzard p. 863</a>, <a href="?chapter=57#p870">p. 870–872</a>; <a href="?chapter=61#p948">Ch. 61 p. 948</a>; DLB Consortium Fourth Consensus Report (McKeith et al. 2017).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-d6cc2532e17ec18447c17651">Asked 1x · 2025</a></p>
 
 ## Vascular cognitive impairment and mixed dementia
@@ -295,7 +295,7 @@ Mixed AD and VaD pathology affects **20% to 40%** of dementia patients, amplifyi
 - Caregiver support
 - Advance end-of-life planning
 
-<p class="section-sources">Sources: <a href="?chapter=57#p863">Hazzard p. 863</a>, <a href="?chapter=57#p872">p. 872–873</a>; VasCog-2-WSO Criteria (Sachdev et al. 2025); Harrison 22e p. 3491.</p>
+<p class="section-sources">Sources: <a href="?chapter=57#p863">Hazzard p. 863</a>, <a href="?chapter=57#p872">p. 872–873</a></p>
 
 ## Frontotemporal lobar degeneration, SNAP, and LATE
 
@@ -353,7 +353,7 @@ yes: Behavioral-variant FTD: disinhibition, apathy, lost empathy, compulsions, a
 no: Classify language or movement FTLD syndrome: isolated early language loss is PPA — labored agrammatic PNFA (tau), lost word meaning semantic dementia (TDP-43), or word-finding pauses + poor sentence repetition + intact single words logopenic PPA; early falls + vertical gaze palsy suggests PSP; asymmetric apraxia + alien limb suggests CBS (pp. 873–874)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=57#p864">Hazzard p. 864–865</a>, <a href="?chapter=57#p873">p. 873–875</a>; <a href="?chapter=63#p982">Ch. 63 p. 982</a>, <a href="?chapter=63#p987">p. 987</a>, <a href="?chapter=63#p990">p. 990</a>; Harrison 22e p. 194, 3486–3488; Rascovsky et al. (2011); Gorno-Tempini et al. (2011); Nelson et al. (2019).</p>
+<p class="section-sources">Sources: <a href="?chapter=57#p864">Hazzard p. 864–865</a>, <a href="?chapter=57#p873">p. 873–875</a>; <a href="?chapter=63#p982">Ch. 63 p. 982</a>, <a href="?chapter=63#p987">p. 987</a>, <a href="?chapter=63#p990">p. 990</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2123175e42ed252688cfa361,mcq-bdc90ebe3c1c31ceaf06284d,mcq-84574748534649bfe7575675,mcq-6e959b7192d8e122edb0cdea">Asked 4x · 2025, 2024, 2023</a></p>
 
 ## Alcohol-related, prion, hydrocephalus, and infectious dementias
@@ -410,7 +410,7 @@ Gait improvement at 5 years | 39% | p. 876
 Cognitive test gain at 5 years (under 10%) | 10% | p. 876
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=57#p865">Hazzard p. 865–866</a>, <a href="?chapter=57#p875">p. 875–877</a>; Harrison 22e p. 1432, 1434, 3483, 3525–3532; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12682072/">Placebo-Controlled Effectiveness in Idiopathic NPH Shunting (PENS) trial (New England Journal of Medicine [NEJM] 2025)</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=57#p865">Hazzard p. 865–866</a>, <a href="?chapter=57#p875">p. 875–877</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2a3ea14e94c9dbd28fcf1c08,mcq-fd46d1f8dfade18bbb3c4376,mcq-d916d6ad3dc4260447e9cfc6,mcq-4f1b671f9d13f1ba7f55b9b9">Asked 4x · 2025, 2024, 2023, 2020</a></p>
 
 ## Book quirks

@@ -72,8 +72,6 @@ Depending on the place of acquisition, pneumonia is classified as either CAP or 
 
 **Table 105-1 — Specific risk factors for hospital-acquired pneumonia**
 
-> *Table 105-1 (p. 1681).*
-
 <a id="p1682"></a>**[p. 1682]**
 
 Health care–associated pneumonia (HCAP) can be defined as pneumonia that occurs in patients who meet one of the following criteria: (1) hospitalization for 2 days or more in the preceding 90 days; (2) residence in a nursing home or extended care facility; (3) home infusion therapy (including antibiotics); (4) chronic dialysis within 30 days; (5) home wound care; or (6) family member with multidrug-resistant pathogen. However, this concept is currently under some scrutiny. Evidence provided by two large retrospective observational studies that included patients from the United States showed that those who met one of these criteria had a higher prevalence of pneumonia caused by MRSA or resistant GNB, such as Ps. These results have not been confirmed in studies carried out in European countries. Further, it has been documented that up to 50% of patients with pneumonia attending the emergency department may met criteria for HCAP and only 10% to 30% of these patients have infections caused by resistant bacteria. Therefore, the use of such criteria with high sensitivity and limited specificity may lead to excessive utilization of broad spectrum antimicrobials, unnecessary costs and an increased prevalence of resistant bacteria. Finally, the concept of HCAP does not take into account the severity of the disease, and it is well known that resistant bacteria appear most frequently in patients with severe disease. In conclusion, though widely employed and specifically identified in many guidelines, the HCAP concept lacks the necessary precision to identify a profile of patients at risk of infection by resistant organisms, and therefore an etiologic approach is recommended by many authors based on individual risk factors for infection caused by resistant organisms and severity of disease.
@@ -89,8 +87,6 @@ Colonization of the oropharynx may favor pneumonia due to unusual microorganisms
 ![Table 105-2](hazzard8e_ch105_table105-2_p1682.webp)
 
 **Table 105-2 — Risk factors for infection by less common pathogens**
-
-> *Table 105-2 (p. 1682).*
 
 <a id="p1683"></a>**[p. 1683]**
 
@@ -109,8 +105,6 @@ Viral etiologies are increasingly recognized with wider utilization of PCR-based
 ![Table 105-3](hazzard8e_ch105_table105-3_p1683.webp)
 
 **Table 105-3 — Clinical and epidemiologic conditions related to specific pathogens**
-
-> *Table 105-3 (p. 1683).*
 
 COPD, chronic obstructive pulmonary disease.
 
@@ -178,15 +172,11 @@ predicting hospital mortality and/or the need for mechanical ventilation or inot
 
 **Table 105-4 — Prognostic scales: CURB-65**
 
-> *Table 105-4 (p. 1686).*
-
 The detection of frailty and vulnerability by screening scales, such as Identification of Seniors at Risk (ISAR) or Triage Risk Screening Tool (TRST), or comprehensive geriatric assessment is particularly valuable to predict short-term adverse outcomes and decision making about diagnostic and therapeutic procedures and the most appropriate site of care.
 
 ![Table 105-5](hazzard8e_ch105_table105-5_p1686.webp)
 
 **Table 105-5 — Prognostic scales: severity of community-acquired pneumonia (SCAP)**
-
-> *Table 105-5 (p. 1686).*
 
 There are other independent and dynamic factors that influence prognosis regarding the infection itself and
 
@@ -198,8 +188,6 @@ the systemic inflammatory response. Therefore, the probability of bacteremia, th
 
 **Table 105-6 — Prognostic scales: SMART-COP**
 
-> *Table 105-6 (p. 1687).*
-
 ## Site Of Care
 
 Clinical guidelines recommend the use of prognostic scales, mainly PSI and CURB-65, for admission decision making. Patients with PSI greater than or equal to III or CURB-65 greater than or equal to 2 meet criteria for hospital admission. The SCAP, SMART-COP, or ATS/IDSA scales can be helpful when deciding on ICU admission. In addition, other issues should be considered regarding site of care such as functional, cognitive, and social factors that may affect the final location.
@@ -207,8 +195,6 @@ Clinical guidelines recommend the use of prognostic scales, mainly PSI and CURB-
 ![Table 105-7](hazzard8e_ch105_table105-7_p1687.webp)
 
 **Table 105-7 — Prognostic scales: ATS/IDSA**
-
-> *Table 105-7 (p. 1687).*
 
 ## Alternatives To Conventional Hospitalization
 
@@ -234,21 +220,15 @@ monitoring of clinical, functional, and cognitive areas and interventions to res
 
 **Table 105-8 — Treatment of community-acquired pneumonia in older adults**
 
-> *Table 105-8 (p. 1688).*
-
 ![Table 105-9](hazzard8e_ch105_table105-9_p1688.webp)
 
 **Table 105-9 — Directed antibiotic treatment in pneumonia for specific pathogens**
-
-> *Table 105-9 (p. 1688).*
 
 > Current practice (not the book): for ESBL-producing Enterobacterales outside the urinary tract a carbapenem is preferred (ertapenem, meropenem or imipenem; meropenem or imipenem in critical illness or hypoalbuminemia), and piperacillin-tazobactam and cefepime are not suggested even when the isolate tests susceptible; for P. aeruginosa that tests susceptible, a non-carbapenem β-lactam (aztreonam, cefepime, ceftazidime or piperacillin-tazobactam) or a fluoroquinolone is favoured over a carbapenem, and in bacteremia most recent observational studies find one active β-lactam as efficacious as a combination (Harrison 22e, p1309) — [IDSA guidance on antimicrobial-resistant gram-negative infections, 2026](https://www.idsociety.org/practice-guideline/amr-guidance/).
 
 ![Table 105-10](hazzard8e_ch105_table105-10_p1688.webp)
 
 **Table 105-10 — Empirical antibiotic treatment for hospital-acquired pneumonia (HAP)**
-
-> *Table 105-10 (p. 1688).*
 
 In moderate-severe frailty, the invasive diagnostic and therapeutic procedures depend on individual goals and the site of care. Furthermore, these patients usually have severe
 
@@ -259,8 +239,6 @@ comorbidity and polypharmacy, making them more vulnerable to the occurrence of a
 ![Table 105-11](hazzard8e_ch105_table105-11_p1689.webp)
 
 **Table 105-11 — Dosage of the main antibiotics used in pneumonia**
-
-> *Table 105-11 (p. 1689).*
 
 IM, intramuscular; IV, intravenous; PO, oral.
 
@@ -435,8 +413,6 @@ Treatment is usually based on the administration of isoniazid for 9 months, unle
 ![Table 105-12](hazzard8e_ch105_table105-12_p1695.webp)
 
 **Table 105-12 — Treatment of pulmonary tuberculosis**
-
-> *Table 105-12 (p. 1695).*
 
 > **[sic]** Printed table discrepancies: the continuation-phase header prints “(6 MONTHS)” whereas p1694 text gives at least 4 additional months (6 months total); pyrazinamide weight bands print “40–55 kg” and “46–75 kg” (overlapping 46–55 kg) and ethambutol starts at “50–55 kg” (footnote 1 uses 40–55 kg and 56–75 kg); and the rifampin comment prints “two non-nucleoside reverse transcriptase inhibitors with efavirenz or raltegravir” (efavirenz is itself an NNRTI; nucleoside reverse transcriptase inhibitors are meant).
 

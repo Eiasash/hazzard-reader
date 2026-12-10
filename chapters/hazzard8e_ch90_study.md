@@ -34,7 +34,7 @@ Evidence remains inconsistent for dietary, hormonal, inflammatory, infectious, a
 - **Infection and inflammation:** Chronic prostatitis carried a relative risk of 1.6 across 11 studies. Sexually transmitted infections and more sexual partners also raise risk.
 - **Unlinked factors:** Neither serum testosterone levels nor benign prostatic hypertrophy (BPH) shows a consistent link.
 
-<p class="section-sources">Sources: <a href="?chapter=90#p1409">Hazzard p. 1409–1412</a>; Harrison 22e, p. 695.</p>
+<p class="section-sources">Sources: <a href="?chapter=90#p1409">Hazzard p. 1409–1412</a></p>
 
 ## Prevention
 
@@ -46,7 +46,7 @@ Regulators warn against using 5-alpha-reductase inhibitors for prevention. In PC
 
 The Selenium and Vitamin E Cancer Prevention Trial (SELECT) tested selenium and vitamin E in healthy men. Investigators stopped the trial early in 2008 after interim analysis showed no benefit, alone or combined. By 2011, extended follow-up showed significantly more prostate cancers with vitamin E alone than with placebo.
 
-<p class="section-sources">Sources: <a href="?chapter=90#p1409">Hazzard p. 1409–1411</a>; Harrison 22e, p. 696; Finasteride (Proscar) prescribing information, 2026.</p>
+<p class="section-sources">Sources: <a href="?chapter=90#p1409">Hazzard p. 1409–1411</a></p>
 
 ## Presentation and screening trials
 
@@ -68,7 +68,7 @@ At 23 years in ages 55 to 69, ERSPC mortality fell 13% (rate ratio 0.87). This p
 
 Stopping screening at age 69 instead of 74 was modeled to cut lives saved by 27%. At the same time, stopping at 69 halves overdiagnosis. Systematic screening also causes less overdiagnosis and lower cancer mortality than opportunistic testing.
 
-<p class="section-sources">Sources: <a href="?chapter=90#p1411">Hazzard p. 1411</a>; Harrison 22e, p. 696; <a href="https://pubmed.ncbi.nlm.nih.gov/30288918/">PLCO extended follow-up, 2019</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/41160819/">ERSPC 23-year follow-up, 2025</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=90#p1411">Hazzard p. 1411</a></p>
 
 ## Screening recommendations
 
@@ -91,7 +91,7 @@ Screening age limits never apply to symptomatic patients. Order a prompt PSA tes
 - New neurologic signs
 - An abnormal prostate examination
 
-<p class="section-sources">Sources: <a href="?chapter=90#p1411">Hazzard p. 1411–1412</a>, <a href="?chapter=90#p1416">p. 1416</a>; <a href="https://www.gov.il/BlobFolder/reports/prostate-cancer-2024/he/files_publications_units_ICDC_prostate-cancer-2024.pdf#page=3">Israel MoH</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11060750/">AUA/SUO Guideline, 2023</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/41744286/">AUA/SUO Amendment, 2026</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=90#p1411">Hazzard p. 1411–1412</a>, <a href="?chapter=90#p1416">p. 1416</a></p>
 
 ## PSA, biopsy and Gleason grading
 
@@ -122,7 +122,7 @@ An abnormal PSA or DRE leads to a transrectal or transperineal ultrasound-guided
 - **Indolent vs high-grade ladder:** **Group 1** = Gleason ≤6 (lowest score reported today is 6, never 2–5); **Group 4** = Gleason 8; **Group 5** = Gleason 9–10.
 - **Critical exam split (Gleason 7):** **Group 2 (3 + 4 = 7)** has a much better prognosis than **Group 3 (4 + 3 = 7)** because the **first (primary) pattern** drives prognosis.
 
-<p class="section-sources">Sources: <a href="?chapter=90#p1412">Hazzard p. 1412–1413</a>; Harrison 22e, pp. 696–698.</p>
+<p class="section-sources">Sources: <a href="?chapter=90#p1412">Hazzard p. 1412–1413</a></p>
 
 ## Risk groups, staging and the management pathway
 
@@ -166,7 +166,7 @@ yes: Prefer active surveillance (scheduled PSA, DRE, and repeat biopsy for curat
 no: Intermediate- to very-high-risk disease, stage appropriately and treat with RP (life expectancy >10 y) or EBRT plus ADT (4 to 6 mo intermediate, 2 to 3 y high risk); consider watchful waiting in asymptomatic high-risk men only if life expectancy ≤5 y (p. 1414)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=90#p1412">Hazzard p. 1412–1416</a>; <a href="https://www.auanet.org/documents/Guidelines/PDF/Localized%20Prostate%20Cancer%20Guideline.pdf">AUA/ASTRO Localized Prostate Cancer Guideline, 2022</a>; Harrison 22e, pp. 698–699.</p>
+<p class="section-sources">Sources: <a href="?chapter=90#p1412">Hazzard p. 1412–1416</a></p>
 
 ## Observation: watchful waiting and active surveillance
 
@@ -187,7 +187,7 @@ For active surveillance, Hazzard describes PSA checks every 3 months, DRE every 
 
 > Current practice (not the book): Active surveillance is preferred for low-risk disease. Check PSA at most every 6 months, DRE every 1 to 2 years, and use mpMRI for periodic biopsies.
 
-<p class="section-sources">Sources: <a href="?chapter=90#p1412">Hazzard p. 1412–1414</a>; <a href="https://www.auanet.org/documents/Guidelines/PDF/Localized%20Prostate%20Cancer%20Guideline.pdf">AUA/ASTRO Localized Prostate Cancer Guideline, 2022</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=90#p1412">Hazzard p. 1412–1414</a></p>
 
 ## Local therapy: prostatectomy, radiation and brachytherapy
 
@@ -225,7 +225,7 @@ No definitive randomized trials prove one local modality superior. A 2991-patien
 | External beam radiation therapy | Daily visits for 8 to 9 weeks (conventional) | Short-term bladder irritation, rare incontinence, bowel dysfunction, delayed impotence (up to 50%) |
 | Brachytherapy | Single outpatient anesthesia procedure; prostate < 60 g | Months of urinary frequency/urgency; impotence up to 50% |
 
-<p class="section-sources">Sources: <a href="?chapter=90#p1414">Hazzard p. 1414–1415</a>; <a href="https://www.auanet.org/documents/Guidelines/PDF/Localized%20Prostate%20Cancer%20Guideline.pdf">AUA/ASTRO Localized Prostate Cancer Guideline, 2022</a>; Harrison 22e, pp. 699–700; <a href="https://pubmed.ncbi.nlm.nih.gov/37100389/">Systematic review on inflammatory bowel disease radiotherapy, 2023</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=90#p1414">Hazzard p. 1414–1415</a></p>
 
 ## Primary androgen deprivation and adjuvant therapy
 
@@ -241,7 +241,7 @@ There is no standard adjuvant chemotherapy after local therapy. Adjuvant ADT is 
 
 After complete RP, PSA should become undetectable within about 6 weeks. A persistently detectable PSA signals residual cancer. It warrants salvage EBRT, with or without ADT, or ADT alone.
 
-<p class="section-sources">Sources: <a href="?chapter=90#p1415">Hazzard p. 1415</a>; <a href="https://www.auanet.org/documents/Guidelines/PDF/Localized%20Prostate%20Cancer%20Guideline.pdf">AUA/ASTRO Localized Prostate Cancer Guideline, 2022</a>; EAU Prostate Cancer Guideline, 2026; Harrison 22e, p. 696.</p>
+<p class="section-sources">Sources: <a href="?chapter=90#p1415">Hazzard p. 1415</a></p>
 
 ## After local therapy: surveillance, biochemical recurrence and salvage
 
@@ -275,7 +275,7 @@ Early salvage EBRT cures 20% to 25% of men with local recurrence after RP. Men w
 - Negative lymph nodes and seminal vesicles
 - Slow PSA kinetics
 
-<p class="section-sources">Sources: <a href="?chapter=90#p1415">Hazzard p. 1415–1416</a>; Harrison 22e, pp. 699–701.</p>
+<p class="section-sources">Sources: <a href="?chapter=90#p1415">Hazzard p. 1415–1416</a></p>
 
 ## Emergencies in advanced disease
 
@@ -294,7 +294,7 @@ yes: Start corticosteroids immediately and obtain urgent spine MRI or CT myelogr
 no: Painful weight-bearing bone scan lesion, obtain plain x-ray for impending pathologic fracture, enforce non-weight-bearing, and obtain urgent surgical and radiation consults (p. 1416)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=90#p1416">Hazzard p. 1416</a>, <a href="?chapter=90#p1418">p. 1418–1419</a>; Harrison 22e, pp. 725, 3562.</p>
+<p class="section-sources">Sources: <a href="?chapter=90#p1416">Hazzard p. 1416</a>, <a href="?chapter=90#p1418">p. 1418–1419</a></p>
 
 ## Hormonal therapy for advanced disease
 
@@ -340,7 +340,7 @@ ADT accelerates bone loss by 2% to 3% yearly at the hip and spine and raises fra
 
 > Current practice (not the book): Assess BMD and Fracture Risk Assessment Tool (FRAX). Give 1000–1200 mg/day calcium (1200 mg at 71+) and 800–1000 IU/day vitamin D. Add a bisphosphonate or denosumab 60 mg 6-monthly for high risk.
 
-<p class="section-sources">Sources: <a href="?chapter=90#p1416">Hazzard p. 1416–1418</a>; <a href="https://uroweb.org/guidelines/prostate-cancer/chapter/treatment">EAU Prostate Cancer Guideline, 2026</a>; Harrison 22e, pp. 701–702; Bone Health and Osteoporosis Foundation (BHOF) Clinician's Guide, 2022; Denosumab (Prolia) prescribing information, 2026.</p>
+<p class="section-sources">Sources: <a href="?chapter=90#p1416">Hazzard p. 1416–1418</a></p>
 
 ## Castration-resistant disease
 
@@ -366,7 +366,7 @@ Docetaxel was the first chemotherapy proven to prolong survival in CRPC and rema
 
 > Current practice (not the book): Lutetium-177 vipivotide tetraxetan prolongs survival in PSMA-positive mCRPC. PARP-inhibitor combinations (olaparib with abiraterone, or talazoparib with enzalutamide) are also approved options.
 
-<p class="section-sources">Sources: <a href="?chapter=90#p1417">Hazzard p. 1417–1418</a>; EAU Prostate Cancer Guideline, 2026; Harrison 22e, pp. 702–703, 726; Enzalutamide (Xtandi) prescribing information, 2026.</p>
+<p class="section-sources">Sources: <a href="?chapter=90#p1417">Hazzard p. 1417–1418</a></p>
 
 ## Bone-targeting agents: zoledronic acid and denosumab
 
@@ -391,7 +391,7 @@ In the Cancer and Leukemia Group B (CALGB) 90202 trial, early zoledronic acid fa
 
 > Current practice (not the book): Neither agent is safe without renal safeguards. Dose-adjust or avoid zoledronic acid below 60 or 30 mL/min. Avoid or closely supervise denosumab below 30 mL/min for fatal hypocalcemia, and reserve zoledronic acid for mCRPC.
 
-<p class="section-sources">Sources: <a href="?chapter=90#p1416">Hazzard p. 1416–1419</a>; Harrison 22e, pp. 703, 3304, 3307; <a href="https://pubmed.ncbi.nlm.nih.gov/24590644/">CALGB 90202, 2014</a>; Fizazi 2011; <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4b699dd8-d232-4bdb-88ce-9b42ed93e036">Zoledronic acid 4 mg prescribing information, 2026</a>; <a href="https://www.pi.amgen.com/united_states/xgeva/xgeva_pi.pdf">Denosumab (Xgeva) prescribing information, 2026</a>; <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=49e5afe9-a0c7-40c4-af9f-f287a80c5c88">Denosumab (Prolia) prescribing information, 2026</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=90#p1416">Hazzard p. 1416–1419</a></p>
 
 ## Pain control, palliative radiation and radioisotopes
 
@@ -401,7 +401,7 @@ Refer men with one or two severely painful sites, or neurologic compromise, for 
 
 Systemic radioisotopes palliate widespread painful bone metastases refractory to opioids or chemotherapy. The beta emitters strontium-89 and samarium-153 relieve pain without extending survival, causing significant myelosuppression and thrombocytopenia. In contrast, the alpha emitter radium-223 delivers higher energy over a shorter range. It improves pain and prolongs survival in mCRPC with fewer hematologic side effects.
 
-<p class="section-sources">Sources: <a href="?chapter=90#p1418">Hazzard p. 1418–1419</a>; Harrison 22e, p. 703.</p>
+<p class="section-sources">Sources: <a href="?chapter=90#p1418">Hazzard p. 1418–1419</a></p>
 
 ## Book quirks
 

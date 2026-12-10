@@ -114,8 +114,6 @@ The diagnosis of probable AD dementia _should not_ be applied when there is evid
 
 <sup>c</sup>Diagnostic criteria for DSM-5 “major neurocognitive disorder due to Alzheimer disease” require that one of the affected cognitive domains be memory and learning.
 
-_Data from McKhann GM, Knopman DS, Chertkow H, et al. The diagnosis of dementia due to Alzheimer’s disease: recommendations from the National Institute on Aging-Alzheimer’s Association workgroups on diagnostic guidelines for Alzheimer’s disease, Alzheimers Dement. 2011;7(3):263–269._
-
 Although some cases of younger-onset AD have strong links to the genes coding for _APP_ and presenilin 1 (_PSEN1_) and 2 (_PSEN2_) proteins, many cases of late-onset AD are seen in individuals without any clear genetic predisposition. A common polymorphism in the apolipoprotein E (_APOE_) gene is the major determinant of risk in families with late-onset AD. Of the three allelic forms (*ε*2, *ε*3, and *ε*4), AD risk is increased fourfold in individuals with at least one *ε*4 allele and 12-fold in persons with two copies of the *ε*4 allele. While *ε*4 genotype modifies an individual’s risk of the disease, by itself it is neither necessary nor sufficient for the development of AD. In the Framingham study, 55% of *ε*4 homozygote carriers, 27% of *ε*4 heterozygote carriers, and 9% of noncarriers developed AD by age 85 *[sic — in the Framingham report (Myers 1996) the 55% of ε4 homozygotes is by age 80; the 27% and 9% are by age 85]*. *APOE ε*4 genotype may contribute to AD by influencing processes related to the development of AD, including altering the rate of production, clearance, or aggregation of amyloid β-peptide and/or influencing cerebral cholesterol metabolism and inflammation.<span id="exam-mcq-4bec111cf773419535c13cb7" data-exam-ids="mcq-4bec111cf773419535c13cb7" data-reader-metadata="exam"></span>
 
 ## Vascular Risk Factors
@@ -138,8 +136,6 @@ The patient maintains preserved independence in functional abilities, although t
 The patient does **_not_** meet criteria for dementia.
 
 <sup>a</sup>DSM-5 “mild neurocognitive disorder” criteria also state that these deficits do not occur exclusively in the context of a delirium or other mental disorder (eg, major depressive disorder, schizophrenia). Identification and exclusion of other neurologic, psychiatric, and medical disorders is implied in the text of the NIA-AA MCI diagnostic criteria.
-
-_Modified with permission from Albert MS, DeKosky ST, Dickson D, et al. The diagnosis of mild cognitive impairment due to Alzheimer’s disease: recommendations from the National Institute on Aging-Alzheimer’s Association workgroups on diagnostic guidelines for Alzheimer’s disease, Alzheimers Dement. 2011;7(3):270–279._
 
 syndrome, obesity, and physical inactivity, have all been associated with a greater risk of developing AD in later life. High midlife total cholesterol and blood pressure levels are associated with a two- to nearly threefold increased risk of developing AD decades later and may convey an even greater risk than that caused by *APOE ε*4 allele. Abnormal cholesterol metabolism is related to *APOE ε*4 allele, suggesting that some of the adverse effects of this genotype on AD risk may be partially mediated through lipoprotein dysregulation. In a community-based cohort study, higher glucose levels were associated with an increased risk of dementia in populations both with and without diabetes mellitus. Metabolic syndrome is also associated with increased risk for AD, although this cluster of risk factors is more consistently related to greater risk of vascular dementia. Midlife obesity (RR 1.60, 95% CI 1.34–1.92) and physical inactivity (RR 1.82, 95% CI 1.19–2.78) are interrelated and both independently increase the risk for developing AD in late life. With more than 35% of current US adults meeting criteria for obesity, there is concern that this risk factor could further accelerate projected increases in AD incidence rates over the coming decades.<span id="exam-mcq-2a6291bad9a3b4e07c81b32e" data-exam-ids="mcq-2a6291bad9a3b4e07c81b32e" data-reader-metadata="exam"></span>
 
@@ -345,8 +341,6 @@ _(Continued)_
 
 **Table 59-4 — Differential diagnosis for Alzheimer disease**
 
-> *Table 59-4 (p. 903).*
-
 <a id="p904"></a>**[p. 904]**
 
 ![Figure 59-3](hazzard8e_ch59_figure59-3.webp)
@@ -504,19 +498,17 @@ In addition to targeting β-amyloid pathways, novel research is focusing on the 
 
 ![Table 59-7](hazzard8e_ch59_table59-7_p912.webp)
 
-> *Table 59-7 — FDA-approved medications for the treatment of Alzheimer disease, printed p. 912.*<span id="exam-mcq-dfce84d3a202c484afe8b6bc" data-exam-ids="mcq-dfce84d3a202c484afe8b6bc" data-exam-read-page="912" data-reader-metadata="exam"></span><span id="exam-mcq-987cf6b109f3fe9f8d976b83" data-exam-ids="mcq-987cf6b109f3fe9f8d976b83" data-reader-metadata="exam"></span>
+<span id="exam-mcq-dfce84d3a202c484afe8b6bc" data-exam-ids="mcq-dfce84d3a202c484afe8b6bc" data-exam-read-page="912" data-reader-metadata="exam"></span><span id="exam-mcq-987cf6b109f3fe9f8d976b83" data-exam-ids="mcq-987cf6b109f3fe9f8d976b83" data-reader-metadata="exam"></span>
 
 <a id="p913"></a>**[p. 913]**
 
 ![Table 59-7](hazzard8e_ch59_table59-7_p913.webp)
 
-> *Table 59-7 (continued) (p. 913).*<span id="exam-mcq-f7dd1def9d494cc738077131" data-exam-ids="mcq-f7dd1def9d494cc738077131" data-exam-read-page="913" data-reader-metadata="exam"></span>
+<span id="exam-mcq-f7dd1def9d494cc738077131" data-exam-ids="mcq-f7dd1def9d494cc738077131" data-exam-read-page="913" data-reader-metadata="exam"></span>
 
 <a id="p914"></a>**[p. 914]**
 
 ![Table 59-7 (continued)](hazzard8e_ch59_table59-x_p914.webp)
-
-> *Table 59-7 (continued) — FDA-approved medications for the treatment of Alzheimer disease (p. 914).*
 
 <a id="p915"></a>**[p. 915]**
 

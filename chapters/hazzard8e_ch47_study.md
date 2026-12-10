@@ -18,7 +18,7 @@ Continence requires low-pressure storage, fullness sensation, coordinated voidin
 
 Normal filling pressure is **≤15 cm H₂O**, first urge 150–350 mL, capacity **300–600 mL**, voiding every 3–4 h (<2 min). With aging, PVR rises and capacity falls; involuntary detrusor contractions occur in **40%–75%** of older incontinent adults (5%–10% of continent women; up to 1/3 of minimally symptomatic men). In women, obesity, deconditioning, hysterectomy, and oral estrogen raise risk (prior childbirth matters less >65 yr). **Detrusor hyperactivity with impaired contractility (DHIC)** empties **<1/3** of bladder volume and mimics outlet obstruction—obtain cystometry/pressure-flow study before prostatectomy in frail men with Parkinson disease or spinal cord injury.
 
-<p class="section-sources">Sources: <a href="?chapter=47#p699">Hazzard p. 699–701</a> · <a href="?chapter=47#p703">p. 703</a> · <a href="?chapter=38#p562">Ch. 38 p. 562</a> · Harrison 22e p. 3890</p>
+<p class="section-sources">Sources: <a href="?chapter=47#p699">Hazzard p. 699–701</a> · <a href="?chapter=47#p703">p. 703</a> · <a href="?chapter=38#p562">Ch. 38 p. 562</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-44ea7b7d5de2b617e3e9bfed,mcq-30f0309dc8329f9569c19e59,mcq-e2d127b4b2b341b7154a9425,mcq-a77459f28aa5bea68b87e0b9,mcq-7fdc07afc2be6fd590641b66">Asked 5x · 2025, 2024, 2023, 2022</a></p>
 
 ## Reversible causes and medications worsening continence
@@ -43,7 +43,7 @@ Screen acute/reversible causes (**DIAPERS**) in every sudden-onset or worsening 
 
 > Current practice (not the book): Do not screen for or treat asymptomatic bacteriuria outside pregnancy or high-risk urologic procedures.
 
-<p class="section-sources">Sources: <a href="?chapter=47#p701">Hazzard p. 701–703</a> · <a href="?chapter=47#p705">p. 705</a> · <a href="?chapter=47#p714">p. 714</a> · <a href="?chapter=47#p716">p. 716–717</a> · <a href="?chapter=36#p527">Ch. 36 p. 527</a> · <a href="?chapter=58#p879">Ch. 58 p. 879</a> · <a href="?chapter=87#p1353">Ch. 87 p. 1353</a> · Harrison 22e p. 1092 · AUA/GURS/SUFU 2024 · <a href="https://doi.org/10.1111/jgs.18372">AGS Beers Criteria 2023</a></p>
+<p class="section-sources">Sources: <a href="?chapter=47#p701">Hazzard p. 701–703</a> · <a href="?chapter=47#p705">p. 705</a> · <a href="?chapter=47#p714">p. 714</a> · <a href="?chapter=47#p716">p. 716–717</a> · <a href="?chapter=36#p527">Ch. 36 p. 527</a> · <a href="?chapter=58#p879">Ch. 58 p. 879</a> · <a href="?chapter=87#p1353">Ch. 87 p. 1353</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-ec5cbb9f7b28b3e7733522d9,mcq-c6b6b0376463f87b97f47931,mcq-9dcabfcf87a03b3d498fce3d,mcq-b0830837aa5b57c0f1e2f3e2,mcq-d3016371143763c986f9973c,mcq-2e7dd4430690d60bc89b80f4,mcq-c2ee36b048f810572296abfe,mcq-77e6ef73149271bca24a7601">Asked 8x · 2026, 2025, 2024, 2021</a></p>
 
 ## Types of persistent urinary incontinence
@@ -76,7 +76,7 @@ Basic workup for every persistent UI: **focused history** (bladder diary, 3IQ, s
 - Unexplained hematuria (**≥3 RBC/HPF** without infection) or **≥2 symptomatic UTIs/12 mo**.
 - Pelvic/lower-tract surgery or radiation within 6–12 mo, full-height cystocele, marked/suspicious prostate (induration/asymmetry), or refractory symptoms.
 
-<p class="section-sources">Sources: <a href="?chapter=47#p704">Hazzard p. 704–708</a> · Harrison 22e p. 3891 · <a href="https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/OAB%202024%20Unabridgedv2.pdf">AUA/SUFU OAB guideline 2024</a></p>
+<p class="section-sources">Sources: <a href="?chapter=47#p704">Hazzard p. 704–708</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7b5f1873a64c120ce3892039">Asked 1x · 2023</a></p>
 
 ## Behavioral, lifestyle, and environmental management
@@ -90,7 +90,7 @@ Avoid hospital indwelling catheters unless tracking hourly hemodynamic output or
 | **Scheduled / habit / prompted voiding** | Impaired cognition/mobility: scheduled q2–3h; habit = tailored to diary; **prompted voiding** q2h day (ask wet/dry, praise dry; **25%–40%** NH respond; 3-day trial; prompt only when awake at night) |
 | **Post-catheter bladder retraining** | Remove Foley **without clamping**, treat UTI, toilet q2h day / q4h night; if retention or 8-h output **≤240 mL**, check PVR q6–8h until ≤200 mL and **reinsert if >300–400 mL**; urology at 1–2 wk, urodynamics at 3–4 wk |
 
-<p class="section-sources">Sources: <a href="?chapter=47#p706">Hazzard p. 706–711</a> · Harrison 22e p. 3891</p>
+<p class="section-sources">Sources: <a href="?chapter=47#p706">Hazzard p. 706–711</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-08d1f5a8c0d9c28af969b1a0,mcq-93174381fd654b82b0cca672,mcq-16901cf73d684c18a48a5302,mcq-d332a08b6fe7baa4d221260c">Asked 4x · 2025, 2023, 2021, 2020</a></p>
 
 ## Pharmacotherapy, procedures, devices, and catheters
@@ -113,14 +113,14 @@ Pair drugs with behavioral care (cuts urgency UI **60%–70%**; allow a **2–4 
 
 **Catheters & devices:** **Clean intermittent straight catheterization** (2–4+/day, keep <300–400 mL) lowers UTI risk vs chronic indwelling catheters (preferred in paraplegia/neurogenic retention). Reserve condom catheters for dependent men without retention (higher UTI risk than pads); penile clamps must be released **every 2 hours**; pessaries help prolapse-linked UI. Reserve **chronic indwelling catheters** (closed system, smallest bore; no routine irrigation, povidone-iodine meatal care, prophylaxis, or fixed arbitrary changes) for uncorrectable retention, urine-soaked wounds, terminal comfort, or patient preference.
 
-<p class="section-sources">Sources: <a href="?chapter=47#p706">Hazzard p. 706</a> · <a href="?chapter=47#p709">p. 709</a> · <a href="?chapter=47#p711">p. 711–716</a> · <a href="?chapter=16#p232">Ch. 16 p. 232</a> · <a href="?chapter=37#p552">Ch. 37 p. 552</a> · Harrison 22e p. 3891 · NICE NG123 (2019) · AGS Beers 2023 · AUA/SUFU 2024 · SHEA/IDSA/APIC 2022 · FDA labels (trospium, mirabegron, vibegron, tadalafil, finasteride, onabotulinumtoxinA)</p>
+<p class="section-sources">Sources: <a href="?chapter=47#p706">Hazzard p. 706</a> · <a href="?chapter=47#p709">p. 709</a> · <a href="?chapter=47#p711">p. 711–716</a> · <a href="?chapter=16#p232">Ch. 16 p. 232</a> · <a href="?chapter=37#p552">Ch. 37 p. 552</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-911d970243b87dbe2fe1c675,mcq-3452f8f6cfd764cc9e8162f6,mcq-01cdc59c55369cf2a42ea5c5,mcq-f29bfd95e2f83369c82a4b34,mcq-c5345b7ff1fe72dfb2afcbb8,mcq-f9e01c5c473afd5df4957617">Asked 6x · 2025, 2024, 2022, 2021</a></p>
 
 ## Fecal incontinence
 
 Affects **30%–50%** of institutionalized older adults with frequent UI (constipation = <3 stools/wk). Main causes: **fecal impaction** (overflow liquid stool), laxative abuse, hyperosmotic tube feeds (dilute or switch to slow continuous infusion), neurologic disease, and sphincter/colorectal injury (check DRE tone and anal wink; endoanal ultrasound/manometry if structural defect suspected). **Exam trap:** Check for fecal impaction (rectal exam) in apparent diarrhea—disimpact overflow impaction rather than giving antidiarrheals. **Toilet dependent patients after meals** (gastrocolic reflex); offer biofeedback to intact patients, and in end-stage dementia alternating constipating agents (if needed) with scheduled osmotic laxatives or weekly enemas may help.
 
-<p class="section-sources">Sources: <a href="?chapter=47#p716">Hazzard p. 716–717</a> · <a href="?chapter=87#p1353">Ch. 87 p. 1353</a> · Harrison 22e p. 2583</p>
+<p class="section-sources">Sources: <a href="?chapter=47#p716">Hazzard p. 716–717</a> · <a href="?chapter=87#p1353">Ch. 87 p. 1353</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-ec5cbb9f7b28b3e7733522d9">Asked 1x · 2026</a></p>
 
 ## Book quirks

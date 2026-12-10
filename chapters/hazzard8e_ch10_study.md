@@ -58,7 +58,7 @@ Reasoning does not require a choice that clinicians or society view as rational.
 
 Inconsistency with prior choices is a **red flag** for cognitive illness, psychiatric illness, or poor recall. However, inconsistency alone does not remove decision-making rights. A capable patient may also forego medical details and delegate choices to another person. This *waiver of informed consent* can reflect personal or cultural preferences.
 
-<p class="section-sources">Sources: <a href="?chapter=10#p151">Hazzard p. 151–152</a> (<a href="?chapter=10#book-table-10-1">Table 10-1</a>), <a href="?chapter=10#p154">p. 154</a>; Harrison 22e pp. 70–71, 3877.</p>
+<p class="section-sources">Sources: <a href="?chapter=10#p151">Hazzard p. 151–152</a> (<a href="?chapter=10#book-table-10-1">Table 10-1</a>), <a href="?chapter=10#p154">p. 154</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-3cb7ddba4d5a84d56620fbae">Asked 1x · 2024</a></p>
 
 ## Guardianship, informal management, and scope of protection
@@ -156,7 +156,7 @@ Clinicians themselves can exert subtle or blatant coercion. Narrative ethics hel
 - Provider competence
 - Communication quality
 
-<p class="section-sources">Sources: <a href="?chapter=10#p151">Hazzard p. 151</a>, <a href="?chapter=10#p153">p. 153–154</a>; Harrison 22e pp. 3380, 3877, 3880; <a href="https://pubmed.ncbi.nlm.nih.gov/21791691/">Sessums et al. <em>JAMA</em> 2011</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/9355168/">Grisso et al. <em>Psychiatr Serv</em> 1997</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/6748193/">Drane, <em>JAMA</em> 1984</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=10#p151">Hazzard p. 151</a>, <a href="?chapter=10#p153">p. 153–154</a></p>
 
 ## Task-specific capacities: medical decisions, self-care, and finances
 
@@ -212,7 +212,7 @@ Clinicians can evaluate problem-solving systematically at the bedside. A **struc
 
 With adequate insight and a reliable helper, a financial POA suffices. If the patient refuses or judicial oversight is needed, pursue guardianship of finance.
 
-<p class="section-sources">Sources: <a href="?chapter=10#p154">Hazzard p. 154</a>; Israeli Patient's Rights Law 1996, ss. 13–14, First Schedule.</p>
+<p class="section-sources">Sources: <a href="?chapter=10#p154">Hazzard p. 154</a></p>
 
 ## Legal documents, temporary incapacity, assent, and research consent
 
@@ -266,7 +266,7 @@ Under the **Dying Patient Act 2005**, advance directives and Dying Patient proxi
 
 An *adam karov* is a devoted relative or close friend with ongoing contact with the patient. Their declaration states the patient's wish not to prolong life.
 
-<p class="section-sources">Sources: <a href="?chapter=10#p151">Hazzard p. 151</a>, <a href="?chapter=10#p153">p. 153</a>, <a href="?chapter=10#p154">p. 154</a>–<a href="?chapter=10#p155">155</a> (<a href="?chapter=26#p366">Ch 26 p. 366</a>, <a href="?chapter=72#p1102">Ch 72 pp. 1102–1103</a>); Harrison 22e pp. 71, 3877; Israeli Patient's Rights Law 1996, s. 15; Dying Patient Act 2005.</p>
+<p class="section-sources">Sources: <a href="?chapter=10#p151">Hazzard p. 151</a>, <a href="?chapter=10#p153">p. 153</a>, <a href="?chapter=10#p154">p. 154</a>–<a href="?chapter=10#p155">155</a> (<a href="?chapter=26#p366">Ch 26 p. 366</a>, <a href="?chapter=72#p1102">Ch 72 pp. 1102–1103</a>).</p>
 
 ## Book quirks
 
@@ -291,7 +291,7 @@ An *adam karov* is a devoted relative or close friend with ongoing contact with 
 | 45 days / monthly | Supported decision-making pre-filing info and review interval | — |
 | 3 physicians / 2 witnesses | First-Schedule care: 3 physicians for emergency without consent (if feasible); 2 witnesses for consent if unable to sign | — |
 
-<p class="section-sources">Sources: <a href="?chapter=10#p151">Hazzard pp. 151–155</a> (<a href="?chapter=10#book-table-10-1">Table 10-1</a>); Israeli Legal Capacity, Patient's Rights, and Dying Patient Laws</p>
+<p class="section-sources">Sources: <a href="?chapter=10#p151">Hazzard pp. 151–155</a> (<a href="?chapter=10#book-table-10-1">Table 10-1</a>)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9976242ecf825d241593f4bd,mcq-ecd64ab60c729ac9474151bc,mcq-3cb7ddba4d5a84d56620fbae,mcq-e72e8a76b8db84bd613defc5,mcq-b548e0a478043a7ca7d21e89,mcq-34851c7f12c60ea021445215,mcq-30ca809d5327e7a3f40fa96f,mcq-46770db589a259ce0b35d4b0,mcq-25977eff884454c1df2ec0a8">Asked 9x · 2026, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
