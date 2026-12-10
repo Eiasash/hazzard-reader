@@ -193,7 +193,16 @@ const nonNumericRank=id=>id==='law'?0:id==='articles'?1:2;
  const isSpecialChapter=id=>id==='law'||id==='articles';
  const harrisonLesson=id=>/^H(\d+)s$/.exec(id)?.[1];
 const baseChapterId=s=>/^(?:\d+|law)s$/.test(String(s||''))?String(s).slice(0,-1):String(s||'');
-const orderedChapters=manifestChapters.filter(c=>c.kind==='chapter'||c.studyOnly).map(c=>c.studyOnly?{...c,number:c.number.replace(/s$/,''),title:c.title.replace(/ — Study$/,'')}:c).sort((a,b)=>{
+const rankedChapterId=id=>/^\d+$/.test(id)||isSpecialChapter(id);
+const chapterCatalog=new Map();
+for(const entry of manifestChapters){
+  if(entry.kind==='chapter')chapterCatalog.set(String(entry.number),entry);
+  else if(entry.studyOnly){
+    const id=entry.number.replace(/s$/,'');
+    if(!chapterCatalog.has(id))chapterCatalog.set(id,{...entry,number:id,title:entry.title.replace(/ — Study$/,'')});
+  }
+}
+const orderedChapters=[...chapterCatalog.values()].sort((a,b)=>{
   const ax=String(a.number),bx=String(b.number),an=/^\d+$/.test(ax),bn=/^\d+$/.test(bx);
   return an&&bn?Number(ax)-Number(bx):an?-1:bn?1:nonNumericRank(ax)-nonNumericRank(bx)||ax.localeCompare(bx);
 });
@@ -231,6 +240,7 @@ function placeChapterRows(rows){
    const normal=$('#chapterRows'),off=$('#offSyllabusRows'),group=$('#offSyllabusGroup');
    const unrated=$('#unratedChapterRows');
    for(const row of rows){
+     row.hidden=chapterSort==='weak'&&!rankedChapterId(row.dataset.chapterRow);
      if(excludedSyllabusChapters.has(row.dataset.chapterRow))off.append(row);
      else normal.insertBefore(row,group);
    }
@@ -4597,7 +4607,8 @@ async function refreshLibraryMarks(){
       const weakHere=model.ready&&firstTry.enough&&firstTry.percent<80;
       row.toggleAttribute('data-weak',weakHere);
       row.querySelector('.chapter-name').setAttribute('aria-label','Read '+row.querySelector('.chapter-row-title').textContent+(weakHere?', below 80% right first time':''));
-      if(weak)weakItems.push({row,id:key,answered:measured.answered,clean:measured.clean});
+      row.hidden=weak&&!rankedChapterId(key);
+      if(weak&&!row.hidden)weakItems.push({row,id:key,answered:measured.answered,clean:measured.clean});
     }
     if(weak&&model.ready){
       const shares=examShares&&Object.keys(examShares).length?examShares:manifestData.examShares;
@@ -4607,8 +4618,11 @@ async function refreshLibraryMarks(){
        const pending=ordered.filter(x=>!x.scored&&!excludedSyllabusChapters.has(x.id));
        if(pending.length){
          const group=document.createElement('li'),list=document.createElement('ul'),title=document.createElement('h2');
-         group.id='unratedChapterRows';list.className='rows';title.textContent='Fewer than 5 answers · '+pending.length+' chapters';
-         group.append(title,list);list.append(...pending.map(x=>x.row));$('#offSyllabusGroup').before(group);
+         group.id='unratedChapterRows';list.className='rows';
+         group.append(title,list);list.append(...pending.map(x=>x.row));
+         const count=list.childElementCount;
+         title.textContent='Fewer than '+HazzardStats.MIN_FIRST_TRY+' answers · '+count+(count===1?' chapter':' chapters');
+         $('#offSyllabusGroup').before(group);
        }
     }
   }catch{for(const row of rows)row.querySelector('.library-status').textContent='Question history unavailable';}
@@ -5417,7 +5431,7 @@ async function refreshReview(){
 
 }
 for(const eventName of ['hazzard-reader-ready','focus','pageshow','hazzard-review-day','hazzard-practice-settings-change','hazzard-review-change','hazzard-bad-change','hazzard-plan-change'])addEventListener(eventName,refreshReview);
-addEventListener('storage',event=>{if(!event.key||[HazzardReview.KEY,HazzardMCQ.KEY,HazzardMCQ.LOG_KEY,HazzardMCQ.BAD_KEY,HazzardMCQ.SETTINGS_KEY].includes(event.key))refreshReview();});
+addEventListener('storage',event=>{if(!event.key||[HazzardReview.KEY,HazzardMCQ.KEY,HazzardMCQ.LOG_KEY,HazzardMCQ.BAD_KEY,HazzardMCQ.SETTINGS_KEY,HazzardMCQ.CURSORS_KEY].includes(event.key))refreshReview();});
 
 function refreshResume(){
   if($('#desk').hidden)return;
