@@ -1,8 +1,7 @@
 .law-cards{text-align:start;margin:0 0 20px;border:1px solid var(--rule);border-radius:8px;font:400 var(--type-label)/1.5 var(--ui);overflow-wrap:anywhere}
 .law-cards>summary{min-height:48px;box-sizing:border-box;padding:12px;font-weight:600;cursor:pointer}
-.law-cards-body{padding:0 12px 12px}
 .law-card{padding:14px 0;border-top:1px solid var(--rule)}
-.reading-copy .law-card h2,.reading-copy .law-card h3,.reading-copy .law-cards-body>h2{font:600 var(--type-control)/1.4 var(--ui);margin:0 0 8px}
+.reading-copy .law-card h2,.reading-copy .law-card h3{font:600 var(--type-control)/1.4 var(--ui);margin:0 0 8px}
 .reading-copy .law-card ul{margin:0 0 10px;padding-inline-start:20px}
 .reading-copy .law-card li{margin:0 0 6px}
 .reading-copy .law-card-source{font:400 var(--type-small)/1.5 var(--ui);margin:8px 0;unicode-bidi:plaintext}
@@ -25,4 +24,3 @@
 /* Block link (not inline-flex) so the list bullet sits on the first line of a wrapped title. */
 #copy .law-source-index li a[href] { display:block;width:fit-content;max-width:100%;box-sizing:border-box;min-height:44px;padding-block:.45em;padding-block:max(0px,calc((44px - 1lh) / 2)); }
 .law-source-index > .law-source-list { margin-block:0 .4em; }
-.law-sources > .law-source-questions-line { margin-top:-.1em; color:var(--muted); font:400 var(--type-small)/1.5 var(--ui); }

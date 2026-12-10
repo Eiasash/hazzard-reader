@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v626",
+      "date": "2026-12-11",
+      "changes": [
+        "Quiet switches and drop-downs everywhere, one fold arrow, notices no longer cover Next or Prev, and lighter styles."
+      ]
+    },
+    {
       "version": "v625",
       "date": "2026-12-10",
       "changes": [

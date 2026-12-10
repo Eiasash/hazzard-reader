@@ -5,21 +5,13 @@
 .settings-exam-date input:has(+#examDateClear[hidden]){grid-column:1/-1}
 .settings-exam-date .meta{grid-column:1/-1;margin:0}
 
-.mcq-pace{margin-inline-start:8px;color:var(--muted);font:400 var(--type-label,.85rem)/1 var(--ui);font-variant-numeric:tabular-nums;white-space:nowrap}
-.mcq-pace.is-slow{color:#8a5300}
-:root[data-theme="dark"] .mcq-pace.is-slow{color:#ffd28a}
-
 .mcq-result-saved{margin:10px 0}
 .mcq-error-saved{margin-inline-start:6px;color:var(--muted);font-weight:400;font-size:var(--type-label,.85rem)}
 .mcq-error-saved:empty{display:none}
 
 .paper-progress .mock-clock{font-variant-numeric:tabular-nums;font-weight:600}
 .paper-progress .mock-clock.is-low{color:#b3261e}
-:root[data-theme="dark"] .paper-progress .mock-clock.is-low{color:#ff8a80}
-
-.nb-drill a.primary,.stats-drill a.primary,.cram-section a.primary{background:var(--action-fill,var(--accent));color:var(--on-accent);border:1px solid var(--accent);font-family:var(--ui);font-weight:600}
-.nb-drill{margin:0 0 var(--s2,8px)}
-.nb-drill a.primary{display:flex;align-items:center;justify-content:center;min-height:44px;min-block-size:44px;box-sizing:border-box;text-align:center;padding:10px 12px;border-radius:var(--radius,8px);text-decoration:none}
+:root[data-theme="dark"] .paper-progress .mock-clock.is-low{color:#ff8a80}.stats-drill a.primary,.cram-section a.primary{background:var(--action-fill,var(--accent));color:var(--on-accent);border:1px solid var(--accent);font-family:var(--ui);font-weight:600}
 .nb-error-note{display:block;color:var(--muted);font-size:var(--type-small)}
 .cram-errors a{display:flex;flex-direction:column;gap:2px;padding:8px 0;text-decoration:none;color:var(--ink)}
 .cram-errors small{color:var(--muted)}

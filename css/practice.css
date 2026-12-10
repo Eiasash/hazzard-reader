@@ -4,8 +4,7 @@
   color:var(--ink); font-family:var(--ui); min-inline-size:0; overflow-wrap:anywhere;
 }
 #panel [data-pane="practice"] {padding-block-end:var(--s4)}
-#panel [data-pane="practice"]>h3,#panel [data-pane="practice"]>.practice-preferences>summary {margin:1em 0 .3em;font:600 var(--type-control)/1.35 var(--ui);color:var(--muted)}
-#panel [data-pane="practice"]>.practice-preferences>summary{min-height:var(--row-min);margin:0;align-content:center;cursor:pointer}
+#panel [data-pane="practice"]>h3{margin:1em 0 .3em;font:600 var(--type-control)/1.35 var(--ui);color:var(--muted)}
 #panel [data-pane="practice"] .practice-due {
   display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:.2em 1em;
   padding:var(--row-pad-block) var(--row-pad-inline);border-radius:8px;background:var(--action-fill,var(--accent));color:var(--on-accent);
@@ -15,35 +14,16 @@
 .practice-due strong {font:600 var(--type-body)/1.3 var(--ui)}
 .practice-due [data-practice-due] {grid-column:1;font:400 var(--type-label)/1.25 var(--ui)}
 .practice-due > [aria-hidden] {grid-column:2;grid-row:1 / span 2;font-size:var(--type-title)}
-#panel [data-pane="practice"] .practice-stats {margin-top:1em}
-#panel [data-pane="practice"] .practice-due+.practice-due {margin-top:.5em}
-.practice-preferences {margin-top:1em;border-top:1px solid var(--rule)}
-.mock-extra>summary,.stats-disclosure>summary {padding:.5em .1em;min-height:44px;align-content:center;color:var(--accent);cursor:pointer;font:600 var(--type-control)/1.4 var(--ui)}
-:where(.practice-directory,.mcq-page,.stats-page) h1,#flashcardView .flash-screen-title,.mcq-heading h1 {font:600 var(--type-title)/1.13 var(--ui);letter-spacing:-.025em;color:var(--ink);margin:0 0 .6em}
+#panel [data-pane="practice"] .practice-due+.practice-due {margin-top:.5em}.stats-disclosure>summary{padding:.5em .1em;min-height:44px;align-content:center;color:var(--accent);cursor:pointer;font:600 var(--type-control)/1.4 var(--ui)}
+:where(.practice-directory,.mcq-page,.stats-page) h1,#flashcardView .flash-screen-title{font:600 var(--type-title)/1.13 var(--ui);letter-spacing:-.025em;color:var(--ink);margin:0 0 .6em}
 #mcqViewport .practice-directory {padding-block-start:.65em}
 .directory-search {display:block;width:100%;min-height:var(--row-min);padding:var(--row-pad-block) var(--row-pad-inline);color:var(--ink);background:var(--surface);border:1px solid var(--control);border-radius:8px;font:400 var(--type-control)/1.4 var(--ui)}
-body :is(#mcqViewport,#statsViewport) .directory-types {
-  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s1);margin-block:var(--s2);
-}
-body :is(#mcqViewport,#statsViewport) .directory-types button {
-  box-sizing:border-box;min-inline-size:0;min-block-size:var(--tap-min);padding:.4em .5em;
-  display:flex;align-items:center;justify-content:center;gap:.38em;
-  border:0;border-radius:0;background:transparent;color:var(--ink);
-  font:400 var(--type-control)/1.3 var(--ui);white-space:normal;overflow-wrap:normal;word-break:normal;
-}
-body :is(#mcqViewport,#statsViewport) .directory-types button[aria-pressed=true] {
-  font-weight:700;
-}
-.directory-source-check {display:none}
-.directory-types button[aria-pressed=true] .directory-source-check {display:inline}
+body :is(#mcqViewport,#statsViewport) .directory-types {margin-block:var(--s2)}
 body :is(#mcqViewport,#statsViewport) .directory-types button:disabled {opacity:.55}
-.directory-count,.practice-question-nav>span {font:400 var(--type-label)/1.45 var(--ui);color:var(--muted)}
+.directory-count{font:400 var(--type-label)/1.45 var(--ui);color:var(--muted)}
 .directory-count {margin:1em 0 .4em}
-.directory-list {list-style:none;margin:0;padding:0;border-block-start:1px solid var(--rule)}
-.practice-question-nav {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.35em .75em}
-.practice-question-nav a,.practice-empty a,.directory-more {display:inline-flex;align-items:center;min-height:44px;color:var(--accent);font:600 var(--type-control)/1.35 var(--ui)}
+.directory-list {list-style:none;margin:0;padding:0;border-block-start:1px solid var(--rule)}.practice-empty a,.directory-more{display:inline-flex;align-items:center;min-height:44px;color:var(--accent);font:600 var(--type-control)/1.35 var(--ui)}
 .directory-more {width:100%;justify-content:center;margin:.6em 0;background:var(--surface);border:1px solid var(--control);border-radius:8px}
-.practice-question-nav {margin-block:0 .65em;border-bottom:1px solid var(--rule)}
 #mcqViewport .mcq-stem,.sim-page .mcq-stem {font:600 var(--type-body)/1.6 var(--ui);color:var(--ink);margin:.6em 0}
 #mcqViewport .mcq-options,.sim-page .mcq-options {display:grid;gap:.5em}
 #mcqViewport .mcq-options .mcq-option,.sim-page .mcq-options .mcq-option {padding:var(--row-pad-block) var(--row-pad-inline);min-height:var(--row-min);border-radius:8px;font:400 var(--type-body)/1.48 var(--ui)}
@@ -61,9 +41,6 @@ body #mcqViewport .today-reset button {
   border:0;background:none;box-shadow:none;padding:0 4px;min-block-size:var(--tap-min);
   color:var(--accent);font:inherit;white-space:nowrap;text-decoration:underline;text-underline-offset:.15em;
 }
-.review-session-tools {display:grid;grid-template-columns:minmax(0,1fr);justify-items:start;gap:calc(6px * var(--fs,1));margin:calc(4px * var(--fs,1)) 0}
-.review-session-tools>.review-mistakes-btn {grid-row:2}
-.review-mistakes-btn {min-height:44px;padding:calc(6px * var(--fs,1)) calc(12px * var(--fs,1));border:1px solid var(--accent);border-radius:calc(12px * var(--fs,1));background:var(--accent-soft);color:var(--accent);font:600 var(--type-label)/1.3 var(--ui);white-space:normal;text-align:center}
 .practice-empty {margin:1em 0;padding:1em;background:var(--surface);border:1px solid var(--rule);border-radius:12px}
 .sim-pick {display:grid;gap:.3em;margin:1em 0;padding:.6em .8em;border:1px solid var(--rule);border-radius:8px;background:var(--surface)}
 .sim-pick>legend,.sim-pick label,.sim-duration,.sim-custom {font:600 var(--type-control)/1.4 var(--ui)}
@@ -80,12 +57,10 @@ body #mcqViewport .today-reset button {
 .sim-bar .exam-countdown,.sim-bar [role=timer] {font-size:inherit}
 .sim-bar [role=timer] {font-variant-numeric:tabular-nums;color:var(--accent);font-weight:650}
 .sim-tools {justify-content:space-between}
-.sim-confirm,.mock-extra {padding:.45em .7em;margin:.65em 0;border:1px solid var(--rule);border-radius:8px;background:var(--surface)}
+.sim-confirm{padding:.45em .7em;margin:.65em 0;border:1px solid var(--rule);border-radius:8px;background:var(--surface)}
 [data-mcq="end-paper"] {margin-inline-end:8px}
 .sim-confirm button+button {margin-inline-start:8px}
 .mcq-page:has([data-mcq="start"]) h2 {margin:1em 0 .4em;font:600 var(--type-control)/1.4 var(--ui)}
-.mcq-source-choices {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,11em),1fr));gap:.4em}
-.mcq-source-choices button {min-height:44px;text-align:start}
 #statsViewport .stats-page>.stats-section {margin:.75em 0;padding:.75em .85em;border:1px solid var(--rule);border-radius:8px;background:var(--surface)}
 .stats-page .stats-section>h2 {margin:0 0 .45em;font:600 var(--type-control)/1.4 var(--ui)}
 .stats-page .stats-disclosure {padding-block:.15em}
@@ -96,31 +71,11 @@ body #mcqViewport .today-reset button {
 @media(min-width:720px){.practice-directory,.stats-page,.sim-page {max-width:46rem;margin-inline:auto}}
 #mcqViewport .mcq-page.practice-directory h1,#mcqViewport .mcq-page h1,#statsViewport .stats-page h1,#flashcardView .flash-screen-title {
   font-family:var(--ui);letter-spacing:-.025em;
-}
-.collection-head {padding-block-start:.75em;margin:0 0 1em}
-.collection-head h1 {margin:0 0 .25em}
-.collection-head nav {display:flex;align-items:stretch;flex-wrap:wrap;gap:4px;padding-block:4px;border-block:1px solid var(--rule)}
-.collection-head nav :is(a,button) {
-  display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:var(--row-min);
-  margin:0;padding:.2em .65em;border:1px solid var(--control);border-radius:8px;background:var(--surface);
-  color:var(--ink);font:600 var(--type-label)/1.35 var(--ui);text-decoration:none;
-}
-.collection-head nav :is([aria-current="page"],[aria-expanded="true"]) {border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
-#mcqViewport .mcq-source-choices [aria-pressed=true],#mcqViewport .mcq-filters :is([data-length],[data-mock-status],[data-mock-timing])[aria-pressed=true] {color:var(--accent);background:var(--accent-soft);border-color:var(--accent)}
+}#mcqViewport .mcq-filters :is([data-length],[data-mock-status],[data-mock-timing])[aria-pressed=true]{color:var(--accent);background:var(--accent-soft);border-color:var(--accent)}
 .mcq-page [data-mcq=start],.mcq-page [data-mcq=resume] {margin-top:16px}
 #flashcardView #flashcardAnswer[hidden]~.flashcard-actions {display:none}
 
 /* Phone row rhythm shared with Chapters, Notebook and Settings. */
-#changedQuestions>.changed-questions {margin:0;padding:0}
-#panel #changedQuestions>.changed-questions>summary {display:flex;flex-wrap:wrap;align-items:center;gap:.35em;min-height:var(--row-min);padding:var(--row-pad-block) var(--row-pad-inline);cursor:pointer;color:inherit;list-style:none}
-#changedQuestions>.changed-questions>summary small {margin-inline-start:auto;color:var(--muted)}
-#changedQuestions>.changed-questions>summary::after {content:"";width:var(--disclosure-size);height:var(--disclosure-size);border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg)}
-#changedQuestions>.changed-questions[open]>summary::after {transform:rotate(225deg)}
-#changedQuestions>.changed-questions>p {margin:.25em var(--row-pad-inline);font:400 var(--type-label)/1.4 var(--ui);color:var(--muted)}
-#panel #changedQuestions .changed-questions .rows {margin:0;padding:0}
-#panel #changedQuestions .changed-questions .rows li>a {display:block;padding:var(--row-pad-block) var(--row-pad-inline);min-height:var(--row-min);align-content:center;font:400 var(--type-body)/1.4 var(--ui);white-space:normal;text-decoration:none}
-.practice-preferences [role="switch"] {display:flex;align-items:center;inline-size:100%;text-align:start;font:600 var(--type-body)/1.35 var(--ui);min-height:var(--row-min)}
-.practice-preferences .meta {color:var(--muted);font:400 var(--type-label)/1.4 var(--ui);margin:.35em 0}
 body:has(#mcqViewport:not([hidden]) .review-session) #findToggle {display:none!important}
 #statsViewport .stats-screen-title,#flashcardView .flash-screen-title,#mcqViewport .practice-sr-title {position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap;margin:0;padding:0}
 #statsViewport .stats-next {gap:var(--row-gap)}
@@ -149,7 +104,6 @@ body:has(#mcqViewport:not([hidden]) .review-session) #findToggle {display:none!i
 /* Keep labels and values intact while leaving room for the surrounding text to wrap. */
 .stats-figure {white-space:nowrap;overflow-wrap:normal;font-variant-numeric:tabular-nums}
 .stats-track-coverage {display:flex;flex-wrap:wrap;gap:.12em .85em}
-.mcq-filter-toggle .mcq-count {display:block;color:var(--muted);font:400 var(--type-label)/1.35 var(--ui)}
 #mcqViewport .mcq-cross {align-self:center;flex:0 0 44px;inline-size:44px;block-size:44px;min-width:44px;min-height:44px;padding:0;border:0;background:transparent;color:var(--muted)}
 #mcqViewport .mcq-cross svg {width:18px;height:18px;stroke-width:2}
 #mcqViewport .mcq-cross[aria-pressed="true"] svg {color:var(--accent);background:var(--accent-soft);border-radius:3px}
@@ -218,12 +172,8 @@ body:has(#mcqViewport:not([hidden]) .review-session) #findToggle {display:none!i
 #mcqViewport .mcq-choice-id .mcq-answer-mark {position:static;padding:0;background:transparent;font-size:var(--type-small);line-height:1}
 #mcqViewport .mcq-option-row:has(.mcq-cross[hidden])>.mcq-option {padding-inline-end:calc(var(--row-pad-inline) + 36px)}
 #panel [data-pane="notebook"] #bookmark:focus:not(:focus-visible) {outline:none}
-
-#mcqViewport .mcq-view-links {padding-block-start:8px;flex-wrap:wrap;align-items:center}
-#mcqViewport .mcq-view-links a {display:inline-flex;align-items:center;min-height:44px}
 #mcqViewport .mcq-question:has(.mcq-options[dir=rtl]) .mcq-confidence {direction:rtl;justify-content:flex-start}
 body:has(#mcqViewport:is([data-timed-exam],[data-timed-paper]):not([hidden])) #findToggle {display:none}
-#chapterHeader #settingsBack {min-inline-size:44px;min-block-size:44px}
 /* The four equal navigation cells stay centred within a full-width bar. */
 @media(min-width:1000px){
   #bottomSlot #appTabs {inline-size:100%;max-inline-size:none;margin:0;box-sizing:border-box}
@@ -238,7 +188,7 @@ body.statistics-open #mcqViewport,body.flashcards-open :is(#desk,#library,#reade
   #copy:not(.drug-index) a[href]:not(.study-abbr),#panel a[href]:not([hidden]):not(.practice-due,.practice-due>a):not(.sim-entry):not(.sections-recent-link):not(.sections-view-pill):not(.study-abbr),#flashcardView a[href]:not(.study-abbr),.mcq-page a[href]:not(.study-abbr,.directory-question) {display:inline-block;align-content:center;vertical-align:middle;max-inline-size:100%;overflow-wrap:anywhere}
   #panel [data-pane="practice"] a.practice-due {display:grid}
   #copy a[href]:has(img){padding:0}
-  #desk a[href]:not([hidden]),#library .chapter-actions a[href] {align-content:center}
+  #desk a[href]:not([hidden]){align-content:center}
   #chapterRows .chapter-name {align-content:center}
 }
 
@@ -292,7 +242,6 @@ body #copy .tested-repeat {display:none}
   font-size:var(--citation-size,.65em);line-height:1.4;
   display:flex;align-items:center;min-height:44px;min-width:44px;width:fit-content;margin:0;
 }
-#changedQuestions .changed-questions li a {display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 #flashcardReveal {min-height:44px;min-width:44px;text-align:start}
 @media(pointer:coarse) and (max-height:460px){
   body:not(.nav-page-open):not(.flashcards-open):not(.statistics-open):has(#readerViewport:not([hidden]) #mcqViewport:not([hidden])) #chapterHeader:not(.study-header) {min-block-size:48px;height:48px!important;padding-block:2px!important}
@@ -371,16 +320,7 @@ body #copy .tested-repeat {display:none}
   min-height: 44px;
   padding: calc(5px * var(--fs, 1)) calc(10px * var(--fs, 1));
 }
-.mcq-page:has([data-mcq="start"]) .mock-extra {
-  margin: calc(6px * var(--fs, 1)) 0;
-  padding: calc(2px * var(--fs, 1)) calc(8px * var(--fs, 1));
-}
-.mcq-page:has([data-mcq="start"]) .mock-extra > summary {
-  padding: calc(4px * var(--fs, 1)) 0;
-  min-height: 44px;
-}
-.mcq-page:has([data-mcq="start"]) .mcq-pool-count,
-.mcq-page:has([data-mcq="start"]) > p.meta {
+.mcq-page:has([data-mcq="start"]) > p.meta{
   margin: calc(6px * var(--fs, 1)) 0;
 }
 .mcq-page:has([data-mcq="start"]) [data-mcq="start"] {
@@ -404,7 +344,6 @@ body #copy a[data-standalone-link][data-split-link] {display:inline!important;li
 /* v449 Slimmer controls on phones: 36-38 px instead of 44 px, text unchanged. */
 @media(max-width:999px),(pointer:coarse){
   html body #chapterHeader.study-header .chapter-switch button{min-block-size:38px!important;min-height:38px!important;height:38px!important}
-  html body #copy .revision-switch>:is(a,span),html body.revision-focus #copy>.revision-focus-bar.revision-switch>:is(a,span){min-block-size:36px!important}
   html body #chapterSearch{min-height:38px!important;min-block-size:38px!important;height:38px}
 }
 
