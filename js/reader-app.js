@@ -845,7 +845,7 @@ function displayPane(name,snap=null){
   dismissMarkBar();setHeaderHidden(false);
   const section=settingsParts.get(name);
   if(section)name='tools';
-  if(name==='flashcards'&&!window.HazzardFlashcards)return HazzardLoadScript('js/flashcards.js').then(()=>{
+  if(name==='flashcards'&&!$('#flashcardView'))return HazzardLoadScript('js/flashcards.js').then(()=>{
     HazzardFlashcards.install(copy,cid,button=>openPanel('flashcards',button),viewport,()=>setPanelExpanded(true));
     return displayPane(name,snap);
   });
@@ -1227,13 +1227,6 @@ document.addEventListener('click',e=>{
   const plainClick=!e.defaultPrevented&&e.button===0&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey;
   const simulationLink=e.target.closest('a[href*="simulation=1"]:not([href*="&result="])');
   if(plainClick&&simulationLink&&cid==='mock'&&new URL(location.href).searchParams.get('simulation')==='1'&&new URL(simulationLink.href).search===location.search){e.preventDefault();returnReading(()=>mcq?.show());return;}
-  const reviewLink=e.target.closest('[data-review-link]');
-  if(plainClick&&reviewLink&&new URL(reviewLink.href).searchParams.get('today')==='1'){
-    const here=new URL(location.href).searchParams;
-    if(cid==='bank'&&here.get('review')==='1'&&here.get('today')==='1'){e.preventDefault();returnReading(()=>mcq?.show());return;}
-    const visit=reviewLink.dataset.continueBonus==='1'?tabVisits.bonus:savedTodayVisit();
-    if(visit){e.preventDefault();openTabVisit(visit);return;}
-  }
   const b=e.target.closest('button');if(!b)return;
   const buttonHref=btn=>{
     if(btn.dataset.tab)return tabRoots[btn.dataset.tab]||'';
@@ -1501,10 +1494,7 @@ function rememberTabVisit(snapshot){
   delete state.hazzardPreviousURL;delete state.hazzardDepth;delete state.hazzardTabReturn;delete state.hazzardTrail;
   if(snapshot.readingAnchor)state.hazzardReadingAnchor=snapshot.readingAnchor;
   tabVisits[key]={href:location.pathname+location.search+location.hash,state,snapshot,y:snapshot.windowY,inner:snapshot.surfaceY};
-   if(!panel.open&&['mock','bank'].includes(cid)&&document.querySelector('#mcqViewport:not([hidden]) .mcq-stem, #mcqViewport:not([hidden]) .weak-concepts-page, #mcqViewport:not([hidden]) .mistake-card')){
-     if(state.bonusBatch)tabVisits.bonus=tabVisits[key];
-     else tabVisits.lastSession=tabVisits[key];
-   }
+   if(!panel.open&&cid==='bank'&&state.bonusBatch&&document.querySelector('#mcqViewport:not([hidden]) .mcq-stem'))tabVisits.bonus=tabVisits[key];
   try{sessionStorage.setItem(tabMemoryKey,JSON.stringify(tabVisits));}catch{}
 }
 function restoreTabViewport(visit){
@@ -5400,20 +5390,15 @@ addEventListener('storage',e=>{if(e.key===BOOKMARK_KEY||e.key===null){refreshSav
 addEventListener('pageshow',e=>{if(e.persisted)refreshSavedPlaces()});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshSavedPlaces()});
 // Home follows the last chapter actually read, across chapters.
-function savedTodayVisit(){
- const visit=tabVisits.lastSession;
- if(visit?.state?.todaySession?.day!==HazzardReview.day()||!visit.href||visit.state.bonusBatch)return null;
-  return new URL(visit.href,location.href).searchParams.get('today')==='1'?visit:null;
+function resumeTodayBonus(){
+  const visit=tabVisits.bonus,batch=visit?.state?.bonusBatch;
+  return batch?.day===HazzardReview.day()&&batch.ids.some(id=>!batch.answers[id]?.checked)&&openTabVisit(visit);
 }
 function paintTodayProgress(daily){
    const left=daily?.left??null;
    const done=left===0;
    const label=left===null?'Questions could not load':left+(left===1?' question left':' questions left');
-  const batch=tabVisits.bonus?.state?.bonusBatch;
-  const continueBonus=done&&batch?.day===HazzardReview.day()&&batch.ids.some(id=>!batch.answers[id]?.checked);
   for(const link of $$('[data-review-link]')){
-    const bonus=continueBonus?'1':'0';
-    if(link.dataset.continueBonus!==bonus)link.dataset.continueBonus=bonus;
     const count=link.querySelector('[data-practice-due]');
     if(count.textContent!==label)count.textContent=label;
     link.classList.toggle('nothing-due',done);
@@ -6458,6 +6443,7 @@ function mountQuestionView(chapter,readOnlyChapter=false,resumeView=null){
   const mcqCss=document.querySelector('link[href="css/mcq.css"]');if(mcqCss&&mcqCss.media!=='all')mcqCss.media='all';
   const owner=chapter==='mock'&&new URL(location.href).searchParams.get('simulation')==='1'?HazzardSimulation:HazzardMCQ;
   return owner.mount({chapter,readOnlyChapter,resumeView,viewport:$('#readerViewport'),readerScroll,onHeader:setQuestionHeader,
+    resumeTodayBonus,
     onShow:()=>{scrollIntentUntil=0;closeStatistics();dismissMarkBar();setHeaderHidden(false)},
     onNotes:()=>{delete chapterHeader.dataset.questionSearch;scrollIntentUntil=0;syncMarkingUI();closeStatistics();setHeaderHidden(false);},openImage:openZoom});
 }

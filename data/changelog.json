@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v622",
+      "date": "2026-12-10",
+      "changes": [
+        "Today opens from Home and Practice, keeps controls at the top, and shuffles its due reviews."
+      ]
+    },
+    {
       "version": "v621",
       "date": "2026-12-10",
       "changes": [
