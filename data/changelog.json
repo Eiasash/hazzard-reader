@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v610",
+      "date": "2026-12-10",
+      "changes": [
+        "Retry and reading place fixed after updates, search shows results at once, Harrison index trimmed to the syllabus, What's new lists every release since your last visit, guide pictures refreshed"
+      ]
+    },
+    {
       "version": "v609",
       "date": "2026-12-10",
       "changes": [

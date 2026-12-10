@@ -576,8 +576,13 @@ window.HazzardFlashcards = (() => {
       if(prompt!==summary)prompt.remove();answer.remove();
     }
     for(const h of copy.querySelectorAll('h2,h3,h4')){
-      if(!/^(?:recall(?:\s+drill)?|self[- ]test|quick recall|תרגול(?:\s*[—–-]\s*\d+\s*שאלות)?)$/iu.test(h.textContent.trim()))continue;
-      const next=h.nextElementSibling;if(!next||/^H[1-4]$/.test(next.tagName))h.remove();
+      if(!/^(?:test yourself|recall(?:\s+drill)?|self[- ]test|quick recall|תרגול(?:\s*[—–-]\s*\d+\s*שאלות)?)$/iu.test(h.textContent.trim()))continue;
+      let next=h.nextElementSibling;
+      while(next?.matches('[hidden],.section-sources,[data-reader-metadata]'))next=next.nextElementSibling;
+      if(!next||next.matches('h1,h2,h3,h4,.chapter-nav')){
+        if(/^Test yourself$/i.test(h.textContent.trim()))h.hidden=true;
+        else h.remove();
+      }
     }
   }
 

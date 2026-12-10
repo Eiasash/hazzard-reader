@@ -256,7 +256,7 @@ window.HazzardStudyPage = (() => {
     copy.classList.add('study-v2');
     const headings=[...copy.querySelectorAll(':scope > h2')];
     mountNumbers(copy);
-    const test=headings.find(h=>sourceText(h)==='Test yourself');
+    const test=headings.find(h=>!h.hidden&&sourceText(h)==='Test yourself');
     if(test){
       const details=document.createElement('details'),summary=document.createElement('summary');
       details.className='study-test';test.before(details);summary.append(test);details.append(summary);

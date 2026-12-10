@@ -27,7 +27,7 @@
 
 #drugKind button {min-width:44px;min-inline-size:44px;min-height:44px;min-block-size:44px;box-sizing:border-box}
  .drug-directory-content {min-inline-size:0}
-  #copy.drug-index .drug-directory-layout:has(.drug-letter-rail:not([hidden])) {padding-right:28px}
+  #copy.drug-index .drug-directory-layout:has(.drug-letter-rail:not([hidden])) {padding-right:44px}
  #copy.drug-index .drug-letter-rail:not([hidden]) {
    position:fixed;z-index:2;right:0;top:calc(var(--active-header-height,48px) + 8px);
    bottom:calc(var(--bottom-slot-height,64px) + 8px);display:flex;align-items:center;pointer-events:none
@@ -36,8 +36,8 @@
  #copy.drug-index .drug-resume-notice {margin-block:4px;color:var(--muted)}
  body #reader #copy.drug-index .drug-more-passages {display:block;width:100%;text-align:start;min-block-size:44px!important}
  #copy.drug-index #drugLetters {
-    --control-hit-height:24px;--control-hit-width:24px;
-    display:flex;flex-direction:column;width:28px;max-height:100%;overflow-y:auto;scrollbar-width:none;
+    --control-hit-height:24px;--control-hit-width:44px;
+    display:flex;flex-direction:column;width:44px;max-height:100%;overflow-y:auto;scrollbar-width:none;
     touch-action:none;overscroll-behavior:contain;pointer-events:auto;background:transparent;
  }
  #copy.drug-index #drugLetters button {
@@ -45,7 +45,7 @@
     color:var(--muted);font:500 11px/1 var(--ui);touch-action:none
  }
  #copy.drug-index .drug-letter-bubble {
-    position:absolute;right:32px;translate:0 -50%;min-width:44px;padding:8px;text-align:center;
+    position:absolute;right:48px;translate:0 -50%;min-width:44px;padding:8px;text-align:center;
    color:var(--ink);background:var(--surface);border:1px solid var(--rule);border-radius:8px;font-weight:700
  }
  .drug-brand-match {color:var(--muted);font-size:var(--type-label)}
