@@ -74,6 +74,9 @@ body #reader #copy :is([data-content-block="how-to-read"] + :is(ul,ol),.study-gr
   padding:.1em .8em .6em;padding-inline-start:2em;
 }
 body #mcqViewport .mistake-trap p {margin:0;font:inherit}
+body #reader #copy :is([data-content-block="how-to-read"] + :is(ul,ol),.study-group[data-study-group="traps"]) .mistake-trap {
+  background:none;border:0;padding:0;
+}
 .content-note {margin-inline:0}
 body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#tableViewer)
   a.reading-related-exams {

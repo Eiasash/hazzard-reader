@@ -226,8 +226,8 @@ body #mcqViewport .mcq-option-row:has(>.mcq-cross[hidden])>.mcq-option {padding-
 .mcq-option .mcq-mixed[lang=en] {text-align:left}
 .mcq-option .mcq-mixed[lang=he] {text-align:right}
 body #mcqViewport .mcq-option-row.is-crossed .mcq-mixed {text-decoration:line-through;opacity:.5}
-body #mcqViewport .mcq-option-row:has(.correct) {background:var(--mcq-right-bg)!important}
-body #mcqViewport .mcq-option-row:has(.wrong) {background:var(--mcq-wrong-bg)!important}
+body #mcqViewport .mcq-option-row:has(.correct) {background:color-mix(in srgb,#22995f 16%,var(--surface))!important}
+body #mcqViewport .mcq-option-row:has(.wrong) {background:color-mix(in srgb,#d95454 16%,var(--surface))!important}
  .question-filters {display:grid;gap:var(--s2);margin-block:var(--s2)}
  .question-filters .directory-types {margin:0}
  .directory-sitting,.test-length {display:flex;align-items:center;gap:var(--s2);min-block-size:var(--tap-min);margin:0}
@@ -300,8 +300,8 @@ body #mcqViewport .mcq-option-row:has(.wrong) {background:var(--mcq-wrong-bg)!im
  .home-ring>span>small {display:block;font-size:var(--type-small)}
 .mcq-options[dir=rtl] .mcq-option .mcq-mixed {text-align:right}
 #mcqViewport :is(.mcq-actions,.sim-actions)>button:is([data-mcq=prev],[data-mcq=next],[data-sim=prev],[data-sim=next]) {
-  min-height:48px;padding-inline:8px;margin:0;border:0;border-radius:8px;
-  background:var(--soft);color:var(--accent);font:600 var(--type-label)/1.25 var(--ui);
+  min-height:48px;padding-inline:8px;margin:0;border:1px solid var(--control);border-radius:8px;
+  background:var(--surface);color:var(--accent);font:600 var(--type-label)/1.25 var(--ui);
 }
 #mcqViewport .mcq-actions>button:is([data-mcq=prev],[data-mcq=next])::before {content:none}
 #mcqViewport :is(.mcq-actions,.sim-actions)>button:disabled {color:var(--muted);opacity:1}
