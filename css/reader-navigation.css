@@ -313,6 +313,11 @@ body #mcqViewport .mcq-option-explanation :is(h3,h4,strong) {text-indent:0}
 #mcqViewport .question-navigator .navigator-title {
   position:sticky;top:-1rem;z-index:1;background:var(--surface);padding-block:4px;
 }
+ #mcqViewport .session-question-list button[data-jump-index] {
+   display:grid;grid-template-columns:auto minmax(0,1fr) auto;text-align:start;
+ }
+ .session-question-list button>span {overflow-wrap:anywhere}
+.session-question-list button small {justify-self:end;white-space:nowrap}
 #mcqViewport .sim-duration summary {border:0;box-shadow:none}
 #mcqViewport .mock-builder .test-pool-list {
   margin-block:8px 12px;border:1px solid var(--rule);border-radius:12px;background:var(--surface);overflow:hidden;
