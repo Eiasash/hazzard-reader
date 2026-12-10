@@ -86,7 +86,7 @@ Any guardianship order must minimize scope and duration. Courts must respect adv
 | Israeli mechanism | Eligibility & execution | Scope, activation & limits |
 | :--- | :--- | :--- |
 | Supported decision-making | Family court appoints for an adult able to decide with support; requires mutual consent and Administrator General info session within 45 days before filing | Preserves full capacity; 3 types: relative (3-month initial order, 60-day orientation), volunteer (≥5 hours + 6 sessions in 18 months; max 5 adults, or 20 with 40 hours), professional (≥40 hours + 8 sessions in 18 months + ≥3 years experience; max 20 adults) |
-| Enduring POA (full vs medical-only) | Principal ≥18 with capacity; full POA signed before trained lawyer without proxy present; medical-only POA signed before any lawyer, physician, social worker, psychologist, or nurse | Proxy ≥18 (not paid provider or drafter; max 3 non-relatives); deposit required to activate (undeposited medical POA expires in 1 year); routine approval ~3 business days; inactive reminder every 3 years; 2024 Amendment 21 sets 60-day review for restricted property/fees; 2026 Amendment 24 affirms payment-account authority; barred under Dying Patient Act |
+| Enduring POA (full vs medical-only) | Principal ≥18 with capacity; full POA signed before trained lawyer without proxy present; medical-only POA signed before any lawyer, physician, social worker, psychologist, or nurse | Proxy ≥18 (not paid provider or drafter; max 3 non-relatives); deposit with Administrator General is a precondition for entry into force (§32יז(א)); an undeposited medical-only POA is valid for 1 year, unless it entered into force during that year, in which case it remains in force (§32יז(ב)); routine approval ~3 business days; inactive reminder every 3 years; 2024 Amendment 21 sets 60-day review for restricted property/fees; 2026 Amendment 24 affirms payment-account authority; barred under Dying Patient Act |
 | Temporary medical decision-maker | Urgent non-emergency care (not psychiatric admission) when lacking a guardian or active POA; priority goes to person named in unactivated POA or advance directives | Family priority: spouse > adult child > parent > adult sibling (full agreement, no patient objection); specialist → social worker → hospital director (or health plan district physician); valid 6 months with re-verification before care and discharge; 24-hour stay on court notice; expires immediately on guardianship filing or POA activation |
 
 ### Activation rules and supporter limits
@@ -286,7 +286,7 @@ An *adam karov* is a devoted relative or close friend with ongoing contact with 
 | 3-level scale | Drane sliding scale matches capacity threshold to clinical risk | — |
 | ≥ 18 years | Minimum age for adult legal capacity and POA | — |
 | 5 days | Urgent hospital POA use limit to attach approval | — |
-| 1 year | Expiration of undeposited medical-only enduring POA | — |
+| 1 year | Validity of an undeposited medical-only enduring POA (§32יז(ב)) — expires after 1 year unless it entered into force within that year (deposit is ordinarily required before activation, §32יז(א)) | — |
 | 6 months | Temporary medical decision-maker validity (24-hour court stay) | — |
 | 45 days / monthly | Supported decision-making pre-filing info and review interval | — |
 | 3 physicians / 2 witnesses | First-Schedule care: 3 physicians for emergency without consent (if feasible); 2 witnesses for consent if unable to sign | — |

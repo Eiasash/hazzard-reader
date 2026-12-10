@@ -259,7 +259,7 @@ Never assume group identity predicts individual wishes. Provide literacy- and la
 | 95% / 93% | Contrast-enhanced MRA sensitivity / specificity (+LR 13, −LR 0.06) | — |
 | 77% / 95% | Carotid CTA sensitivity / specificity (+LR 15, −LR 0.24) | — |
 | Capable refusal | Honor capable dying patient's refusal; gently encourage oxygen, food, fluids, routine, and palliative care | 2026 |
-| Final-stage care | Incapacitated final-stage dying patients with significant suffering who do not want life prolonged: withhold accompanying and non-continuous life-prolonging care, continuing fluids unless causing suffering or harm | 2026 |
+| Final-stage care | Incapacitated final-stage dying patients (≤2 weeks) with significant suffering and a determined wish (§5) not to prolong life: withhold accompanying care and food, continuing fluids unless the responsible physician determines fluids cause suffering or harm (§17) | 2026 |
 | Physician or nurse | Explains Dying Patient Act directives before capable non-dying adults sign | 2025 |
 | Medical EPOA | Governs non-terminal incapacity; urgent hospital care accepts proxy consent before formal approval | 2024 |
 | Current wish | Capable dying patient's current explicit wish overrides prior advance directives | 2023 |

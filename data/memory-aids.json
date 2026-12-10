@@ -971,13 +971,13 @@
       },
       {
         "title": "Israeli Dying Patient Act",
-        "mnemonic": "Dying keeps food, final keeps fluids; cycles skip, continuous sticks.",
+        "mnemonic": "Capable refusers get gentle persuasion; incapacitated with significant suffering and a determined wish keep food and fluids if dying (≤6 mo), keep fluids in final stage (≤2 wk) unless responsible physician finds harm; skip cyclic, never stop continuous.",
         "groups": [
           {
             "title": "",
             "items": [
               "Directives require both lost capacity (presumed from age 17, valid 5 years) and incurable prognosis up to 6 months; capable current wishes override.",
-              "Persuade capable refusers toward food, fluids, oxygen, palliation; incapacitated dying keeps food and fluids; final-stage (up to 2 weeks) keeps fluids unless harmful.",
+              "Persuade capable refusers toward food, fluids, oxygen, routine and palliative care (§15); for incapacitated patients with significant suffering and a determined wish (§5) not to prolong life, dying patients (≤6 months, §16) keep accompanying care, food, and fluids, while final-stage patients (≤2 weeks, §17) may forego accompanying care and food but keep fluids unless the responsible physician determines fluids cause suffering or harm.",
               "Never stop ongoing continuous care if stopping could cause death; you may withhold the next cyclic session (like dialysis) per statutory wishes. Close persons need both devotion and ongoing contact."
             ]
           }
@@ -1829,7 +1829,7 @@
           {
             "title": "",
             "items": [
-              "מתמשך מלא נחתם מול עורך דין בהכשרה, ורפואי בלבד גם מול רופא, אחות, עובד סוציאלי או פסיכולוג; רפואי שלא הופקד תקף לשנה אחת.",
+              "מתמשך מלא נחתם מול עורך דין בהכשרה, ורפואי בלבד גם מול רופא, אחות, עובד סוציאלי או פסיכולוג; הפקדה אצל האפוטרופוס הכללי היא תנאי מוקדם לכניסה לתוקף (סעיף 32יז(א)), וייפוי כוח רפואי שלא הופקד תקף לשנה אחת אלא אם נכנס לתוקף במהלכה — שאז ימשיך לעמוד בתוקפו (סעיף 32יז(ב)).",
               "כניסה לתוקף דורשת אי־הבנה מונגשת, יידוע וחוות דעת; בשגרה כשלושה ימי עסקים, ובדחיפות מציגים ומתחייבים, ולאחר חמישה ימים מצרפים אישור או מנמקים עיכוב.",
               "מיופה כוח מייצג עד שלושה לא־קרובים, מוסמך לחשבון תשלום, ואינו פועל לפי חוק החולה הנוטה למות (מחלה חשוכת מרפא עד שישה חודשים)."
             ]
@@ -8652,7 +8652,7 @@
       },
       {
         "title": "Exercise and vision prevention",
-        "mnemonic": "Balance, First Cataract, Single Lens cut falls; Post-Discharge Drills and New Glasses Backfire.",
+        "mnemonic": "Community balance, first-eye cataract, and outdoor single-lens glasses (active multifocal wearers) cut falls; one post-discharge home exercise trial (+43%) and general vision updates (mixed, up to +50%) did not.",
         "page": "638–640",
         "groups": [
           {
@@ -12301,7 +12301,7 @@
             "items": [
               "Altered level of consciousness (lethargic to hyperalert versus normal) and usually visual hallucinations (perceptual disturbances occur in about 15% of delirium cases, versus usually auditory hallucinations in acute psychosis and rare in depression) separate delirium from acute psychosis and depression, while acute onset (hours to days, or hours to weeks in the evaluation algorithm), waxing-and-waning course, and impaired attention separate delirium from dementia; when uncertain, manage as delirium first so anticholinergic antidepressants are avoided.",
               "Alternative screens include the 2-minute, 4-item 4 A's Test (4AT, scored 0 to 12 with 4 or higher suggesting possible delirium), Nursing Delirium Screening Scale (Nu-DESC, 5 items in 1 minute, scored 0 to 10), Delirium Triage Screen (DTS, altered consciousness plus spelling LUNCH backward, followed by the 7-item Brief Confusion Assessment Method [bCAM]), Recognizing Acute Delirium as part of Routine (RADAR, 3 observational items), and bedside digit span (inattention if unable to repeat 5 digits forward or 3 digits backward).",
-              "Three simultaneous tasks—diagnose clinically, rule out life-threatening causes (such as occult sepsis, pneumonia, or myocardial infarction), and ensure safety—rely on focused labs, while lumbar puncture (LP, for febrile suspected meningitis or encephalitis), brain computed tomography (CT) or magnetic resonance imaging (MRI, for new focal deficits, head trauma, or no other identifiable cause), and electroencephalography (EEG, 17% false-negative and 22% false-positive) are probably indicated in fewer than 5% to 10% of cases."
+              "Three simultaneous tasks—diagnose clinically, rule out life-threatening causes (such as occult sepsis, pneumonia, or myocardial infarction), and ensure safety—rely on focused labs, while lumbar puncture (LP, for febrile suspected meningitis or encephalitis), brain computed tomography (CT) or magnetic resonance imaging (MRI, for new focal deficits, head trauma, or no other identifiable cause), and electroencephalography (EEG, ordered for subclinical seizures or nonorganic psychiatric mimics; 17% false-negative and 22% false-positive rates for distinguishing delirious from nondelirious patients) are probably indicated in fewer than 5% to 10% of delirium cases."
             ]
           }
         ],
@@ -12505,13 +12505,13 @@
       },
       {
         "title": "Modifiable risk factors",
-        "mnemonic": "Fourteen fixable factors fight forty-five percent—ears and cholesterol lead, systolic 120 cuts mild impairment.",
+        "mnemonic": "Fourteen modifiable factors represent 45% of population all-cause dementia risk (Lancet 2024)—hearing and high LDL lead; systolic <120 cuts MCI.",
         "page": "896, 915",
         "groups": [
           {
             "title": "",
             "items": [
-              "Hazzard notes about one-third of Alzheimer disease (AD) worldwide might be attributable to potentially modifiable risk factors. The 2024 Lancet Commission adds midlife high low-density lipoprotein (LDL, 7%) and late-life untreated vision loss (2%), reaching 14 factors (about 45%).",
+              "Hazzard notes about one-third of Alzheimer disease (AD) cases worldwide might be attributable to potentially modifiable risk factors (p. 896). For all-cause dementia (population-attributable fraction, not an individual treatment effect), the 2024 Lancet Commission adds midlife high low-density lipoprotein (LDL, 7%) and late-life untreated vision loss (2%), reaching 45% across 14 factors.",
               "Hearing impairment and high LDL tie at 7% atop the 2024 model, and risk stays modifiable regardless of apolipoprotein E epsilon-4 status, though no drug prevents AD.",
               "In the Systolic Blood Pressure Intervention Trial (SPRINT-MIND), targeting systolic blood pressure below 120 versus below 140 mm Hg cut incident mild cognitive impairment by 19%, though probable dementia reduction was not statistically significant."
             ]
@@ -13019,7 +13019,7 @@
       },
       {
         "title": "Antipsychotics in dementia",
-        "mnemonic": "Try four weeks, then taper; Parkinson allows only clozapine, pimavanserin, or quetiapine.",
+        "mnemonic": "4-week review: no significant benefit → taper and stop; if effective → attempt gradual taper within 4 months; PD/DLB allows only clozapine, pimavanserin, or quetiapine.",
         "page": "923, 927–928, 932",
         "groups": [
           {
@@ -13190,13 +13190,13 @@
       },
       {
         "title": "MDS Parkinson criteria",
-        "mnemonic": "Slowness is the base, rest shakes while action fakes — two of four seal the case.",
+        "mnemonic": "First establish parkinsonism (bradykinesia + rest tremor or rigidity), then zero absolute exclusions and zero red flags, then ≥2 of 4 supportive criteria.",
         "page": "939–941",
         "groups": [
           {
             "title": "",
             "items": [
-              "Movement Disorders Society (MDS) 2015 criteria for clinically established Parkinson disease require bradykinesia, no exclusions (and no red flags), and at least two of four supportive signs: levodopa response, levodopa-induced dyskinesia, rest tremor, and olfactory loss or cardiac sympathetic denervation.",
+              "Movement Disorders Society (MDS) 2015 criteria for clinically established Parkinson disease first establish parkinsonism (bradykinesia plus rest tremor and/or rigidity), then require zero absolute exclusions, zero red flags, and at least two of four supportive criteria: clear dopaminergic response, levodopa-induced dyskinesia, limb rest tremor, and olfactory loss or cardiac sympathetic denervation (Hazzard p. 940; Postuma et al., MDS 2015).",
               "Olfactory loss and cardiac sympathetic denervation share one criterion, while clinically probable Parkinson disease (PD) permits up to two red flags each balanced by a supportive criterion.",
               "Predominant rest tremor favors asymmetric PD over usually bilateral posture-and-action essential tremor. United Kingdom Brain Bank criteria include postural instability as an inclusion criterion, whereas Gelb criteria deemphasize it and emphasize asymmetric onset."
             ]
@@ -13958,7 +13958,7 @@
       },
       {
         "title": "Geriatric epilepsy and TBI",
-        "mnemonic": "Lobar bleed = Amyloid seizure — Minimal fall = Subdural — Concussion = Severity-blind aftermath.",
+        "mnemonic": "Lobar bleed = Amyloid seizure — Minimal fall = Subdural — PCS: no direct severity link in Hazzard (2024 key also accepted correlation).",
         "page": "993–995",
         "groups": [
           {
@@ -13966,7 +13966,7 @@
             "items": [
               "Acute new post-stroke seizures are generally hemorrhagic (cortical cerebral amyloid angiopathy versus deep hypertension), while chronic seizures follow both. Across studies, epilepsy affects 10% to 22% of Alzheimer patients (usually complex partial), and suitable older-adult drugs include lamotrigine, levetiracetam, lacosamide, and sodium-monitored oxcarbazepine.",
               "Penetrating traumatic brain injury disrupts the dura mater with over 50% post-traumatic epilepsy risk in Hazzard (30% to 50% in Harrison). Closed head injury from falls predominates in older adults, risking subdural hematoma and subacute cognitive change even after minimal head impact.",
-              "Concussion (mild injury) means initial Glasgow Coma Scale 13 to 15 (moderate 9 to 12, severe under 9), under 30 minutes unconscious, and under 24 hours posttraumatic amnesia. Postconcussive syndrome affects 30% to 80%, and injury severity does not directly correlate with it."
+              "Concussion (mild injury) means initial Glasgow Coma Scale 13 to 15 (moderate 9 to 12, severe under 9), under 30 minutes unconscious, and under 24 hours posttraumatic amnesia. Postconcussive syndrome affects 30% to 80%; Hazzard states injury severity does not directly correlate with developing it (p. 995), though the May 2024 exam key also accepted severity correlation."
             ]
           }
         ],
@@ -24924,7 +24924,7 @@
           {
             "title": "",
             "items": [
-              "תומך החלטות (בתומך קרוב צו ראשון לרוב זמני ל־3 חודשים) אינו מחליט, וייפוי כוח מתמשך (גיל 18 ומעלה, עד 3 ממנים שאינם קרובים) מאושר לרוב תוך 3 ימי עסקים, רפואי לא מופקד תקף לשנה, ובטיפול דחוף בבית חולים מצרפים אישור לאחר 5 ימים או מתעדים הסבר לעיכוב.",
+              "תומך החלטות (בתומך קרוב צו ראשון לרוב זמני ל־3 חודשים) אינו מחליט; ייפוי כוח מתמשך (גיל 18 ומעלה, עד 3 ממנים שאינם קרובים) מחייב הפקדה כתנאי לכניסה לתוקף (אישור לרוב תוך 3 ימי עסקים), ייפוי כוח רפואי שלא הופקד תקף לשנה אחת (אלא אם נכנס לתוקף במהלכה — ואז ממשיך לעמוד בתוקפו, סעיף 32יז(ב)), ובטיפול דחוף בבית חולים מצרפים אישור לאחר 5 ימים או מתעדים הסבר לעיכוב.",
               "מקבל החלטות זמני (מינוי בעת צורך בטיפול דחוף, לא אשפוז פסיכיאטרי ולא נוטה למות) תקף 6 חודשים לכל טיפול נדרש (בן זוג, ילד, הורה, אח, עם קדימות למיופה כוח מופקד/הנחיות מקדימות ועיכוב 24 שעות בהודעה על כוונה לפנייה לערכאה), ואפוטרופוס הוא מוצא אחרון עם סמכות מקבילה לבית דין שרעי למוסלמים.",
               "למיופה כוח אסורים המרת דת, אימוץ, בחירות, צוואה ונוטה למות; בהסמכה מפורשת מותרים תרומות, מתנות (פרט לנהוגות) והלוואות עד 100,000 שקלים חדשים במצטבר ופעולה משפטית של 100,000–500,000 שקלים חדשים (מעל הספים אישור מראש מהאפוטרופוס הכללי או מבית המשפט, מענה תוך 60 ימים), ואשפוז פסיכיאטרי בהתנגדות עד 48 שעות בלבד אם נחתם גם בפני פסיכיאטר והממנה אינו כשיר באותה עת."
             ]
@@ -24933,14 +24933,14 @@
       },
       {
         "title": "חוק החולה הנוטה למות",
-        "mnemonic": "כשיר משכנעים, לא־סופי מזינים, סופי שומר נוזלים — ולא מפסיקים רציף, רק מחזורי",
+        "mnemonic": "כשיר משכנעים; לא־כשיר בסבל משמעותי ורצון שנקבע — לא־סופי מזינים, סופי שומר נוזלים אלא אם רופא אחראי קבע נזק; מפסיקים מחזורי בלבד.",
         "source": "חוק החולה הנוטה למות, התשס״ו–2005 (סעיפים 3–57); המלצות מותב הוועדה הארצית להזנה בקיהיון (11.08.2016)",
         "revisionGroup": "סוף חיים והזנה בקיהיון",
         "groups": [
           {
             "title": "",
             "items": [
-              "נוטה למות הוא עד 6 חודשים ושלב סופי עד שבועיים (כשירות מגיל 17); בסעיף 15 מכבדים סירוב כשיר ומשכנעים למזון ונוזלים, בסעיף 16 אסור למנוע מזון ונוזלים מלא־כשיר, ובסעיף 17 מונעים מזון לפי רצונו כשסובל סבל משמעותי אך נוזלים מוגנים אלא אם הם עצמם גורמים סבל או נזק.",
+              "נוטה למות הוא עד 6 חודשים ושלב סופי עד שבועיים (כשירות מגיל 17); בסעיף 15 מכבדים סירוב כשיר ומשכנעים למזון ונוזלים, בסעיף 16 (לא־כשיר בסבל משמעותי ורצון שנקבע) אסור למנוע מזון ונוזלים, ובסעיף 17 (שלב סופי, לא־כשיר בסבל משמעותי ורצון שנקבע) מונעים טיפול נלווה ומזון אך נוזלים מוגנים אלא אם הרופא האחראי קבע שהם גורמים סבל או נזק.",
               "בירור רצון הוא בהנחיות מקדימות (ככלל גוברות בסתירה), מיופה כוח ייעודי או אדם קרוב, עם תוקף עד 5 שנים בפני 2 עדים, מניין ועדה מוסדית מ־5 חברים לפחות (בדחוף 3), חובת טיפול מקל והימנעות מחידוש טיפול מחזורי (או רציף שנפסק שלא במכוון) ללא הפסקת טיפול רציף העלולה להביא למותו.",
               "בהזנה בקיהיון עדיפה האכלה דרך הפה בזהירות, לזונדה או PEG בדמנציה מתקדמת אין יתרון מוכח בהישרדות או באספירציה, זונדה כתחליף קבוע אסורה, ואין להתקין PEG במחלה חריפה בנוטה למות או כלל בשלב סופי."
             ]
