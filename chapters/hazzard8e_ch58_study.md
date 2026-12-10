@@ -63,10 +63,10 @@ Core features are **acute onset (hours to days) with 24-hour fluctuation** (conf
 
 <div hidden data-study-aid="CAM criteria" data-reader-metadata="study-aid"></div>
 
-Simultaneously confirm delirium, hunt life-threatening triggers, and ensure safety. Stop psychoactives (taper regular benzodiazepines), treat continuous pain with **scheduled around-the-clock analgesia** plus rescues, and order CBC, electrolytes/Ca/glucose, renal/liver panels, UA, and infection workup (TSH, B12, cortisol, tox, ammonia, ECG, CXR, ABG selectively). **Advanced tests (<5%–10%):**
+Simultaneously confirm delirium, hunt life-threatening triggers, and ensure safety. Stop psychoactives (taper regular benzodiazepines), treat continuous pain with **scheduled around-the-clock analgesia** plus rescues, and order CBC, electrolytes/Ca/glucose, renal/liver panels, UA, and infection workup (TSH, B12, cortisol, tox, ammonia, ECG, CXR, ABG selectively). **Advanced tests (LP, brain CT/MRI, and EEG have low overall diagnostic yield and are probably indicated in <5%–10% of delirium cases, p. 885):**
 - **LP:** Febrile delirium with suspected meningitis/encephalitis (not systemic fever alone).
 - **Brain CT/MRI:** New focal neurologic signs (tremor/asterixis can be delirium itself), head trauma, or unexplained delirium.
-- **EEG:** Subclinical seizures or psychiatric mimics (17% false-negative, 22% false-positive).
+- **EEG:** Most commonly ordered to detect subclinical seizures or differentiate delirium from nonorganic psychiatric conditions (plays a limited role; 17% false-negative and 22% false-positive rates for distinguishing delirious from nondelirious patients, p. 885).
 
 **Delirium versus dementia, depression, and acute psychosis (Table 58-4)**
 
@@ -81,8 +81,6 @@ Simultaneously confirm delirium, hunt life-threatening triggers, and ensure safe
 - **Delirium vs dementia:** delirium has **acute (hours–days) waxing-waning** course with impaired attention and **altered consciousness**; dementia is **insidious (weeks–months) and unrelenting** with normal alertness.
 - **Delirium vs acute psychosis:** both can start acutely, but **altered level of consciousness** and **visual** hallucinations point to delirium, whereas **normal consciousness** and complex **auditory** hallucinations point to acute psychosis.
 - **Exam trap:** when uncertain between delirium and depression/psychosis, manage as **delirium first** — giving anticholinergic antidepressants worsens delirium.
-
-**Exam trap:** **Level of consciousness** (altered vs normal) cleanly separates delirium from acute psychosis; when uncertain, manage as delirium first because anticholinergic antidepressants worsen delirium.
 
 <p class="section-sources">Sources: <a href="?chapter=58#p880">Hazzard p. 880</a> · <a href="?chapter=58#p883">Hazzard p. 883–887</a> · <a href="?chapter=58#book-table-58-3">Table 58-3</a> · <a href="?chapter=58#book-table-58-4">Table 58-4</a> · <a href="?chapter=58#book-figure-58-2">Figure 58-2</a> · <a href="?chapter=15#p211">Ch. 15 p. 211</a> · <a href="?chapter=articles#law-card-ima-article-beers-2023">AGS Beers Criteria, 2023, Table 3</a> · <a href="https://www.nice.org.uk/guidance/cg103/chapter/Recommendations#assessment-and-diagnosis">NICE CG103, 2023</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-36c1dda6663cb9192906f6ae,mcq-dfc6865b46f8f70ea32d00cb,mcq-dbb934b7ace8c448489dcf01,mcq-e0b0fade0816cdb5edd41071,mcq-dc0464bd4d984c0b0a739fe8,mcq-db4fae1b49abb4c1cb9d0127,mcq-8c8695c6e0e9292f086c2501,mcq-179fc62f1a0fa33f6358d88b,mcq-598f048abb98dabbd6c59fd5,mcq-13dba157a8b968526f8555b0,mcq-ce0328117dbe2b4d9dd6b779,mcq-64427e17545bbfb4d2df9118">Asked 12x · 2026, 2025, 2024, 2021, 2020</a></p>
@@ -139,7 +137,7 @@ Reserve drugs **strictly as last resort** for severe agitation threatening safet
 | Haloperidol & atypicals | Haloperidol 0.25 mg PO/IM/IV; may repeat q30min after rechecking vitals until awake and manageable (most naive ≤2.5 mg total load; maintenance ½ load divided over 24 h, taper over 48 h as agitation resolves); 24-h max: quetiapine 25, olanzapine 10, risperidone 1.5 mg | [p. 889](?chapter=58#p889) · 2026, 2024 |
 | End-of-life & lorazepam | >80% (up to 83%) at end of life; lorazepam 0.5–1.0 mg PO/IV/SQ for severe refractory agitation | [p. 880](?chapter=58#p880), [p. 890](?chapter=58#p890) · 2026, 2025 |
 | 5 hospital precipitants | 2–4× each: restraints, malnutrition, >3 medications added prior day, bladder catheter, iatrogenic event (2×); drugs ≥30% (anticholinergics 5–12×) | [p. 882](?chapter=58#p882) · 2023, 2021 |
-| Outcomes & workup yield | Dementia 2–5× risk (~2/3 of cases); ICU 4× in-hospital/6× 6-mo, ED 7× 6-mo mortality; raises later dementia risk; LP/CT/EEG probably indicated in <5%–10% | [p. 880](?chapter=58#p880), [p. 881](?chapter=58#p881), [p. 884](?chapter=58#p884), [p. 885](?chapter=58#p885) · 2026, 2022, 2020 |
+| Outcomes & workup yield | Dementia 2–5× risk (~2/3 of cases); ICU 4× in-hospital/6× 6-mo, ED 7× 6-mo mortality; raises later dementia risk; LP/CT/EEG probably indicated in <5%–10% of delirium cases | [p. 880](?chapter=58#p880), [p. 881](?chapter=58#p881), [p. 884](?chapter=58#p884), [p. 885](?chapter=58#p885) · 2026, 2022, 2020 |
 | Prevention & CAM | Up to 50% preventable; HELP & hip-fracture consult cut risk 40%; CAM 94%–100% sens, 90%–95% spec | [p. 880](?chapter=58#p880), [p. 886](?chapter=58#p886), [p. 887](?chapter=58#p887) · 2023 |
 
 <p class="section-sources">Sources: <a href="?chapter=58#p879">Hazzard pp. 879–881</a> · <a href="?chapter=58#p882">pp. 882–886</a> · <a href="?chapter=58#p887">pp. 887–890</a> · <a href="?chapter=15#p211">Ch. 15, p. 211</a> · <a href="?chapter=60#p928">Ch. 60, p. 928</a> · <a href="?chapter=laws#law-card-moh-physical-restraint-15-2009">Israel Ministry of Health Circular 15/2009</a></p>
@@ -255,7 +253,7 @@ Reserve drugs **strictly as last resort** for severe agitation threatening safet
 
 <details class="study-self-check" data-check-key="58s:recall-10"><summary>What digit-span results indicate inattention, and when are lumbar puncture, brain imaging, and EEG indicated in delirium?</summary>
 
-<strong>Cannot repeat 5 forward or 3 backward digits</strong>. Used <5%–10%: LP (febrile/meningitis), CT/MRI (focal signs, trauma, unexplained), EEG (17% FN/22% FP; subclinical seizures, psychiatric). (<a href="?chapter=58#p885">p. 885</a>)
+<strong>Cannot repeat 5 forward or 3 backward digits</strong>. Probably indicated in <5%–10% of delirium cases: LP (febrile with suspected meningitis/encephalitis), CT/MRI (new focal signs, head trauma, or no other identifiable cause), EEG (ordered for subclinical seizures or nonorganic psychiatric mimics; 17% false-negative and 22% false-positive rates for distinguishing delirious from nondelirious patients). (<a href="?chapter=58#p885">p. 885</a>)
 
 </details>
 
