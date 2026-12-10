@@ -14,7 +14,7 @@
   min-width: 0;
   text-align: start;
 }
-.reader-section-link bdi { min-width: 0; text-align: start; overflow-wrap: anywhere; }
+.reader-section-link bdi { min-width: 0; text-align: start; overflow-wrap: normal; }
 .section-picker-list { list-style: none; padding: 0; margin: 0; }
 .section-picker-list li { margin: 0; border-block-end: 1px solid var(--rule); }
 .section-picker-list .reader-section-link {
