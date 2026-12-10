@@ -1,4 +1,37 @@
 @media (min-width:1200px) {
+  #readerScroll {
+    --companion-width:clamp(180px,var(--preferred-companion,min(21vw,340px)),35vw);
+    --reading-column:min(var(--app-column),calc(100% - 2 * max(var(--reader-outline-width,0px),var(--companion-width)) - 16px));
+  }
+  body #readerViewport #readerScroll:has(>.companion-slot:not([hidden]))>#reader.page,
+  body.with-section-outline #readerViewport #readerScroll>#reader.page {
+    width:var(--reading-column)!important;
+  }
+  /* A sticky slot keeps the passage beside the text, on the same scroll surface. */
+  .companion-slot:not([hidden]) {
+    position:sticky;z-index:3;block-size:0;inset-block-start:10px;pointer-events:none;
+  }
+  .companion-slot>:not([hidden]) {position:absolute;inset-block-start:0;pointer-events:auto}
+  #readerScroll>.companion-slot {
+    inset-block-start:calc(var(--reading-top-clearance,var(--active-header-height,48px)) + 10px);
+  }
+  #readerScroll>.companion-slot>:not([hidden]) {
+    inset-inline-start:calc((100% + var(--reading-column))/2 + 8px);
+  }
+  #mcqViewport {
+    --companion-width:clamp(180px,var(--preferred-companion,min(21vw,340px)),35vw);
+    --question-group:min(calc(100% - 2 * var(--app-gutter)),calc(var(--app-column) + var(--companion-width)));
+  }
+  body #readerViewport #mcqViewport:has(>.companion-slot>#chapterCompanion:not([hidden]))>.mcq-page {
+    width:calc(var(--question-group) - var(--companion-width))!important;
+    margin-inline-start:calc((100% - var(--question-group))/2)!important;
+  }
+  #mcqViewport>.companion-slot>:not([hidden]) {
+    inset-inline-start:calc((100% + var(--question-group))/2 - var(--companion-width));
+  }
+  #mcqViewport>.companion-slot>#companionReopen {
+    inset-inline-start:calc((100% + var(--app-column))/2 - 12px);
+  }
   #chapterHeader { min-height:52px; padding-inline:12px; gap:6px; }
   #chapterHeader button, #chapterHeader .chapter-switch button {
     min-height:48px; font-size:var(--type-control);

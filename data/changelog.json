@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v614",
+      "date": "2026-12-10",
+      "changes": [
+        "Desktop pages share a readable column, middle-click scroll works across the reading area, question controls sit below the answers, and Asked chips count the questions they open."
+      ]
+    },
+    {
       "version": "v613",
       "date": "2026-12-10",
       "changes": [
