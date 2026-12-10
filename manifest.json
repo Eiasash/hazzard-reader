@@ -1979,6 +1979,558 @@
       "drillCount": 15
     },
     {
+      "number": "H382s",
+      "title": "Harrison 22e · Ch 382: Approach to Articular and Musculoskeletal Disorders",
+      "file": "harrison22e_ch382_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "In older adults, 58% of patients over age 65 have joint complaints, yet routine laboratory panels are frequently misleading because age alone elevates ESR and causes low-titer RF or ANA positivity; disciplined bedside classification—ruling out urgent red flags first, then separating articular from periarticular and inflammatory from noninflammatory disease—drives diagnosis and prevents unnecessary testing."
+    },
+    {
+      "number": "H433s",
+      "title": "Harrison 22e · Ch 433: Approach to the Patient with Neurologic Disease",
+      "file": "harrison22e_ch433_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "Neurologic disorders affect nearly one in three people worldwide, represent the leading cause of disability and second leading cause of death globally, and are projected to double by 2050 with population aging—driven primarily by stroke and Alzheimer disease and other dementias."
+    },
+    {
+      "number": "H459s",
+      "title": "Harrison 22e · Ch 459: Myasthenia Gravis and Other Diseases of the Neuromuscular Junction",
+      "file": "harrison22e_ch459_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "Myasthenia gravis (MG) causes painless, fatigable skeletal muscle weakness—especially ocular, bulbar, and proximal muscles—with preserved reflexes and normal sensation, peaking in men in their 50s–60s and requiring early serologic confirmation before immunosuppression or surgery."
+    },
+    {
+      "number": "H437s",
+      "title": "Harrison 22e · Ch 437: Introduction to Cerebrovascular Diseases",
+      "file": "harrison22e_ch437_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "Stroke is a clinical diagnosis—an abrupt-onset neurologic deficit from a vascular cause—that demands immediate brain imaging to exclude hemorrhage and rapid vascular localization to guide reperfusion and secondary prevention."
+    },
+    {
+      "number": "H458s",
+      "title": "Harrison 22e · Ch 458: Guillain-Barré Syndrome and Other Immune-Mediated Neuropathies",
+      "file": "harrison22e_ch458_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "Guillain-Barré syndrome (GBS) is an acute, monophasic, ascending areflexic polyradiculoneuropathy requiring immediate IVIg or plasma exchange—never corticosteroids—and close ICU monitoring for ventilatory failure and autonomic instability."
+    },
+    {
+      "number": "H436s",
+      "title": "Harrison 22e · Ch 436: Seizures and Epilepsy",
+      "file": "harrison22e_ch436_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "Late adulthood is the second incidence peak for seizures—driven chiefly by stroke, tumors, dementia, metabolic derangements, and proconvulsant medications—so managing an older adult with a paroxysmal spell hinges on distinguishing seizure from syncope, checking for high-risk structural lesions, and choosing an antiseizure drug with minimal drug interactions."
+    },
+    {
+      "number": "H438s",
+      "title": "Harrison 22e · Ch 438: Ischemic Stroke",
+      "file": "harrison22e_ch438_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "Acute ischemic stroke management is a race to rescue the reversible ischemic penumbra through emergent CT, rapid IV thrombolysis or mechanical thrombectomy, and protocolized stroke-unit care—followed by etiology-specific secondary prevention focused on atrial fibrillation, carotid stenosis, and aggressive vascular risk control."
+    },
+    {
+      "number": "H387s",
+      "title": "Harrison 22e · Ch 387: Periarticular Disorders of the Extremities",
+      "file": "harrison22e_ch387_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "Periarticular bursitis, tendinopathy, and capsulitis are localized soft-tissue syndromes that mimic intra-articular arthritis in older adults."
+    },
+    {
+      "number": "H439s",
+      "title": "Harrison 22e · Ch 439: Intracerebral Hemorrhage",
+      "file": "harrison22e_ch439_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "Intracerebral hemorrhage (ICH) accounts for ~10% of all strokes yet carries a 35–45% first-month mortality, making immediate airway protection, noncontrast CT localization, rapid anticoagulation reversal, and recognition of posterior fossa emergencies decisive in older adults."
+    },
+    {
+      "number": "H26s",
+      "title": "Harrison 22e · Ch 26: Neurologic Causes of Weakness and Paralysis",
+      "file": "harrison22e_ch26_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "True motor weakness must first be separated from geriatric mimics—pain, joint stiffness, fatigability, sensory ataxia, bradykinesia, and apraxia—before localizing the lesion along the motor pathway."
+    },
+    {
+      "number": "H321s",
+      "title": "Harrison 22e · Ch 321: Acute Kidney Injury",
+      "file": "harrison22e_ch321_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "In older adults, age-related loss of renal functional reserve and arteriolar hyalinosis strip away the kidney's buffer against hypotension and nephrotoxins, while low muscle mass lowers baseline serum creatinine (SCr) so that a doubling from 0.4 to 0.8 mg/dL already constitutes Stage 2 AKI even within normal laboratory limits."
+    },
+    {
+      "number": "H247s",
+      "title": "Harrison 22e · Ch 247: Electrocardiography",
+      "file": "harrison22e_ch247_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "In older adults—where polypharmacy, diuretic electrolyte shifts, COPD, hypertension, and occult intracranial or pericardial crises routinely converge—the 12-lead ECG serves as an immediate bedside window into life-threatening metabolic derangements, drug toxicities, sudden-death risk, and ischemia well before laboratory or imaging results return."
+    },
+    {
+      "number": "H286s",
+      "title": "Harrison 22e · Ch 286: ST-Segment Elevation Myocardial Infarction",
+      "file": "harrison22e_ch286_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "ST-segment elevation myocardial infarction (STEMI) results from abrupt thrombotic occlusion of an epicardial coronary artery after plaque rupture or erosion, and mortality is approximately fourfold higher in patients aged >75 years than in younger patients."
+    },
+    {
+      "number": "H80s",
+      "title": "Harrison 22e · Ch 80: Oncologic Emergencies",
+      "file": "harrison22e_ch80_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "Oncologic emergencies fall into three groups—structural-obstructive lesions, metabolic/hormonal derangements, and treatment-related complications—where minutes-to-hours decisions preserve neurologic function, circulation, and renal survival."
+    },
+    {
+      "number": "H133s",
+      "title": "Harrison 22e · Ch 133: Infective Endocarditis",
+      "file": "harrison22e_ch133_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "In older adults, infective endocarditis (IE) increasingly involves degenerative valves, surgical or transcatheter prosthetic valves (TAVR-PVE), cardiac implantable electronic devices (CIEDs), and health care–associated bacteremia, yet fever is frequently blunted in elderly, debilitated, or renal-failure patients—so disciplined use of the 2023 Duke-ISCVID criteria, pathogen-matched bactericidal regimens, and early surgical recognition is decisive."
+    },
+    {
+      "number": "H355s",
+      "title": "Harrison 22e · Ch 355: Cirrhosis and Its Complications",
+      "file": "harrison22e_ch355_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "Cirrhosis is defined histopathologically by stage 4 fibrosis (hepatic stellate cell–driven collagen deposition) with architectural distortion and regenerative nodules, yet fibrosis can partially reverse if the underlying insult is removed."
+    },
+    {
+      "number": "H384s",
+      "title": "Harrison 22e · Ch 384: Gout and Other Crystal-Associated Arthropathies",
+      "file": "harrison22e_ch384_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "Monosodium urate (MSU), calcium pyrophosphate (CPP), calcium apatite, and calcium oxalate (CaOx) microcrystals cause acute and chronic arthritis that disproportionately burdens older adults—with gout shifting toward upper-extremity and postmenopausal diuretic-associated presentations and CPP deposition reaching nearly 50% prevalence above age 85; polarized light microscopy of synovial fluid is mandatory both to distinguish crystal species and to rule out coexisting septic arthritis."
+    },
+    {
+      "number": "H56s",
+      "title": "Harrison 22e · Ch 56: Fluid and Electrolyte Disturbances",
+      "file": "harrison22e_ch56_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "Plasma sodium reflects total-body water balance rather than volume status, whereas extracellular fluid volume reflects total-body sodium content—a distinction that is critical in older adults, where blunted thirst drives high-mortality hypernatremia, chronic \"asymptomatic\" hyponatremia precipitates gait instability, falls, and fractures, and overlapping urine electrolytes plus RAAS-blocking drugs complicate both sodium and potassium management."
+    },
+    {
+      "number": "H66s",
+      "title": "Harrison 22e · Ch 66: Anemia and Polycythemia",
+      "file": "harrison22e_ch66_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "Anemia affects 11% of community-dwelling adults and up to 40% of nursing home residents older than 65 years, independently predicting death, hospitalization, and frailty, and is frequently multifactorial."
+    },
+    {
+      "number": "H58s",
+      "title": "Harrison 22e · Ch 58: Acidosis and Alkalosis",
+      "file": "harrison22e_ch58_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "Older adults with CKD, diabetes, cirrhosis, heart failure, diuretic therapy, or hypoalbuminemia frequently present with masked high-anion-gap acidoses, hyporeninemic hypoaldosteronism (type 4 RTA), or mixed acid-base disorders where a normal pH or uncorrected anion gap hides severe pathology."
+    },
+    {
+      "number": "H305s",
+      "title": "Harrison 22e · Ch 305: Disorders of the Pleura",
+      "file": "harrison22e_ch305_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "In older adults presenting with dyspnea, heart failure is the most common cause of pleural effusion overall, whereas bacterial pneumonia and malignancy lead exudates—and pulmonary embolism is the diagnosis most commonly overlooked."
+    },
+    {
+      "number": "H79s",
+      "title": "Harrison 22e · Ch 79: Infections in Patients with Cancer",
+      "file": "harrison22e_ch79_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "Older adults with cancer frequently accumulate overlapping host-defense defects—from tumor obstruction and marrow failure to cytotoxic chemotherapy, prolonged corticosteroids, and targeted B-cell or cellular therapies—while infectious and noninfectious syndromes (drug pneumonitis, Sweet syndrome, cancer fever) closely mimic one another."
+    },
+    {
+      "number": "H57s",
+      "title": "Harrison 22e · Ch 57: Hypercalcemia and Hypocalcemia",
+      "file": "harrison22e_ch57_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "In older adults—where hypoalbuminemia, chronic kidney disease, occult malignancy, immobilization, and polypharmacy (thiazides, proton pump inhibitors, bisphosphonates, denosumab) frequently intersect—every abnormal serum calcium requires albumin correction first, followed immediately by an intact parathyroid hormone (PTH) level to separate parathyroid-driven disease from malignancy, vitamin D disorders, or severe magnesium depletion."
+    },
+    {
+      "number": "H322s",
+      "title": "Harrison 22e · Ch 322: Chronic Kidney Disease",
+      "file": "harrison22e_ch322_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "In older adults—where an octogenarian woman with a \"normal\" serum creatinine can already harbor a GFR <50 mL/min/1.73 m² and most patients die of cardiovascular disease before ever reaching dialysis—chronic kidney disease (CKD) management hinges on staging both eGFR and albuminuria, unloading glomerular hyperfiltration (ACEi/ARB + SGLT2 inhibitor), adjusting renally cleared drugs, and preventing metabolic, bone, and uremic crises."
+    },
+    {
+      "number": "H70s",
+      "title": "Harrison 22e · Ch 70: Enlargement of Lymph Nodes and Spleen",
+      "file": "harrison22e_ch70_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "After age 50, the probability that enlarged lymph nodes reflect malignancy rises sharply while benign reactive causes decline, and in older adults with splenomegaly or prior splenectomy, recognizing hypersplenism versus functional or surgical hyposplenism prevents missed hematologic disease and fatal encapsulated sepsis."
+    },
+    {
+      "number": "H22s",
+      "title": "Harrison 22e · Ch 22: Fever of Unknown Origin",
+      "file": "harrison22e_ch22_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "In older adults, fever of unknown origin (FUO) is most often an atypical presentation of a common disease—especially noninfectious inflammatory diseases such as giant cell arteritis (up to 17% of elderly FUO), occult infections, and malignant lymphoma—making a disciplined, clue-driven workup and withholding premature glucocorticoids before 18F-FDG-PET/CT or temporal artery biopsy essential."
+    },
+    {
+      "number": "H41s",
+      "title": "Harrison 22e · Ch 41: Hemoptysis",
+      "file": "harrison22e_ch41_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "In older adults with hemoptysis, the first clinical decision is identifying life-threatening bleeding—where patients die of asphyxiation long before anemia appears—while recognizing that age >40 years mandates chest CT even when a chest radiograph is normal."
+    },
+    {
+      "number": "H30s",
+      "title": "Harrison 22e · Ch 30: Coma",
+      "file": "harrison22e_ch30_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "In older hospitalized patients, metabolic, toxic, and pharmacologic causes of coma are far more common than structural brain lesions—yet every unresponsive patient demands an immediate, structured brainstem-reflex exam to separate reversible bihemispheric suppression from herniation, posterior-circulation stroke, and awake coma mimics."
+    },
+    {
+      "number": "H69s",
+      "title": "Harrison 22e · Ch 69: Bleeding and Thrombosis",
+      "file": "harrison22e_ch69_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "In older adults, the clinical history—not a routine laboratory panel—drives hemostatic assessment, separating benign connective-tissue fragility (senile purpura) and medication effects from true bleeding disorders while recognizing that venous thrombosis risk rises sharply with age to ~1/200 per year among octogenarians."
+    },
+    {
+      "number": "H311s",
+      "title": "Harrison 22e · Ch 311: Approach to the Patient with Critical Illness",
+      "file": "harrison22e_ch311_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "Caring for a critically ill older adult demands rapid bedside stabilization—often before full comorbidity history is available—paired with early recognition of shock physiology, lung-protective support, and timely goals-of-care alignment when recovery is not achievable."
+    },
+    {
+      "number": "H285s",
+      "title": "Harrison 22e · Ch 285: Non-ST-Segment Elevation Acute Coronary Syndrome (Non-ST-Segment Elevation Myocardial Infarction and Unstable Angina)",
+      "file": "harrison22e_ch285_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "In older adults, non-ST-segment elevation myocardial infarction (NSTEMI) is rising in incidence alongside obesity, diabetes mellitus, and chronic kidney disease (CKD), yet older adults, women, and patients with diabetes frequently present with anginal equivalents (dyspnea, epigastric discomfort, nausea, or weakness) and are undertreated in clinical registries despite higher mortality—making disciplined risk stratification, bleeding-conscious antithrombotic dosing, and timely invasive triage essential."
+    },
+    {
+      "number": "H142s",
+      "title": "Harrison 22e · Ch 142: Encephalitis",
+      "file": "harrison22e_ch142_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "In older adults, acute viral encephalitis often masquerades as delirium, stroke, or acute behavioral decompensation, yet age (>30 years) and depressed consciousness at antiviral initiation sharply worsen survival and functional recovery in herpes simplex virus (HSV) encephalitis—making immediate empiric IV acyclovir, accurate CSF/MRI/EEG interpretation, and awareness of early false-negative HSV CSF PCR (≤72 h) decisive."
+    },
+    {
+      "number": "H51s",
+      "title": "Harrison 22e · Ch 51: Gastrointestinal Bleeding",
+      "file": "harrison22e_ch51_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "Older adults with gastrointestinal bleeding (GIB) generally die from decompensation of underlying comorbidities rather than exsanguination, making early hemodynamic stabilization, restrictive transfusion, and risk-stratified endoscopy the cornerstones of ward care."
+    },
+    {
+      "number": "H53s",
+      "title": "Harrison 22e · Ch 53: Abdominal Swelling and Ascites",
+      "file": "harrison22e_ch53_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "In older adults presenting with new abdominal distention, separating the six Fs—especially distinguishing cirrhosis (84% of ascites) from heart failure and malignancy—starts with targeted bedside exam, ultrasound, and early diagnostic paracentesis."
+    },
+    {
+      "number": "H67s",
+      "title": "Harrison 22e · Ch 67: Disorders of Granulocytes and Monocytes",
+      "file": "harrison22e_ch67_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "In older adults on polypharmacy and antimicrobials, iatrogenic drug-induced neutropenia—caused either by marrow suppression (e.g., carbamazepine, clozapine, trimethoprim-sulfamethoxazole, chloramphenicol, antithyroid drugs) or by immune hapten-mediated destruction (penicillins, cephalosporins, sulfonamides)—is the most frequent and clinically urgent leukocyte disorder, and distinguishing neutropenia-causing drugs from neutrophilia-inducing agents (lithium, glucocorticoids, G-CSF, NSAIDs) is repeatedly tested on the Stage A exam (pp."
+    },
+    {
+      "number": "H314s",
+      "title": "Harrison 22e · Ch 314: Approach to the Patient with Shock",
+      "file": "harrison22e_ch314_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "In older adults, shock—organ dysfunction from an imbalance between cellular oxygen supply and demand—frequently masks itself behind chronic hypertension (hypoperfusion at \"normal\" blood pressures), nodal-blocking drugs or conduction disease that blunt reflex tachycardia, and occult hemorrhage (GI, retroperitoneal, or thigh after hip fracture), presenting first as new delirium or oliguria."
+    },
+    {
+      "number": "H315s",
+      "title": "Harrison 22e · Ch 315: Sepsis and Septic Shock",
+      "file": "harrison22e_ch315_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "Sepsis is life-threatening organ dysfunction caused by a dysregulated host response to infection, and septic shock is the subset with profound circulatory, cellular, and metabolic abnormalities carrying mortality up to 40%."
+    },
+    {
+      "number": "H127s",
+      "title": "Harrison 22e · Ch 127: Approach to the Acutely Ill Infected Febrile Patient",
+      "file": "harrison22e_ch127_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "In an acutely ill infected patient, early recognition of infectious disease emergencies—and immediate pairing of empirical antimicrobials with urgent surgical or adjunctive therapy—decides survival."
+    },
+    {
+      "number": "H143s",
+      "title": "Harrison 22e · Ch 143: Acute Meningitis",
+      "file": "harrison22e_ch143_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "*In older adults (>55–60 years), acute bacterial meningitis carries substantially higher mortality (age >50 is an independent predictor of death), frequently lacks classic Kernig's or Brudzinski's signs while cervical spondylosis causes false-positive neck stiffness, and requires adding ampicillin to cover Listeria monocytogenes alongside immediate dexamethasone, vancomycin, ceftriaxone/cefepime, and acyclovir*."
+    },
+    {
+      "number": "H17s",
+      "title": "Harrison 22e · Ch 17: Headache",
+      "file": "harrison22e_ch17_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "In adults older than 55 years, any new-onset headache is a red flag that shifts the priority from primary headache syndromes to dangerous secondary causes—above all temporal (giant cell) arteritis (mean onset age 70, the leading cause of rapidly developing bilateral blindness in adults >60), intracranial hemorrhage, chronic subdural hematoma, mass lesions, meningitis, and acute glaucoma."
+    },
+    {
+      "number": "H49s",
+      "title": "Harrison 22e · Ch 49: Diarrhea and Constipation",
+      "file": "harrison22e_ch49_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "In older adults, diarrhea and constipation carry disproportionate risks of life-threatening dehydration, fecal impaction causing overflow diarrhea, drug-induced or microscopic colitis, and hospitalization-triggered dyssynergic constipation—making bedside digital rectal examination (DRE), disciplined mechanism-based triage, and recognition of colorectal red flags essential before invasive testing or empirical therapy."
+    },
+    {
+      "number": "H136s",
+      "title": "Harrison 22e · Ch 136: Osteomyelitis",
+      "file": "harrison22e_ch136_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "In older adults, osteomyelitis predominantly affects the vertebral column (incidence sixfold higher in men aged ≥70 years), prosthetic joints, sternotomy wounds, and neuropathic/ischemic diabetic feet—yet fever and leukocytosis are frequently absent, making normal CRP/ESR for exclusion, withholding antibiotics in stable patients until microbiological proof, and recognizing necrotic bone (sequestra) or implants decisive for cure."
+    },
+    {
+      "number": "H42s",
+      "title": "Harrison 22e · Ch 42: Hypoxia and Cyanosis",
+      "file": "harrison22e_ch42_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "In older adults with limited cardiac or cerebrovascular reserve, hypoxia rapidly precipitates decompensated heart failure, myocardial ischemia, or acute confusion—while severe anemia frequently masks cyanosis even during dangerous arterial desaturation."
+    },
+    {
+      "number": "H15s",
+      "title": "Harrison 22e · Ch 15: Chest Discomfort",
+      "file": "harrison22e_ch15_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "In older adults and women, myocardial ischemia frequently presents without classic substernal chest pain—appearing instead as isolated dyspnea, fatigue, diaphoresis, faintness, or nausea (\"anginal equivalents\")—while age alone pushes patients aged ≥65–76 years out of low-risk emergency decision-aid tiers."
+    },
+    {
+      "number": "H147s",
+      "title": "Harrison 22e · Ch 147: Infections Acquired in Health Care Facilities",
+      "file": "harrison22e_ch147_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "Older adults who cycle between long-term care facilities (LTCFs) and acute hospitals carry the highest risk of health care–associated infections (HAIs) and multidrug-resistant organisms (MDROs) because of multimorbidity, invasive devices, antibiotic-altered microbiota, and colonization pressure—making transmission-based isolation, evidence-based device bundles, and diagnostic stewardship (avoiding unnecessary urine and Clostridioides difficile testing in delirium) core bedside skills (pp."
+    },
+    {
+      "number": "H43s",
+      "title": "Harrison 22e · Ch 43: Edema",
+      "file": "harrison22e_ch43_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "In older adults—where polypharmacy, heart failure, chronic kidney disease, hypoalbuminemia, and stroke-related immobility routinely overlap—systematic bedside evaluation of edema hinges on distinguishing localized vs generalized distribution, checking for severe hypoalbuminemia (<3.0 g/dL), matching physical signs (such as morning periorbital edema vs elevated JVP), and auditing edema-inducing medications (pp."
+    },
+    {
+      "number": "H102s",
+      "title": "Harrison 22e · Ch 102: Iron Deficiency and Other Acquired Anemias Due to Decreased Erythrocyte Production",
+      "file": "harrison22e_ch102_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "In older adults, hypoproliferative anemias—driven by iron deficiency, anemia of inflammation, and anemia of aging—frequently overlap, often lack classic microcytosis, and independently increase muscle weakness, falls, fractures, and mortality; distinguishing true iron deficiency despite inflammation (ferritin <100 μg/L; proposed cutoff 45–70 μg/L in elderly) and excluding gastrointestinal malignancy are core ward priorities."
+    },
+    {
+      "number": "H316s",
+      "title": "Harrison 22e · Ch 316: Cardiogenic Shock and Pulmonary Edema",
+      "file": "harrison22e_ch316_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "In older adults—where age >73 years, prior myocardial infarction (MI), diabetes, and multivessel coronary disease sharply raise risk—cardiogenic shock (CS) carries 40–60% in-hospital mortality, while acute cardiogenic pulmonary edema can be triggered by modest iatrogenic fluid overload or pushed into iatrogenic shock by aggressive combined vasodilators; immediate echocardiography and emergency culprit-only PCI are decisive."
+    },
+    {
+      "number": "H121s",
+      "title": "Harrison 22e · Ch 121: Coagulation Disorders",
+      "file": "harrison22e_ch121_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "Acquired coagulation disorders—liver disease, disseminated intravascular coagulation (DIC), vitamin K deficiency, and acquired coagulation factor inhibitors—are far more common than congenital deficiencies and dominate geriatric hematology."
+    },
+    {
+      "number": "H317s",
+      "title": "Harrison 22e · Ch 317: Cardiovascular Collapse, Cardiac Arrest, and Sudden Cardiac Death",
+      "file": "harrison22e_ch317_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "Sudden cardiac arrest (SCA) and sudden cardiac death (SCD) account for 15% of all deaths and 50% of all cardiac deaths, with <10% of out-of-hospital victims surviving to hospital discharge despite resuscitation."
+    },
+    {
+      "number": "H18s",
+      "title": "Harrison 22e · Ch 18: Low Back Pain",
+      "file": "harrison22e_ch18_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "In older adults, low back pain (LBP)—a leading global cause of years lived with disability—frequently reflects overlapping degenerative pathologies (lumbar spinal stenosis, facet and intraarticular sacroiliac [SI] arthritis, and osteoporotic vertebral compression fractures) alongside a heightened risk of red-flag emergencies such as malignancy, cauda equina syndrome, or abdominal aortic aneurysm; because asymptomatic imaging findings and absent reflexes are widespread with aging, treatment decisions must rest on pain categorization, focused bedside examination, and red-flag screening rather than imaging alone."
+    },
+    {
+      "number": "H375s",
+      "title": "Harrison 22e · Ch 375: The Vasculitis Syndromes",
+      "file": "harrison22e_ch375_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "In older adults, vasculitis—blood vessel wall inflammation causing lumen compromise and downstream tissue ischemia—demands rapid recognition of giant cell arteritis (GCA) / polymyalgia rheumatica (PMR) (almost exclusive to age >50 years) and ANCA-associated vasculitides, where immediate vision- or organ-saving immunosuppression must be preceded by excluding infectious, neoplastic, and drug mimics and paired with rigorous toxicity prevention."
+    },
+    {
+      "number": "H319s",
+      "title": "Harrison 22e · Ch 319: Approach to the Patient with Renal Disease or Urinary Tract Disease",
+      "file": "harrison22e_ch319_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "Evaluating kidney or urinary tract disease begins by matching the history, physical exam, urinalysis, and basic chemistries to a defined renal syndrome before ordering targeted immunologic, imaging, or biopsy studies."
+    },
+    {
+      "number": "H379s",
+      "title": "Harrison 22e · Ch 379: Sarcoidosis",
+      "file": "harrison22e_ch379_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "Sarcoidosis is a multisystem inflammatory disease of unknown cause characterized by tightly formed nonnecrotizing granulomas affecting the lungs in >90% of cases."
+    },
+    {
+      "number": "H332s",
+      "title": "Harrison 22e · Ch 332: Approach to the Patient with Gastrointestinal Disease",
+      "file": "harrison22e_ch332_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "Evaluating gastrointestinal (GI) complaints starts with separating organic structural, vascular, inflammatory, or neoplastic disease from disorders of gut-brain interaction (DGBIs) through symptom timing, alarm features, and targeted testing."
+    },
+    {
+      "number": "H347s",
+      "title": "Harrison 22e · Ch 347: Approach to the Patient with Liver Disease (Evaluation of Liver Function)",
+      "file": "harrison22e_ch347_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "Evaluating suspected liver disease requires answering three questions—(1) etiologic diagnosis (guided by hepatocellular, cholestatic, or mixed biochemical patterns), (2) grading (activity/severity), and (3) staging (fibrosis/cirrhosis)—using targeted history, examination, liver-test batteries (detailed in Ch."
+    },
+    {
+      "number": "H55s",
+      "title": "Harrison 22e · Ch 55: Azotemia and Urinary Abnormalities",
+      "file": "harrison22e_ch55_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "In older adults, gradual loss of muscle mass from chronic illness, malnutrition, or glucocorticoids can mask steep drops in glomerular filtration rate (GFR) behind unimpressive plasma creatinine levels, while hemodynamic acute kidney injury (AKI) from combined NSAIDs and ACE inhibitors/ARBs, obstructive uropathy, urogenital malignancy, myeloma light-chain proteinuria (missed by dipstick), and acquired polyuria syndromes are high-yield bedside traps."
+    },
+    {
+      "number": "H48s",
+      "title": "Harrison 22e · Ch 48: Nausea, Vomiting, and Indigestion",
+      "file": "harrison22e_ch48_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "In older adults, managing nausea, vomiting, and indigestion hinges on three high-stakes ward rules: unexplained dyspepsia above age 60 requires initial upper endoscopy to exclude malignancy, polypharmacy (opioids, NSAIDs, GLP-1 receptor agonists, antiparkinsonian agents, SNRIs) is a frequent reversible driver, and antiemetic/acid-suppressant prescribing must weigh irreversible tardive dyskinesia with metoclopramide (highest in older patients), QTc prolongation, and long-term PPI toxicities."
+    },
+    {
+      "number": "H52s",
+      "title": "Harrison 22e · Ch 52: Jaundice",
+      "file": "harrison22e_ch52_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "In older adults, jaundice—first detectable as scleral icterus once serum bilirubin reaches ≥51 μmol/L (3 mg/dL)—demands structured triage: painless cholestatic jaundice carries high risk for biliary or pancreatic malignancy and choledocholithiasis, polypharmacy makes drug-induced liver injury common, and albumin plus prothrombin time rapidly separate acute obstruction from chronic cirrhosis or severe hepatocellular failure."
+    },
+    {
+      "number": "H295s",
+      "title": "Harrison 22e · Ch 295: Approach to the Patient with Disease of the Respiratory System",
+      "file": "harrison22e_ch295_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "Older adults frequently narrow their daily physical activities to conceal progressive dyspnea on exertion, making targeted functional questioning essential—before combining bedside examination, spirometry/lung volumes/DLCO, arterial blood gases, and chest imaging to separate obstructive, restrictive, and pulmonary vascular disorders."
+    },
+    {
+      "number": "H14s",
+      "title": "Harrison 22e · Ch 14: Pain: Pathophysiology and Management",
+      "file": "harrison22e_ch14_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "In older adults, safe and effective analgesia requires matching therapy to the pain mechanism (nociceptive vs neuropathic) while avoiding predictable geriatric harms—NSAID GI bleeding, nephrotoxicity, hypertension, and cardiovascular events; TCA anticholinergic, orthostatic, and cardiac conduction toxicity (making SNRIs such as duloxetine or venlafaxine first-line for neuropathic pain in the elderly); and opioid oversedation, respiratory depression (especially with benzodiazepines), and normeperidine neurotoxicity in renal impairment."
+    },
+    {
+      "number": "H20s",
+      "title": "Harrison 22e · Ch 20: Fever",
+      "file": "harrison22e_ch20_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "In older adults, baseline oral temperature drops by 0.02°C per decade, serious infections frequently present with a blunted or absent febrile response, and every 1°C rise above 37°C increases oxygen consumption by 13%—making fever both harder to detect and far harder for frail cardiopulmonary reserves to tolerate."
+    },
+    {
+      "number": "H120s",
+      "title": "Harrison 22e · Ch 120: Disorders of Platelets and Vessel Wall",
+      "file": "harrison22e_ch120_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "In older adults, platelet and vascular disorders center on drug-induced thrombocytopenia, heparin-induced thrombocytopenia (HIT) (a prothrombotic emergency), myelodysplastic syndrome presenting as isolated thrombocytopenia (mandating bone marrow examination at >60 years), acquired von Willebrand syndrome (MGUS and Heyde's syndrome in aortic stenosis), uremic/antiplatelet dysfunction, and senile purpura."
+    },
+    {
+      "number": "H40s",
+      "title": "Harrison 22e · Ch 40: Cough",
+      "file": "harrison22e_ch40_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "In older adults, impaired cough drives retained secretions, aspiration, atelectasis, and recurrent pneumonia, whereas excessive chronic cough provokes rib fractures, syncope, hernias, urinary incontinence, and exhaustion."
+    },
+    {
+      "number": "H39s",
+      "title": "Harrison 22e · Ch 39: Dyspnea",
+      "file": "harrison22e_ch39_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "In older adults, dyspnea—a strictly subjective, self-reported sensation of breathing discomfort—reaches a community prevalence of up to 37% at age ≥70 years (up to one-half of inpatients and one-quarter of ambulatory patients), is multifactorial in up to one-third of patients, and predicts outcomes in COPD better than FEV₁ alone."
+    },
+    {
+      "number": "H16s",
+      "title": "Harrison 22e · Ch 16: Abdominal Pain",
+      "file": "harrison22e_ch16_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "In very old, debilitated, obtunded, or immunocompromised adults, catastrophic intraabdominal emergencies frequently present with mild pain, absent fever, normal WBC counts, and minimal or absent guarding; neither low pain intensity nor preserved hunger excludes life-threatening disease, and the misleading label \"acute or surgical abdomen\" should never be used."
+    },
+    {
+      "number": "H243s",
+      "title": "Harrison 22e · Ch 243: Approach to the Patient with Possible Cardiovascular Disease",
+      "file": "harrison22e_ch243_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "Evaluating suspected cardiovascular disease in older adults requires a systematic four-part NYHA diagnosis, careful grading of functional decline against prior baseline, vigilance for bidirectional cardiac–systemic links (such as hyperthyroidism behind atrial fibrillation and unexplained heart failure in an elderly patient), and disciplined use of echocardiography and invasive procedures only when results change management."
+    },
+    {
+      "number": "H50s",
+      "title": "Harrison 22e · Ch 50: Unintentional Weight Loss",
+      "file": "harrison22e_ch50_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "Clinically important unintentional weight loss (UWL)—defined as >5% body weight loss over 6–12 months—is a high-risk geriatric syndrome predicting falls, fractures, pressure ulcers, immune impairment, functional decline, and 1- to 2-year mortality."
+    },
+    {
+      "number": "H388s",
+      "title": "Harrison 22e · Ch 388: Approach to the Patient with Endocrine Disorders",
+      "file": "harrison22e_ch388_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "description": "Endocrine evaluation rests on a single bedside discipline: confirm hormonal dysfunction biochemically before ordering imaging, then interpret hormone pairs through negative-feedback physiology."
+    },
+    {
       "number": "syllabus",
       "title": "Required syllabus - geriatrics subspecialty exam 2026",
       "file": "required_syllabus.md",
