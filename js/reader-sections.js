@@ -356,7 +356,7 @@ window.HazzardSections = (() => {
       handle.setAttribute('aria-valuenow',width);return width;
     };
     if(initial)set(initial);
-    const sign=side==='sections'?-1:1;
+    const sign=side==='sections'?1:-1;
     let start=null;
     handle.onpointerdown=e=>{start={x:e.clientX,width:panel.offsetWidth};handle.setPointerCapture(e.pointerId);};
     handle.onpointermove=e=>{if(start)set(start.width+sign*(e.clientX-start.x));};
@@ -372,7 +372,7 @@ window.HazzardSections = (() => {
     installSheetGestures();
     release();release=()=>{};targets=new Map();refreshHeading=()=>{};
     document.body.classList.remove('with-section-outline');
-    scroll.querySelector(':scope > .section-outline-slot')?.remove();
+    document.getElementById('readerSectionOutline')?.remove();
     const pane = document.querySelector('[data-pane="contents"]');
     pane.querySelector('.sections-chapter-bar')?.remove();
     pane.querySelector('.section-picker-list')?.remove();
@@ -524,7 +524,7 @@ window.HazzardSections = (() => {
     }
     release=()=>{for(const dispose of disposers)dispose();};
     {
-       let outline,outlineSlot;
+      let outline;
       function mountOutline(){
         outline=document.createElement('nav');
         const label=document.createElement('h2'),links=document.createElement('ul');
@@ -541,8 +541,7 @@ window.HazzardSections = (() => {
         outline.addEventListener('wheel',scrollFromReadingGutter,{passive:false});
         addPanelHandle(outline,'sections');
         hide.onclick=()=>{setPanelPreference('sectionsHidden',true);layout();};
-         outlineSlot=document.createElement('div');outlineSlot.className='section-outline-slot';
-         outlineSlot.append(outline);scroll.prepend(outlineSlot);
+        document.getElementById('readerViewport').before(outline);
       }
       edge.onclick=event=>{
         if(!desktop.matches)return;
@@ -557,7 +556,7 @@ window.HazzardSections = (() => {
         const visible=reading&&desktop.matches&&!panelPreference('sectionsHidden');
         edge.hidden=!reading||visible;
         if(visible&&!outline)mountOutline();
-         if(outline){outline.hidden=!visible;outlineSlot.hidden=!visible;}
+        if(outline)outline.hidden=!visible;
         document.body.classList.toggle('with-section-outline', visible);
         if(visible)queue();
       }

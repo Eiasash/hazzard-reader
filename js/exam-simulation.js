@@ -412,7 +412,7 @@ window.HazzardSimulation = (() => {
         for(const img of host.querySelectorAll('img'))img.onerror=()=>{img.replaceWith(Object.assign(document.createElement('p'),{textContent:'Question image unavailable. Reconnect to download it.'}));};
         if(s?.status==='submitted'&&host.querySelector('.mcq-explanation')){const q=questions(s,all)[s.position];linkifyReviewReferences(q);HazzardMCQ.answerOverview(host.querySelector('.mcq-explanation'),q,q.o.map((_,i)=>i),scoreAccepted(q,s.sitting));HazzardMCQ.summaryPassage(host.querySelector('.mcq-explanation'),summaryURL(q,reviewTargetFor(q)));window.HazzardAnswerHighlights?.attach(host.querySelector('.mcq-explanation'),q,q.o.map((_,i)=>i));}
         if(host.querySelector('.mcq-question'))window.HazzardTables?.question(host,questions(s,all)[s.position]);
-        HazzardMCQ.mountQuestionControls(host);
+        HazzardMCQ.dockActions(host);
         const confirm=host.querySelector('.sim-submit-sheet');
         if(confirm){
           confirm.addEventListener('cancel',event=>{event.preventDefault();confirm.querySelector('[data-sim=cancel]').click();});
