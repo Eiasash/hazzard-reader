@@ -131,6 +131,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     let weakSession=null;
     function weakURL(step){
       const url=new URL(location.href);
+      url.searchParams.delete('weakRestart');
       url.searchParams.set('session',weakSession.ids.join(','));
       url.searchParams.set('weakRun',weakSession.token);
       url.searchParams.set('weakStep',String(step+1));

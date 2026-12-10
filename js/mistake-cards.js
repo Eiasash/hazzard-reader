@@ -92,7 +92,7 @@ window.HazzardMistakeCards = (() => {
     const topic=params.get('weakTopic');
     const saved=readPractice()[topic];
     const run=params.get('weakRun');
-    if(run||saved?.ids.length&&!saved.finished)return saved;
+    if(run||!params.has('weakRestart')&&saved?.ids.length&&!saved.finished)return saved;
     const session={token:crypto.randomUUID(),ids,answers:{},cleared:saved?.cleared||{},resume:0,finished:false};
     writePractice(topic,session);
     return session;
