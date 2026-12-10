@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v629",
+      "date": "2026-12-11",
+      "changes": [
+        "Back exactly where you were after a lock or restart, Back steps to the previous question, one search group per chapter, and a calmer Home and Notebook."
+      ]
+    },
+    {
       "version": "v628",
       "date": "2026-12-11",
       "changes": [

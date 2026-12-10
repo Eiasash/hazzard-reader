@@ -42,5 +42,7 @@
   :root[data-text-size=large]{--fs:1.0625}
 }
 body,input,select,textarea,button,table{font-family:var(--ui)}
+/* No pull-to-refresh: an accidental pull never reloads a question set or wipes a note being typed. */
+html,body{overscroll-behavior-y:none}
 
 :root[data-font=inter] {--ui:Inter,Heebo,"Noto Sans","Noto Sans Hebrew",system-ui,sans-serif;--reading:var(--ui)}

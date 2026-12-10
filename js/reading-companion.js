@@ -145,6 +145,16 @@ window.HazzardRouter=(()=>{
     if(exit.getAttribute('aria-expanded')!=='true')exit.click();
     return true;
   }
+  // The phone's Back inside a question set steps to the previous question and keeps the set's own entry.
+  function stepBackInsideSet(url){
+    const outgoing=trail.entries[trail.cursor],host=document.querySelector('#readerViewport:not([hidden]) #mcqViewport.question-run:not([hidden])');
+    if(!host||!outgoing?.url||new URL(outgoing.url,location.href).searchParams.has('weakTopic'))return false;
+    const prev=host.querySelector('.mcq-actions [data-mcq=prev]:not(:disabled)');
+    if(!prev)return false;
+    history.pushState({...history.state,hazzardPreviousURL:url.href},'',outgoing.url);
+    prev.click();
+    return true;
+  }
   function isTransientSheetUrl(href){
     try{
       const u=new URL(href,location.href);
@@ -195,7 +205,7 @@ window.HazzardRouter=(()=>{
     ensureInitialEntry();
     function restoreEntry(fromCache){
       const url=new URL(location.href);
-      if(!fromCache&&askToLeaveExam(url,true)){traversing=false;return;}
+      if(!fromCache&&(askToLeaveExam(url,true)||stepBackInsideSet(url))){traversing=false;return;}
       if(fromCache)readTrail();
       const ref=history.state?.hazzardTrail;
       const outgoing=trail.entries[trail.cursor];
