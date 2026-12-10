@@ -17,8 +17,8 @@
   --accent:#5594d7; --on-accent:#101419; --accent-soft:#1d252c; --rule:#777d80; --control:#a4a9ac;
   --focus:#efb969; --deep:#292d31; --on-deep:#fff; --on-deep-muted:#d6ddd8;
   --note-bg:#28231c; --note-edge:#e3b675;
-  --type-small:max(13px,calc(var(--type-body)*.75));
-  --type-label:max(13px,calc(var(--type-body)*.8125));
+  --type-small:calc(var(--type-body)*.8);
+  --type-label:calc(var(--type-body)*.875);
   --secondary-weight:500;
 }
 body {font-family:var(--ui);letter-spacing:normal}

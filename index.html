@@ -809,7 +809,7 @@ window.HazzardBootFailure=error=>{
   }
 };
 </script>
-<template id="readerBoot"><script src="js/reader-app.js?release=v617" integrity="sha256-KyJGsxiQjciAj1GcCec+PTEDLEkLqDBbIKkcwGvkhUk="></script></template>
+<template id="readerBoot"><script src="js/reader-app.js?release=v618" integrity="sha256-DiDIwJbHI5h7eJtUZg93mP/UaJPJw//j0rQ44IgZWW0="></script></template>
 <script>
 {
   const spec=document.querySelector('#readerBoot').content.firstElementChild;
@@ -847,6 +847,7 @@ window.HazzardBootFailure=error=>{
 
   </div>
 
+  <a class="home-today" data-review-link href="?chapter=bank&amp;review=1&amp;today=1"><strong>Today</strong><span data-practice-due>Loading…</span></a>
   <section id="homeRecent" hidden><h2>Recently read</h2><ul></ul></section>
   <div class="home-progress-card"><a class="home-coverage" id="homeCoverage" hidden href="?stats=1"><span class="home-ring"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle class="stats-ring" cx="50" cy="50" r="40"/><circle class="stats-arc" id="homeArc" cx="50" cy="50" r="40" pathLength="100" stroke-dasharray="0 100" transform="rotate(-90 50 50)"/><text id="homeFirstTry" x="50" y="52" text-anchor="middle" dominant-baseline="middle">–</text></svg><span>Right first time</span></span><span class="home-bars"><span class="home-bars-title">Hazzard &amp; Israeli law reading</span><span class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5.5c2.5-1 5.5-1 8 .5v13c-2.5-1.5-5.5-1.5-8-.5zM20 5.5c-2.5-1-5.5-1-8 .5v13c2.5-1.5 5.5-1.5 8-.5z"/></svg><span>Book chapters</span><span id="homeReadCount">…</span><span class="home-meter" id="homeRead" role="progressbar" aria-label="Hazzard and Israeli law chapters read" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><i></i></span></span><span class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="3.5" width="14" height="17" rx="2"/><path d="M8.5 8.5h7M8.5 12h7M8.5 15.5h4"/></svg><span>Summaries</span><span id="homeStudiedCount">…</span><span class="home-meter" id="homeStudied" role="progressbar" aria-label="Hazzard and Israeli law summaries read" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><i></i></span></span><span class="home-bars-title">Exam practice</span><span id="homeCoverageLine" class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1 1-1.1 1.8M12 17v.01"/></svg><span>Past-exam questions</span><span id="homeAnsweredCount">…</span><span class="home-meter" id="homeAnswered" role="progressbar" aria-label="Official exam questions answered" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><i></i></span></span><small id="homeAnsweredToday" class="meta" hidden></small></span></a></div>
   <p class="meta" id="homeExamPace" hidden></p>
@@ -915,17 +916,14 @@ window.HazzardBootFailure=error=>{
   <form class="settings-exam-date" novalidate><label for="examDateInput">Exam date</label><small id="examDatePurpose" class="exam-date-purpose">Sets your daily study pace.</small><input id="examDateInput" type="text" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="DD/MM/YYYY" aria-describedby="examDateNote examDatePurpose"><button type="button" id="examDateClear" class="quiet" hidden>Clear</button><p class="meta" id="examDateNote"></p><button type="submit" id="examDateSave" class="primary" hidden>Save</button></form>
 
 
-<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v617</small></section>
+<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v618</small></section>
 
 <p id="offlineReady" class="meta" role="status" hidden></p>
 
 </section><section data-pane="whatsNew" tabindex="0" data-title="What’s new" hidden><div id="whatsNewList" aria-live="polite"></div></section><section data-pane="contents" data-title="In this chapter" hidden><ul class="rows"></ul></section><section data-pane="practice" data-title="Practice" hidden>
 <h1 class="sr-only route-heading" tabindex="-1">Practice</h1>
 <a class="practice-due" data-review-link href="?chapter=bank&amp;review=1&amp;today=1"><strong><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1 1-1.1 1.8M12 17v.01"/></svg>Today<span aria-hidden="true"> · </span><span data-practice-due>Loading…</span></strong><span aria-hidden="true">›</span></a>
-<div class="practice-due practice-questions">
-  <a href="?chapter=bank&amp;browse=1"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 12h16M4 19h16"/></svg>Questions</a>
-  <a href="?chapter=bank&amp;startPractice=1" aria-label="Start answering questions">Start</a>
-</div>
+<a class="practice-due practice-questions" href="?chapter=bank&amp;browse=1"><strong><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h2m3 0h11M4 12h2m3 0h11M4 18h2m3 0h11"/></svg>Questions</strong><span aria-hidden="true">›</span></a>
 <a id="practiceSyllabus" class="practice-due" href="?practice=1&amp;panel=syllabus"><strong><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 12h16M4 19h16"/></svg>Required syllabus</strong><span aria-hidden="true">›</span></a>
 <a class="practice-due" href="?tab=flashcards&amp;order=due"><strong><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="7" width="13" height="10" rx="2"/><path d="M7.5 4h11a2 2 0 0 1 2 2v8"/></svg>Flashcards</strong><span aria-hidden="true">›</span></a>
 <a class="practice-due" href="?chapter=mock&amp;n=20" ><strong><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 7h9M18 7h1M5 17h1M10 17h9"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg>Create a test</strong><span aria-hidden="true">›</span></a>

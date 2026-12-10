@@ -131,7 +131,6 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     let weakSession=null;
     function weakURL(step){
       const url=new URL(location.href);
-      url.searchParams.delete('weakRestart');
       url.searchParams.set('session',weakSession.ids.join(','));
       url.searchParams.set('weakRun',weakSession.token);
       url.searchParams.set('weakStep',String(step+1));
@@ -1348,10 +1347,11 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
        const edit=HazzardPracticeDirectory.writeFilters(new URL('?chapter=bank&browse=1',location.href),draft);
       const resume=paper?'<section class="previous-test"><h2>'+(paper.finished?'Previous test result':'Previous test')+'</h2><p>'+paper.ids.length+' questions · '+testAnswerCount(paper)+' answered</p><button type="button" class="test-outline" data-mcq="resume">'+(paper.finished?'View result':'Resume test')+'</button></section>':'';
        host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page mock-builder">'+
-          '<a href="'+escape(edit.href)+'">Choose questions</a>'+
+          '<section class="practice-card test-config"><a class="test-config-link" href="'+escape(edit.href)+'">'+HazzardIcon('filter')+'<span>Choose questions</span><span aria-hidden="true">›</span></a>'+
           '<p role="status" data-pool-status></p>'+
-         '<label class="test-length">Number of questions <input id="testQuestionCount" type="number" inputmode="numeric" min="1" max="100" required value="'+draft.length+'"></label>'+
-         storageAlertHTML()+'<div class="mock-builder-actions"><button data-mcq="start" class="primary" disabled>Start timed test</button> <a href="?chapter=mock&amp;simulation=1">Full past papers</a></div>'+resume+'</div>';
+          '<label class="test-length">Number of questions <input id="testQuestionCount" type="number" inputmode="numeric" min="1" max="100" required value="'+draft.length+'"></label>'+
+          storageAlertHTML()+'<div class="mock-builder-actions"><button data-mcq="start" class="primary" disabled>Start timed test</button></div></section>'+resume+
+          '<a class="practice-card test-config-link" href="?chapter=mock&amp;simulation=1">'+HazzardIcon('calendar')+'<span>Full past papers</span><span aria-hidden="true">›</span></a></div>';
       if(poolTerm!==draft.term.trim())updatePoolSearch();else updateBuilderCount();
     }
     function newPaper(){
@@ -1381,7 +1381,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         if(lifetime.signal.aborted)return;
          let toc,context,fullRefs=null;
          const lawChapter=chapter==='law',articleChapter=chapter==='articles';
-         const crossChapter=browsing||directoryPick&&params.has('topics');
+         const crossChapter=bankMode&&(browsing||directoryPick&&params.has('topics'));
         const chapterData=/^\d+$/.test(chapter)&&window.HazzardHomeSummary?await HazzardEvidence.forChapter(chapter):null;
         const compactBank=(bankMode||lawChapter||articleChapter)&&window.HazzardHomeSummary;
         const chapterIds=chapterData?.currentChapters?.[chapter];
@@ -1487,8 +1487,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
            directory.addStems(candidates,chapterData?.directoryStems);
           if(lifetime.signal.aborted)return;
           if(browsing){
-            loaded=true;host.classList.add('is-directory');onHeader?.(bankMode?'Questions':null,candidates.length>0);
-             directoryRemember=directory.mount(host,candidates,{chapter,topics:directory.topicOptions(candidates,bookChapters,topics,directoryMembers),members:directoryMembers,answers,saved:readSaved(),canTime,signal:lifetime.signal});
+            loaded=true;host.classList.add('is-directory');onHeader?.(bankMode?'Questions':null,!bankMode&&candidates.length>0);
+             directoryRemember=directory.mount(host,candidates,{chapter,topics:bankMode?directory.topicOptions(candidates,bookChapters,directoryMembers):[],members:directoryMembers,answers,saved:readSaved(),canTime,signal:lifetime.signal});
              search.restore();return;
            }
            const prior=history.state?.directorySession;

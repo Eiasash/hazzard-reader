@@ -4,7 +4,7 @@ Each step is a real screenshot of this checkout at 412 px in both themes, with t
 outlined in the screenshot. A refresh uses a restored profile and excludes personal free text.
 Run after a release changes a screen the guide shows, then run tools/generate_asset_list.py:
 
-    python tools/build_guide.py --backup PATH
+    python tools/build_guide.py
     python tools/build_guide.py --backup PATH 10
 """
 import argparse
@@ -79,8 +79,8 @@ def steps(page, url):
            120, [guide], [])
 
     go('?practice=1')
-    page.locator('[data-review-link]').scroll_into_view_if_needed()
-    today = box(page, '[data-review-link]')
+    page.locator('[data-pane=practice] [data-review-link]').scroll_into_view_if_needed()
+    today = box(page, '[data-pane=practice] [data-review-link]')
     create_test = box(page, '[data-pane="practice"] a[href*="chapter=mock"][href*="&n="]')
     questions = box(page, '[data-pane="practice"] .practice-questions')
     yield ('Today',
@@ -200,6 +200,11 @@ def steps(page, url):
     page.locator('[data-exam-sitting]').first.click()
     yield (None,'Confirm the sitting, track and duration',HEIGHT,[box(page,'.exam-start-card [type="submit"]')],[])
 
+    go('?chapter=bank&browse=1')
+    page.locator('.directory-topic-line').click()
+    yield (None,'Choose chapters in Topics. All and None apply to the whole list. Use Find a chapter to narrow the list, then tap Done.',
+           HEIGHT,[box(page,'.directory-topic-header')],[])
+
     go('?chapter=drugs&via=practice', 1500)
     page.locator('#drugSearch').fill('Donepezil'); page.wait_for_timeout(1300)
     page.locator('summary', has_text='Donepezil').first.click(); page.wait_for_timeout(1000)
@@ -229,13 +234,20 @@ def steps(page, url):
 
     go('?stats=1#weak-spots')
     topic=page.locator('[data-weak-topic]').first
-    topic.click()
+    if topic.count():
+        topic.click()
+        target=box(page,'.weak-topic-practice')
+    else:
+        target=box(page,'.weak-empty')
     yield ('Review Weak spots',
-           'Open Weak spots from Practice. Topics appear at 10 misses; expand a topic for concepts missed more than once. Practise resumes any unfinished set.',
-           580, [box(page,'.weak-topic-practice')], [])
-    page.locator('.weak-concepts:visible a').first.click()
-    page.locator('.mistake-card h1').wait_for()
-    yield (None,'A Weak spots concept card',HEIGHT,[box(page,'.mistake-card h1')],[])
+           'Open Weak spots from Practice. Topics appear at 10 misses. Expand a topic for concepts missed more than once, or tap Practise to work through its questions.',
+           580, [target], [])
+    if topic.count():
+        page.locator('.weak-concepts:visible a').first.click()
+        page.locator('.mistake-card h1').wait_for()
+        yield (None,'A Weak spots concept card',HEIGHT,[box(page,'.mistake-card h1')],[])
+    else:
+        yield (None,'A Weak spots concept card',0,[],13)
 
     go('?chapter=59s&focus=full&chapterTop=1')
     page.locator('#copy .open-table:visible').first.click()
@@ -337,7 +349,7 @@ img{display:block;width:100%;height:auto}
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--backup',required=True,type=Path)
+    parser.add_argument('--backup',type=Path)
     parser.add_argument('sections',type=int,nargs='*')
     args=parser.parse_args()
     only=set(args.sections)
@@ -356,7 +368,8 @@ def main():
         for theme in ('light','dark'):
             ctx = browser.new_context(viewport={'width':WIDTH,'height':HEIGHT},device_scale_factor=SCALE,color_scheme=theme,service_workers='block')
             page = ctx.new_page()
-            restore(page,url,args.backup)
+            if args.backup:
+                restore(page,url,args.backup)
             page.goto(url+'?tab=settings')
             page.locator('[data-theme-choice='+theme+']').click()
             page.locator('[data-size=medium]').click()

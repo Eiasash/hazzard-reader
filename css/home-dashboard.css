@@ -11,7 +11,11 @@ body #desk.page {
 }
 #desk .dashboard-intro {margin:0 0 9px;font:400 var(--type-body)/1.5 var(--ui)}
 #desk[data-answered]:not([data-answered="0"]) .dashboard-intro {display:none}
-#desk .home-priorities {display:block;margin:0}
+#desk .home-today {
+  display:flex;align-items:center;justify-content:space-between;gap:.5em;padding:.5em .75em;
+  min-block-size:var(--tap-min);border:1px solid var(--rule);border-radius:8px;
+  background:var(--surface);color:var(--ink);text-decoration:none;font:400 var(--type-control)/1.35 var(--ui);
+}
 body #desk .dashboard-resume {
   position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;
   gap:0 10px;min-height:0;margin:0;padding:6px 12px;border:0;border-inline-start:3px solid var(--accent);

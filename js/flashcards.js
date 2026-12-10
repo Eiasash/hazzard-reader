@@ -28,7 +28,7 @@ window.HazzardFlashcards = (() => {
   }
   const dailyRoute=()=>new URL(location.href).searchParams.get('daily')==='1';
   async function dailyCards(){
-    const plan=dailyState(),{cards}=await index(),records=gradesFor(cards),now=HazzardReview.day();
+    const {cards}=await index(),records=gradesFor(cards),plan=dailyState(),now=plan.day;
     const due=[...cards,...personalCards(records)].filter(card=>records[card.id]&&!records[card.id].removed&&dueDay(records[card.id])<=now);
     const ids=new Set(due.map(card=>card.id));
     const gradedToday=Object.values(records).filter(r=>!r.removed&&r.grade!=='new'&&r.at>0&&HazzardReview.day(r.at)===now).length;
@@ -66,7 +66,7 @@ window.HazzardFlashcards = (() => {
     host.hidden=false;host.replaceChildren();const plan=dailyState();
     if(plan.done){host.replaceChildren();host.hidden=true;return;}
     const hook=await dailyHook();
-    if(!host.isConnected||host.hidden||!dailyRoute())return;
+    if(!host.isConnected||host.hidden||!dailyRoute()||dailyState()!==plan)return;
     if(hook)host.append(HazzardMemoryAids.render(hook.chapter,[hook.aid],false));
     const finish=document.createElement('button');finish.type='button';finish.className='primary';finish.textContent='Finish today';
     finish.onclick=()=>{plan.done=true;saveDaily();element('flashcardDone').textContent='Today complete';element('todayBackPractice').hidden=false;host.replaceChildren();host.hidden=true;};
@@ -204,6 +204,7 @@ window.HazzardFlashcards = (() => {
     return {
       scope: cur.scope || 'all',
       order: cur.order || 'all',
+      day: cur.day,
       ids: Array.isArray(cur.ids) ? cur.ids.slice() : undefined,
       position: cur.position || 0,
       cardId,
@@ -216,6 +217,7 @@ window.HazzardFlashcards = (() => {
     requested = {
       scope: state.scope || 'all',
       order: state.order || 'all',
+      day: state.day,
       ids: Array.isArray(state.ids) ? state.ids.slice() : undefined,
       position: Number.isInteger(state.position) ? state.position : 0,
       cardId: state.cardId || null,
@@ -382,20 +384,25 @@ window.HazzardFlashcards = (() => {
        order: ['all','due','new'].includes(order)?order:legacyCardLink?'all':'due',
       cardId
     };
-     let target = requested || history.state?.hazzardFlashcards || urlDefault;
-     if(['missed','mistakes'].includes(target.order))target=urlDefault;
+    const saved = requested || history.state?.hazzardFlashcards;
+    const today = HazzardReview.day(), daily = dailyRoute();
+    const keepDeck = view => view && (!daily&&view.order!=='due'||view.day===today);
+    let target = saved || urlDefault;
+    if(['missed','mistakes'].includes(target.order))target=urlDefault;
+    if(saved&&!keepDeck(target))target={scope:target.scope,order:target.order};
     requested = null;
-    if (isRequested) lastUndo = null;
+    if (isRequested || saved&&!keepDeck(saved)) lastUndo = null;
     session = null;
     element('flashcardCount').textContent = 'Opening flashcards…';
-    element('flashcardArticle').hidden = element('flashcardCompletion').hidden = true;
+    element('flashcardArticle').hidden = element('flashcardCompletion').hidden = element('dailyMemoryHook').hidden = true;
     const undoBar = element('flashcardUndo');
     if (undoBar) undoBar.hidden = true;
     element('flashcardError').hidden = true;
     try {
-      const stored = !dailyRoute()&&!target.ids ? await savedDeck(target) : null;
+      const stored = !daily&&!target.ids&&!isRequested ? await savedDeck(target) : null;
       if(request!==currentRequest||!isShowing())return;
-      const next = stored&&(!target.cardId||stored.cardId===target.cardId)?stored:target;
+      const matching = stored&&(!target.cardId||stored.cardId===target.cardId);
+      const next = matching&&keepDeck(stored)?stored:matching?{scope:target.scope,order:target.order}:target;
       const [bundled, yieldOrder] = await Promise.all([
         loadCards(),
         loadYieldOrder(),
@@ -416,7 +423,7 @@ window.HazzardFlashcards = (() => {
       const cardOrder = new Map(cards.map((card, i) => [card.id, i]));
       // Chapters off the 2026 syllabus come last, as in Weakest chapters.
       const elective = chapter => Number(!!window.HazzardElectiveChapters?.has(String(chapter || '')));
-      const grades=gradesFor(cards),today=HazzardReview.day();
+      const grades=gradesFor(cards);
       const deck=cards.filter(card=>(next.scope==='all'||card.chapter===next.scope)&&
         (next.order!=='due'||(grades[card.id]&&dueDay(grades[card.id])<=today)||next.ids?.includes(card.id)));
       const inDeck = new Set(deck.map(card => card.id));
@@ -429,18 +436,19 @@ window.HazzardFlashcards = (() => {
         ids=ids.slice(0,10);
       }
       if(next.order==='due'&&!dailyRoute())ids=ids.slice(0,10);
-      if(dailyRoute()){
-        const plan=dailyState(),remaining=await dailyCards();
+      if(daily){
+        const remaining=await dailyCards(),plan=dailyState();
         if(request!==currentRequest||!isShowing())return;
         if(!plan.ids){plan.ids=remaining;saveDaily();}
         ids=next.ids?ids.filter(id=>plan.ids.includes(id)):remaining.filter(id=>lookup.has(id));
       }
+      if((daily||next.order==='due')&&today!==HazzardReview.day())return show();
       let position = Math.min(next.position || 0, ids.length);
       if (next.cardId && ids[position] !== next.cardId) {
         const found = ids.indexOf(next.cardId);
         if (found >= 0) position = found;
       }
-      session = {scope: next.scope, order: next.order, ids,
+      session = {scope: next.scope, order: next.order, day:today, ids,
         position, revealed: !!next.revealed};
       saveSession();
       render(true);
@@ -456,7 +464,7 @@ window.HazzardFlashcards = (() => {
 
   function restart(order, ids) {
     lastUndo = null;
-    requested = {scope: session?.scope || history.state?.hazzardFlashcards?.scope || 'all', order, ids};
+    requested = {scope: session?.scope || history.state?.hazzardFlashcards?.scope || 'all', order, ids, day:HazzardReview.day()};
     show();
   }
 
@@ -654,6 +662,11 @@ window.HazzardFlashcards = (() => {
     });
     addEventListener('storage', event => {if ((event.key === KEY || event.key === null) && isShowing()) render();});
     addEventListener('pageshow', event => {if (event.persisted && isShowing()) render();});
+    addEventListener('hazzard-review-day', () => {
+      if (!isShowing()) return;
+      if (dailyRoute() || (session?.order || new URLSearchParams(location.search).get('order') || 'due') === 'due') show();
+      else render();
+    });
     addEventListener('hazzard-flashcards-change', () => {if (isShowing()) render();});
     addEventListener('hazzard-plan-change', () => {if (isShowing()) render();});
   }
