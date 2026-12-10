@@ -30,7 +30,7 @@ Eias's phone study site for Hazzard 8e (Stage A board exam). The book is canonic
 
 ## Rules
 - js/exam-simulation.js validResult holds per-basic-sitting all-accepted counts; any change to a basic record's accepted set must update them in the same release.
-- Fast mode: build, check once, deploy. No new guards, sweeps or review rounds unless Eias asks; state time cost before proposing extras.
+- Fast mode: build, check once, deploy. No new guards, sweeps or review rounds unless Eias asks; state time cost before proposing extras. Review findings get one fix pass per finding class, fixed everywhere the class occurs in the release, then the release ships; what a later round finds goes to the next release.
 - One route per job: for each control, link, tab, overlay, badge, label and count, keep it only if it does something no other control does. Replace the old markup, handlers and styling in the same change. The release report names the removals and the remaining route.
 - Retired controls: Unsure, Review intervals, Changed questions, Optional wording updates, Saved topics, the exam-track sub-filter and the All question-source chip. Legacy Unsure flags feed Saved questions at display time; keep all existing stored values. Private question packs are retired. Published Harrison and Ham's questions keep their `pq-` IDs and stored answers. The reader never opens, migrates or deletes the old on-device database.
 - Use the router's shared route snapshot and `HazzardScreenResume` for view state (place, filters, tabs, disclosure groups and cross-outs). Read old records in their existing formats; restore is not a study action and must not rewrite them. Saved answers and marks are notebook data.
