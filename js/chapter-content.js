@@ -26,11 +26,13 @@ function proseWalker(root,filter){
   });
 }
 
+// marked v12 mis-pairs some **bold** runs (e.g. "cm²**, … **>"), leaving literal ** on screen. Pre-convert simple one-line bold.
+function prepareMarkdown(mdText){
+  mdText=String(mdText||'').replace(/(?<![\\*])\*\*(?![\s*])([^*\n]*?\S)(?<![\\*])\*\*(?!\*)/g,'<strong>$1</strong>');
+  return mdText.split('\n').map(line=>line.includes('<')&&line.includes('>')?line.replace(/(?<![\\*\w])\*(?![\s*])([^*\n]*?\S)(?<![\\*])\*(?!\*)/g,'<em>$1</em>'):line).join('\n');
+}
 function renderMarkdown(mdText,chapter,imageSizes={}){
-  // marked v12 mis-pairs some **bold** runs (e.g. "cm²**, … **>"), leaving literal ** on screen. Pre-convert simple one-line bold.
-  mdText=mdText.replace(/(?<![\\*])\*\*(?![\s*])([^*\n]*?\S)(?<![\\*])\*\*(?!\*)/g,'<strong>$1</strong>');
-  mdText=mdText.split('\n').map(line=>line.includes('<')&&line.includes('>')?line.replace(/(?<![\\*\w])\*(?![\s*])([^*\n]*?\S)(?<![\\*])\*(?!\*)/g,'<em>$1</em>'):line).join('\n');
-  let html=marked.parse(mdText);
+  let html=marked.parse(prepareMarkdown(mdText));
   html=html.replace(/<table>/g,'<div class="table-wrap" tabindex="0" role="region" aria-label="Table" data-md="1"><table>');
   html=html.replace(/<\/table>/g,'</table></div>');
   html=html.replace(/<blockquote>\s*/g,'<div class="note">').replace(/\s*<\/blockquote>/g,'</div>');
@@ -423,22 +425,19 @@ function findFirstBookProse(copy){
   }
   return null;
 }
-function foldFrontPracticeNotes(copy,chapter){
+function foldFrontNotes(copy,chapter){
   if(!/^\d+$/.test(String(chapter))||copy.querySelector('.front-practice-note'))return;
   const boundary=findFirstBookProse(copy)||copy.querySelector('a.pg[data-page]');
   if(!boundary)return;
   for(const note of [...copy.querySelectorAll(':scope > .note')]){
     if(!(note.compareDocumentPosition(boundary)&Node.DOCUMENT_POSITION_FOLLOWING))continue;
+    // Current-practice notes already sit in the shared fold (foldPractice); only long editorial notes remain.
     const text=note.textContent.trim();
-    const guidance=/^(?:current (?:practice|guidance|clinical distinction))\b/i.test(text);
-    if(!guidance&&text.length<=140)continue;
+    if(text.length<=140||blockLead(text))continue;
     const details=document.createElement('details'),summary=document.createElement('summary');
     details.className='front-practice-note';
     summary.dataset.readerMetadata='front-note';
-    summary.textContent=/^current\s+guidance\b/i.test(text)?'Current guidance note (not the book)'
-      :/^current\s+clinical\s+distinction\b/i.test(text)?'Current clinical distinction (not the book)'
-      :guidance?'Current practice note (not the book)'
-      :'Note before chapter text';
+    summary.textContent='Note before chapter text';
     note.before(details);details.append(summary,note);
   }
 }
@@ -501,7 +500,8 @@ function presentChapter(copy,chapter,title,options={}){
     img.addEventListener('keydown',event=>{if(['Enter',' '].includes(event.key)){event.preventDefault();img.click();}});
   }
   for(const note of copy.querySelectorAll('.study-current-practice,blockquote,.note')){
-    if(!/^(?:current (?:practice|guidance|clinical distinction)|\[sic\b)/i.test(note.textContent.trim()))continue;
+    const text=note.textContent.trim();
+    if(!practiceStart.test(text)&&!/^\[sic\b/i.test(text))continue;
     note.classList.add('reader-guidance');
     for(const p of note.querySelectorAll(':scope>p,:scope>.note>p')){
       if(!p.querySelector('a[href]')||p.closest('.clinical-sources'))continue;
@@ -535,7 +535,7 @@ function presentChapter(copy,chapter,title,options={}){
       details.open=!!details.querySelector('[data-marked],[data-mark-key]');
     }
   }
-  foldFrontPracticeNotes(copy,chapter);
+  foldFrontNotes(copy,chapter);
 }
 // Wrap parenthetical inline citation groups like (p699) or (p895, 900-905) or (Table 55-1, p820)
 // in one span so surrounding parentheses shrink together with the 65% inline citation link.
@@ -692,5 +692,169 @@ function wrapInlineCitations(root,opts={}){
     if(opts.studySources)sizeStudyCitations(block,inNested,skipBlock);
   }
 }
-  return {nonProseSelector,isProseNode,isProseRange,proseWalker,formatHebrewReferences,isolateMixedText,renderMarkdown,smoothPageMarkers,searchText,searchBlocks,textKey,applyLayout,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations,isCitationAside,withoutCitationAsides};
+// One block vocabulary for every screen: Book, Summary, Revision, explanations, flashcards, law and articles.
+const PRACTICE_LABEL=String.raw`current practice(?:\s*\([^)\n]{1,60}\)|\s*[—–-]\s*[^:\n]{1,60})?|current guidance(?:\s*\(separate from the book\))?|current clinical distinction|נוהג עדכני(?:\s*\(לא לפי הספר\))?|פרקטיקה עדכנית(?:\s*\(לא לפי הספר\))?`;
+const TRAP_LABEL=String.raw`(?:exam\s+)?traps?|מלכודת`;
+const BLOCK_LABEL=TRAP_LABEL+'|'+PRACTICE_LABEL;
+const blockLeadRe=new RegExp(String.raw`^\s*(${BLOCK_LABEL})\s*[:：.]\s*`,'iu');
+const trapOnly=new RegExp('^(?:'+TRAP_LABEL+')$','iu');
+const practiceStart=new RegExp('^(?:'+PRACTICE_LABEL+')','iu');
+const practiceLeadRe=new RegExp(String.raw`^\s*(?:${PRACTICE_LABEL})\s*[:：.]\s*`,'iu');
+// A labelled update in the middle of a line needs the explicit "not the book" wording.
+const practiceInline=/(?:current practice\s*\(not the book\)|current guidance\s*\(separate from the book\)|current clinical distinction|נוהג עדכני\s*\(לא לפי הספר\))\s*[:.]/iu;
+// Inside a fold only a generic label is hidden; a label that names its source stays on screen.
+const genericPractice=/^(?:current (?:practice|guidance|clinical distinction)(?:\s*(?:\((?:not the book|separate from the book)\)|[—–-]\s*[^:\n]+))?|נוהג עדכני(?:\s*\(לא לפי הספר\))?|פרקטיקה עדכנית(?:\s*\(לא לפי הספר\))?)$/iu;
+function blockLead(text){
+  const m=blockLeadRe.exec(String(text||''));
+  if(!m)return null;
+  const kind=trapOnly.test(m[1])?'trap':'practice';
+  // "Trap." opens ordinary prose; only "Trap:" is a label.
+  return kind==='trap'&&m[0].trim().endsWith('.')?null:{kind,label:m[1],length:m[0].length};
+}
+// A line reads right to left when it opens with a Hebrew letter or holds more Hebrew than Latin letters.
+function textDir(text){
+  text=String(text||'');
+  if(/[֐-׿]/u.test(text.match(/\p{L}/u)?.[0]||''))return 'rtl';
+  return (text.match(/[֐-׿]/gu)||[]).length>(text.match(/[A-Za-z]/g)||[]).length?'rtl':'ltr';
+}
+function disclosure(title,cls){
+  const d=document.createElement('details'),s=document.createElement('summary');d.className=cls;
+  s.className='reading-disclosure-title';s.dataset.readerMetadata='reading-layout';s.dir='auto';
+  if(title!==undefined)s.textContent=title;
+  d.append(s);return d;
+}
+function practiceFold(he=false){
+  const d=disclosure(he?'נוהג עדכני':'Current practice','study-current-practice');
+  d.firstElementChild.dataset.readerMetadata='study-heading';
+  return d;
+}
+const generatedSelector='[data-reader-metadata]';
+function sourceText(node){
+  const walker=proseWalker(node,{acceptNode(text){return text.parentElement.closest(generatedSelector)?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT;}});
+  let text='',part;
+  while((part=walker.nextNode()))text+=part.data;
+  return text.replace(/\s+/g,' ').trim();
+}
+// The label stays in the text (saved highlights count it) but is read only by screen readers.
+function hideLeadingLabel(container,pattern=practiceLeadRe){
+  const walker=proseWalker(container);
+  const nodes=[];let total='';
+  while(walker.nextNode()){
+    const n=walker.currentNode;
+    if(n.parentElement.closest(generatedSelector+',summary'))continue;
+    nodes.push({n,start:total.length,end:total.length+n.data.length});
+    total+=n.data;
+  }
+  const match=pattern.exec(total);
+  if(!match)return null;
+  const end=match.index+match[0].length;
+  for(const {n,start,end:nodeEnd} of nodes){
+    if(end<=start||match.index>=nodeEnd)continue;
+    const from=Math.max(0,match.index-start),to=Math.min(n.length,end-start);
+    if(to<n.length)n.splitText(to);
+    const target=from?n.splitText(from):n;
+    const span=document.createElement('span');span.className='sr-only';span.dataset.practicePrefix='';
+    target.before(span);span.append(target);
+  }
+  return match[0].replace(/[:.\s]+$/,'').trim();
+}
+function hideGenericLabel(container,text){
+  const lead=blockLead(text);
+  if(lead?.kind==='practice'&&genericPractice.test(lead.label))hideLeadingLabel(container);
+}
+// Some older notes place the printed rule and the labelled update in one
+// list item, occasionally split by the user's highlight markup. Keep every
+// fragment in its original mark unit, including the first piece of text.
+function foldInline(paragraph,register){
+  const walker=document.createTreeWalker(paragraph,NodeFilter.SHOW_TEXT);
+  const start=paragraph.textContent.search(practiceInline);
+  let offset=0,node;
+  while(node=walker.nextNode()){
+    if(offset+node.length<=start){offset+=node.length;continue;}
+    const range=document.createRange();
+    range.setStart(node,start-offset);range.setEnd(paragraph,paragraph.childNodes.length);
+    if(!isProseRange(range))return;
+    const suffix=range.extractContents(),details=practiceFold();
+    details.append(suffix);paragraph.append(details);
+    // extractContents clones an inline ancestor only when the cut divides it.
+    // Both halves continue to belong to the same saved sentence.
+    for(const part of details.querySelectorAll('span[data-unit]'))register(part);
+    return;
+  }
+}
+// Pages with saved-highlight units (Book, Summary, law, articles): fold each current-practice
+// note without changing its text, and set traps apart.
+function foldPractice(copy,register=()=>{}){
+  const mention=/current (?:practice|guidance|clinical distinction)|נוהג עדכני|פרקטיקה עדכנית/i;
+  if(copy.querySelector('[data-study-template="2"]')){
+    for(const note of copy.querySelectorAll('.note')){
+      if(note.closest('.study-current-practice'))continue;
+      const firstP=note.querySelector(':scope > p');
+      const title=firstP&&[...firstP.querySelectorAll(':scope > strong, :scope > span > strong')].find(s=>!s.closest(generatedSelector));
+      if(title&&blockLead(title.textContent.trim())?.kind==='practice'){
+        const details=practiceFold();
+        title.hidden=true;note.before(details);details.append(note);
+        continue;
+      }
+      const text=firstP&&sourceText(firstP);
+      if(text&&blockLead(text)?.kind==='practice'){
+        const details=practiceFold();
+        hideGenericLabel(firstP,text);
+        note.before(details);details.append(note);
+      }
+    }
+  }else for(const paragraph of copy.querySelectorAll('p,li')){
+    if(!mention.test(paragraph.textContent))continue;
+    if(paragraph.closest(generatedSelector+',summary,.study-current-practice,.study-inline-body')||paragraph.querySelector('p,li'))continue;
+    const text=sourceText(paragraph),parent=paragraph.parentElement,inCallout=parent.matches('.note,blockquote');
+    const at=inCallout&&blockLead(text)?.kind==='practice'?0:text.search(practiceInline);
+    if(at<0)continue;
+    if(at>0){foldInline(paragraph,register);continue;}
+    // The whole callout belongs to the update when the label opens it.
+    const note=inCallout&&parent.firstElementChild===paragraph?parent:paragraph;
+    const details=practiceFold();
+    if(note.tagName==='LI'){
+      details.append(...note.childNodes);
+      note.append(details);
+      hideGenericLabel(details,text);
+    }else{
+      note.before(details);
+      details.append(note);
+      hideGenericLabel(note,text);
+    }
+  }
+  markTraps(copy);
+}
+function markTraps(root){
+  for(const el of root.querySelectorAll('p,li')){
+    if(el.querySelector('p,li')||el.closest('summary,.mistake-trap,.mcq-option-explanation,'+generatedSelector))continue;
+    if(blockLead(el.textContent)?.kind!=='trap')continue;
+    const box=el.parentElement?.matches('blockquote,.note')&&el.parentElement.childElementCount===1?el.parentElement:el;
+    // A trap inside a note box is already set apart.
+    if(box.parentElement?.closest('.note,blockquote,.reader-guidance,.mistake-trap,[data-content-block="how-to-read"],[data-study-group="traps"]'))continue;
+    box.classList.add('mistake-trap');
+    if(!box.hasAttribute('dir'))box.dir=textDir(el.textContent);
+  }
+}
+// Screens without saved-highlight units (explanations, flashcards): the same folds and trap blocks.
+function decorateBlocks(root){
+  for(const el of [...root.querySelectorAll('p,li')]){
+    if(el.querySelector('p,li')||el.closest('summary,.study-current-practice,.mcq-option-explanation,'+generatedSelector))continue;
+    const lead=blockLead(el.textContent);
+    if(lead?.kind!=='practice')continue;
+    const box=el.parentElement?.matches('blockquote,.note')&&el.parentElement.firstElementChild===el?el.parentElement:el;
+    const dir=textDir(el.textContent),fold=practiceFold(dir==='rtl');
+    fold.dir=dir;fold.lang=dir==='rtl'?'he':'en';
+    if(box.tagName==='LI'){
+      const body=document.createElement('div');body.className='reader-guidance';body.dir=dir;
+      body.append(...box.childNodes);fold.append(body);box.append(fold);
+    }else{
+      box.classList.add('reader-guidance');box.dir=dir;box.before(fold);fold.append(box);
+    }
+    if(genericPractice.test(lead.label))hideLeadingLabel(fold);
+  }
+  markTraps(root);
+}
+  return {nonProseSelector,isProseNode,isProseRange,proseWalker,formatHebrewReferences,isolateMixedText,renderMarkdown,prepareMarkdown,smoothPageMarkers,searchText,searchBlocks,textKey,applyLayout,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations,isCitationAside,withoutCitationAsides,
+    BLOCK_LABEL,PRACTICE_LABEL,blockLead,textDir,disclosure,practiceFold,sourceText,foldPractice,decorateBlocks};
 })();

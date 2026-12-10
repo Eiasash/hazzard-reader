@@ -1,19 +1,10 @@
 /* Study disclosures preserve the printed order of headings and text. */
 window.HazzardStudyPage = (() => {
-  const {isProseNode,isProseRange,proseWalker}=HazzardChapterContent;
+  const {isProseNode,proseWalker}=HazzardChapterContent;
   const repeats = new WeakMap();
   const normalize = text => text.replace(/\s+/g, ' ').trim();
   const generated = '[data-reader-metadata]';
-  function sourceText(node) {
-    const walker = proseWalker(node, {
-      acceptNode(text) {
-        return text.parentElement.closest(generated) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
-      }
-    });
-    let text = '', part;
-    while ((part = walker.nextNode())) text += part.data;
-    return normalize(text);
-  }
+  const sourceText = node => HazzardChapterContent.sourceText(node);
 
   function family(text) {
     if (/^(?:what (?:the )?exams? asked|(?:\d{4} )?exam questions?|past[- ](?:paper|exam) questions?)\b/i.test(text)) return 'exams';
@@ -22,97 +13,6 @@ window.HazzardStudyPage = (() => {
     if (/^(?:israeli? context|in israel)\b/i.test(text)) return 'israel';
     if (/^(?:summary|\u05e1\u05d9\u05db\u05d5\u05dd)$/i.test(text)) return 'summary';
     return null;
-  }
-
-  // Some older notes place the printed rule and the labelled update in one
-  // list item, occasionally split by the user's highlight markup. Keep every
-  // fragment in its original mark unit, including the first piece of text.
-  function practiceDisclosure(){
-    const details=HazzardReading.disclosure('Current practice','study-current-practice');
-    details.firstElementChild.dataset.readerMetadata='study-heading';
-    return details;
-  }
-  function foldInline(paragraph,label,register){
-    const walker=document.createTreeWalker(paragraph,NodeFilter.SHOW_TEXT);
-    const start=paragraph.textContent.search(label);
-    let offset=0,node;
-    while(node=walker.nextNode()){
-      if(offset+node.length<=start){offset+=node.length;continue;}
-      const range=document.createRange();
-      range.setStart(node,start-offset);range.setEnd(paragraph,paragraph.childNodes.length);
-      if(!isProseRange(range))return;
-      const suffix=range.extractContents(),details=practiceDisclosure();
-      details.append(suffix);paragraph.append(details);
-      // extractContents clones an inline ancestor only when the cut divides it.
-      // Both halves continue to belong to the same saved sentence.
-      for(const part of details.querySelectorAll('span[data-unit]'))register(part);
-      return;
-    }
-  }
-
-  function hideLeadingLabel(container,pattern){
-    const walker=proseWalker(container);
-    const nodes=[];let total='';
-    while(walker.nextNode()){
-      const n=walker.currentNode;
-      if(n.parentElement.closest(generated+',summary'))continue;
-      nodes.push({n,start:total.length,end:total.length+n.data.length});
-      total+=n.data;
-    }
-    const match=pattern.exec(total);
-    if(!match)return null;
-    const end=match.index+match[0].length;
-    for(const {n,start,end:nodeEnd} of nodes){
-      if(end<=start||match.index>=nodeEnd)continue;
-      const from=Math.max(0,match.index-start),to=Math.min(n.length,end-start);
-      if(to<n.length)n.splitText(to);
-      const target=from?n.splitText(from):n;
-      const span=document.createElement('span');span.className='sr-only';span.dataset.practicePrefix='';
-      target.before(span);span.append(target);
-    }
-    return match[0].replace(/[:.\s]+$/,'').trim();
-  }
-
-  function foldPractice(copy,register) {
-    const prefixRe=/^\s*(?:current practice(?:\s*\(not the book\)|\s*[—–-]\s*[^:\n]+)?|current guidance(?:\s*\(separate from the book\))?|current clinical distinction)\s*[:.]\s*/i;
-    if(structured(copy)){
-      for(const note of copy.querySelectorAll('.note')){
-        if(note.closest('.study-current-practice'))continue;
-        const firstP=note.querySelector(':scope > p');
-        const title=firstP&&[...firstP.querySelectorAll(':scope > strong, :scope > span > strong')].find(s=>!s.closest(generated));
-        if(title&&/^Current (?:practice|guidance|clinical distinction)(?:\s*\([^)]+\)|\s*[—–-]\s*[^:\n]+)?\s*[:.]/i.test(title.textContent.trim())){
-          const details=practiceDisclosure();
-          details.firstElementChild.textContent='Current practice';
-          title.hidden=true;note.before(details);details.append(note);
-          continue;
-        }
-        if(firstP&&prefixRe.test(sourceText(firstP))){
-          const details=practiceDisclosure();
-          hideLeadingLabel(firstP,prefixRe);
-          note.before(details);details.append(note);
-        }
-      }
-      return;
-    }
-    const labelled = /(?:current practice\s*\(not the book\)|current guidance\s*\(separate from the book\)|current clinical distinction)\s*[:.]/i;
-    for (const paragraph of copy.querySelectorAll('p,li')) {
-      if (paragraph.closest(generated + ',summary,.study-current-practice,.study-inline-body') || paragraph.querySelector('p,li')) continue;
-      const text = sourceText(paragraph), inCallout = paragraph.parentElement.matches('.note,blockquote');
-      const at = inCallout && prefixRe.test(text) ? 0 : text.search(labelled);
-      if (at < 0) continue;
-      if (at > 0) { foldInline(paragraph, labelled, register); continue; }
-      const note = inCallout && paragraph.parentElement.childElementCount === 1 ? paragraph.parentElement : paragraph;
-      const details = practiceDisclosure();
-      if (note.tagName === 'LI') {
-        details.append(...note.childNodes);
-        note.append(details);
-        hideLeadingLabel(details,prefixRe);
-      } else {
-        note.before(details);
-        details.append(note);
-        hideLeadingLabel(note,prefixRe);
-      }
-    }
   }
 
   function signature(node) {
@@ -1027,5 +927,5 @@ window.HazzardStudyPage = (() => {
       }
       return null;
     }
-    return {mount, applyTopicOrder, reveal, foldPractice, indexBookObjects, structured, hasNumbers, israelHeading, prepareWording, needsPriorWording, decorateAbbreviations, hideAbbrTip, linkifyCitations, findStudyTarget};
+    return {mount, applyTopicOrder, reveal, indexBookObjects, structured, hasNumbers, israelHeading, prepareWording, needsPriorWording, decorateAbbreviations, hideAbbrTip, linkifyCitations, findStudyTarget};
   })();

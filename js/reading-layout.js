@@ -1,7 +1,7 @@
 /* Reading presentation. Original passages, test prompts and mark units stay in the DOM. */
 window.HazzardReading = (() => {
   const clean=text=>String(text||'').replace(/[\u2060\u200e\u200f]/g,'').replace(/\s+/g,' ').trim();
-  const rtl=node=>node.closest('[dir]')?.dir==='rtl'||/^[^\p{L}]*[א-ת]/u.test(clean(node.textContent));
+  const rtl=node=>node.closest('[dir]')?.dir==='rtl'||HazzardChapterContent.textDir(clean(node.textContent))==='rtl';
   function meta(tag,cls,text){
     const e=document.createElement(tag);e.className=cls;e.dataset.readerMetadata='reading-layout';e.dir='auto';
     if(text!==undefined)e.textContent=text;
@@ -12,10 +12,7 @@ window.HazzardReading = (() => {
     if(a.origin!==location.origin){a.target='_blank';a.rel='noopener noreferrer';}
     return a;
   }
-  function disclosure(title,cls){
-    const d=document.createElement('details');d.className=cls;
-    d.append(meta('summary','reading-disclosure-title',title));return d;
-  }
+  const disclosure=(title,cls)=>HazzardChapterContent.disclosure(title,cls);
   function sourceLabel(node){
     return clean(node.getAttribute('aria-label')||node.textContent);
   }
@@ -700,7 +697,7 @@ window.HazzardReading = (() => {
       // Keep the existing Key numbers table shape and saved table identities.
       const retainedLists=!authored&&!he&&lists.some(list=>
         !list.parentElement.closest('li,ul,ol,details.study-current-practice')&&
-        [...list.children].some(el=>el.matches('li')&&!el.querySelector('ul,ol,details')&&!/^Current practice\b/i.test(clean(el.textContent))));
+        [...list.children].some(el=>el.matches('li')&&!el.querySelector('ul,ol,details')&&HazzardChapterContent.blockLead(clean(el.textContent))?.kind!=='practice'));
       if(!retainedLists)for(const list of lists)tableFor(list,he);
     }
     if(he)comparePopulation(copy);
@@ -781,7 +778,7 @@ window.HazzardReading = (() => {
     const buildNotes=copy.querySelector('#chapter-notes');if(buildNotes)buildNotes.hidden=true;
     if(opening)for(const node of [...copy.children]){
       if(!(node.compareDocumentPosition(opening)&Node.DOCUMENT_POSITION_FOLLOWING))continue;
-      if(node.matches('.exam-count,.exam-links,.chapter-exams-reader,.front-practice-note'))opening.after(node);
+      if(node.matches('.exam-count,.exam-links,.chapter-exams-reader,.front-practice-note,details.study-current-practice'))opening.after(node);
     }
     const references=[...copy.querySelectorAll(':scope>.hams-notes-link')];
     const current=copy.querySelector('details[data-reader-metadata="chapter-sources"]');
@@ -790,10 +787,6 @@ window.HazzardReading = (() => {
       fold.dataset.readerMetadata='chapter-sources';
       if(!fold.firstElementChild.querySelector('.ic'))fold.firstElementChild.insertAdjacentHTML('afterbegin',HazzardIcon('link'));
       copy.append(fold);fold.append(...references);
-    }
-    for(const block of copy.querySelectorAll(':scope>.note,:scope>blockquote')){
-      if(!/^\s*current (?:practice|guidance|clinical distinction)/i.test(clean(block.textContent)))continue;
-      const d=disclosure('Current practice','study-current-practice');block.before(d);d.append(block);
     }
     let notes=[],noteNumber=0;
     function finishNotes(){
