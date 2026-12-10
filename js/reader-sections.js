@@ -461,7 +461,7 @@ window.HazzardSections = (() => {
         }
       }
     }
-    function invalidate(){cachedOffsets=null;queue();}
+    function invalidate(){cachedOffsets=null;}
     function update(){
       frame=0;if(!copy.isConnected||scroll.inert)return;
       if(!cachedOffsets){
@@ -489,19 +489,24 @@ window.HazzardSections = (() => {
       const description='Sections · '+active;
       if(edge.title!==description)edge.title=description;
     }
-    function queue(){if(!frame)frame=requestAnimationFrame(update);}
+    function queue(){
+      const outline=document.getElementById('readerSectionOutline');
+      const sheet=document.getElementById('panel');
+      if(!frame&&((outline&&!outline.hidden)||sheet?.dataset.currentPane==='contents')){
+        frame=requestAnimationFrame(update);
+      }
+    }
     refreshHeading=invalidate;
-    scroll.addEventListener('scroll',queue,{passive:true});copy.addEventListener('toggle',invalidate,true);copy.addEventListener('load',invalidate,true);
+    scroll.addEventListener('scrollend',queue,{passive:true});copy.addEventListener('toggle',invalidate,true);copy.addEventListener('load',invalidate,true);
     const sizing=new ResizeObserver(invalidate);sizing.observe(copy);sizing.observe(scroll);
-    disposers.push(()=>{sizing.disconnect();cancelAnimationFrame(frame);scroll.removeEventListener('scroll',queue);copy.removeEventListener('toggle',invalidate,true);copy.removeEventListener('load',invalidate,true);});
-    queue();
+    disposers.push(()=>{sizing.disconnect();cancelAnimationFrame(frame);scroll.removeEventListener('scrollend',queue);copy.removeEventListener('toggle',invalidate,true);copy.removeEventListener('load',invalidate,true);});
     {
       const panelEl = document.getElementById('panel');
       let wasContentsOpen = false;
       const syncOnSheetOpen = () => {
         const openNow = !!panelEl?.open && panelEl.dataset.currentPane === 'contents';
         if (openNow && !wasContentsOpen) {
-          markActiveButtons(activeHeadingId);
+          queue();
           applyGroups(picker);
           requestAnimationFrame(() => {
             const activeBtn = picker.querySelector('.reader-section-link.is-active');
@@ -548,6 +553,7 @@ window.HazzardSections = (() => {
         edge.hidden=!reading||visible;
         outline.hidden = !visible;
         document.body.classList.toggle('with-section-outline', visible);
+        if(visible)queue();
       }
       const observer = new MutationObserver(layout);
       observer.observe(reader, {attributes: true, attributeFilter: ['hidden']});

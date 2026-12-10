@@ -100,7 +100,7 @@ html:not([data-keyboard-navigation]) :focus-visible:not(input, textarea), [tabin
     color: var(--ink); background: var(--surface);
   }
 
-  body.top-bar-hidden #chapterCompanion:not([hidden]) {
+  #chapterCompanion.bars-hidden:not([hidden]) {
     inset-block-start: 0;
   }
   #chapterCompanion .companion-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }

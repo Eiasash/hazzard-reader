@@ -116,10 +116,8 @@ window.HazzardMistakeCards = (() => {
       const [data,topics]=await Promise.all([load(),HazzardStats.missedTopics()]);
       if(!host.isConnected)return;
       const sessions=savedPractice(),rows=topics.filter(topic=>available(topic,sessions));
-      const label=topic=>'<bdi>'+escape(topic.name)+'</bdi><small>'+topic.missed.length+' missed</small>';
       if(!rows.length){
-        host.innerHTML=heading+'<p>No topic has 10 misses yet</p><ul class="weak-card-list weak-nearest">'+
-          topics.slice(0,3).map(topic=>'<li>'+label(topic)+'</li>').join('')+'</ul>';
+        host.innerHTML=heading+'<p>No topic has 10 misses yet</p>';
         return;
       }
       host.innerHTML=heading+'<ul class="weak-card-list">'+rows.map(topic=>{

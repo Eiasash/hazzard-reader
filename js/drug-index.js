@@ -163,8 +163,13 @@ window.HazzardDrugs = (() => {
       function renderPassageItem(p) {
         const row = el('li'), link = el('a', locationLabel(p)); link.href = passageURL(p);
         row.append(link);
+        let excerpt=p.excerpt||'';
+        const heading=p.section?.trim();
+        if(heading&&excerpt.startsWith(heading)&&/^\s+\S/.test(excerpt.slice(heading.length))){
+          excerpt=excerpt.slice(heading.length).trimStart();
+        }
         if(p.sourceLocator){
-          if(p.excerpt)row.append(el('p',p.excerpt,'drug-excerpt'));
+          if(excerpt)row.append(el('blockquote',excerpt,'drug-excerpt content-note'));
           else if(!p.pageArt?.length)row.append(el('small','Mention on the printed page'));
           const seenArt=new Map();
           for(const asset of p.pageArt||[]){
@@ -186,7 +191,7 @@ window.HazzardDrugs = (() => {
             });
             row.append(imageLink);
           }
-        }else row.append(el('p', (p.image ? 'Table entry · ' : '') + p.excerpt, 'drug-excerpt'));
+        }else row.append(el('blockquote', (p.image ? 'Table entry · ' : '') + excerpt, 'drug-excerpt content-note'));
         return row;
       }
       for (const [type, heading, passages] of [['chapter', 'Book passages', chapterPassages], ['study', 'Summary passages', studyPassages]]) {
