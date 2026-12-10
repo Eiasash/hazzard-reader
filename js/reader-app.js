@@ -5520,8 +5520,7 @@ function refreshResume(){
     a.textContent=key==='law'?'Israeli law':manifestChapters.find(c=>String(c.number)===key)?.title||title||chapterLabel(key);
     li.append(a);rows.push(li);if(rows.length===3)break;
   }
-  // Returning readers resume from the Resume card; recent chapters live in the Sections sheet.
-  list.replaceChildren(...rows);shelf.hidden=!rows.length||!!saved;
+  list.replaceChildren(...rows);shelf.hidden=!rows.length;
   HazzardStudyHome.refresh(manifestChapters,homeReadingKeys);
 }
 const homeStores=new Set([PLACE_KEY,BOOKMARK_KEY,READING_KEY,HazzardMCQ.KEY,HazzardMCQ.BAD_KEY,HazzardMCQ.LOG_KEY,HazzardMCQ.SETTINGS_KEY,HazzardReview.KEY,HazzardPlan.KEY]);
