@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v601",
+      "date": "2026-12-10",
+      "changes": [
+        "Practice puts the required syllabus, test search and filters in one place. Saved questions are in Notebook."
+      ]
+    },
+    {
       "version": "v600",
       "date": "2026-12-10",
       "changes": [

@@ -123,8 +123,7 @@
     if(!indexedDB.databases)return {unavailable:'Database enumeration unavailable'};
     const databases=[];
     for(const {name,version} of await indexedDB.databases()){
-      // Private question packs stay out of the report entirely (not even their counts).
-      if(!name?.startsWith('hazzard-')||name==='hazzard-private-packs-v1')continue;
+      if(name!=='hazzard-reader-snapshots-v1'&&name!=='hazzard-reader-diagnostics-v1')continue;
       const db=await new Promise((resolve,reject)=>{const r=indexedDB.open(name);r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error);r.onupgradeneeded=()=>r.transaction.abort()});
       try{
         const stores={};
@@ -218,14 +217,7 @@
     const section=document.getElementById('readerDebug');if(!section)return;
     section.insertAdjacentHTML('beforeend','<div class="debug-actions"><button type="button" data-debug="copy">Copy</button><button type="button" data-debug="save">Save as file</button><button type="button" data-debug="clear">Clear log</button></div><p role="status">Diagnostics stay on this device.</p><textarea aria-label="Select diagnostics to copy" readonly hidden></textarea><pre></pre>');
     const status=section.querySelector('[role=status]'),pre=section.querySelector('pre'),area=section.querySelector('textarea');
-    section.addEventListener('toggle',()=>{
-      if(section.open)pre.textContent=JSON.stringify(basic(),null,2);
-      if(document.querySelector('#panel[open]')?.dataset.currentPane==='tools'){
-        const url=new URL(location.href);
-        if(section.open)url.searchParams.set('debug','1');else url.searchParams.delete('debug');
-        history.replaceState(history.state,'',url);
-      }
-    });
+    window.HazzardDebug={show:()=>{pre.textContent=JSON.stringify(basic(),null,2);}};
     let busy=false;
     section.addEventListener('click',async event=>{
       const action=event.target.closest('[data-debug]')?.dataset.debug;if(!action||busy)return;

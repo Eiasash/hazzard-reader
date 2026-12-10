@@ -227,7 +227,6 @@ body :is(#mcqViewport,#library,.question-search) .question-list-entry>.directory
   margin:0 2px;inline-size:7px;block-size:7px;border:solid var(--accent);
   border-width:0 2px 2px 0;transform:rotate(-45deg);
 }
-body :is(#mcqViewport,#library,.question-search) .question-list-entry>.directory-question[dir=rtl]::after {transform:rotate(135deg)}
 body :is(#mcqViewport,#library,.question-search) .question-sitting .directory-stem {
   display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;text-align:start;
   grid-column:1;grid-row:1;

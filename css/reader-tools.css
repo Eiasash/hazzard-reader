@@ -506,14 +506,9 @@ body:has(#panel[open])>.reader-selection-hint,body>.reader-selection-hint[hidden
 #copy cite.study-locator a[href] {font-size:inherit}
 /* Ham's Primary Care Geriatrics 8e notes: end of a Study page, and the link to them at the head of Book text */
 #copy .hams-notes-intro {color:var(--muted);font:400 var(--chrome)/1.45 var(--ui)}
-#copy .hams-cite {color:var(--muted);font-size:var(--citation-size,.65em);white-space:nowrap}
+#copy .hams-cite {white-space:nowrap}
 #copy .hams-notes-link {margin:.2em 0 .8em;font:600 var(--chrome)/1.3 var(--ui)}
 #copy .hams-notes-link a {color:var(--accent)}
-/* Private packs on this device: their tables scroll in their own box and their pictures fit the column */
-.private-table-scroll {max-inline-size:100%;overflow-x:auto}
-.private-table-scroll table {border-collapse:collapse}
-.private-table-scroll :is(td,th) {border:1px solid var(--rule);padding:2px 6px;vertical-align:top}
-img[data-pack-img] {max-inline-size:100%;block-size:auto}
 :is(abbr,a).study-abbr {color:inherit;text-decoration:none!important;cursor:pointer;-webkit-touch-callout:none;-webkit-user-drag:none}
 :is(abbr,a).study-abbr[data-abbr-section-first] {text-decoration:underline dotted color-mix(in srgb,var(--muted) 58%,transparent)!important;text-decoration-thickness:1px;text-underline-offset:.18em}
 body.marking :is(abbr,a).study-abbr {cursor:inherit}

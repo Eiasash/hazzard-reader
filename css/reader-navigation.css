@@ -371,3 +371,13 @@ body #reader #copy .study-current-practice:not([open]) {margin-block:.3em}
   html body.with-chapter-companion,html body:has(#chapterCompanion:not([hidden])) {--companion-width:clamp(180px,var(--preferred-companion,21vw),35vw)}
   #edgeSections {inset:calc(var(--active-header-height) + 6px) auto auto 6px}
 }
+
+body #chapterHeader.study-header .chapter-heading #chapterHeaderTitle {
+  white-space:normal;line-height:1.2;overflow-wrap:anywhere;
+}
+body:has(#mcqViewport.is-directory:not([hidden])) #chapterHeader.study-header .chapter-heading {
+  inset-inline:52px;
+}
+body:has(#mcqViewport.is-directory:not([hidden])) #chapterHeader.study-header .chapter-heading #chapterHeaderTitle {
+  font-size:min(15px,var(--type-control));
+}

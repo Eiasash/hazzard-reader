@@ -92,7 +92,7 @@ def generate(root=ROOT):
     all_questions = [clean_question(q) for q in json.loads((root / 'data/mcq/all.json').read_text(encoding='utf-8'))]
     # The save validator runs before fetch; derive its exact Basic sitting IDs here.
     sittings = json.loads((root / 'data/mcq/exam-catalog.json').read_text(encoding='utf-8')).get('basicSittings', {})
-    simulation = root / 'js/exam-simulation.js'
+    simulation = root / 'js/exam-attempt-store.js'
     original = simulation.read_text(encoding='utf-8')
     updated, count = re.subn(r'(  // BEGIN GENERATED BASIC SITTINGS\n).*?(\n  // END GENERATED BASIC SITTINGS)',
                              lambda m: m[1] + '  const BASIC_SITTINGS = ' + json.dumps(sittings, separators=(',', ':')) + ';' + m[2], original, flags=re.S)

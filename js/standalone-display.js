@@ -1,4 +1,4 @@
-/* Apply the reader's saved appearance on the guide and private packs pages. */
+/* Apply the reader's saved appearance in the guide. */
 (() => {
   const root = document.documentElement;
   const system = matchMedia('(prefers-color-scheme: dark)');
