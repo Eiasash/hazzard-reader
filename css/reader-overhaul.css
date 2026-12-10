@@ -102,7 +102,6 @@ body.keyboard-open #findBar .find-actions {flex:0 0 auto;display:inline-flex;ali
 body.keyboard-open #findBar #findCount {flex:none;padding:0 2px;font-size:var(--type-small);white-space:nowrap}
 body.finding.keyboard-open #reader {padding-top:104px}
 #readerSectionOutline .reader-section-link {padding:9px 5px;font:600 var(--type-control)/1.4 var(--ui)}
-#readerSectionOutline .reader-section-link bdi,.section-picker-list .reader-section-link bdi {min-width:0;overflow-wrap:break-word}
 /* Chapters keep the user's sort and expose one searchable list. */
 #library .library-search {display:grid;gap:8px;padding-top:12px;min-inline-size:0;max-inline-size:100%;box-sizing:border-box}
 #library #chapterSearch {box-sizing:border-box;width:100%;min-inline-size:0;max-inline-size:100%;height:auto;min-height:48px;padding:10px 13px;margin:0;border:1px solid var(--control);border-radius:8px;background:var(--surface);font:600 var(--type-body)/1.35 var(--ui)}
