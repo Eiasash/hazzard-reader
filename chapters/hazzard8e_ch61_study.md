@@ -41,7 +41,7 @@ Classic PD begins with **asymmetric rest tremor** (4–6 Hz, pill-rolling, **les
   - **CBS:** markedly asymmetric rigidity/dystonia, **alien limb**, cortical sensory loss, apraxia, myoclonus.
 - **DLB vs PDD (1-year rule):** dementia before or **≤1 year** after motor onset = **DLB** (fluctuating cognition, recurrent visual hallucinations, RBD, spontaneous parkinsonism, extreme neuroleptic sensitivity); dementia **>1 year** after established PD = **PDD** (~50% by 10 years).
 
-<p class="section-sources">Sources: <a href="?chapter=61#p936">Hazzard p. 936</a> (<a href="?chapter=61#book-table-61-1">Table 61-1</a>), <a href="?chapter=61#p939">pp. 939–943</a> (<a href="?chapter=61#book-table-61-3">Tables 61-3</a> and <a href="?chapter=61#book-table-61-4">61-4</a>, <a href="?chapter=61#book-figure-61-1">Figure 61-1</a>); <a href="https://pubmed.ncbi.nlm.nih.gov/26474316/">Postuma et al. MDS 2015</a>; American Academy of Neurology essential tremor summary 2011; Dementia with Lewy Bodies Consortium 2017; Siderowf et al. <em>Lancet Neurology</em> 2023.</p>
+<p class="section-sources">Sources: <a href="?chapter=61#p936">Hazzard p. 936</a> (<a href="?chapter=61#book-table-61-1">Table 61-1</a>), <a href="?chapter=61#p939">pp. 939–943</a> (<a href="?chapter=61#book-table-61-3">Tables 61-3</a> and <a href="?chapter=61#book-table-61-4">61-4</a>, <a href="?chapter=61#book-figure-61-1">Figure 61-1</a>).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5aff8ef3237b31ebc14818a4,mcq-fe0fe26539d3780822b8f018,mcq-584a3091801f4b8f87c4f086,mcq-592ed9671a2804086a3079b9,mcq-639704ca0a2e07b231f57fca,mcq-a107f1d68006598cfe6fe356,mcq-13fabc9f0d6f8fd34d20852e,mcq-c1a3dda929d99ddfdddc6b5c">Asked 8x · 2026, 2025, 2024, 2023, 2021</a></p>
 
 ## Motor pharmacotherapy and surgical treatment
@@ -61,7 +61,7 @@ Classic PD begins with **asymmetric rest tremor** (4–6 Hz, pill-rolling, **les
 
 **Device-assisted and surgical therapy:** Consider when **≥6 levodopa doses/day** fail to control disabling off-time or dyskinesias. **Deep brain stimulation (DBS)** of STN or GPi treats **levodopa-responsive motor fluctuations and medication-refractory tremor** ONLY in patients with **intact cognition**, no severe uncontrolled psychiatric illness, and no atypical parkinsonism (axial symptoms do not improve). **Continuous levodopa-carbidopa intestinal gel** (PEG-J) or subcutaneous foslevodopa/apomorphine infusion bypasses gastric emptying for severe fluctuations when DBS is unsuitable.
 
-<p class="section-sources">Sources: <a href="?chapter=61#p943">Hazzard pp. 943–947</a>, <a href="?chapter=61#p949">p. 949</a> (<a href="?chapter=61#book-table-61-5">Tables 61-5</a>, <a href="?chapter=61#book-table-61-6">61-6</a>, and <a href="?chapter=61#book-table-61-7">61-7</a>); American Academy of Neurology early PD guideline 2021; European Academy of Neurology and Movement Disorder Society–European Section DBS guideline 2022; <a href="https://www.nice.org.uk/guidance/ta934/chapter/1-Recommendations">NICE TA934, 2023</a>; <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_14_76181124.pdf">Israeli Ministry of Health APO-go label</a>; <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a0e47a9d-78e7-4523-983a-aa259f221736">Tasmar</a>, <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=28e806e4-951c-40a9-9f0c-d0929caf054c">Vyalev</a>, <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f3552b6e-5ae7-4993-aa1a-e399c4a7080a">Onapgo</a>, and <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=63d9d4aa-5f92-45b0-98d0-d6ec38b727cb">amantadine</a> labels.</p>
+<p class="section-sources">Sources: <a href="?chapter=61#p943">Hazzard pp. 943–947</a>, <a href="?chapter=61#p949">p. 949</a> (<a href="?chapter=61#book-table-61-5">Tables 61-5</a>, <a href="?chapter=61#book-table-61-6">61-6</a>, and <a href="?chapter=61#book-table-61-7">61-7</a>).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-704a1bc1d1352115cfd1c494,mcq-7c399ddd1ed048f9ccb52dbf,mcq-7a90308e12b3ad9cc1b6f81a,mcq-8967c8cfe2bde76fda19ff30,mcq-16cdb9d2de9f736383dda397,mcq-991b3e62e78d2629cd03bad6,mcq-3ed537d091c4ac13b638e895,mcq-229f23d07885f884509c55bc,mcq-5fc8a91de7d78511b9bbba72">Asked 9x · 2026, 2025, 2024, 2022, 2021</a></p>
 
 ## Nonmotor features and complications
@@ -73,7 +73,7 @@ Nonmotor symptoms — hyposmia, constipation, RBD, depression, anxiety, apathy, 
 - **RBD (dream enactment):** secure bedroom safety first, remove exacerbating antidepressants if feasible, and treat with **melatonin** (preferred in older/cognitively impaired adults) or **clonazepam 0.5–2 mg QHS**.
 - **Cognition & autonomic care:** **rivastigmine** (or donepezil) for PDD/DLB; fluids/salt, compression stockings, head-up tilt, **midodrine**, **fludrocortisone**, or droxidopa for orthostatic hypotension; PEG/macrogol for constipation; sublingual atropine drops or botulinum toxin for sialorrhea.
 
-<p class="section-sources">Sources: <a href="?chapter=61#p942">Hazzard p. 942</a>, <a href="?chapter=61#p945">pp. 945–948</a> (<a href="?chapter=61#book-table-61-7">Table 61-7</a>), <a href="?chapter=59#p912">Chapter 59 p. 912</a>; <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e6bea44-57d6-4bac-9328-46e1ee59f83b">Nuplazid label, 2026</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/36515157/">Howell et al. American Academy of Sleep Medicine RBD guideline, 2023</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=61#p942">Hazzard p. 942</a>, <a href="?chapter=61#p945">pp. 945–948</a> (<a href="?chapter=61#book-table-61-7">Table 61-7</a>), <a href="?chapter=59#p912">Chapter 59 p. 912</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c422e711b9b76e815a130a7a,mcq-dac49a0a832949e5496bfde8,mcq-d1250479506c48ee2bf3b920,mcq-fb38ffdddc5df94e127de7f1,mcq-b722617aa8858adb7209c45d">Asked 5x · 2026, 2024, 2022, 2021</a></p>
 
 ## Rehabilitation, gait, and continuing care
@@ -82,7 +82,7 @@ Early **multidisciplinary rehabilitation** preserves mobility and independence: 
 
 **Gait localization trap:** Parkinsonian gait is narrow-based, stooped, shuffling, and festinating with reduced arm swing and en-bloc turning, whereas a **wide-based, cautious, foot-watching gait** (worsening in the dark / positive Romberg) indicates **peripheral sensory neuropathy**, NOT PD. Screen fall risk with **TUG (>12 s)** or **SPPB (<7)**, assess home hazards, evaluate bone health/osteoporosis, ensure **on-time inpatient levodopa administration**, and integrate early palliative care for advanced dysphagia, recurrent aspiration, and caregiver burden.
 
-<p class="section-sources">Sources: <a href="?chapter=61#p948">Hazzard pp. 948–950</a> (<a href="?chapter=61#book-figure-61-2">Figure 61-2</a>); Swanson &amp; Robinson, <em>Medical Clinics of North America</em> 2020.</p>
+<p class="section-sources">Sources: <a href="?chapter=61#p948">Hazzard pp. 948–950</a> (<a href="?chapter=61#book-figure-61-2">Figure 61-2</a>).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7a1406b4b7eebfa0139f33f4">Asked 1x · 2021</a></p>
 
 ## Past exam questions
@@ -268,7 +268,6 @@ After age 60, <strong>prevalence reaches 1%–2%</strong> (incidence 27.2–107.
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">

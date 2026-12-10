@@ -90,7 +90,7 @@ In men, total testosterone declines about 1.2% per year. Lower dehydroepiandrost
 
 ![CT reconstruction of osteoporotic vertebra and femur showing marrow fat (yellow) replacing red marrow (p. 761)](hazzard8e_ch51_figure51-1.webp)
 
-<p class="section-sources">Sources: <a href="?chapter=51#p759">Hazzard pp. 759–768</a> (<a href="?chapter=51#book-table-51-1">Table 51-1</a>, <a href="?chapter=51#book-table-51-2">Table 51-2</a>); Harrison 22e pp. 3269, 3291–3297; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9546973/">BHOF Clinician's Guide (2022)</a>; Marshall, BMJ 1996.</p>
+<p class="section-sources">Sources: <a href="?chapter=51#p759">Hazzard pp. 759–768</a> (<a href="?chapter=51#book-table-51-1">Table 51-1</a>, <a href="?chapter=51#book-table-51-2">Table 51-2</a>).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-d445375f0e6d51ddd11cf38f">Asked 1x · 2020</a></p>
 
 ## Clinical presentation, secondary causes, and risk assessment
@@ -227,7 +227,7 @@ no: Screen women >65 yr, at-risk postmenopausal women <65 yr, and at-risk men wi
 When osteoporosis, acute compression fracture, Z-score ≤ -2.0, or male osteoporosis is found, run targeted secondary-cause laboratory tests (p. 768)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=51#p768">Hazzard pp. 768–772</a> (<a href="?chapter=51#book-table-51-3">Table 51-3</a>, <a href="?chapter=51#book-table-51-4">Table 51-4</a>, <a href="?chapter=51#book-figure-51-7">Figure 51-7</a>); <a href="?chapter=97#p1532">Hazzard Ch. 97 p. 1532</a>; Harrison 22e pp. 3293–3298, 3310–3311; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9546973/">BHOF Clinician's Guide (2022)</a>; <a href="https://doi.org/10.1002/acr.25240">ACR GIOP Guideline (2022)</a>; <a href="https://doi.org/10.1210/clinem/dgae250">ESE/Endocrine Society (2024)</a>; <a href="https://www.fraxplus.org/frax-plus">FRAXplus (2026)</a>; <a href="https://call.gov.il/product-page/100353">Israeli MoH Health Basket</a>; Malmstrom, 2016.</p>
+<p class="section-sources">Sources: <a href="?chapter=51#p768">Hazzard pp. 768–772</a> (<a href="?chapter=51#book-table-51-3">Table 51-3</a>, <a href="?chapter=51#book-table-51-4">Table 51-4</a>, <a href="?chapter=51#book-figure-51-7">Figure 51-7</a>); <a href="?chapter=97#p1532">Hazzard Ch. 97 p. 1532</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-0dd3353be9d7e981544cb1cf,mcq-4b4661426332a286351b76b3,mcq-3bde7ff46a9992e97fc59c24,mcq-f61f4503b91e103bbd6d96d0">Asked 4x · 2026, 2025, 2023, 2022</a></p>
 
 ## Lifestyle, nutrition, and fracture prevention
@@ -269,7 +269,7 @@ Crucially, avoid **high-dose bolus vitamin D** regimens, such as 500,000 IU year
 
 Prefer daily cholecalciferol over bolus dosing. Give a 50,000 IU load for frank deficiency when 25(OH)D is ≤30 nmol/L (12 ng/mL). Give 1,000 to 4,000 IU/day otherwise.
 
-<p class="section-sources">Sources: <a href="?chapter=51#p772">Hazzard pp. 772–773</a>; Harrison 22e pp. 3271, 3301; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9546973/">BHOF Clinician's Guide (2022)</a>; <a href="https://doi.org/10.1210/clinem/dgae290">Endocrine Society (2024)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/20460620/">Sanders, JAMA 2010</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=51#p772">Hazzard pp. 772–773</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-3bde7ff46a9992e97fc59c24,mcq-d445375f0e6d51ddd11cf38f">Asked 2x · 2023, 2020</a></p>
 
 ## Pharmacologic treatment, adverse effects, and drug holidays
@@ -385,7 +385,7 @@ no: Start antiresorptive therapy and follow agent-specific continuation rules: a
 On long-term bisphosphonate or denosumab: evaluate any thigh or groin pain with femur X-ray (then MRI or bone scan if negative) for atypical femoral fracture (p. 776)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=51#p773">Hazzard pp. 773–777</a> (<a href="?chapter=51#book-table-51-5">Table 51-5</a>); Harrison 22e pp. 3299–3309; <a href="https://pubmed.ncbi.nlm.nih.gov/17878149/">HORIZON Recurrent Fracture Trial</a>; <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=14e931fd-2c5f-4d90-b7db-5980706f4a56">Fosamax</a>, Reclast, <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=81589178-10c9-4806-91eb-54e638d35b8d">Alendronate</a>, <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=49e5afe9-a0c7-40c4-af9f-f287a80c5c88">Prolia</a>, <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=712143d9-e21e-4013-bb3b-3426a21060a8">Tymlos</a>, and <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=471baba2-7154-4488-9891-0db2f46791e7">Evenity</a> prescribing information (2026); <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_21_34206325.pdf#page=2">Israeli MoH Terrosa label</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9546973/">BHOF Clinician's Guide (2022)</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=51#p773">Hazzard pp. 773–777</a> (<a href="?chapter=51#book-table-51-5">Table 51-5</a>).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-50371b2acb85b22aca082547,mcq-b9e9379a1932f5609365e505,mcq-8d483913bdc5a9afe5b428bb,mcq-3bde7ff46a9992e97fc59c24,mcq-54dfe84830860d7279d79548,mcq-4f755479112a3e00ce0716a7,mcq-d445375f0e6d51ddd11cf38f">Asked 7x · 2026, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Osteoporosis in nursing homes

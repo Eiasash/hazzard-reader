@@ -63,7 +63,7 @@ Do not mix the cutoff of one system with the symptom list of another. Counting t
 
 In older adults, the 2016 allowance for coexisting diagnoses matters. Osteoarthritis or inflammatory arthritis can explain joint pain. They cannot explain fatigue, unrefreshing sleep, and widespread sensitivity.
 
-<p class="section-sources">Sources: <a href="?chapter=103#p1643">Hazzard p. 1643–1646</a>, <a href="?chapter=103#p1652">p. 1652</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/2306288/">Wolfe 1990</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/20461783/">Wolfe 2010</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/21285161/">Wolfe 2011</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/27916278/">Wolfe 2016</a>; Harrison's Principles of Internal Medicine, 22nd ed. Figure 385-1</p>
+<p class="section-sources">Sources: <a href="?chapter=103#p1643">Hazzard p. 1643–1646</a>, <a href="?chapter=103#p1652">p. 1652</a></p>
 
 ## Epidemiology and overlapping conditions
 
@@ -81,7 +81,7 @@ On the 2011 survey, the female-to-male ratio drops to 1.8:1 overall and **3.4:1*
 
 These overlapping conditions are commoner in women. They correlate with sleep disturbance, anxiety, depression, and poor physical function. Ask directly about distress, depression, and anxiety because they worsen disability and are treatable. Their presence does not turn pain into a mood disorder, nor does antidepressant relief disprove a musculoskeletal cause.
 
-<p class="section-sources">Sources: <a href="?chapter=103#p1644">Hazzard p. 1644</a>, <a href="?chapter=103#p1646">p. 1646–1647</a>; Harrison's Principles of Internal Medicine, 22nd ed.</p>
+<p class="section-sources">Sources: <a href="?chapter=103#p1644">Hazzard p. 1644</a>, <a href="?chapter=103#p1646">p. 1646–1647</a></p>
 
 ## Pathogenesis
 
@@ -142,7 +142,7 @@ Clinical complaints mirror trouble falling asleep, staying asleep, and early-mor
 
 ![Table 103-4, p1649](hazzard8e_ch103_table103-4_p1649.webp)
 
-<p class="section-sources">Sources: <a href="?chapter=103#p1646">Hazzard p. 1646</a>, <a href="?chapter=103#p1649">p. 1649</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/28545798/">Wu 2017</a>; Harrison's Principles of Internal Medicine, 22nd ed.</p>
+<p class="section-sources">Sources: <a href="?chapter=103#p1646">Hazzard p. 1646</a>, <a href="?chapter=103#p1649">p. 1649</a></p>
 
 ## Assessment and differential diagnosis
 
@@ -171,7 +171,7 @@ Review every medication for toxic myopathy. Statins (3-hydroxy-3-methylglutaryl 
 
 Symptoms typically start weeks to months after exposure and resolve after stopping the offending agent. Demonstrable weakness on examination requires a different workup than pain-limited movement.
 
-<p class="section-sources">Sources: <a href="?chapter=103#p1646">Hazzard p. 1646–1647</a>, <a href="?chapter=103#p1650">p. 1650–1651</a>; Harrison's Principles of Internal Medicine, 22nd ed.</p>
+<p class="section-sources">Sources: <a href="?chapter=103#p1646">Hazzard p. 1646–1647</a>, <a href="?chapter=103#p1650">p. 1650–1651</a></p>
 
 ## Fibromyalgia treatment: principles
 
@@ -257,7 +257,7 @@ Growth hormone trials showed modest pain and fatigue gains but do not support ro
 
 Repleting vitamin D deficiency may reduce pain and improve function. Check **25-hydroxyvitamin D** routinely in older adults for falls and osteoporosis. Cannabis recommendations rely on clinical experience and uncontrolled studies rather than rigorous randomized trials.
 
-<p class="section-sources">Sources: <a href="?chapter=103#p1647">Hazzard p. 1647</a>, <a href="?chapter=103#p1649">p. 1649</a>, <a href="?chapter=103#p1653">p. 1653</a>; Harrison's Principles of Internal Medicine, 22nd ed.; <a href="https://doi.org/10.1111/jgs.18372">AGS Beers Criteria, 2023</a>; <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08adc97f-feef-46fb-ac75-f015b4f3a43a">cyclobenzaprine tablets label, 2026</a>; <a href="https://pi.lilly.com/us/cymbalta-pi.pdf">Cymbalta label, 2023</a>; <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=16a4a314-f97e-4e91-95e9-576a3773d284">Savella label, 2025</a>; <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c848a5d8-ba94-4c84-80e3-0bf35fb8e32e">Effexor XR label, 2023</a>; <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum_19_392764221.pdf#page=4">Israeli Cipramil label</a>; <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d4734e7d-5079-455e-8ff5-8f4539c998a9">Lyrica label, 2025</a>; <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee9ad9ed-6d9f-4ee1-9d7f-cfad438df388">Neurontin label, 2022</a>; <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=561f00e5-f69c-4369-ae4d-5eff86c4499f">tramadol tablets label, 2025</a></p>
+<p class="section-sources">Sources: <a href="?chapter=103#p1647">Hazzard p. 1647</a>, <a href="?chapter=103#p1649">p. 1649</a>, <a href="?chapter=103#p1653">p. 1653</a></p>
 
 ## Exercise, psychological therapy and follow-up
 
@@ -298,7 +298,7 @@ Resuming a valued activity with tolerable pain represents meaningful progress ev
 
 Combining medications raises severe adverse-effect risk. Consider specialist or multidisciplinary rehabilitation for refractory pain. Seek psychiatric comanagement for severe mood disorders, which predict failure of standard therapy.
 
-<p class="section-sources">Sources: <a href="?chapter=103#p1649">Hazzard p. 1649</a>, <a href="?chapter=103#p1652">p. 1652–1655</a>; Harrison's Principles of Internal Medicine, 22nd ed.</p>
+<p class="section-sources">Sources: <a href="?chapter=103#p1649">Hazzard p. 1649</a>, <a href="?chapter=103#p1652">p. 1652–1655</a></p>
 
 ## Myofascial pain syndrome: definition and mechanisms
 
@@ -339,7 +339,7 @@ By ACR clinical criteria, hip osteoarthritis requires hip pain plus one of two c
 - Internal rotation ≥15 degrees with painful internal rotation, morning stiffness ≤60 minutes, and age over 50.
 - Internal rotation <15 degrees with ESR ≤45 mm/h. If no ESR is available, hip flexion ≤115 degrees qualifies.
 
-<p class="section-sources">Sources: <a href="?chapter=103#p1656">Hazzard p. 1656–1660</a>, <a href="?chapter=103#p1663">p. 1663</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/2025304/">Altman 1991</a></p>
+<p class="section-sources">Sources: <a href="?chapter=103#p1656">Hazzard p. 1656–1660</a>, <a href="?chapter=103#p1663">p. 1663</a></p>
 
 ## Common myofascial pain syndromes
 
@@ -397,7 +397,7 @@ Focal and widespread symptoms often overlap, such as one reproducible tender ban
 
 Conversely, if widespread pain settles while one movement stays restricted, return to the local mechanical exam. Across both syndromes, medications alone rarely restore function. Interdisciplinary education, CBT, and exercise programs can help.
 
-<p class="section-sources">Sources: <a href="?chapter=103#p1662">Hazzard p. 1662–1664</a>; <a href="https://doi.org/10.1111/jgs.18372">AGS Beers Criteria, 2023</a></p>
+<p class="section-sources">Sources: <a href="?chapter=103#p1662">Hazzard p. 1662–1664</a></p>
 
 ## Book quirks
 

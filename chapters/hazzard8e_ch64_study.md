@@ -40,7 +40,7 @@ Axonal injury is among the most common neuropathologies after TBI of any severit
 
 These selected tissue findings do not predict clinical probability after concussion. However, animal models confirm chronic axonal, myelin, and neuronal loss.
 
-<p class="section-sources">Sources: <a href="?chapter=64#p997">Hazzard p. 997–1000, 1005</a>; Harrison 22e pp. 3478, 3571, 3576; Lancet Commission on dementia prevention, intervention, and care (2024).</p>
+<p class="section-sources">Sources: <a href="?chapter=64#p997">Hazzard p. 997–1000, 1005</a></p>
 
 ## Traumatic brain injury and Parkinson disease
 
@@ -58,7 +58,7 @@ Contact-sport athletes carry an increased risk of PD and parkinsonism. Repetitiv
 
 Analyses adjusted for age, sex, and apolipoprotein E (*APOE*) ε4 status. Playing **more than 8 years** best predicted neocortical LBD. The odds ratio was 6.24 (95% confidence interval 1.5 to 25, p = 0.011).
 
-<p class="section-sources">Sources: <a href="?chapter=64#p997">Hazzard p. 997, 999</a>; Crane et al. (2016); Adams et al.; Harrison 22e p. 3576.</p>
+<p class="section-sources">Sources: <a href="?chapter=64#p997">Hazzard p. 997, 999</a>; Crane et al. (2016).</p>
 
 ## Chronic traumatic encephalopathy: exposure and clinical picture
 
@@ -114,7 +114,7 @@ Families often ask whether remote head trauma explains dementia and whether a sc
 
 No CTE-specific drug or biomarker exists today. Clinical care targets observable symptoms and coexisting AD or vascular disease. Management also prioritizes patient safety and caregiver support.
 
-<p class="section-sources">Sources: <a href="?chapter=64#p997">Hazzard p. 997–1000, 1004–1005</a>; Katz et al. Neurology (2021); Harrison 22e pp. 3477, 3576–3577.</p>
+<p class="section-sources">Sources: <a href="?chapter=64#p997">Hazzard p. 997–1000, 1004–1005</a></p>
 
 ## CTE neuropathology: the diagnostic lesion
 
@@ -208,7 +208,7 @@ yes: High CTE (Stages III-IV): confluent patches with hippocampus (CA4, CA2, CA1
 no: Low CTE (Stages I-II): fewer than 5 of 10 consensus NFT features with focal cortical distribution (p. 1001, p. 1004)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=64#p1000">Hazzard p. 1000–1005</a>; Harrison 22e p. 3577.</p>
+<p class="section-sources">Sources: <a href="?chapter=64#p1000">Hazzard p. 1000–1005</a></p>
 
 ## Progression and what predicts stage
 
@@ -218,7 +218,7 @@ Among donated brains, CTE stage correlated significantly with **football career 
 
 Neuroinflammation, p-tau staining density, and white-matter rarefaction increase with stage and correlate with dementia. Even so, age-related comorbidities commonly coexist with CTE and help drive clinical progression. Tau burden, premortem symptoms, and coexisting pathologies therefore represent separate clinical observations.
 
-<p class="section-sources">Sources: <a href="?chapter=64#p997">Hazzard p. 997, 1000–1005</a>; Harrison 22e p. 3577.</p>
+<p class="section-sources">Sources: <a href="?chapter=64#p997">Hazzard p. 997, 1000–1005</a></p>
 
 ## Head injury in older adults: current practice beside the chapter — not from Hazzard
 
@@ -265,8 +265,6 @@ Between **2 and 6 weeks** after bleeding, the clot turns isodense on CT and can 
 ### Seizures after head injury
 
 Post-traumatic seizure disorder develops in about **17%** of patients with brain contusion, subdural hematoma, or prolonged LOC. By contrast, risk is 2% or less after mild head injury. After severe injury, give prophylactic antiepileptic therapy for 7 days. Stop prophylaxis after 7 days unless multiple post-injury seizures occur.
-
-<p class="section-sources">Sources: Harrison 22e pp. 953–954, 3571–3576; NICE NG232 (2023); ANNEXA-I (2025); Dex-CSDH, N Engl J Med (2020); EMBOLISE, MAGIC-MT, and STEM, N Engl J Med (2024–2025).</p>
 
 ## Book quirks
 

@@ -296,8 +296,6 @@ Once the diagnosis of hypogonadism is confirmed whether organic or functional an
 
 ![Table 97-5](hazzard8e_ch97_table97-5_p1534.webp)
 
-> *Table 97-5 (p. 1534).*
-
 In many instances however, the cause of functional hypogonadism might not be treatable (eg, older patients taking opioids for chronic pain or morbidly obese older men who have failed attempts to lose weight and are not candidates for bariatric surgery). Older men with severe clinical and biochemical testosterone deficiency due to organic hypogonadism should be referred to an endocrinologist for further evaluation and management.
 
 Contraindications to testosterone treatment are active prostate cancer and breast cancer, as these malignancies might be stimulated by testosterone and its active metabolite, estradiol, respectively. Testosterone should be used with caution in older patients with an abnormal digital rectal examination or prostate-specific antigen (PSA) greater than 4.0 ng/mL, hematocrit greater than 50, untreated obstructive sleep apnea, severe lower urinary tract symptoms (LUTS), for example, International Prostate Symptom Score (IPSS) greater than 19, uncontrolled heart failure, myocardial infarction or stroke within the last 6 months, and thrombophilia.
@@ -331,8 +329,6 @@ Monitoring of both efficacy and safety should be performed during testosterone t
 <span id="ch97-hematocrit" data-reader-metadata="exam"></span>Patients treated with testosterone should have a hematocrit measured at baseline, 3 to 6 months after initiation of treatment, and then yearly to detect the occurrence of erythrocytosis that can be induced by testosterone. If a hematocrit greater than 54% occurs during treatment, the dosage should be reduced or testosterone should be
 
 ![Table 97-7](hazzard8e_ch97_table97-7_p1535.webp)
-
-> *Table 97-7 — Most used formulations for testosterone treatment in older men (printed p. 1535).*
 
 <a id="p1536"></a>**[p. 1536]**
 

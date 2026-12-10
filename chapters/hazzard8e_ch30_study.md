@@ -69,7 +69,7 @@ Surgical and pharmacologic data in older adults remain limited. Semaglutide, a g
 
 > Current practice (not the book): Semaglutide cut major cardiovascular events (hazard ratio 0.80) in non-diabetic obesity with cardiovascular disease. It also improved symptoms in obesity-related heart failure with preserved ejection fraction (HFpEF), though muscle-loss risk needs assessment.
 
-<p class="section-sources">Sources: <a href="?chapter=30#ch30-obesity">Hazzard Table 30-4, pp. 411, 413</a> · <a href="?chapter=30#p413">p. 413</a> · <a href="?chapter=30#p414">pp. 413–415</a> · Harrison 22e, pp. 2617, 3181, 3188, 3253 · <a href="https://pubmed.ncbi.nlm.nih.gov/37952131/">SELECT, 2023</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/37622681/">STEP-HFpEF, 2023</a></p>
+<p class="section-sources">Sources: <a href="?chapter=30#ch30-obesity">Hazzard Table 30-4, pp. 411, 413</a> · <a href="?chapter=30#p413">p. 413</a> · <a href="?chapter=30#p414">pp. 413–415</a></p>
 
 ## Dietary requirements and prevention
 
@@ -151,7 +151,7 @@ The original Age-Related Eye Disease Study (AREDS) formula modestly slowed progr
 
 > Current practice (not the book): Unlike mixed omega-3 supplements, icosapent ethyl (purified eicosapentaenoic acid) cuts cardiovascular risk in statin-treated patients with high triglycerides.
 
-<p class="section-sources">Sources: <a href="?chapter=30#p415">Hazzard pp. 414–415</a> · <a href="?chapter=30#ch30-med">pp. 416–418</a> · <a href="?chapter=30#ch30-b12">pp. 418–421</a> · <a href="?chapter=30#p419">p. 419</a> · <a href="?chapter=30#p420">pp. 420–421</a> · <a href="?chapter=30#p421">p. 421</a> · Table 30-5; Table 30-7; Table 30-9 (p. 425) · <a href="https://www.espen.org/files/ESPEN-Guidelines/ESPEN_practical_guideline_Clinical_nutrition_and_hydration_in_geriatrics.pdf">ESPEN Geriatrics Guideline 2022</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/35653117/">AREDS2 Report 28, 2022</a> · Harrison 22e, p. 2100</p>
+<p class="section-sources">Sources: <a href="?chapter=30#p415">Hazzard pp. 414–415</a> · <a href="?chapter=30#ch30-med">pp. 416–418</a> · <a href="?chapter=30#ch30-b12">pp. 418–421</a> · <a href="?chapter=30#p419">p. 419</a> · <a href="?chapter=30#p420">pp. 420–421</a> · <a href="?chapter=30#p421">p. 421</a> · Table 30-5 · Table 30-7 · Table 30-9 (p. 425)</p>
 
 ## Weight loss, BMI and serum proteins
 
@@ -210,7 +210,7 @@ Cancer is rarely occult, as careful history, physical examination, and basic tes
 
 Start hospital nutritional support after 5 to 7 days of severely limited intake or over 10% weight loss. In sepsis or major injury, lean-mass losses approach 0.6 kg/day. Early enteral feeding within 24 hours showed clinical benefits.
 
-<p class="section-sources">Sources: <a href="?chapter=30#exam-p424-mcq-7b26cdc007e22b5187d35b3b">Hazzard Outpatient assessment, p. 424</a> · <a href="?chapter=30#ch30-albumin">Serum proteins, pp. 422–425</a> · <a href="?chapter=30#p424">p. 424</a> · <a href="?chapter=30#ch30-loss">Starvation and cachexia, pp. 424–425; Figure 30-8, p. 427</a> · Table 30-8 (p. 424) · Harrison 22e, p. 314, pp. 315–316, p. 2616 (Table 345-1), p. 2635</p>
+<p class="section-sources">Sources: <a href="?chapter=30#exam-p424-mcq-7b26cdc007e22b5187d35b3b">Hazzard Outpatient assessment, p. 424</a> · <a href="?chapter=30#ch30-albumin">Serum proteins, pp. 422–425</a> · <a href="?chapter=30#p424">p. 424</a> · <a href="?chapter=30#ch30-loss">Starvation and cachexia, pp. 424–425; Figure 30-8, p. 427</a> · Table 30-8 (p. 424)</p>
 
 ## Appetite, medicines and eating with others
 
@@ -313,7 +313,7 @@ High potassium and phosphorus needs arise in the first few days alongside fluid-
 
 > Current practice (not the book): Advance feeds over 3 days in malnourished adults, checking phosphate, magnesium, potassium, and thiamine (even mild deficiency needs treatment). ASPEN defines refeeding by electrolyte drops within 5 days.
 
-<p class="section-sources">Sources: <a href="?chapter=30#exam-p432-mcq-9133456e88257f8d41edd4d4">Hazzard Mechanism, p. 432</a> · <a href="?chapter=30#exam-p431-mcq-9133456e88257f8d41edd4d4">Table 30-12, p. 431; monitoring, p. 432</a> · Harrison 22e, p. 363 (Table 57-2), p. 2626 · <a href="https://www.espen.org/files/ESPEN-Guidelines/ESPEN_practical_guideline_Clinical_nutrition_and_hydration_in_geriatrics.pdf">ESPEN Geriatrics Guideline 2022 (R39–R40)</a> · <a href="https://doi.org/10.1002/ncp.10474">ASPEN Refeeding Consensus, 2020</a></p>
+<p class="section-sources">Sources: <a href="?chapter=30#exam-p432-mcq-9133456e88257f8d41edd4d4">Hazzard Mechanism, p. 432</a> · <a href="?chapter=30#exam-p431-mcq-9133456e88257f8d41edd4d4">Table 30-12, p. 431; monitoring, p. 432</a></p>
 
 ## Parenteral nutrition and special settings
 
@@ -350,7 +350,7 @@ The 2012 AGS Beers Criteria list both megestrol acetate and cyproheptadine to av
 
 **Item 1: Avoid percutaneous feeding tubes in advanced dementia.** Offer assisted oral feeding instead, keeping food as the preferred nutrient. Careful hand-feeding matches tube feeding for survival, aspiration pneumonia, function, and comfort. Percutaneous tubes increase agitation, physical and chemical restraints, and pressure ulcers.
 
-<p class="section-sources">Sources: <a href="?chapter=30#p432">Hazzard pp. 432–433</a> · <a href="?chapter=30#p433">PN monitoring, pp. 432–435</a> · <a href="?chapter=30#ch30-dementia">Special issues, p. 435</a> · American Geriatrics Society (AGS), Choosing Wisely: Ten Things Physicians and Patients Should Question (2014), Items 1, 8, 9</p>
+<p class="section-sources">Sources: <a href="?chapter=30#p432">Hazzard pp. 432–433</a> · <a href="?chapter=30#p433">PN monitoring, pp. 432–435</a> · <a href="?chapter=30#ch30-dementia">Special issues, p. 435</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-5f5bd52885b3e44f366df72b">Asked 1x · 2020</a></p>
 
 ## Book quirks

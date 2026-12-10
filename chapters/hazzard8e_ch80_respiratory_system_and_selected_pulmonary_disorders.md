@@ -36,8 +36,6 @@ The lung undergoes many cellular changes over time. These changes are the result
 
 ![Figure 80-1](hazzard8e_ch80_figure-80-1_p1230.webp)
 
-*Figure 80-1, printed p. 1230.*
-
 While senescent cells can prevent the propagation of damaged cells, they also limit proliferation for tissue repair. Initially, the SASP may be immunosuppressive and promote wound healing, but persistence of the secretory phenotype leads to chronic inflammation and profibrotic processes.
 
 Cellular senescence increases with aging and can be induced by a variety of insults, including oxidative stress, telomere shortening, DNA damage, inflammation, and mitochondrial stress. Environmental insults and disease states can increase oxidative stress to the lungs. Oxidative stress is the process by which highly reactive molecules arise inside cells, leading to damage to the structures within the cell. These molecules arise from the normal processes of oxygen metabolism within the cell. However, toxic environmental exposures and inflammatory states can increase oxidative stress and accelerate this process. With time, progressive oxidative stress can affect how effectively lung cells carry out their various functions and promote accumulation of senescent cells.
@@ -97,8 +95,6 @@ Even with therapies, IPF is a steadily progressive disease with high morbidity a
 The COVID-19 pandemic highlights how the immune system of the aging lung responds differently to infections. COVID-19 is a viral infection characterized by fever, cough, fatigue, loss of smell, and in some patients, shortness of breath. In patients with respiratory symptoms, chest imaging shows bilateral pulmonary infiltrates consistent with diffuse alveolar damage. Patients may progress to acute respiratory <a id="p1232"></a>**[p. 1232]** distress syndrome and require mechanical life support.
 
 ![Figure 80-2](hazzard8e_ch80_figure-80-2_p1232.webp)
-
-*Figure 80-2, printed p. 1232.*
 
 This evolution to respiratory failure occurs in a highly proinflammatory state that drives activation of disseminated intravascular coagulation and subsequent multiorgan failure. Older patients with COVID-19 are particularly at risk for this proinflammatory state. The older patient’s adaptive immune system limits viral clearance with the relative decrease in T and B cells and decreased ability to respond to specific antigens. This failure of the adaptive immune response combined with the proinflammatory response of the innate immune system sets the stage for an overwhelming immune response in the lungs, contributing to lung failure and systemic immune activation.
 

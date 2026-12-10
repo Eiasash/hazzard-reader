@@ -76,7 +76,7 @@ Muscle-mass estimates lacked uniform cutoffs and correlated weakly with clinical
 
 > Current practice (not the book): In 2024, Global Leadership Initiative in Sarcopenia (GLIS) defined three conceptual components. These are mass, strength, and muscle-specific strength. Impaired physical performance is an outcome; cutoffs await consensus.
 
-<p class="section-sources">Sources: <a href="?chapter=49#p730">Hazzard p. 730–734</a>; <a href="https://doi.org/10.1093/ageing/afy169">EWGSOP2 2019</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/32033882/">AWGS 2019</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/41188603/">AWGS 2025</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10960072/">GLIS 2024</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=49#p730">Hazzard p. 730–734</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-f6ef6ea91e391566fe18e81f">Asked 1x · 2021</a></p>
 
 ## Epidemiology, risk factors, and consequences
@@ -125,7 +125,7 @@ Sarcopenia carries **3 to 4 times higher mortality** than in peers of similar he
 - **Frailty and disability:** Sharply increases physical and cognitive frailty, functional decline, and disability.
 - **Hospital care and life quality:** Increases hospitalization, readmission, and poorer quality of life.
 
-<p class="section-sources">Sources: <a href="?chapter=49#p729">Hazzard p. 729</a>, <a href="?chapter=49#p732">p. 732–733</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/35227529/">ESPEN/EASO 2022</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=49#p729">Hazzard p. 729</a>, <a href="?chapter=49#p732">p. 732–733</a></p>
 
 ## Pathophysiology
 
@@ -272,7 +272,7 @@ yes: Secondary sarcopenia, target modifiable causes alongside resistance exercis
 no: Primary age-associated sarcopenia, review long-term habits and start resistance exercise (p. 736)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=49#p734">Hazzard p. 734–736</a>; <a href="?chapter=8#p121">Ch. 8 p. 121</a>; <a href="?chapter=50#p743">Ch. 50 p. 743–744</a>; <a href="?chapter=51#p771">Ch. 51 p. 771</a>; Harrison 22e p. 2619; <a href="https://doi.org/10.1093/ageing/afy169">EWGSOP2 2019</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/32033882/">AWGS 2019</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4799853/">Malmstrom et al. 2016</a>; ICFSR 2018.</p>
+<p class="section-sources">Sources: <a href="?chapter=49#p734">Hazzard p. 734–736</a>; <a href="?chapter=8#p121">Ch. 8 p. 121</a>; <a href="?chapter=50#p743">Ch. 50 p. 743–744</a>; <a href="?chapter=51#p771">Ch. 51 p. 771</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-59f85952926fe582c920abfa,mcq-e04066f84a3a95a8b9aab699,mcq-a476927383fb7c173d729ef2">Asked 3x · 2024, 2023</a></p>
 
 ## Differential diagnosis: malnutrition, cachexia, and frailty
@@ -307,7 +307,7 @@ yes: Likely secondary sarcopenia if malnourished, evaluate for cachexia in cance
 no: Malnutrition is probably the main diagnosis rather than sarcopenia (p. 736)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=49#p736">Hazzard p. 736</a>; <a href="?chapter=42#p621">Ch. 42 p. 621</a>; Harrison 22e p. 2616.</p>
+<p class="section-sources">Sources: <a href="?chapter=49#p736">Hazzard p. 736</a>; <a href="?chapter=42#p621">Ch. 42 p. 621</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-26395cd7bc1ac5981b1b7da5">Asked 1x · 2026</a></p>
 
 ## Treatment and assessing response
@@ -379,7 +379,7 @@ Substantial clinical improvement is a **gait-speed gain of 0.1 m/s or more**. A 
 - **Safety and energy:** Lower fall risk and less fatigue
 - **Daily life:** Better quality of life and ADLs
 
-<p class="section-sources">Sources: <a href="?chapter=49#p736">Hazzard p. 736–738</a>; <a href="?chapter=30#p415">Ch. 30 p. 415</a>, <a href="?chapter=30#p425">p. 425</a>; <a href="?chapter=50#p743">Ch. 50 p. 743–744</a>; Harrison 22e p. 3117, 3875; <a href="https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf">KDIGO 2024</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/37326322/">TRAVERSE 2023</a>; ICFSR 2018; PROT-AGE 2013.</p>
+<p class="section-sources">Sources: <a href="?chapter=49#p736">Hazzard p. 736–738</a>; <a href="?chapter=30#p415">Ch. 30 p. 415</a>, <a href="?chapter=30#p425">p. 425</a>; <a href="?chapter=50#p743">Ch. 50 p. 743–744</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e8a56f26a86525647deb9581,mcq-54abfb3201d262c46e1c4f83,mcq-31782ec7576d24363ccf2c35">Asked 3x · 2024, 2020</a></p>
 
 ## Book quirks

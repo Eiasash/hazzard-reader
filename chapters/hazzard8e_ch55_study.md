@@ -131,7 +131,7 @@ no: Adapt goals for cognitive decline or frequent short COPD walks (p. 821)
 Match inpatient center, nursing facility, or home care to needs (p. 822)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=55#p820">Hazzard p. 820–822</a>, <a href="?chapter=55#book-table-55-1">Table 55-1</a>, <a href="?chapter=55#book-table-55-2">Table 55-2</a>, <a href="?chapter=55#book-table-55-3">Table 55-3</a>, <a href="?chapter=55#ch55-fim-safety">FIM scoring note</a>, <a href="?chapter=50#p743">Ch 50 p. 743</a>, <a href="?chapter=laws&amp;lawCard=ima-2026-15#law-card-ima-2026-15">IMA FIM card</a>, Cournan (<em>Rehabil Nurs</em> 2011;36:111–117)</p>
+<p class="section-sources">Sources: <a href="?chapter=55#p820">Hazzard p. 820–822</a>, <a href="?chapter=55#book-table-55-1">Table 55-1</a>, <a href="?chapter=55#book-table-55-2">Table 55-2</a>, <a href="?chapter=55#book-table-55-3">Table 55-3</a>, <a href="?chapter=55#ch55-fim-safety">FIM scoring note</a>, <a href="?chapter=50#p743">Ch 50 p. 743</a>, <a href="?chapter=laws&amp;lawCard=ima-2026-15#law-card-ima-2026-15">IMA FIM card</a>, Cournan (<em>Rehabil Nurs</em> 2011</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5323c51583402673a5d61738,mcq-cb821058a8ec2093841fd0cb,mcq-93ed9b58f5e9451decd9ae85,mcq-d77dd3b1ab1dbb492058f5df,mcq-610da062dae0a19d869b2ef7">Asked 5x · 2026, 2022, 2021, 2020</a></p>
 
 ## Settings, interdisciplinary team, exercise, and adaptive aids
@@ -249,7 +249,6 @@ yes: Match gait aid to deficit: unilateral support uses a cane fitted at wrist o
 no: Fit wheelchair with removable swing-away footrests (avoid fixed footrests that cause transfer falls) (p. 827)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=55#p822">Hazzard p. 822–829</a>, <a href="?chapter=55#book-table-55-4">Table 55-4</a>, <a href="?chapter=55#book-table-55-5">Table 55-5</a>, <a href="https://www.gov.il/BlobFolder/policy/mr04-2009/he/files_circulars_mr_mr04_2009.pdf#page=6">MoH Circular 4/2009 §§7–10</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/42657476/">Richards et al. (Stroke 2026)</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/15794706/">Gregory &amp; Bickel (Phys Ther 2005)</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/21870119/">Bickel et al. (Eur J Appl Physiol 2011)</a>, Bradley &amp; Hernandez (<em>Am Fam Physician</em> 2011;84:405), Van Hook et al. (<em>Am Fam Physician</em> 2003;67:1717)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-042c42b64a6aa877df1f6c7b,mcq-e494106a09620abcbc2a7e06,mcq-403fd909d8963b5766ac33df,mcq-9bbc0fdb792de2dfb28c9eb8,mcq-94046bbc8c7e9ec313c279d7,mcq-2f6126281b7935fddb54098c,mcq-f36a867b1cc82a728769c382,mcq-0a63b1fdce0707c8e2c49e60,mcq-9e41920180218015f9a52e2c">Asked 9x · 2026, 2025, 2024, 2023, 2022, 2020</a></p>
 
 ## Pulmonary, cardiac, peripheral arterial, and amputation rehabilitation
@@ -306,7 +305,6 @@ Mortality and hospitalization drop | 28% | p. 830
 Death rate reduction | 29% | p. 830
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=55#p829">Hazzard p. 829–831</a>, <a href="https://doi.org/10.1161/CIR.0000000000001251">Gornik et al. (2024 American College of Cardiology/American Heart Association [ACC/AHA] PAD Guideline)</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7edc67e3460bd7dcaca620c0">Asked 1x · 2023</a></p>
 
 ## Stroke rehabilitation
@@ -453,7 +451,6 @@ Hemiplegic shoulder pain (34–84%) | 84% | p. 831
 Poststroke depression (15–70%) | 70% | p. 831
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=55#p831">Hazzard p. 831</a>, <a href="?chapter=62#ch62-praxis">Ch 62 praxis note</a>, Teasell et al. (<em>Stroke Rehabilitation Clinician Handbook</em> 2020, Ch. 1–3, 7), <a href="https://doi.org/10.1161/STR.0000000000000536">Richards et al. (2026 American Heart Association/American Stroke Association [AHA/ASA] Stroke Rehabilitation Guideline)</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/42657476/">PubMed 42657476</a>, Harrison's 22e (Ch. 32, 437–438)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2bf17228f99344b4887b156b,mcq-f8e2b002ef51e8ed9620074a,mcq-de35ec8f8613614fad033467,mcq-87d97d9a7a60602c31a10797,mcq-04094d640ab7256b38fe0c81,mcq-1c216c76c7ca78a420618afe,mcq-76c3fe4d0034388d48825975,mcq-ef77c3f440fa29a46ca59282,mcq-bcae0dab35a2e9279066d221">Asked 9x · 2025, 2024, 2023, 2022, 2020</a></p>
 
 ## Parkinsonism, osteoarthritis, arthroplasty, hip fracture, sarcopenia, and postrehabilitation
@@ -493,7 +490,6 @@ In sarcopenia, training at **60% to 80% of one-repetition maximum (1RM)**, 2 to 
 | **Hip fracture** | Early mobilization with assistive device; post-fracture exercise | Surgery day or post-op day 1; optimal regimen unsettled | Fracture stability guides loading; weight bearing as tolerated beats "touchdown" |
 | **Sarcopenia / deconditioning** | 60%–80% 1RM, 2–3×/wk; low-intensity high-velocity weekly (some recommend) | Ongoing; transition to community programs post-rehab | Aging sarcopenia may not be reversible, but inactivity decline can improve |
 
-<p class="section-sources">Sources: <a href="?chapter=55#p831">Hazzard p. 831–833</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/34963139/">Osborne et al. (APTA Parkinson Guideline, <em>Phys Ther</em> 2022)</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-7c8fa25ec27c548ea01bc678,mcq-ae0d624a5184f046705b0afe">Asked 2x · 2024, 2023</a></p>
 
 ## Book quirks

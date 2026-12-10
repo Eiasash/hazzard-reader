@@ -243,7 +243,7 @@ no: Pursue nonoperative care, symptom relief, or palliative care aligned with pa
 
 Older adults vary widely in health status and priorities, making surgical quality deeply individual. **Perhaps the most important preoperative question is: "What matters most to you?"** Clinicians should compare expected trajectories with and without surgery. Whether prioritizing tumor resection, independent living, or palliative symptom relief, this comparison aligns care with the patient's goals.
 
-<p class="section-sources">Sources: <a href="?chapter=29#p401">Hazzard pp. 401–404</a>; American Psychiatric Association delirium guideline (2025); <a href="https://pubmed.ncbi.nlm.nih.gov/30336844/">Evered et al. <i>Br J Anaesth</i> 2018</a></p>
+<p class="section-sources">Sources: <a href="?chapter=29#p401">Hazzard pp. 401–404</a></p>
 
 ## Book quirks
 

@@ -189,7 +189,7 @@ yes: Use a validated older-adult self-report scale (avoid horizontal VAS): verti
 no: Ask simple direct pain questions during movement, gather caregiver input, and use a nonverbal observational pain scale plus a focused physical exam (pp. 1058–1059)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=68#p1058">Hazzard pp. 1058–1059</a> · <a href="?chapter=68#book-table-68-3">Table 68-3</a> · <a href="?chapter=68#book-table-68-4">Table 68-4</a> · <a href="?chapter=67#p1048">Ch. 67 p. 1048</a> · Harrison 22e ch. 382, p. 2938</p>
+<p class="section-sources">Sources: <a href="?chapter=68#p1058">Hazzard pp. 1058–1059</a> · <a href="?chapter=68#book-table-68-3">Table 68-3</a> · <a href="?chapter=68#book-table-68-4">Table 68-4</a> · <a href="?chapter=67#p1048">Ch. 67 p. 1048</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-dd8d86a52ab0a199b770a4f2,mcq-8b2cfa55422f88f802142d29,mcq-caa086c8705cdeb3606c5536,mcq-34619531f641d311ae985624,mcq-795f2687afa4d5918ddb65de">Asked 5x · 2026, 2025, 2024, 2023</a></p>
 
 ## Aging pharmacokinetics, opioids, and perioperative pain
@@ -276,7 +276,7 @@ yes: Suspect opioid-induced hyperalgesia: taper opioid and add nonopioids (p. 10
 no: Reevaluate benefits above 50 MME/day; avoid >90 MME/day (p. 1060)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=68#p1058">Hazzard pp. 1058–1062</a> · <a href="?chapter=68#book-table-68-5">Table 68-5</a> · <a href="?chapter=68#book-table-68-6">Table 68-6</a> · <a href="https://www.gov.il/BlobFolder/policy/mr009-2022/he/files_circulars_mr_mr09_2022.pdf">Israel MoH 9/2022</a> · <a href="https://doi.org/10.1111/jgs.18372">AGS Beers Criteria 2023</a> · Harrison 22e ch. 13, p. 81 · NICE CG140</p>
+<p class="section-sources">Sources: <a href="?chapter=68#p1058">Hazzard pp. 1058–1062</a> · <a href="?chapter=68#book-table-68-5">Table 68-5</a> · <a href="?chapter=68#book-table-68-6">Table 68-6</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-899b765d3570c519f87c4cd6,mcq-d4597da4db93e15793da0f6a,mcq-77c63ac1cd72982a0e62f19f,mcq-e37ba64de1c10f62779e63e7">Asked 4x · 2025, 2023, 2022, 2020</a></p>
 
 ## Nonopioid analgesics and coanalgesic adjuvants
@@ -377,7 +377,7 @@ Carbamazepine (max daily) | 1,200 | p. 1063
 Naproxen (avoid long-term) | 1,000 | p. 1063
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=68#p1062">Hazzard pp. 1062–1065</a> · <a href="?chapter=68#book-table-68-7">Table 68-7</a> · <a href="?chapter=68#book-table-68-8">Table 68-8</a> · <a href="https://doi.org/10.1111/jgs.18372">AGS Beers Criteria 2023</a> · <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dd7adad2-e2f5-4b43-90a4-522bce0be5b3">Gabapentin prescribing information</a> · <a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021446s046%2C022488s022lbl.pdf">Pregabalin prescribing information 2025</a> · STOPP/START v3 · ACR 2026 · NICE CG173 · WHO 2023 · Harrison 22e ch. 14, p. 97</p>
+<p class="section-sources">Sources: <a href="?chapter=68#p1062">Hazzard pp. 1062–1065</a> · <a href="?chapter=68#book-table-68-7">Table 68-7</a> · <a href="?chapter=68#book-table-68-8">Table 68-8</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1a35ec921b0a54fb337bf6ae,mcq-17e66840ae11bd49e4b668cf,mcq-372ee0c239b0866b869ae17a,mcq-c6d5d418c0657e5ffa7923f3,mcq-7e4990226f4077abd0308485,mcq-3e123a9bd8bb77dc77805cf5,mcq-d705e101701ec10430730317">Asked 7x · 2026, 2025, 2024, 2020</a></p>
 
 ## Interventional procedures and behavioral therapies
@@ -451,7 +451,7 @@ yes: Vertebroplasty or kyphoplasty may be considered for refractory acute VCF pa
 no: Match procedure to degenerative pain generator: consider lumbar ESI for radicular pain or spinal stenosis (weeks to months of relief); for axial facet or sacroiliac pain, perform diagnostic medial-branch or SIJ block -> radiofrequency denervation if ≥80% relief (pp. 1065–1066)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=68#p1065">Hazzard pp. 1065–1068</a> · ASBMR Task Force 2019 · ACR 2026 · WHO 2023</p>
+<p class="section-sources">Sources: <a href="?chapter=68#p1065">Hazzard pp. 1065–1068</a></p>
 
 ## Book quirks
 

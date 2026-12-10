@@ -50,7 +50,7 @@ In complex older adults, interacting illnesses produce **overlapping deficits an
 
 After surgical fracture repair, a patient may still fail to return home. Delirium, lost mobility, and missing meal assistance often block discharge. Both universal-coverage and private health systems struggle with this complexity. Clinical responses across clinicians, nursing homes, and home care remain uneven and non-standardized.
 
-<p class="section-sources">Sources: <a href="?chapter=13#p179">Hazzard p. 179–180</a>, <a href="?chapter=13#book-figure-13-1">Figure 13-1</a>; Harrison 22e p. 3844, p. 3876.</p>
+<p class="section-sources">Sources: <a href="?chapter=13#p179">Hazzard p. 179–180</a>, <a href="?chapter=13#book-figure-13-1">Figure 13-1</a></p>
 
 ## Emergence of geriatric medicine and standardized assessment
 
@@ -177,7 +177,7 @@ yes: Address rural and smaller-facility access gaps and coordinate across care s
 no: Expand certified training programs and non-physician geriatrics specialization (p. 181)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=13#p180">Hazzard p. 180–186</a>, <a href="?chapter=13#book-figure-13-2">Figure 13-2</a>, <a href="?chapter=13#book-table-13-1">Table 13-1</a>; <a href="https://web.archive.org/web/20230614210302id_/http://www.rcplondon.ac.uk/file/1578/download#page=131">RCP 2013</a>; <a href="https://www.bgs.org.uk/sites/default/files/content/attachment/2026-08-05/BGS%20Optimising%20the%20impact%20of%20geriatricians.pdf#page=5">BGS 2026</a>; <a href="https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-102.pdf">State Comptroller 2026</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=13#p180">Hazzard p. 180–186</a>, <a href="?chapter=13#book-figure-13-2">Figure 13-2</a>, <a href="?chapter=13#book-table-13-1">Table 13-1</a></p>
 
 ## Geriatrics practice settings and clinical collaboration
 
@@ -232,7 +232,7 @@ Syndrome-specific outpatient clinics concentrate expertise while primary care co
 - Medications
 - Home support
 
-<p class="section-sources">Sources: <a href="?chapter=13#p186">Hazzard p. 186–188</a>, <a href="?chapter=13#book-figure-13-3">Figure 13-3</a>, <a href="?chapter=13#book-figure-13-4">Figure 13-4</a>; <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter2_2025.pdf">Brookdale 2025</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=13#p186">Hazzard p. 186–188</a>, <a href="?chapter=13#book-figure-13-3">Figure 13-3</a>, <a href="?chapter=13#book-figure-13-4">Figure 13-4</a></p>
 
 ## Payment, eligibility and national policy initiatives
 
@@ -275,7 +275,7 @@ Nations also adopt standardized assessment tools and legislative reforms. These 
 
 Across reforms, passing laws, funding programs, assigning teams, and achieving patient access remain distinct milestones. Overall, geriatrics remains a **small field almost everywhere**. It is more developed in high-income than developing nations. Still, training programs and clinical oversight continue expanding worldwide.
 
-<p class="section-sources">Sources: <a href="?chapter=13#p186">Hazzard p. 186</a>, <a href="?chapter=13#p188">p. 188–189</a>, <a href="?chapter=13#book-figure-13-4">Figure 13-4</a>; <a href="https://www.who.int/publications/i/item/9789240103726">WHO ICOPE 2024</a>; <a href="https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-102.pdf">State Comptroller 2026</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=13#p186">Hazzard p. 186</a>, <a href="?chapter=13#p188">p. 188–189</a>, <a href="?chapter=13#book-figure-13-4">Figure 13-4</a></p>
 
 ## Book quirks
 

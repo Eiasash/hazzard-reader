@@ -152,7 +152,7 @@ no: Avoid psychostimulants, protein supplements, testosterone, and thyroid hormo
 
 > Current practice (not the book): For cancer-related fatigue, guidelines advise against L-carnitine, antidepressants, modafinil, or routine psychostimulants. Offer exercise or cognitive behavioral therapy, and consider corticosteroids near end of life.
 
-<p class="section-sources">Sources: <a href="?chapter=69#p1071">Hazzard p. 1071</a>, <a href="?chapter=69#p1073">1073</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12082589/">ASCO–SIO fatigue guideline, 2024</a>; Harrison 22e, p. 84; AGS Beers Criteria, 2023.</p>
+<p class="section-sources">Sources: <a href="?chapter=69#p1071">Hazzard p. 1071</a>, <a href="?chapter=69#p1073">1073</a></p>
 
 ## Evaluating breathlessness
 
@@ -193,7 +193,7 @@ Dyspnea is expected in cancer, heart failure, advanced lung disease, and end-of-
 
 > Current practice (not the book): Global Initiative for Chronic Obstructive Lung Disease (GOLD) uses the modified Medical Research Council (mMRC) scale. It runs 0 to 4 (MRC minus 1); mMRC 2 or higher marks higher burden.
 
-<p class="section-sources">Sources: <a href="?chapter=69#p1073">Hazzard p. 1073–1074</a>; <a href="?chapter=81#p1262">Hazzard p. 1262</a>; Harrison 22e, p. 83, p. 268 (Table 39-1), p. 2256 (Figure 303-5).</p>
+<p class="section-sources">Sources: <a href="?chapter=69#p1073">Hazzard p. 1073–1074</a>; <a href="?chapter=81#p1262">Hazzard p. 1262</a></p>
 
 ## Managing breathlessness
 
@@ -250,7 +250,7 @@ no: Continue disease-directed and nonpharmacologic care and regularly reassess c
 
 > Current practice (not the book): Avoid benzodiazepines as first-line dyspnea therapy or without anxiety. The AGS Beers Criteria advise avoiding benzodiazepines in older adults and never combining them with opioids.
 
-<p class="section-sources">Sources: <a href="?chapter=69#p1073">Hazzard p. 1073–1075</a>; <a href="?chapter=81#p1261">Hazzard p. 1261–1264</a>; <a href="?chapter=28#p386">Hazzard p. 386</a>; Harrison 22e, pp. 83, 271, 510, 2255–2256, 2306; GOLD 2027 Report, pp. 92–93; Abernethy et al. Lancet, 2010; Nava et al. Lancet Oncol, 2013; <a href="https://pubmed.ncbi.nlm.nih.gov/36413230/">BEAMS randomized trial, 2022</a>; AGS Beers Criteria, 2023.</p>
+<p class="section-sources">Sources: <a href="?chapter=69#p1073">Hazzard p. 1073–1075</a>; <a href="?chapter=81#p1261">Hazzard p. 1261–1264</a>; <a href="?chapter=28#p386">Hazzard p. 386</a>; Nava et al. Lancet Oncol, 2013.</p>
 
 ## Multimorbidity and the prescribing cascade
 
@@ -264,7 +264,7 @@ no: Continue disease-directed and nonpharmacologic care and regularly reassess c
 
 Near the end of life, order diagnostics only if results will change care. Continue effective symptom relief throughout care. For example, keep giving diuretics to treat pulmonary edema.
 
-<p class="section-sources">Sources: <a href="?chapter=69#p1074">Hazzard p. 1074–1075</a>; <a href="?chapter=52#p788">Hazzard p. 788</a>; Harrison 22e, pp. 82–83; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/">AGS Beers Criteria, 2023</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=69#p1074">Hazzard p. 1074–1075</a>; <a href="?chapter=52#p788">Hazzard p. 788</a></p>
 
 ## Preference-sensitive decisions
 

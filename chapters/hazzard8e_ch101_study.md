@@ -85,7 +85,7 @@ Extra-articular disease reflects chronic seropositive RA rather than late onset 
 | **Felty syndrome** | Chronic erosive RA, splenomegaly, neutropenia, lymphoproliferative cancer risk, splenic-sequestration thrombocytopenia |
 | Hematologic anemia | Mild normocytic anemia common; exclude methotrexate toxicity or nonsteroidal anti-inflammatory drug (NSAID) bleeding |
 
-<p class="section-sources">Sources: <a href="?chapter=101#p1607">Hazzard pp. 1607–1613</a>; <a href="?chapter=101#book-table-101-1">Table 101-1</a>; <a href="?chapter=101#book-table-101-3">Table 101-3</a>; <a href="?chapter=101#book-figure-101-1">Figure 101-1</a>; <a href="?chapter=101#book-figure-101-2">Figure 101-2</a>; <a href="?chapter=101#book-figure-101-3">Figure 101-3</a>; Aletaha et al. 2010; ACR Choosing Wisely; Harrison 22e.</p>
+<p class="section-sources">Sources: <a href="?chapter=101#p1607">Hazzard pp. 1607–1613</a>; <a href="?chapter=101#book-table-101-1">Table 101-1</a>; <a href="?chapter=101#book-table-101-3">Table 101-3</a>; <a href="?chapter=101#book-figure-101-1">Figure 101-1</a>; <a href="?chapter=101#book-figure-101-2">Figure 101-2</a>; <a href="?chapter=101#book-figure-101-3">Figure 101-3</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-dd417a7bb5968ba747380bb0,mcq-345208681a53f5565b36e6b5">Asked 2x · 2024</a></p>
 
 ## Late-onset rheumatoid arthritis and RS3PE
@@ -223,7 +223,7 @@ Vaccinate ideally before DMARDs or biologics, especially rituximab. Active RA, b
 
 > Current practice (not the book): Israel's Ministry of Health recommends two recombinant zoster vaccine doses separated by 2 to 6 months. Start at age 18 for specified immunocompromising conditions or treatments.
 
-<p class="section-sources">Sources: <a href="?chapter=101#p1613">Hazzard pp. 1613–1619</a>; <a href="?chapter=101#book-table-101-4">Table 101-4</a>; <a href="?chapter=101#book-table-101-5">Table 101-5</a>; <a href="?chapter=101#book-table-101-6">Table 101-6</a>; ACR 2021 RA &amp; 2022 Vaccination/GIOP guidelines; EULAR 2025 RA update (Smolen et al. Ann Rheum Dis 2026); American Academy of Ophthalmology 2025; ORAL Surveillance (Ytterberg et al. N Engl J Med 2022); Bongartz et al. JAMA 2006; George et al. Ann Intern Med 2020; <a href="https://www.gov.il/BlobFolder/dynamiccollectorresultitem/olumiant-hcp-brochure-ra-graphic/he/files_safety_information-library_olumiant-hcp-brochure-ra-graphic.pdf#page=2">Israeli Ministry of Health baricitinib safety guidance</a>; <a href="https://www.gov.il/BlobFolder/policy/herpeszoster/he/files_publications_units_epidemiology_vaccine_guidelines_290_HerpesZoster.pdf#page=3">Israeli Ministry of Health herpes zoster vaccination guidance</a>; Israeli Ministry of Health Immunization Guidelines (May 2025); Harrison 22e.</p>
+<p class="section-sources">Sources: <a href="?chapter=101#p1613">Hazzard pp. 1613–1619</a>; <a href="?chapter=101#book-table-101-4">Table 101-4</a>; <a href="?chapter=101#book-table-101-5">Table 101-5</a>; <a href="?chapter=101#book-table-101-6">Table 101-6</a>; George et al. Ann Intern Med 2020.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-089f5e7bee6ff0439beb7058,mcq-1e0a386f06ead1859e01f5c4">Asked 2x · 2024</a></p>
 
 ## Systemic lupus erythematosus and late-onset lupus
@@ -279,7 +279,7 @@ Overall cancer risk may be lower in LOL, except for non-Hodgkin lymphoma (NHL). 
 
 > Current practice (not the book): Advise hydroxychloroquine ≤5 mg/kg/day actual weight unless contraindicated and keep glucocorticoids ≤5 mg/day or off. Use early triple therapy with renin-angiotensin blockade in lupus nephritis.
 
-<p class="section-sources">Sources: <a href="?chapter=101#p1619">Hazzard pp. 1619–1622</a>; <a href="?chapter=101#book-table-101-7">Table 101-7</a>; <a href="?chapter=101#book-table-101-8">Table 101-8</a>; <a href="?chapter=101#book-figure-101-4">Figure 101-4</a>; Aringer et al. Arthritis Rheumatol 2019; ACR 2025 &amp; EULAR 2023 SLE guidelines; Harrison 22e.</p>
+<p class="section-sources">Sources: <a href="?chapter=101#p1619">Hazzard pp. 1619–1622</a>; <a href="?chapter=101#book-table-101-7">Table 101-7</a>; <a href="?chapter=101#book-table-101-8">Table 101-8</a>; <a href="?chapter=101#book-figure-101-4">Figure 101-4</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-5bd556826b1d81bb1416aceb">Asked 1x · 2023</a></p>
 
 ## Sjögren syndrome
@@ -339,7 +339,7 @@ Dry-mouth care uses humidification, smoking cessation, fluoride care, sugar-free
 
 Sjögren carries the highest lymphoma risk among autoimmune diseases, historically 44 times controls. Chronic B-cell stimulation with t(14;18) often drives extranodal marginal zone lymphoma. A monoclonal IgM spike followed by hypogammaglobulinemia and disappearing autoantibodies signals malignant transformation.
 
-<p class="section-sources">Sources: <a href="?chapter=101#p1622">Hazzard pp. 1622–1624</a>, <a href="?chapter=101#p1626">p. 1626</a>; <a href="?chapter=101#book-table-101-9">Table 101-9</a>; Shiboski et al. Arthritis Rheumatol 2017; Sjögren's Syndrome Foundation 2016; British Society for Rheumatology 2025; Harrison 22e.</p>
+<p class="section-sources">Sources: <a href="?chapter=101#p1622">Hazzard pp. 1622–1624</a>, <a href="?chapter=101#p1626">p. 1626</a>; <a href="?chapter=101#book-table-101-9">Table 101-9</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-dc6cb801b618efb366d202a9">Asked 1x · 2026</a></p>
 
 ## Drug-induced lupus
@@ -360,7 +360,7 @@ Sjögren carries the highest lymphoma risk among autoimmune diseases, historical
 
 Classic DIL is milder than idiopathic SLE, with infrequent renal, neuropsychiatric, skin, and hematologic involvement. Every patient has a positive ANA, usually homogeneous. Antihistone antibodies appear in **more than 90%** of procainamide- or hydralazine-induced cases, and 20% to 40% carry RF. Stopping the culprit drug resolves symptoms, while methotrexate or azathioprine lowers anti-infliximab antibodies causing infusion reactions.
 
-<p class="section-sources">Sources: <a href="?chapter=101#p1624">Hazzard pp. 1624–1625</a>; <a href="?chapter=101#book-table-101-10">Table 101-10</a>; Harrison 22e.</p>
+<p class="section-sources">Sources: <a href="?chapter=101#p1624">Hazzard pp. 1624–1625</a>; <a href="?chapter=101#book-table-101-10">Table 101-10</a></p>
 
 ## Rheumatic syndromes and cancer
 
@@ -427,7 +427,7 @@ Global Rheumatology Alliance data link older age, multimorbidity, and **high-dos
 
 Continue **hydroxychloroquine** uninterrupted around vaccination. Hold acetaminophen or NSAIDs only during the 24 hours before injection. Hold conventional or targeted immunosuppressants for 1 to 2 weeks post-vaccine only when disease stability permits.
 
-<p class="section-sources">Sources: <a href="?chapter=101#p1627">Hazzard pp. 1627–1628</a>; <a href="?chapter=101#book-table-101-11">Table 101-11</a>; RECOVERY (Lancet 2021); REMAP-CAP (N Engl J Med 2021); ACR COVID-19 vaccination guidance v5 (2023).</p>
+<p class="section-sources">Sources: <a href="?chapter=101#p1627">Hazzard pp. 1627–1628</a>; <a href="?chapter=101#book-table-101-11">Table 101-11</a></p>
 
 ## Book quirks
 

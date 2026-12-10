@@ -32,7 +32,7 @@ Recent acute stroke (up to, range 50% to 75%) | 75% | p. 445
 Older adults hospitalized for pneumonia (up to, range 55% to 86%) | 86% | p. 438
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=31#p437">Hazzard pp. 437–438</a>; Ch. 55 (p. 831); Harrison 22e (p. 293).</p>
+<p class="section-sources">Sources: <a href="?chapter=31#p437">Hazzard pp. 437–438</a>; Ch. 55 (p. 831).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-bcae0dab35a2e9279066d221">Asked 1x · 2020</a></p>
 
 ## How a normal swallow works
@@ -68,7 +68,7 @@ Normal swallowing is a **patterned response** (<a href="?chapter=31#book-table-3
 
 <a href="?chapter=31#book-table-31-2">Table 31-2</a> covers masseter, temporalis, and pterygoid (CN V), facial (CN VII), and lingual (CN XII) muscles. Pharyngeal muscles rely on CN IX and X. Control of the UES involves the vagus nerve alongside CN V, VII, and XII.
 
-<p class="section-sources">Sources: <a href="?chapter=31#p438">Hazzard pp. 438, 440–442</a>; Harrison 22e (p. 293).</p>
+<p class="section-sources">Sources: <a href="?chapter=31#p438">Hazzard pp. 438, 440–442</a></p>
 
 ## Senescent swallowing and functional reserve
 
@@ -157,7 +157,7 @@ More than **2000 drugs** can reduce salivary flow and worsen swallowing (<a href
 | **Delayed neuromuscular responses** | Delirium-promoting agents (anticholinergics, opiates, benzodiazepines) and extrapyramidal agents (antipsychotics) |
 | **Esophageal injury / inflammation** | LES-relaxing agents (calcium channel blockers, nitrates) and large poorly transiting pills |
 
-<p class="section-sources">Sources: <a href="?chapter=31#p444">Hazzard pp. 444–446</a>; Harrison 22e (pp. 266, 294, 296, 746, 2513, 3583, 3618, 3625–3628, Table 459-1).</p>
+<p class="section-sources">Sources: <a href="?chapter=31#p444">Hazzard pp. 444–446</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f065ded45c3214b7bc02b061,mcq-f2448541fe026f7c28b9ebe5,mcq-4c3fda6b97055d09bfccf60c,mcq-5ca3f594502cdce2347b4070">Asked 4x · 2026, 2025, 2023</a></p>
 
 ## Warning signs, history, and localizing the swallow failure
@@ -190,7 +190,7 @@ Two additional esophageal disorders warrant attention in older adults. **Zenker 
 
 In achalasia, pneumatic dilation, Heller myotomy, or peroral endoscopic myotomy (POEM) may not be feasible. In those patients, **endoscopic botulinum toxin injection** into the LES is first-line therapy. It improves dysphagia in about two-thirds of patients for at least 6 months, though repeat injections are often required. Sublingual nifedipine or isosorbide dinitrate before meals is least effective and causes headache, hypotension, and edema.
 
-<p class="section-sources">Sources: <a href="?chapter=31#p445">Hazzard pp. 445–447</a>; Harrison 22e (pp. 294–295, 2508); American College of Gastroenterology (ACG) Achalasia Guideline (2020).</p>
+<p class="section-sources">Sources: <a href="?chapter=31#p445">Hazzard pp. 445–447</a></p>
 
 ## Screening, the team, and assessment tools
 
@@ -250,7 +250,7 @@ Target underlying biomechanics with compensatory postures, diet modification, an
 
 > Current practice (not the book): Perform validated screening within 24 hours after stroke before oral intake or medications (Class 1). Use videofluoroscopy or FEES over bedside testing alone for suspected dysphagia (Class 1).
 
-<p class="section-sources">Sources: <a href="?chapter=31#p448">Hazzard pp. 448–449</a>; Harrison 22e (p. 296); American Heart Association/American Stroke Association (AHA/ASA) Stroke Rehabilitation Guideline (Richards et al. <em>Stroke</em> 2026;57:e580–e582); Canadian Stroke Best Practice Recommendations (2019).</p>
+<p class="section-sources">Sources: <a href="?chapter=31#p448">Hazzard pp. 448–449</a></p>
 
 ## Treatment: compensation, diet modification, and rehabilitation
 
@@ -292,7 +292,7 @@ The **European Society for Clinical Nutrition and Metabolism (ESPEN)** recommend
 - 5 weeks of expiratory muscle strength training
 - 6 weeks of supine head-lift exercises with shoulders flat
 
-<p class="section-sources">Sources: <a href="?chapter=31#p449">Hazzard pp. 449–450</a>; Logemann et al. (<em>J Speech Lang Hear Res</em> 2008); <a href="https://pubmed.ncbi.nlm.nih.gov/18378947/">Robbins et al. (<em>Ann Intern Med</em> 2008)</a>; Gillman et al. (<em>Dysphagia</em> 2017); Cichero et al. (<em>Dysphagia</em> 2017); Israel Ministry of Health (09.05.2021); ESPEN Geriatrics Guideline (2022).</p>
+<p class="section-sources">Sources: <a href="?chapter=31#p449">Hazzard pp. 449–450</a>; Logemann et al. (<em>J Speech Lang Hear Res</em> 2008); Gillman et al. (<em>Dysphagia</em> 2017).</p>
 
 ## Prevention, oral hygiene, and aspiration pneumonia
 
@@ -316,7 +316,7 @@ Medication choice alters microaspiration risk, which rises with male sex, dement
 
 An angiotensin-converting enzyme (ACE) inhibitor may reduce risk in hypertension or heart failure. It stimulates cough through bradykinin and substance P. Prophylactic oral antibiotics fail to prevent aspiration pneumonia and breed resistance. Short-course prophylaxis helps only comatose intubated patients.
 
-<p class="section-sources">Sources: <a href="?chapter=31#p451">Hazzard p. 451</a>; Ch. 59 (p. 912); Ch. 105 (pp. 1680, 1690–1691); Harrison 22e (pp. 273, 296, 1030, 1033, 2513, 3883); Juthani-Mehta et al. (2015); Cao et al. (Cochrane 2022).</p>
+<p class="section-sources">Sources: <a href="?chapter=31#p451">Hazzard p. 451</a>; Ch. 59 (p. 912); Ch. 105 (pp. 1680, 1690–1691).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4c3fda6b97055d09bfccf60c,mcq-1fc7887b9f88109afaaaf18b">Asked 2x · 2025, 2020</a></p>
 
 ## Oral versus nonoral intake and feeding tubes in advanced dementia
@@ -347,7 +347,7 @@ AGS Choosing Wisely Recommendation 8 advises against prescription appetite stimu
 
 **Megestrol acetate** adds minimal weight while raising thrombosis, fluid retention, and mortality. In the Choosing Wisely Cochrane meta-analysis versus placebo (mainly cancer/AIDS trials), it yielded one additional patient with weight gain per 12 treated (NNT 12) and one additional death per 23 treated (NNH 23); avoid it with cyproheptadine under Beers Criteria. Mirtazapine may improve appetite when treating depression, but it lacks evidence for weight gain without depression.
 
-<p class="section-sources">Sources: <a href="?chapter=31#p451">Hazzard p. 451</a>; p. 444; Ch. 30 (p. 431); Harrison 22e (p. 296); <a href="https://doi.org/10.1111/jgs.12226">AGS Choosing Wisely Recommendations 1 &amp; 8</a> (2013, 2014); <a href="https://pubmed.ncbi.nlm.nih.gov/25039796/">AGS Position Statement</a> (2014); Mitchell (<em>N Engl J Med</em> 2015); Davies et al. (Cochrane 2021); ESPEN Geriatrics Guidelines (2020, 2022).</p>
+<p class="section-sources">Sources: <a href="?chapter=31#p451">Hazzard p. 451</a>; p. 444; Ch. 30 (p. 431); <a href="https://pubmed.ncbi.nlm.nih.gov/25039796/">AGS Position Statement</a> (2014).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-caa086c8705cdeb3606c5536,mcq-0763892c4fe5cc16609cece1">Asked 2x · 2025, 2020</a></p>
 
 ## Book quirks

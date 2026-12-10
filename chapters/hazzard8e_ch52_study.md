@@ -49,7 +49,7 @@ Links between obesity and hip OA are less consistent. Single-leg stance places 3
 - Interleukins (*IL-1A*, *IL-1B*, *IL-1RN*, *IL-4R*, *IL-17A*, *IL-17F*, *IL-6*)
 - Hormone receptors, asporin, and hip shape genes
 
-<p class="section-sources">Sources: <a href="?chapter=52#p779">Hazzard p. 779–780</a>; Harrison's Principles of Internal Medicine, 22nd ed.</p>
+<p class="section-sources">Sources: <a href="?chapter=52#p779">Hazzard p. 779–780</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7de65b6035bfccb52beb4ddb">Asked 1x · 2020</a></p>
 
 ## Classification and pathophysiology
@@ -91,7 +91,7 @@ The **American College of Rheumatology (ACR)** classification criteria are desig
 | Nuclear receptor erythroid 2-related factors 1 and 2 (NRF1 and NRF2) | Decreased antioxidant regulation permits reactive oxygen species (ROS) damage |
 | Nitric oxide & complement | Complement activation and nitric oxide (which activates MMPs) amplify tissue injury |
 
-<p class="section-sources">Sources: <a href="?chapter=52#p780">Hazzard p. 780–781</a> (<a href="?chapter=51#p769">Ch 51 p. 769</a>); NICE NG226 (2022).</p>
+<p class="section-sources">Sources: <a href="?chapter=52#p780">Hazzard p. 780–781</a> (<a href="?chapter=51#p769">Ch 51 p. 769</a>).</p>
 
 ## Clinical presentation
 
@@ -148,7 +148,7 @@ yes: Perform arthrocentesis (OA shows under 2,000 WBC/mm3 and no crystals) and t
 no: Diagnose OA clinically without routine MRI or inflammatory blood tests and start multimodal care (p. 783)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=52#p782">Hazzard p. 782–784</a>; Harrison's Principles of Internal Medicine, 22nd ed. p. 2946, 2958.</p>
+<p class="section-sources">Sources: <a href="?chapter=52#p782">Hazzard p. 782–784</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-21da5c61dfcebe5d355fab8f">Asked 1x · 2024</a></p>
 
 ## Management: physical, psychosocial, and mind-body approaches
@@ -185,7 +185,7 @@ For first MTP OA, a rocker sole or stiffening insert reduces pain. An occupation
 
 > Current practice (not the book): 2026 ACR makes tai chi, knee braces, and first CMC orthoses conditional, and supports knee/hip massage. It grades TENS conditionally against. NICE opposes acupuncture and restricts braces to refractory instability.
 
-<p class="section-sources">Sources: <a href="?chapter=52#p784">Hazzard p. 784–787</a>; Harrison's Principles of Internal Medicine, 22nd ed.; ACR OA Guideline Update Summary (September 2026); NICE NG226 (2022).</p>
+<p class="section-sources">Sources: <a href="?chapter=52#p784">Hazzard p. 784–787</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-be42dc9ffed6104e5fdedf88,mcq-06ed2999f88c1ab0c78b66e4">Asked 2x · 2025, 2022</a></p>
 
 ## Management: topical, oral, and intra-articular therapies
@@ -238,7 +238,7 @@ no: Use intra-articular glucocorticoid injection (at most 3 per 6 months) for 1 
 Consider surgical referral if severe pain and disability persist despite maximal conservative therapy (p. 789)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=52#p785">Hazzard p. 785–789</a> (<a href="?chapter=68#p1062">Ch 68 p. 1062</a>; <a href="?chapter=76#p1173">Ch 76 p. 1173</a>); Harrison's Principles of Internal Medicine, 22nd ed.; AGS Beers Criteria (2023); ACR OA Guideline Update Summary (September 2026); NICE NG226 (2022); EULAR Intra-articular Recommendations (2021); OARSI (2019); Voltaren Arthritis Pain OTC Label (2025).</p>
+<p class="section-sources">Sources: <a href="?chapter=52#p785">Hazzard p. 785–789</a> (<a href="?chapter=68#p1062">Ch 68 p. 1062</a>; <a href="?chapter=76#p1173">Ch 76 p. 1173</a>); OARSI (2019).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-08422871dc127dcc0309a5da,mcq-df7cdf261f46a089b090d1a5,mcq-38f357fdf35289d175b07a3e">Asked 3x · 2024</a></p>
 
 ## Surgical interventions and prevention
@@ -262,7 +262,7 @@ Consider surgery when **significant pain and disability persist** despite maxima
 
 **No therapy currently prevents** structural progression of OA, although biomarker research targets preclinical intervention. Theoretical prevention focuses on normal body mass index (BMI), avoiding repetitive joint strain, and correcting malalignment. Regular aerobic activity, such as walking, also supports joint health. Aim for at least 150 minutes/week of moderate-intensity or 75 minutes/week of vigorous-intensity exercise.
 
-<p class="section-sources">Sources: <a href="?chapter=52#p789">Hazzard p. 789–790</a>; Harrison's Principles of Internal Medicine, 22nd ed.; NICE NG226 (2022); OARSI (2019).</p>
+<p class="section-sources">Sources: <a href="?chapter=52#p789">Hazzard p. 789–790</a>; OARSI (2019).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-df7cdf261f46a089b090d1a5">Asked 1x · 2024</a></p>
 
 ## Book quirks

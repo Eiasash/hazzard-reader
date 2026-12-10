@@ -117,7 +117,7 @@ Observational studies show school-aged children drive household and community sp
 
 Vaccinating **86%** of children in Tecumseh, a town of 7,500 residents, cut adult influenza by one-third. Japan's school program from 1962 to 1994 lowered excess mortality until rates rebounded after cessation. However, randomized trial proof that childhood vaccination prevents older-adult influenza remains limited.
 
-<p class="section-sources">Sources: <a href="?chapter=108#p1733">Hazzard 8e pp. 1733–1736</a>; <a href="?chapter=105#p1681">Ch. 105 p. 1681</a>, <a href="?chapter=105#p1683">p. 1683</a>, <a href="?chapter=105#p1689">p. 1689</a>; Harrison 22e pp. 1488, 1533, 1546–1550; Infectious Diseases Society of America (IDSA) 2019; World Health Organization (WHO) 2023; Dunkle et al. <em>N Engl J Med</em> 2017; oseltamivir and baloxavir prescribing information 2025; <a href="https://www.gov.il/BlobFolder/policy/influenza/he/files_publications_units_epidemiology_vaccine_guidelines_360_Influenza.pdf">Israel Ministry of Health influenza vaccine guidance</a>; <a href="https://www.gov.il/BlobFolder/policy/tamiflu-30102022-2/he/files_circulars_tamiflu-30102022-2.pdf#page=2">Israel Ministry of Health outbreak guidance</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=108#p1733">Hazzard 8e pp. 1733–1736</a>; <a href="?chapter=105#p1681">Ch. 105 p. 1681</a>, <a href="?chapter=105#p1683">p. 1683</a>, <a href="?chapter=105#p1689">p. 1689</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-64640bac662198d1ca08d8b2,mcq-fd87e9c1bd94354816599257">Asked 2x · 2024, 2023</a></p>
 
 ## Respiratory syncytial virus
@@ -167,7 +167,7 @@ Hazzard states there are **no licensed RSV vaccines**, so prevention in the text
 
 > Current practice (not the book): Israel’s Ministry of Health advises shared decision-making on a single respiratory syncytial virus vaccine dose from age 60. Chronic heart or lung disease strengthens the advice, plus high-risk adults aged 18–59.
 
-<p class="section-sources">Sources: <a href="?chapter=108#p1733">Hazzard 8e pp. 1733–1737</a>; Harrison 22e pp. 1488–1489, 1533, 1537; Falsey et al. <em>N Engl J Med</em> 2005; Ellis et al. <em>J Am Geriatr Soc</em> 2003; Walsh et al. <em>J Infect Dis</em> 2007; <a href="https://www.gov.il/BlobFolder/policy/rsv-vaccine/he/files_publications_units_epidemiology_vaccine_guidelines_380_RSV_vaccine.pdf#page=8">Israel Ministry of Health RSV vaccine guidance</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=108#p1733">Hazzard 8e pp. 1733–1737</a>; Falsey et al. <em>N Engl J Med</em> 2005.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-79f5aabcf9100a6621351cea,mcq-b0f7ab1d00cb03ea73d29af6">Asked 2x · 2026, 2024</a></p>
 
 ## Other respiratory viruses
@@ -187,7 +187,7 @@ Viruses contribute to **12% to 18%** of pneumonias in older adults. Influenza, R
 | **Rhinoviruses** | Cause ≥50% of common colds (>100 serotypes, year-round); trigger wheezing and asthma exacerbations (rhinovirus C also linked to pneumonia and COPD exacerbation) | PCR can remain positive without symptoms; no vaccine |
 | **Adenoviruses** | Nonenveloped double-stranded **deoxyribonucleic acid (DNA)** viruses (year-round); cause colds, croup, bronchiolitis, pneumonia, conjunctivitis, and pharyngoconjunctival fever | Severe disease in immunocompromised hosts; IV **cidofovir** is effective but risks serious nephrotoxicity |
 
-<p class="section-sources">Sources: <a href="?chapter=105#p1681">Hazzard 8e Ch. 105 pp. 1681–1683</a>; Harrison 22e Ch. 204, pp. 1489, 1533–1538.</p>
+<p class="section-sources">Sources: <a href="?chapter=105#p1681">Hazzard 8e Ch. 105 pp. 1681–1683</a></p>
 
 ## SARS-CoV-2 and COVID-19
 
@@ -270,7 +270,7 @@ Hazzard describes early vaccine candidates showing **>90% effectiveness**. Messe
 
 > Current practice (not the book): Israel’s Ministry of Health recommends COVID-19 vaccination from age 65, in geriatric facilities, and in risk groups. Give two doses yearly 6 months apart from age 75 or in institutionalized adults ≥65.
 
-<p class="section-sources">Sources: <a href="?chapter=108#p1734">Hazzard 8e p. 1734</a>, <a href="?chapter=108#p1737">pp. 1737–1740</a>; Harrison 22e pp. 1488–1489, 1539–1543, 1548; nirmatrelvir–ritonavir and remdesivir prescribing information 2026; <a href="https://www.gov.il/BlobFolder/policy/v-corona/he/files_publications_units_epidemiology_vaccine_guidelines_365_Corona.pdf#page=3">Israel Ministry of Health COVID-19 vaccine guidance</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=108#p1734">Hazzard 8e p. 1734</a>, <a href="?chapter=108#p1737">pp. 1737–1740</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-f297a4ae2b83c4e68890a250">Asked 1x · 2024</a></p>
 
 ## Book quirks

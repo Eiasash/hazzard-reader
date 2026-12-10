@@ -44,8 +44,6 @@ The basic functional unit of skeletal muscles is the motor unit. Each motor unit
 
 ![Table 49-1](hazzard8e_ch49_table-49-1_p730.webp)
 
-*Table 49-1, printed p. 730.*
-
 fibers (slow-twitch) are well adapted to perform aerobic exercise and are highly resistant to fatigue, having high oxidative capacity and a low capacity to generate adenosine triphosphate (ATP). Type IIx fibers (fast-twitch) contract several times faster but fatigue rapidly, adapted to brief, intense contractions (as in weight lifting) and have a high ATP-generating capacity and low glycolytic capacity. Type IIa fibers (also fast-twitch) are also fast but are fatigue-resistant (Table 49-1). Muscle myofibrils are made of two main contractile proteins actin and myosin, with a double helix structure, regulated by troponin and tropomyosin.
 
 > *[sic — Type IIx fibers are fast and fatigable, with high glycolytic capacity and relatively low oxidative capacity. Table 49-1 on this page describes their energy supply as anaerobic and prints "Slow" [sic] for their fatigue resistance.]* [Human muscle metabolic and fiber-type study, 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4967754/).
@@ -72,8 +70,6 @@ The term “sarcopenia” is derived from the Greek words for “poverty of fles
 
 ![Figure 49-1](hazzard8e_ch49_figure-49-1_p731.webp)
 
-*Figure 49-1, printed p. 731.*
-
 is also more relevant than mass, except for diseases linked to reduced distensibility, a property that is not relevant for most skeletal muscles.
 
 Building on this evidence, six expert consensus definitions were published from 2010 to 2014 by different groups and organizations: some working groups of the European Society for Clinical Nutrition (ESPEN), the European Working Group on Sarcopenia in Older People (EWGSOP, nurtured by the European Geriatric Medicine Society and ESPEN), an International Working Group on Sarcopenia (IWGS), a group around the Society on Sarcopenia, Cachexia and Wasting Disorders (SSCWD), the Asian Working Group for Sarcopenia (AWGS), and the US Foundation of the National Institutes of Health (FNIH) (Table 49-2). Although not equivalent, all definitions added functional measures to muscle mass estimates, were widely accepted by the scientific community, and triggered an increase in research that confirmed that defining
@@ -81,8 +77,6 @@ Building on this evidence, six expert consensus definitions were published from 
 <a id="p732"></a>**[p. 732]**
 
 ![Table 49-2](hazzard8e_ch49_table-49-2_p732.webp)
-
-*Table 49-2, printed p. 732.*
 
 sarcopenia as low muscle mass plus low muscle function was a relevant clinical construct that predicted outcomes and was potentially amenable to improve with interventions. These advances led to the recognition of sarcopenia as a disease with an ICD-10-CM code in 2016.
 
@@ -105,8 +99,6 @@ Sarcopenia is a relatively common condition in old age with adverse effects on c
 <a id="p733"></a>**[p. 733]**
 
 ![Figure 49-2](hazzard8e_ch49_figure-49-2_p733.webp)
-
-*Figure 49-2, printed p. 733.*
 
 differences in the prevalence of sarcopenia in males and females. However, the prevalence may be higher in acutely ill hospitalized patients (especially those with severe chronic diseases, present in > 20% of hospitalized older patients), in post-acute and rehabilitation settings (where prevalence may be > 50%), and in nursing homes (> 40% of residents will be sarcopenic).
 
@@ -140,8 +132,6 @@ Awaiting a global consensus on the definition of sarcopenia, clinicians will pro
 
 ![Table 49-3](hazzard8e_ch49_table-49-3_p734.webp)
 
-*Table 49-3, printed p. 734.*
-
 ### Screening
 
 At this time, screening for sarcopenia has not been proved to be cost-effective, either universally or in defined care settings or populations. A screening instrument, the SARC-F questionnaire, which explores five items and can be self-administered, has the strongest evidence, with high sensitivity with low cutoffs (> 1 point) and a good specificity when using high cutoffs (> 4) (Table 49-3). This instrument can be used in clinical scenarios with a high expected prevalence of sarcopenia, including geriatric outpatient clinics, hospitalized older patients, rehabilitation settings, or nursing homes. Some modified versions have been proposed, including other elements such as muscle calf circumference.
@@ -159,8 +149,6 @@ The recommended first parameter to be measured when sarcopenia is suspected clin
 <a id="p735"></a>**[p. 735]**
 
 ![Table 49-4](hazzard8e_ch49_table-49-4_p735.webp)
-
-*Table 49-4, printed p. 735.*
 
 or other physical measures). If grip strength is below the reference values for gender and population (Table 49-4), sarcopenia should be suspected, as it is the most frequent reason of muscle weakness. However, the differential diagnosis is wide and other potential causes for low muscle strength should be considered—for example hand osteoarthritis, low motivation, or neurological disorders. Low grip strength is highly predictive of a range of adverse outcomes, disregarding its cause, and merits the launch of therapeutic interventions even when no further diagnostic tests are available.
 
@@ -193,8 +181,6 @@ Most of the proposed diagnostic measures are (physical) biomarkers of sarcopenia
 Once sarcopenia has been confirmed, a systematic approach that includes a comprehensive geriatric assessment is recommended to search for potential underlying causes. Frequent causes of sarcopenia are described in Table 49-5. Most older patients will have more than one associated condition, and not all may be treatable. However, understanding the full picture of the individual patient will be helpful when deciding a therapeutic approach. When no evident cause of a gradual-onset chronic sarcopenia is present in an older person, age-associated (primary) sarcopenia is diagnosed, and further exploration of long-term habits that may have led to sarcopenia is appropriate.
 
 ![Table 49-5](hazzard8e_ch49_table-49-5_p736.webp)
-
-*Table 49-5, printed p. 736.*
 
 ## DIFFERENTIAL DIAGNOSIS WITH CACHEXIA, MALNUTRITION, AND FRAILTY
 

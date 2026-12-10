@@ -38,8 +38,6 @@ The direct medical and indirect nonreimbursed costs (eg, unpaid caregiving servi
 
 ![Figure 53-1](hazzard8e_ch53_figure-53-1_p794.webp)
 
-*Figure 53-1, printed p. 794.*
-
 the fracture itself is responsible for nine extra deaths per 100 patients during the first 4 years following the fracture. Epidemiological data from studies of women indicate that even in those with the lowest number of medical comorbidities and best functioning at the time of fracture, the mortality attributable to hip fracture continues to increase well beyond the first year post fracture. Causes of death in women and men are similar and approximately four times greater than their nonfracture counterparts for heart disease, three times greater for cerebrovascular disease, and three times greater for chronic obstructive pulmonary disease. Interestingly, one study showed that men are far more likely than their nonfracture counterparts to die from infectious causes such as septicemia and pneumonia, in the first 2 years following hip fracture.
 
 The intent of this chapter is to provide information about the medical and psychosocial status of the older patient who presents with a hip fracture and to discuss strategies for care and the role of the geriatrician in providing care during the acute hospital stay and the subsequent year or more of follow-up care.
@@ -65,8 +63,6 @@ The cumulative effect of environmental exposures, lifestyle, and genetic factors
 <a id="p795"></a>**[p. 795]**
 
 ![Figure 53-2](hazzard8e_ch53_figure-53-2_p795.webp)
-
-*Figure 53-2, printed p. 795.*
 
 geriatric population. Aging impacts most organ systems, although the degree to which organs are impaired from aging varies from individual to individual. In addition, several chronic medical conditions may also exist in a given individual. Medical care of the patient with hip fracture must, therefore, be adapted to the individual patient’s needs. This requirement for a tailored approach to care provides opportunities for challenges and satisfaction from the practice of geriatric medicine.
 
@@ -101,8 +97,6 @@ The geriatrician can serve a central role in caring for patients upon admission 
 <span id="ch53-orthogeriatrics"></span>Studies indicate that a multidisciplinary approach to acute care for hip fracture can improve clinical outcomes. Several models of orthogeriatrics comanagement have been developed. Models vary from geriatric consultation or liaison services, management on a geriatric ward with orthopedic consultation, and integrated inpatient orthogeriatric units. A systematic review and meta-analysis of 18 studies found that orthogeriatric collaboration was associated with reduced in-hospital mortality, reduced long-term mortality, and reduced length of stay. A randomized trial of orthogeriatric care provided on a geriatrics ward (vs an
 
 ![Figure 53-3](hazzard8e_ch53_figure-53-3_p796.webp)
-
-*Figure 53-3, printed p. 796.*
 
 <a id="p797"></a>**[p. 797]**
 
@@ -148,8 +142,6 @@ Bundled care means that one payment is given to the hospital for the entirety of
 
 ![Figure 53-4](hazzard8e_ch53_figure-53-4_p799.webp)
 
-*Figure 53-4, printed p. 799.*
-
 The COVID-19 virus changed hip fracture care. The treatment of patients with active COVID-19 and hip fracture depends upon the severity of the COVID-19 infection. Those who have respiratory symptoms and fracture seem to have poor outcomes. Those who are asymptomatic should probably have early surgery as is usually performed. Postoperative visits are often curtailed if patients are COVID-19-positive and telemedicine visits must be used. The COVID-19 epidemic also made patients fearful of being in the hospital or of being in a nursing home, and this further stressed the importance of home discharge when possible.
 
 ## POSTFRACTURE CHANGES IN PHYSICAL AND PSYCHOSOCIAL FUNCTION AND IMPLICATIONS FOR CARE
@@ -169,8 +161,6 @@ Recovery in function following a hip fracture can be anticipated in most patient
 <a id="p800"></a>**[p. 800]**
 
 ![Figure 53-5](hazzard8e_ch53_figure-53-5_p800.webp)
-
-*Figure 53-5, printed p. 800.*
 
 during the initial year after the fracture. Depression, upper extremity ADL, and cognitive function reach their peak level of recovery by approximately 4 months postfracture, while tasks associated with mobility, such as balance and gait, reach a plateau at approximately 9 months postfracture. Interestingly, the more complex tasks that are indicative of disability, such as performing lower extremity activities and instrumental tasks, recover by approximately a year (Figure 53-5).
 
@@ -223,8 +213,6 @@ Continuation of an exercise program after formal rehabilitation services have en
 <a id="p802"></a>**[p. 802]**
 
 ![Table 53-1](hazzard8e_ch53_table-53-1_p802.webp)
-
-*Table 53-1, printed p. 802.*
 
 improve physical function during the year following surgical repair of the fracture. Exercise programs that include progressive-resistance training appear to be most effective at improving measures of physical function and quality of life. However, home-based exercise programs for hip fracture patients have also shown modest improvement in physical function. The physician should discuss with patients their options for continued outpatient therapy and/or exercise, determine their preferences, and provide appropriate referrals and prescriptions.
 

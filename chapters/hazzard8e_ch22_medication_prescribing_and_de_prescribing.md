@@ -96,8 +96,6 @@ A different approach to facilitating medication review in older adults is the ST
 
 ![Table 22-1](hazzard8e_ch22_table-22-1_p304.webp)
 
-*Table 22-1, printed p. 304.*
-
 criteria was published in 2015 and provides guidance on prescribing indicators (Table 22-1) along with a list of 80 evidence-based potentially inappropriate prescriptions for older adults, categorized by body system.
 
 It is important to consider the cumulative burden of prescribing a combination of drugs with anticholinergic effects rather than view them individually. Drugs with anticholinergic effects are commonly prescribed to patients with conditions ranging from depression to urinary incontinence to neuropathic pain and migraine headaches. These therapies raise concerns for older patients because they are associated with serious adverse events including confusion, urinary retention, and constipation. The cumulative burden of anticholinergic agents may more accurately reflect the risk for development of these adverse events. A number of scales have been identified to measure anticholinergic burden. These scales assign points to commonly prescribed anticholinergic drug therapies based on the risk for developing anticholinergic adverse events. In a recent review of these scales, the Drug Burden Index was the most commonly used scale or tool in community and database studies, while the Anticholinergic Risk Scale was used more frequently in care homes and hospital settings. In a study of geriatric evaluation and management in the primary care setting, it was found that higher Anticholinergic Risk Scores were associated with an increased risk for anticholinergic-related adverse events including falls, confusion, dry mouth, and constipation.
@@ -124,8 +122,6 @@ There has been concern that calcium channel blockers (CCB) used for the manageme
 
 ![Figure 22-1](hazzard8e_ch22_figure-22-1_p305.webp)
 
-*Figure 22-1, printed p. 305.*
-
 This association was explored in a cohort of more than 41,000 older adults with hypertension who were 66 years or older in a population-based study in Canada’s most populous province of Ontario. The population-based association between the initiation of a CCB and the initiation of a diuretic therapy was demonstrated. Those who were newly dispensed a CCB had an increased risk for being dispensed a loop diuretic compared to those who were newly dispensed other antihypertensive medications or an unrelated drug therapy. This is an important prescribing cascade given that CCBs are so widely prescribed, and it highlights the importance of raising awareness of this prescribing cascade to clinicians.
 
 ### Antipsychotics, Parkinsonism, and Anti-Parkinson Therapy Initiation
@@ -135,8 +131,6 @@ Antidopaminergic-related adverse effects associated with antipsychotic agents ha
 <span id="exam-mcq-6e143cb30a2a136307230c2d" data-exam-ids="mcq-95f642a729895dc17239d748 mcq-6e143cb30a2a136307230c2d" data-exam-read-page="305"></span>
 
 ![Table 22-2](hazzard8e_ch22_table-22-2_p305.webp)
-
-*Table 22-2, printed p. 305.*
 
 The association between antipsychotic drug exposure and subsequent treatment of parkinsonism was identified among 3512 adults aged 65 to 99 who were enrolled in a Medicaid program and initiated on a drug therapy for the treatment of parkinsonian symptoms. Patients dispensed a typical antipsychotic therapy or clozapine in the 90 days prior to the initiation of anti-Parkinson therapy were more than five times more likely to begin anti-Parkinson therapy relative to control patients who were not dispensed antipsychotic therapy. Furthermore, a dose–response relationship was demonstrated.
 
@@ -159,8 +153,6 @@ Given the risk and harms of prescribing cascades, process maps have been identif
 Appropriate prescribing is also a highly dynamic process that changes with time, incorporating considerations of age-related physiological changes (eg, changes in renal and hepatic function), disease-related factors, and shifts in the older individual’s goals of care. An important tension also exists between avoiding inappropriate medications (“errors of commission”) and avoiding the underuse of potentially
 
 ![Figure 22-2](hazzard8e_ch22_figure-22-2_p306.webp)
-
-*Figure 22-2, printed p. 306.*
 
 <a id="p307"></a>**[p. 307]**
 
@@ -210,7 +202,7 @@ Failures in the design of systems of care are considered the most important cont
 
 ![Table 22-3](hazzard8e_ch22_table-22-3_p309.webp)
 
-*Table 22-3, printed p. 309.* *(Note: the printed table lists 110 [11%] for atypical and typical antipsychotics out of N = 815 [sic — 110/815 is 13.5%]. The preventable column (N = 318) is 39% of 815, while the original study reports 42% preventable and p308 says more than 40%.)*
+*(Note: the printed table lists 110 [11%] for atypical and typical antipsychotics out of N = 815 [sic — 110/815 is 13.5%]. The preventable column (N = 318) is 39% of 815, while the original study reports 42% preventable and p308 says more than 40%.)*
 
 of these approaches to error reduction have been reported in the hospital setting with computerized order entry. A computer-based decision aid reduced in-hospital inappropriate dosing of psychotropic medications for geriatric inpatients. Successes in the hospital setting pave the way for similar efforts in long-term care. For instance, clinical decision support at the time of medication ordering has been shown to improve the quality of prescribing to long-term care home residents with renal insufficiency.
 
@@ -278,8 +270,6 @@ Medication reconciliation determines if the prescribed drugs are taken as they h
 
 ![Table 22-4](hazzard8e_ch22_table-22-4_p312.webp)
 
-*Table 22-4, printed p. 312.*
-
 are a frequent source of medication errors and confusion. ADEs attributed to medication changes occurred in 20% of patients on transfer from hospital to a nursing home, happening most commonly for patients on readmission to the nursing home. One study found that discharged patients understood the potential side effects of their medications less frequently than their attending physicians believed. One Canadian multisite study found that 25% of 325 older adults experienced an ADE after discharge home from the hospital; half of these events were considered preventable. Medication reconciliation systems and processes have successfully reduced medication errors in many health care organizations. Pharmacy technicians at one hospital reduced potential ADEs by 80% within 3 months by obtaining medication histories of patients scheduled for surgery.
 
 In the United States, policy efforts to promote the use of new health care information technology serve to encourage medication reconciliation as patients transition from one setting of care (eg, hospital, ambulatory primary care, ambulatory specialty care, nursing home, home health, rehabilitation) to another or from one health care provider to another. For example, the Health Information Technology for Economic and Clinical Health (HITECH) Act and Meaningful Use criteria (stage 1) require that health professionals who receive a patient from another setting of care or provider of care should perform medication reconciliation.
@@ -327,8 +317,6 @@ It is important to emphasize that prescribing is a dynamic and iterative process
 <a id="p314"></a>**[p. 314]**
 
 ![Figure 22-3](hazzard8e_ch22_figure-22-3_p314.webp)
-
-*Figure 22-3, printed p. 314.*
 
 Drug Burden Index and the Anticholinergic Risk Scale. Frameworks that can guide medication reviews are the prescribing cascade and the US National Action Plan for Adverse Drug Event Prevention, which provides helpful guidance to inform prescribing. These tools do not consider sex and gender. It will be important for clinicians to consider how sex and gender may impact their prescribing.
 

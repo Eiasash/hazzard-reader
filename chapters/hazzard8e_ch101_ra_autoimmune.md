@@ -64,8 +64,6 @@ ACPA, anti-citrullinated protein antibodies; CRP, C-reactive protein; ESR, eryth
 
 > **[sic]** The 2010 ACR/EULAR criteria score 2–10 large joints as one point, and classify definite RA at a total ≥6/10 in the eligible patient. The table’s “1–3 large joints” overlaps its zero-point row and omits joints four to ten. [ACR/EULAR 2010 classification table](https://rheumatology.org/api/asset/blt88256f51d5771046).
 
-> *Table 101-1 as printed (p. 1608).*
-
 In addition to classification criteria for the diagnosis of RA, the ACR has established criteria for functional status and for determining clinical remission in RA. The usefulness of these classification systems in older patients who often suffer functional disability from concomitant osteoarthritis, soft-tissue rheumatism, and cardiovascular or neurologic diseases is unclear.
 
 ### Epidemiology
@@ -144,8 +142,6 @@ The ACR classification system for assessing the functional status of patients wi
 | Class III | Able to perform usual self-care activities, but limited in vocational and avocational activities |
 | Class IV | Limited in ability to perform usual self-care, vocational, and avocational activities |
 
-_Reproduced with permission from Hochberg MC, Chang RW, Dwosh I, et al. The American College of Rheumatology 1991 revised criteria for the classification of global functional status in rheumatoid arthritis. Arthritis Rheum. 1992;35(5):498–502._
-
 In addition to excluding the diseases mentioned above, a new patient suspected of having RA should be tested for the presence of anemia, cytopenia, liver or renal dysfunction, RF, anti-CCP, and elevated inflammatory markers of ESR and CRP. The presence of extremely high RF should prompt the clinician to consider the possible diagnosis of cryoglobulinemia. Some patients have negative RF but positive ANA. These patients tend to have more severe
 
 <a id="p1612"></a>**[p. 1612]**
@@ -200,7 +196,7 @@ is increasingly recognized as a common problem in older patients and in those wi
 
 ![Table 101-4](hazzard8e_ch101_table101-4_p1614.webp)
 
-> *Table 101-4 as printed (p. 1614). The side-effect bullets in the TNF-inhibitor row span all five TNF inhibitors in the printed table.*
+> *The side-effect bullets in the TNF-inhibitor row span all five TNF inhibitors in the printed table.*
 
 The gradualism of the “pyramid approach” to RA treatment in the 1980s has been replaced with the widespread “treat-to-target” approach that aims to suppress RA
 
@@ -226,8 +222,6 @@ disease activity as completely and as soon as possible once the diagnosis is con
 CV, cardiovascular; GI, gastrointestinal; LFT, liver function test; MTX, methotrexate; NYHA, New York Heart Association; PJP, _Pneumocystis jirovecii_ pneumonia; TNF, tumor necrosis factor. _Data from Fraenkel L, Bathon JM, England BR, et al. 2021 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis. Arthritis Care Res (Hoboken). 2021;73(7):924–939._
 
 ![Table 101-4](hazzard8e_ch101_table101-4_p1615.webp)
-
-> *Table 101-4 as printed (p. 1615).*
 
 > Current practice (not the book): For hydroxychloroquine, the 2025 AAO revision recommends no more than 5 mg/kg/day by actual weight, baseline retinal assessment and earlier annual screening in people at increased risk. In rheumatoid arthritis, tofacitinib carried greater cardiovascular and cancer risks than TNF inhibitors in ORAL Surveillance. Israeli safety guidance reserves baricitinib for patients aged 65 or older who have no suitable alternative. <span class="inline-cite-group">(<a href="https://www.gov.il/BlobFolder/dynamiccollectorresultitem/olumiant-hcp-brochure-ra-graphic/he/files_safety_information-library_olumiant-hcp-brochure-ra-graphic.pdf#page=2">MoH safety guidance</a>)</span>
 
@@ -264,11 +258,7 @@ are more efficacious in reducing specific symptoms such as fatigue in RA patient
 | Serious infection within previous 12 months | • Addition of csDMARD recommended over bDMARD or tsDMARD if not at target<br>• Avoid initiation/dose escalation of glucocorticoids |
 | Nontuberculosis mycobacterial (NTM) lung disease | • Addition of csDMARD recommended over bDMARD or tsDMARD if not at target<br>• Use of lowest possible dose of glucocorticoids (discontinuation if possible)<br>• Abatacept recommended over other bDMARDs and tsDMARDs |
 
-_Data from Fraenkel L, Bathon JM, England BR, et al. 2021 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis. Arthritis Care Res (Hoboken). 2021;73(7):924–939._
-
 ![Table 101-5](hazzard8e_ch101_table101-5_p1616.webp)
-
-> *Table 101-5 as printed (p. 1616).*
 
 As new data emerge and new therapies become available, it is anticipated that updated treatment guidelines will be available much more frequently than in the past. However, older adults are often excluded from clinical trials, leaving a gap in knowledge on the efficacy and safety of RA treatment with DMARDs. It will be important to draw from limited clinical trial data and observational studies to understand how the new guidelines apply to older RA patients, especially in those with multiple medical conditions. Pharmaceutical companies have increasingly included older adults in pre- and postmarketing clinical trials. Additionally, there are an increasing number of rheumatology research consortia and registries that have provided “real world” data on the benefits and side effects of new treatments on older RA patients. Knowing that these agents may be efficacious in older patients provides some reassurance to clinicians. However, it is important to remember that subjects participating in these studies rarely mirror the patients geriatricians see in their clinic who have multiple comorbidities and who already suffer from polypharmacy. The decision as to which biological modifier to use will depend on individual patient characteristics
 
@@ -482,11 +472,7 @@ Polypharmacy and iatrogenic diseases are important geriatric issues. Medications
 
 **Table 101-10 — Drugs implicated in drug-induced lupus**
 
-> *Table 101-10 as printed (p. 1624).*
-
 Drugs with the strongest associations are in italic.
-
-_Data from Yung RL, Richardson BC. Drug-induced rheumatic syndromes. Bull Rheum Dis. 2002;51(4):1._
 
 More than 100 drugs have now been implicated in DIL ( **Table 101-10** ), although a much smaller number have a strong association. The average age of onset is between 50 and 70 years. However, specific criteria for the diagnosis of DIL have not been established. Compared to the idiopathic
 
@@ -570,11 +556,7 @@ A number of COVID-19 vaccines have been developed, and as of early 2022, two non
 
 ![Table 101-11](hazzard8e_ch101_table101-11_p1628.webp)
 
-> *Table 101-11 as printed (p. 1628).*
-
 CYC, cyclophosphamide; IL, interleukin; IV, intravenous; IVIG, intravenous immunoglobulin; JAKi, janus kinase inhibitor; MMF, mycophenolate mofetil; NSAID, non-steroidal anti-inflammatory drugs; RMD, rheumatic and musculoskeletal disease; RTX, rituximab; SQ, subcutaneous; TNFi, tumor necrosis factor inhibitor; JAKi, baricitinib, tofacitinib, upadacitinib. <sup>a</sup>Examples of specific cytokine inhibitors are as follows: IL-6R, sarilumab; tocilizumab; IL-1R. anakinra, canakinumab; IL-17, ixekizumab, secukinumab; IL-12/23, ustekinumab; IL-23, guselkumab, rizankizumab..
-
-_Data from Curtis JR, Johnson SR, Anthony DD, et al. American College of Rheumatology Guidance for COVID-19 Vaccination in Patients With Rheumatic and Musculoskeletal Diseases: Version 1. Arthritis Rheumatol. 2021;73(7):1093–1107._
 
 ## Further Reading
 

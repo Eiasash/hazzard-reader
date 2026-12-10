@@ -144,13 +144,9 @@ Etiologies of AKI can be categorized into prerenal, postrenal (obstructive), and
 
 ![Table 83-1](hazzard8e_ch83_table83-1_p1281.webp)
 
-> *Table 83-1 (p. 1281).*
-
 <a id="p1282"></a>**[p. 1282]**
 
 ![Table 83-1 continued](hazzard8e_ch83_table83-1_p1282.webp)
-
-> *Table 83-1 (continued) (p. 1282).*
 
 intravascular volume depletion due to fluid loss with decreased total body volume (ie, diarrhea, vomiting, and active bleeding) or low intravascular oncotic pressure (hypoalbuminemia secondary to nephrotic syndrome [NS], liver dysfunction, or malnutrition). Decreased cardiac output can also lead to a prerenal state even if the patient has peripheral and pulmonary edema. Patients with preexisting renal vascular disease are also at increased risk for prerenal AKI with milder degree of hypovolemia or hypotension.
 
@@ -197,8 +193,6 @@ Some GN conditions have a second peak in the geriatric population such as small-
 <a id="p1284"></a>**[p. 1284]**
 
 ![Table 83-2](hazzard8e_ch83_table83-2_p1284.webp)
-
-> *Table 83-2 (p. 1284).*
 
 ANCA, antineutrophil cytoplasmic antibodies; GBM, glomerular basement membrane. _Modified with permission from Massry SG, Glassock RJ. Textbook of Nephrology, 4th ed. Baltimore, MD: Williams and Wilkins; 2000._
 
@@ -371,10 +365,6 @@ Atherosclerosis accounts for almost 90% of cases in the geriatric population, wi
 <a id="p1288"></a>**[p. 1288]**
 
 ![Table 83-3](hazzard8e_ch83_table83-3_p1288.webp)
-
-> *Table 83-3 (p. 1288).*
-
-_Modified with permission from Greco BA, Breyer JA. The natural history of renal artery stenosis: who should be evaluated for suspected ischemic nephropathy? Semin Nephrol. 1996;16(1):2–11._
 
 disease includes many different diseases ( **Table 83-3** ). *[sic — the disease is fibromuscular dysplasia (Harrison 22e, p. 2150); the book prints "fibrous dysplasia" here and in Table 83-3.]* Atheroembolic renal disease falls into the category of renal insufficiency induced by preglomerular ischemia. This entity has been usually described in patients with clinical evidence of atheromatous occlusive disease following invasive intra-aortic diagnostic or therapeutic procedures, although spontaneous embolic episodes have been reported.
 

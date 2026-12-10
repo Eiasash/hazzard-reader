@@ -72,7 +72,7 @@ yes: Confirm diabetes diagnosis and individualize glycemic target by health tier
 no: Discordant results: repeat whichever test exceeded the diagnostic threshold (p. 1561)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=99#p1559">Hazzard pp. 1559–1561</a> (<a href="?chapter=99#book-table-99-1">Table 99-1</a>, <a href="?chapter=99#book-table-99-2">Table 99-2</a>, <a href="?chapter=99#book-table-99-3">Table 99-3</a>) · Harrison 22e · ADA Standards of Care 2026 (§2) · <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/diabetes-type-2/">Israeli Ministry of Health, Type 2 Diabetes (09.10.2024)</a></p>
+<p class="section-sources">Sources: <a href="?chapter=99#p1559">Hazzard pp. 1559–1561</a> (<a href="?chapter=99#book-table-99-1">Table 99-1</a>, <a href="?chapter=99#book-table-99-2">Table 99-2</a>, <a href="?chapter=99#book-table-99-3">Table 99-3</a>)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e8ffe5e4732e7d63293662ad,mcq-90bbae3292be580263244c30">Asked 2x · 2024, 2021</a></p>
 
 ## Epidemiology and complication burden
@@ -150,7 +150,7 @@ Never misread body-fat adjustment as unchanged insulin sensitivity in aging. Nor
 
 ![Matched glucose infusions show falling insulin secretion with aging and worse impairment in older IGT (p. 1564)](hazzard8e_ch99_figure99-5.webp)
 
-<p class="section-sources">Sources: <a href="?chapter=99#p1563">Hazzard pp. 1563–1566</a> (<a href="?chapter=99#book-figure-99-4">Figure 99-4</a>, <a href="?chapter=99#book-figure-99-5">Figure 99-5</a>, <a href="?chapter=99#book-figure-99-6">Figure 99-6</a>) · <a href="https://pubmed.ncbi.nlm.nih.gov/40311647/">DPPOS 21-year follow-up (Knowler et al. 2025)</a></p>
+<p class="section-sources">Sources: <a href="?chapter=99#p1563">Hazzard pp. 1563–1566</a> (<a href="?chapter=99#book-figure-99-4">Figure 99-4</a>, <a href="?chapter=99#book-figure-99-5">Figure 99-5</a>, <a href="?chapter=99#book-figure-99-6">Figure 99-6</a>)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2c6e1f31c4d665fa00c72e98,mcq-4521ba287fc28c4115f1d742,mcq-f705217fdbb945bd5ee28a3c,mcq-f603c1f000f2b50035e3edce">Asked 4x · 2026, 2025, 2024</a></p>
 
 ## Presentation and comprehensive evaluation
@@ -201,7 +201,7 @@ Assess five **activities of daily living (ADLs)**, five instrumental ADLs (IADLs
 | Instrumental ADLs (5) | Meals, shopping, money, phone, medications |
 | Diabetes tasks | Glucose testing and insulin injections |
 
-<p class="section-sources">Sources: <a href="?chapter=99#p1566">Hazzard pp. 1566–1568</a> (<a href="?chapter=99#book-table-99-4">Table 99-4</a>) · <a href="https://doi.org/10.2337/dc26-s013">ADA Standards of Care 2026 (§13)</a></p>
+<p class="section-sources">Sources: <a href="?chapter=99#p1566">Hazzard pp. 1566–1568</a> (<a href="?chapter=99#book-table-99-4">Table 99-4</a>)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-05fcd2cc3d52e4ec75c5cf4b,mcq-c2279ef45642c96c7994044f,mcq-fb7008659f533ecc9b813801,mcq-5e41e7a32048963dcee0a671">Asked 4x · 2026, 2024, 2021</a></p>
 
 ## Management approach and individualized glycemic goals
@@ -285,7 +285,7 @@ Poor health floor (≥, hypo drug) | 8.0% | p. 1571
 Poor health ceiling (<) | 8.5% | p. 1571
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=99#p1568">Hazzard pp. 1568–1571</a> (<a href="?chapter=99#book-table-99-5">Table 99-5</a>, <a href="?chapter=99#book-table-99-6">Table 99-6</a>, <a href="?chapter=99#book-figure-99-7">Figure 99-7</a>) · <a href="https://doi.org/10.2337/dc26-s013">ADA Standards of Care 2026 (§13)</a> · <a href="https://doi.org/10.2337/dci19-0028">International Consensus on Time in Range (2019)</a></p>
+<p class="section-sources">Sources: <a href="?chapter=99#p1568">Hazzard pp. 1568–1571</a> (<a href="?chapter=99#book-table-99-5">Table 99-5</a>, <a href="?chapter=99#book-table-99-6">Table 99-6</a>, <a href="?chapter=99#book-figure-99-7">Figure 99-7</a>)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-25bc482e2e15dfa244621080,mcq-05fcd2cc3d52e4ec75c5cf4b,mcq-dfd19ed053a8fd2e83f6dd49,mcq-56a18f5157de81e337b3769d,mcq-5e41e7a32048963dcee0a671,mcq-1b9947447ef263b529e44bd0">Asked 6x · 2026, 2025, 2022, 2021, 2020</a></p>
 
 ## Cardiovascular risk reduction and microvascular complications
@@ -334,7 +334,7 @@ Hazzard lists **pregabalin, gabapentin, and duloxetine** as initial pain therapy
 
 > Current practice (not the book): Initial pain options include gabapentinoids and serotonin-norepinephrine reuptake inhibitors. Tricyclic antidepressants and sodium channel blockers also work; avoid opioids and tramadol.
 
-<p class="section-sources">Sources: <a href="?chapter=99#p1570">Hazzard pp. 1570–1574</a> (<a href="?chapter=99#book-table-99-7">Table 99-7</a>, <a href="?chapter=99#book-table-99-8">Table 99-8</a>, <a href="?chapter=99#book-figure-99-8">Figure 99-8</a>) · Harrison 22e (p. 3226) · <a href="https://doi.org/10.2337/dc26-s013">ADA Standards of Care 2026 (§10, §12, §13)</a> · BPROAD (N Engl J Med 2025)</p>
+<p class="section-sources">Sources: <a href="?chapter=99#p1570">Hazzard pp. 1570–1574</a> (<a href="?chapter=99#book-table-99-7">Table 99-7</a>, <a href="?chapter=99#book-table-99-8">Table 99-8</a>, <a href="?chapter=99#book-figure-99-8">Figure 99-8</a>)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2d103bb25f66fd57f375f554,mcq-d3d6c26e0d495cd5b61653e7,mcq-2816a676311ac49e2dafcfb5">Asked 3x · 2026, 2025, 2024</a></p>
 
 ## Monitoring, exercise, and nutrition
@@ -372,7 +372,7 @@ Keep **carbohydrate meal timing** consistent on insulin, add omega-3 fats, and l
 
 > Current practice (not the book): Eat ≥0.8 g/kg/day of protein, or higher to restore lean mass. Pair nutrition with aerobic, weight-bearing, and resistance training.
 
-<p class="section-sources">Sources: <a href="?chapter=99#p1574">Hazzard pp. 1574–1576</a> (<a href="?chapter=99#book-table-99-9">Table 99-9</a>, <a href="?chapter=99#book-table-99-10">Table 99-10</a>) · <a href="https://doi.org/10.2337/dc26-S013">ADA Standards of Care 2026 (§5, §13)</a></p>
+<p class="section-sources">Sources: <a href="?chapter=99#p1574">Hazzard pp. 1574–1576</a> (<a href="?chapter=99#book-table-99-9">Table 99-9</a>, <a href="?chapter=99#book-table-99-10">Table 99-10</a>)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-00447e6d3dddf948ba023322">Asked 1x · 2026</a></p>
 
 ## Glucose-lowering medications and insulin therapy
@@ -456,7 +456,7 @@ yes: Reduce insulin dose (especially in renal insufficiency) and monitor closely
 no: Add premeal rapid-acting insulin if postmeal spikes persist (p. 1582)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=99#p1576">Hazzard pp. 1576–1583</a> (<a href="?chapter=99#book-table-99-11">Table 99-11</a>, <a href="?chapter=99#book-table-99-12">Table 99-12</a>, <a href="?chapter=99#book-table-99-13">Table 99-13</a>) · <a href="https://doi.org/10.2337/dc26-s013">ADA Standards of Care 2026 (§11, §13)</a> · <a href="https://doi.org/10.1111/jgs.18372">AGS Beers Criteria (2023)</a> · <a href="https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf">KDIGO CKD Guideline (2024)</a></p>
+<p class="section-sources">Sources: <a href="?chapter=99#p1576">Hazzard pp. 1576–1583</a> (<a href="?chapter=99#book-table-99-11">Table 99-11</a>, <a href="?chapter=99#book-table-99-12">Table 99-12</a>, <a href="?chapter=99#book-table-99-13">Table 99-13</a>)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-538cb2dab0c6ea72540a81e9,mcq-37b56e13ad45cb6e9d57eec9,mcq-2d266bac558345e208370988,mcq-8180581eed958ca16d78940c,mcq-e3682940da67f696841ee7d2,mcq-7df358e819f02b4a8d3dd0d7,mcq-04182e576b08982e7e75a1af">Asked 7x · 2026, 2024, 2023, 2020</a></p>
 
 ## Hypoglycemia and hyperglycemic crises
@@ -492,7 +492,7 @@ In HHS, **intravenous volume and sodium replacement** alongside precipitant trea
 
 > Current practice (not the book): DKA requires glucose ≥200 mg/dL (or prior diabetes), β-hydroxybutyrate ≥3.0 mmol/L, and pH <7.3 or bicarbonate <18 mmol/L. HHS requires ≥600 mg/dL, effective osmolality >300 mOsm/kg, ketones <3.0, and pH ≥7.3.
 
-<p class="section-sources">Sources: <a href="?chapter=99#p1583">Hazzard pp. 1583–1585</a> (<a href="?chapter=99#book-table-99-14">Table 99-14</a>, <a href="?chapter=99#book-table-99-15">Table 99-15</a>) · Harrison 22e (p. 3219) · ADA Standards of Care 2026 (§6) · ADA and European Association for the Study of Diabetes (EASD) Hyperglycemic Crises Consensus Report (2024)</p>
+<p class="section-sources">Sources: <a href="?chapter=99#p1583">Hazzard pp. 1583–1585</a> (<a href="?chapter=99#book-table-99-14">Table 99-14</a>, <a href="?chapter=99#book-table-99-15">Table 99-15</a>)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-ab8aa14b6cb35dc299bb7f20,mcq-120672035ba2e91f922d8ff3,mcq-2e8b0536cb4bfe34d45e5e24,mcq-404df6b6e3e250f64badb08a,mcq-eab9b27c6d0193e1d23c6a83">Asked 5x · 2026, 2025, 2023, 2021</a></p>
 
 ## Long-term care and end-of-life care
@@ -531,7 +531,7 @@ If stopping insulin in Stage D, use daily urinalysis and give 6 units rapid-acti
 
 > Current practice (not the book): Prioritize comfort and avoid <70 or >250 mg/dL. Stable: skip A1C. Organ failure: cut hypoglycemic T2D drugs. Dying: stop T2D drugs, keeping small T1D basal insulin.
 
-<p class="section-sources">Sources: <a href="?chapter=99#p1585">Hazzard pp. 1585–1586</a> (<a href="?chapter=99#book-table-99-16">Table 99-16</a>) · <a href="https://doi.org/10.2337/dc26-s013">ADA Standards of Care 2026 (§13)</a></p>
+<p class="section-sources">Sources: <a href="?chapter=99#p1585">Hazzard pp. 1585–1586</a> (<a href="?chapter=99#book-table-99-16">Table 99-16</a>)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-803bd75b3c3a8ecbbb228d97">Asked 1x · 2025</a></p>
 
 ## Book quirks

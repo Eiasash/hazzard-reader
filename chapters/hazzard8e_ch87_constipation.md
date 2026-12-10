@@ -191,8 +191,6 @@ Certain intrinsic mechanisms for altered colonic function in older persons with 
 
 **Table 87-4 — Pathophysiological mechanisms for constipation in older people**
 
-> *Table 87-4 (p. 1356).*
-
 Another possible intrinsic factor is age-related deficit in the density of inhibitory nerves, or in the binding sites on smooth muscle for inhibitory gut neuropeptides. In vitro studies of colons across age groups showed an
 <a id="p1357"></a>**[p. 1357]**
 age-related reduction in the amplitude of inhibitory junction potentials, but no decrease in the levels of inhibitory gut neuropeptides. This age-related decline occurs earlier in women as compared with men. Such a decrease in inhibitory nerve input to the circular smooth muscle could result in segmental motor incoordination, which may lengthen transit time and promote constipation in older persons with other predisposing risk factors. Individuals older than age 60 have higher plasma concentrations of beta-endorphin with increased binding to opiate receptors in the gut wall and myenteric plexus. Higher opiate binding has the effect of relaxing colonic tone, reducing motility, and inhibiting the gastrocolic reflex. Constipation is more prevalent in patients with nonulcer dyspepsia, as both conditions involve gastrointestinal hypomotility.
@@ -710,8 +708,6 @@ Level [1] indicates good evidence, that is, consistent results from well-designe
 Level [2] indicates fair evidence, that is, results show benefit, but strength limited by number, quality, or consistency of studies.
 Level [3] indicates poor evidence, that is, insufficient because of limited number, power, or quality of studies.
 
-_Data from Potter J, Norton C, Cottenden A. Bowel Care in Older People. London, United Kingdom: Royal College of Physicians of London; 2002._
-
 <a id="p1372"></a>**[p. 1372]**
 
 ## Pharmacologic Treatment
@@ -756,15 +752,11 @@ _Senna_ is a cheap and safe agent for use in older patients. A trial of cascara 
 
 ![Table 87-9](hazzard8e_ch87_table87-9_p1373.webp)
 
-> *Table 87-9 (p. 1373).*
-
 *[sic — Table 87-9 prints "hyperkalemia" among bisacodyl's side effects; chronic laxative abuse causes hypokalemia (Harrison 22e, p. 354). It files glycerin under "Stimulant", whereas the text (p1377) calls glycerin a hyperosmolar laxative, and it calls sorbitol a disaccharide (sorbitol is a sugar alcohol; lactulose is broken down mainly to lactic acid, lactulose labeling). Its onset of 0.25–1 h for bisacodyl fits the suppository (oral tablets act in 6–12 h, Dulcolax labeling), and its 0.5–1 h for PEG fits a lavage solution (the OTC laxative dose acts in 1–3 days, MiraLAX labeling).]*
 
 <a id="p1374"></a>**[p. 1374]**
 
 ![Table 87-9](hazzard8e_ch87_table87-9_p1374.webp)
-
-> *Table 87-9 (p. 1374).*
 
 > Current practice (not the book): avoid oral mineral oil in older adults (potential for aspiration; safer alternatives available). — AGS Beers Criteria, 2023.
 

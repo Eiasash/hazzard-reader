@@ -64,13 +64,9 @@ Several randomized trials show that the routine use of screening mammography in 
 
 ![Figure 89-1](hazzard8e_ch89_figure-89-1_p1396.webp)
 
-*Figure 89-1 — printed p. 1396.*
-
 <a id="p1397"></a>**[p. 1397]**
 
 ![Figure 89-2](hazzard8e_ch89_figure-89-2_p1397.webp)
-
-*Figure 89-2 — printed p. 1397.*
 
 75 improves survival by detecting breast carcinoma at an earlier stage and before metastatic dissemination. *[sic — the book's own Chapter 11, p161, gives that only one randomized trial included a small number of women aged 70 to 74, with no breast cancer–specific mortality reduction in that group, and that no trials have included women older than 75]* <span id="ch89-screening-over-75" data-reader-metadata="exam"></span>Only limited data are available to provide guidance for screening in women older than 75 years. Guidelines differ among experts; we suggest consideration of annual or biennial screening in women age 75 and older if their estimated life expectancy is at least 10 years. *[sic — the book's own Chapter 11, p161, and the review this chapter cites (Walter and Schonberg, JAMA 2014) give a life expectancy of more than 10 years]* For women in this age group with life expectancies between 5 and 10 years, screening is not likely to be of value in improving breast cancer–related mortality; however, shared decision-making should be used in discussing screening and decided upon on an individualized basis. Decision aids can be helpful when discussing the patient’s risk of developing breast cancer, the potential benefits and harms of screening, and the patient’s values. Physical examination by health professionals remains an essential and complementary adjunct to mammographic screening and is especially important in women who decline or are not likely to benefit by mammographic screening. Table 89-1 presents our recommendations for the screening of older women.
 
@@ -92,15 +88,11 @@ For palpable or mammographically detected lesions, core needle biopsy is prefera
 
 ![Table 89-1](hazzard8e_ch89_table-89-1_p1398.webp)
 
-*Table 89-1 — printed p. 1398.*
-
 only atypical hyperplasia may also contain in situ or invasive cancer when excised.
 
 The diagnosis of breast cancer is defined by the presence of malignant epithelial cells (carcinoma) on biopsy. When biopsy is diagnostic of malignancy, preoperative evaluation typically includes a complete history and physical examination, a complete blood count and chemistry profile, and a chest x-ray. Magnetic resonance imaging (MRI) of the breasts may also be helpful in the management of older women in specific settings but is not recommended for routine screening or diagnostic purposes. However, bilateral mammography should be performed on all patients during their diagnostic work-up to evaluate both the ipsilateral breast and the contralateral breast for other nonpalpable lesions.
 
 ![Figure 89-3](hazzard8e_ch89_figure-89-3_p1398.webp)
-
-*Figure 89-3 — printed p. 1398.*
 
 <a id="p1399"></a>**[p. 1399]**
 
@@ -156,8 +148,6 @@ Systemic therapy refers to the medical treatment of breast cancer using chemothe
 
 ![Figure 89-4](hazzard8e_ch89_figure-89-4_p1401.webp)
 
-*Figure 89-4 — printed p. 1401.*
-
 cause of death for women with breast cancer by stage of disease and Figure 89-5 shows the overall survival of older women by breast cancer stage. As demonstrated in these figures, women, and in particular older women, mostly die of non–breast cancer causes in the setting of early-stage disease. Treatment considerations should therefore be individualized based on general prognostic tumor-related markers (biology and extent of disease), global health status (providing information on life expectancy and treatment tolerance), and patient preference, and not on chronological age.
 
 Chemotherapy Adjuvant chemotherapy is generally recommended for older women who are fit and where chemotherapy in addition to other treatment will improve survival by at least a few percent. Data suggest that standard combination regimens (two or more chemotherapy drugs) are efficacious in older patients, with acceptable toxicity. Indeed, studies have shown a survival benefit for women aged 50 to 70 with regimens that are also well tolerated in healthy women older than 70 years. However, prior to making decisions regarding chemotherapy, a risk-stratified approach should be done to take into account patient and tumor characteristics to select which older patients should receive adjuvant chemotherapy. The decision to proceed with adjuvant chemotherapy is thus chosen on the basis of the risk to benefit ratio: the anticipated risk reduction for metastatic disease is weighed against the risk of toxicity from treatment.
@@ -172,13 +162,9 @@ Additionally, we recommend that patients older than 70 years and/or with multipl
 
 ![Figure 89-5](hazzard8e_ch89_figure-89-5_p1401.webp)
 
-*Figure 89-5 — printed p. 1401.*
-
 <a id="p1402"></a>**[p. 1402]**
 
 ![Table 89-2](hazzard8e_ch89_table-89-2_p1402.webp)
-
-*Table 89-2 — printed p. 1402.*
 
 brief geriatric screening tool, such as VES-13 or G8. <span id="ch89-geriatric-assessment" data-reader-metadata="exam"></span>Based on the results of the screening, a comprehensive geriatric assessment (GA)—which includes evaluations of functional status, comorbid medical conditions, cognitive status, psychological state, social support, nutritional status, and a review of the medication list—may help to uncover age-related deficits that are not routinely obtained in a history and physical examination. This cancer-specific, comprehensive GA, developed by Dr. Arti Hurria and colleagues, was shown to identify older adults who have diminished life expectancy and/or are at risk for hospitalization and functional decline. Findings from the GA may guide interventions that can improve the ability to undergo cancer treatment, with emerging evidence showing that these GA-driven interventions can reduce chemotherapy toxicity and improve the quality of life of older patients with cancer. Several national and international organizations now recommend incorporating data from a GA for optimizing treatment in older patients who are planned to receive systemic therapy.
 
@@ -198,8 +184,6 @@ Endocrine therapy as initial (or primary) treatment Although surgical resection 
 
 ![Table 89-3](hazzard8e_ch89_table-89-3_p1403.webp)
 
-*Table 89-3 — printed p. 1403.*
-
 *[Units: the questionnaire's 1 mile is 1.6 km; hemoglobin 12 g/dL is 120 g/L and 13 g/dL is 130 g/L]*
 
 anesthesia is contraindicated), initial treatment with endocrine therapy is appropriate in patients with hormone receptor–positive tumors. Tumor shrinkage occurs in 40% to 70% of patients and tumor control usually is maintained for 18 to 24 months. The majority of patients treated initially with endocrine therapy do not achieve complete tumor regression and will need surgery or other treatments to control the primary lesion if their life expectancy is longer than several years. Although surgery is more likely to be effective (and potentially curative) in patients with small lesions, several randomized trials comparing surgery with endocrine treatment for initial therapy suggest that long-term survival is not changed by using endocrine therapy as the initial treatment and reserving surgical management for patients with tumor progression. Radiation therapy also can be used as “salvage” treatment after endocrine therapy fails, but large tumor masses, especially those greater than 3 cm and those with extensive skin involvement, frequently respond only partially. For patients treated with endocrine therapy because comorbidity precludes surgical therapy, radiation therapy should be considered when tumor shrinkage is maximal to try to prolong the duration of local tumor control. In the authors’ opinion, older women with localized breast cancer amenable to surgery should be offered surgical treatment at diagnosis unless they are extremely frail or have dramatically reduced life expectancy.
@@ -217,8 +201,6 @@ Once breast cancer is deemed refractory to endocrine therapy or in the setting o
 > Current practice (not the book): With the oncology dose of denosumab, correct hypocalcemia before starting, monitor calcium during therapy (especially in the first weeks), and supplement calcium and vitamin D; severe, sometimes fatal hypocalcemia occurs particularly when CrCl/eGFR is below 30 mL/min or on dialysis — Xgeva prescribing information, 2026.
 
 ![Table 89-4](hazzard8e_ch89_table-89-4_p1404.webp)
-
-*Table 89-4 — printed p. 1404.*
 
 *[sic — Table 89-4 lists "N + V (mild)" for carboplatin or cisplatin; cisplatin causes substantial nausea and vomiting (Harrison 22e, p508)]*
 
@@ -249,8 +231,6 @@ Because a history of breast cancer is a risk factor for another breast cancer, f
 Male breast cancer accounts for less than 1% of all breast cancer incidence and has a similar natural history as female breast cancer. Males usually present at a later stage, probably because of a delay in diagnosis. Almost all cases are sporadic, except for males with Klinefelter syndrome (sex chromosomes XXY)—in which the prevalence of breast cancer ranges from 3% to 6%—or men with the BRCA2 gene, which is associated with a 5% to 10% risk. Men with a BRCA2 are also at higher risk for prostate and other cancers. A careful family history is mandatory in all males with breast cancer. Mastectomy with axillary dissection is the standard approach to treatment but breast-conserving surgery and irradiation are appropriate for males with small tumors. Histologically, most lesions are infiltrating ductal carcinomas, and the frequency of ER-positive lesions is 70% to 80%. *[sic — Harrison 22e, p639, gives about 90% of male breast cancers as ER-positive]* Because of the rarity of male breast cancer, there are few data on the role of adjuvant systemic therapy, and it is unlikely that large randomized trials will be undertaken. We suggest using the same guidelines for adjuvant therapy in men that are used in women with a similar stage and receptor status. Uncontrolled trials suggest that such treatment is similar in
 
 ![Table 89-5](hazzard8e_ch89_table-89-5_p1405.webp)
-
-*Table 89-5 — printed p. 1405.*
 
 <a id="p1406"></a>**[p. 1406]**
 

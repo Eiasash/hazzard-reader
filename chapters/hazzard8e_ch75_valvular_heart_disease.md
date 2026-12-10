@@ -39,8 +39,6 @@ Aortic stenosis is present in 2% to 9% of older patients and is the leading clin
 <a id="p1150"></a>**[p. 1150]**
 ![Table 75-1](hazzard8e_ch75_table75-1_p1150.webp)
 
-> *Table 75-1 — Echocardiographic findings in aortic stenosis (printed p. 1150).*
-
 > Current practice (not the book): severe AS is velocity ≥4.0 m/s or mean gradient ≥40 mm Hg (valve area typically ≤1.0 cm²); moderate 3.0–3.9 m/s or 20–39 mm Hg; mild 2.0–2.9 m/s or <20 mm Hg — ACC/AHA valvular heart disease guideline, 2020, Table 13.
 
 ### Pathophysiology
@@ -163,13 +161,9 @@ The findings and eponyms associated with aortic insufficiency are a delight to l
 
 ![Table 75-3](hazzard8e_ch75_table75-3_p1153.webp)
 
-> *Table 75-3 — Factors favoring SAVR, TAVR, or palliative care (printed p. 1153).*
-
 <a id="p1154"></a>**[p. 1154]**
 
 ![Table 75-4](hazzard8e_ch75_table75-4_p1154.webp)
-
-> *Table 75-4 — Eponymous signs of aortic insufficiency (printed p. 1154).*
 
 However, the most obvious physical findings are those of a diastolic murmur and a widened pulse pressure.
 
@@ -182,8 +176,6 @@ Chronic aortic regurgitation progresses slowly and insidiously. Occasionally pal
 Echocardiography is the diagnostic modality of choice for both initial evaluation as well as routine follow-up. It provides both diagnostic confirmation, assessment of the severity of valve regurgitation, as well as evaluation of LV function and the aortic root. It can also help determine the etiology of the aortic regurgitation (eg, infective endocarditis or aortic dissection). The clinical stages and management recommendations are defined by symptomatic status, severity of the regurgitation, LV volume, and LV systolic function (**Table 75-5**). Transesophageal echocardiography may improve sensitivity and specificity.
 
 ![Table 75-5](hazzard8e_ch75_table75-5_p1154.webp)
-
-> *Table 75-5 — Severity of aortic regurgitation (printed p. 1154).*
 
 Exercise testing may be reasonable for asymptomatic patients who wish to initiate an exercise regimen, but the results have not been consistently useful in predicting outcomes for asymptomatic patients with normal resting cardiac function. It may also be used to objectively assess exercise capacity in otherwise asymptomatic patients or patients with equivocal symptoms.
 
@@ -211,8 +203,6 @@ The hospital clinician should also be aware that while intra-aortic balloon coun
 In older patients with severe compensated aortic insufficiency, the onset of symptoms can be hard to ascertain, since mild dyspnea on exertion and fatigue often mimic the effects of aging. However, once ventricular dysfunction develops, the older patient is more likely to have persistent postoperative ventricular dysfunction and symptoms, as well as decreased postsurgical survival. Therefore, in patients without comorbidities that contraindicate surgery, an earlier commitment to surgery is generally the preferred strategy.
 
 ![Table 75-6](hazzard8e_ch75_table75-6_p1155.webp)
-
-> *Table 75-6 — Recommendations for surgery in aortic insufficiency (printed p. 1155).*
 
 If the patient is asymptomatic but the LVESD exceeds 65 mm, surgery should be considered if it is low risk, because of the high risk of sudden death. Although the surgical treatment of asymptomatic patients with severe aortic regurgitation and LV dilatation is controversial, if surgery is planned based on ventricular size or function, then two consecutive studies should confirm the findings.
 
@@ -247,8 +237,6 @@ Evaluation of patients with suspected mitral stenosis includes an echocardiogram
 
 ![Table 75-7](hazzard8e_ch75_table75-7_p1156.webp)
 
-> *Table 75-7 — Echocardiographic findings in mitral stenosis (printed p. 1156).*
-
 > Current practice (not the book): severe rheumatic MS is a mitral valve area ≤1.5 cm²; the mean gradient is not a severity criterion — ACC/AHA valvular heart disease guideline, 2020, Table 16.
 
 Transesophageal echocardiography is useful when transthoracic echocardiography provides limited images, when the presence of left atrial thrombus needs to be excluded, or when valvuloplasty is contemplated.
@@ -280,8 +268,6 @@ Patients with mild symptoms, severe pulmonary hypertension, and moderate-to-seve
 The surgical options include open repair with commissurotomy or valve replacement with either a mechanical
 
 ![Table 75-8](hazzard8e_ch75_table75-8_p1157.webp)
-
-> *Table 75-8 — Complications of percutaneous mitral valvuloplasty (printed p. 1157).*
 
 **Table 75-9 — Surgical recommendations for mitral stenosis**
 
@@ -352,8 +338,6 @@ As with other cardiac valvular problems, the diagnosis is best confirmed and qua
 **Medical management** Asymptomatic patients with mild primary mitral regurgitation may be followed with
 
 ![Table 75-10](hazzard8e_ch75_table75-10_p1158.webp)
-
-> *Table 75-10 — Severity of mitral regurgitation (printed p. 1158).*
 
 > *[sic — printed "≥ 40" (cm²); the book's own row gives < 0.20 and 0.20–0.39 cm² for mild and moderate, and ACC/AHA 2020 Table 17 gives ERO ≥ 0.40 cm² for severe MR]*
 
@@ -439,8 +423,6 @@ Although there is surprisingly a dearth of data supporting or refuting the use o
 
 ![Table 75-12](hazzard8e_ch75_table75-12_p1160.webp)
 
-> *Table 75-12 — Preoperative risk assessment (printed p. 1160).*
-
 > STS-PROM row: low risk < 4% *and*, intermediate 4%–8% *or*, high > 8%; prohibitive = surgical risk of death or major morbidity > 50% (see crop for the frailty/organ-dysfunction/impediment rows).
 
 <a id="p1161"></a>**[p. 1161]**
@@ -479,8 +461,6 @@ Prior to any valve operation, all patients require dental clearance, and any pot
 
 ![Table 75-14](hazzard8e_ch75_table75-14_p1161.webp)
 
-> *Table 75-14 — Endocarditis prophylaxis antibiotic recommendations (printed p. 1161).*
-
 > Current practice (not the book): clindamycin is no longer recommended; penicillin allergy — cephalexin 2 g, azithromycin or clarithromycin 500 mg, or doxycycline 100 mg orally, or cefazolin or ceftriaxone 1 g IM/IV (no cephalosporin after anaphylaxis, angioedema or urticaria with penicillin or ampicillin); one dose 30–60 minutes before the procedure — AHA prevention of infective endocarditis wallet card, 2026.
 
 ### Anticoagulation
@@ -494,8 +474,6 @@ The risk of thromboembolism for anticoagulated patients with mechanical valves i
 Hemorrhagic complications are more likely if the INR is greater than 5. Patients with an INR between 5 and 10 can be treated by holding warfarin and administration of 1 to 2.5 mg of oral vitamin K. However, the INR should be monitored daily until the INR is below 5, at which time
 
 ![Table 75-15](hazzard8e_ch75_table75-15_p1161.webp)
-
-> *Table 75-15 — Anticoagulation for prosthetic valves (printed p. 1161).*
 
 > Aspirin alongside the INR targets above: 75–325 mg/day with a mechanical valve, 75–100 mg/day with a bioprosthetic valve.
 

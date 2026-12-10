@@ -183,7 +183,7 @@ Noradrenergic locus caeruleus and serotonergic raphe neurons project broadly acr
 
 Limited evidence suggests glutamate decarboxylase and γ-aminobutyric acid (GABA)-A binding sites decrease with age. In contrast, GABAergic interneurons, the primary inhibitory neurons, are typically spared in AD and other neurodegenerative disorders.
 
-<p class="section-sources">Sources: <a href="?chapter=56#p842">Hazzard p. 842</a>; Harrison 22e p. 3479</p>
+<p class="section-sources">Sources: <a href="?chapter=56#p842">Hazzard p. 842</a></p>
 
 ## Neuroendocrine changes
 
@@ -228,7 +228,7 @@ Stimulating autophagy genetically or pharmacologically in *Caenorhabditis elegan
 
 Overexpressing AT-1 (`AT-1 sTg` mice, paralleling human `AT-1` duplication) causes segmental progeria with multiorgan degeneration and cognitive impairment. Biochemical ATase inhibition rescues this phenotype and delays AD in mice. Autophagy operates selectively by organelle and compartment. Consequently, no single "one-approach" autophagy drug fits all neurodegenerative diseases.
 
-<p class="section-sources">Sources: <a href="?chapter=56#p844">Hazzard p. 844–845</a>; Harrison 22e p. 3871</p>
+<p class="section-sources">Sources: <a href="?chapter=56#p844">Hazzard p. 844–845</a></p>
 
 ## Genetic factors and longevity pathways
 
@@ -296,7 +296,7 @@ Animal models show that the nervous system actively regulates organismal lifespa
 
 Isolated GH deficiency (Little mice) or growth hormone receptor knockout (GHR-KO) adds 25% to 55% lifespan. Brain-specific insulin receptor substrate 2 (`IRS2`) disruption also extends lifespan. Neither finding supports GH manipulation in older humans.
 
-<p class="section-sources">Sources: <a href="?chapter=56#p845">Hazzard p. 845–847</a>; Harrison 22e p. 3478–3479, 3870; <a href="https://pubmed.ncbi.nlm.nih.gov/16790721/">Crawford et al. 2006</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5123280/">2016 clinical review</a></p>
+<p class="section-sources">Sources: <a href="?chapter=56#p845">Hazzard p. 845–847</a></p>
 
 ## Emerging areas: epigenetics and the glymphatic system
 
@@ -316,7 +316,7 @@ The **glymphatic system** drains brain waste by linking perivascular CSF flow to
 
 Deleting `AQP4` impairs Aβ clearance in mice, confirming this pathway experimentally. However, the glymphatic system has been characterized almost entirely in rodents. **Whether an identical, functionally critical system exists in humans remains unknown**.
 
-<p class="section-sources">Sources: <a href="?chapter=56#p847">Hazzard p. 847–848</a>; Harrison 22e p. 3870, 3941</p>
+<p class="section-sources">Sources: <a href="?chapter=56#p847">Hazzard p. 847–848</a></p>
 
 ## Preventive lifestyle and dietary factors
 
@@ -350,7 +350,7 @@ Regular fruit and vegetable consumption correlates with lower neurodegenerative 
 
 Dietary antioxidants link to lower stroke and possibly AD risk. In contrast, vitamin E, creatine, and ginkgo biloba yield only subtle benefits in animals compared with dietary restriction.
 
-<p class="section-sources">Sources: <a href="?chapter=56#p848">Hazzard p. 848–849</a> (also p. 836); Harrison 22e p. 3874, 3880; <a href="https://pubmed.ncbi.nlm.nih.gov/21282661/">Erickson et al. PNAS 2011</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/39096926/">Livingston et al. Lancet 2024</a></p>
+<p class="section-sources">Sources: <a href="?chapter=56#p848">Hazzard p. 848–849</a> (also p. 836)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-ba2c6c8f21675ae60319c03f">Asked 1x · 2020</a></p>
 
 ## Physical versus cognitive training
@@ -409,7 +409,7 @@ no: Combine CSF Aβ42/Aβ40 ratio (85%-90% sensitivity and specificity) with pho
 Pair CSF Aβ and tau with amyloid PET to track progression while remembering total tau reflects overall neurodegeneration severity (p. 850)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=56#p849">Hazzard p. 849–850</a> (also p. 835–837); Harrison 22e p. 3477</p>
+<p class="section-sources">Sources: <a href="?chapter=56#p849">Hazzard p. 849–850</a> (also p. 835–837)</p>
 
 ## Book quirks
 

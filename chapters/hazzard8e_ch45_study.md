@@ -156,7 +156,7 @@ Older adults often forget losing consciousness and present with unwitnessed fall
 | Post-event recovery | Rapid (<5 minutes disorientation) | Postictal confusion and sleepiness (minutes to hours) |
 | Associated clues | Pallor, diaphoresis, upright posture, meal or pain trigger | Aura, cyanosis, muscle soreness, occasional tongue biting |
 
-<p class="section-sources">Sources: <a href="?chapter=45#p665">Hazzard pp. 665–673</a> · <a href="?chapter=45#p667">Table 45-1 (p. 667)</a>; ESC Syncope Guideline 2018; AGS Beers Criteria 2023; Harrison 22e, pp. 159, 3418–3419, 3546–3548.</p>
+<p class="section-sources">Sources: <a href="?chapter=45#p665">Hazzard pp. 665–673</a> · <a href="?chapter=45#p667">Table 45-1 (p. 667)</a> · ESC Syncope Guideline 2018.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6391efa1061274125cfe4d1b,mcq-4c5e3d0b0dc72c3a12baa7a7,mcq-66fec28ab46cb543ad7d9cf3,mcq-7e29198920ca95a14795d359,mcq-34ff8f5428c6552af1c3341b">Asked 5x · 2026, 2024, 2023, 2022</a></p>
 
 ## Dizziness: subtypes, timing, pathophysiology, and causes
@@ -212,7 +212,7 @@ Medications provoke **drug-induced dizziness** through five mechanisms. Review r
 | Anticholinergic and sedating | Tricyclic antidepressants, antihistamines, sleep or cold aids | Sedation and anticholinergic toxicity |
 | Ototoxic drugs | Aminoglycosides, macrolides, vancomycin analogs, NSAIDs, loop diuretics | Inner ear damage, worse in renal impairment |
 
-<p class="section-sources">Sources: <a href="?chapter=45#p670">Hazzard pp. 670–671</a> · <a href="?chapter=45#p674">p. 674</a>; Bárány Society 2015; Harrison 22e, p. 165.</p>
+<p class="section-sources">Sources: <a href="?chapter=45#p670">Hazzard pp. 670–671</a> · <a href="?chapter=45#p674">p. 674</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-96ca17572f1dc65de0f78ebe">Asked 1x · 2021</a></p>
 
 ## Evaluation of syncope and hospital admission
@@ -329,7 +329,7 @@ yes: Suspect central brainstem or cerebellar lesion: order brain MRI or MRA (pre
 no: Peripheral vertigo workup by trigger: for position-triggered vertigo, perform 45° Dix-Hallpike (1–5 s latency and 10–20 s fatigable rotatory nystagmus confirms BPPV); for fluctuating or gradual hearing loss, order audiometry for Ménière disease or acoustic neuroma (pp. 673–674)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=45#p666">Hazzard p. 666</a> · <a href="?chapter=45#p673">pp. 673–675</a> · <a href="?chapter=45#p674">Figure 45-1 (p. 674)</a>; <a href="https://www.saem.org/publications/grace/grace-3">SAEM GRACE-3 2023</a>; AAO-HNSF 2017; Harrison 22e, Table 24-1, p. 163.</p>
+<p class="section-sources">Sources: <a href="?chapter=45#p666">Hazzard p. 666</a> · <a href="?chapter=45#p673">pp. 673–675</a> · <a href="?chapter=45#p674">Figure 45-1 (p. 674)</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-96ca17572f1dc65de0f78ebe">Asked 1x · 2021</a></p>
 
 ## Management of syncope
@@ -373,7 +373,7 @@ Treat SVT and VT with antiarrhythmic drugs or catheter ablation. An **implantabl
 
 > Current practice (not the book): Prior myocardial infarction alone does not justify an implantable cardioverter-defibrillator. Unexplained post-infarction syncope requires inducible sustained ventricular tachycardia on electrophysiologic study or EF ≤35%.
 
-<p class="section-sources">Sources: <a href="?chapter=45#p665">Hazzard p. 665</a> · <a href="?chapter=45#p675">p. 675</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11067441/">AHA Nocturnal Hypertension Statement 2024</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/2646315/">Jansen et al. 1989</a>; <a href="https://doi.org/10.1093/eurheartj/ehy037">ESC Syncope Guideline 2018</a>; Wieling et al. Lancet Neurol 2022; ESC Pacing Guidelines 2021; Harrison 22e, pp. 160, 3547–3548.</p>
+<p class="section-sources">Sources: <a href="?chapter=45#p665">Hazzard p. 665</a> · <a href="?chapter=45#p675">p. 675</a> · <a href="https://doi.org/10.1093/eurheartj/ehy037">ESC Syncope Guideline 2018</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-b83da14732e3306ed9970cce,mcq-10be7c951b2f4755be8289f0">Asked 2x · 2024</a></p>
 
 ## Management of dizziness
@@ -410,7 +410,7 @@ Treat Ménière disease initially with salt restriction and diuretics, adding in
 | Epley maneuver | Posterior-canal BPPV | Moves otoconia into utricle |
 | Salt restriction, diuretics | Ménière disease | Add intratympanic steroids or gentamicin if persistent |
 
-<p class="section-sources">Sources: <a href="?chapter=45#p675">Hazzard pp. 675–676</a> · <a href="?chapter=45#p676">Figure 45-2 (p. 676)</a>; <a href="https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/bppv/">AAO-HNSF BPPV Guideline 2017</a>; AGS Beers Criteria 2023; Harrison 22e, Figure 24-1, pp. 164–165.</p>
+<p class="section-sources">Sources: <a href="?chapter=45#p675">Hazzard pp. 675–676</a> · <a href="?chapter=45#p676">Figure 45-2 (p. 676)</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-96ca17572f1dc65de0f78ebe">Asked 1x · 2021</a></p>
 
 ## Book quirks
@@ -449,7 +449,7 @@ Treat Ménière disease initially with salt restriction and diuretics, adding in
 | CSS pacing and VT ICD | Dual-chamber pacing abolishes syncope in 85%–90% (cardioinhibitory CSS); ICD if VT syncope with EF <35% (or prior MI/inducible VT; consider EF >35% if refractory) | [p. 675](?chapter=45#p675) |
 | Vestibular rehab and Epley maneuver | Rehab usually improves in 6–8 wk; Epley: 5 positions (45° turns, ~20° chin down), hold 10–15 s with vibrator, avoid lying flat 24–48 h, repeat weekly | [p. 676](?chapter=45#p676) |
 
-<p class="section-sources">Sources: <a href="?chapter=45#p665">Hazzard pp. 665–676</a> · <a href="?chapter=45#p667">Table 45-1</a> · <a href="?chapter=45#p674">Figure 45-1</a> · <a href="?chapter=45#p676">Figure 45-2</a>; Harrison 22e.</p>
+<p class="section-sources">Sources: <a href="?chapter=45#p665">Hazzard pp. 665–676</a> · <a href="?chapter=45#p667">Table 45-1</a> · <a href="?chapter=45#p674">Figure 45-1</a> · <a href="?chapter=45#p676">Figure 45-2</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6391efa1061274125cfe4d1b,mcq-4c5e3d0b0dc72c3a12baa7a7,mcq-b83da14732e3306ed9970cce,mcq-66fec28ab46cb543ad7d9cf3,mcq-10be7c951b2f4755be8289f0,mcq-7e29198920ca95a14795d359,mcq-34ff8f5428c6552af1c3341b,mcq-96ca17572f1dc65de0f78ebe,mcq-1dfbf73e2dc873a06712d01b">Asked 9x · 2026, 2024, 2023, 2022, 2021</a></p>
 
 ## Israeli context

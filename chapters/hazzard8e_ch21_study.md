@@ -128,7 +128,7 @@ Low-value medications, tests, and procedures rarely improve outcomes and expose 
 
 When a patient requests a test, they may fear a missed diagnosis. Refusing without addressing that fear rarely reassures them. Conversely, declining a recommended test may reflect worries about cost, discomfort, uncertain benefit, or downstream harms. Ask what the patient hopes the test will show, and explain how results change management.
 
-<p class="section-sources">Sources: <a href="?chapter=21#p287">Hazzard p. 287–292</a> · <a href="?chapter=21#book-figure-21-1">Figure 21-1</a> · <a href="?chapter=21#book-figure-21-2">Figure 21-2</a> · <a href="?chapter=21#book-figure-21-3">Figure 21-3</a> · <a href="?chapter=21#book-figure-21-4">Figure 21-4</a> · Israeli Ministry of Health (Brookdale Shnaton 2025, p. 136) · Central Bureau of Statistics (CBS) Social Survey 2022–2024 (Brookdale Shnaton 2025, p. 231, p. 233)</p>
+<p class="section-sources">Sources: <a href="?chapter=21#p287">Hazzard p. 287–292</a> · <a href="?chapter=21#book-figure-21-1">Figure 21-1</a> · <a href="?chapter=21#book-figure-21-2">Figure 21-2</a> · <a href="?chapter=21#book-figure-21-3">Figure 21-3</a> · <a href="?chapter=21#book-figure-21-4">Figure 21-4</a></p>
 
 ## Health care access and decision making
 
@@ -197,7 +197,7 @@ yes: Confirm trusted surrogates know the wishes and review plans regularly so th
 no: Address barriers such as discomfort or not knowing how, and facilitate medical durable power of attorney and advance directive completion (p. 294)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=21#p293">Hazzard p. 293–295</a> · <a href="?chapter=21#book-figure-21-5">Figure 21-5</a> · <a href="?chapter=21#book-figure-21-6">Figure 21-6</a> · <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/02/shnaton-2024-internet.pdf#page=137">Brookdale Shnaton 2024, Table 2.21 (p. 135)</a> · CBS Social Survey 2022–2024 &amp; 2022 Household Data (Brookdale Shnaton 2025, p. 187, p. 233, p. 255)</p>
+<p class="section-sources">Sources: <a href="?chapter=21#p293">Hazzard p. 293–295</a> · <a href="?chapter=21#book-figure-21-5">Figure 21-5</a> · <a href="?chapter=21#book-figure-21-6">Figure 21-6</a></p>
 
 ## Social aspects of health and well-being
 
@@ -301,7 +301,7 @@ Home and neighborhood features also shape whether public health advice is realis
 
 In Israel, 91.6% of older adults are satisfied with their home and 88.6% with their neighborhood. Yet 22.3% do not feel safe walking alone after dark. Before recommending walking, isolation, or digital connection, ask about stairs, safety, sensory or mobility barriers, and available help. Also ask what "walking distance" practically means for that patient.
 
-<p class="section-sources">Sources: <a href="?chapter=21#p294">Hazzard p. 294–300</a> · <a href="?chapter=21#book-table-21-2">Table 21-2</a> · <a href="?chapter=21#book-figure-21-7">Figure 21-7</a> · <a href="?chapter=21#book-figure-21-8">Figure 21-8</a> · <a href="?chapter=21#book-figure-21-9">Figure 21-9</a> · <a href="?chapter=21#book-figure-21-10">Figure 21-10</a> · <a href="https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-102.pdf">State Comptroller (June 2026)</a> · <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter3_2025-1.pdf">Brookdale Shnaton 2025, Chapter 3</a> (CBS Social Survey 2020–2024, p. 187, p. 233, p. 257; CBS 344/2026)</p>
+<p class="section-sources">Sources: <a href="?chapter=21#p294">Hazzard p. 294–300</a> · <a href="?chapter=21#book-table-21-2">Table 21-2</a> · <a href="?chapter=21#book-figure-21-7">Figure 21-7</a> · <a href="?chapter=21#book-figure-21-8">Figure 21-8</a> · <a href="?chapter=21#book-figure-21-9">Figure 21-9</a> · <a href="?chapter=21#book-figure-21-10">Figure 21-10</a></p>
 
 ## Book quirks
 

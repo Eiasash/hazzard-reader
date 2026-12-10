@@ -97,7 +97,7 @@ Supportive care uses red-cell transfusions, platelet transfusions, and prompt an
 
 <div hidden data-study-aid="MDS scoring and therapy" data-reader-metadata="study-aid"></div>
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1483">Hazzard p. 1483–1486</a>; Harrison 22e, pp. 816–818, Table 107-7; Greenberg et al. Blood 2012; Bernard et al. NEJM Evid 2022; <a href="https://pubmed.ncbi.nlm.nih.gov/37311468/">COMMANDS, Lancet 2023</a></p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1483">Hazzard p. 1483–1486</a>; Greenberg et al. Blood 2012</p>
 
 ## Acute myeloid leukemia and acute promyelocytic leukemia
 
@@ -154,7 +154,7 @@ no: Induce and consolidate with non-chemotherapy ATRA plus arsenic trioxide (ATO
 
 <div hidden data-study-aid="AML and APL management" data-reader-metadata="study-aid"></div>
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1486">Hazzard p. 1486–1489</a>; Harrison 22e, pp. 826, 829–830, 833–834, Tables 109-2 and 109-5; DiNardo et al. NEJM 2020; Klepin et al. Blood 2013</p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1486">Hazzard p. 1486–1489</a>; DiNardo et al. NEJM 2020; Klepin et al. Blood 2013</p>
 
 ## Chronic myelogenous leukemia
 
@@ -190,7 +190,7 @@ Oral **tyrosine kinase inhibitors (TKIs)** yield durable control over more than 
 
 <div hidden data-study-aid="CML and TKI therapy" data-reader-metadata="study-aid"></div>
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1489">Hazzard p. 1489–1490</a>; Harrison 22e, pp. 838, 840–841; European LeukemiaNet, Leukemia 2025</p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1489">Hazzard p. 1489–1490</a></p>
 
 ## Chronic lymphocytic leukemia
 
@@ -232,7 +232,7 @@ Autoimmune hemolytic anemia (**AIHA**) is the most common autoimmune cytopenia i
 
 <div hidden data-study-aid="CLL staging and therapy" data-reader-metadata="study-aid"></div>
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1490">Hazzard p. 1490–1492, 1497</a>; Harrison 22e, pp. 852–856, Table 112-3; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8547923/">ELEVATE-RR, 2021</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/36511784/">ALPINE, 2023</a></p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1490">Hazzard p. 1490–1492, 1497</a></p>
 
 ## Non-Hodgkin and Hodgkin lymphomas
 
@@ -313,7 +313,7 @@ Histologic transformation to DLBCL occurs in up to 50% overall (~3% per year), r
 
 <div hidden data-study-aid="DLBCL follicular Hodgkin therapy" data-reader-metadata="study-aid"></div>
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1492">Hazzard p. 1492–1501</a>; Harrison 22e, pp. 860–865, 869–870, 893, Table 113-4; Cheson et al. JCO 2014; Tucci et al.; Evens et al. JCO 2018</p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1492">Hazzard p. 1492–1501</a></p>
 
 ## Plasma cell disorders
 
@@ -396,7 +396,7 @@ Always type the amyloid deposit so transthyretin (ATTR) amyloidosis is not misse
 
 <div hidden data-study-aid="Myeloma therapy and amyloidosis" data-reader-metadata="study-aid"></div>
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1501">Hazzard p. 1501–1506</a>; Harrison 22e, pp. 888–895, 898, Table 116-1; <a href="https://pubmed.ncbi.nlm.nih.gov/39652675/">AQUILA</a>; <a href="https://www.pi.amgen.com/united_states/xgeva/xgeva_pi.pdf">Xgeva prescribing information, 2026</a></p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1501">Hazzard p. 1501–1506</a></p>
 
 ## Book quirks
 
@@ -516,8 +516,6 @@ Check <strong>reticulocyte count and direct Coombs (antiglobulin: IgG, C3)</stro
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-e8b485ecde3675dc9786a734"><span>2020 Q41</span> Anemia of inflammation versus MDS</a> <a class="study-source-link" href="?chapter=95#p1484" aria-label="Related teaching, p1484">p1484</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-e3641c7ad953ca3a3d403746"><span>June 2022 Q68</span> Postoperative anemia versus MDS</a> <a class="study-source-link" href="?chapter=95#p1484" aria-label="Related teaching, p1484">p1484</a></p>
-
-
 
 <details class="study-self-check" data-check-key="95s:recall-1"><summary>Which clinical and geriatric variables predict MDS prognosis, and which physical finding is NOT an MDS prognostic variable?</summary>
 

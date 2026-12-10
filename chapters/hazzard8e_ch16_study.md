@@ -61,7 +61,7 @@ Israel Ministry of Health (`MoH`) institutions held 21,492 supervised beds at th
 | **Chronic Ventilated** (*Munsham Chroni*) | Prolonged mechanical ventilation via tracheostomy after at least 1 month in a general hospital and at least 3 failed weaning attempts | Prolonged mechanical ventilation ward |
 | **Mentally Disabled** (*Neche Nefesh*) | Daily-living disability from chronic psychiatric illness (e.g. schizophrenia) with intact basic ADLs and instrumental ADL (`IADL`) or sheltered-work support | Mental-health community rehabilitation basket; not geriatric wards |
 
-<p class="section-sources">Sources: <a href="?chapter=16#p221">Hazzard pp. 221–224, 234</a>; <a href="https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf">Central Bureau of Statistics (CBS) 344/2026</a>; <a href="https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-102.pdf">State Comptroller 2026</a>; Myers-JDC-Brookdale Yearbook 2025 (ch. 4); <a href="?chapter=law#law-complex-nursing">Israel MoH Procedure 0.2.1 &amp; Circulars 26/2010, 4/2010</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=16#p221">Hazzard pp. 221–224, 234</a>; <a href="?chapter=law#law-complex-nursing">Israel MoH Procedure 0.2.1 &amp; Circulars 26/2010, 4/2010</a>.</p>
 
 ## Clinical aspects of nursing home care
 
@@ -221,7 +221,7 @@ Recurring adverse events stem from flawed processes rather than individual carel
 
 Frontline teams routinely track falls, incontinence, ADRs, and skin breakdown. They inspect handoff failures such as delayed medication reconciliation. Administrators and clinical leaders provide dedicated support to verify harm reduction.
 
-<p class="section-sources">Sources: <a href="?chapter=16#p224">Hazzard pp. 224–225, 228–232</a>; <a href="?chapter=47#p715">Hazzard Ch 47, pp. 715–716</a>; Israel MoH Epidemiology Division Immunization Guide (May 2025, pp. 1, 7–8); <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11287483/">Patel et al. 2022</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=16#p224">Hazzard pp. 224–225, 228–232</a>; <a href="?chapter=47#p715">Hazzard Ch 47, pp. 715–716</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-911d970243b87dbe2fe1c675">Asked 1x · 2025</a></p>
 
 ## Post-acute care and the hospital interface
@@ -376,7 +376,7 @@ Under Procedure 0.4.4, the **HMO** finances five domains for nursing and cogniti
 
 Facility doctors act like primary-care physicians without extra pre-authorization beyond community rules. Disputes escalate via the HMO coordinating clinic to the MoH Geriatrics Division or District Geriatrician.
 
-<p class="section-sources">Sources: <a href="?chapter=16#p221">Hazzard pp. 221, 228–233</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/28672291/">Kane et al. 2017</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/19072244/">High et al. 2009</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3538836/">Stone et al. 2012</a>; <a href="?chapter=law#law-complex-nursing">Israel MoH Procedure 0.2.1 &amp; Circular 4/2010</a>; <a href="?chapter=laws&amp;lawCard=ima-2026-02#law-card-ima-2026-02">MoH Circulars 26/2010 &amp; 4/2009</a>; <a href="?chapter=laws&amp;lawCard=circular-20-2009#law-card-circular-20-2009">MoH Circulars 20/2009, 8/2018, Procedure 0.4.4 &amp; HMO Circular 2/2026</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=16#p221">Hazzard pp. 221, 228–233</a>; <a href="?chapter=law#law-complex-nursing">Israel MoH Procedure 0.2.1 &amp; Circular 4/2010</a>; <a href="?chapter=laws&amp;lawCard=ima-2026-02#law-card-ima-2026-02">MoH Circulars 26/2010 &amp; 4/2009</a>; <a href="?chapter=laws&amp;lawCard=circular-20-2009#law-card-circular-20-2009">MoH Circulars 20/2009, 8/2018, Procedure 0.4.4 &amp; HMO Circular 2/2026</a>.</p>
 
 ## Ethical issues and outbreak preparedness
 

@@ -138,7 +138,7 @@ Fear of falling, poor attention, low confidence, and activity avoidance independ
 
 > **Current practice (not the book):** World Falls Guidelines (2022) recommend the 16-item Falls Efficacy Scale–International (FES-I) or 7-item Short FES-I. FES-I totals 16–64 (low 16–19, moderate 20–27, high 28–64); Short FES-I totals 7–28 (high 14–28).
 
-<p class="section-sources">Sources: <a href="?chapter=50#p742">Hazzard p. 742–745</a>, <a href="?chapter=50#p750">750</a>; <a href="?chapter=49#p735">Ch 49 p. 735–736</a>; Perera et al. <em>JAGS</em> 2006; Newman et al. <em>JAMA</em> 2006; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9523684/">World Falls Guidelines, 2022</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6322506/">EWGSOP2, 2019</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9671394/">James et al. <em>NEJM</em> 2021</a>; Israeli MoH Circular 4/2009 sec. 7.6.</p>
+<p class="section-sources">Sources: <a href="?chapter=50#p742">Hazzard p. 742–745</a>, <a href="?chapter=50#p750">750</a>; <a href="?chapter=49#p735">Ch 49 p. 735–736</a>; Perera et al. <em>JAGS</em> 2006.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-04264ad2870fe33fb2ff62e0">Asked 1x · 2023</a></p>
 
 ## Epidemiology, prognosis, and consequences of immobility
@@ -383,7 +383,7 @@ Determine care level and setting, and implement a mobilization plan. Train famil
 
 **Absolute bed rest is almost never indicated.** Scooting, sitting, and standing preserve physiology when walking is impossible. Early mobilization even in the intensive care unit (ICU) reduces ICU delirium. The sole humanitarian exception is the actively dying patient when mobilization causes suffering without benefit.
 
-<p class="section-sources">Sources: <a href="?chapter=50#p755">Hazzard p. 755–756</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/24866862/">LIFE Trial, <em>JAMA</em> 2014</a>; National Institute for Health and Care Excellence (NICE) NG249 (2025); Israeli MoH Circular 4/2009 (sec. 5.1.4, 7.6, 9.2, 10.3).</p>
+<p class="section-sources">Sources: <a href="?chapter=50#p755">Hazzard p. 755–756</a></p>
 
 ## Book quirks
 

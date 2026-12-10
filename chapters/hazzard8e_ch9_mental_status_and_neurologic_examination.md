@@ -50,8 +50,6 @@ Before discussion of the individual components of the examination, it would be u
 
 ![Table 9-1](hazzard8e_ch9_table-9-1_p134.webp)
 
-*Table 9-1. Neurologic changes associated with normal aging. Printed p. 134.*
-
 are present in many older adults. It is important to note that these findings are not pathologic in nature and are considered to be part of the normal aging process.
 
 Cognitive changes There continues to be a debate regarding the extent of cognitive changes associated with aging due largely to differences between cross-sectional and longitudinal study designs. When comparing older adults to young adults on similar cognitive tasks such as the Wechsler Adult Intelligence Scale, older adults generally score lower on both performance and verbal subtests. However, when differences in performance are considered in light of motor slowing and educational attainment, these changes are less apparent. Results from cross-sectional studies imply that normal cognitive aging is characterized by nearly linear declines from early adulthood in processing speed. Longitudinal evaluation of older adults has generally demonstrated little change in verbal intelligence with aging while performance is influenced significantly by motor and processing speed. Forgetfulness therefore is not a part of normal aging. While it may take longer to process new information and retrieve well-learned information, new learning and memory formation occurs in older adults. This is one reason why delayed recall of word lists is effective in discriminating older adults with cognitive impairment from those without.
@@ -112,8 +110,6 @@ Depression is the most frequent mood disturbance in older adults and occurs in a
 
 ![Table 9-2](hazzard8e_ch9_table-9-2_p136.webp)
 
-*Table 9-2. Possible causes of depression in older adults. Printed p. 136.*
-
 certain psychiatric disorders (eg, schizophrenia and schizotypal personality disorder) and in neurologic conditions such as pseudobulbar palsy.
 
 The range and intensity of the observable component of emotion should be noted. Constriction or flatness is observed in apathetic states, for example, in the context of negative symptoms of schizophrenia, severe melancholic depression, or in demented patients with apathy. Increased intensity, on the other hand, is seen in mood disorders such as bipolar illness, and in personality disorders such as borderline personality.
@@ -127,8 +123,6 @@ Movement Observation of patient’s movements may provide evidence of parkinsoni
 <a id="p137"></a>**[p. 137]**
 
 ![Table 9-3](hazzard8e_ch9_table-9-3_p137.webp)
-
-*Table 9-3. Common movement disorders and signs. Printed p. 137.*
 
 > *[sic — the book's own p147 calls cerebellar tremor coarse, not high frequency. Harrison 22e (pp. 3508–3509) gives essential tremor as 6–10 Hz and physiologic tremor as 10–12 Hz, and describes athetosis as slow, distal writhing of the arms and hands (Table 447-1); the 2018 International Parkinson and Movement Disorder Society tremor consensus gives parkinsonian rest tremor as 4–7 Hz and intention tremor as below 5 Hz.]*
 
@@ -145,8 +139,6 @@ Aphasia is characterized by impairment in oral and/or written communication. Def
 <a id="p138"></a>**[p. 138]**
 
 ![Table 9-4](hazzard8e_ch9_table-9-4_p138.webp)
-
-*Table 9-4. Characteristics of aphasias. Printed p. 138.*
 
 <a id="p139"></a>**[p. 139]**
 
@@ -262,8 +254,6 @@ Cranial nerves III, IV, and VI: oculomotor, trochlear, and abducens The oculomot
 
 ![Table 9-5](hazzard8e_ch9_table-9-5_p143.webp)
 
-*Table 9-5. Causes of pupillary changes in older adult. Printed p. 143.*
-
 The clinician should be concerned when an older patient exhibits new-onset diplopia, pupillary asymmetry, nystagmus (Table 9-6), or extraocular movement disorders. Ptosis (drooping of the upper lid) can be caused by a number of disorders (Table 9-7). Isolated abducens palsies may be a sign of elevated intracranial pressure since the sixth nerve has the longest intracranial course.
 
 Cranial nerve V: trigeminal The trigeminal nerve is divided into three divisions: ophthalmic, maxillary, and mandibular. The first two divisions are pure sensory nerves mediating facial and corneal sensation. The third division carries both sensory fibers and innervates the muscles of mastication. The corneal reflex is mediated by the ophthalmic division and can be tested by lightly stimulating the cornea with a wisp of cotton. When the cornea on one side is stimulated, both eyes should close. Facial sensation is tested with a safety pin or cold handle of a tuning fork. Motor function is tested by asking the patient to bite down or open the jaw against resistance. Tumors of the middle fossa and in the cerebellopontine angle may compress the fifth cranial nerve and produce a cranial nerve syndrome with decreased corneal reflex and sensory loss on the ipsilateral face. Tic douloureux (trigeminal neuralgia) is a paroxysmal pain disorder triggered by
@@ -278,27 +268,19 @@ Cranial nerve VII: facial The facial nerve supplies the facial musculature, lacr
 
 ![Table 9-6](hazzard8e_ch9_table-9-6_p144.webp)
 
-*Table 9-6. Types of nystagmus and ocular oscillations. Printed p. 144.*
-
 Cranial nerve VIII: cochlear and vestibular Hearing and vestibular function are mediated by the eighth cranial nerve. Evaluation of hearing at the bedside is sometimes difficult. Use of a 512-Hz tuning fork can help discriminate conduction from sensorineural hearing loss. The Rinne test is done by placing a vibrating tuning fork on the mastoid process. As soon as the patient is unable to detect sound, the tuning fork is moved to a position near the external auditory canal. If the patient has normal hearing, air conduction should be better than bone conduction. If the patient has conduction deafness, the sound will not be heard because of pathology in the middle ear.
 
 ![Table 9-7](hazzard8e_ch9_table-9-7_p144.webp)
 
-*Table 9-7. Causes of ptosis in the older adult. Printed p. 144.*
-
 In nerve deafness, air conduction is better than bone conduction, but both will be reduced. The Weber test looks for lateralization. The tuning fork is placed in the middle of the skull and the patient is asked to decide where they best hear the sound. In normal hearing, the sound is heard equally in both ears. In conduction deafness, vibrations are best heard in the abnormal ear. In nerve deafness, the sound is best appreciated in the normal ear. Decreased hearing for high-pitched sounds and lack of perception of background noise are common findings in normal aging and by themselves should not be considered a pathologic finding. Sensorineural deafness
 
 ![Table 9-8](hazzard8e_ch9_table-9-8_p144.webp)
-
-*Table 9-8. Causes of Bell palsy. Printed p. 144.*
 
 > *[sic — Bell palsy is by definition idiopathic (Harrison 22e, p. 3554); the table lists causes of peripheral facial palsy, of which Bell palsy is the idiopathic one.]*
 
 <a id="p145"></a>**[p. 145]**
 
 ![Table 9-9](hazzard8e_ch9_table-9-9_p145.webp)
-
-*Table 9-9. Differential diagnosis of tinnitus. Printed p. 145.*
 
 is characterized by loss of high-pitched sounds while conduction deafness is characterized by loss of low-pitched sounds. Tinnitus or ringing in the ears is a common symptom in adults. Tonal tinnitus is subjective and heard only by the patient. Nontonal tinnitus is more objective because in certain circumstances, the tinnitus can be heard by the examiner. The differential diagnosis of tinnitus is presented in Table 9-9.
 
@@ -311,8 +293,6 @@ Cranial nerves IX and X: glossopharyngeal and vagus The ninth and tenth cranial 
 > *[sic — Harrison 22e (p. 3555) limits the motor function of the glossopharyngeal nerve to the stylopharyngeus muscle; a soft palate that droops on one side and does not rise on phonation is a vagus nerve sign (p. 3556).]*
 
 ![Table 9-10](hazzard8e_ch9_table-9-10_p145.webp)
-
-*Table 9-10. Causes of vertigo and associated findings. Printed p. 145.*
 
 <a id="p146"></a>**[p. 146]**
 
@@ -364,8 +344,6 @@ Gate and posture depend on motor, sensory, and cerebellar function. In normal ag
 
 ![Table 9-11](hazzard8e_ch9_table-9-11_p147.webp)
 
-*Table 9-11. Elements of ataxia and cerebellar dysfunction. Printed p. 147.*
-
 slowed, and may have a slightly unsteady quality. When assessing gait in the older adult, it is important to recognize gait abnormalities that may be secondary to joint pain and arthritic conditions. Gait is assessed by having the patient walk straight for at least 10 yd (9 m), making a turn, and maneuvering in a tight corridor. It is important to note the presence of arm swing and the distance of the stride. The patient should also be asked to tandem walk, walk on their toes and heels and if possible, walk up a few steps. Postural stability is assessed by asking the patient to stand with their shoulder-width apart. A forceful pull is given to their shoulders and the righting response is assessed. The clinician should be prepared to catch the patient. One or two steps of retropulsion are considered normal. Table 9-12 lists common causes of gait disturbance in the older adult.
 
 ### Muscle Stretch Reflexes
@@ -386,8 +364,6 @@ Cortical sensory modalities, including two-point discrimination, graphesthesia, 
 
 ![Table 9-12](hazzard8e_ch9_table-9-12_p148.webp)
 
-*Table 9-12. Gait abnormalities in the older adult. Printed p. 148.*
-
 and numbers are traced onto the palm with the back of the reflex hammer. Stereognosis is also performed with the patient’s eyes closed. Common objects are placed into the patients’ hand and they are allowed to move them about without using the other hand. Deficits imply dysfunction in the contralateral parietal lobe. Cortical sensory function should be assessed independently for each upper extremity. It is important to first assess primary sensory modalities. In the presence of prominent sensory loss, cortical sensory function cannot be assessed.
 
 ### Neurovascular Assessment
@@ -406,11 +382,7 @@ Delirium on the other hand causes alteration in sensorium and level of conscious
 
 ![Table 9-13](hazzard8e_ch9_table-9-13_p149.webp)
 
-*Table 9-13. Differential diagnosis of dementia. Printed p. 149.*
-
 ![Table 9-14](hazzard8e_ch9_table-9-14_p149.webp)
-
-*Table 9-14. Examples of medications causing delirium in the older adult. Printed p. 149.*
 
 > *[sic — propranolol.]*
 

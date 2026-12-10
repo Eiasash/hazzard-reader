@@ -63,7 +63,7 @@ Match the frailty instrument to the clinical workflow and outcome of interest. T
 - Physical or occupational therapist
 - Social worker or psychologist
 
-<p class="section-sources">Sources: <a href="?chapter=27#p371">Hazzard pp. 371–373</a>, <a href="?chapter=27#p375">375</a>, <a href="?chapter=27#p379">379</a> · <a href="?chapter=27#book-table-27-2">Table 27-2</a> · <a href="?chapter=42#p619">Hazzard ch. 42, pp. 619–620</a> · <a href="https://doi.org/10.1093/ageing/afl041">Rolfson et al. 2006</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/20510798/">Makary et al. 2010</a></p>
+<p class="section-sources">Sources: <a href="?chapter=27#p371">Hazzard pp. 371–373</a>, <a href="?chapter=27#p375">375</a>, <a href="?chapter=27#p379">379</a> · <a href="?chapter=27#book-table-27-2">Table 27-2</a> · <a href="?chapter=42#p619">Hazzard ch. 42, pp. 619–620</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/20510798/">Makary et al. 2010</a></p>
 
 ## Nutrition, function, falls, cognition, and mood
 
@@ -186,7 +186,7 @@ Lower lung recoil, chest-wall stiffness, and greater **ventilation–perfusion (
 | Hepatic | Lower blood flow and oxidation | Longer hepatic-drug half-life |
 | Endocrine | Insulin resistance, lower secretion | Perioperative hyperglycemia |
 
-<p class="section-sources">Sources: <a href="?chapter=27#p374">Hazzard pp. 374–377</a>, <a href="?chapter=27#p380">380</a> · <a href="?chapter=27#book-table-27-3">Table 27-3</a> · <a href="?chapter=27#book-table-27-4">Table 27-4</a> · <a href="?chapter=27#ch27-rcri">RCRI teaching</a> · <a href="?chapter=27#ch27-stress-imaging">Stress imaging teaching</a> · Harrison 22e, pp. 488, 3905–3908 · <a href="https://pubmed.ncbi.nlm.nih.gov/10477528/">Lee et al. 1999</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13411747/">2024 AHA/ACC guideline (Mangano et al. 2026)</a></p>
+<p class="section-sources">Sources: <a href="?chapter=27#p374">Hazzard pp. 374–377</a>, <a href="?chapter=27#p380">380</a> · <a href="?chapter=27#book-table-27-3">Table 27-3</a> · <a href="?chapter=27#book-table-27-4">Table 27-4</a> · <a href="?chapter=27#ch27-rcri">RCRI teaching</a> · <a href="?chapter=27#ch27-stress-imaging">Stress imaging teaching</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-18b0ad7f9e472a626caf7cbe,mcq-db66212cedd8f17c624ba1ed,mcq-368d1c6ff706583ac2c3f156,mcq-7b6cc300fca7b2feb736490d,mcq-77f06f1660813e299868c240,mcq-c69b8e39936a3e480b518b24">Asked 6x · 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Pulmonary, renal, infectious, aspiration, glucose, pressure-injury, and emergency-surgery risks
@@ -241,7 +241,7 @@ In acute cholecystitis, give intravenous fluids, antibiotics, and analgesia befo
 | Glucose & skin | Glucose 100–180 mg/dL; pressure injuries | Hold morning oral agents; frequent skin offloading |
 | Emergency & biliary | Highest surgical mortality; unfit for anesthesia | Avoid excess delay; perform gallbladder drainage if unfit |
 
-<p class="section-sources">Sources: <a href="?chapter=27#p375">Hazzard pp. 375–376</a> · <a href="?chapter=86#p1346">Hazzard ch. 86, p. 1346</a> · Harrison 22e, pp. 2733–2734, 3908–3909</p>
+<p class="section-sources">Sources: <a href="?chapter=27#p375">Hazzard pp. 375–376</a> · <a href="?chapter=86#p1346">Hazzard ch. 86, p. 1346</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f065ded45c3214b7bc02b061,mcq-79233eb27b6824ea7b609f8d">Asked 2x · 2026, 2021</a></p>
 
 ## Discussing surgery, anesthesia, and preoperative planning
@@ -274,7 +274,7 @@ Start medical-surgical co-management as soon as surgery is scheduled because old
 
 ![Table 27-4: Preoperative geriatric assessment framework using the Geriatric 5 Ms (p. 377)](hazzard8e_ch27_table-27-4_p377.webp)
 
-<p class="section-sources">Sources: <a href="?chapter=27#p376">Hazzard pp. 376–379</a> · <a href="?chapter=27#book-table-27-4">Table 27-4</a> · Harrison 22e, p. 3908 · <a href="https://pubmed.ncbi.nlm.nih.gov/34928310/">RAGA trial (Li et al. 2022)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/30721296/">ENGAGES trial (Wildes et al. 2019)</a></p>
+<p class="section-sources">Sources: <a href="?chapter=27#p376">Hazzard pp. 376–379</a> · <a href="?chapter=27#book-table-27-4">Table 27-4</a></p>
 
 ## Postoperative care, delirium, and complications
 
@@ -368,7 +368,7 @@ Postoperative delirium after cardiac surgery | 30% | p. 379
 Postoperative delirium after hip fracture (up to, one study) | 50% | p. 379
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=27#p378">Hazzard pp. 378–380</a> · <a href="?chapter=27#book-table-27-4">Table 27-4</a> · <a href="?chapter=27#ch27-harrison-shoulder">Shoulder teaching</a> · Harrison 22e, pp. 2974–2975 · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5901697/">AGS Delirium Guideline, 2015</a> · <a href="https://jamanetwork.com/journals/jamapsychiatry/fullarticle/481618">Kapur et al. 2000</a> · American Psychiatric Association (APA) Delirium Guideline, 2nd ed. 2025 · <a href="https://pubmed.ncbi.nlm.nih.gov/22926992/">Hanson et al. 2013</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13411747/">2024 AHA/ACC (Mangano et al. 2026)</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7069032/">Evered et al. 2018</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/37824153/">Association for the Advancement of Blood and Biotherapies (AABB), 2023</a></p>
+<p class="section-sources">Sources: <a href="?chapter=27#p378">Hazzard pp. 378–380</a> · <a href="?chapter=27#book-table-27-4">Table 27-4</a> · <a href="?chapter=27#ch27-harrison-shoulder">Shoulder teaching</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-10f0de0773043fed8129feaf">Asked 1x · 2026</a></p>
 
 ## Perioperative anticoagulants, antiplatelets, diabetes drugs, and thromboprophylaxis
@@ -438,7 +438,7 @@ In medical inpatients, a **Padua Prediction Score** of 4 or more marks high veno
 
 Chronologic age never defines operative risk alone. Disease burden, baseline function, cognition, and patient goals guide every surgical and recovery decision. Minimally invasive techniques may lessen pain and speed recovery, though operative risk effects require further study.
 
-<p class="section-sources">Sources: <a href="?chapter=27#p380">Hazzard pp. 380–381</a> · <a href="?chapter=96#p1522">Hazzard ch. 96, p. 1522</a> · <a href="?chapter=27#ch27-clopidogrel">Clopidogrel teaching</a> · Harrison 22e, pp. 944, 952–953, 3908 · <a href="https://pubmed.ncbi.nlm.nih.gov/26095867/">BRIDGE, 2015</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/35964704/">American College of Chest Physicians (CHEST), 2022</a> · <a href="https://doi.org/10.1161/STR.0000000000000407">American Heart Association/American Stroke Association (AHA/ASA) intracerebral hemorrhage guideline, 2022</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/31380891/">PAUSE, 2019</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/28463896/">Columbo et al. 2018</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13411747/">2024 AHA/ACC (Mangano et al. 2026)</a> · Empagliflozin label §2.3 · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9005505/">Lavon and Tamir, 2022</a></p>
+<p class="section-sources">Sources: <a href="?chapter=27#p380">Hazzard pp. 380–381</a> · <a href="?chapter=96#p1522">Hazzard ch. 96, p. 1522</a> · <a href="?chapter=27#ch27-clopidogrel">Clopidogrel teaching</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-14024c36301bd94117cfdcb6,mcq-0bc3f87851eec6c1dbe14f6a,mcq-15cb6cf6f024d61f71bb1c94">Asked 3x · 2024, 2022, 2021</a></p>
 
 ## Book quirks
@@ -480,7 +480,7 @@ Chronologic age never defines operative risk alone. Disease burden, baseline fun
 | Cognitive decline | **26%** (>60 y) at 1 wk (abdominal/orthopedic), off-pump bypass seems lower early (21% vs 29%) but similar at 6 mo (31% vs 38%) | [p. 380](?chapter=27#p380) |
 | Warfarin hold & reversal | Goal INR 2.0–3.0: hold **4 doses** to INR <1.5, vitamin K **1 mg** intravenous or 2.5 mg oral (24 h), urgent fresh frozen plasma or four-factor prothrombin complex concentrate | [p. 380](?chapter=27#p380), [p. 1522](?chapter=96#p1522) |
 
-<p class="section-sources">Sources: <a href="?chapter=27#p372">Hazzard pp. 372</a>–<a href="?chapter=27#p376">376</a>, <a href="?chapter=27#p379">379</a>–<a href="?chapter=27#p380">380</a>, <a href="?chapter=27#p382">382</a> · <a href="?chapter=42#p619">pp. 619–620</a> · <a href="?chapter=86#p1346">p. 1346</a> · <a href="?chapter=96#p1522">p. 1522</a> · Harrison 22e, pp. 2974–2975, 3905–3908</p>
+<p class="section-sources">Sources: <a href="?chapter=27#p372">Hazzard pp. 372</a>–<a href="?chapter=27#p376">376</a>, <a href="?chapter=27#p379">379</a>–<a href="?chapter=27#p380">380</a>, <a href="?chapter=27#p382">382</a> · <a href="?chapter=42#p619">pp. 619–620</a> · <a href="?chapter=86#p1346">p. 1346</a> · <a href="?chapter=96#p1522">p. 1522</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f065ded45c3214b7bc02b061,mcq-10f0de0773043fed8129feaf,mcq-18b0ad7f9e472a626caf7cbe,mcq-db66212cedd8f17c624ba1ed,mcq-14024c36301bd94117cfdcb6,mcq-368d1c6ff706583ac2c3f156,mcq-0bc3f87851eec6c1dbe14f6a,mcq-7b6cc300fca7b2feb736490d,mcq-79233eb27b6824ea7b609f8d,mcq-77f06f1660813e299868c240,mcq-15cb6cf6f024d61f71bb1c94,mcq-c69b8e39936a3e480b518b24">Asked 12x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
