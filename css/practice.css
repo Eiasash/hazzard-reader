@@ -24,15 +24,9 @@
 .directory-search {display:block;width:100%;min-height:var(--row-min);padding:var(--row-pad-block) var(--row-pad-inline);color:var(--ink);background:var(--surface);border:1px solid var(--control);border-radius:8px;font:400 var(--type-control)/1.4 var(--ui)}
 .directory-types {display:flex;flex-wrap:wrap;align-items:stretch;gap:.3em;margin:.6em 0}
 .directory-types button {flex:1 1 0;min-width:0}
-.directory-topic-field {
-  display:grid;grid-template-columns:max-content minmax(0,1fr);gap:var(--s2);
-  align-items:center;margin-block:var(--s2);
-}
-.directory-topic-field select {min-inline-size:0;inline-size:100%;font:inherit;color:var(--ink);background:var(--surface)}
 .directory-count,.directory-meta,.practice-question-nav>span {font:400 var(--type-label)/1.45 var(--ui);color:var(--muted)}
 .directory-count {margin:1em 0 .4em}
 .directory-list {list-style:none;margin:0;padding:0;border-block-start:1px solid var(--rule)}
-.directory-list li {margin:0;padding:0;border-block-end:1px solid var(--rule)}
 .directory-question {display:grid;gap:.3em;position:relative;padding:.85em 1.1em .85em .05em;text-decoration:none;color:var(--ink);min-height:48px}
 .directory-question::after {content:"›";position:absolute;inset-inline-end:.08em;top:50%;transform:translateY(-50%);color:var(--accent)}
 .directory-stem {display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font:600 var(--type-control)/1.45 var(--ui);text-align:start;unicode-bidi:plaintext}
@@ -143,14 +137,14 @@ body:has(#mcqViewport:not([hidden]) .review-session) #findToggle {display:none!i
 #mcqViewport .mcq-cross svg {width:18px;height:18px;stroke-width:2}
 #mcqViewport .mcq-cross[aria-pressed="true"] svg {color:var(--accent);background:var(--accent-soft);border-radius:3px}
 #mcqViewport.question-run :is(.mcq-actions,.sim-actions),
-#flashcardView .flashcard-actions,.practice-starts {
+#flashcardView .flashcard-actions {
   display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s2);margin:var(--s2) 0 var(--s3);
 }
-.practice-starts>a {
-  display:grid;place-items:center;text-align:center;min-block-size:44px;padding:var(--s1);
-  border:1px solid var(--control);border-radius:var(--radius);background:var(--surface);
-  color:var(--accent);font:600 var(--type-label)/1.3 var(--ui);text-decoration:none;
+#panel [data-pane=practice] .practice-questions>a {
+  display:flex;align-items:center;gap:var(--s2);align-self:stretch;
+  color:var(--ink);font-weight:600;text-decoration:none;
 }
+#panel [data-pane=practice] .practice-questions>a+a {color:var(--accent);padding-inline-start:var(--s3);border-inline-start:1px solid var(--rule)}
 @media (width < 900px) {
   /* Give question navigation its own strip outside the scrollport. */
   #mcqViewport:has(:is(.mcq-actions,.sim-actions)) {

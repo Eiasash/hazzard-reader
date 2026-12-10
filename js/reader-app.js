@@ -7592,10 +7592,8 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
       if(params.has('lists'))url.hash=url.hash==='#missed'?'#missed':'#saved';
       if(params.has('concepts')||url.hash==='#missed'){url.search='?stats=1';url.hash='weak-spots';}
       else if(url.hash==='#flags'){url.search='?practice=1';url.hash='';}
-      else if(!url.hash&&!['review','saved','practiceResume','sitting','concept','weakDrill','startPractice','browse'].some(key=>params.has(key))){
-        const selection=new URLSearchParams({chapter:'mock',n:'20'});
-        for(const key of ['kind','year','topic','term','filters'])if(params.has(key))selection.set(key,params.get(key));
-        url.search=selection;
+      else if(!url.hash&&!['review','saved','practiceResume','sitting','concept','weakDrill','startPractice'].some(key=>params.has(key))){
+        params.set('browse','1');
       }
     }
   }
