@@ -82,10 +82,10 @@ def steps(page, url):
     page.locator('[data-review-link]').scroll_into_view_if_needed()
     today = box(page, '[data-review-link]')
     create_test = box(page, '[data-pane="practice"] a[href*="chapter=mock"][href*="&n="]')
-    past_exam = box(page, '[data-pane="practice"] a[href*="simulation=1"]')
+    questions = box(page, '[data-pane="practice"] .practice-questions')
     yield ('Today',
            'Tap Today in Practice for your daily review and new questions. When the questions are complete, continue with the day’s flashcards and memory hook. Bonus practice is optional.',
-           530, [today, create_test, past_exam], None)
+           530, [today, questions, create_test], None)
     go('?chapter=bank&review=1&today=1')
     for _ in range(50):
         page.locator('.today-complete h2,.mcq-stem').first.wait_for()
@@ -194,7 +194,7 @@ def steps(page, url):
            HEIGHT, [box(page, key_controls)], [])
 
     yield ('Create a test or sit a past exam',
-           'In Practice, choose Create a test. Find questions with search or Filters, then choose the length and mode. In Past exams, choose a sitting before tapping Start exam.',
+           'Open Questions to filter by source, topic or sitting and start answering. Choose Create a test for a timed set, or Full past papers for an official sitting.',
            0, [], 2)
     go('?chapter=mock&simulation=1')
     page.locator('[data-exam-sitting]').first.click()
@@ -231,9 +231,9 @@ def steps(page, url):
     topic=page.locator('[data-weak-topic]').first
     topic.click()
     yield ('Review Weak spots',
-           'Open Weak spots from Practice. Tap a topic for its concepts, or practise its missed questions. Use Prev and Next between questions. Back steps through the questions to Weak spots. Resume practice returns you to the next question.',
+           'Open Weak spots from Practice. Topics appear at 10 misses; expand a topic for concepts missed more than once. Practise resumes any unfinished set.',
            580, [box(page,'.weak-topic-practice')], [])
-    page.locator('.weak-topic-concepts:visible a').first.click()
+    page.locator('.weak-concepts:visible a').first.click()
     page.locator('.mistake-card h1').wait_for()
     yield (None,'A Weak spots concept card',HEIGHT,[box(page,'.mistake-card h1')],[])
 
