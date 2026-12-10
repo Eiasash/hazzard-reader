@@ -206,40 +206,34 @@ body .question-search .question-sitting>summary::before {
   border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(-45deg);vertical-align:2px;
 }
 body .question-search .question-sitting[open]>summary::before {transform:rotate(45deg)}
-body :is(#mcqViewport,#library,.question-search) .question-sitting .directory-list {list-style:none;padding:0;margin:0}
-body :is(#mcqViewport,#library,.question-search) .question-list-entry {
+.question-list-entry {
   display:flex;align-items:center;gap:8px;margin:0;padding:0;border-block-end:1px solid var(--rule);
 }
-body :is(#mcqViewport,#library,.question-search) .question-list-entry:last-child {border-block-end:0}
-body :is(#mcqViewport,#library,.question-search) .question-list-entry>.directory-question {
-  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1px 8px;align-content:center;
-  flex:1;min-inline-size:0;min-height:44px;width:100%;padding:6px 4px;
+.question-list-entry:last-child {border-block-end:0}
+body .question-list-entry>.directory-question {
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:var(--s2);align-items:center;
+  flex:1;min-inline-size:0;min-height:var(--tap-min);width:100%;padding:var(--s1);
   border:0;border-radius:0;background:transparent;text-decoration:none;color:var(--ink);
+  font:400 var(--type-body)/1.4 var(--reading);text-align:start;
 }
-body :is(#mcqViewport,#library,.question-search) .question-list-entry>.directory-question::after {
-  content:"";position:static;grid-column:2;grid-row:1 / 3;align-self:center;
-  margin:0 2px;inline-size:7px;block-size:7px;border:solid var(--accent);
-  border-width:0 2px 2px 0;transform:rotate(-45deg);
-}
-body :is(#mcqViewport,#library,.question-search) .question-sitting .directory-stem {
+body .question-list-entry>.directory-question:is(a,button):is(:hover,:focus-visible,[aria-current]) {background:var(--accent-soft)}
+.directory-stem {
   display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;text-align:start;
-  grid-column:1;grid-row:1;
-  font:400 var(--type-body)/1.4 var(--reading);
+  min-inline-size:0;font:inherit;
 }
-body :is(#mcqViewport,#library,.question-search) .question-sitting .directory-meta {
-  display:flex;align-items:center;flex-wrap:nowrap;gap:6px;justify-self:start;max-inline-size:100%;min-inline-size:0;
-  grid-column:1;grid-row:2;justify-content:start;
+.directory-meta,.question-list-entry small {
   color:var(--muted);font:400 var(--type-small)/1.25 var(--ui);
 }
-body .question-sitting .directory-meta .directory-source {
+.directory-meta {display:flex;align-items:center;gap:var(--s1);max-inline-size:9em}
+.directory-meta .directory-source {
   min-inline-size:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin:0;font:inherit;
 }
-.question-sitting .directory-mark {flex:none}
-.question-sitting .directory-mark .ic {inline-size:14px;block-size:14px}
-body :is(#mcqViewport,#library,.question-search) .question-sitting .directory-more {
+.directory-mark {flex:none;display:grid;place-items:center;inline-size:1.2em;block-size:1.2em}
+.directory-mark .ic {inline-size:100%;block-size:100%}
+.directory-unanswered::before {content:"";inline-size:.4em;block-size:.4em;border:1px solid currentColor;border-radius:50%}
+.directory-more {
   min-height:44px;padding-inline:8px;border:0;background:none;color:var(--accent);font:600 var(--type-label)/1.3 var(--ui);
 }
-body :is(#mcqViewport,#library,.question-search) .question-sitting .directory-more[hidden] {display:none}
 
 body #mcqViewport .today-complete .practice-result-actions>:is(button,a):not(.primary) {
   width:100%;min-height:44px;justify-content:flex-start;margin:0;padding:4px 0;
@@ -300,21 +294,13 @@ body #panel [data-pane=notebook] .nb-quote[aria-expanded=true] .nb-quote-text {w
  #notebookChapterList .nb-text-changed>summary {min-block-size:44px;padding-block:10px;color:var(--muted)}
 
 #weak-spots {scroll-margin-block-start:calc(var(--active-header-height,46px) + 8px)}
- #weak-spots .weak-card-list {list-style:none;padding:0}
- #weak-spots .weak-card-list>li {border-block-end:1px solid var(--rule)}
-  #weak-spots .weak-topic-row {display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center}
-  #weak-spots :is(.weak-topic-row>button,.weak-topic-concepts>a) {
-   display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;min-block-size:44px;padding-block:7px;text-decoration:none
- }
-  #weak-spots .weak-topic-row button {border:0;background:transparent;text-align:start;color:var(--ink)}
-  #weak-spots .weak-topic-row button[aria-expanded=true]>span {rotate:90deg}
-  #weak-spots .weak-topic-row button>small {grid-column:1/-1}
-  #weak-spots .weak-topic-practice {display:inline-flex;align-items:center;min-block-size:44px;font-size:var(--type-label)}
-  #weak-spots .weak-topic-actions {display:grid;justify-items:end}
-  #weak-spots .weak-restart {display:grid;align-content:center;min-block-size:44px;color:var(--muted);font-size:var(--type-label)}
- #weak-spots .weak-card-list bdi {white-space:normal;overflow-wrap:anywhere}
- #weak-spots .weak-card-list small {color:var(--muted);white-space:nowrap}
- #weak-spots .weak-topic-concepts {padding-inline-start:16px}
+ .weak-topic+.weak-topic {border-block-start:1px solid var(--rule)}
+ .weak-topic-practice {display:grid;place-items:center;min-block-size:var(--tap-min);padding-inline:var(--s2);font-size:var(--type-label)}
+ body .question-list-entry>.weak-topic-toggle {grid-template-columns:auto minmax(0,1fr) auto}
+ .weak-topic-toggle::before {content:"";inline-size:.45em;block-size:.45em;border:solid var(--accent);border-width:0 2px 2px 0;rotate:-45deg}
+ .weak-topic-toggle[aria-expanded=true]::before {rotate:45deg}
+ .weak-concepts {padding-inline-start:var(--s3)}
+ .weak-topic small {white-space:nowrap}
  .topic-unanswered>span {color:var(--muted)}
 body:has(#library[data-weakest]:not([hidden])) #fastScroll,
 body:has(#statsViewport:not([hidden])) #fastScroll {display:none}

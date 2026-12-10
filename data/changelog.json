@@ -5,7 +5,7 @@
       "version": "v617",
       "date": "2026-12-10",
       "changes": [
-        "A shared reading layout, three distinct phone text sizes, one-tap question starts, and Prev/Next that stay below the question on phones. Today refreshes at local midnight."
+        "Shared reading and question layouts, compact phone text, one-tap starts and visible Prev/Next. Today refreshes at local midnight, and Weak spots shows topics with at least 10 misses."
       ]
     },
     {
