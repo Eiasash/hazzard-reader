@@ -105,6 +105,7 @@ body #reader .reading-end-actions .reading-toggle {margin:0;min-width:0;white-sp
 /* Allow room for outside list markers at every Hebrew reading size. */
 #copy [dir=rtl] > :is(ul,ol) {padding-inline-start:1.5em}
 
+#copy pre:has(>code:is(.language-flow,.language-chart)) {max-inline-size:100%;overflow-x:auto}
 .study-diagram {padding:.6em;border:1px solid var(--rule);border-radius:8px;background:var(--surface)}
 .study-diagram svg {display:block;width:100%;max-width:35rem;margin:auto;cursor:zoom-in;touch-action:manipulation}
 .study-diagram small {display:block;color:var(--muted);font:400 var(--type-small)/1.4 var(--ui)}
