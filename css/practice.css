@@ -24,13 +24,9 @@
 .directory-search {display:block;width:100%;min-height:var(--row-min);padding:var(--row-pad-block) var(--row-pad-inline);color:var(--ink);background:var(--surface);border:1px solid var(--control);border-radius:8px;font:400 var(--type-control)/1.4 var(--ui)}
 .directory-types {display:flex;flex-wrap:wrap;align-items:stretch;gap:.3em;margin:.6em 0}
 .directory-types button {flex:1 1 0;min-width:0}
-.directory-count,.directory-meta,.practice-question-nav>span {font:400 var(--type-label)/1.45 var(--ui);color:var(--muted)}
+.directory-count,.practice-question-nav>span {font:400 var(--type-label)/1.45 var(--ui);color:var(--muted)}
 .directory-count {margin:1em 0 .4em}
 .directory-list {list-style:none;margin:0;padding:0;border-block-start:1px solid var(--rule)}
-.directory-question {display:grid;gap:.3em;position:relative;padding:.85em 1.1em .85em .05em;text-decoration:none;color:var(--ink);min-height:48px}
-.directory-question::after {content:"›";position:absolute;inset-inline-end:.08em;top:50%;transform:translateY(-50%);color:var(--accent)}
-.directory-stem {display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font:600 var(--type-control)/1.45 var(--ui);text-align:start;unicode-bidi:plaintext}
-.directory-question:focus-visible,.directory-question:hover {background:var(--accent-soft)}
 .practice-question-nav {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.35em .75em}
 .practice-question-nav a,.practice-empty a,.directory-more {display:inline-flex;align-items:center;min-height:44px;color:var(--accent);font:600 var(--type-control)/1.35 var(--ui)}
 .directory-more {width:100%;justify-content:center;margin:.6em 0;background:var(--surface);border:1px solid var(--control);border-radius:8px}
@@ -55,10 +51,10 @@
 .sim-exam-header {border-bottom:1px solid var(--rule)}
 .sim-bar {
   display:flex;justify-content:space-between;align-items:baseline;gap:4px 8px;flex-wrap:wrap;
-  padding-block:5px 0;color:var(--muted);font:400 max(13px,var(--type-small))/1.4 var(--ui);
+  padding-block:5px 0;color:var(--muted);font:400 var(--type-small)/1.4 var(--ui);
 }
 @media (max-width:380px) {
-  .sim-bar {font-size:13px;column-gap:4px}
+  .sim-bar {column-gap:var(--s1)}
 }
 .sim-bar .exam-countdown,.sim-bar [role=timer] {font-size:inherit}
 .sim-bar [role=timer] {font-variant-numeric:tabular-nums;color:var(--accent);font-weight:650}
