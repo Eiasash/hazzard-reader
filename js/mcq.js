@@ -185,9 +185,17 @@ window.HazzardMCQ = (() => {
   function writeCursor(key,value){
     try{
       const cursors=readCursors();
-      if(JSON.stringify(cursors[key])===JSON.stringify(value))return;
-      HazzardStorage.setItem(CURSORS_KEY,JSON.stringify({...cursors,[key]:value}));
-    }catch{}
+      if(JSON.stringify(cursors[key])!==JSON.stringify(value))HazzardStorage.setItem(CURSORS_KEY,JSON.stringify({...cursors,[key]:value}));
+      return true;
+    }catch{return false;}
+  }
+  function todaySession(entry=history.state?.todaySession,day=HazzardReview.day()){
+    const saved=readCursors().today;
+    if(saved?.day===day&&saved.run)return saved;
+    return entry?.day===day?entry:saved?.day===day?saved:null;
+  }
+  function resetReviewBatch(session){
+    return {scope:'today',day:session.day,ids:session.dueIds,position:0,answers:{}};
   }
   function revisionMessage(message){
     revisionNotice=message;
@@ -1344,6 +1352,9 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     const attempted=new Set(),ownedNew=new Set(),ownedDue=new Set(),outside=new Set();
     // v559 used plain UUIDs. Match those attempts to answers saved in that day's Today session.
     const oldSession=session?.day===batch.day?session:null;
+    const run=oldSession?.run;
+    const newAttempt='today:new:'+(run?run+':':'');
+    const reviewAttempt='today:review:'+(run?run+':':'');
     const oldNew=new Set((oldSession?.newIds||[]).map(currentId));
     const matchesMinute=(answer,minute)=>answer?.checked&&Math.floor(answer.at/60000)===minute;
     const log=rawValue(LOG_KEY,validLog,emptyLog);
@@ -1353,10 +1364,10 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
         if(entry[5]||entry[4]!=='answer')continue;
         attempted.add(id);
         if(HazzardReview.day(entry[0]*60000)!==batch.day)continue;
-        if(entry[3].startsWith('today:new:'))ownedNew.add(id);
-         else if(entry[3].startsWith('today:review:')||batch.extra&&entry[3].startsWith('today:bonus:'))ownedDue.add(id);
-        else if(oldSession&&!entry[3].includes(':')&&oldNew.has(id)&&matchesMinute(oldSession.answers?.[rawId]||oldSession.answers?.[id],entry[0]))ownedNew.add(id);
-        else if(oldSession&&!entry[3].includes(':')&&matchesMinute(batch.answers[id],entry[0]))ownedDue.add(id);
+        if(entry[3].startsWith(newAttempt))ownedNew.add(id);
+        else if(entry[3].startsWith(reviewAttempt)||batch.extra&&entry[3].startsWith('today:bonus:'))ownedDue.add(id);
+        else if(oldSession&&!run&&!entry[3].includes(':')&&oldNew.has(id)&&matchesMinute(oldSession.answers?.[rawId]||oldSession.answers?.[id],entry[0]))ownedNew.add(id);
+        else if(oldSession&&!run&&!entry[3].includes(':')&&matchesMinute(batch.answers[id],entry[0]))ownedDue.add(id);
         else outside.add(id);
       }
     }
@@ -1364,7 +1375,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     // An extra batch has its own progress. Earlier Today answers still count on Home.
     const completedDue=batch.extra?new Set(batch.ids.map(currentId).filter(id=>ownedDue.has(id))):ownedDue;
     const dueOrder=[...new Set([...batch.ids,...completedDue,...fullDue].map(currentId))].filter(id=>available(byId.get(id)));
-    const dueCount=batch.extra?batch.ids.length:HazzardReview.dailySize();
+    const dueCount=batch.extra?batch.ids.length:oldSession?.dueLimit??HazzardReview.dailySize();
     const pendingDue=dueOrder.filter(id=>alreadyDue.has(id)&&!ownedDue.has(id)).slice(0,Math.max(0,dueCount-completedDue.size));
     const include=new Set([...completedDue,...pendingDue]);
     const dueIds=dueOrder.filter(id=>include.has(id));
@@ -1372,10 +1383,12 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       const id=currentId(q.id);
       return q.kind==='past'&&available(q)&&!alreadyDue.has(id)&&!include.has(id)&&!attempted.has(id)&&!HazzardChanged.priorAnswer(q,answers[id])?.checked;
     });
-    return {byId,answers,available,candidates,quota:batch.extra?0:Math.max(0,10-ownedNew.size),ownedNew:batch.extra?new Set():ownedNew,ownedDue:completedDue,outside,answered,dueIds,pendingDue};
+    const newCount=run?oldSession.size-dueIds.length:10;
+    return {byId,answers,available,candidates,quota:batch.extra?0:Math.max(0,newCount-ownedNew.size),ownedNew:batch.extra?new Set():ownedNew,ownedDue:completedDue,outside,answered,dueIds,pendingDue};
   }
-  function todaySummary(items,session=history.state?.todaySession){
-     const savedBatch=HazzardReview.todayBatch(items),batch=savedBatch.extra?{...savedBatch,ids:[],extra:false}:savedBatch;
+  function todaySummary(items,entry=history.state?.todaySession){
+     const session=todaySession(entry);
+     const savedBatch=session?.run?resetReviewBatch(session):HazzardReview.todayBatch(items),batch=savedBatch.extra?{...savedBatch,ids:[],extra:false}:savedBatch;
      const daily=todayQuestions(items,batch,session);
     const left=daily.pendingDue.length+Math.min(daily.quota,daily.candidates.length);
     const mistakeIds=HazzardReview.todaysMistakes(items);
@@ -1473,12 +1486,12 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     readFlags,readPaper,readPracticePlace,readSaved,readSettings,readStore,readSystem,rememberPractice,
     removeLog,retired,revealAnswerMark,revisionButtons,revisionStatus,rich,rollbackAnswer,savedContent,
     sessionURL,shuffle,shuffledBank,sourceLabel,sourceLinkLabel,sourceTitle,standoutHidden,stemHTML,
-    summaryPassage,testAnswerCount,testEligible,todayQuestions,topicChoicesOf,topicName,validLog,validTestLength,
+    summaryPassage,testAnswerCount,testEligible,CURSORS_KEY,todaySession,resetReviewBatch,todayQuestions,topicChoicesOf,topicName,validLog,validTestLength,
     validView,writeCursor,
     get activeTrack(){return activeTrack;},set activeTrack(value){activeTrack=value;},
     get initialReloadURL(){return initialReloadURL;},set initialReloadURL(value){initialReloadURL=value;}
   };
-  return {topicName,questionNotes,sourceLinkLabel,summaryPassage,chapterLabel,crossHint,answerOverview,todayLeft,todaySummary,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,track,sessionURL,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,revisionButtons,revisionStatus,mountQuestionControls,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,excluded,standoutHidden,standoutCount,EXCLUDED_NOTE,rich,stemHTML,questionImageHTML,membership,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,loadIndex,preload,mount};
+  return {topicName,questionNotes,sourceLinkLabel,summaryPassage,chapterLabel,crossHint,answerOverview,todayLeft,todaySummary,CURSORS_KEY,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,track,sessionURL,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,revisionButtons,revisionStatus,mountQuestionControls,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,excluded,standoutHidden,standoutCount,EXCLUDED_NOTE,rich,stemHTML,questionImageHTML,membership,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,loadIndex,preload,mount};
 })();
 
 /* Answer-key anchors share the reader's range renderer and toolbar. Chapter

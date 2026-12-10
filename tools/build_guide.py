@@ -96,7 +96,8 @@ def steps(page, url):
         page.locator('[data-mcq="next"]:visible').last.click()
     complete=page.locator('.today-complete')
     complete.wait_for()
-    yield (None, 'After the questions', 380, [box(page,'.today-complete h2')], [])
+    yield (None, 'After the questions, you can start Today again and keep your saved answers.', 380,
+           [box(page,'.today-complete h2'), box(page,'[data-mcq=today-reset]')], [])
     go('?tab=flashcards&order=due&daily=1')
     page.locator('#flashcardReveal:visible,#flashcardCompletion:visible').first.wait_for()
     for _ in range(16):
@@ -241,7 +242,7 @@ def steps(page, url):
         target=box(page,'.weak-empty')
     yield ('Review Weak spots',
            'Open Weak spots from Practice. Topics appear at 10 misses. Expand a topic for concepts missed more than once, or tap Practice to work through its questions.',
-           580, [target], [])
+           580, [box(page,'#weak-spots .directory-types'), target], [])
     if topic.count():
         page.locator('.weak-concepts:visible a').first.click()
         page.locator('.mistake-card h1').wait_for()
