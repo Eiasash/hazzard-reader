@@ -2028,6 +2028,13 @@ function notebookPreview(text,limit,fromEnd=false){
 }
 function snippetDirection(text){return (String(text).match(/[\u0590-\u05ff]/g)||[]).length>(String(text).match(/[A-Za-z]/g)||[]).length?'rtl':'ltr'}
 let notebookCache, notebookRenderTicket=0, notebookPlacedAnswers=null, notebookRendering=false, suppressNotebookRefresh=false, notebookBusyDepth=0;
+let notebookOrder='latest';
+$('#notebookOrder').onclick=event=>{
+  const order=event.target.closest('[data-notebook-order]')?.dataset.notebookOrder;
+  if(!order||order===notebookOrder)return;
+  notebookOrder=order;
+  currentNotebookSearchData?.sortChapters();
+};
 const notebookBusyChannel=typeof BroadcastChannel==='function'?new BroadcastChannel('hazzard-nav-busy'):null;
 function setNotebookBusy(busy){
   notebookBusyDepth=Math.max(0,notebookBusyDepth+(busy?1:-1));
@@ -2627,7 +2634,15 @@ async function renderNotebook(snap=null){
     if(ticket!==notebookRenderTicket)return;
   }
 
-  const compareGroups=(a,b)=>rank(a.id)-rank(b.id)||a.title.localeCompare(b.title);
+  function latestSaved(g){
+    let at=0;
+    const consider=item=>{if(Number.isFinite(item?.at))at=Math.max(at,item.at);};
+    for(const v of g.views){v.marks.forEach(consider);v.history.forEach(consider);v.places.forEach(consider);}
+    g.tables.forEach(consider);
+    for(const q of g.questions.values()){q.marks.forEach(consider);consider(HazzardPlan.errorFor(q.id));}
+    return at;
+  }
+  const compareGroups=(a,b)=>(notebookOrder==='latest'?latestSaved(b)-latestSaved(a):0)||rank(a.id)-rank(b.id)||a.title.localeCompare(b.title);
   const initialFrag=document.createDocumentFragment();
   const orderedGroups=[...groups.values()].sort(compareGroups);
   for(const g of orderedGroups){
@@ -2655,6 +2670,7 @@ async function renderNotebook(snap=null){
     if(ticket!==notebookRenderTicket)return;
   }
   const hasAnyItems=!!groups.size;
+  $('#notebookOrder').hidden=!hasAnyItems;
   $('#notebookByChapterHeading').hidden=!groups.size;
   $('#notebookEmpty').hidden=hasAnyItems||!!problems.length;
   $('#notebookSearchWrap').hidden=!hasAnyItems;
@@ -2662,10 +2678,18 @@ async function renderNotebook(snap=null){
   currentNotebookSearchData={
     groups,
     orderedGroups:[...groups.values()].sort(compareGroups),
+    sortChapters(){
+      if(ticket!==notebookRenderTicket)return;
+      this.orderedGroups.sort(compareGroups);
+      host.append(...this.orderedGroups.map(g=>renderedNodes.get(g.id).box));
+      $('#notebookByChapterHeading').textContent=notebookOrder==='latest'?'Newest saved item first':'Chapters in book order';
+      for(const button of $$('#notebookOrder button'))button.setAttribute('aria-pressed',String(button.dataset.notebookOrder===notebookOrder));
+      if($('#notebookSearch').value.trim())applyNotebookSearch();
+    },
     allQuestionIds,
     questionsHydrated:allQuestionIds.every(id=>{for(const g of groups.values())if(g.questions.has(id))return Boolean(g.questions.get(id).q?.q);return true;}),
   };
-  if($('#notebookSearch')?.value.trim())applyNotebookSearch();
+  currentNotebookSearchData.sortChapters();
   if(problems.length){const note=$('#notebookLoadNotice');note.textContent=problems.join(' ');note.hidden=false;}
   if(snap)restoreNotebookSnapshot(snap);
   else restoreNotebookRow();

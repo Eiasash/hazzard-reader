@@ -75,7 +75,7 @@ body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#dailyMemoryHook,#
     transform:translateY(-50%) rotate(var(--fold-angle,-45deg));pointer-events:none;
   }
 }
-details:dir(rtl)>summary {--fold-angle:135deg}
+details:not(.answer-sources):dir(rtl)>summary {--fold-angle:135deg}
 details[open]>summary {--fold-angle:45deg}
 body #reader #copy details>summary :is(h2,h3) {
   display:inline;margin:0;padding:0;border:0;font:inherit!important;
