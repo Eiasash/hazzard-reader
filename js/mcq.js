@@ -160,19 +160,15 @@ window.HazzardMCQ = (() => {
      const heading=page.querySelector('.mcq-topic-label,.sim-tools');
     if(heading){
       heading.after(...page.querySelectorAll('.mcq-revision-status,.mcq-bad-status,.mcq-flag-toast'));
-      const tools=heading.querySelector('.mcq-question-tools'),question=heading.closest('[data-bank-id]');
-      if(tools&&question){
-        const progress=page.querySelector('.review-session .review-progress');
-        if(progress){
-          progress.querySelector('.mcq-question-tools')?.remove();progress.append(tools);
-        }else{
+      const question=heading.closest('[data-bank-id]');
+      if(question&&!page.querySelector('.review-session .review-progress')){
+        const clock=page.querySelector('.paper-progress [data-mock-clock]');
+        const counter=question.querySelector(':scope > .question-counter');
+        const meter=question.querySelector(':scope > .question-position');
+        const controls=[clock,meter,counter].filter(Boolean);
+        if(controls.length){
           const strip=document.createElement('div');strip.className='question-topline';
-          const clock=page.querySelector('.paper-progress [data-mock-clock]');if(clock)strip.append(clock);
-          const counter=question.querySelector(':scope > .question-counter');
-           const meter=question.querySelector(':scope > .question-position');
-           if(meter)strip.append(meter);
-           if(counter)strip.append(counter);
-          strip.append(tools);heading.before(strip);
+          strip.append(...controls);heading.before(strip);
         }
       }
     }
@@ -525,6 +521,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     return String(label||'').normalize('NFKC').toLowerCase().replace(/[\u200e\u200f]/g,'')
       .replace(/\b(hazzard|harrison|ham)[’']s\s+(?:geriatric medicine and gerontology|principles of internal medicine|primary care geriatrics),?\s+(\d+)(?:e\b|(?:st|nd|rd|th)\s+ed(?:ition)?\.?)/g,'$1 $2e')
       .replace(/^(?:sources?|מקור)\s*:\s*/u,'').replace(/[‐‑–—−]/g,'-').replace(/\s*-\s*/g,'-')
+      .replace(/(?:טבלה|לוח|איור)(?=\s*\d)/gu,word=>word==='איור'?'figure':'table')
       .replace(/\b((?:hazzard|harrison|ham[’']s)\s+\d+e)\s*·\s*(?=\d)/g,'$1 p. ')
       .replace(/[\s,·:]*\b(?:pp?\.?|pages?)\s*(?=\d)/g,' p. ').replace(/(\d)\.(?=\s|$)/g,'$1')
       .replace(/[·,;]+/g,' ').replace(/\s+/g,' ').replace(/[\s.]+$/,'').trim();
@@ -627,7 +624,10 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       fold.append(row);register(row);
     }
     const objects=citations?.querySelector('.mcq-source-objects');
-    if(objects&&[...rows.keys()].some(k=>(' '+k+' ').includes(' '+citationKey(objects.textContent)+' ')))objects.remove();
+    if(objects){
+      const unique=objects.textContent.split(', ').filter(text=>![...rows.keys()].some(k=>covers(k,citationKey(text))));
+      if(unique.length)objects.textContent=unique.join(', ');else objects.remove();
+    }
     if(order)fold.append(order);
     label.textContent='Sources'+(works.size?' ('+works.size+')':'');
     section.append(fold);
@@ -663,13 +663,14 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
   function revealAnswerMark(mark){
     mark.closest('.answer-source-original,.answer-option-original,.reading-source-former')?.classList.add('show-saved-reference','reading-revealed-target');
   }
+  const answerDirection=text=>/[\u0590-\u05ff]/u.test(text.match(/\p{L}/u)?.[0]||'')?'rtl':'ltr';
   function answerOverview(section,q,order,accepted=q.accepted||[q.c]){
     if(!section||section.dataset.answerLayout)return;
     const body=section.querySelector(':scope > .mcq-mixed');
     if(!body)return;
     section.dataset.answerLayout='flow';
     const sources=explanationSources(body);
-    const concept=[...body.children].find(p=>p.matches('p:not(.mcq-ref-bar,.answer-original-reference,.answer-key-note)'));
+    const concept=[...body.children].find(p=>p.matches('p:not(.mcq-ref-bar,.answer-original-reference,.answer-key-note,.mistake-trap)'));
     const lang=questionScript({q:concept?.textContent||q.explanation}),he=lang.lang==='he';
     section.dir=lang.dir;section.lang=lang.lang;body.dir=lang.dir;
     // Split presentation at sentence boundaries; the canonical explanation used for marks is unchanged.
@@ -694,23 +695,21 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     for(const option of body.querySelectorAll('.mcq-option-explanation')){
       const index=Number(option.dataset.optionIndex),right=accepted.includes(index);
       option.classList.toggle('correct',right);option.classList.toggle('wrong',!right);
-      option.dir=lang.dir;
       const letter=questionScript(q).letters[order.indexOf(index)];
       option.setAttribute('aria-label',he?'תשובה '+letter+(right?' נכונה':' שגויה'):'Option '+letter+(right?', correct':', incorrect'));
-      for(const part of option.querySelectorAll('.mcq-option-reason,.mcq-option-reason>p')){part.dir=lang.dir;part.lang=lang.lang;}
       const icon=option.querySelector('.mcq-explanation-icon');
       if(icon)icon.textContent=right?'✓':'✗';
       const lead=option.querySelector('.mcq-option-lead');
       if(!lead)continue;
-      lead.dir=lang.dir;
       const label=lead.querySelector(':scope > bdi');
-      label.dir=lang.dir;
       if(lead.dataset.previousOptionLead){
         // The explanation can name an option differently from the paper. Retain the paper wording for old marks.
         const alias=document.createElement('span'),name=document.createElement('bdi');
-        alias.className='answer-option-alias';alias.dataset.readerMetadata='option-alias';alias.dir=lang.dir;
-        name.dir='auto';name.textContent=lead.dataset.previousOptionLead.slice(label.textContent.length).trim();
-        alias.append(icon.cloneNode(true),' ',label.cloneNode(true),' ',name);
+        alias.className='answer-option-alias';alias.dataset.readerMetadata='option-alias';
+        name.textContent=lead.dataset.previousOptionLead.slice(label.textContent.length).trim();
+        alias.dir=name.dir=option.dir=answerDirection(name.textContent);
+        const shownLabel=label.cloneNode(true);shownLabel.dir=alias.dir;
+        alias.append(icon.cloneNode(true),' ',shownLabel,' ',name);
         lead.before(alias);lead.classList.add('answer-option-original');
       }
     }
@@ -730,7 +729,10 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
   function explanationHTML(q,order=optionOrder(q)){
     const box=document.createElement('div');
     const lines=explanationLines(q,order),acceptedOptions=q.accepted||[q.c];
-    const prose=text=>rich(text.replace(/(?<!\n)\n(?=["\u201c\u201e\u05f4']|Key note: )/gu,'\n\n'));
+    const guidance=String.raw`(Trap|מלכודת|Current practice(?: \(not the book\))?|נוהג עדכני(?: \(לא לפי הספר\))?|פרקטיקה עדכנית(?: \(לא לפי הספר\))?)\s*[:：]`;
+    const guidanceLead=new RegExp('^\\s*'+guidance,'iu');
+    const guidanceBreak=new RegExp('(?<!\\n)\\n(?=[ \\t]*(?:> *)?(?:\\*\\*)?'+guidance+')','giu');
+    const prose=text=>rich(text.replace(/(?<!\n)\n(?=["\u201c\u201e\u05f4']|Key note: )/gu,'\n\n').replace(guidanceBreak,'\n\n'));
     let pending=[];
     const flush=()=>{if(pending.length){box.insertAdjacentHTML('beforeend',prose(pending.join('\n')));pending=[];}};
     for(const {line,label} of lines){
@@ -746,6 +748,21 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     }
     flush();
     const finish=()=>{
+      for(const block of [...box.children]){
+        if(!block.matches('p,blockquote'))continue;
+        const lead=block.textContent.match(guidanceLead);
+        if(!lead)continue;
+        block.dir=answerDirection(lead[1]);block.lang=block.dir==='rtl'?'he':'en';
+        if(/^(?:Trap|מלכודת)$/iu.test(lead[1])){block.classList.add('mistake-trap');continue;}
+        const boundary=lead[0].length,walker=document.createTreeWalker(block,NodeFilter.SHOW_TEXT);
+        let node,offset=boundary;
+        while((node=walker.nextNode())&&offset>node.length)offset-=node.length;
+        if(!node)continue;
+        const range=document.createRange();range.setStart(block,0);range.setEnd(node,offset);
+        const fold=document.createElement('details'),summary=document.createElement('summary');
+        fold.className='study-current-practice';fold.open=true;fold.dir=block.dir;fold.lang=block.lang;
+        summary.append(range.extractContents());block.before(fold);fold.append(summary,block);
+      }
       for(const block of box.querySelectorAll('.mcq-option-explanation')){
         const icon=document.createElement('span');icon.className='mcq-explanation-icon';icon.setAttribute('aria-hidden','true');
         icon.textContent=block.classList.contains('correct')?'\u2713':'\u2717';
@@ -764,24 +781,25 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
           const actual=option.textContent.trim().replace(/\s+/g,' ');
           if(actual&&original!==letter+' '+actual)lead.dataset.previousOptionLead=original;
           const label=document.createElement('bdi'),name=document.createElement('bdi');
-          label.dir=questionScript(q).dir;label.textContent=letter;
-          name.dir=questionScript({q:actual}).dir;
+          label.textContent=letter;
+          name.dir=answerDirection(actual||original.slice(letter.length));
+          label.dir=name.dir;
           const richName=option.firstElementChild;
           if(richName?.matches('p:only-child'))name.append(...richName.childNodes);
           else name.textContent=actual||original.slice(letter.length).trim();
           lead.replaceChildren(label,' ',name);
-          const direction=text=>/[\u0590-\u05ff]/u.test(text.match(/\p{L}/u)?.[0]||'')?'rtl':'ltr';
-          const leadDir=direction(actual||lead.textContent);
-          lead.className='mcq-option-lead';lead.dir=questionScript(q).dir;block.dir=leadDir;
+          const leadDir=name.dir;
+          lead.className='mcq-option-lead';lead.dir=leadDir;block.dir=leadDir;
           const reasoning=document.createElement('span');reasoning.className='mcq-option-rationale';
           while(lead.nextSibling)reasoning.append(lead.nextSibling);
           if(reasoning.textContent.trim()){
-            reasoning.dir=direction(reasoning.textContent);
+            reasoning.dir=answerDirection(reasoning.textContent);
             lead.after(reasoning);
           }
           lead.prepend(icon);
           block.append(content);
         }else{
+          block.dir=answerDirection(content.textContent.replace(/^\s*[A-Eא-ה][.)]\s*/u,''));
           block.append(icon,content);
         }
       }

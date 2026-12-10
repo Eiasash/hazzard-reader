@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v624",
+      "date": "2026-12-10",
+      "changes": [
+        "Practice sets end with a score, explanations and sources are clearer, and Notebook shows the latest saves first."
+      ]
+    },
+    {
       "version": "v623",
       "date": "2026-12-10",
       "changes": [
