@@ -11683,7 +11683,7 @@
     "id": "ch58-study-recall-10",
     "chapter": "58",
     "front": "What digit-span results indicate inattention, and when are lumbar puncture, brain imaging, and EEG indicated in delirium?",
-    "back": "Cannot repeat 5 forward or 3 backward digits. Used <5%–10%: LP (febrile/meningitis), CT/MRI (focal signs, trauma, unexplained), EEG (17% FN/22% FP; subclinical seizures, psychiatric). (p. 885)",
+    "back": "Cannot repeat 5 forward or 3 backward digits. Probably indicated in <5%–10% of delirium cases: LP (febrile with suspected meningitis/encephalitis), CT/MRI (new focal signs, head trauma, or no other identifiable cause), EEG (ordered for subclinical seizures or nonorganic psychiatric mimics; 17% false-negative and 22% false-positive rates for distinguishing delirious from nondelirious patients). (p. 885)",
     "questionIds": [],
     "recallKeys": [
       "58s:recall-10"
@@ -12515,7 +12515,7 @@
     "id": "ch63-study-recall-15",
     "chapter": "63",
     "front": "How is mild TBI (concussion) defined, and what are the prevalence and injury-severity relationship of postconcussive syndrome?",
-    "back": "LOC <30 min, PTA <24 h, GCS 13–15 define mild TBI; PCS affects 30–80% (headache, vertigo, mood, fatigue), unrelated to severity, managed supportively. (pp. 994–995)",
+    "back": "LOC <30 min, PTA <24 h, GCS 13–15 define mild TBI; PCS affects 30%–80% (headache, vertigo, mood, fatigue), managed supportively; Hazzard states injury severity does not directly correlate with developing PCS (the May 2024 exam key also accepted severity correlation). (pp. 994–995)",
     "questionIds": [],
     "recallKeys": [
       "63s:recall-15"

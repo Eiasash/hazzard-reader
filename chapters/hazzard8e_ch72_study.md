@@ -300,8 +300,6 @@ During COVID-19, the **Israel Ad Hoc COVID-19 Committee** issued crisis triage g
 
 ### Israel Ad Hoc COVID-19 Committee Guidelines for Older Persons (2020) — not from Hazzard
 
-*Not from Hazzard — Source: Clarfield AM, Dwolatzky T, Brill S, Press Y, Glick S, Shvartzman P, Doron I. Israel Ad Hoc COVID-19 Committee: Guidelines for Care of Older Persons During a Pandemic. J Am Geriatr Soc. 2020;68(7):1370–1375.*
-
 Convene triage protocols **only** during an overwhelming crisis when intensive care unit (ICU) and mechanical ventilator demand far exceeds supply; otherwise usual care applies (Clarfield et al. 2020, pp. 1371–1372). Upstream, support quarantined older adults' basic needs, urge adults with non-COVID emergencies (chest pain, stroke) to call an ambulance, monitor home dyspnea (if pulse oximetry is unavailable, a **respiratory rate greater than 20 breaths per minute** suggests worsening), and encourage advance directives or continuing powers of attorney under Israeli law, accompanying transfers (pp. 1371–1373).
 
 Under severe scarcity, the committee proposed a **"soft utilitarian"** priority order (p. 1372): (**1**) severely affected patients likely to die without ventilation but with a good prognosis if ventilated; (**2**) patients with a significant survival chance without treatment whose survival rises significantly with treatment; **not** offered ICU/ventilation are (**3**) less affected patients with a good prognosis without ICU care, and (**4**) seriously affected patients with a poor prognosis even if treated (who receive active palliative care).
