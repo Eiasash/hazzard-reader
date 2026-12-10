@@ -533,7 +533,6 @@ window.HazzardDrugs = (() => {
       drugSearch: url.searchParams.get('drugSearch') || '',
       drugKind: url.searchParams.get('drugKind') || 'all',
       drug: url.searchParams.get('drug') || '',
-      openRows: [...document.querySelectorAll('#drugResults .drug-entry[open]')].map(row=>'#'+row.id),
       scrollTop: scroller?.scrollTop || 0
     };
   }

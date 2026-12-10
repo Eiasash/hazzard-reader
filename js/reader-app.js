@@ -7515,8 +7515,6 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
       if(routeChapter==='drugs'){
         if((back||state?.hazzardTabReturn)&&Number.isFinite(activeSnap?.drugs?.scrollTop)){
           await HazzardLoadScript('js/drug-index.js');
-          await HazzardDrugs.restorePlace(copy,activeSnap.drugs.openRows||[]);
-          if(!isCurrent())return;
           HazzardDrugs.flush(copy);
           scrollReadingTo(activeSnap.drugs.scrollTop);
           requestAnimationFrame(()=>scrollReadingTo(activeSnap.drugs.scrollTop));
