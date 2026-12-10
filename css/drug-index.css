@@ -28,14 +28,9 @@
 #drugKind button {min-width:44px;min-inline-size:44px;min-height:44px;min-block-size:44px;box-sizing:border-box}
  .drug-directory-content {min-inline-size:0}
   #copy.drug-index .drug-directory-layout:has(.drug-letter-rail:not([hidden])) {padding-right:44px}
-  #copy.drug-index .drug-letter-rail:not([hidden]) {
-    position:fixed;z-index:2;right:0;top:calc(var(--active-header-height,48px) + 8px);
-    bottom:calc(var(--bottom-slot-height,64px) + 8px);display:flex;align-items:center;pointer-events:none
-  }
- @media(min-width:900px){
-   #copy.drug-index .drug-letter-rail:not([hidden]) {
-     right:max(var(--app-gutter),calc((100% - var(--app-column)) / 2 + var(--app-gutter)));
-   }
+ #copy.drug-index .drug-letter-rail:not([hidden]) {
+   position:fixed;z-index:2;right:0;top:calc(var(--active-header-height,48px) + 8px);
+   bottom:calc(var(--bottom-slot-height,64px) + 8px);display:flex;align-items:center;pointer-events:none
  }
  html body #reader #copy.drug-index .drug-body :is(.drug-brands,[data-drug-section=questions]) a[href] {display:block;min-block-size:44px!important;font:500 max(13px,var(--type-label))/1.4 var(--ui);align-content:center}
  #copy.drug-index .drug-resume-notice {margin-block:4px;color:var(--muted)}

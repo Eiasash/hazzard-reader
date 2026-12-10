@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v616",
+      "date": "2026-12-10",
+      "changes": [
+        "Phone layout restored to how it was before v614; the book clean-up from v615 is kept."
+      ]
+    },
+    {
       "version": "v615",
       "date": "2026-12-10",
       "changes": [
