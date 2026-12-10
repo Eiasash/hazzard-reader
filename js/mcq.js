@@ -425,7 +425,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     const hebrew=(text.match(/[א-ת]/g)||[]).length;
     const latin=(text.match(/[A-Za-z]/g)||[]).length;
     const isHebrew=hebrew>0&&(hebrew>=latin/3||/^\s*[^A-Za-zא-ת]*[א-ת]/u.test(text));
-    // An imported pack question may have up to ten options; the bank's own questions keep five letters.
+    // Longer questions use letters for every option.
     if(q.o?.length>5)return isHebrew?{dir:'rtl',lang:'he',letters:'אבגדהוזחטי'}:{dir:'ltr',lang:'en',letters:'ABCDEFGHIJ'};
     return isHebrew?{dir:'rtl',lang:'he',letters:'אבגדה'}:{dir:'ltr',lang:'en',letters:'ABCDE'};
   }
