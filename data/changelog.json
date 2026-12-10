@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v625",
+      "date": "2026-12-10",
+      "changes": [
+        "Trap and Current practice lines look the same on every screen, and each source in an explanation is listed once."
+      ]
+    },
+    {
       "version": "v624",
       "date": "2026-12-10",
       "changes": [

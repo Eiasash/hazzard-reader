@@ -70,8 +70,7 @@ window.HazzardMemoryAids = (() => {
     const text = el.textContent || '';
     const he = (text.match(/[\u05d0-\u05ea]/g) || []).length;
     if (!he) return;
-    const en = (text.match(/[A-Za-z]/g) || []).length;
-    const isRtl = he > en || /^[^A-Za-z\u05d0-\u05ea]*[\u05d0-\u05ea]/.test(text);
+    const isRtl = HazzardChapterContent.textDir(text) === 'rtl';
     if (isRtl) { el.dir = 'rtl'; el.lang = 'he'; }
     if (window.HazzardLawCards?.isolateLocators) window.HazzardLawCards.isolateLocators(el);
     else window.HazzardLoadScript?.('js/law-cards.js').then(() => { if (el.isConnected) window.HazzardLawCards?.isolateLocators?.(el); }).catch(() => {});

@@ -289,16 +289,15 @@ window.HazzardFlashcards = (() => {
       const elective = window.HazzardElectiveChapters?.has(String(card.chapter)) ? ' · Elective (outside P005)' : '';
        element('flashcardCount').textContent = modeLabel + chapterName(card.chapter) + elective + ' · ' + (session.position + 1) + '\u00a0of\u00a0' + session.ids.length;
       question.textContent = card.front;
-      const [printed,...practice]=isPersonal(card.id)?[card.back]:card.back.split(/(?:^|\s+)(?:>\s*)?Current practice(?:\s*\(not the book\))?:\s*/i);
+      const practiceSplit=new RegExp('(?:^|\\s+)(?:>\\s*)?(?:'+HazzardChapterContent.PRACTICE_LABEL+')\\s*:\\s*','iu');
+      const [printed,...practice]=isPersonal(card.id)?[card.back]:card.back.split(practiceSplit);
       const back=element('flashcardBack');back.replaceChildren();
       appendAnswerText(back, printed, card.answerSource);
       for (const text of practice) {
-        const note = document.createElement('details'), label = document.createElement('summary');
-        label.textContent = 'Current practice';
-        note.className = 'study-current-practice';
-        note.open = false;
-        note.append(label);
-        appendAnswerText(note, text, card.answerSource);
+        const note = HazzardChapterContent.practiceFold(HazzardChapterContent.textDir(text) === 'rtl'), body = document.createElement('div');
+        body.className = 'reader-guidance';
+        appendAnswerText(body, text, card.answerSource);
+        note.append(body);
         back.append(note);
       }
       for(const face of [question,back]){
