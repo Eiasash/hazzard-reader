@@ -28,11 +28,8 @@ window.HazzardStudyPage = (() => {
   // list item, occasionally split by the user's highlight markup. Keep every
   // fragment in its original mark unit, including the first piece of text.
   function practiceDisclosure(){
-    const details=document.createElement('details'), summary=document.createElement('summary');
-    details.className='study-current-practice';
-    summary.dataset.readerMetadata='study-heading';
-    summary.textContent='Current practice';
-    details.append(summary);
+    const details=HazzardReading.disclosure('Current practice','study-current-practice');
+    details.firstElementChild.dataset.readerMetadata='study-heading';
     return details;
   }
   function foldInline(paragraph,label,register){

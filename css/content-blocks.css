@@ -26,6 +26,61 @@ body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#mcqViewport .mcq-
 }
 .guide-content figcaption {padding-inline:8px;padding-block-end:6px}
 
+/* Shared disclosures across reading, explanations, medicines and revision cards. */
+body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#dailyMemoryHook,#mcqViewport,.guide-content,#syllabusContent)
+  details:is(.study-group,.study-numbers,.study-test,.study-cram,.memory-aids,.memory-hook,.reading-extra,
+    .study-current-practice,.front-practice-note,.book-section-notes,.reading-sources,.clinical-sources,
+    .read-references,.law-sources,.answer-sources,.drug-entry,.drug-links,.cram-card,.study-self-check) {
+  margin-block:.55em;
+  padding:0;
+  border:0;
+  border-block-start:1px solid var(--rule);
+  border-radius:0;
+  background:transparent;
+  color:var(--ink);
+  & > summary {
+    display:block;position:relative;box-sizing:border-box;inline-size:auto;min-block-size:44px;
+    align-content:center;padding-block:7px;padding-inline:1.35em 0;margin:0;border-radius:0;
+    list-style:none;background:transparent;color:var(--ink);
+    font:600 var(--type-control)/1.35 var(--ui)!important;cursor:pointer;overflow-wrap:anywhere;
+  }
+  & > summary::-webkit-details-marker {display:none}
+  & > summary::marker {content:""}
+  & > summary::after {content:none}
+  & > summary::before {
+    content:"";display:block;position:absolute;inset-inline-start:.32em;top:50%;
+    box-sizing:border-box;width:.45em;height:.45em;margin:0;
+    border:solid var(--accent);border-width:0 2px 2px 0;
+    transform:translateY(-50%) rotate(var(--fold-angle,-45deg));pointer-events:none;
+  }
+}
+body #reader #copy details>summary :is(h2,h3) {
+  display:inline;margin:0;padding:0;border:0;font:inherit!important;
+}
+.memory-hook .memory-aid-label {display:block;color:var(--muted);font:400 max(13px,var(--type-small))/1.5 var(--reading)}
+.memory-hook .memory-aid-label[hidden] {display:none}
+.memory-hook-body {padding-block:.4em}
+body :is(#reader #copy,#mcqViewport) :is(.reader-guidance:not(details),.mistake-trap,[data-content-block="how-to-read"],
+    .study-group[data-study-group="traps"] > p) {
+  background:var(--note-bg);color:var(--ink);border:0;
+  border-inline-start:3px solid var(--note-edge);padding:.55em .8em;
+  font:var(--content-text,400 var(--type-body)/1.5 var(--reading));
+}
+body #reader #copy [data-content-block="how-to-read"]:has(+ :is(ul,ol)) {margin-block-end:0}
+body #reader #copy :is([data-content-block="how-to-read"] + :is(ul,ol),.study-group[data-study-group="traps"] > :is(ul,ol)) {
+  margin-block-start:0;background:var(--note-bg);border-inline-start:3px solid var(--note-edge);
+  padding:.1em .8em .6em;padding-inline-start:2em;
+}
+body #mcqViewport .mistake-trap p {margin:0;font:inherit}
+body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#tableViewer)
+  :is(a.reading-asked,a.reading-related-exams,.exam-evidence>.exam-count-toggle) {
+  display:inline-flex;align-items:center;background:none;color:var(--muted)!important;border:0;
+  padding-inline:4px;min-inline-size:40px!important;min-block-size:40px!important;
+  font:500 var(--type-small)/1.4 var(--ui)!important;text-decoration:underline;text-underline-offset:.16em;
+}
+body :is(#reader #copy,#mcqViewport,#tableViewer) :is(h1,h2,h3,h4,h5,h6,th,td) .study-abbr {font:inherit!important}
+body #reader #copy [data-repeated-table-title]:not(:has([data-mark-key])) {display:none}
+
 /* Text tables and key-number tables use the same cell rhythm and zebra striping. */
 :is(.reading-copy,.mcq-explanation,#tableViewer,#cramBody,#revisionCards,.guide-content) table {
   border-collapse:separate;

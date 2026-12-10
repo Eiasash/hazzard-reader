@@ -105,11 +105,12 @@ window.HazzardMemoryAids = (() => {
   // Opening the hook shows all of its supporting points and notes together.
   function compactHook(section,chapter,aid){
     const he=chapter==='laws'||chapter==='law';
-    const box=document.createElement('details');box.className='memory-hook';box.lang=he?'he':'en';
-    const summary=document.createElement('summary'),label=document.createElement('span'),cue=document.createElement('strong');
+    const box=HazzardReading.disclosure('','memory-hook');box.lang=he?'he':'en';
+    const summary=box.firstElementChild,label=document.createElement('span'),cue=document.createElement('strong');
+    delete summary.dataset.readerMetadata;
     label.className='memory-aid-label';label.textContent=aid.mnemonic?aid.title:'';label.hidden=!aid.mnemonic;
     cue.textContent=aid.mnemonic||aid.title;cue.dir='auto';label.dir='auto';summary.dir=he?'rtl':'auto';
-    summary.append(label,cue);box.append(summary);
+    summary.append(label,cue);
     const content=document.createElement('div');content.className='memory-hook-body';content.dir=he?'rtl':'auto';
     for(const p of section.querySelectorAll(':scope>ul,:scope>.memory-aid-group,:scope>.memory-aid-note')){
       if(p.matches('ul')&&!p.children.length)continue;

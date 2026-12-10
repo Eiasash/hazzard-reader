@@ -102,7 +102,11 @@ window.HazzardSimulation = (() => {
 
     const host=document.createElement('section');host.id='mcqViewport';host.hidden=true;host.setAttribute('aria-label','Past exams');viewport.append(host);
     const notes=HazzardMCQ.questionNotes(host,listen);
-     let all=[],loaded=false,busy=false,error='',setup=!history.state?.hazzardSimulationSearch,reviewing=!!history.state?.hazzardSimulationSearch,gridOpen=false,gridFilter='all',confirmSubmit=false,exitAttempt=null,selectedSitting=history.state?.hazzardSittingSetup||'',duration='240',custom='240',examRefs=null,loadingRefs=false,tocChapters=[];
+     let all=[],loaded=false,busy=false,error='',setup=!history.state?.hazzardSimulationSearch,reviewing=!!history.state?.hazzardSimulationSearch,gridOpen=false,gridFilter='all',confirmSubmit=false,exitAttempt=null,selectedSitting=history.state?.hazzardSittingSetup||'',examRefs=null,loadingRefs=false,tocChapters=[];
+    function setupDuration(){
+      const minutes=HazzardScreenResume.get('past-exam-setup:'+selectedSitting);
+      return Number.isInteger(minutes)&&minutes>=1&&minutes<=1440?minutes:240;
+    }
     const place=HazzardMCQ.readPracticePlace();let restoringPlace=true;
     let linkedResult=new URLSearchParams(location.search).get('result');
     let resultPlace=history.state?.hazzardExamResults||null;
@@ -127,10 +131,11 @@ window.HazzardSimulation = (() => {
       if(reviewing)host.scrollTop=0;else restoreResults();
     });
     function rememberResults(){
-      resultPlace={session:read().session?.id,entry:history.state?.hazzardTrail,scroll:host.scrollTop,showAll:!!host.querySelector('.sim-all-chapters[open]'),chapters:[...host.querySelectorAll('.sim-result-chapter[open]')].map(group=>group.dataset.chapter)};
+      resultPlace={session:read().session?.id,entry:history.state?.hazzardTrail,surface:HazzardScreenResume.captureSurface(host)};
     }
     function restoreResults(){
       if(!resultPlace||resultPlace.session!==read().session?.id)return;
+      if(resultPlace.surface){HazzardScreenResume.restoreSurface(host,resultPlace.surface);return;}
       const allChapters=host.querySelector('.sim-all-chapters');
       if(allChapters)allChapters.open=!!resultPlace.showAll;
       for(const group of host.querySelectorAll('.sim-result-chapter'))group.open=resultPlace.chapters.includes(group.dataset.chapter);
@@ -249,7 +254,7 @@ window.HazzardSimulation = (() => {
     function setupHTML(v){
       if(selectedSitting){
         return '<form class="exam-start-card" data-sim-start><h2>'+esc(label(selectedSitting))+'</h2>'+
-          '<p>'+sittingSize(selectedSitting)+' questions</p><label>Time limit (minutes) <input name="duration" type="number" min="1" max="1440" required value="'+duration+'"></label>'+
+          '<p>'+sittingSize(selectedSitting)+' questions</p><label>Time limit (minutes) <input name="duration" type="number" min="1" max="1440" required value="'+setupDuration()+'"></label>'+
            '<div class="practice-result-actions"><button class="primary" type="submit" name="sitting" value="'+selectedSitting+'">Start exam</button></div></form>';
       }
       const latest=new Map();
@@ -391,12 +396,13 @@ window.HazzardSimulation = (() => {
     listen(window,'hazzard-bad-change',()=>{if(loaded)render();});
     listen(window,'hazzard-saved-change',()=>{if(loaded){const y=host.scrollTop;render();host.scrollTop=y;}});
     listen(host,'change',e=>{
-      if(e.target.name==='duration'&&e.target.validity.valid)duration=e.target.value;
+      if(e.target.name==='duration'&&e.target.validity.valid)
+        HazzardScreenResume.set('past-exam-setup:'+selectedSitting,e.target.valueAsNumber);
     });
     listen(host,'submit',async e=>{
        if(!e.target.matches('[data-sim-start]'))return;e.preventDefault();if(busy)return;busy=true;
        exitAttempt=null;confirmSubmit=false;delete host.dataset.exitTo;
-       try{const data=new FormData(e.target),minutes=Number(data.get('duration')==='custom'?data.get('custom'):data.get('duration')),sitting=e.submitter?.value||data.get('sitting');if(!Number.isInteger(minutes)||minutes<1||minutes>1440)throw Error('Choose 1–1440 whole minutes.');await loadSitting(sitting,all);const ids=basicIds(sitting),list=ids?questions({sitting,ids},all):all.filter(q=>q.kind==='past'&&q.t===sitting).sort((a,b)=>a.examNumber-b.examNumber);if(list.length!==sittingSize(sitting)||list.some((q,i)=>q.examNumber!==i+1))throw Error('This sitting does not have all '+sittingSize(sitting)+' official slots.');const v=read();if(v.session&&v.session.status!=='submitted')throw Error('Resume and submit your current simulation first.');
+       try{const data=new FormData(e.target),minutes=Number(data.get('duration')),sitting=e.submitter?.value||data.get('sitting');if(!Number.isInteger(minutes)||minutes<1||minutes>1440)throw Error('Choose 1–1440 whole minutes.');await loadSitting(sitting,all);const ids=basicIds(sitting),list=ids?questions({sitting,ids},all):all.filter(q=>q.kind==='past'&&q.t===sitting).sort((a,b)=>a.examNumber-b.examNumber);if(list.length!==sittingSize(sitting)||list.some((q,i)=>q.examNumber!==i+1))throw Error('This sitting does not have all '+sittingSize(sitting)+' official slots.');const v=read();if(v.session&&v.session.status!=='submitted')throw Error('Resume and submit your current simulation first.');
          // v594 and earlier kept the only answered count in the active attempt.
          if(v.session)v.history[v.session.id].answered??=Object.keys(v.session.answers).length;
           const now=Date.now();v.session={id:crypto.randomUUID(),sitting,status:'running',startedAt:now,deadline:now+minutes*60000,ids:list.map(q=>q.id),answers:{},flags:[],position:0,at:now,commit:null};v.at=now;write(v);

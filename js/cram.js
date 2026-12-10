@@ -193,12 +193,10 @@ window.HazzardCram = (() => {
   // Every chapter in cram-key-numbers.json already has its own Key numbers section on its Study page,
   // so avoid fetching the 588 KB all-chapters key-numbers bundle during a single Study chapter open.
   async function studyPanel(copy, study) {
-    const panel = document.createElement('details');
-    panel.className = 'study-cram'; panel.id = 'chapter-cram'; panel.dataset.readerMetadata = 'cram-panel';
-    const summary = document.createElement('summary');
-    summary.textContent = 'Quick revision';
+    const panel = HazzardReading.disclosure('Memory hooks','study-cram');
+    panel.id = 'chapter-cram'; panel.dataset.readerMetadata = 'cram-panel';
     const body = document.createElement('div'); body.className = 'study-cram-body';
-    panel.append(summary, body);
+    panel.append(body);
     async function fill() {
       const {chapter,aids}=await revisionContent(study,false);
       if (!aids.length) return false;
@@ -215,7 +213,6 @@ window.HazzardCram = (() => {
       body.replaceChildren(message, retry);
     }
     const title = copy.querySelector(':scope > h1') || copy.querySelector('h1');
-    summary.textContent='Memory hooks';
     if(title)title.after(panel);else copy.prepend(panel);
     if (location.hash === '#chapter-cram') panel.open = true;
     return panel;

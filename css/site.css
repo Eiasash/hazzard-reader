@@ -75,7 +75,7 @@ body.nav-page-open #chapterHeader .nav-page-title {min-inline-size:0}
 #library .chapter-search-label{display:block;grid-column:1/-1;width:100%;color:var(--ink);font-weight:600}
 .chapter-revision-link,#revisionBack,#redownloadOffline{box-sizing:border-box;min-block-size:44px;min-inline-size:44px}
 .chapter-revision-link{display:inline-flex;align-items:center;padding:0 14px;margin-block:6px 12px;border:1px solid var(--rule);border-radius:8px;color:var(--accent);font:600 var(--type-control)/1.3 var(--ui)}
-#copy #chapter-cram:not([open]),#copy a.chapter-revision-link:has(+ #chapter-cram[open]){display:none!important}
+#copy a.chapter-revision-link:has(+ #chapter-cram[open]){display:none!important}
 /* Quick revision: the Summary page showing only the exam list, the key points and the memory aids. */
 body.revision-focus #copy{display:flex;flex-direction:column}
 body.revision-focus #copy>*{display:none!important}
@@ -86,8 +86,6 @@ body.revision-focus #copy>h1{order:0}
 body.revision-focus #copy>details[data-revision-show="asked"]{order:2}
 body.revision-focus #copy>#study-key-numbers,body.revision-focus #copy>details[data-revision-show="points"]{order:3}
 body.revision-focus #copy>#chapter-cram{order:4}
-body.revision-focus #copy section.memory-aid[data-revision-placed]{margin:.75em 0 1em;padding:.75em 0 0;border:0;border-top:1px solid var(--rule);border-radius:0;background:transparent;font:400 var(--type-label)/1.45 var(--ui)}
-body.revision-focus #copy section.memory-aid[data-revision-placed] h3{font:600 var(--type-control)/1.4 var(--ui);margin:0 0 6px}
 body.revision-focus #copy li.revision-repeat{display:none}
 body.revision-focus #copy>#chapter-cram.revision-all-placed{display:none!important}
 #panel #changedQuestions>.meta{padding:8px 6px;color:var(--muted)}
