@@ -86,10 +86,18 @@ body #reader #copy :is([data-content-block="how-to-read"] + :is(ul,ol),.study-gr
 body #mcqViewport .mistake-trap p {margin:0;font:inherit}
 .content-note {margin-inline:0}
 body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#tableViewer)
-  :is(a.reading-asked,a.reading-related-exams,.exam-evidence>.exam-count-toggle) {
+  :is(a.reading-related-exams,.exam-evidence>.exam-count-toggle) {
   display:inline-flex;align-items:center;background:none;color:var(--muted)!important;border:0;
   padding-inline:4px;min-inline-size:44px!important;min-block-size:44px!important;
   font:500 var(--type-small)/1.4 var(--ui)!important;text-decoration:underline;text-underline-offset:.16em;
+}
+body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#tableViewer) a.reading-asked {
+  display:inline-block;vertical-align:baseline;min-inline-size:0!important;min-block-size:0!important;
+  margin-inline-start:.35em;padding:0 .45em;border-radius:999px;background:var(--soft);
+  color:var(--muted);font:500 var(--type-small)/1.35 var(--ui)!important;text-decoration:none;white-space:nowrap;
+}
+body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#tableViewer) a.reading-asked:is(:hover,:focus-visible) {
+  text-decoration:underline;text-underline-offset:.16em;
 }
 body :is(#reader #copy,#mcqViewport,#tableViewer) :is(h1,h2,h3,h4,h5,h6,th,td) .study-abbr {font:inherit!important}
 body #reader #copy [data-repeated-table-title]:not(:has([data-mark-key])) {display:none}

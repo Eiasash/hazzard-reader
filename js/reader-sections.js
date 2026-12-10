@@ -368,7 +368,7 @@ window.HazzardSections = (() => {
     panel.append(handle);
   }
   let release=()=>{};
-  function mount({copy, scroll, landOnHeading, title, questions}) {
+  function mount({copy, scroll, scrollFromReadingGutter, landOnHeading, title, questions}) {
     installSheetGestures();
     release();release=()=>{};targets=new Map();refreshHeading=()=>{};
     document.body.classList.remove('with-section-outline');
@@ -538,6 +538,7 @@ window.HazzardSections = (() => {
         const hide=document.createElement('button');hide.type='button';hide.textContent='Hide';hide.className='outline-hide';
         const head=document.createElement('header');head.append(label,hide);
         outline.append(head,links);
+        outline.addEventListener('wheel',scrollFromReadingGutter,{passive:false});
         addPanelHandle(outline,'sections');
         hide.onclick=()=>{setPanelPreference('sectionsHidden',true);layout();};
         document.getElementById('readerViewport').before(outline);
