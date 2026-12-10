@@ -36,7 +36,6 @@ body:has(#reader:not([hidden]) #copy[data-not-loaded]) #findToggle {display:none
 #bottomSlot #appTabs {background:var(--surface);border-top:1px solid var(--rule);padding-inline:max(4px,calc((var(--vv-width,100vw) - 760px)/2));gap:0}
 #bottomSlot #appTabs button {border:0;border-radius:0;background:transparent;color:var(--muted);box-shadow:none;font-weight:600}
 #bottomSlot #appTabs [aria-current=page] {background:var(--accent-soft);color:var(--ink);box-shadow:inset 0 3px var(--accent);font-weight:600}
-#desk.page {max-width:800px;padding-inline:clamp(16px,4vw,32px);margin-inline:auto}
 #desk [hidden] {display:none!important}
 body.nav-page-open #chapterHeader .nav-page-title {min-inline-size:0}
 #settingsVersion {margin-top:2px}
@@ -45,29 +44,12 @@ body.nav-page-open #chapterHeader .nav-page-title {min-inline-size:0}
 #panel[data-current-pane=tools] .settings-group>summary::-webkit-details-marker {display:none}
 #copy ol.clinical-point-list>li:has([data-point])::marker {color:var(--accent);font-weight:600}
 :is(#copy,#tableViewer) :is(th,td) .exam-count {display:inline}
-:is(#copy,#tableViewer) :is(th,td) .exam-count>button.exam-count-toggle {
-  display:inline;min-width:0;min-height:24px;block-size:auto;width:auto;margin:0 .2em;padding:1px 2px;
-  border:0;border-radius:0;background:transparent;color:var(--accent);box-shadow:none;
-  font:600 var(--type-label)/1.35 var(--ui);text-decoration:none;vertical-align:baseline;
-}
-@media(min-width:800px) {
-  
-}
 @media(min-width:1024px) {
-  #desk.page {max-width:980px}
   #bottomSlot #appTabs {padding-inline:max(12px,calc((var(--vv-width,100vw) - 960px)/2))}
-  body #panel[open][data-primary=true] {padding-inline:0}
-  #panel[open][data-primary=true]>[data-pane]:not([hidden]):not([data-pane=notebook]):not([data-pane=tools]) {
-    padding-inline:max(var(--gutter),calc((var(--vv-width,100vw) - 960px)/2));
-  }
-  #panel[open][data-primary=true][data-current-pane=cram]>[data-pane=cram]:not([hidden]) {
-    padding-inline:max(var(--gutter),calc((var(--vv-width,100vw) - 1080px)/2));
-  }
 }
 @media(min-width:1200px) {
   body:not(.nav-page-open):not(.flashcards-open) #chapterHeader.study-header:not([data-library=home]):not([data-library=chapters]):not([data-library=drugs]) {
-    padding-inline-start:max(12px,calc(var(--reader-outline-width,0px) + max(16px,(var(--vv-width,100vw) - var(--reader-outline-width,0px) - var(--companion-width,0px) - calc(860px * var(--fs,1)))/2)))!important;
-    padding-inline-end:max(12px,calc(var(--companion-width,0px) + max(16px,(var(--vv-width,100vw) - var(--reader-outline-width,0px) - var(--companion-width,0px) - calc(860px * var(--fs,1)))/2)))!important;
+    padding-inline:max(12px,calc((var(--vv-width,100vw) - var(--app-column))/2 + var(--app-gutter)))!important;
   }
 }
 
@@ -133,10 +115,6 @@ body .mcq-explanation .mcq-option-rationale{color:var(--ink)}
 /* Body text of Book text and Summary / Quick revision only; headings, buttons and menus keep the system font. */
 #copy :is(p,li,dd,blockquote,td,th):not(.meta){font-family:var(--reading)}
 #copy :is(p,li,dd,blockquote,td,th) :is(strong,em,b,i,span,a){font-family:inherit}
-/* Desktop: keep reading lines near 70 characters (tables, figures and cards keep their width). */
-@media(min-width:900px){
-  #copy>:is(p,ul,ol,blockquote,dl),#copy section>:is(p,ul,ol),#copy details>:is(p,ul,ol){max-inline-size:72ch}
-}
 /* Quick revision | Full summary: both halves the same height and alignment; selected half clearly selected. */
 html body #copy#copy p.revision-switch>a.chapter-revision-link,html body.revision-focus #copy#copy>.revision-focus-bar.revision-switch>a{display:flex!important;align-items:center;justify-content:center;padding:0 10px!important;margin:0!important;line-height:1.2!important}
 #copy .revision-switch>[aria-current],body.revision-focus #copy>.revision-focus-bar.revision-switch>[aria-current]{background:var(--action-fill,var(--accent))!important;color:var(--on-accent)!important;box-shadow:none!important}

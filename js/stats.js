@@ -293,8 +293,8 @@ window.HazzardStats=(()=>{
      try{const data=await files();if(ticket!==openTicket||!host.isConnected)return;const m=model(data),weak=weakTopics(data,m);
        if(location.hash==='#weak-spots'){
          host.innerHTML='<div class="mcq-page stats-page"><section id="weak-spots"></section></div>';
-         await HazzardLoadScript('js/mistake-cards.js');
-         if(ticket===openTicket&&host.isConnected)await HazzardMistakeCards.renderList(host.querySelector('#weak-spots'),{heading:''});
+          await Promise.all([HazzardLoadScript('js/mistake-cards.js'),HazzardLoadScript('js/practice-directory.js')]);
+          if(ticket===openTicket&&host.isConnected)await HazzardMistakeCards.renderList(host.querySelector('#weak-spots'));
          if(snap)restoreState(snap);
          return;
        }

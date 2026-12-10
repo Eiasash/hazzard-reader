@@ -21,7 +21,7 @@
 :root[data-theme="dark"] #readerUpdateButton{border-color:#78baff}
 /* Reserve the update action's row, including when a sheet is open. */
 body:has(#readerUpdateButton:not([hidden])){--update-gap:60px}
-body:has(#readerUpdateButton:not([hidden])) #readerViewport{inset-block-end:calc(var(--vv-bottom-gap,0px) + var(--tabs-height) + var(--update-gap))}
+body:has(#readerUpdateButton:not([hidden])) #readerViewport{--reader-bottom:calc(var(--vv-bottom-gap,0px) + var(--tabs-height) + var(--update-gap))}
 /* Floating #markBar sits above or below the active word without shrinking #readerViewport. */
 #panel[open]:not([data-primary="true"]){translate:0 calc(-1 * var(--update-gap,0px))}
 /* One handle for every pane; title/debug taps and Back retain their handlers. */
@@ -104,8 +104,6 @@ body.keyboard-open #highlightEditor {max-block-size:calc(var(--vv-height,100dvh)
 body.keyboard-open #highlightEditor:has(#markNote:not([hidden])) .mark-more {display:none}
 body.keyboard-open #highlightEditor #markNote {height:44px;min-height:36px;max-height:52px;padding:4px 8px;margin-top:2px}
 /* Keyboard viewport sizing stays independent of floating #markBar. */
-.mcq-page>.mcq-docked-actions {position:static}
-.mcq-page:has(>.mcq-docked-actions) .mcq-citations {padding-block-end:var(--s2)}
 body.mark-bar-open #mcqViewport {padding-bottom:0}
 
 :is(#copy,.mcq-explanation),:is(#copy,.mcq-explanation) * {user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;-webkit-user-drag:none}
@@ -134,10 +132,19 @@ body.mark-bar-open #mcqViewport {padding-bottom:0}
 .edition-note>.note {margin:0 0 8px;padding:4px;border:0}
 
 #chapterHeader.is-collapsed {visibility:hidden;pointer-events:none}
-body:not(.answer-mark-bar-open):not(:has(#mcqViewport:not([hidden]),#readerUpdateButton:not([hidden]))) #readerViewport {inset-block-end:var(--vv-bottom-gap,0px)}
-#mcqViewport.bars-hidden {inset-block-start:0}
+body:not(.answer-mark-bar-open):not(:has(#mcqViewport:not([hidden]),#readerUpdateButton:not([hidden]))) #readerViewport {--reader-bottom:var(--vv-bottom-gap,0px)}
+#readerViewport:has(>#mcqViewport.question-run:not([hidden])) {
+  --question-top:var(--active-header-height,48px);
+}
+body:has(#mcqViewport.question-run:not([hidden])) #chapterHeader {transition:none}
+body:has(#chapterHeader.is-collapsed):not(:has(#readerUpdateButton:not([hidden]),#highlightEditor:not([hidden]),#markBar:not([hidden]))) #bottomSlot {
+  visibility:hidden;
+}
+body:has(#chapterHeader.is-collapsed):not(:has(#readerUpdateButton:not([hidden]),#highlightEditor:not([hidden]),#markBar:not([hidden]))) #readerViewport:has(>#mcqViewport.question-run:not([hidden])) {
+  --question-top:0px;
+  --reader-bottom:var(--vv-bottom-gap,0px);
+}
 #findBar.bars-hidden {visibility:hidden;pointer-events:none}
-body.mark-bar-open .mcq-docked-actions {visibility:hidden;pointer-events:none}
 
 #bottomSlot #appTabs{block-size:calc(52px + env(safe-area-inset-bottom,0px));min-block-size:0;max-block-size:calc(52px + env(safe-area-inset-bottom,0px));align-items:stretch;box-sizing:border-box}
 #bottomSlot #appTabs button{height:auto;min-block-size:44px;align-self:stretch}
@@ -186,17 +193,14 @@ body:has(dialog:modal,.question-search:not([hidden])) #chapterHeader .chapter-sw
 #chapterHeader.study-header .study-header-views{display:flex;align-items:center}
 #chapterHeader .study-header-views button[aria-selected=true]{background:var(--accent-soft);color:var(--accent);box-shadow:inset 0 -2px var(--accent)}
 #readerViewport.has-study-views #reader{padding-top:calc(50px + var(--s4))}
-#readerViewport.has-study-views #mcqViewport{inset-block-start:50px}
-#readerViewport.has-study-views #mcqViewport.bars-hidden{inset-block-start:0}
 #chapterHeader .flash-header{display:none}
 body.flashcards-open #chapterHeader>:not(#navBack,.flash-header,#headerNotebook){display:none!important}
 body.flashcards-open #chapterHeader{display:flex!important;height:46px!important;padding-inline:4px!important;gap:2px}
 body.flashcards-open #chapterHeader .flash-header{display:flex!important;align-items:center;gap:8px;flex:1;min-inline-size:0;width:auto}
 .flash-header strong{font:600 var(--type-body)/1.2 var(--ui);color:var(--ink)}
 #flashcardView:not([hidden]){position:fixed;inset:0 0 calc(var(--vv-bottom-gap,0px) + var(--tabs-height)) 0;z-index:5;overflow:auto;scrollbar-width:thin;background:var(--page);color:var(--ink);padding:calc(var(--vv-top,0px) + 52px) var(--gutter) 20px}
-#flashcardView #flashcardArticle,#flashcardView #flashcardCompletion{padding:var(--s4);border:1px solid var(--rule);border-radius:var(--radius);background:var(--surface)}
-#flashcardView .flashcard-actions{margin-block:10px}
-#flashcardView .flashcard-actions button{flex:1;min-height:44px;border:1px solid var(--control);border-radius:8px}
+#flashcardView #flashcardArticle,#flashcardView #flashcardCompletion{padding:var(--s4)}
+#flashcardView .flashcard-actions button{min-height:44px;border:1px solid var(--control);border-radius:8px}
 #flashcardView .flashcard-actions button:disabled{opacity:.55}
 #flashcardView #flashcardAnswer summary{min-height:44px;align-content:center;cursor:pointer}
 .study-page{display:flex;flex-direction:column}
@@ -242,10 +246,6 @@ body.finding{--find-clearance:var(--find-bar-height,106px);--reading-top-clearan
 #panel[data-primary=true] .settings-group>summary{box-sizing:border-box;width:100%}
 
 body.nav-page-open,body.flashcards-open{overflow:hidden}
-#panel[open][data-primary=true] .settings-controls{display:flex;flex-direction:column;align-items:stretch;gap:7px}
-#panel[open][data-primary=true] :is(#sizeChoices,#themeChoices){display:flex;gap:4px}
-#panel[open][data-primary=true] :is(#sizeChoices,#themeChoices) button{width:auto;flex:1}
-#panel[open][data-primary=true] #themeChoices [data-theme-choice="system"]{flex:1.6}
 .settings-label{font:600 var(--type-label)/1.3 var(--ui)}
 
 /* Keep scroll extents stable while the bars disappear. Otherwise a short
@@ -337,10 +337,6 @@ body.nav-page-open #readerViewport,body.nav-page-open #library,body.nav-page-ope
 }
 #fastScroll.bars-hidden:not(.reading-scroll-tools) {top:calc(var(--vv-top,0px) + 8px)}
 body.mark-bar-open #fastScroll, body:has(#highlightEditor:not([hidden])) #fastScroll { display: none; }
-body:has(#mcqViewport .mcq-docked-actions:not([hidden])) #fastScroll { bottom: calc(var(--vv-bottom-gap, 0px) + var(--tabs-height, 52px) + var(--update-gap, 0px) + 58px); }
-@media(min-width:900px){
-  body:has(#mcqViewport .mcq-docked-actions:not([hidden])) #fastScroll { bottom: calc(var(--vv-bottom-gap, 0px) + var(--tabs-height, 52px) + var(--update-gap, 0px) + 8px); }
-}
 #fastScroll.is-visible {
   opacity: 1;
   pointer-events: auto;
@@ -521,4 +517,3 @@ body #panel[open][data-primary="true"] > #highlightStorageStatus:not([hidden]) ~
 .backup-kept pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:var(--type-small);max-block-size:40vh;overflow:auto}
 
 :is(#markUndoToast,#savedTick,#readerNotice,#notebookLoadNotice,.mcq-revision-status,.mcq-bad-status,.mcq-flag-toast,[data-generated-status],#flashcardUndo){touch-action:pan-y pinch-zoom}
-body:has(#mcqViewport:not([hidden]) .mcq-docked-actions)>:is(#savedTick,#markUndoToast):not([hidden]){top:calc(var(--vv-top,0px) + var(--active-header-height,48px) + 4px);bottom:auto}

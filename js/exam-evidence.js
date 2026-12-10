@@ -220,7 +220,8 @@ window.HazzardEvidence = (() => {
     }
   }
   const badgeSources=new WeakMap();
-  const askedLabel=count=>'Asked in '+count+' exam'+(count===1?'':'s');
+  const askedLabel=count=>'Asked \u00d7'+count;
+  const askedDescription=count=>count+' exam question'+(count===1?'':'s');
   const badgeEntries=badge=>badgeSources.get(badge)?.entries;
   function askedBadge(entries,description,anchor,prefix='Asked',relations,pageInfo){
     const badge=document.createElement('span');badge.className='exam-evidence exam-links exam-count';
@@ -230,8 +231,10 @@ window.HazzardEvidence = (() => {
     unique.sort((a,b)=>order(a[0])-order(b[0])||sittingDate(b[1].sitting)-sittingDate(a[1].sitting)||a[1].sitting.localeCompare(b[1].sitting)||a[1].number-b[1].number);
     const toggle=document.createElement('button');toggle.type='button';toggle.className='exam-count-toggle';
     const pageLabel=pageInfo?.pages.map(n=>'p'+n).join(', ');
-    const exams=new Set(unique.map(([,entry])=>entry.sitting).filter(sitting=>/^20\d{2}/.test(sitting)));
-    toggle.textContent=exams.size?askedLabel(exams.size):'Questions';toggle.setAttribute('aria-label',toggle.textContent+' · '+description);
+    const years=[...new Set(unique.map(([,entry])=>entry.sitting.slice(0,4)).filter(year=>/^20\d{2}$/.test(year)))].sort().reverse().join(', ');
+    toggle.textContent=askedLabel(unique.length);
+    toggle.title=years;
+    toggle.setAttribute('aria-label',[askedDescription(unique.length),description,years].filter(Boolean).join(' · '));
     if(pageLabel)badge.dataset.printedPages=pageInfo.pages.join(' ');
     toggle.setAttribute('aria-expanded','false');
     const list=document.createElement('span');list.className='exam-count-list';list.hidden=true;
@@ -931,5 +934,5 @@ window.HazzardEvidence = (() => {
     const refLinkHref=hasNonHazzardRefLine?'':readHref;
     return {readHref,refLinkHref,readChapter,readPage,readAnchor,readLabel,isBookPage,isChapterOnly,hasRelatedTeaching,parsed,extraReadLinks};
   }
-  return {askedBadge,askedLabel,badgeEntries,cloneTableControls,syncCaseLabels,sittingLabel,sittingDate,load,forChapter,preload:references,references,parseHazzardReference,priorEditionAsides,splitReferenceLine,linkifyReferenceParagraph,resolveReferenceTarget,label,questionURL,pageURL,openPage,decorate,addPassages,backControl,studyIds,counts,citationLine,isRebuilt};
+  return {askedBadge,askedLabel,askedDescription,badgeEntries,cloneTableControls,syncCaseLabels,sittingLabel,sittingDate,load,forChapter,preload:references,references,parseHazzardReference,priorEditionAsides,splitReferenceLine,linkifyReferenceParagraph,resolveReferenceTarget,label,questionURL,pageURL,openPage,decorate,addPassages,backControl,studyIds,counts,citationLine,isRebuilt};
 })();

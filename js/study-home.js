@@ -2,7 +2,7 @@ window.HazzardHomeSummary ||= 'data/home-question-summary.json';
 /* Home measures the same official questions and first-try results as Statistics. */
 window.HazzardStudyHome = (() => {
   const element = id => document.getElementById(id);
-  let generation = 0, dayTimer;
+  let generation = 0;
 
   function meter(id,count,total){
     const bar=element(id),known=Number.isInteger(count)&&total>0;
@@ -40,16 +40,6 @@ window.HazzardStudyHome = (() => {
     }));
   }
 
-  function watchDay(today, chapters, keys) {
-    clearTimeout(dayTimer);
-    // Jerusalem changes day on a UTC hour boundary, including across DST.
-    dayTimer = setTimeout(() => {
-      if (element('desk').hidden || document.hidden) return;
-      if (HazzardReview.day() !== today) window.dispatchEvent(new Event('hazzard-review-change'));
-      else watchDay(today, chapters, keys);
-    }, 3600000 - Date.now() % 3600000 + 100);
-  }
-
   let homeSummary;
   function summary(){
     return homeSummary ||= (window.HazzardEarlyFetch?.get(window.HazzardHomeSummary)||fetch(window.HazzardHomeSummary)).then(async response=>{
@@ -74,7 +64,7 @@ window.HazzardStudyHome = (() => {
         studyPassages[ch]={q:new Set(ids(row.q||[])),p:new Set(row.p||[]),o:new Set(row.o||[])};
       }
       const review={catalog,toc:{chapters:data.toc},topics:data.topics,collections:{israeliLawEthics:{ids:ids(data.law)},suppliedArticles:{enabled:data.articleFilterEnabled,ids:ids(data.articles||[])},topicFallbacks:data.topicFallbacks||{}},
-        evidence:{questions:{},study:Object.fromEntries((data.studyIds||[]).map(ch=>[ch,true])),studyPassages}};
+        evidence:{questions:{},currentChapters,study:Object.fromEntries((data.studyIds||[]).map(ch=>[ch,true])),studyPassages}};
       return {catalog,review,changes:[...changes,...HazzardChanged.legacy()],evidence:{currentChapters,study:{},questions},law:ids(data.law),articles:ids(data.articles||[]),examShares:data.examShares||{},examShareOrder:data.examShareOrder||[]};
     }).catch(error=>{window.HazzardEarlyFetch?.delete(window.HazzardHomeSummary);homeSummary=null;throw error;});
   }
@@ -123,7 +113,7 @@ window.HazzardStudyHome = (() => {
       HazzardMCQ.loadAliases()
     ]);
     if (ticket !== generation || element('desk').hidden) return;
-    const stores = HazzardStats.snapshot(), now = Date.now(), today = HazzardReview.day(now);
+    const stores = HazzardStats.snapshot();
     const hasCatalog = catalog.status === 'fulfilled' && aliases.status === 'fulfilled';
     let answered = null, total = 0;
     const pace=element('homeExamPace');
@@ -167,7 +157,6 @@ window.HazzardStudyHome = (() => {
       card.setAttribute('aria-label',['Reading progress',...completed].join(', '));
     }
     element('homeRetry').hidden = stores.review.ok && stores.log.ok && answered != null && !!reading;
-    watchDay(today, chapters, keys);
   }
 
   return {refresh, catalog, libraryStats, readingCounts, set readingSource(source){readingSource=source;},statsData:()=>summary().then(x=>({all:x.catalog,topics:x.review.topics,collections:x.review.collections,changes:x.changes})),reviewContext:()=>summary().then(x=>x.review)};

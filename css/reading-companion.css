@@ -1,4 +1,53 @@
 @media (min-width:1200px) {
+  :is(#readerScroll,#mcqViewport) {
+    --passage-trigger-width:11rem;
+  }
+  #readerScroll {
+    --companion-width:clamp(180px,var(--preferred-companion,min(21vw,340px)),35vw);
+    --column-inset:max(0px,calc((100% - var(--app-column)) / 2));
+    --column-start:var(--column-inset);
+    --column-end:var(--column-inset);
+  }
+  body.with-section-outline #readerScroll {
+    --column-start:max(var(--column-inset),calc(var(--reader-outline-width) + 8px));
+  }
+  #readerScroll:has(>.companion-slot>#chapterCompanion:not([hidden])) {
+    --column-end:max(var(--column-inset),calc(var(--companion-width) + 8px));
+  }
+  #readerScroll:has(>.companion-slot>#companionReopen:not([hidden])) {
+    --column-end:max(var(--column-inset),calc(var(--passage-trigger-width) + 8px));
+  }
+  /* A sticky slot keeps the passage beside the text, on the same scroll surface. */
+  .companion-slot:not([hidden]) {
+    position:sticky;z-index:3;block-size:0;inset-block-start:10px;pointer-events:none;
+  }
+  .companion-slot>:not([hidden]) {position:absolute;inset-block-start:0;pointer-events:auto}
+  #readerScroll>.companion-slot {
+    inset-block-start:calc(var(--reading-top-clearance,var(--active-header-height,48px)) + 10px);
+  }
+  #readerScroll>.companion-slot>#chapterCompanion {
+    inset-inline-end:calc(var(--column-end) + var(--app-gutter) - var(--companion-width) - 8px);
+  }
+  #readerScroll>.companion-slot>#companionReopen {
+    inset-inline-end:calc(var(--column-end) + var(--app-gutter) - var(--passage-trigger-width) - 8px);
+    max-inline-size:var(--passage-trigger-width);
+  }
+  #mcqViewport {
+    --companion-width:clamp(180px,var(--preferred-companion,min(21vw,340px)),35vw);
+    --column-inset:max(0px,calc((100% - var(--app-column)) / 2));
+  }
+  #mcqViewport:has(>.companion-slot>#chapterCompanion:not([hidden])) {
+    --column-end:calc(var(--column-inset) + var(--companion-width) + var(--app-gutter));
+  }
+  #mcqViewport:has(>.companion-slot>#companionReopen:not([hidden])) {
+    --column-end:calc(var(--column-inset) + var(--passage-trigger-width) + var(--app-gutter));
+  }
+  #mcqViewport>.companion-slot>:not([hidden]) {
+    inset-inline-end:calc(var(--column-inset) + var(--app-gutter));
+  }
+  #mcqViewport>.companion-slot>#companionReopen {
+    max-inline-size:var(--passage-trigger-width);
+  }
   #chapterHeader { min-height:52px; padding-inline:12px; gap:6px; }
   #chapterHeader button, #chapterHeader .chapter-switch button {
     min-height:48px; font-size:var(--type-control);

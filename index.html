@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-theme="light" data-text-size="small" style="--fs:1"><head>
+<html lang="en" data-theme="light" data-text-size="small"><head>
 <meta charset="utf-8">
 <meta name="theme-color" content="#f7f6f1">
 <script>
@@ -308,7 +308,7 @@ dialog button{min-block-size:var(--tap)}
 #readerTools{transform:translateY(calc(-52px * var(--fs,1)))}
 .reader-tools svg{inline-size:100%;block-size:100%}
 #markToggle.is-marking{background:var(--current-mark);border-color:var(--control);color:var(--hl-ink)}
-#readerViewport{position:fixed;inset-block-start:var(--vv-top,0px);inset-block-end:var(--vv-bottom-gap,0px);inset-inline-start:var(--vv-left,0px);inline-size:var(--vv-width,100%);display:flex;flex-direction:column;overflow:hidden}
+#readerViewport{position:fixed;inset-block-start:var(--vv-top,0px);inset-block-end:var(--reader-bottom);inset-inline-start:var(--vv-left,0px);inline-size:var(--vv-width,100%);display:flex;flex-direction:column;overflow:hidden}
 #readerScroll{flex:1;min-block-size:0;overflow:auto;overscroll-behavior-y:contain;scrollbar-width:none}
 #readerRecovery:not([hidden]){flex:none;max-block-size:45%;overflow:auto;margin-block-start:48px;padding:var(--s2) var(--gutter);background:var(--surface);border-bottom:1px solid var(--rule)}
 #readerNotice:has(+ #readerRecovery:not([hidden])){display:none}
@@ -431,7 +431,7 @@ input{inline-size:100%;min-block-size:var(--tap);border:var(--line) solid var(--
 /* v34: navigation stays outside the reading area, including when a sheet is open. */
 :root{--tabs-height:calc(52px + env(safe-area-inset-bottom));--tap:48px}
 body{padding-block-end:var(--tabs-height)}
-#readerViewport{inset-block-end:calc(var(--vv-bottom-gap,0px) + var(--tabs-height))}
+#readerViewport{--reader-bottom:calc(var(--vv-bottom-gap,0px) + var(--tabs-height))}
 #reader .opening-actions{display:none}
 #appTabs{position:fixed;z-index:20;inset-inline:0;bottom:var(--vv-bottom-gap,0px);height:calc(52px + env(safe-area-inset-bottom,0px));display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding:2px 6px max(2px,env(safe-area-inset-bottom));gap:4px;background:var(--surface);border-top:1px solid var(--rule);font-family:var(--ui)}
 #appTabs button{position:static;transform:none;inset:auto;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:48px;width:100%;height:auto;padding:2px;border:0;border-radius:10px;background:transparent;color:var(--muted);font:600 var(--type-label)/1.3 var(--ui)}
@@ -575,7 +575,7 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
 #examBar button{min-width:44px;padding:4px;border:0}
 .examining #reader{padding-top:112px}
 .pg.exam-current::before{background:var(--action-fill,var(--accent));color:var(--on-accent)}
-.keyboard-open #readerViewport,.keyboard-open.mark-bar-open #readerViewport{inset-block-end:var(--vv-bottom-gap,0px)}
+.keyboard-open #readerViewport,.keyboard-open.mark-bar-open #readerViewport{--reader-bottom:var(--vv-bottom-gap,0px)}
 .reading-copy .book-context{font-size:var(--body)}
 
 /* v39: phone navigation, compact self-grading and distinct exam pearls. */
@@ -809,7 +809,7 @@ window.HazzardBootFailure=error=>{
   }
 };
 </script>
-<template id="readerBoot"><script src="js/reader-app.js?release=v616" integrity="sha256-tfqFRDYsADRHutirWjilgi62m2Mj11C+Biul4aL65z0="></script></template>
+<template id="readerBoot"><script src="js/reader-app.js?release=v617" integrity="sha256-KyJGsxiQjciAj1GcCec+PTEDLEkLqDBbIKkcwGvkhUk="></script></template>
 <script>
 {
   const spec=document.querySelector('#readerBoot').content.firstElementChild;
@@ -915,15 +915,18 @@ window.HazzardBootFailure=error=>{
   <form class="settings-exam-date" novalidate><label for="examDateInput">Exam date</label><small id="examDatePurpose" class="exam-date-purpose">Sets your daily study pace.</small><input id="examDateInput" type="text" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="DD/MM/YYYY" aria-describedby="examDateNote examDatePurpose"><button type="button" id="examDateClear" class="quiet" hidden>Clear</button><p class="meta" id="examDateNote"></p><button type="submit" id="examDateSave" class="primary" hidden>Save</button></form>
 
 
-<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v616</small></section>
+<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v617</small></section>
 
 <p id="offlineReady" class="meta" role="status" hidden></p>
 
 </section><section data-pane="whatsNew" tabindex="0" data-title="What’s new" hidden><div id="whatsNewList" aria-live="polite"></div></section><section data-pane="contents" data-title="In this chapter" hidden><ul class="rows"></ul></section><section data-pane="practice" data-title="Practice" hidden>
 <h1 class="sr-only route-heading" tabindex="-1">Practice</h1>
 <a class="practice-due" data-review-link href="?chapter=bank&amp;review=1&amp;today=1"><strong><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1 1-1.1 1.8M12 17v.01"/></svg>Today<span aria-hidden="true"> · </span><span data-practice-due>Loading…</span></strong><span aria-hidden="true">›</span></a>
+<div class="practice-due practice-questions">
+  <a href="?chapter=bank&amp;browse=1"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 12h16M4 19h16"/></svg>Questions</a>
+  <a href="?chapter=bank&amp;startPractice=1" aria-label="Start answering questions">Start</a>
+</div>
 <a id="practiceSyllabus" class="practice-due" href="?practice=1&amp;panel=syllabus"><strong><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 12h16M4 19h16"/></svg>Required syllabus</strong><span aria-hidden="true">›</span></a>
-<a class="practice-due" href="?chapter=mock&amp;simulation=1" ><strong><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg>Past exams</strong><span aria-hidden="true">›</span></a>
 <a class="practice-due" href="?tab=flashcards&amp;order=due"><strong><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="7" width="13" height="10" rx="2"/><path d="M7.5 4h11a2 2 0 0 1 2 2v8"/></svg>Flashcards</strong><span aria-hidden="true">›</span></a>
 <a class="practice-due" href="?chapter=mock&amp;n=20" ><strong><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 7h9M18 7h1M5 17h1M10 17h9"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg>Create a test</strong><span aria-hidden="true">›</span></a>
 <a class="practice-due" id="openStatistics" href="?stats=1"><strong><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20h16M7 16v-5M12 16V8M17 16v-2"/></svg>Progress</strong><span aria-hidden="true">›</span></a>
