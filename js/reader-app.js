@@ -3844,7 +3844,7 @@ function resyncHighlights(persistOrder=true){
   clearPointBadges(copy);
   for(const u of unitMap.values())if(u.marked){u.marked=false;u.colour=null;for(const p of u.parts)delete p.dataset.savedUnit;paintUnit(u)}
   for(const id of [...rangeMarks.keys()])unwrapRange(id);
-  highlightLoadFailed=false;restoreHighlights(persistOrder);HazzardReading.expandFirst(copy);
+  highlightLoadFailed=false;restoreHighlights(persistOrder);
   if(Math.abs(readerScroll.scrollTop-prevY)>0.5)readerScroll.scrollTop=prevY;
   if(activeMark&&activeMark.kind!=='answer'){
     try{

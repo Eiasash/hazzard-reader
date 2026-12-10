@@ -90,3 +90,290 @@ Apply in adults aged ≥65 across ambulatory, acute, and institutional care (exc
 - **Scope & strength:** applies to adults **≥65** across ambulatory, acute, and institutional care (**excluding hospice/end-of-life**); each row pairs a recommendation (`Avoid`, `Use with caution`, `Reduce dose`, `Alternatives`, or `Removed`) with recommendation strength (`Strong`/`Weak`) and evidence quality.
 - **Five table sections inside this list:** general potentially inappropriate drugs (top rows), drug–disease/syndrome interactions (`Heart failure` through `Falls/fractures`), drugs to use with caution (`Dabigatran` to `TMP-SMX + RASi`), high-risk drug–drug interactions (`Opioids + benzodiazepines` to `Warfarin`), and kidney-function limits (`Nitrofurantoin` to `Apixaban`).
 - **Key 2023 exam shifts:** avoid starting **warfarin** and avoid long-term **rivaroxaban** (prefer apixaban); **apixaban** was **removed** from the kidney-function avoidance table; avoid **primary-prevention aspirin**, **all sulfonylureas**, **scheduled PPIs >8 wk**, **≥3 CNS-active drugs**, and **baclofen** at eGFR <60.
+**Memory hook:** **B-WARP** catches the big 2023 Beers shifts — **B**aclofen (<60), **W**arfarin (do not start), **A**pixaban (off renal ban, beats rivaroxaban), **R**educed **P**PIs (>8 weeks) and **P**rimary-prevention aspirin.
+- Avoid starting warfarin or long-term rivaroxaban for nonvalvular atrial fibrillation or venous thromboembolism; prefer apixaban.
+- Avoid all sulfonylureas first- or second-line, scheduled proton-pump inhibitors beyond 8 weeks without clear indication, and 3 or more central nervous system-active drugs.
+- Avoid baclofen at estimated glomerular filtration rate (eGFR) <60 mL/min/1.73 m² and nitrofurantoin at creatinine clearance <30 mL/min.
+
+**Exam trap:** Do not stop well-controlled warfarin just because it is on the Beers list — the recommendation is to avoid *initiating* warfarin when a suitable direct oral anticoagulant exists. Low-dose vaginal estrogen and doxepin ≤6 mg/day remain acceptable exceptions.
+
+<p class="section-sources">Sources: American Geriatrics Society 2023 Updated AGS Beers Criteria (J Am Geriatr Soc 2023;71:2052–2081, Tables 2–8)</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a542a3a627e208dabd1e6265,mcq-102e4ab82b9fd8d644e4dbbb,mcq-1003c2e78dcf195a31c9d5a2,mcq-2d928ababba95770cc9cd5c7,mcq-4641bad3c4f4169ea022ed51,mcq-13327a29535d18ffb684c32a,mcq-96e73d093ad671f5ad7ae40e,mcq-b7bab775e701c6dacdbdbbcc">Asked 8x · 2026, 2025, 2024, 2022, 2020</a></p>
+
+## VasCog-2-WSO 2025: vascular cognitive impairment and dementia
+
+Vascular dementia (VaD) is the second most common dementia, accounting for **15% to 20%** of cases. Cerebrovascular disease (CeVD) may contribute to decline in up to **75%** of all patients with dementia. The VasCog-2-WSO criteria (3-round international Delphi consensus, ≥75% agreement, 49–54 experts, endorsed by the World Stroke Organization) establish **vascular cognitive impairment and dementia (VCID)** as the overarching term across preclinical, mild (vaMCI), and dementia (VaD) levels.
+
+Diagnosing VCID is a two-step bedside sequence. First establish acquired mild cognitive impairment (MCI) or dementia across the six harmonized Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5) domains. Second prove **predominantly vascular etiology** using both clinical features (criterion A) and neuroimaging (criterion B), while checking biomarkers for coexisting Alzheimer disease (AD) or Lewy body pathology (criterion C).
+
+**What the exam asks:** Recognizing a patient who fulfills VaD criteria (attention and processing-speed decline plus ≥2 lacunes rather than a single non-strategic lacune) and diagnosing **mixed vascular + AD dementia** when focal signs and multiple lacunes coexist with positive AD biomarkers.
+
+### Severity levels, cognitive domains, and diagnostic thresholds
+
+**VasCog-2-WSO severity levels and cognitive cutoffs**
+
+| Category | Core requirement | Objective threshold & daily function |
+| --- | --- | --- |
+| **Preclinical / at-risk VCID** | Incidental significant CeVD on MRI (preferred) or CT meeting criterion B | No MCI or dementia and **no cognitive concern** from patient, informant, or clinician; supported by vascular risk factors |
+| **Vascular MCI (vaMCI)** | Concern of mild decline + modest objective deficit in ≥1 domain | **1 to 2 SD** below norms (**3rd–16th percentile**); **IADLs preserved** (may need extra effort or strategies) |
+| **Vascular dementia (VaD)** | Concern of substantial decline + clear objective deficit in ≥1 domain | **≥2 SD** below norms (**<3rd percentile**); deficits **interfere with independence** (at minimum IADLs such as finances or medications), independent of physical deficits |
+
+The six consensus cognitive domains mirror DSM-5 with two refinements: **attention and processing speed** (renamed from complex attention), **executive function**, **learning and memory**, **language**, **perceptual-motor function** (now subsuming praxis-gnosis-body schema), and **social cognition**. Attention/processing speed and executive function fail early in small vessel disease. When memory is impaired in VCID, it reflects **inefficient encoding and retrieval**, unlike impaired consolidation and rapid forgetting in AD.
+
+### Establishing predominantly vascular etiology and certainty
+
+**VasCog-2-WSO criteria for vascular etiology, certainty, and subtypes**
+
+| Element | Required criteria (both A and B needed for VCID) | Key operational thresholds & updates |
+| --- | --- | --- |
+| **Criterion A (clinical — A.1 or A.2)** | **A.1:** Onset temporally tied to ≥1 clinical stroke (abrupt onset, deficits persist **>3 months**; stepwise/fluctuating with multiple strokes) or stroke physical signs without known history; **A.2:** No stroke history — gradual subcortical decline led by **attention/processing speed** and/or **executive function** | **Removed** as diagnostic supportive criteria: gait disturbance and urinary frequency (too nonspecific); **kept** as supportive: personality/mood change, apathy, depression, emotional lability. **Major depression removed** from exclusions |
+| **Criterion B (MRI preferred or CT — ≥1 needed)** | **B.1:** Multiple infarcts or single extensive/strategically placed infarct (e.g., thalamus); **B.2:** **≥2 lacunes** outside brainstem (or 1 strategic lacune, or 1 lacune + extensive WMHs); **B.3:** Extensive confluent **white matter hyperintensities (WMHs)**; **B.4:** **≥2 intracerebral hemorrhages** (or 1 large, lobar, or strategic hemorrhage) | WMH threshold: overall **Fazekas 2 or 3** (periventricular Fazekas = 3 and/or deep Fazekas = 2 or 3). Adopt **STRIVE-2** standards. Microbleeds, cortical superficial siderosis, and cerebral amyloid angiopathy (Boston 2.0) are **supportive only**, insufficient alone |
+| **Criterion C (alternative or mixed etiology)** | Clinical signs of AD or Lewy body disease, absent/minimal vascular lesions, or positive neurodegenerative biomarkers | AD biomarkers: CSF/plasma **Aβ42:40**, **p-tau181**, **p-tau217**, amyloid PET, autosomal AD mutation, or **APOE ε4 homozygosity**. DLB biomarkers: **DAT imaging** or CSF **α-synuclein SAA**. Novel vascular plasma/retinal/imaging markers rejected (≥75% disagreement) |
+| **Certainty & subtypes** | **Probable VCID:** clinical criteria + neuroimaging **or** monogenic CeVD (**CADASIL**, CARASIL, HERNS, PADMAL, RVCL, COL4A1). **Possible VCID:** clinical criteria without imaging/genetic data | Subtypes simplified to **ischemic**, **hemorrhagic**, or **mixed hemorrhagic-ischemic** ("poststroke dementia" and "subcortical ischemic VaD" did not reach consensus). In **mixed dementia**, state which etiology is **clinically more salient** |
+
+**How to read the VasCog-2-WSO criteria**
+
+- **Two-part proof:** establish MCI (1–2 SD, IADLs intact) or dementia (≥2 SD, IADLs impaired) first, then require **both** clinical vascular pattern (A.1 stroke >3 months or A.2 subcortical attention/executive decline) **and** significant MRI/CT CeVD (B).
+- **Lacune and WMH counts:** need **≥2 non-brainstem lacunes** (1 suffices only if strategic or paired with extensive WMHs) or **Fazekas 2–3** confluent WMHs; microbleeds alone never satisfy criterion B.
+- **Mixed pathology rule:** positive AD biomarkers (e.g., CSF p-tau or APOE ε4 homozygosity) do **not** erase coexisting vascular lesions — diagnose **mixed VCID + AD** and name the more salient cause.
+
+**Memory hook:** **2 Lacunes, 3 Months, 2-3 Fazekas** — VasCog-2 counts the vascular proof.
+- **2** non-brainstem lacunes (or ≥2 hemorrhages) satisfy imaging criterion B; a single non-strategic lacune does not.
+- **3 months** of persistent poststroke deficits define temporal linkage (retained from VasCog-1).
+- **Fazekas 2–3** defines extensive confluent WMHs; gait, urinary urgency, and major depression are **out** of the core criteria.
+
+**Exam trap:** Major depression is **no longer** an exclusion criterion in VasCog-2-WSO, and urinary frequency or gait disturbance are **no longer** diagnostic criteria. Likewise, a single non-strategic lacune without IADL loss is neither VaD nor sufficient for criterion B, whereas multiple lacunes plus CSF tau positivity indicate **mixed vascular + AD dementia** rather than pure AD.
+
+<p class="section-sources">Sources: Sachdev et al., VasCog-2-WSO Criteria Consortium (JAMA Neurol 2025;82(11):1103–1112, pp. 1103–1109, Boxes 1–3, Table)</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5df16a1d0d61c7ad67f08df6,mcq-a27bfbe9359d6d1da40dbdc6">Asked 2x · 2026</a></p>
+
+## IWG 2024: Alzheimer disease as a clinical-biological construct
+
+The International Working Group (IWG) 2024 recommendation argues against defining Alzheimer disease (AD) by biomarkers alone in clinical practice. Most cognitively normal adults with positive amyloid biomarkers will **never develop dementia** in their lifetime. The IWG therefore defines AD as a **clinical-biological construct** requiring both a characteristic clinical phenotype and pathophysiological AD biomarkers.
+
+Why does this distinction matter on the ward? Labeling a healthy person with isolated amyloid positivity as having "Alzheimer disease" causes psychological and societal harm without proven preventive benefit. Instead, IWG splits cognitively normal biomarker-positive adults into two distinct groups: **asymptomatic at risk for AD** (the vast majority) and **presymptomatic AD** (a small near-deterministic minority).
+
+**What the exam asks:** Identifying who qualifies for **presymptomatic AD** under IWG 2024 (such as a cognitively normal adult with **Down syndrome** or autosomal dominant mutation) versus **asymptomatic at risk** (such as a cognitively normal adult with isolated CSF tau or amyloid positivity).
+
+### The 2024 IWG lexicon and AA 2024 comparison
+
+**IWG 2024 diagnostic categories and progression risk**
+
+| IWG category | Cognitive status | Required genetic / biomarker profile | Clinical meaning & progression risk |
+| --- | --- | --- | --- |
+| **Asymptomatic at risk for AD** | Cognitively normal | Brain amyloidosis alone (`A+`), or `A+` with tauopathy limited to **medial temporal lobe**, or positive **fluid p-tau** (`T1`) | Increased but non-deterministic lifetime risk; **do not label as AD**. Lifetime AD dementia risk for an amyloid-positive 65-year-old man is **21.9%** (1.7× amyloid-negative); only **17%** with isolated amyloid progressed to MCI over **6 years** |
+| **Presymptomatic AD** | Cognitively normal | Near-deterministic risk: (1) autosomal dominant **`APP`**, **`PSEN1`**, **`PSEN2`** (~100% lifetime risk); (2) **Down syndrome**; (3) **`APOE ε4` homozygosity + `SORL1`** loss of function; or (4) sporadic **amyloid PET+ with neocortical tau PET+** | Pathological process is active and near-term symptom onset is virtually inevitable; age and parental onset age help estimate clinical onset |
+| **Alzheimer disease (AD)** | Cognitively impaired (**prodromal/MCI** or **dementia**) | Specific clinical phenotype — **common:** hippocampal amnestic syndrome, logopenic aphasia, posterior cortical atrophy; **uncommon:** corticobasal, behavioral, or dysexecutive variants — **plus** positive CSF or PET AD biomarkers (plasma p-tau217 pending routine clinical approval) | Establishes clinical-biological AD diagnosis across prodromal (preserved function) and dementia (lost function) stages |
+
+**How IWG 2024 differs from Alzheimer's Association (AA) 2024**
+
+| Dimension | AA 2024 (Biological definition) | IWG 2024 (Clinical-biological construct) |
+| --- | --- | --- |
+| **Disease definition** | Purely biological; abnormal **Core 1** biomarker alone establishes AD | Requires **both** objective clinical phenotype and positive AD biomarkers |
+| **Biomarker+ cognitively normal person** | Can be diagnosed with AD (though clinical testing is discouraged outside research) | **Cannot** be diagnosed with AD (except strict **presymptomatic AD** profiles); labeled **at risk for AD** |
+| **Diagnostic disclosure** | Told they have AD | Told they are **at risk for AD** (motivates risk-factor reduction via Brain Health Services) |
+| **Phase 3 preventive trial endpoints** | Biomarkers could serve as primary endpoints; clinical efficacy may not be required | Biomarkers **cannot** be primary endpoints; **clinical efficacy must be demonstrated** |
+
+**How to read the IWG 2024 framework**
+
+- **Three-tier split:** symptomatic + biomarkers = **AD**; asymptomatic + near-deterministic genes or neocortical tau PET+ = **presymptomatic AD**; asymptomatic + amyloid alone, fluid p-tau, or medial temporal tau = **asymptomatic at risk**.
+- **Probabilistic amyloid cascade:** penetrance falls from autosomal dominant mutations (~100%) to `APOE ε4` carriers (intermediate) to noncarriers (lowest) because copathologies (vascular, Lewy bodies, TDP-43) and resilience modify expression.
+- **No routine screening:** IWG recommends **against** routine diagnostic biomarker testing in cognitively normal adults (including subjective cognitive decline) outside research or dedicated nondiagnostic risk-counseling pathways.
+
+**Memory hook:** **D-A-N** defines IWG **Presymptomatic AD** — **D**own syndrome, **A**utosomal dominant (`APP`/`PSEN1`/`PSEN2`, or `APOE4/4 + SORL1`), and **N**eocortical tau PET+ (with amyloid PET+).
+- Any other cognitively normal biomarker-positive person (isolated amyloid, positive CSF/plasma p-tau, or medial temporal tau only) is **asymptomatic at risk**, not AD.
+- **Clinical + Biological = IWG AD**; **Biomarker alone = At Risk**.
+
+**Exam trap:** A cognitively normal 72-year-old with positive CSF tau is **not** presymptomatic AD under IWG 2024 — fluid p-tau (`T1`) carries only modest progression risk (HR 1.08–1.31) and stays in **asymptomatic at risk**. Likewise, unstratified tau-PET positivity yields ~35% progression at 7 years; only **neocortical** tau-PET spread (with amyloid PET+) or deterministic genetics qualifies as presymptomatic AD.
+
+<p class="section-sources">Sources: Dubois et al., International Working Group (JAMA Neurol, Nov 1, 2024; doi:10.1001/jamaneurol.2024.3770, pp. E1–E5, Box, Table)</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-892f3ac99385c931f627310d">Asked 1x · 2026</a></p>
+
+## Alzheimer's Association 2024: revised criteria for AD diagnosis and staging
+
+The 2024 Alzheimer's Association (AA) Workgroup updates the 2018 AT(N) research framework to bridge research and clinical care in the era of anti-amyloid therapy and blood-based biomarkers (BBMs). Unlike IWG 2024, AA 2024 defines AD **biologically** as the presence of Alzheimer disease neuropathologic change (ADNPC) detected in vivo by an abnormal **Core 1** biomarker. However, the workgroup explicitly distinguishes **can** from **should**: AD *can* be diagnosed biologically in asymptomatic people, yet diagnostic testing is **not recommended** in cognitively unimpaired individuals outside research.
+
+Three structural changes drive every exam question from this paper. First, **T** is split into early-changing soluble **T1** (Core 1) and late-changing aggregated **T2** (Core 2). Second, **Core 1** alone diagnoses AD (requiring ≥90% accuracy against autopsy or amyloid PET), while **Core 2** stages biological severity (**A–D**). Third, clinical severity is staged independently from **Stage 0 to Stage 6** and combined into an integrated matrix (**1A to 4–6D**), plus expanded non-core categories **N, I, V, S**.
+
+**What the exam asks:** Identifying which biomarker defines **Core 1** pathology (**plasma p-tau217**, NOT tau PET, MRI atrophy, or NfL) and assigning the exact **numeric clinical stage** (especially **Stage 2 transitional decline** — 1–3 year subjective complaints persistent ≥6 months with intact daily function).
+
+### Biomarker classification: Core 1, Core 2, and NIVS
+
+**AA 2024 biomarker categories and intended uses (Tables 1–2)**
+
+| Category | Pathway | Fluid analytes / diagnostic assays | Imaging | Intended clinical role |
+| --- | --- | --- | --- | --- |
+| **Core 1 (early)** | **A** (Aβ plaques) & **T1** (early secreted p-tau) | **CSF hybrid ratios:** `Aβ42/40`, `p-tau181/Aβ42`, `t-tau/Aβ42`. **Plasma:** accurate **`p-tau217`** or `%p-tau217` (≥**90%** accuracy vs amyloid PET/autopsy) | **Amyloid PET** (visual read sens 96%, spec 100%) | **Sufficient to diagnose AD** (95% of symptomatic and 74%–87% of asymptomatic moderate/frequent plaque cases already have Braak III–VI intermediate/high ADNPC) and establishes biological **Stage A or higher** |
+| **Core 2 (late)** | **T2** (aggregated AD tau tangles) | CSF/plasma `MTBR-tau243`, `p-tau205`, CSF non-phosphorylated mid-region tau fragments (conceptual) | **Tau PET** | **Not** standalone diagnostic to rule out AD; combined with Core 1 to **stage biological severity (A–D)**, estimate prognosis, and gauge AD contribution to symptoms |
+| **Non-specific AD processes** | **N** (neuropil injury) & **I** (inflammation) | **N:** CSF/plasma **NfL** (total tau removed from N). **I:** plasma/CSF **GFAP** (astrocytic reactivity) | **N:** Anatomic MRI atrophy, FDG PET | Prognosis and copathology detection (**T2−N+ mismatch** suggests non-AD copathology such as **LATE**) |
+| **Non-AD copathologies** | **V** (vascular) & **S** (α-synuclein) | **S:** CSF **α-synuclein seed amplification assay (αSyn-SAA)** | **V:** Infarcts on MRI/CT, WMHs (also CAA microbleeds/siderosis raise ARIA risk) | Identify mixed pathology (the rule in older adults); `A−T2+` corresponds to **primary age-related tauopathy (PART)**, not AD |
+
+### Biological staging (A–D) and numeric clinical staging (0–6)
+
+**AA 2024 biological staging by PET (Tables 3–4) and progression hazard**
+
+| Biological stage | PET pattern (`AT2`) | Fluid staging (conceptual, Table 5) | Progression HR (unimpaired → dementia vs `A−T2−`) |
+| --- | --- | --- | --- |
+| **Stage A (initial)** | Amyloid PET+ only (`A+T2−`) | Core 1 fluid assays (`Aβ42/40`, `p-tau181/Aβ42`, `t-tau/Aβ42`, plasma `p-tau217`) | **HR 1.5** |
+| **Stage B (early)** | Amyloid PET+ + **medial temporal** tau PET (`A+T2MTL+`) | `p-tau205` (conceptual) | **HR 5.6** |
+| **Stage C (intermediate)** | Amyloid PET+ + **moderate neocortical** tau PET (`A+T2MOD+`) | `MTBR-tau243` (conceptual) | **HR 39.9** (stages C and D combined) |
+| **Stage D (advanced)** | Amyloid PET+ + **high neocortical** tau PET (`A+T2HIGH+`) | Non-phosphorylated tau fragments (conceptual) | **HR 39.9** (stages C and D combined) |
+
+**AA 2024 numeric clinical staging (Table 6)**
+
+| Clinical stage | Label & syndromic equivalent | Key defining features |
+| --- | --- | --- |
+| **Stage 0** | Asymptomatic, deterministic gene (new in 2024) | Autosomal dominant AD or **Down syndrome** (95% lifetime dementia risk, mean onset mid-50s) with **normal biomarkers** and no clinical change |
+| **Stage 1** | Asymptomatic, biomarker evidence only | Core 1 biomarker abnormal; objective cognitive tests normal; no recent decline or new symptoms |
+| **Stage 2** | **Transitional decline** (subtle/subjective) | Decline from baseline within past **1–3 years**, persistent **≥6 months** (subtle longitudinal decline still within normal range, subjective cognitive decline, or recent mood/anxiety/motivation change); **fully independent with no or minimal functional impact** |
+| **Stage 3** | Cognitive impairment with early functional impact (~MCI) | **Abnormal** objective cognitive test performance + decline from baseline; **independent** overall, though complex ADLs take more time or are less efficient |
+| **Stage 4** | Dementia with **mild** functional impairment | Progressive cognitive decline + **mild IADL impairment**; **basic ADLs independent** |
+| **Stage 5** | Dementia with **moderate** functional impairment | Progressive cognitive decline + **moderate basic ADL** assistance needed |
+| **Stage 6** | Dementia with **severe** functional impairment | **Complete dependence** for basic ADLs |
+
+**How to read the AA 2024 integrated matrix (Table 7)**
+
+- **Numbers = clinical (0–6), letters = biological (A–D):** expected trajectory runs along the diagonal (`1A → 2B → 3C → 4–6D`).
+- **Off-diagonal interpretation:** clinical stage **worse** than biological stage (above diagonal, e.g., `4A` with `A+T2−N+`) signals **copathology** (such as LATE or vascular disease); clinical stage **better** than biological stage (below diagonal, e.g., `1D`) signals high **cognitive reserve/resilience**.
+- **Assay pitfalls:** plasma `Aβ42/40` has only a **10%–15%** fold difference (vs **~50%** in CSF), so **plasma p-tau217** outperforms other plasma assays; **impaired renal function**, head trauma, and cardiac arrest can confound plasma p-tau; after anti-amyloid therapy converts `A+` to `A−`, the patient is in **Treatment-Related Amyloid Clearance (TRAC)** — underlying AD is not cured and natural-history staging no longer applies.
+
+**Memory hook:** **Core 1 = Come in (Diagnose), Core 2 = Count severity (Stage A–D); 0-Gene, 1-Silent, 2-Subtle, 3-MCI, 4-IADL, 5-BADL, 6-Complete.**
+- **Core 1** = Amyloid PET, CSF ratios, and plasma **`p-tau217`** (≥90% accuracy). **Core 2** = **Tau PET** and late fluid tau (`MTBR-tau243`).
+- **`APOE ε4`** is a **risk allele** (and ARIA risk predictor for anti-amyloid therapy), **never** a diagnostic biomarker or Stage 0.
+
+**Exam trap:** Three classic traps appear on exams: (1) **Tau PET** is **Core 2**, NOT Core 1, while **NfL** and **MRI atrophy** are **N** (non-specific), NOT Core; (2) **`APOE ε4`** does NOT place someone in Stage 0 (only deterministic ADAD or Down syndrome does); and (3) a patient with 1–3 years of memory complaints who still drives, manages medications, and volunteers with intact daily function fits **Stage 2 transitional decline** (not Stage 1, which has no symptoms, and not Stage 4, which requires IADL impairment).
+
+<p class="section-sources">Sources: Jack et al., Alzheimer's Association Workgroup (Alzheimers Dement 2024;20:5143–5169, pp. 5144–5161, Boxes 1–4, Tables 1–7)</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-50913261c9d08f2875dc46ce,mcq-a1dae018a6c6f55cc5b317e8">Asked 2x · 2026</a></p>
+
+## Dementia prevention and treatment: JAMA Internal Medicine 2024
+
+Reuben, Kremen, and Maust (2024) synthesize dementia epidemiology, modifiable risk-factor prevention, disease-directed pharmacotherapy, and management of behavioral and psychological symptoms of dementia (BPSD). Dementia affects **3%** of adults aged 65–70, **10%** of adults ≥65, and **35%** of adults ≥90, with >55 million affected worldwide and ~10 million new cases yearly. AD accounts for **60%–80%** of cases (>50% of diagnosed AD is **mixed dementia**), vascular dementia ~5%–10%, Lewy body disease ~5%, and frontotemporal degeneration 3% (onset ≥65) vs 10% (onset <65). Caregiver burden is substantial: up to **40%** report depressive symptoms and **30%** regularly feel completely overwhelmed.
+
+The central clinical lesson is calibrated realism across all three pillars. **Prevention:** 12 modifiable risk factors account for ~**40%** (39.7%) of dementia risk, yet **no randomized clinical trial (RCT) conclusively proves** that modifying any single factor prevents dementia. **Cognition:** cholinesterase inhibitors, memantine, and early-AD anti-amyloid antibodies offer modest benefits that must be weighed against side effects and ARIA. **BPSD:** nonpharmacologic caregiver-focused care (DICE) is first-line, while most psychotropics have minimal efficacy and increase falls, cognitive decline, and mortality.
+
+**What the exam asks:** Knowing the exact prevention bottom line — **~40% of dementia risk** is attributable to 12 modifiable risk factors, yet **no single intervention** (including intensive BP <120 mm Hg, 3-year MIND diet, or overall-cohort hearing aids) has conclusive RCT proof of preventing dementia.
+
+### Prevention: modifiable risk factors and trial evidence
+
+**Modifiable dementia risk factors and clinical trial reality (Tables 1–2)**
+
+| Risk factor or intervention | Lancet 2020 RR / attributable % | Trial & review evidence in Reuben 2024 |
+| --- | --- | --- |
+| **All 12 modifiable risk factors** | **39.7%** total; **no single RR >1.9** | **No conclusive RCT proof** that any single intervention prevents dementia; address risk factors for overall health benefits |
+| **Hearing loss** (largest single share) | RR **1.9** · **8.2%** attributable | Observational meta-analysis: **19%** lower cognitive decline with hearing aids/cochlear implants; **ACHIEVE RCT**: **no effect** on 3-year cognition in overall cohort |
+| **Less education / cognitive training** | RR **1.6** · **7.1%** attributable | Childhood/adolescent education matters most; computerized cognitive training improves **only trained tasks**, not global cognition |
+| **Smoking / alcohol (>21 units/wk)** | Smoking RR **1.6** (**5.2%**); alcohol RR **1.2** (**0.8%**) | Smoking cessation linked to lower dementia over 8 years (observational); heavy alcohol increases risk, light-to-moderate evidence mixed |
+| **Depression / social isolation / inactivity** | Depression RR **1.9** (**3.9%**); isolation RR **1.6** (**3.5%**); inactivity RR **1.4** (**1.6%**) | Antidepressants improve psychomotor speed/delayed recall (no RCT for dementia prevention); social RCTs (n=586) small test gains; multicomponent exercise with strength training improved cognition in RCT (especially MCI) |
+| **Hypertension / statins / aspirin** | HTN RR **1.6** (**1.9%**) | **SPRINT MIND (<120 vs <140 mm Hg):** **17%** reduction in probable dementia was **not statistically significant** (secondary MCI and MCI+dementia reductions were significant). **Statins** (Cochrane) and **aspirin** (ASPREE RCT): **no effect** |
+| **Diet, obesity, diabetes, TBI, pollution, delirium** | TBI **3.4%**, air pollution **2.3%**, diabetes **1.1%**, obesity **0.7%** | **MIND diet 3-yr RCT:** **no effect** on cognition or MRI vs mild caloric-restriction control. **Intensive diabetes control** (5-yr Cochrane): **no effect**; metformin mixed. **Delirium prevention** (~50% preventable): simulation estimates **6 fewer dementia cases per 1,000 patients** |
+| **Multifactorial trials (FINGER, SMARRT)** | — | **FINGER** (2 yr: diet, exercise, cognitive training, CV control) and **SMARRT** (personalized) **improved cognitive scores**, though follow-up was too short to prove dementia prevention |
+
+### Disease-directed drugs and BPSD management
+
+**Pharmacologic treatments for AD, non-AD dementias, and BPSD (Tables 3–4)**
+
+| Drug class / agent | Indication & efficacy | Key adverse effects & precautions |
+| --- | --- | --- |
+| **Cholinesterase inhibitors (CIs):** donepezil, rivastigmine, galantamine | Donepezil & rivastigmine: **mild–severe AD**; galantamine: **mild–moderate AD**. Modest persistent cognitive benefit, lower mortality, delayed institutionalization. **Non-AD:** rivastigmine approved for **PDD**; CIs used for **DLB** (and off-label VaD, TBI); **not recommended in FTD** | GI upset, nausea, vomiting, diarrhea, vivid dreams, weight loss, **bradycardia, syncope**, GI bleeding/peptic ulcer (donepezil), contact dermatitis (patch) |
+| **NMDA antagonist:** memantine | **Moderate–severe AD**; prolongs time to institutionalization and reduces caregiver burden; small possible benefit in DLB/VaD/PDD; **not recommended in FTD** | Dizziness, confusion, anxiety, blood pressure changes, diarrhea, agitation |
+| **Anti-amyloid monoclonal antibodies:** lecanemab, donanemab (aducanumab withdrawn Nov 2024) | **MCI or mild AD only** (require elevated brain amyloid, baseline MRI, **APOE ε4** testing). Slow decline by **27%–40%** (~**5 months**); **not tested in mixed dementia**. Exclude **≥1 macrohemorrhage** or **>4 microhemorrhages** | **ARIA-E** (edema) and **ARIA-H** (hemorrhage/siderosis): ~**70% asymptomatic**, highest risk in **APOE ε4 homozygotes** and first **4–5 months**. Surveillance MRI before **5th, 7th, and 14th** doses (lecanemab; 12th aducanumab). Infusions q2wk up to 18 mo (lecanemab) or monthly up to 12 mo (donanemab) |
+| **BPSD — first-line & medication cleanup** | **DICE** (Describe, Investigate, Create, Evaluate) + caregiver training/psychoeducation/activity tailoring have strongest evidence. Before adding a new drug, **deprescribe ineffective BPSD psychotropics** while **continuing CIs/memantine** | Even "safe" SSRIs (e.g., sertraline) can trigger GI distress or akathisia presenting as agitation |
+| **BPSD — targeted pharmacotherapy (last resort)** | **Risperidone** (modest efficacy, first pharmacologic option for dangerous aggression/psychosis); **brexpiprazole** (AD agitation, same mortality risk); **pimavanserin** (5-HT2A inverse agonist, PD psychosis only, not AD psychosis); **citalopram** (agitation); **methylphenidate** (apathy) | **Quetiapine** is most prescribed yet has **least efficacy evidence** for BPSD. **Antidepressants** lack efficacy for depression in dementia (Cochrane) or apathy. **Valproic acid**, carbamazepine, and trazodone are **ineffective** for agitation (Cochrane recommends against valproate) |
+
+**How to read Reuben 2024**
+
+- **Observational vs RCT gap:** observational studies make hearing aids, MIND diet, and BP control look protective, but **RCTs** for single interventions have not conclusively prevented dementia — counsel patients honestly while still treating modifiable risks for general health.
+- **Anti-amyloid eligibility gate:** confirm early stage (MCI or mild AD), elevated brain amyloid, APOE ε4 genotype, and baseline MRI (**no macrohemorrhage, ≤4 microhemorrhages**); monitor closely for ARIA in the first **4–5 months**.
+- **BPSD deprescribing rule:** if severe BPSD persists on psychotropics, do a medication cleanup first (taper ineffective BPSD drugs, keep CIs/memantine) and avoid valproic acid and reflex quetiapine.
+
+**Memory hook:** **40% Known, 0% Proven Alone; Clean Up BPSD Before You Add.**
+- **39.7% (~40%)** attributable to 12 modifiable risk factors (top two: **hearing loss 8.2%**, **less education 7.1%**), **no single RR >1.9**, **no conclusive single-factor RCT**.
+- **CIs + memantine** stay on during a BPSD medication cleanup; **valproate** and **antidepressants for dementia depression** fail Cochrane reviews.
+
+**Exam trap:** Do not pick "SPRINT MIND significantly prevented dementia," "MIND diet RCT prevented dementia at 3 years," or "hearing aids unequivocally prevented 3-year cognitive decline" — all three failed their primary dementia/overall-cohort RCT endpoints. Also remember **CIs and memantine are NOT recommended in frontotemporal dementia (FTD)**, and **valproic acid** is recommended *against* for BPSD despite frequent long-term care prescribing.
+
+<p class="section-sources">Sources: Reuben, Kremen, &amp; Maust (JAMA Intern Med, Mar 4, 2024; doi:10.1001/jamainternmed.2023.8522, pp. E1–E7, Figure, Tables 1–4)</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-26ba0a6e4969ec4edfbd0987">Asked 1x · 2026</a></p>
+
+## Age-related hearing loss: New England Journal of Medicine 2024
+
+Age-related hearing loss (presbycusis) is a gradual, bilateral, symmetric sensorineural decline driven by progressive, irreversible loss of **non-regenerating cochlear sensory hair cells**, affecting **higher frequencies first**. Prevalence nearly doubles every decade, affecting **more than two-thirds of adults aged ≥60**. Strongest risk factors are older age, **lighter skin color** (less protective cochlear melanin), male sex, and noise exposure, plus microvascular risks (diabetes, smoking, hypertension). The Lancet Commission (2020) ranked hearing loss the single largest modifiable risk factor for dementia (**8%** of cases), hypothesized to act via increased **cognitive load**, **brain atrophy**, and **social isolation**.
+
+Clinically, mild hearing loss is often blamed by the patient on others "mumbling" or background noise, while family notices first. Evaluation tests four speech-perception components — **incoming speech signal**, **conductive hearing**, **sensorineural hearing**, and **central auditory processing** — and rules out readily treatable conductive causes (cerumen impaction, otitis media) or ENT red flags. Because no restorative therapy exists, care centers on hearing protection, face-to-face communication strategies, hearing aids, and **cochlear implants** when hearing aids fail at higher severity.
+
+**What the exam asks:** Recognizing the exact **cochlear implant referral threshold** — bilateral sensorineural hearing loss with **PTA4 ≥60 dB** (e.g., 70 dB) and persistent difficulty understanding speech despite well-fitted hearing aids warrants **referral for cochlear implant evaluation**, not merely increasing amplification.
+
+### Evaluation, WHO PTA4 grading, and management ladder
+
+**WHO four-frequency pure tone average (PTA4: 500, 1000, 2000, 4000 Hz) in the better ear (Table 2 & Figure 2)**
+
+| PTA4 (better ear) | WHO severity grade | Typical speech experience (quiet vs noise) | Primary strategies & technologies |
+| --- | --- | --- | --- |
+| **<20 dB** | Normal hearing | No problem in quiet; minimal/none in noise | Hearing protection; face-to-face strategies as needed |
+| **20 to <35 dB** | Mild hearing loss | Fine in quiet; **may struggle in background noise** | Communication strategies (arm's length, reduce reverberation, internet calls, captions); **self-fit / over-the-counter (OTC) hearing aids** (10–60 dB) or prescription hearing aids (20–90 dB) |
+| **35 to <50 dB** | Moderate hearing loss | May struggle in quiet; difficulty in conversation in noise | Communication strategies + OTC (≤60 dB, covers **90%–95%** of adults with hearing loss) or prescription hearing aids |
+| **50 to <65 dB** | Moderately severe | Struggles in quiet, hears raised voice; misses most speech in noise | Prescription hearing aids (higher output, audiologist fitting); consider **cochlear implant evaluation from ≥60 dB** if hearing aids give insufficient speech clarity |
+| **65 to <80 dB** | Severe hearing loss | Does not hear most conversational speech; struggles even with raised voices | Prescription hearing aids; **refer for cochlear implant evaluation** (PTA4 **≥60 dB** in ≥1 ear with inadequate hearing-aid benefit) |
+| **80 to <95 dB / ≥95 dB** | Profound / complete | Extreme difficulty with raised voices / cannot hear speech or environmental sounds | **Cochlear implant** (~**2-hour** outpatient surgery directly stimulating cochlear nerve; **6–12 months** to adapt) |
+
+**Key clinical actions and trial evidence in Lin 2024**
+
+| Clinical topic | Evidence & actionable detail |
+| --- | --- |
+| **Red flags requiring ENT referral** | Ear drainage, abnormal otoscopy, unremitting tinnitus, vertigo, **fluctuating or asymmetric hearing**, or **sudden sensorineural hearing loss (SSNHL)** without conductive cause |
+| **Sudden sensorineural hearing loss** | Acute, painless, unilateral near-complete loss (annual incidence **1 in 10,000**, mostly age ≥40); refer **urgently — ideally within 3 days** — because early **glucocorticoids** improve recovery |
+| **Bedside tests vs audiometry** | Whispered-voice and finger-rub tests have widely varying sensitivity/specificity; confirm with calibrated audiometry (**125–8000 Hz**; bone conduction + speech understanding) or validated smartphone PTA4 self-test ("hearing number") |
+| **ACHIEVE RCT (ages 70–84, 3-year follow-up)** | Hearing intervention (aids + audiologic support) vs health education: **primary total-cohort analysis showed no cognitive benefit at 3 years**; prespecified sensitivity analysis in **high-risk older adults** showed a **48% reduction in 3-year global cognitive decline** (**−0.211 vs −0.402 SD units**), with no effect in low-risk healthy volunteers |
+| **Hearing aid & cochlear implant benefits** | Cochrane review: hearing aids improve hearing-specific and general quality of life (directional microphones and digital processing raise signal-to-noise ratio in noise). Cochlear implants often yield major speech-understanding gains after **6–12 months** adaptation |
+
+**How to read Lin 2024 (NEJM)**
+
+- **Match PTA4 to the device:** communication strategies apply at **any level**; OTC/self-fit hearing aids target **≤60 dB** (90%–95% of cases); prescription hearing aids span **20–90 dB**; **cochlear implants** apply at **PTA4 ≥60 dB** when hearing aids no longer give sufficient speech understanding.
+- **Urgent vs routine:** bilateral gradual high-frequency loss needs otoscopy and audiometry; **sudden unilateral painless loss** is an ENT emergency (**≤3 days** for steroids).
+- **ACHIEVE nuance:** do not claim hearing aids prevented cognitive decline in *all* older adults — overall 3-year result was null, while the **high-risk subgroup** had a **48% reduction**.
+
+**Memory hook:** **3 Days for Sudden, 60 dB for Cochlear, 48% in High-Risk ACHIEVE.**
+- **≤3 days:** urgent ENT referral for sudden unilateral sensorineural hearing loss (glucocorticoids).
+- **≥60 dB PTA4** (500–4000 Hz) + poor speech clarity despite good hearing aids → **cochlear implant** (~2-hour surgery, 6–12 months adaptation).
+- **48% slower 3-year cognitive decline** in the **high-risk** ACHIEVE subgroup (total cohort null).
+
+**Exam trap:** When a patient with severe bilateral sensorineural hearing loss (**PTA4 ≥60 dB**, such as 70 dB) still cannot understand speech in quiet despite **well-fitted** hearing aids, do **not** merely increase volume or swap hearing aids — cochlear hair-cell distortion cannot be fixed by extra amplification alone, so refer for **cochlear implant evaluation**. Also remember **whispered-voice/finger-rub** tests have poor consistency and do not exclude presbycusis.
+
+<p class="section-sources">Sources: Lin, Age-Related Hearing Loss (N Engl J Med 2024;390:1505–1512, pp. 1505–1512, Tables 1–2, Figures 1–2)</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4c92ab23f4ca6e471480cf69">Asked 1x · 2026</a></p>
+
+## Key numbers
+
+| Measure or rule | Value / threshold | Source / Asked |
+| --- | --- | --- |
+| **Beers 2023 cutoffs** | Adults **≥65** (not hospice); PPI >**8 wk**; digoxin >**0.125 mg/day**; doxepin >**6 mg/day**; **≥3** CNS drugs; baclofen eGFR **<60**; nitrofurantoin CrCl **<30**; apixaban **removed** from renal ban | Beers 2023, Tables 2–8 · 2026, 2025, 2024, 2022, 2020 |
+| **VasCog-2-WSO thresholds** | VaD **15%–20%** of dementia (CeVD up to **75%**); vaMCI **1–2 SD** (3rd–16th pct), VaD **≥2 SD** (<3rd pct); poststroke **>3 mo**; **≥2** non-brainstem lacunes; **Fazekas 2–3** WMHs; ≥**75%** Delphi consensus | JAMA Neurol 2025, pp. 1103–1108 · 2026 |
+| **IWG 2024 progression risk** | Amyloid+ 65-yr man lifetime AD risk **21.9%** (1.7×); isolated amyloid → MCI **17%** at **6 yr**; fluid p-tau HR **1.08–1.31**; unstratified tau PET **35%** at **7 yr** | JAMA Neurol 2024, p. E3 · 2026 |
+| **AA 2024 diagnostic & staging thresholds** | Core 1 accuracy **≥90%** (plasma **p-tau217**); Stage 2 decline **1–3 yr**, persistent **≥6 mo**, fully independent; PET progression HR **1.5** (A), **5.6** (B), **39.9** (C/D); DS lifetime dementia **95%** | Alzheimers Dement 2024, pp. 5148–5157 · 2026 |
+| **Reuben 2024 prevention & therapy** | 12 risk factors = **39.7%** (~40%, top: hearing **8.2%**, education **7.1%**; no RR >**1.9**); SPRINT MIND **17%** dementia reduction (NS); anti-amyloid slows **27%–40%** (~**5 mo**), **70%** ARIA asymptomatic, exclude ≥**1** macro- or **>4** microhemorrhages | JAMA Intern Med 2024, pp. E2–E6 · 2026 |
+| **NEJM 2024 hearing loss** | **>2/3** of adults ≥60 affected; **8%** dementia risk; SSNHL urgent ENT **≤3 days** (1/10,000/yr); WHO PTA4 (500–4000 Hz): normal **<20**, mild **20–<35**, mod **35–<50**, mod-sev **50–<65**, sev **65–<80**, prof **80–<95**, complete **≥95 dB**; OTC **≤60 dB** (90%–95%); cochlear implant **≥60 dB** (~**2 h** surgery, **6–12 mo** adapt); ACHIEVE high-risk **−48%** 3-yr decline (overall null) | N Engl J Med 2024, pp. 1505–1511 · 2026 |
+
+## Test yourself
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-a542a3a627e208dabd1e6265"><span>June 2026 Q10</span> Beers 2023 potentially inappropriate medication selection</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-102e4ab82b9fd8d644e4dbbb"><span>June 2026 Q30</span> Beers 2023 anticoagulation / cardiovascular medication risk</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-1003c2e78dcf195a31c9d5a2"><span>June 2026 Q76</span> Beers 2023 deprescribing and safer alternatives</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-2d928ababba95770cc9cd5c7"><span>June 2025 Q84</span> Beers 2023 Table 2 medication avoidance</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5df16a1d0d61c7ad67f08df6"><span>June 2026 Q56</span> VasCog-2-WSO diagnostic criteria for vascular dementia</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-a27bfbe9359d6d1da40dbdc6"><span>June 2026 Q65</span> VasCog-2-WSO mixed vascular and Alzheimer dementia</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-892f3ac99385c931f627310d"><span>June 2026 Q43</span> IWG 2024 definition of presymptomatic Alzheimer disease</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-50913261c9d08f2875dc46ce"><span>June 2026 Q23</span> AA 2024 Core 1 Alzheimer biomarker (plasma p-tau217)</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-a1dae018a6c6f55cc5b317e8"><span>June 2026 Q73</span> AA 2024 numeric clinical staging (Stage 2 transitional decline)</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-26ba0a6e4969ec4edfbd0987"><span>June 2026 Q16</span> Reuben 2024 dementia prevention evidence and RCT limits</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-4c92ab23f4ca6e471480cf69"><span>June 2026 Q39</span> NEJM 2024 cochlear implant referral at PTA4 70 dB</a></p>
