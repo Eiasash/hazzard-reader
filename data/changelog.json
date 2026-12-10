@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v604",
+      "date": "2026-12-10",
+      "changes": [
+        "Required articles: five more articles; Israeli law and MoH items all covered"
+      ]
+    },
+    {
       "version": "v603",
       "date": "2026-12-10",
       "changes": [
