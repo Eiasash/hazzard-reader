@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v603",
+      "date": "2026-12-10",
+      "changes": [
+        "Fixed an error after highlighting that could lose your scroll place"
+      ]
+    },
+    {
       "version": "v602",
       "date": "2026-12-10",
       "changes": [
