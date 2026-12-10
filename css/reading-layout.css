@@ -24,7 +24,7 @@ body #chapterHeader.study-header .chapter-switch,#reader #copy .reading-switch {
 }
 :is(#copy,#cramBody,#revisionCards) .reading-plain {font-weight:400}
 :is(#copy,#cramBody,#revisionCards) .reading-section-footer {display:flex;flex-wrap:wrap;align-items:center;gap:.3em 1em;margin:.5em 0 1em;max-width:72ch}
-#copy .reading-section-footer:has(>.reading-asked):not(:has(>.reading-sources:not([hidden]))) {margin-block:0}
+#copy .reading-section-footer:not(:has(>.reading-sources:not([hidden]))) {margin-block:0}
 :is(#copy,#cramBody,#revisionCards) .reading-sources {display:inline;margin:0;color:var(--muted);font:400 var(--type-small)/1.6 var(--ui);overflow-wrap:anywhere}
 :is(#copy,#cramBody,#revisionCards) .reading-sources :is(a,span) {display:inline;font:inherit;vertical-align:baseline}
 :is(#copy,#cramBody,#revisionCards) .reading-sources a.source-item {color:var(--accent);text-decoration:underline;text-underline-offset:.15em}
@@ -105,8 +105,14 @@ body #reader .reading-end-actions .reading-toggle {margin:0;min-width:0;white-sp
 #copy [dir=rtl] > :is(ul,ol) {padding-inline-start:1.5em}
 
 #copy pre:has(>code:is(.language-flow,.language-chart)) {max-inline-size:100%;overflow-x:auto}
-.study-diagram {padding:.6em;border:1px solid var(--rule);border-radius:8px;background:var(--surface)}
-.study-diagram svg {display:block;width:100%;max-width:35rem;margin:auto;cursor:zoom-in;touch-action:manipulation}
+#copy figure.study-diagram {
+  width:fit-content;max-inline-size:100%;box-sizing:border-box;margin-inline:auto;
+  padding:.6em;border:1px solid var(--rule);border-radius:8px;background:var(--surface);
+}
+.study-diagram svg {
+  display:block;width:calc(22 * var(--type-body));max-inline-size:100%;height:auto;margin:auto;
+  cursor:zoom-in;touch-action:manipulation;
+}
 .study-diagram small {display:block;color:var(--muted);font:400 var(--type-small)/1.4 var(--ui)}
 :is(.study-diagram,#imageZoom) svg text {fill:var(--ink);font:16px var(--ui)}
 :is(.study-diagram,#imageZoom) .diagram-box{fill:var(--soft);stroke:var(--rule)}

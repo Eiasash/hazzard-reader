@@ -4,7 +4,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     EXCLUDED_NOTE,FLAGS_KEY,GENERATED_FLAGS_KEY,KEY,LOG_KEY,PAPER_KEY,PLACE_KEY,SAVED_KEY,
     SYSTEM_KEY,VIEW_KEY,answerOverview,appendLog,bad,badItems,badStatus,changeSetting,
     chapterLabel,choicesOf,clearFailedErrorNote,crossHint,crossouts,currentAnswers,currentId,defaultSettings,
-    dockActions,drillTier,emptyLog,escape,excluded,explanationHTML,explanationReviewHTML,failedNotes,
+    mountQuestionControls,drillTier,emptyLog,escape,excluded,explanationHTML,explanationReviewHTML,failedNotes,
     generated,generatedFlags,includeStandout,isAnnulledOfficial,isSaved,json,loadAliases,logAction,
     matchesLevel,matchesYear,membership,mergeLog,mergePaperAnswers,mergeStore,migrateSaved,newSeed,
     normalizeSource,onePerDecision,openPreview,optionOrder,persistedAnswer,plainText,practiceURL,preload,
@@ -556,14 +556,6 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           const tr=tabs.getBoundingClientRect();
           if(tr.height>0&&tr.top<visibleBottom&&tr.bottom>visibleTop)visibleBottom=Math.min(visibleBottom,tr.top);
         }
-        const dock=host.querySelector('.mcq-docked-actions');
-        if(dock){
-          const pos=getComputedStyle(dock).position;
-          if(pos==='fixed'||pos==='sticky'){
-            const dr=dock.getBoundingClientRect();
-            if(dr.height>0&&dr.top<visibleBottom)visibleBottom=Math.min(visibleBottom,dr.top);
-          }
-        }
         const firstContent=explanation.querySelector('.mcq-mixed > p, .mcq-mixed > h1, .mcq-mixed > h2, .mcq-mixed > h3, .mcq-mixed > ul, .mcq-mixed > ol, .mcq-mixed > div')||explanation;
         const neededBottom=firstContent.getBoundingClientRect().top+44*zoom;
         if(neededBottom<=visibleBottom)return;
@@ -1087,7 +1079,6 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       }
       return true;
     }
-    function renderKeepingAboveDock(){const prevDock=host.querySelector('.mcq-docked-actions')?.offsetHeight||0,y=host.scrollTop,gap=host.scrollHeight-host.clientHeight-y;render();const nextDock=host.querySelector('.mcq-docked-actions')?.offsetHeight||0,grew=Math.max(0,nextDock-prevDock);host.scrollTop=grew>0&&gap<=grew+24?y+grew:y;}
     function render(bodyOnly=false){
       host.classList.remove('question-run');
       redrawLists=new Map();
@@ -1124,7 +1115,6 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       }
       if(browsing)return;
       const turn=++bodyTurn;
-      host.querySelector('.mcq-docked-actions')?.remove();
       window.HazzardAnswerHighlights?.attach(null);
       recoveringPlace ||= HazzardStorage.blocked(PLACE_KEY);
       requestAnimationFrame(savePracticePlace);
@@ -1301,7 +1291,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         else window.HazzardLoadScript?.('js/law-cards.js').then(runLawLinks).catch(()=>{});
 
       }
-      dockActions(host);
+      mountQuestionControls(host);
       saveView();
     }
     function builderPool(){
@@ -2076,7 +2066,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     listen(window,'hazzard-option-order-change',()=>{if(loaded&&controller.active){const y=host.scrollTop;render();host.scrollTop=y;}});
     listen(window,'hazzard-standout-change',()=>{if(hiddenTarget&&!standoutHidden(hiddenTarget)&&loaded){const id=hiddenTarget;hiddenTarget=null;notice='';jump(id);}else{position=0;sync();}});
     listen(window,'hazzard-bad-change',()=>{if(loaded){hiddenTarget=null;render();}});
-    listen(window,'hazzard-saved-change',()=>{if(loaded)renderKeepingAboveDock();});
+    listen(window,'hazzard-saved-change',()=>{if(loaded){const y=host.scrollTop;render();host.scrollTop=y;}});
     sync();listen(window,'storage',event=>{if(event.key===KEY||event.key===LOG_KEY||event.key===PAPER_KEY||event.key===FLAGS_KEY||event.key===GENERATED_FLAGS_KEY||event.key===SAVED_KEY||event.key===SYSTEM_KEY||event.key===HazzardReview.KEY||event.key===null)sync()});listen(window,'pageshow',event=>{if(event.persisted)sync()});
     return controller;
   };

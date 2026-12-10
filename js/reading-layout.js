@@ -34,26 +34,24 @@ window.HazzardReading = (() => {
     return pastSittings||=(HazzardStudyHome.catalog().then(rows=>new Map(rows.filter(q=>q.kind==='past').map(q=>[q.id,q.t])))
       .catch(error=>{pastSittings=null;throw error;}));
   }
-  function labelAsked(link,sittings){
-    const label=HazzardEvidence.askedLabel(sittings.size);
-    const years=[...new Set([...sittings].map(sitting=>sitting.slice(0,4)))].sort().reverse().join(', ');
-    link.textContent='Asked \u00d7'+sittings.size;
+  function labelAsked(link,ids,byId){
+    const years=[...new Set(ids.map(id=>byId.get(id)?.slice(0,4)).filter(Boolean))].sort().reverse().join(', ');
+    link.textContent=HazzardEvidence.askedLabel(ids.length);
     link.title=years;
-    link.setAttribute('aria-label',label+' \u00b7 '+years);
+    link.setAttribute('aria-label',[HazzardEvidence.askedDescription(ids.length),years].filter(Boolean).join(' \u00b7 '));
   }
   function asked(map,years,keepAll=false){
-    const ids=[...map.keys()],href=items=>HazzardMCQ.sessionURL(items);
-    const a=makeLink('Exam questions',href(ids),'reading-asked');a.dir='ltr';a.lang='en';
+    const ids=[...new Set([...map.keys()].map(HazzardMCQ.currentId))]
+      .filter(id=>!HazzardMCQ.retired(id)&&!HazzardMCQ.excluded(id));
+    const a=makeLink('Exam questions',HazzardMCQ.sessionURL(ids),'reading-asked');a.dir='ltr';a.lang='en';
+    if(ids.length)labelAsked(a,ids,new Map());
     sittings().then(byId=>{
       const matched=ids.filter(id=>byId.has(id)&&(!years?.size||years.has(byId.get(id).slice(0,4))));
-      const exams=new Set(matched.map(id=>byId.get(id)));
-      if(!exams.size)return;
-      if(!keepAll){
-        const url=new URL(a.href);
-        url.searchParams.set('session',matched.join(','));
-        a.href=url;
-      }
-      labelAsked(a,exams);
+      const session=keepAll||!matched.length?ids:matched;
+      const url=new URL(a.href);
+      url.searchParams.set('session',session.join(','));
+      a.href=url;
+      if(session.length)labelAsked(a,session,byId);
     }).catch(()=>{});
     return a;
   }
@@ -857,16 +855,20 @@ window.HazzardReading = (() => {
   function inlineAsked(footer,link){
     const mode=node=>node.closest('[data-reading-full-only],[data-reading-quick-only]');
     const expected=mode(footer)?.hasAttribute('data-reading-quick-only');
+    const fold=footer.closest('details');
     for(let block=footer.previousElementSibling;block;block=block.previousElementSibling){
       if(block.matches('h1,h2,h3,h4,summary'))break;
       if(mode(block)?.hasAttribute('data-reading-quick-only')!==expected)break;
       if(block.matches('[hidden],[data-reader-metadata],.reading-source-former,.reading-tested-former'))continue;
-      const host=block.matches('p,li,figcaption')?block:
-        block.matches('ul,ol,figure')?block.querySelector(':scope > :is(li,figcaption):last-child'):null;
-      if(!host||host.matches('[hidden],.reading-source-former,.reading-tested-former,p:has(>.reading-source-former:only-child)'))continue;
+      const textBlock='p,li,figcaption';
+      const candidates=block.matches(textBlock)?[block]:
+        block.matches('ul,ol,figure,blockquote,div:not(.table-wrap)')?[...block.querySelectorAll(textBlock)].reverse():[];
+      const host=candidates.find(node=>node.closest('details')===fold&&
+        !node.closest('[hidden],.reading-source-former,.reading-tested-former,table')&&
+        !node.matches('p:has(>.reading-source-former:only-child)'));
+      if(!host)continue;
       if(footer.id){link.id=footer.id;footer.removeAttribute('id');}
-      host.append(link);
-      break;
+      host.append(link);return;
     }
   }
   function finishSources(copy,ch,chapterTitle){
@@ -884,8 +886,8 @@ window.HazzardReading = (() => {
         const params=new URL(link.href).searchParams;
         const ids=params.get('q')?[params.get('q')]:(params.get('session')||'').split(',');
         sittings().then(byId=>{
-          const exams=new Set(ids.map(id=>byId.get(id)).filter(Boolean));
-          if(exams.size)labelAsked(link,exams);
+          const linked=ids.filter(id=>byId.has(id));
+          if(linked.length)labelAsked(link,linked,byId);
         }).catch(()=>{});
       }
       cleanSourceGaps(copy);
